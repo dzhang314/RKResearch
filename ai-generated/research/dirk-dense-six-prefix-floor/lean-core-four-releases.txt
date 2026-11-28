@@ -1,0 +1,40 @@
+== Lean 4.34.1 ==
+'RKResearch.Certified.DIRK12DenseSixRankCore.first_clock_prim3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12DenseSixRankCore.first_clock_prim4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12DenseSixRankCore.simultaneous_zero_guard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12DenseSixRankCore.same_clock_cleared' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+== Lean 4.35.0 ==
+'RKResearch.Certified.DIRK12DenseSixRankCore.first_clock_prim3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12DenseSixRankCore.first_clock_prim4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12DenseSixRankCore.simultaneous_zero_guard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12DenseSixRankCore.same_clock_cleared' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+== Lean 4.36.0 ==
+'RKResearch.Certified.DIRK12DenseSixRankCore.first_clock_prim3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12DenseSixRankCore.first_clock_prim4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12DenseSixRankCore.simultaneous_zero_guard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12DenseSixRankCore.same_clock_cleared' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+== Lean 4.37.0-rc1 ==

@@ -1,0 +1,12 @@
+exact gap resultant bidegree(24,36), remove true gamma^2 only; primitive (24,34)
+padded gamma cap 2436 certified twice-height bits 10159
+certified exact and reduced gamma degree 2339 ; 167 split primes, fingerprint 3e5c011b556a35e7e34d3c7d970f336040293cd2fbf488926aff03e9a0e739be elapsed 33.122
+exact gamma= n_beta^54 (216-degree genuine guard) times full residual degree2123
+complete full gamma residue factors [1, 1, 6, 6, 6, 8, 10, 17, 22, 40, 44, 52, 54, 56, 78, 131, 156, 1435]
+actual fifth field degree 6 true primitive/rear gap gcd degree 1 ; all paid signed/terminal gcd 1
+actual fifth field degree 17 true primitive/rear gap gcd degree 1 ; all paid signed/terminal gcd 1
+actual fifth field degree 22 true primitive/rear gap gcd degree 1 ; all paid signed/terminal gcd 1
+actual fifth field degree 40 true primitive/rear gap gcd degree 1 ; all paid signed/terminal gcd 1
+actual fifth field degree 1435 true primitive/rear gap gcd degree 1 ; all paid signed/terminal gcd 1
+all complete fields: no actual fifth 13; full affine actual sixth and signed arithmetic contradiction 5
+Regular arithmetic actual seventh, genuine ordinary arithmetic eighth excluded (43.356s).

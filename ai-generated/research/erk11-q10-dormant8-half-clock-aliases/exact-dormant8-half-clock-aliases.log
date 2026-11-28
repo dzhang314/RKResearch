@@ -1,0 +1,15 @@
+cofactor bidegrees [(29, 25), (29, 25), (29, 25), (29, 25), (29, 25)] three proportional shapes exact; two independent finite rank masks [(21, 18), (11, 10), (29, 25), (29, 24)]
+cofactor-live endpoint restrictions (19, 16) (18, 17)
+whole degree-preserving irreducibility modulus 23 (98, 84)
+fixed plateau half field rejected 0 84 (37, 19, 17, 14) Q [19, 7, 5, 0, 26] ordinary residuals [19, 15] common lambda 5
+fixed plateau half field rejected 1 98 (47, 6, 24, 43) Q [17, 23, 0, 22, 34] ordinary residuals [0, 21] common lambda 5
+small active outer endpoint exact norm actual middle equals carrier clock s degree 364 degree bound 364 height bits 1858 CRT primes 31 modulus bits 1861 seconds 1.0777311619895045
+whole carrier-clock small factor 8 (17, 8, 16) exact/residue degrees [2, 84] [1, 84] removed [1] gcd unit
+entire middle-half-clock width field rejected s 156 (73, 30, 39, 44, 7) full b degrees (2, 84) Q [66, 59, 33, 12, 29] ordinary data [[69, 42, 39, 34, 13, 49, 45, 32], [8, 43, 47, 28, 44, 55, 44, 37]] shape data [37, 49, 17, 19, 27, 57, 45, 6, 5]
+small active outer endpoint exact norm actual middle equals carrier clock z degree 728 degree bound 728 height bits 3495 CRT primes 59 modulus bits 3541 seconds 4.0253838100034045
+whole carrier-clock small factor 4 (23, 4, 18) exact/residue degrees [3, 81] [3, 81] removed [] gcd unit
+whole carrier-clock small factor 4 (17, 16, 14) exact/residue degrees [4, 84] [3, 84] removed [1] gcd unit
+whole carrier-clock small factor 12 (17, 12, 12) exact/residue degrees [4, 84] [3, 80] removed [1] gcd unit
+whole carrier-clock small factor 8 (17, 8, 16) exact/residue degrees [4, 84] [3, 84] removed [1] gcd unit
+entire middle-half-clock width field rejected z 408 (47, 26, 33, 37, 10) full b degrees (4, 84) Q [24, 20, 11, 22, 16] ordinary data [[20, 39, 2, 3, 7, 11, 12, 45], [24, 40, 16, 14, 18, 32, 27, 17]] shape data [17, 24, 7, 25, 23, 0, 21, 7, 27]
+four half-clock plateau and middle coincidences excluded; seconds 8.598

@@ -1,0 +1,16 @@
+=== Lean 4.34.1 ===
+'RKResearch.DIRK11OnePreFourthFinite.fourth_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11OnePreFourthFinite.next_ghost_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11OnePreFourthFinite.next_pure_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== Lean 4.35.0 ===
+'RKResearch.DIRK11OnePreFourthFinite.fourth_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11OnePreFourthFinite.next_ghost_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11OnePreFourthFinite.next_pure_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== Lean 4.36.0 ===
+'RKResearch.DIRK11OnePreFourthFinite.fourth_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11OnePreFourthFinite.next_ghost_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11OnePreFourthFinite.next_pure_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== Lean 4.37.0-rc1 ===
+'RKResearch.DIRK11OnePreFourthFinite.fourth_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11OnePreFourthFinite.next_ghost_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11OnePreFourthFinite.next_pure_mark' depends on axioms: [propext, Classical.choice, Quot.sound]

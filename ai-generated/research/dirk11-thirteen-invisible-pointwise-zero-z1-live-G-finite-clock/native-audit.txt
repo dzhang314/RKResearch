@@ -1,0 +1,24 @@
+=== Lean 4.34.1 ===
+'RKResearch.DIRK11LiveGFiniteClock.second_ghost_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11LiveGFiniteClock.pure_weighted_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11LiveGFiniteClock.second_ghost_remove_known_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+=== Lean 4.35.0 ===
+'RKResearch.DIRK11LiveGFiniteClock.second_ghost_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11LiveGFiniteClock.pure_weighted_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11LiveGFiniteClock.second_ghost_remove_known_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+=== Lean 4.36.0 ===
+'RKResearch.DIRK11LiveGFiniteClock.second_ghost_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11LiveGFiniteClock.pure_weighted_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11LiveGFiniteClock.second_ghost_remove_known_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+=== Lean 4.37.0-rc1 ===
+'RKResearch.DIRK11LiveGFiniteClock.second_ghost_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11LiveGFiniteClock.pure_weighted_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11LiveGFiniteClock.second_ghost_remove_known_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

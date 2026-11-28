@@ -1,0 +1,6 @@
+Degree-stable generic norm test at z=3 mod 1013.
+Complement fourth-degree and driver three-degree shapes live.
+Two ghosts after b before a: exact quadratics, with the same-number factor removed, are incompatible.
+One ghost after b, then a: the actual two pure quadratics are incompatible.
+Fifth immediately after b, then arbitrary ghost: the degree-four and degree-five rows are incompatible.
+All generic poles, actual leaders and three chronological final norms are live.

@@ -1,0 +1,9 @@
+Jacobi quintic and unit degree-four Hankel determinant verified
+reflected a=-1/2 pins ('-125/768', '-125/768') after paid row 214 distinct outside primes 38 after split-collapse 42
+ nonunit U or U-Z []
+reflected a=2/3 pins ('1/8748', '1/8748') after paid row 256 distinct outside primes 49 after split-collapse 40
+ nonunit U or U-Z [('-215/9', [43]), ('3/7', [43]), ('43/63', [43]), ('25', [43])]
+reflected a=4/5 pins ('125/8748', '125/8748') after paid row 242 distinct outside primes 44 after split-collapse 46
+ nonunit U or U-Z [('-1/27', [43]), ('3/5', [43]), ('43/63', [43]), ('55/63', [43]), ('43/45', [43]), ('43/27', [43])]
+released mini pins ('-8/75', '72/78125') after paid row 262 distinct outside primes 55 after split-collapse 64
+ nonunit U or U-Z [('-43/55', [43]), ('1/225', [113]), ('11/75', [43])]

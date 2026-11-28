@@ -1,0 +1,3 @@
+Rooted tuples by order: [1, 1, 2, 4, 9, 20, 48, 115, 286, 719, 1842, 4766] total: 7813
+Common denominator: 5039374016687003004211200 diagonal entries: 0 1/24
+Scaled order-thirteen bush and tall numerator gcd: 1

@@ -1,0 +1,7 @@
+exact curve points and split triples 18 3
+exact split: (Fraction(2, 33), Fraction(2, 11), Fraction(5, 6))
+exact split: (Fraction(-91179514, 640723479), Fraction(229259566, 1863822873), Fraction(72591055, 81500938))
+exact split: (Fraction(128573807230207116709774, 1365156617568728021300131), Fraction(599074206038737275584734, 1659912285257478978528297), Fraction(335042586415330477819475, 442435456423410114067602))
+clean local split 13 1 [(Fraction(2, 33), Fraction(2, 11), Fraction(5, 6))]
+clean local split 17 0 []
+clean local split 23 3 [(Fraction(2, 33), Fraction(2, 11), Fraction(5, 6)), (Fraction(-91179514, 640723479), Fraction(229259566, 1863822873), Fraction(72591055, 81500938))]

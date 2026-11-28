@@ -1,0 +1,5 @@
+F17 quartic coefficients low to high: [0, 11, 4, 9, 16]
+smooth cubic torus size 18 seed closure 3 generated subgroup 6
+all separated finite split first roots: [2, 13, 14]
+all separated roots outside the seeded subgroup; no claim about all rational quartic points
+independently replayed rational curve points / triples: 18 3

@@ -1,0 +1,3 @@
+actual paid full body (Fraction(3, 10), Fraction(8, 15), Fraction(2, 5), Fraction(2, 15)) 100/7 ('constant',)
+separated strong-weight head options mod17 [(3, 11, 13), (7, 8, 13), (7, 14, 15), (8, 10, 11), (10, 13, 15)]
+{'order': 12, 'stages': 17, 'common_denominator': 20211619183816414575976140204491158405887366600598101785912794152960000000, 'scaled_next_bush': '41046571/1998334800000', 'scaled_next_tall': '6469926677/1377976320000', 'scaled_next_mixed': '-105209417/1199000880000', 'next_num_gcd': 1, 'local_primes': [17], 'uncopied_body': ['3/10', '8/15', '2/5', '2/15'], 'body': ['2/15', '3/10', '1/3', '2/5', '1/2', '8/15', '2/3'], 'rho': '100/7', 'heads': ['3', '-1/3', '21/356'], 'unit_defects_by_prime': {'17': [9, 5, 14]}}

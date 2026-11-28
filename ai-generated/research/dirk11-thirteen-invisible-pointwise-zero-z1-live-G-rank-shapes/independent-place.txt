@@ -1,0 +1,8 @@
+Fixed p=-2: exact degree-56 projection to irreducible D24 and full tower at 227.
+Two ghosts after b before a: exact quadratics, with the same-number factor removed, are incompatible.
+One ghost after b, then a: actual marked rows are incompatible.
+Fifth immediately after b, then arbitrary ghost: the degree-four and degree-five rows are incompatible.
+Fixed p=-3/4: exact degree-56 projection to irreducible D24 and full tower at 227.
+Two ghosts after b before a: exact quadratics, with the same-number factor removed, are incompatible.
+One ghost after b, then a: actual marked rows are incompatible.
+Fifth immediately after b, then arbitrary ghost: the degree-four and degree-five rows are incompatible.

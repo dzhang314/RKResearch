@@ -1,0 +1,2 @@
+finite gamma/r localization: full 15/37 at gamma=1 mod1009, no new global exclusion
+d2=0: entire exact cubic alpha guard, full relative r degrees preserved in both residues

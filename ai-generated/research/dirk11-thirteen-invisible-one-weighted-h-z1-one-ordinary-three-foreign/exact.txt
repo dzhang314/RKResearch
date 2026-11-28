@@ -1,0 +1,49 @@
+Exact pre-fourth primitive/Hankel exclusion and degree55 clock projection: z^13 J4^3 D30, unique live r ratio
+127 pre old weighted degree 3 4
+127 pre old weighted exact contact closure
+127 pre old unweighted degree 4 4
+127 pre old unweighted exact contact closure
+127 pre pivot weighted degree 3 4
+127 pre pivot weighted exact contact closure
+127 pre pivot unweighted degree 4 4
+127 pre pivot unweighted exact contact closure
+127 pre fourth weighted degree 3 4
+127 pre fourth weighted exact contact closure
+127 pre fourth unweighted degree 4 4
+127 pre fourth unweighted exact contact closure
+127 pre fifth pure fifth impossible with two nonzero other heads by anchored nodal test
+127 pre fifth even impure fifth impossible: pure fourth zero diagonal has only three donor numbers
+127 pre origin pure fifth impossible with two nonzero other heads by anchored nodal test
+127 post old weighted degree 3 4
+127 post old weighted exact contact closure
+127 post old unweighted degree 5 4
+127 post old unweighted exact contact closure
+127 post pivot weighted degree 3 4
+127 post pivot weighted exact contact closure
+127 post pivot unweighted degree 5 4
+127 post pivot unweighted exact contact closure
+127 post fourth weighted degree 3 4
+127 post fourth weighted exact contact closure
+127 post fourth unweighted degree 5 4
+127 post fourth unweighted exact contact closure
+127 post fifth pure fifth impossible with two nonzero other heads by anchored nodal test
+127 post fifth impure fifth impossible: genuine pure fourth C5 tap to foreign leader disagrees with actual compensated reverse
+127 post origin pure fifth impossible with two nonzero other heads by anchored nodal test
+Exact pre-fourth primitive/Hankel exclusion and degree55 clock projection: z^13 J4^3 D30, unique live r ratio
+127 old weighted degree 4 5
+127 old weighted exact contact-exhaustion closes adjacent fifth
+127 old unweighted degree 5 5
+127 old unweighted exact contact-exhaustion closes adjacent fifth
+127 pivot weighted degree 4 5
+127 pivot weighted exact contact-exhaustion closes adjacent fifth
+127 pivot unweighted degree 5 5
+127 pivot unweighted exact contact-exhaustion closes adjacent fifth
+127 fourth weighted degree 4 5
+127 fourth weighted exact contact-exhaustion closes adjacent fifth
+127 fourth unweighted degree 5 5
+127 fourth unweighted exact contact-exhaustion closes adjacent fifth
+127 fifth weighted degree 4 5
+127 fifth weighted exact contact-exhaustion closes adjacent fifth
+127 fifth unweighted degree 5 5
+127 fifth unweighted exact contact-exhaustion closes adjacent fifth
+127 origin all other heads at three nonzero numbers cannot pay pure zero-diagonal fifth

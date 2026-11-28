@@ -1,0 +1,5 @@
+All 7813 exact conditions pass. Size-13 bush residue 64 is a unit modulo 169
+All 7813 exact conditions pass. Size-13 bush residue 1416 is a unit modulo 2197
+All 7813 exact conditions pass. Size-13 bush residue 12401 is a unit modulo 28561
+All 7813 exact conditions pass. Size-13 bush residue 12401 is a unit modulo 371293
+All 7813 exact conditions pass. Size-13 bush residue 4467917 is a unit modulo 4826809

@@ -1,0 +1,13 @@
+1 1
+2 1
+3 2
+4 4
+5 9
+6 20
+7 48
+8 115
+9 286
+10 719
+11 1842
+12 4766
+All 7813 exact conditions pass. Size-13 bush residue 12 is a unit modulo 13

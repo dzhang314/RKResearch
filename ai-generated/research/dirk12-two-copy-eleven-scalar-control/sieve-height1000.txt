@@ -1,0 +1,5 @@
+exact necessary modular pair counts and arrays [(13, 12, 4), (17, 30, 10), (19, 42, 14), (23, 66, 22), (29, 132, 44), (31, 210, 70)]
+F13 centred triples [(4, (5, 7, 10)), (5, (2, 6, 9)), (8, (2, 6, 9)), (9, (5, 7, 10))]
+clock seed sizes 1000 100554
+modular B seeds 1817 S buckets 12136
+counts Counter({'modular seed pairs': 19473}) actual paid configurations []

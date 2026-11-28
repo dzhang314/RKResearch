@@ -1,0 +1,32 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+      "rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "name": "mathlib",
+Kernel CLI -j1. Six literal modules and independent imported typed audit passed.
+
+DIRK12TwoCopiesF13Data: compiled successfully
+
+DIRK12TwoCopiesF13Checks: compiled successfully
+
+DIRK12TwoCopiesF13ActionsEarly: compiled successfully
+
+DIRK12TwoCopiesF13ActionsLate: compiled successfully
+
+DIRK12TwoCopiesF13Products: compiled successfully
+ai-generated/lean/RKCert/ReviewedNative/DIRK12TwoCopiesF13Products.lean:41:6: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+
+DIRK12TwoCopiesF13: compiled successfully
+'RKResearch.Certified.DIRK12TwoCopiesF13.exactThirteenCharacteristic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12TwoCopiesF13.exactOverCharacteristicThirteen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+exactOverCharacteristicThirteen : ∀ (R : Type u_1) [inst : CommRing R] [Nontrivial R] [CharP R 13],
+  ∃ U w, U.IsLowerTriangular ∧ U 0 0 = 0 ∧ U 1 1 = 1 ∧ HasOrder 12 U w ∧ ¬HasOrder 13 U w
+'RKResearch.Certified.DIRK12TwoCopiesF13.exactOverCharacteristicThirteen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

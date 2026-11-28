@@ -1,0 +1,11 @@
+exact symmetric body recurrence for rho=4 and first centred value 10: 24306333/2334160 87661841/25675760 -18458789/2567576
+modulus 169 root lifts 109 111 compatible old lifts [121]
+all 7813 pass; next bush 64 unit
+modulus 2197 root lifts 954 449 compatible old lifts [1642]
+all 7813 pass; next bush 1416 unit
+modulus 28561 root lifts 20727 9237 compatible old lifts [1642]
+all 7813 pass; next bush 12401 unit
+modulus 371293 root lifts 49288 9237 compatible old lifts [258691]
+all 7813 pass; next bush 12401 unit
+modulus 4826809 root lifts 420581 380530 compatible old lifts [629984]
+all 7813 pass; next bush 4467917 unit

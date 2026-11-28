@@ -1,0 +1,12 @@
+universal inverse numerators, cardinal coefficient shape, and degree drop at infinity verified
+Exact pre-fourth primitive/Hankel exclusion and degree55 clock projection: z^13 J4^3 D30, unique live r ratio
+F103: pre leading foreign head impossible by missing-donor ordinary C5
+F103 pre: four distinct listed contacts, degree four and live leading coefficient of pure Ah determinant; all roots are forbidden pole contacts
+F103: post leading foreign head impossible by missing-donor ordinary C5
+F103 post: four distinct listed contacts, degree four and live leading coefficient of pure Ah determinant; all roots are forbidden pole contacts
+F103: post immediate fifth impossible; its compensated zero diagonal cannot pay its actual forward C5 nodal primitive
+F127: pre leading foreign head impossible by missing-donor ordinary C5
+F127 pre: four distinct listed contacts, degree four and live leading coefficient of pure Ah determinant; all roots are forbidden pole contacts
+F127: post leading foreign head impossible by missing-donor ordinary C5
+F127 post: four distinct listed contacts, degree four and live leading coefficient of pure Ah determinant; all roots are forbidden pole contacts
+F127: post immediate fifth impossible; its compensated zero diagonal cannot pay its actual forward C5 nodal primitive

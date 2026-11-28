@@ -1,0 +1,5 @@
+monic cubic over Q and remaining quadratic over Q[R] normalized
+actual cardinal, first four head ratios and fifth transition exact
+all actual nonlinear score and cofactor pairings exact
+exact strict Fin15 physical tableau, all eight-word rows and all retained/host guards checked
+actual scaled order-11 bush discrepancy is a unit in the coefficient algebra

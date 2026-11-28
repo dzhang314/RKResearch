@@ -1,0 +1,6 @@
+outer cubic irreducible mod 7 and discriminant nonsquare in Q
+head discriminant norm squares in Q (direct / outer disc factor): [False, False]
+nonsquare norm certificate 17
+nonsquare norm certificate 17
+tower is a field of degree 3*2*2=12 over Q
+literal clocks 5,7,14 recover R,g,a exactly

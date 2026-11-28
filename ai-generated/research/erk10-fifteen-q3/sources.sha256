@@ -1,0 +1,12 @@
+86db47620bc64b3397fa10c77192dd875554744ba1ea91686f7349084cf38d64  ai-generated/research/erk10-fifteen-q3/README.md
+d19ad1ddde153d42b6563ba730d1b46c3b8b57274239b0ec859a83a968e98793  ai-generated/research/erk10-fifteen-q3/literal-q3.json
+a644d828c1e2df30259e01ed614d1c039c3b1b1158ecb752a318c21d24679f29  ai-generated/research/erk10-fifteen-q3/exact-q3.py
+0a723034f947112142319caae08f64e6459af4e5739de5ecb759022bf8e1ab0a  ai-generated/research/erk10-fifteen-q3/emit-integer-q3.py
+b48eccef9cc26c74b1171f287778a7f95d28e22ecb9a43b9aa6d03d3d378e5c0  ai-generated/research/erk10-fifteen-q3/verify-q3.py
+6190ec0be93e6eaf23f8122ed2a102490d29fbc96af306b794d4ed4b0b61b653  ai-generated/research/erk10-fifteen-q3/verify-q3.cpp
+e8eccd74cc297144ee1b286b00b4bdbad5869d38f85c560ecb0c78fad58e522a  ai-generated/research/erk10-fifteen-q3/embedding-q3.py
+6078fea0a1b2c7017612766d4a2f013b384ab5697c95dab52432ee0d23454256  ai-generated/research/erk10-fifteen-q3/degree-q3.py
+48b7e8843f335c5dd51d7c130a3027f7326e08973412e75cb2a90f85b788417c  ai-generated/research/erk10-fifteen-q3/gmp-exact.txt
+ef50f7ebe0a26af7a80c76e7fc71dc7f45bd3a2674d95811f4df5e92426595db  ai-generated/research/erk10-fifteen-q3/embedding-exact.txt
+37a811c6d3f85616dd1a88929b29635cab6d254f0f51c02f510a438e613682c6  ai-generated/research/erk10-fifteen-q3/degree-exact.txt
+5251df3843050412abbea33e9bbbd6c53bae15443da48c1fb107f4023b6755a3  ai-generated/research/erk10-fifteen-q3/builder-exact.txt

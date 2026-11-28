@@ -1,0 +1,12 @@
+front star False trace-rank-loss 0
+ raw / guarded / common 342 129 129
+ raw / guarded / common 300 89 20
+ raw / guarded / common 300 153 20
+ exact fiber 20 1 0 [(0, 1)]
+front star True trace-rank-loss 0
+ raw / guarded / common 288 112 112
+ raw / guarded / common 246 70 18
+ raw / guarded / common 246 124 18
+ exact fiber 18 1 0 [(0, 1)]
+front star False row degrees [23, 20, 16] gcd 0
+front star True row degrees [20, 17, 13] gcd 0

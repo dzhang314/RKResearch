@@ -1,0 +1,20 @@
+unfolded [((4, 7, 7), 320), ((10, 10, 10), 1264), ((10, 11, 11), 1436), ((8, 11, 11), 1235), ((8, 10, 10), 1053)]
+folded [((4, 7, 7), 180), ((10, 10, 10), 688), ((10, 11, 11), 777), ((8, 11, 10), 656), ((8, 10, 9), 561)]
+first folded projection decomposition checked
+strict CRT coefficient bound bits 21925 degree bound 7844
+CRT modulus bits 1920
+CRT modulus bits 3840
+CRT modulus bits 5760
+CRT modulus bits 7680
+CRT modulus bits 9600
+CRT modulus bits 11520
+CRT modulus bits 13440
+CRT modulus bits 15360
+CRT modulus bits 17280
+CRT modulus bits 19200
+CRT modulus bits 21120
+exact CRT resultant degree 7650 primes 343
+exact elimination and guarded leading degree verified, p = 100003
+exact H/s/z diagonal fibre receipt verified
+complete extension-field gcd upper bounds: H 16, s 1, z 1
+whole large-factor chart excluded over characteristic zero by a=b

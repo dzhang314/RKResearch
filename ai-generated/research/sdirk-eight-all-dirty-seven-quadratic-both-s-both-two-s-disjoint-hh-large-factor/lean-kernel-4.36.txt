@@ -1,0 +1,5 @@
+'RKCert.Research.SDIRKEightDirtySevenBothSingletonBothTwoSDisjointHHLargeFactor.folded_discriminant' depends on axioms: [propext,
+ Quot.sound]
+'RKCert.Research.SDIRKEightDirtySevenBothSingletonBothTwoSDisjointHHLargeFactor.folded_diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

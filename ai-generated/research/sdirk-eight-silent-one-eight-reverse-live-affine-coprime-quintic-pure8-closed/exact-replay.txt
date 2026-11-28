@@ -1,0 +1,3 @@
+actual silent8, star : gamma degree 11, full fields [1, 4, 6] , full literal fourth cubic coprime to 5-peg signed divided determinant
+actual silent8, arithmetic : gamma degree 11, full fields [1, 1, 2, 3, 4] , full literal fourth cubic coprime to 5-peg signed divided determinant
+both pure-L5 affine-coprime actual-silent-eighth fronts excluded

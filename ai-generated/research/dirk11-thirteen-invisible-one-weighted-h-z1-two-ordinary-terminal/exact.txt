@@ -1,0 +1,17 @@
+Exact pre-fourth primitive/Hankel exclusion and degree55 clock projection: z^13 J4^3 D30, unique live r ratio
+F103: both-old two early unaliased reads exclude pure or aliased fourth in every driver branch
+F103: old-and-pivot two early unaliased reads exclude pure or aliased fourth in every driver branch
+F103: old single unaliased prefix makes pre genuine foreign leader impossible
+F103: old single unaliased prefix makes post genuine foreign leader impossible
+F103: old single unaliased prefix excludes immediate fifth by inconsistent two linear pole rows
+F103: pivot single unaliased prefix makes pre genuine foreign leader impossible
+F103: pivot single unaliased prefix makes post genuine foreign leader impossible
+F103: pivot single unaliased prefix excludes immediate fifth by inconsistent two linear pole rows
+F127: both-old two early unaliased reads exclude pure or aliased fourth in every driver branch
+F127: old-and-pivot two early unaliased reads exclude pure or aliased fourth in every driver branch
+F127: old single unaliased prefix makes pre genuine foreign leader impossible
+F127: old single unaliased prefix makes post genuine foreign leader impossible
+F127: old single unaliased prefix excludes immediate fifth by inconsistent two linear pole rows
+F127: pivot single unaliased prefix makes pre genuine foreign leader impossible
+F127: pivot single unaliased prefix makes post genuine foreign leader impossible
+F127: pivot single unaliased prefix excludes immediate fifth by inconsistent two linear pole rows

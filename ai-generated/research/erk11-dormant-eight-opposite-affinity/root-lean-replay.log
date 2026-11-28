@@ -1,0 +1,56 @@
+4.34.1
+'RKResearch.ERK11Dormant8OppositeAffinityArithmetic.twoActualStates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.ERK11Dormant8OppositeAffinityArithmetic.lambdaThroughTwoLineDeterminants' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.ERK11Dormant8OppositeAffinityArithmetic.eliminateThirdPool' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.ERK11Dormant8OppositeAffinityArithmetic.commonLambdaResultant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.ERK11Dormant8OppositeAffinityArithmetic.exactOppositeProjectionDegrees' does not depend on any axioms
+4.35.0
+'RKResearch.ERK11Dormant8OppositeAffinityArithmetic.twoActualStates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.ERK11Dormant8OppositeAffinityArithmetic.lambdaThroughTwoLineDeterminants' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.ERK11Dormant8OppositeAffinityArithmetic.eliminateThirdPool' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.ERK11Dormant8OppositeAffinityArithmetic.commonLambdaResultant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.ERK11Dormant8OppositeAffinityArithmetic.exactOppositeProjectionDegrees' does not depend on any axioms
+4.36.0
+'RKResearch.ERK11Dormant8OppositeAffinityArithmetic.twoActualStates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.ERK11Dormant8OppositeAffinityArithmetic.lambdaThroughTwoLineDeterminants' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.ERK11Dormant8OppositeAffinityArithmetic.eliminateThirdPool' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.ERK11Dormant8OppositeAffinityArithmetic.commonLambdaResultant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.ERK11Dormant8OppositeAffinityArithmetic.exactOppositeProjectionDegrees' does not depend on any axioms
+4.37.0-rc1
+'RKResearch.ERK11Dormant8OppositeAffinityArithmetic.twoActualStates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.ERK11Dormant8OppositeAffinityArithmetic.lambdaThroughTwoLineDeterminants' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.ERK11Dormant8OppositeAffinityArithmetic.eliminateThirdPool' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.ERK11Dormant8OppositeAffinityArithmetic.commonLambdaResultant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.ERK11Dormant8OppositeAffinityArithmetic.exactOppositeProjectionDegrees' does not depend on any axioms

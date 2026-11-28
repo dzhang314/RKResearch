@@ -1,0 +1,23 @@
+cofactor bidegrees [(29, 25), (29, 25), (29, 25), (29, 25), (29, 25)] three proportional shapes exact; two independent finite rank masks [(21, 18), (11, 10), (29, 25), (29, 24)]
+cofactor-live endpoint restrictions (19, 16) (18, 17)
+whole degree-preserving irreducibility modulus 23 (98, 84)
+small active outer endpoint exact norm X_R(a)=0 degree 1288 degree bound 1288 height bits 6889 CRT primes 115 modulus bits 6901 seconds 16.160528196007363
+whole opposite-affinity small factor factor 12 (29, 19, 1) exact/residue degrees [8, 84] [7, 84] removed [1] gcd unit
+whole opposite-affinity small factor factor 4 (29, 8, 1) exact/residue degrees [7, 81] [7, 81] removed [] gcd unit
+whole opposite-affinity small factor factor 4 (19, 16, 14) exact/residue degrees [8, 84] [7, 84] removed [1] gcd unit
+whole opposite-affinity small factor factor 12 (17, 12, 12) exact/residue degrees [8, 84] [7, 80] removed [1] gcd unit
+whole opposite-affinity small factor factor 8 (17, 8, 16) exact/residue degrees [8, 84] [6, 84] removed [1, 1] gcd unit
+exact whole opposite-response migration X_R(a)=0 44 1 19 142 (23, 5, 18) derivatives (20, 20) b degrees [8, 84, 9]
+exact whole opposite-response migration X_R(a)=0 48 1 24 166 (47, 42, 3) derivatives (25, 10) b degrees [8, 84, 9]
+exact whole opposite-response migration X_R(a)=0 18 2 19 142 (59, 54, 38) derivatives (16, 6) b degrees [8, 84, 9]
+whole opposite-response fibre rejects in actual ordinary pair law (41, 4, 15, 17, 6) degs (8, 84) Q [10, 3, 19, 8, 12] pairs [[25, 33, 22, 22, 20, 34, 32, 6, 24, 9, 36, 36], [30, 17, 12, 17, 8, 30, 23, 37, 30, 20, 33, 36]] opposite reads and scale, determinant [0, 10, 0, 35, 32, 19, 30, 26]
+small active outer endpoint exact norm X_L(d)=0 degree 1260 degree bound 1260 height bits 5883 CRT primes 99 modulus bits 5941 seconds 11.802543523008353
+whole opposite-affinity small factor factor 4 (29, 21, 18) exact/residue degrees [5, 83] [5, 83] removed [] gcd unit
+whole opposite-affinity small factor factor 4 (23, 4, 18) exact/residue degrees [5, 81] [5, 81] removed [] gcd unit
+whole opposite-affinity small factor factor 4 (17, 16, 14) exact/residue degrees [6, 84] [4, 84] removed [1, 1] gcd unit
+whole opposite-affinity small factor factor 12 (17, 12, 12) exact/residue degrees [6, 84] [4, 80] removed [1, 1] gcd unit
+whole opposite-affinity small factor factor 8 (17, 8, 16) exact/residue degrees [6, 84] [4, 84] removed [1, 1] gcd unit
+exact whole opposite-response migration X_L(d)=0 48 1 25 270 (37, 24, 15) derivatives (16, 27) b degrees [6, 84, 18]
+exact whole opposite-response migration X_L(d)=0 66 1 16 120 (41, 21, 6) derivatives (4, 9) b degrees [6, 84, 6]
+whole opposite-response fibre rejects in actual ordinary pair law (47, 15, 36, 2, 40) degs (6, 84) Q [33, 23, 11, 25, 26] pairs [[20, 34, 25, 21, 4, 37, 40, 31, 16, 8, 8, 18], [43, 27, 4, 9, 43, 40, 7, 44, 2, 1, 24, 35]] opposite reads and scale, determinant [32, 0, 5, 0, 32, 30, 34, 36]
+both actual opposite-affinity branches exhausted; seconds 36.094

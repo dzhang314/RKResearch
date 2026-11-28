@@ -1,0 +1,36 @@
+unique pair when all five body clocks are kept: (Fraction(1, 18), Fraction(5, 6))
+body: -2/3, 1/6, 2/7, 1/3, 1/2, 2/3, 2 I(BY)= 1/15840
+first two: -2/3 1/6 L: 8601/707 possible individual reciprocals: 11 sum triples: 0
+first two: -2/3 2/7 L: 828/73 possible individual reciprocals: 10 sum triples: 0
+first two: -2/3 2 L: 167868/11801 possible individual reciprocals: 13 sum triples: 0
+first two: 1/6 2/7 L: 146235/12358 possible individual reciprocals: 13 sum triples: 0
+first two: 1/6 2 L: 684156/55417 possible individual reciprocals: 13 sum triples: 0
+first two: 2/7 2 L: 50724/4943 possible individual reciprocals: 11 sum triples: 0
+body: 1/6, 2/7, 1/3, 2/5, 4/9, 1/2, 2/3 I(BY)= -311/44906400
+first two: 1/6 2/7 L: 1537/115 possible individual reciprocals: 17 sum triples: 0
+first two: 1/6 2/5 L: 87189/6523 possible individual reciprocals: 16 sum triples: 0
+first two: 1/6 4/9 L: 4260/319 possible individual reciprocals: 16 sum triples: 0
+first two: 2/7 2/5 L: 1404/103 possible individual reciprocals: 17 sum triples: 0
+first two: 2/7 4/9 L: 10580/771 possible individual reciprocals: 14 sum triples: 0
+first two: 2/5 4/9 L: 167868/11801 possible individual reciprocals: 12 sum triples: 0
+body: 1/12, 1/4, 1/3, 1/2, 2/3, 3/4, 5/6 I(BY)= -1/2737152
+first two: 1/12 1/4 L: 61599/6670 possible individual reciprocals: 11 sum triples: 0
+first two: 1/12 3/4 L: 101527/4810 possible individual reciprocals: 10 sum triples: 0
+first two: 1/12 5/6 L: 10713/715 possible individual reciprocals: 10 sum triples: 0
+first two: 1/4 3/4 L: 32949/1642 possible individual reciprocals: 9 sum triples: 0
+first two: 1/4 5/6 L: 151395/9869 possible individual reciprocals: 9 sum triples: 0
+first two: 3/4 5/6 L: 659/41 possible individual reciprocals: 8 sum triples: 0
+body: 2/11, 1/4, 1/3, 2/5, 5/11, 1/2, 2/3 I(BY)= -1/142560
+first two: 2/11 1/4 L: 11641275/870526 possible individual reciprocals: 10 sum triples: 0
+first two: 2/11 2/5 L: 123651/9230 possible individual reciprocals: 8 sum triples: 0
+first two: 2/11 5/11 L: 34650/2587 possible individual reciprocals: 9 sum triples: 0
+first two: 1/4 2/5 L: 8931753/659690 possible individual reciprocals: 8 sum triples: 0
+first two: 1/4 5/11 L: 17775/1306 possible individual reciprocals: 8 sum triples: 0
+first two: 2/5 5/11 L: 280386/19655 possible individual reciprocals: 11 sum triples: 0
+body: 1/4, 2/7, 3/10, 1/3, 2/5, 1/2, 2/3 I(BY)= -817/99792000
+first two: 1/4 2/7 L: 8508300/637571 possible individual reciprocals: 22 sum triples: 0
+first two: 1/4 3/10 L: 4260/319 possible individual reciprocals: 17 sum triples: 0
+first two: 1/4 2/5 L: 83116380/6186551 possible individual reciprocals: 20 sum triples: 0
+first two: 2/7 3/10 L: 34650/2587 possible individual reciprocals: 20 sum triples: 0
+first two: 2/7 2/5 L: 4002105/295846 possible individual reciprocals: 22 sum triples: 0
+first two: 3/10 2/5 L: 495462/36517 possible individual reciprocals: 18 sum triples: 0

@@ -1,0 +1,6 @@
+tableau18.json next numerator Bezout: -494 -33 67 -1003
+tableau18-companion.json next numerator Bezout: -24082298 -69883761 654475009 -225535403
+coefficient gcd: 71700791500800
+denominator Bezout coefficients: -2044620742204598247621771914812545882658173725300958044355396837050187361 2295372624166902312410477
+coefficient gcd divides (12!)^2 with quotient 3200 but does not divide 12!
+all first-tableau extra primes covered: 13 17 19 29 43 101 409

@@ -1,0 +1,6 @@
+outer, inner, head monic polynomial residues; root precision [0, 10, 12] (0, 6) (0, 10) N 12 tau N 12
+tau residue 15552152557474 quadratic discr residues 10 9
+ordering 0 0 negative tableau/clocks entries 34 minimum -6 bush valuation 0 unit 10
+ordering 0 1 negative tableau/clocks entries 33 minimum -6 bush valuation 0 unit 10
+ordering 1 0 negative tableau/clocks entries 34 minimum -6 bush valuation 0 unit 10
+ordering 1 1 negative tableau/clocks entries 33 minimum -6 bush valuation 0 unit 10

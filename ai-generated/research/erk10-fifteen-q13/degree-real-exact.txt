@@ -1,0 +1,6 @@
+cubic irreducible: prime 11 ascending residues [1, 9, 8, 9]
+nonsquare norm witness 11 6
+nonsquare norm witness 11 10
+nonsquare norm witness 19 15
+actual clocks recover d,e,a, hence tau; independent quadratic squareclasses imply generated field degree 12
+three real cubic roots, both quadratic discriminants positive at all; exactly four in-step ordered real embeddings

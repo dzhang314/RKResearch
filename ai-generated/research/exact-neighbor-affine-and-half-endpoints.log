@@ -1,0 +1,39 @@
+opposite temporal laws raw/deflated [(58, 65), (68, 66)] [(48, 44), (58, 55)]
+opposite temporal laws raw/deflated [(58, 65), (68, 66)] [(48, 44), (58, 55)]
+both affine masks must be common primitive shape basepoints (39, 34) (33, 32)
+exact endpoint-clock norm 832 71 4261 4257 degree bound 836
+exact whole basepoint fibre unit 4 (23, 4, 18) 17 17 None []
+exact whole basepoint fibre unit 8 (19, 12, 7) 18 17 3 [1]
+exact whole basepoint fibre unit 12 (37, 7, 30) 18 17 4 [1]
+exact whole basepoint fibre unit 12 (17, 6, 7) 18 17 8 [1]
+exact whole basepoint fibre unit 328 (17, 11, 10) 18 18 None []
+exact whole basepoint fibre unit 2 (17, 7, 9) 17 17 None []
+exact whole basepoint fibre unit 4 (37, 36, 31) 18 17 1 [1]
+exact whole basepoint fibre unit 12 (37, 3, 21) 18 17 5 [1]
+exact whole basepoint fibre unit 2 (19, 7, 2) 18 17 1 [1]
+exact whole basepoint fibre unit 8 (17, 8, 16) 18 12 3 [1, 1, 1, 1, 1, 1]
+guard root 20 prime count 12 bits 721 seconds 0.0033222009951714426
+guard root 20 prime count 24 bits 1441 seconds 0.007330909007578157
+  candidate rational max heights 368 327
+checked exact guard root 20 24 0.009284761996241286
+reconstructed exact basepoint guard, remaining whole unit 20 6 (29, 25, 22)
+guard root 60 prime count 12 bits 721 seconds 0.02909685199847445
+guard root 60 prime count 24 bits 1441 seconds 0.062387751997448504
+guard root 60 prime count 36 bits 2161 seconds 0.10090438999759499
+guard root 60 prime count 48 bits 2881 seconds 0.1444935629988322
+guard root 60 prime count 60 bits 3601 seconds 0.19678295399353374
+guard root 60 prime count 72 bits 4321 seconds 0.25828229400212876
+guard root 60 prime count 84 bits 5041 seconds 0.37839019499369897
+guard root 60 prime count 96 bits 5761 seconds 0.5015138829912758
+guard root 60 prime count 108 bits 6481 seconds 0.6090979869914008
+  candidate rational max heights 3086 2936
+checked exact guard root 60 108 0.7403895489987917
+reconstructed exact basepoint guard, remaining whole unit 60 16 (17, 10, 6)
+exact endpoint-clock norm 597 53 3181 3155 degree bound 610
+degree48 whole simple basepoint fibre forces original r1=0 19 4 9
+all 14 exact raw-affine basepoint projection factors excluded
+entire half-clock opposite endpoint slice excluded 0 107 (43, 2, 21) 35 [[19, 33, 29, 2, 41, 30, 3, 19, 5, 3, 31], [13, 13, 0, 23, 42, 11, 23, 13, 39, 3, 31]]
+entire half-clock opposite endpoint slice excluded 1 111 (37, 6, 2) 7 [[24, 16, 8, 6, 19, 16, 28, 29, 32, 10, 12], [24, 4, 20, 36, 16, 10, 21, 23, 21, 10, 12]]
+root-and-hull-free width ray and leading tests (29, 8, 5) [10, 28, 21, 20, 13, 17, 13]
+root-and-hull-free width ray and leading tests (29, 28, 12) [14, 1, 16, 26, 10, 5, 10]
+full exact raw-affine and half-endpoint replay; seconds 12.200

@@ -1,0 +1,40 @@
+== Lean 4.34.1 ==
+'RKResearch.Certified.DIRK12TwoPurePortCutCore.cleared_two_port_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12TwoPurePortCutCore.same_clock_defects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12TwoPurePortCutCore.cleared_two_endpoints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+== Lean 4.35.0 ==
+'RKResearch.Certified.DIRK12TwoPurePortCutCore.cleared_two_port_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12TwoPurePortCutCore.same_clock_defects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12TwoPurePortCutCore.cleared_two_endpoints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+== Lean 4.36.0 ==
+'RKResearch.Certified.DIRK12TwoPurePortCutCore.cleared_two_port_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12TwoPurePortCutCore.same_clock_defects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12TwoPurePortCutCore.cleared_two_endpoints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+== Lean 4.37.0-rc1 ==
+'RKResearch.Certified.DIRK12TwoPurePortCutCore.cleared_two_port_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12TwoPurePortCutCore.same_clock_defects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12TwoPurePortCutCore.cleared_two_endpoints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

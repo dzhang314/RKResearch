@@ -44,4 +44,4 @@ python3 -B root_partition_replay.py tableau18.json
 sha256sum -c sources.sha256
 ~~~
 
-The construction, fold, and ring argument here are separate from the full native Lean replay, which is being prepared.
+The [end-to-end native Lean proof](NATIVE.md) checks the literal tableau, including exact order and genuine diagonal implicitness, on pinned Lean/Mathlib 4.36.0. The standalone arithmetic also checks on all four target Lean releases.

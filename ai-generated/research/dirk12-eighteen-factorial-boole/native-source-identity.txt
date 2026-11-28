@@ -1,0 +1,3 @@
+Publication and checked declarations agree line for line, including indentation.
+Excluded only blank lines, two data-delimiter comments, and standalone progress #eval commands.
+Checked declaration text SHA-256: 9cb68dee8ad01ebf507a9432a15af708c0fa3fcb2f9bef76b07775518195a656

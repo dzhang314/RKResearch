@@ -1,0 +1,24 @@
+== Lean 4.34.1 ==
+'DIRK12FactorialBooleEighteenPortable.denominator_factorization' does not depend on any axioms
+'DIRK12FactorialBooleEighteenPortable.denominator_paid' depends on axioms: [propext]
+'DIRK12FactorialBooleEighteenPortable.previous_exponent_unpaid' depends on axioms: [propext]
+'DIRK12FactorialBooleEighteenPortable.both_next_denominators' depends on axioms: [propext]
+'DIRK12FactorialBooleEighteenPortable.bush_mixed_bezout' does not depend on any axioms
+== Lean 4.35.0 ==
+'DIRK12FactorialBooleEighteenPortable.denominator_factorization' does not depend on any axioms
+'DIRK12FactorialBooleEighteenPortable.denominator_paid' depends on axioms: [propext]
+'DIRK12FactorialBooleEighteenPortable.previous_exponent_unpaid' depends on axioms: [propext]
+'DIRK12FactorialBooleEighteenPortable.both_next_denominators' depends on axioms: [propext]
+'DIRK12FactorialBooleEighteenPortable.bush_mixed_bezout' does not depend on any axioms
+== Lean 4.36.0 ==
+'DIRK12FactorialBooleEighteenPortable.denominator_factorization' does not depend on any axioms
+'DIRK12FactorialBooleEighteenPortable.denominator_paid' depends on axioms: [propext]
+'DIRK12FactorialBooleEighteenPortable.previous_exponent_unpaid' depends on axioms: [propext]
+'DIRK12FactorialBooleEighteenPortable.both_next_denominators' depends on axioms: [propext]
+'DIRK12FactorialBooleEighteenPortable.bush_mixed_bezout' does not depend on any axioms
+== Lean 4.37.0-rc1 ==
+'DIRK12FactorialBooleEighteenPortable.denominator_factorization' does not depend on any axioms
+'DIRK12FactorialBooleEighteenPortable.denominator_paid' depends on axioms: [propext]
+'DIRK12FactorialBooleEighteenPortable.previous_exponent_unpaid' depends on axioms: [propext]
+'DIRK12FactorialBooleEighteenPortable.both_next_denominators' depends on axioms: [propext]
+'DIRK12FactorialBooleEighteenPortable.bush_mixed_bezout' does not depend on any axioms

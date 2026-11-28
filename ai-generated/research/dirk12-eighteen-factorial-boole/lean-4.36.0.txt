@@ -1,0 +1,22 @@
+Lean 4.36.0 (pinned repository toolchain), Lean CLI -j1
+Mathlib commit: fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+Only the terminal progress-marker commands were added during checked fused compilation.
+Single fused kernel module compiled successfully; sections reached:
+IMPORTED
+START SECTION Data
+START SECTION Checks
+START SECTION ActionsEarly
+START SECTION ActionsLate
+START SECTION Products
+START SECTION Main
+COMPLETE ALL
+DIRK12FactorialBooleEighteenFlag.lean: `if_pos` has been deprecated: Use `ite_eq_left` instead (non-blocking deprecation)
+'RKResearch.Certified.DIRK12FactorialBooleEighteenFlag.rational_order12' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12FactorialBooleEighteenFlag.target_not_order13' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12FactorialBooleEighteenFlag.exists_exact_factorial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

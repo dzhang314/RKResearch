@@ -1,0 +1,6 @@
+local prime-budget pool sizes at height 100000 {4: 424, 6: 408, 9: 399}
+literal scalar (Fraction(-1, 2), Fraction(-1, 3), Fraction(1, 3)) theta 69647/1478400 first paid? [False, False, False]
+literal scalar (Fraction(-1, 2), Fraction(1, 3), Fraction(7, 18)) theta 278137/6098400 first paid? [False, False, False]
+literal scalar (Fraction(-1, 2), Fraction(1, 3), Fraction(3, 4)) theta 17299/415800 first paid? [False, False, False]
+root result 100000 Counter({'exact coupled head divisibilities': 3})
+exact complete height-100000 classification with no interval cutoff

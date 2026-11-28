@@ -1,0 +1,9 @@
+Exact pre-fourth primitive/Hankel exclusion and degree55 clock projection: z^13 J4^3 D30, unique live r ratio
+F103: ordinary clock guards exclude every D-live pre-ghost
+F103: pure fourth ordinary row with D=0 fails the actual adjacent scalar
+F103: compensated ordinary guard checked at 103 on both old and both complementary roles
+F103: pure fifth ordinary row with D=0 fails the compensated first output
+F127: ordinary clock guards exclude every D-live pre-ghost
+F127: pure fourth ordinary row with D=0 fails the actual adjacent scalar
+F127: compensated ordinary guard checked at 103 on both old and both complementary roles
+F127: pure fifth ordinary row with D=0 fails the compensated first output

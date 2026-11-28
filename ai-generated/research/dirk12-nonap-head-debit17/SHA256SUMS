@@ -1,0 +1,10 @@
+4ff031379883f081c0798dd949e615562f1959062718a6d3aae5c091b7fddb72  ai-generated/lean/RKCert/ReviewedNative/DIRK12NonAPHeadDebitSeventeenCore.lean
+24d606901ce07848302fd6a59473e7f66c26d8bcc21b5bd2fef5428205751ecf  ai-generated/research/dirk12-nonap-head-debit17/README.md
+d46635aa5bea176265a1c7dfe9f8b68a00ea7d4cf14488cbdcee0f5e02ca4c17  ai-generated/research/dirk12-nonap-head-debit17/construct-lower.py
+2d6f39e8e57babd0e0d5a8253ffcc6e698c62c5e37cb800cbde68689329111c1  ai-generated/research/dirk12-nonap-head-debit17/lean-versions.txt
+c63c1e9d682e164af1e09931dad20a4ebf4de34c25580bca7d95be46ca9d3629  ai-generated/research/dirk12-nonap-head-debit17/lower-construction.txt
+a8c0793d0b22182051d7c5024d2ac35b4a525cea654338c781c27541bdb3446a  ai-generated/research/dirk12-nonap-head-debit17/lower-rooted-checks.txt
+bca991da254c5465d4f6dbd90a0877d42ee7a4b28b2dd115805579de1cf6e6be  ai-generated/research/dirk12-nonap-head-debit17/lower-tableau.json
+72b35e40102cbd412bf4c5501c0d03eebe01f9b4bd01c12a66fd394f51d6318a  ai-generated/research/dirk12-nonap-head-debit17/replay.py
+69c0800d170ac44660bfcf5dc0d6d1911e7029170acc3de20c525fa2c9f7b755  ai-generated/research/dirk12-nonap-head-debit17/replay.txt
+9f082dd1b06e4e3c35a1b639a769b8f9c97a3101ac852f3736e6a43c5e5254bf  ai-generated/research/dirk12-nonap-head-debit17/verify-lower.py

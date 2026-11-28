@@ -1,0 +1,2 @@
+19-row literal, all six lower reverse actions, three whole merges, denominator 56464373306880000
+head -1/6 has score zero modulo 17

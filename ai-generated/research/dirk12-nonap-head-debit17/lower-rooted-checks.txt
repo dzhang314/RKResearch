@@ -1,0 +1,15 @@
+1 1 0
+2 1 0
+3 2 0
+4 4 0
+5 9 0
+6 20 0
+7 48 0
+8 115 0
+9 286 0
+10 719 0
+11 1842 0
+12 4766 1680
+all 3047 rooted conditions through eleven pass
+order-12 failures: 1680 first: ((), (), (), (), ((), (), (), (), (), ())) nonzero rational normalized defect: -213500417039227838130403784921254735409954851106208698858816227601058485966671/1418939596800
+unpaid part of common next-order defect divisor: 1

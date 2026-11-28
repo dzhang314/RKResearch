@@ -1,0 +1,24 @@
+right exact slope equations [(11, 6), (11, 10), (23, 20)]
+left exact slope equations [(8, 7), (10, 7), (9, 9)]
+b next remainder 5 60 0.0018646079988684505
+b next remainder 4 76 0.004169270992861129
+b next remainder 3 92 0.01015080999059137
+b next remainder 2 100 0.017989175001275726
+b next remainder 1 92 0.027376800993806683
+first exact residue zero remainder at b degrees 2 1 a degrees 92 elapsed 0.029881205991841853
+exact width field by homogeneous verification 92 92
+exact matrix 8.335903942002915
+exact monomial cofactor degrees [3, 3, 3, 3, 3] 11.022209097005543
+exact deflation evaluation at slope True 13.936700366000878
+exact deflation evaluation at slope True 16.831747556003393
+exact deflation evaluation at slope True 19.449530715995934
+exact deflation evaluation at slope True 22.229088369000237
+exact single linear cofactor-loss factor, distinct from every slope and D8
+s,z 53 21 eta guards [('D8', [48, 22]), ('L7 slope0', [3, 60]), ('L7 slope1', [38, 60]), ('R11 slope0', [22, 3]), ('R11 slope1', [48, 53]), ('L9 slope0', [10, 17]), ('L9 slope1', [25, 17])]
+paired slope polynomial gcds 1 1 1
+eta raw degree bound3 coefficients [3, 3, 3, 3, 3]
+eta raw physical first-pool mark 18 [(1, 2, x + 23), (1, 2, x + 55), (1, 2, x + 48), (1, 4, x + 52), (1, 2, x + 58), (6, 1, x^6 + 22*x^5 + 25*x^4 + 5*x^3 + 37*x^2 + 54*x + 17)]
+full-degree quotient after the four exact slope squares 6*x^10 + 38*x^9 + 22*x^8 + 50*x^7 + 20*x^6 + 24*x^5 + 42*x^4 + 35*x^3 + 8*x^2 + 40*x + 52 whole factor degrees [(1, 4), (6, 1)]
+complete sextic paid ordinary plateau failures 55*z^5 + 40*z^4 + 13*z^3 + 58*z^2 + 13*z + 34 42*z^5 + 25*z^4 + 35*z^3 + 25*z^2 + 2*z + 50
+complete linear residue: alternate cofactor [fmpz_mod(52, 61), fmpz_mod(21, 61), fmpz_mod(3, 61), fmpz_mod(25, 61), fmpz_mod(48, 61)] first-pool projectivity 45
+seconds 25.15938052200363

@@ -1,0 +1,20 @@
+Lean 4.34.1
+'DIRK11F331Portable.nodes' does not depend on any axioms
+'DIRK11F331Portable.scalar_through_11' does not depend on any axioms
+'DIRK11F331Portable.bush12' does not depend on any axioms
+'DIRK11F331Portable.def_inv' does not depend on any axioms
+Lean 4.35.0
+'DIRK11F331Portable.nodes' does not depend on any axioms
+'DIRK11F331Portable.scalar_through_11' does not depend on any axioms
+'DIRK11F331Portable.bush12' does not depend on any axioms
+'DIRK11F331Portable.def_inv' does not depend on any axioms
+Lean 4.36.0
+'DIRK11F331Portable.nodes' does not depend on any axioms
+'DIRK11F331Portable.scalar_through_11' does not depend on any axioms
+'DIRK11F331Portable.bush12' does not depend on any axioms
+'DIRK11F331Portable.def_inv' does not depend on any axioms
+Lean 4.37.0-rc1
+'DIRK11F331Portable.nodes' does not depend on any axioms
+'DIRK11F331Portable.scalar_through_11' does not depend on any axioms
+'DIRK11F331Portable.bush12' does not depend on any axioms
+'DIRK11F331Portable.def_inv' does not depend on any axioms

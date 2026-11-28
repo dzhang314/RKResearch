@@ -1,0 +1,3 @@
+split good place 331 209 ordinary quartic [327, 286, 53, 33] radau [157, 109]
+degree 360 place 331 [122, 1] row minors (0, 1, 2) (0, 1) (0, 1)
+a,p,r,s,remaining Gamma root = 53 289 322 134 319 second mark 0 K3 affine 0 Γ(a) 167 actual K(XV) second residual 0

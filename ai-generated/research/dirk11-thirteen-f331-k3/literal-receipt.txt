@@ -1,0 +1,3 @@
+F331 literal triangular tableau; diagonal [0, 89, 319, 36, 0, 102, 0, 57, 0, 293, 174, 304, 0]
+Independent rooted counts [1, 1, 2, 4, 9, 20, 48, 115, 286, 719, 1842] ; total 3047
+Order-12 star factorial-scaled defect 125 unit inverse 143

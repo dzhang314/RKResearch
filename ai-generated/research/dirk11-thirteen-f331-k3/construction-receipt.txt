@@ -1,0 +1,2 @@
+FULL EXACT F_P TABLEAU FOUND 331 (33, 286, 327) 1 157 109 (12, ((), (), (), (), (), (), (), (), (), (), ()), 125)
+literal finite-field scout pass: True

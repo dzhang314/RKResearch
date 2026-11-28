@@ -1,0 +1,3 @@
+'RKCert.ERK10MixedHiddenSquare.visibleCofactorReceipts' does not depend on any axioms
+'RKCert.ERK10MixedHiddenSquare.onlyMarkedSquareException' does not depend on any axioms
+'RKCert.ERK10MixedHiddenSquare.twoDistinctDirtScores' depends on axioms: [propext, Classical.choice, Quot.sound]

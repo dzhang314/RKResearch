@@ -1,0 +1,9 @@
+cofactor bidegrees [(29, 25), (29, 25), (29, 25), (29, 25), (29, 25)] three proportional shapes exact; two independent finite rank masks [(21, 18), (11, 10), (29, 25), (29, 24)]
+cofactor-live endpoint restrictions (19, 16) (18, 17)
+whole degree-preserving irreducibility modulus 23 (98, 84)
+endpoint weight numerators/denominators [(32, 28), (32, 28), (32, 28), (32, 27)]
+endpoint mass gate degrees (64, 56)
+whole bidegree-preserving endpoint mass irreducibility mod17 (64, 56)
+actual conditional terminal mark (67, 14, 60) data [0, 47, 50, 30, 8, 66, 57, 66] Jacobian 8 mass numerator 27 contents [27, 19]
+actual conditional terminal mark (71, 33, 38) data [0, 9, 51, 37, 27, 4, 54, 60] Jacobian 23 mass numerator 22 contents [7, 49]
+exact terminal branch replay; seconds 3.602

@@ -1,0 +1,86 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+      "rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "name": "mathlib",
+Lean CLI -j1 against existing pinned dependencies. Both independent imported typed audits passed.
+
+DIRK12RationalEighteenCompanionFlagData: compiled successfully
+
+DIRK12RationalEighteenCompanionFlagChecks: compiled successfully
+
+DIRK12RationalEighteenCompanionFlagActionsEarly: compiled successfully
+
+DIRK12RationalEighteenCompanionFlagActionsLate: compiled successfully
+
+DIRK12RationalEighteenCompanionFlagProducts: compiled successfully
+ai-generated/lean/RKCert/ReviewedNative/DIRK12RationalEighteenCompanionFlagProducts.lean:41:6: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+
+DIRK12RationalEighteenCompanionFlag: compiled successfully
+'RKResearch.Certified.DIRK12RationalEighteenCompanionFlag.rational_order12' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12RationalEighteenCompanionFlag.target_not_order13' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12RationalEighteenCompanionFlag.exists_exact_localization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+DIRK12EighteenPortfolioCuts: compiled successfully
+'RKResearch.Certified.DIRK12EighteenPortfolio.exists_exact_of_projected_scales' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+DIRK12EighteenPortfolio: compiled successfully
+ai-generated/lean/RKCert/ReviewedNative/DIRK12EighteenPortfolio.lean:44:8: warning: Overlapping instance parameters in `exists_exact_local`:
+
+⚠️ `[Nontrivial R]` and `[IsLocalRing R]` each imply `[Nontrivial R]`.
+💡️ Of these, `[Nontrivial R]` may be removed.
+
+Note: This linter can be disabled with `set_option linter.overlappingInstances false`
+'RKResearch.Certified.DIRK12EighteenPortfolio.exists_exact_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12EighteenPortfolio.exists_exact_clean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+DIRK12EighteenFiniteCharacteristic: compiled successfully
+'RKResearch.Certified.DIRK12EighteenPortfolio.exists_exact_positive_characteristic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+companion-native-audit: success
+@exists_exact_localization : ∀ {R : Type u_1} [inst : CommRing R] [Nontrivial R],
+  IsUnit ↑D → ∃ U w, U.IsLowerTriangular ∧ U 0 0 = 0 ∧ 60 * U 1 1 = 1 ∧ HasOrder 12 U w ∧ ¬HasOrder 13 U w
+'RKResearch.Certified.DIRK12RationalEighteenCompanionFlag.exists_exact_localization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.ScaledIntegerFlagReplay.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+RKResearch.Certified.DIRK12RationalEighteenCompanionFlag.D_literal :
+  D = 311089160643825286795484959255206423228595805244349872788827800924160679492487869030400
+
+portfolio-native-audit: success
+ai-generated/research/dirk12-eighteen-local-portfolio/portfolio-native-audit.lean:12:2: warning: Overlapping instance parameters in `_example`:
+
+⚠️ `[Nontrivial R]` and `[IsLocalRing R]` each imply `[Nontrivial R]`.
+💡️ Of these, `[Nontrivial R]` may be removed.
+
+Note: This linter can be disabled with `set_option linter.overlappingInstances false`
+@exists_exact_local : ∀ {R : Type u_1} [inst : CommRing R] [Nontrivial R] [IsLocalRing R],
+  IsUnit ↑(Nat.factorial 12) → WidthEighteen R
+@exists_exact_clean : ∀ {R : Type u_1} [inst : CommRing R] [Nontrivial R],
+  IsUnit ↑(Nat.factorial 12) → (∀ (x : R), ∃ e w, e * e = e ∧ IsUnit w ∧ x = e + w) → WidthEighteen R
+@exists_exact_positive_characteristic : ∀ {R : Type u_1} [inst : CommRing R] [Nontrivial R] {p : ℕ} [CharP R p],
+  p ≠ 0 → IsUnit ↑(Nat.factorial 12) → WidthEighteen R
+'RKResearch.Certified.DIRK12EighteenPortfolio.exists_exact_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12EighteenPortfolio.exists_exact_clean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12EighteenPortfolio.exists_exact_positive_characteristic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -90,3 +90,8 @@ for the independent rooted check and
 The first tableau has a separate native Lean certificate;
 the second literal and this coverage proof are exact arithmetic
 and mathematics, not a claim of a native certificate for the portfolio.
+
+The [native proof of the full portfolio](NATIVE.md) checks the second literal
+and the clean, local, and positive-characteristic theorems on pinned
+Lean/Mathlib 4.36.0. The after-extension faithfully flat observation remains
+a separate mathematical statement.

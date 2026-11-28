@@ -1,0 +1,5 @@
+star exact C0/C1 gcd gamma; full raw35, true gamma/early/clock guard factors, residual19
+star full gamma factors [2, 7, 10] ; 12 complete degree-six s fields excluded by the genuine missing cubic and literal fifth cubics
+arithmetic exact C0/C1 gcd gamma; full raw35, true gamma/early/clock guard factors, residual19
+arithmetic full gamma factors [1, 4, 14] ; 9 complete degree-six s fields excluded by the genuine missing cubic and literal fifth cubics
+Actual silent eighth, neither literal Gauss, actual lost tail amplitude coefficient excluded (0.705s).

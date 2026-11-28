@@ -1,0 +1,9 @@
+6e7d1e9713019719d0c4301f71e1b73a9c5d0f869a703bfa0e792532478c9d32  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-affine-coprime-quintic-silent8-tail-slope-closed/README.md
+a6adc31918790b8f6ecf586c1326cc34acb7de0ef8c10691909aca3dff28b9de  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-affine-coprime-quintic-silent8-tail-slope-closed/actual_fifth.py
+0a2394ef7e0555bd2e3445f4c3256c2f6ee58b35f7ac100f4c70964610941748  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-affine-coprime-quintic-silent8-tail-slope-closed/check_tail_slope.py
+2fb1b4bfb008a3f34cddfc218a7067d863143bd056e49307af7556c28510918e  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-affine-coprime-quintic-silent8-tail-slope-closed/exact-replay.txt
+ecbe4032d225611105cd400bf2dc132eb4812d547f667d363bb864b2b90a2988  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-affine-coprime-quintic-silent8-tail-slope-closed/lean-4.36.0-replay.txt
+140d458882e1d75e7475cd90bb21b3880666814ccad17df0f5826c4806044549  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-affine-coprime-quintic-silent8-tail-slope-closed/s_cut.py
+7a9c4391d1ef1d971acafd9c0cc96bc5dab624a2cf00dde71b686ededd0209e1  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-affine-coprime-quintic-silent8-tail-slope-closed/tail_project.py
+8aad45214c267499b011775cb4787d57f0f372acd86e2642ca8e6c4291fdd241  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-affine-coprime-quintic-silent8-tail-slope-closed/tail_slope_model.py
+5e4a4b177fd68ccf4433bb0519542a8aaa78cc5ef431bdeb22bf6f2cab9101be  ai-generated/lean/RKCert/ReviewedNative/SDIRK8AffineQuinticSilentEightLostTailSlope.lean

@@ -32,6 +32,8 @@ The folded next-order bush value depends only on the clocks and scores. It retai
 
 If a nonzero ring $R$ has positive characteristic $N$ and 12! is a unit, then $N$ is relatively prime to 12!. Factor $N$ into prime powers. On a factor whose prime does not divide $D$, use the rational witness by inverting $D$ there. On a factor at one of the five exceptional primes, use the above lift. Assemble all coefficients entry by entry using the Chinese remainder isomorphism for $\mathbb Z/N\mathbb Z$. Every order-twelve equality holds in the product, and at least one next-order equality fails there. The canonical unital map $\mathbb Z/N\mathbb Z\to R$ is injective, by the definition of characteristic. The resulting tableau over $R$ has exact order twelve. In particular the argument does not infer a lift just from knowing a residue-field tableau.
 
+The [same two-residual charts over Henselian rings](HENSELIAN-COEFFICIENTS.md) also give 17 stages in noncomplete mixed characteristic and after a single faithfully flat étale coefficient extension.
+
 ## Reproduce
 
 Run the companion shell script from the repository root:

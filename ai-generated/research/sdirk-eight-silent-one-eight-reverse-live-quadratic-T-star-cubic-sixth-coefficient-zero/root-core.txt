@@ -1,0 +1,35 @@
+4.34.1
+'RKCert.Portable.SDIRK8StarCubicPairPencilCleared.lostSixthCoefficientFixesPairProductCleared' depends on axioms: [propext,
+ Quot.sound]
+'RKCert.Portable.SDIRK8StarCubicPairPencilCleared.actualPairQuadraticCoefficientsCleared' depends on axioms: [propext,
+ Quot.sound]
+'RKCert.Portable.SDIRK8StarCubicPairPencilCleared.twoCoefficientAdjugateCleared' depends on axioms: [propext,
+ Quot.sound]
+'RKCert.Portable.SDIRK8StarCubicPairPencilCleared.centeredPairPinsDiagonalCleared' depends on axioms: [propext]
+4.35.0
+'RKCert.Portable.SDIRK8StarCubicPairPencilCleared.lostSixthCoefficientFixesPairProductCleared' depends on axioms: [propext,
+ Quot.sound]
+'RKCert.Portable.SDIRK8StarCubicPairPencilCleared.actualPairQuadraticCoefficientsCleared' depends on axioms: [propext,
+ Quot.sound]
+'RKCert.Portable.SDIRK8StarCubicPairPencilCleared.twoCoefficientAdjugateCleared' depends on axioms: [propext,
+ Quot.sound]
+'RKCert.Portable.SDIRK8StarCubicPairPencilCleared.centeredPairPinsDiagonalCleared' depends on axioms: [propext]
+4.36.0
+'RKCert.Portable.SDIRK8StarCubicPairPencilCleared.lostSixthCoefficientFixesPairProductCleared' depends on axioms: [propext,
+ Quot.sound]
+'RKCert.Portable.SDIRK8StarCubicPairPencilCleared.actualPairQuadraticCoefficientsCleared' depends on axioms: [propext,
+ Quot.sound]
+'RKCert.Portable.SDIRK8StarCubicPairPencilCleared.twoCoefficientAdjugateCleared' depends on axioms: [propext,
+ Quot.sound]
+'RKCert.Portable.SDIRK8StarCubicPairPencilCleared.centeredPairPinsDiagonalCleared' depends on axioms: [propext]
+4.37.0-rc1
+'RKCert.Portable.SDIRK8StarCubicPairPencilCleared.lostSixthCoefficientFixesPairProductCleared' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Portable.SDIRK8StarCubicPairPencilCleared.actualPairQuadraticCoefficientsCleared' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Portable.SDIRK8StarCubicPairPencilCleared.twoCoefficientAdjugateCleared' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Portable.SDIRK8StarCubicPairPencilCleared.centeredPairPinsDiagonalCleared' depends on axioms: [propext]

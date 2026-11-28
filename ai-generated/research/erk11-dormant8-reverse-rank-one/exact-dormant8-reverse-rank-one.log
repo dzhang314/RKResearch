@@ -1,0 +1,7 @@
+cofactor bidegrees [(29, 25), (29, 25), (29, 25), (29, 25), (29, 25)] three proportional shapes exact; two independent finite rank masks [(21, 18), (11, 10), (29, 25), (29, 24)]
+cofactor-live endpoint restrictions (19, 16) (18, 17)
+whole degree-preserving irreducibility modulus 23 (98, 84)
+true reverse rank-one guard (37, 9, 7) ordinary [0, 9] forward square 17 reverse data [20, 33, 16, 23, 1, 32, 27, 25, 34, 0, 0]
+true reverse rank-one guard (29, 10, 14) ordinary [13, 0] forward square 21 reverse data [4, 6, 15, 11, 19, 21, 22, 15, 25, 0, 0]
+true reverse rank-one guard (47, 39, 22) ordinary [0, 0] forward square 38 reverse data [3, 15, 30, 46, 24, 43, 9, 18, 19, 0, 0]
+exact reverse rank-one replay; seconds 3.654

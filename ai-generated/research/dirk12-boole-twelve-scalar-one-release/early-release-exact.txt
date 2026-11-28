@@ -1,0 +1,2 @@
+early moving clock counters: [('base already exact', 4), ('fixed collision', 4128), ('live early candidate', 2114), ('nontrapezoidal third fails', 2170), ('paid first tap', 1), ('paid scalar', 0), ('zero scalar', 104)] raw free families 34
+distinct free families: 32

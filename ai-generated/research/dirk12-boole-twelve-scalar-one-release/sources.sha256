@@ -1,7 +1,12 @@
-deebcf5751a80a03ce61bf8512e54e10b903e6f25d1255b46ae1fbf8e5fb4e9f  ai-generated/research/dirk12-boole-twelve-scalar-one-release/README.md
+7866ba923d54959de0e49515fdaa41a6183d4c582aa9ecb20dd94257c72f97b2  ai-generated/research/dirk12-boole-twelve-scalar-one-release/README.md
 2d6c2c94f897f1421bfe5aa8913cf11ff243d3ff2e10876897fd16c57bd854fe  ai-generated/research/dirk12-boole-twelve-scalar-one-release/TOP-LINE.md
 a9d1775043fc1c5beafa908680543262f10772ee432cf12d91dd0a92d1653f6b  ai-generated/research/dirk12-boole-twelve-scalar-one-release/mesh_base.py
 2b0e3edbb1dc42f85bd840e8330e9d456c37221a07af2247255f511cc22b26db  ai-generated/research/dirk12-boole-twelve-scalar-one-release/one_release.py
 1ff4297d9b03e46dbd91faec69fca26e542d92500e55ce356d71d5c0936abec7  ai-generated/research/dirk12-boole-twelve-scalar-one-release/check_top_line.py
 c6a836b7814b82c9c5ad7aa1a8a0a34ce56619780f60469a4dc7408e17c0a9e8  ai-generated/research/dirk12-boole-twelve-scalar-one-release/exact.txt
 9571c06b01cb35cf6c50b095f4fed5c58efd37220b89c67fa20d42c28ffe26f7  ai-generated/research/dirk12-boole-twelve-scalar-one-release/top-line-exact.txt
+7c89d11d582d54209a9a4036090356bf7828ff802581c22f0edf2456e15927e6  ai-generated/research/dirk12-boole-twelve-scalar-one-release/EARLY-RELEASE.md
+a0d4d567d8cfd0deef7efb490d959840f2f9f74d7150a88f45909fc98103b085  ai-generated/research/dirk12-boole-twelve-scalar-one-release/early_release.py
+9c9c4350559cb9ef370cf9684af68f8bcc8b7a6ed57bd082ee0f0fccff288bec  ai-generated/research/dirk12-boole-twelve-scalar-one-release/early-release-exact.txt
+b9125ad35c66e50ddca33f51af3b12dc5ff2b1f494477a9cbfe55d08878d9f1c  ai-generated/research/dirk12-boole-twelve-scalar-one-release/free_release_mod13.py
+a6180ce40421f8bbef441f85b6c9e0a861a9a7a800f9719a0a0d447e811a7cbe  ai-generated/research/dirk12-boole-twelve-scalar-one-release/free-release-exact.txt

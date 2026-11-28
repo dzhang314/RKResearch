@@ -1,0 +1,12 @@
+trace h/u rank conditions (7, 3, 0) (11, 5, 0)
+primitive quotient degree (7, 8, 2)
+primitive quotient stripped degree (7, 6, 2)
+singleton U quotient stripped (21, 11, 4)
+exact fourth-S h/u factors: [((5, 3, 0), 1), ((37, 25, 0), 1)]
+good simple place; exact h-degree 62 p,h,u 19 14 13 u degrees 3 5 v graph 5
+good simple place; exact h-degree 103 p,h,u 19 1 16 u degrees 3 29 v graph 5
+good simple place; exact h-degree 7 p,h,u 13 3 11 u degrees 3 29 v graph 5
+exact h fibre 12 2 forces true guard zero: coprimality
+exact h fibre 3 4 forces true guard zero: C(u)
+exact h fibre 12 4 forces true guard zero: C(u)
+trace zero-slope and low regular (5,3) factor excluded over all characteristic-zero fields

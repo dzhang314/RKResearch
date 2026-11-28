@@ -1,0 +1,12 @@
+free central raw 0 genuine 0
+free central raw 0 genuine 0
+free central raw 0 genuine 0
+free central raw 0 genuine 0
+free central raw 0 genuine 0
+free central raw 0 genuine 0
+census central [10, 20, 0, 6, 0, 0]
+free noncentral raw 0 genuine 0
+free noncentral raw 0 genuine 0
+free noncentral raw 0 genuine 0
+free noncentral raw 0 genuine 0
+census noncentral [10, 16, 0, 4, 0, 0]

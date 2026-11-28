@@ -1,0 +1,6 @@
+cut determinant term count and c,R degrees 21 (6, 2, 0)
+exact test [basis2:basis3] (1, 0) terms 0
+exact test [basis2:basis3] (0, 1) terms 0
+exact test [basis2:basis3] (1, 1) terms 0
+exact test [basis2:basis3] (1, -1) terms 0
+first four weighted Jacobi moments exactly zero

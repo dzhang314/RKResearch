@@ -1,0 +1,19 @@
+import Init.Data.Rat.Lemmas
+
+/-! Portable arithmetic for one exact five-stage size-six port. Child-index
+    coverage of the small catalogue is checked by the separate full replay. -/
+namespace RKResearch.Certified.DIRK12FiveRowPurePort
+
+set_option maxRecDepth 8000
+set_option maxHeartbeats 0
+
+def rowsInt : List (List Int) :=
+  [[0,0,0,0,0],[294,294,0,0,0],[300,400,-140,0,0],
+   [231,1470,-1701,420,0],[110,5000,-5670,1400,0]]
+def oldMatrix : List (List Rat) := rowsInt.map fun r => r.map fun a => Rat.ofInt a/840
+def clock : List Rat := [0,7/10,2/3,1/2,1]
+def act (u : List Rat) : List Rat :=
+  oldMatrix.map fun r => (List.zipWith (· * ·) r u).foldl (· + ·) 0
+
+def productReads (f : List (List Rat)) (ix : List Nat) : List Rat :=
+  ix.foldl (fun u i => List.zipWith (· * ·) u (f[i]?.getD [])) [1,1,1,1,1]

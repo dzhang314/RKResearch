@@ -1,0 +1,6 @@
+early5.json D 840 row sums 0,7/10,2/3,1/2,1 all 85 actual rooted vectors, E rank [0, 0, 0, 1, 2, 3, 4]
+  next actual grade-seven unary-six-bush defect at original nonzero port: -11/3600
+  true cubic profile: 0,343/6000,49/810,49/1200,0
+early6.json D 430080 row sums 0,7/10,2/3,1/2,1,7/8 all 85 actual rooted vectors, E rank [0, 0, 0, 1, 2, 3, 5]
+  next actual grade-seven unary-six-bush defect at original nonzero port: -11/3600
+  true cubic profile: 0,343/6000,49/810,49/1200,0,-2401/15360

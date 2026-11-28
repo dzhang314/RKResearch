@@ -1,0 +1,6 @@
+Actual ordinary-DIRK row sums and C(2), all 85 exact rooted vectors: [1, 1, 2, 4, 9, 20, 48]
+Common denominators matrix/decoder: 40236134400 1155
+Ranks E through grade 7: [0, 0, 0, 1, 2, 3, 6]
+All 37 dense reads, both literal degree-five integrated copies, and actual grade-seven purity verified
+Full top band dim 4; independent rooted shapes: [((), (), (), (), (), ()), ((), (), (), ((), ())), (((), ()), ((), ())), (((), (), (), (), ()),)]
+Actual live size-seven residual on early nonzero port: -11/3600

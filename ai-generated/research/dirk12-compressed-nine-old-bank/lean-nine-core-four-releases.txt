@@ -1,0 +1,116 @@
+== Lean 4.34.1 ==
+'RKResearch.Certified.DIRK12CompressedNineOld.actual_row_sums' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12CompressedNineOld.actual_c2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.DIRK12CompressedNineOld.literal_monomial_left_inverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12CompressedNineOld.arbitrary_input_evaluates_at_pure_sites' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12CompressedNineOld.both_exact_causal_integrated_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12CompressedNineOld.both_actual_size_seven_ports' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12CompressedNineOld.old_size_six_purity_and_decode' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12CompressedNineOld.actual_top_polynomial_band' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12CompressedNineOld.actual_top_band_lower_rank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12CompressedNineOld.primitive_nonzero_at_early_port' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+== Lean 4.35.0 ==
+'RKResearch.Certified.DIRK12CompressedNineOld.actual_row_sums' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12CompressedNineOld.actual_c2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.DIRK12CompressedNineOld.literal_monomial_left_inverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12CompressedNineOld.arbitrary_input_evaluates_at_pure_sites' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12CompressedNineOld.both_exact_causal_integrated_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12CompressedNineOld.both_actual_size_seven_ports' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12CompressedNineOld.old_size_six_purity_and_decode' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12CompressedNineOld.actual_top_polynomial_band' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12CompressedNineOld.actual_top_band_lower_rank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12CompressedNineOld.primitive_nonzero_at_early_port' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+== Lean 4.36.0 ==
+'RKResearch.Certified.DIRK12CompressedNineOld.actual_row_sums' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12CompressedNineOld.actual_c2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.DIRK12CompressedNineOld.literal_monomial_left_inverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12CompressedNineOld.arbitrary_input_evaluates_at_pure_sites' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12CompressedNineOld.both_exact_causal_integrated_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12CompressedNineOld.both_actual_size_seven_ports' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12CompressedNineOld.old_size_six_purity_and_decode' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12CompressedNineOld.actual_top_polynomial_band' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12CompressedNineOld.actual_top_band_lower_rank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12CompressedNineOld.primitive_nonzero_at_early_port' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+== Lean 4.37.0-rc1 ==
+'RKResearch.Certified.DIRK12CompressedNineOld.actual_row_sums' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12CompressedNineOld.actual_c2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.DIRK12CompressedNineOld.literal_monomial_left_inverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12CompressedNineOld.arbitrary_input_evaluates_at_pure_sites' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12CompressedNineOld.both_exact_causal_integrated_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12CompressedNineOld.both_actual_size_seven_ports' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12CompressedNineOld.old_size_six_purity_and_decode' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12CompressedNineOld.actual_top_polynomial_band' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12CompressedNineOld.actual_top_band_lower_rank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12CompressedNineOld.primitive_nonzero_at_early_port' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

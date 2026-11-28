@@ -1,0 +1,17 @@
+f858e5e5d3c5f6953989f58a21bee63fb6adb28447cb13e6617a41f85658c098  ai-generated/lean/RKCert/ReviewedNative/ERK10OriginDyadicAnchors.lean
+cb7540ea25c7be54140c8c36094f2cdd25e619853fcb47b4ed8b404e5c8b27e1  ai-generated/lean/RKCert/ReviewedNative/ERK10OriginDyadicValOne.lean
+49aebe8b70b4186b06f4bd90c159e62549c6a12bad332143a52b8ce43fe7b307  ai-generated/research/erk10-fifteen-origin-dyadic-anchors/README.md
+98651cd42398d24ddc14287018cf76c2128258d29efdbdb08928a88ccdd0e6b2  ai-generated/research/erk10-fifteen-origin-dyadic-anchors/exact.txt
+3adc912113209a7392adb6c64b20fad51fc75bb85e0035cb09c9d6ab035b069e  ai-generated/research/erk10-fifteen-origin-dyadic-anchors/lean-4.34.1.log
+3adc912113209a7392adb6c64b20fad51fc75bb85e0035cb09c9d6ab035b069e  ai-generated/research/erk10-fifteen-origin-dyadic-anchors/lean-4.35.0.log
+3adc912113209a7392adb6c64b20fad51fc75bb85e0035cb09c9d6ab035b069e  ai-generated/research/erk10-fifteen-origin-dyadic-anchors/lean-4.36.0.log
+2a525855fa90e5f1615e0ca77b01f608f6af27a4ad9dc94539227eda2997347c  ai-generated/research/erk10-fifteen-origin-dyadic-anchors/lean-4.37.0-rc1.log
+1bd83e4ed19820058730b9ff3bbd008210090005a371f12e9dc76f7df9699a5b  ai-generated/research/erk10-fifteen-origin-dyadic-anchors/portable-template.txt
+e3f4b45559a9a1ff74e6a829cf380756672aed36bb5e31a9c2da82f4d9dd4d12  ai-generated/research/erk10-fifteen-origin-dyadic-anchors/replay.py
+6b6420f53f7234f295967a970c2a1123876ddb47bd21a984874d91a225e5de32  ai-generated/research/erk10-fifteen-origin-dyadic-anchors/val-one-exact.txt
+97b00ee0239265092557a20cfe838aeeb43b082484a8af0d4926e67596fa0f1c  ai-generated/research/erk10-fifteen-origin-dyadic-anchors/val-one-lean-4.34.1.log
+97b00ee0239265092557a20cfe838aeeb43b082484a8af0d4926e67596fa0f1c  ai-generated/research/erk10-fifteen-origin-dyadic-anchors/val-one-lean-4.35.0.log
+97b00ee0239265092557a20cfe838aeeb43b082484a8af0d4926e67596fa0f1c  ai-generated/research/erk10-fifteen-origin-dyadic-anchors/val-one-lean-4.36.0.log
+bd1b78377bf3b500136e04e04de82a9f5184f80d2a65b54e442c4ddda4fca42c  ai-generated/research/erk10-fifteen-origin-dyadic-anchors/val-one-lean-4.37.0-rc1.log
+5d6aa1fd8269ed28470305cf89c30b6ec97c999703a31e17e9bfd0e262550776  ai-generated/research/erk10-fifteen-origin-dyadic-anchors/val-one-template.txt
+77aa8ab34621fc12e31ad2ff169440c3921917297729833d99f53467a10def60  ai-generated/research/erk10-fifteen-origin-dyadic-anchors/val-one.py

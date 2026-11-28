@@ -1,0 +1,9 @@
+v2(c)=1 and even f: all polar roots, reverse Y→1/(2T) gives degree zero
+f pole, odd-root shift with mod8 c and mod4 1/f 2 0 parity masks 1 0 0 1
+f pole, odd-root shift with mod8 c and mod4 1/f 6 2 parity masks 1 0 0 1
+f pole residual refinement 2 4 all degree one (2, 3, 3, 2)
+f pole residual refinement 10 0 all degree one (2, 3, 3, 2)
+f pole residual refinement 6 6 all degree one (3, 2, 2, 3)
+f pole residual refinement 14 2 all degree one (3, 2, 2, 3)
+odd f with mismatched f and c/2 mod4 2 3 reverse Y shift has degree zero
+odd f with mismatched f and c/2 mod4 6 1 reverse Y shift has degree zero

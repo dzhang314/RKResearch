@@ -1,0 +1,8 @@
+v2(c)=3 f pole, odd, 2 mod4, or 0 mod8: unit constants after normalization
+v2(c)=3 remaining normalized masks by c mod64 and f mod32 [[1, 14, 1, 15], [15, 1, 14, 1], [1, 15, 1, 14], [14, 1, 15, 1]]
+all-odd outer roots, shift Y=1+2T 8 28 11 (1, 1, 1, 1)
+all-odd outer roots, shift Y=1+2T 24 4 12 (2, 2, 3, 3)
+all-odd outer roots, shift Y=1+2T 40 12 12 (2, 2, 3, 3)
+all-odd outer roots, shift Y=1+2T 56 20 11 (1, 1, 1, 1)
+odd c, f even/pole/1 mod4 excluded; f=3 mod4 gives Y²(Y+1)
+odd c, reciprocal R, normalize (Delta/c²) pole polynomial by 16: 4*t**2 + 4*t + 4*v**6 + 4*v**3 + 3 pointwise residue3

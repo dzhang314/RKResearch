@@ -1,0 +1,51 @@
+module
+
+public import RKCert.ReviewedNative.ERK10OriginTwoAdic
+
+@[expose] public section
+
+namespace RKCert.ERK10OriginDyadicAnchors
+open RKCert.ERK10OriginTwoAdic (sumN choose uniformCheck)
+set_option maxHeartbeats 0
+set_option maxRecDepth 20000
+
+def minors : Array (Array (Array Int)) := $M
+
+def a (j i l : Nat) : Int := ((minors.getD j #[]).getD i #[]).getD l 0
+
+/-- The actual coefficient of Z^j t^k u^l after the three translations.
+In the reciprocal f chart, reverse its homogeneous quadratic coefficients. -/
+def coefficient (c dc f df : Int) (rec : Bool) (y dy : Int) (j k l : Nat) : Int :=
+  dy^j * dc^k * df^l *
+    sumN (4-j) (fun q =>
+      ((choose (q+j) j : Nat):Int)*y^q *
+      sumN (9-k) (fun i =>
+        ((choose (i+k) k : Nat):Int)*c^i *
+        sumN (3-l) (fun s =>
+          ((choose (s+l) l : Nat):Int)*f^s *
+            a (q+j) (i+k) (if rec then 2-(s+l) else s+l))))
+
+/-- Certifies exact coefficient divisibility, then the four pointwise
+parity masks of the primitive four-component polynomial. -/
+def check (c dc f df : Int) (rec : Bool) (y dy : Int) (e : Nat)
+    (ms : Array Int) : Bool :=
+  let scale : Int := 2^e
+  let data := (List.range 4).map fun j =>
+    (List.range 9).map fun k =>
+      (List.range 3).map fun l => coefficient c dc f df rec y dy j k l
+  data.all (fun r => r.all (fun s => s.all fun n => decide (n%scale=0))) &&
+    (List.range 4).all fun i =>
+      decide (
+        sumN 4 (fun j => (2:Int)^j *
+          ((sumN 9 (fun k => (Int.ofNat (i/2))^k *
+            sumN 3 (fun l => (Int.ofNat (i%2))^l *
+              ((((data[j]?.getD [])[k]?.getD [])[l]?.getD 0)/scale))))%2))
+          = ms.getD i 0)
+
+theorem odd_anchor_no_pole_root_receipt : uniformCheck 1 2 true 4 3 = true :=
+  by decide +kernel
+#print axioms RKCert.ERK10OriginDyadicAnchors.odd_anchor_no_pole_root_receipt
+
+$CASES
+
+end RKCert.ERK10OriginDyadicAnchors

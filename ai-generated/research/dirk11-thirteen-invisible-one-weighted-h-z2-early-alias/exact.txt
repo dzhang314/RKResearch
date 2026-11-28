@@ -1,0 +1,45 @@
+Exact pre-fourth primitive/Hankel exclusion and degree55 clock projection: z^13 J4^3 D30, unique live r ratio
+103 pivot pre reconstruct
+103 pivot pre ordinary and foreign ghost guards
+103 pivot pre forward
+103 pivot pre all three heads before a
+103 pivot pre full forward A h contradiction
+103 pivot post reconstruct
+103 pivot post direct fifth
+103 pivot post ordinary and foreign ghost guards
+103 pivot post forward
+103 pivot post all three heads before a
+103 pivot post full forward A h contradiction
+103 old pre reconstruct
+103 old pre ordinary and foreign ghost guards
+103 old pre forward
+103 old pre all three heads before a
+103 old pre full forward A h contradiction
+103 old post reconstruct
+103 old post direct fifth
+103 old post ordinary and foreign ghost guards
+103 old post forward
+103 old post all three heads before a
+103 old post full forward A h contradiction
+113 pivot pre reconstruct
+113 pivot pre ordinary and foreign ghost guards
+113 pivot pre forward
+113 pivot pre all three heads before a
+113 pivot pre full forward A h contradiction
+113 pivot post reconstruct
+113 pivot post direct fifth
+113 pivot post ordinary and foreign ghost guards
+113 pivot post forward
+113 pivot post all three heads before a
+113 pivot post full forward A h contradiction
+113 old pre reconstruct
+113 old pre ordinary and foreign ghost guards
+113 old pre forward
+113 old pre all three heads before a
+113 old pre full forward A h contradiction
+113 old post reconstruct
+113 old post direct fifth
+113 old post ordinary and foreign ghost guards
+113 old post forward
+113 old post all three heads before a
+113 old post full forward A h contradiction

@@ -1,0 +1,11 @@
+cofactor bidegrees [(29, 25), (29, 25), (29, 25), (29, 25), (29, 25)] three proportional shapes exact; two independent finite rank masks [(21, 18), (11, 10), (29, 25), (29, 24)]
+cofactor-live endpoint restrictions (19, 16) (18, 17)
+whole degree-preserving irreducibility modulus 23 (98, 84)
+small active outer endpoint exact norm K=0 degree 546 degree bound 546 height bits 2749 CRT primes 46 modulus bits 2761 seconds 2.5018820759869413
+full simple small factor mode 3 (23, 10, 5) degrees (2, 2, 2, 82) guard removals [] whole gcd 1
+whole cubic exact b and z=1 saturation removes entire b-fibre
+full simple small factor mode 12 (37, 7, 30) degrees (3, 2, 2, 84) guard removals [1] whole gcd 1
+full simple small factor mode 12 (29, 19, 6) degrees (3, 2, 2, 84) guard removals [1] whole gcd 1
+full simple small factor mode 15 (17, 6, 6) degrees (3, 2, 2, 84) guard removals [1] whole gcd 1
+full simple small factor mode 12 (17, 12, 12) degrees (3, 2, 2, 80) guard removals [1] whole gcd 1
+whole degree321, p29 a28 b8 derivatives19,10 actual rho 22 both ordinary marks [8, 21] seconds 5.753917099995306

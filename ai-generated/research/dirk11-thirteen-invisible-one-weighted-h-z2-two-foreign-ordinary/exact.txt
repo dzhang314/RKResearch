@@ -1,0 +1,22 @@
+Cauchy factors, anchored cubic primitive and first-head coefficient normalize exactly
+Exact pre-fourth primitive/Hankel exclusion and degree55 clock projection: z^13 J4^3 D30, unique live r ratio
+F103: clock gate Psi(q)-(q-1) is a unit for both old, pivot, both complementary and the two endpoint roles
+F103: pure diagonal primitive unit for either complementary weighted clock
+F103: pure fourth with the full three-prefix shadow fails both first-driver equations.
+F103: if the shadow hole is fourth, a literal fifth before any live intervening event fails the compensated output.
+F103: pre fourth-head, foreign/foreign first two forward heads excluded
+F103: pre fourth-head, foreign/head first two forward heads excluded
+F103: pre fourth-head, head/foreign first two forward heads excluded
+F103: post fourth-head, foreign/foreign first two forward heads excluded
+F103: post fourth-head, foreign/head first two forward heads excluded
+F103: post fourth-head, head/foreign first two forward heads excluded
+F127: clock gate Psi(q)-(q-1) is a unit for both old, pivot, both complementary and the two endpoint roles
+F127: pure diagonal primitive unit for either complementary weighted clock
+F127: pure fourth with the full three-prefix shadow fails both first-driver equations.
+F127: if the shadow hole is fourth, a literal fifth before any live intervening event fails the compensated output.
+F127: pre fourth-head, foreign/foreign first two forward heads excluded
+F127: pre fourth-head, foreign/head first two forward heads excluded
+F127: pre fourth-head, head/foreign first two forward heads excluded
+F127: post fourth-head, foreign/foreign first two forward heads excluded
+F127: post fourth-head, foreign/head first two forward heads excluded
+F127: post fourth-head, head/foreign first two forward heads excluded

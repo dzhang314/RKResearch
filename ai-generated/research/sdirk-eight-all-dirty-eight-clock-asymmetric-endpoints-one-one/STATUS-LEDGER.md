@@ -1,0 +1,8 @@
+# 2026-11-28: the oriented D/S (1,1) visibility split
+
+Continue the [oriented D/S ledger](../sdirk-eight-all-dirty-eight-clock-asymmetric-endpoints-two-one/ORIENTATION-LEDGER.md) at the all-dirty, exactly-eight-clock strict SDIRK8 chart over characteristic-zero fields. Orient the D first, to \(a=-h\), and the S last, to \(b=h\). Both literal end triples contain one D. There are exactly two doubled labels \(a,d\); the question is which is the rear's only visible D.
+
+* **Visible \(a\)**: the repeated physical endpoint D pair is observed at both ends, so it really fixes \(B\lambda=-2L_4(a)/r_a\). This case is now fully excluded, both for a [true front star](FRONT-STAR-A.md) and [true front arithmetic](FRONT-ARITHMETIC-A.md), with all three genuine rear phases. Both proofs allow nonzero and zero leading coefficients of \(f=F/B\) or \(M\) and do not impose a fourth row.
+* **Visible \(d\)**: neither doubled label has both copies observed in the end triples, so there is **no** immediate known pair product to fix \(B\lambda\). This case is open here. The actual S graph data can first determine \(M,\lambda\) as functions of the geometric parameters, while the paid U/trace equations remain affine in unknown \(J=B\lambda\). For a true front star use the actual product \(U=w(2-w)\); a separate graph row is affine in \(U\), so its genuine slope-zero branch must be retained before regular substitution.
+
+At D/S, the counts (2,2), (1,2), and (2,1) are independently excluded as cited by the preceding ledger. (1,1) with the other D visible, (2,0) and (1,0) remain here. S/S and the separate nine-/ten-clock profiles are outside scope. There is no global stage-floor change.

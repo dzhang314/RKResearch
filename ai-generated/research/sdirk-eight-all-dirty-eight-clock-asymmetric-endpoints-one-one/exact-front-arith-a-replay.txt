@@ -1,0 +1,19 @@
+A2 additional true d-root projection 1657 common h degree 33
+rear phase A2 exact h factor 1 1 ('linear true guard remainder', 8, 13, 5, 'x + 8')
+rear phase A2 exact h factor 12 1 ('subresultant exact forbidden line', 11, 0, 17, 9, 'x + 1')
+rear phase A2 exact h factor 1 4 ('direct exact coefficient gcd', 1, [(8, 1)])
+rear phase A2 exact h factor 4 4 ('direct exact coefficient gcd', 1, [(8, 1)])
+A3 b-pivot loss: exact h degree 28 and alternate true place 17 11 10 minor 13
+rear phase A3 exact h factor 11 1 ('linear true guard remainder', 15, 11, 2, 'x + 10')
+rear phase A3 exact h factor 12 1 ('subresultant exact forbidden line', 11, 0, 17, 9, 'x + 1')
+rear phase A3 exact h factor 24 1 ('subresultant exact forbidden line', 10, 0, 17, 14, 'x + 10')
+large exact h factor 208 stable place 19 1 6 (7, 14) d-root gcd unit
+rear phase A3 exact h factor 28 2 ('subresultant exact forbidden line', 18, 0, 17, 11, 'x + 7')
+rear phase S exact h factor 8 1 ('linear true guard remainder', 15, 11, 6, 'x')
+rear phase S exact h factor 11 1 ('linear true guard remainder', 14, 11, 6, 'x')
+rear phase S exact h factor 12 1 ('subresultant exact forbidden line', 11, 0, 17, 9, 'x + 1')
+rear phase S exact h factor 18 1 ('subresultant exact forbidden line', 10, 0, 17, 2, 'x + 10')
+large exact h factor 149 stable place 29 12 2 (7, 15) d-root gcd unit
+rear phase S exact h factor 1 2 ('linear true guard remainder', 8, 11, 8, 'x + 3')
+rear phase S exact h factor 4 4 ('direct exact coefficient gcd', 1, [(8, 1)])
+all arithmetic-front D/S (1,1) with rear seeing the front endpoint excluded

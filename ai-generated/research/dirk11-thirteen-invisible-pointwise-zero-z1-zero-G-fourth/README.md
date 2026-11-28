@@ -1,5 +1,7 @@
 # Zero-G fourth first support forces a foreign first ghost
 
+> **Later result:** The [full fourth-first zero-G exclusion](../dirk11-thirteen-invisible-pointwise-zero-z1-zero-G-fourth-full/README.md) closes this subchart without a restriction on the head multiplier.
+
 **Result.** In the characteristic-zero normalized no-local/no-early
 pointwise-zero one-physical-dirty chart, suppose the fourth actual
 proper ordinary reverse weight is the first later live support and

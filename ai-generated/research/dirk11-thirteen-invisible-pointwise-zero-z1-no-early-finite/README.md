@@ -1,5 +1,7 @@
 # No-early one-dirty DIRK11: exact next-event constraints and two finite subcharts
 
+> **Later results:** Both finite subcharts are now closed: [an old-clock first ghost](../dirk11-thirteen-invisible-pointwise-zero-z1-old-first-alias-full/README.md) and [a fourth-first zero-G row](../dirk11-thirteen-invisible-pointwise-zero-z1-zero-G-fourth-full/README.md). The remaining normalized no-early chronologies are not covered by those proofs.
+
 **Results.** In the normalized characteristic-zero no-local-axis
 \(q=0,z=1\) no-early-ghost chart, at most two \(h\)-only
 physical ghosts can precede the first new fourth

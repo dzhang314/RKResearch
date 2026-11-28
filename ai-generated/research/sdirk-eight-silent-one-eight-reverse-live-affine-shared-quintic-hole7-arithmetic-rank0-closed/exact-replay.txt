@@ -1,0 +1,6 @@
+exact degree S / U 4 leading A,T,common 1 1 1
+exact s projection 6 = genuine anchor U2 times degree-loss locator H1 times regular Z3; specialized y degrees 1/1
+absolute gamma/rho degrees 8/24 complete at 1013 ; {('double leading loss', 2, 1): 3, ('double leading loss', 18, 1): 1, ('regular all rear cuts', 2, 1): 1, ('regular all rear cuts', 2, 2): 1, ('regular all rear cuts', 2, 3): 2, ('regular all rear cuts', 18, 1): 1, ('regular all rear cuts', 18, 2): 1}
+all four exact double leading-loss pairs full linear and gcd 1; all six regular fields full y quadratics,
+affine true sixth unit slope; ordinary star/arith and silent-eighth signed cuts all fail.
+Arithmetic-front actual seventh hole, early ab rank loss excluded (0.488s).

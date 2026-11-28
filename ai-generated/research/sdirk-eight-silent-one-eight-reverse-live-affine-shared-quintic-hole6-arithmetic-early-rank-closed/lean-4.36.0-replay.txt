@@ -1,0 +1,6 @@
+'RKCert.ReviewedNative.SDIRK8HoleSixArithmeticEarlyRankLoss.anchorNumerators' depends on axioms: [propext, Quot.sound]
+'RKCert.ReviewedNative.SDIRK8HoleSixArithmeticEarlyRankLoss.anchorUnit' depends on axioms: [propext, Quot.sound]
+'RKCert.ReviewedNative.SDIRK8HoleSixArithmeticEarlyRankLoss.secant' depends on axioms: [propext, Quot.sound]
+'RKCert.ReviewedNative.SDIRK8HoleSixArithmeticEarlyRankLoss.pairedRead' depends on axioms: [propext, Quot.sound]
+'RKCert.ReviewedNative.SDIRK8HoleSixArithmeticEarlyRankLoss.sixthMultiplierLoss' depends on axioms: [propext]
+'RKCert.ReviewedNative.SDIRK8HoleSixArithmeticEarlyRankLoss.linearProjection' depends on axioms: [propext]

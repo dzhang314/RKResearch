@@ -1,0 +1,20 @@
+opposite temporal laws raw/deflated [(58, 65), (68, 66)] [(48, 44), (58, 55)]
+right Q profile degrees [(33, 32), (34, 32), (34, 32), (34, 32), (34, 32)] right/left common scales (33, 32) (39, 34) moment common (1, 3) outer common (7, 14)
+mass ratio projection is identically zero? True
+rank-four right quartic drop norm degree 1386 CRT count 117 bound bits 6966 modulus bits 7021
+small q4 fiber (8, 1, None) exact local degrees (19, 31) guard removals [] whole unit at (19, 8) simple derivative 14 retained degrees (19, 31)
+small q4 fiber (8, 2, None) exact local degrees (20, 32) guard removals [1] whole unit at (17, 14) simple derivative 6 retained degrees (19, 32)
+small q4 fiber (12, 2, 12251250) exact local degrees (20, 32) guard removals [1] whole unit at (23, 20) simple derivative 20 retained degrees (19, 31)
+small q4 fiber (12, 2, 948062981250) exact local degrees (20, 32) guard removals [1] whole unit at (17, 6) simple derivative 7 retained degrees (19, 32)
+small q4 fiber (8, 4, None) exact local degrees (20, 32) guard removals [1, 1] whole unit at (19, 12) simple derivative 7 retained degrees (18, 32)
+small q4 fiber (12, 5, None) exact local degrees (20, 32) guard removals [1, 1] whole unit at (37, 7) simple derivative 30 retained degrees (18, 32)
+small q4 fiber (2, 9, None) exact local degrees (17, 29) guard removals [] whole unit at (17, 7) simple derivative 9 retained degrees (17, 29)
+small q4 fiber (2, 18, None) exact local degrees (20, 32) guard removals [1, 1, 1] whole unit at (19, 7) simple derivative 2 retained degrees (17, 32)
+small q4 fiber (8, 60, None) exact local degrees (20, 32) guard removals [1, 1, 1, 1, 1, 1] whole unit at (19, 13) simple derivative 4 retained degrees (14, 32)
+whole simple q4 fiber 20 23 20 5 derivatives 6 20
+q4 exact guard norm 6 degree 250 CRT count 22 bound bits 1267 modulus bits 1321
+whole simple q4 fiber 60 31 10 5 derivatives 13 15
+q4 exact guard norm 16 degree 694 CRT count 57 bound bits 3397 modulus bits 3421
+whole simple q4 fiber 468 53 26 23 derivatives 51 6
+degree 468 actual right shape, two oriented first pools, physical mismatch [[35, 28, 18, 33], [20, 22], [6, 1]] 15
+nonshared right shape-live Q has true degree four

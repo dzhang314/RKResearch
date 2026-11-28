@@ -1,0 +1,5 @@
+e504c9b6e9921a80df073b371fde237590d6481ebbcdcc054f18b561332f105b  ai-generated/research/erk10-fifteen-fixedq-29adic/lean-first-edges-sha256.txt
+916a7c369a01bc7de092b227aa4fe111f99cfe49dc5d1c9938167797f7c69fb9  ai-generated/research/erk10-fifteen-fixedq-29adic/lean-adjoint-moments-sha256.txt
+bc2e39838bcbf006e59a929cb221efe3a21ac4dfb39dbc4c18094d8b9ad7a1d1  ai-generated/research/erk10-fifteen-fixedq-29adic/lean-weighted-adjoint-sha256.txt
+ea4185b09bbf73912b094754b8af7b958d5a9b1eed5231186e5abab2862ce90d  ai-generated/research/erk10-fifteen-fixedq-29adic/lean-literal-order-sha256.txt
+696d03c0513731ca362b9d182610476db6f82836fe5df6dbb68d7c2bf004daae  ai-generated/research/erk10-fifteen-fixedq-29adic/lean-exact-29-powers-sha256.txt

@@ -1,0 +1,4 @@
+19bc36f477ccd83356ec00da7b0631e6d600287d3fd08c84e2f2bccbdcae510c  ai-generated/lean/RKCert/ReviewedNative/ERK10FixedQ29AdicAdjointHost.lean
+9ca47d0138526c38a62febdb2f5403b96d8d33f067130ff7af1b392917f51f57  ai-generated/lean/RKCert/ReviewedNative/ERK10FixedQ29AdicAdjointHigh.lean
+64a1708add296b2908504b90216bcbd150c04f953cbc6bb3797603f7b8a4e448  ai-generated/research/erk10-fifteen-fixedq-29adic/LEAN-LITERAL-ORDER.md
+e2237620d804b17b397cb2ea120f66bb4a03339c54ba560d5009bbda559f7a99  ai-generated/research/erk10-fifteen-fixedq-29adic/lean-literal-order-kernel-4.36.log

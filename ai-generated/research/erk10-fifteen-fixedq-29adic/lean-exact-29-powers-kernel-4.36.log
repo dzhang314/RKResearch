@@ -1,0 +1,16 @@
+== ERK10FixedQ29AdicExactLimit.lean (Lean 4.36.0, standalone) ==
+'RKResearch.Certified.ERK10FixedQ29Adic.Physical.exists_exact15_order10_of_simpleLift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.ERK10FixedQ29Adic.Physical.exists_fixedQ29Adic_exact15_order10' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.ERK10FixedQ29Adic.Physical.exists_fixedQ29Adic_compatible15_order10' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.ERK10FixedQ29Adic.Physical.exists_fixedQ29Power_exact15_order10' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.ERK10FixedQ29Adic.Physical.exists_exact15_order10_char29Pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

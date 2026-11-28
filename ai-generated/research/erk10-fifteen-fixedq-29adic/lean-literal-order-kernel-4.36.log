@@ -1,0 +1,23 @@
+== ERK10FixedQ29AdicAdjointHost.lean (Lean 4.36.0, standalone) ==
+'RKResearch.Certified.ERK10FixedQ29Adic.Physical.actual_forward_host_laws' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.ERK10FixedQ29Adic.Physical.actual_low_edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.ERK10FixedQ29Adic.Physical.actual_fourth_edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+== ERK10FixedQ29AdicAdjointHigh.lean (Lean 4.36.0, standalone) ==
+'RKResearch.Certified.ERK10FixedQ29Adic.Physical.actual_high_edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.ERK10FixedQ29Adic.Physical.actual_minimal_edges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.ERK10FixedQ29Adic.Physical.actual_exact10' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.ERK10FixedQ29Adic.Physical.actual_exact10_unit_bush' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

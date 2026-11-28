@@ -1,0 +1,64 @@
+== ERK10FixedQ29AdicAnn4Words.lean (Lean 4.36.0, standalone) ==
+'RKResearch.Certified.ERK10FixedQ29Adic.Physical.rawAnn4_iff_words_of_units' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.ERK10FixedQ29Adic.Physical.actual_ann4_iff_words' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.ERK10FixedQ29Adic.Physical.actual_ann4_tail_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+== ERK10FixedQ29AdicHostTail.lean (Lean 4.36.0, standalone) ==
+'RKResearch.Certified.ERK10FixedQ29Adic.Physical.actual_rawTransact_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.ERK10FixedQ29Adic.Physical.actual_host_tail_gaps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.ERK10FixedQ29Adic.Physical.actual_host_laws_of_ann4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+== ERK10FixedQ29AdicAdjointShape.lean (Lean 4.36.0, standalone) ==
+'RKResearch.Certified.ERK10FixedQ29Adic.Physical.wordAdjointShape2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.ERK10FixedQ29Adic.Physical.wordAdjointShape3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.ERK10FixedQ29Adic.Physical.wordAdjointShape5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+== ERK10FixedQ29AdicAdjointTailCoeff.lean (Lean 4.36.0, standalone) ==
+'RKResearch.Certified.ERK10FixedQ29Adic.Physical.adjoint_primitiveG' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.ERK10FixedQ29Adic.Physical.adjoint_outputGdefect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+== ERK10FixedQ29AdicAdjointTailShape.lean (Lean 4.36.0, standalone) ==
+'RKResearch.Certified.ERK10FixedQ29Adic.Physical.adjoint_primitiveG' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.ERK10FixedQ29Adic.Physical.wordAdjointShapeG' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.ERK10FixedQ29Adic.Physical.actualAdjointShape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+== ERK10FixedQ29AdicAdjointPair.lean (Lean 4.36.0, standalone) ==
+'RKResearch.Certified.ERK10FixedQ29Adic.Physical.rawPair_transpose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.ERK10FixedQ29Adic.Physical.actual_ann_iff_graded_words' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.ERK10FixedQ29Adic.Physical.actual_pair_transpose_word' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+== ERK10FixedQ29AdicAdjointStep.lean (Lean 4.36.0, standalone) ==
+'RKResearch.Certified.ERK10FixedQ29Adic.Physical.actual_rawTransact_ann' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.ERK10FixedQ29Adic.Physical.actual_forwardPowerGap_ann' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

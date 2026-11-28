@@ -1,0 +1,9 @@
+unfolded [((4, 7, 7), 320), ((10, 10, 10), 1264), ((10, 11, 11), 1436), ((8, 11, 11), 1235), ((8, 10, 10), 1053)]
+folded [((4, 7, 7), 180), ((10, 10, 10), 688), ((10, 11, 11), 777), ((8, 11, 10), 656), ((8, 10, 9), 561)]
+first folded projection decomposition checked
+simple place, factor degree 1 p and residue 997 4 stable unit gcd
+simple place, factor degree 3 p and residue 997 448 stable unit gcd
+simple place, factor degree 6 p and residue 1031 719 stable unit gcd
+simple place, factor degree 152 p and residue 1009 620 stable unit gcd
+simple place, factor degree 4 p and residue 997 913 stable unit gcd
+HH branches F!=0,C=0 and F*C*G!=0 excluded in characteristic zero

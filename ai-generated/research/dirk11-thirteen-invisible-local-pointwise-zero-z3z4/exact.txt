@@ -1,0 +1,7 @@
+Exact first-two primitive, perfect square and dirty/cofactor Vandermonde identities
+slot row (z,h-only,pure-extra,h-only at xi,distinct h-only outside xi) (3, 2, 1, 0, 2)
+slot row (z,h-only,pure-extra,h-only at xi,distinct h-only outside xi) (3, 3, 0, 0, 2)
+slot row (z,h-only,pure-extra,h-only at xi,distinct h-only outside xi) (3, 3, 0, 0, 3)
+slot row (z,h-only,pure-extra,h-only at xi,distinct h-only outside xi) (3, 3, 0, 1, 2)
+slot row (z,h-only,pure-extra,h-only at xi,distinct h-only outside xi) (4, 2, 0, 0, 2)
+Exact maximal dirty collision census complete (live h at xi only as an upper bound in enumeration)

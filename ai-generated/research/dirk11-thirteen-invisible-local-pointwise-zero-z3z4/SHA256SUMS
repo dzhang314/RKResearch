@@ -1,0 +1,5 @@
+ce4c20d5bd4acfbf67e7fc01ec24bdf7d77904c6f8ccfd9e8768de05e463d596  ai-generated/research/dirk11-thirteen-invisible-local-pointwise-zero-z3z4/README.md
+aadc847a89be88b501d5ed904c35b18e4ee397adb1d235f79657a3472ed4a509  ai-generated/research/dirk11-thirteen-invisible-local-pointwise-zero-z3z4/verify.py
+d9a201a31dd579095b052139946d8bcf2970595f6ba3a8c3330903121847e9ff  ai-generated/research/dirk11-thirteen-invisible-local-pointwise-zero-z3z4/exact.txt
+31c78ea668a0d84b285447b968cf47ac9e1982fbbadcc8b8448994411fa0b751  ai-generated/research/dirk11-thirteen-invisible-local-pointwise-zero-z3z4/lean-versions.txt
+1341bdcc4cb59b579f204be7325ec6a0e2c17c6f7ba14a19a30eaa6d796b6614  ai-generated/lean/RKCert/ReviewedNative/DIRK11PointwiseCubicPrimitive.lean

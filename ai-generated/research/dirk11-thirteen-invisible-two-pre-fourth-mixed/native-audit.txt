@@ -1,0 +1,52 @@
+=== Lean 4.34.1 ===
+'RKResearch.DIRK11TwoPreFourthMixed.second_forward_ghost_cleared' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK11TwoPreFourthMixed.marked_ratio_cleared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11TwoPreFourthMixed.ordered_cross_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11TwoPreFourthMixed.quartic_without_carrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11TwoPreFourthMixed.cubic_head_cleared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11TwoPreFourthMixed.cubic_head_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11TwoPreFourthMixed.second_forward_diagonal_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK11TwoPreFourthMixed.affine_head_slope_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== Lean 4.35.0 ===
+'RKResearch.DIRK11TwoPreFourthMixed.second_forward_ghost_cleared' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK11TwoPreFourthMixed.marked_ratio_cleared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11TwoPreFourthMixed.ordered_cross_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11TwoPreFourthMixed.quartic_without_carrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11TwoPreFourthMixed.cubic_head_cleared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11TwoPreFourthMixed.cubic_head_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11TwoPreFourthMixed.second_forward_diagonal_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK11TwoPreFourthMixed.affine_head_slope_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== Lean 4.36.0 ===
+'RKResearch.DIRK11TwoPreFourthMixed.second_forward_ghost_cleared' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK11TwoPreFourthMixed.marked_ratio_cleared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11TwoPreFourthMixed.ordered_cross_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11TwoPreFourthMixed.quartic_without_carrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11TwoPreFourthMixed.cubic_head_cleared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11TwoPreFourthMixed.cubic_head_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11TwoPreFourthMixed.second_forward_diagonal_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK11TwoPreFourthMixed.affine_head_slope_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== Lean 4.37.0-rc1 ===
+'RKResearch.DIRK11TwoPreFourthMixed.second_forward_ghost_cleared' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK11TwoPreFourthMixed.marked_ratio_cleared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11TwoPreFourthMixed.ordered_cross_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11TwoPreFourthMixed.quartic_without_carrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11TwoPreFourthMixed.cubic_head_cleared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11TwoPreFourthMixed.cubic_head_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11TwoPreFourthMixed.second_forward_diagonal_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK11TwoPreFourthMixed.affine_head_slope_factor' depends on axioms: [propext, Classical.choice, Quot.sound]

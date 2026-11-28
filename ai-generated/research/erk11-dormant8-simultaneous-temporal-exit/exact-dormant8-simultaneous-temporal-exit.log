@@ -1,0 +1,8 @@
+cofactor bidegrees [(29, 25), (29, 25), (29, 25), (29, 25), (29, 25)] three proportional shapes exact; two independent finite rank masks [(21, 18), (11, 10), (29, 25), (29, 24)]
+cofactor-live endpoint restrictions (19, 16) (18, 17)
+whole degree-preserving irreducibility modulus 23 (98, 84)
+rational Jacobi Gram positive principal minors ['1/6', '1/720', '1/1512000', '1/53343360000']
+new Jacobi guards [(4, 4), (12, 8), (8, 12)] norms [80, 80] gcd [(60, 1)]
+exact H factors removed [1,1,1]; whole small remaining fibre unit, true b degree 18
+whole F186 place p29 a2 b14; b degree 10 unique root with derivatives 13,20
+actual F9,F10,F*10,kappa,tL,tR,s,z,rho [1, 12, 8, 20, 4, 21, 6, 4, 12] no-shape-denominator quadratics ['19*x^2 + 6*x + 2', '17*x^2 + 5*x + 17'] whole shape gcd 1 seconds 5.123180794995278

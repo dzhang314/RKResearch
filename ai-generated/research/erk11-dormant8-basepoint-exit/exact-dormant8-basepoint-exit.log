@@ -1,0 +1,20 @@
+cofactor bidegrees [(29, 25), (29, 25), (29, 25), (29, 25), (29, 25)] three proportional shapes exact; two independent finite rank masks [(21, 18), (11, 10), (29, 25), (29, 24)]
+cofactor-live endpoint restrictions (19, 16) (18, 17)
+whole degree-preserving irreducibility modulus 23 (98, 84)
+complete basepoint projection degree 605 factor degree/multiplicity [(1, 12), (4, 1), (4, 2), (8, 25), (12, 2), (36, 1), (57, 1), (264, 1)]
+actual full small width field 4 (23, 4, 18) true anchor degrees 15 15 guard removals [] whole residue gcd 1
+actual full small width field 8 (17, 8, 16) true anchor degrees 16 11 guard removals [1, 1, 1, 1, 1] whole residue gcd 1
+actual full small width field 12 (23, 8, 20) true anchor degrees 16 15 guard removals [1] whole residue gcd 1
+full width unit gcd from additional Q coordinates 4 19 16 0 14 [17]
+full width unit gcd from additional Q coordinates 264 17 3 14 7 [0, 3]
+degree36 complete simple branch forces exact left derivative slope zero
+right exact slope equations [(11, 6), (11, 10), (23, 20)]
+left exact slope equations [(8, 7), (10, 7), (9, 9)]
+b next remainder 5 60 0.002097496995702386
+b next remainder 4 76 0.005023704987252131
+b next remainder 3 92 0.012034005994792096
+b next remainder 2 100 0.021548792996327393
+b next remainder 1 92 0.028802865999750793
+first exact residue zero remainder at b degrees 2 1 a degrees 92 elapsed 0.0315460479905596
+degree57 complete simple branch is the prohibited old right initial-slope width
+seconds 12.04903842099884

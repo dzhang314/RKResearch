@@ -1,0 +1,7 @@
+@exists_exact_factorial : ∀ {R : Type u_1} [inst : CommRing R] [Nontrivial R],
+  IsUnit ↑(Nat.factorial 12) →
+    ∃ U w, U.IsLowerTriangular ∧ U 0 0 = 0 ∧ 60 * U 1 1 = 1 ∧ HasOrder 12 U w ∧ ¬HasOrder 13 U w
+'RKResearch.Certified.DIRK12FactorialNineteenFlag.exists_exact_factorial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.ScaledIntegerFlagReplay.transport' depends on axioms: [propext, Classical.choice, Quot.sound]

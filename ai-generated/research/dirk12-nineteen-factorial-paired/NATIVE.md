@@ -28,7 +28,7 @@ test or an enumeration trusted by Lean.
 For order 13 the witness uses the 13-node bush and the mixed Butcher
 product of the 3- and 10-node bushes. For either tree \(t\), write
 \[
-E(t)=t!\,(D\mathbf b)\mathbin{\cdot}\boldsymbol\Phi(t;DA)-D^{13}.
+E(t)=t!\,(D\mathbf b)\mathbin{\cdot}\mathbf{\Phi}_t(DA)-D^{13}.
 \]
 The kernel checks
 \[
@@ -47,7 +47,8 @@ packet also reports a different pair, the bush and the tall tree.
 From this directory, use \(\mathtt{bash\ replay\mbox{-}native.sh}\) to
 regenerate and compare the literal data, build the listed modules in
 dependency order (the generic transport is the one used at width 20),
-and run the typed audit. Verified with Lean **4.36.0** and Mathlib
+and run the [typed import audit](native-type-audit-4.36.0.txt). The separate
+import passed on rebuilt native modules. Verified with Lean **4.36.0** and Mathlib
 \(\mathtt{fc4f59e577feb1a4956671bc04ac18aaaf8cd842}\). The concrete
 Mathlib-dependent certificate has not been tested on the other releases.
 The audited theorem uses only \(\mathtt{propext}\),

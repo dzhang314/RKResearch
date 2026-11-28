@@ -1,0 +1,5 @@
+'RKCert.Research.SDIRKEightAllDirtyEightClockFZeroSSS.affine_pair_elimination' depends on axioms: [propext]
+'RKCert.Research.SDIRKEightAllDirtyEightClockFZeroSSS.fourth_double_elimination' depends on axioms: [propext,
+ Quot.sound]
+'RKCert.Research.SDIRKEightAllDirtyEightClockFZeroSSS.trace_double_cancellation' depends on axioms: [propext,
+ Quot.sound]

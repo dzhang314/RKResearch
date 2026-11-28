@@ -1,0 +1,44 @@
+cofactor bidegrees [(29, 25), (29, 25), (29, 25), (29, 25), (29, 25)] three proportional shapes exact; two independent finite rank masks [(21, 18), (11, 10), (29, 25), (29, 24)]
+cofactor-live endpoint restrictions (19, 16) (18, 17)
+whole degree-preserving irreducibility modulus 23 (98, 84)
+HALF raw [(57, 43), (53, 44)]
+HALF anchors [((32, 25), [(0, (1, 0)), (0, (1, 0)), (7, (2, 2)), (9, (3, 2)), (19, (8, 7)), (20, (10, 7))]), ((29, 26), [(0, (1, 0)), (0, (1, 0)), (1, (0, 1)), (1, (0, 1)), (16, (11, 6)), (17, (11, 10))])]
+HALF chord 0 [(33, 25), (33, 25)] (1, 0) (85, 66)
+HALF chord 1 [(29, 27), (29, 27)] (0, 3) (76, 73)
+HALF chord Π [((80, 68), [], 4176), ((80, 68), [], 4052)]
+reusing exact projection factor fixture 0 b40ab92416b7ad3fbc1ff2f4d7be3dc9894bea72f2d576b23e0de3732e12bf3f
+complete exact calibrated-half inventory left [(1, 9, -1/2), (1, 223, 0), (8, 168, 0), (11, 2, -71/14), (11, 2, -1403/330), (12, 3, -1442/275), (12, 3, -1244/275), (12, 12, 0), (15, 3, 0), (57, 10, 0), (1644, 1, 0)]
+whole opposite-root small factor 11 (17, 10, 4) exact/residue degrees [25, 68] [24, 68] removed [1] gcd unit
+whole opposite-root small factor 11 (41, 36, 32) exact/residue degrees [24, 66] [24, 66] removed [] gcd unit
+whole opposite-root small factor 12 (29, 19, 6) exact/residue degrees [25, 68] [24, 68] removed [1] gcd unit
+whole opposite-root small factor 12 (37, 7, 30) exact/residue degrees [25, 68] [24, 68] removed [1] gcd unit
+whole opposite-root small factor 15 (37, 8, 8) exact/residue degrees [25, 68] [24, 68] removed [1] gcd unit
+whole opposite-root small factor 12 (23, 20, 20) exact/residue degrees [25, 68] [23, 66] removed [1, 1] gcd unit
+whole opposite-root small factor 8 (19, 13, 4) exact/residue degrees [25, 68] [17, 68] removed [1, 1, 1, 1, 1, 1, 1, 1] gcd unit
+small active outer endpoint exact norm carrier half doubled r0 (0, 0) degree 474 degree bound 492 height bits 2163 CRT primes 37 modulus bits 2221 seconds 0.531615881001926
+small active outer endpoint exact norm carrier half doubled r0 (0, 1) degree 470 degree bound 480 height bits 2139 CRT primes 36 modulus bits 2161 seconds 0.5355277740018209
+whole doubled forbidden r0 0 (17, 6, 4) full b degrees (25, 68, 6, 24) F prime r0 prime A prime A second (16, 11, 0, 6) aux exact degrees [474, 470]
+complete regular half-clock field 0 1644 (83, 6, 12) (80, 20) b degrees 25 68 Q [78, 73, 37, 19, 5] ordinary rows [[11, 20, 8, 73, 65, 12, 42, 55], [73, 75, 73, 37, 42, 67, 79, 22]] actual clocks, mass, eta, scales and determinant [39, 77, 73, 21, 67, 75, 22, 78, 30]
+reusing exact projection factor fixture 1 988bd95526e1594aa037c254ebe93bcf8f8cc76d6795ccf8160ab1bd3cee91be
+complete exact calibrated-half inventory right [(1, 168, 0), (2, 1, 0), (3, 1, 0), (4, 2, 0), (8, 168, 0), (9, 1, 0), (11, 1, 0), (11, 4, 0), (12, 2, -1442/275), (12, 2, -1244/275), (12, 10, 0), (15, 1, 0), (15, 2, 0), (18, 1, 0), (36, 1, 0), (57, 10, 0), (1548, 1, 0)]
+whole opposite-root small factor 2 (19, 7, 2) exact/residue degrees [26, 68] [25, 68] removed [1] gcd unit
+whole opposite-root small factor 3 (23, 14, 20) exact/residue degrees [26, 68] [25, 68] removed [1] gcd unit
+whole opposite-root small factor 9 (17, 11, 3) exact/residue degrees [26, 68] [25, 68] removed [1] gcd unit
+whole opposite-root small factor 11 (47, 3, 3) exact/residue degrees [26, 68] [25, 67] removed [1] gcd unit
+whole opposite-root small factor 15 (31, 20, 19) exact/residue degrees [26, 68] [25, 68] removed [1] gcd unit
+whole opposite-root small factor 4 (23, 4, 18) exact/residue degrees [25, 66] [25, 66] removed [] gcd unit
+whole opposite-root small factor 12 (29, 19, 6) exact/residue degrees [26, 68] [25, 68] removed [1] gcd unit
+whole opposite-root small factor 12 (37, 7, 30) exact/residue degrees [26, 68] [25, 68] removed [1] gcd unit
+whole opposite-root small factor 15 (23, 18, 21) exact/residue degrees [26, 68] [25, 68] removed [1] gcd unit
+whole opposite-root small factor 11 (41, 36, 32) exact/residue degrees [25, 65] [25, 65] removed [] gcd unit
+whole opposite-root small factor 12 (23, 8, 20) exact/residue degrees [26, 68] [24, 68] removed [1, 1] gcd unit
+whole opposite-root small factor 8 (17, 8, 16) exact/residue degrees [26, 68] [18, 67] removed [1, 1, 1, 1, 1, 1, 1, 1] gcd unit
+small active outer endpoint exact norm carrier half right auxiliary 18 degree 529 degree bound 547 height bits 2816 CRT primes 47 modulus bits 2821 seconds 0.9563100789964665
+whole right exact auxiliary slope 18 529 (59, 54, 38) (16, 39) (26, 68, 9)
+small active outer endpoint exact norm carrier half right auxiliary 36 degree 613 degree bound 625 height bits 2969 CRT primes 50 modulus bits 3001 seconds 1.3072479129914427
+whole right exact auxiliary slope 36 613 (17, 16, 3) (8, 1) (26, 68, 9)
+small active outer endpoint exact norm carrier half doubled r0 (1, 0) degree 468 degree bound 486 height bits 2203 CRT primes 37 modulus bits 2221 seconds 0.5440090009942651
+small active outer endpoint exact norm carrier half doubled r0 (1, 1) degree 464 degree bound 474 height bits 2179 CRT primes 37 modulus bits 2221 seconds 0.5530445119948126
+whole doubled forbidden r0 1 (17, 6, 4) full b degrees (26, 68, 6, 25) F prime r0 prime A prime A second (16, 11, 0, 15) aux exact degrees [468, 464]
+complete regular half-clock field 1 1548 (41, 19, 20) (15, 27) b degrees 26 68 Q [35, 27, 34, 10, 16] ordinary rows [[10, 36, 28, 29, 26, 21, 2, 22], [39, 23, 22, 31, 31, 2, 15, 28]] actual clocks, mass, eta, scales and determinant [32, 30, 40, 27, 1, 40, 36, 20, 25]
+calibrated carrier clock exits both seconds 30.069

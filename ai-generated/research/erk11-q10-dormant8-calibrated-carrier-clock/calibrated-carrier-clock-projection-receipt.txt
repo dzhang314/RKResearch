@@ -1,0 +1,10 @@
+Recorded results of the two executed exact projection/factorization components before final replay assembly.
+Both independently compared decimal modulus 1152921504606847009 against the FLINT multivariate resultant, then bounded CRT reconstruction and exact factorization completed.
+left degree 4095 bound 4176 height bits 20522 CRT primes 343 modulus bits 20581 CRT elapsed 214.08418051199988 s
+left degree/multiplicity (1,223), (1,9), (8,168), (11,2), (11,2), (12,3), (12,3), (12,12), (15,3), (57,10), (1644,1)
+left exact compressed external fixture SHA256 b40ab92416b7ad3fbc1ff2f4d7be3dc9894bea72f2d576b23e0de3732e12bf3f
+right degree 3974 bound 4052 height bits 20858 CRT primes 348 modulus bits 20881 CRT elapsed 191.16377978399396 s
+right degree/multiplicity (1,168), (2,1), (3,1), (4,2), (8,168), (9,1), (11,1), (11,4), (12,2), (12,2), (12,10), (15,1), (15,2), (18,1), (36,1), (57,10), (1548,1)
+right exact compressed external fixture SHA256 988bd95526e1594aa037c254ebe93bcf8f8cc76d6795ccf8160ab1bd3cee91be
+The assembled replay with these digest-checked projections verified the complete later exact field inventory, saturation, doubled/simple auxiliary transfers and regular ordinary residues for both sides in 30.069 s, in the adjacent replay log.
+Default standalone replay does not read or need these fixtures.

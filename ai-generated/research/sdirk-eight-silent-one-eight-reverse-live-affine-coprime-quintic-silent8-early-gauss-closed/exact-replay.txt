@@ -1,0 +1,18 @@
+exact simpler cofactor T^2 ell4 for both affine and quadratic T
+star 2 u-silent tail slopes (1, 0) (2, 0) true D after nonpole factor (5, 4) raw r projection degree 23 resultant secs 0.2840868799976306
+star 2 potential exact r guards A B Sr Sx/(r−x) degrees [1, 2, 7, 1]
+star 2 guard removal exponents [3, 1, 1, 3] residue r degree 10
+star 2 all three complete Gauss fields, full r23 / guarded r10; all 8 r and actual fourth fibers pass the actual fifth triple gcd
+star 3 u-silent tail slopes (1, 0) (2, 0) true D after nonpole factor (5, 4) raw r projection degree 23 resultant secs 0.2380225130036706
+star 3 potential exact r guards A B Sr Sx/(r−x) degrees [1, 2, 7, 1]
+star 3 guard removal exponents [3, 1, 1, 3] residue r degree 10
+star 3 all three complete Gauss fields, full r23 / guarded r10; all 6 r and actual fourth fibers pass the actual fifth triple gcd
+arithmetic 2 u-silent tail slopes (1, 0) (2, 0) true D after nonpole factor (5, 4) raw r projection degree 23 resultant secs 0.27657626700238325
+arithmetic 2 potential exact r guards A B Sr Sx/(r−x) degrees [1, 2, 7, 1]
+arithmetic 2 guard removal exponents [3, 1, 1, 3] residue r degree 10
+arithmetic 2 all three complete Gauss fields, full r23 / guarded r10; all 9 r and actual fourth fibers pass the actual fifth triple gcd
+arithmetic 3 u-silent tail slopes (1, 0) (2, 0) true D after nonpole factor (5, 4) raw r projection degree 23 resultant secs 0.3520642020012019
+arithmetic 3 potential exact r guards A B Sr Sx/(r−x) degrees [1, 2, 7, 1]
+arithmetic 3 guard removal exponents [3, 1, 1, 3] residue r degree 10
+arithmetic 3 all three complete Gauss fields, full r23 / guarded r10; all 6 r and actual fourth fibers pass the actual fifth triple gcd
+All four true silent8 one-early-Gauss fronts/slots excluded; 29 complete r/actual-fourth fibers; elapsed 3.867s

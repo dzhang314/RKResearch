@@ -1,0 +1,7 @@
+'RKCert.ERK10F13MixedOpeningScalars.six_prefix_determinants3' depends on axioms: [propext]
+'RKCert.ERK10F13MixedOpeningScalars.six_prefix_determinants4' depends on axioms: [propext]
+'RKCert.ERK10F13MixedOpeningScalars.six_prefix_determinants7' depends on axioms: [propext]
+'RKCert.ERK10F13MixedOpeningScalars.six_prefix_determinants10' depends on axioms: [propext]
+'RKCert.ERK10F13MixedOpeningScalars.six_prefix_determinants11' depends on axioms: [propext]
+'RKCert.ERK10F13MixedOpeningScalars.seven_pure_live_square_receipts' does not depend on any axioms
+'RKCert.ERK10F13MixedOpeningScalars.seven_leak_cofactor_units' depends on axioms: [propext]

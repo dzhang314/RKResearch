@@ -1,0 +1,14 @@
+rational Jacobi Gram positive principal minors ['1/6', '1/720', '1/1512000', '1/53343360000']
+new Jacobi guards [(4, 4), (12, 8), (8, 12)] norms [80, 80] gcd [(60, 1)]
+exact inverse-Gram Jacobi identity and shared degree-60 width ingress
+raw polynomial geometry (30, 25) (48, 38) seconds 0.034994879009900615
+live-deflated widths (21, 18) (38, 31) seconds 0.041135286999633536
+exact marker factors [((21, 18), 1)]
+gcd (0, 0)
+remainder (35, 31) seconds 0.05075687900534831
+raw polynomial geometry (30, 25) (53, 48) seconds 0.03185894699709024
+live-deflated widths (21, 18) (32, 29) seconds 0.043248763991869055
+exact marker factors [((21, 18), 1)]
+gcd (0, 0)
+remainder (32, 29) seconds 0.04913435599883087
+both exact markers coincide up to unit; reduced opposite term (32,29); primitive b content 1

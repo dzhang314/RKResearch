@@ -1,0 +1,57 @@
+import Init
+
+namespace RKCert.MovingOuterCore
+
+set_option maxHeartbeats 0
+set_option maxRecDepth 20000
+
+def coefficients : List (List (List Int)) := $COEF
+def cuts : List (Nat × Nat) := $CUTS
+def D : List Int := $D
+def Q5 : List Int := $Q
+
+def residues (p : Nat) : List (Nat × Nat) :=
+  ((List.range p).map fun j=>(j,1))++[(1,0)]
+def modPow (x d : Nat) (p : Nat) : Int := (Int.ofNat (x^d))%(Int.ofNat p)
+
+def scalarCut (xs : List Int) (p : Nat) : Bool :=
+  (xs.getLast?.getD 0) % Int.ofNat p != 0 &&
+  (List.range p).all (fun j => (xs.zipIdx.foldl (fun z (a,k)=> z+a*modPow j k p) 0) % Int.ofNat p != 0)
+
+def contract (p c : Nat) : List (List Int) :=
+  let cp:=(List.range 9).map (fun i=>modPow c i p)
+  coefficients.map (fun col => (List.range 3).map (fun j=>
+    (col.zip cp).foldl (fun z (row,s)=>z+s*(row[j]?.getD 0)) 0 % Int.ofNat p))
+
+def evaluate (p : Nat) (Q : List (List Int)) (f g : Nat) : List Int :=
+  let fp:=[Int.ofNat (g*g),Int.ofNat (f*g),Int.ofNat (f*f)]
+  Q.map (fun row=>(row.zip fp).foldl (fun t (a,b)=>t+a*b) 0 % Int.ofNat p)
+
+def split (p : Nat) (a : List Int) : Bool :=
+  let u:=a[0]?.getD 0
+  let v:=a[1]?.getD 0
+  let w:=a[2]?.getD 0
+  let z:=a[3]?.getD 0
+  let sq := (List.range p).map (fun i=>Int.ofNat (i*i) % Int.ofNat p)
+  if z==0 then w==0 || sq.contains ((v*v-4*u*w)%Int.ofNat p)
+  else (List.range p).any (fun i =>
+    let r:=Int.ofNat i
+    let s:=w+r*z
+    let t:=v+r*s
+    (u+r*t)%Int.ofNat p==0 && sq.contains ((s*s-4*z*t)%Int.ofNat p))
+
+/-- A zero vector is retained by split; missing leading coefficients
+are projective roots at infinity. -/
+def rejects (p : Nat) (Q : List (List Int)) : Bool :=
+  (residues p).all (fun (f,g)=> !(split p (evaluate p Q f g)))
+
+def excluded (p c : Nat) : Bool := rejects p (contract p c)
+
+theorem rank_D_no_projective_root : scalarCut D 11 = true := by decide +kernel
+theorem rank_Q5_no_projective_root : scalarCut Q5 17 = true := by decide +kernel
+#print axioms RKCert.MovingOuterCore.rank_D_no_projective_root
+#print axioms RKCert.MovingOuterCore.rank_Q5_no_projective_root
+
+$CASES
+
+end RKCert.MovingOuterCore

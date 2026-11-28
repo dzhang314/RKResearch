@@ -1,0 +1,13 @@
+'RKCert.MovingOuterCore.rank_D_no_projective_root' does not depend on any axioms
+'RKCert.MovingOuterCore.rank_Q5_no_projective_root' does not depend on any axioms
+'RKCert.MovingOuterCore.cut_13_7' depends on axioms: [propext]
+'RKCert.MovingOuterCore.cut_13_9' depends on axioms: [propext]
+'RKCert.MovingOuterCore.cut_13_11' depends on axioms: [propext]
+'RKCert.MovingOuterCore.cut_17_4' depends on axioms: [propext]
+'RKCert.MovingOuterCore.cut_23_5' depends on axioms: [propext]
+'RKCert.MovingOuterCore.cut_23_11' depends on axioms: [propext]
+'RKCert.MovingOuterCore.cut_29_3' depends on axioms: [propext]
+'RKCert.MovingOuterCore.cut_29_19' depends on axioms: [propext]
+'RKCert.MovingOuterCore.cut_31_20' depends on axioms: [propext]
+'RKCert.MovingOuterCore.cut_37_9' depends on axioms: [propext]
+'RKCert.MovingOuterCore.cut_41_13' depends on axioms: [propext]

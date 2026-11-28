@@ -1,0 +1,39 @@
+clearing denominator 160030080000 minor bidegrees (8, 2) resultant degrees [29, 29, 29]
+exact monic common resultant = monic(c^6 * D^2 * Q5); residual Bezout = 1
+rank exclusions: D projectively rootless over F11, Q5 over F17 4 5
+full-rank seed mod29 [[26, 28, 15, 13], [5, 21, 17, 25], [20, 7, 15, 15]] kernel minor vector [17, 16, 8, 16]
+projective c exclusions mod 11 []
+projective c exclusions mod 13 [7, 9, 11]
+projective c exclusions mod 17 [4]
+projective c exclusions mod 19 []
+projective c exclusions mod 23 [5, 11]
+projective c exclusions mod 29 [3, 19]
+projective c exclusions mod 31 [20]
+projective c exclusions mod 37 [9]
+projective c exclusions mod 41 [13]
+projective c exclusions mod 43 []
+projective c exclusions mod 47 []
+verified 63 primitive positive pairs and 375 signed first coordinates; max c 4375
+initial pairs 140250 only c and f anchors paid
+  prime 11 remaining 32763
+  prime 13 remaining 6835
+  prime 17 remaining 1040
+  prime 19 remaining 272
+  prime 23 remaining 54
+  prime 29 remaining 5
+  exact pairs [('-1/224', '3/10'), ('5/32', '5/7'), ('375/343', '14/15'), ('25/21', '-1/8'), ('49/9', '-4/3')]
+  prime 31 remaining 3
+  exact pairs [('375/343', '14/15'), ('25/21', '-1/8'), ('49/9', '-4/3')]
+  prime 37 remaining 1
+  exact pairs [('25/21', '-1/8')]
+  prime 41 remaining 0
+  exact pairs []
+initial pairs 140250 all five anchors paid
+  prime 11 remaining 12098
+  prime 13 remaining 1783
+  prime 17 remaining 143
+  prime 19 remaining 18
+  prime 23 remaining 2
+  exact pairs [('-5/49', '-3/4'), ('9/25', '-21/4')]
+  prime 29 remaining 0
+  exact pairs []

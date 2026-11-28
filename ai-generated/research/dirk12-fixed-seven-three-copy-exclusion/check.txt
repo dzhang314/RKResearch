@@ -1,0 +1,16 @@
+first two 1/6 1/4 reciprocal sum 1514421/64205
+possible reciprocal clocks: -6, -2, -1, 3/5, 2/3, 3/4, 6/7, 12/11, 9/7, 10/7, 18/11, 12/7, 9/5, 9/4, 4, 18
+first two 1/6 1/18 reciprocal sum 101527/4810
+possible reciprocal clocks: -6, -1, 2/3, 3/4, 6/7, 12/13, 14/13, 12/11, 15/13, 11/9, 9/7, 18/13, 10/7, 18/11, 9/5, 9/4, 4
+first two 1/6 5/6 reciprocal sum -10541/1420
+possible reciprocal clocks: -6, -1, 2/3, 3/4, 6/7, 12/11, 9/7, 10/7, 18/11, 9/5, 9/4, 5/2, 4
+first two 1/4 1/18 reciprocal sum 261/11
+possible reciprocal clocks: -6, -1, 6/11, 2/3, 3/4, 6/7, 12/11, 9/7, 10/7, 18/11, 9/5, 9/4, 18/7, 4
+first two 1/4 5/6 reciprocal sum 21
+possible reciprocal clocks: -6, -1, 2/3, 3/4, 6/7, 12/11, 9/7, 10/7, 18/11, 9/5, 9/4, 4
+first two 1/18 5/6 reciprocal sum 29/2
+possible reciprocal clocks: -15/2, -6, -1, 2/3, 3/4, 6/7, 12/11, 9/7, 10/7, 18/11, 9/5, 9/4, 4, 18
+only viable-sum triple: -15/2 4 18
+proper heads: 17/15, 3/4, 17/18
+terminal weight and its unpaid denominator part: 37361/2356200 17
+No factorial-paid scalar weights meet the six true mixed top gates.

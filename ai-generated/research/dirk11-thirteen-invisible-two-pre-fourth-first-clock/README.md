@@ -1,5 +1,14 @@
 # The first actual reverse proper weight excludes eight anchor factors
 
+> **Withdrawn: normalization error.** The literal first weighted sample gives
+> the value of the raw commuting cubic. If its leading coefficient is
+> \(\alpha\ne0\), the monic cubic has first-clock value
+> \(j^3/(6\alpha)\), not \(j^3/6\). No argument here forces
+> \(\alpha=1\). The computations and Lean identities below are kept
+> for the research record; they do not exclude these factors for actual
+> tableaux. The two-pre-fourth case remains open. The unrestricted real
+> DIRK11 interval remains 13–14.
+
 In the [normalized invisible two-pre-fourth ghost chart](../dirk11-thirteen-invisible-pointwise-zero-z1-two-pre-fourth-finite/README.md),
 the [expanded anchor](../dirk11-thirteen-invisible-two-pre-fourth-expanded-anchor/README.md)
 gave three regular factors of degrees \(24,60,60\) and

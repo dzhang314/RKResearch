@@ -1,5 +1,14 @@
 # Closure of the normalized two-pre-fourth ghost chart
 
+> **Withdrawn: normalization error.** The literal first weighted sample gives
+> the value of the raw commuting cubic. If its leading coefficient is
+> \(\alpha\ne0\), the monic cubic has first-clock value
+> \(j^3/(6\alpha)\), not \(j^3/6\). No argument here forces
+> \(\alpha=1\). The computations and Lean identities below are kept
+> for the research record; they do not exclude these factors for actual
+> tableaux. The two-pre-fourth case remains open. The unrestricted real
+> DIRK11 interval remains 13–14.
+
 **Result.** In the normalized characteristic-zero no-local/no-early
 pointwise-zero one-physical-dirty DIRK11/13 chart, there cannot be
 two \(h\)-only ghosts before the fourth proper weighted reverse

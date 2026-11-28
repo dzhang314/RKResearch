@@ -1,0 +1,14 @@
+exact positive Jacobi Gram pivots ['1/6', '1/120', '1/2100', '1/35280', '1/582120']
+cofactor bidegrees [(29, 25), (29, 25), (29, 25), (29, 25), (29, 25)] three proportional shapes exact; two independent finite rank masks [(21, 18), (11, 10), (29, 25), (29, 24)]
+cofactor-live endpoint restrictions (19, 16) (18, 17)
+whole degree-preserving irreducibility modulus 23 (98, 84)
+small active outer endpoint exact norm both actual plateau second pools zero degree 642 degree bound 648 height bits 3245 CRT primes 55 modulus bits 3301 seconds 3.0934638400067342
+whole small plateau mask 4 (23, 4, 18) removals [] degrees exact/mod [15, 17, 81] [15, 17, 81] gcd pair/triple 0 0
+whole small plateau mask 4 (17, 16, 14) removals [1, 1] degrees exact/mod [16, 18, 84] [14, 18, 84] gcd pair/triple 0 0
+whole small plateau mask 12 (23, 8, 20) removals [1] degrees exact/mod [16, 18, 84] [15, 18, 84] gcd pair/triple 1 0
+whole small plateau mask 8 (17, 8, 16) removals [1, 1, 1, 1, 1] degrees exact/mod [16, 18, 84] [11, 17, 84] gcd pair/triple 0 0
+complete large-field Pi exit 14 (23, 7, 17) b degrees (16, 18, 84)
+complete large-field Pi exit 305 (43, 19, 1) b degrees (16, 18, 84)
+exact matched slope migration 18 auxiliary degree 344 place and derivatives (59, 54, 38, 16, 46) full b degrees [16, 18, 84, 9]
+exact matched slope migration 57 auxiliary degree 300 place and derivatives (29, 20, 3, 2, 1) full b degrees [16, 18, 84, 6]
+complete double plateau Q zero exit; seconds 15.943

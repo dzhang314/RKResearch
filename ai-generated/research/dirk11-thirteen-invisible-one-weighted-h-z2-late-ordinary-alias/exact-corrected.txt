@@ -1,0 +1,20 @@
+Exact pre-fourth primitive/Hankel exclusion and degree55 clock projection: z^13 J4^3 D30, unique live r ratio
+F103: clock gate Psi(q)-(q-1) is a unit for both old, pivot, both complementary and the two endpoint roles
+F103: pure diagonal primitive unit for either complementary weighted clock
+F103: single foreign h-only, one ordinary alias outside the first four weights, both first-driver cases impossible.
+F103: if ordinary alias is fourth, a subsequent literal fifth before any paid D-live ghost fails the compensated output.
+Traceback (most recent call last):
+  File "/workspace/scratch/1263d52f6918/dirk11-q1z2.5Sdy/one-foreign-publish/ai-generated/research/dirk11-thirteen-invisible-one-weighted-h-z2-late-ordinary-alias/check.py", line 187, in <module>
+    run(prime,q['D'])
+  File "/workspace/scratch/1263d52f6918/dirk11-q1z2.5Sdy/one-foreign-publish/ai-generated/research/dirk11-thirteen-invisible-one-weighted-h-z2-late-ordinary-alias/check.py", line 180, in run
+    (K(gs)+lmb*(gs-S2.c(b)-d_b)*(gs-1)*(1-yy)).inv()
+  File "/workspace/scratch/1263d52f6918/dirk11-q1z2.5Sdy/one-foreign-publish/ai-generated/research/dirk11-thirteen-invisible-one-weighted-h-z2-late-ordinary-alias/check.py", line 98, in inv
+    d=sum(a*b for a,b in zip(cof,M[0])).inv()
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/1263d52f6918/dirk11-q1z2.5Sdy/one-foreign-publish/ai-generated/research/dirk11-thirteen-invisible-one-weighted-h-z2-late-ordinary-alias/check.py", line 98, in inv
+    d=sum(a*b for a,b in zip(cof,M[0])).inv()
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/1263d52f6918/dirk11-q1z2.5Sdy/one-foreign-publish/ai-generated/research/dirk11-thirteen-invisible-one-weighted-h-z2-late-ordinary-alias/check.py", line 43, in inv
+    assert d==1,"nonunit gcd degree %s"%d.degree()
+           ^^^^
+AssertionError: nonunit gcd degree 30

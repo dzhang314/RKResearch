@@ -1,0 +1,6 @@
+opposite temporal laws raw/deflated [(58, 65), (68, 66)] [(48, 44), (58, 55)]
+simple F_R,Pi width witness (29, 3, 21) gradient [20, 0, 9, 13] Jacobian 28 left/right/mark [5, 14, 20]
+   exact measured shape [[16, 23, 1, 6, 10], [20, 3], [3, 1], [6, 22], [9, 19], [23, 25, 13, 28]] scale/other units [21, 23, 15, 18, 7] right cofactor [6, 10, 20, 28, 22]
+simple F_R,Pi width witness (43, 34, 20) gradient [11, 7, 40, 0] Jacobian 21 left/right/mark [23, 16, 7]
+   exact measured shape [[7, 35, 6, 10, 13], [9, 17], [15, 30], [36, 4], [28, 6], [5, 21, 23, 42]] scale/other units [32, 18, 36, 28, 1] right cofactor [28, 13, 39, 40, 40]
+new ordinary plateau test is independent of the algebraic profile projectivity

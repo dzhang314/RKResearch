@@ -1,0 +1,6 @@
+exact first-five S0 bidegree(30,59); full post-star-ingress gamma degree 89; p=1129 factors [1, 1, 1, 1, 1, 2, 3, 5, 5, 6, 6, 13, 44]
+all 13 full Q4/A and y parents; 10 y gcds one; surviving fifth degrees 5/13/44: three full affine true sixth and both signed star outputs nonzero.
+Regular arithmetic-front actual seventh hole, ordinary star eighth excluded (3.162s).
+all three exact rear quadratic interpolants; star cubic, silent true linear gap, arithmetic cubics and its two fixed-gap specializations
+u=2 terminal and u=1 penultimate collisions retained; u=1,r=1 full exact/reduced degrees 59/7, gcd one at 1009.
+Regular arithmetic ordinary eighth fixed gaps 1 and 2 excluded (3.115s).

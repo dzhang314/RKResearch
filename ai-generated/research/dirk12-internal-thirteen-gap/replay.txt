@@ -1,0 +1,6 @@
+one exact simple internal unpaid collision: [(Fraction(1, 9), Fraction(5, 6), 13)]
+8 exact weighted cubic moments and paid offsets at both moved sites
+literal remaining residue sites (2, 4, 6, 9, 12) unique omitted pair (2, 12) terminal residue 6
+paid scalar heads: ('-1/3', '-1/2', '1/3') terminal 69647/1478400 head scores [Fraction(621, 542080), Fraction(-179, 1524600), Fraction(-129681, 61600)]
+paid scalar heads: ('7/18', '-1/2', '1/3') terminal 278137/6098400 head scores [Fraction(-330024861, 38720000), Fraction(-991, 97574400), Fraction(22437, 1925)]
+no chronological first trapezoid on either literal scalar lift

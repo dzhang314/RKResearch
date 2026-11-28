@@ -1,0 +1,17 @@
+0.071 ('ordinary hull', (0, 0), (4, 7))
+1.077 ('ordinary cofactor functional', (18, 24), (19, 25))
+2.174 ('lost affine leader polynomial before outer norm', (94, 112))
+2.55 ('K3 lost affine leader exact outer norm degrees', (456, 696))
+2.605 ('numerator', 456, [(4, 18), (4, 30), (264, 1)])
+numerator coefficients SHA256: b73346d5958376f19841c89c143538ebb9e746c4ed3f89ef7917c9125e32f692
+2.616 ('denominator', 696, [(1, 372), (4, 81)])
+denominator coefficients SHA256: 66eef35747fadb023597970d9daab60f25cee1b4c386dbed0ae4fab05c0b5882
+2.763 ('physical', 264, [(264, 1)])
+physical coefficients SHA256: 9a079b544e5ba7d3380beee0d3dca7664f0e73842dd2929f32a18013cdd2c964
+Good place of exact irreducible D264: prime 103, z+37.
+verified live old-filter cofactor fifth ordinary a row indices (0, 1, 2)
+verified live old-filter cofactor weighted cubic p row indices (0, 1)
+Necessary a and p full rank recovery checked.
+Actual first ghost uniquely recovered by affine loss with live V3 and inverse pole.
+Actual E0 at the lost-affine clock field is a nonzero constant: [45]
+VERIFIED the exactly-three branch has nonzero actual affine leader.

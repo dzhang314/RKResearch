@@ -1,0 +1,17 @@
+0.07 ('ordinary hull', (0, 0), (0, 0))
+1.385 ('ordinary cofactor functional', (0, 0), (0, 0))
+17.31 ('K0 cubic coefficient vanishes in scout', True)
+26.232 ('cleared four-sample cubic numerators', (0, 0), (0, 0), (0, 0))
+33.675 ('cleared affine-quadratic r cubic residue', (0, 0))
+33.985 ('K3 affine-quadratic exact outer norm degrees', (0, 0))
+K3 nonzero determinant at the bounded full-tower sample: True
+K3 sample residue: [52]
+0.045 ('ordinary hull', (0, 0), (0, 0))
+1.2 ('ordinary cofactor functional', (0, 0), (0, 0))
+30.201 ('four-sample coefficient and complementary minors ready', (0, 0), (0, 0))
+41.564 ('cleared affine-quadratic r cubic residue', (0, 0))
+41.891 ('K3 affine-quadratic exact outer norm degrees', (0, 0))
+K3 nonzero determinant at the bounded full-tower sample: True
+K3 reduced sample residue: [435]
+Live common-factor absolute norm residue: [805]
+Original raw sample obtained independently: [52]

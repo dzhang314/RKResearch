@@ -1,0 +1,24 @@
+4.34.1
+'RKResearch.DIRK11WeightedFirstK3.one_extra_clock_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11WeightedFirstK3.reduced_three_ghost_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK11WeightedFirstK3.affine_quadratic_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+4.35.0
+'RKResearch.DIRK11WeightedFirstK3.one_extra_clock_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11WeightedFirstK3.reduced_three_ghost_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK11WeightedFirstK3.affine_quadratic_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+4.36.0
+'RKResearch.DIRK11WeightedFirstK3.one_extra_clock_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11WeightedFirstK3.reduced_three_ghost_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK11WeightedFirstK3.affine_quadratic_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+4.37.0-rc1
+'RKResearch.DIRK11WeightedFirstK3.one_extra_clock_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11WeightedFirstK3.reduced_three_ghost_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK11WeightedFirstK3.affine_quadratic_residual' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,15 @@
+paid frame A S [(9, 6, 3), (11, 6, 3), (26, 20, 5), (26, 20, 4)]
+field degree 1 mult 2 gcd 1 rejected by ('front', 5)
+field degree 4 mult 6 gcd 1 rejected by ('forward_legendre', 0)
+field degree 8 mult 6 gcd 1 rejected by ('forward_legendre', 0)
+field degree 4 mult 6 gcd 1 rejected by ('forward_legendre', 0)
+field degree 8 mult 6 gcd 1 rejected by ('forward_legendre', 0)
+whole regular phase excluded A S
+paid frame S A2 [(9, 3, 3), (14, 3, 5), (26, 7, 4), (34, 10, 6)]
+strict CRT coefficient bound bits 4459 degree bound 2232
+CRT modulus bits 1920
+CRT modulus bits 3840
+exact CRT resultant degree 1527 primes 70
+field degree 2 mult 3 gcd 0 rejected by None
+field degree 4 mult 30 gcd 5 rejected by ('forward_legendre', 0)
+whole regular phase excluded S A2

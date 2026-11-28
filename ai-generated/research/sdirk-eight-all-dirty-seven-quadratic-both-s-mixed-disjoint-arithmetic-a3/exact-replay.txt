@@ -1,0 +1,12 @@
+paid frame A A3 [(9, 6, 3), (11, 6, 3), (32, 20, 11), (26, 20, 5)]
+strict CRT coefficient bound bits 7285 degree bound 2961
+CRT modulus bits 1920
+CRT modulus bits 3840
+CRT modulus bits 5760
+exact CRT resultant degree 2163 primes 114
+H degree/exponent 8 1 p/H 1009 305 joint degree 1 forced guard ('front', 2)
+H degree/exponent 2 2 p/H 1009 35 joint degree 0 forced guard None
+H degree/exponent 4 2 p/H 1033 579 joint degree 1 forced guard ('required_graph', 0)
+H degree/exponent 4 19 p/H 997 81 joint degree 3 forced guard ('forward_legendre', 0)
+H degree/exponent 8 19 p/H 997 384 joint degree 3 forced guard ('forward_legendre', 0)
+arithmetic front/reverse A3 fully excluded in characteristic zero

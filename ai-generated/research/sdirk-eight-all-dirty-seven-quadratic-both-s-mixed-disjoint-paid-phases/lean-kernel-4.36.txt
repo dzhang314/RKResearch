@@ -1,0 +1,4 @@
+'RKCert.Research.SDIRKEightDirtySevenBothSingletonMixedDisjointPaidQuadratic.arithmetic_measured_defect' depends on axioms: [propext,
+ Quot.sound]
+'RKCert.Research.SDIRKEightDirtySevenBothSingletonMixedDisjointPaidQuadratic.measured_quadratic_det_factor' depends on axioms: [propext,
+ Quot.sound]

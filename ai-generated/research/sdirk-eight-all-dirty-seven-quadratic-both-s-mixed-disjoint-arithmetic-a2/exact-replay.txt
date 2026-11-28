@@ -1,0 +1,17 @@
+paid frame A A2 [(9, 6, 3), (14, 6, 5), (26, 20, 5), (34, 26, 6)]
+strict CRT coefficient bound bits 13910 degree bound 5922
+CRT modulus bits 1920
+CRT modulus bits 3840
+CRT modulus bits 5760
+CRT modulus bits 7680
+CRT modulus bits 9600
+CRT modulus bits 11520
+CRT modulus bits 13440
+exact CRT resultant degree 4332 primes 218
+exact univariate support and all non-divisibility checks green
+field H (8, 1) p,H 1009 305 degree bound 1 exact guard ('front', 2)
+field H (2, 3) p,H 1009 35 degree bound 0 exact guard None
+field H (4, 2) p,H 1033 579 degree bound 1 exact guard ('required_graph', 0)
+field H (4, 36) p,H 997 81 degree bound 6 exact guard ('forward_legendre', 0)
+field H (8, 36) p,H 997 384 degree bound 6 exact guard ('forward_legendre', 0)
+arithmetic/reverse-A2 complete exclusion over characteristic zero

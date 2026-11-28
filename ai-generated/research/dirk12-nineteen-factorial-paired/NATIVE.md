@@ -53,3 +53,8 @@ Mathlib-dependent certificate has not been tested on the other releases.
 The audited theorem uses only \(\mathtt{propext}\),
 \(\mathtt{Classical.choice}\), and \(\mathtt{Quot.sound}\); the concrete
 arithmetic is checked by the kernel, not an external evaluator axiom.
+
+The separate [Init-only arithmetic checks](portable-arithmetic.lean) for
+the denominator and the two coprimality arguments passed Lean 4.34.1,
+4.35.0, 4.36.0, and 4.37.0-rc1. See the [transcript](portable-arithmetic.txt).
+That portability check does not include the Mathlib-dependent order proof.

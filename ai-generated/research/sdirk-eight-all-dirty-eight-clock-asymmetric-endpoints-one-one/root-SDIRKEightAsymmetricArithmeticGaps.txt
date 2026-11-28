@@ -1,0 +1,136 @@
+4.34.1
+'RKCert.Research.SDIRKEightAsymmetricArithmeticGaps.reflection_twice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Research.SDIRKEightAsymmetricArithmeticGaps.plus_odd_cleared' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Research.SDIRKEightAsymmetricArithmeticGaps.minus_even_cleared' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Research.SDIRKEightAsymmetricArithmeticGaps.equal_second_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Research.SDIRKEightAsymmetricArithmeticGaps.opposite_second_circle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Research.SDIRKEightAsymmetricArithmeticGaps.conic_denominator_clear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Research.SDIRKEightAsymmetricArithmeticGaps.conic_numerators' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Research.SDIRKEightAsymmetricArithmeticGaps.scale_or_negated_fit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Research.SDIRKEightAsymmetricArithmeticGaps.even_fit_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Research.SDIRKEightAsymmetricArithmeticGaps.quadratic_three_reads' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Research.SDIRKEightAsymmetricArithmeticGaps.square_sign_cases' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+4.35.0
+'RKCert.Research.SDIRKEightAsymmetricArithmeticGaps.reflection_twice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Research.SDIRKEightAsymmetricArithmeticGaps.plus_odd_cleared' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Research.SDIRKEightAsymmetricArithmeticGaps.minus_even_cleared' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Research.SDIRKEightAsymmetricArithmeticGaps.equal_second_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Research.SDIRKEightAsymmetricArithmeticGaps.opposite_second_circle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Research.SDIRKEightAsymmetricArithmeticGaps.conic_denominator_clear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Research.SDIRKEightAsymmetricArithmeticGaps.conic_numerators' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Research.SDIRKEightAsymmetricArithmeticGaps.scale_or_negated_fit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Research.SDIRKEightAsymmetricArithmeticGaps.even_fit_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Research.SDIRKEightAsymmetricArithmeticGaps.quadratic_three_reads' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Research.SDIRKEightAsymmetricArithmeticGaps.square_sign_cases' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+4.36.0
+'RKCert.Research.SDIRKEightAsymmetricArithmeticGaps.reflection_twice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Research.SDIRKEightAsymmetricArithmeticGaps.plus_odd_cleared' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Research.SDIRKEightAsymmetricArithmeticGaps.minus_even_cleared' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Research.SDIRKEightAsymmetricArithmeticGaps.equal_second_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Research.SDIRKEightAsymmetricArithmeticGaps.opposite_second_circle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Research.SDIRKEightAsymmetricArithmeticGaps.conic_denominator_clear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Research.SDIRKEightAsymmetricArithmeticGaps.conic_numerators' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Research.SDIRKEightAsymmetricArithmeticGaps.scale_or_negated_fit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Research.SDIRKEightAsymmetricArithmeticGaps.even_fit_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Research.SDIRKEightAsymmetricArithmeticGaps.quadratic_three_reads' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Research.SDIRKEightAsymmetricArithmeticGaps.square_sign_cases' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+4.37.0-rc1
+'RKCert.Research.SDIRKEightAsymmetricArithmeticGaps.reflection_twice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Research.SDIRKEightAsymmetricArithmeticGaps.plus_odd_cleared' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Research.SDIRKEightAsymmetricArithmeticGaps.minus_even_cleared' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Research.SDIRKEightAsymmetricArithmeticGaps.equal_second_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Research.SDIRKEightAsymmetricArithmeticGaps.opposite_second_circle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Research.SDIRKEightAsymmetricArithmeticGaps.conic_denominator_clear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Research.SDIRKEightAsymmetricArithmeticGaps.conic_numerators' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Research.SDIRKEightAsymmetricArithmeticGaps.scale_or_negated_fit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Research.SDIRKEightAsymmetricArithmeticGaps.even_fit_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Research.SDIRKEightAsymmetricArithmeticGaps.quadratic_three_reads' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Research.SDIRKEightAsymmetricArithmeticGaps.square_sign_cases' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

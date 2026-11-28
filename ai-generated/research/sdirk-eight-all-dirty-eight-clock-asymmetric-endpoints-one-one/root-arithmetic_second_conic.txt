@@ -1,0 +1,37 @@
+exceptional u=-1,v=1 A2 exact h-gcd one
+opposite second residuals conic A2 [('G', (19, 32)), ('01', (24, 52)), ('02', (25, 48)), ('03', (34, 58)), ('12', (25, 56)), ('13', (34, 60)), ('23', (35, 62)), ('012', (16, 38)), ('013', (26, 50)), ('023', (26, 44)), ('123', (26, 48)), ('P', (16, 56)), ('Z', (16, 38)), ('X', (16, 38))]
+strict CRT coefficient bound bits 4116 degree bound 1234
+CRT modulus bits 1920 elapsed 2.1470749220025027
+CRT modulus bits 3840 elapsed 3.7116377640049905
+exact CRT resultant degree 1098 primes 65 elapsed 3.995917357999133
+ conic h projection G 012 994 994
+strict CRT coefficient bound bits 4127 degree bound 1234
+CRT modulus bits 1920 elapsed 2.0212742400035495
+CRT modulus bits 3840 elapsed 3.4849025790026644
+exact CRT resultant degree 1098 primes 65 elapsed 3.739169684005901
+ conic h projection G Z 994 774
+strict CRT coefficient bound bits 5795 degree bound 1756
+CRT modulus bits 1920 elapsed 3.743121911000344
+CRT modulus bits 3840 elapsed 6.550380392000079
+CRT modulus bits 5760 elapsed 9.487236229993869
+exact CRT resultant degree 1546 primes 91 elapsed 9.603028377998271
+ conic h projection G 01 1242 0
+ conic h support 0 []
+exceptional u=-1,v=1 A3 exact h-gcd one
+opposite second residuals conic A3 [('G', (19, 26)), ('01', (24, 34)), ('02', (25, 48)), ('03', (34, 46)), ('12', (25, 50)), ('13', (34, 48)), ('23', (35, 62)), ('012', (16, 38)), ('013', (26, 38)), ('023', (26, 50)), ('123', (26, 48)), ('P', (16, 56)), ('Z', (16, 38)), ('X', (16, 38))]
+strict CRT coefficient bound bits 3830 degree bound 1138
+CRT modulus bits 1920 elapsed 1.5659486540098442
+CRT modulus bits 3840 elapsed 2.974084813002264
+exact CRT resultant degree 1014 primes 60 elapsed 3.0016978440107778
+ conic h projection G 012 910 910
+strict CRT coefficient bound bits 3852 degree bound 1138
+CRT modulus bits 1920 elapsed 2.1597275999956764
+CRT modulus bits 3840 elapsed 3.5514489029883407
+exact CRT resultant degree 1014 primes 61 elapsed 3.6029316169879166
+ conic h projection G Z 910 744
+strict CRT coefficient bound bits 3872 degree bound 1270
+CRT modulus bits 1920 elapsed 2.1756103730003815
+CRT modulus bits 3840 elapsed 4.525539298992953
+exact CRT resultant degree 1078 primes 61 elapsed 4.617863773994031
+ conic h projection G 01 822 0
+ conic h support 0 []

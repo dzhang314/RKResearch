@@ -1,0 +1,129 @@
+actual signed offset match -1 A2 [('G', (19, 16)), ('01', (24, 28)), ('02', (25, 26)), ('03', (34, 31)), ('12', (25, 27)), ('13', (34, 30)), ('23', (35, 31)), ('012', (16, 19)), ('013', (26, 25)), ('023', (26, 22)), ('123', (26, 24)), ('P', (16, 28)), ('Z', (16, 19)), ('X', (16, 19))]
+strict CRT coefficient bound bits 1216 degree bound 617
+exact CRT resultant degree 549 primes 20 elapsed 0.35659552601282485
+ h projection G 012 488 488
+strict CRT coefficient bound bits 1201 degree bound 617
+exact CRT resultant degree 549 primes 19 elapsed 0.36458857500110753
+ h projection G Z 482 380
+strict CRT coefficient bound bits 1844 degree bound 916
+exact CRT resultant degree 811 primes 29 elapsed 0.8058493900025496
+ h projection G 01 639 3
+ h support 3 [(3, 1)]
+ h factor 3 1 ('constant residue gcd', 0, 11, 2)
+actual signed offset match -1 A3 [('G', (19, 13)), ('01', (24, 19)), ('02', (25, 26)), ('03', (34, 25)), ('12', (25, 25)), ('13', (34, 24)), ('23', (35, 31)), ('012', (16, 19)), ('013', (26, 19)), ('023', (26, 25)), ('123', (26, 24)), ('P', (16, 28)), ('Z', (16, 19)), ('X', (16, 19))]
+strict CRT coefficient bound bits 1123 degree bound 569
+exact CRT resultant degree 507 primes 18 elapsed 0.25912031199550256
+ h projection G 012 440 440
+strict CRT coefficient bound bits 1125 degree bound 569
+exact CRT resultant degree 507 primes 18 elapsed 0.2612656940036686
+ h projection G Z 446 365
+strict CRT coefficient bound bits 1260 degree bound 673
+exact CRT resultant degree 577 primes 20 elapsed 0.35835070299799554
+ h projection G 01 428 7
+ h support 7 [(3, 1), (4, 1)]
+ h factor 3 1 ('constant residue gcd', 0, 11, 2)
+ h factor 4 1 ('constant residue gcd', 0, 13, 6)
+actual signed offset match 2 A2 [('G', (19, 16)), ('01', (24, 28)), ('02', (25, 26)), ('03', (34, 31)), ('12', (25, 28)), ('13', (34, 30)), ('23', (35, 31)), ('012', (16, 19)), ('013', (26, 25)), ('023', (26, 22)), ('123', (26, 24)), ('P', (16, 29)), ('Z', (16, 19)), ('X', (16, 19))]
+strict CRT coefficient bound bits 1496 degree bound 617
+exact CRT resultant degree 549 primes 24 elapsed 0.5565499910007929
+ h projection G 012 484 484
+strict CRT coefficient bound bits 1499 degree bound 617
+exact CRT resultant degree 545 primes 24 elapsed 0.4556014830013737
+ h projection G Z 458 376
+strict CRT coefficient bound bits 2229 degree bound 916
+CRT modulus bits 1920 elapsed 0.7130899589974433
+exact CRT resultant degree 811 primes 35 elapsed 0.8256382120016497
+ h projection G 01 648 15
+ h support 15 [(3, 1), (12, 1)]
+ h factor 3 1 ('constant residue gcd', 0, 11, 2)
+ h factor 12 1 ('subresultant exact forbidden line', 5, 0, 17, 5, 'x + 1')
+actual signed offset match 2 A3 [('G', (19, 13)), ('01', (24, 19)), ('02', (25, 26)), ('03', (34, 25)), ('12', (25, 25)), ('13', (34, 24)), ('23', (35, 31)), ('012', (16, 19)), ('013', (26, 19)), ('023', (26, 25)), ('123', (26, 24)), ('P', (16, 29)), ('Z', (16, 19)), ('X', (16, 19))]
+strict CRT coefficient bound bits 1407 degree bound 569
+exact CRT resultant degree 507 primes 22 elapsed 0.362763958008145
+ h projection G 012 446 446
+strict CRT coefficient bound bits 1411 degree bound 569
+exact CRT resultant degree 507 primes 23 elapsed 0.2838026009994792
+ h projection G Z 434 365
+strict CRT coefficient bound bits 1536 degree bound 673
+exact CRT resultant degree 577 primes 25 elapsed 0.4033242519944906
+ h projection G 01 438 3
+ h support 3 [(3, 1)]
+ h factor 3 1 ('constant residue gcd', 0, 11, 2)
+actual signed offset match 1/2 A2 [('G', (18, 15)), ('01', (23, 27)), ('02', (24, 25)), ('03', (33, 30)), ('12', (23, 26)), ('13', (32, 28)), ('23', (33, 29)), ('012', (15, 18)), ('013', (25, 24)), ('023', (25, 21)), ('123', (25, 23)), ('P', (16, 29)), ('Z', (16, 19)), ('X', (15, 18))]
+strict CRT coefficient bound bits 1334 degree bound 549
+exact CRT resultant degree 497 primes 21 elapsed 0.2961773319984786
+ h projection G 012 439 439
+strict CRT coefficient bound bits 1397 degree bound 582
+exact CRT resultant degree 521 primes 22 elapsed 0.2936378349986626
+ h projection G Z 464 362
+strict CRT coefficient bound bits 1990 degree bound 831
+CRT modulus bits 1920 elapsed 0.8224926719994983
+exact CRT resultant degree 747 primes 32 elapsed 0.8683551619906211
+ h projection G 01 583 18
+ h support 18 [(3, 1), (7, 1), (4, 2)]
+ h factor 3 1 ('constant residue gcd', 0, 11, 2)
+ h factor 7 1 ('constant residue gcd', 0, 19, 7)
+ h factor 4 2 ('constant residue gcd', 0, 13, 9)
+actual signed offset match 1/2 A3 [('G', (18, 12)), ('01', (24, 19)), ('02', (25, 26)), ('03', (34, 25)), ('12', (25, 25)), ('13', (34, 24)), ('23', (35, 31)), ('012', (16, 19)), ('013', (26, 19)), ('023', (26, 25)), ('123', (26, 24)), ('P', (16, 29)), ('Z', (15, 18)), ('X', (16, 19))]
+strict CRT coefficient bound bits 1149 degree bound 534
+exact CRT resultant degree 475 primes 18 elapsed 0.2073744139925111
+ h projection G 012 397 397
+strict CRT coefficient bound bits 1112 degree bound 504
+exact CRT resultant degree 458 primes 18 elapsed 0.17620681200060062
+ h projection G Z 408 339
+strict CRT coefficient bound bits 1249 degree bound 630
+exact CRT resultant degree 538 primes 20 elapsed 0.2593445529928431
+ h projection G 01 369 3
+ h support 3 [(3, 1)]
+ h factor 3 1 ('constant residue gcd', 0, 11, 2)
+actual signed offset match -2 A2 [('G', (19, 16)), ('01', (24, 28)), ('02', (25, 26)), ('03', (34, 31)), ('12', (25, 28)), ('13', (34, 30)), ('23', (35, 31)), ('012', (16, 19)), ('013', (26, 25)), ('023', (26, 22)), ('123', (26, 24)), ('P', (16, 29)), ('Z', (16, 19)), ('X', (16, 19))]
+strict CRT coefficient bound bits 1435 degree bound 617
+exact CRT resultant degree 549 primes 23 elapsed 0.39940943599503953
+ h projection G 012 488 488
+strict CRT coefficient bound bits 1439 degree bound 617
+exact CRT resultant degree 549 primes 23 elapsed 0.33358723200217355
+ h projection G Z 488 380
+strict CRT coefficient bound bits 2174 degree bound 916
+CRT modulus bits 1920 elapsed 1.0423563509975793
+exact CRT resultant degree 811 primes 34 elapsed 1.1572857380087953
+ h projection G 01 648 3
+ h support 3 [(3, 1)]
+ h factor 3 1 ('constant residue gcd', 0, 11, 2)
+actual signed offset match -2 A3 [('G', (19, 13)), ('01', (24, 19)), ('02', (25, 26)), ('03', (34, 25)), ('12', (25, 25)), ('13', (34, 24)), ('23', (35, 31)), ('012', (16, 19)), ('013', (26, 19)), ('023', (26, 25)), ('123', (26, 24)), ('P', (16, 29)), ('Z', (16, 19)), ('X', (16, 19))]
+strict CRT coefficient bound bits 1352 degree bound 569
+exact CRT resultant degree 507 primes 22 elapsed 0.4682869170064805
+ h projection G 012 446 446
+strict CRT coefficient bound bits 1355 degree bound 569
+exact CRT resultant degree 507 primes 22 elapsed 0.424797473999206
+ h projection G Z 440 365
+strict CRT coefficient bound bits 1505 degree bound 673
+exact CRT resultant degree 577 primes 24 elapsed 0.6429840769997099
+ h projection G 01 432 3
+ h support 3 [(3, 1)]
+ h factor 3 1 ('constant residue gcd', 0, 11, 2)
+actual signed offset match -1/2 A2 [('G', (19, 16)), ('01', (24, 28)), ('02', (25, 26)), ('03', (34, 31)), ('12', (25, 28)), ('13', (34, 30)), ('23', (35, 31)), ('012', (16, 19)), ('013', (26, 25)), ('023', (26, 22)), ('123', (26, 24)), ('P', (16, 29)), ('Z', (16, 19)), ('X', (16, 19))]
+strict CRT coefficient bound bits 1397 degree bound 617
+exact CRT resultant degree 549 primes 22 elapsed 0.45990987999539357
+ h projection G 012 482 482
+strict CRT coefficient bound bits 1396 degree bound 617
+exact CRT resultant degree 549 primes 22 elapsed 0.4003417649946641
+ h projection G Z 488 380
+strict CRT coefficient bound bits 2070 degree bound 916
+CRT modulus bits 1920 elapsed 0.8655895319971023
+exact CRT resultant degree 811 primes 33 elapsed 0.974523461991339
+ h projection G 01 638 10
+ h support 10 [(3, 1), (7, 1)]
+ h factor 3 1 ('constant residue gcd', 0, 11, 2)
+ h factor 7 1 ('constant residue gcd', 0, 19, 5)
+actual signed offset match -1/2 A3 [('G', (19, 13)), ('01', (24, 19)), ('02', (25, 26)), ('03', (34, 25)), ('12', (25, 25)), ('13', (34, 24)), ('23', (35, 31)), ('012', (16, 19)), ('013', (26, 19)), ('023', (26, 25)), ('123', (26, 24)), ('P', (16, 29)), ('Z', (16, 19)), ('X', (16, 19))]
+strict CRT coefficient bound bits 1159 degree bound 569
+exact CRT resultant degree 507 primes 19 elapsed 0.33907578300568275
+ h projection G 012 446 446
+strict CRT coefficient bound bits 1160 degree bound 569
+exact CRT resultant degree 507 primes 19 elapsed 0.23618459700082894
+ h projection G Z 446 365
+strict CRT coefficient bound bits 1269 degree bound 673
+exact CRT resultant degree 577 primes 20 elapsed 0.3121006569999736
+ h projection G 01 438 3
+ h support 3 [(3, 1)]
+ h factor 3 1 ('constant residue gcd', 0, 11, 2)

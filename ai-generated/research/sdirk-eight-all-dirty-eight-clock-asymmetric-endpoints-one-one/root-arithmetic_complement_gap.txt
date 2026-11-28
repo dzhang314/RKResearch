@@ -1,0 +1,23 @@
+literal complementary gaps v=2-u A2 [('G', (19, 16)), ('01', (24, 26)), ('02', (25, 24)), ('03', (34, 29)), ('12', (25, 27)), ('13', (34, 30)), ('23', (35, 31)), ('012', (16, 19)), ('013', (26, 25)), ('023', (26, 22)), ('123', (26, 24)), ('P', (16, 26)), ('Z', (16, 19)), ('X', (16, 19))]
+strict CRT coefficient bound bits 1512 degree bound 617
+exact CRT resultant degree 549 primes 24 elapsed 0.8547704679949675
+ h projection G 012 497 497
+strict CRT coefficient bound bits 1499 degree bound 617
+exact CRT resultant degree 549 primes 24 elapsed 0.9777647989976685
+ h projection G Z 489 387
+strict CRT coefficient bound bits 2182 degree bound 878
+CRT modulus bits 1920 elapsed 1.6858407489926321
+exact CRT resultant degree 773 primes 35 elapsed 1.9163808589946711
+ h projection G 01 610 0
+ h support 0 []
+literal complementary gaps v=2-u A3 [('G', (19, 13)), ('01', (24, 17)), ('02', (25, 24)), ('03', (34, 23)), ('12', (25, 25)), ('13', (34, 24)), ('23', (35, 31)), ('012', (16, 19)), ('013', (26, 19)), ('023', (26, 25)), ('123', (26, 24)), ('P', (16, 26)), ('Z', (16, 19)), ('X', (16, 19))]
+strict CRT coefficient bound bits 1388 degree bound 569
+exact CRT resultant degree 507 primes 22 elapsed 0.29642768199846614
+ h projection G 012 448 448
+strict CRT coefficient bound bits 1391 degree bound 569
+exact CRT resultant degree 507 primes 22 elapsed 0.3003010780084878
+ h projection G Z 455 372
+strict CRT coefficient bound bits 1445 degree bound 635
+exact CRT resultant degree 539 primes 23 elapsed 0.4344899159914348
+ h projection G 01 404 0
+ h support 0 []

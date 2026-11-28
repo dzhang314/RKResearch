@@ -1,0 +1,6 @@
+invariant and pure determinant (4, 4) (28, 25)
+strict CRT coefficient bound bits 264 degree bound 212
+exact CRT resultant degree 106 primes 5 elapsed 0.013239529987913556
+single exact guarded r-field degree 90
+placement A2 simple residue (p,r)=(19,0), kept invariant degree 4, unit gcd
+placement A3 simple residue (p,r)=(19,0), kept invariant degree 4, unit gcd

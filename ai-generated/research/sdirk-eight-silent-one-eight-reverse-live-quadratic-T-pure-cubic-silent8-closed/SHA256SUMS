@@ -1,0 +1,10 @@
+cbf5a533362ce45a9c4ad7c8b136bbc47e1110c17937efd9ea147d9ca322a419  ai-generated/lean/RKCert/ReviewedNative/SDIRK8QuadraticReverseLowMixedMoment.lean
+828f968e030bfe94a2717c7b06e2f7adade586fd198aa6afa64d6e5da21476cb  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-pure-cubic-silent8-closed/README.md
+33d0d496422543f4b5a1bdf47d5174cb38e6cc633e9be15f83df0fe4b6ecd146  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-pure-cubic-silent8-closed/base_model.py
+414bfc73f1f56611f0350a36fbb8afeca9516a7ed3702bbd7461c38081ffe945  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-pure-cubic-silent8-closed/check_cofactor.py
+023e584ef2c8c3daa2631a1cf261664f4c2a2823f64abe0bf45a6c627855083d  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-pure-cubic-silent8-closed/cubic_local.py
+fd09be5a7d38b7894693b5397ecb1f26e97b93cc65b9118f4d247ac7259f2e1a  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-pure-cubic-silent8-closed/cubic_model.py
+9e3d26fe69a8f77e834aa7e9950c22d94e8ecbcb9a7f34e9dbf1a23d093cabb9  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-pure-cubic-silent8-closed/exact-replay.txt
+4c0a7fa127b052f536941db500d2cd09c2397958e3fe7b0fc17d9ff739ecf327  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-pure-cubic-silent8-closed/lean-4.36.0-replay.txt
+3ed93eaa5aea9a9765d06aeb36c4e1ef79e6d15380b29b817915fe3ee9bc7056  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-pure-cubic-silent8-closed/residue_tools.py
+fa5654a7ded935c707f858afaedac8c056f823b0467b98660665d6b982e994f5  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-pure-cubic-silent8-closed/star_model.py

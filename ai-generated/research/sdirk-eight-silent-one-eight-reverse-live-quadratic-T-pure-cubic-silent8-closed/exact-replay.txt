@@ -1,0 +1,10 @@
+Generic exact quadratic T and L3/L4 cofactor identities verified.
+star exact tail total-loss gcd 1; degree30→17 via true gamma3, four clock gaps, ell3(c)ell3(x)
+star 279 degree17 full gamma factors [(1, 1), (16, 1)] actual s Counter({(1, 1): 1, (16, 1): 1})
+star exact tail total-loss gcd 1; degree30→17 via true gamma3, four clock gaps, ell3(c)ell3(x)
+star 752 degree17 full gamma factors [(1, 1), (16, 1)] actual s Counter({(1, 1): 1, (16, 1): 1})
+arithmetic exact tail total-loss gcd 1; degree30→17 via true gamma3, four clock gaps, ell3(c)ell3(x)
+arithmetic 279 degree17 full gamma factors [(1, 1), (1, 1), (2, 1), (13, 1)] actual s Counter({(1, 1): 2, (2, 1): 1, (13, 1): 1})
+arithmetic exact tail total-loss gcd 1; degree30→17 via true gamma3, four clock gaps, ell3(c)ell3(x)
+arithmetic 752 degree17 full gamma factors [(5, 1), (12, 1)] actual s Counter({(5, 1): 1, (12, 1): 1})
+Quadratic T and pure shifted cubic at actually silent eighth excluded, no common-root division (1.039s).

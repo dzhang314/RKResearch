@@ -45,3 +45,5 @@ done
 ~~~
 
 The rational denominator-ring witness has a pinned Lean proof. This packet records the five additional prime-field witnesses and their exact arithmetic; the native finite-field replays are separate.
+
+The [separate prime-power lift proof](../dirk12-seventeen-positive-characteristic/README.md) now extends the same width to arbitrary positive characteristic, including composite characteristic; it uses more than the prime-field data alone.

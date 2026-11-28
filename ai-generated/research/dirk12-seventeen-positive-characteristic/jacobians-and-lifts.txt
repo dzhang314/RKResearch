@@ -1,0 +1,25 @@
+p 13 Jacobian column pairs {1: (0, 11), 2: (0, 11), 3: (0, 4), 4: (6, 8), 5: (11, 6), 6: (12, 7), 7: (1, 10)} nonzero two-variable minors 15
+selected positions and Jacobian (columns) (1, 4, 0, 11, 6, 8, 12)
+lift degree 2 adjustments 12 10 literal low/top solved
+lift degree 3 adjustments 4 0 literal low/top solved
+lift degree 4 adjustments 5 0 literal low/top solved
+p 17 Jacobian column pairs {1: (7, 4), 2: (5, 15), 3: (11, 16), 4: (9, 10), 5: (9, 10), 6: (8, 3), 7: (2, 13)} nonzero two-variable minors 11
+selected positions and Jacobian (columns) (1, 6, 7, 4, 8, 3, 6)
+lift degree 2 adjustments 5 5 literal low/top solved
+lift degree 3 adjustments 14 7 literal low/top solved
+lift degree 4 adjustments 3 4 literal low/top solved
+p 19 Jacobian column pairs {1: (0, 4), 2: (0, 6), 3: (0, 7), 4: (5, 6), 5: (13, 8), 6: (2, 7), 7: (12, 6)} nonzero two-variable minors 17
+selected positions and Jacobian (columns) (1, 4, 0, 4, 5, 6, 18)
+lift degree 2 adjustments 0 6 literal low/top solved
+lift degree 3 adjustments 11 1 literal low/top solved
+lift degree 4 adjustments 0 0 literal low/top solved
+p 23 Jacobian column pairs {1: (16, 19), 2: (18, 7), 3: (1, 0), 4: (6, 14), 5: (11, 18), 6: (15, 22), 7: (14, 10)} nonzero two-variable minors 19
+selected positions and Jacobian (columns) (1, 3, 16, 19, 1, 0, 4)
+lift degree 2 adjustments 19 4 literal low/top solved
+lift degree 3 adjustments 6 19 literal low/top solved
+lift degree 4 adjustments 14 14 literal low/top solved
+p 151 Jacobian column pairs {1: (135, 65), 2: (83, 12), 3: (93, 33), 4: (132, 128), 5: (29, 51), 6: (118, 149), 7: (58, 125)} nonzero two-variable minors 19
+selected positions and Jacobian (columns) (1, 3, 135, 65, 93, 33, 71)
+lift degree 2 adjustments 31 72 literal low/top solved
+lift degree 3 adjustments 4 114 literal low/top solved
+lift degree 4 adjustments 13 108 literal low/top solved

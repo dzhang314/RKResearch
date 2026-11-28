@@ -6,6 +6,8 @@
 
 **Field-wide DIRK12 upper: 17 stages.** A [five-prime portfolio](research/dirk12-seventeen-all-fields/README.md) handles 13, 17, 19, 23 and 151, the characteristics excluded by the rational tableau’s denominator. Thus 17 stages suffice over every field inverting 12!, by a choice of literal by characteristic. This is an exact-arithmetic portfolio, not a single factorial-only tableau.
 
+**Positive-characteristic DIRK12 upper: 17 stages.** The [two-equation prime-power lifts](research/dirk12-seventeen-positive-characteristic/README.md) extend the five exceptional witnesses to all powers of their primes. Using the rational witness at other primes and Chinese remaindering gives a 17-stage tableau over every nonzero commutative ring of positive characteristic inverting 12!. The uniform bound over arbitrary rings remains 18.
+
 **Factorial-unit DIRK12 upper: 18 stages.** A [single literal Boole-spliced tableau](research/dirk12-eighteen-factorial-boole/README.md) has exact order twelve over every nonzero commutative ring inverting 12!, improving the [previous uniform upper of 19](research/dirk12-nineteen-factorial-paired/README.md). Two independent integer replays check all 7,813 rooted conditions, and two next-order defects with coprime numerators prove exactness over the full ring class. The real optimum remains 15. The [end-to-end Lean theorem](research/dirk12-eighteen-factorial-boole/NATIVE.md) is verified on pinned Lean/Mathlib 4.36.0.
 
 ## Real and ordered-field lower bounds, with real-algebraic upper bounds

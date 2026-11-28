@@ -1,0 +1,11 @@
+cofactor bidegrees [(29, 25), (29, 25), (29, 25), (29, 25), (29, 25)] three proportional shapes exact; two independent finite rank masks [(21, 18), (11, 10), (29, 25), (29, 24)]
+cofactor-live endpoint restrictions (19, 16) (18, 17)
+whole degree-preserving irreducibility modulus 23 (98, 84)
+rational Jacobi Gram positive principal minors ['1/6', '1/720', '1/1512000', '1/53343360000']
+new Jacobi guards [(4, 4), (12, 8), (8, 12)] norms [80, 80] gcd [(60, 1)]
+complete right endpoint projections: degree 361 / 402, exact shared Jacobi factor
+exact H factors removed [1,1,1]; whole small remaining fibre unit, true b degree 17
+exact H factors removed [1,1,1]; whole small remaining fibre unit, true b degree 18
+full guarded width field q 229 (61, 4, 54) derivatives 6 41 actual Q [32, 26, 58, 49, 18] ordinary marks [3, 26]
+full guarded width field rank 186 (23, 10, 8) derivatives 13 8 actual Q [14, 20, 21, 21, 16] ordinary marks [15, 9]
+seconds 6.328278791988851

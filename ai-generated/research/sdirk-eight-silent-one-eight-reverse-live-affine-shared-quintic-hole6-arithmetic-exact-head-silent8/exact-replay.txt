@@ -1,0 +1,14 @@
+Exact head replay, Python FLINT 0.9.0:
+padded degree cap 4613 twice-height bound bits 19062
+certified CRT reconstruction 313 split primes in 149.41 sec
+exact raw gamma degree 4396; p1009 full degree 4396, entire polynomial matches
+exact true gamma^171 n_beta^126 removed; residual gamma degree 3721; p1009 full degree 3721 (with multiplicities)
+guarded exact coefficient fingerprint 6f98464b9fd52d531c28306c4bdd2604005daaca37ad926dc25847420ee7ba60
+exact degree-12 Gauss locator divides Res_r(S0,L4) and occurs exactly squared; degree3697 complement has full coprime reduction
+
+Silent-eighth replay with verified head checkpoint, Python FLINT 0.9.0:
+verified reusable guarded head fingerprint 6f98464b9fd52d531c28306c4bdd2604005daaca37ad926dc25847420ee7ba60
+exact degree-12 Gauss locator divides Res_r(S0,L4) and occurs exactly squared; degree3697 complement has full coprime reduction
+p1009 common gamma degree168 = exact Gauss locator reduction squared times 144
+all full-degree integral r,s,y (degrees 30,2,1), independent ninth 2/4/10 gcds one; complete fibers {('exact Gauss guard', 6): 2, ('actual fifth and ninth', 1): 2, ('actual fifth and ninth', 2): 4, ('actual fifth and ninth', 4): 2, ('actual fifth and ninth', 14): 1, ('actual fifth and ninth', 38): 1, ('actual fifth and ninth', 74): 1}
+normal arithmetic-front actual-sixth, actual silent eighth excluded

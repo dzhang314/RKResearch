@@ -1,0 +1,40 @@
+padded degree cap 4613 twice-height bound bits 19062
+CRT nodes 10 elapsed 4.68
+CRT nodes 20 elapsed 9.25
+CRT nodes 30 elapsed 13.7
+CRT nodes 40 elapsed 18.45
+CRT nodes 50 elapsed 22.76
+CRT nodes 60 elapsed 27.27
+CRT nodes 70 elapsed 31.69
+CRT nodes 80 elapsed 35.98
+CRT nodes 90 elapsed 40.22
+CRT nodes 100 elapsed 44.83
+CRT nodes 110 elapsed 49.25
+CRT nodes 120 elapsed 53.54
+CRT nodes 130 elapsed 58.22
+CRT nodes 140 elapsed 63.2
+CRT nodes 150 elapsed 67.87
+CRT nodes 160 elapsed 72.66
+CRT nodes 170 elapsed 78.31
+CRT nodes 180 elapsed 83.87
+CRT nodes 190 elapsed 89.65
+CRT nodes 200 elapsed 95.27
+CRT nodes 210 elapsed 100.72
+CRT nodes 220 elapsed 107.11
+CRT nodes 230 elapsed 112.85
+CRT nodes 240 elapsed 118.41
+CRT nodes 250 elapsed 124.27
+CRT nodes 260 elapsed 130.5
+CRT nodes 270 elapsed 135.78
+CRT nodes 280 elapsed 140.81
+CRT nodes 290 elapsed 145.89
+CRT nodes 300 elapsed 150.99
+CRT nodes 310 elapsed 156.47
+certified CRT reconstruction 313 split primes in 158.16 sec
+exact raw gamma degree 4396; p1009 full degree 4396, entire polynomial matches
+exact true gamma^171 n_beta^126 removed; residual gamma degree 3721; p1009 full degree 3721 (with multiplicities)
+guarded exact coefficient fingerprint 6f98464b9fd52d531c28306c4bdd2604005daaca37ad926dc25847420ee7ba60
+exact degree-12 Gauss locator divides Res_r(S0,L4) and occurs exactly squared; degree3697 complement has full coprime reduction
+p1009 common gamma degree168 = exact Gauss locator reduction squared times 144
+all full-degree integral r,s,y (degrees 30,2,1), independent ninth 2/4/10 gcds one; complete fibers {('exact Gauss guard', 6): 2, ('actual fifth and ninth', 1): 2, ('actual fifth and ninth', 2): 4, ('actual fifth and ninth', 4): 2, ('actual fifth and ninth', 14): 1, ('actual fifth and ninth', 38): 1, ('actual fifth and ninth', 74): 1}
+normal arithmetic-front actual-sixth, actual silent eighth excluded

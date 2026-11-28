@@ -1,0 +1,28 @@
+==== 4.34.1
+'RKCert.ERK10OuterIsogenyScalars.m2factor1_projective' does not depend on any axioms
+'RKCert.ERK10OuterIsogenyScalars.m2factor2_projective' does not depend on any axioms
+'RKCert.ERK10OuterIsogenyScalars.m2_factorization' depends on axioms: [propext, Quot.sound]
+'RKCert.ERK10OuterIsogenyScalars.m3factor1_projective' does not depend on any axioms
+'RKCert.ERK10OuterIsogenyScalars.m3factor2_projective' does not depend on any axioms
+'RKCert.ERK10OuterIsogenyScalars.m3_factorization' depends on axioms: [propext, Quot.sound]
+==== 4.35.0
+'RKCert.ERK10OuterIsogenyScalars.m2factor1_projective' does not depend on any axioms
+'RKCert.ERK10OuterIsogenyScalars.m2factor2_projective' does not depend on any axioms
+'RKCert.ERK10OuterIsogenyScalars.m2_factorization' depends on axioms: [propext, Quot.sound]
+'RKCert.ERK10OuterIsogenyScalars.m3factor1_projective' does not depend on any axioms
+'RKCert.ERK10OuterIsogenyScalars.m3factor2_projective' does not depend on any axioms
+'RKCert.ERK10OuterIsogenyScalars.m3_factorization' depends on axioms: [propext, Quot.sound]
+==== 4.36.0
+'RKCert.ERK10OuterIsogenyScalars.m2factor1_projective' does not depend on any axioms
+'RKCert.ERK10OuterIsogenyScalars.m2factor2_projective' does not depend on any axioms
+'RKCert.ERK10OuterIsogenyScalars.m2_factorization' depends on axioms: [propext, Quot.sound]
+'RKCert.ERK10OuterIsogenyScalars.m3factor1_projective' does not depend on any axioms
+'RKCert.ERK10OuterIsogenyScalars.m3factor2_projective' does not depend on any axioms
+'RKCert.ERK10OuterIsogenyScalars.m3_factorization' depends on axioms: [propext, Quot.sound]
+==== 4.37.0-rc1
+'RKCert.ERK10OuterIsogenyScalars.m2factor1_projective' does not depend on any axioms
+'RKCert.ERK10OuterIsogenyScalars.m2factor2_projective' does not depend on any axioms
+'RKCert.ERK10OuterIsogenyScalars.m2_factorization' depends on axioms: [propext, Quot.sound]
+'RKCert.ERK10OuterIsogenyScalars.m3factor1_projective' does not depend on any axioms
+'RKCert.ERK10OuterIsogenyScalars.m3factor2_projective' does not depend on any axioms
+'RKCert.ERK10OuterIsogenyScalars.m3_factorization' depends on axioms: [propext, Quot.sound]

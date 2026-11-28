@@ -1,0 +1,9 @@
+b44f84a17b57cd82b45dd463ed84a78b7954b0fe4cdabade510b77c828d6af1a  ai-generated/research/dirk12-fixed-prefix-last-clock-census/README.md
+045a6bdb1be7323a30906d506307b7a5a568428677f4ad2afca33bb9f78120f5  ai-generated/research/dirk12-fixed-prefix-last-clock-census/check-last-clock-census.py
+545d5b9167a8f8779fd25dd44ae1061192d1c3baf7e22a57e9923dcfda0c3193  ai-generated/research/dirk12-fixed-prefix-last-clock-census/exact.txt
+eb111d7486d8742a67cd9536df4860ce0c7c27d1645a3f88415a69ca889c7fa6  ai-generated/research/dirk12-fixed-prefix-last-clock-census/last-clock-candidates.json
+4d4c4fce559a6e70b67f50c356d6cf5cb183b1eb1fe8b21df896d6ae73a14471  ai-generated/research/dirk12-fixed-prefix-last-clock-census/lean-4.34.1.log
+4d4c4fce559a6e70b67f50c356d6cf5cb183b1eb1fe8b21df896d6ae73a14471  ai-generated/research/dirk12-fixed-prefix-last-clock-census/lean-4.35.0.log
+4d4c4fce559a6e70b67f50c356d6cf5cb183b1eb1fe8b21df896d6ae73a14471  ai-generated/research/dirk12-fixed-prefix-last-clock-census/lean-4.36.0.log
+4d4c4fce559a6e70b67f50c356d6cf5cb183b1eb1fe8b21df896d6ae73a14471  ai-generated/research/dirk12-fixed-prefix-last-clock-census/lean-4.37.0-rc1.log
+df099baa7a8dde1fb06bda51d8cff0180049ae9a1c37868936664497e3e1c009  ai-generated/lean/RKCert/ReviewedNative/DIRK12LastClockScalars.lean

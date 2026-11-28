@@ -1,0 +1,804 @@
+{
+  "reflected a=-1/2": [
+    {
+      "U": "-25/2",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-11/4",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-2",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-3/2",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-1",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-7/8",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-4/5",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-3/4",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-11/16",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-9/16",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-1/2",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-25/56",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-3/8",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-7/20",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-1/3",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-5/16",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-2/7",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-5/22",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-1/5",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-5/28",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-3/22",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-5/44",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-1/14",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-1/20",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-1/44",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "1/28",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "1/16",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "1/12",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "1/10",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "1/8",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "11/56",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "1/4",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "5/16",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "7/16",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "1/2",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "11/20",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "5/8",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "3/4",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "5/4",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "7/4",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "5/2",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "49/4",
+      "requires_full_split_primes": []
+    }
+  ],
+  "reflected a=2/3": [
+    {
+      "U": "-215/9",
+      "requires_full_split_primes": [
+        43
+      ]
+    },
+    {
+      "U": "-35/9",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-5/3",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-11/9",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-2/3",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-5/9",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-2/9",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-5/27",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-1/9",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "1/45",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "5/54",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "5/27",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "2/9",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "5/21",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "1/3",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "35/99",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "5/12",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "3/7",
+      "requires_full_split_primes": [
+        43
+      ]
+    },
+    {
+      "U": "4/9",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "1/2",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "11/18",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "2/3",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "43/63",
+      "requires_full_split_primes": [
+        43
+      ]
+    },
+    {
+      "U": "25/36",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "25/33",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "7/9",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "55/63",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "8/9",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "25/27",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "55/54",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "49/45",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "11/9",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "35/27",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "4/3",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "5/3",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "16/9",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "7/3",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "25/9",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "5",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "25",
+      "requires_full_split_primes": [
+        43
+      ]
+    }
+  ],
+  "reflected a=4/5": [
+    {
+      "U": "-35/9",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-11/9",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-7/9",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-2/9",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-1/9",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-1/27",
+      "requires_full_split_primes": [
+        43
+      ]
+    },
+    {
+      "U": "-1/63",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "1/6",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "2/9",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "7/27",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "1/3",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "7/18",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "4/9",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "7/15",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "49/99",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "14/25",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "7/12",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "3/5",
+      "requires_full_split_primes": [
+        43
+      ]
+    },
+    {
+      "U": "49/81",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "2/3",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "43/63",
+      "requires_full_split_primes": [
+        43
+      ]
+    },
+    {
+      "U": "56/81",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "20/27",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "22/27",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "70/81",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "55/63",
+      "requires_full_split_primes": [
+        43
+      ]
+    },
+    {
+      "U": "8/9",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "77/81",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "43/45",
+      "requires_full_split_primes": [
+        43
+      ]
+    },
+    {
+      "U": "35/36",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "224/225",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "35/33",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "49/45",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "10/9",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "7/6",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "11/9",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "35/27",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "4/3",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "25/18",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "11/7",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "43/27",
+      "requires_full_split_primes": [
+        43
+      ]
+    },
+    {
+      "U": "5/3",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "16/9",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "7/3",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "25/9",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "49/9",
+      "requires_full_split_primes": []
+    }
+  ],
+  "released mini": [
+    {
+      "U": "-7",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-27/5",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-4",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-3",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-11/5",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-2",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-9/5",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-5/3",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-7/5",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-11/9",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-6/5",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-9/11",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-4/5",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-43/55",
+      "requires_full_split_primes": [
+        43
+      ]
+    },
+    {
+      "U": "-7/9",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-5/7",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-4/7",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-1/2",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-7/15",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-5/11",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-11/25",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-3/7",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-2/5",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-1/3",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-7/25",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-1/4",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-1/5",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-1/7",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-3/25",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-1/9",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-1/10",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-1/11",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-1/15",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "-1/55",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "1/225",
+      "requires_full_split_primes": [
+        113
+      ]
+    },
+    {
+      "U": "1/55",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "1/21",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "1/15",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "1/10",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "1/9",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "3/25",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "11/75",
+      "requires_full_split_primes": [
+        43
+      ]
+    },
+    {
+      "U": "1/4",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "3/11",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "7/25",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "1/3",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "2/5",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "3/7",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "7/15",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "1/2",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "3/5",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "7/11",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "3/4",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "4/5",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "11/10",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "6/5",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "7/5",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "5/3",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "9/5",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "11/5",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "7/3",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "3",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "5",
+      "requires_full_split_primes": []
+    },
+    {
+      "U": "9",
+      "requires_full_split_primes": []
+    }
+  ]
+}

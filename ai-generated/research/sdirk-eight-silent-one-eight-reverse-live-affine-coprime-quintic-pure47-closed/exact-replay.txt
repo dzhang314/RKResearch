@@ -1,0 +1,9 @@
+star star exact raw gamma degree 224 actual guard degree 92 retained 132
+star star full gamma fields [(4, 2), (14, 2), (21, 2), (27, 2)] ; all 6 complete gap fields exclude silent4 and ordinary-fourth 5–7
+star arithmetic exact raw gamma degree 290 actual guard degree 100 retained 190
+star arithmetic full gamma fields [(1, 1), (7, 1), (10, 1), (13, 1), (18, 1), (19, 1), (25, 1), (34, 1), (63, 1)] ; all 9 complete gap fields exclude silent4 and ordinary-fourth 5–7
+arithmetic star exact raw gamma degree 224 actual guard degree 92 retained 132
+arithmetic star full gamma fields [(1, 2), (2, 2), (10, 2), (53, 2)] ; all 7 complete gap fields exclude silent4 and ordinary-fourth 5–7
+arithmetic arithmetic exact raw gamma degree 290 actual guard degree 100 retained 190
+arithmetic arithmetic full gamma fields [(1, 1), (1, 1), (2, 1), (2, 1), (4, 1), (7, 1), (72, 1), (101, 1)] ; all 8 complete gap fields exclude silent4 and ordinary-fourth 5–7
+all four front/rear modes, 25 complete diagonal factors and 30 gap fields; physical silence 4–7 excluded (8.552s)

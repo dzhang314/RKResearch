@@ -1,0 +1,9 @@
+dbe3c50378fe20d30f349ddca054991e624c9405ef14c91ebe7e917babcf0160  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-affine-coprime-quintic-pure47-closed/README.md
+49c481c5dd36a86456b91819ffb9e21068fc7665f28b019adc1c572811d9b191  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-affine-coprime-quintic-pure47-closed/check_pure_middle.py
+54c6a8b596b3c5ca4696c531b7032579a4fa3ad1a8db87fc1e0bacb1a98c2948  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-affine-coprime-quintic-pure47-closed/exact-replay.txt
+98832ddd41ac0b1bee0f486b584a5f27f58bdacccabdfc978e25f1ec8c0a302b  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-affine-coprime-quintic-pure47-closed/field_helpers.py
+6559d1281ff9e7fe891f9383e87b76932c73af374da67615be61562ce9496110  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-affine-coprime-quintic-pure47-closed/lean-4.36.0-replay.txt
+1e22be5ba668b01830cd0cf2de8883a1ed1f1fb4469562de84117fcea8da20ef  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-affine-coprime-quintic-pure47-closed/middle_model.py
+a5d8564eb50ecc811960add1fe05d3f80629c183dec9fedf2d0f64051aa7a1ce  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-affine-coprime-quintic-pure47-closed/project_middle.py
+6430a4158d3f793c870c3ecb96f6d4f2d87bda63ab1b72f9d7db39222f0f7cbd  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-affine-coprime-quintic-pure47-closed/pure5_model.py
+36fe9cd943267738a364ed630bcabe6dadddab00a13a31108c72c7a831454301  ai-generated/lean/RKCert/ReviewedNative/SDIRK8AffinePureQuinticOrdinaryPegs.lean

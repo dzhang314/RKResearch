@@ -1,0 +1,13 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'RKResearch.Certified.DIRK12TwoCopyHeadCancellation.product_of_residual_reads' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.DIRK12TwoCopyHeadCancellation.cross_of_residual_reads' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.DIRK12TwoCopyHeadCancellation.normalized_compensation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12TwoCopyHeadCancellation.monic_quadratic_from_two_moments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12TwoCopyHeadCancellation.head_reciprocals' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12TwoCopyHeadCancellation.head_top_cancellation' depends on axioms: [propext, Quot.sound]

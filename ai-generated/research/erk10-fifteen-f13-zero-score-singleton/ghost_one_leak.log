@@ -1,0 +1,6 @@
+one active, true zero singleton, mesh 0 ghost 2 leak 1 {3: 400, 4: 1293, 5: 1665}
+one active, true zero singleton, mesh 4 ghost 5 leak 1 {3: 400, 4: 1293, 5: 1665}
+one active, true zero singleton, mesh 5 ghost 6 leak 1 {3: 400, 4: 1293, 5: 1665}
+one active, true zero singleton, mesh 6 ghost 8 leak 1 {3: 400, 4: 1293, 5: 1665}
+one active, true zero singleton, mesh 7 ghost 9 leak 1 {3: 400, 4: 1293, 5: 1665}
+one active, true zero singleton, mesh 8 ghost 12 leak 1 {3: 400, 4: 1293, 5: 1665}

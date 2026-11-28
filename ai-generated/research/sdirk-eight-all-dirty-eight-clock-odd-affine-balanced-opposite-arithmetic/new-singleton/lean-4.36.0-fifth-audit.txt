@@ -1,0 +1,5 @@
+'RKCert.Research.SDIRKEightSingletonFifthScalar.fourth_cubic_numerator' depends on axioms: [propext, Quot.sound]
+'RKCert.Research.SDIRKEightSingletonFifthScalar.opposite_fifth_row' depends on axioms: [propext, Quot.sound]
+'RKCert.Research.SDIRKEightSingletonFifthScalar.quadratic_resultant_zero' depends on axioms: [propext, Quot.sound]
+'RKCert.Research.SDIRKEightSingletonFifthScalar.three_quadratics_determinant_zero' depends on axioms: [propext,
+ Quot.sound]

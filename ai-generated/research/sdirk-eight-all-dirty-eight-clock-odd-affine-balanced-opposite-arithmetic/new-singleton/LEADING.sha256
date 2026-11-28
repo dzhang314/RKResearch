@@ -1,0 +1,7 @@
+635ebd348c00a807272bebd1fb08f244138216633f9fc1ffea65076bad0acf06  ai-generated/research/sdirk-eight-all-dirty-eight-clock-odd-affine-balanced-opposite-arithmetic/new-singleton/LEADING.md
+32c361b47c0424045bf22bea42b36cf52dc4a29bef2e301fb86a266727e6d09f  ai-generated/research/sdirk-eight-all-dirty-eight-clock-odd-affine-balanced-opposite-arithmetic/new-singleton/check_leading.py
+e4481bbb749144792f8ef46c262456c687abfdf49ce6d92bfd355d7e34fe72b4  ai-generated/research/sdirk-eight-all-dirty-eight-clock-odd-affine-balanced-opposite-arithmetic/new-singleton/check_prefix_rank.py
+4e82f4bc513747451e7c9f33a84b7c1d64bfc4747b33676296735d308bd706c4  ai-generated/research/sdirk-eight-all-dirty-eight-clock-odd-affine-balanced-opposite-arithmetic/new-singleton/proof-audit-fifth.lean
+9986c59e7d560b2e30081de291db1952c28c56f8b604b2430a505dee1f94d2ff  ai-generated/research/sdirk-eight-all-dirty-eight-clock-odd-affine-balanced-opposite-arithmetic/new-singleton/OWN-FIFTH.sha256
+e00dd342a6e02d284e9d60017149c2a64a2422086f4a6acca5a32ecbb18bf9cb  ai-generated/research/sdirk-eight-all-dirty-eight-clock-odd-affine-balanced-opposite-arithmetic/new-singleton/SHA256SUMS
+94a3929ce50a747d324c58c828162eafda3660d5a4734569a0fbe59bb3e5a71a  ai-generated/lean/RKCert/Research/SDIRKEightSingletonFifthScalar.lean

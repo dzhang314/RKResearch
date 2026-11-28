@@ -1,0 +1,9 @@
+end laws False False guarded u degree 10
+ fourth fibre 10 raw fourth gcd 0
+ retained fourth gcd 0
+end laws True True guarded u degree 4
+ fourth fibre 4 raw fourth gcd 0
+ retained fourth gcd 0
+ fourth fibre 4 raw fourth gcd 0
+ retained fourth gcd 0
+end laws False True guarded u degree 0

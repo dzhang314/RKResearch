@@ -1,0 +1,3 @@
+actual top split alpha,beta,extra W4: -464/151875 94661/540 -1571967/6160000
+actual whole copies (7, 8, 9) D 16907942895782400000 max numerator bits 89
+nonzero next star 496733/139676866560 next tall bits 92 unpaid gcd 1

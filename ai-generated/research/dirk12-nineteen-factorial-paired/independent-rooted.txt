@@ -1,0 +1,16 @@
+1 1
+2 1
+3 2
+4 4
+5 9
+6 20
+7 48
+8 115
+9 286
+10 719
+11 1842
+12 4766
+all 7813 exact rooted conditions through order twelve passed
+independent exact next bush, tall and common unpaid divisor: 496733/139676866560 -3749711712530761561452796931/50812751001600 1
+mixed 3/10 next defect and integer Bezout: -485825/27935373312 -208128 -212801
+minimum factorial exponent: 5

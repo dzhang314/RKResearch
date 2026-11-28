@@ -1,0 +1,2 @@
+actual head/first body strict taps (Fraction(185, 1701), Fraction(481, 112266), Fraction(-13, 1320))
+forced second diagonal and first body tap -1/32 35/208 outside prime 13

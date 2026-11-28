@@ -1,0 +1,4 @@
+PAID first live off-mesh {'m': 8, 'body': [1, 2, 3, 4, 5, 6, 7, 11, 12], 'heads': [10], 'first': 12, 'second': 11, 'delta': {'1': '-143027/5880600', '2': '20527/3742200', '3': '-1079/54432', '4': '21643/2993760', '5': '-5909/1247400', '6': '29/340200', '7': '493/7484400', '11': '-37/4704480', '12': '481/164656800'}, 'copies': [['5/8', '3/8', 3]], 'offmesh': '7/8', 'second_offset_zero': False}
+AFFINE FREE 12 (1, 2, 3, 4, 5, 6, 8, 9, 10, 11) 8 4 5 2 10 6
+AFFINE FREE 12 (1, 3, 4, 5, 6, 7, 8, 9, 10, 11) 8 4 5 7 10 6
+offmesh scout {'affine fibres': 61680, 'paid new node': 3735, 'paid scalar': 238, 'paid first live': 1, 'free fibre': 2} candidates 1

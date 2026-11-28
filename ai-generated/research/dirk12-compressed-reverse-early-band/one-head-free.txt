@@ -1,0 +1,1 @@
+all-height free fibre: exact unit-gap candidates 3 paid first and second 0 all pins [Fraction(1, 6), Fraction(7, 12), Fraction(5, 4)]

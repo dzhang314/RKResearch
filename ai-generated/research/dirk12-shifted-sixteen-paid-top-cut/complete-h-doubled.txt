@@ -1,0 +1,30 @@
+fixed late -1/4,-1/8,3/8,1/2,5/8,9/8,5/4 kappa -6961/86507520 double-pin count 4 complete h 67
+complete fixed late arithmetic {'paid b divisors': 189, 'paid scalars': 23, 'silent scores guard': 10, 'silent moving weight': 1}
+UNHANDLED insufficient double pins -1/4,1/8,3/8,1/2,5/8,7/8,5/4 pinned moment -1333/1816657920 primes {31: 1, 43: 1} pins (Fraction(1, 1), Fraction(3, 8), Fraction(1, 2))
+fixed late -1/4,1/4,3/8,1/2,5/8,3/4,5/4 kappa 523/21626880 double-pin count 5 complete h 55
+complete fixed late arithmetic {'paid b divisors': 390, 'paid scalars': 61, 'silent scores guard': 25, 'silent moving weight': 1}
+UNHANDLED insufficient double pins -1/8,1/8,3/8,1/2,5/8,7/8,9/8 pinned moment -421/346030080 primes {421: 1} pins (Fraction(1, 1), Fraction(1, 2))
+fixed late -1/8,1/4,3/8,1/2,5/8,3/4,9/8 kappa 3493/259522560 double-pin count 4 complete h 97
+complete fixed late arithmetic {'paid b divisors': 351, 'paid scalars': 45, 'silent scores guard': 16, 'silent moving weight': 1}
+fixed late 1/8,1/4,3/8,1/2,5/8,3/4,7/8 kappa -37/17301504 double-pin count 5 complete h 68
+complete fixed late arithmetic {'paid b divisors': 305, 'paid scalars': 45, 'silent scores guard': 24, 'silent moving weight': 1, 'paid first live': 1}
+fixed late -1/6,1/6,1/4,1/2,3/4,5/6,7/6 kappa 289/38320128 double-pin count 3 complete h 348
+complete fixed late arithmetic {'paid b divisors': 1500, 'paid scalars': 36, 'silent scores guard': 24, 'silent moving weight': 1}
+fixed late -1/6,1/6,1/3,1/2,2/3,5/6,7/6 kappa 19/3079296 double-pin count 4 complete h 147
+complete fixed late arithmetic {'paid b divisors': 651, 'paid scalars': 46, 'silent scores guard': 30}
+fixed late -1/6,1/6,5/12,1/2,7/12,5/6,7/6 kappa 9221/1724405760 double-pin count 4 complete h 73
+complete fixed late arithmetic {'paid b divisors': 215, 'paid scalars': 15, 'silent scores guard': 11, 'silent moving weight': 1}
+fixed late -1/12,1/6,1/4,1/2,3/4,5/6,13/12 kappa 727/153280512 double-pin count 3 complete h 207
+complete fixed late arithmetic {'paid b divisors': 574, 'silent moving weight': 1}
+fixed late 1/12,1/6,1/4,1/2,3/4,5/6,11/12 kappa 29/109486080 double-pin count 4 complete h 114
+complete fixed late arithmetic {'paid b divisors': 283, 'paid scalars': 9, 'silent scores guard': 8, 'silent moving weight': 1}
+fixed late 1/12,1/6,1/3,1/2,2/3,5/6,11/12 kappa -49/61585920 double-pin count 5 complete h 54
+complete fixed late arithmetic {'paid b divisors': 187, 'paid scalars': 19, 'silent scores guard': 16}
+fixed late 1/12,1/6,5/12,1/2,7/12,5/6,11/12 kappa -1411/985374720 double-pin count 4 complete h 121
+complete fixed late arithmetic {'paid b divisors': 452, 'paid scalars': 23, 'silent scores guard': 15, 'silent moving weight': 1}
+fixed late 1/6,1/4,1/3,1/2,2/3,3/4,5/6 kappa -5/1368576 double-pin count 5 complete h 64
+complete fixed late arithmetic {'paid b divisors': 311, 'paid scalars': 45, 'silent scores guard': 27}
+fixed late 1/6,1/4,5/12,1/2,7/12,3/4,5/6 kappa -3229/766402560 double-pin count 4 complete h 87
+complete fixed late arithmetic {'paid b divisors': 330, 'paid scalars': 22, 'silent scores guard': 14, 'silent moving weight': 1}
+fixed late 1/6,1/3,5/12,1/2,7/12,2/3,5/6 kappa -313/61585920 double-pin count 5 complete h 54
+complete fixed late arithmetic {'paid b divisors': 265, 'paid scalars': 46, 'silent scores guard': 28}

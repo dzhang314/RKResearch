@@ -1,0 +1,72 @@
+head determinant raw (68, 0, 0)
+raw rows entry degrees gamma,z [[(8, 1), (7, 1), (6, 1)], [(17, 1), (16, 1), (15, 1)], [(16, 1), (15, 1), (14, 1)], [(79, 2), (78, 2), (77, 2)], [(79, 2), (78, 2), (77, 2)], [(80, 2), (79, 2), (78, 2)]]
+HV defl gamma,d2 (0, 8) (36, 0, 0)
+common row 3 d2 8
+common row 4 d2 8
+common row 5 d2 8
+source minor (0, 1, 2) (38, 2, 2) (25, 2, 2) {'g': 1, 'd2': 2, 'E_x': 2}
+source minor (1, 2, 3) (77, 8, 2) (51, 6, 2) {'g': 2, 'd2': 2, 'D_s': 1, 'E_x': 2, 'Q_x': 1}
+source minor (1, 2, 4) (77, 8, 3) (66, 8, 3) {'g': 1, 'd2': 2, 'E_x': 1}
+source minor (1, 2, 5) (78, 8, 3) (65, 8, 3) {'g': 1, 'd2': 2, 'E_x': 2}
+source minor (0, 1, 3) (69, 7, 3) (64, 7, 3) {'g': 1, 'E_x': 2}
+source minor (0, 1, 4) (69, 7, 3) (64, 7, 3) {'g': 1, 'E_x': 1, 'E_c': 1}
+source minor (0, 1, 5) (70, 7, 4) (65, 7, 4) {'g': 1, 'E_x': 2}
+source minor (0, 3, 4) (99, 12, 4) (57, 6, 4) {'g': 2, 'H_at_s_y': 1, 'E_x': 1, 'E_c': 1}
+raw z-proj (1, 2, 3) (148, 16, 0) elapsed 0.10603562300093472
+kept z-proj (1, 2, 3) (93, 8, 0) {'g': 5, 'H_at_s_y': 1, 'D_s': 1, 'E_x': 1, 'Q_x': 1}
+raw z-proj (1, 2, 4) (201, 22, 0) elapsed 1.3379102389881155
+kept z-proj (1, 2, 4) (116, 10, 0) {'g': 7, 'H_at_s_y': 1, 'D_s': 3, 'E_x': 1, 'E_c': 2, 'Q_x': 1, 'Q_c': 2}
+raw z-proj (1, 2, 5) (199, 22, 0) elapsed 8.1442843949917
+kept z-proj (1, 2, 5) (142, 14, 0) {'g': 7, 'H_at_s_y': 1, 'D_s': 1, 'E_x': 1, 'Q_x': 1}
+raw z-proj (0, 1, 3) (197, 20, 0) elapsed 12.527737273994717
+kept z-proj (0, 1, 3) (125, 10, 0) {'g': 8, 'H_at_s_y': 1, 'D_s': 2, 'E_x': 1, 'E_c': 1, 'Q_x': 2}
+raw z-proj (0, 1, 4) (197, 20, 0) elapsed 15.978961824992439
+kept z-proj (0, 1, 4) (125, 10, 0) {'g': 8, 'H_at_s_y': 1, 'D_s': 2, 'E_x': 1, 'E_c': 1, 'Q_c': 2}
+raw z-proj (0, 1, 5) (222, 22, 0) elapsed 22.81807876699895
+kept z-proj (0, 1, 5) (174, 16, 0) {'g': 8, 'H_at_s_y': 1, 'E_x': 1, 'E_c': 1}
+raw z-proj (0, 3, 4) (206, 20, 0) elapsed 32.7913271360012
+kept z-proj (0, 3, 4) (167, 16, 0) {'g': 11, 'D_s': 2, 'E_x': 1, 'E_c': 1, 'Q_x': 1, 'Q_c': 1}
+exact g guard 12 16 known scale 88 extra threshold 24 pivots [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 2, 4, 5, ('all-zero-at-precision', 1, 9)] total 112
+exact-degree outer then combined residue (1, 2, 3) (1, 2, 4) 1378 1266
+exact-degree outer then combined residue (1, 2, 3) (1, 2, 5) 1766 570
+exact-degree outer then combined residue (1, 2, 3) (0, 1, 4) 1450 438
+exact-degree outer then combined residue (1, 2, 3) (0, 3, 4) 2056 330
+exact-degree outer then combined residue (0, 1, 3) (0, 3, 4) 2710 240
+regular initial geometry x + 338 theta,z 900 336 S,F degree 5 2 gcd 1 tail S,F units [True, True, True, True] paid sixth degree,gcd 2 2
+regular initial geometry x + 443 theta,z 391 31 S,F degree 5 2 gcd 1 tail S,F units [True, True, True, True] paid sixth degree,gcd 2 2
+regular initial geometry x + 911 theta,z 659 0 S,F degree 5 -1 gcd 5 tail S,F units [True, True, False, False] paid sixth degree,gcd 2 2
+regular initial geometry x + 924 theta,z 503 569 S,F degree 5 2 gcd 1 tail S,F units [True, True, True, True] paid sixth degree,gcd 2 2
+regular initial geometry x^2 + 294*x + 267 theta,z 230*g + 7 443*g + 950 S,F degree 5 2 gcd 1 tail S,F units [True, True, True, True] paid sixth degree,gcd 2 2
+regular initial geometry x^2 + 587*x + 759 theta,z 177*g + 312 481*g + 27 S,F degree 5 2 gcd 1 tail S,F units [True, True, True, True] paid sixth degree,gcd 2 2
+regular initial geometry x^4 + 186*x^3 + 234*x^2 + 98*x + 745 theta,z 827*g^3 + 699*g^2 + 744*g + 492 70*g^3 + 368*g^2 + 597*g + 555 S,F degree 5 2 gcd 1 tail S,F units [True, True, True, True] paid sixth degree,gcd 2 2
+regular initial geometry x^5 + 314*x^4 + 295*x^3 + 561*x^2 + 28*x + 714 theta,z 160*g^4 + 78*g^3 + 616*g^2 + 23*g + 368 704*g^4 + 474*g^3 + 459*g^2 + 684*g + 808 S,F degree 5 2 gcd 1 tail S,F units [True, True, True, True] paid sixth degree,gcd 2 2
+regular initial geometry x^6 + 409*x^5 + 384*x^4 + 721*x^3 + 373*x^2 + 549*x + 98 theta,z 333*g^5 + 511*g^4 + 87*g^3 + 760*g^2 + 555*g + 556 336*g^5 + 199*g^4 + 973*g^3 + 278*g^2 + 14*g + 751 S,F degree 5 2 gcd 1 tail S,F units [True, True, True, True] paid sixth degree,gcd 2 2
+regular initial geometry x^7 + 387*x^6 + 393*x^5 + 386*x^4 + 266*x^3 + 802*x^2 + 902*x + 926 theta,z 61*g^6 + 79*g^5 + 403*g^4 + 492*g^3 + 85*g^2 + 135*g + 652 0 S,F degree 5 -1 gcd 5 tail S,F units [True, True, False, False] paid sixth degree,gcd 2 2
+regular initial geometry x^18 + 740*x^17 + 874*x^16 + 414*x^15 + 681*x^14 + 388*x^13 + 254*x^12 + 778*x^11 + 19*x^10 + 259*x^9 + 918*x^8 + 756*x^7 + 16*x^6 + 551*x^5 + 527*x^4 + 492*x^3 + 189*x^2 + 374*x + 388 theta,z 305*g^17 + 534*g^16 + 341*g^15 + 57*g^14 + 792*g^13 + 521*g^12 + 281*g^11 + 504*g^10 + 226*g^9 + 768*g^8 + 481*g^7 + 585*g^6 + 216*g^5 + 762*g^4 + 663*g^3 + 951*g^2 + 975*g + 14 783*g^17 + 820*g^16 + 475*g^15 + 32*g^14 + 331*g^13 + 516*g^12 + 362*g^11 + 317*g^10 + 115*g^9 + g^8 + 570*g^7 + 394*g^6 + 765*g^5 + 601*g^4 + 55*g^3 + 421*g^2 + 20*g + 4 S,F degree 5 2 gcd 1 tail S,F units [True, True, True, True] paid sixth degree,gcd 2 2
+regular initial geometry x^19 + 281*x^18 + 481*x^17 + 451*x^16 + 501*x^15 + 756*x^14 + 763*x^13 + 454*x^12 + 359*x^11 + 628*x^10 + 350*x^9 + 664*x^8 + 109*x^7 + 926*x^6 + 777*x^5 + 307*x^4 + 565*x^3 + 434*x^2 + 371*x + 456 theta,z 911*g^18 + 405*g^17 + 939*g^16 + 236*g^15 + 396*g^14 + 744*g^13 + 221*g^12 + 444*g^11 + 855*g^10 + 541*g^9 + 834*g^8 + 93*g^7 + 383*g^6 + 513*g^5 + 383*g^4 + 879*g^3 + 528*g^2 + 415*g + 302 0 S,F degree 5 -1 gcd 5 tail S,F units [True, True, False, False] paid sixth degree,gcd 2 2
+complete no-guard partition: 9 old monic and new degrees [1, 7, 19]
+normalized exact regular sixth field x + 911 v 974 multiplicity 1 literal intersections [False, False, False]
+cofactor scalar valuation audit x + 911 974 finite 1 pivots [(0, 1, 5), (0, 2, 5)] nonintegral gcd 1 pivots [(0, 1, 5)]
+normalized exact regular sixth field x + 911 v 224 multiplicity 1 literal intersections [False, False, False]
+cofactor scalar valuation audit x + 911 224 finite 0 pivots [] nonintegral gcd 0 pivots []
+regular derivative and paid sixth units x + 911 224 J,E 0 925 seventh affine 75 434
+forced actual seventh residue x + 911 110 S at seventh 898
+pole-scaled actual F5 x + 911 224 110 {'excluded by pole-scaled actual F5 rank': 4}
+regular scale census x + 911 {'excluded both ratio scales': 1, 'excluded pole-scaled F5': 1}
+normalized exact regular sixth field x^7 + 387*x^6 + 393*x^5 + 386*x^4 + 266*x^3 + 802*x^2 + 902*x + 926 v 890*g^6 + 877*g^5 + 359*g^4 + 104*g^3 + 267*g^2 + 773*g + 303 multiplicity 1 literal intersections [False, False, False]
+cofactor scalar valuation audit x^7 + 387*x^6 + 393*x^5 + 386*x^4 + 266*x^3 + 802*x^2 + 902*x + 926 890*g^6 + 877*g^5 + 359*g^4 + 104*g^3 + 267*g^2 + 773*g + 303 finite 1 pivots [(0, 1, 5), (0, 2, 5)] nonintegral gcd 1 pivots [(0, 1, 5)]
+normalized exact regular sixth field x^7 + 387*x^6 + 393*x^5 + 386*x^4 + 266*x^3 + 802*x^2 + 902*x + 926 v 266*g^6 + 414*g^5 + 919*g^4 + 531*g^3 + 598*g^2 + 914*g + 794 multiplicity 1 literal intersections [False, False, False]
+cofactor scalar valuation audit x^7 + 387*x^6 + 393*x^5 + 386*x^4 + 266*x^3 + 802*x^2 + 902*x + 926 266*g^6 + 414*g^5 + 919*g^4 + 531*g^3 + 598*g^2 + 914*g + 794 finite 0 pivots [] nonintegral gcd 0 pivots []
+regular derivative and paid sixth units x^7 + 387*x^6 + 393*x^5 + 386*x^4 + 266*x^3 + 802*x^2 + 902*x + 926 266*g^6 + 414*g^5 + 919*g^4 + 531*g^3 + 598*g^2 + 914*g + 794 J,E 0 147*g^6 + 471*g^5 + 961*g^4 + 193*g^3 + 380*g^2 + 548*g + 339 seventh affine 961*g^6 + 686*g^5 + 22*g^4 + 264*g^3 + 146*g^2 + 806*g + 240 4*g^6 + 64*g^5 + 118*g^4 + 843*g^3 + 376*g^2 + 464*g + 47
+forced actual seventh residue x^7 + 387*x^6 + 393*x^5 + 386*x^4 + 266*x^3 + 802*x^2 + 902*x + 926 727*g + 1 S at seventh 194*g^6 + 36*g^5 + 616*g^4 + 444*g^3 + 286*g^2 + 923*g + 864
+pole-scaled actual F5 x^7 + 387*x^6 + 393*x^5 + 386*x^4 + 266*x^3 + 802*x^2 + 902*x + 926 266*g^6 + 414*g^5 + 919*g^4 + 531*g^3 + 598*g^2 + 914*g + 794 727*g + 1 {'excluded by pole-scaled actual F5 rank': 4}
+regular scale census x^7 + 387*x^6 + 393*x^5 + 386*x^4 + 266*x^3 + 802*x^2 + 902*x + 926 {'excluded both ratio scales': 1, 'excluded pole-scaled F5': 1}
+normalized exact regular sixth field x^19 + 281*x^18 + 481*x^17 + 451*x^16 + 501*x^15 + 756*x^14 + 763*x^13 + 454*x^12 + 359*x^11 + 628*x^10 + 350*x^9 + 664*x^8 + 109*x^7 + 926*x^6 + 777*x^5 + 307*x^4 + 565*x^3 + 434*x^2 + 371*x + 456 v 877*g^18 + 726*g^17 + 472*g^16 + 755*g^15 + 973*g^14 + 522*g^13 + 209*g^12 + 139*g^11 + 28*g^10 + 596*g^9 + 583*g^8 + 388*g^7 + 115*g^6 + 677*g^5 + 329*g^4 + 130*g^3 + 925*g^2 + 198*g + 39 multiplicity 1 literal intersections [False, False, False]
+cofactor scalar valuation audit x^19 + 281*x^18 + 481*x^17 + 451*x^16 + 501*x^15 + 756*x^14 + 763*x^13 + 454*x^12 + 359*x^11 + 628*x^10 + 350*x^9 + 664*x^8 + 109*x^7 + 926*x^6 + 777*x^5 + 307*x^4 + 565*x^3 + 434*x^2 + 371*x + 456 877*g^18 + 726*g^17 + 472*g^16 + 755*g^15 + 973*g^14 + 522*g^13 + 209*g^12 + 139*g^11 + 28*g^10 + 596*g^9 + 583*g^8 + 388*g^7 + 115*g^6 + 677*g^5 + 329*g^4 + 130*g^3 + 925*g^2 + 198*g + 39 finite 1 pivots [(0, 1, 5), (0, 2, 5)] nonintegral gcd 1 pivots [(0, 1, 5)]
+normalized exact regular sixth field x^19 + 281*x^18 + 481*x^17 + 451*x^16 + 501*x^15 + 756*x^14 + 763*x^13 + 454*x^12 + 359*x^11 + 628*x^10 + 350*x^9 + 664*x^8 + 109*x^7 + 926*x^6 + 777*x^5 + 307*x^4 + 565*x^3 + 434*x^2 + 371*x + 456 v 576*g^18 + 547*g^17 + 752*g^16 + 888*g^15 + 427*g^14 + 452*g^13 + 907*g^12 + 789*g^11 + 41*g^10 + 342*g^9 + 685*g^8 + 575*g^7 + 203*g^6 + 264*g^5 + 52*g^4 + 71*g^3 + 194*g^2 + 466*g + 377 multiplicity 1 literal intersections [False, False, False]
+cofactor scalar valuation audit x^19 + 281*x^18 + 481*x^17 + 451*x^16 + 501*x^15 + 756*x^14 + 763*x^13 + 454*x^12 + 359*x^11 + 628*x^10 + 350*x^9 + 664*x^8 + 109*x^7 + 926*x^6 + 777*x^5 + 307*x^4 + 565*x^3 + 434*x^2 + 371*x + 456 576*g^18 + 547*g^17 + 752*g^16 + 888*g^15 + 427*g^14 + 452*g^13 + 907*g^12 + 789*g^11 + 41*g^10 + 342*g^9 + 685*g^8 + 575*g^7 + 203*g^6 + 264*g^5 + 52*g^4 + 71*g^3 + 194*g^2 + 466*g + 377 finite 0 pivots [] nonintegral gcd 0 pivots []
+regular derivative and paid sixth units x^19 + 281*x^18 + 481*x^17 + 451*x^16 + 501*x^15 + 756*x^14 + 763*x^13 + 454*x^12 + 359*x^11 + 628*x^10 + 350*x^9 + 664*x^8 + 109*x^7 + 926*x^6 + 777*x^5 + 307*x^4 + 565*x^3 + 434*x^2 + 371*x + 456 576*g^18 + 547*g^17 + 752*g^16 + 888*g^15 + 427*g^14 + 452*g^13 + 907*g^12 + 789*g^11 + 41*g^10 + 342*g^9 + 685*g^8 + 575*g^7 + 203*g^6 + 264*g^5 + 52*g^4 + 71*g^3 + 194*g^2 + 466*g + 377 J,E 0 918*g^18 + 224*g^17 + 944*g^16 + 32*g^15 + 442*g^14 + 798*g^13 + 891*g^12 + 678*g^11 + 493*g^10 + 297*g^9 + 744*g^8 + 682*g^7 + 207*g^6 + 271*g^5 + 406*g^4 + 621*g^3 + 27*g^2 + 119*g + 847 seventh affine 717*g^18 + 953*g^17 + 476*g^16 + 125*g^15 + 900*g^14 + 338*g^13 + 591*g^12 + 74*g^11 + 354*g^10 + 670*g^9 + 301*g^8 + 379*g^7 + 545*g^6 + 106*g^5 + 14*g^4 + 609*g^3 + 501*g^2 + 397*g + 81 870*g^18 + 147*g^17 + 375*g^16 + 199*g^15 + 591*g^14 + 566*g^13 + 939*g^12 + 149*g^11 + 935*g^10 + 94*g^9 + 272*g^8 + 136*g^7 + 463*g^6 + 552*g^5 + 401*g^4 + 845*g^3 + 803*g^2 + 955*g + 307
+forced actual seventh residue x^19 + 281*x^18 + 481*x^17 + 451*x^16 + 501*x^15 + 756*x^14 + 763*x^13 + 454*x^12 + 359*x^11 + 628*x^10 + 350*x^9 + 664*x^8 + 109*x^7 + 926*x^6 + 777*x^5 + 307*x^4 + 565*x^3 + 434*x^2 + 371*x + 456 727*g + 1 S at seventh 660*g^18 + 485*g^17 + 581*g^16 + 893*g^15 + 576*g^14 + 131*g^13 + 530*g^12 + 161*g^11 + 56*g^10 + 187*g^9 + 401*g^8 + 55*g^7 + 71*g^6 + 909*g^5 + 833*g^4 + 378*g^3 + 726*g^2 + 310*g + 906
+pole-scaled actual F5 x^19 + 281*x^18 + 481*x^17 + 451*x^16 + 501*x^15 + 756*x^14 + 763*x^13 + 454*x^12 + 359*x^11 + 628*x^10 + 350*x^9 + 664*x^8 + 109*x^7 + 926*x^6 + 777*x^5 + 307*x^4 + 565*x^3 + 434*x^2 + 371*x + 456 576*g^18 + 547*g^17 + 752*g^16 + 888*g^15 + 427*g^14 + 452*g^13 + 907*g^12 + 789*g^11 + 41*g^10 + 342*g^9 + 685*g^8 + 575*g^7 + 203*g^6 + 264*g^5 + 52*g^4 + 71*g^3 + 194*g^2 + 466*g + 377 727*g + 1 {'excluded by pole-scaled actual F5 rank': 4}
+regular scale census x^19 + 281*x^18 + 481*x^17 + 451*x^16 + 501*x^15 + 756*x^14 + 763*x^13 + 454*x^12 + 359*x^11 + 628*x^10 + 350*x^9 + 664*x^8 + 109*x^7 + 926*x^6 + 777*x^5 + 307*x^4 + 565*x^3 + 434*x^2 + 371*x + 456 {'excluded both ratio scales': 1, 'excluded pole-scaled F5': 1}
+complete regular V/z census {'excluded': 3}

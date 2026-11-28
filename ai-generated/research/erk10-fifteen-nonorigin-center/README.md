@@ -15,6 +15,9 @@ This cubic is irreducible over \(\mathbb Q\), as already certified
 projectively modulo \(13\). This is **not** a rational tableau
 or a lower-stage-bound result.
 
+The [real embedding analysis](REAL-EMBEDDINGS.md) gives four of these
+tableaux with every stage abscissa in the step interval.
+
 The names \(R,g,a\) on the literal's three relation arrays follow
 the shared integer-verifier schema; here the actual generators
 are \(\tau,d,a\), as recorded by the generator-name field.

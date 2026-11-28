@@ -1,0 +1,7 @@
+'RKCert.ERK10RealEmbeddingScalars.originalQ3ControlledSigns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.ERK10RealEmbeddingScalars.q2ControlledSigns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.ERK10RealEmbeddingScalars.centerControlledSigns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.ERK10RealEmbeddingScalars.centerQuadraticInStepReceipts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.ERK10RealEmbeddingScalars.centerFixedClockReceipts' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+paid h projection 8
+exact h field 8 fourth S gcd degree 0
+paid h trace degree 7
+exact h field 7 endpoint rows 2 2 raw gcd 0 retained 0 []

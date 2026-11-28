@@ -1,0 +1,5 @@
+0a885606b6e71d22d6c26ca4b1139b1ce65b0cf982db9b6b11fbdbc52ded61da  ai-generated/research/dirk11-thirteen-two-localized-reverse-axes-closure/README.md
+708527d6a6ffc4e97b517a731cce6cfe117cfde37fa070b0145d348475784cee  ai-generated/research/dirk11-thirteen-two-localized-reverse-axes-closure/verify.py
+30b39b854f9582b2ae2294c54a7ea3bb80c5df39cdc80981d98cf0b80e0b01f1  ai-generated/research/dirk11-thirteen-two-localized-reverse-axes-closure/exact.txt
+414ede1254e1ee886a233174b322ef94bafeaf49b51e5a0be41e3c0ce8c2094b  ai-generated/research/dirk11-thirteen-two-localized-reverse-axes-closure/lean-versions.txt
+a886835a896d872fa7cc40abdcdb9416d2845c6d8f20544dd56ed874f8a61fc1  ai-generated/lean/RKCert/ReviewedNative/DIRK11LocalizedAxesPrimitive.lean

@@ -1,0 +1,1 @@
+Exact square primitive and first departure determinant; no nonzero second weight assumed.

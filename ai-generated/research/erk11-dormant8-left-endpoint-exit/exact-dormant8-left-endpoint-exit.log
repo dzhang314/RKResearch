@@ -1,0 +1,25 @@
+cofactor bidegrees [(29, 25), (29, 25), (29, 25), (29, 25), (29, 25)] three proportional shapes exact; two independent finite rank masks [(21, 18), (11, 10), (29, 25), (29, 24)]
+cofactor-live endpoint restrictions (19, 16) (18, 17)
+whole degree-preserving irreducibility modulus 23 (98, 84)
+rational Jacobi Gram positive principal minors ['1/6', '1/720', '1/1512000', '1/53343360000']
+new Jacobi guards [(4, 4), (12, 8), (8, 12)] norms [80, 80] gcd [(60, 1)]
+exact small guard degree 8 removed [1, 1, 1, 1, 1, 1] whole live residue gcd 1
+exact small guard degree 12 removed [1] whole live residue gcd 1
+exact H factors removed [1,1,1]; whole small remaining fibre unit, true b degree 18
+whole width ingress 48 (31, 22, 29) derivatives 25 2 b degrees 18 16
+whole degree48 measured cofactor vs left pure representer minor 13
+right exact slope equations [(11, 6), (11, 10), (23, 20)]
+left exact slope equations [(8, 7), (10, 7), (9, 9)]
+b next remainder 5 60 0.0024914649984566495
+b next remainder 4 76 0.005389383994042873
+b next remainder 3 92 0.011859690988785587
+b next remainder 2 100 0.019752567997784354
+b next remainder 1 92 0.026852737995795906
+first exact residue zero remainder at b degrees 2 1 a degrees 92 elapsed 0.029345584989641793
+whole width ingress 57 (19, 10, 3) derivatives 9 4 b degrees 18 16
+whole degree57 simple branch is the exact prohibited right-slope width
+whole width ingress 303 (23, 9, 12) derivatives 20 8 b degrees 18 16
+whole degree 303 actual Q [0, 5, 11, 7, 20] ordinary marks [10, 16]
+whole width ingress 186 (29, 2, 14) derivatives 13 20 b degrees 10 18
+whole degree 186 actual Q [0, 10, 14, 13, 11] ordinary marks [2, 17]
+seconds 19.75280007800029

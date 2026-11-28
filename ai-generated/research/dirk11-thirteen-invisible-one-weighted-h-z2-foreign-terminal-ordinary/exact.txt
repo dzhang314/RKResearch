@@ -1,0 +1,13 @@
+ordinary x and dirty factors cancel; terminal reverse-zero pole cancels q against the Jacobi weight
+Exact grade-five interpolation at first ghost: (r+1)^2/[2(r+2)(5r+6)].
+Exact pre-fourth primitive/Hankel exclusion and degree55 clock projection: z^13 J4^3 D30, unique live r ratio
+F103: clock gate Psi(q)-(q-1) is a unit for both old, pivot, both complementary and the two endpoint roles
+F103: pure diagonal primitive unit for either complementary weighted clock
+F103: both old shadows and pivot cannot all hold
+F103: both old shadow x cannot be first ghost, then neither live nor zero complementary diagonal fits
+F103: old plus pivot shadow x cannot be first ghost, then neither live nor zero complementary diagonal fits
+F113: clock gate Psi(q)-(q-1) is a unit for both old, pivot, both complementary and the two endpoint roles
+F113: pure diagonal primitive unit for either complementary weighted clock
+F113: both old shadows and pivot cannot all hold
+F113: both old shadow x cannot be first ghost, then neither live nor zero complementary diagonal fits
+F113: old plus pivot shadow x cannot be first ghost, then neither live nor zero complementary diagonal fits

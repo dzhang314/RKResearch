@@ -1,0 +1,33 @@
+equal arithmetic gap rear D position/scale 2 1 rows [('Gx', (10, 8)), ('Gz', (4, 6)), ('trace', (15, 12))]
+strict CRT coefficient bound bits 193 degree bound 92
+exact CRT resultant degree 75 primes 4 elapsed 0.004382872997666709
+ projection h 0 1 57 57
+h support 57 [(12, 1), (15, 1), (24, 1), (3, 2)]
+ h factor 12 1 ('constant residue gcd', 0, 29, 0)
+ h factor 15 1 ('constant residue gcd', 0, 13, 11)
+ h factor 24 1 ('subresultant exact forbidden line', 25, 1, 29, 11, 'x + 4')
+ h factor 3 2 ('constant residue gcd', 0, 11, 2)
+equal arithmetic gap rear D position/scale 2 -1 rows [('Gx', (10, 9)), ('Gz', (9, 8)), ('trace', (14, 12)), ('even constant', (5, 8))]
+strict CRT coefficient bound bits 342 degree bound 161
+exact CRT resultant degree 130 primes 6 elapsed 0.025895961007336155
+ projection h 0 1 104 104
+strict CRT coefficient bound bits 530 degree bound 246
+exact CRT resultant degree 216 primes 9 elapsed 0.11415906999900471
+ projection h 0 2 192 0
+h support 0 []
+equal arithmetic gap rear D position/scale 3 1 rows [('Gx', (4, 3)), ('Gz', (10, 8)), ('trace', (15, 12))]
+strict CRT coefficient bound bits 124 degree bound 62
+exact CRT resultant degree 48 primes 2 elapsed 0.002619267994305119
+ projection h 0 1 33 33
+h support 33 [(12, 1), (15, 1), (3, 2)]
+ h factor 12 1 ('subresultant exact forbidden line', 25, 0, 19, 6, 'x + 5')
+ h factor 15 1 ('constant residue gcd', 0, 13, 11)
+ h factor 3 2 ('constant residue gcd', 0, 11, 2)
+equal arithmetic gap rear D position/scale 3 -1 rows [('Gx', (10, 6)), ('Gz', (10, 9)), ('trace', (14, 12)), ('even constant', (5, 8))]
+strict CRT coefficient bound bits 303 degree bound 150
+exact CRT resultant degree 115 primes 5 elapsed 0.014281719995778985
+ projection h 0 1 85 85
+strict CRT coefficient bound bits 431 degree bound 204
+exact CRT resultant degree 177 primes 7 elapsed 0.03188906599825714
+ projection h 0 2 153 0
+h support 0 []

@@ -1,0 +1,28 @@
+4.34.1
+'RKCert.Research.SDIRKEightArithmeticEqualGapCore.reflect_twice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Research.SDIRKEightArithmeticEqualGapCore.parity_if_square_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+4.35.0
+'RKCert.Research.SDIRKEightArithmeticEqualGapCore.reflect_twice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Research.SDIRKEightArithmeticEqualGapCore.parity_if_square_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+4.36.0
+'RKCert.Research.SDIRKEightArithmeticEqualGapCore.reflect_twice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Research.SDIRKEightArithmeticEqualGapCore.parity_if_square_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+4.37.0-rc1
+'RKCert.Research.SDIRKEightArithmeticEqualGapCore.reflect_twice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Research.SDIRKEightArithmeticEqualGapCore.parity_if_square_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

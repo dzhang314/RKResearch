@@ -1,0 +1,22 @@
+strict CRT coefficient bound bits 6839 degree bound 2940
+CRT modulus bits 1920 elapsed 12.190876413995284
+CRT modulus bits 3840 elapsed 26.73530890099937
+CRT modulus bits 5760 elapsed 41.30018713300524
+exact CRT resultant degree 2868 primes 107 elapsed 49.86152722299448
+ projection h 0 1 2868 2868
+strict CRT coefficient bound bits 5681 degree bound 2436
+CRT modulus bits 1920 elapsed 10.962408102001064
+CRT modulus bits 3840 elapsed 19.948419512002147
+exact CRT resultant degree 2376 primes 89 elapsed 30.023864711009082
+ projection h 0 2 2376 931
+genuine linear P factor degree/multiplicity (43, 4) ('no d over any u root', 19, 7, [('x + 6', 0, '1', ['G', '01', '02', '03', '12', '13', '23', '013', '023', '123'])])
+genuine linear P factor degree/multiplicity (3, 6) ('no d over any u root', 19, 7, [('x + 6', 0, '1', ['G', '01', '02', '03', '12', '13', '23', '013', '023', '123'])])
+genuine linear P factor degree/multiplicity (3, 6) ('no d over any u root', 31, 21, [('x + 26', 0, '1', ['G', '01', '02', '03', '12', '13', '23', '013', '023', '123', 'Z'])])
+genuine linear P factor degree/multiplicity (12, 6) ('no d over any u root', 23, 5, [('x + 17', 0, '1', ['G', '01', '02', '03', '12', '13', '23', '012', '013', '023', '123', 'Z', 'X'])])
+genuine linear P factor degree/multiplicity (15, 6) ('no d over any u root', 29, 8, [('x + 3', 0, '1', ['G', '01', '02', '03', '12', '13', '23', '012', '013', '023', '123', 'X'])])
+genuine linear P factor degree/multiplicity (24, 6) ('no d over any u root', 11, 7, [('x + 9', 0, '1', ['G', '01', '02', '03', '12', '012', '013', '023', '123', 'Z', 'X'])])
+genuine linear P factor degree/multiplicity (3, 7) ('linear true guard remainder', 9, 29, 13, 'x + 3')
+genuine linear P factor degree/multiplicity (7, 7) ('no d over any u root', 13, 4, [('x + 5', 0, '1', ['G', '01', '02', '03', '12', '13', '23', '012', '013', '023', '123', 'Z', 'X'])])
+genuine linear P factor degree/multiplicity (4, 14) ('direct exact coefficient gcd', 2, [(4, 1), (9, 1)])
+genuine linear P factor degree/multiplicity (12, 18) ('true guard power fills degree cap', 17, 5, 2, '-2*d^5 + 10*d^4 - 23/2*d^3 - 4*d^2 + 7/2*d + 1')
+genuine linear P factor degree/multiplicity (1, 75) ('direct exact coefficient gcd', 7, [(4, 2), (7, 3), (9, 2)])

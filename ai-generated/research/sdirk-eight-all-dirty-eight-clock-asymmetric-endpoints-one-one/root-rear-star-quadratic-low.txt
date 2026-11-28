@@ -1,0 +1,39 @@
+exact two-dimensional CRT bound bits/grid/actual/primes/time 336 (155, 117) (136, 114) 6 1.1708045279956423
+exact two-dimensional CRT bound bits/grid/actual/primes/time 337 (155, 117) (136, 114) 6 1.3292975580116035
+strict CRT coefficient bound bits 183 degree bound 85
+exact CRT resultant degree 82 primes 3 elapsed 0.003156318998662755
+low-low exact h projection degree 82
+low chart low-low h degree 3 mult 1 ('no d', 19, 7, 13, '01', ['G', '01', '02', '03', '12', '13', '23', '013', '023', '123'])
+low chart low-low h degree 4 mult 1 ('no d', 13, 11, 5, '01', ['G', '01', '02', '03', '12', '13', '23', '012', '013', '023', '123', 'Z', 'X'])
+low chart low-low h degree 6 mult 1 ('no d', 11, 6, 0, '02', ['01', '02', '03', '12', '13', '23', '012', '013', '023', '123', 'P', 'Z', 'X'])
+low chart low-low h degree 67 mult 1 ('no d', 17, 13, 3, '01', ['G', '01', '02', '03', '12', '13', '23', '012', '013', '023', '123', 'P', 'Z', 'X'])
+low chart low-low h degree 1 mult 2 ('no d', 11, 1, 8, '03', ['G', '01', '02', '03', '13', '23', '013', '023'])
+strict CRT coefficient bound bits 2584 degree bound 1159
+CRT modulus bits 1920 elapsed 2.173201166995568
+exact CRT resultant degree 1121 primes 41 elapsed 2.9818045439897105
+low-high exact h projection degree 1121
+low chart low-high h degree 1 mult 1 ('no d', 13, 5, 5, '12', ['G', '01', '02', '03', '13', '23', '012', '013', '023', '123', 'P', 'Z', 'X'])
+low chart low-high h degree 2 mult 1 ('no d', 17, 12, 12, '012', ['G', '01', '02', '03', '12', '13', '23', '012', '013', '023', '123', 'P', 'Z', 'X'])
+low chart low-high h degree 5 mult 1 ('no d', 17, 8, 8, '12', ['12', '13', '23', '012', '013', '023', '123', 'P', 'Z', 'X'])
+low chart low-high h degree 101 mult 1 ('no d', 41, 30, 12, '01', ['G', '01', '02', '03', '12', '13', '23', '012', '013', '023', '123', 'P', 'X'])
+low chart low-high h degree 103 mult 1 ('no d', 11, 6, 0, '02', ['01', '02', '03', '12', '13', '23', '012', '013', '023', '123', 'P', 'Z', 'X'])
+low chart low-high h degree 791 mult 1 ('no d', 11, 4, 0, '01', ['G', '01', '02', '12', '13', '23', '012', '013', '023', '123', 'P', 'Z', 'X'])
+low chart low-high h degree 3 mult 3 ('no d', 31, 21, 5, 'Z', ['G', '01', '02', '03', '12', '13', '23', '013', '023', '123', 'Z'])
+low chart low-high h degree 3 mult 4 ('no d', 19, 10, 4, '13', ['G', '01', '02', '03', '12', '13', '23', '013', '023', '123'])
+low chart low-high h degree 4 mult 4 ('no d', 13, 11, 5, '01', ['G', '01', '02', '03', '12', '13', '23', '012', '013', '023', '123', 'Z', 'X'])
+low chart low-high h degree 12 mult 6 ('subresultant exact forbidden line', 7, 0, 17, 5, 'x + 1')
+low chart low-high h degree 1 mult 9 ('no d', 19, 1, 7, '02', ['G', '03', '13', '23'])
+strict CRT coefficient bound bits 2338 degree bound 1129
+CRT modulus bits 1920 elapsed 2.1508886530064046
+exact CRT resultant degree 1117 primes 37 elapsed 2.6242155929940054
+high-low exact h projection degree 1117
+low chart high-low h degree 1 mult 1 ('no d', 11, 5, 8, '01', ['01', '02', '03', '12', '13', '23', '012', '013', '023', '123', 'P', 'Z', 'X'])
+low chart high-low h degree 98 mult 1 ('no d', 19, 5, 3, '03', ['G', '01', '02', '03', '12', '13', '23', '012', '013', '023', '123', 'P', 'Z', 'X'])
+low chart high-low h degree 107 mult 1 ('no d', 17, 13, 10, '01', ['G', '01', '02', '12', '13', '23', '013', '023', '123', 'P', 'Z'])
+low chart high-low h degree 791 mult 1 ('no d', 11, 10, 2, 'P', ['G', '01', '02', '03', '12', '13', '23', '012', '123', 'P', 'Z', 'X'])
+low chart high-low h degree 3 mult 3 ('linear true guard remainder', 9, 11, 8, 'x + 6')
+low chart high-low h degree 15 mult 3 ('no d', 29, 20, 26, '013', ['G', '01', '02', '03', '12', '13', '23', '013', '023', '123'])
+low chart high-low h degree 3 mult 4 ('no d', 19, 10, 4, '13', ['G', '01', '02', '03', '12', '13', '23', '013', '023', '123'])
+low chart high-low h degree 4 mult 7 ('no d over any u root', 23, 9, [('x + 7', 0, '1', ['G', '01', '02', '03', '12', '13', '23', '012', '013', '023', '123', 'Z', 'X']), ('x + 5', 0, '1', ['G', '01', '02', '03', '12', '13', '23', '012', '013', '023', '123', 'Z', 'X'])])
+low chart high-low h degree 1 mult 26 ('direct exact coefficient gcd', 2, [(4, 2)])
+Only the two (103,73) factors intersecting at an unknown point remain; no exclusion inferred there.

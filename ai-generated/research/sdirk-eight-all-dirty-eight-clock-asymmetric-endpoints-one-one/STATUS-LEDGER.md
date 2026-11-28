@@ -8,3 +8,5 @@ Continue the [oriented D/S ledger](../sdirk-eight-all-dirty-eight-clock-asymmetr
 At D/S, the counts (2,2), (1,2), and (2,1) are independently excluded as cited by the preceding ledger. In (1,1), only the different-visible-D, genuinely affine front-arithmetic case remains. Counts (2,0) and (1,0) are separate. S/S and the separate nine-/ten-clock profiles are outside scope. There is no global stage-floor change.
 
 For a true rear star in the remaining affine branch, the [centered fit](REAR-STAR-CENTERED-RANK.md) cannot lose rank. At full rank the [squared-gap equation](REAR-STAR-PURE-IDENTITY.md) cannot vanish identically. The remaining nonzero equation requires further elimination; these tests do not close the rear star.
+
+The [updated chronological ledger](FRONT-OTHER-LEDGER.md) records the exact rear-star degree-one and low-factor exits, and the [same-clock requirement](REAR-STAR-SAME-SIGN.md) on the still-open high/high intersection. Separately, the [equal-gap arithmetic proof](ARITHMETIC-EQUAL-GAP.md) excludes both reflected arithmetic placements when their actual gap matches the front gap. Unequal gaps are not excluded here.

@@ -1,0 +1,21 @@
+ h=1 row G (5, 6)
+ h=1 row 01 (10, 10)
+ h=1 row 02 (10, 10)
+ h=1 row 03 (11, 14)
+ h=1 row 12 (8, 9)
+ h=1 row 13 (11, 13)
+ h=1 row 23 (12, 14)
+ h=1 row 012 (2, 4)
+ h=1 row 013 (9, 10)
+ h=1 row 023 (9, 10)
+ h=1 row 123 (6, 7)
+ h=1 row P (5, 2)
+ h=1 row Z (6, 5)
+ h=1 row X (2, 4)
+strict CRT coefficient bound bits 154 degree bound 40
+exact CRT resultant degree 40 primes 3 elapsed 0.008001009991858155
+ projection h 0 1 40 40
+strict CRT coefficient bound bits 259 degree bound 70
+exact CRT resultant degree 70 primes 5 elapsed 0.008173241003532894
+ projection h 0 2 64 0
+ h=1 exact u factors []

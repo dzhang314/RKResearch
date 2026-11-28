@@ -1,0 +1,10 @@
+1ebe95474541755b92a5810f32b9fbf3a64ee2ecb6c7fde6cce5ee79ce2b061e  ai-generated/lean/RKCert/ReviewedNative/SDIRK8QuadraticReverseSharedQuinticScalar.lean
+019f7afaccc4670718054f8fedc62eb71b9c4f85ab88f5c95ce5130926feb3bb  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-zero-l3-silent8-closed/README.md
+33d0d496422543f4b5a1bdf47d5174cb38e6cc633e9be15f83df0fe4b6ecd146  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-zero-l3-silent8-closed/base_model.py
+f4b6c12518ad6078c176d7af113c6a34d098ac90ffcb2016de317cb6ff0e54eb  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-zero-l3-silent8-closed/check_cofactor.py
+79e6adaa244d662e403b63b05c31e04218cc1efca9354d779ad90fdaeea0d197  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-zero-l3-silent8-closed/exact-replay.txt
+a2bae3c32794144b866992131a882d29dcd713c94de7178f452f0c59a809e930  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-zero-l3-silent8-closed/lean-4.36.0-replay.txt
+3ed93eaa5aea9a9765d06aeb36c4e1ef79e6d15380b29b817915fe3ee9bc7056  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-zero-l3-silent8-closed/residue_tools.py
+fa5654a7ded935c707f858afaedac8c056f823b0467b98660665d6b982e994f5  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-zero-l3-silent8-closed/star_model.py
+603c9847678b095477c2ba7b26fd6f9a5526d9a2641d039b7bde7ad6beed65f9  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-zero-l3-silent8-closed/zero_local.py
+a8e4067e010178787e931e1c9c7547e2581e02d3cd0fd419272d453213b6441f  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-zero-l3-silent8-closed/zero_model.py

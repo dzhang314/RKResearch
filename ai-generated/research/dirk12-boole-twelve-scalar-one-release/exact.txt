@@ -1,0 +1,3 @@
+fixed early, one moving ordinary: {'rational third residual target': 5932, 'distinct position': 5754, 'strict third actual': 5412, 'rational complex moving': 4414, 'zero scalar': 180, 'base already exact': 4}
+paid scalar rules, paid first taps, free symbolic families: 0 0 0
+sorted rational survivor SHA-256: 0201b00896d67658424180fb4d6eb9160b8743d816601f1925b861fb7c95168c

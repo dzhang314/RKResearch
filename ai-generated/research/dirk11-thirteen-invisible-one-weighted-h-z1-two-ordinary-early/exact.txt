@@ -1,0 +1,62 @@
+Exact pre-fourth primitive/Hankel exclusion and degree55 clock projection: z^13 J4^3 D30, unique live r ratio
+103 pre ('old', 'other') all three remaining heads before a and true fifth diagonal debit fails
+103 pre ('old', 'pivot') all three remaining heads before a and true fifth diagonal debit fails
+103 pre ('old', 'fourth') all three remaining heads before a and true fifth diagonal debit fails
+103 pre ('old', 'fifth') both unaliased early and unaliased fourth forbid foreign leader
+103 pre ('old', 'origin') both unaliased early and unaliased fourth forbid foreign leader
+103 pre ('pivot', 'fourth') all three remaining heads before a and true fifth diagonal debit fails
+103 pre ('pivot', 'fifth') both unaliased early and unaliased fourth forbid foreign leader
+103 pre ('pivot', 'origin') both unaliased early and unaliased fourth forbid foreign leader
+103 post ('old', 'other') all three remaining heads before a and true fifth diagonal debit fails
+103 post ('old', 'pivot') all three remaining heads before a and true fifth diagonal debit fails
+103 post ('old', 'fourth') all three remaining heads before a and true fifth diagonal debit fails
+103 post ('old', 'fifth') both unaliased early and unaliased fourth forbid foreign leader
+103 post ('old', 'origin') both unaliased early and unaliased fourth forbid foreign leader
+103 post ('pivot', 'fourth') all three remaining heads before a and true fifth diagonal debit fails
+103 post ('pivot', 'fifth') both unaliased early and unaliased fourth forbid foreign leader
+103 post ('pivot', 'origin') both unaliased early and unaliased fourth forbid foreign leader
+127 pre ('old', 'other') all three remaining heads before a and true fifth diagonal debit fails
+127 pre ('old', 'pivot') all three remaining heads before a and true fifth diagonal debit fails
+127 pre ('old', 'fourth') all three remaining heads before a and true fifth diagonal debit fails
+127 pre ('old', 'fifth') both unaliased early and unaliased fourth forbid foreign leader
+127 pre ('old', 'origin') both unaliased early and unaliased fourth forbid foreign leader
+127 pre ('pivot', 'fourth') all three remaining heads before a and true fifth diagonal debit fails
+127 pre ('pivot', 'fifth') both unaliased early and unaliased fourth forbid foreign leader
+127 pre ('pivot', 'origin') both unaliased early and unaliased fourth forbid foreign leader
+127 post ('old', 'other') all three remaining heads before a and true fifth diagonal debit fails
+127 post ('old', 'pivot') all three remaining heads before a and true fifth diagonal debit fails
+127 post ('old', 'fourth') all three remaining heads before a and true fifth diagonal debit fails
+127 post ('old', 'fifth') both unaliased early and unaliased fourth forbid foreign leader
+127 post ('old', 'origin') both unaliased early and unaliased fourth forbid foreign leader
+127 post ('pivot', 'fourth') all three remaining heads before a and true fifth diagonal debit fails
+127 post ('pivot', 'fifth') both unaliased early and unaliased fourth forbid foreign leader
+127 post ('pivot', 'origin') both unaliased early and unaliased fourth forbid foreign leader
+Exact pre-fourth primitive/Hankel exclusion and degree55 clock projection: z^13 J4^3 D30, unique live r ratio
+127 ('old', 'other') reconstructed shadow
+127 ('old', 'other') foreign all first-two orders impossible
+127 ('old', 'other') old all first-two orders impossible
+127 ('old', 'other') other all first-two orders impossible
+127 ('old', 'pivot') reconstructed shadow
+127 ('old', 'pivot') foreign all first-two orders impossible
+127 ('old', 'pivot') old all first-two orders impossible
+127 ('old', 'pivot') pivot all first-two orders impossible
+127 ('old', 'fourth') reconstructed shadow
+127 ('old', 'fourth') foreign all first-two orders impossible
+127 ('old', 'fourth') old all first-two orders impossible
+127 ('old', 'fourth') fourth all first-two orders impossible
+127 ('old', 'fifth') reconstructed shadow
+127 ('old', 'fifth') foreign all first-two orders impossible
+127 ('old', 'fifth') old all first-two orders impossible
+127 ('old', 'fifth') fifth all first-two orders impossible
+127 ('old', 'origin') reconstructed shadow
+127 ('old', 'origin') extra unaliased read impossible
+127 ('pivot', 'fourth') reconstructed shadow
+127 ('pivot', 'fourth') foreign all first-two orders impossible
+127 ('pivot', 'fourth') pivot all first-two orders impossible
+127 ('pivot', 'fourth') fourth all first-two orders impossible
+127 ('pivot', 'fifth') reconstructed shadow
+127 ('pivot', 'fifth') foreign all first-two orders impossible
+127 ('pivot', 'fifth') pivot all first-two orders impossible
+127 ('pivot', 'fifth') fifth all first-two orders impossible
+127 ('pivot', 'origin') reconstructed shadow
+127 ('pivot', 'origin') extra unaliased read impossible

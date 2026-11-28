@@ -1,0 +1,236 @@
+local-axis live entries, two-pure relocation, grouped mask and early literal departure verified
+Exact pre-fourth primitive/Hankel exclusion and degree55 clock projection: z^13 J4^3 D30, unique live r ratio
+F103: ordinary clock guards exclude every D-live pre-ghost
+F103: pure fourth ordinary row with D=0 fails the actual adjacent scalar
+F103: compensated ordinary guard checked at 103 on both old and both complementary roles
+F103: pure fifth ordinary row with D=0 fails the compensated first output
+F127: ordinary clock guards exclude every D-live pre-ghost
+F127: pure fourth ordinary row with D=0 fails the actual adjacent scalar
+F127: compensated ordinary guard checked at 103 on both old and both complementary roles
+F127: pure fifth ordinary row with D=0 fails the compensated first output
+Exact pre-fourth primitive/Hankel exclusion and degree55 clock projection: z^13 J4^3 D30, unique live r ratio
+F103: both-old two early unaliased reads exclude pure or aliased fourth in every driver branch
+F103: old-and-pivot two early unaliased reads exclude pure or aliased fourth in every driver branch
+F103: old single unaliased prefix makes pre genuine foreign leader impossible
+F103: old single unaliased prefix makes post genuine foreign leader impossible
+F103: old single unaliased prefix excludes immediate fifth by inconsistent two linear pole rows
+F103: pivot single unaliased prefix makes pre genuine foreign leader impossible
+F103: pivot single unaliased prefix makes post genuine foreign leader impossible
+F103: pivot single unaliased prefix excludes immediate fifth by inconsistent two linear pole rows
+F127: both-old two early unaliased reads exclude pure or aliased fourth in every driver branch
+F127: old-and-pivot two early unaliased reads exclude pure or aliased fourth in every driver branch
+F127: old single unaliased prefix makes pre genuine foreign leader impossible
+F127: old single unaliased prefix makes post genuine foreign leader impossible
+F127: old single unaliased prefix excludes immediate fifth by inconsistent two linear pole rows
+F127: pivot single unaliased prefix makes pre genuine foreign leader impossible
+F127: pivot single unaliased prefix makes post genuine foreign leader impossible
+F127: pivot single unaliased prefix excludes immediate fifth by inconsistent two linear pole rows
+one-dirty second-head scalar and grouped late-head weight cancellation verified exactly
+Exact pre-fourth primitive/Hankel exclusion and degree55 clock projection: z^13 J4^3 D30, unique live r ratio
+F103: clock gate Psi(q)-(q-1) is a unit for both old, pivot, both complementary and the two endpoint roles
+F103: pure diagonal primitive unit for either complementary weighted clock
+F103: unmarked fourth after three unmarked prefix reads is impossible in both driver cases.
+F103: if both early prefix and fifth are unmarked, the compensated fifth fails.
+F103: double-late foreign weighted, two foreign head order impossible
+F103: double-late foreign weighted, foreign,a head order impossible
+F103: double-late foreign weighted, a,foreign head order impossible
+F103: double-late foreign weighted, foreign,b head order impossible
+F103: double-late foreign weighted, b,foreign head order impossible
+F103: double-late foreign weighted, a,b head order impossible
+F103: double-late foreign weighted, b,a head order impossible
+F103: double-late weighted a, two foreign head order impossible
+F103: double-late weighted a, foreign,a head order impossible
+F103: double-late weighted a, a,foreign head order impossible
+F103: double-late weighted a, foreign,b head order impossible
+F103: double-late weighted a, b,foreign head order impossible
+F103: double-late weighted a, a,b head order impossible
+F103: double-late weighted a, b,a head order impossible
+F103: double-late weighted b, two foreign head order impossible
+F103: double-late weighted b, foreign,a head order impossible
+F103: double-late weighted b, a,foreign head order impossible
+F103: double-late weighted b, foreign,b head order impossible
+F103: double-late weighted b, b,foreign head order impossible
+F103: double-late weighted b, a,b head order impossible
+F103: double-late weighted b, b,a head order impossible
+F127: clock gate Psi(q)-(q-1) is a unit for both old, pivot, both complementary and the two endpoint roles
+F127: pure diagonal primitive unit for either complementary weighted clock
+F127: unmarked fourth after three unmarked prefix reads is impossible in both driver cases.
+F127: if both early prefix and fifth are unmarked, the compensated fifth fails.
+F127: double-late foreign weighted, two foreign head order impossible
+F127: double-late foreign weighted, foreign,a head order impossible
+F127: double-late foreign weighted, a,foreign head order impossible
+F127: double-late foreign weighted, foreign,b head order impossible
+F127: double-late foreign weighted, b,foreign head order impossible
+F127: double-late foreign weighted, a,b head order impossible
+F127: double-late foreign weighted, b,a head order impossible
+F127: double-late weighted a, two foreign head order impossible
+F127: double-late weighted a, foreign,a head order impossible
+F127: double-late weighted a, a,foreign head order impossible
+F127: double-late weighted a, foreign,b head order impossible
+F127: double-late weighted a, b,foreign head order impossible
+F127: double-late weighted a, a,b head order impossible
+F127: double-late weighted a, b,a head order impossible
+F127: double-late weighted b, two foreign head order impossible
+F127: double-late weighted b, foreign,a head order impossible
+F127: double-late weighted b, a,foreign head order impossible
+F127: double-late weighted b, foreign,b head order impossible
+F127: double-late weighted b, b,foreign head order impossible
+F127: double-late weighted b, a,b head order impossible
+F127: double-late weighted b, b,a head order impossible
+Exact pre-fourth primitive/Hankel exclusion and degree55 clock projection: z^13 J4^3 D30, unique live r ratio
+103 pre ('old', 'other') all three remaining heads before a and true fifth diagonal debit fails
+103 pre ('old', 'pivot') all three remaining heads before a and true fifth diagonal debit fails
+103 pre ('old', 'fourth') all three remaining heads before a and true fifth diagonal debit fails
+103 pre ('old', 'fifth') both unaliased early and unaliased fourth forbid foreign leader
+103 pre ('old', 'origin') both unaliased early and unaliased fourth forbid foreign leader
+103 pre ('pivot', 'fourth') all three remaining heads before a and true fifth diagonal debit fails
+103 pre ('pivot', 'fifth') both unaliased early and unaliased fourth forbid foreign leader
+103 pre ('pivot', 'origin') both unaliased early and unaliased fourth forbid foreign leader
+103 post ('old', 'other') all three remaining heads before a and true fifth diagonal debit fails
+103 post ('old', 'pivot') all three remaining heads before a and true fifth diagonal debit fails
+103 post ('old', 'fourth') all three remaining heads before a and true fifth diagonal debit fails
+103 post ('old', 'fifth') both unaliased early and unaliased fourth forbid foreign leader
+103 post ('old', 'origin') both unaliased early and unaliased fourth forbid foreign leader
+103 post ('pivot', 'fourth') all three remaining heads before a and true fifth diagonal debit fails
+103 post ('pivot', 'fifth') both unaliased early and unaliased fourth forbid foreign leader
+103 post ('pivot', 'origin') both unaliased early and unaliased fourth forbid foreign leader
+127 pre ('old', 'other') all three remaining heads before a and true fifth diagonal debit fails
+127 pre ('old', 'pivot') all three remaining heads before a and true fifth diagonal debit fails
+127 pre ('old', 'fourth') all three remaining heads before a and true fifth diagonal debit fails
+127 pre ('old', 'fifth') both unaliased early and unaliased fourth forbid foreign leader
+127 pre ('old', 'origin') both unaliased early and unaliased fourth forbid foreign leader
+127 pre ('pivot', 'fourth') all three remaining heads before a and true fifth diagonal debit fails
+127 pre ('pivot', 'fifth') both unaliased early and unaliased fourth forbid foreign leader
+127 pre ('pivot', 'origin') both unaliased early and unaliased fourth forbid foreign leader
+127 post ('old', 'other') all three remaining heads before a and true fifth diagonal debit fails
+127 post ('old', 'pivot') all three remaining heads before a and true fifth diagonal debit fails
+127 post ('old', 'fourth') all three remaining heads before a and true fifth diagonal debit fails
+127 post ('old', 'fifth') both unaliased early and unaliased fourth forbid foreign leader
+127 post ('old', 'origin') both unaliased early and unaliased fourth forbid foreign leader
+127 post ('pivot', 'fourth') all three remaining heads before a and true fifth diagonal debit fails
+127 post ('pivot', 'fifth') both unaliased early and unaliased fourth forbid foreign leader
+127 post ('pivot', 'origin') both unaliased early and unaliased fourth forbid foreign leader
+Exact pre-fourth primitive/Hankel exclusion and degree55 clock projection: z^13 J4^3 D30, unique live r ratio
+127 ('old', 'other') reconstructed shadow
+127 ('old', 'other') foreign all first-two orders impossible
+127 ('old', 'other') old all first-two orders impossible
+127 ('old', 'other') other all first-two orders impossible
+127 ('old', 'pivot') reconstructed shadow
+127 ('old', 'pivot') foreign all first-two orders impossible
+127 ('old', 'pivot') old all first-two orders impossible
+127 ('old', 'pivot') pivot all first-two orders impossible
+127 ('old', 'fourth') reconstructed shadow
+127 ('old', 'fourth') foreign all first-two orders impossible
+127 ('old', 'fourth') old all first-two orders impossible
+127 ('old', 'fourth') fourth all first-two orders impossible
+127 ('old', 'fifth') reconstructed shadow
+127 ('old', 'fifth') foreign all first-two orders impossible
+127 ('old', 'fifth') old all first-two orders impossible
+127 ('old', 'fifth') fifth all first-two orders impossible
+127 ('old', 'origin') reconstructed shadow
+127 ('old', 'origin') extra unaliased read impossible
+127 ('pivot', 'fourth') reconstructed shadow
+127 ('pivot', 'fourth') foreign all first-two orders impossible
+127 ('pivot', 'fourth') pivot all first-two orders impossible
+127 ('pivot', 'fourth') fourth all first-two orders impossible
+127 ('pivot', 'fifth') reconstructed shadow
+127 ('pivot', 'fifth') foreign all first-two orders impossible
+127 ('pivot', 'fifth') pivot all first-two orders impossible
+127 ('pivot', 'fifth') fifth all first-two orders impossible
+127 ('pivot', 'origin') reconstructed shadow
+127 ('pivot', 'origin') extra unaliased read impossible
+Exact pre-fourth primitive/Hankel exclusion and degree55 clock projection: z^13 J4^3 D30, unique live r ratio
+127 pre old all three remaining heads before a and true fifth diagonal debit fails
+127 pre pivot all three remaining heads before a and true fifth diagonal debit fails
+127 pre fourth all three remaining heads before a and true fifth diagonal debit fails
+127 pre fifth all four unaliased before/a fourth forbid foreign leader
+127 pre origin all four unaliased before/a fourth forbid foreign leader
+127 post old all three remaining heads before a and true fifth diagonal debit fails
+127 post pivot all three remaining heads before a and true fifth diagonal debit fails
+127 post fourth all three remaining heads before a and true fifth diagonal debit fails
+127 post fifth all four unaliased before/a fourth forbid foreign leader
+127 post origin all four unaliased before/a fourth forbid foreign leader
+Exact pre-fourth primitive/Hankel exclusion and degree55 clock projection: z^13 J4^3 D30, unique live r ratio
+127 old reconstructed affine shadow
+127 old foreign all first-two orders impossible
+127 old ordinary all first-two orders impossible
+127 pivot reconstructed affine shadow
+127 pivot foreign all first-two orders impossible
+127 pivot ordinary all first-two orders impossible
+127 fourth reconstructed affine shadow
+127 fourth foreign all first-two orders impossible
+127 fourth ordinary all first-two orders impossible
+127 fifth reconstructed affine shadow
+127 fifth foreign all first-two orders impossible
+127 fifth ordinary all first-two orders impossible
+127 origin reconstructed affine shadow
+127 origin extra unaliased read impossible
+Exact pre-fourth primitive/Hankel exclusion and degree55 clock projection: z^13 J4^3 D30, unique live r ratio
+127 pre old weighted degree 3 4
+127 pre old weighted exact contact closure
+127 pre old unweighted degree 4 4
+127 pre old unweighted exact contact closure
+127 pre pivot weighted degree 3 4
+127 pre pivot weighted exact contact closure
+127 pre pivot unweighted degree 4 4
+127 pre pivot unweighted exact contact closure
+127 pre fourth weighted degree 3 4
+127 pre fourth weighted exact contact closure
+127 pre fourth unweighted degree 4 4
+127 pre fourth unweighted exact contact closure
+127 pre fifth pure fifth impossible with two nonzero other heads by anchored nodal test
+127 pre fifth even impure fifth impossible: pure fourth zero diagonal has only three donor numbers
+127 pre origin pure fifth impossible with two nonzero other heads by anchored nodal test
+127 post old weighted degree 3 4
+127 post old weighted exact contact closure
+127 post old unweighted degree 5 4
+127 post old unweighted exact contact closure
+127 post pivot weighted degree 3 4
+127 post pivot weighted exact contact closure
+127 post pivot unweighted degree 5 4
+127 post pivot unweighted exact contact closure
+127 post fourth weighted degree 3 4
+127 post fourth weighted exact contact closure
+127 post fourth unweighted degree 5 4
+127 post fourth unweighted exact contact closure
+127 post fifth pure fifth impossible with two nonzero other heads by anchored nodal test
+127 post fifth impure fifth impossible: genuine pure fourth C5 tap to foreign leader disagrees with actual compensated reverse
+127 post origin pure fifth impossible with two nonzero other heads by anchored nodal test
+Exact pre-fourth primitive/Hankel exclusion and degree55 clock projection: z^13 J4^3 D30, unique live r ratio
+127 old weighted degree 4 5
+127 old weighted exact contact-exhaustion closes adjacent fifth
+127 old unweighted degree 5 5
+127 old unweighted exact contact-exhaustion closes adjacent fifth
+127 pivot weighted degree 4 5
+127 pivot weighted exact contact-exhaustion closes adjacent fifth
+127 pivot unweighted degree 5 5
+127 pivot unweighted exact contact-exhaustion closes adjacent fifth
+127 fourth weighted degree 4 5
+127 fourth weighted exact contact-exhaustion closes adjacent fifth
+127 fourth unweighted degree 5 5
+127 fourth unweighted exact contact-exhaustion closes adjacent fifth
+127 fifth weighted degree 4 5
+127 fifth weighted exact contact-exhaustion closes adjacent fifth
+127 fifth unweighted degree 5 5
+127 fifth unweighted exact contact-exhaustion closes adjacent fifth
+127 origin all other heads at three nonzero numbers cannot pay pure zero-diagonal fifth
+Exact pre-fourth primitive/Hankel exclusion and degree55 clock projection: z^13 J4^3 D30, unique live r ratio
+127 pre-lead exact affine pencil
+127 pre-lead degrees 4 5
+127 pre-lead nonzero leading and exactly ordinary forbidden contacts
+127 post-lead exact affine pencil
+127 post-lead degrees 4 5
+127 post-lead nonzero leading and exactly ordinary forbidden contacts
+127 immediate exact affine pencil
+127 immediate degrees 5 6
+127 immediate nonzero leading and exactly ordinary forbidden contacts
+Exact pre-fourth primitive/Hankel exclusion and degree55 clock projection: z^13 J4^3 D30, unique live r ratio
+127 pre-lead exact affine pencil
+127 pre-lead degrees 4 5
+127 pre-lead nonzero leading and exactly ordinary forbidden contacts
+127 post-lead exact affine pencil
+127 post-lead degrees 4 5
+127 post-lead nonzero leading and exactly ordinary forbidden contacts
+127 immediate exact affine pencil
+127 immediate degrees 5 6
+127 immediate nonzero leading and exactly ordinary forbidden contacts

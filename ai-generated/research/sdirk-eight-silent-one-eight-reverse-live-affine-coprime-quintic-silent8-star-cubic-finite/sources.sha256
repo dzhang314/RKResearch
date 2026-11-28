@@ -1,0 +1,9 @@
+9366282b693d52cf535c85769c66bfb85025afb81cc2153c0057bc21fc62c0eb  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-affine-coprime-quintic-silent8-star-cubic-finite/README.md
+8aad45214c267499b011775cb4787d57f0f372acd86e2642ca8e6c4291fdd241  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-affine-coprime-quintic-silent8-star-cubic-finite/base_model.py
+28336291a9a1da9508a729d76563f4de31d5732eaed311028d5631d4252c8904  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-affine-coprime-quintic-silent8-star-cubic-finite/check_pair_finite.py
+51e26fab6b82c84bda1533e930345e6954cf40edf8854a3ef6c4911b9eac6aff  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-affine-coprime-quintic-silent8-star-cubic-finite/exact-replay.txt
+13759a3b9fb3df8a4d0254d98bea7a13cea24e3ecd7bc8119acaf05ede461754  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-affine-coprime-quintic-silent8-star-cubic-finite/exact_parent.py
+b31a6ba481c197d3d3df8a5300c91b630c75e3021a1e8d45cac20e038df15202  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-affine-coprime-quintic-silent8-star-cubic-finite/lean-4.36.0-replay.txt
+a9eb712e2fef28a7ae0084ced897d8ffaf9d751a80ab6e980c99f7af6af5c352  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-affine-coprime-quintic-silent8-star-cubic-finite/local_scalar.py
+07183406b2ddbb6004cf11a365032ffcd583072a1f56873ca627ce2ec34db4ea  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-affine-coprime-quintic-silent8-star-cubic-finite/star_model.py
+ffea57d7d2805fdcb642c28105c1a30d6ffc5d6b0718ad9c51d1733fa2b7786f  ai-generated/lean/RKCert/ReviewedNative/SDIRK8AffineQuinticStarCubicPair.lean

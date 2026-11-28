@@ -1,0 +1,42 @@
+exact source bidegrees (pole,diagonal) [(4, 37), (6, 50), (8, 62)] ; all weighted caps and true d1/d2 gcd checked
+exact determinant row 1 / 10 nonzero minors 5
+exact determinant row 2 / 10 nonzero minors 15
+exact determinant row 3 / 10 nonzero minors 35
+exact determinant row 4 / 10 nonzero minors 70
+exact determinant row 5 / 10 nonzero minors 126
+exact determinant row 6 / 10 nonzero minors 210
+exact determinant row 7 / 10 nonzero minors 120
+exact determinant row 8 / 10 nonzero minors 45
+exact determinant row 9 / 10 nonzero minors 10
+exact determinant row 10 / 10 nonzero minors 1
+gamma residue factor (degree,mult) (1, 2) r factor (degree,mult) (1, 1) ; reduced source losses a3, quartic leading
+gamma residue factor (degree,mult) (1, 2) r factor (degree,mult) (2, 1) ; reduced source losses a3, quartic leading
+gamma residue factor (degree,mult) (1, 2) r factor (degree,mult) (2, 1) ; reduced source losses a3, quartic leading
+gamma residue factor (degree,mult) (1, 2) r factor (degree,mult) (1, 1) ; reduced source losses r-x, S(r), quartic leading
+gamma residue factor (degree,mult) (1, 2) r factor (degree,mult) (1, 1) ; reduced source losses r-c, S(r), quartic leading
+gamma residue factor (degree,mult) (1, 2) r factor (degree,mult) (1, 1) ; reduced source losses r-x, S(r), quartic leading
+gamma residue factor (degree,mult) (1, 2) r factor (degree,mult) (1, 1) ; reduced source losses r-c, S(r), quartic leading
+gamma residue factor (degree,mult) (1, 6) r factor (degree,mult) (1, 2) ; reduced source losses c-a, C, X0, a3, r-a, r-c, S(r), quartic leading
+gamma residue factor (degree,mult) (1, 6) r factor (degree,mult) (1, 2) ; reduced source losses x-b, C, X0, a3, r-b, r-x, S(r), quartic leading
+gamma residue factor (degree,mult) (1, 6) r factor (degree,mult) (1, 2) ; reduced source losses c-b, C, X0, a3, r-b, r-c, S(r), quartic leading
+gamma residue factor (degree,mult) (1, 6) r factor (degree,mult) (1, 2) ; reduced source losses x-a, C, X0, a3, r-a, r-x, S(r), quartic leading
+gamma residue factor (degree,mult) (1, 8) r factor (degree,mult) (1, 2) ; reduced source losses d2, a3, quartic leading
+gamma residue factor (degree,mult) (1, 8) r factor (degree,mult) (1, 2) ; reduced source losses d2, a3, quartic leading
+gamma residue factor (degree,mult) (1, 8) r factor (degree,mult) (2, 2) ; reduced source losses d2, a3, quartic leading
+gamma residue factor (degree,mult) (1, 18) r factor (degree,mult) (1, 1) ; reduced source losses gamma, C, X0, a3, r-a, r-b, S(r), quartic leading
+gamma residue factor (degree,mult) (1, 18) r factor (degree,mult) (1, 2) ; reduced source losses gamma, C, X0, a3, r-x, r-c, r-c8, S(r), quartic leading
+gamma residue factor (degree,mult) (2, 2) r factor (degree,mult) (1, 1) ; reduced source losses a3, quartic leading
+gamma residue factor (degree,mult) (2, 2) r factor (degree,mult) (1, 1) ; reduced source losses r-x, S(r), quartic leading
+gamma residue factor (degree,mult) (2, 2) r factor (degree,mult) (1, 1) ; reduced source losses r-c, S(r), quartic leading
+gamma residue factor (degree,mult) (2, 6) r factor (degree,mult) (1, 2) ; reduced source losses C, X0, a3, S(r), quartic leading
+gamma residue factor (degree,mult) (2, 8) r factor (degree,mult) (2, 2) ; reduced source losses d2, a3, quartic leading
+gamma residue factor (degree,mult) (4, 1) r factor (degree,mult) (1, 1) ; reduced source losses C
+gamma residue factor (degree,mult) (4, 1) r factor (degree,mult) (1, 1) ; reduced source losses C
+gamma residue factor (degree,mult) (4, 2) r factor (degree,mult) (2, 1) ; reduced source losses a3, quartic leading
+gamma residue factor (degree,mult) (6, 2) r factor (degree,mult) (1, 1) ; reduced source losses a3, quartic leading
+gamma residue factor (degree,mult) (7, 1) r factor (degree,mult) (1, 1) ; reduced source losses C
+gamma residue factor (degree,mult) (7, 6) r factor (degree,mult) (1, 2) ; reduced source losses C, X0, a3, S(r), quartic leading
+gamma residue factor (degree,mult) (10, 6) r factor (degree,mult) (1, 2) ; reduced source losses C, X0, a3, S(r), quartic leading
+gamma residue factor (degree,mult) (12, 1) r factor (degree,mult) (1, 1) ; reduced source losses C
+exact resultant degrees [398, 512, 724] ; complete joint reduced gamma degree 253 ; complete gamma fields 24 ; pole factors 29
+Finite all-clock chart and residue degeneracy atlas checked (43.652s).

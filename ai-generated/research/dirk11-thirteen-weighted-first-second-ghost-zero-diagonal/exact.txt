@@ -1,0 +1,8 @@
+0.025 true first-ghost relation; linear D recovered
+2.264 all four-sample remainders computed
+2.333 cleared exact span coefficient 0
+2.399 cleared exact span coefficient 1
+2.475 cleared exact span coefficient 2
+2.707 cleared exact span coefficient 3
+Primitive affine driver: slope gcd t; all-coefficient gcd 1.
+All explicit ordinary identities checked over Q(p,l,t).

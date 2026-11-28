@@ -1,0 +1,6 @@
+front star, rear A2 h field 1 forbidden true d guard 13
+front star, rear A2 h field 4 unit d gcd
+front star, rear A3 h field 1 forbidden true d guard 6
+front star, rear A3 h field 2 forbidden true d guard 6
+front star, rear S h field 4 unit d gcd
+all front-star D/S (1,1) with rear seeing the front endpoint excluded

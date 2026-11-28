@@ -1,0 +1,51 @@
+full primitive source input: H,Q5,K(s),K(y),diff(K) [(1, 2, 14, 2, 3), (1, 2, 18, 2, 5), (1, 2, 28, 4, 4), (1, 2, 28, 4, 4), (1, 2, 28, 4, 3)]
+five primitive r/g/s gates [(13, 2, 3), (17, 2, 5), (17, 2, 4), (21, 2, 6), (29, 3, 0)]
+s-resultant Sylvester row 1 / 7 partial minors 4
+s-resultant Sylvester row 2 / 7 partial minors 10
+s-resultant Sylvester row 3 / 7 partial minors 20
+s-resultant Sylvester row 4 / 7 partial minors 35
+s-resultant Sylvester row 5 / 7 partial minors 21
+s-resultant Sylvester row 6 / 7 partial minors 7
+s-resultant Sylvester row 7 / 7 partial minors 1
+Exact s-resultant degrees and coefficients (2, 103, 14) 4152 elapsed 0.7757849070039811
+cubic norm Horner step 3 / 14 [170, 143, 116]
+cubic norm Horner step 6 / 14 [251, 224, 197]
+cubic norm Horner step 9 / 14 [332, 305, 278]
+cubic norm Horner step 12 / 14 [413, 386, 359]
+exact norm degree, terminal top coefficient and degree after true polynomial scale (2, 1401) (2, 26) 673 coefficient count 4140 elapsed 1.7875697150011547
+exact reversed quotient order 2 / 285
+exact reversed quotient order 4 / 285
+exact reversed quotient order 8 / 285
+exact reversed quotient order 16 / 285
+exact reversed quotient order 32 / 285
+exact reversed quotient order 64 / 285
+exact reversed quotient order 128 / 285
+exact reversed quotient order 256 / 285
+exact reversed quotient order 285 / 285
+Exact degree673: gamma^22 * four clock contacts^14 * tail19^14 * leading9^5 * cofactor284
+All 5 full weighted-cap projection degrees 764,673,891,927,1078; exact cofactor284 has unit joint gcd, full joint degree371 before legal exact division
+exact reversed quotient order 2 / 67
+exact reversed quotient order 4 / 67
+exact reversed quotient order 8 / 67
+exact reversed quotient order 16 / 67
+exact reversed quotient order 32 / 67
+exact reversed quotient order 64 / 67
+exact reversed quotient order 67 / 67
+exact reversed quotient order 2 / 75
+exact reversed quotient order 4 / 75
+exact reversed quotient order 8 / 75
+exact reversed quotient order 16 / 75
+exact reversed quotient order 32 / 75
+exact reversed quotient order 64 / 75
+exact reversed quotient order 75 / 75
+exact reversed quotient order 2 / 114
+exact reversed quotient order 4 / 114
+exact reversed quotient order 8 / 114
+exact reversed quotient order 16 / 114
+exact reversed quotient order 32 / 114
+exact reversed quotient order 64 / 114
+exact reversed quotient order 114 / 114
+Exact leading9 pole: cleared a3, auxiliary P, and terminal T vanish at -L0/L1
+tail19 full gamma factors [2, 7, 10] ; all remaining exact terminal pole residue slots {(2, 1): 1, (7, 1): 1, (10, 1): 1} ; full literal/ordinary s-gcd one
+leading9 full gamma factors [1, 2, 6] ; all remaining exact terminal pole residue slots {(1, 2): 1, (2, 1): 2, (6, 2): 1} ; full literal/ordinary s-gcd one
+True regular-tail no-early-Gauss affine-coprime noncubic star fifth at actual silent8 excluded (69.633s).

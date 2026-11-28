@@ -1,0 +1,12 @@
+d0bd8f24483b8c621effa4b18e2d59a805b09f0d45a2a5a9ece90dacf0321cb8  ai-generated/lean/RKCert/ReviewedNative/SDIRK8AffineQuinticStarCompanionNorm.lean
+8f1a1e237230529c5a83993aae5438d4ad7efe8150201eadc993836d66a013fa  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-affine-coprime-quintic-silent8-star-noncubic-closed/README.md
+8aad45214c267499b011775cb4787d57f0f372acd86e2642ca8e6c4291fdd241  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-affine-coprime-quintic-silent8-star-noncubic-closed/base_model.py
+89d4ab341903221d219d652be7157c962215f5c7d83ec8742617387904c4e117  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-affine-coprime-quintic-silent8-star-noncubic-closed/check_noncubic_closed.py
+2042da96a0e81773fff73f482770ef80dff7b6fe4f71b3f25dbc1ef6fc6d49f8  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-affine-coprime-quintic-silent8-star-noncubic-closed/exact-replay.txt
+56e0f9e2faa9fbeffc2be0e9099eaf166bc00d7d4fc3a5ef185b07ae7dedf4a6  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-affine-coprime-quintic-silent8-star-noncubic-closed/gates.py
+451c6880c0b870beb75b0b8fdc8f69851e8803bbb13c26f7bd6bdd824bac6399  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-affine-coprime-quintic-silent8-star-noncubic-closed/leading9.txt
+16da801100864289023e5e28e6114dfee670d74ac3a57f23af71de9048226b1d  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-affine-coprime-quintic-silent8-star-noncubic-closed/lean-4.36.0-replay.txt
+3f6687b417a9b545899ee3a1c49085fc6570aa480fcd2bf974946ab5e7b3d9dc  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-affine-coprime-quintic-silent8-star-noncubic-closed/regular.py
+3ed93eaa5aea9a9765d06aeb36c4e1ef79e6d15380b29b817915fe3ee9bc7056  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-affine-coprime-quintic-silent8-star-noncubic-closed/residue_tools.py
+32faf62cf14c8b6873a050ba3ce163b57fe40495c93d89fde02281572e1749b8  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-affine-coprime-quintic-silent8-star-noncubic-closed/star_model.py
+c97293c93c86ea1eafd497d5e9c1425bbc448ae6449294a6cacde5d33b881ea9  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-affine-coprime-quintic-silent8-star-noncubic-closed/terminal_norm.py

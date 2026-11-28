@@ -1,0 +1,26 @@
+4.34.1
+'RKCert.ERK10FiveVisibleContactResidues.two_hidden_positive_output' depends on axioms: [propext]
+'RKCert.ERK10FiveVisibleContactResidues.two_hidden_forward_cubic' depends on axioms: [propext]
+'RKCert.ERK10FiveVisibleContactResidues.lone_visible_cubic_impossible' depends on axioms: [propext, Quot.sound]
+'RKCert.ERK10FiveVisibleContactResidues.visible_grade5_line' depends on axioms: [propext, Quot.sound]
+'RKCert.ERK10FiveVisibleContactResidues.visible_grade4_zero' depends on axioms: [propext, Quot.sound]
+4.35.0
+'RKCert.ERK10FiveVisibleContactResidues.two_hidden_positive_output' depends on axioms: [propext]
+'RKCert.ERK10FiveVisibleContactResidues.two_hidden_forward_cubic' depends on axioms: [propext]
+'RKCert.ERK10FiveVisibleContactResidues.lone_visible_cubic_impossible' depends on axioms: [propext, Quot.sound]
+'RKCert.ERK10FiveVisibleContactResidues.visible_grade5_line' depends on axioms: [propext, Quot.sound]
+'RKCert.ERK10FiveVisibleContactResidues.visible_grade4_zero' depends on axioms: [propext, Quot.sound]
+4.36.0
+'RKCert.ERK10FiveVisibleContactResidues.two_hidden_positive_output' depends on axioms: [propext]
+'RKCert.ERK10FiveVisibleContactResidues.two_hidden_forward_cubic' depends on axioms: [propext]
+'RKCert.ERK10FiveVisibleContactResidues.lone_visible_cubic_impossible' depends on axioms: [propext, Quot.sound]
+'RKCert.ERK10FiveVisibleContactResidues.visible_grade5_line' depends on axioms: [propext, Quot.sound]
+'RKCert.ERK10FiveVisibleContactResidues.visible_grade4_zero' depends on axioms: [propext, Quot.sound]
+4.37.0-rc1
+'RKCert.ERK10FiveVisibleContactResidues.two_hidden_positive_output' depends on axioms: [propext]
+'RKCert.ERK10FiveVisibleContactResidues.two_hidden_forward_cubic' depends on axioms: [propext]
+'RKCert.ERK10FiveVisibleContactResidues.lone_visible_cubic_impossible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.ERK10FiveVisibleContactResidues.visible_grade5_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.ERK10FiveVisibleContactResidues.visible_grade4_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

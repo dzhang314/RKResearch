@@ -1,0 +1,18 @@
+front-star simplified S [(9, 3, 3), (11, 3, 3), (26, 7, 4), (25, 7, 4)]
+S branch of graph projection (8, 3, 0) 1
+s projected H degrees 144 168 time omitted
+H common factors [(4, 4)]
+w fibre gcd 1 after trims 0 mask [('forward_legendre', 0, 0)]
+S branch of graph projection (9, 3, 0) 3
+s projected H degrees 148 173 time omitted
+H common factors [(4, 2), (4, 5)]
+w fibre gcd 1 after trims 0 mask [('front', 3, 0)]
+w fibre gcd 1 after trims 0 mask [('forward_legendre', 0, 0)]
+front-star phase fully closed S
+front-star simplified A3 [(9, 3, 3), (11, 3, 3), (32, 7, 11), (26, 7, 5)]
+A3 branch of graph projection (27, 9, 0) 1
+s projected H degrees 600 944 time omitted
+H common factors [(2, 2), (4, 22)]
+w fibre gcd 0 after trims 0 mask []
+w fibre gcd 3 after trims 0 mask [('forward_legendre', 0, 0)]
+front-star phase fully closed A3

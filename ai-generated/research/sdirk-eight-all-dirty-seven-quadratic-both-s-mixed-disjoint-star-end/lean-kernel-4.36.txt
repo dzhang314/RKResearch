@@ -1,0 +1,2 @@
+'RKCert.Research.SDIRKEightDirtySevenBothSingletonMixedDisjointStarEnd.universal_star_beta' depends on axioms: [propext,
+ Quot.sound]

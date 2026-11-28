@@ -1,0 +1,3 @@
+import RKCert.Research.SDIRKEightDirtySevenBothSingletonMixedDisjointStarEnd
+open RKCert.Research.SDIRKEightDirtySevenBothSingletonMixedDisjointStarEnd
+#print axioms universal_star_beta

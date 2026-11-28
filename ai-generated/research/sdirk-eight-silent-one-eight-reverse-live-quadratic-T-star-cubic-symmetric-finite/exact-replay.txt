@@ -1,0 +1,55 @@
+head determinant raw (68, 0, 0)
+raw rows entry degrees gamma,z [[(8, 1), (7, 1), (6, 1)], [(17, 1), (16, 1), (15, 1)], [(16, 1), (15, 1), (14, 1)], [(79, 2), (78, 2), (77, 2)], [(79, 2), (78, 2), (77, 2)], [(80, 2), (79, 2), (78, 2)]]
+HV defl gamma,d2 (0, 8) (36, 0, 0)
+common row 3 d2 8
+common row 4 d2 8
+common row 5 d2 8
+source minor (0, 1, 2) (38, 2, 2) (25, 2, 2) {'g': 1, 'd2': 2, 'E_x': 2}
+source minor (1, 2, 3) (77, 8, 2) (51, 6, 2) {'g': 2, 'd2': 2, 'D_s': 1, 'E_x': 2, 'Q_x': 1}
+source minor (1, 2, 4) (77, 8, 3) (66, 8, 3) {'g': 1, 'd2': 2, 'E_x': 1}
+source minor (1, 2, 5) (78, 8, 3) (65, 8, 3) {'g': 1, 'd2': 2, 'E_x': 2}
+source minor (0, 1, 3) (69, 7, 3) (64, 7, 3) {'g': 1, 'E_x': 2}
+source minor (0, 1, 4) (69, 7, 3) (64, 7, 3) {'g': 1, 'E_x': 1, 'E_c': 1}
+source minor (0, 1, 5) (70, 7, 4) (65, 7, 4) {'g': 1, 'E_x': 2}
+source minor (0, 3, 4) (99, 12, 4) (57, 6, 4) {'g': 2, 'H_at_s_y': 1, 'E_x': 1, 'E_c': 1}
+raw z-proj (1, 2, 3) (148, 16, 0) elapsed 0.10044577000371646
+kept z-proj (1, 2, 3) (93, 8, 0) {'g': 5, 'H_at_s_y': 1, 'D_s': 1, 'E_x': 1, 'Q_x': 1}
+raw z-proj (1, 2, 4) (201, 22, 0) elapsed 2.01252929000475
+kept z-proj (1, 2, 4) (116, 10, 0) {'g': 7, 'H_at_s_y': 1, 'D_s': 3, 'E_x': 1, 'E_c': 2, 'Q_x': 1, 'Q_c': 2}
+raw z-proj (1, 2, 5) (199, 22, 0) elapsed 7.855379904998699
+kept z-proj (1, 2, 5) (142, 14, 0) {'g': 7, 'H_at_s_y': 1, 'D_s': 1, 'E_x': 1, 'Q_x': 1}
+raw z-proj (0, 1, 3) (197, 20, 0) elapsed 11.152477901996463
+kept z-proj (0, 1, 3) (125, 10, 0) {'g': 8, 'H_at_s_y': 1, 'D_s': 2, 'E_x': 1, 'E_c': 1, 'Q_x': 2}
+raw z-proj (0, 1, 4) (197, 20, 0) elapsed 14.848481540000648
+kept z-proj (0, 1, 4) (125, 10, 0) {'g': 8, 'H_at_s_y': 1, 'D_s': 2, 'E_x': 1, 'E_c': 1, 'Q_c': 2}
+raw z-proj (0, 1, 5) (222, 22, 0) elapsed 21.011750589997973
+kept z-proj (0, 1, 5) (174, 16, 0) {'g': 8, 'H_at_s_y': 1, 'E_x': 1, 'E_c': 1}
+raw z-proj (0, 3, 4) (206, 20, 0) elapsed 29.345343975001015
+kept z-proj (0, 3, 4) (167, 16, 0) {'g': 11, 'D_s': 2, 'E_x': 1, 'E_c': 1, 'Q_x': 1, 'Q_c': 1}
+exact g guard 12 16 known scale 88 extra threshold 24 pivots [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 2, 4, 5, ('all-zero-at-precision', 1, 9)] total 112
+exact-degree outer then combined residue (1, 2, 3) (1, 2, 4) 1378 1266
+exact-degree outer then combined residue (1, 2, 3) (1, 2, 5) 1766 570
+exact-degree outer then combined residue (1, 2, 3) (0, 1, 4) 1450 438
+exact-degree outer then combined residue (1, 2, 3) (0, 3, 4) 2056 330
+exact-degree outer then combined residue (0, 1, 3) (0, 3, 4) 2710 240
+independent monic nodal recovery 1 x + 338 inconsistent
+independent monic nodal recovery 1 x + 443 inconsistent
+independent monic nodal recovery 1 x + 911 rank drop
+actual regular F5 orientations 1 x + 911 Counter({'unresolved monic recovery after actual sixth': 2})
+independent monic nodal recovery 1 x + 924 inconsistent
+independent monic nodal recovery 2 x^2 + 294*x + 267 inconsistent
+independent monic nodal recovery 2 x^2 + 587*x + 759 inconsistent
+independent monic nodal recovery 4 x^4 + 186*x^3 + 234*x^2 + 98*x + 745 inconsistent
+independent monic nodal recovery 5 x^5 + 314*x^4 + 295*x^3 + 561*x^2 + 28*x + 714 inconsistent
+independent monic nodal recovery 6 x^6 + 409*x^5 + 384*x^4 + 721*x^3 + 373*x^2 + 549*x + 98 inconsistent
+independent monic nodal recovery 7 x^7 + 387*x^6 + 393*x^5 + 386*x^4 + 266*x^3 + 802*x^2 + 902*x + 926 rank drop
+actual regular F5 orientations 7 x^7 + 387*x^6 + 393*x^5 + 386*x^4 + 266*x^3 + 802*x^2 + 902*x + 926 Counter({'unresolved monic recovery after actual sixth': 2})
+independent monic nodal recovery 18 x^18 + 740*x^17 + 874*x^16 + 414*x^15 + 681*x^14 + 388*x^13 + 254*x^12 + 778*x^11 + 19*x^10 + 259*x^9 + 918*x^8 + 756*x^7 + 16*x^6 + 551*x^5 + 527*x^4 + 492*x^3 + 189*x^2 + 374*x + 388 inconsistent
+independent monic nodal recovery 19 x^19 + 281*x^18 + 481*x^17 + 451*x^16 + 501*x^15 + 756*x^14 + 763*x^13 + 454*x^12 + 359*x^11 + 628*x^10 + 350*x^9 + 664*x^8 + 109*x^7 + 926*x^6 + 777*x^5 + 307*x^4 + 565*x^3 + 434*x^2 + 371*x + 456 rank drop
+actual regular F5 orientations 19 x^19 + 281*x^18 + 481*x^17 + 451*x^16 + 501*x^15 + 756*x^14 + 763*x^13 + 454*x^12 + 359*x^11 + 628*x^10 + 350*x^9 + 664*x^8 + 109*x^7 + 926*x^6 + 777*x^5 + 307*x^4 + 565*x^3 + 434*x^2 + 371*x + 456 Counter({'unresolved monic recovery after actual sixth': 2})
+residue type ('lost ratio leading', ('H_at_s_y',), 0) n 12 weight 135 degrees [(1, 1, 1), (1, 1, 1), (1, 3, 9), (1, 3, 9), (2, 1, 1), (2, 1, 1), (2, 3, 9), (3, 1, 1), (4, 1, 1), (6, 1, 1), (8, 1, 1), (8, 3, 9)]
+residue type ('no ratio', ('D_s',)) n 4 weight 18 degrees [(1, 1, 2), (1, 1, 2), (3, 1, 2), (4, 1, 2)]
+residue type ('regular nodal linear exclusion',) n 9 weight 40 degrees [(1, 1, 1), (1, 1, 1), (1, 1, 1), (2, 1, 1), (2, 1, 1), (4, 1, 1), (5, 1, 1), (6, 1, 1), (18, 1, 1)]
+residue type ('shape rank<2', ('D_s',)) n 5 weight 18 degrees [(1, 1, 2), (1, 1, 2), (2, 1, 2), (2, 1, 2), (3, 1, 2)]
+residue type ('sixth remaining', ('Q_x',), 2) n 2 weight 2 degrees [(1, 1, 1), (1, 1, 1)]
+residue type ('sixth remaining', (), 2) n 3 weight 27 degrees [(1, 1, 1), (7, 1, 1), (19, 1, 1)]

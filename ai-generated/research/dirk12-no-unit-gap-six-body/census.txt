@@ -1,0 +1,10 @@
+ratio supports [(17, 138), (19, 248), (23, 735), (29, 2352)]
+mod13 (3, 4, 5, 7, 9, 12) (3, 4, 6, 10, 11) candidate group sizes (104, 99, 104, 99, 104)
+after shape {'all gap cliques': 22203, 'mod 17 positive': 1040, 'mod 19 positive': 53, 'mod 23 positive': 1}
+mod13 (3, 5, 7, 8, 10, 11) (6, 7, 8, 11, 12) candidate group sizes (104, 105, 104, 104, 105)
+after shape {'all gap cliques': 45594, 'mod 17 positive': 2154, 'mod 19 positive': 105, 'mod 23 positive': 3}
+three actual inputs to final mod-29 projection [(('27/22', '-9', '-27/28', '-9/16', '-9/11'), (15, 20, 21, 23, 27), False), (('-20', '-32', '20/9', '35/2', '12'), (3, 9, 12, 26, 28), False), (('15/22', '1/2', '5/12', '5/4', '5/8'), (2, 15, 23, 26, 27), False)]
+last ratios (15, 20, 21, 23, 27) all scale roots of both offset moments mod29 []
+last ratios (3, 9, 12, 26, 28) all scale roots of both offset moments mod29 []
+last ratios (2, 15, 23, 26, 27) all scale roots of both offset moments mod29 []
+final {'all gap cliques': 45594, 'mod 17 positive': 2154, 'mod 19 positive': 105, 'mod 23 positive': 3} possible body count 0

@@ -1,0 +1,14 @@
+Lean 4.36.0 (pinned repository toolchain), Lean CLI -j1
+Mathlib commit: fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+The canonical clean single module compiled with exit 0.
+The fresh typed audit compiled with exit 0 for the literal denominator and characteristic-zero fields.
+DIRK12RationalBooleSeventeenFlag.lean: `if_pos` has been deprecated: Use `ite_eq_left` instead (non-blocking deprecation)
+'RKResearch.Certified.DIRK12RationalBooleSeventeenFlag.rational_order12' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12RationalBooleSeventeenFlag.target_not_order13' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12RationalBooleSeventeenFlag.exists_exact_localization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

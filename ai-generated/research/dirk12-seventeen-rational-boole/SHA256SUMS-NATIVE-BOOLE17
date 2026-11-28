@@ -1,0 +1,11 @@
+e67d9882f01131d2a2ae8d4e544be0b9d96e01559f3d7398dfeeca649d9f3a2e  ai-generated/lean/RKCert/ReviewedNative/DIRK12RationalBooleSeventeenFlag.lean
+f00d353ab5145fa59b20b9e6dc58903649602372b84604756575c00ffa77704b  ai-generated/research/dirk12-seventeen-rational-boole/NATIVE.md
+40caa04578a86a1a71ef1901c2bf4dbc3394c00390f9deb0b0c9fff11d915fc4  ai-generated/research/dirk12-seventeen-rational-boole/generate-integer-flags.py
+271635d96a1ea5ef403cf018c96a140f27904b1c8d84524d77f022a29b1cdf66  ai-generated/research/dirk12-seventeen-rational-boole/lean-4.36.0.txt
+bc82f41cb0eaddfff23ccd1ae6a244af5886abd54794b67775f1cb877fc8ce39  ai-generated/research/dirk12-seventeen-rational-boole/native-audit.lean
+dd88f645550a4a2fc9fef0d9e93d2310efcf70fb3d08d3020a7c751558bf0691  ai-generated/research/dirk12-seventeen-rational-boole/native-generation.txt
+04f32fbea92f91ba82ed1b739aed4133d85424f71fb6f3842d8cdbd596575d13  ai-generated/research/dirk12-seventeen-rational-boole/native-modules.txt
+de5e16b4c3ac598b48ef6a93db0b15cf094b2469ccf681e87eb69b90c585cfdf  ai-generated/research/dirk12-seventeen-rational-boole/native-regenerate.txt
+4ca45f0b6e32236a1f34dfc96f896fd3d353bb8a188b211c5d9a8bd921e808b1  ai-generated/research/dirk12-seventeen-rational-boole/native-type-audit-4.36.0.txt
+1aae35e94d33478b514ae9e1682f286cc1510d5d6b81421bcb3dce45a9f8b7a7  ai-generated/research/dirk12-seventeen-rational-boole/replay-native.sh
+278ebe15a9f518b62240ac8219118fbb24d034362a5f6e84431d396d8b4fa46e  ai-generated/research/dirk12-seventeen-rational-boole/tableau-source.sha256

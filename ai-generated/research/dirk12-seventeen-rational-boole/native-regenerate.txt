@@ -1,0 +1,2 @@
+flag ranks [0, 0, 0, 1, 2, 3, 5, 8, 11, 13, 14, 15] mixed next defect 90851/3103930368
+Scaled Lean literal and flags: byte-identical.

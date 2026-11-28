@@ -1,0 +1,28 @@
+=== Lean 4.34.1 ===
+'RKResearch.DIRK11MonomialTerminal.degree_one_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11MonomialTerminal.degree_two_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11MonomialTerminal.degree_three_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11MonomialTerminal.second_support_deviation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11MonomialTerminal.additional_ghost_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11MonomialTerminal.five_prefix_pencil' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== Lean 4.35.0 ===
+'RKResearch.DIRK11MonomialTerminal.degree_one_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11MonomialTerminal.degree_two_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11MonomialTerminal.degree_three_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11MonomialTerminal.second_support_deviation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11MonomialTerminal.additional_ghost_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11MonomialTerminal.five_prefix_pencil' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== Lean 4.36.0 ===
+'RKResearch.DIRK11MonomialTerminal.degree_one_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11MonomialTerminal.degree_two_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11MonomialTerminal.degree_three_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11MonomialTerminal.second_support_deviation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11MonomialTerminal.additional_ghost_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11MonomialTerminal.five_prefix_pencil' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== Lean 4.37.0-rc1 ===
+'RKResearch.DIRK11MonomialTerminal.degree_one_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11MonomialTerminal.degree_two_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11MonomialTerminal.degree_three_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11MonomialTerminal.second_support_deviation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11MonomialTerminal.additional_ghost_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11MonomialTerminal.five_prefix_pencil' depends on axioms: [propext, Classical.choice, Quot.sound]

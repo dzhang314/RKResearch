@@ -1,0 +1,8 @@
+Monomial degree 1 over the full monic sextic and both ordered complement roles at 127
+Terminal ghost, fourth, second ghost: the two quadratics are incompatible.
+Terminal ghost, fourth, fifth: the two genuine quadratic pure rows are incompatible.
+Terminal ghost, second ghost, fourth: the exact affine shadow contradicts the next paid primitive.
+Monomial degree 3 over the full monic sextic and both ordered complement roles at 127
+Terminal ghost, fourth, second ghost: the two quadratics are incompatible.
+Terminal ghost, fourth, fifth: the two genuine quadratic pure rows are incompatible.
+Terminal ghost, second ghost, fourth: the exact affine shadow contradicts the next paid primitive.

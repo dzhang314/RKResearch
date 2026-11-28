@@ -1,0 +1,4 @@
+'RKCert.ReviewedNative.SDIRK8HoleSixArithmeticTotalMultiplierLoss.angularCombination' depends on axioms: [propext,
+ Quot.sound]
+'RKCert.ReviewedNative.SDIRK8HoleSixArithmeticTotalMultiplierLoss.angularLoss' depends on axioms: [propext, Quot.sound]
+'RKCert.ReviewedNative.SDIRK8HoleSixArithmeticTotalMultiplierLoss.splitCoordinates' depends on axioms: [propext]

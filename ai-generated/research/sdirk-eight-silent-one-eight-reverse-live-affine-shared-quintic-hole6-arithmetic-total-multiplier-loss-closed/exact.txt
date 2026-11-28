@@ -1,0 +1,11 @@
+padded degree cap 826 twice-height bound bits 3088
+CRT nodes 10 elapsed 1.42
+CRT nodes 20 elapsed 2.66
+CRT nodes 30 elapsed 3.93
+CRT nodes 40 elapsed 5.11
+CRT nodes 50 elapsed 6.66
+certified CRT reconstruction 51 split primes in 6.8 sec
+two independent exact reference samples agree
+exact diagonal degree 744; true gamma^74 n_beta^18 removed; residual degree 598
+both exact nominal auxiliary degrees retained; guarded gamma gcd 1 at 1009
+all actual-sixth regular arithmetic-front total multiplier loss excluded

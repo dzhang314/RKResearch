@@ -1,0 +1,9 @@
+'RKCert.ERK10OriginTwoAdic.fixedDisc' does not depend on any axioms
+'RKCert.ERK10OriginTwoAdic.fixedMod8' does not depend on any axioms
+'RKCert.ERK10OriginTwoAdic.uniform0' depends on axioms: [propext]
+'RKCert.ERK10OriginTwoAdic.uniform1' depends on axioms: [propext]
+'RKCert.ERK10OriginTwoAdic.uniform2' depends on axioms: [propext]
+'RKCert.ERK10OriginTwoAdic.uniform3' depends on axioms: [propext]
+'RKCert.ERK10OriginTwoAdic.uniform4' depends on axioms: [propext]
+'RKCert.ERK10OriginTwoAdic.uniform5' depends on axioms: [propext]
+'RKCert.ERK10OriginTwoAdic.uniform6' depends on axioms: [propext]

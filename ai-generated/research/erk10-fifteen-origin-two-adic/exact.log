@@ -1,0 +1,12 @@
+c=4/3 affine genus-two model: K(f,R)=0 iff 4W=2 K2 f+K1, W²=P(R)
+K coefficient arrays (ascending in R) [[-201132, 1194600, -2131656, 1175400], [-2139520, 17160328, -37917848, 24566280], [-132561, -92238, 1947198, -2087790]]
+P ascending [279431049637, -4554406781024, 28600367058824, -88602057413920, 144244189321696, -118122355523040, 38332379156400]
+K2 projectively rootless mod7; P squarefree mod11; infinity nonrational (v7 leading numerator 1)
+affine P mod8 [5, 0, 0, 0, 0, 0, 0] and reciprocal P_h(1,2u)/16 mod8 [3, 4, 0, 0, 0, 0, 4]
+c = 4 + 8 t; affine R power 4 polynomial mod 8 4*t**2 + 4*t + 5 all residues 5
+c = 4 + 8 t; reciprocal R power 8 polynomial mod 8 4*v**6 + 4*v + 3 all residues 3
+c = 8 + 16 t; reciprocal R power 8 polynomial mod 8 4*v**2 + 4*v + 3 all residues 3
+c = 16 + 32 t; affine R power 6 polynomial mod 8 4*v**6 + 4*v**4 + 4*v**3 + 4*v + 7 all residues 7
+c = 16 + 32 t; reciprocal R power 8 polynomial mod 8 4*v**2 + 4*v + 3 all residues 3
+c = 0 + 32 t; affine R power 6 polynomial mod 8 4*v**6 + 4*v**4 + 4*v**3 + 4*v + 3 all residues 3
+c = 0 + 32 t; reciprocal R power 8 polynomial mod 8 4*v**2 + 4*v + 3 all residues 3

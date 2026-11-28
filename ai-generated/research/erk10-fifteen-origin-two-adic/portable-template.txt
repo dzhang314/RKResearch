@@ -1,0 +1,67 @@
+module
+
+public import Init
+
+@[expose] public section
+
+namespace RKCert.ERK10OriginTwoAdic
+
+set_option maxHeartbeats 0
+set_option maxRecDepth 20000
+
+def fixedK : Array (Array Int) := $K
+def fixedP : Array Int := $P
+def qByR : Array (Array Int) := $Q
+
+def kv (s j : Nat) : Int := (fixedK.getD s #[]).getD j 0
+
+def sumN (n : Nat) (f : Nat → Int) : Int :=
+  (List.range n).foldl (fun z j => z+f j) 0
+
+def convol (a b n : Nat) : Int :=
+  sumN (n+1) (fun j => kv a j * kv b (n-j))
+
+def fixedDiscriminant : Bool :=
+  (List.range 7).all fun j =>
+    decide (convol 1 1 j - 4*convol 0 2 j = 16*fixedP.getD j 0)
+
+def affineFixed (r : Int) : Int :=
+  sumN 7 (fun j => fixedP.getD j 0*r^j)
+
+def poleFixed (u : Int) : Int :=
+  sumN 7 (fun j => fixedP.getD j 0*(2*u)^(6-j))
+
+def fixedResidues : Bool :=
+  (List.range 8).all fun i =>
+    decide (affineFixed (Int.ofNat i) % 8 = 5 ∧ poleFixed (Int.ofNat i) % 128 = 48)
+
+def choose (n : Nat) : Nat → Nat
+  | 0 => 1
+  | k+1 => if k < n then choose n k * (n-k) / (k+1) else 0
+
+def translation (start stride : Int) (pole : Bool) (j k : Nat) : Int :=
+  (if pole then (2:Int)^(6-j) else 1) *
+    (sumN (15-k) (fun s =>
+      ((qByR.getD j #[]).getD (s+k) 0) * Int.ofNat (choose (s+k) k) * start^s)
+      * stride^k)
+
+def uniformCheck (start stride : Int) (pole : Bool) (scale : Nat) (unit : Int) : Bool :=
+  let D : Int := 2^scale
+  let polys := (List.range 7).map fun j =>
+    (List.range 15).map fun k => translation start stride pole j k
+  polys.all (fun L => L.all (fun z => decide (z % D = 0))) &&
+    (List.range 8).all fun t =>
+      let e := (List.range 7).map fun j =>
+        sumN 15 (fun k => (((polys[j]?.getD [])[k]?.getD 0)/D) * Int.ofNat t ^ k)
+      (List.range 8).all fun v =>
+        decide (sumN 7 (fun j => e[j]?.getD 0 *
+          (Int.ofNat v)^(if pole then 6-j else j)) % 8 = unit)
+
+theorem fixedDisc : fixedDiscriminant = true := by decide +kernel
+theorem fixedMod8 : fixedResidues = true := by decide +kernel
+#print axioms RKCert.ERK10OriginTwoAdic.fixedDisc
+#print axioms RKCert.ERK10OriginTwoAdic.fixedMod8
+
+$CASES
+
+end RKCert.ERK10OriginTwoAdic

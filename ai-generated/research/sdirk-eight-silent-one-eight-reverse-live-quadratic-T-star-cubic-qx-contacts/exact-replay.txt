@@ -1,0 +1,43 @@
+head determinant raw (68, 0, 0)
+raw rows entry degrees gamma,z [[(8, 1), (7, 1), (6, 1)], [(17, 1), (16, 1), (15, 1)], [(16, 1), (15, 1), (14, 1)], [(79, 2), (78, 2), (77, 2)], [(79, 2), (78, 2), (77, 2)], [(80, 2), (79, 2), (78, 2)]]
+HV defl gamma,d2 (0, 8) (36, 0, 0)
+common row 3 d2 8
+common row 4 d2 8
+common row 5 d2 8
+source minor (0, 1, 2) (38, 2, 2) (25, 2, 2) {'g': 1, 'd2': 2, 'E_x': 2}
+source minor (1, 2, 3) (77, 8, 2) (51, 6, 2) {'g': 2, 'd2': 2, 'D_s': 1, 'E_x': 2, 'Q_x': 1}
+source minor (1, 2, 4) (77, 8, 3) (66, 8, 3) {'g': 1, 'd2': 2, 'E_x': 1}
+source minor (1, 2, 5) (78, 8, 3) (65, 8, 3) {'g': 1, 'd2': 2, 'E_x': 2}
+source minor (0, 1, 3) (69, 7, 3) (64, 7, 3) {'g': 1, 'E_x': 2}
+source minor (0, 1, 4) (69, 7, 3) (64, 7, 3) {'g': 1, 'E_x': 1, 'E_c': 1}
+source minor (0, 1, 5) (70, 7, 4) (65, 7, 4) {'g': 1, 'E_x': 2}
+source minor (0, 3, 4) (99, 12, 4) (57, 6, 4) {'g': 2, 'H_at_s_y': 1, 'E_x': 1, 'E_c': 1}
+raw z-proj (1, 2, 3) (148, 16, 0) elapsed 0.09003333000873681
+kept z-proj (1, 2, 3) (93, 8, 0) {'g': 5, 'H_at_s_y': 1, 'D_s': 1, 'E_x': 1, 'Q_x': 1}
+raw z-proj (1, 2, 4) (201, 22, 0) elapsed 1.2303818369982764
+kept z-proj (1, 2, 4) (116, 10, 0) {'g': 7, 'H_at_s_y': 1, 'D_s': 3, 'E_x': 1, 'E_c': 2, 'Q_x': 1, 'Q_c': 2}
+raw z-proj (1, 2, 5) (199, 22, 0) elapsed 5.975979731010739
+kept z-proj (1, 2, 5) (142, 14, 0) {'g': 7, 'H_at_s_y': 1, 'D_s': 1, 'E_x': 1, 'Q_x': 1}
+raw z-proj (0, 1, 3) (197, 20, 0) elapsed 8.784552777011413
+kept z-proj (0, 1, 3) (125, 10, 0) {'g': 8, 'H_at_s_y': 1, 'D_s': 2, 'E_x': 1, 'E_c': 1, 'Q_x': 2}
+raw z-proj (0, 1, 4) (197, 20, 0) elapsed 11.601091903998167
+kept z-proj (0, 1, 4) (125, 10, 0) {'g': 8, 'H_at_s_y': 1, 'D_s': 2, 'E_x': 1, 'E_c': 1, 'Q_c': 2}
+raw z-proj (0, 1, 5) (222, 22, 0) elapsed 17.228064681999967
+kept z-proj (0, 1, 5) (174, 16, 0) {'g': 8, 'H_at_s_y': 1, 'E_x': 1, 'E_c': 1}
+raw z-proj (0, 3, 4) (206, 20, 0) elapsed 24.491846650009393
+kept z-proj (0, 3, 4) (167, 16, 0) {'g': 11, 'D_s': 2, 'E_x': 1, 'E_c': 1, 'Q_x': 1, 'Q_c': 1}
+exact g guard 12 16 known scale 88 extra threshold 24 pivots [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 2, 4, 5, ('all-zero-at-precision', 1, 9)] total 112
+exact-degree outer then combined residue (1, 2, 3) (1, 2, 4) 1378 1266
+exact-degree outer then combined residue (1, 2, 3) (1, 2, 5) 1766 570
+exact-degree outer then combined residue (1, 2, 3) (0, 1, 4) 1450 438
+exact-degree outer then combined residue (1, 2, 3) (0, 3, 4) 2056 330
+exact-degree outer then combined residue (0, 1, 3) (0, 3, 4) 2710 240
+physical contact mode Q_x x + 58 theta,z 790 122 mult 1 1 1 nodal ranks (3, (0, 1, 2), (0, 1, 2)) (3, (0, 1, 2), (0, 1, 2)) state solved shape degrees 5 2 shape gcd 2 tail units (False, True, False, True) paid sixth 2 2 Qx,Qc 0 238
+monic residual x^2 + 797*x + 484 after true sixth 1
+physical contact mode Q_x x + 156 theta,z 228 242 mult 1 1 1 nodal ranks (3, (0, 1, 2), (0, 1, 2)) (3, (0, 1, 2), (0, 1, 2)) state solved shape degrees 5 2 shape gcd 2 tail units (False, True, False, True) paid sixth 2 2 Qx,Qc 0 349
+monic residual x^2 + 412*x + 9 after true sixth 1
+Q_h(x) contact census {'excluded monic sixth': 2}
+BEGIN LEAN QX VECTORS
+  ⟨821, [[269, 17, 952, 518], [224, 123, 578, 333], [523, 195, 119, 85]], [412, 9, 745], [9, 412, 1], [85, 242, 47], [696, 634], [547, 818]⟩,
+  ⟨919, [[905, 273, 217, 387], [839, 638, 421, 205], [891, 727, 642, 610]], [797, 484, 4], [484, 797, 1], [489, 14, 311], [538, 693], [936, 780]⟩,
+END LEAN QX VECTORS

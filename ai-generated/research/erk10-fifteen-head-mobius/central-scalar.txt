@@ -1,0 +1,6 @@
+fixed c=1/2 f=22/39 with exact head/tail/inner square scales [Fraction(65804544, 1), Fraction(13, 112), Fraction(4, 1)]
+level 1 cells [((12, 1), (1, 1))]
+level 2 cells [((129, 1), (118, 1))]
+level 3 cells [((467, 1), (1301, 1)), ((636, 1), (794, 1)), ((805, 1), (287, 1)), ((974, 1), (1977, 1)), ((1481, 1), (456, 1)), ((1819, 1), (1639, 1)), ((2157, 1), (625, 1))]
+smooth scalar cell with R=119/466: C_tau mod13 = 11 ; C,H,T,I mod2197 = [0, 1521, 1258, 4]
+head square valuation 2 with unit 9; inner and late are units of square residues 4 and 10

@@ -1,0 +1,3 @@
+global symbolic head: J2=c*J1/2, J1=tau*L, J0=-c*L/2+tau*M; exact rank-zero resultant factors and projective mod 2/5/11 receipts
+c=1/2: both host-pencil quadratics cannot share a root, exact resultant factorization in rational d,e and mod-3 obstruction
+c=1/2 midpoint reflection: exact K1(0) biquadratic; its f-discriminant is incompatible with the inner square over Q3

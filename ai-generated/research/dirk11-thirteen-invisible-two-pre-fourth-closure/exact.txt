@@ -1,0 +1,17 @@
+candidate 0 degree 12 prime 127 place [84, 1]
+ordinary lost-L norm residue [19]
+first-clock C(q) absolute norm residue [53]
+candidate 1 degree 12 prime 103 place [50, 90, 73, 40, 1]
+ordinary lost-L norm residue [57, 76, 62, 61]
+first-clock C(q) absolute norm residue [61, 28, 81, 34]
+candidate 7 degree 60 prime 103 place [42, 1]
+ordinary lost-L norm residue [88]
+first-clock C(q) absolute norm residue [74]
+VERIFIED: all three remaining exceptional factors excluded
+marked determinant factors [(7, 7, 1)]
+resultant total degree/bidegree 12 8 10
+factor 1 4 terms 1 s0
+factor 1 2 terms 3 -6*s0 + 6*s2 + 11
+factor 1 2 terms 2 13*s2 + 28
+factor 4 1 terms 14 -18*s0**4 + 69*s0**3*s2 + 612*s0**3 + 27*s0**2*s2**2 - 466*s0**2*s2 - 504*s0**2 - 45*s0*s2**3 + 52*s0*s2**2 + 298*s0*s2 + 216*s0 + 15*s2**4 + 50*s2**3 + 55*s2**2 + 20*s2
+exact resultant rational scale 1/64

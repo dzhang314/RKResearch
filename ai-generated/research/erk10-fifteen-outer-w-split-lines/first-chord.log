@@ -1,0 +1,34 @@
+line 0 f degree (3,) (4,)
+  i 2 degrees (96,) (94,)
+  rational roots {}
+line 1 f degree (3,) (4,)
+  i 2 degrees (102,) (100,)
+  rational roots {1/2: 1}
+  exceptional factor (difference,F,lambda_m,lambda_star denominators) 1/2 [True, False, True, True]
+line c f degree (5,) (6,)
+  i 2 degrees (148,) (144,)
+  rational roots {1/2: 2}
+  exceptional factor (difference,F,lambda_m,lambda_star denominators) 1/2 [True, False, True, True]
+line 1-c f degree (5,) (6,)
+  i 2 degrees (148,) (144,)
+  rational roots {1/2: 1}
+  exceptional factor (difference,F,lambda_m,lambda_star denominators) 1/2 [True, False, True, True]
+line c/(1+c) f degree (5,) (6,)
+  i 2 degrees (148,) (146,)
+  rational roots {}
+line 2c/3 f degree (5,) (6,)
+  i 2 degrees (148,) (144,)
+  rational roots {3/7: 1}
+  exceptional factor (difference,F,lambda_m,lambda_star denominators) 3/7 [True, False, True, True]
+line c/2 f degree (5,) (6,)
+  i 2 degrees (148,) (144,)
+  rational roots {}
+line 1/2 f degree (2,) (3,)
+  i 2 degrees (96,) (94,)
+  rational roots {0: 1, 1/2: 1}
+  excluded c 0
+  exceptional factor (difference,F,lambda_m,lambda_star denominators) 1/2 [True, False, True, True]
+line 2c f degree (5,) (6,)
+  i 2 degrees (148,) (144,)
+  rational roots {1/2: 1}
+  exceptional factor (difference,F,lambda_m,lambda_star denominators) 1/2 [True, False, True, True]

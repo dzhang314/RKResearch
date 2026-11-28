@@ -1,0 +1,13 @@
+cofactor bidegrees [(29, 25), (29, 25), (29, 25), (29, 25), (29, 25)] three proportional shapes exact; two independent finite rank masks [(21, 18), (11, 10), (29, 25), (29, 24)]
+cofactor-live endpoint restrictions (19, 16) (18, 17)
+whole degree-preserving irreducibility modulus 23 (98, 84)
+small active outer endpoint exact norm single right temporal loss degree 1850 degree bound 1904 height bits 9751 CRT primes 163 modulus bits 9781 seconds 33.68028253999364
+full simple small factor mode 8 (17, 8, 16) degrees (10, 7, 7, 84) guard removals [1, 1, 1] whole gcd 1
+full simple small factor mode 11 (41, 36, 32) degrees (9, 9, 9, 81) guard removals [] whole gcd 1
+full simple small factor mode 11 (37, 19, 11) degrees (10, 9, 9, 84) guard removals [1] whole gcd 1
+exact auxiliary transfer 90 projection degree 569 width/a-derivative/b-derivative (71, 54, 68, 19, 41) full b degrees (10, 84, 27)
+exact auxiliary transfer 186 projection degree 402 width/a-derivative/b-derivative (29, 2, 14, 13, 23) full b degrees (10, 84, 18)
+exact auxiliary transfer 229 projection degree 361 width/a-derivative/b-derivative (61, 4, 54, 6, 37) full b degrees (10, 84, 17)
+complete actual ordinary exit 227 (41, 13, 38, 8, 15) Q [34, 34, 6, 38, 28] rho 7 marks [32, 33]
+complete actual ordinary exit 297 (31, 19, 26, 22, 13) Q [6, 15, 2, 18, 29] rho 23 marks [16, 20]
+whole right temporal mask exit; seconds 48.199

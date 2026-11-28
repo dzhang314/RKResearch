@@ -86,3 +86,5 @@ From this directory:
 This is a mathematical and exact arithmetic certificate, not a native Lean
 dyadic endpoint. The compiled graded infrastructure used in the separate
 degree-twelve \(\mathbb Q_3\) packet is not assumed to certify the new literal.
+
+The [same literal also has an exact 3-adic placement](JOINT-PLACES.md).

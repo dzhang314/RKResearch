@@ -1,4 +1,4 @@
-b80d927b568d4c7667595692759fb7463bfca260e097484b9ccacb87e207a60e  ai-generated/research/erk10-fifteen-q2/README.md
+a71dd02e466ef4af0f046acaaf1a52f3f787b2155c6247ce92195893311875a3  ai-generated/research/erk10-fifteen-q2/README.md
 5251df3843050412abbea33e9bbbd6c53bae15443da48c1fb107f4023b6755a3  ai-generated/research/erk10-fifteen-q2/builder-exact.txt
 0ba506b26a2685a251ecc896ff3338ed9a97b7c4dbd0e7e2b482124c83fc6469  ai-generated/research/erk10-fifteen-q2/degree-exact.txt
 24ab241bb3187397518c27ad63b5861de45a03f019ba2e6d52537a9be64add4e  ai-generated/research/erk10-fifteen-q2/embedding-exact.txt
@@ -9,3 +9,6 @@ fbc9873a118d103418d14ee8d9acd712d1f9ac146f372bfbe32f585778f7a7f8  ai-generated/r
 7b2ad27e8b8e3dde7bf07f317f6989606f46bb96e3fb147bb948af8eb80e0427  ai-generated/research/erk10-fifteen-q2/literal-q2.json
 164b99db2738ae8ca0d0c286460099a7cbeaa4f35f29c67cb81bd907fc198679  ai-generated/research/erk10-fifteen-q2/local-cubic.py
 0fa45b0c70a437b501d0bbba7f5643efe89a398df2c68e7de94898cbf87b88b7  ai-generated/research/erk10-fifteen-q2/verify-q2-stream.cpp
+70db7c8d2a57896b46dfb8f2f2ec7fbbe1e9156d14925b28c16ee1d9b0140694  ai-generated/research/erk10-fifteen-q2/JOINT-PLACES.md
+728a368654e26e4ab33e73f06908695524039b81bee436a7c099e22a699db9db  ai-generated/research/erk10-fifteen-q2/embedding-at-3.py
+8d7dcc2837efdd61e77ec83e85990cacb29469a835b93a5a26ec258bf41a6c39  ai-generated/research/erk10-fifteen-q2/embedding-at-3-exact.txt

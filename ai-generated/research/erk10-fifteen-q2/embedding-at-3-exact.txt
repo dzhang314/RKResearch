@@ -1,0 +1,4 @@
+chosen Hensel images: R,g,h (0, 1) (0, 2) (-1, 2)
+head discriminant and a,b (0, 1) (0, 1) (2, 1) precision 70
+normalized order-eleven bush image (-5, 1) precision 68
+Q3 homomorphism from all three verified literal monic relations

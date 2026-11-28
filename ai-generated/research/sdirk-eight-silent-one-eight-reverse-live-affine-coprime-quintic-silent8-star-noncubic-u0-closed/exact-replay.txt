@@ -1,0 +1,4 @@
+full primitive source input: H,Q5,K(s),K(y),diff(K) [(1, 2, 14, 2, 3), (1, 2, 18, 2, 5), (1, 2, 28, 4, 4), (1, 2, 28, 4, 4), (1, 2, 28, 4, 3)]
+zero fifth pivot exact diagonal (raw,deflated) 16 12
+1031 752 316 degree12 factors [(1, 1), (1, 1), (4, 1), (6, 1)] Counter({('joint', 1, 0): 2, ('joint', 4, 0): 1, ('joint', 6, 0): 1})
+True noncubic star fifth U=0 exclusion, complete (elapsed 38.619s).

@@ -136,7 +136,7 @@ Their determinant vanishes **identically as an exact width numerator**, after su
 
 ## 5. Exact independence and replay scope
 
-The first two coefficient places have unit guards throughout, including simple combined singleton hull, primitive shape, live first and second pools, all measured denominators, and nonzero derivative cross. They give:
+The first two coefficient places have unit reconstruction denominators, a simple combined singleton hull, a live primitive shape and first and second pools, and nonzero derivative cross. At \((37,9,7)\) the two temporal contents are zero in the residue field; this place alone does not certify the stricter both-contents-live condition. The readings are:
 
 | \((p,a,b)\) | ordinary \((M_a,M_d)\) | relevant \(\det\partial(\Pi,M_i)\) | measured square, model | difference |
 |--|--|--:|--|--:|

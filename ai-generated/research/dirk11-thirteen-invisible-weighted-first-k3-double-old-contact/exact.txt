@@ -1,0 +1,9 @@
+0.058 ('ordinary hull', (0, 0), (8, 9))
+0.075 ('p-free quadratic omitted-old gate', (68, 72))
+0.092 ('omitted old clock norm degrees', (228, 243))
+0.117 ('absolute contact projection process raw degrees', (954, 1026))
+0.126 ('absolute contact projection reduced degrees', (96, 168))
+nonzero True
+physical squarefree degree 48
+physical 48 [(48, 1)]
+physical coefficients SHA256: 4ce259ceb8732cb903d3d3ac239ad4788092062e9165a91f1af75653e3ff1264

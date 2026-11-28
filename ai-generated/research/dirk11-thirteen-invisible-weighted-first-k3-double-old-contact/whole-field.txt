@@ -1,0 +1,4 @@
+try 48 103 [44, 1]
+degree 48 place 103 [44, 1] row minors (0, 1, 2) (0, 1)
+a, omitted old clock, eps = 55 6 27 linear contact against actual first cubic full norm 47
+closed by full factor 48 True

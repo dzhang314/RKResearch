@@ -1,0 +1,10 @@
+folded literal width17 over 13 unscored physical rows (1, 2, 3, 4, 6, 11)
+both tree catalogues agree and check 7813 literal modular equalities; next bush defect 12
+folded literal width17 over 17 unscored physical rows (1, 2, 3, 4, 6, 8)
+both tree catalogues agree and check 7813 literal modular equalities; next bush defect 2
+folded literal width17 over 19 unscored physical rows (1, 2, 3, 4, 6)
+both tree catalogues agree and check 7813 literal modular equalities; next bush defect 10
+folded literal width17 over 23 unscored physical rows (1, 2, 3, 4, 6)
+both tree catalogues agree and check 7813 literal modular equalities; next bush defect 18
+folded literal width17 over 151 unscored physical rows (1, 2, 3, 4, 6)
+both tree catalogues agree and check 7813 literal modular equalities; next bush defect 132

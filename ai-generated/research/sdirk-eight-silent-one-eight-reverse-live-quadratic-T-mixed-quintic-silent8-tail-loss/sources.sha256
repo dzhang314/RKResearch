@@ -1,0 +1,17 @@
+9a378129d2f843a1772a8521c232d2083ff375c0222fa9153c31bdb8f00dc91d  ai-generated/lean/RKCert/ReviewedNative/SDIRK8QuadraticReverseMixedQuinticTailLossCore.lean
+93a4d6f5a8bd4c4604672a142c9644860a8eca0262754d2dabbff44b7f3cc562  ai-generated/lean/RKCert/ReviewedNative/SDIRK8QuadraticReverseMixedQuinticTailLossScalar.lean
+544e0b9cd64fad6c715a6e4d0f2cd577dcff0dc4314ab079520e3e88a0a10dfc  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-mixed-quintic-silent8-tail-loss/README.md
+69f82697901c5283c41c2c5d7371ea896145efc6a69460b6bbcc5efa821f2d64  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-mixed-quintic-silent8-tail-loss/root-exact-replay.txt
+ca98e53cec3f9bf2da11d3a9523100dc4168df2f77be5bca7467cd18ccb4eb04  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-mixed-quintic-silent8-tail-loss/root-portable-replay.txt
+1d31463ecb296d8ce4ac8a5323c64a19751436af8eb26b5622e066bc47f3f3cf  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-mixed-quintic-silent8-tail-loss/exact-replay.txt
+914d9ddd918a62436458d18bb6c655e8d51323d6f3b449c992cd9137b01ea743  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-mixed-quintic-silent8-tail-loss/lean-4.36.0-replay.txt
+f1896d8ddba6ad75e37bc9020613a25844f7e6b274424d3e3132fca9b65482f6  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-mixed-quintic-silent8-tail-loss/actual_fifth.py
+33d0d496422543f4b5a1bdf47d5174cb38e6cc633e9be15f83df0fe4b6ecd146  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-mixed-quintic-silent8-tail-loss/base_model.py
+0b62b91bc957cbfb542fb8107f9a50fb974b862ed921bff30c18bfd0eec200e1  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-mixed-quintic-silent8-tail-loss/check_cofactor.py
+8da034a864ab037ba05278eaf192975a1fe081c1176efce6622da1cf253d671d  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-mixed-quintic-silent8-tail-loss/close_loss.py
+1e3b42c8c751bc59a1080bdd8c6b30af9313d12b22b06522cfe6aa808cf79c48  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-mixed-quintic-silent8-tail-loss/exact_loss.py
+f8c4508220e78b0a265131e26794795a19184919ffd0c1ff757bb493fe1f122d  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-mixed-quintic-silent8-tail-loss/head_loss.py
+b5b2e208c888386ec7ad48eabdb362d9f7aec1d9b386445793c1f0959f1b56f1  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-mixed-quintic-silent8-tail-loss/loss_model.py
+a0b8d455f870fd82209ad663492d1d5e12a9d78fd350d7888590103141d33957  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-mixed-quintic-silent8-tail-loss/residue_projection.py
+3ed93eaa5aea9a9765d06aeb36c4e1ef79e6d15380b29b817915fe3ee9bc7056  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-mixed-quintic-silent8-tail-loss/residue_tools.py
+fa5654a7ded935c707f858afaedac8c056f823b0467b98660665d6b982e994f5  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-mixed-quintic-silent8-tail-loss/star_model.py

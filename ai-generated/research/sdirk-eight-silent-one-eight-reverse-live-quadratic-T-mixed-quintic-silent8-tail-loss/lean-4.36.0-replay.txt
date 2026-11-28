@@ -1,0 +1,6 @@
+'RKCert.ReviewedNative.SDIRK8QuadraticReverseMixedQuinticTailLossScalar.crossKernel' depends on axioms: [propext,
+ Quot.sound]
+'RKCert.ReviewedNative.SDIRK8QuadraticReverseMixedQuinticTailLossScalar.signedOrdinal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.ReviewedNative.SDIRK8QuadraticReverseMixedQuinticTailLossScalar.signedFifthScale' depends on axioms: [propext]

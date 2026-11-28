@@ -1,0 +1,32 @@
+Nonzero adjacent cubic coefficient: exact signed cofactor and cubics replayed.
+star alpha,Z degree [[7, 6, 5], [7, 6, 5]] minors [11, 12, 13] their gcd 4 source unit exponents (0, 1, 1, 1, 1) rank loss 0 reduced minors [7, 8, 9]
+star nominal fracs orig [(39, 2, 0), (14, 1, 3), (26, 2, 4), (34, 2, 4)] true unit exponents + deflated degrees [((3, 2, 2, 2, 2, 0, 0), (28, 2, 0)), ((2, 0, 0, 0, 0, 0, 0), (12, 1, 3)), ((4, 1, 1, 1, 1, 0, 0), (18, 2, 4)), ((3, 1, 1, 1, 1, 0, 0), (27, 2, 4))]
+s-Sylvester row 1 / 7 partial minors 4
+s-Sylvester row 2 / 7 partial minors 10
+s-Sylvester row 3 / 7 partial minors 20
+s-Sylvester row 4 / 7 partial minors 35
+s-Sylvester row 5 / 7 partial minors 21
+s-Sylvester row 6 / 7 partial minors 7
+s-Sylvester row 7 / 7 partial minors 1
+star exact primary degree 518 from norm degree 798 and leading power degree 280
+star exact permitted deflation 23+20+20+54+54+126, retained degree 221
+star 279 retained reduced gamma degree 125 factors [(1, 1), (1, 1), (13, 1), (23, 1), (24, 1), (63, 1)]
+star 752 retained reduced gamma degree 125 factors [(1, 1), (1, 1), (13, 1), (23, 1), (24, 1), (63, 1)]
+star 279 complete tail-loss component ledger Counter({('no-fourth', 1, 1): 2, ('fifth', 1, 1, 1): 2, ('no-fourth', 13, 1): 1, ('fifth', 13, 1, 1): 1, ('no-fourth', 23, 1): 1, ('fifth', 23, 1, 1): 1, ('fifth', 24, 1, 1): 1, ('no-fourth', 24, 1): 1, ('fifth', 63, 1, 1): 1, ('no-fourth', 63, 1): 1})
+star 752 complete tail-loss component ledger Counter({('fifth', 1, 1, 1): 2, ('no-fourth', 1, 1): 2, ('fifth', 13, 1, 1): 1, ('no-fourth', 13, 1): 1, ('fifth', 23, 1, 1): 1, ('no-fourth', 23, 1): 1, ('no-fourth', 24, 1): 1, ('fifth', 24, 1, 1): 1, ('no-fourth', 63, 1): 1, ('fifth', 63, 1, 1): 1})
+arithmetic alpha,Z degree [[7, 6, 5], [7, 6, 5]] minors [11, 12, 13] their gcd 4 source unit exponents (0, 1, 1, 1, 1) rank loss 0 reduced minors [7, 8, 9]
+arithmetic nominal fracs orig [(39, 2, 0), (14, 1, 3), (26, 2, 4), (34, 2, 4)] true unit exponents + deflated degrees [((3, 2, 2, 2, 2, 0, 0), (28, 2, 0)), ((2, 0, 0, 0, 0, 0, 0), (12, 1, 3)), ((4, 1, 1, 1, 1, 0, 0), (18, 2, 4)), ((3, 1, 1, 1, 1, 0, 0), (27, 2, 4))]
+s-Sylvester row 1 / 7 partial minors 4
+s-Sylvester row 2 / 7 partial minors 10
+s-Sylvester row 3 / 7 partial minors 20
+s-Sylvester row 4 / 7 partial minors 35
+s-Sylvester row 5 / 7 partial minors 21
+s-Sylvester row 6 / 7 partial minors 7
+s-Sylvester row 7 / 7 partial minors 1
+arithmetic exact primary degree 518 from norm degree 798 and leading power degree 280
+arithmetic exact permitted deflation 23+20+20+54+54+126, retained degree 221
+arithmetic 279 retained reduced gamma degree 125 factors [(1, 1), (1, 1), (1, 1), (1, 2), (6, 1), (114, 1)]
+arithmetic 752 retained reduced gamma degree 125 factors [(1, 1), (9, 1), (9, 1), (17, 1), (89, 1)]
+arithmetic 279 complete tail-loss component ledger Counter({('no-fourth', 1, 1): 3, ('fifth', 1, 1, 1): 3, ('fifth', 1, 2, 1): 1, ('fifth', 6, 1, 1): 1, ('no-fourth', 6, 1): 1, ('no-fourth', 114, 1): 1, ('fifth', 114, 1, 1): 1})
+arithmetic 752 complete tail-loss component ledger Counter({('fifth', 9, 1, 1): 2, ('no-fourth', 9, 1): 2, ('fifth', 1, 1, 1): 1, ('no-fourth', 1, 1): 1, ('fifth', 17, 1, 1): 1, ('no-fourth', 17, 1): 1, ('no-fourth', 89, 1): 1, ('fifth', 89, 1, 1): 1})
+full actual tail-loss exclusion elapsed 110.86179301100492

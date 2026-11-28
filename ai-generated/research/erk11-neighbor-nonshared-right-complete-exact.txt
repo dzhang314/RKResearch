@@ -1,0 +1,39 @@
+opposite temporal laws raw/deflated [(58, 65), (68, 66)] [(48, 44), (58, 55)]
+projectivity CRT primes 24 bits 1441 bound bits 22986
+projectivity CRT primes 48 bits 2881 bound bits 22986
+projectivity CRT primes 72 bits 4321 bound bits 22986
+projectivity CRT primes 96 bits 5761 bound bits 22986
+projectivity CRT primes 120 bits 7201 bound bits 22986
+projectivity CRT primes 144 bits 8641 bound bits 22986
+projectivity CRT primes 168 bits 10081 bound bits 22986
+projectivity CRT primes 192 bits 11521 bound bits 22986
+projectivity CRT primes 216 bits 12961 bound bits 22986
+projectivity CRT primes 240 bits 14401 bound bits 22986
+projectivity CRT primes 264 bits 15841 bound bits 22986
+projectivity CRT primes 288 bits 17281 bound bits 22986
+projectivity CRT primes 312 bits 18721 bound bits 22986
+projectivity CRT primes 336 bits 20161 bound bits 22986
+projectivity CRT primes 360 bits 21601 bound bits 22986
+projectivity CRT primes 384 bits 23041 bound bits 22986
+exact projectivity norm 4591 factors [(1, 152), (3, 1), (3, 1), (3, 1), (3, 1), (56, 1), (1579, 1), (8, 5), (12, 6), (20, 6), (60, 6), (12, 8), (8, 11), (8, 12), (1, 14), (12, 15), (2, 31), (2, 64), (8, 192)]
+linear a=0 and a=1 factors excluded by original exact width guards
+full projectivity small fibre (3, 1, 30) exact removals [] unit at 23 10 derivative 5 retained b degrees [19, 106]
+full projectivity small fibre (3, 1, 42) exact removals [] unit at 19 2 derivative 4 retained b degrees [19, 105]
+full projectivity small fibre (3, 1, 110) exact removals [1] unit at 43 24 derivative 23 retained b degrees [19, 107]
+full projectivity small fibre (3, 1, 165) exact removals [1] unit at 23 14 derivative 20 retained b degrees [19, 107]
+full projectivity small fibre (8, 5, None) exact removals [] unit at 19 8 derivative 14 retained b degrees [19, 104]
+full projectivity small fibre (12, 6, None) exact removals [1] unit at 17 6 derivative 7 retained b degrees [19, 107]
+full projectivity small fibre (12, 8, None) exact removals [1] unit at 23 20 derivative 20 retained b degrees [19, 103]
+full projectivity small fibre (8, 11, None) exact removals [1] unit at 17 14 derivative 6 retained b degrees [19, 107]
+full projectivity small fibre (8, 12, None) exact removals [1, 1] unit at 31 9 derivative 30 retained b degrees [18, 107]
+full projectivity small fibre (12, 15, None) exact removals [1, 1] unit at 37 7 derivative 30 retained b degrees [18, 107]
+full projectivity small fibre (2, 31, None) exact removals [] unit at 19 6 derivative 16 retained b degrees [17, 98]
+full projectivity small fibre (2, 64, None) exact removals [1, 1, 1] unit at 19 5 derivative 17 retained b degrees [17, 106]
+full projectivity small fibre (8, 192, None) exact removals [1, 1, 1, 1, 1, 1] unit at 37 33 derivative 17 retained b degrees [14, 107]
+full exact guard fibre 56 z=1 whole simple root (23, 6, 13) derivatives 7 11
+full projectivity exact guard U degree 250 CRT count 22 bound bits 1267 modulus bits 1321
+full exact guard fibre 20 U whole simple root (23, 20, 5) derivatives 6 20
+full projectivity exact guard beta degree 694 CRT count 57 bound bits 3397 modulus bits 3421
+full exact guard fibre 60 beta whole simple root (31, 10, 5) derivatives 13 15
+degree1579 full b-fibre at (29,3,21) has left ordinary unit mismatch [5, 14, 20] ; no simple-b lift used
+all nineteen exact projectivity fibres excluded; entire nonshared right fixed factor is empty

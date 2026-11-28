@@ -51,7 +51,7 @@ The [literal 15-stage DIRK tableau over the field of size 4913](research/dirk12-
 
 These narrow the search at the lower endpoints; they do not change the real stage intervals above.
 
-- **ERK11:** the [right-plateau exclusion](research/erk11-dormant-eight-single-right-plateau-zero/README.md) closes the original right zero-pool case in the regular dormant-eight chart. The original left-only zero and general two-width case remain.
+- **ERK11:** the [right-plateau exclusion](research/erk11-dormant-eight-single-right-plateau-zero/README.md) closes the original right zero-pool case in the regular dormant-eight chart. A separate [left-plateau exclusion](research/erk11-dormant-eight-single-left-plateau-zero/README.md) handles the original left zero without assuming reverse order eleven. The general two-width case remains.
 - **Strict SDIRK8:** the [mixed-quintic tail check](research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-mixed-quintic-silent8-tail-loss/README.md) rules out a lost terminal pivot in the one-defect, reverse-live eighth-stage case, including an ordinary shared root. The regular pivot remains.
 - **DIRK12 over the factorial localization:** the [early-clock sum rule](research/dirk12-shifted-sixteen-paid-top-cut/README.md) rules out sixteen fixed late meshes in one compressed construction, at all rational heights. The new Boole-spliced construction bypasses those particular fixed meshes.
 

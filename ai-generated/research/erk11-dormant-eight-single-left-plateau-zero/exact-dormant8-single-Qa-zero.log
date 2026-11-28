@@ -1,0 +1,19 @@
+cofactor bidegrees [(29, 25), (29, 25), (29, 25), (29, 25), (29, 25)] three proportional shapes exact; two independent finite rank masks [(21, 18), (11, 10), (29, 25), (29, 24)]
+cofactor-live endpoint restrictions (19, 16) (18, 17)
+whole degree-preserving irreducibility modulus 23 (98, 84)
+small active outer endpoint exact norm single actual left plateau Q(a)=0 degree 3194 degree bound 3248 height bits 15881 CRT primes 265 modulus bits 15901 seconds 104.76737067500653
+whole small left-plateau factor 4 (29, 21, 18) exact/residue degrees [15, 83] [15, 83] removed [] gcd unit
+whole small left-plateau factor 4 (23, 4, 18) exact/residue degrees [15, 81] [15, 81] removed [] gcd unit
+whole small left-plateau factor 11 (41, 36, 32) exact/residue degrees [15, 81] [15, 81] removed [] gcd unit
+whole small left-plateau factor 11 (17, 9, 7) exact/residue degrees [16, 84] [15, 84] removed [1] gcd unit
+whole small left-plateau factor 12 (23, 8, 20) exact/residue degrees [16, 84] [15, 84] removed [1] gcd unit
+whole small left-plateau factor 4 (17, 16, 14) exact/residue degrees [16, 84] [14, 84] removed [1, 1] gcd unit
+whole small left-plateau factor 8 (17, 8, 16) exact/residue degrees [16, 84] [11, 84] removed [1, 1, 1, 1, 1] gcd unit
+exact entire Qa guard migration 18 2 guard index 19 aux degree 344 place (59, 54, 38, 16, 46) full b degrees [16, 84, 9]
+exact entire Qa guard migration 57 6 guard index 16 aux degree 300 place (29, 20, 3, 2, 1) full b degrees [16, 84, 6]
+exact entire Qa guard migration 66 1 guard index 16 aux degree 300 place (37, 23, 33, 31, 23) full b degrees [16, 84, 6]
+exact entire Qa guard migration 120 1 guard index 17 aux degree 380 place (37, 4, 33, 30, 6) full b degrees [16, 84, 10]
+exact entire Qa guard migration 48 1 guard index 25 aux degree 690 place (37, 24, 15, 16, 16) full b degrees [16, 84, 18]
+whole degree1181 field fails actual rank-safe marks (47, 27, 36, 35, 33) b degrees [16, 82] old/left/right/affine/literal/Q/geometry [[0, 19], [6, 32, 5, 12, 6, 30, 0, 13, 35], [33, 42, 18, 45, 7, 40, 8, 38], [15, 7, 39, 33, 43, 0], [0, 13, 35, 2, 22, 8, 8], [38, 14, 9, 43, 38], [21, 43, 16, 7, 31]]
+whole degree1181 field fails actual rank-safe marks (61, 30, 16, 52, 56) b degrees [16, 84] old/left/right/affine/literal/Q/geometry [[0, 27], [19, 3, 54, 39, 33, 36, 0, 11, 54], [26, 55, 7, 30, 37, 49, 27, 56], [27, 20, 24, 25, 5, 49], [0, 11, 37, 40, 13, 42, 27], [2, 0, 24, 48, 29], [33, 40, 4, 37, 48]]
+single original-left plateau zero exhausted; seconds 134.176

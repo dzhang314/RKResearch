@@ -1,0 +1,5 @@
+18ca46e4cf1e4a25770eb63487e749f548426963461989a20c7c6e9c9f463305  ai-generated/research/dirk12-boole-copy-interface-filters/README.md
+4f9e5cc8c0ea2addd3bad1e05f31540e44a8d99af534ab6fb49b6f23e5998fce  ai-generated/research/dirk12-boole-copy-interface-filters/check_stability_and_copy.py
+202eba304a37f9dd0f1827152ca822a186df582098f2ec8d11af07bd23d750fd  ai-generated/research/dirk12-boole-copy-interface-filters/exact.txt
+f6d994265185966d19a527873f5698375ab58aaa15bf3bd3a71c8cece132f3fa  ai-generated/research/dirk12-boole-copy-interface-filters/core.txt
+a7a04e865390d2a6d8662d462bff0de2b72fc10e8fe907b1e0fb093b36175f79  ai-generated/lean/RKCert/ReviewedNative/DIRK12BooleCopyFiltersCore.lean

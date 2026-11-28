@@ -1,0 +1,5 @@
+stability degrees numerator, denominator: 18 14
+modulo 41: [1, 4, 36, 20, 8, 1, 25, 29, 17, 29, 32, 21, 16, 12, 31, 38, 35, 34, 32] [1, 3, 12, 20, 31, 18, 32, 7, 22, 24, 24, 11, 19, 1, 39] gcd degree 0; all 38 determinant checks agree
+last scaled decoder column, ascending: ('0', '27/14', '-405/14', '999/7', '-2025/7', '1458/7')
+primitive derivative at the third clock: 7/243
+quadratic third-copy unit factor: 7/18

@@ -203,3 +203,10 @@ over every characteristic-zero field under all permitted
 assignments. The proof uses no order or positivity. It is
 a precise mathematical bridge to already checked scalar gates,
 not a newly claimed native Lean tableau theorem.
+
+The [three scalar lemmas](../../lean/RKCert/ReviewedNative/DIRK11TerminalGhostShadow.lean)
+cover Jacobi cancellation of the terminal pole, the affine shadow row,
+and cancellation over the three weighted-head slots. They pass Lean
+4.34.1, 4.35.0, 4.36.0 and 4.37.0-rc1 without Mathlib; see the
+[axiom transcript](lean-portable-replay.txt). The chronology and clock
+replays above are separate.

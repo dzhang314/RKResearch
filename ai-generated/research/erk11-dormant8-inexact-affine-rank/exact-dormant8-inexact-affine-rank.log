@@ -1,0 +1,7 @@
+cofactor bidegrees [(29, 25), (29, 25), (29, 25), (29, 25), (29, 25)] three proportional shapes exact; two independent finite rank masks [(21, 18), (11, 10), (29, 25), (29, 24)]
+cofactor-live endpoint restrictions (19, 16) (18, 17)
+whole degree-preserving irreducibility modulus 23 (98, 84)
+strict terminal-inexact rank comparison (37, 30, 10) contents [3, 7] ordinary [0, 35] Jac [16, 15] left [9, 13, 16, 2, 29, 0, 28, 2, 11] left affine (34, 31, 35) right [29, 25, 34, 31, 4, 34, 28, 33] right affine (7, 29, 25) cross 21
+strict terminal-inexact rank comparison (29, 10, 14) contents [20, 14] ordinary [13, 0] Jac [27, 1] left [11, 19, 25, 6, 2, 15, 12, 21, 11] left affine (23, 8, 13) right [9, 5, 8, 22, 11, 11, 8, 2] right affine (22, 28, 13) cross 14
+strict terminal-inexact rank comparison (47, 39, 22) contents [34, 25] ordinary [0, 0] Jac [33, 37] left [24, 24, 44, 22, 39, 26, 41, 4, 46] left affine (7, 38, 19) right [12, 41, 33, 11, 37, 38, 0, 10] right affine (15, 45, 25) cross 43
+exact inexact dual affine rank replay; seconds 4.111

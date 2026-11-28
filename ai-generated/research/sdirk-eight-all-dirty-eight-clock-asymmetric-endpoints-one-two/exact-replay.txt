@@ -1,0 +1,6 @@
+front arithmetic, rear A h projections (147, 146, 164) unit gcd
+front arithmetic, rear S h projections (144, 108, 163) unit gcd
+front star, rear A exact h field degree 1 unit star-product gcd
+front star, rear A exact h field degree 4 unit star-product gcd
+front star, rear S exact h field degree 4 unit star-product gcd
+every oriented D/S (1,2) literal phase excluded over characteristic zero

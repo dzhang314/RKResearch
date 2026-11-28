@@ -1,0 +1,7 @@
+old numerical ghost alias : resultant degree 45 , irreducible D24 and unique guarded linear recovery
+fourth weighted first support with zero G : resultant degree 56 , irreducible D24 and unique guarded linear recovery
+The two fields are distinct; no real-root selection is made.
+Exact monic zero-G clock and all chronological roles at 127.
+a then first ghost: the undivided degree-4/5 row polynomials are incompatible.
+First ghost then a: the two genuine quadratic pure rows are incompatible.
+Two ghosts before a: after two exact same-number factors, the reduced quadratic/cubic are incompatible.

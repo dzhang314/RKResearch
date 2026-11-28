@@ -1,0 +1,39 @@
+verified reusable guarded head fingerprint 6f98464b9fd52d531c28306c4bdd2604005daaca37ad926dc25847420ee7ba60
+exact degree-12 Gauss locator divides Res_r(S0,L4) and occurs exactly squared; degree3697 complement has full coprime reduction
+diag 6 0 r degrees [30, 37, 43] gcd 1
+diag 6 0 r degrees [30, 37, 43] gcd 1
+diag 1 1 r degrees [30, 37, 43] gcd 1
+diag 1 s degrees [2, 9, 7, 8] gcd 1
+diag 1 y degrees [1, 2, 2, 2, 2, 1]
+arith chosen-y H(r) unit? True signed/terminal degrees [4, 9, 9] actual normalized-u common gcd degree 0
+diag 1 1 r degrees [30, 37, 43] gcd 1
+diag 1 s degrees [2, 9, 6, 8] gcd 1
+diag 1 y degrees [1, 2, 2, 2, 2, 1]
+arith chosen-y H(r) unit? True signed/terminal degrees [4, 9, 9] actual normalized-u common gcd degree 0
+diag 1 1 r degrees [30, 37, 43] gcd 1
+diag 1 s degrees [2, 9, 7, 8] gcd 1
+diag 1 y degrees [1, 2, 2, 2, 2, 1]
+arith chosen-y H(r) unit? True signed/terminal degrees [4, 9, 9] actual normalized-u common gcd degree 0
+diag 2 1 r degrees [30, 37, 43] gcd 1
+diag 2 s degrees [2, 9, 7, 8] gcd 1
+diag 2 y degrees [1, 2, 2, 2, 2, 1]
+arith chosen-y H(r) unit? True signed/terminal degrees [4, 9, 9] actual normalized-u common gcd degree 0
+diag 2 1 r degrees [30, 37, 43] gcd 1
+diag 2 s degrees [2, 9, 7, 8] gcd 1
+diag 2 y degrees [1, 2, 2, 2, 2, 1]
+arith chosen-y H(r) unit? True signed/terminal degrees [4, 9, 9] actual normalized-u common gcd degree 0
+diag 3 1 r degrees [30, 37, 43] gcd 1
+diag 3 s degrees [2, 9, 7, 8] gcd 1
+diag 3 y degrees [1, 2, 2, 2, 2, 1]
+arith chosen-y H(r) unit? True signed/terminal degrees [4, 9, 9] actual normalized-u common gcd degree 0
+diag 243 1 r degrees [30, 37, 43] gcd 1
+diag 243 s degrees [2, 9, 7, 8] gcd 1
+diag 243 y degrees [1, 2, 2, 2, 2, 1]
+arith chosen-y H(r) unit? True signed/terminal degrees [4, 9, 9] actual normalized-u common gcd degree 0
+diag 282 1 r degrees [30, 37, 43] gcd 1
+diag 282 s degrees [2, 9, 7, 8] gcd 1
+diag 282 y degrees [1, 2, 2, 2, 2, 1]
+arith chosen-y H(r) unit? True signed/terminal degrees [4, 9, 9] actual normalized-u common gcd degree 0
+actual Q4 stays degree2 throughout; auxiliary B degree drops only in one degree-1 field
+ordinary arithmetic eighth excluded for every actual silence placement
+arithmetic local census {('Gauss', 6): 2, ('arithmetic rear', 1): 3, ('arithmetic rear', 2): 2, ('arithmetic rear', 3): 1, ('arithmetic rear', 243): 1, ('arithmetic rear', 282): 1}

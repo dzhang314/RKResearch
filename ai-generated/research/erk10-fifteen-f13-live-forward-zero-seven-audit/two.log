@@ -1,0 +1,36 @@
+two active, mesh 0 hidden active 1 leak 1 {3: 264, 4: 260, 5: 28}
+two active, mesh 1 hidden active 1 leak 1 {3: 864, 4: 1150, 5: 1884}
+two active, mesh 2 hidden active 1 leak 1 {3: 864, 4: 1162, 5: 1891}
+two active, mesh 3 hidden active 1 leak 1 {3: 864, 4: 1344, 5: 2265}
+two active, mesh 4 hidden active 1 leak 1 {3: 264, 4: 274, 5: 35}
+two active, mesh 5 hidden active 1 leak 1 {3: 264, 4: 272, 5: 35}
+two active, mesh 6 hidden active 1 leak 1 {3: 264, 4: 240, 5: 35}
+two active, mesh 7 hidden active 1 leak 1 {3: 264, 4: 262, 5: 28}
+two active, mesh 8 hidden active 1 leak 1 {3: 264, 4: 274, 5: 35}
+two active, mesh 0 hidden active 1 leak 0 {3: 264, 4: 256, 5: 340}
+two active, mesh 1 hidden active 1 leak 0 {3: 864, 4: 380}
+two active, mesh 2 hidden active 1 leak 0 {3: 864, 4: 382}
+two active, mesh 3 hidden active 1 leak 0 {3: 864, 4: 414}
+two active, mesh 4 hidden active 1 leak 0 {3: 264, 4: 260, 5: 347}
+two active, mesh 5 hidden active 1 leak 0 {3: 264, 4: 258, 5: 345}
+two active, mesh 6 hidden active 1 leak 0 {3: 264, 4: 226, 5: 73}
+two active, mesh 7 hidden active 1 leak 0 {3: 264, 4: 258, 5: 342}
+two active, mesh 8 hidden active 1 leak 0 {3: 264, 4: 260, 5: 347}
+two active, mesh 0 hidden active 0 leak 1 {3: 120, 4: 124}
+two active, mesh 1 hidden active 0 leak 1 {3: 360, 4: 720}
+two active, mesh 2 hidden active 0 leak 1 {3: 360, 4: 740}
+two active, mesh 3 hidden active 0 leak 1 {3: 360, 4: 710}
+two active, mesh 4 hidden active 0 leak 1 {3: 120, 4: 144}
+two active, mesh 5 hidden active 0 leak 1 {3: 120, 4: 154}
+two active, mesh 6 hidden active 0 leak 1 {3: 120, 4: 154}
+two active, mesh 7 hidden active 0 leak 1 {3: 120, 4: 124}
+two active, mesh 8 hidden active 0 leak 1 {3: 120, 4: 154}
+two active, mesh 0 hidden active 0 leak 0 {3: 120, 4: 190, 5: 25}
+two active, mesh 1 hidden active 0 leak 0 {3: 360, 4: 30}
+two active, mesh 2 hidden active 0 leak 0 {3: 360, 4: 20}
+two active, mesh 3 hidden active 0 leak 0 {3: 360, 4: 20}
+two active, mesh 4 hidden active 0 leak 0 {3: 120, 4: 180}
+two active, mesh 5 hidden active 0 leak 0 {3: 120, 4: 190, 5: 25}
+two active, mesh 6 hidden active 0 leak 0 {3: 120, 4: 190, 5: 25}
+two active, mesh 7 hidden active 0 leak 0 {3: 120, 4: 190, 5: 25}
+two active, mesh 8 hidden active 0 leak 0 {3: 120, 4: 190, 5: 25}

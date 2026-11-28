@@ -1,0 +1,20 @@
+grade 1 exact rank 0 pivots 1..0
+grade 2 exact rank 1 pivots 1..1
+grade 3 exact rank 2 pivots 1..2
+grade 4 exact rank 4 pivots 1..4
+grade 5 exact rank 6 pivots 1..6
+grade 6 exact rank 8 pivots 1..8
+grade 7 exact rank 10 pivots 1..10
+grade 8 exact rank 12 pivots 1..12
+grade 9 exact rank 13 pivots 1..13
+grade 0 exact all A/C/primitive/product/silent/scalar identities
+grade 1 exact all A/C/primitive/product/silent/scalar identities
+grade 2 exact all A/C/primitive/product/silent/scalar identities
+grade 3 exact all A/C/primitive/product/silent/scalar identities
+grade 4 exact all A/C/primitive/product/silent/scalar identities
+grade 5 exact all A/C/primitive/product/silent/scalar identities
+grade 6 exact all A/C/primitive/product/silent/scalar identities
+grade 7 exact all A/C/primitive/product/silent/scalar identities
+grade 8 exact all A/C/primitive/product/silent/scalar identities
+grade 9 exact all A/C/primitive/product/silent/scalar identities
+strict tableau, all homogeneous closure data and unit order-eleven bush verified

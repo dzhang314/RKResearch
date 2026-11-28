@@ -1,0 +1,70 @@
+RKCert/ReviewedNative/ERK10Q3TowerRootExistence.lean:19:12: warning: This simp argument is unused:
+  coeff_sub
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [P, coeff_add, coeff_X_pow, coeff_C, coeff_C_mul_X, coeff_C_mul_X_pow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+RKCert/ReviewedNative/ERK10Q3TowerRootExistence.lean:19:22: warning: This simp argument is unused:
+  coeff_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [P, coeff_sub, coeff_X_pow, coeff_C, coeff_C_mul_X, coeff_C_mul_X_pow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+RKCert/ReviewedNative/ERK10Q3TowerRootExistence.lean:19:44: warning: This simp argument is unused:
+  coeff_C
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [P, coeff_sub, coeff_add, coeff_X_pow, coeff_C_mul_X, coeff_C_mul_X_pow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+RKCert/ReviewedNative/ERK10Q3TowerRootExistence.lean:19:52: warning: This simp argument is unused:
+  coeff_C_mul_X
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [P, coeff_sub, coeff_add, coeff_X_pow, coeff_C, coeff_C_mul_X_pow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+RKCert/ReviewedNative/ERK10Q3TowerRootExistence.lean:19:66: warning: This simp argument is unused:
+  coeff_C_mul_X_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [P, coeff_sub, coeff_add, coeff_X_pow, coeff_C, coeff_C_mul_X]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+RKCert/ReviewedNative/ERK10Q3TowerRootExistence.lean:33:12: warning: This simp argument is unused:
+  coeff_sub
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [P, coeff_add, coeff_X_pow, coeff_C, coeff_C_mul_X]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+RKCert/ReviewedNative/ERK10Q3TowerRootExistence.lean:33:22: warning: This simp argument is unused:
+  coeff_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [P, coeff_sub, coeff_X_pow, coeff_C, coeff_C_mul_X]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+RKCert/ReviewedNative/ERK10Q3TowerRootExistence.lean:33:44: warning: This simp argument is unused:
+  coeff_C
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [P, coeff_sub, coeff_add, coeff_X_pow, coeff_C_mul_X]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+RKCert/ReviewedNative/ERK10Q3TowerRootExistence.lean:33:52: warning: This simp argument is unused:
+  coeff_C_mul_X
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [P, coeff_sub, coeff_add, coeff_X_pow, coeff_C]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'RKResearch.Certified.CubicQuadraticQuadraticReplay.roots_in_algClosed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m3.246s
+user	0m1.551s
+sys	0m0.528s

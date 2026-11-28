@@ -1,0 +1,1 @@
+'RKResearch.Certified.CubicQuadraticQuadraticReplay.val_smul' depends on axioms: [propext, Quot.sound]

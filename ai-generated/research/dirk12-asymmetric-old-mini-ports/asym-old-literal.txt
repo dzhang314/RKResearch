@@ -1,0 +1,5 @@
+normalized a,t,s,penultimate,ultimate: 4/5 -4/15 8/5 -1/2 -25/3
+common outside-prime sizing factor: 19 literal scale -19/32 literal copies (Fraction(19, 64), Fraction(475, 96))
+maximum literal integer denominator 109734912
+85 old rooted vectors, both true size-seven copies, exact residual rank 3
+literal common denominator: 531116974080000

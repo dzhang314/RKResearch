@@ -1,0 +1,23 @@
+Exact resultant: rational unit times s0^11 mu^15 times one degree-three amplitude polynomial.
+All s0-live specializations retain a nonzero amplitude equation and an exact cubic slope equation.
+Small guarded slope PRS recovered (degrees 2,1).
+0.106 ('ordinary hull', (0, 0), (4, 7))
+0.883 ('ordinary 3x3', (15, 22), (45, 49), (42, 41))
+1.247 ('mu(cubic)', [(60, 63), (61, 62), (62, 61)])
+20.343 ('driver', (32, 28), (79, 76), (27, 24), (43, 40))
+40.661 ('K0 and ghost r', [(50, 48), (55, 52), (56, 52)], (67, 64))
+64.17 ('marked 3x3', (125, 127), (193, 188))
+97.981 ('terminal anchor', (278, 275))
+111.175 ('terminal ANCHOR NORM degrees', (744, 756))
+111.258 ('anchor-numerator', 744, [(1, 24), (4, 6), (4, 12), (8, 24), (12, 1), (24, 6), (60, 1), (60, 2), (60, 2)])
+anchor-numerator coefficients SHA256: 660153f69af96cb15a68e05c1e226a79e8705be1da450d6ae94bf9e2148654e5
+111.342 ('anchor-denominator', 756, [(1, 180), (4, 21), (24, 2), (36, 1), (40, 6), (48, 1), (60, 2)])
+anchor-denominator coefficients SHA256: 7fbbf9969e407bd3ad6c13e1010312fc28c6c7e373d6b93378f193033b408b27
+111.473 ('anchor-guard', 301, [(1, 1), (4, 1), (4, 1), (12, 1), (12, 1), (24, 1), (36, 1), (40, 1), (48, 1), (60, 1), (60, 1)])
+anchor-guard coefficients SHA256: 41341d38ac840ead4891bf06b2973b104872528f3870a3e3a375673a0880b31a
+111.565 ('regular-anchor', 157, [(1, 1), (4, 1), (8, 1), (24, 1), (60, 1), (60, 1)])
+regular-anchor coefficients SHA256: e5065a322c0d349b0ddf14534530608de7638903d6525a60b07c93bbef15306f
+111.919 ('regular-physical', 144, [(24, 1), (60, 1), (60, 1)])
+regular-physical coefficients SHA256: 56c40feaa2077a2ae960b27e956f427d3816a05c2fa286e32430e45fb0aacd76
+112.098 ('exceptional-physical', 292, [(12, 1), (12, 1), (24, 1), (36, 1), (40, 1), (48, 1), (60, 1), (60, 1)])
+exceptional-physical coefficients SHA256: 225c0d62c3d914c801cef60eba7abf69a11a7499316a7dd1a287ae5e44776f54

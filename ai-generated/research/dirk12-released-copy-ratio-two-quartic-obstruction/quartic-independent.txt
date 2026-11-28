@@ -1,0 +1,2 @@
+independent gap clique count 7815318
+all 28 retained bodies and 168 late pairs; independent original-slope regular checks 168

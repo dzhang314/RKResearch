@@ -1,0 +1,2 @@
+total {'fixed meshes': 126, 'collision': 5254} candidates 0 free/special 0
+free/special witnesses []

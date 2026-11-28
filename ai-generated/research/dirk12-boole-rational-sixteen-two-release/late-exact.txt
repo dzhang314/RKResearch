@@ -1,0 +1,8 @@
+FIRST-THREE SURVIVOR: (Fraction(0, 1), Fraction(2, 33), Fraction(1, 6), Fraction(2, 11), Fraction(1, 3), Fraction(1, 2), Fraction(2, 3), Fraction(3, 4), Fraction(5, 6), Fraction(17, 18), Fraction(1, 1)) 1/6 3/4 17/18 5/2438802432
+FIRST-THREE SURVIVOR: (Fraction(0, 1), Fraction(2, 33), Fraction(1, 6), Fraction(2, 11), Fraction(1, 3), Fraction(1, 2), Fraction(2, 3), Fraction(3, 4), Fraction(5, 6), Fraction(17, 18), Fraction(1, 1)) 1/6 17/18 3/4 5/2438802432
+FIRST-THREE SURVIVOR: (Fraction(0, 1), Fraction(2, 33), Fraction(1, 6), Fraction(2, 11), Fraction(1, 3), Fraction(1, 2), Fraction(2, 3), Fraction(3, 4), Fraction(5, 6), Fraction(17, 18), Fraction(1, 1)) 3/4 1/6 17/18 5/2438802432
+FIRST-THREE SURVIVOR: (Fraction(0, 1), Fraction(2, 33), Fraction(1, 6), Fraction(2, 11), Fraction(1, 3), Fraction(1, 2), Fraction(2, 3), Fraction(3, 4), Fraction(5, 6), Fraction(17, 18), Fraction(1, 1)) 3/4 17/18 1/6 5/2438802432
+FIRST-THREE SURVIVOR: (Fraction(0, 1), Fraction(2, 33), Fraction(1, 6), Fraction(2, 11), Fraction(1, 3), Fraction(1, 2), Fraction(2, 3), Fraction(3, 4), Fraction(5, 6), Fraction(17, 18), Fraction(1, 1)) 17/18 1/6 3/4 5/2438802432
+FIRST-THREE SURVIVOR: (Fraction(0, 1), Fraction(2, 33), Fraction(1, 6), Fraction(2, 11), Fraction(1, 3), Fraction(1, 2), Fraction(2, 3), Fraction(3, 4), Fraction(5, 6), Fraction(17, 18), Fraction(1, 1)) 17/18 3/4 1/6 5/2438802432
+fixed supports and events: {'fixed supports': 126} free exceptions 0 literal early survivors 6
+free exceptions []

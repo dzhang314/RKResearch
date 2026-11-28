@@ -1,0 +1,11 @@
+1f005bd7ca8b0059372f83ef122bf92a185b8389c986230f63fcf4901716bea2  ai-generated/research/dirk12-boole-rational-sixteen-two-release/early.py
+74684278f7718a5e3ad821b8fb6862ba877fb0ad4bd141275a79a69d59bda215  ai-generated/research/dirk12-boole-rational-sixteen-two-release/late.py
+f8ff06133111240f450f3a9000761f45cd305b6f556540c9bece80245a4c533e  ai-generated/research/dirk12-boole-rational-sixteen-two-release/mesh.py
+8992d77ccceb77365c6da4b661f40faf0f3839def776de3f9dfb1954b7afc06c  ai-generated/research/dirk12-boole-rational-sixteen-two-release/symbolic.py
+0fbd4d11a658733b04fc1367d6f6a7ba5c3557f0d7f030cba6a64de3fcb58863  ai-generated/research/dirk12-boole-rational-sixteen-two-release/top.py
+50a9947716f47a044b1a970c238a95db0e944e0b6af7e9b1b84b75a0c9adc4f0  ai-generated/research/dirk12-boole-rational-sixteen-two-release/core-four.txt
+c12bce69348c26fbd132c30968f2421dd0a0c773108c4d775177aa5475702b51  ai-generated/research/dirk12-boole-rational-sixteen-two-release/early-exact.txt
+432a3c515aa24549ffe9bdec22fce3795e05ea96a6e6fed0b4a64d752a66b2ef  ai-generated/research/dirk12-boole-rational-sixteen-two-release/late-exact.txt
+6ee9d8d9b1d9e881dbe24164cd7eca7f3356a63d3c8a103ec9b664299a181138  ai-generated/research/dirk12-boole-rational-sixteen-two-release/top-exact.txt
+dea83c57dcea09e89bcdbab3f5b62537c9728380b1086ca84b975806b8716542  ai-generated/research/dirk12-boole-rational-sixteen-two-release/README.md
+818fd32cac38d954e5362d340a81b43aa089cc65e1c13818e127342cf7100557  ai-generated/lean/RKCert/ReviewedNative/DIRK12BooleThirdReverseCore.lean

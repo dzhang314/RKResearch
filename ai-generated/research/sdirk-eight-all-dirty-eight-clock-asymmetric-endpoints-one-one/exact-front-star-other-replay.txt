@@ -1,0 +1,58 @@
+front star rank regular A2
+strict CRT coefficient bound bits 1074 degree bound 689
+exact CRT resultant degree 500 primes 17 elapsed [seconds omitted]
+ h projection 01 02 368 new gcd 368
+strict CRT coefficient bound bits 1231 degree bound 774
+exact CRT resultant degree 546 primes 20 elapsed [seconds omitted]
+ h projection 01 12 421 new gcd 317
+strict CRT coefficient bound bits 1288 degree bound 807
+exact CRT resultant degree 596 primes 21 elapsed [seconds omitted]
+ h projection 01 03 435 new gcd 128
+strict CRT coefficient bound bits 1336 degree bound 828
+exact CRT resultant degree 599 primes 21 elapsed [seconds omitted]
+ h projection 01 13 445 new gcd 101
+exact h factors [(1, 1), (2, 1), (4, 1), (12, 1), (24, 1), (40, 1), (9, 2)]
+ h factor 1 1 ('linear true guard remainder', 7, 11, 1, 'x')
+ h factor 2 1 ('linear true guard remainder', 7, 11, 6, 'x')
+ h factor 4 1 ('subresultant exact forbidden line', 13, 0, 23, 0, 'x + 2')
+ h factor 12 1 ('subresultant exact forbidden line', 3, 0, 17, 14, 'x + 8')
+ h factor 24 1 ('subresultant exact forbidden line', 14, 0, 13, 8, 'x + 2')
+ h factor 40 1 ('subresultant exact forbidden line', 3, 0, 19, 11, 'x + 3')
+ h factor 9 2 ('direct exact coefficient gcd', 2, [(18, 2)])
+front star rank regular A3
+strict CRT coefficient bound bits 930 degree bound 558
+exact CRT resultant degree 443 primes 15 elapsed [seconds omitted]
+ h projection 01 03 288 new gcd 288
+strict CRT coefficient bound bits 967 degree bound 576
+exact CRT resultant degree 446 primes 16 elapsed [seconds omitted]
+ h projection 01 13 302 new gcd 248
+strict CRT coefficient bound bits 988 degree bound 612
+exact CRT resultant degree 462 primes 16 elapsed [seconds omitted]
+ h projection 01 12 341 new gcd 89
+exact h factors [(1, 1), (2, 1), (4, 1), (12, 1), (24, 1), (28, 1), (9, 2)]
+ h factor 1 1 ('subresultant exact forbidden line', 13, 0, 11, 1, 'x')
+ h factor 2 1 ('linear true guard remainder', 13, 11, 6, 'x')
+ h factor 4 1 ('subresultant exact forbidden line', 13, 0, 23, 0, 'x + 2')
+ h factor 12 1 ('subresultant exact forbidden line', 3, 0, 17, 8, 'x + 2')
+ h factor 24 1 ('subresultant exact forbidden line', 14, 0, 13, 8, 'x + 12')
+ h factor 28 1 ('subresultant exact forbidden line', 3, 0, 19, 5, 'x + 11')
+ h factor 9 2 ('direct exact coefficient gcd', 2, [(18, 2)])
+front star rank regular S
+strict CRT coefficient bound bits 558 degree bound 344
+exact CRT resultant degree 270 primes 9 elapsed [seconds omitted]
+ h projection 01 12 181 new gcd 181
+strict CRT coefficient bound bits 754 degree bound 464
+exact CRT resultant degree 363 primes 12 elapsed [seconds omitted]
+ h projection 01 02 228 new gcd 134
+strict CRT coefficient bound bits 876 degree bound 548
+exact CRT resultant degree 447 primes 14 elapsed [seconds omitted]
+ h projection 02 12 282 new gcd 134
+strict CRT coefficient bound bits 930 degree bound 558
+exact CRT resultant degree 443 primes 15 elapsed [seconds omitted]
+ h projection 01 03 284 new gcd 66
+exact h factors [(4, 1), (9, 2), (4, 4), (2, 7), (1, 14)]
+ h factor 4 1 ('subresultant exact forbidden line', 13, 0, 29, 26, 'x + 8')
+ h factor 9 2 ('direct exact coefficient gcd', 2, [(18, 2)])
+ h factor 4 4 ('direct exact coefficient gcd', 2, [(3, 2)])
+ h factor 2 7 ('direct exact coefficient gcd', 6, [(5, 1), (13, 1), (14, 4)])
+ h factor 1 14 ('direct exact coefficient gcd', 6, [(3, 4), (5, 1), (6, 1)])

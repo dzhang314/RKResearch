@@ -1,0 +1,5 @@
+'RKCert.Research.SDIRKEightAsymmetricStarPivot.affine_read_minor' depends on axioms: [propext]
+'RKCert.Research.SDIRKEightAsymmetricStarPivot.quadratic_pivot_clear' depends on axioms: [propext, Quot.sound]
+'RKCert.Research.SDIRKEightAsymmetricStarPivot.quadratic_pivot_guard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

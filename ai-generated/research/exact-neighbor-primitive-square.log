@@ -1,0 +1,7 @@
+opposite temporal laws raw/deflated [(58, 65), (68, 66)] [(48, 44), (58, 55)]
+opposite temporal laws raw/deflated [(58, 65), (68, 66)] [(48, 44), (58, 55)]
+independence place 29 8 5 marks [0, 4] grad Pi [5, 19] grad marks [(0, 6), (12, 6)] Jacobian [1, 5]
+forward primitive-square witness (29, 8, 5) [0, 1, 8, 22, 9, 11, 28, 1, 14, 26, 15, 25, 2, 0] J W [0, 0, 0, 2, 25, 6] late numerator [28, 17, 8, 24, 11]
+independence place 37 21 32 marks [27, 0] grad Pi [1, 9] grad marks [(35, 21), (19, 34)] Jacobian [2, 11]
+forward primitive-square witness (37, 21, 32) [0, 19, 20, 36, 2, 29, 29, 18, 15, 32, 5, 25, 4, 0] J W [0, 0, 0, 36, 8, 15] late numerator [23, 10, 11, 12, 18]
+exact forward primitive-square replay; seconds 6.049

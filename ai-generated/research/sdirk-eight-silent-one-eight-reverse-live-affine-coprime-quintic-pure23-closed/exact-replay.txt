@@ -1,0 +1,18 @@
+exact generalized quintic cofactor on three monic Legendre modes and pure-L5 specialization; delta from paid degree-four defect
+star star 2 exact degrees F/G (17, 4, 0) (12, 4, 0) resultant 116 retained 52
+star star 2 1009 complete gamma factors [(1, 2), (25, 2)] all 4 gap fields have full fourth cubic coprime to five-peg alternant
+star star 3 exact degrees F/G (17, 4, 0) (12, 4, 0) resultant 116 retained 52
+star star 3 1009 complete gamma factors [(1, 2), (4, 2), (21, 2)] all 3 gap fields have full fourth cubic coprime to five-peg alternant
+star arithmetic 2 exact degrees F/G (17, 7, 0) (12, 4, 0) resultant 152 retained 83
+star arithmetic 2 1009 complete gamma factors [(1, 1), (2, 1), (4, 1), (4, 1), (10, 1), (26, 1), (36, 1)] all 7 gap fields have full fourth cubic coprime to five-peg alternant
+star arithmetic 3 exact degrees F/G (17, 7, 0) (12, 4, 0) resultant 152 retained 83
+star arithmetic 3 1009 complete gamma factors [(1, 1), (1, 1), (1, 1), (1, 1), (2, 1), (2, 1), (6, 1), (12, 1), (57, 1)] all 9 gap fields have full fourth cubic coprime to five-peg alternant
+arithmetic star 2 exact degrees F/G (17, 4, 0) (12, 4, 0) resultant 116 retained 52
+arithmetic star 2 1009 complete gamma factors [(2, 2), (6, 2), (7, 2), (11, 2)] all 7 gap fields have full fourth cubic coprime to five-peg alternant
+arithmetic star 3 exact degrees F/G (17, 4, 0) (12, 4, 0) resultant 116 retained 50
+arithmetic star 3 1009 complete gamma factors [(1, 2), (2, 2), (5, 2), (6, 2), (11, 2)] all 9 gap fields have full fourth cubic coprime to five-peg alternant
+arithmetic arithmetic 2 exact degrees F/G (17, 7, 0) (12, 4, 0) resultant 152 retained 83
+arithmetic arithmetic 2 1009 complete gamma factors [(1, 1), (1, 1), (2, 1), (11, 1), (12, 1), (16, 1), (40, 1)] all 7 gap fields have full fourth cubic coprime to five-peg alternant
+arithmetic arithmetic 3 exact degrees F/G (17, 7, 0) (12, 4, 0) resultant 152 retained 82
+arithmetic arithmetic 3 1009 complete gamma factors [(1, 1), (3, 1), (5, 1), (5, 1), (27, 1), (41, 1)] all 6 gap fields have full fourth cubic coprime to five-peg alternant
+all 8 pure quintic affine-coprime literal orientations: 43 complete gamma factors and 52 complete gap fields; elapsed 1.446s

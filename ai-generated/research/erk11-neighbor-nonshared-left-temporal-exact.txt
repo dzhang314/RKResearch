@@ -1,0 +1,15 @@
+exact rational Jacobi LDL pivots ['1/6', '1/120', '1/2100', '1/35280', '1/582120']
+opposite temporal laws raw/deflated [(58, 65), (68, 66)] [(48, 44), (58, 55)]
+compact original-left norm degree 619 CRT count 53 bound bits 3137 modulus bits 3181
+whole simple width fibre 9 17 9 1 A derivatives 12 5
+degree nine: exact b=1 and exact original right second slope zero
+whole simple width fibre 30 17 3 14 A derivatives 9 13
+unit original LEFT rank4 at degree 30 [5, 10, 0, 0, 0]
+whole simple width fibre 44 17 3 14 A derivatives 5 13
+unit original LEFT rank4 at degree 44 [5, 10, 0, 0, 0]
+whole empty b fibre 138 23 21 simple derivative 15
+whole simple width fibre 60 31 10 5 Z derivatives 13 17
+compact Z vs diagonal beta norm degree 304 CRT count 25 bound bits 1440 modulus bits 1501
+degree sixty: exact diagonal beta zero via simple compact Z, not repeated F_L
+octic: exact H saturations [1, 1, 1] then whole unit at 19 13 simple derivative 4 b degrees [5, 34, 18, 32]
+all original-left temporal rank-loss fibres excluded on F_L

@@ -1,0 +1,5 @@
+paid possible node deletion: [Fraction(1, 18), Fraction(17, 18)] common shift -5831/4988459520
+eleven exact scalar nodes, denominator 3049200 weights [('0', '919/19800'), ('1', '919/19800'), ('-1/6', '-27/67760'), ('7/6', '-27/67760'), ('3/4', '-77824/190575'), ('1/6', '2889/7700'), ('1/4', '-77824/190575'), ('5/6', '2889/7700'), ('2/3', '7803/15400'), ('1/2', '-361/9240'), ('1/3', '7803/15400')]
+required literal reverse row supports, cut 4 feasible [(Fraction(3, 4), Fraction(1, 2)), (Fraction(5, 6), Fraction(2, 3)), (Fraction(2, 3), Fraction(1, 3))]
+required literal reverse row supports, cut 5 feasible [(Fraction(2, 3), Fraction(1, 3))]
+required literal reverse first three body supports: []

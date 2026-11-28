@@ -1,0 +1,3 @@
+a,t,s,Z,added row7 tap: 4/5 -3/5 1/5 -1 -13/14700
+85 old rooted vectors, both true size-seven copies, exact residual rank 3
+raw factorial-paid nonreflected all 10 old rows, with U= -2 common denominator 6985440000

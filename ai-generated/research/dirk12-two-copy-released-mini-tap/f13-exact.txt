@@ -1,0 +1,4 @@
+released old bank has residual rank 3 and true size-seven copy ports (5, 10)
+grid, chronological ordinary body and heads (0, 1, 4, 6, 9, 7, 11, 3, 8, 10, 5) (7, 11, 3, 8) (4, 6, 9)
+exactly 18 stages after literal merge; all 7813 paid rooted equations pass
+the size-thirteen bush has normalized defect 12 mod 13

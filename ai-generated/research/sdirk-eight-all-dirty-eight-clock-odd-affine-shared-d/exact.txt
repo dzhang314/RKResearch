@@ -1,0 +1,16 @@
+same S clock A2 A2
+products A2 A3 degree 5
+ inconsistent affine rows 5
+products A2 star degree 2
+ inconsistent affine rows 2
+products A3 A2 degree 5
+ inconsistent affine rows 5
+same S clock A3 A3
+products A3 star degree 5
+ inconsistent affine rows 5
+products star A2 degree 2
+ inconsistent affine rows 2
+products star A3 degree 5
+ inconsistent affine rows 5
+products star star degree 2
+ inconsistent affine rows 2

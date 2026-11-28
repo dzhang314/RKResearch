@@ -1,0 +1,7 @@
+'RKCert.ReviewedNative.SDIRK8HoleSixArithmeticSilentEighthPair.hankelPair' depends on axioms: [propext, Quot.sound]
+'RKCert.ReviewedNative.SDIRK8HoleSixArithmeticSilentEighthPair.hankelUnit' depends on axioms: [propext, Quot.sound]
+'RKCert.ReviewedNative.SDIRK8HoleSixArithmeticSilentEighthPair.clearedQuadratic' depends on axioms: [propext,
+ Quot.sound]
+'RKCert.ReviewedNative.SDIRK8HoleSixArithmeticSilentEighthPair.signedAugmentedDet' depends on axioms: [propext,
+ Quot.sound]
+'RKCert.ReviewedNative.SDIRK8HoleSixArithmeticSilentEighthPair.rankOneMass' depends on axioms: [propext, Quot.sound]

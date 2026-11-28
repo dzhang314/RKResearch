@@ -1,0 +1,5 @@
+exact guarded third (r,gamma)-cut (98, 194) and independent reduced norm match at 1009
+signed determinant (r,gamma,s)=(25,49,18); true missing quadratic coefficient degrees (25,37,12)
+affine signed remainder (1, 76, 168, 1, 0) true guard powers [23, 0, 2, 0, 0, 0] primitive (1, 70, 139, 1, 0)
+actual ninth quadratic/rear/endpoint degrees [2, 4, 10]
+exact determinant and rank-one reduction checked; no outer elimination or exclusion 53.1 sec

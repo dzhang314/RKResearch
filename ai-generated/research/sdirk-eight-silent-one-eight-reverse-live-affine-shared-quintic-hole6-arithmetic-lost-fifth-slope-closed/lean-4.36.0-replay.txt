@@ -1,0 +1,7 @@
+'RKCert.ReviewedNative.SDIRK8HoleSixArithmeticLostFifthSlope.lostSlopeClock' depends on axioms: [propext]
+'RKCert.ReviewedNative.SDIRK8HoleSixArithmeticLostFifthSlope.lostSlopeBranches' depends on axioms: [propext]
+'RKCert.ReviewedNative.SDIRK8HoleSixArithmeticLostFifthSlope.anchoredNumerators' depends on axioms: [propext,
+ Quot.sound]
+'RKCert.ReviewedNative.SDIRK8HoleSixArithmeticLostFifthSlope.alternateAnchor' depends on axioms: [propext, Quot.sound]
+'RKCert.ReviewedNative.SDIRK8HoleSixArithmeticLostFifthSlope.literalSixthZeroAmplitude' depends on axioms: [propext,
+ Quot.sound]

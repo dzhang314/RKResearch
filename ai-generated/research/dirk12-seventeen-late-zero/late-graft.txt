@@ -1,0 +1,15 @@
+1 1
+2 1
+3 2
+4 4
+5 9
+6 20
+7 48
+8 115
+9 286
+10 719
+11 1842
+12 4766
+all 7813 exact rooted conditions through order twelve passed
+order thirteen next defects: 1122346847/4850930208358080 172913440534490447999/796000081065368256000 -672994403/970186041671616
+Three normalized next numerators gcd: 1

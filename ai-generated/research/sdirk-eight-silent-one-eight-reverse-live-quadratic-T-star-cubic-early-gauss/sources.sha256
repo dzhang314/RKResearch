@@ -1,0 +1,15 @@
+33d0d496422543f4b5a1bdf47d5174cb38e6cc633e9be15f83df0fe4b6ecd146  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-star-cubic-early-gauss/base_model.py
+d9247c86382b5c810e68d444998d1d1c936231b011155ffec6a0c9a0f0b3f1e7  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-star-cubic-early-gauss/exact_gauss.py
+e0800ab7e9061946f6a112d96b502fcf8be14e8fb93c81da252ef3e736fa340b  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-star-cubic-early-gauss/fifth_graph.py
+7dc8d613876bafabf6cc1547c4b658218131571c1d4f0345667ffa213d21242d  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-star-cubic-early-gauss/four_linear.py
+5b2e668fc604683ee3042c2dd12542d03667917d1dcdd2fe88598ffd40fcf45d  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-star-cubic-early-gauss/gauss_local.py
+d77c6ef70275e6eefbecb658cb2162bec9b083c3dc82146797ceb30582be285b  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-star-cubic-early-gauss/gauss_probe.py
+3ed93eaa5aea9a9765d06aeb36c4e1ef79e6d15380b29b817915fe3ee9bc7056  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-star-cubic-early-gauss/residue_tools.py
+aed39892c61d4d0317d6d03eebb0501d16966eed3d73c1061f19e55aa8c50fa1  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-star-cubic-early-gauss/sixth_geometry.py
+0616fa917c3dfdbd8e50af932369a41ba494090a2a913fa6a59e1a9de94992ad  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-star-cubic-early-gauss/threehead.py
+cb03609d4a5b5698674cf6df859cf0f0d6514686aa3b992d344c060d1a16ba37  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-star-cubic-early-gauss/exact-replay.txt
+bf86681db30da58369b21c475db6eb4cd6ce599394a756060e2a072d4f7a0ef5  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-star-cubic-early-gauss/lean-stock-four-releases-replay.txt
+0e5c07d56626561f681fd9d51cbdfef49441e36b65f56679b16a0e42ce13065c  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-star-cubic-early-gauss/root-core.txt
+58d7d0ff79abdb2d85145da344fa13ae6d3fd3cd0644c8e5bcc8696e4847e389  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-star-cubic-early-gauss/root-exact-replay.txt
+ca888a47e205ca183347b746e56a4b8c8dd9296bc9582ab76aaf7249f6222924  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-star-cubic-early-gauss/README.md
+964724002163055bc336ae9d125ca7609a9cb3c7fd3594e96b6bf10a37875257  ai-generated/lean/RKCert/ReviewedNative/SDIRK8StarCubicSixthCleared.lean

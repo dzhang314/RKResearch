@@ -1,0 +1,24 @@
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+Literal sixth paid slope nonzero: exact cubic-H4 product identity and degrees (4, 0, 2, 1) (4, 0, 2, 4)
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+star linearized shape-pencil entries gamma,z,s [[(7, 1, 5), (6, 1, 5), (5, 1, 5)], [(7, 1, 5), (6, 1, 5), (5, 1, 5)], [(19, 1, 13), (18, 1, 13), (17, 1, 13)]] cross-products [(11, 2, 10), (12, 2, 10), (13, 2, 10)] det (30, 3, 23)
+star fourth linear row full bidegrees [(18, 2, 13), (17, 2, 13), (16, 2, 13)]
+actual early Gauss contact 0 exact complete s degrees 68 24
+complete star Gauss mode 977 871 754 0 919 all s factors [(1, 1), (1, 1), (1, 2), (1, 2), (1, 2), (2, 1), (2, 1), (8, 1)]
+complete star Gauss mode 977 871 754 0 821 all s factors [(1, 1), (1, 2), (1, 2), (1, 2), (3, 1), (5, 1), (5, 1)]
+complete star Gauss mode 977 871 754 0 157 all s factors [(1, 1), (1, 2), (1, 2), (1, 2), (3, 1), (4, 1), (6, 1)]
+complete star Gauss mode 977 871 754 0 59 all s factors [(1, 2), (1, 2), (1, 2), (3, 1), (3, 1), (8, 1)]
+actual early Gauss contact 1 exact complete s degrees 68 24
+complete star Gauss mode 977 871 754 1 919 all s factors [(1, 1), (1, 1), (1, 2), (1, 2), (1, 2), (2, 1), (2, 1), (8, 1)]
+complete star Gauss mode 977 871 754 1 821 all s factors [(1, 1), (1, 2), (1, 2), (1, 2), (2, 1), (4, 1), (7, 1)]
+complete star Gauss mode 977 871 754 1 157 all s factors [(1, 1), (1, 1), (1, 2), (1, 2), (1, 2), (2, 1), (3, 1), (7, 1)]
+complete star Gauss mode 977 871 754 1 59 all s factors [(1, 1), (1, 1), (1, 1), (1, 1), (1, 2), (1, 2), (1, 2), (2, 1), (8, 1)]
+complete star Gauss mode 977 106 754 0 919 all s factors [(1, 1), (1, 1), (1, 2), (1, 2), (1, 2), (2, 1), (2, 1), (8, 1)]
+complete star Gauss mode 977 106 754 0 821 all s factors [(1, 1), (1, 2), (1, 2), (1, 2), (2, 1), (4, 1), (7, 1)]
+complete star Gauss mode 977 106 754 0 157 all s factors [(1, 1), (1, 1), (1, 2), (1, 2), (1, 2), (2, 1), (3, 1), (7, 1)]
+complete star Gauss mode 977 106 754 0 59 all s factors [(1, 1), (1, 1), (1, 1), (1, 1), (1, 2), (1, 2), (1, 2), (2, 1), (8, 1)]
+complete star Gauss mode 977 106 754 1 919 all s factors [(1, 1), (1, 1), (1, 2), (1, 2), (1, 2), (2, 1), (2, 1), (8, 1)]
+complete star Gauss mode 977 106 754 1 821 all s factors [(1, 1), (1, 2), (1, 2), (1, 2), (3, 1), (5, 1), (5, 1)]
+complete star Gauss mode 977 106 754 1 157 all s factors [(1, 1), (1, 2), (1, 2), (1, 2), (3, 1), (4, 1), (6, 1)]
+complete star Gauss mode 977 106 754 1 59 all s factors [(1, 2), (1, 2), (1, 2), (3, 1), (3, 1), (8, 1)]
+Complete early-Gauss cubic-nonzero star exclusion: 120 literal s fields; elapsed 7.629366570996353

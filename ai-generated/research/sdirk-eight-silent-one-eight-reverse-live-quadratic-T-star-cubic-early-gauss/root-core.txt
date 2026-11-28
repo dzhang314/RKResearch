@@ -1,0 +1,12 @@
+4.34.1
+'RKCert.Portable.SDIRK8StarCubicSixthCleared.starCubicPairSumCleared' depends on axioms: [propext]
+'RKCert.Portable.SDIRK8StarCubicSixthCleared.actualSixthAmplitudeSlopeCleared' depends on axioms: [propext]
+4.35.0
+'RKCert.Portable.SDIRK8StarCubicSixthCleared.starCubicPairSumCleared' depends on axioms: [propext]
+'RKCert.Portable.SDIRK8StarCubicSixthCleared.actualSixthAmplitudeSlopeCleared' depends on axioms: [propext]
+4.36.0
+'RKCert.Portable.SDIRK8StarCubicSixthCleared.starCubicPairSumCleared' depends on axioms: [propext]
+'RKCert.Portable.SDIRK8StarCubicSixthCleared.actualSixthAmplitudeSlopeCleared' depends on axioms: [propext]
+4.37.0-rc1
+'RKCert.Portable.SDIRK8StarCubicSixthCleared.starCubicPairSumCleared' depends on axioms: [propext]
+'RKCert.Portable.SDIRK8StarCubicSixthCleared.actualSixthAmplitudeSlopeCleared' depends on axioms: [propext]

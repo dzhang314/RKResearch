@@ -1,0 +1,32 @@
+opposite temporal laws raw/deflated [(58, 65), (68, 66)] [(48, 44), (58, 55)]
+left Pi CRT primes 24 bits 1441 bound bits 39706 elapsed 15.963949301993125
+left Pi CRT primes 48 bits 2881 bound bits 39706 elapsed 30.992696337998495
+left Pi CRT primes 72 bits 4321 bound bits 39706 elapsed 46.78893927700119
+left Pi CRT primes 96 bits 5761 bound bits 39706 elapsed 60.92217463700217
+left Pi CRT primes 120 bits 7201 bound bits 39706 elapsed 74.0265587289905
+left Pi CRT primes 144 bits 8641 bound bits 39706 elapsed 85.22195544499846
+left Pi CRT primes 168 bits 10081 bound bits 39706 elapsed 96.9630041210039
+left Pi CRT primes 192 bits 11521 bound bits 39706 elapsed 109.51737062100437
+left Pi CRT primes 216 bits 12961 bound bits 39706 elapsed 122.59953034599312
+left Pi CRT primes 240 bits 14401 bound bits 39706 elapsed 135.25642655898992
+left Pi CRT primes 264 bits 15841 bound bits 39706 elapsed 148.12203639799554
+left Pi CRT primes 288 bits 17281 bound bits 39706 elapsed 162.69273927700124
+left Pi CRT primes 312 bits 18721 bound bits 39706 elapsed 179.44695816100284
+left Pi CRT primes 336 bits 20161 bound bits 39706 elapsed 195.288992546004
+left Pi CRT primes 360 bits 21601 bound bits 39706 elapsed 212.88447544099472
+left Pi CRT primes 384 bits 23041 bound bits 39706 elapsed 230.14775428999565
+left Pi CRT primes 408 bits 24481 bound bits 39706 elapsed 246.3605984379974
+left Pi CRT primes 432 bits 25921 bound bits 39706 elapsed 264.114175789
+left Pi CRT primes 456 bits 27361 bound bits 39706 elapsed 280.7694361969916
+left Pi CRT primes 480 bits 28801 bound bits 39706 elapsed 298.1310925389989
+left Pi CRT primes 504 bits 30241 bound bits 39706 elapsed 314.20555513400177
+left Pi CRT primes 528 bits 31681 bound bits 39706 elapsed 329.6078654599987
+left Pi CRT primes 552 bits 33121 bound bits 39706 elapsed 347.62790293099533
+left Pi CRT primes 576 bits 34561 bound bits 39706 elapsed 362.80577960799565
+left Pi CRT primes 600 bits 36001 bound bits 39706 elapsed 378.06133858500107
+left Pi CRT primes 624 bits 37441 bound bits 39706 elapsed 392.4640688569925
+left Pi CRT primes 648 bits 38881 bound bits 39706 elapsed 406.4521829229925
+left Pi CRT primes 662 bits 39721 bound bits 39706 elapsed 414.9169987740024
+left exact Pi norm degree 7516 CRT seconds 415.0150286799908 factoring
+left exact Pi factors [(1, 198), (2, 1), (4, 1), (9, 1), (12, 1), (44, 1), (150, 1), (2247, 1), (8, 3), (54, 3), (4, 4), (4, 8), (8, 8), (8, 12), (12, 12), (20, 12), (60, 12), (12, 14), (12, 15), (2, 30), (2, 64), (8, 352)] 68.27708803200221
+left complete norm seconds 483.6237208429957

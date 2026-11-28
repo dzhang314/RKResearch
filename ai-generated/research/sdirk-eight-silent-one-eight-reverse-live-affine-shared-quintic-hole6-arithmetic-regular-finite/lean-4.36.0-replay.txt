@@ -1,0 +1,7 @@
+'RKCert.ReviewedNative.SDIRK8HoleSixArithmeticRegularHead.trueFourthSecant' depends on axioms: [propext, Quot.sound]
+'RKCert.ReviewedNative.SDIRK8HoleSixArithmeticRegularHead.pairedCramerRead' depends on axioms: [propext, Quot.sound]
+'RKCert.ReviewedNative.SDIRK8HoleSixArithmeticRegularHead.determinantContent' depends on axioms: [propext, Quot.sound]
+'RKCert.ReviewedNative.SDIRK8HoleSixArithmeticRegularHead.sixthCross' depends on axioms: [propext, Quot.sound]
+'RKCert.ReviewedNative.SDIRK8HoleSixArithmeticRegularHead.combinedPencilLoss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

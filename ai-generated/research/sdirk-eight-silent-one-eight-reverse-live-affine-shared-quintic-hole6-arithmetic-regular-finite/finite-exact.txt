@@ -1,0 +1,3 @@
+exact projections (r,gamma)=(30,59),(37,81); both degrees preserved at 1009 and bivariate gcd one
+total-multiplier-loss finite sublocus (14,28),(17,33), full reduced gcd one
+regular arithmetic actual-sixth head is finite, not an exclusion; 11.77 sec

@@ -1,0 +1,3 @@
+degree-2 s field: exact gamma norms 102,104, common gamma^8
+degree-4 s field: exact gamma norms 204,208, common gamma^16
+non-total combined pencil loss excluded 0.28 sec

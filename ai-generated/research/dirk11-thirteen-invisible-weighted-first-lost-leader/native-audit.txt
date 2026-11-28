@@ -1,0 +1,52 @@
+=== Lean 4.34.1 ===
+'RKResearch.DIRK11WeightedFirstLostLeader.raw_first_clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11WeightedFirstLostLeader.scaled_first_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK11WeightedFirstLostLeader.weighted_first_slope_clear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK11WeightedFirstLostLeader.cubic_leader_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11WeightedFirstLostLeader.cubic_drop_clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11WeightedFirstLostLeader.first_ghost_commutator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+=== Lean 4.35.0 ===
+'RKResearch.DIRK11WeightedFirstLostLeader.raw_first_clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11WeightedFirstLostLeader.scaled_first_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK11WeightedFirstLostLeader.weighted_first_slope_clear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK11WeightedFirstLostLeader.cubic_leader_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11WeightedFirstLostLeader.cubic_drop_clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11WeightedFirstLostLeader.first_ghost_commutator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+=== Lean 4.36.0 ===
+'RKResearch.DIRK11WeightedFirstLostLeader.raw_first_clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11WeightedFirstLostLeader.scaled_first_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK11WeightedFirstLostLeader.weighted_first_slope_clear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK11WeightedFirstLostLeader.cubic_leader_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11WeightedFirstLostLeader.cubic_drop_clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11WeightedFirstLostLeader.first_ghost_commutator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+=== Lean 4.37.0-rc1 ===
+'RKResearch.DIRK11WeightedFirstLostLeader.raw_first_clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11WeightedFirstLostLeader.scaled_first_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK11WeightedFirstLostLeader.weighted_first_slope_clear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK11WeightedFirstLostLeader.cubic_leader_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11WeightedFirstLostLeader.cubic_drop_clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11WeightedFirstLostLeader.first_ghost_commutator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

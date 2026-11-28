@@ -1,0 +1,22 @@
+0.065 ('ordinary hull', (0, 0), (4, 7))
+0.127 ('lost first ghost cubic: norm numerator and denominator', (88, 124))
+0.133 ('numerator', 88, [(4, 3), (16, 1), (60, 1)])
+numerator coefficients SHA256: 3011c66bc8ad8f3c86999533beea337637f604d3d2bd2c2382f6987a274c7344
+0.134 ('denominator', 124, [(1, 52), (4, 18)])
+denominator coefficients SHA256: cde9d70ca1d81f302fce4aa59385e36c4490f5007ca7d3b5e5614a39ef9e2e0f
+0.192 ('physical', 76, [(16, 1), (60, 1)])
+physical coefficients SHA256: 9ff371f9d624f70484fb68fa9779c78c3eb797a39b486106d9d755d367adbd25
+D16 exact ordinary reference a=-4-H3/HC, p=-6 verified.
+D 16 good place 107 [98, 1]
+verified live old-filter cofactor fifth ordinary a row indices (0, 1, 2)
+verified live old-filter cofactor weighted cubic p row indices (0, 1)
+D16 exact reference root pinned by both nonzero cofactors.
+D 60 good place 103 [98, 87, 100, 1]
+verified live old-filter cofactor fifth ordinary a row indices (0, 1, 2)
+verified live old-filter cofactor weighted cubic p row indices (0, 1)
+Necessary a and p full rank recovery checked.
+Two ghosts after b before a: exact quadratics, with the same-number factor removed, are incompatible.
+One ghost after b, then a: the actual two pure quadratics are incompatible.
+Fifth immediately after b, then arbitrary ghost: the degree-four and degree-five rows are incompatible.
+D60 whole-branch absolute norm residues: ([72, 75, 5], [53, 51, 75], [40, 19, 102])
+VERIFIED weighted-first cubic leader cannot vanish over characteristic zero.

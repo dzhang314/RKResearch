@@ -1,0 +1,14 @@
+D16 exact ordinary reference a=-4-H3/HC, p=-6 verified.
+D 16 good place 107 [98, 1]
+verified live old-filter cofactor fifth ordinary a row indices (0, 1, 2)
+verified live old-filter cofactor weighted cubic p row indices (0, 1)
+D16 exact reference root pinned by both nonzero cofactors.
+D 60 good place 103 [98, 87, 100, 1]
+verified live old-filter cofactor fifth ordinary a row indices (0, 1, 2)
+verified live old-filter cofactor weighted cubic p row indices (0, 1)
+Necessary a and p full rank recovery checked.
+Two ghosts after b before a: exact quadratics, with the same-number factor removed, are incompatible.
+One ghost after b, then a: the actual two pure quadratics are incompatible.
+Fifth immediately after b, then arbitrary ghost: the degree-four and degree-five rows are incompatible.
+D60 whole-branch absolute norm residues: ([72, 75, 5], [53, 51, 75], [40, 19, 102])
+VERIFIED weighted-first cubic leader cannot vanish over characteristic zero.

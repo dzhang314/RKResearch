@@ -1,0 +1,8 @@
+0.044 ('ordinary hull', (0, 0), (4, 7))
+0.108 ('lost first ghost cubic: norm numerator and denominator', (88, 124))
+0.111 ('numerator', 88, [(4, 3), (16, 1), (60, 1)])
+numerator coefficients SHA256: 3011c66bc8ad8f3c86999533beea337637f604d3d2bd2c2382f6987a274c7344
+0.112 ('denominator', 124, [(1, 52), (4, 18)])
+denominator coefficients SHA256: cde9d70ca1d81f302fce4aa59385e36c4490f5007ca7d3b5e5614a39ef9e2e0f
+0.153 ('physical', 76, [(16, 1), (60, 1)])
+physical coefficients SHA256: 9ff371f9d624f70484fb68fa9779c78c3eb797a39b486106d9d755d367adbd25

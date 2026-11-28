@@ -1,0 +1,2 @@
+dormant tripled False {'three ordinary first': 42, 4: 84}
+dormant tripled True {'three ordinary first': 42, 4: 42, 5: 42}

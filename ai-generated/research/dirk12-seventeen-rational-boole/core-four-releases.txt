@@ -1,0 +1,36 @@
+4.34.1
+'RKCert.ReviewedNative.DIRK12RationalBooleSeventeenArithmeticCore.denominator_factors' does not depend on any axioms
+'RKCert.ReviewedNative.DIRK12RationalBooleSeventeenArithmeticCore.factorial_divides_denominator' depends on axioms: [propext]
+'RKCert.ReviewedNative.DIRK12RationalBooleSeventeenArithmeticCore.extra_prime' depends on axioms: [propext]
+'RKCert.ReviewedNative.DIRK12RationalBooleSeventeenArithmeticCore.bush_and_mixed_denominators' depends on axioms: [propext]
+'RKCert.ReviewedNative.DIRK12RationalBooleSeventeenArithmeticCore.next_integer_bezout' does not depend on any axioms
+'RKCert.ReviewedNative.DIRK12RationalBooleSeventeenArithmeticCore.next_numerators_not_both_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+4.35.0
+'RKCert.ReviewedNative.DIRK12RationalBooleSeventeenArithmeticCore.denominator_factors' does not depend on any axioms
+'RKCert.ReviewedNative.DIRK12RationalBooleSeventeenArithmeticCore.factorial_divides_denominator' depends on axioms: [propext]
+'RKCert.ReviewedNative.DIRK12RationalBooleSeventeenArithmeticCore.extra_prime' depends on axioms: [propext]
+'RKCert.ReviewedNative.DIRK12RationalBooleSeventeenArithmeticCore.bush_and_mixed_denominators' depends on axioms: [propext]
+'RKCert.ReviewedNative.DIRK12RationalBooleSeventeenArithmeticCore.next_integer_bezout' does not depend on any axioms
+'RKCert.ReviewedNative.DIRK12RationalBooleSeventeenArithmeticCore.next_numerators_not_both_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+4.36.0
+'RKCert.ReviewedNative.DIRK12RationalBooleSeventeenArithmeticCore.denominator_factors' does not depend on any axioms
+'RKCert.ReviewedNative.DIRK12RationalBooleSeventeenArithmeticCore.factorial_divides_denominator' depends on axioms: [propext]
+'RKCert.ReviewedNative.DIRK12RationalBooleSeventeenArithmeticCore.extra_prime' depends on axioms: [propext]
+'RKCert.ReviewedNative.DIRK12RationalBooleSeventeenArithmeticCore.bush_and_mixed_denominators' depends on axioms: [propext]
+'RKCert.ReviewedNative.DIRK12RationalBooleSeventeenArithmeticCore.next_integer_bezout' does not depend on any axioms
+'RKCert.ReviewedNative.DIRK12RationalBooleSeventeenArithmeticCore.next_numerators_not_both_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+4.37.0-rc1
+'RKCert.ReviewedNative.DIRK12RationalBooleSeventeenArithmeticCore.denominator_factors' does not depend on any axioms
+'RKCert.ReviewedNative.DIRK12RationalBooleSeventeenArithmeticCore.factorial_divides_denominator' depends on axioms: [propext]
+'RKCert.ReviewedNative.DIRK12RationalBooleSeventeenArithmeticCore.extra_prime' depends on axioms: [propext]
+'RKCert.ReviewedNative.DIRK12RationalBooleSeventeenArithmeticCore.bush_and_mixed_denominators' depends on axioms: [propext]
+'RKCert.ReviewedNative.DIRK12RationalBooleSeventeenArithmeticCore.next_integer_bezout' does not depend on any axioms
+'RKCert.ReviewedNative.DIRK12RationalBooleSeventeenArithmeticCore.next_numerators_not_both_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

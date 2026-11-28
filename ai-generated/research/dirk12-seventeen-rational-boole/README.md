@@ -45,3 +45,5 @@ sha256sum -c sources.sha256
 ~~~
 
 This directory records a literal exact-arithmetic certificate, not an end-to-end Lean certificate.
+
+The [portable Lean arithmetic](../../lean/RKCert/ReviewedNative/DIRK12RationalBooleSeventeenArithmeticCore.lean) checks the denominator facts and Bézout identity on Lean 4.34.1, 4.35.0, 4.36.0 and 4.37.0-rc1, including nonvanishing of the pair of integer numerators over an arbitrary nonzero commutative ring. The full rooted-order Lean replay is separate work.

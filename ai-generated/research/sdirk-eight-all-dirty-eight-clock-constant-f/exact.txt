@@ -1,0 +1,11 @@
+critical/discriminant sextics squarefree; all critical guards units
+unused repeated root: role 1/2 1/2 0 gcd degree 0
+unused repeated root: role 2 -1 0 gcd degree 0
+unused repeated root: role 1/4 1/4 1/2 gcd degree 0
+unused repeated root: role 4 -1 -2 gcd degree 0
+used repeated root: role 1/2 1/2 0 gcd degree 0
+used repeated root: role 2 -1 0 gcd degree 0
+used repeated root: role -1 2 0 gcd degree 0
+used repeated root: role 1/4 1/4 1/2 gcd degree 0
+used repeated root: role 4 -1 -2 gcd degree 0
+used repeated root: role -1 4 -2 gcd degree 0

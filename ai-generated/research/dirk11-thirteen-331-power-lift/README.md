@@ -39,6 +39,57 @@ The pivot equations alone determine a compatible candidate in the
 through exponent 32. No 331-adic, characteristic-zero, or real
 tableau is claimed from the finite checks.
 
+## A moving-clock family
+
+The clock separation above is a **fixed-support** obstruction. The
+same certified base literal admits a one-parameter family over every
+ring in the theorem. In particular the stage-2 clock can be set equal
+to the stage-5 clock without increasing the stage count. Relative to
+the published literal, this specialization makes exactly one previously
+zero entry nonzero, namely the tap A[6,3] (one-based indexing). It is
+1655 modulo 331² and vanishes again modulo 331.
+
+Let u and v be the original stage-2 and stage-3 clocks. The parameter t
+may be any element for which t and t−v are units. Here v is a unit
+(it is 204 modulo 331). Keep the weights and all other clocks fixed.
+Use (t/2,t/2) for the first two entries of row 2, with all further
+entries zero. For each row i ≥ 3, write (h,j,k) for the entries in
+columns 1, 2 and 3. Replace this triple by (h′,j′,k′), where
+
+    j′ = j u (u − v) / [t (t − v)]
+    k′ = k + j u (t − u) / [v (t − v)]
+    h′ = h + j + k − j′ − k′.
+
+The old triple evaluated on the clock nodes (0,u,v) and the new one
+evaluated on (0,t,v) give the same weighted sums for polynomials of
+degree at most two. In particular the row sums for i ≥ 3 are unchanged.
+The first and second diagonal entries are still zero and a unit,
+respectively, so the family remains ordinary DIRK.
+
+To prove the full order conditions, work first in the coefficient
+ring Z/(331³²). Write D = t(t−v). Multiplying any entry of the modified
+stage matrix by D gives a polynomial in t of degree at most three,
+as is immediate from the three formulas and the linear second row.
+The stage weight for a tree of size r is homogeneous of degree r−1
+in the matrix entries: each child contributes one matrix action and
+its own stage weight, so the total degree counts tree edges. Thus the
+normalized order defect multiplied by D^(r−1) is a polynomial of
+degree at most 3(r−1) ≤ 30 for r ≤ 11. All 3,047 defects vanish at the
+31 samples t = 1,…,31, checked by the arithmetic replay below. At
+these samples D is a unit, and the Vandermonde matrix of evaluations
+has unit determinant because the sample differences are all units.
+All coefficients of every cleared defect therefore vanish. Reduce
+and map the coefficients to the target ring, then cancel the unit
+D^(r−1), to get the order conditions for any allowed t.
+
+The order-12 bush defect is unchanged: the stage-2 weight is zero
+and all other clocks are fixed. Its residue 125 modulo 331 makes
+it a unit, so the order is exactly 11. The stage-5 clock is 178
+modulo 331, so t = c₅ is an admissible choice (it is neither 0 nor
+v modulo 331). This family concerns only the finite precisions
+in the theorem and does not establish existence over the 331-adic
+integers or the reals.
+
 ## Replay
 
 Run these commands from this directory with Python 3.10 or later:
@@ -46,7 +97,8 @@ Run these commands from this directory with Python 3.10 or later:
     python3 -B lift.py --exponent 32 --output /tmp/dirk11-331-power32.json
     cmp tableau-331-power32.json /tmp/dirk11-331-power32.json
     python3 -B verify.py
+    python3 -B moving_clock.py
 
 The original residue tableau has a pinned end-to-end Lean proof.
-This higher-power extension is an exact arithmetic certificate, not
-an end-to-end Lean theorem.
+The higher-power extension and the moving-clock family use exact
+arithmetic certificates, not end-to-end Lean theorems.

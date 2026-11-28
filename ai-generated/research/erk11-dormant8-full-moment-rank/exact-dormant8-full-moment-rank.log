@@ -1,0 +1,4 @@
+rational Jacobi Gram positive principal minors ['1/6', '1/720', '1/1512000', '1/53343360000']
+new Jacobi guards [(4, 4), (12, 8), (8, 12)] norms [80, 80] gcd [(60, 1)]
+full Jacobi width ingress p=31 a=7 b=19; derivatives 1,27, whole gcd b-19
+both same-clock rows repair rank; shape [13, 4, 21, 0, 26] two products 11 27 P lines [20, 19] [27, 5] nonzero projectivity 26

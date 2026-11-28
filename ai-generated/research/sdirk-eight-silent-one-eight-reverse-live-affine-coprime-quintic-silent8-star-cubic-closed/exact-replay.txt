@@ -1,0 +1,27 @@
+exact determinant row 1 / 5 nonzero minors 5
+exact determinant row 2 / 5 nonzero minors 7
+exact determinant row 3 / 5 nonzero minors 7
+exact determinant row 4 / 5 nonzero minors 5
+exact determinant row 5 / 5 nonzero minors 1
+exact determinant row 1 / 4 nonzero minors 3
+exact determinant row 2 / 4 nonzero minors 6
+exact determinant row 3 / 4 nonzero minors 4
+exact determinant row 4 / 4 nonzero minors 1
+Exact guard-parent divisions: C degree27; true pole contacts degree4; leading profile degree9+6; equal/unequal second coefficient minors retained
+exact determinant row 1 / 10 nonzero minors 5
+exact determinant row 2 / 10 nonzero minors 15
+exact determinant row 3 / 10 nonzero minors 35
+exact determinant row 4 / 10 nonzero minors 70
+exact determinant row 5 / 10 nonzero minors 126
+exact determinant row 6 / 10 nonzero minors 210
+exact determinant row 7 / 10 nonzero minors 120
+exact determinant row 8 / 10 nonzero minors 45
+exact determinant row 9 / 10 nonzero minors 10
+exact determinant row 10 / 10 nonzero minors 1
+Exact degree398 = 253 + 145 product; cofactor has gcd one with full reduced degree512 parent.
+tail complete simple gamma factors [2, 7, 10] ; full (4,6,8) original r degrees; exact excluded r-gcd degree matches local degree 2
+C complete simple gamma factors [4, 4, 7, 12] ; full (4,6,8) original r degrees; exact excluded r-gcd degree matches local degree 1
+X complete simple gamma factors [1, 1, 2] ; full (4,6,8) original r degrees; exact excluded r-gcd degree matches local degree 2
+A1 complete simple gamma factors [1, 2, 6] ; full (4,6,8) original r degrees; exact excluded r-gcd degree matches local degree 1
+A2 complete simple gamma factors [1, 1, 4] ; full (4,6,8) original r degrees; exact excluded r-gcd degree matches local degree 2
+Actual star/cubic fifth regular mixed affine-coprime genuine quintic silent eighth excluded (46.287s).

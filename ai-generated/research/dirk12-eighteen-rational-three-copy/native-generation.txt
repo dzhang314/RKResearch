@@ -1,0 +1,2 @@
+flag ranks [0, 0, 0, 1, 2, 4, 7, 10, 12, 14, 15, 16] mixed next defect -1003/1034643456
+Rederived data matches byte-for-byte.

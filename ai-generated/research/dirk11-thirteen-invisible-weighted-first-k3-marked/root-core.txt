@@ -1,0 +1,56 @@
+4.34.1
+'RKResearch.DIRK11WeightedFirstK3Marked.second_marked_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK11WeightedFirstK3Marked.anchored_second_mark_shape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK11WeightedFirstK3Marked.cofactor_loss_evaluation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK11WeightedFirstK3Marked.compact_marked_projection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK11WeightedFirstK3Marked.jacobian_matrix_mod107' depends on axioms: [propext]
+4.35.0
+'RKResearch.DIRK11WeightedFirstK3Marked.second_marked_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK11WeightedFirstK3Marked.anchored_second_mark_shape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK11WeightedFirstK3Marked.cofactor_loss_evaluation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK11WeightedFirstK3Marked.compact_marked_projection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK11WeightedFirstK3Marked.jacobian_matrix_mod107' depends on axioms: [propext]
+4.36.0
+'RKResearch.DIRK11WeightedFirstK3Marked.second_marked_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK11WeightedFirstK3Marked.anchored_second_mark_shape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK11WeightedFirstK3Marked.cofactor_loss_evaluation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK11WeightedFirstK3Marked.compact_marked_projection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK11WeightedFirstK3Marked.jacobian_matrix_mod107' depends on axioms: [propext]
+4.37.0-rc1
+'RKResearch.DIRK11WeightedFirstK3Marked.second_marked_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK11WeightedFirstK3Marked.anchored_second_mark_shape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK11WeightedFirstK3Marked.cofactor_loss_evaluation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK11WeightedFirstK3Marked.compact_marked_projection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK11WeightedFirstK3Marked.jacobian_matrix_mod107' depends on axioms: [propext, Classical.choice]

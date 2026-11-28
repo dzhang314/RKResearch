@@ -1,0 +1,11 @@
+0.058 ('ordinary hull', (0, 0), (0, 0))
+0.814 ('ordinary cofactor functional', (0, 0), (0, 0))
+16.009 ('four-sample coefficient and complementary minors ready', (0, 0), (0, 0))
+23.672 ('ordinary compact marked functional ready', (0, 0), (0, 0))
+38.909 ('cleared compact marked r residues', [('mixed', (0, 0)), ('clock', (0, 0))])
+39.208 ('compact mixed exact outer norm degrees', (0, 0))
+mixed norm nonzero in full tower sample: True
+mixed residue: [217]
+39.504 ('compact clock exact outer norm degrees', (0, 0))
+clock norm nonzero in full tower sample: True
+clock residue: [35]

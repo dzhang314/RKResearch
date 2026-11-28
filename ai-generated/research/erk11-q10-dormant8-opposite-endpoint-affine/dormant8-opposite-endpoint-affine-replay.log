@@ -1,0 +1,24 @@
+cofactor bidegrees [(29, 25), (29, 25), (29, 25), (29, 25), (29, 25)] three proportional shapes exact; two independent finite rank masks [(21, 18), (11, 10), (29, 25), (29, 24)]
+cofactor-live endpoint restrictions (19, 16) (18, 17)
+whole degree-preserving irreducibility modulus 23 (98, 84)
+affine raw/live and guards [((44, 33), (8, 8), [(0, (1, 0)), (0, (1, 0)), (1, (0, 1)), (7, (2, 2)), (9, (3, 2)), (16, (11, 6)), (19, (8, 7)), (20, (10, 7))]), ((41, 35), (8, 8), [(0, (1, 0)), (1, (0, 1)), (1, (0, 1)), (7, (2, 2)), (16, (11, 6)), (17, (11, 10)), (19, (8, 7))])]
+raw same-side projectivities and actual chord contents [(0, 0), (0, 0)] [((85, 65), [(33, 25), (33, 25)], (50, 36), (1, 0)), ((76, 73), [(29, 27), (29, 27)], (47, 36), (0, 3))]
+chord raw/live projectivity degrees [((80, 68), (80, 68), []), ((80, 68), (80, 68), [])]
+small active outer endpoint exact norm left opposite-endpoint affine degree 1184 degree bound 1184 height bits 5830 CRT primes 98 modulus bits 5881 seconds 21.840740920000826
+complete exact factor inventory 0 [(1, 8, 0), (4, 2, -2), (4, 2, -8/5), (8, 42, 0), (12, 6, 0), (752, 1, 0)]
+whole opposite-root small factor 4 (23, 4, 18) exact/residue degrees [7, 66] [7, 66] removed [] gcd unit
+whole opposite-root small factor 4 (17, 16, 14) exact/residue degrees [8, 68] [6, 68] removed [1, 1] gcd unit
+whole opposite-root small factor 8 (17, 8, 16) exact/residue degrees [8, 68] [6, 68] removed [1, 1] gcd unit
+whole opposite-root small factor 12 (17, 12, 12) exact/residue degrees [8, 68] [7, 65] removed [1] gcd unit
+whole regular affine-root field 752 (31, 19, 23) (12, 16) b degrees (8, 68) Q [29, 0, 29, 24, 27] ordinary rows [[7, 3, 13, 17, 7, 16, 8, 19], [0, 0, 13, 20, 16, 30, 25, 25]] ext [18, 13, 8, 13, 10, 1, 23, 7, 8]
+small active outer endpoint exact norm right opposite-endpoint affine degree 1184 degree bound 1184 height bits 5883 CRT primes 99 modulus bits 5941 seconds 21.37761077399773
+complete exact factor inventory 1 [(4, 2, -2), (4, 2, -8/5), (8, 1, 0), (8, 42, 0), (12, 5, 0), (36, 1, 0), (728, 1, 0)]
+whole opposite-root small factor 4 (23, 4, 18) exact/residue degrees [7, 66] [7, 66] removed [] gcd unit
+whole opposite-root small factor 4 (23, 6, 13) exact/residue degrees [8, 68] [7, 68] removed [1] gcd unit
+whole opposite-root small factor 8 (17, 8, 16) exact/residue degrees [8, 68] [6, 67] removed [1, 1] gcd unit
+whole opposite-root small factor 12 (17, 12, 12) exact/residue degrees [8, 68] [7, 64] removed [1] gcd unit
+whole opposite-root small factor 8 (17, 10, 16) exact/residue degrees [8, 68] [7, 68] removed [1] gcd unit
+small active outer endpoint exact norm right affine exact left slope degree 184 degree bound 184 height bits 841 CRT primes 15 modulus bits 901 seconds 0.11072332700132392
+whole right degree-36 left-slope transfer aux degree 184 (43, 26, 5) (8, 19) (8, 68, 9)
+whole regular affine-root field 728 (31, 9, 20) (5, 17) b degrees (8, 68) Q [16, 25, 6, 7, 14] ordinary rows [[17, 25, 15, 19, 3, 19, 4, 4], [30, 18, 24, 9, 28, 11, 23, 18]] ext [7, 3, 25, 17, 2, 4, 5, 24, 20]
+opposite endpoint affine chart exact exits both seconds 57.839

@@ -1,0 +1,29 @@
+cofactor bidegrees [(29, 25), (29, 25), (29, 25), (29, 25), (29, 25)] three proportional shapes exact; two independent finite rank masks [(21, 18), (11, 10), (29, 25), (29, 24)]
+cofactor-live endpoint restrictions (19, 16) (18, 17)
+whole degree-preserving irreducibility modulus 23 (98, 84)
+new exact terminal geometric width determinant raw bideg (41, 34)
+new raw deflated bideg (36, 29) seconds 6.429338034009561
+new independent geometry factors [((36, 29), 1)]
+each actual individual width reading [((17, 10), (14, 8)), ((17, 10), (14, 8)), ((24, 24), (22, 21)), ((24, 24), (22, 21))]
+exact row common factor raw / unsaturated (3, 2) (0, 0)
+exact row common factor raw / unsaturated (2, 3) (0, 0)
+endpoint weight numerators/denominators [(32, 28), (32, 28), (32, 28), (32, 27)]
+endpoint mass gate degrees (64, 56)
+separate width condition degrees Phi/left b1/right b1/left b17/right b17 [(64, 56), (43, 34), (54, 49), (46, 36), (52, 46)]
+common factors with the geometric determinant [(0, 0), (0, 0), (0, 0), (0, 0), (0, 0)]
+small active outer endpoint exact norm terminal pure geometry with true left endpoint weight degree 2401 degree bound 2471 height bits 12439 CRT primes 208 modulus bits 12481 seconds 92.91871650000394
+exact saturated whole terminal field 8 (19, 13, 4) removals [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] b degrees [18, 34, 83] gcd pair/triple 0 0
+exact saturated whole terminal field 12 (37, 7, 30) removals [1] b degrees [28, 34, 84] gcd pair/triple 0 0
+exact saturated whole terminal field 12 (17, 12, 12) removals [1] b degrees [28, 33, 80] gcd pair/triple 1 0
+exact saturated whole terminal field 12 (29, 19, 6) removals [1] b degrees [28, 34, 84] gcd pair/triple 0 0
+exact saturated whole terminal field 15 (17, 6, 6) removals [1] b degrees [28, 34, 84] gcd pair/triple 0 0
+whole guarded terminal gcd unit 8 (31, 13, 30) b degrees [29, 34, 81] gcd pair/triple 1 0
+whole guarded terminal gcd unit 20 (17, 11, 16) b degrees [29, 34, 84] gcd pair/triple 2 0
+whole guarded terminal gcd unit 40 (19, 3, 2) b degrees [29, 34, 84] gcd pair/triple 1 0
+whole guarded terminal gcd unit 60 (31, 7, 1) b degrees [29, 34, 82] gcd pair/triple 1 0
+whole guarded terminal gcd unit 132 (17, 5, 3) b degrees [29, 34, 84] gcd pair/triple 1 0
+whole guarded terminal gcd unit 215 (23, 10, 17) b degrees [29, 34, 82] gcd pair/triple 1 0
+whole guarded terminal gcd unit 515 (19, 16, 11) b degrees [29, 34, 84] gcd pair/triple 1 0
+small active outer endpoint exact norm auxiliary actual right initial slope degree 540 degree bound 564 height bits 2531 CRT primes 43 modulus bits 2581 seconds 0.8690882530063391
+exact whole slope migration degree57, mult2 (37, 22, 14) derivatives (5, 1) primary and auxiliary degrees (29, 34, 84, 6)
+exhaustive exact-terminal dormant-eight exit; seconds 113.089

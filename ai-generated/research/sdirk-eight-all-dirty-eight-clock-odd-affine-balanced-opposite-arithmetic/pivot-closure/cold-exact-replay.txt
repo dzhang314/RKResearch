@@ -1,0 +1,55 @@
+check_degree7_fold.py
+graph folded (11, 5, 5)
+minor 0 1 (23, 12, 12)
+minor 0 2 (21, 13, 13)
+minor 0 3 (21, 12, 11)
+minor 1 2 (17, 12, 12)
+minor 1 3 (15, 11, 10)
+minor 2 3 (15, 12, 11)
+p projection 1 3 (171, 55, 0)
+p projection 0 3 (206, 60, 0)
+p projection 2 3 (172, 60, 0)
+p projection 0 1 (217, 60, 0)
+p projection 1 2 (187, 60, 0)
+p projection 0 2 (218, 65, 0)
+common p projection gcd 0 3 (60, 20, 0)
+common p projection gcd 2 3 (60, 20, 0)
+common p projection gcd 0 1 (60, 20, 0)
+common p projection gcd 1 2 (60, 20, 0)
+common p projection gcd 0 2 (60, 20, 0)
+exact common projection factors [((12, 0, 0), 1), ((3, 0, 0), 1), ((3, 0, 0), 1), ((12, 0, 0), 1), ((15, 10, 0), 2)]
+degree-(15,10) curve is exact two-zero-slope pair-sum factor
+off-C/J operands (111, 35, 0) (146, 40, 0)
+nonzero off-curve h projection mod 10009 (2, 35, 40)
+on C linear subresultant leading loss h factors [((27, 0, 0), 2)]
+on-C regular quotient (31, 20, 4)
+nonzero on-curve regular h projection mod 10009 (2, (0, 1), 10, 240)
+degree-seven field excluded: prime, h, off degrees, on minor, inner degree = (19, 3, (35, 40), (0, 1), 240)
+
+check_regular_front_same_d.py
+u=2 0 1 v projection (143, 0, 0)
+u=2 0 1 h projection 143 common 143
+u=2 0 2 v projection (149, 0, 0)
+u=2 0 2 h projection 149 common 30
+u=2 1 2 v projection (156, 0, 0)
+u=2 1 2 h projection 156 common 30
+u=2 h factors [(3, 2), (12, 2)]
+u=2 h fibre 3 u raw / guarded 1 1 []
+exact v fibre 1 1 0 [(23, 1)]
+u=2 h fibre 12 u raw / guarded 1 1 []
+exact v fibre 1 1 0 [(23, 1)]
+4u²+u−2 0 1 v projection (212, 1, 0)
+4u²+u−2 0 1 h projection 424 common 424
+4u²+u−2 0 2 v projection (211, 1, 0)
+4u²+u−2 0 2 h projection 422 common 160
+4u²+u−2 1 2 v projection (221, 1, 0)
+4u²+u−2 1 2 h projection 442 common 160
+4u²+u−2 h factors [(3, 4), (12, 4), (10, 10)]
+4u²+u−2 h fibre 3 u raw / guarded 2 2 []
+exact v fibre 2 1 0 [(23, 1)]
+4u²+u−2 h fibre 12 u raw / guarded 2 2 []
+exact v fibre 2 1 0 [(23, 1)]
+4u²+u−2 h fibre 10 u raw / guarded 1 0 [(17, 1)]
+
+check_fourth_scalar.py
+exact fourth primitive, rank denominators, and forbidden role factors verified

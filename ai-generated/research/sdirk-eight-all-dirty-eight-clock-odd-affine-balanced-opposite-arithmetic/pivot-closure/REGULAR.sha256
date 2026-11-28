@@ -1,0 +1,5 @@
+15b97f8ee64e657d3d9fe267ce516dff0ef069c94620217c0f75ba44951775b1  ai-generated/research/sdirk-eight-all-dirty-eight-clock-odd-affine-balanced-opposite-arithmetic/pivot-closure/REGULAR-FOURTH.md
+1a4f460223b8931cb9f623454bf63674c5cb060d0216bcbd8416aebff41b9b31  ai-generated/research/sdirk-eight-all-dirty-eight-clock-odd-affine-balanced-opposite-arithmetic/pivot-closure/check_regular_front_same_d.py
+01c4a5a919f4aee31e5acdd1656d59c18e31df53feaec5d66e8f9052bd1501d6  ai-generated/research/sdirk-eight-all-dirty-eight-clock-odd-affine-balanced-opposite-arithmetic/pivot-closure/check_fourth_scalar.py
+719d7cfc28b17f9ed4daa1ba339dd037999c7fb1e7ff127a9d712fc634c2ee08  ai-generated/research/sdirk-eight-all-dirty-eight-clock-odd-affine-balanced-opposite-arithmetic/pivot-closure/proof-audit.lean
+3d724ac4bcb2004dfe9b6786a628d98e5b5f50dfae9add0c4344e492f8d9d673  ai-generated/lean/RKCert/Research/SDIRKEightArithmeticFourthPivot.lean

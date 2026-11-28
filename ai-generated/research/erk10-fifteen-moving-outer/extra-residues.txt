@@ -1,0 +1,5 @@
+f = 14 mod 17: all 18 projective fibres, rank 3, genuine nonsplit cubic
+c = 38 mod 53: all 54 projective fibres, rank 3, genuine nonsplit cubic
+c = 86 mod 89: all 90 projective fibres, rank 3, genuine nonsplit cubic
+c = 94 mod 127: all 128 projective fibres, rank 3, genuine nonsplit cubic
+c = 34 mod 131: all 132 projective fibres, rank 3, genuine nonsplit cubic

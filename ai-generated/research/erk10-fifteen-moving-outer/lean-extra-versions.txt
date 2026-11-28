@@ -1,0 +1,24 @@
+Lean 4.34.1
+'RKCert.MovingOuterExtraCore.second_17_14' depends on axioms: [propext]
+'RKCert.MovingOuterExtraCore.first_53_38' depends on axioms: [propext]
+'RKCert.MovingOuterExtraCore.first_89_86' depends on axioms: [propext]
+'RKCert.MovingOuterExtraCore.first_127_94' depends on axioms: [propext]
+'RKCert.MovingOuterExtraCore.first_131_34' depends on axioms: [propext]
+Lean 4.35.0
+'RKCert.MovingOuterExtraCore.second_17_14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.MovingOuterExtraCore.first_53_38' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.MovingOuterExtraCore.first_89_86' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.MovingOuterExtraCore.first_127_94' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.MovingOuterExtraCore.first_131_34' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean 4.36.0
+'RKCert.MovingOuterExtraCore.second_17_14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.MovingOuterExtraCore.first_53_38' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.MovingOuterExtraCore.first_89_86' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.MovingOuterExtraCore.first_127_94' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.MovingOuterExtraCore.first_131_34' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean 4.37.0-rc1
+'RKCert.MovingOuterExtraCore.second_17_14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.MovingOuterExtraCore.first_53_38' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.MovingOuterExtraCore.first_89_86' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.MovingOuterExtraCore.first_127_94' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.MovingOuterExtraCore.first_131_34' depends on axioms: [propext, Classical.choice, Quot.sound]

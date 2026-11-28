@@ -1,0 +1,10 @@
+old numerical ghost alias : resultant degree 45 , irreducible D24 and unique guarded linear recovery
+fourth weighted first support with zero G : resultant degree 56 , irreducible D24 and unique guarded linear recovery
+The two fields are distinct; no real-root selection is made.
+Exact monic clock and chronological residue checks at 103.
+All ordinary candidates excluded for first ghost before the fifth.
+old: full fifth-parameter tower has unit cleared crossing, and live slope and tap leader.
+fifth: full fifth-parameter tower has unit cleared crossing, and live slope and tap leader.
+origin: full fifth-parameter tower has unit cleared crossing, and live slope and tap leader.
+anchor: full fifth-parameter tower has unit cleared crossing, and live slope and tap leader.
+terminal: full fifth-parameter tower has unit cleared crossing, and live slope and tap leader.

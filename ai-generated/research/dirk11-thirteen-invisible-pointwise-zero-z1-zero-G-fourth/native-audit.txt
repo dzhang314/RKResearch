@@ -1,0 +1,24 @@
+=== Lean 4.34.1 ===
+'RKResearch.DIRK11ZeroGFourth.double_primitive_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11ZeroGFourth.first_ghost_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11ZeroGFourth.adjacent_fifth_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11ZeroGFourth.first_ghost_tap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11ZeroGFourth.cleared_crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== Lean 4.35.0 ===
+'RKResearch.DIRK11ZeroGFourth.double_primitive_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11ZeroGFourth.first_ghost_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11ZeroGFourth.adjacent_fifth_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11ZeroGFourth.first_ghost_tap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11ZeroGFourth.cleared_crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== Lean 4.36.0 ===
+'RKResearch.DIRK11ZeroGFourth.double_primitive_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11ZeroGFourth.first_ghost_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11ZeroGFourth.adjacent_fifth_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11ZeroGFourth.first_ghost_tap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11ZeroGFourth.cleared_crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== Lean 4.37.0-rc1 ===
+'RKResearch.DIRK11ZeroGFourth.double_primitive_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11ZeroGFourth.first_ghost_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11ZeroGFourth.adjacent_fifth_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11ZeroGFourth.first_ghost_tap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11ZeroGFourth.cleared_crossing' depends on axioms: [propext, Classical.choice, Quot.sound]

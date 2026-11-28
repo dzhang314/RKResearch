@@ -1,0 +1,14 @@
+45ecbb32015569408c9f0c88ddcf5c00b279aebc3a6529d53918b58129057d90  ai-generated/lean/RKCert/ReviewedNative/SDIRK8AffineQuinticArithmeticFifthPair.lean
+9213df3a7d43572f6fbda69ec6b5b359e7b91a46e89bf9af5e66cb8fa5dcab64  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-affine-coprime-quintic-silent8-arithmetic-closed/AFFINE-QUINTIC-SILENT8-LEDGER.md
+a58e98258477691ddf8aa71e92ece7dab91e27f3e561f509ba24123ba9ab7116  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-affine-coprime-quintic-silent8-arithmetic-closed/README.md
+0b4d4bfd40fab2839ef188bd4f74d5e54f356bbe5aaeb229aa2ee0235685e708  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-affine-coprime-quintic-silent8-arithmetic-closed/arith_model.py
+efb62598e890e40f622ae8b354cbc62236c6e15441e0d992dcd59c9ab153ad96  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-affine-coprime-quintic-silent8-arithmetic-closed/arith_norm.py
+8aad45214c267499b011775cb4787d57f0f372acd86e2642ca8e6c4291fdd241  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-affine-coprime-quintic-silent8-arithmetic-closed/base_model.py
+dd201e590787a7637b4adb24d5fa9a778ccfb74cc69ee24ab9fc6d1a53f4b9b9  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-affine-coprime-quintic-silent8-arithmetic-closed/check_arithmetic_closed.py
+cc327e72b963eb4859940adc75da74e1d87b3f3fbd93116cca340f039a6b69cd  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-affine-coprime-quintic-silent8-arithmetic-closed/exact-replay.txt
+6f39196fb04bf38e852e687a5c8b55a17fd9bbe02e797f236bf282de327c6d0c  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-affine-coprime-quintic-silent8-arithmetic-closed/field_gamma.py
+5c40c70d137965e2037c132c7d4f94f2b64e063fc7198c8d9240c6e5cd03a299  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-affine-coprime-quintic-silent8-arithmetic-closed/fifth_geometry.py
+7bda5a08f62669dc2c90bd37c1c70d354674f4057612af62327eb2420c577d4b  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-affine-coprime-quintic-silent8-arithmetic-closed/leading9_arith.txt
+e094cdc6ae39a6830b52916631e3b4cd855fcb0cb412ef5f83e43db06118d43d  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-affine-coprime-quintic-silent8-arithmetic-closed/lean-4.36.0-replay.txt
+3ed93eaa5aea9a9765d06aeb36c4e1ef79e6d15380b29b817915fe3ee9bc7056  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-affine-coprime-quintic-silent8-arithmetic-closed/residue_tools.py
+32faf62cf14c8b6873a050ba3ce163b57fe40495c93d89fde02281572e1749b8  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-affine-coprime-quintic-silent8-arithmetic-closed/star_model.py

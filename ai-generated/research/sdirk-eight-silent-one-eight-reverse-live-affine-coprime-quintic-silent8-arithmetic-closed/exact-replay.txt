@@ -1,0 +1,35 @@
+arithmetic source gates g,r,s sizes [(13, 2, 3), (17, 2, 4), (29, 3, 0)]
+joint gamma+pole weights [13, 17, 29]
+exact s-resultant Sylvester row 1 / 7 partial minors 4
+exact s-resultant Sylvester row 2 / 7 partial minors 10
+exact s-resultant Sylvester row 3 / 7 partial minors 20
+exact s-resultant Sylvester row 4 / 7 partial minors 35
+exact s-resultant Sylvester row 5 / 7 partial minors 21
+exact s-resultant Sylvester row 6 / 7 partial minors 7
+exact s-resultant Sylvester row 7 / 7 partial minors 1
+exact inner degree g,r (103, 14) coefficients 8304
+exact cubic norm Horner 3 / 14 [170, 143, 116]
+exact cubic norm Horner 6 / 14 [251, 224, 197]
+exact cubic norm Horner 9 / 14 [332, 305, 278]
+exact cubic norm Horner 12 / 14 [413, 386, 359]
+exact norm degrees (1, 2, 1401) (1, 2, 26) after formal leading scale 673 elapsed 8.061486097998568
+inverse leading series order 2 / 285
+inverse leading series order 4 / 285
+inverse leading series order 8 / 285
+inverse leading series order 16 / 285
+inverse leading series order 32 / 285
+inverse leading series order 64 / 285
+inverse leading series order 128 / 285
+inverse leading series order 256 / 285
+inverse leading series order 285 / 285
+exact degree673 with v^2=2: gamma^22 * four gaps^14 * tail19^14 * leading9^5 * cofactor284
+verified exact source H3, L4 and terminal at homogeneous -W0/W1 modulo A9
+arithmetic fifth geometry: Q5 deg(y) 2 ; paired linear coefficients 1 1 ; cross J deg(y) 1
+actual fifth normalized clock and ordinal y degrees [3, 3, 4, 4, 4, 2, 3]
+t= 279 tail19 full gamma factors [(1, 1), (4, 1), (14, 1)] ; strict physical fiber totals {'no pole': 3}
+t= 279 leading9 full gamma factors [(1, 1), (1, 1), (2, 1), (5, 1)] ; strict physical fiber totals {'no pole': 4}
+t= 279 regular284 full gamma factors [(1, 1), (1, 1), (1, 1), (1, 1), (1, 1), (1, 1), (1, 1), (2, 1), (3, 1), (3, 1), (4, 1), (4, 1), (4, 6), (6, 1), (6, 1), (8, 1), (10, 1), (12, 1), (12, 1), (20, 1), (49, 1), (50, 1), (64, 1)] ; strict physical fiber totals {'no fifth': 25}
+t= 752 tail19 full gamma factors [(1, 1), (1, 1), (2, 1), (6, 1), (9, 1)] ; strict physical fiber totals {'no pole': 5}
+t= 752 leading9 full gamma factors [(1, 1), (1, 1), (2, 1), (2, 1), (3, 1)] ; strict physical fiber totals {'no pole': 5}
+t= 752 regular284 full gamma factors [(1, 1), (1, 1), (1, 1), (1, 1), (1, 1), (1, 1), (1, 1), (2, 1), (2, 1), (3, 1), (3, 1), (3, 1), (3, 1), (4, 1), (4, 1), (4, 1), (4, 1), (4, 6), (5, 1), (5, 1), (6, 1), (8, 1), (10, 1), (15, 1), (16, 1), (59, 1), (97, 1)] ; strict physical fiber totals {'no fifth': 30}
+Complete actual arithmetic-front affine-coprime genuine quintic silent eighth excluded (228.253s).

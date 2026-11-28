@@ -1,0 +1,6 @@
+F13: flags [0, 0, 0, 1, 2, 3, 5, 8, 11, 13, 14, 15], bush defect 12, SHA-256 7bbfbc6ef7612cb50450074a62778e94390651218a387533b7771fa0c384dfc7
+F17: flags [0, 0, 0, 1, 2, 3, 5, 8, 11, 13, 14, 15], bush defect 2, SHA-256 85c1d910780b0d7277447f09ba4c85fb22d4de28886f1f12c1cc7458a9cc964c
+F19: flags [0, 0, 0, 1, 2, 3, 5, 8, 11, 13, 14, 15], bush defect 10, SHA-256 eee65db2e703f32b8ce6013fab0e1496837839d9b1a3668d427b864b7eaadf14
+F23: flags [0, 0, 0, 1, 2, 3, 5, 8, 11, 13, 14, 15], bush defect 18, SHA-256 738378c49956db91a826b19d609616905fb3c930a0c048c3697739397bf4936a
+F151: flags [0, 0, 0, 1, 2, 3, 5, 8, 11, 13, 14, 15], bush defect 132, SHA-256 19ab1beb012ebc025b659f1f4f195263788a788641aab0e80f7b6a960ee6d5bb
+CRT modulus 14583127 union dimensions [0, 0, 0, 1, 2, 3, 5, 8, 11, 13, 14, 15] unit-bush 3228965 inverse 11376936

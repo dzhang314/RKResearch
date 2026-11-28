@@ -1,0 +1,8 @@
+Lean 4.36.0, CLI -j1, pinned Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+Both clean modules and the separate typed import completed with exit 0.
+'RKResearch.Certified.DIRK12BooleSeventeenPrimeCRT.exactOverDivisor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12BooleSeventeenPrimeCRT.exactAllAdmissibleFields' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

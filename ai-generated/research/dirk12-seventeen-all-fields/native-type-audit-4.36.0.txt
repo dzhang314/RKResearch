@@ -1,0 +1,8 @@
+exactOverDivisor : ∀ (R : Type u_1) [inst : CommRing R] [Nontrivial R] (n : ℕ) [CharP R n], n ∣ M → Exact R
+exactAllAdmissibleFields : ∀ (F : Type u_1) [inst : Field F], IsUnit ↑(Nat.factorial 12) → Exact F
+'RKResearch.Certified.DIRK12BooleSeventeenPrimeCRT.exactOverDivisor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12BooleSeventeenPrimeCRT.exactAllAdmissibleFields' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,12 @@
+4de20d9fef27796f3687607114f4a847dc12c7278b3ee5c1d452cb34a805ed19  ai-generated/lean/RKCert/ReviewedNative/DIRK12BooleSeventeenPrimeCRT.lean
+8d487b59a0487eae5a8aae0da767336c2fedd26984e677fe4c00cc26af7c808b  ai-generated/lean/RKCert/ReviewedNative/DIRK12BooleSeventeenPrimeCRTCore.lean
+8a56e2bee556dda9ad123a2119481b97d2aec90777f86cf3b21d48c1316396d2  ai-generated/research/dirk12-seventeen-all-fields/NATIVE.md
+0a4d426448beff21e74fbe1b099e28e362378295bd9da9f1479c0e2ae84410d7  ai-generated/research/dirk12-seventeen-all-fields/finite-literals.sha256
+c1fb56b6fe1037d5cdf5c2488267e742a9a37194930e9506fd4408c53a4348d0  ai-generated/research/dirk12-seventeen-all-fields/generate-field-crt.py
+257348874de82f4c0b723d431f53a1b26d52c3f44da0cad2916e571297085018  ai-generated/research/dirk12-seventeen-all-fields/native-audit.lean
+bc9b0fcb244b199ad3e1ccd37b747027bab49ebe32d2ba0967ba5b48e30c3844  ai-generated/research/dirk12-seventeen-all-fields/native-build-4.36.0.txt
+c52d24a8ec8358e8855dff887a970a1a63445cc8fe0d08a8bbee16ada2c8056d  ai-generated/research/dirk12-seventeen-all-fields/native-generation.txt
+4751ed755ebf044d3b552641e13e3bf1318d00d590ef8c6bedea1493d061aaf3  ai-generated/research/dirk12-seventeen-all-fields/native-type-audit-4.36.0.txt
+c8c61879cb159ca0740cfa51e0fa7698dc98e3caf9def7b7e45c311aa0f2b448  ai-generated/research/dirk12-seventeen-all-fields/portable-crt-arithmetic.lean
+18386b1ecc24f03383c3c7352d6b7679ffa013570e1644e45fc79dd6d0000b00  ai-generated/research/dirk12-seventeen-all-fields/portable-crt-arithmetic.log
+a091cc34efb9df38e99083f8bb85a4276b2ab87d60f4e7b77729912f16c3670b  ai-generated/research/dirk12-seventeen-all-fields/replay-native.sh

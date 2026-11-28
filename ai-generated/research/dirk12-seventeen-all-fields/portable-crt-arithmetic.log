@@ -1,0 +1,20 @@
+=== Lean 4.34.1 ===
+'DIRK12BooleSeventeenPrimeCRTPortable.modulus_split' does not depend on any axioms
+'DIRK12BooleSeventeenPrimeCRTPortable.residue_defects' does not depend on any axioms
+'DIRK12BooleSeventeenPrimeCRTPortable.product_inverse' does not depend on any axioms
+'DIRK12BooleSeventeenPrimeCRTPortable.localization_factorization' does not depend on any axioms
+=== Lean 4.35.0 ===
+'DIRK12BooleSeventeenPrimeCRTPortable.modulus_split' does not depend on any axioms
+'DIRK12BooleSeventeenPrimeCRTPortable.residue_defects' does not depend on any axioms
+'DIRK12BooleSeventeenPrimeCRTPortable.product_inverse' does not depend on any axioms
+'DIRK12BooleSeventeenPrimeCRTPortable.localization_factorization' does not depend on any axioms
+=== Lean 4.36.0 ===
+'DIRK12BooleSeventeenPrimeCRTPortable.modulus_split' does not depend on any axioms
+'DIRK12BooleSeventeenPrimeCRTPortable.residue_defects' does not depend on any axioms
+'DIRK12BooleSeventeenPrimeCRTPortable.product_inverse' does not depend on any axioms
+'DIRK12BooleSeventeenPrimeCRTPortable.localization_factorization' does not depend on any axioms
+=== Lean 4.37.0-rc1 ===
+'DIRK12BooleSeventeenPrimeCRTPortable.modulus_split' does not depend on any axioms
+'DIRK12BooleSeventeenPrimeCRTPortable.residue_defects' does not depend on any axioms
+'DIRK12BooleSeventeenPrimeCRTPortable.product_inverse' does not depend on any axioms
+'DIRK12BooleSeventeenPrimeCRTPortable.localization_factorization' does not depend on any axioms

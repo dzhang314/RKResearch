@@ -44,6 +44,6 @@ for q in 13 17 19 23 151; do
 done
 ~~~
 
-The rational denominator-ring witness has a pinned Lean proof. This packet records the five additional prime-field witnesses and their exact arithmetic; the native finite-field replays are separate.
+The [pinned Lean proof](NATIVE.md) combines the five exceptional tableaux into one CRT literal, checks all rooted conditions and exactness, and proves the bound over every admissible field using the rational witness in the remaining cases.
 
 The [separate prime-power lift proof](../dirk12-seventeen-positive-characteristic/README.md) now extends the same width to arbitrary positive characteristic, including composite characteristic; it uses more than the prime-field data alone.

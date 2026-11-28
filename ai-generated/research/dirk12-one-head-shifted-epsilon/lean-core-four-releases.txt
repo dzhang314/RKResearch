@@ -1,0 +1,52 @@
+== Lean 4.34.1 ==
+'RKResearch.Certified.DIRK12ShiftedEpsilonCore.shifted_low_action' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12ShiftedEpsilonCore.shifted_top_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12ShiftedEpsilonCore.strict_two_live_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12ShiftedEpsilonCore.reflected_pair_cancellation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+== Lean 4.35.0 ==
+'RKResearch.Certified.DIRK12ShiftedEpsilonCore.shifted_low_action' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12ShiftedEpsilonCore.shifted_top_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12ShiftedEpsilonCore.strict_two_live_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12ShiftedEpsilonCore.reflected_pair_cancellation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+== Lean 4.36.0 ==
+'RKResearch.Certified.DIRK12ShiftedEpsilonCore.shifted_low_action' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12ShiftedEpsilonCore.shifted_top_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12ShiftedEpsilonCore.strict_two_live_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12ShiftedEpsilonCore.reflected_pair_cancellation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+== Lean 4.37.0-rc1 ==
+'RKResearch.Certified.DIRK12ShiftedEpsilonCore.shifted_low_action' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12ShiftedEpsilonCore.shifted_top_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12ShiftedEpsilonCore.strict_two_live_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12ShiftedEpsilonCore.reflected_pair_cancellation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

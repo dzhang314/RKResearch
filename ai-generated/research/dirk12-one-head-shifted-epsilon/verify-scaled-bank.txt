@@ -1,0 +1,2 @@
+actual scaled nine-row clocks [Fraction(0, 1), Fraction(21, 40), Fraction(1, 2), Fraction(3, 8), Fraction(3, 4), Fraction(21, 32), Fraction(13, 32), Fraction(5, 8), Fraction(3, 8)] copy 5/8,3/8, old/decoder denominator 53648179200 31185 ranks E [0, 0, 0, 1, 2, 3, 6]
+all 85 exact rooted vectors, monomial left inverse, both full copy rows and rank-four top band verified

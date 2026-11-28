@@ -1,0 +1,21 @@
+symmetric late (Fraction(-1, 6), Fraction(1, 6), Fraction(1, 4), Fraction(1, 2), Fraction(3, 4), Fraction(5, 6), Fraction(7, 6)) copies (Fraction(5, 6), Fraction(1, 2)) paid first-two late directions 4
+current shifted totals {'paid shifted banks': 1, 'paid first time choices': 19, 'individual full-height b candidates': 180, 'paid score grids': 20, 'free moving zero score': 1}
+symmetric late (Fraction(-1, 6), Fraction(1, 6), Fraction(1, 3), Fraction(1, 2), Fraction(2, 3), Fraction(5, 6), Fraction(7, 6)) copies (Fraction(5, 6), Fraction(1, 2)) paid first-two late directions 10
+current shifted totals {'paid shifted banks': 2, 'paid first time choices': 38, 'individual full-height b candidates': 349, 'paid score grids': 48, 'free moving zero score': 1}
+symmetric late (Fraction(-1, 6), Fraction(1, 6), Fraction(5, 12), Fraction(1, 2), Fraction(7, 12), Fraction(5, 6), Fraction(7, 6)) copies (Fraction(5, 6), Fraction(1, 2)) paid first-two late directions 4
+current shifted totals {'paid shifted banks': 3, 'paid first time choices': 58, 'individual full-height b candidates': 439, 'paid score grids': 57, 'free moving zero score': 2}
+symmetric late (Fraction(-1, 12), Fraction(1, 6), Fraction(1, 4), Fraction(1, 2), Fraction(3, 4), Fraction(5, 6), Fraction(13, 12)) copies (Fraction(5, 6), Fraction(1, 2)) paid first-two late directions 6
+current shifted totals {'paid shifted banks': 4, 'paid first time choices': 79, 'individual full-height b candidates': 571, 'paid score grids': 57, 'free moving zero score': 3}
+symmetric late (Fraction(1, 12), Fraction(1, 6), Fraction(1, 4), Fraction(1, 2), Fraction(3, 4), Fraction(5, 6), Fraction(11, 12)) copies (Fraction(5, 6), Fraction(1, 2)) paid first-two late directions 8
+current shifted totals {'paid shifted banks': 5, 'paid first time choices': 101, 'individual full-height b candidates': 649, 'paid score grids': 59, 'free moving zero score': 4}
+symmetric late (Fraction(1, 12), Fraction(1, 6), Fraction(1, 3), Fraction(1, 2), Fraction(2, 3), Fraction(5, 6), Fraction(11, 12)) copies (Fraction(5, 6), Fraction(1, 2)) paid first-two late directions 10
+current shifted totals {'paid shifted banks': 6, 'paid first time choices': 123, 'individual full-height b candidates': 766, 'paid score grids': 70, 'free moving zero score': 4}
+symmetric late (Fraction(1, 12), Fraction(1, 6), Fraction(5, 12), Fraction(1, 2), Fraction(7, 12), Fraction(5, 6), Fraction(11, 12)) copies (Fraction(5, 6), Fraction(1, 2)) paid first-two late directions 4
+current shifted totals {'paid shifted banks': 7, 'paid first time choices': 145, 'individual full-height b candidates': 924, 'paid score grids': 89, 'free moving zero score': 5}
+symmetric late (Fraction(1, 6), Fraction(1, 4), Fraction(1, 3), Fraction(1, 2), Fraction(2, 3), Fraction(3, 4), Fraction(5, 6)) copies (Fraction(5, 6), Fraction(1, 2)) paid first-two late directions 14
+current shifted totals {'paid shifted banks': 8, 'paid first time choices': 167, 'individual full-height b candidates': 1083, 'paid score grids': 111, 'free moving zero score': 5}
+symmetric late (Fraction(1, 6), Fraction(1, 4), Fraction(5, 12), Fraction(1, 2), Fraction(7, 12), Fraction(3, 4), Fraction(5, 6)) copies (Fraction(5, 6), Fraction(1, 2)) paid first-two late directions 4
+current shifted totals {'paid shifted banks': 9, 'paid first time choices': 189, 'individual full-height b candidates': 1203, 'paid score grids': 120, 'free moving zero score': 6}
+symmetric late (Fraction(1, 6), Fraction(1, 3), Fraction(5, 12), Fraction(1, 2), Fraction(7, 12), Fraction(2, 3), Fraction(5, 6)) copies (Fraction(5, 6), Fraction(1, 2)) paid first-two late directions 10
+current shifted totals {'paid shifted banks': 10, 'paid first time choices': 211, 'individual full-height b candidates': 1345, 'paid score grids': 136, 'free moving zero score': 6}
+shifted all-height fixed h/a census {'paid shifted banks': 10, 'paid first time choices': 211, 'individual full-height b candidates': 1345, 'paid score grids': 136, 'free moving zero score': 6} seeds 0

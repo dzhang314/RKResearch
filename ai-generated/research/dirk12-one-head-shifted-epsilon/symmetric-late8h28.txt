@@ -1,0 +1,13 @@
+symmetric late (Fraction(-1, 4), Fraction(-1, 8), Fraction(3, 8), Fraction(1, 2), Fraction(5, 8), Fraction(9, 8), Fraction(5, 4)) copies (Fraction(5, 8), Fraction(3, 8)) paid first-two late directions 4
+current shifted totals {'paid shifted banks': 1, 'paid first time choices': 11, 'individual full-height b candidates': 62, 'paid score grids': 20}
+symmetric late (Fraction(-1, 4), Fraction(1, 8), Fraction(3, 8), Fraction(1, 2), Fraction(5, 8), Fraction(7, 8), Fraction(5, 4)) copies (Fraction(5, 8), Fraction(3, 8)) paid first-two late directions 4
+current shifted totals {'paid shifted banks': 2, 'paid first time choices': 21, 'individual full-height b candidates': 134, 'paid score grids': 28}
+symmetric late (Fraction(-1, 4), Fraction(1, 4), Fraction(3, 8), Fraction(1, 2), Fraction(5, 8), Fraction(3, 4), Fraction(5, 4)) copies (Fraction(5, 8), Fraction(3, 8)) paid first-two late directions 4
+current shifted totals {'paid shifted banks': 3, 'paid first time choices': 31, 'individual full-height b candidates': 232, 'paid score grids': 63}
+symmetric late (Fraction(-1, 8), Fraction(1, 8), Fraction(3, 8), Fraction(1, 2), Fraction(5, 8), Fraction(7, 8), Fraction(9, 8)) copies (Fraction(5, 8), Fraction(3, 8)) paid first-two late directions 4
+current shifted totals {'paid shifted banks': 4, 'paid first time choices': 42, 'individual full-height b candidates': 309, 'paid score grids': 74}
+symmetric late (Fraction(-1, 8), Fraction(1, 4), Fraction(3, 8), Fraction(1, 2), Fraction(5, 8), Fraction(3, 4), Fraction(9, 8)) copies (Fraction(5, 8), Fraction(3, 8)) paid first-two late directions 4
+current shifted totals {'paid shifted banks': 5, 'paid first time choices': 53, 'individual full-height b candidates': 392, 'paid score grids': 105}
+symmetric late (Fraction(1, 8), Fraction(1, 4), Fraction(3, 8), Fraction(1, 2), Fraction(5, 8), Fraction(3, 4), Fraction(7, 8)) copies (Fraction(5, 8), Fraction(3, 8)) paid first-two late directions 4
+current shifted totals {'paid shifted banks': 6, 'paid first time choices': 766, 'individual full-height b candidates': 1770, 'paid score grids': 146, 'free moving zero score': 1, 'paid true first': 1}
+shifted all-height fixed h/a census {'paid shifted banks': 6, 'paid first time choices': 766, 'individual full-height b candidates': 1770, 'paid score grids': 146, 'free moving zero score': 1, 'paid true first': 1} seeds 0

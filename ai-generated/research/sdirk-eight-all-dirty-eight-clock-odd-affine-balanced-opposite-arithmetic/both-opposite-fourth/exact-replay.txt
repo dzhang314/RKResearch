@@ -1,0 +1,30 @@
+front h/u compatibility (14, 14, 0)
+front scaled rank-drop polynomials (8, 5, 0) (13, 8, 0)
+front pivot drop h factors [(3, 1), (111, 1), (1, 2), (1, 3)]
+low degree v polynomials (18, 10, 3) (18, 10, 6) (20, 13, 3)
+strict CRT coefficient bound bits 4118 degree bound 1834
+CRT modulus bits 1920 elapsed [seconds omitted]
+CRT modulus bits 3840 elapsed [seconds omitted]
+exact CRT resultant degree 1768 primes 65 elapsed [seconds omitted]
+both-fourth exact h projection 0 1768 common after true h guards 1618
+strict CRT coefficient bound bits 4932 degree bound 2128
+CRT modulus bits 1920 elapsed [seconds omitted]
+CRT modulus bits 3840 elapsed [seconds omitted]
+exact CRT resultant degree 2062 primes 78 elapsed [seconds omitted]
+both-fourth exact h projection 1 2062 common after true h guards 565
+strict CRT coefficient bound bits 4476 degree bound 1946
+CRT modulus bits 1920 elapsed [seconds omitted]
+CRT modulus bits 3840 elapsed [seconds omitted]
+exact CRT resultant degree 1846 primes 70 elapsed [seconds omitted]
+both-fourth exact h projection 2 1846 common after true h guards 565
+true forbidden line exhaustive at 6 (17, 14, 16) [14, 50, 62, 56] 8
+true forbidden line exhaustive at 5 (23, 9, 18) [14, 50, 61, 56] 13
+degree-111 true Q1-loss line divides row 0
+degree-111 true Q1-loss line divides row 1
+degree-111 true Q1-loss line divides row 2
+degree-111 true Q1-loss line divides row 3
+true forbidden line exhaustive at 111 (23, 20, 5) [14, 50, 62, 56] 21
+true forbidden line exhaustive at 3 (19, 6, 6) [14, 50, 62, 56] 10
+rational h, exact forbidden u double root 1/2 1
+rational h, exact forbidden u double root 1 0
+both literal opposite-D fourths excluded over every characteristic-zero field

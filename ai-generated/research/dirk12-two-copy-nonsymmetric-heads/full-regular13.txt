@@ -1,0 +1,8 @@
+(0, 'banks') 136
+(0, 'regular chronologies') 3264
+(0, 'top/merge success') 284
+(1, 'banks') 132
+(1, 'regular chronologies') 3168
+(1, 'top/merge success') 232
+a coeffs [4, 5, 6, 8, 9, 12]
+distinct a,z,u,one late 142

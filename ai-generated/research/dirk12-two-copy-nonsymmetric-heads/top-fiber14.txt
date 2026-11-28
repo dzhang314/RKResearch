@@ -1,0 +1,2 @@
+old params 14 node seeds 155 mod13 viable old/late residues 280
+{'factors': 21262, 'factorized': 2925}

@@ -1,0 +1,3 @@
+('2/33', '2/11', '1/3', '1/2', '2/3', '5/6') 48 signed divisors, 6 exact heads, 0 reciprocal triples, 0 paid quadratures
+('-15/22', '1/9', '1/3', '58/99', '2/3', '6/7') 64 signed divisors, 0 exact heads, 0 reciprocal triples, 0 paid quadratures
+('-2', '4/33', '37/99', '1/2', '2/3', '4/3') 144 signed divisors, 7 exact heads, 0 reciprocal triples, 0 paid quadratures

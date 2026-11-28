@@ -1,0 +1,44 @@
+4.34.1
+'RKResearch.DIRK11WeightedFirstSeparable.mobius_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11WeightedFirstSeparable.ghost_cubic_at_minus_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK11WeightedFirstSeparable.ghost_cubic_at_inverse_pole' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK11WeightedFirstSeparable.scale_to_monic_cubic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+4.35.0
+'RKResearch.DIRK11WeightedFirstSeparable.mobius_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11WeightedFirstSeparable.ghost_cubic_at_minus_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK11WeightedFirstSeparable.ghost_cubic_at_inverse_pole' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK11WeightedFirstSeparable.scale_to_monic_cubic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+4.36.0
+'RKResearch.DIRK11WeightedFirstSeparable.mobius_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11WeightedFirstSeparable.ghost_cubic_at_minus_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK11WeightedFirstSeparable.ghost_cubic_at_inverse_pole' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK11WeightedFirstSeparable.scale_to_monic_cubic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+4.37.0-rc1
+'RKResearch.DIRK11WeightedFirstSeparable.mobius_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11WeightedFirstSeparable.ghost_cubic_at_minus_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK11WeightedFirstSeparable.ghost_cubic_at_inverse_pole' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK11WeightedFirstSeparable.scale_to_monic_cubic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

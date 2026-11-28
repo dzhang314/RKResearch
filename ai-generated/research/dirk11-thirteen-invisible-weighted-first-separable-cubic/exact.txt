@@ -1,0 +1,24 @@
+Exact Möbius cubic, pole, and discriminant covariance all verified.
+0.11 ('ordinary hull', (0, 0), (4, 7))
+1.54 ('transformed discriminant coefficients', (86, 98))
+2.042 ('deflated discriminant norm numerator and denominator', (368, 536))
+2.222 ('numerator', 368, [(4, 18), (16, 1), (280, 1)])
+numerator coefficients SHA256: 97d1fbafc1d3452e93d600633bfbaf5298694e581d26f7a27a6300876b7dc7ac
+2.23 ('denominator', 536, [(1, 248), (4, 72)])
+denominator coefficients SHA256: c365db9fb44d7dfaa865c9b5c2d0cd7ecb069e2bd1b358270601a818a5763e4b
+2.513 ('physical', 296, [(16, 1), (280, 1)])
+physical coefficients SHA256: 07d61796bedab9de93a765e7d61e9dcaaff16c646afa52f107d5b356c96a7173
+D16 exact ordinary reference a=-4-H3/HC,p=-6 verified; transformed top two coefficients vanish.
+D 16 good place 107 [98, 1]
+verified live old-filter cofactor fifth ordinary a row indices (0, 1, 2)
+verified live old-filter cofactor weighted cubic p row indices (0, 1)
+D16 exact reference root pinned by both live cofactors.
+D 280 good place 103 [29, 26, 1]
+verified live old-filter cofactor fifth ordinary a row indices (0, 1, 2)
+verified live old-filter cofactor weighted cubic p row indices (0, 1)
+Necessary a and p full rank recovery checked.
+Two ghosts after b before a: exact quadratics, with the same-number factor removed, are incompatible.
+One ghost after b, then a: the actual two pure quadratics are incompatible.
+Fifth immediately after b, then arbitrary ghost: the degree-four and degree-five rows are incompatible.
+D280 whole-branch absolute norm residues: ([41, 101], [5, 80], [89, 69])
+VERIFIED the weighted-first genuine cubic has no repeated root.

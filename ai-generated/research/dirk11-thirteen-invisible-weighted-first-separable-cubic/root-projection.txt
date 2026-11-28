@@ -1,0 +1,9 @@
+0.107 ('ordinary hull', (0, 0), (4, 7))
+1.246 ('transformed discriminant coefficients', (86, 98))
+1.683 ('deflated discriminant norm numerator and denominator', (368, 536))
+1.833 ('numerator', 368, [(4, 18), (16, 1), (280, 1)])
+numerator coefficients SHA256: 97d1fbafc1d3452e93d600633bfbaf5298694e581d26f7a27a6300876b7dc7ac
+1.844 ('denominator', 536, [(1, 248), (4, 72)])
+denominator coefficients SHA256: c365db9fb44d7dfaa865c9b5c2d0cd7ecb069e2bd1b358270601a818a5763e4b
+2.099 ('physical', 296, [(16, 1), (280, 1)])
+physical coefficients SHA256: 07d61796bedab9de93a765e7d61e9dcaaff16c646afa52f107d5b356c96a7173

@@ -1,0 +1,20 @@
+'RKCert.ReviewedNative.ERK10RationalHostPivotScalars.osculatingCubicRootless17' does not depend on any axioms
+'RKCert.ReviewedNative.ERK10RationalHostPivotScalars.seventhCubicRootless13' does not depend on any axioms
+'RKCert.ReviewedNative.ERK10RationalHostPivotScalars.betaNonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.ReviewedNative.ERK10RationalHostPivotScalars.inheritedCancellation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.ReviewedNative.ERK10RationalHostPivotScalars.noZeroAtZeroTransport9' does not depend on any axioms
+'RKCert.ReviewedNative.ERK10RationalHostPivotScalars.noZeroAtCTransport9' does not depend on any axioms
+'RKCert.ReviewedNative.ERK10RationalHostPivotScalars.affineHostIdentity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.ReviewedNative.ERK10RationalHostPivotScalars.reducedHeadRow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.ReviewedNative.ERK10RationalHostPivotScalars.hostPivotNonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.ReviewedNative.ERK10RationalHostPivotScalars.earlyZeroLateSquare25' does not depend on any axioms

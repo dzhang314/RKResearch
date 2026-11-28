@@ -1,0 +1,14 @@
+f9a90162b44ff06c382eb04ec56d48936cdc5f3a21ef2f169752b7e147c8365c  ai-generated/lean/RKCert/ReviewedNative/ERK10RationalHostPivotScalars.lean
+20d6a3cc55783359f28173101502c599647262ceda9814e4ed055333c117f5f3  ai-generated/research/erk10-fifteen-outer-sections/README.md
+43fccada8bfba345c2dd894a1b73aba38dd3d0f009271767b45c10ef882bb271  ai-generated/research/erk10-fifteen-outer-sections/cancelled-chord.py
+91d02fddda4b2f93bb371925417a68db70b913f4fc647ae92e972c75411b89b9  ai-generated/research/erk10-fifteen-outer-sections/cancelled-exact.txt
+9eb9fd26f98dbf7d19422a1fb0f321e2fd04721529ea3feebe2f7574390e82a9  ai-generated/research/erk10-fifteen-outer-sections/cancelled-precursor.json
+aef57c93098648d49cbb81e3b5d05aec144fd51302d6492d12beba5400a76740  ai-generated/research/erk10-fifteen-outer-sections/direction-exact.txt
+ec4d81ab1b8c0f3b0759780db2fb363525e3187b50021ce1e40c5117f23b6e7a  ai-generated/research/erk10-fifteen-outer-sections/direction-outer.json
+df07f6a3cfa681b6e464b64c18632dc577f2b379ae62c905ff66184b20928d22  ai-generated/research/erk10-fifteen-outer-sections/lean-4.34.1.log
+df07f6a3cfa681b6e464b64c18632dc577f2b379ae62c905ff66184b20928d22  ai-generated/research/erk10-fifteen-outer-sections/lean-4.35.0.log
+df07f6a3cfa681b6e464b64c18632dc577f2b379ae62c905ff66184b20928d22  ai-generated/research/erk10-fifteen-outer-sections/lean-4.36.0.log
+df07f6a3cfa681b6e464b64c18632dc577f2b379ae62c905ff66184b20928d22  ai-generated/research/erk10-fifteen-outer-sections/lean-4.37.0-rc1.log
+d18054e691d189ff8c022eaa32a29e37391744383e870d77e801f185b092de65  ai-generated/research/erk10-fifteen-outer-sections/moment-exact.txt
+9f35d1670ba52750fd5cfa5f7d62e72799ee2d47a5d7e7e298b705fa635dde72  ai-generated/research/erk10-fifteen-outer-sections/moment-structure.py
+38fb736e322874cca300a5c8ff343dd01dbc5ae23ce2e97d6bba2a6762cf11dc  ai-generated/research/erk10-fifteen-outer-sections/split-direction-outer.py

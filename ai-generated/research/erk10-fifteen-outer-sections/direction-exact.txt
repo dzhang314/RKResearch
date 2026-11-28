@@ -1,0 +1,1 @@
+first osculation z=0 paid outer, irreducible cubic retaining degree 3 mod17 with residues [13,1,5,4]

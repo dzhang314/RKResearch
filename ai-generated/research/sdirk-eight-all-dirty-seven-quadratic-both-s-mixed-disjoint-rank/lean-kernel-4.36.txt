@@ -1,0 +1,4 @@
+'RKCert.Research.SDIRKEightDirtySevenBothSingletonMixedDisjointRank.forward_D_scale_slope' depends on axioms: [propext,
+ Quot.sound]
+'RKCert.Research.SDIRKEightDirtySevenBothSingletonMixedDisjointRank.recover_third_D_multiplier' depends on axioms: [propext,
+ Quot.sound]

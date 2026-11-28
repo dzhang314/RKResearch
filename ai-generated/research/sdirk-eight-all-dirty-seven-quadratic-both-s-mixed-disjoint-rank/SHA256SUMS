@@ -1,0 +1,7 @@
+f5b31823da3679751321755d6f4c8d0e37390d85c8c2609b19b846ec950860f1  ai-generated/research/sdirk-eight-all-dirty-seven-quadratic-both-s-mixed-disjoint-rank/check_rank_loss.py
+2fcdb2e7db22b4b89eb908d2298db85d70ddc027dbb6d29535dee66aa59444c5  ai-generated/research/sdirk-eight-all-dirty-seven-quadratic-both-s-mixed-disjoint-rank/projection_mixed.py
+fb1fcdec11c57aed43a347bf3639ee8948edadb5e317a2268d585169edd2abab  ai-generated/research/sdirk-eight-all-dirty-seven-quadratic-both-s-mixed-disjoint-rank/README.md
+d91cd13d9c365e03a6fcb718a54089a6ed4b985793465e77f5a87dd141116af6  ai-generated/research/sdirk-eight-all-dirty-seven-quadratic-both-s-mixed-disjoint-rank/proof-audit.lean
+9cb66f7bf36e9c5f868450a2fdf12247e9e899b20f53aa0336148e852bc226fe  ai-generated/lean/RKCert/Research/SDIRKEightDirtySevenBothSingletonMixedDisjointRank.lean
+ea0cefbd58debca81e0c021b4cf8262861574606df1870965d3669ab1efc722f  ai-generated/research/sdirk-eight-all-dirty-seven-quadratic-both-s-mixed-disjoint-rank/exact-replay.txt
+aea3f0ffcdbc14776f2e295960a0031156dfee1fd00484e04e17aa563128b441  ai-generated/research/sdirk-eight-all-dirty-seven-quadratic-both-s-mixed-disjoint-rank/lean-kernel-4.36.txt

@@ -1,0 +1,4 @@
+import RKCert.Research.SDIRKEightDirtySevenBothSingletonMixedDisjointRank
+open RKCert.Research.SDIRKEightDirtySevenBothSingletonMixedDisjointRank
+#print axioms forward_D_scale_slope
+#print axioms recover_third_D_multiplier

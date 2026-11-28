@@ -1,0 +1,5 @@
+s degree 2 ; true affine and quadratic r parents; diagonal73, only gamma/early guards, full38
+branch 1 : gamma factors [1, 2, 4, 5, 6, 20] ; both actual ordinary peg determinants nonzero in all 4 pole fields
+s degree 4 ; true affine and quadratic r parents; diagonal73, only gamma/early guards, full38
+branch 2 : gamma factors [3, 5, 6, 24] ; both actual ordinary peg determinants nonzero in all 2 pole fields
+True arithmetic J=0, no early Gauss, normal tail coefficient, actual silent8 excluded (0.132s).

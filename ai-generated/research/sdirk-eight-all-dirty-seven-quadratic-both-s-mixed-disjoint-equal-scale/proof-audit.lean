@@ -1,0 +1,4 @@
+import RKCert.Research.SDIRKEightDirtySevenBothSingletonMixedDisjointEqualScale
+open RKCert.Research.SDIRKEightDirtySevenBothSingletonMixedDisjointEqualScale
+#print axioms centered_cubic_quotient_coefficients
+#print axioms two_unshared_reads

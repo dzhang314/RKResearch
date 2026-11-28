@@ -1,0 +1,19 @@
+ApA2 impossible shape/guard ('clocks', [5, 9])
+ApA3 impossible shape/guard ('clocks', [5, 9, 15, 16, 22])
+ApS impossible shape/guard ('clocks', [5, 9])
+AqA2 impossible shape/guard ('clocks', [18, 19, 22])
+AqA3 numerator degrees [5, 18, 14, 24] common degree 0 remaining factors []
+AqS numerator degrees [5, 16, '-', 16] common degree 0 remaining factors []
+ArA2 impossible shape/guard ('clocks', [6, 12])
+ArA3 numerator degrees [5, 16, 18, 24] common degree 0 remaining factors []
+ArS numerator degrees [5, 16, 12, 18] common degree 0 remaining factors []
+SpA2 numerator degrees [8, 12, 12, '-'] common degree 0 remaining factors []
+SpA3 numerator degrees [5, 11, 19, 15] common degree 0 remaining factors []
+SpS impossible shape/guard ('clocks', [15, 16, 22])
+SqA2 numerator degrees [8, 12, '-', 12] common degree 0 remaining factors []
+SqA3 numerator degrees [5, 11, 15, 19] common degree 0 remaining factors []
+SqS impossible shape/guard ('clocks', [18, 19, 22])
+SrA2 impossible shape/guard ('clocks', [6, 12])
+SrA3 numerator degrees [0, '-', 4, 4] common degree 0 remaining factors []
+SrS impossible shape/guard ('clocks', [20, 21, 22])
+complete equal-scale mixed-count chronology excluded in characteristic zero

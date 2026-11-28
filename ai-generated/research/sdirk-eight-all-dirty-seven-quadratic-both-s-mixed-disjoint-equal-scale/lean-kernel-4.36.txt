@@ -1,0 +1,3 @@
+'RKCert.Research.SDIRKEightDirtySevenBothSingletonMixedDisjointEqualScale.centered_cubic_quotient_coefficients' depends on axioms: [propext,
+ Quot.sound]
+'RKCert.Research.SDIRKEightDirtySevenBothSingletonMixedDisjointEqualScale.two_unshared_reads' depends on axioms: [propext]

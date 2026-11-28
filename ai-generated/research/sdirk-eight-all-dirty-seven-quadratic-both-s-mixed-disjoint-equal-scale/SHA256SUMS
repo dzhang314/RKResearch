@@ -1,0 +1,6 @@
+0492e33b0bb9bd003e01888f503df45854f7ae9053333efcbf2a297d32ed456b  ai-generated/research/sdirk-eight-all-dirty-seven-quadratic-both-s-mixed-disjoint-equal-scale/check_equal_scale.py
+1b5ffc3aff8666a89d41a157a712448cdc0342d4978b66ca573fc0c1eef08b8c  ai-generated/research/sdirk-eight-all-dirty-seven-quadratic-both-s-mixed-disjoint-equal-scale/README.md
+d4aec285a6eec87e6057b71e9a15b98fe6936b94e7e6541786ef3e95498c124c  ai-generated/research/sdirk-eight-all-dirty-seven-quadratic-both-s-mixed-disjoint-equal-scale/proof-audit.lean
+b45531bcdb809ca85a8bbc68d0f9e1f218e0590838600ec45ff9b10c0d71197f  ai-generated/lean/RKCert/Research/SDIRKEightDirtySevenBothSingletonMixedDisjointEqualScale.lean
+1ae49af968e67d96918a8b2908f0a717d5f2e84b372c46a7f5f5a8b947ec8151  ai-generated/research/sdirk-eight-all-dirty-seven-quadratic-both-s-mixed-disjoint-equal-scale/exact-replay.txt
+5b4dd5353c20e75bbe6ab3738c3305492340b35697dd27e8c9191a10d8b26ea8  ai-generated/research/sdirk-eight-all-dirty-seven-quadratic-both-s-mixed-disjoint-equal-scale/lean-kernel-4.36.txt

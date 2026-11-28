@@ -1,0 +1,3 @@
+exact scalar (Fraction(-1, 2), Fraction(-1, 3), Fraction(1, 3)) terminal 69647/1478400 three unpayable taps [Fraction(-1432, 766117), Fraction(12420, 766117), Fraction(-1037448, 69647)]
+exact scalar (Fraction(-1, 2), Fraction(1, 3), Fraction(7, 18)) terminal 278137/6098400 three unpayable taps [Fraction(-2973, 17800768), Fraction(23693472, 278137), Fraction(-25411914297, 445019200)]
+exact scalar (Fraction(-1, 2), Fraction(1, 3), Fraction(3, 4)) terminal 17299/415800 three unpayable taps [Fraction(-15, 276784), Fraction(89667, 17299), Fraction(-28672, 17299)]

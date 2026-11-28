@@ -1,0 +1,2 @@
+equal-ratio erasure True {'three active initial sites': 622, 4: 1866, 5: 1632}
+equal-ratio erasure False {'three active initial sites': 622, 4: 1866, 5: 1632, 6: 6336}

@@ -1,0 +1,7 @@
+'RKCert.ERK10MixedZeroRawScalars.firstVisibleFromHidden' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.ERK10MixedZeroRawScalars.independentInvisibleContacts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.ERK10MixedZeroRawScalars.visibleBeforeDefectZeroScore' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

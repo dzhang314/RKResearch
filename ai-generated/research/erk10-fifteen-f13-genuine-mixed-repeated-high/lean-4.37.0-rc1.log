@@ -1,0 +1,7 @@
+'RKCert.ERK10MixedRepeatedEndpointScalars.secondActiveEndpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.ERK10MixedRepeatedEndpointScalars.nextActiveAfterEndpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.ERK10MixedRepeatedEndpointScalars.firstKuNotEndpoint' depends on axioms: [propext, Classical.choice, Quot.sound]

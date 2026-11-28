@@ -1,0 +1,20 @@
+cofactor bidegrees [(29, 25), (29, 25), (29, 25), (29, 25), (29, 25)] three proportional shapes exact; two independent finite rank masks [(21, 18), (11, 10), (29, 25), (29, 24)]
+cofactor-live endpoint restrictions (19, 16) (18, 17)
+whole degree-preserving irreducibility modulus 23 (98, 84)
+small active outer endpoint exact norm 0 degree 698 degree bound 728 height bits 3573 CRT primes 60 modulus bits 3601 seconds 4.347676089993911
+expected exact small-clock factor metadata [(1, 32), (4, 3), (4, 4), (8, 26), (12, 7), (52, 1), (294, 1)]
+full simple small factor mode 4 (23, 4, 18) degrees (3, 3, 3, 81) guard removals [] whole gcd 1
+full simple small factor mode 4 (17, 16, 14) degrees (4, 3, 3, 84) guard removals [1] whole gcd 1
+full simple small factor mode 8 (17, 8, 16) degrees (4, 3, 3, 84) guard removals [1] whole gcd 1
+full simple small factor mode 12 (17, 12, 12) degrees (4, 3, 3, 80) guard removals [1] whole gcd 1
+exact same simple branch forces prohibited true Q endpoint 0 52 (41, 23, 5) 24 36 auxiliary degree 134
+whole exact ordinary exit 0 294 (23, 12, 13) 7 17 actual rho 21 ordinary marks [5, 22]
+small active outer endpoint exact norm 1 degree 532 degree bound 532 height bits 2220 CRT primes 38 modulus bits 2281 seconds 2.110941015998833
+expected exact small-clock factor metadata [(4, 1), (4, 3), (8, 26), (12, 7), (36, 1), (188, 1)]
+full simple small factor mode 4 (23, 13, 20) degrees (1, 1, 1, 83) guard removals [] whole gcd 1
+full simple small factor mode 4 (17, 16, 14) degrees (2, 1, 1, 84) guard removals [1] whole gcd 1
+whole exact guard saturation 8 [1, 1] anchor becomes a unit over Q(a)
+full simple small factor mode 12 (17, 12, 12) degrees (2, 1, 1, 80) guard removals [1] whole gcd 1
+exact same simple branch forces prohibited true Q endpoint 1 36 (23, 17, 14) 1 9 auxiliary degree 104
+whole exact ordinary exit 1 188 (31, 19, 17) 14 23 actual rho 29 ordinary marks [0, 20]
+seconds 11.239118647004943

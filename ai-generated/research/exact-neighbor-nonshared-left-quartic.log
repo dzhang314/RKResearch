@@ -1,0 +1,35 @@
+opposite temporal laws raw/deflated [(58, 65), (68, 66)] [(48, 44), (58, 55)]
+mass ratio projection is identically zero? True
+native exact left q4 norm 2275 201 12061 12030
+left q4 small exact fibre 4 1 None removals [] unit at 23 4 18 33 31
+left q4 small exact fibre 8 1 None removals [] unit at 19 8 14 33 31
+left q4 small exact fibre 4 2 None removals [1] unit at 19 16 14 33 32
+left q4 small exact fibre 8 2 None removals [1] unit at 17 14 6 33 32
+left q4 small exact fibre 8 4 None removals [1, 1] unit at 37 12 32 32 32
+left q4 small exact fibre 12 4 12251250 removals [1, 1] unit at 41 22 39 32 32
+left q4 small exact fibre 12 4 948062981250 removals [1, 1] unit at 29 28 6 32 31
+left q4 small exact fibre 12 5 None removals [1, 1] unit at 37 7 30 32 32
+left q4 small exact fibre 2 10 None removals [] unit at 17 7 9 31 29
+left q4 small exact fibre 2 20 None removals [1, 1, 1] unit at 19 7 2 31 32
+left q4 small exact fibre 8 110 None removals [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] unit at 19 13 4 23 32
+guard root 20 prime count 12 bits 721 seconds 0.006468034000135958
+guard root 20 prime count 24 bits 1441 seconds 0.012347740004770458
+  candidate rational max heights 368 327
+checked exact guard root 20 24 0.015662599995266646
+left q4 exact repeated guard root 20 removed 2 whole unit at 29 25 22
+guard root 60 prime count 12 bits 721 seconds 0.051687293002032675
+guard root 60 prime count 24 bits 1441 seconds 0.09668848199362401
+guard root 60 prime count 36 bits 2161 seconds 0.1664480859908508
+guard root 60 prime count 48 bits 2881 seconds 0.24310082900046837
+guard root 60 prime count 60 bits 3601 seconds 0.31947850598953664
+guard root 60 prime count 72 bits 4321 seconds 0.47696666199772153
+guard root 60 prime count 84 bits 5041 seconds 0.6854565660032677
+guard root 60 prime count 96 bits 5761 seconds 0.8568256400030805
+guard root 60 prime count 108 bits 6481 seconds 1.041171785996994
+  candidate rational max heights 3086 2936
+checked exact guard root 60 108 1.322063736995915
+left q4 exact repeated guard root 60 removed 2 whole unit at 23 16 13
+left q4 degree54 exact K0 guard, whole simple width (29, 23, 6)
+left q4 degree673 terminal actual left-measured P projectivity ('first pool mismatch', 15, [25, 15], [31, 35])
+all original-left q4 degree losses excluded
+seconds 47.843

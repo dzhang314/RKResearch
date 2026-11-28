@@ -1,0 +1,3 @@
+rational early charts: 5412
+ordered next-two actual positions excluded by full-rank top-line determinant: 64944
+remaining rational charts with those first five positions: 0

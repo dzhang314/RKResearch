@@ -33,3 +33,5 @@ python3 -B ai-generated/research/dirk12-boole-twelve-scalar-one-release/one_rele
 ~~~
 
 An optional second path writes the canonical rational survivor list. The output records its hash without publishing a generated list of several thousand cases. The underlying cleared second-row factor has a portable [Lean check](../../lean/RKCert/ReviewedNative/DIRK12BooleElevenReverseCore.lean); the one-clock census is exact rational arithmetic.
+
+[The two top pairings also rule out a rational continuation](TOP-LINE.md) for the same fixed-first-three family, without imposing factorial payment.

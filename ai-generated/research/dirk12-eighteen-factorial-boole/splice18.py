@@ -63,6 +63,15 @@ for n,T in F.items():
             g=q+[-f]
             assert all(not ev(g,c[j]) for j in (0,*copy))
             B.append(g)
+basis={}
+for profile in B:
+    v=profile[:]
+    for j,pivot in sorted(basis.items()):
+        if v[j]:v=[x-v[j]*y for x,y in zip(v,pivot,strict=True)]
+    q=next((j for j,x in enumerate(v) if x),None)
+    if q is not None:basis[q]=[x/v[q] for x in v]
+assert len(B)==48 and len(basis)==3
+print('All 48 size-seven rooted profiles span the three-dimensional copy band',flush=True)
 print('True Boole/Jacobi-free old decoder: all 85 actual rooted vectors and exact 3 copy rows pass',flush=True)
 
 x=weights(rev['x']); w=weights(rev['w']); w0=Q(rev['w0']); K=Bmat(rev['K']); dl=weights(rev['delta']); y=[1-q for q in x]

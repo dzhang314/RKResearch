@@ -1,0 +1,8 @@
+Exact grade-five interpolation at first ghost: (r+1)^2/[2(r+2)(5r+6)].
+Exact pre-fourth primitive/Hankel exclusion and degree55 clock projection: z^13 J4^3 D30, unique live r ratio
+F103: clock gate Psi(q)-(q-1) is a unit for both old, pivot, both complementary and the two endpoint roles
+F103: pure diagonal primitive unit for either complementary weighted clock
+F103: post-ghost pure zero-diagonal gate excludes either complementary weight
+F107: clock gate Psi(q)-(q-1) is a unit for both old, pivot, both complementary and the two endpoint roles
+F107: pure diagonal primitive unit for either complementary weighted clock
+F107: post-ghost pure zero-diagonal gate excludes either complementary weight

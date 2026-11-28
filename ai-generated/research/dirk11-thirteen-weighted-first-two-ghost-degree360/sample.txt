@@ -1,0 +1,9 @@
+0.043 ('ordinary hull', (0, 0), (0, 0))
+0.628 ('all six deflated old-alias complementary minors ready', (0, 0))
+0.754 ('genuine second-clock homogeneous quadratic ready', (0, 0))
+0.839 ('relative genuine first/second cubic/quadratic resultant', (0, 0))
+0.841 ('inner resultant norm p degrees', (0, 0))
+0.842 ('absolute contact projection process raw degrees', (0, 0))
+0.842 ('absolute contact projection reduced degrees', (0, 0))
+nonzero True
+sample residue 681 1

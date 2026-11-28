@@ -1,0 +1,11 @@
+0.044 ('ordinary hull', (0, 0), (8, 9))
+0.929 ('all six deflated old-alias complementary minors ready', (46, 52))
+2.57 ('genuine second-clock homogeneous quadratic ready', (132, 154))
+23.111 ('relative genuine first/second cubic/quadratic resultant', (506, 586))
+28.79 ('inner resultant norm p degrees', (685, 931))
+32.413 ('absolute contact projection process raw degrees', (2100, 3084))
+32.438 ('absolute contact projection reduced degrees', (2100, 3084))
+nonzero True
+physical squarefree degree 618
+physical 618 [(30, 1), (60, 1), (168, 1), (360, 1)]
+physical coefficients SHA256: cca80e9c7f47c2772b9bee4432710ce18ea4b6befaf41d07d8f8d31c849411a6

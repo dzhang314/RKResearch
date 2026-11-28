@@ -1,0 +1,18 @@
+try 30 103 [100, 1]
+raw contact rank 10 on the whole 12-coordinate algebra at place 103 [100, 1]
+exact guard norm in ordinary quartic computed 30
+exact characteristic-zero distinct a support degree 2 for H
+closed by exact guard support and modular rank upper-bound on contact kernel 30
+try 60 107 [85, 1]
+raw contact rank 11 on the whole 12-coordinate algebra at place 107 [85, 1]
+exact guard norm in ordinary quartic computed 60
+exact characteristic-zero distinct a support degree 1 for b*
+closed by exact guard support and modular rank upper-bound on contact kernel 60
+try 168 103 [24, 1]
+degree 168 place 103 [24, 1] row minors (0, 1, 2) (0, 1) (0, 1)
+a,p,r,s,remaining Gamma root = 42 44 44 6 6 second mark 77 K3 affine 28 Γ(a) 58 actual K(XV) second residual 69
+excluded by true H1 168
+try 360 109 [66, 1]
+degree 360 place 109 [66, 1] row minors (0, 1, 2) (0, 1) (0, 1)
+a,p,r,s,remaining Gamma root = 96 61 54 16 42 second mark 0 K3 affine 0 Γ(a) 91 actual K(XV) second residual 0
+exact recovery verified; no exclusion claimed 360

@@ -1,0 +1,4 @@
+exact padded samples 2124
+exact reconstructed degree 1961
+exact monic degree1961 and complete factorization checked
+all actual silent-eighth exact branches excluded {(3, 1): 1, (3, 2): 1, (4, 12): 2, (12, 2): 3, (12, 6): 4, (30, 2): 1, (30, 4): 2, (42, 2): 5, (144, 4): 3, (572, 1): 1}

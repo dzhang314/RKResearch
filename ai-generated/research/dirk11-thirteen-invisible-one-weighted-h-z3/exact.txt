@@ -1,0 +1,2 @@
+Exact Vandermonde gh read, pair cancellation, primitive square, and all k=1,2,3 G-mask coefficients
+Exact z=3 charged sigma footprints: equal-h pair (off/interior), or three distinct weighted h at live interior

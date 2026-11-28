@@ -1,0 +1,5 @@
+8d12a689eb680c9f336fd33cbf4571617b7c7b460926595238a371b15dac2dd3  ai-generated/research/dirk11-thirteen-invisible-one-weighted-h-z3/README.md
+a9a8c2699ee61d2197035b984b311c5077b799433e0995f0fc4a6f0cdaaa0d00  ai-generated/research/dirk11-thirteen-invisible-one-weighted-h-z3/verify.py
+e525cc2f02c463d530f6b8d73c49443df963ebf7eaf2847c2726e2886f737f6e  ai-generated/research/dirk11-thirteen-invisible-one-weighted-h-z3/exact.txt
+be74f3bd47393becf75441853d8fb65aa6f4c9b159500296455bad070565a2ab  ai-generated/research/dirk11-thirteen-invisible-one-weighted-h-z3/lean-versions.txt
+54ddd3578bfb250941bf320cb69b928cc039329af31b8838d2128842fc2529d7  ai-generated/lean/RKCert/ReviewedNative/DIRK11OneWeightedMask.lean

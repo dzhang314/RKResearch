@@ -1,0 +1,9 @@
+'RKCert.ReviewedNative.SDIRK8QuadraticReverseThreeHeadPencilScalar.cofactorRowLinearization' depends on axioms: [propext]
+'RKCert.ReviewedNative.SDIRK8QuadraticReverseThreeHeadPencilScalar.derivativeAtPaidPeg' depends on axioms: [propext,
+ Quot.sound]
+'RKCert.ReviewedNative.SDIRK8QuadraticReverseThreeHeadPencilScalar.terminalLinearShape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.ReviewedNative.SDIRK8QuadraticReverseThreeHeadPencilScalar.totalSlopeLoss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

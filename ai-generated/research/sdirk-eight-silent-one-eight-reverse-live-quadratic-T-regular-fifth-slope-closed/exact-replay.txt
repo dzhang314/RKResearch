@@ -1,0 +1,35 @@
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+star actual D=0 impossible: R_A,R_tau gcd 1 J y,s degrees (1, 1) cross remainder (-1, -1)
+star linearized shape-pencil entries gamma,z,s [[(7, 1, 5), (6, 1, 5), (5, 1, 5)], [(7, 1, 5), (6, 1, 5), (5, 1, 5)], [(19, 1, 13), (18, 1, 13), (17, 1, 13)]] cross-products [(11, 2, 10), (12, 2, 10), (13, 2, 10)] det (30, 3, 23)
+star fourth linear row full bidegrees [(18, 2, 13), (17, 2, 13), (16, 2, 13)]
+star 3x3 minor raw (30, 3, 23) true factors [4, 2, 2, 1, 1, 1, 1, 1, 1, 0, 0] deflated (20, 3, 17)
+star 3x3 minor raw (29, 4, 23) true factors [4, 1, 1, 1, 1, 0, 0, 1, 0, 0, 0] deflated (22, 4, 20)
+star 3x3 minor raw (41, 4, 31) true factors [7, 3, 3, 2, 2, 0, 0, 2, 0, 0, 0] deflated (28, 4, 23)
+star 3x3 minor raw (41, 4, 31) true factors [7, 3, 3, 1, 1, 1, 1, 1, 1, 0, 0] deflated (28, 4, 23)
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+arithmetic actual D=0 impossible: R_A,R_tau gcd 1 J y,s degrees (3, 1) cross remainder (1, 1)
+arithmetic actual J=0 forces y 4*t - s + 6 and fixed s degree 3 exact s gate -8/7*t*s^3 + 55/7*t*s^2 - 104/7*t*s + 19/7*t + 3/14*s^3 + 12/7*s^2 - 157/14*s + 59/7
+arithmetic linearized shape-pencil entries gamma,z,s [[(7, 1, 5), (6, 1, 5), (5, 1, 5)], [(7, 1, 5), (6, 1, 5), (5, 1, 5)], [(19, 1, 13), (18, 1, 13), (17, 1, 13)]] cross-products [(11, 2, 10), (12, 2, 10), (13, 2, 10)] det (30, 3, 23)
+arithmetic fourth linear row full bidegrees [(18, 2, 13), (17, 2, 13), (16, 2, 13)]
+arithmetic 3x3 minor raw (30, 3, 23) true factors [4, 2, 2, 1, 1, 1, 1, 1, 1, 0, 0] deflated (20, 3, 17)
+arithmetic 3x3 minor raw (29, 4, 23) true factors [4, 1, 1, 1, 1, 0, 0, 1, 0, 0, 0] deflated (22, 4, 20)
+arithmetic 3x3 minor raw (41, 4, 31) true factors [7, 3, 3, 2, 2, 0, 0, 2, 0, 0, 0] deflated (28, 4, 23)
+arithmetic 3x3 minor raw (41, 4, 31) true factors [7, 3, 3, 1, 1, 1, 1, 1, 1, 0, 0] deflated (28, 4, 23)
+exact star total slope-loss s-n/d γ 54*x^4 + (-33)*x^3 + 117/14*x^2 + (-15/14)*x + 17/280 30*x^4 + (-15)*x^3 + 45/14*x^2 + (-5/14)*x + 1/56 gamma degree 16 factors [(12, 1, '4741632000*x^12 + (-16595712000)*x^11 + 16130016000*x^10 + (-8812944000)*x^9 + 3303417600*x^8 + (-912794400)*x^7 + 190510800*x^6 + (-30205800)*x^5 + 3616560*x^4 + (-320520)*x^3 + 20170*x^2 + (-825)*x + 17'), (4, 1, '1680*x^4 + (-840)*x^3 + 180*x^2 + (-20)*x + 1')]
+star fifth slope loss 1031 279 316 gamma degree/multiplicity 1 1 ratio degrees [3, 4, 4, 4] gcd 1
+star fifth slope loss 1031 279 316 gamma degree/multiplicity 1 1 ratio degrees [3, 4, 4, 4] gcd 1
+star fifth slope loss 1031 279 316 gamma degree/multiplicity 4 1 ratio degrees [3, 4, 4, 4] gcd 1
+star fifth slope loss 1031 279 316 gamma degree/multiplicity 6 1 ratio degrees [3, 4, 4, 4] gcd 1
+arithmetic both-slope loss: exact s degree 3 four gamma degrees [4, 4, 4, 4]
+1031 279 full s factor 1 1 gamma degrees [4, 4, 4, 4] gcd 1
+1031 279 full s factor 1 1 gamma degrees [4, 4, 4, 4] gcd 1
+1031 279 full s factor 1 1 gamma degrees [4, 4, 4, 4] gcd 1
+exact star total slope-loss s-n/d γ 54*x^4 + (-33)*x^3 + 117/14*x^2 + (-15/14)*x + 17/280 30*x^4 + (-15)*x^3 + 45/14*x^2 + (-5/14)*x + 1/56 gamma degree 16 factors [(12, 1, '4741632000*x^12 + (-16595712000)*x^11 + 16130016000*x^10 + (-8812944000)*x^9 + 3303417600*x^8 + (-912794400)*x^7 + 190510800*x^6 + (-30205800)*x^5 + 3616560*x^4 + (-320520)*x^3 + 20170*x^2 + (-825)*x + 17'), (4, 1, '1680*x^4 + (-840)*x^3 + 180*x^2 + (-20)*x + 1')]
+star fifth slope loss 1031 752 316 gamma degree/multiplicity 1 1 ratio degrees [3, 4, 4, 4] gcd 1
+star fifth slope loss 1031 752 316 gamma degree/multiplicity 1 1 ratio degrees [3, 4, 4, 4] gcd 1
+star fifth slope loss 1031 752 316 gamma degree/multiplicity 4 1 ratio degrees [3, 4, 4, 4] gcd 1
+star fifth slope loss 1031 752 316 gamma degree/multiplicity 6 1 ratio degrees [3, 4, 4, 4] gcd 1
+1031 752 full s factor 1 1 gamma degrees [4, 4, 4, 4] gcd 1
+1031 752 full s factor 1 1 gamma degrees [4, 4, 4, 4] gcd 1
+1031 752 full s factor 1 1 gamma degrees [4, 4, 4, 4] gcd 1
+Both front head pivots and total fifth slope losses excluded, full replay seconds 127.61371519499517

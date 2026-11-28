@@ -1,0 +1,16 @@
+8af84e977df6e141614025d7b7f4be2ee5599340a6580fad78ddfd3f08744245  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-regular-fifth-slope-closed/arith_slope_loss.py
+33d0d496422543f4b5a1bdf47d5174cb38e6cc633e9be15f83df0fe4b6ecd146  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-regular-fifth-slope-closed/base_model.py
+49f0afd003dfc90589b6b1665584447d2e548ba0a542583366e41e6310e1ebe3  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-regular-fifth-slope-closed/check_regular.py
+e0800ab7e9061946f6a112d96b502fcf8be14e8fb93c81da252ef3e736fa340b  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-regular-fifth-slope-closed/fifth_graph.py
+cb439336a9102c4cb5884ca4b787b04fef85cef1a146990b8a8c5b522e7dcc61  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-regular-fifth-slope-closed/four_linear.py
+3ed93eaa5aea9a9765d06aeb36c4e1ef79e6d15380b29b817915fe3ee9bc7056  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-regular-fifth-slope-closed/residue_tools.py
+9e0a6c2bc6a8a77708eaa6b0acb952a84e4ea04aacbd3e86409017634d8f558b  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-regular-fifth-slope-closed/star_slope_local.py
+86b620e709f822b7750e5640a021dcfbc6d6ff370d6042f2791ffb3e56ca2e53  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-regular-fifth-slope-closed/star_slope_loss.py
+b37843bca3e537b756d5dbbffa96d51574565c102fc6db0066df104fa167b8ad  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-regular-fifth-slope-closed/threehead.py
+39f1742308206462c467a2cb841d8960123267bd008343865bedbde635f39f12  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-regular-fifth-slope-closed/README.md
+b9dd2acbd967f3d4ebeb208b8cde3d8b2f42a14101bfe0ed8505d3e6ad5815d2  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-regular-fifth-slope-closed/exact-replay.txt
+2e3e23e3685101b195354b9eb301c6e2c2ad047c5416364b9ee62969831e86cb  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-regular-fifth-slope-closed/lean-4.36.0-replay.txt
+ea99e760afb57a1ccc0a71d93bd54181c6d7dcfb75d45194ec2011f0b9811452  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-regular-fifth-slope-closed/root-exact-replay.txt
+9fdd73703b8d0244e1ccbb2fd10044ec3c006fe70b0e67bff1393bf651b75343  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-regular-fifth-slope-closed/root-portable.txt
+f1b1d752464039230da561023da6e44cf3e860f5b7600e8055062f18f320ab27  ai-generated/lean/RKCert/ReviewedNative/SDIRK8QuadraticReverseThreeHeadPencilCore.lean
+cfb62baf7294cb5a7371915fdbdaae70d3b531145319a0918b7c491eadcb7fe4  ai-generated/lean/RKCert/ReviewedNative/SDIRK8QuadraticReverseThreeHeadPencilScalar.lean

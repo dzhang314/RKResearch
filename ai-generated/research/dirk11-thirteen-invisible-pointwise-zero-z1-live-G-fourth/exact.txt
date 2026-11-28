@@ -1,0 +1,4 @@
+Degree-56 resultant with live irreducible degree-24 clock and all exact placements at 103.
+Two ghosts after b before a: exact quadratics, with the same-number factor removed, are incompatible.
+One ghost after b, then a: the actual two pure quadratics are incompatible.
+Fifth immediately after b, then arbitrary ghost: the degree-four and degree-five rows are incompatible.

@@ -1,0 +1,82 @@
+head determinant raw (68, 0, 0)
+raw rows entry degrees gamma,z [[(8, 1), (7, 1), (6, 1)], [(17, 1), (16, 1), (15, 1)], [(16, 1), (15, 1), (14, 1)], [(79, 2), (78, 2), (77, 2)], [(79, 2), (78, 2), (77, 2)], [(80, 2), (79, 2), (78, 2)]]
+HV defl gamma,d2 (0, 8) (36, 0, 0)
+common row 3 d2 8
+common row 4 d2 8
+common row 5 d2 8
+source minor (0, 1, 2) (38, 2, 2) (25, 2, 2) {'g': 1, 'd2': 2, 'E_x': 2}
+source minor (1, 2, 3) (77, 8, 2) (51, 6, 2) {'g': 2, 'd2': 2, 'D_s': 1, 'E_x': 2, 'Q_x': 1}
+source minor (1, 2, 4) (77, 8, 3) (66, 8, 3) {'g': 1, 'd2': 2, 'E_x': 1}
+source minor (1, 2, 5) (78, 8, 3) (65, 8, 3) {'g': 1, 'd2': 2, 'E_x': 2}
+source minor (0, 1, 3) (69, 7, 3) (64, 7, 3) {'g': 1, 'E_x': 2}
+source minor (0, 1, 4) (69, 7, 3) (64, 7, 3) {'g': 1, 'E_x': 1, 'E_c': 1}
+source minor (0, 1, 5) (70, 7, 4) (65, 7, 4) {'g': 1, 'E_x': 2}
+source minor (0, 3, 4) (99, 12, 4) (57, 6, 4) {'g': 2, 'H_at_s_y': 1, 'E_x': 1, 'E_c': 1}
+raw z-proj (1, 2, 3) (148, 16, 0) elapsed 0.09433087598881684
+kept z-proj (1, 2, 3) (93, 8, 0) {'g': 5, 'H_at_s_y': 1, 'D_s': 1, 'E_x': 1, 'Q_x': 1}
+raw z-proj (1, 2, 4) (201, 22, 0) elapsed 1.3251418919971911
+kept z-proj (1, 2, 4) (116, 10, 0) {'g': 7, 'H_at_s_y': 1, 'D_s': 3, 'E_x': 1, 'E_c': 2, 'Q_x': 1, 'Q_c': 2}
+raw z-proj (1, 2, 5) (199, 22, 0) elapsed 6.632578514996567
+kept z-proj (1, 2, 5) (142, 14, 0) {'g': 7, 'H_at_s_y': 1, 'D_s': 1, 'E_x': 1, 'Q_x': 1}
+raw z-proj (0, 1, 3) (197, 20, 0) elapsed 9.381871380988741
+kept z-proj (0, 1, 3) (125, 10, 0) {'g': 8, 'H_at_s_y': 1, 'D_s': 2, 'E_x': 1, 'E_c': 1, 'Q_x': 2}
+raw z-proj (0, 1, 4) (197, 20, 0) elapsed 12.33225583199237
+kept z-proj (0, 1, 4) (125, 10, 0) {'g': 8, 'H_at_s_y': 1, 'D_s': 2, 'E_x': 1, 'E_c': 1, 'Q_c': 2}
+raw z-proj (0, 1, 5) (222, 22, 0) elapsed 19.410281033997308
+kept z-proj (0, 1, 5) (174, 16, 0) {'g': 8, 'H_at_s_y': 1, 'E_x': 1, 'E_c': 1}
+raw z-proj (0, 3, 4) (206, 20, 0) elapsed 28.87173699599225
+kept z-proj (0, 3, 4) (167, 16, 0) {'g': 11, 'D_s': 2, 'E_x': 1, 'E_c': 1, 'Q_x': 1, 'Q_c': 1}
+exact g guard 12 16 known scale 88 extra threshold 24 pivots [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 2, 4, 5, ('all-zero-at-precision', 1, 9)] total 112
+exact-degree outer then combined residue (1, 2, 3) (1, 2, 4) 1378 1266
+exact-degree outer then combined residue (1, 2, 3) (1, 2, 5) 1766 570
+exact-degree outer then combined residue (1, 2, 3) (0, 1, 4) 1450 438
+exact-degree outer then combined residue (1, 2, 3) (0, 3, 4) 2056 330
+exact-degree outer then combined residue (0, 1, 3) (0, 3, 4) 2710 240
+original exact Dh cross divisor 0 1 0
+original exact Dh cross divisor 0 2 0
+original exact Dh cross divisor 0 3 0
+original exact Dh cross divisor 0 4 0
+original exact Dh cross divisor 0 5 0
+original exact Dh cross divisor 1 2 0
+original exact Dh cross divisor 1 3 0
+original exact Dh cross divisor 1 4 0
+original exact Dh cross divisor 1 5 0
+original exact Dh cross divisor 2 3 0
+original exact Dh cross divisor 2 4 0
+original exact Dh cross divisor 2 5 0
+original exact Dh cross divisor 3 4 0
+original exact Dh cross divisor 3 5 0
+original exact Dh cross divisor 4 5 0
+Dh residue x + 467 theta,z (78, 886) mult (2, 1, 1) rank (1, (0,), (2,)) divided nonzero [] tail polynomial units [True, True, True, True, True, True] z0 first/c expected True True
+Dh residue x + 720 theta,z (895, 646) mult (2, 1, 1) rank (1, (0,), (2,)) divided nonzero [] tail polynomial units [True, True, True, True, True, True] z0 first/c expected True True
+Dh residue x^2 + 195*x + 414 theta,z (868*g + 333, 337*g + 822) mult (2, 1, 1) rank (1, (0,), (2,)) divided nonzero [] tail polynomial units [True, True, True, True, True, True] z0 first/c expected True True
+Dh residue x^2 + 588*x + 806 theta,z (903*g + 184, 725*g + 241) mult (2, 1, 1) rank (1, (0,), (2,)) divided nonzero [] tail polynomial units [True, True, True, True, True, True] z0 first/c expected True True
+Dh residue x^3 + 556*x^2 + 440*x + 642 theta,z (741*g^2 + 124*g + 73, 658*g^2 + 773*g + 920) mult (2, 1, 1) rank (1, (0,), (2,)) divided nonzero [] tail polynomial units [True, True, True, True, True, True] z0 first/c expected True True
+Dh rescaled true linear ranks x + 467 1 mult (2, 1, 1) [2, 3, 3]
+Dh rescaled shape line x + 467 [624, 875, 0, 556] N degree -1 sixth degree 2 derivative 0 nodal remainder degree -1 shape tail units True True
+Dh independent monic rank x + 467 inconsistent
+Dh unit augmented ranks x + 467 monic 3 augmented 4 residue pivots (0, 1, 2) (1, 0, 2) (0, 1, 2, 3)
+Dh rescaled true linear ranks x + 720 1 mult (2, 1, 1) [2, 3, 3]
+Dh rescaled shape line x + 720 [395, 782, 0, 712] N degree -1 sixth degree 2 derivative 0 nodal remainder degree -1 shape tail units True True
+Dh independent monic rank x + 720 inconsistent
+Dh unit augmented ranks x + 720 monic 3 augmented 4 residue pivots (0, 1, 2) (1, 0, 2) (0, 1, 2, 3)
+Dh rescaled true linear ranks x^2 + 195*x + 414 2 mult (2, 1, 1) [2, 3, 3]
+Dh rescaled shape line x^2 + 195*x + 414 [734*g + 386, 436*g + 723, 0, 41*g + 911] N degree -1 sixth degree 2 derivative 0 nodal remainder degree -1 shape tail units True True
+Dh independent monic rank x^2 + 195*x + 414 inconsistent
+Dh unit augmented ranks x^2 + 195*x + 414 monic 3 augmented 4 residue pivots (0, 1, 2) (1, 0, 2) (0, 1, 2, 3)
+Dh rescaled true linear ranks x^2 + 588*x + 806 2 mult (2, 1, 1) [2, 3, 3]
+Dh rescaled shape line x^2 + 588*x + 806 [973*g + 110, 102*g + 782, 0, 782*g + 262] N degree -1 sixth degree 2 derivative 0 nodal remainder degree -1 shape tail units True True
+Dh independent monic rank x^2 + 588*x + 806 inconsistent
+Dh unit augmented ranks x^2 + 588*x + 806 monic 3 augmented 4 residue pivots (0, 1, 2) (1, 0, 2) (0, 1, 2, 3)
+Dh rescaled true linear ranks x^3 + 556*x^2 + 440*x + 642 3 mult (2, 1, 1) [2, 3, 3]
+Dh rescaled shape line x^3 + 556*x^2 + 440*x + 642 [254*g^2 + 888*g + 247, 413*g^2 + 440*g + 307, 0, 563*g^2 + 528*g + 150] N degree -1 sixth degree 2 derivative 0 nodal remainder degree -1 shape tail units True True
+Dh independent monic rank x^3 + 556*x^2 + 440*x + 642 inconsistent
+Dh unit augmented ranks x^3 + 556*x^2 + 440*x + 642 monic 3 augmented 4 residue pivots (0, 1, 2) (1, 0, 2) (0, 1, 2, 3)
+Dh rescaling census {'excluded monic linear recovery': 5}
+BEGIN LEAN DH VECTORS
+  ⟨[467, 1], [[[159], [0], [942]], [[0], [159], [894]], [[509], [485], [936]]], [[[407], [103], [380], [473]], [[450], [636], [254], [630]], [[398], [824], [348], [224]], [[326], [77], [258], [766]]]⟩,
+  ⟨[720, 1], [[[498], [0], [322]], [[0], [498], [845]], [[266], [402], [675]]], [[[248], [491], [299], [522]], [[89], [975], [763], [655]], [[525], [253], [407], [776]], [[585], [74], [301], [552]]]⟩,
+  ⟨[414, 195, 1], [[[758, 59], [0, 0], [103, 198]], [[0, 0], [758, 59], [129, 604]], [[455, 339], [916, 486], [416, 290]]], [[[248, 174], [157, 203], [953, 400], [898, 350]], [[428, 99], [772, 481], [684, 843], [824, 92]], [[540, 402], [95, 319], [584, 45], [668, 390]], [[423, 377], [405, 873], [859, 238], [949, 752]]]⟩,
+  ⟨[806, 588, 1], [[[905, 937], [0, 0], [645, 777]], [[0, 0], [905, 937], [463, 637]], [[140, 915], [916, 972], [570, 474]]], [[[780, 313], [524, 69], [792, 80], [670, 162]], [[125, 596], [318, 724], [960, 192], [455, 97]], [[1, 624], [972, 467], [785, 150], [1, 581]], [[509, 817], [900, 623], [498, 926], [145, 372]]]⟩,
+  ⟨[642, 440, 556, 1], [[[232, 80, 942], [0, 0, 0], [369, 512, 32]], [[0, 0, 0], [232, 80, 942], [933, 591, 827]], [[632, 526, 549], [224, 139, 447], [428, 300, 562]]], [[[192, 451, 110], [244, 434, 268], [434, 415, 842], [210, 833, 465]], [[198, 557, 674], [741, 646, 357], [257, 384, 538], [401, 665, 21]], [[761, 41, 148], [687, 447, 765], [696, 369, 430], [25, 269, 83]], [[673, 71, 80], [309, 443, 253], [425, 537, 349], [639, 93, 965]]]⟩,
+END LEAN DH VECTORS

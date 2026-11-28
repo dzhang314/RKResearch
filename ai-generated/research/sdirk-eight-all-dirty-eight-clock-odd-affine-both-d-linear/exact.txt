@@ -1,0 +1,5 @@
+same law False odd / trace 10 13 gcd 0
+same law True odd / trace 4 7 gcd 0
+mixed guarded projection 17
+mixed fiber 17 fourth gcd 0
+mixed retained fourth gcd 0

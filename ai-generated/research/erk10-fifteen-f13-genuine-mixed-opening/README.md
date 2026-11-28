@@ -99,7 +99,7 @@ If \(\boldsymbol\delta\) were constant on every label, both it and \(C\boldsymbo
                      \boldsymbol\delta^Tv=0\}.
 \end{aligned}
 \]
-Both formulas follow by containment and dimension. Running the chronological determinant with the new seven-label cofactors leaves survivors. No order-ten lower bound for this leaking branch is claimed.
+Both formulas follow by containment and dimension. Running the chronological determinant with the new seven-label cofactors leaves survivors. The separate [causal projection and terminal argument](../erk10-fifteen-f13-mixed-projected-terminal/README.md) excludes this leaking branch.
 
 ## Reproduction and native scope
 

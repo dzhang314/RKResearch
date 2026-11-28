@@ -1,0 +1,4 @@
+rational numerator and denominator degrees: 19 17
+leading coefficients: 745834505986640990506702272190633/69769945165302886037874278400000000 -198980625551459785121/205465574595231869829120000
+prime 23 Euclidean degree sequence [19, 17, 16, 15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0, -1]
+prime 31 Euclidean degree sequence [19, 17, 16, 15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 1, 0, -1]

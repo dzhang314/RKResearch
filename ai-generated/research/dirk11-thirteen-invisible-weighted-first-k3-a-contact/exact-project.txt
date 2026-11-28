@@ -1,0 +1,11 @@
+0.047 ('ordinary hull', (0, 0), (8, 9))
+2.738 ('necessary contact cubic coefficients ready', (452, 468))
+227.825 ('relative homogeneous contact resultant degrees', (2057, 2133))
+262.513 ('inner resultant norm p degrees', (6294, 6534))
+321.425 ('absolute contact projection process raw degrees', (25218, 26190))
+375.808 ('absolute contact projection reduced degrees', (2052, 3024))
+nonzero True
+physical squarefree degree 702
+physical 702 [(30, 1), (60, 1), (612, 1)]
+physical coefficients SHA256: eac76537b36c14bca0b03e1a251f5c3da6841476970819fed19b24d4b6e30e1e
+Independent exact positive primitive normalization: 331076 bytes, SHA256 39de91777efd5da696688fa4b58d87e7c237a3782e3e6902aad5cc5081b3e4f5

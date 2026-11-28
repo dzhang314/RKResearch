@@ -1,0 +1,8 @@
+0.123 ('ordinary hull', (0, 0), (0, 0))
+0.905 ('terminal contact complementary minors ready', (0, 0))
+1.104 ('relative homogeneous contact resultant degrees', (0, 0))
+1.111 ('inner resultant norm p degrees', (0, 0))
+1.112 ('absolute contact projection process raw degrees', (0, 0))
+1.112 ('absolute contact projection reduced degrees', (0, 0))
+nonzero True
+sample residue 889 1

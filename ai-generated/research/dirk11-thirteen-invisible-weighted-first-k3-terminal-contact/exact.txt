@@ -1,0 +1,10 @@
+0.068 ('ordinary hull', (0, 0), (8, 9))
+1.723 ('terminal contact complementary minors ready', (296, 306))
+74.649 ('relative homogeneous contact resultant degrees', (1408, 1458))
+85.731 ('inner resultant norm p degrees', (4347, 4509))
+108.332 ('absolute contact projection process raw degrees', (17430, 18090))
+128.948 ('absolute contact projection reduced degrees', (1308, 1968))
+nonzero True
+physical squarefree degree 450
+physical 450 [(30, 1), (60, 1), (360, 1)]
+physical coefficients SHA256: 1fa75eb4a757d5e2a44d60a4df96ffa203f2ffc9f980364b6c0c01d3b1ce7a09

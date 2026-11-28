@@ -1,0 +1,9 @@
+try 30 103 [100, 1]
+raw contact rank 10 on the whole 12-coordinate algebra at place 103 [100, 1]
+exact guard norm in ordinary quartic computed 30
+exact characteristic-zero distinct a support degree 2 for H
+closed by exact guard support and modular rank upper-bound on contact kernel 30
+try 372 103 [37, 1]
+degree 372 place 103 [37, 1] row minors (0, 1, 2) (0, 1) (0, 1)
+a,p,r = 57 45 25 other ghost 20 actual s=1 or s=other, residues [('96', '82'), ('39', '66')]
+closed by full factor 372 True

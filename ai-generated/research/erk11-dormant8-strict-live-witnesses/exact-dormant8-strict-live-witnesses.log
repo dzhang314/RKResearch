@@ -1,0 +1,7 @@
+cofactor bidegrees [(29, 25), (29, 25), (29, 25), (29, 25), (29, 25)] three proportional shapes exact; two independent finite rank masks [(21, 18), (11, 10), (29, 25), (29, 24)]
+cofactor-live endpoint restrictions (19, 16) (18, 17)
+whole degree-preserving irreducibility modulus 23 (98, 84)
+both-content-live witness (37, 30, 10) ports [3, 7] ordinary [0, 35] jacobians [16, 15] forward/reverse 21 3 true forward/reverse data [0, 0, 28, 7, 21, 34, 34, 22, 10, 9, 9, 7, 17, 0] [3, 27, 8, 11, 13, 26, 32, 35, 11, 0, 0]
+both-content-live witness (29, 10, 14) ports [20, 14] ordinary [13, 0] jacobians [27, 1] forward/reverse 21 4 true forward/reverse data [0, 0, 24, 3, 21, 14, 18, 21, 16, 17, 28, 26, 14, 0] [4, 6, 15, 11, 19, 21, 22, 15, 25, 0, 0]
+both-content-live witness (47, 39, 22) ports [34, 25] ordinary [0, 0] jacobians [33, 37] forward/reverse 38 3 true forward/reverse data [0, 0, 26, 35, 38, 30, 23, 32, 11, 19, 8, 26, 16, 1] [3, 15, 30, 46, 24, 43, 9, 18, 19, 0, 0]
+strict-live ordinary witness replay; seconds 4.466

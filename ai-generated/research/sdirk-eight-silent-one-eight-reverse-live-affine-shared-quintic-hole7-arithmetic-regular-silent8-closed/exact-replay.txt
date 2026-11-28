@@ -1,0 +1,14 @@
+padded gamma cap 1395 certified twice-height bits 5739
+certified exact and reduced gamma degree 1365 with nonzero constant; 95 split primes, fingerprint e4f8a5ee9670b7e7851e47dc195b23e75b433bc2e0823b82b5f96cbf68554695 elapsed 8.184
+exact r leading degrees in gamma 59 5 gcd 3
+lc common 12/7*t*gamma^2 - 7/5*t*gamma + 37/140*t + gamma^3 - 10/7*gamma^2 + gamma - 157/840
+reduced multiplicities against nb and leading gcd 72 3
+exact gamma degree1365 = true n_beta^(18) degree72 + retained leading locus3 + regular1290
+actual fifth field degree 1 signed determinant zero? False literal sixth signed/terminal zero flags [False, False, False, False]
+actual fifth field degree 2 signed determinant zero? False literal sixth signed/terminal zero flags [False, False, False, False]
+actual fifth field degree 7 signed determinant zero? False literal sixth signed/terminal zero flags [False, False, False, False]
+actual fifth field degree 34 signed determinant zero? False literal sixth signed/terminal zero flags [False, False, False, False]
+actual fifth field degree 47 signed determinant zero? False literal sixth signed/terminal zero flags [False, False, False, False]
+actual fifth field degree 821 signed determinant zero? False literal sixth signed/terminal zero flags [False, False, False, False]
+all complete fields: exact leading loss 2; no actual fifth 16; full affine actual sixth and signed contradiction 6
+Regular arithmetic actual seventh, actual silent eighth excluded (12.726s).

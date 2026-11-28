@@ -1,0 +1,18 @@
+verified reusable guarded head fingerprint 6f98464b9fd52d531c28306c4bdd2604005daaca37ad926dc25847420ee7ba60
+exact degree-12 Gauss locator divides Res_r(S0,L4) and occurs exactly squared; degree3697 complement has full coprime reduction
+physical w determinant (r,g,s)=(24,47,12) after n_alpha; affine exact remainder (1, 57, 124, 1, 0) (15, 1) (1, 54, 106, 1, 0)
+guarded star eighth S-projection bidegree (81,159)
+full gamma degrees 3721/12/3697; star rear auxiliary projections 9033/11696; exact Gauss partition plus 144
+test actual star eighth field degree 1 w determinant zero? False
+test actual star eighth field degree 1 w determinant zero? False
+test actual star eighth field degree 2 w determinant zero? False
+test actual star eighth field degree 2 w determinant zero? False
+test actual star eighth field degree 2 w determinant zero? False
+test actual star eighth field degree 2 w determinant zero? False
+test actual star eighth field degree 4 w determinant zero? False
+test actual star eighth field degree 4 w determinant zero? False
+test actual star eighth field degree 14 w determinant zero? False
+test actual star eighth field degree 38 w determinant zero? False
+test actual star eighth field degree 74 w determinant zero? False
+complete star fibers {('exact Gauss guard', 6): 2, ('actual fifth and star signed', 1): 2, ('actual fifth and star signed', 2): 4, ('actual fifth and star signed', 4): 2, ('actual fifth and star signed', 14): 1, ('actual fifth and star signed', 38): 1, ('actual fifth and star signed', 74): 1}
+ordinary star eighth excluded for every actual silence placement in the regular arithmetic-front actual sixth hole

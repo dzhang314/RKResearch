@@ -1,0 +1,129 @@
+start A A2 pcenter
+literal mode impossible [('forward_clocks', 4), ('required_graph', 0)]
+start A A2 qcenter
+projection profile [22, 38, 64] u factors []
+start A A2 rcenter
+literal mode impossible [('rear_S_clocks', 0)]
+start A A2 pq
+projection profile [22, 44, 68] u factors []
+start A A2 pr
+projection profile [28, 84, 84] u factors [(4, 1), (8, 1), (1, 8), (1, 8)]
+u field 4 1 joint gcd 1 remaining 0 guards [('base', 0, 0)]
+u field 8 1 joint gcd 1 remaining 0 guards [('forward_legendre', 0, 0)]
+u field 1 8 joint gcd 2 remaining 0 guards [('base', 1, 0)]
+u field 1 8 joint gcd 2 remaining 0 guards [('base', 1, 0)]
+start A A2 qr
+projection profile [48, 120, 144] u factors [(8, 1), (1, 8), (1, 8)]
+u field 8 1 joint gcd 1 remaining 0 guards [('forward_legendre', 0, 0)]
+u field 1 8 joint gcd 2 remaining 0 guards [('base', 1, 0)]
+u field 1 8 joint gcd 2 remaining 0 guards [('base', 1, 0)]
+start A A3 pcenter
+literal mode impossible [('forward_clocks', 4), ('required_graph', 0)]
+start A A3 qcenter
+projection profile [10, 44, 66] u factors []
+start A A3 rcenter
+projection profile [44, 132, 156] u factors [(8, 1), (4, 2), (1, 8), (1, 8)]
+u field 8 1 joint gcd 1 remaining 0 guards [('forward_legendre', 0, 0)]
+u field 4 2 joint gcd 1 remaining 0 guards [('base', 0, 0)]
+u field 1 8 joint gcd 2 remaining 0 guards [('base', 1, 0)]
+u field 1 8 joint gcd 2 remaining 0 guards [('base', 1, 0)]
+start A A3 pq
+projection profile [6, 44, 68] u factors []
+start A A3 pr
+projection profile [36, 128, 152] u factors [(8, 1), (1, 8), (1, 8)]
+u field 8 1 joint gcd 1 remaining 0 guards [('forward_legendre', 0, 0)]
+u field 1 8 joint gcd 2 remaining 0 guards [('base', 1, 0)]
+u field 1 8 joint gcd 2 remaining 0 guards [('base', 1, 0)]
+start A A3 qr
+projection profile [28, 80, 80] u factors [(4, 1), (8, 1), (1, 8), (1, 8)]
+u field 4 1 joint gcd 1 remaining 0 guards [('base', 0, 0)]
+u field 8 1 joint gcd 1 remaining 0 guards [('forward_legendre', 0, 0)]
+u field 1 8 joint gcd 2 remaining 0 guards [('base', 1, 0)]
+u field 1 8 joint gcd 2 remaining 0 guards [('base', 1, 0)]
+start A S pcenter
+literal mode impossible [('forward_clocks', 4), ('required_graph', 0)]
+start A S qcenter
+projection profile [14, 38, 44] u factors []
+start A S rcenter
+projection profile [44, 132, 132] u factors [(4, 1), (8, 1), (1, 8), (1, 8)]
+u field 4 1 joint gcd 1 remaining 0 guards [('base', 0, 0)]
+u field 8 1 joint gcd 1 remaining 0 guards [('forward_legendre', 0, 0)]
+u field 1 8 joint gcd 2 remaining 0 guards [('base', 1, 0)]
+u field 1 8 joint gcd 2 remaining 0 guards [('base', 1, 0)]
+start A S pq
+projection profile [14, 44, 44] u factors []
+start A S pr
+projection profile [36, 84, 120] u factors [(8, 1), (1, 8), (1, 8)]
+u field 8 1 joint gcd 1 remaining 0 guards [('forward_legendre', 0, 0)]
+u field 1 8 joint gcd 2 remaining 0 guards [('base', 1, 0)]
+u field 1 8 joint gcd 2 remaining 0 guards [('base', 1, 0)]
+start A S qr
+projection profile [36, 120, 120] u factors [(8, 1), (1, 8), (1, 8)]
+u field 8 1 joint gcd 1 remaining 0 guards [('forward_legendre', 0, 0)]
+u field 1 8 joint gcd 2 remaining 0 guards [('base', 1, 0)]
+u field 1 8 joint gcd 2 remaining 0 guards [('base', 1, 0)]
+start S A2 pcenter
+projection profile [24, 22, 58] u factors []
+start S A2 qcenter
+projection profile [24, 22, 58] u factors []
+start S A2 rcenter
+literal mode impossible [('rear_S_clocks', 0)]
+start S A2 pq
+projection profile [10, 10, 24] u factors []
+start S A2 pr
+projection profile [48, 60, 120] u factors [(8, 1), (1, 8), (1, 8)]
+u field 8 1 joint gcd 1 remaining 0 guards [('forward_legendre', 0, 0)]
+u field 1 8 joint gcd 2 remaining 0 guards [('base', 1, 0)]
+u field 1 8 joint gcd 2 remaining 0 guards [('base', 1, 0)]
+start S A2 qr
+projection profile [48, 60, 120] u factors [(8, 1), (1, 8), (1, 8)]
+u field 8 1 joint gcd 1 remaining 0 guards [('forward_legendre', 0, 0)]
+u field 1 8 joint gcd 2 remaining 0 guards [('base', 1, 0)]
+u field 1 8 joint gcd 2 remaining 0 guards [('base', 1, 0)]
+start S A3 pcenter
+projection profile [10, 34, 56] u factors []
+start S A3 qcenter
+projection profile [10, 34, 56] u factors []
+start S A3 rcenter
+projection profile [36, 104, 128] u factors [(8, 1), (4, 2), (1, 8), (1, 8)]
+u field 8 1 joint gcd 1 remaining 0 guards [('forward_legendre', 0, 0)]
+u field 4 2 joint gcd 1 remaining 0 guards [('base', 0, 0)]
+u field 1 8 joint gcd 2 remaining 0 guards [('base', 1, 0)]
+u field 1 8 joint gcd 2 remaining 0 guards [('base', 1, 0)]
+start S A3 pq
+projection profile [2, 10, 24] u factors []
+start S A3 pr
+projection profile [36, 104, 128] u factors [(8, 1), (1, 8), (1, 8)]
+u field 8 1 joint gcd 1 remaining 0 guards [('forward_legendre', 0, 0)]
+u field 1 8 joint gcd 2 remaining 0 guards [('base', 1, 0)]
+u field 1 8 joint gcd 2 remaining 0 guards [('base', 1, 0)]
+start S A3 qr
+projection profile [36, 104, 128] u factors [(8, 1), (1, 8), (1, 8)]
+u field 8 1 joint gcd 1 remaining 0 guards [('forward_legendre', 0, 0)]
+u field 1 8 joint gcd 2 remaining 0 guards [('base', 1, 0)]
+u field 1 8 joint gcd 2 remaining 0 guards [('base', 1, 0)]
+start S S pcenter
+projection profile [14, 24, 30] u factors []
+start S S qcenter
+projection profile [14, 24, 30] u factors []
+start S S rcenter
+projection profile [32, 104, 104] u factors [(8, 1), (4, 2), (1, 8), (1, 8)]
+u field 8 1 joint gcd 1 remaining 0 guards [('forward_legendre', 0, 0)]
+u field 4 2 joint gcd 1 remaining 0 guards [('base', 0, 0)]
+u field 1 8 joint gcd 2 remaining 0 guards [('base', 1, 0)]
+u field 1 8 joint gcd 2 remaining 0 guards [('base', 1, 0)]
+start S S pq
+projection profile [4, 10, 10] u factors []
+start S S pr
+projection profile [28, 60, 60] u factors [(4, 1), (8, 1), (1, 8), (1, 8)]
+u field 4 1 joint gcd 1 remaining 0 guards [('base', 0, 0)]
+u field 8 1 joint gcd 1 remaining 0 guards [('forward_legendre', 0, 0)]
+u field 1 8 joint gcd 2 remaining 0 guards [('base', 1, 0)]
+u field 1 8 joint gcd 2 remaining 0 guards [('base', 1, 0)]
+start S S qr
+projection profile [28, 60, 60] u factors [(4, 1), (8, 1), (1, 8), (1, 8)]
+u field 4 1 joint gcd 1 remaining 0 guards [('base', 0, 0)]
+u field 8 1 joint gcd 1 remaining 0 guards [('forward_legendre', 0, 0)]
+u field 1 8 joint gcd 2 remaining 0 guards [('base', 1, 0)]
+u field 1 8 joint gcd 2 remaining 0 guards [('base', 1, 0)]
+all 36 literal surfaces excluded; five clock collisions, 56 exact irreducible field checks

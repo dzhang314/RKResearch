@@ -1,0 +1,6 @@
+3debf1fde81e6d4593a6812c80ea862d4e3800d6b54773da6652f407e35aa67e  ai-generated/research/sdirk-eight-all-dirty-seven-quadratic-both-s-mixed-disjoint-odd-boundary/check_odd_boundary.py
+5b8dae1f9a9663f3f2f5a62fc7e69bb2a4496e79834ddeb3caace44413111f71  ai-generated/research/sdirk-eight-all-dirty-seven-quadratic-both-s-mixed-disjoint-odd-boundary/README.md
+563e0a21db821b841ce2cabacdf82cf439d8a7908fc457dd0c809239b39f3caf  ai-generated/research/sdirk-eight-all-dirty-seven-quadratic-both-s-mixed-disjoint-odd-boundary/proof-audit.lean
+e6506e38d1aa60fdb0f810e892992dfeda88a9baf6e839179e9ce0dc2a2cdb37  ai-generated/lean/RKCert/Research/SDIRKEightDirtySevenBothSingletonMixedDisjointOddBoundary.lean
+e73309a2ea6b3e330035f6d3058ee3b9369cbd1b28f635c0ce544279c86259b3  ai-generated/research/sdirk-eight-all-dirty-seven-quadratic-both-s-mixed-disjoint-odd-boundary/exact-replay.txt
+e08c747f7ac7cc6cc0ff42ba1e7d9dc81a2d3cbebb7f507b39192d7ddb92a51f  ai-generated/research/sdirk-eight-all-dirty-seven-quadratic-both-s-mixed-disjoint-odd-boundary/lean-kernel-4.36.txt

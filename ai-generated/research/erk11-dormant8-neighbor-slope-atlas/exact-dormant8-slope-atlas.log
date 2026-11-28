@@ -1,0 +1,34 @@
+right exact slope equations [(11, 6), (11, 10), (23, 20)]
+left exact slope equations [(8, 7), (10, 7), (9, 9)]
+resultant degrees and factors 0 164 346 [(1, 24), (57, 1), (11, 1), (8, 9)]
+resultant degrees and factors 1 124 135 [(12, 1), (57, 1), (8, 4)]
+whole post-saturation residue fibre 0 11 ('whole unit', [(1, [1])], 17, 10, 4, [5, 10, 20])
+whole post-saturation residue fibre 0 8 ('whole unit', [(3, [1, 1, 1])], 17, 8, 16, [3, 10, 20])
+whole post-saturation residue fibre 1 12 ('whole unit', [(5, [1])], 17, 12, 12, [6, 7, 9])
+whole post-saturation residue fibre 1 8 ('whole unit', [(3, [1, 1])], 17, 8, 16, [5, 7, 9])
+whole simple width ingress 19 10 3 9 13 cross derivative det 14
+s,z 4 0 eta guards [('D8', [12, 17]), ('L7 slope0', [5, 8]), ('L7 slope1', [0, 12]), ('R11 slope0', [10, 4]), ('R11 slope1', [4, 2]), ('L9 slope0', [6, 2]), ('L9 slope1', [0, 3])]
+paired slope polynomial gcds 1 1 1
+eta raw degree bound3 coefficients [3, 3, 3, 3, 3]
+eta raw physical first-pool mark 18 [(1, 2, x), (1, 1, x + 11), (1, 2, x + 3), (1, 2, x + 2), (1, 2, x + 12), (1, 4, x + 18), (5, 1, x^5 + 18*x^4 + 14*x^3 + 7*x^2 + 11)]
+eta leading unit 19 8
+eta residue factor 1 2 x [('l1', 1), ('LA1', 1)]
+eta residue factor 1 1 x + 11 [('AL', 1)]
+eta residue factor 1 2 x + 3 [('l0', 1), ('LA0', 1)]
+eta residue factor 1 2 x + 2 [('r1', 1)]
+eta residue factor 1 2 x + 12 [('r0', 1)]
+eta residue factor 1 4 x + 18 []
+eta residue factor 5 1 x^5 + 18*x^4 + 14*x^3 + 7*x^2 + 11 []
+whole simple width ingress 73 27 47 4 24 cross derivative det 50
+s,z 63 56 eta guards [('D8', [28, 72]), ('L7 slope0', [16, 26]), ('L7 slope1', [27, 21]), ('R11 slope0', [64, 35]), ('R11 slope1', [56, 23]), ('L9 slope0', [3, 14]), ('L9 slope1', [37, 45])]
+paired slope polynomial gcds 1 1 1
+eta raw degree bound3 coefficients [3, 3, 3, 3, 3]
+eta raw physical first-pool mark 18 [(1, 2, x + 6), (1, 2, x + 31), (1, 4, x + 47), (1, 2, x + 68), (1, 2, x + 43), (6, 1, x^6 + 39*x^5 + 34*x^4 + 70*x^3 + 3*x^2 + 4*x + 34)]
+eta leading unit 73 46
+eta residue factor 1 2 x + 6 [('r0', 1)]
+eta residue factor 1 2 x + 31 [('r1', 1)]
+eta residue factor 1 4 x + 47 []
+eta residue factor 1 2 x + 68 [('l0', 1), ('LA0', 1)]
+eta residue factor 1 2 x + 43 [('l1', 1), ('LA1', 1)]
+eta residue factor 6 1 x^6 + 39*x^5 + 34*x^4 + 70*x^3 + 3*x^2 + 4*x + 34 []
+seconds 1.251672291997238

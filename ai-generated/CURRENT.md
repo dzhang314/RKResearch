@@ -1,6 +1,6 @@
 # Current state of knowledge
 
-**New factorial-unit DIRK12 upper: 19 stages.** One [literal paired tableau](research/dirk12-nineteen-factorial-paired/README.md) now gives exact order twelve over every nonzero commutative ring inverting 12!, improving the previous universal upper 20. Its denominator divides (12!)⁵, two independent exact catalogs check all 7,813 rooted conditions, and two normalized order-thirteen defects have coprime numerators. The universal interval is now **15–19**; the real minimum remains 15. The full native Lean certificate for the 19-stage literal is in progress.
+**New factorial-unit DIRK12 upper: 19 stages.** One [literal paired tableau](research/dirk12-nineteen-factorial-paired/README.md) now gives exact order twelve over every nonzero commutative ring inverting 12!, improving the previous universal upper 20. Its denominator divides (12!)⁵, two independent exact catalogs check all 7,813 rooted conditions, and two normalized order-thirteen defects have coprime numerators. The universal interval is now **15–19**; the real minimum remains 15. The [end-to-end native Lean certificate](research/dirk12-nineteen-factorial-paired/NATIVE.md) builds on pinned Lean/Mathlib 4.36.0, with the order and next-order failure proved over the target ring.
 
 ## Real and ordered-field lower bounds, with real-algebraic upper bounds
 

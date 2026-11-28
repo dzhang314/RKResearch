@@ -1,0 +1,29 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+      "rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "name": "mathlib",
+Checked with Lean CLI -j1, using the existing pinned Mathlib and ScaledIntegerFlagReplay objects.
+
+DIRK12FactorialNineteenFlagData: compiled successfully
+
+DIRK12FactorialNineteenFlagChecks: compiled successfully
+
+DIRK12FactorialNineteenFlagActionsEarly: compiled successfully
+
+DIRK12FactorialNineteenFlagActionsLate: compiled successfully
+
+DIRK12FactorialNineteenFlagProducts: compiled successfully
+ai-generated/lean/RKCert/ReviewedNative/DIRK12FactorialNineteenFlagProducts.lean:41:6: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+
+DIRK12FactorialNineteenFlag: compiled successfully
+'RKResearch.Certified.DIRK12FactorialNineteenFlag.rational_order12' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12FactorialNineteenFlag.target_not_order13' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.DIRK12FactorialNineteenFlag.exists_exact_factorial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

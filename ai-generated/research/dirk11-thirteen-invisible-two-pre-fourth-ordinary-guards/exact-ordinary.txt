@@ -1,0 +1,10 @@
+row singular pure primitive bidegrees 5 17
+singular pure primitive projection: 88 [(1, 20), (4, 8), (36, 1)]
+row singular ordinary mark bidegrees 10 26
+singular ordinary mark projection: 140 [(1, 40), (4, 15), (40, 1)]
+Singular 3x3 calibration excluded: exact gcd z^20 J4^8.
+row affine loss minor 0,1 bidegrees 11 29
+affine loss minor 0,1 projection: 172 [(1, 44), (4, 2), (4, 17), (52, 1)]
+row affine loss minor 0,2 bidegrees 10 28
+affine loss minor 0,2 projection: 164 [(1, 40), (4, 2), (4, 16), (52, 1)]
+Affine U(1)=1 excluded: exact gcd z^40 J4^16 times the forbidden origin-contact quartic squared.

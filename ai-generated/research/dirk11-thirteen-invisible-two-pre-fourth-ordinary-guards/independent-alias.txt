@@ -1,0 +1,12 @@
+Exact resultant: rational unit times s0^11 mu^15 times one degree-three amplitude polynomial.
+All s0-live specializations retain a nonzero amplitude equation and an exact cubic slope equation.
+ordinary alias determinant: terms 33 total t/u/v 5
+alias anchor bidegree 13 49
+factors [(0, 1, 14), (13, 35, 1)]
+factors [(0, 1, 1), (4, 8, 1)]
+after strip [(13, 35), (4, 8)]
+resultant 200 [(1, 52), (4, 2), (4, 20), (60, 1)]
+Numeric fourth alias: exact origin-contact- and Jacobi-guarded D60.
+Small guarded slope PRS recovered (degrees 2,1).
+tested base place 227 0 1
+Fourth-numeric alias impossible at this D60 place; all driver roots kept.

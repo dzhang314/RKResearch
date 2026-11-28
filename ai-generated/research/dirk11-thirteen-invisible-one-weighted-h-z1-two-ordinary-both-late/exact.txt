@@ -1,0 +1,52 @@
+one-dirty second-head scalar and grouped late-head weight cancellation verified exactly
+Exact pre-fourth primitive/Hankel exclusion and degree55 clock projection: z^13 J4^3 D30, unique live r ratio
+F103: clock gate Psi(q)-(q-1) is a unit for both old, pivot, both complementary and the two endpoint roles
+F103: pure diagonal primitive unit for either complementary weighted clock
+F103: unmarked fourth after three unmarked prefix reads is impossible in both driver cases.
+F103: if both early prefix and fifth are unmarked, the compensated fifth fails.
+F103: double-late foreign weighted, two foreign head order impossible
+F103: double-late foreign weighted, foreign,a head order impossible
+F103: double-late foreign weighted, a,foreign head order impossible
+F103: double-late foreign weighted, foreign,b head order impossible
+F103: double-late foreign weighted, b,foreign head order impossible
+F103: double-late foreign weighted, a,b head order impossible
+F103: double-late foreign weighted, b,a head order impossible
+F103: double-late weighted a, two foreign head order impossible
+F103: double-late weighted a, foreign,a head order impossible
+F103: double-late weighted a, a,foreign head order impossible
+F103: double-late weighted a, foreign,b head order impossible
+F103: double-late weighted a, b,foreign head order impossible
+F103: double-late weighted a, a,b head order impossible
+F103: double-late weighted a, b,a head order impossible
+F103: double-late weighted b, two foreign head order impossible
+F103: double-late weighted b, foreign,a head order impossible
+F103: double-late weighted b, a,foreign head order impossible
+F103: double-late weighted b, foreign,b head order impossible
+F103: double-late weighted b, b,foreign head order impossible
+F103: double-late weighted b, a,b head order impossible
+F103: double-late weighted b, b,a head order impossible
+F127: clock gate Psi(q)-(q-1) is a unit for both old, pivot, both complementary and the two endpoint roles
+F127: pure diagonal primitive unit for either complementary weighted clock
+F127: unmarked fourth after three unmarked prefix reads is impossible in both driver cases.
+F127: if both early prefix and fifth are unmarked, the compensated fifth fails.
+F127: double-late foreign weighted, two foreign head order impossible
+F127: double-late foreign weighted, foreign,a head order impossible
+F127: double-late foreign weighted, a,foreign head order impossible
+F127: double-late foreign weighted, foreign,b head order impossible
+F127: double-late foreign weighted, b,foreign head order impossible
+F127: double-late foreign weighted, a,b head order impossible
+F127: double-late foreign weighted, b,a head order impossible
+F127: double-late weighted a, two foreign head order impossible
+F127: double-late weighted a, foreign,a head order impossible
+F127: double-late weighted a, a,foreign head order impossible
+F127: double-late weighted a, foreign,b head order impossible
+F127: double-late weighted a, b,foreign head order impossible
+F127: double-late weighted a, a,b head order impossible
+F127: double-late weighted a, b,a head order impossible
+F127: double-late weighted b, two foreign head order impossible
+F127: double-late weighted b, foreign,a head order impossible
+F127: double-late weighted b, a,foreign head order impossible
+F127: double-late weighted b, foreign,b head order impossible
+F127: double-late weighted b, b,foreign head order impossible
+F127: double-late weighted b, a,b head order impossible
+F127: double-late weighted b, b,a head order impossible

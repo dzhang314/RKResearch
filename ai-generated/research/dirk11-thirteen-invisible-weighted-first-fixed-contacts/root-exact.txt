@@ -1,0 +1,45 @@
+0.073 ('ordinary hull', (0, 0), (4, 7))
+0.361 ('clock contact norm exact degrees', (72, 108))
+0.363 ('numerator', 72, [(4, 3), (60, 1)])
+numerator coefficients SHA256: 91b48b5c3115e97fdee00d2844ac5a74d15bfcdf5083b137c21fb48118615443
+0.365 ('denominator', 108, [(1, 48), (4, 15)])
+denominator coefficients SHA256: 4aa091943f8549ade2b0cc9c099a28e1800fe25d23df61eb45aa195f559b394a
+0.425 ('physical', 60, [(60, 1)])
+physical coefficients SHA256: 8a7fd0646dd9be6351f33a5053edf74a7e31c2e31e4dcaa3e92bc224e249aeac
+Mode terminal whole D 60 good place 103 [77, 14, 11, 80, 1]
+verified live old-filter cofactor fifth ordinary a row indices (0, 1, 2)
+verified live old-filter cofactor weighted cubic p row indices (0, 1)
+Necessary a and p full rank recovery checked.
+Two ghosts after b before a: exact quadratics, with the same-number factor removed, are incompatible.
+First ghost then fifth: the genuine quadratic pair is incompatible.
+VERIFIED terminal fixed actual first later ghost contact excluded: ([89, 8, 26, 100], [27, 41, 15, 60])
+0.05 ('ordinary hull', (0, 0), (4, 7))
+0.272 ('clock contact norm exact degrees', (168, 228))
+0.285 ('numerator', 168, [(4, 6), (144, 1)])
+numerator coefficients SHA256: bc5ce7d037f2384def82e426a729f22c8178d3a7807402429ddbde9a150d23bd
+0.286 ('denominator', 228, [(1, 96), (4, 33)])
+denominator coefficients SHA256: 060cae8f92c382dc3f8b9f5893f7b1eaf30d15b99fbf0e3bc0aae60b88b6dbff
+0.337 ('physical', 144, [(144, 1)])
+physical coefficients SHA256: 4c2bd016a20916be8837673b10589fde03dc115762738d957fe7a10006955543
+Mode origin whole D 144 good place 103 [72, 1]
+verified live old-filter cofactor fifth ordinary a row indices (0, 1, 2)
+verified live old-filter cofactor weighted cubic p row indices (0, 1)
+Necessary a and p full rank recovery checked.
+Two ghosts after b before a: exact quadratics, with the same-number factor removed, are incompatible.
+First ghost then fifth: the genuine quadratic pair is incompatible.
+VERIFIED origin fixed actual first later ghost contact excluded: ([17], [62])
+0.06 ('ordinary hull', (0, 0), (4, 7))
+0.317 ('clock contact norm exact degrees', (204, 300))
+0.338 ('numerator', 204, [(4, 6), (180, 1)])
+numerator coefficients SHA256: 78a8db214e73858ca12e24f30150d675bbabda044151e3815ab59559561cb14f
+0.34 ('denominator', 300, [(1, 132), (4, 42)])
+denominator coefficients SHA256: b7fae6ccf8c5f36f8cdbe19b36ac8b4ff9973c39f6ce57ddb63a289812d97d91
+0.442 ('physical', 180, [(180, 1)])
+physical coefficients SHA256: 2917242d8588c6ecf100b3e72aa6dcd304a9618bacf6a95833244df9ed60c0a9
+Mode fifth whole D 180 good place 109 [40, 1]
+verified live old-filter cofactor fifth ordinary a row indices (0, 1, 2)
+verified live old-filter cofactor weighted cubic p row indices (0, 1)
+Necessary a and p full rank recovery checked.
+Two ghosts after b before a: exact quadratics, with the same-number factor removed, are incompatible.
+Same-clock actual constant pair: [84] [53]
+VERIFIED fifth fixed actual first later ghost contact excluded: ([97], [84], [53])

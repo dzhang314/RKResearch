@@ -1,0 +1,26 @@
+0.125 ('ordinary hull', (0, 0), (4, 7))
+3.456 ('clock contact norm exact degrees', (588, 876))
+3.593 ('numerator', 588, [(4, 36), (8, 6), (30, 4), (276, 1)])
+numerator coefficients SHA256: 6503c78905b430280f70622a38ee5ea72149850c9302ad63cf437f996f5805d0
+3.612 ('denominator', 876, [(1, 396), (4, 120)])
+denominator coefficients SHA256: 615b4f9c5ae2bf29c9fce83c54648a7ad1731b558e0fbe3d095849ecafd5df80
+4.046 ('physical', 306, [(30, 1), (276, 1)])
+physical coefficients SHA256: 880e16111ba2096c4842e6f08f14bc7f9e5fe28c3ab1020ee93703d23b8586af
+0.113 ('ordinary hull', (0, 0), (4, 7))
+old pure clock projection: deflated homogeneous cap 4
+28.093 ('deflated old alias norm exact degrees', (388, 580))
+28.299 ('numerator', 388, [(4, 24), (16, 1), (276, 1)])
+numerator coefficients SHA256: cdf49e480a074a82b71a470ab20c1a94e1019a2229b80bdae9d3fee53df4f2ed
+28.304 ('denominator', 580, [(1, 256), (4, 81)])
+denominator coefficients SHA256: 9bcbf95e1d07728d8dd3c755950878e6bc171c97c86b9dce46a8eb11e2c2e949
+28.56 ('physical', 292, [(16, 1), (276, 1)])
+physical coefficients SHA256: 9ba89b1ceb2f1cea87239bc195c0f7ced2225bf7cfbf48436e5c932e61354f1f
+Exact intersection is the one irreducible degree-276 factor: a0146bf6e751e5d81ed59e194b85e59f6712b9e2fec5088f968e6d9c5163bf1a
+Good place of exact D276: prime 103, z²+84z+63.
+verified live old-filter cofactor fifth ordinary a row indices (0, 1, 2)
+verified live old-filter cofactor weighted cubic p row indices (0, 1)
+Necessary a and p full rank recovery checked.
+verified live old-filter cofactor actual old alias clock row indices (0, 1)
+Two ghosts after b before a: exact quadratics, with the same-number factor removed, are incompatible.
+One ghost after b, then a: the actual two pure quadratics are incompatible.
+VERIFIED actual first later ghost old-clock alias excluded: ([26, 31], [21, 83])

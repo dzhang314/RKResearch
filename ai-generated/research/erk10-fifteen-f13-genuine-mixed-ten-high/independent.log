@@ -1,0 +1,6 @@
+mode 0 seeds 468 first 3252 second 22764 third 9504
+pass lengths: 0 0 0 0 9504 38016 0 0 0 0 0
+fail outgoing: 0 0 0 0 47520 190080 0 0 0 0 0
+mode 1 seeds 12 first 94 second 752 third 400
+pass lengths: 0 0 0 0 400 48 0 0 0 0 0
+fail outgoing: 0 0 0 0 2352 240 0 0 0 0 0

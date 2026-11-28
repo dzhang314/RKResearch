@@ -1,0 +1,5 @@
+'RKCert.ERK10MixedTenAnchors.inactiveTwoContacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.ERK10MixedTenAnchors.inactiveTwoContactsCancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.ERK10MixedTenAnchors.secondAnchorReads' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.ERK10MixedTenAnchors.thirdWeightedDonors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.ERK10MixedTenAnchors.thirdZeroScoreDonor' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'RKCert.ERK10MixedNineRawScalars.secondColumnNoCofactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.ERK10MixedNineRawScalars.lateRootScoreZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.ERK10MixedNineRawScalars.repeatedSecondTap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.ERK10MixedNineRawScalars.repeatedSecondRatio' depends on axioms: [propext, Classical.choice, Quot.sound]

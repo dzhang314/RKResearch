@@ -1,0 +1,38 @@
+==== 4.34.1
+'RKCert.ERK10ZeroScoreObserverScalars.zero_nominal_column' depends on axioms: [propext]
+'RKCert.ERK10ZeroScoreObserverScalars.zero_receiver_anchor' depends on axioms: [propext]
+'RKCert.ERK10ZeroScoreObserverScalars.zero_same_clock_corrected' depends on axioms: [propext, Quot.sound]
+'RKCert.ERK10ZeroScoreObserverScalars.unscored_pair_pool_residue' depends on axioms: [propext, Quot.sound]
+'RKCert.ERK10ZeroScoreObserverScalars.raw_unscored_forward_port' depends on axioms: [propext]
+'RKCert.ERK10ZeroScoreObserverScalars.clean_two_donor_clock_triples' does not depend on any axioms
+==== 4.35.0
+'RKCert.ERK10ZeroScoreObserverScalars.zero_nominal_column' depends on axioms: [propext]
+'RKCert.ERK10ZeroScoreObserverScalars.zero_receiver_anchor' depends on axioms: [propext]
+'RKCert.ERK10ZeroScoreObserverScalars.zero_same_clock_corrected' depends on axioms: [propext, Quot.sound]
+'RKCert.ERK10ZeroScoreObserverScalars.unscored_pair_pool_residue' depends on axioms: [propext, Quot.sound]
+'RKCert.ERK10ZeroScoreObserverScalars.raw_unscored_forward_port' depends on axioms: [propext]
+'RKCert.ERK10ZeroScoreObserverScalars.clean_two_donor_clock_triples' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+==== 4.36.0
+'RKCert.ERK10ZeroScoreObserverScalars.zero_nominal_column' depends on axioms: [propext]
+'RKCert.ERK10ZeroScoreObserverScalars.zero_receiver_anchor' depends on axioms: [propext]
+'RKCert.ERK10ZeroScoreObserverScalars.zero_same_clock_corrected' depends on axioms: [propext, Quot.sound]
+'RKCert.ERK10ZeroScoreObserverScalars.unscored_pair_pool_residue' depends on axioms: [propext, Quot.sound]
+'RKCert.ERK10ZeroScoreObserverScalars.raw_unscored_forward_port' depends on axioms: [propext]
+'RKCert.ERK10ZeroScoreObserverScalars.clean_two_donor_clock_triples' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+==== 4.37.0-rc1
+'RKCert.ERK10ZeroScoreObserverScalars.zero_nominal_column' depends on axioms: [propext]
+'RKCert.ERK10ZeroScoreObserverScalars.zero_receiver_anchor' depends on axioms: [propext]
+'RKCert.ERK10ZeroScoreObserverScalars.zero_same_clock_corrected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.ERK10ZeroScoreObserverScalars.unscored_pair_pool_residue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.ERK10ZeroScoreObserverScalars.raw_unscored_forward_port' depends on axioms: [propext]
+'RKCert.ERK10ZeroScoreObserverScalars.clean_two_donor_clock_triples' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

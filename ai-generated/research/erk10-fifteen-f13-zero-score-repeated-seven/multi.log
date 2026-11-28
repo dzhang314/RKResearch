@@ -1,0 +1,18 @@
+==== mesh 1 pure
+multi active 3 physical zero copy count 2 {3: 5760, 4: 6048, 5: 4136}
+==== mesh 2 pure
+multi active 3 physical zero copy count 2 {3: 5760, 4: 6144, 5: 3704}
+==== mesh 3 pure
+multi active 3 physical zero copy count 2 {3: 5760, 4: 5994, 5: 3726}
+==== mesh 0 pure
+multi active 3 physical zero copy count 2 {3: 1920, 4: 3936, 5: 5100, 6: 3372}
+==== mesh 4 pure
+multi active 3 physical zero copy count 2 {3: 1920, 4: 4032, 5: 5298, 6: 3372}
+==== mesh 5 pure
+multi active 3 physical zero copy count 2 {3: 1920, 4: 3956, 5: 4730, 6: 1596}
+==== mesh 6 pure
+multi active 3 physical zero copy count 2 {3: 1920, 4: 3912, 5: 5028, 6: 3372}
+==== mesh 7 pure
+multi active 3 physical zero copy count 2 {3: 1920, 4: 3916, 5: 4558, 6: 1596}
+==== mesh 8 pure
+multi active 3 physical zero copy count 2 {3: 1920, 4: 4004, 5: 5240, 6: 3372}

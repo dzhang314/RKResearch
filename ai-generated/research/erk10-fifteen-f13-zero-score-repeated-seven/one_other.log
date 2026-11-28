@@ -1,0 +1,54 @@
+==== mesh 1
+one active; physical zero copy count 2 {3: 780, 4: 1170, 5: 6800}
+one active; physical zero copy count 3 {3: 780, 4: 1530, 5: 2112}
+one active; physical zero copy count 4 {3: 144, 4: 2880}
+one active; physical zero copy count 3 {3: 780, 4: 579, 5: 933}
+one active; physical zero copy count 4 {3: 144, 4: 2952, 5: 2808}
+==== mesh 2
+one active; physical zero copy count 2 {3: 780, 4: 1170, 5: 5100}
+one active; physical zero copy count 3 {3: 780, 4: 1530, 5: 1584}
+one active; physical zero copy count 4 {3: 144, 4: 2880}
+one active; physical zero copy count 3 {3: 780, 4: 416, 5: 622}
+one active; physical zero copy count 4 {3: 144, 4: 2928, 5: 1872}
+==== mesh 3
+one active; physical zero copy count 2 {3: 780, 4: 1170, 5: 5100}
+one active; physical zero copy count 3 {3: 780, 4: 1530, 5: 1584}
+one active; physical zero copy count 4 {3: 144, 4: 2880}
+one active; physical zero copy count 3 {3: 780, 4: 579, 5: 933}
+one active; physical zero copy count 4 {3: 144, 4: 2952, 5: 2808}
+==== mesh 0
+one active; physical zero copy count 2 {3: 190, 4: 1035, 5: 2312, 6: 588}
+one active; physical zero copy count 3 {3: 260, 4: 1965, 5: 5238, 6: 10296}
+one active; physical zero copy count 4 {3: 24, 4: 480, 5: 6048}
+one active; physical zero copy count 3 {3: 260, 4: 319, 5: 326}
+one active; physical zero copy count 4 {3: 24, 4: 504, 5: 936}
+==== mesh 4
+one active; physical zero copy count 2 {3: 190, 4: 1035, 5: 2312, 6: 588}
+one active; physical zero copy count 3 {3: 260, 4: 1965, 5: 5238, 6: 10296}
+one active; physical zero copy count 4 {3: 24, 4: 480, 5: 6048}
+one active; physical zero copy count 3 {3: 260, 4: 108, 5: 15}
+one active; physical zero copy count 4 {3: 24, 4: 480}
+==== mesh 5
+one active; physical zero copy count 2 {3: 190, 4: 1035, 5: 2252, 6: 48}
+one active; physical zero copy count 3 {3: 260, 4: 1965, 5: 4710}
+one active; physical zero copy count 4 {3: 24, 4: 480, 5: 6048}
+one active; physical zero copy count 3 {3: 260, 4: 156, 5: 15}
+one active; physical zero copy count 4 {3: 24, 4: 480}
+==== mesh 6
+one active; physical zero copy count 2 {3: 190, 4: 1035, 5: 2312, 6: 588}
+one active; physical zero copy count 3 {3: 260, 4: 1965, 5: 5238, 6: 10296}
+one active; physical zero copy count 4 {3: 24, 4: 480, 5: 6048}
+one active; physical zero copy count 3 {3: 260, 4: 108, 5: 15}
+one active; physical zero copy count 4 {3: 24, 4: 480}
+==== mesh 7
+one active; physical zero copy count 2 {3: 190, 4: 1035, 5: 2252, 6: 48}
+one active; physical zero copy count 3 {3: 260, 4: 1965, 5: 4710}
+one active; physical zero copy count 4 {3: 24, 4: 480, 5: 6048}
+one active; physical zero copy count 3 {3: 260, 4: 271, 5: 326}
+one active; physical zero copy count 4 {3: 24, 4: 504, 5: 936}
+==== mesh 8
+one active; physical zero copy count 2 {3: 190, 4: 1035, 5: 2312, 6: 588}
+one active; physical zero copy count 3 {3: 260, 4: 1965, 5: 5238, 6: 10296}
+one active; physical zero copy count 4 {3: 24, 4: 480, 5: 6048}
+one active; physical zero copy count 3 {3: 260, 4: 108, 5: 15}
+one active; physical zero copy count 4 {3: 24, 4: 480}

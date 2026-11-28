@@ -1,0 +1,36 @@
+cofactor bidegrees [(29, 25), (29, 25), (29, 25), (29, 25), (29, 25)] three proportional shapes exact; two independent finite rank masks [(21, 18), (11, 10), (29, 25), (29, 24)]
+cofactor-live endpoint restrictions (19, 16) (18, 17)
+whole degree-preserving irreducibility modulus 23 (98, 84)
+constant raw/live and deflations [((44, 34), (19, 16), [(0, (1, 0)), (0, (1, 0)), (7, (2, 2)), (9, (3, 2)), (19, (8, 7)), (20, (10, 7))]), ((41, 35), (18, 17), [(0, (1, 0)), (1, (0, 1)), (1, (0, 1)), (16, (11, 6)), (17, (11, 10))])]
+top-coefficient chord 0 [(33, 25), (32, 25)] raw gcd (0, 0) same-side comparison (84, 66)
+top-coefficient chord 1 [(29, 27), (29, 26)] raw gcd (0, 2) same-side comparison (76, 72)
+constant chord PIs [((80, 68), (80, 68), [], 2572), ((80, 68), (80, 68), [], 2584)]
+using exact constant-affine projection fixture 0 ad23710a8682b6afe26d939a589ed8b5e061054df4221efecf775f0433f153b0
+complete exact constant-affine inventory 0 [(1, 96, 0), (4, 2, -2), (4, 2, -8/5), (8, 105, 0), (11, 2, 0), (11, 3, 0), (12, 6, 0), (57, 5, 0), (1150, 1, 0)]
+whole opposite-root small factor 4 (23, 4, 18) exact/residue degrees [15, 66] [15, 66] removed [] gcd unit
+whole opposite-root small factor 4 (17, 16, 14) exact/residue degrees [16, 68] [14, 68] removed [1, 1] gcd unit
+whole opposite-root small factor 11 (17, 9, 7) exact/residue degrees [16, 68] [15, 67] removed [1] gcd unit
+whole opposite-root small factor 11 (41, 36, 32) exact/residue degrees [15, 66] [15, 66] removed [] gcd unit
+whole opposite-root small factor 12 (23, 8, 20) exact/residue degrees [16, 68] [15, 68] removed [1] gcd unit
+whole opposite-root small factor 8 (17, 8, 16) exact/residue degrees [16, 68] [11, 67] removed [1, 1, 1, 1, 1] gcd unit
+small active outer endpoint exact norm constant-affine exact auxiliary (0, 57) degree 294 degree bound 306 height bits 1347 CRT primes 23 modulus bits 1381 seconds 0.14114328900177497
+whole exact simple guard transfer 0 57 294 (17, 6, 4, 16, 5) [16, 68, 6]
+complete regular constant-affine rejection 0 1150 (43, 36, 15) (22, 30) b degrees 16 68 Q [23, 4, 23, 19, 33] ordinary [[17, 38, 33, 13, 7, 40, 1, 2], [7, 29, 17, 9, 28, 39, 34, 41]] actual clocks, scales and determinant [6, 41, 16, 15, 39, 17, 25, 5, 33]
+using exact constant-affine projection fixture 1 394db80eb396fea6e6e7c015cfcf3caa101b7a52bf428a9a8d0b7b50d240e947
+complete exact constant-affine inventory 1 [(1, 60, 0), (4, 2, -8/5), (4, 3, 0), (8, 105, 0), (12, 2, -1442/275), (12, 2, -1244/275), (12, 10, 0), (14, 1, 0), (15, 2, 0), (18, 1, 0), (36, 1, 0), (57, 5, 0), (1071, 1, 0)]
+whole opposite-root small factor 14 (23, 11, 10) exact/residue degrees [16, 67] [16, 67] removed [] gcd unit
+whole opposite-root small factor 4 (23, 6, 13) exact/residue degrees [17, 68] [16, 68] removed [1] gcd unit
+whole opposite-root small factor 12 (29, 19, 6) exact/residue degrees [17, 68] [16, 68] removed [1] gcd unit
+whole opposite-root small factor 12 (37, 7, 30) exact/residue degrees [17, 68] [16, 68] removed [1] gcd unit
+whole opposite-root small factor 15 (17, 6, 6) exact/residue degrees [17, 68] [16, 68] removed [1] gcd unit
+whole opposite-root small factor 4 (23, 4, 18) exact/residue degrees [16, 66] [16, 66] removed [] gcd unit
+whole opposite-root small factor 12 (17, 12, 12) exact/residue degrees [17, 68] [15, 63] removed [1, 1] gcd unit
+whole opposite-root small factor 8 (19, 13, 4) exact/residue degrees [17, 68] [12, 67] removed [1, 1, 1, 1, 1] gcd unit
+small active outer endpoint exact norm constant-affine exact auxiliary (1, 57) degree 306 degree bound 312 height bits 1407 CRT primes 24 modulus bits 1441 seconds 0.15402820800954942
+whole exact simple guard transfer 1 57 306 (17, 6, 4, 16, 12) [17, 68, 6]
+small active outer endpoint exact norm constant-affine exact auxiliary (1, 18) degree 343 degree bound 349 height bits 1791 CRT primes 30 modulus bits 1801 seconds 0.24336061399662867
+whole exact simple guard transfer 1 18 343 (29, 20, 3, 27, 18) [17, 68, 9]
+small active outer endpoint exact norm constant-affine exact auxiliary (1, 36) degree 385 degree bound 400 height bits 1891 CRT primes 32 modulus bits 1921 seconds 0.3013573360076407
+whole exact simple guard transfer 1 36 385 (37, 9, 29, 27, 2) [17, 68, 9]
+complete regular constant-affine rejection 1 1071 (43, 38, 36) (38, 3) b degrees 17 68 Q [13, 42, 3, 40, 20] ordinary [[26, 40, 1, 4, 25, 37, 10, 41], [26, 22, 23, 1, 42, 9, 32, 35]] actual clocks, scales and determinant [18, 2, 32, 13, 9, 12, 1, 17, 38]
+constant affine exits both seconds 8.450

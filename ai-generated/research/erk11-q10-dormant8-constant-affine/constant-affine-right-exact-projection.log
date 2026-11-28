@@ -1,0 +1,9 @@
+cofactor bidegrees [(29, 25), (29, 25), (29, 25), (29, 25), (29, 25)] three proportional shapes exact; two independent finite rank masks [(21, 18), (11, 10), (29, 25), (29, 24)]
+cofactor-live endpoint restrictions (19, 16) (18, 17)
+whole degree-preserving irreducibility modulus 23 (98, 84)
+constant raw/live and deflations [((44, 34), (19, 16), [(0, (1, 0)), (0, (1, 0)), (7, (2, 2)), (9, (3, 2)), (19, (8, 7)), (20, (10, 7))]), ((41, 35), (18, 17), [(0, (1, 0)), (1, (0, 1)), (1, (0, 1)), (16, (11, 6)), (17, (11, 10))])]
+top-coefficient chord 0 [(33, 25), (32, 25)] raw gcd (0, 0) same-side comparison (84, 66)
+top-coefficient chord 1 [(29, 27), (29, 26)] raw gcd (0, 2) same-side comparison (76, 72)
+constant chord PIs [((80, 68), (80, 68), [], 2572), ((80, 68), (80, 68), [], 2584)]
+small active outer endpoint exact norm right CONSTANT AFFINE degree 2542 degree bound 2584 height bits 13252 CRT primes 221 modulus bits 13261 seconds 80.95034174600733
+constant exact inventory R [(1, 60, 0), (14, 1, -4675/756), (18, 1, -8507/1001), (36, 1, None), (1071, 1, None), (4, 2, -8/5), (12, 2, -1244/275), (12, 2, -1442/275), (15, 2, -6453/1078), (4, 3, -2), (57, 5, None), (12, 10, -144/25), (8, 105, -88/25)]

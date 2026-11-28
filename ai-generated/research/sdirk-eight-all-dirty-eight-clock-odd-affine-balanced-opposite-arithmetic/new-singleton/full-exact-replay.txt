@@ -1,0 +1,29 @@
+trace h/u rank conditions (7, 3, 0) (11, 5, 0)
+primitive quotient degree (7, 8, 2)
+primitive quotient stripped degree (7, 6, 2)
+singleton U quotient stripped (21, 11, 4)
+exact fourth-S h/u factors: [((5, 3, 0), 1), ((37, 25, 0), 1)]
+good simple place; exact h-degree 62 p,h,u 19 14 13 u degrees 3 5 v graph 5
+good simple place; exact h-degree 103 p,h,u 19 1 16 u degrees 3 29 v graph 5
+good simple place; exact h-degree 7 p,h,u 13 3 11 u degrees 3 29 v graph 5
+exact h fibre 12 2 forces true guard zero: coprimality
+exact h fibre 3 4 forces true guard zero: C(u)
+exact h fibre 12 4 forces true guard zero: C(u)
+trace zero-slope and low regular (5,3) factor excluded over all characteristic-zero fields
+strict CRT coefficient bound bits 9301 degree bound 4562
+CRT modulus bits 1920 elapsed 14.129792758991243
+CRT modulus bits 3840 elapsed 25.2574595699989
+CRT modulus bits 5760 elapsed 36.570861685002455
+CRT modulus bits 7680 elapsed 47.97904664299858
+exact CRT resultant degree 4410 primes 146 elapsed 59.13898162600526
+strict CRT coefficient bound bits 9320 degree bound 4562
+CRT modulus bits 1920 elapsed 16.495700617990224
+CRT modulus bits 3840 elapsed 29.363281457000994
+CRT modulus bits 5760 elapsed 40.084999821992824
+CRT modulus bits 7680 elapsed 53.262656185994274
+exact CRT resultant degree 4410 primes 146 elapsed 63.72516068899131
+exact h resultant gcd = lower C-ghost factors^4 times actual trace-loss factor^10
+exact degree 3 all u roots on forbidden line, multiplicity 1 via simple degree-stable place 13 8 4
+exact degree 12 all u roots on forbidden line, multiplicity 1 via simple degree-stable place 31 1 5
+exact degree 62 all u roots on forbidden line, multiplicity 2 via simple degree-stable place 19 14 13
+all physical new-fourth singleton cases excluded without any fifth chronology

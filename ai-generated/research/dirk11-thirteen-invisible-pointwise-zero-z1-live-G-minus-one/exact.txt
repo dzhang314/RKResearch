@@ -1,0 +1,7 @@
+Exact rank-safe degree-60 slope-minus-one clock at 103.
+Certified residue place 103 2 degree 58
+linear p recovered and live
+rank-three Jacobi moment and both a,b physical distinctions live
+Two ghosts after b before a: exact quadratics, with the same-number factor removed, are incompatible.
+One ghost after the fourth, then fifth: the genuine quadratic and commutator cubic are incompatible.
+Fifth immediately after b, then arbitrary ghost: the degree-four and degree-five rows are incompatible.

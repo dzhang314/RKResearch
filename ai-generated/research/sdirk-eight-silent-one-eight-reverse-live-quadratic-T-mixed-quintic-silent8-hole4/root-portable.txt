@@ -1,0 +1,40 @@
+4.34.1
+'RKCert.ReviewedNative.SDIRK8QuadraticReverseActualFourthHoleCore.original_shared_hole' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.ReviewedNative.SDIRK8QuadraticReverseActualFourthHoleCore.nonzero_discrepancy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.ReviewedNative.SDIRK8QuadraticReverseActualFourthHoleCore.terminal_deflation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+4.35.0
+'RKCert.ReviewedNative.SDIRK8QuadraticReverseActualFourthHoleCore.original_shared_hole' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.ReviewedNative.SDIRK8QuadraticReverseActualFourthHoleCore.nonzero_discrepancy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.ReviewedNative.SDIRK8QuadraticReverseActualFourthHoleCore.terminal_deflation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+4.36.0
+'RKCert.ReviewedNative.SDIRK8QuadraticReverseActualFourthHoleCore.original_shared_hole' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.ReviewedNative.SDIRK8QuadraticReverseActualFourthHoleCore.nonzero_discrepancy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.ReviewedNative.SDIRK8QuadraticReverseActualFourthHoleCore.terminal_deflation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+4.37.0-rc1
+'RKCert.ReviewedNative.SDIRK8QuadraticReverseActualFourthHoleCore.original_shared_hole' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.ReviewedNative.SDIRK8QuadraticReverseActualFourthHoleCore.nonzero_discrepancy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.ReviewedNative.SDIRK8QuadraticReverseActualFourthHoleCore.terminal_deflation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

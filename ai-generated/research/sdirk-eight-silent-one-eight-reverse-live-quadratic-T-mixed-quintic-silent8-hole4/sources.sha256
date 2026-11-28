@@ -1,0 +1,16 @@
+57bdc7ea2992c788443f7b567a599bc524adeb976bbdb8d91bff0478cfd357bf  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-mixed-quintic-silent8-hole4/COMMON-ROOT-LOCALIZATION.md
+735ffa7f39812a2d4e05b821af9aba3be0122100fef2b1a23023eb37bcd75fc7  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-mixed-quintic-silent8-hole4/README.md
+f1896d8ddba6ad75e37bc9020613a25844f7e6b274424d3e3132fca9b65482f6  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-mixed-quintic-silent8-hole4/actual_fifth.py
+6a7cdfe6e59523f2218e591bdc3576307b8c7debc3e7371255e7da8c068eaa2e  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-mixed-quintic-silent8-hole4/check_divided.py
+e2f8774c245c09203c1cea8259c1abbab515bf70240f360dba37648be9826ac4  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-mixed-quintic-silent8-hole4/close_hole4.py
+99acb90a7149e80f55c63919736803da83ed9993d6c200af5c305196713f5e55  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-mixed-quintic-silent8-hole4/hole4_branches.py
+d6fe7975b473c5cdb04e0aacb44e63c87f7c20be636e809271950c6251ff93ed  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-mixed-quintic-silent8-hole4/hole4_exact.py
+a5cfd1b875cd3d277b56ba3bb3eb3d04c8062d86bd9f16d1c30d5f6eb995e447  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-mixed-quintic-silent8-hole4/hole4_model.py
+a8f27b5c0930e128cb08d8b10ce6aa9b6e808b821c690e3080fba6d1f0660b99  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-mixed-quintic-silent8-hole4/hole4_residue.py
+3ed93eaa5aea9a9765d06aeb36c4e1ef79e6d15380b29b817915fe3ee9bc7056  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-mixed-quintic-silent8-hole4/residue_tools.py
+ab45ce2c1365e25c0b392aed512949e38096e66f4d6b4b5d0017b96523cff687  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-mixed-quintic-silent8-hole4/exact-replay.txt
+e62568d754bae2b4ed3ec25ff812a434c8d1a876184ebf77b7d33d10d1d57e44  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-mixed-quintic-silent8-hole4/lean-4.36.0-replay.txt
+d33c9b7002ee55b570f4dcf8027ede6273ef3a1cb16dc6248b98b5aaaccb7635  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-mixed-quintic-silent8-hole4/root-exact-replay.txt
+aae56427b6d3e8e1339da12c94478d628af7f9761529bf91988b22eb201ed6ed  ai-generated/research/sdirk-eight-silent-one-eight-reverse-live-quadratic-T-mixed-quintic-silent8-hole4/root-portable.txt
+7a5c76578956eeb6240d7591cca60a22036281f226aac5c78864aea87a2c9856  ai-generated/lean/RKCert/ReviewedNative/SDIRK8QuadraticReverseActualFourthHoleScalar.lean
+33612c6e54e87a9efa0a18e4ba0b7a3c261c83aae4fc2cc6675ecf8b4917bffc  ai-generated/lean/RKCert/ReviewedNative/SDIRK8QuadraticReverseActualFourthHoleCore.lean

@@ -1,0 +1,9 @@
+'RKCert.ReviewedNative.SDIRK8QuadraticReverseActualFourthHoleScalar.originalSharedHole' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.ReviewedNative.SDIRK8QuadraticReverseActualFourthHoleScalar.nonzeroPaidDiscrepancy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.ReviewedNative.SDIRK8QuadraticReverseActualFourthHoleScalar.terminalDeflation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

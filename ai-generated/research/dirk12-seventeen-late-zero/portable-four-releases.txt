@@ -1,0 +1,16 @@
+Lean 4.34.1
+'DIRK12LateZeroPortable.denominator_gcd' does not depend on any axioms
+'DIRK12LateZeroPortable.smooth_divides_factorial_cube' does not depend on any axioms
+'DIRK12LateZeroPortable.next_bush_mixed_bezout' does not depend on any axioms
+Lean 4.35.0
+'DIRK12LateZeroPortable.denominator_gcd' does not depend on any axioms
+'DIRK12LateZeroPortable.smooth_divides_factorial_cube' does not depend on any axioms
+'DIRK12LateZeroPortable.next_bush_mixed_bezout' does not depend on any axioms
+Lean 4.36.0
+'DIRK12LateZeroPortable.denominator_gcd' does not depend on any axioms
+'DIRK12LateZeroPortable.smooth_divides_factorial_cube' does not depend on any axioms
+'DIRK12LateZeroPortable.next_bush_mixed_bezout' does not depend on any axioms
+Lean 4.37.0-rc1
+'DIRK12LateZeroPortable.denominator_gcd' does not depend on any axioms
+'DIRK12LateZeroPortable.smooth_divides_factorial_cube' does not depend on any axioms
+'DIRK12LateZeroPortable.next_bush_mixed_bezout' does not depend on any axioms

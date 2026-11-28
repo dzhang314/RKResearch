@@ -64,8 +64,8 @@ in which 12! and 13·17·23 are units. Their denominator gcd is
 83650923417600 times 13·17·23, with the first factor dividing (12!)³.
 In a local ring a unit Bézout combination of the two denominators forces
 one denominator to be a unit. The [generic and literal denominator checks](../../lean/RKCert/ReviewedNative/LocalUnitPortfolio.lean)
-are checked on pinned Lean 4.36. They do not prove the full late-zero
-rooted order replay.
+are checked on pinned Lean 4.36. The [full pinned native proof](NATIVE.md) separately proves the late-zero
+rooted order replay and joins both localization witnesses.
 
 Run the following commands from this directory:
 ~~~sh
@@ -78,5 +78,4 @@ python3 -B verify-ring-certificate.py /tmp/late-ring-certificate.json
 cmp ring-certificate.json /tmp/late-ring-certificate.json
 sha256sum -c SHA256SUMS
 ~~~
-This is a literal exact rooted arithmetic proof, not yet an
-end-to-end Lean replay of this new coefficient array.
+The arithmetic replay above is independent of the [native rooted-order proof](NATIVE.md).

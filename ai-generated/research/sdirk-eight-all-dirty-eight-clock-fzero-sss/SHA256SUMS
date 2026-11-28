@@ -1,0 +1,5 @@
+29c4b923910b331e4aaf05a08d13a3c5850cd318bcbb0339dd8a8c3e803614b4  ai-generated/research/sdirk-eight-all-dirty-eight-clock-fzero-sss/README.md
+b900ce7d827215ff9a36b19260ecc40a6b9150000d425b629dde4b51600fa933  ai-generated/research/sdirk-eight-all-dirty-eight-clock-fzero-sss/check_sss.py
+831a541e18b9440fac2c18462879ee337909c644c478f16975fa28145173a25c  ai-generated/research/sdirk-eight-all-dirty-eight-clock-fzero-sss/proof-audit.lean
+fa9799034ed5ad55d789d0e45bda1d763c5f3c45faa32877a7b94dae4299032f  ai-generated/research/sdirk-eight-all-dirty-eight-clock-fzero-sss/exact.txt
+a7492301744116d5837d50f01f399ab13cba85b3167fb8679b4d01aa37cdc826  ai-generated/lean/RKCert/Research/SDIRKEightAllDirtyEightClockFZeroSSS.lean

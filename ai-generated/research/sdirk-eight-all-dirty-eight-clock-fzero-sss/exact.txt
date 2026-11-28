@@ -1,0 +1,12 @@
+missing central
+ trace genuine rank loss 0
+ rear S project 18
+ rear S / fourth S 0
+ rear S / fourth D1 0
+ rear S / fourth D2 0
+missing noncentral
+ trace genuine rank loss 0
+ rear S project 23
+ rear S / fourth S 0
+ rear S / fourth D1 0
+ rear S / fourth D2 0

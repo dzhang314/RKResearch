@@ -1,0 +1,11 @@
+strict CRT coefficient bound bits 375 degree bound 289
+exact CRT resultant degree 153 primes 6 elapsed 0.034974586000316776
+parallel-axis r support 145 [(3, 1), (6, 1), (136, 1)]
+ original scope A2 graph and quadratic-scale shapes [(43, 49), (64, 69)]
+ r-field A2 3 1 ('constant residue gcd', 0, 17, 6)
+ r-field A2 6 1 ('constant residue gcd', 0, 13, 10)
+ r-field A2 136 1 ('constant residue gcd', 0, 13, 0)
+ original scope A3 graph and quadratic-scale shapes [(43, 46), (64, 66)]
+ r-field A3 3 1 ('linear true guard remainder', 4, 17, 12, 'x + 5')
+ r-field A3 6 1 ('constant residue gcd', 0, 13, 10)
+ r-field A3 136 1 ('constant residue gcd', 0, 13, 0)

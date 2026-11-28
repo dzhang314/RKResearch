@@ -1,0 +1,40 @@
+4.34.1
+'RKCert.Research.SDIRKEightArithmeticAxisRank.center_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Research.SDIRKEightArithmeticAxisRank.rank_two_scale_quad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Research.SDIRKEightArithmeticAxisRank.rank_two_scale_quad_cleared' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+4.35.0
+'RKCert.Research.SDIRKEightArithmeticAxisRank.center_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Research.SDIRKEightArithmeticAxisRank.rank_two_scale_quad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Research.SDIRKEightArithmeticAxisRank.rank_two_scale_quad_cleared' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+4.36.0
+'RKCert.Research.SDIRKEightArithmeticAxisRank.center_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Research.SDIRKEightArithmeticAxisRank.rank_two_scale_quad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Research.SDIRKEightArithmeticAxisRank.rank_two_scale_quad_cleared' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+4.37.0-rc1
+'RKCert.Research.SDIRKEightArithmeticAxisRank.center_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Research.SDIRKEightArithmeticAxisRank.rank_two_scale_quad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Research.SDIRKEightArithmeticAxisRank.rank_two_scale_quad_cleared' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,48 @@
+literal low reflected fit A2 1 [('G', (19, 5)), ('01', (24, 10)), ('02', (25, 11)), ('03', (34, 11)), ('12', (25, 11)), ('13', (34, 11)), ('23', (35, 12)), ('012', (15, 9)), ('013', (26, 9)), ('023', (26, 9)), ('123', (26, 9)), ('P', (16, 15)), ('Z', (15, 9)), ('X', (15, 9))]
+strict CRT coefficient bound bits 469 degree bound 246
+exact CRT resultant degree 239 primes 8 elapsed 0.02209695400961209
+ projection h G 012 221 221
+strict CRT coefficient bound bits 470 degree bound 246
+exact CRT resultant degree 239 primes 8 elapsed 0.02067212299152743
+ projection h G Z 221 191
+strict CRT coefficient bound bits 584 degree bound 310
+exact CRT resultant degree 303 primes 10 elapsed 0.03909578500315547
+ projection h G 01 264 18
+ h support 18 [(18, 1)]
+ h fibre 18 1 ('constant residue gcd', 0, 17, 0)
+literal low reflected fit A2 2 [('G', (18, 5)), ('01', (22, 10)), ('02', (23, 11)), ('03', (33, 11)), ('12', (23, 11)), ('13', (33, 11)), ('23', (34, 12)), ('012', (13, 8)), ('013', (24, 9)), ('023', (24, 9)), ('123', (24, 9)), ('P', (12, 15)), ('Z', (13, 8)), ('X', (13, 8))]
+strict CRT coefficient bound bits 484 degree bound 209
+exact CRT resultant degree 200 primes 8 elapsed 0.026229821000015363
+ projection h G 012 181 181
+strict CRT coefficient bound bits 486 degree bound 209
+exact CRT resultant degree 200 primes 8 elapsed 0.022644732001936063
+ projection h G Z 181 154
+strict CRT coefficient bound bits 670 degree bound 290
+exact CRT resultant degree 278 primes 11 elapsed 0.0353101240034448
+ projection h G 01 237 14
+ h support 14 [(14, 1)]
+ h fibre 14 1 ('constant residue gcd', 0, 11, 3)
+literal low reflected fit A3 1 [('G', (19, 5)), ('01', (24, 10)), ('02', (25, 11)), ('03', (34, 11)), ('12', (25, 11)), ('13', (34, 11)), ('23', (35, 12)), ('012', (15, 9)), ('013', (26, 9)), ('023', (26, 9)), ('123', (26, 9)), ('P', (16, 15)), ('Z', (15, 9)), ('X', (15, 9))]
+strict CRT coefficient bound bits 513 degree bound 246
+exact CRT resultant degree 239 primes 9 elapsed 0.02504519998910837
+ projection h G 012 221 221
+strict CRT coefficient bound bits 513 degree bound 246
+exact CRT resultant degree 239 primes 9 elapsed 0.03448229200148489
+ projection h G Z 221 191
+strict CRT coefficient bound bits 620 degree bound 310
+exact CRT resultant degree 303 primes 10 elapsed 0.03496609399735462
+ projection h G 01 265 18
+ h support 18 [(18, 1)]
+ h fibre 18 1 ('constant residue gcd', 0, 17, 11)
+literal low reflected fit A3 2 [('G', (18, 5)), ('01', (22, 10)), ('02', (23, 11)), ('03', (33, 11)), ('12', (23, 11)), ('13', (33, 11)), ('23', (34, 12)), ('012', (13, 8)), ('013', (24, 9)), ('023', (24, 9)), ('123', (24, 9)), ('P', (12, 15)), ('Z', (13, 8)), ('X', (13, 8))]
+strict CRT coefficient bound bits 519 degree bound 209
+exact CRT resultant degree 200 primes 9 elapsed 0.020168009999906644
+ projection h G 012 181 181
+strict CRT coefficient bound bits 522 degree bound 209
+exact CRT resultant degree 200 primes 9 elapsed 0.019252185011282563
+ projection h G Z 181 154
+strict CRT coefficient bound bits 713 degree bound 290
+exact CRT resultant degree 278 primes 12 elapsed 0.03682108699285891
+ projection h G 01 239 15
+ h support 15 [(15, 1)]
+ h fibre 15 1 ('constant residue gcd', 0, 11, 0)

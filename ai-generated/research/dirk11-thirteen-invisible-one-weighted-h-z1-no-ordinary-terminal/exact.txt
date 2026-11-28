@@ -1,0 +1,10 @@
+Exact pre-fourth primitive/Hankel exclusion and degree55 clock projection: z^13 J4^3 D30, unique live r ratio
+127 pre-lead exact affine pencil
+127 pre-lead degrees 4 5
+127 pre-lead nonzero leading and exactly ordinary forbidden contacts
+127 post-lead exact affine pencil
+127 post-lead degrees 4 5
+127 post-lead nonzero leading and exactly ordinary forbidden contacts
+127 immediate exact affine pencil
+127 immediate degrees 5 6
+127 immediate nonzero leading and exactly ordinary forbidden contacts

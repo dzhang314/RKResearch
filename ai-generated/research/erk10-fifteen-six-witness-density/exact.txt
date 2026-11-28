@@ -1,0 +1,26 @@
+independent odd valuation generator 62057 unique root 37768 both C and radicands integral, cubic disc unit
+independent odd valuation generator 131 unique root 11 both C and radicands integral, cubic disc unit
+Q2 normal closure one sign-flip prime (181, [103, 159, 168], [148, 81, 88])
+quadratic-character row 19 0101101110111 [5, 2, 11, 12, 3, 7, 2, 18, 3, 5, 15, 10, 8]
+quadratic-character row 43 0100111001001 [6, 42, 17, 25, 3, 7, 26, 35, 16, 34, 14, 17, 33]
+quadratic-character row 47 0011000010001 [34, 37, 13, 22, 3, 7, 4, 7, 39, 3, 18, 4, 10]
+quadratic-character row 59 0101001111001 [17, 38, 27, 32, 3, 7, 11, 54, 30, 18, 12, 1, 58]
+quadratic-character row 73 1110010101100 [47, 14, 34, 69, 3, 7, 37, 5, 24, 11, 20, 18, 36]
+quadratic-character row 79 0110111100000 [40, 14, 37, 22, 3, 7, 53, 66, 45, 76, 46, 67, 16]
+quadratic-character row 89 1101111010010 [52, 56, 79, 7, 3, 7, 29, 53, 41, 88, 57, 13, 34]
+quadratic-character row 97 1101011000101 [21, 55, 24, 10, 3, 7, 29, 18, 49, 22, 41, 96, 67]
+quadratic-character row 101 1001110011101 [18, 31, 82, 53, 3, 7, 31, 64, 74, 38, 35, 21, 29]
+quadratic-character row 103 0111101100100 [64, 65, 57, 51, 3, 7, 31, 74, 9, 34, 40, 79, 17]
+quadratic-character row 113 0001100110101 [111, 53, 25, 27, 3, 7, 31, 76, 94, 26, 20, 99, 108]
+quadratic-character row 127 1110110110100 [14, 29, 10, 17, 3, 7, 42, 90, 12, 34, 46, 17, 16]
+quadratic-character row 137 1011101101100 [24, 14, 134, 54, 3, 7, 86, 54, 44, 62, 5, 8, 103]
+full independent square-class rank 13
+non-origin embedding fixed counts k=1..6 [85, 256, 117, 256, 85, 384] minimum cycle counts {1: 85, 2: 171, 3: 32, 6: 96}
+six fixed witnesses, specified residue degree 1 570418511459699104540537/698074267791076098048000 81.7131554304%
+six fixed witnesses, specified residue degree 2 56141571850321/56184274944000 99.9239945808%
+six fixed witnesses, specified residue degree 3 42144451477335450637/45598946227126272000 92.4241785488%
+six fixed witnesses, specified residue degree 4 1 100.0000000000%
+least residue degree 1 570418511459699104540537/698074267791076098048000 81.7131554304%
+least residue degree 2 177975254881231007156413/977303974907506537267200 18.2108391504%
+least residue degree 3 1182852416719/1797896798208000 0.0657908962%
+least residue degree 4 61215527003/599298932736000 0.0102145229%

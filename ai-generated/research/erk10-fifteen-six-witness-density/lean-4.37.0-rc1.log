@@ -1,0 +1,5 @@
+'RKCert.ERK10SixWitnessDensityScalars.prime_residues_are_units' does not depend on any axioms
+'RKCert.ERK10SixWitnessDensityScalars.independent_quadratic_characters' depends on axioms: [propext, Classical.choice]
+'RKCert.ERK10SixWitnessDensityScalars.signed_pair_embedding_powers' depends on axioms: [propext, Classical.choice]
+'RKCert.ERK10SixWitnessDensityScalars.biquadratic_embedding_powers' depends on axioms: [propext, Classical.choice]
+'RKCert.ERK10SixWitnessDensityScalars.four_coverage_fractions' does not depend on any axioms

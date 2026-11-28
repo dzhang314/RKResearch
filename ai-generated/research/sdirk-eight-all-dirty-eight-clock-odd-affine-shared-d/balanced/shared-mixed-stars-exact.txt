@@ -1,0 +1,12 @@
+phase A2 A exact d projections (80, 81) gcd = 1
+phase A2 star exact d projections (29, 35) gcd = 1
+phase A3 A exact d projections (77, 90) gcd = 1
+phase A3 star exact d projections (29, 35) gcd = 1
+phase star A exact d projections (51, 39) gcd = 1
+phase star star contradicts a constant rear S read
+shared D mixed actual end counts excluded for either degree of M over characteristic zero
+both-star d^2 field 1183*d**2 - 729 exact trace reduced numerator 5633812608/199927 denominator -146201652/199927*d - 63222336/199927
+exact A/star d projection degree 83 common 83
+exact A/star d projection degree 118 common 38
+exact A/star d projection degree 73 common 4
+exact irreducible d quartic has only a front singleton N(u)=0 line

@@ -1,0 +1,5 @@
+import RKCert.Research.SDIRKEightSharedDStarsScalar
+open RKCert.Research.SDIRKEightSharedDStarsScalar
+#print axioms star_legendre4_remainder
+#print axioms star_cubic_remainder
+#print axioms star_shared_mesh

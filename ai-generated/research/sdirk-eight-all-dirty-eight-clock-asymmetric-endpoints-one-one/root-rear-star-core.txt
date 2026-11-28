@@ -1,0 +1,40 @@
+4.34.1
+'RKCert.Research.SDIRKEightAsymmetricRearStarCore.star_scale_at_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Research.SDIRKEightAsymmetricRearStarCore.star_scale_at_endpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Research.SDIRKEightAsymmetricRearStarCore.formal_radius_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+4.35.0
+'RKCert.Research.SDIRKEightAsymmetricRearStarCore.star_scale_at_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Research.SDIRKEightAsymmetricRearStarCore.star_scale_at_endpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Research.SDIRKEightAsymmetricRearStarCore.formal_radius_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+4.36.0
+'RKCert.Research.SDIRKEightAsymmetricRearStarCore.star_scale_at_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Research.SDIRKEightAsymmetricRearStarCore.star_scale_at_endpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Research.SDIRKEightAsymmetricRearStarCore.formal_radius_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+4.37.0-rc1
+'RKCert.Research.SDIRKEightAsymmetricRearStarCore.star_scale_at_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Research.SDIRKEightAsymmetricRearStarCore.star_scale_at_endpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Research.SDIRKEightAsymmetricRearStarCore.formal_radius_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

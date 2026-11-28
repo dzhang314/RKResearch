@@ -1,0 +1,24 @@
+strict CRT coefficient bound bits 310 degree bound 128
+exact CRT resultant degree 122 primes 5 elapsed 0.027748863998567685
+identity poly projection 0 0 (5, 3) 122 122
+strict CRT coefficient bound bits 308 degree bound 128
+exact CRT resultant degree 122 primes 5 elapsed 0.025256377994082868
+identity poly projection 0 1 (5, 3) 122 11
+pure identity 0 factor degrees [(3, 1), (1, 8)]
+ rank branch pure identity 0 h-degree 3 count 1 h monic x^3 + (-1)*x^2 + (-5/2)*x + (-1) check ('no d', 19, 7, 13, '01', ['G', '01', '02', '03', '12', '13', '23', '013', '023', '123'])
+ rank branch pure identity 0 h-degree 1 count 8 h monic x + (-1) check ('direct exact coefficient gcd', 2, [(4, 1), (9, 1)])
+strict CRT coefficient bound bits 499 degree bound 224
+exact CRT resultant degree 214 primes 8 elapsed 0.09079640699201263
+identity poly projection 1 0 (9, 5) 214 214
+strict CRT coefficient bound bits 495 degree bound 224
+exact CRT resultant degree 214 primes 8 elapsed 0.07346827600849792
+identity poly projection 1 1 (9, 5) 214 77
+strict CRT coefficient bound bits 443 degree bound 196
+exact CRT resultant degree 192 primes 7 elapsed 0.06055854599981103
+identity poly projection 1 2 (9, 5) 192 72
+pure identity 1 factor degrees [(7, 1), (24, 1), (12, 2), (4, 3), (1, 5)]
+ rank branch pure identity 1 h-degree 7 count 1 h monic x^7 + (-13/2)*x^6 + 20*x^5 + (-32)*x^4 + (-1/2)*x^3 + 13/2*x^2 + (-9/32)*x + (-9/32) check ('no d', 13, 4, 8, 'Z', ['G', '01', '02', '03', '12', '13', '23', '012', '013', '023', '123', 'Z', 'X'])
+ rank branch pure identity 1 h-degree 24 count 1 h monic x^24 + (-617/18)*x^23 + 1481/3*x^22 + (-136049/36)*x^21 + 1099463/72*x^20 + (-167164/9)*x^19 + (-3542077/32)*x^18 + 13649927/24*x^17 + (-573519991/576)*x^16 + 30447511/576*x^15 + 1266676481/576*x^14 + (-567645647/288)*x^13 + (-9110319619/4608)*x^12 + 6561434749/2304*x^11 + 4102264523/3072*x^10 + (-17944066561/9216)*x^9 + (-2001305763/2048)*x^8 + 275427911/512*x^7 + 230234313/512*x^6 + 51409993/768*x^5 + (-23304973/1152)*x^4 + (-1475293/192)*x^3 + (-325147/384)*x^2 + (-873/32)*x + 47/128 check ('no d', 11, 7, 2, '01', ['G', '01', '02', '03', '12', '012', '013', '023', '123', 'Z', 'X'])
+ rank branch pure identity 1 h-degree 12 count 2 h monic x^12 + (-78)*x^11 + 3777/2*x^10 + (-39145/2)*x^9 + 764955/8*x^8 + (-213183)*x^7 + 488841/4*x^6 + 254592*x^5 + (-1142415/4)*x^4 + (-104990)*x^3 + 467139/4*x^2 + 137931/8*x + (-267613/32) check ('subresultant exact forbidden line', 7, 0, 17, 5, 'x + 1')
+ rank branch pure identity 1 h-degree 4 count 3 h monic x^4 + (-6)*x^3 + 16*x^2 + (-16)*x + (-4) check ('direct exact coefficient gcd', 2, [(4, 1), (9, 1)])
+ rank branch pure identity 1 h-degree 1 count 5 h monic x + (-1) check ('direct exact coefficient gcd', 2, [(4, 1), (9, 1)])

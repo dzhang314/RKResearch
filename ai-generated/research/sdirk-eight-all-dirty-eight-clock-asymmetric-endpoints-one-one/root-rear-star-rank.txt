@@ -1,0 +1,22 @@
+strict CRT coefficient bound bits 139 degree bound 58
+exact CRT resultant degree 55 primes 3 elapsed 0.0035388279939070344
+ projection h 0 1 55 55
+strict CRT coefficient bound bits 127 degree bound 58
+exact CRT resultant degree 55 primes 2 elapsed 0.0014444030093727633
+ projection h 0 2 55 8
+strict CRT coefficient bound bits 67 degree bound 30
+exact CRT resultant degree 26 primes 2 elapsed 0.000693477995810099
+ projection h 1 2 26 8
+rank A1=0 factor degrees [(3, 1), (1, 5)]
+ rank branch rank A1=0 h-degree 3 count 1 h monic x^3 + (-1)*x^2 + (-5/2)*x + (-1) check ('no d', 17, 11, 16, 'C1', ['G', '01', '02', '03', '12', '13', '23', '013', '023', '123', 'C1', 'C2'])
+ rank branch rank A1=0 h-degree 1 count 5 h monic x + (-1) check ('direct exact coefficient gcd', 2, [(4, 1), (9, 1)])
+strict CRT coefficient bound bits 1731 degree bound 828
+exact CRT resultant degree 792 primes 28 elapsed 0.990058591007255
+ projection h 0 1 790 790
+strict CRT coefficient bound bits 1885 degree bound 898
+CRT modulus bits 1920 elapsed 1.0634524159977445
+exact CRT resultant degree 863 primes 30 elapsed 1.0666558369994164
+ projection h 0 2 861 64
+rank A1!=0 factor degrees [(3, 8), (1, 40)]
+ rank branch rank A1!=0 h-degree 3 count 8 h monic x^3 + (-1)*x^2 + (-5/2)*x + (-1) check ('no d', 17, 11, 16, 'C1', ['G', '01', '02', '03', '12', '13', '23', '013', '023', '123', 'C1', 'C2'])
+ rank branch rank A1!=0 h-degree 1 count 40 h monic x + (-1) check ('direct exact coefficient gcd', 2, [(4, 1), (9, 1)])

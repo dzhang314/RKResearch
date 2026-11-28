@@ -1,0 +1,5 @@
+'RKCert.Research.SDIRKEightAsymmetricRearStar.degree_drop_gaps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Research.SDIRKEightAsymmetricRearStar.star_scale_at_pair' depends on axioms: [propext, Quot.sound]
+'RKCert.Research.SDIRKEightAsymmetricRearStar.star_scale_at_endpoint' depends on axioms: [propext, Quot.sound]

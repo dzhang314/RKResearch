@@ -1,0 +1,22 @@
+Exact resultant: rational unit times s0^11 mu^15 times one degree-three amplitude polynomial.
+All s0-live specializations retain a nonzero amplitude equation and an exact cubic slope equation.
+candidate 0 degree 24 prime 103 place [92, 1]
+first-old absolute norm residue coefficients [64]
+candidate 1 degree 60 prime 127 place [5, 1]
+first-old absolute norm residue coefficients [54]
+candidate 2 degree 60 prime 103 place [98, 87, 100, 1]
+first-old absolute norm residue coefficients [16, 31, 102]
+VERIFIED: all three regular factors excluded
+Exact resultant: rational unit times s0^11 mu^15 times one degree-three amplitude polynomial.
+All s0-live specializations retain a nonzero amplitude equation and an exact cubic slope equation.
+candidate 2 degree 24 prime 103 place [29, 1]
+first-old absolute norm residue coefficients [100]
+candidate 3 degree 36 prime 103 place [100, 101, 54, 16, 1]
+first-old absolute norm residue coefficients [93, 73, 75, 98]
+candidate 4 degree 40 prime 103 place [56, 1]
+first-old absolute norm residue coefficients [89]
+candidate 5 degree 48 prime 103 place [2, 1]
+first-old absolute norm residue coefficients [76]
+candidate 6 degree 60 prime 103 place [2, 1]
+first-old absolute norm residue coefficients [76]
+VERIFIED: five selected exceptional factors excluded (indices 0,1,7 are not covered)

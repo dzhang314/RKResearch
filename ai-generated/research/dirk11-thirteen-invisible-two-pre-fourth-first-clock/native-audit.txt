@@ -1,0 +1,24 @@
+=== Lean 4.34.1 ===
+'RKResearch.DIRK11TwoPreFourthFirstClock.first_weighted_quadratic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK11TwoPreFourthFirstClock.first_old_companion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11TwoPreFourthFirstClock.first_old_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== Lean 4.35.0 ===
+'RKResearch.DIRK11TwoPreFourthFirstClock.first_weighted_quadratic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK11TwoPreFourthFirstClock.first_old_companion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11TwoPreFourthFirstClock.first_old_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== Lean 4.36.0 ===
+'RKResearch.DIRK11TwoPreFourthFirstClock.first_weighted_quadratic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK11TwoPreFourthFirstClock.first_old_companion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11TwoPreFourthFirstClock.first_old_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== Lean 4.37.0-rc1 ===
+'RKResearch.DIRK11TwoPreFourthFirstClock.first_weighted_quadratic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK11TwoPreFourthFirstClock.first_old_companion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11TwoPreFourthFirstClock.first_old_B' depends on axioms: [propext, Classical.choice, Quot.sound]

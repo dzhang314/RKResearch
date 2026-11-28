@@ -1,0 +1,40 @@
+4.34.1
+'RKResearch.DIRK11WeightedFirstK3OldContact.symmetric_divided_wedge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK11WeightedFirstK3OldContact.repeated_column_minor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK11WeightedFirstK3OldContact.old_or_other_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+4.35.0
+'RKResearch.DIRK11WeightedFirstK3OldContact.symmetric_divided_wedge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK11WeightedFirstK3OldContact.repeated_column_minor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK11WeightedFirstK3OldContact.old_or_other_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+4.36.0
+'RKResearch.DIRK11WeightedFirstK3OldContact.symmetric_divided_wedge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK11WeightedFirstK3OldContact.repeated_column_minor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK11WeightedFirstK3OldContact.old_or_other_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+4.37.0-rc1
+'RKResearch.DIRK11WeightedFirstK3OldContact.symmetric_divided_wedge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK11WeightedFirstK3OldContact.repeated_column_minor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK11WeightedFirstK3OldContact.old_or_other_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

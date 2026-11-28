@@ -1,0 +1,14 @@
+try 30 103 [100, 1]
+raw contact rank 10 on the whole 12-coordinate algebra at place 103 [100, 1]
+exact guard norm in ordinary quartic computed 30
+exact characteristic-zero distinct a support degree 2 for H
+closed by exact guard support and modular rank upper-bound on contact kernel 30
+try 60 107 [85, 1]
+raw contact rank 11 on the whole 12-coordinate algebra at place 107 [85, 1]
+exact guard norm in ordinary quartic computed 60
+exact characteristic-zero distinct a support degree 1 for b*
+closed by exact guard support and modular rank upper-bound on contact kernel 60
+try 1140 109 [27, 1]
+degree 1140 place 109 [27, 1] row minors (0, 1, 2) (0, 1) (0, 1) (0, 1)
+a,p,old,r = 13 60 81 48 other ghost 99 actual s=old or s=other, residues [('92', '60'), ('55', '60')]
+closed by full factor 1140 True

@@ -1,0 +1,9 @@
+0.07 ('ordinary hull', (0, 0), (0, 0))
+0.717 ('all six deflated old-alias complementary minors ready', (0, 0))
+1.285 ('relative old-label homogeneous resultant degrees', (0, 0))
+1.317 ('inner resultant norm all three old labels degrees', (0, 0))
+1.32 ('inner resultant norm p degrees', (0, 0))
+1.321 ('absolute contact projection process raw degrees', (0, 0))
+1.321 ('absolute contact projection reduced degrees', (0, 0))
+nonzero True
+sample residue 186 1

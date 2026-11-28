@@ -1,0 +1,11 @@
+0.064 ('ordinary hull', (0, 0), (8, 9))
+1.256 ('all six deflated old-alias complementary minors ready', (46, 52))
+36.481 ('relative old-label homogeneous resultant degrees', (264, 308))
+55.415 ('inner resultant norm all three old labels degrees', (792, 928))
+76.191 ('inner resultant norm p degrees', (1173, 1587))
+96.053 ('absolute contact projection process raw degrees', (3492, 5148))
+96.14 ('absolute contact projection reduced degrees', (3492, 5148))
+nonzero True
+physical squarefree degree 1230
+physical 1230 [(30, 1), (60, 1), (1140, 1)]
+physical coefficients SHA256: 676831cd17df1ddf2f0110e89285da862177a2f3b9a38b733896e3b08ea47d89

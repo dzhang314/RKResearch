@@ -1,0 +1,13 @@
+cofactor bidegrees [(29, 25), (29, 25), (29, 25), (29, 25), (29, 25)] three proportional shapes exact; two independent finite rank masks [(21, 18), (11, 10), (29, 25), (29, 24)]
+cofactor-live endpoint restrictions (19, 16) (18, 17)
+whole degree-preserving irreducibility modulus 23 (98, 84)
+actual eta numerator bidegrees (24, 19) (22, 17)
+small active outer endpoint exact norm actual eta=0 degree 3460 degree bound 3514 height bits 17808 CRT primes 297 modulus bits 17821 seconds 176.21900377499696
+whole small actual eta-zero factor 8 (17, 8, 16) exact/residue degrees [17, 84] [10, 84] removed [1, 1, 1, 1, 1, 1, 1] gcd unit
+whole small actual eta-zero factor 12 (37, 7, 30) exact/residue degrees [17, 84] [16, 84] removed [1] gcd unit
+whole small actual eta-zero factor 12 (29, 19, 6) exact/residue degrees [17, 84] [16, 84] removed [1] gcd unit
+whole small actual eta-zero factor 12 (17, 12, 12) exact/residue degrees [17, 84] [16, 80] removed [1] gcd unit
+whole small actual eta-zero factor 15 (37, 8, 8) exact/residue degrees [17, 84] [16, 84] removed [1] gcd unit
+exact entire eta degree57 field migrates to forbidden r0 (61, 48, 47) simple derivatives (28, 35) auxiliary degree 324 full b degrees (17, 84, 6)
+whole degree1332 field fails actual zero-eta terminal rank mark (31, 30, 12) b-degrees (17, 84) simple derivatives (29, 22) terminal reciprocal coefficients (13, 13, 8) K0(s), P(s), positive-scale-free rank residue (19, 15, 25)
+actual eta=0 exhausted; seconds 191.455

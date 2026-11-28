@@ -1,0 +1,9 @@
+cofactor bidegrees [(29, 25), (29, 25), (29, 25), (29, 25), (29, 25)] three proportional shapes exact; two independent finite rank masks [(21, 18), (11, 10), (29, 25), (29, 24)]
+cofactor-live endpoint restrictions (19, 16) (18, 17)
+whole degree-preserving irreducibility modulus 23 (98, 84)
+actual origin rank & mass anchors (14, 8) (32, 28)
+small active outer endpoint exact norm origin 1/36 pure rank anchor degree 628 degree bound 648 height bits 3191 CRT primes 54 modulus bits 3241 seconds 1.8323276169976452
+complete degree8 saturation [1, 1, 1, 1] unit gcd at (17, 8, 16) degrees (4, 28, 84)
+whole origin width field 96 (23, 22, 5) degrees (8, 28, 82) pair and triple gcd degrees (2, 0)
+whole origin width field 204 (19, 5, 2) degrees (8, 28, 83) pair and triple gcd degrees (1, 0)
+complete origin b1=1/36 exit; seconds 5.105

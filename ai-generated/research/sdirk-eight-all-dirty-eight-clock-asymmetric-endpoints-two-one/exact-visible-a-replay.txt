@@ -1,0 +1,39 @@
+exact roles A2 A2 guarded h degree 46
+  h field degree 46 multiplicity 1 ('subresultant exact forbidden line', 23, 0, 13, 7, 'x + 4')
+exact roles A2 A3 guarded h degree 31
+  h field degree 4 multiplicity 1 ('subresultant exact forbidden line', 24, 0, 19, 7, 'x + 15')
+  h field degree 2 multiplicity 1 ('direct exact coefficient gcd', 0, [])
+  h field degree 25 multiplicity 1 ('subresultant exact forbidden line', 23, 0, 31, 26, 'x + 6')
+exact roles A2 S guarded h degree 31
+  h field degree 31 multiplicity 1 ('subresultant exact forbidden line', 23, 0, 11, 7, 'x + 7')
+exact roles A3 A2 guarded h degree 136
+  h field degree 3 multiplicity 1 ('linear true guard remainder', 3, 11, 5, 'x + 6')
+  h field degree 4 multiplicity 1 ('linear true guard remainder', 18, 19, 1, 'x + 16')
+  h field degree 8 multiplicity 1 ('linear true guard remainder', 3, 23, 19, 'x + 4')
+  h field degree 12 multiplicity 1 ('subresultant exact forbidden line', 5, 0, 17, 5, 'x + 7')
+  h field degree 24 multiplicity 1 ('subresultant exact forbidden line', 8, 0, 11, 5, 'x + 6')
+  h field degree 39 multiplicity 1 ('subresultant exact forbidden line', 13, 0, 37, 22, 'x + 15')
+  h field degree 46 multiplicity 1 ('subresultant exact forbidden line', 23, 0, 13, 7, 'x + 1')
+exact roles A3 A3 guarded h degree 97
+  h field degree 2 multiplicity 1 ('direct exact coefficient gcd', 0, [])
+  h field degree 4 multiplicity 1 ('subresultant exact forbidden line', 24, 0, 19, 7, 'x + 4')
+  h field degree 12 multiplicity 1 ('subresultant exact forbidden line', 24, 0, 31, 1, 'x + 22')
+  h field degree 12 multiplicity 1 ('subresultant exact forbidden line', 5, 0, 17, 9, 'x + 11')
+  h field degree 18 multiplicity 1 ('subresultant exact forbidden line', 13, 0, 17, 1, 'x + 3')
+  h field degree 24 multiplicity 1 ('subresultant exact forbidden line', 8, 0, 41, 3, 'x')
+  h field degree 25 multiplicity 1 ('subresultant exact forbidden line', 26, 0, 31, 22, 'x + 21')
+exact roles A3 S guarded h degree 112
+  h field degree 3 multiplicity 1 ('linear true guard remainder', 3, 11, 5, 'x + 6')
+  h field degree 4 multiplicity 1 ('linear true guard remainder', 18, 19, 6, 'x + 1')
+  h field degree 5 multiplicity 1 ('linear true guard remainder', 3, 29, 14, 'x + 15')
+  h field degree 12 multiplicity 1 ('subresultant exact forbidden line', 5, 0, 17, 5, 'x + 7')
+  h field degree 24 multiplicity 1 ('subresultant exact forbidden line', 8, 0, 11, 5, 'x + 6')
+  h field degree 31 multiplicity 1 ('subresultant exact forbidden line', 23, 0, 11, 7, 'x + 7')
+  h field degree 33 multiplicity 1 ('subresultant exact forbidden line', 13, 0, 13, 10, 'x + 2')
+exact roles S A2 guarded h degree 0
+exact roles S A3 guarded h degree 36
+  h field degree 1 multiplicity 2 ('direct exact coefficient gcd', 2, [(23, 2)])
+  h field degree 2 multiplicity 2 ('direct exact coefficient gcd', 0, [])
+  h field degree 15 multiplicity 2 ('direct exact coefficient gcd', 2, [(23, 2)])
+exact roles S S guarded h degree 0
+both-D front, one-D rear seeing physical front endpoint: all nine true role pairs excluded

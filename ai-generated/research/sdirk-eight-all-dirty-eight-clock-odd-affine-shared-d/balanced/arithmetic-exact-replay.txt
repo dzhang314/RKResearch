@@ -1,0 +1,41 @@
+start v projection 0 1
+phase v projection 0 1 (33, 38, 0) [((3, 0, 0), 1), ((6, 0, 0), 1), ((3, 7, 0), 1), ((21, 31, 0), 1)]
+start v projection 0 2
+phase v projection 0 2 (48, 50, 0) [((3, 0, 0), 1), ((6, 0, 0), 1), ((0, 4, 0), 1), ((39, 46, 0), 1)]
+start v projection 0 3
+phase v projection 0 3 (50, 40, 0) [((3, 0, 0), 1), ((6, 0, 0), 1), ((41, 40, 0), 1)]
+start v projection 1 2
+phase v projection 1 2 (30, 64, 0) [((24, 49, 0), 1), ((3, 7, 0), 1), ((3, 8, 0), 1)]
+start v projection 1 3
+phase v projection 1 3 (38, 43, 0) [((3, 0, 0), 1), ((6, 0, 0), 1), ((29, 43, 0), 1)]
+exact arithmetic d projection (3, 7, 0) (1, 3) 332 common 331
+exact arithmetic d projection (3, 7, 0) (0, 3) 407 common 54
+exact arithmetic d projection (3, 7, 0) (1, 2) 401 common 11
+strict CRT coefficient bound bits 7989 degree bound 1802
+CRT modulus bits 1920 elapsed [seconds omitted]
+CRT modulus bits 3840 elapsed [seconds omitted]
+CRT modulus bits 5760 elapsed [seconds omitted]
+CRT modulus bits 7680 elapsed [seconds omitted]
+exact CRT resultant degree 1802 primes 125 elapsed [seconds omitted]
+exact arithmetic d projection (21, 31, 0) (1, 3) 1802 common 1800
+strict CRT coefficient bound bits 7876 degree bound 2111
+CRT modulus bits 1920 elapsed [seconds omitted]
+CRT modulus bits 3840 elapsed [seconds omitted]
+CRT modulus bits 5760 elapsed [seconds omitted]
+CRT modulus bits 7680 elapsed [seconds omitted]
+exact CRT resultant degree 2111 primes 124 elapsed [seconds omitted]
+exact arithmetic d projection (21, 31, 0) (0, 3) 2111 common 341
+strict CRT coefficient bound bits 10559 degree bound 2274
+CRT modulus bits 1920 elapsed [seconds omitted]
+CRT modulus bits 3840 elapsed [seconds omitted]
+CRT modulus bits 5760 elapsed [seconds omitted]
+CRT modulus bits 7680 elapsed [seconds omitted]
+CRT modulus bits 9600 elapsed [seconds omitted]
+exact CRT resultant degree 2274 primes 165 elapsed [seconds omitted]
+exact arithmetic d projection (21, 31, 0) (1, 2) 2274 common 51
+pure-d exact 3 exclusion at p,d,u 13 8 6
+pure-d exact 6 exclusion at p,d,u 13 3 6
+exact d-field 2 all u roots on true guard 1 degree 2 at stable place 13 6 0
+exact d-field 3 all u roots on true guard 6 degree 1 at stable place 17 11 6
+exact d-field 6 all u roots on true guard 6 degree 1 at stable place 41 4 22
+shared-D arithmetic/arithmetic balanced end phase excluded for either M degree

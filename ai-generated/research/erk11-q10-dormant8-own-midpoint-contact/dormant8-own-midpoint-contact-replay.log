@@ -1,0 +1,39 @@
+cofactor bidegrees [(29, 25), (29, 25), (29, 25), (29, 25), (29, 25)] three proportional shapes exact; two independent finite rank masks [(21, 18), (11, 10), (29, 25), (29, 24)]
+cofactor-live endpoint restrictions (19, 16) (18, 17)
+whole degree-preserving irreducibility modulus 23 (98, 84)
+own midpoint contact raw/live and deflations [((44, 34), (20, 16), [(0, (1, 0)), (7, (2, 2)), (9, (3, 2)), (19, (8, 7)), (20, (10, 7))]), ((41, 35), (18, 18), [(0, (1, 0)), (1, (0, 1)), (16, (11, 6)), (17, (11, 10))])]
+double-contact derivative chord 0 [(34, 25), (33, 25)] raw gcd (0, 0) same-side comparison (85, 66)
+double-contact derivative chord 1 [(29, 29), (29, 28)] raw gcd (0, 1) same-side comparison (76, 73)
+double-contact chord PIs [((81, 68), (81, 68), [], 2656), ((80, 70), (80, 67), [(1, (0, 1)), (1, (0, 1)), (1, (0, 1))], 2646)]
+using exact midpoint-contact projection fixture 0 74650977b8edad0e9db5bfa6766e7ef3079b1868443a48e303f08e651d84718f
+complete exact midpoint-contact inventory 0 [(1, 126, 0), (4, 2, -2), (4, 2, -8/5), (8, 105, 0), (11, 2, -71/14), (11, 2, -1403/330), (12, 6, 0), (57, 5, 0), (1215, 1, 0)]
+whole opposite-root small factor 4 (23, 4, 18) exact/residue degrees [15, 66] [15, 66] removed [] gcd unit
+whole opposite-root small factor 4 (17, 16, 14) exact/residue degrees [16, 68] [14, 68] removed [1, 1] gcd unit
+whole opposite-root small factor 11 (17, 10, 4) exact/residue degrees [16, 68] [15, 68] removed [1] gcd unit
+whole opposite-root small factor 11 (41, 36, 32) exact/residue degrees [15, 66] [15, 66] removed [] gcd unit
+whole opposite-root small factor 12 (23, 8, 20) exact/residue degrees [16, 68] [15, 68] removed [1] gcd unit
+whole opposite-root small factor 8 (19, 13, 4) exact/residue degrees [16, 68] [11, 68] removed [1, 1, 1, 1, 1] gcd unit
+small active outer endpoint exact norm midpoint-contact exact auxiliary (0, 57) degree 300 degree bound 312 height bits 1357 CRT primes 23 modulus bits 1381 seconds 0.2157804939924972
+whole exact midpoint-contact slope transfer 0 57 300 (17, 6, 4, 16, 3) [16, 68, 6]
+complete regular midpoint double-contact rejection 0 1215 (47, 45, 30) (25, 19) b degrees [16, 68] Q [46, 30, 35, 20, 28] ordinary rows [[24, 45, 33, 25, 38, 30, 15, 29], [5, 38, 17, 18, 16, 33, 16, 22]] actual clocks, scales and determinant [6, 10, 3, 46, 32, 2, 42, 4, 28]
+using exact midpoint-contact projection fixture 1 46bd764e1ad566a4886fb425e70b93847deb59712c13d133b74892b4c1e525fb
+complete exact midpoint-contact inventory 1 [(1, 60, 0), (2, 1, 0), (3, 1, 0), (4, 1, 0), (4, 3, 0), (8, 105, 0), (9, 1, 0), (12, 2, -1442/275), (12, 2, -1244/275), (12, 10, 0), (14, 1, 0), (15, 2, 0), (18, 1, 0), (36, 1, 0), (57, 5, 0), (1135, 1, 0)]
+whole opposite-root small factor 2 (19, 7, 2) exact/residue degrees [18, 67] [17, 67] removed [1] gcd unit
+whole opposite-root small factor 3 (19, 12, 3) exact/residue degrees [18, 67] [17, 67] removed [1] gcd unit
+whole opposite-root small factor 4 (23, 6, 13) exact/residue degrees [18, 67] [17, 67] removed [1] gcd unit
+whole opposite-root small factor 9 (17, 11, 3) exact/residue degrees [18, 67] [17, 67] removed [1] gcd unit
+whole opposite-root small factor 14 (17, 9, 8) exact/residue degrees [17, 66] [17, 66] removed [] gcd unit
+whole opposite-root small factor 12 (29, 19, 6) exact/residue degrees [18, 67] [17, 67] removed [1] gcd unit
+whole opposite-root small factor 12 (37, 7, 30) exact/residue degrees [18, 67] [17, 67] removed [1] gcd unit
+whole opposite-root small factor 15 (23, 18, 21) exact/residue degrees [18, 67] [17, 67] removed [1] gcd unit
+whole opposite-root small factor 4 (23, 4, 18) exact/residue degrees [17, 65] [17, 65] removed [] gcd unit
+whole opposite-root small factor 12 (17, 12, 12) exact/residue degrees [18, 67] [16, 62] removed [1, 1] gcd unit
+whole opposite-root small factor 8 (37, 33, 17) exact/residue degrees [18, 67] [13, 67] removed [1, 1, 1, 1, 1] gcd unit
+small active outer endpoint exact norm midpoint-contact exact auxiliary (1, 18) degree 354 degree bound 360 height bits 1856 CRT primes 31 modulus bits 1861 seconds 0.4011598020006204
+whole exact midpoint-contact slope transfer 1 18 354 (29, 12, 3, 2, 5) [18, 67, 9]
+small active outer endpoint exact norm midpoint-contact exact auxiliary (1, 36) degree 408 degree bound 414 height bits 1962 CRT primes 33 modulus bits 1981 seconds 0.3933786069974303
+whole exact midpoint-contact slope transfer 1 36 408 (37, 9, 29, 27, 8) [18, 67, 9]
+small active outer endpoint exact norm midpoint-contact exact auxiliary (1, 57) degree 318 degree bound 324 height bits 1463 CRT primes 25 modulus bits 1501 seconds 0.2809480089927092
+whole exact midpoint-contact slope transfer 1 57 318 (19, 10, 3, 9, 12) [18, 67, 6]
+complete regular midpoint double-contact rejection 1 1135 (41, 30, 3) (21, 30) b degrees [18, 67] Q [13, 34, 17, 16, 25] ordinary rows [[34, 2, 30, 7, 16, 3, 35, 9], [27, 8, 17, 34, 39, 22, 11, 22]] actual clocks, scales and determinant [9, 11, 2, 24, 13, 2, 29, 23, 40]
+own midpoint double-contact exits both seconds 10.973

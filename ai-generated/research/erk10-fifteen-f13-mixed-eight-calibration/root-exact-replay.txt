@@ -1,0 +1,1 @@
+Scalar, input generator, guarded decoder and blind decoder reproduced byte-for-byte; C++ freshly compiled.

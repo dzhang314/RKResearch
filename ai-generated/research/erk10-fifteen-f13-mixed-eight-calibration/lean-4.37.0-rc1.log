@@ -1,0 +1,5 @@
+'RKCert.ERK10MixedEightCalibration.firstVPrimitiveCalibration' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.ERK10MixedEightCalibration.projectedOffsetRatio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.ERK10MixedEightCalibration.projectedFourthIntercept' depends on axioms: [propext, Classical.choice, Quot.sound]

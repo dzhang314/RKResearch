@@ -1,0 +1,37 @@
+strict CRT coefficient bound bits 5040 degree bound 2574
+CRT modulus bits 1920 elapsed 3.413664609994157
+CRT modulus bits 3840 elapsed 6.4717550549976295
+exact CRT resultant degree 2493 primes 79 elapsed 8.750206789001822
+strict CRT coefficient bound bits 5479 degree bound 2799
+CRT modulus bits 1920 elapsed 4.333937974006403
+CRT modulus bits 3840 elapsed 8.03524113399908
+exact CRT resultant degree 2718 primes 86 elapsed 11.256922134998604
+A2 h projections 2462 2687 gcd 232
+ irreducible degree 18 multiplicity 1 stable no-u place (13, 8, '02', ['G', '02', '03', '13', '23', '012', '013', '123', 'Z', 'X'])
+ irreducible degree 36 multiplicity 1 stable no-u place (31, 29, '01', ['P'])
+ irreducible degree 58 multiplicity 1 stable no-u place (13, 7, '12', ['G', 'P', '01', '02', '03', '12', '13', '23', '012', '023', 'Z', 'X'])
+ irreducible degree 120 multiplicity 1 stable no-u place (13, 7, '12', ['G', 'P', '01', '02', '03', '12', '13', '23', '012', '023', 'Z', 'X'])
+strict CRT coefficient bound bits 4456 degree bound 2088
+CRT modulus bits 1920 elapsed 2.8242710329941474
+CRT modulus bits 3840 elapsed 5.230806264007697
+exact CRT resultant degree 2007 primes 70 elapsed 6.059794362998218
+strict CRT coefficient bound bits 4858 degree bound 2313
+CRT modulus bits 1920 elapsed 2.9898787739948602
+CRT modulus bits 3840 elapsed 5.667775858993991
+exact CRT resultant degree 2232 primes 76 elapsed 7.018648187004146
+A3 h projections 1976 2201 gcd 124
+ irreducible degree 18 multiplicity 1 stable no-u place (13, 5, 'Z', ['G', 'P', '01', '02', '03', '12', '13', '23', '012', '013', '023', 'Z', 'X'])
+ irreducible degree 18 multiplicity 1 stable no-u place (13, 3, '01', ['P'])
+ irreducible degree 22 multiplicity 1 stable no-u place (13, 7, 'Z', ['G', 'P', '01', '02', '03', '13', '23', '012', '013', '023', '123', 'Z', 'X'])
+ irreducible degree 66 multiplicity 1 stable no-u place (37, 26, 'P', ['G', 'P', '01', '02', '03', '12', '13', '23', '012', '013', '023', '123', 'Z', 'X'])
+strict CRT coefficient bound bits 3034 degree bound 1548
+CRT modulus bits 1920 elapsed 1.621698793998803
+exact CRT resultant degree 1467 primes 48 elapsed 2.4183379400055856
+strict CRT coefficient bound bits 3438 degree bound 1773
+CRT modulus bits 1920 elapsed 1.8957636519917287
+exact CRT resultant degree 1692 primes 54 elapsed 3.285902936986531
+S h projections 1428 1653 gcd 178
+ irreducible degree 66 multiplicity 1 stable no-u place (13, 8, 'Z', ['G', '01', '02', '03', '12', '13', '23', '012', '013', '123', 'Z', 'X'])
+ irreducible degree 9 multiplicity 2 stable no-u place (23, 12, '01', ['G', 'P', '01', '02', '03', '12', '13', '23', '012', '023', '123', 'Z', 'X'])
+ irreducible degree 10 multiplicity 4 stable no-u place (13, 3, '01', ['G', 'P', '01', '03', '12', '13', '23', '012', '023', '123', 'Z', 'X'])
+ irreducible degree 6 multiplicity 9 stable no-u place (19, 8, 'P', ['P'])

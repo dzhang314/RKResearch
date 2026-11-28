@@ -1,0 +1,4 @@
+'RKCert.ReviewedNative.SDIRK8HoleSevenExceptionalArithmeticRear.rearProduct' depends on axioms: [propext, Quot.sound]
+'RKCert.ReviewedNative.SDIRK8HoleSevenExceptionalArithmeticRear.terminal' depends on axioms: [propext]
+'RKCert.ReviewedNative.SDIRK8HoleSevenExceptionalArithmeticRear.signedProjection' depends on axioms: [propext,
+ Quot.sound]

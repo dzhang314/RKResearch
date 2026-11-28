@@ -1,0 +1,6 @@
+exact padded samples 4541
+exact reconstructed degree 4174
+modular common diagonal upper degree 2754
+exact monic fingerprint 281acfb75e7a33538cd5b59044201e6c302d3950794a15d3000480b2d750de94
+full exact diagonal factorization [(1, 288), (3, 2), (3, 4), (4, 30), (4, 144), (12, 4), (12, 12), (30, 8), (42, 4), (144, 8), (1420, 1)]
+all ordinary-arithmetic rear branches excluded {((1, 288), 'literal diagonal guard'): 1, ((1420, 1), 'diagonal-unit'): 1, ((3, 2), 'full r unit'): 1, ((12, 4), 'C0'): 3, ((3, 4), 'C0'): 1, ((42, 4), 'K0'): 5, ((30, 8), 'h'): 2, ((144, 8), 'actual fifth-slope guard'): 3, ((12, 12), 'C0'): 4, ((4, 30), 'C0'): 2, ((4, 144), 'literal diagonal guard'): 1}

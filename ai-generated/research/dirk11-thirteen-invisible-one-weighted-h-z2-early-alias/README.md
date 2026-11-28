@@ -288,3 +288,9 @@ tower in a characteristic-zero coefficient field. No order,
 integrality of a hypothetical tableau, or analytic realization is
 assumed. These are source and exact arithmetic proofs, not a
 newly claimed native Lean tableau theorem.
+
+The [four scalar lemmas](../../lean/RKCert/ReviewedNative/DIRK11EarlyAliasCardinal.lean)
+cover the reconstruction, post-driver diagonal, cardinal correction and
+alias elimination. They pass Lean 4.34.1, 4.35.0, 4.36.0 and 4.37.0-rc1
+with no Mathlib import; see the [audit](lean-portable-replay.txt). They do
+not formalize the full chronology or the two exact clock-field replays.

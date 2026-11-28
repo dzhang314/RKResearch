@@ -1,0 +1,15 @@
+cofactor bidegrees [(29, 25), (29, 25), (29, 25), (29, 25), (29, 25)] three proportional shapes exact; two independent finite rank masks [(21, 18), (11, 10), (29, 25), (29, 24)]
+cofactor-live endpoint restrictions (19, 16) (18, 17)
+whole degree-preserving irreducibility modulus 23 (98, 84)
+small active outer endpoint exact norm literal central right response X_R(s)=0 degree 1074 degree bound 1092 height bits 5580 CRT primes 94 modulus bits 5641 seconds 24.570510998004465
+whole central-reverse small factor 2 (17, 7, 9) exact/residue degrees [5, 82] [5, 82] removed [] gcd unit
+whole central-reverse small factor 2 (19, 5, 17) exact/residue degrees [6, 84] [5, 83] removed [1] gcd unit
+whole central-reverse small factor 4 (23, 4, 18) exact/residue degrees [5, 81] [5, 81] removed [] gcd unit
+whole central-reverse small factor 4 (17, 16, 14) exact/residue degrees [6, 84] [5, 84] removed [1] gcd unit
+whole central-reverse small factor 8 (17, 8, 16) exact/residue degrees [6, 84] [5, 84] removed [1] gcd unit
+whole central-reverse small factor 12 (37, 7, 30) exact/residue degrees [6, 84] [5, 84] removed [1] gcd unit
+whole central-reverse small factor 12 (17, 12, 12) exact/residue degrees [6, 84] [5, 80] removed [1] gcd unit
+exact central migration 44 slope index 19 aux norm degree 116 full place (47, 34, 20) simple derivatives (29, 3)
+exact central migration 56 slope index 20 aux norm degree 136 full place (23, 11, 2) simple derivatives (19, 12)
+whole central F568 has one affine width residue (61, 20, 39) degrees (6, 84) simple derivatives (60, 34) actual clocks [44, 36] X_R(s), literal V_R(9) (0, 0) ordinary reduced (25, 43) lambda-free 11
+actual reverse central affine zero exhausted; seconds 33.780

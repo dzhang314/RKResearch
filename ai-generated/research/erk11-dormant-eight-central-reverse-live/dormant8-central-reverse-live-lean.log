@@ -1,0 +1,48 @@
+Lean 4.34.1
+'RKResearch.ERK11Dormant8CentralReverseLiveArithmetic.oppositeResponseKillsStageRead' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.ERK11Dormant8CentralReverseLiveArithmetic.soleOverlapClearing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.ERK11Dormant8CentralReverseLiveArithmetic.momentScalarExpansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.ERK11Dormant8CentralReverseLiveArithmetic.centralReverseFactorDegrees' does not depend on any axioms
+'RKResearch.ERK11Dormant8CentralReverseLiveArithmetic.reducedOrdinaryResidues' does not depend on any axioms
+Lean 4.35.0
+'RKResearch.ERK11Dormant8CentralReverseLiveArithmetic.oppositeResponseKillsStageRead' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.ERK11Dormant8CentralReverseLiveArithmetic.soleOverlapClearing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.ERK11Dormant8CentralReverseLiveArithmetic.momentScalarExpansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.ERK11Dormant8CentralReverseLiveArithmetic.centralReverseFactorDegrees' does not depend on any axioms
+'RKResearch.ERK11Dormant8CentralReverseLiveArithmetic.reducedOrdinaryResidues' does not depend on any axioms
+Lean 4.36.0
+'RKResearch.ERK11Dormant8CentralReverseLiveArithmetic.oppositeResponseKillsStageRead' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.ERK11Dormant8CentralReverseLiveArithmetic.soleOverlapClearing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.ERK11Dormant8CentralReverseLiveArithmetic.momentScalarExpansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.ERK11Dormant8CentralReverseLiveArithmetic.centralReverseFactorDegrees' does not depend on any axioms
+'RKResearch.ERK11Dormant8CentralReverseLiveArithmetic.reducedOrdinaryResidues' does not depend on any axioms
+Lean 4.37.0-rc1
+'RKResearch.ERK11Dormant8CentralReverseLiveArithmetic.oppositeResponseKillsStageRead' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.ERK11Dormant8CentralReverseLiveArithmetic.soleOverlapClearing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.ERK11Dormant8CentralReverseLiveArithmetic.momentScalarExpansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.ERK11Dormant8CentralReverseLiveArithmetic.centralReverseFactorDegrees' does not depend on any axioms
+'RKResearch.ERK11Dormant8CentralReverseLiveArithmetic.reducedOrdinaryResidues' does not depend on any axioms

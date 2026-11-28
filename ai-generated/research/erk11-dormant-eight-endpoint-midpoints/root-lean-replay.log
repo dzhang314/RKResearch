@@ -1,0 +1,24 @@
+4.34.1
+'RKResearch.ERK11Dormant8EndpointMidpointsArithmetic.endpointAttachedSingletonCancels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.ERK11Dormant8EndpointMidpointsArithmetic.leftMidpointAliasOrdinaryScores' does not depend on any axioms
+'RKResearch.ERK11Dormant8EndpointMidpointsArithmetic.rightMidpointAliasOrdinaryScores' does not depend on any axioms
+4.35.0
+'RKResearch.ERK11Dormant8EndpointMidpointsArithmetic.endpointAttachedSingletonCancels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.ERK11Dormant8EndpointMidpointsArithmetic.leftMidpointAliasOrdinaryScores' does not depend on any axioms
+'RKResearch.ERK11Dormant8EndpointMidpointsArithmetic.rightMidpointAliasOrdinaryScores' does not depend on any axioms
+4.36.0
+'RKResearch.ERK11Dormant8EndpointMidpointsArithmetic.endpointAttachedSingletonCancels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.ERK11Dormant8EndpointMidpointsArithmetic.leftMidpointAliasOrdinaryScores' does not depend on any axioms
+'RKResearch.ERK11Dormant8EndpointMidpointsArithmetic.rightMidpointAliasOrdinaryScores' does not depend on any axioms
+4.37.0-rc1
+'RKResearch.ERK11Dormant8EndpointMidpointsArithmetic.endpointAttachedSingletonCancels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.ERK11Dormant8EndpointMidpointsArithmetic.leftMidpointAliasOrdinaryScores' does not depend on any axioms
+'RKResearch.ERK11Dormant8EndpointMidpointsArithmetic.rightMidpointAliasOrdinaryScores' does not depend on any axioms

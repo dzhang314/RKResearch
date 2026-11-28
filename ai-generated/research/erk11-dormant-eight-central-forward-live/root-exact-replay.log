@@ -1,0 +1,21 @@
+cofactor bidegrees [(29, 25), (29, 25), (29, 25), (29, 25), (29, 25)] three proportional shapes exact; two independent finite rank masks [(21, 18), (11, 10), (29, 25), (29, 24)]
+cofactor-live endpoint restrictions (19, 16) (18, 17)
+whole degree-preserving irreducibility modulus 23 (98, 84)
+true central left support width anchor (35, 30) (21, 18) same primitive temporal numerator
+small active outer endpoint exact norm literal central left response X_L(s)=0 degree 3466 degree bound 3528 height bits 17829 CRT primes 298 modulus bits 17881 seconds 170.5970818969945
+whole central-forward small factor 4 (29, 21, 18) exact/residue degrees [17, 83] [17, 83] removed [] gcd unit
+whole central-forward small factor 2 (17, 7, 9) exact/residue degrees [17, 82] [17, 82] removed [] gcd unit
+whole central-forward small factor 2 (19, 7, 2) exact/residue degrees [18, 84] [17, 84] removed [1] gcd unit
+whole central-forward small factor 11 (41, 36, 32) exact/residue degrees [17, 81] [17, 81] removed [] gcd unit
+whole central-forward small factor 4 (23, 4, 18) exact/residue degrees [17, 81] [17, 81] removed [] gcd unit
+whole central-forward small factor 11 (17, 9, 7) exact/residue degrees [18, 84] [17, 84] removed [1] gcd unit
+whole central-forward small factor 8 (17, 8, 16) exact/residue degrees [18, 84] [12, 84] removed [1, 1, 1, 1, 1, 1] gcd unit
+whole central-forward small factor 4 (17, 16, 14) exact/residue degrees [18, 84] [16, 84] removed [1, 1] gcd unit
+whole central-forward small factor 12 (23, 8, 20) exact/residue degrees [18, 84] [17, 84] removed [1] gcd unit
+exact central forward migration 48 1 guard index 25 aux norm degree 738 full place (37, 24, 15) simple derivatives (16, 5) b degrees [18, 84, 18]
+exact central forward migration 66 1 guard index 16 aux norm degree 330 full place (41, 21, 6) simple derivatives (4, 20) b degrees [18, 84, 6]
+exact central forward migration 120 1 guard index 17 aux norm degree 414 full place (47, 36, 14) simple derivatives (27, 37) b degrees [18, 84, 10]
+exact central forward migration 138 1 guard index 24 aux norm degree 441 full place (53, 8, 45) simple derivatives (29, 50) b degrees [18, 84, 9]
+exact central forward migration 57 6 guard index 16 aux norm degree 330 full place (61, 48, 47) simple derivatives (28, 24) b degrees [18, 84, 6]
+whole central forward F1147 has one affine width residue (41, 38, 32) degrees (18, 84) simple derivatives (23, 15) literal W(s)r8, H D8 (32, 32) N_a,T_a,N_d,T_d (0, 21, 36, 38) ordinary reduced (20, 27) lambda-free 23
+actual forward central affine zero exhausted; seconds 215.736

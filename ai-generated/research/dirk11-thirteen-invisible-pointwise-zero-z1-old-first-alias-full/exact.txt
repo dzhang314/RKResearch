@@ -1,0 +1,7 @@
+old numerical ghost alias : resultant degree 45 , irreducible D24 and unique guarded linear recovery
+fourth weighted first support with zero G : resultant degree 56 , irreducible D24 and unique guarded linear recovery
+The two fields are distinct; no real-root selection is made.
+Exact monic normalized clock and all chronological roles at 103.
+Both first ghosts before b: exact affine tap and second weighted primitive contradict.
+Second ghost between b and a: exact arbitrary-number cubics are incompatible.
+Both b and a before second ghost: exact geometry-independent pure E fifth contradiction.

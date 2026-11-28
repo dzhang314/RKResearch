@@ -1,0 +1,24 @@
+=== Lean 4.34.1 ===
+'RKResearch.DIRK11OldAliasFull.paired_sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11OldAliasFull.pre_fourth_leader' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11OldAliasFull.between_gates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11OldAliasFull.fifth_tap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11OldAliasFull.fifth_primitive_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== Lean 4.35.0 ===
+'RKResearch.DIRK11OldAliasFull.paired_sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11OldAliasFull.pre_fourth_leader' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11OldAliasFull.between_gates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11OldAliasFull.fifth_tap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11OldAliasFull.fifth_primitive_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== Lean 4.36.0 ===
+'RKResearch.DIRK11OldAliasFull.paired_sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11OldAliasFull.pre_fourth_leader' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11OldAliasFull.between_gates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11OldAliasFull.fifth_tap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11OldAliasFull.fifth_primitive_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== Lean 4.37.0-rc1 ===
+'RKResearch.DIRK11OldAliasFull.paired_sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11OldAliasFull.pre_fourth_leader' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11OldAliasFull.between_gates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11OldAliasFull.fifth_tap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK11OldAliasFull.fifth_primitive_clear' depends on axioms: [propext, Classical.choice, Quot.sound]

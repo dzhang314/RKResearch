@@ -1,0 +1,17 @@
+1 1
+2 1
+3 2
+4 4
+5 9
+6 20
+7 48
+8 115
+9 286
+10 719
+11 1842
+12 4766
+all 7813 exact rooted conditions through order twelve passed
+common denominator: 349241073553308482762149533600000000000
+next bush, tall, mixed: 67/246343680 -27817442027/43016085504000 -1003/1034643456
+gcd of bush and tall numerators: 1
+mixed/bush numerator Bezout coefficients: -494 -33

@@ -1,0 +1,4 @@
+Rooted tuples by order: [1, 1, 2, 4, 9, 20, 48, 115, 286, 719, 1842, 4766] total: 7813
+Common denominator: 349241073553308482762149533600000000000 diagonal entries: 0 1/60
+Scaled next-order bush/tall/mixed: 67/246343680 -27817442027/43016085504000 -1003/1034643456
+Bush/mixed numerator Bezout: -494 -33

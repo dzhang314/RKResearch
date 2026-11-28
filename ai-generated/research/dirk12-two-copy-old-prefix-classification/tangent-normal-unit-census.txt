@@ -1,0 +1,44 @@
+2 exponent cutoff 1 tested projective classes 6
+3 exponent cutoff 1 tested projective classes 12
+5 exponent cutoff 1 tested projective classes 30
+7 exponent cutoff 1 tested projective classes 56
+11 exponent cutoff 0 tested projective classes 12
+D 210 signed divisors 32
+all eight unit tests: 3/7 (7, 3, -4, -1, 1, -6, -25, 27)
+all eight unit tests: 1/5 (5, 1, -4, -3, -5, -10, -25, 35)
+all eight unit tests: -1/5 (5, -1, -6, -7, -15, -20, -15, 135)
+all eight unit tests: -3/5 (5, -3, -8, -11, -25, -30, 35, 315)
+all eight unit tests: 6/5 (5, 6, 1, 7, 20, 15, 125, 135)
+all eight unit tests: 1/3 (3, 1, -2, -1, -1, -4, -7, 7)
+all eight unit tests: 2/3 (3, 2, -1, 1, 4, 1, 5, 7)
+all eight unit tests: -1/2 (2, -1, -3, -4, -9, -11, 3, 42)
+all eight unit tests: 3/2 (2, 3, 1, 4, 11, 9, 35, 42)
+all eight unit tests: 1/10 (10, 1, -9, -8, -15, -25, -105, 210)
+all eight unit tests: 7/10 (10, 7, -3, 4, 15, 5, 75, 90)
+all eight unit tests: 4/7 (7, 4, -3, 1, 6, -1, 3, 27)
+all eight unit tests: 4/5 (5, 4, -1, 3, 10, 5, 35, 35)
+all eight unit tests: 1/4 (4, 1, -3, -2, -3, -7, -15, 18)
+all eight unit tests: 5/8 (8, 5, -3, 2, 9, 1, 21, 42)
+all eight unit tests: 6/11 (11, 6, -5, 1, 8, -3, -7, 63)
+all eight unit tests: 11/20 (20, 11, -9, 2, 15, -5, -15, 210)
+all eight unit tests: 9/20 (20, 9, -11, -2, 5, -15, -175, 210)
+primitive rational candidates 1015 all eight tests 18
+-3/5 literal prefix denominator outside part 165906125882331239642828410323957839476223599426488316389374876471
+-1/2 literal prefix denominator outside part 271848122738219810503925307922513
+-1/5 literal prefix denominator outside part 158347665550049575655961013511
+1/10 literal prefix denominator outside part 4173756553872134488073065756973
+1/5 literal prefix denominator outside part 9195113935969
+1/4 literal prefix denominator outside part 46483
+1/3 literal prefix denominator outside part 6486539798115346919
+3/7 literal prefix denominator outside part 26679918085513837163981188058851825647767
+9/20 literal prefix denominator outside part 54582844984410107918820001731029371
+6/11 literal prefix denominator outside part 5351810512333265794929948720127672241168503207306074722237899241
+11/20 literal prefix denominator outside part 271848122738219810503925307922513
+4/7 literal prefix denominator outside part 3369099267022331396935340713
+5/8 literal prefix denominator outside part 3084950496340273317271396429067
+2/3 literal prefix denominator outside part 540889055057
+7/10 literal prefix denominator outside part 46483
+4/5 literal prefix denominator outside part 6486539798115346919
+6/5 literal prefix denominator outside part 1159996438500601615825269046037035897729
+3/2 literal prefix denominator outside part 54582844984410107918820001731029371
+regular S-paid normalized tangent prefixes 0 []

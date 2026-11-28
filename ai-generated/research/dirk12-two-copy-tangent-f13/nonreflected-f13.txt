@@ -1,0 +1,2 @@
+a= 15 ratios (9, 12, 4, 5) old/mixed counts {'actual old runs': 44, 'chronology': 1056, 'actual full mixed': 64}
+actual width-18 tangent witness 15 0 5 3 7 9 4 12 7813

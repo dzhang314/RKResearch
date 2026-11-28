@@ -115,5 +115,8 @@ Faithful flatness is used for the coefficient extension, not to infer
 that its particular entries come from $R$.
 
 The residue Jacobians are covered by the existing portable Lean
-checks. The chart construction, Henselian lifting, and gluing above
-are mathematical proofs; they are not yet an end-to-end Lean theorem.
+checks. The [coefficient-map exactness argument](../../lean/RKCert/ReviewedNative/OrderDefectBezout.lean)
+is checked on pinned Lean 4.36: a Bézout identity for two next-order
+defects preserves exact order after any unital map into a nonzero ring.
+The chart construction, Henselian lifting, and gluing above are
+mathematical proofs; they are not yet an end-to-end Lean theorem.

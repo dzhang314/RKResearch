@@ -1,0 +1,3 @@
+boundary pivot -c² E₀ (l₁−R l₀), head roots R and (l₂−R l₁)/(l₁−R l₀)
+boundary head discriminant is the literal square of their gap
+inner discriminant specialization c**2

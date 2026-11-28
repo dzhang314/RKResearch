@@ -1,0 +1,8 @@
+exactly zero determinant of two calibrated forward row-10 equations
+cofactor bidegrees [(29, 25), (29, 25), (29, 25), (29, 25), (29, 25)] three proportional shapes exact; two independent finite rank masks [(21, 18), (11, 10), (29, 25), (29, 24)]
+cofactor-live endpoint restrictions (19, 16) (18, 17)
+whole degree-preserving irreducibility modulus 23 (98, 84)
+physical forward square (37, 9, 7) ordinary [0, 9] jacobians [10, 3] data [0, 0, 12, 32, 17, 5, 3, 25, 8, 22, 13, 19, 31, 0] J W [0, 0, 0, 27, 14, 15] late numerator [20, 22, 34, 0, 32] residue hull gcd-degree 0
+physical forward square (29, 10, 14) ordinary [13, 0] jacobians [27, 1] data [0, 0, 24, 3, 21, 14, 18, 21, 16, 17, 28, 26, 14, 0] J W [0, 0, 0, 14, 24, 6] late numerator [22, 22, 12, 1, 14] residue hull gcd-degree 0
+physical forward square (47, 39, 22) ordinary [0, 0] jacobians [33, 37] data [0, 0, 26, 35, 38, 30, 23, 32, 11, 19, 8, 26, 16, 1] J W [0, 0, 0, 37, 4, 19] late numerator [14, 19, 40, 0, 31] residue hull gcd-degree 1
+exact dormant-eight primitive-square replay; seconds 3.597

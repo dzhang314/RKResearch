@@ -1,0 +1,24 @@
+cofactor bidegrees [(29, 25), (29, 25), (29, 25), (29, 25), (29, 25)] three proportional shapes exact; two independent finite rank masks [(21, 18), (11, 10), (29, 25), (29, 24)]
+cofactor-live endpoint restrictions (19, 16) (18, 17)
+whole degree-preserving irreducibility modulus 23 (98, 84)
+small active outer endpoint exact norm single actual right plateau Q(d)=0 degree 3240 degree bound 3276 height bits 16989 CRT primes 284 modulus bits 17041 seconds 129.70471387100406
+whole small right-plateau factor 2 (19, 5, 17) exact/residue degrees [18, 84] [17, 83] removed [1] gcd unit
+whole small right-plateau factor 3 (19, 12, 3) exact/residue degrees [18, 84] [17, 84] removed [1] gcd unit
+whole small right-plateau factor 4 (29, 8, 1) exact/residue degrees [17, 81] [17, 81] removed [] gcd unit
+whole small right-plateau factor 4 (23, 6, 13) exact/residue degrees [18, 84] [17, 84] removed [1] gcd unit
+whole small right-plateau factor 8 (37, 33, 17) exact/residue degrees [18, 84] [13, 84] removed [1, 1, 1, 1, 1] gcd unit
+whole small right-plateau factor 9 (19, 17, 2) exact/residue degrees [18, 84] [17, 84] removed [1] gcd unit
+whole small right-plateau factor 12 (31, 13, 22) exact/residue degrees [18, 84] [17, 81] removed [1] gcd unit
+whole small right-plateau factor 12 (41, 21, 9) exact/residue degrees [18, 84] [17, 84] removed [1] gcd unit
+whole small right-plateau factor 12 (41, 8, 8) exact/residue degrees [18, 84] [17, 84] removed [1] gcd unit
+whole small right-plateau factor 12 (17, 12, 12) exact/residue degrees [18, 84] [16, 80] removed [1, 1] gcd unit
+whole small right-plateau factor 15 (17, 6, 6) exact/residue degrees [18, 84] [17, 84] removed [1] gcd unit
+whole small right-plateau factor 24 (29, 18, 17) exact/residue degrees [18, 84] [17, 83] removed [1] gcd unit
+exact entire Qd slope migration 18 2 guard index 19 aux degree 354 place (59, 54, 38, 16, 9) full b degrees [18, 84, 9]
+exact entire Qd slope migration 36 2 guard index 20 aux degree 408 place (43, 26, 5, 8, 4) full b degrees [18, 84, 9]
+exact entire Qd slope migration 44 1 guard index 19 aux degree 354 place (31, 6, 22, 5, 19) full b degrees [18, 84, 9]
+exact entire Qd slope migration 48 1 guard index 24 aux degree 414 place (31, 8, 10, 24, 25) full b degrees [18, 84, 9]
+exact entire Qd slope migration 56 1 guard index 20 aux degree 408 place (31, 23, 19, 8, 30) full b degrees [18, 84, 9]
+exact entire Qd slope migration 57 6 guard index 16 aux degree 318 place (29, 20, 3, 2, 8) full b degrees [18, 84, 6]
+whole degree1149 field fails true rank-safe marks (47, 39, 22) derivatives (30, 17) old marks [0, 0] actual Q(d), W_d (0, 10) new left/right (24, 12)
+single original-right plateau zero exhausted; seconds 154.919

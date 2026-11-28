@@ -76,8 +76,8 @@ def run(front,p,t0,u0):
         S4=P([mod(x,p) for x in L4]);S5=P([mod(x,p) for x in L5])
         E=tuple([a,b,c,x]);Qs=get(Q0);Y=P.gen()
         h4=get(gs[-1])
-        assert G and ha and hb and Qs.degree()==1
-        assert all(m!=n for i,m in enumerate(E) for n in E[i+1:]) and all(S4(z) and Qs(z) for z in E)
+        assert G != 0 and ha != 0 and hb != 0 and Qs.degree()==1
+        assert all(m!=n for i,m in enumerate(E) for n in E[i+1:]) and all(S4(z) != 0 and Qs(z) != 0 for z in E)
         h4p=get(H)
         assert h4p.degree()==2
         assert sum(j.degree()*e for j,e in factors(h4p))==2
@@ -102,7 +102,7 @@ def run(front,p,t0,u0):
             D0=Y*Z+S4*R0
             D1=-Z+S4*R1
             T=S4*E4
-            assert T(q)
+            assert T(q) != 0
             D0-=D0(q)/T(q)*T;D1-=D1(q)/T(q)*T
             assert all(D0(h)==D1(h)==0 for h in (*E,q))
             h00,h01=[D.derivative()(c) for D in (D0,D1)]

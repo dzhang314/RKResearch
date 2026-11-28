@@ -1,0 +1,14 @@
+front star False trace degree 5 leading loss 19
+ regular norm raw 559 guarded 164 remaining 164
+ regular norm raw 853 guarded 230 remaining 21
+ exact leading-loss fiber 19 row degrees [4, 7, 10] raw 0 retained 0 []
+ exact regular fiber 21 row degrees [5, 7, 10] raw 1 retained 0 [(0, 1)]
+front star True trace degree 5 leading loss 16
+ regular norm raw 469 guarded 130 remaining 130
+ regular norm raw 718 guarded 186 remaining 19
+ exact leading-loss fiber 16 row degrees [4, 7, 10] raw 0 retained 0 []
+ exact regular fiber 19 row degrees [5, 7, 10] raw 1 retained 0 [(0, 1)]
+front star False affine determinant degree 26
+ exact fiber 26 row degrees [1, 1, 2] raw 0 retained 0
+front star True affine determinant degree 20
+ exact fiber 20 row degrees [1, 1, 2] raw 0 retained 0

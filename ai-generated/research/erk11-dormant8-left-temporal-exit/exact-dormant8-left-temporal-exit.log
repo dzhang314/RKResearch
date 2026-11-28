@@ -1,0 +1,20 @@
+cofactor bidegrees [(29, 25), (29, 25), (29, 25), (29, 25), (29, 25)] three proportional shapes exact; two independent finite rank masks [(21, 18), (11, 10), (29, 25), (29, 24)]
+cofactor-live endpoint restrictions (19, 16) (18, 17)
+whole degree-preserving irreducibility modulus 23 (98, 84)
+small active outer endpoint exact norm single left temporal loss degree 3492 degree bound 3528 height bits 17829 CRT primes 298 modulus bits 17881 seconds 195.31327520498598
+full simple small factor mode 8 (19, 14, 15) degrees (18, 12, 12, 84) guard removals [1, 1, 1, 1, 1, 1] whole gcd 1
+full simple small factor mode 12 (37, 7, 30) degrees (18, 17, 17, 84) guard removals [1] whole gcd 1
+full simple small factor mode 12 (31, 28, 19) degrees (18, 17, 17, 84) guard removals [1] whole gcd 1
+full simple small factor mode 12 (23, 8, 20) degrees (18, 17, 17, 84) guard removals [1] whole gcd 1
+full simple small factor mode 15 (17, 6, 6) degrees (18, 17, 17, 84) guard removals [1] whole gcd 1
+exact auxiliary migration 48 projection degree 672 width and derivatives (37, 24, 15, 16, 20) b degrees (18, 84, 16)
+exact auxiliary migration 303 projection degree 672 width and derivatives (23, 9, 12, 20, 21) b degrees (18, 84, 16)
+exact auxiliary migration 186 projection degree 402 width and derivatives (29, 2, 14, 13, 6) b degrees (18, 84, 10)
+exact auxiliary migration 138 projection degree 441 width and derivatives (43, 4, 19, 19, 18) b degrees (18, 84, 9)
+exact auxiliary migration 57 projection degree 336 width and derivatives (19, 10, 3, 9, 13) b degrees (18, 84, 6)
+small active outer endpoint exact norm left calibrated half degree 1107 degree bound 1119 height bits 5456 CRT primes 91 modulus bits 5461 seconds 6.088727441005176
+exact auxiliary migration 201 projection degree 1107 width and derivatives (31, 3, 20, 4, 21) b degrees (18, 84, 25)
+small active outer endpoint exact norm right calibrated half degree 1077 degree bound 1089 height bits 5647 CRT primes 95 modulus bits 5701 seconds 6.390381416000309
+exact auxiliary migration 282 projection degree 1077 width and derivatives (47, 12, 6, 18, 35) b degrees (18, 84, 27)
+whole 459 field (29, 8, 16, 21, 18) anchor degree18/Pi degree81 Q [27, 20, 26, 16, 12] actual rho 19 two paid differences [14, 8]
+complete true left temporal-loss slice; seconds 245.716

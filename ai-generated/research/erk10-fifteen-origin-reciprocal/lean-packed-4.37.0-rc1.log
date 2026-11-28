@@ -1,0 +1,4 @@
+'RKCert.OriginReciprocalPacked.packed_side2' depends on axioms: [propext, Classical.choice]
+'RKCert.OriginReciprocalPacked.packed_side3' depends on axioms: [propext, Classical.choice]
+'RKCert.OriginReciprocalPacked.packed_sum' depends on axioms: [propext, Classical.choice]
+'RKCert.OriginReciprocalPacked.packed_difference' depends on axioms: [propext, Classical.choice]

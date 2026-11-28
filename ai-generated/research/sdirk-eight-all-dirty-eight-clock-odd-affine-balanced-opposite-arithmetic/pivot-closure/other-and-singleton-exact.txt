@@ -1,0 +1,28 @@
+check_other_d_front_rank.log
+front rank test (13, 8, 0) 119 119
+front rank test (8, 8, 0) 49 5
+front rank test (13, 8, 0) 119 5
+rank h fibre 1 1 0 [(13, 1)]
+rank h fibre 1 1 0 [(5, 1)]
+
+check_other_d_pivot_drop.log
+rank drop h factors [(3, 1), (111, 1), (1, 2), (1, 3)]
+rear test degrees (18, 13, 3) (18, 13, 6) (20, 16, 3)
+small h factor 3 1 0 [(10, 1)]
+degree 111 safe place (23, 20, 'all u have no common v', (5, 8), [(5, (3, 6, 3))])
+small h factor 1 1 0 [(13, 1)]
+small h factor 1 1 0 [(5, 1)]
+
+check_singleton_rank.log
+nonzero fourth primitive polynomial: exact degree-7/9 matching restrictions are coprime
+
+small-h.log
+front h/u compatibility (14, 14, 0)
+front scaled rank-drop polynomials (8, 5, 0) (13, 8, 0)
+front pivot drop h factors [(3, 1), (111, 1), (1, 2), (1, 3)]
+low degree v polynomials (18, 10, 3) (18, 10, 6) (20, 13, 3)
+low degree v projection 1 (135, 70, 0)
+low degree v projection 2 (77, 49, 0)
+v projection factors 1 [((18, 10, 0), 1), ((100, 50, 0), 1), ((17, 10, 0), 1)]
+v projection factors 2 [((14, 10, 0), 1), ((63, 39, 0), 1)]
+small rear-factor exact h 286 [(3, 1), (5, 1), (6, 1), (111, 1), (150, 1), (1, 5), (1, 6)]

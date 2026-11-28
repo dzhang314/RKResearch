@@ -1,5 +1,7 @@
 # Dormant 8 sharing active 9: finite widths at a left endpoint zero
 
+> **Later result:** The [complete left-endpoint exclusion](../erk11-dormant8-left-endpoint-exit/ERK11-NONZERO-TEN-TWELVE-DORMANT8-LEFT-ENDPOINT-EXIT.md) now rules out this entire mask.
+
 Use the ordered-field, all-live 17-stage ERK11 chart with two half-clock carriers, both seventh boundaries new, both full plateau pairs, and \(q=10,n=12\). Dormant physical 8 shares clock \(s\) with active 9; physical 10 is the distinct singleton at \(z\). Both initial slope pairs are live and the actual weight at 8 has been measured. If the actual second pool satisfies \(Q(0)=0\), the widths lie in a finite set. The argument also earns a simpler nonzero port on either endpoint-zero mask, without excluding the widths or changing the stage bound.
 
 ## The endpoint port does not vanish

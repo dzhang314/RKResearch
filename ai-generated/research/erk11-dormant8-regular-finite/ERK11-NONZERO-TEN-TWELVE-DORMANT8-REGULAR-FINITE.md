@@ -1,5 +1,7 @@
 # Dormant 8 sharing active 9: the complete width topology is finite
 
+> **Later results:** Both actual endpoint-zero masks have been excluded: [left endpoint](../erk11-dormant8-left-endpoint-exit/ERK11-NONZERO-TEN-TWELVE-DORMANT8-LEFT-ENDPOINT-EXIT.md) and [right endpoint](../erk11-dormant8-right-endpoint-exit/ERK11-NONZERO-TEN-TWELVE-DORMANT8-RIGHT-ENDPOINT-EXIT.md). The two-endpoints-live case remains a finite necessary width system, not an exclusion.
+
 **Scope.** Work in the ordered-field, all-live, half-clock two-carrier, seventeen-stage ordinary ERK11 equality chart with both new boundaries, ten nonzero-first-pool active labels, twelve active noncarriers, and both full plateau pairs. The sole dormant noncarrier is **physical 8** and shares the active singleton clock \(s\) at physical 9. Physical 10 is the distinct active singleton \(z\). Every actual width pair in this topology lies in a finite algebraic set. This does **not** exclude all those widths, prove finite inner tableau parameters at cofactor losses, or change the unrestricted stage interval. The reflected orientation is also covered.
 
 ## 1. Homogeneous rows from the actual dormant mass

@@ -1,5 +1,7 @@
 # Dormant 8 sharing active 9: finite widths at a right endpoint zero
 
+> **Later result:** The [complete right-endpoint exclusion](../erk11-dormant8-right-endpoint-exit/ERK11-NONZERO-TEN-TWELVE-DORMANT8-RIGHT-ENDPOINT-EXIT.md) now rules out this entire mask.
+
 In the [full-rank dormant-eight chart](../erk11-dormant8-full-moment-rank/ERK11-NONZERO-TEN-TWELVE-DORMANT8-FULL-MOMENT-RANK.md), consider the actual second-pool polynomial \(Q\), of degree at most four. The hypotheses are ordered-field, all-live 17-stage ERK11, two half-clock carriers, both full plateaus, two genuinely new seventh boundaries, and dormant physical row 8 sharing clock \(s\) with active row 9. If \(Q(1)=0\), the widths \((a,b)\) lie in a finite algebraic set. This is a necessary condition, not an exclusion or an improved unrestricted stage bound.
 
 ## Actual representative and opposite temporal equation

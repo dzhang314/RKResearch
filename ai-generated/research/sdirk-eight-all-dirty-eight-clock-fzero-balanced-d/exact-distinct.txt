@@ -1,0 +1,11 @@
+trace-rank-loss degree 0
+quartic guard-leading projection ready
+raw norm degree 128
+guarded norm degree 46
+retained projection degree 46
+raw norm degree 128
+guarded norm degree 45
+retained projection degree 0
+raw norm degree 160
+guarded norm degree 57
+retained projection degree 0

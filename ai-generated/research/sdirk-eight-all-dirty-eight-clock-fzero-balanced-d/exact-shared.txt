@@ -1,0 +1,11 @@
+trace-rank-loss degree 0
+raw norm degree 122
+guarded norm degree 43
+retained projection degree 43
+raw norm degree 86
+guarded norm degree 40
+retained projection degree 8
+raw norm degree 206
+guarded norm degree 88
+retained projection degree 8
+fiber 8 raw 1 retained 0 removed guard(s) [(0, 1)]

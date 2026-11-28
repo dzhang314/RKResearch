@@ -1,0 +1,11 @@
+'RKCert.ReviewedNative.ERK10HalfTwoFibreScalars.levelOne' does not depend on any axioms
+'RKCert.ReviewedNative.ERK10HalfTwoFibreScalars.levelTwo' does not depend on any axioms
+'RKCert.ReviewedNative.ERK10HalfTwoFibreScalars.powerTwo' depends on axioms: [propext]
+'RKCert.ReviewedNative.ERK10HalfTwoFibreScalars.powerThree' depends on axioms: [propext]
+'RKCert.ReviewedNative.ERK10HalfTwoFibreScalars.powerFour' depends on axioms: [propext]
+'RKCert.ReviewedNative.ERK10HalfTwoFibreScalars.cCoefficients' depends on axioms: [propext]
+'RKCert.ReviewedNative.ERK10HalfTwoFibreScalars.headCoefficients' depends on axioms: [propext]
+'RKCert.ReviewedNative.ERK10HalfTwoFibreScalars.tailCoefficients' depends on axioms: [propext]
+'RKCert.ReviewedNative.ERK10HalfTwoFibreScalars.derivativeAtResidue' depends on axioms: [propext]
+'RKCert.ReviewedNative.ERK10HalfTwoFibreScalars.tailSquareNeedsOne' does not depend on any axioms
+'RKCert.ReviewedNative.ERK10HalfTwoFibreScalars.headObstruction' does not depend on any axioms

@@ -1,0 +1,2 @@
+prime 2 modulus 16 classes 24 tests 98280 survivors 0
+prime 3 modulus 27 classes 36 tests 658008 survivors 0

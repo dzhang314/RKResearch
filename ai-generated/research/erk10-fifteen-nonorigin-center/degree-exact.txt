@@ -1,0 +1,21 @@
+cubic irreducible mod13; disc nonsquare True
+rational nonsquare witness prime 11 value 2
+rational nonsquare witness prime 11 value 10
+rational nonsquare witness prime 13 value 7
+rational nonsquare witness prime 13 value 2
+two independent squareclasses over cubic; literal field degree 12
+disc factor numerator denominator [{2: 8, 7: 2, 31: 1, 197: 1, 17187676398211271026215910231430536435449031: 1}, {5: 5, 10459: 4, 411511967: 4}]
+ p 31 disc val 1 norm vals 0 0 gcds 0 0
+ p 197 disc val 1 norm vals 0 0 gcds 0 0
+ p 17187676398211271026215910231430536435449031 disc val 1 norm vals 0 0 gcds 0 0
+inner factor numerator denominator [{7: 2, 62057: 1, 48650868686282792233: 1, -1: 1}, {5: 4, 10459: 2, 411511967: 2}]
+ p 62057 disc val 0 norm vals 1 0 gcds 1 0
+ p 48650868686282792233 disc val 0 norm vals 1 0 gcds 1 0
+head factor numerator denominator [{3: 1, 11: 1, 61: 2, 131: 1, 1873: 1, 232143181: 1, 17483: 1, 44782114544194681732453: 1}, {2: 4, 5: 2, 7: 2, 85084091: 2, 79484296927753: 2}]
+ p 11 disc val 0 norm vals 0 1 gcds 0 1
+ p 131 disc val 0 norm vals 0 1 gcds 0 1
+ p 1873 disc val 0 norm vals 0 1 gcds 0 1
+ p 232143181 disc val 0 norm vals 0 1 gcds 0 1
+ p 17483 disc val 0 norm vals 0 1 gcds 0 1
+ p 44782114544194681732453 disc val 0 norm vals 0 1 gcds 0 1
+physical clocks 9,10,14 equal 1−e,1−d,1−a; tau=d*e is recovered

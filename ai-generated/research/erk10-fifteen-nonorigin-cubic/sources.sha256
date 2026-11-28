@@ -1,0 +1,15 @@
+07bc8d3c06bdeea2db22d5af19fc7d58106dd674184d72b0a472f9c35fffc591  ai-generated/lean/RKCert/ReviewedNative/ERK10NonOriginCubicScalars.lean
+ac380df0a3b3e1f3a50286f9c97e1cd32dc35e227d3e32d053d19bc36849b956  ai-generated/research/erk10-fifteen-nonorigin-cubic/README.md
+ac29b33d6b11d5d00ebc78c6e29d070d582062d6ca99d33093ff4fdbed00e3f4  ai-generated/research/erk10-fifteen-nonorigin-cubic/actual.py
+639efda76aab0ab24b18fcdd89f0eba19cf4cc345a09bace0c9feedf426709a9  ai-generated/research/erk10-fifteen-nonorigin-cubic/bounded-exact.txt
+9e390a8c67e84cccc1533ec41a266e49604f0d74e07abd06fa6c1c02fb45b918  ai-generated/research/erk10-fifteen-nonorigin-cubic/bounded-modular.txt
+42c5598e21385a92945aaa87d6bbb8b061a13928ea65ed28a05b2ab3dec5c109  ai-generated/research/erk10-fifteen-nonorigin-cubic/bounded-survivors.txt
+f97c346372e7880f7b54d69064b779d9bf32ca4f93c096b72a063947c0c29706  ai-generated/research/erk10-fifteen-nonorigin-cubic/compact.py
+a8da487ee12c8640f6d8c12ae95cb70b1f4d36077a523902ab9f4af9bc6a489b  ai-generated/research/erk10-fifteen-nonorigin-cubic/lean-4.34.1.log
+a8da487ee12c8640f6d8c12ae95cb70b1f4d36077a523902ab9f4af9bc6a489b  ai-generated/research/erk10-fifteen-nonorigin-cubic/lean-4.35.0.log
+a8da487ee12c8640f6d8c12ae95cb70b1f4d36077a523902ab9f4af9bc6a489b  ai-generated/research/erk10-fifteen-nonorigin-cubic/lean-4.36.0.log
+a8da487ee12c8640f6d8c12ae95cb70b1f4d36077a523902ab9f4af9bc6a489b  ai-generated/research/erk10-fifteen-nonorigin-cubic/lean-4.37.0-rc1.log
+f3170c3189205b1d4ef73048c379f239b13635a93eb6a825003442ea00e18763  ai-generated/research/erk10-fifteen-nonorigin-cubic/modular-search.cpp
+c611be86dbfb33b02f2c16c8cdabbb7114425a4e2a77bc1c1c4d575411b4f0e9  ai-generated/research/erk10-fifteen-nonorigin-cubic/moment-remainder.py
+91ff36cb4007f5efce3676c8dc88d0640c2d2cd36b5dbbf51a0a65d1fcbee030  ai-generated/research/erk10-fifteen-nonorigin-cubic/remainder-exact.txt
+45a31b3e7d9b886d71ac59d30dbb2fc79f0a78072001cfacd4349301b87716aa  ai-generated/research/erk10-fifteen-nonorigin-cubic/slice-comparison.txt

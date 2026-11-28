@@ -1,0 +1,4 @@
+exact compact cubic and its two head rows passed
+actual head cardinals, all four head ratios and stage-f transition passed
+exact nonlinear moments, eight physical raw words, old decoder and strict Fin15 passed
+order-eleven bush is a unit in the cubic-quadratic-quadratic algebra

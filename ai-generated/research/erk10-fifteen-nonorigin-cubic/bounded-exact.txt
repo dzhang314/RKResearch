@@ -1,0 +1,1 @@
+exact non-origin followthrough {'outer_tail_collision': 176, 'outer_h_pivot': 286, 'outer_f_pivot': 10}

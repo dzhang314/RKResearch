@@ -1,0 +1,5 @@
+terminal moments E0=(D+1)/840, E1=c/840, E2=c²/840, E3=c³/840
+generic remainder rem_Q[Y(Y−c) nu_V]=(c τ D/840)N0 verified
+outer inputs ('1/2', '2/3', '1/4') h,f 19/20 22/39 ascending cubic [362024293632, -4342746664868, -32692496039640, 107600091571325] no projective root modulo 13
+outer inputs ('1/3', '2/5', '3/5') h,f 98/113 -26/99 ascending cubic [-376938696196617984, 345733100423170200, 215870951327308965819, 76417784014374430670] no projective root modulo 37
+37-adic reconstruction/scale guards [25, 33, 8, 34, 3, 21, 16, 34, 32] unscaled cubic modulo 37 [22, 18, 27, 19] covers c,g,R=(25,30,8) mod37

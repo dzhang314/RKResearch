@@ -1,0 +1,27 @@
+outer ('1/2', '2/3', '1/4') h,f 19/20 22/39 C degrees 3 -inf gcd 3 saturated 3
+gcd polynomials [(3, 1)]
+C factor degrees [(3, 1)]
+outer ('1/2', '1/4', '2/3') h,f 19/20 22/39 C degrees 3 -inf gcd 3 saturated 3
+gcd polynomials [(3, 1)]
+C factor degrees [(3, 1)]
+outer ('2/3', '1/2', '3/4') h,f 11/30 -3/5 C degrees 3 -inf gcd 3 saturated 3
+gcd polynomials [(3, 1)]
+C factor degrees [(3, 1)]
+outer ('2/3', '3/4', '1/2') h,f 11/30 -3/5 C degrees 3 -inf gcd 3 saturated 3
+gcd polynomials [(3, 1)]
+C factor degrees [(3, 1)]
+outer ('1/2', '1/3', '2/3') h,f 13/15 -1/10 C degrees 3 -inf gcd 3 saturated 3
+gcd polynomials [(3, 1)]
+C factor degrees [(3, 1)]
+outer ('2', '1/2', '3/4') h,f 39/70 17/229 C degrees 3 -inf gcd 3 saturated 3
+gcd polynomials [(3, 1)]
+C factor degrees [(3, 1)]
+outer ('-1', '1/2', '3/4') h,f 27/35 -31/610 C degrees 3 -inf gcd 3 saturated 3
+gcd polynomials [(3, 1)]
+C factor degrees [(3, 1)]
+outer ('-2', '-1', '1/4') h,f 1029/1345 -9213/121789 C degrees 3 -inf gcd 3 saturated 3
+gcd polynomials [(3, 1)]
+C factor degrees [(3, 1)]
+outer ('1/3', '2/5', '3/5') h,f 98/113 -26/99 C degrees 3 -inf gcd 3 saturated 3
+gcd polynomials [(3, 1)]
+C factor degrees [(3, 1)]

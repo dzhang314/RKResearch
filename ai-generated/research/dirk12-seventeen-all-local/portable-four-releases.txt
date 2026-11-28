@@ -1,0 +1,20 @@
+Lean 4.34.1
+'DIRK12AllLocalPortable.gcd_all' does not depend on any axioms
+'DIRK12AllLocalPortable.factorial_cube' does not depend on any axioms
+'DIRK12AllLocalPortable.local13And23_defect_bezout' does not depend on any axioms
+'DIRK12AllLocalPortable.local17_defect_bezout' does not depend on any axioms
+Lean 4.35.0
+'DIRK12AllLocalPortable.gcd_all' does not depend on any axioms
+'DIRK12AllLocalPortable.factorial_cube' does not depend on any axioms
+'DIRK12AllLocalPortable.local13And23_defect_bezout' does not depend on any axioms
+'DIRK12AllLocalPortable.local17_defect_bezout' does not depend on any axioms
+Lean 4.36.0
+'DIRK12AllLocalPortable.gcd_all' does not depend on any axioms
+'DIRK12AllLocalPortable.factorial_cube' does not depend on any axioms
+'DIRK12AllLocalPortable.local13And23_defect_bezout' does not depend on any axioms
+'DIRK12AllLocalPortable.local17_defect_bezout' does not depend on any axioms
+Lean 4.37.0-rc1
+'DIRK12AllLocalPortable.gcd_all' does not depend on any axioms
+'DIRK12AllLocalPortable.factorial_cube' does not depend on any axioms
+'DIRK12AllLocalPortable.local13And23_defect_bezout' does not depend on any axioms
+'DIRK12AllLocalPortable.local17_defect_bezout' does not depend on any axioms

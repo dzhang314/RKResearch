@@ -145,7 +145,6 @@ sha256sum -c SHA256SUMS
 
 The two verifiers generate rooted multisets by different algorithms:
 a recursive minimum-child insertion versus independent size
-partitions with combinations with replacement. The all-local
-argument in this packet is a mathematical inference from exact literal
-arithmetic. The two new literal evaluations are **not** represented
-here as end-to-end kernel-checked Lean theorems.
+partitions with combinations with replacement. The [independent native proof](NATIVE.md) also checks both new literal
+evaluations and the all-local existence theorem end to end on the pinned
+Lean toolchain.

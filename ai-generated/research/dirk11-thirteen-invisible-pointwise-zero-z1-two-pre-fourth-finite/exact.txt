@@ -1,0 +1,5 @@
+Exact resultant: rational unit times s0^11 mu^15 times one degree-three amplitude polynomial.
+All s0-live specializations retain a nonzero amplitude equation and an exact cubic slope equation.
+Degree-stable whole-tower certificate at z=2 mod 1009.
+Exact 7-row affine slope, all first-ghost driver guards and cubic amplitudes live.
+All two-pre-fourth fourths give a nonzero genuinely paid marked residual.

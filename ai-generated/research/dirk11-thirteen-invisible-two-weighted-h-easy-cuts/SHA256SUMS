@@ -1,0 +1,5 @@
+f17e2dd621fcbdd1220f03b2f98256c26852a7085b3c31629e06ac10a8ee650a  ai-generated/research/dirk11-thirteen-invisible-two-weighted-h-easy-cuts/README.md
+4ae2a43d4db9049fb9dcbb8a572fac828fbb8e39fee9747a8665d01ee1a40f9f  ai-generated/research/dirk11-thirteen-invisible-two-weighted-h-easy-cuts/verify.py
+e1d65e70e1ed2d2a20182e2ead68084bb5bec3c0915c65e17ee26d62a914c13c  ai-generated/research/dirk11-thirteen-invisible-two-weighted-h-easy-cuts/exact.txt
+57df46edf63cc982ac21afbd67158f7601a124c3546527e01f77322a6d7d8874  ai-generated/research/dirk11-thirteen-invisible-two-weighted-h-easy-cuts/lean-versions.txt
+e1df3e47c0ba9486cace475f45f5e00d7d6d258703bf7a8985ede7eb07cc2e55  ai-generated/lean/RKCert/ReviewedNative/DIRK11TwoWeightedPrimitiveDeterminant.lean

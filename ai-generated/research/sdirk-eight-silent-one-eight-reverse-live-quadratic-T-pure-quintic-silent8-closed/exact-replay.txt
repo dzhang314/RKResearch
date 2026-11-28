@@ -1,0 +1,10 @@
+Exact pure quintic signed cofactor and adjacent coprimality verified.
+star actual tail total-loss exact gcd 1; full terminal gamma40→23, only source gamma/geometric/ordinary S guards
+star 279 full gamma factors [(1, 1), (1, 1), (10, 1), (11, 1)] actual s Counter({(1, 1): 2, (10, 1): 1, (11, 1): 1})
+star actual tail total-loss exact gcd 1; full terminal gamma40→23, only source gamma/geometric/ordinary S guards
+star 752 full gamma factors [(1, 1), (1, 1), (10, 1), (11, 1)] actual s Counter({(1, 1): 2, (10, 1): 1, (11, 1): 1})
+arithmetic actual tail total-loss exact gcd 1; full terminal gamma40→23, only source gamma/geometric/ordinary S guards
+arithmetic 279 full gamma factors [(1, 1), (2, 1), (8, 1), (12, 1)] actual s Counter({(1, 1): 1, (2, 1): 1, (8, 1): 1, (12, 1): 1})
+arithmetic actual tail total-loss exact gcd 1; full terminal gamma40→23, only source gamma/geometric/ordinary S guards
+arithmetic 752 full gamma factors [(4, 1), (5, 1), (14, 1)] actual s Counter({(4, 1): 1, (5, 1): 1, (14, 1): 1})
+Quadratic T, pure L5, actual silent8 excluded, including shared roots (0.525s).

@@ -1,0 +1,15 @@
+Exact pre-fourth primitive/Hankel exclusion and degree55 clock projection: z^13 J4^3 D30, unique live r ratio
+F103: clock gate Psi(q)-(q-1) is a unit for both old, pivot, both complementary and the two endpoint roles
+F103: pure diagonal primitive unit for either complementary weighted clock
+F103: single foreign h-only, one ordinary alias outside the first four weights, both first-driver cases impossible.
+F103: if ordinary alias is fourth, a subsequent literal fifth before any paid D-live ghost fails the compensated output.
+F103: if the alias is fourth with a prior ghost, forward first pure a requires all three earlier heads
+F103: two literal forward A h=0 reads eliminate alias-fourth with a prior D-live ghost
+F103: two literal forward A h=0 reads also eliminate alias-fourth with the uniquely pinned post-driver dirty
+F113: clock gate Psi(q)-(q-1) is a unit for both old, pivot, both complementary and the two endpoint roles
+F113: pure diagonal primitive unit for either complementary weighted clock
+F113: single foreign h-only, one ordinary alias outside the first four weights, both first-driver cases impossible.
+F113: if ordinary alias is fourth, a subsequent literal fifth before any paid D-live ghost fails the compensated output.
+F113: if the alias is fourth with a prior ghost, forward first pure a requires all three earlier heads
+F113: two literal forward A h=0 reads eliminate alias-fourth with a prior D-live ghost
+F113: two literal forward A h=0 reads also eliminate alias-fourth with the uniquely pinned post-driver dirty

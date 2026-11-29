@@ -1,0 +1,22 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'RKResearch.Certified.Graded.DualMoment11.FourSample.Physical13.MassInterval.nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DualMoment11.FourSample.Physical13.MassInterval.weightTerm_eval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DualMoment11.FourSample.Physical13.MassInterval.literal_mass_live' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DualMoment11.FourSample.Physical13.MassInterval.replay_pure_signs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DualMoment11.FourSample.Physical13.MassInterval.replay_ghost_signs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DualMoment11.FourSample.Physical13.exists_literal_deck' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DualMoment11.FourSample.Physical13.exists_real_dirk11_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

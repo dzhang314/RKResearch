@@ -1,0 +1,24 @@
+Lean 4.36.0 (release)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+
+All 13 range pages (306 new real expressions) and actual semantic guards passed.
+'D13RationalRoot.gamma_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13RationalRoot.approxDefect_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.DIRK13Density.actual_density_lead_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DIRK13Density.actual_next_bush_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DIRK13Density.exists_actual_scalar_rule' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DIRK13Density.four_real_density_roots' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DIRK13Density.actual_nodes_distinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DIRK13Density.actual_hull_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

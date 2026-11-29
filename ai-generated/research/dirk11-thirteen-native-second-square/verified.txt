@@ -1,0 +1,21 @@
+DIRK11RealSecondMarkProduct
+ai-generated/lean/RKCert/ReviewedNative/DIRK11RealSecondMarkProduct.lean:26:4: warning: Unused tactic linter: `norm_num` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'RKResearch.Certified.Graded.DualMoment11.FourSample.hmark_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DIRK11SecondSquareCompact
+'RKResearch.Certified.Graded.DualMoment11.FourSample.CompactSquare.cubic_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DualMoment11.FourSample.CompactSquare.unit_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DIRK11RealSecondSquare
+'RKResearch.Certified.Graded.DualMoment11.FourSample.actual_second_marker' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DualMoment11.FourSample.second_V_surplus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

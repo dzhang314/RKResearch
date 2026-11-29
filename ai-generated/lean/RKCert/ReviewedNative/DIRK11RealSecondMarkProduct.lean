@@ -140,6 +140,31 @@ theorem hmark_product (x : Contact.Inputs) (dom : Contact.Sweep.Domain x)
       rw [bx 1,bx u,bx x.r]
       ring
 
+/-- The primitive source read needed by the compact squared diagonal.
+The third integral is the only term not already provided by B and C. -/
+theorem square_primitive_reads (x : Contact.Inputs) (dom : Contact.Sweep.Domain x)
+    (cond : (RootPrefix.PZA x.z x.a).eval x.p=0)
+    (u : ℝ) (sp : u=1 ∨ (S x).eval u=0) :
+    let G := (polyIn0 x).eval u
+    let b := (B x).eval u
+    let c := (Csource x).eval u
+    let j := (I (I (I (P x)))).eval u
+    oldLambda x*(deltaSource x).eval u =
+      G*((u-1)*(b^2-(1+bSlope x)*c)-b*c)+(1+2*bSlope x)*j ∧
+    (Wsource x).eval u=G*(u-1)*c-(2+tzero x)*j := by
+  obtain ⟨bp,cp,_⟩ := ordinary_actual x dom cond u sp
+  have ir := congrArg (Polynomial.eval u) (integrated_two x dom cond)
+  have ir3 := congrArg (Polynomial.eval u) (integrated_three x dom cond)
+  simp only [eval_mul,eval_C,eval_sub] at ir ir3
+  dsimp only
+  constructor
+  · rw [delta_eq,delta_parts,eval_add,eval_mul,eval_sub,eval_one,eval_X]
+    calc
+      _ = (1-u)*(oldLambda x*(I (R x)).eval u)+oldLambda x*(I (I (R x))).eval u := by ring
+      _ = _ := by rw [ir,ir3,←cp,←bp]; ring
+  · simp only [Wsource,eval_sub,eval_mul,eval_C,eval_one,eval_X,←cp]
+    ring
+
 end RKResearch.Certified.Graded.DualMoment11.FourSample
 
 #print axioms RKResearch.Certified.Graded.DualMoment11.FourSample.hmark_product

@@ -1,0 +1,4 @@
+contraction margin bits: scaled offset 286 Jacobian defect 81
+distinct node separation >1/20; all 24 first-through-third scalar weights nonzero; dense-six three-evaluation determinant guard separated.
+Physical rank-14 minor at v=9/10 lies in (-1.02e-5,-1.00e-5). All 14 selected actual profiles have degree <=7 in new v; their determinant is a nonzero multiple of the precise seven-node mask.
+All six required base and penultimate moments are nonzero. Two-tree normalized determinant divided by the exact noncollision factor v-u lies in (2.98e-12,3.00e-12).

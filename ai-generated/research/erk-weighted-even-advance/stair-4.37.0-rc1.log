@@ -1,0 +1,5 @@
+'ERKEndpoint.Tree.cut_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ERKEndpoint.extend_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ERKEndpoint.grow_null_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ERKEndpoint.ground_one_mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ERKEndpoint.staircase_14_15_16' depends on axioms: [propext, Classical.choice, Quot.sound]

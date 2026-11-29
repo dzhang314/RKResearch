@@ -1,0 +1,9 @@
+p=331, z=209, Jacobi-ratio residue 175; gcd=x + 122
+p=109, z=43, Jacobi-ratio residue 86; gcd=x + 66
+Q[x]/(10x²−12x+3): equal geometric diagonals, vanishing cross tap, compatible dirty-column scales.
+(33, 286, 327): H28,H37=(307, 76), B(2/5)=96, slopes=(49,67), tied tall=(304,50)
+(33, 327, 286): H28,H37=(307, 154), B(2/5)=191, slopes=(324,85), tied tall=(235,224)
+(286, 33, 327): H28,H37=(316, 76), B(2/5)=102, slopes=(258,319), tied tall=(0,169)
+(286, 327, 33): H28,H37=(316, 97), B(2/5)=159, slopes=(92,65), tied tall=(91,141)
+(327, 33, 286): H28,H37=(232, 154), B(2/5)=319, slopes=(259,165), tied tall=(149,225)
+(327, 286, 33): H28,H37=(232, 97), B(2/5)=285, slopes=(178,61), tied tall=(327,323)

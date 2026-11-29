@@ -1,0 +1,8 @@
+basic bivar hull solved; eta degrees (9, 3) (6, 2)
+Exact finite-hull inverse verified.
+Forward square: irreducible numerator bidegree (34,12).
+Chronological mixed norm: irreducible numerator bidegree (38,12).
+Prior square/mixed r-projection degree 828.
+Row 11 carrier: atom bidegree (11,3), projection degree 216; exact common projection gcd x^18. The root r=0 is forbidden.
+Row 11 clean: hull bidegree (8,2), projection degree 164; exact common projection gcd monic((4x-3)*P8)^6.
+Clean singular fibres: C2 is a unit modulo (4x-3)*P8; both cleared coefficient remainders are zero. Every apparent fibre forces the forbidden actual pivot D=0.

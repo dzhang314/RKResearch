@@ -1,0 +1,2 @@
+Radau cardinal: H(0)=1/7, H(1)=1, all seven exact moments 1/49.
+Cubic orthogonality, both primitive factorizations, and disjoint quadratics passed over Q.

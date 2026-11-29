@@ -1,0 +1,5 @@
+Lean 4.36.0 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9; Mathlib 4.36.0 fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+PASS DIRK11RealRootSelection  SHA-256 cdadb618de195798222b1fdebf1959e44ed74e49d0846b88a749d157e770bbea
+PASS DIRK11RealJacobiPencil  SHA-256 57b5496f9ecd2612fe69260e47f70a5801fa85d68e52d8e167d4c2c8642216ea
+PASS DIRK11GhostMoments  SHA-256 fd4947f50f5027e3edd8d9c3a11b4799cb9bf38cd9cd06527bd5c530bc9fde01
+All three printed theorems depend only on [propext, Classical.choice, Quot.sound].

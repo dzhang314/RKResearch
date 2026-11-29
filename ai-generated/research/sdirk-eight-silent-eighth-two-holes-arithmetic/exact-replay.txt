@@ -1,0 +1,13 @@
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+nonhole (g,s) parents (12,4),(7,4),(15,3); exact first resultant degree 76, diagonal valuation 12
+hole exact y-resultants (g,s)=(16,20),(48,14); terminal Hankel (15,3)
+(193, 167, 88), nonhole fifth: degrees 64,96, leading 102,135, gcd 1, digest 14bc2a6e342fb450e160c31b19867176f45cf6334bcca7676d08fe746ea15a03
+(193, 167, 88), actual fifth hole: degrees 348,1184, leading 83,36, gcd 1, digest 91632f70b82f0542bc096122efd78e31ecc1bfc83b6d67303a47469013ccfcbe
+(193, 26, 88), nonhole fifth: degrees 64,96, leading 165,49, gcd 1, digest 5e3edde755eaac5ba1fc2353ed3fcb4da3e4d8fbdac72708b1edeecdb7d23852
+(193, 26, 88), actual fifth hole: degrees 348,1184, leading 118,3, gcd 1, digest d671371c84fd28fec95e69d59f4a5627c7cb841865ab51d283464ef5e6d065c5
+(1031, 279, 316), nonhole fifth: degrees 64,96, leading 895,703, gcd 1, digest 7a44ffe5cb54f3aba0bb78142a9c1b4d41a58fdcdcf376d8522c2ec51120fa60
+(1031, 279, 316), actual fifth hole: degrees 348,1184, leading 356,476, gcd 1, digest 78b19b75b06f1dcc5fe03ea25910cb9ea8485b9e47458d4665eb6288be28fdd2
+(1031, 752, 316), nonhole fifth: degrees 64,96, leading 487,874, gcd 1, digest 15b1988884302e2c354bd8b99dd264bf4dd97ef6cffd86d6d9e4fd6526f7a13e
+(1031, 752, 316), actual fifth hole: degrees 348,1184, leading 86,227, gcd 1, digest 948ddd87bbe159c71b45d2674c2571f81aeb3d078cc2444b79552f9c8bf865d4
+(1201, 168, 566), nonhole fifth: degrees 64,96, leading 944,849, gcd 1, digest 0a31c2cece6ca76c234ad1c2f58f8898c50d388e77cebb1af9996bc875bdf150
+(1201, 168, 566), actual fifth hole: degrees 348,1184, leading 401,663, gcd 1, digest 1671d30f28d579daf7a699f4c4c964de078ab0eb70adbf60014001d50ab8600f

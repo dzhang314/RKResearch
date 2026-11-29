@@ -1,0 +1,6 @@
+independent nonhole fifth p=1201,t=168,u=566; 1190 diagonal samples; genuine three-tap reads
+degrees 64 96 leading 944 849 Bezout degrees 95 63
+digest 0a31c2cece6ca76c234ad1c2f58f8898c50d388e77cebb1af9996bc875bdf150
+independent actual fifth hole p=1201,t=168,u=566; 1190 diagonal samples; genuine three-tap reads
+degrees 348 1184 leading 401 663 Bezout degrees 1183 347
+digest 1671d30f28d579daf7a699f4c4c964de078ab0eb70adbf60014001d50ab8600f

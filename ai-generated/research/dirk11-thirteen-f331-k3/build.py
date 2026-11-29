@@ -5,7 +5,8 @@ affine/hull equations, not a tableau. Its two Radau orientations are
 kept separate. All arithmetic is exact in the finite Radau splitting
 field chosen from its fixed polynomial.
 """
-from flint import nmod_poly
+from flint import nmod_poly, fmpz_mod_poly, fmpz_mod_poly_ctx
+from pathlib import Path
 from fractions import Fraction
 from math import isqrt,prod
 import argparse, json
@@ -14,23 +15,32 @@ from functools import cache
 P=argparse.ArgumentParser()
 P.add_argument('--tuple',nargs=6,type=int,default=[331,209,53,289,322,134])
 P.add_argument('--output')
+P.add_argument('--ring-data', type=Path, help='Replay supplied scalar residues over a prime power')
 P.add_argument('--select', nargs=6, type=int, metavar=('J','K','L','ETA','X','TAU'),
                help='Replay just one old-clock order, eta, Radau root x, and third ghost tau')
 A0=P.parse_args(); A=A0
-prime,z0,a0,p0,r0,s0=A.tuple
+ring = json.loads(A.ring_data.read_text()) if A.ring_data is not None else None
+assert ring is None or A.select is None
+prime,z0,a0,p0,r0,s0=(A.tuple if ring is None else
+                      [ring[k] for k in ('prime','z','a','p0','r','s')])
+m0 = prime if ring is None else ring['modulus']
+if ring is not None: assert m0==prime**ring['exponent']
 assert prime>11 and all(prime%d for d in range(2,1+isqrt(prime)))
-ab=lambda v:nmod_poly(v,prime)
-Rpoly=ab([3,-12,10])
-facs=Rpoly.factor()[1]
-assert sum(q.degree()*m for q,m in facs)==2 and all(m==1 for q,m in facs)
+if ring is None:
+    ab=lambda v:nmod_poly(v,prime)
+    facs=ab([3,-12,10]).factor()[1]
+    assert sum(q.degree()*m for q,m in facs)==2 and all(m==1 for q,m in facs)
+else:
+    ab=fmpz_mod_poly_ctx(m0)
+    facs=[(ab([-ring['x'],1]),1)]
 def run(mod):
     class B:
         def __init__(self,t):
             if isinstance(t,B):self.n=t.n
-            elif isinstance(t,nmod_poly):self.n=t%mod
+            elif isinstance(t,(nmod_poly,fmpz_mod_poly)):self.n=t%mod
             else:
                 n=Fraction(t)
-                self.n=ab([n.numerator*pow(n.denominator,-1,prime)%prime])
+                self.n=ab([n.numerator*pow(n.denominator,-1,m0)%m0])
         def __add__(self,t):
             if isinstance(t,P0):return NotImplemented
             return B(self.n+B(t).n)
@@ -46,6 +56,8 @@ def run(mod):
         __rmul__=__mul__
         def __pow__(self,k):return B(self.n.pow_mod(k,mod))
         def inv(self):
+            if ring is not None:
+                return B(pow(int(self.n[0]),-1,m0))
             h,j,k=self.n.xgcd(mod)
             if h!=1:raise ValueError('nonunit scalar')
             x=B(j); assert x*self==1
@@ -138,9 +150,11 @@ def run(mod):
     t=-G[2]/G[3]-r-s
     assert G.at(t)==0
     if A0.select is not None: assert t==B(A0.select[5])
+    if ring is not None: assert t==B(ring["tau"])
     q0=ab([0,1])%mod
     x=B(q0);y=B(Fraction(6,5))-x
     assert 10*x*y==3 and x!=y
+    if ring is not None: assert x==B(ring["x"]) and y==B(ring["y"])
     ca=1-z*a
     Xx=(1-ca*x)/z;Xy=(1-ca*y)/z
     gs=[r,s,t,Xx,Xy]
@@ -182,12 +196,13 @@ def run(mod):
     # small Radau clocks split in this diagnostic residue field.
     assert mod.degree()==1
     vv=lambda q:int(q.n[0])
-    P=prime
+    P=m0
     z_,a_,pp,r_,s_,t_,xx,yy,ca_,Xx_,Xy_,o_=map(vv,[z,a,p,r,s,t,x,y,ca,Xx,Xy,o])
     inv=lambda x:pow(int(x)%P,-1,P)
     def val(f,x):return vv(f.at(B(x)))
-    old=[k for k in range(P) if val(S,k)==0]
-    assert len(old)==3
+    old=([k for k in range(P) if val(S,k)==0] if ring is None else ring["old"])
+    assert len(old)==3 and all(val(S,k)==0 for k in old)
+    assert len({k%prime for k in old})==3
     pure=[0]+old+[1,a_,o_]
     wt={}
     for j in pure:
@@ -334,8 +349,10 @@ def run(mod):
     results={}
     orders = permutations(sorted(old)) if A0.select is None else [tuple(A0.select[:3])]
     etas = range(1,P) if A0.select is None else [A0.select[3]]
+    if ring is not None:
+        orders,etas=[tuple(old)],[ring["eta"]]
     for order in orders:
-        assert sorted(order)==old
+        assert sorted(order)==sorted(old)
         for eta in etas:
             if eta==yy:continue
             t,er,edt=shape_build(order,eta)
@@ -346,10 +363,17 @@ def run(mod):
             witness=test(*t)
             if witness is None:
                 A,b,c=t;next_w=test(A,b,c,12)
-                print('FULL EXACT F_P TABLEAU FOUND',P,order,eta,xx,yy,next_w,flush=True)
+                if ring is None:
+                    print('FULL EXACT F_P TABLEAU FOUND',P,order,eta,xx,yy,next_w,flush=True)
+                else:
+                    print(f'FULL ROOTED CHECK at {prime}^{ring["exponent"]}: 3047 conditions',flush=True)
                 if A0.output is not None:
-                    from pathlib import Path
-                    Path(A0.output).write_text(json.dumps({'field':P,'stages':13,'A':A,'b':b,'c':c,'order12_failure':next_w})+'\n')
+                    data={'field':P,'stages':13,'A':A,'b':b,'c':c,'order12_failure':next_w}
+                    if ring is not None:
+                        data.pop('field')
+                        data.update(prime=prime,exponent=ring['exponent'],
+                                    characteristic=P,order=11)
+                    Path(A0.output).write_text(json.dumps(data)+'\n')
                 return True
             tag=str(witness[:2]);results[tag]=results.get(tag,0)+1
             if results[tag]==1:print('first distinct rooted failure',order,eta,witness,flush=True)
@@ -361,6 +385,7 @@ for mod,m in facs:
     if A0.select is not None and (mod.degree()!=1 or ab([-A0.select[4],1]) % mod != 0):
         continue
     if run(mod):found=True;break
-print('literal finite-field scout pass:',found,flush=True)
-if A0.select is not None and not found:
+print(('literal finite-field scout pass:' if ring is None else
+       'literal prime-power replay pass:'),found,flush=True)
+if (A0.select is not None or ring is not None) and not found:
     raise SystemExit(1)

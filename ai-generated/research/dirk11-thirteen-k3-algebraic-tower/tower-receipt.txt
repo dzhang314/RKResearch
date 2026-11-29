@@ -1,0 +1,40 @@
+D360 tower at 331^256: matches the overlapping published root digits
+FULL ROOTED CHECK at 331^256: 3047 conditions
+literal prime-power replay pass: True
+  Matched all 169 entries, 13 weights and 13 clocks modulo 331^32.
+D360 tower at 457^256: matches the overlapping published root digits
+FULL ROOTED CHECK at 457^256: 3047 conditions
+literal prime-power replay pass: True
+  Matched all 169 entries, 13 weights and 13 clocks modulo 457^9.
+D360 tower at 461^256: matches the overlapping published root digits
+FULL ROOTED CHECK at 461^256: 3047 conditions
+literal prime-power replay pass: True
+  Matched all 169 entries, 13 weights and 13 clocks modulo 461^9.
+D360 tower at 523^256: matches the overlapping published root digits
+FULL ROOTED CHECK at 523^256: 3047 conditions
+literal prime-power replay pass: True
+  Matched all 169 entries, 13 weights and 13 clocks modulo 523^9.
+D360 tower at 547^256: matches the overlapping published root digits
+FULL ROOTED CHECK at 547^256: 3047 conditions
+literal prime-power replay pass: True
+  Matched all 169 entries, 13 weights and 13 clocks modulo 547^9.
+D360 tower at 619^256: matches the overlapping published root digits
+FULL ROOTED CHECK at 619^256: 3047 conditions
+literal prime-power replay pass: True
+  Matched all 169 entries, 13 weights and 13 clocks modulo 619^9.
+D360 tower at 787^256: matches the overlapping published root digits
+FULL ROOTED CHECK at 787^256: 3047 conditions
+literal prime-power replay pass: True
+  Matched all 169 entries, 13 weights and 13 clocks modulo 787^9.
+D360 tower at 811^256: matches the overlapping published root digits
+FULL ROOTED CHECK at 811^256: 3047 conditions
+literal prime-power replay pass: True
+  Matched all 169 entries, 13 weights and 13 clocks modulo 811^9.
+D360 tower at 1249^256: matches the overlapping published root digits
+FULL ROOTED CHECK at 1249^256: 3047 conditions
+literal prime-power replay pass: True
+  Matched all 169 entries, 13 weights and 13 clocks modulo 1249^9.
+D360 tower at 1277^256: matches the overlapping published root digits
+FULL ROOTED CHECK at 1277^256: 3047 conditions
+literal prime-power replay pass: True
+  Matched all 169 entries, 13 weights and 13 clocks modulo 1277^9.

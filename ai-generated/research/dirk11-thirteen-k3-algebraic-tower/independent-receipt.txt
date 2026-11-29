@@ -1,0 +1,11 @@
+p1249-e256.json: 3047 rooted conditions, ordinary DIRK, tall defect 350 mod 1249 (unit); tied clocks=True
+p1277-e256.json: 3047 rooted conditions, ordinary DIRK, tall defect 93 mod 1277 (unit); tied clocks=True
+p331-e256-tied.json: 3047 rooted conditions, ordinary DIRK, tall defect 308 mod 331 (unit); tied clocks=True
+p331-e256.json: 3047 rooted conditions, ordinary DIRK, tall defect 308 mod 331 (unit); tied clocks=False
+p457-e256.json: 3047 rooted conditions, ordinary DIRK, tall defect 100 mod 457 (unit); tied clocks=True
+p461-e256.json: 3047 rooted conditions, ordinary DIRK, tall defect 221 mod 461 (unit); tied clocks=True
+p523-e256.json: 3047 rooted conditions, ordinary DIRK, tall defect 350 mod 523 (unit); tied clocks=True
+p547-e256.json: 3047 rooted conditions, ordinary DIRK, tall defect 525 mod 547 (unit); tied clocks=True
+p619-e256.json: 3047 rooted conditions, ordinary DIRK, tall defect 119 mod 619 (unit); tied clocks=True
+p787-e256.json: 3047 rooted conditions, ordinary DIRK, tall defect 328 mod 787 (unit); tied clocks=True
+p811-e256.json: 3047 rooted conditions, ordinary DIRK, tall defect 611 mod 811 (unit); tied clocks=True

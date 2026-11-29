@@ -1,0 +1,3 @@
+D360 tower at 331^256: matches the overlapping published root digits
+FULL ROOTED CHECK at 331^256: 3047 conditions
+literal prime-power replay pass: True

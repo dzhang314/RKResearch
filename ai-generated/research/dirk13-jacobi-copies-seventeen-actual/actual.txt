@@ -1,0 +1,16 @@
+two true cubic moment bands: G perpendicular B times P4 and v times P3.
+fixed grade-11 adjoint incompatibility in ascending powers of z: ['17/604800', '-1/11200', '1/22400']
+grade 1 trees 1 pass 1 fail 0
+grade 2 trees 1 pass 1 fail 0
+grade 3 trees 2 pass 2 fail 0
+grade 4 trees 4 pass 4 fail 0
+grade 5 trees 9 pass 9 fail 0
+grade 6 trees 20 pass 20 fail 0
+grade 7 trees 48 pass 48 fail 0
+grade 8 trees 115 pass 115 fail 0
+grade 9 trees 286 pass 286 fail 0
+grade 10 trees 719 pass 719 fail 0
+grade 11 trees 1842 pass 1218 fail 624
+grade 12 trees 4766 pass 2215 fail 2551
+grade 13 trees 12486 pass 2872 fail 9614
+first normalized physical failure: grade, children IDs, field coefficient vector: (11, (0, 0, 0, 37), ['-66456571/283043635200', '40650137/70760908800', '-108287311/566087270400', '-161623/2620774400'])

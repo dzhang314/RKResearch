@@ -1,0 +1,15 @@
+twelve nonzero physical weights; old origin and two copies: [0.0209070261 +/- 2.84e-12] [0.195158805 +/- 2.13e-10] [0.122541711 +/- 3.17e-10] old a,b [0.2364216185 +/- 1.77e-11] [0.07484129001 +/- 1.65e-12] all seven adjoints and literal stage sums checked
+grade 1 total 1 proved nonzero by sign 0
+grade 2 total 1 proved nonzero by sign 0
+grade 3 total 2 proved nonzero by sign 0
+grade 4 total 4 proved nonzero by sign 0
+grade 5 total 9 proved nonzero by sign 0
+grade 6 total 20 proved nonzero by sign 0
+grade 7 total 48 proved nonzero by sign 0
+grade 8 total 115 proved nonzero by sign 0
+grade 9 total 286 proved nonzero by sign 0
+grade 10 total 719 proved nonzero by sign 0
+grade 11 total 1842 proved nonzero by sign 0
+grade 12 total 4766 proved nonzero by sign 0
+first definitely nonzero true tree (13, (0, 0, 0, 0, 0, 37), '[4.3002059971055e-5 +/- 3.01e-19]') child trees ['()', '()', '()', '()', '()', '(()()()()()())']
+grade 13 total 12486 proved nonzero by sign 4560

@@ -1,0 +1,2 @@
+p=1783, g=684: original 7x7 derivative via seven one-row-differentiated numeric determinants, 16 fourths and 25 diagonal samples each; independent fifth 46x9
+true degree-12 fourth LC 1554 companion degree 244 Bezout 38d3b90affb5114857e2b93c769ad23d81800cd200cad2ce943bb555b6e2eb66

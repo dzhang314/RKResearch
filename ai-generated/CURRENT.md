@@ -31,6 +31,8 @@
 
 **Factorial-unit DIRK12 upper: 18 stages.** A [single literal Boole-spliced tableau](research/dirk12-eighteen-factorial-boole/README.md) has exact order twelve over every nonzero commutative ring inverting 12!, improving the [previous uniform upper of 19](research/dirk12-nineteen-factorial-paired/README.md). Two independent integer replays check all 7,813 rooted conditions, and two next-order defects with coprime numerators prove exactness over the full ring class. The real optimum remains 15. The [end-to-end Lean theorem](research/dirk12-eighteen-factorial-boole/NATIVE.md) is verified on pinned Lean/Mathlib 4.36.0.
 
+**Strict real SDIRK8, fourth silent site.** In the nine-distinct, one-dirty-first chart with genuinely quadratic leading profile and pure cubic next profile, the actual silent fourth position is excluded on both the [star front](research/sdirk-eight-quadratic-pure-cubic-star-silent-fourth/README.md) and [arithmetic front](research/sdirk-eight-quadratic-pure-cubic-arithmetic-silent-fourth/README.md), for both rear geometries. The arithmetic proof separately treats the leading-coefficient-zero fourth at the original finite point; it is not dropped as a projected artifact. Exact source and direct physical-tap checks, and stock Lean scalar Bezout checks, accompany the analysis. This scoped exclusion does not change the overall real 10–11 interval.
+
 ## Real and ordered-field lower bounds, with real-algebraic upper bounds
 
 | Order | ERK | DIRK | Strict SDIRK |

@@ -1,0 +1,26 @@
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+universal degrees y,s,t [('M', (3, 7, 7)), ('U', (4, 9, 13)), ('P2', (2, 4, 3)), ('Pa', (1, 1, 4))]
+original inner primitive root projector 1 2 rectangular grade [12, 27] height bits 78 prime count 2
+rear plane star 0 1 (0, 10, 20, 1, 0) source cuts [('t-s', 1), ('S(t)', 1)]
+original inner primitive root projector 1 3 rectangular grade [18, 43] height bits 133 prime count 3
+rear plane star 0 2 (0, 17, 34, 1, 0) source cuts [('S(t)', 1)]
+complete exact CRT 15 10 grade bound 560 height 2325 primes 40
+complete exact CRT 15 17 grade bound 952 height 4033 primes 69
+exact principal projected grades star 548 548 932 932
+original arithmetic silent-4 full joint star 120 [(6, 2), (6, 6), (12, 6)]
+direct physical three-ordinary-node cofactor, two fifth rows and rear ratios star 3001 952 entire terminal projector 548
+direct physical three-ordinary-node cofactor, two fifth rows and rear ratios star 3001 952 entire terminal projector 932
+original inner primitive root projector 4 6 rectangular grade [40, 90] height bits 288 prime count 5
+rear plane arithmetic 0 1 (0, 34, 72, 1, 0) source cuts [('t-s', 2), ('S(t)', 2)]
+original inner primitive root projector 4 7 rectangular grade [52, 127] height bits 419 prime count 8
+rear plane arithmetic 0 2 (0, 48, 93, 1, 0) source cuts [('t-B', 1), ('S(t)', 4)]
+complete exact CRT 15 34 grade bound 1964 height 7820 primes 133
+complete exact CRT 15 48 grade bound 2643 height 11360 primes 193
+exact principal projected grades arithmetic 1924 1924 2583 2583
+original arithmetic silent-4 full joint arithmetic 582 [(22, 1), (56, 1), (60, 1), (6, 4), (6, 20), (12, 20), (2, 30)]
+direct physical three-ordinary-node cofactor, two fifth rows and rear ratios arithmetic 3001 952 entire terminal projector 1924
+direct physical three-ordinary-node cofactor, two fifth rows and rear ratios arithmetic 3001 952 entire terminal projector 2583
+direct physical three-ordinary-node cofactor, two fifth rows and rear ratios star 3001 2049 entire terminal projector 548
+direct physical three-ordinary-node cofactor, two fifth rows and rear ratios star 3001 2049 entire terminal projector 932
+direct physical three-ordinary-node cofactor, two fifth rows and rear ratios arithmetic 3001 2049 entire terminal projector 1924
+direct physical three-ordinary-node cofactor, two fifth rows and rear ratios arithmetic 3001 2049 entire terminal projector 2583

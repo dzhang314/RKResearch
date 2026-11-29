@@ -1,0 +1,32 @@
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+universal degrees y,s,t [('M', (3, 7, 7)), ('U', (4, 9, 13)), ('P2', (2, 4, 3)), ('Pa', (1, 1, 4))]
+complete exact CRT 2 15 grade bound 97 height 548 primes 10
+original inner primitive root projector 4 6 rectangular grade [40, 90] height bits 288 prime count 5
+rear plane arithmetic 0 1 (0, 34, 72, 1, 0) source cuts [('t-s', 2), ('S(t)', 2)]
+original inner primitive root projector 4 7 rectangular grade [52, 127] height bits 419 prime count 8
+rear plane arithmetic 0 2 (0, 48, 93, 1, 0) source cuts [('t-B', 1), ('S(t)', 4)]
+orient, finite original grades arithmetic 22 1 15 2 slope bit size 420
+source-paid leading degeneracies arithmetic 22 1 [1] regular fourth grade 14
+regular fourth residual profile arithmetic 22 1 1129 [(1, 0, 0), (9, 0, 0), (10, 0, 0)] all residue count 5
+regular fourth residual profile arithmetic 22 1 3001 [(1, 0, 0), (2, 0, 0), (3, 0, 0), (9, 0, 0)] all residue count 8
+orient, finite original grades arithmetic 56 1 15 2 slope bit size 3085
+source-paid leading degeneracies arithmetic 56 1 [1] regular fourth grade 14
+regular fourth residual profile arithmetic 56 1 1129 [(3, 0, 0), (10, 0, 0), (18, 0, 0), (25, 0, 0)] all residue count 4
+regular fourth residual profile arithmetic 56 1 3001 [(1, 0, 0), (5, 0, 0), (21, 0, 0), (27, 0, 0)] all residue count 6
+orient, finite original grades arithmetic 60 1 15 2 slope bit size 2606
+source-paid leading degeneracies arithmetic 60 1 [1] regular fourth grade 14
+regular fourth residual profile arithmetic 60 1 1129 [(1, 0, 0), (2, 0, 0), (3, 0, 0), (7, 0, 0), (18, 0, 0)] all residue count 11
+regular fourth residual profile arithmetic 60 1 3001 [(1, 0, 0), (2, 0, 0), (3, 0, 0), (4, 0, 0), (7, 0, 0), (13, 0, 0), (25, 0, 0)] all residue count 9
+orient, finite original grades arithmetic 6 4 14 1 slope bit size 28
+source-paid leading degeneracies arithmetic 6 4 [1] regular fourth grade 13
+regular fourth residual profile arithmetic 6 4 1129 [(1, 0, 0), (2, 0, 0), (3, 0, 0)] all residue count 3
+regular fourth residual profile arithmetic 6 4 3001 [(1, 0, 0), (3, 0, 0)] all residue count 4
+orient, finite original grades arithmetic 6 20 15 2 slope bit size 18
+source-paid leading degeneracies arithmetic 6 20 [1, 1] regular fourth grade 13
+regular fourth residual profile arithmetic 6 20 1129 [(1, 0, 0), (2, 0, 0)] all residue count 5
+regular fourth residual profile arithmetic 6 20 3001 [(1, 0, 0), (2, 0, 0), (3, 0, 0)] all residue count 3
+orient, finite original grades arithmetic 12 20 15 2 slope bit size 71
+source-paid leading degeneracies arithmetic 12 20 [1, 1] regular fourth grade 13
+regular fourth residual profile arithmetic 12 20 1129 [(1, 0, 0), (2, 0, 0)] all residue count 10
+regular fourth residual profile arithmetic 12 20 3001 [(1, 0, 0), (2, 0, 0), (3, 0, 0)] all residue count 6
+exact ordinary terminal exclusion arithmetic 2 x^2 + (-8)*x + 1

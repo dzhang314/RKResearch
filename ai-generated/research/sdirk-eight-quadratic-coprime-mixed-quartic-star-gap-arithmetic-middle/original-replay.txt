@@ -1,0 +1,6 @@
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+regular early slopes and fitted shape [(3, 4), (6, 4), (7, 7), (7, 8), (2, 4), (5, 4)] (4, 7, 10) (2, 12, 10)
+arithmetic middle input degrees [(0, 19, 24), (0, 76, 86), (3, 19, 23), (2, 19, 22), (7, 21, 35)]
+full exact integer Sylvester samples arithMiddle 24 86 3458 48.23
+exact primitive original fourth projection arithMiddle 3170 69.33
+arithmetic middle true original fourth spectrum 3170 [(1378, 1), (24, 4), (30, 4), (56, 4), (2, 8), (30, 16), (1, 16), (2, 16), (4, 16), (12, 36), (3, 104)]

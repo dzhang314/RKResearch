@@ -1,0 +1,4 @@
+Lean 4.36.0 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9; Mathlib 4.36.0 fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+PASS DIRK11RealSecondMarkProduct  SHA-256 b9762df6d0900a2ffd459a0621697c2bc93f1c2707bb6db42c27ec6d00c96d59
+PASS DIRK11RealSecondMarkTransfer  SHA-256 310c2d4cad76762df76df8bf8025fe07d4fd79731896395250157ad9d6c9834d
+All printed theorems depend only on [propext, Classical.choice, Quot.sound].

@@ -1,0 +1,6 @@
+'RKCert.ReviewedNative.ERK10QuarticSingletonHead.ordinaryCleared' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.ReviewedNative.ERK10QuarticSingletonHead.maskedDoubled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

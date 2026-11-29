@@ -1,0 +1,3 @@
+'RKResearch.DIRK14.M4.FirstFive.cleared_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M4.FirstFive.slope_relations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M4.FirstFive.scaled_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]

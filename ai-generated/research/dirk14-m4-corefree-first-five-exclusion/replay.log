@@ -1,0 +1,20 @@
+quintic:
+determinant valuation lower bounds (p-independent): [(8, 6, 4, 3), (10, 6, 3, 3)]
+split 1237 omitted root 184 residual degrees 15 20 resultant 947
+split 1237 omitted root 435 residual degrees 15 20 resultant 652
+split 1237 omitted root 507 residual degrees 15 20 resultant 538
+split 1237 omitted root 731 residual degrees 15 20 resultant 383
+split 1237 omitted root 803 residual degrees 15 20 resultant 833
+split 1237 omitted root 1054 residual degrees 15 20 resultant 355
+products [two residual leading coefficients, coprimality resultant] 1237 [583, 1098, 47]
+split 1361 omitted root 228 residual degrees 15 20 resultant 1098
+split 1361 omitted root 425 residual degrees 15 20 resultant 633
+split 1361 omitted root 610 residual degrees 15 20 resultant 495
+split 1361 omitted root 752 residual degrees 15 20 resultant 590
+split 1361 omitted root 937 residual degrees 15 20 resultant 331
+split 1361 omitted root 1134 residual degrees 15 20 resultant 858
+products [two residual leading coefficients, coprimality resultant] 1361 [1159, 852, 143]
+quartic:
+determinant valuation lower bounds (p-independent): [(6, 2, 0, 1), (8, 2, 0, 1)]
+quartic products [two residual leading coefficients, coprimality resultant] 1237 [359, 277, 622]
+quartic products [two residual leading coefficients, coprimality resultant] 1361 [597, 183, 726]

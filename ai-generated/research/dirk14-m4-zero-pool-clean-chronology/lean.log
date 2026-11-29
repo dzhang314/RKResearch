@@ -1,0 +1,3 @@
+'RKResearch.DIRK14.M4.CleanChronology.quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M4.CleanChronology.affine_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M4.CleanChronology.norm_root' depends on axioms: [propext, Classical.choice, Quot.sound]

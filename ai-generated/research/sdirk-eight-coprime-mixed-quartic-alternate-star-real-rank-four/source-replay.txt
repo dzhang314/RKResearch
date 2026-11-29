@@ -1,0 +1,6 @@
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+regular early slopes and fitted shape [(3, 4), (6, 4), (7, 7), (7, 8), (2, 4), (5, 4)] (4, 7, 10) (2, 12, 10)
+original adjacent Legendre resultant (U=t+1) 27/274400000
+original two fifth taps factor; L difference zero, C difference proportional to exact shifted sextic x^6 + 15*x^4 + 40*x^3 + 135*x^2 + (-600)*x + (-1175)
+real Sturm/Tarski signed variations [4, 2] [2, 4] hence two real roots and two negative discriminants
+exact positive SOS 21623086431250 [120589806837477600, 2373230887868880, 9942628482947520, 401818946436000, 3204453757510800, 665757506505600] quotient degree 4

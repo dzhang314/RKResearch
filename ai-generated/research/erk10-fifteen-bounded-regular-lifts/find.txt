@@ -1,0 +1,81 @@
+no regular survivor in bounded portfolio 11
+found 17 ('box', 568, 6)
+found 19 ('line', 16, 8)
+found 23 ('line', 12, 2)
+found 29 ('box', 64, 16)
+found 31 ('box', 182, 14)
+found 37 ('line', 29, 32)
+found 41 ('line', 34, 9)
+found 43 ('box', 52, 3)
+found 47 ('line', 4, 41)
+found 53 ('line', 24, 11)
+found 59 ('line', 12, 5)
+found 61 ('line', 27, 10)
+found 67 ('line', 13, 51)
+found 71 ('line', 10, 2)
+found 73 ('line', 2, 3)
+found 79 ('line', 29, 58)
+found 83 ('line', 10, 33)
+found 89 ('line', 12, 70)
+found 97 ('line', 1, 45)
+found 101 ('line', 18, 57)
+found 103 ('line', 14, 74)
+found 107 ('line', 13, 28)
+found 109 ('line', 41, 78)
+found 113 ('line', 16, 32)
+found 127 ('line', 4, 21)
+found 131 ('line', 2, 5)
+found 137 ('line', 5, 102)
+found 139 ('line', 4, 81)
+found 149 ('line', 4, 25)
+found 151 ('line', 54, 82)
+found 157 ('line', 3, 63)
+found 163 ('line', 27, 51)
+found 167 ('line', 1, 104)
+found 173 ('line', 16, 138)
+found 179 ('line', 18, 147)
+found 181 ('line', 1, 91)
+found 191 ('line', 5, 160)
+found 193 ('line', 3, 170)
+found 197 ('line', 2, 3)
+found 199 ('line', 4, 65)
+simple-root regular lift 17 modulus 289 normalized bush defect 40
+simple-root regular lift 19 modulus 361 normalized bush defect 274
+simple-root regular lift 23 modulus 529 normalized bush defect 462
+simple-root regular lift 29 modulus 841 normalized bush defect 364
+simple-root regular lift 31 modulus 961 normalized bush defect 324
+simple-root regular lift 37 modulus 1369 normalized bush defect 883
+simple-root regular lift 41 modulus 1681 normalized bush defect 214
+simple-root regular lift 43 modulus 1849 normalized bush defect 1293
+simple-root regular lift 47 modulus 2209 normalized bush defect 1968
+simple-root regular lift 53 modulus 2809 normalized bush defect 1336
+simple-root regular lift 59 modulus 3481 normalized bush defect 2896
+simple-root regular lift 61 modulus 3721 normalized bush defect 2511
+simple-root regular lift 67 modulus 4489 normalized bush defect 4071
+simple-root regular lift 71 modulus 5041 normalized bush defect 1635
+simple-root regular lift 73 modulus 5329 normalized bush defect 4894
+simple-root regular lift 79 modulus 6241 normalized bush defect 216
+simple-root regular lift 83 modulus 6889 normalized bush defect 6258
+simple-root regular lift 89 modulus 7921 normalized bush defect 7101
+simple-root regular lift 97 modulus 9409 normalized bush defect 1015
+simple-root regular lift 101 modulus 10201 normalized bush defect 10157
+simple-root regular lift 103 modulus 10609 normalized bush defect 2031
+simple-root regular lift 107 modulus 11449 normalized bush defect 6983
+simple-root regular lift 109 modulus 11881 normalized bush defect 11305
+simple-root regular lift 113 modulus 12769 normalized bush defect 8281
+simple-root regular lift 127 modulus 16129 normalized bush defect 11705
+simple-root regular lift 131 modulus 17161 normalized bush defect 11140
+simple-root regular lift 137 modulus 18769 normalized bush defect 14898
+simple-root regular lift 139 modulus 19321 normalized bush defect 8421
+simple-root regular lift 149 modulus 22201 normalized bush defect 8071
+simple-root regular lift 151 modulus 22801 normalized bush defect 18353
+simple-root regular lift 157 modulus 24649 normalized bush defect 14978
+simple-root regular lift 163 modulus 26569 normalized bush defect 12276
+simple-root regular lift 167 modulus 27889 normalized bush defect 8287
+simple-root regular lift 173 modulus 29929 normalized bush defect 10345
+simple-root regular lift 179 modulus 32041 normalized bush defect 17331
+simple-root regular lift 181 modulus 32761 normalized bush defect 19277
+simple-root regular lift 191 modulus 36481 normalized bush defect 21552
+simple-root regular lift 193 modulus 37249 normalized bush defect 5381
+simple-root regular lift 197 modulus 38809 normalized bush defect 9853
+simple-root regular lift 199 modulus 39601 normalized bush defect 18373

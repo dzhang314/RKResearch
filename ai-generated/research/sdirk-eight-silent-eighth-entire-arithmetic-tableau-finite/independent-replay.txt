@@ -1,0 +1,3 @@
+p=1783: 40 distinct diagonal checks with 16 separate fourth clocks each; four rank parents, D and P9 independently interpolated, head and tail from physical Vandermondes
+off the affine law: projection grades 385,385,581, divided primary 373; Bezout c6dc5501128f4962209f58b03656e8bd9279eeafc047807caf8dc390020e9182
+on the complete degree-nine algebra: divided (5,9) original parents; Bezout efbeb49b9e6075bd30c1f3f86aa883c12ce87aa5ed72a9796076a823a41e7db6

@@ -1,0 +1,5 @@
+try 360 9049 whole clock algebra
+Whole degree-360 quotient modulo 9049: three surplus ghost markers vanish; ghost differences units.
+All five successive root derivatives are units in the full clock algebra.
+exact recovery verified; no exclusion claimed 360
+Full-degree irreducibility and byte-identical exact-branch cofactor seed checked.

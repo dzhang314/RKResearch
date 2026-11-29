@@ -1,0 +1,7 @@
+Lean 4.36.0 (release), stock Init only.
+Precision 192 bits, radius exponent 90.
+Outward integer trace: 583 registers, 25 data pages; offset margin 72 bits, Lipschitz margin 57 bits.
+All 25 D13ShortChecked modules, D13ShortFinal0 through D13ShortFinal7, D13ShortTheorem, and D13Precondition passed.
+D13RationalRoot.all_registers depends on axioms: [propext, Quot.sound]
+D13RationalRoot.every_norm depends on axioms: [propext, Quot.sound]
+D13RationalRoot.all_int depends on axioms: [propext, Quot.sound]

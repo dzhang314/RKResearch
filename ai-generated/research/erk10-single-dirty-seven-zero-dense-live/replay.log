@@ -1,0 +1,17 @@
+backend flint
+degree D(q), M(q), E(t), Q(t,s), R(s): 3 2 4 (21, 9) 99
+factor degrees / multiplicities [(1, 18), (4, 2), (8, 2), (57, 1)]
+factor 1 18 s
+factor 4 2 s**4 - 20*s**3 + 80*s**2 - 80*s + 16
+factor 8 2 9*s**8 - 252*s**7 + 2664*s**6 - 13776*s**5 + 37600*s**4 - 55104*s**3 + 42624*s**2 - 16128*s + 2304
+small field 4 t gcd degree 1 H(p) remainder 0
+small field 8 t gcd degree 1 H(p) remainder 0
+degree-57 factor is irreducible modulo 67
+leading / residue 21 0
+first local 4 21 Poly(t - 6, t, modulus=41)
+second local 3 2 Poly(q + 20, q, modulus=41)
+moments [0, 36, 36, 27, 18]
+U,V and pivot 1 31 16
+gate residues (middle, last, no zero) 18 31 18
+sparse field gate 4
+eta=0 Lobatto residues [(24, 105), (24, 45), (24, 130), (24, 9), (51, 14), (51, 18), (51, 11), (51, 60), (177, 49), (177, 168), (177, 86), (177, 177), (204, 111), (204, 9), (204, 125), (204, 94)]

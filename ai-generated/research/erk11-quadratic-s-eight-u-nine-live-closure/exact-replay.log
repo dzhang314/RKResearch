@@ -1,0 +1,144 @@
+Boundary fibers r=3/4 and r=3/2 are (y-3/4)^14 and 1.
+Exact archived axis 0 verified at 2697 distinct integer points (degree bound 2696); no specialization degree-drop accepted.
+Exact archived axis 1 verified at 2697 distinct integer points (degree bound 2696); no specialization degree-drop accepted.
+Physical degree-950 boxes (92,0): ratio -.
+Physical degree-950 boxes (91,1): ratio +.
+Physical degree-950 boxes (85,2): inertia 3.
+Physical degree-950 boxes (89,3): inertia 3.
+Physical degree-950 boxes (79,4): inertia 3.
+Physical degree-950 boxes (76,5): ratio +.
+Physical degree-950 boxes (70,6): inertia 3.
+Physical degree-950 boxes (26,7): ratio +.
+Physical degree-950 boxes (17,8): ratio +.
+Physical degree-950 boxes (9,9): inertia 3.
+Physical degree-950 boxes (4,10): inertia 3.
+Physical degree-950 boxes (23,11): inertia 3.
+Physical degree-950 boxes (74,12): inertia 3.
+Physical degree-950 boxes (71,13): inertia 3.
+Physical degree-950 boxes (77,14): inertia 3.
+Physical degree-950 boxes (22,15): inertia 3.
+Physical degree-950 boxes (20,16): ratio -.
+Physical degree-950 boxes (11,17): ratio -.
+Physical degree-950 boxes (8,18): ratio +.
+Physical degree-950 boxes (18,19): ratio -.
+Physical degree-950 boxes (2,20): ratio +.
+Physical degree-950 boxes (19,21): ratio -.
+Physical degree-950 boxes (54,22): inertia 0.
+Physical degree-950 boxes (13,23): ratio +.
+Physical degree-950 boxes (58,24): ratio +.
+Physical degree-950 boxes (55,25): ratio -.
+Physical degree-950 boxes (90,26): inertia 3.
+Physical degree-950 boxes (32,27): ratio +.
+Physical degree-950 boxes (51,28): ratio -.
+Physical degree-950 boxes (6,29): ratio -.
+Physical degree-950 boxes (45,30): ratio +.
+Physical degree-950 boxes (93,31): ratio -.
+Physical degree-950 boxes (27,32): ratio -.
+Physical degree-950 boxes (59,33): ratio +.
+Physical degree-950 boxes (3,34): ratio -.
+Physical degree-950 boxes (36,35): ratio -.
+Physical degree-950 boxes (48,36): ratio +.
+Physical degree-950 boxes (46,37): ratio +.
+Physical degree-950 boxes (7,38): ratio +.
+Physical degree-950 boxes (43,39): inertia 3.
+Physical degree-950 boxes (37,40): ratio +.
+Physical degree-950 boxes (40,41): ratio +.
+Physical degree-950 boxes (38,42): ratio -.
+Physical degree-950 boxes (41,43): ratio -.
+Physical degree-950 boxes (50,44): ratio -.
+Physical degree-950 boxes (57,45): ratio +.
+Physical degree-950 boxes (35,46): ratio +.
+Physical degree-950 boxes (63,47): ratio +.
+Physical degree-950 boxes (34,48): ratio +.
+Physical degree-950 boxes (83,49): ratio +.
+Physical degree-950 boxes (44,50): ratio +.
+Physical degree-950 boxes (49,51): ratio -.
+Physical degree-950 boxes (33,52): ratio +.
+Physical degree-950 boxes (88,53): ratio -.
+Physical degree-950 boxes (56,54): ratio -.
+Physical degree-950 boxes (39,55): inertia 3.
+Physical degree-950 boxes (64,56): inertia 3.
+Physical degree-950 boxes (68,57): ratio -.
+Physical degree-950 boxes (31,58): ratio -.
+Physical degree-950 boxes (78,59): ratio -.
+Physical degree-950 boxes (65,60): inertia 3.
+Physical degree-950 boxes (81,61): ratio +.
+Physical degree-950 boxes (30,62): ratio -.
+Physical degree-950 boxes (73,63): ratio +.
+Physical degree-950 boxes (61,64): ratio -.
+Physical degree-950 boxes (28,65): inertia 0.
+Physical degree-950 boxes (62,66): ratio +.
+Physical degree-950 boxes (29,67): ratio -.
+Physical degree-950 boxes (60,68): ratio +.
+Physical degree-950 boxes (69,69): ratio +.
+Physical degree-950 boxes (67,70): ratio -.
+Physical degree-950 boxes (66,71): ratio -.
+Physical degree-950 boxes (75,72): ratio -.
+Physical degree-950 boxes (80,73): inertia 3.
+Physical degree-950 boxes (16,74): inertia 3.
+Physical degree-950 boxes (47,75): ratio +.
+Physical degree-950 boxes (24,76): inertia 3.
+Physical degree-950 boxes (53,77): ratio +.
+Physical degree-950 boxes (25,78): inertia 3.
+Physical degree-950 boxes (52,79): ratio -.
+Physical degree-950 boxes (21,80): ratio -.
+Physical degree-950 boxes (15,81): inertia 3.
+Physical degree-950 boxes (82,82): inertia 3.
+Physical degree-950 boxes (84,83): inertia 3.
+Physical degree-950 boxes (14,84): ratio -.
+Physical degree-950 boxes (12,85): inertia 3.
+Physical degree-950 boxes (10,86): inertia 3.
+Physical degree-950 boxes (86,87): inertia 3.
+Physical degree-950 boxes (5,88): ratio -.
+Physical degree-950 boxes (87,89): inertia 3.
+Physical degree-950 boxes (72,90): inertia 3.
+Physical degree-950 boxes (1,91): inertia 3.
+Physical degree-950 boxes (42,92): inertia 3.
+Physical degree-950 boxes (0,93): inertia 3.
+Physical degree-135 boxes (10,0): second norm is -
+Physical degree-135 boxes (4,1): second norm is -
+Physical degree-135 boxes (3,2): second norm is -
+Physical degree-135 boxes (6,3): second norm is +
+Physical degree-135 boxes (5,4): second norm is -
+Physical degree-135 boxes (1,5): second norm is +
+Physical degree-135 boxes (2,6): second norm is -
+Physical degree-135 boxes (7,7): second norm is +
+Physical degree-135 boxes (8,8): second norm is +
+Physical degree-135 boxes (0,9): second norm is +
+Physical degree-135 boxes (9,10): second norm is +
+19,322 width pairs fail first norm or cross; 11 fail second norm, 61 fail mixed determinant, 33 fail inertia.
+Degree-89 r box 0: unique exact finite guard in opposite-axis box 17.
+Degree-89 r box 1: unique exact finite guard in opposite-axis box 10.
+Degree-89 r box 2: unique exact finite guard in opposite-axis box 7.
+Degree-89 r box 3: unique exact finite guard in opposite-axis box 16.
+Degree-89 r box 4: unique exact finite guard in opposite-axis box 6.
+Degree-89 r box 5: unique exact finite guard in opposite-axis box 5.
+Degree-89 r box 6: unique exact finite guard in opposite-axis box 14.
+Degree-89 r box 7: unique exact finite guard in opposite-axis box 12.
+Degree-89 r box 8: unique exact finite guard in opposite-axis box 8.
+Degree-89 r box 9: unique exact finite guard in opposite-axis box 13.
+Degree-89 r box 10: unique exact finite guard in opposite-axis box 4.
+Degree-89 r box 11: unique exact finite guard in opposite-axis box 11.
+Degree-89 r box 12: unique exact finite guard in opposite-axis box 3.
+Degree-89 r box 13: unique exact finite guard in opposite-axis box 15.
+Degree-89 r box 14: unique exact finite guard in opposite-axis box 9.
+Degree-89 r box 15: unique exact finite guard in opposite-axis box 1.
+Degree-89 r box 16: unique exact finite guard in opposite-axis box 2.
+Degree-240 r box 0: unique exact finite guard in opposite-axis box 6.
+Degree-240 r box 1: unique exact finite guard in opposite-axis box 13.
+Degree-240 r box 2: unique exact finite guard in opposite-axis box 10.
+Degree-240 r box 3: unique exact finite guard in opposite-axis box 16.
+Degree-240 r box 4: unique exact finite guard in opposite-axis box 15.
+Degree-240 r box 5: unique exact finite guard in opposite-axis box 14.
+Degree-240 r box 6: unique exact finite guard in opposite-axis box 7.
+Degree-240 r box 7: unique exact finite guard in opposite-axis box 8.
+Degree-240 r box 8: unique exact finite guard in opposite-axis box 12.
+Degree-240 r box 9: unique exact finite guard in opposite-axis box 5.
+Degree-240 r box 10: unique exact finite guard in opposite-axis box 11.
+Degree-240 r box 11: unique exact finite guard in opposite-axis box 4.
+Degree-240 r box 12: unique exact finite guard in opposite-axis box 3.
+Degree-240 r box 13: unique exact finite guard in opposite-axis box 2.
+Degree-240 r box 14: unique exact finite guard in opposite-axis box 1.
+Degree-240 r box 15: unique exact finite guard in opposite-axis box 9.
+All 33 remaining real pairs are exact forbidden guards (17 D=0; 16 ordered Q(u)=0).
+Complete elapsed 148.7 s; peak parent/child process RSS 105136/78480 KiB.

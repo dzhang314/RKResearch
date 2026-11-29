@@ -1,0 +1,3 @@
+prime 1019 theta residue 929
+first 190 Counter({(13, 14): 191})
+checked 40320 Counter({(13, 14): 40320})

@@ -1,0 +1,8 @@
+14 true linear projected reads consistently solved: False
+2 extra prefix solvable True
+5 extra prefix solvable True
+7 extra prefix solvable True
+8 extra prefix solvable False
+(6, 7, 8, 9, 10) solvable True
+(8, 9, 10, 11, 12, 13) solvable False
+(6, 7, 11, 12, 13) solvable True

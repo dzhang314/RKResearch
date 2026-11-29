@@ -1,0 +1,21 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+'RKResearch.Certified.Graded.DIRK13Hermite.CopyPay.kill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.DIRK13Hermite.scalarPrimitiveIBP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DIRK13Hermite.NativePrefix.read_spread' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DIRK13Hermite.NativePrefix.read_clockSpread' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DIRK13Hermite.NativePrefix.zHead_eqn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DIRK13Hermite.NativePrefix.vHead_eqn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DIRK13Hermite.NativePrefix.vHead_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,4 @@
+4b457bbb29a2d6b31bba2427be18667659b2fdb53e5d3098ad83f6080fc10bbf  ai-generated/research/dirk13-eighteen-repeated-pair-real/NATIVE-PHYSICAL.md
+427fab7c0893043b01e3faf59a0279c5a41074942a99a330574050168427acad  ai-generated/research/dirk13-eighteen-repeated-pair-real/native-physical-replay.txt
+4d66d582bb81602371dceb9f1c2ac51accc02764235b7108169cf55cd8a5ac2c  ai-generated/lean/RKCert/ReviewedNative/DIRK13HermitePhysical.lean
+4813a3f44493e35a789411f3b336bad6ee2dbbbd8252018aac83fb06807f3141  ai-generated/lean/RKCert/ReviewedNative/DIRK13HermiteLow.lean

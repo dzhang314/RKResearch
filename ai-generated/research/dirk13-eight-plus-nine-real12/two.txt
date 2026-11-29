@@ -1,0 +1,4 @@
+certified centers 397251875685768867562004080998510345945827407255366707000923434694765e-69 562774747835215167772864664173521904904593493865830818301033021570261e-69 box radius 1e-40 norm [1.85937e-10 +/- 1.96e-16] central correction [3.30467e-70 +/- 4.70e-77] jac determinant [-1.7245442e-5 +/- 1.37e-13]
+causal lower-triangular nine-new block; interval covers genuine simultaneous zero for both remaining scalar compatibilities.
+certified centers 618012641359170630197047522837376688629021380972737347822375773145820e-69 483452944613106418523097712643140634604982301870554665771759790490797e-69 box radius 1e-40 norm [3.71203e-5 +/- 2.69e-11] central correction [7.33966e-70 +/- 2.41e-76] jac determinant [-0.00010846583 +/- 9.28e-13]
+causal lower-triangular nine-new block; interval covers genuine simultaneous zero for both remaining scalar compatibilities.

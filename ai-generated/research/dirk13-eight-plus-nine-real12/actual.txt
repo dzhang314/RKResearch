@@ -1,0 +1,30 @@
+certified centers 397251875685768867562004080998510345945827407255366707000923434694765e-69 562774747835215167772864664173521904904593493865830818301033021570261e-69 box radius 1e-61 norm [1.85937e-31 +/- 1.95e-37] central correction [3.30467e-70 +/- 4.70e-77] jac determinant [-1.7245442e-5 +/- 1.37e-13]
+grade 1 total 1 proved nonzero by sign 0
+grade 2 total 1 proved nonzero by sign 0
+grade 3 total 2 proved nonzero by sign 0
+grade 4 total 4 proved nonzero by sign 0
+grade 5 total 9 proved nonzero by sign 0
+grade 6 total 20 proved nonzero by sign 0
+grade 7 total 48 proved nonzero by sign 0
+grade 8 total 115 proved nonzero by sign 0
+grade 9 total 286 proved nonzero by sign 0
+grade 10 total 719 proved nonzero by sign 0
+grade 11 total 1842 proved nonzero by sign 0
+grade 12 total 4766 proved nonzero by sign 0
+first definitely nonzero true tree (13, (0, 0, 0, 0, 0, 37), '[-1.3209914285452e-6 +/- 4.68e-20]') child trees ['()', '()', '()', '()', '()', '(()()()()()())']
+grade 13 total 12486 proved nonzero by sign 6905
+certified centers 618012641359170630197047522837376688629021380972737347822375773145820e-69 483452944613106418523097712643140634604982301870554665771759790490797e-69 box radius 1e-61 norm [3.70681e-26 +/- 1.45e-32] central correction [7.33966e-70 +/- 2.41e-76] jac determinant [-0.00010846583 +/- 9.28e-13]
+grade 1 total 1 proved nonzero by sign 0
+grade 2 total 1 proved nonzero by sign 0
+grade 3 total 2 proved nonzero by sign 0
+grade 4 total 4 proved nonzero by sign 0
+grade 5 total 9 proved nonzero by sign 0
+grade 6 total 20 proved nonzero by sign 0
+grade 7 total 48 proved nonzero by sign 0
+grade 8 total 115 proved nonzero by sign 0
+grade 9 total 286 proved nonzero by sign 0
+grade 10 total 719 proved nonzero by sign 0
+grade 11 total 1842 proved nonzero by sign 0
+grade 12 total 4766 proved nonzero by sign 0
+first definitely nonzero true tree (13, (0, 0, 0, 0, 0, 37), '[-0.0015502799232914 +/- 1.31e-18]') child trees ['()', '()', '()', '()', '()', '(()()()()()())']
+grade 13 total 12486 proved nonzero by sign 6905

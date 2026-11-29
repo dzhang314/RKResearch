@@ -1,0 +1,24 @@
+Exact hull-pivot gcd 1 (numerator degrees 20, 20, 20).
+Exact Gram-determinant norm: irreducible numerator degree 276, denominator degree 264.
+Exhaustive directed root isolation: 276 complex roots, exactly 20 real.
+01: k in [5.202347706857459 +/- 4.85e-16]; lower v retained; negative count 2.
+02: k in [5.202356535904701 +/- 4.84e-16]; upper v retained; negative count 2.
+03: k in [5.393409219501287 +/- 3.50e-16]; upper v retained; negative count 2.
+04: k in [5.393409219811313 +/- 3.85e-16]; lower v retained; negative count 2.
+05: k in [9.034762898230257 +/- 1.40e-16]; upper v retained; negative count 2.
+06: k in [9.559273150475405 +/- 2.36e-16]; lower v retained; negative count 2.
+07: k in [9.873854605978115 +/- 6.75e-17]; lower v retained; negative count 1.
+08: k in [9.890176469373888 +/- 3.87e-16]; upper v retained; negative count 1.
+09: k in [11.17404238947256 +/- 9.71e-17]; lower v retained; negative count 1.
+10: k in [11.84078744835082 +/- 3.22e-15]; upper v retained; negative count 1.
+11: k in [12.75838224511080 +/- 3.70e-15]; upper v retained; negative count 2.
+12: k in [13.19466543547554 +/- 4.28e-15]; lower v retained; negative count 2.
+13: k in [15.97536609351345 +/- 3.92e-15]; upper v retained; negative count 2.
+14: k in [16.02034153511352 +/- 5.75e-17]; lower v retained; negative count 2.
+15: k in [18.66032105859865 +/- 4.36e-15]; lower v retained; negative count 1.
+16: k in [19.00478083391020 +/- 4.74e-15]; lower v retained; negative count 1.
+17: k in [20.85035613744088 +/- 3.41e-15]; lower v retained; negative count 2.
+18: k in [21.71527941882783 +/- 7.87e-16]; lower v retained; negative count 2.
+19: k in [28.43980228394605 +/- 2.09e-15]; upper v retained; negative count 2.
+20: k in [28.46173998525414 +/- 1.90e-15]; lower v retained; negative count 2.
+Finite continuation: 20 real width charts pass this projection and inertia; not a tableau existence or exclusion.

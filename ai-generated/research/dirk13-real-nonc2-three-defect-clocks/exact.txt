@@ -1,0 +1,1 @@
+720*det(J_u,J_v,J_w on nodal cubic times 1,X,X²) = −u²v²w²(u−v)³(u−w)³(v−w)³.

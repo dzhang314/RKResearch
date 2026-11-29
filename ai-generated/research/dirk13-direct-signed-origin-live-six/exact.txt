@@ -1,0 +1,5 @@
+Seven real isolated scalar roots, degree-12 signed quadrature, origin 1/49, terminal 10/637.
+Exact reflected degree-six Christoffel profile and nonzero isotropic live-vector certificate.
+Six literal DIRK rows (origin, dirty, two ghosts, live anchor, third ghost).
+Checked C(2), low births and dirty/ghost actions; anchor E6 = -1/600 before scaling.
+New ghost inverse-amplitude discriminant 31/25; exact real continuation.

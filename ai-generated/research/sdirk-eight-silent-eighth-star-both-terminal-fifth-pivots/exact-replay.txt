@@ -1,0 +1,37 @@
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+star linearized shape-pencil entries gamma,z,s [[(7, 1, 5), (6, 1, 5), (5, 1, 5)], [(7, 1, 5), (6, 1, 5), (5, 1, 5)], [(19, 1, 13), (18, 1, 13), (17, 1, 13)]] cross-products [(11, 2, 10), (12, 2, 10), (13, 2, 10)] det (30, 3, 23)
+star fourth linear row full bidegrees [(18, 2, 13), (17, 2, 13), (16, 2, 13)]
+Y0 gaps [3, 2, 2, 1, 1, 0, 0, 1, 0, 1, 1, 1, 1, 0, 1, 0] extra (D,E,L4(x),L4(c),L4(a),L4(b)) [1, 0, 0, 0, 0, 0] degree (9, 0, 3)
+line(0, 0, 1) gaps [2, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0] extra (D,E,L4(x),L4(c),L4(a),L4(b)) [1, 0, 0, 0, 0, 0] degree (11, 1, 10)
+line(0, 0, 2) gaps [2, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0] extra (D,E,L4(x),L4(c),L4(a),L4(b)) [0, 0, 0, 0, 0, 0] degree (14, 1, 12)
+(1, 2, 4) gaps [6, 3, 3, 0, 0, 1, 1, 0, 1, 1, 1, 1, 0, 0, 1, 0] extra (D,E,L4(x),L4(c),L4(a),L4(b)) [0, 0, 0, 0, 0, 0] degree (25, 2, 17)
+(1, 2, 3) gaps [7, 3, 3, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0] extra (D,E,L4(x),L4(c),L4(a),L4(b)) [0, 0, 0, 0, 0, 0] degree (28, 4, 23)
+projection 0 gaps [2, 2, 2, 1, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0] extra (D,E,L4(x),L4(c),L4(a),L4(b)) [1, 0, 0, 0, 0, 0] degree (34, 0, 17)
+projection 1 gaps [4, 4, 4, 1, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 3, 0] extra (D,E,L4(x),L4(c),L4(a),L4(b)) [0, 0, 0, 0, 0, 0] degree (57, 0, 25)
+projection 2 gaps [4, 4, 4, 1, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 3, 0] extra (D,E,L4(x),L4(c),L4(a),L4(b)) [0, 0, 0, 0, 0, 0] degree (69, 0, 33)
+rank-zero factor 0 increasing integer coefficients [17, -825, 20170, -320520, 3616560, -30205800, 190510800, -912794400, 3303417600, -8812944000, 16130016000, -16595712000, 4741632000]
+  exact quartic-head / fifth-slope / fifth-discrepancy-slope zeros (False, True, True) fourth polynomial degree 11
+rank-zero factor 1 increasing integer coefficients [-7066, 3628485, -324201870, 11820557415, -210938582520, 1903133680200, -7555368571200, -1420892247600, 114343443244800, -366454531296000, 464608472832000, -250673784480000, 47409207552000]
+  exact quartic-head / fifth-slope / fifth-discrepancy-slope zeros (True, False, False) fourth polynomial degree 11
+terminal 0 exact degree-255 parent = gamma^10 * G0^3 * K209; fixed s degrees 3 and 17,25,33; residual quadratic identity proved
+  terminal 0 1129 203 238 regular lambda 1 degrees,LC [(209, 901), (208, 1039)] digest 6f40be8e288942a28cafcb970dd144396ebc9184752e121f4b735e0467d4736a
+  terminal 0 1129 203 238 residual lambda - degrees,LC [(12, 221), (11, 247)] digest a7d003e145c36338d06c4f1592d997083c35cfa83842145d1a8e4ad6d7855c12
+  projected fixed-degree gamma probes [255, 396, 504] regular joint degrees 209,24,0; residual 12,0
+  terminal 0 1783 79 191 regular lambda 1 degrees,LC [(209, 450), (208, 106)] digest fd808ebd51e129109db94f2a2e1b29a987cdf63f5bf4811e3dc73c924d39808c
+  terminal 0 1783 79 191 residual lambda - degrees,LC [(12, 252), (11, 1530)] digest e80b7fe658190a8c0ddaf003570842c280618f9b3ad5ec5cfe8d84686c49eb2c
+  projected fixed-degree gamma probes [255, 396, 504] regular joint degrees 209,24,0; residual 12,0
+Y1 gaps [3, 2, 2, 0, 0, 1, 1, 0, 1, 1, 1, 1, 0, 1, 1, 0] extra (D,E,L4(x),L4(c),L4(a),L4(b)) [1, 0, 0, 0, 0, 0] degree (9, 0, 3)
+line(1, 0, 1) gaps [2, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0] extra (D,E,L4(x),L4(c),L4(a),L4(b)) [1, 0, 0, 0, 0, 0] degree (11, 1, 10)
+line(1, 0, 2) gaps [2, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0] extra (D,E,L4(x),L4(c),L4(a),L4(b)) [0, 0, 0, 0, 0, 0] degree (14, 1, 12)
+(0, 2, 4) gaps [6, 3, 3, 1, 1, 0, 0, 1, 0, 1, 1, 1, 0, 0, 1, 0] extra (D,E,L4(x),L4(c),L4(a),L4(b)) [0, 0, 0, 0, 0, 0] degree (25, 2, 17)
+(0, 2, 3) gaps [7, 3, 3, 2, 2, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0] extra (D,E,L4(x),L4(c),L4(a),L4(b)) [0, 0, 0, 0, 0, 0] degree (28, 4, 23)
+projection 0 gaps [2, 2, 2, 0, 0, 1, 1, 0, 1, 0, 0, 0, 0, 0, 1, 0] extra (D,E,L4(x),L4(c),L4(a),L4(b)) [1, 0, 0, 0, 0, 0] degree (34, 0, 17)
+projection 1 gaps [4, 4, 4, 0, 0, 1, 1, 0, 1, 0, 0, 0, 0, 0, 3, 0] extra (D,E,L4(x),L4(c),L4(a),L4(b)) [0, 0, 0, 0, 0, 0] degree (57, 0, 25)
+projection 2 gaps [4, 4, 4, 0, 0, 1, 1, 0, 1, 0, 0, 0, 0, 0, 3, 0] extra (D,E,L4(x),L4(c),L4(a),L4(b)) [0, 0, 0, 0, 0, 0] degree (69, 0, 33)
+terminal 1 exact degree-255 parent = gamma^10 * G0^3 * K209; fixed s degrees 3 and 17,25,33; residual quadratic identity proved
+  terminal 1 1129 203 238 regular lambda 1 degrees,LC [(209, 712), (208, 994)] digest 239ffbd046d1e36ddb936a03dda6b0d8b50e6cb02750fff94e99e422fcd94412
+  terminal 1 1129 203 238 residual lambda - degrees,LC [(12, 221), (11, 969)] digest 7094332196075daae3e3430975d8b76643abc681133b3ac3efaf00c378922f79
+  projected fixed-degree gamma probes [255, 396, 504] regular joint degrees 209,24,0; residual 12,0
+  terminal 1 1783 79 191 regular lambda 1 degrees,LC [(209, 1453), (208, 1161)] digest cdb1f6ca90055c18a68f44a7407f621125d267bb79fe1a437ad5d5f5c2087fc8
+  terminal 1 1783 79 191 residual lambda - degrees,LC [(12, 252), (11, 205)] digest ea169110d25e1f6b8ea0e76b20673eb5eecaaf5d1ab801771c902635e4b85dad
+  projected fixed-degree gamma probes [255, 396, 504] regular joint degrees 209,24,0; residual 12,0

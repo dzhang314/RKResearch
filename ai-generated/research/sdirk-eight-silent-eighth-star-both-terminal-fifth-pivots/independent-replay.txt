@@ -1,0 +1,5 @@
+terminal 0 1783 regular full-vector digest fd808ebd51e129109db94f2a2e1b29a987cdf63f5bf4811e3dc73c924d39808c
+terminal 0 1783 residual full-vector digest e80b7fe658190a8c0ddaf003570842c280618f9b3ad5ec5cfe8d84686c49eb2c
+terminal 1 1783 regular full-vector digest cdb1f6ca90055c18a68f44a7407f621125d267bb79fe1a437ad5d5f5c2087fc8
+terminal 1 1783 residual full-vector digest ea169110d25e1f6b8ea0e76b20673eb5eecaaf5d1ab801771c902635e4b85dad
+All four bivariate necessary parents per terminal rebuilt from 72 distinct diagonals, 31 head clocks per diagonal, 4 ratios per head; disjoint validation values pass.

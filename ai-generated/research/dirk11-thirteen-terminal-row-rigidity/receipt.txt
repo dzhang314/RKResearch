@@ -1,0 +1,10 @@
+331: ranks 1,2,3,5,7,9,11,12,13 at T=1,2,157; terminal order-ten unit 93
+457: ranks 1,2,3,5,7,9,11,12,13 at T=1,2,303; terminal order-ten unit 171
+461: ranks 1,2,3,5,7,9,11,12,13 at T=1,2,57; terminal order-ten unit 272
+523: ranks 1,2,3,5,7,9,11,12,13 at T=1,2,369; terminal order-ten unit 35
+547: ranks 1,2,3,5,7,9,11,12,13 at T=1,2,8; terminal order-ten unit 106
+619: ranks 1,2,3,5,7,9,11,12,13 at T=1,2,60; terminal order-ten unit 258
+787: ranks 1,2,3,5,7,9,11,12,13 at T=1,2,500; terminal order-ten unit 122
+811: ranks 1,2,3,5,7,9,11,12,13 at T=1,2,665; terminal order-ten unit 174
+1249: ranks 1,2,3,5,7,9,11,12,13 at T=1,2,663; terminal order-ten unit 304
+1277: ranks 1,2,3,5,7,9,11,12,13 at T=1,2,870; terminal order-ten unit 656

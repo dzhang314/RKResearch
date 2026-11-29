@@ -1,0 +1,18 @@
+Strict common Jacobi-moment contraction maps the 10^-75 box into itself; derivative norm < 1/2.
+Four distinct certified density roots; twelve scalar labels and thirteen nonzero physical weights.
+All 7/8/9 causal pivots nonzero; nine real reverse reads and restored N sigma=F checked.
+Literal real 18-row lower triangular tableau, every actual row sum, and strict order-fourteen bush defect [-4.0556425749002704339e-6 +/- 3.72e-26]
+Order 1 independent actual trees enclosed: 1
+Order 2 independent actual trees enclosed: 1
+Order 3 independent actual trees enclosed: 2
+Order 4 independent actual trees enclosed: 4
+Order 5 independent actual trees enclosed: 9
+Order 6 independent actual trees enclosed: 20
+Order 7 independent actual trees enclosed: 48
+Order 8 independent actual trees enclosed: 115
+Order 9 independent actual trees enclosed: 286
+Order 10 independent actual trees enclosed: 719
+Order 11 independent actual trees enclosed: 1842
+Order 12 independent actual trees enclosed: 4766
+Order 13 independent actual trees enclosed: 12486
+All 20,299 independently replayed. Equalities follow from the graded proof, not intervals.

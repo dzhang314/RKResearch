@@ -1,0 +1,18 @@
+Exact first six reversed rows: local cubic pair, spread head, and all seven order-12 reads.
+Six guarded interior density roots: [0.0641297049117 +/- 1.06e-14] [0.204149794437 +/- 4.68e-13] [0.395350433428 +/- 3.57e-13] [0.604649738327 +/- 4.90e-13] [0.795850206758 +/- 3.14e-13] [0.935870122138 +/- 3.31e-13]
+Seven-feature pivot live, all reverse reads and Hermite-column restore guarded.
+Literal 18-stage block, thirteen live physical weights on twelve scalar labels, all true row sums.
+order 1 trees 1 strictly nonzero residuals 0
+order 2 trees 1 strictly nonzero residuals 0
+order 3 trees 2 strictly nonzero residuals 0
+order 4 trees 4 strictly nonzero residuals 0
+order 5 trees 9 strictly nonzero residuals 0
+order 6 trees 20 strictly nonzero residuals 0
+order 7 trees 48 strictly nonzero residuals 0
+order 8 trees 115 strictly nonzero residuals 0
+order 9 trees 286 strictly nonzero residuals 0
+order 10 trees 719 strictly nonzero residuals 0
+order 11 trees 1842 strictly nonzero residuals 0
+order 12 trees 4766 strictly nonzero residuals 0
+First definite tree failure (13, (0, 0, 0, 0, 0, 37), '[7.534856682799363e-5 +/- 2.50e-21]') child trees ['()', '()', '()', '()', '()', '(()()()()()())']
+order 13 trees 12486 strictly nonzero residuals 4560

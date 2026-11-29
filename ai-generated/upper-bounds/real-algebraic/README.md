@@ -6,6 +6,7 @@ This first batch includes exact radical or isolated algebraic-root constructions
 - [erk_four_mark_lobatto_order18_42_replay_20261123.md](erk_four_mark_lobatto_order18_42_replay_20261123.md)
 - [erk_nested_four_mark_contrasts_order20_51_20261123.md](erk_nested_four_mark_contrasts_order20_51_20261123.md)
 - [erk_nested_four_mark_contrasts_order20_51_replay_20261123.md](erk_nested_four_mark_contrasts_order20_51_replay_20261123.md)
+- [Exact 18-stage DIRK order thirteen](../../research/dirk13-eighteen-repeated-pair-real/README.md), matching the lower bound.
 - [Exact 17-stage ERK order eleven](../../research/erk11-seventeen-double-real/README.md), matching the lower bound.
 - [Native exact 15-stage ERK10 certificate](../../research/erk10-stepanov-native-upper/README.md)
 - [Exact 14-stage order-nine seven-site control](erk14-order9-seven-clock/README.md), a separate construction. The [order-ten follow-up](../../research/erk149-seven-clock-order10/README.md) identifies the residuals and excludes the specified fixed-prefix, reverse-feed continuation.

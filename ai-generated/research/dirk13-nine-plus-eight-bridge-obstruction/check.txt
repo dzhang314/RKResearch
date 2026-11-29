@@ -1,0 +1,4 @@
+older fixed-copy pencil subcase: primitive gcd of its 2 x 2 determinants equals t.
+positive degree-5 Gram pivots for X(1−X): [1/6, 1/120, 1/2100, 1/35280, 1/582120, 1/9513504]
+original Boole bank : actual size-seven rows 48 formal mode rank 4; rank 3 even with zero bridge coefficient.
+Jacobi-compatible bank : actual size-seven rows 48 formal mode rank 4; rank 3 even with zero bridge coefficient.

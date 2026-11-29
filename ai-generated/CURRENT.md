@@ -72,6 +72,8 @@
 
 The [exact 21-stage real ERK12 tableau](research/erk12-twenty-one-real/README.md) improves the separate 22-stage construction. The [native Lean theorem](research/erk12-twenty-one-native-ordinary/README.md) now certifies the unchanged strict tableau end to end: reviewed ordinary order twelve and failure of order thirteen, using the pinned Lean/Mathlib 4.36.0 build and only standard axioms. An independent exact replay also checks all 7,813 rooted conditions through order twelve and the next-order bush defect. The real lower bound remains 18.
 
+Three specific attempts at a 20-stage construction are ruled out: a [cubic decoder with an additional donor fold](research/erk12-twenty-clean-cubic-fold/README.md), a [receiving-midpoint construction with five reverse rows](research/erk12-twenty-receiving-midpoint-r5/README.md), and a [free six-row cubic reverse bank on seven Lobatto sites](research/erk12-twenty-free-cubic-lobatto-dependent/README.md) (including [independent defects](research/erk12-twenty-free-cubic-lobatto-kernel/README.md)). These exclusions hold within the stated fixed forward or folding designs; they do not exclude a 20-stage real ERK12 method. The symbolic and finite exact replays are supplied as separate Python scripts, not Lean proofs.
+
 The lower bounds apply to all ordered fields. A construction over the real algebraic numbers need not be defined over every ordered subfield. For conclusions over arbitrary rings or unordered characteristic-zero fields, see the [lower-bound table](lower-bounds/README.md).
 
 ## Exact order-twelve DIRK in fifteen stages

@@ -1,0 +1,11 @@
+regular primitive reduction and exceptional first primitive: exact
+nodal family Q0: (49038*Y**5 - 142740*Y**3 + 115950*Y**2 - 22825*Y + 826)/49038
+nodal family Q1: (49038*Y**4 - 102576*Y**3 + 64662*Y**2 - 11784*Y + 413)/49038
+first-pair determinant: -a**3*b**2*(a - b)**2*(8*a*b - 18*a - 24*b + 45)/480
+a=r shared primitive ratio gcd: b**2*(2*b - 3)**2/4
+b=r zero test 3*a**3*(2*a - 3)
+b=r shared polynomial (guard-saturated): 1
+distinct-active pair mesh/primitive resultant...
+first resultant degrees 20 [(1, 12), (8, 1)]
+first resultant remaining degrees [(8, 1)]
+fiber 8 1 1 0

@@ -1,0 +1,7 @@
+all distinct and homogeneous repeat minors exact
+early repeats, two cones, and clean versus repeat square tests exact
+early zero and rank-two Jacobi incompatibilities exact
+late repeated clock: exact final pivot, inconsistency and three duplicate guards
+early zero-clock repeat: 16 quartic integrals nonzero
+exact first-pilot census: {'total': 360, 'first sites': 1328, 'zero determinant': 240, 'bad repeated-clock slope': 24, 'inconsistent sixth donor': 4}
+admissible first-pilot pairs: []

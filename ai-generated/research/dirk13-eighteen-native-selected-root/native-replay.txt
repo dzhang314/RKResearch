@@ -1,0 +1,17 @@
+Lean 4.36.0 (release)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+
+Cold stock OLeans independently regenerated; every stock source byte-matched at the native replay.
+All 25 D13Literal modules, including all 583 reflection lemmas, passed.
+'D13Contraction.unique_root_of_preconditioned_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13RationalRoot.Box.bound_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13RationalRoot.Box.bound_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13RationalRoot.Jet.sec_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13RationalRoot.Jet.sec_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13RationalRoot.true_registers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13RationalRoot.pre_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13RationalRoot.dot_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13RationalRoot.isolated_real_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13RationalRoot.jacobi5_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13RationalRoot.jacobi6_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D13RationalRoot.exists_selected_root' depends on axioms: [propext, Classical.choice, Quot.sound]

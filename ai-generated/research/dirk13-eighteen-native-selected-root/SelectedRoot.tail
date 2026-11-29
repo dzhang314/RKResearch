@@ -1,0 +1,75 @@
+
+/-- A signed real quadratic witness selects the minus-square-root branch. -/
+theorem smaller_quadratic {a b c z : ℝ} (an : a≠0) (e : a*z^2+b*z+c=0)
+    (sg : 2*a*z+b<0) :
+    0<b^2-4*a*c ∧ z=(-b-Real.sqrt (b^2-4*a*c))/(2*a) := by
+  have q : (2*a*z+b)^2=b^2-4*a*c := by linear_combination 4*a*e
+  have pos : 0<b^2-4*a*c := q ▸ sq_pos_of_ne_zero sg.ne
+  have d := Real.sq_sqrt pos.le
+  have zprod : (2*a*z+b+Real.sqrt (b^2-4*a*c))*(2*a*z+b-Real.sqrt (b^2-4*a*c))=0 := by
+    linear_combination q-d
+  have n : 2*a*z+b-Real.sqrt (b^2-4*a*c)≠0 :=
+    sub_ne_zero.mpr (ne_of_lt (sg.trans_le (Real.sqrt_nonneg _)))
+  have r := (mul_eq_zero.mp zprod).resolve_right n
+  refine ⟨pos,(eq_div_iff (mul_ne_zero (by norm_num) an)).mpr ?_⟩
+  linear_combination r
+
+structure SelectedRoot (x : V8) : Prop where
+  inBox : x∈Metric.closedBall origin radiusR
+  selectedK : k x=(-44209625600-Real.sqrt (44209625600^2-4*22702080000*199463751))/(2*22702080000)
+  selectedV : v x=(-qa (k x)-Real.sqrt (qa (k x)^2-4*qb (k x)))/2
+  leadPos : 0<headLead x
+  sixthDisc : 0<headLinear x^2-4*headLead x*headConst x
+  selectedH : h x=(-headLinear x-Real.sqrt (headLinear x^2-4*headLead x*headConst x))/(2*headLead x)
+  jacobi5Zero : (∑ i : Fin 6, physicalWeight x i*J5 (s x*clock x i))=0
+  jacobi6Zero : (∑ i : Fin 6, physicalWeight x i*J6 (s x*clock x i))=0
+
+/-- Selects the actual smaller-root constants and the common zero of the
+two literal weighted Jacobi sums. No differentiability or external
+numerical computation is a premise of this real existence theorem. -/
+theorem exists_selected_root : ∃ x : V8, SelectedRoot x := by
+  obtain ⟨x,⟨hx,hres⟩,-⟩ := isolated_real_root
+  have raw (i : Fin 8) : residual x i=0 := congrFun hres i
+  have hk := raw 0
+  change value x OUT0=0 at hk
+  rw [reflectOUT0] at hk
+  have hv := raw 1
+  change value x OUT1=0 at hv
+  rw [reflectOUT1] at hv
+  have hh := raw 2
+  change value x OUT2=0 at hh
+  rw [reflectOUT2] at hh
+  have h5 := raw 3
+  change value x OUT3=0 at h5
+  rw [reflectOUT3,jacobi5_literal] at h5
+  have h6 := raw 4
+  change value x OUT4=0 at h6
+  rw [reflectOUT4,jacobi6_literal] at h6
+  have ek := lift_k x hk
+  have ev := lift_v x hv
+  have eh := lift_h x hh
+  have kk := bound_k x hx
+  have vv := bound_v x hx
+  have hs := bound_h x hx
+  have a := bound_headLead x hx
+  have b := bound_headLinear x hx
+  have ksign : 2*22702080000*k x+44209625600<0 := by linarith only [kk.2]
+  have vsign : 2*(1:ℝ)*v x+qa (k x)<0 := by
+    unfold qa
+    linarith only [kk.2,vv.2]
+  have apos : 0<headLead x := by linarith only [a.1]
+  have hneg : h x<0 := by linarith only [hs.2]
+  have m : headLead x*h x ≤ (764:ℝ)/10000*h x :=
+    mul_le_mul_of_nonpos_right a.1.le hneg.le
+  have hsign : 2*headLead x*h x+headLinear x<0 := by linarith only [m,hs.2,b.2]
+  have kshape := (smaller_quadratic (by norm_num : (22702080000:ℝ)≠0) ek ksign).2
+  have vshape := (smaller_quadratic one_ne_zero (by simpa only [one_mul] using ev) vsign).2
+  obtain ⟨disc,hshape⟩ := smaller_quadratic apos.ne' eh hsign
+  exact ⟨x,hx,kshape,by simpa only [mul_one] using vshape,apos,disc,hshape,h5,h6⟩
+
+#print axioms jacobi5_literal
+#print axioms jacobi6_literal
+#print axioms exists_selected_root
+
+end
+end D13RationalRoot

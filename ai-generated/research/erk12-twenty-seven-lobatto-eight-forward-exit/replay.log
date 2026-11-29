@@ -1,0 +1,8 @@
+exact actual 8-row front: 17 low conditions; defect ranks 3/5 everywhere in the regular real chart; polynomial null profile
+24 actual reverse banks: decoded through length three, actual V of dimension 2 and full joint B5 of dimension 4
+tail gates by degrees per case
+20 {0: 20}
+20 {1: 4, 2: 16}
+20 {1: 4, 2: 16}
+prefix + tail joint polynomial gcd degrees {0: 2880}
+all 2880 exact real chronology/reverse contexts excluded

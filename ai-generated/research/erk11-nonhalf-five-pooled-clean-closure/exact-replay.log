@@ -1,0 +1,3 @@
+atOne: t pivot guarded; four 12-degree minors, first pair exact gcd y^3; remaining degree-nine pair Bezout mod 17
+atTheta: t pivot guarded; four 12-degree minors, first pair exact gcd y^3; remaining degree-nine pair Bezout mod 13
+theta=0 and r=1: quartic remainder at t=1/2 is -9/8

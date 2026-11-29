@@ -12,3 +12,11 @@ small (12, 2, -1244/275) exact b-degrees (41, 43) divisors J0 1 place (37, 7, 9)
 small (15, 2, 0) exact b-degrees (41, 43) divisors S-aH 1 place (23, 18, 20) reduced b-degrees (40, 43)
 small (11, 3, 0) exact b-degrees (39, 42) divisors none 0 place (41, 36, 24) reduced b-degrees (39, 42)
 small (12, 12, 0) exact b-degrees (41, 43) divisors zD 3 place (23, 8, 20) reduced b-degrees (38, 43)
+small (8, 169, 0) exact b-degrees (41, 43) divisors H 13 place (17, 8, 5) reduced b-degrees (28, 42)
+small active outer endpoint exact norm triple right-geometric-slope transfer: derivative 0 degree 768 degree bound 798 height bits 3512 CRT primes 59 modulus bits 3541 seconds 2.365502984000159
+small active outer endpoint exact norm triple right-geometric-slope transfer: derivative 1 degree 764 degree bound 786 height bits 3492 CRT primes 59 modulus bits 3541 seconds 2.0092373729999053
+small active outer endpoint exact norm triple right-geometric-slope transfer: derivative 2 degree 760 degree bound 774 height bits 3466 CRT primes 58 modulus bits 3481 seconds 1.8707298609997451
+complete triple disk (19, 10, 3) multiplicity 3; derivatives (field, r0, A third) (8, 7, 18)
+complete regular disk (17, 14, 15) derivatives (field, A, B) (8, 10, 0)
+true common constant pools 11 13 (conversion,lambda,Gamma,s,z,eta,rho,D8) (10, 15, 8, 2, 8, 16, 13, 6) ordinary (N,T,residual) [(6, 10, 12), (4, 15, 11)]
+Every constant-P field excluded; elapsed 189.2 s

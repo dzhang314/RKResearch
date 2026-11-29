@@ -1,0 +1,19 @@
+# Native trusted-kernel arithmetic audit of the exact eight-equation real ERK 17/11 root
+
+This packet certifies **every one of 1,304 rational straight-line instructions** derived by common-subexpression elimination from the eight [physical defining equations](../erk11-seventeen-double-real/README.md). It proves all 24 required index/reciprocal guards, 8 center residual enclosures, and all entries needed for the **preconditioned 8-by-8 two-point matrix norm**. It does not use sample order tests or `native_decide`.
+
+Two distinct precision levels are included:
+* [Program.lean](Program.lean) and [Audit.lean](Audit.lean) independently recompute all enclosures at the original 800-bit scale and radius $2^{-230}$ in native Lean. They reproduce the 520/172-bit displacement/Lipschitz margins. Negative reciprocal endpoints use a signed floor with positive denominator. This fast check uses `#eval`.
+* At 192 bits, center and preconditioner are rounded to nearest integers at that scale and the radius is $2^{-90}$, a larger box containing the published cube. The smaller exact trace is still well separated. Each register's center interval, range interval, and eight coefficient intervals are recorded. Each checked register verifies equality to its original command applied to its earlier logged operands; no recursive evaluation of the whole trace is trusted. The bundled Lean aggregation theorem `ERKShort.all_registers` covers **every index 0 through 1303**, including all guard branches. `ERKShort.every_norm` verifies every row has center displacement below $2^{-40}$ of this radius and row-sum norm of $I-MJ$ below $2^{-20}$. All checks are ordinary trusted kernel reductions; the global theorems' axiom traces are exactly `[propext, Quot.sound]`. The unrounded positive margins are 52/32 bits. The earliest complete native release checked here is **4.36.0**.
+
+The executable dyadic operations enclose actual differences using identities such as $a_x b_x-a_y b_y=(a_x-a_y)b_x+a_y(b_x-b_y)$ and $a_x^{-1}-a_y^{-1}=-(a_x-a_y)a_x^{-1}a_y^{-1}$. The pinned Mathlib theorem [BanachRoot.lean](BanachRoot.lean), `unique_root_of_preconditioned_ball`, proves existence/uniqueness of an actual zero from a complete closed-ball Lipschitz and displacement bound and an injective additive preconditioner, with only standard axioms. **The bridge from the 1,304 certified numerical interval instructions to the hypotheses of that real fixed-point theorem, their binding to every high-level physical coefficient, and the full ordinary method instantiation are not asserted by these two files.** They are separate semantic obligations. The exact mathematical proof already accompanies the physical construction.
+
+## Replay
+
+Place this packet beside `erk11-seventeen-double-real`, and run from here:
+```
+python3 -B make_program.py
+python3 -B build.py /tmp/erk-short-KERNEL --lean /absolute/path/to/lean --jobs 2
+sha256sum -c manifest.sha256
+```
+The generator reads only the frozen physical circuit and `root.json`. The generated `short/` directory (55 small trace-data modules, 55 independent local checks, eight final norm checks, and the glue) is not an input to regeneration; all sources, no binaries, are also in [checked-sources.tar.gz](checked-sources.tar.gz). The completed [compile log](short-full.log) reports representative and subsequent page timings and both theorem axiom traces; the initial representative pages were checked before the remainder in the same clean build directory. The longer 800-bit standalone native evaluation is `lean -o BUILD/Program.olean Program.lean`, then `LEAN_PATH=BUILD lean Audit.lean`. `BanachRoot.lean` imports pinned Mathlib's `Topology.MetricSpace.Contracting`, with Mathlib revision `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`. Its [axiom report](banach.log) is independent of the arithmetic logs.

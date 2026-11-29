@@ -1,0 +1,36 @@
+'ERK12Native.hnum_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ERK12Native.ev_reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ERK12Native.pairEv_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ERK12Native.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ERK12Native.Root.bracketSigns' does not depend on any axioms
+'ERK12Native.Root.tLowSign' does not depend on any axioms
+'ERK12Native.Root.bushHighSign' does not depend on any axioms
+'ERK12Native.Root.meshIdentities' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 4.34.1
+'ERK12Native.hnum_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ERK12Native.ev_reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ERK12Native.pairEv_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ERK12Native.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ERK12Native.Root.bracketSigns' does not depend on any axioms
+'ERK12Native.Root.tLowSign' does not depend on any axioms
+'ERK12Native.Root.bushHighSign' does not depend on any axioms
+'ERK12Native.Root.meshIdentities' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 4.35.0
+'ERK12Native.hnum_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ERK12Native.ev_reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ERK12Native.pairEv_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ERK12Native.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ERK12Native.Root.bracketSigns' does not depend on any axioms
+'ERK12Native.Root.tLowSign' does not depend on any axioms
+'ERK12Native.Root.bushHighSign' does not depend on any axioms
+'ERK12Native.Root.meshIdentities' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 4.36.0
+'ERK12Native.hnum_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ERK12Native.ev_reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ERK12Native.pairEv_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ERK12Native.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ERK12Native.Root.bracketSigns' does not depend on any axioms
+'ERK12Native.Root.tLowSign' does not depend on any axioms
+'ERK12Native.Root.bushHighSign' does not depend on any axioms
+'ERK12Native.Root.meshIdentities' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 4.37.0-rc1

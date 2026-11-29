@@ -1,0 +1,60 @@
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+regular early slopes and fitted shape [(3, 4), (6, 4), (7, 7), (7, 8), (2, 4), (5, 4)] (4, 7, 10) (2, 12, 10)
+arithmetic middle input degrees [(0, 19, 24), (0, 76, 86), (3, 19, 23), (2, 19, 22), (7, 21, 35)]
+ jet 6 0 (1, 1) common 1 squarefree 1 infinity (0, 0)
+  jet 6 1 (1, 1) common 0 squarefree 0 infinity (0, 0)
+certified local infinity data fin 6 2
+ jet 12 0 (1, 1) common 1 squarefree 1 infinity (0, 0)
+  jet 12 1 (1, 1) common 0 squarefree 0 infinity (0, 0)
+certified local infinity data fin 12 2
+ jet 3 0 (1, 1) common 0 squarefree 0 infinity (0, 0)
+certified local infinity data fin 3 1
+ jet 4 0 (8, 8) common 8 squarefree 2 infinity (0, 0)
+  jet 4 1 (6, 6) common 6 squarefree 1 infinity (0, 0)
+   jet 4 2 (6, 6) common 1 squarefree 1 infinity (0, 0)
+    jet 4 3 (1, 1) common 0 squarefree 0 infinity (0, 0)
+  jet 4 1 (2, 2) common 0 squarefree 0 infinity (0, 0)
+certified local infinity data fin 4 141
+ jet 1 0 (4, 3) common 0 squarefree 0 infinity (1, 0)
+certified local infinity data inf 1 12
+certified original projected degree upper bound 7086 615 6471
+independently known original control 6471
+ jet 12 0 (1, 1) common 1 squarefree 1 infinity (0, 0)
+  jet 12 1 (1, 1) common 0 squarefree 0 infinity (0, 0)
+certified local infinity data fin 12 2
+ jet 3 0 (1, 1) common 1 squarefree 1 infinity (0, 0)
+  jet 3 1 (1, 1) common 0 squarefree 0 infinity (0, 0)
+certified local infinity data fin 3 2
+ jet 4 0 (7, 8) common 6 squarefree 2 infinity (0, 0)
+  jet 4 1 (5, 7) common 5 squarefree 1 infinity (0, 0)
+   jet 4 2 (5, 7) common 0 squarefree 0 infinity (0, 0)
+  jet 4 1 (2, 1) common 0 squarefree 0 infinity (0, 0)
+certified local infinity data fin 4 128
+ jet 1 0 (2, 4) common 1 squarefree 1 infinity (1, 2)
+  jet 1 1 (1, 2) common 1 squarefree 1 infinity (0, 0)
+   jet 1 2 (1, 2) common 1 squarefree 1 infinity (0, 0)
+    jet 1 3 (1, 1) common 1 squarefree 1 infinity (0, 0)
+     jet 1 4 (1, 1) common 0 squarefree 0 infinity (0, 0)
+  jet 1 1 (1, 2) common 1 squarefree 1 infinity (0, 0)
+   jet 1 2 (1, 2) common 1 squarefree 1 infinity (0, 0)
+    jet 1 3 (1, 1) common 1 squarefree 1 infinity (0, 0)
+     jet 1 4 (1, 1) common 0 squarefree 0 infinity (0, 0)
+certified local infinity data inf 1 20
+certified original projected degree upper bound 7126 562 6564
+independently known original control 6564
+ jet 4 0 (3, 6) common 3 squarefree 2 infinity (0, 0)
+  jet 4 1 (2, 4) common 2 squarefree 1 infinity (0, 0)
+   jet 4 2 (2, 4) common 0 squarefree 0 infinity (0, 0)
+  jet 4 1 (1, 2) common 0 squarefree 0 infinity (0, 0)
+certified local infinity data fin 4 36
+certified local infinity data inf 1 0
+certified original projected degree upper bound 1729 144 1585
+independently known original control 1585
+ jet 4 0 (3, 12) common 3 squarefree 2 infinity (0, 0)
+  jet 4 1 (2, 8) common 2 squarefree 1 infinity (0, 0)
+   jet 4 2 (2, 8) common 0 squarefree 0 infinity (0, 0)
+  jet 4 1 (1, 4) common 0 squarefree 0 infinity (0, 0)
+certified local infinity data fin 4 72
+certified local infinity data inf 1 0
+certified original projected degree upper bound 3458 288 3170
+independently known original control 3170

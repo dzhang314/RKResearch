@@ -1,0 +1,7 @@
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+regular early slopes and fitted shape [(3, 4), (6, 4), (7, 7), (7, 8), (2, 4), (5, 4)] (4, 7, 10) (2, 12, 10)
+arithmetic middle input degrees [(0, 19, 24), (0, 76, 86), (3, 19, 23), (2, 19, 22), (7, 21, 35)]
+genuine universal arithmetic ratio three parents [(3, 26, 36), (5, 26, 36), (7, 21, 35)]
+true M linear, guards and true sixth chronological plane (1, 8, 14) [('H', (3, 0)), ('Es', (2, 0)), ('EY', (2, 0)), ('sY', (1, 0))] (6, 12) [('T2', (3, 6)), ('resST', (15, 24))]
+true original arithmetic shared cubic/quintic, actual cubic-sixth and three literal early quartic fits 12289 3100 79 89
+true original arithmetic shared cubic/quintic, actual cubic-sixth and three literal early quartic fits 12289 -3100 79 89

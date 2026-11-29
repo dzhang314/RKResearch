@@ -1,0 +1,4 @@
+Lean 4.36.0 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9; Mathlib 4.36.0 fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+PASS DIRK11RealSecondClock  SHA-256 45065edf0525e166830936329419acf5a1a4b3b7ec8ea8a031e41702a5e40c26
+PASS DIRK11RealMobiusDriver  SHA-256 89cd1582aafe0a946c295de8004f93324094aa4465f8dc4e6b98d238888cfa8d
+All printed theorems depend only on [propext, Classical.choice, Quot.sound].

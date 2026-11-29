@@ -1,0 +1,8 @@
+cardinal omitted 0 primitive at seven abscissae [0, 37809, 3825, 38551, 29037, 6203, 40543]
+cardinal omitted 30310 primitive at seven abscissae [0, 22262, 22659, 18298, 18421, 36242, 25280]
+cardinal omitted 20819 primitive at seven abscissae [0, 22351, 37867, 33469, 27388, 13231, 15869]
+cardinal omitted 9891 primitive at seven abscissae [0, 8859, 22010, 20004, 13723, 37115, 6721]
+cardinal omitted 8685 primitive at seven abscissae [0, 1998, 6190, 11328, 29275, 4202, 26058]
+cardinal omitted 8419 primitive at seven abscissae [0, 28352, 24945, 35753, 22354, 11296, 9947]
+cardinal omitted 435 primitive at seven abscissae [0, 916, 5051, 5993, 23198, 14258, 38978]
+prime 40849; seven distinct forward Radau roots; all 42 nonorigin integrated-cardinal values nonzero.

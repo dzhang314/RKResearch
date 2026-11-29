@@ -14,6 +14,8 @@ from functools import cache
 P=argparse.ArgumentParser()
 P.add_argument('--tuple',nargs=6,type=int,default=[331,209,53,289,322,134])
 P.add_argument('--output')
+P.add_argument('--select', nargs=6, type=int, metavar=('J','K','L','ETA','X','TAU'),
+               help='Replay just one old-clock order, eta, Radau root x, and third ghost tau')
 A0=P.parse_args(); A=A0
 prime,z0,a0,p0,r0,s0=A.tuple
 assert prime>11 and all(prime%d for d in range(2,1+isqrt(prime)))
@@ -135,6 +137,7 @@ def run(mod):
     assert G.at(s)==0 and G.at(r)==0 and s!=r
     t=-G[2]/G[3]-r-s
     assert G.at(t)==0
+    if A0.select is not None: assert t==B(A0.select[5])
     q0=ab([0,1])%mod
     x=B(q0);y=B(Fraction(6,5))-x
     assert 10*x*y==3 and x!=y
@@ -329,8 +332,11 @@ def run(mod):
                 if delta:return j,t,delta
         return None
     results={}
-    for order in permutations(sorted(old)):
-        for eta in range(1,P):
+    orders = permutations(sorted(old)) if A0.select is None else [tuple(A0.select[:3])]
+    etas = range(1,P) if A0.select is None else [A0.select[3]]
+    for order in orders:
+        assert sorted(order)==old
+        for eta in etas:
             if eta==yy:continue
             t,er,edt=shape_build(order,eta)
             if t is None:
@@ -352,5 +358,9 @@ def run(mod):
 
 found=False
 for mod,m in facs:
+    if A0.select is not None and (mod.degree()!=1 or ab([-A0.select[4],1]) % mod != 0):
+        continue
     if run(mod):found=True;break
 print('literal finite-field scout pass:',found,flush=True)
+if A0.select is not None and not found:
+    raise SystemExit(1)

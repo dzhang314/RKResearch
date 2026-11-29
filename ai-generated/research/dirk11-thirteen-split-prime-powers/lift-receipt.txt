@@ -1,0 +1,9 @@
+457^9: rank 87, 3047 rooted conditions per digit, clocks 2 and 5 tied, unit bush defect 660692716574600702984114
+461^9: rank 87, 3047 rooted conditions per digit, clocks 2 and 5 tied, unit bush defect 515867372173918972614197
+523^9: rank 87, 3047 rooted conditions per digit, clocks 2 and 5 tied, unit bush defect 2297113775901633962076009
+547^9: rank 87, 3047 rooted conditions per digit, clocks 2 and 5 tied, unit bush defect 1981737592201639683609136
+619^9: rank 87, 3047 rooted conditions per digit, clocks 2 and 5 tied, unit bush defect 9944157967658533187675557
+787^9: rank 87, 3047 rooted conditions per digit, clocks 2 and 5 tied, unit bush defect 81349074076596827977954197
+811^9: rank 87, 3047 rooted conditions per digit, clocks 2 and 5 tied, unit bush defect 139367698923688854173200487
+1249^9: rank 87, 3047 rooted conditions per digit, clocks 2 and 5 tied, unit bush defect 735542739230848242085929041
+1277^9: rank 87, 3047 rooted conditions per digit, clocks 2 and 5 tied, unit tall defect 3493618878631848631777649589

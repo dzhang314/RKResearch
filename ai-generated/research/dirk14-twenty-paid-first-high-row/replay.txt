@@ -1,0 +1,9 @@
+Strict first high entrance signs: 1 -1
+Paid row-9 literal t,h,mu,diagonal: [6.6386024535959185517208 +/- 4.92e-23] [358.63974898641066102183 +/- 8.25e-23] [1.9489320009939257874114 +/- 2.28e-23] [1.6120567973665081635515 +/- 4.67e-23]
+Strict scale signs: -1 1 s: [0.0777528441357153956022476 +/- 5.99e-27]
+Five real simple density roots: ['[0.119961466042391 +/- 2.58e-16]', '[0.335743445103479 +/- 3.22e-16]', '[0.573547698778964 +/- 1.57e-17]', '[0.780852512744184 +/- 4.14e-17]', '[0.931292055483421 +/- 1.48e-16]']
+14 signed cardinal masses remain live: +-+-++--++++-+
+Reverse row 10 strict remaining minor: [-2.73588931043728913e-5 +/- 1.69e-23]
+Reverse row 11 strict remaining minor: [-1.69766530264212433e-11 +/- 7.83e-30]
+Strict ordinary order-fourteen failure: [-0.000355154194707461958875941 +/- 4.00e-28]
+All 20,299 literal rooted conditions independently enclosed through order 13.

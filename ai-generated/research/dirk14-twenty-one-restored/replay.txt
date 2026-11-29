@@ -1,0 +1,29 @@
+Exact first-high affine shortcut and all twelve reads hold in the three-layer tower.
+second equation linear denominator degree 5 numerator degree 4
+second exact determinant degree 9
+linear factor exponent 2
+linear factor exponent 1
+linear factor exponent 2
+remaining degree 4
+Exact coefficientwise square of a monic quadratic confirmed.
+Paid second high clock and amplitude [-1.2237086676355572144 +/- 1.77e-20] [7.9968706701886658876 +/- 4.99e-20]
+Paid second high clock and amplitude [1.1983671626637566847 +/- 1.24e-20] [0.19835906016987388273 +/- 3.73e-21]
+Certified common root (t3,s,nu), radius 1e-72 scaled residual [1.49491e-119 +/- 4.01e-125] derivative error [3.46873e-66 +/- 2.69e-72]
+Four distinct real density roots: ['[0.102249957811831 +/- 1.32e-16]', '[0.569402800454510 +/- 4.63e-16]', '[0.779496341825925 +/- 2.82e-16]', '[0.930942350948654 +/- 1.96e-16]']
+21 literal causal rows, 16 live physical weights at 15 labels; all restore guards and 156 reverse reads.
+Strict normalized order-fifteen bush = 15 tau: [2.4742047003413033255731e-7 +/- 1.37e-30]
+Literal rooted order 1 enclosures: 1
+Literal rooted order 2 enclosures: 1
+Literal rooted order 3 enclosures: 2
+Literal rooted order 4 enclosures: 4
+Literal rooted order 5 enclosures: 9
+Literal rooted order 6 enclosures: 20
+Literal rooted order 7 enclosures: 48
+Literal rooted order 8 enclosures: 115
+Literal rooted order 9 enclosures: 286
+Literal rooted order 10 enclosures: 719
+Literal rooted order 11 enclosures: 1842
+Literal rooted order 12 enclosures: 4766
+Literal rooted order 13 enclosures: 12486
+Literal rooted order 14 enclosures: 32973
+All 53,272 literal rooted conditions through order fourteen independently enclosed.

@@ -242,8 +242,7 @@ so their ratio at \(z_l\ne0\) differs from the midpoint ratio
 
 ## Regular mixed clock
 
-If \(r
-e3/2\), both quadratics above occur and their span
+If \(r\ne3/2\), both quadratics above occur and their span
 together with \(q\mathbb R[Y]_{\le2}\) is
 \(Y\mathbb R[Y]_{\le4}\). Thus \(\epsilon_h=0\).
 Equations (1) and (3) reduce to
@@ -305,7 +304,7 @@ The weights are unique Lagrange integrals. Changing the
 derivatives from centered to reverse coordinates by a common
 nonzero factor expresses \(T_i\) as a common multiple of
 \[
- y_i,\mathcal{A}_P(y_i),\qquad
+ y_i\,\mathcal{A}_P(y_i),\qquad
  \mathcal{A}_P(t)=\int_0^1\frac{P(Y)-P(t)}{Y-t}\,dY .
 \]
 Here \(P'(y_i)=(y_i-1)(y_i-1/2)N_Y'(y_i)\) for the reverse

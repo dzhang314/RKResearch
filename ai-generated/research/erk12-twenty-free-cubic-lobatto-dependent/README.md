@@ -58,7 +58,7 @@ readouts require all first primitives on \(V\) to be exactly
 supplied by at most the earlier midpoint observation.
 The terminal interpolation and two-mode Jacobi gate of the
 independent-kernel proof apply verbatim to these spaces,
-giving \(\dim Lle1\).
+giving \(\dim L\le1\).
 
 The case \(L=0\) is also impossible here. In this case
 \(Cf,Rf\) lie in \(\langle d,f\rangle\).
@@ -223,7 +223,7 @@ pure-clock fourth excess is
 \]
 for some eligible nonmidpoint Lobatto clock \(w\).
 To justify this, write the old pure fourth-power vector as
-\(p(c)+u d+v f\), with (deg ple3).
+\(p(c)+u d+v f\), with \(\deg p\le3\).
 At two repeated clean clock-one rows the \(f\)-entries
 differ while \(d=0\), so \(v=0\).
 In the first pattern \((0,a,1/2,1,1,r)\) there must

@@ -213,7 +213,7 @@ two endpoints, is
 \]
 The other two factors have real coefficients \(Y^2+uY+v\).
 Degree-eleven quadrature forces
-\(\int_0^1 Y(1-Y)F(Y)(Y^2+uY+v)Y^k,dY=0\) for \(k=0,1,2,3\).
+\(\int_0^1 Y(1-Y)F(Y)(Y^2+uY+v)Y^k\,dY=0\) for \(k=0,1,2,3\).
 The resulting four-by-three augmented matrix must have rank
 at most two. [check.py](check.py) computes its four rational
 polynomial minors, all of degree twelve in \(q\), and checks

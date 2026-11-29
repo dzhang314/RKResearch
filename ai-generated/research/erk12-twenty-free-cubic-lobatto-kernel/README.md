@@ -110,7 +110,7 @@ If \(\dim L=3\), \(L+YL\) already fills degrees one through
 four, and \(YN_4\) gives a fifth direction.
 If \(\dim L=2\), the required dimension bound implies
 \(\dim(L+YL)=3\) and \(N_4\in L+YL\).
-A nonzero element in \(Lcap YL\) now gives
+A nonzero element in \(L\cap YL\) now gives
 \(L=\langle P,YP\rangle\). Necessarily \(\deg P=2\) since
 \(N_4\) has degree four, and \(P\) is a multiple of \(Y(Y-u)\).
 Thus \(V=Y(Y-u)\mathbb R[Y]_{\le2}\).

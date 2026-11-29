@@ -1,0 +1,12 @@
+tableaux-13.json modulus 13 shape strict 15; all 1205 tree conditions pass; normalized 11-bush 3 inverse 9 counts 1,1,2,4,9,20,48,115,286,719
+tableaux-17.json modulus 17 shape strict 15; all 1205 tree conditions pass; normalized 11-bush 15 inverse 8 counts 1,1,2,4,9,20,48,115,286,719
+tableaux-19.json modulus 19 shape strict 15; all 1205 tree conditions pass; normalized 11-bush 6 inverse 16 counts 1,1,2,4,9,20,48,115,286,719
+tableaux-23.json modulus 23 shape strict 15; all 1205 tree conditions pass; normalized 11-bush 7 inverse 10 counts 1,1,2,4,9,20,48,115,286,719
+tableaux-29.json modulus 29 shape strict 15; all 1205 tree conditions pass; normalized 11-bush 10 inverse 3 counts 1,1,2,4,9,20,48,115,286,719
+tableaux-31.json modulus 31 shape strict 15; all 1205 tree conditions pass; normalized 11-bush 11 inverse 17 counts 1,1,2,4,9,20,48,115,286,719
+tableaux-37.json modulus 37 shape strict 15; all 1205 tree conditions pass; normalized 11-bush 23 inverse 29 counts 1,1,2,4,9,20,48,115,286,719
+tableaux-41.json modulus 41 shape strict 15; all 1205 tree conditions pass; normalized 11-bush 28 inverse 22 counts 1,1,2,4,9,20,48,115,286,719
+tableaux-43.json modulus 43 shape strict 15; all 1205 tree conditions pass; normalized 11-bush 10 inverse 13 counts 1,1,2,4,9,20,48,115,286,719
+tableaux-47.json modulus 47 shape strict 15; all 1205 tree conditions pass; normalized 11-bush 12 inverse 4 counts 1,1,2,4,9,20,48,115,286,719
+tableaux-53.json modulus 53 shape strict 15; all 1205 tree conditions pass; normalized 11-bush 32 inverse 5 counts 1,1,2,4,9,20,48,115,286,719
+tableaux-59.json modulus 59 shape strict 15; all 1205 tree conditions pass; normalized 11-bush 4 inverse 15 counts 1,1,2,4,9,20,48,115,286,719

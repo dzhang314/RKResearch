@@ -1,0 +1,12 @@
+tableaux-13.json: 1205 conditions, strict width 15, unit order-11 defect 3 mod 13
+tableaux-17.json: 1205 conditions, strict width 15, unit order-11 defect 15 mod 17
+tableaux-19.json: 1205 conditions, strict width 15, unit order-11 defect 6 mod 19
+tableaux-23.json: 1205 conditions, strict width 15, unit order-11 defect 7 mod 23
+tableaux-29.json: 1205 conditions, strict width 15, unit order-11 defect 10 mod 29
+tableaux-31.json: 1205 conditions, strict width 15, unit order-11 defect 11 mod 31
+tableaux-37.json: 1205 conditions, strict width 15, unit order-11 defect 23 mod 37
+tableaux-41.json: 1205 conditions, strict width 15, unit order-11 defect 28 mod 41
+tableaux-43.json: 1205 conditions, strict width 15, unit order-11 defect 10 mod 43
+tableaux-47.json: 1205 conditions, strict width 15, unit order-11 defect 12 mod 47
+tableaux-53.json: 1205 conditions, strict width 15, unit order-11 defect 32 mod 53
+tableaux-59.json: 1205 conditions, strict width 15, unit order-11 defect 4 mod 59

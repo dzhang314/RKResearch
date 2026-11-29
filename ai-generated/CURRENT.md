@@ -1,5 +1,8 @@
 # Current state of knowledge
 
+**ERK10 in twelve small prime characteristics: 15 stages.** The [literal split-clock tableaux](research/erk10-fifteen-small-prime-split/README.md) give exact order ten over every nonzero commutative ring whose characteristic divides the product of 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, and 59. Two independent exact replays check all 1,205 rooted conditions and a unit next-order bush defect. The real and rational intervals are unchanged.
+
+
 **Finite-characteristic DIRK11 upper: 13 stages.** The [D360 algebraic reconstruction](research/dirk11-thirteen-k3-algebraic-tower/README.md) gives exact order 11 over nonzero commutative rings whose characteristic divides the 256th power of the product of ten listed primes. Two exact rooted enumerations check the highest literals; an order-12 tall defect is a unit. The scalar tower has simple roots and continues p-adically, but all-exponent order and real existence remain unproved. The real interval is still **13–14**.
 
 **Rational DIRK12 upper: 17 stages.** The [literal one-release Boole tableau](research/dirk12-seventeen-rational-boole/README.md) has exact order twelve over Q and every nonzero commutative ring inverting its denominator. Two independent enumerations check all 7,813 rooted equalities, and two next-order defects with coprime numerators prove exactness. The rational interval is **15–17**, the uniform factorial-unit interval remains **15–18**, and the real minimum is 15. The [end-to-end width-17 Lean proof](research/dirk12-seventeen-rational-boole/NATIVE.md) is verified on pinned Lean/Mathlib 4.36.0.

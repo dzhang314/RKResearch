@@ -1,0 +1,10 @@
+331: Q=11, B(1)=324, moving slope=49, scalar C(1)=304; 4 full stability pairs; one-test exact eta=215
+457: Q=160, B(1)=248, moving slope=386, scalar C(1)=239; 4 full stability pairs; one-test exact eta=391
+461: Q=264, B(1)=301, moving slope=366, scalar C(1)=104; 4 full stability pairs; one-test exact eta=249
+523: Q=189, B(1)=39, moving slope=316, scalar C(1)=465; 4 full stability pairs; one-test exact eta=160
+547: Q=187, B(1)=297, moving slope=347, scalar C(1)=31; 4 full stability pairs; one-test exact eta=353
+619: Q=508, B(1)=568, moving slope=252, scalar C(1)=291; 4 full stability pairs; one-test exact eta=37
+787: Q=296, B(1)=107, moving slope=165, scalar C(1)=399; 4 full stability pairs; one-test exact eta=206
+811: Q=60, B(1)=161, moving slope=54, scalar C(1)=289; 4 full stability pairs; one-test exact eta=346
+1249: Q=1175, B(1)=1153, moving slope=479, scalar C(1)=940; 4 full stability pairs; one-test exact eta=28
+1277: Q=470, B(1)=215, moving slope=1028, scalar C(1)=722; 4 full stability pairs; one-test exact eta=1030

@@ -1,0 +1,6 @@
+Rows: 11 all twelve scalar moments, cubic/quartic moments and all 55 low dot products: passed.
+Released multipliers in y: J/G = 425/648 + (73/162)y; H/G = y/2.
+Actual top residuals in moment order k=0,1,2, reading W4 then XG: ['0', '0', '-4334905906273571/278080613671506857164800', '0', '0', '2363659907772455/15688955834689973649408']
+Rank of top variations, augmented rank: 5 6
+Fixed left-null pairing: 1186309/7931920121856 unpaid six hypothetical residual denominators: [13, 20753, 247, 394307, 13, 20753]
+Physical denominator divides (12!)^7; two grade-12 numerators have Bezout combination 1.

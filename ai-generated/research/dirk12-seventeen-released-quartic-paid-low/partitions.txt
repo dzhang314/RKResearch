@@ -1,0 +1,12 @@
+partition 1 1 1 0 gcd 0
+partition 2 1 1 0 gcd 0
+partition 3 2 2 0 gcd 0
+partition 4 4 4 0 gcd 0
+partition 5 9 9 0 gcd 0
+partition 6 20 20 0 gcd 0
+partition 7 48 48 0 gcd 0
+partition 8 115 115 0 gcd 0
+partition 9 286 286 0 gcd 0
+partition 10 719 719 0 gcd 0
+partition 11 1842 1842 0 gcd 0
+partition 12 4766 3086 1680 gcd 1

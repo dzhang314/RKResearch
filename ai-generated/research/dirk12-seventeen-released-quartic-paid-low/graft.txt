@@ -1,0 +1,14 @@
+graft 1 1 1 0 gcd 0
+graft 2 1 1 0 gcd 0
+graft 3 2 2 0 gcd 0
+graft 4 4 4 0 gcd 0
+graft 5 9 9 0 gcd 0
+graft 6 20 20 0 gcd 0
+graft 7 48 48 0 gcd 0
+graft 8 115 115 0 gcd 0
+graft 9 286 286 0 gcd 0
+graft 10 719 719 0 gcd 0
+graft 11 1842 1842 0 gcd 0
+graft 12 4766 3086 1680 gcd 1
+two grade-12 fixtures 73693400406650707/88985796374882194292736 20860666459781823469/188329727777528453529600 integer numerator Bezout = 1
+first failure (((), (), (), (), ((), (), (), (), (), ())), Fraction(99702835844292133, 123591383854003047628800)) distinct density-normalized failures 240

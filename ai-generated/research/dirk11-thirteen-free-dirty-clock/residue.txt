@@ -1,0 +1,10 @@
+331: eta=2,157 (y=109); rank-two entry match, 3047 checks each; invariant 12*(6)-tree defect 79
+457: eta=2,303 (y=338); rank-two entry match, 3047 checks each; invariant 12*(6)-tree defect 357
+461: eta=2,57 (y=313); rank-two entry match, 3047 checks each; invariant 12*(6)-tree defect 1
+523: eta=2,369 (y=469); rank-two entry match, 3047 checks each; invariant 12*(6)-tree defect 471
+547: eta=2,8 (y=212); rank-two entry match, 3047 checks each; invariant 12*(6)-tree defect 333
+619: eta=2,60 (y=65); rank-two entry match, 3047 checks each; invariant 12*(6)-tree defect 8
+787: eta=2,500 (y=603); rank-two entry match, 3047 checks each; invariant 12*(6)-tree defect 331
+811: eta=2,665 (y=796); rank-two entry match, 3047 checks each; invariant 12*(6)-tree defect 270
+1249: eta=2,663 (y=837); rank-two entry match, 3047 checks each; invariant 12*(6)-tree defect 1064
+1277: eta=2,870 (y=919); rank-two entry match, 3047 checks each; invariant 12*(6)-tree defect 606

@@ -1,0 +1,8 @@
+direct entire 135-degree physical-constraint gcd equals stated product, coefficient by coefficient
+direct 1783 slope39 degree 39 38 digest 04f5217f124e0de4fea737eac39723b978303b7404b41fb22f340ec9c425fbf5
+direct 1783 fourhead30 degree 30 29 digest 2e7787b8aa9e98a4d25227e8cd1504613e551b6aac9c23bf542fb7567a3f78e0
+direct alternative two raw ratio cofactors gcd with full 30-field 0
+direct 1783 fourth12 degree 12 11 digest c1eb7db8b18bd99984a90365f45fd19419005a9c30f7427e09140872860d3da6
+direct 1783 affine9 degree 9 8 digest 2e1bc839f1532a6be4130011174cbd09b6fd42cace30459f28839d0a05efa585
+direct 1783 infinity4 degree 4 3 digest d9b2126d6637fc6d946a6ed5d91f89f970c64e32f8f79ae8ed5d79050826fd2a
+Complete direct physical panel: 52 diagonals x 50 fourth pegs with held-out tests; no characteristic-zero result inferred from an absent Fp point.

@@ -1,0 +1,13 @@
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+star linearized shape-pencil entries gamma,z,s [[(7, 1, 5), (6, 1, 5), (5, 1, 5)], [(7, 1, 5), (6, 1, 5), (5, 1, 5)], [(19, 1, 13), (18, 1, 13), (17, 1, 13)]] cross-products [(11, 2, 10), (12, 2, 10), (13, 2, 10)] det (30, 3, 23)
+star fourth linear row full bidegrees [(18, 2, 13), (17, 2, 13), (16, 2, 13)]
+R39/54 [(39, [(39, 1)]), (54, [(1, 9), (30, 1), (9, 1), (6, 1)])]
+head cubics normalized bidegrees (9, 0, 3) (9, 0, 3)
+rank-zero factor 0 increasing integer coefficients [17, -825, 20170, -320520, 3616560, -30205800, 190510800, -912794400, 3303417600, -8812944000, 16130016000, -16595712000, 4741632000]
+  exact quartic-head / fifth-slope / fifth-discrepancy-slope zeros (False, True, True) fourth polynomial degree 11
+rank-zero factor 1 increasing integer coefficients [-7066, 3628485, -324201870, 11820557415, -210938582520, 1903133680200, -7555368571200, -1420892247600, 114343443244800, -366454531296000, 464608472832000, -250673784480000, 47409207552000]
+  exact quartic-head / fifth-slope / fifth-discrepancy-slope zeros (True, False, False) fourth polynomial degree 11
+degree 39 distinct real roots 15 strict thousandth bracket starts [48, 109, 135, 191, 270, 285, 612, 718, 814, 916, 1494, 1506, 1558, 3032, 5643]
+degree 30 distinct real roots 12 strict thousandth bracket starts [-1408, -673, 71, 85, 121, 128, 190, 265, 271, 917, 1528, 2383]
+degree 12 distinct real roots 12 strict thousandth bracket starts [-268, 2, 25, 39, 66, 104, 169, 220, 306, 854, 1511, 2254]
+degree-four infinity factor: exact positive square decomposition, no real zeros

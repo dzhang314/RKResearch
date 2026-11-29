@@ -1,0 +1,14 @@
+Exceptional earliest r=y=3/4: zero-slope gcd 1; live slope/square numerator degrees 8 and 62, gcd 1.
+Live-slope width calibration bidegree (20,22); the tempting extra edge read has identically zero cross.
+Exact zero-slope projections: degree 40 on each axis after the positive quadratic, y=0 and r/y=3/4 factors.
+(0,1): directed paid squares in both orders [0.166558614388084 +/- 1.48e-16], [10.5069393630255 +/- 2.40e-15].
+(1,4): directed paid squares in both orders [1.18668151623908e-6 +/- 2.82e-21], [0.000754829038235884 +/- 3.99e-19].
+(2,3): directed paid squares in both orders [-0.000189212624779514 +/- 3.91e-19], [-1.36569241839986e-5 +/- 1.83e-20].
+(3,0): directed paid squares in both orders [-0.000113794245175401 +/- 4.56e-19], [-0.000126673008291540 +/- 1.55e-19].
+All eight ordered widths fail the f-square; the other 16 real pairs fail calibration.
+Exceptional t=3/4: exact degree-60 projections, residual squarefree degree 44 on each axis.
+t=3/4 box (0,4): paid square [-0.946822971768919 +/- 1.38e-16].
+t=3/4 box (1,3): paid square [-0.230155522589480 +/- 3.62e-16].
+t=3/4 box (2,2): paid square [0.000723024911680058 +/- 3.10e-19].
+t=3/4 box (3,1): paid square [0.000685587187308867 +/- 8.90e-20].
+Four calibrated real boxes fail the paid square; all 16 others fail a projection equation.

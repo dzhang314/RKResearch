@@ -1,0 +1,2 @@
+Gram determinant on cubic polynomials with weight x(1-x) 1/53343360000
+cubic ratio minus required linear primitive, numerator 3*x**2*(x - 1)**2

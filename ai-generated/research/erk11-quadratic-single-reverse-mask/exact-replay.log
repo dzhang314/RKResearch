@@ -1,0 +1,32 @@
+Exceptional earliest pivot r=y=3/4: exact gcd 1 in t, for both reverse ranks.
+Generic earliest denominator, r=3/4: exact y fibres only y=3/4, forbidden here.
+Both axes: regular gcd (z-3/4)^18 P42^2 and singular gcd (z-3/4)^4 P42.
+Finite singular matching guards: gcds of P42_r with lc_y(D) and Res_y(m0,m1) both one.
+ 0: unique exact singular y box 41; rank-one hull rejection -  [-2.74587528309473e-8 +/- 7.78e-24]
+ 1: unique exact singular y box 40; rank-one hull rejection -  [-5.72236669340492e-9 +/- 2.26e-24]
+ 2: unique exact singular y box 18; rank-one hull rejection -  [-5.19358832945347e-8 +/- 3.62e-23]
+ 3: unique exact singular y box 25; rank-one hull rejection +  [5.04605009179860e-9 +/- 8.53e-25]
+ 4: unique exact singular y box 39; rank-one hull rejection +  [3.68434372592539e-10 +/- 4.95e-25]
+ 5: unique exact singular y box 33; rank-one hull rejection +  [1.52484675594054e-9 +/- 3.30e-24]
+ 6: unique exact singular y box 26; rank-one hull rejection +  [5.90963851914555e-10 +/- 1.75e-25]
+ 7: unique exact singular y box 42; rank-one hull rejection -  [-6.18349924953620e-8 +/- 6.78e-24]
+ 8: unique exact singular y box 28; rank-one hull rejection +  [3.53065057370462e-10 +/- 4.10e-25]
+ 9: unique exact singular y box 34; rank-one hull rejection +  [9.51346701493364e-10 +/- 1.91e-25]
+Exact matching eliminates all 10 regular survivors; 100 other real regular boxes rejected.
+The 10 singular pairs themselves fail the symmetric ordinary hull condition, both orders.
+One-mask earliest exceptional width r=y=3/4: both exact gcds in t are 1.
+One-mask regular r gcd: (r-3/4)^18 P42_r^2 (r-3/2)^4 (r^2-8r/3+2)^6.
+One-mask regular y gcd: (y-3/4)^18 P42_y^2 y^22. The excluded r quadratic has negative discriminant.
+Specialized regular r=3/4 forces y=3/4; r=3/2 forces y=0.
+ 0: exact singular y box 41; zero-u-charge rejection - [-0.000113294346230030 +/- 1.06e-19]
+ 1: exact singular y box 40; zero-u-charge rejection + [4.09337204095041e-5 +/- 4.43e-20]
+ 2: exact singular y box 18; zero-u-charge rejection + [7.20864278431216e-5 +/- 1.86e-21]
+ 3: exact singular y box 25; zero-u-charge rejection + [3.03090609852077e-5 +/- 4.66e-20]
+ 4: exact singular y box 39; zero-u-charge rejection - [-1.54195555175954e-5 +/- 2.12e-20]
+ 5: exact singular y box 33; zero-u-charge rejection + [5.71932941393014e-6 +/- 3.91e-22]
+ 6: exact singular y box 26; zero-u-charge rejection + [2.81338649217677e-6 +/- 1.78e-21]
+ 7: exact singular y box 42; zero-u-charge rejection - [-0.00175936075657215 +/- 3.61e-19]
+ 8: exact singular y box 28; zero-u-charge rejection - [-5.97465245320484e-7 +/- 4.37e-22]
+ 9: exact singular y box 34; zero-u-charge rejection + [2.50571845310263e-6 +/- 3.67e-21]
+All 10 regular survivors exactly singular; 100 other real regular boxes strictly rejected.
+At each singular pair the live-u case fails the prior symmetric hull, and the zero-u case fails B.

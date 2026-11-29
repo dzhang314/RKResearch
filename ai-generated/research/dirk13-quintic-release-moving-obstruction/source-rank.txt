@@ -1,0 +1,22 @@
+dirty amplitude (-3*r**2 - 8*r - 5)/(288*r**2 - 282*r + 60)
+dual-feature determinant (-2400*r**7 + 4800*r**6 - 1005*r**5 - 3795*r**4 + 3300*r**3 - 1005*r**2 + 105*r)/(201326592*r**2 - 197132288*r + 41943040)
+dirty-feature determinant (-75*r**2 + 75*r - 15)/(6291456*r**2 - 6160384*r + 1310720)
+checked through true size 1 1
+checked through true size 2 1
+checked through true size 3 2
+checked through true size 4 4
+checked through true size 5 9
+checked through true size 6 20
+checked through true size 7 48
+3*r + 5 full tagged exact rank [0, 2, 7, 28, 30]
+pure lifts 0 [(0, 0), (0, 2), (0, 7)]
+pure lifts 1 [(0, 0), (0, 2), (0, 7), (1, 0)]
+pure lifts 2 [(0, 0), (0, 2), (0, 7), (1, 0), (2, 0)]
+pure lifts 3 [(0, 0), (0, 2), (0, 7), (1, 0), (2, 0), (3, 0)]
+170*r**2 - 165*r + 36 full tagged exact rank [0, 2, 7, 28, 30]
+pure lifts 0 [(0, 0), (0, 2), (0, 7)]
+pure lifts 1 [(0, 0), (0, 2), (0, 7), (1, 0), (1, 2)]
+pure lifts 2 [(0, 0), (0, 2), (0, 7), (1, 0), (1, 2), (2, 0)]
+pure lifts 3 [(0, 0), (0, 2), (0, 7), (1, 0), (1, 2), (2, 0), (3, 0)]
+All asserted source ranks passed. Four fixed cubic dirty amplitudes nonzero; the fifth vanishes at the single admissible ratio −5/3.
+Normalized tilted physical row agrees on all eight columns; sigma(-1)=0, F(-1)=16/9.

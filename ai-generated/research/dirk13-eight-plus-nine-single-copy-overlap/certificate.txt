@@ -1,0 +1,3 @@
+At first and second regular sites q,t, reduced tap z_q=q^3/[6(q-1)] and z_t=t^3(t-2q)/[6(q-1)(q-2t)].
+Q(q,t): the third regular clock is the distinct double root -qt(q+t)/(q²-4qt+t²); the sole zero linear pivot has a zero discriminant and nonzero quadratic coefficient.
+Q(q,t): after its forced slope the fourth regular eliminant is V(X)=X²(X-x3)² P²/[60(q-2t)(2q-t)(5q²-14qt+5t²)], identically. A fourth distinct nonzero regular site is impossible.

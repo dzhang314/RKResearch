@@ -10,7 +10,7 @@ In fact original `f₄=3` in every remaining sole-invisible candidate. If it wer
 \[
  F_3=\langle e,r\rangle,\qquad F_4=\langle e,r,Cr\rangle,
 \quad c_3=t\ne0,\quad c_4=c_5=p=2t,\quad r_3\ne0,\quad r_4=-4r_3,\quad
- r_5-r_4=3p A_{54}\ne0.
+ \theta(r_5-r_4)=3p A_{54}\ne0,\qquad \theta=c_2.
 \]
 The calibrated coefficient in `Ar=γ(C−t)r` on the live rows is `γ=t/(3t−2p)=−1`. Moreover `F₅=e+r P₂+Kz`, where `z=A(C−t)r`. The first four listed vectors are independent since at least three distinct clocks carry `r`. The last vanishes through physical row 4 and is nonzero at physical 5: any multiple `rP(c)` vanishing at row 4 also vanishes at row 5, even if `r₅≠0`, since the clock is the same. Rank five is the paid old equality, not an extra premise.
 

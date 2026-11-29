@@ -1,0 +1,7 @@
+D360 is irreducible modulo 9049 by Frobenius and the 2/3/5 gcd tests.
+p=109, z=43, D lead=52, D'=41, params=[96, 61, 54, 16, 42], minors=[66, 108, 4], S=[3, 88, 13, 1], disc=28, factor degrees=[(3, 1)]
+p=131, z=127, D lead=100, D'=20, params=[60, 114, 99, 102, 124], minors=[64, 84, 42], S=[33, 65, 21, 1], disc=110, factor degrees=[(1, 1), (2, 1)]
+p=331, z=209, D lead=218, D'=174, params=[53, 289, 322, 134, 319], minors=[311, 163, 186], S=[18, 218, 16, 1], disc=125, factor degrees=[(1, 1), (1, 1), (1, 1)]
+The exact cofactor branch at 331 is the branch used in the tied-clock lift.
+Jacobi recurrence reproduces J4 and J5 exactly; all four beta_n > 0.
+Clock extension degree 12 over K, hence degree 4320 with signature (120,2100).

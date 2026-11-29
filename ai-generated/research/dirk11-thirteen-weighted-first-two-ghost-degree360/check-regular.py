@@ -1,7 +1,7 @@
 """Exact whole-fibre first/second-clock recovery on the compact K2/K3 projection."""
 from fractions import Fraction
 from flint import nmod_poly, fmpz_poly, fmpz
-import argparse
+import argparse, json
 from itertools import combinations, permutations
 from collections import Counter
 from pathlib import Path
@@ -10,9 +10,16 @@ from hashlib import sha256
 P=argparse.ArgumentParser()
 P.add_argument('physical',type=Path)
 P.add_argument('--place',type=int,nargs='+',help='prime followed by ascending monic modulus coefficients')
+P.add_argument('--clock-field-audit',action='store_true',help='print structured data at a simple degree-one place')
+P.add_argument('--whole-mod',type=int,help='use the entire squarefree clock algebra modulo this prime')
+P.add_argument('--clock-seed',type=Path,help='with --whole-mod, export simple clock roots in the quotient')
 P.add_argument('--factor',type=int,choices=[168,360],required=True)
 P.add_argument('--primes',type=int,nargs='+',default=[103,107,109,113,127,131,137,139,149,151,157,163,167,173,179,181,191,193,197,199,211])
 a=P.parse_args()
+if a.whole_mod is not None and (a.place is not None or a.factor!=360):
+    P.error('--whole-mod requires D360 and replaces --place')
+if a.clock_seed is not None and a.whole_mod is None:
+    P.error('--clock-seed requires --whole-mod')
 if a.place is None:a.place={168:[103,24,1],360:[109,66,1]}[a.factor]
 assert sha256(a.physical.read_bytes()).hexdigest()=='cca80e9c7f47c2772b9bee4432710ce18ea4b6befaf41d07d8f8d31c849411a6'
 g=fmpz_poly([fmpz(v) for v in a.physical.read_text().splitlines()])
@@ -157,10 +164,11 @@ def recover(v,c,n,K):
         L=[M[i] for i in rows]
         cof=[(-1)**i*det([[w for k,w in enumerate(rr) if k!=i] for rr in L]) for i in range(n)]
         if cof[0]==0:continue
-        t=cof[1]/cof[0]
+        try:t=cof[1]/cof[0]
+        except ValueError:continue
         assert ev(c+[K(1)],t,K)==0
         assert ev(v.v,t,K)==0
-        return t,rows
+        return t,rows,cof[0]
     raise ValueError('cofactor rank loss '+str(n))
 def run(prime,mod,d):
     assert prime>11 and all(prime%i for i in range(2,1+isqrt(prime)))
@@ -219,18 +227,18 @@ def run(prime,mod,d):
     cs,phi,_,_=state(ca,p,sh,F)
     rel=res(cs,phi,F)
     rr0=rel.norm()
-    aa,ar=recover(rr0,hh[:4],4,B)
+    aa,ar,acof=recover(rr0,hh[:4],4,B)
     sh=Sc(aa,B)
     pnorm=pc(sh,B); PP=Ext(pnorm,B);p=PP.gen();F=PP.c
     cs,phi,_,_=state(aa,p,sh,F)
-    pp,pr=recover(res(cs,phi,F),pnorm,3,B)
+    pp,pr,pcof=recover(res(cs,phi,F),pnorm,3,B)
     cs,phi,ll,d0=state(aa,pp,sh,B,True)
     if cs[3]==0:
         print('f3 nonunit residue; a,p =',aa,pp,flush=True)
         raise ValueError('first leader in residue')
     Rco=[t/cs[3] for t in cs[:3]]
     RR=Ext(Rco,B);r=RR.gen()
-    rr,rg=recover(ev(phi,r,RR.c),Rco,3,B)
+    rr,rg,rcof=recover(ev(phi,r,RR.c),Rco,3,B)
     D,H,ell,mu,b0,T,t,pi,Sp,pg,dp,adj,ir,hc,delta,ht=d0
     if dp==0:
         print('Pgamma determinant nonunit residue; a,p,r =',aa,pp,rr,flush=True)
@@ -260,20 +268,56 @@ def run(prime,mod,d):
     q=-G.v[2]/G.v[3]-r-r0
     m= r0*r0*b(r0)-(r0+r)*c(r0)+(r-1)*(r0-1)*kap*ev(k.v,r0,B)-ev(L.v,r0,B)
     e=e0+e1*r0
-    print('degree',d,'place',prime,list(map(int,mod.coeffs())),'row minors',ar,pr,rg,flush=True)
+    if not a.whole_mod:
+        print('degree',d,'place',prime,list(map(int,mod.coeffs())),'row minors',ar,pr,rg,flush=True)
     ps=kap*ev(k.v,r0,B)
     qsr=b(r0)-ps
     dr=c(r)/b(r)
     Ks=r0*(r0*b(r0)-c(r0))-ev(L.v,r0,B)-qsr*(r*b(r)-c(r))
     comm=ev(Aa.v,r,B)*Ks-ev(Aa.v,r0,B)*(1-r)*dr*dr
-    print('a,p,r,s,remaining Gamma root =',aa,pp,r,r0,q,'second mark',m,'K3 affine',e,'Γ(a)',ev(G.v,aa,B),'actual K(XV) second residual',comm,flush=True)
+    if a.whole_mod:
+        # These are polynomial congruences in the whole degree-d algebra,
+        # not just evaluations at the prime's linear places.
+        assert d==360 and m==0 and e==0 and comm==0
+        # The two marked ghosts and third ghost are pairwise separated
+        # even over this product ring, not just at rational residue places.
+        for guard in (aa, p, r-r0, q-r, q-r0):
+            guard.inv()
+        print(f'Whole degree-{d} quotient modulo {prime}: three surplus ghost markers vanish; ghost differences units.',flush=True)
+        if a.clock_seed is not None:
+            def simple(co,x):
+                ev([j*t for j,t in enumerate(co)][1:],x,B).inv()
+            simple(hh,aa)
+            simple(pnorm+[B(1)],pp)
+            simple(cs,r)
+            simple([l0,l1,l2],r0)
+            simple(G.v,q)
+            def coeffs(v):return list(map(int,v.n.coeffs()))
+            a.clock_seed.write_text(json.dumps(dict(prime=prime, modulus=list(map(int,mod.coeffs())),
+                roots=dict(zip(('a','p0','r','s','tau'),map(coeffs,(aa,pp,r,r0,q)),strict=True))),
+                separators=(',',':'))+'\n')
+            print('All five successive root derivatives are units in the full clock algebra.',flush=True)
+    else:
+        print('a,p,r,s,remaining Gamma root =',aa,pp,r,r0,q,'second mark',m,'K3 affine',e,'Γ(a)',ev(G.v,aa,B),'actual K(XV) second residual',comm,flush=True)
+    if a.clock_field_audit:
+        assert mod.degree()==1
+        if d==360: assert m==0 and e==0 and comm==0
+        print("CLOCK_FIELD",json.dumps(dict(prime=prime,z=int(str(z)),S=list(map(lambda v:int(str(v)),sh)),
+            params=list(map(lambda v:int(str(v)),(aa,pp,r,r0,q))),
+            cofactors=list(map(lambda v:int(str(v)),(acof,pcof,rcof)))),sort_keys=True),flush=True)
     if d==168:assert m!=0
     return True
 for f,m in facs:
     d=f.degree()
     if a.factor is not None and a.factor!=d:continue
     cand=[]
-    if a.place:
+    if a.whole_mod:
+        p0=a.whole_mod
+        mod=nmod_poly([int(c%p0) for c in f.coeffs()],p0)
+        assert mod.degree()==d and mod.gcd(mod.derivative())==1
+        mod=mod*pow(int(mod[d]),-1,p0)
+        cand=[(p0,mod)]
+    elif a.place:
         p0,*q=a.place
         mod=nmod_poly(q,p0)
         fr=nmod_poly([int(c%p0) for c in f.coeffs()],p0)
@@ -286,7 +330,7 @@ for f,m in facs:
             cand.extend((p0,mod) for mod,ee in ff.factor()[1] if ee==1 and mod.degree()<=2)
     status=False
     for p0,mod in cand:
-        print('try',d,p0,list(map(int,mod.coeffs())),flush=True)
+        print('try',d,p0,('whole clock algebra' if a.whole_mod else list(map(int,mod.coeffs()))),flush=True)
         try:status=run(p0,mod,d)
         except (ValueError,ZeroDivisionError) as e:print('failed',str(e),flush=True)
         if status:break

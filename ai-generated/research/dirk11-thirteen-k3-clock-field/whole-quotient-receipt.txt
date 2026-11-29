@@ -1,0 +1,9 @@
+try 360 1009 whole clock algebra
+Whole degree-360 quotient modulo 1009: three surplus ghost markers vanish; ghost differences units.
+exact recovery verified; no exclusion claimed 360
+try 360 10007 whole clock algebra
+Whole degree-360 quotient modulo 10007: three surplus ghost markers vanish; ghost differences units.
+exact recovery verified; no exclusion claimed 360
+try 360 1000003 whole clock algebra
+Whole degree-360 quotient modulo 1000003: three surplus ghost markers vanish; ghost differences units.
+exact recovery verified; no exclusion claimed 360

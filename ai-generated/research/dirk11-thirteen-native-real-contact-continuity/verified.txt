@@ -1,0 +1,5 @@
+Lean 4.36.0 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9; Mathlib 4.36.0 fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+PASS DIRK11RealContactProjection  SHA-256 2a95d805535e06b5814e3b6299c08aeda185432594022e612c7bdae552cce9f9
+PASS DIRK11RealContactSweep  SHA-256 9991dd93c5f20b8983c88aa2317c853a9bec817c48dff0a6815caf766137b96b
+PASS DIRK11RealContactIVT  SHA-256 0db46bf3656200a19a4636f0d1b223280e8cfd66e33a85a25402c1deda923519
+Generated sweep source reproduced byte-for-byte. All printed theorems depend only on [propext, Classical.choice, Quot.sound].

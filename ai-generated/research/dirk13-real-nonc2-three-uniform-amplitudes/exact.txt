@@ -1,0 +1,2 @@
+Off the two double roots, W and W′ do not vanish together, including W′(0)=u²v².
+Degree≤6 at three double roots leaves a one-dimensional kernel bound.

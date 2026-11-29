@@ -1,0 +1,18 @@
+exact 4x4 cubic kernel determinant 27/274400000
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+star exact parents (gamma,s,y,R): (9, 3, 0, 3) (9, 3, 0, 3) (20, 4, 0, 6) (30, 8, 0, 10) (4, 2, 2, 0)
+star exact s=0 terminal determinant degree 90 exact diagonal order 21 normalized 69
+star vertical p,t,u 193 167 88
+  gamma Bezout degrees/leading [(69, 127), (147, 87)] digest def3b8686419d8fb512e9a1a4a07cb3e9670d54db4cfa3796d19248041ebae2d
+star vertical p,t,u 1201 168 566
+  gamma Bezout degrees/leading [(69, 448), (147, 366)] digest 154c1caa60e84cea9f9566e241c66c569aab0df832ff2b434a5eb9954cc84d40
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+arithmetic exact parents (gamma,s,y,R): (9, 2, 2, 3) (9, 2, 2, 3) (20, 4, 0, 6) (30, 6, 2, 10) (4, 2, 2, 0)
+arithmetic exact s=0 terminal determinant degree 228 exact diagonal order 42 normalized 186
+arithmetic vertical p,t,u 193 167 88
+  gamma Bezout degrees/leading [(186, 21), (398, 134)] digest 1102cab5cfd3298d3faa83137f37b5f0a53fd851c678fcbeb79df6098b5c254f
+arithmetic vertical p,t,u 1201 168 566
+  gamma Bezout degrees/leading [(186, 893), (398, 709)] digest 104cc0c8c502ca8fbe51020303e6c57b5079c2b204344bc075d2a5b871385d5a
+arithmetic arithmetic-fifth nonnull, two source projections in s degrees 16 and 12 in g
+  gamma Bezout degrees/leading [(16, 128), (12, 134)] digest ffe09b2c12069df9e406218a97fee2bd2902cfdb512df5cbb518e24be74aadc7
+  gamma Bezout degrees/leading [(16, 83), (12, 413)] digest 772aca7cacf77dbc4c9d48cba31070d71a9030829e28b93fbc7c0d018c15b7d9

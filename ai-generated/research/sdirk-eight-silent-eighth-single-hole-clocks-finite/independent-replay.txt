@@ -1,0 +1,3 @@
+star 32 diagonal x 1 fifth x 12 hole grid, true s=0 parents 69 147 digest 154c1caa60e84cea9f9566e241c66c569aab0df832ff2b434a5eb9954cc84d40
+arithmetic 32 diagonal x 4 fifth x 12 hole grid, true s=0 parents 186 398 digest 104cc0c8c502ca8fbe51020303e6c57b5079c2b204344bc075d2a5b871385d5a
+arithmetic nowhere-null fifth, 6 x 4 x 4 physical pure-tap grid; degrees 16 12 digest 772aca7cacf77dbc4c9d48cba31070d71a9030829e28b93fbc7c0d018c15b7d9

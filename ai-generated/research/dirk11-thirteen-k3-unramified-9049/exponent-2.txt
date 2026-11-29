@@ -1,0 +1,12 @@
+{"exponent":2,"order":[0,1,2],"orientation":0,"secondDiagonalNorm":4960,"through":11,"ranks":[1,1,1,2,3,4,6,8,10,11,12],"tallDefectNorm":5975}
+{"exponent":2,"order":[0,1,2],"orientation":1,"secondDiagonalNorm":4960,"through":11,"ranks":[1,1,1,2,3,4,6,8,10,11,12],"tallDefectNorm":6109}
+{"exponent":2,"order":[0,2,1],"orientation":0,"secondDiagonalNorm":4960,"through":11,"ranks":[1,1,1,2,3,4,6,8,10,11,12],"tallDefectNorm":713}
+{"exponent":2,"order":[0,2,1],"orientation":1,"secondDiagonalNorm":4960,"through":11,"ranks":[1,1,1,2,3,4,6,8,10,11,12],"tallDefectNorm":7339}
+{"exponent":2,"order":[1,0,2],"orientation":0,"secondDiagonalNorm":4960,"through":11,"ranks":[1,1,1,2,3,4,6,8,10,11,12],"tallDefectNorm":1295}
+{"exponent":2,"order":[1,0,2],"orientation":1,"secondDiagonalNorm":4960,"through":11,"ranks":[1,1,1,2,3,4,6,8,10,11,12],"tallDefectNorm":5943}
+{"exponent":2,"order":[1,2,0],"orientation":0,"secondDiagonalNorm":4960,"through":11,"ranks":[1,1,1,2,3,4,6,8,10,11,12],"tallDefectNorm":484}
+{"exponent":2,"order":[1,2,0],"orientation":1,"secondDiagonalNorm":4960,"through":11,"ranks":[1,1,1,2,3,4,6,8,10,11,12],"tallDefectNorm":2251}
+{"exponent":2,"order":[2,0,1],"orientation":0,"secondDiagonalNorm":4960,"through":11,"ranks":[1,1,1,2,3,4,6,8,10,11,12],"tallDefectNorm":5772}
+{"exponent":2,"order":[2,0,1],"orientation":1,"secondDiagonalNorm":4960,"through":11,"ranks":[1,1,1,2,3,4,6,8,10,11,12],"tallDefectNorm":1213}
+{"exponent":2,"order":[2,1,0],"orientation":0,"secondDiagonalNorm":4960,"through":11,"ranks":[1,1,1,2,3,4,6,8,10,11,12],"tallDefectNorm":3128}
+{"exponent":2,"order":[2,1,0],"orientation":1,"secondDiagonalNorm":4960,"through":11,"ranks":[1,1,1,2,3,4,6,8,10,11,12],"tallDefectNorm":888}

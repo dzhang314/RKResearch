@@ -1,0 +1,8 @@
+stock Lean 4.34.1
+'RKCert.ReviewedNative.ERK10DirtyAxisShear.cubicSquareSource' depends on axioms: [propext, Classical.choice, Quot.sound]
+stock Lean 4.35.0
+'RKCert.ReviewedNative.ERK10DirtyAxisShear.cubicSquareSource' depends on axioms: [propext, Classical.choice, Quot.sound]
+stock Lean 4.36.0
+'RKCert.ReviewedNative.ERK10DirtyAxisShear.cubicSquareSource' depends on axioms: [propext, Classical.choice, Quot.sound]
+stock Lean 4.37.0-rc1
+'RKCert.ReviewedNative.ERK10DirtyAxisShear.cubicSquareSource' depends on axioms: [propext, Classical.choice, Quot.sound]

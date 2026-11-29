@@ -1,0 +1,69 @@
+stock Lean 4.34.1
+'RKCert.ReviewedNative.ERK10RankZeroReverseBank.Sites.rep_idempotent' depends on axioms: [propext, Quot.sound]
+'RKCert.ReviewedNative.ERK10RankZeroReverseBank.compact_compress_strict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.ReviewedNative.ERK10RankZeroReverseBank.compact_compress_normalized_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.ReviewedNative.ERK10RankZeroReverseBank.Sites.lift_calibration' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.ReviewedNative.ERK10RankZeroReverseBank.actual_cardinal_chronology' depends on axioms: [propext, Quot.sound]
+'RKCert.ReviewedNative.ERK10RankZeroReverseBank.four_effective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.ReviewedNative.ERK10RankZeroReverseBank.original_zero_of_diagonal' depends on axioms: [propext]
+stock Lean 4.35.0
+'RKCert.ReviewedNative.ERK10RankZeroReverseBank.Sites.rep_idempotent' depends on axioms: [propext, Quot.sound]
+'RKCert.ReviewedNative.ERK10RankZeroReverseBank.compact_compress_strict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.ReviewedNative.ERK10RankZeroReverseBank.compact_compress_normalized_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.ReviewedNative.ERK10RankZeroReverseBank.Sites.lift_calibration' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.ReviewedNative.ERK10RankZeroReverseBank.actual_cardinal_chronology' depends on axioms: [propext, Quot.sound]
+'RKCert.ReviewedNative.ERK10RankZeroReverseBank.four_effective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.ReviewedNative.ERK10RankZeroReverseBank.original_zero_of_diagonal' depends on axioms: [propext]
+stock Lean 4.36.0
+'RKCert.ReviewedNative.ERK10RankZeroReverseBank.Sites.rep_idempotent' depends on axioms: [propext, Quot.sound]
+'RKCert.ReviewedNative.ERK10RankZeroReverseBank.compact_compress_strict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.ReviewedNative.ERK10RankZeroReverseBank.compact_compress_normalized_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.ReviewedNative.ERK10RankZeroReverseBank.Sites.lift_calibration' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.ReviewedNative.ERK10RankZeroReverseBank.actual_cardinal_chronology' depends on axioms: [propext, Quot.sound]
+'RKCert.ReviewedNative.ERK10RankZeroReverseBank.four_effective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.ReviewedNative.ERK10RankZeroReverseBank.original_zero_of_diagonal' depends on axioms: [propext]
+stock Lean 4.37.0-rc1
+'RKCert.ReviewedNative.ERK10RankZeroReverseBank.Sites.rep_idempotent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.ReviewedNative.ERK10RankZeroReverseBank.compact_compress_strict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.ReviewedNative.ERK10RankZeroReverseBank.compact_compress_normalized_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.ReviewedNative.ERK10RankZeroReverseBank.Sites.lift_calibration' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.ReviewedNative.ERK10RankZeroReverseBank.actual_cardinal_chronology' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.ReviewedNative.ERK10RankZeroReverseBank.four_effective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.ReviewedNative.ERK10RankZeroReverseBank.original_zero_of_diagonal' depends on axioms: [propext,
+ Classical.choice]

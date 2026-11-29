@@ -1,0 +1,6 @@
+old + 2 nuisance ranks 13 quotient basis rank 4 pivots [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15, 16, 21]
+flat size8 alias space = span(H,xH,x²H,G,xG), dimension five; third clock forced to one.
+reduced eliminant degree 9 U-num/den degrees 3 3
+remaining degree six exact: all six bracket sign changes [(1, -1), (-1, 1), (1, -1), (-1, 1), (1, -1), (-1, 1)]
+rho3(1-c)=4rho4 and rho3 A=rho4 by literal reconstruction; start tree replay
+verified all 200 actual nonlinear third-Beta rooted equations (and all 85 preceding genuine fourth-Beta) in the sextic quotient.

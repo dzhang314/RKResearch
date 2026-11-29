@@ -1,0 +1,8 @@
+Lean 4.36.0, Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842, -j1 -M4400.
+D13FifthAlgebra: passed.
+  action_difference, fifthNumerator_vanishes, fifth_paid: propext, Classical.choice, Quot.sound.
+D13TailBinding: passed.
+  selected_fifth_paid, selected_sixth_paid, literal_sixth_hull: propext, Classical.choice, Quot.sound.
+D13TailPolynomial: passed (unused parameter K warning in the constant m coefficient vector).
+D13TailReads: passed.
+  reads_paid7, reads_paid8: propext, Classical.choice, Quot.sound.

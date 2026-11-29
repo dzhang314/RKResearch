@@ -1,0 +1,2 @@
+Q(t,a,d): physical homogeneous fourth and degree-eight fifth gates passed; W3/W4 determinant numerator checked without dividing by the fourth scalar mass.
+p=40849: all fixed-grid hull primitives through five labels nonzero at the observed label; 840 ordered quadruples exclude special fourth pivots and third-vertical continuations. All denominator guards nonzero.

@@ -1,5 +1,7 @@
 # No order-twelve extension of the frozen moving DIRK11 prefix at four new abscissae
 
+**Update:** the [stronger five-clock theorem](../dirk13-moving-dir11-frozen-five-clocks/README.md) rules out the five-clock case outright. The five-clock sum below is retained as a historical necessary filter.
+
 Fix any real embedding and published orientation/order of the [moving-clock DIRK11 family](../dirk11-thirteen-free-dirty-clock/README.md), with any admissible dirty parameter T outside {0,y}. Keep the first thirteen rows fixed and append DIRK rows with at most four distinct clock values among the appended rows (including values equal to old clocks). The output weights, including those on the old rows, may all be redesigned with either sign. No order of 12 or higher is possible. In particular, this rules out four-row appends as a route to a real 17-stage order-13 method. The global 17–18 bound is unchanged.
 
 Write E = 3 A c² − c³ with entrywise clock powers, and let b̂ denote trial weights. Every order-p method satisfies b̂ᵀ cᵏ E = 0 for k ≤ p−4 and b̂ᵀ cᵏ AE = 0 for k ≤ p−5. For the first difference the rooted-tree factorials are 3(4+k) and 4+k. Inserting a unary root before multiplying by cᵏ gives factorials 3·4(5+k) and 4(5+k) for the second difference. Chronological appending preserves all old coordinates of c, E, and AE.

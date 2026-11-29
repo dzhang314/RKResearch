@@ -1,0 +1,7 @@
+Lean 4.36.0 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9; Mathlib 4.36.0 fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+PASS DIRK11RootBrackets  SHA-256 e12353fc4048bd4b96f6a472ee046c2f8fc917cf2948f23965b263dd1641d865
+PASS DIRK11RealRootBracketData  SHA-256 bccef5b611b577de3fa35db01e9eb65a8781b050482f6278594bb344066442f9
+PASS DIRK11RealRootSelections  SHA-256 f6bba6979b0322842699940de5054bfcd4bf918ccfc9ea7c7a81ea1920f5456c
+PASS DIRK11RealProjectedTuple  SHA-256 9c84fc6e6105a6313e5d8208329aeea984b2ecaf8d8f475dc6b3bfd6aa2900d7
+PASS DIRK11RealPrefixSources  SHA-256 9d1e484d92f9cb99ed2d35e56c261a0c36d2a604b2689312bd79d6589657a7e8
+Both generated sources reproduced byte-for-byte; all printed theorems depend only on [propext, Classical.choice, Quot.sound].

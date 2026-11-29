@@ -117,6 +117,21 @@ classification by roots is stated for fields (a general ring may
 have zero divisors). The excluded value 0 is not reinstated when a
 regular parameter has $T^\sharp=0$.
 
+## The degree-360 local coefficient ring at 9049
+
+For every one of the [twelve unramified orientations](../dirk11-thirteen-unramified-all-powers/),
+$Q$, the affine slope $M$, and the two regularity factors $T_*,T_*-y$
+have nonzero norm in the degree-360 residue extension of $\mathbb F_{9049}$.
+The [exponent-one replay](audit_9049.mjs) reconstructs each tied
+matrix directly, evaluates the seventh-power read and normalized
+special parameter, and reports the four [residue norms](residue-9049.txt).
+Thus $M$ is already a unit in each integral completion and after every
+unital base change. Distinct regular parameters give distinct actual
+one-step maps on the displayed polynomial test at all positive exponents,
+and $T_*$ is admissible at all exponents in each orientation. No
+higher power was lifted or tested here. This result concerns algebras
+receiving those local coefficients, not the prime field $\mathbb F_{9049}$.
+
 ## Coefficient-field degree
 
 The entries of an ordered real specialization at $\theta$ generate
@@ -136,6 +151,7 @@ not exclude smaller fields for *other* order-eleven tableaux.
 ## Replay
 
     python3 -B audit.py
+    node audit_9049.mjs
 
 The [script](audit.py) uses only Python's standard library. It verifies
 the clock extraction, both columns' invisible ranges, all ten nonzero

@@ -1,0 +1,5 @@
+contraction margin bits: scaled offset 286 Jacobian defect 81
+distinct node separation >1/20; all 24 first-through-third scalar weights nonzero; dense-six three-evaluation determinant guard separated.
+all 21 independently reconstructed interval residuals contain zero, and every symbolic opening/extra basis pivot remains nonzero. Equalities follow from the reduced equations, not mere zero containment.
+independent leaf-growth physical normalized residuals on all 200 trees x 3 shifts: ['4.07766e-96', '5.7372e-96', '5.67398e-96'] ; 21 linear residual max 5.50828e-96
+tree counts: [1, 1, 2, 4, 9, 20, 48, 115] ; maximum physical A magnitude: 1460.085429

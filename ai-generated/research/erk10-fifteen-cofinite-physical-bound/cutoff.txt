@@ -1,0 +1,8 @@
+geometric vertical product |ct * disc(Q) * Res(L,r)| < 2^ 542616
+physical vertical integer bit length 64373
+global product bound < 2^ 606989 ; all primes p>=2^606989 are automatically good
+excluded geometric points <= 369036 ; p+1-518 sqrt(p)>D for all p >= 845280
+prime 167 geometry and physical good? True True quantitative theorem applies? False
+prime 845287 geometry and physical good? True True quantitative theorem applies? True
+prime 1000003 geometry and physical good? True True quantitative theorem applies? True
+prime 1000000007 geometry and physical good? True True quantitative theorem applies? True

@@ -1,0 +1,17 @@
+rational-function atoms 1645 possible denominator factors 76 sum of degrees 1712 max degree 545
+bound on number of physical pole points, incl clock poles: 792* 1713 = 1356696
+distinct denominator-factor degree histogram [(0, 1), (1, 55), (3, 2), (4, 1), (6, 1), (7, 3), (8, 1), (19, 1), (20, 3), (21, 1), (60, 1), (102, 1), (108, 1), (143, 1), (150, 1), (404, 1), (545, 1)]
+all intermediate division factors: count/degree sum 84 1873
+multidegree totals (ab,cdf,e,g,h,R) [508, 836, 223, 249, 238, 249] physical support including clock poles 365016
+per-factor hybrid support bound 365016
+common rational coefficient-base denominator 372226728232708503707385188151998254120027136047141884426139825632000 bit length 228
+bidegrees (t,R): F (9, 3) first row [(18, 3), (18, 3), (18, 3)] second row [(19, 2), (19, 2), (19, 2)] Cramer [(37, 5), (37, 5), (35, 5)] radicand (74, 10)
+disc degree (36, 0) leading degree (9, 0) outer branch base exclusion incl infinity <= 46 radicand norm degree <= 312
+total candidate t-sites <= 358 smooth projective curve genus <= 1958
+t=0 scaffold nonzero; bit length of integer nonzero tests 783
+explicit physical-good test 167 True
+explicit physical-good test 845287 True
+explicit physical-good test 1000003 True
+explicit physical-good test 1000000007 True
+exact physical excluded integer bit length 64373
+unsigned big-endian SHA256 3f7eb9f404dc9874ae7007b8572aab957c280861c9c621c8c521324195dc1928

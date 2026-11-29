@@ -1,0 +1,2 @@
+Left Radau quintic is x-orthogonal through degree four; five disjoint rational sign isolators.
+All 75 terminal 2-node variance moments miss zero; absolute separation everywhere > 1/500.

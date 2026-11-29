@@ -1,0 +1,7 @@
+bidegrees (t,R): F (9, 3) first row [(18, 3), (18, 3), (18, 3)] second row [(19, 2), (19, 2), (19, 2)] Cramer [(37, 5), (37, 5), (35, 5)] radicand (74, 10)
+disc degree (36, 0) leading degree (9, 0) outer branch base exclusion incl infinity <= 46 radicand norm degree <= 312
+total candidate t-sites <= 358 smooth projective curve genus <= 1958
+primitive norm degree 312
+norm square-free support 177 finite union 213 genus upper 1166
+outer discriminant squarefree 36 coprime to lc 0 full degree at infinity 36
+norm valuations (k,degree,disc overlap, lc overlap) [(1, 162, 0, 0), (6, 5, 0, 0), (12, 10, 0, 9)]

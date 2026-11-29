@@ -1,0 +1,14 @@
+base width replay sha256 052f36ffabfa324306e926b5051c4ab658c4ecd886aad0e2def5144f4dceabaf
+cofactor bidegrees [(29, 25), (29, 25), (29, 25), (29, 25), (29, 25)] three proportional shapes exact; two independent finite rank masks [(21, 18), (11, 10), (29, 25), (29, 24)]
+cofactor-live endpoint restrictions (19, 16) (18, 17)
+whole degree-preserving irreducibility modulus 23 (98, 84)
+two primitive anchored first-pool slopes (51, 41) (47, 43)
+small active outer endpoint exact norm constant first pool degree 4042 degree bound 4120 height bits 20826 CRT primes 348 modulus bits 20881 seconds 162.13816110000016
+factorization (degree,multiplicity,tag) [(1, 144, 0), (4, 2, -2), (4, 2, -8/5), (8, 169, 0), (11, 3, 0), (12, 2, -1442/275), (12, 2, -1244/275), (12, 12, 0), (15, 2, 0), (57, 9, 0), (1762, 1, 0)]
+small (4, 2, -2) exact b-degrees (40, 41) divisors none 0 place (23, 4, 17) reduced b-degrees (40, 41)
+small (4, 2, -8/5) exact b-degrees (41, 43) divisors b 2 place (17, 16, 15) reduced b-degrees (39, 43)
+small (12, 2, -1442/275) exact b-degrees (41, 43) divisors S 1 place (29, 19, 1) reduced b-degrees (40, 43)
+small (12, 2, -1244/275) exact b-degrees (41, 43) divisors J0 1 place (37, 7, 9) reduced b-degrees (40, 43)
+small (15, 2, 0) exact b-degrees (41, 43) divisors S-aH 1 place (23, 18, 20) reduced b-degrees (40, 43)
+small (11, 3, 0) exact b-degrees (39, 42) divisors none 0 place (41, 36, 24) reduced b-degrees (39, 42)
+small (12, 12, 0) exact b-degrees (41, 43) divisors zD 3 place (23, 8, 20) reduced b-degrees (38, 43)

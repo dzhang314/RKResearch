@@ -1,0 +1,73 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+29 raw row/den/alias shards, output pushforward, exact input hashes checked
+Raw00.lean: OK
+Raw01.lean: OK
+Raw02.lean: OK
+Raw03.lean: OK
+Raw04.lean: OK
+Raw05.lean: OK
+Raw06.lean: OK
+Raw07.lean: OK
+Raw08.lean: OK
+Raw09.lean: OK
+Raw10.lean: OK
+Raw11.lean: OK
+Raw12.lean: OK
+Raw13.lean: OK
+Raw14.lean: OK
+Raw15.lean: OK
+Raw16.lean: OK
+Raw17.lean: OK
+Raw18.lean: OK
+Raw19.lean: OK
+Raw20.lean: OK
+Raw21.lean: OK
+Raw22.lean: OK
+Raw23.lean: OK
+Raw24.lean: OK
+Raw25.lean: OK
+Raw26.lean: OK
+Raw27.lean: OK
+Raw28.lean: OK
+RawIndex.lean: OK
+RawMass.lean: OK
+RawRows.lean: OK
+'ERK12Native.RawFold.foldedRead_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+RawIndex verified
+Raw00 verified
+Raw01 verified
+Raw02 verified
+Raw03 verified
+Raw04 verified
+Raw05 verified
+Raw06 verified
+Raw07 verified
+Raw08 verified
+Raw09 verified
+Raw10 verified
+Raw11 verified
+Raw12 verified
+Raw13 verified
+Raw14 verified
+Raw15 verified
+Raw16 verified
+Raw17 verified
+Raw18 verified
+Raw19 verified
+Raw20 verified
+Raw21 verified
+Raw22 verified
+Raw23 verified
+Raw24 verified
+Raw25 verified
+Raw26 verified
+Raw27 verified
+Raw28 verified
+RawRows verified
+RawMass verified
+FrontInt.lean:60:30: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+'ERK12Native.RawFold.front_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ERK12Native.RawFold.dot_padded' depends on axioms: [propext, Quot.sound]

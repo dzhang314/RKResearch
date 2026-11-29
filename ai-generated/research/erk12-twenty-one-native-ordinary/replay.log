@@ -1,0 +1,21 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'ERK12Native.Physical.ordinary_twelve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ERK12Native.Physical.exists_literal_exact_twelve' depends on axioms: [propext, Classical.choice, Quot.sound]
+ERK12Native.Physical.exists_literal_exact_twelve :
+  ∃ v s,
+    (∀ (i j : Fin 21), i ≤ j → ERK12Native.Physical.A v s i j = 0) ∧
+      RKResearch.HasOrder 12 (ERK12Native.Physical.A v s) (ERK12Native.Physical.b v s) ∧
+        ¬RKResearch.HasOrder 13 (ERK12Native.Physical.A v s) (ERK12Native.Physical.b v s)
+
+Preceding stock replay:
+  11 indexed clock power shards plus PowersData: PASS
+  20 sparse actual attachment rows and weight units plus AttachmentData: PASS
+  6 signed context memo shards plus MemoData: PASS
+  11 mode evaluation/primitive shards plus FormsData: PASS
+  RawScalarData: PASS
+  63 literal word recurrence/payment shards (Word00–Word62): PASS
+  ContextData aggregate: PASS
+  117 independently regenerated Lean source SHAs: byte-identical
+
+The stock arithmetic and the pinned real proof both used Lean 4.36.0;
+the native Mathlib revision was fc4f59e577feb1a4956671bc04ac18aaaf8cd842.

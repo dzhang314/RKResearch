@@ -1,0 +1,11 @@
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+'ERK12Native.SourceBudget.ordinary_output' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ERK12Native.SourceBudget.mem_treeList' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ERK12Native.SourceBudget.mem_wordList' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ERK12Native.HeadReplay.low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ERK12Native.HeadReplay.six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ERK12Native.HeadReplay.seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ERK12Native.HeadReplay.unary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ERK12Native.RootMultiple.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ERK12Native.Reading.mulAt_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ERK12Native.PairMultiple.sound' depends on axioms: [propext, Classical.choice, Quot.sound]

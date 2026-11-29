@@ -70,7 +70,7 @@
 | 19 | 30–46 | 27–38 | 50–54 |
 | 20 | 32–51 | 29–42 | 55–59 |
 
-The [exact 21-stage real ERK12 tableau](research/erk12-twenty-one-real/README.md) improves the separately verified [22-stage construction](research/erk12-twenty-two-real-lobatto/README.md). The supplied algebraic construction and independent exact replay check all 7,813 rooted order conditions and a nonzero order-thirteen bush defect. The real lower bound remains 18; no Lean certificate is claimed for this new upper. The [native literal certificate](research/erk12-twenty-one-native-literal/README.md) now verifies the actual matrix, row sums, order two and failure of the order-thirteen bush condition. Full order twelve is still proved by the exact construction and external replay rather than a native Lean theorem.
+The [exact 21-stage real ERK12 tableau](research/erk12-twenty-one-real/README.md) improves the separate 22-stage construction. The [native Lean theorem](research/erk12-twenty-one-native-ordinary/README.md) now certifies the unchanged strict tableau end to end: reviewed ordinary order twelve and failure of order thirteen, using the pinned Lean/Mathlib 4.36.0 build and only standard axioms. An independent exact replay also checks all 7,813 rooted conditions through order twelve and the next-order bush defect. The real lower bound remains 18.
 
 The lower bounds apply to all ordered fields. A construction over the real algebraic numbers need not be defined over every ordered subfield. For conclusions over arbitrary rings or unordered characteristic-zero fields, see the [lower-bound table](lower-bounds/README.md).
 

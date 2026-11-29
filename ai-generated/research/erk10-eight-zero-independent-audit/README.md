@@ -17,8 +17,10 @@ assumes an unknown algebraic clock has a reduction modulo a small prime.
 ## A. Exact non-Lobatto double resultant
 
 Assume the non-Lobatto chronology gives six truly live physical sites,
-including the actual terminal clock 1, and three distinct nonterminal
-live clocks p, w, q at physical rows 5, 7, 11. Let I(f) be integration
+including the actual terminal clock 1, and nonterminal live clocks
+p, w, q. The arithmetic uses their membership in that live clock grid,
+not their physical placements. The reconstructed causal proof takes
+p and w at rows 5 and 7 and q in the later reverse window. Let I(f) be integration
 from 0 to 1 and J(f) the primitive with zero constant term. Put
 
     L = 42X⁴ − 84X³ + 56X² − 14X + 1,   H = XL,

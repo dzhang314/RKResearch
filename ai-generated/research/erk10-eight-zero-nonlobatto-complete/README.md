@@ -1,0 +1,71 @@
+# Eight zero weights with a non-Lobatto true live grid: reconstructed exact closure
+
+This is the f4=3, BF4=0 normalized physical chart: strict fourteen-stage ordinary order ten over the reals, eight zero output weights, a literal nonzero d=d2 e2 on the original stage 2, and a multiclock quadratic adjoint row h. It is independent of the Lobatto and seven-zero exits. Physical indices are one-based throughout. We use the [actual equality flags](../ERK10-FOURTEEN-STAGE-EQUALITY.md) including the penultimate live reflected weight, and the [clock-eigenrow rigidity](../erk10-full-row-clock-rigidity/README.md). We do not assume ordinary nonlinear order for a reversed matrix.
+
+## 1. The seven regular evaluations and the six active rough stages
+
+Let r=Ae2, t=c3, p=c4=c5=2t. The [actual one-clock forward head](../erk10-two-invisible-quartic-kernel/README.md#the-physical-head-forces-a-third-label) needs only the verified uniform d, the rank-three quartic flag and the literal elementarity; it gives t≠0, r3≠0 and r4=−4r3. It gives Ar=γ(c−t)r: write Ar in the actual F4 span of e2,r,Cr and use its zero reads at 2 and 3. For the value of γ, true quadratic exactness at 3 and 4 gives c2 r3=t²/2 and c2 r4+t A43=p²/2=2t² (strictness and r=Ae2). Hence A43=4t, and at row 4 the exact equation A43 r3=γ(p−t)r4 gives γ=−1. Also r has at least one further clean numerical label outside 0,t,p by the true corrected cubic test. The original e2,r,Cr,C²r therefore span an actual four-space U=F4+C F4⊂F5. Original r vanishes at all b-live stages by BF4=0, and at origin. The leading h is zero at original 2: the true product h∘d lies in Ann(E5) by grade 2+5≤7, and any nonzero such h∘d would be a ghost-only clock eigenrow; the unique possible eigenline must read live original 13. The same argument covers all stages with literal nonzero d at a single label.
+
+There are exactly six live stages including 14 at clock 1. They occupy six different numerical labels: if fewer, the square of the monic hull of the at most four distinct live labels other than 1, times (1−X), is paid through degree nine and has strictly positive integral. If one true live node is 0, the degree-four hull of the four interior nodes is forced by the nonsingular X(1−X) Gram to be the Lobatto quartic L. Here the grid is not Lobatto, so no live node is 0.
+
+Use the seven regular rows consisting of original 1 and the six actual lives. Their E5 restriction is onto: polynomials through degree five span a six-space at these different marks, and actual e14 provides the missing direction because a quintic already zero on the other six cannot take value 1 at 14. Put G equal to the remaining seven rows (all internal ghosts, including 2). Then h_G, (Ch)_G, (C²h)_G are independent on G by this actual regular surjectivity and V3=h P2(c). Thus U on those seven coordinates is exactly their joint kernel (all U already vanish at regulars). In particular at least three actual h-active labels occur on G. Set k=h∘r; it is supported on G, never at 2, and it has its first five scalar moments zero, from h P2 annihilating r P2 in U.
+
+Suppose k sees at most five distinct labels. Then each separate k pool vanishes by Vandermonde. Since h2=0, all U directions annihilate every h_G fibre-restriction individually. There can now only be three h-active labels on G, and U is exactly the corresponding group kernel. The sum of h_G on each such label is nonzero. Otherwise that individual group row annihilates U, ordinary P5, and e14 and would be a clock eigenrow in V3, supported only on ghosts. To check E5 here, use E5=P5(c)+U+K e14: the grade-five correction g=e14−30 b14 H(c), H=XL, is independent from U since the five nonzero distinct live nonterminal nodes cannot all be roots of the degree-four L.
+
+If h balances on each true clock, its three ghost group sums require matching regular stages at precisely those labels, and there can be no other active regular label since the regular clocks are all distinct. Then h has only three active labels; interpolation of h P2 would give three disjoint clock eigenrows in V3, impossible. If h does not balance, its eight scalar moments require at least nine active labels. There are only six regular nonterminal coordinates (including physical 1) and three h_G labels, so all are used and disjoint. On the six genuinely tested weighted reverse inputs, delete dormant unscored rows and merge same-clock active ghosts with each other. Such a ghost permits local diagonal normalization to unit u and zero ordinary base; all inputs and prescribed outputs agree at same-clock peers. Redirect taps to the earlier reverse copy to preserve strictness. These are reductions of the **tested linear bank only**. This leaves nine active distinct reverse clocks. The [four-active-state entrance](../erk10-eight-zero-independent-audit/README.md#b-signed-zero-weight-safe-leading-reverse-calibration) excludes this: its first three calibrated rows have nonzero ordinary base and nonzero reflected clock, so no skipped active ghost could occur before them in the actual bank (its earlier retained copy would be marked with zero base). All skipped dormant entries are zero in the calibrated input and outputs. This uses the actual propagation, not merely the divided-difference prefix.
+
+Consequently k has at least six distinct active labels. Only six possible stages remain in G minus 2, so **all six** are h- and r-active and have different actual clocks. Rows 3,4 are among them; since row 5 has the same clock p as 4, row 5 must be genuinely live. Here r5=0. Every physical stage 3 through 13 is either true live or one of those six active ghosts. No omitted ghost lies inside the two fronts below.
+
+## 2. An actual right square supported on the required physical window
+
+Use y=1−c and the actual reversed (reordered) weighted-transpose bank. Choose invertible physical diagonal scaling D with D_i=b_i for live i, and otherwise any nonzero value; put ℓ=D⁻¹b, u=D⁻¹h/2, and M=D⁻¹ Aᵀ D in reverse order. Thus ℓ_i=1 on a true live, and zero on a ghost. The actual identities from the three paid adjoint flags, because h is multiclock, are
+```
+M(y ℓ)=y²ℓ/2+u,
+M(y²ℓ)=y³ℓ/3+u P₁(y),  M(y³ℓ)=y⁴ℓ/4+u P₂(y),
+Mu=u L(y),  M(yu)=u Q₂(y)
+```
+where subscripts bound degree, with L affine. Actual reverse origin 14 has y=u=0, and true 13 has a=y13≠0, ℓ13=1, u13=−a²/2≠0. In particular L(a)=Q₂(a)=0. A dormant mark with u=0 on physical 10–13 must be a true live (all ghosts there are active), so ℓ=1 and y≠0 (terminal 14 is the unique live clock 1).
+
+The next two physical rows 12 and 11 are active at distinct numerical y labels different from a. For row 12, u=0 implies zero tap to 13 from Mu, contradicting its nonzero quadratic ordinary read. A same-clock copy of 13 also has zero tap from Mu at a; then u=−a²ℓ/2 so it cannot be a ghost, and there cannot be two live copies. For physical 11, a dormant row's Mu and M(yu) kill its two individual taps on precedingly distinct active marks; again its ordinary quadratic read would be nonzero. If row 11 repeats a, both of these outputs vanish by L(a)=Q₂(a)=0; the same reasoning as at row 12 excludes it. If it repeats b=y12≠a, the ratio [M(yu)−aMu]/u is the same as at row 12, where it is zero because the only active predecessor was 13. Thus row 11 has no tap to 12. Its tap to 13 relative to u must agree with the first tap ratio at row 12 by Mu. The quadratic-power formula then says b² ℓ11/u11=b² ℓ12/u12. Two live rows or two active ghosts cannot share the clock. A mixed pair contradicts this if b≠0; if b=0 the live member would be an additional live clock 1. This proves the distinctness.
+
+Now either old 10 is dormant (a live reflected nonzero clock c), or old 10 is active and repeats one of the three preceding marks: four distinct active sites are excluded by the true four-state entrance. Any such repeat consists of one true live and one active ghost, with common c≠0 and different ℓ/u. We do not need its orientation or which earlier row it repeats. In both cases q=1−c is an actual nonterminal live clock. It may ultimately be found to be the 10/11 pair's label, but this is not needed for this scalar gate.
+
+In the five-dimensional coefficient room P∈y P2 (degree ≤3, zero constant), Λ affine, choose a nonzero solution for S=P(y)ℓ+Λ(y)u to have zero on old 10–13 (four homogeneous linear equations). It is already zero at 14. Necessarily P≠0, since otherwise Λ would vanish at three distinct active marks. Therefore strictness gives MS=0 through old9–14, and the tested laws give MS=(JP)(y)ℓ+u B₂(y). If old10 is dormant, its input and output say P(c)=JP(c)=0. If it is active and repeats, the two pairs (ℓ,u) at that y label have rank two, so the two zero inputs and outputs give those same conclusions. With c≠0, the nonzero P of degree at most three is a scalar multiple of y(y−c)(y−c/2), and its primitive is a nonzero multiple of y²(y−c)². This calculation uses no normalized interpolation at a zero middle clock, and no omitted matrix row. Multiply the numerical output by D and convert y back to 1−X: up to scale the true row weighted correction is b(X) W(c)+h P₂(c), where W(X)=(1−X)²(X−q)² and b(X) W(c) denotes coordinatewise b_i W(c_i). This row is zero on physical 9–14. Its h P₂ part annihilates all actual E5.
+
+## 3. The true left commutator at the two mixed rows
+
+Write P_L=X(X−t)(X−p) and always clear the true original 2 in any numerical polynomial input by subtracting its value at c2 times the genuine pure e2. Such a correction preserves the stated polynomial model and grade for every input below. The cleared P_L is zero through original 5. Hence A P_L=0 through 6 and A² P_L=0 through 7, in statements here interpreting P_L as cleared numerical input. If c6 were 0,t,p then A²P_L would be zero also at 8; complementary pairing with the right square from §2 would give
+```
+∫₀¹ J[X²(X−p)²](X) W(X) dX=0.
+```
+The factor 1/4 in J²P_L is harmless. The h P₂ error is paid by its actual annihilator of E5; the remaining total grade is 5+4=9. The real integral is strictly positive: the inner integral is strictly positive for 0<X≤1 and W vanishes on at most finitely many interior points. Thus c6 is a new nonzero mark outside 0,t,p.
+
+For the commutator, only in this paragraph use x=c/t, k_i=r_i/r3, M_L=A/t, and diagonal D_L=diag x. Set w0=c6/t, H0=X(X−1)(X−2), P0=X(X−2)(X²−6/5), and use tilde for the same physical row-2 correction in these units. The exact cubic relation Ar=(t−c)r gives M_L k=(1−x) k (including row 2, both zero). The actual first five low features have k3=1,k4=−4,k5=0. Row 5 is live with x5=2 and pure quartic zero. In particular its tap to 2 is zero since r5=0; M_L x=2 and M_L k=0 at that row give taps to 3 and 4 respectively 4/3 and 1/3, and the row sum gives tap 1/3 to old1. Hence Z=M_L(D_L−1)k vanishes through 4 and Z5=−4/3. It is the fifth independent direction in the actual F5=K e2+k P2(x)+K Z: at 2 the k,Z reads vanish and the first coefficient would be zero; at the equal 4/5 clocks a kP2 direction with zero read at 4 must vanish at 5.
+
+On every physical row other than 2 the paid cubic advance has form
+```
+M_L H0̃=J H0(x)+(x−2)k/4,   JH0=X²(X−2)²/4.
+```
+The two actual row-3/4 zero tests determine the affine coefficient. At row 6, m= w0, the zero left side gives k6=−w0²(w0−2)≠0. The pure error of M_L P0̃ is in the actual F5 above. Its Z coefficient is −1/5: at old5 only the Simpson read gives 4/15 and J P0(2)=k5=0, while Z5=−4/3. Thus g0=P0̃+(D_L−2)k/5 has its Z coefficient removed by M_L, since M_L(D_L−2)k=Z−M_L k. The elementary identities
+```
+P0(X)=(2/5)(2X+3) H0(X)+X²(X−2)²/5,
+J P0(X)=(2/5)(2X+3) J H0(X)
+```
+show that f=g0−(2/5)(2w0+3) H0̃ vanishes through actual row 6 (at old3 use k3=1, at 6 use the just determined k6). Its advance has polynomial model X²(X−2)²(X−w0)/5 and residual in K e2+kP2(x). The zero outputs at actual 3,4,6 uniquely determine the quadratic coefficient (X−2)(X−w0)/5, since k3,k4,k6 are nonzero and those three numerical labels are different. Therefore M_L f=(4/5)(D_L−w0) M_L H0̃ on all rows; at row 2 both sides vanish separately by strictness at the physical zero-origin input. The actual numerical identity f=(4/5)[(D_L−w0) H0̃+M_L H0̃] also holds at row 2 as both sides vanish. Subtraction proves
+```
+M_L² H0̃=(D_L M_L−M_L D_L) H0̃ .
+```
+At row 7 the left side is zero (M_L H0̃=0 through6). The commutator reads only the potentially nonzero predecessor H0̃ at row6, so if c7≠c6, the tap A76 must vanish. That again makes A² P_L=0 through8 and gives the same positive contradiction. Thus c7=c6=w, and row6 is a nonzero r ghost by its read above. The rough ghost labels are pairwise distinct, so row 7 is genuinely live.
+
+## 4. Both exact scalar gates and their conclusion
+
+The actual corrected Q=X(X−t)(X−p)(X−w) is zero through row7, so its true advance is zero through row8. Its actual grade-five pure output correction is an element of F5=U+K g, which at every live nonterminal is a common constant times H(c). The actual live reads at rows 5 and 7 therefore give JQ(p) H(w)=JQ(w) H(p). Put U(X)=X²(X−p)² now for the scalar polynomial, not the earlier pure space. Integration by parts gives
+```
+4 JQ=(X−w)U−JU,
+JQ(p)=−p⁵/120,   JQ(w)=−w³(10p²−15pw+6w²)/120.
+```
+This gives the first necessary gate and in particular H(p)≠0. Independently, pair A Q with the actual right square row of §2. The complementary zero windows make the numerical pair zero. Its h P2 error kills E5 and the remaining polynomial mark has degree four: the exact order-ten scalar output is the second necessary gate
+```
+w ∫ U W= ∫ (XU−JU) W.
+```
+The two mixed marks p,w are distinct nonzero actual live nonterminal nodes, and q from the right square is another actual such node. It is sufficient even to allow a repeated q in the scalar argument. The [independent rational resultant](../erk10-eight-zero-independent-audit/README.md#a-exact-non-lobatto-double-resultant) on the real six-site right-anchored rule excludes the two gates together. This finishes the whole non-Lobatto chart under the stated f4=3, literal d2, multiclock and eight-zero hypotheses. Positivity entered only in cardinality of the truly live marks and in the disjoint-window integral; all other deductions and the scalar projection are algebraic.

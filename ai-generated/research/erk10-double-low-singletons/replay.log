@@ -1,0 +1,12 @@
+l1(r) coeff [0, 5*w/4, -5*(3*w + 2)/12, 5*(w + 3)/16, -1/4]
+source ID & factors [36, 25, 27] [-96, 0, 0]
+36 [0, 20*w*(w + 3), -20*(w**2 + 4*w + 2), 5*(w**2 + 7*w + 8), -5*(w + 2)]
+25 [0, -12*w*(2*w + 1), 8*(w + 1)*(3*w + 1), -6*w**2 - 23*w - 12, 5*w + 4]
+27 [0, 6*w*(w + 2), -2*(w + 2)*(3*w + 2), (3*w**2 + 14*w + 18)/2, -w - 2]
+actual seven-core rational-function flag rank five through six, all flat old mixture reductions, source projection identities, and all 17 basis solves verified.
+released seventh physical donor: every tree through size six and every required decoder polynomial coefficient checked identically over Q(w).
+the two Jacobi generators are simultaneously orthogonal through degree three by exact rational moments.
+literal double release, supported fourth rough direction, unique primitive solve, and first nonlinear similarity failure OK
+anchored r interval 0.1299319063 0.1299319064 Hankel signs 1 1
+anchored r interval 0.6652306463 0.6652306464 Hankel signs -1 -1
+moving chart: resultant h-degree 12, irreducible mod 31; unique w; two exact quadratic cofactors have Bezout 1

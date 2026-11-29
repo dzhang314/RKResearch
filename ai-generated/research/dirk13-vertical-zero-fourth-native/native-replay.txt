@@ -1,0 +1,16 @@
+==4.34.1
+'RKCert.DIRK13VerticalZeroFourth.fourth_clock_from_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.DIRK13VerticalZeroFourth.zero_fourth_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.DIRK13VerticalZeroFourth.true_fourth_zero_from_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+==4.35.0
+'RKCert.DIRK13VerticalZeroFourth.fourth_clock_from_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.DIRK13VerticalZeroFourth.zero_fourth_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.DIRK13VerticalZeroFourth.true_fourth_zero_from_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+==4.36.0
+'RKCert.DIRK13VerticalZeroFourth.fourth_clock_from_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.DIRK13VerticalZeroFourth.zero_fourth_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.DIRK13VerticalZeroFourth.true_fourth_zero_from_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+==4.37.0-rc1
+'RKCert.DIRK13VerticalZeroFourth.fourth_clock_from_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.DIRK13VerticalZeroFourth.zero_fourth_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.DIRK13VerticalZeroFourth.true_fourth_zero_from_six' depends on axioms: [propext, Classical.choice, Quot.sound]

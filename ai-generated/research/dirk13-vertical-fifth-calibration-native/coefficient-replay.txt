@@ -1,0 +1,2 @@
+Q(t,u): true fourth scalar coordinates, including the Delta=0 double-slope payment, and independent degree-eight fifth determinant passed.
+Two fourth-site polynomial divided differences and both quadratic head-gap coefficient vectors exactly reproduced.

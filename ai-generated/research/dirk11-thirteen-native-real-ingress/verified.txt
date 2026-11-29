@@ -1,0 +1,9 @@
+Source SHA-256  d2fe64dbf6db34e1e5c910aa944d2e781d9334c5b53993e1b36c67496c4d41d4  DIRK11SupportGeometry.lean
+Source SHA-256  1007317b107a9e3c383d38a6f55ad29c376fa558462d51a88784d70efd86e46d  DIRK11JacobiQuadrature.lean
+Source SHA-256  28d385cc93b3f9e71870a506a2181070b43b5aa18a981be30e33cfa16b3e736a  DIRK11D360Polynomial.lean
+Source SHA-256  8a06f74e531af73ffb23c5e88960d5ce42510fa06199e3fbfd42312794de8cf5  DIRK11D360RealRoot.lean
+4.34.1  Lean 5045d0056413266e57c625dcd7c365b10e377c52  Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612 : Support PASS, Jacobi PASS
+4.35.0  Lean eb6cafb7290e8bd5f2937522d8d804f58f02bafc  Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679 : Support PASS, Jacobi PASS
+4.36.0  Lean 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9  Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842 : Support PASS, Jacobi PASS, Real root PASS
+4.37.0-rc1  Lean 0b77e12952ad39077d80d8bd6b66d601f225c321  Mathlib 31ce06eaadf4a200c0e1407c5f10953cf606b8f8 : Support PASS, Jacobi PASS
+Printed axioms for SupportGeometry.hasOrder, Jacobi.solved_scalar and D360.exists_real_clock: [propext, Classical.choice, Quot.sound].

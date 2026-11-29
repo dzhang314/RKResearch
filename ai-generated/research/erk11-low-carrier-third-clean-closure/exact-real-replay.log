@@ -1,0 +1,35 @@
+Exact r projection: degree 1200, factors 8^6, 8^24, 24^2, 72^2, 768.
+mod 23: degree-768 factor retains leading degree, is coprime to R4, and the independent chronology norm has nonzero remainder degree 767.
+other 24 0
+contact-shaped 72 20
+other 8 0
+linear-shaped 8 8
+1 C C C C C C M- M+ M- M+ M+ M+ M- M+ M+ M+ M+ M- M+ M- M- M- M- M+
+2 C C C C C C M+ M+ M+ M- M+ M- M- M- M+ M- M+ M- M- M+ M+ M+ M+ M-
+3 C C C C C C M+ M+ M+ M- M+ M- M- M- M+ M+ M+ M+ M- M+ M+ M- M+ M+
+4 C C C C C C M+ M+ M- M+ M- M+ M- M+ M- M+ M- M- M+ M- M+ M- M+ M+
+5 M- M- M+ M- M+ M- C C C C C C M- M- M- M+ M- M+ M+ M+ M+ M- M+ M-
+6 M+ M+ M+ M- M+ M- M- M- M- M- M- M+ M- M- M- M+ M- M+ C C C C C C
+7 M+ M+ M+ M- M- M+ C C C C C C M+ M+ M- M+ M+ M- M- M- M- M+ M+ M-
+8 M+ M+ M+ M- M- M+ C C C C C C M+ M+ M- M+ M+ M- M- M- M- M+ M+ M-
+9 M+ M- M+ M- M- M- C C C C C C M+ M+ M- M+ M+ M- M+ M+ M- M+ M+ M-
+10 M+ M- M+ M- M- M- C C C C C C M+ M+ M- M+ M+ M- M+ M+ M- M+ M+ M-
+11 M- M+ M- M+ M+ M+ C C C C C C M- M+ M- M+ M- M- M+ M+ M- M+ M+ M-
+12 M+ M+ M- M+ M+ M- M- M- M+ M+ M+ M+ M- M- M+ M+ M+ M+ C C C C C C
+13 C C C C C C M- M- M+ M+ M+ M+ M- M- M+ M- M+ M+ M- M- M+ M- M+ M-
+14 C C C C C C M+ M+ M+ M- M- M- M+ M- M+ M+ M+ M+ M- M- M+ M- M+ M-
+15 C C C C C C M+ M+ M- M- M- M- M+ M- M+ M+ M- M+ M- M- M+ M- M+ M-
+16 C C C C C C M+ M+ M+ M- M- M+ M+ M- M+ M+ M- M+ M- M- M+ M- M- M+
+17 C C C C C C M+ M+ M+ M- M- M- M- M+ M+ M+ M- M+ M- M+ M+ M- M+ M+
+18 M- M- M- M- M+ M+ M+ M+ M+ M+ M- M- M- M+ M+ M+ M- M+ C C C C C C
+19 M- M- M- M- M+ M+ M+ M+ M+ M+ M- M- M+ M+ M- M+ M- M+ C C C C C C
+20 C C C C C C M+ M+ M+ M+ M- M- M+ M+ M- M+ M- M+ M+ M- M- M- M- M+
+21 L L L L L L M+ M+ M+ M- M+ M- M- M- M+ M- M+ M- M- M+ M+ M+ M+ M-
+22 L L L L L L M- M- M+ M- M+ M- M- M+ M- M+ M+ M+ M- M- M+ M+ M+ M+
+23 L L L L L L M- M- M- M- M+ M+ M+ M+ M+ M+ M- M- M- M- M- M- M+ M+
+24 M+ M+ M+ M- M- M+ L L L L L L M+ M+ M- M+ M- M- M- M- M- M+ M+ M-
+25 M+ M- M+ M- M- M- L L L L L L M+ M+ M- M+ M+ M- M+ M+ M- M+ M+ M-
+26 M+ M- M+ M+ M- M+ M- M- M+ M+ M+ M+ L L L L L L M- M- M+ M- M+ M-
+27 M- M- M- M- M+ M+ M+ M+ M+ M+ M- M- L L L L L L M- M+ M+ M- M+ M+
+28 M+ M- M+ M+ M+ M- M- M+ M- M+ M- M- M+ M+ M- M+ M- M+ L L L L L L
+672 tested marked orders: 48 linear matches, 120 contact matches, 504 strictly signed nonzero mixed determinants, 0 unresolved.

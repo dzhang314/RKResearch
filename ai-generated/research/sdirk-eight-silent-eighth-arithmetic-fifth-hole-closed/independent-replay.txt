@@ -1,0 +1,2 @@
+independent direct-physical parents (1201,168,566); 47 x 12 x 26 samples; signed monic-quadratic row moments
+degrees 1856,4852; leading 343 321 Bezout digest 18ac028ffc92193b7f8601f90c3d2220fd6411253eccfccd13eb1ed72835d63a

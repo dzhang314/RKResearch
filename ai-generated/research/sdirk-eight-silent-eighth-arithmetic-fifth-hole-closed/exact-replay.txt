@@ -1,0 +1,6 @@
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+exact source shape slope=(B0-A0)D(s); true retained terminal and signed Gram degree (20,4,6), (45,10,24)
+exact first y-projection at (g,s) (16,20) divided by the genuine nonzero H4(s), yielding (16,17)
+formal center over Q(t,u): original H4-divided parent in (g,h)^4 and 10x10 terminal Sylvester in (g,h)^6; exact cofactor units
+(193, 167, 88): full degree caps (1904,4852), physical gamma pair (1856,4852) leading 16,61; gcd=1, digest d9751480cf60c09838a4c43b26a6e8a3911b599346c9433fc6308c7ef17f4a07
+(1201, 168, 566): full degree caps (1904,4852), physical gamma pair (1856,4852) leading 343,321; gcd=1, digest 18ac028ffc92193b7f8601f90c3d2220fd6411253eccfccd13eb1ed72835d63a

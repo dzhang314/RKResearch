@@ -1,0 +1,8 @@
+LinearProfile: deflated Hankel degree 9
+  LinearProfilePivot: gcd 1 over Q; independent mod 13 Bezout, reduced degrees 9, 6
+  LinearProfileForward: gcd 1 over Q; independent mod 17 Bezout, reduced degrees 9, 8
+  LinearProfileBackward: gcd 1 over Q; independent mod 17 Bezout, reduced degrees 9, 8
+EarliestPivot: deflated Hankel degree 3
+  EarliestPivotPivot: gcd 1 over Q; independent mod 13 Bezout, reduced degrees 3, 1
+  EarliestPivotForward: gcd 1 over Q; independent mod 13 Bezout, reduced degrees 3, 2
+  EarliestPivotBackward: gcd 1 over Q; independent mod 13 Bezout, reduced degrees 3, 2

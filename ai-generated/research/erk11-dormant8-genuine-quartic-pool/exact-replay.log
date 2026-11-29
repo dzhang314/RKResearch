@@ -1,0 +1,23 @@
+cofactor bidegrees [(29, 25), (29, 25), (29, 25), (29, 25), (29, 25)] three proportional shapes exact; two independent finite rank masks [(21, 18), (11, 10), (29, 25), (29, 24)]
+cofactor-live endpoint restrictions (19, 16) (18, 17)
+whole degree-preserving irreducibility modulus 23 (98, 84)
+small active outer endpoint exact norm loss of actual second-pool leading coefficient degree 4784 degree bound 4886 height bits 24671 CRT primes 412 modulus bits 24721 seconds 289.958183706
+all exact width factors [(1, 192, 0), (4, 3, 0), (8, 208, 0), (11, 4, -71/14), (11, 4, -1403/330), (12, 3, -1442/275), (12, 3, -1244/275), (12, 14, 0), (15, 3, 0), (18, 2, 0), (36, 2, 0), (57, 12, 0), (1751, 1, 0)]
+small field (4, 3, 0) removed none 0 exact (24, 81) simple place (23, 4, 17) residue (24, 81)
+small field (12, 3, -1442/275) removed S 1 exact (25, 84) simple place (29, 19, 1) residue (24, 84)
+small field (12, 3, -1244/275) removed J0 1 exact (25, 84) simple place (37, 7, 9) residue (24, 84)
+small field (15, 3, 0) removed S-aH 1 exact (25, 84) simple place (23, 18, 20) residue (24, 84)
+small field (11, 4, -1403/330) removed b 1 exact (25, 84) simple place (17, 1, 11) residue (24, 84)
+small field (11, 4, -71/14) removed none 0 exact (24, 81) simple place (41, 36, 24) residue (24, 81)
+small field (12, 14, 0) removed zD 2 exact (25, 84) simple place (23, 8, 20) residue (23, 84)
+small field (8, 208, 0) removed H 8 exact (25, 84) simple place (19, 13, 15) residue (17, 83)
+small active outer endpoint exact norm left geometric slope 0 auxiliary, derivative 0 degree 518 degree bound 536 height bits 2700 CRT primes 46 modulus bits 2761 seconds 0.7964124599998286
+full forbidden field 18 left geometric slope 0 [518] complete place, multiplicity (29, 12, 3, 1) derivatives (field, guard, first nonzero anchor) (10, 2, 23)
+small active outer endpoint exact norm left geometric slope 1 auxiliary, derivative 0 degree 590 degree bound 611 height bits 2847 CRT primes 48 modulus bits 2881 seconds 1.0152577399999245
+full forbidden field 36 left geometric slope 1 [590] complete place, multiplicity (17, 16, 3, 1) derivatives (field, guard, first nonzero anchor) (8, 13, 4)
+small active outer endpoint exact norm right geometric slope 0 auxiliary, derivative 0 degree 456 degree bound 474 height bits 2113 CRT primes 36 modulus bits 2161 seconds 0.5545620079997207
+small active outer endpoint exact norm right geometric slope 0 auxiliary, derivative 1 degree 452 degree bound 462 height bits 2089 CRT primes 35 modulus bits 2101 seconds 0.42855075799980114
+full forbidden field 57 right geometric slope 0 [456, 452] complete place, multiplicity (17, 6, 4, 2) derivatives (field, guard, first nonzero anchor) (1, 11, 10)
+full degree-1751 field, simple place (41, 20, 4, 6) degrees (25, 84) true second cofactor 19*x^3 + 8*x^2 + 11*x + 6
+physical ordinates, actual dormant data (12, 30, 15, 5, 25, 37) ordinary (N,T,residual) [(22, 38, 7), (27, 11, 20)]
+Every q4=0 width excluded; elapsed 314.7 s

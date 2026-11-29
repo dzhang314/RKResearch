@@ -1,0 +1,4 @@
+independent complete fixed fourth, fifth unrestricted 3001 952 Frobenius degree 1 three t degrees [26, 26, 42] joint gcd 1
+independent complete fixed fourth, fifth unrestricted 3001 952 Frobenius degree 2 three t degrees [26, 26, 42] joint gcd 1
+independent complete fixed fourth, fifth unrestricted 3001 2049 Frobenius degree 1 three t degrees [26, 26, 42] joint gcd 1
+independent complete fixed fourth, fifth unrestricted 3001 2049 Frobenius degree 2 three t degrees [26, 26, 42] joint gcd 1

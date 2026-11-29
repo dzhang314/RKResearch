@@ -1,0 +1,9 @@
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+universal degrees y,s,t [('M', (3, 7, 7)), ('U', (4, 9, 13)), ('P2', (2, 4, 3)), ('Pa', (1, 1, 4))]
+A original fifth grades (2, 3) fourth reduced grades (3, 2) rational norm 156
+tau original fifth grades (2, 3) fourth reduced grades (3, 2) rational norm 156
+ordinary weight original fifth grades (2, 4) fourth reduced grades (3, 2) rational norm 252
+exact rational gcd of both ordinary fifth tap projections 108 ; gcd with genuine ordinary fifth weight 1
+complementary paid quotient Res_y(Q,J P2+rs F) = C3 (s-A)^2 (s-B)^2 times bidegree (11, 18)
+complete original-gcd / ordinary-weight Bezout degrees/leads 1129 [(108, 1), (252, 1), (251, 75), (107, 1054)]
+complete original-gcd / ordinary-weight Bezout degrees/leads 3001 [(108, 1), (252, 1), (251, 797), (107, 2204)]

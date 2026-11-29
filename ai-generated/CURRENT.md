@@ -48,7 +48,7 @@
 | 9 | 13 | 10 | 13–14 |
 | 10 | 14–15 | **11** | 15–17 |
 | 11 | **17** | **13** | 18–20 |
-| 12 | 18–21 | **15** | 21–23 |
+| 12 | 18–22† | **15** | 21–23 |
 | 13 | 20–23 | **18** | 25–26 |
 | 14 | 21–26 | 19–21 | 28–30 |
 | 15 | 23–31 | 21–24 | 32–34 |
@@ -57,6 +57,8 @@
 | 18 | 29–42 | 25–34 | 45–48 |
 | 19 | 30–46 | 27–38 | 50–54 |
 | 20 | 32–51 | 29–42 | 55–59 |
+
+† The [literal 22-stage real ERK12 tableau](research/erk12-twenty-two-real-lobatto/README.md) is the smallest reproducible witness in this record. The prior 21-stage table entry has no linked exact witness.
 
 The lower bounds apply to all ordered fields. A construction over the real algebraic numbers need not be defined over every ordered subfield. For conclusions over arbitrary rings or unordered characteristic-zero fields, see the [lower-bound table](lower-bounds/README.md).
 

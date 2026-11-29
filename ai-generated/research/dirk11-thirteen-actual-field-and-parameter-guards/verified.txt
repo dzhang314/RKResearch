@@ -1,0 +1,8 @@
+Scalar Radau parameter chart: matched release pairs.
+4.34.1: PASS  Lean 5045d0056413266e57c625dcd7c365b10e377c52  Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+4.35.0: PASS  Lean eb6cafb7290e8bd5f2937522d8d804f58f02bafc  Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679
+4.36.0: PASS  Lean 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9  Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+4.37.0-rc1: PASS  Lean 0b77e12952ad39077d80d8bd6b66d601f225c321  Mathlib 31ce06eaadf4a200c0e1407c5f10953cf606b8f8
+Source SHA-256: 87f8b6e62e4af37f9750cd5c1334165e9202e78e90761786f50749b5ba3bd18b  DIRK11RadauParameter.lean
+#print axioms RKResearch.Certified.Graded.DualMoment11.radau_existsUnique_iff
+  [propext, Quot.sound]

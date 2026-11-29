@@ -1,0 +1,2 @@
+'ERKAlignedAdjoint.finiteDifference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ERKAlignedAdjoint.penultimate' depends on axioms: [propext, Classical.choice, Quot.sound]

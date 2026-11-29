@@ -1,0 +1,37 @@
+# The real 20-stage seven-node splice with a truthful five-row reverse block cannot close
+
+This is a **scoped** obstruction, not a 21-stage lower bound. It tests a physically different way to reduce the verified [21-stage ERK12 upper](../erk12-twenty-one-real/README.md): retain a ten-row one-defect forward block, shorten the reverse seed to five rows with a decoder of degree **two**, and use seven Lobatto scalar sites. After the usual five signed-copy fusions and two endpoint merges its intended width would be \(10+5+7-2=20\). We allow any real strict chronology and any real taps on earlier interior scalar probes. The proof assumes no reverse endpoint probes and no other changes to the signed-transpose attachment.
+
+## Actual seed family
+
+Use the exact forward block, free released forward decoder, scalar mesh, and weights from the [one-defect seven-node obstruction](../erk12-twenty-one-single-defect-lobatto-exit/README.md). Thus the unchanged nine-row forward core is followed by the true integral \(I_aD_0\) at one of the four nonmidpoint interior Lobatto clocks \(a\), and
+\(D=D_0+J(E_a-\operatorname{eval}_aD_0)\), with \(J(a)=1\) and \(J\) in the old two-dimensional grade-six discrepancy space. The new size-six and nonunary size-seven discrepancies together span the three-dimensional space of degree at most six vanishing at \(0,1,1/2,a\). In particular they can independently detect the three remaining (eligible) interior scalar sites.
+
+On the reverse side, take a genuine three-stage RK3 method with three distinct clocks \(0,a_R,b_R\), the two nonzero clocks being any two different nonzero reflected mesh sites. Write \(\mu_2\) for its scalar cardinal weight at \(b_R\); the strict tap for \(a_R\) into \(b_R\) is \(1/(6a_R\mu_2)\). Append the literal order-three output row at clock \(1\) as the fourth stage. On these four actual rows the four vectors \(1,c,c^2,Ac\) span dimension four. For the fifth, at an arbitrary interior mesh clock \(r\), choose the unique actual row paying those four vectors to \(r,r^2/2,r^3/3,r^3/6\). This makes the fifth derivative data honest through reverse word length three. The degree-two decoder \(D_R\) interpolates the exact samples \(0,1,r\), not an assumed higher stage order.
+
+Write \(X=1-Y\) for multiplication by primal time and \(L\) for the primitive on the reverse side. Scalar rows at reverse clock \(y\) start with \(I_y D_R\); they may read any chronological earlier interior innovation, its actual scalar read minus the original decoder value. Use signed copies and the same forward attachment \(B=(I-TE)D\) with \(T\) the weighted transpose. The actual source identity
+\[
+ {\cal R}_\rho(W)=\sum_i\lambda_i[\rho(x_i)(LW)_i-(I_{x_i}\rho)W_i]
+\]
+and its length count are as in the 21-stage proof. Here the automatic lower cancellation is through reverse length **two**, not three. Nominal quadrature/Fubini remains exact through twelve.
+
+## Three forced reverse excess directions from genuine shapes
+
+For a word of length three the scalar value is still its nominal cubic. Its decoder discrepancy is a multiple of \(\sigma_3=Y(Y-1)(Y-r)\), because all three original observations are truthful through that length. Accordingly, the primitive defect is
+\(-I_y\sigma_3+\sum_{j\ {\rm prior}}\Gamma_{ij}\sigma_3(y_j)\).
+
+1. Insert genuine size-six or nonunary size-seven sources into every length-three context, yielding actual order-ten or order-eleven conditions respectively. No lower internal source can occur in the nonunary size-seven source; any other ancestor source has shorter length. Their projected discrepancy span forces the integration of \(\sigma_3\) to be correct separately at each eligible site.
+2. Use a length-four context \(XW_3\) with the innermost operation \(X\). It is realized by attaching an extra leaf to the source's first parent before any additional operation. Thus the first host of size-six or size-seven source has size at least eight or nine respectively, rather than an intermediate unary size seven or eight. Any other source depth is at most two. The state \(XW_3\) is still pointwise honest at scalar sites, since multiplication of their true values does not use any new reverse primitive. Its old decoder discrepancy, for \(W_3=Y^3\) as the pure clock word, supplies a second integral requirement \(\sigma_4^X\) through ordinary order twelve.
+3. Take the true linear combinations of length-three words \(W_3-W_3^\mathrm{nom}Y^3\), where \(W_3^\mathrm{nom}\) is the scalar leading coefficient in the nominal word polynomial. These have exactly zero nominal polynomial, zero physical scalar values, and zero original decoder by truth at \(0,1,r\). Therefore \(L W_3\) for the difference is identically zero at scalar sites, and any intervening size-seven or size-eight parent source with that inner \(W_3\) already has zero contribution. Longer contexts \(L W_3\) force the same local integration identities for the additional old decoder defects \(-D_R L W_3\). This checks the actual necessary order equations, not independent zeros of terms that may otherwise cancel.
+
+In step 2 for size-six sources the order is eleven; for size-seven it is twelve. The same sizes apply in step 3. Roots wrapping a named source and adding leaves realize all words in the physical primitive and clock multiplication. Linear combinations using \(Y=1-X\) remain valid because each shorter residual case is already paid and a nominal-zero combination also kills its would-be intervening parent terms. This accounts for all order scopes of the necessary tests.
+
+## Exact chronological contradiction
+
+Among the five interior scalar sites, the first eligible one can be preceded only by the midpoint and the forward pilot \(a\). Hence its primitive on the total excess space must be in the span of evaluation at those two sites, even granting both before it. There are \(6\cdot5\cdot5=150\) reverse seed choices. The original reverse word recurrence gives an actual **rank-three** excess space in each, generated by the cubic, the quartic left-clock discrepancy, and the nominal-zero primitive discrepancies above. Exact radical arithmetic checks that the primitive row is not in the span of the two allowed pilot rows at any of the \(150\cdot4\cdot3=1800\) choices. Thus this real 20-stage chart fails before attempting the other nonlinear conditions.
+
+The deliberate shift to a degree-two decoder is substantive. In a model with exact degree-three decoding on only five original rows, \(1,c,c^2,c^3\) have independent polynomial images, so the decoder kernel has dimension at most one. With \(d=Ac-c^2/2\), the three vectors \(d,cd,Ad\) belong to that kernel. At the first nonzero clock \(a\), strictness gives \(d=-a^2/2\), \(Ad=0\), so the forced global identities are \(cd=ad\), \(Ad=0\). Inductively, if earlier clocks are \(0\) or \(a\) and \(d=-ac/2\) there, the true primitive of \(c\) is zero at the next row because \(Ad=0\). Its new \(d=-c^2/2\), and \((c-a)d=0\) again forces \(c=0\) or \(a\); the same relation \(d=-ac/2\) propagates. This contradicts four independent scalar powers. That observation is not needed to exclude the degree-two family tested above, but explains why one cannot just delete a row from the original degree-three reverse seed.
+
+## Replay
+
+Run `python3 -B check.py` alongside the published 22-stage packet. This uses standard-library exact arithmetic in the positive radical field, not floating residual or an extrapolation. No arbitrary 20-stage, moved-mesh, or transmitted-endpoint case is claimed.

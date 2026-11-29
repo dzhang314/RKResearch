@@ -76,7 +76,7 @@ copies, vanish in every F. The first five rows have no low-null directions;
 the next three rows have respectively 1,2,3. Only two top reads occur per
 row, so the top variation rank is at most `1+2+2=5`. Rational reduction
 shows it is exactly 5. This bound holds for any such rank profile, not
-necessarily this data. One structural construction of the dual is to take
+necessarily this data. The abstract shortcut is from the earlier [top-line analysis](../dirk12-boole-twelve-scalar-one-release/TOP-LINE.md); the new results here are the explicit certificates and sharp four-of-six payment for the released profile. One structural construction of the dual is to take
 the two quadratic dual moment polynomials proportional to
 `(x-x_7)(x-x_8)` (one-based indexing). Their scalar ratio cancels the one
 read direction at row 6. Thus a new mesh with these row ranks and top rank

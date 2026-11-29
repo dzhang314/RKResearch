@@ -1,0 +1,4 @@
+Lean 4.36.0 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9; Mathlib 4.36.0 fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+PASS DIRK11RealSecondWedgeGuard  SHA-256 20d78091bfdee2020e7a78ac802e08277f0b3aa87c395ad84dfa10487f68e0d2
+PASS DIRK11RealSecondMarkFromSquare  SHA-256 cc11bd5b6355e30c84fc883c29d82070df79b4db8f68d80b459816d0aa82caac
+Generated guard reproduced byte-for-byte. All printed theorems depend only on [propext, Classical.choice, Quot.sound].

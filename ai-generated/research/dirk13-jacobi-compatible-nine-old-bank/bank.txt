@@ -1,0 +1,3 @@
+nine true old rows; normalized abscissae 0,1/4,1/2,3/4,1,1, -1 ,z,2-z; z is least real root of 33*x**4 - 132*x**3 + 168*x**2 - 72*x + 8
+dirty cubic ['-92758/50763', '725225/67684', '-1517505/135368', '870375/270736'] decoder/integral copy checks and all 85 rooted vectors through size 7 passed.
+four real conjugates; embedding z in (0,1/4); physical copy clocks 1/2, z/2, 1-z/2.

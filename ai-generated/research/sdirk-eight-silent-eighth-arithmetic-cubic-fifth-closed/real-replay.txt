@@ -1,0 +1,5 @@
+Sturm variations at negative/positive infinity: 6 2 exactly four distinct real diagonals
+diagonal in (-13/500, -1/40): positive t ; cubic-compatible fifth is explicitly excluded by the full monic gate
+diagonal in (14/125, 113/1000): positive t ; cubic-compatible fifth is explicitly excluded by the full monic gate
+diagonal in (231/1000, 29/125): negative t ; cubic-compatible fifth is explicitly excluded by the full monic gate
+diagonal in (2157/500, 863/200): negative t ; cubic-compatible fifth is explicitly excluded by the full monic gate

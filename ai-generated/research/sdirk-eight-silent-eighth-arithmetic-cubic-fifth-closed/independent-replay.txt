@@ -1,0 +1,2 @@
+p=1783 t=79 u=191 g=1650: 35 direct clock samples; Hilbert monic linear solve, degree-(12,12), leading coefficients 217 1013
+direct Bezout 718760a3f513d22ffbbaa92471630d613d0cdf5c6615463843986deb97e8f9cc

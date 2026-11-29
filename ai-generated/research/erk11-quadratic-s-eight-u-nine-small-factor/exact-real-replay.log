@@ -1,0 +1,26 @@
+Small cross factor: exact P200 axes for both norms and for the jointly feasible Q-contact guard.
+At r=3/4 actual projected gcd is (y-3/4)^3; finite contact leading-degree guard is gcd 1.
+ 0: unique exact clean/virtual contact in y box 21; r=[-5.607286543291 +/- 2.94e-13], y=[6.795098928068 +/- 6.99e-14].
+ 1: unique exact clean/virtual contact in y box  9; r=[-0.6035137782250 +/- 2.71e-14], y=[0.5418602253718 +/- 3.69e-14].
+ 2: unique exact clean/virtual contact in y box  8; r=[-0.2683240788683 +/- 1.81e-14], y=[0.4944408962289 +/- 2.47e-14].
+ 3: unique exact clean/virtual contact in y box  5; r=[0.1736015870323 +/- 3.41e-14], y=[0.3915792378580 +/- 1.22e-14].
+ 4: unique exact clean/virtual contact in y box  1; r=[0.2555621826165 +/- 4.38e-14], y=[0.2683113731604 +/- 1.80e-14].
+ 5: unique exact clean/virtual contact in y box 17; r=[0.3105875949065 +/- 1.75e-14], y=[1.034118366283 +/- 3.00e-13].
+ 6: unique exact clean/virtual contact in y box  0; r=[0.3367381527495 +/- 4.95e-14], y=[0.1937207486462 +/- 1.27e-14].
+ 7: unique exact clean/virtual contact in y box 15; r=[0.4781669138793 +/- 4.85e-14], y=[0.9033737512087 +/- 4.04e-14].
+ 8: unique exact clean/virtual contact in y box 13; r=[0.4835602354819 +/- 3.76e-14], y=[0.8991607537618 +/- 3.00e-14].
+ 9: unique exact clean/virtual contact in y box 20; r=[0.8668255890708 +/- 3.01e-14], y=[2.607895188612 +/- 3.55e-13].
+10: unique exact clean/virtual contact in y box 19; r=[0.8730216011703 +/- 2.05e-14], y=[2.497965895448 +/- 2.71e-13].
+11: unique exact clean/virtual contact in y box 10; r=[0.8872172866987 +/- 9.45e-15], y=[0.8389653771330 +/- 3.62e-14].
+12: unique exact clean/virtual contact in y box  7; r=[0.9105145777032 +/- 4.43e-14], y=[0.4351548429402 +/- 4.09e-14].
+13: unique exact clean/virtual contact in y box  6; r=[0.9205374910982 +/- 1.51e-14], y=[0.4236220109089 +/- 2.22e-14].
+14: unique exact clean/virtual contact in y box 18; r=[0.9250138243817 +/- 1.28e-14], y=[1.896693127037 +/- 2.21e-13].
+15: unique exact clean/virtual contact in y box 11; r=[0.9757889660415 +/- 3.99e-14], y=[0.8712242888478 +/- 2.44e-14].
+16: unique exact clean/virtual contact in y box 12; r=[1.009911171801 +/- 1.25e-13], y=[0.8981565474417 +/- 2.65e-14].
+17: unique exact clean/virtual contact in y box  3; r=[1.028815511100 +/- 3.08e-13], y=[0.3345717809151 +/- 4.08e-14].
+18: unique exact clean/virtual contact in y box 16; r=[1.077929763966 +/- 3.16e-13], y=[0.9086729481177 +/- 3.55e-14].
+19: unique exact clean/virtual contact in y box 14; r=[1.097007985540 +/- 3.17e-13], y=[0.8994399545065 +/- 3.18e-14].
+20: unique exact clean/virtual contact in y box  4; r=[1.119539598945 +/- 1.21e-13], y=[0.3618108648239 +/- 1.20e-14].
+21: unique exact clean/virtual contact in y box  2; r=[9.085223121945 +/- 4.92e-14], y=[0.3290311858375 +/- 4.36e-14].
+22 exact real contact matches; 484 other real projected pairs strictly rejected.
+The large (39,38) factor is not treated.

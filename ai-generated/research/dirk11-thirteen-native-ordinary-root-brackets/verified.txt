@@ -1,0 +1,30 @@
+J Low gates 52 sign -1
+J High gates 52 sign 1
+K Low gates 52 sign 1
+K High gates 52 sign -1
+L Low gates 52 sign -1
+L High gates 52 sign 1
+ai-generated/lean/RKCert/ReviewedNative/DIRK11RealOrdinaryBounds.lean:27:20: warning: Variable name `u` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _u
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ai-generated/lean/RKCert/ReviewedNative/DIRK11RealOrdinaryBounds.lean:28:18: warning: Variable name `z` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _z
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ai-generated/lean/RKCert/ReviewedNative/DIRK11RealOrdinaryNodes.lean:220:28: warning: Variable name `n` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _n
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'RKResearch.Certified.Graded.DualMoment11.FourSample.exists_marked_real_ordinary_source' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DualMoment11.FourSample.OrdinaryNodes.pure_nodal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

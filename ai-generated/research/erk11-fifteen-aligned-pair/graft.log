@@ -1,0 +1,1 @@
+all leaf-grown counts [1, 1, 2, 4, 9, 20, 48, 115, 286, 719] actual target counts [200, 200, 200, 486, 486, 1205] factorial normalized relative residual ['6.9152e-143', '3.1913e-143', '6.6509e-143', '3.3883e-142', '1.9871e-142', '3.1121e-141']

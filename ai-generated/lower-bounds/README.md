@@ -13,7 +13,7 @@ The table lists ERK / DIRK / strict SDIRK for each order. Rings are nonzero comm
 | 7 | 9 / 7 / 8 | 9 / 7 / 8 | 9 / 7 / 8 |
 | 8 | 11 / 8 / 10 | 11 / 8 / 10 | 11 / 8 / 10 |
 | 9 | 12 / 10 / 13 | 12 / 10 / 13 | 13 / 10 / 13 |
-| 10 | 14 / 11 / 15 | 14 / 11 / 15 | 14 / 11 / 15 |
+| 10 | 14 / 11 / 15 | 14 / 11 / 15 | **15** / 11 / 15 |
 | 11 | 17 / 13 / 18 | 17 / 13 / 18 | 17 / 13 / 18 |
 | 12 | 18 / 15 / 21 | 18 / 15 / 21 | 18 / 15 / 21 |
 | 13 | 20 / 17 / 25 | 20 / **18** / 25 | 20 / **18** / 25 |
@@ -28,6 +28,7 @@ The table lists ERK / DIRK / strict SDIRK for each order. Rings are nonzero comm
 Every real statement in the last column transfers by real-closed-field theory: for a fixed order and stage count the question is a finite rational-polynomial feasibility problem. The proof itself can still use properties of the reals. Neither real nor ordered feasibility implies an unordered characteristic-zero lower bound. The ring column uses uniform proofs and is not a claim that the stronger characteristic-zero bounds have counterexamples in positive characteristic.
 
 - [Strict SDIRK order seven over the prime field of order 19](../research/strict-sdirk7-eight-stage-face/README.md): at least nine stages there and over rings admitting a unital map to it. This does not change the universal eight-stage floor.
+- [Order-ten ERK over ordered fields](../research/erk10-real-minimum-dispatch/README.md): at least fifteen stages. The real proof is a complete case split with exact arithmetic certificates; the whole lower bound is not yet a single Lean theorem. The 15-stage real witness is certified in Lean.
 - [Order-eight ERK over arbitrary nonzero rings](../research/erk-eight-char11/README.md): eleven stages are necessary. The [paid-field proof outside characteristic 11](../research/erk-eight-finite/README.md) and the characteristic-11 proof exhaust all residue fields. Passing to a maximal quotient preserves the order equations and triangular shape. The [complete lower theorem](../research/erk8-universal-native-floor/README.md) is checked end to end in Lean/Mathlib 4.36.0, including the maximal-quotient transfer.
 - [Transfer from separated stage residuals](paid-beta/separated-pure/README.md): the ERK lower bounds at orders 17–20 in characteristic zero are 27, 28, 30, and 31. The last two also hold over every nonzero commutative ring. This does not change the ordered-field bounds and is not yet formalized in Lean.
 - [Weighted explicit stage bound](paid-beta/07-WEIGHTED-DETECTOR-STAGE-BOUND.md) and [order-eleven refinement](paid-beta/08-ORDER-ELEVEN-THRESHOLD.md): effective order \(r\ge11\) requires at least \(\lceil3r/2\rceil\) stages through the last contributing coefficient. For ordinary explicit methods this raises order 11 to 17 in all columns and the arbitrary-ring order-16 floor to 24. The [unrestricted characteristic-zero order-11 floor](../lean/evidence/erk11-native-unrestricted-floor/README.md) now has an end-to-end Lean/Mathlib 4.36.0 certificate. The arbitrary-ring transfer and order-16 sharpening are stated here as mathematical proofs.

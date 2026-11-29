@@ -1,0 +1,35 @@
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+star linearized shape-pencil entries gamma,z,s [[(7, 1, 5), (6, 1, 5), (5, 1, 5)], [(7, 1, 5), (6, 1, 5), (5, 1, 5)], [(19, 1, 13), (18, 1, 13), (17, 1, 13)]] cross-products [(11, 2, 10), (12, 2, 10), (13, 2, 10)] det (30, 3, 23)
+star fourth linear row full bidegrees [(18, 2, 13), (17, 2, 13), (16, 2, 13)]
+minor(0, 1, 2) raw (30, 3, 23) divisors (4, 2, 2, 1, 1, 1, 1, 1, 1) retained (20, 3, 17)
+minor(0, 1, 3) raw (29, 4, 23) divisors (4, 1, 1, 1, 1, 0, 0, 1) retained (22, 4, 20)
+minor(0, 1, 4) raw (22, 2, 22) divisors (3, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1) retained (19, 2, 17)
+minor(0, 2, 4) raw (34, 2, 30) divisors (6, 3, 3, 1, 1, 0, 0, 1, 0, 1, 1, 1, 0, 0, 1) retained (25, 2, 17)
+minor(1, 2, 4) raw (34, 2, 30) divisors (6, 3, 3, 0, 0, 1, 1, 0, 1, 1, 1, 1, 0, 0, 1) retained (25, 2, 17)
+4x4 direct split-column sum raw (68, 0, 58) divisors (18, 8, 8, 2, 2, 1, 1, 2, 1, 3, 3, 3, 1, 1, 3, 0, 2) retained (31, 0, 15)
+3x3 coefficient determinant raw (63, 0, 36) divisors (5, 3, 3, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 1, 0, 2) retained (44, 0, 21)
+flat coefficient ((0, 1, 3), 4) raw (14, 0, 0) divisors (1,) retained (13, 0, 0)
+flat coefficient ((0, 1, 2), 0) raw (20, 0, 17) divisors (7, 3, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 1) retained (9, 0, 3)
+flat coefficient ((0, 1, 2), 3) raw (14, 0, 2) divisors () retained (14, 0, 2)
+flat ratio source: fixed (3,2) Sylvester gamma degree 60; independent gamma polynomial degree 13
+rank-zero factor 0 increasing integer coefficients [17, -825, 20170, -320520, 3616560, -30205800, 190510800, -912794400, 3303417600, -8812944000, 16130016000, -16595712000, 4741632000]
+  exact quartic-head / fifth-slope / fifth-discrepancy-slope zeros (False, True, True) fourth polynomial degree 11
+rank-zero factor 1 increasing integer coefficients [-7066, 3628485, -324201870, 11820557415, -210938582520, 1903133680200, -7555368571200, -1420892247600, 114343443244800, -366454531296000, 464608472832000, -250673784480000, 47409207552000]
+  exact quartic-head / fifth-slope / fifth-discrepancy-slope zeros (True, False, False) fourth polynomial degree 11
+Exact small/large split verified; small projection is gamma^10*G0^3*K275 (degree 321)
+A(s0) mod G0 zero? True
+raw monic minors (g,s,z)=(38,38,1),(49,46,2); no source deflations
+remaining component: full primary degree 990 companion padded 4136 pair-count upper 237
+with the raw original terminal (3,4)-minor companion joint degree 135
+full degree-twelve exceptional diagonal has no overlap with the joint large-component projection
+regular 1129 degree 275 274 gcd 0
+regularity 1129 203 238 regular LC 395 837 digest 0db32ff691930cd2afba03c6092eb95e8905ed529b78749a13273d3245dcd25b
+G0 exceptional 1129 degree 12 11 gcd 0
+regularity 1129 203 238 G0 exceptional LC 221 483 digest 1ec84bff022d83a1335eebf6b5597d3037624aed8745c13b6e0a5b1936f3ad7e
+remaining component: full primary degree 990 companion padded 4136 pair-count upper 237
+with the raw original terminal (3,4)-minor companion joint degree 135
+full degree-twelve exceptional diagonal has no overlap with the joint large-component projection
+regular 1783 degree 275 274 gcd 0
+regularity 1783 79 191 regular LC 1341 785 digest ae6ade7e5bc64936faec61a4bd901cb80edc05cd8d384511ee102f348a2ccd9e
+G0 exceptional 1783 degree 12 11 gcd 0
+regularity 1783 79 191 G0 exceptional LC 252 1605 digest 4a1133a71decf0b8917df7fcc74e2a7ca836cb1f1f1f4e8d00cd5c49ea3fbffc

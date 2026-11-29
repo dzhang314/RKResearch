@@ -1,0 +1,5 @@
+remaining component full primary 990 raw monic common degree 237
+with original raw pair, joint degree 135 G0 overlap 0
+direct monic moments 1783 regular (275, 1341) (274, 785) digest ae6ade7e5bc64936faec61a4bd901cb80edc05cd8d384511ee102f348a2ccd9e
+direct monic moments 1783 exceptional (12, 252) (11, 1605) digest 4a1133a71decf0b8917df7fcc74e2a7ca836cb1f1f1f4e8d00cd5c49ea3fbffc
+52 diagonals x 50 physical fourth clocks, with held-out evaluations; inverse Hilbert operator verified on all 16 entries.

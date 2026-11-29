@@ -1,0 +1,20 @@
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+star linearized shape-pencil entries gamma,z,s [[(7, 1, 5), (6, 1, 5), (5, 1, 5)], [(7, 1, 5), (6, 1, 5), (5, 1, 5)], [(19, 1, 13), (18, 1, 13), (17, 1, 13)]] cross-products [(11, 2, 10), (12, 2, 10), (13, 2, 10)] det (30, 3, 23)
+star fourth linear row full bidegrees [(18, 2, 13), (17, 2, 13), (16, 2, 13)]
+minor(0, 1, 2) raw (30, 3, 23) divisors (4, 2, 2, 1, 1, 1, 1, 1, 1) retained (20, 3, 17)
+minor(0, 1, 3) raw (29, 4, 23) divisors (4, 1, 1, 1, 1, 0, 0, 1) retained (22, 4, 20)
+minor(0, 1, 4) raw (22, 2, 22) divisors (3, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1) retained (19, 2, 17)
+minor(0, 2, 4) raw (34, 2, 30) divisors (6, 3, 3, 1, 1, 0, 0, 1, 0, 1, 1, 1, 0, 0, 1) retained (25, 2, 17)
+minor(1, 2, 4) raw (34, 2, 30) divisors (6, 3, 3, 0, 0, 1, 1, 0, 1, 1, 1, 1, 0, 0, 1) retained (25, 2, 17)
+4x4 direct split-column sum raw (68, 0, 58) divisors (18, 8, 8, 2, 2, 1, 1, 2, 1, 3, 3, 3, 1, 1, 3, 0, 2) retained (31, 0, 15)
+3x3 coefficient determinant raw (63, 0, 36) divisors (5, 3, 3, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 1, 0, 2) retained (44, 0, 21)
+flat coefficient ((0, 1, 3), 4) raw (14, 0, 0) divisors (1,) retained (13, 0, 0)
+flat coefficient ((0, 1, 2), 0) raw (20, 0, 17) divisors (7, 3, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 1) retained (9, 0, 3)
+flat coefficient ((0, 1, 2), 3) raw (14, 0, 2) divisors () retained (14, 0, 2)
+flat ratio source: fixed (3,2) Sylvester gamma degree 60; independent gamma polynomial degree 13
+gate g=2 1129 203 238 degrees / LC (15, 418) (21, 91) digest e895849f9cf05c3c6c0fbc0829b0f79ba605f0e8da8b7306ca53360a05c1dbc0
+gate s=4 1129 203 238 degrees / LC (31, 1019) (44, 278) digest 015d1a0ff4976a5eebfb63f6d8484376cb648d86fdfc79ccb3389339020831cd
+gate flat 1129 203 238 degrees / LC (13, 16) (60, 488) digest a5caef23efa2c152519977e6782ed6e1f56538e988b317cfb71afbeb73484de6
+gate g=2 1783 79 191 degrees / LC (15, 482) (21, 1177) digest d238d54329e6e978410a3e2e7caec52bae27ac10883e79738fa5228c0d53b732
+gate s=4 1783 79 191 degrees / LC (31, 126) (44, 661) digest caaabeac68f7e010cbe40ca672fe4647bdd50e25fec26bbb5866448c7da35e8f
+gate flat 1783 79 191 degrees / LC (13, 169) (60, 1132) digest e7ade020fd7f794a5f92197df11d35e1b248cf83933a8dc16bf8efa224095b0a

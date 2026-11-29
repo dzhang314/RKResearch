@@ -1,0 +1,4 @@
+1783 g=2 degrees and LC (15, 482) (21, 1177) digest d238d54329e6e978410a3e2e7caec52bae27ac10883e79738fa5228c0d53b732
+1783 s=4 degrees and LC (31, 126) (44, 661) digest caaabeac68f7e010cbe40ca672fe4647bdd50e25fec26bbb5866448c7da35e8f
+1783 flat degrees and LC (13, 169) (60, 1132) digest e7ade020fd7f794a5f92197df11d35e1b248cf83933a8dc16bf8efa224095b0a
+Original scalar six-stage pencil, signed-fifth interpolation and three projectors all agree. Slice panels: 25 fourth clocks, 48 diagonals; nonflat panel: 18 diagonals x 7 pegs, each with held-out values.

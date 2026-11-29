@@ -1,0 +1,21 @@
+Both exact zero-trace projection axes have one degree-89 factor after the listed boundary factors.
+Direct r=3/4 and r=3/2 specializations: (y-3/4)^5 and 1.
+Real width 0: unique jointly finite D=0 match in isolated y box 17.
+Real width 1: unique jointly finite D=0 match in isolated y box 10.
+Real width 2: unique jointly finite D=0 match in isolated y box 7.
+Real width 3: unique jointly finite D=0 match in isolated y box 16.
+Real width 4: unique jointly finite D=0 match in isolated y box 6.
+Real width 5: unique jointly finite D=0 match in isolated y box 5.
+Real width 6: unique jointly finite D=0 match in isolated y box 14.
+Real width 7: unique jointly finite D=0 match in isolated y box 12.
+Real width 8: unique jointly finite D=0 match in isolated y box 8.
+Real width 9: unique jointly finite D=0 match in isolated y box 13.
+Real width 10: unique jointly finite D=0 match in isolated y box 4.
+Real width 11: unique jointly finite D=0 match in isolated y box 11.
+Real width 12: unique jointly finite D=0 match in isolated y box 3.
+Real width 13: unique jointly finite D=0 match in isolated y box 15.
+Real width 14: unique jointly finite D=0 match in isolated y box 9.
+Real width 15: unique jointly finite D=0 match in isolated y box 1.
+Real width 16: unique jointly finite D=0 match in isolated y box 2.
+17 exact D=0 matches; all other 289 real pairs strictly rejected.
+Elapsed 53.8 s; peak 55960 KiB.

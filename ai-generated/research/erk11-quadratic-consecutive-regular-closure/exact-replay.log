@@ -1,0 +1,67 @@
+r square resultant: degree upper 5006 bits bound 20546
+exact degree 3902 height bits 13135 primes 337
+r ratio resultant: degree upper 2670 bits bound 11011
+exact degree 2070 height bits 7123 primes 181
+y square resultant: degree upper 5006 bits bound 20301
+exact degree 3902 height bits 12611 primes 333
+y ratio resultant: degree upper 2670 bits bound 10770
+exact degree 2070 height bits 6833 primes 177
+Standalone model build wall 148.06683808099842 peak parent KiB 182656
+Bivariate model primitive integer coefficients exactly match those used for the independently reconstructed CRT receipts.
+GCD wall 5.432926833000238 peak parent KiB 206864
+Both exact projection gcds degree 1092, with extra y factor degree 22 retained.
+Direct r=3/4 common fibre is (y-3/4)^8.
+Five exact r factors paid by independent finite guard projections (40/70/92/89/99).
+415 disjoint complex y boxes; 57 real candidates after the forbidden y=0,1.
+width 40:0: unique jointly finite guard slope_zero, matched y box 26.
+width 40:1: unique jointly finite guard slope_zero, matched y box 28.
+width 40:2: unique jointly finite guard slope_zero, matched y box 27.
+width 40:3: unique jointly finite guard slope_zero, matched y box 25.
+width 70:0: unique jointly finite guard s_zero, matched y box 67.
+width 70:1: unique jointly finite guard s_zero, matched y box 70.
+width 70:2: unique jointly finite guard s_zero, matched y box 68.
+width 70:3: unique jointly finite guard s_zero, matched y box 69.
+width 70:4: unique jointly finite guard s_zero, matched y box 71.
+width 70:5: unique jointly finite guard s_zero, matched y box 72.
+width 70:6: unique jointly finite guard s_zero, matched y box 65.
+width 70:7: unique jointly finite guard s_zero, matched y box 66.
+width 92:0: unique jointly finite guard s_repeats_r, matched y box 227.
+width 92:1: unique jointly finite guard s_repeats_r, matched y box 226.
+width 92:2: unique jointly finite guard s_repeats_r, matched y box 232.
+width 92:3: unique jointly finite guard s_repeats_r, matched y box 228.
+width 92:4: unique jointly finite guard s_repeats_r, matched y box 229.
+width 92:5: unique jointly finite guard s_repeats_r, matched y box 230.
+width 92:6: unique jointly finite guard s_repeats_r, matched y box 231.
+width 92:7: unique jointly finite guard s_repeats_r, matched y box 233.
+width 92:8: unique jointly finite guard s_repeats_r, matched y box 225.
+width 92:9: unique jointly finite guard s_repeats_r, matched y box 224.
+width 89:0: unique jointly finite guard ordinary_pivot, matched y box 151.
+width 89:1: unique jointly finite guard ordinary_pivot, matched y box 144.
+width 89:2: unique jointly finite guard ordinary_pivot, matched y box 141.
+width 89:3: unique jointly finite guard ordinary_pivot, matched y box 150.
+width 89:4: unique jointly finite guard ordinary_pivot, matched y box 140.
+width 89:5: unique jointly finite guard ordinary_pivot, matched y box 139.
+width 89:6: unique jointly finite guard ordinary_pivot, matched y box 148.
+width 89:7: unique jointly finite guard ordinary_pivot, matched y box 146.
+width 89:8: unique jointly finite guard ordinary_pivot, matched y box 142.
+width 89:9: unique jointly finite guard ordinary_pivot, matched y box 147.
+width 89:10: unique jointly finite guard ordinary_pivot, matched y box 138.
+width 89:11: unique jointly finite guard ordinary_pivot, matched y box 145.
+width 89:12: unique jointly finite guard ordinary_pivot, matched y box 137.
+width 89:13: unique jointly finite guard ordinary_pivot, matched y box 149.
+width 89:14: unique jointly finite guard ordinary_pivot, matched y box 143.
+width 89:15: unique jointly finite guard ordinary_pivot, matched y box 135.
+width 89:16: unique jointly finite guard ordinary_pivot, matched y box 136.
+width 99:0: unique jointly finite guard ordinary_pivot, matched y box 320.
+width 99:1: unique jointly finite guard ordinary_pivot, matched y box 322.
+width 99:2: unique jointly finite guard ordinary_pivot, matched y box 324.
+width 99:3: unique jointly finite guard ordinary_pivot, matched y box 323.
+width 99:4: unique jointly finite guard ordinary_pivot, matched y box 319.
+width 99:5: unique jointly finite guard ordinary_pivot, matched y box 318.
+width 99:6: unique jointly finite guard ordinary_pivot, matched y box 326.
+width 99:7: unique jointly finite guard ordinary_pivot, matched y box 321.
+width 99:8: unique jointly finite guard ordinary_pivot, matched y box 325.
+width 99:9: unique jointly finite guard ordinary_pivot, matched y box 317.
+width 99:10: unique jointly finite guard ordinary_pivot, matched y box 316.
+Every one of 50 candidate real widths is exactly forbidden; all 2800 other real width pairs strictly rejected.
+Guard and box audit wall 14.905866960001731 total 162.97270744499838 peak parent KiB 208988

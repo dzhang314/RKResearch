@@ -1,0 +1,23 @@
+Adjacent r=6,s=7: exact earliest degree-13/24 pair has gcd 1.
+Without adjacency: exact degrees 24,30,25 with squarefree gcd degree 20, coprime to all listed boundary guards.
+Real width 0, order -1: affine +
+Real width 0, order +1: ratio -
+Real width 1, order -1: ratio +
+Real width 1, order +1: affine -
+Real width 2, order -1: inertia 3
+Real width 2, order +1: affine -
+Real width 3, order -1: inertia 0
+Real width 3, order +1: affine -
+Real width 4, order -1: affine +
+Real width 4, order +1: ratio +
+Real width 5, order -1: ratio -
+Real width 5, order +1: affine +
+Real width 6, order -1: inertia 3
+Real width 6, order +1: affine +
+Real width 7, order -1: affine +
+Real width 7, order +1: inertia 0
+Real width 8, order -1: inertia 0
+Real width 8, order +1: affine -
+Real width 9, order -1: ratio -
+Real width 9, order +1: affine +
+All 20 ordered boxes are excluded (10 affine, 5 ratio, 5 inertia).

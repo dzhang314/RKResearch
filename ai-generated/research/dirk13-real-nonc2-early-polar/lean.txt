@@ -1,0 +1,12 @@
+Lean 4.34.1
+'RKCert.DIRK13EarlyPolar.load' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.DIRK13EarlyPolar.vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean 4.35.0
+'RKCert.DIRK13EarlyPolar.load' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.DIRK13EarlyPolar.vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean 4.36.0
+'RKCert.DIRK13EarlyPolar.load' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.DIRK13EarlyPolar.vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean 4.37.0-rc1
+'RKCert.DIRK13EarlyPolar.load' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.DIRK13EarlyPolar.vanish' depends on axioms: [propext, Classical.choice, Quot.sound]

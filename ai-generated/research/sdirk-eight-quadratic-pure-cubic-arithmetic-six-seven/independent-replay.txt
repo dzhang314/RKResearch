@@ -1,0 +1,20 @@
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+universal degrees y,s,t [('M', (3, 7, 7)), ('U', (4, 9, 13)), ('P2', (2, 4, 3)), ('Pa', (1, 1, 4))]
+complete exact CRT 11 16 grade bound 750 height 3441 primes 59
+complete exact CRT 11 33 grade bound 1155 height 6083 primes 104
+original arithmetic projections degrees, orientation-consistent gcd and exact irreducible components 734 1115 666 [(6, 4), (12, 4), (22, 2), (32, 1), (64, 1), (454, 1)]
+characteristic-zero coefficient digest Q-real 4139f79f3e8934039079a90901bbd4e1c5411fb0aa0649e8244d7861077be799
+characteristic-zero coefficient digest Q-radical a34c0a87b7fd31ab47495a15c91ecd91591077906aea7ea0ac9e0c944fb726d4
+characteristic-zero coefficient digest B-real a294568c027258104450fdd6a19e810733e8e3b9279354e15cac79a88d389fb6
+characteristic-zero coefficient digest B-radical 108e843e7677c1ca9ba09da3889d840b9e087ece8e4c3f99cddb18c18e0860e5
+characteristic-zero coefficient digest gcd 54b6df0ba9e7a716e5a7bfb820a4a210964a082b3960ae81575fdb577488e2af
+independent raw physical three-plane grid 3001 952 full projected degree 734 matches original CRT
+independent raw physical three-plane grid 3001 952 full projected degree 1115 matches original CRT
+independent raw physical three-plane grid 3001 2049 full projected degree 734 matches original CRT
+independent raw physical three-plane grid 3001 2049 full projected degree 1115 matches original CRT
+all ordinary arithmetic embeddings 3001 32 factor count 7 degree-weight 32 geometric candidate representatives 7
+all ordinary arithmetic embeddings 3001 64 factor count 18 degree-weight 64 geometric candidate representatives 18
+all ordinary arithmetic embeddings 3001 454 factor count 15 degree-weight 454 geometric candidate representatives 15
+all ordinary arithmetic embeddings 3001 22 factor count 8 degree-weight 22 geometric candidate representatives 0
+all ordinary arithmetic embeddings 3001 6 factor count 3 degree-weight 6 geometric candidate representatives 6
+all ordinary arithmetic embeddings 3001 12 factor count 6 degree-weight 12 geometric candidate representatives 12

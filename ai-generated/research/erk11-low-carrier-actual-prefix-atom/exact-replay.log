@@ -1,0 +1,7 @@
+Exact r projection: degree 1200, factors 8^6, 8^24, 24^2, 72^2, 768.
+Literal prefix atom: mod-23 norm degree 1104; nonzero remainder degree 767 after retaining the full degree-768 factor and live R4 guard.
+Internal-clock guard keep LW live: norm 912, nonzero remainder 766.
+Internal-clock guard clean hull: norm 6504, nonzero remainder 767.
+Internal-clock guard known row-12 carrier clock: norm 1008, nonzero remainder 767.
+Internal-clock guard virtual roots: norm 1896, nonzero remainder 767.
+All remaining all-active quadratic five-carrier widths are excluded.

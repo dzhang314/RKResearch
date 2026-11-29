@@ -1,0 +1,34 @@
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+original fourth-hole: full 3 by 3 tap resultant is a unit in K[s]/H4; nonzero exact norm, coefficient count 1
+sources star 0 head,divided true nonhole fifth pair (0, 2, 2) (2, 4, 6) (2, 4, 6)
+original fifth-hole projections both degree 22; exact monic gamma gcd is g^2
+regular head original plane and finite gamma grades (0, 9, 24) 66 paid diagonal factors (label,degree,exponent) [('g', 1, 8), ('affine slope', 2, 5), ('Q(x)', 2, 1)] repetition removal 15 retained 31
+complete norm-product CRT Bezout star 0 1129 degrees/LC [(31, 1), (30, 7), (29, 999), (30, 825)] digest 67f0fb96d18f6ded09e864ae953b16467674e55cf7aeb1ab150d483c21d3d2a0
+ALL front/Gauss/root fibers star 0 split place 1129 406 273 gamma factors 6 split (s,y) representatives 11 weighted head triples 46 regular determinant fits 44 complete terminal checks 176
+original fourth-hole: full 3 by 3 tap resultant is a unit in K[s]/H4; nonzero exact norm, coefficient count 2
+sources star 1 head,divided true nonhole fifth pair (0, 2, 2) (2, 4, 6) (2, 4, 6)
+original fifth-hole projections both degree 22; exact monic gamma gcd is g^2
+regular head original plane and finite gamma grades (0, 9, 24) 66 paid diagonal factors (label,degree,exponent) [('g', 1, 8), ('affine slope', 2, 5), ('x-r', 1, 1), ('Q(x)', 1, 1)] repetition removal 15 retained 31
+complete norm-product CRT Bezout star 1 1129 degrees/LC [(31, 1), (30, 396), (29, 60), (30, 992)] digest 26791e6f68e0953359d928de7000cc3b127fca74d7d61cce91d69667f1a44b37
+ALL front/Gauss/root fibers star 1 split place 1129 406 273 gamma factors 8 split (s,y) representatives 13 weighted head triples 46 regular determinant fits 52 complete terminal checks 208
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+original fourth-hole: full 3 by 3 tap resultant is a unit in K[s]/H4; nonzero exact norm, coefficient count 2
+sources arithmetic 0 head,divided true nonhole fifth pair (0, 2, 2) (2, 4, 6) (2, 4, 6)
+original fifth-hole projections both degree 22; exact monic gamma gcd is g^2
+regular head original plane and finite gamma grades (0, 11, 24) 70 paid diagonal factors (label,degree,exponent) [('g', 1, 8), ('affine slope', 2, 7), ('second common factor', 2, 1)] repetition removal 10 retained 36
+complete norm-product CRT Bezout arithmetic 0 1129 degrees/LC [(36, 1), (35, 843), (34, 1104), (35, 746)] digest f2c85c54e522ff4acf5956fb0dab29879d37f0ce19cb13e3a7255d1675e7d070
+ALL front/Gauss/root fibers arithmetic 0 split place 1129 406 273 gamma factors 5 split (s,y) representatives 8 weighted head triples 46 regular determinant fits 32 complete terminal checks 128
+original fourth-hole: full 3 by 3 tap resultant is a unit in K[s]/H4; nonzero exact norm, coefficient count 4
+sources arithmetic 1 head,divided true nonhole fifth pair (0, 2, 2) (2, 4, 6) (2, 4, 6)
+original fifth-hole projections both degree 22; exact monic gamma gcd is g^2
+regular head original plane and finite gamma grades (0, 11, 24) 70 paid diagonal factors (label,degree,exponent) [('g', 1, 8), ('affine slope', 2, 7), ('second common factor', 2, 1)] repetition removal 10 retained 36
+complete norm-product CRT Bezout arithmetic 1 1129 degrees/LC [(36, 1), (35, 755), (34, 395), (35, 1121)] digest cb76a84346a50ca349684a340579d352c50a68c75f63a7b15087b3cf3a944250
+ALL front/Gauss/root fibers arithmetic 1 split place 1129 406 273 gamma factors 10 split (s,y) representatives 14 weighted head triples 46 regular determinant fits 56 complete terminal checks 224
+complete norm-product CRT Bezout star 0 719 degrees/LC [(31, 1), (30, 676), (29, 560), (30, 314)] digest ff42060833720652aa525457319ef7496351b97e2ca2527fa5b2cb5c3afb51b7
+ALL front/Gauss/root fibers star 0 split place 719 395 206 gamma factors 7 split (s,y) representatives 10 weighted head triples 46 regular determinant fits 40 complete terminal checks 160
+complete norm-product CRT Bezout star 1 719 degrees/LC [(31, 1), (30, 218), (29, 457), (30, 364)] digest 7058181d261bb4af491dc826b2d9987a38773a0768b433da016041cd79c53ab3
+ALL front/Gauss/root fibers star 1 split place 719 395 206 gamma factors 14 split (s,y) representatives 24 weighted head triples 46 regular determinant fits 96 complete terminal checks 384
+complete norm-product CRT Bezout arithmetic 0 719 degrees/LC [(36, 1), (35, 481), (34, 332), (35, 376)] digest 6eddc78083d7610fc7f141151e3912718ebc0fd1cd525f790fe997f624ee6627
+ALL front/Gauss/root fibers arithmetic 0 split place 719 395 206 gamma factors 7 split (s,y) representatives 10 weighted head triples 46 regular determinant fits 40 complete terminal checks 160
+complete norm-product CRT Bezout arithmetic 1 719 degrees/LC [(36, 1), (35, 134), (34, 457), (35, 120)] digest e0bbb836f23f11b0315739aa6f1405962498558c8d4bdbfa3ddb0d1b3a132f79
+ALL front/Gauss/root fibers arithmetic 1 split place 719 395 206 gamma factors 5 split (s,y) representatives 7 weighted head triples 46 regular determinant fits 28 complete terminal checks 112

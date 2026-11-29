@@ -1,0 +1,8 @@
+independent raw trial-amplitude full regular input star 0 719 diagonal degree 31
+ALL front/Gauss/root fibers star 0 split place 719 395 206 gamma factors 7 split (s,y) representatives 10 weighted head triples 46 regular determinant fits 40 complete terminal checks 160
+independent raw trial-amplitude full regular input star 1 719 diagonal degree 31
+ALL front/Gauss/root fibers star 1 split place 719 395 206 gamma factors 14 split (s,y) representatives 24 weighted head triples 46 regular determinant fits 96 complete terminal checks 384
+independent raw trial-amplitude full regular input arithmetic 0 719 diagonal degree 36
+ALL front/Gauss/root fibers arithmetic 0 split place 719 395 206 gamma factors 7 split (s,y) representatives 10 weighted head triples 46 regular determinant fits 40 complete terminal checks 160
+independent raw trial-amplitude full regular input arithmetic 1 719 diagonal degree 36
+ALL front/Gauss/root fibers arithmetic 1 split place 719 395 206 gamma factors 5 split (s,y) representatives 7 weighted head triples 46 regular determinant fits 28 complete terminal checks 112

@@ -1,0 +1,6 @@
+Lean 4.36.0 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9; Mathlib 4.36.0 fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+PASS DIRK11IntegerTrace  SHA-256 43f3c896ad978e3a6348745832229cd20f6d343ec5bd450cac1ebb51ad62a0da
+PASS DIRK11RealContactSigns  SHA-256 1f0fef05c2b41194a3a92989791cc1e107fefeb0eaa3a410d72a11848ae6e730
+PASS DIRK11OldGhostSurplus  SHA-256 ec4cbec224781f5c85127f2dcf9553b01e622a5479c39be83da6ab7e60befaa7
+Generated source reproduced byte-for-byte; 495 gated real operations, 990 conditional integer enclosure certificates.
+Printed theorems depend only on subsets of [propext, Classical.choice, Quot.sound].

@@ -1,0 +1,22 @@
+ReviewedEndpoint.lean:33:0: warning: automatically included section variable(s) unused in theorem `ERKEndpoint.Reviewed.profile_eq`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ReviewedEndpoint.lean:94:15: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ReviewedEndpoint.lean:94:19: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ReviewedEndpoint.lean:99:15: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ReviewedEndpoint.lean:94:19: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ReviewedEndpoint.lean:99:15: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ERKEndpoint.Reviewed.hasOrder_of_shifted_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+Exact r projection: degree 1200, factors 8^6, 8^24, 24^2, 72^2, 768.
+mod 23 exact norm degree 1080, remainder degree 766 (nonzero).
+mod 23 exact norm degree 1152, remainder degree 767 (nonzero).
+Both independent individual prefix gates reject the guarded degree-768 factor.

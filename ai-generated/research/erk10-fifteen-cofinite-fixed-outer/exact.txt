@@ -1,0 +1,18 @@
+bidegrees (t,R): F (2, 3) first row [(3, 3), (3, 3), (3, 3)] second row [(3, 2), (3, 2), (3, 2)] Cramer [(6, 5), (6, 5), (6, 5)] radicand (12, 10)
+disc degree (8, 0) leading degree (2, 0) outer branch base exclusion incl infinity <= 11 radicand norm degree <= 56
+total candidate t-sites <= 67 smooth projective curve genus <= 357
+primitive norm degree 56
+norm square-free support 29 finite union 37 genus upper 198
+outer discriminant squarefree 8 coprime to lc 0 full degree at infinity 8
+norm valuations (k,degree,disc overlap, lc overlap) [(1, 26, 0, 0), (6, 1, 0, 0), (12, 2, 0, 2)]
+exceptional factor degree/norm multiplicity/pr(h) common valuation 1 6 2
+exceptional factor degree/norm multiplicity/pr(h) common valuation 2 12 8
+finite roots above cubic lc, gcd of resultant with lc 0 remainder degrees [1, 1]
+top t homogeneous F/H resultant True
+fixed c,d geometry: outer genus7, quadratic branch52, total genus39
+clock pole budgets (a,b); f; g; h; R; constants [112, 12, 8, 8, 8, 0] multidegree totals [508, 256, 249, 238, 249, 804]
+physical support 66004 bush 140 all boundary points 66712 effective good-prime threshold 90128
+absolute bound p >= 2^108453 geometric size exponent 44080 physical bits 64373
+test prime 167 geometry True physical True
+test prime 90149 geometry True physical True
+test prime 1000003 geometry True physical True

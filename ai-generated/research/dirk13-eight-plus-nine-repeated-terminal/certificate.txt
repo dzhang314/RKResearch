@@ -1,0 +1,4 @@
+m=2: mandatory third regular time and slope, including zero linear pivot; fourth regular eliminant is a nonzero multiple of Y³(Y−x3)².
+m=3: on nonmonomial chart, two required zero entries force k=1 or conic H=0. Conic endpoint equations force [d(k−1)]^6=0. At k=1 a vanishing entry forces u=0.
+m=4: signed K,L1,L2 eliminants imply two small simultaneous parameter polynomials; every possible ideal contains [(k−1)(d(k²+4k+1)−1)]³. Both factors are forbidden for the distinct fourth clock, including the exceptional slope case.
+Monomial restart: all three rational 3×3 Jacobi Grams for X(1−X)^j, j=2,3,4, are nonsingular.

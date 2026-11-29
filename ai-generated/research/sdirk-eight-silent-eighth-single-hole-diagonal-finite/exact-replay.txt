@@ -1,0 +1,10 @@
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+star exact parents (gamma,s,y,R): (9, 3, 0, 3) (9, 3, 0, 3) (20, 4, 0, 6) (30, 8, 0, 10) (4, 2, 2, 0)
+star source outer (g,s) degree caps: [(96, 30), (153, 54)] diagonal degree <= 9774
+star (193, 167, 88, 1) leading 26 188 resultant 79 Bezout digest b7d1ae168ebdbc40c1c2c566895ec06ce7408d1836ab16ca1d09b9b1ad22a39a
+star (1201, 168, 566, 1) leading 1002 955 resultant 1080 Bezout digest 1510acee1ac8ac203da7304aa3dcd0c57d3de4d318299b7232e2d10a95c332bd
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+arithmetic exact parents (gamma,s,y,R): (9, 2, 2, 3) (9, 2, 2, 3) (20, 4, 0, 6) (30, 6, 2, 10) (4, 2, 2, 0)
+arithmetic source outer (g,s) degree caps: [(240, 66), (410, 118)] diagonal degree <= 55380
+arithmetic (193, 167, 88, 1) leading 48 153 resultant 135 Bezout digest 8ff5c50b81bcb41c34c8cdcf9cfc6e83515ca08d4ca179895af19c2cabfe09dc
+arithmetic (1201, 168, 566, 1) leading 548 243 resultant 19 Bezout digest fc08844ff73ad9d1f200d3a17ea8693b41984c11163125aa5c525f0c3311076d

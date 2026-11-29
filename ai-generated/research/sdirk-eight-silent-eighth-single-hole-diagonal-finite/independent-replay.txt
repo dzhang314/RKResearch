@@ -1,0 +1,2 @@
+star direct fifth taps + signed monic law at p=1201,g=1; samples 56 1 12 degrees (30, 54) resultant 1080 digest 1510acee1ac8ac203da7304aa3dcd0c57d3de4d318299b7232e2d10a95c332bd
+arithmetic direct fifth taps + signed monic law at p=1201,g=1; samples 120 28 12 degrees (66, 118) resultant 19 digest fc08844ff73ad9d1f200d3a17ea8693b41984c11163125aa5c525f0c3311076d

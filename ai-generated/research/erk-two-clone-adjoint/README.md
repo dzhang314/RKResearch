@@ -1,0 +1,5 @@
+# Native reusable clone range and two-clone adjoint routing
+
+`CloneAdjoint.lean` imports only stock `Init`. `cloneRange` proves that stage products agree through size p and on all nonunaries through p+1 when their primitive values agree on every child of size <p. It derives the nonunary size bound for arbitrary lists of children with positive vertex counts, not a preclassified case list, and applies to any real rooted-tree child listing. Separate ring lemmas prove the one-clone unary correction, the two-clone adjoint routing on an arbitrary test column, and its final mixed-leaf coefficient. The [actual 14/15/16 tableau](../erk11-fifteen-aligned-pair/README.md) establishes the required primitive equalities for its particular rows; this small packet does not claim a native verification of all its 2,777 actual conditions.
+
+Run `lean CloneAdjoint.lean`, then `sha256sum -c manifest.sha256`. The native replays on stock versions 4.34.1, 4.35.0, 4.36.0, and 4.37.0-rc1 are included; their `#print axioms` output names only ordinary built-in Lean axioms.

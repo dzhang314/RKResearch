@@ -1,0 +1,4 @@
+'ERKCloneAdjoint.cloneRange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ERKCloneAdjoint.oneUnary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ERKCloneAdjoint.twoCloneAdjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ERKCloneAdjoint.twoClockLeaf' depends on axioms: [propext, Classical.choice, Quot.sound]

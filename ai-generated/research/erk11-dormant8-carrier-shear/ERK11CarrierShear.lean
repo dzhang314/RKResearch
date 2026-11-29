@@ -116,6 +116,18 @@ theorem collapseOutput {R : Type} [CommRing R]
     (b early late rest : R) :
     rest-(rest+(-b)*early+b*late)=-b*(late-early) := by grind
 
+/-- At the first possibly nonflat square the output discrepancy is linear
+    in the shear even though the coordinatewise residual is quadratic. -/
+theorem firstChangedSquare {R : Type} [CommRing R] (t ti b x y : R)
+    (hu : t*ti=1) :
+    (b*ti)*(shear t x y ^ 2-shear t (x^2) (y^2))=b*(t-1)*(y-x)^2 := by
+  have h : shear t x y^2-shear t (x^2) (y^2)=t*(t-1)*(y-x)^2 := by
+    unfold shear
+    grind
+  calc
+    _ = b*(t*ti)*(t-1)*(y-x)^2 := by rw [h]; grind
+    _ = _ := by rw [hu]; grind
+
 end RKResearch.ERK11CarrierShear
 #print axioms RKResearch.ERK11CarrierShear.shearMulResidual
 #print axioms RKResearch.ERK11CarrierShear.gradedProductShear
@@ -125,3 +137,4 @@ end RKResearch.ERK11CarrierShear
 #print axioms RKResearch.ERK11CarrierShear.cubicFromTwoReads
 #print axioms RKResearch.ERK11CarrierShear.carrierTwoHop
 #print axioms RKResearch.ERK11CarrierShear.collapseOutput
+#print axioms RKResearch.ERK11CarrierShear.firstChangedSquare

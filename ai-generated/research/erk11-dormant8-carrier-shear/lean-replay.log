@@ -7,6 +7,7 @@ Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd
 'RKResearch.ERK11CarrierShear.cubicFromTwoReads' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RKResearch.ERK11CarrierShear.carrierTwoHop' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RKResearch.ERK11CarrierShear.collapseOutput' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.ERK11CarrierShear.firstChangedSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
 Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
 'RKResearch.ERK11CarrierShear.shearMulResidual' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RKResearch.ERK11CarrierShear.gradedProductShear' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -16,6 +17,7 @@ Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d
 'RKResearch.ERK11CarrierShear.cubicFromTwoReads' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RKResearch.ERK11CarrierShear.carrierTwoHop' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RKResearch.ERK11CarrierShear.collapseOutput' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.ERK11CarrierShear.firstChangedSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
 'RKResearch.ERK11CarrierShear.shearMulResidual' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RKResearch.ERK11CarrierShear.gradedProductShear' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -25,6 +27,7 @@ Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246c
 'RKResearch.ERK11CarrierShear.cubicFromTwoReads' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RKResearch.ERK11CarrierShear.carrierTwoHop' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RKResearch.ERK11CarrierShear.collapseOutput' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.ERK11CarrierShear.firstChangedSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
 Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
 'RKResearch.ERK11CarrierShear.shearMulResidual' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RKResearch.ERK11CarrierShear.gradedProductShear' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -34,3 +37,4 @@ Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d
 'RKResearch.ERK11CarrierShear.cubicFromTwoReads' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RKResearch.ERK11CarrierShear.carrierTwoHop' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RKResearch.ERK11CarrierShear.collapseOutput' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.ERK11CarrierShear.firstChangedSquare' depends on axioms: [propext, Classical.choice, Quot.sound]

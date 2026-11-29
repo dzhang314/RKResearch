@@ -1,0 +1,21 @@
+cofactor bidegrees [(29, 25), (29, 25), (29, 25), (29, 25), (29, 25)] three proportional shapes exact; two independent finite rank masks [(21, 18), (11, 10), (29, 25), (29, 24)]
+cofactor-live endpoint restrictions (19, 16) (18, 17)
+whole degree-preserving irreducibility modulus 23 (98, 84)
+two pole masks R (51, 42) (47, 44) (40, 31) (47, 44) [(1, (0, 1)), (17, (11, 10))] []
+small active outer endpoint exact norm actual pole R degree 3175 degree bound 3217 height bits 16088 CRT primes 269 modulus bits 16141 seconds 122.65038087599987
+pole result R factorization [(1, 96, '0'), (11, 1, '-71/14'), (1448, 1, ''), (4, 2, '-2'), (4, 2, '-8/5'), (12, 2, '-1442/275'), (12, 2, '-1244/275'), (15, 2, '-6453/1078'), (57, 6, ''), (12, 12, '-144/25'), (8, 130, '-88/25')]
+exact small pole field R (11, 1, 0) removed - 0 exact b degrees (30, 43) simple place (41, 36, 24) retained residue degrees (30, 43)
+exact small pole field R (4, 2, -2) removed - 0 exact b degrees (30, 42) simple place (29, 8, 26) retained residue degrees (30, 42)
+exact small pole field R (4, 2, -8/5) removed b 2 exact b degrees (31, 44) simple place (17, 16, 15) retained residue degrees (29, 44)
+exact small pole field R (12, 2, -1442/275) removed S 1 exact b degrees (31, 44) simple place (29, 19, 1) retained residue degrees (30, 44)
+exact small pole field R (12, 2, -1244/275) removed J0 1 exact b degrees (31, 44) simple place (37, 7, 9) retained residue degrees (30, 44)
+exact small pole field R (15, 2, 0) removed S-aH 1 exact b degrees (31, 44) simple place (23, 18, 20) retained residue degrees (30, 44)
+exact small pole field R (12, 12, 0) removed zD 3 exact b degrees (31, 44) simple place (23, 8, 20) retained residue degrees (28, 44)
+exact small pole field R (8, 130, 0) removed H 10 exact b degrees (31, 44) simple place (17, 8, 5) retained residue degrees (21, 43)
+small active outer endpoint exact norm live-geometric-slope transfer R derivative 0 degree 786 degree bound 810 height bits 3672 CRT primes 62 modulus bits 3721 seconds 4.016138720000072
+small active outer endpoint exact norm live-geometric-slope transfer R derivative 1 degree 782 degree bound 798 height bits 3652 CRT primes 61 modulus bits 3661 seconds 3.4280459249998785
+small active outer endpoint exact norm live-geometric-slope transfer R derivative 2 degree 776 degree bound 786 height bits 3626 CRT primes 61 modulus bits 3661 seconds 3.8544048019998627
+complete repeated pole fibre R (17, 6, 4) primary/selected anchor multiplicities (2, 3) derivatives (field, guard, selected order) (1, 11, 15)
+entire regular pole field R 1448 (67, 52, 2, 49) second pool 31*x^4 + 31*x^3 + 39*x^2 + 30*x + 57
+actual pole and nonzero numerator 66 66 actual data (conversion,lambda,Gamma,s,z,eta) (1, 39, 45, 49, 28, 11) ordinary triples (N,T,score) [(18, 27, 5), (12, 66, 0)]
+all full R pole fields excluded in 155.5 s

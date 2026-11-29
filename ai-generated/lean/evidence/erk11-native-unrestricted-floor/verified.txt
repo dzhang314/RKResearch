@@ -1,0 +1,45 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'RKResearch.Certified.Graded.WeightedNative.betaOrder_of_tap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.WeightedNative.beta_endpoint_out' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.WeightedNative.weighted_nine_at_least_twelve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK11BudgetFive.native_detector_fills_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK11BudgetFive.detector_grade_late_line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK11BudgetFive.detectorNewton_actual_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK11BudgetFive.NativeNewtonFrame.read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK11BudgetFive.NativeNewtonFrame.clock_paid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK11BudgetFive.row_zero_late_from_newton' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK11BudgetFive.native_invariant_detector_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK11BudgetFive.native_single_detector_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK11BudgetFive.no_order_eleven_fin16' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK11BudgetFive.order_eleven_at_least_seventeen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK11BudgetFive.real_order_eleven_at_least_seventeen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@order_eleven_at_least_seventeen : ∀ {K : Type u_1} [inst : Field K] [CharZero K] {s : ℕ} {T : Matrix (Fin s) (Fin s) K}
+  {w : Fin s → K}, (∀ (i j : Fin s), i ≤ j → T i j = 0) → RKResearch.HasOrder 11 T w → 17 ≤ s
+@real_order_eleven_at_least_seventeen : ∀ {s : ℕ} {T : Matrix (Fin s) (Fin s) ℝ} {w : Fin s → ℝ},
+  (∀ (i j : Fin s), i ≤ j → T i j = 0) → RKResearch.HasOrder 11 T w → 17 ≤ s

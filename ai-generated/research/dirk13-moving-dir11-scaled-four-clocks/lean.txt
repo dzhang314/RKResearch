@@ -1,0 +1,16 @@
+Lean 4.34.1
+'RKCert.ScaledFour.monicMinor' depends on axioms: [propext]
+'RKCert.ScaledFour.constantMinor' depends on axioms: [propext]
+'RKCert.ScaledFour.endpoint' depends on axioms: [propext]
+Lean 4.35.0
+'RKCert.ScaledFour.monicMinor' depends on axioms: [propext]
+'RKCert.ScaledFour.constantMinor' depends on axioms: [propext]
+'RKCert.ScaledFour.endpoint' depends on axioms: [propext]
+Lean 4.36.0
+'RKCert.ScaledFour.monicMinor' depends on axioms: [propext]
+'RKCert.ScaledFour.constantMinor' depends on axioms: [propext]
+'RKCert.ScaledFour.endpoint' depends on axioms: [propext]
+Lean 4.37.0-rc1
+'RKCert.ScaledFour.monicMinor' depends on axioms: [propext, Classical.choice]
+'RKCert.ScaledFour.constantMinor' depends on axioms: [propext, Classical.choice]
+'RKCert.ScaledFour.endpoint' depends on axioms: [propext, Classical.choice]

@@ -1,0 +1,6 @@
+true old ghost clocks ['1/8', '1/6', '4/11', '1/2'] and cubic amplitudes ['1/3072', '-1/1296', '1/7986', '-1/4272']
+four nonzero physical isolation factors ['-7/5767168', '-13/6158592', '-91/113379904', '-1/250624']
+four normalized ghost moment entries ['0', '0', '0', '-1/47520']
+directed rational isolation: real x and f roots; 1.333<q<1.334; two real orientations and ten distinct scalar labels
+positive scaled order-13 bush in (85680969483153,85680969483154)/10^20, both real orientations
+pivots of integral(X(1-X) X^(i+j)), i,j<=5: ['1/6', '1/120', '1/2100', '1/35280', '1/582120', '1/9513504']

@@ -1,0 +1,8 @@
+independent raw predecessor fourth/fifth and original terminal gcd 3001 star 0 silent zero 4 complete weighted head count 6
+independent raw predecessor fourth/fifth and original terminal gcd 3001 star 0 silent zero 5 complete weighted head count 13
+independent raw predecessor fourth/fifth and original terminal gcd 3001 star 1 silent zero 4 complete weighted head count 6
+independent raw predecessor fourth/fifth and original terminal gcd 3001 star 1 silent zero 5 complete weighted head count 13
+independent raw predecessor fourth/fifth and original terminal gcd 3001 arithmetic 0 silent zero 4 complete weighted head count 6
+independent raw predecessor fourth/fifth and original terminal gcd 3001 arithmetic 0 silent zero 5 complete weighted head count 21
+independent raw predecessor fourth/fifth and original terminal gcd 3001 arithmetic 1 silent zero 4 complete weighted head count 6
+independent raw predecessor fourth/fifth and original terminal gcd 3001 arithmetic 1 silent zero 5 complete weighted head count 21

@@ -1,0 +1,60 @@
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+raw parents degrees s,g [(0, 3, 8), (0, 3, 8)]
+raw gamma grade 40
+cut g [1, 1, 1, 1, 1, 1, 1, 1, 1]
+reduced 17
+all true terminal norms star 0 4 1129 degrees/LC [(3, 1), (2, 855), (1, 406), (2, 1114)] digest 704742dc44f98a5ff9dc165774c1c097efc9b850dad897602da74964be2a7c10
+complete stage 4 star 0 place 1129 406 273 prime factors 3 head reps 6 weighted actual candidates checked 6
+raw parents degrees s,g [(0, 3, 8), (0, 3, 8)]
+raw gamma grade 40
+cut g [1, 1, 1, 1, 1, 1, 1, 1, 1]
+reduced 17
+all true terminal norms star 1 4 1129 degrees/LC [(3, 1), (2, 355), (1, 368), (2, 864)] digest 9e3f09f19f234d8dfa84f97c71b4d19120659069b6a4799567f994ab7bb83a14
+complete stage 4 star 1 place 1129 406 273 prime factors 3 head reps 6 weighted actual candidates checked 6
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+raw parents degrees s,g [(0, 3, 8), (0, 3, 8)]
+raw gamma grade 40
+cut g [1, 1, 1, 1, 1, 1, 1, 1, 1]
+reduced 28
+all true terminal norms arithmetic 0 4 1129 degrees/LC [(3, 1), (2, 788), (1, 567), (2, 1081)] digest c5b083573260e0e2e824111263292a56a638f99cfe9ba2fb88bf56b4349d4446
+complete stage 4 arithmetic 0 place 1129 406 273 prime factors 2 head reps 4 weighted actual candidates checked 6
+raw parents degrees s,g [(0, 3, 8), (0, 3, 8)]
+raw gamma grade 40
+cut g [1, 1, 1, 1, 1, 1, 1, 1, 1]
+reduced 28
+all true terminal norms arithmetic 1 4 1129 degrees/LC [(3, 1), (2, 313), (1, 233), (2, 176)] digest 53c98596178f258e4f3ce3dd8d21982c8fdaa79adaef96f3437632a206d3b180
+complete stage 4 arithmetic 1 place 1129 406 273 prime factors 2 head reps 4 weighted actual candidates checked 6
+head removal star 0 s-y gamma degree 3 remaining s grade 1
+retained twist deg gamma,s 3 1
+retained twist deg gamma,s 10 1
+all true terminal norms star 0 5 1129 degrees/LC [(13, 1), (12, 612), (11, 764), (12, 899)] digest 5e65d888634367a063dc6d9be59153c514836126a9e95fdecdb9eae4a3f3fe31
+complete stage 5 star 0 place 1129 406 273 prime factors 6 head reps 6 weighted actual candidates checked 13
+head removal star 1 s-y gamma degree 3 remaining s grade 1
+retained twist deg gamma,s 3 1
+retained twist deg gamma,s 10 1
+all true terminal norms star 1 5 1129 degrees/LC [(13, 1), (12, 452), (11, 451), (12, 566)] digest f25024169940153c4dbbe202254e75f3169aa7f65b07d664c6b019fc88892c8d
+complete stage 5 star 1 place 1129 406 273 prime factors 7 head reps 7 weighted actual candidates checked 13
+head removal arithmetic 0 s-y gamma degree 3 remaining s grade 0
+retained twist deg gamma,s 21 1
+all true terminal norms arithmetic 0 5 1129 degrees/LC [(21, 1), (20, 781), (19, 1126), (20, 983)] digest 4f122aba86f83694c5ebf83693a54ea6c1e5a738306137fad600b1f209fe4e0a
+complete stage 5 arithmetic 0 place 1129 406 273 prime factors 4 head reps 4 weighted actual candidates checked 21
+head removal arithmetic 1 s-y gamma degree 3 remaining s grade 0
+retained twist deg gamma,s 21 1
+all true terminal norms arithmetic 1 5 1129 degrees/LC [(21, 1), (20, 192), (19, 746), (20, 149)] digest 5c6ff9597bf64179fc360450c3c521817109e01f0a27061e499685b1cc4405f9
+complete stage 5 arithmetic 1 place 1129 406 273 prime factors 2 head reps 2 weighted actual candidates checked 21
+all true terminal norms star 0 4 3001 degrees/LC [(3, 1), (0, 331), (-1, 0), (0, 136)] digest ffdf2c35abb794f7b64a7b6a3f45712d495b9466d70fef1bb680ab15f85ac722
+complete stage 4 star 0 place 3001 952 1019 prime factors 1 head reps 2 weighted actual candidates checked 6
+all true terminal norms star 1 4 3001 degrees/LC [(3, 1), (0, 2993), (-1, 0), (0, 375)] digest 2dea36df450cf8572d4085ffb9f0a4caf7445bcb6ff91d52fa92488f1c0da9c2
+complete stage 4 star 1 place 3001 952 1019 prime factors 1 head reps 2 weighted actual candidates checked 6
+all true terminal norms arithmetic 0 4 3001 degrees/LC [(3, 1), (0, 1023), (-1, 0), (0, 1986)] digest e4450ec3d58528d6a907d80ab5f54bd438b62b361abe0bbb34519eb8d54ccb8a
+complete stage 4 arithmetic 0 place 3001 952 1019 prime factors 1 head reps 2 weighted actual candidates checked 6
+all true terminal norms arithmetic 1 4 3001 degrees/LC [(3, 1), (0, 1944), (-1, 0), (0, 406)] digest e9e091754416761bc504eb87bbb918bb2f41e7c606738c46865dbcbcb0eedce1
+complete stage 4 arithmetic 1 place 3001 952 1019 prime factors 1 head reps 2 weighted actual candidates checked 6
+all true terminal norms star 0 5 3001 degrees/LC [(13, 1), (12, 578), (11, 1000), (12, 2262)] digest 4cd22a21f65cb3daa5868f3c62e3d8bdc57af3b1155655ab848db4239ef98bfb
+complete stage 5 star 0 place 3001 952 1019 prime factors 4 head reps 4 weighted actual candidates checked 13
+all true terminal norms star 1 5 3001 degrees/LC [(13, 1), (12, 678), (11, 1843), (12, 2445)] digest 3851e81fa647d89ef2ce79332c95ff16e8bc11ddc07cdfa01a4db94e468d6daf
+complete stage 5 star 1 place 3001 952 1019 prime factors 2 head reps 2 weighted actual candidates checked 13
+all true terminal norms arithmetic 0 5 3001 degrees/LC [(21, 1), (20, 1100), (19, 1829), (20, 2260)] digest 783bf5cd86dd22061f509dfd95c4ea4a7b8c84375ac01c6bde7706ee8be4d394
+complete stage 5 arithmetic 0 place 3001 952 1019 prime factors 5 head reps 5 weighted actual candidates checked 21
+all true terminal norms arithmetic 1 5 3001 degrees/LC [(21, 1), (20, 2407), (19, 2600), (20, 1904)] digest 87add44b11ef624cc5a969dccc72e90039dfac8baa8a0d847e37f9e1e76fa18c
+complete stage 5 arithmetic 1 place 3001 952 1019 prime factors 2 head reps 2 weighted actual candidates checked 21

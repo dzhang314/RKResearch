@@ -1,0 +1,25 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'RKResearch.Certified.Graded.ERK11BudgetFive.lateAt_promote_from_tap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK11BudgetFive.equal_actual_adjacent_paid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK11BudgetFive.no_actual_adjacent_endpoints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK11BudgetFive.native_paid_R3_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK11BudgetFive.native_budget_four_wedge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK11BudgetFive.native_budget_five_visible_penultimate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK11BudgetFive.native_fin16_penultimate_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK11BudgetFive.native_fin16_penultimate_zero_augmented' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,35 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'RKResearch.Certified.Graded.ERK11PaidPrefix.order_eleven_at_least_sixteen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK11PaidPrefix.order_eleven_fin16_paid_frame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK11PaidPrefix.prefixSeparated_of_all_taps_kill_late' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK11PaidPrefix.order_eleven_live_positive_late_tap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK11BudgetFive.native_fin16_no_top_penultimate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK11BudgetFive.native_fin16_top_or_early_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK11BudgetFive.tap_clock_commutator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK11BudgetFive.tap_clock_commutator_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK11BudgetFive.tap_clock_commutator_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK11BudgetFive.budgetFive_reciprocal_two_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK11BudgetFive.lateFour_wedge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.ERK11BudgetFive.budgetFive_visible_penultimate_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -21,21 +21,23 @@ gives the lower bound 14 over characteristic-zero fields. If equality
 holds, the literal stage 14 is scored, has clock 1, and is exact
 through grade four. The [equality ledger](../ERK10-FOURTEEN-STAGE-EQUALITY.md)
 supplies the actual endpoint model and leading adjoint
-\(h=2bYA-bY^2\), including \(h_{13}\ne0\) and \(c_{13}\ne1\).
+\(h=2b(I-C)A-b(I-C)^2\), including \(h_{13}\ne0\) and \(c_{13}\ne1\).
 Grade is tree size minus one. We use \(C=\operatorname{diag}(c)\),
-\(Y=I-C\), \(B=\operatorname{diag}(b)\), and the physical pure
+\(B=\operatorname{diag}(b)\), and the pure
 space \(F_j\) through grade \(j\). By the
 [universal rank theorem](../erk10-universal-cubic-rank/README.md),
 \(f_3=2\), and the native rank window gives \(f_4\in\{3,4\}\).
 The quadratic error \(d=Ac-c^2/2\) is nonzero at actual stage 2.
 
 Let \(z\) count literal zero output weights. There are at least six
-different scored clocks: otherwise the product \(Q(X)\) over the at
-most four distinct scored clocks other than 1 yields the test
-\((1-X)Q(X)^2\) of degree at most nine. Every actual weighted read
-vanishes, while its exact ordinary integral is positive. This
-uses real positivity of the integral, not nonnegativity of any
-individual weight. In particular \(0\le z\le8\). The
+distinct abscissae among stages with nonzero output weights.
+Otherwise let \(Q(X)\) be the product of the linear factors for the
+at most four such abscissae other than 1. The quadrature sum for
+\((1-X)Q(X)^2\) is zero because the polynomial vanishes at each
+abscissa with nonzero weight. Its degree is at most nine, and the
+order conditions therefore identify this sum with its strictly
+positive integral over \([0,1]\). This is a contradiction, regardless
+of the signs of the individual weights. In particular \(0\le z\le8\). The
 [visible-defect theorem](../erk10-global-real-cubic-invisibility/README.md)
 gives \(Bd=0\) as soon as \(z\ge1\), and \(BF_3=0\) when \(z\ge4\).
 The latter gives \(BF_4=0\) at \(f_4=3\), since \(F_4=F_3+CF_3\).

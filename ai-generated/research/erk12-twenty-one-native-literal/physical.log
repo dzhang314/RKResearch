@@ -1,0 +1,3 @@
+'ERK12Native.Physical.actual_clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ERK12Native.Physical.paired_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ERK12Native.Physical.ordinary_two' depends on axioms: [propext, Classical.choice, Quot.sound]

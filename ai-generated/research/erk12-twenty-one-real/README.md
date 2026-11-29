@@ -29,9 +29,9 @@ The polynomial, rational expression for \(t\), and rational expression for \(s^2
 The nine forward rows and their degree-four decoder \(D_F\) are the same initial rational block as in the 22-stage construction. They are exact through rooted size five in the normalization
 \[
  g_\tau(X)=|\tau|X^{|\tau|-1}/\tau!,\qquad
- \rho_\tau=g_\tau-D_F\Phi_{\tau,F},
+ \rho_\tau=g_\tau-D_F\boldsymbol{\Phi}_{\tau,F},
 \]
-where \(\Phi\) is the unnormalized elementary derivative and \(\tau!\) is the rooted tree factorial. The size-six discrepancy space is
+where \(\boldsymbol{\Phi}_{\tau,F}\) is the restriction of the Butcher weight vector for \(\tau\) to the nine forward stages, and \(\tau!\) is the rooted tree factorial. The size-six discrepancy space is
 \[
  U_6=\langle h_0,h_1\rangle,\qquad
  h_0=X(X-1)(2X-1),\quad h_1=h_0(2X-1)^2.
@@ -44,11 +44,11 @@ For the six reverse donors, use a four-stage RK4 seed with clocks \(0,a_R,b_R,1\
 \]
 For a length-four word \(W\) with nominal polynomial \(w\), the stored reverse rows also check that the discrepancies for \((1-Y)W\) vanish at both endpoints, and those for \(LW\) have values \(0,\int_0^1(w-D_RW)\) at the two endpoints. These are literal word evaluations, not rank or minimality conjectures.
 
-The scalar quadrature uses all eight nodes and pays degree eleven exactly. For their six interiors the reverse chronological order of primal centered clocks is
+The scalar quadrature uses all eight nodes and is exact for polynomials of degree at most eleven. For their six interiors the reverse chronological order of primal centered clocks is
 \[
  (-v,\ t,\ s,\ -s,\ -t,\ v).
 \]
-Each scalar reverse row uses \(I_yD_R\) at \(y=1-x\) and can read **any** earlier interior scalar innovation (its actual profile minus \(D_R\) at that site), with lower-triangular coefficients \(\Gamma_{ij}\). Neither endpoint transmits. Five original positive donor clocks plus the repeated reverse endpoint are all on the scalar mesh. Each original donor has a negative copy of equal incoming row. The reciprocal signed-coefficient normalization in the generator makes each negative copy fold with the corresponding scalar row after the weighted transpose. The forward attachment in primal chronology is \(B=(I-TE)D_F\), where \(T\) is the signed weighted transpose of the reverse matrix and \(I,E\) are primal integration and evaluation. Its 29 raw rows fold by actual row equality to 21, including both forward endpoints.
+Each scalar reverse row uses \(I_yD_R\) at \(y=1-x\) and can include a linear combination of discrepancies at earlier interior stages (the stage values minus \(D_R\) at that site), with lower-triangular coefficients \(\Gamma_{ij}\). Neither endpoint transmits. Five original positive donor clocks plus the repeated reverse endpoint are all on the scalar mesh. Each original donor has a negative copy of equal incoming row. The reciprocal signed-coefficient normalization in the generator makes each negative copy fold with the corresponding scalar row after the weighted transpose. The forward attachment in primal chronology is \(B=(I-TE)D_F\), where \(T\) is the signed weighted transpose of the reverse matrix and \(I,E\) are primal integration and evaluation. Its 29 raw rows fold by actual row equality to 21, including both forward endpoints.
 
 ## Exact order proof and the coupled conditions
 

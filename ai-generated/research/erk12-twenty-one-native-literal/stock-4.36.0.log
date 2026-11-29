@@ -1,0 +1,27 @@
+'ERK12Native.Reading.eqSound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ERK12Native.value_unused' depends on axioms: [propext]
+PASS 4.36.0 ClockData
+PASS 4.36.0 Weights
+PASS 4.36.0 Row00
+PASS 4.36.0 Row01
+PASS 4.36.0 Row02
+PASS 4.36.0 Row03
+PASS 4.36.0 Row04
+PASS 4.36.0 Row05
+PASS 4.36.0 Row06
+PASS 4.36.0 Row07
+PASS 4.36.0 Row08
+PASS 4.36.0 Row09
+PASS 4.36.0 Row10
+PASS 4.36.0 Row11
+PASS 4.36.0 Row12
+PASS 4.36.0 Row13
+PASS 4.36.0 Row14
+PASS 4.36.0 Row15
+PASS 4.36.0 Row16
+PASS 4.36.0 Row17
+PASS 4.36.0 Row18
+PASS 4.36.0 Row19
+PASS 4.36.0 Row20
+PASS 4.36.0 Rows
+'ERK12Native.Physical.evenMoment6' depends on axioms: [propext, Classical.choice, Quot.sound]

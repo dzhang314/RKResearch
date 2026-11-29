@@ -1,0 +1,8 @@
+Canonical S-unit input: 190 1137 7116c47e6881dbe2be1dc377ea4567897016019da362d2eb28bb76d4aa285ffe 5d8cd5ff00f798ef98163d39b6aeafc857bfba207942ffea4cefdf93051b3596
+initial exact search [('gap 13', 12157200), ('gap pairs in broad search', 18621), ('live pairs', 5664), ('live triples', 45312), ('meshes', 12157200), ('paid first live meshes', 212), ('paid weights', 1105200), ('pass harmonic 13', 1105200), ('zero terminal', 1)] live triples 4 silent candidates 22
+direct paid unique taps through row 3 2 silent prefixes 2 rational low live trials 4
+terminal and proper prefix: ['1', '-4', '5', '1/3'] fourth residues 67 [('-1', 60), ('-2/5', 14), ('1/5', 18), ('1/2', 62), ('4/5', 61), ('7/5', 53), ('2', 26)]
+terminal and proper prefix: ['1', '5', '-4', '1/3'] fourth residues 67 [('-1', 60), ('-2/5', 14), ('1/5', 18), ('1/2', 62), ('4/5', 61), ('7/5', 53), ('2', 26)]
+terminal and proper prefix: ['1', '-2/5', '5', '1/3'] fourth residues 373 [('-1', 244), ('1/5', 1), ('2/7', 277), ('1/2', 124), ('5/7', 340), ('4/5', 204), ('2', 156)]
+terminal and proper prefix: ['1', '5', '-2/5', '1/3'] fourth residues 373 [('-1', 244), ('1/5', 1), ('2/7', 277), ('1/2', 124), ('5/7', 340), ('4/5', 204), ('2', 156)]
+All one-13-primary-gap prefixes closed; no top pairing assumed.

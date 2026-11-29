@@ -1,0 +1,2 @@
+reconstructed by literal coordinates: 23 fourths, 25 diagonals at each, 9 paid raw fifth tap samples per pair, multigrades verified
+independent actual p= 1783 input gamma degrees and LCs [(3774, 17), (4173, 1025), (5536, 1707)] infinity deficit 16 main origin/P9 valuations 53 16 joint boundary multiplicities 20 8 joint degree 92 mix 1 Bezout digest f0b29a80f53685fbc791ec931eaf47fce11924bfd497f0d8b7ca0be047fa63b8

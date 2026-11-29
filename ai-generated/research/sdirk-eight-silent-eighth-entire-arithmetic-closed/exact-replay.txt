@@ -1,0 +1,23 @@
+arithmetic linearized shape-pencil entries gamma,z,s [[(7, 1, 5), (6, 1, 5), (5, 1, 5)], [(7, 1, 5), (6, 1, 5), (5, 1, 5)], [(19, 1, 13), (18, 1, 13), (17, 1, 13)]] cross-products [(11, 2, 10), (12, 2, 10), (13, 2, 10)] det (30, 3, 23)
+arithmetic fourth linear row full bidegrees [(18, 2, 13), (17, 2, 13), (16, 2, 13)]
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+fixed (2,2) rank Sylvester parents (28, 0, 7) guard powers (4, 4, 4, 1, 1, 1, 1, 1, 1, 1)
+fixed (2,2) rank Sylvester parents (31, 0, 6) guard powers (4, 4, 4, 1, 1, 2, 2, 1, 2, 1, 3)
+fixed (2,2) rank Sylvester parents (31, 0, 6) guard powers (4, 4, 4, 2, 2, 1, 1, 2, 1, 1, 3)
+fixed (2,2) rank Sylvester parents (35, 0, 12) guard powers (4, 4, 4, 1, 1, 2, 2, 1, 2, 1)
+exact terminal minors grades (g,z,s): (20, 3, 17) (22, 4, 20) genuine 7x7 Sylvester (122, 0, 68) true factors (15, 12, 12, 1, 1, 1, 1, 1, 1, 6) retained (101, 0, 24)
+unit-weight sum of all 10 rank-safe minors (g,z,s,y) (41, 4, 34, 6) fifth graph (4, 0, 2, 2)
+genuine supplied eta=0 competitor, missing normalized clock B factor (9, 0, 3)
+genuine supplied eta=0 competitor, missing normalized clock A factor (9, 0, 3)
+exact primary product P9*Aq*Bq*U0*E20*T45, simultaneous bidegrees [(9, 0), (9, 3), (9, 3), (9, 3), (20, 4), (45, 11)]
+F true (15, 2, 15, 3)
+Braw (73, 0, 49, 9)
+Btrue (60, 0, 23, 9)
+Craw (156, 0, 58)
+C actual (140, 0, 50) terms 42816 T degree bound 3790
+original A accepted quotient source grades g,z,s[,y] [(19, 2, 15, 3), (64, 0, 19, 9), (164, 0, 53)] exact physical gauge vectors (3, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1) (7, 6, 6, 1, 1, 1, 1, 1, 1, 4, 2) 0
+original 045 accepted quotient source grades g,z,s[,y] [(17, 2, 17, 6), (64, 0, 34, 18), (176, 0, 80)] exact physical gauge vectors (9, 3, 3, 1, 1, 0, 0, 1, 0, 1, 0, 2, 2, 2, 1) (8, 6, 6, 1, 1, 0, 0, 1, 0, 2, 1) 6
+exact fixed-grade gamma determinants 65521 [(3774, 47071), (4173, 37071), (5536, 20463)]
+source-paid main quotient and finite Bezout 65521 fixed A + m*(045) 1 degrees and LCs 3577 47071 3576 62117 original 4-polynomial Bezout digest 5be508d2d2302fa376a535bdc87c6cf3ba6996c40322f2486836bd5a6e7f6759
+exact fixed-grade gamma determinants 1783 [(3774, 17), (4173, 1025), (5536, 1707)]
+source-paid main quotient and finite Bezout 1783 fixed A + m*(045) 1 degrees and LCs 3577 17 3576 250 original 4-polynomial Bezout digest f0b29a80f53685fbc791ec931eaf47fce11924bfd497f0d8b7ca0be047fa63b8

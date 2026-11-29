@@ -1,0 +1,2 @@
+star 8x8 scaled fourth Legendre resultant x+y*sqrt(2): 109375651840000 0 absolute norm 11963033215424895385600000000
+arithmetic 8x8 scaled fourth Legendre resultant x+y*sqrt(2): -210387291089990000 -148766280205200000 absolute norm 22934064120100000000

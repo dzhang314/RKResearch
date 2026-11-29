@@ -1,0 +1,17 @@
+17 physical rows = 9 old + 6 Radau roots + exceptional 1/2 + terminal 1.
+true clocks, two weighted adjoints, grade-six bush defect profile, 7 moments and square all verified.
+b_0= 1/49 b_e= 256/2125 b_t= -1
+grade 1 trees 1 pass 1 fail 0
+grade 2 trees 1 pass 1 fail 0
+grade 3 trees 2 pass 2 fail 0
+grade 4 trees 4 pass 4 fail 0
+grade 5 trees 9 pass 9 fail 0
+grade 6 trees 20 pass 20 fail 0
+grade 7 trees 48 pass 48 fail 0
+grade 8 trees 115 pass 115 fail 0
+grade 9 trees 286 pass 286 fail 0
+grade 10 trees 719 pass 479 fail 240
+grade 11 trees 1842 pass 883 fail 959
+grade 12 trees 4766 pass 1600 fail 3166
+grade 13 trees 12486 pass 2872 fail 9614
+first genuine failure (grade, child catalog indices, normalized error): (10, (0, 0, 37), '-535/1344')

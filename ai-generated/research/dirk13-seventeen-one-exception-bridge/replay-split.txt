@@ -1,0 +1,4 @@
+split prime 9371 [8985, 7942, 7144, 6259, 5846, 4312]
+fixed G allowed genuine physical tap freedoms 15
+true baseline fails [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 624] rank/aug 8 8
+updated [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3166, 9614]

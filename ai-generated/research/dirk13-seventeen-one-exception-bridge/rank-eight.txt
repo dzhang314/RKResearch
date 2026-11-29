@@ -1,0 +1,3 @@
+prime 9371 all six distinct roots: [4312, 5846, 6259, 7144, 7942, 8985]
+rank of the 8 x 15 matrix in every ordering: 8 ( 720 permutations).
+exact E3 pairing against c^8, unchanged by all paid rank-eight corrections: -655142473/23627337453720

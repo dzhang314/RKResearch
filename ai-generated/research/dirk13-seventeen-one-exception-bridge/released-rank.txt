@@ -1,0 +1,4 @@
+irreducible degree-15 polynomial has seven positive real roots and a simple designated interval.
+Degree-12 regular minor and the second true contraction polynomial are coprime to it.
+At its root 9226 modulo 9371 the eight repair equations have rank 8 for all 720 clock orders.
+Hence at each isolated real scale the true c^8 test is paid; the still necessary c^2 A(c^5) test fails.

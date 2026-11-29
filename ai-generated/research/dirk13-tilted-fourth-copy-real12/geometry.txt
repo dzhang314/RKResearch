@@ -1,0 +1,3 @@
+Cubic contact at all five rational early sites exactly; three distinct real roots in (0.159,0.160), (0.856,0.857), (1.098,1.099), disjoint from every other label.
+At r=−5/3 old −1 is an exact point copy, with literal full physical row J_-D+(71/264)[X^5]D.
+The rational early reverse rows satisfy all seven paid adjoint reads; the extra sixth surplus was not assumed zero.

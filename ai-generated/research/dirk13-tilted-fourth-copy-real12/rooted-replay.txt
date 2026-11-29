@@ -1,0 +1,15 @@
+13 nonzero physical weights, including tilted old fourth weight [0.250084387170 +/- 1.73e-13] τ [0.000747897408225 +/- 3.20e-16] V range ['[-0.0064396 +/- 4.71e-8]', '[-0.00046704 +/- 1.13e-9]', '[-0.011206 +/- 4.53e-7]', '[5.2122 +/- 4.34e-5]', '[3.2113 +/- 2.15e-5]', '[0.83545 +/- 2.74e-6]', '[0.79775 +/- 3.00e-6]', '[0.33692 +/- 3.77e-6]', '[5.8641 +/- 4.08e-5]']
+grade 1 total 1 proved nonzero by sign 0
+grade 2 total 1 proved nonzero by sign 0
+grade 3 total 2 proved nonzero by sign 0
+grade 4 total 4 proved nonzero by sign 0
+grade 5 total 9 proved nonzero by sign 0
+grade 6 total 20 proved nonzero by sign 0
+grade 7 total 48 proved nonzero by sign 0
+grade 8 total 115 proved nonzero by sign 0
+grade 9 total 286 proved nonzero by sign 0
+grade 10 total 719 proved nonzero by sign 0
+grade 11 total 1842 proved nonzero by sign 0
+grade 12 total 4766 proved nonzero by sign 0
+first definitely nonzero true tree (13, (0, 0, 0, 0, 0, 0, 17), '[0.00017493912895591 +/- 1.31e-18]') child trees ['()', '()', '()', '()', '()', '()', '(()()()()())']
+grade 13 total 12486 proved nonzero by sign 7710

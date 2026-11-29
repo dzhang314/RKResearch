@@ -1,0 +1,31 @@
+The distinct vertical point r=3/4,y=5/4 has exact gcd 1.
+Adjacent factor is the strictly positive quadratic cubed; uniform factor is its sixth power times squarefree degree100.
+Real width 0, order -1: square +.
+Real width 0, order +1: affine +.
+Real width 1, order -1: affine +.
+Real width 1, order +1: square -.
+Real width 2, order -1: affine -.
+Real width 2, order +1: inertia 3.
+Real width 3, order -1: affine +.
+Real width 3, order +1: inertia 3.
+Real width 4, order -1: inertia 3.
+Real width 4, order +1: affine -.
+Real width 5, order -1: affine -.
+Real width 5, order +1: inertia 3.
+Real width 6, order -1: affine +.
+Real width 6, order +1: square +.
+Real width 7, order -1: square -.
+Real width 7, order +1: affine -.
+Real width 8, order -1: affine +.
+Real width 8, order +1: square -.
+Real width 9, order -1: inertia 3.
+Real width 9, order +1: affine -.
+Real width 10, order -1: affine -.
+Real width 10, order +1: inertia 3.
+Real width 11, order -1: inertia 3.
+Real width 11, order +1: affine +.
+Real width 12, order -1: affine -.
+Real width 12, order +1: square +.
+Real width 13, order -1: square +.
+Real width 13, order +1: affine -.
+All 28 ordered real boxes strictly excluded: 14 affine, 7 paid square, 7 weight inertia.

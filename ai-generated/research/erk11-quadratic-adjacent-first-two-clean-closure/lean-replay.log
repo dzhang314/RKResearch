@@ -1,0 +1,32 @@
+== 4.34.1 ==
+'RKResearch.ERK11QuadraticAdjacentClean.adjacentTwoCoordinateMinor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.ERK11QuadraticAdjacentClean.secondRootFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.ERK11QuadraticAdjacentClean.ordinaryPivotClearing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+== 4.35.0 ==
+'RKResearch.ERK11QuadraticAdjacentClean.adjacentTwoCoordinateMinor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.ERK11QuadraticAdjacentClean.secondRootFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.ERK11QuadraticAdjacentClean.ordinaryPivotClearing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+== 4.36.0 ==
+'RKResearch.ERK11QuadraticAdjacentClean.adjacentTwoCoordinateMinor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.ERK11QuadraticAdjacentClean.secondRootFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.ERK11QuadraticAdjacentClean.ordinaryPivotClearing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+== 4.37.0-rc1 ==
+'RKResearch.ERK11QuadraticAdjacentClean.adjacentTwoCoordinateMinor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.ERK11QuadraticAdjacentClean.secondRootFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.ERK11QuadraticAdjacentClean.ordinaryPivotClearing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

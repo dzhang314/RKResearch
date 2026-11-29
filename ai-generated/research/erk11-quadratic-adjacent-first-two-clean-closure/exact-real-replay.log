@@ -1,0 +1,45 @@
+Exact projection gcds degree 510, exact r=3/4 fibre (y-3/4)^6.
+Degree 208/104 real pair (3,2): inertia 3.
+Degree 208/104 real pair (19,2): inertia 3.
+Degree 208/104 real pair (6,3): inertia 3.
+Degree 208/104 real pair (18,3): inertia 3.
+Degree 208/104 real pair (22,4): inertia 3.
+Degree 208/104 real pair (23,4): inertia 3.
+Degree 208/104 real pair (2,5): ratio +.
+Degree 208/104 real pair (12,5): ratio -.
+Degree 208/104 real pair (0,6): ratio +.
+Degree 208/104 real pair (13,6): ratio -.
+Degree 208/104 real pair (1,7): ratio -.
+Degree 208/104 real pair (11,7): ratio +.
+Degree 208/104 real pair (10,8): ratio +.
+Degree 208/104 real pair (20,8): ratio -.
+Degree 208/104 real pair (9,9): ratio +.
+Degree 208/104 real pair (21,9): ratio -.
+Degree 208/104 real pair (8,10): ratio -.
+Degree 208/104 real pair (17,10): ratio +.
+Degree 208/104 real pair (7,11): ratio -.
+Degree 208/104 real pair (16,11): ratio +.
+Degree 208/104 real pair (4,12): ratio -.
+Degree 208/104 real pair (14,12): ratio +.
+Degree 208/104 real pair (5,13): inertia 3.
+Degree 208/104 real pair (15,13): inertia 3.
+1271 strict width-pair rejections; 16 further ratio, 8 further incompatible inertia.
+Degree 89 real width 0: exact D=0 joint guard in box 17.
+Degree 89 real width 1: exact D=0 joint guard in box 10.
+Degree 89 real width 2: exact D=0 joint guard in box 7.
+Degree 89 real width 3: exact D=0 joint guard in box 16.
+Degree 89 real width 4: exact D=0 joint guard in box 6.
+Degree 89 real width 5: exact D=0 joint guard in box 5.
+Degree 89 real width 6: exact D=0 joint guard in box 14.
+Degree 89 real width 7: exact D=0 joint guard in box 12.
+Degree 89 real width 8: exact D=0 joint guard in box 8.
+Degree 89 real width 9: exact D=0 joint guard in box 13.
+Degree 89 real width 10: exact D=0 joint guard in box 4.
+Degree 89 real width 11: exact D=0 joint guard in box 11.
+Degree 89 real width 12: exact D=0 joint guard in box 3.
+Degree 89 real width 13: exact D=0 joint guard in box 15.
+Degree 89 real width 14: exact D=0 joint guard in box 9.
+Degree 89 real width 15: exact D=0 joint guard in box 1.
+Degree 89 real width 16: exact D=0 joint guard in box 2.
+Every adjacent-first-two real candidate is forbidden.
+Elapsed 80.0s; peak 106132 KiB.

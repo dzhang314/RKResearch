@@ -1,0 +1,26 @@
+Exact degree-144 gcd; degree-2 D guard, degree-24 root zero, degree-28 root r, other degree-28 root 3r/4, degree-22 both slopes/coefficients zero.
+All 18 real repeated-clock widths excluded by exact divisibility on the k line.
+Forward-vanishing family 0: other root fails affine +.
+Forward-vanishing family 1: other root fails affine +.
+Forward-vanishing family 2: other root fails affine -.
+Forward-vanishing family 3: other root fails affine -.
+Forward-vanishing family 4: other root fails affine +.
+Forward-vanishing family 5: other root fails affine +.
+The six complementary chronological orders have exact s=3r/4 and class f=0.
+Identically-zero affine family 0, order -1: inertia 3.
+Identically-zero affine family 0, order +1: inertia 3.
+Identically-zero affine family 1, order -1: inertia 3.
+Identically-zero affine family 1, order +1: inertia 3.
+Identically-zero affine family 2, order -1: inertia 3.
+Identically-zero affine family 2, order +1: inertia 3.
+Identically-zero affine family 3, order -1: ratio -.
+Identically-zero affine family 3, order +1: ratio +.
+Identically-zero affine family 4, order -1: ratio +.
+Identically-zero affine family 4, order +1: ratio -.
+Identically-zero affine family 5, order -1: ratio +.
+Identically-zero affine family 5, order +1: ratio -.
+Identically-zero affine family 6, order -1: inertia 3.
+Identically-zero affine family 6, order +1: inertia 3.
+Identically-zero affine family 7, order -1: inertia 3.
+Identically-zero affine family 7, order +1: inertia 3.
+All 16 otherwise surviving ordered width boxes strictly rejected (6 ratio, 10 inertia).

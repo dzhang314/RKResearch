@@ -1,0 +1,6 @@
+contraction margin bits: scaled offset 520 Jacobian defect 172
+first eight actual rank through five: nonzero minor rows [0, 1, 3, 7, 16, 11, 2, 5]
+ordinary size-twelve bush 12*b*c^11-1 strictly in (-0.00000521,-0.00000520).
+all eleven scalar sites distinct, all retained physical b masses nonzero, both clone taps and u-to-u edge nonzero, all direct donor pivots and physical denominators nonzero.
+ordinary active masses [0.0283102486, 0.2679830323, 0.0269447235, 0.1557887484, -3.5178774148, 8.0936432631, 0.4465665838, 1.5397662335, 0.5390267667, -0.0665386432, -6.536754236, 0.023140694]
+max |A| or |b| bound 92.38756786306635

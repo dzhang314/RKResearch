@@ -1,0 +1,2 @@
+orders [8, 8, 8, 9, 9, 10, 11] shifts [1, 2, 3, 1, 2, 1, 0] counts [200, 200, 200, 486, 486, 1205, 3047] max factorial-normalized residuals ['3.27838e-175', '1.72161e-175', '2.57642e-175', '2.55141e-174', '9.39312e-174', '4.75638e-171', '4.75638e-171']
+next size-twelve bush normalized defect -5.2029036706986119442e-6

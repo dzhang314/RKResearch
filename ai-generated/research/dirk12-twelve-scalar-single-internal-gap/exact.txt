@@ -1,0 +1,6 @@
+Canonical S-unit input: 190 1137 7116c47e6881dbe2be1dc377ea4567897016019da362d2eb28bb76d4aa285ffe 5d8cd5ff00f798ef98163d39b6aeafc857bfba207942ffea4cefdf93051b3596
+all single-gap mesh and paid counts: [(13, (12157200, 1105200)), (17, (2515590, 141946)), (19, (1597860, 87454)), (23, (863775, 38521)), (29, (306900, 10682)), (31, (286110, 9214)), (37, (76230, 2242)), (41, (53460, 1258)), (43, (39600, 980)), (47, (29700, 530)), (53, (9900, 172)), (61, (1980, 34)), (67, (2970, 56)), (71, (14850, 246)), (79, (990, 6)), (131, (990, 8))]
+direct paid unique taps through row 3 0 silent prefixes 0 rational low live trials 2
+remaining rational ordering: ['2/3', '4/3', '11/6'] forced third row: ['-135/216832', '5/58344', '-7/408', '-5/24'] residue 17: 3
+remaining rational ordering: ['4/3', '2/3', '11/6'] forced third row: ['-135/216832', '-7/408', '5/58344', '-5/24'] residue 17: 3
+No paid non-13 prefix survives the third proper physical row.

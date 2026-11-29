@@ -1,0 +1,11 @@
+strict tableau and actual clocks; common scale decimal digits 4579
+order 2 ordinary rooted count 1
+order 3 ordinary rooted count 2
+order 4 ordinary rooted count 4
+order 5 ordinary rooted count 9
+order 6 ordinary rooted count 20
+order 7 ordinary rooted count 48
+order 8 ordinary rooted count 115
+order 9 ordinary rooted count 286
+order 10 ordinary rooted count 719
+all 1,205 exact order-through-ten conditions; unit bush determinant detected mod 103

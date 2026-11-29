@@ -1,5 +1,7 @@
 # Current state of knowledge
 
+**ERK10 throughout characteristic 13-power: 15 stages.** The [integral 13-adic tableau](research/erk10-fifteen-integral-13adic/README.md) has exact order ten over the 13-adic integers, their fraction field, all finite power quotients, and their nonzero commutative algebras. The complete rational tower replay checks all 1,205 order conditions exactly; simple-root Hensel and coefficientwise integrality give all precisions at once. The finite local arithmetic checks on all four Lean releases; the global transfer is mathematical.
+
 **ERK10 in twelve small prime characteristics: 15 stages.** The [literal split-clock tableaux](research/erk10-fifteen-small-prime-split/README.md) give exact order ten over every nonzero commutative ring whose characteristic divides the product of 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, and 59. Two independent exact replays check all 1,205 rooted conditions and a unit next-order bush defect. The real and rational intervals are unchanged.
 
 

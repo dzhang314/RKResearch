@@ -1,0 +1,3 @@
+prime 13 tau,d,a (2, 3, 7) basis precision-loss<= 3 relation precision-loss<= 0 root precisions 67 67 67 derivatives from base (7, 11, 9) least tableau valuation 0 bush v 0
+integral literal at precision 64 normalized 11-bush residue 3
+tableau-13pow64.json modulus 196053476430761073330659760423566015424403280004115787589590963842248961 shape strict 15; all 1205 tree conditions pass; normalized 11-bush 101793913276279258016645515222323434429313858391458589560682162409774119 inverse 172634262900658828869605907576841780968367726388994372230842578403471587 counts 1,1,2,4,9,20,48,115,286,719

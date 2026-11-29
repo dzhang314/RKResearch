@@ -1,0 +1,2 @@
+first12 monic Jacobi alias X*P4; ell1 = 1/13860 and shifts 2..5 vanish; exact weighted Gram determinant = 1/2240421120000
+two-null necessity, regular resultant = 48*X**2*(-X + w)**2*(X - 1)*(3*w - 4) ; singular fourth-moment residual = -X**2*(3*X - 4)**2/45

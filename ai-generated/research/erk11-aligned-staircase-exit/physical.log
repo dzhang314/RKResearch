@@ -1,0 +1,6 @@
+contraction margin bits: scaled offset 309 Jacobian defect 105
+eight-stage degree-five injective tests [0, 1, 3, 7, 2, 11, 16, 5] and the three size-six source tests are independent on these eleven early physical coordinates (0-based): [0, 12, 11, 6, 1, 4, 3, 10, 7, 2, 8]
+first thirteen flat size-seven rank 13: [0, 1, 3, 7, 2, 36, 16, 5, 25, 64, 56, 63, 20] all seven physical leakages and eight scalar first masses nonzero; strict reverse and earliest-donor pivots separated.
+first12 grade6 rank >=10 on columns [0, 1, 3, 7, 2, 36, 16, 5, 25, 27] ; two independent null rows: coordinates 10,12 determinant in (-0.06128,-0.06127).
+first16 grade10 full rank: [0, 1, 3, 7, 2, 36, 16, 84, 56, 485, 1204, 6, 199, 771, 1089, 1137] ; forcing all six rough output masses to vanish: [3, 7, 11, 64, 63, 112]
+nonzero endpoint masses in original scalar q1 and the unique first16 ell1 certified.

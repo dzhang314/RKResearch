@@ -1,0 +1,7 @@
+# Actual real B/B-prime decoder polynomials and strict high flow
+
+"HeadDecoderLiteral.lean" binds each of the 42 decoder coefficients (seven rows, all six powers including zero) to the already checked mixed real register values. The common clearing polynomial is D_B=48 w²(w-1)(w-2)². Its two sourced factors are guarded at the actual root. The existing literal derivative coefficients then give the complete two real Horner evaluations B and B′, not just their column sums. The affine mix of both last old decoder columns is part of the check.
+
+"LiteralHighFlow.lean" proves the actual normalized incoming formula on each of the seven physical high receivers, for every reviewed ordered rooted expression. The lower taps are the literal scaled own B row minus the earlier high taps times B′; the sum over high donors reaches only genuine predecessors. The equality uses the actual strict matrix, actual reviewed child profile and true matrix clocks. It assumes no rooted order, no high honesty, and no scalar equality replacing a rough coordinate.
+
+Build the two files with repository Lean 4.36.0 and pinned Mathlib after the checked "LowHeadLiteral", "DecoderSemantics", "HighLeakReal", and "PrefixRankProfile" dependencies. Their checked axiom reports are only propext, Classical.choice and Quot.sound. These are separate decoder and row identities; the all-rooted degree-five weighted decoder reads and the active-stage mode are subsequent composition steps.

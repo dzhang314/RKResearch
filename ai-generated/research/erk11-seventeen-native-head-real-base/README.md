@@ -1,0 +1,9 @@
+# Real integer-head evaluator, literal low profile and high leakage drive
+
+These three pinned Lean modules bridge two earlier stock certificates to the same actual real RK tableau. Their scope is separated deliberately:
+
+- "HeadNumSemantic.lean": arbitrary commutative-ring Horner interpretation of the exact integer polynomials, tape algebra, homogeneity, and all finite rooted basis tests. The shape coverage remains complete for sizes five and six. Proof reports for the three selected theorems use only propext and Quot.sound.
+- "HighLeakReal.lean": the unconditioned literal high leakage drive for all seven true high receivers, with the first residual supplied by the native real root. The actual G at each supported high row includes the genuine opposite pair signs. It also proves G(1/3) = L(w), with the exact normalizer and denominator, and certifies the actual derivative divisor. No prior high rooted honesty is assumed.
+- "LowHeadLiteral.lean": every one of the twenty-one real strict low taps matches the same denominator-cleared numerator and global scale, including the affine replacement on the seventh row. The actual reviewed normalized profiles on these seven physical rows satisfy the homogeneous formula for every rooted expression. This binds the stock finite checks to actual low values, not to an unrelated model.
+
+Compile in the listed order with repository Lean 4.36.0 and pinned Mathlib, after the frozen stock "HeadNumCode" and "HeadNormalizationScaleCode", the real "HighClockTaps", "SquarePhysicalAdapter", "LowSevenNative", and "PrefixRankProfile". All three builds succeeded. The main literal theorem reports use only propext, Classical.choice and Quot.sound. What remains is the real all-rooted decoder coefficient/evaluation transport and the final high/clone small-mode application, then the shifted rooted staircase.

@@ -1,0 +1,15 @@
+import BetaReceiptData
+
+namespace ERKPhysical.BetaTables
+open Cards ClockMesh
+set_option maxRecDepth 125000
+set_option maxHeartbeats 0
+
+
+theorem cardPoly_1_2 : cardRefs 1 2=cRefs 1 2 := by decide +kernel
+theorem cardAt_1_2 : ev arRef (some (bankNodeIds[1]!)[2]!) (cRefs 1 2)=some (dID 1 2) :=
+  by decide +kernel
+#print axioms cardPoly_1_2
+#print axioms cardAt_1_2
+
+end ERKPhysical.BetaTables

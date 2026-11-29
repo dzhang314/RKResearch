@@ -325,3 +325,6 @@ integration by parts and produces the ideal integral. At j=0 it
 covers every rooted condition through 13, not just linear trees.
 The strict size-fourteen bush above proves exactness of the
 order; it is a separate certificate from the root/closure proof.
+
+[Coefficient field](FIELD.md): the physical tableau contains a degree-four
+subfield; this does not constrain unrelated 18-stage constructions.

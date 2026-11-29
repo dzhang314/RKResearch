@@ -1,0 +1,8 @@
+source (gamma,s) degrees: (4,2), (7,3), (21,9)
+two original-field s-resultants: gamma degrees 26, 78 (both caps attained)
+p=193, u=88, leading=(68, 98), gcd=1, Bezout digest=381d42a1a54c418c595e76272bc50b8f80f7e0e15c71902739921b7318f3f299
+p=977, u=754, leading=(970, 787), gcd=1, Bezout digest=627beb43a0dd2aa0076bd79b4d1e8947c6ca9212f1b9032ad48acfbb230d434c
+p=1031, u=316, leading=(283, 46), gcd=1, Bezout digest=9432578648b9cb2b0f794b93aba0c4435bb5a031a0af2a1b51584760055cab7e
+stdlib p=193,u=88: 82 diagonal and 12 fourth-clock samples each; fixed Sylvester sizes 5,11
+degrees 26 78 leading 68 98 Bezout degrees 77 25
+coefficientwise Bezout=1; digest=381d42a1a54c418c595e76272bc50b8f80f7e0e15c71902739921b7318f3f299

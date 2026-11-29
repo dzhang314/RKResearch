@@ -1,0 +1,10 @@
+Exceptional earliest r=y=3/4: both exact univariate t gcds are 1.
+On live earliest denominator, r=3/4 forces y=3/4 in either charge branch.
+Regular axes: degree-30 factors, plus (r-3/4)^16, (r²-8r/3+2)^8 or (y-3/4)^16, y^16.
+Zero-charge axes: only the displayed boundary factors; the r quadratic is strictly positive.
+Exact zero-pivot matching: regular r factor divides Res_y(m0,m1), keeping lc_y(m0) live.
+0: exact real false-regular match in y box 31, r=[-4.6178837135757 +/- 4.81e-14], y=[5.8090851514316 +/- 4.36e-14].
+1: exact real false-regular match in y box 7, r=[0.24074210894057 +/- 3.88e-16], y=[0.21682358751925 +/- 4.66e-16].
+2: exact real false-regular match in y box 10, r=[1.0301955257461 +/- 1.20e-14], y=[0.28880122612522 +/- 2.90e-15].
+3: exact real false-regular match in y box 30, r=[1.0921339796086 +/- 2.68e-14], y=[2.7304138125620 +/- 1.49e-14].
+All four real regular survivors have m0=m1=0 exactly, contradicting regularity.

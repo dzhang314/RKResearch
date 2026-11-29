@@ -1,0 +1,12 @@
+Lean 4.36.0; Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842; serialized -j1 -M4400.
+D13OldBankData, D13OldBankActions, DecodePower0/1/2, DecodeModes, Decode:
+  kernel checks passed, including literal_old_poles, norm_A_power4, norm_A_mode1,
+  norm_decode_power and norm_decode_mode2.
+D13OldBankCopy0/5/7, Copies, Raw: each checked. The copyJ0, copyJ5, and copyJ7
+  receipts report only propext, Classical.choice, Quot.sound.
+D13OldBankTrace: old_profile and normDecoder_trace checked.
+D13OldBankShift: physical_old_copy_e, physical_old_copy_j and physical_old_trace checked.
+D13LiteralEndpoint: literal_fold_exact and real_dirk13_exact_eighteen checked.
+All reported named theorem axiom sets: propext, Classical.choice, Quot.sound.
+No external decision procedure, code-generator equality, mathematical order hypothesis,
+or native_decide axiom is used by the endpoint.

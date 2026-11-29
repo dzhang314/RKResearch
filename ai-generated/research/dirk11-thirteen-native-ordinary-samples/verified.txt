@@ -1,0 +1,6 @@
+Lean 4.36.0 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9; Mathlib 4.36.0 fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+PASS DIRK11RealOrdinaryGuards  SHA-256 ce898c242cc4fefe3bf7409912b14cae6629f88edcb1a33eee9a14ea6f263695
+PASS DIRK11OrdinarySampleAlgebra  SHA-256 e131e197df93f3b1892ce69bd2207c4bc200db3befb7e986cc5d2107e91d5ab1
+PASS DIRK11RealOrdinaryReads  SHA-256 1e89ac0efbc59f54cfea602028a68b7981f115c66995e3984f8ee69614129f26
+PASS DIRK11RealOldReverseSources  SHA-256 69cca180613c117f577f221387bc738856b753d0708112b3a2bddc1ce7530810
+Generated guards reproduced byte-for-byte. All printed theorems depend only on [propext, Classical.choice, Quot.sound].

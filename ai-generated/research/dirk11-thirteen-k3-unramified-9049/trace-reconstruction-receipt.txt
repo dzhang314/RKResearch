@@ -1,0 +1,2 @@
+Exact quartic root a: maximum numerator coefficient bits 2753
+Exact conditional cubic root p0: maximum numerator coefficient bits 8350

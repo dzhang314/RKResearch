@@ -1,0 +1,1 @@
+All 195 coefficient/weight/clock coordinates at exponent 4 reduce entrywise to the published exponent-2 literal.

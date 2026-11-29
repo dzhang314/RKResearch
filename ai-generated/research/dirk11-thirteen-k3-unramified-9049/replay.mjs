@@ -1,73 +1,78 @@
 import {readFileSync, writeFileSync} from "node:fs";
 
-const d=JSON.parse(readFileSync(process.argv[2],"utf8")), p=d.prime, n=d.modulus.length-1;
-const e=Number(process.env.RK_EXPONENT||"1"), m=p**e;
-if(p!==9049||n!==360||!(e===1||e===2))throw Error("Expected the degree-360 9049 seed and exponent 1 or 2");
-const res=(x,q)=>((x%q)+q)%q, mod=x=>res(x,m), red=x=>res(x,p);
+const d=JSON.parse(readFileSync(process.argv[2],"utf8"));
+const e=Number(process.env.RK_EXPONENT||"4");
+if(!Number.isInteger(e)||e<1||e>4||d.prime!==9049||d.modulus.length!==361) throw Error("unexpected seed or precision");
+
+const p=9049,n=360,bigMod=9049n**BigInt(e),m=Number(bigMod);
+const res=(x,q)=>{const r=x%q;return r<0?r+q:r;};
+const red=x=>res(x,p);
+const mod=x=>res(x,m);
+function plus(x,y){return x<m-y?x+y:x-(m-y);}
+function neg(x){return x?m-x:0;}
+function times(x,y){if(!x||!y)return 0; if(x===1)return y; if(y===1)return x;return Number((BigInt(x)*BigInt(y))%bigMod);}
 function scalarInv(x,q=m){
- let a=q,b=res(x,q),u=0,v=1;
- while(b){const k=Math.floor(a/b);[a,b]=[b,a-k*b];[u,v]=[v,u-k*v];}
- if(a!==1)throw Error("nonunit scalar");
- return res(u,q);
+ const Q=BigInt(q);let a=Q,b=(BigInt(x)%Q+Q)%Q,u=0n,v=1n;
+ while(b){const k=a/b;[a,b]=[b,a-k*b];[u,v]=[v,u-k*v];}
+ if(a!==1n) throw Error("nonunit scalar");
+ return Number((u%Q+Q)%Q);
 }
 const trim=A=>{while(A.length&&A[A.length-1]===0)A.pop();return A;};
 const c=i=>mod(i)===0?[]:[mod(i)];
-const F=e===1?d.modulus:(()=>{
- const co=JSON.parse(readFileSync(process.env.RK_MODULUS,"utf8"));
- const a=co.map(v=>Number(BigInt(v)%BigInt(m)));
- const u=scalarInv(a.at(-1));
- const f=a.map(z=>mod(z*u));
- if(f.length!==361||f.at(-1)!==1||f.some((z,i)=>red(z)!==d.modulus[i]))throw Error("Wrong integer lift of D360");
- return f;
-})();
-const add=(a,b)=>trim(Array.from({length:Math.max(a.length,b.length)},(_,i)=>mod((a[i]||0)+(b[i]||0))));
-const scale=(a,u)=>trim(a.map(v=>mod(v*u)));
-const sub=(a,b)=>add(a,scale(b,-1));
+const dc=JSON.parse(readFileSync(process.env.RK_MODULUS||new URL("./d360.json",import.meta.url),"utf8")).map(v=>Number((BigInt(v)%bigMod+bigMod)%bigMod));
+const iLead=scalarInv(dc.at(-1));
+const F=dc.map(v=>times(v,iLead));
+if(F.length!==361||F.at(-1)!==1||F.some((v,i)=>red(v)!==d.modulus[i]))throw Error("wrong modulus");
+const add=(a,b)=>trim(Array.from({length:Math.max(a.length,b.length)},(_,i)=>plus(a[i]||0,b[i]||0)));
+const scale=(a,u)=>trim(a.map(v=>times(v,mod(u))));
+const sub=(a,b)=>trim(Array.from({length:Math.max(a.length,b.length)},(_,i)=>plus(a[i]||0,neg(b[i]||0))));
 const asPrime=a=>trim(a.map(red));
-
-const rev=F.slice().reverse(), finv=[1], packCache=new WeakMap(), width=e===1?10:16;
-for(let i=1;i<n;i++){let v=0;for(let j=1;j<=i;j++)v=mod(v+rev[j]*finv[i-j]);finv.push(mod(-v));}
+const rev=F.slice().reverse(),finv=[1],packCache=new WeakMap();
+const width=Math.ceil((2*bigMod.toString(2).length+10)/4);
+for(let i=1;i<n;i++){let v=0n;for(let j=1;j<=i;j++)v+=BigInt(rev[j])*BigInt(finv[i-j]);finv.push(Number((bigMod-v%bigMod)%bigMod));}
 function pack(a){if(!packCache.has(a))packCache.set(a,BigInt("0x"+a.slice().reverse().map(x=>x.toString(16).padStart(width,"0")).join("")));return packCache.get(a);}
 function conv(a,b){
  if(!a.length||!b.length)return [];
- const h=(pack(a)*pack(b)).toString(16).padStart((a.length+b.length-1)*width,"0"), out=[];
- for(let i=h.length;i>0;i-=width){
-  const u=h.slice(i-width,i);
-  out.push(e===1?mod(parseInt(u,16)):Number(BigInt("0x"+u)%BigInt(m)));
- }
+ const h=(pack(a)*pack(b)).toString(16).padStart((a.length+b.length-1)*width,"0"),out=[];
+ for(let i=h.length;i>0;i-=width)out.push(Number(BigInt("0x"+h.slice(i-width,i))%bigMod));
  return out;
 }
 function mul(a,b){
  if(!a.length||!b.length)return [];
  if(a.length===1)return scale(b,a[0]);
  if(b.length===1)return scale(a,b[0]);
- let h;
- if(Math.min(a.length,b.length)<=5){
-  h=Array(a.length+b.length-1).fill(0);
-  for(let i=0;i<a.length;i++)for(let j=0;j<b.length;j++)h[i+j]=mod(h[i+j]+a[i]*b[j]);
-  for(let i=h.length-1;i>=n;i--){const t=h[i];for(let j=0;j<n;j++)h[i-n+j]=mod(h[i-n+j]-t*F[j]);}
-  return trim(h.slice(0,n));
- }
- h=conv(a,b);
+ const h=conv(a,b);
  if(h.length<=n)return trim(h);
  const high=h.slice(n).reverse();
  const q=conv(high,finv).slice(0,high.length).reverse();
  const u=conv(q,F);
- return trim(h.slice(0,n).map((x,i)=>mod(x-u[i])));
+ return trim(h.slice(0,n).map((x,i)=>plus(x,neg(u[i]))));
 }
 function pow(a,k){let v=[1];for(;k;k>>=1n){if(k&1n)v=mul(v,a);if(k>1n)a=mul(a,a);}return v;}
 function spow(a,k){let v=1;for(;k;k>>=1){if(k&1)v=red(v*a);a=red(a*a);}return v;}
-function divmod(a,b){const r=a.slice(),qd=a.length-b.length+1,q=Array(Math.max(0,qd)).fill(0),u=scalarInv(b.at(-1),p);for(let j=qd-1;j>=0;j--){q[j]=red(r[j+b.length-1]*u);for(let i=0;i<b.length;i++)r[i+j]=red(r[i+j]-q[j]*b[i]);}return [trim(q),trim(r)];}
+function divmod(a,b){
+ const r=a.slice(),qd=a.length-b.length+1,q=Array(Math.max(0,qd)).fill(0),u=spow(b.at(-1),p-2);
+ for(let j=qd-1;j>=0;j--){q[j]=red(r[j+b.length-1]*u);for(let i=0;i<b.length;i++)r[i+j]=red(r[i+j]-q[j]*b[i]);}
+ return [trim(q),trim(r)];
+}
+function primeStep(s,q,t){
+ const r=Array(Math.max(s.length,q.length+t.length-1)).fill(0);
+ for(let i=0;i<s.length;i++)r[i]=s[i];
+ for(let i=0;i<q.length;i++)for(let j=0;j<t.length;j++)r[i+j]-=q[i]*t[j];
+ for(let i=r.length-1;i>=n;i--){const k=red(r[i]);for(let j=0;j<n;j++)r[i-n+j]-=k*d.modulus[j];}
+ return trim(r.slice(0,n).map(red));
+}
 function inv(a){
  let x=d.modulus,y=asPrime(a),s=[],t=[1];
- while(y.length){const [q,r]=divmod(x,y);[x,y]=[y,r];[s,t]=[t,asPrime(sub(s,mul(q,t)))];}
+ while(y.length){const [q,r]=divmod(x,y);[x,y]=[y,r];[s,t]=[t,primeStep(s,q,t)];}
  if(x.length!==1)throw Error("nonunit");
- let u=asPrime(scale(s,scalarInv(x[0],p)));
- if(e===2)u=mul(u,sub([2],mul(a,u)));
+ let u=s.map(v=>red(v*spow(x[0],p-2)));
+ for(let k=1;k<e;k*=2)u=mul(u,sub([2],mul(a,u)));
  if(sub(mul(a,u),[1]).length)throw Error("inverse check");
  return u;
 }
 function resultant(a,b){a=asPrime(a);b=asPrime(b);let r=1;while(b.length>1){if((a.length&1)===0&&(b.length&1)===0)r=red(-r);const k=divmod(a,b)[1];if(!k.length)return 0;r=red(r*spow(b.at(-1),a.length-k.length));[a,b]=[b,k];}return b.length?red(r*spow(b[0],a.length-1)):0;}
+
 const z=[0,1], J4=[1,-14,56,-84,42].map(mod),J5=[-1,20,-120,300,-330,132].map(mod);
 const eva=(P,x)=>P.reduceRight((v,k)=>add(mul(v,x),c(k)),[]);
 const j4z=eva(J4,z), j5z=eva(J5,z);
@@ -88,7 +93,8 @@ function lift(P,initial){
  const dP=P.slice(1).map((v,i)=>scale(v,i+1));
  const y0=peval(P,initial);
  if(asPrime(y0).length)throw Error("not a residue root");
- const r=e===1?initial:sub(initial,divide(y0,peval(dP,initial)));
+ let r=initial;
+ for(let k=1;k<e;k*=2)r=sub(r,divide(peval(P,r),peval(dP,r)));
  if(peval(P,r).length)throw Error("not a lifted root");
  return r;
 }

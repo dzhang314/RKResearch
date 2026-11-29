@@ -9,7 +9,7 @@ from flint import fmpz_mod_poly_ctx
 
 t=json.loads(Path(sys.argv[1]).read_text())
 p,e=t["prime"],t["exponent"]
-assert p==9049 and e in (1,2)
+assert p==9049 and e in (1,2,3,4)
 m=p**e
 ring=fmpz_mod_poly_ctx(m)
 mod=ring(t["modulus"])

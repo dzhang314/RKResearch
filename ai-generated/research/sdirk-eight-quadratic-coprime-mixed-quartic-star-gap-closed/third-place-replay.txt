@@ -1,0 +1,132 @@
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+regular early slopes and fitted shape [(3, 4), (6, 4), (7, 7), (7, 8), (2, 4), (5, 4)] (4, 7, 10) (2, 12, 10)
+original fourth spectrum fourth [(2, 1), (3, 1), (8, 1), (32, 1), (46, 1), (90, 1), (202, 1), (394, 1), (689, 1), (1217, 1), (133, 2), (1, 4), (1, 4), (8, 4), (14, 4), (15, 4), (17, 4), (24, 4), (36, 4), (56, 4), (1, 6), (1, 16), (2, 16), (4, 16), (30, 18), (30, 36), (2, 38), (12, 64), (3, 84)]
+exact linear original subresultant center 18 36 188 188 35
+exact linear original subresultant center 19 56 174 174 55
+arithmetic middle input degrees [(0, 19, 24), (0, 76, 86), (3, 19, 23), (2, 19, 22), (7, 21, 35)]
+complete reduced fixed-grade secondary projector 65519 0 arithEarlySixth4 94 249 33016 29984
+initial primary 4 65519 29984
+complete diagnostic padded secondary arithEarly4co0 94 216 28808 26180
+new diagnostic common diameter 4 65519 0 11010
+complete diagnostic padded secondary arithEarly4co1 94 357 45164 40892
+new diagnostic common diameter 4 65519 1 10914
+complete diagnostic padded secondary arithEarly4co2 94 249 31982 28802
+new diagnostic common diameter 4 65519 2 10758
+middle reflected original fourth spectrum 1585 [(689, 1), (24, 2), (30, 2), (56, 2), (2, 4), (30, 8), (1, 8), (2, 8), (4, 8), (12, 18), (3, 52)]
+diagnostic common fourth vs existing original factors 4 65519 [('R1', 3, [3, 3]), ('R13', 8, [8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8]), ('R14', 14, [14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14]), ('R15', 15, [15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15]), ('M1', 24, [24, 24, 24, 24, 24, 24, 24, 24]), ('R18', 36, [36, 36, 36, 36, 36, 36, 36, 36, 36, 36, 36, 36]), ('M3', 56, [56, 56, 56, 56, 56, 56, 56, 56]), ('R20', 1, [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]), ('M6', 1, [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]), ('M7', 2, [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]), ('M8', 4, [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]), ('M2', 30, [30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30]), ('M5', 30, [30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30]), ('M4', 2, [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]), ('M9', 12, [12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12]), ('M10', 3, [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3])] unseen degree 0
+original forbidden centers removed from full-degree primary 4 65519 0 1 3 known length 2 residue components [1, 2]
+original forbidden centers removed from full-degree primary 4 65519 0 13 8 known length 12 residue components [1, 1, 6]
+original forbidden centers removed from full-degree primary 4 65519 0 14 14 known length 12 residue components [1, 2, 5, 6]
+original forbidden centers removed from full-degree primary 4 65519 0 15 15 known length 12 residue components [1, 2, 6, 6]
+original forbidden centers removed from full-degree primary 4 65519 0 17 24 known length 14 residue components [1, 1, 4, 18]
+original forbidden centers removed from full-degree primary 4 65519 0 18 36 known length 12 residue components [1, 17, 18]
+original forbidden centers removed from full-degree primary 4 65519 0 19 56 known length 16 residue components [2, 12, 20, 22]
+original forbidden centers removed from full-degree primary 4 65519 0 24 30 known length 38 residue components [1, 1, 1, 2, 3, 6, 16]
+original forbidden centers removed from full-degree primary 4 65519 0 25 30 known length 147 residue components [8, 10, 12]
+original forbidden centers removed from full-degree primary 4 65519 0 27 12 known length 348 residue components [1, 11]
+remaining source-certified joint fourth-terminal upper bound 4 65519 0 10758 1208
+finite terminal original degrees / all residue joint units on terminal-infinity exceptional 20 1 [85, 239] 65519 1
+whole original quartic bad-z height removed before testing all remaining terminals 4 4 65519 0
+finite terminal original degrees / all residue joint units on terminal-infinity exceptional 26 2 [89, 236] 65519 2
+all raw common degrees on verified residual support 4 0 65519 1 3 2 [3]
+all raw common degrees on verified residual support 4 0 65519 13 8 12 [8]
+all raw common degrees on verified residual support 4 0 65519 14 14 12 [14]
+all raw common degrees on verified residual support 4 0 65519 15 15 12 [15]
+all raw common degrees on verified residual support 4 0 65519 17 24 8 [24]
+all raw common degrees on verified residual support 4 0 65519 18 36 12 [36]
+all raw common degrees on verified residual support 4 0 65519 19 56 8 [56]
+all raw common degrees on verified residual support 4 0 65519 24 30 36 [30]
+all raw common degrees on verified residual support 4 0 65519 25 30 126 [30]
+all raw common degrees on verified residual support 4 0 65519 27 12 264 [12]
+all raw common degrees on verified residual support 4 0 65519 20 1 40 [1]
+all raw common degrees on verified residual support 4 0 65519 21 1 76 [1]
+all raw common degrees on verified residual support 4 0 65519 22 2 32 [2]
+all raw common degrees on verified residual support 4 0 65519 23 4 32 [4]
+all raw common degrees on verified residual support 4 0 65519 26 2 114 [2]
+all raw common degrees on verified residual support 4 0 65519 28 3 224 [3]
+complete remaining original physical placement test 4 65519 0 unpaid common degree 0
+independent full third-place closure with unsplit and split supports 4 65519 0 0 29
+exact linear original subresultant center 18 36 188 188 35
+exact linear original subresultant center 19 56 174 174 55
+complete reduced fixed-grade secondary projector 65519 9720 arithEarlySixth2 94 249 34012 30988
+initial primary 2 65519 30988
+complete diagnostic padded secondary arithEarly2co0v9720 94 216 29390 26818
+new diagnostic common diameter 2 65519 0 11921
+complete diagnostic padded secondary arithEarly2co1v9720 94 357 46592 42336
+new diagnostic common diameter 2 65519 1 11801
+complete diagnostic padded secondary arithEarly2co2v9720 94 249 33542 30418
+new diagnostic common diameter 2 65519 2 11741
+diagnostic common fourth vs existing original factors 2 65519 [('R1', 3, [3, 3]), ('R13', 8, [8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8]), ('R14', 14, [14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14]), ('R15', 15, [15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15]), ('M1', 24, [24, 24, 24, 24, 24, 24, 24, 24]), ('R18', 36, [36, 36, 36, 36, 36, 36, 36, 36, 36, 36, 36, 36]), ('M3', 56, [56, 56, 56, 56, 56, 56, 56, 56]), ('R20', 1, [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]), ('M6', 1, [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]), ('M7', 2, [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]), ('M8', 4, [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]), ('M2', 30, [30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30]), ('M5', 30, [30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30]), ('M4', 2, [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]), ('M9', 12, [12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12]), ('M10', 3, [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3])] unseen degree 0
+original forbidden centers removed from full-degree primary 2 65519 9720 1 3 known length 2 residue components [1, 2]
+original forbidden centers removed from full-degree primary 2 65519 9720 13 8 known length 12 residue components [1, 1, 6]
+original forbidden centers removed from full-degree primary 2 65519 9720 14 14 known length 12 residue components [1, 2, 5, 6]
+original forbidden centers removed from full-degree primary 2 65519 9720 15 15 known length 12 residue components [1, 2, 6, 6]
+original forbidden centers removed from full-degree primary 2 65519 9720 17 24 known length 14 residue components [1, 1, 4, 18]
+original forbidden centers removed from full-degree primary 2 65519 9720 18 36 known length 12 residue components [1, 17, 18]
+original forbidden centers removed from full-degree primary 2 65519 9720 19 56 known length 16 residue components [2, 12, 20, 22]
+original forbidden centers removed from full-degree primary 2 65519 9720 24 30 known length 38 residue components [1, 1, 1, 2, 3, 6, 16]
+original forbidden centers removed from full-degree primary 2 65519 9720 25 30 known length 147 residue components [8, 10, 12]
+original forbidden centers removed from full-degree primary 2 65519 9720 27 12 known length 348 residue components [1, 11]
+remaining source-certified joint fourth-terminal upper bound 2 65519 9720 11741 2191
+finite terminal original degrees / all residue joint units on terminal-infinity exceptional 20 1 [85, 239] 65519 1
+whole original quartic bad-z height removed before testing all remaining terminals 2 4 65519 9720
+finite terminal original degrees / all residue joint units on terminal-infinity exceptional 26 2 [89, 236] 65519 2
+all raw common degrees on verified residual support 2 9720 65519 1 3 2 [3]
+all raw common degrees on verified residual support 2 9720 65519 13 8 12 [8]
+all raw common degrees on verified residual support 2 9720 65519 14 14 12 [14]
+all raw common degrees on verified residual support 2 9720 65519 15 15 12 [15]
+all raw common degrees on verified residual support 2 9720 65519 17 24 8 [24]
+all raw common degrees on verified residual support 2 9720 65519 18 36 12 [36]
+all raw common degrees on verified residual support 2 9720 65519 19 56 8 [56]
+all raw common degrees on verified residual support 2 9720 65519 24 30 36 [30]
+all raw common degrees on verified residual support 2 9720 65519 25 30 126 [30]
+all raw common degrees on verified residual support 2 9720 65519 27 12 264 [12]
+all raw common degrees on verified residual support 2 9720 65519 20 1 40 [1]
+all raw common degrees on verified residual support 2 9720 65519 21 1 63 [1]
+all raw common degrees on verified residual support 2 9720 65519 22 2 56 [1, 2]
+all raw common degrees on verified residual support 2 9720 65519 23 4 32 [4]
+all raw common degrees on verified residual support 2 9720 65519 26 2 114 [2]
+all raw common degrees on verified residual support 2 9720 65519 28 3 548 [3]
+complete remaining original physical placement test 2 65519 9720 unpaid common degree 0
+independent full third-place closure with unsplit and split supports 2 65519 9720 0 29
+complete reduced fixed-grade secondary projector 65519 -9720 arithEarlySixth2 94 249 34012 30988
+initial primary 2 65519 30988
+complete diagnostic padded secondary arithEarly2co0v-9720 94 216 29390 26818
+new diagnostic common diameter 2 65519 0 11921
+complete diagnostic padded secondary arithEarly2co1v-9720 94 357 46592 42336
+new diagnostic common diameter 2 65519 1 11801
+complete diagnostic padded secondary arithEarly2co2v-9720 94 249 33542 30418
+new diagnostic common diameter 2 65519 2 11741
+diagnostic common fourth vs existing original factors 2 65519 [('R1', 3, [3, 3]), ('R13', 8, [8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8]), ('R14', 14, [14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14]), ('R15', 15, [15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15]), ('M1', 24, [24, 24, 24, 24, 24, 24, 24, 24]), ('R18', 36, [36, 36, 36, 36, 36, 36, 36, 36, 36, 36, 36, 36]), ('M3', 56, [56, 56, 56, 56, 56, 56, 56, 56]), ('R20', 1, [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]), ('M6', 1, [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]), ('M7', 2, [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]), ('M8', 4, [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]), ('M2', 30, [30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30]), ('M5', 30, [30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30]), ('M4', 2, [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]), ('M9', 12, [12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12]), ('M10', 3, [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3])] unseen degree 0
+original forbidden centers removed from full-degree primary 2 65519 -9720 1 3 known length 2 residue components [1, 2]
+original forbidden centers removed from full-degree primary 2 65519 -9720 13 8 known length 12 residue components [1, 1, 6]
+original forbidden centers removed from full-degree primary 2 65519 -9720 14 14 known length 12 residue components [1, 2, 5, 6]
+original forbidden centers removed from full-degree primary 2 65519 -9720 15 15 known length 12 residue components [1, 2, 6, 6]
+original forbidden centers removed from full-degree primary 2 65519 -9720 17 24 known length 14 residue components [1, 1, 4, 18]
+original forbidden centers removed from full-degree primary 2 65519 -9720 18 36 known length 12 residue components [1, 17, 18]
+original forbidden centers removed from full-degree primary 2 65519 -9720 19 56 known length 16 residue components [2, 12, 20, 22]
+original forbidden centers removed from full-degree primary 2 65519 -9720 24 30 known length 38 residue components [1, 1, 1, 2, 3, 6, 16]
+original forbidden centers removed from full-degree primary 2 65519 -9720 25 30 known length 147 residue components [8, 10, 12]
+original forbidden centers removed from full-degree primary 2 65519 -9720 27 12 known length 348 residue components [1, 11]
+remaining source-certified joint fourth-terminal upper bound 2 65519 -9720 11741 2191
+finite terminal original degrees / all residue joint units on terminal-infinity exceptional 20 1 [85, 239] 65519 1
+whole original quartic bad-z height removed before testing all remaining terminals 2 4 65519 -9720
+finite terminal original degrees / all residue joint units on terminal-infinity exceptional 26 2 [89, 236] 65519 2
+all raw common degrees on verified residual support 2 -9720 65519 1 3 2 [3]
+all raw common degrees on verified residual support 2 -9720 65519 13 8 12 [8]
+all raw common degrees on verified residual support 2 -9720 65519 14 14 12 [14]
+all raw common degrees on verified residual support 2 -9720 65519 15 15 12 [15]
+all raw common degrees on verified residual support 2 -9720 65519 17 24 8 [24]
+all raw common degrees on verified residual support 2 -9720 65519 18 36 12 [36]
+all raw common degrees on verified residual support 2 -9720 65519 19 56 8 [56]
+all raw common degrees on verified residual support 2 -9720 65519 24 30 36 [30]
+all raw common degrees on verified residual support 2 -9720 65519 25 30 126 [30]
+all raw common degrees on verified residual support 2 -9720 65519 27 12 264 [12]
+all raw common degrees on verified residual support 2 -9720 65519 20 1 40 [1]
+all raw common degrees on verified residual support 2 -9720 65519 21 1 63 [1]
+all raw common degrees on verified residual support 2 -9720 65519 22 2 56 [1, 2]
+all raw common degrees on verified residual support 2 -9720 65519 23 4 32 [4]
+all raw common degrees on verified residual support 2 -9720 65519 26 2 114 [2]
+all raw common degrees on verified residual support 2 -9720 65519 28 3 548 [3]
+complete remaining original physical placement test 2 65519 -9720 unpaid common degree 0
+independent full third-place closure with unsplit and split supports 2 65519 -9720 0 29

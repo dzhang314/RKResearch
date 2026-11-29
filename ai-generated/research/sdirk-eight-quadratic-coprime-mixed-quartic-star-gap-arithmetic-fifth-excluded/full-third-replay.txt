@@ -1,0 +1,38 @@
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+regular early slopes and fitted shape [(3, 4), (6, 4), (7, 7), (7, 8), (2, 4), (5, 4)] (4, 7, 10) (2, 12, 10)
+arithmetic middle input degrees [(0, 19, 24), (0, 76, 86), (3, 19, 23), (2, 19, 22), (7, 21, 35)]
+initial primary 5 65519 27562
+new diagnostic common diameter 5 65519 0 10198
+new diagnostic common diameter 5 65519 1 10150
+new diagnostic common diameter 5 65519 2 10090
+original fourth spectrum fourth [(2, 1), (3, 1), (8, 1), (32, 1), (46, 1), (90, 1), (202, 1), (394, 1), (689, 1), (1217, 1), (133, 2), (1, 4), (1, 4), (8, 4), (14, 4), (15, 4), (17, 4), (24, 4), (36, 4), (56, 4), (1, 6), (1, 16), (2, 16), (4, 16), (30, 18), (30, 36), (2, 38), (12, 64), (3, 84)]
+middle reflected original fourth spectrum 1585 [(689, 1), (24, 2), (30, 2), (56, 2), (2, 4), (30, 8), (1, 8), (2, 8), (4, 8), (12, 18), (3, 52)]
+diagnostic common fourth vs existing original factors 5 65519 [('R1', 3, [3, 3]), ('R13', 8, [8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8]), ('R14', 14, [14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14]), ('R15', 15, [15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15]), ('M1', 24, [24, 24, 24, 24, 24, 24, 24, 24]), ('R18', 36, [36, 36, 36, 36, 36, 36, 36, 36, 36, 36, 36, 36]), ('R20', 1, [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]), ('M6', 1, [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]), ('M2', 30, [30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30]), ('M5', 30, [30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30]), ('M4', 2, [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]), ('M9', 12, [12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12]), ('M10', 3, [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3])] unseen degree 0
+exact linear original subresultant center 18 36 188 188 35
+original forbidden centers removed from full-degree primary 5 65519 0 1 3 known length 2 residue components [1, 2]
+original forbidden centers removed from full-degree primary 5 65519 0 13 8 known length 12 residue components [1, 1, 6]
+original forbidden centers removed from full-degree primary 5 65519 0 14 14 known length 12 residue components [1, 2, 5, 6]
+original forbidden centers removed from full-degree primary 5 65519 0 15 15 known length 12 residue components [1, 2, 6, 6]
+original forbidden centers removed from full-degree primary 5 65519 0 17 24 known length 14 residue components [1, 1, 4, 18]
+original forbidden centers removed from full-degree primary 5 65519 0 18 36 known length 12 residue components [1, 17, 18]
+original forbidden centers removed from full-degree primary 5 65519 0 24 30 known length 38 residue components [1, 1, 1, 2, 3, 6, 16]
+original forbidden centers removed from full-degree primary 5 65519 0 25 30 known length 147 residue components [8, 10, 12]
+original forbidden centers removed from full-degree primary 5 65519 0 27 12 known length 290 residue components [1, 11]
+remaining source-certified joint fourth-terminal upper bound 5 65519 0 10090 1516
+finite terminal original degrees / all residue joint units on terminal-infinity exceptional 20 1 [77, 239] 65519 1
+finite terminal original degrees / all residue joint units on terminal-infinity exceptional 26 2 [81, 236] 65519 2
+entire pre-removal common projection assigned only at checked support 65519 1 3 2 [3]
+entire pre-removal common projection assigned only at checked support 65519 13 8 12 [8]
+entire pre-removal common projection assigned only at checked support 65519 14 14 12 [14]
+entire pre-removal common projection assigned only at checked support 65519 15 15 12 [15]
+entire pre-removal common projection assigned only at checked support 65519 17 24 8 [24]
+entire pre-removal common projection assigned only at checked support 65519 18 36 12 [36]
+entire pre-removal common projection assigned only at checked support 65519 24 30 36 [30]
+entire pre-removal common projection assigned only at checked support 65519 25 30 126 [30]
+entire pre-removal common projection assigned only at checked support 65519 27 12 220 [12]
+entire pre-removal common projection assigned only at checked support 65519 20 1 40 [1]
+entire pre-removal common projection assigned only at checked support 65519 21 1 12 [1]
+entire pre-removal common projection assigned only at checked support 65519 26 2 114 [2]
+entire pre-removal common projection assigned only at checked support 65519 28 3 412 [3]
+genuine fifth exceptional removals and remaining joint height upper 65519 [(20, 1, 40), (21, 1, 12), (26, 2, 114), (28, 3, 428)] unpaid residue degree 0
+three-place full source-supported residual control 65519 24

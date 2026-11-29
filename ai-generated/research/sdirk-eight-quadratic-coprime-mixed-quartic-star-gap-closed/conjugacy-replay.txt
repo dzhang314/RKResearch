@@ -1,0 +1,12 @@
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+regular early slopes and fitted shape [(3, 4), (6, 4), (7, 7), (7, 8), (2, 4), (5, 4)] (4, 7, 10) (2, 12, 10)
+arithmetic middle input degrees [(0, 19, 24), (0, 76, 86), (3, 19, 23), (2, 19, 22), (7, 21, 35)]
+literal gate conjugacy 0 (0, 0, 0, 1)
+literal gate conjugacy 1 (4, 26, 34, 1)
+literal gate conjugacy 2 (3, 26, 36, 0)
+literal gate conjugacy 3 (4, 19, 24, 1)
+literal gate conjugacy 4 (7, 21, 35, 0)
+literal gate conjugacy 5 (4, 26, 35, 1)
+literal gate conjugacy 6 (0, 66, 94, 1)
+literal gate conjugacy 7 (2, 8, 14, 0)
+complete original second/third silence conjugacy for true sixth, cubic and every companion

@@ -1,0 +1,15 @@
+monic L4 irreducible at base-field place 167 77 138; K(alpha)/K degree 4
+arithmetic linearized shape-pencil entries gamma,z,s [[(7, 1, 5), (6, 1, 5), (5, 1, 5)], [(7, 1, 5), (6, 1, 5), (5, 1, 5)], [(19, 1, 13), (18, 1, 13), (17, 1, 13)]] cross-products [(11, 2, 10), (12, 2, 10), (13, 2, 10)] det (30, 3, 23)
+arithmetic fourth linear row full bidegrees [(18, 2, 13), (17, 2, 13), (16, 2, 13)]
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+exact terminal minors grades (g,z,s): (20, 3, 17) (22, 4, 20) genuine 7x7 Sylvester (122, 0, 68) true factors (15, 12, 12, 1, 1, 1, 1, 1, 1, 6) retained (101, 0, 24)
+unit-weight sum of all 10 rank-safe minors (g,z,s,y) (41, 4, 34, 6) fifth graph (4, 0, 2, 2)
+original gamma quartic algebra: degree-24 R=(x-q)^2 R22, verified multiplication-back; fifth and ratio not divided
+actual site 2 place (1129, 203, 238, 100, 122) parent degrees/LC 24 580 244 488 Bezout 55e4d943cc6cb94376b1933fd68b0360dce29dd64f6bc3ead014e25819f6f1aa
+actual site 3 place (1129, 203, 238, 100, 388) parent degrees/LC 24 128 244 268 Bezout 3dd773b11adfc8beff73c22e85a33536832e4437ce1a98b3b18936475edcb855
+actual site 9 place (1129, 203, 238, 100, 557) parent degrees/LC 24 309 244 39 Bezout 6a899c4678fe088dcc363542de151ae81d39c278bcb4226349edd0867dc500fc
+actual site 10 place (1129, 203, 238, 214, 916) parent degrees/LC 22 6 244 1066 Bezout 6ccc75b21396762596569e1d23443af134857b728ff426d9e6dbdf5be79a3d9f
+actual site 2 place (1783, 79, 191, 46, 1761) parent degrees/LC 24 1640 244 87 Bezout 8c2184b54e4fbe39ce3437514af8bb26d29d5391ed92199e0160f99e76b363fa
+actual site 3 place (1783, 79, 191, 46, 1649) parent degrees/LC 24 1197 244 1466 Bezout ee20426fd69ef4311c4e01850470bb67d4f1646b65e5871bd3ed814bc819df79
+actual site 9 place (1783, 79, 191, 46, 1142) parent degrees/LC 24 842 244 587 Bezout 97567e43f4f060fe4c9ee083a1e5464e2d878311329386682e3e1c88b7d473cc
+actual site 10 place (1783, 79, 191, 46, 1738) parent degrees/LC 22 66 244 1557 Bezout 26e452674c8f18bac682250236383c8d091bb834c103bbdd9fbf05b7c762bbc6

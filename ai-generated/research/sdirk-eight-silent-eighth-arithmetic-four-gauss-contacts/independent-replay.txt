@@ -1,0 +1,4 @@
+p=1783 independent Gauss slice gamma 1761 46 clocks, nine fifths each, degree/LC 24 1640 244 87 Bezout 8c2184b54e4fbe39ce3437514af8bb26d29d5391ed92199e0160f99e76b363fa
+p=1783 independent Gauss slice gamma 1649 46 clocks, nine fifths each, degree/LC 24 1197 244 1466 Bezout ee20426fd69ef4311c4e01850470bb67d4f1646b65e5871bd3ed814bc819df79
+p=1783 independent Gauss slice gamma 1142 46 clocks, nine fifths each, degree/LC 24 842 244 587 Bezout 97567e43f4f060fe4c9ee083a1e5464e2d878311329386682e3e1c88b7d473cc
+p=1783 independent Gauss slice gamma 1738 46 clocks, nine fifths each, degree/LC 22 66 244 1557 Bezout 26e452674c8f18bac682250236383c8d091bb834c103bbdd9fbf05b7c762bbc6

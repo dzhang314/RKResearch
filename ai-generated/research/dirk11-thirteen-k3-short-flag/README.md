@@ -1,5 +1,7 @@
 # Short padded-defect check and explicit ghost recovery for DIRK11
 
+**Update: the [characteristic-zero order proof](REAL-ORDER11.md) now discharges the full flag and makes 13 stages optimal over the reals.** The tests below are the earlier finite-quotient development; the new proof also establishes exact order over the constructed degree-4320 number field.
+
 This packet reduces the order verification for the 13-stage K3
 candidate to **27 action memberships, seven product memberships
 and 26 terminal reads**, plus the low primitives, silence and

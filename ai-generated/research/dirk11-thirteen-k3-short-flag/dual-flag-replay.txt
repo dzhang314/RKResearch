@@ -1,0 +1,8 @@
+Jacobi and anchored Radau orthogonality; squared norm 1/582120
+Two Radau rows: five pure quadratures, both E2/E3, E4(x)=rho E4(y)
+Old sample identities, quadratic K0, and compact second marker: exact
+Tied 331 reduction: g moments 0..7 vanish, degree 8 gives 206 in this scaling
+Dual dimensions through 10: [0, 0, 0, 1, 2, 3, 5, 7, 9, 10, 11]
+Dual primitives, padding, all actions and all products agree
+Primal counts: 27 actions, 7 products, 37 lower silence, 26 terminal
+Squared-diagonal transfer coefficient U_F mod 331: 288

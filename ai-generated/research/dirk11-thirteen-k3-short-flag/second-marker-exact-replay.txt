@@ -1,0 +1,8 @@
+0.053 ('ordinary hull', (0, 0), (8, 9))
+1.043 ('all six deflated old-alias complementary minors ready', (46, 52))
+2.521 ('genuine second-clock homogeneous quadratic ready', (132, 154))
+8.915 ('second marker divided difference', (158, 182))
+98.837 ('relative marked resultant', (622, 719))
+108.782 ('intermediate', (782, 1079))
+114.03 ('absolute', (2396, 3584))
+nonzero marked resultant numerator exactly divisible by D360

@@ -1,0 +1,5 @@
+degree-preserving component check 1783 0 ('remove row and column', 0, 0) degrees 3 66 first LC 1716 Bezout 99c6ba475bfe0a46c3c48546cd8ac5881e60e7a66cc95cc37b5b4addfcfb6998
+degree-preserving component check 1783 1 ('remove row and column', 0, 0) degrees 3 66 first LC 608 Bezout b7750b061cc603f5ec22af9c76f01fd3cf0461647dda7277726edb39448f5f9f
+degree-preserving component check 1783 2 ('remove row and column', 0, 6) degrees 3 36 first LC 1703 Bezout 7cfccdc8add67f22b4f9f50896ab7e0d372843b649d72db55156d194c3415726
+degree-preserving component check 1783 3 ('full four-row companion mix', 1) degrees 4 101 first LC 421 Bezout dd4e03f2d5e34858baaae49a35a30b08a50e3f19c8c1a0b896b1cdfd0da870de
+Independent p=1783, g=2, forty literal fourths; reconstructed three cubic factors, rank quartic and four full ratio minors from physical interpolation.

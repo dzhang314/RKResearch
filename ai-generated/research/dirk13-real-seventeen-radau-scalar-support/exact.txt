@@ -1,0 +1,3 @@
+Q(t,u,x): first arbitrary vertical after two fixed scalar clocks gives the exact u-independent fourth-scalar square.
+Q(t,a,d), Q(t,k), Q(t,d): zero fourth vertical and exceptional W5 fourth vertical cross-multiplied exactly.
+p=40849: all 210 ordered scalar triples pass free-third no-go and exceptional free-fourth univariate gcd.

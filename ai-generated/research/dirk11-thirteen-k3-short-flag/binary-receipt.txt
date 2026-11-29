@@ -1,0 +1,2 @@
+108 exact signed nonmonic cases agree with rational polynomial division.
+4 dense signed D360 cases agree with independent quotient reduction mod 9049^4.

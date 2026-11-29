@@ -1,0 +1,1 @@
+{"characteristic":331,"ranks":[0,0,0,1,2,3,5,7,9,10],"pivotReceipt":[[],[],[],[1],[1,2],[1,2,3],[1,2,3,4,5],[1,2,3,4,5,6,7],[1,2,3,4,5,6,7,8,9],[1,2,3,4,5,6,7,8,9,10]],"nPrimitives":2,"nActions":27,"nProducts":7,"nSilence":37,"terminalChecks":26}

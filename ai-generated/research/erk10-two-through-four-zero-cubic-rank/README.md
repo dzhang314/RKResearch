@@ -1,0 +1,49 @@
+# Two, three or four zero weights force cubic pure rank two
+
+Let $A,b$ be a strict fourteen-stage rooted order-ten tableau over a characteristic-zero field, $z$ its number of zero output weights, $F_j$ the true old pure spaces, $B=\operatorname{diag}(b)$, and $C=\operatorname{diag}(c)$. Then
+$$
+              2\le z\le4\quad\Longrightarrow\quad f_3=2 .
+$$
+**No invisibility assumption on the quadratic defect is made.** More generally, at any $z\ge4$, the combination $f_3=3$, $\operatorname{rank}(BF_4)=2$ is impossible. This improves the [two-zero hidden cubic rank](../ERK10-EXACTLY-TWO-INVISIBLE-GHOSTS-RANK-TWO.md) and the [three-zero two-dirty-label cubic rank](../erk10-three-zero-two-clock-cubic-rank/README.md) in their hypotheses. It is not yet an exclusion of the full fourteen-stage equality.
+
+Assume $f_3=3$. Then $f_4=4$, $f_5=5$. The actual outgoing nodal gain prevents clock invariance at both $F_3,F_4$, so **as physical spaces**
+$$
+                 F_4=F_3+CF_3,\qquad F_5=F_4+CF_4 .
+$$
+Use the unconditional [projection cuts](../erk10-invariant-confluent-linear-cap/README.md#unconditional-rank-cuts-for-two-or-more-zero-weights) $\operatorname{rank}(BF_3)\le1$, $\operatorname{rank}(BF_4)\le2$. At $z=2$ the physical ghost coordinate space has dimension two, and at $z=3$ the [quartic ghost kernel](../erk10-three-zero-quartic-kernel/README.md) has dimension at most two. Thus $BF_4$ has rank exactly two at either $z$.
+
+## The moving cubic with a two-dimensional invisible kernel
+
+Suppose more generally $z\ge2$ and $BF_4$ has rank two. Its kernel on $F_4$ has dimension two. Since $\operatorname{rank}(BF_3)\le1$, the same kernel is already in $F_3$:
+$$
+                 K=F_3\cap\ker B=F_4\cap\ker B,\qquad \dim K=2 .
+$$
+This is clock-invariant because $CK\subset F_4\cap\ker B$. Choose $x\in F_3$ outside $K$. Subtract an element of $K$ to set $x$ equal to zero at two actual ghost coordinates whose evaluation functionals separate $K$; such two coordinates exist by rank. Thus
+$$
+ F_3=K+K_0 x,\quad F_4=K+x\mathcal P_1(c),\quad F_5=K+x\mathcal P_2(c)
+$$
+where $K_0$ denotes the coefficient field. The independent $Bx,CBx$ show $Bx$ lives on at least two labels. Exactly two is impossible by the [actual $V_2$ spectral cut](../erk10-full-row-clock-rigidity/README.md#a-unique-possible-clock-eigenline) since $Bx\in V_2$. In particular $Bd$ must be zero: it is in $BF_3=K_0Bx$, whereas the [visible-defect bound](../ERK10-ZERO-WEIGHT-LIVE-TRANSPOSE.md) allows at most one live dirty clock. At $z=2$ this already contradicts the known **entirely hidden** two-zero theorem $f_3=2$; this is how the present result covers the previously unstated visible case at two weights.
+
+All $F_5$ are terminal zero since $F_4$ is. Thus the old terminal indicator has model $H=XL_4$ and $b_{14}=1/30$. In particular $JH(c)$ is a grade-six pure with nonzero terminal value, by the zero numerical advance of the indicator. In the diagonal-clock quotient by the invariant $K$ the class of $x$ has at least four spectral components: at three or fewer $F_5$ would be invariant, contradicting its genuine outgoing gain against $f_6=7$. Thus the six terminal-zero independent vectors $K+x\mathcal P_3(c)$ fill the terminal kernel of $F_6$. The pure $x^2$ is among them. Its coefficients on $K$ vanish by the two genuine gauge readings. Consequently
+$$
+                x_i^2=x_i R(c_i)\quad\text{at every site},\qquad \deg R\le3 .
+$$
+On all nonterminal live sites the terminal trace is $H(c_i)=T(c_i)x_i$ for $\deg T\le2$.
+
+We give the cardinality argument for $z\ge3$, i.e. at most eleven live rows. On any active site $x_i=R(c_i)\ne0$. If all $bx$ pools vanished, the **active** ordinary weights in each active clock group would cancel (dormants in that fibre are not charged); the at least three distinct active clock groups would each need two active rows. This would leave at most five live physical slots to supply all ordinary quadrature, impossible for a rule through degree nine with nonzero fixed terminal coefficient $1/30$: indeed at at most five effective sites including 1 use $(1-X)\prod_{s\ne1}(X-s)^2$ if ordered, or the nonsingular rational $(1-X)$-Gram when arguing over fields; if 1 has zero effective mass, then the terminal cancellation costs at least two physical slots. Equivalently use the already proved [anchored ordinary six-site bound](../erk10-three-zero-two-clock-cubic-rank/README.md). In detail, if there are at most five physical support slots including the terminal, then at most four other labels occur, whether or not a signed pool vanishes. With $D$ the product of those distinct other factors, all $(1-X)D X^j$ for $0\le j\le\deg D\le4$ have zero numerical quadrature and degree at most nine. Their integrals contradict the nonsingular rational $(1-X)$-weighted Gram on $\mathcal P_4$. No ordering is needed.
+
+Hence the seven zero moments $b C^j x=0$ for $0\le j\le6$ force at least eight distinct effective active labels. $H=TR$ on them is a polynomial identity, so $T$ is quadratic and $R$ cubic with disjoint simple roots in $H$. Both roots of $T$ cost separate physical nonterminal live **dormants**. Indeed $R$-weighted quadrature through degree six is paid by the remaining $x=0$ live sites (subtract $bx$); these sites lie among the roots of $H$ and the terminal. For each complementary root use its degree-five cardinal on these six distinct Lobatto points. Its integral against $R$ is the nonzero Lobatto weight times the nonzero $R$ at that root, by the degree-eight rule. Thus at least eight actives, two separate dormants and physical 14 are needed. This excludes all $z\ge4$ when $BF_4$ has rank two. At $z=3$ the eleven live seats are exhausted exactly: the eight distinct active labels are physical active singletons, even if one of their labels is also used by a dormant.
+
+## The actual invisible algebra at three weights
+
+For arbitrary $s,t\in K$, their entrywise product belongs to $F_6$ since both have old grade at most three. It is terminal zero, supported on the ghosts. Any representation by $K+x\mathcal P_3(c)$ must have zero polynomial multiplier, by the eight distinct live active clocks. Thus $st\in K$: this two-dimensional space is a pointwise **algebra**, not just a space of clock masks.
+
+For completeness, evaluate on the two separating physical ghost coordinates, identifying $K$ with $K_0^2$ with componentwise product. The third reading is $a v_1+b v_2$. Multiplicativity on the squares and the product of the two primitive basis elements gives $a^2=a$, $b^2=b$, $ab=0$. Thus in a field this third reading is zero, the first reading, or the second. $K$ consists exactly of the indicators of two disjoint nonempty blocks. If a block has two physical peers, clock invariance gives equal numerical clocks there by multiplying its indicator by $C$. The labels of the two blocks themselves need **not** differ. All marked sites are internal since old pure vectors vanish at the origin.
+
+Now the scalar eight-plus-two proof and the [actual multiclock/single-clock cubic-rank exit](../erk10-three-zero-two-clock-cubic-rank/README.md#multiclock-leading-row) apply with these two indicator blocks, **not** with any assertion that both blocks are dirty. Here are the exact support-dependent uses of the indicators. $V_3$ must see a ghost by its fully-live rank cap. Its ghost restrictions can only see the unmarked third coordinate if there are two singleton blocks, or an opposition on the two peers if there is a double block. In the latter case $h(sx)=0$ for its actual indicator $s\in F_3$, forcing equal $x$ readings on the opposing nonzero-$h$ peers. This is the sole marked reading used for the pair; it does not require a nonzero quadratic amplitude. The singleton-block case clears both physical indicators from $R(c)-x$, and the unmarked ghost is actually clean since $d\in K$. At the eight singletons and the two genuine nonterminal dormants the cited nine-label mean, cardinal primitive and single-clock support argument are unchanged.
+
+In the final single-clock unmarked-ghost subcase, the earlier clean ghost and physical 13 agree on all $E_4$. The [exact rooted revival](../ERK10-REVIVING-MATCHED-ZERO-WEIGHT-STAGES.md) makes both weights live, preserves every rooted test through ten, and leaves $d$ zero at both matched coordinates. It therefore produces a tableau with exactly two zero weights that hide all its quadratic defects, without requiring that the two remaining dirty labels differ or that each remaining ghost is dirty. Furthermore its $f_3$ **equals the old $f_3=3$**: the exact invertible rooted transport sends every old numerical/model tree pair to its new pair with the same model and hence sends the entire old $F_3$ onto the new $F_3$. This contradicts the ordinary characteristic-zero [two-zero cubic rank](../ERK10-EXACTLY-TWO-INVISIBLE-GHOSTS-RANK-TWO.md). No real-only two-zero closure is used. This completes $z=3$.
+
+## The remaining projected ranks at four weights
+
+If $BF_3=0$ then $F_4=F_3+CF_3$ is wholly hidden. At $z=4$, its dimension four makes it the full ghost coordinate space, clock-invariant contrary to its old outgoing gain. Otherwise the remaining ranks must be $\operatorname{rank}(BF_3)=\operatorname{rank}(BF_4)=1$. Since $CF_3\subset F_4$ their common live line is a clock eigenline; $F_5=F_4+CF_4$ has the same projected line. Consequently $F_5\cap\ker B$ has dimension four and is the entire ghost coordinate space. This makes $F_5$ itself invariant (project first onto its live eigenline, then correct by its full ghost space), impossible by its outgoing gain. If one ghost is the origin, containing its axis purely already contradicts the origin anchor. The result is a mathematical consequence of the true graded ranks, the indicated cardinal and previously checked field certificates, not a new end-to-end Lean tableau theorem.

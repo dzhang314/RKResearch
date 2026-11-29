@@ -32,6 +32,11 @@ def check(seed):
     assert c0[4] and c0[1]==c0[4]
     assert all(not row[1] for row,w in zip(A0,b0) if w)
     ref=two(A0,b0,c0,p);assert ref
+    def linear12(A,b):
+        v=[1]*13
+        for _ in range(11):v=[sum(m*z for m,z in zip(row,v))%p for row in A]
+        return sum(w*z for w,z in zip(b,v))%p
+    if p==331: assert linear12(A0,b0)==304
     if p==331:
         old=json.loads((tower/'literals'/'p331-e256.json').read_text())
         assert seed['eta']%p==1 and seed['eta']!=1
@@ -55,6 +60,9 @@ def check(seed):
         assert b==b0 and c[:1]+c[2:]==c0[:1]+c0[2:] and c[1]==u*c0[4]%p
         assert all(ra==rb and ra[1]==0 for ra,rb,w in zip(A,A0,b) if w)
         assert two(A,b,c,p)==ref
+        if p==331 and u==2:
+            assert linear12(A,b)==45
+            print("331: linear stability coefficient [z^12] is 304 for eta=1 and 45 for eta=2")
     return p,x,y,ref
 for seed in json.loads((tower/'scalars.json').read_text()):
     p,x,y,ref=check(seed)

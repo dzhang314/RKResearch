@@ -8,8 +8,9 @@ ordinary DIRK tableau of exact order eleven, with second physical
 clock $T c_a$ instead of $c_a$. In fact the construction is defined
 over $L[T,1/(T(T-y))]$. Its entire matrix differs from the tied
 matrix by **at most two rank-one matrices**. Distinct values of $T$
-give distinct ordered tableaux; no claim of inequivalence as
-one-step maps is needed. There is no claim about the two excluded
+give distinct ordered tableaux. The family even gives uncountably
+many different one-step maps on the scalar linear test equation, as
+shown below (without claiming pairwise distinction for every two parameters). There is no claim about the two excluded
 parameter values.
 
 ## Explicit rank-two update
@@ -113,6 +114,23 @@ seven-node rule is involved; no positivity of its weights is used.
 In particular this constant is a unit in every nonzero algebra over
 the parameter ring. Under any real specialization the recovered
 ratio $c_2/c_5=T$ distinguishes the members of the family.
+
+## Distinction as one-step methods
+
+On the scalar linear test equation the stability function is
+$1+z\mathbf b^{\mathsf T}(I-zA_T)^{-1}\mathbf1$. Its coefficient
+of $z^{12}$ is the rational function
+$C(T)=\mathbf b^{\mathsf T}A_T^{11}\mathbf1$.
+At the pinned 331 place the original tied literal gives $C(1)=304$
+and the independently rebuilt $T=2$ literal gives $C(2)=45$,
+modulo 331. Both parameters are regular there. Hence $C(1)-C(2)$
+is nonzero in $L$, proving that $C(T)$ is not constant.
+The same rational function remains nonconstant under every real field
+embedding. A fixed real value has only finitely many preimages
+(the numerator of $C(T)-v$ is a nonzero polynomial).
+Consequently each real embedding yields uncountably many distinct
+stability functions, distinguished already at order twelve.
+No inference of characteristic-zero equality from finite residues is used.
 
 ## Exact finite and $p$-adic specializations
 

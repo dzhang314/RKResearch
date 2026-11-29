@@ -1,3 +1,4 @@
+331: linear stability coefficient [z^12] is 304 for eta=1 and 45 for eta=2
 331: eta=2,157 (y=109); rank-two entry match, 3047 checks each; invariant 12*(6)-tree defect 79
 457: eta=2,303 (y=338); rank-two entry match, 3047 checks each; invariant 12*(6)-tree defect 357
 461: eta=2,57 (y=313); rank-two entry match, 3047 checks each; invariant 12*(6)-tree defect 1

@@ -1,0 +1,4 @@
+Exact third polar ordinate and unique linear pivot passed.
+Fourth scalar/head eliminant is the squared forced-clock gate.
+Fifth factor and all generic fresh-site exclusions passed.
+Both return-to-polar-clock core factors force a forbidden pivot or u=x4.

@@ -1,0 +1,152 @@
+from itertools import permutations
+from math import prod, gcd, lcm
+from pathlib import Path
+from flint import nmod_poly
+import sys
+assert __debug__
+from flint import fmpq_poly as P, fmpq as F
+class R:
+    def __init__(self,n=0,d=1):
+        if isinstance(n,R): self.p,self.q=n.p,n.q;return
+        n=n if isinstance(n,P) else P([n]);d=d if isinstance(d,P) else P([d])
+        assert d
+        g=n.gcd(d);n,d=n//g,d//g
+        k=d.leading_coefficient()
+        self.p,self.q=n/k,d/k
+    def __neg__(self):return R(-self.p,self.q)
+    def __add__(self,b):
+        if isinstance(b,A):return NotImplemented
+        b=R(b);return R(self.p*b.q+self.q*b.p,self.q*b.q)
+    __radd__=__add__
+    def __sub__(self,b):return self+-b
+    def __rsub__(self,b):return -self+b
+    def __mul__(self,b):
+        if isinstance(b,A):return NotImplemented
+        b=R(b);return R(self.p*b.p,self.q*b.q)
+    __rmul__=__mul__
+    def __truediv__(self,b):
+        if isinstance(b,A):return NotImplemented
+        b=R(b);return R(self.p*b.q,self.q*b.p)
+    def __rtruediv__(self,b):return R(b)/self
+    def __pow__(self,k):return R(self.p**k,self.q**k)
+    def __repr__(self):return repr(self.p)+' / '+repr(self.q)
+
+class A:
+    def __init__(self,a=0,b=0):
+        if isinstance(a,A): self.a,self.b=a.a,a.b;return
+        self.a,self.b=R(a),R(b)
+    def __add__(self,v):
+        v=A(v);return A(self.a+v.a,self.b+v.b)
+    __radd__=__add__
+    def __neg__(self):return A(-self.a,-self.b)
+    def __sub__(self,v):return self+-v
+    def __rsub__(self,v):return -self+v
+    def __mul__(self,v):
+        v=A(v)
+        return A(self.a*v.a-self.b*v.b*z,self.a*v.b+self.b*v.a+self.b*v.b)
+    __rmul__=__mul__
+    def conj(self):return A(self.a+self.b,-self.b)
+    def norm(self):return self.a*(self.a+self.b)+z*self.b*self.b
+    def __truediv__(self,v):
+        v=A(v);w=self*v.conj();n=v.norm()
+        return A(w.a/n,w.b/n)
+    def __rtruediv__(self,v):return A(v)/self
+    def __pow__(self,k):return prod((self for _ in range(k)),start=A(1))
+    def __repr__(self):return repr(self.a)+' + p * '+repr(self.b)
+
+y=R(P([0,1]))
+numerator=198*y**4-462*y**3+363*y*y-110*y+12
+denominator=66*(y-1)*(21*y**3-28*y*y+9*y-1)
+z=numerator/denominator
+q0=F(3,2)*y*y-2*y
+positions=[R(F(1,4)),(y-F(1,2))**2,F(1,4)-z,R(0),(q0+F(3,4))/3]
+Mh=[R(F(1,4**k*(2*k+1))) for k in range(5)]
+Bs=[];G=[]
+for i,a in enumerate(positions):
+    h=[R(1)]
+    for j,v in enumerate(positions):
+        if j!=i:
+            h=[-v*h[0]]+[h[k-1]-v*h[k] for k in range(1,len(h))]+[h[-1]]
+    b=sum(u*v for u,v in zip(h,Mh))
+    Bs.append(b)
+    G.append(1/(9*b*prod(a-v for j,v in enumerate(positions) if i!=j)))
+M=[sum(v*a**k for a,v in zip(positions,G)) for k in range(3)]
+def I(k,x):return q0*x**(k+1)/(k+1)+3*x**(k+2)/(k+2)-3*x**(k+3)/(k+3)
+r=y
+fr=-I(2,r)
+Ar=-3*Bs[1]*fr/r
+profs=[]
+for i,s in enumerate((A(0,1),A(F(1,2)),A(1,-1))):
+    fs=r*I(1,s)-I(2,s)
+    B=(-3*Bs[3 if i==1 else 2]*fs/s-Ar)/(s-r)
+    profs.append((Ar/2+B*(F(1,4)-r/2),Ar+B*(1-r),B))
+
+def inner(v,w):
+    u,d,f=v;a,b,c=w
+    return u*a*M[0]+(u*c+f*a+d*b)*M[1]+f*c*M[2]
+
+certs=[]
+def integral_coeffs(f):
+    den=lcm(*(int(a.denominator) for a in f))
+    ints=[int(den*a) for a in f]
+    g=gcd(*ints)
+    return [a//g for a in ints]
+def check(name,f,g):
+    assert f.gcd(g)==1
+    vf,vg=integral_coeffs(f),integral_coeffs(g)
+    for p in (7,11,13,17,19,23,29,31,37,41,43,47,53,59,61,67,71,73):
+        if vf[-1]%p and vg[-1]%p:
+            a,b=(nmod_poly(z,p) for z in (vf,vg))
+            h,c,d=a.xgcd(b)
+            if h==1:
+                assert a.degree()==f.degree() and b.degree()==g.degree()
+                assert a*c+b*d==1
+                certs.append((name,p,[list(map(int,t)) for t in (a,b,c,d)]))
+                print(f"{name}: degrees {f.degree()}, {g.degree()}; exact gcd 1 "
+                      f"and independent Bezout mod {p}")
+                return
+    raise AssertionError("no convenient prime found")
+check("HullWidth",numerator.p,denominator.p)
+
+# The exact field evaluations may invert only guarded factors:
+# y, the hull denominator, distinct squared coordinates, their nonzero
+# individual quadrature weights B_i, and s or s-y (with both conjugates).
+guard_atoms=[y,denominator,z,y*y-y+z,y-F(1,2),*Bs]+[
+    a-b for i,a in enumerate(positions) for b in positions[:i]]
+guard=prod(g.p*g.q for g in guard_atoms)
+def guarded(q):
+    while (d:=q.gcd(guard)).degree()>0:
+        q=q//d
+    return q.degree()==0
+
+expect={(0,1):(64,28),(0,2):(64,40),(1,0):(56,28),
+        (1,2):(56,28),(2,0):(64,40),(2,1):(64,28)}
+for i,j in permutations(range(3),2):
+    a,b,c=profs[2-j]
+    nf=inner(profs[i],profs[i]).norm()
+    nj=inner(profs[i],(a,-b,c)).norm()
+    assert (nf.p.degree(),nj.p.degree())==expect[i,j]
+    assert guarded(nf.q) and guarded(nj.q)
+    check(f"Chronology{i}{j}",nf.p,nj.p)
+print("Complete exclusion of the guarded symmetric family; every projected denominator audited.")
+
+if "--emit" in sys.argv:
+    lines=[
+        "/-! Generated by replay.py --emit; coefficient order is ascending. -/",
+        "namespace RKResearch.ERK11NonhalfFiveCleanSymmetricArithmetic",
+        "set_option maxHeartbeats 0",
+        "set_option maxRecDepth 8192",
+        "def coeff (f : List Nat) (i : Nat) : Nat := f[i]?.getD 0",
+        "def conv (f g : List Nat) (i : Nat) : Nat :=",
+        "  (List.range (i+1)).foldl (fun s j => s + coeff f j * coeff g (i-j)) 0",
+        "def verify (p : Nat) (f g a b : List Nat) : Bool :=",
+        "  (List.range (max (f.length+a.length) (g.length+b.length))).all fun i =>",
+        "    (conv f a i + conv g b i) % p == (if i == 0 then 1 else 0)",
+    ]
+    for name,mod,ls in certs:
+        args=' '.join(str(v) for v in ls)
+        lines.append(f"theorem {name} : verify {mod} {args} = true := by decide")
+    lines.append("end RKResearch.ERK11NonhalfFiveCleanSymmetricArithmetic")
+    for name,_,_ in certs:
+        lines.append(f"#print axioms RKResearch.ERK11NonhalfFiveCleanSymmetricArithmetic.{name}")
+    Path("ERK11NonhalfFiveCleanSymmetricArithmetic.lean").write_text('\n'.join(lines)+'\n')

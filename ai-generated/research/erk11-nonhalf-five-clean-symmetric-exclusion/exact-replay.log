@@ -1,0 +1,8 @@
+HullWidth: degrees 4, 4; exact gcd 1 and independent Bezout mod 13
+Chronology01: degrees 64, 28; exact gcd 1 and independent Bezout mod 17
+Chronology02: degrees 64, 40; exact gcd 1 and independent Bezout mod 17
+Chronology10: degrees 56, 28; exact gcd 1 and independent Bezout mod 17
+Chronology12: degrees 56, 28; exact gcd 1 and independent Bezout mod 17
+Chronology20: degrees 64, 40; exact gcd 1 and independent Bezout mod 17
+Chronology21: degrees 64, 28; exact gcd 1 and independent Bezout mod 17
+Complete exclusion of the guarded symmetric family; every projected denominator audited.

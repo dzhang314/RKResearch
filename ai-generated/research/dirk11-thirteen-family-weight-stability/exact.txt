@@ -1,0 +1,14 @@
+1 450402 450403 all seven nonzero weights positive
+2 478832 478833 all seven nonzero weights positive
+3 489324 489325 all seven nonzero weights positive
+4 554660 554661 all seven nonzero weights positive
+5 615648 615649 one negative at reverse U>1
+6 626653 626654 one negative at reverse U>1
+7 685753 685754 one negative at reverse U<0
+8 828343 828344 one negative at reverse U>1
+9 896707 896708 one negative at reverse U<0
+10 926779 926780 all seven nonzero weights positive
+331 109 49 304 329 161 1
+247 0 210
+300 0 210
+457 338 386 239 267 5 456

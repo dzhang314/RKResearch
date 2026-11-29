@@ -48,7 +48,7 @@ usual Lake dependencies:
     cd ai-generated/lean
     lake build RKCert.ReviewedNative.DIRK11DualMomentFlag
 
-The focused fresh check compiled the two upstream RKResearch modules,
+On matched Lean/Mathlib **4.34.1, 4.35.0, 4.36.0, and 4.37.0-rc1**, fresh focused checks compiled the two upstream RKResearch modules,
 four existing native modules (including the sufficient flag induction),
 and the new theorem. `#print axioms` reports only `propext`,
-`Classical.choice` and `Quot.sound`. [Pinned receipt](verified.txt).
+`Classical.choice` and `Quot.sound`. [Four-release receipt and exact source hash](verified.txt).

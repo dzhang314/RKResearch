@@ -1,0 +1,16 @@
+zDen,zNum and guards (6, 6) (6, 6) [(1, 0), (0, 1), (6, 6), (6, 6), (7, 6), (7, 6)]
+raw -> deflated [((23, 22), (23, 22), []), ((22, 22), (21, 21), [(0, (1, 0)), (1, (0, 1))]), ((24, 23), (24, 21), [(1, (0, 1)), (1, (0, 1))])]
+factors 0 [((23, 22), 1)]
+factors 1 [((21, 21), 1)]
+factors 2 [((24, 21), 1)]
+pairwise gcd degrees [(0, 0), (0, 0), (0, 0)]
+small active outer endpoint exact norm repeat eval and cross derivative degree 849 degree bound 945 height bits 4583 CRT primes 77 modulus bits 4621 seconds 3.0798103160004757
+small active outer endpoint exact norm repeat eval and two-site primitive degree 909 degree bound 1011 height bits 4669 CRT primes 78 modulus bits 4681 seconds 3.583654860000024
+whole small fibre 4 15 next monic coefficient -2 exact b degrees (19, 18, 18) no removals none place (19, 15, 11) reduced b degrees (19, 18, 18)
+whole small fibre 4 30 next monic coefficient -20/11 exact b degrees (22, 21, 21) three exact linear removals b place (19, 17, 1) reduced b degrees (19, 21, 21)
+whole small fibre 24 9 next monic coefficient -619111/54725 exact b degrees (22, 21, 21) three exact linear removals D and N place (17, 5, 11) reduced b degrees (19, 21, 21)
+genuine common geometric width field degree 189, complete pair gcds and simple disk (17,10,5)
+full exact degree-189 ingress (29, 23, 21, 11, 17)
+actual fixed clocks (a,z,d,h,e,x,y) [23, 22, 9, 26, 5, 14, 15] F8,F10 and would-be cubic at F10 (21, 3, 17) signed mixed H, actual left primitive at physical 10 (4, 15)
+actual selectors matrix det 22; (sigma,tau,gamma,Je)=(6,24,19,8); F_e=4; genuine ordinary residual 13*x + 20
+complete ordered one-repeated-boundary exclusion, elapsed 8.93 seconds

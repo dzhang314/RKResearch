@@ -1,0 +1,4 @@
+Q(t,u,x): first arbitrary vertical after two fixed scalar clocks gives the exact u-independent fourth-scalar square.
+Q(t,u,x): all eight native fourth-square interpolation entries match the literal true prefix.
+Q(t,u): true fourth scalar coordinates, including the Delta=0 double-slope payment, and independent degree-eight fifth determinant passed.
+The 4 integer cores and their formal derivatives reproduce their literal signed gap values and independent determinant.

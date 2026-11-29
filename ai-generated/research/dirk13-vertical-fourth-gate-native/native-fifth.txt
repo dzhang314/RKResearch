@@ -1,0 +1,28 @@
+==4.34.1
+'RKCert.DIRK13VerticalFifth.fifthCore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.DIRK13VerticalFifth.fifthCoreDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.DIRK13VerticalFifth.proper_fifth_cannot_be_fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.DIRK13VerticalFifth.unseen_zero_cannot_carry_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.DIRK13VerticalFifth.simple_old_cannot_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.DIRK13VerticalFifth.old_vertical_cannot_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+==4.35.0
+'RKCert.DIRK13VerticalFifth.fifthCore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.DIRK13VerticalFifth.fifthCoreDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.DIRK13VerticalFifth.proper_fifth_cannot_be_fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.DIRK13VerticalFifth.unseen_zero_cannot_carry_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.DIRK13VerticalFifth.simple_old_cannot_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.DIRK13VerticalFifth.old_vertical_cannot_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+==4.36.0
+'RKCert.DIRK13VerticalFifth.fifthCore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.DIRK13VerticalFifth.fifthCoreDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.DIRK13VerticalFifth.proper_fifth_cannot_be_fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.DIRK13VerticalFifth.unseen_zero_cannot_carry_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.DIRK13VerticalFifth.simple_old_cannot_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.DIRK13VerticalFifth.old_vertical_cannot_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+==4.37.0-rc1
+'RKCert.DIRK13VerticalFifth.fifthCore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.DIRK13VerticalFifth.fifthCoreDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.DIRK13VerticalFifth.proper_fifth_cannot_be_fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.DIRK13VerticalFifth.unseen_zero_cannot_carry_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.DIRK13VerticalFifth.simple_old_cannot_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.DIRK13VerticalFifth.old_vertical_cannot_split' depends on axioms: [propext, Classical.choice, Quot.sound]

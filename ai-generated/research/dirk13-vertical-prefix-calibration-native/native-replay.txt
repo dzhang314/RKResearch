@@ -1,0 +1,28 @@
+==4.34.1
+'RKCert.DIRK13VerticalPrefix.primitive_forces_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.DIRK13VerticalPrefix.calibrated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.DIRK13VerticalPrefix.three_paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.DIRK13VerticalPrefix.true_samples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.DIRK13VerticalPrefix.degenerate_entrances' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.DIRK13VerticalPrefix.true_fourth_from_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+==4.35.0
+'RKCert.DIRK13VerticalPrefix.primitive_forces_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.DIRK13VerticalPrefix.calibrated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.DIRK13VerticalPrefix.three_paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.DIRK13VerticalPrefix.true_samples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.DIRK13VerticalPrefix.degenerate_entrances' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.DIRK13VerticalPrefix.true_fourth_from_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+==4.36.0
+'RKCert.DIRK13VerticalPrefix.primitive_forces_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.DIRK13VerticalPrefix.calibrated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.DIRK13VerticalPrefix.three_paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.DIRK13VerticalPrefix.true_samples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.DIRK13VerticalPrefix.degenerate_entrances' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.DIRK13VerticalPrefix.true_fourth_from_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+==4.37.0-rc1
+'RKCert.DIRK13VerticalPrefix.primitive_forces_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.DIRK13VerticalPrefix.calibrated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.DIRK13VerticalPrefix.three_paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.DIRK13VerticalPrefix.true_samples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.DIRK13VerticalPrefix.degenerate_entrances' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.DIRK13VerticalPrefix.true_fourth_from_six' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,17 @@
+Seven real isolated scalar roots, degree-12 signed quadrature, origin 1/49, terminal 10/637.
+Exact reflected degree-six Christoffel profile and nonzero isotropic live-vector certificate.
+Six literal DIRK rows (origin, dirty, two ghosts, live anchor, third ghost).
+Checked C(2), low births and dirty/ghost actions; anchor E6 = -1/600 before scaling.
+New ghost inverse-amplitude discriminant 31/25; exact real continuation.
+Fourth ghost: exact quadratic-square eliminant, unique real sign bracket, two inverse-amplitude guards.
+Fifth ghost: exact quadratic with discriminant in (2,3), inverse amplitude in (-2.1,-2).
+Quartic H: H(0) in (5,5.5), H(1) in (-1,-0.9); last two ghost solves guarded.
+All ten chronological rows and all seven ghosts are distinct; low flag assembled.
+Independent physical-rows enclosure replay: row sums plus all low births and actions.
+Frozen five-ghost divided difference in (-6.893,-6.892): no completion of that prefix.
+Tuned fifth clock in (0.025465798728,0.025465798729) pays the cubic fit exactly.
+Two further distinct real clocks from the exact residual quadratic; all cubic-fit ghost guards pass.
+Tuned branch still fails the independent scalar cubic-adjoint X Q7 test: negative.
+Exact weighted Christoffel pencil and alpha-independent J6 remainder.
+Five and six exact disjoint sign brackets strictly interlace.
+The repaired quartic has two roots left of the first J5 root; impossible for any pencil member.

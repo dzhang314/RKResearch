@@ -1,0 +1,4 @@
+Geometry-only 9×9 determinant: [-2.31354220530368516e-32 +/- 3.66e-50]
+Full sixth scalar release moment: [2.24280934558857304e-6 +/- 1.33e-24] normalized rooted defect [0.000174939128955908697 +/- 1.67e-23]
+New signed cubic times x³ release: [8.47150827703760485e-8 +/- 4.77e-26]
+Full release square: [0.569443337929458439 +/- 4.66e-19]

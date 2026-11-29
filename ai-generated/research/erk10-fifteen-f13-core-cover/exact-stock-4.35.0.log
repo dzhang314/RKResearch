@@ -1,0 +1,5 @@
+classes by grade [1, 1, 2, 4, 8, 16, 35, 74, 163, 356] total 660 actions 304 joins 1414 modules 74
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+verified 69 identical source modules previously kernel-checked for this version
+'ERK13Cover.exact_all' depends on axioms: [propext, Quot.sound]
+PASS: all 74 modules; universal order through ten and the failing eleven-bush.

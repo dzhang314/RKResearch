@@ -1,0 +1,11 @@
+11 6 rank 11 joint 11 time/vectors [0, 1, 2, 3, 4, 7, 8, 11, 17, 20, 28]
+11 7 rank 11 joint 15 time/vectors [0, 1, 2, 3, 4, 7, 8, 11, 17, 20, 28]
+13 8 rank 13 joint 17 time/vectors [0, 1, 2, 3, 4, 7, 8, 11, 17, 20, 28, 37, 152]
+14 7 rank 13 joint 15 time/vectors [0, 1, 2, 3, 4, 7, 8, 11, 17, 20, 28, 37, 48]
+14 8 rank 14 joint 17 time/vectors [0, 1, 2, 3, 4, 7, 8, 11, 17, 20, 28, 37, 48, 152]
+0 single 15
+1 single 15
+2 single 14
+3 single 14
+14 9 rank 14 joint 18 time/vectors [0, 1, 2, 3, 4, 7, 8, 11, 17, 20, 28, 37, 48, 152]
+endpt q2 value ['-2323/16254000', '0', '0', '0', '0', '0', '0', '0', '0']

@@ -1,0 +1,19 @@
+Lean 4.36.0 (release)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+
+'RKResearch.Certified.Graded.DIRK13Density.density_through_six' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DIRK13Density.density_seventh_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DIRK13Density.actual_density_through_six' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DIRK13Density.card_at_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.DIRK13Density.analytic_scalar_from_density' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DIRK13Density.order14_scalar_from_density' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

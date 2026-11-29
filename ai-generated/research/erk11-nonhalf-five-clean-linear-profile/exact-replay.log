@@ -1,0 +1,6 @@
+basic bivar hull solved; eta degrees (9, 3) (6, 2)
+Exact finite-hull inverse verified.
+Forward square: irreducible numerator bidegree (34,12).
+Chronological mixed norm: irreducible numerator bidegree (38,12).
+Padded r projection degree 828: factor degrees 1,1,8,8,21,30,480; multiplicities (36,18,6,18,2,2,1).
+Only r=0 is removed here. The other factors require actual real fibre checks.

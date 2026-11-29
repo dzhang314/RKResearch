@@ -1,0 +1,16 @@
+ai-generated/lean/RKCert/ReviewedNative/DIRK11PhysicalScale.lean:78:0: warning: automatically included section variable(s) unused in theorem `RKResearch.Certified.Graded.DualMoment11.Jacobi.physical_weighted`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'RKResearch.Certified.Graded.DualMoment11.Jacobi.physical_weighted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DualMoment11.Jacobi.physical_V' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.DualMoment11.Jacobi.Reverse13.WeightedChart.skeleton_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DualMoment11.Jacobi.Reverse13.WeightedChart.skeleton_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

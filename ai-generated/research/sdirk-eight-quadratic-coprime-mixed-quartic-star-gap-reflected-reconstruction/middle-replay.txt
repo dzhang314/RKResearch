@@ -1,0 +1,30 @@
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+regular early slopes and fitted shape [(3, 4), (6, 4), (7, 7), (7, 8), (2, 4), (5, 4)] (4, 7, 10) (2, 12, 10)
+full exact integer Sylvester samples middle 24 43 1729 7.41
+exact primitive original fourth projection middle 1585 9.86
+middle reflected original fourth spectrum 1585 [(689, 1), (24, 2), (30, 2), (56, 2), (2, 4), (30, 8), (1, 8), (2, 8), (4, 8), (12, 18), (3, 52)]
+complete reduced fixed-grade secondary projector 65537 0 middle0 24 75 2793 2589
+complete reduced fixed-grade secondary projector 65537 0 middle1 24 77 2879 2651
+middle complete pure fourth cut 65537 0 689 0
+integral guard characteristic polynomial MiddleB0 24 124
+middle full fixed and saturated fourth 65537 1 24 [24, 43] [1]
+middle full fixed and saturated fourth 65537 2 30 [24, 43] [1]
+integral guard characteristic polynomial Middlez 24 220
+middle full fixed and saturated fourth 65537 3 56 [24, 43] [1]
+middle full fixed and saturated fourth 65537 4 2 [23, 41] []
+integral guard characteristic polynomial MiddleB1 24 196
+middle full fixed and saturated fourth 65537 5 30 [24, 43] [2]
+middle full fixed and saturated fourth 65537 8 4 [24, 43] [4]
+middle full fixed and saturated fourth 65537 9 12 [24, 43] [3]
+complete middle regular reflected proof 65537 8
+complete reduced fixed-grade secondary projector 65521 0 middle0 24 75 2793 2589
+complete reduced fixed-grade secondary projector 65521 0 middle1 24 77 2879 2651
+middle complete pure fourth cut 65521 0 689 0
+middle full fixed and saturated fourth 65521 1 24 [24, 43] [1]
+middle full fixed and saturated fourth 65521 2 30 [24, 43] [1]
+middle full fixed and saturated fourth 65521 3 56 [24, 43] [1]
+middle full fixed and saturated fourth 65521 4 2 [23, 41] []
+middle full fixed and saturated fourth 65521 5 30 [24, 43] [2]
+middle full fixed and saturated fourth 65521 8 4 [24, 43] [4]
+middle full fixed and saturated fourth 65521 9 12 [24, 43] [3]
+complete middle regular reflected proof 65521 8

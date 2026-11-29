@@ -1,0 +1,5 @@
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+true fourth zero, original normalized shape/T/missing ordinary quartic, reflected parents (4, 2, 6, 0, 0) (2, 2, 10, 0, 0) (4, 2, 51, 1, 0) (3, 2, 18, 0, 0) [35, 67, 68, 84, 86]
+original fourth-zero exact height norm degrees, full gcd and irreducibles [105, 201, 204, 252, 258] 0 []
+full actual fourth zero reflected closed 3001 1
+full actual fourth zero reflected closed 65537 1

@@ -1,0 +1,11 @@
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+regular early slopes and fitted shape [(3, 4), (6, 4), (7, 7), (7, 8), (2, 4), (5, 4)] (4, 7, 10) (2, 12, 10)
+physical zero fifth true nodal quartic and second/end roots (4, 17, 22, 0, 0) (3, 10, 14, 0, 0) [('tAB', 1, (0, 2)), ('sY', 1, (1, 0)), ('ts', 1, (1, 1)), ('E(Y)', 1, (2, 0)), ('Ss', 1, (6, 6)), ('SaSb', 1, (6, 12)), ('E(s)', 3, (2, 0))] [('E(s)', 1, (2, 0))]
+true fifth-zero reflected parity original genuine cuts (20, 27) []
+true fifth-zero reflected parity original genuine cuts (27, 34) []
+true fifth-zero reflected parity original genuine cuts (27, 35) []
+true fifth-zero reflected parity original genuine cuts (27, 35) [('St', 1, (3, 6)), ('lcT', 1, (6, 6))]
+true fifth-zero reflected parity original genuine cuts (37, 49) []
+physical zero fifth common fourth spectrum []
+full fifth zero fourth-projector unit 3001 1
+full fifth zero fourth-projector unit 65537 1

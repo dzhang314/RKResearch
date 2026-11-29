@@ -1,0 +1,15 @@
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+regular early slopes and fitted shape [(3, 4), (6, 4), (7, 7), (7, 8), (2, 4), (5, 4)] (4, 7, 10) (2, 12, 10)
+actual sixth (2, 8, 14, 0, 0)
+2 (0, 66, 94, 1, 0)
+3 (0, 66, 94, 1, 0)
+4 (0, 62, 94, 0, 0)
+5 (0, 56, 86, 0, 0)
+integral guard characteristic polynomial z 59 534
+integral guard characteristic polynomial B0 59 298
+integral guard characteristic polynomial tAB 59 90
+integral guard characteristic polynomial ts 59 104
+integral guard characteristic polynomial St 59 908
+integral guard characteristic polynomial FC 59 728
+integral guard characteristic polynomial B1 59 475
+integral guard characteristic polynomial tY 59 104

@@ -1,0 +1,1 @@
+prime census complete: 9972 consecutive primes from 211 through 104935; this shard rechecked 2902 p² complete physical arrays/guards and exact bush records; limits 57501 90127

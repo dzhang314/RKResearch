@@ -1,0 +1,3 @@
+geometry-guard 223 bits 2^40 * 3^30 * 5^24 * 7^7 * 251^6 * 3371^1 verified
+physical-common 1742 bits 2^199 * 3^273 * 5^104 * 7^13 * 13^9 * 17^2 * 29^9 * 47^7 * 61^1 * 97^1 * 113^77 * 251^20 * 1597^1 verified
+uniform smooth-projective normalization genus <=59; geometric boundary <=66712; minimum sufficient Weil integer 104936

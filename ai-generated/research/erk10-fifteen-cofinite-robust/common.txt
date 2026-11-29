@@ -1,0 +1,6 @@
+reference shift 0 all-coordinate guard bits 18482 cumulative gcd bits 18482
+reference shift 1 all-coordinate guard bits 20899 cumulative gcd bits 2497
+reference shift 2 all-coordinate guard bits 24247 cumulative gcd bits 1973
+reference shift -1 all-coordinate guard bits 22701 cumulative gcd bits 1953
+reference shift 3 all-coordinate guard bits 24857 cumulative gcd bits 1742
+joint physical exceptional divisors {2: 199, 3: 273, 5: 104, 7: 13, 13: 9, 17: 2, 29: 9, 47: 7, 61: 1, 97: 1, 113: 77, 251: 20, 1597: 1}

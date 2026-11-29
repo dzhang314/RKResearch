@@ -1,0 +1,10 @@
+gap-sample-104933.json modulus 11010934489 shape strict 15; all 1205 tree conditions pass; normalized 11-bush 9919215718 inverse 8259682872 counts 1,1,2,4,9,20,48,115,286,719
+gap-sample-1597.json modulus 2550409 shape strict 15; all 1205 tree conditions pass; normalized 11-bush 929545 inverse 142484 counts 1,1,2,4,9,20,48,115,286,719
+gap-sample-211.json modulus 44521 shape strict 15; all 1205 tree conditions pass; normalized 11-bush 37001 inverse 25345 counts 1,1,2,4,9,20,48,115,286,719
+gap-sample-251.json modulus 63001 shape strict 15; all 1205 tree conditions pass; normalized 11-bush 32333 inverse 27168 counts 1,1,2,4,9,20,48,115,286,719
+gap-sample-90149.json modulus 8126842201 shape strict 15; all 1205 tree conditions pass; normalized 11-bush 2696279244 inverse 1438304587 counts 1,1,2,4,9,20,48,115,286,719
+gap-sample-104933.json: 1205 conditions, strict width 15, unit order-11 defect 9919215718 mod 11010934489
+gap-sample-1597.json: 1205 conditions, strict width 15, unit order-11 defect 929545 mod 2550409
+gap-sample-211.json: 1205 conditions, strict width 15, unit order-11 defect 37001 mod 44521
+gap-sample-251.json: 1205 conditions, strict width 15, unit order-11 defect 32333 mod 63001
+gap-sample-90149.json: 1205 conditions, strict width 15, unit order-11 defect 2696279244 mod 8126842201

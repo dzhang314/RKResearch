@@ -1,0 +1,1 @@
+verified 621 attempted 687 rejected 66 no valid in stream [1597] seconds 11.99

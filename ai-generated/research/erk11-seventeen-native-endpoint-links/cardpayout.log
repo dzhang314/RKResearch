@@ -1,0 +1,6 @@
+CardPayout.lean:55:6: warning: Unused tactic linter: `simp only [Function.comp_apply]` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'ERKPhysical.Cards.polynomial_payout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ERKPhysical.Cards.scalar_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ERKPhysical.Cards.cardinal_weight' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,9 @@
+Adjoint.lean:82:4: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Adjoint.lean:82:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ERKPhysical.weight_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ERKPhysical.ordinary_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ERKPhysical.order_one' depends on axioms: [propext, Classical.choice, Quot.sound]

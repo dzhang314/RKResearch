@@ -1,0 +1,4 @@
+'ERKPhysical.shifted_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ERKPhysical.terminal_clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ERKPhysical.full_complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ERKPhysical.order_two' depends on axioms: [propext, Classical.choice, Quot.sound]

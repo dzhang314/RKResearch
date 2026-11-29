@@ -1,0 +1,17 @@
+AdjColumn00.lean
+AdjColumn01.lean
+AdjColumn02.lean
+AdjColumn03.lean
+AdjColumn04.lean
+AdjColumn05.lean
+AdjColumn06.lean
+AdjColumn07.lean
+AdjColumn08.lean
+AdjColumn09.lean
+AdjColumn10.lean
+AdjColumn11.lean
+AdjColumn12.lean
+AdjColumn13.lean
+AdjColumn14.lean
+AdjColumn15.lean
+'ERKPhysical.adjColumns' depends on axioms: [propext, Quot.sound]

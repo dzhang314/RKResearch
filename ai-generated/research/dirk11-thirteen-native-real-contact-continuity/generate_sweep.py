@@ -40,6 +40,9 @@ for j in sorted(raw)[4:]:
           f' (c{regs[k]} (x:=x)'+(' h' if k<4 or ops[k-4][0]!='c' else '')+')'
           for k in vs)+' (by decide +kernel)'
     lines.append(f'private theorem c{idx} {{x : Inputs}}{arg} : b{idx}.covers (v{idx} x) :=\n  {code}')
+# Public range receipts for the subsequent literal mass solve.
+for i in (61,63,65,130,133,480,489,490,491,492):
+    lines.append(f'theorem covered{i} {{x : Inputs}} (h : Domain x) : b{i}.covers (v{i} x) := c{i} h')
 lines.append("""
 theorem lead_negative {x : Inputs} (h : Domain x) : v492 x < 0 :=
   negative_of_box (c492 h) (by decide +kernel)

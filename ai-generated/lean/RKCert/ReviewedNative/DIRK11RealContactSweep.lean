@@ -1506,6 +1506,16 @@ private theorem c497 {x : Inputs} (h : Domain x) : b497.covers (v497 x) :=
   mul_sound (c:=b497) (c130 (x:=x) h) (c496 (x:=x) h) (by decide +kernel)
 private theorem c498 {x : Inputs} (h : Domain x) : b498.covers (v498 x) :=
   add_exact (c:=b498) (c489 (x:=x) h) (c497 (x:=x) h) (by decide +kernel)
+theorem covered61 {x : Inputs} (h : Domain x) : b61.covers (v61 x) := c61 h
+theorem covered63 {x : Inputs} (h : Domain x) : b63.covers (v63 x) := c63 h
+theorem covered65 {x : Inputs} (h : Domain x) : b65.covers (v65 x) := c65 h
+theorem covered130 {x : Inputs} (h : Domain x) : b130.covers (v130 x) := c130 h
+theorem covered133 {x : Inputs} (h : Domain x) : b133.covers (v133 x) := c133 h
+theorem covered480 {x : Inputs} (h : Domain x) : b480.covers (v480 x) := c480 h
+theorem covered489 {x : Inputs} (h : Domain x) : b489.covers (v489 x) := c489 h
+theorem covered490 {x : Inputs} (h : Domain x) : b490.covers (v490 x) := c490 h
+theorem covered491 {x : Inputs} (h : Domain x) : b491.covers (v491 x) := c491 h
+theorem covered492 {x : Inputs} (h : Domain x) : b492.covers (v492 x) := c492 h
 
 theorem lead_negative {x : Inputs} (h : Domain x) : v492 x < 0 :=
   negative_of_box (c492 h) (by decide +kernel)

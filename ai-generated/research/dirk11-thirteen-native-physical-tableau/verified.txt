@@ -1,0 +1,30 @@
+DIRK11RealPhysicalClocks
+'RKResearch.Certified.Graded.DualMoment11.FourSample.Physical13.physical_clocks_separate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DIRK11RealPhysicalMasses
+'RKResearch.Certified.Graded.DualMoment11.FourSample.Physical13.pure_low' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DualMoment11.FourSample.Physical13.ghost_low' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DIRK11RealPhysicalScalar
+'RKResearch.Certified.Graded.DualMoment11.FourSample.Physical13.tied_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DIRK11RealPhysicalModel
+'RKResearch.Certified.Graded.DualMoment11.FourSample.Physical13.base_short_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DIRK11RealPhysicalGhosts
+'RKResearch.Certified.Graded.DualMoment11.FourSample.Physical13.fixed_read_actual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DualMoment11.FourSample.Physical13.ghostChart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DIRK11RealPhysicalTableau
+'RKResearch.Certified.Graded.DualMoment11.FourSample.Physical13.literal_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

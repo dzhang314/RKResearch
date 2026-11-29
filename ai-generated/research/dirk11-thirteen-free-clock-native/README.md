@@ -42,4 +42,6 @@ With a matched repository toolchain and Mathlib checkout:
     cd ai-generated/lean
     lake build RKCert.ReviewedNative.DIRK11MovingClock
 
-See the [kernel-check receipt](verified.txt) for the tested source hash.
+The module passed separate kernel checks on Lean and matched Mathlib
+4.34.1, 4.35.0, 4.36.0 and 4.37.0-rc1. See the [receipt](verified.txt)
+for the tested source hash, all pairing hashes and printed axioms.

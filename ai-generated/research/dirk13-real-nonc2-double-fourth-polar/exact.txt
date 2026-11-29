@@ -1,0 +1,6 @@
+Head-first: the actual vertical followed by the same-clock scalar pays all signed reads.
+Head-first: the degree-16 homogeneous factor and its exact leading coefficient passed.
+Scalar-first: the genuine added vertical observation pays all nine reads including its own diagonal.
+Scalar-first: sixth-degree ledger, degree-16 determinant and the separate head-first curve equation passed.
+The head-first curve is primitive, irreducible over Q(k); the lower-degree leading fiber forces B=0, prohibited.
+Exact return read: 30J_z[(Y−z)(Y−h)Y(Y²−hY+h²/5)]=−z³(z−h)³.

@@ -1,0 +1,9 @@
+'RKResearch.Certified.Graded.DualMoment11.Jacobi.Reverse13.WeightedChart.fourth_actual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DualMoment11.Jacobi.Reverse13.GhostChart.final_V' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DualMoment11.Jacobi.Reverse13.close_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

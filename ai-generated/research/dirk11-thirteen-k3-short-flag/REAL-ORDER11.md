@@ -187,15 +187,15 @@ does not require computing those minors anew.
 The tableau is lower triangular with nonzero second diagonal. Its
 next-order **bush** has the explicit normalized defect
 $$
-             12 b^{\\mathsf T}c^{11}-1=\\frac{J_5(z)}{152460\\,J_4(z)}\\ne0 .
+             12 b^{\mathsf T}c^{11}-1=\frac{J_5(z)}{152460\,J_4(z)}\ne0 .
 $$
-Indeed put $U=zX$, $\\psi_4=J_4/42$, $\\psi_5=J_5/132$ and
-$\\mu=\\psi_5(z)/\\psi_4(z)$. The monic seven-node polynomial is
-$U(U-1)(\\psi_5-\\mu\\psi_4)$. Dividing $(1-U)^{11}$ by it gives
-a quotient $-\\psi_4$ plus a cubic. The same orthogonality used
-in the seven-node proof, including $\\psi_5$ against quartics,
+Indeed put $U=zX$, $\psi_4=J_4/42$, $\psi_5=J_5/132$ and
+$\mu=\psi_5(z)/\psi_4(z)$. The monic seven-node polynomial is
+$U(U-1)(\psi_5-\mu\psi_4)$. Dividing $(1-U)^{11}$ by it gives
+a quotient $-\psi_4$ plus a cubic. The same orthogonality used
+in the seven-node proof, including $\psi_5$ against quartics,
 then gives a normalized defect
-$12\\mu\\int_0^1U(1-U)\\psi_4(U)^2\\,dU$.
+$12\mu\int_0^1U(1-U)\psi_4(U)^2\,dU$.
 The squared norm is $1/582120$, and neither $J_4(z)$ nor $J_5(z)$
 can vanish at a degree-360 algebraic number. Its 331 reduction is
 125 as in the [literal tableau](../dirk11-thirteen-f331-k3/).

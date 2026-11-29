@@ -53,23 +53,23 @@ confusing a clock with a slope, write $t_0=(r-1)/B(r)$, put
 $L_2=(X-1)B-(1+t_0)C$, and let $D_L=L_2/(X-r)$. In the rank-four
 sample algebra the earlier exact polynomial identity is
 $$
- P_g(X-r)D_L^2=U_\\delta\\,\\delta
+ P_g(X-r)D_L^2=U_\delta\,\delta
                  +U_F[(X-1)I^2P-(2+t_0)I^3P],
- \\quad U_F=1-\\ell t_0+[X^2]L_2 .
+ \quad U_F=1-\ell t_0+[X^2]L_2 .
 $$
 Its only first-driver relation is the first cubic after the change
-$r=(1-\\mu t_0)/(1-\\ell t_0)$, with denominators live on this
+$r=(1-\mu t_0)/(1-\ell t_0)$, with denominators live on this
 branch. The ordinary quotient identity just above expresses
-$\\mathcal H$ as $\\rho$ times the barred bracket plus a linear
-combination of $\\overline\\delta,A_3$, with $\\rho=B(r)/B(1)$.
+$\mathcal H$ as $\rho$ times the barred bracket plus a linear
+combination of $\overline\delta,A_3$, with $\rho=B(r)/B(1)$.
 Thus $(X-r)D_L^2$ is a combination of
-$\\Gamma,(U_F/\\rho)\\mathcal H,A_3$ with coefficient one on
+$\Gamma,(U_F/\rho)\mathcal H,A_3$ with coefficient one on
 the indicated marked term. All degrees are at most three, so this
 is literal polynomial equality, not just equality at the four
 samples. At $r$ the left side and both marks vanish, whereas
-$A_3(r)\\ne0$, so the last coefficient is zero. At $s$ we know
-$D_L(s)=\\Gamma(s)=0$. Since $U_F\\equiv288\\pmod{331}$ on the
-pinned branch, this gives $\\mathcal H(s)=0$ exactly. This use of
+$A_3(r)\ne0$, so the last coefficient is zero. At $s$ we know
+$D_L(s)=\Gamma(s)=0$. Since $U_F\equiv288\pmod{331}$ on the
+pinned branch, this gives $\mathcal H(s)=0$ exactly. This use of
 the older polynomial identity does not assume that the candidate is
 an actual order-eleven tableau; it uses no order condition. The
 new norm below is an independent check on this decisive implication.

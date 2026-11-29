@@ -1,0 +1,17 @@
+Lean 4.36.0; Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842.
+Isolated standard native compilation: -j1 -M4400.
+D13PhysicalIntervalsCore.lean: passed (stock).
+D13PhysicalIntervalsAudit.lean: passed (stock).
+  fences_ok, cofactors_ok, differences_ok, ratio_inverse_ok, poles_ok,
+  restoration_ok, tap7_ok, tap8_ok, tap9_ok: propext only.
+  shift_ok: no axioms.
+D13PhysicalIntervalSound.lean: passed.
+D13PhysicalGuardActual.lean: passed.
+  density_roots_tight, actual_cardinal_sign, actual_cardinal_nonzero,
+  actual_old_poles, actual_restore_denom, actual_shift_denom:
+  propext, Classical.choice, Quot.sound.
+D13TapSolve.lean: passed.
+  actual_taps7, actual_taps8, actual_taps9:
+  propext, Classical.choice, Quot.sound.
+The 7/8/9 targets are unrestricted real right-hand sides, not a checked
+assertion of the missing exterior reads or the final physical tableau.

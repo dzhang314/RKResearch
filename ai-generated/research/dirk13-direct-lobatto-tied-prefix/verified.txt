@@ -1,0 +1,14 @@
+literal early flags: C(2), two dirty C(3) residuals, nonzero affine E4/E5,
+both anchored h actions and the three-site affine ghost action
+Ah/h (403/1200)+(-197/2000)sqrt5 -1/2
+dirty taps 1/100 (-7/800)+(197/2400)sqrt5
+weights 1/12 0 0 5/12 5/12 1/12 0
+rooted size 1 tests 1 nonzero 0
+rooted size 2 tests 1 nonzero 0
+rooted size 3 tests 2 nonzero 0
+rooted size 4 tests 4 nonzero 0
+rooted size 5 tests 9 nonzero 0
+rooted size 6 tests 20 nonzero 0
+rooted size 7 tests 48 nonzero 48
+the calibrated regular early surplus is (w-1)^2/(10(10w^2-12w+3))
+the only real tied anchor has first two nodes solving X^2-X+1/5

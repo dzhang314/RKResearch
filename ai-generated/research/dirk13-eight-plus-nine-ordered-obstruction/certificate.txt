@@ -1,0 +1,5 @@
+Q[t,a,d]: all vanishing third/fourth time pivots reduce to a zero cubic at site 2, or the global initialized cubic case.
+Q(t,a,d): third equation and nonzero-relevant g3 factors checked; fourth equation is the exact square Y²(6 P Y + A H)².
+Q(t,a,d): on ordinary fourth pivot, V(Y)=Y²(Y−x4)² V4 and 30 W4 W5 V4=P² delta4.
+Q(t,k): W6=0 gives x4=1−k; the quadratic has discriminant identically zero, nonzero admissible constant, and exactly one slope.
+Q(t,k): the same fifth eliminant holds with 60 V4=delta4 != 0.

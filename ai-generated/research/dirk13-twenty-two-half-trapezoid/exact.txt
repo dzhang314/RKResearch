@@ -1,0 +1,16 @@
+1 1
+2 1
+3 2
+4 4
+5 9
+6 20
+7 48
+8 115
+9 286
+10 719
+11 1842
+12 4766
+13 12486
+Conditions: 20299 ; common denominator: 12752938598400
+Order-14 bush defect: -5461/36522936450
+Pure grade-13 unit defect: -2048/18261468225

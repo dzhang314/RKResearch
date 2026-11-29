@@ -1,0 +1,1 @@
+Q(t,u): true fourth scalar coordinates, including the Delta=0 double-slope payment, and independent degree-eight fifth determinant passed.

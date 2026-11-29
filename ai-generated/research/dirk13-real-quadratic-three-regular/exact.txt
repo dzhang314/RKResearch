@@ -1,0 +1,3 @@
+Q(t,a,d): physical homogeneous fourth and degree-eight fifth gates passed; W3/W4 determinant numerator checked without dividing by the fourth scalar mass.
+Q(t,a,d): physical homogeneous fourth and degree-eight fifth gates passed; W3/W4 determinant numerator checked without dividing by the fourth scalar mass.
+Fresh clock zero forces head zero, including the H=0 double-root fiber.

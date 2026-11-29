@@ -1,0 +1,5 @@
+forward: true rank 9 through 5, full two-dimensional odd grade 6, and full four-dimensional nonunary union
+reverse: 24 real choices, true rank 6 through 3, the two-dimensional V, full joint degree-5 space, and endpoint defect identity
+first susceptible primitive: all 96 one-pilot determinant obstructions
+final necessary unary constraints: all 64 augmented determinants nonzero
+effective-row zero locations (forward pilot, latest support, zeros): [(1, 2, [4]), (1, 4, [2]), (2, 1, [5]), (2, 5, [1]), (4, 1, [5]), (4, 5, [1]), (5, 2, [4]), (5, 4, [2])]

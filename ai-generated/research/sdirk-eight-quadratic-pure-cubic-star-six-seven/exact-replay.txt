@@ -1,0 +1,29 @@
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+universal degrees y,s,t [('M', (3, 7, 7)), ('U', (4, 9, 13)), ('P2', (2, 4, 3)), ('Pa', (1, 1, 4))]
+reduced star gap head (0, 7, 7) terms 64 cuts [('s-A', 1), ('s-B', 1)]
+reduced star gap weight (0, 8, 13) terms 116 cuts [('s-A', 2), ('s-B', 2)]
+original block eliminated gap 3 1 genuine s-gcd degree 1 ['H4', 'S(s)']
+original block eliminated gap 3 1 genuine s-gcd degree 0 ['no finite common s (including degree drops)']
+original block eliminated gap 4 1 genuine s-gcd degree 1 ['S(y)']
+original block eliminated gap 6 1 genuine s-gcd degree 1 ['H4', 'S(s)']
+original block eliminated gap 8 1 genuine s-gcd degree 1 ['S(y)']
+retained irreducible diagonal degree and certified real-root count gap 119 37
+complete star six/seven terminal norms gap 1129 degrees/leads [(119, 1), (118, 734), (117, 506), (118, 390)] digest 3fcaa28cec5f352a7e59e9861e1a1d0bcfb4aacf61c4dc715b5c1a35396e0239
+complete star six/seven heads gap 1129 base factors 11 fourth representatives 11 weighted 119
+reduced star contact head (0, 4, 11) terms 60 cuts [('s-A', 1), ('s-B', 1)]
+reduced star contact weight (0, 8, 29) terms 260 cuts [('s-A', 2), ('s-B', 2)]
+original block eliminated contact 12 1 genuine s-gcd degree 1 ['S(y)']
+original block eliminated contact 3 1 genuine s-gcd degree 1 ['H4', 'S(s)']
+original block eliminated contact 3 1 genuine s-gcd degree 0 ['no finite common s (including degree drops)']
+original block eliminated contact 6 1 genuine s-gcd degree 1 ['H4', 'S(s)']
+original block eliminated contact 24 1 genuine s-gcd degree 1 ['S(y)']
+source exact zero clock denominator contact 4 18
+retained irreducible diagonal degree and certified real-root count contact 40 20
+complete star six/seven terminal norms contact 1129 degrees/leads [(40, 1), (39, 701), (38, 236), (39, 1119)] digest 8ac095998f25e492f1224f4c84e37fa587ec58b12fae892d5bfc16a374abe613
+complete star six/seven heads contact 1129 base factors 6 fourth representatives 12 weighted 80
+retained irreducible diagonal degree and certified real-root count gap 119 37
+complete star six/seven terminal norms gap 3001 degrees/leads [(119, 1), (118, 186), (117, 289), (118, 305)] digest b076d897ffe607c6ca203675ea3fe497140181bf6d88c2bd8147e2dd0fc75444
+complete star six/seven heads gap 3001 base factors 3 fourth representatives 3 weighted 119
+retained irreducible diagonal degree and certified real-root count contact 40 20
+complete star six/seven terminal norms contact 3001 degrees/leads [(40, 1), (39, 1680), (38, 1118), (39, 1139)] digest 79ded0e64f5be46b36616bcc4abed2efbb90e9cf2461cdb681649bccced3c117
+complete star six/seven heads contact 3001 base factors 3 fourth representatives 6 weighted 80

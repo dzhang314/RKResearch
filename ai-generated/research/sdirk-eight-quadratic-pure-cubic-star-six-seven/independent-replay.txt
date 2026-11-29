@@ -1,0 +1,21 @@
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+universal degrees y,s,t [('M', (3, 7, 7)), ('U', (4, 9, 13)), ('P2', (2, 4, 3)), ('Pa', (1, 1, 4))]
+reduced star gap head (0, 7, 7) terms 64 cuts [('s-A', 1), ('s-B', 1)]
+reduced star gap weight (0, 8, 13) terms 116 cuts [('s-A', 2), ('s-B', 2)]
+original block eliminated gap 3 1 genuine s-gcd degree 1 ['H4', 'S(s)']
+original block eliminated gap 3 1 genuine s-gcd degree 0 ['no finite common s (including degree drops)']
+original block eliminated gap 4 1 genuine s-gcd degree 1 ['S(y)']
+original block eliminated gap 6 1 genuine s-gcd degree 1 ['H4', 'S(s)']
+original block eliminated gap 8 1 genuine s-gcd degree 1 ['S(y)']
+physical raw zero/one and four genuine weights: independently rebuilt full gap diagonal 143
+complete star six/seven heads gap 3001 base factors 3 fourth representatives 3 weighted 119
+reduced star contact head (0, 4, 11) terms 60 cuts [('s-A', 1), ('s-B', 1)]
+reduced star contact weight (0, 8, 29) terms 260 cuts [('s-A', 2), ('s-B', 2)]
+original block eliminated contact 12 1 genuine s-gcd degree 1 ['S(y)']
+original block eliminated contact 3 1 genuine s-gcd degree 1 ['H4', 'S(s)']
+original block eliminated contact 3 1 genuine s-gcd degree 0 ['no finite common s (including degree drops)']
+original block eliminated contact 6 1 genuine s-gcd degree 1 ['H4', 'S(s)']
+original block eliminated contact 24 1 genuine s-gcd degree 1 ['S(y)']
+source exact zero clock denominator contact 4 18
+physical raw zero/one and four genuine weights: independently rebuilt full contact diagonal 200
+complete star six/seven heads contact 3001 base factors 3 fourth representatives 6 weighted 80

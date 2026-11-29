@@ -1,0 +1,6 @@
+old + 2 nuisance ranks 13 quotient basis rank 4 pivots [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15, 16, 21]
+flat size8 alias space = span(H,xH,x²H,G,xG), dimension five; third clock forced to one.
+reduced eliminant degree 9 U-num/den degrees 3 3
+Exact low bush-defect supports 2; 2,3; 2,3,4,5,6. All needed entries units.
+Fifth defect and its first two clock powers killed by rho3; singleton entries 7,8 and both rho3 weights units.
+Eight old effective scalar sites pairwise distinct on every branch. q7*rho3_8−q8*rho3_7 is a unit modulo the common sextic.

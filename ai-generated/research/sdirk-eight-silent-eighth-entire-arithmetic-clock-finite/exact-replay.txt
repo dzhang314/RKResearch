@@ -1,0 +1,12 @@
+arithmetic linearized shape-pencil entries gamma,z,s [[(7, 1, 5), (6, 1, 5), (5, 1, 5)], [(7, 1, 5), (6, 1, 5), (5, 1, 5)], [(19, 1, 13), (18, 1, 13), (17, 1, 13)]] cross-products [(11, 2, 10), (12, 2, 10), (13, 2, 10)] det (30, 3, 23)
+arithmetic fourth linear row full bidegrees [(18, 2, 13), (17, 2, 13), (16, 2, 13)]
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+exact terminal minors grades (g,z,s): (20, 3, 17) (22, 4, 20) genuine 7x7 Sylvester (122, 0, 68) true factors (15, 12, 12, 1, 1, 1, 1, 1, 1, 6) retained (101, 0, 24)
+unit-weight sum of all 10 rank-safe minors (g,z,s,y) (41, 4, 34, 6) fifth graph (4, 0, 2, 2)
+matching upper bidegrees (gamma,s) 430 250 clock-pair intersection upper 35570
+place 1129 203 238 fixed gamma 2 inner z,y degree preservation 3 4 2 18 clock degrees/LC 24 295 244 447 Bezout digest ef63d9384aabb9a0df1ccf4ace45873d4586c4ec61b7e5d3725de26166f68b27
+place 1129 203 238 fixed s 4 inner z,y degree preservation 3 4 2 18 clock degrees/LC 101 121 430 1111 Bezout digest cdf707673e616b739a2fd5f328dbc942b003f4f9c55067bf4c90d352b58ba9a6
+place 1783 79 191 fixed gamma 2 inner z,y degree preservation 3 4 2 18 clock degrees/LC 24 914 244 288 Bezout digest b54cf7888685c5717d72c0c6f6cd8ac600892113f737f03ebfe2a9cc1cef9f44
+place 1783 79 191 fixed s 4 inner z,y degree preservation 3 4 2 18 clock degrees/LC 101 451 430 1301 Bezout digest 1665c0c17dfc2979225f6a59c3fd1d3d9eb5c06d26c0ff2d69431a7286b98acc
+no flat terminal ratio: physical (3,2) s-Sylvester and independent scalar 1129 13 626 60 427 Bezout 6829b310159affd8a861ae071c343cff514bb634c760fb0627e5b32e0a465978
+no flat terminal ratio: physical (3,2) s-Sylvester and independent scalar 1783 13 372 60 713 Bezout be77a6224242a516a6750670dc7afc902a0b26696fe64400972e0558d22c5906

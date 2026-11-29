@@ -1,0 +1,2 @@
+p=1783 independent slice gamma=2 46 clock values, 9 trial fifths each, parent grades 24 244 digest b54cf7888685c5717d72c0c6f6cd8ac600892113f737f03ebfe2a9cc1cef9f44
+p=1783 independent slice s=4 46 clock values, 9 trial fifths each, parent grades 101 430 digest 1665c0c17dfc2979225f6a59c3fd1d3d9eb5c06d26c0ff2d69431a7286b98acc

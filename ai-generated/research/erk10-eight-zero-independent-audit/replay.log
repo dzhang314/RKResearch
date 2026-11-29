@@ -1,0 +1,7 @@
+right-anchored Jacobi resultant: 964197696
+first projection: 23958 * L4(p)^3 * degree-20 integer polynomial
+q != p (also permits q=w) degrees (80, 68) integer gcds (23958, 23958)
+q = p degrees (20, 17) integer gcds (22, 2)
+branch excluding q=w: degrees (92,87), gcds (23958,23958)
+F373: nodes [0, 1, 119, 138, 236, 255], ordinary weights [286, 286, 49, 225, 225, 49]
+F419: nodes [0, 1, 67, 141, 279, 353], ordinary weights [14, 14, 138, 58, 58, 138]

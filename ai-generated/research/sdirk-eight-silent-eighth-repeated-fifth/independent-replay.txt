@@ -1,0 +1,2 @@
+direct fifth taps and two independent moment/rear minors, 1190 gamma samples; (p,t,u)=(1201,168,566)
+degree 1016,1176; leading 17 1006 Bezout digest bc1e0daf2c5f04d7a140f1de48c0fc352e8fc785d8d7cc2049f7f81171f0a5e5

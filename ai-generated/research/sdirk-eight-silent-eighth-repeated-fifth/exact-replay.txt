@@ -1,0 +1,6 @@
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+exact source y-resultant (g,s) degrees (16,20),(36,20),(44,20); both minors formally divided by g^2
+exact simple quadratic center, first s-leading coefficient unit at g=0, full (4,3,3) ideal memberships and unit cofactors
+(193, 167, 88) exact-degree/full-tail projections (1016,1176); leading (40, 173); gcd 1; digest 824c8376c8222a987af4a8981ab7febd9c3221ac5d9dcf1daf64a0beddabe830
+(1031, 279, 316) exact-degree/full-tail projections (1016,1176); leading (587, 725); gcd 1; digest 8f6d3a7b5dd0154bd31f4236fcb2dcb2a3f456591fe1ce047fc7053d96f78cc0
+(1201, 168, 566) exact-degree/full-tail projections (1016,1176); leading (17, 1006); gcd 1; digest bc1e0daf2c5f04d7a140f1de48c0fc352e8fc785d8d7cc2049f7f81171f0a5e5

@@ -1,0 +1,18 @@
+dirty amplitude (-3*r**2 - 8*r - 5)/(288*r**2 - 282*r + 60)
+dual-feature determinant (-2400*r**7 + 4800*r**6 - 1005*r**5 - 3795*r**4 + 3300*r**3 - 1005*r**2 + 105*r)/(201326592*r**2 - 197132288*r + 41943040)
+dirty-feature determinant (-75*r**2 + 75*r - 15)/(6291456*r**2 - 6160384*r + 1310720)
+checked through true size 1 1
+checked through true size 2 1
+checked through true size 3 2
+checked through true size 4 4
+checked through true size 5 9
+checked through true size 6 20
+checked through true size 7 48
+nonunary size-seven scalar polynomial residual rank 4 true indices [0, 2, 7, 25] first minor -5*(3*r + 5)*(170*r**2 - 165*r + 36)/(13934592*(3*r - 2)*(16*r - 5)*(5*r**2 - 5*r + 1)*(32*r**2 - 32*r + 7))
+nonunary at 3*r + 5 rank 3 indices [0, 2, 7]
+nonunary at 170*r**2 - 165*r + 36 rank 3 indices [0, 2, 7]
+all zero alpha at 3*r + 5 rank 4 indices [0, 2, 7, 28]
+all zero alpha at 170*r**2 - 165*r + 36 rank 4 indices [0, 2, 7, 28]
+all augmented at 3*r + 5 rank 5 indices [0, 2, 7, 28, 30]
+all augmented at 170*r**2 - 165*r + 36 rank 5 indices [0, 2, 7, 28, 30]
+grade-six missing-mode witness catalog index/coefficient 2 -1/(12*(32*r**2 - 32*r + 7))

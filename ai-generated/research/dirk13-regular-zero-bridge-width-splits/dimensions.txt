@@ -1,0 +1,8 @@
+weight x(1−x)^1 leading Gram determinants 1/6 1/720 1/1512000 1/53343360000 1/31052236723200000
+weight x(1−x)^2 leading Gram determinants 1/12 1/3600 1/21168000 1/2240421120000 1/4098895247462400000
+weight x(1−x)^3 leading Gram determinants 1/20 1/12600 1/177811200 1/49289264640000 1/251203723023052800000
+copy count 1 new rows 11 old rows at width 17 6 size-seven band B*P5 G annihilates B*P8
+copy count 2 new rows 10 old rows at width 17 7 size-seven band B*P4 G annihilates B*P7
+copy count 3 new rows 9 old rows at width 17 8 size-seven band B*P3 G annihilates B*P6
+copy count 4 new rows 8 old rows at width 17 9 size-seven band B*P2 G annihilates B*P5
+copy count 5 new rows 7 old rows at width 17 10 size-seven band B*P1 G annihilates B*P4

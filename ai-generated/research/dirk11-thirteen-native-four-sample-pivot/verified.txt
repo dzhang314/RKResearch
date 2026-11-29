@@ -1,0 +1,7 @@
+Lean 4.36.0 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9; Mathlib 4.36.0 fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+PASS DIRK11FourSamplePivot  SHA-256 cec0f36a885773ab8284aa4b647bd267d8ec02ed2e593780815be633c01cc7ed
+PASS DIRK11RealPivotIngress  SHA-256 4a5741b4cced801f8745364f5d74ab8286a7a231286f2d971708edaa9bda5a30
+PASS DIRK11RealRemainderIngress  SHA-256 f39f9c66fd4a5bbfa2f28caaefb5eb57d0af5dea2d9f076b0d3cf53688b12a2b
+PASS DIRK11RealBarReads  SHA-256 6275d3f05e502bed9aca37f2844ce92bce0a6b6d8ee0600f75748487bc431a53
+PASS DIRK11RealBarSourceIdentities  SHA-256 f68db82dfe3e750aa1a1f3e5ee9ebc109e34f30666978a3515c77f83afadd1be
+Both generated sources reproduced byte-for-byte; all printed theorems depend only on [propext, Classical.choice, Quot.sound].

@@ -1,0 +1,9 @@
+# Portable kernel proof of the descending positive-shift interpolation
+
+The [positive-prefix theorem](../erk11-fourteen-dense-second-beta/POSITIVE-SHIFTS.md) uses one elementary but essential step when a deleted suffix contains repeated endpoint clocks. The [stock Lean source](PositiveShiftElimination.lean) proves that abstract step, for arbitrary finite degree bounds and cardinalities, without Mathlib or an evaluation axiom.
+
+Its module-image interface explicitly assumes linear closure, additive subtraction, and inversion of a nonzero scalar action. On an actual field vector space these hold for the space of outputs available on the literal prefix. The bookkeeping target of index j can be the **unnormalized** density moment with weight Y to the power k+j; the factorial renormalizations for the usual Beta readouts are nonzero scalars. The recursive expansion multiplies a constant and all uncollected higher terms by each remaining linear factor. Lean proves that the resulting leading coefficient is nonzero and that every other term is strictly higher and at most the available degree. It then subtracts the already paid higher terms, inverts the leading scalar, and does the descending induction. The specialization is exported as **ERKPositiveShift.squarefree_mask_interpolation**.
+
+The availability of each masked physical row and of the initial upper interval are explicit hypotheses, not asserted as formal theorems in this packet. Strict triangularity, the genuine rooted leaf/unary actions, the interpretation of the distinct removed clock factors and the factorial conversion are proved in the linked mathematical argument. This is not an end-to-end formalization of the RKResearch order interface.
+
+Run **lean PositiveShiftElimination.lean** with a stock release. All four supported versions passed. The dependency report contains only the standard kernel axioms recorded in the logs, not sorry or native-evaluation axioms.

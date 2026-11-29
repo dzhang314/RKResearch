@@ -1,0 +1,8 @@
+Q2 parameters -2 -1/9 -1/2 e -1/1130 same cubic, quotient quadratic and head quadratic; nonzero head pivot; sign flip 181 [103, 159, 168] [148, 81, 88]
+Q3 parameters 4/3 9/13 -1 e -21/859 same cubic, quotient quadratic and head quadratic; nonzero head pivot; sign flip 29 [23, 27, 28] [19, 23, 23]
+independent character row 17 [15, 8, 8, 6] [0, 0, 0, 1]
+independent character row 19 [3, 5, 2, 18] [1, 0, 1, 1]
+independent character row 37 [14, 22, 19, 20] [1, 1, 1, 1]
+independent character row 43 [16, 34, 26, 35] [0, 1, 1, 0]
+Q2 open regular nonzero multicolor branch; scalar place 167 outer roles R,g,h 139 76 138 head a,b 44 127 both pair weights [155, 52] Q(c) 123 P(v) 95 bush 104 all physical entries matched
+Q3 open regular nonzero multicolor branch; scalar place 131 outer roles R,g,h 10 28 124 head a,b 101 119 both pair weights [75, 64] Q(c) 61 P(v) 53 bush 5 all physical entries matched

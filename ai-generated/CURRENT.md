@@ -54,7 +54,7 @@
 | 9 | 13 | 10 | 13–14 |
 | 10 | 14–15 | **11** | 15–17 |
 | 11 | **17** | **13** | 18–20 |
-| 12 | 18–22† | **15** | 21–23 |
+| 12 | 18–21 | **15** | 21–23 |
 | 13 | 20–23 | **18** | 25–26 |
 | 14 | 21–26 | 19–21 | 28–30 |
 | 15 | 23–31 | 21–24 | 32–34 |
@@ -64,7 +64,7 @@
 | 19 | 30–46 | 27–38 | 50–54 |
 | 20 | 32–51 | 29–42 | 55–59 |
 
-† The [literal 22-stage real ERK12 tableau](research/erk12-twenty-two-real-lobatto/README.md) is the smallest reproducible witness in this record. The prior 21-stage table entry has no linked exact witness.
+The [exact 21-stage real ERK12 tableau](research/erk12-twenty-one-real/README.md) improves the separately verified [22-stage construction](research/erk12-twenty-two-real-lobatto/README.md). The supplied algebraic construction and independent exact replay check all 7,813 rooted order conditions and a nonzero order-thirteen bush defect. The real lower bound remains 18; no Lean certificate is claimed for this new upper.
 
 The lower bounds apply to all ordered fields. A construction over the real algebraic numbers need not be defined over every ordered subfield. For conclusions over arbitrary rings or unordered characteristic-zero fields, see the [lower-bound table](lower-bounds/README.md).
 

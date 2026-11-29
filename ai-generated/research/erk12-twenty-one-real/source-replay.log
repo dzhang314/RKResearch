@@ -1,0 +1,14 @@
+independent literal width, strictness, chronological weighted transpose, primitive attachment and fold binding passed
+graft source order 1 1 cumulative 1
+graft source order 2 1 cumulative 2
+graft source order 3 2 cumulative 4
+graft source order 4 4 cumulative 8
+graft source order 5 9 cumulative 17
+graft source order 6 20 cumulative 37
+graft source order 7 48 cumulative 85
+graft source order 8 115 cumulative 200
+graft source order 9 286 cumulative 486
+graft source order 10 719 cumulative 1205
+graft source order 11 1842 cumulative 3047
+graft source order 12 4766 cumulative 7813
+7,813 exact rooted identities, with 1400 nonzero primitive contributions paired in 700 trees; next bush nonzero

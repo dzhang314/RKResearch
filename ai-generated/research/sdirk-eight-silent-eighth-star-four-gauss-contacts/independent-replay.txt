@@ -1,0 +1,3 @@
+Direct literal star, four actual head/terminal Gauss contacts, all four roots, p=1783 t=79 u=191.
+Every local pencil reconstructed from 31 fourth-clock values and 4 terminal-ratio evaluations; exact full 35/29 degrees; gcd 1 in 16/16.
+all 16 complete component digests 4856f2c35e441eec362d840d02acff6e583aa9f7edfede4945e470d700b83bc3

@@ -1,0 +1,39 @@
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+star linearized shape-pencil entries gamma,z,s [[(7, 1, 5), (6, 1, 5), (5, 1, 5)], [(7, 1, 5), (6, 1, 5), (5, 1, 5)], [(19, 1, 13), (18, 1, 13), (17, 1, 13)]] cross-products [(11, 2, 10), (12, 2, 10), (13, 2, 10)] det (30, 3, 23)
+star fourth linear row full bidegrees [(18, 2, 13), (17, 2, 13), (16, 2, 13)]
+exact ((0, 2, 4), (1, 2, 4)) fixed degree (92, 0, 48) true guard exponents (10, 4, 4, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 1, 0) retained (76, 0, 35)
+exact ((0, 1, 2), (0, 1, 4)) fixed degree (85, 0, 55) true guard exponents (7, 6, 6, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 4, 0) retained (72, 0, 29)
+c2 100 122 degree,lead first parent 35 828 aux mix 1 Bezout degrees 34 33 34
+c2 214 803 degree,lead first parent 35 893 aux mix 1 Bezout degrees 34 33 34
+c2 916 124 degree,lead first parent 35 35 aux mix 1 Bezout degrees 34 33 34
+c2 1030 805 degree,lead first parent 35 223 aux mix 1 Bezout degrees 34 33 34
+c3 100 78 degree,lead first parent 35 354 aux mix 1 Bezout degrees 34 33 34
+c3 214 754 degree,lead first parent 35 325 aux mix 1 Bezout degrees 34 33 34
+c3 916 579 degree,lead first parent 35 727 aux mix 1 Bezout degrees 34 33 34
+c3 1030 126 degree,lead first parent 35 14 aux mix 1 Bezout degrees 34 33 34
+c9 100 557 degree,lead first parent 35 809 aux mix 1 Bezout degrees 34 33 34
+c9 214 651 degree,lead first parent 35 994 aux mix 1 Bezout degrees 34 33 34
+c9 916 1111 degree,lead first parent 35 293 aux mix 1 Bezout degrees 34 33 34
+c9 1030 76 degree,lead first parent 35 939 aux mix 1 Bezout degrees 34 33 34
+c10 100 1030 degree,lead first parent 35 918 aux mix 1 Bezout degrees 34 33 34
+c10 214 916 degree,lead first parent 35 674 aux mix 1 Bezout degrees 34 33 34
+c10 916 214 degree,lead first parent 35 253 aux mix 1 Bezout degrees 34 33 34
+c10 1030 100 degree,lead first parent 35 161 aux mix 1 Bezout degrees 34 33 34
+all 16 complete component digests (1129, 203, 238) db57a203b7cb110bab38bf87f9e5be9dd2742986bd3ded4ab7d1ced8f43f5737
+c2 46 1761 degree,lead first parent 35 1277 aux mix 1 Bezout degrees 34 33 34
+c2 579 1196 degree,lead first parent 35 776 aux mix 1 Bezout degrees 34 33 34
+c2 1205 509 degree,lead first parent 35 598 aux mix 1 Bezout degrees 34 33 34
+c2 1738 1727 degree,lead first parent 35 414 aux mix 1 Bezout degrees 34 33 34
+c3 46 114 degree,lead first parent 35 1771 aux mix 1 Bezout degrees 34 33 34
+c3 579 1745 degree,lead first parent 35 532 aux mix 1 Bezout degrees 34 33 34
+c3 1205 118 degree,lead first parent 35 1042 aux mix 1 Bezout degrees 34 33 34
+c3 1738 1749 degree,lead first parent 35 781 aux mix 1 Bezout degrees 34 33 34
+c9 46 1142 degree,lead first parent 35 554 aux mix 1 Bezout degrees 34 33 34
+c9 579 127 degree,lead first parent 35 829 aux mix 1 Bezout degrees 34 33 34
+c9 1205 1591 degree,lead first parent 35 578 aux mix 1 Bezout degrees 34 33 34
+c9 1738 576 degree,lead first parent 35 105 aux mix 1 Bezout degrees 34 33 34
+c10 46 1738 degree,lead first parent 35 1387 aux mix 1 Bezout degrees 34 33 34
+c10 579 1205 degree,lead first parent 35 1605 aux mix 1 Bezout degrees 34 33 34
+c10 1205 579 degree,lead first parent 35 804 aux mix 1 Bezout degrees 34 33 34
+c10 1738 46 degree,lead first parent 35 1094 aux mix 1 Bezout degrees 34 33 34
+all 16 complete component digests (1783, 79, 191) 4856f2c35e441eec362d840d02acff6e583aa9f7edfede4945e470d700b83bc3

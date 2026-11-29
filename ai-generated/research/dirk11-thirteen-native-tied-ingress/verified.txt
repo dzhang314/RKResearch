@@ -1,0 +1,5 @@
+Lean 4.36.0 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9; Mathlib 4.36.0 fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+PASS DIRK11EarlyRadauRows  SHA-256 24f40deac21e5e2d676b290441f60697e296dccfa99d477bbe56ed09da399ad4
+PASS DIRK11EarlyRadauRatio  SHA-256 2d2c855d0f5bcd9be877c1476fa961924a1aa3c893e8d5f5842da4a9a98dba80
+PASS DIRK11TiedLiteralIngress  SHA-256 d250728e8287dfd799456b36f80e0ef77b2b313fae0d777d234d55248d3eef44
+Printed theorems depend only on [propext, Classical.choice, Quot.sound].

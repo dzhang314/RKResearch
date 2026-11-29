@@ -1,0 +1,17 @@
+Lobatto doubled / triple full products 223 9
+backend flint
+origin score 0
+cross factors [(1, 1, v), (1, 1, u), (1, 1, u - v), (8, 1, '')]
+first projection degrees/multiplicities [(1, 4), (14, 1), (42, 1)]
+joint projection degrees/multiplicities [(1, 4), (14, 1)]
+u=3/4: w-gcd (w-1/4)^2, excluded on regular chart
+degree 14 field: w-gcd is linear and forces A0=0
+singular slope: scalar minors gcd 1
+origin score 1
+cross factors [(1, 1, v), (1, 1, u), (1, 1, u - v), (8, 1, '')]
+first projection degrees/multiplicities [(1, 1), (1, 4), (3, 1), (4, 1), (10, 1), (38, 1)]
+joint projection degrees/multiplicities [(1, 4), (4, 1), (10, 1)]
+u=3/4: w-gcd (w-1/4)^2, excluded on regular chart
+degree 4 field: w-gcd is linear and forces A0=0
+degree 10 field: w-gcd is linear and forces A0=0
+singular slope: scalar minors gcd 1

@@ -1,0 +1,16 @@
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+star linearized shape-pencil entries gamma,z,s [[(7, 1, 5), (6, 1, 5), (5, 1, 5)], [(7, 1, 5), (6, 1, 5), (5, 1, 5)], [(19, 1, 13), (18, 1, 13), (17, 1, 13)]] cross-products [(11, 2, 10), (12, 2, 10), (13, 2, 10)] det (30, 3, 23)
+star fourth linear row full bidegrees [(18, 2, 13), (17, 2, 13), (16, 2, 13)]
+rank-zero factor 0 increasing integer coefficients [17, -825, 20170, -320520, 3616560, -30205800, 190510800, -912794400, 3303417600, -8812944000, 16130016000, -16595712000, 4741632000]
+  exact quartic-head / fifth-slope / fifth-discrepancy-slope zeros (False, True, True) fourth polynomial degree 11
+rank-zero factor 1 increasing integer coefficients [-7066, 3628485, -324201870, 11820557415, -210938582520, 1903133680200, -7555368571200, -1420892247600, 114343443244800, -366454531296000, 464608472832000, -250673784480000, 47409207552000]
+  exact quartic-head / fifth-slope / fifth-discrepancy-slope zeros (True, False, False) fourth polynomial degree 11
+terminal 0 gaps [3, 2, 2, 1, 1, 0, 0, 1, 0, 1, 1, 1, 1, 0, 1, 0] extra (D,E,L4(x),L4(c),L4(a),L4(b)) [1, 0, 0, 0, 0, 0] degree (9, 0, 3)
+two-column line 0 gaps [2, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0] extra (D,E,L4(x),L4(c),L4(a),L4(b)) [1, 0, 0, 0, 0, 0] degree (11, 1, 10)
+terminal 1 gaps [3, 2, 2, 0, 0, 1, 1, 0, 1, 1, 1, 1, 0, 1, 1, 0] extra (D,E,L4(x),L4(c),L4(a),L4(b)) [1, 0, 0, 0, 0, 0] degree (9, 0, 3)
+two-column line 1 gaps [2, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0] extra (D,E,L4(x),L4(c),L4(a),L4(b)) [1, 0, 0, 0, 0, 0] degree (11, 1, 10)
+cross-ratio resultant gaps [1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0] extra (D,E,L4(x),L4(c),L4(a),L4(b)) [0, 0, 0, 0, 0, 0] degree (19, 0, 10)
+exact main Gaussian-independent rank projection: gamma^7 * G12 * K27, full companion 147
+rank regular 1129 203 238 degree/leading (27, 713) (147, 889) Bezout digest 46e4b28f13b841f26aa293803ec9fc9761896650ec0a6c5fa9767ca8fc0150d2
+rank regular 1783 79 191 degree/leading (27, 410) (147, 1049) Bezout digest cee0346d5c1e0391316be487a10f108b991393664a5c4c3a01db53b9532c519f
+remaining G12: exact (s-s*) factors, fixed two quadratic cofactors, gamma-degree 11 cubic-algebra norm, gcd(G12,norm)=1

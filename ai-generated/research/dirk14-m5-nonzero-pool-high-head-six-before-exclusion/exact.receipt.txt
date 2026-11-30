@@ -1,0 +1,17 @@
+dirk14-m5-nonzero-pool-high-head-five-before-exclusion 10
+dirk14-m5-nonzero-pool-high-head-fixed-clean-exclusion 8
+dirk14-m5-nonzero-pool-high-head-distinct-entry-exclusion 8
+Verified 3 direct mathematical endpoint manifests and all entries.
+1237: 30 pairs per origin chart, rank 30/36 with lifted pivot products (896, 987).
+1361: 30 pairs per origin chart, rank 30/36 with lifted pivot products (564, 1356).
+202751: 30 pairs per origin chart, rank 30/36 with lifted pivot products (147874, 132033).
+202987: 30 pairs per origin chart, rank 30/36 with lifted pivot products (103202, 147794).
+The independent integer Bareiss witnesses agree with modular rank in both charts.
+FLINT 1237 early numeric-origin head=False: 30 ordered pairs, rank 30.
+FLINT 1237 early numeric-origin head=True: 30 ordered pairs, rank 30.
+FLINT 1361 early numeric-origin head=False: 30 ordered pairs, rank 30.
+FLINT 1361 early numeric-origin head=True: 30 ordered pairs, rank 30.
+FLINT 202751 early numeric-origin head=False: 30 ordered pairs, rank 30.
+FLINT 202751 early numeric-origin head=True: 30 ordered pairs, rank 30.
+FLINT 202987 early numeric-origin head=False: 30 ordered pairs, rank 30.
+FLINT 202987 early numeric-origin head=True: 30 ordered pairs, rank 30.

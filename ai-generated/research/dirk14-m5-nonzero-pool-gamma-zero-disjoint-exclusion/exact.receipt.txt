@@ -1,0 +1,12 @@
+dirk14-m5-two-two-nonzero-pool-support-and-residues 8
+dirk14-m5-two-two-zero-pool-escaping-disjoint-exclusion 8
+Verified 2 direct mathematical endpoint manifests and all entries.
+1237: 30 fixed pairs; clean rank products (615, 154, 232); head-count products (39, 202, 379, 847, 730, 481, 666).
+1361: 30 fixed pairs; clean rank products (1320, 1088, 234); head-count products (976, 1245, 933, 1173, 440, 728, 243).
+202751: 30 fixed pairs; clean rank products (124749, 14062, 155588); head-count products (183934, 124982, 15585, 167127, 122702, 4878, 170011).
+202987: 30 fixed pairs; clean rank products (33195, 143443, 178625); head-count products (165858, 170971, 151192, 87915, 202630, 196174, 169135).
+Integer-cleared primitives and Bareiss agree with modular companion quotient gates.
+FLINT 1237: 30 fixed pairs; clean pivots (615, 154, 232); head-count products (39, 202, 379, 847, 730, 481, 666).
+FLINT 1361: 30 fixed pairs; clean pivots (1320, 1088, 234); head-count products (976, 1245, 933, 1173, 440, 728, 243).
+FLINT 202751: 30 fixed pairs; clean pivots (124749, 14062, 155588); head-count products (183934, 124982, 15585, 167127, 122702, 4878, 170011).
+FLINT 202987: 30 fixed pairs; clean pivots (33195, 143443, 178625); head-count products (165858, 170971, 151192, 87915, 202630, 196174, 169135).

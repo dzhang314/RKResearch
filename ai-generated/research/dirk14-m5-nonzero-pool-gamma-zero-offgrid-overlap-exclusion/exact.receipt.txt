@@ -1,0 +1,4 @@
+dirk14-m5-nonzero-pool-gamma-zero-disjoint-exclusion 10
+dirk14-m5-two-two-nonzero-pool-support-and-residues 8
+Verified 2 direct mathematical endpoint manifests and all entries.
+3750 exact signed rational two-amplitude and constant-square tests passed.

@@ -1,0 +1,4 @@
+Gauss 643 105 cleared integral product 246
+Gauss 673 105 cleared integral product 516
+Radau 40849 42 cleared integral product 35718
+actual signed/ordinary moment and physical scope budgets OK

@@ -1,0 +1,1 @@
+Jacobi orthogonality, exact local recurrence, E8..E12 ranks and grade-five cells OK

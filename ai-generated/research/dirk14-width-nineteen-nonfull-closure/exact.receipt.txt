@@ -1,0 +1,4 @@
+fixed reflected Radau 40849 140 complementary cubics; product 16074
+fixed endpoint-zero Lobatto 131 90 complementary quartics; products 92 69
+fixed endpoint-zero Lobatto 1237 90 complementary quartics; products 827 155
+head fit and original physical role budgets OK

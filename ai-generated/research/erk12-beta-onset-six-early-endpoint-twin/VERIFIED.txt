@@ -1,0 +1,6 @@
+Three strictly oriented real cubic roots; exact first-ten lost-primitive ingress and nonzero derivative.
+Full true V6 ingress rank 11; common polynomial k and independent literal early endpoint defect.
+Actual endpoint twins at rows 10/20; exact pooled size-six mode compensation and independently distinct responses.
+Independent exact cubic-field census [37, 85, 200, 912, 1653, 1205, 3047, 7813] and first-19 V6…V11 ranks 11,14,15,16,17,18.
+Exact ordinary order eight; first size-nine failure (((), ((), (), (), (), (), ())), 109/77112*x^2 + (-683/1233792)*x + (-1397/6168960))
+Exact physical V7 degree-seven moment operator: three causal multipliers have gcd 1 over the cubic field.

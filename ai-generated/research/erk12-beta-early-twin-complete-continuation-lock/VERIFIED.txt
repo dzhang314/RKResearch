@@ -1,0 +1,4 @@
+Regular collision determinant and all three singular κ payoffs checked exactly.
+Exact ordinary Jacobi contacts: 1/336 7/33792
+Exact doubly shifted Jacobi two-clock determinant: 7/17842176
+Second V8 donor spike determinant: (v−1)^4/72, forced next clock v.

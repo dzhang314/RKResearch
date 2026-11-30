@@ -1,0 +1,2 @@
+full seven-dimensional primitive test basis: determinant = discriminant of monic quartic
+boundary with the same first two new clocks differs only by one coordinate difference

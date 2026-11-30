@@ -1,0 +1,7 @@
+dirk14-width-nineteen-full-eleven-dispatch 8
+dirk14-m5-two-two-zero-pool-unsaturated-exclusion 8
+dirk14-m5-two-two-nonzero-pool-support-and-residues 8
+dirk14-m5-offgrid-overlap-complete 8
+dirk14-m5-nonzero-pool-gamma-zero-canonical-fixed-debit 9
+dirk14-m5-nonzero-pool-gamma-zero-debit-gauge-complete 8
+Verified 6 direct mathematical endpoint manifests and all entries.

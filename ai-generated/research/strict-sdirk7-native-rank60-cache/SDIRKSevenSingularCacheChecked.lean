@@ -1,0 +1,25 @@
+module
+public import SDIRKSevenSingularCacheSound
+public import SDIRKSevenSingularCacheZScalars
+public import SDIRKSevenSingularCacheZCardinals
+public import SDIRKSevenSingularCacheZTerminal
+public import SDIRKSevenSingularCacheAScalars
+public import SDIRKSevenSingularCacheACardinals
+public import SDIRKSevenSingularCacheATerminal
+
+@[expose] public section
+namespace RKResearch.Certified.MixedResidue.AAFour
+
+theorem singularUnitZChecked : singularUnitPassed false singularUnitsZ=true :=
+  singularUnitPassed_of_composed_cache false singularUnitsZ singularCacheZ
+    singularCacheZScalars_checked singularCacheZCardinals_checked singularCacheZTerminal_checked
+
+theorem singularUnitAChecked : singularUnitPassed true singularUnitsA=true :=
+  singularUnitPassed_of_composed_cache true singularUnitsA singularCacheA
+    singularCacheAScalars_checked singularCacheACardinals_checked singularCacheATerminal_checked
+
+#print axioms singularUnitZChecked
+#print axioms singularUnitAChecked
+
+end RKResearch.Certified.MixedResidue.AAFour
+end

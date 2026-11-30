@@ -1,0 +1,132 @@
+original degree-eight field, paid determinants, genuine fourth True True 27 27
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30119 4375 True True 0 [((1, 2, 5, 0), 11), ((2, 2, 5, 2), 8)] [((3, 6, 0), 16)]
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30119 4375 True True 1 [((1, 2, 5, 0), 11), ((2, 2, 5, 2), 8)] [((3, 6, 0), 16)]
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30119 4375 True True 2 [((1, 2, 5, 0), 11), ((2, 2, 5, 2), 8)] [((3, 6, 0), 16)]
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30119 4375 True True 3 [((1, 2, 5, 0), 11), ((2, 2, 5, 2), 8)] [((3, 6, 0), 16)]
+original degree-eight field, paid determinants, genuine fourth True False 60 56
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30119 4375 True False 0 [((1, 6, 8, 0), 14), ((1, 6, 8, 1), 42)] [((3, 6, 0), 42)]
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30119 4375 True False 1 [((1, 6, 8, 0), 14), ((1, 6, 8, 1), 42)] [((3, 6, 0), 42)]
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30119 4375 True False 2 [((1, 6, 8, 0), 14), ((1, 6, 8, 1), 42)] [((3, 6, 0), 42)]
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30119 4375 True False 3 [((1, 6, 8, 0), 14), ((1, 6, 8, 1), 42)] [((3, 6, 0), 42)]
+original degree-eight field, paid determinants, genuine fourth False True 27 27
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30119 4375 False True 0 [((1, 2, 5, 0), 11), ((2, 2, 5, 2), 8)] [((3, 6, 0), 16)]
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30119 4375 False True 1 [((1, 2, 5, 0), 11), ((2, 2, 5, 2), 8)] [((3, 6, 0), 16)]
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30119 4375 False True 2 [((1, 2, 5, 0), 11), ((2, 2, 5, 2), 8)] [((3, 6, 0), 16)]
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30119 4375 False True 3 [((1, 2, 5, 0), 11), ((2, 2, 5, 2), 8)] [((3, 6, 0), 16)]
+original degree-eight field, paid determinants, genuine fourth False False 60 56
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30119 4375 False False 0 [((1, 6, 8, 0), 14), ((1, 6, 8, 1), 42)] [((3, 6, 0), 42)]
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30119 4375 False False 1 [((1, 6, 8, 0), 14), ((1, 6, 8, 1), 42)] [((3, 6, 0), 42)]
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30119 4375 False False 2 [((1, 6, 8, 0), 14), ((1, 6, 8, 1), 42)] [((3, 6, 0), 42)]
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30119 4375 False False 3 [((1, 6, 8, 0), 14), ((1, 6, 8, 1), 42)] [((3, 6, 0), 42)]
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30119 25744 True True 0 [((1, 2, 5, 0), 11), ((2, 2, 5, 2), 8)] [((3, 6, 0), 16)]
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30119 25744 True True 1 [((1, 2, 5, 0), 11), ((2, 2, 5, 2), 8)] [((3, 6, 0), 16)]
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30119 25744 True True 2 [((1, 2, 5, 0), 11), ((2, 2, 5, 2), 8)] [((3, 6, 0), 16)]
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30119 25744 True True 3 [((1, 2, 5, 0), 11), ((2, 2, 5, 2), 8)] [((3, 6, 0), 16)]
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30119 25744 True False 0 [((1, 6, 8, 0), 14), ((1, 6, 8, 1), 42)] [((3, 6, 0), 42)]
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30119 25744 True False 1 [((1, 6, 8, 0), 14), ((1, 6, 8, 1), 42)] [((3, 6, 0), 42)]
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30119 25744 True False 2 [((1, 6, 8, 0), 14), ((1, 6, 8, 1), 42)] [((3, 6, 0), 42)]
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30119 25744 True False 3 [((1, 6, 8, 0), 14), ((1, 6, 8, 1), 42)] [((3, 6, 0), 42)]
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30119 25744 False True 0 [((1, 2, 5, 0), 11), ((2, 2, 5, 2), 8)] [((3, 6, 0), 16)]
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30119 25744 False True 1 [((1, 2, 5, 0), 11), ((2, 2, 5, 2), 8)] [((3, 6, 0), 16)]
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30119 25744 False True 2 [((1, 2, 5, 0), 11), ((2, 2, 5, 2), 8)] [((3, 6, 0), 16)]
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30119 25744 False True 3 [((1, 2, 5, 0), 11), ((2, 2, 5, 2), 8)] [((3, 6, 0), 16)]
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30119 25744 False False 0 [((1, 6, 8, 0), 14), ((1, 6, 8, 1), 42)] [((3, 6, 0), 42)]
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30119 25744 False False 1 [((1, 6, 8, 0), 14), ((1, 6, 8, 1), 42)] [((3, 6, 0), 42)]
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30119 25744 False False 2 [((1, 6, 8, 0), 14), ((1, 6, 8, 1), 42)] [((3, 6, 0), 42)]
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30119 25744 False False 3 [((1, 6, 8, 0), 14), ((1, 6, 8, 1), 42)] [((3, 6, 0), 42)]
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30137 8208 True True 0 [((1, 2, 5, 0), 11), ((2, 2, 5, 2), 8)] [((3, 6, 0), 16)]
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30137 8208 True True 1 [((1, 2, 5, 0), 11), ((2, 2, 5, 2), 8)] [((3, 6, 0), 16)]
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30137 8208 True True 2 [((1, 2, 5, 0), 11), ((2, 2, 5, 2), 8)] [((3, 6, 0), 16)]
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30137 8208 True True 3 [((1, 2, 5, 0), 11), ((2, 2, 5, 2), 8)] [((3, 6, 0), 16)]
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30137 8208 True False 0 [((1, 6, 8, 0), 14), ((1, 6, 8, 1), 42)] [((3, 6, 0), 42)]
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30137 8208 True False 1 [((1, 6, 8, 0), 14), ((1, 6, 8, 1), 42)] [((3, 6, 0), 42)]
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30137 8208 True False 2 [((1, 6, 8, 0), 14), ((1, 6, 8, 1), 42)] [((3, 6, 0), 42)]
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30137 8208 True False 3 [((1, 6, 8, 0), 14), ((1, 6, 8, 1), 42)] [((3, 6, 0), 42)]
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30137 8208 False True 0 [((1, 2, 5, 0), 11), ((2, 2, 5, 2), 8)] [((3, 6, 0), 16)]
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30137 8208 False True 1 [((1, 2, 5, 0), 11), ((2, 2, 5, 2), 8)] [((3, 6, 0), 16)]
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30137 8208 False True 2 [((1, 2, 5, 0), 11), ((2, 2, 5, 2), 8)] [((3, 6, 0), 16)]
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30137 8208 False True 3 [((1, 2, 5, 0), 11), ((2, 2, 5, 2), 8)] [((3, 6, 0), 16)]
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30137 8208 False False 0 [((1, 6, 8, 0), 14), ((1, 6, 8, 1), 42)] [((3, 6, 0), 42)]
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30137 8208 False False 1 [((1, 6, 8, 0), 14), ((1, 6, 8, 1), 42)] [((3, 6, 0), 42)]
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30137 8208 False False 2 [((1, 6, 8, 0), 14), ((1, 6, 8, 1), 42)] [((3, 6, 0), 42)]
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30137 8208 False False 3 [((1, 6, 8, 0), 14), ((1, 6, 8, 1), 42)] [((3, 6, 0), 42)]
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30137 21929 True True 0 [((1, 2, 5, 0), 11), ((2, 2, 5, 2), 8)] [((3, 6, 0), 16)]
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30137 21929 True True 1 [((1, 2, 5, 0), 11), ((2, 2, 5, 2), 8)] [((3, 6, 0), 16)]
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30137 21929 True True 2 [((1, 2, 5, 0), 11), ((2, 2, 5, 2), 8)] [((3, 6, 0), 16)]
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30137 21929 True True 3 [((1, 2, 5, 0), 11), ((2, 2, 5, 2), 8)] [((3, 6, 0), 16)]
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30137 21929 True False 0 [((1, 6, 8, 0), 14), ((1, 6, 8, 1), 42)] [((3, 6, 0), 42)]
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30137 21929 True False 1 [((1, 6, 8, 0), 14), ((1, 6, 8, 1), 42)] [((3, 6, 0), 42)]
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30137 21929 True False 2 [((1, 6, 8, 0), 14), ((1, 6, 8, 1), 42)] [((3, 6, 0), 42)]
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30137 21929 True False 3 [((1, 6, 8, 0), 14), ((1, 6, 8, 1), 42)] [((3, 6, 0), 42)]
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30137 21929 False True 0 [((1, 2, 5, 0), 11), ((2, 2, 5, 2), 8)] [((3, 6, 0), 16)]
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30137 21929 False True 1 [((1, 2, 5, 0), 11), ((2, 2, 5, 2), 8)] [((3, 6, 0), 16)]
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30137 21929 False True 2 [((1, 2, 5, 0), 11), ((2, 2, 5, 2), 8)] [((3, 6, 0), 16)]
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30137 21929 False True 3 [((1, 2, 5, 0), 11), ((2, 2, 5, 2), 8)] [((3, 6, 0), 16)]
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30137 21929 False False 0 [((1, 6, 8, 0), 14), ((1, 6, 8, 1), 42)] [((3, 6, 0), 42)]
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30137 21929 False False 1 [((1, 6, 8, 0), 14), ((1, 6, 8, 1), 42)] [((3, 6, 0), 42)]
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30137 21929 False False 2 [((1, 6, 8, 0), 14), ((1, 6, 8, 1), 42)] [((3, 6, 0), 42)]
+terminal-Gauss true fourth, dual gap, and actual fifth elimination 30137 21929 False False 3 [((1, 6, 8, 0), 14), ((1, 6, 8, 1), 42)] [((3, 6, 0), 42)]
+nine-live Gauss terminal dual-gap and actual fifth receipt aag0v21929At30137 4778dfa996762f04a70451efe25561e1e13554f290b3f70ab3cdd393aad1c95e
+nine-live Gauss terminal dual-gap and actual fifth receipt aag0v25744At30119 f868617e7d0faa680f85e64b0679f35be5cf6723a45198bdad38b9d09e186a79
+nine-live Gauss terminal dual-gap and actual fifth receipt aag0v4375At30119 29ba4e44d2d6198db277498903d4461a87a29498e1a08f09b47fcaf3e1977d52
+nine-live Gauss terminal dual-gap and actual fifth receipt aag0v8208At30137 05ee18946efe9efebf03dc16d8853eaf76ccbc191e67b85e47994e80266b3cb2
+nine-live Gauss terminal dual-gap and actual fifth receipt aag1v21929At30137 4a70f8e4719fa9119dffc3a435a920f1a223cafecd21736dbb41b28b804998a6
+nine-live Gauss terminal dual-gap and actual fifth receipt aag1v25744At30119 3d0d4364a05d33e82838c0c7b2c72e08feee0d4c06e43490f334ba2cd7181c16
+nine-live Gauss terminal dual-gap and actual fifth receipt aag1v4375At30119 e8a47dfdb1e0cd9077ddb04603c765279d01fe4411845b1797f9bb43cfa4b8d7
+nine-live Gauss terminal dual-gap and actual fifth receipt aag1v8208At30137 0912906423dd330b4a9996a45721b759ad382eb108c96356f084f7de98ccb34c
+nine-live Gauss terminal dual-gap and actual fifth receipt aag2v21929At30137 0639a034c82f21381ff368aef03972a768a627be5a8b9e9a0e50432ea4612e2d
+nine-live Gauss terminal dual-gap and actual fifth receipt aag2v25744At30119 0f967f7b3db267473435e9b16dfedc6ad0dcc8d4ef3a7af23645fa76f21c0c5b
+nine-live Gauss terminal dual-gap and actual fifth receipt aag2v4375At30119 f9a9c0113ca559020deff7842ede6932138962caded9aea64922d6eb122312e3
+nine-live Gauss terminal dual-gap and actual fifth receipt aag2v8208At30137 79c872d29a4870a92ebff856a6e037c577b6a35ad4857bfe6948d0fadc887677
+nine-live Gauss terminal dual-gap and actual fifth receipt aag3v21929At30137 3fca0bd017004c544bb805102d3ed0dc507d0a2e62f3705137b859f8321d0b3c
+nine-live Gauss terminal dual-gap and actual fifth receipt aag3v25744At30119 696ff696b11debc13f817930fdec914128ee47cbf5e69a470db843c3c0065bc3
+nine-live Gauss terminal dual-gap and actual fifth receipt aag3v4375At30119 7aedcee64d18993ef82572b4289f511b7215a421525cf749a88560d72972889e
+nine-live Gauss terminal dual-gap and actual fifth receipt aag3v8208At30137 1a0dc253d9870f03823efc221bf5e748214975fc9144da91719c9ad8fd8e77df
+nine-live Gauss terminal dual-gap and actual fifth receipt asg0v21929At30137 f07135a1e3de88481119bcd9b108513b662a4ffa7245ed7f5d7795987bb0d541
+nine-live Gauss terminal dual-gap and actual fifth receipt asg0v25744At30119 705e0698ce3fbddf5c2d45e10c52d4c3c0f947dbce8c95a520c90d99e67490d1
+nine-live Gauss terminal dual-gap and actual fifth receipt asg0v4375At30119 3d5cceec069a32bf36996c5d1d1234fbb96d0337fc986585a264293c261eb9b3
+nine-live Gauss terminal dual-gap and actual fifth receipt asg0v8208At30137 e975ae71c4772a710bfd922a57c6a8a46911a8e839f66254a4774880179ac569
+nine-live Gauss terminal dual-gap and actual fifth receipt asg1v21929At30137 dd80fe3128de2790aeed7022647bd5b3cffc15ea77eb0ed64de8fd54683ab513
+nine-live Gauss terminal dual-gap and actual fifth receipt asg1v25744At30119 abf2315281c1d9065c8107dd91ee790fec5cba397c5209321bc6107d5a5adbf8
+nine-live Gauss terminal dual-gap and actual fifth receipt asg1v4375At30119 bde8191c8fd908b524012379cb667b5367dbd88c5e7a868eb16d8b58dd94d739
+nine-live Gauss terminal dual-gap and actual fifth receipt asg1v8208At30137 bdc9dcc25ba6336848984387b2f14d0c236ff7be07c7ad744818b9c1cda0960f
+nine-live Gauss terminal dual-gap and actual fifth receipt asg2v21929At30137 3ba7db29e04112f19637d40e3ea1c72aaf6e1d353905e0acc8a7b305b0b3c662
+nine-live Gauss terminal dual-gap and actual fifth receipt asg2v25744At30119 5fc4df0e45d7672617c203b52fadbdeb6a341dcd241a0cf3234ce48b6bab54bd
+nine-live Gauss terminal dual-gap and actual fifth receipt asg2v4375At30119 0de9a6016df80cb1451e3a586f37e49858c2c4aeb61f80de48eaea7fde118405
+nine-live Gauss terminal dual-gap and actual fifth receipt asg2v8208At30137 721dc728a950f4c5ec9d0239dd02c612f7ab8b4b1e197084dd7b689df9cbd3e2
+nine-live Gauss terminal dual-gap and actual fifth receipt asg3v21929At30137 fb6b6b6f1aea50850454656bdef91122fe2b4314307449769b124d0028064fd4
+nine-live Gauss terminal dual-gap and actual fifth receipt asg3v25744At30119 b334c037be5ba49b6c3bce5a45f4ea8a4976c257c6acf9d975f222a3fb0f5fc1
+nine-live Gauss terminal dual-gap and actual fifth receipt asg3v4375At30119 f2e083a322fc445face5fc1f252930bf9ae50c8bcff17e318306d282664ca43b
+nine-live Gauss terminal dual-gap and actual fifth receipt asg3v8208At30137 abac084859c72eafa8e704d5227cbf238d397f64d56d5a47c6cd4609476f7d45
+nine-live Gauss terminal dual-gap and actual fifth receipt sag0v21929At30137 1a1dec04c5f9a1dd3699b583460d9f5d494e1825c9e3ae9c44d8b10ca0fd57a8
+nine-live Gauss terminal dual-gap and actual fifth receipt sag0v25744At30119 1a06c731bd5d53ed820cfd47332deb6afda182e81da474f8a35d481b2a29a511
+nine-live Gauss terminal dual-gap and actual fifth receipt sag0v4375At30119 1a06c731bd5d53ed820cfd47332deb6afda182e81da474f8a35d481b2a29a511
+nine-live Gauss terminal dual-gap and actual fifth receipt sag0v8208At30137 1a1dec04c5f9a1dd3699b583460d9f5d494e1825c9e3ae9c44d8b10ca0fd57a8
+nine-live Gauss terminal dual-gap and actual fifth receipt sag1v21929At30137 963fd7c2eb7689d832ef7c8a28b806528cf9e555dcee5d2b16a311810ef8754d
+nine-live Gauss terminal dual-gap and actual fifth receipt sag1v25744At30119 3761e21104ce5a72229154dcbe31576510a4fb752c53838df78a219120666643
+nine-live Gauss terminal dual-gap and actual fifth receipt sag1v4375At30119 3761e21104ce5a72229154dcbe31576510a4fb752c53838df78a219120666643
+nine-live Gauss terminal dual-gap and actual fifth receipt sag1v8208At30137 963fd7c2eb7689d832ef7c8a28b806528cf9e555dcee5d2b16a311810ef8754d
+nine-live Gauss terminal dual-gap and actual fifth receipt sag2v21929At30137 87d839d07eb569c4ee2d20224d50254d521b347bce421e3e3a871abe5ea6b572
+nine-live Gauss terminal dual-gap and actual fifth receipt sag2v25744At30119 616652ce90ebf88cd704fffa550611d791859f05b32378a24269e2666390607a
+nine-live Gauss terminal dual-gap and actual fifth receipt sag2v4375At30119 616652ce90ebf88cd704fffa550611d791859f05b32378a24269e2666390607a
+nine-live Gauss terminal dual-gap and actual fifth receipt sag2v8208At30137 87d839d07eb569c4ee2d20224d50254d521b347bce421e3e3a871abe5ea6b572
+nine-live Gauss terminal dual-gap and actual fifth receipt sag3v21929At30137 af7bcc13641cf58b1e795eebb9f3093fa21b6d15a5f37948f09a7a5519b58bef
+nine-live Gauss terminal dual-gap and actual fifth receipt sag3v25744At30119 e7661771044df5be8c24151781ddfff9b06ad1cb2eafdf2f1c24cdca0e04c726
+nine-live Gauss terminal dual-gap and actual fifth receipt sag3v4375At30119 e7661771044df5be8c24151781ddfff9b06ad1cb2eafdf2f1c24cdca0e04c726
+nine-live Gauss terminal dual-gap and actual fifth receipt sag3v8208At30137 af7bcc13641cf58b1e795eebb9f3093fa21b6d15a5f37948f09a7a5519b58bef
+nine-live Gauss terminal dual-gap and actual fifth receipt ssg0v21929At30137 4fd0b5a8abd65973c49b45996b4d154c9a98a8c21eeb9694d29b812d450a525e
+nine-live Gauss terminal dual-gap and actual fifth receipt ssg0v25744At30119 931880c50840bb772a918176dd7d8d441c5f70edbe5f5bf3a39c27134bc2b78a
+nine-live Gauss terminal dual-gap and actual fifth receipt ssg0v4375At30119 931880c50840bb772a918176dd7d8d441c5f70edbe5f5bf3a39c27134bc2b78a
+nine-live Gauss terminal dual-gap and actual fifth receipt ssg0v8208At30137 4fd0b5a8abd65973c49b45996b4d154c9a98a8c21eeb9694d29b812d450a525e
+nine-live Gauss terminal dual-gap and actual fifth receipt ssg1v21929At30137 01cbc0c0d813c15447540812012b32fab60e024ead497b2453ab59c068cd34a9
+nine-live Gauss terminal dual-gap and actual fifth receipt ssg1v25744At30119 350688c83a5b8b1ac78592fcd2fb95d2c97916e07a2d86c8efa9895289b7cdd4
+nine-live Gauss terminal dual-gap and actual fifth receipt ssg1v4375At30119 350688c83a5b8b1ac78592fcd2fb95d2c97916e07a2d86c8efa9895289b7cdd4
+nine-live Gauss terminal dual-gap and actual fifth receipt ssg1v8208At30137 01cbc0c0d813c15447540812012b32fab60e024ead497b2453ab59c068cd34a9
+nine-live Gauss terminal dual-gap and actual fifth receipt ssg2v21929At30137 bede48e5451891e2461246e4cf008b4c5645f472b5982a3b75610d03a459e591
+nine-live Gauss terminal dual-gap and actual fifth receipt ssg2v25744At30119 50270dda53514062de8ab392ae235b6faa956e77171092d4aef67083f4750166
+nine-live Gauss terminal dual-gap and actual fifth receipt ssg2v4375At30119 50270dda53514062de8ab392ae235b6faa956e77171092d4aef67083f4750166
+nine-live Gauss terminal dual-gap and actual fifth receipt ssg2v8208At30137 bede48e5451891e2461246e4cf008b4c5645f472b5982a3b75610d03a459e591
+nine-live Gauss terminal dual-gap and actual fifth receipt ssg3v21929At30137 955c7ada073ffd5c289bf070ff40f03cf9f06c081230b9646e162d3603f5a83e
+nine-live Gauss terminal dual-gap and actual fifth receipt ssg3v25744At30119 72f3fcb97f0227805cf95c361430de6cd9db6d4191f4c1ff9735e456955c9052
+nine-live Gauss terminal dual-gap and actual fifth receipt ssg3v4375At30119 72f3fcb97f0227805cf95c361430de6cd9db6d4191f4c1ff9735e456955c9052
+nine-live Gauss terminal dual-gap and actual fifth receipt ssg3v8208At30137 955c7ada073ffd5c289bf070ff40f03cf9f06c081230b9646e162d3603f5a83e

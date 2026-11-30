@@ -1,0 +1,6 @@
+Joint four-contact radius 1e-106; offset [2.4016799e-140 +/- 4.16e-148] derivative [1.2998012e-100 +/- 2.76e-108]
+Selected true second ratio, third discriminant and fourth B0: [1.004115318071726 +/- 1.65e-16] [4.124903553173732e-6 +/- 3.81e-23] [0.01882676410538868 +/- 4.86e-18]
+Moved true sixth to exact .9333; height, discriminant and weighted pivot: [0.13713604249314 +/- 1.11e-15] [1.9505462198933e-6 +/- 3.00e-20] [9.1262444733717e-7 +/- 1.07e-21]
+Reduced actual seventh minors have degrees [9, 9]
+eta 0: 15 live weights, scalar/paired and 54 physical reads; both reduced minors reject each of the 5 fixed unused clocks.
+eta [0.00100 +/- 1e-10]: 15 live weights, scalar/paired and 54 physical reads; both reduced minors reject each of the 5 fixed unused clocks.

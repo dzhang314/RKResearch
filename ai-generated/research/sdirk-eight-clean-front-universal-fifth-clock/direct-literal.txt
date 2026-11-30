@@ -1,0 +1,8 @@
+independent original 5x5 physical read and marked quotients 20113 9459 star 160 18856 d0ac941b43d86739b626f08eef256429108a6488326f724d5c4649a9a361802c
+independent original 5x5 physical read and marked quotients 20113 9459 arithmetic 160 16394 9b01e79cfd8bfdf7dfb7b5b7ce49a26e92818ba7b10455e115ed90bbfdffe87e
+independent original 5x5 physical read and marked quotients 20113 10654 star 160 18856 e6ca53e425b8b68cd1f285e97fe58df1ed7bd6f72803765202d8439e044fb4ac
+independent original 5x5 physical read and marked quotients 20113 10654 arithmetic 160 10788 800ee47295aa6961825105cf0a321ff370079d897fcff19d8ec146e2ea19442b
+independent original 5x5 physical read and marked quotients 20129 2443 star 160 18871 55b24de3335c28a1f44e17f37d313f045621570e2d7c14ec0e5a66f627125bdb
+independent original 5x5 physical read and marked quotients 20129 2443 arithmetic 160 11528 72414d1ab76f5a1b52f03bfb8155d3b83938868c071796b2a47a459dc5008ef7
+independent original 5x5 physical read and marked quotients 20129 17686 star 160 18871 f7ed29b107691d52685bbd71f275b8b0a2b779b642b7038a4496088922f5fc19
+independent original 5x5 physical read and marked quotients 20129 17686 arithmetic 160 17935 9be8be256f28586c54150b6ca02ba9991ecc86908175dea64e864a556eb856a9

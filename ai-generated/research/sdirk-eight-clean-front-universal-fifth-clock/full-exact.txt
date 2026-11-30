@@ -1,0 +1,32 @@
+original pivot-free fifth determinant, reduced tridegree Star (2, 4, 2) terms 30 front residual grades [2, 0, 0]
+fourth affine-law vertical-fiber guard Star 30119 4375 0 4
+fourth affine-law vertical-fiber guard Star 30119 25744 0 4
+fourth affine-law vertical-fiber guard Star 30137 8208 0 4
+fourth affine-law vertical-fiber guard Star 30137 21929 0 4
+original pivot-free fifth determinant, reduced tridegree Arith (2, 4, 2) terms 80 front residual grades [2, 2, 2]
+original real discriminant box, all 45 Bernstein signs negative literal-plus 1/4 1/3 0 1/2 adeeccdddd44979243a90231f89dbd8b4b5131f38eae13a4766f561cdf760cc4
+original real discriminant box, all 45 Bernstein signs negative literal-minus 1/4 1/3 4 8 177c992ec7e919d38252a9bea941568c7af073ef2ad261bae4801cec28537495
+fourth affine-law vertical-fiber guard Arith 30119 4375 0 4
+whole arithmetic fifth fiber nonzero, original projection grades 30119 4375 0 16 12 12
+fourth affine-law vertical-fiber guard Arith 30119 25744 0 4
+whole arithmetic fifth fiber nonzero, original projection grades 30119 25744 0 16 12 12
+fourth affine-law vertical-fiber guard Arith 30137 8208 0 4
+whole arithmetic fifth fiber nonzero, original projection grades 30137 8208 0 16 12 12
+fourth affine-law vertical-fiber guard Arith 30137 21929 0 4
+whole arithmetic fifth fiber nonzero, original projection grades 30137 21929 0 16 12 12
+packed source-checked Bezout certificate arithProjectionV21929At30137 bce5850b7203ea5fbd358dfb0e354312f6b06daff6bac3fc2a26e8f0fce929de
+packed source-checked Bezout certificate arithProjectionV25744At30119 2ad168dcff6711beab99d531069c757104aac7fb9c15319f7d27066c43730665
+packed source-checked Bezout certificate arithProjectionV4375At30119 9f9cc6720531e8ca3f57035f827dbb9ba2c2beb4413a5609dd2cd86f7fa189b2
+packed source-checked Bezout certificate arithProjectionV8208At30137 1a60f8efbb56f53b5f00464986e30f6ef2e248f2b21e426df1a355e3274c85be
+packed source-checked Bezout certificate pivotArithV21929At30137 96ae505b9ea85c163fec0afae9bcd49acec3fd8e55c7632cf87f911777076b42
+packed source-checked Bezout certificate pivotArithV25744At30119 e3575ddb0afebea0e448557ef2cea6e11f2082d4c7af06866fd7e71ef52fed5e
+packed source-checked Bezout certificate pivotArithV4375At30119 2aa5edc54890709add5f78fc5dc2a64bf8070afbb635b4112ed3873554d2a7d6
+packed source-checked Bezout certificate pivotArithV8208At30137 36ffa7d6e00e281ef83c33dd6b456f09eabf8fcb135c14dd0facdc0f28a77ad2
+packed source-checked Bezout certificate pivotStarV21929At30137 2d106b52c3ce25847b5046fc75a6db9c03dfc308b2cde25b2a61541a0cb0d036
+packed source-checked Bezout certificate pivotStarV25744At30119 b3cb0f5ecc27884cb20b2fe736259ecae89f1854b771295a9837613e7d774681
+packed source-checked Bezout certificate pivotStarV4375At30119 093062e69e82963d1c0e1205e2872bba0cfe3c67dde83f3f74193c74b1526b3b
+packed source-checked Bezout certificate pivotStarV8208At30137 eda17afb244abbf569e6ce7f409b8cb294bbb39e197a30f52554d075e0bc6d31
+packed source-checked Bezout certificate starFactorV21929At30137 4862e1864124f37c2558d06b73d8c7f9e9affe4d602ed15c4b138911298aac7f
+packed source-checked Bezout certificate starFactorV25744At30119 39b6dcf9b553e9c3e096a3f651ba9132e51a6d70ebfd62861566693ca05fa293
+packed source-checked Bezout certificate starFactorV4375At30119 39b6dcf9b553e9c3e096a3f651ba9132e51a6d70ebfd62861566693ca05fa293
+packed source-checked Bezout certificate starFactorV8208At30137 4862e1864124f37c2558d06b73d8c7f9e9affe4d602ed15c4b138911298aac7f

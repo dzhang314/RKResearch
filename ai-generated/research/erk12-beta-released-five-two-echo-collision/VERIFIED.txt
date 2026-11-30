@@ -1,0 +1,1 @@
+Exact polynomial decomposition, donor amplitude cross-product, zero pivot, and degree-three barycentric identities pass.

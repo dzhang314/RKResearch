@@ -1,4 +1,6 @@
-/-! Local mixed support and dormant split identities for the neighboring singleton. -/
+module
+
+/-! Local mixed support and dormant split identities for the neighboring singleton. -/@[expose] public section
 namespace RKResearch.ERK11NeighborSingletonWidthGate
 open Lean.Grind
 

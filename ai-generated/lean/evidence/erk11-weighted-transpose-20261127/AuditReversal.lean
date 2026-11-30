@@ -1,4 +1,8 @@
-import RKCert.Research.ERK11ReversalGate
+module
+
+public import RKCert.Research.ERK11ReversalGate
+
+@[expose] public section
 #check RKResearch.ERK11ReversalGate.adjointAdvance
 #print axioms RKResearch.ERK11ReversalGate.adjointAdvance
 #check RKResearch.ERK11ReversalGate.mixedProduct

@@ -1,3 +1,7 @@
-import RKCert.Research.SDIRKEightDirtySevenAffineTwoDoublePrefixes
+module
+
+public import RKCert.Research.SDIRKEightDirtySevenAffineTwoDoublePrefixes
+
+@[expose] public section
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenAffineTwoDoublePrefixes.ordered_pair_norm
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenAffineTwoDoublePrefixes.opposite_arithmetic_pair

@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ERK19OpposedAssembly
+module
+
+public import RKCert.ReviewedNative.ERK19OpposedAssembly
+
+@[expose] public section
 
 open RKResearch Polynomial
 open RKCert.ReviewedNative.ERK19ZeroScalar

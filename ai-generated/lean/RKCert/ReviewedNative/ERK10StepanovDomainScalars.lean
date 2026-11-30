@@ -1,6 +1,8 @@
+module
+
 /-! Ring identities for the extension degrees and conjugate roots of the
 literal Stepanov width-fifteen tableau. The Hensel and faithfully flat
-arguments are separate mathematical proofs. -/
+arguments are separate mathematical proofs. -/@[expose] public section
 namespace RKResearch.ERK10StepanovDomainScalars
 open Lean.Grind
 

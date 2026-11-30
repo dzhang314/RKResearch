@@ -1,4 +1,8 @@
-import Init
+module
+
+public import Init
+
+@[expose] public section
 
 namespace RKCert.Portable.SDIRK8CoprimeQuarticAlternateStarRealRank
 variable {R : Type u} [Lean.Grind.CommRing R]

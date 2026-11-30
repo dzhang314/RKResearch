@@ -1,4 +1,6 @@
-/-! Scalar fraction-free identities for the literal grade-six prefix cut. -/
+module
+
+/-! Scalar fraction-free identities for the literal grade-six prefix cut. -/@[expose] public section
 namespace RKResearch.ERK11EleventhEndpointLaw
 open Lean.Grind
 

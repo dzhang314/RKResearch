@@ -1,4 +1,10 @@
 """Exact graph bindings for the final strict matrix row, its source, and output."""
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "tools"))
+from generated_lean import write_generated
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "erk11-seventeen-native-physical-bound"))
 from bind_gen import *
 pp=pre[-1][1][0]+[Z]
 ir=lambda v:ix[v.i]
@@ -41,11 +47,11 @@ def adjColumn (j : Nat) : Prop :=
 instance (j : Nat) : Decidable (sourceGate j) := by unfold sourceGate;infer_instance
 instance (j : Nat) : Decidable (adjColumn j) := by unfold adjColumn;infer_instance
 end ERKPhysical''']
-(DIR/'AdjData.lean').write_text('\n'.join(base)+'\n')
+write_generated((DIR/'AdjData.lean'), '\n'.join(base)+'\n')
 files=[]
 for j in range(16):
  name=f'AdjColumn{j:02}';files.append(name)
- (DIR/(name+'.lean')).write_text(f'''import AdjData
+ write_generated((DIR/(name+'.lean')), f'''import AdjData
 namespace ERKPhysical
 set_option maxHeartbeats 0
 set_option maxRecDepth 50000
@@ -61,5 +67,5 @@ ls+=['  have h : i=15 := by omega','  subst i;exact adjData15','''theorem finalW
     pids[16]! = zeroId := by decide +kernel
 #print axioms adjColumns
 end ERKPhysical''']
-(DIR/'AdjGraph.lean').write_text('\n'.join(ls)+'\n')
+write_generated((DIR/'AdjGraph.lean'), '\n'.join(ls)+'\n')
 print('Endpoint adjoint: 16 real columns, 16 scalar complement-source links, exact final mass normalization.')

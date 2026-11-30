@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DualSupport12
+module
+
+public import RKCert.ReviewedNative.DualSupport12
+
+@[expose] public section
 
 open RKResearch
 open RKResearch.Certified.Graded

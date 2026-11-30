@@ -1,7 +1,11 @@
-import Init
+module
+
+public import Init
 
 /-! Exact undivided anchor reads for a real unscored physical row.
 The score-zero row is not used as a divisor or a reason to zero its defects. -/
+
+@[expose] public section
 namespace RKCert.ERK10ZeroScoreObserverScalars
 
 theorem zero_nominal_column (y : Int) (j : Nat) : (0:Int)*y^j=0 := by simp

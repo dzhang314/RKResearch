@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ERKOrder16WeakFiveCensus
+module
+
+public import RKCert.ReviewedNative.ERKOrder16WeakFiveCensus
+
+@[expose] public section
 
 open RKResearch Module Polynomial
 open RKResearch.Certified.Graded RKResearch.Certified.Graded.Reverse

@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightDirtySevenBothSingletonBothTwoSDisjointHLResidual
+module
+
+public import RKCert.Research.SDIRKEightDirtySevenBothSingletonBothTwoSDisjointHLResidual
+
+@[expose] public section
 
 open RKCert.Research.SDIRKEightDirtySevenBothSingletonBothTwoSDisjointHLResidual
 

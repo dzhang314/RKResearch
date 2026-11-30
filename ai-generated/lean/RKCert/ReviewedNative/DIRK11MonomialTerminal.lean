@@ -1,4 +1,6 @@
-/-! Portable cleared scalar gates for the normalized monomial terminal ghost. -/
+module
+
+/-! Portable cleared scalar gates for the normalized monomial terminal ghost. -/@[expose] public section
 namespace RKResearch.DIRK11MonomialTerminal
 open Lean.Grind
 variable {R : Type} [CommRing R]

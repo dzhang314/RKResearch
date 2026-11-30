@@ -1,5 +1,9 @@
-import RKCert.ReviewedNative.SDIRKSix163
-import RKCert.ReviewedNative.SDIRKSixFourConstantEndpoint
+module
+
+public import RKCert.ReviewedNative.SDIRKSix163
+public import RKCert.ReviewedNative.SDIRKSixFourConstantEndpoint
+
+@[expose] public section
 
 #print axioms RKResearch.Certified.SDIRKSix163.lowerTriangular
 #print axioms RKResearch.Certified.SDIRKSix163.diagonal

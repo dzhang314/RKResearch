@@ -1,3 +1,7 @@
-import RKCert.Research.SDIRKEightDirtySevenAffineOpeners
+module
+
+public import RKCert.Research.SDIRKEightDirtySevenAffineOpeners
+
+@[expose] public section
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenAffineOpeners.affine_opening_numerator
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenAffineOpeners.pair_clock_divided_difference

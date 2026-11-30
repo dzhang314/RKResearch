@@ -1,7 +1,11 @@
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Tactic.Ring
 
 /-! Fraction-free scalar parts of the true rational star fifth tap in the
 affine-coprime quintic actual-silent-eighth chart. -/
+
+@[expose] public section
 namespace RKCert.ReviewedNative.SDIRK8AffineQuinticStarNoncubicTap
 
 variable {R : Type*} [CommRing R]

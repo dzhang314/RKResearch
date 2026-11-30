@@ -1,7 +1,11 @@
-import Init
+module
+
+public import Init
 /-! The complete ordinary-hole diagonal probe pairs at the simple residue
 (p,t,u,g)=(193,167,88,1). The source degree bounds and derivation from physical
 order are in the packet; this kernel receipt checks every residue coefficient. -/
+
+@[expose] public section
 namespace RKCert.Portable.SDIRK8SingleOrdinaryHoleDiagonal
 set_option maxRecDepth 100000
 set_option maxHeartbeats 20000000

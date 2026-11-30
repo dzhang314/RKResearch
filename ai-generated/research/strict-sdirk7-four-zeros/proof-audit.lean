@@ -1,5 +1,9 @@
-import RKCert.Research.SDIRKSevenFourZerosScalar
-import RKCert.Research.SDIRKSevenOpenerQuartic
+module
+
+public import RKCert.Research.SDIRKSevenFourZerosScalar
+public import RKCert.Research.SDIRKSevenOpenerQuartic
+
+@[expose] public section
 
 open RKResearch.Certified.SDIRKSevenFourZerosScalar
 open RKResearch.Certified.SDIRKSevenOpenerQuartic

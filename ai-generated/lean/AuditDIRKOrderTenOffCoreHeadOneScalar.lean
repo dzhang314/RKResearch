@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderTenOffCoreHeadOneScalar
+module
+
+public import RKCert.ReviewedNative.DIRKOrderTenOffCoreHeadOneScalar
+
+@[expose] public section
 
 open RKResearch.Certified.Graded.OffCoreHeadOneScalar
 

@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderElevenInvisibleSixCubicLiveF3
+module
+
+public import RKCert.ReviewedNative.DIRKOrderElevenInvisibleSixCubicLiveF3
+
+@[expose] public section
 
 #check RKResearch.Certified.Graded.OrderElevenInvisibleSixCubicLiveF3.two_distinct_affine_roots
 #check RKResearch.Certified.Graded.OrderElevenInvisibleSixCubicLiveF3.zero_pivot_resultant_jet

@@ -1,6 +1,10 @@
 
-import ActiveStairInterface
-import CloneModeClosure
+module
+
+public import ActiveStairInterface
+public import CloneModeClosure
+
+@[expose] public section
 
 namespace ERKPhysical.BetaTables
 open ERKEndpoint ERKEndpoint.Reviewed RKResearch

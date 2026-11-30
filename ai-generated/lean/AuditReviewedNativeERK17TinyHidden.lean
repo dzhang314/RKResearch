@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ERK17TinyHiddenRank
+module
+
+public import RKCert.ReviewedNative.ERK17TinyHiddenRank
+
+@[expose] public section
 
 #print axioms RKResearch.Certified.Graded.Reverse.LocalLinear.hiddenKernel_le_paid_tree
 #print axioms RKResearch.Certified.Graded.Reverse.LocalLinear.hiddenKernel_le_paid_defect

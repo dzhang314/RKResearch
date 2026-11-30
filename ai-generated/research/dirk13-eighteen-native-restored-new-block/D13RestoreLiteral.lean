@@ -1,6 +1,10 @@
-import D13WeightedReads
-import D13Outputs
-import Mathlib.Tactic.LinearCombination
+module
+
+public import D13WeightedReads
+public import D13Outputs
+public import Mathlib.Tactic.LinearCombination
+
+@[expose] public section
 
 namespace RKResearch.Certified.Graded.DIRK13Tail
 

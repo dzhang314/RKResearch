@@ -1,5 +1,9 @@
 
-import BetaEtaCode
+module
+
+public import BetaEtaCode
+
+@[expose] public section
 namespace ERKPhysical.BetaTables
 
 set_option maxRecDepth 100000

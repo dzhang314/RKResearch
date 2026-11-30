@@ -1,7 +1,11 @@
-import Init
+module
+
+public import Init
 
 /-! Exact core arithmetic for the two-copy double-collapse and tangent exclusion.
 Polynomial/rank and p-local arguments are separate from these residue receipts. -/
+
+@[expose] public section
 
 namespace RKResearch.Certified.DIRK12TwoCopyTangentCore
 

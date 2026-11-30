@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightMultiClockRowTwo
+module
+
+public import RKCert.Research.SDIRKEightMultiClockRowTwo
+
+@[expose] public section
 
 open RKResearch.Certified.SDIRKEightMultiClockRowTwo
 

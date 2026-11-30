@@ -1,6 +1,10 @@
-import Lean
+module
+
+public import Lean
 
 /-! Small support-stability and residual gates for the dependent reverse chart. -/
+
+@[expose] public section
 namespace RKResearch.ERK10SingleGhostDependentRankGate
 open Lean.Grind
 set_option linter.unusedSectionVars false

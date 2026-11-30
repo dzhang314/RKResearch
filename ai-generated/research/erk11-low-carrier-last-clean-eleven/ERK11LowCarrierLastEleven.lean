@@ -1,4 +1,6 @@
-/-! Scalar cross identity for the actual common last-row feed. -/
+module
+
+/-! Scalar cross identity for the actual common last-row feed. -/@[expose] public section
 namespace RKResearch.ERK11LowCarrierLastEleven
 open Lean.Grind
 

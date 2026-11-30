@@ -1,5 +1,9 @@
-import RKCert.ReviewedNative.DIRKC2StageJoin
-import Mathlib.Data.ZMod.Basic
+module
+
+public import RKCert.ReviewedNative.DIRKC2StageJoin
+public import Mathlib.Data.ZMod.Basic
+
+@[expose] public section
 
 open RKResearch RKResearch.Certified.Graded
 open scoped Matrix

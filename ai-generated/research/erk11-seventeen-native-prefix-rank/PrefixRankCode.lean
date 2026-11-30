@@ -1,5 +1,11 @@
-import PhGuardBase
-import Endpoint
+module
+
+public import PhGuardBase
+public import Endpoint
+import all Init.Data.Array.Basic
+import all Init.Data.Array.Range
+
+@[expose] public section
 
 namespace ERKPhysical.PrefixRank
 open ERKShort ERKEndpoint

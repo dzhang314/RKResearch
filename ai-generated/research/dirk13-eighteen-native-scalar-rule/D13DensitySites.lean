@@ -1,8 +1,12 @@
-import D13DensityFence
-import D13DensityNodal
-import Mathlib.Topology.Order.IntermediateValue
-import Mathlib.Tactic.FinCases
-import Mathlib.Tactic.LinearCombination
+module
+
+public import D13DensityFence
+public import D13DensityNodal
+public import Mathlib.Topology.Order.IntermediateValue
+public import Mathlib.Tactic.FinCases
+public import Mathlib.Tactic.LinearCombination
+
+@[expose] public section
 
 namespace RKResearch.Certified.Graded.DIRK13Density
 

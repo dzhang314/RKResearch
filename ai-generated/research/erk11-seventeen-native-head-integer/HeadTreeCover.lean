@@ -1,4 +1,8 @@
-import Endpoint
+module
+
+public import Endpoint
+
+@[expose] public section
 
 namespace ERKEndpoint
 namespace Tree

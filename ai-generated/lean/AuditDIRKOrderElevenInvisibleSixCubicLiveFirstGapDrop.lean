@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderElevenInvisibleSixCubicLiveFirstGapDrop
+module
+
+public import RKCert.ReviewedNative.DIRKOrderElevenInvisibleSixCubicLiveFirstGapDrop
+
+@[expose] public section
 
 #check RKResearch.Certified.Graded.OrderElevenInvisibleSixCubicLiveFirstGapDrop.shared_primitive_projection
 #check RKResearch.Certified.Graded.OrderElevenInvisibleSixCubicLiveFirstGapDrop.fourth_phi_relation

@@ -1,5 +1,9 @@
-import D13PhysicalGuardActual
-import Mathlib.Tactic.LinearCombination
+module
+
+public import D13PhysicalGuardActual
+public import Mathlib.Tactic.LinearCombination
+
+@[expose] public section
 
 namespace RKResearch.Certified.Graded.DIRK13Tail
 open D13RationalRoot

@@ -1,4 +1,8 @@
-import Init
+module
+
+public import Init
+
+@[expose] public section
 
 /- Finite split checks for the signed interpolation identity only. -/
 namespace ERK12SignedMomentReplay

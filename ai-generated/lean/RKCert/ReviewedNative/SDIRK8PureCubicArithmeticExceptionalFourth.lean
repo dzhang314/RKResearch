@@ -1,5 +1,9 @@
-import Init
+module
+
+public import Init
 /-! Actual ordinary fifth weight versus both literal taps on the entire arithmetic exceptional cubic fourth algebra. -/
+
+@[expose] public section
 namespace RKCert.Portable.SDIRK8PureCubicArithmeticExceptionalFourth
 set_option maxRecDepth 100000
 set_option maxHeartbeats 20000000

@@ -1,9 +1,11 @@
+module
+
 /-! Carry-free, coefficientwise Bezout identities for the actual primary and
 auxiliary polynomials at all four large projected fields. Coefficients are digits
 in base 2^20, low degree first. Each sum of two convolution coefficients is at
 most (25+84+2)*40² < 2^20. On the right, 41*6999+40 < 2^20. Thus the checked
 integer identities with bounded digits give the indicated polynomial identities
-modulo p. The exact characteristic-zero ingress appears in the companion note. -/
+modulo p. The exact characteristic-zero ingress appears in the companion note. -/@[expose] public section
 namespace RKResearch.ERK11Dormant8QuarticFibre
 set_option maxRecDepth 4096
 set_option maxHeartbeats 0

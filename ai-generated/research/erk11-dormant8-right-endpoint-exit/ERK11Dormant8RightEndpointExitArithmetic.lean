@@ -1,4 +1,6 @@
-/-! Scalar specialization and the two actual whole-field ordinary failures. -/
+module
+
+/-! Scalar specialization and the two actual whole-field ordinary failures. -/@[expose] public section
 namespace RKResearch.ERK11Dormant8RightEndpointExitArithmetic
 open Lean.Grind
 

@@ -1,8 +1,12 @@
-import Lean.Elab.Tactic.Omega
+module
+
+public import Lean.Elab.Tactic.Omega
 
 /-! Portable arithmetic receipt for the base degree preservation and
 factor products in the prime-113 reflected-zero exclusion. The
 ordered-pair multiplication determinants are checked separately. -/
+
+@[expose] public section
 namespace RKResearch.Certified.Graded.OrderTwelveFifteen.NineSiteFirstRootZeroCore
 
 def l6d (a : Int) : Int :=

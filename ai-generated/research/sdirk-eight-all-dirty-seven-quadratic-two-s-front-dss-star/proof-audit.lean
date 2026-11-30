@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightDirtySevenQuadraticTwoSFrontDssStar
+module
+
+public import RKCert.Research.SDIRKEightDirtySevenQuadraticTwoSFrontDssStar
+
+@[expose] public section
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenQuadraticTwoSFrontDssStar.star_nodal_component
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenQuadraticTwoSFrontDssStar.normalized_star_nodal_clear
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenQuadraticTwoSFrontDssStar.half_amplitude_arithmetic_factor

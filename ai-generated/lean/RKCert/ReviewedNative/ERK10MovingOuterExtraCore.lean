@@ -1,6 +1,10 @@
-import Init
+module
+
+public import Init
 
 /-! Exact direct moment-row and split tests for extra projective residues. -/
+
+@[expose] public section
 namespace RKCert.MovingOuterExtraCore
 set_option maxHeartbeats 0
 set_option maxRecDepth 20000

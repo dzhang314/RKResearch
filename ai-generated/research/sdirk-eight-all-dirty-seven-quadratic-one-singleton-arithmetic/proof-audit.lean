@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightDirtySevenQuadraticOneSingletonArithmetic
+module
+
+public import RKCert.Research.SDIRKEightDirtySevenQuadraticOneSingletonArithmetic
+
+@[expose] public section
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenQuadraticOneSingletonArithmetic.graph_leading_numerator
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenQuadraticOneSingletonArithmetic.graph_third_value_clear
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenQuadraticOneSingletonArithmetic.monic_quadratic_product_remainder

@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightDoubleMidpoint
+module
+
+public import RKCert.Research.SDIRKEightDoubleMidpoint
+
+@[expose] public section
 
 open RKResearch.Certified.SDIRKEightDoubleMidpoint
 

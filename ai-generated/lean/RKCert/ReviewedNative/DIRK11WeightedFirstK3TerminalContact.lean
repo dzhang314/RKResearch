@@ -1,4 +1,6 @@
-/-! Inverse-free scalar receipts for the genuine reverse-terminal K3 contact. -/
+module
+
+/-! Inverse-free scalar receipts for the genuine reverse-terminal K3 contact. -/@[expose] public section
 namespace RKResearch.DIRK11WeightedFirstK3TerminalContact
 open Lean.Grind
 variable {R : Type} [CommRing R]

@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.PaidPositiveDefectObstruction
+module
+
+public import RKCert.ReviewedNative.PaidPositiveDefectObstruction
+
+@[expose] public section
 
 open RKResearch.Certified.Graded
 open scoped Matrix

@@ -1,4 +1,8 @@
-import NativeCloneTheta
+module
+
+public import NativeCloneTheta
+
+@[expose] public section
 
 namespace ERKPhysical.ClockMesh
 open Cards Finset Polynomial ERK11CloneLagrange
@@ -37,7 +41,7 @@ list. The one extra old x site is needed only by the y receiver. -/
 theorem oldSitesClock (r : Fin 2)
     (hx : r.val=1 → (A *ᵥ 1) 14=v 125) (k : Fin (nOld r)) :
     pool (A *ᵥ 1) k.val=site r k := by
-  have hz : v 8=(1:ℝ)/3 := (literal_rep 1 3) 8 (by decide +kernel)
+  have hz : v 8=(1:ℝ)/3 := by simpa only [Int.cast_one, Nat.cast_ofNat] using (literal_rep 1 3) 8 (by decide +kernel)
   have h := k.isLt
   unfold nOld at h
   have every : k.val=0∨k.val=1∨k.val=2∨k.val=3∨k.val=4∨k.val=5∨k.val=6∨k.val=7∨k.val=8 :=

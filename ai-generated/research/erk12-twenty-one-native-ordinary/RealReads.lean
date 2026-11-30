@@ -1,5 +1,9 @@
-import RealJets
-import ContextPay
+module
+
+public import RealJets
+public import ContextPay
+
+@[expose] public section
 
 namespace ERK12Native.Attach
 open RKResearch RawFold PhysicalSource SourceBudget Finset

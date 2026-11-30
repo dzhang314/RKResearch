@@ -1,5 +1,9 @@
-import DonorSchurPhysical
-import PrefixRankProfile
+module
+
+public import DonorSchurPhysical
+public import PrefixRankProfile
+
+@[expose] public section
 
 namespace ERKPhysical.Donor
 open ERKPhysical.PrefixRank RKResearch ERKEndpoint.Reviewed Finset

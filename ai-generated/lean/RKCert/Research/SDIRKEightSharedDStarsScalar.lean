@@ -1,8 +1,12 @@
-import Mathlib.Tactic.LinearCombination
-import Mathlib.Tactic.NormNum
-import Mathlib.Tactic.Ring.Basic
+module
+
+public import Mathlib.Tactic.LinearCombination
+public import Mathlib.Tactic.NormNum
+public import Mathlib.Tactic.Ring.Basic
 
 /-! Exact scalar consequences of two genuine shared-endpoint star heads. -/
+
+@[expose] public section
 namespace RKCert.Research.SDIRKEightSharedDStarsScalar
 
 theorem star_legendre4_remainder {R : Type*} [CommRing R] (t w : R) :

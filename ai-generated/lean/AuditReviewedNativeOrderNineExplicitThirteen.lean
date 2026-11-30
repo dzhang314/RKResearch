@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.OrderNineExplicitThirteen
+module
+
+public import RKCert.ReviewedNative.OrderNineExplicitThirteen
+
+@[expose] public section
 
 open RKResearch RKResearch.Certified.Graded
 open RKResearch.Certified.Graded.OneOff RKResearch.Certified.Graded.MultiOff

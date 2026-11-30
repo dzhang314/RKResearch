@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ERKOrder16WeakFiveQuarticRemaining
+module
+
+public import RKCert.ReviewedNative.ERKOrder16WeakFiveQuarticRemaining
+
+@[expose] public section
 
 #check @RKResearch.Certified.ERK16.width24_weak_five_quartic_remaining
 #print axioms RKResearch.Certified.ERK16.width24_weak_five_quartic_remaining

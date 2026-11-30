@@ -1,4 +1,8 @@
 /- Independent finite field audit of the Lobatto interface. -/
+module
+
+@[expose] public section
+
 namespace RKResearch.Core.ERK10TwoDirtyMatched
 
 def modulus : Nat := 227

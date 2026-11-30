@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightEightZeroSilentPureRoot
+module
+
+public import RKCert.Research.SDIRKEightEightZeroSilentPureRoot
+
+@[expose] public section
 
 open RKResearch.Certified.SDIRKEightEightZeroSilentPureRoot
 

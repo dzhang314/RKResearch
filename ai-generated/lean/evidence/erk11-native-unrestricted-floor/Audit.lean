@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ERK11RealStageFloor
+module
+
+public import RKCert.ReviewedNative.ERK11RealStageFloor
+
+@[expose] public section
 
 open RKResearch.Certified.Graded ERK11BudgetFive WeightedNative
 

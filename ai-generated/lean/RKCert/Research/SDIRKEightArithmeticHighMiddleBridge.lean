@@ -1,4 +1,6 @@
-/-! Scalar gates behind the four-read rank and exact 2 × 2 middle bridge. -/
+module
+
+/-! Scalar gates behind the four-read rank and exact 2 × 2 middle bridge. -/@[expose] public section
 namespace RKCert.Research.SDIRKEightArithmeticHighMiddleBridge
 universe w
 variable {R : Type w} [Lean.Grind.CommRing R]

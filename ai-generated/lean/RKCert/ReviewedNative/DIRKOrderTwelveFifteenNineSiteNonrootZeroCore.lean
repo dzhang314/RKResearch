@@ -1,7 +1,11 @@
-import Lean.Elab.Tactic.Omega
+module
+
+public import Lean.Elab.Tactic.Omega
 
 /-! Portable receipt for degree-132 base residue degree preservation
 and the two exact singular scalar pivot branches. -/
+
+@[expose] public section
 namespace RKResearch.Certified.Graded.OrderTwelveFifteen.NineSiteNonrootZeroCore
 set_option maxRecDepth 4096 in
 def f132 : List Int :=

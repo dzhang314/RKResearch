@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightSevenZeroFinalArithmeticStar
+module
+
+public import RKCert.Research.SDIRKEightSevenZeroFinalArithmeticStar
+
+@[expose] public section
 
 open RKResearch.Certified.SDIRKEightSevenZeroFinalArithmeticStar
 

@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.SDIRKFiveSharp
+module
+
+public import RKCert.ReviewedNative.SDIRKFiveSharp
+
+@[expose] public section
 
 open RKResearch RKResearch.Certified RKResearch.Certified.Graded
 

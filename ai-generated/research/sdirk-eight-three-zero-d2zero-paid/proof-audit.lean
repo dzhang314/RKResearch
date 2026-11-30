@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightThreeZeroLowSupport
+module
+
+public import RKCert.Research.SDIRKEightThreeZeroLowSupport
+
+@[expose] public section
 open RKResearch.Certified.SDIRKEightThreeZeroLowSupport
 #check arithmetic_zero_factor
 #check repeated_clock_slope

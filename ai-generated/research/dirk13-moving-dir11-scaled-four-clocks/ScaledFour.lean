@@ -1,4 +1,8 @@
-import Init
+module
+
+public import Init
+
+@[expose] public section
 
 namespace RKCert.ScaledFour
 private def coeff (p q : List Nat) (k : Nat) : Nat :=

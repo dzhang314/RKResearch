@@ -1,5 +1,9 @@
-import RKCert.DirkOrder18Bound
-import RKCert.DirkOrder20Bound
+module
+
+public import RKCert.DirkOrder18Bound
+public import RKCert.DirkOrder20Bound
+
+@[expose] public section
 #print axioms RKCert.Paired.dirk_order18_charZero_field
 #print axioms RKCert.dirk_order18_charZero_ring
 #print axioms RKCert.Paired.dirk_order20_charZero_field

@@ -1,5 +1,7 @@
+module
+
 /-! Portable cleared scalar identities and the rational Legendre Gram.
-The numerical tableau, real inertia, and width-box transfers are in the note. -/
+The numerical tableau, real inertia, and width-box transfers are in the note. -/@[expose] public section
 namespace RKResearch.ERK11Dormant8EffectiveMass
 open Lean.Grind
 

@@ -1,6 +1,10 @@
-import Mathlib.Tactic.Ring.Basic
+module
+
+public import Mathlib.Tactic.Ring.Basic
 
 /-! Scalar consequences for exactly-eight-zero, early--rear repeats. -/
+
+@[expose] public section
 
 namespace RKResearch.Certified.SDIRKEightEightZeroRearEarlyOverlap
 

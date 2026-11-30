@@ -1,7 +1,11 @@
-import Lean
+module
+
+public import Lean
 
 /-! Exact integer determinant and scalar exits for the distinct dormant ERK10 seam.
 The finite algebra tower is checked separately by the dependency-free replay. -/
+
+@[expose] public section
 namespace RKResearch.ERK10DistinctDormantElimination
 
 set_option maxRecDepth 100000

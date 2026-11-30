@@ -1,4 +1,8 @@
-import Init
+module
+
+public import Init
+
+@[expose] public section
 namespace ERK11StepanovBeta
 set_option maxRecDepth 2000
 def conv (a b : List Int) (k : Nat) : Int :=

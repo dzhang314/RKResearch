@@ -1,7 +1,9 @@
+module
+
 /-! Kernel replay of the standalone ascending-coefficient GF(103) Bézout
 certificate for the explicit degree-276 γ=5 cofactor. Exact coefficient
 ingress and degree preservation are separate arithmetic replays.
--/
+-/@[expose] public section
 namespace RKCert.ReviewedNative.DIRKOrderElevenInvisibleSixCubicLiveBezout103
 
 set_option maxRecDepth 20000

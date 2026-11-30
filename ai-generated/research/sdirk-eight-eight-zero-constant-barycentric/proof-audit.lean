@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightEightZeroConstantBarycentric
+module
+
+public import RKCert.Research.SDIRKEightEightZeroConstantBarycentric
+
+@[expose] public section
 
 open RKResearch.Certified.SDIRKEightEightZeroConstantBarycentric
 

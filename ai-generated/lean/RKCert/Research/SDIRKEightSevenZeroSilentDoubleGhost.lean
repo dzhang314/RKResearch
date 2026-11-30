@@ -1,9 +1,13 @@
-import Mathlib.Tactic.Ring.Basic
+module
+
+public import Mathlib.Tactic.Ring.Basic
 
 /-!
 Arithmetic receipts for the silent constant-double SDIRK8 chart.
 All actual root-order and chronological ingress remains separate.
 -/
+
+@[expose] public section
 
 namespace RKResearch.Certified.SDIRKEightSevenZeroSilentDoubleGhost
 

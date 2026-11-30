@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.FiniteScaledOrderCheck
+module
+
+public import RKCert.ReviewedNative.FiniteScaledOrderCheck
+
+@[expose] public section
 
 open RKResearch RKResearch.Certified
 open scoped Matrix

@@ -1,4 +1,6 @@
-/-! The actual two reciprocal temporal pairings on the shared clock. -/
+module
+
+/-! The actual two reciprocal temporal pairings on the shared clock. -/@[expose] public section
 namespace RKResearch.ERK11Dormant8RightInitialArithmetic
 open Lean.Grind
 

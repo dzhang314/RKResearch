@@ -1,4 +1,6 @@
-/-! Portable scalar steps for the exact raw affine-mask split. -/
+module
+
+/-! Portable scalar steps for the exact raw affine-mask split. -/@[expose] public section
 namespace RKResearch.ERK11LeftAffineMaskGate
 open Lean.Grind
 

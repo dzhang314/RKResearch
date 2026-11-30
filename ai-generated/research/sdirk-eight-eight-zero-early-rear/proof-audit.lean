@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightEightZeroRearEarlyOverlap
+module
+
+public import RKCert.Research.SDIRKEightEightZeroRearEarlyOverlap
+
+@[expose] public section
 
 open RKResearch.Certified.SDIRKEightEightZeroRearEarlyOverlap
 

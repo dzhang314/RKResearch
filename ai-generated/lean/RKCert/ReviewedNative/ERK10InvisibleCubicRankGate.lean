@@ -1,7 +1,11 @@
-import Lean
+module
+
+public import Lean
 
 /-! Pointwise kernel and support leaves for the invisible-ghost
 cubic pure rank-three exit. -/
+
+@[expose] public section
 namespace RKResearch.ERK10InvisibleCubicRankGate
 open Lean.Grind
 set_option linter.unusedSectionVars false

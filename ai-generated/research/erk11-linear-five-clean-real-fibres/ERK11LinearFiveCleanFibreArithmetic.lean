@@ -1,4 +1,6 @@
-/-! Exact integer certificates for the clean prefix split. All lists are ascending. -/
+module
+
+/-! Exact integer certificates for the clean prefix split. All lists are ascending. -/@[expose] public section
 namespace RKResearch.ERK11LinearFiveCleanFibreArithmetic
 def c0 : List Int := [20679, -180162, 687612, -1497160, 2029224, -1750336, 937440, -284928, 37632]
 def c1 : List Int := [-67986, 621630, -2505826, 5776920, -8287720, 7551488, -4260480, 1360128, -188160]

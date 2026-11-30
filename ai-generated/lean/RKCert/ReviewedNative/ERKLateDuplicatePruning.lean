@@ -1,9 +1,13 @@
-import Init
+module
+
+public import Init
 
 /-! Strict rooted-word pruning after an arbitrary paid grade. This is the
 same unit/graft/root-product grammar as the revive-ghost receipt. The
 minimal scalar identities are explicit, so it builds with stock Init and
 does not assume a characteristic-zero field or division. -/
+
+@[expose] public section
 namespace RKResearch.ERKLateDuplicatePruning
 
 universe u

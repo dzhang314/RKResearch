@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKSevenPairedClean
+module
+
+public import RKCert.Research.SDIRKSevenPairedClean
+
+@[expose] public section
 
 open RKResearch.Certified.SDIRKSevenPairedClean
 

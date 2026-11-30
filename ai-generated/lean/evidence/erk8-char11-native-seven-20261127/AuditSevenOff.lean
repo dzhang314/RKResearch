@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ERK8CharElevenHighExclusion
+module
+
+public import RKCert.ReviewedNative.ERK8CharElevenHighExclusion
+
+@[expose] public section
 #check RKResearch.Certified.Graded.ERK8CharEleven.earlyBary_hull_receipt
 #print axioms RKResearch.Certified.Graded.ERK8CharEleven.earlyBary_hull_receipt
 #check RKResearch.Certified.Graded.ERK8CharEleven.early_four_hull_of_center_five

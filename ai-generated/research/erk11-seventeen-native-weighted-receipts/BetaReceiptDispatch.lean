@@ -1,41 +1,45 @@
-import BetaRoot0_0
-import BetaRoot0_1
-import BetaRoot0_2
-import BetaRoot0_3
-import BetaRoot0_4
-import BetaRoot0_5
-import BetaRoot0_6
-import BetaRoot0_7
-import BetaRoot1_0
-import BetaRoot1_1
-import BetaRoot1_2
-import BetaRoot1_3
-import BetaRoot1_4
-import BetaRoot1_5
-import BetaRoot1_6
-import BetaRoot1_7
-import BetaRoot1_8
-import BetaRoot2_0
-import BetaRoot2_1
-import BetaRoot2_2
-import BetaRoot2_3
-import BetaRoot2_4
-import BetaRoot2_5
-import BetaRoot2_6
-import BetaRoot2_7
-import BetaRoot2_8
-import BetaRoot2_9
-import BetaPool0_1
-import BetaPool0_2
-import BetaPool0_3
-import BetaPool0_4
-import BetaPool0_5
-import BetaPool1_1
-import BetaPool1_2
-import BetaPool1_3
-import BetaPool2_1
-import BetaPool2_2
-import BetaPool2_3
+module
+
+public import BetaRoot0_0
+public import BetaRoot0_1
+public import BetaRoot0_2
+public import BetaRoot0_3
+public import BetaRoot0_4
+public import BetaRoot0_5
+public import BetaRoot0_6
+public import BetaRoot0_7
+public import BetaRoot1_0
+public import BetaRoot1_1
+public import BetaRoot1_2
+public import BetaRoot1_3
+public import BetaRoot1_4
+public import BetaRoot1_5
+public import BetaRoot1_6
+public import BetaRoot1_7
+public import BetaRoot1_8
+public import BetaRoot2_0
+public import BetaRoot2_1
+public import BetaRoot2_2
+public import BetaRoot2_3
+public import BetaRoot2_4
+public import BetaRoot2_5
+public import BetaRoot2_6
+public import BetaRoot2_7
+public import BetaRoot2_8
+public import BetaRoot2_9
+public import BetaPool0_1
+public import BetaPool0_2
+public import BetaPool0_3
+public import BetaPool0_4
+public import BetaPool0_5
+public import BetaPool1_1
+public import BetaPool1_2
+public import BetaPool1_3
+public import BetaPool2_1
+public import BetaPool2_2
+public import BetaPool2_3
+
+@[expose] public section
 
 namespace ERKPhysical.BetaTables
 open Cards ClockMesh

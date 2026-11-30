@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderElevenFourteenReal
+module
+
+public import RKCert.ReviewedNative.DIRKOrderElevenFourteenReal
+
+@[expose] public section
 
 #check RKResearch.Certified.DIRKOrderElevenFourteenReal.exact_of_roots
 #check RKResearch.Certified.DIRKOrderElevenFourteenReal.exists_exact_real

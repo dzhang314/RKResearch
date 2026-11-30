@@ -1,4 +1,6 @@
-/-! Exact scalar clearing for the actual row-nine read and square witnesses. -/
+module
+
+/-! Exact scalar clearing for the actual row-nine read and square witnesses. -/@[expose] public section
 namespace RKResearch.ERK11Dormant8PrimitiveSquareArithmetic
 open Lean.Grind
 

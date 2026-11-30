@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightFourSupportedBothOff
+module
+
+public import RKCert.Research.SDIRKEightFourSupportedBothOff
+
+@[expose] public section
 open RKResearch.Certified.SDIRKEightFourSupportedBothOff
 #check zero_gap_bezout
 #check endpoint_ratio_one_factor

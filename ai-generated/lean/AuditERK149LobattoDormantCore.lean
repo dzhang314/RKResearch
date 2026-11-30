@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ERK149LobattoDormantCore
+module
+
+public import RKCert.ReviewedNative.ERK149LobattoDormantCore
+
+@[expose] public section
 
 open RKResearch.Certified.ERK149LobattoDormantCore
 #check roots_exact

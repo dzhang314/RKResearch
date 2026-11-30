@@ -1,4 +1,6 @@
-/-! Portable arithmetic at the whole simple equal-width coefficient place. -/
+module
+
+/-! Portable arithmetic at the whole simple equal-width coefficient place. -/@[expose] public section
 namespace RKResearch.ERK11Dormant8EqualWidthArithmetic
 
 theorem firstPoolPass :

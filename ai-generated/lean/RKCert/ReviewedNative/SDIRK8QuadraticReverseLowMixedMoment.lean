@@ -1,9 +1,13 @@
-import Mathlib.Algebra.BigOperators.Ring.Finset
-import Mathlib.Algebra.Polynomial.Coeff
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+public import Mathlib.Algebra.Polynomial.Coeff
+public import Mathlib.Tactic.Ring
 
 /-! Scalar rules for the low-degree mixed numerator in the reverse-live
 strict SDIRK8 eight-ordinary nine-site chart. -/
+
+@[expose] public section
 
 open scoped BigOperators
 

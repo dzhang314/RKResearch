@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderTwelveFifteenNonzeroFourthObstructionCore
+module
+
+public import RKCert.ReviewedNative.DIRKOrderTwelveFifteenNonzeroFourthObstructionCore
+
+@[expose] public section
 open RKResearch.Certified.Graded.OrderTwelveFifteen.NonzeroFourthObstructionCore
 
 example (d s : Int) (hs : s≠0) (h : (-d*d)*s=0) : d=0 :=

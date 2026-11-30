@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderElevenVolterraCuts
+module
+
+public import RKCert.ReviewedNative.DIRKOrderElevenVolterraCuts
+
+@[expose] public section
 open RKResearch.Certified.Graded.OrderElevenVolterra
 #check forward_cut
 #check backward_pivot

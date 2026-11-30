@@ -1,11 +1,15 @@
-import Mathlib.Algebra.Field.Basic
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.LinearCombination
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Algebra.Field.Basic
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.LinearCombination
+public import Mathlib.Tactic.Ring
 
 /-! Division-free scalar gates for the nonsymmetric two-copy DIRK12 search.
 The analytic proof identifying these scalars with the paid integrals
 and row directions of the actual architecture is separate. -/
+
+@[expose] public section
 
 namespace RKResearch.Certified.DIRK12TwoCopyHeadCancellation
 

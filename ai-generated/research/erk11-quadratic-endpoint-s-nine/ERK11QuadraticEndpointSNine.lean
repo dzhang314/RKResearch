@@ -1,4 +1,6 @@
-/-! Scalar gates for the forward mask in the row-nine/ten/eleven collision. -/
+module
+
+/-! Scalar gates for the forward mask in the row-nine/ten/eleven collision. -/@[expose] public section
 namespace RKResearch.ERK11QuadraticEndpointSNine
 open Lean.Grind
 

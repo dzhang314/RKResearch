@@ -1,9 +1,13 @@
 
-import BetaNodalMass
-import BetaPairRead
-import BetaEtaRead
-import PairMonicCleared
-import Mathlib.Tactic.LinearCombination
+module
+
+public import BetaNodalMass
+public import BetaPairRead
+public import BetaEtaRead
+public import PairMonicCleared
+public import Mathlib.Tactic.LinearCombination
+
+@[expose] public section
 
 namespace ERKPhysical.BetaTables
 open ClockMesh NativeScalar HeadBasis Cards Polynomial Finset

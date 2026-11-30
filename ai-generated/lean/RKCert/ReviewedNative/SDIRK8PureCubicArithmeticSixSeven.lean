@@ -1,5 +1,9 @@
-import Init
+module
+
+public import Init
 /-! Full characteristic-zero source components: ordinary-weight failures, full fourth-rank cap, and cubic ordinary rear proofs. -/
+
+@[expose] public section
 namespace RKCert.Portable.SDIRK8PureCubicArithmeticSixSeven
 set_option maxRecDepth 100000
 set_option maxHeartbeats 20000000

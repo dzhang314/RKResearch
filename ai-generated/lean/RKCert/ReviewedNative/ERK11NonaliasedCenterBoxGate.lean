@@ -1,4 +1,6 @@
-/-! Scalar clearing and completion identities for the discriminant box. -/
+module
+
+/-! Scalar clearing and completion identities for the discriminant box. -/@[expose] public section
 namespace RKResearch.ERK11NonaliasedCenterBoxGate
 open Lean.Grind
 

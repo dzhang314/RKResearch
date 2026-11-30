@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ERKOrder16StrongCenteredEndpoint
+module
+
+public import RKCert.ReviewedNative.ERKOrder16StrongCenteredEndpoint
+
+@[expose] public section
 
 open RKResearch Module
 open RKResearch.Certified.Graded RKResearch.Certified.Graded.Reverse

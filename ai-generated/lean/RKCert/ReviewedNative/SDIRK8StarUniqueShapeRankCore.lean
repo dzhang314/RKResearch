@@ -1,8 +1,12 @@
-import Init
+module
+
+public import Init
 /-! Full K27 finite gate and exact outward-rounded scalar real checks on all
 24 viable embeddings of the exceptional terminal-position field. The source
 gives global elimination, Sturm counts, positive coefficient scaling and the
 exact 7-by-7 determinant in the degree-twelve algebra. -/
+
+@[expose] public section
 namespace RKCert.Portable.SDIRK8StarUniqueShapeRank
 set_option maxRecDepth 180000
 set_option maxHeartbeats 60000000

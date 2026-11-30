@@ -1,4 +1,6 @@
-/-! Cleared determinant of the two genuine primitive readings in DIRK11. -/
+module
+
+/-! Cleared determinant of the two genuine primitive readings in DIRK11. -/@[expose] public section
 namespace RKResearch.DIRK11TwoWeightedPrimitiveDeterminant
 open Lean.Grind
 

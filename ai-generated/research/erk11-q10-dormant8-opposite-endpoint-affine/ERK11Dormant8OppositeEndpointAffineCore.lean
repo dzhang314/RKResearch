@@ -1,5 +1,7 @@
+module
+
 /-! Small cleared affine-root conditions in the guarded dormant-eight chart.
-No inversion, root classification, or tableau-level conclusion is asserted here. -/
+No inversion, root classification, or tableau-level conclusion is asserted here. -/@[expose] public section
 namespace RKResearch.ERK11Dormant8OppositeEndpointAffineCore
 open Lean.Grind
 

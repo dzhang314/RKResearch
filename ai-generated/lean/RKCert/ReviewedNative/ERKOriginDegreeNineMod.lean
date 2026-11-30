@@ -1,3 +1,7 @@
+module
+
+@[expose] public section
+
 namespace RKResearch.Certified.ERKOriginDegreeNineMod
 
 def rows : List (List Nat) := [

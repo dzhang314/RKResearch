@@ -1,6 +1,10 @@
-import Lean
+module
+
+public import Lean
 
 /-! Arithmetic for the two-ended paired-response exclusion. -/
+
+@[expose] public section
 namespace RKResearch.ERK11TwoCarrierPairGate
 open Lean.Grind
 variable {K : Type} [Field K] [IsCharP K 0]

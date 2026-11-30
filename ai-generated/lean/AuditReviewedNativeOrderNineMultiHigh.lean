@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.OrderNineMultiSix
+module
+
+public import RKCert.ReviewedNative.OrderNineMultiSix
+
+@[expose] public section
 open RKResearch RKResearch.Certified.Graded
 open RKResearch.Certified.Graded.OneOff RKResearch.Certified.Graded.MultiOff
 #check @order9_exactly_five_off

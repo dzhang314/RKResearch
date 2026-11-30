@@ -1,7 +1,11 @@
-import Init
+module
+
+public import Init
 /-! Full four characteristic-1129 Bézout receipts for the two separate terminal/fifth
 proportionality branches, including the complete exceptional degree-twelve algebra.
 Fixed-size polynomial identities and the physical bridges are proved in the source replay. -/
+
+@[expose] public section
 namespace RKCert.Portable.SDIRK8StarBothTerminalFifthPivots
 set_option maxRecDepth 180000
 set_option maxHeartbeats 60000000

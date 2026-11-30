@@ -1,5 +1,9 @@
 
-import BetaIntegralBridge
+module
+
+public import BetaIntegralBridge
+
+@[expose] public section
 
 namespace ERKPhysical.BetaTables
 open Cards Polynomial Finset FinalQuadratic

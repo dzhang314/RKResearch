@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.RationalUpper
+module
+
+public import RKCert.ReviewedNative.RationalUpper
+
+@[expose] public section
 
 open RKResearch RKResearch.Certified
 

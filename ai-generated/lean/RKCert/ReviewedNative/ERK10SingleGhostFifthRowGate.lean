@@ -1,6 +1,10 @@
-import Lean
+module
+
+public import Lean
 
 /-! Cleared linear and duplicate-row gates for the invisible-ghost fifth contact. -/
+
+@[expose] public section
 namespace RKResearch.ERK10SingleGhostFifthRowGate
 open Lean.Grind
 set_option linter.unusedSectionVars false

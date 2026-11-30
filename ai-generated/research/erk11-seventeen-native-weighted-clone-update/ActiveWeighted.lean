@@ -1,6 +1,10 @@
 
-import BetaCloneFrame
-import DonorFront
+module
+
+public import BetaCloneFrame
+public import DonorFront
+
+@[expose] public section
 
 namespace ERKPhysical.BetaTables
 open ClockMesh NativeScalar HeadBasis Donor FinalQuadratic Finset

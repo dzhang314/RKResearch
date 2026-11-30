@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightFiveZeroPureFourOrdinary
+module
+
+public import RKCert.Research.SDIRKEightFiveZeroPureFourOrdinary
+
+@[expose] public section
 open RKResearch.Certified.SDIRKEightFiveZeroPureFourOrdinary
 #check coincident_gauss_bezout
 #check front_rear_literal_coprimality

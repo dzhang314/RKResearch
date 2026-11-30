@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKCubicChronology
+module
+
+public import RKCert.ReviewedNative.DIRKCubicChronology
+
+@[expose] public section
 open RKResearch RKResearch.Certified.Graded
 open scoped Matrix
 

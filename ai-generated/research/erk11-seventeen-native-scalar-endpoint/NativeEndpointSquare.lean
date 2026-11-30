@@ -1,5 +1,9 @@
-import NativeScalarPayout
-import SquareClockJoin
+module
+
+public import NativeScalarPayout
+public import SquareClockJoin
+
+@[expose] public section
 
 namespace ERKPhysical.FinalQuadratic
 open Cards ClockMesh NativeScalar Polynomial Finset

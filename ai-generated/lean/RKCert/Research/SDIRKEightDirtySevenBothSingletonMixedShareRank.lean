@@ -1,4 +1,8 @@
-import Mathlib.Tactic.Ring.Basic
+module
+
+public import Mathlib.Tactic.Ring.Basic
+
+@[expose] public section
 
 namespace RKResearch.Certified.SDIRKEightDirtySevenBothSingletonMixedShareRank
 

@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKNineStageOrderSevenQuadraticExact
+module
+
+public import RKCert.Research.SDIRKNineStageOrderSevenQuadraticExact
+
+@[expose] public section
 #print axioms RKResearch.Certified.SDIRKNineStageOrderSevenQuadraticExact.eighth_tall_relation
 #print axioms RKResearch.Certified.SDIRKNineStageOrderSevenQuadraticExact.exists_exact_of_root
 #print axioms RKResearch.Certified.SDIRKNineStageOrderSevenQuadraticExact.lift_root

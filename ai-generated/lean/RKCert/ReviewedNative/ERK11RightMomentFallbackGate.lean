@@ -1,4 +1,6 @@
-/-! Exact scalar arithmetic at the right fixed-moment fallback place. -/
+module
+
+/-! Exact scalar arithmetic at the right fixed-moment fallback place. -/@[expose] public section
 namespace RKResearch.ERK11RightMomentFallbackGate
 
 theorem restoredRightPivot :

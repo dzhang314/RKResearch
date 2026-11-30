@@ -1,7 +1,11 @@
-import Init
+module
+
+public import Init
 
 /-! Portable arithmetic used in the exact two-copy ratio-2 obstruction.
 The scalar support and mixed tests are proved separately. -/
+
+@[expose] public section
 
 namespace RKResearch.Certified.DIRK12CopyRatioTwoCore
 

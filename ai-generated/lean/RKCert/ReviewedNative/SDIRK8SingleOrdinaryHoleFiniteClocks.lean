@@ -1,7 +1,11 @@
-import Init
+module
+
+public import Init
 /-! Three full prime-193 Bézout receipts: two strict-diagonal vertical
 fiber probes, and the two parents excluding total arithmetic-fifth nullity.
 The geometric and formal exact-polynomial arguments are source-level. -/
+
+@[expose] public section
 namespace RKCert.Portable.SDIRK8SingleOrdinaryHoleClocks
 set_option maxRecDepth 100000
 set_option maxHeartbeats 20000000

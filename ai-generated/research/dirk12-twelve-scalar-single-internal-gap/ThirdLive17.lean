@@ -1,7 +1,11 @@
-import Init
+module
+
+public import Init
 
 /-! The only new rational prefix, and independent count totals.
 The exhaustive mesh search is not formalized by this file. -/
+
+@[expose] public section
 namespace RKCert.ReviewedNative.DIRK12OneInternalGap
 
 theorem thirdResidue :

@@ -1,5 +1,9 @@
-import Certificate9
-import Certificate11
+module
+
+public import Certificate9
+public import Certificate11
+
+@[expose] public section
 
 open RKResearch
 

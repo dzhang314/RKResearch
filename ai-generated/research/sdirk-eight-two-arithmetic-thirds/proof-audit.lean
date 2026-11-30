@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightTwoArithmeticThirds
+module
+
+public import RKCert.Research.SDIRKEightTwoArithmeticThirds
+
+@[expose] public section
 open RKResearch.Certified.SDIRKEightTwoArithmeticThirds
 #check inverse_gap_sum
 #check common_fiber

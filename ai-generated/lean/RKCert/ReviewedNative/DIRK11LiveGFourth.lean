@@ -1,4 +1,6 @@
-/-! Cleared scalar identities for a live-G fourth-first DIRK11 row. -/
+module
+
+/-! Cleared scalar identities for a live-G fourth-first DIRK11 row. -/@[expose] public section
 namespace RKResearch.DIRK11LiveGFourth
 open Lean.Grind
 variable {R : Type} [CommRing R]

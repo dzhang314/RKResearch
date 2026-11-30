@@ -1,4 +1,9 @@
 """Extend, never renumber, the frozen eight-residual straight-line register program with the physical tableau."""
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "tools"))
+from generated_lean import write_generated
+
 from pathlib import Path
 import sys,json
 DIR=Path(__file__).resolve().parent
@@ -36,7 +41,7 @@ lines=['import ShortProgram','namespace ERKPhysical',f'def nRegs : Nat := {N}',f
 pac=[(k*16384+l)*16384+r for k,l,r in encoded[start:]]
 for j in range(0,len(pac),W):lines.append(f'def tail{j//W} : Array Nat := '+M.arr(pac[j:j+W]))
 lines += [f'def opcode (i : Nat) : Nat := if i<{start} then ERKShort.opcode i else match (i-{start})/{W} with']+[f' | {j//W} => tail{j//W}[(i-{start})%{W}]!'for j in range(0,len(pac),W)]+[' | _ => 0','end ERKPhysical','']
-(DIR/'PhysicalProgram.lean').write_text('\n'.join(lines))
-(DIR/'named.json').write_text(json.dumps(mapvals,separators=(',',':'))+'\n')
-(DIR/'generated-mapping.json').write_text(json.dumps({'literal':const,'operations':encoded,'parameters':M.out,'A':AA,'b':bb,'c':cc,'bush':mapvals['twelfth']},separators=(',',':'))+'\n')
+write_generated((DIR/'PhysicalProgram.lean'), '\n'.join(lines))
+write_generated((DIR/'named.json'), json.dumps(mapvals,separators=(',',':'))+'\n')
+write_generated((DIR/'generated-mapping.json'), json.dumps({'literal':const,'operations':encoded,'parameters':M.out,'A':AA,'b':bb,'c':cc,'bush':mapvals['twelfth']},separators=(',',':'))+'\n')
 print('physical program',N,'registers,',len(pac),'new,',sum(k==5 for k,l,r in encoded),'distinct formal inverse sites,',len(put),'named underlying values; original 1304 registers retained verbatim.')

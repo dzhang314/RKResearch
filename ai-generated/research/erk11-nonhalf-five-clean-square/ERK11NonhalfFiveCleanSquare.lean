@@ -1,4 +1,6 @@
-/-! Scalar core of the adjugate square test. -/
+module
+
+/-! Scalar core of the adjugate square test. -/@[expose] public section
 namespace RKResearch.ERK11NonhalfFiveCleanSquare
 open Lean.Grind
 

@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderTenDirtyInventory
+module
+
+public import RKCert.ReviewedNative.DIRKOrderTenDirtyInventory
+
+@[expose] public section
 
 open RKResearch RKResearch.Certified.Graded
 open RKResearch.Certified.Graded.CrossedOrderTen

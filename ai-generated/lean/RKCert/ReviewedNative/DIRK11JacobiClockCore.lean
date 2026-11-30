@@ -1,4 +1,6 @@
-/-! Exact cleared Jacobi-clock identities in the normalized DIRK11 proof. -/
+module
+
+/-! Exact cleared Jacobi-clock identities in the normalized DIRK11 proof. -/@[expose] public section
 namespace RKResearch.DIRK11JacobiClockCore
 open Lean.Grind
 variable {R : Type} [CommRing R]

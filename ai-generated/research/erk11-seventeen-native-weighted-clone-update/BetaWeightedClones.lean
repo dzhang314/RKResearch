@@ -1,5 +1,9 @@
 
-import BetaCloneFrame
+module
+
+public import BetaCloneFrame
+
+@[expose] public section
 
 namespace ERKPhysical.BetaTables
 open ClockMesh NativeScalar HeadBasis Cards Polynomial Finset

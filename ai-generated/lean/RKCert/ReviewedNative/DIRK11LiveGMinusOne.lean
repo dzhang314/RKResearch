@@ -1,4 +1,6 @@
-/-! Cleared exceptional-slope scalar identities for the live-G fourth. -/
+module
+
+/-! Cleared exceptional-slope scalar identities for the live-G fourth. -/@[expose] public section
 namespace RKResearch.DIRK11LiveGMinusOne
 open Lean.Grind
 variable {R : Type} [CommRing R]

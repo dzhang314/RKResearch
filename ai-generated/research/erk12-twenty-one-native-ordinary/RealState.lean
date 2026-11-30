@@ -1,8 +1,12 @@
-import Concrete
-import ContextRead
+module
+
+public import Concrete
+public import ContextRead
 
 /-! The independently checked polynomial/root tape follows the genuine
 signed transpose and clock multiplication at each relevant word. -/
+
+@[expose] public section
 namespace ERK12Native.Attach
 open RKResearch RawFold PhysicalSource SourceBudget Finset
 open scoped Matrix

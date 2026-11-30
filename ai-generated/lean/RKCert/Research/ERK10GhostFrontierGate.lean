@@ -1,6 +1,10 @@
-import Lean
+module
+
+public import Lean
 
 /-! Scalar checks used by the singular-output ERK10 frontier. -/
+
+@[expose] public section
 namespace RKResearch.ERK10GhostFrontierGate
 open Lean.Grind
 variable {K : Type} [Field K]

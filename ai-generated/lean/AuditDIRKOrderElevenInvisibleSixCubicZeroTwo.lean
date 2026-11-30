@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderElevenInvisibleSixCubicZeroTwo
+module
+
+public import RKCert.ReviewedNative.DIRKOrderElevenInvisibleSixCubicZeroTwo
+
+@[expose] public section
 
 #check RKResearch.Certified.Graded.OrderElevenInvisibleSixCubicZeroTwo.first_multiplier
 #check RKResearch.Certified.Graded.OrderElevenInvisibleSixCubicZeroTwo.second_diagonal_zero

@@ -1,7 +1,11 @@
-import Init
+module
+
+public import Init
 /-! Complete finite Gauss-contact fibers at 1129, plus the real isolating
 signs of the genuine physical Gaussian clocks. Geometric extraction and
 specialization of the exact polynomial parents are proved in the packet. -/
+
+@[expose] public section
 namespace RKCert.Portable.SDIRK8StarFourGaussContacts
 set_option maxRecDepth 180000
 set_option maxHeartbeats 25000000

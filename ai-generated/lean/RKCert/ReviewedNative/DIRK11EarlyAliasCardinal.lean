@@ -1,4 +1,6 @@
-/-! Cleared scalar bridges for the one-foreign, early ordinary alias. -/
+module
+
+/-! Cleared scalar bridges for the one-foreign, early ordinary alias. -/@[expose] public section
 namespace RKResearch.DIRK11EarlyAliasCardinal
 
 open Lean.Grind

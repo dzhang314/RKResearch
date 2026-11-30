@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderElevenInvisibleSixCubicLiveFixedGap
+module
+
+public import RKCert.ReviewedNative.DIRKOrderElevenInvisibleSixCubicLiveFixedGap
+
+@[expose] public section
 
 #check RKResearch.Certified.Graded.OrderElevenInvisibleSixCubicLiveFixedGap.retained_commutator
 #check RKResearch.Certified.Graded.OrderElevenInvisibleSixCubicLiveFixedGap.homogeneous_first_gap_cubic

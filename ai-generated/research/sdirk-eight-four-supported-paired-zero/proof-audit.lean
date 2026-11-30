@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightFourSupportedPairedZero
+module
+
+public import RKCert.Research.SDIRKEightFourSupportedPairedZero
+
+@[expose] public section
 open RKResearch.Certified.SDIRKEightFourSupportedPairedZero
 #check opposite_second_ratio
 #check homogeneous_centered_pin

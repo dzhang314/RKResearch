@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightSingletonFifthScalar
+module
+
+public import RKCert.Research.SDIRKEightSingletonFifthScalar
+
+@[expose] public section
 open RKCert.Research.SDIRKEightSingletonFifthScalar
 #print axioms fourth_cubic_numerator
 #print axioms opposite_fifth_row

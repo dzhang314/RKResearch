@@ -1,6 +1,10 @@
-import Mathlib.Tactic.Ring.Basic
+module
+
+public import Mathlib.Tactic.Ring.Basic
 
 /-! The paid universal beta coefficient of a genuine forward star. -/
+
+@[expose] public section
 namespace RKCert.Research.SDIRKEightDirtySevenBothSingletonMixedDisjointStarEnd
 
 theorem universal_star_beta {R : Type*} [CommRing R]

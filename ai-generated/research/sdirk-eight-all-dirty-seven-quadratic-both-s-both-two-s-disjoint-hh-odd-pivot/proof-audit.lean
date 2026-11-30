@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightDirtySevenBothSingletonBothTwoSDisjointHHOddPivot
+module
+
+public import RKCert.Research.SDIRKEightDirtySevenBothSingletonBothTwoSDisjointHHOddPivot
+
+@[expose] public section
 
 open RKCert.Research.SDIRKEightDirtySevenBothSingletonBothTwoSDisjointHHOddPivot
 

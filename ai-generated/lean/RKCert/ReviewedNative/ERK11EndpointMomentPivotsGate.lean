@@ -1,4 +1,6 @@
-/-! Scalar certificates at the endpoint-alias fixed-moment fallback places. -/
+module
+
+/-! Scalar certificates at the endpoint-alias fixed-moment fallback places. -/@[expose] public section
 namespace RKResearch.ERK11EndpointMomentPivotsGate
 open Lean.Grind
 

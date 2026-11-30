@@ -1,6 +1,10 @@
 
-import BetaCloneFrame
-import ThetaBeta
+module
+
+public import BetaCloneFrame
+public import ThetaBeta
+
+@[expose] public section
 
 namespace ERKPhysical.BetaTables
 open ClockMesh NativeScalar HeadBasis Cards Polynomial Finset Donor ERK11CloneLagrange

@@ -1,5 +1,7 @@
+module
+
 /-! Portable algebra for the literal two-carrier shear. The adjacent packet
-earns the actual tableau premises and gives the rooted-entry proof. -/
+earns the actual tableau premises and gives the rooted-entry proof. -/@[expose] public section
 namespace RKResearch.ERK11CarrierShear
 open Lean.Grind
 

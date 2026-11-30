@@ -1,4 +1,6 @@
-/-! Cleared algebraic cores of the regular consecutive-clean closure. -/
+module
+
+/-! Cleared algebraic cores of the regular consecutive-clean closure. -/@[expose] public section
 namespace RKResearch.ERK11QuadraticConsecutiveRegular
 open Lean.Grind
 

@@ -1,4 +1,6 @@
-/-! Cleared scalar checks for the DIRK11 two-local-axis primitive argument. -/
+module
+
+/-! Cleared scalar checks for the DIRK11 two-local-axis primitive argument. -/@[expose] public section
 namespace RKResearch.DIRK11LocalizedAxesPrimitive
 open Lean.Grind
 variable {R : Type} [CommRing R]

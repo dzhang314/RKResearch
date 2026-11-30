@@ -1,4 +1,6 @@
-/-! Scalar consequence of an internal carrier pair before both donor rows. -/
+module
+
+/-! Scalar consequence of an internal carrier pair before both donor rows. -/@[expose] public section
 namespace RKResearch.ERK11LowCarrierThirdClean
 open Lean.Grind
 

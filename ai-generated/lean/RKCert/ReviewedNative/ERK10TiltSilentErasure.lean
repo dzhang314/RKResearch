@@ -1,5 +1,7 @@
+module
+
 /-! No algebraic axioms are required to insert erasing projections
-when every actual unmodified prefix is silent on the omitted axes. -/
+when every actual unmodified prefix is silent on the omitted axes. -/@[expose] public section
 
 namespace RKResearch.Certified.ERK10TiltSilentErasure
 

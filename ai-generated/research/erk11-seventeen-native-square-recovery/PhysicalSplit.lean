@@ -1,5 +1,9 @@
-import PhysicalProgram
-import SquareRegisters
+module
+
+public import PhysicalProgram
+public import SquareRegisters
+
+@[expose] public section
 
 namespace ERK11Square
 

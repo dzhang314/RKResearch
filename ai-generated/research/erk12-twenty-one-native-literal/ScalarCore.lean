@@ -1,4 +1,8 @@
-import LiteralCore
+module
+
+public import LiteralCore
+
+@[expose] public section
 namespace ERK12Native
 open Lean.Grind
 attribute [local instance] Lean.Grind.Ring.intCast

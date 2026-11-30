@@ -1,9 +1,13 @@
-import Mathlib.Tactic.Ring.Basic
+module
+
+public import Mathlib.Tactic.Ring.Basic
 
 /-!
 Division-free reverse supported-read identities. The actual flag and
 chronological ingress is supplied by the mathematical source proof.
 -/
+
+@[expose] public section
 
 namespace RKResearch.Certified.SDIRKEightSixZeroReverseSupportedScalar
 

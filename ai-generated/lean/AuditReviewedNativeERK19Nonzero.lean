@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ERK19LocalNonzeroClose
+module
+
+public import RKCert.ReviewedNative.ERK19LocalNonzeroClose
+
+@[expose] public section
 
 open RKResearch Module
 open RKResearch.Certified.Graded

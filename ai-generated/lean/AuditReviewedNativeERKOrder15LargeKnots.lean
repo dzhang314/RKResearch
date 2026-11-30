@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ERKOrder15PaidQuarticCut
+module
+
+public import RKCert.ReviewedNative.ERKOrder15PaidQuarticCut
+
+@[expose] public section
 
 open RKResearch RKResearch.Certified.Graded
 open Polynomial

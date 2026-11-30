@@ -1,7 +1,11 @@
-import PrefixSnapshots
-import PrefixRankAlgebra
-import Tableau
-import IntervalSound
+module
+
+public import PrefixSnapshots
+public import PrefixRankAlgebra
+public import Tableau
+public import IntervalSound
+
+@[expose] public section
 
 namespace ERKPhysical.PrefixRank
 open ERKShort ERKEndpoint ERK11PrefixRank

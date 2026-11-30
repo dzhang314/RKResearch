@@ -1,6 +1,10 @@
-import Lean
+module
+
+public import Lean
 
 /-! Exact scalar leaves for the shared-clock two-dormant ERK10 chart. -/
+
+@[expose] public section
 namespace RKResearch.ERK10SharedDormantGate
 open Lean.Grind
 variable {K : Type} [Field K]

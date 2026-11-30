@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.PositiveIntervalGrid19
+module
+
+public import RKCert.ReviewedNative.PositiveIntervalGrid19
+
+@[expose] public section
 #print axioms RKCert.ReviewedNative.PositiveRule19.exact_monomial
 #print axioms RKCert.ReviewedNative.PositiveRule19.point_strictMono
 #print axioms RKCert.ReviewedNative.PositiveRule19.weight_pos

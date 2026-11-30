@@ -1,6 +1,10 @@
-import Mathlib.Tactic.Ring.Basic
+module
+
+public import Mathlib.Tactic.Ring.Basic
 
 /-! Scalar identities for the two doubled-prefix affine clock census. -/
+
+@[expose] public section
 namespace RKResearch.Certified.SDIRKEightDirtySevenAffineTwoDoublePrefixes
 
 variable {R : Type*} [CommRing R]

@@ -1,6 +1,10 @@
-import Mathlib.Tactic.Ring.Basic
+module
+
+public import Mathlib.Tactic.Ring.Basic
 
 /-! Scalar paid-quadratic coefficients, with the exact projection separate. -/
+
+@[expose] public section
 namespace RKCert.Research.SDIRKEightDirtySevenBothSingletonMixedDisjointPaidQuadratic
 
 theorem arithmetic_measured_defect {R : Type*} [CommRing R]

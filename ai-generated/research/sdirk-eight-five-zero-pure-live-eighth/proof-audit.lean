@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightFiveZeroPureLiveEighth
+module
+
+public import RKCert.Research.SDIRKEightFiveZeroPureLiveEighth
+
+@[expose] public section
 open RKResearch.Certified.SDIRKEightFiveZeroPureLiveEighth
 #check fifth_node_moment_is_nonzero
 #check fifth_node_moment_minors

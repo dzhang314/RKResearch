@@ -1,4 +1,8 @@
-import BetaReceiptData
+module
+
+public import BetaReceiptData
+
+@[expose] public section
 
 namespace ERKPhysical.BetaTables
 open Cards ClockMesh Donor

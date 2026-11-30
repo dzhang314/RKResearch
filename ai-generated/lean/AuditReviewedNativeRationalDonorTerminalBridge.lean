@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.RationalDonorTerminalBridge
+module
+
+public import RKCert.ReviewedNative.RationalDonorTerminalBridge
+
+@[expose] public section
 
 open RKResearch RKResearch.Certified.Graded
 open RKResearch.Certified.Graded.TerminalDeformation

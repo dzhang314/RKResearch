@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ERK9RationalFourteen
+module
+
+public import RKCert.ReviewedNative.ERK9RationalFourteen
+
+@[expose] public section
 open RKResearch.Certified.ERK9RationalFourteen
 #check @order_nine
 #check @bush_defect

@@ -1,4 +1,6 @@
-/-! Denominator-cleared monic first reverse clock projection. -/
+module
+
+/-! Denominator-cleared monic first reverse clock projection. -/@[expose] public section
 namespace RKResearch.DIRK11TwoPreFourthMonicFirst
 open Lean.Grind
 variable {R : Type} [CommRing R]

@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightDirtySevenQuadraticTwoSDssArithmeticReuse
+module
+
+public import RKCert.Research.SDIRKEightDirtySevenQuadraticTwoSDssArithmeticReuse
+
+@[expose] public section
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenQuadraticTwoSDssArithmeticReuse.affine_rank_zero_difference
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenQuadraticTwoSDssArithmeticReuse.component_scaled_singleton_fit
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenQuadraticTwoSDssArithmeticReuse.scaled_overlap_quartic

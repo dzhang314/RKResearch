@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightEvenQuadraticTrace
+module
+
+public import RKCert.Research.SDIRKEightEvenQuadraticTrace
+
+@[expose] public section
 open RKResearch.Certified.SDIRKEightEvenQuadraticTrace
 #check symmetric_diagonal_form
 #check protected_diagonal_read

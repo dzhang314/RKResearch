@@ -1,4 +1,6 @@
-/-! Literal first reverse quadratic read and its monic first-clock algebra. -/
+module
+
+/-! Literal first reverse quadratic read and its monic first-clock algebra. -/@[expose] public section
 namespace RKResearch.DIRK11TwoPreFourthFirstClock
 open Lean.Grind
 variable {R : Type} [CommRing R]

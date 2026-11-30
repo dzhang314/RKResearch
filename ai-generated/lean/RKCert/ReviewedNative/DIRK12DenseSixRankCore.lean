@@ -1,7 +1,11 @@
-import Init
+module
+
+public import Init
 
 /-! Cleared primitive receipts for the genuine rooted dense-six decoder floor.
     These do not depend on ordering or characteristic-zero arithmetic. -/
+
+@[expose] public section
 namespace RKResearch.Certified.DIRK12DenseSixRankCore
 
 section

@@ -1,4 +1,6 @@
-/-! The literal 1/9 Radau tap and cleared origin-clock calibration. -/
+module
+
+/-! The literal 1/9 Radau tap and cleared origin-clock calibration. -/@[expose] public section
 namespace RKResearch.DIRK11WeightedFirstK3OriginContact
 open Lean.Grind
 variable {R : Type} [CommRing R]

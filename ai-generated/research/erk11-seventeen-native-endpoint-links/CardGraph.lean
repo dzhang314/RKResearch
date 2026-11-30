@@ -1,14 +1,18 @@
-import Mathlib.Data.Fintype.Fin
-import CardRef00
-import CardRef01
-import CardRef02
-import CardRef03
-import CardRef04
-import CardRef05
-import CardRef06
-import CardRef07
-import CardRef08
-import CardRef09
+module
+
+public import Mathlib.Data.Fintype.Fin
+public import CardRef00
+public import CardRef01
+public import CardRef02
+public import CardRef03
+public import CardRef04
+public import CardRef05
+public import CardRef06
+public import CardRef07
+public import CardRef08
+public import CardRef09
+
+@[expose] public section
 namespace ERKPhysical.Cards
 set_option maxRecDepth 100000
 set_option maxHeartbeats 0

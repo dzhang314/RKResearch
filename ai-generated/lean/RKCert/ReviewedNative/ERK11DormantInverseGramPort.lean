@@ -1,9 +1,13 @@
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Tactic.Ring
 
 /-! Scalar certificates for the pivot-free dormant-site Gram equations.
 The four entries u, v, w, z are literal pairings in the two anchored
 models. The hypotheses express the paid row orthogonalities; the
 conclusions deliberately retain the zero-pivot cases. -/
+
+@[expose] public section
 
 namespace RKResearch.Certified.ERK11DormantInverseGramPort
 

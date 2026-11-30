@@ -1,7 +1,11 @@
-import Lean
+module
+
+public import Lean
 
 /-! Closed integer arithmetic for the balanced-half seam determinant census.
 The physical rooted and interval-soundness bridges are separate. -/
+
+@[expose] public section
 namespace RKResearch.ERK10BalancedSeamDeterminants
 
 def unit : Int := 1461501637330902918203684832716283019655932542976

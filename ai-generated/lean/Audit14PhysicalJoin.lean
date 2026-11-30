@@ -1,4 +1,8 @@
-import RKCert.Dirk14QuarticRank
+module
+
+public import RKCert.Dirk14QuarticRank
+
+@[expose] public section
 #print axioms RKCert.Paired.Terminal.signed_fiber_payment
 #print axioms RKCert.Paired.Terminal.dirty_stage_count
 #print axioms RKCert.Paired.Terminal.clean_active_budget

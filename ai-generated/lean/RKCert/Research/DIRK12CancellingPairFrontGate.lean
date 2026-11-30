@@ -1,6 +1,10 @@
-import Lean
+module
+
+public import Lean
 
 /-! Scalar closure for the true two-primitive gate at a first clean clock. -/
+
+@[expose] public section
 namespace RKResearch.DIRK12CancellingPairFrontGate
 open Lean.Grind
 

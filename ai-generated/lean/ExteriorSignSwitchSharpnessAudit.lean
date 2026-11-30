@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ExteriorSignSwitchSharpness
+module
+
+public import RKCert.ReviewedNative.ExteriorSignSwitchSharpness
+
+@[expose] public section
 
 open Polynomial
 open RKCert.ReviewedNative.FormalSignedQuadrature

@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.OpposedThreePivot
+module
+
+public import RKCert.ReviewedNative.OpposedThreePivot
+
+@[expose] public section
 
 open Polynomial RKCert.ReviewedNative.FiniteOrderedSigns
 

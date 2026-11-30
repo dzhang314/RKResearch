@@ -1,9 +1,13 @@
-import NativeOriginalWindow14
+module
 
-import ActiveWeighted
-import BetaCloneAdjoint
-import BetaLeafPhysical
-import Staircase
+public import NativeOriginalWindow14
+
+public import ActiveWeighted
+public import BetaCloneAdjoint
+public import BetaLeafPhysical
+public import Staircase
+
+@[expose] public section
 
 namespace ERKPhysical.BetaTables
 open ClockMesh NativeScalar HeadBasis Cards Donor ERKEndpoint ERKEndpoint.Reviewed

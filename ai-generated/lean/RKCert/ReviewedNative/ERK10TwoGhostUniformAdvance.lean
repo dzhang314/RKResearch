@@ -1,4 +1,8 @@
-import Init
+module
+
+public import Init
+
+@[expose] public section
 
 namespace RKResearch.ERK10TwoGhostUniformAdvance
 set_option maxRecDepth 24000

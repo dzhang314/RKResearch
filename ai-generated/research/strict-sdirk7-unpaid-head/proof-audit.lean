@@ -1,6 +1,10 @@
-import RKCert.Research.SDIRKSevenSixActiveHead
-import RKCert.Research.SDIRKSevenSixActiveTerminalScalar
-import RKCert.Research.SDIRKSevenSixActiveDirtyF19
+module
+
+public import RKCert.Research.SDIRKSevenSixActiveHead
+public import RKCert.Research.SDIRKSevenSixActiveTerminalScalar
+public import RKCert.Research.SDIRKSevenSixActiveDirtyF19
+
+@[expose] public section
 
 open RKResearch.Certified
 #check SDIRKSevenSixActive.quadratic_hidden

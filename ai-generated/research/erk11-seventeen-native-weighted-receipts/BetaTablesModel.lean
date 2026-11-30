@@ -1,5 +1,9 @@
-import DonorResidualCode
-import SquarePolynomialCode
+module
+
+public import DonorResidualCode
+public import SquarePolynomialCode
+
+@[expose] public section
 namespace ERKPhysical.BetaTables
 open Cards ClockMesh Donor FinalQuadratic
 set_option maxRecDepth 200000

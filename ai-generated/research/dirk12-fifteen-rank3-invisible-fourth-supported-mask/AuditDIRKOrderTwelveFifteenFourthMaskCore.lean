@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderTwelveFifteenFourthMaskCore
+module
+
+public import RKCert.ReviewedNative.DIRKOrderTwelveFifteenFourthMaskCore
+
+@[expose] public section
 
 open RKResearch.Certified.Graded.OrderTwelveFifteen.FourthMaskCore
 

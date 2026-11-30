@@ -1,4 +1,8 @@
-import Program
+module
+
+public import Program
+
+@[expose] public section
 namespace ERKContraction
 
 def U : Int := (2:Nat)^scaleBits

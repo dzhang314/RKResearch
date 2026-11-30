@@ -1,4 +1,8 @@
-import RKCert.DirkParityFloor
+module
+
+public import RKCert.DirkParityFloor
+
+@[expose] public section
 #print axioms RKCert.Paired.Terminal.flag_gain
 #print axioms RKCert.Paired.Terminal.floor_later
 #print axioms RKCert.Paired.Terminal.even_floor

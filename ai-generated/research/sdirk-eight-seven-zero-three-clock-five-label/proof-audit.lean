@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightSevenZeroThreeClockFiveLabel
+module
+
+public import RKCert.Research.SDIRKEightSevenZeroThreeClockFiveLabel
+
+@[expose] public section
 
 open RKResearch.Certified.SDIRKEightSevenZeroThreeClockFiveLabel
 

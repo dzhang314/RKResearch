@@ -1,7 +1,11 @@
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Tactic.Ring
 
 /-! Scalar checks for the exact cubic norm used in the actual
 noncubic-star/silent-eighth affine-coprime quintic elimination. -/
+
+@[expose] public section
 namespace RKCert.ReviewedNative.SDIRK8AffineQuinticStarCompanionNorm
 
 variable {R : Type*} [CommRing R]

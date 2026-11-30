@@ -1,4 +1,8 @@
-import EvenAdvance
+module
+
+public import EvenAdvance
+
+@[expose] public section
 namespace ERKEndpoint
 open Lean.Grind
 universe u v

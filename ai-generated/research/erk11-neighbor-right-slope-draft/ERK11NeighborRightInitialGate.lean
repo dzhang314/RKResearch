@@ -1,4 +1,6 @@
-/-! Scalar receipts for the neighboring singleton right initial reduction. -/
+module
+
+/-! Scalar receipts for the neighboring singleton right initial reduction. -/@[expose] public section
 namespace RKResearch.ERK11NeighborRightInitialGate
 open Lean.Grind
 

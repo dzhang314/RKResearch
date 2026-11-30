@@ -1,6 +1,10 @@
-import BetaTablesModel
-import LeakBetaMoments
-import ReviewedEndpoint
+module
+
+public import BetaTablesModel
+public import LeakBetaMoments
+public import ReviewedEndpoint
+
+@[expose] public section
 
 namespace ERKPhysical.BetaTables
 open Cards Polynomial Finset

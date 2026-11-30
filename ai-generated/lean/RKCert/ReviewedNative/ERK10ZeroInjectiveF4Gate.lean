@@ -1,8 +1,12 @@
-import Lean
+module
+
+public import Lean
 
 /-! Boundary-polynomial receipts and the paid mixed-root induction.
 The original context operations and weighted adjoint are supplied
 by the actual old/live tableau bridge. -/
+
+@[expose] public section
 namespace RKResearch.ERK10ZeroInjectiveF4Gate
 inductive Word where
 | unit : Word

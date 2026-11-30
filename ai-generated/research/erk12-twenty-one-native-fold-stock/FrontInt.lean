@@ -1,7 +1,11 @@
-import HeadReplay
-import RawRows
+module
+
+public import HeadReplay
+public import RawRows
 
 /-! Portable binding and summation lemmas for the actual rational front slice. -/
+
+@[expose] public section
 namespace ERK12Native.RawFold
 open HeadReplay
 

@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.SDIRK8SquaredDenominatorReceipts
+module
+
+public import RKCert.ReviewedNative.SDIRK8SquaredDenominatorReceipts
+
+@[expose] public section
 
 open RKCert.ReviewedNative.SDIRK8SquaredDenominatorReceipts
 

@@ -1,4 +1,8 @@
-import RKCert.DirkPhysicalHeadFactor
+module
+
+public import RKCert.DirkPhysicalHeadFactor
+
+@[expose] public section
 open RKCert.Paired RKCert.Paired.Terminal
 #print axioms OrdinaryTrace.exists_weighted_active_outside_roots
 #print axioms OrdinaryTrace.primitive_zero_at_first_clean

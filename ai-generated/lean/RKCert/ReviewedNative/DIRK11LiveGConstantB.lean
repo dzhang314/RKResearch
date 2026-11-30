@@ -1,4 +1,6 @@
-/-! Cleared polynomial, rank-one and adjacent commutator gates. -/
+module
+
+/-! Cleared polynomial, rank-one and adjacent commutator gates. -/@[expose] public section
 namespace RKResearch.DIRK11LiveGConstantB
 open Lean.Grind
 variable {R : Type} [CommRing R]

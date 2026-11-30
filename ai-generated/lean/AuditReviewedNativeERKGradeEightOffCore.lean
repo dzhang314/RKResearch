@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ERKGradeEightOffCore
+module
+
+public import RKCert.ReviewedNative.ERKGradeEightOffCore
+
+@[expose] public section
 
 open RKResearch RKResearch.Certified.Graded Module Polynomial
 

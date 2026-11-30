@@ -1,6 +1,10 @@
-import Lean
+module
+
+public import Lean
 
 /-! Exact scalar endpoint exit for the remaining cubic ERK10 weighted mean. -/
+
+@[expose] public section
 namespace RKResearch.ERK10CubicMeanEndpointGate
 open Lean.Grind
 variable {K : Type} [Field K]

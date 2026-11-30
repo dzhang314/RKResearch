@@ -1,4 +1,8 @@
-import RKCert.DirkGradeSixRegression
+module
+
+public import RKCert.DirkGradeSixRegression
+
+@[expose] public section
 
 #print axioms RKCert.Endpoint.incoming_inclusive_gain
 #print axioms RKCert.Paired.Reduce.fold_commutator

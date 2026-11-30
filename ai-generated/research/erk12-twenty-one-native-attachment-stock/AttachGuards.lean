@@ -1,4 +1,8 @@
-import AttachCore
+module
+
+public import AttachCore
+
+@[expose] public section
 namespace ERK12Native.Attach
 open QuadPacked Lean.Grind
 open ERK12Native.Root

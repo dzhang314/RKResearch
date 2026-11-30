@@ -1,6 +1,10 @@
-import Init
+module
+
+public import Init
 
 /-! Exact repeated high-endpoint visible dual ranks and short terminal cuts. -/
+
+@[expose] public section
 namespace RKCert.ERK10MixedRepeatedLowResidues
 
 set_option maxHeartbeats 0

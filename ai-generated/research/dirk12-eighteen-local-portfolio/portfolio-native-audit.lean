@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRK12EighteenFiniteCharacteristic
+module
+
+public import RKCert.ReviewedNative.DIRK12EighteenFiniteCharacteristic
+
+@[expose] public section
 
 open RKResearch
 open RKResearch.Certified.DIRK12EighteenPortfolio

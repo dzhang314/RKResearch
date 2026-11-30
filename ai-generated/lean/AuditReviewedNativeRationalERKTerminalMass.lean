@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.RationalERKTerminalMass
+module
+
+public import RKCert.ReviewedNative.RationalERKTerminalMass
+
+@[expose] public section
 
 open RKResearch RKResearch.Certified.Graded
 open RKResearch.Certified.Graded.TerminalDeformation

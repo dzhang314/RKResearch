@@ -1,4 +1,8 @@
-import Symbolic13
+module
+
+public import Symbolic13
+
+@[expose] public section
 
 open RKResearch
 

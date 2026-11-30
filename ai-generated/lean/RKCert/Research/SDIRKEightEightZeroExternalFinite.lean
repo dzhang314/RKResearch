@@ -1,6 +1,10 @@
-import Mathlib.Tactic.Ring.Basic
+module
+
+public import Mathlib.Tactic.Ring.Basic
 
 /-! Scalar external finite-gap eliminations; no tableau or coefficient field assumption. -/
+
+@[expose] public section
 namespace RKResearch.Certified.SDIRKEightEightZeroExternalFinite
 
 variable {R : Type*} [CommRing R]

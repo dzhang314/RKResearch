@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderElevenInvisibleSixCubicLivePrefixThird
+module
+
+public import RKCert.ReviewedNative.DIRKOrderElevenInvisibleSixCubicLivePrefixThird
+
+@[expose] public section
 
 #check RKResearch.Certified.Graded.OrderElevenInvisibleSixCubicLivePrefixThird.prefix_quotient_units
 #check RKResearch.Certified.Graded.OrderElevenInvisibleSixCubicLivePrefixThird.prefix_ratio_identity

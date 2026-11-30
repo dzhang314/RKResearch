@@ -1,6 +1,10 @@
-import Mathlib.Tactic.Ring.Basic
+module
+
+public import Mathlib.Tactic.Ring.Basic
 
 /-! Scalar Vieta reductions for the quadratic two-triple-D chart. -/
+
+@[expose] public section
 namespace RKResearch.Certified.SDIRKEightDirtySevenQuadraticTwoTripleD
 
 variable {R : Type*} [CommRing R]

@@ -1,4 +1,6 @@
-/-! Portable scalar factor for the actual left endpoint simplicity argument. -/
+module
+
+/-! Portable scalar factor for the actual left endpoint simplicity argument. -/@[expose] public section
 namespace RKResearch.ERK11Dormant8EndpointArithmetic
 open Lean.Grind
 

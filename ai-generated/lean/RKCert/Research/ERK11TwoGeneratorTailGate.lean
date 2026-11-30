@@ -1,7 +1,11 @@
-import Lean
+module
+
+public import Lean
 
 /-! Scalar certificates for the actual two-generator endpoint-tail reduction.
 Physical chronology, rooted lifts, and the paid field transfer are in the note. -/
+
+@[expose] public section
 namespace RKResearch.ERK11TwoGeneratorTailGate
 open Lean.Grind
 variable {K : Type} [Field K]

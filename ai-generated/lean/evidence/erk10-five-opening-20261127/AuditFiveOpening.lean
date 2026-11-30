@@ -1,4 +1,8 @@
-import RKCert.Research.ERK10StepanovFiveOpeningMod227
+module
+
+public import RKCert.Research.ERK10StepanovFiveOpeningMod227
+
+@[expose] public section
 #check RKResearch.ERK10StepanovFiveOpeningMod227.canonicalColumns
 #print axioms RKResearch.ERK10StepanovFiveOpeningMod227.canonicalColumns
 #check RKResearch.ERK10StepanovFiveOpeningMod227.relaxedColumns

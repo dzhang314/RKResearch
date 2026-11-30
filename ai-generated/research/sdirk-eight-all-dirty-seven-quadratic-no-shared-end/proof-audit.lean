@@ -1,3 +1,7 @@
-import RKCert.Research.SDIRKEightDirtySevenQuadraticNoSharedEnd
+module
+
+public import RKCert.Research.SDIRKEightDirtySevenQuadraticNoSharedEnd
+
+@[expose] public section
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenQuadraticNoSharedEnd.shared_arithmetic_ratio
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenQuadraticNoSharedEnd.shared_terminal_scale_clear

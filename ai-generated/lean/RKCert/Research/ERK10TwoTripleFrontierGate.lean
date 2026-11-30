@@ -1,6 +1,10 @@
-import Lean
+module
+
+public import Lean
 
 /-! Cheap exact cells for the remaining (2,3,3) active chronology. -/
+
+@[expose] public section
 namespace RKResearch.ERK10TwoTripleFrontierGate
 open Lean.Grind
 variable {K : Type} [Field K]

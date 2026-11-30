@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKGradeSixHeads
+module
+
+public import RKCert.ReviewedNative.DIRKGradeSixHeads
+
+@[expose] public section
 open RKResearch RKResearch.Certified.Graded
 open scoped Matrix
 #print axioms HeadFiber.more_escape_sites

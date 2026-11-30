@@ -1,4 +1,8 @@
-import RKCert.Research.ERK10BalancedHalfGate
+module
+
+public import RKCert.Research.ERK10BalancedHalfGate
+
+@[expose] public section
 #check RKResearch.ERK10BalancedHalfGate.J4AtThird
 #print axioms RKResearch.ERK10BalancedHalfGate.J4AtThird
 #check RKResearch.ERK10BalancedHalfGate.J4AtHalf

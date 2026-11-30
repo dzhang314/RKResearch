@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.OrderNineOneOffExclusion
+module
+
+public import RKCert.ReviewedNative.OrderNineOneOffExclusion
+
+@[expose] public section
 
 open RKResearch RKResearch.Certified.Graded RKResearch.Certified.Graded.OneOff
 open RKResearch.Certified.Graded.OneOff.Seven

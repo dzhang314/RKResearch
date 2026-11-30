@@ -1,5 +1,9 @@
-import Sharper
-import PhAll
+module
+
+public import Sharper
+public import PhAll
+
+@[expose] public section
 namespace ERKPhysical
 open ERKShort
 noncomputable def exprAt (i f l r : Nat) (x : V8) (v : Nat→ℝ) : ℝ :=

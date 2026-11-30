@@ -1,4 +1,6 @@
-import Init
+module
+
+public import Init
 
 /-! # Finite receipts for the genus-two rational DIRK10 clock cut
 
@@ -6,6 +8,8 @@ The 22 global square-class generators are represented by bit masks in
 each local space. See the exact rational/Python replay for the arithmetic
 that produces these columns and the Cantor coordinates. This file checks
 the finite linear algebra and local disk scalars in the standard kernel. -/
+
+@[expose] public section
 
 namespace RKResearch.Certified.DIRKTenGenusTwoReceipts
 

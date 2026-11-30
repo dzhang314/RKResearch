@@ -1,6 +1,10 @@
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Tactic.Ring
 
 /-! Exact scalar components of the zero-support and rank classification. -/
+
+@[expose] public section
 namespace RKResearch.Certified.SDIRKEightFiveZeroSupportRank
 
 theorem affine_clock_factors_cannot_have_two_roots {R : Type*} [CommRing R] [IsDomain R]

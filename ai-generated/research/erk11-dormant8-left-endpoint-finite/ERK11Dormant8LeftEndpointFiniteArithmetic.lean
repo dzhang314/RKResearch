@@ -1,4 +1,6 @@
-/-! Portable scalar Christoffel–Darboux identity of the mixed anchored Gram. -/
+module
+
+/-! Portable scalar Christoffel–Darboux identity of the mixed anchored Gram. -/@[expose] public section
 namespace RKResearch.ERK11Dormant8LeftEndpointFiniteArithmetic
 open Lean.Grind
 

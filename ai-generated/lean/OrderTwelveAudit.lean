@@ -1,4 +1,8 @@
-import RKCert.ExplicitOrderTwelve
+module
+
+public import RKCert.ExplicitOrderTwelve
+
+@[expose] public section
 
 open RKCert RKCert.Paired RKCert.Paired.OrderTwelve
 

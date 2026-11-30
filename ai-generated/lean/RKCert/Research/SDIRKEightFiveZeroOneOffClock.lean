@@ -1,7 +1,11 @@
-import Mathlib.Tactic.Ring
-import Mathlib.Tactic.NormNum
+module
+
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.NormNum
 
 /-! Supporting arithmetic for the all-paid exactly-five one-off-clock exclusion. -/
+
+@[expose] public section
 namespace RKResearch.Certified.SDIRKEightFiveZeroOneOffClock
 
 theorem fifth_clock_moment_elimination {R : Type*} [CommRing R] {a m₀ m₁ m₂ : R}

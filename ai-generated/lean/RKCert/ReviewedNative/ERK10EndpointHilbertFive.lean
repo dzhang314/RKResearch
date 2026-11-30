@@ -1,7 +1,11 @@
-import Lean.Elab.Tactic.Grind
+module
+
+public import Lean.Elab.Tactic.Grind
 
 /-! Integer-cleared shifted Hilbert five arithmetic. This portable file
 has no Mathlib dependency and uses kernel reduction, not native_decide. -/
+
+@[expose] public section
 
 namespace RKResearch.Certified.ERK10EndpointHilbertFive
 

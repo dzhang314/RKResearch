@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.StagePadding
+module
+
+public import RKCert.ReviewedNative.StagePadding
+
+@[expose] public section
 
 open RKResearch RKResearch.Certified.StagePadding
 

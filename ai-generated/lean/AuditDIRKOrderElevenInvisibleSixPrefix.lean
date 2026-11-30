@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderElevenInvisibleSixPrefix
+module
+
+public import RKCert.ReviewedNative.DIRKOrderElevenInvisibleSixPrefix
+
+@[expose] public section
 #check RKResearch.Certified.Graded.OrderElevenInvisibleSixPrefix.two_anchor_primitive_not_divisible
 #print axioms RKResearch.Certified.Graded.OrderElevenInvisibleSixPrefix.two_anchor_primitive_not_divisible
 #check RKResearch.Certified.Graded.OrderElevenInvisibleSixPrefix.monomial_of_self_primitive_dvd

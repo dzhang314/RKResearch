@@ -1,5 +1,9 @@
 
-import Init.Grind
+module
+
+public import Init.Grind
+
+@[expose] public section
 
 namespace ERK11PairMonic
 open Lean.Grind

@@ -1,3 +1,7 @@
-import RKCert.Research.SDIRKEightDirtySevenQuadraticTwoSOneExtraTerminalOverlap
+module
+
+public import RKCert.Research.SDIRKEightDirtySevenQuadraticTwoSOneExtraTerminalOverlap
+
+@[expose] public section
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenQuadraticTwoSOneExtraTerminalOverlap.front_singleton_scaled
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenQuadraticTwoSOneExtraTerminalOverlap.rear_singleton_scaled

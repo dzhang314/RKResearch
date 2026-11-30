@@ -1,8 +1,12 @@
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Tactic.Ring
 
 /-! Scalar bridges for three literal active heads and the actual fifth
 slope loss in strict SDIRK8. The shared-root cases use signed paid reads,
 not a continued rational profile at any physical hole. -/
+
+@[expose] public section
 namespace RKCert.ReviewedNative.SDIRK8QuadraticReverseThreeHeadPencilScalar
 
 variable {R : Type*} [CommRing R]

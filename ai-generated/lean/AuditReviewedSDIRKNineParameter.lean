@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.SDIRKNineParameter
+module
+
+public import RKCert.ReviewedNative.SDIRKNineParameter
+
+@[expose] public section
 
 open RKResearch.Certified.SDIRKNineParameter
 

@@ -1,8 +1,12 @@
-import Init
+module
+
+public import Init
 
 /-! Abstract triangular reconstruction of positive-shift output rows, using only Init.
 The ambient coefficient-field/module and its actual linear image are parameters;
 no domain-specific rooted-tree propagation is assumed as a theorem here. -/
+
+@[expose] public section
 namespace ERKPositiveShift
 universe u v
 

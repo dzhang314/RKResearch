@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderTenOneClockEndpoint
+module
+
+public import RKCert.ReviewedNative.DIRKOrderTenOneClockEndpoint
+
+@[expose] public section
 
 open RKResearch RKResearch.Certified.Graded
 open RKResearch.Certified.Graded.OneClockEndpointDebit

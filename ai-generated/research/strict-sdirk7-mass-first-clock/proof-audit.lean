@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKSevenChristoffelAlternativeF19
+module
+
+public import RKCert.Research.SDIRKSevenChristoffelAlternativeF19
+
+@[expose] public section
 
 open RKResearch.Certified.SDIRKSevenChristoffelAlternativeF19
 

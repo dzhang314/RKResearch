@@ -1,9 +1,13 @@
-import RKCert.ReviewedOrderFifteen
-import RKCert.ReviewedOrderBridge
-import RKCert.Dirk15Replay.Final
-import RKCert.ERKOddOrdered17
+module
+
+public import RKCert.ReviewedOrderFifteen
+public import RKCert.ReviewedOrderBridge
+public import RKCert.Dirk15Replay.Final
+public import RKCert.ERKOddOrdered17
 
 /-! Co-load the endpoints. These local consumer examples translate reviewed order with the single existing bridge. -/
+
+@[expose] public section
 example {R : Type*} [CommRing R] [CharZero R] {s p : ℕ}
     {A : Matrix (Fin s) (Fin s) R} {b : Fin s → R}
     (ha : ∀ i j : Fin s, i < j → A i j = 0)

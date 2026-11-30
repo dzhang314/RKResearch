@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightBothZeroThirds
+module
+
+public import RKCert.Research.SDIRKEightBothZeroThirds
+
+@[expose] public section
 open RKResearch.Certified.SDIRKEightBothZeroThirds
 #check linear_determinant
 #check first_Cramer_numerator

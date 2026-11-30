@@ -1,5 +1,9 @@
-import LowTailCode
-import LeakPolynomialCode
+module
+
+public import LowTailCode
+public import LeakPolynomialCode
+
+@[expose] public section
 
 namespace ERKPhysical.ClockMesh
 open Cards Leak FinalQuadratic

@@ -1,6 +1,10 @@
 
-import BetaPhysicalSplit
-import CloneModeClosure
+module
+
+public import BetaPhysicalSplit
+public import CloneModeClosure
+
+@[expose] public section
 
 namespace ERKPhysical.BetaTables
 open Cards ClockMesh NativeScalar Finset

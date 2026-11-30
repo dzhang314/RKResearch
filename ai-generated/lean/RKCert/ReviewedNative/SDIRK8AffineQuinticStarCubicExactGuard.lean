@@ -1,7 +1,11 @@
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Tactic.Ring
 
 /-! Cleared scalar identities for exact removal of the guard components in
 the star/cubic-fifth affine-coprime quintic actual-silent-eighth proof. -/
+
+@[expose] public section
 namespace RKCert.ReviewedNative.SDIRK8AffineQuinticStarCubicExactGuard
 
 variable {R : Type*} [CommRing R]

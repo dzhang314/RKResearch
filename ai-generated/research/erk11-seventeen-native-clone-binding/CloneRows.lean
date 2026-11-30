@@ -1,5 +1,9 @@
-import CloneClockCode
-import DecoderSemantics
+module
+
+public import CloneClockCode
+public import DecoderSemantics
+
+@[expose] public section
 
 namespace ERKPhysical.ClockMesh
 open Cards Finset

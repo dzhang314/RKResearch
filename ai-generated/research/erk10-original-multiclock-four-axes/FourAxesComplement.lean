@@ -1,4 +1,8 @@
-import Init
+module
+
+public import Init
+
+@[expose] public section
 
 namespace RKCert.ReviewedNative.ERK10FourAxesComplement
 def p : Nat := 227

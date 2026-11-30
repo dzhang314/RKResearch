@@ -1,3 +1,5 @@
-import D13OldBankActions
-import D13OldBankDecode
-import D13OldBankCopies
+module
+
+public import D13OldBankActions
+public import D13OldBankDecode
+public import D13OldBankCopies

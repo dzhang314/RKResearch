@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.SDIRK8HalfPairReceipts
+module
+
+public import RKCert.ReviewedNative.SDIRK8HalfPairReceipts
+
+@[expose] public section
 
 open RKCert.ReviewedNative.SDIRK8HalfPairReceipts
 

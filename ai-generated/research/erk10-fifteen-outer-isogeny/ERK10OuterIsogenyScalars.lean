@@ -1,7 +1,11 @@
-import Init
+module
+
+public import Init
 
 /-! Exact integer factors and projective nonroot receipts for two elliptic sections.
 The elliptic reduction itself is mathematical, not a tableau/order theorem. -/
+
+@[expose] public section
 namespace RKCert.ERK10OuterIsogenyScalars
 
 def projectiveRootless (p : Nat) (coeff : Array Int) : Bool :=

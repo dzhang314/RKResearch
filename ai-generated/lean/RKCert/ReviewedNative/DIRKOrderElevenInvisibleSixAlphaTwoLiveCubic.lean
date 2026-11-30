@@ -1,9 +1,13 @@
-import Mathlib.Tactic.Ring
-import Mathlib.Tactic.LinearCombination
+module
+
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.LinearCombination
 
 /-! Undivided scalar receipts for the alpha-two live cubic clock chart.
 These do not independently formalize the rooted tableau ingress or the exact
 arithmetic rank certificates. -/
+
+@[expose] public section
 namespace RKCert.ReviewedNative.DIRKOrderElevenInvisibleSixAlphaTwoLiveCubic
 
 variable {K : Type*} [CommRing K]

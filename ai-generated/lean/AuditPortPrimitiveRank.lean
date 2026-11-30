@@ -1,4 +1,8 @@
-import RKCert.PortNativeGate
+module
+
+public import RKCert.PortNativeGate
+
+@[expose] public section
 
 #print axioms RKCert.FixedFactor.good_prime_marked_factor
 #print axioms RKCert.PortRank.map_global

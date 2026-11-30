@@ -1,4 +1,8 @@
-import IntervalSound
+module
+
+public import IntervalSound
+
+@[expose] public section
 open Finset
 namespace ERKShort
 abbrev V8 := Fin 8 → ℝ

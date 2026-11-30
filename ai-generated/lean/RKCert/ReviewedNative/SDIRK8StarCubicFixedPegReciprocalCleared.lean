@@ -1,7 +1,11 @@
-import Init
+module
+
+public import Init
 
 /-! Portable scalar mirrors for the reciprocal fixed-peg cofactor.
 The polynomial/source valuation decisions are replayed separately. -/
+
+@[expose] public section
 namespace RKCert.Portable.SDIRK8StarCubicFixedPegReciprocalCleared
 
 theorem reciprocalOrdinaryTerminalPegCleared

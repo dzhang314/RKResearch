@@ -1,7 +1,11 @@
-import Lean
+module
+
+public import Lean
 
 /-! Paid arithmetic for the complementary order-five first-provider
 obstruction in the two-ended four-carrier branch. -/
+
+@[expose] public section
 namespace RKResearch.ERK11TwoFrontGramGate
 open Lean.Grind
 variable {K : Type} [Field K]

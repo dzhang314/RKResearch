@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ERK8FourOffScalar
+module
+
+public import RKCert.ReviewedNative.ERK8FourOffScalar
+
+@[expose] public section
 
 open RKResearch.Certified.Graded.MultiOff.FourOff8Scalar
 

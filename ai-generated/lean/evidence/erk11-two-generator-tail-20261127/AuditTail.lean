@@ -1,5 +1,9 @@
-import RKCert.Research.ERK11LiveTailGate
-import RKCert.Research.ERK11TwoGeneratorTailGate
+module
+
+public import RKCert.Research.ERK11LiveTailGate
+public import RKCert.Research.ERK11TwoGeneratorTailGate
+
+@[expose] public section
 #check RKResearch.ERK11LiveTailGate.independentThirdRead
 #print axioms RKResearch.ERK11LiveTailGate.independentThirdRead
 #check RKResearch.ERK11LiveTailGate.sameCarrierValue

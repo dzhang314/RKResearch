@@ -1,4 +1,6 @@
-/-! Cleared scalar gates for the asymmetric vanishing-forward branch. -/
+module
+
+/-! Cleared scalar gates for the asymmetric vanishing-forward branch. -/@[expose] public section
 namespace RKResearch.ERK11VanishingForward
 open Lean.Grind
 

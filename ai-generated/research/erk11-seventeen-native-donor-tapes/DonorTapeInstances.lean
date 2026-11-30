@@ -1,4 +1,8 @@
-import DonorTapePhysical
+module
+
+public import DonorTapePhysical
+
+@[expose] public section
 
 namespace ERKPhysical.Donor
 open NativeScalar

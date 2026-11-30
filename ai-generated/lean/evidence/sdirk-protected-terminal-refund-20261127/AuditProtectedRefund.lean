@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ProtectedTerminalRefund
+module
+
+public import RKCert.ReviewedNative.ProtectedTerminalRefund
+
+@[expose] public section
 
 open RKResearch.Certified.ProtectedTerminalRefund
 

@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.EndpointAdjoint
+module
+
+public import RKCert.ReviewedNative.EndpointAdjoint
+
+@[expose] public section
 
 #print axioms RKResearch.Certified.Graded.Reverse.finrank_zeroAt_annih
 #print axioms RKResearch.Certified.Graded.Reverse.primitiveBack_annih

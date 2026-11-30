@@ -1,7 +1,11 @@
-import Mathlib.Algebra.BigOperators.Group.Finset.Basic
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+public import Mathlib.Tactic.Ring
 
 /-! A native scalar/cardinal moment step for a quadratic-zero duplicate. -/
+
+@[expose] public section
 namespace RKResearch.Certified.SDIRKEightFiveZeroGraphFourOrdinaryDuplicate
 open scoped BigOperators
 

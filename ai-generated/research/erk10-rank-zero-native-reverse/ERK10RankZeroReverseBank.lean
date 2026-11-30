@@ -1,9 +1,13 @@
-import Init
+module
+
+public import Init
 
 /-! Literal reverse-bank deletion, rerouting and chronology.
 Zero is the true terminal, not its numerical clock class. A strict row
 at i may only read donors j<i. Parallel taps preserve the order of the
 original finite sum and do not require field assumptions. -/
+
+@[expose] public section
 namespace RKCert.ReviewedNative.ERK10RankZeroReverseBank
 
 def firstBelow (p : Nat → Bool) : Nat → Option Nat

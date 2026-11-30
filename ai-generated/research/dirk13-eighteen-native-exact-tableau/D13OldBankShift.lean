@@ -1,5 +1,9 @@
-import D13OldBankTrace
-import D13OldBankCopies
+module
+
+public import D13OldBankTrace
+public import D13OldBankCopies
+
+@[expose] public section
 
 namespace RKResearch.Certified.Graded.DIRK13Old
 

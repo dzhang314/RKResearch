@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ERK17RadauFirstResidueNative
+module
+
+public import RKCert.ReviewedNative.ERK17RadauFirstResidueNative
+
+@[expose] public section
 
 open Polynomial RKResearch.Certified.Graded
 open RKResearch.Certified.Graded.NativeReciprocal

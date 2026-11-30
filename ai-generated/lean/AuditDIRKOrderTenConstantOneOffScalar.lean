@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderTenConstantOneOffScalar
+module
+
+public import RKCert.ReviewedNative.DIRKOrderTenConstantOneOffScalar
+
+@[expose] public section
 
 open RKResearch.Certified.Graded.ConstantOneOffScalar
 

@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderElevenInvisibleSixCubicLiveAffinePivot
+module
+
+public import RKCert.ReviewedNative.DIRKOrderElevenInvisibleSixCubicLiveAffinePivot
+
+@[expose] public section
 
 #check RKResearch.Certified.Graded.OrderElevenInvisibleSixCubicLiveAffinePivot.unit_cofactor_unique
 #check RKResearch.Certified.Graded.OrderElevenInvisibleSixCubicLiveAffinePivot.quadratic_other_root

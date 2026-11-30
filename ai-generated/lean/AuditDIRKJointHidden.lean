@@ -1,4 +1,8 @@
-import RKCert.DirkJointHidden
+module
+
+public import RKCert.DirkJointHidden
+
+@[expose] public section
 #print axioms RKCert.Paired.Terminal.hidden_coordinate
 #print axioms RKCert.Paired.Terminal.last_physical
 #print axioms RKCert.Paired.Terminal.marked_to_words

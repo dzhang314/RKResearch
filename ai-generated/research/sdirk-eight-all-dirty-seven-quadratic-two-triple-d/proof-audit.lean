@@ -1,3 +1,7 @@
-import RKCert.Research.SDIRKEightDirtySevenQuadraticTwoTripleD
+module
+
+public import RKCert.Research.SDIRKEightDirtySevenQuadraticTwoTripleD
+
+@[expose] public section
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenQuadraticTwoTripleD.shared_center_vieta
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenQuadraticTwoTripleD.shared_center_remainder

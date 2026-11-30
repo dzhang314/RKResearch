@@ -1,8 +1,12 @@
-import Lean.Elab.Tactic.Omega
+module
+
+public import Lean.Elab.Tactic.Omega
 
 /-! Portable integer scalar identities and the fixed prime/quintic check.
     These are denominator-cleared coefficient identities; the actual
     stage-space and finite extension arguments are documented separately. -/
+
+@[expose] public section
 namespace RKResearch.Certified.Graded.OrderTwelveFifteen.LateZeroCore
 
 theorem firstNuCleared (u C : Int) (h : 2*C = 5-20*u) :

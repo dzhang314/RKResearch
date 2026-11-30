@@ -1,5 +1,9 @@
 
-import BetaPhysicalPay
+module
+
+public import BetaPhysicalPay
+
+@[expose] public section
 
 namespace ERKPhysical.BetaTables
 open ClockMesh HeadBasis ERK11HeadNumerators ERKEndpoint

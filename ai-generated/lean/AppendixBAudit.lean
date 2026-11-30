@@ -1,5 +1,9 @@
-import RKCert.OrderTwelveDivisors
-import RKCert.OrderTwelveGhost
+module
+
+public import RKCert.OrderTwelveDivisors
+public import RKCert.OrderTwelveGhost
+
+@[expose] public section
 #print axioms RKCert.OrderTwelve.ghost_gate
 #print axioms RKCert.OrderTwelve.ghost_five_tests_zero
 #print axioms RKCert.OrderTwelve.quartic_actual_factor_gate

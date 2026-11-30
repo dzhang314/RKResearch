@@ -1,4 +1,6 @@
-/-! Cleared actual second-marked identities in the normalized DIRK11 K3 chart. -/
+module
+
+/-! Cleared actual second-marked identities in the normalized DIRK11 K3 chart. -/@[expose] public section
 namespace RKResearch.DIRK11WeightedFirstK3Marked
 
 open Lean.Grind

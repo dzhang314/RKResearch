@@ -1,4 +1,6 @@
-import Lean
+module
+
+public import Lean
 
 /-!
 # Shift-one weighted order-nine scalar atlas
@@ -8,6 +10,8 @@ and explicit integer certificates for the scalar leaves of the twelve-row
 branch atlas. Construction from rooted tableau order is in the separate
 mathematical proof. No external Gröbner computation is trusted in Lean.
 -/
+
+@[expose] public section
 namespace RKResearch.ShiftOneGate
 open Lean.Grind
 attribute [local instance] Ring.intCast

@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightFiveZeroGraphDistinctOff
+module
+
+public import RKCert.Research.SDIRKEightFiveZeroGraphDistinctOff
+
+@[expose] public section
 open RKResearch.Certified.SDIRKEightFiveZeroGraphDistinctOff
 #check equal_graph_residual_opposite_pair
 #check localized_pure_terminal_zero

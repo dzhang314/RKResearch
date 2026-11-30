@@ -1,5 +1,9 @@
-import Tableau
-import AdjGraph
+module
+
+public import Tableau
+public import AdjGraph
+
+@[expose] public section
 namespace ERKPhysical
 open scoped Matrix
 open ERKShort Finset

@@ -1,7 +1,11 @@
-import Lean
+module
+
+public import Lean
 
 /-! Exact pooled-moment gates for the sole invisible ghost's
 many-clock outgoing column and balanced reverse defect. -/
+
+@[expose] public section
 namespace RKResearch.ERK10InvisibleReversePooledGate
 open Lean.Grind
 set_option linter.unusedSectionVars false

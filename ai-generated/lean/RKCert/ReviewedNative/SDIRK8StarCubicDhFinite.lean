@@ -1,7 +1,11 @@
-import Init
+module
+
+public import Init
 
 /-! Kernel arithmetic for the five true δ-rescaled head pivots and monic
 augmented determinants over F₉₇₇[X]/f.  The vectors are emitted by dh_rescaled.py. -/
+
+@[expose] public section
 namespace RKCert.Portable.SDIRK8StarCubicDhFinite
 
 abbrev Vec := List Nat

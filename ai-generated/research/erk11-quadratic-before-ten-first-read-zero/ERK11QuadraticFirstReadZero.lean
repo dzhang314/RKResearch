@@ -1,4 +1,6 @@
-/-! Cleared hyperbola, first two moment reads, and forward evaluation. -/
+module
+
+/-! Cleared hyperbola, first two moment reads, and forward evaluation. -/@[expose] public section
 namespace RKResearch.ERK11QuadraticFirstReadZero
 open Lean.Grind
 

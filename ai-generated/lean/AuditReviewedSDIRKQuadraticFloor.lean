@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.NonsingularDIRKQuadraticFloor
+module
+
+public import RKCert.ReviewedNative.NonsingularDIRKQuadraticFloor
+
+@[expose] public section
 
 open RKResearch RKResearch.Certified.Graded
 

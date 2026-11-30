@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderTenInvisibleDistinctSlackField
+module
+
+public import RKCert.ReviewedNative.DIRKOrderTenInvisibleDistinctSlackField
+
+@[expose] public section
 
 open RKResearch.Certified.Graded.InvisibleDistinctSlackField
 

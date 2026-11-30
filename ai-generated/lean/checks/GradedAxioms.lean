@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.GradedConsumerCheck
+module
+
+public import RKCert.ReviewedNative.GradedConsumerCheck
+
+@[expose] public section
 #print axioms RKResearch.Certified.Graded.probe_normTree
 #print axioms RKResearch.Certified.Graded.zeroSpace
 #print axioms RKResearch.Certified.Graded.mat_zeroSpace

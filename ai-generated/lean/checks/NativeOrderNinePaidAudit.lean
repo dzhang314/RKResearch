@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.OneOffMaximal
+module
+
+public import RKCert.ReviewedNative.OneOffMaximal
+
+@[expose] public section
 
 open RKResearch RKResearch.Certified.Graded RKResearch.Certified.Graded.OneOff
 open Module

@@ -1,4 +1,6 @@
-import Mathlib.Tactic.Ring.Basic
+module
+
+public import Mathlib.Tactic.Ring.Basic
 
 /-!
 Paid SDIRK8 physical row-two scalar gate. A zero at the second row is
@@ -6,6 +8,8 @@ impossible under the extracted clean cubic read. That read is valid when
 the actual quadratic residual is supported at two different clocks;
 it is not assumed at a one-off-clock saturated tableau.
 -/
+
+@[expose] public section
 
 namespace RKResearch.Certified.SDIRKEightMultiClockRowTwo
 

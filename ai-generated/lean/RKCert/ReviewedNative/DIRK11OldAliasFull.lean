@@ -1,4 +1,6 @@
-/-! Portable cleared scalar gates for the full first-old-number ghost exclusion. -/
+module
+
+/-! Portable cleared scalar gates for the full first-old-number ghost exclusion. -/@[expose] public section
 namespace RKResearch.DIRK11OldAliasFull
 open Lean.Grind
 variable {R : Type} [CommRing R]

@@ -1,9 +1,13 @@
-import RKCert.ReviewedNative.NativeQuinticPorts
-import RKCert.ReviewedNative.ERKOrder16EightSites
-import RKCert.ReviewedNative.FiveHiddenHead
-import RKCert.ReviewedNative.HiddenFourDispatch
-import RKCert.ReviewedNative.ERK17ContrastCount
-import RKCert.ReviewedNative.BalancedSeedRepresentatives
+module
+
+public import RKCert.ReviewedNative.NativeQuinticPorts
+public import RKCert.ReviewedNative.ERKOrder16EightSites
+public import RKCert.ReviewedNative.FiveHiddenHead
+public import RKCert.ReviewedNative.HiddenFourDispatch
+public import RKCert.ReviewedNative.ERK17ContrastCount
+public import RKCert.ReviewedNative.BalancedSeedRepresentatives
+
+@[expose] public section
 
 #print axioms RKResearch.Certified.Graded.invariant_core_cap_of_rank
 #print axioms RKResearch.Certified.Graded.terminal_quotient_growth

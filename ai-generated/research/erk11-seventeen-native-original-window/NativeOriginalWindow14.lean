@@ -1,11 +1,15 @@
-import BetaBaryCore
-import ThetaBeta
-import DonorFront
-import BetaCloneFrame
-import Mathlib.Tactic.LinearCombination
-import ActiveWeighted
-import Staircase
-import BaseWindow14
+module
+
+public import BetaBaryCore
+public import ThetaBeta
+public import DonorFront
+public import BetaCloneFrame
+public import Mathlib.Tactic.LinearCombination
+public import ActiveWeighted
+public import Staircase
+public import BaseWindow14
+
+@[expose] public section
 
 set_option Elab.async false
 

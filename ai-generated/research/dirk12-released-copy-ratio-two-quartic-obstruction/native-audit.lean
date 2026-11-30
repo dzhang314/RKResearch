@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRK12MixedHankelCancellation
+module
+
+public import RKCert.ReviewedNative.DIRK12MixedHankelCancellation
+
+@[expose] public section
 
 open RKResearch.Certified.DIRK12MixedHankelCancellation
 

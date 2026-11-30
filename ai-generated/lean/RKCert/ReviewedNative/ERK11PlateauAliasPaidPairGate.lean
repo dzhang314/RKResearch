@@ -1,4 +1,6 @@
-/-! Paid ordinary moment of a plateau where one of the two responses is known. -/
+module
+
+/-! Paid ordinary moment of a plateau where one of the two responses is known. -/@[expose] public section
 namespace RKResearch.ERK11PlateauAliasPaidPairGate
 open Lean.Grind
 variable {R : Type} [CommRing R]

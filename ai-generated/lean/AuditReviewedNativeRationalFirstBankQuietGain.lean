@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.RationalFirstBankQuietGain
+module
+
+public import RKCert.ReviewedNative.RationalFirstBankQuietGain
+
+@[expose] public section
 
 open RKResearch RKResearch.Certified.Graded
 open RKResearch.Certified.Graded.TerminalDeformation

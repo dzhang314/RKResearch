@@ -1,8 +1,12 @@
-import Init
+module
+
+public import Init
 
 /-! Portable characteristic-free polynomial receipts for the common-root
 cardinal test in the adjacent two-ghost, cyclic order-ten chart. The
 finite-dimensional/rank and rooted pairing application is mathematical. -/
+
+@[expose] public section
 namespace RKResearch.ERK10AdjacentInvisibleRootFibreGate
 open Lean.Grind
 set_option linter.unusedSectionVars false

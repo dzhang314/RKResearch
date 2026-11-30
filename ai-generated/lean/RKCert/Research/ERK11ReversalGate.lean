@@ -1,7 +1,11 @@
-import Lean
+module
+
+public import Lean
 
 /-! Structural closure of the weighted orthogonal flag used by the
 ERK11 reversal. These are general Lean-core lemmas with abstract pairings. -/
+
+@[expose] public section
 namespace RKResearch.ERK11ReversalGate
 open Lean.Grind
 variable {K V : Type} [Field K]

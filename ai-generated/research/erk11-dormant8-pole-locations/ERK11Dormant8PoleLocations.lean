@@ -1,5 +1,7 @@
+module
+
 /-! Cleared two-orientation pole equations and exact projection ledgers.
-Width ingress and characteristic-zero saturation are in the companion proof. -/
+Width ingress and characteristic-zero saturation are in the companion proof. -/@[expose] public section
 namespace RKResearch.ERK11Dormant8PoleLocations
 open Lean.Grind
 

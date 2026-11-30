@@ -1,9 +1,18 @@
 """Untrusted accelerated reverse lookup: a suggested register is always checked against its opcode or rational literal."""
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "tools"))
+from generated_lean import write_generated
+
 from pathlib import Path
 from fractions import Fraction as Q
 from collections import defaultdict
 import json
-D=Path(__file__).resolve().parent;x=json.loads((D/'generated-mapping.json').read_text())
+D = Path(__file__).resolve().parent
+mapping = D / "generated-mapping.json"
+if not mapping.is_file():
+    mapping = D.parent / "erk11-seventeen-native-physical-bound" / "generated-mapping.json"
+x = json.loads(mapping.read_text())
 ops=x['operations'];const=x['literal'];cs={Q(*const[l]):i for i,(k,l,r)in enumerate(ops) if k==0}
 dic={}
 def put(k,a,b,o):
@@ -36,4 +45,4 @@ def data(name,ls):
  out+=['def '+name+' (i : Nat) : Nat := match i/128 with']+[' | '+str(j//128)+' => '+name+str(j//128)+'[i%128]!'for j in range(0,len(ls),128)]+[' | _ => 0']
  return out
 xs+=data('entry',parts)+data('edge',bounds)+['def constIds : List Nat := ['+', '.join(map(str,cs.values()))+']','end ERKPhysical']
-(D/'RefHints.lean').write_text('\n'.join(xs)+'\n')
+write_generated((D/'RefHints.lean'), '\n'.join(xs)+'\n')

@@ -1,2 +1,6 @@
-import RKCert.Research.SDIRKEightDirtySevenQuadraticSddOneExtraDoubleOverlap
+module
+
+public import RKCert.Research.SDIRKEightDirtySevenQuadraticSddOneExtraDoubleOverlap
+
+@[expose] public section
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenQuadraticSddOneExtraDoubleOverlap.paid_singleton_eliminates_scale

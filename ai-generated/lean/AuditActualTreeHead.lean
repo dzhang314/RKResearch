@@ -1,5 +1,9 @@
-import RKCert.DirkActualTreeHead
-import RKCert.DirkShiftedHeadMask
+module
+
+public import RKCert.DirkActualTreeHead
+public import RKCert.DirkShiftedHeadMask
+
+@[expose] public section
 open RKCert.Paired.Terminal
 #print axioms midpoint_head_of_quartic_hidden
 #print axioms midpoint_head_fixed

@@ -1,5 +1,7 @@
+module
+
 /-! Scalar identities for the two real shifted nodal rows.
-The equations are explicit assumptions; no tableau transfer is encoded. -/
+The equations are explicit assumptions; no tableau transfer is encoded. -/@[expose] public section
 namespace RKResearch.ERK11CentralNodalFactorGate
 
 open Lean.Grind

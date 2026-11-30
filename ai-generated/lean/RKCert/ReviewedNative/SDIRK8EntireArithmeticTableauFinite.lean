@@ -1,5 +1,9 @@
-import Init
+module
+
+public import Init
 /-! Whole-arithmetic rank regular/exceptional gates and tableau cap. -/
+
+@[expose] public section
 namespace RKCert.Portable.SDIRK8EntireArithmeticTableauFinite
 set_option maxRecDepth 100000
 set_option maxHeartbeats 20000000

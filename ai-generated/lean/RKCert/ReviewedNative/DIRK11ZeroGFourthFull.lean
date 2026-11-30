@@ -1,4 +1,6 @@
-/-! Portable gates for all three first-event chronologies of a zero-G fourth. -/
+module
+
+/-! Portable gates for all three first-event chronologies of a zero-G fourth. -/@[expose] public section
 namespace RKResearch.DIRK11ZeroGFourthFull
 open Lean.Grind
 variable {R : Type} [CommRing R]

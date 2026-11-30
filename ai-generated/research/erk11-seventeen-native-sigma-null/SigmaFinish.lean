@@ -1,5 +1,9 @@
 
-import SigmaNative
+module
+
+public import SigmaNative
+
+@[expose] public section
 
 namespace ERKPhysical.BetaTables
 open ClockMesh NativeScalar FinalQuadratic HeadBasis Donor Cards Polynomial Finset

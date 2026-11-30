@@ -1,3 +1,7 @@
-import RKCert.Research.SDIRKEightDirtySevenBothSingletonBothTwoSDisjointLLOffdiag
+module
+
+public import RKCert.Research.SDIRKEightDirtySevenBothSingletonBothTwoSDisjointLLOffdiag
+
+@[expose] public section
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenBothSingletonBothTwoSDisjointLLOffdiag.unshared_beta_row
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenBothSingletonBothTwoSDisjointLLOffdiag.low_curvature_cleared

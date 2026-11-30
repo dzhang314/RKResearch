@@ -1,6 +1,10 @@
-import Mathlib.Tactic.Ring.Basic
+module
+
+public import Mathlib.Tactic.Ring.Basic
 
 /-! Scalar gates for the odd singleton-quartic pivot. -/
+
+@[expose] public section
 namespace RKCert.Research.SDIRKEightDirtySevenBothSingletonBothTwoSDisjointHHOddPivot
 
 theorem odd_nodal_pivot_zero {R : Type*} [CommRing R]

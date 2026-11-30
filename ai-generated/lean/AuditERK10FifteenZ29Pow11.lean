@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ERK10FifteenZ29Pow11
+module
+
+public import RKCert.ReviewedNative.ERK10FifteenZ29Pow11
+
+@[expose] public section
 open RKResearch
 open RKResearch.Certified.ERK10FifteenZ29Pow11
 example : Modulus = 29^11 := by decide

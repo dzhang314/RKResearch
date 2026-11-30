@@ -1,8 +1,12 @@
-import Mathlib.Tactic.Ring
-import Mathlib.Tactic.LinearCombination
+module
+
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.LinearCombination
 
 /-! Undivided receipts for the live reciprocity mixed read and the literal
 three-late quintic. The finite old-field replays are separate. -/
+
+@[expose] public section
 namespace RKCert.ReviewedNative.DIRKOrderElevenInvisibleSixAlphaOneLiveFinite
 
 variable {K : Type*} [CommRing K]

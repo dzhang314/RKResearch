@@ -1,6 +1,10 @@
-import Init
+module
+
+public import Init
 
 /-! Full symmetric finite-place product for the seven-label doubling obstruction. -/
+
+@[expose] public section
 namespace RKResearch.ERK10SingleGhostThreeLabelExit
 private def rs : List Nat := [15,94,158,237]
 private def labels (p : Nat) : List Nat := [0,1,(126*p)%251]++rs

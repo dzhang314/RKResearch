@@ -1,4 +1,6 @@
-/-! Cleared two-state elimination and ordinary opposite-affinity arithmetic. -/
+module
+
+/-! Cleared two-state elimination and ordinary opposite-affinity arithmetic. -/@[expose] public section
 namespace RKResearch.ERK11Dormant8OppositeAffinityArithmetic
 open Lean.Grind
 

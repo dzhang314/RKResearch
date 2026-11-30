@@ -1,6 +1,10 @@
-import RKCert.ReviewedNative.PolynomialDoubleAnchorMean
-import RKCert.ReviewedNative.PositiveIntervalGrid19
-import Mathlib.Tactic.NormNum
+module
+
+public import RKCert.ReviewedNative.PolynomialDoubleAnchorMean
+public import RKCert.ReviewedNative.PositiveIntervalGrid19
+public import Mathlib.Tactic.NormNum
+
+@[expose] public section
 
 open Polynomial RKCert.Endpoint
 open RKCert.ReviewedNative.AnchorMean RKCert.ReviewedNative.PositiveRule19

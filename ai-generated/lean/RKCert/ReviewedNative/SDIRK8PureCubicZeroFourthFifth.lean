@@ -1,5 +1,9 @@
-import Init
+module
+
+public import Init
 /-! Quartic terminal norm products over the entire coprime pure-cubic zero-fourth and zero-fifth head fibers. -/
+
+@[expose] public section
 namespace RKCert.Portable.SDIRK8PureCubicZeroFourthFifth
 set_option maxRecDepth 100000
 set_option maxHeartbeats 20000000

@@ -1,6 +1,10 @@
-import Mathlib.Tactic.Ring.Basic
+module
+
+public import Mathlib.Tactic.Ring.Basic
 
 /-! Scalar receipts for the seven-clock all-dirty floor packet. -/
+
+@[expose] public section
 namespace RKResearch.Certified.SDIRKEightDirtySevenClock
 
 variable {R : Type*} [CommRing R]

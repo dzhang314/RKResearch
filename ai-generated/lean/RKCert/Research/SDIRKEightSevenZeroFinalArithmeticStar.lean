@@ -1,9 +1,13 @@
-import Mathlib.Tactic.Ring.Basic
+module
+
+public import Mathlib.Tactic.Ring.Basic
 
 /-!
 Scalar identities for the final arithmetic-front / live-star lower chart.
 This module does not formalize the rooted flag or number-field projections.
 -/
+
+@[expose] public section
 
 namespace RKResearch.Certified.SDIRKEightSevenZeroFinalArithmeticStar
 

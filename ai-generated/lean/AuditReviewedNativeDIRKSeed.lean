@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKSeedReduction
+module
+
+public import RKCert.ReviewedNative.DIRKSeedReduction
+
+@[expose] public section
 
 open RKResearch RKResearch.Certified.Graded
 open scoped Matrix

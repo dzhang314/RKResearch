@@ -1,5 +1,9 @@
-import Mathlib.Tactic.Ring
-import Mathlib.Tactic.LinearCombination
+module
+
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.LinearCombination
+
+@[expose] public section
 
 namespace RKCert.ReviewedNative.DIRKOrderElevenInvisibleSixSlopeMinusOneBridge
 

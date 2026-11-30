@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightEightZeroAffineFiniteMasks
+module
+
+public import RKCert.Research.SDIRKEightEightZeroAffineFiniteMasks
+
+@[expose] public section
 
 open RKResearch.Certified.SDIRKEightEightZeroAffineFiniteMasks
 

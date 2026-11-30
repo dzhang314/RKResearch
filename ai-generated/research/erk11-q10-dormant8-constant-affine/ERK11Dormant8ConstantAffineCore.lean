@@ -1,4 +1,6 @@
-/-! Cleared constant-affine chord algebra, separate from tableau ingress. -/
+module
+
+/-! Cleared constant-affine chord algebra, separate from tableau ingress. -/@[expose] public section
 namespace RKResearch.ERK11Dormant8ConstantAffineCore
 open Lean.Grind
 

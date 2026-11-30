@@ -1,5 +1,9 @@
-import Concrete
-import Mathlib.Tactic.Ring
+module
+
+public import Concrete
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
 
 namespace ERK12Native.Attach
 open RKResearch RawFold PhysicalSource SourceBudget Finset

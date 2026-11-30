@@ -1,4 +1,6 @@
-/-! Mathlib-free arithmetic receipts. They do not purport to prove HasOrder. -/
+module
+
+/-! Mathlib-free arithmetic receipts. They do not purport to prove HasOrder. -/@[expose] public section
 namespace DIRK12FactorialBooleEighteenPortable
 abbrev denominator : Nat := 1656978403786675200000
 abbrev fac12 : Nat := 1*2*3*4*5*6*7*8*9*10*11*12

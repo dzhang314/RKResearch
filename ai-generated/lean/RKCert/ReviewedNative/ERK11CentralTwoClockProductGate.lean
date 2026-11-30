@@ -1,6 +1,8 @@
+module
+
 /-! Generic commutative-ring algebra behind the paid central two-clock
 product and its two linear coefficients. Physical stages and payment
-are hypotheses of the companion mathematical argument. -/
+are hypotheses of the companion mathematical argument. -/@[expose] public section
 namespace RKResearch.ERK11CentralTwoClockProductGate
 
 open Lean.Grind

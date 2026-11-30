@@ -1,6 +1,10 @@
-import Init
+module
+
+public import Init
 
 /-! Necessary and sufficient scalar degree-nine support test at six or five nonzero sites. -/
+
+@[expose] public section
 namespace RKCert.ERK10SixHighSitesF13
 
 set_option maxRecDepth 20000

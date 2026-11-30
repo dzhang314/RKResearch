@@ -1,6 +1,10 @@
-import Mathlib.Tactic.Ring.Basic
+module
+
+public import Mathlib.Tactic.Ring.Basic
 
 /-! Scalar homogeneous late-singleton identities for the final affine chart. -/
+
+@[expose] public section
 namespace RKResearch.Certified.SDIRKEightDirtySevenAffineFinal
 
 variable {R : Type*} [CommRing R]

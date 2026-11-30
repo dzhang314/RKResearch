@@ -1,5 +1,9 @@
-import Init
+module
+
+public import Init
 /-! Full fourth-degree slice gives a proper original fifth compatibility condition. -/
+
+@[expose] public section
 namespace RKCert.Portable.SDIRK8ArithmeticOriginalFifthBound
 set_option maxRecDepth 100000
 set_option maxHeartbeats 20000000

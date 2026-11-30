@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.SDIRKSharpStageFloor
+module
+
+public import RKCert.ReviewedNative.SDIRKSharpStageFloor
+
+@[expose] public section
 
 open RKResearch RKResearch.Certified.Graded
 

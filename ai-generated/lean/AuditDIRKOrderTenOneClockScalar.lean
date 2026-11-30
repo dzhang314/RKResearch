@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderTenOneClockScalar
+module
+
+public import RKCert.ReviewedNative.DIRKOrderTenOneClockScalar
+
+@[expose] public section
 
 open RKResearch.Certified.Graded.OneClockScalar
 

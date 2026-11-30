@@ -1,9 +1,13 @@
-import Init
+module
+
+public import Init
 
 /-! Scalar form of the rank-one rigidity test: a true signed three-node
 rear cannot lose its next moment; a five-node front with four zero moments
 has fourth moment equal to each cardinal numerator. Chronological fixed
 rows and the paid order-eight mixed read are established in the packet. -/
+
+@[expose] public section
 namespace RKCert.Portable.SDIRK8SilentEighthRigidity
 variable {R : Type u} [Lean.Grind.CommRing R]
 

@@ -1,7 +1,11 @@
-import HeadDecoderReads
-import LiteralHighFlow
-import HighInduction
-import NativeOrdinaryAssembly
+module
+
+public import HeadDecoderReads
+public import LiteralHighFlow
+public import HighInduction
+public import NativeOrdinaryAssembly
+
+@[expose] public section
 
 namespace ERKPhysical.HeadBasis
 open ERKEndpoint ERKEndpoint.Reviewed ERK11HeadNumerators ClockMesh NativeScalar FinalQuadratic
@@ -77,7 +81,7 @@ private theorem cLowScaled : clock 6=h*W := by
   have hu : W≠0:=ne_of_gt sourceW_bounds.1
   have q : h=v oneThirdAddr/W :=
     (divRep (immediate _) (immediate _)) _ scale_gate
-  have z : v oneThirdAddr=(1:ℝ)/3 := (literal_rep 1 3) _ (by decide +kernel)
+  have z : v oneThirdAddr=(1:ℝ)/3 := by simpa only [Int.cast_one, Nat.cast_ofNat] using (literal_rep 1 3) oneThirdAddr (by decide +kernel)
   rw [q,z]
   field_simp [hu]
 

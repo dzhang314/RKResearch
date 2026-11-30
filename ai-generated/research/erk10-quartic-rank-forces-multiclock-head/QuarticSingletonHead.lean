@@ -1,8 +1,12 @@
-import Init
+module
+
+public import Init
 
 /-! Denominator-cleared scalar gates for the singleton reverse head at
 quartic rank four. Physical scan, strict conjugacy and rank accounting
 are proved in the accompanying note. -/
+
+@[expose] public section
 namespace RKCert.ReviewedNative.ERK10QuarticSingletonHead
 open Lean.Grind
 variable {K : Type} [CommRing K]

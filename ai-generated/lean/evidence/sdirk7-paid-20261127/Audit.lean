@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKTenStageOrderSevenPaid
+module
+
+public import RKCert.Research.SDIRKTenStageOrderSevenPaid
+
+@[expose] public section
 #print axioms RKResearch.Certified.SDIRKTenStageOrderSevenPaid.exists_exact
 #print axioms RKResearch.Certified.SDIRKTenStageOrderSevenPaid.exists_exact_rational
 #print axioms RKResearch.HasOrder.sevenFactorial_isUnit

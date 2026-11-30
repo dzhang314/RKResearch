@@ -1,4 +1,6 @@
-/-! The normalized ordinary pencil uses one exact derivative-factor cancellation. -/
+module
+
+/-! The normalized ordinary pencil uses one exact derivative-factor cancellation. -/@[expose] public section
 namespace RKResearch.ERK11Dormant8SimultaneousTemporalArithmetic
 open Lean.Grind
 

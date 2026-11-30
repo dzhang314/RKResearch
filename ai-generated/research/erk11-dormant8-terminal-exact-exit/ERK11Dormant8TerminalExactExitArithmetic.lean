@@ -1,4 +1,6 @@
-/-! Scalar algebra for a pure endpoint plateau, projective geometry and paid weight. -/
+module
+
+/-! Scalar algebra for a pure endpoint plateau, projective geometry and paid weight. -/@[expose] public section
 namespace RKResearch.ERK11Dormant8TerminalExactExitArithmetic
 open Lean.Grind
 

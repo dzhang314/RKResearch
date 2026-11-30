@@ -1,4 +1,6 @@
-/-! Scalar determinant unit clearing and actual ordinary residue witnesses. -/
+module
+
+/-! Scalar determinant unit clearing and actual ordinary residue witnesses. -/@[expose] public section
 namespace RKResearch.ERK11Dormant8DerivativeCrossExitArithmetic
 open Lean.Grind
 

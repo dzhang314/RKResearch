@@ -1,3 +1,7 @@
+module
+
+@[expose] public section
+
 namespace RKResearch.Certified.ERK10SplitReciprocalScalars
 
 theorem pivotDiscriminantBracket :

@@ -1,6 +1,10 @@
-import Mathlib.Tactic.Ring.Basic
+module
+
+public import Mathlib.Tactic.Ring.Basic
 
 /-! Split-free paired-star scalar gate, without dividing any physical weight. -/
+
+@[expose] public section
 
 namespace RKResearch.Certified.SDIRKEightEightZeroStarEqualCardinal
 

@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.AffineReceiverPrefixMinimal
+module
+
+public import RKCert.ReviewedNative.AffineReceiverPrefixMinimal
+
+@[expose] public section
 
 #print axioms RKResearch.Certified.Graded.ClockAffineProbe.prefix_hasOrder
 #print axioms RKResearch.Certified.Graded.ClockAffineProbe.kills_minimal_defects_iff

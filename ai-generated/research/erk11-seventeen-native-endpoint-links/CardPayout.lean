@@ -1,6 +1,10 @@
-import CardSemantic
-import CardLaws
-import CardGraph
+module
+
+public import CardSemantic
+public import CardLaws
+public import CardGraph
+
+@[expose] public section
 namespace ERKPhysical.Cards
 open Polynomial Finset
 noncomputable def node (i : Fin 10) := v (nodeAddr i)

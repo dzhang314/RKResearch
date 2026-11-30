@@ -1,5 +1,9 @@
-import RKCert.ReviewedNative.MonicChartSpecialization
-import RKCert.ReviewedNative.CommonDiagonalGoodScalar
+module
+
+public import RKCert.ReviewedNative.MonicChartSpecialization
+public import RKCert.ReviewedNative.CommonDiagonalGoodScalar
+
+@[expose] public section
 
 #print axioms RKCert.ReviewedNative.exists_linear_leftInverse_of_monic_scalar_comp
 #print axioms RKCert.ReviewedNative.isSMulRegular_of_polynomial_coordinates

@@ -1,6 +1,10 @@
 
-import BetaPhysicalPay
-import Mathlib.Tactic.LinearCombination
+module
+
+public import BetaPhysicalPay
+public import Mathlib.Tactic.LinearCombination
+
+@[expose] public section
 
 namespace ERKPhysical.BetaTables
 open ClockMesh NativeScalar FinalQuadratic HeadBasis Cards Polynomial Finset

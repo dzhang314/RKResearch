@@ -1,6 +1,10 @@
-import Lean
+module
+
+public import Lean
 
 /-! Exact algebraic receipts for the grade-seven invisible-ghost crossover. -/
+
+@[expose] public section
 namespace RKResearch.ERK10GhostCrossoverGate
 open Lean.Grind
 variable {K : Type} [Field K]

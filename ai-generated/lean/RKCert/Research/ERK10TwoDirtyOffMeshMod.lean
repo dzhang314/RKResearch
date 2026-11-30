@@ -1,4 +1,8 @@
 /- Independent split-prime arithmetic audit of the off-mesh interface. -/
+module
+
+@[expose] public section
+
 namespace RKResearch.Core.ERK10TwoDirtyOffMesh
 
 structure Witness where

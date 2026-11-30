@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.CommonDiagonalStageFloor
+module
+
+public import RKCert.ReviewedNative.CommonDiagonalStageFloor
+
+@[expose] public section
 
 #check @RKResearch.HasOrder.common_diagonal_stage_floor
 #print axioms RKResearch.HasOrder.common_diagonal_erk_floor_of_not_isUnit

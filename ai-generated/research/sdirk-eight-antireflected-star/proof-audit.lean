@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightAntireflectedStar
+module
+
+public import RKCert.Research.SDIRKEightAntireflectedStar
+
+@[expose] public section
 
 open RKResearch.Certified.SDIRKEightAntireflectedStar
 

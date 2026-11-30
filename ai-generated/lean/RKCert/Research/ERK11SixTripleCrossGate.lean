@@ -1,9 +1,13 @@
-import Lean
+module
+
+public import Lean
 
 /-!
 Exact interval certificates for 192 paired cross-front clock differences
 in the zero-mass active triple chart. Bounds are rounded outward.
 -/
+
+@[expose] public section
 namespace RKResearch.ERK11SixTripleCrossGate
 set_option maxRecDepth 30000
 set_option maxHeartbeats 0

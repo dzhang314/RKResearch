@@ -1,4 +1,6 @@
-import Init
+module
+
+public import Init
 
 /-!
 Portable finite arithmetic only. The exact characteristic-zero
@@ -6,6 +8,8 @@ resultant projection is reconstructed independently by replay.py.
 Here every finite continuation is checked via polynomial identities,
 explicit inverse witnesses, and a quotient remainder norm.
 -/
+
+@[expose] public section
 namespace ERK12SoleGhostR4
 
 abbrev P := List Int

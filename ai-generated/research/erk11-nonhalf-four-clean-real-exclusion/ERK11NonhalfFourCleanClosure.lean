@@ -1,5 +1,7 @@
+module
+
 /-! Denominator-free core of the singular clean reconstruction gate.
-The real root enclosures and exact resultants are separate. -/
+The real root enclosures and exact resultants are separate. -/@[expose] public section
 namespace RKResearch.ERK11NonhalfFourCleanClosure
 open Lean.Grind
 

@@ -1,10 +1,14 @@
-import Mathlib.Tactic.Ring.Basic
+module
+
+public import Mathlib.Tactic.Ring.Basic
 
 /-!
 The division-free scalar part of the supported early-quartic argument.
 The rooted flag, polynomial profile, and cardinal-moment ingress are
 proved separately in the accompanying source note.
 -/
+
+@[expose] public section
 
 namespace RKResearch.Certified.SDIRKEightSevenZeroSupportedQuartic
 

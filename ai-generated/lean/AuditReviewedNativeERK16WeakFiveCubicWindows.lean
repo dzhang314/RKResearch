@@ -1,5 +1,9 @@
-import RKCert.ReviewedNative.ERKOrder16WeakFiveCubicWindows
-import RKCert.ReviewedNative.CubicAnchoredCutoff
+module
+
+public import RKCert.ReviewedNative.ERKOrder16WeakFiveCubicWindows
+public import RKCert.ReviewedNative.CubicAnchoredCutoff
+
+@[expose] public section
 
 open Polynomial RKCert.Endpoint
 open RKCert.ReviewedNative.WeakFive16 RKCert.ReviewedNative.PositiveRule19

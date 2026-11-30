@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ERK149TwoPairRawTranspose
+module
+
+public import RKCert.ReviewedNative.ERK149TwoPairRawTranspose
+
+@[expose] public section
 
 open RKResearch.Certified.ERK149TwoPairRawTranspose
 #check @one_weighted_site_two_moments

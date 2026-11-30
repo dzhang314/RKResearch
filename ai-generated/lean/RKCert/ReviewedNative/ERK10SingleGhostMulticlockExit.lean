@@ -1,7 +1,11 @@
-import Init
+module
+
+public import Init
 
 /-! Bezout receipt for the two degree-preserved terminal quartics at 103.
 The field construction, stage transfer, and admissible division are in the note. -/
+
+@[expose] public section
 namespace RKResearch.ERK10SingleGhostMulticlockExit
 
 private def knotA : List Nat := [23,46,66,45,4]

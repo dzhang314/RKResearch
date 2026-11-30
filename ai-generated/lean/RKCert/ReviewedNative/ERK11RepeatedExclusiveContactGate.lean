@@ -1,5 +1,7 @@
+module
+
 /-! Scalar cancellations in the same-clock repeated-exclusive
-anchored row contact. The actual row and payment are hypotheses. -/
+anchored row contact. The actual row and payment are hypotheses. -/@[expose] public section
 namespace RKResearch.ERK11RepeatedExclusiveContactGate
 
 open Lean.Grind

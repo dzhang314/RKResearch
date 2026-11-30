@@ -1,4 +1,8 @@
-import ERK10FifteenPrimeGeometry
+module
+
+public import ERK10FifteenPrimeGeometry
+
+@[expose] public section
 
 namespace RKResearch.Certified.ERK10FifteenPrimeGeometry
 

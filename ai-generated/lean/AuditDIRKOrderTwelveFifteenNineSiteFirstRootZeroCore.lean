@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderTwelveFifteenNineSiteFirstRootZeroCore
+module
+
+public import RKCert.ReviewedNative.DIRKOrderTwelveFifteenNineSiteFirstRootZeroCore
+
+@[expose] public section
 open RKResearch.Certified.Graded.OrderTwelveFifteen.NineSiteFirstRootZeroCore
 
 example : (List.range 9).all (fun i => 113 % (i+2) != 0) = true := primeTrial

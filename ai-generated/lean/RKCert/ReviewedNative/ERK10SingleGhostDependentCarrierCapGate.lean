@@ -1,6 +1,10 @@
-import Lean
+module
+
+public import Lean
 
 /-! Localizer and physical support arithmetic for rank-two dependent ERK10. -/
+
+@[expose] public section
 namespace RKResearch.ERK10SingleGhostDependentCarrierCapGate
 open Lean.Grind
 variable {K : Type} [Field K]

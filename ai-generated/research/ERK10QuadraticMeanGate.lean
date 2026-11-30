@@ -1,7 +1,11 @@
-import Lean
+module
+
+public import Lean
 
 /-! Exact scalar identities for the quadratic \(br\)-mean ERK10 exclusion.
 The full nested rational norms and finite quotient algebras are replayed separately. -/
+
+@[expose] public section
 namespace RKResearch.ERK10QuadraticMeanGate
 open Lean.Grind
 

@@ -1,4 +1,8 @@
-import Init
+module
+
+public import Init
+
+@[expose] public section
 
 namespace RKCert.DIRK13QuadraticFourthTime
 variable {K : Type u} [Lean.Grind.CommRing K]

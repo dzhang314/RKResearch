@@ -1,8 +1,12 @@
-import D13OldBankActions
-import D13OldBankDecode
-import RKCert.ReviewedNative.GradedPrefix
-import Mathlib.Tactic.ComputeDegree
-import Mathlib.Tactic.IntervalCases
+module
+
+public import D13OldBankActions
+public import D13OldBankDecode
+public import RKCert.ReviewedNative.GradedPrefix
+public import Mathlib.Tactic.ComputeDegree
+public import Mathlib.Tactic.IntervalCases
+
+@[expose] public section
 
 namespace RKResearch.Certified.Graded.DIRK13Old
 

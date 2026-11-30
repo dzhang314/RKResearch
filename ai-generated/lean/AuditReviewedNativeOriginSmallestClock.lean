@@ -1,5 +1,9 @@
-import RKCert.ReviewedNative.OrderedOriginPositiveClock
-import RKCert.ReviewedNative.OrderedOriginSmallestClock
+module
+
+public import RKCert.ReviewedNative.OrderedOriginPositiveClock
+public import RKCert.ReviewedNative.OrderedOriginSmallestClock
+
+@[expose] public section
 
 open Polynomial RKCert.ReviewedNative.OriginSignedSquares
 

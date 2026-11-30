@@ -1,7 +1,11 @@
-import D13OldBankShift
-import D13RestoreLiteral
-import Mathlib.Data.Fin.Rev
-import Mathlib.Logic.Equiv.Fin.Basic
+module
+
+public import D13OldBankShift
+public import D13RestoreLiteral
+public import Mathlib.Data.Fin.Rev
+public import Mathlib.Logic.Equiv.Fin.Basic
+
+@[expose] public section
 
 namespace RKResearch.Certified.Graded.DIRK13Tail
 

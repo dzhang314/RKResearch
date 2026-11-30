@@ -1,4 +1,8 @@
-import Stage17
+module
+
+public import Stage17
+
+@[expose] public section
 
 open RKResearch
 

@@ -1,7 +1,11 @@
 
-import BetaNodalBridge
-import DecoderSemantics
-import DonorResidualPhysical
+module
+
+public import BetaNodalBridge
+public import DecoderSemantics
+public import DonorResidualPhysical
+
+@[expose] public section
 
 namespace ERKPhysical.BetaTables
 open Cards ClockMesh NativeScalar Donor Finset
@@ -61,7 +65,7 @@ private theorem uHalf (r : Fin 3) (m : Nat) (sg : Bool) :
       have e := add_rep hD h2
       simpa only [ite_true,one_mul] using e
 
-private noncomputable def difference (j : Nat) : ℝ :=
+noncomputable def difference (j : Nat) : ℝ :=
   if j=13 then 1 else if j=12 then -1 else 0
 
 theorem qβ_coord (r : Fin 3) (m : Nat) (hm:1≤m)

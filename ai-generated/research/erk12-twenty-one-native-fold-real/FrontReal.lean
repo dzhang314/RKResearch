@@ -1,10 +1,14 @@
-import FrontInt
-import PhysicalFold
-import PhysicalSource
-import Mathlib.Tactic.Ring
-import Mathlib.Tactic.FieldSimp
+module
+
+public import FrontInt
+public import PhysicalFold
+public import PhysicalSource
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.FieldSimp
 
 /-! From the exact stock integer head to the actual real head stage vectors. -/
+
+@[expose] public section
 namespace ERK12Native.RawFold
 open RKResearch PhysicalSource SourceBudget HeadReplay Finset
 open scoped Matrix

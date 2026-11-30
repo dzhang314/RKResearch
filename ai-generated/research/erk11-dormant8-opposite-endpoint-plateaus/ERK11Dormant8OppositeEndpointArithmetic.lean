@@ -1,4 +1,6 @@
-/-! Single-residual-row clearing for an opposite-endpoint plateau. -/
+module
+
+/-! Single-residual-row clearing for an opposite-endpoint plateau. -/@[expose] public section
 namespace RKResearch.ERK11Dormant8OppositeEndpointArithmetic
 open Lean.Grind
 

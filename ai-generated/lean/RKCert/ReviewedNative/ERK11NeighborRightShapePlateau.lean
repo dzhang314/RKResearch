@@ -1,4 +1,6 @@
-/-! Cleared scalar identities behind the left-hull-free ordinary plateau mark. -/
+module
+
+/-! Cleared scalar identities behind the left-hull-free ordinary plateau mark. -/@[expose] public section
 namespace RKResearch.ERK11NeighborRightShapePlateau
 open Lean.Grind
 

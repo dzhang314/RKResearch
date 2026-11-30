@@ -1,4 +1,6 @@
-/-! Division-free cubic-remainder determinant and scaled quadratic norms. -/
+module
+
+/-! Division-free cubic-remainder determinant and scaled quadratic norms. -/@[expose] public section
 namespace RKResearch.ERK11CubicRemainderNormGate
 open Lean.Grind
 variable {R : Type} [CommRing R]

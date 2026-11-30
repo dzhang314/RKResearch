@@ -1,3 +1,7 @@
+module
+
+@[expose] public section
+
 namespace RKResearch.Certified.ERK10ResidueDegreeDensity
 
 /-- Integer count of signed permutations with no usable orbit. Select the

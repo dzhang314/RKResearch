@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKNineStageOrderSeven19Powers
+module
+
+public import RKCert.Research.SDIRKNineStageOrderSeven19Powers
+
+@[expose] public section
 #print axioms RKResearch.Certified.SDIRKNineStageOrderSeven19Powers.Pow2.order_seven
 #print axioms RKResearch.Certified.SDIRKNineStageOrderSeven19Powers.Pow2.exists_exact
 #print axioms RKResearch.Certified.SDIRKNineStageOrderSeven19Powers.Pow12.order_seven

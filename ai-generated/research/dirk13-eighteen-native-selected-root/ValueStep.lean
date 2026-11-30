@@ -1,4 +1,8 @@
-import D13Evaluation
+module
+
+public import D13Evaluation
+
+@[expose] public section
 
 namespace D13RationalRoot
 

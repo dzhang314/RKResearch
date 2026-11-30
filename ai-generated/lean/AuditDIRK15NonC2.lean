@@ -1,4 +1,8 @@
-import RKCert.Dirk15NonC2Finish
+module
+
+public import RKCert.Dirk15NonC2Finish
+
+@[expose] public section
 
 #print axioms RKCert.Paired.terminal_polynomial_defect_zero
 #print axioms RKCert.Paired.endpoint_one_primitive_shift_detect

@@ -1,3 +1,7 @@
+module
+
+@[expose] public section
+
 namespace RKResearch.Certified.ERK10DirtySixthInvisibleCollisionMod
 
 /-- Each pair gives a prime and ascending coefficients of a nonlinear

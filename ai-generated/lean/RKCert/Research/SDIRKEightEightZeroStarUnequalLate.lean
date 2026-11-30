@@ -1,7 +1,11 @@
-import Mathlib.Tactic.Ring.Basic
+module
+
+public import Mathlib.Tactic.Ring.Basic
 
 /-! Ordinary mask, two-atom and fourth-read gates for the last
 seven-label paired-star chart. -/
+
+@[expose] public section
 
 namespace RKResearch.Certified.SDIRKEightEightZeroStarUnequalLate
 

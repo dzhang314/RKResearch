@@ -1,4 +1,8 @@
-import Init
+module
+
+public import Init
+
+@[expose] public section
 namespace RKResearch.ERK10ConfluentLinearCap
 open Lean.Grind
 variable {K : Type} [CommRing K]

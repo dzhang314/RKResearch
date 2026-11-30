@@ -1,4 +1,6 @@
-/-! Cleared scalar rules for the two genuine foreign-head DIRK11 chart. -/
+module
+
+/-! Cleared scalar rules for the two genuine foreign-head DIRK11 chart. -/@[expose] public section
 namespace RKResearch.DIRK11TwoForeignContact
 open Lean.Grind
 variable {R : Type} [CommRing R]

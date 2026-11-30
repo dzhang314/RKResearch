@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRK12FactorialBooleEighteenFlag
+module
+
+public import RKCert.ReviewedNative.DIRK12FactorialBooleEighteenFlag
+
+@[expose] public section
 
 open RKResearch
 open RKResearch.Certified.DIRK12FactorialBooleEighteenFlag

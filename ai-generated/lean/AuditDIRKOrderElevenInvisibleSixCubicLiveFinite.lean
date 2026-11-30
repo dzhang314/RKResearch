@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderElevenInvisibleSixCubicLiveFinite
+module
+
+public import RKCert.ReviewedNative.DIRKOrderElevenInvisibleSixCubicLiveFinite
+
+@[expose] public section
 
 #check RKResearch.Certified.Graded.OrderElevenInvisibleSixCubicLiveFinite.finite_of_nonzero_norm_cover
 #print axioms RKResearch.Certified.Graded.OrderElevenInvisibleSixCubicLiveFinite.finite_of_nonzero_norm_cover

@@ -1,4 +1,8 @@
-import VerticalFourthSquare
+module
+
+public import VerticalFourthSquare
+
+@[expose] public section
 set_option linter.deprecated false
 set_option linter.unusedSimpArgs false
 set_option maxHeartbeats 1500000

@@ -1,4 +1,6 @@
-/-! Unit-safe cancellation of the known shared active (Q) read. -/
+module
+
+/-! Unit-safe cancellation of the known shared active (Q) read. -/@[expose] public section
 namespace RKResearch.ERK11Dormant8RightEndpointFiniteArithmetic
 open Lean.Grind
 

@@ -1,5 +1,9 @@
-import RealState
-import RealReads
+module
+
+public import RealState
+public import RealReads
+
+@[expose] public section
 
 namespace ERK12Native.Attach
 open RKResearch RawFold PhysicalSource SourceBudget Finset

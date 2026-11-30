@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightFourPurePolynomial
+module
+
+public import RKCert.Research.SDIRKEightFourPurePolynomial
+
+@[expose] public section
 open RKResearch.Certified.SDIRKEightFourPurePolynomial
 #check opposite_zero_gaps
 #check determinant_quadratic_norm

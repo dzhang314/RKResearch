@@ -1,7 +1,9 @@
 
+module
+
 /-! Exact characteristic-zero arithmetic for the half-half equal-extra
 edge-dormant ERK11 chart. The paper binds the finite interpolation
-checks to its degree bounds and specialization arguments. -/
+checks to its degree bounds and specialization arguments. -/@[expose] public section
 namespace RKResearch.ERK11NineSiteHalfSameEdgeGate
 set_option maxRecDepth 16000
 set_option maxHeartbeats 0

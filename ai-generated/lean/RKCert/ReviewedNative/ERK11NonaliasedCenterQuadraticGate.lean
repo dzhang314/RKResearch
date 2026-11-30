@@ -1,4 +1,6 @@
-/-! Portable scalar algebra for the nonaliased dormant center. -/
+module
+
+/-! Portable scalar algebra for the nonaliased dormant center. -/@[expose] public section
 namespace RKResearch.ERK11NonaliasedCenterQuadraticGate
 open Lean.Grind
 

@@ -1,4 +1,6 @@
-/-! The original-left dormant support scaling and rank-safe ordinary residue. -/
+module
+
+/-! The original-left dormant support scaling and rank-safe ordinary residue. -/@[expose] public section
 namespace RKResearch.ERK11Dormant8CentralForwardLiveArithmetic
 open Lean.Grind
 

@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderElevenLocalDenseScalar
+module
+
+public import RKCert.ReviewedNative.DIRKOrderElevenLocalDenseScalar
+
+@[expose] public section
 
 #check RKResearch.Certified.Graded.OrderElevenLocalDense.duplicate_weight_defect
 #check RKResearch.Certified.Graded.OrderElevenLocalDense.jacobi_four_weighted_zero

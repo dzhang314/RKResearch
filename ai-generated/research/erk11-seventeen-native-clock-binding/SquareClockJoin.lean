@@ -1,5 +1,9 @@
-import SquarePhysicalAdapter
-import HighClockTaps
+module
+
+public import SquarePhysicalAdapter
+public import HighClockTaps
+
+@[expose] public section
 
 namespace ERKPhysical.FinalQuadratic
 open scoped Matrix

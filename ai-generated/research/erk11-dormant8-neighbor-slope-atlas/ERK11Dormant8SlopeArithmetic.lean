@@ -1,4 +1,6 @@
-/-! Portable scalar identities for the dormant-8 equal-clock slope atlas. -/
+module
+
+/-! Portable scalar identities for the dormant-8 equal-clock slope atlas. -/@[expose] public section
 namespace RKResearch.ERK11Dormant8SlopeArithmetic
 open Lean.Grind
 

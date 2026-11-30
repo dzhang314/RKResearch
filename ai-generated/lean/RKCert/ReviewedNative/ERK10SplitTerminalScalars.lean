@@ -1,3 +1,7 @@
+module
+
+@[expose] public section
+
 namespace RKResearch.Certified.ERK10SplitTerminalScalars
 
 /-- Homogeneous cubic in the rational probe's numerator and denominator,

@@ -1,9 +1,13 @@
-import AttachRead
-import ContextCore
-import FrontReal
-import Mathlib.Tactic.Ring
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.LinearCombination
+module
+
+public import AttachRead
+public import ContextCore
+public import FrontReal
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.LinearCombination
+
+@[expose] public section
 
 namespace ERK12Native.Attach
 open RKResearch RawFold PhysicalSource SourceBudget Finset

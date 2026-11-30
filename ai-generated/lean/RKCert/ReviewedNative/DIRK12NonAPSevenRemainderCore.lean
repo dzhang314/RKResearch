@@ -1,4 +1,6 @@
-/-! Eight exact scaled moments of the non-arithmetic DIRK12 remainder. -/
+module
+
+/-! Eight exact scaled moments of the non-arithmetic DIRK12 remainder. -/@[expose] public section
 namespace RKResearch.Certified.DIRK12NonAPSeven
 def data : List (Int × Int) :=
   [(2,-531441),(6,-519750),(9,-90112),(12,-324324),(18,-150535),(24,-43848),(30,-5346)]

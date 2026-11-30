@@ -1,7 +1,11 @@
-import Init
+module
+
+public import Init
 
 /-! Stock Lean integer mirrors for the cleared star cubic fourth/fifth
 sum and the actual sixth's paid nonzero amplitude slope. -/
+
+@[expose] public section
 namespace RKCert.Portable.SDIRK8StarCubicSixthCleared
 
 theorem starCubicPairSumCleared

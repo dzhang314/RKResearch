@@ -1,4 +1,6 @@
-/-! Cleared left-zero plateau read with no plateau-value or right reciprocal division. -/
+module
+
+/-! Cleared left-zero plateau read with no plateau-value or right reciprocal division. -/@[expose] public section
 namespace RKResearch.ERK11Dormant8SingleQaZeroArithmetic
 open Lean.Grind
 

@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderTwelveFifteenSplitFreeGridCore
+module
+
+public import RKCert.ReviewedNative.DIRKOrderTwelveFifteenSplitFreeGridCore
+
+@[expose] public section
 
 open RKResearch.Certified.Graded.OrderTwelveFifteen.SplitFreeGridCore
 

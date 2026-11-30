@@ -1,5 +1,9 @@
-import D13WeightedFold
-import D13WeightedPoly
+module
+
+public import D13WeightedFold
+public import D13WeightedPoly
+
+@[expose] public section
 
 namespace RKResearch.Certified.Graded.DIRK13Tail
 

@@ -1,8 +1,12 @@
-import Mathlib.Tactic.LinearCombination
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Tactic.LinearCombination
+public import Mathlib.Tactic.Ring
 
 /-! Field identities for the exact third-live-debut and same-clock return
 conditions in the localized weighted cubic chart. -/
+
+@[expose] public section
 namespace RKResearch.Certified.Graded.OrderTwelveFifteen.OneActiveScalar
 
 variable {K : Type*} [Field K] [CharZero K]

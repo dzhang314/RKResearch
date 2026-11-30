@@ -1,4 +1,6 @@
-/-! Undivided marked equations used in the generic finite clock projection. -/
+module
+
+/-! Undivided marked equations used in the generic finite clock projection. -/@[expose] public section
 namespace RKResearch.DIRK11LiveGFiniteClock
 open Lean.Grind
 variable {R : Type} [CommRing R]

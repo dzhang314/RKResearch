@@ -1,6 +1,10 @@
-import Init
+module
+
+public import Init
 
 /-! Exact integer-coefficient arithmetic, portable without Mathlib. -/
+
+@[expose] public section
 namespace ERK12Native
 open Lean.Grind
 attribute [local instance] Lean.Grind.Ring.intCast

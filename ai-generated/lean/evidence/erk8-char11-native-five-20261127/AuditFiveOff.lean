@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ERK8CharElevenFiveExclusion
+module
+
+public import RKCert.ReviewedNative.ERK8CharElevenFiveExclusion
+
+@[expose] public section
 #check RKResearch.Certified.Graded.ERK8CharEleven.FiveOff.bulkProfile_range_five
 #print axioms RKResearch.Certified.Graded.ERK8CharEleven.FiveOff.bulkProfile_range_five
 #check RKResearch.Certified.Graded.ERK8CharEleven.FiveOff.bulkReverse_mem_annih_five

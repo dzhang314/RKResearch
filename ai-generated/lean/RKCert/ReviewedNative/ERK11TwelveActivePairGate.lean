@@ -1,4 +1,6 @@
-/-! Portable ring arithmetic for the twelve-active two-pair reduction. -/
+module
+
+/-! Portable ring arithmetic for the twelve-active two-pair reduction. -/@[expose] public section
 namespace RKResearch.ERK11TwelveActivePairGate
 open Lean.Grind
 variable {R : Type} [CommRing R]

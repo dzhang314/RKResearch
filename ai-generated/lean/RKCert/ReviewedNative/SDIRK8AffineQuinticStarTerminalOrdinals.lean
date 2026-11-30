@@ -1,7 +1,11 @@
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Tactic.Ring
 
 /-! Terminal derivative and literal ordinate cross-multiplications for the
 strict SDIRK8 actual-silent-eighth rational chart. -/
+
+@[expose] public section
 namespace RKCert.ReviewedNative.SDIRK8AffineQuinticStarTerminalOrdinals
 
 variable {R : Type*} [CommRing R] [IsDomain R]

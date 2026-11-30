@@ -1,6 +1,10 @@
-import Lean
+module
+
+public import Lean
 
 /-! Exact scalar certificates for the one-crossing five-pair ERK10 chart. -/
+
+@[expose] public section
 namespace RKResearch.ERK10FivePairOneCrossGate
 open Lean.Grind
 variable {K : Type} [Field K]

@@ -1,6 +1,10 @@
-import RKCert.Research.SDIRKSevenDirtySingularSuffix
-import RKCert.Research.SDIRKSevenDirtyEarlyAliases
-import RKCert.Research.SDIRKSevenDirtyRationalHelper
+module
+
+public import RKCert.Research.SDIRKSevenDirtySingularSuffix
+public import RKCert.Research.SDIRKSevenDirtyEarlyAliases
+public import RKCert.Research.SDIRKSevenDirtyRationalHelper
+
+@[expose] public section
 open RKResearch.Certified
 #check SDIRKSevenDirtySingularSuffix.no_two_or_three
 #check SDIRKSevenDirtyEarlyAliases.reflection_alias_impossible

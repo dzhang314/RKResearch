@@ -1,4 +1,6 @@
-/-! Core-only cleared gates for proportional literal front and rear residual fits. -/
+module
+
+/-! Core-only cleared gates for proportional literal front and rear residual fits. -/@[expose] public section
 namespace RKCert.Research.SDIRKEightArithmeticProportionalRank
 
 universe w

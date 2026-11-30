@@ -1,5 +1,9 @@
-import JetSound
-import ShortTheorem
+module
+
+public import JetSound
+public import ShortTheorem
+
+@[expose] public section
 namespace ERKShort
 open Finset
 noncomputable def origin (j : Fin 8) : ℝ := (shortCenter[j.val]!:ℝ)/U

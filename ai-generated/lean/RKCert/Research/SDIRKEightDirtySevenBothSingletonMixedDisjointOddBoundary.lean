@@ -1,6 +1,10 @@
-import Mathlib.Tactic.Ring.Basic
+module
+
+public import Mathlib.Tactic.Ring.Basic
 
 /-! Scalar centered and reflected Legendre anchor gates. -/
+
+@[expose] public section
 namespace RKCert.Research.SDIRKEightDirtySevenBothSingletonMixedDisjointOddBoundary
 
 theorem reflected_anchors_zero_intercept {K : Type*} [Field K]

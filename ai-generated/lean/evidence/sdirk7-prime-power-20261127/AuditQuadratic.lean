@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKNineStageOrderSevenQuadratic
+module
+
+public import RKCert.Research.SDIRKNineStageOrderSevenQuadratic
+
+@[expose] public section
 #print axioms RKResearch.Certified.SDIRKNineStageOrderSevenQuadratic.checked
 #print axioms RKResearch.Certified.SDIRKNineStageOrderSevenQuadratic.simple_root_mod19
 #print axioms RKResearch.Certified.SDIRKNineStageOrderSevenQuadratic.exists_exact_of_root

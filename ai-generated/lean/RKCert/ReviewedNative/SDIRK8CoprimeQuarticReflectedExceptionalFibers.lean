@@ -1,5 +1,9 @@
-import Init
+module
+
+public import Init
 /-! Terminal full-degree finite-field Bézout identities. The mathematical tableau hypotheses and original-field transfer are in the companion proof. -/
+
+@[expose] public section
 namespace RKCert.Portable.SDIRK8CoprimeQuarticReflectedExceptionalFibers
 set_option maxRecDepth 180000
 set_option maxHeartbeats 60000000

@@ -1,5 +1,9 @@
-import RKCert.Research.SDIRKSevenLateArithmeticAffine
-import RKCert.Research.SDIRKSevenLateArithmeticAffineF19
+module
+
+public import RKCert.Research.SDIRKSevenLateArithmeticAffine
+public import RKCert.Research.SDIRKSevenLateArithmeticAffineF19
+
+@[expose] public section
 
 open RKResearch.Certified.SDIRKSevenLateArithmeticAffine
 open RKResearch.Certified.SDIRKSevenLateArithmeticAffineF19

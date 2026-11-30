@@ -1,5 +1,9 @@
-import RKCert.ReviewedNative.ERKOrder15ScalarFromReplay
-import RKCert.ReviewedNative.ERKOrder15MassRigidity
+module
+
+public import RKCert.ReviewedNative.ERKOrder15ScalarFromReplay
+public import RKCert.ReviewedNative.ERKOrder15MassRigidity
+
+@[expose] public section
 
 open RKCert.ReviewedNative.JacobiMoments
 #print axioms x_signedSlope_degree

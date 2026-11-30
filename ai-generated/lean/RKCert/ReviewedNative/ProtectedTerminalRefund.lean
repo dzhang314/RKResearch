@@ -1,6 +1,10 @@
-import RKCert.ReviewedNative.GroupedTerminalRefund
-import Mathlib.Data.Matrix.Mul
-import Mathlib.Tactic.Abel
+module
+
+public import RKCert.ReviewedNative.GroupedTerminalRefund
+public import Mathlib.Data.Matrix.Mul
+public import Mathlib.Tactic.Abel
+
+@[expose] public section
 
 namespace RKResearch.Certified.ProtectedTerminalRefund
 

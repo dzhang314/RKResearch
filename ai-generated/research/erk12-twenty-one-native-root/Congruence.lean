@@ -1,4 +1,8 @@
-import HornerCore
+module
+
+public import HornerCore
+
+@[expose] public section
 namespace ERK12Native
 open Lean.Grind
 attribute [local instance] Lean.Grind.Ring.intCast

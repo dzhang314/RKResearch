@@ -1,3 +1,7 @@
-import RKCert.Research.SDIRKEightDirtySevenBothSingletonOneSharedDouble
+module
+
+public import RKCert.Research.SDIRKEightDirtySevenBothSingletonOneSharedDouble
+
+@[expose] public section
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenBothSingletonOneSharedDouble.paid_endpoint_quadratic_gate
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenBothSingletonOneSharedDouble.scale_shared_vieta

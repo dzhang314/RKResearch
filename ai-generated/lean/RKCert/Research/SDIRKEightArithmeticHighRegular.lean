@@ -1,4 +1,6 @@
-/-! Core-only same-orientation graph and trace gates after the genuine affine h line. -/
+module
+
+/-! Core-only same-orientation graph and trace gates after the genuine affine h line. -/@[expose] public section
 namespace RKCert.Research.SDIRKEightArithmeticHighRegular
 
 universe w

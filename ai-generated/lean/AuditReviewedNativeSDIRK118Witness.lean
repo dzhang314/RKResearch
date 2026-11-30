@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.SDIRK118VerifiedWitness
+module
+
+public import RKCert.ReviewedNative.SDIRK118VerifiedWitness
+
+@[expose] public section
 
 open RKResearch
 open RKResearch.Certified.PaidDefectBridge.SDIRK118

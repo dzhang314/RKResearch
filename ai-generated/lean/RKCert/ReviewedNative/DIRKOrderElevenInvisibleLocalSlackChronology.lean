@@ -1,6 +1,10 @@
-import Mathlib.Algebra.Field.Defs
-import Mathlib.Tactic.LinearCombination
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Algebra.Field.Defs
+public import Mathlib.Tactic.LinearCombination
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
 
 namespace RKCert.ReviewedNative.DIRKOrderElevenInvisibleLocalSlackChronology
 

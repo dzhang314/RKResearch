@@ -1,4 +1,8 @@
-import RKCert.ExplicitOrderThirteen
+module
+
+public import RKCert.ExplicitOrderThirteen
+
+@[expose] public section
 
 #print axioms RKCert.explicit_order13_not_fin19
 #print axioms RKCert.explicit_order13_ge20_orderedField

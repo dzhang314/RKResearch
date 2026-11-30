@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.SDIRK8HalfQuadraticReceipts
+module
+
+public import RKCert.ReviewedNative.SDIRK8HalfQuadraticReceipts
+
+@[expose] public section
 #check RKCert.ReviewedNative.SDIRK8HalfQuadraticReceipts.threeTapRead
 #print axioms RKCert.ReviewedNative.SDIRK8HalfQuadraticReceipts.threeTapRead
 #check RKCert.ReviewedNative.SDIRK8HalfQuadraticReceipts.affineReadElim

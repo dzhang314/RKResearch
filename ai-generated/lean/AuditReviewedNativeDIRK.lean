@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKSmall
+module
+
+public import RKCert.ReviewedNative.DIRKSmall
+
+@[expose] public section
 
 #print axioms RKResearch.FiniteRootedTree.order_addBush
 #print axioms RKResearch.FiniteRootedTree.forestFactorial_addBush

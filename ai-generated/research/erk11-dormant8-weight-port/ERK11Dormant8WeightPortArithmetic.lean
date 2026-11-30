@@ -1,4 +1,6 @@
-/-! Cleared scalar parts of the dormant-8 weight-port argument. -/
+module
+
+/-! Cleared scalar parts of the dormant-8 weight-port argument. -/@[expose] public section
 namespace RKResearch.ERK11Dormant8WeightPortArithmetic
 open Lean.Grind
 

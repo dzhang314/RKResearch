@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightEightZeroLateMate
+module
+
+public import RKCert.Research.SDIRKEightEightZeroLateMate
+
+@[expose] public section
 
 open RKResearch.Certified.SDIRKEightEightZeroLateMate
 

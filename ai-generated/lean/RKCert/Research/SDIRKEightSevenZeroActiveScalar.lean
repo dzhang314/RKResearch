@@ -1,10 +1,14 @@
-import Mathlib.Tactic.Ring.Basic
+module
+
+public import Mathlib.Tactic.Ring.Basic
 
 /-!
 Scalar gates for the active canceled pair, seven physical zero chart.
 The saturation and actual chronological ingress are supplied by the paper
 proof; these are not rooted-tableau theorems.
 -/
+
+@[expose] public section
 
 namespace RKResearch.Certified.SDIRKEightSevenZeroActiveScalar
 

@@ -1,6 +1,10 @@
-import Mathlib.Tactic.Ring.Basic
+module
+
+public import Mathlib.Tactic.Ring.Basic
 
 /-! Division-free scalar receipts for the duplicate-terminal reverse gates. -/
+
+@[expose] public section
 
 namespace RKResearch.Certified.SDIRKEightEightZeroZeroRatio
 

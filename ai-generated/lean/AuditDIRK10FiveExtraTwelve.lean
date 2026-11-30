@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRK10FiveExtraTwelve
+module
+
+public import RKCert.ReviewedNative.DIRK10FiveExtraTwelve
+
+@[expose] public section
 
 open RKResearch.Certified.DIRK10FiveExtraTwelveFlagReplay
 #check @transport

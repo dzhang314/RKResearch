@@ -1,6 +1,10 @@
-import Lean
+module
+
+public import Lean
 
 /-! Exact scalar checks for the all-live three-crossing ERK10 equality exit. -/
+
+@[expose] public section
 namespace RKResearch.ERK10FivePairThreeCrossGate
 open Lean.Grind
 variable {K : Type} [Field K]

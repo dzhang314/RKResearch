@@ -1,4 +1,8 @@
-import BetaTablesModel
+module
+
+public import BetaTablesModel
+
+@[expose] public section
 
 namespace ERKPhysical.BetaTables
 open Cards ClockMesh Donor

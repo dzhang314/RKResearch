@@ -1,7 +1,11 @@
-import Mathlib.Tactic.Ring.Basic
+module
+
+public import Mathlib.Tactic.Ring.Basic
 
 /-! The late-mate scaled Legendre determinant, independently of any
 Legendre evaluation pivot or coefficient field. -/
+
+@[expose] public section
 
 namespace RKResearch.Certified.SDIRKEightEightZeroLateMate
 

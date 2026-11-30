@@ -1,4 +1,8 @@
-import Congruence
+module
+
+public import Congruence
+
+@[expose] public section
 namespace ERK12Native.Root
 open ERK12Native Lean.Grind
 set_option maxRecDepth 8192

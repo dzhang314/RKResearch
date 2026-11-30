@@ -1,6 +1,10 @@
 
-import BetaReceiptData
-import CloneClockCode
+module
+
+public import BetaReceiptData
+public import CloneClockCode
+
+@[expose] public section
 
 namespace ERKPhysical.BetaTables
 open Cards ClockMesh

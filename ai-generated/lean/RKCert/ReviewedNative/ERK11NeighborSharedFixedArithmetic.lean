@@ -1,4 +1,6 @@
-/-! The scalar coefficient gate on the shared ERK11 fixed-moment curves. -/
+module
+
+/-! The scalar coefficient gate on the shared ERK11 fixed-moment curves. -/@[expose] public section
 namespace RKResearch.ERK11NeighborSharedFixedArithmetic
 open Lean.Grind
 

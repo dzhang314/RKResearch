@@ -1,6 +1,10 @@
 
-import BetaPhysicalSum
-import BetaJacobiPay
+module
+
+public import BetaPhysicalSum
+public import BetaJacobiPay
+
+@[expose] public section
 
 namespace ERKPhysical.BetaTables
 open Cards ClockMesh NativeScalar FinalQuadratic HeadBasis Polynomial Finset

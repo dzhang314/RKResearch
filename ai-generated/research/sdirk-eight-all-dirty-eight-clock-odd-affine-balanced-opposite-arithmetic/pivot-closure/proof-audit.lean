@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightArithmeticFourthPivot
+module
+
+public import RKCert.Research.SDIRKEightArithmeticFourthPivot
+
+@[expose] public section
 
 open RKCert.Research.SDIRKEightArithmeticFourthPivot
 #print axioms arithmetic_repeat_gap_factor

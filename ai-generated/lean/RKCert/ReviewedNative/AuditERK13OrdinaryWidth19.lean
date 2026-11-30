@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ERK13OrdinaryWidth19
+module
+
+public import RKCert.ReviewedNative.ERK13OrdinaryWidth19
+
+@[expose] public section
 
 #print axioms RKResearch.Certified.Graded.HeadFiber.joint_primitive_ports
 #print axioms RKResearch.Certified.Graded.NativeCubicTwoPort.eq_zero_of_primitive_ports

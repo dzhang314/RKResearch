@@ -1,5 +1,7 @@
 
-/-! Scalar identities for reducing the Legendre quartic at a split quadratic. -/
+module
+
+/-! Scalar identities for reducing the Legendre quartic at a split quadratic. -/@[expose] public section
 namespace RKResearch.Certified.SDIRKEightDirtySevenQuadraticSharedSplitArithmetic
 
 open Lean.Grind

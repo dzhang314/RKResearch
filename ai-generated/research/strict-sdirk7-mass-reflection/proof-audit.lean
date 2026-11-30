@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKSevenChristoffelReflection
+module
+
+public import RKCert.Research.SDIRKSevenChristoffelReflection
+
+@[expose] public section
 
 open RKResearch.Certified.SDIRKSevenChristoffelReflection
 

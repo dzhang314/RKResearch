@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderElevenInvisibleSixLinear
+module
+
+public import RKCert.ReviewedNative.DIRKOrderElevenInvisibleSixLinear
+
+@[expose] public section
 
 #check RKResearch.Certified.Graded.OrderElevenInvisibleSixLinear.pole_contact
 #check RKResearch.Certified.Graded.OrderElevenInvisibleSixLinear.first_ghost_marks

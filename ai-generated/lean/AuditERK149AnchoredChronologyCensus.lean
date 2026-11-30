@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ERK149AnchoredChronologyCensus
+module
+
+public import RKCert.ReviewedNative.ERK149AnchoredChronologyCensus
+
+@[expose] public section
 
 open RKResearch.Certified.ERK149AnchoredChronologyCensus
 #check @one_site_impossible

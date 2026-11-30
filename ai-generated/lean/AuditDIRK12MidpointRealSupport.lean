@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRK12MidpointRealPhysicalWeights
+module
+
+public import RKCert.ReviewedNative.DIRK12MidpointRealPhysicalWeights
+
+@[expose] public section
 
 open RKResearch FiniteRootedTree
 open RKResearch.Certified.DirectedRatBox

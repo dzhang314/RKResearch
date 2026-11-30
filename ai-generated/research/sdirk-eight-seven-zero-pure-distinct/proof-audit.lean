@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightSevenZeroDistinctScalar
+module
+
+public import RKCert.Research.SDIRKEightSevenZeroDistinctScalar
+
+@[expose] public section
 
 namespace RKResearch.Certified.SDIRKEightSevenZeroDistinctScalar
 

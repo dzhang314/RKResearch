@@ -1,8 +1,12 @@
-import Init
+module
+
+public import Init
 
 /-! Denominator-free scalar certificates for the two distinct size-six
     pure-port obstruction. The proof connecting the genuine rooted
     residual span to these identities is in the companion paper. -/
+
+@[expose] public section
 
 namespace RKResearch.Certified.DIRK12TwoPurePortCutCore
 

@@ -1,7 +1,11 @@
-import NativeOriginalWindow14
+module
 
-import BetaCloneBary
-import Mathlib.Tactic.LinearCombination
+public import NativeOriginalWindow14
+
+public import BetaCloneBary
+public import Mathlib.Tactic.LinearCombination
+
+@[expose] public section
 
 namespace ERKPhysical.BetaTables
 open ClockMesh NativeScalar HeadBasis Cards Polynomial Finset Donor

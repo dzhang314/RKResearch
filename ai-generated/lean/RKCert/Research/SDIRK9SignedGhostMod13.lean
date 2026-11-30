@@ -1,10 +1,14 @@
-import Lean
+module
+
+public import Lean
 
 /-! Exact auxiliary arithmetic for the open signed-ghost SDIRK9 chart.
     The mathematical chart reduction is separate. Each emitted matrix acts by
     multiplication in the 48-dimensional splitting algebra. The verifier
     checks that the stated candidate gives a right inverse of the unit
     coordinate, using ordinary kernel computation. -/
+
+@[expose] public section
 
 namespace RKResearch.SDIRK9SignedGhostMod13
 

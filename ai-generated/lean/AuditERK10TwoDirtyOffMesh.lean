@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ERK10TwoDirtyOffMesh
+module
+
+public import RKCert.ReviewedNative.ERK10TwoDirtyOffMesh
+
+@[expose] public section
 
 open RKResearch.Certified.ERK10TwoDirtyOffMesh
 #check @project_axis

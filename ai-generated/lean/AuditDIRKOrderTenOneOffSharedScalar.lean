@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderTenOneOffSharedScalar
+module
+
+public import RKCert.ReviewedNative.DIRKOrderTenOneOffSharedScalar
+
+@[expose] public section
 
 open RKResearch.Certified.Graded.OneOffSharedScalar
 

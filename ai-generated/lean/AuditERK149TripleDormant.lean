@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ERK149TripleDormant
+module
+
+public import RKCert.ReviewedNative.ERK149TripleDormant
+
+@[expose] public section
 
 open RKResearch.Certified.ERK149TripleDormant
 #check @early_defect_plane

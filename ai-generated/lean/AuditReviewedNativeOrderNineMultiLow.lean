@@ -1,5 +1,9 @@
-import RKCert.ReviewedNative.OrderNineMultiLow
-import RKCert.ReviewedNative.OrderNineMultiScalar
+module
+
+public import RKCert.ReviewedNative.OrderNineMultiLow
+public import RKCert.ReviewedNative.OrderNineMultiScalar
+
+@[expose] public section
 
 open RKResearch RKResearch.Certified.Graded
 open RKResearch.Certified.Graded.OneOff RKResearch.Certified.Graded.MultiOff

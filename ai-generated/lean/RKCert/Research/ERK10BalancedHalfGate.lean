@@ -1,6 +1,10 @@
-import Lean
+module
+
+public import Lean
 
 /-! Scalar contact exclusions for the two-half Lobatto branch. -/
+
+@[expose] public section
 namespace RKResearch.ERK10BalancedHalfGate
 open Lean.Grind
 variable {K : Type} [Field K]

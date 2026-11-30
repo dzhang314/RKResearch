@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightFiveZeroGraphFourOff
+module
+
+public import RKCert.Research.SDIRKEightFiveZeroGraphFourOff
+
+@[expose] public section
 open RKResearch.Certified.SDIRKEightFiveZeroGraphFourOff
 #check affine_divides_primitive_is_monomial
 #check quadratic_divides_primitive_is_monomial

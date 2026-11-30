@@ -1,6 +1,10 @@
-import Lean
+module
+
+public import Lean
 
 /-! Core coefficient checks for the conditional fixed-grid one-label branch. -/
+
+@[expose] public section
 namespace RKResearch.Certified.Graded.OrderTwelveFifteen.OneActiveGrid
 
 set_option maxRecDepth 30000

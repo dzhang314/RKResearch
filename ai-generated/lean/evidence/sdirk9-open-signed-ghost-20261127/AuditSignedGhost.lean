@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRK9SignedGhostMod13
+module
+
+public import RKCert.Research.SDIRK9SignedGhostMod13
+
+@[expose] public section
 open RKResearch.SDIRK9SignedGhostMod13
 #check unitGate0
 #check unitGate36

@@ -1,5 +1,9 @@
-import RKCert.Research.SDIRKSevenChristoffelCentered
-import RKCert.Research.SDIRKSevenChristoffelSecondF19
+module
+
+public import RKCert.Research.SDIRKSevenChristoffelCentered
+public import RKCert.Research.SDIRKSevenChristoffelSecondF19
+
+@[expose] public section
 
 open RKResearch.Certified.SDIRKSevenChristoffelCentered
 open RKResearch.Certified

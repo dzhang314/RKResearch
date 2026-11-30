@@ -1,5 +1,9 @@
 
-import CloneModePreamble
+module
+
+public import CloneModePreamble
+
+@[expose] public section
 namespace ERKPhysical.HeadBasis
 open ClockMesh NativeScalar FinalQuadratic ERKEndpoint ERKEndpoint.Reviewed
 open RKResearch Cards Polynomial Finset ERK11CloneLagrange NativeOrdinary

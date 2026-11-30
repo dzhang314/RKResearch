@@ -1,7 +1,11 @@
-import Lean
+module
+
+public import Lean
 
 /-! Closed prime-59 certificates for the three clock-pair seam.
 All elimination samples and local inverse rows are checked directly. -/
+
+@[expose] public section
 namespace RKResearch.ERK10ThreePairModularGate
 
 set_option maxRecDepth 100000

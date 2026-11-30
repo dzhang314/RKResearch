@@ -1,8 +1,12 @@
-import Mathlib.Tactic.NormNum
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Tactic.NormNum
+public import Mathlib.Tactic.Ring
 
 /-! Native, integer, denominator-free Bézout identities for the Gaussian rear.
 The preceding flag/chronology theorem determines which scalar gate applies. -/
+
+@[expose] public section
 namespace RKResearch.Certified.SDIRKEightFourZeroNativeRear
 
 def gauss {R : Type*} [CommRing R] (x : R) : R :=

@@ -1,7 +1,11 @@
-import Mathlib.Tactic.NormNum
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Tactic.NormNum
+public import Mathlib.Tactic.Ring
 
 /-! Integer native characteristic projection for the two-active-off-clock chart. -/
+
+@[expose] public section
 namespace RKResearch.Certified.SDIRKEightFourZeroNativeTwoLive
 
 def gapCubic {R : Type*} [CommRing R] (v : R) : R := 4*v^3-12*v^2+3*v+2

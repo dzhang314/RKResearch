@@ -1,7 +1,11 @@
-import EvenPhysical
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.Ring
-import Mathlib.Tactic.Linarith
+module
+
+public import EvenPhysical
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.Linarith
+
+@[expose] public section
 
 namespace ERK12Native.Physical
 open ERK12Native.Root

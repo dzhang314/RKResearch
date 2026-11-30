@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ERK149TwoPairChronology
+module
+
+public import RKCert.ReviewedNative.ERK149TwoPairChronology
+
+@[expose] public section
 
 open RKResearch.Certified.ERK149TwoPairChronology
 #check @complete_first_minor

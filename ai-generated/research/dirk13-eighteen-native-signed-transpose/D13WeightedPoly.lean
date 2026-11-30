@@ -1,6 +1,10 @@
-import D13ReverseLiteral
-import RKCert.ReviewedNative.DIRK13HermiteProbes
-import Mathlib.Tactic.FieldSimp
+module
+
+public import D13ReverseLiteral
+public import RKCert.ReviewedNative.DIRK13HermiteProbes
+public import Mathlib.Tactic.FieldSimp
+
+@[expose] public section
 
 namespace RKResearch.Certified.Graded.DIRK13Tail
 

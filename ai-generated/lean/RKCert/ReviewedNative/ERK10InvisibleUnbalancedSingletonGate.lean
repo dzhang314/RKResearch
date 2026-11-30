@@ -1,7 +1,11 @@
-import Lean
+module
+
+public import Lean
 
 /-! Arithmetic leaves for the nonzero-pooled sole invisible ghost
 with a nonconstant affine outgoing/reverse-defect relation. -/
+
+@[expose] public section
 namespace RKResearch.ERK10InvisibleUnbalancedSingletonGate
 open Lean.Grind
 set_option linter.unusedSectionVars false

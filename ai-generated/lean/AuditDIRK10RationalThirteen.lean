@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRK10RationalThirteen
+module
+
+public import RKCert.ReviewedNative.DIRK10RationalThirteen
+
+@[expose] public section
 
 open RKResearch.Certified.DIRK10RationalThirteen
 #check rational_diagonals

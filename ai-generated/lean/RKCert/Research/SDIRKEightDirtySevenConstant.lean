@@ -1,6 +1,10 @@
-import Mathlib.Tactic.Ring.Basic
+module
+
+public import Mathlib.Tactic.Ring.Basic
 
 /-! Scalar receipts for the constant graph exclusion at the seven-clock all-dirty floor. -/
+
+@[expose] public section
 namespace RKResearch.Certified.SDIRKEightDirtySevenConstant
 
 variable {R : Type*} [CommRing R]

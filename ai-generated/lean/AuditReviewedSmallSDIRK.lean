@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.SmallSDIRKRealAlgebraic
+module
+
+public import RKCert.ReviewedNative.SmallSDIRKRealAlgebraic
+
+@[expose] public section
 
 open RKResearch RKResearch.Certified
 

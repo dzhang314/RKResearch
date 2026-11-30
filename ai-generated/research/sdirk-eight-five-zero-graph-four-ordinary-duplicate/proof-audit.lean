@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightFiveZeroGraphFourOrdinaryDuplicate
+module
+
+public import RKCert.Research.SDIRKEightFiveZeroGraphFourOrdinaryDuplicate
+
+@[expose] public section
 open RKResearch.Certified.SDIRKEightFiveZeroGraphFourOrdinaryDuplicate
 #check singleton_pure_value_zero_of_cubic_moment
 #print axioms singleton_pure_value_zero_of_cubic_moment

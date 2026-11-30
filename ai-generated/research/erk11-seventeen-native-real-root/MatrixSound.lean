@@ -1,7 +1,13 @@
-import IntervalSound
-import Precondition
-import ShortTheorem
-import Mathlib.Algebra.BigOperators.Fin
+module
+
+public import IntervalSound
+public import Precondition
+public import ShortTheorem
+public import Mathlib.Algebra.BigOperators.Fin
+import all Init.Data.Array.Basic
+import all Init.Data.Array.Range
+
+@[expose] public section
 namespace ERKShort
 open Finset
 abbrev Coord := Fin 8 → ℝ

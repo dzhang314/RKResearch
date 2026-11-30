@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightSingletonFourthRank
+module
+
+public import RKCert.Research.SDIRKEightSingletonFourthRank
+
+@[expose] public section
 open RKCert.Research.SDIRKEightSingletonFourthRank
 #print axioms trace_after_front_fit
 #print axioms singleton_trace_elimination

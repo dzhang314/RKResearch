@@ -1,3 +1,7 @@
-import RKCert.Research.SDIRKEightDirtySevenQuadraticFinalBothD
+module
+
+public import RKCert.Research.SDIRKEightDirtySevenQuadraticFinalBothD
+
+@[expose] public section
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenQuadraticFinalBothD.even_nodal_linear_coefficient
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenQuadraticFinalBothD.forward_ratio_clear

@@ -1,3 +1,7 @@
+module
+
+@[expose] public section
+
 namespace RKResearch.Certified.ERK10FifteenPrimeGeometry
 
 /-! The five signed-pair seed equations, computed in arrays of

@@ -1,6 +1,10 @@
-import Lean
+module
+
+public import Lean
 
 /-! Three paid mixed moments exclude the all-live two-pair ERK10 crossover. -/
+
+@[expose] public section
 namespace RKResearch.ERK10CubicMeanCrossoverGate
 open Lean.Grind
 variable {K : Type} [Field K]

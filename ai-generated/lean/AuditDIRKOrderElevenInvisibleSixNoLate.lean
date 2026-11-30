@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderElevenInvisibleSixNoLate
+module
+
+public import RKCert.ReviewedNative.DIRKOrderElevenInvisibleSixNoLate
+
+@[expose] public section
 #check RKResearch.Certified.Graded.OrderElevenInvisibleSixNoLate.two_ghost_forward_impossible
 #check RKResearch.Certified.Graded.OrderElevenInvisibleSixNoLate.nodal_ratio_determinant
 #check RKResearch.Certified.Graded.OrderElevenInvisibleSixNoLate.no_three_ghosts_next_gap

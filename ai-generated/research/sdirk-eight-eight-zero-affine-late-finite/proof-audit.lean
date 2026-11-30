@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightEightZeroAffineLateFinite
+module
+
+public import RKCert.Research.SDIRKEightEightZeroAffineLateFinite
+
+@[expose] public section
 
 open RKResearch.Certified.SDIRKEightEightZeroAffineLateFinite
 

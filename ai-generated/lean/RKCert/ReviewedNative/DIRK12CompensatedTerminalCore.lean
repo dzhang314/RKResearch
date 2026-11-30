@@ -1,8 +1,10 @@
+module
+
 /-!
 Finite arithmetic for the compensated terminal obstruction at 17.
 The analytic transfer from a paid scalar/low reverse tableau uses the
 actual support and chronology argument in the companion proof.
--/
+-/@[expose] public section
 namespace RKResearch.Certified.DIRK12CompensatedTerminal
 set_option maxHeartbeats 0
 set_option maxRecDepth 4096

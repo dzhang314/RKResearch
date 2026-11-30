@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ERK17ReverseSupport
+module
+
+public import RKCert.ReviewedNative.ERK17ReverseSupport
+
+@[expose] public section
 
 open RKResearch RKResearch.Certified.Graded RKResearch.Certified.Graded.Reverse
 open RKResearch.Certified.ERK17 Module Polynomial

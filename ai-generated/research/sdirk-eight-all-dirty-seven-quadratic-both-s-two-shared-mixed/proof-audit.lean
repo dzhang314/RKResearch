@@ -1,3 +1,7 @@
-import RKCert.Research.SDIRKEightDirtySevenBothSingletonTwoSharedMixed
+module
+
+public import RKCert.Research.SDIRKEightDirtySevenBothSingletonTwoSharedMixed
+
+@[expose] public section
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenBothSingletonTwoSharedMixed.products_cancel
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenBothSingletonTwoSharedMixed.scaled_vieta_sum

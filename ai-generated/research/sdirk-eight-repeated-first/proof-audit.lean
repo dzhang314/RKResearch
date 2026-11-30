@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightRepeatedFirst
+module
+
+public import RKCert.Research.SDIRKEightRepeatedFirst
+
+@[expose] public section
 
 open RKResearch.Certified.SDIRKEightRepeatedFirst
 

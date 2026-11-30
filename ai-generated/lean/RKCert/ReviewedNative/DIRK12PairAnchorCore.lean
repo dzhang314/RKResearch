@@ -1,8 +1,12 @@
-import Init
+module
+
+public import Init
 
 /-! Core finite mask proof for six possible one-label optional collapses.
 A star is one extra-clock collision with its marked anchor. A parallel
 mask is a collision between two extra clocks. Every event uses three slots. -/
+
+@[expose] public section
 
 namespace RKResearch.Certified.DIRK12PairAnchorCore
 

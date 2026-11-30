@@ -1,7 +1,11 @@
-import Lean
+module
+
+public import Lean
 
 /-! Distinct-Lobatto mixed seam with the original origin masked
 by the cubic scalar factor X. -/
+
+@[expose] public section
 namespace RKResearch.ERK10TwoInvisibleDefectClocksGate
 open Lean.Grind
 set_option linter.unusedSectionVars false

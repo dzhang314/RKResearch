@@ -1,5 +1,7 @@
+module
+
 /-! A Lean-core exact coefficient replay of the integer first-ghost identity.
-This is independent of Mathlib and of the formal scalar ring adapter. -/
+This is independent of Mathlib and of the formal scalar ring adapter. -/@[expose] public section
 
 namespace RKCert.ReviewedNative.DIRKOrderElevenInvisibleSixSlopeMinusOneCoefficientReplay
 

@@ -1,7 +1,11 @@
-import Init
+module
+
+public import Init
 
 /-! Cleared scalar mirrors for the genuine cubic-star sixth pad.
 These do not assume the actual sixth amplitude or numerator is nonzero. -/
+
+@[expose] public section
 namespace RKCert.Portable.SDIRK8StarCubicFullPairCleared
 
 theorem actualSixthPadCancellationCleared

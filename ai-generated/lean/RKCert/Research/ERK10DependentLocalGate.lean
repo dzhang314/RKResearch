@@ -1,6 +1,10 @@
-import Lean
+module
+
+public import Lean
 
 /-! Local arithmetic of the one-clock explicit order-ten chart. -/
+
+@[expose] public section
 namespace RKResearch.ERK10DependentLocalGate
 open Lean.Grind
 variable {K : Type} [Field K]

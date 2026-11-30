@@ -1,9 +1,13 @@
-import Mathlib.Tactic.Ring.Basic
+module
+
+public import Mathlib.Tactic.Ring.Basic
 
 /-!
 Gap-free reflected star moments and a division-free quadratic-root
 projection. No rooted tableau or coefficient-field lift is claimed here.
 -/
+
+@[expose] public section
 
 namespace RKResearch.Certified.SDIRKEightSevenZeroSilentDoubleFinal
 

@@ -1,4 +1,6 @@
-/-! Division-free first-ghost Möbius transform. -/
+module
+
+/-! Division-free first-ghost Möbius transform. -/@[expose] public section
 namespace RKResearch.DIRK11WeightedFirstSeparable
 open Lean.Grind
 variable {R : Type} [CommRing R]

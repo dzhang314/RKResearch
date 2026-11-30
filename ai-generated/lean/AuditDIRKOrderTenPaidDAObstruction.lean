@@ -1,5 +1,9 @@
-import RKCert.ReviewedNative.DIRKOrderTenPaidDAObstructionScalar
-import RKCert.ReviewedNative.DIRKOrderTenPaidDAField
+module
+
+public import RKCert.ReviewedNative.DIRKOrderTenPaidDAObstructionScalar
+public import RKCert.ReviewedNative.DIRKOrderTenPaidDAField
+
+@[expose] public section
 
 open RKResearch.Certified.Graded.PaidDAObstructionScalar
 open RKResearch.Certified.Graded.PaidDAField

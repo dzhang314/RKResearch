@@ -1,7 +1,11 @@
-import Lean
+module
+
+public import Lean
 
 /-! Core exact arithmetic for the four-noncancelling cubic fibers on the
 15-stage C(2), f₅ = 3 DIRK12 equality face. -/
+
+@[expose] public section
 
 namespace RKResearch.Certified.Graded.OrderTwelveFifteen.FourDirtyArithmetic
 

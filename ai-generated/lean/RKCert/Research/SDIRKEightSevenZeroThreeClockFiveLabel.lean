@@ -1,9 +1,13 @@
-import Mathlib.Tactic.Ring.Basic
+module
+
+public import Mathlib.Tactic.Ring.Basic
 
 /-!
 Scalar determinantal receipts for the three-off-clock, five-zero-label
 SDIRK8 projection. Neither theorem assumes or proves rooted order.
 -/
+
+@[expose] public section
 
 namespace RKResearch.Certified.SDIRKEightSevenZeroThreeClockFiveLabel
 

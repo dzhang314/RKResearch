@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightEightZeroLowLabels
+module
+
+public import RKCert.Research.SDIRKEightEightZeroLowLabels
+
+@[expose] public section
 
 open RKResearch.Certified.SDIRKEightEightZeroLowLabels
 

@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightFourZeroGaussianRear
+module
+
+public import RKCert.Research.SDIRKEightFourZeroGaussianRear
+
+@[expose] public section
 open RKResearch.Certified.SDIRKEightFourZeroGaussianRear
 
 #check silent_eighth_cubic

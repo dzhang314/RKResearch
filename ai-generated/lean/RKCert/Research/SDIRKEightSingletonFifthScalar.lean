@@ -1,7 +1,11 @@
-import Mathlib.Tactic.Ring.Basic
-import Mathlib.Tactic.LinearCombination
+module
+
+public import Mathlib.Tactic.Ring.Basic
+public import Mathlib.Tactic.LinearCombination
 
 /-! Scalar certificates for four-row rank and actual opposite-D fifth reductions. -/
+
+@[expose] public section
 namespace RKCert.Research.SDIRKEightSingletonFifthScalar
 
 theorem fourth_cubic_numerator {R : Type*} [CommRing R] (u w : R) :

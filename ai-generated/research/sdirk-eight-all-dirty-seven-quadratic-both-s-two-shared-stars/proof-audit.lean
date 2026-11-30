@@ -1,3 +1,7 @@
-import RKCert.Research.SDIRKEightDirtySevenBothSingletonTwoSharedStars
+module
+
+public import RKCert.Research.SDIRKEightDirtySevenBothSingletonTwoSharedStars
+
+@[expose] public section
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenBothSingletonTwoSharedStars.symmetric_quadratic_linear_zero
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenBothSingletonTwoSharedStars.symmetric_vieta_quartic

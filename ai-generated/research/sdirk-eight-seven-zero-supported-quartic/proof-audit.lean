@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightSevenZeroSupportedQuartic
+module
+
+public import RKCert.Research.SDIRKEightSevenZeroSupportedQuartic
+
+@[expose] public section
 
 open RKResearch.Certified.SDIRKEightSevenZeroSupportedQuartic
 

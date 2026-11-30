@@ -1,4 +1,8 @@
-import ProofEven12
+module
+
+public import ProofEven12
+
+@[expose] public section
 
 open RKResearch
 

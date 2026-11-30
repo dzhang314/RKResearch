@@ -1,7 +1,11 @@
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Tactic.Ring
 
 /-! Guarded scalar ingredients for the genuine mixed quintic, quadratic
 reverse numerator, actual silent-eighth, lost-tail-pivot chart. -/
+
+@[expose] public section
 namespace RKCert.ReviewedNative.SDIRK8QuadraticReverseMixedQuinticTailLossScalar
 
 variable {R : Type*} [CommRing R]

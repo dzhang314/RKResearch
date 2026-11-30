@@ -1,4 +1,8 @@
-import RKCert.Research.ERK11FourCarrierTapGate
+module
+
+public import RKCert.Research.ERK11FourCarrierTapGate
+
+@[expose] public section
 #check RKResearch.ERK11FourCarrierTapGate.uniqueFivePath
 #print axioms RKResearch.ERK11FourCarrierTapGate.uniqueFivePath
 #check RKResearch.ERK11FourCarrierTapGate.plateauNonzero

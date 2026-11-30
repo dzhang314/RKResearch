@@ -1,6 +1,10 @@
-import Lean
+module
+
+public import Lean
 
 /-! Exact finite-grade lower-triangular change of stage coordinates. -/
+
+@[expose] public section
 namespace RKResearch.ERK10ReviveGhostGate
 open Lean.Grind
 set_option linter.unusedSectionVars false

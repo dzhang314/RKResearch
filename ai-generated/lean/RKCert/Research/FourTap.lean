@@ -1,4 +1,6 @@
-import Lean
+module
+
+public import Lean
 
 /-!
 # The five-coordinate, four-word penultimate ERK obstruction
@@ -9,6 +11,8 @@ commutative field API.  No positivity or characteristic-zero hypothesis is used.
 cyclic five-coordinate chart. `noTop` treats the noncyclic physical case.
 The paper note supplies the link to weighted rooted order and the stage count.
 -/
+
+@[expose] public section
 namespace RKResearch.FourTap
 open Lean.Grind
 variable {K : Type} [Field K]

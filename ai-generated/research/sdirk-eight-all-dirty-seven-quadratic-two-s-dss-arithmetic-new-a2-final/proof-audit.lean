@@ -1,3 +1,7 @@
-import RKCert.Research.SDIRKEightDirtySevenQuadraticTwoSDssArithmeticA2Final
+module
+
+public import RKCert.Research.SDIRKEightDirtySevenQuadraticTwoSDssArithmeticA2Final
+
+@[expose] public section
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenQuadraticTwoSDssArithmeticA2Final.primitive_step_common_root
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenQuadraticTwoSDssArithmeticA2Final.remove_actual_nonzero_guard

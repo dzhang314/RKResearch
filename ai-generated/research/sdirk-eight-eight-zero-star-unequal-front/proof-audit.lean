@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightEightZeroStarUnequalFront
+module
+
+public import RKCert.Research.SDIRKEightEightZeroStarUnequalFront
+
+@[expose] public section
 
 open RKResearch.Certified.SDIRKEightEightZeroStarUnequalFront
 

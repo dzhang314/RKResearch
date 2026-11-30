@@ -1,4 +1,6 @@
-import Lean
+module
+
+public import Lean
 
 /-!
 Arithmetic for the dormant-middle mask in the ordered four-carrier ERK11
@@ -6,6 +8,8 @@ chart. The reproducing Gram and affine clock conditions are checked below.
 The degree-preserving characteristic-13 resultant certificate computes both
 Bézout determinants from their integer inputs; it is kernel-replayed.
 -/
+
+@[expose] public section
 namespace RKResearch.ERK11TerminalMaskGate
 
 def inverseRows : List (List Int) :=

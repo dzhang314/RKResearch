@@ -1,9 +1,13 @@
 
-import BetaWeightedClones
-import NativeOriginalWindow14
-import BetaSecondaryEta
-import BetaEtaGuards
-import Mathlib.Tactic.LinearCombination
+module
+
+public import BetaWeightedClones
+public import NativeOriginalWindow14
+public import BetaSecondaryEta
+public import BetaEtaGuards
+public import Mathlib.Tactic.LinearCombination
+
+@[expose] public section
 
 namespace ERKPhysical.BetaTables
 open ClockMesh NativeScalar HeadBasis Cards Donor Finset ERKEndpoint

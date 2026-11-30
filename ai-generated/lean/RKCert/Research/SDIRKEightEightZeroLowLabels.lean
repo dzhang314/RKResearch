@@ -1,9 +1,13 @@
-import Mathlib.Tactic.Ring.Basic
+module
+
+public import Mathlib.Tactic.Ring.Basic
 
 /-!
 Paid scalar arithmetic for the exactly-eight-zero low-label exclusion.
 The actual rooted flags and chronology remain separate from this module.
 -/
+
+@[expose] public section
 
 namespace RKResearch.Certified.SDIRKEightEightZeroLowLabels
 

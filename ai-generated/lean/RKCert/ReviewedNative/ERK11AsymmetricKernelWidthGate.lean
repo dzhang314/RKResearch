@@ -1,5 +1,7 @@
+module
+
 /-! Scalar kernel compatibility for the two actual repeated-exclusive
-contacts. The geometric mixed Gram hypotheses are separate. -/
+contacts. The geometric mixed Gram hypotheses are separate. -/@[expose] public section
 namespace RKResearch.ERK11AsymmetricKernelWidthGate
 
 open Lean.Grind

@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRK10RationalPortfolioFinite
+module
+
+public import RKCert.ReviewedNative.DIRK10RationalPortfolioFinite
+
+@[expose] public section
 
 open RKResearch.Certified.DIRK10RationalPortfolio
 #check @RKResearch.Certified.DIRK10RationalTwelveAlternateFlagReplay.exists_exact_of_unit

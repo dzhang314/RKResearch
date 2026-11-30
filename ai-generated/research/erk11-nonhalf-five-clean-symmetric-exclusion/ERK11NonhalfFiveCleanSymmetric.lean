@@ -1,4 +1,6 @@
-/-! Denominator-free scalar gates used by the symmetric exclusion. -/
+module
+
+/-! Denominator-free scalar gates used by the symmetric exclusion. -/@[expose] public section
 namespace RKResearch.ERK11NonhalfFiveCleanSymmetric
 open Lean.Grind
 

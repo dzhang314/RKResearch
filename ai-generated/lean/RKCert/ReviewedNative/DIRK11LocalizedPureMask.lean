@@ -1,4 +1,6 @@
-/-! Cleared local-mask bridges for the pointwise-zero DIRK11 one-dirty chart. -/
+module
+
+/-! Cleared local-mask bridges for the pointwise-zero DIRK11 one-dirty chart. -/@[expose] public section
 namespace RKResearch.DIRK11LocalizedPureMask
 open Lean.Grind
 variable {R : Type} [CommRing R]

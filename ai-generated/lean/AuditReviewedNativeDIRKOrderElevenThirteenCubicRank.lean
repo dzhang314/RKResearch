@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderElevenThirteenCubicRank
+module
+
+public import RKCert.ReviewedNative.DIRKOrderElevenThirteenCubicRank
+
+@[expose] public section
 
 open RKResearch RKResearch.Certified.Graded RKResearch.Certified.Graded.OrderElevenThirteen
 open scoped Matrix

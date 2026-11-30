@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.SDIRKNineExactSeven
+module
+
+public import RKCert.ReviewedNative.SDIRKNineExactSeven
+
+@[expose] public section
 
 open RKResearch RKResearch.Certified.SDIRKNineReplay
 

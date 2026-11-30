@@ -1,7 +1,11 @@
-import Init
+module
+
+public import Init
 
 /-! The rational all-live survivor's third nonterminal reverse row.
 The exhaustive S-unit and rooted-profile arguments are separate. -/
+
+@[expose] public section
 namespace RKCert.ReviewedNative.DIRK12UnitSeparatedLiveGate
 
 /-- The first two live survivors already fail at their second nonterminal

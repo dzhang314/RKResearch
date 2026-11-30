@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ERK17OrderedTwoGates
+module
+
+public import RKCert.ReviewedNative.ERK17OrderedTwoGates
+
+@[expose] public section
 
 open RKResearch Polynomial RKResearch.Certified.ERK17
 open RKCert.ReviewedNative.ERK17.Scalar

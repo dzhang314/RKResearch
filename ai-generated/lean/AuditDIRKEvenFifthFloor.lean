@@ -1,4 +1,8 @@
-import RKCert.DirkEvenFifthFloor
+module
+
+public import RKCert.DirkEvenFifthFloor
+
+@[expose] public section
 #print axioms RKCert.OneEscape.largest_invariant
 #print axioms RKCert.OneEscape.terminal_quotient_growth
 #print axioms RKCert.Paired.Terminal.even_core_three

@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRK10PrimeCRT
+module
+
+public import RKCert.ReviewedNative.DIRK10PrimeCRT
+
+@[expose] public section
 
 open RKResearch.Certified.DIRK10PrimeCRT
 #check paid

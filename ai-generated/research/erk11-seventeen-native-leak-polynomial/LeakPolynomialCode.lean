@@ -1,5 +1,9 @@
-import SquarePolynomialCode
-import ClockMeshCode
+module
+
+public import SquarePolynomialCode
+public import ClockMeshCode
+
+@[expose] public section
 
 namespace ERKPhysical.Leak
 open Cards ClockMesh FinalQuadratic

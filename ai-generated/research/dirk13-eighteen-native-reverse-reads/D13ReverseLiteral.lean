@@ -1,5 +1,9 @@
-import D13TailReads
-import RKCert.ReviewedNative.DIRK13HermiteReversePrefix
+module
+
+public import D13TailReads
+public import RKCert.ReviewedNative.DIRK13HermiteReversePrefix
+
+@[expose] public section
 
 namespace RKResearch.Certified.Graded.DIRK13Tail
 

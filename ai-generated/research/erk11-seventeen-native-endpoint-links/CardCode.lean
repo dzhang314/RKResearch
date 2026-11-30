@@ -1,4 +1,8 @@
-import RefCore
+module
+
+public import RefCore
+
+@[expose] public section
 namespace ERKPhysical
 namespace Cards
 def second (o : Arithmetic α) (x z : α) : List α→List α

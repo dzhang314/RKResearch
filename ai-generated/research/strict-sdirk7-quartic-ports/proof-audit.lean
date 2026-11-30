@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKSevenQuarticPort
+module
+
+public import RKCert.Research.SDIRKSevenQuarticPort
+
+@[expose] public section
 
 open RKResearch.Certified.SDIRKSevenQuarticPort
 

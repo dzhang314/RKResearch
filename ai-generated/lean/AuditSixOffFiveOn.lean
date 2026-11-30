@@ -1,4 +1,8 @@
-import RKCert.OrderNineSixOffFiveOn
+module
+
+public import RKCert.OrderNineSixOffFiveOn
+
+@[expose] public section
 
 #print axioms RKCert.FixedFactor.off_interpolation_pair
 #print axioms RKCert.FixedFactor.pairBase_injective

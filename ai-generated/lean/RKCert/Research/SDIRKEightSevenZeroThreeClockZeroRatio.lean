@@ -1,9 +1,13 @@
-import Mathlib.Tactic.Ring.Basic
+module
+
+public import Mathlib.Tactic.Ring.Basic
 
 /-!
 Clear the actual terminal duplicate correction and verify the zero-ratio
 first-clock cubic comparison. These are not rooted tableau theorems.
 -/
+
+@[expose] public section
 
 namespace RKResearch.Certified.SDIRKEightSevenZeroThreeClockZeroRatio
 

@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.TwoWeightOrderedSigns
+module
+
+public import RKCert.ReviewedNative.TwoWeightOrderedSigns
+
+@[expose] public section
 #print axioms RKCert.ReviewedNative.FiniteOrderedSigns.exists_nonzero_grid_sample
 #print axioms RKCert.ReviewedNative.FiniteOrderedSigns.integral_pos_of_grid_samples
 #print axioms RKCert.ReviewedNative.FiniteOrderedSigns.two_le_signVariations_of_ordered_sums

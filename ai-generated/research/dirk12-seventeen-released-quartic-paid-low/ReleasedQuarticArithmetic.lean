@@ -1,8 +1,12 @@
-import Init
+module
+
+public import Init
 
 /-! Fixed arithmetic gates for the seventeen-stage released-quartic near-candidate.
 The identities of the two failed rooted trees with the indicated numerators
 are replayed from the physical matrix, independently of this file. -/
+
+@[expose] public section
 namespace RKCert.ReviewedNative.DIRK12ReleasedQuarticArithmetic
 
 def factorial12 : Nat := 479001600

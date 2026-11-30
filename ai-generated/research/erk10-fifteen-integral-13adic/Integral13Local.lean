@@ -1,6 +1,10 @@
-import Init
+module
+
+public import Init
 
 /-! Finite cancellation and Hensel-seed arithmetic for the rational tower. -/
+
+@[expose] public section
 
 namespace ERK10ThirteenAdicLocal
 

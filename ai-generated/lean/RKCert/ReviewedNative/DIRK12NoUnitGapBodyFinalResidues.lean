@@ -1,7 +1,11 @@
-import Init
+module
+
+public import Init
 
 /-! Final three scalar body residue shapes: no nonzero scale leaves
 both exact weighted nodal moments in characteristic 29. -/
+
+@[expose] public section
 namespace RKResearch.Certified.DIRK12NoUnitGapBodyFinalResidues
 
 set_option maxRecDepth 15000

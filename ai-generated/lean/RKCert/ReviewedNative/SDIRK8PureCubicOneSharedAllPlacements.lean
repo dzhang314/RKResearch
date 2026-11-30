@@ -1,5 +1,9 @@
-import Init
+module
+
+public import Init
 /-! Complete CRT of all true terminal multiplicative norms at each genuine single-shared head family. -/
+
+@[expose] public section
 namespace RKCert.Portable.SDIRK8PureCubicOneSharedAllPlacements
 set_option maxRecDepth 100000
 set_option maxHeartbeats 20000000

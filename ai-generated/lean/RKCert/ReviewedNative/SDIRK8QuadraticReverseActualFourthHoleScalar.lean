@@ -1,9 +1,13 @@
-import Mathlib.Tactic.Ring
-import Mathlib.Algebra.BigOperators.Ring.Finset
+module
+
+public import Mathlib.Tactic.Ring
+public import Mathlib.Algebra.BigOperators.Ring.Finset
 
 /-! At a genuine ordinary fourth hole the canceled mixed profile still
 has a nonzero weighted discrepancy. These steps are independent of
 ordering and numerical root isolations. -/
+
+@[expose] public section
 namespace RKCert.ReviewedNative.SDIRK8QuadraticReverseActualFourthHoleScalar
 
 open scoped BigOperators

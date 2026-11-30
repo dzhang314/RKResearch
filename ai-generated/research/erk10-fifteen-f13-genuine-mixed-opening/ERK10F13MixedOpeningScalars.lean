@@ -1,7 +1,11 @@
-import Init
+module
+
+public import Init
 
 /-! Residues for the genuine one-direction mixed ERK10 high opening chart.
 The physical rank and bridge from RK order are separate mathematical statements. -/
+
+@[expose] public section
 namespace RKCert.ERK10F13MixedOpeningScalars
 
 set_option maxHeartbeats 0

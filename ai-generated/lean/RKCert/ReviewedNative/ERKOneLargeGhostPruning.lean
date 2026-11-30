@@ -1,8 +1,12 @@
-import RKCert.ReviewedNative.ERKLateDuplicatePruning
+module
+
+public import RKCert.ReviewedNative.ERKLateDuplicatePruning
 
 /-! One-large-factor late ghost deletion. Extension and pointwise multiplication
 are the genuine rooted-word operations of the original pruning module.
 The guard tests original one-slot contexts on the physical A-column. -/
+
+@[expose] public section
 namespace RKResearch.ERKLateDuplicatePruning
 
 universe u

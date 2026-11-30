@@ -1,8 +1,12 @@
-import D13TailBinding
-import D13TapSolve
-import RKCert.ReviewedNative.GradedColumns
-import Mathlib.Tactic.FinCases
-import Mathlib.Tactic.LinearCombination
+module
+
+public import D13TailBinding
+public import D13TapSolve
+public import RKCert.ReviewedNative.GradedColumns
+public import Mathlib.Tactic.FinCases
+public import Mathlib.Tactic.LinearCombination
+
+@[expose] public section
 
 namespace RKResearch.Certified.Graded.DIRK13Tail
 

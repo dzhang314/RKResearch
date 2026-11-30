@@ -1,8 +1,12 @@
-import Lean
+module
+
+public import Lean
 
 /-! Portable modular determinant replay on the explicit fixed-grid matrices.
 The generating scripts independently derive these matrices from the monomial
 primitive and companion formulas documented beside the certificates. -/
+
+@[expose] public section
 
 namespace RKResearch.Certified.Graded.OrderTwelveFifteen.SingletonUnitCore
 

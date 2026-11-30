@@ -1,4 +1,8 @@
-import DecoderSemantics
+module
+
+public import DecoderSemantics
+
+@[expose] public section
 
 namespace ERKPhysical.ClockMesh
 open Cards Finset ERK11ClockDecoder

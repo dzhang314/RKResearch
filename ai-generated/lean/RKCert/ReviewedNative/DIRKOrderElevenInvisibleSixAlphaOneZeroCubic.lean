@@ -1,8 +1,12 @@
-import Mathlib.Tactic.Ring
-import Mathlib.Tactic.LinearCombination
+module
+
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.LinearCombination
 
 /-! Scalar receipts for the two paid alpha-one zero-multiplier crossings.
 The rooted ingress and finite profile exclusions are provided separately. -/
+
+@[expose] public section
 namespace RKCert.ReviewedNative.DIRKOrderElevenInvisibleSixAlphaOneZeroCubic
 
 variable {K : Type*} [CommRing K]

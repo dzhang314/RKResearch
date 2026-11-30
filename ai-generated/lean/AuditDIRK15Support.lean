@@ -1,4 +1,8 @@
-import RKCert.Dirk15Support
+module
+
+public import RKCert.Dirk15Support
+
+@[expose] public section
 #print axioms RKCert.Paired.marked_strict
 #print axioms RKCert.Paired.marked_mul_tree
 #print axioms RKCert.Paired.order_on_lower_prefix

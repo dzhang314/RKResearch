@@ -1,4 +1,8 @@
-import RKCert.LobattoPaidTails
+module
+
+public import RKCert.LobattoPaidTails
+
+@[expose] public section
 open RKCert.Paired.Terminal
 #print axioms tailMoment_mul
 #print axioms two_endpoint_moment_detect

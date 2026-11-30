@@ -1,4 +1,8 @@
-import RKCert.ERKLowFourOff
+module
+
+public import RKCert.ERKLowFourOff
+
+@[expose] public section
 
 #print axioms RKCert.Paired.prefix_order_of_suffix_zero
 #print axioms RKCert.Paired.last_weight_of_uniform_equality

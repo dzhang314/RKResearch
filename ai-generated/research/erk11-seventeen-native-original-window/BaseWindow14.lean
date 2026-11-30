@@ -1,4 +1,8 @@
-import Staircase
+module
+
+public import Staircase
+
+@[expose] public section
 
 namespace ERKEndpoint
 open Lean.Grind

@@ -1,6 +1,8 @@
-import Mathlib.LinearAlgebra.Vandermonde
-import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.LinearAlgebra.Vandermonde
+public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
+public import Mathlib.Tactic.Ring
 
 /-!
 Weighted, masked moment matrices. The determinant identities do not assume
@@ -8,6 +10,8 @@ positive weights or an ordered field. Over a commutative ring they give a unit
 matrix determinant when the masked weights and the individual differences are
 units.
 -/
+
+@[expose] public section
 
 open Matrix
 

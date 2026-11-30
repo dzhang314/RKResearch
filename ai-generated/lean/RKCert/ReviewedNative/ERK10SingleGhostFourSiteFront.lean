@@ -1,7 +1,11 @@
-import Init
+module
+
+public import Init
 
 /-! Algebraic gates at two nested divided-difference fronts. No pole model
 or root separability is used. Strictness and moment calibration are separate. -/
+
+@[expose] public section
 namespace RKResearch.ERK10SingleGhostFourSiteFront
 open Lean.Grind
 set_option linter.unusedSectionVars false

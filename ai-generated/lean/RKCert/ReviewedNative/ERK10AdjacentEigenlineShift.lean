@@ -1,7 +1,11 @@
-import Init
+module
+
+public import Init
 
 /-! The chronological row subtraction and the surviving scalar output profile.
 No unproved tableau ranks are encoded here. -/
+
+@[expose] public section
 namespace RKResearch.ERK10AdjacentEigenlineShift
 open Lean.Grind
 set_option linter.unusedSectionVars false

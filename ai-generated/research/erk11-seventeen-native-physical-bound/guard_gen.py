@@ -1,6 +1,11 @@
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "tools"))
+from generated_lean import write_generated
+
 from physical_interval import *
 W=100;P=DIR/'guard-source';P.mkdir(exist_ok=True)
-def put(n,t):(P/(n+'.lean')).write_text('\n'.join(t)+'\n')
+def put(n,t):write_generated((P/(n+'.lean')), '\n'.join(t)+'\n')
 for start in range(0,N,W):
  z=start//W
  out=['import ShortKernelBase','namespace ERKPhysical',f'def datum{z} : Nat → ERKShort.Box']

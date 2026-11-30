@@ -1,8 +1,12 @@
-import Mathlib.Tactic.Ring
-import Mathlib.Tactic.LinearCombination
+module
+
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.LinearCombination
 
 /-! Native scalar transfer for the true early reverse ghost. The rooted
 spaces and chronology that supply the hypotheses are separate. -/
+
+@[expose] public section
 namespace RKCert.ReviewedNative.DIRKOrderElevenInvisibleSixEarlyGhost
 
 variable {K : Type*} [CommRing K]

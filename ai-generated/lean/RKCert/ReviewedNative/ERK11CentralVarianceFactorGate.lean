@@ -1,5 +1,7 @@
+module
+
 /-! Scalar arithmetic for central repeated-pair primitive normalization
-and the zero-variance width fiber. The paid model transfer is separate. -/
+and the zero-variance width fiber. The paid model transfer is separate. -/@[expose] public section
 namespace RKResearch.ERK11CentralVarianceFactorGate
 
 open Lean.Grind

@@ -1,6 +1,10 @@
-import RKCert.ERKOrderNineFiveRankNine
-import RKCert.ERKOrderNineFixedRadauCharZero
-import RKCert.ERKLowAdjoint
+module
+
+public import RKCert.ERKOrderNineFiveRankNine
+public import RKCert.ERKOrderNineFixedRadauCharZero
+public import RKCert.ERKLowAdjoint
+
+@[expose] public section
 
 #print axioms RKCert.Paired.order9_nodal_radau
 #print axioms RKCert.Paired.radau_ratio_three_fourths

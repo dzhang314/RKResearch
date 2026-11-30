@@ -1,4 +1,6 @@
-/-! Cleared scalar guards for the weighted-first K3 later fifth-clock alias. -/
+module
+
+/-! Cleared scalar guards for the weighted-first K3 later fifth-clock alias. -/@[expose] public section
 namespace RKResearch.DIRK11WeightedFirstK3FifthContact
 open Lean.Grind
 variable {R : Type} [CommRing R]

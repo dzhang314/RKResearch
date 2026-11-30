@@ -1,3 +1,7 @@
+module
+
+@[expose] public section
+
 namespace RKResearch.Certified.ERK10ThreeWitnessDensity
 
 /-- Count signed permutations on n labels with no usable orbit, peeling

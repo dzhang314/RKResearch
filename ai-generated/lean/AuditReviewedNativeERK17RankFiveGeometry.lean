@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ERK17LocalFiveSaturation
+module
+
+public import RKCert.ReviewedNative.ERK17LocalFiveSaturation
+
+@[expose] public section
 
 open RKResearch Module
 open RKResearch.Certified.Graded RKResearch.Certified.Graded.Reverse

@@ -1,4 +1,6 @@
-import Lean
+module
+
+public import Lean
 
 /-!
 # Exact integer polynomial gates for weighted order-nine high-off charts
@@ -8,6 +10,8 @@ reduction, then transfers them to any field with the indicated nonzero
 constants. The accompanying note identifies the rooted order and rank
 premises supplying these scalar equations.
 -/
+
+@[expose] public section
 namespace RKResearch.HighOffGate
 open Lean.Grind
 attribute [local instance] Ring.intCast

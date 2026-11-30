@@ -1,6 +1,10 @@
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Tactic.Ring
 
 /-! Exact scalar and integer receipts for the four-ordinary-site pure branch. -/
+
+@[expose] public section
 namespace RKResearch.Certified.SDIRKEightFiveZeroPureFourOrdinary
 
 def firstZeroCubic {R : Type*} [CommRing R] (u : R) : R :=

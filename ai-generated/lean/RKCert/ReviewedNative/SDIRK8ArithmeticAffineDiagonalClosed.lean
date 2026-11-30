@@ -1,5 +1,9 @@
-import Init
+module
+
+public import Init
 /-! Arithmetic affine diagonal: legal common-root sieve and exact real isolators. -/
+
+@[expose] public section
 namespace RKCert.Portable.SDIRK8ArithmeticAffineDiagonalClosed
 set_option maxRecDepth 100000
 set_option maxHeartbeats 20000000

@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRK12Q36RealScalar
+module
+
+public import RKCert.ReviewedNative.DIRK12Q36RealScalar
+
+@[expose] public section
 
 open RKResearch.Certified
 open RKResearch.Certified.DIRK12Q36Moments

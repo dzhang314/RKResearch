@@ -1,5 +1,9 @@
-import HighLeakReal
-import PrefixRankProfile
+module
+
+public import HighLeakReal
+public import PrefixRankProfile
+
+@[expose] public section
 
 namespace ERKPhysical.ClockMesh
 open ERKPhysical.PrefixRank Cards ERKEndpoint ERKEndpoint.Reviewed Finset RKResearch

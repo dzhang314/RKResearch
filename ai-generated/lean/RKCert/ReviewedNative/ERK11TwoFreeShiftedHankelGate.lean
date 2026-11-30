@@ -1,5 +1,7 @@
+module
+
 /-! Scalar Hankel identities for the genuine same-free-pair clock atlas.
-The actual moment and mixed tableau transfer are separate. -/
+The actual moment and mixed tableau transfer are separate. -/@[expose] public section
 namespace RKResearch.ERK11TwoFreeShiftedHankelGate
 
 open Lean.Grind

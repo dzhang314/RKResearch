@@ -1,3 +1,7 @@
-import RKCert.Research.SDIRKEightDirtySevenQuadraticSharedOneExtraD
+module
+
+public import RKCert.Research.SDIRKEightDirtySevenQuadraticSharedOneExtraD
+
+@[expose] public section
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenQuadraticSharedOneExtraD.star_reflected_level
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenQuadraticSharedOneExtraD.even_shared_product_difference

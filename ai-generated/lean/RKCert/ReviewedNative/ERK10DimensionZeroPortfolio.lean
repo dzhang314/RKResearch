@@ -1,8 +1,12 @@
-import RKCert.ReviewedNative.ERK10MirrorPortfolio
-import Mathlib.RingTheory.KrullDimension.Zero
-import Mathlib.RingTheory.Idempotents
-import Mathlib.Tactic.Ring
-import Mathlib.Tactic.LinearCombination
+module
+
+public import RKCert.ReviewedNative.ERK10MirrorPortfolio
+public import Mathlib.RingTheory.KrullDimension.Zero
+public import Mathlib.RingTheory.Idempotents
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.LinearCombination
+
+@[expose] public section
 
 namespace RKResearch.Certified
 

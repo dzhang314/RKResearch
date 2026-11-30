@@ -1,4 +1,8 @@
-import CloneLiftSums
+module
+
+public import CloneLiftSums
+
+@[expose] public section
 
 namespace ERKPhysical.ClockMesh
 open Cards Finset Polynomial ERK11CloneLagrange

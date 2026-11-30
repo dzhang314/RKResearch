@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightSharedDScalar
+module
+
+public import RKCert.Research.SDIRKEightSharedDScalar
+
+@[expose] public section
 open RKCert.Research.SDIRKEightSharedDScalar
 #print axioms shared_endpoint_product
 #print axioms shared_scaled_head_read

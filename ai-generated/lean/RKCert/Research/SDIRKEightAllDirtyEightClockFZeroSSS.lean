@@ -1,6 +1,10 @@
-import Mathlib.Tactic.Ring.Basic
+module
+
+public import Mathlib.Tactic.Ring.Basic
 
 /-! Scalar identities for the literal all-singleton opening in the eight-clock F=0 chart. -/
+
+@[expose] public section
 namespace RKCert.Research.SDIRKEightAllDirtyEightClockFZeroSSS
 
 theorem affine_pair_elimination {R : Type*} [CommRing R]

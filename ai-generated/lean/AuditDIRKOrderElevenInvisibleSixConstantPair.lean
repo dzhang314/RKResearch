@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderElevenInvisibleSixConstantPair
+module
+
+public import RKCert.ReviewedNative.DIRKOrderElevenInvisibleSixConstantPair
+
+@[expose] public section
 #check RKResearch.Certified.Graded.OrderElevenInvisibleSixConstantPair.affine_head_shift
 #check RKResearch.Certified.Graded.OrderElevenInvisibleSixConstantPair.recurrence_at_pencil
 #check RKResearch.Certified.Graded.OrderElevenInvisibleSixConstantPair.pair_jacobi_identity

@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKSevenChristoffelScalar
+module
+
+public import RKCert.Research.SDIRKSevenChristoffelScalar
+
+@[expose] public section
 
 open RKResearch.Certified.SDIRKSevenChristoffelScalar
 

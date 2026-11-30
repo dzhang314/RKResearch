@@ -1,5 +1,9 @@
 
-import BetaPhysicalPay
+module
+
+public import BetaPhysicalPay
+
+@[expose] public section
 
 namespace ERKPhysical.BetaTables
 open ClockMesh NativeScalar FinalQuadratic HeadBasis Donor Cards Polynomial Finset

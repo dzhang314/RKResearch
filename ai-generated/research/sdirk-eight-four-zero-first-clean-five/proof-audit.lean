@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightFourZeroFirstCleanFive
+module
+
+public import RKCert.Research.SDIRKEightFourZeroFirstCleanFive
+
+@[expose] public section
 open RKResearch.Certified.SDIRKEightFourZeroFirstCleanFive
 
 #check two_fifth_reads_eliminate_fourth_residual

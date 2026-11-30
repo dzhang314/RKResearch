@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightEightZeroEarlyRepeat
+module
+
+public import RKCert.Research.SDIRKEightEightZeroEarlyRepeat
+
+@[expose] public section
 
 open RKResearch.Certified.SDIRKEightEightZeroEarlyRepeat
 

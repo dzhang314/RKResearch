@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ERK19ZeroOpposedAdapter
+module
+
+public import RKCert.ReviewedNative.ERK19ZeroOpposedAdapter
+
+@[expose] public section
 
 open RKResearch RKResearch.Certified.Graded.Reverse
 open RKCert.ReviewedNative.ERK19ZeroScalar

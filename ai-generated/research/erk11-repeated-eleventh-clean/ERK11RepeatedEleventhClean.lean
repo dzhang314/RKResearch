@@ -1,4 +1,6 @@
-/-! Cleared scalar and exact Bézout checks for the repeated eleventh clean. -/
+module
+
+/-! Cleared scalar and exact Bézout checks for the repeated eleventh clean. -/@[expose] public section
 namespace RKResearch.ERK11RepeatedEleventhClean
 open Lean.Grind
 

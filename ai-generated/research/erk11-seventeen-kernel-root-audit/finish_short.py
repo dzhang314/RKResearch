@@ -1,7 +1,12 @@
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "tools"))
+from generated_lean import write_generated
+
 from pathlib import Path
 P=Path(__file__).resolve().parent/'short'
 for i in range(8):
- (P/f'ShortFinal{i}.lean').write_text(f'''import ShortKernelBase
+ write_generated((P/f'ShortFinal{i}.lean'), f'''import ShortKernelBase
 namespace ERKShort
 set_option maxHeartbeats 0
 set_option maxRecDepth 50000
@@ -26,4 +31,4 @@ s+=['theorem every_norm (i : Nat) (hi : i<8) : 2^40*off i<rad.natAbs ∧ 2^20*li
 for i in range(7):
  s += [f'  by_cases h{i} : i={i}',f'  · subst i; exact norm{i}']
 s+=['  have h : i=7 := by omega','  subst i; exact norm7','#print axioms all_registers','#print axioms every_norm','end ERKShort','']
-(P/'ShortTheorem.lean').write_text('\n'.join(s))
+write_generated((P/'ShortTheorem.lean'), '\n'.join(s))

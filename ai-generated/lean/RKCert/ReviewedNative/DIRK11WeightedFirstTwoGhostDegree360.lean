@@ -1,4 +1,6 @@
-/-! Fixed-cap arithmetic gates for the exact common K2/K3 clock projection. -/
+module
+
+/-! Fixed-cap arithmetic gates for the exact common K2/K3 clock projection. -/@[expose] public section
 namespace RKResearch.DIRK11WeightedFirstTwoGhostDegree360
 open Lean.Grind
 variable {R : Type} [CommRing R]

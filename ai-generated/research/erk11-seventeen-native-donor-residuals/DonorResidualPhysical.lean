@@ -1,5 +1,9 @@
-import DonorResidualCode
-import NativeScalarPayout
+module
+
+public import DonorResidualCode
+public import NativeScalarPayout
+
+@[expose] public section
 
 namespace ERKPhysical.Donor
 open Cards ClockMesh NativeScalar Finset ERKShort

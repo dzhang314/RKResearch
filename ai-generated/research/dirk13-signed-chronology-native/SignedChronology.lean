@@ -1,4 +1,8 @@
-import RankOneNormalization
+module
+
+public import RankOneNormalization
+
+@[expose] public section
 set_option linter.deprecated false
 set_option linter.unusedSimpArgs false
 

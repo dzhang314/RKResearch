@@ -1,5 +1,7 @@
+module
+
 /-! Scalar checks for the genuine repeated-inner-clock edge proof.
-The actual paid support and normalized stage functionals are assumptions. -/
+The actual paid support and normalized stage functionals are assumptions. -/@[expose] public section
 namespace RKResearch.ERK11RepeatedPoolPortGate
 
 open Lean.Grind

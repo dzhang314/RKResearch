@@ -1,6 +1,10 @@
 
-import DonorResidualCode
-import SquarePolynomialCode
+module
+
+public import DonorResidualCode
+public import SquarePolynomialCode
+
+@[expose] public section
 
 namespace ERKPhysical.Donor
 open Cards ClockMesh FinalQuadratic

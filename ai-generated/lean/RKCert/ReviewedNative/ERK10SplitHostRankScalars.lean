@@ -1,3 +1,7 @@
+module
+
+@[expose] public section
+
 namespace RKResearch.Certified.ERK10SplitHostRankScalars
 
 /-- Six projective guard polynomials for the rank-two physical exit. -/

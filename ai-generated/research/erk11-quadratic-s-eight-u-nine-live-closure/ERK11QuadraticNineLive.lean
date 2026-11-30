@@ -1,4 +1,6 @@
-/-! Cleared scalar cores in the real s=8, u=9, v=11 closure. -/
+module
+
+/-! Cleared scalar cores in the real s=8, u=9, v=11 closure. -/@[expose] public section
 namespace RKResearch.ERK11QuadraticNineLive
 open Lean.Grind
 

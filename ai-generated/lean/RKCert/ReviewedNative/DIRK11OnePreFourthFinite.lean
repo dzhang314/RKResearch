@@ -1,4 +1,6 @@
-/-! Undivided fourth and next-event identities for one pre-fourth ghost. -/
+module
+
+/-! Undivided fourth and next-event identities for one pre-fourth ghost. -/@[expose] public section
 namespace RKResearch.DIRK11OnePreFourthFinite
 open Lean.Grind
 variable {R : Type} [CommRing R]

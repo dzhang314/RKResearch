@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightSevenZeroFinalCubicFront
+module
+
+public import RKCert.Research.SDIRKEightSevenZeroFinalCubicFront
+
+@[expose] public section
 
 open RKResearch.Certified.SDIRKEightSevenZeroFinalCubicFront
 

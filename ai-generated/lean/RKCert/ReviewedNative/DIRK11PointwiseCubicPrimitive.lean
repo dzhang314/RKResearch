@@ -1,4 +1,6 @@
-/-! Cleared primitive identities for the normalized pointwise DIRK11 cut. -/
+module
+
+/-! Cleared primitive identities for the normalized pointwise DIRK11 cut. -/@[expose] public section
 namespace RKResearch.DIRK11PointwiseCubicPrimitive
 open Lean.Grind
 variable {R : Type} [CommRing R]

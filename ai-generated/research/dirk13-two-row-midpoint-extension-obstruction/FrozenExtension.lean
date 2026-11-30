@@ -1,7 +1,11 @@
-import Init
+module
+
+public import Init
 
 /-! Finite-moment argument for frozen-prefix extensions.  The row pairs below
 are (clock, signed amplitude); they need not be distinct or positive. -/
+
+@[expose] public section
 namespace RKCert.ReviewedNative.FrozenMidpointExtension
 variable {R : Type u} [Lean.Grind.CommRing R]
 

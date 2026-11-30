@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightDirtySevenBothSingletonBothTwoSShared
+module
+
+public import RKCert.Research.SDIRKEightDirtySevenBothSingletonBothTwoSShared
+
+@[expose] public section
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenBothSingletonBothTwoSShared.consistent_scale_minor
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenBothSingletonBothTwoSShared.proportional_remainders
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenBothSingletonBothTwoSShared.fourth_gate_cleared

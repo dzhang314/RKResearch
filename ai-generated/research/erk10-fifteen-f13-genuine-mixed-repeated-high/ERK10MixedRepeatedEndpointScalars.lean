@@ -1,7 +1,11 @@
-import Init
+module
+
+public import Init
 
 /-! Cleared chronological y=0 contacts for actual repeated endpoint
 rows. No assumption is made that a later endpoint has zero defects. -/
+
+@[expose] public section
 namespace RKCert.ERK10MixedRepeatedEndpointScalars
 
 open Lean

@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightFiveZeroGraphFourOrdinaryThird
+module
+
+public import RKCert.Research.SDIRKEightFiveZeroGraphFourOrdinaryThird
+
+@[expose] public section
 open RKResearch.Certified.SDIRKEightFiveZeroGraphFourOrdinaryThird
 #check weighted_second_power_from_two_taps
 #check two_gauss_fifth_grade_reads

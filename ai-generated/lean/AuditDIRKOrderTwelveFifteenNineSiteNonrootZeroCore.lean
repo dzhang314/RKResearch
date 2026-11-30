@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderTwelveFifteenNineSiteNonrootZeroCore
+module
+
+public import RKCert.ReviewedNative.DIRKOrderTwelveFifteenNineSiteNonrootZeroCore
+
+@[expose] public section
 open RKResearch.Certified.Graded.OrderTwelveFifteen.NineSiteNonrootZeroCore
 
 example : f132.length = 133 ∧ factor37.map (fun p => p.length-1) = [1,1,9,20,49,52] :=

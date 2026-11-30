@@ -1,4 +1,8 @@
-import RKCert.DirkPaidPorts
+module
+
+public import RKCert.DirkPaidPorts
+
+@[expose] public section
 #print axioms RKCert.Paired.Terminal.PaidReverseBand.escape
 #print axioms RKCert.Paired.Terminal.PaidReverseBand.nonlocal_words
 #print axioms RKCert.Paired.Terminal.PaidReverseBand.nonlocal_sites

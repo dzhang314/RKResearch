@@ -1,3 +1,7 @@
-import RKCert.Research.SDIRKEightDirtySevenQuadraticTwoSDssArithmeticNewStarFront
+module
+
+public import RKCert.Research.SDIRKEightDirtySevenQuadraticTwoSDssArithmeticNewStarFront
+
+@[expose] public section
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenQuadraticTwoSDssArithmeticNewStarFront.paid_affine_factor_quadratic_coefficient
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenQuadraticTwoSDssArithmeticNewStarFront.four_singletons_nodal_minor

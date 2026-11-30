@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightSevenZeroFinalArithmeticGhost
+module
+
+public import RKCert.Research.SDIRKEightSevenZeroFinalArithmeticGhost
+
+@[expose] public section
 
 open RKResearch.Certified.SDIRKEightSevenZeroFinalArithmeticGhost
 

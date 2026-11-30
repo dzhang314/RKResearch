@@ -1,4 +1,8 @@
-import ProofEven20
+module
+
+public import ProofEven20
+
+@[expose] public section
 
 open RKResearch
 open RKResearch.Certified

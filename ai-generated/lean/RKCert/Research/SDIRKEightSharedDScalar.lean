@@ -1,7 +1,11 @@
-import Mathlib.Tactic.LinearCombination
-import Mathlib.Tactic.Ring.Basic
+module
+
+public import Mathlib.Tactic.LinearCombination
+public import Mathlib.Tactic.Ring.Basic
 
 /-! Scalar paid gates at the common doubled endpoint. -/
+
+@[expose] public section
 namespace RKCert.Research.SDIRKEightSharedDScalar
 
 theorem shared_endpoint_product {R : Type*} [CommRing R] [IsDomain R]

@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightOrdinaryHankelPivot
+module
+
+public import RKCert.Research.SDIRKEightOrdinaryHankelPivot
+
+@[expose] public section
 
 namespace RKResearch.Certified.SDIRKEightOrdinaryHankelPivot
 

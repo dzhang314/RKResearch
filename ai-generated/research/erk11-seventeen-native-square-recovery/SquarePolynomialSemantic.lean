@@ -1,6 +1,10 @@
-import SquarePolynomialCode
-import CardSemantic
-import CardLaws
+module
+
+public import SquarePolynomialCode
+public import CardSemantic
+public import CardLaws
+
+@[expose] public section
 
 namespace ERKPhysical.FinalQuadratic
 open Cards Polynomial Finset
@@ -70,7 +74,7 @@ theorem gu_literal : v 1113=Gpoly.eval (v 3) :=
   ((evRep (immediate 3) (dataRep gIds)) 1113 gu_check).trans (ev_is_eval _ _)
 
 theorem ge_literal : v 1121=Gpoly.eval 1 := by
-  have h : v 10=1 := literal_V 1 (by decide +kernel) (by decide +kernel)
+  have h : v 10=1 := by exact_mod_cast literal_V (i:=10) 1 (by decide +kernel) (by decide +kernel)
   have he : v 1121=Gpoly.eval (v 10) :=
     ((evRep (immediate 10) (dataRep gIds)) 1121 ge_check).trans (ev_is_eval _ _)
   exact he.trans (congrArg Gpoly.eval h)
@@ -99,7 +103,7 @@ theorem ku_literal : v 1209=Pu.eval (v 3) :=
   ((evRep (immediate 3) (polyRep (dataRep puNodes))) 1209 ku_check).trans (ev_is_eval _ _)
 
 theorem ke_literal : v 1217=Pe.eval 1 := by
-  have h : v 10=1 := literal_V 1 (by decide +kernel) (by decide +kernel)
+  have h : v 10=1 := by exact_mod_cast literal_V (i:=10) 1 (by decide +kernel) (by decide +kernel)
   have he : v 1217=Pe.eval (v 10) :=
     ((evRep (immediate 10) (polyRep (dataRep peNodes))) 1217 ke_check).trans (ev_is_eval _ _)
   exact he.trans (congrArg Pe.eval h)

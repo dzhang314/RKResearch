@@ -1,8 +1,10 @@
+module
+
 /-!
 Product-level, denominator-free gates for a shared clock and a measured
 Jacobi mass. The actual RK pair, support, and polynomial degree bridges
 are separate.
--/
+-/@[expose] public section
 namespace RKResearch.ERK11SharedClockPrimitiveGate
 
 open Lean.Grind

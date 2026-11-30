@@ -1,9 +1,13 @@
-import Mathlib.Tactic.Ring.Basic
+module
+
+public import Mathlib.Tactic.Ring.Basic
 
 /-!
 Fourth reverse scalar identities for the seven distinct quadratic-zero
 chart. The actual supported rows and field elimination are separate.
 -/
+
+@[expose] public section
 
 namespace RKResearch.Certified.SDIRKEightSevenZeroFinalCubicFront
 

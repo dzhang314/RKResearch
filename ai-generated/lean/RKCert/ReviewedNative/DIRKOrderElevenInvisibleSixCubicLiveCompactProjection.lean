@@ -1,9 +1,13 @@
-import Mathlib.Tactic.Ring
-import Mathlib.Tactic.LinearCombination
+module
+
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.LinearCombination
 
 /-! Scalar gates for the normalized live cubic DIRK11/13 chart.
 The ingress from actual rooted order and the finite-algebra arithmetic
 are documented separately. -/
+
+@[expose] public section
 namespace RKCert.ReviewedNative.DIRKOrderElevenInvisibleSixCubicLiveCompactProjection
 
 section Scalar

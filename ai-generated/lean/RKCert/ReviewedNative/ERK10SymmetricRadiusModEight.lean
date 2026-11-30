@@ -1,4 +1,6 @@
-/-! Finite integer obstruction for the symmetric ERK10 radius equation. -/
+module
+
+/-! Finite integer obstruction for the symmetric ERK10 radius equation. -/@[expose] public section
 namespace RKResearch.ERK10SymmetricRadiusModEight
 
 def numerator (a b c d : Int) : Int :=

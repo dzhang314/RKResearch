@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ERK19ZeroGlobalLocation
+module
+
+public import RKCert.ReviewedNative.ERK19ZeroGlobalLocation
+
+@[expose] public section
 
 open Polynomial RKCert.ReviewedNative.ERK19ZeroScalar
 

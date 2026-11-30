@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ERKGradeEightSurplus
+module
+
+public import RKCert.ReviewedNative.ERKGradeEightSurplus
+
+@[expose] public section
 
 open RKResearch RKResearch.Certified.Graded RKResearch.Certified.Graded.Reverse
 open RKResearch.Certified.ERK17 Module Polynomial

@@ -1,4 +1,6 @@
-import Lean
+module
+
+public import Lean
 /-!
 # The repaired dense family with coupled exact receivers is obstructed
 
@@ -7,6 +9,8 @@ test. The geometric bridge is supplied separately. The Bézout
 coefficients are explicit; no Gröbner solver or floating calculation
 enters the trusted proof.
 -/
+
+@[expose] public section
 namespace RKResearch.ERK11CalibratedMomentGate
 open Lean.Grind
 attribute [local instance] Ring.intCast

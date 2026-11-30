@@ -1,3 +1,7 @@
-import RKCert.Research.SDIRKEightDirtySevenBothSingletonSSSArithmetic
+module
+
+public import RKCert.Research.SDIRKEightDirtySevenBothSingletonSSSArithmetic
+
+@[expose] public section
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenBothSingletonSSSArithmetic.scale_paid_d_row
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenBothSingletonSSSArithmetic.paid_pair_cross

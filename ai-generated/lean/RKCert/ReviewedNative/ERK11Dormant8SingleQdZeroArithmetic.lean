@@ -1,4 +1,6 @@
-/-! Rank-safe two-state intercept algebra and the new whole-field contrast. -/
+module
+
+/-! Rank-safe two-state intercept algebra and the new whole-field contrast. -/@[expose] public section
 namespace RKResearch.ERK11Dormant8SingleQdZeroArithmetic
 open Lean.Grind
 

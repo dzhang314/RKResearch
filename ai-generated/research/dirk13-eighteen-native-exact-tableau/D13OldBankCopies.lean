@@ -1,3 +1,5 @@
-import D13OldBankCopy0
-import D13OldBankCopy5
-import D13OldBankCopy7
+module
+
+public import D13OldBankCopy0
+public import D13OldBankCopy5
+public import D13OldBankCopy7

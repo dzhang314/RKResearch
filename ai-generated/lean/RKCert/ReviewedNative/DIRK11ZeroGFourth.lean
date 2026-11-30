@@ -1,4 +1,6 @@
-/-! Portable denominator-cleared gates for the normalized zero-G fourth chart. -/
+module
+
+/-! Portable denominator-cleared gates for the normalized zero-G fourth chart. -/@[expose] public section
 namespace RKResearch.DIRK11ZeroGFourth
 
 open Lean.Grind

@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightEightZeroStarEqualCardinal
+module
+
+public import RKCert.Research.SDIRKEightEightZeroStarEqualCardinal
+
+@[expose] public section
 
 open RKResearch.Certified.SDIRKEightEightZeroStarEqualCardinal
 

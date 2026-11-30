@@ -1,4 +1,8 @@
-import ContextRead
+module
+
+public import ContextRead
+
+@[expose] public section
 namespace ERK12Native.Attach
 open Lean.Grind QuadPacked SourceBudget
 open ERK12Native.Root

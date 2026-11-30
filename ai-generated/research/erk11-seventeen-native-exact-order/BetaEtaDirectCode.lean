@@ -1,5 +1,9 @@
 
-import BetaEtaGuards
+module
+
+public import BetaEtaGuards
+
+@[expose] public section
 
 namespace ERKPhysical.BetaTables
 open ClockMesh Donor

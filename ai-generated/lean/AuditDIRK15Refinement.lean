@@ -1,4 +1,8 @@
-import RKCert.Dirk15SupportRefinement
+module
+
+public import RKCert.Dirk15SupportRefinement
+
+@[expose] public section
 #print axioms RKCert.Paired.PivotProjection.contracted_causal
 #print axioms RKCert.Paired.PivotProjection.contracted_commutator_error
 #print axioms RKCert.Paired.order15_local_cubic_chart

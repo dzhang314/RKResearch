@@ -1,6 +1,10 @@
-import Init
+module
+
+public import Init
 /-! Actual monic ordinary weight component: two complete finite Bézout certificates
 plus the exact 4x4 integer inverse of the cubic moment pairing. -/
+
+@[expose] public section
 namespace RKCert.Portable.SDIRK8StarMonicNodalComponent
 set_option maxRecDepth 180000
 set_option maxHeartbeats 60000000

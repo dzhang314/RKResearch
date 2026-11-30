@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.LobattoDIRK88
+module
+
+public import RKCert.ReviewedNative.LobattoDIRK88
+
+@[expose] public section
 
 open RKResearch RKResearch.Certified
 

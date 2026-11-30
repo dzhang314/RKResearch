@@ -1,4 +1,8 @@
-import CardPayout
+module
+
+public import CardPayout
+
+@[expose] public section
 namespace ERKPhysical
 open scoped Matrix
 open Finset Cards

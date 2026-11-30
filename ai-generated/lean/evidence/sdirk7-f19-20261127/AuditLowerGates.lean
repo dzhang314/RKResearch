@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKSevenEightStageF19Gate
+module
+
+public import RKCert.Research.SDIRKSevenEightStageF19Gate
+
+@[expose] public section
 open RKResearch.Certified.SDIRKSeven.F19
 #print axioms prohibit_of_valid
 #print axioms finite_validity

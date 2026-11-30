@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ERK11FloorPenultimateComplete
+module
+
+public import RKCert.ReviewedNative.ERK11FloorPenultimateComplete
+
+@[expose] public section
 
 open RKResearch.Certified.Graded ERK11BudgetFive
 

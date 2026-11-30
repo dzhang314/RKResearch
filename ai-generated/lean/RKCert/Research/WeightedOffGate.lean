@@ -1,4 +1,6 @@
-import Lean
+module
+
+public import Lean
 
 /-!
 # Four-budget weighted order-nine off-state gates
@@ -8,6 +10,8 @@ local second/third tap constraints and the fixed shift-two Radau arithmetic.
 The accompanying proof explains which actual rooted columns, ranks and
 moment equations provide the premises; this file is not an RK stage bound.
 -/
+
+@[expose] public section
 namespace RKResearch.WeightedOffGate
 open Lean.Grind
 variable {K : Type} [Field K]

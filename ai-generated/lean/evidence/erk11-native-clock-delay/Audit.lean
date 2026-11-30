@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ERK11NativeClockCharts
+module
+
+public import RKCert.ReviewedNative.ERK11NativeClockCharts
+
+@[expose] public section
 
 open RKResearch.Certified.Graded ERK11BudgetFive
 

@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ERKOrder15TerminalEight
+module
+
+public import RKCert.ReviewedNative.ERKOrder15TerminalEight
+
+@[expose] public section
 
 open RKResearch Module Polynomial
 open RKResearch.Certified.Graded RKResearch.Certified.Graded.Reverse

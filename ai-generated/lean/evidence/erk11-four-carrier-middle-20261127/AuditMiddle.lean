@@ -1,4 +1,8 @@
-import RKCert.Research.ERK11MiddleDefectGate
+module
+
+public import RKCert.Research.ERK11MiddleDefectGate
+
+@[expose] public section
 #check RKResearch.ERK11MiddleDefectGate.middleFactor
 #print axioms RKResearch.ERK11MiddleDefectGate.middleFactor
 #check RKResearch.ERK11MiddleDefectGate.interpolationAtHalf

@@ -1,4 +1,6 @@
-/-! Cleared scalar coefficients of the physical DIRK11 weight subtraction. -/
+module
+
+/-! Cleared scalar coefficients of the physical DIRK11 weight subtraction. -/@[expose] public section
 namespace RKResearch.DIRK11OneWeightedMask
 open Lean.Grind
 variable {R : Type} [CommRing R]

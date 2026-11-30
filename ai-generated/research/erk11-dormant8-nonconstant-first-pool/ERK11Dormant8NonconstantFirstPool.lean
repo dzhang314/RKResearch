@@ -1,6 +1,8 @@
+module
+
 /-! Algebraic cores of the dormant-eight constant-first-pool exclusion.
 The exact characteristic-zero resultants and local-field transfers are in the companion
-proof. No theorem in this file takes a 17-stage tableau as input. -/
+proof. No theorem in this file takes a 17-stage tableau as input. -/@[expose] public section
 namespace RKResearch.ERK11Dormant8NonconstantFirstPool
 open Lean.Grind
 

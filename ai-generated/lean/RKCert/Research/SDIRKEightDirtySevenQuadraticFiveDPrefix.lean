@@ -1,6 +1,10 @@
-import Mathlib.Tactic.Ring.Basic
+module
+
+public import Mathlib.Tactic.Ring.Basic
 
 /-! Scalar clearing identities for the five-doubled-row boundary projection. -/
+
+@[expose] public section
 namespace RKResearch.Certified.SDIRKEightDirtySevenQuadraticFiveDPrefix
 
 variable {R : Type*} [CommRing R]

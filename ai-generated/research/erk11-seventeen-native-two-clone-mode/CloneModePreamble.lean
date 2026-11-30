@@ -1,5 +1,9 @@
-import HeadOldModes
-import NativeCloneClocks
+module
+
+public import HeadOldModes
+public import NativeCloneClocks
+
+@[expose] public section
 
 namespace ERKPhysical.HeadBasis
 open ClockMesh NativeScalar FinalQuadratic ERKEndpoint ERKEndpoint.Reviewed

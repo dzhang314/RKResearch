@@ -1,6 +1,10 @@
-import RKCert.ReviewedNative.DIRKPairedOriginGradeBridge
+module
+
+public import RKCert.ReviewedNative.DIRKPairedOriginGradeBridge
 
 /-! Standalone typed check of the actual centered grade bridge alone. -/
+
+@[expose] public section
 open Polynomial RKResearch
 open RKResearch.Certified.Graded RKResearch.Certified.Graded.OneOff
 open RKResearch.Certified.Graded.PairedOrigin

@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderTenPaidOneOffRepairScalar
+module
+
+public import RKCert.ReviewedNative.DIRKOrderTenPaidOneOffRepairScalar
+
+@[expose] public section
 
 open RKResearch.Certified.Graded.PaidOneOffRepairScalar
 open RKResearch.Certified.Graded.ConstantOneOffScalar

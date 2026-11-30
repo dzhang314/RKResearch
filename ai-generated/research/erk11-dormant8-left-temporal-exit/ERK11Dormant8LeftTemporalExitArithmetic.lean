@@ -1,4 +1,6 @@
-/-! Small unit and residue gates for the complete original-left temporal content loss. -/
+module
+
+/-! Small unit and residue gates for the complete original-left temporal content loss. -/@[expose] public section
 namespace RKResearch.ERK11Dormant8LeftTemporalExitArithmetic
 open Lean.Grind
 

@@ -1,4 +1,6 @@
-/-! The deterministic obstruction mask, independently of the coefficient atlas. -/
+module
+
+/-! The deterministic obstruction mask, independently of the coefficient atlas. -/@[expose] public section
 namespace RKResearch.ERK11FiniteAliasUnitMask
 open Lean.Grind
 variable {R : Type} [CommRing R]

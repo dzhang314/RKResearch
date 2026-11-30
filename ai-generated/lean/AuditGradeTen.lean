@@ -1,5 +1,9 @@
-import RKCert.DirkFiveTenSurplus
-import RKCert.DirkTenInvariantEscape
+module
+
+public import RKCert.DirkFiveTenSurplus
+public import RKCert.DirkTenInvariantEscape
+
+@[expose] public section
 #print axioms RKCert.Paired.Terminal.grade_five_ten_surplus
 #print axioms RKCert.Paired.Terminal.grade_six_escapes_ten
 #print axioms RKCert.Endpoint.normalized_four_three

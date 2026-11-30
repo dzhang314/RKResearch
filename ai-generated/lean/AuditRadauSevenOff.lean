@@ -1,4 +1,8 @@
-import RKCert.OrderNineSevenOff
+module
+
+public import RKCert.OrderNineSevenOff
+
+@[expose] public section
 
 #print axioms RKCert.FixedFactor.map_zEval
 #print axioms RKCert.FixedFactor.distinct_at_simple_image

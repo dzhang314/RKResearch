@@ -1,6 +1,10 @@
-import Mathlib.Tactic.Ring.Basic
+module
+
+public import Mathlib.Tactic.Ring.Basic
 
 /-! Scalar affine-graph receipts for the seven-clock all-dirty floor. -/
+
+@[expose] public section
 namespace RKResearch.Certified.SDIRKEightDirtySevenAffineOpeners
 
 variable {R : Type*} [CommRing R]

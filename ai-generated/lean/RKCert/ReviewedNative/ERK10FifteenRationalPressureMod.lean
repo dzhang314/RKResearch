@@ -1,3 +1,7 @@
+module
+
+@[expose] public section
+
 namespace RKResearch.Certified.ERK10FifteenRationalPressureMod
 
 def horner (p x : Nat) (cs : List Nat) : Nat :=

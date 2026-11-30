@@ -1,7 +1,11 @@
-import Lean.Elab.Tactic.Omega
+module
+
+public import Lean.Elab.Tactic.Omega
 
 /-! The literal two-row algebra in denominator-cleared coordinates.
 The genuine stage-space, pure-mode rank and finite projection are documented separately. -/
+
+@[expose] public section
 namespace RKResearch.Certified.Graded.OrderTwelveFifteen.AllOrdinaryPrefixCore
 
 /-- Replace generic two modal rows by two genuine cardinal rows. -/

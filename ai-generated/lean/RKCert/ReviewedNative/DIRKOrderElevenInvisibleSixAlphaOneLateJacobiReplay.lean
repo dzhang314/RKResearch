@@ -1,5 +1,7 @@
+module
+
 /-! Exact integer coefficient checks for the late homogeneous Jacobi line.
-Mathlib-independent; all statements are reduced by the ordinary kernel. -/
+Mathlib-independent; all statements are reduced by the ordinary kernel. -/@[expose] public section
 
 namespace RKCert.ReviewedNative.DIRKOrderElevenInvisibleSixAlphaOneLateJacobiReplay
 

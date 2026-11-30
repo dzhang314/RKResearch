@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderTwelveFifteenOrdinaryGhostChronology
+module
+
+public import RKCert.ReviewedNative.DIRKOrderTwelveFifteenOrdinaryGhostChronology
+
+@[expose] public section
 
 open RKResearch.Certified.Graded.OrderTwelveFifteen.OrdinaryGhostChronology
 

@@ -1,6 +1,10 @@
-import Mathlib.Tactic.Ring.Basic
+module
+
+public import Mathlib.Tactic.Ring.Basic
 
 /-! Gap-free scalar arithmetic for the external live-star fourth and fifth tests. -/
+
+@[expose] public section
 namespace RKResearch.Certified.SDIRKEightEightZeroExternalStar
 
 variable {R : Type*} [CommRing R]

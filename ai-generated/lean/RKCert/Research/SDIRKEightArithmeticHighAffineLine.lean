@@ -1,4 +1,6 @@
-/-! Core-only linearity and zero-guard gates for the actual affine h minor. -/
+module
+
+/-! Core-only linearity and zero-guard gates for the actual affine h minor. -/@[expose] public section
 namespace RKCert.Research.SDIRKEightArithmeticHighAffineLine
 
 universe w v

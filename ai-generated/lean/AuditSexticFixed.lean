@@ -1,4 +1,8 @@
-import RKCert.SexticFixed20
+module
+
+public import RKCert.SexticFixed20
+
+@[expose] public section
 #print axioms RKCert.Sextic.map_coeffs
 #print axioms RKCert.Sextic.map_tuple
 #print axioms RKCert.Sextic.eval_universal

@@ -1,6 +1,10 @@
-import Lean
+module
+
+public import Lean
 
 /-! Arithmetic for the opposite-corner inverse Gram gate. -/
+
+@[expose] public section
 namespace RKResearch.ERK11MiddleInverseGate
 
 def W (i j : Fin 5) : Int :=

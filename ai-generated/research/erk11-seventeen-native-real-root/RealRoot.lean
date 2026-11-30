@@ -1,7 +1,11 @@
-import Evaluation
-import MatrixSound
-import Mathlib.Analysis.Normed.Group.Constructions
-import Mathlib.Analysis.Normed.Field.Basic
+module
+
+public import Evaluation
+public import MatrixSound
+public import Mathlib.Analysis.Normed.Group.Constructions
+public import Mathlib.Analysis.Normed.Field.Basic
+
+@[expose] public section
 open Finset
 namespace ERKShort
 noncomputable def radiusR : ℝ := (rad:ℝ)/U

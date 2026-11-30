@@ -1,6 +1,10 @@
-import RKCert.ReviewedNative.SDIRK8SharedRootResidues
-import RKCert.ReviewedNative.SDIRK8ClockTwinReceipts
-import RKCert.ReviewedNative.SDIRK8BezoutDefectReceipt
+module
+
+public import RKCert.ReviewedNative.SDIRK8SharedRootResidues
+public import RKCert.ReviewedNative.SDIRK8ClockTwinReceipts
+public import RKCert.ReviewedNative.SDIRK8BezoutDefectReceipt
+
+@[expose] public section
 #print axioms RKCert.ReviewedNative.SDIRK8SharedRootResidues.commonRootDvd
 #print axioms RKCert.ReviewedNative.SDIRK8SharedRootResidues.divisibleQuadraticResidue
 #print axioms RKCert.ReviewedNative.SDIRK8ClockTwinReceipts.twoReceiverAgreement

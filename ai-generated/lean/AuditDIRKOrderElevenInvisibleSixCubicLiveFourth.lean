@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderElevenInvisibleSixCubicLiveFourth
+module
+
+public import RKCert.ReviewedNative.DIRKOrderElevenInvisibleSixCubicLiveFourth
+
+@[expose] public section
 
 #check RKResearch.Certified.Graded.OrderElevenInvisibleSixCubicLiveFourth.uncanceled_double_primitive
 #check RKResearch.Certified.Graded.OrderElevenInvisibleSixCubicLiveFourth.slope_minus_one

@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightSixZeroReverseSupportedScalar
+module
+
+public import RKCert.Research.SDIRKEightSixZeroReverseSupportedScalar
+
+@[expose] public section
 
 namespace RKResearch.Certified.SDIRKEightSixZeroReverseSupportedScalar
 

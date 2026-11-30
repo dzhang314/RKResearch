@@ -1,4 +1,6 @@
-/-! Scalar projective transition when an initial inverse-Gram slope vanishes. -/
+module
+
+/-! Scalar projective transition when an initial inverse-Gram slope vanishes. -/@[expose] public section
 namespace RKResearch.ERK11InitialSlopeFallbackGate
 open Lean.Grind
 

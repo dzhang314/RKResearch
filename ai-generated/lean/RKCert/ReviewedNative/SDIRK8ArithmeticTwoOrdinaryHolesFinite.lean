@@ -1,9 +1,13 @@
-import Init
+module
+
+public import Init
 /-! Packed integer certificates for the two finite Bézout identities. The
 degree lengths, all bounded nonnegative digits, and all radix sums are
 checked in Init. The source packet explains why no carry can mask a
 coefficient, and derives the polynomial vectors from the chronological
 equations. No native_decide or imported ring tactic is used. -/
+
+@[expose] public section
 namespace RKCert.Portable.SDIRK8ArithmeticTwoOrdinaryHoles
 
 set_option maxRecDepth 150000

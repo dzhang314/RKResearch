@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderTwelveFifteenFifthOrdinaryCore
+module
+
+public import RKCert.ReviewedNative.DIRKOrderTwelveFifteenFifthOrdinaryCore
+
+@[expose] public section
 
 open RKResearch.Certified.Graded.OrderTwelveFifteen.FifthOrdinaryCore
 

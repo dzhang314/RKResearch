@@ -1,4 +1,6 @@
-/-! Portable scalar endpoint mass and projection gates for the origin threshold. -/
+module
+
+/-! Portable scalar endpoint mass and projection gates for the origin threshold. -/@[expose] public section
 namespace RKResearch.ERK11Dormant8Origin36ExitArithmetic
 open Lean.Grind
 

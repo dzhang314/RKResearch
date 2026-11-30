@@ -1,4 +1,6 @@
-import Lean
+module
+
+public import Lean
 
 /-!
 # Exact moment and scalar gates for the rank-free ERK11 cutoff
@@ -8,6 +10,8 @@ word identities and physical support, and maps the scalar moment
 arguments to the visible tail. These lemmas do not assert native
 Runge–Kutta rank or a new ordinary stage floor.
 -/
+
+@[expose] public section
 namespace RKResearch.ERK11RankFreeCutoffGate
 open Lean.Grind
 variable {K : Type} [Field K]

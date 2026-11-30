@@ -1,4 +1,8 @@
-import Init
+module
+
+public import Init
+
+@[expose] public section
 namespace ERK10AllPrimeUpper
 set_option maxRecDepth 10000
 set_option maxHeartbeats 0

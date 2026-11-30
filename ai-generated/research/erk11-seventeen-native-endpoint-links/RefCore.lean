@@ -1,4 +1,8 @@
-import RefHints
+module
+
+public import RefHints
+
+@[expose] public section
 namespace ERKPhysical
 def qr (o : Nat) := qc o (left o)
 def litP (o : Nat) := kind o=0 ∧ 0<(qr o).2

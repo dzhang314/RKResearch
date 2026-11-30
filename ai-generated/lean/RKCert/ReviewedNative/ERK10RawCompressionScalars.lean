@@ -1,7 +1,11 @@
-import Init
+module
+
+public import Init
 
 /-! Fraction-free scalar checks for the three-retained-donor obstruction.
 The characterization of the actual observer rows and their support is mathematical. -/
+
+@[expose] public section
 namespace RKResearch.ERK10RawCompression
 open Lean.Grind
 

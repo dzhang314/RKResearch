@@ -1,9 +1,13 @@
-import Mathlib.Algebra.Order.Ring.Basic
-import Mathlib.Tactic.LinearCombination
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Algebra.Order.Ring.Basic
+public import Mathlib.Tactic.LinearCombination
+public import Mathlib.Tactic.Ring
 
 /-! Scalar no-late implicit diagonal projection, separated from actual rooted
     stage hypotheses. -/
+
+@[expose] public section
 namespace RKResearch.Certified.Graded.OrderTwelveFifteen.NoLateAffineMasks
 
 variable {K : Type*} [Field K] [CharZero K]

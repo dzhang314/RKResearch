@@ -1,5 +1,7 @@
+module
+
 /-! Scalar algebra of the pivot-free opposite-half atlas. The physical
-grades, Lagrange quadrature, and exact rational projections are separate. -/
+grades, Lagrange quadrature, and exact rational projections are separate. -/@[expose] public section
 namespace RKResearch.ERK11OppositeHalfFiniteGate
 
 open Lean.Grind

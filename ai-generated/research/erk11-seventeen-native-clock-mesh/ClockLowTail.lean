@@ -1,4 +1,8 @@
-import ClockDecoder
+module
+
+public import ClockDecoder
+
+@[expose] public section
 
 namespace ERK11ClockDecoder
 open Lean.Grind

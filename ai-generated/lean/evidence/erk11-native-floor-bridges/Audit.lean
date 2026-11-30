@@ -1,5 +1,9 @@
-import RKCert.ReviewedNative.ERK11FloorReviewedBridge
-import RKCert.ReviewedNative.ERK11PaidClockWords
+module
+
+public import RKCert.ReviewedNative.ERK11FloorReviewedBridge
+public import RKCert.ReviewedNative.ERK11PaidClockWords
+
+@[expose] public section
 
 open RKResearch.Certified.Graded ERK11PaidPrefix ERK11BudgetFive
 

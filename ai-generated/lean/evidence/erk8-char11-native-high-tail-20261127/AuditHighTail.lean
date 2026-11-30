@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ERK8CharElevenHighEndgame
+module
+
+public import RKCert.ReviewedNative.ERK8CharElevenHighEndgame
+
+@[expose] public section
 #check RKResearch.Certified.Graded.ERK8CharEleven.seven_off_paid_reflected_tail
 #print axioms RKResearch.Certified.Graded.ERK8CharEleven.seven_off_paid_reflected_tail
 #check RKResearch.Certified.Graded.ERK8CharEleven.seven_off_paid_tail_product_of_ratio

@@ -1,4 +1,8 @@
-import HighLeakCode
+module
+
+public import HighLeakCode
+
+@[expose] public section
 
 namespace ERKPhysical.ClockMesh
 open FinalQuadratic Leak

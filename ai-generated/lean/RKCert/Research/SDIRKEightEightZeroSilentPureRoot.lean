@@ -1,6 +1,10 @@
-import Mathlib.Tactic.Ring.Basic
+module
+
+public import Mathlib.Tactic.Ring.Basic
 
 /-! Scalar gates for the simultaneous silent and pure-zero root. -/
+
+@[expose] public section
 
 namespace RKResearch.Certified.SDIRKEightEightZeroSilentPureRoot
 

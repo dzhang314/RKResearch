@@ -1,7 +1,11 @@
-import RealOrderBridge
-import ContextData
+module
+
+public import RealOrderBridge
+public import ContextData
 
 /-! Native order of the unchanged algebraic Fin21 explicit tableau. -/
+
+@[expose] public section
 namespace ERK12Native.Physical
 open RKResearch ERK12Native.Root ERK12Native.Attach
 

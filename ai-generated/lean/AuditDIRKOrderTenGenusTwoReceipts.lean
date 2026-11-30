@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderTenGenusTwoReceipts
+module
+
+public import RKCert.ReviewedNative.DIRKOrderTenGenusTwoReceipts
+
+@[expose] public section
 
 open RKResearch.Certified.DIRKTenGenusTwoReceipts
 

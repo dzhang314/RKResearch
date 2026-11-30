@@ -1,3 +1,8 @@
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "tools"))
+from generated_lean import write_generated
+
 from physical_gen import *
 Z,O=Q(0),Q(1);zid,oid,nid,q12=[ix[q.i]for q in [Z,O,Q(-1),Q(12)]]
 def addr(t):return ix[t.i]
@@ -35,11 +40,11 @@ def addOK (o a b : Nat) : Bool := instOK 2 o a b || decide ((a=zeroId ∧ o=b) �
 def mulOK (o a b : Nat) : Bool := instOK 4 o a b || decide
     (((a=zeroId ∨ b=zeroId) ∧ o=zeroId) ∨ (a=oneId ∧ o=b) ∨ (b=oneId ∧ o=a))
 end ERKPhysical''']
-(DIR/'BindData.lean').write_text('\n'.join(t)+'\n')
+write_generated((DIR/'BindData.lean'), '\n'.join(t)+'\n')
 ps=[]
 for base in range(17):
  p=DIR/f'BindRow{base:02}.lean';ps.append(p.stem)
- p.write_text(f'''import BindData
+ write_generated(p, f'''import BindData
 namespace ERKPhysical
 set_option maxHeartbeats 0
 set_option maxRecDepth 50000
@@ -57,5 +62,5 @@ xs=['import '+n for n in ps]+['namespace ERKPhysical','set_option maxHeartbeats 
 for i in range(16):xs +=[f'  by_cases h{i} : i={i}',f'  · subst i;exact row_{i}']
 xs+=['  have h : i=16 := by omega','  subst i;exact row_16','''theorem finalGates : wid[0]!=zeroId ∧ mulOK scaledId twelveId (wid[17]!)=true ∧ addOK idBush scaledId minusId=true := by decide +kernel
 #print axioms graphRows
-end ERKPhysical'''.replace('wid[0]!=zeroId','wid[0]! = zeroId')];(DIR/'BindGraph.lean').write_text('\n'.join(xs)+'\n')
+end ERKPhysical'''.replace('wid[0]!=zeroId','wid[0]! = zeroId')];write_generated((DIR/'BindGraph.lean'), '\n'.join(xs)+'\n')
 print('certificates for every 17x17 actual clock prefix, 17x11 powers, physical b-weighted sum and final subtraction.')

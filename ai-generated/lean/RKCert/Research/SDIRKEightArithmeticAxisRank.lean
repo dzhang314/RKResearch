@@ -1,4 +1,6 @@
-/-! Core-only rank-two scalar identities for the actual two-ended arithmetic chart. -/
+module
+
+/-! Core-only rank-two scalar identities for the actual two-ended arithmetic chart. -/@[expose] public section
 namespace RKCert.Research.SDIRKEightArithmeticAxisRank
 
 universe w

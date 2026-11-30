@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ERKOrder13ReverseWindow
+module
+
+public import RKCert.ReviewedNative.ERKOrder13ReverseWindow
+
+@[expose] public section
 open Module RKResearch RKResearch.Certified.Graded RKResearch.Certified.Graded.Reverse
 #check @explicit_order_thirteen_at_least_nineteen
 #check @order13_paid_mesh

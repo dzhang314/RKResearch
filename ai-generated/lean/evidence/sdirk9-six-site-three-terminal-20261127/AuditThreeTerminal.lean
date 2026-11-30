@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.SDIRK9ThreeTerminalMod37
+module
+
+public import RKCert.ReviewedNative.SDIRK9ThreeTerminalMod37
+
+@[expose] public section
 
 open RKResearch.Certified.SDIRK9ThreeTerminalMod37
 

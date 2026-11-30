@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightEleven31Lift
+module
+
+public import RKCert.Research.SDIRKEightEleven31Lift
+
+@[expose] public section
 open RKResearch.Certified.SDIRKEightEleven31Lift
 #check t_place_nonsquare
 #check c_place_nonsquare

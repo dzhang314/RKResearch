@@ -1,5 +1,9 @@
-import RKCert.Research.SDIRKSevenTailCollisionIngress
-import RKCert.Research.SDIRKSevenZeroFirstCurve
+module
+
+public import RKCert.Research.SDIRKSevenTailCollisionIngress
+public import RKCert.Research.SDIRKSevenZeroFirstCurve
+
+@[expose] public section
 #print axioms RKResearch.Certified.SDIRKSevenTailCollision.firstError_moments
 #print axioms RKResearch.Certified.SDIRKSevenTailCollision.secondError_moments
 #print axioms RKResearch.Certified.SDIRKSevenTailCollision.fiber_zero

@@ -1,4 +1,8 @@
-import RealAttach
+module
+
+public import RealAttach
+
+@[expose] public section
 
 namespace ERK12Native.Attach
 open RKResearch RawFold PhysicalSource SourceBudget Finset

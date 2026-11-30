@@ -1,4 +1,6 @@
-/-! Denominator-cleared old weighted-first primitive used in the exact alias projection. -/
+module
+
+/-! Denominator-cleared old weighted-first primitive used in the exact alias projection. -/@[expose] public section
 namespace RKResearch.DIRK11WeightedFirstOldContact
 open Lean.Grind
 variable {R : Type} [CommRing R]

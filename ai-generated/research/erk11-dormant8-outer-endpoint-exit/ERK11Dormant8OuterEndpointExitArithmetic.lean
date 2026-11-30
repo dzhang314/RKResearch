@@ -1,4 +1,6 @@
-/-! Clear the two-clock mixed relation before either active outer endpoint is imposed. -/
+module
+
+/-! Clear the two-clock mixed relation before either active outer endpoint is imposed. -/@[expose] public section
 namespace RKResearch.ERK11Dormant8OuterEndpointExitArithmetic
 open Lean.Grind
 

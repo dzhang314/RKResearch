@@ -1,6 +1,10 @@
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Tactic.Ring
 
 /-! Scalar components of the graph four-off-site contradiction. -/
+
+@[expose] public section
 namespace RKResearch.Certified.SDIRKEightFiveZeroGraphDistinctOff
 
 theorem equal_graph_residual_opposite_pair {R : Type*} [CommRing R] [IsDomain R]

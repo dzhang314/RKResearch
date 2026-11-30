@@ -1,4 +1,6 @@
-/-! Denominator and variance gates for an actual two-support central alias. -/
+module
+
+/-! Denominator and variance gates for an actual two-support central alias. -/@[expose] public section
 namespace RKResearch.ERK11RightSlopeVarianceGate
 open Lean.Grind
 

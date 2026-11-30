@@ -1,6 +1,8 @@
+module
+
 /-! Algebra of the opposite repeated-exclusive affine reduction.
 The paid row statements and live nodal leading coefficient are
-established by the companion mathematical argument. -/
+established by the companion mathematical argument. -/@[expose] public section
 namespace RKResearch.ERK11OppositeAffineNodalGate
 
 open Lean.Grind

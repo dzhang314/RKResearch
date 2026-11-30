@@ -1,9 +1,14 @@
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "tools"))
+from generated_lean import write_generated
+
 from pathlib import Path
 import sys
 from trace_numeric import trace
 from make_program import ops2,consts,out,arr,it,ROOT
 B=192;RB=90;W=24;d=ROOT/'short';d.mkdir(exist_ok=True);R,cen,M=trace(B,RB)
-def put(s,p):p.write_text(s)
+def put(s,p):write_generated(p, s)
 def intl(v):return arr(map(it,v))
 cn=[f'def shortCenter : Array Int := {intl(cen)}','def shortM : Array (Array Int) := '+arr(intl(rr)for rr in M),'def shortQ : Array (Int × Nat) := '+arr('('+it(a)+', '+str(b)+')'for a,b in consts),'def shortOut : Array Nat := '+arr(out)]
 packed=[(k*16384+l)*16384+r for k,l,r in ops2]

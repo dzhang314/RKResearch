@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.CooperSayfy55Real
+module
+
+public import RKCert.ReviewedNative.CooperSayfy55Real
+
+@[expose] public section
 
 open RKResearch RKResearch.Certified
 

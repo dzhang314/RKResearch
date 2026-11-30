@@ -1,5 +1,9 @@
-import Mathlib.Algebra.BigOperators.Ring.Finset
-import Mathlib.Tactic.LinearCombination
+module
+
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+public import Mathlib.Tactic.LinearCombination
+
+@[expose] public section
 
 namespace RKResearch.ERK10.GhostPrimitive
 

@@ -1,8 +1,12 @@
-import Init
+module
+
+public import Init
 
 /-! Kernel-computed linear rank, monic recovery, and quadratic Bézout
 certificates for the two reduced terminal contacts at p = 977.
 The explicit vectors are rebuilt by qx.py. -/
+
+@[expose] public section
 namespace RKCert.Portable.SDIRK8StarCubicQxFinite
 
 structure Mode where

@@ -1,5 +1,9 @@
-import RKCert.ERKOrderNineH48Diagnostics
-import RKCert.ERKOrderNineGoodPrimeSplit
+module
+
+public import RKCert.ERKOrderNineH48Diagnostics
+public import RKCert.ERKOrderNineGoodPrimeSplit
+
+@[expose] public section
 
 #print axioms RKCert.GoodPrimeDense.h48_raw_check
 #print axioms RKCert.GoodPrimeDense.h48_zero_of_k8

@@ -1,7 +1,11 @@
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Tactic.Ring
 
 /-! Ring identities underlying the first-clean-fifth stage exclusions.
 The causal grade-four reduction and finite affine fibers are a separate proof. -/
+
+@[expose] public section
 namespace RKResearch.Certified.SDIRKEightFourZeroFirstCleanFive
 
 theorem two_fifth_reads_eliminate_fourth_residual {R : Type*} [CommRing R]

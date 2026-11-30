@@ -1,6 +1,10 @@
-import Lean
+module
+
+public import Lean
 
 /-! Scalar and exact arithmetic for the two-ended Jacobi doubling obstruction. -/
+
+@[expose] public section
 namespace RKResearch.ERK11TwoCarrierJacobiGate
 
 open Lean.Grind

@@ -1,6 +1,10 @@
-import Mathlib.Tactic.Ring.Basic
+module
+
+public import Mathlib.Tactic.Ring.Basic
 
 /-! Paid scalar identities for the constant reverse-numerator chart. -/
+
+@[expose] public section
 
 namespace RKResearch.Certified.SDIRKEightEightZeroConstantBarycentric
 

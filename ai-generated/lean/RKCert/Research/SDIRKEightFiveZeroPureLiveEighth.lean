@@ -1,6 +1,10 @@
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Tactic.Ring
 
 /-! Scalar moment ingresses for the pure five-live-zero exclusion. -/
+
+@[expose] public section
 namespace RKResearch.Certified.SDIRKEightFiveZeroPureLiveEighth
 
 theorem fifth_node_moment_is_nonzero {F : Type*} [CommRing F] [IsDomain F]

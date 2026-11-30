@@ -1,7 +1,11 @@
-import Lean
+module
+
+public import Lean
 
 /-! Integer determinant certificate for the distinct-Lobatto-site
 two-middle ERK10 causality seam. -/
+
+@[expose] public section
 namespace RKResearch.ERK10InvisibleTwoMiddleGate
 open Lean.Grind
 set_option linter.unusedSectionVars false

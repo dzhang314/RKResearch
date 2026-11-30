@@ -1,4 +1,6 @@
-/-! Denominator-free scalar transformations of the unordered-extras profile. -/
+module
+
+/-! Denominator-free scalar transformations of the unordered-extras profile. -/@[expose] public section
 namespace RKResearch.ERK11SparseFlankProfileGate
 open Lean.Grind
 variable {R : Type} [CommRing R]

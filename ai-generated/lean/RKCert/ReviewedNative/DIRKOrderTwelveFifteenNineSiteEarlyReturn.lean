@@ -1,10 +1,14 @@
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.LinearCombination
-import Mathlib.Tactic.Ring
-import Mathlib.Tactic.NormNum
+module
+
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.LinearCombination
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.NormNum
 
 /-! Exact normalized scalar elimination gates for the single live pair in
     the nine-site weighted reverse DIRK12 equality frame. -/
+
+@[expose] public section
 namespace RKResearch.Certified.Graded.OrderTwelveFifteen.NineSiteEarlyReturn
 
 variable {K : Type*} [Field K] [CharZero K]

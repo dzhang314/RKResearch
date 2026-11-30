@@ -1,4 +1,8 @@
 
+module
+
+@[expose] public section
+
 private theorem det3_zero_of_kernel (a b c d e f g h i v u : K)
     (h1 : u*b+v*a+c=0) (h2 : u*e+v*d+f=0) (h3 : u*h+v*g+i=0) :
     det3 a b c d e f g h i = 0 := by

@@ -1,4 +1,8 @@
-import RKCert.LobattoFactors
+module
+
+public import RKCert.LobattoFactors
+
+@[expose] public section
 
 #print axioms RKCert.FixedFactor.good_prime
 #print axioms RKCert.FixedFactor.select_monic_factor

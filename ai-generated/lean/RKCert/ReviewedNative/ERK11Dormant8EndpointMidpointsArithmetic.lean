@@ -1,4 +1,6 @@
-/-! No singular endpoint hull or two-state pivot in the midpoint test. -/
+module
+
+/-! No singular endpoint hull or two-state pivot in the midpoint test. -/@[expose] public section
 namespace RKResearch.ERK11Dormant8EndpointMidpointsArithmetic
 open Lean.Grind
 

@@ -1,6 +1,10 @@
-import DecoderSemantics
-import LowTailCode
-import ClockLowTail
+module
+
+public import DecoderSemantics
+public import LowTailCode
+public import ClockLowTail
+
+@[expose] public section
 
 namespace ERKPhysical.ClockMesh
 open Cards ERK11ClockDecoder Finset
@@ -52,8 +56,8 @@ private theorem mixNonzero : 1+v mixAddr≠0 := by
   rw [←r]
   exact nz_sound (by decide +kernel)
 
-private theorem rawOneThird : v oneThirdAddr=(1:ℝ)/3 :=
-  (literal_rep 1 3) oneThirdAddr (by decide +kernel)
+private theorem rawOneThird : v oneThirdAddr=(1:ℝ)/3 := by
+  simpa only [Int.cast_one, Nat.cast_ofNat] using (literal_rep 1 3) oneThirdAddr (by decide +kernel)
 
 private theorem scale_link : v scaleAddr * v wAddr = (1:ℝ)/3 := by
   have h := (divRep (immediate oneThirdAddr) (immediate wAddr)) scaleAddr scale_gate

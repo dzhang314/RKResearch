@@ -1,6 +1,10 @@
-import Mathlib.Tactic.Ring.Basic
+module
+
+public import Mathlib.Tactic.Ring.Basic
 
 /-! Scalar receipts for the shared-clock one-extra-D boundary chart. -/
+
+@[expose] public section
 namespace RKResearch.Certified.SDIRKEightDirtySevenQuadraticSharedOneExtraD
 
 variable {R : Type*} [CommRing R]

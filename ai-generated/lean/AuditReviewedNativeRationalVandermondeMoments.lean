@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.RationalVandermondeMoments
+module
+
+public import RKCert.ReviewedNative.RationalVandermondeMoments
+
+@[expose] public section
 
 open RKResearch.Certified.RationalMoments
 open scoped BigOperators

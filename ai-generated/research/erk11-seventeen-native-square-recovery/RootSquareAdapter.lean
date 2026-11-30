@@ -1,5 +1,9 @@
-import Sharper
-import SquareRegisters
+module
+
+public import Sharper
+public import SquareRegisters
+
+@[expose] public section
 
 namespace ERK11Square
 open ERKShort

@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderElevenInvisibleSixCubicLiveDiscriminant
+module
+
+public import RKCert.ReviewedNative.DIRKOrderElevenInvisibleSixCubicLiveDiscriminant
+
+@[expose] public section
 
 #check RKResearch.Certified.Graded.OrderElevenInvisibleSixCubicLiveDiscriminant.cubic_double_factor
 #check RKResearch.Certified.Graded.OrderElevenInvisibleSixCubicLiveDiscriminant.repeated_cubic_slots

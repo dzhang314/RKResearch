@@ -1,4 +1,6 @@
-/-! Scalar division-free gates for the switched-plateau mixed primitive proof. -/
+module
+
+/-! Scalar division-free gates for the switched-plateau mixed primitive proof. -/@[expose] public section
 namespace RKResearch.ERK11SwitchedPlateauPrimitiveGate
 open Lean.Grind
 variable {R : Type} [CommRing R]

@@ -1,4 +1,9 @@
 """Deterministically compile exactly the eight frozen rational equations to a small SLP, with CSE."""
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "tools"))
+from generated_lean import module_style
+
 from fractions import Fraction as F
 from pathlib import Path
 import json,sys
@@ -70,6 +75,7 @@ packed=[(k*base+l)*base+r for k,l,r in ops2]
 for j in range(0,len(packed),120):lines.append('def chunk'+str(j//120)+' : Array Nat := '+arr(packed[j:j+120]))
 lines+=['def program : Array Nat := '+' ++ '.join('chunk'+str(j)for j in range((len(packed)+119)//120)),'end ERKContraction','']
 text='\n'.join(lines);dest=ROOT/'Program.lean'
+text=module_style(text)
 if len(sys.argv)>1 and sys.argv[1]=='--write':dest.write_text(text)
 else:assert dest.read_text()==text
 print('8 direct rational residuals,',len(ops2),'reachable SSA operations including',len(consts),'rational constants;',sum(k==5 for k,l,r in ops2),'guarded inverses.')

@@ -1,10 +1,14 @@
-import Lean
+module
+
+public import Lean
 
 /-!
 Exact interval certificates for all 48 Jacobi clock charts in the
 two-carrier omitted half-plateau branch. Intervals are integer endpoints
 on a fixed rational grid, and multiplication rounds outwards.
 -/
+
+@[expose] public section
 namespace RKResearch.ERK11TwoCarrierOmittedPairGate
 set_option maxRecDepth 30000
 set_option maxHeartbeats 0

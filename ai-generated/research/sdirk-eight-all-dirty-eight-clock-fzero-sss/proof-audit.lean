@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightAllDirtyEightClockFZeroSSS
+module
+
+public import RKCert.Research.SDIRKEightAllDirtyEightClockFZeroSSS
+
+@[expose] public section
 
 open RKCert.Research.SDIRKEightAllDirtyEightClockFZeroSSS
 

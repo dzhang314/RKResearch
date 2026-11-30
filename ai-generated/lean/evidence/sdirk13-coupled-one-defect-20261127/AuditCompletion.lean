@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.OneDefectCompletion
+module
+
+public import RKCert.ReviewedNative.OneDefectCompletion
+
+@[expose] public section
 
 open RKResearch.Certified.OneDefectCompletion
 open scoped Matrix BigOperators

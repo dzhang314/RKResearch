@@ -1,7 +1,11 @@
-import PayReal
-import NextBush
+module
+
+public import PayReal
+public import NextBush
 
 /-! Conditional only on the finite stock arithmetic receipt inventory. -/
+
+@[expose] public section
 namespace ERK12Native.Physical
 open RKResearch ERK12Native.Root ERK12Native.Attach ERK12Native.SourceBudget
 

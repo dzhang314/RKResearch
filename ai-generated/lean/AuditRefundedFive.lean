@@ -1,4 +1,8 @@
-import RKCert.FiveDebutObstruction
+module
+
+public import RKCert.FiveDebutObstruction
+
+@[expose] public section
 #print axioms RKCert.FiveDebut.early_three
 #print axioms RKCert.FiveDebut.refund_fifth
 #print axioms RKCert.FiveDebut.response_at_paid

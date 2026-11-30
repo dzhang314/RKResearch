@@ -1,5 +1,9 @@
-import Init
+module
+
+public import Init
 /-! The complete residual quotients of the true silent-fourth star-head clock projections. -/
+
+@[expose] public section
 namespace RKCert.Portable.SDIRK8PureCubicStarSilentFourth
 set_option maxRecDepth 100000
 set_option maxHeartbeats 20000000

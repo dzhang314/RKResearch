@@ -1,8 +1,10 @@
+module
+
 /-!
 Core-only exact residue tests for the degree-12 numerator and the Jacobi
 quartic in the canonical rank-three third-copy chart. These are finite
 arithmetic gates, not a native theorem for the surrounding tableau.
--/
+-/@[expose] public section
 namespace RKResearch.Certified.DIRK12JacobiRankThree
 
 def numerator (x : Int) : Int :=

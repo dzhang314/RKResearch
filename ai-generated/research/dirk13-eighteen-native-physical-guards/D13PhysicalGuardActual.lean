@@ -1,4 +1,8 @@
-import D13PhysicalIntervalSound
+module
+
+public import D13PhysicalIntervalSound
+
+@[expose] public section
 
 namespace RKResearch.Certified.Graded.DIRK13Density
 

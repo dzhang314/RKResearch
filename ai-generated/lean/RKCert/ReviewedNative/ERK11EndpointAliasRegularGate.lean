@@ -1,4 +1,6 @@
-/-! Local endpoint chronology and exact scalar denial at the regular good place. -/
+module
+
+/-! Local endpoint chronology and exact scalar denial at the regular good place. -/@[expose] public section
 namespace RKResearch.ERK11EndpointAliasRegularGate
 open Lean.Grind
 

@@ -1,4 +1,8 @@
-import RKCert.DirkOrder17FullCharZero
+module
+
+public import RKCert.DirkOrder17FullCharZero
+
+@[expose] public section
 #print axioms RKCert.SevenPort.map_d5
 #print axioms RKCert.SevenPort.eval_minor
 #print axioms RKCert.SevenPort.degree_minor

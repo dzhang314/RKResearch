@@ -1,6 +1,10 @@
 
-import SigmaScalarCode
-import SigmaRough
+module
+
+public import SigmaScalarCode
+public import SigmaRough
+
+@[expose] public section
 
 namespace ERKPhysical.BetaTables
 open Cards ClockMesh NativeScalar FinalQuadratic HeadBasis Donor Polynomial Finset

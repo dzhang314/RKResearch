@@ -1,4 +1,8 @@
-import CloneModePool
+module
+
+public import CloneModePool
+
+@[expose] public section
 
 namespace ERKPhysical.HeadBasis
 open ClockMesh NativeScalar FinalQuadratic ERKEndpoint ERKEndpoint.Reviewed

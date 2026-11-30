@@ -1,7 +1,11 @@
-import AttachRead
-import MemoData
-import FormsData
-import RawScalarData
+module
+
+public import AttachRead
+public import MemoData
+public import FormsData
+public import RawScalarData
+
+@[expose] public section
 namespace ERK12Native.Attach
 open Lean.Grind QuadPacked SourceBudget
 open ERK12Native.Root

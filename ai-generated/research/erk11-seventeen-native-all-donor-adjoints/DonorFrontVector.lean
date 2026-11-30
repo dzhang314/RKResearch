@@ -1,4 +1,8 @@
-import DonorResidualPhysical
+module
+
+public import DonorResidualPhysical
+
+@[expose] public section
 
 namespace ERKPhysical.BetaTables
 open ClockMesh NativeScalar Donor Cards Finset

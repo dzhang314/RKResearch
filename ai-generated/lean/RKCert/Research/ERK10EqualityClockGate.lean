@@ -1,6 +1,10 @@
-import Lean
+module
+
+public import Lean
 
 /-! Paid scalar leaves for the all-live explicit order-ten equality case. -/
+
+@[expose] public section
 namespace RKResearch.ERK10EqualityClockGate
 open Lean.Grind
 variable {K : Type} [Field K]

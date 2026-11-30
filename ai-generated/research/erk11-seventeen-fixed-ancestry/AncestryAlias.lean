@@ -1,4 +1,8 @@
-import Init
+module
+
+public import Init
+
+@[expose] public section
 namespace ERK11StepanovAncestry
 set_option maxRecDepth 30000
 set_option maxHeartbeats 0

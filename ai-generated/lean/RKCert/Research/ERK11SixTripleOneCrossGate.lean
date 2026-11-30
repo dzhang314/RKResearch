@@ -1,9 +1,13 @@
-import Lean
+module
+
+public import Lean
 
 /-!
 Exact interval checks of the literal seventh-row primitive in the
 remaining one-cross, zero-mass active triple chart.
 -/
+
+@[expose] public section
 namespace RKResearch.ERK11SixTripleOneCrossGate
 set_option maxRecDepth 30000
 set_option maxHeartbeats 0

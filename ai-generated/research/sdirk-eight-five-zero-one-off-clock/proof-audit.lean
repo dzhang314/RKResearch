@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightFiveZeroOneOffClock
+module
+
+public import RKCert.Research.SDIRKEightFiveZeroOneOffClock
+
+@[expose] public section
 open RKResearch.Certified.SDIRKEightFiveZeroOneOffClock
 #check fifth_clock_moment_elimination
 #check fifth_clock_pinned_when_nonzero

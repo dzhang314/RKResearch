@@ -1,4 +1,6 @@
-/-! Ring gates for the ten-active singleton chart and its primitive cuts. -/
+module
+
+/-! Ring gates for the ten-active singleton chart and its primitive cuts. -/@[expose] public section
 namespace RKResearch.ERK11TenActiveMomentGate
 open Lean.Grind
 variable {R : Type} [CommRing R]

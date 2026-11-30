@@ -1,4 +1,6 @@
-/-! Scalar cores of the repeat before the third distinct clean label. -/
+module
+
+/-! Scalar cores of the repeat before the third distinct clean label. -/@[expose] public section
 namespace RKResearch.ERK11EarlyRepeat
 open Lean.Grind
 

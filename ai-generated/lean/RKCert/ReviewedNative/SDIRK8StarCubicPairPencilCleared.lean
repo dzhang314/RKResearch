@@ -1,7 +1,11 @@
-import Init
+module
+
+public import Init
 
 /-! Portable cleared integer mirrors for the actual star two-clock
 symmetric ingress and rank-safe two-coefficient recovery. -/
+
+@[expose] public section
 namespace RKCert.Portable.SDIRK8StarCubicPairPencilCleared
 
 theorem lostSixthCoefficientFixesPairProductCleared

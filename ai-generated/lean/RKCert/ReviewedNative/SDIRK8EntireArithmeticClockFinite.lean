@@ -1,5 +1,9 @@
-import Init
+module
+
+public import Init
 /-! Arithmetic whole-front clock and finite ratio exact residue gates. -/
+
+@[expose] public section
 namespace RKCert.Portable.SDIRK8EntireArithmeticClockFinite
 set_option maxRecDepth 100000
 set_option maxHeartbeats 20000000

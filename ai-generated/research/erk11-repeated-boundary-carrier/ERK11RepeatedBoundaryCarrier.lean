@@ -1,5 +1,7 @@
+module
+
 /-! Portable arithmetic for a single repeated boundary in the three-carrier chart.
-The mathematical bridge uses actual mixed flags, not ordinary reverse order eleven. -/
+The mathematical bridge uses actual mixed flags, not ordinary reverse order eleven. -/@[expose] public section
 namespace RKResearch.ERK11RepeatedBoundaryCarrier
 open Lean.Grind
 

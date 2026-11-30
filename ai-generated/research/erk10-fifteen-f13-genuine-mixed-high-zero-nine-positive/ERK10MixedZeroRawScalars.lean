@@ -1,7 +1,11 @@
-import Init
+module
+
+public import Init
 
 /-! Two raw coefficient receipts for the genuinely invisible high x=0
 branch. Here visible means a nonzero forward clock. -/
+
+@[expose] public section
 namespace RKCert.ERK10MixedZeroRawScalars
 
 open Lean

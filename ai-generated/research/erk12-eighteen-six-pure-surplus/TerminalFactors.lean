@@ -1,4 +1,8 @@
-import Init
+module
+
+public import Init
+
+@[expose] public section
 
 set_option maxRecDepth 20000
 set_option maxHeartbeats 0

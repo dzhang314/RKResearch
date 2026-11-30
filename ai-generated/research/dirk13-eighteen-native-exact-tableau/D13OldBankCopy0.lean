@@ -1,4 +1,8 @@
-import D13OldBankData
+module
+
+public import D13OldBankData
+
+@[expose] public section
 
 namespace RKResearch.Certified.Graded.DIRK13Old
 

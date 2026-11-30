@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderTenFixedCoreTwoOffScalar
+module
+
+public import RKCert.ReviewedNative.DIRKOrderTenFixedCoreTwoOffScalar
+
+@[expose] public section
 
 open RKResearch.Certified.Graded.FixedCoreTwoOffScalar
 

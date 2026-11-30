@@ -1,4 +1,6 @@
-/-! Cleared scalar bridges in the normalized DIRK11 one-dirty census. -/
+module
+
+/-! Cleared scalar bridges in the normalized DIRK11 one-dirty census. -/@[expose] public section
 namespace RKResearch.DIRK11OneDirtyHeads
 open Lean.Grind
 variable {R : Type} [CommRing R]

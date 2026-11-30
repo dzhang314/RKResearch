@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderTenUniformOneOffPolynomialScalar
+module
+
+public import RKCert.ReviewedNative.DIRKOrderTenUniformOneOffPolynomialScalar
+
+@[expose] public section
 
 open RKResearch.Certified.Graded.UniformOneOffPolynomialScalar
 

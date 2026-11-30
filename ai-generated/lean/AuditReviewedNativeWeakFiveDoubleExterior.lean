@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ERKOrder16WeakFiveDoubleExterior
+module
+
+public import RKCert.ReviewedNative.ERKOrder16WeakFiveDoubleExterior
+
+@[expose] public section
 
 open Polynomial RKCert.ReviewedNative.PositiveRule19
 open RKCert.ReviewedNative.FiniteOrderedSigns

@@ -1,7 +1,11 @@
-import Init
+module
+
+public import Init
 
 /-! The sixteen ordered common-root choices in the nine-clock collar.
 The product over the full characteristic-zero orbit is discussed in the note. -/
+
+@[expose] public section
 namespace RKResearch.ERK10SingleGhostNinePatterns
 private def roots : List Nat := [6,8,30,32]
 private def hroots : List Nat := 0::roots

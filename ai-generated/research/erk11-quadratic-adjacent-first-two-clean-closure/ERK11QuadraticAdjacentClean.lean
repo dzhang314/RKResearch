@@ -1,4 +1,6 @@
-/-! Cleared scalar consequences of two actual adjacent clean rows. -/
+module
+
+/-! Cleared scalar consequences of two actual adjacent clean rows. -/@[expose] public section
 namespace RKResearch.ERK11QuadraticAdjacentClean
 open Lean.Grind
 

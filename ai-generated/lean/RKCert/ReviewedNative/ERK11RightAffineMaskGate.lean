@@ -1,4 +1,6 @@
-/-! Core field cancellation for the physical right plateau collision. -/
+module
+
+/-! Core field cancellation for the physical right plateau collision. -/@[expose] public section
 namespace RKResearch.ERK11RightAffineMaskGate
 open Lean.Grind
 

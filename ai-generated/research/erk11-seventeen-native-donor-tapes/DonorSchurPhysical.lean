@@ -1,5 +1,9 @@
-import DonorTapeInstances
-import DonorSchurCode
+module
+
+public import DonorTapeInstances
+public import DonorSchurCode
+
+@[expose] public section
 
 namespace ERKPhysical.Donor
 open Cards ClockMesh NativeScalar Finset

@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ERK17TinySupportDispatch
+module
+
+public import RKCert.ReviewedNative.ERK17TinySupportDispatch
+
+@[expose] public section
 
 open RKResearch RKResearch.Certified.ERK17
 open RKResearch.Certified.Graded RKResearch.Certified.Graded.Reverse

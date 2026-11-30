@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.GroupedTerminalRefund
+module
+
+public import RKCert.ReviewedNative.GroupedTerminalRefund
+
+@[expose] public section
 
 open RKResearch.Certified.GroupedTerminalRefund
 

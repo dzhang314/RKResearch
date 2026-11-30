@@ -1,4 +1,6 @@
-/-! Denominator-cleared argument for the literal sole mixed overlap. -/
+module
+
+/-! Denominator-cleared argument for the literal sole mixed overlap. -/@[expose] public section
 namespace RKResearch.ERK11Dormant8CentralReverseLiveArithmetic
 open Lean.Grind
 

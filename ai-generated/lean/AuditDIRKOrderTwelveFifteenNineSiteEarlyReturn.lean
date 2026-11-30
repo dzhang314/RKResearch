@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderTwelveFifteenNineSiteEarlyReturn
+module
+
+public import RKCert.ReviewedNative.DIRKOrderTwelveFifteenNineSiteEarlyReturn
+
+@[expose] public section
 
 open RKResearch.Certified.Graded.OrderTwelveFifteen.NineSiteEarlyReturn
 

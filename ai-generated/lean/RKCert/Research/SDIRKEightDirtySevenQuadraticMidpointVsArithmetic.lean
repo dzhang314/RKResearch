@@ -1,6 +1,10 @@
-import Mathlib.Tactic.Ring.Basic
+module
+
+public import Mathlib.Tactic.Ring.Basic
 
 /-! Scalar exact ratio clearing at the variable midpoint obstruction. -/
+
+@[expose] public section
 namespace RKResearch.Certified.SDIRKEightDirtySevenQuadraticMidpointVsArithmetic
 
 variable {R : Type*} [CommRing R]

@@ -1,10 +1,14 @@
-import ShortKernelBase
-import BanachRoot
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.NormNum
-import Mathlib.Tactic.Positivity
-import Mathlib.Tactic.Ring
-import Mathlib.Tactic.FieldSimp
+module
+
+public import ShortKernelBase
+public import BanachRoot
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.NormNum
+public import Mathlib.Tactic.Positivity
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.FieldSimp
+
+@[expose] public section
 namespace ERKShort
 namespace Box
 def bound (a : Box) (x : ℝ) : Prop := (a.lo:ℝ)≤x*(U:ℝ) ∧ x*(U:ℝ)≤(a.hi:ℝ)
@@ -122,10 +126,12 @@ theorem bound_inv {a v : Box} {x : ℝ} (ha : a.bound x) (iv : a.inv?=some v) :
       calc (U:ℝ)*U/a.hi = U*U*(1/(a.hi:ℝ)) := by ring
            _ ≤ U*U*(1/(x*U)) := mul_le_mul_of_nonneg_left c.1 (mul_self_nonneg (U:ℝ))
            _ = x⁻¹*(U:ℝ) := by field_simp
-    · apply le_trans _ e
+    · change x⁻¹*(U:ℝ) ≤ ((-floorDiv (-(U * U)) a.lo : Int) : ℝ)
+      push_cast
       calc x⁻¹*(U:ℝ) = U*U*(1/(x*U)) := by field_simp
            _ ≤ U*U*(1/(a.lo:ℝ)) := mul_le_mul_of_nonneg_left c.2 (mul_self_nonneg (U:ℝ))
            _ = (U:ℝ)*U/a.lo := by ring
+           _ ≤ -↑(floorDiv (-(U * U)) a.lo) := e
   next => contradiction
 
 #print axioms bound_mul

@@ -1,10 +1,14 @@
-import RKCert.Research.WeightedOrderNineGram
-import Mathlib.Data.Rat.Cast.Order
-import Mathlib.Data.Fintype.Fin
-import Mathlib.Tactic.FinCases
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.NormNum
-import Mathlib.Tactic.Ring
+module
+
+public import RKCert.Research.WeightedOrderNineGram
+public import Mathlib.Data.Rat.Cast.Order
+public import Mathlib.Data.Fintype.Fin
+public import Mathlib.Tactic.FinCases
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.NormNum
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
 
 namespace RKResearch.WeightedOrderNineGram
 

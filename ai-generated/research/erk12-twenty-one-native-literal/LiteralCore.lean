@@ -1,4 +1,8 @@
-import Congruence
+module
+
+public import Congruence
+
+@[expose] public section
 namespace ERK12Native
 open Lean.Grind
 attribute [local instance] Lean.Grind.Ring.intCast

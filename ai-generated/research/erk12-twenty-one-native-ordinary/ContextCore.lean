@@ -1,8 +1,12 @@
-import PowersData
-import Catalogue
+module
+
+public import PowersData
+public import Catalogue
 
 /-! Literal weighted words and scalar source gates. Leading clock
 multiplications are represented by checked powers, not repeated data. -/
+
+@[expose] public section
 namespace ERK12Native.Attach
 open QuadPacked Lean.Grind SourceBudget
 open ERK12Native.Root

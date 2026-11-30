@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.SingleQuadraticClockGradeThree
+module
+
+public import RKCert.ReviewedNative.SingleQuadraticClockGradeThree
+
+@[expose] public section
 
 open RKResearch Module RKResearch.Certified.Graded
 

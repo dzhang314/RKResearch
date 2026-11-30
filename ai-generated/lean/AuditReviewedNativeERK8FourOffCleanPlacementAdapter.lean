@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ERK8FourOffCleanPlacementAdapter
+module
+
+public import RKCert.ReviewedNative.ERK8FourOffCleanPlacementAdapter
+
+@[expose] public section
 
 open Polynomial RKResearch RKResearch.Certified.Graded
 open RKResearch.Certified.Graded.OneOff RKResearch.Certified.Graded.FourOffPhysical

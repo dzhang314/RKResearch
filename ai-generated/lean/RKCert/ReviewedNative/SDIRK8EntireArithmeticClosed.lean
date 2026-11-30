@@ -1,7 +1,11 @@
-import Init
+module
+
+public import Init
 /-! Ordinary polynomial Bezout receipt over F_65521 for the paid original
     arithmetic-front diagonal. The lists are encoded least coefficient first
     in base 2^48. All digit and no-carry bounds are verified below. -/
+
+@[expose] public section
 namespace RKCert.Portable.SDIRK8EntireArithmeticClosed
 set_option exponentiation.threshold 4096
 set_option maxHeartbeats 100000000

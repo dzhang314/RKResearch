@@ -1,5 +1,9 @@
-import Init
+module
+
+public import Init
 /-! Arithmetic four Gauss-contact residue and real-bracket gates. -/
+
+@[expose] public section
 namespace RKCert.Portable.SDIRK8ArithmeticFourGaussContacts
 set_option maxRecDepth 100000
 set_option maxHeartbeats 20000000

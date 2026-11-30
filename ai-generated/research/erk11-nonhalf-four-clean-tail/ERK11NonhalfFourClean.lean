@@ -1,5 +1,7 @@
+module
+
 /-! Denominator-cleared scalar cores of the four-clean nonhalf chart.
-Numerical RK support and real root isolation are handled in README.md. -/
+Numerical RK support and real root isolation are handled in README.md. -/@[expose] public section
 namespace RKResearch.ERK11NonhalfFourClean
 open Lean.Grind
 set_option maxHeartbeats 0

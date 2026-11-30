@@ -1,4 +1,6 @@
-/-! Scalar endpoint normalization and the exact local field witnesses. -/
+module
+
+/-! Scalar endpoint normalization and the exact local field witnesses. -/@[expose] public section
 namespace RKResearch.ERK11Dormant8LeftEndpointExitArithmetic
 open Lean.Grind
 

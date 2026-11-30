@@ -1,4 +1,8 @@
-import RKCert.ERKOrderEightLobatto
+module
+
+public import RKCert.ERKOrderEightLobatto
+
+@[expose] public section
 
 #print axioms RKCert.Paired.on_primitive_exact
 #print axioms RKCert.Paired.on_primitive_zero_of_prefix

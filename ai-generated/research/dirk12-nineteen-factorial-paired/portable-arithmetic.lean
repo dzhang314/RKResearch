@@ -1,4 +1,6 @@
-/-! Mathlib-free arithmetic checks; they do not check the tableau's order. -/
+module
+
+/-! Mathlib-free arithmetic checks; they do not check the tableau's order. -/@[expose] public section
 namespace DIRK12FactorialNineteenPortable
 
 abbrev denominator : Nat := 16907942895782400000

@@ -1,4 +1,8 @@
-import FifthCalibration
+module
+
+public import FifthCalibration
+
+@[expose] public section
 set_option linter.unusedSimpArgs false
 set_option maxHeartbeats 1800000
 namespace RKCert.DIRK13FifthEight

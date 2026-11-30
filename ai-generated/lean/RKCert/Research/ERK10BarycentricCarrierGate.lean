@@ -1,6 +1,10 @@
-import Lean
+module
+
+public import Lean
 
 /-! Scalar receipts for the positive-cardinality pooled tail cases. -/
+
+@[expose] public section
 namespace RKResearch.ERK10BarycentricCarrierGate
 open Lean.Grind
 variable {K : Type} [Field K]

@@ -1,4 +1,6 @@
-import Lean
+module
+
+public import Lean
 
 /-!
 # The shift-two weighted one-off arithmetic gates
@@ -7,6 +9,8 @@ The early single- and double-fibre scalar tests are checked by generic
 commutative-field identities and a closed integer coefficient certificate.
 The weighted rooted profile derivation is in the companion proof.
 -/
+
+@[expose] public section
 namespace RKResearch.OneOffShiftTwoGate
 open Lean.Grind
 attribute [local instance] Ring.intCast

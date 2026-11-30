@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRK10FactorialThirteen
+module
+
+public import RKCert.ReviewedNative.DIRK10FactorialThirteen
+
+@[expose] public section
 
 open RKResearch.Certified.DIRK10FactorialThirteenFlagReplay
 #check @transport

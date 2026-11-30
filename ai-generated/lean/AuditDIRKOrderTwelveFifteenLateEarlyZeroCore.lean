@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderTwelveFifteenLateEarlyZeroCore
+module
+
+public import RKCert.ReviewedNative.DIRKOrderTwelveFifteenLateEarlyZeroCore
+
+@[expose] public section
 
 open RKResearch.Certified.Graded.OrderTwelveFifteen.LateEarlyZeroCore
 

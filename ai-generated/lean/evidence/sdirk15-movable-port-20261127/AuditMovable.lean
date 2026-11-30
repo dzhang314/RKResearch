@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.MovablePurePort
+module
+
+public import RKCert.ReviewedNative.MovablePurePort
+
+@[expose] public section
 
 open RKResearch RKResearch.Certified.TwoDonorDense
 open scoped Matrix FiniteRootedTree

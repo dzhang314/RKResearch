@@ -1,4 +1,8 @@
-import ClockMeshCode
+module
+
+public import ClockMeshCode
+
+@[expose] public section
 
 namespace ERKPhysical.ClockMesh
 open Cards

@@ -1,4 +1,8 @@
-import Init
+module
+
+public import Init
+
+@[expose] public section
 namespace RKCert.DIRK13Golden
 variable {R : Type u} [Lean.Grind.CommRing R]
 /-- The numerator needed to reject a scalar return to a golden polar

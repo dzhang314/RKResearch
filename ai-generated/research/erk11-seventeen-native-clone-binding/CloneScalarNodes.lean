@@ -1,8 +1,12 @@
-import CloneRows
-import CloneAffinePolynomials
-import CardPayout
-import LowSevenNative
-import HighClockTaps
+module
+
+public import CloneRows
+public import CloneAffinePolynomials
+public import CardPayout
+public import LowSevenNative
+public import HighClockTaps
+
+@[expose] public section
 
 namespace ERKPhysical.ClockMesh
 open Cards Finset Polynomial ERK11CloneLagrange

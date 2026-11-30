@@ -1,5 +1,9 @@
-import RKCert.ReviewedNative.QuadraticClockEscape
-import RKCert.ReviewedNative.MinimalDefectClean
+module
+
+public import RKCert.ReviewedNative.QuadraticClockEscape
+public import RKCert.ReviewedNative.MinimalDefectClean
+
+@[expose] public section
 
 open RKResearch Module RKResearch.Certified.Graded
 

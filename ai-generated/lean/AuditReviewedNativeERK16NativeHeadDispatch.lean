@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ERKOrder16NativeHeadDispatch
+module
+
+public import RKCert.ReviewedNative.ERKOrder16NativeHeadDispatch
+
+@[expose] public section
 
 open RKResearch Module Polynomial RKCert.Endpoint.WeightedClock
 open RKResearch.Certified.Graded RKResearch.Certified.Graded.Reverse

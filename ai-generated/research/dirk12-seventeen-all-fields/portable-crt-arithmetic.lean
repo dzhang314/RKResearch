@@ -1,4 +1,8 @@
 /- Arithmetic-only CRT receipts; do not import the rooted-tree proof. -/
+module
+
+@[expose] public section
+
 namespace DIRK12BooleSeventeenPrimeCRTPortable
 
 def modulus : Nat := 14583127

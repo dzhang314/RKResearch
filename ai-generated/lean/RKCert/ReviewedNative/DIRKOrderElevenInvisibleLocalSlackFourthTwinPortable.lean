@@ -1,4 +1,8 @@
-import Lean
+module
+
+public import Lean
+
+@[expose] public section
 
 namespace RKCert.ReviewedNative.DIRKOrderElevenInvisibleLocalSlackFourthTwinPortable
 

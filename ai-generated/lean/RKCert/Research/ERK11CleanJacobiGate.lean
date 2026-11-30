@@ -1,6 +1,10 @@
-import Lean
+module
+
+public import Lean
 
 /-! Exact coefficient gate for the two-weight clean-node reduction. -/
+
+@[expose] public section
 namespace RKResearch.ERK11CleanJacobiGate
 open Lean.Grind
 variable {K : Type} [Field K]

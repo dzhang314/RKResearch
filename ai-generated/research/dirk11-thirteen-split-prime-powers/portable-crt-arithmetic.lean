@@ -1,4 +1,8 @@
-import Init
+module
+
+public import Init
+
+@[expose] public section
 
 /- Arithmetic of the largest CRT literal. Full rooted conditions are replayed separately. -/
 namespace DIRK11SplitCRT

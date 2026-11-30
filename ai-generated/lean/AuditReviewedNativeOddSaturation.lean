@@ -1,5 +1,9 @@
-import RKCert.ReviewedNative.OddForwardBudget
-import RKCert.ReviewedNative.OrderNineReverseChart
+module
+
+public import RKCert.ReviewedNative.OddForwardBudget
+public import RKCert.ReviewedNative.OrderNineReverseChart
+
+@[expose] public section
 
 #print axioms RKResearch.Certified.Graded.Reverse.odd_midpoint_floor
 #print axioms RKResearch.Certified.Graded.Reverse.odd_horizon_of_rank

@@ -1,4 +1,8 @@
-import DonorResidualCode
+module
+
+public import DonorResidualCode
+
+@[expose] public section
 
 namespace ERKPhysical.Donor
 open Cards ClockMesh ERKShort

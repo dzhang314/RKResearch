@@ -1,4 +1,6 @@
-/-! Portable cleared scalar gates for a second old-number ghost alias. -/
+module
+
+/-! Portable cleared scalar gates for a second old-number ghost alias. -/@[expose] public section
 namespace RKResearch.DIRK11OldAliasSecond
 open Lean.Grind
 variable {R : Type} [CommRing R]

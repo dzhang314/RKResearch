@@ -1,6 +1,10 @@
-import Lean
+module
+
+public import Lean
 
 /-! Exact contacts for the dependent reversed ghost at physical stage 13. -/
+
+@[expose] public section
 namespace RKResearch.ERK10SingleGhostDependentThirteenGate
 open Lean.Grind
 set_option linter.unusedSectionVars false

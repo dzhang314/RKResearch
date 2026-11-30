@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRK12MidpointMomentTransfers
+module
+
+public import RKCert.ReviewedNative.DIRK12MidpointMomentTransfers
+
+@[expose] public section
 
 open RKResearch.Certified.DIRK12MidpointMomentTransfers
 

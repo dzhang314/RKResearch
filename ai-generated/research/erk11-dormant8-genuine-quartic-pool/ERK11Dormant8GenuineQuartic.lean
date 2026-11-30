@@ -1,4 +1,6 @@
-/-! Portable scalar cores; the field transfers and actual tableau hypotheses are separate. -/
+module
+
+/-! Portable scalar cores; the field transfers and actual tableau hypotheses are separate. -/@[expose] public section
 namespace RKResearch.ERK11Dormant8GenuineQuartic
 open Lean.Grind
 theorem quarticClockMoment {R : Type} [CommRing R]

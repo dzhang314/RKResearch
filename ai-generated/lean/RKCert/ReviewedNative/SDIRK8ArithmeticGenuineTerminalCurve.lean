@@ -1,5 +1,9 @@
-import Init
+module
+
+public import Init
 /-! Proper exceptional loci on the removed arithmetic terminal components. -/
+
+@[expose] public section
 namespace RKCert.Portable.SDIRK8ArithmeticGenuineTerminalCurve
 set_option maxRecDepth 100000
 set_option maxHeartbeats 20000000

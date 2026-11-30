@@ -1,5 +1,9 @@
-import RKCert.ReviewedNative.ReverseMeasuredCapacity
-import RKCert.ReviewedNative.EndpointAdjoint
+module
+
+public import RKCert.ReviewedNative.ReverseMeasuredCapacity
+public import RKCert.ReviewedNative.EndpointAdjoint
+
+@[expose] public section
 
 open RKResearch Module RKResearch.Certified.Graded RKResearch.Certified.Graded.Reverse
 

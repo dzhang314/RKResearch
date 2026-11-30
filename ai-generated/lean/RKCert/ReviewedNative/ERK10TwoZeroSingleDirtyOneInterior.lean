@@ -1,4 +1,8 @@
-import Init
+module
+
+public import Init
+
+@[expose] public section
 namespace RKResearch.ERK10TwoZeroSingleDirtyOneInterior
 private def valR (m w x : Nat) (q : List Nat) : Nat :=
   q.foldl (fun v a => if a==w then v else (v*(x+m-a))%m) 1

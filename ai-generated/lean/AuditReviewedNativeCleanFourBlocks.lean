@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.LocalLinearCleanFourMassHull
+module
+
+public import RKCert.ReviewedNative.LocalLinearCleanFourMassHull
+
+@[expose] public section
 
 open RKResearch Polynomial
 open RKResearch.Certified.Graded RKResearch.Certified.Graded.Reverse

@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ERKTerminalDeformation
+module
+
+public import RKCert.ReviewedNative.ERKTerminalDeformation
+
+@[expose] public section
 
 open RKResearch RKResearch.Certified.Graded
 open RKResearch.Certified.Graded.TerminalDeformation

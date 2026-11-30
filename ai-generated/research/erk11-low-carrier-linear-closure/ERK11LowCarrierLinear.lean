@@ -1,4 +1,6 @@
-/-! Cleared scalar read for the leading-coefficient / point-residue pair. -/
+module
+
+/-! Cleared scalar read for the leading-coefficient / point-residue pair. -/@[expose] public section
 namespace RKResearch.ERK11LowCarrierLinear
 open Lean.Grind
 

@@ -1,7 +1,11 @@
-import Init
+module
+
+public import Init
 
 /-! Core-only versions of the cleared scalar checks. The explicit
 zero-product hypothesis in `signedOrdinal` is satisfied by any domain. -/
+
+@[expose] public section
 namespace RKCert.ReviewedNative.SDIRK8QuadraticReverseMixedQuinticTailLossCore
 
 variable {R : Type u} [Lean.Grind.CommRing R]

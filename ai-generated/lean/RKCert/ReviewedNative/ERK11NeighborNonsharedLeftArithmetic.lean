@@ -1,4 +1,6 @@
-/-! Denominator-free scalar consequence of the compact left temporal rank-loss moments. -/
+module
+
+/-! Denominator-free scalar consequence of the compact left temporal rank-loss moments. -/@[expose] public section
 namespace RKResearch.ERK11NeighborNonsharedLeftArithmetic
 open Lean.Grind
 

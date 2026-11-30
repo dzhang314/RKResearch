@@ -1,4 +1,8 @@
-import DonorTapeCode
+module
+
+public import DonorTapeCode
+
+@[expose] public section
 
 namespace ERKPhysical.Donor
 open Cards ClockMesh

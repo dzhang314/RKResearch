@@ -1,4 +1,6 @@
-/-! Portable scalar gates for the nonzero-pool symmetric-central-alias exit. -/
+module
+
+/-! Portable scalar gates for the nonzero-pool symmetric-central-alias exit. -/@[expose] public section
 namespace RKResearch.ERK11CentralAliasProfileGate
 open Lean.Grind
 variable {R : Type} [CommRing R]

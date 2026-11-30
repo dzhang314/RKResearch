@@ -1,9 +1,13 @@
-import Mathlib.Tactic.Ring.Basic
+module
+
+public import Mathlib.Tactic.Ring.Basic
 
 /-!
 Division-free affine and two-atom identities for the final silent-ghost
 case. The actual flag ingress and exact algebraic fibres are separate.
 -/
+
+@[expose] public section
 
 namespace RKResearch.Certified.SDIRKEightSevenZeroFinalArithmeticGhost
 

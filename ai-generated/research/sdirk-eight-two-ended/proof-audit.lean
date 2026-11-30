@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightTwoEndedF11
+module
+
+public import RKCert.Research.SDIRKEightTwoEndedF11
+
+@[expose] public section
 
 open RKResearch.Certified.SDIRKEightTwoEndedF11
 

@@ -1,5 +1,9 @@
-import RefCore
-import Adjoint
+module
+
+public import RefCore
+public import Adjoint
+
+@[expose] public section
 namespace ERKPhysical
 noncomputable def arReal : Arithmetic ℝ := ⟨fun n d=>(n:ℝ)/d,(·+·),Neg.neg,(·*·),Inv.inv⟩
 def Represents (x : Ref) (y : ℝ) := ∀ i,x=some i→v i=y

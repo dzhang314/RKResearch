@@ -1,4 +1,6 @@
-/-! Inverse-free scalar receipts for the exactly-three fourth-number contact. -/
+module
+
+/-! Inverse-free scalar receipts for the exactly-three fourth-number contact. -/@[expose] public section
 namespace RKResearch.DIRK11WeightedFirstK3FourthContact
 open Lean.Grind
 variable {R : Type} [CommRing R]

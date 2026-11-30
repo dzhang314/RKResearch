@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderTwelveFifteenVariableGhostScalar
+module
+
+public import RKCert.ReviewedNative.DIRKOrderTwelveFifteenVariableGhostScalar
+
+@[expose] public section
 
 open Polynomial
 open RKResearch.Certified.Graded.OrderTwelveFifteen.VariableGhostScalar

@@ -1,4 +1,6 @@
-/-! Cleared ordinary calibration equations for two ghosts before the fourth. -/
+module
+
+/-! Cleared ordinary calibration equations for two ghosts before the fourth. -/@[expose] public section
 namespace RKResearch.DIRK11TwoPreFourthOrdinaryGuards
 open Lean.Grind
 variable {R : Type} [CommRing R]

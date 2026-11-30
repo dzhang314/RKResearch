@@ -1,6 +1,10 @@
-import Init
+module
+
+public import Init
 
 /-! Division-free four scalar moments, including the characteristic-13 singular cell. -/
+
+@[expose] public section
 namespace RKCert.ERK10F13PaidLateTerminal
 set_option maxHeartbeats 0
 set_option maxRecDepth 20000

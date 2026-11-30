@@ -1,6 +1,10 @@
-import Lean
+module
+
+public import Lean
 
 /-! The denominator-cleared common-clock entrance scaling and triplet exit. -/
+
+@[expose] public section
 namespace RKResearch.ERK10DoubledEntranceGate
 open Lean.Grind
 variable {K : Type} [Field K]

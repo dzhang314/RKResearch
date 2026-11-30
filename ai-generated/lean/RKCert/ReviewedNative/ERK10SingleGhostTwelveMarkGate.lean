@@ -1,6 +1,10 @@
-import Lean
+module
+
+public import Lean
 
 /-! Exact pointwise and finite-support arithmetic for the late-twelve ghost. -/
+
+@[expose] public section
 namespace RKResearch.ERK10SingleGhostTwelveMarkGate
 open Lean.Grind
 set_option linter.unusedSectionVars false

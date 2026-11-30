@@ -1,5 +1,9 @@
-import D13FifthAlgebra
-import Mathlib.Tactic.Linarith
+module
+
+public import D13FifthAlgebra
+public import Mathlib.Tactic.Linarith
+
+@[expose] public section
 
 namespace RKResearch.Certified.Graded.DIRK13Tail
 open D13RationalRoot

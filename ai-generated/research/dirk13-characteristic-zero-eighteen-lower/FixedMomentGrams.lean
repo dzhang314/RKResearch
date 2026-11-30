@@ -1,4 +1,8 @@
-import Init
+module
+
+public import Init
+
+@[expose] public section
 
 namespace RKCert.DIRK13FixedMomentGrams
 set_option maxRecDepth 15000

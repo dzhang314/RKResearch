@@ -1,7 +1,11 @@
-import Init
+module
+
+public import Init
 
 /-! Scalar arithmetic for the inverse affine-cofactor chart.  No Runge--Kutta
 bridge or claims about rational points of the full chart are imported here. -/
+
+@[expose] public section
 
 namespace RKCert.ReviewedNative.ERK10NonOriginInverseScalars
 

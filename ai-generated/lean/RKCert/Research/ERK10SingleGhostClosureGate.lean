@@ -1,6 +1,10 @@
-import Lean
+module
+
+public import Lean
 
 /-! Exact scalar certificates for the two-clock single-invisible-ghost census. -/
+
+@[expose] public section
 namespace RKResearch.ERK10SingleGhostClosureGate
 open Lean.Grind
 variable {K : Type} [Field K]

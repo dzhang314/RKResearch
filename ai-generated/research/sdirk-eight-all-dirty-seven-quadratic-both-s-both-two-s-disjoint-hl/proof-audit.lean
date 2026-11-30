@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightDirtySevenBothSingletonBothTwoSDisjointHL
+module
+
+public import RKCert.Research.SDIRKEightDirtySevenBothSingletonBothTwoSDisjointHL
+
+@[expose] public section
 
 open RKCert.Research.SDIRKEightDirtySevenBothSingletonBothTwoSDisjointHL
 

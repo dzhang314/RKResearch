@@ -1,4 +1,8 @@
-import RealRoot
+module
+
+public import RealRoot
+
+@[expose] public section
 open Finset
 namespace ERKShort
 noncomputable def narrowR : ℝ := radiusR/2^32

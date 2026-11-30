@@ -1,7 +1,11 @@
-import Init
+module
+
+public import Init
 
 /-! Scalar gates for the ten-label coprime adjacent-ghost reduction, not a
 native derivation of the whole graded tableau atlas. -/
+
+@[expose] public section
 namespace RKResearch.ERK10AdjacentCoprimeTenClocks
 open Lean.Grind
 set_option linter.unusedSectionVars false

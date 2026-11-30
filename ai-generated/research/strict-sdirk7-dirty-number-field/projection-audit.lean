@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKSevenDirtyDegreeReceipt
+module
+
+public import RKCert.Research.SDIRKSevenDirtyDegreeReceipt
+
+@[expose] public section
 open RKResearch.Certified.SDIRKSevenDirtyDegreeReceipt
 #check only_degrees
 #check bounded_crt_unique

@@ -1,6 +1,10 @@
 
-import BetaNativeModel
-import BetaReceiptDispatch
+module
+
+public import BetaNativeModel
+public import BetaReceiptDispatch
+
+@[expose] public section
 
 namespace ERKPhysical.BetaTables
 open Cards ClockMesh FinalQuadratic Polynomial Finset

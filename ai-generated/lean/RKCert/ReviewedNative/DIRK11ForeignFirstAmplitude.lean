@@ -1,4 +1,6 @@
-/-! Exact low-degree coefficient identities for a first pre-fourth ghost. -/
+module
+
+/-! Exact low-degree coefficient identities for a first pre-fourth ghost. -/@[expose] public section
 namespace RKResearch.DIRK11ForeignFirstAmplitude
 open Lean.Grind
 variable {R : Type} [CommRing R]

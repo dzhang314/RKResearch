@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightAllDirtyEightClockRank
+module
+
+public import RKCert.Research.SDIRKEightAllDirtyEightClockRank
+
+@[expose] public section
 open RKCert.Research.SDIRKEightAllDirtyEightClockRank
 #print axioms shifted_double_product
 #print axioms shifted_norm

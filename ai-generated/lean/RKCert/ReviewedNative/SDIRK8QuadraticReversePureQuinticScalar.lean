@@ -1,7 +1,11 @@
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Tactic.Ring
 
 /-! Scalar signed Bezout reduction and actual ordinary hole of the quadratic
 reverse, pure quintic, actual silent-eighth chart. -/
+
+@[expose] public section
 namespace RKCert.ReviewedNative.SDIRK8QuadraticReversePureQuinticScalar
 
 variable {R : Type*} [CommRing R]

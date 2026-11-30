@@ -1,10 +1,14 @@
-import Init
+module
+
+public import Init
 
 /-!
 Portable split-prime arithmetic replay. The scalar clock/primitive
 matrix is checked by kernel reduction. Larger finite chronological
 checks are executable guards. This is not a native tableau theorem.
 -/
+
+@[expose] public section
 namespace ERK12FiveHeadExit
 
 abbrev Poly := List Int

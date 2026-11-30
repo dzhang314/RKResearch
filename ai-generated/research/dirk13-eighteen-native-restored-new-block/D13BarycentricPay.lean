@@ -1,8 +1,12 @@
-import D13TapSolve
-import RKCert.ReviewedNative.DIRK13HermitePolynomial
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.FinCases
-import Mathlib.Tactic.Ring
+module
+
+public import D13TapSolve
+public import RKCert.ReviewedNative.DIRK13HermitePolynomial
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.FinCases
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
 
 namespace RKResearch.Certified.Graded.DIRK13Density
 

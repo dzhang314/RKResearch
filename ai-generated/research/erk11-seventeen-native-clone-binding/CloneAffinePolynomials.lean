@@ -1,4 +1,8 @@
-import Mathlib.LinearAlgebra.Lagrange
+module
+
+public import Mathlib.LinearAlgebra.Lagrange
+
+@[expose] public section
 
 namespace ERK11CloneLagrange
 open Polynomial Finset

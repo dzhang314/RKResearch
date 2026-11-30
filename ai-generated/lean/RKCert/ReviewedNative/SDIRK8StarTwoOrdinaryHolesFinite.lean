@@ -1,9 +1,13 @@
-import Init
+module
+
+public import Init
 
 /-! Finite receipt at (193, 88). The star two-hole packet rebuilds these
 coefficient arrays by two independent algorithms. This file checks their
 degrees, leading coefficients and complete Bézout identity; it does not
 formalize the chronological or characteristic-zero resultant bridge. -/
+
+@[expose] public section
 namespace RKCert.Portable.SDIRK8StarTwoOrdinaryHoles
 
 -- BEGIN LEAN TWO-HOLE VECTORS

@@ -1,5 +1,7 @@
+module
+
 /-! Division-free formulas for the ERK11 central two-clock coefficient
-determinant. Here the scalar primitive identity is an input. -/
+determinant. Here the scalar primitive identity is an input. -/@[expose] public section
 namespace RKResearch.ERK11CentralWidthDeterminant
 open Lean.Grind
 

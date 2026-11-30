@@ -1,4 +1,6 @@
-/-! Cleared scalar factors for one-axis physical contact. -/
+module
+
+/-! Cleared scalar factors for one-axis physical contact. -/@[expose] public section
 namespace RKResearch.ERK11LowCarrierContact
 open Lean.Grind
 

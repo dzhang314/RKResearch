@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightAsymmetricSingularPivots
+module
+
+public import RKCert.Research.SDIRKEightAsymmetricSingularPivots
+
+@[expose] public section
 open RKResearch.Certified.SDIRKEightAsymmetricSingularPivots
 #check gap_singular
 #check opposite_gaps_nonsingular

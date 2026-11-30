@@ -1,5 +1,9 @@
-import RKCert.ReviewedNative.ERKOrder16StrongCenteredShape
-import RKCert.ReviewedNative.ERKOrder16StrongCenteredResidual
+module
+
+public import RKCert.ReviewedNative.ERKOrder16StrongCenteredShape
+public import RKCert.ReviewedNative.ERKOrder16StrongCenteredResidual
+
+@[expose] public section
 
 #print axioms RKCert.ReviewedNative.UnitBubbleMoments.quotient_interior_simple
 #print axioms RKCert.ReviewedNative.UnitBubbleMoments.signed_reflection

@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderTwelveFifteenReverseRanks
+module
+
+public import RKCert.ReviewedNative.DIRKOrderTwelveFifteenReverseRanks
+
+@[expose] public section
 
 open RKResearch.Certified.Graded.OrderTwelveFifteen
 

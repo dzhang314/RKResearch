@@ -1,4 +1,8 @@
-import Init
+module
+
+public import Init
+
+@[expose] public section
 
 namespace ERK12WeightedFibre
 def D : List Int := [-1,20,-120,300,-330,132]

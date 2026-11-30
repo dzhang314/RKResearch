@@ -1,5 +1,9 @@
-import QuadraticClear
-import SquareRegisters
+module
+
+public import QuadraticClear
+public import SquareRegisters
+
+@[expose] public section
 
 namespace ERK11Square
 open ERKShort Lean.Grind

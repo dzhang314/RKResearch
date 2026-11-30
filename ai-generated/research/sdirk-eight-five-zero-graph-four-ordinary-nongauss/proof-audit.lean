@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightFiveZeroGraphFourOrdinaryNongauss
+module
+
+public import RKCert.Research.SDIRKEightFiveZeroGraphFourOrdinaryNongauss
+
+@[expose] public section
 open RKResearch.Certified.SDIRKEightFiveZeroGraphFourOrdinaryNongauss
 #check quadratic_two_primitive_reads_force_zero
 #print axioms quadratic_two_primitive_reads_force_zero

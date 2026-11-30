@@ -1,6 +1,10 @@
-import RKCert.ReviewedNative.ERK17LocalFourOrbit
-import RKCert.ReviewedNative.ERK17LocalFourAxisPayment
-import RKCert.ReviewedNative.ERK17LocalFourContrast
+module
+
+public import RKCert.ReviewedNative.ERK17LocalFourOrbit
+public import RKCert.ReviewedNative.ERK17LocalFourAxisPayment
+public import RKCert.ReviewedNative.ERK17LocalFourContrast
+
+@[expose] public section
 
 #print axioms RKResearch.Certified.Graded.Reverse.LocalLinear.hiddenKernel_of_one_paid_head_clock
 #print axioms RKResearch.Certified.Graded.Reverse.LocalLinear.same_grade_trace_shift

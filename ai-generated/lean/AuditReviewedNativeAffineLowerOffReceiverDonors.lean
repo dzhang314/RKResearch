@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.AffineLowerOffReceiverDonors
+module
+
+public import RKCert.ReviewedNative.AffineLowerOffReceiverDonors
+
+@[expose] public section
 
 open RKResearch RKResearch.Certified.Graded RKResearch.Certified.Graded.EffectiveDonors
 open scoped Matrix

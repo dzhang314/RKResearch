@@ -1,8 +1,12 @@
-import Mathlib.Tactic.Ring.Basic
-import Mathlib.Algebra.GroupWithZero.Units.Basic
+module
+
+public import Mathlib.Tactic.Ring.Basic
+public import Mathlib.Algebra.GroupWithZero.Units.Basic
 
 /-! Scalar gates for genuine arithmetic front and centered reflected star.
 The paid chart and rank ingress are surveyed in the accompanying source proof. -/
+
+@[expose] public section
 namespace RKCert.Research.SDIRKEightAsymmetricRearStar
 
 theorem arithmetic_coeff_bezout {R : Type*} [CommRing R] (u : R) :

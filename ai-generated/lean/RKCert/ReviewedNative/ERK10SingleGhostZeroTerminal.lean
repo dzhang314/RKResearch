@@ -1,4 +1,8 @@
-import Init
+module
+
+public import Init
+
+@[expose] public section
 
 namespace RKResearch.ERK10SingleGhostZeroTerminal
 set_option maxRecDepth 20000

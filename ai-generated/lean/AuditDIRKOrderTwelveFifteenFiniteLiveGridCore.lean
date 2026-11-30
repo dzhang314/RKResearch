@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderTwelveFifteenFiniteLiveGridCore
+module
+
+public import RKCert.ReviewedNative.DIRKOrderTwelveFifteenFiniteLiveGridCore
+
+@[expose] public section
 
 open RKResearch.Certified.Graded.OrderTwelveFifteen.FiniteLiveGridCore
 

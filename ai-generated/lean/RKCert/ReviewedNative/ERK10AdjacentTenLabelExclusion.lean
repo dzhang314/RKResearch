@@ -1,8 +1,12 @@
-import Init
+module
+
+public import Init
 
 /-! Stock Lean scalar receipts for the order-ten six-distinct-front exclusion.
 The eliminant, its factorization, and selection of the stated rational
 degree-twelve coordinate are separate exact computations in replay.py. -/
+
+@[expose] public section
 namespace RKResearch.ERK10AdjacentTenLabelExclusion
 open Lean.Grind
 set_option linter.unusedSectionVars false

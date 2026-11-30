@@ -1,4 +1,8 @@
-import RKCert.Research.ERK10BalancedSeamDeterminants
+module
+
+public import RKCert.Research.ERK10BalancedSeamDeterminants
+
+@[expose] public section
 #check RKResearch.ERK10BalancedSeamDeterminants.rootBrackets
 #print axioms RKResearch.ERK10BalancedSeamDeterminants.rootBrackets
 #check RKResearch.ERK10BalancedSeamDeterminants.det1234

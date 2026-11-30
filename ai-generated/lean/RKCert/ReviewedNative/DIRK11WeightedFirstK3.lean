@@ -1,4 +1,6 @@
-/-! Actual anchored clean-row cutoff and the inverse-free K3 scalar gates. -/
+module
+
+/-! Actual anchored clean-row cutoff and the inverse-free K3 scalar gates. -/@[expose] public section
 namespace RKResearch.DIRK11WeightedFirstK3
 open Lean.Grind
 variable {R : Type} [CommRing R]

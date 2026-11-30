@@ -1,7 +1,11 @@
-import Init
+module
+
+public import Init
 
 /-! The fraction-free variance test for a singleton dense-six observer.
 The tableau-to-moment reduction and stage chronology are separate. -/
+
+@[expose] public section
 namespace RKResearch.ERK11DenseSixObservers
 open Lean.Grind
 

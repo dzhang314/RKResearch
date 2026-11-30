@@ -1,6 +1,10 @@
-import Lean
+module
+
+public import Lean
 
 /-! Scalar arithmetic for the two-ended sole-late ERK11 support reduction. -/
+
+@[expose] public section
 namespace RKResearch.ERK11SoleLateFrontGate
 open Lean.Grind
 variable {K : Type} [Field K] [IsCharP K 0]

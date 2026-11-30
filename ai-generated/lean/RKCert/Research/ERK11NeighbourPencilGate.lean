@@ -1,7 +1,11 @@
-import Lean
+module
+
+public import Lean
 
 /-! Core-only arithmetic for the first two middle evaluation rows
 of the two-ended four-carrier ERK11 chart. -/
+
+@[expose] public section
 namespace RKResearch.ERK11NeighbourPencilGate
 open Lean.Grind
 set_option linter.unusedSectionVars false

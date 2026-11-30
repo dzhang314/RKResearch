@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderTwelveFifteenLegendre
+module
+
+public import RKCert.ReviewedNative.DIRKOrderTwelveFifteenLegendre
+
+@[expose] public section
 
 open RKResearch.Certified.Graded.OrderTwelveFifteen
 

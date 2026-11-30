@@ -1,6 +1,10 @@
-import RKCert.ReviewedNative.OriginFactorFourThree
-import RKCert.ReviewedNative.PositiveIntervalGrid19
-import RKCert.ReviewedNative.OrderedNodalGain
+module
+
+public import RKCert.ReviewedNative.OriginFactorFourThree
+public import RKCert.ReviewedNative.PositiveIntervalGrid19
+public import RKCert.ReviewedNative.OrderedNodalGain
+
+@[expose] public section
 
 open Polynomial RKResearch.Certified.Graded
 open RKCert.ReviewedNative.PositiveRule19 RKCert.ReviewedNative.Quintic

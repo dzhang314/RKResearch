@@ -1,4 +1,8 @@
-import Mathlib.Algebra.Ring.Basic
+module
+
+public import Mathlib.Algebra.Ring.Basic
+
+@[expose] public section
 
 namespace RKCert.ReviewedNative.DIRKOrderElevenInvisibleSixAlphaOneLiveCarrier
 

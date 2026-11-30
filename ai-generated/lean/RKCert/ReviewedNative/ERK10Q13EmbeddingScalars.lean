@@ -1,4 +1,8 @@
-import Init
+module
+
+public import Init
+
+@[expose] public section
 namespace RKCert.ReviewedNative.ERK10Q13EmbeddingScalars
 
 private def cubic (x : Int) : Int :=

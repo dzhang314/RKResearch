@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightDirtySevenQuadraticTwoSFrontDdd
+module
+
+public import RKCert.Research.SDIRKEightDirtySevenQuadraticTwoSFrontDdd
+
+@[expose] public section
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenQuadraticTwoSFrontDdd.paid_graph_value_clear
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenQuadraticTwoSFrontDdd.paid_reverse_scaling
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenQuadraticTwoSFrontDdd.paid_two_singleton_minor

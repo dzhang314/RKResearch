@@ -1,8 +1,12 @@
-import Rows
-import Weights
-import RealRoot
-import RKResearch.OrderConditions
-import Mathlib.Algebra.BigOperators.Fin
+module
+
+public import Rows
+public import Weights
+public import RealRoot
+public import RKResearch.OrderConditions
+public import Mathlib.Algebra.BigOperators.Fin
+
+@[expose] public section
 
 namespace ERK12Native.Physical
 open scoped Matrix

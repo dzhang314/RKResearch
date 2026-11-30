@@ -1,4 +1,8 @@
-import Init
+module
+
+public import Init
+
+@[expose] public section
 
 /-
 The ordinary square is checked on the literal repeated pair and the terminal,

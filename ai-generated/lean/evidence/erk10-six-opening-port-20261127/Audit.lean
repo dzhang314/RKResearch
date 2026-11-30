@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ERK10SixOpeningLocalPort
+module
+
+public import RKCert.ReviewedNative.ERK10SixOpeningLocalPort
+
+@[expose] public section
 open RKResearch.Certified.ERK10SixOpeningLocalPort
 #check strict
 #check orderFive

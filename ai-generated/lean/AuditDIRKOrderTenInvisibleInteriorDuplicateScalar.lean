@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderTenInvisibleInteriorDuplicateScalar
+module
+
+public import RKCert.ReviewedNative.DIRKOrderTenInvisibleInteriorDuplicateScalar
+
+@[expose] public section
 
 open RKResearch.Certified.Graded.InvisibleInteriorDuplicateScalar
 

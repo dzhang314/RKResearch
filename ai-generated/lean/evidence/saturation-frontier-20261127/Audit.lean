@@ -1,5 +1,9 @@
-import RKCert.Research.SDIRKSevenEightStageGhostExclusion
-import RKCert.Research.RationalFourClockOrderSeven
+module
+
+public import RKCert.Research.SDIRKSevenEightStageGhostExclusion
+public import RKCert.Research.RationalFourClockOrderSeven
+
+@[expose] public section
 open RKResearch.Certified.Graded.SDIRKSeven
 #print axioms ghost_census
 #print axioms signed_ghost_census

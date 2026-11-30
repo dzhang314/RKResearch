@@ -1,9 +1,13 @@
-import Lean
+module
+
+public import Lean
 
 /-!
 Scalar gates for ERK11 sharp-prefix classification, independent of mathlib.
 The companion note supplies the rooted graded and rank interpretations.
 -/
+
+@[expose] public section
 namespace RKResearch.ERK11JacobiPrefixGate
 open Lean.Grind
 variable {K : Type} [Field K]

@@ -1,4 +1,10 @@
-import PrefixRankCode
+module
+
+public import PrefixRankCode
+import all Init.Data.Array.Basic
+import all Init.Data.Array.Range
+
+@[expose] public section
 
 namespace ERKPhysical.PrefixRank
 set_option maxHeartbeats 0

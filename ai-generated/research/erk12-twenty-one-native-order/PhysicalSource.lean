@@ -1,12 +1,16 @@
-import SourceBudget
-import RKResearch.OrderConditions
-import Mathlib.Data.Matrix.Block
-import Mathlib.Analysis.Real.Sqrt
-import Mathlib.Tactic.NormNum
-import Mathlib.Tactic.Ring
-import Mathlib.Tactic.LinearCombination
+module
+
+public import SourceBudget
+public import RKResearch.OrderConditions
+public import Mathlib.Data.Matrix.Block
+public import Mathlib.Analysis.Real.Sqrt
+public import Mathlib.Tactic.NormNum
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.LinearCombination
 
 /-! The signed source recurrence on the ordinary physical B-series. -/
+
+@[expose] public section
 namespace ERK12Native.PhysicalSource
 
 open RKResearch SourceBudget

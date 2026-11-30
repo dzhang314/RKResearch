@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ERK19OrderedFloor30
+module
+
+public import RKCert.ReviewedNative.ERK19OrderedFloor30
+
+@[expose] public section
 
 open RKResearch Polynomial RKCert.ReviewedNative.ERK19ZeroScalar
 

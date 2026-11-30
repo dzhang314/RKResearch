@@ -1,5 +1,7 @@
+module
+
 /-! Scalar and census cores of the both-repeated carrier exclusion.
-The numerical tableau support and exact width arithmetic are separate. -/
+The numerical tableau support and exact width arithmetic are separate. -/@[expose] public section
 namespace RKResearch.ERK11BothRepeatedBoundaries
 open Lean.Grind
 

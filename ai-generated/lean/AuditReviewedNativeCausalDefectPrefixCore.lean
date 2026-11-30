@@ -1,6 +1,10 @@
-import RKCert.ReviewedNative.CausalDefectPrefix
+module
+
+public import RKCert.ReviewedNative.CausalDefectPrefix
 
 /-! Standalone typed audit of the measured generic core; no band client. -/
+
+@[expose] public section
 open Polynomial
 open RKResearch.Certified.Graded RKResearch.Certified.Graded.OneOff
 open RKResearch.Certified.Graded.DefectPrefix

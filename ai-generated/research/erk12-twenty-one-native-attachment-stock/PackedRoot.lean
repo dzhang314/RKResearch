@@ -1,7 +1,11 @@
-import HornerCore
+module
+
+public import HornerCore
 
 /-! Stock signed integer polynomial packing. Kernel arithmetic uses one
 big integer evaluation rather than materializing polynomial products. -/
+
+@[expose] public section
 namespace ERK12Native.PackedRoot
 open Lean.Grind
 attribute [local instance] Lean.Grind.Ring.intCast

@@ -1,6 +1,10 @@
-import Init
+module
+
+public import Init
 
 /-! Full twelve-mark prime-split scalar gate, including the monic quintic guard. -/
+
+@[expose] public section
 namespace RKResearch.ERK10TwoZeroSingleDirtyZeroOriginProfile
 set_option maxRecDepth 20000
 private def factor (m a : Nat) (l : List Nat) : List Nat :=

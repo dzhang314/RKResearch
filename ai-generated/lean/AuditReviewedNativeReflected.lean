@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ReflectedMoments
+module
+
+public import RKCert.ReviewedNative.ReflectedMoments
+
+@[expose] public section
 
 open RKResearch RKResearch.Certified.Graded
 open scoped Matrix

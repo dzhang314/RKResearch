@@ -1,7 +1,11 @@
-import D13OldBankDecodePower0
-import D13OldBankDecodePower1
-import D13OldBankDecodePower2
-import D13OldBankDecodeModes
+module
+
+public import D13OldBankDecodePower0
+public import D13OldBankDecodePower1
+public import D13OldBankDecodePower2
+public import D13OldBankDecodeModes
+
+@[expose] public section
 
 namespace RKResearch.Certified.Graded.DIRK13Old
 

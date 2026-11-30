@@ -1,7 +1,11 @@
-import Lean
+module
+
+public import Lean
 
 /-! Core proof-producing replay of the fixed Legendre singular-profile
 determinants and cubic/quartic gcds over modulus 181. -/
+
+@[expose] public section
 namespace RKResearch.Certified.Graded.OrderTwelveFifteen.SingularProfilesDirect
 
 set_option maxRecDepth 20000

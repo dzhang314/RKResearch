@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ERKOrder16PaidFrame
+module
+
+public import RKCert.ReviewedNative.ERKOrder16PaidFrame
+
+@[expose] public section
 open RKResearch Module RKResearch.Certified.Graded RKResearch.Certified.Graded.Reverse
 open RKResearch.Certified.ERK16
 

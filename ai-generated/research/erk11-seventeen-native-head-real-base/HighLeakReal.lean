@@ -1,6 +1,10 @@
-import HeadNormalizationScaleCode
-import HighClockTaps
-import SquarePhysicalAdapter
+module
+
+public import HeadNormalizationScaleCode
+public import HighClockTaps
+public import SquarePhysicalAdapter
+
+@[expose] public section
 
 namespace ERKPhysical.ClockMesh
 open Cards FinalQuadratic Leak Finset ERKShort Polynomial
@@ -202,7 +206,7 @@ theorem G_at_anchor : Gpoly.eval ((1:ℝ)/3)=Lread (v wAddr) := by
   have h := scaleRegs unscaledIDs leakScale
   rw [normalizedCoefficientCode] at h
   have l := readList _ _ h
-  have z : v oneThirdAddr=(1:ℝ)/3 := (literal_rep 1 3) _ (by decide +kernel)
+  have z : v oneThirdAddr=(1:ℝ)/3 := by simpa only [Int.cast_one, Nat.cast_ofNat] using (literal_rep 1 3) oneThirdAddr (by decide +kernel)
   have n := evRep (immediate oneThirdAddr) (dataRep unscaledIDs) _ normalizationOperands.2.1
   rw [z] at n
   have q := evRep (immediate wAddr) LstarRep

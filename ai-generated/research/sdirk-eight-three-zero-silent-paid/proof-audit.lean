@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightSilentQuadratic
+module
+
+public import RKCert.Research.SDIRKEightSilentQuadratic
+
+@[expose] public section
 open RKResearch.Certified.SDIRKEightSilentQuadratic
 #check two_site_clean
 #check homogenized_anchor

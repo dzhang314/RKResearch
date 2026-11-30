@@ -1,9 +1,13 @@
-import Mathlib.Tactic.Ring.Basic
+module
+
+public import Mathlib.Tactic.Ring.Basic
 
 /-!
 Exact scalar gates for projecting the residual (off-rank-curve) clock chart.
 The paid ingress and definite resultant and number-field computations are separate.
 -/
+
+@[expose] public section
 namespace RKCert.Research.SDIRKEightDirtySevenBothSingletonBothTwoSDisjointHLResidual
 
 theorem pseudo_remainder_vanishes {R : Type*} [CommRing R]

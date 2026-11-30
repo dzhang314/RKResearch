@@ -1,5 +1,9 @@
-import RKCert.ReviewedNative.ERK10EqualityIngress
-import Mathlib.Basic.Real.Basic
+module
+
+public import RKCert.ReviewedNative.ERK10EqualityIngress
+public import Mathlib.Basic.Real.Basic
+
+@[expose] public section
 
 open RKResearch RKResearch.Certified.Graded.ERK10
 

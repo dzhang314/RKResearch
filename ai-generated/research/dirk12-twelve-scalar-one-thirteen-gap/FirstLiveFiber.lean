@@ -1,8 +1,12 @@
-import Init
+module
+
+public import Init
 
 /-! A terminal and earlier proper slots of zero scalar weight contribute
 nothing to the two positive-power reads. This result only uses the
 remaining self tap, not division by the tested scalar weight. -/
+
+@[expose] public section
 namespace RKCert.ReviewedNative.DIRK12SingleThirteenGap
 
 theorem firstLive {R : Type u} [Lean.Grind.CommRing R] (w y g t : R)

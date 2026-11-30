@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightConstantZeroTrace
+module
+
+public import RKCert.Research.SDIRKEightConstantZeroTrace
+
+@[expose] public section
 open RKResearch.Certified.SDIRKEightConstantZeroTrace
 #check cubic_pair_slopes
 #check only_characteristic_17

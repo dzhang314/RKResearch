@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderElevenOneActiveScalar
+module
+
+public import RKCert.ReviewedNative.DIRKOrderElevenOneActiveScalar
+
+@[expose] public section
 
 #check RKResearch.Certified.Graded.OrderElevenOneActive.early_donor_conflict
 #check RKResearch.Certified.Graded.OrderElevenOneActive.readV_formula

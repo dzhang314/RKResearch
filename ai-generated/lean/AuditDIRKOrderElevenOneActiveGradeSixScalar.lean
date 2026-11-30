@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderElevenOneActiveGradeSixScalar
+module
+
+public import RKCert.ReviewedNative.DIRKOrderElevenOneActiveGradeSixScalar
+
+@[expose] public section
 
 #check RKResearch.Certified.Graded.OrderElevenOneActiveGradeSix.cancel_exterior_tap
 #check RKResearch.Certified.Graded.OrderElevenOneActiveGradeSix.quadratic_gate

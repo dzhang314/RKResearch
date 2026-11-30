@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderTenElevenReal
+module
+
+public import RKCert.ReviewedNative.DIRKOrderTenElevenReal
+
+@[expose] public section
 
 #check RKResearch.Certified.dirk_order_ten_eleven_stages_real
 #check RKResearch.Certified.dirk_order_ten_real_stage_floor

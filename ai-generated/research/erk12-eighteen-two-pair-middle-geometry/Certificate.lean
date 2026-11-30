@@ -1,4 +1,8 @@
-import Init
+module
+
+public import Init
+
+@[expose] public section
 
 /- Fixed scalar replay only. No tableau model or Mathlib assumptions. -/
 namespace ERK12TwoPairMiddle

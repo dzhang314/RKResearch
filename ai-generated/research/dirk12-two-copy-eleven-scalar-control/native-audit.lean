@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRK12TwoCopiesF13
+module
+
+public import RKCert.ReviewedNative.DIRK12TwoCopiesF13
+
+@[expose] public section
 open RKResearch
 open RKResearch.Certified.DIRK12TwoCopiesF13
 open scoped Matrix

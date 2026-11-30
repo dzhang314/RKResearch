@@ -1,4 +1,6 @@
-/-! Scalar products for the disjoint-support forward/adjoint comparison. -/
+module
+
+/-! Scalar products for the disjoint-support forward/adjoint comparison. -/@[expose] public section
 namespace RKResearch.ERK11QuadraticSEightUNineMixed
 open Lean.Grind
 

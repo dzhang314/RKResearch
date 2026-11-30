@@ -1,3 +1,7 @@
+module
+
+@[expose] public section
+
 namespace RKResearch.Certified.ERK10FifteenPrimeDensityScalars
 
 /-! Literal arithmetic for the two fixed ERK10 coefficient fields. The

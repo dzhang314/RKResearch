@@ -1,7 +1,11 @@
-import Init
+module
+
+public import Init
 /-! The original-field center proof and chronological roots are in the
 source packet. These two full univariate arrays are the reductions after
 that source factor, with a coefficientwise Bézout identity. -/
+
+@[expose] public section
 namespace RKCert.Portable.SDIRK8ArithmeticRepeatedFifth
 
 set_option maxRecDepth 180000

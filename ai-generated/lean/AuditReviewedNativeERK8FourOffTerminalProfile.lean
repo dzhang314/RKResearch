@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ERK8FourOffTerminalProfile
+module
+
+public import RKCert.ReviewedNative.ERK8FourOffTerminalProfile
+
+@[expose] public section
 
 open Polynomial RKResearch RKResearch.Certified.Graded
 open RKResearch.Certified.Graded.OneOff RKResearch.Certified.Graded.ERKTaggedHorizon

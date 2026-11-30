@@ -1,4 +1,6 @@
-import Lean
+module
+
+public import Lean
 
 /-!
 # Weighted order-nine moment certificate
@@ -8,6 +10,8 @@ For the weight (1-x)^2/2 on [0,1], the moments are
 Gram factorization used in the weighted ERK order-nine support argument.
 It does not assert the support inequality or a new RK stage bound.
 -/
+
+@[expose] public section
 
 namespace RKResearch.WeightedOrderNineGram
 

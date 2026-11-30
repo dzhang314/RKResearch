@@ -1,6 +1,10 @@
-import RKResearch.OrderConditions
-import RKCert.ReviewedNative.ERK17ScalarFromReplay
-import RKCert.ReviewedNative.JacobiMomentBand
+module
+
+public import RKResearch.OrderConditions
+public import RKCert.ReviewedNative.ERK17ScalarFromReplay
+public import RKCert.ReviewedNative.JacobiMomentBand
+
+@[expose] public section
 
 open Polynomial RKCert.Endpoint
 open RKCert.ReviewedNative.JacobiMoments RKCert.ReviewedNative.ERK17.Scalar

@@ -1,4 +1,8 @@
-import RKCert.ERKOrderNineOneOffStructure
+module
+
+public import RKCert.ERKOrderNineOneOffStructure
+
+@[expose] public section
 
 #print axioms RKCert.Paired.OneOff.order9_amplitude_fork
 #print axioms RKCert.Paired.OneOff.order8_amplitude_fork

@@ -1,4 +1,8 @@
-import PrefixCalibration
+module
+
+public import PrefixCalibration
+
+@[expose] public section
 set_option maxHeartbeats 400000
 namespace RKCert.DIRK13VerticalZeroFourth
 open RKCert.DIRK13VerticalFourth

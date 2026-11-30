@@ -1,3 +1,7 @@
-import RKCert.Research.SDIRKEightDirtySevenBothSingletonTwoSharedArithmetic
+module
+
+public import RKCert.Research.SDIRKEightDirtySevenBothSingletonTwoSharedArithmetic
+
+@[expose] public section
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenBothSingletonTwoSharedArithmetic.scaled_endpoint_third_difference
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenBothSingletonTwoSharedArithmetic.affine_fourth_cleared

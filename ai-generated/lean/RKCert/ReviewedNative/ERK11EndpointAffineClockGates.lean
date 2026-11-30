@@ -1,4 +1,6 @@
-/-! Field cancellation of the two actual cleared endpoint-chart clock reads. -/
+module
+
+/-! Field cancellation of the two actual cleared endpoint-chart clock reads. -/@[expose] public section
 namespace RKResearch.ERK11EndpointAffineClockGates
 open Lean.Grind
 

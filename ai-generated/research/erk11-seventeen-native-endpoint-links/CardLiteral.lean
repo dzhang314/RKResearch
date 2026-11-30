@@ -1,4 +1,8 @@
-import CardCode
+module
+
+public import CardCode
+
+@[expose] public section
 namespace ERKPhysical
 namespace Cards
 def nodeIds : List Nat := [1304, 8, 0, 1, 2, 9, 5, 3, 125, 7]

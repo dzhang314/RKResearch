@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightDirtySevenQuadraticSddDssArithmeticNew
+module
+
+public import RKCert.Research.SDIRKEightDirtySevenQuadraticSddDssArithmeticNew
+
+@[expose] public section
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenQuadraticSddDssArithmeticNew.graph_ratio_cubic
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenQuadraticSddDssArithmeticNew.two_paid_front_D_fits
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenQuadraticSddDssArithmeticNew.scaled_terminal_D

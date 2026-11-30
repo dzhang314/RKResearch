@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderTenRationalPoleScalars
+module
+
+public import RKCert.ReviewedNative.DIRKOrderTenRationalPoleScalars
+
+@[expose] public section
 
 open RKResearch.Certified.DIRKTenRationalPoles
 

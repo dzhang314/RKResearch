@@ -1,7 +1,11 @@
-import Init
+module
+
+public import Init
 
 /-! Cleared low and top arithmetic for a shifted epsilon one-head suffix.
     A separate proof identifies the scalar inputs as literal matrix actions. -/
+
+@[expose] public section
 namespace RKResearch.Certified.DIRK12ShiftedEpsilonCore
 
 section

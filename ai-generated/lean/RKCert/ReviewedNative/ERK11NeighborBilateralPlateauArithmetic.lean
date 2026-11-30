@@ -1,4 +1,6 @@
-/-! Scalar checks for the endpoint-normalized bilateral ordinary plateau laws. -/
+module
+
+/-! Scalar checks for the endpoint-normalized bilateral ordinary plateau laws. -/@[expose] public section
 namespace RKResearch.ERK11NeighborBilateralPlateauArithmetic
 open Lean.Grind
 

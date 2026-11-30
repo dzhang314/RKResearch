@@ -1,6 +1,10 @@
-import HeadNumCode
-import Mathlib.Tactic.Ring
-import Mathlib.Tactic.NormNum
+module
+
+public import HeadNumCode
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.NormNum
+
+@[expose] public section
 
 namespace ERK11HeadNumerators
 open ERKEndpoint

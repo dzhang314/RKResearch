@@ -1,4 +1,6 @@
-/-! Scalar components of the scale-free ERK11 ordinary plateau equation. -/
+module
+
+/-! Scalar components of the scale-free ERK11 ordinary plateau equation. -/@[expose] public section
 namespace RKResearch.ERK11NeighborAffinePlateauArithmetic
 open Lean.Grind
 

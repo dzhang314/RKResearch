@@ -1,5 +1,9 @@
-import D13BarycentricPay
-import RKCert.ReviewedNative.DIRK13HermitePhysical
+module
+
+public import D13BarycentricPay
+public import RKCert.ReviewedNative.DIRK13HermitePhysical
+
+@[expose] public section
 
 namespace RKResearch.Certified.Graded.DIRK13Density
 

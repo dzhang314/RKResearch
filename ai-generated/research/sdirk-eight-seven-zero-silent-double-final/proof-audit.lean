@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightSevenZeroSilentDoubleFinal
+module
+
+public import RKCert.Research.SDIRKEightSevenZeroSilentDoubleFinal
+
+@[expose] public section
 
 open RKResearch.Certified.SDIRKEightSevenZeroSilentDoubleFinal
 

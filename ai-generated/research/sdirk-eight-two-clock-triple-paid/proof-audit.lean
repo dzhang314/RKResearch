@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightTwoClockTriplePaid
+module
+
+public import RKCert.Research.SDIRKEightTwoClockTriplePaid
+
+@[expose] public section
 open RKResearch.Certified.SDIRKEightTwoClockTriplePaid
 #check gauss_pair_difference
 #check mirror_primitive_reversal

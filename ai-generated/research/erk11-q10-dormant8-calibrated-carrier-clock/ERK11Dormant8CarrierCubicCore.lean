@@ -1,5 +1,7 @@
+module
+
 /-! Cleared algebra for the other calibrated cubic root at the carrier clock.
-These scalar ring identities do not assert the tableau-to-width transfer. -/
+These scalar ring identities do not assert the tableau-to-width transfer. -/@[expose] public section
 namespace RKResearch.ERK11Dormant8CarrierCubicCore
 open Lean.Grind
 

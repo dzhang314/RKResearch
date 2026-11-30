@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKGradeSixBand
+module
+
+public import RKCert.ReviewedNative.DIRKGradeSixBand
+
+@[expose] public section
 open RKResearch RKResearch.Certified.Graded
 open scoped Matrix
 #print axioms clock_function_mem

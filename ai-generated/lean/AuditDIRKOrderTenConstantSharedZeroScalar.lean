@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderTenConstantSharedZeroScalar
+module
+
+public import RKCert.ReviewedNative.DIRKOrderTenConstantSharedZeroScalar
+
+@[expose] public section
 
 open RKResearch.Certified.Graded.ConstantSharedZeroScalar
 

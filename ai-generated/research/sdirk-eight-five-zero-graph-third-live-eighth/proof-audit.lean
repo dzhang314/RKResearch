@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightFiveZeroGraphThirdLiveEighth
+module
+
+public import RKCert.Research.SDIRKEightFiveZeroGraphThirdLiveEighth
+
+@[expose] public section
 open RKResearch.Certified.SDIRKEightFiveZeroGraphThirdLiveEighth
 #check common_graph_parameter_elimination
 #check two_mode_three_read_det

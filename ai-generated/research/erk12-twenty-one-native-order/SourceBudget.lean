@@ -1,10 +1,14 @@
-import Init
+module
+
+public import Init
 
 /-!
 Finite rooted source budgets for the real ERK12 signed splice. No
 tableau constants, ordered field facts, arithmetic solver, or
 assumptions about the number of ordinary rooted shapes enter.
 -/
+
+@[expose] public section
 namespace ERK12Native.SourceBudget
 
 open Lean.Grind

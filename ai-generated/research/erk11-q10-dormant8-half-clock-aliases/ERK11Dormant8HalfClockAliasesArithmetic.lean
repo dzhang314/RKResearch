@@ -1,4 +1,6 @@
-/-! Same-clock carrier cancellation and rank-safe half-clock alias arithmetic. -/
+module
+
+/-! Same-clock carrier cancellation and rank-safe half-clock alias arithmetic. -/@[expose] public section
 namespace RKResearch.ERK11Dormant8HalfClockAliasesArithmetic
 open Lean.Grind
 

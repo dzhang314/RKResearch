@@ -1,6 +1,10 @@
-import Mathlib.Tactic.Ring.Basic
+module
+
+public import Mathlib.Tactic.Ring.Basic
 
 /-! Scalar conclusion of the last folded high/high field fibre. -/
+
+@[expose] public section
 namespace RKCert.Research.SDIRKEightDirtySevenBothSingletonBothTwoSDisjointHHLargeFactor
 
 theorem folded_discriminant {R : Type*} [CommRing R] (a b : R) :

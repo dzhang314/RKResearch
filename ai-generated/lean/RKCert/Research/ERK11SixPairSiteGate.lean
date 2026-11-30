@@ -1,6 +1,10 @@
-import Lean
+module
+
+public import Lean
 
 /-! Two-stage weighted scalar/response and variance identities. -/
+
+@[expose] public section
 namespace RKResearch.ERK11SixPairSiteGate
 open Lean.Grind
 variable {K : Type} [Field K] [IsCharP K 0]

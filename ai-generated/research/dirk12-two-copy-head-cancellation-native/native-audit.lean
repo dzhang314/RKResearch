@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRK12TwoCopyHeadCancellation
+module
+
+public import RKCert.ReviewedNative.DIRK12TwoCopyHeadCancellation
+
+@[expose] public section
 
 open RKResearch.Certified.DIRK12TwoCopyHeadCancellation
 

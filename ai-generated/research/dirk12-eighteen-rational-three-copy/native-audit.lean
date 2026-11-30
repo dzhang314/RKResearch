@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRK12RationalEighteenFlag
+module
+
+public import RKCert.ReviewedNative.DIRK12RationalEighteenFlag
+
+@[expose] public section
 
 open RKResearch
 open RKResearch.Certified.DIRK12RationalEighteenFlag

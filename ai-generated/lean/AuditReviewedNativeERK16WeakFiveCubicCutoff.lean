@@ -1,5 +1,9 @@
-import RKCert.ReviewedNative.ERKOrder16WeakFiveCubicCutoff
-import Mathlib.Tactic.NormNum
+module
+
+public import RKCert.ReviewedNative.ERKOrder16WeakFiveCubicCutoff
+public import Mathlib.Tactic.NormNum
+
+@[expose] public section
 
 open Polynomial
 open RKCert.ReviewedNative.WeakFive16 RKCert.ReviewedNative.JacobiSix

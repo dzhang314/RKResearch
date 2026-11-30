@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderTenAllFixedPrefixScalar
+module
+
+public import RKCert.ReviewedNative.DIRKOrderTenAllFixedPrefixScalar
+
+@[expose] public section
 
 open RKResearch.Certified.Graded.OneOffSharedScalar
 open RKResearch.Certified.Graded.AllFixedPrefixScalar

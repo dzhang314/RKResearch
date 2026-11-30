@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.RationalLabelledTerminalAssembly
+module
+
+public import RKCert.ReviewedNative.RationalLabelledTerminalAssembly
+
+@[expose] public section
 
 open RKResearch RKResearch.Certified.Graded
 open RKResearch.Certified.Graded.TerminalDeformation

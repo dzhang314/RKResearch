@@ -1,6 +1,10 @@
-import Lean
+module
+
+public import Lean
 
 /-! Paid scalar gates for the localized constant-amplitude ERK10 branch. -/
+
+@[expose] public section
 namespace RKResearch.ERK10DependentPairGate
 open Lean.Grind
 variable {K : Type} [Field K]

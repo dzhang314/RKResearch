@@ -1,4 +1,8 @@
-import ShortProgram
+module
+
+public import ShortProgram
+
+@[expose] public section
 
 namespace ERK11Square
 

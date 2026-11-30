@@ -1,4 +1,6 @@
-/-! Cleared endpoint and temporal identities for a singular sparse fixed block. -/
+module
+
+/-! Cleared endpoint and temporal identities for a singular sparse fixed block. -/@[expose] public section
 namespace RKResearch.ERK11NeighborNonsharedRightArithmetic
 open Lean.Grind
 

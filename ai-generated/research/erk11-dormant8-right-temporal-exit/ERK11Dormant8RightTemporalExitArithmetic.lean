@@ -1,4 +1,6 @@
-/-! Independent scalar guards for the dormant-eight right temporal-content exit. -/
+module
+
+/-! Independent scalar guards for the dormant-eight right temporal-content exit. -/@[expose] public section
 namespace RKResearch.ERK11Dormant8RightTemporalExitArithmetic
 open Lean.Grind
 

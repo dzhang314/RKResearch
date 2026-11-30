@@ -1,4 +1,6 @@
-/-! Small denominator-free slope factor and homogeneous D264 projection. -/
+module
+
+/-! Small denominator-free slope factor and homogeneous D264 projection. -/@[expose] public section
 namespace RKResearch.DIRK11WeightedFirstK3LiveLeader
 open Lean.Grind
 variable {R : Type} [CommRing R]

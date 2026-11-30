@@ -1,4 +1,8 @@
-import HeadNumData
+module
+
+public import HeadNumData
+
+@[expose] public section
 
 namespace ERK11HeadNumerators
 open ERKEndpoint

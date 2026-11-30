@@ -1,3 +1,7 @@
-import RKCert.Research.SDIRKEightDirtySevenQuadraticOneSingletonStar
+module
+
+public import RKCert.Research.SDIRKEightDirtySevenQuadraticOneSingletonStar
+
+@[expose] public section
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenQuadraticOneSingletonStar.star_graph
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenQuadraticOneSingletonStar.singleton_nodal_remainder

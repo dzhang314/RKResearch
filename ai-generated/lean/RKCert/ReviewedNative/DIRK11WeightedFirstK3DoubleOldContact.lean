@@ -1,4 +1,6 @@
-/-! Inverse-free omitted old clock and first-ghost arithmetic receipts. -/
+module
+
+/-! Inverse-free omitted old clock and first-ghost arithmetic receipts. -/@[expose] public section
 namespace RKResearch.DIRK11WeightedFirstK3DoubleOldContact
 open Lean.Grind
 variable {R : Type} [CommRing R]

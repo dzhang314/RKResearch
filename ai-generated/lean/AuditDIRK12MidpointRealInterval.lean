@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRK12MidpointRealStarBridge
+module
+
+public import RKCert.ReviewedNative.DIRK12MidpointRealStarBridge
+
+@[expose] public section
 
 open RKResearch FiniteRootedTree Polynomial
 open RKResearch.Certified.DirectedRatBox

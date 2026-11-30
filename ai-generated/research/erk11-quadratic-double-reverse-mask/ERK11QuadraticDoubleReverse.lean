@@ -1,4 +1,6 @@
-/-! Scalar identities for the two literal reverse-mask placements. -/
+module
+
+/-! Scalar identities for the two literal reverse-mask placements. -/@[expose] public section
 namespace RKResearch.ERK11QuadraticDoubleReverse
 open Lean.Grind
 

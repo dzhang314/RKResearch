@@ -1,4 +1,6 @@
-/-! Exact denominator-cleared anchor in the two-pre-fourth ghost chart. -/
+module
+
+/-! Exact denominator-cleared anchor in the two-pre-fourth ghost chart. -/@[expose] public section
 namespace RKResearch.DIRK11TwoPreFourthAnchor
 open Lean.Grind
 variable {R : Type} [CommRing R]

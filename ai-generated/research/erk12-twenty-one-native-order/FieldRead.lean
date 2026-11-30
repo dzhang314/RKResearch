@@ -1,7 +1,11 @@
-import ScalarCore
+module
+
+public import ScalarCore
 
 /-! Equality and multiplication for the immutable rational quadratic
 registers, with an optional short explicit quotient certificate. -/
+
+@[expose] public section
 namespace ERK12Native
 open Lean.Grind
 attribute [local instance] Lean.Grind.Ring.intCast

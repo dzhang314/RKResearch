@@ -1,7 +1,11 @@
-import Init
+module
+
+public import Init
 
 /-! Cleared scalar kernels for the true ratio-normalized terminal derivative and the scaled actual grade-four row.
 It does not assume that the ratio is a unit at a residue place. -/
+
+@[expose] public section
 namespace RKCert.Portable.SDIRK8StarCubicRegularRatioCleared
 
 theorem trueRatioTerminalDerivativeCleared

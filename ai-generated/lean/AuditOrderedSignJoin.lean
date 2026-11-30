@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.OrderedAlternationDegree
+module
+
+public import RKCert.ReviewedNative.OrderedAlternationDegree
+
+@[expose] public section
 
 open Polynomial RKCert.ReviewedNative.FiniteOrderedSigns
 

@@ -1,7 +1,11 @@
-import Lean
+module
+
+public import Lean
 
 /-! The finite arithmetic part of the nonzero three-clean norm.
 There are no Mathlib dependencies and no native compiler axioms. -/
+
+@[expose] public section
 namespace RKResearch.Certified.Graded.OrderElevenInvisibleSixConstantArithmetic
 
 def grid : List Int := [2,9,22,35,42]

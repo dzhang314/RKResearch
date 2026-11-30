@@ -1,5 +1,9 @@
-import RKCert.ReviewedNative.DIRKOrderTenCrossedZeros
-import RKCert.ReviewedNative.DIRKCrossedCubicChronology
+module
+
+public import RKCert.ReviewedNative.DIRKOrderTenCrossedZeros
+public import RKCert.ReviewedNative.DIRKCrossedCubicChronology
+
+@[expose] public section
 
 open RKResearch.Certified.Graded
 

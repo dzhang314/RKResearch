@@ -1,3 +1,7 @@
-import RKCert.Research.SDIRKEightDirtySevenBothSingletonBothTwoSDisjointDiagonal
+module
+
+public import RKCert.Research.SDIRKEightDirtySevenBothSingletonBothTwoSDisjointDiagonal
+
+@[expose] public section
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenBothSingletonBothTwoSDisjointDiagonal.inverse_square_clearing
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenBothSingletonBothTwoSDisjointDiagonal.two_center_fourths

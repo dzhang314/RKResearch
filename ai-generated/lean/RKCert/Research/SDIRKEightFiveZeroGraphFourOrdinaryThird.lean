@@ -1,6 +1,10 @@
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Tactic.Ring
 
 /-! Scalar supported-clock reads through grade five. -/
+
+@[expose] public section
 namespace RKResearch.Certified.SDIRKEightFiveZeroGraphFourOrdinaryThird
 
 theorem weighted_second_power_from_two_taps {R : Type*} [CommRing R]

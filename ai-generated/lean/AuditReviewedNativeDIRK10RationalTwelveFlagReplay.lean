@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRK10RationalTwelveFlagRings
+module
+
+public import RKCert.ReviewedNative.DIRK10RationalTwelveFlagRings
+
+@[expose] public section
 
 open RKResearch RKResearch.Certified
 open scoped Matrix

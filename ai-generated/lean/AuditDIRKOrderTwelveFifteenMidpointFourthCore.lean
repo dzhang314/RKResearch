@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderTwelveFifteenMidpointFourthCore
+module
+
+public import RKCert.ReviewedNative.DIRKOrderTwelveFifteenMidpointFourthCore
+
+@[expose] public section
 open RKResearch.Certified.Graded.OrderTwelveFifteen.MidpointFourthCore
 
 example : (5544 : Int)-2*13860+4*12600-8*5040+16*840-32*42=0 :=

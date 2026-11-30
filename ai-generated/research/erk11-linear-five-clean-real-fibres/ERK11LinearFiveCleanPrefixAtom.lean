@@ -1,4 +1,6 @@
-/-! Denominator-cleared scalar cores for the literal ERK11 prefix atom. -/
+module
+
+/-! Denominator-cleared scalar cores for the literal ERK11 prefix atom. -/@[expose] public section
 namespace RKResearch.ERK11LinearFiveCleanPrefixAtom
 open Lean.Grind
 

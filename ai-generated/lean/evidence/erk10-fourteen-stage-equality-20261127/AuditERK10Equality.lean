@@ -1,4 +1,8 @@
-import RKCert.Research.ERK10EqualityClockGate
+module
+
+public import RKCert.Research.ERK10EqualityClockGate
+
+@[expose] public section
 #check RKResearch.ERK10EqualityClockGate.lobattoBezout
 #print axioms RKResearch.ERK10EqualityClockGate.lobattoBezout
 #check RKResearch.ERK10EqualityClockGate.halfShift

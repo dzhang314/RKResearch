@@ -1,7 +1,11 @@
-import Lean
+module
+
+public import Lean
 
 /-! Polynomial arithmetic for the first/last middle-stage gate in the
 six–five–six four-carrier ERK11 chart. -/
+
+@[expose] public section
 namespace RKResearch.ERK11MiddleDefectGate
 open Lean.Grind
 variable {K : Type} [Field K]

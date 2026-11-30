@@ -1,6 +1,10 @@
-import Lean
+module
+
+public import Lean
 
 /-! Closed orthogonality and root split certificates for the two forced-pair exits. -/
+
+@[expose] public section
 namespace RKResearch.ERK10TwoPairFiniteExitGate
 def jacobi3 : List Int := [-1,9,-21,14]
 def lobatto4 : List Int := [1,-14,56,-84,42]

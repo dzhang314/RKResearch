@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ERK10TwoDirtyProjection
+module
+
+public import RKCert.ReviewedNative.ERK10TwoDirtyProjection
+
+@[expose] public section
 
 open RKResearch.Certified.ERK10TwoDirtyProjection
 #check @pointwise_four_clock

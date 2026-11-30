@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ERK17PhysicalFromReplay
+module
+
+public import RKCert.ReviewedNative.ERK17PhysicalFromReplay
+
+@[expose] public section
 
 open RKResearch RKResearch.Certified.ERK17
 open Polynomial

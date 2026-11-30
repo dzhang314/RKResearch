@@ -1,3 +1,7 @@
+module
+
+@[expose] public section
+
 namespace RKResearch.Certified.ERK10FifteenSignedTripleCubicPressureMod
 
 def A (a : Int) : Int := -8694*a^4 + 11340*a^3 - 4536*a^2 + 630*a - 21

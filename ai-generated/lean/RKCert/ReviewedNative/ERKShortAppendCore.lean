@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 namespace RKResearch.Certified.ERKShortAppendCore
 inductive Tree where

@@ -1,7 +1,11 @@
-import Lean
+module
+
+public import Lean
 
 /-! Scalar receipts for the single invisible-ghost ERK10 chart.
 The graded-space and restricted-transpose consequences are proved in the note. -/
+
+@[expose] public section
 namespace RKResearch.ERK10SingleGhostGate
 open Lean.Grind
 variable {K : Type} [Field K]

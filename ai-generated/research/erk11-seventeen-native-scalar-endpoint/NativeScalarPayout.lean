@@ -1,6 +1,10 @@
-import NativeCloneClocks
-import PhysicalEndpoint
-import SquarePolynomialSemantic
+module
+
+public import NativeCloneClocks
+public import PhysicalEndpoint
+public import SquarePolynomialSemantic
+
+@[expose] public section
 
 namespace ERKPhysical.NativeScalar
 open Cards ClockMesh FinalQuadratic Polynomial Finset
@@ -12,7 +16,7 @@ noncomputable def clock : Fin 17→ℝ := A *ᵥ 1
 
 theorem c0 : clock 0=v 1304 := by rw [clock,literalInitialClock]; exact zero_V.symm
 theorem c6 : clock 6=v 8 := by
-  rw [clock,literalSeventhClock]; exact ((literal_rep 1 3) 8 (by decide +kernel)).symm
+  rw [clock,literalSeventhClock]; simpa only [Int.cast_one, Nat.cast_ofNat] using ((literal_rep 1 3) 8 (by decide +kernel)).symm
 theorem c7 : clock 7=v 0 := literalHighClock 0
 theorem c8 : clock 8=v 1 := literalHighClock 1
 theorem c9 : clock 9=v 2 := literalHighClock 2
@@ -22,7 +26,7 @@ theorem c12 : clock 12=v 3 := repeatedU
 theorem c13 : clock 13=v 3 := repeatedV
 theorem c14 : clock 14=v 125 := nativeX
 theorem c15 : clock 15=v 7 := nativeY
-theorem c16 : clock 16=v 10 := by rw [clock,terminal_clock]; exact (literal_V (i:=10) 1 (by decide +kernel) (by decide +kernel)).symm
+theorem c16 : clock 16=v 10 := by rw [clock,terminal_clock]; exact_mod_cast (literal_V (i:=10) 1 (by decide +kernel) (by decide +kernel)).symm
 
 private theorem sum10_open (f : Nat→ℝ) : (∑ i∈range 10,f i)=0+f 0+f 1+f 2+f 3+f 4+f 5+f 6+f 7+f 8+f 9 := by
   rw [sum_range_succ f 9,

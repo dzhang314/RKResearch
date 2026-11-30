@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.SDIRK8SharedRootResidues
+module
+
+public import RKCert.ReviewedNative.SDIRK8SharedRootResidues
+
+@[expose] public section
 #check RKCert.ReviewedNative.SDIRK8SharedRootResidues.commonRootDvd
 #print axioms RKCert.ReviewedNative.SDIRK8SharedRootResidues.commonRootDvd
 #check RKCert.ReviewedNative.SDIRK8SharedRootResidues.divisibleQuadraticResidue

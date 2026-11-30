@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.SDIRKNineOrderSeven
+module
+
+public import RKCert.ReviewedNative.SDIRKNineOrderSeven
+
+@[expose] public section
 
 open RKResearch RKResearch.Certified
 open scoped Matrix

@@ -1,9 +1,11 @@
 
+module
+
 /-!
 Letter-checked coefficients and finite-field unit witnesses for the ERK11
 nonzero-mass eight-clock reduction. Modular reductions concern finite
 free polynomial algebras at rational parameters, not tableau entries.
--/
+-/@[expose] public section
 namespace RKResearch.ERK11LiveTripleEightClockGate
 open Lean.Grind
 set_option maxRecDepth 40000

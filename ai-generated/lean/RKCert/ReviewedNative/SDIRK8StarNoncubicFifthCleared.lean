@@ -1,8 +1,12 @@
-import Init
+module
+
+public import Init
 
 /-! Portable cleared integer mirrors for the actual fifth-hole and
 star noncubic fifth explanations. The field-level proof uses the same
 scalar steps; these mirrors do not require Mathlib. -/
+
+@[expose] public section
 namespace RKCert.Portable.SDIRK8StarNoncubicFifthCleared
 
 theorem starClockNumerator

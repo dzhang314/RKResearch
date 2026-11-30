@@ -1,4 +1,8 @@
-import RKCert.ERKFiniteStaircase
+module
+
+public import RKCert.ERKFiniteStaircase
+
+@[expose] public section
 
 open RKCert RKCert.Paired RKCert.Paired.FiniteMidpoint
 

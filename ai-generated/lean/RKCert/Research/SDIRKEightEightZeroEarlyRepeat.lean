@@ -1,7 +1,11 @@
-import Mathlib.Tactic.Ring.Basic
+module
+
+public import Mathlib.Tactic.Ring.Basic
 
 /-! Scalar gates for the exactly-eight-zero, early-only duplicate chart.
 The tableau flags and exact number-field projections are documented separately. -/
+
+@[expose] public section
 
 namespace RKResearch.Certified.SDIRKEightEightZeroEarlyRepeat
 

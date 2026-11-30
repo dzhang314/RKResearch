@@ -1,12 +1,16 @@
-import Mathlib.Tactic.LinearCombination
-import Mathlib.Tactic.Ring
-import Mathlib.Algebra.Polynomial.FieldDivision
-import Mathlib.Algebra.Order.Field.Basic
-import Mathlib.Tactic.NormNum
+module
+
+public import Mathlib.Tactic.LinearCombination
+public import Mathlib.Tactic.Ring
+public import Mathlib.Algebra.Polynomial.FieldDivision
+public import Mathlib.Algebra.Order.Field.Basic
+public import Mathlib.Tactic.NormNum
 
 /-! Scalar field gates used by the genuine two- and three-pair DIRK12
     chronology arguments. No signs, stage coefficients, or order hypotheses
     are inferred here. -/
+
+@[expose] public section
 namespace RKResearch.Certified.Graded.OrderTwelveFifteen.VariableGhostScalar
 
 open Polynomial

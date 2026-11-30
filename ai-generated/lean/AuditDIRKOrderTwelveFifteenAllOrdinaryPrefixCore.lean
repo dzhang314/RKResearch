@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderTwelveFifteenAllOrdinaryPrefixCore
+module
+
+public import RKCert.ReviewedNative.DIRKOrderTwelveFifteenAllOrdinaryPrefixCore
+
+@[expose] public section
 
 open RKResearch.Certified.Graded.OrderTwelveFifteen.AllOrdinaryPrefixCore
 

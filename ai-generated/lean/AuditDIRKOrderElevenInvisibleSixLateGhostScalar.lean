@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderElevenInvisibleSixLateGhostScalar
+module
+
+public import RKCert.ReviewedNative.DIRKOrderElevenInvisibleSixLateGhostScalar
+
+@[expose] public section
 
 #check RKResearch.Certified.Graded.OrderElevenInvisibleSixLateGhost.cleared_ratio_determinant
 #check RKResearch.Certified.Graded.OrderElevenInvisibleSixLateGhost.radau_gate

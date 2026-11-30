@@ -1,4 +1,8 @@
-import Init
+module
+
+public import Init
+
+@[expose] public section
 namespace RKCert.DIRK13FourthPolar
 variable {R : Type u} [Lean.Grind.CommRing R]
 /-- Cleared evaluation of the root-blocked Jacobi primitive:

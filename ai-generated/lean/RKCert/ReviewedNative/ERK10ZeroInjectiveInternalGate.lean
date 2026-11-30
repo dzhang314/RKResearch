@@ -1,7 +1,11 @@
-import Lean
+module
+
+public import Lean
 
 /-! Exact fifth-row commutator and weighted repeat ratio for the
 one-ghost injective-F4 exclusion. -/
+
+@[expose] public section
 namespace RKResearch.ERK10ZeroInjectiveInternalGate
 open Lean.Grind
 set_option linter.unusedSectionVars false

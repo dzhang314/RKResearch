@@ -1,8 +1,12 @@
-import Mathlib.Algebra.Ring.Basic
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Algebra.Ring.Basic
+public import Mathlib.Tactic.Ring
 
 /-! Exact undivided factor in the two-copy weighted mixed condition.
 This is a ring identity, with no Hankel nonzero or field hypothesis. -/
+
+@[expose] public section
 
 namespace RKResearch.Certified.DIRK12MixedHankelCancellation
 

@@ -1,7 +1,9 @@
+module
+
 /-! Staged packed Bézout arithmetic for the exact five projection.
 Each 27-bit input word is exactly one coefficient from the frozen
 GF(103) witness. The generator verifies this conversion and absence
-of carries separately. These receipts use only the Lean prelude. -/
+of carries separately. These receipts use only the Lean prelude. -/@[expose] public section
 namespace RKCert.ReviewedNative.DIRKOrderElevenInvisibleSixCubicLiveFivePacked
 set_option maxHeartbeats 1000000
 set_option maxRecDepth 20000

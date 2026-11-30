@@ -1,5 +1,9 @@
-import RKCert.ReviewedNative.FiveLadderThirteen
-import RKCert.ReviewedNative.PaidStageAppend
+module
+
+public import RKCert.ReviewedNative.FiveLadderThirteen
+public import RKCert.ReviewedNative.PaidStageAppend
+
+@[expose] public section
 
 open scoped BigOperators Matrix
 open RKResearch.Certified

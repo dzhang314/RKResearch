@@ -1,6 +1,10 @@
-import Mathlib.Tactic.Ring.Basic
+module
+
+public import Mathlib.Tactic.Ring.Basic
 
 /-! Scalar affine-plane and centered-root identities for the late finite-gap charts. -/
+
+@[expose] public section
 
 namespace RKResearch.Certified.SDIRKEightEightZeroAffineLateFinite
 

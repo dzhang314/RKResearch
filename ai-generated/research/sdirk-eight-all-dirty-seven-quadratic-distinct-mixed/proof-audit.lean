@@ -1,3 +1,7 @@
-import RKCert.Research.SDIRKEightDirtySevenQuadraticDistinctMixed
+module
+
+public import RKCert.Research.SDIRKEightDirtySevenQuadraticDistinctMixed
+
+@[expose] public section
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenQuadraticDistinctMixed.quadratic_reverse_clock_mask
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenQuadraticDistinctMixed.quadratic_reverse_ratio_clear

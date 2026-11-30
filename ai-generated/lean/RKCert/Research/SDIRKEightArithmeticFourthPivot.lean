@@ -1,6 +1,10 @@
-import Mathlib.Tactic.Ring.Basic
+module
+
+public import Mathlib.Tactic.Ring.Basic
 
 /-! Portable scalar gates for the actual paid arithmetic fourth read. -/
+
+@[expose] public section
 namespace RKCert.Research.SDIRKEightArithmeticFourthPivot
 
 theorem arithmetic_repeat_gap_factor {R : Type*} [CommRing R] (u : R) :

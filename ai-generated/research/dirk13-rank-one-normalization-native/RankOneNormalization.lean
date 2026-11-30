@@ -1,4 +1,8 @@
-import Init
+module
+
+public import Init
+
+@[expose] public section
 set_option linter.deprecated false
 set_option linter.unusedSimpArgs false
 

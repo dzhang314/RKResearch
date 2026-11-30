@@ -1,4 +1,6 @@
-/-! Cleared arithmetic used by the exact five-clean trace and sign packet. -/
+module
+
+/-! Cleared arithmetic used by the exact five-clean trace and sign packet. -/@[expose] public section
 namespace RKResearch.ERK11NonhalfFiveCleanQuotient
 open Lean.Grind
 

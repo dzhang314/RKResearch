@@ -1,5 +1,9 @@
 
-import BetaLeafCompact
+module
+
+public import BetaLeafCompact
+
+@[expose] public section
 
 namespace ERKPhysical.BetaTables
 open ClockMesh NativeScalar HeadBasis Cards Polynomial Finset

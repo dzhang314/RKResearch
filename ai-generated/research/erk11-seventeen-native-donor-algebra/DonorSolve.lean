@@ -1,4 +1,8 @@
-import PrefixRankAlgebra
+module
+
+public import PrefixRankAlgebra
+
+@[expose] public section
 
 namespace ERK11DonorSolve
 open Lean.Grind ERK11PrefixRank

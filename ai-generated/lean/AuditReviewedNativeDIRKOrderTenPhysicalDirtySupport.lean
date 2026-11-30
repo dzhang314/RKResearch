@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderTenPhysicalDirtySupport
+module
+
+public import RKCert.ReviewedNative.DIRKOrderTenPhysicalDirtySupport
+
+@[expose] public section
 
 open RKResearch RKResearch.Certified.Graded RKResearch.Certified.Graded.CrossedOrderTen
 open RKCert.Endpoint.WeightedClock

@@ -1,5 +1,9 @@
-import Endpoint
-import PrefixRankAlgebra
+module
+
+public import Endpoint
+public import PrefixRankAlgebra
+
+@[expose] public section
 
 namespace ERK11HighInduction
 open Lean.Grind ERKEndpoint ERK11PrefixRank

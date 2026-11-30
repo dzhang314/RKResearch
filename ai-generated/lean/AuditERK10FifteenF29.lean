@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ERK10FifteenF29
+module
+
+public import RKCert.ReviewedNative.ERK10FifteenF29
+
+@[expose] public section
 open RKResearch
 open RKResearch.Certified.ERK10FifteenF29
 example : Modulus = 29 := rfl

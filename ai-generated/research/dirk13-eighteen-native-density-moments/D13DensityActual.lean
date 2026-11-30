@@ -1,8 +1,12 @@
-import D13DensityAlgebra
-import D13SelectedRoot
+module
+
+public import D13DensityAlgebra
+public import D13SelectedRoot
 
 /-! Binds the recovered real Jacobi root to the actual constructed
 quartic density, without assuming any quartic root or physical row. -/
+
+@[expose] public section
 namespace RKResearch.Certified.Graded.DIRK13Density
 
 open Polynomial

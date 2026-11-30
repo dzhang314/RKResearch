@@ -1,5 +1,9 @@
-import RKCert.ReviewedNative.ReverseRowFamilyRank
-import RKCert.ReviewedNative.PhysicalSupportCensus
+module
+
+public import RKCert.ReviewedNative.ReverseRowFamilyRank
+public import RKCert.ReviewedNative.PhysicalSupportCensus
+
+@[expose] public section
 
 open RKResearch Module
 open RKResearch.Certified.Graded RKResearch.Certified.Graded.Reverse

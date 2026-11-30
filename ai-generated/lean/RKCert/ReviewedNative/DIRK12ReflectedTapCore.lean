@@ -1,7 +1,11 @@
-import Init
+module
+
+public import Init
 
 /-! Exact portable scaled-cardinal receipts for the three actual reflected
 old mini covectors. No condition on the final copy clock is used here. -/
+
+@[expose] public section
 
 namespace RKResearch.Certified.DIRK12ReflectedTapCore
 

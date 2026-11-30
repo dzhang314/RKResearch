@@ -1,4 +1,6 @@
-/-! Scalar gates for the first-ten width calibration and the paid square. -/
+module
+
+/-! Scalar gates for the first-ten width calibration and the paid square. -/@[expose] public section
 namespace RKResearch.ERK11QuadraticConsecutiveSlope
 open Lean.Grind
 

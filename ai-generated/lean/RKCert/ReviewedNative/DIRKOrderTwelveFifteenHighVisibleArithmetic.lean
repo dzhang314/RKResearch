@@ -1,7 +1,11 @@
-import RKCert.ReviewedNative.DIRKOrderTwelveFifteenFourDirtyArithmetic
+module
+
+public import RKCert.ReviewedNative.DIRKOrderTwelveFifteenFourDirtyArithmetic
 
 /-! Portable coprime-primitive and moving-linear-factor receipts for the
 visible rank-four cubic split at order twelve. -/
+
+@[expose] public section
 
 namespace RKResearch.Certified.Graded.OrderTwelveFifteen.HighVisibleArithmetic
 

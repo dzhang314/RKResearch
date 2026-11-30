@@ -1,4 +1,6 @@
-/-! Scalar gates for the genuine linear carrier profile. -/
+module
+
+/-! Scalar gates for the genuine linear carrier profile. -/@[expose] public section
 namespace RKResearch.ERK11FiveCleanLinear
 open Lean.Grind
 

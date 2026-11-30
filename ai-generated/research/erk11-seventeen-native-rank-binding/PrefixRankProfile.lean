@@ -1,5 +1,9 @@
-import PrefixRankIntervals
-import ReviewedEndpoint
+module
+
+public import PrefixRankIntervals
+public import ReviewedEndpoint
+
+@[expose] public section
 
 namespace ERKPhysical.PrefixRank
 open ERKEndpoint ERKEndpoint.Reviewed ERK11PrefixRank RKResearch Finset

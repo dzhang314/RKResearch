@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightSevenZeroActiveScalar
+module
+
+public import RKCert.Research.SDIRKEightSevenZeroActiveScalar
+
+@[expose] public section
 
 open RKResearch.Certified.SDIRKEightSevenZeroActiveScalar
 

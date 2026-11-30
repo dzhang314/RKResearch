@@ -1,8 +1,12 @@
-import Mathlib.Tactic.Ring
-import Mathlib.Tactic.LinearCombination
+module
+
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.LinearCombination
 
 /-! Polynomial and scalar receipts for the actual alpha-two fourth
 ordinary zero-diagonal gate and its two-ghost quintic crossing. -/
+
+@[expose] public section
 namespace RKCert.ReviewedNative.DIRKOrderElevenInvisibleSixAlphaTwoDebit
 variable {K : Type*} [CommRing K]
 

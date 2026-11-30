@@ -1,6 +1,10 @@
-import RKCert.ReviewedNative.PaidResidueMomentRank
+module
+
+public import RKCert.ReviewedNative.PaidResidueMomentRank
 
 /-! Standalone typed audit of the literal stock-only residue rank API. -/
+
+@[expose] public section
 open Polynomial
 open RKResearch.Certified.Graded.ResidueMomentRank
 open scoped Classical Matrix

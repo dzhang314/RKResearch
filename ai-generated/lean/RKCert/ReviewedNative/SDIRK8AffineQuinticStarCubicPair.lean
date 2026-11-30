@@ -1,8 +1,12 @@
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Tactic.Ring
 
 /-! Fraction-free scalar equations for the actual distinct fourth/fifth pair
 in the affine-quintic strict SDIRK8 reverse-live actual-silent-eighth chart.
 The hypotheses identifying literal clocks and shape are source-level. -/
+
+@[expose] public section
 
 namespace RKCert.ReviewedNative.SDIRK8AffineQuinticStarCubicPair
 

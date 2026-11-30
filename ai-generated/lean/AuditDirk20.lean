@@ -1,4 +1,8 @@
-import RKCert.DirkOrder20TwentyNine
+module
+
+public import RKCert.DirkOrder20TwentyNine
+
+@[expose] public section
 #print axioms RKCert.PaidFifth.eval_test
 #print axioms RKCert.PaidFifth.homogeneous
 #print axioms RKCert.PaidFifth.det_matrix

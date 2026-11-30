@@ -1,8 +1,12 @@
-import Init
+module
+
+public import Init
 /-! Full finite certificate for the ordinary, zero-amplitude arithmetic fifth.
 The source packets supply the true local g^48 factor and the extraction from
 RK order. Below, all bounded digits and complete packed identities are checked
 in the kernel; the inputs are printed by close_fifth.py --vectors. -/
+
+@[expose] public section
 namespace RKCert.Portable.SDIRK8ArithmeticActualFifthHole
 
 set_option maxRecDepth 260000

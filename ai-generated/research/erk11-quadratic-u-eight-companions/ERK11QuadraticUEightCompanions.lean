@@ -1,4 +1,6 @@
-/-! Cleared scalar identities for two weighted adjoint companions. -/
+module
+
+/-! Cleared scalar identities for two weighted adjoint companions. -/@[expose] public section
 namespace RKResearch.ERK11QuadraticUEightCompanions
 open Lean.Grind
 

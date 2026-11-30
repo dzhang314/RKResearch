@@ -1,4 +1,6 @@
-/-! Scalar cross for the two paid grade-six prefix primitives. -/
+module
+
+/-! Scalar cross for the two paid grade-six prefix primitives. -/@[expose] public section
 namespace RKResearch.ERK11LowCarrierPrefixAtom
 open Lean.Grind
 

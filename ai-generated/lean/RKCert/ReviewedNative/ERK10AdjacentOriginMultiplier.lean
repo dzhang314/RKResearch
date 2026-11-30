@@ -1,4 +1,8 @@
-import Init
+module
+
+public import Init
+
+@[expose] public section
 namespace RKResearch.ERK10AdjacentOriginMultiplier
 open Lean.Grind
 set_option linter.unusedSectionVars false

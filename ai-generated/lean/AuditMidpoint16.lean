@@ -1,4 +1,8 @@
-import RKCert.DirkOrder16Bound
+module
+
+public import RKCert.DirkOrder16Bound
+
+@[expose] public section
 #print axioms RKCert.Paired.dirk_order16_charZero_field
 #print axioms RKCert.dirk_order16_charZero_ring
 #print axioms RKCert.Paired.Terminal.order16_boundary_empty

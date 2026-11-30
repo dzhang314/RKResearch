@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ERKOrder16StrongMaskProducer
+module
+
+public import RKCert.ReviewedNative.ERKOrder16StrongMaskProducer
+
+@[expose] public section
 
 open RKResearch Polynomial Module RKCert.Endpoint
 open RKResearch.Certified.Graded RKResearch.Certified.Graded.Reverse RKResearch.Certified.ERK16

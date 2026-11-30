@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ERK17FourPortProducer
+module
+
+public import RKCert.ReviewedNative.ERK17FourPortProducer
+
+@[expose] public section
 
 open RKResearch Polynomial RKResearch.Certified.ERK17
 open RKResearch.Certified.Graded RKResearch.Certified.Graded.Reverse

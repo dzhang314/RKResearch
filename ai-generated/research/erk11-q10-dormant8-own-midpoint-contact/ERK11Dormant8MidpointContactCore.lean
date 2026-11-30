@@ -1,5 +1,7 @@
+module
+
 /-! Cleared scalar gates for the own midpoint derivative contact.
-No roots are solved and no extra tableau payment is asserted in this file. -/
+No roots are solved and no extra tableau payment is asserted in this file. -/@[expose] public section
 namespace RKResearch.ERK11Dormant8MidpointContactCore
 open Lean.Grind
 

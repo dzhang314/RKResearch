@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ERKGradeEightFrontier
+module
+
+public import RKCert.ReviewedNative.ERKGradeEightFrontier
+
+@[expose] public section
 open RKResearch RKResearch.Certified.Graded Module RKCert.Endpoint Polynomial
 
 -- The answer is a hypothesis for later physical geometry, not rank nine by assertion.

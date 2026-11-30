@@ -1,4 +1,6 @@
-/-! Portable scalar homogeneous correction for the actual dormant-8 mass. -/
+module
+
+/-! Portable scalar homogeneous correction for the actual dormant-8 mass. -/@[expose] public section
 namespace RKResearch.ERK11Dormant8RegularFiniteArithmetic
 open Lean.Grind
 

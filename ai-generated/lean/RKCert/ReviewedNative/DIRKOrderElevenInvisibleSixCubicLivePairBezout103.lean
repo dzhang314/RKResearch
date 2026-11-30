@@ -1,8 +1,10 @@
+module
+
 /-! Kernel arithmetic replay of the GF(103) Bézout packet for
 the degree-3120 paired-gap cofactor. The 27-bit packing has no carries:
 each integer convolution coefficient is below 2*3121*102^2 < 2^27.
 This module does not prove that the input polynomials arise from a
-Runge–Kutta tableau. -/
+Runge–Kutta tableau. -/@[expose] public section
 namespace RKCert.ReviewedNative.DIRKOrderElevenInvisibleSixCubicLivePairBezout103
 set_option maxRecDepth 40000
 set_option maxHeartbeats 12000000

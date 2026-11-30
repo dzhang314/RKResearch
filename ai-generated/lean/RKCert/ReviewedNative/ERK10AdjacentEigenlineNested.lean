@@ -1,8 +1,12 @@
-import Init
+module
+
+public import Init
 
 /-! Fraction-free elementary receipts from the old entrance and the
 nested linear reverse front in the adjacent eigenline chart.
 The actual tableaux, support ranks and Vandermonde arguments are separate. -/
+
+@[expose] public section
 namespace RKResearch.ERK10AdjacentEigenlineNested
 open Lean.Grind
 set_option linter.unusedSectionVars false

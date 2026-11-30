@@ -1,4 +1,6 @@
-import Lean
+module
+
+public import Lean
 
 /-!
 # The remaining six-off / six-clean shift-two arithmetic
@@ -8,6 +10,8 @@ Checks the moment normalization, the exact clean minor, and coefficient
 identity over core Lean fields. No rooted order/rank premise is hidden
 in the inputs; the companion proof explains the bridge.
 -/
+
+@[expose] public section
 namespace RKResearch.SixOffSixGate
 open Lean.Grind
 attribute [local instance] Ring.intCast

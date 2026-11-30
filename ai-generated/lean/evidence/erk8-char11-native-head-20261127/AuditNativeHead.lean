@@ -1,7 +1,11 @@
-import RKCert.ReviewedNative.ERK8PaidOneOffClosing
-import RKCert.ReviewedNative.ERK8CharElevenOmittedHead
-import RKCert.ReviewedNative.ERK8CharElevenFourHead
-import RKCert.ReviewedNative.ERK8CharElevenHighWeights
+module
+
+public import RKCert.ReviewedNative.ERK8PaidOneOffClosing
+public import RKCert.ReviewedNative.ERK8CharElevenOmittedHead
+public import RKCert.ReviewedNative.ERK8CharElevenFourHead
+public import RKCert.ReviewedNative.ERK8CharElevenHighWeights
+
+@[expose] public section
 #check RKResearch.Certified.Graded.OneOff.EightPaid.terminal_polynomial_paid
 #print axioms RKResearch.Certified.Graded.OneOff.EightPaid.terminal_polynomial_paid
 #check RKResearch.Certified.Graded.OneOff.EightPaid.repeated_clean_terminal_paid

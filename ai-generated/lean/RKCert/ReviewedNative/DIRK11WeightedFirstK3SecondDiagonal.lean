@@ -1,4 +1,6 @@
-/-! Scalar actual second-ghost diagonal gates in the normalized K3 chart. -/
+module
+
+/-! Scalar actual second-ghost diagonal gates in the normalized K3 chart. -/@[expose] public section
 namespace RKResearch.DIRK11WeightedFirstK3SecondDiagonal
 open Lean.Grind
 variable {R : Type} [CommRing R]

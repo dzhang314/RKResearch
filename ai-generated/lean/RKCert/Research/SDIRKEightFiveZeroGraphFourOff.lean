@@ -1,6 +1,10 @@
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Tactic.Ring
 
 /-! Native coefficient checks for a primitive divisible by its own quadratic. -/
+
+@[expose] public section
 namespace RKResearch.Certified.SDIRKEightFiveZeroGraphFourOff
 
 private theorem nonzero_constant_forces_unit_linear {R : Type*} [CommRing R] [IsDomain R]

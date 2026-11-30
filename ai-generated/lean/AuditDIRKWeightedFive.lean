@@ -1,4 +1,8 @@
-import RKCert.Dirk15NonC2Head
+module
+
+public import RKCert.Dirk15NonC2Head
+
+@[expose] public section
 #print axioms RKCert.Paired.PivotProjection.exists_clock_retraction
 #print axioms RKCert.Paired.PivotProjection.ClockRetraction.contractedOp_commutator_error
 #print axioms RKCert.Paired.LocalProjection.WeightedFive.early_head

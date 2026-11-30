@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ERKShortAppendCore
+module
+
+public import RKCert.ReviewedNative.ERKShortAppendCore
+
+@[expose] public section
 open RKResearch.Certified.ERKShortAppendCore
 #check zero_relation0
 #check zero_relation1

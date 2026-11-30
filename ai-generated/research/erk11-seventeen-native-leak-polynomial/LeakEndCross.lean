@@ -1,4 +1,8 @@
-import LeakBetaMoments
+module
+
+public import LeakBetaMoments
+
+@[expose] public section
 
 namespace ERKPhysical.Leak
 open Cards NativeScalar FinalQuadratic Polynomial Finset

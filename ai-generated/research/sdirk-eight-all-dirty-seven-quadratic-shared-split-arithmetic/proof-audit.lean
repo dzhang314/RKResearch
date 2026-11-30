@@ -1,3 +1,7 @@
-import RKCert.Research.SDIRKEightDirtySevenQuadraticSharedSplitArithmetic
+module
+
+public import RKCert.Research.SDIRKEightDirtySevenQuadraticSharedSplitArithmetic
+
+@[expose] public section
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenQuadraticSharedSplitArithmetic.split_remainder_linear
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenQuadraticSharedSplitArithmetic.split_remainder_constant

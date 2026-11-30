@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightDirtySevenAffineOneDoubleEnd
+module
+
+public import RKCert.Research.SDIRKEightDirtySevenAffineOneDoubleEnd
+
+@[expose] public section
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenAffineOneDoubleEnd.arithmetic_root_sum
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenAffineOneDoubleEnd.star_root_sum
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenAffineOneDoubleEnd.arithmetic_third_terminal

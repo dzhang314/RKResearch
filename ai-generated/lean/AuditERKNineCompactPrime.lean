@@ -1,4 +1,8 @@
-import RKCert.ERKOrderNineCompactPrime
+module
+
+public import RKCert.ERKOrderNineCompactPrime
+
+@[expose] public section
 
 #print axioms RKCert.CompactResidue.mul_polynomial_witness
 #print axioms RKCert.CompactResidue.Value.correct

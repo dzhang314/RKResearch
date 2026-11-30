@@ -1,5 +1,9 @@
 
-import BetaBaryCore
+module
+
+public import BetaBaryCore
+
+@[expose] public section
 
 namespace ERKPhysical.BetaTables
 open ClockMesh NativeScalar HeadBasis Cards Polynomial Finset

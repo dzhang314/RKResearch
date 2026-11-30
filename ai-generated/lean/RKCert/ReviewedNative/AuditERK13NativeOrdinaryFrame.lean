@@ -1,5 +1,9 @@
-import RKCert.ReviewedNative.ERK13NativePaidFrame
-import RKCert.ReviewedNative.ERK13NativeOrdinaryStaircase
+module
+
+public import RKCert.ReviewedNative.ERK13NativePaidFrame
+public import RKCert.ReviewedNative.ERK13NativeOrdinaryStaircase
+
+@[expose] public section
 
 #print axioms RKResearch.Certified.Graded.ERK13NativeFirst.stage_floor19
 #print axioms RKResearch.Certified.Graded.ERK13NativeFirst.last_original_active

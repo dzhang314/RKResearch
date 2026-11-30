@@ -1,7 +1,11 @@
-import Init
+module
+
+public import Init
 
 /-! Finite arithmetic in the fourth fixed ERK10 witness's coverage certificate.
 The link with coefficient fields and Chebotarev is a separate mathematical proof. -/
+
+@[expose] public section
 namespace RKCert.ERK10FourthWitnessDensity
 
 def rows : List Nat :=

@@ -1,5 +1,7 @@
+module
+
 /-! Scalar parts of the physical-edge dormant and repeated-exclusive
-mixed contacts. The literal support and the order payments are separate. -/
+mixed contacts. The literal support and the order payments are separate. -/@[expose] public section
 namespace RKResearch.ERK11EdgeDormantBilinearGate
 open Lean.Grind
 

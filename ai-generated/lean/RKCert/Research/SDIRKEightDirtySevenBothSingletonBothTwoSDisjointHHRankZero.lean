@@ -1,6 +1,10 @@
-import Mathlib.Tactic.Ring.Basic
+module
+
+public import Mathlib.Tactic.Ring.Basic
 
 /-! Scalar characteristic-zero scale-mirror gates (the field census is separate). -/
+
+@[expose] public section
 namespace RKCert.Research.SDIRKEightDirtySevenBothSingletonBothTwoSDisjointHHRankZero
 
 theorem quadratic_even_of_equal_end_values {K : Type*} [Field K]

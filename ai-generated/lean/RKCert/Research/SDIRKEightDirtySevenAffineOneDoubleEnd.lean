@@ -1,6 +1,10 @@
-import Mathlib.Tactic.Ring.Basic
+module
+
+public import Mathlib.Tactic.Ring.Basic
 
 /-! Scalar dimensionless clock-sum gates for the affine one-double-end exclusion. -/
+
+@[expose] public section
 namespace RKResearch.Certified.SDIRKEightDirtySevenAffineOneDoubleEnd
 
 variable {R : Type*} [CommRing R]

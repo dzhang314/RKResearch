@@ -1,8 +1,12 @@
-import D13Outputs
-import RKCert.ReviewedNative.DIRK13HermiteLow
-import Mathlib.LinearAlgebra.Matrix.ToLin
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.FinCases
+module
+
+public import D13Outputs
+public import RKCert.ReviewedNative.DIRK13HermiteLow
+public import Mathlib.LinearAlgebra.Matrix.ToLin
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.FinCases
+
+@[expose] public section
 
 namespace RKResearch.Certified.Graded.DIRK13Old
 

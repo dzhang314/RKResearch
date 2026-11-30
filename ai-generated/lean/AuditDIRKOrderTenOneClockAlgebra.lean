@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderTenOneClockAlgebra
+module
+
+public import RKCert.ReviewedNative.DIRKOrderTenOneClockAlgebra
+
+@[expose] public section
 
 open RKResearch.Certified.Graded.OneClockAlgebra
 

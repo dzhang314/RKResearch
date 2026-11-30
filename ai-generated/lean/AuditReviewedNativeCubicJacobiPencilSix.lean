@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.CubicJacobiPencilSix
+module
+
+public import RKCert.ReviewedNative.CubicJacobiPencilSix
+
+@[expose] public section
 
 open Polynomial
 open RKCert.ReviewedNative.JacobiSix RKCert.ReviewedNative.PositiveRule19

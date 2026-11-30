@@ -1,4 +1,8 @@
-import ERK13CoverData
+module
+
+public import ERK13CoverData
+
+@[expose] public section
 
 namespace ERK13Cover
 set_option maxRecDepth 10000

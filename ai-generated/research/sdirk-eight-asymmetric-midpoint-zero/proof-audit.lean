@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightAsymmetricMidpoint
+module
+
+public import RKCert.Research.SDIRKEightAsymmetricMidpoint
+
+@[expose] public section
 open RKResearch.Certified.SDIRKEightAsymmetricMidpoint
 #check noncentral_opposite_reject
 #check nonsquare_f13

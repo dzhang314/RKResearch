@@ -1,8 +1,12 @@
-import Mathlib.Tactic.Ring
-import Mathlib.Tactic.NormNum
+module
+
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.NormNum
 
 /-! Scalar receipts for the paid-field four-zero low-support active-clock exclusion.
 The stage flags, geometric finite census, and characteristic transfer are separate. -/
+
+@[expose] public section
 namespace RKResearch.Certified.SDIRKEightFourZeroLowSupportActiveClock
 
 theorem consecutive_reverse_supported_reads {R : Type*} [CommRing R]

@@ -1,6 +1,10 @@
-import Mathlib.Tactic.Ring.Basic
+module
+
+public import Mathlib.Tactic.Ring.Basic
 
 /-! Scalar parity and graph-root masks for the quadratic doubled-end star chart. -/
+
+@[expose] public section
 namespace RKResearch.Certified.SDIRKEightDirtySevenQuadraticEndStars
 
 variable {R : Type*} [CommRing R]

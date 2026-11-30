@@ -1,4 +1,6 @@
-import Lean
+module
+
+public import Lean
 
 /-!
 Arithmetic certificates for the real three-carrier, two-new-boundary chart.
@@ -7,6 +9,8 @@ interpolations bind them to the exact moment formula and the exact Bezout
 determinant/cofactors. The final dyadic Bernstein certificate checks the discriminant sign
 on all possible real determinant roots, without floating point.
 -/
+
+@[expose] public section
 namespace RKResearch.ERK11SoleLateCenterGate
 set_option maxRecDepth 30000
 set_option maxHeartbeats 0

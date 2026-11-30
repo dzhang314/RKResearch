@@ -1,5 +1,7 @@
+module
+
 /-! Denominator-cleared support row for a genuine dormant site. The actual
-clock masks and signed Lagrange quadrature are established separately. -/
+clock masks and signed Lagrange quadrature are established separately. -/@[expose] public section
 namespace RKResearch.ERK11AsymmetricSupportGate
 
 open Lean.Grind

@@ -1,5 +1,9 @@
-import LowHeadLiteral
-import DecoderSemantics
+module
+
+public import LowHeadLiteral
+public import DecoderSemantics
+
+@[expose] public section
 
 namespace ERKPhysical.HeadBasis
 open Cards ClockMesh ERK11ClockDecoder ERK11HeadNumerators Finset
@@ -57,7 +61,7 @@ private theorem mixCoeff (i k : Nat) (hi : i < 7) (hk : k < 6) :
     · simp only [mixedCoefficient,h5,h6,if_neg,if_pos] at he
       simp only [mix,h5,h6,if_neg,if_pos]
       have h1 : Represents (some oneAddr) (1:ℝ) := by
-        have f : v oneAddr=1 := literal_V 1 (by decide +kernel) (by decide +kernel)
+        have f : v oneAddr=1 := by exact_mod_cast literal_V (i:=oneAddr) 1 (by decide +kernel) (by decide +kernel)
         rw [←f]
         exact immediate _
       exact mul_rep (add_rep h1 (immediate _)) (immediate _) _ he

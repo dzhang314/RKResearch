@@ -1,4 +1,6 @@
-/-! Scalar cores for the cubic blank and quartic reverse iterate. -/
+module
+
+/-! Scalar cores for the cubic blank and quartic reverse iterate. -/@[expose] public section
 namespace RKResearch.ERK11QuadraticEndpointUSeven
 open Lean.Grind
 

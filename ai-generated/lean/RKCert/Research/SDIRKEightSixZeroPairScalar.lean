@@ -1,9 +1,13 @@
-import Mathlib.Tactic.Ring.Basic
+module
+
+public import Mathlib.Tactic.Ring.Basic
 
 /-!
 Literal paid scalar steps for the six-zero two-clock pair boundary. These
 theorems take the scalar gates as hypotheses; rooted ingress is separate.
 -/
+
+@[expose] public section
 
 namespace RKResearch.Certified.SDIRKEightSixZeroPairScalar
 

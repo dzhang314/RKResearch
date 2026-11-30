@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.RationalDonorChain
+module
+
+public import RKCert.ReviewedNative.RationalDonorChain
+
+@[expose] public section
 
 open RKResearch RKResearch.Certified.Graded
 open RKResearch.Certified.Graded.TerminalDeformation

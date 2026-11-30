@@ -1,6 +1,10 @@
-import Mathlib.Tactic.Ring.Basic
+module
+
+public import Mathlib.Tactic.Ring.Basic
 
 /-! Relative cardinal scalar elimination and late-star mask transport. -/
+
+@[expose] public section
 
 namespace RKResearch.Certified.SDIRKEightEightZeroAffineFiniteMasks
 

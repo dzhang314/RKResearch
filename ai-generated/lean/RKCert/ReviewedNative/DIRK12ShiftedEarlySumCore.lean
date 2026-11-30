@@ -1,7 +1,11 @@
-import Init
+module
+
+public import Init
 
 /-! Cleared scalar mixed receipts for the fixed shifted early-time sum.
 Neither zero coefficient nor signed weights are omitted in this identity. -/
+
+@[expose] public section
 namespace RKResearch.Certified.DIRK12ShiftedEarlySumCore
 
 section

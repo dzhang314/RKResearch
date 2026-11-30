@@ -1,7 +1,11 @@
-import Mathlib.Algebra.Field.Defs
-import Mathlib.Algebra.CharZero.Defs
-import Mathlib.Tactic.LinearCombination
-import Mathlib.Tactic.NormNum
+module
+
+public import Mathlib.Algebra.Field.Defs
+public import Mathlib.Algebra.CharZero.Defs
+public import Mathlib.Tactic.LinearCombination
+public import Mathlib.Tactic.NormNum
+
+@[expose] public section
 
 namespace RKResearch.ERK10.DoubleLow
 

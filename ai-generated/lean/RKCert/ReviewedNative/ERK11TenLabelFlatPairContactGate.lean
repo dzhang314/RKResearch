@@ -1,4 +1,6 @@
-/-! Division-free ring steps for the ten-label, eleven-active flat-pair exit. -/
+module
+
+/-! Division-free ring steps for the ten-label, eleven-active flat-pair exit. -/@[expose] public section
 namespace RKResearch.ERK11TenLabelFlatPairContactGate
 open Lean.Grind
 variable {R : Type} [CommRing R]

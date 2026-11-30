@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightEightZeroExternalStar
+module
+
+public import RKCert.Research.SDIRKEightEightZeroExternalStar
+
+@[expose] public section
 open RKResearch.Certified.SDIRKEightEightZeroExternalStar
 #print axioms second_moment
 #print axioms late_mask_cleared

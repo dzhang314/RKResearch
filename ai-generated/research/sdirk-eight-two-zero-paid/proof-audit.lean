@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightTwoZeroPaid
+module
+
+public import RKCert.Research.SDIRKEightTwoZeroPaid
+
+@[expose] public section
 open RKResearch.Certified.SDIRKEightTwoZeroPaid
 #check no_prefix_A
 #check no_prefix_B

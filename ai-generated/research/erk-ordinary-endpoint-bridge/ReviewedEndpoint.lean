@@ -1,8 +1,12 @@
-import Endpoint
-import RKResearch.OrderConditions
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.Ring
-import Mathlib.Tactic.NormNum
+module
+
+public import Endpoint
+public import RKResearch.OrderConditions
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.NormNum
+
+@[expose] public section
 
 namespace ERKEndpoint.Reviewed
 open scoped Matrix

@@ -1,7 +1,11 @@
-import Init
+module
+
+public import Init
 
 /-! Universal mod-13 reconstruction of two affine grade-five contact vectors
 or one grade-four cofactor vector on each of the nine seven-site meshes. -/
+
+@[expose] public section
 namespace RKCert.ERK10SevenVisibleContactResidues
 set_option maxHeartbeats 0
 set_option maxRecDepth 10000

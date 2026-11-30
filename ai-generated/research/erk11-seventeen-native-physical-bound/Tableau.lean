@@ -1,7 +1,11 @@
-import Material
-import BindGraph
-import RKResearch.ERK
-import Mathlib.Algebra.BigOperators.Fin
+module
+
+public import Material
+public import BindGraph
+public import RKResearch.ERK
+public import Mathlib.Algebra.BigOperators.Fin
+
+@[expose] public section
 namespace ERKPhysical
 open scoped Matrix
 open ERKShort Finset
@@ -9,8 +13,8 @@ theorem literal_V {i : Nat} (n : Int) (hk : kind i=0) (hc : qc i (left i)=(n,1))
   rw [v,valAt.eq_1]
   change exprAt i (kind i) (left i) (right i) _ _ = _
   rw [hk];simp [exprAt,hc]
-theorem zero_V : v zeroId=0 := literal_V 0 (by decide +kernel) (by decide +kernel)
-theorem one_V : v oneId=1 := literal_V 1 (by decide +kernel) (by decide +kernel)
+theorem zero_V : v zeroId=0 := by exact_mod_cast literal_V (i:=zeroId) 0 (by decide +kernel) (by decide +kernel)
+theorem one_V : v oneId=1 := by exact_mod_cast literal_V (i:=oneId) 1 (by decide +kernel) (by decide +kernel)
 theorem minus_V : v minusId= -1 := by exact_mod_cast literal_V (i:=minusId) (-1) (by decide +kernel) (by decide +kernel)
 theorem twelve_V : v twelveId=12 := by exact_mod_cast literal_V (i:=twelveId) 12 (by decide +kernel) (by decide +kernel)
 

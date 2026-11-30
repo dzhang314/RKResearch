@@ -1,6 +1,10 @@
-import RKCert.ReviewedNative.ExteriorSignSwitch
-import RKCert.ReviewedNative.ReviewedQuadratureUnboundedCensus
-import Lean.Elab.Tactic.Omega
+module
+
+public import RKCert.ReviewedNative.ExteriorSignSwitch
+public import RKCert.ReviewedNative.ReviewedQuadratureUnboundedCensus
+public import Lean.Elab.Tactic.Omega
+
+@[expose] public section
 
 open RKResearch RKResearch.Certified.Graded
 open RKResearch.Certified.Graded.EffectiveDonors RKResearch.Certified.Graded.SignedQuadrature

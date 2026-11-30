@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ERK17OrderedStageFloor27Native
+module
+
+public import RKCert.ReviewedNative.ERK17OrderedStageFloor27Native
+
+@[expose] public section
 
 open RKResearch RKResearch.Certified.ERK17
 

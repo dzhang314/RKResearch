@@ -1,2 +1,6 @@
-import RKCert.Research.SDIRKEightDirtySevenQuadraticDistinctMutualReuse
+module
+
+public import RKCert.Research.SDIRKEightDirtySevenQuadraticDistinctMutualReuse
+
+@[expose] public section
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenQuadraticDistinctMutualReuse.mutual_reuse_mixed_product

@@ -1,3 +1,7 @@
-import RKCert.Research.SDIRKEightDirtySevenQuadraticSddDdd
+module
+
+public import RKCert.Research.SDIRKEightDirtySevenQuadraticSddDdd
+
+@[expose] public section
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenQuadraticSddDdd.affine_legendre_collinearity
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenQuadraticSddDdd.two_true_overlap_products

@@ -1,6 +1,10 @@
-import Lean
+module
+
+public import Lean
 
 /-! Cleared scalar identities for the genuine grade-four fifth-row gate. -/
+
+@[expose] public section
 namespace RKResearch.ERK10FifthHeadContactGate
 open Lean.Grind
 variable {K : Type} [Field K]

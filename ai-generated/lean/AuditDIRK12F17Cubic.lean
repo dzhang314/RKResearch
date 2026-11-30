@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRK12F17Cubic
+module
+
+public import RKCert.ReviewedNative.DIRK12F17Cubic
+
+@[expose] public section
 
 open RKResearch
 open RKResearch.Certified.Graded

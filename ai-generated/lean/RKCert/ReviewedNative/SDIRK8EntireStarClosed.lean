@@ -1,8 +1,12 @@
-import Init
+module
+
+public import Init
 /-! Portable receipts for characteristic-zero exhaustion of the true strict SDIRK8
 nine-site star chart. Six full finite Bézout gates, all 39 rational real root
 brackets of the three larger exceptional fields, and the positive quartic
 polynomial identity. The exact parent/divisor and RK chronology are source proofs. -/
+
+@[expose] public section
 namespace RKCert.Portable.SDIRK8EntireStarClosed
 set_option maxRecDepth 180000
 set_option maxHeartbeats 60000000

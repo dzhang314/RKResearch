@@ -1,6 +1,10 @@
-import CardCode
-import RefSound
-import Mathlib.Data.List.Forall2
+module
+
+public import CardCode
+public import RefSound
+public import Mathlib.Data.List.Forall2
+
+@[expose] public section
 namespace ERKPhysical.Cards
 set_option maxRecDepth 100000
 set_option maxHeartbeats 1500000

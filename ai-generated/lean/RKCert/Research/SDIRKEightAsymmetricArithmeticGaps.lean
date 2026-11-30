@@ -1,4 +1,6 @@
-/-! Core-only symbolic equations for the actual two-ended arithmetic-gap charts. -/
+module
+
+/-! Core-only symbolic equations for the actual two-ended arithmetic-gap charts. -/@[expose] public section
 namespace RKCert.Research.SDIRKEightAsymmetricArithmeticGaps
 
 universe w

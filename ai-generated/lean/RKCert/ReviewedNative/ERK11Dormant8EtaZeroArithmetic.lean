@@ -1,4 +1,6 @@
-/-! The eta-zero rank law and its exact scalar consequences. -/
+module
+
+/-! The eta-zero rank law and its exact scalar consequences. -/@[expose] public section
 namespace RKResearch.ERK11Dormant8EtaZeroArithmetic
 open Lean.Grind
 

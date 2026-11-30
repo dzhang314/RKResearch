@@ -1,4 +1,6 @@
-/-! A scalar rank-one Gram determinant and actual reverse-rank contrast checks. -/
+module
+
+/-! A scalar rank-one Gram determinant and actual reverse-rank contrast checks. -/@[expose] public section
 namespace RKResearch.ERK11Dormant8ReverseRankOneArithmetic
 open Lean.Grind
 

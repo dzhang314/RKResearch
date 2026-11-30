@@ -1,3 +1,7 @@
-import RKCert.Research.SDIRKEightDirtySevenAffineTerminalArithmetic
+module
+
+public import RKCert.Research.SDIRKEightDirtySevenAffineTerminalArithmetic
+
+@[expose] public section
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenAffineTerminalArithmetic.a_one_cubic_gate
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenAffineTerminalArithmetic.unit_gap_values

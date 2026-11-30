@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ERK149QuadraticMemoChecks
+module
+
+public import RKCert.ReviewedNative.ERK149QuadraticMemoChecks
+
+@[expose] public section
 
 open RKResearch.Certified.ERK149QuadraticMemo
 #check @orderNine

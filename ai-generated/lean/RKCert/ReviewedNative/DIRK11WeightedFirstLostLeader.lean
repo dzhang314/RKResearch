@@ -1,4 +1,6 @@
-/-! Correct raw/monic gauge and a scale-invariant lost-leader cut. -/
+module
+
+/-! Correct raw/monic gauge and a scale-invariant lost-leader cut. -/@[expose] public section
 namespace RKResearch.DIRK11WeightedFirstLostLeader
 open Lean.Grind
 variable {R : Type} [CommRing R]

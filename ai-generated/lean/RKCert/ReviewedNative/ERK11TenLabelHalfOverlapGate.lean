@@ -1,4 +1,6 @@
-/-! Division-free scalar certificates for the ten-label half-overlap chart. -/
+module
+
+/-! Division-free scalar certificates for the ten-label half-overlap chart. -/@[expose] public section
 namespace RKResearch.ERK11TenLabelHalfOverlapGate
 open Lean.Grind
 variable {R : Type} [CommRing R]

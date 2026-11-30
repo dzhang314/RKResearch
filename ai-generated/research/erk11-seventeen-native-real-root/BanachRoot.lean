@@ -1,7 +1,11 @@
-import Mathlib.Topology.MetricSpace.Contracting
-import Mathlib.Analysis.Normed.Group.Basic
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.NormNum
+module
+
+public import Mathlib.Topology.MetricSpace.Contracting
+public import Mathlib.Analysis.Normed.Group.Basic
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.NormNum
+
+@[expose] public section
 
 namespace ERKContraction
 open Set Metric Function

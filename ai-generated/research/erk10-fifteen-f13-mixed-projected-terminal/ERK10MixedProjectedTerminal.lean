@@ -1,7 +1,11 @@
-import Init
+module
+
+public import Init
 
 /-! Generic coefficient identity and cancellation for two terminal
 ordinary columns of a strict projected clock matrix. -/
+
+@[expose] public section
 namespace RKCert.ERK10MixedProjectedTerminal
 
 open Lean

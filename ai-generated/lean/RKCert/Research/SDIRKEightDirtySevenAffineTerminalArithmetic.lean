@@ -1,6 +1,10 @@
-import Mathlib.Tactic.Ring.Basic
+module
+
+public import Mathlib.Tactic.Ring.Basic
 
 /-! Scalar guard for the terminal-doubled affine arithmetic opener. -/
+
+@[expose] public section
 namespace RKResearch.Certified.SDIRKEightDirtySevenAffineTerminalArithmetic
 
 variable {R : Type*} [CommRing R]

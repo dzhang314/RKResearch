@@ -1,4 +1,8 @@
-import RKCert.Dirk15EarlySurplus
+module
+
+public import RKCert.Dirk15EarlySurplus
+
+@[expose] public section
 #print axioms RKCert.Paired.EarlyFifteen.budget
 #print axioms RKCert.Paired.EarlyFifteen.f6_escape
 #print axioms RKCert.Paired.EarlyFifteen.f7_escape

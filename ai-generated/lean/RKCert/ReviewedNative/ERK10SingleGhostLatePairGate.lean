@@ -1,6 +1,10 @@
-import Lean
+module
+
+public import Lean
 
 /-! Scalar late-clock contradiction and rooted signed-pair quotient. -/
+
+@[expose] public section
 namespace RKResearch.ERK10SingleGhostLatePairGate
 open Lean.Grind
 set_option linter.unusedSectionVars false

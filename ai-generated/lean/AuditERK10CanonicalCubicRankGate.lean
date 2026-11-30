@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ERK10CanonicalCubicRankGate
+module
+
+public import RKCert.ReviewedNative.ERK10CanonicalCubicRankGate
+
+@[expose] public section
 
 open RKResearch.Certified.ERK10CanonicalCubicRankGate
 #check @lower_donor_minor

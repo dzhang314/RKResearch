@@ -1,7 +1,11 @@
-import Lean.Elab.Tactic.Omega
+module
+
+public import Lean.Elab.Tactic.Omega
 
 /-! Portable exact coefficient-prime certificate for the fixed-quartic
 obstruction to an identically zero fifth ordinary clock condition. -/
+
+@[expose] public section
 namespace RKResearch.Certified.Graded.OrderTwelveFifteen.FifthOrdinaryCore
 
 def pStar (x : Nat) : Int :=

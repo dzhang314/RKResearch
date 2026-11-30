@@ -1,4 +1,6 @@
-/-! Scalar complementary-minor receipts for an actual strictly earlier old proper alias. -/
+module
+
+/-! Scalar complementary-minor receipts for an actual strictly earlier old proper alias. -/@[expose] public section
 namespace RKResearch.DIRK11WeightedFirstK3OldContact
 open Lean.Grind
 variable {R : Type} [CommRing R]

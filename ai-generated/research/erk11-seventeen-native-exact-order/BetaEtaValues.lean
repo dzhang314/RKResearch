@@ -1,7 +1,11 @@
 
-import BetaCloneFrame
-import BetaEtaDirectCode
-import DecoderSemantics
+module
+
+public import BetaCloneFrame
+public import BetaEtaDirectCode
+public import DecoderSemantics
+
+@[expose] public section
 
 namespace ERKPhysical.BetaTables
 open ClockMesh NativeScalar Cards ERKShort

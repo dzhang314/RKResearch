@@ -1,7 +1,11 @@
-import Init
+module
+
+public import Init
 
 /-! Small exact F13 scalar gates for a true high-zero row (or several)
 with at most seven distinct nonzero high clocks. -/
+
+@[expose] public section
 namespace RKCert.ERK10MixedZeroLowVisible
 
 set_option maxHeartbeats 0

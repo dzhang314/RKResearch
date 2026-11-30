@@ -1,7 +1,11 @@
-import Mathlib.Tactic.Ring
-import Mathlib.Tactic.LinearCombination
+module
+
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.LinearCombination
 
 /-! Native nonzero-clock primitive obstruction for the graph chronology. -/
+
+@[expose] public section
 namespace RKResearch.Certified.SDIRKEightFiveZeroGraphFourOrdinaryNongauss
 
 theorem quadratic_two_primitive_reads_force_zero {R : Type*}

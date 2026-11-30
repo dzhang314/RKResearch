@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ERK17OrderedActualAssembly
+module
+
+public import RKCert.ReviewedNative.ERK17OrderedActualAssembly
+
+@[expose] public section
 
 open RKResearch RKResearch.Certified.ERK17 RKCert.ReviewedNative.OriginSignedSquares
 

@@ -1,8 +1,12 @@
-import Mathlib.Tactic.LinearCombination
-import Mathlib.Tactic.Ring.Basic
+module
+
+public import Mathlib.Tactic.LinearCombination
+public import Mathlib.Tactic.Ring.Basic
 
 /-! Scalar gates for the asymmetric eight-clock front-star projection.
 The physical chart and arithmetic certificates are recorded separately. -/
+
+@[expose] public section
 namespace RKCert.Research.SDIRKEightAsymmetricStarPivot
 
 theorem affine_read_minor {R : Type*} [CommRing R] (a₀ a₁ b₀ b₁ j : R)

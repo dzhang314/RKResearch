@@ -1,6 +1,10 @@
-import CardCode
-import RefSound
-import Mathlib.LinearAlgebra.Lagrange
+module
+
+public import CardCode
+public import RefSound
+public import Mathlib.LinearAlgebra.Lagrange
+
+@[expose] public section
 namespace ERKPhysical.Cards
 open Polynomial Finset
 noncomputable def pol : List ℝ→ℝ[X]

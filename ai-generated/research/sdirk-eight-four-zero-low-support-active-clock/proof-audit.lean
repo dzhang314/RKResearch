@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightFourZeroLowSupportActiveClock
+module
+
+public import RKCert.Research.SDIRKEightFourZeroLowSupportActiveClock
+
+@[expose] public section
 
 open RKResearch.Certified.SDIRKEightFourZeroLowSupportActiveClock
 

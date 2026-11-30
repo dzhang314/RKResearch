@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderTwelveMidpointStar
+module
+
+public import RKCert.ReviewedNative.DIRKOrderTwelveMidpointStar
+
+@[expose] public section
 
 open RKResearch FiniteRootedTree
 open RKResearch.Certified.DIRK12MidpointStar

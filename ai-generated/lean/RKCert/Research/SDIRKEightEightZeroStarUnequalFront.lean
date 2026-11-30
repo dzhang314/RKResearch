@@ -1,6 +1,10 @@
-import Mathlib.Tactic.Ring.Basic
+module
+
+public import Mathlib.Tactic.Ring.Basic
 
 /-! Reproducing-kernel and three-read determinant gates for a paired star. -/
+
+@[expose] public section
 
 namespace RKResearch.Certified.SDIRKEightEightZeroStarUnequalFront
 

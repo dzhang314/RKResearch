@@ -1,5 +1,9 @@
-import DonorTapeReplay
-import DonorPhysicalTransport
+module
+
+public import DonorTapeReplay
+public import DonorPhysicalTransport
+
+@[expose] public section
 
 namespace ERKPhysical.Donor
 open Cards ClockMesh NativeScalar Finset ERK11PrefixRank ERK11DonorSolve

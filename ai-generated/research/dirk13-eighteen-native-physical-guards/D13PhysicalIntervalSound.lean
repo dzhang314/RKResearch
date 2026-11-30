@@ -1,8 +1,12 @@
-import D13DensitySites
-import D13PhysicalIntervalsAudit
-import Mathlib.Data.List.Forall2
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.Ring
+module
+
+public import D13DensitySites
+public import D13PhysicalIntervalsAudit
+public import Mathlib.Data.List.Forall2
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
 
 namespace D13RationalRoot.PhysicalIntervals
 

@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ReviewedQuadratureUnboundedCensus
+module
+
+public import RKCert.ReviewedNative.ReviewedQuadratureUnboundedCensus
+
+@[expose] public section
 
 open Polynomial RKCert.Endpoint RKResearch RKResearch.Certified.Graded
 open RKResearch.Certified.Graded.EffectiveDonors RKResearch.Certified.Graded.SignedQuadrature

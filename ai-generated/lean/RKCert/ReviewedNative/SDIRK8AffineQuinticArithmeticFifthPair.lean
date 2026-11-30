@@ -1,7 +1,11 @@
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Tactic.Ring
 
 /-! Fraction-free scalar identities for the two actual arithmetic-front
 fifth reads at a reverse-live ordinary-silent eighth. -/
+
+@[expose] public section
 namespace RKCert.ReviewedNative.SDIRK8AffineQuinticArithmeticFifthPair
 
 variable {R : Type*} [CommRing R]

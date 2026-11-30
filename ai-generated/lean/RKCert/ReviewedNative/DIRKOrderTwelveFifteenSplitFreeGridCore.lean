@@ -1,7 +1,11 @@
-import Lean.Elab.Tactic.Omega
+module
+
+public import Lean.Elab.Tactic.Omega
 
 /-! Arithmetic guard for the monic split-free reverse quadratic.
 The exact real moment and physical split arguments are documented separately. -/
+
+@[expose] public section
 namespace RKResearch.Certified.Graded.OrderTwelveFifteen.SplitFreeGridCore
 
 /-- Q is four times the zeroth--second moment product; N is nine times

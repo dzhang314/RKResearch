@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ERKOrder15NativeEndpoint
+module
+
+public import RKCert.ReviewedNative.ERKOrder15NativeEndpoint
+
+@[expose] public section
 
 open RKResearch RKResearch.Certified RKResearch.Certified.Graded
 

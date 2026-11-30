@@ -1,7 +1,11 @@
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Tactic.Ring
 
 /-! Shared-ordinary-hole-safe scalar rules for quadratic reverse and mixed
 quartic profiles in the actual SDIRK8 silent-eighth chart. -/
+
+@[expose] public section
 namespace RKCert.ReviewedNative.SDIRK8QuadraticReverseMixedQuarticScalar
 
 variable {R : Type*} [CommRing R]

@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightAffineTrace
+module
+
+public import RKCert.Research.SDIRKEightAffineTrace
+
+@[expose] public section
 open RKResearch.Certified.SDIRKEightAffineTrace
 #check arithmetic_factor
 #check exchanged_affine_root

@@ -1,5 +1,9 @@
-import Init
+module
+
+public import Init
 /-! Finite square-class and nonzero-guard arithmetic only. -/
+
+@[expose] public section
 namespace ERK10CofiniteFibreScalars
 def legBits (p : Nat) (row : List Nat) : List Nat :=
   row.map fun x => if x^(p/2)%p=p-1 then 1 else 0

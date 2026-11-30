@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ERKGradeEightCubic
+module
+
+public import RKCert.ReviewedNative.ERKGradeEightCubic
+
+@[expose] public section
 
 open RKResearch RKResearch.Certified.Graded Polynomial Module RKCert.Endpoint
 

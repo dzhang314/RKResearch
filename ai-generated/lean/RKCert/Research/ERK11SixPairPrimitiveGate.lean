@@ -1,6 +1,10 @@
-import Lean
+module
+
+public import Lean
 
 /-! Exact scalar arithmetic for the active plateau projection. -/
+
+@[expose] public section
 namespace RKResearch.ERK11SixPairPrimitiveGate
 open Lean.Grind
 variable {K : Type} [Field K] [IsCharP K 0]

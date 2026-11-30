@@ -1,4 +1,8 @@
-import RKCert.DirkEvenJointSupport
+module
+
+public import RKCert.DirkEvenJointSupport
+
+@[expose] public section
 #print axioms RKCert.Paired.Terminal.local_words
 #print axioms RKCert.Paired.LocalProjection.kill_chain
 #print axioms RKCert.Paired.LocalProjection.local_commutator_bound

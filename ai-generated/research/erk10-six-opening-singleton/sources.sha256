@@ -10,5 +10,5 @@ fa193894270a8620bc12397f3f10c2dc6e0bd876fd807dcd59070900098fbe65  solve_port.py
 6e27008ad287833654031916d0e4281229cf1a598c1cb99c944bca09ab4ed46d  lean-core-4.35.0.log
 6a90ab5da5c12d6379169ab20870ecdf38c85bcacc6e392d71b53c66777a6376  lean-core-4.36.0.log
 74b3e6e5a1aec416c2d7311c4998482f83da28fe6b038d83ee17b204ad6e76b6  lean-core-4.37.0-rc1.log
-f6168bfdf44b15e2a7370cc6e5da3dddb7f20fa00caa9e772dac5afffc21f444  ../../lean/RKCert/Research/ERK10SingletonCrossDiagonalMod227.lean
+c99b28426c81405aceedc58ec3da1afb5459a012f051d6e67346cb6d77b75489  ../../lean/RKCert/Research/ERK10SingletonCrossDiagonalMod227.lean
 1e00a45f4198d69bb2dd34d02f27c477c5f6abc5060b7df6b167240454fdac1d  ../../lean/RKCert/ReviewedNative/ERK10SixOpeningLocalPort.lean

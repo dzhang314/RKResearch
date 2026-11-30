@@ -1,8 +1,12 @@
-import Mathlib.Tactic.Ring
-import Mathlib.Algebra.BigOperators.Ring.Finset
+module
+
+public import Mathlib.Tactic.Ring
+public import Mathlib.Algebra.BigOperators.Ring.Finset
 
 /-! Scalar discrepancy and signed ordinary scaling for the shared quintic
 SDIRK8 actual silent-eighth chart. -/
+
+@[expose] public section
 namespace RKCert.ReviewedNative.SDIRK8QuadraticReverseSharedQuinticScalar
 
 open scoped BigOperators

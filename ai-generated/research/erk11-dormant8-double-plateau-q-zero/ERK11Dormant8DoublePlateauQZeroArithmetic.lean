@@ -1,4 +1,6 @@
-/-! Scalar guard preservation in the double-plateau zero second-pool proof. -/
+module
+
+/-! Scalar guard preservation in the double-plateau zero second-pool proof. -/@[expose] public section
 namespace RKResearch.ERK11Dormant8DoublePlateauQZeroArithmetic
 open Lean.Grind
 

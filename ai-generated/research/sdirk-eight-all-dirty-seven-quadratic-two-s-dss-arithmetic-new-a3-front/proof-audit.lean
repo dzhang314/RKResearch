@@ -1,3 +1,7 @@
-import RKCert.Research.SDIRKEightDirtySevenQuadraticTwoSDssArithmeticNewA3Front
+module
+
+public import RKCert.Research.SDIRKEightDirtySevenQuadraticTwoSDssArithmeticNewA3Front
+
+@[expose] public section
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenQuadraticTwoSDssArithmeticNewA3Front.arithmetic_second_singleton_value
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenQuadraticTwoSDssArithmeticNewA3Front.paid_affine_factor_quadratic_coefficient

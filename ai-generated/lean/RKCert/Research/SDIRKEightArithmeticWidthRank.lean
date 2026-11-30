@@ -1,4 +1,6 @@
-/-! Core-only scalar gates for the equal-width distinct-axis branch. -/
+module
+
+/-! Core-only scalar gates for the equal-width distinct-axis branch. -/@[expose] public section
 namespace RKCert.Research.SDIRKEightArithmeticWidthRank
 
 universe w

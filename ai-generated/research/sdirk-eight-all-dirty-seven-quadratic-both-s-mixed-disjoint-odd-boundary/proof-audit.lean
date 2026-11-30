@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightDirtySevenBothSingletonMixedDisjointOddBoundary
+module
+
+public import RKCert.Research.SDIRKEightDirtySevenBothSingletonMixedDisjointOddBoundary
+
+@[expose] public section
 open RKCert.Research.SDIRKEightDirtySevenBothSingletonMixedDisjointOddBoundary
 #print axioms reflected_anchors_zero_intercept
 #print axioms squared_anchor_ratio_difference

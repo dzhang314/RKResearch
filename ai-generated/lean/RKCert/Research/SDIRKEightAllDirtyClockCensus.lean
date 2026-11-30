@@ -1,6 +1,10 @@
-import Mathlib.Tactic.Ring.Basic
+module
+
+public import Mathlib.Tactic.Ring.Basic
 
 /-! Scalar symmetry and two-point Vieta receipts for the all-dirty clock census. -/
+
+@[expose] public section
 namespace RKResearch.Certified.SDIRKEightAllDirtyClockCensus
 
 variable {R : Type*} [CommRing R]

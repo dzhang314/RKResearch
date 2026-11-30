@@ -1,5 +1,9 @@
-import Mathlib.Algebra.Field.Defs
-import Mathlib.Tactic.LinearCombination
+module
+
+public import Mathlib.Algebra.Field.Defs
+public import Mathlib.Tactic.LinearCombination
+
+@[expose] public section
 
 namespace RKCert.ReviewedNative.DIRKOrderElevenInvisibleSixAlphaOneQuadraticBoundary
 

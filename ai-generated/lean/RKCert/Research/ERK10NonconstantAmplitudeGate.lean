@@ -1,6 +1,10 @@
-import Lean
+module
+
+public import Lean
 
 /-! Scalar leaves for the nonconstant-amplitude localized ERK10 chart. -/
+
+@[expose] public section
 namespace RKResearch.ERK10NonconstantAmplitudeGate
 open Lean.Grind
 variable {K : Type} [Field K]

@@ -1,7 +1,11 @@
-import Init
+module
+
+public import Init
 
 /-! Cleared determinant of the two actual cubic primitives at the second
     nontrap following a single head and a true dirty first body. -/
+
+@[expose] public section
 namespace RKResearch.Certified.DIRK12OneHeadCubicGateCore
 
 section

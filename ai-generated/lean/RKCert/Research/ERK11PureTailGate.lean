@@ -1,4 +1,6 @@
-import Lean
+module
+
+public import Lean
 
 /-!
 # Local algebraic gates for the ordinary order-eleven sharp-prefix branch
@@ -8,6 +10,8 @@ first-seed obstruction, the second-seed obstruction, and the graded
 substitution used in physical row deletion. The separate paper proves
 the actual rank, exactness and rooted-space premises for RK tableaux.
 -/
+
+@[expose] public section
 namespace RKResearch.ERK11PureTailGate
 open Lean.Grind
 

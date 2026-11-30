@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKSevenTailCubicPurity
+module
+
+public import RKCert.Research.SDIRKSevenTailCubicPurity
+
+@[expose] public section
 #print axioms RKResearch.Certified.SDIRKSevenTailCubicPurity.first_adjoint
 #print axioms RKResearch.Certified.SDIRKSevenTailCubicPurity.second_error_last
 #print axioms RKResearch.Certified.SDIRKSevenTailCubicPurity.tail_cubic_pure

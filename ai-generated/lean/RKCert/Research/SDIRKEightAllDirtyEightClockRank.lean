@@ -1,6 +1,10 @@
-import Mathlib.Tactic.Ring.Basic
+module
+
+public import Mathlib.Tactic.Ring.Basic
 
 /-! Scalar certificates for the eight-clock double-fibre structural reduction. -/
+
+@[expose] public section
 namespace RKCert.Research.SDIRKEightAllDirtyEightClockRank
 
 theorem shifted_double_product {R : Type*} [CommRing R]

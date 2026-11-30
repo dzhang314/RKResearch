@@ -1,4 +1,8 @@
 /- Exact directed integer re-evaluation of the cubic and compatibility signs. -/
+module
+
+@[expose] public section
+
 namespace RKResearch.Core.ERK149SevenClockBracket
 
 structure Box where

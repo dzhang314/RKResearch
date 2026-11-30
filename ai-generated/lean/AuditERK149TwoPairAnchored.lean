@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ERK149TwoPairAnchored
+module
+
+public import RKCert.ReviewedNative.ERK149TwoPairAnchored
+
+@[expose] public section
 
 open RKResearch.Certified.ERK149TwoPairAnchored
 #check @first_cubics

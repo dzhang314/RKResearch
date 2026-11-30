@@ -1,4 +1,8 @@
-import RKCert.Research.ERK11CleanJacobiGate
+module
+
+public import RKCert.Research.ERK11CleanJacobiGate
+
+@[expose] public section
 
 open RKResearch.ERK11CleanJacobiGate
 

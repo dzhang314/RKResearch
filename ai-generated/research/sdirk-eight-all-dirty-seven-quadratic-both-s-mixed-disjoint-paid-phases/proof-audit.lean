@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightDirtySevenBothSingletonMixedDisjointPaidQuadratic
+module
+
+public import RKCert.Research.SDIRKEightDirtySevenBothSingletonMixedDisjointPaidQuadratic
+
+@[expose] public section
 open RKCert.Research.SDIRKEightDirtySevenBothSingletonMixedDisjointPaidQuadratic
 #print axioms arithmetic_measured_defect
 #print axioms measured_quadratic_det_factor

@@ -1,8 +1,12 @@
-import Mathlib.Tactic.Ring
-import Mathlib.Tactic.NormNum
+module
+
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.NormNum
 
 /-! Scalar receipts for the literal reverse ghost and Gaussian rear charts.
 Flag saturation and resultant projection are supplied separately. -/
+
+@[expose] public section
 namespace RKResearch.Certified.SDIRKEightFourZeroGaussianRear
 
 def K {R : Type*} [CommRing R] (v : R) : R := 1 + 2*v - v^2

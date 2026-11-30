@@ -1,7 +1,11 @@
-import Lean
+module
+
+public import Lean
 
 /-! Exact integer-grid receipts for the three centered ERK10 unbalanced gates.
 The polynomial interpolation and rooted chronology bridges are mathematical. -/
+
+@[expose] public section
 namespace RKResearch.ERK10UnbalancedGate
 
 set_option maxHeartbeats 0

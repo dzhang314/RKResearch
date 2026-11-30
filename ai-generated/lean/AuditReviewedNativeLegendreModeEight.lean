@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.LegendreModeEightShifted
+module
+
+public import RKCert.ReviewedNative.LegendreModeEightShifted
+
+@[expose] public section
 #print axioms RKCert.ReviewedNative.LegendreEnergy.criticalScale_strict_drop
 #print axioms RKCert.ReviewedNative.LegendreModeEight.eq_polynomial
 #print axioms RKCert.ReviewedNative.LegendreModeEight.not_three_critical_common_factor

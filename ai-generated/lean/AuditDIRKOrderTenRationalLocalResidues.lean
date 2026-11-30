@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderTenRationalLocalResidues
+module
+
+public import RKCert.ReviewedNative.DIRKOrderTenRationalLocalResidues
+
+@[expose] public section
 
 open RKResearch.Certified.DIRKTenRationalLocalResidues
 

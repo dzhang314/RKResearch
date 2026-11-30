@@ -1,3 +1,7 @@
-import RKCert.Research.SDIRKEightDirtySevenQuadraticSddOneExtraSingleOverlap
+module
+
+public import RKCert.Research.SDIRKEightDirtySevenQuadraticSddOneExtraSingleOverlap
+
+@[expose] public section
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenQuadraticSddOneExtraSingleOverlap.scaled_rear_singleton_value
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenQuadraticSddOneExtraSingleOverlap.affine_fit_after_scale_clear

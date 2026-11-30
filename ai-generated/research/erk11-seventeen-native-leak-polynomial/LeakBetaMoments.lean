@@ -1,5 +1,9 @@
-import LeakPolynomialReal
-import NativeEndpointSquare
+module
+
+public import LeakPolynomialReal
+public import NativeEndpointSquare
+
+@[expose] public section
 
 namespace ERKPhysical.Leak
 open Cards NativeScalar FinalQuadratic Polynomial Finset

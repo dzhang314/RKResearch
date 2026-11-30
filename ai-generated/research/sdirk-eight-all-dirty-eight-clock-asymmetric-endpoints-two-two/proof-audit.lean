@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightAsymmetricTwoTwo
+module
+
+public import RKCert.Research.SDIRKEightAsymmetricTwoTwo
+
+@[expose] public section
 open RKCert.Research.SDIRKEightAsymmetricTwoTwo
 #print axioms reflected_d_second
 #print axioms reflected_d_third

@@ -1,4 +1,8 @@
-import LiteralCore
+module
+
+public import LiteralCore
+
+@[expose] public section
 namespace ERK12Native.RawFold
 open Lean.Grind
 

@@ -1,3 +1,7 @@
+module
+
+@[expose] public section
+
 namespace RKResearch.Certified.ERK10FifteenHenselJacobian
 
 /-! The finite-difference calculation of the actual five polynomial

@@ -1,11 +1,15 @@
-import QuadPacked
-import FrontInt
-import ClockData
-import RawMass
-import RootData
+module
+
+public import QuadPacked
+public import FrontInt
+public import ClockData
+public import RawMass
+public import RootData
 
 /-! The exact arithmetic expressions to be checked. The matrix tail,
 clocks, output weights, and forward decoder are the physical ones. -/
+
+@[expose] public section
 namespace ERK12Native.Attach
 open Lean.Grind QuadPacked
 attribute [local instance] Lean.Grind.Ring.intCast

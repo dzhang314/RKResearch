@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderElevenInvisibleSixCubicZeroFive
+module
+
+public import RKCert.ReviewedNative.DIRKOrderElevenInvisibleSixCubicZeroFive
+
+@[expose] public section
 
 #check RKResearch.Certified.Graded.OrderElevenInvisibleSixCubicZeroFive.affine_determinant
 #check RKResearch.Certified.Graded.OrderElevenInvisibleSixCubicZeroFive.mixed_prefix_gate

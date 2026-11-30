@@ -1,4 +1,6 @@
-/-! Cleared scalar receipts for the true terminal-number ghost shadow. -/
+module
+
+/-! Cleared scalar receipts for the true terminal-number ghost shadow. -/@[expose] public section
 namespace RKResearch.DIRK11TerminalGhostShadow
 open Lean.Grind
 variable {R : Type} [CommRing R]

@@ -1,2 +1,6 @@
-import RKCert.Research.SDIRKEightDirtySevenQuadraticDistinctOneExtraD
+module
+
+public import RKCert.Research.SDIRKEightDirtySevenQuadraticDistinctOneExtraD
+
+@[expose] public section
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenQuadraticDistinctOneExtraD.simultaneous_affine_d_fibre

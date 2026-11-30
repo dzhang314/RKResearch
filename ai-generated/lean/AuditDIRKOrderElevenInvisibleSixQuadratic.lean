@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderElevenInvisibleSixQuadratic
+module
+
+public import RKCert.ReviewedNative.DIRKOrderElevenInvisibleSixQuadratic
+
+@[expose] public section
 #check RKResearch.Certified.Graded.OrderElevenInvisibleSixQuadratic.profile_coefficient_recovery
 #check RKResearch.Certified.Graded.OrderElevenInvisibleSixQuadratic.noncentral_head
 #check RKResearch.Certified.Graded.OrderElevenInvisibleSixQuadratic.first_ghost_clock_zero

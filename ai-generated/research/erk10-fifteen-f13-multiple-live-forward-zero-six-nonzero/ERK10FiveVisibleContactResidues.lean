@@ -1,7 +1,11 @@
-import Init
+module
+
+public import Init
 
 /-! The F13 five-visible-contact reconstruction; zero-forward output tests
 do not remove the corresponding rows as possible predecessor donors. -/
+
+@[expose] public section
 namespace RKCert.ERK10FiveVisibleContactResidues
 
 private theorem sumMod (x y : Int) (hx : x%13=0) (hy : y%13=0) :

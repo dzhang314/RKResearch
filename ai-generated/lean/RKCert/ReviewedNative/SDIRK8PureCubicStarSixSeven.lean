@@ -1,5 +1,9 @@
-import Init
+module
+
+public import Init
 /-! Terminal cubic multiplication norms over every finite pure-cubic coprime star head for actual silence at stage six or seven. -/
+
+@[expose] public section
 namespace RKCert.Portable.SDIRK8PureCubicStarSixSeven
 set_option maxRecDepth 100000
 set_option maxHeartbeats 20000000

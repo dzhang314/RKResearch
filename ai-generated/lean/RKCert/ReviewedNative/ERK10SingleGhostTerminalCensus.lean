@@ -1,7 +1,11 @@
-import Init
+module
+
+public import Init
 
 /-! The complete degree-preserving split product for the a-cardinal primitive
 at the other interior mark p. Both equality checks use kernel reduction. -/
+
+@[expose] public section
 namespace RKResearch.ERK10SingleGhostTerminalCensus
 private def roots : List Nat := [15,94,158,237]
 private def red (x : Nat) := x%251

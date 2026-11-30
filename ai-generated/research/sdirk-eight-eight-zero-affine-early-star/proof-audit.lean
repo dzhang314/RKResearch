@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightEightZeroAffineStarMasks
+module
+
+public import RKCert.Research.SDIRKEightEightZeroAffineStarMasks
+
+@[expose] public section
 
 open RKResearch.Certified.SDIRKEightEightZeroAffineStarMasks
 

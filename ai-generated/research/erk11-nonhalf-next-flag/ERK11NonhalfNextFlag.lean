@@ -1,6 +1,8 @@
+module
+
 /-! Pivot-free multiplied moment gates and the exceptional earliest-clock
 pivot. The paired numerical support, paid grades, and rational calculations
-reducing the two slices are documented and replayed separately. -/
+reducing the two slices are documented and replayed separately. -/@[expose] public section
 namespace RKResearch.ERK11NonhalfNextFlag
 open Lean.Grind
 

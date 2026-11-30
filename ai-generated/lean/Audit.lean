@@ -1,5 +1,9 @@
-import RKCert
-import Mathlib.Data.ZMod.Defs
+module
+
+public import RKCert
+public import Mathlib.Data.ZMod.Defs
+
+@[expose] public section
 
 #print axioms RKCert.hasTreeOrderAtLeast_iff_inverse
 #print axioms RKCert.Tree.density_chain

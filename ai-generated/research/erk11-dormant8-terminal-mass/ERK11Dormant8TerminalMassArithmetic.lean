@@ -1,4 +1,6 @@
-/-! Scalar endpoint-Gram clearing and denominator-free affine product specialization. -/
+module
+
+/-! Scalar endpoint-Gram clearing and denominator-free affine product specialization. -/@[expose] public section
 namespace RKResearch.ERK11Dormant8TerminalMassArithmetic
 open Lean.Grind
 

@@ -1,5 +1,9 @@
-import RKCert.ReviewedNative.ERK149SevenClockPrefix
-import RKCert.ReviewedNative.ERK149SevenClockPayments
+module
+
+public import RKCert.ReviewedNative.ERK149SevenClockPrefix
+public import RKCert.ReviewedNative.ERK149SevenClockPayments
+
+@[expose] public section
 
 open RKResearch.Certified.ERK149SevenClockPrefix
 open RKResearch.Certified.ERK149SevenClockPayments

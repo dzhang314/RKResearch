@@ -1,4 +1,8 @@
-import RKCert.OrderTwelveReverseObstruction
+module
+
+public import RKCert.OrderTwelveReverseObstruction
+
+@[expose] public section
 #print axioms RKCert.Paired.ReverseHull.cubic_tree
 #print axioms RKCert.Paired.ReverseHull.reverse_primitive_annih
 #print axioms RKCert.Paired.ReverseHull.two_failed_of_three_moments

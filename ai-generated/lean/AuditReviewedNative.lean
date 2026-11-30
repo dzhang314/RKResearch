@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.Explicit
+module
+
+public import RKCert.ReviewedNative.Explicit
+
+@[expose] public section
 
 #print axioms RKResearch.Certified.phi_tallTree_eq_zero
 #print axioms RKResearch.Certified.explicit_order_le_stages

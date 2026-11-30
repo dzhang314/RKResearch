@@ -1,8 +1,12 @@
-import Lean.Elab.Tactic.Omega
+module
+
+public import Lean.Elab.Tactic.Omega
 
 /-! Denominator-cleared arithmetic for the late ordinary ghost with an
 earlier numerical zero. The actual stage-space argument and finite
 projection are proved separately in the research note. -/
+
+@[expose] public section
 
 namespace RKResearch.Certified.Graded.OrderTwelveFifteen.LateEarlyZeroCore
 

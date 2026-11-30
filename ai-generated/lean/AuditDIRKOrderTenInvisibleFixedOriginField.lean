@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderTenInvisibleFixedOriginField
+module
+
+public import RKCert.ReviewedNative.DIRKOrderTenInvisibleFixedOriginField
+
+@[expose] public section
 
 open RKResearch.Certified.Graded.InvisibleFixedOriginField
 

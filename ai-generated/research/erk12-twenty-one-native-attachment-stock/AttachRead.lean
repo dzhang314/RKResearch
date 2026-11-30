@@ -1,5 +1,9 @@
-import AttachmentData
-import AttachGuards
+module
+
+public import AttachmentData
+public import AttachGuards
+
+@[expose] public section
 namespace ERK12Native.Attach
 open QuadPacked Lean.Grind
 open ERK12Native.Root

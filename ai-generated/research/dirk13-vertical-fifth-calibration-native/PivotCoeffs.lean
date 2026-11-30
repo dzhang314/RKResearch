@@ -1,4 +1,8 @@
-import Init
+module
+
+public import Init
+
+@[expose] public section
 namespace RKCert.DIRK13FifthCalibration
 variable {R : Type u} [Lean.Grind.CommRing R]
 def pivotA (t z:R):=

@@ -1,3 +1,7 @@
+module
+
+@[expose] public section
+
 namespace RKResearch.Certified.ERK10FifteenDegreeEighteen
 
 def F29 : List Int := [19,16,1,20,9,20,24,20,25,1]

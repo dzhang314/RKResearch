@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightUniformOpener
+module
+
+public import RKCert.Research.SDIRKEightUniformOpener
+
+@[expose] public section
 
 open RKResearch.Certified.SDIRKEightUniformOpener
 

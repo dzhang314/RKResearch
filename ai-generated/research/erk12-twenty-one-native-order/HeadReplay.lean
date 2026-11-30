@@ -1,6 +1,10 @@
-import Catalogue
+module
+
+public import Catalogue
 
 /-! Actual rational nine-row forward head and the three high source classes. -/
+
+@[expose] public section
 namespace ERK12Native.HeadReplay
 open SourceBudget
 noncomputable section

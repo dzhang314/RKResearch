@@ -1,5 +1,9 @@
-import RKCert.Research.SDIRKSevenQuarticPoleF19
-import RKCert.Research.SDIRKSevenQuarticPoleScalar
+module
+
+public import RKCert.Research.SDIRKSevenQuarticPoleF19
+public import RKCert.Research.SDIRKSevenQuarticPoleScalar
+
+@[expose] public section
 
 open RKResearch.Certified.SDIRKSevenQuarticPoleF19
 open RKResearch.Certified.SDIRKSevenQuarticPoleScalar

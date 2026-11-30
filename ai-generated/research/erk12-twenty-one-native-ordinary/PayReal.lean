@@ -1,10 +1,14 @@
-import LinearSource
-import Mathlib.Tactic.LinearCombination
-import Mathlib.Tactic.FieldSimp
+module
+
+public import LinearSource
+public import Mathlib.Tactic.LinearCombination
+public import Mathlib.Tactic.FieldSimp
 
 /-! Bind the small integer head catalogue to the literal signed tail.
 The exceptional size-seven unary source and size-six tail cancel as
 a single paired read; they are not asserted to vanish separately. -/
+
+@[expose] public section
 namespace ERK12Native.Attach
 open RKResearch RawFold PhysicalSource SourceBudget Finset
 open ERK12Native.HeadReplay

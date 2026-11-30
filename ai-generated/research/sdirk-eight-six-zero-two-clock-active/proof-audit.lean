@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightSixZeroPairScalar
+module
+
+public import RKCert.Research.SDIRKEightSixZeroPairScalar
+
+@[expose] public section
 
 namespace RKResearch.Certified.SDIRKEightSixZeroPairScalar
 

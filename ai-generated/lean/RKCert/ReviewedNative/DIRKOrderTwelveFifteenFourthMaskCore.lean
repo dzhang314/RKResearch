@@ -1,9 +1,13 @@
-import Lean.Elab.Tactic.Omega
+module
+
+public import Lean.Elab.Tactic.Omega
 
 /-! A portable kernel receipt for the final scalar gates and modular
 Bézout certificates of the fourth-supported mask. The formal stage-space
 argument, rational eliminants, and construction of the modular data are
 separate analytic/reproducible components. -/
+
+@[expose] public section
 namespace RKResearch.Certified.Graded.OrderTwelveFifteen.FourthMaskCore
 
 theorem betaGuard (beta step gap ell slope chi big diag : Int)

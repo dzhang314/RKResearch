@@ -1,7 +1,11 @@
-import Init
+module
+
+public import Init
 
 /-! Commutative-ring scalar bridges for the five predecessor and three ordinary successor contrasts.
 The tableau's moment membership, valuation bounds and finite polynomial families are in the source proof. -/
+
+@[expose] public section
 namespace RKCert.Portable.SDIRK8CoprimeQuarticStarGapArithmeticRigidity
 variable {R : Type u} [Lean.Grind.CommRing R]
 

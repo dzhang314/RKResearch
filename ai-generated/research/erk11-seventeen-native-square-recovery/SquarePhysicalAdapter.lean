@@ -1,7 +1,11 @@
-import Adjoint
-import SquareJoin
-import PhysicalSplit
-import SquarePolynomialSemantic
+module
+
+public import Adjoint
+public import SquareJoin
+public import PhysicalSplit
+public import SquarePolynomialSemantic
+
+@[expose] public section
 
 namespace ERKPhysical.FinalQuadratic
 open ERK11Square ERKShort Polynomial Finset

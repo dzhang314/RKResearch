@@ -1,7 +1,11 @@
-import RKCert.ReviewedNative.DIRK13HermiteLow
-import Mathlib.LinearAlgebra.Matrix.ToLin
-import Mathlib.LinearAlgebra.Matrix.Block
-import Mathlib.Tactic.FieldSimp
+module
+
+public import RKCert.ReviewedNative.DIRK13HermiteLow
+public import Mathlib.LinearAlgebra.Matrix.ToLin
+public import Mathlib.LinearAlgebra.Matrix.Block
+public import Mathlib.Tactic.FieldSimp
+
+@[expose] public section
 
 namespace RKResearch.Certified.Graded.DIRK13Hermite.LiteralFold
 

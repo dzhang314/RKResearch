@@ -1,6 +1,10 @@
-import LeakPolynomialCode
-import SquarePolynomialSemantic
-import DecoderSemantics
+module
+
+public import LeakPolynomialCode
+public import SquarePolynomialSemantic
+public import DecoderSemantics
+
+@[expose] public section
 
 namespace ERKPhysical.Leak
 open Cards ClockMesh FinalQuadratic Polynomial Finset

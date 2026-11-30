@@ -1,6 +1,10 @@
-import RKCert.ReviewedNative.DIRKOrderTwelveFifteenFourDirtyArithmetic
+module
+
+public import RKCert.ReviewedNative.DIRKOrderTwelveFifteenFourDirtyArithmetic
 
 /-! Fixed singular-profile diagonal and reversed anomaly primitive receipts. -/
+
+@[expose] public section
 namespace RKResearch.Certified.Graded.OrderTwelveFifteen.RationalProfileArithmetic
 
 open FourDirtyArithmetic

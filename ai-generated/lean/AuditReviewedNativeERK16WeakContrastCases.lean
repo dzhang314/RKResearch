@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ERKOrder16WeakContrastCases
+module
+
+public import RKCert.ReviewedNative.ERKOrder16WeakContrastCases
+
+@[expose] public section
 
 open RKResearch Module Polynomial RKCert.Endpoint.WeightedClock
 open RKResearch.Certified.Graded RKResearch.Certified.Graded.Reverse

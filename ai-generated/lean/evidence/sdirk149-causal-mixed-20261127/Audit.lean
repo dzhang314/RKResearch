@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.SDIRK149CausalMixed
+module
+
+public import RKCert.ReviewedNative.SDIRK149CausalMixed
+
+@[expose] public section
 
 open RKResearch.Certified.PaidDefectBridge.SDIRK149
 

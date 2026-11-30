@@ -1,4 +1,6 @@
-/-! Cleared actual fourth/pre-fourth row identities. -/
+module
+
+/-! Cleared actual fourth/pre-fourth row identities. -/@[expose] public section
 namespace RKResearch.DIRK11TwoPreFourthFinite
 open Lean.Grind
 variable {R : Type} [CommRing R]

@@ -1,8 +1,12 @@
-import D13ShortKernelBase
+module
+
+public import D13ShortKernelBase
 
 /-! Division-free finite arithmetic for the literal twelve-site cofactors.
 A rational literal constructor uses a successor-coded denominator. The
 same coefficient program runs in the real field and in outward boxes. -/
+
+@[expose] public section
 namespace D13RationalRoot.PhysicalIntervals
 
 structure Ops (α : Type) where

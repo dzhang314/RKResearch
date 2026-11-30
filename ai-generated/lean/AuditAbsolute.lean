@@ -1,4 +1,8 @@
-import RKCert.DirkTwentyTerminal
+module
+
+public import RKCert.DirkTwentyTerminal
+
+@[expose] public section
 #print axioms RKCert.Paired.Terminal.grade_three_ten_surplus
 #print axioms RKCert.Paired.Terminal.TenDoubleBand.dirty_quintic
 #print axioms RKCert.Paired.Terminal.ten_double_band_of_rank

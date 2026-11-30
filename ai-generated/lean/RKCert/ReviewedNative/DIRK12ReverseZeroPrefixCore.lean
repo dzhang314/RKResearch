@@ -1,4 +1,6 @@
-/-! Exact scalar gates in the local modulus-37 reverse-prefix obstruction. -/
+module
+
+/-! Exact scalar gates in the local modulus-37 reverse-prefix obstruction. -/@[expose] public section
 namespace RKResearch.Certified.DIRK12ReverseZeroPrefix
 
 def pairs : List (Int × Int) :=

@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.BooleDIRK56
+module
+
+public import RKCert.ReviewedNative.BooleDIRK56
+
+@[expose] public section
 
 open RKResearch RKResearch.Certified
 

@@ -1,7 +1,11 @@
-import Init
+module
+
+public import Init
 
 /-! Small scalar part of the balanced sole-ghost exit. The chronology,
 rooted masks and characteristic-zero lifting are proved in the companion note. -/
+
+@[expose] public section
 namespace RKResearch.ERK10SingleGhostBalancedExit
 open Lean.Grind
 set_option maxHeartbeats 6000000

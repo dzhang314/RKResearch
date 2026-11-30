@@ -1,4 +1,8 @@
-import D13TailPolynomial
+module
+
+public import D13TailPolynomial
+
+@[expose] public section
 
 namespace RKResearch.Certified.Graded.DIRK13Tail
 

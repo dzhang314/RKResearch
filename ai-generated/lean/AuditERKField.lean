@@ -1,4 +1,8 @@
-import RKCert
+module
+
+public import RKCert
+
+@[expose] public section
 #print axioms RKCert.Endpoint.match3
 #print axioms RKCert.Endpoint.match4
 #print axioms RKCert.Endpoint.quartic_three_two

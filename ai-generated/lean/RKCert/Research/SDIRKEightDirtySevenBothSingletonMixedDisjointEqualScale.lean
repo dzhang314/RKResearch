@@ -1,6 +1,10 @@
-import Mathlib.Tactic.Ring.Basic
+module
+
+public import Mathlib.Tactic.Ring.Basic
 
 /-! Scalar centered-quotient identities for the mixed-disjoint equal-scale chart. -/
+
+@[expose] public section
 namespace RKCert.Research.SDIRKEightDirtySevenBothSingletonMixedDisjointEqualScale
 
 theorem centered_cubic_quotient_coefficients {R : Type*} [CommRing R]

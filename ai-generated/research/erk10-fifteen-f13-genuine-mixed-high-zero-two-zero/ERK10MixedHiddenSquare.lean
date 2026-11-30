@@ -1,7 +1,11 @@
-import Init
+module
+
+public import Init
 
 /-! Coefficient receipts for the visible-ordinary pair plus one true zero,
 and for two distinct physical copies of the high zero. -/
+
+@[expose] public section
 namespace RKCert.ERK10MixedHiddenSquare
 open Lean
 set_option maxHeartbeats 0

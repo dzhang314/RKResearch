@@ -1,6 +1,10 @@
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Tactic.Ring
 
 /-! Common graph parameter and two pure modes in the grade-five ingress. -/
+
+@[expose] public section
 namespace RKResearch.Certified.SDIRKEightFiveZeroGraphThirdLiveEighth
 
 theorem common_graph_parameter_elimination {R : Type*} [CommRing R]

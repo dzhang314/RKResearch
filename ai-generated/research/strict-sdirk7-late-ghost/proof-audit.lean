@@ -1,5 +1,9 @@
-import RKCert.Research.SDIRKSevenLateGhostScalar
-import RKCert.Research.SDIRKSevenLateGhostF19
+module
+
+public import RKCert.Research.SDIRKSevenLateGhostScalar
+public import RKCert.Research.SDIRKSevenLateGhostF19
+
+@[expose] public section
 
 open RKResearch.Certified.SDIRKSevenLateGhostScalar
 open RKResearch.Certified.SDIRKSevenLateGhostF19

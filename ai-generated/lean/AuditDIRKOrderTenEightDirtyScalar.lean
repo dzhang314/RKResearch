@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderTenEightDirtyScalar
+module
+
+public import RKCert.ReviewedNative.DIRKOrderTenEightDirtyScalar
+
+@[expose] public section
 
 open Lean.Grind
 open RKResearch.Certified.Graded.EightDirtyCleanScalar

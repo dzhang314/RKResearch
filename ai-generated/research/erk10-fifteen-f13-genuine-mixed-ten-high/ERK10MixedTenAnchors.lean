@@ -1,8 +1,12 @@
-import Init
+module
+
+public import Init
 
 /-! Cleared raw-observer identities for the first three active reverse
 rows. All nonzero-weight divisions are external; the zero-weight
 second donor keeps its true defect contribution. -/
+
+@[expose] public section
 namespace RKCert.ERK10MixedTenAnchors
 
 open Lean

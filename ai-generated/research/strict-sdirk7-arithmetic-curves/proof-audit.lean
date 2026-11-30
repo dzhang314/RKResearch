@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKSevenDirtyVisibleZero
+module
+
+public import RKCert.Research.SDIRKSevenDirtyVisibleZero
+
+@[expose] public section
 
 open RKResearch.Certified.SDIRKSevenDirtyVisibleZero
 

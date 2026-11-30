@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ERKOrder16OrderedAssembly
+module
+
+public import RKCert.ReviewedNative.ERKOrder16OrderedAssembly
+
+@[expose] public section
 
 open RKResearch Polynomial RKResearch.Certified.ERK16
 

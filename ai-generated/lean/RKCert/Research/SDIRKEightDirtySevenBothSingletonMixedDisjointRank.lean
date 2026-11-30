@@ -1,6 +1,10 @@
-import Mathlib.Tactic.Ring.Basic
+module
+
+public import Mathlib.Tactic.Ring.Basic
 
 /-! Paid scale-coefficient gates for the mixed-count disjoint chart. -/
+
+@[expose] public section
 namespace RKCert.Research.SDIRKEightDirtySevenBothSingletonMixedDisjointRank
 
 theorem forward_D_scale_slope {R : Type*} [CommRing R]

@@ -1,4 +1,8 @@
-import HeadTreeCover
+module
+
+public import HeadTreeCover
+
+@[expose] public section
 
 namespace ERK11HeadNumerators
 abbrev P := List Int

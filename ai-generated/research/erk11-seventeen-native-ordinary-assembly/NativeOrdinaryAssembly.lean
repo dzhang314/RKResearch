@@ -1,5 +1,9 @@
-import LeakEndCross
-import ReviewedEndpoint
+module
+
+public import LeakEndCross
+public import ReviewedEndpoint
+
+@[expose] public section
 
 namespace ERKPhysical.NativeOrdinary
 open RKResearch ERKEndpoint ERKEndpoint.Reviewed NativeScalar FinalQuadratic Leak Finset
@@ -159,7 +163,9 @@ theorem conditional_real_order11 (e : FiniteRootedTree→ℝ)
       weighted subP (fun j=>Reviewed.norm A t j.val)=beta (t.order:ℕ) :=
     (cutRead p (Reviewed.norm A t) pInactive).symm.trans (hP t ht)
   have sc : weighted subB (fun j=>subC j^10)=moments 11 :=
-    (s (fun j=>clock j^10)).symm.trans (actualOrdinaryMoment 10 (by decide))
+    (s (fun j=>clock j^10)).symm.trans (by
+      simpa only [dotProduct, moments, arReal, Int.cast_one, Nat.cast_ofNat, Nat.reduceAdd]
+        using actualOrdinaryMoment 10 (by decide))
   have cr : weighted subB (fun j=>subC j^5*subH j)=0 :=
     (s (fun j=>clock j^5*endH j)).symm.trans actualEndLinearCross
   have sq : weighted subB (fun j=>subH j*subH j)=0 :=

@@ -1,6 +1,10 @@
-import RKCert.ReviewedNative.DIRKPairedOriginResidue
+module
+
+public import RKCert.ReviewedNative.DIRKPairedOriginResidue
 
 /-! Typed audit of the raw two-polynomial and physical-row boundary only. -/
+
+@[expose] public section
 open Polynomial
 open RKResearch.Certified.Graded RKResearch.Certified.Graded.PairedOrigin
 open scoped Classical Matrix

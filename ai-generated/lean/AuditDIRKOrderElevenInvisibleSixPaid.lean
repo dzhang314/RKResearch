@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderElevenInvisibleSixPaid
+module
+
+public import RKCert.ReviewedNative.DIRKOrderElevenInvisibleSixPaid
+
+@[expose] public section
 
 #check RKResearch.Certified.Graded.OrderElevenInvisibleSixPaid.primitive_paid_at_terminal
 #check RKResearch.Certified.Graded.OrderElevenInvisibleSixPaid.compensated_paid_at_terminal

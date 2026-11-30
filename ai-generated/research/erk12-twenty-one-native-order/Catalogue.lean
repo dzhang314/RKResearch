@@ -1,6 +1,10 @@
-import SourceBudget
+module
+
+public import SourceBudget
 
 /-! Exact finite catalogues used only on the small head and word gates. -/
+
+@[expose] public section
 namespace ERK12Native.SourceBudget
 noncomputable section
 

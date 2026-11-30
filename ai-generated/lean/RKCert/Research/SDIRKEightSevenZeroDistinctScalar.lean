@@ -1,9 +1,13 @@
-import Mathlib.Tactic.Ring.Basic
+module
+
+public import Mathlib.Tactic.Ring.Basic
 
 /-!
 Scalar identities for the seven-distinct-zero pure two-clock chart. The
 hypotheses are the extracted causal scalar gates, not a rooted-tableau predicate.
 -/
+
+@[expose] public section
 
 namespace RKResearch.Certified.SDIRKEightSevenZeroDistinctScalar
 

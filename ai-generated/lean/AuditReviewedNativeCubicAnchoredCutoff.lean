@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.CubicAnchoredCutoff
+module
+
+public import RKCert.ReviewedNative.CubicAnchoredCutoff
+
+@[expose] public section
 
 open Polynomial RKCert.Endpoint
 open RKCert.ReviewedNative.AnchorMean RKCert.ReviewedNative.CubicEnd

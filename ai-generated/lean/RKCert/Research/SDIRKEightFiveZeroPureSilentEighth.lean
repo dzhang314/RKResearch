@@ -1,6 +1,10 @@
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Tactic.Ring
 
 /-! Arithmetic receipts for the pure support / silent third reverse stage exclusion. -/
+
+@[expose] public section
 namespace RKResearch.Certified.SDIRKEightFiveZeroPureSilentEighth
 
 theorem second_zero_line_cross {R : Type*} [CommRing R]

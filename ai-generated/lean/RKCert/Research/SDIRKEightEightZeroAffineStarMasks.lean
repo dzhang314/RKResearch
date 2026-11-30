@@ -1,7 +1,11 @@
-import Mathlib.Tactic.Ring.Basic
+module
+
+public import Mathlib.Tactic.Ring.Basic
 
 /-! Gap-free scalar receipts for an affine reverse numerator at a
 live reflected star, independently of any assertion of ordinary order. -/
+
+@[expose] public section
 
 namespace RKResearch.Certified.SDIRKEightEightZeroAffineStarMasks
 

@@ -1,4 +1,6 @@
-/-! Scalar numerator of the true two-stage response moment inverse. -/
+module
+
+/-! Scalar numerator of the true two-stage response moment inverse. -/@[expose] public section
 namespace RKResearch.ERK11NeighborPrimitiveSquareArithmetic
 open Lean.Grind
 

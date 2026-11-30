@@ -1,4 +1,6 @@
-/-! The sixteen scaled moments of the two exact four-trapezoid remainders. -/
+module
+
+/-! The sixteen scaled moments of the two exact four-trapezoid remainders. -/@[expose] public section
 namespace RKResearch.Certified.DIRK12FourTrapRemainder
 def remainderA : List (Int × Int) :=
   [(1,-2400),(3,-1664),(4,-423),(6,-620),(8,-81),(9,-32),(10,-12)]

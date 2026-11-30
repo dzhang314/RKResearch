@@ -1,4 +1,8 @@
-import Lean.Elab.Tactic.Grind
+module
+
+public import Lean.Elab.Tactic.Grind
+
+@[expose] public section
 
 namespace RKResearch.Certified.ERK10ThreePairChronologyScalars
 open Lean.Grind

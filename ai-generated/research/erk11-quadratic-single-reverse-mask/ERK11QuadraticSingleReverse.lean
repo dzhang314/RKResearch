@@ -1,4 +1,6 @@
-/-! Scalar cores of the one-mask reverse-iterate comparison. -/
+module
+
+/-! Scalar cores of the one-mask reverse-iterate comparison. -/@[expose] public section
 namespace RKResearch.ERK11QuadraticSingleReverse
 open Lean.Grind
 

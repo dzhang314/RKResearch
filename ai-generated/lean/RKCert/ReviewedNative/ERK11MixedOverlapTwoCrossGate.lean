@@ -1,5 +1,7 @@
 
-/-! Cleared integer-polynomial certificate for the mixed-overlap two-cross ERK11 chart. -/
+module
+
+/-! Cleared integer-polynomial certificate for the mixed-overlap two-cross ERK11 chart. -/@[expose] public section
 namespace RKResearch.ERK11MixedOverlapTwoCrossGate
 set_option maxRecDepth 40000
 set_option maxHeartbeats 0

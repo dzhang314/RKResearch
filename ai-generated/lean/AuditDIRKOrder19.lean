@@ -1,4 +1,8 @@
-import RKCert.DirkOrderNineteen
+module
+
+public import RKCert.DirkOrderNineteen
+
+@[expose] public section
 #print axioms RKCert.Paired.Nineteen.initial_ranks
 #print axioms RKCert.Paired.Nineteen.terminal_weight
 #print axioms RKCert.Paired.Nineteen.kernel_terminal_eq_last

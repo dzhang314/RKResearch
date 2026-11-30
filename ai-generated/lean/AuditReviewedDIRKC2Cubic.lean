@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKC2GradeSixHead
+module
+
+public import RKCert.ReviewedNative.DIRKC2GradeSixHead
+
+@[expose] public section
 open RKResearch RKResearch.Certified.Graded
 open scoped Matrix
 #print axioms zeroSpace_three_of_C2

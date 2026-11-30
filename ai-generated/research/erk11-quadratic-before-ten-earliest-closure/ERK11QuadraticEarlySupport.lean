@@ -1,4 +1,6 @@
-/-! Cleared normalized charge and two-test identities. -/
+module
+
+/-! Cleared normalized charge and two-test identities. -/@[expose] public section
 namespace RKResearch.ERK11QuadraticEarlySupport
 open Lean.Grind
 

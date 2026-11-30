@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderTenInvisibleConstantHeadField
+module
+
+public import RKCert.ReviewedNative.DIRKOrderTenInvisibleConstantHeadField
+
+@[expose] public section
 
 open RKResearch.Certified.Graded.InvisibleConstantHeadField
 

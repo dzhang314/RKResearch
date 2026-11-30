@@ -1,8 +1,10 @@
+module
+
 /-!
 Core denominator receipts for the nine first taps of the three literal
 scalar triples in the exhaustive fixed-remainder classification.
 The continuous height estimate and integer sieve are separate.
--/
+-/@[expose] public section
 namespace RKResearch.Certified.DIRK12InternalThirteenGlobalTaps
 
 -- Each triple is (first tap numerator, denominator, unpaid divisor).

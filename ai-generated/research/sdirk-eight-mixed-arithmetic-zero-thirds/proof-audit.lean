@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightMixedArithmeticZeroThirds
+module
+
+public import RKCert.Research.SDIRKEightMixedArithmeticZeroThirds
+
+@[expose] public section
 open RKResearch.Certified.SDIRKEightMixedArithmeticZeroThirds
 #check arithmetic_gap_factor
 #check inverse_gap_coordinate

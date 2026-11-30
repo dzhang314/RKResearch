@@ -1,4 +1,6 @@
-/-! Portable scalar checks for the left fixed-moment fallback. -/
+module
+
+/-! Portable scalar checks for the left fixed-moment fallback. -/@[expose] public section
 namespace RKResearch.ERK11LeftMomentFallbackGate
 open Lean.Grind
 

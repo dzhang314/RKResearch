@@ -1,5 +1,9 @@
-import Init
+module
+
+public import Init
 /-! Stock-Lean reduced monic-weight resultant certificate and diagonal real brackets. -/
+
+@[expose] public section
 namespace RKCert.Portable.SDIRK8ArithmeticCubicFifthClosed
 set_option maxRecDepth 100000
 set_option maxHeartbeats 20000000

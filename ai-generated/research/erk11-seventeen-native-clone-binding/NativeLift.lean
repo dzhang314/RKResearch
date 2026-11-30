@@ -1,4 +1,8 @@
-import CloneScalarNodes
+module
+
+public import CloneScalarNodes
+
+@[expose] public section
 
 namespace ERKPhysical.ClockMesh
 open Cards Finset Polynomial ERK11CloneLagrange

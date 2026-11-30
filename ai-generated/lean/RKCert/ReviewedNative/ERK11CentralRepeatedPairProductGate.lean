@@ -1,6 +1,8 @@
 
+module
+
 /-! Scalar product cancellation behind the paid central repeated-pair
-clock equation. Physical supports and order payment are separate. -/
+clock equation. Physical supports and order payment are separate. -/@[expose] public section
 namespace RKResearch.ERK11CentralRepeatedPairProductGate
 open Lean.Grind
 

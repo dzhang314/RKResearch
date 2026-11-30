@@ -1,10 +1,14 @@
-import RawRows
-import RawMass
-import Physical
+module
+
+public import RawRows
+public import RawMass
+public import Physical
 
 /-! The actually fused Fin21 tableau has the same ordinary rooted
 series as the chronological Fin29 raw literal. No root equation is
 needed for this fold: it is coefficientwise in both registers. -/
+
+@[expose] public section
 namespace ERK12Native.RawFold
 
 open RKResearch Finset

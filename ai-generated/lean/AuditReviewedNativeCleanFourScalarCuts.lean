@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ERK17LocalFiveClosure
+module
+
+public import RKCert.ReviewedNative.ERK17LocalFiveClosure
+
+@[expose] public section
 
 open RKResearch Module Polynomial
 open RKResearch.Certified.Graded RKResearch.Certified.Graded.Reverse

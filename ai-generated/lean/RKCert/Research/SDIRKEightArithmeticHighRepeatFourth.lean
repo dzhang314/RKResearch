@@ -1,4 +1,6 @@
-/-! Core-only gate for literal fourth chronological repetition and reciprocal laws. -/
+module
+
+/-! Core-only gate for literal fourth chronological repetition and reciprocal laws. -/@[expose] public section
 namespace RKCert.Research.SDIRKEightArithmeticHighRepeatFourth
 universe w
 variable {R : Type w} [Lean.Grind.CommRing R]

@@ -1,7 +1,11 @@
-import RKCert.ReviewedNative.HyperplanePhysicalLabels
-import RKCert.ReviewedNative.ERK13OrdinarySquareTransport
-import RKCert.ReviewedNative.ERK13OrdinaryFirstPortCubic
-import RKCert.ReviewedNative.LiveSuffixContrastEvenPaid
+module
+
+public import RKCert.ReviewedNative.HyperplanePhysicalLabels
+public import RKCert.ReviewedNative.ERK13OrdinarySquareTransport
+public import RKCert.ReviewedNative.ERK13OrdinaryFirstPortCubic
+public import RKCert.ReviewedNative.LiveSuffixContrastEvenPaid
+
+@[expose] public section
 
 #print axioms RKResearch.Certified.Graded.HyperplaneTerminal.folded_residual_mem
 #print axioms RKResearch.Certified.Graded.HyperplaneTerminal.folded_hyperplane_impossible

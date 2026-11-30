@@ -1,5 +1,9 @@
-import RKCert.ExplicitOrderFourteen
-import RKCert.OrderedIntervalMoments
+module
+
+public import RKCert.ExplicitOrderFourteen
+public import RKCert.OrderedIntervalMoments
+
+@[expose] public section
 
 open RKCert RKCert.Paired
 

@@ -1,4 +1,8 @@
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
 
 namespace RKResearch.Certified.ERK10FiveOpeningLeakageHeadScalars
 

@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightEightZeroZeroRatio
+module
+
+public import RKCert.Research.SDIRKEightEightZeroZeroRatio
+
+@[expose] public section
 
 open RKResearch.Certified.SDIRKEightEightZeroZeroRatio
 

@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderTenInvisibleFourScalar
+module
+
+public import RKCert.ReviewedNative.DIRKOrderTenInvisibleFourScalar
+
+@[expose] public section
 
 open RKResearch.Certified.Graded.InvisibleFourScalar
 

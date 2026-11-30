@@ -1,5 +1,9 @@
-import RKCert.Research.SDIRKSevenDirtyArithmeticAtlas
-import RKCert.Research.SDIRKSevenDirtyArithmeticF19
+module
+
+public import RKCert.Research.SDIRKSevenDirtyArithmeticAtlas
+public import RKCert.Research.SDIRKSevenDirtyArithmeticF19
+
+@[expose] public section
 
 open RKResearch.Certified
 

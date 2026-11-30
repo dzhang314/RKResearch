@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.OrderNineFiveFiveExclusion
+module
+
+public import RKCert.ReviewedNative.OrderNineFiveFiveExclusion
+
+@[expose] public section
 open RKResearch RKResearch.Certified.Graded
 open RKResearch.Certified.Graded.OneOff RKResearch.Certified.Graded.MultiOff
 #check @order9_no_five_off_five_on

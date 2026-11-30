@@ -1,9 +1,13 @@
-import Init
+module
+
+public import Init
 /-! Complete split-place projected Bezout identities for the arithmetic silent fourth.
 Encode 32 base-2^36 coefficients per literal. Each radix digit is checked using
 the high bit as an independent fence: after checking its high bit is zero,
 adding radix/2-bound sets that bit iff the digit is at least bound, with no carry.
 The final Nat identity certifies every coefficient in one multiplication. -/
+
+@[expose] public section
 namespace RKCert.Portable.SDIRK8PureCubicArithmeticSilentFourth
 set_option maxRecDepth 100000
 set_option exponentiation.threshold 10000

@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderTenInvisibleConstantFourHeadScalar
+module
+
+public import RKCert.ReviewedNative.DIRKOrderTenInvisibleConstantFourHeadScalar
+
+@[expose] public section
 
 open RKResearch.Certified.Graded.InvisibleConstantFourHeadScalar
 

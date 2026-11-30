@@ -1,8 +1,12 @@
-import Lean.Elab.Tactic.Omega
+module
+
+public import Lean.Elab.Tactic.Omega
 
 /-! Portable denominator-cleared scalar implications for the true
 nonzero-fourth-diagonal obstruction. The graded stage argument,
 integration, and factor identities are independently documented. -/
+
+@[expose] public section
 namespace RKResearch.Certified.Graded.OrderTwelveFifteen.NonzeroFourthObstructionCore
 
 /-- The numerical own-input value of the genuine commutator forces

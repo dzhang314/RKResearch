@@ -1,7 +1,11 @@
-import Init.Data.Rat.Lemmas
+module
+
+public import Init.Data.Rat.Lemmas
 
 /-! Portable arithmetic for one exact five-stage size-six port. Child-index
     coverage of the small catalogue is checked by the separate full replay. -/
+
+@[expose] public section
 namespace RKResearch.Certified.DIRK12FiveRowPurePort
 
 set_option maxRecDepth 8000

@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightDirtySevenQuadraticSddDssStar
+module
+
+public import RKCert.Research.SDIRKEightDirtySevenQuadraticSddDssStar
+
+@[expose] public section
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenQuadraticSddDssStar.cubic_axis_coefficient
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenQuadraticSddDssStar.affine_star_fit_numerator
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenQuadraticSddDssStar.terminal_star_clear

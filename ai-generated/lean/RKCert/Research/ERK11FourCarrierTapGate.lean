@@ -1,8 +1,12 @@
-import Lean
+module
+
+public import Lean
 
 /-! Literal six-slot path and low scalar gates for the half-clock
 four-carrier ERK11 branch. Rooted grading and full supports are supplied
 by the companion note. -/
+
+@[expose] public section
 namespace RKResearch.ERK11FourCarrierTapGate
 open Lean.Grind
 variable {K : Type} [Field K]

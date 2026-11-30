@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightFiveZeroSupportRank
+module
+
+public import RKCert.Research.SDIRKEightFiveZeroSupportRank
+
+@[expose] public section
 open RKResearch.Certified.SDIRKEightFiveZeroSupportRank
 #check affine_clock_factors_cannot_have_two_roots
 #check paid_pure_adjacent_rear_forces_seven

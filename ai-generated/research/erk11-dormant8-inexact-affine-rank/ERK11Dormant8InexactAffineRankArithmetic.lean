@@ -1,4 +1,6 @@
-/-! Rank-plane affine eliminations and exact guarded scalar contrasts. -/
+module
+
+/-! Rank-plane affine eliminations and exact guarded scalar contrasts. -/@[expose] public section
 namespace RKResearch.ERK11Dormant8InexactAffineRankArithmetic
 open Lean.Grind
 

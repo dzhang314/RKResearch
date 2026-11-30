@@ -1,7 +1,11 @@
-import Lean
+module
+
+public import Lean
 
 /-! Ring arithmetic and exact two-level clock filtration for the
 adjacent two-invisible-ghost cyclic rank-two room. -/
+
+@[expose] public section
 namespace RKResearch.ERK10AdjacentInvisibleKrylovGate
 open Lean.Grind
 set_option linter.unusedSectionVars false

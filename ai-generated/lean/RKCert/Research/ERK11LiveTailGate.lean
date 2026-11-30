@@ -1,7 +1,11 @@
-import Lean
+module
+
+public import Lean
 
 /-! Exact scalar gates for the all-early-output-live ERK11 endpoint reduction.
 The accompanying proof supplies the actual rooted, rank, and support transfers. -/
+
+@[expose] public section
 namespace RKResearch.ERK11LiveTailGate
 open Lean.Grind
 variable {K : Type} [Field K]

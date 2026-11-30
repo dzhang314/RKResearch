@@ -1,4 +1,8 @@
-import Init
+module
+
+public import Init
+
+@[expose] public section
 namespace RKCert.DIRK13EarlyPolar
 variable {R : Type u} [Lean.Grind.CommRing R]
 /-- A physical quadratic response to y(y-h) at a vertical observation

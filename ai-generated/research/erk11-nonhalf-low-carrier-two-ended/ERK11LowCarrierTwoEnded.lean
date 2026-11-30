@@ -1,4 +1,6 @@
-/-! Scalar Jacobi projection ingredients for the nonhalf five-carrier chart. -/
+module
+
+/-! Scalar Jacobi projection ingredients for the nonhalf five-carrier chart. -/@[expose] public section
 namespace RKResearch.ERK11LowCarrierTwoEnded
 open Lean.Grind
 

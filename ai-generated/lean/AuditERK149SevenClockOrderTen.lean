@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ERK149SevenClockOrderTen
+module
+
+public import RKCert.ReviewedNative.ERK149SevenClockOrderTen
+
+@[expose] public section
 
 open RKResearch.Certified.ERK149SevenClockOrderTen
 #check @directSourceD

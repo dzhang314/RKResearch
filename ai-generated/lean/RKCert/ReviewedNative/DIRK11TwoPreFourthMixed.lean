@@ -1,4 +1,6 @@
-/-! Denominator-free algebra for a forward/reverse cross on a first pure row. -/
+module
+
+/-! Denominator-free algebra for a forward/reverse cross on a first pure row. -/@[expose] public section
 namespace RKResearch.DIRK11TwoPreFourthMixed
 open Lean.Grind
 variable {R : Type} [CommRing R]

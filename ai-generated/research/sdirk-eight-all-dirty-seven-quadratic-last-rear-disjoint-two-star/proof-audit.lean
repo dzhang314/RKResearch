@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightDirtySevenQuadraticTwoSDisjointRearStar
+module
+
+public import RKCert.Research.SDIRKEightDirtySevenQuadraticTwoSDisjointRearStar
+
+@[expose] public section
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenQuadraticTwoSDisjointRearStar.scaled_front
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenQuadraticTwoSDisjointRearStar.scaled_rear
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenQuadraticTwoSDisjointRearStar.eliminate_shared_scale

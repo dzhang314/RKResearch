@@ -1,6 +1,10 @@
-import RKCert.ReviewedNative.DIRKJointResidueMomentRank
+module
+
+public import RKCert.ReviewedNative.DIRKJointResidueMomentRank
 
 /-! Standalone typed checks, conditional on actual joint payment and recovery. -/
+
+@[expose] public section
 open Polynomial RKResearch RKResearch.Certified.Graded
 open RKResearch.Certified.Graded.PairedOrigin RKResearch.Certified.Graded.PairedOrigin.Joint
 open RKResearch.Certified.Graded.ResidueMomentRank

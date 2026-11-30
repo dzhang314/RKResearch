@@ -1,4 +1,8 @@
-import NativeLift
+module
+
+public import NativeLift
+
+@[expose] public section
 
 namespace ERKPhysical.ClockMesh
 open Cards Finset Polynomial ERK11CloneLagrange

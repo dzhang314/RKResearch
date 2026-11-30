@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.OneOffReceiverPrefix
+module
+
+public import RKCert.ReviewedNative.OneOffReceiverPrefix
+
+@[expose] public section
 
 open RKResearch RKResearch.Certified.Graded RKResearch.Certified.Graded.OneOff
 open Module

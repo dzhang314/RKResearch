@@ -1,4 +1,6 @@
-/-! Exact weighted moments and the finite omitted-pair guard in the internal gap seed. -/
+module
+
+/-! Exact weighted moments and the finite omitted-pair guard in the internal gap seed. -/@[expose] public section
 namespace RKResearch.Certified.DIRK12InternalThirteenRemainder
 def rows : List (Int × Int) :=
   [(4,-4251528),(6,2919375),(9,-3031040),(18,-635000),(24,-115560),(30,-20250),(54,3)]

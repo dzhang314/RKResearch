@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightSingletonPaid
+module
+
+public import RKCert.Research.SDIRKEightSingletonPaid
+
+@[expose] public section
 
 open RKResearch.Certified.SDIRKEightSingletonPaid
 

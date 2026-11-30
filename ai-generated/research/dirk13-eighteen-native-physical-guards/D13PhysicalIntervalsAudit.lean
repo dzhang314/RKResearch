@@ -1,4 +1,8 @@
-import D13PhysicalIntervalsCore
+module
+
+public import D13PhysicalIntervalsCore
+
+@[expose] public section
 namespace D13RationalRoot.PhysicalIntervals
 
 def guardBox0 : Box := ⟨(-12195529167077542980746485727248408076878219234336415359394),(-12195529167077542980746485717107203275052384022362789716386)⟩

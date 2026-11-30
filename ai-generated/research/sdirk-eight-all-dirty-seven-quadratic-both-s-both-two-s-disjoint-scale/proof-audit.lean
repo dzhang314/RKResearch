@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightDirtySevenBothSingletonBothTwoSDisjointScale
+module
+
+public import RKCert.Research.SDIRKEightDirtySevenBothSingletonBothTwoSDisjointScale
+
+@[expose] public section
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenBothSingletonBothTwoSDisjointScale.low_scale_difference
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenBothSingletonBothTwoSDisjointScale.lost_partner_forces_zero
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenBothSingletonBothTwoSDisjointScale.transfer_partner_defect

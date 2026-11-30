@@ -1,7 +1,11 @@
-import Init
+module
+
+public import Init
 
 /-! Cleared scalar guards for both nine-label modes. No statement
 uses a zero pooled or physical score as a divisor. -/
+
+@[expose] public section
 namespace RKCert.ERK10MixedNineRawScalars
 
 open Lean

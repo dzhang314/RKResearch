@@ -1,9 +1,13 @@
-import Mathlib.Tactic.Ring.Basic
+module
+
+public import Mathlib.Tactic.Ring.Basic
 
 /-!
 Scalar gates for the unequal-law disjoint seven-clock chart.
 The tableau ingress and exact polynomial/number-field census are independent.
 -/
+
+@[expose] public section
 namespace RKCert.Research.SDIRKEightDirtySevenBothSingletonBothTwoSDisjointHL
 
 theorem scale_determinant {R : Type*} [CommRing R]

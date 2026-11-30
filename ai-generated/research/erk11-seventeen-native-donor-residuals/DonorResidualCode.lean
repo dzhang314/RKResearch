@@ -1,4 +1,8 @@
-import ClockMeshCode
+module
+
+public import ClockMeshCode
+
+@[expose] public section
 namespace ERKPhysical.Donor
 open Cards ClockMesh
 set_option maxRecDepth 190000

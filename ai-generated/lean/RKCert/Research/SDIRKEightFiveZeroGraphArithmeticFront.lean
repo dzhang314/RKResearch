@@ -1,10 +1,14 @@
-import Mathlib.Tactic.Ring.Basic
+module
+
+public import Mathlib.Tactic.Ring.Basic
 
 /-!
 Division-free graph-pencil eliminants for the arithmetic opening of the
 ten-row, five literal quadratic-zero SDIRK order-eight boundary.
 These statements only check ring1 algebra after the scalar ingress.
 -/
+
+@[expose] public section
 
 namespace RKResearch.Certified.SDIRKEightFiveZeroGraphArithmeticFront
 

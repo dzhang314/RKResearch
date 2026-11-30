@@ -1,7 +1,11 @@
-import Init
+module
+
+public import Init
 
 /-! Scalar receipt only. The nearby exact replay computes these tables as two
 integer resultants and their Bezout multipliers mod 101, in ascending order. -/
+
+@[expose] public section
 namespace RKCert.ReviewedNative.ERK10TwoZeroMaskedFiveExit
 
 set_option maxRecDepth 30000

@@ -1,5 +1,7 @@
+module
+
 /-! Cleared gates for the first-clean terminal-clock collision
-and the rank-one moment hull. -/
+and the rank-one moment hull. -/@[expose] public section
 namespace RKResearch.ERK11FivePooledClean
 open Lean.Grind
 

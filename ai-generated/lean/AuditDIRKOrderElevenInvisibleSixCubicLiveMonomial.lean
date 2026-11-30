@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderElevenInvisibleSixCubicLiveMonomial
+module
+
+public import RKCert.ReviewedNative.DIRKOrderElevenInvisibleSixCubicLiveMonomial
+
+@[expose] public section
 
 #check RKResearch.Certified.Graded.OrderElevenInvisibleSixCubicLiveMonomial.affinity_det
 #check RKResearch.Certified.Graded.OrderElevenInvisibleSixCubicLiveMonomial.linear_fit_monomial

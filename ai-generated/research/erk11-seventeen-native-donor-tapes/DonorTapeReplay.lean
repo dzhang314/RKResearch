@@ -1,6 +1,10 @@
-import DonorTapeCode
-import DonorSolve
-import DonorResidualPhysical
+module
+
+public import DonorTapeCode
+public import DonorSolve
+public import DonorResidualPhysical
+
+@[expose] public section
 
 namespace ERKPhysical.Donor
 open Cards ClockMesh Finset ERK11PrefixRank ERK11DonorSolve

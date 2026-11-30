@@ -1,4 +1,6 @@
-import Lean
+module
+
+public import Lean
 
 /-! # Shift-two weighted-nine six-off/five-clean local gates
 
@@ -7,6 +9,8 @@ the exact linear-factor obstruction at the fixed shift-two Radau
 quartic, and the real physical terminal duplicate-state contradiction.
 The companion proof gives the weighted moment/rank bridge.
 -/
+
+@[expose] public section
 namespace RKResearch.SixOffFiveGate
 open Lean.Grind
 variable {K : Type} [Field K]

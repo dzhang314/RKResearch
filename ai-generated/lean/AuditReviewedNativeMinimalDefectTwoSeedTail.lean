@@ -1,5 +1,9 @@
-import RKCert.ReviewedNative.MinimalDefectTwoSeedTail
-import RKCert.ReviewedNative.PaidEndpointClock
+module
+
+public import RKCert.ReviewedNative.MinimalDefectTwoSeedTail
+public import RKCert.ReviewedNative.PaidEndpointClock
+
+@[expose] public section
 
 open RKResearch Module RKResearch.Certified.Graded RKResearch.Certified.Graded.Reverse
 

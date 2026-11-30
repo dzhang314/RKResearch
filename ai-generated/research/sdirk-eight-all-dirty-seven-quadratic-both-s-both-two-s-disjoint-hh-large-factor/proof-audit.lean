@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightDirtySevenBothSingletonBothTwoSDisjointHHLargeFactor
+module
+
+public import RKCert.Research.SDIRKEightDirtySevenBothSingletonBothTwoSDisjointHHLargeFactor
+
+@[expose] public section
 open RKCert.Research.SDIRKEightDirtySevenBothSingletonBothTwoSDisjointHHLargeFactor
 #print axioms folded_discriminant
 #print axioms folded_diagonal

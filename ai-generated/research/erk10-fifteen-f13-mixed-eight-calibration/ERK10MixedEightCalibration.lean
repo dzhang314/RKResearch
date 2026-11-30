@@ -1,8 +1,12 @@
-import Init
+module
+
+public import Init
 
 /-! Exact coefficient identities in the causal one-color grading of
 the saturated ten-row mixed high chart. The indexed tableau adapter
 and finite projected/row census are distinct from this module. -/
+
+@[expose] public section
 namespace RKCert.ERK10MixedEightCalibration
 
 open Lean

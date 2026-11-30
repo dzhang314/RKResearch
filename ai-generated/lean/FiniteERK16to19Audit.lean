@@ -1,4 +1,8 @@
-import RKCert.ExplicitFiniteERK16to19
+module
+
+public import RKCert.ExplicitFiniteERK16to19
+
+@[expose] public section
 
 open RKCert RKCert.Paired
 

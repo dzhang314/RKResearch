@@ -1,8 +1,12 @@
-import Mathlib.Tactic.Ring.Basic
-import Mathlib.Tactic.LinearCombination
-import Mathlib.Tactic.NormNum
+module
+
+public import Mathlib.Tactic.Ring.Basic
+public import Mathlib.Tactic.LinearCombination
+public import Mathlib.Tactic.NormNum
 
 /-! Portable scalar identities for the actual fifth and the new fourth singleton. -/
+
+@[expose] public section
 namespace RKCert.Research.SDIRKEightSingletonFourthRank
 
 theorem trace_after_front_fit {R : Type*} [CommRing R]

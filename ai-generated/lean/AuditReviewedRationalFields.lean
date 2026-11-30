@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.RationalUpperBaseChange
+module
+
+public import RKCert.ReviewedNative.RationalUpperBaseChange
+
+@[expose] public section
 
 open RKResearch RKResearch.Certified
 

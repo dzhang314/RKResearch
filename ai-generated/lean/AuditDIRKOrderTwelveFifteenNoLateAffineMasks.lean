@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderTwelveFifteenNoLateAffineMasks
+module
+
+public import RKCert.ReviewedNative.DIRKOrderTwelveFifteenNoLateAffineMasks
+
+@[expose] public section
 
 open RKResearch.Certified.Graded.OrderTwelveFifteen.NoLateAffineMasks
 

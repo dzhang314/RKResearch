@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightDirtySevenQuadraticSddDssArithmeticReuse
+module
+
+public import RKCert.Research.SDIRKEightDirtySevenQuadraticSddDssArithmeticReuse
+
+@[expose] public section
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenQuadraticSddDssArithmeticReuse.ratio_pivot_identity
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenQuadraticSddDssArithmeticReuse.ratio_pivot_ne_zero
 #print axioms RKResearch.Certified.SDIRKEightDirtySevenQuadraticSddDssArithmeticReuse.cleared_paid_singleton

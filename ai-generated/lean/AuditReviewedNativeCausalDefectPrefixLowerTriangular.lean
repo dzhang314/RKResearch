@@ -1,6 +1,10 @@
-import RKCert.ReviewedNative.CausalDefectPrefixLowerTriangular
+module
+
+public import RKCert.ReviewedNative.CausalDefectPrefixLowerTriangular
 
 /-! Standalone typed client of the actual generic lower-triangular prefix. -/
+
+@[expose] public section
 open Polynomial
 open RKResearch.Certified.Graded RKResearch.Certified.Graded.OneOff
 open RKResearch.Certified.Graded.DefectPrefix

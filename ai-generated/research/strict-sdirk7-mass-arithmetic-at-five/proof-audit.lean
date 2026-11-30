@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKSevenChristoffelArithmeticAtFive
+module
+
+public import RKCert.Research.SDIRKSevenChristoffelArithmeticAtFive
+
+@[expose] public section
 
 open RKResearch.Certified.SDIRKSevenChristoffelArithmeticAtFive
 

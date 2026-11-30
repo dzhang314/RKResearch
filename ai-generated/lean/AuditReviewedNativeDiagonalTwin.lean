@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DiagonalTwin
+module
+
+public import RKCert.ReviewedNative.DiagonalTwin
+
+@[expose] public section
 
 open RKResearch
 open RKResearch.Certified.DiagonalTwin

@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightElevenF31
+module
+
+public import RKCert.Research.SDIRKEightElevenF31
+
+@[expose] public section
 
 open RKResearch.Certified.SDIRKEightElevenF31
 

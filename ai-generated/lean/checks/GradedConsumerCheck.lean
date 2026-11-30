@@ -1,7 +1,11 @@
-import RKCert.ReviewedNative.GradedGrowth
-import RKCert.ReviewedNative.GradedPrefix
-import RKCert.ReviewedNative.GradedProducts
-import RKCert.ReviewedNative.GradedPrimitives
+module
+
+public import RKCert.ReviewedNative.GradedGrowth
+public import RKCert.ReviewedNative.GradedPrefix
+public import RKCert.ReviewedNative.GradedProducts
+public import RKCert.ReviewedNative.GradedPrimitives
+
+@[expose] public section
 
 open RKResearch RKResearch.Certified.Graded
 open scoped Matrix

@@ -1,6 +1,10 @@
-import D13PhysicalGuardActual
-import Mathlib.Algebra.BigOperators.Fin
-import Mathlib.Tactic.LinearCombination
+module
+
+public import D13PhysicalGuardActual
+public import Mathlib.Algebra.BigOperators.Fin
+public import Mathlib.Tactic.LinearCombination
+
+@[expose] public section
 
 namespace D13RationalRoot.PhysicalIntervals
 

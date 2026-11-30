@@ -1,6 +1,10 @@
-import Lean
+module
+
+public import Lean
 
 /-! Exact local leaves for the two repeated active clock chart. -/
+
+@[expose] public section
 namespace RKResearch.ERK10ForcedTwoPairGate
 open Lean.Grind
 variable {K : Type} [Field K]

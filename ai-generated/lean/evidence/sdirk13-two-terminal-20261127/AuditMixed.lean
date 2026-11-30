@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.MixedTwoTerminal
+module
+
+public import RKCert.ReviewedNative.MixedTwoTerminal
+
+@[expose] public section
 
 open RKResearch.Certified.MixedTwoTerminal
 

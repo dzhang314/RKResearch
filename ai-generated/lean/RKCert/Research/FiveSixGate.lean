@@ -1,4 +1,6 @@
-import Lean
+module
+
+public import Lean
 
 /-!
 # Exact scalar gates for the five-off / six-clean shift-two branch
@@ -6,6 +8,8 @@ import Lean
 The reflected row identities and expanded integer polynomial check are
 standalone Lean core. The companion note gives the paid tableau bridge.
 -/
+
+@[expose] public section
 namespace RKResearch.FiveSixGate
 open Lean.Grind
 attribute [local instance] Ring.intCast

@@ -1,4 +1,8 @@
-import Lean
+module
+
+public import Lean
+
+@[expose] public section
 
 namespace RKResearch.ERK10InvisibleOneClockMovingGate
 open Lean.Grind

@@ -1,7 +1,11 @@
-import Init
+module
+
+public import Init
 
 /-! Core-only receipts for the two allowed eleven-site residue shapes.
 The separate census derives why these are the only shapes at 13. -/
+
+@[expose] public section
 
 namespace RKResearch.Certified.DIRK12TwoCopyHeadGates13
 

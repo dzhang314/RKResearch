@@ -1,4 +1,8 @@
-import RKCert.Research.SDIRKEightFourZeroNativeRear
+module
+
+public import RKCert.Research.SDIRKEightFourZeroNativeRear
+
+@[expose] public section
 open RKResearch.Certified.SDIRKEightFourZeroNativeRear
 #check silent_rear_forces_constant
 #check arithmetic_rear_forces_constant

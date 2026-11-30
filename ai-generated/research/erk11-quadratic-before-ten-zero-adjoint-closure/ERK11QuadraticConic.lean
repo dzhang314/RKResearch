@@ -1,4 +1,6 @@
-/-! The cleared scalar conic chart and Lagrange square summand. -/
+module
+
+/-! The cleared scalar conic chart and Lagrange square summand. -/@[expose] public section
 namespace RKResearch.ERK11QuadraticConic
 open Lean.Grind
 

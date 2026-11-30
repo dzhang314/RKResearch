@@ -1,10 +1,14 @@
-import Mathlib.Algebra.Polynomial.Roots
-import Mathlib.Algebra.Polynomial.Degree.Units
-import Mathlib.RingTheory.Coprime.Basic
-import Mathlib.Tactic.LinearCombination
-import Mathlib.Tactic.Ring.Basic
+module
+
+public import Mathlib.Algebra.Polynomial.Roots
+public import Mathlib.Algebra.Polynomial.Degree.Units
+public import Mathlib.RingTheory.Coprime.Basic
+public import Mathlib.Tactic.LinearCombination
+public import Mathlib.Tactic.Ring.Basic
 
 /-! Degree/coprimality gate for the two actual rear singleton pivots. -/
+
+@[expose] public section
 namespace RKCert.Research.SDIRKEightAsymmetricSingletonPivot
 open Polynomial
 

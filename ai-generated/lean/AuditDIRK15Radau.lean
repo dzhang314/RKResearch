@@ -1,4 +1,8 @@
-import RKCert.Dirk15RadauSupport
+module
+
+public import RKCert.Dirk15RadauSupport
+
+@[expose] public section
 #print axioms RKCert.FixedPolynomial.Specialization.distinct_roots_of_good_prime
 #print axioms RKCert.FixedPolynomial.Radau77569.root_table
 #print axioms RKCert.FixedPolynomial.Radau77569.left_three_gram

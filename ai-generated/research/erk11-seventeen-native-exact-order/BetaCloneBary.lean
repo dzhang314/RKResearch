@@ -1,7 +1,11 @@
 
-import BetaBaryCore
-import ThetaBeta
-import Mathlib.Tactic.LinearCombination
+module
+
+public import BetaBaryCore
+public import ThetaBeta
+public import Mathlib.Tactic.LinearCombination
+
+@[expose] public section
 
 namespace ERKPhysical.BetaTables
 open ClockMesh NativeScalar HeadBasis Cards Polynomial Finset Donor ERK11CloneLagrange

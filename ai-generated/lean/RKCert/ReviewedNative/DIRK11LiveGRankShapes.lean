@@ -1,4 +1,6 @@
-/-! Cleared shape identities for two singular live-G fourth charts. -/
+module
+
+/-! Cleared shape identities for two singular live-G fourth charts. -/@[expose] public section
 namespace RKResearch.DIRK11LiveGRankShapes
 open Lean.Grind
 variable {R : Type} [CommRing R]

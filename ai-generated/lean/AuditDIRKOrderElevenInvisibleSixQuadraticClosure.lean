@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRKOrderElevenInvisibleSixQuadraticClosure
+module
+
+public import RKCert.ReviewedNative.DIRKOrderElevenInvisibleSixQuadraticClosure
+
+@[expose] public section
 #check RKResearch.Certified.Graded.OrderElevenInvisibleSixQuadraticClosure.primitive_jacobi_hull
 #check RKResearch.Certified.Graded.OrderElevenInvisibleSixQuadraticClosure.forward_remainder_factor
 #check RKResearch.Certified.Graded.OrderElevenInvisibleSixQuadraticClosure.diagonal_or_remainder

@@ -1,7 +1,11 @@
 
-import BetaIntegralBridge
-import CardPayout
-import NativeCloneClocks
+module
+
+public import BetaIntegralBridge
+public import CardPayout
+public import NativeCloneClocks
+
+@[expose] public section
 
 namespace ERKPhysical.BetaTables
 open Cards ClockMesh Polynomial Finset

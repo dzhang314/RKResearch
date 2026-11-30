@@ -1,7 +1,11 @@
-import Init
+module
+
+public import Init
 
 /-! Fraction-free three-site entrance and the complete small split-fibre check.
 The actual rooted transfer and the characteristic-zero norm lifting are separate. -/
+
+@[expose] public section
 namespace RKResearch.ERK10AdjacentEigenlineThreeSite
 open Lean.Grind
 set_option linter.unusedSectionVars false

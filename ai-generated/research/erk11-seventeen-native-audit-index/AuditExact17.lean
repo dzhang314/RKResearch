@@ -1,4 +1,8 @@
-import ActualExact17
+module
+
+public import ActualExact17
+
+@[expose] public section
 
 theorem actual_strict_real_seventeen_exact_eleven :
     RKResearch.ERK ERKPhysical.A ∧

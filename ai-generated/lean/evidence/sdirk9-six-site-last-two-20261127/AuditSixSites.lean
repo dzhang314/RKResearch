@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.SDIRK9SixSiteSmallGates
+module
+
+public import RKCert.ReviewedNative.SDIRK9SixSiteSmallGates
+
+@[expose] public section
 open RKResearch.Certified.SDIRK9SixSiteSmallGates
 #check validate_bezout
 #check validate_constants

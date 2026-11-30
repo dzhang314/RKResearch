@@ -1,6 +1,10 @@
-import Init
+module
+
+public import Init
 /-! Three polynomial coprimality gates for finite full star control:
 two orthogonal clock slices, and the exclusion of a free ratio line. -/
+
+@[expose] public section
 namespace RKCert.Portable.SDIRK8EntireStarFinite
 set_option maxRecDepth 100000
 set_option maxHeartbeats 20000000

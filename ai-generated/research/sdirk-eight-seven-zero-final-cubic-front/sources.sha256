@@ -1,4 +1,4 @@
 b85b89202c3449019a9f91f4cc240d9319cebd0aef170749ff8ebf669102bea8  README.md
 9771be7e98b7fe0e55e9e33af85d7727a0c175d3d938ee6fa98b0cf95e9af1ce  check_fixed_front.py
-983910d19a712b05983427398b0152545b0d64b8dfaffca1f399c5df5eb8d4a4  proof-audit.lean
-28f42c47c87e5789fdc44446e805f075db32d7a11c3c240292b8d94e6e1ec08b  ../../lean/RKCert/Research/SDIRKEightSevenZeroFinalCubicFront.lean
+97c0cae9aabeb72052a41be4d272a8bac1ee5bbf39ea626445856a8cebe930f8  proof-audit.lean
+c766e3c2bdc432034492992af3d9845d4f648d4c0116f9c7430afa5c16e6ec31  ../../lean/RKCert/Research/SDIRKEightSevenZeroFinalCubicFront.lean

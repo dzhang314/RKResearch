@@ -1,8 +1,10 @@
+module
+
 /-!
 Core computation of the actual mod-17 aggregate quadrature, zero head
 score, and short top-cut table of the non-AP remainder. The analytic
 weighted-chronology connection is proved separately.
--/
+-/@[expose] public section
 namespace RKResearch.Certified.DIRK12NonAPHeadDebitSeventeen
 set_option maxHeartbeats 0
 set_option maxRecDepth 4096

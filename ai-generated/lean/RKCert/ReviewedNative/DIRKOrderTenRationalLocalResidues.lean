@@ -1,10 +1,14 @@
-import Init
+module
+
+public import Init
 
 /-! # Exact finite residue gates for rational DIRK10 clocks
 
 No field construction or unproved valuation transport is claimed here.
 The integer evaluations and complete residue censuses are standard Lean
 kernel reductions, without Mathlib or compiler evaluation. -/
+
+@[expose] public section
 
 namespace RKResearch.Certified.DIRKTenRationalLocalResidues
 

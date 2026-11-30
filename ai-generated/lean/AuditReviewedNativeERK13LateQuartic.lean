@@ -1,5 +1,9 @@
-import RKCert.ReviewedNative.ERK13LateQuarticNative
-import RKCert.ReviewedNative.ERK13NativeFirstEscape
+module
+
+public import RKCert.ReviewedNative.ERK13LateQuarticNative
+public import RKCert.ReviewedNative.ERK13NativeFirstEscape
+
+@[expose] public section
 
 #check @RKResearch.Certified.Graded.ERK13LateQuartic.late_nonorigin_quartic_impossible
 #check @RKResearch.Certified.Graded.ERK13NativeFirst.firstEscape_of_paid_rank

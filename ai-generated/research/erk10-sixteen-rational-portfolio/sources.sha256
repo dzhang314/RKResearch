@@ -15,5 +15,5 @@ a030f38be966e77a53219de0c0d48339d2235b67a615687e3fb35f76d4017e7e  generate_nativ
 0bcd98ff5578162446d70be348448f0951f54300de20999cef3f0234564a3cd8  generate_glue.py
 864672ce8b97d9ec67fb897be80e582e3f13faf452027fccc9010c05a396aabc  ../../lean/RKCert/ReviewedNative/ERK10MirrorPortfolio.lean
 1798c434cb668cc932911ebece035eb17f8e042655920e32a076a64692e18bb1  ../../lean/RKCert/ReviewedNative/RobustExplicitPair.lean
-372f5ae23c6c990e841d556d48150c4a4b17b9fd203b7a387d3c230fc84ad68c  ../../lean/RKCert/ReviewedNative/ERK10DimensionZeroPortfolio.lean
+b5e7dc814028417b48a46d1c3137bfe0d65a4edf941fe67e7aa7ead2ee809677  ../../lean/RKCert/ReviewedNative/ERK10DimensionZeroPortfolio.lean
 8fdf81ebc1d39f139e7523e3a0e8b2e50ce86b06cab427bfb2ed8f54ddd17b86  dimension-zero-lean-4.36.0.txt

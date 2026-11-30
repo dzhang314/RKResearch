@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.DIRK12MidpointPrimeCRT
+module
+
+public import RKCert.ReviewedNative.DIRK12MidpointPrimeCRT
+
+@[expose] public section
 
 open RKResearch
 open RKResearch.Certified.DualSupport12VectorReplay (nextTree)

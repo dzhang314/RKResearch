@@ -1,7 +1,11 @@
-import Lean
+module
+
+public import Lean
 
 /-! Portable kernel arithmetic for the fixed Lobatto grid in the five- and
     six-ghost chronological exclusions. No tableau parameter is reduced. -/
+
+@[expose] public section
 namespace RKResearch.Certified.Graded.OrderTwelveFifteen.InvisibleCountGrid
 
 set_option maxRecDepth 30000

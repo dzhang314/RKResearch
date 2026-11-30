@@ -1,4 +1,6 @@
-/-! Core scalar receipts for the neighboring singleton diagonal-pole exit. -/
+module
+
+/-! Core scalar receipts for the neighboring singleton diagonal-pole exit. -/@[expose] public section
 namespace RKResearch.ERK11NeighborSingletonPoleArithmetic
 open Lean.Grind
 

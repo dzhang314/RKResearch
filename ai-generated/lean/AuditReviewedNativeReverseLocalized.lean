@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.ReverseLocalized
+module
+
+public import RKCert.ReviewedNative.ReverseLocalized
+
+@[expose] public section
 
 open RKResearch RKResearch.Certified.Graded RKResearch.Certified.Graded.Reverse Module
 

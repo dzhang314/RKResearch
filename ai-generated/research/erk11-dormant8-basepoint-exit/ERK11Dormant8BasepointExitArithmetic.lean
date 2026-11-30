@@ -1,4 +1,6 @@
-/-! Live polynomial factor removal before specialization. -/
+module
+
+/-! Live polynomial factor removal before specialization. -/@[expose] public section
 namespace RKResearch.ERK11Dormant8BasepointExitArithmetic
 open Lean.Grind
 

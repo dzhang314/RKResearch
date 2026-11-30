@@ -1,7 +1,11 @@
-import PrefixCalibration
-import UniformAmplitude
-import VerticalFifthGate
-import PivotCoeffs
+module
+
+public import PrefixCalibration
+public import UniformAmplitude
+public import VerticalFifthGate
+public import PivotCoeffs
+
+@[expose] public section
 set_option linter.deprecated false
 set_option linter.unusedSimpArgs false
 set_option maxHeartbeats 3000000

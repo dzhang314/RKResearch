@@ -1,8 +1,12 @@
-import SigmaFinish
-import ThetaBeta
-import DonorPrefixClosure
-import DonorAdvance
-import DonorFrontVector
+module
+
+public import SigmaFinish
+public import ThetaBeta
+public import DonorPrefixClosure
+public import DonorAdvance
+public import DonorFrontVector
+
+@[expose] public section
 
 namespace ERKPhysical.BetaTables
 open ClockMesh NativeScalar FinalQuadratic HeadBasis Donor Cards Polynomial Finset

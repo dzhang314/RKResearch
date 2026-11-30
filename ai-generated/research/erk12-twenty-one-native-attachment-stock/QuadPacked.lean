@@ -1,8 +1,12 @@
-import PackedRoot
-import ScalarCore
+module
+
+public import PackedRoot
+public import ScalarCore
 
 /-! Sound packed cell operations in the quadratic root tower, with
 explicit shared-denominator witnesses to keep the actual checks small. -/
+
+@[expose] public section
 namespace ERK12Native.QuadPacked
 open Lean.Grind PackedRoot
 attribute [local instance] Lean.Grind.Ring.intCast

@@ -1,5 +1,9 @@
-import RKCert.DirkReflected16
-import RKCert.DirkEvenDual
+module
+
+public import RKCert.DirkReflected16
+public import RKCert.DirkEvenDual
+
+@[expose] public section
 #print axioms RKCert.Paired.Terminal.identify_cardinal
 #print axioms RKCert.Paired.Terminal.cardinal_clean_lower
 #print axioms RKCert.Paired.Terminal.clean_next_of_escape

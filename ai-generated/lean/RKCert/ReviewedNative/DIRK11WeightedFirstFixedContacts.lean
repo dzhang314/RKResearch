@@ -1,4 +1,6 @@
-/-! Scale-free contact and actual same-clock continuation identities. -/
+module
+
+/-! Scale-free contact and actual same-clock continuation identities. -/@[expose] public section
 namespace RKResearch.DIRK11WeightedFirstFixedContacts
 open Lean.Grind
 variable {R : Type} [CommRing R]

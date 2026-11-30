@@ -1,4 +1,6 @@
-/-! Exact scalar checks for the two neighboring K-curve left moment exits. -/
+module
+
+/-! Exact scalar checks for the two neighboring K-curve left moment exits. -/@[expose] public section
 namespace RKResearch.ERK11NeighborKLeftMomentArithmetic
 open Lean.Grind
 

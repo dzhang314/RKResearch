@@ -1,8 +1,12 @@
-import Lean.Elab.Tactic.Omega
+module
+
+public import Lean.Elab.Tactic.Omega
 
 /-! Denominator-cleared coefficient contradictions for the exact cubic
 site gate. The real affine-line arithmetic and true quadrature rank
 are documented separately. -/
+
+@[expose] public section
 namespace RKResearch.Certified.Graded.OrderTwelveFifteen.FiniteLiveGridCore
 
 theorem constantBDegenerate (b u : Int) (hb : b ≠ 0)

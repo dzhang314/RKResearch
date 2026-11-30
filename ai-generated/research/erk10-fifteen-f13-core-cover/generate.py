@@ -1,5 +1,10 @@
 #!/usr/bin/env python3
 """Untrusted F13 cache generator for the stock Lean exhaustive graft certificate."""
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "tools"))
+from generated_lean import write_generated
+
 from pathlib import Path
 import argparse,json
 parser=argparse.ArgumentParser()
@@ -25,7 +30,7 @@ def buck(name,z):
 data='\n'.join([f'abbrev Count := {len(V)}',f'abbrev ActCount := {len(W)}','def aRows : Array (Array Nat) := '+arr(A),
  'def bRow : Array Nat := '+ar(b),'def grades : Array Nat := '+ar(G),'def cuts : Array Nat := '+ar(cuts),'def joins : Array (Array Nat) := '+arr([[jmap[i,j] for j in range(cuts[10-G[i]])]for i in range(len(W))]),buck('vBucket',V),buck('wBucket',W)])
 def mod(name,deps,content):
- p=out/(name+'.lean');p.write_text('\n'.join('import '+s for s in deps)+'\nnamespace ERK13Cover\nset_option maxRecDepth 10000\nset_option maxHeartbeats 0\n'+content+'\nend ERK13Cover\n')
+ p=out/(name+'.lean');write_generated(p, '\n'.join('import '+s for s in deps)+'\nnamespace ERK13Cover\nset_option maxRecDepth 10000\nset_option maxHeartbeats 0\n'+content+'\nend ERK13Cover\n')
 mod('ERK13CoverData',['Init'],data)
 # Each kernel-evaluated assertion handles at most a fixed number of scalar decisions.
 names=[];all_=[]
@@ -74,6 +79,6 @@ theorem exact_all : (∀ t : Term, size t≤10 → weighted t=1) ∧
     size (bush 10)=11 ∧ weighted (bush 10)≠1 := by
   exact ⟨order_through_ten receipts,eleven_bush_size,by rw [eleven_bush_value]; decide⟩
 #print axioms exact_all''')
-(out/'modules.txt').write_text('\n'.join(['ERK13CoverData','ERK13CoverCore']+names+['ERK13CoverExact'])+'\n')
+write_generated((out/'modules.txt'), '\n'.join(['ERK13CoverData','ERK13CoverCore']+names+['ERK13CoverExact'])+'\n')
 print('classes by grade',[b-a for a,b in zip(cuts,cuts[1:])],'total',len(V),'actions',len(W),'joins',len(jmap),'modules',len(names)+3)
 

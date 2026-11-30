@@ -1,4 +1,6 @@
-/-! Strictly live field residues for both previously published ordinary constructions. -/
+module
+
+/-! Strictly live field residues for both previously published ordinary constructions. -/@[expose] public section
 namespace RKResearch.ERK11Dormant8StrictLiveWitnessArithmetic
 
 theorem newLeftPlace :

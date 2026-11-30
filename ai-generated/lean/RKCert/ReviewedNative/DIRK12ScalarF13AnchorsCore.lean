@@ -1,4 +1,6 @@
-/-! Core arithmetic for the canonical F13 scalar moment weights. -/
+module
+
+/-! Core arithmetic for the canonical F13 scalar moment weights. -/@[expose] public section
 namespace RKResearch.Certified.DIRK12ScalarF13Anchors
 
 def inverses : List Nat := [1,7,9,10,8,11,2,5,3,4,6,12]

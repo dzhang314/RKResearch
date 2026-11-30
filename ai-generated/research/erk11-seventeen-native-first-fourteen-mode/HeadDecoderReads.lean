@@ -1,5 +1,9 @@
-import HeadDecoderLiteral
-import HighLeakReal
+module
+
+public import HeadDecoderLiteral
+public import HighLeakReal
+
+@[expose] public section
 
 namespace ERKPhysical.HeadBasis
 open ClockMesh Cards ERKEndpoint ERK11HeadNumerators ERKPhysical.PrefixRank

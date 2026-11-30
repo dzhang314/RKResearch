@@ -1,4 +1,8 @@
-import RKCert.ReviewedNative.SDIRK9TriplePort
+module
+
+public import RKCert.ReviewedNative.SDIRK9TriplePort
+
+@[expose] public section
 
 open RKResearch.Certified.PaidDefectBridge.SDIRK9TriplePort
 #check @factor_shifted_primitive

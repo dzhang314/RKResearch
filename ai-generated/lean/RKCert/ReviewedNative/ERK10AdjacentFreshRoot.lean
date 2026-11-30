@@ -1,7 +1,11 @@
-import Init
+module
+
+public import Init
 /-! Exact Bezout gates for the singular fresh-root test (the normalized
 zero-clock moments at s=2,3,4,5). The unspecialized norm elimination is
 the independent rational replay. -/
+
+@[expose] public section
 namespace RKResearch.ERK10AdjacentFreshRoot
 open Lean.Grind
 variable {K : Type} [CommRing K]

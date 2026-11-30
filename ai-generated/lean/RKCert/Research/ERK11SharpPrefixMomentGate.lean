@@ -1,4 +1,6 @@
-import Lean
+module
+
+public import Lean
 
 /-!
 # Three independent rooted alias moments for the repaired dense family
@@ -11,6 +13,8 @@ three appended rows fed only from those eight. The accompanying
 argument transfers the certificate to paid fields and applies
 the ordinary extension's positive-moment rank bound.
 -/
+
+@[expose] public section
 namespace RKResearch.ERK11SharpPrefixMomentGate
 
 abbrev VR := List Rat

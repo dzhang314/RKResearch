@@ -1,4 +1,6 @@
-/-! Scalar actual-slope and finite-place unit checks for the endpoint aliases. -/
+module
+
+/-! Scalar actual-slope and finite-place unit checks for the endpoint aliases. -/@[expose] public section
 namespace RKResearch.ERK11EndpointInitialSlopesGate
 open Lean.Grind
 

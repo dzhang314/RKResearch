@@ -1,0 +1,3 @@
+Independent literal 6/7 rough-axis ranks and independent x/y/family defect rank 3.
+Rank-one scale polynomial: (2*X - 1)*(66*X**4 - 132*X**3 + 84*X**2 - 18*X + 1)/132
+Exact generalized-moment determinant and polynomial degree certificate checked.

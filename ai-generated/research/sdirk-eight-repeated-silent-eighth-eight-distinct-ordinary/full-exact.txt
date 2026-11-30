@@ -1,0 +1,20 @@
+star 1031 279 316 exact reduced degree-13 kernel gate, degree-9 pure gate, all fourth resultants 13 [(4, 491), (4, 9), (5, 101)]
+arithmetic 1031 279 316 exact reduced degree-13 kernel gate, degree-9 pure gate, all fourth resultants 13 [(4, 740), (9, 339)]
+star 1129 203 238 exact reduced degree-13 kernel gate, degree-9 pure gate, all fourth resultants 13 [(2, 1036), (11, 85)]
+arithmetic 1129 203 238 exact reduced degree-13 kernel gate, degree-9 pure gate, all fourth resultants 13 [(1, 758), (1, 862), (1, 1078), (2, 516), (8, 302)]
+packed arithmeticFactoredQuintic1031 968a9266e981f629e85f418c2363075471efb8624d2bc1b7ee03234e3a794d27
+packed arithmeticFactoredQuintic1129 92e23e54b49ee3535493a7b381f644a388bcc64443be6fa81529a7f74148c320
+packed arithmeticFourthRepeat1031 a39e3c2224c4c248a9607837b9cf792d0191f31b18fa68117f8925432a2d402e
+packed arithmeticFourthRepeat1129 dbd4780fcead614eac5f3459bf63f25cc13d4155ef003552e3557e4df6201ee1
+packed arithmeticLowerReverse1031 7ca8b6393ef6675320b13e440b207ab5fee2e40c540e28e0ae08c527bdb9d5e3
+packed arithmeticLowerReverse1129 63e213d077cc34cdd4d5e93617c16a8e948cf1435a25333fd5fac2ce3a6906c2
+packed arithmeticOrdinalQuartic1031 be44de664d136247d0cf55753b33588d0e32bceffeb1df22103680a792d043ad
+packed arithmeticOrdinalQuartic1129 0e611a875debcd5ded3e65b1e4896c8d2efbc394a3bcacf039aab11fd08bb90a
+packed starFactoredQuintic1031 54b06f27cab8f736c472d564f8256f6ca1ea7aadb3ceb8562217ac703cf7b3e4
+packed starFactoredQuintic1129 b740bcd91317b1d5eef69c928b2adbee27029335d248867ab4091ef552dfe68d
+packed starFourthRepeat1031 ffcc95ced11a0a7d5a6152a235664fff1941af748184c3118cce9849ea7e1c35
+packed starFourthRepeat1129 ebd051f9eb9e233b802e54df6656ef1b6e72e8abaca1b7e133279345c14980ca
+packed starLowerReverse1031 1544a26d2b98e1152f8157ed09b5ccb2ce192f7fc2883b9476de9ff76e8a9580
+packed starLowerReverse1129 c8d603d6ee89007c15e637a02f4dda43c282daf496c539a60fec31d15b0cb199
+packed starOrdinalQuartic1031 f69cbf4983903228a0bebcfcd19c0571492684a84df3e4c79324309af27463cf
+packed starOrdinalQuartic1129 2a9c93507ebe96310675120206abeaceb9d1f78ee87bf6fd0a17af3b723e5d2c

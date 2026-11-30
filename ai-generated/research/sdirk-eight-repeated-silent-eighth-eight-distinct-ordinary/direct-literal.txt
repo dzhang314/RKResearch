@@ -1,0 +1,16 @@
+independent two complete terminal arrays, true fourth and five-peg raw cofactor ranks star 5023 849 3020 26
+actual fourth coincides with eighth, complete fifths, projective last relation 5023 849 3020 star 6 [(1, 1, 93), (1, 1, 254), (2, 1, 3583), (2, 1, 2728)]
+independent two complete terminal arrays, true fourth and five-peg raw cofactor ranks star 5023 4174 3020 26
+actual fourth coincides with eighth, complete fifths, projective last relation 5023 4174 3020 star 6 [(1, 1, 93), (1, 1, 254), (2, 1, 3583), (2, 1, 2728)]
+independent two complete terminal arrays, true fourth and five-peg raw cofactor ranks arithmetic 5023 849 3020 26
+actual fourth coincides with eighth, complete fifths, projective last relation 5023 849 3020 arithmetic 6 [(3, 2, 1058)]
+independent two complete terminal arrays, true fourth and five-peg raw cofactor ranks arithmetic 5023 4174 3020 26
+actual fourth coincides with eighth, complete fifths, projective last relation 5023 4174 3020 arithmetic 6 [(1, 1, 1552), (1, 1, 1772), (2, 1, 5014), (2, 1, 1998)]
+independent two complete terminal arrays, true fourth and five-peg raw cofactor ranks star 65521 181 34073 26
+actual fourth coincides with eighth, complete fifths, projective last relation 65521 181 34073 star 6 [(3, 1, 37152), (3, 1, 8148)]
+independent two complete terminal arrays, true fourth and five-peg raw cofactor ranks star 65521 65340 34073 26
+actual fourth coincides with eighth, complete fifths, projective last relation 65521 65340 34073 star 6 [(3, 1, 8148), (3, 1, 37152)]
+independent two complete terminal arrays, true fourth and five-peg raw cofactor ranks arithmetic 65521 181 34073 26
+actual fourth coincides with eighth, complete fifths, projective last relation 65521 181 34073 arithmetic 6 [(1, 1, 33227), (1, 1, 50132), (1, 1, 11739), (1, 1, 335), (1, 1, 10955), (1, 1, 5249)]
+independent two complete terminal arrays, true fourth and five-peg raw cofactor ranks arithmetic 65521 65340 34073 26
+actual fourth coincides with eighth, complete fifths, projective last relation 65521 65340 34073 arithmetic 6 [(3, 2, 50994)]

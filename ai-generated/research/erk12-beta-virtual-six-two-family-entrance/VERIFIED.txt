@@ -1,0 +1,9 @@
+raw 7,8,10 stage rank pairs for k=4,5,6,7: [[(6, 6), (7, 9), (7, 11), (7, 13)], [(6, 6), (7, 9), (8, 12), (8, 14)], [(6, 6), (8, 9), (9, 12), (10, 15)]]
+actual remaining polynomial alias: X**4 - 2*X**3 + 6*X**2/5 - X/5 ; primitive: X**2*(X - 1)**2*(2*X - 1)/10
+Exact virtual-mesh midpoint x: 1/2 , nonzero actual tap to clone: 1 , first grade-six primitive defect: -1/1152
+Actual independent size-six primitive minors: ((), (), (), (), ()) ((((), (), ()),),) -5/41472
+Strict two-family physical stages: 14 ; actual/augmented V6 ranks at widths 11,12,13: [(10, 12), (11, 12), (12, 12)]
+True through-six incoming reads at w=4/5; literal x,y,z taps: 464/3125 31744/50625 1552/2835
+Literal SHA-256: 5c6999b30d0e26896e0a4f298690131b0c23424e6930c003809d4633986df238
+Independent 85-shape strict replay; 37 B6 tests, 17 L5 tests, actual first grade-seven family differences and all three donor ranks.
+Literal SHA-256: 5c6999b30d0e26896e0a4f298690131b0c23424e6930c003809d4633986df238

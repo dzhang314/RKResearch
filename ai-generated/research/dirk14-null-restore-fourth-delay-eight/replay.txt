@@ -1,0 +1,6 @@
+strict true scalar/eighth brackets at a≈ 2.174724106090964
+old scale, normalized late scale, selected physical eighth: 0.1935977649358226 0.6395349283827622 0.2848141822931
+old extension z, true eighth height, true eighth diagonal: 1.547680946964039 -0.006366 -0.1692
+13 live scalar masses, gap > .02, degree through 13; 72 actual late low reads
+moving old bank: live pivots, 200 rooted enclosures, projected and shallow ranks
+same scalar order-15 quadrature error: 5.33821953318867e-9

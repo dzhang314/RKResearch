@@ -1,0 +1,4 @@
+eighth branch exact IVT: guarded scale bracket [0.627702745066007074470 +/- 4.76e-22] and site [0.0647408697671 +/- 5.29e-14]
+uniform live scalar masses, fill roots, actual self surplus and restore pivots
+72 literal scalar and marked reads through eight physical rows
+strict scalar order-fifteen witness on this same branch [1.880426e-7 +/- 4.59e-14]

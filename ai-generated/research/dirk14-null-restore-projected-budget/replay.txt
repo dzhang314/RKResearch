@@ -1,0 +1,4 @@
+unique monic projected scalar relation, exact compatibility, and strict final-slot discrepancy
+first high row: proportionality forces V1=0 and either zero self or the fixed affine clock/height
+moving old causal eighth and second derivative membership share one exact quadratic
+the old Jacobi scale is simple and genuinely moves with the old null clock

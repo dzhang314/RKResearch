@@ -1,0 +1,3 @@
+both conventional old primitive feet factor through the monic shifted (1,1) Jacobi polynomial
+five/six/seven contacts: positive Gram, exact monic densities, and zero/one/three higher Jacobi tests
+all fifteen distinct interior Jacobi pairs are simultaneously exact old-orientation zeros

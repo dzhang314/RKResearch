@@ -1,0 +1,2 @@
+direct quartic residuals and joint derivative checked exactly
+63 literal low reads in chronology 0,1,1/2,1/5,7/11,v,1

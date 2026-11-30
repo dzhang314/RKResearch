@@ -1,0 +1,14 @@
+scaled three-singleton ratios and both independent fourth-amplitude primitive terms
+true scalar pairing yields at most two zero-self ninth clock candidates
+exact monic signed moment tests admit a cubic scale selector and quadratic remainders
+live actual lower 6x6 determinant: [4.78883001486e-20 +/- 8.72e-34]
+regular ninth tangent wrt actual r,u: [-0.349233532651 +/- 4.49e-13] [-11.7327089084 +/- 6.91e-12] [0.0153139290862 +/- 3.65e-14] [-20.4991197176 +/- 2.86e-11]
+live regular ninth tangent determinant: [7.33865386741 +/- 4.21e-12]
+certified anchor still has two unpaid residuals: [-0.059130521 +/- 1.03e-11] [-0.038052241 +/- 2.78e-10]
+concrete moving head from explicit (k,L)=(2/5,15/8); r: [0.500310044582 +/- 4.88e-13]
+eighth height, forced regular ninth, strict scale resultant: [-0.00651570892421 +/- 2.58e-16] [1.19444096286 +/- 4.52e-13] [3.8452233376e+29 +/- 3.12e+18]
+eighth height, forced regular ninth, strict scale resultant: [-0.00703172110729 +/- 1.31e-15] [1.06459600019 +/- 3.04e-12] [4.7393072937e+29 +/- 1.39e+18]
+strict outward contraction for the actual lower plus clock and scalar-pair pole equations
+all 13 scalar sites separated by .055, live masses, actual 72 low reads
+regular forced vs cofactor ninth height: [-0.0033632449297899 +/- 4.54e-17] [-0.087062588185384 +/- 2.84e-16]
+strict nonzero true cofactor residual: [-5.6984254344185e-11 +/- 3.65e-27]

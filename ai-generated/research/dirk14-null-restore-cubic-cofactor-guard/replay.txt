@@ -1,0 +1,3 @@
+normalized true cubic C coefficient: [0.12020518740715283 +/- 3.57e-18]
+affine scalar-cofactor slope beta throughout the certified eighth box: [-3.888997175358931e-7 +/- 5.82e-23]
+nonzero physical quartic D5 numerator coefficient: [-4.555446778645717e-9 +/- 6.87e-25]

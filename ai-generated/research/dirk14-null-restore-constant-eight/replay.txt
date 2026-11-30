@@ -1,0 +1,6 @@
+outer physical-head sign bracket: [2.758785948129684837 +/- 1.33e-19]
+uniform simple constant-cofactor scale branch: [0.617176355943832 +/- 3.08e-16]
+four uniform simple filler sites: [0.06662065751 +/- 1.12e-12] [0.23401385547 +/- 1.49e-12] [0.40579760885 +/- 5.98e-12] [0.88714741163 +/- 1.70e-12]
+all signed masses, constant numerator, actual eighth surplus and later restore pivots live
+72 actual scalar/marked reads, exact eighth via nested IVT
+strict order-fifteen scalar comparison: [2.25880e-7 +/- 9.33e-13]

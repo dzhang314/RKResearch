@@ -1,0 +1,2 @@
+five independent signed-moment tests; exact live base Gram determinant
+changing the nonflat pair split preserves the scalar cofactor and every retained marked ratio

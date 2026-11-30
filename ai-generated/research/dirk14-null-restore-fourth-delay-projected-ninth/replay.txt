@@ -1,0 +1,3 @@
+physical site 0.062130742 : 1.11800e-5 -6.18024e-6 -7.55785e-6 ; all strict
+physical site 0.22067832 : -0.000176526 0.000167136 0.000186406 ; all strict
+physical site 0.93827378 : -0.00934764 0.00126584 0.00255687 ; all strict

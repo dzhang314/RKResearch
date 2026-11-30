@@ -1,0 +1,6 @@
+the two physical eighth gates share one exact quadratic; the old-ninth pivot vanishes
+quadratic embedding 0 : 72 literal reads, 200 rooted profiles, ranks 2/3/5, Z7=4 and shallow Z8=6
+two derivative modes in the projected Z7, with a live extra unprojected mode at the restore clock
+quadratic embedding 1 : 72 literal reads, 200 rooted profiles, ranks 2/3/5, Z7=4 and shallow Z8=6
+two derivative modes in the projected Z7, with a live extra unprojected mode at the restore clock
+rational old scale 1/3: live projected Jacobi orientation and nonzero primitive foot

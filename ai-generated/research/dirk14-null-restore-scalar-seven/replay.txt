@@ -1,0 +1,8 @@
+63 inherited literal low comparisons on the attached seven physical reverse rows
+four strict real filler brackets; thirteen distinct signed live masses, cofactor matches, exact scalar degree thirteen
+normalized order-fifteen scalar witness [2.49083198469900e-7 +/- 1.54e-22]
+true eighth cleared determinant at unused label 6 [4.06042828195e-5 +/- 3.85e-17]
+true eighth cleared determinant at unused label 7 [0.00800595239684 +/- 1.55e-15]
+true eighth cleared determinant at unused label 8 [0.0213767256829 +/- 4.31e-16]
+true eighth cleared determinant at unused label 9 [0.00687530893613 +/- 1.89e-15]
+true eighth cleared determinant at unused label 10 [0.0186556711627 +/- 1.26e-14]

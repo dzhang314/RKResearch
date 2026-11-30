@@ -1,0 +1,193 @@
+original quadratic/quintic and paid cubic arithmetic laws, g=0 finite and infinity determinant cuts
+original finite arithmetic Gaussian placement sections 30119 4375 6676 True N 29 [(('failedG', ()), 29), (('fourth', 2), 29), (('full paid nodal resultant', 2, 2, 0), 58), (('gap', 1, 2, 3, 1), 29), ('no fourth or fifth mark', 58)]
+original finite arithmetic Gaussian placement sections 30119 4375 6676 True 9 12 [(('failedG', ()), 12), (('fourth', 2), 12), (('full paid nodal resultant', 2, 3, 0), 24), (('gap', 1, 1, 5, 1), 12), ('no fourth or fifth mark', 24)]
+original finite arithmetic Gaussian placement sections 30119 4375 6676 True 8 9 [(('failedG', ()), 9), (('fourth', 2), 9), (('full paid nodal resultant', 2, 3, 0), 18), (('gap', 1, 2, 1, 1), 9), ('no fourth or fifth mark', 18)]
+original finite arithmetic Gaussian placement sections 30119 4375 6676 False N 29 [(('failedG', ()), 29), (('fourth', 2), 29), (('full paid nodal resultant', 2, 2, 0), 58), (('gap', 1, 2, 3, 1), 29), ('no fourth or fifth mark', 58)]
+original finite arithmetic Gaussian placement sections 30119 4375 6676 False 9 12 [(('failedG', ()), 12), (('fourth', 2), 12), (('full paid nodal resultant', 2, 3, 0), 24), (('gap', 1, 1, 5, 1), 12), ('no fourth or fifth mark', 24)]
+original finite arithmetic Gaussian placement sections 30119 4375 6676 False 8 9 [(('failedG', ()), 9), (('fourth', 2), 9), (('full paid nodal resultant', 2, 3, 0), 18), (('gap', 1, 2, 1, 1), 9), ('no fourth or fifth mark', 18)]
+original finite arithmetic Gaussian placement sections 30119 4375 7520 True N 29 [(('failedG', ()), 29), (('fourth', 2), 29), (('full paid nodal resultant', 2, 2, 0), 58), (('gap', 1, 2, 3, 1), 29), ('no fourth or fifth mark', 58)]
+original finite arithmetic Gaussian placement sections 30119 4375 7520 True 9 12 [(('failedG', ()), 12), (('fourth', 2), 12), (('full paid nodal resultant', 2, 3, 0), 24), (('gap', 1, 1, 5, 1), 12), ('no fourth or fifth mark', 24)]
+original finite arithmetic Gaussian placement sections 30119 4375 7520 True 8 9 [(('failedG', ()), 9), (('fourth', 2), 9), (('full paid nodal resultant', 2, 3, 0), 18), (('gap', 1, 2, 1, 1), 9), ('no fourth or fifth mark', 18)]
+original finite arithmetic Gaussian placement sections 30119 4375 7520 False N 29 [(('failedG', ()), 29), (('fourth', 2), 29), (('full paid nodal resultant', 2, 2, 0), 58), (('gap', 1, 2, 3, 1), 29), ('no fourth or fifth mark', 58)]
+original finite arithmetic Gaussian placement sections 30119 4375 7520 False 9 12 [(('failedG', ()), 12), (('fourth', 2), 12), (('full paid nodal resultant', 2, 3, 0), 24), (('gap', 1, 1, 5, 1), 12), ('no fourth or fifth mark', 24)]
+original finite arithmetic Gaussian placement sections 30119 4375 7520 False 8 9 [(('failedG', ()), 9), (('fourth', 2), 9), (('full paid nodal resultant', 2, 3, 0), 18), (('gap', 1, 2, 1, 1), 9), ('no fourth or fifth mark', 18)]
+original finite arithmetic Gaussian placement sections 30119 4375 22600 True N 29 [(('failedG', ()), 29), (('fourth', 2), 29), (('full paid nodal resultant', 2, 2, 0), 58), (('gap', 1, 2, 3, 1), 29), ('no fourth or fifth mark', 58)]
+original finite arithmetic Gaussian placement sections 30119 4375 22600 True 9 12 [(('failedG', ()), 12), (('fourth', 2), 12), (('full paid nodal resultant', 2, 3, 0), 24), (('gap', 1, 1, 5, 1), 12), ('no fourth or fifth mark', 24)]
+original finite arithmetic Gaussian placement sections 30119 4375 22600 True 8 9 [(('failedG', ()), 9), (('fourth', 2), 9), (('full paid nodal resultant', 2, 3, 0), 18), (('gap', 1, 2, 1, 1), 9), ('no fourth or fifth mark', 18)]
+original finite arithmetic Gaussian placement sections 30119 4375 22600 False N 29 [(('failedG', ()), 29), (('fourth', 2), 29), (('full paid nodal resultant', 2, 2, 0), 58), (('gap', 1, 2, 3, 1), 29), ('no fourth or fifth mark', 58)]
+original finite arithmetic Gaussian placement sections 30119 4375 22600 False 9 12 [(('failedG', ()), 12), (('fourth', 2), 12), (('full paid nodal resultant', 2, 3, 0), 24), (('gap', 1, 1, 5, 1), 12), ('no fourth or fifth mark', 24)]
+original finite arithmetic Gaussian placement sections 30119 4375 22600 False 8 9 [(('failedG', ()), 9), (('fourth', 2), 9), (('full paid nodal resultant', 2, 3, 0), 18), (('gap', 1, 2, 1, 1), 9), ('no fourth or fifth mark', 18)]
+original finite arithmetic Gaussian placement sections 30119 4375 23444 True N 29 [(('failedG', ()), 29), (('fourth', 2), 29), (('full paid nodal resultant', 2, 2, 0), 58), (('gap', 1, 2, 3, 1), 29), ('no fourth or fifth mark', 58)]
+original finite arithmetic Gaussian placement sections 30119 4375 23444 True 9 12 [(('failedG', ()), 12), (('fourth', 2), 12), (('full paid nodal resultant', 2, 3, 0), 24), (('gap', 1, 1, 5, 1), 12), ('no fourth or fifth mark', 24)]
+original finite arithmetic Gaussian placement sections 30119 4375 23444 True 8 9 [(('failedG', ()), 9), (('fourth', 2), 9), (('full paid nodal resultant', 2, 3, 0), 18), (('gap', 1, 2, 1, 1), 9), ('no fourth or fifth mark', 18)]
+original finite arithmetic Gaussian placement sections 30119 4375 23444 False N 29 [(('failedG', ()), 29), (('fourth', 2), 29), (('full paid nodal resultant', 2, 2, 0), 58), (('gap', 1, 2, 3, 1), 29), ('no fourth or fifth mark', 58)]
+original finite arithmetic Gaussian placement sections 30119 4375 23444 False 9 12 [(('failedG', ()), 12), (('fourth', 2), 12), (('full paid nodal resultant', 2, 3, 0), 24), (('gap', 1, 1, 5, 1), 12), ('no fourth or fifth mark', 24)]
+original finite arithmetic Gaussian placement sections 30119 4375 23444 False 8 9 [(('failedG', ()), 9), (('fourth', 2), 9), (('full paid nodal resultant', 2, 3, 0), 18), (('gap', 1, 2, 1, 1), 9), ('no fourth or fifth mark', 18)]
+original finite arithmetic Gaussian placement sections 30119 25744 6676 True N 29 [(('failedG', ()), 29), (('fourth', 2), 29), (('full paid nodal resultant', 2, 2, 0), 58), (('gap', 1, 2, 3, 1), 29), ('no fourth or fifth mark', 58)]
+original finite arithmetic Gaussian placement sections 30119 25744 6676 True 9 12 [(('failedG', ()), 12), (('fourth', 2), 12), (('full paid nodal resultant', 2, 3, 0), 24), (('gap', 1, 1, 5, 1), 12), ('no fourth or fifth mark', 24)]
+original finite arithmetic Gaussian placement sections 30119 25744 6676 True 8 9 [(('failedG', ()), 9), (('fourth', 2), 9), (('full paid nodal resultant', 2, 3, 0), 18), (('gap', 1, 2, 1, 1), 9), ('no fourth or fifth mark', 18)]
+original finite arithmetic Gaussian placement sections 30119 25744 6676 False N 29 [(('failedG', ()), 29), (('fourth', 2), 29), (('full paid nodal resultant', 2, 2, 0), 58), (('gap', 1, 2, 3, 1), 29), ('no fourth or fifth mark', 58)]
+original finite arithmetic Gaussian placement sections 30119 25744 6676 False 9 12 [(('failedG', ()), 12), (('fourth', 2), 12), (('full paid nodal resultant', 2, 3, 0), 24), (('gap', 1, 1, 5, 1), 12), ('no fourth or fifth mark', 24)]
+original finite arithmetic Gaussian placement sections 30119 25744 6676 False 8 9 [(('failedG', ()), 9), (('fourth', 2), 9), (('full paid nodal resultant', 2, 3, 0), 18), (('gap', 1, 2, 1, 1), 9), ('no fourth or fifth mark', 18)]
+original finite arithmetic Gaussian placement sections 30119 25744 7520 True N 29 [(('failedG', ()), 29), (('fourth', 2), 29), (('full paid nodal resultant', 2, 2, 0), 58), (('gap', 1, 2, 3, 1), 29), ('no fourth or fifth mark', 58)]
+original finite arithmetic Gaussian placement sections 30119 25744 7520 True 9 12 [(('failedG', ()), 12), (('fourth', 2), 12), (('full paid nodal resultant', 2, 3, 0), 24), (('gap', 1, 1, 5, 1), 12), ('no fourth or fifth mark', 24)]
+original finite arithmetic Gaussian placement sections 30119 25744 7520 True 8 9 [(('failedG', ()), 9), (('fourth', 2), 9), (('full paid nodal resultant', 2, 3, 0), 18), (('gap', 1, 2, 1, 1), 9), ('no fourth or fifth mark', 18)]
+original finite arithmetic Gaussian placement sections 30119 25744 7520 False N 29 [(('failedG', ()), 29), (('fourth', 2), 29), (('full paid nodal resultant', 2, 2, 0), 58), (('gap', 1, 2, 3, 1), 29), ('no fourth or fifth mark', 58)]
+original finite arithmetic Gaussian placement sections 30119 25744 7520 False 9 12 [(('failedG', ()), 12), (('fourth', 2), 12), (('full paid nodal resultant', 2, 3, 0), 24), (('gap', 1, 1, 5, 1), 12), ('no fourth or fifth mark', 24)]
+original finite arithmetic Gaussian placement sections 30119 25744 7520 False 8 9 [(('failedG', ()), 9), (('fourth', 2), 9), (('full paid nodal resultant', 2, 3, 0), 18), (('gap', 1, 2, 1, 1), 9), ('no fourth or fifth mark', 18)]
+original finite arithmetic Gaussian placement sections 30119 25744 22600 True N 29 [(('failedG', ()), 29), (('fourth', 2), 29), (('full paid nodal resultant', 2, 2, 0), 58), (('gap', 1, 2, 3, 1), 29), ('no fourth or fifth mark', 58)]
+original finite arithmetic Gaussian placement sections 30119 25744 22600 True 9 12 [(('failedG', ()), 12), (('fourth', 2), 12), (('full paid nodal resultant', 2, 3, 0), 24), (('gap', 1, 1, 5, 1), 12), ('no fourth or fifth mark', 24)]
+original finite arithmetic Gaussian placement sections 30119 25744 22600 True 8 9 [(('failedG', ()), 9), (('fourth', 2), 9), (('full paid nodal resultant', 2, 3, 0), 18), (('gap', 1, 2, 1, 1), 9), ('no fourth or fifth mark', 18)]
+original finite arithmetic Gaussian placement sections 30119 25744 22600 False N 29 [(('failedG', ()), 29), (('fourth', 2), 29), (('full paid nodal resultant', 2, 2, 0), 58), (('gap', 1, 2, 3, 1), 29), ('no fourth or fifth mark', 58)]
+original finite arithmetic Gaussian placement sections 30119 25744 22600 False 9 12 [(('failedG', ()), 12), (('fourth', 2), 12), (('full paid nodal resultant', 2, 3, 0), 24), (('gap', 1, 1, 5, 1), 12), ('no fourth or fifth mark', 24)]
+original finite arithmetic Gaussian placement sections 30119 25744 22600 False 8 9 [(('failedG', ()), 9), (('fourth', 2), 9), (('full paid nodal resultant', 2, 3, 0), 18), (('gap', 1, 2, 1, 1), 9), ('no fourth or fifth mark', 18)]
+original finite arithmetic Gaussian placement sections 30119 25744 23444 True N 29 [(('failedG', ()), 29), (('fourth', 2), 29), (('full paid nodal resultant', 2, 2, 0), 58), (('gap', 1, 2, 3, 1), 29), ('no fourth or fifth mark', 58)]
+original finite arithmetic Gaussian placement sections 30119 25744 23444 True 9 12 [(('failedG', ()), 12), (('fourth', 2), 12), (('full paid nodal resultant', 2, 3, 0), 24), (('gap', 1, 1, 5, 1), 12), ('no fourth or fifth mark', 24)]
+original finite arithmetic Gaussian placement sections 30119 25744 23444 True 8 9 [(('failedG', ()), 9), (('fourth', 2), 9), (('full paid nodal resultant', 2, 3, 0), 18), (('gap', 1, 2, 1, 1), 9), ('no fourth or fifth mark', 18)]
+original finite arithmetic Gaussian placement sections 30119 25744 23444 False N 29 [(('failedG', ()), 29), (('fourth', 2), 29), (('full paid nodal resultant', 2, 2, 0), 58), (('gap', 1, 2, 3, 1), 29), ('no fourth or fifth mark', 58)]
+original finite arithmetic Gaussian placement sections 30119 25744 23444 False 9 12 [(('failedG', ()), 12), (('fourth', 2), 12), (('full paid nodal resultant', 2, 3, 0), 24), (('gap', 1, 1, 5, 1), 12), ('no fourth or fifth mark', 24)]
+original finite arithmetic Gaussian placement sections 30119 25744 23444 False 8 9 [(('failedG', ()), 9), (('fourth', 2), 9), (('full paid nodal resultant', 2, 3, 0), 18), (('gap', 1, 2, 1, 1), 9), ('no fourth or fifth mark', 18)]
+original finite arithmetic Gaussian placement sections 30137 8208 2509 True N 29 [(('failedG', ()), 29), (('fourth', 2), 29), (('full paid nodal resultant', 2, 2, 0), 58), (('gap', 1, 2, 3, 1), 29), ('no fourth or fifth mark', 58)]
+original finite arithmetic Gaussian placement sections 30137 8208 2509 True 9 12 [(('failedG', ()), 12), (('fourth', 2), 12), (('full paid nodal resultant', 2, 3, 0), 24), (('gap', 1, 1, 5, 1), 12), ('no fourth or fifth mark', 24)]
+original finite arithmetic Gaussian placement sections 30137 8208 2509 True 8 9 [(('failedG', ()), 9), (('fourth', 2), 9), (('full paid nodal resultant', 2, 3, 0), 18), (('gap', 1, 2, 1, 1), 9), ('no fourth or fifth mark', 18)]
+original finite arithmetic Gaussian placement sections 30137 8208 2509 False N 29 [(('failedG', ()), 29), (('fourth', 2), 29), (('full paid nodal resultant', 2, 2, 0), 58), (('gap', 1, 2, 3, 1), 29), ('no fourth or fifth mark', 58)]
+original finite arithmetic Gaussian placement sections 30137 8208 2509 False 9 12 [(('failedG', ()), 12), (('fourth', 2), 12), (('full paid nodal resultant', 2, 3, 0), 24), (('gap', 1, 1, 5, 1), 12), ('no fourth or fifth mark', 24)]
+original finite arithmetic Gaussian placement sections 30137 8208 2509 False 8 9 [(('failedG', ()), 9), (('fourth', 2), 9), (('full paid nodal resultant', 2, 3, 0), 18), (('gap', 1, 2, 1, 1), 9), ('no fourth or fifth mark', 18)]
+original finite arithmetic Gaussian placement sections 30137 8208 8088 True N 29 [(('failedG', ()), 29), (('fourth', 2), 29), (('full paid nodal resultant', 2, 2, 0), 58), (('gap', 1, 2, 3, 1), 29), ('no fourth or fifth mark', 58)]
+original finite arithmetic Gaussian placement sections 30137 8208 8088 True 9 12 [(('failedG', ()), 12), (('fourth', 2), 12), (('full paid nodal resultant', 2, 3, 0), 24), (('gap', 1, 1, 5, 1), 12), ('no fourth or fifth mark', 24)]
+original finite arithmetic Gaussian placement sections 30137 8208 8088 True 8 9 [(('failedG', ()), 9), (('fourth', 2), 9), (('full paid nodal resultant', 2, 3, 0), 18), (('gap', 1, 2, 1, 1), 9), ('no fourth or fifth mark', 18)]
+original finite arithmetic Gaussian placement sections 30137 8208 8088 False N 29 [(('failedG', ()), 29), (('fourth', 2), 29), (('full paid nodal resultant', 2, 2, 0), 58), (('gap', 1, 2, 3, 1), 29), ('no fourth or fifth mark', 58)]
+original finite arithmetic Gaussian placement sections 30137 8208 8088 False 9 12 [(('failedG', ()), 12), (('fourth', 2), 12), (('full paid nodal resultant', 2, 3, 0), 24), (('gap', 1, 1, 5, 1), 12), ('no fourth or fifth mark', 24)]
+original finite arithmetic Gaussian placement sections 30137 8208 8088 False 8 9 [(('failedG', ()), 9), (('fourth', 2), 9), (('full paid nodal resultant', 2, 3, 0), 18), (('gap', 1, 2, 1, 1), 9), ('no fourth or fifth mark', 18)]
+original finite arithmetic Gaussian placement sections 30137 8208 22050 True N 29 [(('failedG', ()), 29), (('fourth', 2), 29), (('full paid nodal resultant', 2, 2, 0), 58), (('gap', 1, 2, 3, 1), 29), ('no fourth or fifth mark', 58)]
+original finite arithmetic Gaussian placement sections 30137 8208 22050 True 9 12 [(('failedG', ()), 12), (('fourth', 2), 12), (('full paid nodal resultant', 2, 3, 0), 24), (('gap', 1, 1, 5, 1), 12), ('no fourth or fifth mark', 24)]
+original finite arithmetic Gaussian placement sections 30137 8208 22050 True 8 9 [(('failedG', ()), 9), (('fourth', 2), 9), (('full paid nodal resultant', 2, 3, 0), 18), (('gap', 1, 2, 1, 1), 9), ('no fourth or fifth mark', 18)]
+original finite arithmetic Gaussian placement sections 30137 8208 22050 False N 29 [(('failedG', ()), 29), (('fourth', 2), 29), (('full paid nodal resultant', 2, 2, 0), 58), (('gap', 1, 2, 3, 1), 29), ('no fourth or fifth mark', 58)]
+original finite arithmetic Gaussian placement sections 30137 8208 22050 False 9 12 [(('failedG', ()), 12), (('fourth', 2), 12), (('full paid nodal resultant', 2, 3, 0), 24), (('gap', 1, 1, 5, 1), 12), ('no fourth or fifth mark', 24)]
+original finite arithmetic Gaussian placement sections 30137 8208 22050 False 8 9 [(('failedG', ()), 9), (('fourth', 2), 9), (('full paid nodal resultant', 2, 3, 0), 18), (('gap', 1, 2, 1, 1), 9), ('no fourth or fifth mark', 18)]
+original finite arithmetic Gaussian placement sections 30137 8208 27629 True N 29 [(('failedG', ()), 29), (('fourth', 2), 29), (('full paid nodal resultant', 2, 2, 0), 58), (('gap', 1, 2, 3, 1), 29), ('no fourth or fifth mark', 58)]
+original finite arithmetic Gaussian placement sections 30137 8208 27629 True 9 12 [(('failedG', ()), 12), (('fourth', 2), 12), (('full paid nodal resultant', 2, 3, 0), 24), (('gap', 1, 1, 5, 1), 12), ('no fourth or fifth mark', 24)]
+original finite arithmetic Gaussian placement sections 30137 8208 27629 True 8 9 [(('failedG', ()), 9), (('fourth', 2), 9), (('full paid nodal resultant', 2, 3, 0), 18), (('gap', 1, 2, 1, 1), 9), ('no fourth or fifth mark', 18)]
+original finite arithmetic Gaussian placement sections 30137 8208 27629 False N 29 [(('failedG', ()), 29), (('fourth', 2), 29), (('full paid nodal resultant', 2, 2, 0), 58), (('gap', 1, 2, 3, 1), 29), ('no fourth or fifth mark', 58)]
+original finite arithmetic Gaussian placement sections 30137 8208 27629 False 9 12 [(('failedG', ()), 12), (('fourth', 2), 12), (('full paid nodal resultant', 2, 3, 0), 24), (('gap', 1, 1, 5, 1), 12), ('no fourth or fifth mark', 24)]
+original finite arithmetic Gaussian placement sections 30137 8208 27629 False 8 9 [(('failedG', ()), 9), (('fourth', 2), 9), (('full paid nodal resultant', 2, 3, 0), 18), (('gap', 1, 2, 1, 1), 9), ('no fourth or fifth mark', 18)]
+original finite arithmetic Gaussian placement sections 30137 21929 2509 True N 29 [(('failedG', ()), 29), (('fourth', 2), 29), (('full paid nodal resultant', 2, 2, 0), 58), (('gap', 1, 2, 3, 1), 29), ('no fourth or fifth mark', 58)]
+original finite arithmetic Gaussian placement sections 30137 21929 2509 True 9 12 [(('failedG', ()), 12), (('fourth', 2), 12), (('full paid nodal resultant', 2, 3, 0), 24), (('gap', 1, 1, 5, 1), 12), ('no fourth or fifth mark', 24)]
+original finite arithmetic Gaussian placement sections 30137 21929 2509 True 8 9 [(('failedG', ()), 9), (('fourth', 2), 9), (('full paid nodal resultant', 2, 3, 0), 18), (('gap', 1, 2, 1, 1), 9), ('no fourth or fifth mark', 18)]
+original finite arithmetic Gaussian placement sections 30137 21929 2509 False N 29 [(('failedG', ()), 29), (('fourth', 2), 29), (('full paid nodal resultant', 2, 2, 0), 58), (('gap', 1, 2, 3, 1), 29), ('no fourth or fifth mark', 58)]
+original finite arithmetic Gaussian placement sections 30137 21929 2509 False 9 12 [(('failedG', ()), 12), (('fourth', 2), 12), (('full paid nodal resultant', 2, 3, 0), 24), (('gap', 1, 1, 5, 1), 12), ('no fourth or fifth mark', 24)]
+original finite arithmetic Gaussian placement sections 30137 21929 2509 False 8 9 [(('failedG', ()), 9), (('fourth', 2), 9), (('full paid nodal resultant', 2, 3, 0), 18), (('gap', 1, 2, 1, 1), 9), ('no fourth or fifth mark', 18)]
+original finite arithmetic Gaussian placement sections 30137 21929 8088 True N 29 [(('failedG', ()), 29), (('fourth', 2), 29), (('full paid nodal resultant', 2, 2, 0), 58), (('gap', 1, 2, 3, 1), 29), ('no fourth or fifth mark', 58)]
+original finite arithmetic Gaussian placement sections 30137 21929 8088 True 9 12 [(('failedG', ()), 12), (('fourth', 2), 12), (('full paid nodal resultant', 2, 3, 0), 24), (('gap', 1, 1, 5, 1), 12), ('no fourth or fifth mark', 24)]
+original finite arithmetic Gaussian placement sections 30137 21929 8088 True 8 9 [(('failedG', ()), 9), (('fourth', 2), 9), (('full paid nodal resultant', 2, 3, 0), 18), (('gap', 1, 2, 1, 1), 9), ('no fourth or fifth mark', 18)]
+original finite arithmetic Gaussian placement sections 30137 21929 8088 False N 29 [(('failedG', ()), 29), (('fourth', 2), 29), (('full paid nodal resultant', 2, 2, 0), 58), (('gap', 1, 2, 3, 1), 29), ('no fourth or fifth mark', 58)]
+original finite arithmetic Gaussian placement sections 30137 21929 8088 False 9 12 [(('failedG', ()), 12), (('fourth', 2), 12), (('full paid nodal resultant', 2, 3, 0), 24), (('gap', 1, 1, 5, 1), 12), ('no fourth or fifth mark', 24)]
+original finite arithmetic Gaussian placement sections 30137 21929 8088 False 8 9 [(('failedG', ()), 9), (('fourth', 2), 9), (('full paid nodal resultant', 2, 3, 0), 18), (('gap', 1, 2, 1, 1), 9), ('no fourth or fifth mark', 18)]
+original finite arithmetic Gaussian placement sections 30137 21929 22050 True N 29 [(('failedG', ()), 29), (('fourth', 2), 29), (('full paid nodal resultant', 2, 2, 0), 58), (('gap', 1, 2, 3, 1), 29), ('no fourth or fifth mark', 58)]
+original finite arithmetic Gaussian placement sections 30137 21929 22050 True 9 12 [(('failedG', ()), 12), (('fourth', 2), 12), (('full paid nodal resultant', 2, 3, 0), 24), (('gap', 1, 1, 5, 1), 12), ('no fourth or fifth mark', 24)]
+original finite arithmetic Gaussian placement sections 30137 21929 22050 True 8 9 [(('failedG', ()), 9), (('fourth', 2), 9), (('full paid nodal resultant', 2, 3, 0), 18), (('gap', 1, 2, 1, 1), 9), ('no fourth or fifth mark', 18)]
+original finite arithmetic Gaussian placement sections 30137 21929 22050 False N 29 [(('failedG', ()), 29), (('fourth', 2), 29), (('full paid nodal resultant', 2, 2, 0), 58), (('gap', 1, 2, 3, 1), 29), ('no fourth or fifth mark', 58)]
+original finite arithmetic Gaussian placement sections 30137 21929 22050 False 9 12 [(('failedG', ()), 12), (('fourth', 2), 12), (('full paid nodal resultant', 2, 3, 0), 24), (('gap', 1, 1, 5, 1), 12), ('no fourth or fifth mark', 24)]
+original finite arithmetic Gaussian placement sections 30137 21929 22050 False 8 9 [(('failedG', ()), 9), (('fourth', 2), 9), (('full paid nodal resultant', 2, 3, 0), 18), (('gap', 1, 2, 1, 1), 9), ('no fourth or fifth mark', 18)]
+original finite arithmetic Gaussian placement sections 30137 21929 27629 True N 29 [(('failedG', ()), 29), (('fourth', 2), 29), (('full paid nodal resultant', 2, 2, 0), 58), (('gap', 1, 2, 3, 1), 29), ('no fourth or fifth mark', 58)]
+original finite arithmetic Gaussian placement sections 30137 21929 27629 True 9 12 [(('failedG', ()), 12), (('fourth', 2), 12), (('full paid nodal resultant', 2, 3, 0), 24), (('gap', 1, 1, 5, 1), 12), ('no fourth or fifth mark', 24)]
+original finite arithmetic Gaussian placement sections 30137 21929 27629 True 8 9 [(('failedG', ()), 9), (('fourth', 2), 9), (('full paid nodal resultant', 2, 3, 0), 18), (('gap', 1, 2, 1, 1), 9), ('no fourth or fifth mark', 18)]
+original finite arithmetic Gaussian placement sections 30137 21929 27629 False N 29 [(('failedG', ()), 29), (('fourth', 2), 29), (('full paid nodal resultant', 2, 2, 0), 58), (('gap', 1, 2, 3, 1), 29), ('no fourth or fifth mark', 58)]
+original finite arithmetic Gaussian placement sections 30137 21929 27629 False 9 12 [(('failedG', ()), 12), (('fourth', 2), 12), (('full paid nodal resultant', 2, 3, 0), 24), (('gap', 1, 1, 5, 1), 12), ('no fourth or fifth mark', 24)]
+original finite arithmetic Gaussian placement sections 30137 21929 27629 False 8 9 [(('failedG', ()), 9), (('fourth', 2), 9), (('full paid nodal resultant', 2, 3, 0), 18), (('gap', 1, 2, 1, 1), 9), ('no fourth or fifth mark', 18)]
+nonterminal arithmetic-rear Gaussian norm receipt aContact8Mark22050V21929At30137 defc8f4eb99aeb69d2845576b8bf320dd658a5353713b1e486b1e7429076e269
+nonterminal arithmetic-rear Gaussian norm receipt aContact8Mark22050V8208At30137 52c020a60195265edfcd270a7ead231a5781e00e9905b0178afef4309c464b0f
+nonterminal arithmetic-rear Gaussian norm receipt aContact8Mark22600V25744At30119 42100d9869711b744164125a50d7a0db6c57cfd7ac3fc4ba9e91464cbb1cffba
+nonterminal arithmetic-rear Gaussian norm receipt aContact8Mark22600V4375At30119 e71dab7d5a7c0b83b8032c4f1469199c9f790ab428c17e8abe763de8c2a06f38
+nonterminal arithmetic-rear Gaussian norm receipt aContact8Mark23444V25744At30119 fbffba8fef4aa322fd0dc3385c78cde07c1a40b473ca8e40996ef5dac70f51ae
+nonterminal arithmetic-rear Gaussian norm receipt aContact8Mark23444V4375At30119 628e671a44c2c892f23d39a2ce8443681fece9a8c0ab19db9c94e61ddd5c1c5c
+nonterminal arithmetic-rear Gaussian norm receipt aContact8Mark2509V21929At30137 280d88236aa32e23a425aac6586a93b7e4d8fb197edd999c5c0b3512393756e8
+nonterminal arithmetic-rear Gaussian norm receipt aContact8Mark2509V8208At30137 4a6cc93fce0d72f1a4ca47459dafea7fd0801e38c671d638f2cf32017f7fff5f
+nonterminal arithmetic-rear Gaussian norm receipt aContact8Mark27629V21929At30137 0532d3c99973c5f187a0d485bc2414f4a7cf5c53e2ef30d6c8f807eef4b3801d
+nonterminal arithmetic-rear Gaussian norm receipt aContact8Mark27629V8208At30137 400e3bfdfd4ec66ac9ab5ce95d2873b5839ba2dda681b41ed5f117b6df57e6f7
+nonterminal arithmetic-rear Gaussian norm receipt aContact8Mark6676V25744At30119 5fe47cb87b705d35a322ee69a64e45b19e930cab0c2484e0ae9765fd1e474d0e
+nonterminal arithmetic-rear Gaussian norm receipt aContact8Mark6676V4375At30119 0e3288d8ac9280a1f9d12b7b339650c227d22a62f94ef4b1b8787f9324572b7f
+nonterminal arithmetic-rear Gaussian norm receipt aContact8Mark7520V25744At30119 1ea6afb8ef3f80ab478cfe4ac35279b3337ac10e47c0273cc4f7b50dc15938dd
+nonterminal arithmetic-rear Gaussian norm receipt aContact8Mark7520V4375At30119 9a7bca76fb7e48f618f51102b2506aa6874f65843461391bbdeb1748b9f6b590
+nonterminal arithmetic-rear Gaussian norm receipt aContact8Mark8088V21929At30137 0203e7c2bab184851faaa07a92b5b5889d9184135e1f8a0459a7c1c8a0f71094
+nonterminal arithmetic-rear Gaussian norm receipt aContact8Mark8088V8208At30137 66e65ea33af2f1d393999dfa7dc3944d92979ea8dae71b34d09097bb68896b1d
+nonterminal arithmetic-rear Gaussian norm receipt aContact9Mark22050V21929At30137 38d2012b492874ec24e31f5a248e9b9ca9d4891bd032898fedd3928ab850b3ae
+nonterminal arithmetic-rear Gaussian norm receipt aContact9Mark22050V8208At30137 bdec85ff6b7f92e845603a31e99f0609fb0aebc840a4d8f6b4bb32183642d805
+nonterminal arithmetic-rear Gaussian norm receipt aContact9Mark22600V25744At30119 dc3ad0eef7e98b431b590ace7e529430b211476bd567e1857bdcc0ae6168e4d3
+nonterminal arithmetic-rear Gaussian norm receipt aContact9Mark22600V4375At30119 265a48b5379f72e1ecb9db730bbe374550e908d265f739ad0218819294e72e95
+nonterminal arithmetic-rear Gaussian norm receipt aContact9Mark23444V25744At30119 81c8b9ea1123557b65dbca05a517783183f714fee48fef01d55dd4918cb5885e
+nonterminal arithmetic-rear Gaussian norm receipt aContact9Mark23444V4375At30119 28d9118b61e36a91c2bd83e95f3853daeda0149c262070cf4711f1618ad5ffab
+nonterminal arithmetic-rear Gaussian norm receipt aContact9Mark2509V21929At30137 189890e6bdde60826a6214378f615af98538a100c673ad69f34c233ef9969ff1
+nonterminal arithmetic-rear Gaussian norm receipt aContact9Mark2509V8208At30137 4bb82d76947360ab2caf7fbec25526faa3098f70d112b82316fd134048dd877e
+nonterminal arithmetic-rear Gaussian norm receipt aContact9Mark27629V21929At30137 e191b74b321a89503454dc6516e794d0a13a2c88b25ddd1196c4c730d3627b29
+nonterminal arithmetic-rear Gaussian norm receipt aContact9Mark27629V8208At30137 ada1b46161765cbe6b94bbe6cab36921707a76b23337de14ec90d4cb3d8f5e22
+nonterminal arithmetic-rear Gaussian norm receipt aContact9Mark6676V25744At30119 f987082e2091a48723c3024c387230a8d3672576b34cf32d3a8e05e672992ecd
+nonterminal arithmetic-rear Gaussian norm receipt aContact9Mark6676V4375At30119 ab76104d64d2a6b6c431de7b42efcceb151c9ef56bf56d093a54adf954b130ce
+nonterminal arithmetic-rear Gaussian norm receipt aContact9Mark7520V25744At30119 ffe907bccd1d6aff224f6b7455f88fff27826045fd614adb3043850b3a0a6d20
+nonterminal arithmetic-rear Gaussian norm receipt aContact9Mark7520V4375At30119 08dc57a56fb323212d1e5d08f01a10d53bb760fee53163e29103e13409aa6830
+nonterminal arithmetic-rear Gaussian norm receipt aContact9Mark8088V21929At30137 9ece793d736834028fffda73f9dbed58724aac690b5c6bf4b4a48625bdfd0e49
+nonterminal arithmetic-rear Gaussian norm receipt aContact9Mark8088V8208At30137 2341d844328a2d112442190c6197e2ceb28878a047327c19e87a413b93223d74
+nonterminal arithmetic-rear Gaussian norm receipt aContactNMark22050V21929At30137 6a1c4daa7f683f98c2ed0ea9d4e0bacff99821ad38ad464e7b66abcf24e710fc
+nonterminal arithmetic-rear Gaussian norm receipt aContactNMark22050V8208At30137 39d47b42bd41f65bda6b77618a1c071d4c1d11afb4cd40cf6511973a92d33074
+nonterminal arithmetic-rear Gaussian norm receipt aContactNMark22600V25744At30119 d65953c4ec96ef4810834a595527c6227b852ce7d95663a643f6fef6514353ae
+nonterminal arithmetic-rear Gaussian norm receipt aContactNMark22600V4375At30119 afa4fea78c18fe0650ddb02573a8fd3bc9489d15b61d92eeeb65c82e6c1fb562
+nonterminal arithmetic-rear Gaussian norm receipt aContactNMark23444V25744At30119 600b0b7ae08e43f414a0175e4fb91c392074e4390752a2103a8f32c7e3330219
+nonterminal arithmetic-rear Gaussian norm receipt aContactNMark23444V4375At30119 7f7abd54cab35e0d0a3154a1a754e8fb6a8aebb58e84d760e19b0d90bd81f9da
+nonterminal arithmetic-rear Gaussian norm receipt aContactNMark2509V21929At30137 cf9c40a51967cb3ae5bd6b9d4f8fe4420ae7c9420ec48bd5f389af9df8145875
+nonterminal arithmetic-rear Gaussian norm receipt aContactNMark2509V8208At30137 afb39a01a38cf6df2333b4e407db9e6a93eb59f56019fb6a6edac0204d627484
+nonterminal arithmetic-rear Gaussian norm receipt aContactNMark27629V21929At30137 441307a53e4201f79cd11ac9994236b2b71ad8783feb373b8b71f5565a9789cc
+nonterminal arithmetic-rear Gaussian norm receipt aContactNMark27629V8208At30137 a8bbd8a914c540646b833f69421ae7f9bde1d4b9c98b6afaada66269f0ff2088
+nonterminal arithmetic-rear Gaussian norm receipt aContactNMark6676V25744At30119 cef8d5baf9adcde4fd490cc76eae4ba7a6f8b0b51f4e5cee28d374cf001af27f
+nonterminal arithmetic-rear Gaussian norm receipt aContactNMark6676V4375At30119 f5426264391532a05f7e77093d866e41e4dd94a1edd53d57edc6da5c41db1744
+nonterminal arithmetic-rear Gaussian norm receipt aContactNMark7520V25744At30119 e4c4b93ff6f7561860ac53cc4ff312f00fc2240ae82afbf8c6a4b72a8806bbc6
+nonterminal arithmetic-rear Gaussian norm receipt aContactNMark7520V4375At30119 7f16322fa2c1447ad91a748f619d4b7b6ae13a534c4966d6d3bfdc33b0e959ce
+nonterminal arithmetic-rear Gaussian norm receipt aContactNMark8088V21929At30137 0f190fd09f95fe909dfb600ce9d9a7b7b4ea9034d1c50236b1b1268d67daece7
+nonterminal arithmetic-rear Gaussian norm receipt aContactNMark8088V8208At30137 ca420dba7abcfd537813eede653d7fe7e58b947c8a125076fc1cb88b9f0235b1
+nonterminal arithmetic-rear Gaussian norm receipt sContact8Mark22050V21929At30137 515468b1ec032cf465a59e93bab1e5c8fd9c27135df3cf694fa8edd839207a3d
+nonterminal arithmetic-rear Gaussian norm receipt sContact8Mark22050V8208At30137 515468b1ec032cf465a59e93bab1e5c8fd9c27135df3cf694fa8edd839207a3d
+nonterminal arithmetic-rear Gaussian norm receipt sContact8Mark22600V25744At30119 f5210b572d51f1ea5f27e4572bd6a93d83ea980bf611536869044fa0a556da9e
+nonterminal arithmetic-rear Gaussian norm receipt sContact8Mark22600V4375At30119 f5210b572d51f1ea5f27e4572bd6a93d83ea980bf611536869044fa0a556da9e
+nonterminal arithmetic-rear Gaussian norm receipt sContact8Mark23444V25744At30119 1124dc3d94c51feeb71c178772628811311fac396d89dd1a12176af8d1eceed2
+nonterminal arithmetic-rear Gaussian norm receipt sContact8Mark23444V4375At30119 1124dc3d94c51feeb71c178772628811311fac396d89dd1a12176af8d1eceed2
+nonterminal arithmetic-rear Gaussian norm receipt sContact8Mark2509V21929At30137 b5168626d3ec681e90254feaeac66d62c20de5ac43de03000ce73da6710ed863
+nonterminal arithmetic-rear Gaussian norm receipt sContact8Mark2509V8208At30137 b5168626d3ec681e90254feaeac66d62c20de5ac43de03000ce73da6710ed863
+nonterminal arithmetic-rear Gaussian norm receipt sContact8Mark27629V21929At30137 dc1568e9a4141c5b85777effe166ac6b0580d3b0e02ea5b7846335ed59afd0f3
+nonterminal arithmetic-rear Gaussian norm receipt sContact8Mark27629V8208At30137 dc1568e9a4141c5b85777effe166ac6b0580d3b0e02ea5b7846335ed59afd0f3
+nonterminal arithmetic-rear Gaussian norm receipt sContact8Mark6676V25744At30119 b0b87923360d87a02de15f490478e7794203cc43d51b6b3075f28ae0ad650a42
+nonterminal arithmetic-rear Gaussian norm receipt sContact8Mark6676V4375At30119 b0b87923360d87a02de15f490478e7794203cc43d51b6b3075f28ae0ad650a42
+nonterminal arithmetic-rear Gaussian norm receipt sContact8Mark7520V25744At30119 e9f479469de3d832158deef5db3dcace1121e527e420f87743c3798bdcd3ddcb
+nonterminal arithmetic-rear Gaussian norm receipt sContact8Mark7520V4375At30119 e9f479469de3d832158deef5db3dcace1121e527e420f87743c3798bdcd3ddcb
+nonterminal arithmetic-rear Gaussian norm receipt sContact8Mark8088V21929At30137 e8073b2825816f5234deed474178180c9efcbb1e6fc52eae65bd049441929026
+nonterminal arithmetic-rear Gaussian norm receipt sContact8Mark8088V8208At30137 e8073b2825816f5234deed474178180c9efcbb1e6fc52eae65bd049441929026
+nonterminal arithmetic-rear Gaussian norm receipt sContact9Mark22050V21929At30137 719283f0616deee34fac16c806653372e0786ee59153d2dd2fb747fed3523a1b
+nonterminal arithmetic-rear Gaussian norm receipt sContact9Mark22050V8208At30137 719283f0616deee34fac16c806653372e0786ee59153d2dd2fb747fed3523a1b
+nonterminal arithmetic-rear Gaussian norm receipt sContact9Mark22600V25744At30119 975e318a22f39fa0e66f15e7a927f8424a5f1c28b816530213843e578c929c2a
+nonterminal arithmetic-rear Gaussian norm receipt sContact9Mark22600V4375At30119 975e318a22f39fa0e66f15e7a927f8424a5f1c28b816530213843e578c929c2a
+nonterminal arithmetic-rear Gaussian norm receipt sContact9Mark23444V25744At30119 cd14dcf6e04295b78aaf6eb01632ceb28fe5cee5fcde7bd5e8053d029c7448d6
+nonterminal arithmetic-rear Gaussian norm receipt sContact9Mark23444V4375At30119 cd14dcf6e04295b78aaf6eb01632ceb28fe5cee5fcde7bd5e8053d029c7448d6
+nonterminal arithmetic-rear Gaussian norm receipt sContact9Mark2509V21929At30137 d6eeb899f2f5b40e30296900ac2b6f60c4fb59fcd7935d59ad6de062c351cfef
+nonterminal arithmetic-rear Gaussian norm receipt sContact9Mark2509V8208At30137 d6eeb899f2f5b40e30296900ac2b6f60c4fb59fcd7935d59ad6de062c351cfef
+nonterminal arithmetic-rear Gaussian norm receipt sContact9Mark27629V21929At30137 1552455a8f8db52b93ff772799a0c3f5b7d5d7c928e966843e91cb221fca145e
+nonterminal arithmetic-rear Gaussian norm receipt sContact9Mark27629V8208At30137 1552455a8f8db52b93ff772799a0c3f5b7d5d7c928e966843e91cb221fca145e
+nonterminal arithmetic-rear Gaussian norm receipt sContact9Mark6676V25744At30119 fb025cb187831743c9c671b85ee92d0d9de627822419541b352c307e4dfc948a
+nonterminal arithmetic-rear Gaussian norm receipt sContact9Mark6676V4375At30119 fb025cb187831743c9c671b85ee92d0d9de627822419541b352c307e4dfc948a
+nonterminal arithmetic-rear Gaussian norm receipt sContact9Mark7520V25744At30119 5e27e09a0e0367bf7e27493d64b9347080c59f70a89417c89598b1c1b374380a
+nonterminal arithmetic-rear Gaussian norm receipt sContact9Mark7520V4375At30119 5e27e09a0e0367bf7e27493d64b9347080c59f70a89417c89598b1c1b374380a
+nonterminal arithmetic-rear Gaussian norm receipt sContact9Mark8088V21929At30137 518a6312e18709e2e3b3c66c5a533bbb32bb2cd8488768ba047a9e9905c1b2b9
+nonterminal arithmetic-rear Gaussian norm receipt sContact9Mark8088V8208At30137 518a6312e18709e2e3b3c66c5a533bbb32bb2cd8488768ba047a9e9905c1b2b9
+nonterminal arithmetic-rear Gaussian norm receipt sContactNMark22050V21929At30137 2c8cee99a234660bfb03a1f98cf73d02f6ec6d7165d76ac014582e2febc09e2f
+nonterminal arithmetic-rear Gaussian norm receipt sContactNMark22050V8208At30137 2c8cee99a234660bfb03a1f98cf73d02f6ec6d7165d76ac014582e2febc09e2f
+nonterminal arithmetic-rear Gaussian norm receipt sContactNMark22600V25744At30119 7208e6ca818a819a734ce128e3dec537bf4d07b0cfcf99a0819b73d80eb6a5d5
+nonterminal arithmetic-rear Gaussian norm receipt sContactNMark22600V4375At30119 7208e6ca818a819a734ce128e3dec537bf4d07b0cfcf99a0819b73d80eb6a5d5
+nonterminal arithmetic-rear Gaussian norm receipt sContactNMark23444V25744At30119 f2b392b6c4598dbd193baa45354ca21c7fc8bbfc51f9cc22653c61c57b1eb17d
+nonterminal arithmetic-rear Gaussian norm receipt sContactNMark23444V4375At30119 f2b392b6c4598dbd193baa45354ca21c7fc8bbfc51f9cc22653c61c57b1eb17d
+nonterminal arithmetic-rear Gaussian norm receipt sContactNMark2509V21929At30137 b6875b5c70d2649659feedebff1b2912c2f92baa0ae939309c50221646584c74
+nonterminal arithmetic-rear Gaussian norm receipt sContactNMark2509V8208At30137 b6875b5c70d2649659feedebff1b2912c2f92baa0ae939309c50221646584c74
+nonterminal arithmetic-rear Gaussian norm receipt sContactNMark27629V21929At30137 9ef438f4c403fb15ecdc3a2771ab851cddfca13421765266762c8c3dee75c51a
+nonterminal arithmetic-rear Gaussian norm receipt sContactNMark27629V8208At30137 9ef438f4c403fb15ecdc3a2771ab851cddfca13421765266762c8c3dee75c51a
+nonterminal arithmetic-rear Gaussian norm receipt sContactNMark6676V25744At30119 2e62c32ca35a44f1075a88be4c828b1a40a572f646dc3a4037ba4fe9db6e41ff
+nonterminal arithmetic-rear Gaussian norm receipt sContactNMark6676V4375At30119 2e62c32ca35a44f1075a88be4c828b1a40a572f646dc3a4037ba4fe9db6e41ff
+nonterminal arithmetic-rear Gaussian norm receipt sContactNMark7520V25744At30119 32247ddd72cc7433c0066aaf31349861a27b71909a785aa2f67155328bb24790
+nonterminal arithmetic-rear Gaussian norm receipt sContactNMark7520V4375At30119 32247ddd72cc7433c0066aaf31349861a27b71909a785aa2f67155328bb24790
+nonterminal arithmetic-rear Gaussian norm receipt sContactNMark8088V21929At30137 f6d4992821665a5f597dc71460980cc3cb475d64f9793f115fc093e4f2bbc854
+nonterminal arithmetic-rear Gaussian norm receipt sContactNMark8088V8208At30137 f6d4992821665a5f597dc71460980cc3cb475d64f9793f115fc093e4f2bbc854

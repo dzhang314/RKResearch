@@ -1,0 +1,329 @@
+{
+  "target": "ERK12WidthEighteenProtectedClosed",
+  "toolchain": "Lean 4.36.0 (611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9)",
+  "mathlib_sha": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "scope": "Original strict Fin18 HasOrder12 sharp f6=7, protected successors only",
+  "source_order": [
+    {
+      "module": "ERK12BetaElevenGramData",
+      "source": "ai-generated/research/erk12-weighted-eleven-native-midpoint/ERK12BetaElevenGramData.lean",
+      "sha256": "2398537ed34df787d7a4570105cbedffaae9e3ced36e3a684b70f2e6bbbd24fc",
+      "research_imports": [],
+      "public_or_toolchain_imports": [
+        "Init"
+      ]
+    },
+    {
+      "module": "ERK12BetaElevenMidpoint",
+      "source": "ai-generated/research/erk12-weighted-eleven-native-midpoint/ERK12BetaElevenMidpoint.lean",
+      "sha256": "331ec6d7bb7612ef875e7a1865d6b9313852518bbf5eb4cb435c5f8b8c56598b",
+      "research_imports": [
+        "ERK12BetaElevenGramData"
+      ],
+      "public_or_toolchain_imports": [
+        "RKCert.ReviewedNative.ERKWeightedNativeMidpoint",
+        "RKCert.ReviewedNative.ERKGradeFiveSurplus",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Tactic.NormNum"
+      ]
+    },
+    {
+      "module": "ERK12BetaElevenReverseRoom",
+      "source": "ai-generated/research/erk12-weighted-eleven-native-reverse-room/ERK12BetaElevenReverseRoom.lean",
+      "sha256": "ec91c7d58c59d1c1b8d2dc638f0bd0829391a372a87318a1d2d44a37a4d9e4f9",
+      "research_imports": [
+        "ERK12BetaElevenMidpoint"
+      ],
+      "public_or_toolchain_imports": [
+        "RKCert.ReviewedNative.ERKWeightedNineStageFloor",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Tactic.NormNum"
+      ]
+    },
+    {
+      "module": "ERK12BetaElevenReverseFrame",
+      "source": "ai-generated/research/erk12-weighted-eleven-native-equality-frame/ERK12BetaElevenReverseFrame.lean",
+      "sha256": "592d0fa4a9411cd4105687fc5fc2d54743998af11d616825e1e99313a0e4db76",
+      "research_imports": [
+        "ERK12BetaElevenReverseRoom"
+      ],
+      "public_or_toolchain_imports": []
+    },
+    {
+      "module": "ERK12WidthEighteenCounts",
+      "source": "ai-generated/research/erk12-eighteen-native-rank-ingress/ERK12WidthEighteenCounts.lean",
+      "sha256": "cad776848139abc70d97730b4e30849741d2613b520325757508feeed2126dc1",
+      "research_imports": [],
+      "public_or_toolchain_imports": [
+        "Init.Omega"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenRanks",
+      "source": "ai-generated/research/erk12-eighteen-native-rank-ingress/ERK12WidthEighteenRanks.lean",
+      "sha256": "5fed1b4d5ca88e9808b9442f392eb48f8533cc55624301549a7f5885fa9f79a5",
+      "research_imports": [
+        "ERK12WidthEighteenCounts"
+      ],
+      "public_or_toolchain_imports": [
+        "RKCert.ReviewedNative.ERKCharZero",
+        "RKCert.ReviewedNative.GradedProducts",
+        "RKCert.ReviewedNative.ReverseMeasuredCapacity",
+        "RKCert.ReviewedNative.TerminalCapacity"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenLagged",
+      "source": "ai-generated/research/erk12-eighteen-native-lagged-annihilator/ERK12WidthEighteenLagged.lean",
+      "sha256": "970d708ac383ec3f081febbbb449a5881be26e90b70038fe09b8417db0dad59d",
+      "research_imports": [
+        "ERK12WidthEighteenRanks"
+      ],
+      "public_or_toolchain_imports": [
+        "RKCert.ReviewedNative.ReverseClockGain",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenReverseBand",
+      "source": "ai-generated/research/erk12-eighteen-native-sharp-reverse-band/ERK12WidthEighteenReverseBand.lean",
+      "sha256": "2225c20347ad3fb5d7158ea38a6df8aeb87c4bf6b8f8114f7163fec7d9bfa0a2",
+      "research_imports": [
+        "ERK12WidthEighteenLagged"
+      ],
+      "public_or_toolchain_imports": [
+        "RKCert.ReviewedNative.ReverseUnitQuadratic",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    {
+      "module": "ERK12BetaWeightedWords",
+      "source": "ai-generated/research/erk12-weighted-eleven-native-words/ERK12BetaWeightedWords.lean",
+      "sha256": "a20513ca5543fdc2293de2631f10eda58eda0bc61ec7d1b51a4e11c9efbe80aa",
+      "research_imports": [],
+      "public_or_toolchain_imports": [
+        "RKCert.ReviewedNative.ERKWeightedNativeMidpoint",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    {
+      "module": "ERK12BetaOneUnmarkedSpread",
+      "source": "ai-generated/research/erk12-weighted-eleven-native-unmarked-spread/ERK12BetaOneUnmarkedSpread.lean",
+      "sha256": "ce2798e0f399a88a0d43e5b57221e8c8221b80b2a9df354bfe18c23c5967a2a6",
+      "research_imports": [
+        "ERK12BetaElevenReverseFrame",
+        "ERK12WidthEighteenReverseBand",
+        "ERK12BetaWeightedWords"
+      ],
+      "public_or_toolchain_imports": [
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    {
+      "module": "ERK12BetaOneUnmarkedChart",
+      "source": "ai-generated/research/erk12-weighted-eleven-native-unmarked-chart/ERK12BetaOneUnmarkedChart.lean",
+      "sha256": "326975e2599211e0dd0fb7ca6fef9e79fe5d2a01081583378ca568bb48dd09bb",
+      "research_imports": [
+        "ERK12BetaOneUnmarkedSpread"
+      ],
+      "public_or_toolchain_imports": [
+        "RKCert.ReviewedNative.ERK11NativeClockCharts",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Tactic.LinearCombination"
+      ]
+    },
+    {
+      "module": "ERK12BetaPaidClockWords",
+      "source": "ai-generated/research/erk12-weighted-eleven-native-visible-top/ERK12BetaPaidClockWords.lean",
+      "sha256": "6ce0845452741a214c130b0ba47dafb95e970025a4fa46de02a16e834d39a86e",
+      "research_imports": [
+        "ERK12BetaWeightedWords"
+      ],
+      "public_or_toolchain_imports": [
+        "RKCert.ReviewedNative.ERK11BudgetFivePhysicalClock",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Tactic.LinearCombination"
+      ]
+    },
+    {
+      "module": "ERK12BetaPaidR3Cut",
+      "source": "ai-generated/research/erk12-weighted-eleven-native-visible-top/ERK12BetaPaidR3Cut.lean",
+      "sha256": "89925ab946b88fcfd6a48c20094a99bcb368d4db217aadff2cd2b900180ee144",
+      "research_imports": [
+        "ERK12BetaPaidClockWords"
+      ],
+      "public_or_toolchain_imports": [
+        "RKCert.ReviewedNative.ERK11BudgetFiveNativeCut",
+        "Mathlib.Tactic.LinearCombination",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    {
+      "module": "ERK12BetaBudgetFiveVisible",
+      "source": "ai-generated/research/erk12-weighted-eleven-native-visible-top/ERK12BetaBudgetFiveVisible.lean",
+      "sha256": "fc172643250ae35dd76133ef829b890b1f29d4bf9e48a5335ca48c65408b872c",
+      "research_imports": [
+        "ERK12BetaPaidR3Cut"
+      ],
+      "public_or_toolchain_imports": [
+        "RKCert.ReviewedNative.ERK11BudgetFiveNativeVisible",
+        "Mathlib.Tactic.LinearCombination",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    {
+      "module": "ERK12BetaElevenLateTap",
+      "source": "ai-generated/research/erk12-weighted-eleven-native-late-tap/ERK12BetaElevenLateTap.lean",
+      "sha256": "5b3922b5c6fd54fa19aa26786271c05e30f810161acf6bfe5ef3204416f276f2",
+      "research_imports": [
+        "ERK12BetaElevenMidpoint",
+        "ERK12BetaWeightedWords"
+      ],
+      "public_or_toolchain_imports": []
+    },
+    {
+      "module": "ERK12BetaElevenNoTop",
+      "source": "ai-generated/research/erk12-weighted-eleven-native-no-top/ERK12BetaElevenNoTop.lean",
+      "sha256": "aac3d1da2b6a9e5fb9ecc856e4b07e0862504dfe58afdadfc5725e01b974b6f9",
+      "research_imports": [
+        "ERK12BetaElevenReverseFrame",
+        "ERK12BetaElevenLateTap"
+      ],
+      "public_or_toolchain_imports": [
+        "RKCert.ReviewedNative.ERK11BudgetFiveNativeLate"
+      ]
+    },
+    {
+      "module": "ERK12BetaBudgetFiveComplete",
+      "source": "ai-generated/research/erk12-weighted-eleven-native-full-fourth-tap/ERK12BetaBudgetFiveComplete.lean",
+      "sha256": "fcf1bbdcc918792fa2d053f8a42161c6d6446ffde8566744c2becaf852242abf",
+      "research_imports": [
+        "ERK12BetaBudgetFiveVisible",
+        "ERK12BetaElevenNoTop"
+      ],
+      "public_or_toolchain_imports": []
+    },
+    {
+      "module": "ERK12BetaOneFixedFiveCutoff",
+      "source": "ai-generated/research/erk12-weighted-eleven-native-fixed-five/ERK12BetaOneFixedFiveCutoff.lean",
+      "sha256": "8bf47a2536a52202031062c3a464b5cc5a4634060853b826faa4cc9421f16dc4",
+      "research_imports": [
+        "ERK12BetaOneUnmarkedSpread",
+        "ERK12BetaBudgetFiveComplete"
+      ],
+      "public_or_toolchain_imports": [
+        "RKCert.ReviewedNative.ERK11ClockCharge",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    {
+      "module": "ERK12BetaOneUnmarkedDetector",
+      "source": "ai-generated/research/erk12-weighted-eleven-native-unmarked-detector/ERK12BetaOneUnmarkedDetector.lean",
+      "sha256": "e69e55366fb8840edd5e41c64e7d2043e0fb566aadeae2180287fd0be7da12bc",
+      "research_imports": [
+        "ERK12BetaOneUnmarkedChart",
+        "ERK12BetaOneFixedFiveCutoff"
+      ],
+      "public_or_toolchain_imports": [
+        "RKCert.ReviewedNative.ERK11NativeNewtonFrame"
+      ]
+    },
+    {
+      "module": "ERK12BetaOneNewtonPayment",
+      "source": "ai-generated/research/erk12-weighted-eleven-native-newton-payment/ERK12BetaOneNewtonPayment.lean",
+      "sha256": "05828d24631d89fe4d7527fc919a486bb540904fbe33fa7f83e00a9764d1b8c6",
+      "research_imports": [
+        "ERK12BetaPaidClockWords"
+      ],
+      "public_or_toolchain_imports": [
+        "RKCert.ReviewedNative.ERK11NativeNewtonFrame",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Tactic.LinearCombination"
+      ]
+    },
+    {
+      "module": "ERK12BetaOneNewtonExitCore",
+      "source": "ai-generated/research/erk12-weighted-eleven-native-newton-exit-core/ERK12BetaOneNewtonExitCore.lean",
+      "sha256": "2436a3de437813874bc41e4552dc358a9251e9457e63892a615a6691feb834b1",
+      "research_imports": [
+        "ERK12BetaOneNewtonPayment"
+      ],
+      "public_or_toolchain_imports": [
+        "RKCert.ReviewedNative.ERK11NewtonNativeSupport",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    {
+      "module": "ERK12BetaOneWideExit",
+      "source": "ai-generated/research/erk12-weighted-eleven-native-at-least-five-exit/ERK12BetaOneWideExit.lean",
+      "sha256": "45e5337e7658cd58dc61d3e5cfb193c37185ec3db94c3fce8e42a6577e599be1",
+      "research_imports": [
+        "ERK12BetaOneUnmarkedDetector",
+        "ERK12BetaOneNewtonExitCore"
+      ],
+      "public_or_toolchain_imports": []
+    },
+    {
+      "module": "ERK12WidthEighteenProtectedSuccessors",
+      "source": "ai-generated/research/erk12-eighteen-native-protected-successors/ERK12WidthEighteenProtectedSuccessors.lean",
+      "sha256": "9fe60c134cb20c6e6a5658869cdeb2fd984bd430277a28729e202b2baf54bcc4",
+      "research_imports": [
+        "ERK12WidthEighteenReverseBand"
+      ],
+      "public_or_toolchain_imports": [
+        "RKCert.ReviewedNative.ERKWeightedNativeMoments",
+        "Lean.Elab.Tactic.Omega"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenUnmarkedBetaPrefix",
+      "source": "ai-generated/research/erk12-eighteen-native-unmarked-beta-prefix/ERK12WidthEighteenUnmarkedBetaPrefix.lean",
+      "sha256": "e211a275cec8499c25e3ea608e9427f2196dd7725b4c2a55a1107f36462d8b97",
+      "research_imports": [
+        "ERK12WidthEighteenProtectedSuccessors"
+      ],
+      "public_or_toolchain_imports": [
+        "RKCert.ReviewedNative.ERKWeightedNativeMoments"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenProtectedClosed",
+      "source": "ai-generated/research/erk12-eighteen-native-protected-closed/ERK12WidthEighteenProtectedClosed.lean",
+      "sha256": "fe29561a07675f9535ad5d1d9a0b8eb401a3a905c96a7be0d57d6cdb4136dafd",
+      "research_imports": [
+        "ERK12BetaOneWideExit",
+        "ERK12WidthEighteenUnmarkedBetaPrefix"
+      ],
+      "public_or_toolchain_imports": []
+    }
+  ],
+  "direct_public_or_toolchain_imports": [
+    "Init",
+    "Init.Omega",
+    "Lean.Elab.Tactic.Omega",
+    "Mathlib.Tactic.FieldSimp",
+    "Mathlib.Tactic.LinearCombination",
+    "Mathlib.Tactic.NormNum",
+    "Mathlib.Tactic.Ring",
+    "RKCert.ReviewedNative.ERK11BudgetFiveNativeCut",
+    "RKCert.ReviewedNative.ERK11BudgetFiveNativeLate",
+    "RKCert.ReviewedNative.ERK11BudgetFiveNativeVisible",
+    "RKCert.ReviewedNative.ERK11BudgetFivePhysicalClock",
+    "RKCert.ReviewedNative.ERK11ClockCharge",
+    "RKCert.ReviewedNative.ERK11NativeClockCharts",
+    "RKCert.ReviewedNative.ERK11NativeNewtonFrame",
+    "RKCert.ReviewedNative.ERK11NewtonNativeSupport",
+    "RKCert.ReviewedNative.ERKCharZero",
+    "RKCert.ReviewedNative.ERKGradeFiveSurplus",
+    "RKCert.ReviewedNative.ERKWeightedNativeMidpoint",
+    "RKCert.ReviewedNative.ERKWeightedNativeMoments",
+    "RKCert.ReviewedNative.ERKWeightedNineStageFloor",
+    "RKCert.ReviewedNative.GradedProducts",
+    "RKCert.ReviewedNative.ReverseClockGain",
+    "RKCert.ReviewedNative.ReverseMeasuredCapacity",
+    "RKCert.ReviewedNative.ReverseUnitQuadratic",
+    "RKCert.ReviewedNative.TerminalCapacity"
+  ]
+}

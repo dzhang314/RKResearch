@@ -1,0 +1,19 @@
+# Fresh exact terminal-only quartet, independent arithmetic
+dirk14-m5-two-two-nonzero-pool-support-and-residues 8
+dirk14-m5-two-two-zero-pool-escaping-disjoint-exclusion 8
+dirk14-m4-forces-quartic-rank-two 5
+Verified 3 direct mathematical endpoint manifests and all entries.
+1237: 30 literal-terminal quartic matrices product 1160, six H8 guards product 1205.
+1361: 30 literal-terminal quartic matrices product 520, six H8 guards product 1192.
+202751: 30 literal-terminal quartic matrices product 156184, six H8 guards product 69227.
+202987: 30 literal-terminal quartic matrices product 180154, six H8 guards product 195793.
+Integer Horner/Bareiss agrees with modular elimination.
+dirk14-m5-two-two-nonzero-pool-support-and-residues 8
+dirk14-m5-two-two-zero-pool-escaping-disjoint-exclusion 8
+dirk14-m4-forces-quartic-rank-two 5
+Verified 3 direct mathematical endpoint manifests and all entries.
+1237: 30 literal-terminal quartic matrices product 1160, six H8 guards product 1205.
+1361: 30 literal-terminal quartic matrices product 520, six H8 guards product 1192.
+202751: 30 literal-terminal quartic matrices product 156184, six H8 guards product 69227.
+202987: 30 literal-terminal quartic matrices product 180154, six H8 guards product 195793.
+Integer Horner/Bareiss agrees with modular elimination and FLINT.

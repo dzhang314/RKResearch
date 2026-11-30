@@ -1,0 +1,192 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubicCoefficient0 :
+  RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.ident 139
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubica0
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubicb2
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubica2
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubicb0
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubicq0
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubich =
+    true
+RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubicCoefficient1 :
+  RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.ident 139
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubica1
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubicb2
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubica2
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubicb1
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubicq1
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubich =
+    true
+RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubicSlopeNonzero :
+  RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.slopeGuard 27
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubich
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubicb2 =
+    true
+RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubicCoefficient0 :
+  RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.ident 634
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubica0
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubicb2
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubica2
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubicb0
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubicq0
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubich =
+    true
+RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubicCoefficient1 :
+  RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.ident 634
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubica1
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubicb2
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubica2
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubicb1
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubicq1
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubich =
+    true
+RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubicSlopeNonzero :
+  RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.slopeGuard 30
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubich
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubicb2 =
+    true
+six original-field checks downstream imported
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubicCoefficient0 :
+  RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.ident 139
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubica0
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubicb2
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubica2
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubicb0
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubicq0
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubich =
+    true
+RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubicCoefficient1 :
+  RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.ident 139
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubica1
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubicb2
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubica2
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubicb1
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubicq1
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubich =
+    true
+RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubicSlopeNonzero :
+  RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.slopeGuard 27
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubich
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubicb2 =
+    true
+RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubicCoefficient0 :
+  RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.ident 634
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubica0
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubicb2
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubica2
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubicb0
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubicq0
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubich =
+    true
+RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubicCoefficient1 :
+  RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.ident 634
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubica1
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubicb2
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubica2
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubicb1
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubicq1
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubich =
+    true
+RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubicSlopeNonzero :
+  RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.slopeGuard 30
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubich
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubicb2 =
+    true
+six original-field checks downstream imported
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubicCoefficient0 :
+  RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.ident 139
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubica0
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubicb2
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubica2
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubicb0
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubicq0
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubich =
+    true
+RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubicCoefficient1 :
+  RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.ident 139
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubica1
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubicb2
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubica2
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubicb1
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubicq1
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubich =
+    true
+RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubicSlopeNonzero :
+  RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.slopeGuard 27
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubich
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubicb2 =
+    true
+RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubicCoefficient0 :
+  RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.ident 634
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubica0
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubicb2
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubica2
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubicb0
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubicq0
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubich =
+    true
+RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubicCoefficient1 :
+  RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.ident 634
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubica1
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubicb2
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubica2
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubicb1
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubicq1
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubich =
+    true
+RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubicSlopeNonzero :
+  RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.slopeGuard 30
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubich
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubicb2 =
+    true
+six original-field checks downstream imported
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubicCoefficient0 :
+  RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.ident 139
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubica0
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubicb2
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubica2
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubicb0
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubicq0
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubich =
+    true
+RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubicCoefficient1 :
+  RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.ident 139
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubica1
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubicb2
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubica2
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubicb1
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubicq1
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubich =
+    true
+RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubicSlopeNonzero :
+  RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.slopeGuard 27
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubich
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.cubicb2 =
+    true
+RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubicCoefficient0 :
+  RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.ident 634
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubica0
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubicb2
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubica2
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubicb0
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubicq0
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubich =
+    true
+RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubicCoefficient1 :
+  RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.ident 634
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubica1
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubicb2
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubica2
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubicb1
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubicq1
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubich =
+    true
+RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubicSlopeNonzero :
+  RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.slopeGuard 30
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubich
+      RKCert.Portable.SDIRK8LowerReverseMixedQuinticPencils.noncubicb2 =
+    true
+six original-field checks downstream imported

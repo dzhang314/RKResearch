@@ -1,0 +1,32 @@
+full primitive source input: H,Q5,K(s),K(y),diff(K) [(1, 2, 14, 2, 3), (1, 2, 18, 2, 5), (1, 2, 28, 4, 4), (1, 2, 28, 4, 4), (1, 2, 28, 4, 3)]
+four original weight-independent H,J,L,G in (gamma,r,s): [(13, 2, 3), (17, 2, 5), (17, 2, 4), (21, 2, 6)]
+original ten projective coefficient/conic cuts pay gamma * four contacts * T19, gamma extras [0, 0, 0, 0, 3, 0, 0, 0, 0, 1] grades [(20, 11), (24, 13), (24, 12), (28, 14), (29, 14), (32, 14), (40, 18), (40, 18), (48, 22), (47, 18)]
+original T19: affine C/E common center, four entire tap/ordinal rows vanish identically in s at rho
+original A9: a3(rho)=0 and all three initial jets of fixed (3,4) fourth resultant vanish
+original zero legendre slope, low-to-high 1,-20,180,-840,1400: d(s)^2 divides all ten physical projective cuts, d2=gamma^4
+height interpolation 0 4 1 599
+height interpolation 0 4 10 599
+height interpolation 0 4 20 599
+height interpolation 0 4 30 599
+height interpolation 0 4 40 599
+height interpolation 0 4 50 599
+exact height 0 4 [(599, 2345), (599, 2343), (599, 2346)]
+exact reversed quotient order 2 / 500
+exact reversed quotient order 4 / 500
+exact reversed quotient order 8 / 500
+exact reversed quotient order 16 / 500
+exact reversed quotient order 32 / 500
+exact reversed quotient order 64 / 500
+exact reversed quotient order 128 / 500
+exact reversed quotient order 256 / 500
+exact reversed quotient order 500 / 500
+original height exact division: gamma^50 times zero-slope-quartic^8 times A9^2; free quotient degree 499
+place 1031 original degree 599, complete quotient degree 499; whole gcd 78 = gamma^28 slope4^8 A9^2; divided gcd 1
+1031 T19 all complete diagonal field degrees [2, 7, 10] original masked fibers excluded
+1031 A9 all complete diagonal field degrees [1, 2, 6] original masked fibers excluded
+1031 L4 all complete diagonal field degrees [1, 1, 2] original masked fibers excluded
+place 114689 original degree 599, complete quotient degree 499; whole gcd 78 = gamma^28 slope4^8 A9^2; divided gcd 1
+114689 T19 all complete diagonal field degrees [1, 1, 2, 3, 4, 8] original masked fibers excluded
+114689 A9 all complete diagonal field degrees [1, 8] original masked fibers excluded
+114689 L4 all complete diagonal field degrees [1, 3] original masked fibers excluded
+bound finite Bezout receipts 21

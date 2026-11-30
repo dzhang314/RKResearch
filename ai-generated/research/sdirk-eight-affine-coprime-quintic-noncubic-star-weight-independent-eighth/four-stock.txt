@@ -1,0 +1,680 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A90Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 1031 2
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A90F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A90H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A90U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A90V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A90Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A91Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 1031 3
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A91F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A91H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A91U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A91V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A91Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A92Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 1031 7
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A92F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A92H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A92U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A92V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A92Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L40Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 1031 2
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L40F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L40H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L40U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L40V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L40Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L41Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 1031 2
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L41F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L41H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L41U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L41V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L41Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L42Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 1031 3
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L42F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L42H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L42U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L42V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L42Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T190Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 1031 3
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T190F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T190H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T190U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T190V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T190Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T191Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 1031 8
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T191F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T191H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T191U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T191V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T191Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T192Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 1031 11
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T192F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T192H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T192U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T192V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T192Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031globalChecked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 1031 500
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031globalF
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031globalH
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031globalU
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031globalV
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031globalQ =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689A90Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 114689 2
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689A90F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689A90H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689A90U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689A90V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689A90Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689A91Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 114689 9
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689A91F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689A91H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689A91U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689A91V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689A91Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689L40Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 114689 2
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689L40F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689L40H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689L40U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689L40V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689L40Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689L41Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 114689 4
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689L41F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689L41H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689L41U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689L41V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689L41Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T190Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 114689 2
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T190F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T190H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T190U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T190V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T190Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T191Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 114689 2
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T191F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T191H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T191U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T191V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T191Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T192Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 114689 3
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T192F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T192H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T192U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T192V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T192Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T193Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 114689 4
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T193F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T193H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T193U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T193V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T193Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T194Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 114689 5
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T194F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T194H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T194U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T194V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T194Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T195Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 114689 9
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T195F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T195H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T195U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T195V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T195Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689globalChecked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 114689 500
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689globalF
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689globalH
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689globalU
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689globalV
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689globalQ =
+    true
+21 source-bound gate names imported
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A90Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 1031 2
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A90F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A90H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A90U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A90V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A90Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A91Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 1031 3
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A91F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A91H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A91U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A91V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A91Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A92Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 1031 7
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A92F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A92H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A92U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A92V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A92Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L40Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 1031 2
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L40F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L40H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L40U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L40V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L40Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L41Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 1031 2
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L41F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L41H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L41U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L41V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L41Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L42Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 1031 3
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L42F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L42H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L42U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L42V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L42Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T190Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 1031 3
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T190F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T190H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T190U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T190V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T190Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T191Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 1031 8
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T191F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T191H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T191U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T191V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T191Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T192Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 1031 11
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T192F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T192H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T192U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T192V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T192Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031globalChecked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 1031 500
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031globalF
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031globalH
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031globalU
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031globalV
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031globalQ =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689A90Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 114689 2
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689A90F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689A90H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689A90U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689A90V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689A90Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689A91Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 114689 9
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689A91F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689A91H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689A91U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689A91V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689A91Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689L40Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 114689 2
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689L40F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689L40H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689L40U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689L40V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689L40Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689L41Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 114689 4
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689L41F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689L41H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689L41U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689L41V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689L41Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T190Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 114689 2
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T190F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T190H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T190U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T190V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T190Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T191Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 114689 2
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T191F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T191H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T191U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T191V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T191Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T192Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 114689 3
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T192F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T192H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T192U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T192V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T192Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T193Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 114689 4
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T193F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T193H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T193U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T193V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T193Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T194Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 114689 5
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T194F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T194H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T194U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T194V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T194Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T195Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 114689 9
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T195F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T195H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T195U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T195V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T195Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689globalChecked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 114689 500
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689globalF
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689globalH
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689globalU
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689globalV
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689globalQ =
+    true
+21 source-bound gate names imported
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A90Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 1031 2
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A90F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A90H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A90U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A90V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A90Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A91Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 1031 3
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A91F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A91H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A91U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A91V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A91Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A92Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 1031 7
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A92F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A92H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A92U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A92V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A92Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L40Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 1031 2
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L40F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L40H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L40U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L40V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L40Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L41Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 1031 2
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L41F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L41H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L41U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L41V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L41Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L42Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 1031 3
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L42F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L42H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L42U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L42V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L42Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T190Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 1031 3
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T190F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T190H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T190U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T190V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T190Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T191Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 1031 8
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T191F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T191H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T191U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T191V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T191Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T192Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 1031 11
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T192F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T192H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T192U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T192V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T192Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031globalChecked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 1031 500
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031globalF
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031globalH
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031globalU
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031globalV
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031globalQ =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689A90Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 114689 2
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689A90F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689A90H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689A90U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689A90V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689A90Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689A91Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 114689 9
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689A91F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689A91H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689A91U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689A91V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689A91Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689L40Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 114689 2
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689L40F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689L40H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689L40U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689L40V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689L40Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689L41Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 114689 4
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689L41F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689L41H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689L41U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689L41V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689L41Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T190Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 114689 2
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T190F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T190H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T190U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T190V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T190Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T191Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 114689 2
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T191F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T191H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T191U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T191V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T191Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T192Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 114689 3
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T192F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T192H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T192U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T192V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T192Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T193Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 114689 4
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T193F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T193H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T193U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T193V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T193Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T194Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 114689 5
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T194F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T194H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T194U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T194V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T194Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T195Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 114689 9
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T195F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T195H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T195U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T195V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T195Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689globalChecked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 114689 500
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689globalF
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689globalH
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689globalU
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689globalV
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689globalQ =
+    true
+21 source-bound gate names imported
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A90Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 1031 2
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A90F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A90H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A90U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A90V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A90Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A91Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 1031 3
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A91F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A91H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A91U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A91V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A91Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A92Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 1031 7
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A92F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A92H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A92U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A92V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031A92Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L40Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 1031 2
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L40F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L40H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L40U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L40V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L40Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L41Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 1031 2
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L41F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L41H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L41U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L41V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L41Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L42Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 1031 3
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L42F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L42H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L42U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L42V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031L42Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T190Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 1031 3
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T190F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T190H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T190U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T190V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T190Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T191Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 1031 8
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T191F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T191H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T191U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T191V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T191Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T192Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 1031 11
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T192F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T192H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T192U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T192V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031T192Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031globalChecked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 1031 500
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031globalF
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031globalH
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031globalU
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031globalV
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p1031globalQ =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689A90Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 114689 2
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689A90F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689A90H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689A90U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689A90V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689A90Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689A91Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 114689 9
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689A91F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689A91H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689A91U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689A91V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689A91Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689L40Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 114689 2
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689L40F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689L40H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689L40U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689L40V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689L40Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689L41Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 114689 4
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689L41F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689L41H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689L41U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689L41V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689L41Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T190Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 114689 2
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T190F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T190H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T190U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T190V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T190Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T191Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 114689 2
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T191F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T191H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T191U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T191V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T191Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T192Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 114689 3
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T192F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T192H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T192U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T192V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T192Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T193Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 114689 4
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T193F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T193H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T193U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T193V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T193Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T194Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 114689 5
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T194F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T194H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T194U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T194V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T194Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T195Checked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 114689 9
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T195F
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T195H
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T195U
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T195V
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689T195Q =
+    true
+RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689globalChecked :
+  RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.gate 114689 500
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689globalF
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689globalH
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689globalU
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689globalV
+      RKCert.Portable.SDIRK8AffineQuinticNoncubicStarWeightIndependent.p114689globalQ =
+    true
+21 source-bound gate names imported

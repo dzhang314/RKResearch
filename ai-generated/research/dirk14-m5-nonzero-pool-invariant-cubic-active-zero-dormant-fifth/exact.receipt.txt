@@ -1,0 +1,14 @@
+dirk14-m5-nonzero-pool-invariant-cubic-divisor-repeated-fourth 8
+Verified 1 direct mathematical endpoint manifests and all entries.
+1237: 30 ordered pairs; all 120 gcd degrees zero; leading products (1226, 1022, 469, 469, 371, 371).
+1361: false finite common roots [(937, 1134, (0, 1, 0, 0)), (1134, 937, (0, 0, 1, 0))]; this residue characteristic is NOT used.
+202751: 30 ordered pairs; all 120 gcd degrees zero; leading products (139524, 11552, 12460, 12460, 63555, 63555).
+202987: 30 ordered pairs; all 120 gcd degrees zero; leading products (55404, 162765, 181292, 181292, 153349, 153349).
+Exact rational Jacobi/remainder, modular polynomial arithmetic.
+dirk14-m5-nonzero-pool-invariant-cubic-divisor-repeated-fourth 8
+Verified 1 direct mathematical endpoint manifests and all entries.
+1237: 30 ordered pairs; all 120 gcd degrees zero; leading products (1226, 1022, 469, 469, 371, 371).
+1361: false finite common roots [(937, 1134, (0, 1, 0, 0)), (1134, 937, (0, 0, 1, 0))]; this residue characteristic is NOT used.
+202751: 30 ordered pairs; all 120 gcd degrees zero; leading products (139524, 11552, 12460, 12460, 63555, 63555).
+202987: 30 ordered pairs; all 120 gcd degrees zero; leading products (55404, 162765, 181292, 181292, 153349, 153349).
+Exact rational Jacobi/remainder, modular polynomial arithmetic and FLINT.

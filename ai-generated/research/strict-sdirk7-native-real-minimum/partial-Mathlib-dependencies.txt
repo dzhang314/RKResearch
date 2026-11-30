@@ -1,0 +1,8 @@
+Mathlib.Algebra.Star.Pointwise
+Mathlib.Tactic.NoncommRing
+Mathlib.Algebra.Algebra.Spectrum.Basic
+Mathlib.Algebra.Star.MonoidHom
+Mathlib.Algebra.Star.Prod
+Mathlib.Algebra.Star.StarProjection
+Mathlib.Algebra.Star.Unitary
+Mathlib.Algebra.QuadraticAlgebra.Basic

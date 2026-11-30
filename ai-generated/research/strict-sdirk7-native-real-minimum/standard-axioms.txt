@@ -1,0 +1,6 @@
+'RKResearch.Certified.Graded.SDIRKSeven.Border.exists_real_strict_sdirk9_order7_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.SDIRKSeven.Border.strict_sdirk_order_seven_real_stage_minimum_of_replays' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

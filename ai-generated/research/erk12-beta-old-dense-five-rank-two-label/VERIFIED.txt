@@ -1,0 +1,1 @@
+Exact early column determinant, local fourth-state square and same-clock duplicate.

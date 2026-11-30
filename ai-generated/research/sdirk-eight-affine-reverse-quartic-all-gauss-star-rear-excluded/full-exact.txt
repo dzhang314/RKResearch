@@ -1,0 +1,97 @@
+original star-star reflected Gauss identity, degree-three trace and two paid degree-nine marked-end projections
+original finite star-rear nonterminal Gauss contact 30119 4375 6676 True True [(('fourth grade', 2), 9), (('nodal', 2, 3, 0), 18), (('original retained diagonal grade', 9), 1), (('paid fourth/fifth vs mark', False, False), 18)]
+original finite star-rear nonterminal Gauss contact 30119 4375 6676 False False [(('fourth grade', 2), 3), (('nodal', 2, 2, 0), 6), (('original retained diagonal grade', 3), 1), (('paid fourth/fifth vs mark', False, False), 6)]
+original finite star-rear nonterminal Gauss contact 30119 4375 6676 False True [(('fourth grade', 2), 9), (('nodal', 2, 3, 0), 18), (('original retained diagonal grade', 9), 1), (('paid fourth/fifth vs mark', False, False), 18)]
+original finite star-rear nonterminal Gauss contact 30119 4375 7520 True True [(('fourth grade', 2), 9), (('nodal', 2, 3, 0), 18), (('original retained diagonal grade', 9), 1), (('paid fourth/fifth vs mark', False, False), 18)]
+original finite star-rear nonterminal Gauss contact 30119 4375 7520 False False [(('fourth grade', 2), 3), (('nodal', 2, 2, 0), 6), (('original retained diagonal grade', 3), 1), (('paid fourth/fifth vs mark', False, False), 6)]
+original finite star-rear nonterminal Gauss contact 30119 4375 7520 False True [(('fourth grade', 2), 9), (('nodal', 2, 3, 0), 18), (('original retained diagonal grade', 9), 1), (('paid fourth/fifth vs mark', False, False), 18)]
+original finite star-rear nonterminal Gauss contact 30119 4375 22600 True True [(('fourth grade', 2), 9), (('nodal', 2, 3, 0), 18), (('original retained diagonal grade', 9), 1), (('paid fourth/fifth vs mark', False, False), 18)]
+original finite star-rear nonterminal Gauss contact 30119 4375 22600 False False [(('fourth grade', 2), 3), (('nodal', 2, 2, 0), 6), (('original retained diagonal grade', 3), 1), (('paid fourth/fifth vs mark', False, False), 6)]
+original finite star-rear nonterminal Gauss contact 30119 4375 22600 False True [(('fourth grade', 2), 9), (('nodal', 2, 3, 0), 18), (('original retained diagonal grade', 9), 1), (('paid fourth/fifth vs mark', False, False), 18)]
+original finite star-rear nonterminal Gauss contact 30119 4375 23444 True True [(('fourth grade', 2), 9), (('nodal', 2, 3, 0), 18), (('original retained diagonal grade', 9), 1), (('paid fourth/fifth vs mark', False, False), 18)]
+original finite star-rear nonterminal Gauss contact 30119 4375 23444 False False [(('fourth grade', 2), 3), (('nodal', 2, 2, 0), 6), (('original retained diagonal grade', 3), 1), (('paid fourth/fifth vs mark', False, False), 6)]
+original finite star-rear nonterminal Gauss contact 30119 4375 23444 False True [(('fourth grade', 2), 9), (('nodal', 2, 3, 0), 18), (('original retained diagonal grade', 9), 1), (('paid fourth/fifth vs mark', False, False), 18)]
+original finite star-rear nonterminal Gauss contact 30119 25744 6676 True True [(('fourth grade', 2), 9), (('nodal', 2, 3, 0), 18), (('original retained diagonal grade', 9), 1), (('paid fourth/fifth vs mark', False, False), 18)]
+original finite star-rear nonterminal Gauss contact 30119 25744 6676 False False [(('fourth grade', 2), 3), (('nodal', 2, 2, 0), 6), (('original retained diagonal grade', 3), 1), (('paid fourth/fifth vs mark', False, False), 6)]
+original finite star-rear nonterminal Gauss contact 30119 25744 6676 False True [(('fourth grade', 2), 9), (('nodal', 2, 3, 0), 18), (('original retained diagonal grade', 9), 1), (('paid fourth/fifth vs mark', False, False), 18)]
+original finite star-rear nonterminal Gauss contact 30119 25744 7520 True True [(('fourth grade', 2), 9), (('nodal', 2, 3, 0), 18), (('original retained diagonal grade', 9), 1), (('paid fourth/fifth vs mark', False, False), 18)]
+original finite star-rear nonterminal Gauss contact 30119 25744 7520 False False [(('fourth grade', 2), 3), (('nodal', 2, 2, 0), 6), (('original retained diagonal grade', 3), 1), (('paid fourth/fifth vs mark', False, False), 6)]
+original finite star-rear nonterminal Gauss contact 30119 25744 7520 False True [(('fourth grade', 2), 9), (('nodal', 2, 3, 0), 18), (('original retained diagonal grade', 9), 1), (('paid fourth/fifth vs mark', False, False), 18)]
+original finite star-rear nonterminal Gauss contact 30119 25744 22600 True True [(('fourth grade', 2), 9), (('nodal', 2, 3, 0), 18), (('original retained diagonal grade', 9), 1), (('paid fourth/fifth vs mark', False, False), 18)]
+original finite star-rear nonterminal Gauss contact 30119 25744 22600 False False [(('fourth grade', 2), 3), (('nodal', 2, 2, 0), 6), (('original retained diagonal grade', 3), 1), (('paid fourth/fifth vs mark', False, False), 6)]
+original finite star-rear nonterminal Gauss contact 30119 25744 22600 False True [(('fourth grade', 2), 9), (('nodal', 2, 3, 0), 18), (('original retained diagonal grade', 9), 1), (('paid fourth/fifth vs mark', False, False), 18)]
+original finite star-rear nonterminal Gauss contact 30119 25744 23444 True True [(('fourth grade', 2), 9), (('nodal', 2, 3, 0), 18), (('original retained diagonal grade', 9), 1), (('paid fourth/fifth vs mark', False, False), 18)]
+original finite star-rear nonterminal Gauss contact 30119 25744 23444 False False [(('fourth grade', 2), 3), (('nodal', 2, 2, 0), 6), (('original retained diagonal grade', 3), 1), (('paid fourth/fifth vs mark', False, False), 6)]
+original finite star-rear nonterminal Gauss contact 30119 25744 23444 False True [(('fourth grade', 2), 9), (('nodal', 2, 3, 0), 18), (('original retained diagonal grade', 9), 1), (('paid fourth/fifth vs mark', False, False), 18)]
+original finite star-rear nonterminal Gauss contact 30137 8208 2509 True True [(('fourth grade', 2), 9), (('nodal', 2, 3, 0), 18), (('original retained diagonal grade', 9), 1), (('paid fourth/fifth vs mark', False, False), 18)]
+original finite star-rear nonterminal Gauss contact 30137 8208 2509 False False [(('fourth grade', 2), 3), (('nodal', 2, 2, 0), 6), (('original retained diagonal grade', 3), 1), (('paid fourth/fifth vs mark', False, False), 6)]
+original finite star-rear nonterminal Gauss contact 30137 8208 2509 False True [(('fourth grade', 2), 9), (('nodal', 2, 3, 0), 18), (('original retained diagonal grade', 9), 1), (('paid fourth/fifth vs mark', False, False), 18)]
+original finite star-rear nonterminal Gauss contact 30137 8208 8088 True True [(('fourth grade', 2), 9), (('nodal', 2, 3, 0), 18), (('original retained diagonal grade', 9), 1), (('paid fourth/fifth vs mark', False, False), 18)]
+original finite star-rear nonterminal Gauss contact 30137 8208 8088 False False [(('fourth grade', 2), 3), (('nodal', 2, 2, 0), 6), (('original retained diagonal grade', 3), 1), (('paid fourth/fifth vs mark', False, False), 6)]
+original finite star-rear nonterminal Gauss contact 30137 8208 8088 False True [(('fourth grade', 2), 9), (('nodal', 2, 3, 0), 18), (('original retained diagonal grade', 9), 1), (('paid fourth/fifth vs mark', False, False), 18)]
+original finite star-rear nonterminal Gauss contact 30137 8208 22050 True True [(('fourth grade', 2), 9), (('nodal', 2, 3, 0), 18), (('original retained diagonal grade', 9), 1), (('paid fourth/fifth vs mark', False, False), 18)]
+original finite star-rear nonterminal Gauss contact 30137 8208 22050 False False [(('fourth grade', 2), 3), (('nodal', 2, 2, 0), 6), (('original retained diagonal grade', 3), 1), (('paid fourth/fifth vs mark', False, False), 6)]
+original finite star-rear nonterminal Gauss contact 30137 8208 22050 False True [(('fourth grade', 2), 9), (('nodal', 2, 3, 0), 18), (('original retained diagonal grade', 9), 1), (('paid fourth/fifth vs mark', False, False), 18)]
+original finite star-rear nonterminal Gauss contact 30137 8208 27629 True True [(('fourth grade', 2), 9), (('nodal', 2, 3, 0), 18), (('original retained diagonal grade', 9), 1), (('paid fourth/fifth vs mark', False, False), 18)]
+original finite star-rear nonterminal Gauss contact 30137 8208 27629 False False [(('fourth grade', 2), 3), (('nodal', 2, 2, 0), 6), (('original retained diagonal grade', 3), 1), (('paid fourth/fifth vs mark', False, False), 6)]
+original finite star-rear nonterminal Gauss contact 30137 8208 27629 False True [(('fourth grade', 2), 9), (('nodal', 2, 3, 0), 18), (('original retained diagonal grade', 9), 1), (('paid fourth/fifth vs mark', False, False), 18)]
+original finite star-rear nonterminal Gauss contact 30137 21929 2509 True True [(('fourth grade', 2), 9), (('nodal', 2, 3, 0), 18), (('original retained diagonal grade', 9), 1), (('paid fourth/fifth vs mark', False, False), 18)]
+original finite star-rear nonterminal Gauss contact 30137 21929 2509 False False [(('fourth grade', 2), 3), (('nodal', 2, 2, 0), 6), (('original retained diagonal grade', 3), 1), (('paid fourth/fifth vs mark', False, False), 6)]
+original finite star-rear nonterminal Gauss contact 30137 21929 2509 False True [(('fourth grade', 2), 9), (('nodal', 2, 3, 0), 18), (('original retained diagonal grade', 9), 1), (('paid fourth/fifth vs mark', False, False), 18)]
+original finite star-rear nonterminal Gauss contact 30137 21929 8088 True True [(('fourth grade', 2), 9), (('nodal', 2, 3, 0), 18), (('original retained diagonal grade', 9), 1), (('paid fourth/fifth vs mark', False, False), 18)]
+original finite star-rear nonterminal Gauss contact 30137 21929 8088 False False [(('fourth grade', 2), 3), (('nodal', 2, 2, 0), 6), (('original retained diagonal grade', 3), 1), (('paid fourth/fifth vs mark', False, False), 6)]
+original finite star-rear nonterminal Gauss contact 30137 21929 8088 False True [(('fourth grade', 2), 9), (('nodal', 2, 3, 0), 18), (('original retained diagonal grade', 9), 1), (('paid fourth/fifth vs mark', False, False), 18)]
+original finite star-rear nonterminal Gauss contact 30137 21929 22050 True True [(('fourth grade', 2), 9), (('nodal', 2, 3, 0), 18), (('original retained diagonal grade', 9), 1), (('paid fourth/fifth vs mark', False, False), 18)]
+original finite star-rear nonterminal Gauss contact 30137 21929 22050 False False [(('fourth grade', 2), 3), (('nodal', 2, 2, 0), 6), (('original retained diagonal grade', 3), 1), (('paid fourth/fifth vs mark', False, False), 6)]
+original finite star-rear nonterminal Gauss contact 30137 21929 22050 False True [(('fourth grade', 2), 9), (('nodal', 2, 3, 0), 18), (('original retained diagonal grade', 9), 1), (('paid fourth/fifth vs mark', False, False), 18)]
+original finite star-rear nonterminal Gauss contact 30137 21929 27629 True True [(('fourth grade', 2), 9), (('nodal', 2, 3, 0), 18), (('original retained diagonal grade', 9), 1), (('paid fourth/fifth vs mark', False, False), 18)]
+original finite star-rear nonterminal Gauss contact 30137 21929 27629 False False [(('fourth grade', 2), 3), (('nodal', 2, 2, 0), 6), (('original retained diagonal grade', 3), 1), (('paid fourth/fifth vs mark', False, False), 6)]
+original finite star-rear nonterminal Gauss contact 30137 21929 27629 False True [(('fourth grade', 2), 9), (('nodal', 2, 3, 0), 18), (('original retained diagonal grade', 9), 1), (('paid fourth/fifth vs mark', False, False), 18)]
+nonterminal star-rear Gaussian norm receipt aMiddleMark22050V21929At30137 5ad48cb6e767b4a2a1a366f28c458f23db7ce8e0a5e67ae352a97898e1a07eb0
+nonterminal star-rear Gaussian norm receipt aMiddleMark22050V8208At30137 d5e0dcb82a0df2b7fd1ed9a52aaad8bbdf14b48d8af7b84501c8ba641878c211
+nonterminal star-rear Gaussian norm receipt aMiddleMark22600V25744At30119 dca12027276737b83d9ae1e83982342e513ec4e28dedd3bc2fd3ee15f94e810b
+nonterminal star-rear Gaussian norm receipt aMiddleMark22600V4375At30119 22577b73742c0b9c9028417930d5fedfe226d34f73a6be53d07475b6abff4bca
+nonterminal star-rear Gaussian norm receipt aMiddleMark23444V25744At30119 47ae8d943ed0d141a74a93b350bc570a459c617d1207e7e3d412b16d989b8e28
+nonterminal star-rear Gaussian norm receipt aMiddleMark23444V4375At30119 a76c2e55e7549df16e85fe83ae547e52ea9c9eb76d27a0ade22d925d9d67def2
+nonterminal star-rear Gaussian norm receipt aMiddleMark2509V21929At30137 9add360580c7cb2980e243c01dc5ab206a4c65386379e7efd9c7cf1470c515d1
+nonterminal star-rear Gaussian norm receipt aMiddleMark2509V8208At30137 254fa3073f927fabbb40c934db31cb1a8ff5f292e4a80f17a838a9edead5d9b3
+nonterminal star-rear Gaussian norm receipt aMiddleMark27629V21929At30137 3a7d8b1b188ed5a92ebeaa4482d6cf9f29157b73ae78d2669c078184f425fdf0
+nonterminal star-rear Gaussian norm receipt aMiddleMark27629V8208At30137 1cb0c4a520914e2d1a1541f714ccd7418521eba9472f511cb65b9ee73abe3f1c
+nonterminal star-rear Gaussian norm receipt aMiddleMark6676V25744At30119 39f0fa49046d4747b2e6615da7e2bf00844396f4e288ada078cf2ce791aef8fc
+nonterminal star-rear Gaussian norm receipt aMiddleMark6676V4375At30119 e0d86710fcb50074c1930746343ca44d6e9b806a8323c4fdacf80004b552380a
+nonterminal star-rear Gaussian norm receipt aMiddleMark7520V25744At30119 6630c17cb14a7cec89601744a485baa3e8aedb4613cddde5a7d1333aa147d017
+nonterminal star-rear Gaussian norm receipt aMiddleMark7520V4375At30119 5fb15e05e283305a58cf5c9b5333787333955301656807c7b00a6adb7692293f
+nonterminal star-rear Gaussian norm receipt aMiddleMark8088V21929At30137 514a93cca0e71ef3ae3629d6d41c99599b76b9cf8792b4f9fecac3ad2f95939f
+nonterminal star-rear Gaussian norm receipt aMiddleMark8088V8208At30137 4086a6bee06b07256fef52259f74a888fe3b2bdaf8bc31da945b822d8f053fcb
+nonterminal star-rear Gaussian norm receipt aTailMark22050V21929At30137 40949346956a467aacbdf05778e8fcb9e83edb0dc394f3f87602ce4d87923736
+nonterminal star-rear Gaussian norm receipt aTailMark22050V8208At30137 9ea08aaf5468ff90426912b2876946971ad274da95b0c680ffbf2a3b240bc364
+nonterminal star-rear Gaussian norm receipt aTailMark22600V25744At30119 b0c0efba9db4d6f7ea69f5f0d85fd6deaf81b2ccc94d3309608af94e971c45ff
+nonterminal star-rear Gaussian norm receipt aTailMark22600V4375At30119 12ce373931242ebccc5a5b85c862666ec1213dd0fbe6e05a41370b0f648c3d86
+nonterminal star-rear Gaussian norm receipt aTailMark23444V25744At30119 95aabc42a9df902296a8c79c8700cf4c6f8b6504a386d0d0a11da177d3f37ba0
+nonterminal star-rear Gaussian norm receipt aTailMark23444V4375At30119 79b6ff0903e432900da5aa25f1b44df336e4f7119138065f945b5f0ba90536e7
+nonterminal star-rear Gaussian norm receipt aTailMark2509V21929At30137 1909f7792d8a944628a1eca934efa14beadf79645919aac1ced27ac821152f03
+nonterminal star-rear Gaussian norm receipt aTailMark2509V8208At30137 42818938519e218ad79283c5d87af631fee99279de2f7a229666cfdf481ef606
+nonterminal star-rear Gaussian norm receipt aTailMark27629V21929At30137 d6ca2e0a7987ad3a4a99552c54db5dd52a4126f06305dcaa15727799a2970854
+nonterminal star-rear Gaussian norm receipt aTailMark27629V8208At30137 958ddc26d500bdefb70a2cd3a89ab03a9d65db19db1e67770d896ed29e352727
+nonterminal star-rear Gaussian norm receipt aTailMark6676V25744At30119 53348ac496419b73310b030fa1705db3ca21cf94b2b05d7eb5a7ba7d68a1068d
+nonterminal star-rear Gaussian norm receipt aTailMark6676V4375At30119 2ef8e6af009cf984d923a284021797802e6f435c09d4691f2e8a44585439283b
+nonterminal star-rear Gaussian norm receipt aTailMark7520V25744At30119 66c8cc6d682923771760808f76c1e9e0c8dc4eed97a3311bbe413ffcfbe33879
+nonterminal star-rear Gaussian norm receipt aTailMark7520V4375At30119 e0d992ac2956f0ace50036da90d7195d14ef40b84fbf8fca4c8d43e5320ab436
+nonterminal star-rear Gaussian norm receipt aTailMark8088V21929At30137 1339a9448fdd60249071dfa8b2362cba60db5e8a49ccea39a6fb1bff85d1bb70
+nonterminal star-rear Gaussian norm receipt aTailMark8088V8208At30137 689d2734ddc7a23ee6febb3ebcaf6da351567f029a90ad016036bb3d4c53e2d5
+nonterminal star-rear Gaussian norm receipt sTailMark22050V21929At30137 ba8804b544c9a6429ab04e2f41e51b52f476fdbbcfdd29ba31b13866fa5ec8e3
+nonterminal star-rear Gaussian norm receipt sTailMark22050V8208At30137 ba8804b544c9a6429ab04e2f41e51b52f476fdbbcfdd29ba31b13866fa5ec8e3
+nonterminal star-rear Gaussian norm receipt sTailMark22600V25744At30119 886e4431e04abb3ccf5136fa61f8545ebcc5a99f38dd8ee84666a95c48636ee9
+nonterminal star-rear Gaussian norm receipt sTailMark22600V4375At30119 886e4431e04abb3ccf5136fa61f8545ebcc5a99f38dd8ee84666a95c48636ee9
+nonterminal star-rear Gaussian norm receipt sTailMark23444V25744At30119 a28206cbbd061d0e2fcfc2789401bc6ce83ffe64e79fd23694d96f6a5ecf1e92
+nonterminal star-rear Gaussian norm receipt sTailMark23444V4375At30119 a28206cbbd061d0e2fcfc2789401bc6ce83ffe64e79fd23694d96f6a5ecf1e92
+nonterminal star-rear Gaussian norm receipt sTailMark2509V21929At30137 f39d1fca5f74d7061ea7b410c47ea6e2d9911e398a48512e22d9ded2ae1c94f5
+nonterminal star-rear Gaussian norm receipt sTailMark2509V8208At30137 f39d1fca5f74d7061ea7b410c47ea6e2d9911e398a48512e22d9ded2ae1c94f5
+nonterminal star-rear Gaussian norm receipt sTailMark27629V21929At30137 4324cefcc4d20a1600f947bf83b6c5adc233f105a90c63876068febab1cfed33
+nonterminal star-rear Gaussian norm receipt sTailMark27629V8208At30137 4324cefcc4d20a1600f947bf83b6c5adc233f105a90c63876068febab1cfed33
+nonterminal star-rear Gaussian norm receipt sTailMark6676V25744At30119 645230f346a3f7cdeb66ab9ceef9c3df0d8a38ea295e8df8d8d2ffe7a5400610
+nonterminal star-rear Gaussian norm receipt sTailMark6676V4375At30119 645230f346a3f7cdeb66ab9ceef9c3df0d8a38ea295e8df8d8d2ffe7a5400610
+nonterminal star-rear Gaussian norm receipt sTailMark7520V25744At30119 fc7e63440003744053dac3c64a48aa94c07437009f494ffcf818169056ee2b59
+nonterminal star-rear Gaussian norm receipt sTailMark7520V4375At30119 fc7e63440003744053dac3c64a48aa94c07437009f494ffcf818169056ee2b59
+nonterminal star-rear Gaussian norm receipt sTailMark8088V21929At30137 6b8600bda205069095ff4051e62f5485379db300367d44defe2bd21bd80a0c7f
+nonterminal star-rear Gaussian norm receipt sTailMark8088V8208At30137 6b8600bda205069095ff4051e62f5485379db300367d44defe2bd21bd80a0c7f

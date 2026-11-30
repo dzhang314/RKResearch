@@ -1,0 +1,2 @@
+$ python3 -B check.py
+Exact rational Radau/Christoffel guards, old five-bush intercept 1/210, and literal two-density polynomials pass.

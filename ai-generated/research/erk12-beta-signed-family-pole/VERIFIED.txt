@@ -1,0 +1,14 @@
+$ python3 -B pole.py
+Exact rational 2x2 contraction: center offset/radius < 2^-80; derivative norm < 2^-185.
+Exact real ordinary ingress x,y,z,w,t: (0.15, 0.15) (0.17932341543539293, 0.17932341543539293) (0.7805104827702027, 0.7805104827702027) (0.0630648769750299, 0.0630648769750299) (0.8, 0.8)
+Six real final clocks: (0.08488805902910022, 0.08488805902910022) (0.2655756159894794, 0.2655756159894794) (0.5000000204772783, 0.5000000204772783) (0.549999559619896, 0.549999559619896) (0.7344243743849677, 0.7344243743849677) (0.9151119472859442, 0.9151119472859442)
+Guarded signed moments at e: mu0= -5.041070787926789e-08 mu1=0, mu2=-1; all 16 physical masses live, signature (10, 4)
+$ python3 -B modular_replay.py 59 24 37 38
+Selected denominator-safe place: (59, 24, 37, 38)
+Exact raw independent place and sextic trace: 59 24 37 38 ; 572 p flats; all 7813 true Θ nulls; size-7 diagnostic ((((), (), (), (), ()),), 44)
+$ python3 -B real_audit.py
+Exact rational 2x2 contraction: center offset/radius < 2^-80; derivative norm < 2^-185.
+Exact real ordinary ingress x,y,z,w,t: (0.15, 0.15) (0.17932341543539293, 0.17932341543539293) (0.7805104827702027, 0.7805104827702027) (0.0630648769750299, 0.0630648769750299) (0.8, 0.8)
+Six real final clocks: (0.08488805902910022, 0.08488805902910022) (0.2655756159894794, 0.2655756159894794) (0.5000000204772783, 0.5000000204772783) (0.549999559619896, 0.549999559619896) (0.7344243743849677, 0.7344243743849677) (0.9151119472859442, 0.9151119472859442)
+Guarded signed moments at e: mu0= -5.041070787926789e-08 mu1=0, mu2=-1; all 16 physical masses live, signature (10, 4)
+Real literal fail, unary over size-six bush, normalized defect: (-0.0002821201535791435, -0.0002821201535791435) ; all chronological pivot ranks verified.

@@ -1,0 +1,11 @@
+dirk14-m5-nonzero-pool-high-head-two-early-local-rank 10
+Verified 1 direct mathematical endpoint manifests and all entries.
+1237 30 308 817 53
+1361 30 384 579 1299
+202751 30 183224 99098 141430
+202987 30 37629 56917 20383
+Integer Bareiss plus independent modular Sylvester and Euclidean algorithms agree.
+FLINT 1237: all 30 pairs; scaled projective / affine resultants 428,817.
+FLINT 1361: all 30 pairs; scaled projective / affine resultants 399,579.
+FLINT 202751: all 30 pairs; scaled projective / affine resultants 77118,99098.
+FLINT 202987: all 30 pairs; scaled projective / affine resultants 174744,56917.

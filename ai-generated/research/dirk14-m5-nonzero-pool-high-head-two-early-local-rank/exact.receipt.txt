@@ -1,0 +1,16 @@
+dirk14-m5-nonzero-pool-high-head-local-escape 8
+dirk14-m5-nonzero-pool-high-head-distinct-entry-exclusion 8
+dirk14-m5-nonzero-pool-high-head-degenerate-early-reverse-exclusion 8
+dirk14-m5-nonzero-pool-high-head-all-live-early-classes-exclusion 8
+dirk14-m5-nonzero-pool-high-head-degenerate-early-clean-exclusion 8
+dirk14-m5-two-two-nonzero-pool-support-and-residues 8
+Verified 6 direct mathematical endpoint manifests and all entries.
+1237: all 30 ordered pairs, nonzero two-fit determinant product 1216.
+1361: all 30 ordered pairs, nonzero two-fit determinant product 472.
+202751: all 30 ordered pairs, nonzero two-fit determinant product 64150.
+202987: all 30 ordered pairs, nonzero two-fit determinant product 38764.
+Independent integer Bareiss, modular determinant and actual cubic unit checks passed.
+FLINT 1237: fixed two-fit determinant product 1216.
+FLINT 1361: fixed two-fit determinant product 472.
+FLINT 202751: fixed two-fit determinant product 64150.
+FLINT 202987: fixed two-fit determinant product 38764.

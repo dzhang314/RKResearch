@@ -1,0 +1,7 @@
+packet	manifest_sha256
+dirk14-m5-nonzero-pool-high-head-local-escape	ebbb60ad946bdb9e1ecb5287843d2b1cb811d67db6d5167e3d74d3abc541118f
+dirk14-m5-nonzero-pool-high-head-distinct-entry-exclusion	ce5f62844752a843d22b03c0ad75430fcc4fa2b1f6d447e72f6fed428ed7d7d7
+dirk14-m5-nonzero-pool-high-head-degenerate-early-reverse-exclusion	76dfaa0baf274c05a5ad984766408ed97a4f4809913f93e53a1c9c6967dbeebc
+dirk14-m5-nonzero-pool-high-head-all-live-early-classes-exclusion	3a13e444a6152726bc6c4ce705989adaf5ff6f804563e1b2c635440eb50b806e
+dirk14-m5-nonzero-pool-high-head-degenerate-early-clean-exclusion	1efc02ee996edf65909219eed4850bdcb36c5de8a80f5db1a4959a73237bdb21
+dirk14-m5-two-two-nonzero-pool-support-and-residues	094b68add1f1449f46c48d53c84d4f709f51f037f72caf4ced093b3511568eb6

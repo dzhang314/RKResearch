@@ -1,0 +1,7 @@
+Exact cleared adjacent donor recurrences and both top-term collision identities.
+0.04 Exact degree-12 field, oriented x / matched Radau y: (0.14747688708729598, 0.14747688708729598) (0.2655756032646429, 0.2655756032646429)
+Exact one-cubic d0 and separate real d1, with literal complex-conjugate poles: [(0.07892353365725395, 0.07892353365725395), (-0.5534649800596361, -0.5534649800596361), (1.0, 1.0)]
+Shifted actual old e and three real donors x,y,d0,d1: [(0.4, 0.4), (0.17, 0.17), (0.5620251897526138, 0.5620251897526138), (0.2376234871054498, 0.2376234871054498), (0.4910239274103416, 0.4910239274103416)]
+Live weighted moment determinant guard 1−δ B3: (1.037623618391902, 1.037623618391902)
+Independent actual first-clock cubics 0 1 absolute Sylvester determinant (0.003436260157857961, 0.003436260157857961)
+This fixed early spectrum still has no strict first weighted high receiver; arbitrary later mesh.

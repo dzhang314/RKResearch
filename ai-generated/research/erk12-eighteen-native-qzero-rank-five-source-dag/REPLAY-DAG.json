@@ -1,0 +1,137 @@
+{
+  "version": 1,
+  "baseline": "783959f26cbad03d26ca8dd2b7f79f2526c5bad6",
+  "relativeTo": "ai-generated/research",
+  "lean": {
+    "release": "4.36.0",
+    "commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+  },
+  "projectImportsAlreadyInBaseline": {
+    "ERK12NativeTwoCompletionObstruction": {
+      "source": "ai-generated/research/erk12-native-two-completion-scalar/ERK12NativeTwoCompletionObstruction.lean",
+      "sha256": "d5bf43468f8b309647c1807c99d799ccfe5c719ee932debdfb7ce4fc80dd5fa4"
+    },
+    "ERK12WidthEighteenActualMixedNextPrimitive": {
+      "source": "ai-generated/research/erk12-eighteen-native-next-quintic-primitive/ERK12WidthEighteenActualMixedNextPrimitive.lean",
+      "sha256": "7eff659b2ec9b194f192ac71e3ae4de770433e3dbe8a6017439caf2c71ba8ae7"
+    },
+    "ERK12WidthEighteenPrefixTwoReads": {
+      "source": "ai-generated/research/erk12-eighteen-native-prefix-two-reads/ERK12WidthEighteenPrefixTwoReads.lean",
+      "sha256": "aa6c75317cc29e269254d66b96cfd0d57ab60ff9935b007b88a36ab74655887c"
+    },
+    "ERK12WidthEighteenQZeroConstantMatching": {
+      "source": "ai-generated/research/erk12-eighteen-native-qzero-constant-matching/ERK12WidthEighteenQZeroConstantMatching.lean",
+      "sha256": "bff2e4f53e97b7665742b95159dbb1932c5fa6381517c9a8e716ba8e039de880"
+    },
+    "ERK12WidthEighteenQZeroOneStep": {
+      "source": "ai-generated/research/erk12-eighteen-native-next-cardinal-payment/ERK12WidthEighteenQZeroOneStep.lean",
+      "sha256": "93839820222879a5f10ebac9caef91e833fc9c357f3ed9698f7ab332e6ed9ac0"
+    },
+    "ERK12WidthEighteenQZeroRealModels": {
+      "source": "ai-generated/research/erk12-eighteen-native-qzero-five-constants/ERK12WidthEighteenQZeroRealModels.lean",
+      "sha256": "964b8a575d002aa06f88794be0439979c8f3fa9b660625ab87bc112380edf92d"
+    },
+    "ERKNativeTwoReadCapacity": {
+      "source": "ai-generated/research/erk-native-two-read-capacity/ERKNativeTwoReadCapacity.lean",
+      "sha256": "bbcd4e2704db9ebea4b1e1fcf7905e9d578447e642346d645cf8943323cc575a"
+    }
+  },
+  "directExternalImportsOfDelta": [
+    "Mathlib.Algebra.Polynomial.Eval.SMul",
+    "Mathlib.Data.Finset.Max",
+    "Mathlib.LinearAlgebra.Lagrange",
+    "Mathlib.Tactic.LinearCombination",
+    "Mathlib.Tactic.NormNum",
+    "Mathlib.Tactic.Ring"
+  ],
+  "orderedSources": [
+    {
+      "module": "ERK12WidthEighteenPrefixLocalTwoSlots",
+      "source": "erk12-eighteen-native-qzero-rank-five-census/ERK12WidthEighteenPrefixLocalTwoSlots.lean",
+      "sha256": "a77a00cff4c9217be0309e41e59ec50fe0267f21d43700347fae7acd0052c7a4",
+      "imports": [
+        "ERK12WidthEighteenPrefixTwoReads",
+        "ERKNativeTwoReadCapacity"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenPentaPairChronology",
+      "source": "erk12-eighteen-native-penta-physical-pair-chronology/ERK12WidthEighteenPentaPairChronology.lean",
+      "sha256": "2925db4dedf676cedfcb8bec737f4dd5a0119afe85964c43552c97421ac68f8d",
+      "imports": [
+        "ERK12WidthEighteenPrefixLocalTwoSlots",
+        "Mathlib.Data.Finset.Max"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenPentaOpeningHead",
+      "source": "erk12-eighteen-native-qzero-rank-five-exit/ERK12WidthEighteenPentaOpeningHead.lean",
+      "sha256": "d7cc97ee730ae5864261424598b32e43304c05c80700acb7e549929372eeed35",
+      "imports": [
+        "ERK12WidthEighteenPentaPairChronology",
+        "ERK12WidthEighteenQZeroOneStep"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenCoreZeroHeadDistinct",
+      "source": "erk12-eighteen-native-core-zero-head-distinct/ERK12WidthEighteenCoreZeroHeadDistinct.lean",
+      "sha256": "fb45d0d8ef4543f3eab0921869fd531a78ea2887a7bf00446b62b8d356b3dafe",
+      "imports": [
+        "ERK12WidthEighteenPrefixTwoReads"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenCoreFreeCompletionPayment",
+      "source": "erk12-eighteen-native-core-free-completion-payment/ERK12WidthEighteenCoreFreeCompletionPayment.lean",
+      "sha256": "c93b73cc0162f8908a23e1fcde87bd4992bff38419690519b967c143474016ee",
+      "imports": [
+        "ERK12WidthEighteenActualMixedNextPrimitive"
+      ]
+    },
+    {
+      "module": "ERK12NativeCompletionHeadInterpolation",
+      "source": "erk12-eighteen-native-core-free-completion-payment/ERK12NativeCompletionHeadInterpolation.lean",
+      "sha256": "d46d4a724c02fc21381c844520d4294d05fccc1877d8b7fbc3f3f271c58c2664",
+      "imports": [
+        "Mathlib.LinearAlgebra.Lagrange",
+        "Mathlib.Algebra.Polynomial.Eval.SMul",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenQZeroPentaCompletionExit",
+      "source": "erk12-eighteen-native-qzero-rank-five-exit/ERK12WidthEighteenQZeroPentaCompletionExit.lean",
+      "sha256": "04fd0454713c95ac34bdc2e6f2fc52bd0bdc0306e6f14725c40efbe15082aff2",
+      "imports": [
+        "ERK12WidthEighteenPentaOpeningHead",
+        "ERK12WidthEighteenCoreZeroHeadDistinct",
+        "ERK12WidthEighteenCoreFreeCompletionPayment",
+        "ERK12NativeCompletionHeadInterpolation",
+        "ERK12NativeTwoCompletionObstruction",
+        "Mathlib.Tactic.LinearCombination",
+        "Mathlib.Tactic.NormNum"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenQZeroPentaCensus",
+      "source": "erk12-eighteen-native-qzero-rank-five-census/ERK12WidthEighteenQZeroPentaCensus.lean",
+      "sha256": "d2f0f3aa582aa52e4d0dc868f9c63bbb48e772c4dbb1eaede4619963c4c1a1c6",
+      "imports": [
+        "ERK12WidthEighteenPrefixLocalTwoSlots",
+        "ERK12WidthEighteenQZeroConstantMatching",
+        "Mathlib.Tactic.NormNum"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenQZeroPentaReal",
+      "source": "erk12-eighteen-native-qzero-rank-five-exit/ERK12WidthEighteenQZeroPentaReal.lean",
+      "sha256": "43e5e06831b6db310f4b8ac765f1c6404a6753161ca56dd7f123a56c28521ef5",
+      "imports": [
+        "ERK12WidthEighteenQZeroPentaCompletionExit",
+        "ERK12WidthEighteenQZeroPentaCensus",
+        "ERK12WidthEighteenQZeroRealModels"
+      ]
+    }
+  ]
+}

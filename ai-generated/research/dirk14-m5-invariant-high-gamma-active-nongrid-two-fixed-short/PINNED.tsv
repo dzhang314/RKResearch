@@ -1,0 +1,6 @@
+packet	manifest_sha256
+dirk14-m5-invariant-high-gamma-exact-support	19c527bea72dffa9a8a4d088101d0dc1731d4adcd32a364d813917d688f6827d
+dirk14-m5-invariant-high-gamma-active-affine-nongrid-pole	996fc2f9607523c8421ebeefc7426e048be877ffc439e8df03d454ad4755446a
+dirk14-m5-invariant-high-gamma-two-fixed-root-multipliers	077f95f52b7e2c4dee0c2f7282c57addac414427fd6bb7c4189c56ff4570d7ec
+dirk14-m5-nonzero-pool-invariant-cubic-divisor-repeated-fourth	0009a337ea1224aed6d06d32b0f16bb66fc0d6ff3d8dd5a18e127b3ef2bdd0f6
+dirk14-m5-nonzero-pool-invariant-cubic-active-zero-dormant-fifth	fbfdb4813262b35013bb9413a7b72a260a72f006d1fc9723942502486a7332d7

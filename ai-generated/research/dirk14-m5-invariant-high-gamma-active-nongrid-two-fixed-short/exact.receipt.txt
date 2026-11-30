@@ -1,0 +1,20 @@
+dirk14-m5-invariant-high-gamma-exact-support 8
+dirk14-m5-invariant-high-gamma-active-affine-nongrid-pole 10
+dirk14-m5-invariant-high-gamma-two-fixed-root-multipliers 9
+dirk14-m5-nonzero-pool-invariant-cubic-divisor-repeated-fourth 8
+dirk14-m5-nonzero-pool-invariant-cubic-active-zero-dormant-fifth 8
+Verified 5 direct mathematical endpoint manifests and all entries.
+1237 six short fixed roots; pivot/ratio/primitive/dormant products [595, 1234, 158, 367]
+1361 six short fixed roots; pivot/ratio/primitive/dormant products [917, 777, 480, 616]
+202751 six short fixed roots; pivot/ratio/primitive/dormant products [93993, 14784, 120224, 70821]
+202987 six short fixed roots; pivot/ratio/primitive/dormant products [50038, 35585, 61990, 178451]
+dirk14-m5-invariant-high-gamma-exact-support 8
+dirk14-m5-invariant-high-gamma-active-affine-nongrid-pole 10
+dirk14-m5-invariant-high-gamma-two-fixed-root-multipliers 9
+dirk14-m5-nonzero-pool-invariant-cubic-divisor-repeated-fourth 8
+dirk14-m5-nonzero-pool-invariant-cubic-active-zero-dormant-fifth 8
+Verified 5 direct mathematical endpoint manifests and all entries.
+1237 six short fixed roots; pivot/ratio/primitive/dormant products [595, 1234, 158, 367]
+1361 six short fixed roots; pivot/ratio/primitive/dormant products [917, 777, 480, 616]
+202751 six short fixed roots; pivot/ratio/primitive/dormant products [93993, 14784, 120224, 70821]
+202987 six short fixed roots; pivot/ratio/primitive/dormant products [50038, 35585, 61990, 178451]

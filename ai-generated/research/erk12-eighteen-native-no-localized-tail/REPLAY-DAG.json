@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "prerequisite": "Published original sharp protected and saturation chain, original unit-peer, and literal physical slice",
+  "relativeTo": "ai-generated/research",
+  "orderedSources": [
+    {
+      "module": "ERK12WidthEighteenSaturatedRead",
+      "source": "erk12-eighteen-native-saturated-read-split/ERK12WidthEighteenSaturatedRead.lean",
+      "sha256": "fdf4bee956f38a49f8189b8c09cb0789af5745384a4805bfff8a9f562f78d736",
+      "publicImports": [
+        "ERK12WidthEighteenSaturatedPaidTail",
+        "ERK12WidthEighteenTrueUnitPeer"
+      ]
+    },
+    {
+      "module": "ERK12PhysicalPaidRowTrace",
+      "source": "erk12-native-physical-paid-row-trace/ERK12PhysicalPaidRowTrace.lean",
+      "sha256": "484aa9fe18caa97832fae424e0828e981da27b1f3bbcb73cea16c4c93479d144",
+      "publicImports": [
+        "ERK12PhysicalPaidSlice",
+        "RKCert.ReviewedNative.ERK11CausalTapFiltration"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenSixSlice",
+      "source": "erk12-eighteen-native-six-slice-payment/ERK12WidthEighteenSixSlice.lean",
+      "sha256": "90dc2bb47e091bf7e0c99590ff5156ac39f050237cbccd6580a8287d2df03769",
+      "publicImports": [
+        "ERK12WidthEighteenRetainedSharpStep",
+        "ERK12PhysicalPaidRowTrace"
+      ]
+    },
+    {
+      "module": "ERK12RawProtectedCyclicCut",
+      "source": "erk12-native-raw-protected-cyclic-cut/ERK12RawProtectedCyclicCut.lean",
+      "sha256": "5220d70a5ff4d5a0b57347c1c6fc2856e67c86bf1234c83345f57e85133585e2",
+      "publicImports": [
+        "RKCert.ReviewedNative.ERK11BudgetFivePhysicalClock",
+        "RKCert.ReviewedNative.ERK11BudgetFiveNativeCut"
+      ]
+    },
+    {
+      "module": "ERK12RawProtectedReadBase",
+      "source": "erk12-native-raw-protected-linear-read/ERK12RawProtectedReadBase.lean",
+      "sha256": "0a07f3539f798f1bfdb9ac9f00d66662d646cfc0014db3f9d55ff5cb78c66ff1",
+      "publicImports": [
+        "ERK12RawProtectedCyclicCut"
+      ]
+    },
+    {
+      "module": "ERK12RawProtectedFiveHReads",
+      "source": "erk12-native-raw-protected-five-h/ERK12RawProtectedFiveHReads.lean",
+      "sha256": "e3067d11930edb15b94db7a70b511b58e0b35d071856b5dee2977670fe8418be",
+      "publicImports": [
+        "ERK12RawProtectedReadBase"
+      ]
+    },
+    {
+      "module": "ERK12LocalizedReciprocalCalibration",
+      "source": "erk12-native-localized-reciprocal-calibration/ERK12LocalizedReciprocalCalibration.lean",
+      "sha256": "d694c9ec33dde89c02288aa3752cec5e58faadecb1ccde799be4e1880aa9d324",
+      "publicImports": [
+        "ERK12RawProtectedCyclicCut"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenBoundaryTrace",
+      "source": "erk12-eighteen-native-boundary-paid-trace/ERK12WidthEighteenBoundaryTrace.lean",
+      "sha256": "95b6dbc6fe4c0a9b243bf7bba7613cc23f08fd85da42c34555e3c0f8c0b3c29a",
+      "publicImports": [
+        "ERK12WidthEighteenSixSlice",
+        "ERK12RawProtectedCyclicCut"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenNoLocalizedTail",
+      "source": "erk12-eighteen-native-no-localized-tail/ERK12WidthEighteenNoLocalizedTail.lean",
+      "sha256": "081385e814f694a2d76186ee56dc2b0c92ae48668a2163c162acbd68509639ca",
+      "publicImports": [
+        "ERK12WidthEighteenBoundaryTrace",
+        "ERK12RawProtectedFiveHReads",
+        "ERK12LocalizedReciprocalCalibration",
+        "ERK12WidthEighteenSaturatedRead"
+      ]
+    }
+  ]
+}

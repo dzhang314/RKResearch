@@ -1,0 +1,7 @@
+$ python3 -B circuit.py
+Anchored real guard: x,y,z= (0.15819883291812892, 0.15819883291812892) (0.393164938162067, 0.393164938162067) (0.6470478551210073, 0.6470478551210073)
+Last two ordinary roots: (0.11701339230642611, 0.11701339230642611) (0.7332383985004692, 0.7332383985004692)
+Virtual e0,e1 masses: -5.041070787926789e-08 (0.01038762620103507, 0.01038762620103507) ; e block determinant sign -1
+$ python3 -B modular.py 5527 646 2020 1020 4266 3653
+Virtual split prime and oriented algebraic-coordinate residues: 5527 [646, 2020, 1020, 4266, 3653]
+Independent literal modular place: 5527 ; exact flat conditions: 572 ; earliest nonflat example: ((((), (), (), (), ()),), 75)

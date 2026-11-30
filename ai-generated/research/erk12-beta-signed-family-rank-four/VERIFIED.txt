@@ -1,0 +1,5 @@
+$ python3 -B check.py
+Exact head: the three separate initial rough axes in V5, 7813 true early nulls through12; actual square and next triple separate.
+Quartic real ordinary clock brackets: [(Fraction(849087, 10000000), Fraction(84909, 1000000)), (Fraction(2664631, 10000000), Fraction(1332317, 5000000)), (Fraction(14641, 20000), Fraction(7320503, 10000000)), (Fraction(9121679, 10000000), Fraction(4560841, 5000000))]
+Signed e block determinant: -64/525 ; actual grade-five state / with C ranks: 2 / 4.
+Independent exact literal four-root trace: 275 rooted flats through11 with children ≤4; certified size-six unary failure: (((), (), (), ()), False)

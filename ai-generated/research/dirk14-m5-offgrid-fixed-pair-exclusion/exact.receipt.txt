@@ -1,0 +1,15 @@
+# Independent exact fixed-pair replay, both backends
+dirk14-m5-offgrid-terminal-repeat-exclusion 8
+Verified 1 direct mathematical endpoint manifests and all entries.
+202751: 10800 fixed pairs; nonzero cube-quotient product 157710; affine-quotient product 80555; 0 reduced constant quotients.
+  Homogeneous fixed-degree Sylvester product 104188; first/fallback 10800/0; 0 reduced quartic degree drops.
+202987: 10800 fixed pairs; nonzero cube-quotient product 136570; affine-quotient product 86074; 0 reduced constant quotients.
+  Homogeneous fixed-degree Sylvester product 42304; first/fallback 10800/0; 0 reduced quartic degree drops.
+Independent integer Bareiss and finite polynomial arithmetic agree.
+dirk14-m5-offgrid-terminal-repeat-exclusion 8
+Verified 1 direct mathematical endpoint manifests and all entries.
+202751: 10800 fixed pairs; nonzero cube-quotient product 157710; affine-quotient product 80555; 0 reduced constant quotients.
+  Homogeneous fixed-degree Sylvester product 104188; first/fallback 10800/0; 0 reduced quartic degree drops.
+202987: 10800 fixed pairs; nonzero cube-quotient product 136570; affine-quotient product 86074; 0 reduced constant quotients.
+  Homogeneous fixed-degree Sylvester product 42304; first/fallback 10800/0; 0 reduced quartic degree drops.
+Independent integer Bareiss and finite polynomial arithmetic agree with FLINT.

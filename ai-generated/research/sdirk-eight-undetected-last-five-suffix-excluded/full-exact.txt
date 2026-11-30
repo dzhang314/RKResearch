@@ -1,0 +1,58 @@
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+generic nonzero head; true sixth projection after d compensation star (0, 0, 12, 8, 7, 0) [(-1, -1, -1, -1, -1, -1), (0, 0, 4, 0, 1, 0), (0, 0, 4, 0, 3, 0)] F0,F1 [(0, 0, 4, 4, 2, 0), (0, 0, 4, 4, 3, 0)]
+original degree-two all-match fourth, before and after explicit paid constant-in-s factors star star (29, 20, 2) (22, 12, 2)
+height support star star bound bits 10122 10123 nominal 1278 den bits 31 1086
+height complete star star 178 10154 10123 4c45113165f452d3748062ff0d026a8627ec1f752be171f7224d7a9a80da7e1c
+original three-coefficient Hankel content and regular normalization resultant star 3 18 51 coprime, squarefree
+all original-calibration projections, paid scalar and true fixed-boundary unit 3 star star 20353 2922 [1008, 1896, 1260] rank-one 18^20 boundary 0 paid 648 combination 1
+all original-calibration projections, paid scalar and true fixed-boundary unit 3 star star 20353 17431 [1008, 1896, 1260] rank-one 18^20 boundary 0 paid 648 combination 1
+all original-calibration projections, paid scalar and true fixed-boundary unit 3 star star 28921 6095 [1008, 1896, 1260] rank-one 18^20 boundary 0 paid 648 combination 1
+all original-calibration projections, paid scalar and true fixed-boundary unit 3 star star 28921 22826 [1008, 1896, 1260] rank-one 18^20 boundary 0 paid 648 combination 1
+original degree-two all-match fourth, before and after explicit paid constant-in-s factors star arithmetic (31, 24, 2) (25, 15, 2)
+height support star arithmetic bound bits 10153 13623 nominal 1494 den bits 19 979
+height complete star arithmetic 239 13637 13623 c74d730d3270748416e2a537c41817ec22a75ceaafe8ab51c11ddc187f83450b
+original three-coefficient Hankel content and regular normalization resultant arithmetic 3 18 87 coprime, squarefree
+all original-calibration projections, paid scalar and true fixed-boundary unit 3 star arithmetic 20353 2922 [1224, 2283, 1530] rank-one 18^20 boundary 12 paid 852 combination 1
+all original-calibration projections, paid scalar and true fixed-boundary unit 3 star arithmetic 20353 17431 [1224, 2283, 1530] rank-one 18^20 boundary 12 paid 852 combination 1
+all original-calibration projections, paid scalar and true fixed-boundary unit 3 star arithmetic 28921 6095 [1224, 2283, 1530] rank-one 18^20 boundary 12 paid 852 combination 1
+all original-calibration projections, paid scalar and true fixed-boundary unit 3 star arithmetic 28921 22826 [1224, 2283, 1530] rank-one 18^20 boundary 12 paid 852 combination 1
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+generic nonzero head; true sixth projection after d compensation arithmetic (1, 0, 12, 8, 7, 0) [(1, 0, 4, 0, 0, 0), (1, 0, 4, 0, 2, 0), (1, 0, 4, 0, 3, 0)] F0,F1 [(1, 0, 4, 4, 2, 0), (1, 0, 4, 4, 3, 0)]
+original degree-two all-match fourth, before and after explicit paid constant-in-s factors arithmetic star (29, 20, 2) (22, 12, 2)
+height support arithmetic star bound bits 10733 10734 nominal 1278 den bits 31 1130
+height complete arithmetic star 189 10782 10734 cc4b0744302047b650126697a7d468e306b77f6a6537915da76613bdec102475
+all original-calibration projections, paid scalar and true fixed-boundary unit 3 arithmetic star 20353 2922 [1008, 1896, 1260] rank-one 18^20 boundary 0 paid 648 combination 1
+all original-calibration projections, paid scalar and true fixed-boundary unit 3 arithmetic star 20353 17431 [1008, 1896, 1260] rank-one 18^20 boundary 0 paid 648 combination 1
+all original-calibration projections, paid scalar and true fixed-boundary unit 3 arithmetic star 28921 6095 [1008, 1896, 1260] rank-one 18^20 boundary 0 paid 648 combination 1
+all original-calibration projections, paid scalar and true fixed-boundary unit 3 arithmetic star 28921 22826 [1008, 1896, 1260] rank-one 18^20 boundary 0 paid 648 combination 1
+original degree-two all-match fourth, before and after explicit paid constant-in-s factors arithmetic arithmetic (31, 24, 2) (25, 15, 2)
+height support arithmetic arithmetic bound bits 10661 14131 nominal 1494 den bits 19 1013
+height complete arithmetic arithmetic 248 14151 14131 e27d58b5ac9eb3c4efde74cd9f8e741242a4ef20f0912b3b7b0dfedd9ebf213b
+all original-calibration projections, paid scalar and true fixed-boundary unit 3 arithmetic arithmetic 20353 2922 [1224, 2283, 1530] rank-one 18^20 boundary 8 paid 856 combination 1
+all original-calibration projections, paid scalar and true fixed-boundary unit 3 arithmetic arithmetic 20353 17431 [1224, 2283, 1530] rank-one 18^20 boundary 8 paid 856 combination 1
+all original-calibration projections, paid scalar and true fixed-boundary unit 3 arithmetic arithmetic 28921 6095 [1224, 2283, 1530] rank-one 18^20 boundary 8 paid 856 combination 1
+all original-calibration projections, paid scalar and true fixed-boundary unit 3 arithmetic arithmetic 28921 22826 [1224, 2283, 1530] rank-one 18^20 boundary 8 paid 856 combination 1
+full undetected width-ten suffix bounded arithmetic certificate arithmeticArithmeticV17431At20353Boundary 8bab29e07471a777a4d6e2a6a999fd1591f31f71519084e797821ed1cdd2bc27
+full undetected width-ten suffix bounded arithmetic certificate arithmeticArithmeticV17431At20353Full 6a01e0eb3f48237f25e3c44ebe67a2cb3835d5238e16e3022d0c87a86d7c632e
+full undetected width-ten suffix bounded arithmetic certificate arithmeticArithmeticV22826At28921Boundary b2ef79d049d7402193d905c8fe0ccf09e8d44f034933b9eb7e7089877893813e
+full undetected width-ten suffix bounded arithmetic certificate arithmeticArithmeticV22826At28921Full 2db8d1a2001258bf5257936b496722a268ae91f9dc3f1eeb2f07c5f4d05751e7
+full undetected width-ten suffix bounded arithmetic certificate arithmeticArithmeticV2922At20353Boundary 9a96fdfd76ac838d836b7841edfd6dc92d39686166f803a121eb7421cacfda8d
+full undetected width-ten suffix bounded arithmetic certificate arithmeticArithmeticV2922At20353Full 8b2a218dec5ec15d52375355a78d4bb13aee24c9cf403ddca4ddfa0ab16add21
+full undetected width-ten suffix bounded arithmetic certificate arithmeticArithmeticV6095At28921Boundary 06b8c4fecdce72963cc9d3eb3a2b35c0918b224973d8025dd8a5da486fdf635c
+full undetected width-ten suffix bounded arithmetic certificate arithmeticArithmeticV6095At28921Full b97ce6fa0a867251b17b6f9f327930afcc6769020a6c2417b03f87eb42e0ff3f
+full undetected width-ten suffix bounded arithmetic certificate arithmeticStarV17431At20353Full d63e810a220106fd4b491afaff9b83d24d63ccd139adf2bf067746fed0a13cda
+full undetected width-ten suffix bounded arithmetic certificate arithmeticStarV22826At28921Full 23b0c2292760c01cb0830b33dfa22e343f1ca522a506b36b6976386f81f23558
+full undetected width-ten suffix bounded arithmetic certificate arithmeticStarV2922At20353Full 2732e6c88c6abf819d9425e1637adbaa4b29d68a6c13220fdfa3637825589795
+full undetected width-ten suffix bounded arithmetic certificate arithmeticStarV6095At28921Full 285ad60a055a892be50d555bf20783610049c9f2dd2fb29c2219fa8338401f87
+full undetected width-ten suffix bounded arithmetic certificate starArithmeticV17431At20353Boundary 0037804f2ecc8bd938ca41c5197c7b6a4aa3873dd4445640598755a1d5047605
+full undetected width-ten suffix bounded arithmetic certificate starArithmeticV17431At20353Full 4791026a280f83b3cb3b8e43c48866b38dd3e19ab64675ffc2227ed99e021f7d
+full undetected width-ten suffix bounded arithmetic certificate starArithmeticV22826At28921Boundary b684f2c9374540a39d4eb19c507874cc1a4dfaa7157eb3da7ef0a66e0cf455c6
+full undetected width-ten suffix bounded arithmetic certificate starArithmeticV22826At28921Full 1fd72ea6526bc380255b928d3fb88e14fc1c210614bf70e1c0c0e714d1a2d71b
+full undetected width-ten suffix bounded arithmetic certificate starArithmeticV2922At20353Boundary 0037804f2ecc8bd938ca41c5197c7b6a4aa3873dd4445640598755a1d5047605
+full undetected width-ten suffix bounded arithmetic certificate starArithmeticV2922At20353Full c94979dcac303777db89ff4f118cb30b423708805879c5bb4d4175c36b092fc4
+full undetected width-ten suffix bounded arithmetic certificate starArithmeticV6095At28921Boundary b684f2c9374540a39d4eb19c507874cc1a4dfaa7157eb3da7ef0a66e0cf455c6
+full undetected width-ten suffix bounded arithmetic certificate starArithmeticV6095At28921Full b025117fa69b002ef519f1334b2785dc92fcfe895fedd5c3f5706de54f057eb5
+full undetected width-ten suffix bounded arithmetic certificate starStarV17431At20353Full 4a797e74085cc355402788b09cbc3032b51021acef56d7c00e00dc8c03cc1c11
+full undetected width-ten suffix bounded arithmetic certificate starStarV22826At28921Full 963fe7704748a131fb25db53f534cbbacf19cfaaf2f248b244c5c0360d52426f
+full undetected width-ten suffix bounded arithmetic certificate starStarV2922At20353Full 56321c8c2b8e44a1674d70c33cda58de541dc818bc62a5a713b2f19deec98bed
+full undetected width-ten suffix bounded arithmetic certificate starStarV6095At28921Full c2807fd8909dff7227f57097439709f96bd7e4862da9205d2ec2544b1907f31a

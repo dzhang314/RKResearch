@@ -1,0 +1,20 @@
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+generic nonzero head; true sixth projection after d compensation star (0, 0, 12, 8, 7, 0) [(-1, -1, -1, -1, -1, -1), (0, 0, 4, 0, 1, 0), (0, 0, 4, 0, 3, 0)] F0,F1 [(0, 0, 4, 4, 2, 0), (0, 0, 4, 4, 3, 0)]
+original three-coefficient Hankel content and regular normalization resultant star 5 18 51 coprime, squarefree
+all original-calibration projections, paid scalar and true fixed-boundary unit 5 star star 38833 11785 [1008, 1896, 1260] rank-one 18^20 boundary 0 paid 648 combination 1
+original three-coefficient Hankel content and regular normalization resultant arithmetic 5 18 87 coprime, squarefree
+all original-calibration projections, paid scalar and true fixed-boundary unit 5 star arithmetic 38833 11785 [1224, 2283, 1530] rank-one 18^20 boundary 12 paid 852 combination 1
+all original-calibration projections, paid scalar and true fixed-boundary unit 5 arithmetic star 38833 11785 [1008, 1896, 1260] rank-one 18^20 boundary 0 paid 648 combination 1
+all original-calibration projections, paid scalar and true fixed-boundary unit 5 arithmetic arithmetic 38833 11785 [1224, 2283, 1530] rank-one 18^20 boundary 8 paid 856 combination 1
+all original-calibration projections, paid scalar and true fixed-boundary unit 5 star star 38833 27048 [1008, 1896, 1260] rank-one 18^20 boundary 0 paid 648 combination 1
+all original-calibration projections, paid scalar and true fixed-boundary unit 5 star arithmetic 38833 27048 [1224, 2283, 1530] rank-one 18^20 boundary 12 paid 852 combination 1
+all original-calibration projections, paid scalar and true fixed-boundary unit 5 arithmetic star 38833 27048 [1008, 1896, 1260] rank-one 18^20 boundary 0 paid 648 combination 1
+all original-calibration projections, paid scalar and true fixed-boundary unit 5 arithmetic arithmetic 38833 27048 [1224, 2283, 1530] rank-one 18^20 boundary 8 paid 856 combination 1
+all original-calibration projections, paid scalar and true fixed-boundary unit 5 star star 39503 14094 [1008, 1896, 1260] rank-one 18^20 boundary 0 paid 648 combination 1
+all original-calibration projections, paid scalar and true fixed-boundary unit 5 star arithmetic 39503 14094 [1224, 2283, 1530] rank-one 18^20 boundary 12 paid 852 combination 1
+all original-calibration projections, paid scalar and true fixed-boundary unit 5 arithmetic star 39503 14094 [1008, 1896, 1260] rank-one 18^20 boundary 0 paid 648 combination 1
+all original-calibration projections, paid scalar and true fixed-boundary unit 5 arithmetic arithmetic 39503 14094 [1224, 2283, 1530] rank-one 18^20 boundary 8 paid 856 combination 1
+all original-calibration projections, paid scalar and true fixed-boundary unit 5 star star 39503 25409 [1008, 1896, 1260] rank-one 18^20 boundary 0 paid 648 combination 1
+all original-calibration projections, paid scalar and true fixed-boundary unit 5 star arithmetic 39503 25409 [1224, 2283, 1530] rank-one 18^20 boundary 12 paid 852 combination 1
+all original-calibration projections, paid scalar and true fixed-boundary unit 5 arithmetic star 39503 25409 [1008, 1896, 1260] rank-one 18^20 boundary 0 paid 648 combination 1
+all original-calibration projections, paid scalar and true fixed-boundary unit 5 arithmetic arithmetic 39503 25409 [1224, 2283, 1530] rank-one 18^20 boundary 8 paid 856 combination 1

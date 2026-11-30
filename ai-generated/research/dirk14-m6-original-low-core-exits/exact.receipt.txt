@@ -1,0 +1,3 @@
+p=1237 six simple roots; counts=[90, 120, 90, 90, 120]; primitive products=[1076, 92, 274, 260, 135]; cleared products=[1185, 819, 1095, 876, 739]; modular/Fraction entrywise agree
+p=202751 six simple roots; counts=[90, 120, 90, 90, 120]; primitive products=[101454, 75071, 94300, 111446, 161665]; cleared products=[13650, 31435, 86910, 114867, 104339]; modular/Fraction entrywise agree
+PASS: two fixed split places; no moving parameters reduced

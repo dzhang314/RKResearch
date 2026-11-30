@@ -1,0 +1,4 @@
+ai-generated/research/dirk14-m4-cubic-hiding/README.md OK
+ai-generated/research/dirk14-width-nineteen-full-eleven-forces-marked-c2/README.md OK
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-ORDER-FOURTEEN.md OK
+../dirk14-width-nineteen-full-eleven-dispatch/SHA256SUMS OK

@@ -1,0 +1,2 @@
+p=1237 raw [708, 207], cleared [650, 915], counts [30, 60]; modular/Fraction agree
+p=202751 raw [43408, 68561], cleared [81736, 72054], counts [30, 60]; modular/Fraction agree

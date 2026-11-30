@@ -1,0 +1,4 @@
+dirk14-m6-original-low-core-exits 8
+dirk14-m6-corefree-constant-reflection-quintic 8
+dirk14-m6-corefree-affine-quintic-clean-exclusion 9
+Verified 3 direct mathematical endpoint manifests and all entries.

@@ -1,0 +1,8 @@
+dirk14-width-nineteen-full-eleven-dispatch 8
+dirk14-m5-two-two-zero-pool-unsaturated-exclusion 8
+Verified 2 direct mathematical endpoint manifests and all entries.
+1237: 6 self / 30 unequal contacts 1016/263; 30 rank-five cohorts and nonzero head differences 1071.
+1361: 6 self / 30 unequal contacts 1237/141; 30 rank-five cohorts and nonzero head differences 416.
+202751: 6 self / 30 unequal contacts 106759/119350; 30 rank-five cohorts and nonzero head differences 47198.
+202987: 6 self / 30 unequal contacts 39960/103991; 30 rank-five cohorts and nonzero head differences 46676.
+Independent modular elimination and integral Bareiss agree; FLINT independently agrees.

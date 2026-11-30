@@ -1,0 +1,7 @@
+Exact physical V7 degree-seven moment operator: three causal multipliers have gcd 1 over the cubic field.
+kappa=-1/4 exact common gcd [1]
+kappa=-1/4 first=r resultant gcd [1]
+kappa=-1/4 first=t norm gcd [1]
+kappa=0 exact common gcd [1]
+kappa=0 first=r resultant gcd [1]
+kappa=0 first=t norm gcd [1]

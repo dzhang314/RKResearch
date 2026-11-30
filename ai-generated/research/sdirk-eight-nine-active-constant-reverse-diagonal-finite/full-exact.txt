@@ -1,0 +1,64 @@
+raw exact grades True True (2, 20, 3, 0) (5, 49, 6, 1) (5, 46, 6, 1) (0, 11, 3, 1) (0, 8, 3, 1) (0, 15, 2, 0)
+fully paid rear original grades True True (2, 11, 3, 0) (5, 16, 6, 1) (5, 16, 6, 1) (0, 9, 3, 1) (0, 8, 3, 1) (0, 6, 2, 0)
+genuine restricted front fifth True (3, 23, 5, 1)
+genuine restricted front fifth True (3, 23, 5, 1)
+true strengthened front True (0, 138, 27, 0) (0, 30, 11, 1) {'g': 12, 'LaLb': 4}
+original free-fourth singular diagonal True (0, 21, 0, 0)
+raw exact grades True False (6, 20, 3, 0) (8, 51, 6, 1) (8, 51, 6, 1) (0, 11, 3, 1) (0, 8, 3, 1) (0, 15, 2, 0)
+fully paid rear original grades True False (6, 11, 3, 0) (8, 16, 6, 1) (8, 16, 6, 1) (0, 9, 3, 1) (0, 8, 3, 1) (0, 6, 2, 0)
+raw exact grades False True (2, 20, 3, 1) (5, 49, 6, 1) (5, 46, 6, 1) (0, 11, 3, 1) (0, 8, 3, 1) (0, 15, 2, 1)
+fully paid rear original grades False True (2, 11, 3, 1) (5, 16, 6, 1) (5, 16, 6, 1) (0, 9, 3, 1) (0, 8, 3, 1) (0, 6, 2, 1)
+genuine restricted front fifth False (3, 23, 5, 1)
+genuine restricted front fifth False (3, 23, 5, 1)
+true strengthened front False (0, 138, 27, 1) (0, 30, 11, 1) {'g': 12, 'LaLb': 4}
+original free-fourth singular diagonal False (0, 21, 0, 1)
+raw exact grades False False (6, 20, 3, 1) (8, 51, 6, 1) (8, 51, 6, 1) (0, 11, 3, 1) (0, 8, 3, 1) (0, 15, 2, 1)
+fully paid rear original grades False False (6, 11, 3, 1) (8, 16, 6, 1) (8, 16, 6, 1) (0, 9, 3, 1) (0, 8, 3, 1) (0, 6, 2, 1)
+two full leading-preserved diagonal projections 30119 4375 True True 1767 1767 1767 fixed-diagonal fourth/front coprime 27 11
+two full leading-preserved diagonal projections 30119 4375 True False 3638 3638 3001 fixed-diagonal fourth/front coprime 56 11
+two full leading-preserved diagonal projections 30119 4375 False True 1767 1767 1767 fixed-diagonal fourth/front coprime 27 11
+two full leading-preserved diagonal projections 30119 4375 False False 3638 3638 2970 fixed-diagonal fourth/front coprime 56 11
+two full leading-preserved diagonal projections 30119 25744 True True 1767 1767 1767 fixed-diagonal fourth/front coprime 27 11
+two full leading-preserved diagonal projections 30119 25744 True False 3638 3638 3001 fixed-diagonal fourth/front coprime 56 11
+two full leading-preserved diagonal projections 30119 25744 False True 1767 1767 1767 fixed-diagonal fourth/front coprime 27 11
+two full leading-preserved diagonal projections 30119 25744 False False 3638 3638 2970 fixed-diagonal fourth/front coprime 56 11
+two full leading-preserved diagonal projections 30137 8208 True True 1767 1767 1767 fixed-diagonal fourth/front coprime 27 11
+two full leading-preserved diagonal projections 30137 8208 True False 3638 3638 3001 fixed-diagonal fourth/front coprime 56 11
+two full leading-preserved diagonal projections 30137 8208 False True 1767 1767 1767 fixed-diagonal fourth/front coprime 27 11
+two full leading-preserved diagonal projections 30137 8208 False False 3638 3638 2970 fixed-diagonal fourth/front coprime 56 11
+two full leading-preserved diagonal projections 30137 21929 True True 1767 1767 1767 fixed-diagonal fourth/front coprime 27 11
+two full leading-preserved diagonal projections 30137 21929 True False 3638 3638 3001 fixed-diagonal fourth/front coprime 56 11
+two full leading-preserved diagonal projections 30137 21929 False True 1767 1767 1767 fixed-diagonal fourth/front coprime 27 11
+two full leading-preserved diagonal projections 30137 21929 False False 3638 3638 2970 fixed-diagonal fourth/front coprime 56 11
+nine-live finite-diagonal arithmetic receipt aacv21929At30137 cccf48ad74cb1f5defccb0a798bc73421904a9e5c76e550d2f8977aabf2518ef
+nine-live finite-diagonal arithmetic receipt aacv25744At30119 b71bda8017b9936933bf8232024abd9baf1297dec4d99e5f97f91fbe9ee87ce1
+nine-live finite-diagonal arithmetic receipt aacv4375At30119 991bd75b0b5060c415326fad587a96f90190394555b2358a49f6a7a7be8ea391
+nine-live finite-diagonal arithmetic receipt aacv8208At30137 d070fd7f0c80634e111ef9e280a0aff6a0396349927c3bcfd3744f42e76f9954
+nine-live finite-diagonal arithmetic receipt aadv21929At30137 dd6f06e4f4195e8e9b8b4f7a3e0c7994b3c911e89436d8dc6940aeb19c6f41bf
+nine-live finite-diagonal arithmetic receipt aadv25744At30119 b2c39d1473e21765d650a57281715c33673d836d92e421709f9169c9ed2aa752
+nine-live finite-diagonal arithmetic receipt aadv4375At30119 3f5fa5edd51708b2a169e746112d4d60dbdf58dca8a901a106089901b39004ca
+nine-live finite-diagonal arithmetic receipt aadv8208At30137 0ff988b9661352656a179f711ed40d374889193213bf142967c0ecafded33a2c
+nine-live finite-diagonal arithmetic receipt ascv21929At30137 e4bdb3e66fb960d63d3227903684f239bffe060f51272181f2d2eed13c061a1a
+nine-live finite-diagonal arithmetic receipt ascv25744At30119 ae025cc258ddcf7f3d1812495c698cbdbccbf27cd8667666f5530f06a2421c87
+nine-live finite-diagonal arithmetic receipt ascv4375At30119 06f30a63f23dfb72c388ad2f0fd734cd854837ab534f850eeda0ff075d659b95
+nine-live finite-diagonal arithmetic receipt ascv8208At30137 9e683fd0235b34a683d4af350047ade1667f6dd2ee0e38c5977ec67a247f24d7
+nine-live finite-diagonal arithmetic receipt asdv21929At30137 e4bdb3e66fb960d63d3227903684f239bffe060f51272181f2d2eed13c061a1a
+nine-live finite-diagonal arithmetic receipt asdv25744At30119 ae025cc258ddcf7f3d1812495c698cbdbccbf27cd8667666f5530f06a2421c87
+nine-live finite-diagonal arithmetic receipt asdv4375At30119 06f30a63f23dfb72c388ad2f0fd734cd854837ab534f850eeda0ff075d659b95
+nine-live finite-diagonal arithmetic receipt asdv8208At30137 9e683fd0235b34a683d4af350047ade1667f6dd2ee0e38c5977ec67a247f24d7
+nine-live finite-diagonal arithmetic receipt sacv21929At30137 70aee81668740f26d82f7ec733e95b9c9339a1c24632517b157643d6edc99d80
+nine-live finite-diagonal arithmetic receipt sacv25744At30119 e147d7f3008085c3aa5a7e1871b024fb648660ea88b54ada60f9278aaa063622
+nine-live finite-diagonal arithmetic receipt sacv4375At30119 206724d05186dce7b01946cb9619b2e29c0057c134ebb93a7822944ff0d47516
+nine-live finite-diagonal arithmetic receipt sacv8208At30137 1e5fe5a02c9dd5ee118f074c7c5002bb3a5db4379a8a95557d979b66daaef77e
+nine-live finite-diagonal arithmetic receipt sadv21929At30137 83a81d0ecb860cdc9bd88b10d53cf4816e092a609283aebedbdc5fd228047000
+nine-live finite-diagonal arithmetic receipt sadv25744At30119 30cf9d9139f4aafac62963a07411db8dc7c6cc815a512066ed7bd7b873c604fb
+nine-live finite-diagonal arithmetic receipt sadv4375At30119 7ede6ea8f20671ca4f9c1132139ab60000fefafc935216d22b8c3e67b6499a2d
+nine-live finite-diagonal arithmetic receipt sadv8208At30137 c943d6c7a1b0a517d166c0c4d1eea04c8ea7ede3875496c6726db8e0ab2b0cb8
+nine-live finite-diagonal arithmetic receipt sscv21929At30137 d04e447f28adce4e56b072fe53694987d2590dede8a5dfc99acb9be1daaee58c
+nine-live finite-diagonal arithmetic receipt sscv25744At30119 e823f2ea385810dbe8e06270a08e1c6d8b133674337a0cc04c3a30324ab4d789
+nine-live finite-diagonal arithmetic receipt sscv4375At30119 d4efae0f0b7a953346f8ec9bdeb8af90b103cf41fd8891a2b835ebddafef44d3
+nine-live finite-diagonal arithmetic receipt sscv8208At30137 e3592ac89c7f26002c7771a904b074d079f1f076b6255861993945bcd034eda8
+nine-live finite-diagonal arithmetic receipt ssdv21929At30137 d04e447f28adce4e56b072fe53694987d2590dede8a5dfc99acb9be1daaee58c
+nine-live finite-diagonal arithmetic receipt ssdv25744At30119 e823f2ea385810dbe8e06270a08e1c6d8b133674337a0cc04c3a30324ab4d789
+nine-live finite-diagonal arithmetic receipt ssdv4375At30119 d4efae0f0b7a953346f8ec9bdeb8af90b103cf41fd8891a2b835ebddafef44d3
+nine-live finite-diagonal arithmetic receipt ssdv8208At30137 e3592ac89c7f26002c7771a904b074d079f1f076b6255861993945bcd034eda8

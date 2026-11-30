@@ -1,0 +1,6 @@
+dirk14-width-nineteen-full-eleven-dispatch 8
+dirk14-m5-one-one-invisible-literal-suffix 8
+dirk14-m5-one-one-raw-cubic-suffix 8
+dirk14-m5-one-one-invisible-late-head-exclusion 9
+dirk14-m4-one-one-euler-shadow 8
+Verified 5 direct mathematical endpoint manifests and all entries.

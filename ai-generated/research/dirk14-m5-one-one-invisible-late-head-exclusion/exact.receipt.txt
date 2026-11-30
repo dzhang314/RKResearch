@@ -1,0 +1,10 @@
+dirk14-width-nineteen-full-eleven-dispatch 8
+dirk14-m5-one-one-local-nonidentity-chronology 5
+dirk14-m5-one-one-invisible-literal-suffix 8
+dirk14-m4-one-one-invisible-late-head-exclusion 8
+Verified 4 direct mathematical endpoint manifests and all entries.
+1237: 30 unequal centers 263; 720 each (six reads/pivot/quadratic-fit Sylvester) (793, 153, 766); 7920 checked determinants.
+1361: 30 unequal centers 141; 720 each (six reads/pivot/quadratic-fit Sylvester) (242, 388, 1073); 7920 checked determinants.
+202751: 30 unequal centers 119350; 720 each (six reads/pivot/quadratic-fit Sylvester) (166469, 8012, 11557); 7920 checked determinants.
+202987: 30 unequal centers 103991; 720 each (six reads/pivot/quadratic-fit Sylvester) (123196, 102074, 12566); 7920 checked determinants.
+Finite elimination and integer Bareiss agree; FLINT agrees independently.

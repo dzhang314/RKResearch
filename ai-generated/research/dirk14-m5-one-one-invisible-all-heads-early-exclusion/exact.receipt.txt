@@ -1,0 +1,12 @@
+dirk14-width-nineteen-full-eleven-dispatch 8
+dirk14-m5-one-one-local-nonidentity-chronology 5
+dirk14-m5-one-one-invisible-literal-suffix 8
+dirk14-m5-one-one-raw-cubic-suffix 8
+dirk14-m4-one-one-early-heads-tail-kernel 8
+dirk14-m4-one-one-zero-first-clean-exclusion 4
+Verified 6 direct mathematical endpoint manifests and all entries.
+1237: six nonresonant degree-five anchors and 120 nonzero signed resultants; product 1041.
+1361: six nonresonant degree-five anchors and 120 nonzero signed resultants; product 36.
+202751: six nonresonant degree-five anchors and 120 nonzero signed resultants; product 82578.
+202987: six nonresonant degree-five anchors and 120 nonzero signed resultants; product 101375.
+Independent stdlib Euclidean polynomial, gcd and resultant checks agree with FLINT.

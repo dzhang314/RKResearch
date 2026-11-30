@@ -1,0 +1,3 @@
+Modular Bezout 101 [78, 0, 96, 29, 81, 53] [13, 79, 69, 78, 63, 48] resultant residue 99
+Modular Bezout 103 [97, 69, 18, 45, 37, 57] [50, 55, 19, 20, 101, 46] resultant residue 4
+Integer Bareiss resultant 5275013808433623111

@@ -1,0 +1,7 @@
+dirk14-width-nineteen-full-eleven-dispatch 8
+dirk14-m5-one-one-local-nonidentity-chronology 5
+dirk14-m5-one-one-invisible-literal-suffix 8
+dirk14-m5-one-one-raw-cubic-suffix 8
+dirk14-m4-one-one-early-heads-tail-kernel 8
+dirk14-m4-one-one-zero-first-clean-exclusion 4
+Verified 6 direct mathematical endpoint manifests and all entries.

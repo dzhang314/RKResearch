@@ -1,0 +1,4 @@
+p=1237: 30 no-half-knot guards, nonzero product 1053
+p=202751: 30 no-half-knot guards, nonzero product 142408
+PASS: 30 signed exact terminal tap checks through degree two
+PASS: 324 exact signed original row coefficient checks

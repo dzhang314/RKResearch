@@ -1,0 +1,188 @@
+{
+  "version": 1,
+  "baseline": "0b368f8324e4081fef9e1fcaed22cc555cf5fea8",
+  "relativeTo": "ai-generated/research",
+  "lean": {
+    "release": "4.36.0",
+    "commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+  },
+  "projectImportsAlreadyInBaseline": {
+    "ERK12NativeAnchoredDerivativeFamily": {
+      "source": "ai-generated/research/erk12-native-anchored-derivative-family/ERK12NativeAnchoredDerivativeFamily.lean",
+      "sha256": "db361401e6a67a8643cd296abe459af28fcd02e16b3fd41b2ea07e8123666533"
+    },
+    "ERK12NativeAnchoredScalarAdvance": {
+      "source": "ai-generated/research/erk12-native-anchored-scalar-advance/ERK12NativeAnchoredScalarAdvance.lean",
+      "sha256": "1de63fe184924ebb2567c33befe6ea4708c6d4e209145a2977515543303f73bf"
+    },
+    "ERK12NativeAnchoredScalarSurjection": {
+      "source": "ai-generated/research/erk12-native-anchored-scalar-surjection/ERK12NativeAnchoredScalarSurjection.lean",
+      "sha256": "4dbab459036fa5ff996e09158374151e5f89b4a570acf073249cb18f50833c7c"
+    },
+    "ERK12NativeCardinalPairBezout": {
+      "source": "ai-generated/research/erk12-native-cardinal-pair-exact-bezout/ERK12NativeCardinalPairBezout.lean",
+      "sha256": "663f3bbbe028f7ebe3d9beeab70fd9f56b1c9d17e44139f232f8f6e93dd90d3b"
+    },
+    "ERK12NativeCompletionReadMultiplier": {
+      "source": "ai-generated/research/erk12-native-completion-read-multiplier/ERK12NativeCompletionReadMultiplier.lean",
+      "sha256": "b867d75f0d4a3acb9b0ef9aa73c9fe1c66e2c4a4fb294f6811b78f263e91fadf"
+    },
+    "ERK12NativeCompletionZeroRead": {
+      "source": "ai-generated/research/erk12-native-completion-zero-read/ERK12NativeCompletionZeroRead.lean",
+      "sha256": "e958fa45089b96e3b131f901b5c4c1b3694fb319ca4e6b3dc8455cf3facba938"
+    },
+    "ERK12NativeJacobiCompletionScalar": {
+      "source": "ai-generated/research/erk12-native-jacobi-completion-scalar/ERK12NativeJacobiCompletionScalar.lean",
+      "sha256": "bf5f6d8872212f91fd458bfd0a9fed9cc5167c1a7346905114459f53bf2d14fb"
+    },
+    "ERK12NativeMissingQuadraticRigidity": {
+      "source": "ai-generated/research/erk12-native-missing-quadratic-rigidity/ERK12NativeMissingQuadraticRigidity.lean",
+      "sha256": "a1610b7a64d7f6b26af40ddb6c8024e5a5ffb0679689948d9866d347d1d71831"
+    },
+    "ERK12WidthEighteenMixedPrefixMaskPayment": {
+      "source": "ai-generated/research/erk12-eighteen-native-mixed-prefix-mask-payment/ERK12WidthEighteenMixedPrefixMaskPayment.lean",
+      "sha256": "2ef69bcb05396b6fd1aeece44a7320744bd3e38e5068b0a4467c0d29bfd9e98b"
+    },
+    "ERK12WidthEighteenModelOpeningTies": {
+      "source": "ai-generated/research/erk12-eighteen-native-model-opening-ties/ERK12WidthEighteenModelOpeningTies.lean",
+      "sha256": "2ec14c917d816b00ba0ed5c164ffdf93a98d83ecd1d3036b3217863fa44d966d"
+    },
+    "ERK12WidthEighteenQZeroRealModels": {
+      "source": "ai-generated/research/erk12-eighteen-native-qzero-five-constants/ERK12WidthEighteenQZeroRealModels.lean",
+      "sha256": "964b8a575d002aa06f88794be0439979c8f3fa9b660625ab87bc112380edf92d"
+    },
+    "ERKNativeClockBlockLinearReads": {
+      "source": "ai-generated/research/erk12-native-clock-block-linear-reads/ERKNativeClockBlockLinearReads.lean",
+      "sha256": "ed09d3461b2ad570e3de96e17839d442cb62f650b6e94066c35b40fa878b7198"
+    },
+    "ERKNativeFiniteClockFactors": {
+      "source": "ai-generated/research/erk12-native-finite-clock-factors/ERKNativeFiniteClockFactors.lean",
+      "sha256": "79759ea2c159bc85b8938cd1429aebd147039b7b5befcf1fc2b38508f1b3a206"
+    }
+  },
+  "directExternalImportsOfDelta": [
+    "Mathlib.Algebra.Polynomial.Monic",
+    "Mathlib.Data.Finset.Card",
+    "Mathlib.Data.Nat.Find",
+    "Mathlib.Tactic.FieldSimp",
+    "Mathlib.Tactic.LinearCombination",
+    "Mathlib.Tactic.NormNum",
+    "Mathlib.Tactic.Ring"
+  ],
+  "orderedSources": [
+    {
+      "module": "ERK12WidthEighteenClockMarkState",
+      "source": "erk12-eighteen-native-paid-clock-mark-step/ERK12WidthEighteenClockMarkState.lean",
+      "sha256": "15be6164e435205193d805adf60573d85516f687de31aa3af2a90d2babcc3333",
+      "imports": [
+        "ERK12WidthEighteenModelOpeningTies",
+        "ERK12WidthEighteenMixedPrefixMaskPayment",
+        "ERKNativeFiniteClockFactors",
+        "ERK12NativeAnchoredScalarAdvance",
+        "Mathlib.Tactic.LinearCombination",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    {
+      "module": "ERKNativeClockBlockEventSet",
+      "source": "erk12-native-clock-block-event-set/ERKNativeClockBlockEventSet.lean",
+      "sha256": "e6e36caed997639323e22dc7b87e8a9c05461f93391fcc677575f0cf33cf2f30",
+      "imports": [
+        "ERKNativeClockBlockLinearReads",
+        "Mathlib.Data.Finset.Card",
+        "Mathlib.Data.Nat.Find"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenClockEventGeometry",
+      "source": "erk12-eighteen-native-clock-event-geometry/ERK12WidthEighteenClockEventGeometry.lean",
+      "sha256": "75c2c6b5e0c5d334f44d9f609c7d3ad8b6031aecadca6be28a8e53000a9fd429",
+      "imports": [
+        "ERK12WidthEighteenClockMarkState",
+        "ERKNativeClockBlockEventSet",
+        "Mathlib.Tactic.NormNum"
+      ]
+    },
+    {
+      "module": "ERK12NativeJacobiResidualCorrection",
+      "source": "erk12-native-jacobi-residual-correction/ERK12NativeJacobiResidualCorrection.lean",
+      "sha256": "6e3f5672a38a9b7d3abea5d1e3b8477a278b6b7731f5c420987e29ae82915fb3",
+      "imports": [
+        "ERK12NativeAnchoredDerivativeFamily",
+        "ERK12NativeJacobiCompletionScalar",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.LinearCombination",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    {
+      "module": "ERK12NativeCompletionNonzeroRead",
+      "source": "erk12-native-completion-nonzero-read/ERK12NativeCompletionNonzeroRead.lean",
+      "sha256": "9be3e9c3de5d4c87230569c28660d7a8d567bea64440c56f3a6939ec580bf270",
+      "imports": [
+        "ERK12NativeCompletionReadMultiplier",
+        "ERK12NativeJacobiResidualCorrection",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.LinearCombination",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    {
+      "module": "ERK12NativeFixedCompletionJacobi",
+      "source": "erk12-native-fixed-completion-jacobi/ERK12NativeFixedCompletionJacobi.lean",
+      "sha256": "96662794691335ae3fb50ab19148d77de22091dfc01a3850f0986918401d2954",
+      "imports": [
+        "ERK12NativeCardinalPairBezout",
+        "Mathlib.Algebra.Polynomial.Monic",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.LinearCombination",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    {
+      "module": "ERK12NativeFixedModelCompletionExit",
+      "source": "erk12-native-fixed-model-completion-exit/ERK12NativeFixedModelCompletionExit.lean",
+      "sha256": "4ce4db1b36be4c068fc31648fc01d96c47bfe68ffebe8be11a95db8be5d5f945",
+      "imports": [
+        "ERK12NativeCompletionNonzeroRead",
+        "ERK12NativeCompletionZeroRead",
+        "ERK12NativeFixedCompletionJacobi",
+        "Mathlib.Tactic.NormNum"
+      ]
+    },
+    {
+      "module": "ERK12NativeMissingDerivativeFamilyExit",
+      "source": "erk12-native-missing-derivative-family-exit/ERK12NativeMissingDerivativeFamilyExit.lean",
+      "sha256": "bf30ce32537cf643de8b4a9da5e68195c02a97139b0f2a820055857d598c6bc8",
+      "imports": [
+        "ERK12NativeAnchoredDerivativeFamily",
+        "ERK12NativeMissingQuadraticRigidity"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenQZeroRankFourPaidExits",
+      "source": "erk12-eighteen-native-qzero-rank-four-paid-exits/ERK12WidthEighteenQZeroRankFourPaidExits.lean",
+      "sha256": "671e864edead5ddcea51a22a8297020e140a293d188b1322cea25c5aac90e821",
+      "imports": [
+        "ERK12WidthEighteenClockMarkState",
+        "ERK12NativeAnchoredScalarSurjection",
+        "ERK12NativeFixedModelCompletionExit",
+        "ERK12NativeMissingDerivativeFamilyExit"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenQZeroRankFourReal",
+      "source": "erk12-eighteen-native-qzero-rank-four-exit/ERK12WidthEighteenQZeroRankFourReal.lean",
+      "sha256": "75c4fe2e3dd2ab730ba6ccea6aec0ebfe96a04c4c9d4819748db34b410c9f46f",
+      "imports": [
+        "ERK12WidthEighteenClockEventGeometry",
+        "ERK12WidthEighteenQZeroRankFourPaidExits",
+        "ERK12WidthEighteenQZeroRealModels",
+        "Mathlib.Tactic.NormNum"
+      ]
+    }
+  ]
+}

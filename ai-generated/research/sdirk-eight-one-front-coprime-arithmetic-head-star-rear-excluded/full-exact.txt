@@ -1,0 +1,90 @@
+coprime generic fifth s/g False 0 (0, 21, 24, 0, 1) (0, 7, 12, 0, 1) [0, 0, 6, 0, 0, 0, 0, 1]
+true four cubic original determinant paid factorization 0 (0, 53, 19, 1) (0, 12, 7, 1)
+original lifted outer univariate full 599 599 599 43 2428 2452
+original lifted outer univariate pole 284 284 284 22 1208 1255
+true outer squarefree union 0 599 284 1134 520 1534
+actual arithmetic head four cubic determinant 20353 2922 0 rows [(3, 4, 4), (3, 4, 4), (3, 0, 3), (3, 105, 45)] D (0, 12, 7) nodal (0, 113, 55) gcd with diagonal (0, 0, 0)
+actual arithmetic head/star residual cleaned full diagonal 0 (53, 19) 599 567
+four cubic rank/finite bases 20353 2922 0 Counter({(1, 7, 19, 1): 535, (2, 7, 19, 1): 32})
+fifth common gcd and head/rear boundaries Counter({(1, 1, (), 3, 3, 3, -1): 396, (1, 1, (), 3, 3, 3, 3): 63, (1, 1, ('pole', 'radq'), 3, 3, 3, -1): 60, (2, 0, (), 3, 3, 3, 3): 32, (1, 0, (), 3, 3, 3, 3): 16})
+actual missing-sixth tests Counter({('sixth', 2, 5, 0, -1): 459})
+actual arithmetic head four cubic determinant 20353 17431 0 rows [(3, 4, 4), (3, 4, 4), (3, 0, 3), (3, 105, 45)] D (0, 12, 7) nodal (0, 113, 55) gcd with diagonal (0, 0, 0)
+actual arithmetic head/star residual cleaned full diagonal 0 (53, 19) 599 567
+four cubic rank/finite bases 20353 17431 0 Counter({(1, 7, 19, 1): 535, (2, 7, 19, 1): 32})
+fifth common gcd and head/rear boundaries Counter({(1, 1, (), 3, 3, 3, -1): 396, (1, 1, (), 3, 3, 3, 3): 63, (1, 1, ('pole', 'radq'), 3, 3, 3, -1): 60, (2, 0, (), 3, 3, 3, 3): 32, (1, 0, (), 3, 3, 3, 3): 16})
+actual missing-sixth tests Counter({('sixth', 2, 5, 0, -1): 459})
+actual arithmetic head four cubic determinant 28921 6095 0 rows [(3, 4, 4), (3, 4, 4), (3, 0, 3), (3, 105, 45)] D (0, 12, 7) nodal (0, 113, 55) gcd with diagonal (0, 0, 0)
+actual arithmetic head/star residual cleaned full diagonal 0 (53, 19) 599 567
+four cubic rank/finite bases 28921 6095 0 Counter({(1, 7, 19, 1): 535, (2, 7, 19, 1): 32})
+fifth common gcd and head/rear boundaries Counter({(1, 1, (), 3, 3, 3, -1): 396, (1, 1, (), 3, 3, 3, 3): 63, (1, 1, ('pole', 'radq'), 3, 3, 3, -1): 60, (2, 0, (), 3, 3, 3, 3): 32, (1, 0, (), 3, 3, 3, 3): 16})
+actual missing-sixth tests Counter({('sixth', 2, 5, 0, -1): 459})
+actual arithmetic head four cubic determinant 28921 22826 0 rows [(3, 4, 4), (3, 4, 4), (3, 0, 3), (3, 105, 45)] D (0, 12, 7) nodal (0, 113, 55) gcd with diagonal (0, 0, 0)
+actual arithmetic head/star residual cleaned full diagonal 0 (53, 19) 599 567
+four cubic rank/finite bases 28921 22826 0 Counter({(1, 7, 19, 1): 535, (2, 7, 19, 1): 32})
+fifth common gcd and head/rear boundaries Counter({(1, 1, (), 3, 3, 3, -1): 396, (1, 1, (), 3, 3, 3, 3): 63, (1, 1, ('pole', 'radq'), 3, 3, 3, -1): 60, (2, 0, (), 3, 3, 3, 3): 32, (1, 0, (), 3, 3, 3, 3): 16})
+actual missing-sixth tests Counter({('sixth', 2, 5, 0, -1): 459})
+coprime generic fifth s/g False 1 (0, 21, 24, 0, 1) (0, 7, 12, 0, 1) [0, 0, 0, 6, 0, 0, 0, 1]
+true four cubic original determinant paid factorization 1 (0, 53, 19, 1) (0, 12, 7, 1)
+original lifted outer univariate full 599 599 599 45 2540 2566
+original lifted outer univariate pole 284 284 284 23 1286 1312
+true outer squarefree union 1 599 284 1134 520 1534
+actual arithmetic head four cubic determinant 20353 2922 1 rows [(3, 4, 4), (3, 4, 4), (3, 0, 3), (3, 105, 45)] D (0, 12, 7) nodal (0, 113, 55) gcd with diagonal (0, 0, 0)
+actual arithmetic head/star residual cleaned full diagonal 1 (53, 19) 599 567
+four cubic rank/finite bases 20353 2922 1 Counter({(1, 7, 19, 1): 535, (2, 7, 19, 1): 32})
+fifth common gcd and head/rear boundaries Counter({(1, 1, (), 3, 3, 3, -1): 396, (1, 1, (), 3, 3, 3, 3): 63, (1, 1, ('pole', 'radq'), 3, 3, 3, -1): 60, (2, 0, (), 3, 3, 3, 3): 32, (1, 0, (), 3, 3, 3, 3): 16})
+actual missing-sixth tests Counter({('sixth', 2, 5, 0, -1): 459})
+actual arithmetic head four cubic determinant 20353 17431 1 rows [(3, 4, 4), (3, 4, 4), (3, 0, 3), (3, 105, 45)] D (0, 12, 7) nodal (0, 113, 55) gcd with diagonal (0, 0, 0)
+actual arithmetic head/star residual cleaned full diagonal 1 (53, 19) 599 567
+four cubic rank/finite bases 20353 17431 1 Counter({(1, 7, 19, 1): 535, (2, 7, 19, 1): 32})
+fifth common gcd and head/rear boundaries Counter({(1, 1, (), 3, 3, 3, -1): 396, (1, 1, (), 3, 3, 3, 3): 63, (1, 1, ('pole', 'radq'), 3, 3, 3, -1): 60, (2, 0, (), 3, 3, 3, 3): 32, (1, 0, (), 3, 3, 3, 3): 16})
+actual missing-sixth tests Counter({('sixth', 2, 5, 0, -1): 459})
+actual arithmetic head four cubic determinant 28921 6095 1 rows [(3, 4, 4), (3, 4, 4), (3, 0, 3), (3, 105, 45)] D (0, 12, 7) nodal (0, 113, 55) gcd with diagonal (0, 0, 0)
+actual arithmetic head/star residual cleaned full diagonal 1 (53, 19) 599 567
+four cubic rank/finite bases 28921 6095 1 Counter({(1, 7, 19, 1): 535, (2, 7, 19, 1): 32})
+fifth common gcd and head/rear boundaries Counter({(1, 1, (), 3, 3, 3, -1): 396, (1, 1, (), 3, 3, 3, 3): 63, (1, 1, ('pole', 'radq'), 3, 3, 3, -1): 60, (2, 0, (), 3, 3, 3, 3): 32, (1, 0, (), 3, 3, 3, 3): 16})
+actual missing-sixth tests Counter({('sixth', 2, 5, 0, -1): 459})
+actual arithmetic head four cubic determinant 28921 22826 1 rows [(3, 4, 4), (3, 4, 4), (3, 0, 3), (3, 105, 45)] D (0, 12, 7) nodal (0, 113, 55) gcd with diagonal (0, 0, 0)
+actual arithmetic head/star residual cleaned full diagonal 1 (53, 19) 599 567
+four cubic rank/finite bases 28921 22826 1 Counter({(1, 7, 19, 1): 535, (2, 7, 19, 1): 32})
+fifth common gcd and head/rear boundaries Counter({(1, 1, (), 3, 3, 3, -1): 396, (1, 1, (), 3, 3, 3, 3): 63, (1, 1, ('pole', 'radq'), 3, 3, 3, -1): 60, (2, 0, (), 3, 3, 3, 3): 32, (1, 0, (), 3, 3, 3, 3): 16})
+actual missing-sixth tests Counter({('sixth', 2, 5, 0, -1): 459})
+arithmetic-head star-rear staged height and kernel receipt s0Etale0At20353 6189f56094611621e435b12c5b7a878e1fa20e25d97bab9f7164a4e097cf4c42
+arithmetic-head star-rear staged height and kernel receipt s0Etale0At28921 b06bf8c9f1bd777578ba0545eaeacb489c06309684d95d6033139abf5005d03b
+arithmetic-head star-rear staged height and kernel receipt s0Etale1At20353 ba8f9730c35564e7822450049e784885fd5bd67c9f2c80355b18139bf3596d42
+arithmetic-head star-rear staged height and kernel receipt s0Etale1At28921 bc7c8652e423dda2e0873aa23dcb95f06d616ec963e978cdcec9e146ba0eb510
+arithmetic-head star-rear staged height and kernel receipt s0noFifth0v17431At20353 13dbcc023400217fffacdfd686f95d3ea29da2db20ad52bbb566fcbb5ec24f30
+arithmetic-head star-rear staged height and kernel receipt s0noFifth0v22826At28921 9ffe2541688824ff95ad63f880c0741685730d22d884843d6c97920e0d086c43
+arithmetic-head star-rear staged height and kernel receipt s0noFifth0v2922At20353 f7db13d3b091e954f76fa004f4fb368f3d4aa9a9011cc5859dc3abc19f54d3cb
+arithmetic-head star-rear staged height and kernel receipt s0noFifth0v6095At28921 ad83fe2df1e1d1bb2874772c79491c30974459e2d359976425057e6c0b611366
+arithmetic-head star-rear staged height and kernel receipt s0pole0v17431At20353 3139737857eb64f660dbd97a3d9bb9b948b715c87eee525a1928673da42fd792
+arithmetic-head star-rear staged height and kernel receipt s0pole0v22826At28921 374e9b5cb0c2ac29ea98a5b87df15c7deb5ed8f97d944dc49b9d58d55f58def4
+arithmetic-head star-rear staged height and kernel receipt s0pole0v2922At20353 36b282b36aab17f855b28ee0476f87aa203f75e8eb06383b53c9d1f2000f436a
+arithmetic-head star-rear staged height and kernel receipt s0pole0v6095At28921 8c4f9c64ecb3a2ef52bc1cf3082db2e4a424bdb5022d5c60bceb02c4f726582d
+arithmetic-head star-rear staged height and kernel receipt s0trueSixth0v17431At20353 69643665b3a0a22c36470b886f7f9e977135b0bb64de3c61577bbea9b0f9d6fd
+arithmetic-head star-rear staged height and kernel receipt s0trueSixth0v22826At28921 2baac7b5ae74b50c5038c073a6c55201f1f8ccdd3637437f8a2fafc50f856bec
+arithmetic-head star-rear staged height and kernel receipt s0trueSixth0v2922At20353 58efbcf8ee05b75f1df16c41ae6c139b8f9e59728336891bdbcce28e5db1bf59
+arithmetic-head star-rear staged height and kernel receipt s0trueSixth0v6095At28921 a606fc9e026ce261732cbae045640a90b9830f6997018353b6458e5594b0fef6
+arithmetic-head star-rear staged height and kernel receipt s0trueSixth1v17431At20353 bca44c5bf72e56a6c46931e4e04fd373ced6a609932d2de9a211f9c13459eb64
+arithmetic-head star-rear staged height and kernel receipt s0trueSixth1v22826At28921 f376b4b01e34e9d03b611cbdd911ae47ba4f53fa2226513484d13297e4bee8fc
+arithmetic-head star-rear staged height and kernel receipt s0trueSixth1v2922At20353 3a55dc8740e808251f8314fbaa8be740034cc539b74464c1eee72741c8388d37
+arithmetic-head star-rear staged height and kernel receipt s0trueSixth1v6095At28921 1c5a8a2fa038e0ba0c3e37a2fd0234502df5315ef4ee2769be28a7f467308b13
+arithmetic-head star-rear staged height and kernel receipt s1Etale0At20353 eabe52f61a55f0e468421548b35f4797a3136bda7afa663aa3aecaf0f3bddb19
+arithmetic-head star-rear staged height and kernel receipt s1Etale0At28921 cd8d43ac902c45c6f90781b0d61f418661fc5f8f73234ce79e0340b5deec9103
+arithmetic-head star-rear staged height and kernel receipt s1Etale1At20353 4c648dfa5451a3157636b09cb475dae4ed9bc6cdf13ccb3c2541962b4089e53e
+arithmetic-head star-rear staged height and kernel receipt s1Etale1At28921 0d2646a1abd2c3776ea8bde372819508d5e4dc9d729e82bc65e2af6472bef936
+arithmetic-head star-rear staged height and kernel receipt s1noFifth0v17431At20353 9b5c2cedfab93106709137f71db9e26d08f3051269ae38148298cf4929142a72
+arithmetic-head star-rear staged height and kernel receipt s1noFifth0v22826At28921 e30d58bddfd77ceac69cc72883c6e35a1467b26ba6fe8b755f7ccc0952a2555c
+arithmetic-head star-rear staged height and kernel receipt s1noFifth0v2922At20353 42ffc2f2fc88d5072f5181f3e1ad04766bfb18bd43e5d885e25d548849159069
+arithmetic-head star-rear staged height and kernel receipt s1noFifth0v6095At28921 9fb9a13978e489a33637401b1320c0a845f6d1e88470419bd1edd19ff15a754c
+arithmetic-head star-rear staged height and kernel receipt s1pole0v17431At20353 f1927a579e8a7f9bc5b12fffbf0a336ac9835d38ca28a611fbfdf92ba4789135
+arithmetic-head star-rear staged height and kernel receipt s1pole0v22826At28921 c67aa3bd545cc0a19688a87d402df5bbf4f040e7a0d4a3b2e74ecf11302c2541
+arithmetic-head star-rear staged height and kernel receipt s1pole0v2922At20353 0d53db80fadf0cf3016b7aab6a7e1f7ef37a8b80d496c57e18279cbb524a737e
+arithmetic-head star-rear staged height and kernel receipt s1pole0v6095At28921 16abb6b3d469149ab48cec3874dc91c455ea63df28988ad96e4a636f43c5c301
+arithmetic-head star-rear staged height and kernel receipt s1trueSixth0v17431At20353 34e40cfc07bf766d4e025ae9ebd6c832e8806c2ebbefcabc9dce9219efbade0d
+arithmetic-head star-rear staged height and kernel receipt s1trueSixth0v22826At28921 fb1a2461fed28a2480720559e3796f48a01bb6c2c359255b4b4d8e7826893bdd
+arithmetic-head star-rear staged height and kernel receipt s1trueSixth0v2922At20353 b8acf60210b5bc8f31ccc588bb6f894ef4f8703765abdbdc4eb633ad4789e861
+arithmetic-head star-rear staged height and kernel receipt s1trueSixth0v6095At28921 560f928a3de7383f38eae4effa9ac1bfa198a7aad9ed2a5401cfda90403425d9
+arithmetic-head star-rear staged height and kernel receipt s1trueSixth1v17431At20353 a9cea5624efbc1ed569411ffa9ac40cd383f6114a19e535950d46ac42616508f
+arithmetic-head star-rear staged height and kernel receipt s1trueSixth1v22826At28921 2da0225b1c4f0d7f07cd95ecc8b285d5d572b9b6cb73fea46fe0085229254c98
+arithmetic-head star-rear staged height and kernel receipt s1trueSixth1v2922At20353 258e39ca6817df868964c0b9c57126facb2202b8acf2216d1f0b9ca0e76a5aa0
+arithmetic-head star-rear staged height and kernel receipt s1trueSixth1v6095At28921 b46cc4ba645cb11d7a77d455c2b7f643e6e56e8c832ca4b0c017c03cf70c0fcb

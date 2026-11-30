@@ -1,0 +1,4 @@
+independent three-tap fifth interpolation and two separately Gauss-deflated physical terminal reads 30119 4375 16 16
+independent three-tap fifth interpolation and two separately Gauss-deflated physical terminal reads 30119 25744 16 16
+independent three-tap fifth interpolation and two separately Gauss-deflated physical terminal reads 30137 8208 16 16
+independent three-tap fifth interpolation and two separately Gauss-deflated physical terminal reads 30137 21929 16 16

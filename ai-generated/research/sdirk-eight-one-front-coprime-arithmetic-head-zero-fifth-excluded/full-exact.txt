@@ -1,0 +1,23 @@
+coprime generic fifth s/g False 0 (0, 21, 24, 0, 1) (0, 7, 12, 0, 1) [0, 0, 6, 0, 0, 0, 0, 1]
+coprime generic fifth s/g False 1 (0, 21, 24, 0, 1) (0, 7, 12, 0, 1) [0, 0, 0, 6, 0, 0, 0, 1]
+original arithmetic zero-fifth unique fourth equation, both actual literal orientations 4 3 gcd 0
+four Gaussian nodes and all four fifth-cover branches per embedding, two actual front slots and two rears 20297 1992 16 star resultant grade 2/2; arithmetic 5/2
+four Gaussian nodes and all four fifth-cover branches per embedding, two actual front slots and two rears 20297 18305 16 star resultant grade 2/2; arithmetic 5/2
+four Gaussian nodes and all four fifth-cover branches per embedding, two actual front slots and two rears 20887 8241 16 star resultant grade 2/2; arithmetic 5/2
+four Gaussian nodes and all four fifth-cover branches per embedding, two actual front slots and two rears 20887 12646 16 star resultant grade 2/2; arithmetic 5/2
+small actual-fifth cover and double rear receipt v12646At20887Slot0Arithmetic bf6c972b73c1849ad357b7009ccc3421c4459079d058cb7ff49a846c01fdf4e9
+small actual-fifth cover and double rear receipt v12646At20887Slot0Star 14892979e98f7211d1ece22a59305614be7abe3b054d7057037bee0053308c6f
+small actual-fifth cover and double rear receipt v12646At20887Slot1Arithmetic 5d01f893cc906287a006404c8352fb63acc1c2f0472d51f3b3b8bea58e00796c
+small actual-fifth cover and double rear receipt v12646At20887Slot1Star 2fb20d58b6543d1a7c5ba1b4fbf49fab27aa37b69cf59230d40165a65e851755
+small actual-fifth cover and double rear receipt v18305At20297Slot0Arithmetic 46ec984758ab13608cced13fad5bbed6b2ecc7c40c5627f5b6f1fcbd2011fd8c
+small actual-fifth cover and double rear receipt v18305At20297Slot0Star ff6b05fdb952b57e0bc488ee117d95f359c8d4e118abf67b43a134b3e5f31c83
+small actual-fifth cover and double rear receipt v18305At20297Slot1Arithmetic c602975d21c356fa0403133ff74eda7f0badbed35dfe2d449c22589093fc2a23
+small actual-fifth cover and double rear receipt v18305At20297Slot1Star 2716714ca195566e8e652062b2c5ac23fdefd1cf78545c4657723515738e6293
+small actual-fifth cover and double rear receipt v1992At20297Slot0Arithmetic 332a2ae330cef4c30144778538c4ddb1e9ead3c5b98614dd55d80be278ce4974
+small actual-fifth cover and double rear receipt v1992At20297Slot0Star 7e0e3e7801bffb1c58e421830f303110fafe16ed8ce8e5f8ecc0a062d2c1dd6d
+small actual-fifth cover and double rear receipt v1992At20297Slot1Arithmetic 6f53ce93de723684f8cff50c845e8c52ccacfa610e05f82dfcf082ca7f9fb18f
+small actual-fifth cover and double rear receipt v1992At20297Slot1Star 05452da0a958f1f1a697ddd952b6dafa5624b22b1bb98ab858d35eb0137a9871
+small actual-fifth cover and double rear receipt v8241At20887Slot0Arithmetic 4d53026616e49819a296db7768b77e6a6a7aceed3d38072c3ffe3501090d23c8
+small actual-fifth cover and double rear receipt v8241At20887Slot0Star 053b2517c1fc45cc8137cf6801f122a59d8def6f31ac11b16eea7f64b1758e75
+small actual-fifth cover and double rear receipt v8241At20887Slot1Arithmetic 62b208fa86caa00e6c13aceb6d98594305a8455af204ec3f9d216996b9d17052
+small actual-fifth cover and double rear receipt v8241At20887Slot1Star 9a942e7310969317cc565c7c04c7dabb4c08cf1a14164375fde93dcf53d49596

@@ -1,0 +1,1736 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0fullHeight :
+  (RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+                      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b8Rows
+                      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b8Product &&
+                    RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+                      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b16Rows
+                      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b16Product &&
+                  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+                    RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b22Rows
+                    RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b22Product &&
+                RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+                  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b23Rows
+                  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b23Product &&
+              RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+                RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b24Rows
+                RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b24Product &&
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+              RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b32Rows
+              RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b32Product &&
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b40Rows
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b40Product &&
+        RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b43Rows
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b43Product &&
+      decide
+        (2 ^ 2428 <
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b8Product *
+                        RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b16Product *
+                      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b22Product *
+                    RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b23Product *
+                  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b24Product *
+                RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b32Product *
+              RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b40Product *
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b43Product)) =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0poleHeight :
+  (RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b8Rows
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b8Product &&
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b16Rows
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b16Product &&
+        RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b22Rows
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b22Product &&
+      decide
+        (2 ^ 1208 <
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b8Product *
+              RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b16Product *
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b22Product)) =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1fullHeight :
+  (RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+                        RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b8Rows
+                        RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b8Product &&
+                      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+                        RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b16Rows
+                        RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b16Product &&
+                    RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+                      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b22Rows
+                      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b22Product &&
+                  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+                    RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b23Rows
+                    RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b23Product &&
+                RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+                  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b24Rows
+                  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b24Product &&
+              RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+                RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b32Rows
+                RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b32Product &&
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+              RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b40Rows
+              RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b40Product &&
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b43Rows
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b43Product &&
+        RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b45Rows
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b45Product &&
+      decide
+        (2 ^ 2540 <
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b8Product *
+                          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b16Product *
+                        RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b22Product *
+                      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b23Product *
+                    RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b24Product *
+                  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b32Product *
+                RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b40Product *
+              RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b43Product *
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b45Product)) =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1poleHeight :
+  (RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+              RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b8Rows
+              RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b8Product &&
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+              RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b16Rows
+              RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b16Product &&
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b22Rows
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b22Product &&
+        RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b23Rows
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b23Product &&
+      decide
+        (2 ^ 1286 <
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b8Product *
+                RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b16Product *
+              RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b22Product *
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b23Product)) =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale0At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale0At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale0At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale0At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale0At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale0At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale0At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale0At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale0At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale0At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale0At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale0At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale1At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale1At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale1At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale1At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale1At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale1At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale1At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale1At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale1At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale1At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale1At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale1At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v17431At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v17431At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v17431At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v17431At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v17431At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v17431At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v22826At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v22826At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v22826At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v22826At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v22826At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v22826At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v2922At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v2922At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v2922At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v2922At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v2922At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v2922At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v6095At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v6095At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v6095At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v6095At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v6095At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v6095At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v17431At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v17431At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v17431At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v17431At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v17431At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v17431At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v22826At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v22826At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v22826At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v22826At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v22826At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v22826At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v2922At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v2922At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v2922At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v2922At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v2922At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v2922At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v6095At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v6095At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v6095At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v6095At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v6095At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v6095At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v17431At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v17431At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v17431At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v17431At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v17431At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v17431At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v22826At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v22826At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v22826At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v22826At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v22826At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v22826At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v2922At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v2922At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v2922At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v2922At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v2922At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v2922At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v6095At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v6095At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v6095At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v6095At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v6095At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v6095At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v17431At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v17431At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v17431At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v17431At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v17431At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v17431At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v22826At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v22826At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v22826At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v22826At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v22826At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v22826At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v2922At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v2922At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v2922At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v2922At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v2922At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v2922At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v6095At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v6095At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v6095At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v6095At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v6095At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v6095At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale0At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale0At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale0At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale0At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale0At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale0At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale0At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale0At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale0At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale0At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale0At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale0At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale1At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale1At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale1At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale1At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale1At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale1At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale1At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale1At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale1At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale1At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale1At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale1At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v17431At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v17431At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v17431At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v17431At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v17431At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v17431At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v22826At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v22826At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v22826At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v22826At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v22826At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v22826At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v2922At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v2922At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v2922At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v2922At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v2922At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v2922At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v6095At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v6095At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v6095At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v6095At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v6095At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v6095At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v17431At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v17431At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v17431At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v17431At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v17431At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v17431At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v22826At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v22826At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v22826At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v22826At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v22826At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v22826At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v2922At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v2922At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v2922At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v2922At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v2922At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v2922At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v6095At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v6095At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v6095At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v6095At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v6095At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v6095At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v17431At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v17431At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v17431At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v17431At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v17431At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v17431At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v22826At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v22826At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v22826At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v22826At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v22826At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v22826At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v2922At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v2922At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v2922At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v2922At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v2922At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v2922At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v6095At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v6095At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v6095At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v6095At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v6095At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v6095At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v17431At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v17431At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v17431At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v17431At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v17431At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v17431At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v22826At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v22826At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v22826At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v22826At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v22826At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v22826At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v2922At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v2922At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v2922At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v2922At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v2922At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v2922At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v6095At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v6095At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v6095At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v6095At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v6095At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v6095At28921a =
+    true
+44 complete arithmetic-head star-rear height/Bezout receipts publicly imported
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0fullHeight :
+  (RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+                      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b8Rows
+                      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b8Product &&
+                    RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+                      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b16Rows
+                      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b16Product &&
+                  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+                    RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b22Rows
+                    RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b22Product &&
+                RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+                  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b23Rows
+                  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b23Product &&
+              RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+                RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b24Rows
+                RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b24Product &&
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+              RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b32Rows
+              RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b32Product &&
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b40Rows
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b40Product &&
+        RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b43Rows
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b43Product &&
+      decide
+        (2 ^ 2428 <
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b8Product *
+                        RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b16Product *
+                      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b22Product *
+                    RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b23Product *
+                  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b24Product *
+                RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b32Product *
+              RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b40Product *
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b43Product)) =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0poleHeight :
+  (RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b8Rows
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b8Product &&
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b16Rows
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b16Product &&
+        RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b22Rows
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b22Product &&
+      decide
+        (2 ^ 1208 <
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b8Product *
+              RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b16Product *
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b22Product)) =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1fullHeight :
+  (RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+                        RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b8Rows
+                        RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b8Product &&
+                      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+                        RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b16Rows
+                        RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b16Product &&
+                    RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+                      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b22Rows
+                      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b22Product &&
+                  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+                    RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b23Rows
+                    RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b23Product &&
+                RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+                  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b24Rows
+                  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b24Product &&
+              RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+                RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b32Rows
+                RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b32Product &&
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+              RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b40Rows
+              RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b40Product &&
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b43Rows
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b43Product &&
+        RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b45Rows
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b45Product &&
+      decide
+        (2 ^ 2540 <
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b8Product *
+                          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b16Product *
+                        RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b22Product *
+                      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b23Product *
+                    RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b24Product *
+                  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b32Product *
+                RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b40Product *
+              RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b43Product *
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b45Product)) =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1poleHeight :
+  (RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+              RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b8Rows
+              RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b8Product &&
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+              RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b16Rows
+              RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b16Product &&
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b22Rows
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b22Product &&
+        RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b23Rows
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b23Product &&
+      decide
+        (2 ^ 1286 <
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b8Product *
+                RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b16Product *
+              RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b22Product *
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b23Product)) =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale0At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale0At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale0At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale0At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale0At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale0At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale0At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale0At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale0At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale0At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale0At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale0At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale1At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale1At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale1At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale1At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale1At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale1At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale1At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale1At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale1At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale1At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale1At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale1At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v17431At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v17431At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v17431At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v17431At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v17431At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v17431At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v22826At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v22826At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v22826At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v22826At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v22826At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v22826At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v2922At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v2922At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v2922At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v2922At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v2922At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v2922At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v6095At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v6095At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v6095At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v6095At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v6095At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v6095At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v17431At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v17431At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v17431At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v17431At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v17431At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v17431At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v22826At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v22826At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v22826At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v22826At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v22826At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v22826At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v2922At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v2922At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v2922At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v2922At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v2922At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v2922At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v6095At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v6095At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v6095At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v6095At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v6095At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v6095At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v17431At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v17431At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v17431At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v17431At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v17431At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v17431At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v22826At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v22826At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v22826At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v22826At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v22826At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v22826At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v2922At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v2922At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v2922At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v2922At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v2922At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v2922At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v6095At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v6095At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v6095At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v6095At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v6095At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v6095At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v17431At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v17431At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v17431At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v17431At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v17431At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v17431At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v22826At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v22826At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v22826At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v22826At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v22826At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v22826At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v2922At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v2922At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v2922At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v2922At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v2922At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v2922At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v6095At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v6095At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v6095At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v6095At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v6095At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v6095At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale0At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale0At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale0At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale0At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale0At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale0At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale0At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale0At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale0At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale0At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale0At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale0At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale1At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale1At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale1At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale1At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale1At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale1At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale1At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale1At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale1At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale1At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale1At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale1At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v17431At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v17431At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v17431At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v17431At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v17431At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v17431At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v22826At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v22826At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v22826At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v22826At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v22826At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v22826At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v2922At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v2922At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v2922At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v2922At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v2922At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v2922At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v6095At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v6095At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v6095At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v6095At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v6095At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v6095At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v17431At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v17431At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v17431At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v17431At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v17431At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v17431At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v22826At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v22826At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v22826At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v22826At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v22826At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v22826At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v2922At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v2922At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v2922At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v2922At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v2922At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v2922At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v6095At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v6095At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v6095At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v6095At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v6095At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v6095At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v17431At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v17431At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v17431At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v17431At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v17431At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v17431At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v22826At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v22826At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v22826At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v22826At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v22826At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v22826At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v2922At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v2922At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v2922At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v2922At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v2922At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v2922At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v6095At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v6095At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v6095At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v6095At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v6095At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v6095At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v17431At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v17431At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v17431At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v17431At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v17431At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v17431At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v22826At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v22826At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v22826At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v22826At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v22826At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v22826At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v2922At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v2922At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v2922At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v2922At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v2922At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v2922At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v6095At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v6095At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v6095At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v6095At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v6095At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v6095At28921a =
+    true
+44 complete arithmetic-head star-rear height/Bezout receipts publicly imported
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0fullHeight :
+  (RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+                      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b8Rows
+                      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b8Product &&
+                    RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+                      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b16Rows
+                      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b16Product &&
+                  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+                    RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b22Rows
+                    RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b22Product &&
+                RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+                  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b23Rows
+                  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b23Product &&
+              RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+                RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b24Rows
+                RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b24Product &&
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+              RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b32Rows
+              RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b32Product &&
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b40Rows
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b40Product &&
+        RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b43Rows
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b43Product &&
+      decide
+        (2 ^ 2428 <
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b8Product *
+                        RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b16Product *
+                      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b22Product *
+                    RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b23Product *
+                  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b24Product *
+                RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b32Product *
+              RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b40Product *
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b43Product)) =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0poleHeight :
+  (RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b8Rows
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b8Product &&
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b16Rows
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b16Product &&
+        RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b22Rows
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b22Product &&
+      decide
+        (2 ^ 1208 <
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b8Product *
+              RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b16Product *
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b22Product)) =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1fullHeight :
+  (RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+                        RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b8Rows
+                        RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b8Product &&
+                      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+                        RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b16Rows
+                        RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b16Product &&
+                    RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+                      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b22Rows
+                      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b22Product &&
+                  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+                    RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b23Rows
+                    RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b23Product &&
+                RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+                  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b24Rows
+                  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b24Product &&
+              RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+                RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b32Rows
+                RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b32Product &&
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+              RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b40Rows
+              RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b40Product &&
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b43Rows
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b43Product &&
+        RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b45Rows
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b45Product &&
+      decide
+        (2 ^ 2540 <
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b8Product *
+                          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b16Product *
+                        RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b22Product *
+                      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b23Product *
+                    RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b24Product *
+                  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b32Product *
+                RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b40Product *
+              RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b43Product *
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b45Product)) =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1poleHeight :
+  (RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+              RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b8Rows
+              RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b8Product &&
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+              RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b16Rows
+              RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b16Product &&
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b22Rows
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b22Product &&
+        RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b23Rows
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b23Product &&
+      decide
+        (2 ^ 1286 <
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b8Product *
+                RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b16Product *
+              RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b22Product *
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b23Product)) =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale0At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale0At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale0At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale0At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale0At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale0At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale0At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale0At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale0At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale0At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale0At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale0At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale1At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale1At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale1At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale1At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale1At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale1At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale1At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale1At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale1At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale1At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale1At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale1At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v17431At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v17431At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v17431At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v17431At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v17431At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v17431At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v22826At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v22826At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v22826At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v22826At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v22826At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v22826At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v2922At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v2922At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v2922At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v2922At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v2922At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v2922At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v6095At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v6095At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v6095At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v6095At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v6095At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v6095At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v17431At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v17431At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v17431At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v17431At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v17431At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v17431At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v22826At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v22826At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v22826At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v22826At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v22826At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v22826At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v2922At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v2922At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v2922At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v2922At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v2922At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v2922At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v6095At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v6095At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v6095At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v6095At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v6095At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v6095At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v17431At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v17431At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v17431At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v17431At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v17431At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v17431At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v22826At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v22826At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v22826At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v22826At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v22826At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v22826At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v2922At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v2922At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v2922At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v2922At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v2922At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v2922At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v6095At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v6095At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v6095At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v6095At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v6095At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v6095At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v17431At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v17431At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v17431At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v17431At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v17431At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v17431At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v22826At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v22826At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v22826At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v22826At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v22826At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v22826At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v2922At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v2922At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v2922At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v2922At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v2922At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v2922At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v6095At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v6095At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v6095At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v6095At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v6095At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v6095At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale0At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale0At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale0At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale0At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale0At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale0At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale0At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale0At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale0At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale0At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale0At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale0At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale1At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale1At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale1At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale1At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale1At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale1At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale1At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale1At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale1At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale1At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale1At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale1At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v17431At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v17431At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v17431At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v17431At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v17431At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v17431At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v22826At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v22826At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v22826At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v22826At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v22826At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v22826At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v2922At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v2922At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v2922At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v2922At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v2922At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v2922At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v6095At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v6095At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v6095At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v6095At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v6095At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v6095At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v17431At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v17431At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v17431At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v17431At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v17431At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v17431At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v22826At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v22826At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v22826At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v22826At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v22826At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v22826At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v2922At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v2922At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v2922At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v2922At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v2922At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v2922At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v6095At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v6095At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v6095At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v6095At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v6095At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v6095At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v17431At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v17431At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v17431At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v17431At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v17431At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v17431At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v22826At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v22826At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v22826At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v22826At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v22826At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v22826At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v2922At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v2922At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v2922At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v2922At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v2922At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v2922At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v6095At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v6095At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v6095At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v6095At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v6095At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v6095At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v17431At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v17431At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v17431At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v17431At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v17431At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v17431At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v22826At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v22826At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v22826At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v22826At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v22826At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v22826At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v2922At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v2922At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v2922At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v2922At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v2922At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v2922At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v6095At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v6095At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v6095At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v6095At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v6095At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v6095At28921a =
+    true
+44 complete arithmetic-head star-rear height/Bezout receipts publicly imported
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0fullHeight :
+  (RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+                      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b8Rows
+                      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b8Product &&
+                    RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+                      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b16Rows
+                      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b16Product &&
+                  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+                    RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b22Rows
+                    RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b22Product &&
+                RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+                  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b23Rows
+                  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b23Product &&
+              RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+                RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b24Rows
+                RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b24Product &&
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+              RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b32Rows
+              RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b32Product &&
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b40Rows
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b40Product &&
+        RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b43Rows
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b43Product &&
+      decide
+        (2 ^ 2428 <
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b8Product *
+                        RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b16Product *
+                      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b22Product *
+                    RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b23Product *
+                  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b24Product *
+                RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b32Product *
+              RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b40Product *
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b43Product)) =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0poleHeight :
+  (RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b8Rows
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b8Product &&
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b16Rows
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b16Product &&
+        RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b22Rows
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b22Product &&
+      decide
+        (2 ^ 1208 <
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b8Product *
+              RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b16Product *
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b22Product)) =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1fullHeight :
+  (RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+                        RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b8Rows
+                        RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b8Product &&
+                      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+                        RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b16Rows
+                        RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b16Product &&
+                    RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+                      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b22Rows
+                      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b22Product &&
+                  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+                    RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b23Rows
+                    RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b23Product &&
+                RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+                  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b24Rows
+                  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b24Product &&
+              RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+                RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b32Rows
+                RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b32Product &&
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+              RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b40Rows
+              RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b40Product &&
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b43Rows
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b43Product &&
+        RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b45Rows
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b45Product &&
+      decide
+        (2 ^ 2540 <
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b8Product *
+                          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b16Product *
+                        RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b22Product *
+                      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b23Product *
+                    RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b24Product *
+                  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b32Product *
+                RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b40Product *
+              RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b43Product *
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b45Product)) =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1poleHeight :
+  (RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+              RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b8Rows
+              RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b8Product &&
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+              RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b16Rows
+              RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b16Product &&
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b22Rows
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b22Product &&
+        RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.block
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b23Rows
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b23Product &&
+      decide
+        (2 ^ 1286 <
+          RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b8Product *
+                RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b16Product *
+              RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b22Product *
+            RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.b23Product)) =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale0At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale0At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale0At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale0At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale0At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale0At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale0At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale0At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale0At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale0At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale0At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale0At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale1At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale1At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale1At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale1At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale1At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale1At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale1At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale1At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale1At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale1At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale1At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0Etale1At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v17431At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v17431At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v17431At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v17431At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v17431At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v17431At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v22826At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v22826At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v22826At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v22826At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v22826At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v22826At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v2922At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v2922At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v2922At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v2922At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v2922At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v2922At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v6095At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v6095At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v6095At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v6095At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v6095At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0noFifth0v6095At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v17431At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v17431At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v17431At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v17431At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v17431At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v17431At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v22826At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v22826At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v22826At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v22826At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v22826At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v22826At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v2922At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v2922At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v2922At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v2922At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v2922At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v2922At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v6095At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v6095At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v6095At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v6095At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v6095At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0pole0v6095At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v17431At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v17431At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v17431At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v17431At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v17431At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v17431At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v22826At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v22826At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v22826At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v22826At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v22826At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v22826At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v2922At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v2922At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v2922At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v2922At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v2922At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v2922At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v6095At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v6095At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v6095At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v6095At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v6095At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth0v6095At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v17431At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v17431At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v17431At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v17431At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v17431At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v17431At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v22826At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v22826At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v22826At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v22826At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v22826At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v22826At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v2922At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v2922At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v2922At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v2922At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v2922At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v2922At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v6095At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v6095At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v6095At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v6095At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v6095At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s0trueSixth1v6095At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale0At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale0At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale0At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale0At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale0At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale0At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale0At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale0At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale0At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale0At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale0At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale0At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale1At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale1At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale1At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale1At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale1At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale1At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale1At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale1At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale1At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale1At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale1At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1Etale1At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v17431At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v17431At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v17431At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v17431At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v17431At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v17431At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v22826At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v22826At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v22826At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v22826At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v22826At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v22826At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v2922At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v2922At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v2922At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v2922At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v2922At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v2922At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v6095At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v6095At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v6095At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v6095At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v6095At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1noFifth0v6095At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v17431At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v17431At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v17431At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v17431At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v17431At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v17431At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v22826At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v22826At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v22826At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v22826At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v22826At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v22826At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v2922At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v2922At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v2922At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v2922At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v2922At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v2922At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v6095At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v6095At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v6095At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v6095At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v6095At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1pole0v6095At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v17431At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v17431At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v17431At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v17431At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v17431At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v17431At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v22826At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v22826At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v22826At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v22826At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v22826At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v22826At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v2922At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v2922At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v2922At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v2922At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v2922At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v2922At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v6095At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v6095At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v6095At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v6095At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v6095At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth0v6095At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v17431At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v17431At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v17431At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v17431At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v17431At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v17431At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v22826At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v22826At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v22826At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v22826At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v22826At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v22826At28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v2922At20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v2922At20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v2922At20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v2922At20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v2922At20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v2922At20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v6095At28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v6095At28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v6095At28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v6095At28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v6095At28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.s1trueSixth1v6095At28921a =
+    true
+44 complete arithmetic-head star-rear height/Bezout receipts publicly imported

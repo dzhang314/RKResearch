@@ -1,0 +1,57 @@
+# Both arithmetic openings are incompatible with a star rear on the one-front affine-coprime chart
+
+This rules out the **entire star rear** in the [eight-distinct, reverse-silent, one-active-literal, affine-coprime chart](../sdirk-eight-one-front-coprime-full-clock-finite/README.md) even when the opening is arithmetic. The two chronological literal slots are computed separately, not permuted. There is no Gauss, sign, nonzero-fifth-amplitude, or real-root assumption. Joined with the [star-opening closure](../sdirk-eight-one-front-coprime-linear-fifth-arithmetic-rear-excluded/README.md), the only head/rear combination still outside this join is arithmetic/arithmetic. This is over characteristic zero, on strict ten-stage SDIRK8 with a sole quadratic defect at the ordinarily silent first, eight nonzero individual weights at eight distinct ordinary clocks, zero reverse read at the additional silent row, exactly one ordinary literal front, and a nonconstant affine ordinary denominator coprime to the shifted quartic Legendre L. It is not a ten-stage impossibility theorem or a change to the real 10–11 interval.
+
+## A four-cubic determinant without a generic rank assumption
+
+Write A=2+2v, B=3+4v with 2v²=1 for the chronological opening, a for the ordinary one among A,B, s=c₄/g, y=c₅/g, and g for the nonzero strict diagonal. The fourth has the true cubic amplitude H(s)≠0 and s≠A,B; the fifth is ordinary, distinct from the other ordinary anchors a,s, and may equal the other silent literal. On ordinary sites the physical affine q is
+
+    q(X)=g[sH(s)L(ga)−a hₐL(gs)]/(s−a)+[hₐL(gs)−H(s)L(ga)]X/(s−a).
+
+The actual amplitude is proportional to L/q. Neither L(ga) nor L(gs) vanishes, and q is nonzero on all ordinary rows. No fifth amplitude is replaced by H(y). The [existing true calibrated profile equations](../sdirk-eight-silent-one-eight-coprime-one-front-finite/README.md) give two cubics Eₜ,Eₐ in y and the genuine necessary D(g,s) of (g,s)-grades (12,7). The [direct zero/one-amplitude cross-product](../sdirk-eight-one-front-coprime-full-clock-finite/README.md#the-fourth-and-fifth-have-no-vertical-exceptional-fiber) supplies a third cubic K(s,y), independent of g. These hold on the *same* fifth.
+
+At the star rear x=1−g, t=1−2g, the two earlier rear clocks are t±√ω. The [nonfree star-gap argument](../sdirk-eight-one-front-coprime-full-clock-finite/README.md#no-identically-zero-rear-law) and the actual reverse ratios give ω=n/d with d nonzero. In detail, after clearing the three q denominators and the nonzero gaps u(u−1)(u−2), where u=(x−c₉)/g, the true ratio law is affine in (u−1)². For its polynomial evaluations p₃,p₄ at 3,4, put f₂=(p₄−p₃)/5, n=4f₂−p₃, d=f₂/g², an exact polynomial quotient. Both signs/orderings are retained. The [six-peg nodal relation](../sdirk-eight-one-front-coprime-linear-fifth-star-rear-excluded/README.md#two-coordinate-model-with-all-scale-and-gap-choices-specified) gives a fourth necessary cubic F(g,s,y). Indeed the polynomial G of the six pegs ga,gs,gy,x,t±√ω is linear in y; the fourth column ρq²/W of the nodal determinant modulo monic L/70 is independent of y. Here W is the usual integral divided-difference polynomial invertible modulo L/70 and ρ interpolates the actual terminal ratio and the average of the two earlier star reads. All scales are those in the linked nodal identity, with no equality of original weights.
+
+At the true fifth, the coefficient matrix of Eₜ,Eₐ,K,F annihilates the nonzero column (1,y,y²,y³). Its determinant N therefore vanishes even when the first three rows lose rank, or when F is zero as a polynomial in y. This creates a useful small elimination: the four (y,g,s)-grade triples are (3,4,4), (3,4,4), (3,0,3) and (3,105,45). One does **not** use determinant zero to reconstruct a fifth by itself.
+
+## Original-field factors and finite diagonal
+
+Let U=q₁⁴L(−q₀/q₁) be the affine pole guard. In each chronological slot the raw determinant has exact (g,s)-grades (113,55) and the following factorization over Q(v):
+
+    N = g³(s−a)² H(s) L(ga)³ L(gs)³ [U/(L(ga)L(gs))]² q(x)L(x) N₁,
+    bideg N₁=(53,19).
+
+The middle quotient and every multiplication back are in the original field, using the conjugate of each divisor for the exact division. The physical guards all follow above, except L(x)≠0, whose separate [Gaussian-terminal exclusion](../sdirk-eight-silent-one-eight-coprime-one-front-terminal/README.md) permits this split without assuming anything about the earlier two rear sites. The source never takes a reduced modular gcd to remove a characteristic-zero factor.
+
+Set P=Res_s(D,N₁), J=Res_s(D,U). A finite common s is sufficient to annihilate the padded resultant, including a leading drop. The original P and J have exact degrees 599 and 284 at both head orientations; the P cap 7·53+12·19=599 is attained. For each, clear the actual constant denominators, write coefficients in Z[ξ], ξ=2v, and recover the two integer coordinates of the Sylvester determinant. As in the [height-certified CRT proof](../sdirk-eight-one-front-coprime-linear-fifth-arithmetic-rear-excluded/README.md#rigorous-two-coordinate-reconstruction-without-guessed-leading-degrees), for grades m,n the bound is 2^floor((m+n)/2)(m+n)!‖A‖₁ⁿ‖B‖₁ᵐ. Both split embeddings and all eliminated grades are checked at every prime; signed coefficientwise CRT exceeds twice the bound. These are true polynomials, not merely witnessed normal forms at sampled primes.
+
+| ordinary literal slot | scalar | exact degree | split primes | sufficient bits / product bits |
+|:---|:---|---:|---:|---:|
+| physical 2 | P | 599 | 43 | 2428 / 2452 |
+| physical 2 | J | 284 | 22 | 1208 / 1255 |
+| physical 3 | P | 599 | 45 | 2540 / 2566 |
+| physical 3 | J | 284 | 23 | 1286 / 1312 |
+
+For each slot, take the rational squarefree parts of their conjugate norms and then their union H. The two individual squarefree degrees are 1134 and 520, and the union has degree 1534, squarefree and degree-preserving at **each** proof prime 20353,28921. This is checked against the full derivative, not by merely adding degrees of a factor list.
+
+## The missing pole lift, and why a finite fifth is required
+
+Every true g is algebraic over Q(v), as P(g)=0. The leading coefficient of P is a unit in the chosen proof embedding so g is integral and must specialize among the 567 distinct geometric residues of P (degree 599, with 32 repeated once). Every one has D and N₁ in s of grades 7,19 and a single common linear factor. The D lead ensures actual s is integral, so its reduction is captured.
+
+* **60 putative pole diagonals.** Here the original J reduces to zero. Its lead is a unit, so for this *particular* residue there is a characteristic-zero J-root g′ above it in the same embedding. Both g and g′ are roots of the same rational H. Distinct H-roots cannot have equal residue because its reduction stays squarefree with the same degree. Thus g=g′. The original D lead at this g is a unit; hence J(g)=0 supplies an integral s′ of D,U. At each such residue the gcd of D,U agrees with the same single linear factor as D,N₁, and the D derivative is nonzero at this fourth. Factoring this same integral monic D(g,·) shows s′=s back in characteristic zero. This would make the actual affine pole Gauss, contrary to the chart. No unrelated s at the same g was silently discarded.
+* **48 false fifth calibrations.** The four necessary y-polynomials have gcd one over these residues; the original Eₜ retains grade three and unit lead, so a putative actual y would be integral. Therefore there is no physical fifth. This includes the 32 repeated projected g values rather than assuming them to be boundary units.
+* **459 true forward candidates to test.** The four polynomials have a single common linear factor. Its root is the only possible reduction of the actual ordinary fifth, again integral by the grade-three Eₜ. All required strict denominators, q values, nonzero anchors, star radial slope, and six ordinary peg gaps are verified units. Both rear pegs are integral roots of the monic quadratic with ω=n/d. Neither y−silent-literal nor an individual square root is inverted.
+
+These counts apply to both proof primes, both embeddings, and either physical arithmetic front slot. Each route is tested from original D,N₁,P,J; in particular the finite original P and J agree coefficientwise up to their documented nonzero constant normalizations with independent modular resultant construction.
+
+## All 459 remaining sixth rows fail
+
+The [signed inverse-square moments](../sdirk-eight-one-front-coprime-full-clock-finite/README.md#the-two-missing-sites-and-the-true-ordinary-weights) at the non-Gauss pole of q give a quadratic U₂ in normalized time whose roots are the two still-missing ordinary stages, sixth and seventh. Its leading coefficient is a unit at every retained residue, so the actual sixth is integral. For completeness the pure-four lines at the active literal are corrected for chronology: at slot 3 they read (h_B+m h_A)/h_B and (B³−B⁴/4+2h_B+m A³)/h_B, where m is the actual strict third-to-second tap; at slot 2 the corresponding reads are one and (A³−A⁴/4+2h_A)/h_A. Their second anchor is the actual fourth s. The amplitude at y comes from the actual profile, independently of whether it is Gaussian.
+
+On the literal donors A,B,s,y take F₃=(X−A)(X−B)(X−s) and H₂=H−lc(H)F₃. The true sixth equation equates two expressions for the same fifth tap, using the four true clock moments and the Ah read; the [marked-tap formula](../sdirk-eight-one-front-coprime-linear-fifth-star-rear-excluded/README.md#all-293-other-values-fail-the-actual-sixth-row) does not divide by F₃(y). The resulting degree-five polynomial is tested *before* removing the three padded roots a,s,y and is coprime to U₂ on every one of the 459 residues. This contradiction does not reduce arbitrary unknown tableau entries or assume the sixth remains noncoincident. It retains the two possible missing-stage orders.
+
+## Replay
+
+Run `python -Bu certify.py` and `python -Bu direct.py` with python-flint 0.9.0 and SymPy. The direct check builds all three forward cubics by interpolation from the original three-tap fifth systems at amplitudes zero and one, holds out (s,y,g) trials, uses four separate Gauss evaluations for the nodal cubic, and projects to T=s+5g instead of g. At each surviving finite fifth it reconstructs the missing quadratic using the four Cramer equations and checks the literal five-by-five tap determinant with two held-out clocks. At 30119 and 30137, both embeddings and both slots, it gives 60 pole, 48 false fifth and 459 true sixth exclusions. Of those 459, 396 have a known peg coincident with a Gauss site in this control and 63 have none; Cramer still has full required rank in *all* of them. No division by a vanished six-peg value at a Gauss node is involved.
+
+The [public stock Lean module](../../lean/RKCert/ReviewedNative/SDIRK8OneFrontCoprimeArithmeticHeadsStarRear.lean) checks the four prime-height bounds and bounded coefficient identities for complete separability, the two-missing-root pole lift, false-fifth gcds and true sixth resultants. Large residue sets are partitioned into coprime factors whose product is checked against the whole scalar for low-memory replay. Run `python -Bu stock.py LEAN EMPTY_DIRECTORY`. The characteristic-zero geometry, saturation and relation to an RK tableau are source proofs rather than an end-to-end Lean theorem.

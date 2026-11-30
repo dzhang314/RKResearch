@@ -1,0 +1,32 @@
+constant exact gap True 4 True 0
+nine-active six-pegs and cubic-missing/fifth-rank 30119 4375 True True [] []
+constant exact gap True 4 False 5
+nine-active six-pegs and cubic-missing/fifth-rank 30119 4375 True False [(((), 0), 40)] [(('fifth', 0, 3, 5, 0), 40)]
+constant exact gap False 4 True 2
+nine-active six-pegs and cubic-missing/fifth-rank 30119 4375 False True [(((), 0), 16)] [(('fifth', 0, 3, 5, 0), 16)]
+constant exact gap False 4 False 4
+nine-active six-pegs and cubic-missing/fifth-rank 30119 4375 False False [(((), 0), 32)] [(('fifth', 0, 3, 5, 0), 32)]
+nine-active six-pegs and cubic-missing/fifth-rank 30119 25744 True True [] []
+nine-active six-pegs and cubic-missing/fifth-rank 30119 25744 True False [(((), 0), 40)] [(('fifth', 0, 3, 5, 0), 40)]
+nine-active six-pegs and cubic-missing/fifth-rank 30119 25744 False True [(((), 0), 16)] [(('fifth', 0, 3, 5, 0), 16)]
+nine-active six-pegs and cubic-missing/fifth-rank 30119 25744 False False [(((), 0), 32)] [(('fifth', 0, 3, 5, 0), 32)]
+nine-active six-pegs and cubic-missing/fifth-rank 30137 8208 True True [] []
+nine-active six-pegs and cubic-missing/fifth-rank 30137 8208 True False [(((), 0), 40)] [(('fifth', 0, 3, 5, 0), 40)]
+nine-active six-pegs and cubic-missing/fifth-rank 30137 8208 False True [(((), 0), 16)] [(('fifth', 0, 3, 5, 0), 16)]
+nine-active six-pegs and cubic-missing/fifth-rank 30137 8208 False False [(((), 0), 32)] [(('fifth', 0, 3, 5, 0), 32)]
+nine-active six-pegs and cubic-missing/fifth-rank 30137 21929 True True [] []
+nine-active six-pegs and cubic-missing/fifth-rank 30137 21929 True False [(((), 0), 40)] [(('fifth', 0, 3, 5, 0), 40)]
+nine-active six-pegs and cubic-missing/fifth-rank 30137 21929 False True [(((), 0), 16)] [(('fifth', 0, 3, 5, 0), 16)]
+nine-active six-pegs and cubic-missing/fifth-rank 30137 21929 False False [(((), 0), 32)] [(('fifth', 0, 3, 5, 0), 32)]
+nine-live direct fourth/fifth product norm and Gauss reconstruction receipt aav21929At30137 68caea5415b7cb7ac9289165d46102f9b4314efaaa12763c87d1535d115f7526
+nine-live direct fourth/fifth product norm and Gauss reconstruction receipt aav25744At30119 b608894b634368178254f79ddf03ee2403ed977475fd6a447da2aade4ab18025
+nine-live direct fourth/fifth product norm and Gauss reconstruction receipt aav4375At30119 50b93208834ceb03bccee2e92cfa9ae0a5b89b680b799769f7cb840caadc9c4f
+nine-live direct fourth/fifth product norm and Gauss reconstruction receipt aav8208At30137 1594535222ebfd4514ae0d473af1c513ab6cf1f7a7542294ca432c0d0a1f29ce
+nine-live direct fourth/fifth product norm and Gauss reconstruction receipt asv21929At30137 ce0f07dd126f61a12e4475e69b1d3eed958eb7125360c308fa6f438dea053eae
+nine-live direct fourth/fifth product norm and Gauss reconstruction receipt asv25744At30119 b63343bb17d072b9f286201bdb482b6aa0a7b671d7a5e3e33efbfb3409c11b42
+nine-live direct fourth/fifth product norm and Gauss reconstruction receipt asv4375At30119 472f35e2e2630201aa5de1a69f837f2cba37653da4dce506164f625ec3360b1a
+nine-live direct fourth/fifth product norm and Gauss reconstruction receipt asv8208At30137 71b28948d1ff8be13204e266b9d71744b392978b75907652bd951f2de57874a5
+nine-live direct fourth/fifth product norm and Gauss reconstruction receipt sav21929At30137 bae56730a0d3a6fc025596e8bc2c2aa9e17ab55079c8ae9155532a4702c747f1
+nine-live direct fourth/fifth product norm and Gauss reconstruction receipt sav25744At30119 574dcd6db990543aea0fe31f9eb7e6700cf6b1e14e6c72d502f946e0e9d34d89
+nine-live direct fourth/fifth product norm and Gauss reconstruction receipt sav4375At30119 574dcd6db990543aea0fe31f9eb7e6700cf6b1e14e6c72d502f946e0e9d34d89
+nine-live direct fourth/fifth product norm and Gauss reconstruction receipt sav8208At30137 bae56730a0d3a6fc025596e8bc2c2aa9e17ab55079c8ae9155532a4702c747f1

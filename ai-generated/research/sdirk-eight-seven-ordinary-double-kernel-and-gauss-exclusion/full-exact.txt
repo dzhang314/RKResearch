@@ -1,0 +1,3 @@
+K3 coefficient matrix [[16, -120, 240, -140], [-120, 1200, -2700, 1680], [240, -2700, 6480, -4200], [-140, 1680, -4200, 2800]]
+original 20L3 and 70L4 [-1, 12, -30, 20] [1, -20, 90, -140, 70] Bezout multipliers and positive unit [-25, 260, -630, 420] [-22, 120, -120] 3
+all 25 Christoffel-Darboux coefficients, 16 reproducing moments and nine Legendre moments verified

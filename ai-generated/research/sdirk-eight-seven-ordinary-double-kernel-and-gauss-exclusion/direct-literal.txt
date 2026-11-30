@@ -1,0 +1,1 @@
+independent rational inverse-Hilbert and monic Gram-Schmidt; complete 5x5 unisolvent Christoffel grid; signed-double covariance control -128/9

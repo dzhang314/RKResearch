@@ -1,0 +1,158 @@
+coprime generic fifth s/g False 0 (0, 21, 24, 0, 1) (0, 7, 12, 0, 1) [0, 0, 6, 0, 0, 0, 0, 1]
+original cubic rows/paid determinant input 0 (5, 14, 6, 1) (9, 34, 13, 1) (0, 12, 7, 1)
+true original bivariate resultant 19 1040 1084 9 (296, 119) (296, 119)
+original paid inner saturation 0 g 19 (277, 119)
+original paid inner saturation 0 fourth-pole 3 (217, 83)
+original paid inner saturation 0 terminal-denominator 2 (207, 77)
+original lifted outer univariate full 2373 2373 2373 168 9582 9583
+original lifted outer univariate pole 284 284 284 22 1208 1255
+original two-slot norm union 0 3562 520 3962
+arith arith complete three input grades 0 (5, 0, 14, 6) (9, 3, 34, 12) (9, 0, 42, 22)
+arithmetic head/arith exact-grade pilot inner 0 (0, 296, 119) 32799
+arith-arith both prospective exact-degree residual 0 (207, 77) 2373 1781
+complete diagonal/fourth, physical fifth/rear degrees 20353 2922 0 [((1, 1), 1673), ((5, 1), 76), ((10, 2), 32)] [((1, 1, 1), 1673), ((5, 1, 1), 16), ((10, 2, 2), 32)] [((1, 5, 9, 1), 1673), ((5, 5, 9, 0), 16)]
+full signed inverse quadratic vs actual quintic [((2, 5, 0), 1673)]
+arith arith complete three input grades 0 (5, 0, 14, 6) (9, 3, 34, 12) (9, 0, 42, 22)
+arithmetic head/arith exact-grade pilot inner 0 (0, 296, 119) 32799
+arith-arith both prospective exact-degree residual 0 (207, 77) 2373 1781
+complete diagonal/fourth, physical fifth/rear degrees 20353 17431 0 [((1, 1), 1673), ((5, 1), 76), ((10, 2), 32)] [((1, 1, 1), 1673), ((5, 1, 1), 16), ((10, 2, 2), 32)] [((1, 5, 9, 1), 1673), ((5, 5, 9, 0), 16)]
+full signed inverse quadratic vs actual quintic [((2, 5, 0), 1673)]
+arith arith complete three input grades 0 (5, 0, 14, 6) (9, 3, 34, 12) (9, 0, 42, 22)
+arithmetic head/arith exact-grade pilot inner 0 (0, 296, 119) 32800
+arith-arith both prospective exact-degree residual 0 (207, 77) 2373 1781
+complete diagonal/fourth, physical fifth/rear degrees 28921 6095 0 [((1, 1), 1673), ((5, 1), 76), ((10, 2), 32)] [((1, 1, 1), 1673), ((5, 1, 1), 16), ((10, 2, 2), 32)] [((1, 5, 9, 1), 1673), ((5, 5, 9, 0), 16)]
+full signed inverse quadratic vs actual quintic [((2, 5, 0), 1673)]
+arith arith complete three input grades 0 (5, 0, 14, 6) (9, 3, 34, 12) (9, 0, 42, 22)
+arithmetic head/arith exact-grade pilot inner 0 (0, 296, 119) 32798
+arith-arith both prospective exact-degree residual 0 (207, 77) 2373 1781
+complete diagonal/fourth, physical fifth/rear degrees 28921 22826 0 [((1, 1), 1673), ((5, 1), 76), ((10, 2), 32)] [((1, 1, 1), 1673), ((5, 1, 1), 16), ((10, 2, 2), 32)] [((1, 5, 9, 1), 1673), ((5, 5, 9, 0), 16)]
+full signed inverse quadratic vs actual quintic [((2, 5, 0), 1673)]
+coprime generic fifth s/g False 1 (0, 21, 24, 0, 1) (0, 7, 12, 0, 1) [0, 0, 0, 6, 0, 0, 0, 1]
+original cubic rows/paid determinant input 1 (5, 14, 6, 1) (9, 34, 13, 1) (0, 12, 7, 1)
+true original bivariate resultant 20 1112 1141 9 (296, 119) (296, 119)
+original paid inner saturation 1 g 19 (277, 119)
+original paid inner saturation 1 fourth-pole 3 (217, 83)
+original paid inner saturation 1 terminal-denominator 2 (207, 77)
+original lifted outer univariate full 2373 2373 2373 176 10037 10040
+original lifted outer univariate pole 284 284 284 23 1286 1312
+original two-slot norm union 1 3562 520 3962
+arith arith complete three input grades 1 (5, 0, 14, 6) (9, 3, 34, 12) (9, 0, 42, 22)
+arithmetic head/arith exact-grade pilot inner 1 (0, 296, 119) 32801
+arith-arith both prospective exact-degree residual 1 (207, 77) 2373 1781
+complete diagonal/fourth, physical fifth/rear degrees 20353 2922 1 [((1, 1), 1673), ((5, 1), 76), ((10, 2), 32)] [((1, 1, 1), 1673), ((5, 1, 1), 16), ((10, 2, 2), 32)] [((1, 5, 9, 1), 1673), ((5, 5, 9, 0), 16)]
+full signed inverse quadratic vs actual quintic [((2, 5, 0), 1673)]
+arith arith complete three input grades 1 (5, 0, 14, 6) (9, 3, 34, 12) (9, 0, 42, 22)
+arithmetic head/arith exact-grade pilot inner 1 (0, 296, 119) 32799
+arith-arith both prospective exact-degree residual 1 (207, 77) 2373 1781
+complete diagonal/fourth, physical fifth/rear degrees 20353 17431 1 [((1, 1), 1673), ((5, 1), 76), ((10, 2), 32)] [((1, 1, 1), 1673), ((5, 1, 1), 16), ((10, 2, 2), 32)] [((1, 5, 9, 1), 1673), ((5, 5, 9, 0), 16)]
+full signed inverse quadratic vs actual quintic [((2, 5, 0), 1673)]
+arith arith complete three input grades 1 (5, 0, 14, 6) (9, 3, 34, 12) (9, 0, 42, 22)
+arithmetic head/arith exact-grade pilot inner 1 (0, 296, 119) 32800
+arith-arith both prospective exact-degree residual 1 (207, 77) 2373 1781
+complete diagonal/fourth, physical fifth/rear degrees 28921 6095 1 [((1, 1), 1673), ((5, 1), 76), ((10, 2), 32)] [((1, 1, 1), 1673), ((5, 1, 1), 16), ((10, 2, 2), 32)] [((1, 5, 9, 1), 1673), ((5, 5, 9, 0), 16)]
+full signed inverse quadratic vs actual quintic [((2, 5, 0), 1673)]
+arith arith complete three input grades 1 (5, 0, 14, 6) (9, 3, 34, 12) (9, 0, 42, 22)
+arithmetic head/arith exact-grade pilot inner 1 (0, 296, 119) 32800
+arith-arith both prospective exact-degree residual 1 (207, 77) 2373 1781
+complete diagonal/fourth, physical fifth/rear degrees 28921 22826 1 [((1, 1), 1673), ((5, 1), 76), ((10, 2), 32)] [((1, 1, 1), 1673), ((5, 1, 1), 16), ((10, 2, 2), 32)] [((1, 5, 9, 1), 1673), ((5, 5, 9, 0), 16)]
+full signed inverse quadratic vs actual quintic [((2, 5, 0), 1673)]
+arithmetic-head arithmetic-rear staged height and kernel receipt s0Etale0At20353 04e3c043ed820d61f78238ee80ca1b1fc2dff0196612126ab0a355cfb75f417b
+arithmetic-head arithmetic-rear staged height and kernel receipt s0Etale0At28921 2fadd72a7d535e7d8ee3076d8d83acdac484bf13e6d8fdf20884f0cee707ca52
+arithmetic-head arithmetic-rear staged height and kernel receipt s0Etale1At20353 8ef69015d73f533cfe1584aa844a15440db28d009f9f90db140ef4ff495fcca5
+arithmetic-head arithmetic-rear staged height and kernel receipt s0Etale1At28921 70a56896a5ecb632e10494ed44ab9a60d87012e128ad043695d2e363bbaa6ecd
+arithmetic-head arithmetic-rear staged height and kernel receipt s0Etale2At20353 f2ee343acf480ae80a4fbc418162ccb998645ebe9d9715638722f7e57e910916
+arithmetic-head arithmetic-rear staged height and kernel receipt s0Etale2At28921 077efef9e6b4fd08792b4a7a8d59e1f81224ac4215e354a7fa6483ef3fd6bf29
+arithmetic-head arithmetic-rear staged height and kernel receipt s0Etale3At20353 3edb93ddacfa78d52f89c84357e6f4073c7082d05f10a1b665836da3a20093d6
+arithmetic-head arithmetic-rear staged height and kernel receipt s0Etale3At28921 b11de849873dc3ce0b6c15965bdab8f7345988877418f87a902c8888cf59e46a
+arithmetic-head arithmetic-rear staged height and kernel receipt s0Etale4At20353 2c86cd1acbc73f2158ed63eb6b035fccc8c489b32b1c146f4aa7005822c6ecfc
+arithmetic-head arithmetic-rear staged height and kernel receipt s0Etale4At28921 89fb24e0b8fd8e278bccd5f2f69aed1e7c22eee801868f6795a075c11ead40e9
+arithmetic-head arithmetic-rear staged height and kernel receipt s0Etale5At20353 8262b7daae1055a844aa485feb4ab7abb72189d9e62a3683e2103544c82cb749
+arithmetic-head arithmetic-rear staged height and kernel receipt s0Etale5At28921 a9195a2b3947d8aad96a97781ada210353f4e00e16452c94ebb292e0651661bf
+arithmetic-head arithmetic-rear staged height and kernel receipt s0Etale6At20353 c2d04ecbef5299ad40a795376f991bb343bdb345e164070939648682c98a41f7
+arithmetic-head arithmetic-rear staged height and kernel receipt s0Etale6At28921 4f7620467aab329836da77ff995ba40ab820859e994681e845aeb03d8e1b9c25
+arithmetic-head arithmetic-rear staged height and kernel receipt s0Etale7At20353 0b4bfaf6eb5a621f82a8385d898ee0d550e95eec588bdd3bd30f6167d5e10692
+arithmetic-head arithmetic-rear staged height and kernel receipt s0Etale7At28921 5655a6e607633353dc4f1b76efca29edabab02f4d5ea5f63d49605dfaa7e8bc9
+arithmetic-head arithmetic-rear staged height and kernel receipt s0Etale8At20353 aa38cc5e38e7375e78c17d12580974131da91985149459cca05b09323a63348c
+arithmetic-head arithmetic-rear staged height and kernel receipt s0Etale8At28921 24412e2b0f9adbbc1c3afece3db662574c6198e66a65950c4875987d9d4ae83d
+arithmetic-head arithmetic-rear staged height and kernel receipt s0Etale9At20353 24addfce4eec18efd54a0b1b249c2108525509548ea672a25a9c01d74dbf53e3
+arithmetic-head arithmetic-rear staged height and kernel receipt s0Etale9At28921 feb622d0a6a0710ab20c56aad4abc1a5e6305f613df82b7a2273294f78e4aae1
+arithmetic-head arithmetic-rear staged height and kernel receipt s0noRear0v17431At20353 25652330c15ef0962d540a07cffb4db3df54073389094b9dba252cf112ad501c
+arithmetic-head arithmetic-rear staged height and kernel receipt s0noRear0v22826At28921 be34738b6286b27aca7779e8f230525cd71f9c2386aada6d299290b5b4fee8d9
+arithmetic-head arithmetic-rear staged height and kernel receipt s0noRear0v2922At20353 31f32b44d75d81123b511b0f0b2c843f0a2d1274b2adcac0bf2859aa48092b9a
+arithmetic-head arithmetic-rear staged height and kernel receipt s0noRear0v6095At28921 9b46b8d9073b0a631265677c5abbf0d9e231c913b05180ab45adf3d2e5f1ce43
+arithmetic-head arithmetic-rear staged height and kernel receipt s0pole0v17431At20353 fa608a837c8f24bd6d879b13e24bb5c1f8c5114f20f463e9d905c7f60ac69a7a
+arithmetic-head arithmetic-rear staged height and kernel receipt s0pole0v22826At28921 6ca2d7b7a57ee93a6ad81baa8277b2a8077078bda17c1a0ca6f89e0b7370b4b1
+arithmetic-head arithmetic-rear staged height and kernel receipt s0pole0v2922At20353 085b1c99973680de80f32ae2129c39399bffdd5ff66d6a3a79aa290e228cf8a7
+arithmetic-head arithmetic-rear staged height and kernel receipt s0pole0v6095At28921 5fadb94b04ec86a4935753aa1d49c4d5c28d1d5d76feb424b79f2167543aab27
+arithmetic-head arithmetic-rear staged height and kernel receipt s0trueSixth0v17431At20353 cbda04b732573693b08006e6cdd6b00edf863b45841f810136cd381358eca0d5
+arithmetic-head arithmetic-rear staged height and kernel receipt s0trueSixth0v22826At28921 2e03bc0a12b9867b114472ea29906f1987bfa5ab19cacca8e03695f4fbafa2ea
+arithmetic-head arithmetic-rear staged height and kernel receipt s0trueSixth0v2922At20353 f5d4f3a70a7c6134ee180ea554ef5a9595fa948019ae6c03a16a46ea0422d2b9
+arithmetic-head arithmetic-rear staged height and kernel receipt s0trueSixth0v6095At28921 ee09dce40521f26a5f238b18aa29bc09a74885d96babe48915572b32487c44bb
+arithmetic-head arithmetic-rear staged height and kernel receipt s0trueSixth1v17431At20353 659fd28e519f9b8d39fcaf61910ea5f465ebebb99349447973fef1d46a8d41f4
+arithmetic-head arithmetic-rear staged height and kernel receipt s0trueSixth1v22826At28921 33d6fd7970379f640f74410db63da62e33fc0e20d9c359b450461fb8b566fa0a
+arithmetic-head arithmetic-rear staged height and kernel receipt s0trueSixth1v2922At20353 0a92318df86d450350e887dd523010d6fe932b05c0eba3ddeadf27cde936df0b
+arithmetic-head arithmetic-rear staged height and kernel receipt s0trueSixth1v6095At28921 a52bc39fa505ad36423a561ed6ac0e2b551c626270b3189b6bcd6b14b732f82e
+arithmetic-head arithmetic-rear staged height and kernel receipt s0trueSixth2v17431At20353 6c0161962c6b5462df0471723068a9e79c641748eca8f36ca85b8c657f9c3007
+arithmetic-head arithmetic-rear staged height and kernel receipt s0trueSixth2v22826At28921 34e5db4a85ccf668fbdcc3762dfd2666504066448b99f5c7aa8df62599837f81
+arithmetic-head arithmetic-rear staged height and kernel receipt s0trueSixth2v2922At20353 8b25eeece6bc8921bc1976beb8662fb6e3ba6c6c97ba3a998c2d5fae2d6226ff
+arithmetic-head arithmetic-rear staged height and kernel receipt s0trueSixth2v6095At28921 382aa9de95a24dad1d6c2e129d0fc25ce2f5022d14f1e2bbd370b9d2ee5365c6
+arithmetic-head arithmetic-rear staged height and kernel receipt s0trueSixth3v17431At20353 ec208b9fa957032cb9c1b81619d4aed6c1747289571a13f2563220eccdde4c32
+arithmetic-head arithmetic-rear staged height and kernel receipt s0trueSixth3v22826At28921 f9931f08c1113927b238899bec4372b51b50b1dc4dd306bddde07ad024746751
+arithmetic-head arithmetic-rear staged height and kernel receipt s0trueSixth3v2922At20353 87033533e9c9b2e3825f05bac3faef6a5026660872433092fb7ab9b135322495
+arithmetic-head arithmetic-rear staged height and kernel receipt s0trueSixth3v6095At28921 5ca08b0f0b8ef779b292d9149ff25dd67acb5e62f893113acc6cbecef02166a2
+arithmetic-head arithmetic-rear staged height and kernel receipt s0trueSixth4v17431At20353 4197a3b5e6c2c7fd45e9ede1007906a80dd556dfd7b0a8faff20fd8b582fdd38
+arithmetic-head arithmetic-rear staged height and kernel receipt s0trueSixth4v22826At28921 ecc7d00512b62bf248a3a57e9218810d5d1cc8a7bc13465cd93eb6c95edfede8
+arithmetic-head arithmetic-rear staged height and kernel receipt s0trueSixth4v6095At28921 3c751accf45097ecc68db2ef49ed64d1bc3253dde5a6fb30c3b7449e455eda70
+arithmetic-head arithmetic-rear staged height and kernel receipt s0twoFifths0v17431At20353 1d2401733e6ce19dfcc1fe93d486b6b93cd87d52df1bf126a5c3bdf1f7c51608
+arithmetic-head arithmetic-rear staged height and kernel receipt s0twoFifths0v22826At28921 4cc143db10530be259d01adf84679039b22f449b94faf274324587474fc0750d
+arithmetic-head arithmetic-rear staged height and kernel receipt s0twoFifths0v2922At20353 fbf7625f2dd31a853219a7776ceb6544084ec6d3b1ab21717be24c164bafca90
+arithmetic-head arithmetic-rear staged height and kernel receipt s0twoFifths0v6095At28921 12e6d84c9d4a9fcb4d78472eaf9c3495c1793c18514cd72b2153433c9e441f5a
+arithmetic-head arithmetic-rear staged height and kernel receipt s1Etale0At20353 1c21e38a9fdf00561949151f69babfb15129f973e0c4536decc16de33691f34a
+arithmetic-head arithmetic-rear staged height and kernel receipt s1Etale0At28921 0baf23e4ec6324b28500cf5004eb814663fd68bbc7f834725f1fdabac21e6a24
+arithmetic-head arithmetic-rear staged height and kernel receipt s1Etale1At20353 3b62ab410765d4ee0addfaacd4460c06b23bd561f6589ad5a810c21967f097be
+arithmetic-head arithmetic-rear staged height and kernel receipt s1Etale1At28921 3599dd6220cdbd66deabdc4f65fe275d9af91a4e421632458e8d1a2a084a18a9
+arithmetic-head arithmetic-rear staged height and kernel receipt s1Etale2At20353 299516de03b282a5249c42e2777cdd5907a37cff7f08ab891f11e351819fb861
+arithmetic-head arithmetic-rear staged height and kernel receipt s1Etale2At28921 0e1dda06ee7f6cf84dab901596f84ebe2707f1ad3dd69534c3529ade6097c44b
+arithmetic-head arithmetic-rear staged height and kernel receipt s1Etale3At20353 5f270b7f5cfe511015c14b2691a2b39f71646431b45afeb1299a44b04a805810
+arithmetic-head arithmetic-rear staged height and kernel receipt s1Etale3At28921 c0a88d57175619d25851dbe7fe35ec616f66f4ad4e3d7e1284abe0b26eb2bd52
+arithmetic-head arithmetic-rear staged height and kernel receipt s1Etale4At20353 391020cf0c7d4b6a0d67495432c508575f8e00a4e6df7d6a734509bdacdd3d89
+arithmetic-head arithmetic-rear staged height and kernel receipt s1Etale4At28921 c2cfd82b60b43ae9ab79e0caba372f2251f16cdb9586f006f238f47cb1c2afab
+arithmetic-head arithmetic-rear staged height and kernel receipt s1Etale5At20353 7c88689d084891c08a413fc248db056764fa895eaed5fee31d1ee329d9de6c09
+arithmetic-head arithmetic-rear staged height and kernel receipt s1Etale5At28921 7b8c72803a6939a327b0452d8b91b75820838778d6f38fd835fb2c2f4f9d30cc
+arithmetic-head arithmetic-rear staged height and kernel receipt s1Etale6At20353 36fc500ac35d3ab43f20aa9c7c7f673be2fc9dd56e1539c5c0be8a872c9a17ce
+arithmetic-head arithmetic-rear staged height and kernel receipt s1Etale6At28921 950abdeb17e37cc435197f7c2b11c67d56d7ae309e765cf4ccb763f756209dd5
+arithmetic-head arithmetic-rear staged height and kernel receipt s1Etale7At20353 3486e297b5d5293ca1ce9fe83c50d4c694a1ba6940e805a15a2d752633d3d2fa
+arithmetic-head arithmetic-rear staged height and kernel receipt s1Etale7At28921 eabb4c5afe91e6d665232af620c70dd7b317ee33421d0ab8cdd1a85913c07352
+arithmetic-head arithmetic-rear staged height and kernel receipt s1Etale8At20353 69ca82c482bff10f288f7aca9fa3645f11fdee75b0d5c817619b6c62f739dbb4
+arithmetic-head arithmetic-rear staged height and kernel receipt s1Etale8At28921 20c2013742e2f40148478d7d63b9b90a09630e9f2c49e0ca3e3f43adbdf87533
+arithmetic-head arithmetic-rear staged height and kernel receipt s1Etale9At20353 0847f85f3a3bd8d4196c75a30ff43d909c3cf8f08dcd086dd42aeaece778b34b
+arithmetic-head arithmetic-rear staged height and kernel receipt s1noRear0v17431At20353 c43319e70a797d5a4b98952c56ad05dc00b2ed5cd843dd1e6cdb787ead9d2a0d
+arithmetic-head arithmetic-rear staged height and kernel receipt s1noRear0v22826At28921 ed80e76837e256ff0b9ff4f07e30cd68a3558cc79964cf99d4949c468ef58ffe
+arithmetic-head arithmetic-rear staged height and kernel receipt s1noRear0v2922At20353 97e753b8be724b7d1f6ef4157bf5ddfc75eeed7858ba2d9cfd7990c7af000e87
+arithmetic-head arithmetic-rear staged height and kernel receipt s1noRear0v6095At28921 e0f9aac5a3d66c0579b9644b49535275f676d70328af634298127df0d52f8303
+arithmetic-head arithmetic-rear staged height and kernel receipt s1pole0v17431At20353 d607e2555c156dfbc7f5d6fb8d82a8d545f3fea6161c220b9ee4facd223771d4
+arithmetic-head arithmetic-rear staged height and kernel receipt s1pole0v22826At28921 fafea3e5f68f85f530fdaedbc53ea48d9bf525884bd53493ebaab846623983e0
+arithmetic-head arithmetic-rear staged height and kernel receipt s1pole0v2922At20353 4d19b640dfb1620c61db041a532f800db943b506101c03f07e74c30b51bce755
+arithmetic-head arithmetic-rear staged height and kernel receipt s1pole0v6095At28921 a7f34363a820f73d5af5f6479c520397fe5386774d7a53ffe7bf49f3b686b95b
+arithmetic-head arithmetic-rear staged height and kernel receipt s1trueSixth0v17431At20353 c78bc7adb9ae265c21825f0f4ba2ed31d671eea5bec22ae5422b858a47f45586
+arithmetic-head arithmetic-rear staged height and kernel receipt s1trueSixth0v22826At28921 5ad2a63c2f6d13aae18d101ccce0887769c05ba83e4b697bc032107c8dc25a1e
+arithmetic-head arithmetic-rear staged height and kernel receipt s1trueSixth0v2922At20353 e75b1e727a73ada502a4eb33aad0ab6cbb69e4eba23a0343d63ef8b3d11d55e9
+arithmetic-head arithmetic-rear staged height and kernel receipt s1trueSixth0v6095At28921 43230423600e6abd2a5e50243b87689edab039dc7b3a4c34c31c6281352fd39e
+arithmetic-head arithmetic-rear staged height and kernel receipt s1trueSixth1v17431At20353 1f8f709f9a88c66035f655895ecebb7aa31c74bb76fe4b3348b9920b1f6acce9
+arithmetic-head arithmetic-rear staged height and kernel receipt s1trueSixth1v22826At28921 bdf0d0aa8927eb7ca9bd24847be20498baba1348569cfba191a53a52619e1cbc
+arithmetic-head arithmetic-rear staged height and kernel receipt s1trueSixth1v2922At20353 fa171de274cdba9e6ceef5e77411765c3d39a2bedb28f28bf7b39abd1c831ae0
+arithmetic-head arithmetic-rear staged height and kernel receipt s1trueSixth1v6095At28921 bf3f0edfd81a746395012311079cc3cfe9722471e1b874059005113fc6cf7e2e
+arithmetic-head arithmetic-rear staged height and kernel receipt s1trueSixth2v17431At20353 311b9b52eab17893e3277e6543879bdf693fd630b3d4449cf5675a4c31bb9207
+arithmetic-head arithmetic-rear staged height and kernel receipt s1trueSixth2v22826At28921 931b0a1f2e855da9f13d629cb07b2da3b7447f4a00aa3bb204befe0e4e1d66a6
+arithmetic-head arithmetic-rear staged height and kernel receipt s1trueSixth2v2922At20353 a9ca988d8d8b10ca6aea0e53b4fd000000618192b8de5e1164e1246fdb8c157a
+arithmetic-head arithmetic-rear staged height and kernel receipt s1trueSixth2v6095At28921 fd5ba4f484741bf368895abe57700b216403da6cffbe4e9092355a4feb9a5e52
+arithmetic-head arithmetic-rear staged height and kernel receipt s1trueSixth3v17431At20353 d9d237a7dcadb570b70940c65180ff95c3536538a708588bd9ac9a0d400d42c1
+arithmetic-head arithmetic-rear staged height and kernel receipt s1trueSixth3v22826At28921 e71a1e6d5a54ac4f9af223c71d7b2280b52f5d09861ebb5c083eb1625ccca372
+arithmetic-head arithmetic-rear staged height and kernel receipt s1trueSixth3v2922At20353 083cbdbbf162cb729dd7ab40e97976524f7bb9a17d72b2bb582378bfdddd603b
+arithmetic-head arithmetic-rear staged height and kernel receipt s1trueSixth3v6095At28921 825db7f1f068505956bd855c957d2d53078c665511e70d70e39727c08ca8b96c
+arithmetic-head arithmetic-rear staged height and kernel receipt s1trueSixth4v17431At20353 d9566f3cd91e3d4302945d84259817730a8faefc379d7d7ff46d662496d56dfb
+arithmetic-head arithmetic-rear staged height and kernel receipt s1trueSixth4v6095At28921 fb4469bceb717aa5c32bafa4c658b4bf9823792947356381ae8d0f85395e08f3
+arithmetic-head arithmetic-rear staged height and kernel receipt s1twoFifths0v17431At20353 0eef20d547ad998a1d18eb442bee39ca5913e8c6f0b6cade0fb4782f569f8f1e
+arithmetic-head arithmetic-rear staged height and kernel receipt s1twoFifths0v22826At28921 2ad8c346424419c68271a0b63ee9fdb9764d8674c3bad6c11194bac6c41dc78a
+arithmetic-head arithmetic-rear staged height and kernel receipt s1twoFifths0v2922At20353 554c6fd8e1dd19c80dc8aa4e36dcbe7911710740c4c000c22d7fbc9cb144eba7
+arithmetic-head arithmetic-rear staged height and kernel receipt s1twoFifths0v6095At28921 c54e866ca9f6e5a04be9845e6ab792e938f3f7660839cbaf29e7bda70c7abcc5

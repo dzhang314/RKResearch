@@ -1,0 +1,3 @@
+Exact four literal evaluations and four integrated rows for D′, on all eight inputs.
+Correlated coefficient 213/1408 degree-five transform pivot 1343/704
+D′ is not a P5 reproducer; its actual old dirty B4P1 rank stays two.

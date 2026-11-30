@@ -1,0 +1,13 @@
+dirk14-width-nineteen-full-eleven-dispatch 8
+dirk14-m5-reverse-core-zero-pools 1
+dirk14-m5-clean-class-zero-forward-core 1
+dirk14-m5-one-forward-local-fourth-reduction 4
+dirk14-m5-one-one-local-identity-no-active-pole 5
+dirk14-m5-one-one-local-identity-active-pole 5
+dirk14-m5-one-one-local-nonidentity-chronology 5
+dirk14-m5-one-one-invisible-literal-suffix 8
+dirk14-m5-one-one-raw-cubic-suffix 8
+dirk14-m5-one-one-invisible-late-head-exclusion 9
+dirk14-m5-one-one-invisible-first-clean-gap-exclusion 10
+dirk14-m5-one-one-invisible-all-heads-early-exclusion 10
+Verified 12 direct mathematical endpoint manifests and all entries.

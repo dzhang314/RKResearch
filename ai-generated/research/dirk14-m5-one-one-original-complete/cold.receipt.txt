@@ -1,0 +1,156 @@
+dirk14-width-nineteen-full-eleven-dispatch 8
+dirk14-m5-reverse-core-zero-pools 1
+dirk14-m5-clean-class-zero-forward-core 1
+dirk14-m5-one-forward-local-fourth-reduction 4
+dirk14-m5-one-one-local-identity-no-active-pole 5
+dirk14-m5-one-one-local-identity-active-pole 5
+dirk14-m5-one-one-local-nonidentity-chronology 5
+dirk14-m5-one-one-invisible-literal-suffix 8
+dirk14-m5-one-one-raw-cubic-suffix 8
+dirk14-m5-one-one-invisible-late-head-exclusion 9
+dirk14-m5-one-one-invisible-first-clean-gap-exclusion 10
+dirk14-m5-one-one-invisible-all-heads-early-exclusion 10
+Verified 12 direct mathematical endpoint manifests and all entries.
+exact rational Jacobi/Legendre identities; split roots [228, 425, 610, 752, 937, 1134]
+ordered q-zero cardinal triples: 120; product 305 modulo 1361
+root-triple / reflected pivot tests: 80; product 1272 modulo 1361
+fixed two-proper + terminal quartic six-read tests: 30; product 520 modulo 1361
+exact rational Jacobi/Legendre identities; split roots [228, 425, 610, 752, 937, 1134]
+ordered q-zero cardinal triples: 120; product 305 modulo 1361
+root-triple / reflected pivot tests: 80; product 1272 modulo 1361
+fixed two-proper + terminal quartic six-read tests: 30; product 520 modulo 1361
+SHA256SUMS: OK
+README.md: OK
+replay.py: OK
+IdentityQuintic.lean: OK
+replay.log: OK
+lean.log: OK
+SHA256SUMS: OK
+README.md: OK
+replay.py: OK
+InvariantIdentity.lean: OK
+replay.log: OK
+lean.log: OK
+SHA256SUMS: OK
+README.md: OK
+replay.py: OK
+replay.sh: OK
+InactiveNondivisible.lean: OK
+replay.log: OK
+lean.log: OK
+SHA256SUMS: OK
+README.md: OK
+replay.py: OK
+NoPoleScalar.lean: OK
+replay.log: OK
+lean.log: OK
+Exact stdout: finite modular + integer Horner and division + FLINT
+1361: [228, 425, 610, 752, 937, 1134]; 30 / 30 / 6 primitive products [295, 141, 1237]
+202751: [8122, 39185, 86172, 116580, 163567, 194630]; 30 / 30 / 6 primitive products [155223, 119350, 106759]
+202987: [9318, 19286, 22445, 180543, 183702, 193670]; 30 / 30 / 6 primitive products [56164, 103991, 39960]
+Ordered certificate: rank, quartic lead, sigma0, quadratic-factor resultant, six-head norm.
+Modular + integer Bareiss + Euclid + FLINT
+1361: split [228, 425, 610, 752, 937, 1134]; six exact tuples; products [526, 954, 661, 1335, 113]
+202751: split [8122, 39185, 86172, 116580, 163567, 194630]; six exact tuples; products [137080, 17022, 57197, 74102, 160173]
+202987: split [9318, 19286, 22445, 180543, 183702, 193670]; six exact tuples; products [95344, 21689, 32326, 178719, 24223]
+Ordered certificate: rank, quartic lead, sigma0, quadratic-factor resultant, six-head linear and second norms.
+Modular + integer Bareiss + Euclid + FLINT
+1361: split [228, 425, 610, 752, 937, 1134]; six exact tuples; products [526, 954, 661, 1335, 113, 318]
+202751: split [8122, 39185, 86172, 116580, 163567, 194630]; six exact tuples; products [137080, 17022, 57197, 74102, 160173, 93671]
+202987: split [9318, 19286, 22445, 180543, 183702, 193670]; six exact tuples; products [95344, 21689, 32326, 178719, 24223, 15417]
+SHA256SUMS: OK
+README.md: OK
+replay.py: OK
+IdentityQuintic.lean: OK
+replay.log: OK
+lean.log: OK
+Exact stdout: finite modular + integer Horner and division + FLINT
+1361: [228, 425, 610, 752, 937, 1134]; 30 / 30 / 6 primitive products [295, 141, 1237]
+202751: [8122, 39185, 86172, 116580, 163567, 194630]; 30 / 30 / 6 primitive products [155223, 119350, 106759]
+202987: [9318, 19286, 22445, 180543, 183702, 193670]; 30 / 30 / 6 primitive products [56164, 103991, 39960]
+SHA256SUMS: OK
+README.md: OK
+replay.py: OK
+ReverseFourth.lean: OK
+replay.log: OK
+lean.log: OK
+Modular elimination + integer Bareiss + polynomial Euclid + integer FLINT
+1361: six split roots [228, 425, 610, 752, 937, 1134]; fixed / mixed / moving counts [2880, 720, 720], products [759, 85, 937]
+202751: six split roots [8122, 39185, 86172, 116580, 163567, 194630]; fixed / mixed / moving counts [2880, 720, 720], products [111016, 54511, 159009]
+202987: six split roots [9318, 19286, 22445, 180543, 183702, 193670]; fixed / mixed / moving counts [2880, 720, 720], products [63915, 154115, 198221]
+SHA256SUMS: OK
+README.md: OK
+replay.py: OK
+ConstantRemainder.lean: OK
+replay.log: OK
+lean.log: OK
+Order: refunded rank, mixed, nodal; binary pivot, V pairs, no/head-two/head-one resultants.
+Modular determinant + independent integer Bareiss + polynomial Euclid + integer FLINT
+202751: six split roots [8122, 39185, 86172, 116580, 163567, 194630]; exact counts [720, 720, 5040, 720, 4320, 720, 2880, 2880]; products [177615, 141435, 7494, 8012, 92801, 11557, 155418, 125247]
+202987: six split roots [9318, 19286, 22445, 180543, 183702, 193670]; exact counts [720, 720, 5040, 720, 4320, 720, 2880, 2880]; products [45736, 202909, 149303, 102074, 104654, 12566, 26425, 74008]
+SHA256SUMS: OK
+README.md: OK
+OneOneNoPole.lean: OK
+replay.sh: OK
+lean.receipt.txt: OK
+exact.receipt.txt: OK
+SHA256SUMS: OK
+README.md: OK
+replay.py: OK
+SimpleActiveIdentity.lean: OK
+replay.log: OK
+lean.log: OK
+SHA256SUMS: OK
+README.md: OK
+OverlapTrace.lean: OK
+lean.receipt.txt: OK
+Ordered certificate: rank, quartic lead, sigma0, quadratic-factor resultant, active five-head norm.
+Modular + integer Bareiss + Euclid + FLINT
+1361: split [228, 425, 610, 752, 937, 1134]; six rank/factor cases, 30 active linear norms; products [526, 954, 661, 1335, 127]
+202751: split [8122, 39185, 86172, 116580, 163567, 194630]; six rank/factor cases, 30 active linear norms; products [137080, 17022, 57197, 74102, 33424]
+202987: split [9318, 19286, 22445, 180543, 183702, 193670]; six rank/factor cases, 30 active linear norms; products [95344, 21689, 32326, 178719, 170220]
+p=1237: 30 no-half-knot guards, nonzero product 1053
+p=202751: 30 no-half-knot guards, nonzero product 142408
+PASS: 30 signed exact terminal tap checks through degree two
+p=1237: 30 no-half-knot guards, nonzero product 1053
+p=202751: 30 no-half-knot guards, nonzero product 142408
+PASS: 30 signed exact terminal tap checks through degree two
+PASS: 324 exact signed original row coefficient checks
+dirk14-width-nineteen-full-eleven-dispatch 8
+dirk14-m5-one-one-local-nonidentity-chronology 5
+dirk14-m5-one-one-invisible-literal-suffix 8
+dirk14-m4-one-one-invisible-late-head-exclusion 8
+Verified 4 direct mathematical endpoint manifests and all entries.
+1237: 30 unequal centers 263; 720 each (six reads/pivot/quadratic-fit Sylvester) (793, 153, 766); 7920 checked determinants.
+1361: 30 unequal centers 141; 720 each (six reads/pivot/quadratic-fit Sylvester) (242, 388, 1073); 7920 checked determinants.
+202751: 30 unequal centers 119350; 720 each (six reads/pivot/quadratic-fit Sylvester) (166469, 8012, 11557); 7920 checked determinants.
+202987: 30 unequal centers 103991; 720 each (six reads/pivot/quadratic-fit Sylvester) (123196, 102074, 12566); 7920 checked determinants.
+Finite elimination and integer Bareiss agree; FLINT agrees independently.
+dirk14-width-nineteen-full-eleven-dispatch 8
+dirk14-m5-one-one-invisible-literal-suffix 8
+dirk14-m5-one-one-raw-cubic-suffix 8
+dirk14-m5-one-one-invisible-late-head-exclusion 9
+dirk14-m4-one-one-euler-shadow 8
+Verified 5 direct mathematical endpoint manifests and all entries.
+1237: six degree-31 anchor resultants, degree-ten quotients; 120 unit signed norms, product 838, independent FLINT raw 838.
+1361: six degree-31 anchor resultants, degree-ten quotients; 120 unit signed norms, product 873, independent FLINT raw 689.
+202751: six degree-31 anchor resultants, degree-ten quotients; 120 unit signed norms, product 126622, independent FLINT raw 93655.
+202987: six degree-31 anchor resultants, degree-ten quotients; 120 unit signed norms, product 4038, independent FLINT raw 23510.
+Stdlib interpolation, polynomial quotient, division-free norm and Euclidean gcd complete; FLINT independently agrees.
+1237: 36 unit norms, product by resonance (1161, 24, 848, 567, 1149, 1049)
+1361: 36 unit norms, product by resonance (442, 770, 925, 34, 200, 385)
+202751: 36 unit norms, product by resonance (67220, 148377, 82091, 92251, 25382, 80722)
+202987: 36 unit norms, product by resonance (190013, 68734, 180049, 173291, 16943, 33967)
+Polynomial Euclid and integral Bareiss agree; independent FLINT agrees.
+dirk14-width-nineteen-full-eleven-dispatch 8
+dirk14-m5-one-one-local-nonidentity-chronology 5
+dirk14-m5-one-one-invisible-literal-suffix 8
+dirk14-m5-one-one-raw-cubic-suffix 8
+dirk14-m4-one-one-early-heads-tail-kernel 8
+dirk14-m4-one-one-zero-first-clean-exclusion 4
+Verified 6 direct mathematical endpoint manifests and all entries.
+1237: six nonresonant degree-five anchors and 120 nonzero signed resultants; product 1041.
+1361: six nonresonant degree-five anchors and 120 nonzero signed resultants; product 36.
+202751: six nonresonant degree-five anchors and 120 nonzero signed resultants; product 82578.
+202987: six nonresonant degree-five anchors and 120 nonzero signed resultants; product 101375.
+Independent stdlib Euclidean polynomial, gcd and resultant checks agree with FLINT.

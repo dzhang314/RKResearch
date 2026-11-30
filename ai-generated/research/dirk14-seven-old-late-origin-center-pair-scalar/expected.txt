@@ -1,0 +1,4 @@
+Three simple positive cubic roots: 1/10, (1/4, 7/25), (39/50, 4/5).
+Eleven distinct scalar sites, nonzero cardinal weights, all three hull moments exact.
+Three-mode first restore determinant live, with both zero-helper sites distinct.
+Both exact seven-site center support numerators vanish.

@@ -1,0 +1,2 @@
+Rational padding with exactly zero extra mass preserves all fourteen required quadrature moments.
+The degree-fourteen moment has the predicted common-numerator shift.

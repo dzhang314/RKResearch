@@ -1,0 +1,2 @@
+Exact later-repeat square and rational opening r=1/2,u=1/6.
+All 132 actual reverse tests on the eleven-row later-repeat branch. t1 [-0.66029553777079877659 +/- 3.28e-21] t2 [-0.37285396726197398929 +/- 3.53e-21] h3 [-2.4985264332182001472 +/- 5.51e-21]

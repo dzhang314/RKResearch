@@ -1,0 +1,12 @@
+Four independent rational inputs: exact first line and second quadratic.
+Exact first-high affine shortcut and all twelve reads hold in the three-layer tower.
+second equation linear denominator degree 5 numerator degree 4
+second exact determinant degree 9
+linear factor exponent 2
+linear factor exponent 1
+linear factor exponent 2
+remaining degree 4
+Exact coefficientwise square of a monic quadratic confirmed.
+Paid second high clock and amplitude [-1.2237086676355572144 +/- 1.77e-20] [7.9968706701886658876 +/- 4.99e-20]
+Paid second high clock and amplitude [1.1983671626637566847 +/- 1.24e-20] [0.19835906016987388273 +/- 3.73e-21]
+Published physical branch: exactly the same t, eta, mu and monic q2.

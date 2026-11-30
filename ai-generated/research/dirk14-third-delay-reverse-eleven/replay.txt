@@ -1,0 +1,3 @@
+Exact later-repeat square and rational opening r=1/2,u=1/6.
+Exact third-singleton square and simultaneous drop would force z=1.
+All 132 actual reverse tests on the eleven-row third-delay branch. t1 [0.59309235647422095528 +/- 2.02e-21] t2 [0.57081087203171217043 +/- 2.99e-21] h3 [-0.036105558074270342046 +/- 1.04e-22]

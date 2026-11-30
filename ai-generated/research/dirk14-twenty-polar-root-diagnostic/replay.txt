@@ -1,0 +1,4 @@
+Common real root of the three quartic moments, selected quartic root and U=0.
+Contraction radius 1e-63 displacement [3.126056e-94 +/- 4.52e-102] derivative error [1.132520e-31 +/- 5.60e-39]
+True deflated chronological residual strictly negative: [-9.268380207910523830544e-8 +/- 9.21e-31]
+Four distinct real quartic roots with disjoint strict sign brackets.

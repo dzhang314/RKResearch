@@ -1,0 +1,3 @@
+Literal symbolic u join: both originally surplus fourth-power and H reads vanish over Q(r).
+On the source: exact constant and quadratic quotients are live in Q(k).
+The unsquared quadratic is exactly the monic source q5; the expanded predecessor Full agrees coefficientwise.

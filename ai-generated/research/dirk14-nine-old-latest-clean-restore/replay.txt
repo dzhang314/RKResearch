@@ -1,0 +1,7 @@
+all 54 fixed physical Boole scalar/marked reads are exact over Q
+exterior copy: all 81 actual scalar/marked reads and causal ninth feature pivot
+exterior copy: literal old copies, all 200 old profiles, F6=3 F7=5 Z7=3 and shallow Z8=B P4
+exterior copy: both actual derivative restoration modes in Z7; primitive test span has codimension one
+interior copy: all 81 actual scalar/marked reads and causal ninth feature pivot
+interior copy: literal old copies, all 200 old profiles, F6=3 F7=5 Z7=3 and shallow Z8=B P4
+interior copy: both actual derivative restoration modes in Z7; primitive test span has codimension one

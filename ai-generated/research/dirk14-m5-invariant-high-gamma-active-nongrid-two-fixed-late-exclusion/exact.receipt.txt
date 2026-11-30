@@ -1,0 +1,16 @@
+dirk14-m5-invariant-high-gamma-active-nongrid-two-fixed-short 9
+dirk14-m5-nonzero-pool-invariant-cubic-active-zero-active-fifth 9
+Verified 2 direct mathematical endpoint manifests and all entries.
+absent 0 (60, (5, 10, 5, 6, 2, 3, 4, 5, 5), 10) c34f01c51162b4e19ef3b5cc04d60a61b099efb332002fb1ec981319ef49a459
+absent 1 (195, (15, 15, 0, 0, 0, 9, 14, 15, 15), 97) afbb59c9175a913d7af3eada1ad84f1f384a93b58484e99484da23f79dc66256
+endpoint 0 (5, (0, 0, 0, 0, 0, 0, 0, 0), 5) a0844d5f9220a3f8f91d0b717a30056f2e3f97ae314c8e3e174c7e0014946d18
+endpoint 1 (18, (0, 0, 0, 0, 0, 0, 0, 0), 18) ad085d64f4f633b53e7de58c9dd0c9ded18b6fe44b64a0c8f08992f168ad71db
+first 0 (36, (0, 0, 1, 0, 0, 1, 5, 6), 23) a220893a20b706deec1253670aa6446723fe799a05a92119cdd01aa06f6cb3f6
+first 1 (36, (0, 0, 1, 0, 0, 1, 4, 5), 25) 74a3e13bd8a0d1902afa63573537c8f29a5cf4238858b425b6f81bb438e52afc
+unfirst 0 (45, (0, 4, 6, 2, 0, 2, 8, 11), 12) e4b3eb1845cb8c524286313228eb363fb7241a974ff12ee6537d2b0e37778aac
+unfirst 1 (78, (0, 0, 2, 0, 0, 2, 12, 15), 47) 90b55b31f6bc8735d6c46267de16db533ffdb6d22e1818f7f17404e2dd739ab3
+unfirst 2 (78, (0, 0, 2, 0, 0, 2, 10, 13), 51) 3233dfe398f7002c61eacf78d78fc6eda5c76c7d18db68b3a3634b0c9c839a08
+1237 all six split roots, unit reduced gcds and nonzero leading products {'absent': [766, 514], 'endpoint': [764, 181], 'first': [1183, 996], 'unfirst': [114, 863, 274]} independent degree-complete modular determinant evaluations 4404
+1361 all six split roots, unit reduced gcds and nonzero leading products {'absent': [856, 558], 'endpoint': [558, 1219], 'first': [462, 34], 'unfirst': [1207, 1095, 467]} independent degree-complete modular determinant evaluations 4404
+202751 all six split roots, unit reduced gcds and nonzero leading products {'absent': [70879, 108050], 'endpoint': [145826, 10092], 'first': [110121, 162865], 'unfirst': [111168, 19581, 85391]} independent degree-complete modular determinant evaluations 4404
+202987 all six split roots, unit reduced gcds and nonzero leading products {'absent': [128407, 176172], 'endpoint': [122698, 146977], 'first': [188011, 190316], 'unfirst': [100570, 132247, 194879]} independent degree-complete modular determinant evaluations 4404

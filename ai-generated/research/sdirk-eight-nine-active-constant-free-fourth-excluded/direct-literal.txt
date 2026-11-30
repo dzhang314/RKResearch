@@ -1,0 +1,8 @@
+independent slope / all gap fibers / interpolated quartic contradicted 20113 9459 True 14279 15536 2 [(False, 12), (True, 4)]
+independent slope / all gap fibers / interpolated quartic contradicted 20113 9459 False 2539 11685 2 [(False, 12), (True, 4)]
+independent slope / all gap fibers / interpolated quartic contradicted 20113 10654 True 14279 15536 2 [(False, 12), (True, 4)]
+independent slope / all gap fibers / interpolated quartic contradicted 20113 10654 False 1695 14402 2 [(False, 12), (True, 4)]
+independent slope / all gap fibers / interpolated quartic contradicted 20129 2443 True 15176 4262 2 [(False, 12), (True, 4)]
+independent slope / all gap fibers / interpolated quartic contradicted 20129 2443 False 2797 5125 2 [(False, 12), (True, 4)]
+independent slope / all gap fibers / interpolated quartic contradicted 20129 17686 True 9128 19177 2 [(False, 12), (True, 4)]
+independent slope / all gap fibers / interpolated quartic contradicted 20129 17686 False 10910 17786 2 [(False, 12), (True, 4)]

@@ -1,0 +1,76 @@
+genuine restricted front fifth True (3, 23, 5, 1)
+genuine restricted front fifth True (3, 23, 5, 1)
+original free-fourth singular diagonal True (0, 21, 0, 0)
+genuine original irreducible degree-21 singular diagonal True 20807 102
+genuine restricted front fifth False (3, 23, 5, 1)
+genuine restricted front fifth False (3, 23, 5, 1)
+original free-fourth singular diagonal False (0, 21, 0, 1)
+genuine original irreducible degree-21 singular diagonal False 20431 3429
+singular fifth physical rear 30119 4375 True 21074 6683 1 True 2 [0, 0] 0
+singular fifth physical rear 30119 4375 True 21074 6683 1 False 6 [0, 0] 0
+singular fifth physical rear 30119 4375 True 21074 6683 1 True 2 [0, 0] 0
+singular fifth physical rear 30119 4375 True 21074 6683 1 False 6 [0, 0] 0
+singular fifth physical rear 30119 4375 False 15214 53 1 True 2 [0, 0] 0
+singular fifth physical rear 30119 4375 False 15214 53 1 False 6 [0, 0] 0
+singular fifth physical rear 30119 4375 False 15214 53 1 True 2 [0, 0] 0
+singular fifth physical rear 30119 4375 False 15214 53 1 False 6 [0, 0] 0
+singular fifth physical rear 30119 4375 False 29719 17869 1 True 2 [0, 0] 0
+singular fifth physical rear 30119 4375 False 29719 17869 1 False 6 [0, 0] 0
+singular fifth physical rear 30119 4375 False 29719 17869 1 True 2 [0, 0] 0
+singular fifth physical rear 30119 4375 False 29719 17869 1 False 6 [0, 0] 0
+singular fifth physical rear 30119 25744 True 21074 6683 1 True 2 [0, 0] 0
+singular fifth physical rear 30119 25744 True 21074 6683 1 False 6 [0, 0] 0
+singular fifth physical rear 30119 25744 True 21074 6683 1 True 2 [0, 0] 0
+singular fifth physical rear 30119 25744 True 21074 6683 1 False 6 [0, 0] 0
+singular fifth physical rear 30119 25744 False 25866 5621 1 True 2 [0, 0] 0
+singular fifth physical rear 30119 25744 False 25866 5621 1 False 6 [0, 0] 0
+singular fifth physical rear 30119 25744 False 25866 5621 1 True 2 [0, 0] 0
+singular fifth physical rear 30119 25744 False 25866 5621 1 False 6 [0, 0] 0
+singular fifth physical rear 30137 8208 True 1761 9037 1 True 2 [0, 0] 0
+singular fifth physical rear 30137 8208 True 1761 9037 1 False 6 [0, 0] 0
+singular fifth physical rear 30137 8208 True 1761 9037 1 True 2 [0, 0] 0
+singular fifth physical rear 30137 8208 True 1761 9037 1 False 6 [0, 0] 0
+singular fifth physical rear 30137 8208 True 4557 25652 1 True 2 [0, 0] 0
+singular fifth physical rear 30137 8208 True 4557 25652 1 False 6 [0, 0] 0
+singular fifth physical rear 30137 8208 True 4557 25652 1 True 2 [0, 0] 0
+singular fifth physical rear 30137 8208 True 4557 25652 1 False 6 [0, 0] 0
+singular fifth physical rear 30137 8208 False 6527 13603 1 True 2 [0, 0] 0
+singular fifth physical rear 30137 8208 False 6527 13603 1 False 6 [0, 0] 0
+singular fifth physical rear 30137 8208 False 6527 13603 1 True 2 [0, 0] 0
+singular fifth physical rear 30137 8208 False 6527 13603 1 False 6 [0, 0] 0
+singular fifth physical rear 30137 8208 False 16733 28941 1 True 2 [0, 0] 0
+singular fifth physical rear 30137 8208 False 16733 28941 1 False 6 [0, 0] 0
+singular fifth physical rear 30137 8208 False 16733 28941 1 True 2 [0, 0] 0
+singular fifth physical rear 30137 8208 False 16733 28941 1 False 6 [0, 0] 0
+singular fifth physical rear 30137 8208 False 18526 28777 1 True 2 [0, 0] 0
+singular fifth physical rear 30137 8208 False 18526 28777 1 False 6 [0, 0] 0
+singular fifth physical rear 30137 8208 False 18526 28777 1 True 2 [0, 0] 0
+singular fifth physical rear 30137 8208 False 18526 28777 1 False 6 [0, 0] 0
+singular fifth physical rear 30137 8208 False 28638 29261 1 True 2 [0, 0] 0
+singular fifth physical rear 30137 8208 False 28638 29261 1 False 6 [0, 0] 0
+singular fifth physical rear 30137 8208 False 28638 29261 1 True 2 [0, 0] 0
+singular fifth physical rear 30137 8208 False 28638 29261 1 False 6 [0, 0] 0
+singular fifth physical rear 30137 21929 True 1761 9037 1 True 2 [0, 0] 0
+singular fifth physical rear 30137 21929 True 1761 9037 1 False 6 [0, 0] 0
+singular fifth physical rear 30137 21929 True 1761 9037 1 True 2 [0, 0] 0
+singular fifth physical rear 30137 21929 True 1761 9037 1 False 6 [0, 0] 0
+singular fifth physical rear 30137 21929 True 4557 25652 1 True 2 [0, 0] 0
+singular fifth physical rear 30137 21929 True 4557 25652 1 False 6 [0, 0] 0
+singular fifth physical rear 30137 21929 True 4557 25652 1 True 2 [0, 0] 0
+singular fifth physical rear 30137 21929 True 4557 25652 1 False 6 [0, 0] 0
+singular fifth physical rear 30137 21929 False 8709 9651 2 True 2 [0, 0] 0
+singular fifth physical rear 30137 21929 False 8709 9651 2 False 6 [0, 0] 0
+singular fourth / admissible fifth / both rear arithmetic receipt av21929g8709At30137 f5e2121507826d9ee116e4bd0d84f60f7563edb72eb46155e50fb3a74aa68740
+singular fourth / admissible fifth / both rear arithmetic receipt av25744g25866At30119 55f81ca8be52c8a51e16663abc0e2983efa7027eb9a89dde9cc07a8b63a17faf
+singular fourth / admissible fifth / both rear arithmetic receipt av4375g15214At30119 39091e00b29e76130510d92482f87403fa719a91ab6e68fc2bdb3bbd67f95566
+singular fourth / admissible fifth / both rear arithmetic receipt av4375g29719At30119 cc4c1a6018100b45eed04909e422c9e4e6c8e60ed79cee15474abe310335221b
+singular fourth / admissible fifth / both rear arithmetic receipt av8208g16733At30137 eccbd3aef972120d5391e5e8c198e4e0de1cac7f1436b9b6d24f9b1a3491a33d
+singular fourth / admissible fifth / both rear arithmetic receipt av8208g18526At30137 dd02e11f9f5aea29d04ca744da1e22f98dc10a3050f9c0c2ba7de35097f22cec
+singular fourth / admissible fifth / both rear arithmetic receipt av8208g28638At30137 5206157f7637ef50a54897a06aff80a69283c1ccc4d2f954e03d9da7e45ab015
+singular fourth / admissible fifth / both rear arithmetic receipt av8208g6527At30137 0e0f0e45b6e96b6447c229562ddb46a71baa458b55e7940604b62492c70bdfae
+singular fourth / admissible fifth / both rear arithmetic receipt sv21929g1761At30137 5b40ec65ab74ebf0d39a325a2bce123f9ea92bfdf170ff8c5c8280e67b9e4177
+singular fourth / admissible fifth / both rear arithmetic receipt sv21929g4557At30137 d63f8183b008d20927dcde5828e4a85c6e462946f496735ab353d32defce5619
+singular fourth / admissible fifth / both rear arithmetic receipt sv25744g21074At30119 753b4a5aa3a7789f36257a0609aed2d52a49f29a43e2cfe220f1d31f10d1a22a
+singular fourth / admissible fifth / both rear arithmetic receipt sv4375g21074At30119 753b4a5aa3a7789f36257a0609aed2d52a49f29a43e2cfe220f1d31f10d1a22a
+singular fourth / admissible fifth / both rear arithmetic receipt sv8208g1761At30137 5b40ec65ab74ebf0d39a325a2bce123f9ea92bfdf170ff8c5c8280e67b9e4177
+singular fourth / admissible fifth / both rear arithmetic receipt sv8208g4557At30137 d63f8183b008d20927dcde5828e4a85c6e462946f496735ab353d32defce5619

@@ -1,0 +1,47 @@
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+regular early slopes and fitted shape [(3, 4), (6, 4), (7, 7), (7, 8), (2, 4), (5, 4)] (4, 7, 10) (2, 12, 10)
+proper regular star gap true quiet eighth plane F (0, 19, 24) (19, 24) []
+proper regular star gap true quiet eighth plane gap (2, 19, 23) (57, 69) []
+proper regular star gap true quiet eighth plane amp (2, 19, 23) (42, 69) [('H4', (3, 0)), ('H4', (3, 0)), ('H4', (3, 0)), ('headE', (2, 0)), ('headE', (2, 0)), ('headE', (2, 0))]
+first-law cleared four-head cubic and all three no-global-guard planes exactly match [(19, 24), (57, 69), (42, 69)]
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+regular early slopes and fitted shape [(3, 4), (6, 4), (7, 7), (7, 8), (2, 4), (5, 4)] (4, 7, 10) (2, 12, 10)
+original adjacent Legendre resultant (U=t+1) 27/274400000
+original two fifth taps factor; L difference zero, C difference proportional to exact shifted sextic x^6 + 15*x^4 + 40*x^3 + 135*x^2 + (-600)*x + (-1175)
+real Sturm/Tarski signed variations [4, 2] [2, 4] hence two real roots and two negative discriminants
+five canonical signed cofactors after dividing only n^10, bidegrees(q,t) [(2, 14), (2, 14), (1, 14), (2, 12), (2, 11)]
+true missing amplitude residual at all four heads factors; extra affine quotient degrees (1, 1, 10)
+original regular symmetric S,T,M,SH4norm,W,proper W [(4, 2, 14), (2, 2, 14), (1, 1, 10), (0, 3, 20), (4, 6, 48), (4, 5, 36)] paid scalar costs [('n', (0, 4)), ('n', (0, 4)), ('D_L', (1, 4))]
+actual ordinary-terminal plane W(t) factors [((5, 36), 1, 's^5*g^36 - 144*s^5*g^35 + 10185*s^5*g^34 - 471750*s^5*g^33 + 16089945*')]
+true x,c amplitude and quotient (4, 4, 31) (3, 5, 35) F (5, 36) []
+derivative-free rational proper gap projection 0 (2, 5, 35) (15, 105) []
+derivative-free rational proper gap projection 1 (2, 4, 31) (12, 93) []
+strict alternate genuine cubic N/res(H)/n^2, its full n^2 D_L scale and the three unsaturated planes 64 [(5, 36), (15, 105), (12, 93)]
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+arithmetic J=0 head cubic s^3 - 3*s^2*v - 8*s^2 + 224/17*s*v + 305/17*s - 143/17*v - 94/17
+primitive rational fourth clock factors [(2, 1, 's^2 - 4*s + 2'), (4, 1, '17*s^4 - 204*s^3 + 542*s^2 + 196*s - 943')]
+fifth cross seam coefficient exact -129/14*v + 729/56
+fourth/fifth compare source -- E,P,E,P [(1, 3, 4), (1, 1, 4), (1, 3, 4), (1, 1, 4)]
+fixed-clock original literal embedding 2 v representative (-1)*x + 2 head collisions []
+fixed-clock original literal embedding 4 v representative (-289/5761)*x^3 + 5321/11522*x^2 + (-340/5761)*x + (-25847/11522) head collisions []
+actual fixed seam amplitudes, selected fifth degrees, fourth graph residuals 0 ['-1/2*s + 3/2', '-1/4*s + 5/4', '1/2*s - 1/2'] [4, 4, 4, 4] ['2/7*s - 3/14', '2/7*s - 3/14']
+original fixed seam slope & shape rank-loss heights 0 degrees (0, 0) shape(S,T) (4, 1, 10) (2, 1, 10)
+original power field gcd with exact divisibility and full-primary upper degree true fourth/missing penultimate 40 11
+original power field gcd with exact divisibility and full-primary upper degree true ratio 0 1
+weight-independent original fifth-cross zero true terminal fields, source degrees and exact remainder 0 2 [64, 189, 69] [] 0
+original power field gcd with exact divisibility and full-primary upper degree raw terminal/coquartic 40 11
+original power field gcd with exact divisibility and full-primary upper degree raw joint 0 1
+arithmetic J=0 original terminal unit before any shape/clock guards 2 [64, 189, 69]
+actual fixed seam amplitudes, selected fifth degrees, fourth graph residuals 1 ['-289/11522*s^3 + 5321/23044*s^2 - 170/5761*s - 14325/23044', '-289/23044*s^3 + 5321/46088*s^2 - 85/5761*s + 8719/46088', '4565/11522*s^3 - 385323/46088*s^2 + 1275789/23044*s - 5065869/46088'] [4, 4, 4, 4] ['-340425/80654*s^3 + 1916937/40327*s^2 - 8563837/80654*s - 1983488/40327', '-22185/161308*s^3 + 106437/80654*s^2 - 262301/161308*s - 174515/161308']
+original fixed seam slope & shape rank-loss heights 1 degrees (0, 0) shape(S,T) (4, 3, 10) (2, 3, 10)
+original power field gcd with exact divisibility and full-primary upper degree true fourth/missing penultimate 40 27
+original power field gcd with exact divisibility and full-primary upper degree true ratio 0 1
+weight-independent original fifth-cross zero true terminal fields, source degrees and exact remainder 1 4 [64, 189, 69] [] 0
+original power field gcd with exact divisibility and full-primary upper degree raw terminal/coquartic 40 27
+original power field gcd with exact divisibility and full-primary upper degree raw joint 0 1
+arithmetic J=0 original terminal unit before any shape/clock guards 4 [64, 189, 69]
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+generic rank-loss true Q,FC,FL; h5,shape coefficient grades (Y,s,t) [(2, 2, 4), (3, 7, 3), (3, 7, 4), (4, 3, 0), (0, 5, 3), (0, 5, 4)]
+actual four-predecessor regular head and honest cubic, graph boundaries [(0, 2, 2, 4), (4, 3, 5, 6), (2, 3, 5, 6), (4, 9, 15, 16), (0, 0, 3, 0), (0, 0, 2, 4)]
+arithmetic J nonzero, genuine regular shape: original undivided cubic cofactor identity; denominator list is h4 and true stage gaps only (4, 9, 15, 16)
+ordinary terminal and penultimate reverse units: (2-u)phi+(4u-u^2)k = 4, phi(0)=2

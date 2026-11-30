@@ -1,0 +1,6 @@
+5f306c4abe9b283a2b0b7fd668a1d11c78c1adee885b57ee5b72d12a9c9aaeb6  README.md
+f93a79525024b9dd93ef1220f69adbf2f5d0e96110dad2fda27651628c2ba5a7  ./certify.py
+121e72bb2650c3818cdf42d94e5840302fd9655909132d9690b2d3e1b4d836f2  ./direct.py
+dce50988e3f6233290463c9a6843991ba53c90dd94097ac7279203fff53684c4  ./fourth.py
+167d8558e114f81b3ca392f7ba61b8444c8aeb9f1389e5c050c8fbbeaa045e7b  ./stock.py
+01590883ba078be8bbfd5244c5e042b61c86194439ad4aee65676ac3c69dfe72  ../../lean/RKCert/ReviewedNative/SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.lean

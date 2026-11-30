@@ -72,7 +72,7 @@ The [nine-site Padé ledger](../sdirk-eight-silent-one-nine-site-pade/README.md#
 |---|---|---|---|
 | 0, 1, 2 | impossible by the paid orthogonality and \(S\ne0\) | [Padé](../sdirk-eight-silent-one-nine-site-pade/README.md) | same |
 | 3 | pure \(L_3\); original weights unrestricted | [weight-independent pure-cubic proof](../sdirk-eight-pure-cubic-weight-independent-silent-eighth/README.md) | same |
-| 4 | pure \(L_4\) (unaffected scalar argument) or mixed \(L_3,L_4\) (terminal-derivative step conditional) | [pure fourth](../sdirk-eight-silent-one-eight-reverse-live-quadratic-T-pure-cubic-silent8-closed/README.md), [coprime first law](../sdirk-eight-coprime-mixed-quartic-star-gap-weight-independent-eighth/README.md) and [coprime alternate law](../sdirk-eight-coprime-mixed-quartic-alternate-star-weight-independent-eighth/README.md); broader coverage conditional | [coprime arithmetic head](../sdirk-eight-coprime-mixed-quartic-arithmetic-closed-weight-independent-eighth/README.md); broader coverage conditional |
+| 4 | pure \(L_4\) (unaffected scalar argument) or mixed \(L_3,L_4\) | [pure fourth](../sdirk-eight-silent-one-eight-reverse-live-quadratic-T-pure-cubic-silent8-closed/README.md), [weight-independent mixed quartic](../sdirk-eight-quadratic-mixed-quartic-weight-independent-entire-eighth/README.md) | same |
 | 5 | \(\eta=0\) | [affine multiple of \(L_4\)](../sdirk-eight-silent-one-eight-reverse-live-quadratic-T-zero-l3-silent8-closed/README.md) | same |
 | 5 | \(\eta\ne0\) | [entire star](../sdirk-eight-silent-eighth-entire-star-closed/README.md) | this packet |
 

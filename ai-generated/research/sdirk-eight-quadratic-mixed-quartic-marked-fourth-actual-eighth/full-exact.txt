@@ -1,0 +1,13 @@
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+true Legendre-column resultant at a marked root and actual fourth graph-pivot source star 27/274400000 (0, 0, 0, 0, 0) (0, 0, 0, 0, 0)
+true fifth-hole source zA,zT,Q5, F4, reduced q,L, true amplitude star [(0, 4, 3, 4), (0, 4, 3, 4), (0, 2, 2, 4), (0, 3, 2, 6), (3, 3, 0, 6), (1, 3, 0, 6), (3, 6, 0, 13), (0, 18, 0, 39)]
+true marked fourth, unrestricted remaining shape, original finite height norm spectra star [192, 192, 360, 234] 0 []
+primitive original absolute gap and true Q/first tap projection, coprime at full true degrees star 65537 234 192
+primitive original absolute gap and true Q/first tap projection, coprime at full true degrees star 65521 234 192
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+true Legendre-column resultant at a marked root and actual fourth graph-pivot source arithmetic 27/274400000 (0, 0, 2, 0, 1) (0, 0, 2, 0, 1)
+true fifth-hole source zA,zT,Q5, F4, reduced q,L, true amplitude arithmetic [(0, 4, 3, 4), (0, 4, 3, 4), (0, 2, 2, 4), (0, 3, 2, 6), (3, 3, 0, 6), (1, 3, 0, 6), (3, 6, 0, 13), (0, 18, 0, 39)]
+true marked fourth, unrestricted remaining shape, original finite height norm spectra arithmetic [192, 192, 360, 234] 0 []
+primitive original absolute gap and true Q/first tap projection, coprime at full true degrees arithmetic 65537 234 192
+primitive original absolute gap and true Q/first tap projection, coprime at full true degrees arithmetic 65521 234 192
+four absolute original-field gates, both literal signs included through original norms; regenerated public module bytes 102715

@@ -1,0 +1,132 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.arithmeticControlMarkedFourth :
+  RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.gate 65521
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.arithmeticControlf
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.arithmeticControlh
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.arithmeticControlu
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.arithmeticControlv
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.arithmeticControla =
+    true
+RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.starControlMarkedFourth :
+  RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.gate 65521
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.starControlf
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.starControlh
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.starControlu
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.starControlv
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.starControla =
+    true
+RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.arithmeticMainMarkedFourth :
+  RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.gate 65537
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.arithmeticMainf
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.arithmeticMainh
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.arithmeticMainu
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.arithmeticMainv
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.arithmeticMaina =
+    true
+RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.starMainMarkedFourth :
+  RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.gate 65537
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.starMainf
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.starMainh
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.starMainu
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.starMainv
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.starMaina =
+    true
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.arithmeticControlMarkedFourth :
+  RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.gate 65521
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.arithmeticControlf
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.arithmeticControlh
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.arithmeticControlu
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.arithmeticControlv
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.arithmeticControla =
+    true
+RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.starControlMarkedFourth :
+  RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.gate 65521
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.starControlf
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.starControlh
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.starControlu
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.starControlv
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.starControla =
+    true
+RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.arithmeticMainMarkedFourth :
+  RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.gate 65537
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.arithmeticMainf
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.arithmeticMainh
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.arithmeticMainu
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.arithmeticMainv
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.arithmeticMaina =
+    true
+RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.starMainMarkedFourth :
+  RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.gate 65537
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.starMainf
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.starMainh
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.starMainu
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.starMainv
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.starMaina =
+    true
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.arithmeticControlMarkedFourth :
+  RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.gate 65521
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.arithmeticControlf
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.arithmeticControlh
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.arithmeticControlu
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.arithmeticControlv
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.arithmeticControla =
+    true
+RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.starControlMarkedFourth :
+  RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.gate 65521
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.starControlf
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.starControlh
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.starControlu
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.starControlv
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.starControla =
+    true
+RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.arithmeticMainMarkedFourth :
+  RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.gate 65537
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.arithmeticMainf
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.arithmeticMainh
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.arithmeticMainu
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.arithmeticMainv
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.arithmeticMaina =
+    true
+RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.starMainMarkedFourth :
+  RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.gate 65537
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.starMainf
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.starMainh
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.starMainu
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.starMainv
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.starMaina =
+    true
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.arithmeticControlMarkedFourth :
+  RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.gate 65521
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.arithmeticControlf
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.arithmeticControlh
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.arithmeticControlu
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.arithmeticControlv
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.arithmeticControla =
+    true
+RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.starControlMarkedFourth :
+  RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.gate 65521
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.starControlf
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.starControlh
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.starControlu
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.starControlv
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.starControla =
+    true
+RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.arithmeticMainMarkedFourth :
+  RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.gate 65537
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.arithmeticMainf
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.arithmeticMainh
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.arithmeticMainu
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.arithmeticMainv
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.arithmeticMaina =
+    true
+RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.starMainMarkedFourth :
+  RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.gate 65537
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.starMainf
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.starMainh
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.starMainu
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.starMainv
+      RKCert.Portable.SDIRK8MixedQuarticFourthHoleWeightIndependentEighth.starMaina =
+    true

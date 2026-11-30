@@ -1,0 +1,20 @@
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+true Legendre-column resultant at a marked root and actual fourth graph-pivot source star 27/274400000 (0, 0, 0, 0, 0) (0, 0, 0, 0, 0)
+true fifth-hole source zA,zT,Q5, F4, reduced q,L, true amplitude star [(0, 4, 3, 4), (0, 4, 3, 4), (0, 2, 2, 4), (0, 3, 2, 6), (3, 3, 0, 6), (1, 3, 0, 6), (3, 6, 0, 13), (0, 18, 0, 39)]
+direct actual four/five taps, no continuation at Y, cofitted reduced quadratic gap polynomial and cubic norm star 12289 3100 684
+proper original fifth/terminal planes, only actual L4(Y)^2 removed star [(10, 0, 20), (12, 0, 20), (15, 0, 16), (18, 0, 39)]
+full-degree original fourth/height pair and two genuine amplitude closure projectors star 12289 3100 460 606 828 0
+independent whole terminal projector verified by 462 original scalar Sylvesters star 12289 3100
+direct actual four/five taps, no continuation at Y, cofitted reduced quadratic gap polynomial and cubic norm star 12289 -3100 684
+full-degree original fourth/height pair and two genuine amplitude closure projectors star 12289 -3100 460 606 828 0
+independent whole terminal projector verified by 462 original scalar Sylvesters star 12289 -3100
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+true Legendre-column resultant at a marked root and actual fourth graph-pivot source arithmetic 27/274400000 (0, 0, 2, 0, 1) (0, 0, 2, 0, 1)
+true fifth-hole source zA,zT,Q5, F4, reduced q,L, true amplitude arithmetic [(0, 4, 3, 4), (0, 4, 3, 4), (0, 2, 2, 4), (0, 3, 2, 6), (3, 3, 0, 6), (1, 3, 0, 6), (3, 6, 0, 13), (0, 18, 0, 39)]
+direct actual four/five taps, no continuation at Y, cofitted reduced quadratic gap polynomial and cubic norm arithmetic 12289 3100 684
+proper original fifth/terminal planes, only actual L4(Y)^2 removed arithmetic [(10, 0, 20), (13, 0, 20), (15, 0, 16), (18, 0, 39)]
+full-degree original fourth/height pair and two genuine amplitude closure projectors arithmetic 12289 3100 460 615 849 0
+independent whole terminal projector verified by 462 original scalar Sylvesters arithmetic 12289 3100
+direct actual four/five taps, no continuation at Y, cofitted reduced quadratic gap polynomial and cubic norm arithmetic 12289 -3100 684
+full-degree original fourth/height pair and two genuine amplitude closure projectors arithmetic 12289 -3100 460 615 849 0
+independent whole terminal projector verified by 462 original scalar Sylvesters arithmetic 12289 -3100

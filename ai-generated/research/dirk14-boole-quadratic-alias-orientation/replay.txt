@@ -1,0 +1,4 @@
+Actual exceptional shallow rank three; first derivative inside, second derivative outside.
+Exact omitted-clock orientation polynomial has degree six.
+rho minus : 4 simple admissible real roots, exactly one in each bracket [('.483', '.486'), ('.622', '.626'), ('.894', '.897'), ('.943', '.946')]
+rho plus : 2 simple admissible real roots, exactly one in each bracket [('.478', '.481'), ('.715', '.718')]

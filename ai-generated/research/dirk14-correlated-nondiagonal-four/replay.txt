@@ -1,0 +1,6 @@
+Strict joint scalar and causal root: radius 1e-111; offset [1.9227206e-146 +/- 1.61e-154] derivative [1.8881948e-107 +/- 1.30e-115]
+Non-diagonal second first tap [-0.004248282241398135 +/- 6.45e-20] third leading/discriminant [0.2522048241590745 +/- 2.80e-17] [0.0001253856795585331 +/- 1.55e-20]
+Actual regular B0 [0.3999281449175361 +/- 7.97e-18] moving w [-0.08006977202802806 +/- 1.45e-18]
+Fifteen distinct live scalar weights and all prescribed signed moments; scaffold gap [4.3607824e-14 +/- 1.04e-22]
+Separated fourth [-0.080425196069646281 +/- 2.42e-19]
+Forty actual low reads; fourth self is exactly zero by the regular fourth law.

@@ -1,0 +1,5 @@
+All nine actual reference weights are guarded; minimum absolute value [3.70058575824e-5 +/- 4.71e-18]
+Twelve outward real simple late roots; min reference-root gap [3.30419019983e-13 +/- 4.47e-26]
+Exact scalar, signed grade-seven and correlated marker moments; all weights live.
+Three true causal reverse rows, all thirty scalar/marked tests; third is non-diagonal.
+Third height minus diagonal: [-0.041592631717639996 +/- 4.93e-19]

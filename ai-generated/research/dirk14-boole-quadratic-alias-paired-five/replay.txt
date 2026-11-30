@@ -1,0 +1,6 @@
+Exact fourth-proper zero-self gate X*((u^2−6v)X−uv).
+Joint four-contact radius 1e-106; offset [2.4016799e-140 +/- 4.16e-148] derivative [1.2998012e-100 +/- 2.76e-108]
+Selected true second ratio, third discriminant and fourth B0: [1.004115318071726 +/- 1.65e-16] [4.124903553173732e-6 +/- 3.81e-23] [0.01882676410538868 +/- 4.86e-18]
+Fifteen live scalar weights; paired input and old-band target paid; root scaffold gap [6.6675700e-11 +/- 2.72e-19]
+Fourth proper clock [0.0666488934833794947 +/- 2.29e-20]
+Fifty actual chronological reads; true fourth-proper self tap zero.

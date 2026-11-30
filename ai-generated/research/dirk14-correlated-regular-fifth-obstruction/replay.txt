@@ -1,0 +1,2 @@
+Exact general fourth linear factor, guarded fourth height, and nonzero fifth determinant coefficient.
+Two origin numerators: the first is proportional to 4*l*(2*u^2-11*v)-(u^2-8*v), the second to 2*u^2-11*v.

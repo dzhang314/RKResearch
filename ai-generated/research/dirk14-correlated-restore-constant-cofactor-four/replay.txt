@@ -1,0 +1,6 @@
+Exact squared fourth gate, pole resultant and zero fourth self tap.
+Exact common root for first four heights: radius 1e-112, offset [2.36495794e-146 +/- 3.75e-155] derivative [7.80073028e-110 +/- 6.62e-120]
+Moving extra-density parameter [-0.07848182257778392 +/- 3.24e-18]
+All 15 weights live and all early scalar/linear/quadratic/correlated moments paid. Scaffold gap [4.39897432e-14 +/- 1.59e-23]
+Third/fourth self taps [0.104462337891941 +/- 4.26e-16] [+/- 4.03e-111]
+Four true chronological rows and forty scalar/marked reads. Fourth contact [-0.0788386463479723802 +/- 4.40e-20]

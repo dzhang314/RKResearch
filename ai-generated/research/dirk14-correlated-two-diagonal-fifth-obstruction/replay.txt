@@ -1,0 +1,3 @@
+Exact fifth marked determinant: s*(-c*s + 6*p)**3/(60*(-4*c + 3*s)*(-2*c*s + 9*p)*(-c*s + 4*p)*(-4*c*p - c*s**2 + 7*p*s)) * X^2 (X-D)^2 M4.
+Origin coefficients U1(0), U2(0): c**2*p**2*s*(28*c**2*s - 108*c*p - 5*c*s**2 + 15*p*s)/(15*(-4*c + 3*s)*(-2*c*s + 9*p)*(-c*s + 4*p)*(-4*c*p - c*s**2 + 7*p*s)) -8*c**3*p**2*s*(-c*p - 2*c*s**2 + 9*p*s)/(15*(-4*c + 3*s)*(-2*c*s + 9*p)*(-c*s + 4*p)*(-4*c*p - c*s**2 + 7*p*s))
+Under live early guards the origin forces h=0; the simultaneous-origin pole is excluded.

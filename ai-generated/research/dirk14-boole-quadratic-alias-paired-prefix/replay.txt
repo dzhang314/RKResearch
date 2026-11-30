@@ -1,0 +1,6 @@
+Real omitted clock [0.4836588019280903 +/- 1.04e-17] five live paired root brackets; signed reference weights guarded.
+Paired primitive moment solve determinant: [-1.535266660049e-22 +/- 2.58e-35]
+All fifteen literal scalar weights live, paired input and omitted-target old band paid.
+Five independent proposed origin-zero marks by constant plus quadratic cubic-pad basis.
+Literal origin plus three proper rows; true third-proper discriminant [4.44693570984746e-5 +/- 2.37e-20]
+Forty actual scalar/marked reads; remaining reverse rows and actual high dual closure unproved.

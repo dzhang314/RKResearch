@@ -1,0 +1,39 @@
+coprime generic fifth s/g True 0 (0, 21, 24, 0, 1) (0, 7, 12, 0, 1) [0, 0, 6, 0, 0, 0, 0, 1]
+original linear arithmetic two-coordinate grades (0, 4, 5, 1) (5, 14, 6, 1) (9, 34, 15, 1)
+true original bivariate resultant 18 1017 1027 9 (296, 129) (296, 129)
+genuine two-anchor/pole (8, 4) (12, 8)
+original inner cut g 19 (277, 129)
+original inner cut U 3 (217, 93)
+original inner cut q(x) 2 (207, 87)
+original inner cut front-L product 5 (167, 67)
+original lifted outer univariate eliminate 1103 1103 1103 84 4748 4790
+original lifted outer univariate qAtFifth 41 41 41 4 213 229
+original lifted outer univariate legendreAtFifth 36 36 36 4 196 229
+actual intersecting excluded fifth 20
+original 1003 root residual, exact fifth-contact valuation >=5
+exact projection digests f04c05c89e0afc3094686be61dbf0d47ad4b1f29d0372b95095c77165ac098b1 ae5693c10b103af6807420852a661db4acdf43081607c4e13bec0b8d06c7345b 1268a0a36c95fe9eedb03971564d2035b3a8e4ec12094d9fcbd4be1fdb5c8837 3e62983467c16698b9c1239f14bf7bab82cc431a71fdac26bb7aed08fde9ca37 bae1b4cd180be5a9d185071cffd6362549aa7ac96359e05f908e7fc9b671944d
+linear full arithmetic source grades 20353 2922 (0, 4, 5) (5, 14, 6) (9, 34, 15)
+true fifth pole lift, two finite chronological gcds and full sixth resultant 20353 2922 20 1003
+linear full arithmetic source grades 20353 17431 (0, 4, 5) (5, 14, 6) (9, 34, 15)
+true fifth pole lift, two finite chronological gcds and full sixth resultant 20353 17431 20 1003
+linear full arithmetic source grades 28921 6095 (0, 4, 5) (5, 14, 6) (9, 34, 15)
+true fifth pole lift, two finite chronological gcds and full sixth resultant 28921 6095 20 1003
+linear full arithmetic source grades 28921 22826 (0, 4, 5) (5, 14, 6) (9, 34, 15)
+true fifth pole lift, two finite chronological gcds and full sixth resultant 28921 22826 20 1003
+linear-arithmetic stage-ten height and bounded arithmetic receipt v17431At20353Block0 8c360fe7d56a7a1046507d6e662e2f3676a8473f9b9eadbc99b55cfd0b1c3725
+linear-arithmetic stage-ten height and bounded arithmetic receipt v17431At20353Block1 f891a77cd80308d017e06192c53adce0a86c3256eecf75cda7f82336ebdb2f29
+linear-arithmetic stage-ten height and bounded arithmetic receipt v17431At20353Block2 43a938b0e40c724f69de49cf5896ae22dce13ce82e55761f6ef0944ff6385660
+linear-arithmetic stage-ten height and bounded arithmetic receipt v17431At20353FalseFifth 19fc0987ec2344d84e863eda6d3037ef778e07e27a2ef12503485d6d5fc86669
+linear-arithmetic stage-ten height and bounded arithmetic receipt v22826At28921Block0 630f13c041c11b27502c9a82661fce120ba7b9849c94ea52ceeef85c0222b112
+linear-arithmetic stage-ten height and bounded arithmetic receipt v22826At28921Block1 d4d6b202f7785dd03350b0cda08eea9355a20936aca4f946cd1580827b930b73
+linear-arithmetic stage-ten height and bounded arithmetic receipt v22826At28921Block2 28ed853bc5fb54929015faca184b5a1e8819f7c0c28a3bb9ba2f2b01bcfe25c0
+linear-arithmetic stage-ten height and bounded arithmetic receipt v22826At28921FalseFifth bb47c64172ba2b22e94447966448e4d8aaf65376f5d09e89c8c367a9eeb4541d
+linear-arithmetic stage-ten height and bounded arithmetic receipt v2922At20353Block0 55e2463df364b0087235c10162f64e990801bc72e95bc7f0a0497a54c85d0644
+linear-arithmetic stage-ten height and bounded arithmetic receipt v2922At20353Block1 2d1979cc480ee80ca38d9d611026da63aaaa664d7c06b1c073293460336bd155
+linear-arithmetic stage-ten height and bounded arithmetic receipt v2922At20353Block2 ba2d2e379cba2186af7cb8d20a98f689dc1cf20134036e64dbd986ed0b115d08
+linear-arithmetic stage-ten height and bounded arithmetic receipt v2922At20353Block3 431fa4e71487172e4d892bbffa4ef194a771f05d5814565d5fa2cbaa023b7dc9
+linear-arithmetic stage-ten height and bounded arithmetic receipt v2922At20353FalseFifth 53971ce129d0674c7ff1c1631d42d5f49bef04e988ff23e2e24ea24d54959c41
+linear-arithmetic stage-ten height and bounded arithmetic receipt v6095At28921Block0 09d1de46f4d64fedf9579b00985889553b5e4278f65a624da290f47cdb80b544
+linear-arithmetic stage-ten height and bounded arithmetic receipt v6095At28921Block1 8be069b26d9e663b0fd36f29bca26636f23fc7fe6c7e165583287965b4fa77a2
+linear-arithmetic stage-ten height and bounded arithmetic receipt v6095At28921Block2 45299d47fabd897027fe632cf251c5a51de8ed9178e609a318f0428e0adfe222
+linear-arithmetic stage-ten height and bounded arithmetic receipt v6095At28921FalseFifth b6a955b852a015b0ab54d6ec7f01fb4d05ab424e3d39635d58fe91278e459a5d

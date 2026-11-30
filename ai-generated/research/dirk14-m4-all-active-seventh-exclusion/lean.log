@@ -1,0 +1,3 @@
+'RKResearch.DIRK14.M4.ActiveSeventh.scalar_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M4.ActiveSeventh.difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M4.ActiveSeventh.shifted_sixth' depends on axioms: [propext, Classical.choice, Quot.sound]

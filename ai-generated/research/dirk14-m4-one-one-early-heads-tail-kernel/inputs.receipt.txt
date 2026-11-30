@@ -1,0 +1,4 @@
+dirk14-m4-one-one-first-clean-chronology 8
+dirk14-m4-one-one-euler-shadow 8
+dirk14-m4-one-one-invisible-tail 8
+Verified 3 frozen direct packet manifests and all entries.

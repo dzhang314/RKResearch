@@ -1,0 +1,5 @@
+1237: 36 unit norms, product by resonance (1161, 24, 848, 567, 1149, 1049)
+1361: 36 unit norms, product by resonance (442, 770, 925, 34, 200, 385)
+202751: 36 unit norms, product by resonance (67220, 148377, 82091, 92251, 25382, 80722)
+202987: 36 unit norms, product by resonance (190013, 68734, 180049, 173291, 16943, 33967)
+Polynomial Euclid and integral Bareiss agree; independent FLINT agrees.

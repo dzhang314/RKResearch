@@ -1,0 +1,13 @@
+dirk14-width-nineteen-full-eleven-dispatch 8
+dirk14-m4-all-active-seventh-exclusion 6
+dirk14-m4-rank-three-zero-pool-fifth-exclusion 5
+dirk14-m4-rank-three-one-core-high-head-exclusion 5
+dirk14-m4-rank-three-one-core-low-head-residual 1
+dirk14-m4-one-one-invisible-tail 8
+dirk14-m4-one-one-invisible-late-head-exclusion 8
+dirk14-m4-one-one-euler-shadow 8
+dirk14-m4-one-one-first-clean-chronology 8
+dirk14-m4-one-one-early-heads-tail-kernel 8
+dirk14-m4-one-one-nonzero-first-clean-exclusion 4
+dirk14-m4-one-one-zero-first-clean-exclusion 4
+Verified 12 frozen direct packet manifests and all entries.

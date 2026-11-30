@@ -1,0 +1,121 @@
+dirk14-width-nineteen-full-eleven-dispatch 8
+dirk14-m4-all-active-seventh-exclusion 6
+dirk14-m4-rank-three-zero-pool-fifth-exclusion 5
+dirk14-m4-rank-three-one-core-high-head-exclusion 5
+dirk14-m4-rank-three-one-core-low-head-residual 1
+dirk14-m4-one-one-invisible-tail 8
+dirk14-m4-one-one-invisible-late-head-exclusion 8
+dirk14-m4-one-one-euler-shadow 8
+dirk14-m4-one-one-first-clean-chronology 8
+dirk14-m4-one-one-early-heads-tail-kernel 8
+dirk14-m4-one-one-nonzero-first-clean-exclusion 4
+dirk14-m4-one-one-zero-first-clean-exclusion 4
+Verified 12 frozen direct packet manifests and all entries.
+dirk14-width-nineteen-full-eleven-dispatch 8
+dirk14-m4-rank-three-one-core-low-head-residual 1
+dirk14-m4-rank-three-one-core-low-reverse-traces 1
+dirk14-one-axis-invisible-early-root-exclusion 8
+Verified 4 frozen direct packet manifests and all entries.
+p=1237: 30 no-half-knot guards, nonzero product 1053
+p=202751: 30 no-half-knot guards, nonzero product 142408
+PASS: 30 signed exact terminal tap checks through degree two
+'RKResearch.DIRK14.M4InvisibleTail.doublePole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M4InvisibleTail.clearedLastTap' depends on axioms: [propext, Classical.choice, Quot.sound]
+M4InvisibleTail.lean: OK
+PINNED.tsv: OK
+README.md: OK
+exact.receipt.txt: OK
+inputs.receipt.txt: OK
+lean.receipt.txt: OK
+replay.py: OK
+verify_inputs.py: OK
+dirk14-m4-one-one-invisible-tail 8
+dirk14-one-axis-invisible-early-root-exclusion 8
+dirk14-m4-rank-three-one-core-low-head-residual 1
+dirk14-m4-rank-three-one-core-low-reverse-traces 1
+Verified 4 frozen direct packet manifests and all entries.
+1237: 30 unequal centers 263; 720 each (six reads/pivot/homogeneous Sylvester) (793, 153, 1202); 7920 checked determinants.
+1361: 30 unequal centers 141; 720 each (six reads/pivot/homogeneous Sylvester) (242, 388, 1001); 7920 checked determinants.
+202751: 30 unequal centers 119350; 720 each (six reads/pivot/homogeneous Sylvester) (166469, 8012, 180454); 7920 checked determinants.
+202987: 30 unequal centers 103991; 720 each (six reads/pivot/homogeneous Sylvester) (123196, 102074, 8873); 7920 checked determinants.
+Finite elimination and integer Bareiss agree; FLINT agrees independently.
+'RKResearch.DIRK14.M4LateHeadExclusion.linearQuotientOfQuadraticAtRoot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK14.M4LateHeadExclusion.anchoredShadow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M4LateHeadExclusion.activePoleJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+README.md: OK
+replay.py: OK
+verify_inputs.py: OK
+PINNED.tsv: OK
+LateHeadExclusion.lean: OK
+exact.receipt.txt: OK
+inputs.receipt.txt: OK
+lean.receipt.txt: OK
+dirk14-m4-one-one-invisible-late-head-exclusion 8
+dirk14-m4-one-one-invisible-tail 8
+Verified 2 frozen direct packet manifests and all entries.
+1237: 36 unit norms, product by resonance (1161, 24, 848, 567, 1149, 1049)
+1361: 36 unit norms, product by resonance (442, 770, 925, 34, 200, 385)
+202751: 36 unit norms, product by resonance (67220, 148377, 82091, 92251, 25382, 80722)
+202987: 36 unit norms, product by resonance (190013, 68734, 180049, 173291, 16943, 33967)
+Polynomial Euclid and integral Bareiss agree; independent FLINT agrees.
+'RKResearch.DIRK14.M4EulerShadow.fullPrimitiveHit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M4EulerShadow.clearedColumnTap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M4EulerShadow.resonanceCancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+README.md: OK
+replay.py: OK
+verify_inputs.py: OK
+PINNED.tsv: OK
+EulerShadow.lean: OK
+exact.receipt.txt: OK
+inputs.receipt.txt: OK
+lean.receipt.txt: OK
+dirk14-m4-one-one-euler-shadow 8
+dirk14-m4-one-one-invisible-late-head-exclusion 8
+dirk14-m4-one-one-invisible-tail 8
+Verified 3 frozen direct packet manifests and all entries.
+L7 derivative and Jacobi slope: exact integer polynomial identities.
+Six disjoint proper brackets /100: ((6, 7), (20, 21), (39, 40), (60, 61), (79, 80), (93, 94)); signs (('+', '-'), ('-', '+'), ('+', '-'), ('-', '+'), ('+', '-'), ('-', '+')).
+'RKResearch.DIRK14.M4FirstCleanChronology.jacobiCoefficientCheck' depends on axioms: [propext, Classical.choice]
+'RKResearch.DIRK14.M4FirstCleanChronology.simplePoleSlope' depends on axioms: [propext, Classical.choice, Quot.sound]
+README.md: OK
+replay.py: OK
+verify_inputs.py: OK
+PINNED.tsv: OK
+FirstCleanChronology.lean: OK
+exact.receipt.txt: OK
+inputs.receipt.txt: OK
+lean.receipt.txt: OK
+dirk14-m4-one-one-first-clean-chronology 8
+dirk14-m4-one-one-euler-shadow 8
+dirk14-m4-one-one-invisible-tail 8
+Verified 3 frozen direct packet manifests and all entries.
+Exact H'=L7, 56*T*L7=1 modulo the eight-site hull, both endpoint weights 1/56.
+All three monomial read inputs have genuine degree at most five.
+'RKResearch.DIRK14.M4TailKernel.consecutiveDenominators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M4TailKernel.anchoredCubicCoefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M4TailKernel.zeroDiagonalExtends' depends on axioms: [propext, Classical.choice, Quot.sound]
+README.md: OK
+replay.py: OK
+verify_inputs.py: OK
+PINNED.tsv: OK
+TailKernel.lean: OK
+exact.receipt.txt: OK
+inputs.receipt.txt: OK
+lean.receipt.txt: OK
+dirk14-m4-one-one-early-heads-tail-kernel 8
+dirk14-m4-one-one-first-clean-chronology 8
+Verified 2 frozen direct packet manifests and all entries.
+README.md: OK
+PINNED.tsv: OK
+verify_inputs.py: OK
+inputs.receipt.txt: OK
+dirk14-m4-one-one-early-heads-tail-kernel 8
+dirk14-m4-one-one-first-clean-chronology 8
+dirk14-m4-one-one-euler-shadow 8
+Verified 3 frozen direct packet manifests and all entries.
+README.md: OK
+PINNED.tsv: OK
+verify_inputs.py: OK
+inputs.receipt.txt: OK

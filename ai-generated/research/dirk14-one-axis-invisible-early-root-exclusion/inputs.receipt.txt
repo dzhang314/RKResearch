@@ -1,0 +1,4 @@
+ai-generated/research/dirk13-real-forward-grade-six-four-impossible/README.md OK
+../dirk14-width-nineteen-full-eleven-dispatch/SHA256SUMS OK
+../dirk14-m3-affine-cubic-closure/SHA256SUMS OK
+../dirk14-m5-one-one-local-nonidentity-chronology/SHA256SUMS OK

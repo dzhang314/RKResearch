@@ -1,0 +1,2 @@
+Exact H'=L7, 56*T*L7=1 modulo the eight-site hull, both endpoint weights 1/56.
+All three monomial read inputs have genuine degree at most five.

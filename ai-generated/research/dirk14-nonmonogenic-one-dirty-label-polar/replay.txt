@@ -1,0 +1,8 @@
+orientation 1 : undivided polar scalar, repeated marked square, true Lobatto moment
+all true 37 F6 and 85 F7 profiles over the free nonzero repeat amplitude
+actual sixth clean at 1 and exact primitive hull, including both live pseudo values
+exceptional zero-height specialization: guarded midpoint, origin guard, and exact marked collision factor
+orientation -1 : undivided polar scalar, repeated marked square, true Lobatto moment
+all true 37 F6 and 85 F7 profiles over the free nonzero repeat amplitude
+actual sixth clean at 1 and exact primitive hull, including both live pseudo values
+exceptional zero-height specialization: guarded midpoint, origin guard, and exact marked collision factor

@@ -1,0 +1,7 @@
+$ python3 -B check.py
+Exact head: the three separate initial rough axes in V5, 7813 true early nulls through12; actual square and next triple separate.
+Exact twelve-row causal entrance; e,x,y,first contact,z: 0.75141737436157 0.42857142857143 0.18334380601386 0.50000000000000 0.47818385967829
+Final linear gcd: X - 123037275*sqrt(15)/533204902 + 221551339/533204902 ; physical V5 donor rank 10.
+Thirteen distinct real scalar weights, all live; strict physical contact stages: [11, 14, 16]
+Live contact clocks and masses: [(0.50000000, 0.12190476), (0.084888052, 0.12666341), (0.91511195, 0.011749612)]
+Exact literal leaf-graft: 572 p flats through11; 240 distinct primitive products; physical flat ranks [13, 14, 15, 17, 18] ; actual size7 failure: (((), (), (), (), ()),)

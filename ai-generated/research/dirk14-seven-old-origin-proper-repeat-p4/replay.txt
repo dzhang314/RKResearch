@@ -1,0 +1,5 @@
+Through size 5 pure decoder residual rank 0
+Through size 6 pure decoder residual rank 3
+Through size 7 pure decoder residual rank 5
+Unfiltered 85 old rooted profiles: two actual weighted copies pure through seven.
+Seven-old D4, true nonflat origin and proper repeats, live signed old splits.

@@ -10,7 +10,7 @@ The table lists ERK / DIRK / strict SDIRK for each order. Rings are nonzero comm
 | 4 | 4 / 3 / 3 | 4 / 3 / 3 | 4 / 3 / 3 |
 | 5 | 6 / 4 / 5 | 6 / 4 / 5 | 6 / 4 / 5 |
 | 6 | 7 / 5 / 6 | 7 / 5 / 7 | 7 / 5 / 7 |
-| 7 | 9 / 7 / 8 | 9 / 7 / 8 | 9 / 7 / 8 |
+| 7 | 9 / 7 / 8 | 9 / 7 / **9** | 9 / 7 / **9** |
 | 8 | 11 / 8 / 10 | 11 / 8 / 10 | 11 / 8 / 10 |
 | 9 | 12 / 10 / 13 | 12 / 10 / 13 | 13 / 10 / 13 |
 | 10 | 14 / 11 / 15 | 14 / 11 / 15 | **15** / 11 / 15 |
@@ -27,6 +27,7 @@ The table lists ERK / DIRK / strict SDIRK for each order. Rings are nonzero comm
 
 Every real statement in the last column transfers by real-closed-field theory: for a fixed order and stage count the question is a finite rational-polynomial feasibility problem. The proof itself can still use properties of the reals. Neither real nor ordered feasibility implies an unordered characteristic-zero lower bound. The ring column uses uniform proofs and is not a claim that the stronger characteristic-zero bounds have counterexamples in positive characteristic.
 
+- [Strict SDIRK order seven in characteristic zero](../research/strict-sdirk7-eight-complete/README.md): the full mathematical proof requires at least nine stages, with no assumption on which weights are zero. The universal arbitrary-ring floor remains eight.
 - [Strict SDIRK order seven over the prime field of order 19](../research/strict-sdirk7-eight-stage-face/README.md): at least nine stages there and over rings admitting a unital map to it. This does not change the universal eight-stage floor.
 - [Order-ten ERK over ordered fields](../research/erk10-real-minimum-dispatch/README.md): at least fifteen stages. The real proof is a complete case split with exact arithmetic certificates; the whole lower bound is not yet a single Lean theorem. The 15-stage real witness is certified in Lean.
 - [Order-eight ERK over arbitrary nonzero rings](../research/erk-eight-char11/README.md): eleven stages are necessary. The [paid-field proof outside characteristic 11](../research/erk-eight-finite/README.md) and the characteristic-11 proof exhaust all residue fields. Passing to a maximal quotient preserves the order equations and triangular shape. The [complete lower theorem](../research/erk8-universal-native-floor/README.md) is checked end to end in Lean/Mathlib 4.36.0, including the maximal-quotient transfer.

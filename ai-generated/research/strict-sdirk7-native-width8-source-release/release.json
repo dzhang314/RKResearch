@@ -1,0 +1,291 @@
+{
+  "schema": 1,
+  "baseline": {
+    "commit": "3975ccbf806b54f57e6abd7d2cd1a2b057f3173c",
+    "lean": "leanprover/lean4:v4.36.0",
+    "lean_commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+    "mathlib_commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "published_source_roots": [
+      "RKResearch.lean",
+      "RKResearch/",
+      "ai-generated/lean/RKCert.lean",
+      "ai-generated/lean/RKCert/"
+    ],
+    "published_packets": [
+      {
+        "path": "ai-generated/research/strict-sdirk7-finite-free-lift-native",
+        "manifest_sha256": "8939fd65fbdd295fb9d7accb2119811b07ccf23c71984d50e654b3f43007e440"
+      }
+    ],
+    "extra_mathlib_objects": [
+      "Mathlib.Algebra.Field.ZMod",
+      "Mathlib.Algebra.QuadraticAlgebra.Defs"
+    ]
+  },
+  "package_count": 36,
+  "entries": [
+    "SDIRKSevenAllLiveEight",
+    "SDIRKSevenAllLiveEightCompiled"
+  ],
+  "packages": [
+    {
+      "directory": "strict-sdirk7-native-border-pencil",
+      "manifest_sha256": "03343a4588b20948b236bf7e4cfc4a58bd7d1000967f3b22f3e4d500e29992ed",
+      "already_on_baseline": false,
+      "lean_sources": 2,
+      "reachable_sources": 2
+    },
+    {
+      "directory": "strict-sdirk7-native-arithmetic-projection",
+      "manifest_sha256": "193657c46b3a944efdfd38d389e880e7de78ccc3463b25de5bd5eda57925c8ac",
+      "already_on_baseline": false,
+      "lean_sources": 3,
+      "reachable_sources": 3
+    },
+    {
+      "directory": "strict-sdirk7-native-rear-read",
+      "manifest_sha256": "435930bd0c5f244467b3119a2d6cf2c6c828e76964e3a0db391ec763fc19c403",
+      "already_on_baseline": false,
+      "lean_sources": 2,
+      "reachable_sources": 2
+    },
+    {
+      "directory": "strict-sdirk7-native-rear-phases",
+      "manifest_sha256": "b3c3f94a6fd2de0e2be07ce72ceb40f3d2de85103b6d3fd3ee749372e63e4847",
+      "already_on_baseline": false,
+      "lean_sources": 4,
+      "reachable_sources": 4
+    },
+    {
+      "directory": "strict-sdirk7-native-front-phases",
+      "manifest_sha256": "98c72a1e9714d0b98340745f9a4155cbc9eefc2a959d5e9614a261c33cdf395d",
+      "already_on_baseline": false,
+      "lean_sources": 2,
+      "reachable_sources": 2
+    },
+    {
+      "directory": "strict-sdirk7-native-crossing-contacts",
+      "manifest_sha256": "6141e549c0400ee7c0183f0affd118e6d57b8f5b8577e732b06ab36da46342e5",
+      "already_on_baseline": false,
+      "lean_sources": 5,
+      "reachable_sources": 5
+    },
+    {
+      "directory": "strict-sdirk7-native-hermite-deflation",
+      "manifest_sha256": "ef50c349946c4c055627989b3416cf66417aec95a3bf90f15be710d6017d5c30",
+      "already_on_baseline": false,
+      "lean_sources": 2,
+      "reachable_sources": 2
+    },
+    {
+      "directory": "strict-sdirk7-native-mixed-projection",
+      "manifest_sha256": "92310c69e0594ab7051d445fe255bc8e71316aee19e76101077f8417cf3703ca",
+      "already_on_baseline": false,
+      "lean_sources": 3,
+      "reachable_sources": 3
+    },
+    {
+      "directory": "strict-sdirk7-native-aa-ingress",
+      "manifest_sha256": "9619702a53de571357a4adbd394bbc454b6e09cf6cab72ab224bead8bbb87be5",
+      "already_on_baseline": false,
+      "lean_sources": 7,
+      "reachable_sources": 7
+    },
+    {
+      "directory": "strict-sdirk7-native-mixed-distinct",
+      "manifest_sha256": "ded332050b56fbfe0cb36418815e1f5e350bd96f2a8303b34e04783a77f61eb0",
+      "already_on_baseline": false,
+      "lean_sources": 2,
+      "reachable_sources": 2
+    },
+    {
+      "directory": "strict-sdirk7-native-mixed-literal",
+      "manifest_sha256": "988a1fa6549b4068ba376042bedc0a7736c07f29537e4623ee50bbe2d2159c46",
+      "already_on_baseline": false,
+      "lean_sources": 5,
+      "reachable_sources": 5
+    },
+    {
+      "directory": "strict-sdirk7-native-mixed-minor",
+      "manifest_sha256": "a8261a5e4448903abd57b4ced49fc70719a0c50f08017dbb4758f854b3c823e9",
+      "already_on_baseline": false,
+      "lean_sources": 4,
+      "reachable_sources": 4
+    },
+    {
+      "directory": "strict-sdirk7-native-mixed-anchor-join",
+      "manifest_sha256": "ca38c55a72641ffc5e39d29edc03ae0a9d7b58d4070193bec527362bdfc4f4d4",
+      "already_on_baseline": false,
+      "lean_sources": 6,
+      "reachable_sources": 6
+    },
+    {
+      "directory": "strict-sdirk7-native-mixed-concrete",
+      "manifest_sha256": "aa22180a85526e46d94ceecf4f4aab2663a328fa29a36470f046fe731e28c946",
+      "already_on_baseline": false,
+      "lean_sources": 10,
+      "reachable_sources": 9
+    },
+    {
+      "directory": "strict-sdirk7-eight-real-mixed-quartic-origin-exit",
+      "manifest_sha256": "9dae0cbf704531777b2103f1205fa59b6f656126846b2fe7a4d87027bb3f5881",
+      "already_on_baseline": false,
+      "lean_sources": 2,
+      "reachable_sources": 2
+    },
+    {
+      "directory": "strict-sdirk7-native-mixed-quartics",
+      "manifest_sha256": "8060d864211966adb05222ab5def22a4b173ed54a700c07396b46e9e77bc5d07",
+      "already_on_baseline": false,
+      "lean_sources": 5,
+      "reachable_sources": 5
+    },
+    {
+      "directory": "strict-sdirk7-native-mixed-repeats",
+      "manifest_sha256": "0f7971a00e899b35dc87396d5f2c2954c88225c420c06d245a07ad58a1ae73f7",
+      "already_on_baseline": false,
+      "lean_sources": 11,
+      "reachable_sources": 11
+    },
+    {
+      "directory": "strict-sdirk7-native-aa-four-sums",
+      "manifest_sha256": "e64d011e395ac76768616c9a19f016eb15e364dd0abde8bce48d02b67594fb70",
+      "already_on_baseline": false,
+      "lean_sources": 9,
+      "reachable_sources": 8
+    },
+    {
+      "directory": "strict-sdirk7-native-aa-primary",
+      "manifest_sha256": "7c826c4c87cee14fdbfc1b5e5399d6aa22486085e3041d95f92c279102b0d446",
+      "already_on_baseline": false,
+      "lean_sources": 6,
+      "reachable_sources": 5
+    },
+    {
+      "directory": "strict-sdirk7-native-aa-secondary-d",
+      "manifest_sha256": "e24175478342fed71627ae73b40f38b231a489a90fe8da6f05860135a344b686",
+      "already_on_baseline": false,
+      "lean_sources": 6,
+      "reachable_sources": 5
+    },
+    {
+      "directory": "strict-sdirk7-native-aa-secondary-h",
+      "manifest_sha256": "f890d4df228240719d1464ee480714475e96ebe0b46a18a19eec968371d915be",
+      "already_on_baseline": false,
+      "lean_sources": 7,
+      "reachable_sources": 6
+    },
+    {
+      "directory": "strict-sdirk7-native-aa-q-leader",
+      "manifest_sha256": "e48061edb1e2aec9a02680a06f83eb79428b48940d5ab2789a52e7a0d5606d79",
+      "already_on_baseline": false,
+      "lean_sources": 11,
+      "reachable_sources": 10
+    },
+    {
+      "directory": "strict-sdirk7-native-aa-cleared-joint-norm",
+      "manifest_sha256": "2f8af562e3522c0466973372eedda67b19e3176ca35d78c69b630eb1ec2bd22e",
+      "already_on_baseline": false,
+      "lean_sources": 5,
+      "reachable_sources": 5
+    },
+    {
+      "directory": "strict-sdirk7-native-aa-joint-projection",
+      "manifest_sha256": "4c22cdc3733fdd2f2e4e7a3e26950420ba6e700fd72ce950b1ca62dc21c116e6",
+      "already_on_baseline": false,
+      "lean_sources": 1,
+      "reachable_sources": 1
+    },
+    {
+      "directory": "strict-sdirk7-native-aa-hensel-s3",
+      "manifest_sha256": "92a48b6551f8ca73b7e8ba3747a1bb59c4b94e65a32a065e77e8adf32834e4f0",
+      "already_on_baseline": false,
+      "lean_sources": 7,
+      "reachable_sources": 6
+    },
+    {
+      "directory": "strict-sdirk7-native-aa-hensel-strip",
+      "manifest_sha256": "7415d27a9c0e3f1644dd86effb1da512f5bb783d5513deba94b6b9a9d96f5b30",
+      "already_on_baseline": false,
+      "lean_sources": 14,
+      "reachable_sources": 13
+    },
+    {
+      "directory": "strict-sdirk7-native-aa-mod101-normalization",
+      "manifest_sha256": "afdbd0b1ca0ee63c6b3a0e80da1deae16410b3b891ccf79b8eb064d2292dcf34",
+      "already_on_baseline": false,
+      "lean_sources": 22,
+      "reachable_sources": 22
+    },
+    {
+      "directory": "strict-sdirk7-native-aa-zw-tower",
+      "manifest_sha256": "6e4414235a51dcac046f64dbda38eb8ecd4d370b3ae295cf65d18606f3e329c9",
+      "already_on_baseline": false,
+      "lean_sources": 13,
+      "reachable_sources": 11
+    },
+    {
+      "directory": "strict-sdirk7-native-aa-cubic-residue-program",
+      "manifest_sha256": "5c12d429cc234f3306ba705b07758d372efe89d2ab0ef88f23748d9627697926",
+      "already_on_baseline": false,
+      "lean_sources": 9,
+      "reachable_sources": 7
+    },
+    {
+      "directory": "strict-sdirk7-native-aa-complete-fibers",
+      "manifest_sha256": "41765528f49ec52530c80c390489544fbc9f0036ae2d59654f8fc166e68fde46",
+      "already_on_baseline": false,
+      "lean_sources": 41,
+      "reachable_sources": 41
+    },
+    {
+      "directory": "strict-sdirk7-native-aa-second-seed-guards",
+      "manifest_sha256": "44e1a93ef927a557ef5ddc52fada3027f34beb6fd0e62a89fc8f3d66ddb05d01",
+      "already_on_baseline": false,
+      "lean_sources": 3,
+      "reachable_sources": 2
+    },
+    {
+      "directory": "strict-sdirk7-native-aa-exceptional-corners",
+      "manifest_sha256": "63891679147e3040ba86e94bedbe3329b778b36cf4d7ce9601dac7eb29956e9f",
+      "already_on_baseline": false,
+      "lean_sources": 6,
+      "reachable_sources": 4
+    },
+    {
+      "directory": "strict-sdirk7-third-seed-rank-contact",
+      "manifest_sha256": "13d99fa18cda00f21ff26dbffdbaaf34a44bfe9deccdef7874e25721d2b4db5a",
+      "already_on_baseline": false,
+      "lean_sources": 3,
+      "reachable_sources": 3
+    },
+    {
+      "directory": "strict-sdirk7-native-aa-third-seed-lift",
+      "manifest_sha256": "95b96b9db5742589ee5dad636acba9a327d77c6fd505ba8e754c43fbd7c6104a",
+      "already_on_baseline": false,
+      "lean_sources": 10,
+      "reachable_sources": 10
+    },
+    {
+      "directory": "strict-sdirk7-native-aa-one-exceptional-lift",
+      "manifest_sha256": "ad37a8310c035a3b929a865ffa3f91c67958b0a4ee04d7c48bae249adaadecd2",
+      "already_on_baseline": false,
+      "lean_sources": 13,
+      "reachable_sources": 13
+    },
+    {
+      "directory": "strict-sdirk7-native-width8-all-live",
+      "manifest_sha256": "5c8fe7afab0f2aca7069d5df37c4d7fef46102b2648f23076bcd2016fc9091f4",
+      "already_on_baseline": false,
+      "lean_sources": 2,
+      "reachable_sources": 2
+    }
+  ],
+  "independent_arithmetic": [
+    {
+      "directory": "strict-sdirk7-one-exceptional-quartic-units",
+      "manifest_sha256": "ba2751a5e181d087bcc02cb1375ff4e4094c0785142765e1a0f339602ddc7569",
+      "already_on_baseline": false
+    }
+  ]
+}

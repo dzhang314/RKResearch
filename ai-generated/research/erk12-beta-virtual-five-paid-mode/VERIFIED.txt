@@ -1,0 +1,11 @@
+$ python3 -B shifted9.py
+Exact cubic: all 3 full and 2 graded adjoints; paid H model unchanged.
+Oriented y, live A[y,x], penultimate, terminal: (0.2553029158762303, 0.2553029158762303) (0.14910456112351914, 0.14910456112351914) (1.0649918789089183, 1.0649918789089183) (0.95, 0.95)
+Oriented coefficient of scalar carrier X² (-9.985242850545353e-07, -9.985242850545353e-07) ; size-ten defect (1.2442360485714927e-05, 1.2442360485714927e-05)
+$ python3 -B emit.py
+Raw literal SHA-256 c74bfab808636bde188e36774390f064e257c960035a695318b993b23f7e2121 bytes 202787
+Exact canonical literal byte match.
+$ python3 -B replay.py
+Independent cubic replay (irreducible mod 11 ): all 486 p9, 572 flats, 1205 Θ10, 200 S8.
+All actual through-five primitive reads, literal H and H² moments, separate size-ten and Θ-eleven failures.
+Raw literal SHA-256 c74bfab808636bde188e36774390f064e257c960035a695318b993b23f7e2121

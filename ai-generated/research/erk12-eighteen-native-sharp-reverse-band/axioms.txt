@@ -1,0 +1,12 @@
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.weightedBand_eq_actual_clock_chain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.quadratic_seed_literal_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_sharp_reverse_h_band' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_sharp_no_one_clock_annihilator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

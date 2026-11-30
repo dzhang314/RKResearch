@@ -1,0 +1,708 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.outsideControlUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 1713 65521
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.outsideControlf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.outsideControlh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.outsideControlu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.outsideControlv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.outsideControla =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0MControlUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 30 65521
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0MControlf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0MControlh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0MControlu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0MControlv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0MControla =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0PControlUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 30 65521
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0PControlf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0PControlh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0PControlu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0PControlv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0PControla =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1MControlUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 30 65521
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1MControlf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1MControlh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1MControlu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1MControlv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1MControla =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1PControlUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 30 65521
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1PControlf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1PControlh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1PControlu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1PControlv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1PControla =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2MControlUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 12 65521
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2MControlf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2MControlh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2MControlu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2MControlv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2MControla =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2PControlUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 12 65521
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2PControlf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2PControlh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2PControlu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2PControlv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2PControla =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular12M18ControlUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 12 65521
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular12M18Controlf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular12M18Controlh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular12M18Controlu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular12M18Controlv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular12M18Controla =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular2M6ControlUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 2 65521
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular2M6Controlf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular2M6Controlh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular2M6Controlu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular2M6Controlv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular2M6Controla =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M12ControlUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 30 65521
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M12Controlf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M12Controlh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M12Controlu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M12Controlv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M12Controla =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M3ControlUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 30 65521
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M3Controlf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M3Controlh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M3Controlu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M3Controlv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M3Controla =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.outsideMainUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 1713 65537
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.outsideMainf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.outsideMainh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.outsideMainu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.outsideMainv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.outsideMaina =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0MMainUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 30 65537
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0MMainf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0MMainh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0MMainu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0MMainv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0MMaina =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0PMainUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 30 65537
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0PMainf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0PMainh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0PMainu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0PMainv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0PMaina =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1MMainUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 30 65537
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1MMainf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1MMainh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1MMainu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1MMainv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1MMaina =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1PMainUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 30 65537
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1PMainf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1PMainh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1PMainu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1PMainv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1PMaina =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2MMainUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 12 65537
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2MMainf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2MMainh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2MMainu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2MMainv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2MMaina =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2PMainUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 12 65537
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2PMainf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2PMainh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2PMainu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2PMainv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2PMaina =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular12M18MainUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 12 65537
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular12M18Mainf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular12M18Mainh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular12M18Mainu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular12M18Mainv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular12M18Maina =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular2M6MainUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 2 65537
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular2M6Mainf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular2M6Mainh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular2M6Mainu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular2M6Mainv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular2M6Maina =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M12MainUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 30 65537
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M12Mainf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M12Mainh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M12Mainu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M12Mainv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M12Maina =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M3MainUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 30 65537
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M3Mainf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M3Mainh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M3Mainu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M3Mainv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M3Maina =
+    true
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.outsideControlUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 1713 65521
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.outsideControlf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.outsideControlh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.outsideControlu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.outsideControlv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.outsideControla =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0MControlUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 30 65521
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0MControlf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0MControlh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0MControlu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0MControlv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0MControla =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0PControlUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 30 65521
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0PControlf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0PControlh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0PControlu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0PControlv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0PControla =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1MControlUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 30 65521
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1MControlf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1MControlh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1MControlu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1MControlv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1MControla =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1PControlUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 30 65521
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1PControlf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1PControlh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1PControlu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1PControlv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1PControla =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2MControlUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 12 65521
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2MControlf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2MControlh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2MControlu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2MControlv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2MControla =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2PControlUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 12 65521
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2PControlf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2PControlh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2PControlu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2PControlv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2PControla =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular12M18ControlUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 12 65521
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular12M18Controlf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular12M18Controlh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular12M18Controlu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular12M18Controlv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular12M18Controla =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular2M6ControlUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 2 65521
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular2M6Controlf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular2M6Controlh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular2M6Controlu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular2M6Controlv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular2M6Controla =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M12ControlUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 30 65521
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M12Controlf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M12Controlh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M12Controlu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M12Controlv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M12Controla =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M3ControlUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 30 65521
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M3Controlf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M3Controlh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M3Controlu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M3Controlv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M3Controla =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.outsideMainUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 1713 65537
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.outsideMainf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.outsideMainh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.outsideMainu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.outsideMainv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.outsideMaina =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0MMainUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 30 65537
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0MMainf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0MMainh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0MMainu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0MMainv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0MMaina =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0PMainUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 30 65537
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0PMainf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0PMainh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0PMainu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0PMainv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0PMaina =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1MMainUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 30 65537
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1MMainf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1MMainh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1MMainu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1MMainv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1MMaina =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1PMainUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 30 65537
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1PMainf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1PMainh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1PMainu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1PMainv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1PMaina =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2MMainUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 12 65537
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2MMainf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2MMainh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2MMainu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2MMainv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2MMaina =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2PMainUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 12 65537
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2PMainf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2PMainh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2PMainu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2PMainv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2PMaina =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular12M18MainUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 12 65537
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular12M18Mainf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular12M18Mainh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular12M18Mainu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular12M18Mainv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular12M18Maina =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular2M6MainUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 2 65537
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular2M6Mainf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular2M6Mainh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular2M6Mainu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular2M6Mainv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular2M6Maina =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M12MainUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 30 65537
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M12Mainf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M12Mainh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M12Mainu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M12Mainv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M12Maina =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M3MainUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 30 65537
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M3Mainf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M3Mainh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M3Mainu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M3Mainv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M3Maina =
+    true
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.outsideControlUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 1713 65521
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.outsideControlf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.outsideControlh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.outsideControlu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.outsideControlv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.outsideControla =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0MControlUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 30 65521
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0MControlf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0MControlh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0MControlu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0MControlv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0MControla =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0PControlUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 30 65521
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0PControlf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0PControlh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0PControlu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0PControlv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0PControla =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1MControlUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 30 65521
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1MControlf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1MControlh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1MControlu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1MControlv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1MControla =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1PControlUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 30 65521
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1PControlf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1PControlh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1PControlu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1PControlv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1PControla =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2MControlUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 12 65521
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2MControlf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2MControlh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2MControlu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2MControlv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2MControla =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2PControlUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 12 65521
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2PControlf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2PControlh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2PControlu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2PControlv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2PControla =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular12M18ControlUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 12 65521
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular12M18Controlf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular12M18Controlh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular12M18Controlu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular12M18Controlv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular12M18Controla =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular2M6ControlUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 2 65521
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular2M6Controlf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular2M6Controlh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular2M6Controlu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular2M6Controlv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular2M6Controla =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M12ControlUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 30 65521
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M12Controlf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M12Controlh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M12Controlu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M12Controlv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M12Controla =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M3ControlUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 30 65521
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M3Controlf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M3Controlh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M3Controlu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M3Controlv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M3Controla =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.outsideMainUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 1713 65537
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.outsideMainf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.outsideMainh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.outsideMainu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.outsideMainv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.outsideMaina =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0MMainUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 30 65537
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0MMainf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0MMainh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0MMainu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0MMainv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0MMaina =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0PMainUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 30 65537
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0PMainf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0PMainh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0PMainu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0PMainv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0PMaina =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1MMainUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 30 65537
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1MMainf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1MMainh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1MMainu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1MMainv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1MMaina =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1PMainUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 30 65537
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1PMainf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1PMainh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1PMainu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1PMainv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1PMaina =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2MMainUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 12 65537
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2MMainf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2MMainh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2MMainu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2MMainv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2MMaina =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2PMainUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 12 65537
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2PMainf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2PMainh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2PMainu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2PMainv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2PMaina =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular12M18MainUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 12 65537
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular12M18Mainf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular12M18Mainh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular12M18Mainu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular12M18Mainv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular12M18Maina =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular2M6MainUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 2 65537
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular2M6Mainf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular2M6Mainh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular2M6Mainu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular2M6Mainv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular2M6Maina =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M12MainUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 30 65537
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M12Mainf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M12Mainh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M12Mainu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M12Mainv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M12Maina =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M3MainUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 30 65537
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M3Mainf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M3Mainh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M3Mainu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M3Mainv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M3Maina =
+    true
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.outsideControlUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 1713 65521
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.outsideControlf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.outsideControlh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.outsideControlu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.outsideControlv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.outsideControla =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0MControlUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 30 65521
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0MControlf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0MControlh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0MControlu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0MControlv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0MControla =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0PControlUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 30 65521
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0PControlf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0PControlh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0PControlu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0PControlv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0PControla =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1MControlUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 30 65521
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1MControlf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1MControlh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1MControlu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1MControlv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1MControla =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1PControlUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 30 65521
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1PControlf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1PControlh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1PControlu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1PControlv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1PControla =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2MControlUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 12 65521
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2MControlf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2MControlh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2MControlu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2MControlv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2MControla =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2PControlUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 12 65521
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2PControlf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2PControlh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2PControlu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2PControlv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2PControla =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular12M18ControlUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 12 65521
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular12M18Controlf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular12M18Controlh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular12M18Controlu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular12M18Controlv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular12M18Controla =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular2M6ControlUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 2 65521
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular2M6Controlf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular2M6Controlh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular2M6Controlu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular2M6Controlv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular2M6Controla =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M12ControlUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 30 65521
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M12Controlf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M12Controlh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M12Controlu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M12Controlv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M12Controla =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M3ControlUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 30 65521
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M3Controlf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M3Controlh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M3Controlu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M3Controlv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M3Controla =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.outsideMainUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 1713 65537
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.outsideMainf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.outsideMainh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.outsideMainu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.outsideMainv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.outsideMaina =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0MMainUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 30 65537
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0MMainf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0MMainh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0MMainu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0MMainv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0MMaina =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0PMainUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 30 65537
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0PMainf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0PMainh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0PMainu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0PMainv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank0PMaina =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1MMainUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 30 65537
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1MMainf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1MMainh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1MMainu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1MMainv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1MMaina =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1PMainUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 30 65537
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1PMainf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1PMainh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1PMainu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1PMainv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank1PMaina =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2MMainUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 12 65537
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2MMainf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2MMainh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2MMainu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2MMainv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2MMaina =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2PMainUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 12 65537
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2PMainf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2PMainh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2PMainu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2PMainv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.rank2PMaina =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular12M18MainUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 12 65537
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular12M18Mainf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular12M18Mainh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular12M18Mainu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular12M18Mainv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular12M18Maina =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular2M6MainUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 2 65537
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular2M6Mainf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular2M6Mainh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular2M6Mainu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular2M6Mainv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular2M6Maina =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M12MainUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 30 65537
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M12Mainf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M12Mainh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M12Mainu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M12Mainv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M12Maina =
+    true
+RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M3MainUnit :
+  RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.gate 30 65537
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M3Mainf
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M3Mainh
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M3Mainu
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M3Mainv
+      RKCert.Portable.SDIRK8StarGapWeightIndependentEighth.regular30M3Maina =
+    true

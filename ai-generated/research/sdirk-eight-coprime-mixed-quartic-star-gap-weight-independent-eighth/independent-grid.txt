@@ -1,0 +1,10 @@
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+regular early slopes and fitted shape [(3, 4), (6, 4), (7, 7), (7, 8), (2, 4), (5, 4)] (4, 7, 10) (2, 12, 10)
+proper regular star gap true quiet eighth plane F (0, 19, 24) (19, 24) []
+proper regular star gap true quiet eighth plane gap (2, 19, 23) (57, 69) []
+proper regular star gap true quiet eighth plane amp (2, 19, 23) (42, 69) [('H4', (3, 0)), ('H4', (3, 0)), ('H4', (3, 0)), ('headE', (2, 0)), ('headE', (2, 0)), ('headE', (2, 0))]
+direct actual fifth, four ordinary heads and three corrected quiet-eighth planes 12289 3100 31 33
+direct actual fifth, four ordinary heads and three corrected quiet-eighth planes 12289 -3100 31 33
+true original integer-grid STAR complete degrees/gcd/support [2463, 2151] 750 [(30, 3, '208324872*x^30 + (-19165888224)*x^29 + 843145318260*x^28 + (-2361'), (2, 6, 'x^2 + (-8)*x + 11'), (30, 12, '1594323*x^30 + (-149866362)*x^29 + 6766838253*x^28 + (-1953697575'), (12, 18, '2187*x^12 + (-75816)*x^11 + 1299078*x^10 + (-14167872)*x^9 + 1077'), (3, 24, 'x^3 + (-9)*x^2 + 18*x + (-6)')]
+independent complete fixed-grade outer grid 12289 2681 2463
+independent complete fixed-grade outer grid 12289 2321 2151

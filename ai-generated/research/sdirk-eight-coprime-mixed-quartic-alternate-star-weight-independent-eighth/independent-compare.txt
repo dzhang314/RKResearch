@@ -1,0 +1,24 @@
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+regular early slopes and fitted shape [(3, 4), (6, 4), (7, 7), (7, 8), (2, 4), (5, 4)] (4, 7, 10) (2, 12, 10)
+original adjacent Legendre resultant (U=t+1) 27/274400000
+original two fifth taps factor; L difference zero, C difference proportional to exact shifted sextic x^6 + 15*x^4 + 40*x^3 + 135*x^2 + (-600)*x + (-1175)
+real Sturm/Tarski signed variations [4, 2] [2, 4] hence two real roots and two negative discriminants
+five canonical signed cofactors after dividing only n^10, bidegrees(q,t) [(2, 14), (2, 14), (1, 14), (2, 12), (2, 11)]
+true missing amplitude residual at all four heads factors; extra affine quotient degrees (1, 1, 10)
+original regular symmetric S,T,M,SH4norm,W,proper W [(4, 2, 14), (2, 2, 14), (1, 1, 10), (0, 3, 20), (4, 6, 48), (4, 5, 36)] paid scalar costs [('n', (0, 4)), ('n', (0, 4)), ('D_L', (1, 4))]
+actual ordinary-terminal plane W(t) factors [((5, 36), 1, 's^5*g^36 - 144*s^5*g^35 + 10185*s^5*g^34 - 471750*s^5*g^33 + 16089945*')]
+true x,c amplitude and quotient (4, 4, 31) (3, 5, 35) F (5, 36) []
+derivative-free rational proper gap projection 0 (2, 5, 35) (15, 105) []
+derivative-free rational proper gap projection 1 (2, 4, 31) (12, 93) []
+true q-terminal original result degrees 1059
+true q-terminal original result degrees 882
+original joint projective terminal degree and factors 411 [(9, 3, '10*x^9 + (-450)*x^8 + 8055*x^7 + (-74391)*x^6 + 378639*x^5 + (-1030815)*x^4 + 1233885*'), (12, 6, 'x^12 + (-63)*x^11 + 1251*x^10 + (-8415)*x^9 + (-82440)*x^8 + 2407122*x^7 + (-26776626)'), (6, 12, 'x^6 + (-24)*x^5 + 255*x^4 + (-1480)*x^3 + 4935*x^2 + (-9744)*x + 8761'), (4, 60, 'x^4 + (-16)*x^3 + 126*x^2 + (-536)*x + 1001')]
+exact characteristic-zero q-fiber after saturation, original and final degrees 9 pivot 4 0
+exact characteristic-zero q-fiber after saturation, original and final degrees 12 a 3 0
+original terminal field entire physical guard zero 6 lcT
+original terminal field entire physical guard zero 4 n
+source-bound CRT determinant/derivative receipt 65537 fiber9 twoOriginalPlanes 9 cb1dcaa5b0657116bc19d5521578ccc6199168301b4efb69b399277c2c9ae8ad
+source-bound CRT determinant/derivative receipt 65537 fiber12 twoOriginalPlanes 12 ad57e6756317498a0a1ebe9ee8f5f691ac785545b33c17c9c69d6994f1666562
+source-bound CRT determinant/derivative receipt 65521 fiber9 twoOriginalPlanes 9 a803143fae8fea53b41fd2146075703fefaeac99ef0b72fa0d819aea1a3e9e86
+source-bound CRT determinant/derivative receipt 65521 fiber12 twoOriginalPlanes 12 ccc1a38256dcabbcf033772122a35369ca3415f3f39af6cd1e932c93058cf6c6
+original two genuine gap planes and all remaining physical q fibers; six public unit gates 56018

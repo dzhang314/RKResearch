@@ -1,0 +1,100 @@
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+regular early slopes and fitted shape [(3, 4), (6, 4), (7, 7), (7, 8), (2, 4), (5, 4)] (4, 7, 10) (2, 12, 10)
+proper regular star gap true quiet eighth plane F (0, 19, 24) (19, 24) []
+proper regular star gap true quiet eighth plane gap (2, 19, 23) (57, 69) []
+proper regular star gap true quiet eighth plane amp (2, 19, 23) (42, 69) [('H4', (3, 0)), ('H4', (3, 0)), ('H4', (3, 0)), ('headE', (2, 0)), ('headE', (2, 0)), ('headE', (2, 0))]
+true original integer-grid STAR complete degrees/gcd/support [2463, 2151] 750 [(30, 3, '208324872*x^30 + (-19165888224)*x^29 + 843145318260*x^28 + (-2361'), (2, 6, 'x^2 + (-8)*x + 11'), (30, 12, '1594323*x^30 + (-149866362)*x^29 + 6766838253*x^28 + (-1953697575'), (12, 18, '2187*x^12 + (-75816)*x^11 + 1299078*x^10 + (-14167872)*x^9 + 1077'), (3, 24, 'x^3 + (-9)*x^2 + 18*x + (-6)')]
+true original integer-grid STAR complete degrees/gcd/support [2463, 2151] 750 [(30, 3, '208324872*x^30 + (-19165888224)*x^29 + 843145318260*x^28 + (-2361'), (2, 6, 'x^2 + (-8)*x + 11'), (30, 12, '1594323*x^30 + (-149866362)*x^29 + 6766838253*x^28 + (-1953697575'), (12, 18, '2187*x^12 + (-75816)*x^11 + 1299078*x^10 + (-14167872)*x^9 + 1077'), (3, 24, 'x^3 + (-9)*x^2 + 18*x + (-6)')]
+source zero-fourth cubic (-1)*x^3 + 9*x^2 + (-18)*x + 6
+intersection on zero fourth of fifth slope and constant 0 [1]
+exact rank loss primitive fourth factors 0 [(30, 1), (2, 2)]
+original rank-loss local common height degree 0 30 1
+original rank-loss local common height degree 0 2 0
+exact rank loss primitive fourth factors 1 [(30, 1), (5, 1), (12, 1), (3, 4)]
+original rank-loss local common height degree 1 30 1
+original rank-loss local common height degree 1 5 0
+original rank-loss local common height degree 1 12 1
+removed only exact original t-root exponents from physical W(t), where F_C vanishes identically 30 3 1 23
+removed only exact original t-root exponents from physical W(t), where F_C vanishes identically 30 12 2 22
+removed only exact original t-root exponents from physical W(t), where F_C vanishes identically 12 18 3 21
+source-bound CRT determinant/derivative receipt 65537 regular30M3 wholeTerminal 30 d3f5f6c9ea96e771c1981d3d4280dd4a417d9c5473be4914121ba04443f6dd15
+source-bound CRT determinant/derivative receipt 65537 regular2M6 wholeTerminal 2 846025def043caf01c16b59a29b70701e7631af33ea99b728b4fb193d8a5d193
+source-bound CRT determinant/derivative receipt 65537 regular30M12 wholeTerminal 30 3391e5198019b65533bb66729cc1b04dd451825988f3bab9548d666682f885d9
+source-bound CRT determinant/derivative receipt 65537 regular12M18 wholeTerminal 12 d98bc8d65906511604a474d860f28cadb7ed3a32c50c9e1f4116c219ea7395b4
+rank plane 65537 4080 0 30 1 [(6, 6), (18, 18), (6, 6)] 0 [0, 0, 0, 0, 0, 0, 0] False
+rank plane 65537 4080 0 30 1 [(6, 6), (18, 18), (6, 6)] 0 [0, 0, 0, 0, 0, 0, 0] False
+rank plane 65537 4080 0 30 1 [(6, 6), (18, 18), (6, 6)] 0 [0, 0, 0, 0, 0, 0, 0] False
+rank plane 65537 4080 0 30 3 [(6, 6), (18, 18), (6, 6)] 0 [0, 0, 0, 0, 0, 0, 0] False
+rank plane 65537 4080 0 30 24 [(6, 6), (18, 18), (6, 6)] 0 [0, 0, 0, 0, 0, 0, 0] False
+source-bound CRT determinant/derivative receipt 65537 rank0P fullProjectiveShape 30 9b1413c4534350df9e80a39d1b68a6b8e40ed4604eeff9293786baa4e4d46d97
+true exceptional rank-loss summary 65537 4080 0 30 []
+rank plane 65537 4080 1 30 12 [(6, 6), (18, 18), (6, 6)] 0 [0, 0, 0, 0, 0, 0, 0] False
+rank plane 65537 4080 1 30 18 [(6, 6), (18, 18), (6, 6)] 0 [0, 0, 0, 0, 0, 0, 0] False
+source-bound CRT determinant/derivative receipt 65537 rank1P fullProjectiveShape 30 edf8a50bdfe617b8acf0cc5bd63b097dc1c870ee37d82721cf15b5359b1f168e
+true exceptional rank-loss summary 65537 4080 1 30 []
+rank plane 65537 4080 2 12 1 [(6, 6), (18, 18), (6, 6)] 0 [0, 0, 0, 0, 0, 0, 0] False
+rank plane 65537 4080 2 12 1 [(6, 6), (18, 18), (6, 6)] 0 [0, 0, 0, 0, 0, 0, 0] False
+rank plane 65537 4080 2 12 1 [(6, 6), (18, 18), (6, 6)] 0 [0, 0, 0, 0, 0, 0, 0] False
+rank plane 65537 4080 2 12 9 [(6, 6), (18, 18), (6, 6)] 0 [0, 0, 0, 0, 0, 0, 0] False
+source-bound CRT determinant/derivative receipt 65537 rank2P fullProjectiveShape 12 6f6d486bf85a4105308f3ac15cd1a7d608f3d1e50d559e800efd326ae8285c74
+true exceptional rank-loss summary 65537 4080 2 12 []
+rank plane 65537 -4080 0 30 1 [(6, 6), (18, 18), (6, 6)] 0 [0, 0, 0, 0, 0, 0, 0] False
+rank plane 65537 -4080 0 30 1 [(6, 6), (18, 18), (6, 6)] 0 [0, 0, 0, 0, 0, 0, 0] False
+rank plane 65537 -4080 0 30 1 [(6, 6), (18, 18), (6, 6)] 0 [0, 0, 0, 0, 0, 0, 0] False
+rank plane 65537 -4080 0 30 3 [(6, 6), (18, 18), (6, 6)] 0 [0, 0, 0, 0, 0, 0, 0] False
+rank plane 65537 -4080 0 30 24 [(6, 6), (18, 18), (6, 6)] 0 [0, 0, 0, 0, 0, 0, 0] False
+source-bound CRT determinant/derivative receipt 65537 rank0M fullProjectiveShape 30 9b1413c4534350df9e80a39d1b68a6b8e40ed4604eeff9293786baa4e4d46d97
+true exceptional rank-loss summary 65537 -4080 0 30 []
+rank plane 65537 -4080 1 30 12 [(6, 6), (18, 18), (6, 6)] 0 [0, 0, 0, 0, 0, 0, 0] False
+rank plane 65537 -4080 1 30 18 [(6, 6), (18, 18), (6, 6)] 0 [0, 0, 0, 0, 0, 0, 0] False
+source-bound CRT determinant/derivative receipt 65537 rank1M fullProjectiveShape 30 edf8a50bdfe617b8acf0cc5bd63b097dc1c870ee37d82721cf15b5359b1f168e
+true exceptional rank-loss summary 65537 -4080 1 30 []
+rank plane 65537 -4080 2 12 1 [(6, 6), (18, 18), (6, 6)] 0 [0, 0, 0, 0, 0, 0, 0] False
+rank plane 65537 -4080 2 12 1 [(6, 6), (18, 18), (6, 6)] 0 [0, 0, 0, 0, 0, 0, 0] False
+rank plane 65537 -4080 2 12 1 [(6, 6), (18, 18), (6, 6)] 0 [0, 0, 0, 0, 0, 0, 0] False
+rank plane 65537 -4080 2 12 9 [(6, 6), (18, 18), (6, 6)] 0 [0, 0, 0, 0, 0, 0, 0] False
+source-bound CRT determinant/derivative receipt 65537 rank2M fullProjectiveShape 12 6f6d486bf85a4105308f3ac15cd1a7d608f3d1e50d559e800efd326ae8285c74
+true exceptional rank-loss summary 65537 -4080 2 12 []
+source-bound CRT determinant/derivative receipt 65521 regular30M3 wholeTerminal 30 df9e5071ea9ceacafbf0ebf9a03fc5f1fbefdebf2d49f0728899d5a909e6a5f8
+source-bound CRT determinant/derivative receipt 65521 regular2M6 wholeTerminal 2 86bde6209e9c37d69ebb10533f2cd645d8eb7a4369b66502a9c7c85d418a83f3
+source-bound CRT determinant/derivative receipt 65521 regular30M12 wholeTerminal 30 cdbedcdb5e7ffbb8e7e99300c7ada807cf8b7f6a477e91c12cb07dc7a39bf957
+source-bound CRT determinant/derivative receipt 65521 regular12M18 wholeTerminal 12 135088fef61e3cc16c9d983dad5ef207759c0b62fc487b0add1c264843ca3b75
+rank plane 65521 362 0 30 1 [(6, 6), (18, 18), (6, 6)] 0 [0, 0, 0, 0, 0, 0, 0] False
+rank plane 65521 362 0 30 3 [(6, 6), (18, 18), (6, 6)] 0 [0, 0, 0, 0, 0, 0, 0] False
+rank plane 65521 362 0 30 5 [(6, 6), (18, 18), (6, 6)] 0 [0, 0, 0, 0, 0, 0, 0] False
+rank plane 65521 362 0 30 7 [(6, 6), (18, 18), (6, 6)] 0 [0, 0, 0, 0, 0, 0, 0] False
+rank plane 65521 362 0 30 14 [(6, 6), (18, 18), (6, 6)] 0 [0, 0, 0, 0, 0, 0, 0] False
+source-bound CRT determinant/derivative receipt 65521 rank0P fullProjectiveShape 30 dbb082fae5eaf7ad66ff10e1de15c59a939a6903bb03e2e02ef52bad0e20d0c4
+true exceptional rank-loss summary 65521 362 0 30 []
+rank plane 65521 362 1 30 1 [(6, 6), (18, 18), (6, 6)] 0 [0, 0, 0, 0, 0, 0, 0] False
+rank plane 65521 362 1 30 1 [(6, 6), (18, 18), (6, 6)] 0 [0, 0, 0, 0, 0, 0, 0] False
+rank plane 65521 362 1 30 1 [(6, 6), (18, 18), (6, 6)] 0 [0, 0, 0, 0, 0, 0, 0] False
+rank plane 65521 362 1 30 27 [(6, 6), (18, 18), (6, 6)] 0 [0, 0, 0, 0, 0, 0, 0] False
+source-bound CRT determinant/derivative receipt 65521 rank1P fullProjectiveShape 30 56dea745ca9729a0306745c7e0fac5c0e42433ce797d515c6032af73df4a5f7d
+true exceptional rank-loss summary 65521 362 1 30 []
+rank plane 65521 362 2 12 1 [(6, 6), (18, 18), (6, 6)] 0 [0, 0, 0, 0, 0, 0, 0] False
+rank plane 65521 362 2 12 1 [(6, 6), (18, 18), (6, 6)] 0 [0, 0, 0, 0, 0, 0, 0] False
+rank plane 65521 362 2 12 3 [(6, 6), (18, 18), (6, 6)] 0 [0, 0, 0, 0, 0, 0, 0] False
+rank plane 65521 362 2 12 7 [(6, 6), (18, 18), (6, 6)] 0 [0, 0, 0, 0, 0, 0, 0] False
+source-bound CRT determinant/derivative receipt 65521 rank2P fullProjectiveShape 12 057d5940972e5ea5f6fae39c00fe865703167d61cc5ac84f89590217e9a46880
+true exceptional rank-loss summary 65521 362 2 12 []
+rank plane 65521 -362 0 30 1 [(6, 6), (18, 18), (6, 6)] 0 [0, 0, 0, 0, 0, 0, 0] False
+rank plane 65521 -362 0 30 3 [(6, 6), (18, 18), (6, 6)] 0 [0, 0, 0, 0, 0, 0, 0] False
+rank plane 65521 -362 0 30 5 [(6, 6), (18, 18), (6, 6)] 0 [0, 0, 0, 0, 0, 0, 0] False
+rank plane 65521 -362 0 30 7 [(6, 6), (18, 18), (6, 6)] 0 [0, 0, 0, 0, 0, 0, 0] False
+rank plane 65521 -362 0 30 14 [(6, 6), (18, 18), (6, 6)] 0 [0, 0, 0, 0, 0, 0, 0] False
+source-bound CRT determinant/derivative receipt 65521 rank0M fullProjectiveShape 30 dbb082fae5eaf7ad66ff10e1de15c59a939a6903bb03e2e02ef52bad0e20d0c4
+true exceptional rank-loss summary 65521 -362 0 30 []
+rank plane 65521 -362 1 30 1 [(6, 6), (18, 18), (6, 6)] 0 [0, 0, 0, 0, 0, 0, 0] False
+rank plane 65521 -362 1 30 1 [(6, 6), (18, 18), (6, 6)] 0 [0, 0, 0, 0, 0, 0, 0] False
+rank plane 65521 -362 1 30 1 [(6, 6), (18, 18), (6, 6)] 0 [0, 0, 0, 0, 0, 0, 0] False
+rank plane 65521 -362 1 30 27 [(6, 6), (18, 18), (6, 6)] 0 [0, 0, 0, 0, 0, 0, 0] False
+source-bound CRT determinant/derivative receipt 65521 rank1M fullProjectiveShape 30 56dea745ca9729a0306745c7e0fac5c0e42433ce797d515c6032af73df4a5f7d
+true exceptional rank-loss summary 65521 -362 1 30 []
+rank plane 65521 -362 2 12 1 [(6, 6), (18, 18), (6, 6)] 0 [0, 0, 0, 0, 0, 0, 0] False
+rank plane 65521 -362 2 12 1 [(6, 6), (18, 18), (6, 6)] 0 [0, 0, 0, 0, 0, 0, 0] False
+rank plane 65521 -362 2 12 3 [(6, 6), (18, 18), (6, 6)] 0 [0, 0, 0, 0, 0, 0, 0] False
+rank plane 65521 -362 2 12 7 [(6, 6), (18, 18), (6, 6)] 0 [0, 0, 0, 0, 0, 0, 0] False
+source-bound CRT determinant/derivative receipt 65521 rank2M fullProjectiveShape 12 057d5940972e5ea5f6fae39c00fe865703167d61cc5ac84f89590217e9a46880
+true exceptional rank-loss summary 65521 -362 2 12 []
+original two genuine gap planes and all remaining physical q fibers; twenty-two public unit gates 172213

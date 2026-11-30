@@ -1,0 +1,19 @@
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+regular early slopes and fitted shape [(3, 4), (6, 4), (7, 7), (7, 8), (2, 4), (5, 4)] (4, 7, 10) (2, 12, 10)
+original adjacent Legendre resultant (U=t+1) 27/274400000
+original two fifth taps factor; L difference zero, C difference proportional to exact shifted sextic x^6 + 15*x^4 + 40*x^3 + 135*x^2 + (-600)*x + (-1175)
+real Sturm/Tarski signed variations [4, 2] [2, 4] hence two real roots and two negative discriminants
+five canonical signed cofactors after dividing only n^10, bidegrees(q,t) [(2, 14), (2, 14), (1, 14), (2, 12), (2, 11)]
+true missing amplitude residual at all four heads factors; extra affine quotient degrees (1, 1, 10)
+original regular symmetric S,T,M,SH4norm,W,proper W [(4, 2, 14), (2, 2, 14), (1, 1, 10), (0, 3, 20), (4, 6, 48), (4, 5, 36)] paid scalar costs [('n', (0, 4)), ('n', (0, 4)), ('D_L', (1, 4))]
+actual ordinary-terminal plane W(t) factors [((5, 36), 1, 's^5*g^36 - 144*s^5*g^35 + 10185*s^5*g^34 - 471750*s^5*g^33 + 16089945*')]
+true x,c amplitude and quotient (4, 4, 31) (3, 5, 35) F (5, 36) []
+derivative-free rational proper gap projection 0 (2, 5, 35) (15, 105) []
+derivative-free rational proper gap projection 1 (2, 4, 31) (12, 93) []
+literal fifth, cardinal ordinary quartic, two new quiet-eighth original gap tests 12289 3100 grid 31 23
+literal fifth, cardinal ordinary quartic, two new quiet-eighth original gap tests 12289 -3100 grid 31 23
+true q-terminal original result degrees 1059
+true q-terminal original result degrees 882
+original joint projective terminal degree and factors 411 [(9, 3, '10*x^9 + (-450)*x^8 + 8055*x^7 + (-74391)*x^6 + 378639*x^5 + (-1030815)*x^4 + 1233885*'), (12, 6, 'x^12 + (-63)*x^11 + 1251*x^10 + (-8415)*x^9 + (-82440)*x^8 + 2407122*x^7 + (-26776626)'), (6, 12, 'x^6 + (-24)*x^5 + 255*x^4 + (-1480)*x^3 + 4935*x^2 + (-9744)*x + 8761'), (4, 60, 'x^4 + (-16)*x^3 + 126*x^2 + (-536)*x + 1001')]
+complete fixed-grade unprojected Sylvester grid; modulus and sample count 12289 5 15 1067 1059
+complete fixed-grade unprojected Sylvester grid; modulus and sample count 12289 5 12 899 882

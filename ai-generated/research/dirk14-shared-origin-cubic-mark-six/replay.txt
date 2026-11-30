@@ -1,0 +1,7 @@
+three spurious cubic head roots excluded by full actual augmented rank
+literal sixth: isolated quartic head, live full-column pivot and true cubic R0 read
+60 exact scalar and marked equations in the grade-correct cubic-R0 prefix
+old marker: exact positive-Gram linear cofactor and live remaining Cauchy target
+uniform guarded IVT scale sign bracket for the same five actual proper heights
+four simple new real proper roots; 14 distinct scalar values and all live cardinal masses
+all seven true physical correction moments and five mark orientations follow by exact construction

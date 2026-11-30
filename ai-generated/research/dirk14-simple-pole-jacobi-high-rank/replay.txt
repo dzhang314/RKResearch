@@ -1,0 +1,1 @@
+two exact degree-five high minors are coprime in the old sextic field

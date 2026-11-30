@@ -1,0 +1,3 @@
+Cleared three-recurrence collision identity: exact, no k divisions
+Exact half-scale determinant: -d*(2*d - 1)/1229437440
+Actual old B6 and normalized old/x nominal alias plane: exact

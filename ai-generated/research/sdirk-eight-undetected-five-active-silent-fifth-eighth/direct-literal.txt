@@ -1,0 +1,8 @@
+independent five-active true monic orthogonal quintic + direct actual 5x5 sixth augmented minors star 1783 79 191 108
+independent five-active true monic orthogonal quintic + direct actual 5x5 sixth augmented minors star 1783 1704 191 108
+independent five-active true monic orthogonal quintic + direct actual 5x5 sixth augmented minors arithmetic 1783 79 191 108
+independent five-active true monic orthogonal quintic + direct actual 5x5 sixth augmented minors arithmetic 1783 1704 191 108
+independent five-active true monic orthogonal quintic + direct actual 5x5 sixth augmented minors star 65521 181 34073 108
+independent five-active true monic orthogonal quintic + direct actual 5x5 sixth augmented minors star 65521 65340 34073 108
+independent five-active true monic orthogonal quintic + direct actual 5x5 sixth augmented minors arithmetic 65521 181 34073 108
+independent five-active true monic orthogonal quintic + direct actual 5x5 sixth augmented minors arithmetic 65521 65340 34073 108

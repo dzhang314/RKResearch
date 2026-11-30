@@ -1,0 +1,8 @@
+original literal star 1031 279 316 complete cubic fourth; 27 full diagonal and 54 full fifth readings; both missing-node sixth choices excluded, nonzero duplicate pivots
+original literal arithmetic 1031 279 316 complete cubic fourth; 27 full diagonal and 54 full fifth readings; both missing-node sixth choices excluded, nonzero duplicate pivots
+original literal star 1129 203 238 complete cubic fourth; 27 full diagonal and 54 full fifth readings; both missing-node sixth choices excluded, nonzero duplicate pivots
+original literal arithmetic 1129 203 238 complete cubic fourth; 27 full diagonal and 54 full fifth readings; both missing-node sixth choices excluded, nonzero duplicate pivots
+packed arithmeticTrueFifthAndSixth1031 f7668a8f76d4eabc650c83bc0258a3fd37b184b6d0a42dfb6b4bc888a6bb8905
+packed arithmeticTrueFifthAndSixth1129 92375be4b264151cc305102672ba5c0d524bb7f41515c04b4ba6e9f52ac8eb5e
+packed starTrueFifthAndSixth1031 2d40b50372a2748cfa430a8b76640b13f6487e11a6669443741379ffc2e1a318
+packed starTrueFifthAndSixth1129 bc541d5c815b56a506aaff327270421ad772cead3a3e9fbbd892bea55d1fc14c

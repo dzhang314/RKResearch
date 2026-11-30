@@ -1,0 +1,38 @@
+genuine restricted front fifth True (3, 23, 5, 1)
+genuine restricted front fifth True (3, 23, 5, 1)
+true strengthened front True (0, 138, 27, 0) (0, 30, 11, 1) {'g': 12, 'LaLb': 4}
+symmetric original star, both true fifth eliminants True (0, 1, 11, 3, 0) (0, 1, 24, 8, 1) (0, 0, 21, 8, 0) (3, 0, 30, 10, 1) [(0, 0, 93, 33, 0), (0, 0, 90, 33, 0)]
+original free-fourth singular diagonal True (0, 21, 0, 0)
+full original star diagonal recovered True 27 1540 1497 (0, 0, 471, 0, 0)
+leading-gcd split True [(1, 8, 'g'), (3, 1, 'g**3 - g**2/2 + g/10 - 1/120')]
+exact original diagonal saturation True (0, 0, 297, 0, 0) [('g', 1, 46), ('sing', 21, 4), ('quart', 4, 8), ('infty1', 3, 4)]
+original singular field common fourth is exactly the double forbidden base True 21 8 11
+original finite-fourth gcd divides the actual quintic slope True quart 4 7 11 2
+original finite-fourth gcd divides the actual quintic slope True infty1 3 6 8 1
+generic residual / two actual polynomial projections coprime True 30119 4375 297 0
+generic residual / two actual polynomial projections coprime True 30119 25744 297 0
+generic residual / two actual polynomial projections coprime True 30137 8208 297 0
+generic residual / two actual polynomial projections coprime True 30137 21929 297 0
+genuine restricted front fifth False (3, 23, 5, 1)
+genuine restricted front fifth False (3, 23, 5, 1)
+true strengthened front False (0, 138, 27, 1) (0, 30, 11, 1) {'g': 12, 'LaLb': 4}
+symmetric original star, both true fifth eliminants False (0, 1, 11, 3, 1) (0, 1, 24, 8, 1) (0, 0, 21, 8, 1) (3, 0, 30, 10, 1) [(0, 0, 93, 33, 1), (0, 0, 90, 33, 1)]
+original free-fourth singular diagonal False (0, 21, 0, 1)
+full original star diagonal recovered False 40 2281 2275 (0, 0, 471, 0, 1)
+leading-gcd split False [(1, 8, 'g'), (3, 1, 'g**3 + g**2*(-10/7 + 6*sqrt(2)/7) + g*(1 - 7*sqrt(2)/10) - 157/840 + 37*sqrt(2)/280')]
+exact original diagonal saturation False (0, 0, 315, 0, 1) [('g', 1, 34), ('sing', 21, 4), ('quart', 4, 8), ('infty1', 3, 2)]
+original singular field common fourth is exactly the double forbidden base False 42 8 11
+original finite-fourth gcd divides the actual quintic slope False quart 8 7 11 2
+original finite-fourth gcd divides the actual quintic slope False infty1 6 6 10 1
+generic residual / two actual polynomial projections coprime False 30119 4375 315 0
+generic residual / two actual polynomial projections coprime False 30119 25744 315 0
+generic residual / two actual polynomial projections coprime False 30137 8208 315 0
+generic residual / two actual polynomial projections coprime False 30137 21929 315 0
+degree-bounded generic diagonal / physical fifth receipt av21929At30137 2fd0d734f58e85b40f51e44af5ffb05b786849396ac58888d171519b494619e8
+degree-bounded generic diagonal / physical fifth receipt av25744At30119 210c8e96980c2443af5e56ceb5cafc18fdfe3a7af8d2ba977c0a156b4d290f70
+degree-bounded generic diagonal / physical fifth receipt av4375At30119 76466978ef33abd60c57ef0f5fd7d84a7e029e5084fa4ef73b501e3b5e52d342
+degree-bounded generic diagonal / physical fifth receipt av8208At30137 9328681c456004e4938e29ea192f28a6561d744beaf7b6c116a8f6846f73b2fd
+degree-bounded generic diagonal / physical fifth receipt sv21929At30137 c8038830b33411f8e48fec18dbcf40ceeffe556d0e20ec04e85562c4846a2abf
+degree-bounded generic diagonal / physical fifth receipt sv25744At30119 4a22a90fcfb63f775eab2996fce1941edf392095d79e98f0aecf2181d526a76b
+degree-bounded generic diagonal / physical fifth receipt sv4375At30119 4a22a90fcfb63f775eab2996fce1941edf392095d79e98f0aecf2181d526a76b
+degree-bounded generic diagonal / physical fifth receipt sv8208At30137 c8038830b33411f8e48fec18dbcf40ceeffe556d0e20ec04e85562c4846a2abf

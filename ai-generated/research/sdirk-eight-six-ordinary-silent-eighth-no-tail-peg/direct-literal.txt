@@ -1,0 +1,20 @@
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+original 4-mask pivot and both compatibility minors star 8 8 8 full ordered raw fifth norm 44
+whole four-anchor/fifth norm; retained diagonal and ordered actual fourth cases star 65521 181 34073 44 31 44 all six early pair comparisons fail
+direct two orderings, complete norm interpolated from physical fifth rows and six separate closed-rule cardinal integrals star 65521 181 34073
+whole four-anchor/fifth norm; retained diagonal and ordered actual fourth cases star 65521 65340 34073 44 31 44 all six early pair comparisons fail
+direct two orderings, complete norm interpolated from physical fifth rows and six separate closed-rule cardinal integrals star 65521 65340 34073
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+original 4-mask pivot and both compatibility minors arithmetic 8 8 8 full ordered raw fifth norm 46
+whole four-anchor/fifth norm; retained diagonal and ordered actual fourth cases arithmetic 65521 181 34073 46 46 46 all six early pair comparisons fail
+direct two orderings, complete norm interpolated from physical fifth rows and six separate closed-rule cardinal integrals arithmetic 65521 181 34073
+whole four-anchor/fifth norm; retained diagonal and ordered actual fourth cases arithmetic 65521 65340 34073 46 46 46 all six early pair comparisons fail
+direct two orderings, complete norm interpolated from physical fifth rows and six separate closed-rule cardinal integrals arithmetic 65521 65340 34073
+whole four-anchor/fifth norm; retained diagonal and ordered actual fourth cases star 65519 4860 16708 44 31 44 all six early pair comparisons fail
+direct two orderings, complete norm interpolated from physical fifth rows and six separate closed-rule cardinal integrals star 65519 4860 16708
+whole four-anchor/fifth norm; retained diagonal and ordered actual fourth cases star 65519 60659 16708 44 31 44 all six early pair comparisons fail
+direct two orderings, complete norm interpolated from physical fifth rows and six separate closed-rule cardinal integrals star 65519 60659 16708
+whole four-anchor/fifth norm; retained diagonal and ordered actual fourth cases arithmetic 65519 4860 16708 46 46 46 all six early pair comparisons fail
+direct two orderings, complete norm interpolated from physical fifth rows and six separate closed-rule cardinal integrals arithmetic 65519 4860 16708
+whole four-anchor/fifth norm; retained diagonal and ordered actual fourth cases arithmetic 65519 60659 16708 46 46 46 all six early pair comparisons fail
+direct two orderings, complete norm interpolated from physical fifth rows and six separate closed-rule cardinal integrals arithmetic 65519 60659 16708

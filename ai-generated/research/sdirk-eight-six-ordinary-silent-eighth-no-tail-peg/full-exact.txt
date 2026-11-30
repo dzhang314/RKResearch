@@ -1,0 +1,16 @@
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+original 4-mask pivot and both compatibility minors star 8 8 8 full ordered raw fifth norm 44
+whole four-anchor/fifth norm; retained diagonal and ordered actual fourth cases star 1031 279 316 44 31 44 all six early pair comparisons fail
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+original 4-mask pivot and both compatibility minors arithmetic 8 8 8 full ordered raw fifth norm 46
+whole four-anchor/fifth norm; retained diagonal and ordered actual fourth cases arithmetic 1031 279 316 46 46 46 all six early pair comparisons fail
+whole four-anchor/fifth norm; retained diagonal and ordered actual fourth cases star 1129 203 238 44 31 44 all six early pair comparisons fail
+whole four-anchor/fifth norm; retained diagonal and ordered actual fourth cases arithmetic 1129 203 238 46 46 46 all six early pair comparisons fail
+packed arithmeticAt1031Full 7d3ed3e28701ef49979ad957eb3d3ffb1c0affc538e7645d324c70e6e16e70f5
+packed arithmeticAt1031Singular 0262333636f7a3efcaaa8653e37327c54bb52864c5af3a0a013e00f840906403
+packed arithmeticAt1129Full 51fb9d7a91531cfd1e5b8d4fce1095594dcc0ddc5ca90b48a71f32f8d0aca6c3
+packed arithmeticAt1129Singular f3c1af59d7c2ae14edf72c408e52b466283ee518ee54f63c10436df801460f73
+packed starAt1031Full af19a284c4e620b8bb8226959ddba12f1cb03fd2a7347491f3d09ba6c0cda80d
+packed starAt1031Singular f544e6a7d5d98c3585f50f3ec9018b77be39759ce6652b45e6aa86041fe8a0bf
+packed starAt1129Full f4dc91b674e6c0649f3c8a91cff36697bf9ad11794b453776cde35baffb0a1a2
+packed starAt1129Singular 3c819d562392fbf0fb61c8180c7e73f3a4e0e4847c52b34b88795097f7830717

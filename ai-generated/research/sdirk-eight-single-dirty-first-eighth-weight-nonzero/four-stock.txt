@@ -1,0 +1,216 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.separateSevenInjective.{u} {K : Type u}
+  (c : RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot → K)
+  (early :
+    ∀ (a b : RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Early),
+      c (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.early a) =
+          c (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.early b) →
+        a = b)
+  (middle :
+    ∀ (a b : RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Middle),
+      c (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.middle a) =
+          c (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.middle b) →
+        a = b)
+  (rear :
+    ∀ (a b : RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Rear),
+      c (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.rear a) =
+          c (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.rear b) →
+        a = b)
+  (matched :
+    ∀ (a : RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Early)
+      (b : RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Rear),
+      c (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.early a) ≠
+        c (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.rear b))
+  (terminal :
+    ∀ (a : RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Middle)
+      (b : RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Rear),
+      c (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.middle a) ≠
+        c (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.rear b))
+  (second :
+    ∀ (a : RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Middle),
+      c
+          (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.early
+            RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Early.second) ≠
+        c (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.middle a))
+  (third :
+    ∀ (a : RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Middle),
+      c
+          (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.early
+            RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Early.third) ≠
+        c (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.middle a))
+  (fourth :
+    ∀ (a : RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Middle),
+      c
+          (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.early
+            RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Early.fourth) ≠
+        c (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.middle a))
+  (fifth :
+    ∀ (a : RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Middle),
+      c
+          (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.early
+            RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Early.fifth) ≠
+        c (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.middle a))
+  (i j : RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot) : c i = c j → i = j
+finite support join publicly imported
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.separateSevenInjective.{u} {K : Type u}
+  (c : RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot → K)
+  (early :
+    ∀ (a b : RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Early),
+      c (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.early a) =
+          c (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.early b) →
+        a = b)
+  (middle :
+    ∀ (a b : RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Middle),
+      c (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.middle a) =
+          c (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.middle b) →
+        a = b)
+  (rear :
+    ∀ (a b : RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Rear),
+      c (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.rear a) =
+          c (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.rear b) →
+        a = b)
+  (matched :
+    ∀ (a : RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Early)
+      (b : RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Rear),
+      c (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.early a) ≠
+        c (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.rear b))
+  (terminal :
+    ∀ (a : RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Middle)
+      (b : RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Rear),
+      c (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.middle a) ≠
+        c (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.rear b))
+  (second :
+    ∀ (a : RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Middle),
+      c
+          (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.early
+            RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Early.second) ≠
+        c (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.middle a))
+  (third :
+    ∀ (a : RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Middle),
+      c
+          (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.early
+            RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Early.third) ≠
+        c (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.middle a))
+  (fourth :
+    ∀ (a : RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Middle),
+      c
+          (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.early
+            RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Early.fourth) ≠
+        c (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.middle a))
+  (fifth :
+    ∀ (a : RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Middle),
+      c
+          (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.early
+            RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Early.fifth) ≠
+        c (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.middle a))
+  (i j : RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot) : c i = c j → i = j
+finite support join publicly imported
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.separateSevenInjective.{u} {K : Type u}
+  (c : RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot → K)
+  (early :
+    ∀ (a b : RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Early),
+      c (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.early a) =
+          c (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.early b) →
+        a = b)
+  (middle :
+    ∀ (a b : RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Middle),
+      c (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.middle a) =
+          c (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.middle b) →
+        a = b)
+  (rear :
+    ∀ (a b : RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Rear),
+      c (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.rear a) =
+          c (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.rear b) →
+        a = b)
+  (matched :
+    ∀ (a : RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Early)
+      (b : RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Rear),
+      c (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.early a) ≠
+        c (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.rear b))
+  (terminal :
+    ∀ (a : RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Middle)
+      (b : RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Rear),
+      c (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.middle a) ≠
+        c (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.rear b))
+  (second :
+    ∀ (a : RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Middle),
+      c
+          (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.early
+            RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Early.second) ≠
+        c (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.middle a))
+  (third :
+    ∀ (a : RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Middle),
+      c
+          (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.early
+            RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Early.third) ≠
+        c (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.middle a))
+  (fourth :
+    ∀ (a : RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Middle),
+      c
+          (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.early
+            RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Early.fourth) ≠
+        c (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.middle a))
+  (fifth :
+    ∀ (a : RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Middle),
+      c
+          (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.early
+            RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Early.fifth) ≠
+        c (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.middle a))
+  (i j : RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot) : c i = c j → i = j
+finite support join publicly imported
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.separateSevenInjective.{u} {K : Type u}
+  (c : RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot → K)
+  (early :
+    ∀ (a b : RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Early),
+      c (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.early a) =
+          c (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.early b) →
+        a = b)
+  (middle :
+    ∀ (a b : RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Middle),
+      c (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.middle a) =
+          c (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.middle b) →
+        a = b)
+  (rear :
+    ∀ (a b : RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Rear),
+      c (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.rear a) =
+          c (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.rear b) →
+        a = b)
+  (matched :
+    ∀ (a : RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Early)
+      (b : RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Rear),
+      c (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.early a) ≠
+        c (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.rear b))
+  (terminal :
+    ∀ (a : RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Middle)
+      (b : RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Rear),
+      c (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.middle a) ≠
+        c (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.rear b))
+  (second :
+    ∀ (a : RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Middle),
+      c
+          (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.early
+            RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Early.second) ≠
+        c (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.middle a))
+  (third :
+    ∀ (a : RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Middle),
+      c
+          (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.early
+            RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Early.third) ≠
+        c (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.middle a))
+  (fourth :
+    ∀ (a : RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Middle),
+      c
+          (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.early
+            RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Early.fourth) ≠
+        c (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.middle a))
+  (fifth :
+    ∀ (a : RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Middle),
+      c
+          (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.early
+            RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Early.fifth) ≠
+        c (RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot.middle a))
+  (i j : RKCert.Portable.SDIRK8SingleDirtyFirstEighthCensus.Slot) : c i = c j → i = j
+finite support join publicly imported

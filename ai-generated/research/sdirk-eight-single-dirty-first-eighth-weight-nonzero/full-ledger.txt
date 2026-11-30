@@ -1,0 +1,2 @@
+all linked source targets exist: 32
+28 ordinary pairs; 15 among six named distinct sites; disjoint final 13 = 1+4+2+2+2+2

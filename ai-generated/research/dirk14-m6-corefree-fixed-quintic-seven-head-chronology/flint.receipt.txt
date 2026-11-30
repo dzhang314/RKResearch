@@ -1,0 +1,10 @@
+dirk14-m6-original-low-core-exits 8
+dirk14-m6-corefree-constant-reflection-quintic 8
+dirk14-m6-corefree-affine-quintic-clean-exclusion 9
+dirk14-m6-corefree-saturated-quintic-exclusion 5
+Verified 4 direct mathematical endpoint manifests and all entries.
+1237: all six omitted labels; products [929, 748, 43, 911, 402]; six guarded denominator/unit-and-fit tests
+1361: all six omitted labels; products [265, 954, 661, 148, 267]; six guarded denominator/unit-and-fit tests
+202751: all six omitted labels; products [191989, 17022, 57197, 15116, 1036]; six guarded denominator/unit-and-fit tests
+202987: all six omitted labels; products [106835, 21689, 32326, 88910, 53046]; six guarded denominator/unit-and-fit tests
+Fraction replay, modular Euclid and independent quotient-column ranks agree; FLINT agrees.

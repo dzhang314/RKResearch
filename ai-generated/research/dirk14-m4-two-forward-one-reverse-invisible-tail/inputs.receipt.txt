@@ -1,0 +1,5 @@
+dirk14-m4-rank-three-two-core-low-head-residual 1
+dirk14-m4-rank-three-two-core-low-k1-classes 1
+dirk14-one-axis-invisible-early-root-exclusion 8
+dirk14-m4-one-one-invisible-tail 8
+Verified 4 frozen direct packet manifests and all entries.

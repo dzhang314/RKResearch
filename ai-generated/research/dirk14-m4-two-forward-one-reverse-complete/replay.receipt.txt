@@ -1,0 +1,76 @@
+dirk14-width-nineteen-full-eleven-dispatch 8
+dirk14-m4-all-active-seventh-exclusion 6
+dirk14-m4-rank-three-zero-pool-fifth-exclusion 5
+dirk14-m4-rank-three-two-core-high-head-exclusion 5
+dirk14-m4-rank-three-two-core-low-head-residual 1
+dirk14-m4-rank-three-two-core-low-k1-classes 1
+dirk14-m4-two-forward-one-reverse-invisible-tail 6
+dirk14-m4-two-forward-one-reverse-single-class-shadow 8
+dirk14-m4-one-one-first-clean-chronology 8
+dirk14-m4-one-one-early-heads-tail-kernel 8
+Verified 10 frozen direct packet manifests and all entries.
+dirk14-m4-rank-three-two-core-low-head-residual 1
+dirk14-m4-rank-three-two-core-low-k1-classes 1
+dirk14-one-axis-invisible-early-root-exclusion 8
+dirk14-m4-one-one-invisible-tail 8
+Verified 4 frozen direct packet manifests and all entries.
+README.md: OK
+PINNED.tsv: OK
+verify_inputs.py: OK
+LocalizedTail.lean: OK
+inputs.receipt.txt: OK
+lean.receipt.txt: OK
+dirk14-m4-two-forward-one-reverse-invisible-tail 6
+dirk14-m4-rank-three-two-core-low-head-residual 1
+dirk14-m4-one-one-invisible-late-head-exclusion 8
+dirk14-m4-one-one-first-clean-chronology 8
+Verified 4 frozen direct packet manifests and all entries.
+README.md: OK
+replay.py: OK
+verify_inputs.py: OK
+PINNED.tsv: OK
+LateHeadExclusion.lean: OK
+exact.receipt.txt: OK
+inputs.receipt.txt: OK
+lean.receipt.txt: OK
+1237: 30 unequal centers 263; 720 each (six reads/pivot/homogeneous Sylvester) (793, 153, 1202); 7920 checked determinants.
+1361: 30 unequal centers 141; 720 each (six reads/pivot/homogeneous Sylvester) (242, 388, 1001); 7920 checked determinants.
+202751: 30 unequal centers 119350; 720 each (six reads/pivot/homogeneous Sylvester) (166469, 8012, 180454); 7920 checked determinants.
+202987: 30 unequal centers 103991; 720 each (six reads/pivot/homogeneous Sylvester) (123196, 102074, 8873); 7920 checked determinants.
+Finite elimination and integer Bareiss agree; FLINT agrees independently.
+README.md: OK
+PINNED.tsv: OK
+verify_inputs.py: OK
+replay.sh: OK
+TwoClassShadow.lean: OK
+inputs.receipt.txt: OK
+replay.receipt.txt: OK
+lean.receipt.txt: OK
+dirk14-m4-one-one-euler-shadow 8
+dirk14-m4-one-one-invisible-late-head-exclusion 8
+dirk14-m4-one-one-invisible-tail 8
+Verified 3 frozen direct packet manifests and all entries.
+L7 derivative and Jacobi slope: exact integer polynomial identities.
+Six disjoint proper brackets /100: ((6, 7), (20, 21), (39, 40), (60, 61), (79, 80), (93, 94)); signs (('+', '-'), ('-', '+'), ('+', '-'), ('-', '+'), ('+', '-'), ('-', '+')).
+README.md: OK
+replay.py: OK
+verify_inputs.py: OK
+PINNED.tsv: OK
+FirstCleanChronology.lean: OK
+exact.receipt.txt: OK
+inputs.receipt.txt: OK
+lean.receipt.txt: OK
+dirk14-m4-one-one-first-clean-chronology 8
+dirk14-m4-one-one-euler-shadow 8
+dirk14-m4-one-one-invisible-tail 8
+Verified 3 frozen direct packet manifests and all entries.
+Exact H'=L7, 56*T*L7=1 modulo the eight-site hull, both endpoint weights 1/56.
+All three monomial read inputs have genuine degree at most five.
+README.md: OK
+replay.py: OK
+verify_inputs.py: OK
+PINNED.tsv: OK
+TailKernel.lean: OK
+exact.receipt.txt: OK
+inputs.receipt.txt: OK
+lean.receipt.txt: OK

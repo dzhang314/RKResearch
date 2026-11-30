@@ -1,0 +1,42 @@
+README.md: OK
+replay.py: OK
+QuarticContact.lean: OK
+replay.log: OK
+lean.log: OK
+split 1237: all 90 quartic/clean-contact determinants nonzero; product 582
+split 1361: all 90 quartic/clean-contact determinants nonzero; product 798
+README.md: OK
+replay.py: OK
+OmittedClock.lean: OK
+replay.log: OK
+lean.log: OK
+split 1237: 30 nonzero forward and reflected quartic contacts; product 1036
+split 1361: 30 nonzero forward and reflected quartic contacts; product 1195
+README.md: OK
+replay.py: OK
+PrefixQuadratic.lean: OK
+replay.log: OK
+lean.log: OK
+split 1237: 30 determinants, product 1003; 360 norms, product 597
+split 1361: 30 determinants, product 1096; 360 norms, product 13
+README.md: OK
+replay.py: OK
+PencilElimination.lean: OK
+replay.log: OK
+lean.log: OK
+1237 (1087, 299, 336)
+1361 (374, 1155, 445)
+README.md: OK
+replay.py: OK
+ContactRatio.lean: OK
+replay.log: OK
+lean.log: OK
+split 1237: [108, 1182, 115, 871, 571, 490], product 1182
+split 1361: [2, 123, 215, 1180, 592, 975], product 526
+README.md: OK
+replay.py: OK
+QuarticFactor.lean: OK
+replay.log: OK
+lean.log: OK
+1237 (748, 43, 1087)
+1361 (954, 661, 1335)

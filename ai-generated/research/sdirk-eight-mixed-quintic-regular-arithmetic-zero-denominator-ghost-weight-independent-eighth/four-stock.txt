@@ -1,0 +1,1928 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock00Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock00F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock00H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock00U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock00V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock00Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock01Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock01F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock01H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock01U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock01V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock01Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock10Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock10F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock10H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock10U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock10V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock10Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock11Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock11F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock11H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock11U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock11V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock11Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock20Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock20F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock20H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock20U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock20V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock20Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock21Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock21F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock21H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock21U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock21V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock21Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio00Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio00F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio00H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio00U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio00V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio00Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio01Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio01F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio01H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio01U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio01V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio01Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio10Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio10F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio10H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio10U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio10V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio10Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio11Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio11F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio11H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio11U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio11V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio11Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio20Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio20F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio20H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio20U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio20V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio20Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio21Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio21F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio21H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio21U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio21V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio21Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small000Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small000F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small000H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small000U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small000V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small000Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small001Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small001F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small001H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small001U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small001V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small001Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small002Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small002F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small002H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small002U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small002V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small002Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small010Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small010F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small010H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small010U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small010V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small010Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small011Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small011F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small011H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small011U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small011V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small011Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small012Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small012F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small012H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small012U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small012V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small012Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small100Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small100F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small100H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small100U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small100V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small100Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small101Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small101F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small101H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small101U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small101V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small101Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small102Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small102F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small102H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small102U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small102V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small102Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small110Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small110F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small110H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small110U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small110V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small110Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small111Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small111F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small111H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small111U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small111V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small111Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small112Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small112F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small112H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small112U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small112V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small112Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small200Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small200F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small200H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small200U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small200V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small200Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small201Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small201F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small201H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small201U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small201V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small201Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small202Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small202F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small202H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small202U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small202V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small202Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small210Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small210F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small210H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small210U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small210V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small210Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small211Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small211F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small211H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small211U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small211V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small211Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small212Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small212F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small212H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small212U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small212V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small212Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock00Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock00F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock00H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock00U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock00V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock00Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock01Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock01F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock01H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock01U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock01V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock01Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock10Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock10F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock10H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock10U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock10V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock10Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock11Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock11F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock11H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock11U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock11V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock11Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock20Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock20F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock20H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock20U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock20V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock20Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock21Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock21F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock21H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock21U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock21V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock21Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio00Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio00F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio00H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio00U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio00V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio00Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio01Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio01F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio01H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio01U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio01V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio01Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio10Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio10F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio10H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio10U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio10V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio10Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio11Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio11F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio11H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio11U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio11V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio11Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio20Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio20F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio20H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio20U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio20V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio20Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio21Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio21F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio21H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio21U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio21V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio21Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small000Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small000F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small000H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small000U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small000V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small000Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small001Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small001F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small001H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small001U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small001V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small001Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small002Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small002F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small002H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small002U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small002V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small002Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small010Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small010F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small010H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small010U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small010V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small010Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small011Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small011F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small011H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small011U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small011V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small011Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small012Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small012F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small012H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small012U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small012V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small012Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small100Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small100F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small100H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small100U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small100V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small100Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small101Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small101F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small101H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small101U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small101V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small101Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small102Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small102F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small102H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small102U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small102V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small102Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small110Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small110F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small110H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small110U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small110V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small110Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small111Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small111F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small111H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small111U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small111V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small111Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small112Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small112F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small112H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small112U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small112V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small112Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small200Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small200F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small200H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small200U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small200V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small200Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small201Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small201F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small201H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small201U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small201V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small201Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small202Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small202F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small202H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small202U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small202V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small202Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small210Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small210F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small210H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small210U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small210V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small210Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small211Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small211F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small211H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small211U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small211V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small211Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small212Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small212F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small212H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small212U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small212V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small212Q =
+    true
+60 source-bound gate names imported
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock00Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock00F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock00H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock00U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock00V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock00Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock01Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock01F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock01H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock01U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock01V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock01Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock10Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock10F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock10H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock10U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock10V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock10Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock11Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock11F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock11H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock11U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock11V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock11Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock20Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock20F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock20H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock20U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock20V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock20Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock21Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock21F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock21H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock21U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock21V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock21Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio00Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio00F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio00H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio00U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio00V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio00Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio01Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio01F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio01H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio01U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio01V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio01Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio10Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio10F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio10H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio10U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio10V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio10Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio11Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio11F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio11H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio11U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio11V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio11Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio20Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio20F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio20H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio20U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio20V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio20Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio21Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio21F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio21H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio21U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio21V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio21Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small000Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small000F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small000H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small000U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small000V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small000Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small001Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small001F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small001H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small001U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small001V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small001Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small002Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small002F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small002H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small002U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small002V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small002Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small010Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small010F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small010H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small010U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small010V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small010Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small011Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small011F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small011H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small011U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small011V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small011Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small012Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small012F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small012H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small012U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small012V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small012Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small100Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small100F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small100H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small100U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small100V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small100Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small101Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small101F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small101H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small101U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small101V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small101Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small102Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small102F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small102H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small102U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small102V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small102Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small110Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small110F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small110H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small110U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small110V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small110Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small111Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small111F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small111H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small111U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small111V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small111Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small112Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small112F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small112H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small112U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small112V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small112Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small200Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small200F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small200H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small200U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small200V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small200Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small201Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small201F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small201H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small201U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small201V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small201Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small202Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small202F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small202H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small202U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small202V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small202Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small210Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small210F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small210H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small210U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small210V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small210Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small211Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small211F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small211H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small211U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small211V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small211Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small212Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small212F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small212H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small212U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small212V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small212Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock00Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock00F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock00H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock00U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock00V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock00Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock01Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock01F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock01H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock01U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock01V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock01Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock10Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock10F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock10H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock10U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock10V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock10Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock11Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock11F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock11H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock11U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock11V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock11Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock20Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock20F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock20H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock20U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock20V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock20Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock21Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock21F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock21H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock21U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock21V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock21Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio00Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio00F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio00H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio00U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio00V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio00Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio01Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio01F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio01H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio01U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio01V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio01Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio10Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio10F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio10H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio10U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio10V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio10Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio11Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio11F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio11H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio11U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio11V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio11Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio20Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio20F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio20H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio20U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio20V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio20Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio21Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio21F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio21H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio21U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio21V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio21Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small000Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small000F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small000H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small000U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small000V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small000Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small001Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small001F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small001H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small001U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small001V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small001Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small002Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small002F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small002H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small002U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small002V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small002Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small010Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small010F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small010H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small010U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small010V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small010Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small011Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small011F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small011H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small011U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small011V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small011Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small012Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small012F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small012H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small012U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small012V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small012Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small100Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small100F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small100H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small100U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small100V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small100Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small101Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small101F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small101H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small101U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small101V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small101Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small102Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small102F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small102H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small102U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small102V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small102Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small110Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small110F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small110H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small110U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small110V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small110Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small111Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small111F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small111H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small111U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small111V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small111Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small112Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small112F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small112H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small112U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small112V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small112Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small200Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small200F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small200H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small200U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small200V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small200Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small201Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small201F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small201H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small201U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small201V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small201Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small202Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small202F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small202H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small202U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small202V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small202Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small210Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small210F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small210H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small210U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small210V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small210Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small211Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small211F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small211H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small211U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small211V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small211Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small212Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small212F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small212H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small212U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small212V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small212Q =
+    true
+60 source-bound gate names imported
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock00Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock00F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock00H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock00U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock00V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock00Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock01Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock01F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock01H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock01U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock01V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock01Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock10Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock10F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock10H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock10U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock10V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock10Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock11Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock11F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock11H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock11U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock11V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock11Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock20Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock20F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock20H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock20U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock20V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock20Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock21Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock21F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock21H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock21U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock21V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock21Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio00Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio00F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio00H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio00U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio00V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio00Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio01Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio01F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio01H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio01U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio01V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio01Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio10Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio10F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio10H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio10U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio10V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio10Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio11Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio11F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio11H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio11U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio11V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio11Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio20Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio20F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio20H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio20U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio20V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio20Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio21Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio21F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio21H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio21U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio21V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio21Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small000Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small000F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small000H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small000U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small000V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small000Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small001Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small001F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small001H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small001U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small001V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small001Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small002Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small002F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small002H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small002U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small002V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small002Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small010Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small010F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small010H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small010U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small010V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small010Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small011Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small011F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small011H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small011U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small011V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small011Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small012Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small012F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small012H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small012U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small012V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small012Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small100Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small100F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small100H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small100U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small100V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small100Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small101Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small101F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small101H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small101U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small101V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small101Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small102Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small102F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small102H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small102U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small102V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small102Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small110Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small110F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small110H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small110U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small110V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small110Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small111Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small111F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small111H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small111U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small111V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small111Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small112Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small112F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small112H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small112U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small112V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small112Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small200Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small200F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small200H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small200U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small200V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small200Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small201Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small201F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small201H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small201U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small201V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small201Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small202Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small202F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small202H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small202U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small202V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small202Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small210Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small210F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small210H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small210U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small210V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small210Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small211Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small211F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small211H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small211U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small211V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small211Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small212Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small212F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small212H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small212U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small212V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small212Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock00Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock00F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock00H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock00U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock00V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock00Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock01Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock01F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock01H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock01U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock01V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock01Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock10Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock10F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock10H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock10U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock10V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock10Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock11Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock11F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock11H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock11U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock11V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock11Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock20Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock20F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock20H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock20U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock20V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock20Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock21Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock21F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock21H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock21U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock21V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock21Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio00Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio00F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio00H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio00U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio00V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio00Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio01Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio01F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio01H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio01U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio01V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio01Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio10Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio10F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio10H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio10U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio10V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio10Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio11Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio11F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio11H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio11U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio11V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio11Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio20Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio20F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio20H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio20U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio20V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio20Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio21Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio21F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio21H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio21U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio21V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio21Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small000Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small000F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small000H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small000U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small000V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small000Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small001Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small001F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small001H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small001U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small001V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small001Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small002Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small002F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small002H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small002U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small002V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small002Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small010Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small010F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small010H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small010U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small010V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small010Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small011Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small011F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small011H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small011U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small011V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small011Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small012Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small012F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small012H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small012U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small012V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small012Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small100Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small100F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small100H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small100U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small100V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small100Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small101Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small101F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small101H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small101U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small101V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small101Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small102Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small102F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small102H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small102U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small102V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small102Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small110Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small110F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small110H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small110U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small110V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small110Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small111Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small111F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small111H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small111U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small111V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small111Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small112Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small112F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small112H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small112U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small112V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small112Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small200Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small200F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small200H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small200U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small200V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small200Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small201Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small201F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small201H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small201U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small201V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small201Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small202Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small202F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small202H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small202U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small202V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small202Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small210Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small210F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small210H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small210U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small210V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small210Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small211Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small211F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small211H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small211U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small211V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small211Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small212Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small212F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small212H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small212U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small212V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small212Q =
+    true
+60 source-bound gate names imported
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock00Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock00F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock00H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock00U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock00V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock00Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock01Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock01F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock01H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock01U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock01V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock01Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock10Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock10F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock10H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock10U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock10V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock10Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock11Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock11F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock11H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock11U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock11V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock11Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock20Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock20F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock20H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock20U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock20V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock20Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock21Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock21F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock21H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock21U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock21V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129clock21Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio00Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio00F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio00H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio00U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio00V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio00Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio01Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio01F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio01H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio01U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio01V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio01Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio10Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio10F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio10H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio10U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio10V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio10Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio11Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio11F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio11H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio11U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio11V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio11Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio20Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio20F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio20H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio20U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio20V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio20Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio21Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio21F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio21H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio21U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio21V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129ratio21Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small000Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small000F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small000H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small000U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small000V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small000Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small001Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small001F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small001H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small001U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small001V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small001Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small002Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small002F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small002H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small002U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small002V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small002Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small010Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small010F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small010H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small010U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small010V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small010Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small011Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small011F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small011H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small011U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small011V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small011Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small012Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small012F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small012H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small012U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small012V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small012Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small100Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small100F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small100H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small100U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small100V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small100Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small101Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small101F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small101H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small101U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small101V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small101Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small102Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small102F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small102H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small102U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small102V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small102Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small110Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small110F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small110H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small110U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small110V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small110Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small111Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small111F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small111H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small111U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small111V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small111Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small112Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small112F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small112H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small112U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small112V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small112Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small200Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small200F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small200H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small200U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small200V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small200Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small201Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small201F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small201H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small201U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small201V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small201Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small202Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small202F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small202H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small202U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small202V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small202Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small210Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small210F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small210H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small210U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small210V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small210Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small211Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small211F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small211H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small211U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small211V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small211Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small212Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 1129
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small212F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small212H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small212U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small212V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p1129small212Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock00Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock00F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock00H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock00U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock00V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock00Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock01Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock01F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock01H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock01U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock01V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock01Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock10Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock10F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock10H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock10U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock10V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock10Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock11Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock11F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock11H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock11U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock11V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock11Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock20Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock20F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock20H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock20U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock20V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock20Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock21Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock21F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock21H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock21U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock21V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977clock21Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio00Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio00F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio00H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio00U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio00V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio00Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio01Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio01F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio01H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio01U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio01V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio01Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio10Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio10F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio10H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio10U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio10V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio10Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio11Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio11F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio11H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio11U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio11V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio11Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio20Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio20F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio20H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio20U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio20V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio20Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio21Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio21F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio21H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio21U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio21V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977ratio21Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small000Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small000F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small000H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small000U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small000V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small000Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small001Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small001F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small001H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small001U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small001V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small001Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small002Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small002F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small002H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small002U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small002V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small002Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small010Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small010F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small010H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small010U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small010V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small010Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small011Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small011F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small011H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small011U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small011V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small011Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small012Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small012F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small012H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small012U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small012V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small012Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small100Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small100F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small100H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small100U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small100V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small100Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small101Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small101F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small101H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small101U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small101V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small101Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small102Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small102F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small102H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small102U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small102V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small102Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small110Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small110F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small110H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small110U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small110V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small110Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small111Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small111F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small111H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small111U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small111V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small111Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small112Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small112F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small112H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small112U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small112V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small112Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small200Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small200F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small200H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small200U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small200V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small200Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small201Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small201F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small201H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small201U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small201V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small201Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small202Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small202F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small202H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small202U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small202V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small202Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small210Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small210F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small210H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small210U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small210V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small210Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small211Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small211F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small211H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small211U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small211V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small211Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small212Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small212F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small212H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small212U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small212V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticGhost180.p977small212Q =
+    true
+60 source-bound gate names imported

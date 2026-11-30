@@ -1,0 +1,25 @@
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+original ordered cubic gamma pad 2 input and output grades (9, 0, 0, 3) (9, 0, 2, 2) (26, 0, 6, 0) (132, 0, 0) norm 264=36+4*12+180; original Sturm [133, 127, 47] 6 negative and 80 positive
+complete original diagonal fiber 977 574 106 937 764 two true fifth roots [(598, 1), (764, 1)] full s,y grades 3,6; 2,2
+physical sixth and seventh shared-status independent ratio 977 591 598 exact zero-ratio compensation 0 first grade 3 mixed row 1
+physical sixth and seventh shared-status independent ratio 977 591 764 exact zero-ratio compensation 1 first grade 2 mixed row 1
+physical sixth and seventh shared-status independent ratio 977 613 598 exact zero-ratio compensation 0 first grade 3 mixed row 1
+physical sixth and seventh shared-status independent ratio 977 613 764 exact zero-ratio compensation 1 first grade 2 mixed row 1
+physical sixth and seventh shared-status independent ratio 977 754 598 exact zero-ratio compensation 0 first grade 3 mixed row 1
+physical sixth and seventh shared-status independent ratio 977 754 764 exact zero-ratio compensation 1 first grade 2 mixed row 1
+complete original diagonal fiber 1129 934 926 28 183 two true fifth roots [(183, 1), (1106, 1)] full s,y grades 3,6; 2,2
+physical sixth and seventh shared-status independent ratio 1129 238 183 exact zero-ratio compensation 1 first grade 2 mixed row 1
+physical sixth and seventh shared-status independent ratio 1129 238 1106 exact zero-ratio compensation 0 first grade 3 mixed row 1
+physical sixth and seventh shared-status independent ratio 1129 982 183 exact zero-ratio compensation 1 first grade 2 mixed row 1
+physical sixth and seventh shared-status independent ratio 1129 982 1106 exact zero-ratio compensation 0 first grade 3 mixed row 1
+physical sixth and seventh shared-status independent ratio 1129 1042 183 exact zero-ratio compensation 1 first grade 2 mixed row 1
+physical sixth and seventh shared-status independent ratio 1129 1042 1106 exact zero-ratio compensation 0 first grade 3 mixed row 1
+small ordered residual and early oscillator norm degrees 12,8,8; original residual Sturm [9, 9, 3] 6,8,8 positive real diagonals
+all six original coefficient embeddings on small diagonal 977 457 12 full 41,68 clock grades
+all six original coefficient embeddings on small diagonal 977 228 8 full 41,68 clock grades
+all six original coefficient embeddings on small diagonal 977 970 8 full 41,68 clock grades
+all six original coefficient embeddings on small diagonal 1129 514 12 full 41,68 clock grades
+all six original coefficient embeddings on small diagonal 1129 579 8 full 41,68 clock grades
+all six original coefficient embeddings on small diagonal 1129 603 8 full 41,68 clock grades
+all 60 original-source finite clock and actual positive-degree ratio receipts
+independent literal scalar ratios and entire 41,68 fourth-clock polynomials at all 48 labeled finite sections

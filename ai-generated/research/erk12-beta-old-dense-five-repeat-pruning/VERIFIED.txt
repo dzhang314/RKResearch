@@ -1,0 +1,1 @@
+Two-defect signed moment determinant and three-value profile Vandermonde checked exactly.

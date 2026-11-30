@@ -1,0 +1,22 @@
+star true terminal and fourth bidegrees gamma,y (9, 0, 0) (5, 0, 2)
+full grade-preserved gamma/fourth/fifth/ordered candidates; every square system and genuine mixed augmented determinant a unit star 1031 279 316 Counter({'ordered profiles': 72, 'fifth ordinate': 36, 'fourth ordinate': 18})
+star 1031 full shared-root, constant and entire ordinary-distinct resultant receipts 9 20 4 4 [(1, 701), (2, 330), (6, 556)]
+full grade-preserved gamma/fourth/fifth/ordered candidates; every square system and genuine mixed augmented determinant a unit star 1129 203 238 Counter({'ordered profiles': 72, 'fifth ordinate': 36, 'fourth ordinate': 18})
+star 1129 full shared-root, constant and entire ordinary-distinct resultant receipts 9 20 4 4 [(9, 589)]
+arithmetic true terminal and fourth bidegrees gamma,y (9, 0, 0) (5, 0, 2)
+full grade-preserved gamma/fourth/fifth/ordered candidates; every square system and genuine mixed augmented determinant a unit arithmetic 1031 279 316 Counter({'ordered profiles': 72, 'fifth ordinate': 36, 'fourth ordinate': 18})
+arithmetic 1031 full shared-root, constant and entire ordinary-distinct resultant receipts 9 20 4 4 [(1, 755), (1, 995), (2, 777), (5, 161)]
+full grade-preserved gamma/fourth/fifth/ordered candidates; every square system and genuine mixed augmented determinant a unit arithmetic 1129 203 238 Counter({'ordered profiles': 72, 'fifth ordinate': 36, 'fourth ordinate': 18})
+arithmetic 1129 full shared-root, constant and entire ordinary-distinct resultant receipts 9 20 4 4 [(1, 405), (2, 523), (6, 627)]
+packed arithmeticNoCommonGaussian1031 7041c1034304d0ed6a0a6d17739b9e4609ccc0595bf7471088ecdf97c4f3f4e6
+packed arithmeticNoCommonGaussian1129 b03e2b4fb61efc5ec3ea1ce79e608c6391db3143c4ecd4cb2ee5d45f8c48789b
+packed arithmeticNoOrdinaryDuplicate1031 b136d91338b5059c70fe706579b22855b3c89856376b35b68b0467c6bd9ecd33
+packed arithmeticNoOrdinaryDuplicate1129 d34620b466962bda85c0b566e57b6bb79087a65f5ab6f89563f3fb8e3ff46dad
+packed arithmeticNotConstant1031 a5a02ce209b2d2b3c52d0cccc8b27a20958e39efba80e9bc5f90d7cd2619f8ad
+packed arithmeticNotConstant1129 745a5f4ea6e7db1fe2e26ca67659cf3030dd5ec4eff2b310b83cfb2caf0de524
+packed starNoCommonGaussian1031 f5983ad3a5271a80f0564c28d53c372579c56ed2c2df8543aac72d5a0cc2ce59
+packed starNoCommonGaussian1129 9ddc6c9245eb363528b725bb7ef6f82d63fb58e18190ea48481161af98bb2465
+packed starNoOrdinaryDuplicate1031 e11ca63fa8bd58b09c531628b83a1b430b55b3929da232c55561aadf49cf8926
+packed starNoOrdinaryDuplicate1129 c47436ceb2bc54ff4ba7c64245cd1f311c9550f6356a916dd2a620142c11b22b
+packed starNotConstant1031 85205f86d994e5d7d068fba6b688685ce23d3c861f33454b1a4aab33ecf32fe0
+packed starNotConstant1129 4e76f93f697e6326c491139be7b0d8f486766e87ec22476633debc0aec2f96ec

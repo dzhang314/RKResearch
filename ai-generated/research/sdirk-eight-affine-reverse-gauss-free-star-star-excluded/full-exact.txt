@@ -1,0 +1,7 @@
+exact homogeneous reverse-fourth mask; star secant separated-pole nonzero derivative
+original exact star/star 0 tail product degree 12 true mask content = const*g²D^4 50 Cramer contents (68, 0) real projections 48 120 gcd 12 [('affine pole Gauss', 12)] retained 0
+original exact star/star 1 tail product degree 12 true mask content = const*g²D^4 50 Cramer contents (68, 0) real projections 72 168 gcd 48 [('affine pole Gauss', 12), ('affine pole Gauss', 12), ('second fifth denominator', 4), ('second fifth denominator', 4), ('second fifth denominator', 4), ('second fifth denominator', 4), ('second fifth denominator', 4), ('second fifth denominator', 4)] retained 0
+exact reduced star/star diagonal pair starLaw0At30119 b519312b18dd0aa8495162f3813a65dbfe8c8ff2f24c4d83259643227ce5e840
+exact reduced star/star diagonal pair starLaw0At30137 b8d10be62190ea5b3e2801de49c2f867abfc4c297a83c17dcf11a749b91219c3
+exact reduced star/star diagonal pair starLaw1At30119 9af87408d1f615a6fe1964c648a11832e7bb7466df905261da0e2390e5615419
+exact reduced star/star diagonal pair starLaw1At30137 d69f4eabf901694dd5961f36f7cf6aefba753f60f4d80577e6c30039162290ef

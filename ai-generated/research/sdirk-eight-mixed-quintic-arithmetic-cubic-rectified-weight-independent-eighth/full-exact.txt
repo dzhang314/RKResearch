@@ -1,0 +1,5 @@
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+actual sixth-free cubic arithmetic shape grades (ratio, paired product) [(2, 2), (2, 4)] original paired-product parent degrees [12, 12]
+complete paired-product parents and degree-preserving Bezout 1129 730 687 3032a6353ffd14fbd536c43a3e3b3e731f23d180ca0bbe33fe3c5d670ce8dc8e
+complete paired-product parents and degree-preserving Bezout 1783 183 1210 1485d33955312e7159050b8d6a81cc1cb72fbc76aca89fc764f3db913f5285b7
+no physical cubic fifth on the arithmetic opening; coprime and shared ordinary cases included

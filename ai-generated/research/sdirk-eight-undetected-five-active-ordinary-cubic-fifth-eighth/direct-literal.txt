@@ -1,0 +1,104 @@
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+MDS rank-two calibrated nodal frame; exact cubic complement star theta degree 9; leading theta degree 6
+original reverse-phase diagonal; exact degree and genuine leading-cubic divisor star star 27 leading power 2 paid 15
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh star star 28921 6095 17830 {'keep': 30}
+independent full true fourth from raw fifths, ordinary moment pencil, literal sixth/seventh with fifth anchor star star 28921 6095 17830
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh star star 28921 6095 18128 {'keep': 30}
+independent full true fourth from raw fifths, ordinary moment pencil, literal sixth/seventh with fifth anchor star star 28921 6095 18128
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh star star 28921 6095 21893 {'keep': 30}
+independent full true fourth from raw fifths, ordinary moment pencil, literal sixth/seventh with fifth anchor star star 28921 6095 21893
+original reverse-phase diagonal; exact degree and genuine leading-cubic divisor star arithmetic 36 leading power 1 paid 30
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh star arithmetic 28921 6095 17830 {'keep': 30}
+independent full true fourth from raw fifths, ordinary moment pencil, literal sixth/seventh with fifth anchor star arithmetic 28921 6095 17830
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh star arithmetic 28921 6095 18128 {'keep': 30}
+independent full true fourth from raw fifths, ordinary moment pencil, literal sixth/seventh with fifth anchor star arithmetic 28921 6095 18128
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh star arithmetic 28921 6095 21893 {'keep': 30}
+independent full true fourth from raw fifths, ordinary moment pencil, literal sixth/seventh with fifth anchor star arithmetic 28921 6095 21893
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+MDS rank-two calibrated nodal frame; exact cubic complement arithmetic theta degree 9; leading theta degree 6
+original reverse-phase diagonal; exact degree and genuine leading-cubic divisor arithmetic star 27 leading power 2 paid 15
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh arithmetic star 28921 6095 9712 {'fifth': 30}
+independent full true fourth from raw fifths, ordinary moment pencil, literal sixth/seventh with fifth anchor arithmetic star 28921 6095 9712
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh arithmetic star 28921 6095 15194 {'fifth': 30}
+independent full true fourth from raw fifths, ordinary moment pencil, literal sixth/seventh with fifth anchor arithmetic star 28921 6095 15194
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh arithmetic star 28921 6095 15499 {'fifth': 30}
+independent full true fourth from raw fifths, ordinary moment pencil, literal sixth/seventh with fifth anchor arithmetic star 28921 6095 15499
+original reverse-phase diagonal; exact degree and genuine leading-cubic divisor arithmetic arithmetic 36 leading power 1 paid 30
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh arithmetic arithmetic 28921 6095 9712 {'fifth': 30}
+independent full true fourth from raw fifths, ordinary moment pencil, literal sixth/seventh with fifth anchor arithmetic arithmetic 28921 6095 9712
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh arithmetic arithmetic 28921 6095 15194 {'fifth': 30}
+independent full true fourth from raw fifths, ordinary moment pencil, literal sixth/seventh with fifth anchor arithmetic arithmetic 28921 6095 15194
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh arithmetic arithmetic 28921 6095 15499 {'fifth': 30}
+independent full true fourth from raw fifths, ordinary moment pencil, literal sixth/seventh with fifth anchor arithmetic arithmetic 28921 6095 15499
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh star star 28921 22826 17830 {'keep': 30}
+independent full true fourth from raw fifths, ordinary moment pencil, literal sixth/seventh with fifth anchor star star 28921 22826 17830
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh star star 28921 22826 18128 {'keep': 30}
+independent full true fourth from raw fifths, ordinary moment pencil, literal sixth/seventh with fifth anchor star star 28921 22826 18128
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh star star 28921 22826 21893 {'keep': 30}
+independent full true fourth from raw fifths, ordinary moment pencil, literal sixth/seventh with fifth anchor star star 28921 22826 21893
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh star arithmetic 28921 22826 17830 {'keep': 30}
+independent full true fourth from raw fifths, ordinary moment pencil, literal sixth/seventh with fifth anchor star arithmetic 28921 22826 17830
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh star arithmetic 28921 22826 18128 {'keep': 30}
+independent full true fourth from raw fifths, ordinary moment pencil, literal sixth/seventh with fifth anchor star arithmetic 28921 22826 18128
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh star arithmetic 28921 22826 21893 {'keep': 30}
+independent full true fourth from raw fifths, ordinary moment pencil, literal sixth/seventh with fifth anchor star arithmetic 28921 22826 21893
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh arithmetic star 28921 22826 1595 {'fifth': 30}
+independent full true fourth from raw fifths, ordinary moment pencil, literal sixth/seventh with fifth anchor arithmetic star 28921 22826 1595
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh arithmetic star 28921 22826 1770 {'fifth': 30}
+independent full true fourth from raw fifths, ordinary moment pencil, literal sixth/seventh with fifth anchor arithmetic star 28921 22826 1770
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh arithmetic star 28921 22826 14093 {'fifth': 30}
+independent full true fourth from raw fifths, ordinary moment pencil, literal sixth/seventh with fifth anchor arithmetic star 28921 22826 14093
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh arithmetic arithmetic 28921 22826 1595 {'fifth': 30}
+independent full true fourth from raw fifths, ordinary moment pencil, literal sixth/seventh with fifth anchor arithmetic arithmetic 28921 22826 1595
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh arithmetic arithmetic 28921 22826 1770 {'fifth': 30}
+independent full true fourth from raw fifths, ordinary moment pencil, literal sixth/seventh with fifth anchor arithmetic arithmetic 28921 22826 1770
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh arithmetic arithmetic 28921 22826 14093 {'fifth': 30}
+independent full true fourth from raw fifths, ordinary moment pencil, literal sixth/seventh with fifth anchor arithmetic arithmetic 28921 22826 14093
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh star star 38833 11785 774 {'keep': 30}
+independent full true fourth from raw fifths, ordinary moment pencil, literal sixth/seventh with fifth anchor star star 38833 11785 774
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh star star 38833 11785 5888 {'keep': 30}
+independent full true fourth from raw fifths, ordinary moment pencil, literal sixth/seventh with fifth anchor star star 38833 11785 5888
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh star star 38833 11785 32180 {'keep': 30}
+independent full true fourth from raw fifths, ordinary moment pencil, literal sixth/seventh with fifth anchor star star 38833 11785 32180
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh star arithmetic 38833 11785 774 {'keep': 30}
+independent full true fourth from raw fifths, ordinary moment pencil, literal sixth/seventh with fifth anchor star arithmetic 38833 11785 774
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh star arithmetic 38833 11785 5888 {'keep': 30}
+independent full true fourth from raw fifths, ordinary moment pencil, literal sixth/seventh with fifth anchor star arithmetic 38833 11785 5888
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh star arithmetic 38833 11785 32180 {'keep': 30}
+independent full true fourth from raw fifths, ordinary moment pencil, literal sixth/seventh with fifth anchor star arithmetic 38833 11785 32180
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh arithmetic star 38833 11785 217 {'fifth': 30}
+independent full true fourth from raw fifths, ordinary moment pencil, literal sixth/seventh with fifth anchor arithmetic star 38833 11785 217
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh arithmetic star 38833 11785 18906 {'fifth': 30}
+independent full true fourth from raw fifths, ordinary moment pencil, literal sixth/seventh with fifth anchor arithmetic star 38833 11785 18906
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh arithmetic star 38833 11785 28703 {'fifth': 30}
+independent full true fourth from raw fifths, ordinary moment pencil, literal sixth/seventh with fifth anchor arithmetic star 38833 11785 28703
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh arithmetic arithmetic 38833 11785 217 {'fifth': 30}
+independent full true fourth from raw fifths, ordinary moment pencil, literal sixth/seventh with fifth anchor arithmetic arithmetic 38833 11785 217
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh arithmetic arithmetic 38833 11785 18906 {'fifth': 30}
+independent full true fourth from raw fifths, ordinary moment pencil, literal sixth/seventh with fifth anchor arithmetic arithmetic 38833 11785 18906
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh arithmetic arithmetic 38833 11785 28703 {'fifth': 30}
+independent full true fourth from raw fifths, ordinary moment pencil, literal sixth/seventh with fifth anchor arithmetic arithmetic 38833 11785 28703
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh star star 38833 27048 774 {'keep': 30}
+independent full true fourth from raw fifths, ordinary moment pencil, literal sixth/seventh with fifth anchor star star 38833 27048 774
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh star star 38833 27048 5888 {'keep': 30}
+independent full true fourth from raw fifths, ordinary moment pencil, literal sixth/seventh with fifth anchor star star 38833 27048 5888
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh star star 38833 27048 32180 {'keep': 30}
+independent full true fourth from raw fifths, ordinary moment pencil, literal sixth/seventh with fifth anchor star star 38833 27048 32180
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh star arithmetic 38833 27048 774 {'keep': 30}
+independent full true fourth from raw fifths, ordinary moment pencil, literal sixth/seventh with fifth anchor star arithmetic 38833 27048 774
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh star arithmetic 38833 27048 5888 {'keep': 30}
+independent full true fourth from raw fifths, ordinary moment pencil, literal sixth/seventh with fifth anchor star arithmetic 38833 27048 5888
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh star arithmetic 38833 27048 32180 {'keep': 30}
+independent full true fourth from raw fifths, ordinary moment pencil, literal sixth/seventh with fifth anchor star arithmetic 38833 27048 32180
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh arithmetic star 38833 27048 2684 {'fifth': 30}
+independent full true fourth from raw fifths, ordinary moment pencil, literal sixth/seventh with fifth anchor arithmetic star 38833 27048 2684
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh arithmetic star 38833 27048 10689 {'fifth': 30}
+independent full true fourth from raw fifths, ordinary moment pencil, literal sixth/seventh with fifth anchor arithmetic star 38833 27048 10689
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh arithmetic star 38833 27048 16488 {'fifth': 30}
+independent full true fourth from raw fifths, ordinary moment pencil, literal sixth/seventh with fifth anchor arithmetic star 38833 27048 16488
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh arithmetic arithmetic 38833 27048 2684 {'fifth': 30}
+independent full true fourth from raw fifths, ordinary moment pencil, literal sixth/seventh with fifth anchor arithmetic arithmetic 38833 27048 2684
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh arithmetic arithmetic 38833 27048 10689 {'fifth': 30}
+independent full true fourth from raw fifths, ordinary moment pencil, literal sixth/seventh with fifth anchor arithmetic arithmetic 38833 27048 10689
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh arithmetic arithmetic 38833 27048 16488 {'fifth': 30}
+independent full true fourth from raw fifths, ordinary moment pencil, literal sixth/seventh with fifth anchor arithmetic arithmetic 38833 27048 16488

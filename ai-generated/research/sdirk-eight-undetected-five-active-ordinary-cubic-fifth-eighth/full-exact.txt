@@ -1,0 +1,106 @@
+original fourth cubic irreducibility at simple head place star 23 14
+original fourth cubic irreducibility at simple head place arithmetic 17 3
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+MDS rank-two calibrated nodal frame; exact cubic complement star theta degree 9; leading theta degree 6
+original reverse-phase diagonal; exact degree and genuine leading-cubic divisor star star 27 leading power 2 paid 15
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh star star 20353 2922 9260 {'keep': 30}
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh star star 20353 2922 15085 {'keep': 30}
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh star star 20353 2922 16370 {'keep': 30}
+original reverse-phase diagonal; exact degree and genuine leading-cubic divisor star arithmetic 36 leading power 1 paid 30
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh star arithmetic 20353 2922 9260 {'keep': 30}
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh star arithmetic 20353 2922 15085 {'keep': 30}
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh star arithmetic 20353 2922 16370 {'keep': 30}
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+MDS rank-two calibrated nodal frame; exact cubic complement arithmetic theta degree 9; leading theta degree 6
+original reverse-phase diagonal; exact degree and genuine leading-cubic divisor arithmetic star 27 leading power 2 paid 15
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh arithmetic star 20353 2922 2290 {'fifth': 30}
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh arithmetic star 20353 2922 4128 {'fifth': 30}
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh arithmetic star 20353 2922 9714 {'fifth': 30}
+original reverse-phase diagonal; exact degree and genuine leading-cubic divisor arithmetic arithmetic 36 leading power 1 paid 30
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh arithmetic arithmetic 20353 2922 2290 {'fifth': 30}
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh arithmetic arithmetic 20353 2922 4128 {'fifth': 30}
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh arithmetic arithmetic 20353 2922 9714 {'fifth': 30}
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh star star 20353 17431 9260 {'keep': 30}
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh star star 20353 17431 15085 {'keep': 30}
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh star star 20353 17431 16370 {'keep': 30}
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh star arithmetic 20353 17431 9260 {'keep': 30}
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh star arithmetic 20353 17431 15085 {'keep': 30}
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh star arithmetic 20353 17431 16370 {'keep': 30}
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh arithmetic star 20353 17431 233 {'fifth': 30}
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh arithmetic star 20353 17431 9808 {'fifth': 30}
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh arithmetic star 20353 17431 14554 {'fifth': 30}
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh arithmetic arithmetic 20353 17431 233 {'fifth': 30}
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh arithmetic arithmetic 20353 17431 9808 {'fifth': 30}
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh arithmetic arithmetic 20353 17431 14554 {'fifth': 30}
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh star star 25873 11447 11542 {'keep': 30}
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh star star 25873 11447 19772 {'keep': 30}
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh star star 25873 11447 20441 {'keep': 30}
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh star arithmetic 25873 11447 11542 {'keep': 30}
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh star arithmetic 25873 11447 19772 {'keep': 30}
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh star arithmetic 25873 11447 20441 {'keep': 30}
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh arithmetic star 25873 11447 6922 {'fifth': 30}
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh arithmetic star 25873 11447 13572 {'fifth': 30}
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh arithmetic star 25873 11447 17857 {'fifth': 30}
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh arithmetic arithmetic 25873 11447 6922 {'fifth': 30}
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh arithmetic arithmetic 25873 11447 13572 {'fifth': 30}
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh arithmetic arithmetic 25873 11447 17857 {'fifth': 30}
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh star star 25873 14426 11542 {'keep': 30}
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh star star 25873 14426 19772 {'keep': 30}
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh star star 25873 14426 20441 {'keep': 30}
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh star arithmetic 25873 14426 11542 {'keep': 30}
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh star arithmetic 25873 14426 19772 {'keep': 30}
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh star arithmetic 25873 14426 20441 {'keep': 30}
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh arithmetic star 25873 14426 2433 {'fifth': 30}
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh arithmetic star 25873 14426 15681 {'fifth': 30}
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh arithmetic star 25873 14426 21175 {'fifth': 30}
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh arithmetic arithmetic 25873 14426 2433 {'fifth': 30}
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh arithmetic arithmetic 25873 14426 15681 {'fifth': 30}
+true cubic fifth + free reverse gap; full nonzero fifth or sixth and seventh arithmetic arithmetic 25873 14426 21175 {'fifth': 30}
+48-section bounded arithmetic receipt arithmeticArithmeticV11447S13572At25873 9a2ffb89f63113dd67e2f4637cd2f66761555406ba4eff779e4998e0f1a519c5
+48-section bounded arithmetic receipt arithmeticArithmeticV11447S17857At25873 fb120e08d2668d1f891f1285aa2f8f3f1b2432ec411653af50a0c3ab4f63229f
+48-section bounded arithmetic receipt arithmeticArithmeticV11447S6922At25873 c992d5551fd59ee0bc99330fa5bbd18fdda1d8cc1550fdc8026207592e06b560
+48-section bounded arithmetic receipt arithmeticArithmeticV14426S15681At25873 0716844f76d33e1fd96a6c6b493b5f7008b09b705f87a30ef2df41be613b5575
+48-section bounded arithmetic receipt arithmeticArithmeticV14426S21175At25873 005a6e777f5639bf5a253998d6187ca92290f39f34fe8a3d9755a732bccb5362
+48-section bounded arithmetic receipt arithmeticArithmeticV14426S2433At25873 97a8dbf28d012aa922a1a960beab37f3abd7d31539e546a697e3b508b3446e31
+48-section bounded arithmetic receipt arithmeticArithmeticV17431S14554At20353 5a770b6075158d5b4835d3a2d26e1bd1c645eec73fcb106182857c920369a384
+48-section bounded arithmetic receipt arithmeticArithmeticV17431S233At20353 f8f1a488a1c52f22a6d4b538ad8ac555fc3dbca8cea5518ef4f080f34da1ce42
+48-section bounded arithmetic receipt arithmeticArithmeticV17431S9808At20353 204c11a13cb0c2b8e303f4b5aee2db60c870d08ea0fa1bb56683d05cf1e9937a
+48-section bounded arithmetic receipt arithmeticArithmeticV2922S2290At20353 04ab42d306b0d801a0487976773c3178a9cc1a924ea77bdae404ec131aaf24a9
+48-section bounded arithmetic receipt arithmeticArithmeticV2922S4128At20353 520295100e02a0ce3cd2bbc62e9831fd6e36d943a00ae2b596524938dc67a019
+48-section bounded arithmetic receipt arithmeticArithmeticV2922S9714At20353 d08ed181b5a67f9fd334cfa3c607903d1b217073eec7613e803f29dabde3b0a4
+48-section bounded arithmetic receipt arithmeticStarV11447S13572At25873 12743e72d0611c5d19201cc4d37c99bf649c21869967aa3bc38d6262fced1606
+48-section bounded arithmetic receipt arithmeticStarV11447S17857At25873 06d14705dcf99fdbb58f111eb29268e67fbb8c2bd06db810c156bdf2956c214c
+48-section bounded arithmetic receipt arithmeticStarV11447S6922At25873 175dfc2c4b9440a455a57d38c410066f0227e5366f75dd6f41aa840448e14d5d
+48-section bounded arithmetic receipt arithmeticStarV14426S15681At25873 a52192c95f29af3dd29d0688b70c8dd7adf1bcfab5ff2a928635a9a5be3dec36
+48-section bounded arithmetic receipt arithmeticStarV14426S21175At25873 5f1f90fe89099daa0caba8f4be41c6cd810f94101af1579f9f87cb1eb15e31ac
+48-section bounded arithmetic receipt arithmeticStarV14426S2433At25873 013759c6cb4028e41ffacbd107d768c96fc2228b7087495069d75dd61da90ef5
+48-section bounded arithmetic receipt arithmeticStarV17431S14554At20353 2cc9a7c0cb1326a76d2066a6f40ba8977872ec4aa68809df0d8f3474aacd60b2
+48-section bounded arithmetic receipt arithmeticStarV17431S233At20353 52f0963eaa46825f0c18b864f30bf6311516aea6b36c156091e61f87525184e6
+48-section bounded arithmetic receipt arithmeticStarV17431S9808At20353 feef7ffe83bd6126c32923350dfa7fd80131ec70336509cb48f57e07193ce4f9
+48-section bounded arithmetic receipt arithmeticStarV2922S2290At20353 fd26183bc23f95b3fb51b6bdeede7a500fccc0490e60c3c1dace33ae00b817bb
+48-section bounded arithmetic receipt arithmeticStarV2922S4128At20353 1e41caf6d91ccaa10d90c453e81c448e7be19eec80eaec90a926b08b73adee70
+48-section bounded arithmetic receipt arithmeticStarV2922S9714At20353 b7e607623354aad3bf42e46f1a712e3982b1b7e6992816944ca22cc2faad86aa
+48-section bounded arithmetic receipt starArithmeticV11447S11542At25873 9932680ab78087a227c96e8f37d8388f05298d1b6db26c9a0774e8dba3fcc0bf
+48-section bounded arithmetic receipt starArithmeticV11447S19772At25873 64b217b0cb14125081f2947cfd91dd1a30d9c820c313bf543191d08bc001b5b1
+48-section bounded arithmetic receipt starArithmeticV11447S20441At25873 debd9fdc41cc3958e5af4ddf1728140093c1fc67e6be62d202180309d978a9a8
+48-section bounded arithmetic receipt starArithmeticV14426S11542At25873 9932680ab78087a227c96e8f37d8388f05298d1b6db26c9a0774e8dba3fcc0bf
+48-section bounded arithmetic receipt starArithmeticV14426S19772At25873 64b217b0cb14125081f2947cfd91dd1a30d9c820c313bf543191d08bc001b5b1
+48-section bounded arithmetic receipt starArithmeticV14426S20441At25873 debd9fdc41cc3958e5af4ddf1728140093c1fc67e6be62d202180309d978a9a8
+48-section bounded arithmetic receipt starArithmeticV17431S15085At20353 50e88ca9874db60a5de8bafc6c31286dd020a00272dc9476f8df4ae7dfb73329
+48-section bounded arithmetic receipt starArithmeticV17431S16370At20353 e50586f35f01ec7409f93396479c3ef051b637772a3ad1f029662e74a19a1614
+48-section bounded arithmetic receipt starArithmeticV17431S9260At20353 0cf4c3dd37bfbab97616405998f6d31d84c50a540629b480475a61911402702f
+48-section bounded arithmetic receipt starArithmeticV2922S15085At20353 50e88ca9874db60a5de8bafc6c31286dd020a00272dc9476f8df4ae7dfb73329
+48-section bounded arithmetic receipt starArithmeticV2922S16370At20353 e50586f35f01ec7409f93396479c3ef051b637772a3ad1f029662e74a19a1614
+48-section bounded arithmetic receipt starArithmeticV2922S9260At20353 0cf4c3dd37bfbab97616405998f6d31d84c50a540629b480475a61911402702f
+48-section bounded arithmetic receipt starStarV11447S11542At25873 e457d97796e2ab6c8845fde31282dcebce710396b07ccb345c1e084f28e21e61
+48-section bounded arithmetic receipt starStarV11447S19772At25873 63145e65139b5ce32c3af9fab416e1d9d40893695f49a6378adf138a20778d0d
+48-section bounded arithmetic receipt starStarV11447S20441At25873 aa0e32a459c7954625a92da3f99e96589b3ed03790cae49d83e7ff4eb155e827
+48-section bounded arithmetic receipt starStarV14426S11542At25873 bf51d9a1c0158c4088de2f6af311f2f02386508440f1763e79e0cabc1542ec91
+48-section bounded arithmetic receipt starStarV14426S19772At25873 27423645030b3b11062e43325b37fb3fbb8876a51c47a1618cffe0875f7a304c
+48-section bounded arithmetic receipt starStarV14426S20441At25873 520a2476a914e485bc6043f44ea4f0d3974beaa2da23319cb26ff2d6e623b453
+48-section bounded arithmetic receipt starStarV17431S15085At20353 c80b5e113221c16a40227fffc0230016d88d4baca7eb20daa9436ee523dd53f8
+48-section bounded arithmetic receipt starStarV17431S16370At20353 56826cbefc2c0b04168fe15c255adb921d1e5b2318ed1d5253a2eafd08c41863
+48-section bounded arithmetic receipt starStarV17431S9260At20353 c17b87081d8bf9cd9a7d0481c648287d3121980b52fa793bf0c8ab27a0170654
+48-section bounded arithmetic receipt starStarV2922S15085At20353 751e5120f523ccbc3764332097ae10a54852ca4ac7f848a4e260da8c6646f884
+48-section bounded arithmetic receipt starStarV2922S16370At20353 bb832498bd88aae38237e58e4b4fcc0ecc8b3aae588cc7e553a8750769e83eb9
+48-section bounded arithmetic receipt starStarV2922S9260At20353 28bf4318e8bac06273653635d5c7723ab18aaada96320b4c7ab30e3dc7485992

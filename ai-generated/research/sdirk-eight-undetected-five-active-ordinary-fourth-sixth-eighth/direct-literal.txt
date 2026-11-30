@@ -1,0 +1,104 @@
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+MDS rank-two calibrated nodal frame; exact cubic complement star theta degree 9; leading theta degree 6
+original reverse-phase diagonal; exact degree and genuine leading-cubic divisor star star 27 leading power 2 paid 15
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness star star 28921 6095 17830 15 30 60
+independent Hankel diagonal, all eight ordinary moments, trial fifth and strict successor recovery star star 28921 6095 17830
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness star star 28921 6095 18128 15 30 60
+independent Hankel diagonal, all eight ordinary moments, trial fifth and strict successor recovery star star 28921 6095 18128
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness star star 28921 6095 21893 15 30 60
+independent Hankel diagonal, all eight ordinary moments, trial fifth and strict successor recovery star star 28921 6095 21893
+original reverse-phase diagonal; exact degree and genuine leading-cubic divisor star arithmetic 36 leading power 1 paid 30
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness star arithmetic 28921 6095 17830 30 30 60
+independent Hankel diagonal, all eight ordinary moments, trial fifth and strict successor recovery star arithmetic 28921 6095 17830
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness star arithmetic 28921 6095 18128 30 30 60
+independent Hankel diagonal, all eight ordinary moments, trial fifth and strict successor recovery star arithmetic 28921 6095 18128
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness star arithmetic 28921 6095 21893 30 30 60
+independent Hankel diagonal, all eight ordinary moments, trial fifth and strict successor recovery star arithmetic 28921 6095 21893
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+MDS rank-two calibrated nodal frame; exact cubic complement arithmetic theta degree 9; leading theta degree 6
+original reverse-phase diagonal; exact degree and genuine leading-cubic divisor arithmetic star 27 leading power 2 paid 15
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness arithmetic star 28921 6095 9712 15 30 60
+independent Hankel diagonal, all eight ordinary moments, trial fifth and strict successor recovery arithmetic star 28921 6095 9712
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness arithmetic star 28921 6095 15194 15 30 60
+independent Hankel diagonal, all eight ordinary moments, trial fifth and strict successor recovery arithmetic star 28921 6095 15194
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness arithmetic star 28921 6095 15499 15 30 60
+independent Hankel diagonal, all eight ordinary moments, trial fifth and strict successor recovery arithmetic star 28921 6095 15499
+original reverse-phase diagonal; exact degree and genuine leading-cubic divisor arithmetic arithmetic 36 leading power 1 paid 30
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness arithmetic arithmetic 28921 6095 9712 30 30 60
+independent Hankel diagonal, all eight ordinary moments, trial fifth and strict successor recovery arithmetic arithmetic 28921 6095 9712
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness arithmetic arithmetic 28921 6095 15194 30 30 60
+independent Hankel diagonal, all eight ordinary moments, trial fifth and strict successor recovery arithmetic arithmetic 28921 6095 15194
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness arithmetic arithmetic 28921 6095 15499 30 30 60
+independent Hankel diagonal, all eight ordinary moments, trial fifth and strict successor recovery arithmetic arithmetic 28921 6095 15499
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness star star 28921 22826 17830 15 30 60
+independent Hankel diagonal, all eight ordinary moments, trial fifth and strict successor recovery star star 28921 22826 17830
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness star star 28921 22826 18128 15 30 60
+independent Hankel diagonal, all eight ordinary moments, trial fifth and strict successor recovery star star 28921 22826 18128
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness star star 28921 22826 21893 15 30 60
+independent Hankel diagonal, all eight ordinary moments, trial fifth and strict successor recovery star star 28921 22826 21893
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness star arithmetic 28921 22826 17830 30 30 60
+independent Hankel diagonal, all eight ordinary moments, trial fifth and strict successor recovery star arithmetic 28921 22826 17830
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness star arithmetic 28921 22826 18128 30 30 60
+independent Hankel diagonal, all eight ordinary moments, trial fifth and strict successor recovery star arithmetic 28921 22826 18128
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness star arithmetic 28921 22826 21893 30 30 60
+independent Hankel diagonal, all eight ordinary moments, trial fifth and strict successor recovery star arithmetic 28921 22826 21893
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness arithmetic star 28921 22826 1595 15 30 60
+independent Hankel diagonal, all eight ordinary moments, trial fifth and strict successor recovery arithmetic star 28921 22826 1595
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness arithmetic star 28921 22826 1770 15 30 60
+independent Hankel diagonal, all eight ordinary moments, trial fifth and strict successor recovery arithmetic star 28921 22826 1770
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness arithmetic star 28921 22826 14093 15 30 60
+independent Hankel diagonal, all eight ordinary moments, trial fifth and strict successor recovery arithmetic star 28921 22826 14093
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness arithmetic arithmetic 28921 22826 1595 30 30 60
+independent Hankel diagonal, all eight ordinary moments, trial fifth and strict successor recovery arithmetic arithmetic 28921 22826 1595
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness arithmetic arithmetic 28921 22826 1770 30 30 60
+independent Hankel diagonal, all eight ordinary moments, trial fifth and strict successor recovery arithmetic arithmetic 28921 22826 1770
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness arithmetic arithmetic 28921 22826 14093 30 30 60
+independent Hankel diagonal, all eight ordinary moments, trial fifth and strict successor recovery arithmetic arithmetic 28921 22826 14093
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness star star 38833 11785 774 15 30 60
+independent Hankel diagonal, all eight ordinary moments, trial fifth and strict successor recovery star star 38833 11785 774
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness star star 38833 11785 5888 15 30 60
+independent Hankel diagonal, all eight ordinary moments, trial fifth and strict successor recovery star star 38833 11785 5888
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness star star 38833 11785 32180 15 30 60
+independent Hankel diagonal, all eight ordinary moments, trial fifth and strict successor recovery star star 38833 11785 32180
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness star arithmetic 38833 11785 774 30 30 60
+independent Hankel diagonal, all eight ordinary moments, trial fifth and strict successor recovery star arithmetic 38833 11785 774
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness star arithmetic 38833 11785 5888 30 30 60
+independent Hankel diagonal, all eight ordinary moments, trial fifth and strict successor recovery star arithmetic 38833 11785 5888
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness star arithmetic 38833 11785 32180 30 30 60
+independent Hankel diagonal, all eight ordinary moments, trial fifth and strict successor recovery star arithmetic 38833 11785 32180
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness arithmetic star 38833 11785 217 15 30 60
+independent Hankel diagonal, all eight ordinary moments, trial fifth and strict successor recovery arithmetic star 38833 11785 217
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness arithmetic star 38833 11785 18906 15 30 60
+independent Hankel diagonal, all eight ordinary moments, trial fifth and strict successor recovery arithmetic star 38833 11785 18906
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness arithmetic star 38833 11785 28703 15 30 60
+independent Hankel diagonal, all eight ordinary moments, trial fifth and strict successor recovery arithmetic star 38833 11785 28703
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness arithmetic arithmetic 38833 11785 217 30 30 60
+independent Hankel diagonal, all eight ordinary moments, trial fifth and strict successor recovery arithmetic arithmetic 38833 11785 217
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness arithmetic arithmetic 38833 11785 18906 30 30 60
+independent Hankel diagonal, all eight ordinary moments, trial fifth and strict successor recovery arithmetic arithmetic 38833 11785 18906
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness arithmetic arithmetic 38833 11785 28703 30 30 60
+independent Hankel diagonal, all eight ordinary moments, trial fifth and strict successor recovery arithmetic arithmetic 38833 11785 28703
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness star star 38833 27048 774 15 30 60
+independent Hankel diagonal, all eight ordinary moments, trial fifth and strict successor recovery star star 38833 27048 774
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness star star 38833 27048 5888 15 30 60
+independent Hankel diagonal, all eight ordinary moments, trial fifth and strict successor recovery star star 38833 27048 5888
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness star star 38833 27048 32180 15 30 60
+independent Hankel diagonal, all eight ordinary moments, trial fifth and strict successor recovery star star 38833 27048 32180
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness star arithmetic 38833 27048 774 30 30 60
+independent Hankel diagonal, all eight ordinary moments, trial fifth and strict successor recovery star arithmetic 38833 27048 774
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness star arithmetic 38833 27048 5888 30 30 60
+independent Hankel diagonal, all eight ordinary moments, trial fifth and strict successor recovery star arithmetic 38833 27048 5888
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness star arithmetic 38833 27048 32180 30 30 60
+independent Hankel diagonal, all eight ordinary moments, trial fifth and strict successor recovery star arithmetic 38833 27048 32180
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness arithmetic star 38833 27048 2684 15 30 60
+independent Hankel diagonal, all eight ordinary moments, trial fifth and strict successor recovery arithmetic star 38833 27048 2684
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness arithmetic star 38833 27048 10689 15 30 60
+independent Hankel diagonal, all eight ordinary moments, trial fifth and strict successor recovery arithmetic star 38833 27048 10689
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness arithmetic star 38833 27048 16488 15 30 60
+independent Hankel diagonal, all eight ordinary moments, trial fifth and strict successor recovery arithmetic star 38833 27048 16488
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness arithmetic arithmetic 38833 27048 2684 30 30 60
+independent Hankel diagonal, all eight ordinary moments, trial fifth and strict successor recovery arithmetic arithmetic 38833 27048 2684
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness arithmetic arithmetic 38833 27048 10689 30 30 60
+independent Hankel diagonal, all eight ordinary moments, trial fifth and strict successor recovery arithmetic arithmetic 38833 27048 10689
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness arithmetic arithmetic 38833 27048 16488 30 30 60
+independent Hankel diagonal, all eight ordinary moments, trial fifth and strict successor recovery arithmetic arithmetic 38833 27048 16488

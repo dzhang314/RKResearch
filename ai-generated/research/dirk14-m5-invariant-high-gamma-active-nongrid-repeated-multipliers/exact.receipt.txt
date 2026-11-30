@@ -1,0 +1,38 @@
+dirk14-m5-invariant-high-gamma-active-affine-nongrid-pole 10
+dirk14-m5-invariant-high-gamma-origin-monomial-exclusion 9
+dirk14-m5-nonzero-pool-invariant-cubic-active-zero-active-fifth 9
+Verified 3 direct mathematical endpoint manifests and all entries.
+case 0, Sylvester 01: 127 exact integer Bareiss evaluations.
+case 0, Sylvester 01: exact removed powers (6, 12, 7, 8, 6, 4, 11, 6, 6); degree 18.
+case 0, Sylvester 02: 385 exact integer Bareiss evaluations.
+case 0, Sylvester 02: exact removed powers (18, 12, 0, 0, 12, 16, 17, 18, 18); degree 147.
+1237 case 0 leading residues [829, 602] unit gcd
+1361 case 0 leading residues [575, 306] unit gcd
+202751 case 0 leading residues [127845, 45545] unit gcd
+202987 case 0 leading residues [92638, 154589] unit gcd
+case 1, Sylvester 01: 205 exact integer Bareiss evaluations.
+case 1, Sylvester 01: exact removed powers (12, 0, 0, 0, 2, 22, 10, 12, 12); degree 50.
+case 1, Sylvester 02: 313 exact integer Bareiss evaluations.
+case 1, Sylvester 02: exact removed powers (18, 0, 1, 0, 3, 30, 17, 18, 18); degree 81.
+1237 case 1 leading residues [856, 60] unit gcd
+1361 case 1 leading residues [797, 1089] unit gcd
+202751 case 1 leading residues [182586, 194104] unit gcd
+202987 case 1 leading residues [197300, 105113] unit gcd
+Exact resultant source 43b4af9e01a3fbb97619032077b602b70b535c36d31191126dc17c4f2c78df73
+dirk14-m5-invariant-high-gamma-active-affine-nongrid-pole 10
+dirk14-m5-invariant-high-gamma-origin-monomial-exclusion 9
+dirk14-m5-nonzero-pool-invariant-cubic-active-zero-active-fifth 9
+Verified 3 direct mathematical endpoint manifests and all entries.
+case 0, Sylvester 01: exact removed powers (6, 12, 7, 8, 6, 4, 11, 6, 6); degree 18.
+case 0, Sylvester 02: exact removed powers (18, 12, 0, 0, 12, 16, 17, 18, 18); degree 147.
+1237 case 0 leading residues [829, 602] unit gcd
+1361 case 0 leading residues [575, 306] unit gcd
+202751 case 0 leading residues [127845, 45545] unit gcd
+202987 case 0 leading residues [92638, 154589] unit gcd
+case 1, Sylvester 01: exact removed powers (12, 0, 0, 0, 2, 22, 10, 12, 12); degree 50.
+case 1, Sylvester 02: exact removed powers (18, 0, 1, 0, 3, 30, 17, 18, 18); degree 81.
+1237 case 1 leading residues [856, 60] unit gcd
+1361 case 1 leading residues [797, 1089] unit gcd
+202751 case 1 leading residues [182586, 194104] unit gcd
+202987 case 1 leading residues [197300, 105113] unit gcd
+Exact resultant source 43b4af9e01a3fbb97619032077b602b70b535c36d31191126dc17c4f2c78df73

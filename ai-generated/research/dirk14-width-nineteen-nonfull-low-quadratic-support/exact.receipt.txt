@@ -1,0 +1,3 @@
+zero-pooled integer cases [(2, 3, 9), (3, 2, 8), (3, 2, 9)] after fourth silence [(3, 2, 8)]
+ordered dirty block signatures 9 maximum triple count 1
+two-debut exact Hermite determinant on 20 signed rational pairs

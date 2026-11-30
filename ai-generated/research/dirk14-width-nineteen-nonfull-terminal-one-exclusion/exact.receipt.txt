@@ -1,0 +1,5 @@
+exact D = L7 prime over 56, reflection, Jacobi tests and H8 identity OK
+universal quartic 3+2 determinant: exact coefficient equality OK
+local-rank six-label and extra-head-slot bounds OK
+split prime 131 6 one-root/30 ordered two-root products 86 127
+split prime 1237 6 one-root/30 ordered two-root products 943 400

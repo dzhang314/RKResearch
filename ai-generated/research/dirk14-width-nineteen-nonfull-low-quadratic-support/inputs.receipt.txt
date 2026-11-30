@@ -1,0 +1,5 @@
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-GRADE-SIX.md OK
+ai-generated/lower-bounds/proof-dependencies/dirk_grade_five_single_head_refunded_fifth_debut_through_seven_20261123.md OK
+ai-generated/research/dirk14-width-nineteen-nonc2-fifth-head-closure/README.md OK
+../dirk14-width-nineteen-nonfull-terminal-one-exclusion/SHA256SUMS OK
+../dirk14-width-nineteen-nonfull-hidden-cubic/SHA256SUMS OK

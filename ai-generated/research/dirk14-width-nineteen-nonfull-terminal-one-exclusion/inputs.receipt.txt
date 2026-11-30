@@ -1,0 +1,12 @@
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-ORDER-FOURTEEN.md OK
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-GRADE-SIX.md OK
+ai-generated/lower-bounds/paid-beta/ORDER-FOURTEEN-NORM-CERTIFICATE.md OK
+ai-generated/lower-bounds/proof-dependencies/dirk_grade_five_single_head_refunded_fifth_debut_through_seven_20261123.md OK
+ai-generated/lower-bounds/proof-dependencies/dirk_multigrade_confluent_cut_rank_and_weighted_reflection_20261123.md OK
+ai-generated/research/dirk13-real-seventeen-forces-c2/README.md OK
+ai-generated/research/dirk13-real-seventeen-quadratic-adjoint-flag/README.md OK
+ai-generated/research/dirk13-real-forward-grade-six-four-impossible/README.md OK
+ai-generated/research/dirk14-width-nineteen-original-rank-ingress/README.md OK
+ai-generated/research/dirk14-width-nineteen-full-eleven-forces-marked-c2/README.md OK
+ai-generated/research/dirk14-width-nineteen-nonc2-joint-quartic-silent/README.md OK
+ai-generated/research/dirk14-width-nineteen-nonc2-fifth-head-closure/README.md OK

@@ -1,0 +1,6 @@
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-GRADE-SIX.md OK
+ai-generated/research/dirk13-real-seventeen-quadratic-adjoint-flag/README.md OK
+ai-generated/research/dirk14-width-nineteen-original-rank-ingress/README.md OK
+ai-generated/research/dirk14-width-nineteen-nonfull-quadratic-adjoint/README.md OK
+ai-generated/research/dirk14-width-nineteen-nonc2-joint-quartic-silent/README.md OK
+../dirk14-width-nineteen-nonfull-terminal-one-exclusion/SHA256SUMS OK

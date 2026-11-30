@@ -1,0 +1,12 @@
+0.14 Actual linear-pole z ingress, exact donor rank 11; pole 5188021/16510000
+0.75 Two actual corrections: ν(C−e)A=0 full, νC(C−e)A|V7=0, literal late .57 tap 1.
+0.8 Oriented four disjoint real moving clocks: (0.08488814245948877, 0.08488814245948877) (0.26557615734860085, 0.26557615734860085) (0.7344245091270135, 0.7344245091270135) (0.9151119277825467, 0.9151119277825467)
+9.87 Strict real late echo actual V10 identity on all 1205 shapes; independent late V8 quotient support.
+9.87 p7,b8 and flat budgets [85, 200, 912, 1653] genuine late V8 difference (((), (), (), (), (), ()),)
+0.1 Actual linear-pole z ingress, exact donor rank 11; pole 5188021/16510000
+0.69 Two actual corrections: ν(C−e)A=0 full, νC(C−e)A|V7=0, literal late .57 tap 1.
+Literal raw SHA-256 ef21540d01cd76fabd7402924beae11b1b2b9b9c8802f7ab03e6df48d8ed7748 67995
+Independent literal counts echoV10,p7,b8,p-flat11,b-flat12: 1205 85 200 912 1653 ; actual V8 rank with and without late column: 16
+First actual same-clock grade-eight difference (((), (), (), (), (), ()),) 2.5210083708684747e-05 ; p8 failure -0.001086245504205122
+Echo V11 failure: (((), (), (), (), (), (), (), (), (), ()), -3.161488176053562e-05)
+Literal raw SHA-256 ef21540d01cd76fabd7402924beae11b1b2b9b9c8802f7ab03e6df48d8ed7748

@@ -1,0 +1,22 @@
+dirk14-m5-two-two-nonzero-pool-support-and-residues 8
+dirk14-m5-nonzero-pool-high-head-fixed-clean-exclusion 8
+dirk14-m5-nonzero-pool-high-head-distinct-entry-exclusion 8
+dirk14-m4-invariant-fourth-five-head 5
+dirk14-m5-zero-pool-invariant-fixed-prefix-exclusion 8
+Verified 5 direct mathematical endpoint manifests and all entries.
+1237: all 30 ordered pairs; full products (all-regular integral, exceptional pivot, constant remainder) (1003, 1162, 1129).
+1361: all 30 ordered pairs; full products (all-regular integral, exceptional pivot, constant remainder) (132, 850, 936).
+202751: all 30 ordered pairs; full products (all-regular integral, exceptional pivot, constant remainder) (157414, 33017, 198546).
+202987: all 30 ordered pairs; full products (all-regular integral, exceptional pivot, constant remainder) (8689, 47484, 63013).
+Integer lifted synthetic division/direct modular long division and exact rational moments checked.
+dirk14-m5-two-two-nonzero-pool-support-and-residues 8
+dirk14-m5-nonzero-pool-high-head-fixed-clean-exclusion 8
+dirk14-m5-nonzero-pool-high-head-distinct-entry-exclusion 8
+dirk14-m4-invariant-fourth-five-head 5
+dirk14-m5-zero-pool-invariant-fixed-prefix-exclusion 8
+Verified 5 direct mathematical endpoint manifests and all entries.
+1237: all 30 ordered pairs; full products (all-regular integral, exceptional pivot, constant remainder) (1003, 1162, 1129).
+1361: all 30 ordered pairs; full products (all-regular integral, exceptional pivot, constant remainder) (132, 850, 936).
+202751: all 30 ordered pairs; full products (all-regular integral, exceptional pivot, constant remainder) (157414, 33017, 198546).
+202987: all 30 ordered pairs; full products (all-regular integral, exceptional pivot, constant remainder) (8689, 47484, 63013).
+Integer lifted synthetic division/direct modular long division and exact rational moments agree with FLINT.

@@ -1,0 +1,8 @@
+$ python3 -B gates.py
+Fixed 9-head actual/augmented ranks 6/6, 7/9, 8/12; five rough units and true e slope.
+Actual V6 witnesses f3,f4,f5 via rational rooted combination and raw tap replays.
+Exact prefix f3 residual rank 3/4
+Exact prefix f4 residual rank 2/3
+Exact prefix f5 residual rank 1/2
+Ordered rational gate residuals (decimal portraits): +3.84773342e-01 +4.45135003e-03 +1.30726191e-01 -2.67769668e-01 -4.47692129e-06 +1.12832072e-05 -1.42783847e-05 -3.45041397e-04 +1.11684261e-06
+Exact nine-gate rational-vector SHA-256: 6dc4960f35cf7d5e4afd9ca6c86e2f47377ab2d3a22292c2907674a0860c5fda

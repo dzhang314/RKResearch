@@ -1,0 +1,149 @@
+fixed-leading and simultaneous drop fixtures passed
+actual sixth raw remainder after four true cuts: (-1, -1, -1, -1, -1) 0
+actual noncubic source original/paid (2, 27, 2, 18, 0) [('s-y', 2)] (2, 27, 2, 16, 0) 3825
+actual noncubic source original/paid (0, 32, 2, 26, 4) [('s-y', 3), ('ds', 1)] (0, 28, 2, 21, 4) 8139
+actual noncubic source original/paid (0, 20, 1, 12, 2) [('s-y', 1), ('ds', 1)] (0, 16, 1, 9, 2) 936
+actual noncubic source original/paid (0, 28, 2, 21, 0) [] (0, 28, 2, 21, 0) 1758
+actual noncubic source original/paid (2, 28, 2, 21, 0) [] (2, 28, 2, 21, 0) 5085
+original guarded derivative-free ν resultants 0 1 (2, 61, 0, 34, 0) [('hF', 4), ('ds', 5), ('Et', 1), ('s-t', 1), ('y-t', 1)]
+original guarded derivative-free ν resultants 0 2 (2, 61, 0, 34, 0) [('hF', 4), ('ds', 5), ('Ec', 1), ('s-c', 1), ('y-c', 1)]
+original guarded derivative-free ν resultants 1 2 (2, 60, 0, 37, 0) [('Hs', 1), ('hF', 5), ('ds', 5)]
+raw noncubic mass vector degree pattern [(2, 35, 0, 20, 0), (2, 36, 0, 20, 0), (2, 37, 0, 20, 0), (2, 31, 0, 14, 0), (2, 30, 0, 15, 0)]
+true noncubic global projective mass removal U 2
+source noncubic true signed parents (2, 80, 0, 44, 0) [('U', 8), ('hF', 2), ('ds', 2)] (2, 56, 0, 28, 0) 4941
+source noncubic true signed parents (2, 80, 0, 44, 0) [('U', 8), ('hF', 2), ('ds', 3), ('Ec', 1), ('s-c', 1), ('y-c', 1)] (2, 48, 0, 24, 0) 3591
+source noncubic true signed parents (2, 80, 0, 44, 0) [('U', 8), ('hF', 2), ('ds', 3), ('Et', 1), ('s-t', 1), ('y-t', 1)] (2, 48, 0, 24, 0) 3591
+source noncubic true signed parents (2, 154, 0, 86, 0) [('U', 8), ('hF', 4), ('ds', 4)] (2, 114, 0, 54, 0) 18747
+determinant exact ℓ1 cubic-ring bound bits; t cap; transform length mass0/mass1 9329 2688 4096
+certified CRT coverage mass0/mass1 321 9341 bound 9329
+complete uniquely determined exact original t degree, primitive coefficient bits mass0/mass1 [2681, 2681, 2681] 7037
+determinant exact ℓ1 cubic-ring bound bits; t cap; transform length mass1/shape0 10925 3096 4096
+certified CRT coverage mass1/shape0 376 10947 bound 10925
+complete uniquely determined exact original t degree, primitive coefficient bits mass1/shape0 [3084, 3084, 3084] 8138
+exact rational norm and common degrees 8043 9252 3807
+complete irreducible height strata [(4, 12), (4, 66), (6, 14), (8, 12), (12, 9), (12, 48), (30, 3), (30, 6), (39, 3), (46, 3), (66, 1), (81, 1), (108, 1), (198, 1), (414, 1), (414, 1), (825, 1)]
+recentered actual shape grade and original removed units 2 [('hF', 2), ('ds', 2)] (2, 23, 2, 10, 0) 2151
+recentered actual shape grade and original removed units 2 [('hF', 2), ('ds', 2), ('C0', 1)] (0, 20, 2, 12, 0) 741
+recentered actual shape grade and original removed units 2 [('hF', 2), ('ds', 2), ('C0', 1)] (2, 20, 2, 12, 0) 2106
+recentered actual shape grade and original removed units 6 [('hF', 6), ('ds', 6), ('C0', 2)] (2, 64, 6, 36, 0) 45066
+original s-field true base cut and removed factors (4, 12) 1 [(26, [1, 1]), (22, [1, 1])]
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (4, 12, 634) 977 242 591 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (4, 12, 634) 977 242 613 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (4, 12, 634) 977 242 754 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (4, 12, 634) 2711 24 1297 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (4, 12, 634) 2711 24 1713 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (4, 12, 634) 2711 24 2416 0 []
+original s-field true base cut and removed factors (4, 66) 0 [(24, []), (21, [])]
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (4, 66, 461) 977 831 591 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (4, 66, 461) 977 831 613 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (4, 66, 461) 977 831 754 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (4, 66, 461) 2711 1509 1297 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (4, 66, 461) 2711 1509 1713 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (4, 66, 461) 2711 1509 2416 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (6, 14, 677) 977 381 591 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (6, 14, 677) 977 381 613 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (6, 14, 677) 977 381 754 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (6, 14, 677) 2711 474 1297 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (6, 14, 677) 2711 474 1713 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (6, 14, 677) 2711 474 2416 0 []
+original s-field true base cut and removed factors (8, 12) 1 [(26, [1, 1]), (22, [1, 1])]
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (8, 12, 277) 977 340 591 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (8, 12, 277) 977 340 613 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (8, 12, 277) 977 340 754 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (8, 12, 277) 2711 1844 1297 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (8, 12, 277) 2711 1844 1713 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (8, 12, 277) 2711 1844 2416 0 []
+original s-field true base cut and removed factors (12, 9) 1 [(26, [1, 1]), (23, [1])]
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (12, 9, 341) 977 152 591 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (12, 9, 341) 977 152 613 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (12, 9, 341) 977 152 754 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (12, 9, 341) 5023 1131 2598 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (12, 9, 341) 5023 1131 3020 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (12, 9, 341) 5023 1131 4432 0 []
+original s-field true base cut and removed factors (12, 48) 1 [(24, [1, 1, 1, 1]), (20, [1, 1, 1, 1]), (44, [1, 1, 1, 1, 1, 1, 1, 1, 1, 1])]
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (12, 48, 846) 977 110 591 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (12, 48, 846) 977 110 613 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (12, 48, 846) 977 110 754 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (12, 48, 846) 2711 476 1297 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (12, 48, 846) 2711 476 1713 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (12, 48, 846) 2711 476 2416 0 []
+original true quadratic-leading compensation grades 30 [(1, 1), (1, 1), (1, 1), (4, 2)]
+original s-field true base cut and removed factors (30, 3) 1 [(27, [1]), (23, [1])]
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (30, 3, 449) 977 497 591 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (30, 3, 449) 977 497 613 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (30, 3, 449) 977 497 754 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (30, 3, 449) 2711 15 1297 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (30, 3, 449) 2711 15 1713 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (30, 3, 449) 2711 15 2416 0 []
+original s-field true base cut and removed factors (30, 6) 2 [(26, [1, 1]), (23, [1])]
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (30, 6, 302) 977 94 591 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (30, 6, 302) 977 94 613 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (30, 6, 302) 977 94 754 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (30, 6, 302) 2711 2625 1297 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (30, 6, 302) 2711 2625 1713 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (30, 6, 302) 2711 2625 2416 0 []
+original s-field true base cut and removed factors (39, 3) 1 [(27, [1]), (23, [1])]
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (39, 3, 673) 977 713 591 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (39, 3, 673) 977 713 613 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (39, 3, 673) 977 713 754 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (39, 3, 673) 2711 2256 1297 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (39, 3, 673) 2711 2256 1713 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (39, 3, 673) 2711 2256 2416 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (46, 3, 558) 977 598 591 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (46, 3, 558) 977 598 613 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (46, 3, 558) 977 598 754 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (46, 3, 558) 2711 544 1297 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (46, 3, 558) 2711 544 1713 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (46, 3, 558) 2711 544 2416 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (66, 1, 209) 977 372 591 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (66, 1, 209) 977 372 613 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (66, 1, 209) 977 372 754 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (66, 1, 209) 2711 1105 1297 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (66, 1, 209) 2711 1105 1713 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (66, 1, 209) 2711 1105 2416 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (81, 1, 109) 977 325 591 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (81, 1, 109) 977 325 613 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (81, 1, 109) 977 325 754 1 [(320, 1, [2, 2, 2, 6])]
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (81, 1, 109) 5023 455 2598 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (81, 1, 109) 5023 455 3020 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (81, 1, 109) 5023 455 4432 1 [(443, 1, [2, 2, 2, 6])]
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (108, 1, 406) 977 369 591 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (108, 1, 406) 977 369 613 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (108, 1, 406) 977 369 754 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (108, 1, 406) 5023 2670 2598 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (108, 1, 406) 5023 2670 3020 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (108, 1, 406) 5023 2670 4432 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (198, 1, 914) 977 156 591 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (198, 1, 914) 977 156 613 1 [(960, 1, [2, 2, 2, 6])]
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (198, 1, 914) 977 156 754 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (198, 1, 914) 2711 36 1297 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (198, 1, 914) 2711 36 1713 1 [(2252, 1, [2, 2, 2, 6])]
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (198, 1, 914) 2711 36 2416 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (414, 1, 32) 2711 255 1297 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (414, 1, 32) 2711 255 1713 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (414, 1, 32) 2711 255 2416 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (414, 1, 32) 5023 743 2598 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (414, 1, 32) 5023 743 3020 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (414, 1, 32) 5023 743 4432 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (414, 1, 595) 977 419 591 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (414, 1, 595) 977 419 613 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (414, 1, 595) 977 419 754 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (414, 1, 595) 2711 336 1297 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (414, 1, 595) 2711 336 1713 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (414, 1, 595) 2711 336 2416 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (825, 1, 567) 977 301 591 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (825, 1, 567) 977 301 613 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (825, 1, 567) 977 301 754 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (825, 1, 567) 2711 313 1297 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (825, 1, 567) 2711 313 1713 0 []
+original irreducible, selected t and cubic place, compensated s, actual remaining ratio tests (825, 1, 567) 2711 313 2416 0 []
+source-bound CRT determinant/derivative receipt 977 place977Suffix0 trueNoncubicEntire 16 4a9c0b8068731f0212405c95cc08e8dd5afca060aab0bd8144b6c6c59c754926
+source-bound CRT determinant/derivative receipt 977 place977Suffix1 trueNoncubicEntire 16 88719c011282279f39230b203b0b887fdc87459d42778710d09eb1bc0e8d5f4e
+source-bound CRT determinant/derivative receipt 977 place977Suffix2 trueNoncubicEntire 16 02f3433d621e39490cc9ecb977857a3e39ae0fc0b52af5b9a596e91ee0fd1622
+source-bound CRT determinant/derivative receipt 2711 place2711Suffix0 trueNoncubicEntire 14 ea6b395468c6264ca1e2ce90c19c5994febda2d89fb7bd424f15238244ae1101
+source-bound CRT determinant/derivative receipt 2711 place2711Suffix1 trueNoncubicEntire 14 23c03af856ec99ce938cb0601f3b04a56c1854ae609f72897266748ad5ffa6c8
+source-bound CRT determinant/derivative receipt 2711 place2711Suffix2 trueNoncubicEntire 14 bdc10fd7e078062ec1adf02fede593fe9839a3bbb96408d307638eb9de6d6015
+source-bound CRT determinant/derivative receipt 5023 place5023Suffix0 trueNoncubicEntire 4 84a2527a8087dd52e27f650e40e70b2400f9adee356d2f36dd9cc1c4a424b02b
+source-bound CRT determinant/derivative receipt 5023 place5023Suffix1 trueNoncubicEntire 4 8ebffab8368cbaa799e82dc7fe49fef8a0a1880628f5dcf182c669c725df7b52
+source-bound CRT determinant/derivative receipt 5023 place5023Suffix2 trueNoncubicEntire 4 869c3c3fe3f34d9e6e4ab6ecb50ae3213f14f8e6bee3ba531477d9f471fb7089
+all 17 original irreducibles excluded at two places; no coprimality or original endpoint weight equality

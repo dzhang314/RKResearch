@@ -1,0 +1,19 @@
+# Fresh independent exact replay of the two shifted primitive contacts
+dirk14-m5-nonzero-pool-high-head-fixed-clean-exclusion 8
+dirk14-m5-two-two-nonzero-pool-support-and-residues 8
+dirk14-m5-two-two-zero-pool-escaping-disjoint-exclusion 8
+Verified 3 direct mathematical endpoint manifests and all entries.
+1237: primitive products 209, 366; H8 product 1205 (30 ordered pairs).
+1361: primitive products 1045, 295; H8 product 1192 (30 ordered pairs).
+202751: primitive products 28437, 155223; H8 product 69227 (30 ordered pairs).
+202987: primitive products 137018, 56164; H8 product 195793 (30 ordered pairs).
+Integer lifted synthetic/Horner agrees with modular coefficient evaluation.
+dirk14-m5-nonzero-pool-high-head-fixed-clean-exclusion 8
+dirk14-m5-two-two-nonzero-pool-support-and-residues 8
+dirk14-m5-two-two-zero-pool-escaping-disjoint-exclusion 8
+Verified 3 direct mathematical endpoint manifests and all entries.
+1237: primitive products 209, 366; H8 product 1205 (30 ordered pairs).
+1361: primitive products 1045, 295; H8 product 1192 (30 ordered pairs).
+202751: primitive products 28437, 155223; H8 product 69227 (30 ordered pairs).
+202987: primitive products 137018, 56164; H8 product 195793 (30 ordered pairs).
+Integer lifted synthetic/Horner agrees with modular coefficient evaluation and FLINT.

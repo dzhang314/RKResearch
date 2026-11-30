@@ -1,0 +1,53 @@
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+generic rank-loss true Q,FC,FL; h5,shape coefficient grades (Y,s,t) [(2, 2, 4), (3, 7, 3), (3, 7, 4), (4, 3, 0), (0, 5, 3), (0, 5, 4)]
+actual four-predecessor regular head and honest cubic, graph boundaries [(0, 2, 2, 4), (4, 3, 5, 6), (2, 3, 5, 6), (4, 9, 15, 16), (0, 0, 3, 0), (0, 0, 2, 4)]
+global Q identically zero finite fourth profile without graph premise [32, 24, 16] 0 []
+original physical gamma-gap sections, both genuine norm factors multiplied back 0 [(29, 60), (22, 54)]
+original physical gamma-gap sections, both genuine norm factors multiplied back 1 [(29, 60), (22, 52)]
+original physical gamma-gap sections, both genuine norm factors multiplied back 2 [(29, 60), (22, 54)]
+original physical gamma-gap sections, both genuine norm factors multiplied back 3 [(29, 60), (22, 54)]
+original physical gamma-gap sections, both genuine norm factors multiplied back 4 [(29, 60), (22, 54)]
+original physical gamma-gap sections, both genuine norm factors multiplied back 5 [(29, 60), (22, 54)]
+original physical gamma-gap sections, both genuine norm factors multiplied back 6 [(29, 60), (22, 54)]
+original physical gamma-gap sections, both genuine norm factors multiplied back 7 [(29, 60), (22, 54)]
+original physical gamma-gap sections, both genuine norm factors multiplied back 8 [(29, 60), (22, 54)]
+original physical gamma-gap sections, both genuine norm factors multiplied back 9 [(29, 60), (22, 54)]
+modular whole Q and regular open-chart residual norm terminal (9, 15, 16) (0, 29, 60) ['c', 'c', 'c', 'g', 'g']
+modular whole Q and regular open-chart residual norm penultimate (9, 15, 16) (0, 29, 60) ['c', 'c', 'c', 'g', 'g']
+modular whole Q and regular open-chart residual norm amplitude (6, 10, 15) (0, 22, 54) ['c', 'c']
+raw modular terminal quartic 3435
+raw modular terminal amplitudes 2850
+raw modular terminal shift-amplitudes 2850
+joint original-parameter residue terminal census before saturation 368 [(4, 6), (36, 2), (50, 4), (72, 1)]
+opposite actual projection full signed bound,specialized degree 3480 3432
+opposite actual projection full signed bound,specialized degree 2886 2862
+opposite actual projection full signed bound,specialized degree 2886 2862
+opposite triple residual including multiplicities 364 [(2, 10), (2, 16), (3, 24), (42, 4), (72, 1)]
+degree of reduced homogeneous gcd = finite + infinity; complete cap 998244353 fourth 364 24 388 quotient-linear-combination 0
+degree of reduced homogeneous gcd = finite + infinity; complete cap 998244353 terminal 368 36 404 quotient-linear-combination 0
+modular whole Q and regular open-chart residual norm terminal (9, 15, 16) (0, 29, 60) ['c', 'c', 'c', 'g', 'g']
+modular whole Q and regular open-chart residual norm penultimate (9, 15, 16) (0, 29, 60) ['c', 'c', 'c', 'g', 'g']
+modular whole Q and regular open-chart residual norm amplitude (6, 10, 15) (0, 22, 54) ['c', 'c']
+raw modular terminal quartic 3435
+raw modular terminal amplitudes 2850
+raw modular terminal shift-amplitudes 2850
+joint original-parameter residue terminal census before saturation 368 [(4, 6), (36, 2), (50, 4), (72, 1)]
+opposite actual projection full signed bound,specialized degree 3480 3432
+opposite actual projection full signed bound,specialized degree 2886 2862
+opposite actual projection full signed bound,specialized degree 2886 2862
+opposite triple residual including multiplicities 364 [(2, 10), (2, 16), (3, 24), (42, 4), (72, 1)]
+degree of reduced homogeneous gcd = finite + infinity; complete cap 469762049 fourth 364 24 388 quotient-linear-combination 0
+degree of reduced homogeneous gcd = finite + infinity; complete cap 469762049 terminal 368 36 404 quotient-linear-combination 0
+original simultaneous all-fifth Q root gcd at fixed fourth 2 1 0 1
+true fixed fourth/ordinary W(t) raw terminal degree 2 1 40
+fixed fourth middle actual terminal residual 2 1 [('fL', 4)] 36
+original simultaneous all-fifth Q root gcd at fixed fourth 4 1 0 1
+true fixed fourth/ordinary W(t) raw terminal degree 4 1 40
+fixed fourth middle actual terminal residual 4 1 [('fL', 4)] 36
+actual original exceptional fourth, full fourth/terminal, independent genuine gap norms 65537 2 [156, 117] [32271, 19172]
+actual original exceptional fourth, full fourth/terminal, independent genuine gap norms 65537 4 [156, 117] [48189, 25659]
+actual original exceptional fourth, full fourth/terminal, independent genuine gap norms 65521 2 [156, 117] [32056, 5331]
+actual original exceptional fourth, full fourth/terminal, independent genuine gap norms 65521 4 [156, 117] [27179, 18876]
+actual original exceptional fourth, full fourth/terminal, independent genuine gap norms 12289 2 [156, 117] [5500, 2929]
+actual original exceptional fourth, full fourth/terminal, independent genuine gap norms 12289 4 [156, 117] [7506, 6558]
+two full univariate quotient unit receipts and downstream cardinal-arithmetic gate 661609

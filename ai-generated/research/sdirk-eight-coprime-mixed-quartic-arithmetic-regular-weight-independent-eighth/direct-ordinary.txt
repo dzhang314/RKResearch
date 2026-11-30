@@ -1,0 +1,7 @@
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+generic rank-loss true Q,FC,FL; h5,shape coefficient grades (Y,s,t) [(2, 2, 4), (3, 7, 3), (3, 7, 4), (4, 3, 0), (0, 5, 3), (0, 5, 4)]
+actual four-predecessor regular head and honest cubic, graph boundaries [(0, 2, 2, 4), (4, 3, 5, 6), (2, 3, 5, 6), (4, 9, 15, 16), (0, 0, 3, 0), (0, 0, 2, 4)]
+actual reconstructed fifth taps, four ordinary pegs, true terminal/penultimate and all actual split-gap amplitudes 1129 406 49 3
+actual reconstructed fifth taps, four ordinary pegs, true terminal/penultimate and all actual split-gap amplitudes 1129 723 49 3
+actual reconstructed fifth taps, four ordinary pegs, true terminal/penultimate and all actual split-gap amplitudes 65521 362 49 1
+actual reconstructed fifth taps, four ordinary pegs, true terminal/penultimate and all actual split-gap amplitudes 65521 65159 49 1

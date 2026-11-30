@@ -1,0 +1,37 @@
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+generic rank-loss true Q,FC,FL; h5,shape coefficient grades (Y,s,t) [(2, 2, 4), (3, 7, 3), (3, 7, 4), (4, 3, 0), (0, 5, 3), (0, 5, 4)]
+actual four-predecessor regular head and honest cubic, graph boundaries [(0, 2, 2, 4), (4, 3, 5, 6), (2, 3, 5, 6), (4, 9, 15, 16), (0, 0, 3, 0), (0, 0, 2, 4)]
+original physical gamma-gap sections, both genuine norm factors multiplied back 0 [(29, 60), (22, 54)]
+original physical gamma-gap sections, both genuine norm factors multiplied back 1 [(29, 60), (22, 52)]
+original physical gamma-gap sections, both genuine norm factors multiplied back 2 [(29, 60), (22, 54)]
+original physical gamma-gap sections, both genuine norm factors multiplied back 3 [(29, 60), (22, 54)]
+original physical gamma-gap sections, both genuine norm factors multiplied back 4 [(29, 60), (22, 54)]
+original physical gamma-gap sections, both genuine norm factors multiplied back 5 [(29, 60), (22, 54)]
+original physical gamma-gap sections, both genuine norm factors multiplied back 6 [(29, 60), (22, 54)]
+original physical gamma-gap sections, both genuine norm factors multiplied back 7 [(29, 60), (22, 54)]
+original physical gamma-gap sections, both genuine norm factors multiplied back 8 [(29, 60), (22, 54)]
+original physical gamma-gap sections, both genuine norm factors multiplied back 9 [(29, 60), (22, 54)]
+actual absolute field, m^7 truncated local dimension on full (s,t=infinity) fiber 0 1 12 28 10
+actual absolute field, m^7 truncated local dimension on full (s,t=infinity) fiber 0 2 12 28 13
+actual absolute field, m^7 truncated local dimension on full (s,t=infinity) fiber 1 2 12 28 13
+exact field gcd, all source inputs divided + full-leading upper fixed original-1 4 3
+fixed fourth or infinity common distinct heights and proved joint orders 1 4 4 (2, 2, 2)
+true quadratic at fixed finite double-contact heights, degrees and monic gcds -1 0 0
+actual remaining affine fifth on every fourth/height, fixed-class gcd W(t) 0
+actual remaining affine fifth on every fourth/height, fixed-class gcd fC 0
+actual remaining affine fifth on every fourth/height, fixed-class gcd fL 0
+actual remaining affine fifth on every fourth/height, fixed-class gcd hN 0
+exact field gcd, all source inputs divided + full-leading upper fixed original-2 12 7
+fixed fourth or infinity common distinct heights and proved joint orders 2 6 12 (2, 2, 1)
+exact field gcd, all source inputs divided + full-leading upper fixed original-3 4 3
+fixed fourth or infinity common distinct heights and proved joint orders 3 2 4 (3, 3, 2)
+both original monic-fifth remainders of q^9 W and q^3 fL divide by the genuine graph, coefficients multiplied back [[(4, 0, 24, 48), (4, 0, 24, 48)], [(0, 0, 6, 12), (0, 0, 6, 12)]]
+rank and graph residual candidate factors, before any local lift or charge [[(1, 1), (1, 1), (1, 1), (1, 1), (1, 2), (1, 8), (1, 8), (1, 12), (2, 1), (2, 1), (2, 4), (2, 12), (3, 1), (4, 1), (19, 2), (21, 2), (31, 2), (38, 1), (62, 1), (95, 1)], [(1, 1), (1, 4), (1, 4), (1, 4), (1, 4), (1, 4), (19, 1), (21, 1), (31, 1)]]
+original Q,Fc and Fl or graph; transverse Hensel orbits by distinct projected fourth 998244353 116195171 rank [(266187944, 1), (727552820, 3), (702980007, 38)]
+original Q,Fc and Fl or graph; transverse Hensel orbits by distinct projected fourth 998244353 116195171 graph [(549399340, 1), (171826613, 19), (57964657, 21), (413673141, 31)]
+every original fixed, rank and graph fourth projection, certified pairwise disjoint and squarefree 998244353 [2, 2, 3, 42, 72]
+rank and graph residual candidate factors, before any local lift or charge [[(1, 1), (1, 1), (1, 2), (1, 4), (1, 4), (2, 1), (2, 1), (2, 8), (3, 2), (3, 12), (4, 1), (5, 1), (5, 1), (9, 1), (13, 2), (19, 2), (21, 1), (36, 2), (160, 1)], [(1, 1), (1, 4), (1, 4), (1, 4), (2, 4), (3, 1), (13, 1), (19, 1), (36, 1)]]
+original Q,Fc and Fl or graph; transverse Hensel orbits by distinct projected fourth 65537 4080 rank [(61134, 1), (38573, 2), (15206, 4), (1743, 5), (64952, 9), (47499, 21)]
+original Q,Fc and Fl or graph; transverse Hensel orbits by distinct projected fourth 65537 4080 graph [(19879, 1), (33068, 3), (10496, 13), (28278, 19), (49807, 36)]
+every original fixed, rank and graph fourth projection, certified pairwise disjoint and squarefree 65537 [2, 2, 3, 42, 72]
+all true source-level transverse/contact profiles and local dimensions. Entire original homogeneous common degree is spent: 388 ; compact public gate bytes 15133

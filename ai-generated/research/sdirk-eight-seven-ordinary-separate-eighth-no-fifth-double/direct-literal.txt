@@ -1,0 +1,44 @@
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+original physical quintet; paid (s-A)(s-B)U twice and (s-A)(s-B)(y-A)(y-B)(y-s) once star 9 quadratic parents (4, 2) (10, 1) (19, 4) (13, 4)
+actual ninth/last singleton amplitude; fifth double; F,G,T,S paid E·U,E·U,U²,E² star
+all literal fifth-double parents from direct stage taps, exact quadrature and the three by four null minors star 65521 181 34073
+original integral height alternate cap/full/paid 143 127 115 physical exponents U,h 12 0 norm bound bits 432 modulus bits 451 full split primes 15 1073741839 1073745577 ee3c57997a8cb8bc78f34f45af5ae6e777598662a30c1a0af6d787eaecd57a1b
+signed original coefficient and exact paid projection digest alternate 61d27df189da14c55739dd061d9414385ef2b8125d9a94d915b2130e6edc0317
+terminal singleton pair and independent calibrated companion alternate 65521 181 34073 unit-leading paid θ degree 115 two component grades 133 145 combined 145
+new numerical Sylvesters for primary and both companion terms, 3 height holdouts each alternate 65521 181 34073 115 145
+original integral height cubic cap/full/paid 255 239 163 physical exponents U,h 12 16 norm bound bits 746 modulus bits 751 full split primes 25 1073741839 1073747791 433bf98fec9a4a417f797594c9ba1326efadd166328adb7b52384144c164c092
+signed original coefficient and exact paid projection digest cubic 834eb3b0cfd319745f8b1c357e0602b8ddd40033abd8e5f3809d9b1035223d2e
+terminal singleton pair and independent calibrated companion cubic 65521 181 34073 unit-leading paid θ degree 163 two component grades 265 297 combined 297
+new numerical Sylvesters for primary and both companion terms, 3 height holdouts each cubic 65521 181 34073 163 297
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+original physical quintet; paid (s-A)(s-B)U twice and (s-A)(s-B)(y-A)(y-B)(y-s) once arithmetic 9 quadratic parents (4, 2) (10, 1) (19, 4) (13, 4)
+actual ninth/last singleton amplitude; fifth double; F,G,T,S paid E·U,E·U,U²,E² arithmetic
+all literal fifth-double parents from direct stage taps, exact quadrature and the three by four null minors arithmetic 65521 181 34073
+original integral height arithmetic cap/full/paid 796 760 736 physical exponents U,h 24 0 norm bound bits 3112 modulus bits 3121 full split primes 104 1073741839 1073769839 bf445bde0c8e9ba9c617edd2b9841fdacfde3736f16cc32c17af15ed28eb4e16
+signed original coefficient and exact paid projection digest arithmetic 875b9a89b9a133c2a5e6ef03822d0812c6c9421f3c0aa8ecb8b54bc1a4f5e3ea
+terminal singleton pair and independent calibrated companion arithmetic 65521 181 34073 unit-leading paid θ degree 736 two component grades 820 912 combined 912
+new numerical Sylvesters for primary and both companion terms, 3 height holdouts each arithmetic 65521 181 34073 736 912
+all literal fifth-double parents from direct stage taps, exact quadrature and the three by four null minors star 65521 65340 34073
+terminal singleton pair and independent calibrated companion alternate 65521 65340 34073 unit-leading paid θ degree 115 two component grades 133 145 combined 145
+new numerical Sylvesters for primary and both companion terms, 3 height holdouts each alternate 65521 65340 34073 115 145
+terminal singleton pair and independent calibrated companion cubic 65521 65340 34073 unit-leading paid θ degree 163 two component grades 265 297 combined 297
+new numerical Sylvesters for primary and both companion terms, 3 height holdouts each cubic 65521 65340 34073 163 297
+all literal fifth-double parents from direct stage taps, exact quadrature and the three by four null minors arithmetic 65521 65340 34073
+terminal singleton pair and independent calibrated companion arithmetic 65521 65340 34073 unit-leading paid θ degree 736 two component grades 820 912 combined 912
+new numerical Sylvesters for primary and both companion terms, 3 height holdouts each arithmetic 65521 65340 34073 736 912
+all literal fifth-double parents from direct stage taps, exact quadrature and the three by four null minors star 65519 4860 16708
+terminal singleton pair and independent calibrated companion alternate 65519 4860 16708 unit-leading paid θ degree 115 two component grades 133 145 combined 145
+new numerical Sylvesters for primary and both companion terms, 3 height holdouts each alternate 65519 4860 16708 115 145
+terminal singleton pair and independent calibrated companion cubic 65519 4860 16708 unit-leading paid θ degree 163 two component grades 265 297 combined 297
+new numerical Sylvesters for primary and both companion terms, 3 height holdouts each cubic 65519 4860 16708 163 297
+all literal fifth-double parents from direct stage taps, exact quadrature and the three by four null minors arithmetic 65519 4860 16708
+terminal singleton pair and independent calibrated companion arithmetic 65519 4860 16708 unit-leading paid θ degree 736 two component grades 820 912 combined 912
+new numerical Sylvesters for primary and both companion terms, 3 height holdouts each arithmetic 65519 4860 16708 736 912
+all literal fifth-double parents from direct stage taps, exact quadrature and the three by four null minors star 65519 60659 16708
+terminal singleton pair and independent calibrated companion alternate 65519 60659 16708 unit-leading paid θ degree 115 two component grades 133 145 combined 145
+new numerical Sylvesters for primary and both companion terms, 3 height holdouts each alternate 65519 60659 16708 115 145
+terminal singleton pair and independent calibrated companion cubic 65519 60659 16708 unit-leading paid θ degree 163 two component grades 265 297 combined 297
+new numerical Sylvesters for primary and both companion terms, 3 height holdouts each cubic 65519 60659 16708 163 297
+all literal fifth-double parents from direct stage taps, exact quadrature and the three by four null minors arithmetic 65519 60659 16708
+terminal singleton pair and independent calibrated companion arithmetic 65519 60659 16708 unit-leading paid θ degree 736 two component grades 820 912 combined 912
+new numerical Sylvesters for primary and both companion terms, 3 height holdouts each arithmetic 65519 60659 16708 736 912

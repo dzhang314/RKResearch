@@ -1,0 +1,24 @@
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+original physical quintet; paid (s-A)(s-B)U twice and (s-A)(s-B)(y-A)(y-B)(y-s) once star 9 quadratic parents (4, 2) (10, 1) (19, 4) (13, 4)
+actual ninth/last singleton amplitude; fifth double; F,G,T,S paid E·U,E·U,U²,E² star
+original integral height alternate cap/full/paid 143 127 115 physical exponents U,h 12 0 norm bound bits 432 modulus bits 451 full split primes 15 1073741839 1073745577 ee3c57997a8cb8bc78f34f45af5ae6e777598662a30c1a0af6d787eaecd57a1b
+signed original coefficient and exact paid projection digest alternate 61d27df189da14c55739dd061d9414385ef2b8125d9a94d915b2130e6edc0317
+terminal singleton pair and independent calibrated companion alternate 1031 279 316 unit-leading paid θ degree 115 two component grades 133 145 combined 145
+original integral height cubic cap/full/paid 255 239 163 physical exponents U,h 12 16 norm bound bits 746 modulus bits 751 full split primes 25 1073741839 1073747791 433bf98fec9a4a417f797594c9ba1326efadd166328adb7b52384144c164c092
+signed original coefficient and exact paid projection digest cubic 834eb3b0cfd319745f8b1c357e0602b8ddd40033abd8e5f3809d9b1035223d2e
+terminal singleton pair and independent calibrated companion cubic 1031 279 316 unit-leading paid θ degree 163 two component grades 265 297 combined 297
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+original physical quintet; paid (s-A)(s-B)U twice and (s-A)(s-B)(y-A)(y-B)(y-s) once arithmetic 9 quadratic parents (4, 2) (10, 1) (19, 4) (13, 4)
+actual ninth/last singleton amplitude; fifth double; F,G,T,S paid E·U,E·U,U²,E² arithmetic
+original integral height arithmetic cap/full/paid 796 760 736 physical exponents U,h 24 0 norm bound bits 3112 modulus bits 3121 full split primes 104 1073741839 1073769839 bf445bde0c8e9ba9c617edd2b9841fdacfde3736f16cc32c17af15ed28eb4e16
+signed original coefficient and exact paid projection digest arithmetic 875b9a89b9a133c2a5e6ef03822d0812c6c9421f3c0aa8ecb8b54bc1a4f5e3ea
+terminal singleton pair and independent calibrated companion arithmetic 1031 279 316 unit-leading paid θ degree 736 two component grades 820 912 combined 912
+terminal singleton pair and independent calibrated companion alternate 5023 849 3020 unit-leading paid θ degree 115 two component grades 133 145 combined 145
+terminal singleton pair and independent calibrated companion cubic 5023 849 3020 unit-leading paid θ degree 163 two component grades 265 297 combined 297
+terminal singleton pair and independent calibrated companion arithmetic 5023 849 3020 unit-leading paid θ degree 736 two component grades 820 912 combined 912
+bounded base-2^40 Bezout alternateAt1031 36802902b647c3956c8da47c9086272fccc230cfba38d0491d204c76968f9762
+bounded base-2^40 Bezout alternateAt5023 6c6adc649e44c3f4f22b079fb40eee7817bbceebffe6207e9051edc2cddd9151
+bounded base-2^40 Bezout arithmeticAt1031 4bb189673148ff5b55565ec78d053abe35c2e2835fb34d9bfbe8389cd4b4fd00
+bounded base-2^40 Bezout arithmeticAt5023 6b376f1b52e2ce6e820fedc412209f6e9ff171aeaea243fc4f90083084a87956
+bounded base-2^40 Bezout cubicAt1031 4e2a92883bce1646f29e0935477bdc5566e036a54ff8d59316e4110bc674d142
+bounded base-2^40 Bezout cubicAt5023 b7f641bf3fdc883d5ada84a75a1d7a5e8da0cc5d335768f139aeccafe7dae2ca

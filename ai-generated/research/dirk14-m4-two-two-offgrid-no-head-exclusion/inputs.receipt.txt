@@ -1,0 +1,7 @@
+dirk14-width-nineteen-full-eleven-dispatch 8
+dirk14-m4-rank-three-two-core-low-head-residual 1
+dirk14-m4-rank-three-two-core-high-head-exclusion 5
+dirk14-m4-two-core-chronology 5
+dirk14-m4-one-one-invisible-late-head-exclusion 8
+dirk14-m4-one-one-early-heads-tail-kernel 8
+Verified 6 frozen direct packet manifests and all entries.

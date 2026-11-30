@@ -1,0 +1,5 @@
+Exact 5×5 real contraction. displacement/radius and derivative gain at most 5.112797382516298e-43 2.4588760896416804e-37
+Full actual lower/current rank: 7 11 14 and all strict quotient tap reads verified.
+Full actual lower/current rank: 8 14 16 and all strict quotient tap reads verified.
+Independent leaf-graft original census and all actual W adjoint payouts: [200, 200, 200, 85, 37, 486, 1205, 912, 1653, 1205, 7813]
+First-Beta nine, ordinary exact ten; separated p10 and b11 failures: ((((), ((), (), (), (), (), ())),), [5.80551504664456734654843178e-5 +/- 5.17e-32]) (((), ((), ((), (), (), (), (), ()))), [-5.8055150466445673465484e-5 +/- 4.14e-28])

@@ -1,0 +1,106 @@
+original fourth cubic irreducibility at simple head place star 23 14
+original fourth cubic irreducibility at simple head place arithmetic 17 3
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+MDS rank-two calibrated nodal frame; exact cubic complement star theta degree 9; leading theta degree 6
+original reverse-phase diagonal; exact degree and genuine leading-cubic divisor star star 27 leading power 2 paid 15
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness star star 20353 2922 9260 15 30 60
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness star star 20353 2922 15085 15 30 60
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness star star 20353 2922 16370 15 30 60
+original reverse-phase diagonal; exact degree and genuine leading-cubic divisor star arithmetic 36 leading power 1 paid 30
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness star arithmetic 20353 2922 9260 30 30 60
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness star arithmetic 20353 2922 15085 30 30 60
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness star arithmetic 20353 2922 16370 30 30 60
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+MDS rank-two calibrated nodal frame; exact cubic complement arithmetic theta degree 9; leading theta degree 6
+original reverse-phase diagonal; exact degree and genuine leading-cubic divisor arithmetic star 27 leading power 2 paid 15
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness arithmetic star 20353 2922 2290 15 30 60
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness arithmetic star 20353 2922 4128 15 30 60
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness arithmetic star 20353 2922 9714 15 30 60
+original reverse-phase diagonal; exact degree and genuine leading-cubic divisor arithmetic arithmetic 36 leading power 1 paid 30
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness arithmetic arithmetic 20353 2922 2290 30 30 60
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness arithmetic arithmetic 20353 2922 4128 30 30 60
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness arithmetic arithmetic 20353 2922 9714 30 30 60
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness star star 20353 17431 9260 15 30 60
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness star star 20353 17431 15085 15 30 60
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness star star 20353 17431 16370 15 30 60
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness star arithmetic 20353 17431 9260 30 30 60
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness star arithmetic 20353 17431 15085 30 30 60
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness star arithmetic 20353 17431 16370 30 30 60
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness arithmetic star 20353 17431 233 15 30 60
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness arithmetic star 20353 17431 9808 15 30 60
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness arithmetic star 20353 17431 14554 15 30 60
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness arithmetic arithmetic 20353 17431 233 30 30 60
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness arithmetic arithmetic 20353 17431 9808 30 30 60
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness arithmetic arithmetic 20353 17431 14554 30 30 60
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness star star 25873 11447 11542 15 30 60
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness star star 25873 11447 19772 15 30 60
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness star star 25873 11447 20441 15 30 60
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness star arithmetic 25873 11447 11542 30 30 60
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness star arithmetic 25873 11447 19772 30 30 60
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness star arithmetic 25873 11447 20441 30 30 60
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness arithmetic star 25873 11447 6922 15 30 60
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness arithmetic star 25873 11447 13572 15 30 60
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness arithmetic star 25873 11447 17857 15 30 60
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness arithmetic arithmetic 25873 11447 6922 30 30 60
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness arithmetic arithmetic 25873 11447 13572 30 30 60
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness arithmetic arithmetic 25873 11447 17857 30 30 60
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness star star 25873 14426 11542 15 30 60
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness star star 25873 14426 19772 15 30 60
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness star star 25873 14426 20441 15 30 60
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness star arithmetic 25873 14426 11542 30 30 60
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness star arithmetic 25873 14426 19772 30 30 60
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness star arithmetic 25873 14426 20441 30 30 60
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness arithmetic star 25873 14426 2433 15 30 60
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness arithmetic star 25873 14426 15681 15 30 60
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness arithmetic star 25873 14426 21175 15 30 60
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness arithmetic arithmetic 25873 14426 2433 30 30 60
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness arithmetic arithmetic 25873 14426 15681 30 30 60
+actual ordinary fourth + active eighth; complete monic θ/rear/fifth and nonzero true sixth witness arithmetic arithmetic 25873 14426 21175 30 30 60
+48-section bounded arithmetic receipt arithmeticArithmeticV11447S13572At25873 ac6f19dc19bb81def6ed3561fce5287a83ced9a99ffe5868045bb7097dde145f
+48-section bounded arithmetic receipt arithmeticArithmeticV11447S17857At25873 4fa4b358381bbc8f2f6dfd8e4681be10a859d641c5fbbab3a1ff7e2a65ec29e6
+48-section bounded arithmetic receipt arithmeticArithmeticV11447S6922At25873 1b1745059b28da6754cc7ce300eb1ad08b35a271e768654950fcebecb6bc9933
+48-section bounded arithmetic receipt arithmeticArithmeticV14426S15681At25873 0e3dbb9fd327816ee6ad3c16154439c58c6f8451e241b90bd294a8cad69d25e6
+48-section bounded arithmetic receipt arithmeticArithmeticV14426S21175At25873 95018c39ae787e00c0a71c63db22d0fa714e76f0b3b8bee75e1d43aa7c55f0a2
+48-section bounded arithmetic receipt arithmeticArithmeticV14426S2433At25873 cf492d15cb4cfeb98a6cfc9a6d63db0f0d5fabc72ec53cadfc3dca60e208449b
+48-section bounded arithmetic receipt arithmeticArithmeticV17431S14554At20353 ec413b116ba3b33cf163a07f99e5f78e48408a072e0665d1ebdbd0b4c031f56f
+48-section bounded arithmetic receipt arithmeticArithmeticV17431S233At20353 ddf02c26e205f9340dfffeaa140b24c723b30afb5393d751d450c297ea69a08a
+48-section bounded arithmetic receipt arithmeticArithmeticV17431S9808At20353 8f940d550317ab052ec7688e1d9259529d3254d88beabf2af006bb26bf89f9ed
+48-section bounded arithmetic receipt arithmeticArithmeticV2922S2290At20353 0e767e1665d963eaac03ec6271cf265c1f4b6805fa28fc5634f628fc7aa4c79b
+48-section bounded arithmetic receipt arithmeticArithmeticV2922S4128At20353 7677dbcfe10f4f3b5a397cd9c06850ece7226b93c8183e604c14643ae39ff932
+48-section bounded arithmetic receipt arithmeticArithmeticV2922S9714At20353 ada2f22b0a1f1d692ea49aaabcb7232c2d05915bb6168baace816e59fa6165ad
+48-section bounded arithmetic receipt arithmeticStarV11447S13572At25873 3c00369d17c1065eb7aa02203ad04bf38e49fda00339cca7109b60e6eb184cac
+48-section bounded arithmetic receipt arithmeticStarV11447S17857At25873 a72bae13fe5b5bed07d6e36b14cec4f23ed6558ab482b8550194e277154910e0
+48-section bounded arithmetic receipt arithmeticStarV11447S6922At25873 268d8260b063012c789b9bf17134a8b7ffba509e893c8ee74d74ade0648d6088
+48-section bounded arithmetic receipt arithmeticStarV14426S15681At25873 c8add5998a37fbbc5e1640b09000ed9c8dfcb371454588ddbd783f9a3ec5bc0e
+48-section bounded arithmetic receipt arithmeticStarV14426S21175At25873 3009bb908b83e570d961ea6b053eb397834df2d644f9f589272fbb45873dcc5d
+48-section bounded arithmetic receipt arithmeticStarV14426S2433At25873 4eaf3e6f2d0a60055a2b4e053befcfb1818a8ab393aeb947713b44ba8bdaa890
+48-section bounded arithmetic receipt arithmeticStarV17431S14554At20353 fa02ae2e9a8e048fd35049b0b7eeaee04ec179c2c5bcb7f8e032548962c98503
+48-section bounded arithmetic receipt arithmeticStarV17431S233At20353 53cf958f957c1aa8ef285ba58aad905cd664b6f28a7c58f1c0acb1068a9d0d1c
+48-section bounded arithmetic receipt arithmeticStarV17431S9808At20353 e3f46e6ddb3e205217b60b3ce177db0415f6dce6712ca8cb9113668b0d8d32c9
+48-section bounded arithmetic receipt arithmeticStarV2922S2290At20353 171ba433caa807514018042943c03cb1f9da62b94b410bc6383dfa933525ceea
+48-section bounded arithmetic receipt arithmeticStarV2922S4128At20353 2905f6815fb62746926143150e998de247dcba121b9fa6e596fe7854a1287cdf
+48-section bounded arithmetic receipt arithmeticStarV2922S9714At20353 08e9d3cc9b6794f90c1c5a38e4b119aa1fe8e3e317e2451484ff28d52ede31f4
+48-section bounded arithmetic receipt starArithmeticV11447S11542At25873 9846cdce041e4110856ba39442cb8887260468a3c3b2ab83251a80d08b6e60ac
+48-section bounded arithmetic receipt starArithmeticV11447S19772At25873 750d4c8bc7d7708de995a21b3a028d2b52819f0551dea299ed88ce67ba8ecd4b
+48-section bounded arithmetic receipt starArithmeticV11447S20441At25873 989f5336769894437b4cdf6326ae939d8395ca049d4d1e50d3089ef6b60dc56d
+48-section bounded arithmetic receipt starArithmeticV14426S11542At25873 9846cdce041e4110856ba39442cb8887260468a3c3b2ab83251a80d08b6e60ac
+48-section bounded arithmetic receipt starArithmeticV14426S19772At25873 750d4c8bc7d7708de995a21b3a028d2b52819f0551dea299ed88ce67ba8ecd4b
+48-section bounded arithmetic receipt starArithmeticV14426S20441At25873 989f5336769894437b4cdf6326ae939d8395ca049d4d1e50d3089ef6b60dc56d
+48-section bounded arithmetic receipt starArithmeticV17431S15085At20353 e49576ac71048cc30b6af04580c645388ce7a91a310014f355c491a560c9d9b4
+48-section bounded arithmetic receipt starArithmeticV17431S16370At20353 d5f3010b9ed5dc19ef9880ba2bde2758af345ad375836f7e54589491a13f43bd
+48-section bounded arithmetic receipt starArithmeticV17431S9260At20353 5486e4a4901ed29a2080628acbf966197971061f5979c3cdf63b7e73eed3fa8e
+48-section bounded arithmetic receipt starArithmeticV2922S15085At20353 e49576ac71048cc30b6af04580c645388ce7a91a310014f355c491a560c9d9b4
+48-section bounded arithmetic receipt starArithmeticV2922S16370At20353 d5f3010b9ed5dc19ef9880ba2bde2758af345ad375836f7e54589491a13f43bd
+48-section bounded arithmetic receipt starArithmeticV2922S9260At20353 5486e4a4901ed29a2080628acbf966197971061f5979c3cdf63b7e73eed3fa8e
+48-section bounded arithmetic receipt starStarV11447S11542At25873 5123a51f376b5a2f5aa05e9420920982daef951da2c6f6d8692fc458e26c938d
+48-section bounded arithmetic receipt starStarV11447S19772At25873 dd7c11fc6125d544feefa49eec76bc1a7f144a7f3c408360e7e6db4404e90994
+48-section bounded arithmetic receipt starStarV11447S20441At25873 f7e798ce1baac3bedc1dbd39fa9f31b31da9fd13e0b2d755c62ec6b44f149ec1
+48-section bounded arithmetic receipt starStarV14426S11542At25873 5123a51f376b5a2f5aa05e9420920982daef951da2c6f6d8692fc458e26c938d
+48-section bounded arithmetic receipt starStarV14426S19772At25873 dd7c11fc6125d544feefa49eec76bc1a7f144a7f3c408360e7e6db4404e90994
+48-section bounded arithmetic receipt starStarV14426S20441At25873 f7e798ce1baac3bedc1dbd39fa9f31b31da9fd13e0b2d755c62ec6b44f149ec1
+48-section bounded arithmetic receipt starStarV17431S15085At20353 4c6df21eb8ad5f8373545a7671de639f24b1646ed22052dc6580107df31303f2
+48-section bounded arithmetic receipt starStarV17431S16370At20353 8120511ac9cbdb4bb2084c8c3613157f05d06f6460f45293b569528ebbdc3f62
+48-section bounded arithmetic receipt starStarV17431S9260At20353 9f8243529c5c909afd60c408d3ead99a6a3ba32b0d3e6c4565f7d0375d30df27
+48-section bounded arithmetic receipt starStarV2922S15085At20353 4c6df21eb8ad5f8373545a7671de639f24b1646ed22052dc6580107df31303f2
+48-section bounded arithmetic receipt starStarV2922S16370At20353 8120511ac9cbdb4bb2084c8c3613157f05d06f6460f45293b569528ebbdc3f62
+48-section bounded arithmetic receipt starStarV2922S9260At20353 9f8243529c5c909afd60c408d3ead99a6a3ba32b0d3e6c4565f7d0375d30df27

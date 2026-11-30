@@ -1,0 +1,112 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.starHead.{u} {R : Type u} [Lean.Grind.CommRing R] (g a : R)
+  (ha : a ^ 2 - 4 * a + 2 = 0) :
+  RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.leg (g * a) =
+    RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.e g +
+      a * RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.f g
+RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.literalSlope.{u} {R : Type u} [Lean.Grind.CommRing R]
+  (g a b : R) (ha : a ^ 2 - 4 * a + 2 = 0) (hb : b ^ 2 - 4 * b + 2 = 0) :
+  (a - 1) * RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.leg (g * b) -
+      (b - 1) * RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.leg (g * a) =
+    (a - b) *
+      (RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.e g +
+        RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.f g)
+RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.actualPivot.{u} {R : Type u} [Lean.Grind.CommRing R]
+  (g slope pivot : R)
+  (hs :
+    35 * slope =
+      RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.e g +
+        RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.f g)
+  (hp : 8 * pivot = 8 * g ^ 4 + slope) : 280 * pivot = RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.d g
+RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.squareCompletion.{u} {R : Type u} [Lean.Grind.CommRing R]
+  (g : R) :
+  2304 * RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.d g =
+    945 * ((8 * g - 1) ^ 2) ^ 2 + 10 * (72 * g - 11) ^ 2 + 149
+RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.positiveActualPivot.{u} {R : Type u} [Lean.Grind.CommRing R]
+  [LE R] [LT R] [Std.LawfulOrderLT R] [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] (g p : R)
+  (hp : 280 * p = RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.d g) : 0 < p
+5 abstract ring and ordered-ring theorem names imported
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.starHead.{u} {R : Type u} [Lean.Grind.CommRing R] (g a : R)
+  (ha : a ^ 2 - 4 * a + 2 = 0) :
+  RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.leg (g * a) =
+    RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.e g +
+      a * RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.f g
+RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.literalSlope.{u} {R : Type u} [Lean.Grind.CommRing R]
+  (g a b : R) (ha : a ^ 2 - 4 * a + 2 = 0) (hb : b ^ 2 - 4 * b + 2 = 0) :
+  (a - 1) * RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.leg (g * b) -
+      (b - 1) * RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.leg (g * a) =
+    (a - b) *
+      (RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.e g +
+        RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.f g)
+RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.actualPivot.{u} {R : Type u} [Lean.Grind.CommRing R]
+  (g slope pivot : R)
+  (hs :
+    35 * slope =
+      RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.e g +
+        RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.f g)
+  (hp : 8 * pivot = 8 * g ^ 4 + slope) : 280 * pivot = RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.d g
+RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.squareCompletion.{u} {R : Type u} [Lean.Grind.CommRing R]
+  (g : R) :
+  2304 * RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.d g =
+    945 * ((8 * g - 1) ^ 2) ^ 2 + 10 * (72 * g - 11) ^ 2 + 149
+RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.positiveActualPivot.{u} {R : Type u} [Lean.Grind.CommRing R]
+  [LE R] [LT R] [Std.LawfulOrderLT R] [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] (g p : R)
+  (hp : 280 * p = RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.d g) : 0 < p
+5 abstract ring and ordered-ring theorem names imported
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.starHead.{u} {R : Type u} [Lean.Grind.CommRing R] (g a : R)
+  (ha : a ^ 2 - 4 * a + 2 = 0) :
+  RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.leg (g * a) =
+    RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.e g +
+      a * RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.f g
+RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.literalSlope.{u} {R : Type u} [Lean.Grind.CommRing R]
+  (g a b : R) (ha : a ^ 2 - 4 * a + 2 = 0) (hb : b ^ 2 - 4 * b + 2 = 0) :
+  (a - 1) * RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.leg (g * b) -
+      (b - 1) * RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.leg (g * a) =
+    (a - b) *
+      (RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.e g +
+        RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.f g)
+RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.actualPivot.{u} {R : Type u} [Lean.Grind.CommRing R]
+  (g slope pivot : R)
+  (hs :
+    35 * slope =
+      RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.e g +
+        RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.f g)
+  (hp : 8 * pivot = 8 * g ^ 4 + slope) : 280 * pivot = RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.d g
+RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.squareCompletion.{u} {R : Type u} [Lean.Grind.CommRing R]
+  (g : R) :
+  2304 * RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.d g =
+    945 * ((8 * g - 1) ^ 2) ^ 2 + 10 * (72 * g - 11) ^ 2 + 149
+RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.positiveActualPivot.{u} {R : Type u} [Lean.Grind.CommRing R]
+  [LE R] [LT R] [Std.LawfulOrderLT R] [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] (g p : R)
+  (hp : 280 * p = RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.d g) : 0 < p
+5 abstract ring and ordered-ring theorem names imported
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.starHead.{u} {R : Type u} [Lean.Grind.CommRing R] (g a : R)
+  (ha : a ^ 2 - 4 * a + 2 = 0) :
+  RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.leg (g * a) =
+    RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.e g +
+      a * RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.f g
+RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.literalSlope.{u} {R : Type u} [Lean.Grind.CommRing R]
+  (g a b : R) (ha : a ^ 2 - 4 * a + 2 = 0) (hb : b ^ 2 - 4 * b + 2 = 0) :
+  (a - 1) * RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.leg (g * b) -
+      (b - 1) * RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.leg (g * a) =
+    (a - b) *
+      (RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.e g +
+        RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.f g)
+RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.actualPivot.{u} {R : Type u} [Lean.Grind.CommRing R]
+  (g slope pivot : R)
+  (hs :
+    35 * slope =
+      RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.e g +
+        RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.f g)
+  (hp : 8 * pivot = 8 * g ^ 4 + slope) : 280 * pivot = RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.d g
+RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.squareCompletion.{u} {R : Type u} [Lean.Grind.CommRing R]
+  (g : R) :
+  2304 * RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.d g =
+    945 * ((8 * g - 1) ^ 2) ^ 2 + 10 * (72 * g - 11) ^ 2 + 149
+RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.positiveActualPivot.{u} {R : Type u} [Lean.Grind.CommRing R]
+  [LE R] [LT R] [Std.LawfulOrderLT R] [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] (g p : R)
+  (hp : 280 * p = RKCert.Portable.SDIRK8AffineQuinticStarFourthPivotPositive.d g) : 0 < p
+5 abstract ring and ordered-ring theorem names imported

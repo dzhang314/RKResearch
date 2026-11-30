@@ -1,0 +1,232 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.fourthInfinityChecked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.gate 114689 131
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.fourthInfinityF
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.fourthInfinityH
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.fourthInfinityU
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.fourthInfinityV
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.fourthInfinityQ =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid0Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.gate 114689 10
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid0F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid0H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid0U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid0V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid0Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid1Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.gate 114689 40
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid1F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid1H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid1U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid1V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid1Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid2Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.gate 114689 73
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid2F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid2H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid2U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid2V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid2Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid3Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.gate 114689 91
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid3F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid3H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid3U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid3V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid3Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.simpleTangent0Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.gate 953 3
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.simpleTangent0F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.simpleTangent0H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.simpleTangent0U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.simpleTangent0V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.simpleTangent0Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.simpleTangent1Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.gate 953 3
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.simpleTangent1F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.simpleTangent1H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.simpleTangent1U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.simpleTangent1V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.simpleTangent1Q =
+    true
+7 source-bound gate names imported
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.fourthInfinityChecked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.gate 114689 131
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.fourthInfinityF
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.fourthInfinityH
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.fourthInfinityU
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.fourthInfinityV
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.fourthInfinityQ =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid0Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.gate 114689 10
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid0F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid0H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid0U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid0V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid0Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid1Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.gate 114689 40
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid1F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid1H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid1U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid1V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid1Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid2Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.gate 114689 73
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid2F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid2H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid2U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid2V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid2Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid3Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.gate 114689 91
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid3F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid3H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid3U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid3V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid3Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.simpleTangent0Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.gate 953 3
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.simpleTangent0F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.simpleTangent0H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.simpleTangent0U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.simpleTangent0V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.simpleTangent0Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.simpleTangent1Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.gate 953 3
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.simpleTangent1F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.simpleTangent1H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.simpleTangent1U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.simpleTangent1V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.simpleTangent1Q =
+    true
+7 source-bound gate names imported
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.fourthInfinityChecked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.gate 114689 131
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.fourthInfinityF
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.fourthInfinityH
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.fourthInfinityU
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.fourthInfinityV
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.fourthInfinityQ =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid0Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.gate 114689 10
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid0F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid0H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid0U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid0V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid0Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid1Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.gate 114689 40
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid1F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid1H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid1U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid1V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid1Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid2Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.gate 114689 73
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid2F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid2H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid2U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid2V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid2Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid3Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.gate 114689 91
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid3F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid3H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid3U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid3V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid3Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.simpleTangent0Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.gate 953 3
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.simpleTangent0F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.simpleTangent0H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.simpleTangent0U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.simpleTangent0V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.simpleTangent0Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.simpleTangent1Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.gate 953 3
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.simpleTangent1F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.simpleTangent1H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.simpleTangent1U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.simpleTangent1V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.simpleTangent1Q =
+    true
+7 source-bound gate names imported
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.fourthInfinityChecked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.gate 114689 131
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.fourthInfinityF
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.fourthInfinityH
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.fourthInfinityU
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.fourthInfinityV
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.fourthInfinityQ =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid0Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.gate 114689 10
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid0F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid0H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid0U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid0V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid0Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid1Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.gate 114689 40
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid1F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid1H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid1U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid1V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid1Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid2Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.gate 114689 73
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid2F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid2H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid2U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid2V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid2Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid3Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.gate 114689 91
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid3F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid3H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid3U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid3V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.paid3Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.simpleTangent0Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.gate 953 3
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.simpleTangent0F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.simpleTangent0H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.simpleTangent0U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.simpleTangent0V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.simpleTangent0Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.simpleTangent1Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.gate 953 3
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.simpleTangent1F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.simpleTangent1H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.simpleTangent1U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.simpleTangent1V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticCompactTransport.simpleTangent1Q =
+    true
+7 source-bound gate names imported

@@ -1,0 +1,14 @@
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+arithmetic linearized shape-pencil entries gamma,z,s [[(7, 1, 5), (6, 1, 5), (5, 1, 5)], [(7, 1, 5), (6, 1, 5), (5, 1, 5)], [(19, 1, 13), (18, 1, 13), (17, 1, 13)]] cross-products [(11, 2, 10), (12, 2, 10), (13, 2, 10)] det (30, 3, 23)
+actual rows 014 with (z,y) and compensated (gamma,s) grades (15, 2, 15, 3) (60, 0, 23, 9) (140, 0, 50) 3 (140, 0, 41)
+actual rows 045 with (z,y) and compensated (gamma,s) grades (17, 2, 17, 6) (64, 0, 34, 18) (176, 0, 80) 4 (176, 0, 68)
+original fourth rank profile: d grade 2, auxiliary fifth grades 2,4, fourth resultant grade 16 ; rational norm factors 1^16,8,16,32,144; Sturm [109, 106, 35] 3 negative, 71 positive diagonals
+paid plane 0 rank-root pseudoremainder cross degree 382 original d-height and rational norm grades 444 2664
+paid plane 1 rank-root pseudoremainder cross degree 526 original d-height and rational norm grades 624 3744
+original ordered cubic gamma pad 2 input and output grades (9, 0, 0, 3) (9, 0, 2, 2) (26, 0, 6, 0) (132, 0, 0) norm 264=36+4*12+180; original Sturm [133, 127, 47] 6 negative and 80 positive
+original K and paid fifth-cross grades (9,3), (4,3); ordered resultant degree 39; rational norm irreducible 78; Sturm [58, 58, 20] 0 negative and 38 positive
+original terminal degrees 9,27, rational irreducible 54; Sturm [46, 46, 8] 38 positive, no negative; paid fourth cubic (gamma,s) grades 12,3
+whole original common rational d-height divisor degree 648 exactly H54^4 H144^3
+full H144 place 631 436 47 forced singular fourth 326 two head signs and all suffixes [33, 257, 345]
+full H144 place 953 126 246 forced singular fourth 401 two head signs and all suffixes [85, 146, 726]
+all 14 source-bound degree-144 rank and clock receipts

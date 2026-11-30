@@ -1,0 +1,23 @@
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+original ordered cubic gamma pad 2 input and output grades (9, 0, 0, 3) (9, 0, 2, 2) (26, 0, 6, 0) (132, 0, 0) norm 264=36+4*12+180; original Sturm [133, 127, 47] 6 negative and 80 positive
+original K and paid fifth-cross grades (9,3), (4,3); ordered resultant degree 39; rational norm irreducible 78; Sturm [58, 58, 20] 0 negative and 38 positive
+original terminal degrees 9,27, rational irreducible 54; Sturm [46, 46, 8] 38 positive, no negative; paid fourth cubic (gamma,s) grades 12,3
+original full residue field degree 54 unique orientation and suffix in Q(gamma) [53, 53]
+arithmetic linearized shape-pencil entries gamma,z,s [[(7, 1, 5), (6, 1, 5), (5, 1, 5)], [(7, 1, 5), (6, 1, 5), (5, 1, 5)], [(19, 1, 13), (18, 1, 13), (17, 1, 13)]] cross-products [(11, 2, 10), (12, 2, 10), (13, 2, 10)] det (30, 3, 23)
+actual rows 014 with (z,y) and compensated (gamma,s) grades (15, 2, 15, 3) (60, 0, 23, 9) (140, 0, 50) 3 (140, 0, 41)
+actual rows 045 with (z,y) and compensated (gamma,s) grades (17, 2, 17, 6) (64, 0, 34, 18) (176, 0, 80) 4 (176, 0, 68)
+original clock in degree-54 field 0 degrees 41 37 34 two exact nonconstant divisions multiplied back; cofactor SHA256 a86aa6bc9ccafa0be1f3d9b5c796f25f34f541a2a88265416cb71f6d1bfaf35b
+original clock in degree-54 field 1 degrees 68 64 61 two exact nonconstant divisions multiplied back; cofactor SHA256 91e12c7f45a30c5a9f535cf6690aa381434e31b707ffce2e5d1dc263a6d5b463
+full fixed heights 1783 912 1344 joint degree 27 = 3 x 9; leading residues 748 1611
+three true fifth-vs-head collisions excluded at full primary grade 444 and companion grade 624 1783
+full fixed heights 1129 912 1344 joint degree 27 = 3 x 9; leading residues 302 1047
+three true fifth-vs-head collisions excluded at full primary grade 444 and companion grade 624 1129
+H54 original degree-preserving place 631 v,u,gamma 584 345 629 all six components fourth degrees 41,68; matched cubic fourths [379, 474, 506]
+actual fourth and matched fifth 631 379 315 unique reduced ratio 149 shape direction [472, 1, 0] rank-four cardinal determinant 202
+actual fourth and matched fifth 631 474 584 unique reduced ratio 67 shape direction [420, 1, 0] rank-four cardinal determinant 296
+actual fourth and matched fifth 631 506 175 unique reduced ratio 249 shape direction [578, 1, 0] rank-four cardinal determinant 385
+H54 original degree-preserving place 953 v,u,gamma 707 85 888 all six components fourth degrees 41,68; matched cubic fourths [143, 306, 519]
+actual fourth and matched fifth 953 143 936 unique reduced ratio 311 shape direction [73, 1, 0] rank-four cardinal determinant 770
+actual fourth and matched fifth 953 306 465 unique reduced ratio 874 shape direction [31, 1, 0] rank-four cardinal determinant 806
+actual fourth and matched fifth 953 519 280 unique reduced ratio 321 shape direction [795, 1, 0] rank-four cardinal determinant 886
+bound finite polynomial and cardinal-matrix receipts 38

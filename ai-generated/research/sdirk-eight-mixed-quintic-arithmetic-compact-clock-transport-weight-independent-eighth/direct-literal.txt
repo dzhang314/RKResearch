@@ -1,0 +1,10 @@
+literal two complete planes at 114689 180 diagonals x 71 fourths x 21 prospective fifth-tap measurements with holdouts
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+original ordered cubic gamma pad 2 input and output grades (9, 0, 0, 3) (9, 0, 2, 2) (26, 0, 6, 0) (132, 0, 0) norm 264=36+4*12+180; original Sturm [133, 127, 47] 6 negative and 80 positive
+original K and paid fifth-cross grades (9,3), (4,3); ordered resultant degree 39; rational norm irreducible 78; Sturm [58, 58, 20] 0 negative and 38 positive
+original terminal degrees 9,27, rational irreducible 54; Sturm [46, 46, 8] 38 positive, no negative; paid fourth cubic (gamma,s) grades 12,3
+original fourth rank profile: d grade 2, auxiliary fifth grades 2,4, fourth resultant grade 16 ; rational norm factors 1^16,8,16,32,144; Sturm [109, 106, 35] 3 negative, 71 positive diagonals
+old clock fixed eliminant p=114689 full U degree 16669 unit endpoints 54487 70551 known diagonal parcels (9^23,39,72,90), remaining 16261 finite fourth leadi​ng gcd one
+literal two complete planes at 953 180 diagonals x 71 fourths x 21 prospective fifth-tap measurements with holdouts
+bound finite Bezout receipts 7
+all seven compactness receipts reproduced at both full literal clock-plane grids, including degree-16669 leading unit and complete diagonal supports

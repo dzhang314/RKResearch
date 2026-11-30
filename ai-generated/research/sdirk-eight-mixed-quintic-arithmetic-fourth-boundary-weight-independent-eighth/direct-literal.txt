@@ -1,0 +1,6 @@
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+original fourth rank profile: d grade 2, auxiliary fifth grades 2,4, fourth resultant grade 16 ; rational norm factors 1^16,8,16,32,144; Sturm [109, 106, 35] 3 negative, 71 positive diagonals
+full H144 place 631 436 47 forced singular fourth 326 two head signs and all suffixes [33, 257, 345]
+full H144 place 953 126 246 forced singular fourth 401 two head signs and all suffixes [85, 146, 726]
+all 14 source-bound degree-144 rank and clock receipts
+independent six-suffix physical clock sections and rank profiles, 20 fourths x seven literal fifth-tap experiments per profile

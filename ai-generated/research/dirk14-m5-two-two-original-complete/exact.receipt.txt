@@ -1,0 +1,12 @@
+dirk14-width-nineteen-full-eleven-dispatch 8
+dirk14-m5-two-two-nonzero-pool-support-and-residues 8
+dirk14-m5-two-two-zero-pool-complete 7
+dirk14-m5-two-two-unsaturated-gamma-zero-transfer 5
+dirk14-m5-two-two-unsaturated-high-gamma-transfer 6
+dirk14-m5-nonzero-pool-gamma-zero-debit-gauge-complete 8
+dirk14-m5-nonzero-pool-high-head-six-before-exclusion 10
+dirk14-m5-invariant-high-gamma-exact-support 8
+dirk14-m5-nonzero-pool-invariant-cubic-actual-overlap-exclusion 9
+dirk14-m5-invariant-sixth-row-and-lower-gcd-exclusion 8
+dirk14-m5-invariant-high-gamma-active-nongrid-two-fixed-late-exclusion 10
+Verified 11 direct mathematical endpoint manifests and all entries.

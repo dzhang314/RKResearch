@@ -1,0 +1,16 @@
+original fourth cubic irreducibility at simple head place star 23 14
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+exact integer lifted signed triple-variable identity starSecond constant bits 95 coefficient-norm-bound bits 126
+exact original repeated-fifth unit star second [4, 4, 3, 3] 7618e5dc402e811fea5d3b9e28e9436eb5795a23f56ad891c6ef5fe659906e45
+exact integer lifted signed triple-variable identity starThird constant bits 95 coefficient-norm-bound bits 126
+exact original repeated-fifth unit star third [4, 4, 3, 3] 4cee8188904a6a3fd6271f1accbb9d99dec5cdfef1900e157af65625a8ee0ea1
+exact integer lifted signed triple-variable identity starFourth constant bits 45 coefficient-norm-bound bits 71
+exact original repeated-fifth unit star fourth [4, 4, 3, 3] 14f1fa225e97c73295c0b35f1670b2f40b7da26eabcdbba591f504ee9ecac421
+original fourth cubic irreducibility at simple head place arithmetic 17 3
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+exact integer lifted signed triple-variable identity arithmeticSecond constant bits 145 coefficient-norm-bound bits 185
+exact original repeated-fifth unit arithmetic second [4, 4, 3, 3] ed9ff78e0089c86710d72dfcf2a0c287195f32e2d19ecd03d18fb1536ebc172d
+exact integer lifted signed triple-variable identity arithmeticThird constant bits 180 coefficient-norm-bound bits 218
+exact original repeated-fifth unit arithmetic third [4, 4, 3, 3] 90c680151c23501836b5956d19a1f8569f9408620498d5ccc7d77f9fa3de6711
+exact integer lifted signed triple-variable identity arithmeticFourth constant bits 187 coefficient-norm-bound bits 224
+exact original repeated-fifth unit arithmetic fourth [4, 4, 3, 3] c413cd5c01426d2f4b3b20dba2828959fd0cc8892687ef5aac582c323682f584

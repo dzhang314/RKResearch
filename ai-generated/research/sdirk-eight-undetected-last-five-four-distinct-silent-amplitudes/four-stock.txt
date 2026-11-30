@@ -1,0 +1,288 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.oneExtraCannotCoverTwo {ι : Type} {x y e : ι}
+  (different : x ≠ y) (atFirst : e = x) (atSecond : e = y) : False
+RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticFourth :
+  RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.gate
+      177056187484568046227607359200993146901406974170426208920
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticFourtha
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticFourthu
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticFourthb
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticFourthv
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticFourthh
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticFourthq
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticFourtht
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticFourthd =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticSecond :
+  RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.gate 28195380140645062093390911521408675782528860
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticSeconda
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticSecondu
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticSecondb
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticSecondv
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticSecondh
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticSecondq
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticSecondt
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticSecondd =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticThird :
+  RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.gate
+      1373666114698884107671463132081313537828601154286743940
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticThirda
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticThirdu
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticThirdb
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticThirdv
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticThirdh
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticThirdq
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticThirdt
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticThirdd =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starFourth :
+  RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.gate 24888224337480
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starFourtha
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starFourthu
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starFourthb
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starFourthv
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starFourthh
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starFourthq
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starFourtht
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starFourthd =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starSecond :
+  RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.gate 32255782531503687780040696440
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starSeconda
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starSecondu
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starSecondb
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starSecondv
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starSecondh
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starSecondq
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starSecondt
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starSecondd =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starThird :
+  RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.gate 32255782531503687780040696440
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starThirda
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starThirdu
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starThirdb
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starThirdv
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starThirdh
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starThirdq
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starThirdt
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starThirdd =
+    true
+six original exact polynomial identities and one support lemma publicly imported
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.oneExtraCannotCoverTwo {ι : Type} {x y e : ι}
+  (different : x ≠ y) (atFirst : e = x) (atSecond : e = y) : False
+RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticFourth :
+  RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.gate
+      177056187484568046227607359200993146901406974170426208920
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticFourtha
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticFourthu
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticFourthb
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticFourthv
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticFourthh
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticFourthq
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticFourtht
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticFourthd =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticSecond :
+  RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.gate 28195380140645062093390911521408675782528860
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticSeconda
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticSecondu
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticSecondb
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticSecondv
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticSecondh
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticSecondq
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticSecondt
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticSecondd =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticThird :
+  RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.gate
+      1373666114698884107671463132081313537828601154286743940
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticThirda
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticThirdu
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticThirdb
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticThirdv
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticThirdh
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticThirdq
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticThirdt
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticThirdd =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starFourth :
+  RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.gate 24888224337480
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starFourtha
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starFourthu
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starFourthb
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starFourthv
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starFourthh
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starFourthq
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starFourtht
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starFourthd =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starSecond :
+  RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.gate 32255782531503687780040696440
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starSeconda
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starSecondu
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starSecondb
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starSecondv
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starSecondh
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starSecondq
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starSecondt
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starSecondd =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starThird :
+  RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.gate 32255782531503687780040696440
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starThirda
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starThirdu
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starThirdb
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starThirdv
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starThirdh
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starThirdq
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starThirdt
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starThirdd =
+    true
+six original exact polynomial identities and one support lemma publicly imported
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.oneExtraCannotCoverTwo {ι : Type} {x y e : ι}
+  (different : x ≠ y) (atFirst : e = x) (atSecond : e = y) : False
+RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticFourth :
+  RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.gate
+      177056187484568046227607359200993146901406974170426208920
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticFourtha
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticFourthu
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticFourthb
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticFourthv
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticFourthh
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticFourthq
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticFourtht
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticFourthd =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticSecond :
+  RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.gate 28195380140645062093390911521408675782528860
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticSeconda
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticSecondu
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticSecondb
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticSecondv
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticSecondh
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticSecondq
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticSecondt
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticSecondd =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticThird :
+  RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.gate
+      1373666114698884107671463132081313537828601154286743940
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticThirda
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticThirdu
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticThirdb
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticThirdv
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticThirdh
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticThirdq
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticThirdt
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticThirdd =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starFourth :
+  RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.gate 24888224337480
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starFourtha
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starFourthu
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starFourthb
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starFourthv
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starFourthh
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starFourthq
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starFourtht
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starFourthd =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starSecond :
+  RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.gate 32255782531503687780040696440
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starSeconda
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starSecondu
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starSecondb
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starSecondv
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starSecondh
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starSecondq
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starSecondt
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starSecondd =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starThird :
+  RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.gate 32255782531503687780040696440
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starThirda
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starThirdu
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starThirdb
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starThirdv
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starThirdh
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starThirdq
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starThirdt
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starThirdd =
+    true
+six original exact polynomial identities and one support lemma publicly imported
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.oneExtraCannotCoverTwo {ι : Type} {x y e : ι}
+  (different : x ≠ y) (atFirst : e = x) (atSecond : e = y) : False
+RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticFourth :
+  RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.gate
+      177056187484568046227607359200993146901406974170426208920
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticFourtha
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticFourthu
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticFourthb
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticFourthv
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticFourthh
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticFourthq
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticFourtht
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticFourthd =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticSecond :
+  RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.gate 28195380140645062093390911521408675782528860
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticSeconda
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticSecondu
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticSecondb
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticSecondv
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticSecondh
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticSecondq
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticSecondt
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticSecondd =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticThird :
+  RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.gate
+      1373666114698884107671463132081313537828601154286743940
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticThirda
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticThirdu
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticThirdb
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticThirdv
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticThirdh
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticThirdq
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticThirdt
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.arithmeticThirdd =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starFourth :
+  RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.gate 24888224337480
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starFourtha
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starFourthu
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starFourthb
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starFourthv
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starFourthh
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starFourthq
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starFourtht
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starFourthd =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starSecond :
+  RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.gate 32255782531503687780040696440
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starSeconda
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starSecondu
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starSecondb
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starSecondv
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starSecondh
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starSecondq
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starSecondt
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starSecondd =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starThird :
+  RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.gate 32255782531503687780040696440
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starThirda
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starThirdu
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starThirdb
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starThirdv
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starThirdh
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starThirdq
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starThirdt
+      RKCert.Portable.SDIRK8UndetectedLastFiveFourSilentAmplitudes.starThirdd =
+    true
+six original exact polynomial identities and one support lemma publicly imported

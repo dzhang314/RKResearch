@@ -1,0 +1,30 @@
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+raw original fifth slopes from direct three-tap rows at all three duplicate clocks star 20353 2922 9260
+raw original fifth slopes from direct three-tap rows at all three duplicate clocks star 20353 2922 15085
+raw original fifth slopes from direct three-tap rows at all three duplicate clocks star 20353 2922 16370
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+raw original fifth slopes from direct three-tap rows at all three duplicate clocks arithmetic 20353 2922 2290
+raw original fifth slopes from direct three-tap rows at all three duplicate clocks arithmetic 20353 2922 4128
+raw original fifth slopes from direct three-tap rows at all three duplicate clocks arithmetic 20353 2922 9714
+raw original fifth slopes from direct three-tap rows at all three duplicate clocks star 20353 17431 9260
+raw original fifth slopes from direct three-tap rows at all three duplicate clocks star 20353 17431 15085
+raw original fifth slopes from direct three-tap rows at all three duplicate clocks star 20353 17431 16370
+raw original fifth slopes from direct three-tap rows at all three duplicate clocks arithmetic 20353 17431 233
+raw original fifth slopes from direct three-tap rows at all three duplicate clocks arithmetic 20353 17431 9808
+raw original fifth slopes from direct three-tap rows at all three duplicate clocks arithmetic 20353 17431 14554
+raw original fifth slopes from direct three-tap rows at all three duplicate clocks star 28921 6095 17830
+raw original fifth slopes from direct three-tap rows at all three duplicate clocks star 28921 6095 18128
+raw original fifth slopes from direct three-tap rows at all three duplicate clocks star 28921 6095 21893
+raw original fifth slopes from direct three-tap rows at all three duplicate clocks arithmetic 28921 6095 9712
+raw original fifth slopes from direct three-tap rows at all three duplicate clocks arithmetic 28921 6095 15194
+raw original fifth slopes from direct three-tap rows at all three duplicate clocks arithmetic 28921 6095 15499
+raw original fifth slopes from direct three-tap rows at all three duplicate clocks star 28921 22826 17830
+raw original fifth slopes from direct three-tap rows at all three duplicate clocks star 28921 22826 18128
+raw original fifth slopes from direct three-tap rows at all three duplicate clocks star 28921 22826 21893
+raw original fifth slopes from direct three-tap rows at all three duplicate clocks arithmetic 28921 22826 1595
+raw original fifth slopes from direct three-tap rows at all three duplicate clocks arithmetic 28921 22826 1770
+raw original fifth slopes from direct three-tap rows at all three duplicate clocks arithmetic 28921 22826 14093
+rational scalar cancellation control, matches 0 not a tableau
+rational scalar cancellation control, matches 1 not a tableau
+rational scalar cancellation control, matches 2 not a tableau
+rational scalar cancellation control, matches 4 not a tableau

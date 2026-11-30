@@ -73,7 +73,7 @@ The [nine-site Padé ledger](../sdirk-eight-silent-one-nine-site-pade/README.md#
 | 0, 1, 2 | impossible by the paid orthogonality and \(S\ne0\) | [Padé](../sdirk-eight-silent-one-nine-site-pade/README.md) | same |
 | 3 | pure \(L_3\); original weights unrestricted | [weight-independent pure-cubic proof](../sdirk-eight-pure-cubic-weight-independent-silent-eighth/README.md) | same |
 | 4 | pure \(L_4\) (unaffected scalar argument) or mixed \(L_3,L_4\) | [pure fourth](../sdirk-eight-silent-one-eight-reverse-live-quadratic-T-pure-cubic-silent8-closed/README.md), [weight-independent mixed quartic](../sdirk-eight-quadratic-mixed-quartic-weight-independent-entire-eighth/README.md) | same |
-| 5 | \(\eta=0\) | [affine multiple of \(L_4\)](../sdirk-eight-silent-one-eight-reverse-live-quadratic-T-zero-l3-silent8-closed/README.md) | same |
+| 5 | \(\eta=0\) | [weight-independent zero-adjacent case](../sdirk-eight-quadratic-quintic-zero-adjacent-weight-independent-eighth/README.md) | same |
 | 5 | \(\eta\ne0\) | [entire star](../sdirk-eight-silent-eighth-entire-star-closed/README.md) | this packet |
 
 The two head types exhaust the literal first two ordinary-stage responses from the [original three-head pencil](../sdirk-eight-silent-one-eight-reverse-live-quadratic-T-regular-fifth-slope-closed/README.md). Both signs of \(t\) and every rear embedding are covered. No silent-stage relabeling is used.

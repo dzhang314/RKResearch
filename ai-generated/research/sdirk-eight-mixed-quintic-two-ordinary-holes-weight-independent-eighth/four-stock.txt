@@ -1,0 +1,388 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticMinusMainTrueDoubleHole :
+  RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.gate 102 1031
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticMinusMainf
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticMinusMainh
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticMinusMainu
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticMinusMainv
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticMinusMaina =
+    true
+RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticPlusMainTrueDoubleHole :
+  RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.gate 102 1031
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticPlusMainf
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticPlusMainh
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticPlusMainu
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticPlusMainv
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticPlusMaina =
+    true
+RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicMinusMainTrueDoubleHole :
+  RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.gate 3 1031
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicMinusMainf
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicMinusMainh
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicMinusMainu
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicMinusMainv
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicMinusMaina =
+    true
+RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicPlusMainTrueDoubleHole :
+  RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.gate 3 1031
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicPlusMainf
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicPlusMainh
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicPlusMainu
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicPlusMainv
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicPlusMaina =
+    true
+RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starMinusMainTrueDoubleHole :
+  RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.gate 70 1031
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starMinusMainf
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starMinusMainh
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starMinusMainu
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starMinusMainv
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starMinusMaina =
+    true
+RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starPlusMainTrueDoubleHole :
+  RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.gate 70 1031
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starPlusMainf
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starPlusMainh
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starPlusMainu
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starPlusMainv
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starPlusMaina =
+    true
+RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticMinusControlTrueDoubleHole :
+  RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.gate 102 1783
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticMinusControlf
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticMinusControlh
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticMinusControlu
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticMinusControlv
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticMinusControla =
+    true
+RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticPlusControlTrueDoubleHole :
+  RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.gate 102 1783
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticPlusControlf
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticPlusControlh
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticPlusControlu
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticPlusControlv
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticPlusControla =
+    true
+RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicMinusControlTrueDoubleHole :
+  RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.gate 3 1783
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicMinusControlf
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicMinusControlh
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicMinusControlu
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicMinusControlv
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicMinusControla =
+    true
+RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicPlusControlTrueDoubleHole :
+  RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.gate 3 1783
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicPlusControlf
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicPlusControlh
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicPlusControlu
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicPlusControlv
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicPlusControla =
+    true
+RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starMinusControlTrueDoubleHole :
+  RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.gate 70 1783
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starMinusControlf
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starMinusControlh
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starMinusControlu
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starMinusControlv
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starMinusControla =
+    true
+RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starPlusControlTrueDoubleHole :
+  RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.gate 70 1783
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starPlusControlf
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starPlusControlh
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starPlusControlu
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starPlusControlv
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starPlusControla =
+    true
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticMinusMainTrueDoubleHole :
+  RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.gate 102 1031
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticMinusMainf
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticMinusMainh
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticMinusMainu
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticMinusMainv
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticMinusMaina =
+    true
+RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticPlusMainTrueDoubleHole :
+  RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.gate 102 1031
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticPlusMainf
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticPlusMainh
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticPlusMainu
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticPlusMainv
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticPlusMaina =
+    true
+RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicMinusMainTrueDoubleHole :
+  RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.gate 3 1031
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicMinusMainf
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicMinusMainh
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicMinusMainu
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicMinusMainv
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicMinusMaina =
+    true
+RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicPlusMainTrueDoubleHole :
+  RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.gate 3 1031
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicPlusMainf
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicPlusMainh
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicPlusMainu
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicPlusMainv
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicPlusMaina =
+    true
+RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starMinusMainTrueDoubleHole :
+  RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.gate 70 1031
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starMinusMainf
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starMinusMainh
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starMinusMainu
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starMinusMainv
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starMinusMaina =
+    true
+RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starPlusMainTrueDoubleHole :
+  RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.gate 70 1031
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starPlusMainf
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starPlusMainh
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starPlusMainu
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starPlusMainv
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starPlusMaina =
+    true
+RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticMinusControlTrueDoubleHole :
+  RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.gate 102 1783
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticMinusControlf
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticMinusControlh
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticMinusControlu
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticMinusControlv
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticMinusControla =
+    true
+RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticPlusControlTrueDoubleHole :
+  RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.gate 102 1783
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticPlusControlf
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticPlusControlh
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticPlusControlu
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticPlusControlv
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticPlusControla =
+    true
+RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicMinusControlTrueDoubleHole :
+  RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.gate 3 1783
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicMinusControlf
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicMinusControlh
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicMinusControlu
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicMinusControlv
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicMinusControla =
+    true
+RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicPlusControlTrueDoubleHole :
+  RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.gate 3 1783
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicPlusControlf
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicPlusControlh
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicPlusControlu
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicPlusControlv
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicPlusControla =
+    true
+RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starMinusControlTrueDoubleHole :
+  RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.gate 70 1783
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starMinusControlf
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starMinusControlh
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starMinusControlu
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starMinusControlv
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starMinusControla =
+    true
+RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starPlusControlTrueDoubleHole :
+  RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.gate 70 1783
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starPlusControlf
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starPlusControlh
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starPlusControlu
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starPlusControlv
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starPlusControla =
+    true
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticMinusMainTrueDoubleHole :
+  RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.gate 102 1031
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticMinusMainf
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticMinusMainh
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticMinusMainu
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticMinusMainv
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticMinusMaina =
+    true
+RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticPlusMainTrueDoubleHole :
+  RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.gate 102 1031
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticPlusMainf
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticPlusMainh
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticPlusMainu
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticPlusMainv
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticPlusMaina =
+    true
+RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicMinusMainTrueDoubleHole :
+  RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.gate 3 1031
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicMinusMainf
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicMinusMainh
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicMinusMainu
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicMinusMainv
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicMinusMaina =
+    true
+RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicPlusMainTrueDoubleHole :
+  RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.gate 3 1031
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicPlusMainf
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicPlusMainh
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicPlusMainu
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicPlusMainv
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicPlusMaina =
+    true
+RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starMinusMainTrueDoubleHole :
+  RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.gate 70 1031
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starMinusMainf
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starMinusMainh
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starMinusMainu
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starMinusMainv
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starMinusMaina =
+    true
+RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starPlusMainTrueDoubleHole :
+  RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.gate 70 1031
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starPlusMainf
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starPlusMainh
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starPlusMainu
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starPlusMainv
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starPlusMaina =
+    true
+RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticMinusControlTrueDoubleHole :
+  RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.gate 102 1783
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticMinusControlf
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticMinusControlh
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticMinusControlu
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticMinusControlv
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticMinusControla =
+    true
+RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticPlusControlTrueDoubleHole :
+  RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.gate 102 1783
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticPlusControlf
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticPlusControlh
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticPlusControlu
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticPlusControlv
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticPlusControla =
+    true
+RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicMinusControlTrueDoubleHole :
+  RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.gate 3 1783
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicMinusControlf
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicMinusControlh
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicMinusControlu
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicMinusControlv
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicMinusControla =
+    true
+RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicPlusControlTrueDoubleHole :
+  RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.gate 3 1783
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicPlusControlf
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicPlusControlh
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicPlusControlu
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicPlusControlv
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicPlusControla =
+    true
+RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starMinusControlTrueDoubleHole :
+  RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.gate 70 1783
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starMinusControlf
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starMinusControlh
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starMinusControlu
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starMinusControlv
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starMinusControla =
+    true
+RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starPlusControlTrueDoubleHole :
+  RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.gate 70 1783
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starPlusControlf
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starPlusControlh
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starPlusControlu
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starPlusControlv
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starPlusControla =
+    true
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticMinusMainTrueDoubleHole :
+  RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.gate 102 1031
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticMinusMainf
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticMinusMainh
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticMinusMainu
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticMinusMainv
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticMinusMaina =
+    true
+RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticPlusMainTrueDoubleHole :
+  RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.gate 102 1031
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticPlusMainf
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticPlusMainh
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticPlusMainu
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticPlusMainv
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticPlusMaina =
+    true
+RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicMinusMainTrueDoubleHole :
+  RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.gate 3 1031
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicMinusMainf
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicMinusMainh
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicMinusMainu
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicMinusMainv
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicMinusMaina =
+    true
+RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicPlusMainTrueDoubleHole :
+  RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.gate 3 1031
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicPlusMainf
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicPlusMainh
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicPlusMainu
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicPlusMainv
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicPlusMaina =
+    true
+RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starMinusMainTrueDoubleHole :
+  RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.gate 70 1031
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starMinusMainf
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starMinusMainh
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starMinusMainu
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starMinusMainv
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starMinusMaina =
+    true
+RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starPlusMainTrueDoubleHole :
+  RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.gate 70 1031
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starPlusMainf
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starPlusMainh
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starPlusMainu
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starPlusMainv
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starPlusMaina =
+    true
+RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticMinusControlTrueDoubleHole :
+  RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.gate 102 1783
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticMinusControlf
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticMinusControlh
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticMinusControlu
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticMinusControlv
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticMinusControla =
+    true
+RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticPlusControlTrueDoubleHole :
+  RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.gate 102 1783
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticPlusControlf
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticPlusControlh
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticPlusControlu
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticPlusControlv
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.arithmeticPlusControla =
+    true
+RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicMinusControlTrueDoubleHole :
+  RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.gate 3 1783
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicMinusControlf
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicMinusControlh
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicMinusControlu
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicMinusControlv
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicMinusControla =
+    true
+RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicPlusControlTrueDoubleHole :
+  RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.gate 3 1783
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicPlusControlf
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicPlusControlh
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicPlusControlu
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicPlusControlv
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.cubicPlusControla =
+    true
+RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starMinusControlTrueDoubleHole :
+  RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.gate 70 1783
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starMinusControlf
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starMinusControlh
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starMinusControlu
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starMinusControlv
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starMinusControla =
+    true
+RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starPlusControlTrueDoubleHole :
+  RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.gate 70 1783
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starPlusControlf
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starPlusControlh
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starPlusControlu
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starPlusControlv
+      RKCert.Portable.SDIRK8MixedQuinticTwoOrdinaryHolesWeightIndependentEighth.starPlusControla =
+    true

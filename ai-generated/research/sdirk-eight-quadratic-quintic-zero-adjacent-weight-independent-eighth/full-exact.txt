@@ -1,0 +1,11 @@
+star true terminal and fourth bidegrees gamma,y (9, 0, 0) (5, 0, 2)
+full grade-preserved gamma/fourth/fifth/ordered candidates; every square system and genuine mixed augmented determinant a unit star 1031 279 316 Counter({'ordered profiles': 72, 'fifth ordinate': 36, 'fourth ordinate': 18})
+source-bound CRT determinant/derivative receipt 1031 star augmentedOrderEight 9 feff8516059d30be433a2da2b328e7f583913859db29dad8203156b8b92a4dbc
+arithmetic true terminal and fourth bidegrees gamma,y (9, 0, 0) (5, 0, 2)
+full grade-preserved gamma/fourth/fifth/ordered candidates; every square system and genuine mixed augmented determinant a unit arithmetic 1031 279 316 Counter({'ordered profiles': 72, 'fifth ordinate': 36, 'fourth ordinate': 18})
+source-bound CRT determinant/derivative receipt 1031 arithmetic augmentedOrderEight 9 98559e67755222dd9de488a3bd79dce935c14d70671020021b04e376f8522bd8
+full grade-preserved gamma/fourth/fifth/ordered candidates; every square system and genuine mixed augmented determinant a unit star 1129 203 238 Counter({'ordered profiles': 72, 'fifth ordinate': 36, 'fourth ordinate': 18})
+source-bound CRT determinant/derivative receipt 1129 star augmentedOrderEight 9 bc209264d5a007529be5e4f57864bbe4f792c5f5e4e7ad8bc44d7658513c5a27
+full grade-preserved gamma/fourth/fifth/ordered candidates; every square system and genuine mixed augmented determinant a unit arithmetic 1129 203 238 Counter({'ordered profiles': 72, 'fifth ordinate': 36, 'fourth ordinate': 18})
+source-bound CRT determinant/derivative receipt 1129 arithmetic augmentedOrderEight 9 d61546210891687783de8893c17ac794c85f52cce0fa17acdf7e59609bf17095
+four base-degree-nine component-norm vectors, including full head guards and complete mixed-moment nonzero augmented determinants 3144

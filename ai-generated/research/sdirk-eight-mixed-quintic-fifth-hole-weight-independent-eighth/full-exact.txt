@@ -1,0 +1,36 @@
+star linearized shape-pencil entries gamma,z,s [[(7, 1, 5), (6, 1, 5), (5, 1, 5)], [(7, 1, 5), (6, 1, 5), (5, 1, 5)], [(19, 1, 13), (18, 1, 13), (17, 1, 13)]] cross-products [(11, 2, 10), (12, 2, 10), (13, 2, 10)] det (30, 3, 23)
+hole5 raw amplitude projection gamma,y,s (26, 14, 15) true factors [4, 3, 3, 2, 2, 2, 0, 0, 0, 0, 0, 0, 1, 1, 1] retained (20, 6, 4) head rank minors [(7, 6, 5), (8, 7, 5), (9, 7, 5)]
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+star genuine cubic actual fifth hole exact gamma leading projection (36, 2, 0)
+true cubic fifth, full height factors, all five-peg units 193 167 88 88 [6, 30]
+true cubic fifth, full height factors, all five-peg units 193 167 88 134 [2, 3, 4, 9, 18]
+true cubic fifth, full height factors, all five-peg units 193 167 88 173 [1, 1, 2, 4, 13, 15]
+source-bound CRT determinant/derivative receipt 193 cubicPlusMain quinticFifthNodal 3 895e3df1aacda3f054ac0e3797408ee27d65c345d7588f53c15ffe4b6dd28576
+true cubic fifth, full height factors, all five-peg units 193 -167 88 88 [6, 30]
+true cubic fifth, full height factors, all five-peg units 193 -167 88 134 [2, 3, 4, 9, 18]
+true cubic fifth, full height factors, all five-peg units 193 -167 88 173 [1, 1, 2, 4, 13, 15]
+source-bound CRT determinant/derivative receipt 193 cubicMinusMain quinticFifthNodal 3 f17ea2a0b81dfe84e62e35458a749f136d8d0a2c9630fbe0c4388d1ae6219c80
+true cubic fifth, full height factors, all five-peg units 1129 203 238 207 [1, 1, 2, 3, 5, 8, 16]
+true cubic fifth, full height factors, all five-peg units 1129 203 238 351 [2, 3, 6, 7, 18]
+true cubic fifth, full height factors, all five-peg units 1129 203 238 580 [36]
+source-bound CRT determinant/derivative receipt 1129 cubicPlusControl quinticFifthNodal 3 821783c5ecd79aa6c72d9ceb40906121bcbcf78910dc3c3a6893d967256c785d
+true cubic fifth, full height factors, all five-peg units 1129 -203 238 207 [1, 1, 2, 3, 5, 8, 16]
+true cubic fifth, full height factors, all five-peg units 1129 -203 238 351 [2, 3, 6, 7, 18]
+true cubic fifth, full height factors, all five-peg units 1129 -203 238 580 [36]
+source-bound CRT determinant/derivative receipt 1129 cubicMinusControl quinticFifthNodal 3 7e37cbc0f645c80fd216e0e6c6b2f50ae97df7fb9e876af466d1d3aefcb9f2bd
+star linearized shape-pencil entries gamma,z,s [[(7, 1, 5), (6, 1, 5), (5, 1, 5)], [(7, 1, 5), (6, 1, 5), (5, 1, 5)], [(19, 1, 13), (18, 1, 13), (17, 1, 13)]] cross-products [(11, 2, 10), (12, 2, 10), (13, 2, 10)] det (30, 3, 23)
+hole5 raw amplitude projection gamma,y,s (26, 14, 15) true factors [4, 3, 3, 2, 2, 2, 0, 0, 0, 0, 0, 0, 1, 1, 1] retained (20, 6, 4) head rank minors [(7, 6, 5), (8, 7, 5), (9, 7, 5)]
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+exact noncubic true-h5=0 geometric and guarded amplitude parents (4, 0, 6) (20, 0, 10)
+cell degree in gamma theoretical (160, 0)
+run exact scalar resultant; native fmpz multivariate available True
+exact raw/source resultant max degrees (6, 12, 160, 0) (0, 2, 160, 0, 0) terms 483
+true noncubic fifth, full height and linear fourth, all five-peg units 1031 279 316 [3, 4, 11, 20, 122]
+source-bound CRT determinant/derivative receipt 1031 noncubicPlusMain quinticFifthNodal 160 ab3d3ef6fdaf79933ef07fac4936eef6e84bc19a7d658a83199a5bb80b758eac
+true noncubic fifth, full height and linear fourth, all five-peg units 1031 -279 316 [3, 4, 11, 20, 122]
+source-bound CRT determinant/derivative receipt 1031 noncubicMinusMain quinticFifthNodal 160 ab3d3ef6fdaf79933ef07fac4936eef6e84bc19a7d658a83199a5bb80b758eac
+true noncubic fifth, full height and linear fourth, all five-peg units 1783 79 191 [1, 5, 6, 27, 121]
+source-bound CRT determinant/derivative receipt 1783 noncubicPlusControl quinticFifthNodal 160 aae4445131400947eb96c00be3e6a008c989f73dc1b46fcf659fede8da21193a
+true noncubic fifth, full height and linear fourth, all five-peg units 1783 -79 191 [1, 5, 6, 27, 121]
+source-bound CRT determinant/derivative receipt 1783 noncubicMinusControl quinticFifthNodal 160 aae4445131400947eb96c00be3e6a008c989f73dc1b46fcf659fede8da21193a
+eight lossless cubic and height CRT receipts; original row5 hole, fourth defect and terminal gap, signed D7 ordinates

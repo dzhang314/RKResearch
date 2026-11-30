@@ -1,0 +1,50 @@
+actual pure-quintic fourth polynomial, nodal complement and zero-safe ordinal, source projections star [(13, 0, 3), (32, 0, 4), (31, 0, 4)] [148, 145, 252]
+original power field gcd with exact divisibility and full-primary upper degree fourth common γ 103 19
+original power field gcd with exact divisibility and full-primary upper degree with ordinal third true equation 103 19
+original power field gcd with exact divisibility and full-primary upper degree signed squarefree 21 3
+original power field gcd with exact divisibility and full-primary upper degree gamma 1 1
+original power field gcd with exact divisibility and full-primary upper degree early A/B difference 0 1
+original power field gcd with exact divisibility and full-primary upper degree terminal minus A 1 1
+original power field gcd with exact divisibility and full-primary upper degree terminal minus B 1 1
+original power field gcd with exact divisibility and full-primary upper degree penultimate minus A 1 3
+original power field gcd with exact divisibility and full-primary upper degree penultimate minus B 1 3
+original power field gcd with exact divisibility and full-primary upper degree quintic at A 0 1
+original power field gcd with exact divisibility and full-primary upper degree quintic at B 0 1
+original power field gcd with exact divisibility and full-primary upper degree quintic at c 5 3
+original power field gcd with exact divisibility and full-primary upper degree quintic at x 5 1
+original power field gcd with exact divisibility and full-primary upper degree tail alpha 0 1
+original power field gcd with exact divisibility and full-primary upper degree quadratic leading 0 1
+original power field gcd with exact divisibility and full-primary upper degree regular tail cross 0 1
+pure quintic original derivative-free common spectrum, squarefree before/after physical guards star 82 67
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+true pure quintic node squarefree signed gamma full leading star 1783 67 0
+actual fourth and fifth, true remaining monic cubic against both original tap rows star 1783 79 191 67 {1: 3, 2: 1, 3: 1, 5: 2, 11: 1, 38: 1} []
+source-bound CRT determinant/derivative receipt 1783 star literalFifth 67 bbe19f99d8fdae3c3d0050f8231b078f0130e9c584a35293e8b9b9fb89e38410
+true pure quintic node squarefree signed gamma full leading star 1783 67 0
+actual fourth and fifth, true remaining monic cubic against both original tap rows star 1783 -79 191 67 {1: 3, 2: 1, 3: 1, 5: 2, 11: 1, 38: 1} []
+source-bound CRT determinant/derivative receipt 1783 star literalFifth 67 bbe19f99d8fdae3c3d0050f8231b078f0130e9c584a35293e8b9b9fb89e38410
+actual pure-quintic fourth polynomial, nodal complement and zero-safe ordinal, source projections arithmetic [(13, 0, 3), (32, 0, 4), (31, 0, 4)] [148, 145, 252]
+original power field gcd with exact divisibility and full-primary upper degree fourth common γ 103 29
+original power field gcd with exact divisibility and full-primary upper degree with ordinal third true equation 103 29
+original power field gcd with exact divisibility and full-primary upper degree signed squarefree 21 5
+original power field gcd with exact divisibility and full-primary upper degree gamma 1 1
+original power field gcd with exact divisibility and full-primary upper degree early A/B difference 0 1
+original power field gcd with exact divisibility and full-primary upper degree terminal minus A 1 1
+original power field gcd with exact divisibility and full-primary upper degree terminal minus B 1 1
+original power field gcd with exact divisibility and full-primary upper degree penultimate minus A 1 3
+original power field gcd with exact divisibility and full-primary upper degree penultimate minus B 1 3
+original power field gcd with exact divisibility and full-primary upper degree quintic at A 0 1
+original power field gcd with exact divisibility and full-primary upper degree quintic at B 0 1
+original power field gcd with exact divisibility and full-primary upper degree quintic at c 5 3
+original power field gcd with exact divisibility and full-primary upper degree quintic at x 5 1
+original power field gcd with exact divisibility and full-primary upper degree tail alpha 0 1
+original power field gcd with exact divisibility and full-primary upper degree quadratic leading 0 1
+original power field gcd with exact divisibility and full-primary upper degree regular tail cross 0 1
+pure quintic original derivative-free common spectrum, squarefree before/after physical guards arithmetic 82 67
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+true pure quintic node squarefree signed gamma full leading arithmetic 1783 67 0
+actual fourth and fifth, true remaining monic cubic against both original tap rows arithmetic 1783 79 191 67 {1: 1, 2: 2, 5: 1, 57: 1} []
+source-bound CRT determinant/derivative receipt 1783 arithmetic literalFifth 67 78cd86ff924d99232bd848dde7d7b4d4cd37df35699648482839b0658a82009b
+true pure quintic node squarefree signed gamma full leading arithmetic 1783 67 0
+actual fourth and fifth, true remaining monic cubic against both original tap rows arithmetic 1783 -79 191 67 {1: 2, 4: 1, 8: 1, 9: 1, 44: 1} []
+source-bound CRT determinant/derivative receipt 1783 arithmetic literalFifth 67 1349c11236e544dc947b77cf5577614b61c4a7c3c30670d772694c368ff694c0

@@ -1,0 +1,4 @@
+direct 82-height reconstruction of both degree-80 parents and actual 5-peg cofactor, all 192 terminal/fifth embeddings star 65521 362 34073 192
+direct 82-height reconstruction of both degree-80 parents and actual 5-peg cofactor, all 192 terminal/fifth embeddings star 65521 -362 34073 192
+direct 82-height reconstruction of both degree-80 parents and actual 5-peg cofactor, all 192 terminal/fifth embeddings arithmetic 65521 362 34073 192
+direct 82-height reconstruction of both degree-80 parents and actual 5-peg cofactor, all 192 terminal/fifth embeddings arithmetic 65521 -362 34073 192

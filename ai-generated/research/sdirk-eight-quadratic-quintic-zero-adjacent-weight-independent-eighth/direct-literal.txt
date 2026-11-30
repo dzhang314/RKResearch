@@ -1,0 +1,8 @@
+independent five-peg Newton cofactor, actual fifth residual and 15 literal free taps; nonzero genuine b h A c^3 on every fitted tableau star 1783 79 191 72
+independent five-peg Newton cofactor, actual fifth residual and 15 literal free taps; nonzero genuine b h A c^3 on every fitted tableau star 1783 -79 191 72
+independent five-peg Newton cofactor, actual fifth residual and 15 literal free taps; nonzero genuine b h A c^3 on every fitted tableau arithmetic 1783 79 191 72
+independent five-peg Newton cofactor, actual fifth residual and 15 literal free taps; nonzero genuine b h A c^3 on every fitted tableau arithmetic 1783 -79 191 72
+independent five-peg Newton cofactor, actual fifth residual and 15 literal free taps; nonzero genuine b h A c^3 on every fitted tableau star 65521 181 34073 72
+independent five-peg Newton cofactor, actual fifth residual and 15 literal free taps; nonzero genuine b h A c^3 on every fitted tableau star 65521 -181 34073 72
+independent five-peg Newton cofactor, actual fifth residual and 15 literal free taps; nonzero genuine b h A c^3 on every fitted tableau arithmetic 65521 181 34073 72
+independent five-peg Newton cofactor, actual fifth residual and 15 literal free taps; nonzero genuine b h A c^3 on every fitted tableau arithmetic 65521 -181 34073 72

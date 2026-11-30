@@ -1,0 +1,4 @@
+E; S factor degrees [((5, 5, 0), 1)] [((15, 8, 0), 1)]
+Degree 10,45 factors independently irreducible mod 181,379.
+Degree-10 fibre exact e=d collision.
+Simple 103 place, d=77,e=26, nonaffine gate: [75, 70, 86, 65]

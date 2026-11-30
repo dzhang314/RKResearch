@@ -1,0 +1,27 @@
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+independent complete literal (g,s,y) arrays, monic-quintic determinant interpolation, and projected parents star 5023 849 3020
+original fifth/terminal field and actual sixth test star cubic 5023 849 3020 support 3 outcome [('sixth', 27)]
+original fifth/terminal field and actual sixth test star noncubic 5023 849 3020 support 66 outcome [('sixth', 66)]
+independent complete literal (g,s,y) arrays, monic-quintic determinant interpolation, and projected parents star 5023 4174 3020
+original fifth/terminal field and actual sixth test star cubic 5023 4174 3020 support 3 outcome [('sixth', 27)]
+original fifth/terminal field and actual sixth test star noncubic 5023 4174 3020 support 66 outcome [('sixth', 66)]
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+original g,y fourth projections; before and after the double monic cubic compensation [(12, 21), (12, 23), (12, 15), (12, 17)]
+independent complete literal (g,s,y) arrays, monic-quintic determinant interpolation, and projected parents arithmetic 5023 849 3020
+original fifth/terminal field and actual sixth test arithmetic cubic 5023 849 3020 support 3 outcome [('prior', 27)]
+original fifth/terminal field and actual sixth test arithmetic noncubic 5023 849 3020 support 117 outcome [('sixth', 117)]
+independent complete literal (g,s,y) arrays, monic-quintic determinant interpolation, and projected parents arithmetic 5023 4174 3020
+original fifth/terminal field and actual sixth test arithmetic cubic 5023 4174 3020 support 3 outcome [('prior', 27)]
+original fifth/terminal field and actual sixth test arithmetic noncubic 5023 4174 3020 support 117 outcome [('sixth', 117)]
+independent complete literal (g,s,y) arrays, monic-quintic determinant interpolation, and projected parents star 65521 181 34073
+original fifth/terminal field and actual sixth test star cubic 65521 181 34073 support 3 outcome [('sixth', 27)]
+original fifth/terminal field and actual sixth test star noncubic 65521 181 34073 support 66 outcome [('sixth', 66)]
+independent complete literal (g,s,y) arrays, monic-quintic determinant interpolation, and projected parents star 65521 65340 34073
+original fifth/terminal field and actual sixth test star cubic 65521 65340 34073 support 3 outcome [('sixth', 27)]
+original fifth/terminal field and actual sixth test star noncubic 65521 65340 34073 support 66 outcome [('sixth', 66)]
+independent complete literal (g,s,y) arrays, monic-quintic determinant interpolation, and projected parents arithmetic 65521 181 34073
+original fifth/terminal field and actual sixth test arithmetic cubic 65521 181 34073 support 3 outcome [('prior', 27)]
+original fifth/terminal field and actual sixth test arithmetic noncubic 65521 181 34073 support 117 outcome [('sixth', 117)]
+independent complete literal (g,s,y) arrays, monic-quintic determinant interpolation, and projected parents arithmetic 65521 65340 34073
+original fifth/terminal field and actual sixth test arithmetic cubic 65521 65340 34073 support 3 outcome [('prior', 27)]
+original fifth/terminal field and actual sixth test arithmetic noncubic 65521 65340 34073 support 117 outcome [('sixth', 117)]

@@ -1,0 +1,21 @@
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+original fifth/terminal field and actual sixth test star cubic 1031 279 316 support 3 outcome [('sixth', 27)]
+original fifth/terminal field and actual sixth test star noncubic 1031 279 316 support 66 outcome [('sixth', 66)]
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+original g,y fourth projections; before and after the double monic cubic compensation [(12, 21), (12, 23), (12, 15), (12, 17)]
+original fifth/terminal field and actual sixth test arithmetic cubic 1031 279 316 support 3 outcome [('prior', 27)]
+original fifth/terminal field and actual sixth test arithmetic noncubic 1031 279 316 support 117 outcome [('sixth', 117)]
+original fifth/terminal field and actual sixth test star cubic 1129 203 238 support 3 outcome [('sixth', 27)]
+original fifth/terminal field and actual sixth test star noncubic 1129 203 238 support 66 outcome [('sixth', 66)]
+original fifth/terminal field and actual sixth test arithmetic cubic 1129 203 238 support 3 outcome [('prior', 27)]
+original fifth/terminal field and actual sixth test arithmetic noncubic 1129 203 238 support 117 outcome [('sixth', 117)]
+packed arithmeticNoncubicOuter1031 77fdeb8c8d0c088d792b11b73e393bfb21699e2a55252c3a179b0f3fcc3b92d6
+packed arithmeticNoncubicOuter1129 7d90be9045c1127658c234318b75922b6ff90d1af6d186a4b4b98743f3629d7b
+packed arithmeticcubicSixth1031 41f5a906b5c3369a29a79d94790660de7e243ba3e3d782879a6abb81883ff39e
+packed arithmeticcubicSixth1129 2b8c3cedf85f736184ae9b126b4b22f72d240e7849f24799c89ceb3f770e3005
+packed arithmeticnoncubicSixth1031 9ed6d0656b3765ed6e746ec4a4775977e26ff65de1bd370006b962f0fcec9b49
+packed arithmeticnoncubicSixth1129 89e15274079a41cb949dd0472344bed1be8f37c773ff6c8a2914b34b6196507f
+packed starcubicSixth1031 29768a7fb2913e805b432d87f22d5949df4e6a3bfd54fd3a5419f0fe19017789
+packed starcubicSixth1129 a69d47c93dabaab6d0aac4030a1d050203c24f03ca344dd8f1c3758d513952ce
+packed starnoncubicSixth1031 6d7db4c29ce7d773de12341da91179582efc1fc42a61cb543ceadde8824aedb8
+packed starnoncubicSixth1129 3b658f1de459944f8962fd0e19840b3d93f54fecdc571b79fd7666ade0e6f1cd

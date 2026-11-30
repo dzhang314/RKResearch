@@ -1,0 +1,13 @@
+# Independent residual literal suffix replays
+dirk14-m5-offgrid-fixed-pair-exclusion 8
+dirk14-m5-two-two-zero-pool-escaping-offgrid-overlap 10
+Verified 2 direct mathematical endpoint manifests and all entries.
+202751: 30 ordered half guards product 142408; 30 unequal cardinal primitives product 106886.
+202987: 30 ordered half guards product 55768; 30 unequal cardinal primitives product 19420.
+1200 independent exact rational tap/moment checks (universal identities checked in Lean).
+dirk14-m5-offgrid-fixed-pair-exclusion 8
+dirk14-m5-two-two-zero-pool-escaping-offgrid-overlap 10
+Verified 2 direct mathematical endpoint manifests and all entries.
+202751: 30 ordered half guards product 142408; 30 unequal cardinal primitives product 106886.
+202987: 30 ordered half guards product 55768; 30 unequal cardinal primitives product 19420.
+1200 independent exact rational tap/moment checks (universal identities checked in Lean).

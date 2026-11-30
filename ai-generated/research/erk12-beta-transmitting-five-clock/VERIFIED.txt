@@ -1,0 +1,5 @@
+$ python3 -B check.py
+Transmitting head: all 1205 true Θ10 nulls; A[8,7]=1/210; nonzero ΘA ∝ Ω₀; literal size-eleven Θ failure.
+Literal twelve-row entrance: old V5 rank 6, true donor rank 9 after x,y,z, two independent actual affine errors.
+Exact ψ through degree 14; all twelve p masses live; three separate last clock brackets: [(8561/100000, 2141/25000), (31297/100000, 313/1000), (91389/100000, 2856/3125)]
+19 strict physical rows, independent exact leaf graft of 572 first-Beta flats through 11; 110 distinct products. Full Θ10 is literal early, not a flat check.

@@ -1,0 +1,8 @@
+$ python3 -B flat.py
+Eleven literal strict rows; actual through-five prefix ranks old/new = 7/10; two independent primitive error functions.
+First true clocks e,x,y,z: 2/7 3/7 4/7 0.719054471942
+All 200 actual profiles through eight have exact old-twin relation; square witness through size nine: -3.26258673375e-7
+Pure moments through 10; exact reference reproduction through 14; final real clock brackets: [(4659/50000, 9321/100000), (90171/100000, 45087/50000)]
+Literal leaf-graft replay: 572 first-Beta flats through 11; 337 true literal flat nulls through 10; 110 unique paid profiles. Only flats claimed.
+Exact independent physical flat flag ranks through 6,…,10: [13, 14, 15, 17, 18]
+This flat fixture already fails a true size-seven test: (((), (), (), (), ()),)

@@ -1,0 +1,82 @@
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+actual newly introduced fifth and two matched ordinary endpoints star 2 4 1031 279 316 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints star 2 5 1031 279 316 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints star 3 4 1031 279 316 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints star 3 5 1031 279 316 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints star 4 2 1031 279 316 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints star 4 3 1031 279 316 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints star 4 5 1031 279 316 complete original ordinal degree 6
+actual newly introduced fifth and two matched ordinary endpoints star 5 2 1031 279 316 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints star 5 3 1031 279 316 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints star 5 4 1031 279 316 complete original ordinal degree 6
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+actual newly introduced fifth and two matched ordinary endpoints arithmetic 2 4 1031 279 316 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints arithmetic 2 5 1031 279 316 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints arithmetic 3 4 1031 279 316 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints arithmetic 3 5 1031 279 316 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints arithmetic 4 2 1031 279 316 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints arithmetic 4 3 1031 279 316 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints arithmetic 4 5 1031 279 316 complete original ordinal degree 6
+actual newly introduced fifth and two matched ordinary endpoints arithmetic 5 2 1031 279 316 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints arithmetic 5 3 1031 279 316 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints arithmetic 5 4 1031 279 316 complete original ordinal degree 6
+actual newly introduced fifth and two matched ordinary endpoints star 2 4 1129 203 238 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints star 2 5 1129 203 238 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints star 3 4 1129 203 238 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints star 3 5 1129 203 238 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints star 4 2 1129 203 238 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints star 4 3 1129 203 238 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints star 4 5 1129 203 238 complete original ordinal degree 6
+actual newly introduced fifth and two matched ordinary endpoints star 5 2 1129 203 238 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints star 5 3 1129 203 238 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints star 5 4 1129 203 238 complete original ordinal degree 6
+actual newly introduced fifth and two matched ordinary endpoints arithmetic 2 4 1129 203 238 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints arithmetic 2 5 1129 203 238 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints arithmetic 3 4 1129 203 238 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints arithmetic 3 5 1129 203 238 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints arithmetic 4 2 1129 203 238 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints arithmetic 4 3 1129 203 238 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints arithmetic 4 5 1129 203 238 complete original ordinal degree 6
+actual newly introduced fifth and two matched ordinary endpoints arithmetic 5 2 1129 203 238 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints arithmetic 5 3 1129 203 238 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints arithmetic 5 4 1129 203 238 complete original ordinal degree 6
+packed arithmeticLast2Ninth4At1031 93ed5b97b4c5ea885a9027c4bf06f614c3c896aab2ac73022d9d3f019a796fcd
+packed arithmeticLast2Ninth4At1129 bb35c01e1ec73073369d65021ec686bb9b270c629a79c7a601390a45dbd99332
+packed arithmeticLast2Ninth5At1031 378e350a50c28c1f0df437387f099ce68bc6aad597dd999452f2b73ef7ba7f90
+packed arithmeticLast2Ninth5At1129 be1b8cce76eb7da0ce0436dace29e49af9c11dd0ea6f1903e2c42f289b9795a3
+packed arithmeticLast3Ninth4At1031 18eed1b11006d712c80290a57bfcc99aecaa13d25061dc1b8138c941147be0b3
+packed arithmeticLast3Ninth4At1129 72a825d284608d337113579de64beadbd43f00b7a9c3797a0e3a71b114633b7e
+packed arithmeticLast3Ninth5At1031 159ec9a54dfa0dae3016b11628ae263f2a18d0638c3953417979442fabfb1343
+packed arithmeticLast3Ninth5At1129 626c95467179d87b7b2ddbe3a979df3e2d6caaaa479b1617bfa44ea5cca9f7a6
+packed arithmeticLast4Ninth2At1031 a8a3f448af57472f952c8dc4f9aeccc442a202791aeb0c45df7e89c7faa7b453
+packed arithmeticLast4Ninth2At1129 4c5537c56dd6af2583240e3cdd38b49f962963f1d097aec207cc27372383a175
+packed arithmeticLast4Ninth3At1031 e4666c634de7f9d0979401246f72495653d6e0c7816e36400db7d2f0e256bf45
+packed arithmeticLast4Ninth3At1129 d232690c9adef32b3d4ccda4fbcb58fde47ffc3656bbb97e8c1879c32ca3deb4
+packed arithmeticLast4Ninth5At1031 5121017ea400a77363b34c2e333b54dfa1db8d701cd6043c58583d71269b4769
+packed arithmeticLast4Ninth5At1129 7a8595b74e4e3260cd4e1da577a3ecc3f64c73dbde21301d9be0a16a2c76e9bc
+packed arithmeticLast5Ninth2At1031 158da286d148151abb9ba97dfd85df06a42b8675e4560e859deffd7e63531e2a
+packed arithmeticLast5Ninth2At1129 d6e37f8efb0686644b213aa3712db61684e27d1049f270c8a2b2284d32d88f65
+packed arithmeticLast5Ninth3At1031 2270695c4a69ab20c3259386b4addeaf3474c2364b52f3c290592a5087dd0007
+packed arithmeticLast5Ninth3At1129 bc6335197c1eaaa4565bed1fff93f48de8e3a77c0959adf24a0d510569e293ca
+packed arithmeticLast5Ninth4At1031 4deecdeb3dfbf7d9c6aa7725c65c9756deb1fcb0074c07576dac4fbb6395d072
+packed arithmeticLast5Ninth4At1129 b1fc4fbac3f288b0fcde98e59eba88f706bf7cb341024c4172682a7fca01cdf9
+packed starLast2Ninth4At1031 e31acd6e5657eecc421bff0fb3d3812517267f248c219475141fdea0d4300ef4
+packed starLast2Ninth4At1129 ce1e3ac4323931ef277332e7855f43f5ebe02ba4767901a67c57e80f60670b33
+packed starLast2Ninth5At1031 3fd2cc49e0f74dbefbe601aee4b0777ac9ad00f7dacd423acb4d49ee146835dd
+packed starLast2Ninth5At1129 ac108069b57ad98a98e1aca9052708e4cdc25daa95b461542665340627b39a84
+packed starLast3Ninth4At1031 a9765266ba14b439193859218342ba4c876ca566ae4e78a0212f2d57ba649b45
+packed starLast3Ninth4At1129 41337cc3af7cfbe18a4eed4def187a4a54dcba4110b545b3a3a9f37b4ed4561f
+packed starLast3Ninth5At1031 df2ae97d6230e05c8f398108c10925f815ccaa0c664732d1f2b2b559e9925d1d
+packed starLast3Ninth5At1129 12224a32076130414851f516e44aa6c1365b3e472d8075bef1e31d2e9cfa0696
+packed starLast4Ninth2At1031 ce1498ec7da4f192038005ca96e4499ab96fc2bce5449ff7e2fc57d44ef80bfa
+packed starLast4Ninth2At1129 3c815f24d6aa2e61c19c8dbea5baa3e80f9fc19496542b6d6a7a8eb65c2010ad
+packed starLast4Ninth3At1031 4e2eab81b4f2bb6c75ce3f6896fd8cd165127445127d8ad6b6228b31b5523bf7
+packed starLast4Ninth3At1129 c23f63f112a5f45c0a5ede3407e3e3404808478b66fbaf4fce06b6835338e1c4
+packed starLast4Ninth5At1031 aa39fa6acc96d4fca7c6e81b61ac6b92d2a9684d28e8bc8d9d4e9326e7cc904a
+packed starLast4Ninth5At1129 aa7e8f2321927f81a205d513a98cf48ca5c1add625b6f0fb2ad6bdbb98ea1c5c
+packed starLast5Ninth2At1031 180062282d6d7e5bb3734913af4c56e6b2798e289941175346506a963cec0188
+packed starLast5Ninth2At1129 54867494bd4efc58b5f69a282a113931333a8623059c0800418de4d9be0576e9
+packed starLast5Ninth3At1031 ca0f94c170da1a0356a7a095232858abc55cf1facf96a666112596f86b839032
+packed starLast5Ninth3At1129 454ab4217227deed2d0f8242b1d6b69546dc5860fc13f943f1906c92e80a57d2
+packed starLast5Ninth4At1031 1b0a26d39aadee7a91c72914355960a926ae48ddfa5f2ee3303742fd9d675ce2
+packed starLast5Ninth4At1129 f6c2a65d8396c04746043d723973a5ed8ae03d758f570833db12824afaf9363f

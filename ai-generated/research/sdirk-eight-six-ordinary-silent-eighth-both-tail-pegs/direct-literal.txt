@@ -1,0 +1,90 @@
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+actual newly introduced fifth and two matched ordinary endpoints star 2 4 5023 849 3020 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints star 2 5 5023 849 3020 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints star 3 4 5023 849 3020 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints star 3 5 5023 849 3020 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints star 4 2 5023 849 3020 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints star 4 3 5023 849 3020 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints star 4 5 5023 849 3020 complete original ordinal degree 6
+actual newly introduced fifth and two matched ordinary endpoints star 5 2 5023 849 3020 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints star 5 3 5023 849 3020 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints star 5 4 5023 849 3020 complete original ordinal degree 6
+all ten directed matched-endpoint fifth laws reconstructed from physical taps; all masked triple determinants nonzero star 5023 849 3020
+actual newly introduced fifth and two matched ordinary endpoints star 2 4 5023 4174 3020 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints star 2 5 5023 4174 3020 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints star 3 4 5023 4174 3020 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints star 3 5 5023 4174 3020 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints star 4 2 5023 4174 3020 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints star 4 3 5023 4174 3020 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints star 4 5 5023 4174 3020 complete original ordinal degree 6
+actual newly introduced fifth and two matched ordinary endpoints star 5 2 5023 4174 3020 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints star 5 3 5023 4174 3020 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints star 5 4 5023 4174 3020 complete original ordinal degree 6
+all ten directed matched-endpoint fifth laws reconstructed from physical taps; all masked triple determinants nonzero star 5023 4174 3020
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+actual newly introduced fifth and two matched ordinary endpoints arithmetic 2 4 5023 849 3020 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints arithmetic 2 5 5023 849 3020 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints arithmetic 3 4 5023 849 3020 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints arithmetic 3 5 5023 849 3020 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints arithmetic 4 2 5023 849 3020 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints arithmetic 4 3 5023 849 3020 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints arithmetic 4 5 5023 849 3020 complete original ordinal degree 6
+actual newly introduced fifth and two matched ordinary endpoints arithmetic 5 2 5023 849 3020 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints arithmetic 5 3 5023 849 3020 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints arithmetic 5 4 5023 849 3020 complete original ordinal degree 6
+all ten directed matched-endpoint fifth laws reconstructed from physical taps; all masked triple determinants nonzero arithmetic 5023 849 3020
+actual newly introduced fifth and two matched ordinary endpoints arithmetic 2 4 5023 4174 3020 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints arithmetic 2 5 5023 4174 3020 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints arithmetic 3 4 5023 4174 3020 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints arithmetic 3 5 5023 4174 3020 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints arithmetic 4 2 5023 4174 3020 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints arithmetic 4 3 5023 4174 3020 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints arithmetic 4 5 5023 4174 3020 complete original ordinal degree 6
+actual newly introduced fifth and two matched ordinary endpoints arithmetic 5 2 5023 4174 3020 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints arithmetic 5 3 5023 4174 3020 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints arithmetic 5 4 5023 4174 3020 complete original ordinal degree 6
+all ten directed matched-endpoint fifth laws reconstructed from physical taps; all masked triple determinants nonzero arithmetic 5023 4174 3020
+actual newly introduced fifth and two matched ordinary endpoints star 2 4 65521 181 34073 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints star 2 5 65521 181 34073 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints star 3 4 65521 181 34073 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints star 3 5 65521 181 34073 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints star 4 2 65521 181 34073 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints star 4 3 65521 181 34073 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints star 4 5 65521 181 34073 complete original ordinal degree 6
+actual newly introduced fifth and two matched ordinary endpoints star 5 2 65521 181 34073 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints star 5 3 65521 181 34073 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints star 5 4 65521 181 34073 complete original ordinal degree 6
+all ten directed matched-endpoint fifth laws reconstructed from physical taps; all masked triple determinants nonzero star 65521 181 34073
+actual newly introduced fifth and two matched ordinary endpoints star 2 4 65521 65340 34073 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints star 2 5 65521 65340 34073 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints star 3 4 65521 65340 34073 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints star 3 5 65521 65340 34073 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints star 4 2 65521 65340 34073 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints star 4 3 65521 65340 34073 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints star 4 5 65521 65340 34073 complete original ordinal degree 6
+actual newly introduced fifth and two matched ordinary endpoints star 5 2 65521 65340 34073 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints star 5 3 65521 65340 34073 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints star 5 4 65521 65340 34073 complete original ordinal degree 6
+all ten directed matched-endpoint fifth laws reconstructed from physical taps; all masked triple determinants nonzero star 65521 65340 34073
+actual newly introduced fifth and two matched ordinary endpoints arithmetic 2 4 65521 181 34073 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints arithmetic 2 5 65521 181 34073 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints arithmetic 3 4 65521 181 34073 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints arithmetic 3 5 65521 181 34073 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints arithmetic 4 2 65521 181 34073 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints arithmetic 4 3 65521 181 34073 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints arithmetic 4 5 65521 181 34073 complete original ordinal degree 6
+actual newly introduced fifth and two matched ordinary endpoints arithmetic 5 2 65521 181 34073 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints arithmetic 5 3 65521 181 34073 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints arithmetic 5 4 65521 181 34073 complete original ordinal degree 6
+all ten directed matched-endpoint fifth laws reconstructed from physical taps; all masked triple determinants nonzero arithmetic 65521 181 34073
+actual newly introduced fifth and two matched ordinary endpoints arithmetic 2 4 65521 65340 34073 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints arithmetic 2 5 65521 65340 34073 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints arithmetic 3 4 65521 65340 34073 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints arithmetic 3 5 65521 65340 34073 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints arithmetic 4 2 65521 65340 34073 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints arithmetic 4 3 65521 65340 34073 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints arithmetic 4 5 65521 65340 34073 complete original ordinal degree 6
+actual newly introduced fifth and two matched ordinary endpoints arithmetic 5 2 65521 65340 34073 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints arithmetic 5 3 65521 65340 34073 complete original ordinal degree 2
+actual newly introduced fifth and two matched ordinary endpoints arithmetic 5 4 65521 65340 34073 complete original ordinal degree 6
+all ten directed matched-endpoint fifth laws reconstructed from physical taps; all masked triple determinants nonzero arithmetic 65521 65340 34073

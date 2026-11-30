@@ -1,0 +1,7 @@
+rho_minus: 85 old rooted copy profiles pure; size-seven pure-residual rank four.
+Nonzero old pure-residual counts [0, 0, 0, 0, 0, 15, 48] ; dirty quotient rank 3
+rho_plus: 85 old rooted copy profiles pure; size-seven pure-residual rank four.
+Nonzero old pure-residual counts [0, 0, 0, 0, 0, 15, 48] ; dirty quotient rank 3
+rho_negative: 85 old rooted copy profiles pure; size-seven pure-residual rank four.
+Nonzero old pure-residual counts [0, 0, 0, 0, 0, 15, 48] ; dirty quotient rank 2
+Passive fourth exact evaluator; single primitive defect 71/264 times the degree-five decoder row.

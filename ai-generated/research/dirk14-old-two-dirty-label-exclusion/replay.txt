@@ -1,0 +1,4 @@
+true first pseudoclean two-tap guards and actual delayed mark magnitude
+both true delayed-nonflat repeat quartic gates are strict nonzero
+early Simpson pair prevents the first separated nominally-clean clock
+no proportional moments for two distinct nominally-clean labels

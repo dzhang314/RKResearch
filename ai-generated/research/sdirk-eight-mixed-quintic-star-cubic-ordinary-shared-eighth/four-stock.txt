@@ -1,0 +1,196 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusMainCubicSharedEmpty :
+  RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.gate 1031
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusMainf
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusMainh
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusMainu
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusMainv
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusMaina =
+    true
+RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusMainCubicSharedEmpty :
+  RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.gate 1031
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusMainf
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusMainh
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusMainu
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusMainv
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusMaina =
+    true
+RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusControlCubicSharedEmpty :
+  RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.gate 1783
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusControlf
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusControlh
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusControlu
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusControlv
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusControla =
+    true
+RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusControlCubicSharedEmpty :
+  RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.gate 1783
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusControlf
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusControlh
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusControlu
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusControlv
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusControla =
+    true
+RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusAlternateCubicSharedEmpty :
+  RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.gate 65521
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusAlternatef
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusAlternateh
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusAlternateu
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusAlternatev
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusAlternatea =
+    true
+RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusAlternateCubicSharedEmpty :
+  RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.gate 65521
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusAlternatef
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusAlternateh
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusAlternateu
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusAlternatev
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusAlternatea =
+    true
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusMainCubicSharedEmpty :
+  RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.gate 1031
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusMainf
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusMainh
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusMainu
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusMainv
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusMaina =
+    true
+RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusMainCubicSharedEmpty :
+  RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.gate 1031
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusMainf
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusMainh
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusMainu
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusMainv
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusMaina =
+    true
+RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusControlCubicSharedEmpty :
+  RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.gate 1783
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusControlf
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusControlh
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusControlu
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusControlv
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusControla =
+    true
+RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusControlCubicSharedEmpty :
+  RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.gate 1783
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusControlf
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusControlh
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusControlu
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusControlv
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusControla =
+    true
+RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusAlternateCubicSharedEmpty :
+  RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.gate 65521
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusAlternatef
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusAlternateh
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusAlternateu
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusAlternatev
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusAlternatea =
+    true
+RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusAlternateCubicSharedEmpty :
+  RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.gate 65521
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusAlternatef
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusAlternateh
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusAlternateu
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusAlternatev
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusAlternatea =
+    true
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusMainCubicSharedEmpty :
+  RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.gate 1031
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusMainf
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusMainh
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusMainu
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusMainv
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusMaina =
+    true
+RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusMainCubicSharedEmpty :
+  RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.gate 1031
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusMainf
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusMainh
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusMainu
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusMainv
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusMaina =
+    true
+RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusControlCubicSharedEmpty :
+  RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.gate 1783
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusControlf
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusControlh
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusControlu
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusControlv
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusControla =
+    true
+RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusControlCubicSharedEmpty :
+  RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.gate 1783
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusControlf
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusControlh
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusControlu
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusControlv
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusControla =
+    true
+RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusAlternateCubicSharedEmpty :
+  RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.gate 65521
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusAlternatef
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusAlternateh
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusAlternateu
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusAlternatev
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusAlternatea =
+    true
+RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusAlternateCubicSharedEmpty :
+  RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.gate 65521
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusAlternatef
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusAlternateh
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusAlternateu
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusAlternatev
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusAlternatea =
+    true
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusMainCubicSharedEmpty :
+  RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.gate 1031
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusMainf
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusMainh
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusMainu
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusMainv
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusMaina =
+    true
+RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusMainCubicSharedEmpty :
+  RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.gate 1031
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusMainf
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusMainh
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusMainu
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusMainv
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusMaina =
+    true
+RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusControlCubicSharedEmpty :
+  RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.gate 1783
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusControlf
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusControlh
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusControlu
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusControlv
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusControla =
+    true
+RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusControlCubicSharedEmpty :
+  RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.gate 1783
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusControlf
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusControlh
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusControlu
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusControlv
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusControla =
+    true
+RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusAlternateCubicSharedEmpty :
+  RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.gate 65521
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusAlternatef
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusAlternateh
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusAlternateu
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusAlternatev
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starMinusAlternatea =
+    true
+RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusAlternateCubicSharedEmpty :
+  RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.gate 65521
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusAlternatef
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusAlternateh
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusAlternateu
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusAlternatev
+      RKCert.Portable.SDIRK8MixedQuinticStarCubicSharedEighth.starPlusAlternatea =
+    true

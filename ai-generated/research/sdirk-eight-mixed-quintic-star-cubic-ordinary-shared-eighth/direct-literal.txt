@@ -1,0 +1,26 @@
+four independently rebuilt symmetric parents: 40 heights, nine marked clocks, seven actual split head products with holdouts [((9, 3, 0), '6ed516da40adaab1cd227e78edece4e6ad24602ddcd657e6f06aca91ea2b68de'), ((20, 6, 2), 'a9c4336c98cd145ab8768b6806e973403e4f548828220b35ea35a20ba18abc22'), ((38, 7, 5), '13453ee2df07d867375644f8fb3ec4b49c060da087f0759181f01ceae4d5af5c'), ((38, 7, 5), '8d1006d3c696b405cc399cb68e350f6476a8bc69cf88e6b4b5ff7073e1b79c50')]
+true symmetric original raw/paid/reduced 0 (0, 9, 3, 0, 0) [] (0, 9, 3, 0, 0) 34
+true symmetric original raw/paid/reduced 1 (2, 20, 6, 2, 0) [] (2, 20, 6, 2, 0) 1113
+true symmetric original raw/paid/reduced 2 (0, 58, 7, 5, 0) [('d2', 5)] (0, 38, 7, 5, 0) 1722
+true symmetric original raw/paid/reduced 3 (2, 58, 7, 5, 0) [('d2', 5)] (2, 38, 7, 5, 0) 5046
+source-height images and complete yes/yes gcd 65521 34073 414
+original Q(t) factor split; degree, leading, F, false common quadratic, collinear affine, regular 27 205 3 0 1 2
+collinear actual reduced denominator linear coefficient is a true degree-one product exclusion, paid homogeneous rear divides it in each u coordinate; retained G grades [1, 1, 1]
+original component and honest surviving cardinal controls 65521 27 205 total final before cardinal check 0 [(1, [(False, 0, []), (True, 1, [(1, 1, 0, [])])]), (3, [(False, 0, []), (True, 1, [(1, 1, 0, [])])]), (7, [(False, 0, []), (True, 1, [(1, 1, 0, [])])]), (16, [(False, 0, []), (True, 1, [(1, 1, 0, [])])])]
+original Q(t) factor split; degree, leading, F, false common quadratic, collinear affine, regular 27 1 3 0 0 3
+original alternate monic-27 suffix split 1+2; true D(s) factor removes the false product from G at each marked-clock coefficient over the degree-one suffix
+original component and honest surviving cardinal controls 65521 27 1 total final before cardinal check 0 [(4, [(False, 3, [(1, 1, 0, []), (2, 1, 0, [])])]), (5, [(False, 3, [(3, 1, 0, [])])])]
+original Q(t) factor split; degree, leading, F, false common quadratic, collinear affine, regular 9 10 3 2 0 1
+original component and honest surviving cardinal controls 65521 9 10 total final before cardinal check 0 [(1, [(False, 0, [])]), (2, [(False, 0, [])]), (6, [(False, 0, [])])]
+source-bound CRT determinant/derivative receipt 65521 starPlusAlternate trueCubicSharedFifth 63 89cfae77afdac3dbbe277917708be2f1a8799c23072880578c3094a1e47fc3f5
+source-height images and complete yes/yes gcd 65521 34073 414
+original Q(t) factor split; degree, leading, F, false common quadratic, collinear affine, regular 27 205 3 0 1 2
+collinear actual reduced denominator linear coefficient is a true degree-one product exclusion, paid homogeneous rear divides it in each u coordinate; retained G grades [1, 1, 1]
+original component and honest surviving cardinal controls 65521 27 205 total final before cardinal check 0 [(1, [(False, 0, []), (True, 1, [(1, 1, 0, [])])]), (3, [(False, 0, []), (True, 1, [(1, 1, 0, [])])]), (7, [(False, 0, []), (True, 1, [(1, 1, 0, [])])]), (16, [(False, 0, []), (True, 1, [(1, 1, 0, [])])])]
+original Q(t) factor split; degree, leading, F, false common quadratic, collinear affine, regular 27 1 3 0 0 3
+original alternate monic-27 suffix split 1+2; true D(s) factor removes the false product from G at each marked-clock coefficient over the degree-one suffix
+original component and honest surviving cardinal controls 65521 27 1 total final before cardinal check 0 [(4, [(False, 3, [(1, 1, 0, []), (2, 1, 0, [])])]), (5, [(False, 3, [(3, 1, 0, [])])])]
+original Q(t) factor split; degree, leading, F, false common quadratic, collinear affine, regular 9 10 3 2 0 1
+original component and honest surviving cardinal controls 65521 9 10 total final before cardinal check 0 [(1, [(False, 0, [])]), (2, [(False, 0, [])]), (6, [(False, 0, [])])]
+source-bound CRT determinant/derivative receipt 65521 starMinusAlternate trueCubicSharedFifth 63 89cfae77afdac3dbbe277917708be2f1a8799c23072880578c3094a1e47fc3f5
+independent four-nonhole interpolation, all three original terminal fields and every active-product denominator checked

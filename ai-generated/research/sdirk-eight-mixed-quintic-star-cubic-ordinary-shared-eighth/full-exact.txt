@@ -1,0 +1,78 @@
+true symmetric original raw/paid/reduced 0 (0, 9, 3, 0, 0) [] (0, 9, 3, 0, 0) 34
+true symmetric original raw/paid/reduced 1 (2, 20, 6, 2, 0) [] (2, 20, 6, 2, 0) 1113
+true symmetric original raw/paid/reduced 2 (0, 58, 7, 5, 0) [('d2', 5)] (0, 38, 7, 5, 0) 1722
+true symmetric original raw/paid/reduced 3 (2, 58, 7, 5, 0) [('d2', 5)] (2, 38, 7, 5, 0) 5046
+original exact inner mixed-height bounds (2, 174, 44, 0, 0) 20787 outer tropical 789
+original exact inner mixed-height bounds (2, 174, 44, 0, 0) 20787 outer tropical 789
+start exact degree-three vs 44 outer 0
+exact true symmetric height 0 (2, 759, 0, 0, 0) 2280
+exact norm degree 2277
+start exact degree-three vs 44 outer 1
+exact true symmetric height 1 (2, 759, 0, 0, 0) 2280
+exact norm degree 2277
+rational gcd exact grade 1242
+rational height factors degree/mult [(27, 3), (27, 3), (9, 24), (4, 90), (1, 504)]
+factor 27 3 large
+factor 27 3 large
+factor 9 24 large
+factor 4 90 x^4 + (-16)*x^3 + 126*x^2 + (-536)*x + 1001
+factor 1 504 x + 1
+exact real root counts before genuine final constraints [(27, 205, 9), (27, 1, 13), (9, 10, 5), (4, 1, 0), (1, 1, 1)]
+source-height images and complete yes/yes gcd 1031 316 414
+original Q(t) factor split; degree, leading, F, false common quadratic, collinear affine, regular 27 205 3 0 1 2
+collinear actual reduced denominator linear coefficient is a true degree-one product exclusion, paid homogeneous rear divides it in each u coordinate; retained G grades [1, 1, 1]
+original component and honest surviving cardinal controls 1031 27 205 total final before cardinal check 0 [(4, [(False, 0, []), (True, 1, [(1, 1, 0, [])])]), (4, [(False, 0, []), (True, 1, [(1, 1, 0, [])])]), (7, [(False, 0, []), (True, 1, [(1, 1, 0, [])])]), (12, [(False, 0, []), (True, 1, [(1, 1, 0, [])])])]
+original Q(t) factor split; degree, leading, F, false common quadratic, collinear affine, regular 27 1 3 0 0 3
+original component and honest surviving cardinal controls 1031 27 1 total final before cardinal check 27 [(1, [(False, 3, [(3, 1, 1, [(1, 1, 'true cardinal unit')])])]), (2, [(False, 3, [(3, 1, 1, [(1, 1, 'true cardinal unit')])])]), (6, [(False, 3, [(1, 1, 1, [(1, 1, 'true cardinal unit')]), (2, 1, 1, [(1, 1, 'true cardinal unit')])])])]
+original Q(t) factor split; degree, leading, F, false common quadratic, collinear affine, regular 9 10 3 2 0 1
+original component and honest surviving cardinal controls 1031 9 10 total final before cardinal check 0 [(2, [(False, 0, [])]), (2, [(False, 0, [])]), (5, [(False, 0, [])])]
+source-bound CRT determinant/derivative receipt 1031 starPlusMain trueCubicSharedFifth 63 37b5366d4485b6ae848ddac0c5e8bec42f8579eb50a361c03664bcc33889e371
+source-height images and complete yes/yes gcd 1031 316 414
+original Q(t) factor split; degree, leading, F, false common quadratic, collinear affine, regular 27 205 3 0 1 2
+collinear actual reduced denominator linear coefficient is a true degree-one product exclusion, paid homogeneous rear divides it in each u coordinate; retained G grades [1, 1, 1]
+original component and honest surviving cardinal controls 1031 27 205 total final before cardinal check 0 [(4, [(False, 0, []), (True, 1, [(1, 1, 0, [])])]), (4, [(False, 0, []), (True, 1, [(1, 1, 0, [])])]), (7, [(False, 0, []), (True, 1, [(1, 1, 0, [])])]), (12, [(False, 0, []), (True, 1, [(1, 1, 0, [])])])]
+original Q(t) factor split; degree, leading, F, false common quadratic, collinear affine, regular 27 1 3 0 0 3
+original component and honest surviving cardinal controls 1031 27 1 total final before cardinal check 27 [(1, [(False, 3, [(3, 1, 1, [(1, 1, 'true cardinal unit')])])]), (2, [(False, 3, [(3, 1, 1, [(1, 1, 'true cardinal unit')])])]), (6, [(False, 3, [(1, 1, 1, [(1, 1, 'true cardinal unit')]), (2, 1, 1, [(1, 1, 'true cardinal unit')])])])]
+original Q(t) factor split; degree, leading, F, false common quadratic, collinear affine, regular 9 10 3 2 0 1
+original component and honest surviving cardinal controls 1031 9 10 total final before cardinal check 0 [(2, [(False, 0, [])]), (2, [(False, 0, [])]), (5, [(False, 0, [])])]
+source-bound CRT determinant/derivative receipt 1031 starMinusMain trueCubicSharedFifth 63 a7ee2c4ce8c5352a852b38ee6d4ed97a4ab0598b72105ef786d87155fe7b30bb
+source-height images and complete yes/yes gcd 1783 191 414
+original Q(t) factor split; degree, leading, F, false common quadratic, collinear affine, regular 27 205 3 0 1 2
+collinear actual reduced denominator linear coefficient is a true degree-one product exclusion, paid homogeneous rear divides it in each u coordinate; retained G grades [1, 1, 1]
+original component and honest surviving cardinal controls 1783 27 205 total final before cardinal check 0 [(1, [(False, 0, []), (True, 1, [(1, 1, 0, [])])]), (1, [(False, 0, []), (True, 1, [(1, 1, 0, [])])]), (3, [(False, 0, []), (True, 1, [(1, 1, 0, [])])]), (22, [(False, 0, []), (True, 1, [(1, 1, 0, [])])])]
+original Q(t) factor split; degree, leading, F, false common quadratic, collinear affine, regular 27 1 3 0 0 3
+original component and honest surviving cardinal controls 1783 27 1 total final before cardinal check 27 [(1, [(False, 3, [(3, 1, 1, [(1, 1, 'true cardinal unit')])])]), (8, [(False, 3, [(3, 1, 1, [(1, 1, 'true cardinal unit')])])])]
+original Q(t) factor split; degree, leading, F, false common quadratic, collinear affine, regular 9 10 3 2 0 1
+original component and honest surviving cardinal controls 1783 9 10 total final before cardinal check 0 [(2, [(False, 0, [])]), (7, [(False, 0, [])])]
+source-bound CRT determinant/derivative receipt 1783 starPlusControl trueCubicSharedFifth 63 3c79b0f7566e4b81e8c48f3229f9b7c9062d22575ba8a5be71d74ef5d405ad57
+source-height images and complete yes/yes gcd 1783 191 414
+original Q(t) factor split; degree, leading, F, false common quadratic, collinear affine, regular 27 205 3 0 1 2
+collinear actual reduced denominator linear coefficient is a true degree-one product exclusion, paid homogeneous rear divides it in each u coordinate; retained G grades [1, 1, 1]
+original component and honest surviving cardinal controls 1783 27 205 total final before cardinal check 0 [(1, [(False, 0, []), (True, 1, [(1, 1, 0, [])])]), (1, [(False, 0, []), (True, 1, [(1, 1, 0, [])])]), (3, [(False, 0, []), (True, 1, [(1, 1, 0, [])])]), (22, [(False, 0, []), (True, 1, [(1, 1, 0, [])])])]
+original Q(t) factor split; degree, leading, F, false common quadratic, collinear affine, regular 27 1 3 0 0 3
+original component and honest surviving cardinal controls 1783 27 1 total final before cardinal check 27 [(1, [(False, 3, [(3, 1, 1, [(1, 1, 'true cardinal unit')])])]), (8, [(False, 3, [(3, 1, 1, [(1, 1, 'true cardinal unit')])])])]
+original Q(t) factor split; degree, leading, F, false common quadratic, collinear affine, regular 9 10 3 2 0 1
+original component and honest surviving cardinal controls 1783 9 10 total final before cardinal check 0 [(2, [(False, 0, [])]), (7, [(False, 0, [])])]
+source-bound CRT determinant/derivative receipt 1783 starMinusControl trueCubicSharedFifth 63 ea682562afd518332d777cac86349b9113c05e8e2226d4bd39034072bf2c11f7
+source-height images and complete yes/yes gcd 65521 34073 414
+original Q(t) factor split; degree, leading, F, false common quadratic, collinear affine, regular 27 205 3 0 1 2
+collinear actual reduced denominator linear coefficient is a true degree-one product exclusion, paid homogeneous rear divides it in each u coordinate; retained G grades [1, 1, 1]
+original component and honest surviving cardinal controls 65521 27 205 total final before cardinal check 0 [(1, [(False, 0, []), (True, 1, [(1, 1, 0, [])])]), (3, [(False, 0, []), (True, 1, [(1, 1, 0, [])])]), (7, [(False, 0, []), (True, 1, [(1, 1, 0, [])])]), (16, [(False, 0, []), (True, 1, [(1, 1, 0, [])])])]
+original Q(t) factor split; degree, leading, F, false common quadratic, collinear affine, regular 27 1 3 0 0 3
+original alternate monic-27 suffix split 1+2; true D(s) factor removes the false product from G at each marked-clock coefficient over the degree-one suffix
+original component and honest surviving cardinal controls 65521 27 1 total final before cardinal check 0 [(4, [(False, 3, [(1, 1, 0, []), (2, 1, 0, [])])]), (5, [(False, 3, [(3, 1, 0, [])])])]
+original Q(t) factor split; degree, leading, F, false common quadratic, collinear affine, regular 9 10 3 2 0 1
+original component and honest surviving cardinal controls 65521 9 10 total final before cardinal check 0 [(1, [(False, 0, [])]), (2, [(False, 0, [])]), (6, [(False, 0, [])])]
+source-bound CRT determinant/derivative receipt 65521 starPlusAlternate trueCubicSharedFifth 63 89cfae77afdac3dbbe277917708be2f1a8799c23072880578c3094a1e47fc3f5
+source-height images and complete yes/yes gcd 65521 34073 414
+original Q(t) factor split; degree, leading, F, false common quadratic, collinear affine, regular 27 205 3 0 1 2
+collinear actual reduced denominator linear coefficient is a true degree-one product exclusion, paid homogeneous rear divides it in each u coordinate; retained G grades [1, 1, 1]
+original component and honest surviving cardinal controls 65521 27 205 total final before cardinal check 0 [(1, [(False, 0, []), (True, 1, [(1, 1, 0, [])])]), (3, [(False, 0, []), (True, 1, [(1, 1, 0, [])])]), (7, [(False, 0, []), (True, 1, [(1, 1, 0, [])])]), (16, [(False, 0, []), (True, 1, [(1, 1, 0, [])])])]
+original Q(t) factor split; degree, leading, F, false common quadratic, collinear affine, regular 27 1 3 0 0 3
+original alternate monic-27 suffix split 1+2; true D(s) factor removes the false product from G at each marked-clock coefficient over the degree-one suffix
+original component and honest surviving cardinal controls 65521 27 1 total final before cardinal check 0 [(4, [(False, 3, [(1, 1, 0, []), (2, 1, 0, [])])]), (5, [(False, 3, [(3, 1, 0, [])])])]
+original Q(t) factor split; degree, leading, F, false common quadratic, collinear affine, regular 9 10 3 2 0 1
+original component and honest surviving cardinal controls 65521 9 10 total final before cardinal check 0 [(1, [(False, 0, [])]), (2, [(False, 0, [])]), (6, [(False, 0, [])])]
+source-bound CRT determinant/derivative receipt 65521 starMinusAlternate trueCubicSharedFifth 63 89cfae77afdac3dbbe277917708be2f1a8799c23072880578c3094a1e47fc3f5
+third-place full parent digests ['6ed516da40adaab1cd227e78edece4e6ad24602ddcd657e6f06aca91ea2b68de', 'a9c4336c98cd145ab8768b6806e973403e4f548828220b35ea35a20ba18abc22', '13453ee2df07d867375644f8fb3ec4b49c060da087f0759181f01ceae4d5af5c', '8d1006d3c696b405cc399cb68e350f6476a8bc69cf88e6b4b5ff7073e1b79c50']
+six complete residual degree-63 source-bound receipts: two cardinal places and one separate lost-fourth-pivot proof

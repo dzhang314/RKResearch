@@ -1,0 +1,199 @@
+{
+  "version": 1,
+  "baseline": "aa750780ff73afa06286e6e26b21424663de37bb",
+  "relativeTo": "ai-generated/research",
+  "lean": {
+    "release": "4.36.0",
+    "commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+  },
+  "projectImportsAlreadyInBaseline": {
+    "ERK12OriginalTransposeMaximum": {
+      "source": "ai-generated/research/erk12-native-strict-transpose-ceiling/ERK12OriginalTransposeMaximum.lean",
+      "sha256": "605b4d674328446b6f8c3f5a7709b466b090012b562f7cc671fa82f384126661"
+    },
+    "ERK12PaidAdjointSlice": {
+      "source": "ai-generated/research/erk12-native-paid-adjoint-slice/ERK12PaidAdjointSlice.lean",
+      "sha256": "370d60b4e025f75bb48d42ba33d84362bf9c2cac7c8f6f667830a4c756eb6a99"
+    },
+    "ERK12RawAffineZeroCalibration": {
+      "source": "ai-generated/research/erk12-native-raw-affine-donor-calibration/ERK12RawAffineZeroCalibration.lean",
+      "sha256": "ed2b74d7d32bc2d7d75ef4726481be7a23a6f1b9db786624153e24734a80fa31"
+    },
+    "ERK12RawProtectedFiveHReads": {
+      "source": "ai-generated/research/erk12-native-raw-protected-five-h/ERK12RawProtectedFiveHReads.lean",
+      "sha256": "e3067d11930edb15b94db7a70b511b58e0b35d071856b5dee2977670fe8418be"
+    },
+    "ERK12RawProtectedReadBase": {
+      "source": "ai-generated/research/erk12-native-raw-protected-linear-read/ERK12RawProtectedReadBase.lean",
+      "sha256": "0a07f3539f798f1bfdb9ac9f00d66662d646cfc0014db3f9d55ff5cb78c66ff1"
+    },
+    "ERK12WidthEighteenBoundaryTrace": {
+      "source": "ai-generated/research/erk12-eighteen-native-boundary-paid-trace/ERK12WidthEighteenBoundaryTrace.lean",
+      "sha256": "95b6dbc6fe4c0a9b243bf7bba7613cc23f08fd85da42c34555e3c0f8c0b3c29a"
+    },
+    "ERK12WidthEighteenNewtonOriginalRows": {
+      "source": "ai-generated/research/erk12-eighteen-native-newton-original-rows/ERK12WidthEighteenNewtonOriginalRows.lean",
+      "sha256": "b6ceb6b5fb69c670e1f574c1737a26134b378e3d95e18ef77759442612bc3438"
+    },
+    "ERK12WidthEighteenNewtonSeed": {
+      "source": "ai-generated/research/erk12-eighteen-native-newton-seed/ERK12WidthEighteenNewtonSeed.lean",
+      "sha256": "a57095a6ca35da6f8755ff03de8696fb95578ebf566d351955132b209aa16cfd"
+    },
+    "ERK12WidthEighteenNoLocalizedTail": {
+      "source": "ai-generated/research/erk12-eighteen-native-no-localized-tail/ERK12WidthEighteenNoLocalizedTail.lean",
+      "sha256": "081385e814f694a2d76186ee56dc2b0c92ae48668a2163c162acbd68509639ca"
+    },
+    "ERK12WidthEighteenSixSlice": {
+      "source": "ai-generated/research/erk12-eighteen-native-six-slice-payment/ERK12WidthEighteenSixSlice.lean",
+      "sha256": "90dc2bb47e091bf7e0c99590ff5156ac39f050237cbccd6580a8287d2df03769"
+    },
+    "RKCert.ReviewedNative.ERK11BudgetFiveVisibleTap": {
+      "source": "ai-generated/lean/RKCert/ReviewedNative/ERK11BudgetFiveVisibleTap.lean",
+      "sha256": "00bdb20d2f3f99320a34472520c9b1ff7bbe6249587632cfc101e31fba1d2f8e"
+    },
+    "RKCert.ReviewedNative.RowAnnihilator": {
+      "source": "ai-generated/lean/RKCert/ReviewedNative/RowAnnihilator.lean",
+      "sha256": "131e7e1e98ed3447506afdcc36020c06b81439d1d2600586de8623acd6223719"
+    },
+    "RKCert.ReviewedNative.WeightedClockBand": {
+      "source": "ai-generated/lean/RKCert/ReviewedNative/WeightedClockBand.lean",
+      "sha256": "324fd188d5e1a25d283bb05e7241bc0ab6ddbb60fbbff816c8f768583fab0d81"
+    }
+  },
+  "directExternalImportsOfDelta": [
+    "Mathlib.Order.Fin.Basic",
+    "Mathlib.Tactic.LinearCombination",
+    "Mathlib.Tactic.Ring"
+  ],
+  "orderedSources": [
+    {
+      "module": "ERK12WidthEighteenNewtonRowTransfer",
+      "source": "erk12-eighteen-native-newton-row-transfer/ERK12WidthEighteenNewtonRowTransfer.lean",
+      "sha256": "0d274193ba0294d35b28770fbc4c8fd5d625c78a90e44c12242d8203a4f089d7",
+      "imports": [
+        "ERK12WidthEighteenNewtonOriginalRows",
+        "ERK12PaidAdjointSlice",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenNewtonMomentPayment",
+      "source": "erk12-eighteen-native-newton-moment-payment/ERK12WidthEighteenNewtonMomentPayment.lean",
+      "sha256": "c0598d069438d5a702ad2fbb515e5248dc235ce89b2f6028667bb979929c0d29",
+      "imports": [
+        "ERK12WidthEighteenNewtonRowTransfer",
+        "ERK12WidthEighteenBoundaryTrace",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenAffineJoin",
+      "source": "erk12-eighteen-native-affine-pivot/ERK12WidthEighteenAffineJoin.lean",
+      "sha256": "18849c8dfe0e39ad3784a65a5f87c835ad817f79c278a05710f5413312d70990",
+      "imports": [
+        "ERK12WidthEighteenNewtonRowTransfer",
+        "ERK12RawAffineZeroCalibration",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenActualNewtonTop",
+      "source": "erk12-eighteen-native-actual-newton-top/ERK12WidthEighteenActualNewtonTop.lean",
+      "sha256": "4dd6d8c790afb3e8c905f4c0bd2810461459c997b7512ea155068ffba1938d1d",
+      "imports": [
+        "ERK12WidthEighteenNewtonMomentPayment",
+        "ERK12WidthEighteenNewtonSeed",
+        "ERK12WidthEighteenAffineJoin",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenAnchoredProjection",
+      "source": "erk12-eighteen-native-anchored-projection/ERK12WidthEighteenAnchoredProjection.lean",
+      "sha256": "b6b285f843deacfd4c745fdb103b5120b9892e02522ed813602d73f3da8431dd",
+      "imports": [
+        "ERK12WidthEighteenBoundaryTrace"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenFiveSubtailGeometry",
+      "source": "erk12-eighteen-native-five-subtail-geometry/ERK12WidthEighteenFiveSubtailGeometry.lean",
+      "sha256": "b3634127860289a1de66a2160877a6596a20f6ae497f88de8a16516fce68efb1",
+      "imports": [
+        "ERK12WidthEighteenSixSlice",
+        "Mathlib.Order.Fin.Basic"
+      ]
+    },
+    {
+      "module": "ERK12RawDistinctReciprocalCuts",
+      "source": "erk12-native-distinct-reciprocal-cuts/ERK12RawDistinctReciprocalCuts.lean",
+      "sha256": "0c0efac180702efe2292ea7b23f82c01bd659763bdd7b2a76b8ca65161da04e8",
+      "imports": [
+        "ERK12RawProtectedFiveHReads"
+      ]
+    },
+    {
+      "module": "ERK12RawDistinctVisibleGeometry",
+      "source": "erk12-native-distinct-visible-geometry/ERK12RawDistinctVisibleGeometry.lean",
+      "sha256": "6b3a6c50670c6baae4a09db09aedcfe7c76b1f7cafd64e305062fb06aec1984c",
+      "imports": [
+        "ERK12RawDistinctReciprocalCuts"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenFourBudgetSubtail",
+      "source": "erk12-eighteen-native-four-budget-subtail/ERK12WidthEighteenFourBudgetSubtail.lean",
+      "sha256": "4e1aad2e0591873b28d6525eb812d1a375a1b820839a5f2e3b770bd1c9e46747",
+      "imports": [
+        "ERK12WidthEighteenFiveSubtailGeometry",
+        "ERK12WidthEighteenBoundaryTrace",
+        "ERK12RawDistinctVisibleGeometry"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenDistinctPenultimate",
+      "source": "erk12-eighteen-native-distinct-penultimate/ERK12WidthEighteenDistinctPenultimate.lean",
+      "sha256": "15ba3d02ce4c7e8d934a9b7d7ce811ba38dddaa33706132c3c603bff85499328",
+      "imports": [
+        "ERK12WidthEighteenAnchoredProjection",
+        "ERK12WidthEighteenFourBudgetSubtail",
+        "RKCert.ReviewedNative.ERK11BudgetFiveVisibleTap",
+        "Mathlib.Tactic.LinearCombination"
+      ]
+    },
+    {
+      "module": "ERK12RawDistinctProtectedRatio",
+      "source": "erk12-native-distinct-protected-ratio/ERK12RawDistinctProtectedRatio.lean",
+      "sha256": "633a07c8fd95355663a5cfb094e59a74f408d04e4e484579856bc99bee5fb91c",
+      "imports": [
+        "ERK12RawProtectedReadBase",
+        "RKCert.ReviewedNative.RowAnnihilator",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    {
+      "module": "ERK12RawDistinctCorrection",
+      "source": "erk12-native-distinct-correction/ERK12RawDistinctCorrection.lean",
+      "sha256": "09540fea59971b86dd81cda61e493259a8d7c54cd3f28fe53837dcaa4bf31033",
+      "imports": [
+        "ERK12RawDistinctProtectedRatio",
+        "ERK12OriginalTransposeMaximum",
+        "RKCert.ReviewedNative.WeightedClockBand",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenDistinctNewtonExit",
+      "source": "erk12-eighteen-native-distinct-newton-exit/ERK12WidthEighteenDistinctNewtonExit.lean",
+      "sha256": "caaf0d42021ed8327cc15d74d04057ec467720283783294bc41dcc67164d5bf5",
+      "imports": [
+        "ERK12WidthEighteenActualNewtonTop",
+        "ERK12WidthEighteenDistinctPenultimate",
+        "ERK12WidthEighteenNoLocalizedTail",
+        "ERK12RawDistinctCorrection",
+        "Mathlib.Tactic.Ring"
+      ]
+    }
+  ]
+}

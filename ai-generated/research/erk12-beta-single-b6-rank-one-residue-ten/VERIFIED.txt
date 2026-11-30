@@ -1,0 +1,12 @@
+Literal x/y mode independence, actual full rank 11 and causal z gate; quadratic P2: -160516640*X**2/3296147 + 33824564*X/3296147 + 4872296/3296147
+0.2 Literal scalar, first-seven flat grade and genuine V7/V8 carrier split. ε -9.33096717130162e-17
+0.68 Five actual receiver rows and rank14 grade-seven donors: 3 full, 2 true graded adjoints.
+0.71 Three disjoint real variable clocks: (0.2655268856295021, 0.2655268856295021) (0.734424704299409, 0.734424704299409) (0.9151120749557159, 0.9151120749557159) ; nonzero b20 0.023809523809523808
+34.21 Exact physical counts p10,b11,S9,SC8,p-flat11,b-flat12; [1205, 3047, 486, 200, 912, 1653] explicit p11 failure: 0.00012830651518052477
+Literal x/y mode independence, actual full rank 11 and causal z gate; quadratic P2: -160516640*X**2/3296147 + 33824564*X/3296147 + 4872296/3296147
+0.23 Literal scalar, first-seven flat grade and genuine V7/V8 carrier split. ε -9.33096717130162e-17
+0.87 Five actual receiver rows and rank14 grade-seven donors: 3 full, 2 true graded adjoints.
+Literal SHA-256 7eab19c47f8831247c79cd66ea412ce55a8526b2646a04aab88db6d5b6966c73 85783
+Independent leaf-graft literal counts p10,b11,S9,SC8,p-flat11,b-flat12: 1205 3047 486 200 912 1653
+Strict 20 rows, literal bA=p, actual H/Hpoly, genuine V7/V8 separation and p11/b12 failure.
+Literal SHA-256 7eab19c47f8831247c79cd66ea412ce55a8526b2646a04aab88db6d5b6966c73

@@ -1,0 +1,1008 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.diagHeight :
+  (RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b1Rows
+        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b1Product &&
+      decide (2 ^ 57 < RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b1Product)) =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.fHeight :
+  (RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                                              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b1Rows
+                                                              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b1Product &&
+                                                            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                                              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b8Rows
+                                                              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b8Product &&
+                                                          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                                            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b9Rows
+                                                            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b9Product &&
+                                                        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                                          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b16Rows
+                                                          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b16Product &&
+                                                      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                                        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b24Rows
+                                                        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b24Product &&
+                                                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                                      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b32Rows
+                                                      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b32Product &&
+                                                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b40Rows
+                                                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b40Product &&
+                                                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b48Rows
+                                                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b48Product &&
+                                              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b56Rows
+                                                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b56Product &&
+                                            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b64Rows
+                                              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b64Product &&
+                                          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b72Rows
+                                            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b72Product &&
+                                        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b80Rows
+                                          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b80Product &&
+                                      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b88Rows
+                                        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b88Product &&
+                                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b96Rows
+                                      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b96Product &&
+                                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b104Rows
+                                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b104Product &&
+                                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b112Rows
+                                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b112Product &&
+                              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b120Rows
+                                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b120Product &&
+                            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b128Rows
+                              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b128Product &&
+                          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b136Rows
+                            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b136Product &&
+                        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b144Rows
+                          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b144Product &&
+                      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b152Rows
+                        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b152Product &&
+                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b160Rows
+                      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b160Product &&
+                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b168Rows
+                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b168Product &&
+                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b176Rows
+                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b176Product &&
+              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b184Rows
+                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b184Product &&
+            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b192Rows
+              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b192Product &&
+          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b200Rows
+            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b200Product &&
+        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b206Rows
+          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b206Product &&
+      decide
+        (2 ^ 11740 <
+          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b1Product *
+                                                                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b8Product *
+                                                              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b9Product *
+                                                            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b16Product *
+                                                          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b24Product *
+                                                        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b32Product *
+                                                      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b40Product *
+                                                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b48Product *
+                                                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b56Product *
+                                                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b64Product *
+                                              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b72Product *
+                                            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b80Product *
+                                          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b88Product *
+                                        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b96Product *
+                                      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b104Product *
+                                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b112Product *
+                                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b120Product *
+                                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b128Product *
+                              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b136Product *
+                            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b144Product *
+                          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b152Product *
+                        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b160Product *
+                      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b168Product *
+                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b176Product *
+                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b184Product *
+                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b192Product *
+              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b200Product *
+            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b206Product)) =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.poleHeight :
+  (RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b1Rows
+                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b1Product &&
+                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b8Rows
+                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b8Product &&
+                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b9Rows
+                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b9Product &&
+              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b16Rows
+                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b16Product &&
+            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b24Rows
+              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b24Product &&
+          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b32Rows
+            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b32Product &&
+        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b40Rows
+          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b40Product &&
+      decide
+        (2 ^ 2255 <
+          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b1Product *
+                      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b8Product *
+                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b9Product *
+                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b16Product *
+                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b24Product *
+              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b32Product *
+            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b40Product)) =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.qxHeight :
+  (RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b1Rows
+            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b1Product &&
+          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b8Rows
+            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b8Product &&
+        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b9Rows
+          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b9Product &&
+      decide
+        (2 ^ 472 <
+          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b1Product *
+              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b8Product *
+            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b9Product)) =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.etaleAt20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.etaleAt20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.etaleAt20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.etaleAt20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.etaleAt20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.etaleAt20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.etaleAt28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.etaleAt28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.etaleAt28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.etaleAt28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.etaleAt28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.etaleAt28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v17431At20353Ordinary :
+  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v17431At20353Ordinaryf
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v17431At20353Ordinaryh
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v17431At20353Ordinaryu
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v17431At20353Ordinaryv
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v17431At20353Ordinarya =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v17431At20353PoleLift :
+  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v17431At20353PoleLiftf
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v17431At20353PoleLifth
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v17431At20353PoleLiftu
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v17431At20353PoleLiftv
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v17431At20353PoleLifta =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v22826At28921Ordinary :
+  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v22826At28921Ordinaryf
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v22826At28921Ordinaryh
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v22826At28921Ordinaryu
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v22826At28921Ordinaryv
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v22826At28921Ordinarya =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v22826At28921PoleLift :
+  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v22826At28921PoleLiftf
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v22826At28921PoleLifth
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v22826At28921PoleLiftu
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v22826At28921PoleLiftv
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v22826At28921PoleLifta =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v2922At20353Ordinary :
+  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v2922At20353Ordinaryf
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v2922At20353Ordinaryh
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v2922At20353Ordinaryu
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v2922At20353Ordinaryv
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v2922At20353Ordinarya =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v2922At20353PoleLift :
+  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v2922At20353PoleLiftf
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v2922At20353PoleLifth
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v2922At20353PoleLiftu
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v2922At20353PoleLiftv
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v2922At20353PoleLifta =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v6095At28921Ordinary :
+  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v6095At28921Ordinaryf
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v6095At28921Ordinaryh
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v6095At28921Ordinaryu
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v6095At28921Ordinaryv
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v6095At28921Ordinarya =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v6095At28921PoleLift :
+  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v6095At28921PoleLiftf
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v6095At28921PoleLifth
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v6095At28921PoleLiftu
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v6095At28921PoleLiftv
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v6095At28921PoleLifta =
+    true
+14 complete width-ten detected star-linear height/Bezout receipts publicly imported
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.diagHeight :
+  (RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b1Rows
+        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b1Product &&
+      decide (2 ^ 57 < RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b1Product)) =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.fHeight :
+  (RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                                              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b1Rows
+                                                              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b1Product &&
+                                                            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                                              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b8Rows
+                                                              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b8Product &&
+                                                          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                                            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b9Rows
+                                                            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b9Product &&
+                                                        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                                          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b16Rows
+                                                          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b16Product &&
+                                                      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                                        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b24Rows
+                                                        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b24Product &&
+                                                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                                      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b32Rows
+                                                      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b32Product &&
+                                                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b40Rows
+                                                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b40Product &&
+                                                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b48Rows
+                                                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b48Product &&
+                                              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b56Rows
+                                                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b56Product &&
+                                            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b64Rows
+                                              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b64Product &&
+                                          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b72Rows
+                                            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b72Product &&
+                                        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b80Rows
+                                          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b80Product &&
+                                      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b88Rows
+                                        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b88Product &&
+                                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b96Rows
+                                      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b96Product &&
+                                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b104Rows
+                                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b104Product &&
+                                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b112Rows
+                                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b112Product &&
+                              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b120Rows
+                                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b120Product &&
+                            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b128Rows
+                              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b128Product &&
+                          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b136Rows
+                            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b136Product &&
+                        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b144Rows
+                          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b144Product &&
+                      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b152Rows
+                        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b152Product &&
+                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b160Rows
+                      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b160Product &&
+                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b168Rows
+                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b168Product &&
+                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b176Rows
+                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b176Product &&
+              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b184Rows
+                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b184Product &&
+            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b192Rows
+              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b192Product &&
+          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b200Rows
+            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b200Product &&
+        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b206Rows
+          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b206Product &&
+      decide
+        (2 ^ 11740 <
+          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b1Product *
+                                                                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b8Product *
+                                                              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b9Product *
+                                                            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b16Product *
+                                                          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b24Product *
+                                                        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b32Product *
+                                                      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b40Product *
+                                                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b48Product *
+                                                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b56Product *
+                                                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b64Product *
+                                              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b72Product *
+                                            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b80Product *
+                                          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b88Product *
+                                        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b96Product *
+                                      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b104Product *
+                                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b112Product *
+                                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b120Product *
+                                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b128Product *
+                              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b136Product *
+                            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b144Product *
+                          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b152Product *
+                        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b160Product *
+                      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b168Product *
+                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b176Product *
+                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b184Product *
+                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b192Product *
+              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b200Product *
+            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b206Product)) =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.poleHeight :
+  (RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b1Rows
+                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b1Product &&
+                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b8Rows
+                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b8Product &&
+                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b9Rows
+                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b9Product &&
+              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b16Rows
+                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b16Product &&
+            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b24Rows
+              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b24Product &&
+          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b32Rows
+            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b32Product &&
+        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b40Rows
+          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b40Product &&
+      decide
+        (2 ^ 2255 <
+          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b1Product *
+                      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b8Product *
+                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b9Product *
+                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b16Product *
+                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b24Product *
+              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b32Product *
+            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b40Product)) =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.qxHeight :
+  (RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b1Rows
+            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b1Product &&
+          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b8Rows
+            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b8Product &&
+        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b9Rows
+          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b9Product &&
+      decide
+        (2 ^ 472 <
+          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b1Product *
+              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b8Product *
+            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b9Product)) =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.etaleAt20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.etaleAt20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.etaleAt20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.etaleAt20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.etaleAt20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.etaleAt20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.etaleAt28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.etaleAt28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.etaleAt28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.etaleAt28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.etaleAt28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.etaleAt28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v17431At20353Ordinary :
+  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v17431At20353Ordinaryf
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v17431At20353Ordinaryh
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v17431At20353Ordinaryu
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v17431At20353Ordinaryv
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v17431At20353Ordinarya =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v17431At20353PoleLift :
+  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v17431At20353PoleLiftf
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v17431At20353PoleLifth
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v17431At20353PoleLiftu
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v17431At20353PoleLiftv
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v17431At20353PoleLifta =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v22826At28921Ordinary :
+  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v22826At28921Ordinaryf
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v22826At28921Ordinaryh
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v22826At28921Ordinaryu
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v22826At28921Ordinaryv
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v22826At28921Ordinarya =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v22826At28921PoleLift :
+  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v22826At28921PoleLiftf
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v22826At28921PoleLifth
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v22826At28921PoleLiftu
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v22826At28921PoleLiftv
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v22826At28921PoleLifta =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v2922At20353Ordinary :
+  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v2922At20353Ordinaryf
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v2922At20353Ordinaryh
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v2922At20353Ordinaryu
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v2922At20353Ordinaryv
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v2922At20353Ordinarya =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v2922At20353PoleLift :
+  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v2922At20353PoleLiftf
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v2922At20353PoleLifth
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v2922At20353PoleLiftu
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v2922At20353PoleLiftv
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v2922At20353PoleLifta =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v6095At28921Ordinary :
+  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v6095At28921Ordinaryf
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v6095At28921Ordinaryh
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v6095At28921Ordinaryu
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v6095At28921Ordinaryv
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v6095At28921Ordinarya =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v6095At28921PoleLift :
+  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v6095At28921PoleLiftf
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v6095At28921PoleLifth
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v6095At28921PoleLiftu
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v6095At28921PoleLiftv
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v6095At28921PoleLifta =
+    true
+14 complete width-ten detected star-linear height/Bezout receipts publicly imported
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.diagHeight :
+  (RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b1Rows
+        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b1Product &&
+      decide (2 ^ 57 < RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b1Product)) =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.fHeight :
+  (RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                                              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b1Rows
+                                                              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b1Product &&
+                                                            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                                              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b8Rows
+                                                              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b8Product &&
+                                                          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                                            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b9Rows
+                                                            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b9Product &&
+                                                        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                                          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b16Rows
+                                                          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b16Product &&
+                                                      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                                        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b24Rows
+                                                        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b24Product &&
+                                                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                                      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b32Rows
+                                                      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b32Product &&
+                                                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b40Rows
+                                                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b40Product &&
+                                                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b48Rows
+                                                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b48Product &&
+                                              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b56Rows
+                                                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b56Product &&
+                                            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b64Rows
+                                              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b64Product &&
+                                          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b72Rows
+                                            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b72Product &&
+                                        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b80Rows
+                                          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b80Product &&
+                                      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b88Rows
+                                        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b88Product &&
+                                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b96Rows
+                                      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b96Product &&
+                                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b104Rows
+                                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b104Product &&
+                                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b112Rows
+                                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b112Product &&
+                              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b120Rows
+                                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b120Product &&
+                            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b128Rows
+                              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b128Product &&
+                          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b136Rows
+                            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b136Product &&
+                        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b144Rows
+                          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b144Product &&
+                      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b152Rows
+                        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b152Product &&
+                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b160Rows
+                      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b160Product &&
+                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b168Rows
+                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b168Product &&
+                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b176Rows
+                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b176Product &&
+              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b184Rows
+                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b184Product &&
+            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b192Rows
+              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b192Product &&
+          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b200Rows
+            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b200Product &&
+        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b206Rows
+          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b206Product &&
+      decide
+        (2 ^ 11740 <
+          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b1Product *
+                                                                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b8Product *
+                                                              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b9Product *
+                                                            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b16Product *
+                                                          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b24Product *
+                                                        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b32Product *
+                                                      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b40Product *
+                                                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b48Product *
+                                                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b56Product *
+                                                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b64Product *
+                                              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b72Product *
+                                            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b80Product *
+                                          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b88Product *
+                                        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b96Product *
+                                      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b104Product *
+                                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b112Product *
+                                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b120Product *
+                                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b128Product *
+                              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b136Product *
+                            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b144Product *
+                          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b152Product *
+                        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b160Product *
+                      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b168Product *
+                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b176Product *
+                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b184Product *
+                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b192Product *
+              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b200Product *
+            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b206Product)) =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.poleHeight :
+  (RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b1Rows
+                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b1Product &&
+                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b8Rows
+                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b8Product &&
+                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b9Rows
+                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b9Product &&
+              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b16Rows
+                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b16Product &&
+            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b24Rows
+              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b24Product &&
+          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b32Rows
+            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b32Product &&
+        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b40Rows
+          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b40Product &&
+      decide
+        (2 ^ 2255 <
+          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b1Product *
+                      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b8Product *
+                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b9Product *
+                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b16Product *
+                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b24Product *
+              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b32Product *
+            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b40Product)) =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.qxHeight :
+  (RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b1Rows
+            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b1Product &&
+          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b8Rows
+            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b8Product &&
+        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b9Rows
+          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b9Product &&
+      decide
+        (2 ^ 472 <
+          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b1Product *
+              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b8Product *
+            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b9Product)) =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.etaleAt20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.etaleAt20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.etaleAt20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.etaleAt20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.etaleAt20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.etaleAt20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.etaleAt28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.etaleAt28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.etaleAt28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.etaleAt28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.etaleAt28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.etaleAt28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v17431At20353Ordinary :
+  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v17431At20353Ordinaryf
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v17431At20353Ordinaryh
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v17431At20353Ordinaryu
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v17431At20353Ordinaryv
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v17431At20353Ordinarya =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v17431At20353PoleLift :
+  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v17431At20353PoleLiftf
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v17431At20353PoleLifth
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v17431At20353PoleLiftu
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v17431At20353PoleLiftv
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v17431At20353PoleLifta =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v22826At28921Ordinary :
+  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v22826At28921Ordinaryf
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v22826At28921Ordinaryh
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v22826At28921Ordinaryu
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v22826At28921Ordinaryv
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v22826At28921Ordinarya =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v22826At28921PoleLift :
+  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v22826At28921PoleLiftf
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v22826At28921PoleLifth
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v22826At28921PoleLiftu
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v22826At28921PoleLiftv
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v22826At28921PoleLifta =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v2922At20353Ordinary :
+  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v2922At20353Ordinaryf
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v2922At20353Ordinaryh
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v2922At20353Ordinaryu
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v2922At20353Ordinaryv
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v2922At20353Ordinarya =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v2922At20353PoleLift :
+  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v2922At20353PoleLiftf
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v2922At20353PoleLifth
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v2922At20353PoleLiftu
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v2922At20353PoleLiftv
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v2922At20353PoleLifta =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v6095At28921Ordinary :
+  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v6095At28921Ordinaryf
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v6095At28921Ordinaryh
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v6095At28921Ordinaryu
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v6095At28921Ordinaryv
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v6095At28921Ordinarya =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v6095At28921PoleLift :
+  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v6095At28921PoleLiftf
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v6095At28921PoleLifth
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v6095At28921PoleLiftu
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v6095At28921PoleLiftv
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v6095At28921PoleLifta =
+    true
+14 complete width-ten detected star-linear height/Bezout receipts publicly imported
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.diagHeight :
+  (RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b1Rows
+        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b1Product &&
+      decide (2 ^ 57 < RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b1Product)) =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.fHeight :
+  (RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                                              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b1Rows
+                                                              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b1Product &&
+                                                            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                                              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b8Rows
+                                                              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b8Product &&
+                                                          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                                            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b9Rows
+                                                            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b9Product &&
+                                                        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                                          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b16Rows
+                                                          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b16Product &&
+                                                      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                                        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b24Rows
+                                                        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b24Product &&
+                                                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                                      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b32Rows
+                                                      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b32Product &&
+                                                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b40Rows
+                                                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b40Product &&
+                                                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b48Rows
+                                                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b48Product &&
+                                              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b56Rows
+                                                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b56Product &&
+                                            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b64Rows
+                                              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b64Product &&
+                                          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b72Rows
+                                            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b72Product &&
+                                        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b80Rows
+                                          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b80Product &&
+                                      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b88Rows
+                                        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b88Product &&
+                                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b96Rows
+                                      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b96Product &&
+                                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b104Rows
+                                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b104Product &&
+                                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b112Rows
+                                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b112Product &&
+                              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b120Rows
+                                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b120Product &&
+                            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b128Rows
+                              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b128Product &&
+                          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b136Rows
+                            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b136Product &&
+                        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b144Rows
+                          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b144Product &&
+                      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b152Rows
+                        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b152Product &&
+                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b160Rows
+                      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b160Product &&
+                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b168Rows
+                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b168Product &&
+                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b176Rows
+                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b176Product &&
+              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b184Rows
+                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b184Product &&
+            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b192Rows
+              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b192Product &&
+          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b200Rows
+            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b200Product &&
+        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b206Rows
+          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b206Product &&
+      decide
+        (2 ^ 11740 <
+          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b1Product *
+                                                                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b8Product *
+                                                              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b9Product *
+                                                            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b16Product *
+                                                          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b24Product *
+                                                        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b32Product *
+                                                      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b40Product *
+                                                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b48Product *
+                                                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b56Product *
+                                                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b64Product *
+                                              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b72Product *
+                                            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b80Product *
+                                          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b88Product *
+                                        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b96Product *
+                                      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b104Product *
+                                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b112Product *
+                                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b120Product *
+                                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b128Product *
+                              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b136Product *
+                            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b144Product *
+                          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b152Product *
+                        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b160Product *
+                      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b168Product *
+                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b176Product *
+                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b184Product *
+                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b192Product *
+              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b200Product *
+            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b206Product)) =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.poleHeight :
+  (RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b1Rows
+                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b1Product &&
+                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b8Rows
+                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b8Product &&
+                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b9Rows
+                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b9Product &&
+              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b16Rows
+                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b16Product &&
+            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b24Rows
+              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b24Product &&
+          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b32Rows
+            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b32Product &&
+        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b40Rows
+          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b40Product &&
+      decide
+        (2 ^ 2255 <
+          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b1Product *
+                      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b8Product *
+                    RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b9Product *
+                  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b16Product *
+                RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b24Product *
+              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b32Product *
+            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b40Product)) =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.qxHeight :
+  (RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b1Rows
+            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b1Product &&
+          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b8Rows
+            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b8Product &&
+        RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.block
+          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b9Rows
+          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b9Product &&
+      decide
+        (2 ^ 472 <
+          RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b1Product *
+              RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b8Product *
+            RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.b9Product)) =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.etaleAt20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.etaleAt20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.etaleAt20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.etaleAt20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.etaleAt20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.etaleAt20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.etaleAt28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.etaleAt28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.etaleAt28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.etaleAt28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.etaleAt28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.etaleAt28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v17431At20353Ordinary :
+  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v17431At20353Ordinaryf
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v17431At20353Ordinaryh
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v17431At20353Ordinaryu
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v17431At20353Ordinaryv
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v17431At20353Ordinarya =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v17431At20353PoleLift :
+  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v17431At20353PoleLiftf
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v17431At20353PoleLifth
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v17431At20353PoleLiftu
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v17431At20353PoleLiftv
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v17431At20353PoleLifta =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v22826At28921Ordinary :
+  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v22826At28921Ordinaryf
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v22826At28921Ordinaryh
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v22826At28921Ordinaryu
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v22826At28921Ordinaryv
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v22826At28921Ordinarya =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v22826At28921PoleLift :
+  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v22826At28921PoleLiftf
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v22826At28921PoleLifth
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v22826At28921PoleLiftu
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v22826At28921PoleLiftv
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v22826At28921PoleLifta =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v2922At20353Ordinary :
+  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v2922At20353Ordinaryf
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v2922At20353Ordinaryh
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v2922At20353Ordinaryu
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v2922At20353Ordinaryv
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v2922At20353Ordinarya =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v2922At20353PoleLift :
+  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v2922At20353PoleLiftf
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v2922At20353PoleLifth
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v2922At20353PoleLiftu
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v2922At20353PoleLiftv
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v2922At20353PoleLifta =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v6095At28921Ordinary :
+  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v6095At28921Ordinaryf
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v6095At28921Ordinaryh
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v6095At28921Ordinaryu
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v6095At28921Ordinaryv
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v6095At28921Ordinarya =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v6095At28921PoleLift :
+  RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v6095At28921PoleLiftf
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v6095At28921PoleLifth
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v6095At28921PoleLiftu
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v6095At28921PoleLiftv
+      RKCert.Portable.SDIRK8OneFrontCoprimeLinearStarSlice.v6095At28921PoleLifta =
+    true
+14 complete width-ten detected star-linear height/Bezout receipts publicly imported

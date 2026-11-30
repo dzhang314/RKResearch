@@ -1,0 +1,4 @@
+independent literal Gauss trace, all four Cramer equations, true 5x5 sixth tap determinant, and direct forbidden fibers 20297 1992 5 293 [('diag', 5), ('pole', 148), ('qx', 37)]
+independent literal Gauss trace, all four Cramer equations, true 5x5 sixth tap determinant, and direct forbidden fibers 20297 18305 5 293 [('diag', 5), ('pole', 148), ('qx', 37)]
+independent literal Gauss trace, all four Cramer equations, true 5x5 sixth tap determinant, and direct forbidden fibers 20887 8241 5 293 [('diag', 5), ('pole', 148), ('qx', 37)]
+independent literal Gauss trace, all four Cramer equations, true 5x5 sixth tap determinant, and direct forbidden fibers 20887 12646 5 293 [('diag', 5), ('pole', 148), ('qx', 37)]

@@ -1,0 +1,8 @@
+Joint four-contact radius 1e-106; offset [2.4016799e-140 +/- 4.16e-148] derivative [1.2998012e-100 +/- 2.76e-108]
+Selected true second ratio, third discriminant and fourth B0: [1.004115318071726 +/- 1.65e-16] [4.124903553173732e-6 +/- 3.81e-23] [0.01882676410538868 +/- 4.86e-18]
+True fifth-proper height [0.137124583505987 +/- 3.42e-16] quadratic discriminant [1.94917474109005e-6 +/- 4.45e-21]
+Fifth scalar ingress derivative [0.03819188160759 +/- 3.95e-15]
+Actual fifth-proper new self, scalar and marked controls: [0.34291130539 +/- 6.10e-13] [-2.9823291537 +/- 1.45e-11] [-0.55849492173 +/- 1.57e-12]
+Six true chronological rows: 54 specified scalar/marked reads and six auxiliary ones.
+Fifteen live scalar weights, fourteen scalar moments, paired target on known old band.
+Ten distinct real repaired roots; minimum reference scaffold gap [0.01555240910 +/- 7.96e-13]

@@ -1,0 +1,6 @@
+Through size 5 pure decoder residual rank 0
+Through size 6 pure decoder residual rank 3
+Through size 7 pure decoder residual rank 5
+85 actual old rooted profiles pure on both copies; D4 exact through five.
+Two physical proper repeats nonflat, clean singleton, all two-copy identities live.
+Two low restore primitives span B^2 P1; no one-donor ordinary pure restore off copies.

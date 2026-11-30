@@ -1,0 +1,6 @@
+Literal rational V5 rank9 with half-clock B5; true nominal V6 null dimension2; two independent size-six modes.
+Real rational first11 V6 rank11, truthful preceding x/y, and exact d ingress 1/2 1/4 1/3 6/7 55/47
+Fourteen rational effective sites, all masses live; terminal correction and two paid size-six modes exact.
+Independent original full census [37, 85, 200, 912, 1653, 1205, 3047, 7813] , exact first-19 ranks [11, 14, 15, 16, 17, 18]
+Separated ordinary size-nine failure: ((), ((), (), (), (), (), ())) -17/120960 -0.00014054232804232804
+First exact nonzero V7 W_j reads: [(((), (), (), (), (), ()), 2.007747543461829e-05), (((), (), (), (), (), ()), 1.3778659611992945e-05), (((), (), (), (), (), ()), 1.0369783435259625e-05), (((), (), (), (), (), ()), 8.061410591172496e-06), (((), (), (), (), (), ()), 6.351956658594465e-06)]

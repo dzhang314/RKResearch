@@ -1,0 +1,8 @@
+dirk14-m6-corefree-saturated-quintic-exclusion 5
+dirk14-m6-corefree-fixed-quintic-seven-head-chronology 7
+Verified 2 direct mathematical endpoint manifests and all entries.
+1237: six omitted roots; symmetric-factor guard product 779, degree-six multiplication norm product 469
+1361: six omitted roots; symmetric-factor guard product 136, degree-six multiplication norm product 86
+202751: six omitted roots; symmetric-factor guard product 93966, degree-six multiplication norm product 84907
+202987: six omitted roots; symmetric-factor guard product 141559, degree-six multiplication norm product 73764
+Fraction, modular gcd, integer Bareiss and independent column rank agree; FLINT optional.

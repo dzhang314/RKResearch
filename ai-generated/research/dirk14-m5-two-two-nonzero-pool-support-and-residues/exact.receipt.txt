@@ -1,0 +1,8 @@
+# Independent exact support/residue algebra, no modular search
+dirk14-width-nineteen-full-eleven-dispatch 8
+dirk14-m5-offgrid-overlap-complete 8
+dirk14-m5-zero-pool-escaping-matched-roof-exclusion 8
+Verified 3 direct mathematical endpoint manifests and all entries.
+Exact scalar Lobatto Cauchy polynomial: endpoint residues 1/56 and all 14 moments.
+Two exact gamma=0 simple-pole cancellations; a shared double cancellation keeps V but kills Q.
+Four independent formal minimum-pool examples, (gcd degree, V poles)=[(1, 13), (1, 13), (2, 12), (3, 11)]; no tableau claim.

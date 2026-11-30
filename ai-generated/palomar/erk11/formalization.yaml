@@ -1,0 +1,56 @@
+version: v0.4
+project:
+  name: Seventeen stages are necessary and sufficient for explicit Runge–Kutta order eleven
+  description: >-
+    Every real explicit Runge–Kutta tableau satisfying the ordinary rooted-tree
+    order conditions through order eleven has at least seventeen stages. A
+    strictly explicit real tableau with seventeen stages satisfies those
+    conditions through order eleven and fails an order-twelve condition.
+    This concerns general first-order ODEs, not Runge–Kutta–Nyström methods.
+  authors:
+    - David K. Zhang
+  responsible_maintainers:
+    - David K. Zhang
+  license: Apache-2.0
+classification:
+  arxiv:
+    - math.NA
+  msc2020:
+    - 65L05
+    - 65L06
+sources:
+  - title: Seventeen stages are necessary and sufficient for explicit Runge–Kutta order eleven
+    type: original-proof
+    relationship: other
+    location: https://github.com/dzhang314/RKResearch/tree/e01c37ab9d325d40dc39f12e70b7a9eabd234f7a/ai-generated/research/erk11-seventeen-native-audit-index
+  - title: An Order Bound for Runge–Kutta Methods
+    type: paper
+    relationship: background
+    id: doi:10.1137/0712025
+  - title: A Runge–Kutta Method of Order 10
+    type: paper
+    relationship: background
+    id: doi:10.1093/imamat/21.1.47
+  - title: On Runge–Kutta methods of order 10
+    type: paper
+    relationship: background
+    id: doi:10.1553/etna_vol63s609
+  - title: New Runge–Kutta–Nyström formula-pairs of order 8(7), 9(8), 10(9) and 11(10) for differential equations of the form y'' = f(x, y)
+    type: paper
+    relationship: background
+    id: doi:10.1016/0377-0427(86)90073-7
+automation:
+  methods:
+    - method: agent
+      tool_setup: >-
+        OpenAI agents (including GPT-6.2 Astra research workers), with Lean 4,
+        Mathlib, and exact-arithmetic generators and replay scripts.
+  notes: >-
+    AI agents helped discover the lower-bound argument and the 17-stage tableau,
+    produced the Lean formalization, and prepared this certificate.
+    Python generates arithmetic inputs, which the Lean proof checks.
+review:
+  status: agent-reviewed
+  notes: >-
+    Independent agent replay of the mathematical and Lean artifacts. This does
+    not imply human peer review or a completed human audit of every proof step.

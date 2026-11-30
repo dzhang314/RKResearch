@@ -1,0 +1,16 @@
+dirk14-width-nineteen-full-eleven-dispatch 8
+dirk14-m4-rank-three-one-core-low-head-residual 1
+dirk14-m5-disjoint-local-short-fourth 5
+dirk14-m5-disjoint-identity-quintic 5
+dirk14-m5-disjoint-invariant-quintic-anchored 5
+dirk14-m5-disjoint-invariant-quintic-clean-reduction 5
+dirk14-m5-disjoint-invariant-quintic-constant-remainder 5
+dirk14-m5-disjoint-affine-inactive-nondivisible 6
+dirk14-m5-disjoint-simple-origin-pole 5
+dirk14-m5-disjoint-simple-active-nonidentity-paid-splits 6
+dirk14-m5-disjoint-unerased-two-quadratics 6
+dirk14-m5-disjoint-simple-active-one-missing-ratio 5
+dirk14-m5-disjoint-simple-active-virtual-first 5
+dirk14-m5-disjoint-simple-active-causal-shadow 5
+dirk14-m5-disjoint-simple-active-causal-conjugation 5
+Verified 15 frozen direct packet manifests and all entries.

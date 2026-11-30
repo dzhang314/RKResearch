@@ -1,0 +1,3 @@
+'RKResearch.DIRK14.M4.RepeatedSeventh.sixth_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M4.RepeatedSeventh.equal_clock_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M4.RepeatedSeventh.terminal_cross' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,16 @@
+dirk14-width-nineteen-full-eleven-dispatch 8
+dirk14-m4-one-one-complete 6
+dirk14-m4-two-forward-one-reverse-complete 8
+dirk14-m4-two-reverse-one-forward-complete 8
+dirk14-m4-two-two-no-head-complete 8
+dirk14-m4-two-two-offgrid-no-head-exclusion 9
+dirk14-m4-two-two-active-constant-exclusion 9
+dirk14-m4-two-two-active-remainder-root-exclusion 8
+dirk14-m4-two-two-active-offgrid-affine-complete 9
+dirk14-m4-two-two-active-literal-origin-exclusion 8
+dirk14-m4-two-two-active-grid-distinct-traces-exclusion 8
+dirk14-m4-two-two-active-grid-first-clean-exclusion 9
+dirk14-m4-two-two-active-grid-late-clean-exclusion 8
+Verified 13 direct mathematical endpoint manifests and all entries.
+Four original core-rank cells; nine disjoint (2,2) endpoint paths.
+(1,1), (1,2), (2,1) separately pinned; (2,2) split by actual activity, G, affine root, and calibrated chronology.

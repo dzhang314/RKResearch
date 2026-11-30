@@ -1,0 +1,2 @@
+'RKResearch.DIRK14.M4.TripleAmplitude.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M4.TripleAmplitude.affine_diff' depends on axioms: [propext, Classical.choice, Quot.sound]

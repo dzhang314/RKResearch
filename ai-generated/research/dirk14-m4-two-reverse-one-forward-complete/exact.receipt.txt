@@ -1,0 +1,30 @@
+
+[dirk14-m5-disjoint-local-short-fourth]
+Unscaled finite field + cleared integer Bareiss + integer FLINT
+1361: six roots [228, 425, 610, 752, 937, 1134]; 30 cubic and 120 quartic determinants, products [234, 575]
+202751: six roots [8122, 39185, 86172, 116580, 163567, 194630]; 30 cubic and 120 quartic determinants, products [155588, 155918]
+202987: six roots [9318, 19286, 22445, 180543, 183702, 193670]; 30 cubic and 120 quartic determinants, products [178625, 188339]
+
+[dirk14-m5-disjoint-identity-quintic]
+Exact stdout: finite modular + integer Horner and division + FLINT
+1361: [228, 425, 610, 752, 937, 1134]; 30 / 30 / 6 primitive products [295, 141, 1237]
+202751: [8122, 39185, 86172, 116580, 163567, 194630]; 30 / 30 / 6 primitive products [155223, 119350, 106759]
+202987: [9318, 19286, 22445, 180543, 183702, 193670]; 30 / 30 / 6 primitive products [56164, 103991, 39960]
+
+[dirk14-m5-disjoint-unerased-two-quadratics]
+Order: refunded rank/pair/mixed; anchored rank/pair/mixed; binary rank/two-head/no-head/one-head.
+Modular determinant + independent integer Bareiss + polynomial Euclid + integer FLINT
+202751: six split roots [8122, 39185, 86172, 116580, 163567, 194630]; exact counts [720, 720, 720, 720, 720, 720, 720, 720, 720, 720]; products [177615, 33812, 141435, 31657, 166098, 54511, 8012, 168357, 11557, 100079]
+202987: six split roots [9318, 19286, 22445, 180543, 183702, 193670]; exact counts [720, 720, 720, 720, 720, 720, 720, 720, 720, 720]; products [45736, 177829, 202909, 138396, 168046, 154115, 102074, 188749, 12566, 101880]
+
+[dirk14-m5-disjoint-invariant-quintic-constant-remainder]
+Order: refunded rank, mixed, nodal; binary pivot, V pairs, no/head-two/head-one resultants.
+Modular determinant + independent integer Bareiss + polynomial Euclid + integer FLINT
+202751: six split roots [8122, 39185, 86172, 116580, 163567, 194630]; exact counts [720, 720, 5040, 720, 4320, 720, 2880, 2880]; products [177615, 141435, 7494, 8012, 92801, 11557, 155418, 125247]
+202987: six split roots [9318, 19286, 22445, 180543, 183702, 193670]; exact counts [720, 720, 5040, 720, 4320, 720, 2880, 2880]; products [45736, 202909, 149303, 102074, 104654, 12566, 26425, 74008]
+
+[dirk14-m5-disjoint-simple-active-one-missing-ratio]
+Order: fixed rank/mixed/nodal; missing V nonzero and no-/two-/one-head resultants.
+Modular determinant + independent integer Bareiss + polynomial Euclid + integer FLINT
+2001269: six split roots [29097, 58790, 454875, 1546395, 1942480, 1972173]; exact counts [720, 720, 5040, 2880, 2880, 20160, 20160]; products [1739784, 711391, 1148940, 915150, 1944721, 1746890, 688782]
+2002333: six split roots [140238, 656983, 696721, 1305613, 1345351, 1862096]; exact counts [720, 720, 5040, 2880, 2880, 20160, 20160]; products [1847374, 47705, 1157558, 243862, 1729810, 512355, 664786]

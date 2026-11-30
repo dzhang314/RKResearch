@@ -1,0 +1,6 @@
+dirk14-m4-rank-three-two-core-low-head-residual 1
+dirk14-m4-two-two-active-grid-first-clean-exclusion 9
+dirk14-m4-two-two-no-head-complete 8
+dirk14-m4-two-two-active-constant-exclusion 9
+dirk14-m4-two-two-offgrid-no-head-exclusion 9
+Verified 5 frozen public direct input manifests and all entries.

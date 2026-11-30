@@ -1,0 +1,5 @@
+../dirk14-m5-disjoint-simple-active-one-missing-ratio/replay.py: OK
+Order: fixed rank/mixed/nodal; missing V nonzero and no-/two-/one-head resultants.
+Modular determinant + independent integer Bareiss + polynomial Euclid + integer FLINT
+2001269: six split roots [29097, 58790, 454875, 1546395, 1942480, 1972173]; exact counts [720, 720, 5040, 2880, 2880, 20160, 20160]; products [1739784, 711391, 1148940, 915150, 1944721, 1746890, 688782]
+2002333: six split roots [140238, 656983, 696721, 1305613, 1345351, 1862096]; exact counts [720, 720, 5040, 2880, 2880, 20160, 20160]; products [1847374, 47705, 1157558, 243862, 1729810, 512355, 664786]

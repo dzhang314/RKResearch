@@ -1,0 +1,4 @@
+Exact stdout: finite modular + integer Horner and division + FLINT
+1361: [228, 425, 610, 752, 937, 1134]; 30 / 30 / 6 primitive products [295, 141, 1237]
+202751: [8122, 39185, 86172, 116580, 163567, 194630]; 30 / 30 / 6 primitive products [155223, 119350, 106759]
+202987: [9318, 19286, 22445, 180543, 183702, 193670]; 30 / 30 / 6 primitive products [56164, 103991, 39960]

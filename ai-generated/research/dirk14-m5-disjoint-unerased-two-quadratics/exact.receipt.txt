@@ -1,0 +1,4 @@
+Order: refunded rank/pair/mixed; anchored rank/pair/mixed; binary rank/two-head/no-head/one-head.
+Modular determinant + independent integer Bareiss + polynomial Euclid + integer FLINT
+202751: six split roots [8122, 39185, 86172, 116580, 163567, 194630]; exact counts [720, 720, 720, 720, 720, 720, 720, 720, 720, 720]; products [177615, 33812, 141435, 31657, 166098, 54511, 8012, 168357, 11557, 100079]
+202987: six split roots [9318, 19286, 22445, 180543, 183702, 193670]; exact counts [720, 720, 720, 720, 720, 720, 720, 720, 720, 720]; products [45736, 177829, 202909, 138396, 168046, 154115, 102074, 188749, 12566, 101880]

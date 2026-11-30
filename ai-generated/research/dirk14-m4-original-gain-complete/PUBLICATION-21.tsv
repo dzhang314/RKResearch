@@ -1,0 +1,16 @@
+packet	frozen_manifest_sha256	prior_unpublished_pin_or_shell_dependencies
+dirk14-m5-disjoint-identity-quintic	cf26ec340b6f4a26eab35eb4a6c72ece3de37aaf7e512aa39dbee2bc64ddf3da	
+dirk14-m5-disjoint-invariant-quintic-constant-remainder	35226639858068806c3e59d4f5ee3bf43b4fae673beaa171d564ec4fac9a371e	
+dirk14-m5-disjoint-quartic-reverse-fourth	77b1a373db7636be9f803fcc5be8fff3bf93cd881472f16f186abcafaf1f90cb	
+dirk14-m5-disjoint-affine-inactive-nondivisible	ddf5e05405c26a7bdfa912841e8020d1cb67a1ee2a10de9ee90630b9c650b2e9	dirk14-m5-disjoint-identity-quintic,dirk14-m5-disjoint-invariant-quintic-constant-remainder,dirk14-m5-disjoint-quartic-reverse-fourth
+dirk14-m5-disjoint-invariant-quintic-anchored	86ed5b3caa1a2b02c3a55fd9b5f998b6e2c567f96d35977530181b26b7d4f782	dirk14-m5-disjoint-identity-quintic,dirk14-m5-disjoint-quartic-reverse-fourth
+dirk14-m5-disjoint-invariant-quintic-clean-reduction	4c20805edc5a6f9a619465e24f3011568c243a5a1d4aa10b132d1a147c01e75d	dirk14-m5-disjoint-identity-quintic,dirk14-m5-disjoint-invariant-quintic-constant-remainder
+dirk14-m5-disjoint-local-short-fourth	59322b4205b54b71ca83a60b06f6b104d8ce973e53dc2a45d5de782047968a5e	
+dirk14-m5-disjoint-simple-active-one-missing-ratio	b2b0766199c08f29d2e1a798fae4a9af97ba18b2bcb9950baeea408fd7e831d2	
+dirk14-m5-disjoint-simple-active-causal-conjugation	c19e6ffd261b649b5385a0ca43373cf22fc73323616ac398d30db94b67e515ac	dirk14-m5-disjoint-simple-active-one-missing-ratio
+dirk14-m5-disjoint-simple-active-causal-shadow	4d046e4b808a464bf73e3efa4fe802f1288fdb8ca3f841dca5139cc63c642c67	dirk14-m5-disjoint-invariant-quintic-constant-remainder
+dirk14-m5-disjoint-simple-active-nonidentity-paid-splits	9ec7d87ce1b694752e6bb1562b580199bfee60f7f59ea86b3498af0b27bbe8c1	dirk14-m5-disjoint-identity-quintic,dirk14-m5-disjoint-invariant-quintic-constant-remainder,dirk14-m5-disjoint-quartic-reverse-fourth
+dirk14-m5-disjoint-simple-active-virtual-first	cdbc58c82d2133c1fd0f420a15db71f6cd08585dc7cf023c0b87af465d68717a	dirk14-m5-disjoint-invariant-quintic-constant-remainder
+dirk14-m5-disjoint-simple-origin-pole	ba7ea9ee1a7b4d2c87aba98696e3eb415c82097e2ea22dcf2e5f3bc34e0dcaac	dirk14-m5-disjoint-quartic-reverse-fourth
+dirk14-m5-disjoint-unerased-two-quadratics	1bdc49b5fb1125f05ff32a8f7d6675b1b0c13392af54d807c8f020c4f6821e8f	
+dirk14-m4-two-reverse-one-forward-complete	7f9b0d65059279927461cea620ae1ec53621ca5a72d7975e71f93c753c167a8a	dirk14-m5-disjoint-affine-inactive-nondivisible,dirk14-m5-disjoint-identity-quintic,dirk14-m5-disjoint-invariant-quintic-anchored,dirk14-m5-disjoint-invariant-quintic-clean-reduction,dirk14-m5-disjoint-invariant-quintic-constant-remainder,dirk14-m5-disjoint-local-short-fourth,dirk14-m5-disjoint-simple-active-causal-conjugation,dirk14-m5-disjoint-simple-active-causal-shadow,dirk14-m5-disjoint-simple-active-nonidentity-paid-splits,dirk14-m5-disjoint-simple-active-one-missing-ratio,dirk14-m5-disjoint-simple-active-virtual-first,dirk14-m5-disjoint-simple-origin-pole,dirk14-m5-disjoint-unerased-two-quadratics

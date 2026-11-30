@@ -1,0 +1,4 @@
+dirk14-width-nineteen-full-eleven-dispatch 8
+dirk14-m5-two-two-zero-pool-unsaturated-exclusion 8
+dirk14-m5-two-two-zero-pool-escaping-disjoint-exclusion 8
+Verified 3 direct mathematical endpoint manifests and all entries.

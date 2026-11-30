@@ -1,0 +1,8 @@
+dirk14-width-nineteen-full-eleven-dispatch 8
+dirk14-m5-two-two-zero-pool-unsaturated-exclusion 8
+dirk14-m5-two-two-zero-pool-escaping-disjoint-exclusion 8
+Verified 3 direct mathematical endpoint manifests and all entries.
+1237: 186 nonzero anchored primitives, bucket products (464, 344, 1206, 330, 1036); 30 no-half-knot units 1053.
+202751: 186 nonzero anchored primitives, bucket products (12103, 201667, 26099, 73438, 106886); 30 no-half-knot units 142408.
+202987: 186 nonzero anchored primitives, bucket products (45871, 196947, 37635, 78163, 19420); 30 no-half-knot units 55768.
+Integral common-denominator Horner agrees with independent FLINT.

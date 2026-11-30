@@ -1,0 +1,43 @@
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+true fifth slope and marked singleton equations Q,F,T,S,C star 2 [(4, 2, 2), (14, 4, 2), (21, 4, 4), (28, 13, 6), (29, 6, 4)]
+all five literal trivariate parents from physical fifth, actual mass and head minors 2 star 65521 181 34073
+entire original marked projection and paid degree 2 alternate 217 211 211 earned U,h powers 0 0 bound/modulus bits 692 721 full split primes 24 1073741839 1073747687 49f9ea7dd8908e8c5db52326268ee6334477615687ec76a8429cb0a74b7d6004
+full and genuinely paid integral coordinate digest 2 alternate 1c84d5e5c7f05ceafc107d32980942120fdb0054fdd95762ee82186466be0b91
+lifted marked height and nonvanishing modular Bezout companion 2 alternate 65521 181 34073 211 companion grades, multiplier, remainder 279 563 1 210
+three independent scalar theta determinants with three extra height checks each 2 alternate 65521 181 34073 211 563
+entire original marked projection and paid degree 2 cubic 361 355 275 earned U,h powers 0 20 bound/modulus bits 1097 1111 full split primes 37 1073741839 1073750449 1be1589aee0c4c06bf159f1a8d1f86cd63c04b54dacbe5fbc3cfe22f69008cc5
+full and genuinely paid integral coordinate digest 2 cubic e88f7269f1435a56cbc207cd6a3d5d7f4d8f461bc81d45a7e7e62ebb5ebd8f9d
+lifted marked height and nonvanishing modular Bezout companion 2 cubic 65521 181 34073 275 companion grades, multiplier, remainder 439 1027 1 274
+three independent scalar theta determinants with three extra height checks each 2 cubic 65521 181 34073 275 1027
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+true fifth slope and marked singleton equations Q,F,T,S,C arithmetic 2 [(4, 2, 2), (14, 4, 2), (21, 4, 4), (28, 13, 6), (29, 6, 4)]
+all five literal trivariate parents from physical fifth, actual mass and head minors 2 arithmetic 65521 181 34073
+exact original inner (theta,s) grades via all six conjugates, bounds and modulus bits 2 [[36, 11], [58, 16], [80, 36], [74, 20]] [146, 224, 359, 272] 361 12
+entire original marked projection and paid degree 2 arithmetic 1214 1202 1202 earned U,h powers 0 0 bound/modulus bits 4888 4891 full split primes 163 1073741839 1073781857 70ee28a51e6d4fad31053e28e8053f946986fd2083c5375d325034a5c0a74570
+full and genuinely paid integral coordinate digest 2 arithmetic 3a9285e93de255fec706dbd429de81056ada8476e0c1fbbe6fb4946bae143c5c
+lifted marked height and nonvanishing modular Bezout companion 2 arithmetic 65521 181 34073 1202 companion grades, multiplier, remainder 1522 3324 1 1201
+three independent scalar theta determinants with three extra height checks each 2 arithmetic 65521 181 34073 1202 3324
+all five literal trivariate parents from physical fifth, actual mass and head minors 2 star 65521 65340 34073
+lifted marked height and nonvanishing modular Bezout companion 2 alternate 65521 65340 34073 211 companion grades, multiplier, remainder 279 563 1 210
+three independent scalar theta determinants with three extra height checks each 2 alternate 65521 65340 34073 211 563
+lifted marked height and nonvanishing modular Bezout companion 2 cubic 65521 65340 34073 275 companion grades, multiplier, remainder 439 1027 1 274
+three independent scalar theta determinants with three extra height checks each 2 cubic 65521 65340 34073 275 1027
+all five literal trivariate parents from physical fifth, actual mass and head minors 2 arithmetic 65521 65340 34073
+lifted marked height and nonvanishing modular Bezout companion 2 arithmetic 65521 65340 34073 1202 companion grades, multiplier, remainder 1522 3324 1 1201
+three independent scalar theta determinants with three extra height checks each 2 arithmetic 65521 65340 34073 1202 3324
+all five literal trivariate parents from physical fifth, actual mass and head minors 2 star 65519 4860 16708
+lifted marked height and nonvanishing modular Bezout companion 2 alternate 65519 4860 16708 211 companion grades, multiplier, remainder 279 563 1 210
+three independent scalar theta determinants with three extra height checks each 2 alternate 65519 4860 16708 211 563
+lifted marked height and nonvanishing modular Bezout companion 2 cubic 65519 4860 16708 275 companion grades, multiplier, remainder 439 1027 1 274
+three independent scalar theta determinants with three extra height checks each 2 cubic 65519 4860 16708 275 1027
+all five literal trivariate parents from physical fifth, actual mass and head minors 2 arithmetic 65519 4860 16708
+lifted marked height and nonvanishing modular Bezout companion 2 arithmetic 65519 4860 16708 1202 companion grades, multiplier, remainder 1522 3324 1 1201
+three independent scalar theta determinants with three extra height checks each 2 arithmetic 65519 4860 16708 1202 3324
+all five literal trivariate parents from physical fifth, actual mass and head minors 2 star 65519 60659 16708
+lifted marked height and nonvanishing modular Bezout companion 2 alternate 65519 60659 16708 211 companion grades, multiplier, remainder 279 563 1 210
+three independent scalar theta determinants with three extra height checks each 2 alternate 65519 60659 16708 211 563
+lifted marked height and nonvanishing modular Bezout companion 2 cubic 65519 60659 16708 275 companion grades, multiplier, remainder 439 1027 1 274
+three independent scalar theta determinants with three extra height checks each 2 cubic 65519 60659 16708 275 1027
+all five literal trivariate parents from physical fifth, actual mass and head minors 2 arithmetic 65519 60659 16708
+lifted marked height and nonvanishing modular Bezout companion 2 arithmetic 65519 60659 16708 1202 companion grades, multiplier, remainder 1522 3324 1 1201
+three independent scalar theta determinants with three extra height checks each 2 arithmetic 65519 60659 16708 1202 3324

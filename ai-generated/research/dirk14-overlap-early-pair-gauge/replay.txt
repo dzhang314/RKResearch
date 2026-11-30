@@ -1,0 +1,4 @@
+Both original no-self seventh residuals divide by 5 earned contact factors and share the same noncontact quadratic over Q(theta).
+Exact early gauge k=(-1/4,3/2,-2,3/4), Moment degrees 0,1,2 kill; gamma=5/4.
+Outward common root of the actual ninth and both scalar gates; radius 1e-100 preconditioned offset [4.589880e-146 +/- 4.51e-153] derivative error [3.390411e-59 +/- 8.15e-67]
+Swapped physical chronology (0,1,2,3/2,...): 108 original read enclosures; identical scalar shape after the exact inverse scale.

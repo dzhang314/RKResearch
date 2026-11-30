@@ -1,0 +1,38 @@
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+original occupied-eighth five-anchor reduced pivot and ordered shape norm star head 9 entire reduced norm 48
+whole two-calibration norm at late silent copy; retained projected and ordered fifths star head 65521 181 34073 48 34 48 actual necessary joint singleton pattern fails
+actual two calibrations and complete ordered fifth norm from raw stages, seven separate signed cardinal masses star head 65521 181 34073
+original occupied-eighth five-anchor reduced pivot and ordered shape norm star tail 8 entire reduced norm 44
+whole two-calibration norm at late silent copy; retained projected and ordered fifths star tail 65521 181 34073 44 31 44 actual necessary joint singleton pattern fails
+actual two calibrations and complete ordered fifth norm from raw stages, seven separate signed cardinal masses star tail 65521 181 34073
+whole two-calibration norm at late silent copy; retained projected and ordered fifths star head 65521 65340 34073 48 34 48 actual necessary joint singleton pattern fails
+actual two calibrations and complete ordered fifth norm from raw stages, seven separate signed cardinal masses star head 65521 65340 34073
+whole two-calibration norm at late silent copy; retained projected and ordered fifths star tail 65521 65340 34073 44 31 44 actual necessary joint singleton pattern fails
+actual two calibrations and complete ordered fifth norm from raw stages, seven separate signed cardinal masses star tail 65521 65340 34073
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+original occupied-eighth five-anchor reduced pivot and ordered shape norm arithmetic head 9 entire reduced norm 50
+whole two-calibration norm at late silent copy; retained projected and ordered fifths arithmetic head 65521 181 34073 50 50 50 actual necessary joint singleton pattern fails
+actual two calibrations and complete ordered fifth norm from raw stages, seven separate signed cardinal masses arithmetic head 65521 181 34073
+original occupied-eighth five-anchor reduced pivot and ordered shape norm arithmetic tail 8 entire reduced norm 46
+whole two-calibration norm at late silent copy; retained projected and ordered fifths arithmetic tail 65521 181 34073 46 46 46 actual necessary joint singleton pattern fails
+actual two calibrations and complete ordered fifth norm from raw stages, seven separate signed cardinal masses arithmetic tail 65521 181 34073
+whole two-calibration norm at late silent copy; retained projected and ordered fifths arithmetic head 65521 65340 34073 50 50 50 actual necessary joint singleton pattern fails
+actual two calibrations and complete ordered fifth norm from raw stages, seven separate signed cardinal masses arithmetic head 65521 65340 34073
+whole two-calibration norm at late silent copy; retained projected and ordered fifths arithmetic tail 65521 65340 34073 46 46 46 actual necessary joint singleton pattern fails
+actual two calibrations and complete ordered fifth norm from raw stages, seven separate signed cardinal masses arithmetic tail 65521 65340 34073
+whole two-calibration norm at late silent copy; retained projected and ordered fifths star head 65519 4860 16708 48 34 48 actual necessary joint singleton pattern fails
+actual two calibrations and complete ordered fifth norm from raw stages, seven separate signed cardinal masses star head 65519 4860 16708
+whole two-calibration norm at late silent copy; retained projected and ordered fifths star tail 65519 4860 16708 44 31 44 actual necessary joint singleton pattern fails
+actual two calibrations and complete ordered fifth norm from raw stages, seven separate signed cardinal masses star tail 65519 4860 16708
+whole two-calibration norm at late silent copy; retained projected and ordered fifths star head 65519 60659 16708 48 34 48 actual necessary joint singleton pattern fails
+actual two calibrations and complete ordered fifth norm from raw stages, seven separate signed cardinal masses star head 65519 60659 16708
+whole two-calibration norm at late silent copy; retained projected and ordered fifths star tail 65519 60659 16708 44 31 44 actual necessary joint singleton pattern fails
+actual two calibrations and complete ordered fifth norm from raw stages, seven separate signed cardinal masses star tail 65519 60659 16708
+whole two-calibration norm at late silent copy; retained projected and ordered fifths arithmetic head 65519 4860 16708 50 50 50 actual necessary joint singleton pattern fails
+actual two calibrations and complete ordered fifth norm from raw stages, seven separate signed cardinal masses arithmetic head 65519 4860 16708
+whole two-calibration norm at late silent copy; retained projected and ordered fifths arithmetic tail 65519 4860 16708 46 46 46 actual necessary joint singleton pattern fails
+actual two calibrations and complete ordered fifth norm from raw stages, seven separate signed cardinal masses arithmetic tail 65519 4860 16708
+whole two-calibration norm at late silent copy; retained projected and ordered fifths arithmetic head 65519 60659 16708 50 50 50 actual necessary joint singleton pattern fails
+actual two calibrations and complete ordered fifth norm from raw stages, seven separate signed cardinal masses arithmetic head 65519 60659 16708
+whole two-calibration norm at late silent copy; retained projected and ordered fifths arithmetic tail 65519 60659 16708 46 46 46 actual necessary joint singleton pattern fails
+actual two calibrations and complete ordered fifth norm from raw stages, seven separate signed cardinal masses arithmetic tail 65519 60659 16708

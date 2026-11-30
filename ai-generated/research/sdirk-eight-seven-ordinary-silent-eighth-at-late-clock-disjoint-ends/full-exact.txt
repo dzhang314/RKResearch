@@ -1,0 +1,30 @@
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+original occupied-eighth five-anchor reduced pivot and ordered shape norm star head 9 entire reduced norm 48
+whole two-calibration norm at late silent copy; retained projected and ordered fifths star head 1031 279 316 48 34 48 actual necessary joint singleton pattern fails
+original occupied-eighth five-anchor reduced pivot and ordered shape norm star tail 8 entire reduced norm 44
+whole two-calibration norm at late silent copy; retained projected and ordered fifths star tail 1031 279 316 44 31 44 actual necessary joint singleton pattern fails
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+original occupied-eighth five-anchor reduced pivot and ordered shape norm arithmetic head 9 entire reduced norm 50
+whole two-calibration norm at late silent copy; retained projected and ordered fifths arithmetic head 1031 279 316 50 50 50 actual necessary joint singleton pattern fails
+original occupied-eighth five-anchor reduced pivot and ordered shape norm arithmetic tail 8 entire reduced norm 46
+whole two-calibration norm at late silent copy; retained projected and ordered fifths arithmetic tail 1031 279 316 46 46 46 actual necessary joint singleton pattern fails
+whole two-calibration norm at late silent copy; retained projected and ordered fifths star head 1129 203 238 48 34 48 actual necessary joint singleton pattern fails
+whole two-calibration norm at late silent copy; retained projected and ordered fifths star tail 1129 203 238 44 31 44 actual necessary joint singleton pattern fails
+whole two-calibration norm at late silent copy; retained projected and ordered fifths arithmetic head 1129 203 238 50 50 50 actual necessary joint singleton pattern fails
+whole two-calibration norm at late silent copy; retained projected and ordered fifths arithmetic tail 1129 203 238 46 46 46 actual necessary joint singleton pattern fails
+packed arithmeticHeadAt1031Full c62fd89fa50898d63f3c71a598f13cb8d69931b06b84ff67b45ff08d697cfa18
+packed arithmeticHeadAt1031Singular e818804a936a7de2cea05240dc62d402a53e2c0fcc6e430e734f1224c454d68d
+packed arithmeticHeadAt1129Full 2c2611277fbc049d50c89f7b8deca9ab5f7389002ebdd47ab77a82a516f93acd
+packed arithmeticHeadAt1129Singular 91291a4e8aea236ed9ba8ae65652471e14374329a9870be8ce7209da06f63ebd
+packed arithmeticTailAt1031Full f3cac8da09bfeb655c38f333a5567505c306a10d7c0b8e13cf3b1e72d7c6ad30
+packed arithmeticTailAt1031Singular ecaa301a4e6b690028371f1ed90d303bb5a75076ee5a6fb4ab3baa51a1a91522
+packed arithmeticTailAt1129Full 153b8995201042663a993086f4966172bb49b55a9a9e51b01fcb717ee303fc9a
+packed arithmeticTailAt1129Singular 7a8a7fa5c9d5b7ce6c212196c6a3f6a2f709a7bb857c87240fbe39a15419ce41
+packed starHeadAt1031Full ee10f5f89734a4ea43c9bf312d5c199e47be6cdec978a9bf60676c8824c13048
+packed starHeadAt1031Singular 8210b37187cc08f08609355a482214a5b7ac4540ff05ae7686bf354848ab40eb
+packed starHeadAt1129Full 4e28a8e64d91fdb97ca0b6b4ae78484c2575ba64441b190f9b6bc816899f9594
+packed starHeadAt1129Singular cacf9688e955f263e7387a050f169d138e9193917658506c0b1d25cb15ad4448
+packed starTailAt1031Full 56337e44d4d0956829ef99ea00bac04dc212675e5ca8dd58ed6a3307ee1de4e6
+packed starTailAt1031Singular 8b8277ef9418e86c51c54a6a77cedde32670a9810b7550b4bb5b30df126873e3
+packed starTailAt1129Full 8c6ef848559a7ad6e1f0f7917f54f8c2e224c2e7a908b4061112958b010c30b1
+packed starTailAt1129Singular 7111c36349a7ba85a97d9c71c81d713bfa43e3f9d9ec62c9cd6299f890b964c9

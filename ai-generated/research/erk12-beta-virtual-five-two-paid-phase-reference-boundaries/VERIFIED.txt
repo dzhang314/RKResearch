@@ -1,0 +1,1 @@
+Exact ordinary endpoint reserve, independent two-pole jets, six-atom numerator and support-rank checks passed.

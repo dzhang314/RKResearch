@@ -1,0 +1,2 @@
+Exact determinant, four exceptional transfers, divided-difference signs and both nonzero quartic guards checked.
+Both two-site singular branches force zero reciprocal ratio; terminal removal and scalar ratio signs checked.

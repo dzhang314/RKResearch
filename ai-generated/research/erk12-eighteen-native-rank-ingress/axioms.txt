@@ -1,0 +1,9 @@
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.paid_pure_weighted_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_frame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_great_six_terminal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

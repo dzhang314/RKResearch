@@ -1,0 +1,12 @@
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.origin_paid_probes_pure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.full_annihilator_reflected_gain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_flat_six_clock_escape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_internal_ghost_intersection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,8 @@
+Joint four-contact radius 1e-106; offset [2.4016799e-140 +/- 4.16e-148] derivative [1.2998012e-100 +/- 2.76e-108]
+Selected true second ratio, third discriminant and fourth B0: [1.004115318071726 +/- 1.65e-16] [4.124903553173732e-6 +/- 3.81e-23] [0.01882676410538868 +/- 4.86e-18]
+E=.6 liveness: discriminant [2.6723371253e-9 +/- 2.42e-20] weighted pivot [0.00063802624422 +/- 6.41e-16]
+Exact simple seventh quadratic; clock, height and derivative: [0.4729622068895962 +/- 3.75e-18] [0.01856005863548318 +/- 1.12e-18] [-0.01435641855186 +/- 3.26e-15]
+Seven actual chronological rows, 63 scalar/marked identities, exact last self zero.
+Positive quadratic coefficient, live scalar attachment charge: [7.5988135195551e-8 +/- 1.86e-22] [6.0466137810898e-7 +/- 2.10e-21]
+Four unused simple real repaired roots: ['[-1.2650214651 +/- 2.94e-11]', '[0.16612658831 +/- 4.70e-12]', '[0.65830939695 +/- 1.84e-12]', '[0.88552604061 +/- 1.96e-12]']
+Ten distinct real repaired roots, 15 live scalar weights, scalar P13 and known paired old target.

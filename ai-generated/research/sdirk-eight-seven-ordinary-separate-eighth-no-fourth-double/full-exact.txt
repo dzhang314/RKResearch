@@ -1,0 +1,23 @@
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+true fifth slope and marked singleton equations Q,F,T,S,C star 4 [(4, 2, 2), (14, 5, 2), (21, 4, 4), (28, 12, 6), (29, 7, 4)]
+entire original marked projection and paid degree 4 alternate 238 222 210 earned U,h powers 12 0 bound/modulus bits 729 751 full split primes 25 1073741839 1073747791 433bf98fec9a4a417f797594c9ba1326efadd166328adb7b52384144c164c092
+full and genuinely paid integral coordinate digest 4 alternate cb01ce2915136e329496a243ef7738256eb27a9552b3e6ca83b8c209cd3c8ce0
+lifted marked height and nonvanishing modular Bezout companion 4 alternate 1031 279 316 210 companion grades, multiplier, remainder 306 504 1 209
+entire original marked projection and paid degree 4 cubic 398 382 290 earned U,h powers 12 20 bound/modulus bits 1167 1171 full split primes 39 1073741839 1073751713 0491d5343abe1e3269868228217db4b3da9e741770c6a7f55e37e5f52904cc81
+full and genuinely paid integral coordinate digest 4 cubic 18ab92e5012b0247b6124247a650cbf93228d7a436526c1c65e427dfc9a7132d
+lifted marked height and nonvanishing modular Bezout companion 4 cubic 1031 279 316 290 companion grades, multiplier, remainder 490 952 1 289
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+true fifth slope and marked singleton equations Q,F,T,S,C arithmetic 4 [(4, 2, 2), (14, 5, 2), (21, 4, 4), (28, 12, 6), (29, 7, 4)]
+exact original inner (theta,s) grades via all six conjugates, bounds and modulus bits 4 [[36, 13], [58, 16], [80, 34], [74, 22]] [145, 223, 352, 270] 361 12
+entire original marked projection and paid degree 4 arithmetic 1330 1274 1226 earned U,h powers 48 0 bound/modulus bits 5308 5311 full split primes 177 1073741839 1073785319 efc31e2bbf8e5007d1685b732780cf888b1a1a1cd0a906a8a32ae8921667ab5b
+full and genuinely paid integral coordinate digest 4 arithmetic 3adee1c994cc9c6a590590a49ba199b9e1723d3f9a35fd79790398f30a247666
+lifted marked height and nonvanishing modular Bezout companion 4 arithmetic 1031 279 316 1226 companion grades, multiplier, remainder 1670 3084 1 1225
+lifted marked height and nonvanishing modular Bezout companion 4 alternate 5023 849 3020 210 companion grades, multiplier, remainder 306 504 1 209
+lifted marked height and nonvanishing modular Bezout companion 4 cubic 5023 849 3020 290 companion grades, multiplier, remainder 490 952 1 289
+lifted marked height and nonvanishing modular Bezout companion 4 arithmetic 5023 849 3020 1226 companion grades, multiplier, remainder 1670 3084 1 1225
+bounded base-2^40 Bezout alternateAt1031 0d5c348fdbd8e2aeea3a51ed2af203128b547de3a55144c75b344ec4e854b125
+bounded base-2^40 Bezout alternateAt5023 a5a68a2593e4505c56770d938f5d74daddf08f1e8a0fa0e19437f06842ef3cf4
+bounded base-2^40 Bezout arithmeticAt1031 6ef4151620fe26ac2e0d13fed8752addd08812457afc3847c825f88e6790e33e
+bounded base-2^40 Bezout arithmeticAt5023 dfe6fbd9e35125f4f60c5c9f1ad2ae638eea30bcf45e6f454727fc2c04b727f2
+bounded base-2^40 Bezout cubicAt1031 ca2a21644adc5524d9bed1b8606b992e632963e6187892d3086660db55d201b1
+bounded base-2^40 Bezout cubicAt5023 c49b63a3eaa5a1e0ced4a779d482d929ec3d51b49da7e40eb4261e1a59f08939

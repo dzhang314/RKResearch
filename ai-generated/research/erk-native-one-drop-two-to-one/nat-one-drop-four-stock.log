@@ -1,0 +1,8 @@
+VERSION 4.34.1
+'RKResearch.Certified.Graded.nat_one_drop_crosses_two_to_one' depends on axioms: [propext, Quot.sound]
+VERSION 4.35.0
+'RKResearch.Certified.Graded.nat_one_drop_crosses_two_to_one' depends on axioms: [propext, Quot.sound]
+VERSION 4.36.0
+'RKResearch.Certified.Graded.nat_one_drop_crosses_two_to_one' depends on axioms: [propext, Quot.sound]
+VERSION 4.37.0-rc1
+'RKResearch.Certified.Graded.nat_one_drop_crosses_two_to_one' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,54 @@
+dirk14-m5-invariant-high-gamma-exact-support 8
+dirk14-m5-nonzero-pool-invariant-cubic-divisor-repeated-fourth 8
+dirk14-m5-nonzero-pool-invariant-cubic-active-zero-dormant-fifth 8
+dirk14-m5-nonzero-pool-invariant-cubic-active-zero-active-fifth 9
+dirk14-m5-nonzero-pool-invariant-cubic-actual-overlap-exclusion 9
+Verified 5 direct mathematical endpoint manifests and all entries.
+0 regular [(75, (5, 5, 5, 0, 1, 3, 10, 15), 31), (75, (5, 5, 5, 0, 1, 5, 5, 15), 34), (75, (5, 5, 5, 0, 1, 5, 5, 15), 34)]
+0 inside [(36, (0, 0, 1, 0, 0, 2, 5, 6), 22), (36, (0, 0, 1, 0, 0, 1, 4, 5), 25)]
+0 endpoint [(10, (0, 0, 0, 0, 0, 2, 1, 1), 6), (11, (0, 0, 0, 0, 0, 2, 1, 1), 7), (11, (0, 0, 0, 0, 1, 2, 1, 1), 6)]
+0 overlap [(24, (0, 2, 3, 1, 0, 1, 0, 2), 15), (36, (0, 0, 0, 0, 0, 6, 2, 2), 26), (36, (0, 0, 0, 0, 0, 3, 2, 2), 29), (39, (0, 0, 0, 0, 0, 3, 4, 2), 30)]
+0 repeat degrees [1, 1]
+1 regular [(70, (5, 5, 5, 1, 0, 3, 9, 15), 27), (70, (5, 5, 5, 1, 0, 3, 4, 15), 32), (70, (5, 5, 5, 1, 0, 4, 4, 15), 31)]
+1 inside [(36, (0, 0, 1, 0, 0, 1, 5, 7), 22), (33, (0, 0, 1, 0, 0, 0, 3, 5), 24)]
+1 endpoint [(12, (0, 0, 0, 0, 0, 3, 2, 2), 5), (13, (0, 0, 0, 0, 1, 3, 2, 2), 5), (13, (0, 0, 0, 1, 0, 3, 2, 2), 5)]
+1 overlap [(24, (0, 2, 3, 1, 0, 1, 0, 2), 15), (33, (0, 0, 0, 0, 0, 3, 2, 1), 27), (33, (0, 0, 0, 0, 0, 3, 2, 1), 27), (36, (0, 0, 0, 0, 0, 3, 2, 1), 30)]
+1 repeat degrees [1, 1]
+2 regular [(85, (5, 5, 6, 0, 1, 4, 12, 18), 34), (85, (5, 5, 6, 0, 1, 5, 6, 18), 39), (86, (5, 5, 6, 0, 1, 6, 6, 18), 39)]
+2 inside [(36, (0, 0, 1, 0, 0, 1, 5, 6), 23), (36, (0, 0, 1, 0, 0, 1, 4, 5), 25)]
+2 endpoint [(13, (0, 0, 0, 0, 0, 3, 2, 2), 6), (14, (0, 0, 0, 0, 0, 3, 2, 2), 7), (14, (0, 0, 0, 0, 0, 3, 2, 2), 7)]
+2 overlap [(21, (0, 2, 3, 1, 0, 1, 0, 2), 12), (27, (0, 0, 0, 0, 0, 3, 2, 1), 21), (30, (0, 0, 0, 0, 0, 3, 2, 1), 24), (30, (0, 0, 0, 0, 0, 3, 2, 1), 24)]
+2 repeat degrees [1, 1]
+full coefficient digests de61a88ddbba6ebd8653d904e1a8dcc475632e4d5f852bc0497de6448a5d3bef 7f0ca210cebf9f4026b1d0b8b48c855ac647cfeefff8c0de77a03c1a535f993f fd3d90c9fddc1152049ae6e79b7c59097069ebb6bff184acd853a123b82a11b1 5bc8ba47ffaebeae5e05f2986f4666c01e32d650bcf4969fa49f5262c738ec23 ec979e5bc4c7551e586a1899e337d721395b2659e476edc802c17903fdf0aabb e5806bef556a143ceca5837fdc916449118415a6aeddecbdf48726665a3aa3d1 4e1a2fc2998841ffef6bbd73fb1aca5fc31032b37cfe260a3ad6073ca7f6a8ec ecb1731f8673de219275255865eba66e2fb4bb3a78933cc0bde9b5fcba51050e c2f4bf0adec2f9d52201fdeabf8c6aaba267b2ba8d7278a3ca9f32d4c8c10adc 1a0268f2871559b9ca2bec6f3eb3f723cceecbb499f0b043b8dd6180431167db 1facaecc882da2ec9f162caaa54635d7f54e5165b1d2c8eec8a0cc5372e265cc 621dab73a9801383e499662e8069380d12b58554ff918759ae45991ac4b7e767 b76a3bb72d080cf084e804e1e33354b14a39d22242eac22ff5da8614f89ddae1 707f12a258ea517ca8fedac99ae546c63e13e594702ba24ebe4e9ed4b2b16e49 6c647a48a033b85f9f18cdecbc8f24ddc5e30191e16ed46ca2feaaa04a824647 9b1f9197d58527db3b50e185586c0b57d899a266da1fd2530dd0bc86a9e297f1 34bf5673f3acbe9106f6a1375401508dfba02d07663058be903a1aa4f26079b9 8c389177777a69d4c5c63b485c4ee2a27c9aadbb1f6a342866c79a7447ae332d 31aa380824586ca2866b05935794fbaab23ebbec892b4352695ab865b956a250 00790495da69404c2ca85984ca20d118511cf232ad81e79ae10cf44778d8051d d13d62000957f2b9d7ca8e26ef3b21e493331680014a21024fb3955f713f64c2 d3367b4800dd58ed325f68e72ba6c2f63cacefa988e5d8e145ebc7bbd354c0db 82220d3b0af3bac2237669ab142071ab11d46ac63ae2d073f99bafa32668354d a2891b90a141bcec6448b7521ddf82e429f2664f6f1f49ae9bb39873376fe7a4 d7527e438138738ddf1e294d5911b94e5f81ad0576d9562aa1c392b787e89a66 c1461a07229fecfcf5d286d3829c981f5634c79cecc843e97b7d51f6e8dca1d3 78682b2dcb27b8799d3cf8e990f887a5dd30b1b020e340912853a842f66ea15b dd0f557bb58ca020ff116e0d519c97939a65ffde6f690bb5c1ff55fa40554ac6 0c2bc88afa8881f4cc10dac2aba002a27b9926f3c06469d4c1bccd13f723ac03 0b682584e676a998bad15ecae57d419388715f44fc202ffcab757d65b86dc41a a215c761afe9359d9c95392201c353e28615ef3ca40b23938255794f340ad698 283e3d52a00abbf8f1d9864100aad833d618e0ca5aaa0689baff1cd22ff0e447 6b79efb7ab076627ff438a23e32fe49c805d4c174b5b0dcd89936f5b21a708d1 94d12306186278dd96f39992bf1e7793e7546228b7f7bd21d7ad1da2aa2ae64f 1338cdf485ef15bf3984fe71fa94ec9030d63fe916d99f80821e75b415b0a88a 513b0f3bba515b7532ecd04245996c02993cb2a646ce5e31978d359df8a059cf
+1237 18 (fixed root,multiplicity) pairs pass repeat/dormant/early ratio and four active fifth filters
+1361 18 (fixed root,multiplicity) pairs pass repeat/dormant/early ratio and four active fifth filters
+202751 18 (fixed root,multiplicity) pairs pass repeat/dormant/early ratio and four active fifth filters
+202987 18 (fixed root,multiplicity) pairs pass repeat/dormant/early ratio and four active fifth filters
+Exact symbolic and finite arithmetic verified.
+dirk14-m5-invariant-high-gamma-exact-support 8
+dirk14-m5-nonzero-pool-invariant-cubic-divisor-repeated-fourth 8
+dirk14-m5-nonzero-pool-invariant-cubic-active-zero-dormant-fifth 8
+dirk14-m5-nonzero-pool-invariant-cubic-active-zero-active-fifth 9
+dirk14-m5-nonzero-pool-invariant-cubic-actual-overlap-exclusion 9
+Verified 5 direct mathematical endpoint manifests and all entries.
+0 regular [(75, (5, 5, 5, 0, 1, 3, 10, 15), 31), (75, (5, 5, 5, 0, 1, 5, 5, 15), 34), (75, (5, 5, 5, 0, 1, 5, 5, 15), 34)]
+0 inside [(36, (0, 0, 1, 0, 0, 2, 5, 6), 22), (36, (0, 0, 1, 0, 0, 1, 4, 5), 25)]
+0 endpoint [(10, (0, 0, 0, 0, 0, 2, 1, 1), 6), (11, (0, 0, 0, 0, 0, 2, 1, 1), 7), (11, (0, 0, 0, 0, 1, 2, 1, 1), 6)]
+0 overlap [(24, (0, 2, 3, 1, 0, 1, 0, 2), 15), (36, (0, 0, 0, 0, 0, 6, 2, 2), 26), (36, (0, 0, 0, 0, 0, 3, 2, 2), 29), (39, (0, 0, 0, 0, 0, 3, 4, 2), 30)]
+0 repeat degrees [1, 1]
+1 regular [(70, (5, 5, 5, 1, 0, 3, 9, 15), 27), (70, (5, 5, 5, 1, 0, 3, 4, 15), 32), (70, (5, 5, 5, 1, 0, 4, 4, 15), 31)]
+1 inside [(36, (0, 0, 1, 0, 0, 1, 5, 7), 22), (33, (0, 0, 1, 0, 0, 0, 3, 5), 24)]
+1 endpoint [(12, (0, 0, 0, 0, 0, 3, 2, 2), 5), (13, (0, 0, 0, 0, 1, 3, 2, 2), 5), (13, (0, 0, 0, 1, 0, 3, 2, 2), 5)]
+1 overlap [(24, (0, 2, 3, 1, 0, 1, 0, 2), 15), (33, (0, 0, 0, 0, 0, 3, 2, 1), 27), (33, (0, 0, 0, 0, 0, 3, 2, 1), 27), (36, (0, 0, 0, 0, 0, 3, 2, 1), 30)]
+1 repeat degrees [1, 1]
+2 regular [(85, (5, 5, 6, 0, 1, 4, 12, 18), 34), (85, (5, 5, 6, 0, 1, 5, 6, 18), 39), (86, (5, 5, 6, 0, 1, 6, 6, 18), 39)]
+2 inside [(36, (0, 0, 1, 0, 0, 1, 5, 6), 23), (36, (0, 0, 1, 0, 0, 1, 4, 5), 25)]
+2 endpoint [(13, (0, 0, 0, 0, 0, 3, 2, 2), 6), (14, (0, 0, 0, 0, 0, 3, 2, 2), 7), (14, (0, 0, 0, 0, 0, 3, 2, 2), 7)]
+2 overlap [(21, (0, 2, 3, 1, 0, 1, 0, 2), 12), (27, (0, 0, 0, 0, 0, 3, 2, 1), 21), (30, (0, 0, 0, 0, 0, 3, 2, 1), 24), (30, (0, 0, 0, 0, 0, 3, 2, 1), 24)]
+2 repeat degrees [1, 1]
+full coefficient digests de61a88ddbba6ebd8653d904e1a8dcc475632e4d5f852bc0497de6448a5d3bef 7f0ca210cebf9f4026b1d0b8b48c855ac647cfeefff8c0de77a03c1a535f993f fd3d90c9fddc1152049ae6e79b7c59097069ebb6bff184acd853a123b82a11b1 5bc8ba47ffaebeae5e05f2986f4666c01e32d650bcf4969fa49f5262c738ec23 ec979e5bc4c7551e586a1899e337d721395b2659e476edc802c17903fdf0aabb e5806bef556a143ceca5837fdc916449118415a6aeddecbdf48726665a3aa3d1 4e1a2fc2998841ffef6bbd73fb1aca5fc31032b37cfe260a3ad6073ca7f6a8ec ecb1731f8673de219275255865eba66e2fb4bb3a78933cc0bde9b5fcba51050e c2f4bf0adec2f9d52201fdeabf8c6aaba267b2ba8d7278a3ca9f32d4c8c10adc 1a0268f2871559b9ca2bec6f3eb3f723cceecbb499f0b043b8dd6180431167db 1facaecc882da2ec9f162caaa54635d7f54e5165b1d2c8eec8a0cc5372e265cc 621dab73a9801383e499662e8069380d12b58554ff918759ae45991ac4b7e767 b76a3bb72d080cf084e804e1e33354b14a39d22242eac22ff5da8614f89ddae1 707f12a258ea517ca8fedac99ae546c63e13e594702ba24ebe4e9ed4b2b16e49 6c647a48a033b85f9f18cdecbc8f24ddc5e30191e16ed46ca2feaaa04a824647 9b1f9197d58527db3b50e185586c0b57d899a266da1fd2530dd0bc86a9e297f1 34bf5673f3acbe9106f6a1375401508dfba02d07663058be903a1aa4f26079b9 8c389177777a69d4c5c63b485c4ee2a27c9aadbb1f6a342866c79a7447ae332d 31aa380824586ca2866b05935794fbaab23ebbec892b4352695ab865b956a250 00790495da69404c2ca85984ca20d118511cf232ad81e79ae10cf44778d8051d d13d62000957f2b9d7ca8e26ef3b21e493331680014a21024fb3955f713f64c2 d3367b4800dd58ed325f68e72ba6c2f63cacefa988e5d8e145ebc7bbd354c0db 82220d3b0af3bac2237669ab142071ab11d46ac63ae2d073f99bafa32668354d a2891b90a141bcec6448b7521ddf82e429f2664f6f1f49ae9bb39873376fe7a4 d7527e438138738ddf1e294d5911b94e5f81ad0576d9562aa1c392b787e89a66 c1461a07229fecfcf5d286d3829c981f5634c79cecc843e97b7d51f6e8dca1d3 78682b2dcb27b8799d3cf8e990f887a5dd30b1b020e340912853a842f66ea15b dd0f557bb58ca020ff116e0d519c97939a65ffde6f690bb5c1ff55fa40554ac6 0c2bc88afa8881f4cc10dac2aba002a27b9926f3c06469d4c1bccd13f723ac03 0b682584e676a998bad15ecae57d419388715f44fc202ffcab757d65b86dc41a a215c761afe9359d9c95392201c353e28615ef3ca40b23938255794f340ad698 283e3d52a00abbf8f1d9864100aad833d618e0ca5aaa0689baff1cd22ff0e447 6b79efb7ab076627ff438a23e32fe49c805d4c174b5b0dcd89936f5b21a708d1 94d12306186278dd96f39992bf1e7793e7546228b7f7bd21d7ad1da2aa2ae64f 1338cdf485ef15bf3984fe71fa94ec9030d63fe916d99f80821e75b415b0a88a 513b0f3bba515b7532ecd04245996c02993cb2a646ce5e31978d359df8a059cf
+1237 18 (fixed root,multiplicity) pairs pass repeat/dormant/early ratio and four active fifth filters
+1361 18 (fixed root,multiplicity) pairs pass repeat/dormant/early ratio and four active fifth filters
+202751 18 (fixed root,multiplicity) pairs pass repeat/dormant/early ratio and four active fifth filters
+202987 18 (fixed root,multiplicity) pairs pass repeat/dormant/early ratio and four active fifth filters
+Exact symbolic and finite arithmetic verified with independent FLINT.

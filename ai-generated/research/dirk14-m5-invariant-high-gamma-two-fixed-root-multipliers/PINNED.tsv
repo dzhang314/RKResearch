@@ -1,0 +1,6 @@
+packet	manifest_sha256
+dirk14-m5-invariant-high-gamma-exact-support	19c527bea72dffa9a8a4d088101d0dc1731d4adcd32a364d813917d688f6827d
+dirk14-m5-nonzero-pool-invariant-cubic-divisor-repeated-fourth	0009a337ea1224aed6d06d32b0f16bb66fc0d6ff3d8dd5a18e127b3ef2bdd0f6
+dirk14-m5-nonzero-pool-invariant-cubic-active-zero-dormant-fifth	fbfdb4813262b35013bb9413a7b72a260a72f006d1fc9723942502486a7332d7
+dirk14-m5-nonzero-pool-invariant-cubic-active-zero-active-fifth	732033499e02f2bf3411a155e50da683e3375511744df26897b9bcdcf05b501d
+dirk14-m5-nonzero-pool-invariant-cubic-actual-overlap-exclusion	ed3906bde5d0c76ef6b492f377881be291af542a3d2171303bff4b784a12d43b

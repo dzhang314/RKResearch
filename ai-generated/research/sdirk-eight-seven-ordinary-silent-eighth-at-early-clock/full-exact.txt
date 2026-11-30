@@ -1,0 +1,26 @@
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+entire original clock parents and ordinal projection grades star 4 3 None [2]
+actual early absent-clock copy star 4 1031 279 316 complete base before/after multiplicity 3 3 actual-compatible joint ordinal fields / no finite fourth 6 0
+entire original clock parents and ordinal projection grades star 5 32 32 [2, 3, 3, 1]
+actual early absent-clock copy star 5 1031 279 316 complete base before/after multiplicity 21 17 actual-compatible joint ordinal fields / no finite fourth 13 4
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+entire original clock parents and ordinal projection grades arithmetic 4 3 None [2]
+actual early absent-clock copy arithmetic 4 1031 279 316 complete base before/after multiplicity 3 3 actual-compatible joint ordinal fields / no finite fourth 6 0
+entire original clock parents and ordinal projection grades arithmetic 5 32 33 [2, 3, 3, 3]
+actual early absent-clock copy arithmetic 5 1031 279 316 complete base before/after multiplicity 21 21 actual-compatible joint ordinal fields / no finite fourth 21 0
+actual early absent-clock copy star 4 1129 203 238 complete base before/after multiplicity 3 3 actual-compatible joint ordinal fields / no finite fourth 6 0
+actual early absent-clock copy star 5 1129 203 238 complete base before/after multiplicity 21 17 actual-compatible joint ordinal fields / no finite fourth 13 4
+actual early absent-clock copy arithmetic 4 1129 203 238 complete base before/after multiplicity 3 3 actual-compatible joint ordinal fields / no finite fourth 6 0
+actual early absent-clock copy arithmetic 5 1129 203 238 complete base before/after multiplicity 21 21 actual-compatible joint ordinal fields / no finite fourth 21 0
+packed arithmeticStage4At1031Floor 99c6d7f87ec8ebbbfb1c51bc4541c5b7c91dbc6f4b2eb0e3fcb2a8975df754ca
+packed arithmeticStage4At1129Floor 6332ee6b28d01315605525c78ffd3bf435e06ff386426b9041114c314ffdb2bc
+packed arithmeticStage5At1031Floor 5d4059af1129f419729caaf2f3e18c8e01cf76d77b96ad94db50792949911b7e
+packed arithmeticStage5At1031Projection d946f3b2879c95e0232b0c8ab7a452baa7d4cf255a71c5409b274ceadc14d401
+packed arithmeticStage5At1129Floor 9639ce0ef4b075f4884513d624431a074cd49339d0489867249627cca1f63adf
+packed arithmeticStage5At1129Projection 9f2e1d93b0e9701b4eb4ffb2937811b11bd77408997f0c0689bf214f173f0580
+packed starStage4At1031Floor d9b607621e833c4e0c0248b7baae199c99d1b5b61c5725ccec1881c8098ca505
+packed starStage4At1129Floor f1668617c1fec214e06cd91b71225c887a3f8eef3448939951d10373f1c701a8
+packed starStage5At1031Floor c81735ace5c1aa65a9b6eb3c6737b0c4264fcbcb58e3b2a21dc7451fe9a53537
+packed starStage5At1031Projection 0a3a23286cc265e600a88b7a1407d9b50ea4b3a584bdab5a423e5bf0041893d8
+packed starStage5At1129Floor cb0dea24d4b1d988a3481579bcecb108528ee908e18c682c81c0d19b79bab935
+packed starStage5At1129Projection b1ab265fd5f6a47c4aa9155a8180d5fc5dcb26ebd662f756966169542e8af09a

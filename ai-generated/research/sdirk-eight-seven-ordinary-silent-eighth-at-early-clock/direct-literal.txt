@@ -1,0 +1,30 @@
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+entire original clock parents and ordinal projection grades star 4 3 None [2]
+actual early absent-clock copy star 4 65521 181 34073 complete base before/after multiplicity 3 3 actual-compatible joint ordinal fields / no finite fourth 6 0
+entire original clock parents and ordinal projection grades star 5 32 32 [2, 3, 3, 1]
+actual early absent-clock copy star 5 65521 181 34073 complete base before/after multiplicity 21 17 actual-compatible joint ordinal fields / no finite fourth 13 4
+early eighth copy, literal stage reads with original projection and all three actual pair minors 65521 181 34073 star
+actual early absent-clock copy star 4 65521 65340 34073 complete base before/after multiplicity 3 3 actual-compatible joint ordinal fields / no finite fourth 6 0
+actual early absent-clock copy star 5 65521 65340 34073 complete base before/after multiplicity 21 17 actual-compatible joint ordinal fields / no finite fourth 13 4
+early eighth copy, literal stage reads with original projection and all three actual pair minors 65521 65340 34073 star
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+entire original clock parents and ordinal projection grades arithmetic 4 3 None [2]
+actual early absent-clock copy arithmetic 4 65521 181 34073 complete base before/after multiplicity 3 3 actual-compatible joint ordinal fields / no finite fourth 6 0
+entire original clock parents and ordinal projection grades arithmetic 5 32 33 [2, 3, 3, 3]
+actual early absent-clock copy arithmetic 5 65521 181 34073 complete base before/after multiplicity 21 21 actual-compatible joint ordinal fields / no finite fourth 21 0
+early eighth copy, literal stage reads with original projection and all three actual pair minors 65521 181 34073 arithmetic
+actual early absent-clock copy arithmetic 4 65521 65340 34073 complete base before/after multiplicity 3 3 actual-compatible joint ordinal fields / no finite fourth 6 0
+actual early absent-clock copy arithmetic 5 65521 65340 34073 complete base before/after multiplicity 21 21 actual-compatible joint ordinal fields / no finite fourth 21 0
+early eighth copy, literal stage reads with original projection and all three actual pair minors 65521 65340 34073 arithmetic
+actual early absent-clock copy star 4 65519 4860 16708 complete base before/after multiplicity 3 3 actual-compatible joint ordinal fields / no finite fourth 6 0
+actual early absent-clock copy star 5 65519 4860 16708 complete base before/after multiplicity 21 17 actual-compatible joint ordinal fields / no finite fourth 13 4
+early eighth copy, literal stage reads with original projection and all three actual pair minors 65519 4860 16708 star
+actual early absent-clock copy star 4 65519 60659 16708 complete base before/after multiplicity 3 3 actual-compatible joint ordinal fields / no finite fourth 6 0
+actual early absent-clock copy star 5 65519 60659 16708 complete base before/after multiplicity 21 17 actual-compatible joint ordinal fields / no finite fourth 13 4
+early eighth copy, literal stage reads with original projection and all three actual pair minors 65519 60659 16708 star
+actual early absent-clock copy arithmetic 4 65519 4860 16708 complete base before/after multiplicity 3 3 actual-compatible joint ordinal fields / no finite fourth 6 0
+actual early absent-clock copy arithmetic 5 65519 4860 16708 complete base before/after multiplicity 21 21 actual-compatible joint ordinal fields / no finite fourth 21 0
+early eighth copy, literal stage reads with original projection and all three actual pair minors 65519 4860 16708 arithmetic
+actual early absent-clock copy arithmetic 4 65519 60659 16708 complete base before/after multiplicity 3 3 actual-compatible joint ordinal fields / no finite fourth 6 0
+actual early absent-clock copy arithmetic 5 65519 60659 16708 complete base before/after multiplicity 21 21 actual-compatible joint ordinal fields / no finite fourth 21 0
+early eighth copy, literal stage reads with original projection and all three actual pair minors 65519 60659 16708 arithmetic

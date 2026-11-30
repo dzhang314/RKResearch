@@ -1,0 +1,2 @@
+840*70 bracket coefficients on degrees zero through eight [[-3500, 36400, -88200, 58800], [-840, 13300, -39200, 29400], [-420, 7560, -24500, 19600], [-280, 5180, -17640, 14700], [-210, 3920, -13720, 11760], [-168, 3150, -11200, 9800], [-140, 2632, -9450, 8400], [-120, 2260, -8168, 7350], [-105, 1980, -7190, 6532]]
+weighted adjacent constant 420; eight exact monic shift divided differences confirmed

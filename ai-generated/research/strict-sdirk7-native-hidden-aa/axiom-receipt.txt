@@ -1,0 +1,45 @@
+'RKResearch.Certified.Graded.SDIRKSeven.Border.no_actual_double_cubic_pure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ _private.SDIRKSevenHiddenSimpleLeaf.0.RKResearch.Certified.MixedResidue.AAFour.hiddenSimpleCheckedG._native.native_decide.ax_1_1,
+ _private.SDIRKSevenHiddenSimpleLeaf.0.RKResearch.Certified.MixedResidue.AAFour.hiddenSimpleCheckedZ._native.native_decide.ax_1_1,
+ _private.SDIRKSevenHiddenSpectralLeaf.0.RKResearch.Certified.MixedResidue.AAFour.hiddenASpectralChecked._native.native_decide.ax_1_1]
+
+'RKResearch.Certified.Graded.SDIRKSeven.Border.no_actual_double_cubic_pure_of_replays' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+'RKResearch.Certified.Graded.SDIRKSeven.Border.no_actual_five_clock_hidden_of_replays' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+'RKResearch.Certified.Graded.SDIRKSeven.Border.no_actual_two_ghost_hidden_of_replays' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+'RKResearch.Certified.MixedResidue.AAFour.coeffEval_eq_of_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+'RKResearch.Certified.MixedResidue.AAFour.coeffEval_fin_getD' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'RKResearch.Certified.MixedResidue.AAFour.hiddenASpectralChecked' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ hiddenASpectralChecked._native.native_decide.ax_1_1]
+
+'RKResearch.Certified.MixedResidue.AAFour.hiddenIntegerNorm_vanish' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+'RKResearch.Certified.MixedResidue.AAFour.hiddenTapeProjection_vanish' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+'RKResearch.Certified.MixedResidue.AAFour.no_hidden_AA_spectral_contact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+'RKResearch.Certified.MixedResidue.AAFour.sparseTapeDet_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'RKResearch.Certified.MixedResidue.AAFour.tapeResultant_read' depends on axioms: [propext, Classical.choice, Quot.sound]

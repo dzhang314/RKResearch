@@ -1,0 +1,23 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Passed: SDIRKSevenSparseDetProgram, SDIRKSevenHiddenSpectralProgram, SDIRKSevenHiddenSpectralData, SDIRKSevenHiddenSpectralLeaf.
+real	0m35.472s
+user	0m34.980s
+sys	0m0.470s
+
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Passed: SDIRKSevenSparseDetProgram, SDIRKSevenHiddenSpectralProgram, SDIRKSevenHiddenSpectralData, SDIRKSevenHiddenSpectralLeaf.
+real	0m33.191s
+user	0m32.676s
+sys	0m0.489s
+
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Passed: SDIRKSevenSparseDetProgram, SDIRKSevenHiddenSpectralProgram, SDIRKSevenHiddenSpectralData, SDIRKSevenHiddenSpectralLeaf.
+real	0m31.319s
+user	0m30.899s
+sys	0m0.375s
+
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+Passed: SDIRKSevenSparseDetProgram, SDIRKSevenHiddenSpectralProgram, SDIRKSevenHiddenSpectralData, SDIRKSevenHiddenSpectralLeaf.
+real	0m26.591s
+user	0m26.175s
+sys	0m0.390s

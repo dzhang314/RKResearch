@@ -1,0 +1,132 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth1Place977Empty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth1Place977f
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth1Place977g
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth1Place977a
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth1Place977b
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth1Place977t =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth1Place5023Empty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.gate 5023
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth1Place5023f
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth1Place5023g
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth1Place5023a
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth1Place5023b
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth1Place5023t =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth2Place977Empty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth2Place977f
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth2Place977g
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth2Place977a
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth2Place977b
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth2Place977t =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth2Place5023Empty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.gate 5023
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth2Place5023f
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth2Place5023g
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth2Place5023a
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth2Place5023b
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth2Place5023t =
+    true
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth1Place977Empty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth1Place977f
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth1Place977g
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth1Place977a
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth1Place977b
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth1Place977t =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth1Place5023Empty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.gate 5023
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth1Place5023f
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth1Place5023g
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth1Place5023a
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth1Place5023b
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth1Place5023t =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth2Place977Empty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth2Place977f
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth2Place977g
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth2Place977a
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth2Place977b
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth2Place977t =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth2Place5023Empty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.gate 5023
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth2Place5023f
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth2Place5023g
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth2Place5023a
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth2Place5023b
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth2Place5023t =
+    true
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth1Place977Empty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth1Place977f
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth1Place977g
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth1Place977a
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth1Place977b
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth1Place977t =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth1Place5023Empty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.gate 5023
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth1Place5023f
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth1Place5023g
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth1Place5023a
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth1Place5023b
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth1Place5023t =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth2Place977Empty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth2Place977f
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth2Place977g
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth2Place977a
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth2Place977b
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth2Place977t =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth2Place5023Empty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.gate 5023
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth2Place5023f
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth2Place5023g
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth2Place5023a
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth2Place5023b
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth2Place5023t =
+    true
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth1Place977Empty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth1Place977f
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth1Place977g
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth1Place977a
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth1Place977b
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth1Place977t =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth1Place5023Empty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.gate 5023
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth1Place5023f
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth1Place5023g
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth1Place5023a
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth1Place5023b
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth1Place5023t =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth2Place977Empty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth2Place977f
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth2Place977g
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth2Place977a
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth2Place977b
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth2Place977t =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth2Place5023Empty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.gate 5023
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth2Place5023f
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth2Place5023g
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth2Place5023a
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth2Place5023b
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticExceptionalFourth.fourth2Place5023t =
+    true

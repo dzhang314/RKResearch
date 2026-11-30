@@ -1,0 +1,16 @@
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+fixed exceptional fourth, nonzero J1, actual cubic head grade, original true fifth raw/gcd/locus, regular y fraction 1 -8/7*v + 5/7 3 [(4, 0, 1, 0), (4, 0, 1, 0)] 0 0 (4, 4)
+genuine isolated fifth profile factor 1
+original cofactor sources 1 [(19, 2, 8), (20, 2, 11), (20, 2, 11)]
+original, paid (U,y), and calibrated U degree 1 0 [(60, 22), (52, 12)] 100
+original, paid (U,y), and calibrated U degree 1 1 [(69, 34), (61, 24)] 157
+genuine fourth factor and original two terminal degree units, Bezout 1 977 106 754 767 454 668 8214c2635001477a8278a105add40ea13676cd5776ed155cfcc8532a80649f5d
+genuine fourth factor and original two terminal degree units, Bezout 1 5023 849 3020 3327 2086 3761 81f774291f67940234872f98b7badf8b500ba7d1ef9797a8297351e9034361a0
+fixed exceptional fourth, nonzero J1, actual cubic head grade, original true fifth raw/gcd/locus, regular y fraction 2 -3/7*s*v + 8/7*s - 6*v - 13/4 3 [(4, 0, 1, 0), (4, 0, 1, 0)] 0 0 (4, 4)
+genuine isolated fifth profile factor 1
+original cofactor sources 2 [(19, 2, 8), (20, 2, 11), (20, 2, 11)]
+original, paid (U,y), and calibrated U degree 2 0 [(60, 22), (52, 12)] 100
+original, paid (U,y), and calibrated U degree 2 1 [(69, 34), (61, 24)] 157
+genuine fourth factor and original two terminal degree units, Bezout 2 977 106 754 518 817 916 cedc5b12e786aac9686675a2ac0cac72038f594482c4f3f29ccc16e2cdccb60a
+genuine fourth factor and original two terminal degree units, Bezout 2 5023 849 3020 1548 3195 2207 c6580aabb70e1f2bb1d4625b2cac41ad90698fe74b5c969c94b93a2ea51e9f5b
+all arithmetic fixed-fourth exceptional embeddings excluded from the regular noncubic silent-eighth sector

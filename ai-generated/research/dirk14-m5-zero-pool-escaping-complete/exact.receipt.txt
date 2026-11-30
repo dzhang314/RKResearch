@@ -1,0 +1,49 @@
+# Fresh scoped physical join replay via stdlib, including every new theta endpoint
+dirk14-width-nineteen-full-eleven-dispatch 8
+dirk14-m5-two-two-zero-pool-unsaturated-exclusion 8
+dirk14-m5-two-two-zero-pool-full-fourth-exclusion 10
+dirk14-m5-two-two-zero-pool-escaping-disjoint-exclusion 8
+dirk14-m5-offgrid-overlap-complete 8
+dirk14-m5-zero-pool-escaping-matched-roof-exclusion 8
+dirk14-m5-zero-pool-escaping-grid-escape-classification 8
+dirk14-m5-zero-pool-grid-escape-early-theta-exclusion 8
+dirk14-m5-zero-pool-grid-escape-late-theta-exclusion 8
+Verified 9 direct mathematical endpoint manifests and all entries.
+dirk14-m5-two-two-zero-pool-escaping-offgrid-overlap 10
+dirk14-m5-offgrid-singleton-correction-exclusion 8
+dirk14-m5-offgrid-fixed-pair-exclusion 8
+Verified 3 direct mathematical endpoint manifests and all entries.
+202751: 720 canonical systems, rank product 78096, quotient products 26602/148349.
+  Homogeneous (4,1) product 110261; canonical final (4,5) product 195805.
+202987: 720 canonical systems, rank product 145946, quotient products 8380/188242.
+  Homogeneous (4,1) product 54428; canonical final (4,5) product 86835.
+Independent integer Bareiss and finite polynomial arithmetic agree.
+dirk14-m5-two-two-zero-pool-unsaturated-exclusion 8
+dirk14-m5-two-two-zero-pool-escaping-disjoint-exclusion 8
+dirk14-m5-two-two-zero-pool-full-fourth-exclusion 10
+dirk14-m5-zero-pool-escaping-matched-roof-exclusion 8
+dirk14-m5-offgrid-singleton-correction-exclusion 8
+Verified 5 direct mathematical endpoint manifests and all entries.
+202751: ordered half-knot product 142408; anchored prefix products [58105, 166414, 181012, 201261, 155277].
+202987: ordered half-knot product 55768; anchored prefix products [107258, 32837, 107216, 193707, 24917].
+1237: 6 self / 30 unequal contacts 1016/263; 30 rank-five cohorts and nonzero head differences 1071.
+1361: 6 self / 30 unequal contacts 1237/141; 30 rank-five cohorts and nonzero head differences 416.
+202751: 6 self / 30 unequal contacts 106759/119350; 30 rank-five cohorts and nonzero head differences 47198.
+202987: 6 self / 30 unequal contacts 39960/103991; 30 rank-five cohorts and nonzero head differences 46676.
+Independent modular elimination and integral Bareiss agree.
+dirk14-m5-zero-pool-escaping-grid-escape-classification 8
+dirk14-m5-offgrid-singleton-correction-exclusion 8
+Verified 2 direct mathematical endpoint manifests and all entries.
+202751: 1440 fixed first/second repairs, head/final products 170441/202574.
+  720 third repairs, true quadratic prefix / affine prefix / (4,4) products 171063/165729/195707.
+202987: 1440 fixed first/second repairs, head/final products 22901/166822.
+  720 third repairs, true quadratic prefix / affine prefix / (4,4) products 147763/127967/62395.
+Independent integer Bareiss and modular arithmetic agree.
+dirk14-m5-zero-pool-escaping-grid-escape-classification 8
+dirk14-m5-zero-pool-grid-escape-early-theta-exclusion 8
+Verified 2 direct mathematical endpoint manifests and all entries.
+202751: 8640 head-four products 112847; 5760 head-five solve / fit products 141618/141972.
+  2880 padded (9,17) products 12253; 8640 forbidden intersection fibers, padded (3,2) products 12692.
+202987: 8640 head-four products 76128; 5760 head-five solve / fit products 116956/183766.
+  2880 padded (9,17) products 47539; 8640 forbidden intersection fibers, padded (3,2) products 110743.
+Exact Bareiss and integer-sample resultant interpolation agree.

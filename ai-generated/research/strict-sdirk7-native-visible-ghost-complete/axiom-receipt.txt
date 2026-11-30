@@ -1,0 +1,37 @@
+SDIRKSevenVisibleGhostTapeSound
+'RKResearch.Certified.MixedResidue.AAFour.ghostTapeQ_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.MixedResidue.AAFour.ghostTapeP_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'RKResearch.Certified.MixedResidue.AAFour.no_visible_ghost_AA_contact_of_replays' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.SDIRKSeven.Border.actual_cubic_hidden_of_seed_invisible_kappa_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.SDIRKSeven.Border.actual_weighted_seed_zero_of_ghost_of_replays' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.SDIRKSeven.Border.actual_first_weight_zero_of_ghost_of_replays' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.SDIRKSeven.Border.actual_ghost_hidden_or_front_kappa_zero_of_replays' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.SDIRKSeven.Border.actual_weighted_seed_zero_of_ghost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ _private.SDIRKSevenConcreteMixedCompiled.0.RKResearch.Certified.MixedResidue.compiledLiteralReceipt._native.native_decide.ax_1_1,
+ _private.SDIRKSevenRepeatCompiled.0.RKResearch.Certified.MixedResidue.repeatCompiledReceipt._native.native_decide.ax_1_1,
+ _private.SDIRKSevenVisibleGhostExactLeaf.0.RKResearch.Certified.MixedResidue.AAFour.ghostExact0_passed._native.native_decide.ax_1_1,
+ _private.SDIRKSevenVisibleGhostExactLeaf.0.RKResearch.Certified.MixedResidue.AAFour.ghostExact1_passed._native.native_decide.ax_1_1,
+ _private.SDIRKSevenVisibleGhostExactLeaf.0.RKResearch.Certified.MixedResidue.AAFour.ghostExact2_passed._native.native_decide.ax_1_1,
+ _private.SDIRKSevenVisibleGhostExactLeaf.0.RKResearch.Certified.MixedResidue.AAFour.ghostExact3_passed._native.native_decide.ax_1_1]
+'RKResearch.Certified.Graded.SDIRKSeven.Border.actual_first_weight_zero_of_ghost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ _private.SDIRKSevenConcreteMixedCompiled.0.RKResearch.Certified.MixedResidue.compiledLiteralReceipt._native.native_decide.ax_1_1,
+ _private.SDIRKSevenRepeatCompiled.0.RKResearch.Certified.MixedResidue.repeatCompiledReceipt._native.native_decide.ax_1_1,
+ _private.SDIRKSevenVisibleGhostExactLeaf.0.RKResearch.Certified.MixedResidue.AAFour.ghostExact0_passed._native.native_decide.ax_1_1,
+ _private.SDIRKSevenVisibleGhostExactLeaf.0.RKResearch.Certified.MixedResidue.AAFour.ghostExact1_passed._native.native_decide.ax_1_1,
+ _private.SDIRKSevenVisibleGhostExactLeaf.0.RKResearch.Certified.MixedResidue.AAFour.ghostExact2_passed._native.native_decide.ax_1_1,
+ _private.SDIRKSevenVisibleGhostExactLeaf.0.RKResearch.Certified.MixedResidue.AAFour.ghostExact3_passed._native.native_decide.ax_1_1]

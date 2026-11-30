@@ -1,0 +1,17 @@
+# Fixed invariant prefix, independent stdlib and FLINT
+dirk14-m4-invariant-fourth-five-head 5
+dirk14-m5-two-two-zero-pool-unsaturated-exclusion 8
+Verified 2 direct mathematical endpoint manifests and all entries.
+1237: 20 active-zero triple determinants product 1081; 60 repeated-clock primitive guards product 330.
+1361: 20 active-zero triple determinants product 663; 60 repeated-clock primitive guards product 477.
+202751: 20 active-zero triple determinants product 151411; 60 repeated-clock primitive guards product 73438.
+202987: 20 active-zero triple determinants product 15831; 60 repeated-clock primitive guards product 78163.
+Exact integral Horner and integer Bareiss agree with modular arithmetic.
+dirk14-m4-invariant-fourth-five-head 5
+dirk14-m5-two-two-zero-pool-unsaturated-exclusion 8
+Verified 2 direct mathematical endpoint manifests and all entries.
+1237: 20 active-zero triple determinants product 1081; 60 repeated-clock primitive guards product 330.
+1361: 20 active-zero triple determinants product 663; 60 repeated-clock primitive guards product 477.
+202751: 20 active-zero triple determinants product 151411; 60 repeated-clock primitive guards product 73438.
+202987: 20 active-zero triple determinants product 15831; 60 repeated-clock primitive guards product 78163.
+Exact integral Horner and integer Bareiss agree with modular arithmetic and FLINT.

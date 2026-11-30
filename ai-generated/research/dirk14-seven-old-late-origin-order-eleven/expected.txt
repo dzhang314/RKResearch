@@ -1,0 +1,25 @@
+Exact radius squares: 1/9 5/7 1/100 49/100 478979/845000
+Balanced scalar gates and undivided field ranks: (33, 33) (37, 37)
+Independent h/raw scalar weight at original late columns [9, 8]
+Reference raw h ratios 0 0
+Fixed full h field rank 39 remaining dimension 6
+Exact pivot / compatibility degrees 2 [3, 3] common 2 shared by pivot 2
+Exact affine intersection displays -0.00113284213906078 0.0312827769211888
+Selected pivot live? True
+Rechecked undivided ranks (41, 41)
+Literal fields, row sums, signed P13, raw D0, local D1, and paid D2 coupling replayed.
+Original rooted check through size 1 unfiltered count 1
+Original rooted check through size 2 unfiltered count 1
+Original rooted check through size 3 unfiltered count 2
+Original rooted check through size 4 unfiltered count 4
+Original rooted check through size 5 unfiltered count 9
+Original rooted check through size 6 unfiltered count 20
+Original rooted check through size 7 unfiltered count 48
+Original rooted check through size 8 unfiltered count 115
+Original rooted check through size 9 unfiltered count 286
+Original rooted check through size 10 unfiltered count 719
+Original rooted check through size 11 unfiltered count 1842
+Original rooted check through size 12 unfiltered count None
+Strict original ordinary order-twelve failure tree ((), (), (), ((), (), (), (), (), (), ()))
+Total original rooted conditions through eleven 3047
+Exact original mixed reads for the max-child-seven family through fourteen: 336

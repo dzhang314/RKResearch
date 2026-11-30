@@ -1,0 +1,7 @@
+dirk14-m5-nonzero-pool-high-head-distinct-entry-exclusion 8
+dirk14-m5-nonzero-pool-high-head-fixed-clean-exclusion 8
+dirk14-m5-two-two-nonzero-pool-support-and-residues 8
+Verified 3 direct mathematical endpoint manifests and all entries.
+kappa=1: four local classes, moments 0..4, both simultaneous carriers at prefix three; b=[Fraction(-1, 10), Fraction(1, 1), Fraction(1, 2), Fraction(1, 10)].
+kappa=0: four local classes, moments 0..4, both simultaneous carriers at prefix three; b=[Fraction(1, 3), Fraction(-2, 3), Fraction(2, 3), Fraction(1, 1)].
+Independent Fraction witnesses verify the local trace arithmetic only.

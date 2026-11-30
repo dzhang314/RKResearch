@@ -1,0 +1,17 @@
+# Grade-valid two-parameter late-theta replay, both backends
+dirk14-m5-zero-pool-escaping-grid-escape-classification 8
+dirk14-m5-zero-pool-grid-escape-early-theta-exclusion 8
+Verified 2 direct mathematical endpoint manifests and all entries.
+202751: 8640 head-four products 112847; 5760 head-five solve / fit products 141618/141972.
+  2880 padded (9,17) products 12253; 8640 forbidden intersection fibers, padded (3,2) products 12692.
+202987: 8640 head-four products 76128; 5760 head-five solve / fit products 116956/183766.
+  2880 padded (9,17) products 47539; 8640 forbidden intersection fibers, padded (3,2) products 110743.
+Exact Bareiss and integer-sample resultant interpolation agree.
+dirk14-m5-zero-pool-escaping-grid-escape-classification 8
+dirk14-m5-zero-pool-grid-escape-early-theta-exclusion 8
+Verified 2 direct mathematical endpoint manifests and all entries.
+202751: 8640 head-four products 112847; 5760 head-five solve / fit products 141618/141972.
+  2880 padded (9,17) products 12253; 8640 forbidden intersection fibers, padded (3,2) products 12692.
+202987: 8640 head-four products 76128; 5760 head-five solve / fit products 116956/183766.
+  2880 padded (9,17) products 47539; 8640 forbidden intersection fibers, padded (3,2) products 110743.
+Exact Bareiss and integer-sample resultant interpolation agree with independent FLINT multivariate resultants.

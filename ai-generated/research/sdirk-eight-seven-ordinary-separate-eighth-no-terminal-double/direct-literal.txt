@@ -1,0 +1,70 @@
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+original physical quintet; paid (s-A)(s-B)U twice and (s-A)(s-B)(y-A)(y-B)(y-s) once arithmetic 9 quadratic parents (4, 2) (10, 1) (19, 4) (13, 4)
+original physical quintet; paid (s-A)(s-B)U twice and (s-A)(s-B)(y-A)(y-B)(y-s) once arithmetic 10 quadratic parents (4, 2) (10, 1) (19, 4) (13, 4)
+independent all literal q,F,G,K coefficients; 2 held-out samples in each of y,s,t arithmetic 65521 181 34073
+arithmetic exact t^557 coefficient vanishes: ordinary leading s degrees 5,11 and common resultant zero 9
+complete necessary coprime theta pair arithmetic 9 65521 181 34073 364 556
+direct literal scalar fixed-grade Sylvesters with three height holdouts arithmetic arithmetic 9 65521 181 34073 364 556
+arithmetic exact t^557 coefficient vanishes: ordinary leading s degrees 5,11 and common resultant zero 10
+complete necessary coprime theta pair arithmetic 10 65521 181 34073 364 556
+direct literal scalar fixed-grade Sylvesters with three height holdouts arithmetic arithmetic 10 65521 181 34073 364 556
+independent all literal q,F,G,K coefficients; 2 held-out samples in each of y,s,t arithmetic 65521 65340 34073
+complete necessary coprime theta pair arithmetic 9 65521 65340 34073 364 556
+direct literal scalar fixed-grade Sylvesters with three height holdouts arithmetic arithmetic 9 65521 65340 34073 364 556
+complete necessary coprime theta pair arithmetic 10 65521 65340 34073 364 556
+direct literal scalar fixed-grade Sylvesters with three height holdouts arithmetic arithmetic 10 65521 65340 34073 364 556
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+original physical quintet; paid (s-A)(s-B)U twice and (s-A)(s-B)(y-A)(y-B)(y-s) once star 9 quadratic parents (4, 2) (10, 1) (19, 4) (13, 4)
+original physical quintet; paid (s-A)(s-B)U twice and (s-A)(s-B)(y-A)(y-B)(y-s) once star 10 quadratic parents (4, 2) (10, 1) (19, 4) (13, 4)
+independent all literal q,F,G,K coefficients; 2 held-out samples in each of y,s,t star 65521 181 34073
+star exact fifth factorization and coprime h,n; full planes 9 alternate [(10, 3), (19, 6), (13, 5)]
+complete necessary coprime theta pair alternate 9 65521 181 34073 109 173
+direct literal scalar fixed-grade Sylvesters with three height holdouts star alternate 9 65521 181 34073 109 173
+star exact fifth factorization and coprime h,n; full planes 9 cubic [(18, 3), (27, 6), (21, 5)]
+star exact original F,G determinant: true t degree 181, divided original forbidden h^8, degree 149, 19 interpolation sites plus fresh rational holdout 9
+complete necessary coprime theta pair cubic 9 65521 181 34073 149 261
+direct literal scalar fixed-grade Sylvesters with three height holdouts star cubic 9 65521 181 34073 149 261
+star exact fifth factorization and coprime h,n; full planes 10 alternate [(10, 3), (19, 6), (13, 5)]
+complete necessary coprime theta pair alternate 10 65521 181 34073 109 173
+direct literal scalar fixed-grade Sylvesters with three height holdouts star alternate 10 65521 181 34073 109 173
+star exact fifth factorization and coprime h,n; full planes 10 cubic [(18, 3), (27, 6), (21, 5)]
+star exact original F,G determinant: true t degree 181, divided original forbidden h^8, degree 149, 19 interpolation sites plus fresh rational holdout 10
+complete necessary coprime theta pair cubic 10 65521 181 34073 149 261
+direct literal scalar fixed-grade Sylvesters with three height holdouts star cubic 10 65521 181 34073 149 261
+independent all literal q,F,G,K coefficients; 2 held-out samples in each of y,s,t star 65521 65340 34073
+complete necessary coprime theta pair alternate 9 65521 65340 34073 109 173
+direct literal scalar fixed-grade Sylvesters with three height holdouts star alternate 9 65521 65340 34073 109 173
+complete necessary coprime theta pair cubic 9 65521 65340 34073 149 261
+direct literal scalar fixed-grade Sylvesters with three height holdouts star cubic 9 65521 65340 34073 149 261
+complete necessary coprime theta pair alternate 10 65521 65340 34073 109 173
+direct literal scalar fixed-grade Sylvesters with three height holdouts star alternate 10 65521 65340 34073 109 173
+complete necessary coprime theta pair cubic 10 65521 65340 34073 149 261
+direct literal scalar fixed-grade Sylvesters with three height holdouts star cubic 10 65521 65340 34073 149 261
+independent all literal q,F,G,K coefficients; 2 held-out samples in each of y,s,t arithmetic 65519 4860 16708
+complete necessary coprime theta pair arithmetic 9 65519 4860 16708 364 556
+direct literal scalar fixed-grade Sylvesters with three height holdouts arithmetic arithmetic 9 65519 4860 16708 364 556
+complete necessary coprime theta pair arithmetic 10 65519 4860 16708 364 556
+direct literal scalar fixed-grade Sylvesters with three height holdouts arithmetic arithmetic 10 65519 4860 16708 364 556
+independent all literal q,F,G,K coefficients; 2 held-out samples in each of y,s,t arithmetic 65519 60659 16708
+complete necessary coprime theta pair arithmetic 9 65519 60659 16708 364 556
+direct literal scalar fixed-grade Sylvesters with three height holdouts arithmetic arithmetic 9 65519 60659 16708 364 556
+complete necessary coprime theta pair arithmetic 10 65519 60659 16708 364 556
+direct literal scalar fixed-grade Sylvesters with three height holdouts arithmetic arithmetic 10 65519 60659 16708 364 556
+independent all literal q,F,G,K coefficients; 2 held-out samples in each of y,s,t star 65519 4860 16708
+complete necessary coprime theta pair alternate 9 65519 4860 16708 109 173
+direct literal scalar fixed-grade Sylvesters with three height holdouts star alternate 9 65519 4860 16708 109 173
+complete necessary coprime theta pair cubic 9 65519 4860 16708 149 261
+direct literal scalar fixed-grade Sylvesters with three height holdouts star cubic 9 65519 4860 16708 149 261
+complete necessary coprime theta pair alternate 10 65519 4860 16708 109 173
+direct literal scalar fixed-grade Sylvesters with three height holdouts star alternate 10 65519 4860 16708 109 173
+complete necessary coprime theta pair cubic 10 65519 4860 16708 149 261
+direct literal scalar fixed-grade Sylvesters with three height holdouts star cubic 10 65519 4860 16708 149 261
+independent all literal q,F,G,K coefficients; 2 held-out samples in each of y,s,t star 65519 60659 16708
+complete necessary coprime theta pair alternate 9 65519 60659 16708 109 173
+direct literal scalar fixed-grade Sylvesters with three height holdouts star alternate 9 65519 60659 16708 109 173
+complete necessary coprime theta pair cubic 9 65519 60659 16708 149 261
+direct literal scalar fixed-grade Sylvesters with three height holdouts star cubic 9 65519 60659 16708 149 261
+complete necessary coprime theta pair alternate 10 65519 60659 16708 109 173
+direct literal scalar fixed-grade Sylvesters with three height holdouts star alternate 10 65519 60659 16708 109 173
+complete necessary coprime theta pair cubic 10 65519 60659 16708 149 261
+direct literal scalar fixed-grade Sylvesters with three height holdouts star cubic 10 65519 60659 16708 149 261

@@ -1,0 +1,392 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateLastAt1031 :
+  RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.gate 1031
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateLastAt1031f
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateLastAt1031h
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateLastAt1031u
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateLastAt1031v
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateLastAt1031a =
+    true
+RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateLastAt5023 :
+  RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.gate 5023
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateLastAt5023f
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateLastAt5023h
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateLastAt5023u
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateLastAt5023v
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateLastAt5023a =
+    true
+RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateNinthAt1031 :
+  RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.gate 1031
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateNinthAt1031f
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateNinthAt1031h
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateNinthAt1031u
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateNinthAt1031v
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateNinthAt1031a =
+    true
+RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateNinthAt5023 :
+  RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.gate 5023
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateNinthAt5023f
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateNinthAt5023h
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateNinthAt5023u
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateNinthAt5023v
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateNinthAt5023a =
+    true
+RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticLastAt1031 :
+  RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.gate 1031
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticLastAt1031f
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticLastAt1031h
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticLastAt1031u
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticLastAt1031v
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticLastAt1031a =
+    true
+RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticLastAt5023 :
+  RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.gate 5023
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticLastAt5023f
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticLastAt5023h
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticLastAt5023u
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticLastAt5023v
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticLastAt5023a =
+    true
+RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticNinthAt1031 :
+  RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.gate 1031
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticNinthAt1031f
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticNinthAt1031h
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticNinthAt1031u
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticNinthAt1031v
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticNinthAt1031a =
+    true
+RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticNinthAt5023 :
+  RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.gate 5023
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticNinthAt5023f
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticNinthAt5023h
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticNinthAt5023u
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticNinthAt5023v
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticNinthAt5023a =
+    true
+RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicLastAt1031 :
+  RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.gate 1031
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicLastAt1031f
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicLastAt1031h
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicLastAt1031u
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicLastAt1031v
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicLastAt1031a =
+    true
+RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicLastAt5023 :
+  RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.gate 5023
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicLastAt5023f
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicLastAt5023h
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicLastAt5023u
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicLastAt5023v
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicLastAt5023a =
+    true
+RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicNinthAt1031 :
+  RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.gate 1031
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicNinthAt1031f
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicNinthAt1031h
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicNinthAt1031u
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicNinthAt1031v
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicNinthAt1031a =
+    true
+RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicNinthAt5023 :
+  RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.gate 5023
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicNinthAt5023f
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicNinthAt5023h
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicNinthAt5023u
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicNinthAt5023v
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicNinthAt5023a =
+    true
+twelve packed terminal-double checks publicly imported
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateLastAt1031 :
+  RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.gate 1031
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateLastAt1031f
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateLastAt1031h
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateLastAt1031u
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateLastAt1031v
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateLastAt1031a =
+    true
+RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateLastAt5023 :
+  RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.gate 5023
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateLastAt5023f
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateLastAt5023h
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateLastAt5023u
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateLastAt5023v
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateLastAt5023a =
+    true
+RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateNinthAt1031 :
+  RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.gate 1031
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateNinthAt1031f
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateNinthAt1031h
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateNinthAt1031u
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateNinthAt1031v
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateNinthAt1031a =
+    true
+RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateNinthAt5023 :
+  RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.gate 5023
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateNinthAt5023f
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateNinthAt5023h
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateNinthAt5023u
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateNinthAt5023v
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateNinthAt5023a =
+    true
+RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticLastAt1031 :
+  RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.gate 1031
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticLastAt1031f
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticLastAt1031h
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticLastAt1031u
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticLastAt1031v
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticLastAt1031a =
+    true
+RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticLastAt5023 :
+  RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.gate 5023
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticLastAt5023f
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticLastAt5023h
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticLastAt5023u
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticLastAt5023v
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticLastAt5023a =
+    true
+RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticNinthAt1031 :
+  RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.gate 1031
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticNinthAt1031f
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticNinthAt1031h
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticNinthAt1031u
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticNinthAt1031v
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticNinthAt1031a =
+    true
+RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticNinthAt5023 :
+  RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.gate 5023
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticNinthAt5023f
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticNinthAt5023h
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticNinthAt5023u
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticNinthAt5023v
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticNinthAt5023a =
+    true
+RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicLastAt1031 :
+  RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.gate 1031
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicLastAt1031f
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicLastAt1031h
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicLastAt1031u
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicLastAt1031v
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicLastAt1031a =
+    true
+RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicLastAt5023 :
+  RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.gate 5023
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicLastAt5023f
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicLastAt5023h
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicLastAt5023u
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicLastAt5023v
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicLastAt5023a =
+    true
+RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicNinthAt1031 :
+  RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.gate 1031
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicNinthAt1031f
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicNinthAt1031h
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicNinthAt1031u
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicNinthAt1031v
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicNinthAt1031a =
+    true
+RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicNinthAt5023 :
+  RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.gate 5023
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicNinthAt5023f
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicNinthAt5023h
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicNinthAt5023u
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicNinthAt5023v
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicNinthAt5023a =
+    true
+twelve packed terminal-double checks publicly imported
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateLastAt1031 :
+  RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.gate 1031
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateLastAt1031f
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateLastAt1031h
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateLastAt1031u
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateLastAt1031v
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateLastAt1031a =
+    true
+RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateLastAt5023 :
+  RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.gate 5023
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateLastAt5023f
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateLastAt5023h
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateLastAt5023u
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateLastAt5023v
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateLastAt5023a =
+    true
+RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateNinthAt1031 :
+  RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.gate 1031
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateNinthAt1031f
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateNinthAt1031h
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateNinthAt1031u
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateNinthAt1031v
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateNinthAt1031a =
+    true
+RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateNinthAt5023 :
+  RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.gate 5023
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateNinthAt5023f
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateNinthAt5023h
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateNinthAt5023u
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateNinthAt5023v
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateNinthAt5023a =
+    true
+RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticLastAt1031 :
+  RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.gate 1031
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticLastAt1031f
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticLastAt1031h
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticLastAt1031u
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticLastAt1031v
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticLastAt1031a =
+    true
+RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticLastAt5023 :
+  RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.gate 5023
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticLastAt5023f
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticLastAt5023h
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticLastAt5023u
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticLastAt5023v
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticLastAt5023a =
+    true
+RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticNinthAt1031 :
+  RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.gate 1031
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticNinthAt1031f
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticNinthAt1031h
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticNinthAt1031u
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticNinthAt1031v
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticNinthAt1031a =
+    true
+RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticNinthAt5023 :
+  RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.gate 5023
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticNinthAt5023f
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticNinthAt5023h
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticNinthAt5023u
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticNinthAt5023v
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticNinthAt5023a =
+    true
+RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicLastAt1031 :
+  RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.gate 1031
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicLastAt1031f
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicLastAt1031h
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicLastAt1031u
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicLastAt1031v
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicLastAt1031a =
+    true
+RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicLastAt5023 :
+  RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.gate 5023
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicLastAt5023f
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicLastAt5023h
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicLastAt5023u
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicLastAt5023v
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicLastAt5023a =
+    true
+RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicNinthAt1031 :
+  RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.gate 1031
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicNinthAt1031f
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicNinthAt1031h
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicNinthAt1031u
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicNinthAt1031v
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicNinthAt1031a =
+    true
+RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicNinthAt5023 :
+  RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.gate 5023
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicNinthAt5023f
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicNinthAt5023h
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicNinthAt5023u
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicNinthAt5023v
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicNinthAt5023a =
+    true
+twelve packed terminal-double checks publicly imported
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateLastAt1031 :
+  RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.gate 1031
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateLastAt1031f
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateLastAt1031h
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateLastAt1031u
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateLastAt1031v
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateLastAt1031a =
+    true
+RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateLastAt5023 :
+  RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.gate 5023
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateLastAt5023f
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateLastAt5023h
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateLastAt5023u
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateLastAt5023v
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateLastAt5023a =
+    true
+RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateNinthAt1031 :
+  RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.gate 1031
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateNinthAt1031f
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateNinthAt1031h
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateNinthAt1031u
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateNinthAt1031v
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateNinthAt1031a =
+    true
+RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateNinthAt5023 :
+  RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.gate 5023
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateNinthAt5023f
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateNinthAt5023h
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateNinthAt5023u
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateNinthAt5023v
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.alternateNinthAt5023a =
+    true
+RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticLastAt1031 :
+  RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.gate 1031
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticLastAt1031f
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticLastAt1031h
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticLastAt1031u
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticLastAt1031v
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticLastAt1031a =
+    true
+RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticLastAt5023 :
+  RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.gate 5023
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticLastAt5023f
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticLastAt5023h
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticLastAt5023u
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticLastAt5023v
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticLastAt5023a =
+    true
+RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticNinthAt1031 :
+  RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.gate 1031
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticNinthAt1031f
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticNinthAt1031h
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticNinthAt1031u
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticNinthAt1031v
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticNinthAt1031a =
+    true
+RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticNinthAt5023 :
+  RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.gate 5023
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticNinthAt5023f
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticNinthAt5023h
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticNinthAt5023u
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticNinthAt5023v
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.arithmeticNinthAt5023a =
+    true
+RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicLastAt1031 :
+  RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.gate 1031
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicLastAt1031f
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicLastAt1031h
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicLastAt1031u
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicLastAt1031v
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicLastAt1031a =
+    true
+RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicLastAt5023 :
+  RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.gate 5023
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicLastAt5023f
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicLastAt5023h
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicLastAt5023u
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicLastAt5023v
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicLastAt5023a =
+    true
+RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicNinthAt1031 :
+  RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.gate 1031
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicNinthAt1031f
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicNinthAt1031h
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicNinthAt1031u
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicNinthAt1031v
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicNinthAt1031a =
+    true
+RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicNinthAt5023 :
+  RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.gate 5023
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicNinthAt5023f
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicNinthAt5023h
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicNinthAt5023u
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicNinthAt5023v
+      RKCert.Portable.SDIRK8SevenOrdinaryNoTerminalDouble.cubicNinthAt5023a =
+    true
+twelve packed terminal-double checks publicly imported

@@ -1,0 +1,38 @@
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+original physical quintet; paid (s-A)(s-B)U twice and (s-A)(s-B)(y-A)(y-B)(y-s) once arithmetic 9 quadratic parents (4, 2) (10, 1) (19, 4) (13, 4)
+arithmetic exact t^557 coefficient vanishes: ordinary leading s degrees 5,11 and common resultant zero 9
+complete necessary coprime theta pair arithmetic 9 1031 279 316 364 556
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+original physical quintet; paid (s-A)(s-B)U twice and (s-A)(s-B)(y-A)(y-B)(y-s) once star 9 quadratic parents (4, 2) (10, 1) (19, 4) (13, 4)
+star exact fifth factorization and coprime h,n; full planes 9 alternate [(10, 3), (19, 6), (13, 5)]
+complete necessary coprime theta pair alternate 9 1031 279 316 109 173
+star exact fifth factorization and coprime h,n; full planes 9 cubic [(18, 3), (27, 6), (21, 5)]
+star exact original F,G determinant: true t degree 181, divided original forbidden h^8, degree 149, 19 interpolation sites plus fresh rational holdout 9
+complete necessary coprime theta pair cubic 9 1031 279 316 149 261
+original physical quintet; paid (s-A)(s-B)U twice and (s-A)(s-B)(y-A)(y-B)(y-s) once arithmetic 10 quadratic parents (4, 2) (10, 1) (19, 4) (13, 4)
+arithmetic exact t^557 coefficient vanishes: ordinary leading s degrees 5,11 and common resultant zero 10
+complete necessary coprime theta pair arithmetic 10 1031 279 316 364 556
+original physical quintet; paid (s-A)(s-B)U twice and (s-A)(s-B)(y-A)(y-B)(y-s) once star 10 quadratic parents (4, 2) (10, 1) (19, 4) (13, 4)
+star exact fifth factorization and coprime h,n; full planes 10 alternate [(10, 3), (19, 6), (13, 5)]
+complete necessary coprime theta pair alternate 10 1031 279 316 109 173
+star exact fifth factorization and coprime h,n; full planes 10 cubic [(18, 3), (27, 6), (21, 5)]
+star exact original F,G determinant: true t degree 181, divided original forbidden h^8, degree 149, 19 interpolation sites plus fresh rational holdout 10
+complete necessary coprime theta pair cubic 10 1031 279 316 149 261
+complete necessary coprime theta pair arithmetic 9 5023 849 3020 364 556
+complete necessary coprime theta pair alternate 9 5023 849 3020 109 173
+complete necessary coprime theta pair cubic 9 5023 849 3020 149 261
+complete necessary coprime theta pair arithmetic 10 5023 849 3020 364 556
+complete necessary coprime theta pair alternate 10 5023 849 3020 109 173
+complete necessary coprime theta pair cubic 10 5023 849 3020 149 261
+bounded base-2^40 Bezout alternateLastAt1031 50765cf959a64eb3cb3c6e2c003d58ba7dd9eae2b0cc955a0c8b26c5c2fbcb6b
+bounded base-2^40 Bezout alternateLastAt5023 00aaf2537396d9b6084fcf6a2c6213e9bc82fdc6db2c21e94a26c3719f33beca
+bounded base-2^40 Bezout alternateNinthAt1031 17a280f594ef62235c43ef0787304fd79adf7f1c88e132f5ec045e900aec5774
+bounded base-2^40 Bezout alternateNinthAt5023 61e1f40a4912e649cd4dacdf14ac3122145e2f1332330831290af6e33a2f664f
+bounded base-2^40 Bezout arithmeticLastAt1031 8e0cd26dff309cd53be17e98f9a0f6059c9f67fcd975a76bf1c2c44e06697153
+bounded base-2^40 Bezout arithmeticLastAt5023 94b64743c89466583f6ea163373944b58d3f5c94acb7c22b95e47907c6bdd794
+bounded base-2^40 Bezout arithmeticNinthAt1031 33cc0ae2ffc9e465ff57335993c0229191f6fe6e51bea6c1b5e9fc1fbe856501
+bounded base-2^40 Bezout arithmeticNinthAt5023 b082d0a60126728343fc5e66d3877a946ce74c6630f4e983a8c016e5393d0e87
+bounded base-2^40 Bezout cubicLastAt1031 54d115299a541c8457ee16a6e5065a52087d93aa98e10c25cc8400e00e6a679e
+bounded base-2^40 Bezout cubicLastAt5023 423c2fae6f64729c32d3f41b607b95b566d43cbbf299d25f382ebe59690c905c
+bounded base-2^40 Bezout cubicNinthAt1031 b0d4f7ab48d026d93e7a7b14c85757dcd602ce08408985c1bab56e5658851d35
+bounded base-2^40 Bezout cubicNinthAt5023 bae8b57f812e86b26198891f17f64de65ceededc766f7e102794d4819b7f73e1

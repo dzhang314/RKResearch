@@ -1,0 +1,49 @@
+actual sixth raw remainder after four true cuts: (-1, -1, -1, -1, -1) 0
+actual noncubic source original/paid (2, 27, 2, 18, 0) [('s-y', 2)] (2, 27, 2, 16, 0) 3825
+actual noncubic source original/paid (0, 32, 2, 26, 4) [('s-y', 3), ('ds', 1)] (0, 28, 2, 21, 4) 8139
+actual noncubic source original/paid (0, 20, 1, 12, 2) [('s-y', 1), ('ds', 1)] (0, 16, 1, 9, 2) 936
+actual noncubic source original/paid (0, 28, 2, 21, 0) [] (0, 28, 2, 21, 0) 1758
+actual noncubic source original/paid (2, 28, 2, 21, 0) [] (2, 28, 2, 21, 0) 5085
+original guarded derivative-free ν resultants 0 1 (2, 61, 0, 34, 0) [('hF', 4), ('ds', 5), ('Et', 1), ('s-t', 1), ('y-t', 1)]
+original guarded derivative-free ν resultants 0 2 (2, 61, 0, 34, 0) [('hF', 4), ('ds', 5), ('Ec', 1), ('s-c', 1), ('y-c', 1)]
+original guarded derivative-free ν resultants 1 2 (2, 60, 0, 37, 0) [('Hs', 1), ('hF', 5), ('ds', 5)]
+true sixth interpolation constant Xi grades, support, slope and ordinate X grades (0, 12, 0, 6, 0) 91 1 4
+outer exact interpolation sixth0 0 770
+outer exact interpolation sixth0 9 770
+outer exact cubic coefficient degrees/bits sixth0 [(770, 2054), (770, 2052), (770, 2055)]
+outer exact interpolation sixth1 0 770
+outer exact interpolation sixth1 9 770
+outer exact cubic coefficient degrees/bits sixth1 [(770, 2096), (770, 2094), (770, 2097)]
+outer exact interpolation sixth2 0 796
+outer exact interpolation sixth2 9 802
+outer exact cubic coefficient degrees/bits sixth2 [(802, 2172), (802, 2170), (802, 2173)]
+three exact characteristic-zero t grades 770,770,802; rational norm-gcd 666 [(12, 36), (4, 54), (1, 18)]
+original height and sixth degeneracy s grades; true paid factors 12 6 [('hF', 1), ('Ef', 1)] 4
+original height and sixth degeneracy s grades; true paid factors 4 3 [] 3
+full split place, source height and complete four-parent digests 977 591 [770, 770, 802] ['e123ed60327210392ec37ed4681fd8f78771c3435ceda7a26a68c84bb6cbeef4', '14aca90b1d24c3c538f9e0662942ec117f04d6d589436ab52bc0c5946f78c858', 'baf8a5845a8592f27807aba0b5dc7be2896386102fb2c37857b5a2839f6a77a5', 'e274c6e4335efab1963d43e9e43749fe448dd3a0c6ef9d861cbf005e68b94146']
+complete original height at one place, true s-grade, joint gcd 12 110 4 0
+complete original height at one place, true s-grade, joint gcd 4 831 3 0
+source-bound CRT determinant/derivative receipt 977 primary0 sixthHeadNoncontact 2 1a8b5aa6564729a69cc59fdb0a7aaa99d8ae789cb1c96e842405d47261222fc0
+full split place, source height and complete four-parent digests 977 613 [770, 770, 802] ['e123ed60327210392ec37ed4681fd8f78771c3435ceda7a26a68c84bb6cbeef4', '188c605e6631b51f09abd51766b43fc884ca9c9b7bfd16b678754b818eb49763', '4ab79b71f751d748fc6bcb01a94372407e33a318f6fbb4a95f4536f1c247d98c', 'ae038b76e4088ac434d95f2a0ea448c7e9fabec5b6164e846419600eb1e8ec18']
+complete original height at one place, true s-grade, joint gcd 12 110 4 0
+complete original height at one place, true s-grade, joint gcd 4 831 3 0
+source-bound CRT determinant/derivative receipt 977 primary1 sixthHeadNoncontact 2 f6b4ec135be8136f8809226249a158756abb823f842cf6d350c5580c8015473b
+full split place, source height and complete four-parent digests 977 754 [770, 770, 802] ['e123ed60327210392ec37ed4681fd8f78771c3435ceda7a26a68c84bb6cbeef4', '2ccd6fe0fc726ac15d2e84f227ab477fc01978b1111b931809b9a02dd0cb7483', 'fdc9792345e7c1e21b94039213bc18b5e16b1f7d758dca80bc19df01bf64e1b8', '32ef5d698cbbf55900ca6f5c0c4939e05fdf3c1105db2c3a4713d3162585a6e5']
+complete original height at one place, true s-grade, joint gcd 12 110 4 0
+complete original height at one place, true s-grade, joint gcd 4 831 3 0
+source-bound CRT determinant/derivative receipt 977 primary2 sixthHeadNoncontact 2 b7c11f87d7d5b0734e11de9ff02e7236eadf837c7248f2100e607ebc00874128
+original height and sixth degeneracy s grades; true paid factors 12 6 [('hF', 1), ('Ef', 1)] 4
+original height and sixth degeneracy s grades; true paid factors 4 3 [] 3
+full split place, source height and complete four-parent digests 2711 1297 [770, 770, 802] ['13767485dcee61255db07466a45c13945e490d5869911a6347c90c9ed9c604ba', '5d566d51b5deaed55a3b577ed2e797546fa3a73c4db08abfd19bc09db12d8d66', '59d450a473a318bd75af4cd66f2fb75115f68d537ea328155419ee1b47c548d1', 'bb4a7d380be1ea1227cca75c35db1db5c458eeb36b3e05a603e03a1273416a23']
+complete original height at one place, true s-grade, joint gcd 12 476 4 0
+complete original height at one place, true s-grade, joint gcd 4 1509 3 0
+source-bound CRT determinant/derivative receipt 2711 control0 sixthHeadNoncontact 2 36b3fdc4e5165eb0db20056fa8b0b31c7bb9b153e14e81abf32543fed6df0bd5
+full split place, source height and complete four-parent digests 2711 1713 [770, 770, 802] ['13767485dcee61255db07466a45c13945e490d5869911a6347c90c9ed9c604ba', 'a6620c3a9af357e932cc25038d1cc37e01416695495e7f78b3536f26e1ac436a', '2522246cff15135df8a6853a87eaea6d7602fb95476669e29c126ce9dbda658c', '2fa6a98b97a46d4dc93e1755a55e9dd2aa8dc28a0065cf4bc0c3dc970bf3a40c']
+complete original height at one place, true s-grade, joint gcd 12 476 4 0
+complete original height at one place, true s-grade, joint gcd 4 1509 3 0
+source-bound CRT determinant/derivative receipt 2711 control1 sixthHeadNoncontact 2 2b473d8be2f6a7888f7a082e4a07fa2566c1801f1373988f9639408cb1823f6d
+full split place, source height and complete four-parent digests 2711 2416 [770, 770, 802] ['13767485dcee61255db07466a45c13945e490d5869911a6347c90c9ed9c604ba', '6a0c56388912b309db4e575077c309158dc503adc19efc6e171dcee4961335ee', '7ff5d3bd6066a3212f804debafe422442b2506cdcbf9c65693692f07540a2328', 'e7239de4b4725f72e7e8fd82b711dc50325068382f0ddbaa8057b7a9f4a5436d']
+complete original height at one place, true s-grade, joint gcd 12 476 4 0
+complete original height at one place, true s-grade, joint gcd 4 1509 3 0
+source-bound CRT determinant/derivative receipt 2711 control2 sixthHeadNoncontact 2 922fef356528b3d01c2ffac8f9a8f588b860e43152e587cac321d5be4544c2de
+six original-weight full-height receipts; complete actual sixth cubic noncontact

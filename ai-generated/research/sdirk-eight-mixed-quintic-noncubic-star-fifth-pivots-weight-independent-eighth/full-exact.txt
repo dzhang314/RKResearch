@@ -1,0 +1,90 @@
+actual sixth raw remainder after four true cuts: (-1, -1, -1, -1, -1) 0
+actual noncubic source original/paid (2, 27, 2, 18, 0) [('s-y', 2)] (2, 27, 2, 16, 0) 3825
+actual noncubic source original/paid (0, 32, 2, 26, 4) [('s-y', 3), ('ds', 1)] (0, 28, 2, 21, 4) 8139
+actual noncubic source original/paid (0, 20, 1, 12, 2) [('s-y', 1), ('ds', 1)] (0, 16, 1, 9, 2) 936
+actual noncubic source original/paid (0, 28, 2, 21, 0) [] (0, 28, 2, 21, 0) 1758
+actual noncubic source original/paid (2, 28, 2, 21, 0) [] (2, 28, 2, 21, 0) 5085
+original guarded derivative-free ν resultants 0 1 (2, 61, 0, 34, 0) [('hF', 4), ('ds', 5), ('Et', 1), ('s-t', 1), ('y-t', 1)]
+original guarded derivative-free ν resultants 0 2 (2, 61, 0, 34, 0) [('hF', 4), ('ds', 5), ('Ec', 1), ('s-c', 1), ('y-c', 1)]
+original guarded derivative-free ν resultants 1 2 (2, 60, 0, 37, 0) [('Hs', 1), ('hF', 5), ('ds', 5)]
+exact source t grades, norm gcd, rational height (degree,lead,mult,real roots) 0 [319, 319, -1] 453 [(27, 1, 3, 13), (16, 1, 6, 16), (12, 17, 18, 4), (4, 1, 6, 2), (4, 1, 9, 0)]
+exact source t grades, norm gcd, rational height (degree,lead,mult,real roots) 1 [315, 315, 326] 312 [(12, 17, 18, 4), (4, 1, 24, 0)]
+two original cut, three full coefficient parent digests 977 591 ['922ae0ec7c0fab9329bd9f475f98b5b7605318ff37eef525c67d059664ff5710', '89ffb0938395f4befe8b8421359ccf05fc1586038720123c83d48c212a96fc6e', '14aca90b1d24c3c538f9e0662942ec117f04d6d589436ab52bc0c5946f78c858', 'baf8a5845a8592f27807aba0b5dc7be2896386102fb2c37857b5a2839f6a77a5', 'e274c6e4335efab1963d43e9e43749fe448dd3a0c6ef9d861cbf005e68b94146']
+two original cut, three full coefficient parent digests 977 613 ['922ae0ec7c0fab9329bd9f475f98b5b7605318ff37eef525c67d059664ff5710', '89ffb0938395f4befe8b8421359ccf05fc1586038720123c83d48c212a96fc6e', '188c605e6631b51f09abd51766b43fc884ca9c9b7bfd16b678754b818eb49763', '4ab79b71f751d748fc6bcb01a94372407e33a318f6fbb4a95f4536f1c247d98c', 'ae038b76e4088ac434d95f2a0ea448c7e9fabec5b6164e846419600eb1e8ec18']
+two original cut, three full coefficient parent digests 977 754 ['922ae0ec7c0fab9329bd9f475f98b5b7605318ff37eef525c67d059664ff5710', '89ffb0938395f4befe8b8421359ccf05fc1586038720123c83d48c212a96fc6e', '2ccd6fe0fc726ac15d2e84f227ab477fc01978b1111b931809b9a02dd0cb7483', 'fdc9792345e7c1e21b94039213bc18b5e16b1f7d758dca80bc19df01bf64e1b8', '32ef5d698cbbf55900ca6f5c0c4939e05fdf3c1105db2c3a4713d3162585a6e5']
+true ν grade caps after original chronological cut 0 [2, 1, 1, 4]
+physical cut over Q(t) 0 27 1 3 removed [] remaining 3
+complete physical cut, rational t component, coefficient place, s gcd, ν exclusions 0 27 79 591 0 []
+complete physical cut, rational t component, coefficient place, s gcd, ν exclusions 0 27 79 613 3 [(1, 1, [1, 1, 1, 4]), (1, 1, [1, 1, 1, 4]), (1, 1, [1, 1, 1, 4])]
+complete physical cut, rational t component, coefficient place, s gcd, ν exclusions 0 27 79 754 0 []
+physical cut over Q(t) 0 16 1 3 removed [('hF', 1)] remaining 2
+complete physical cut, rational t component, coefficient place, s gcd, ν exclusions 0 16 3 591 0 []
+complete physical cut, rational t component, coefficient place, s gcd, ν exclusions 0 16 3 613 0 []
+complete physical cut, rational t component, coefficient place, s gcd, ν exclusions 0 16 3 754 0 []
+physical cut over Q(t) 0 12 17 3 removed [('hF', 1)] remaining 2
+complete physical cut, rational t component, coefficient place, s gcd, ν exclusions 0 12 110 591 0 []
+complete physical cut, rational t component, coefficient place, s gcd, ν exclusions 0 12 110 613 0 []
+complete physical cut, rational t component, coefficient place, s gcd, ν exclusions 0 12 110 754 0 []
+physical cut over Q(t) 0 4 1 3 removed [('s-y', 1)] remaining 2
+complete physical cut, rational t component, coefficient place, s gcd, ν exclusions 0 4 242 591 0 []
+complete physical cut, rational t component, coefficient place, s gcd, ν exclusions 0 4 242 613 0 []
+complete physical cut, rational t component, coefficient place, s gcd, ν exclusions 0 4 242 754 0 []
+physical cut over Q(t) 0 4 1 2 removed [] remaining 2
+complete physical cut, rational t component, coefficient place, s gcd, ν exclusions 0 4 831 591 0 []
+complete physical cut, rational t component, coefficient place, s gcd, ν exclusions 0 4 831 613 0 []
+complete physical cut, rational t component, coefficient place, s gcd, ν exclusions 0 4 831 754 0 []
+source-bound CRT determinant/derivative receipt 977 primary0Fifth trueNoncubicPivot 5 5aeb2667df00e02c84bd0caa1825c0eb6a38cbeccd73155b80457c3f1a6b8968
+source-bound CRT determinant/derivative receipt 977 primary1Fifth trueNoncubicPivot 5 976b8d7d1257782b25f45ac97eeadb9fd4b9ee9b6b76c86ef98ca83f8e8b8129
+source-bound CRT determinant/derivative receipt 977 primary2Fifth trueNoncubicPivot 5 5e0f3b9cf21647a34c583b33737ef34e1263eb83dde54fbe73b3850a2db9fb7d
+true ν grade caps after original chronological cut 1 [2, 2, 2, 6]
+physical cut over Q(t) 1 12 17 3 removed [('hF', 1)] remaining 2
+complete physical cut, rational t component, coefficient place, s gcd, ν exclusions 1 12 110 591 0 []
+complete physical cut, rational t component, coefficient place, s gcd, ν exclusions 1 12 110 613 0 []
+complete physical cut, rational t component, coefficient place, s gcd, ν exclusions 1 12 110 754 0 []
+physical cut over Q(t) 1 4 1 2 removed [] remaining 2
+complete physical cut, rational t component, coefficient place, s gcd, ν exclusions 1 4 831 591 0 []
+complete physical cut, rational t component, coefficient place, s gcd, ν exclusions 1 4 831 613 0 []
+complete physical cut, rational t component, coefficient place, s gcd, ν exclusions 1 4 831 754 0 []
+source-bound CRT determinant/derivative receipt 977 primary0Quadratic trueNoncubicPivot 2 3f123ce0516f8c5debfad1cba87ed5ef78f9de0f294aab258072338b3a9c8322
+source-bound CRT determinant/derivative receipt 977 primary1Quadratic trueNoncubicPivot 2 9d1f37d7c383c2fd743de7830596c2426591406cfde00c061227724aed34e8d1
+source-bound CRT determinant/derivative receipt 977 primary2Quadratic trueNoncubicPivot 2 5c377424760e778334e3976d77f9cf1d8c333ab50fbb13926c1376ee3ae3062d
+two original cut, three full coefficient parent digests 2711 1297 ['a62191422cf5836f74ee506654cb53526b9ba9aeb8566030e7cea8d32d8a8b81', '71a8658e696bbbb4c7d2333d271219bccc7afe3e7bcd0b78d96834472436c076', '5d566d51b5deaed55a3b577ed2e797546fa3a73c4db08abfd19bc09db12d8d66', '59d450a473a318bd75af4cd66f2fb75115f68d537ea328155419ee1b47c548d1', 'bb4a7d380be1ea1227cca75c35db1db5c458eeb36b3e05a603e03a1273416a23']
+two original cut, three full coefficient parent digests 2711 1713 ['a62191422cf5836f74ee506654cb53526b9ba9aeb8566030e7cea8d32d8a8b81', '71a8658e696bbbb4c7d2333d271219bccc7afe3e7bcd0b78d96834472436c076', 'a6620c3a9af357e932cc25038d1cc37e01416695495e7f78b3536f26e1ac436a', '2522246cff15135df8a6853a87eaea6d7602fb95476669e29c126ce9dbda658c', '2fa6a98b97a46d4dc93e1755a55e9dd2aa8dc28a0065cf4bc0c3dc970bf3a40c']
+two original cut, three full coefficient parent digests 2711 2416 ['a62191422cf5836f74ee506654cb53526b9ba9aeb8566030e7cea8d32d8a8b81', '71a8658e696bbbb4c7d2333d271219bccc7afe3e7bcd0b78d96834472436c076', '6a0c56388912b309db4e575077c309158dc503adc19efc6e171dcee4961335ee', '7ff5d3bd6066a3212f804debafe422442b2506cdcbf9c65693692f07540a2328', 'e7239de4b4725f72e7e8fd82b711dc50325068382f0ddbaa8057b7a9f4a5436d']
+true ν grade caps after original chronological cut 0 [2, 1, 1, 4]
+physical cut over Q(t) 0 27 1 3 removed [] remaining 3
+complete physical cut, rational t component, coefficient place, s gcd, ν exclusions 0 27 1060 1297 3 [(3, 1, [1, 1, 1, 4])]
+complete physical cut, rational t component, coefficient place, s gcd, ν exclusions 0 27 1060 1713 0 []
+complete physical cut, rational t component, coefficient place, s gcd, ν exclusions 0 27 1060 2416 0 []
+physical cut over Q(t) 0 16 1 3 removed [('hF', 1)] remaining 2
+complete physical cut, rational t component, coefficient place, s gcd, ν exclusions 0 16 1650 1297 0 []
+complete physical cut, rational t component, coefficient place, s gcd, ν exclusions 0 16 1650 1713 0 []
+complete physical cut, rational t component, coefficient place, s gcd, ν exclusions 0 16 1650 2416 0 []
+physical cut over Q(t) 0 12 17 3 removed [('hF', 1)] remaining 2
+complete physical cut, rational t component, coefficient place, s gcd, ν exclusions 0 12 476 1297 0 []
+complete physical cut, rational t component, coefficient place, s gcd, ν exclusions 0 12 476 1713 0 []
+complete physical cut, rational t component, coefficient place, s gcd, ν exclusions 0 12 476 2416 0 []
+physical cut over Q(t) 0 4 1 3 removed [('s-y', 1)] remaining 2
+complete physical cut, rational t component, coefficient place, s gcd, ν exclusions 0 4 24 1297 0 []
+complete physical cut, rational t component, coefficient place, s gcd, ν exclusions 0 4 24 1713 0 []
+complete physical cut, rational t component, coefficient place, s gcd, ν exclusions 0 4 24 2416 0 []
+physical cut over Q(t) 0 4 1 2 removed [] remaining 2
+complete physical cut, rational t component, coefficient place, s gcd, ν exclusions 0 4 1509 1297 0 []
+complete physical cut, rational t component, coefficient place, s gcd, ν exclusions 0 4 1509 1713 0 []
+complete physical cut, rational t component, coefficient place, s gcd, ν exclusions 0 4 1509 2416 0 []
+source-bound CRT determinant/derivative receipt 2711 control0Fifth trueNoncubicPivot 5 77cf940ee3629e79df692d06ae17e2871087d4c16c6b1212eec67c851e8ebb28
+source-bound CRT determinant/derivative receipt 2711 control1Fifth trueNoncubicPivot 5 8d72bd5478a54e692ffda329fe42f20049cd77c616ea64714e9554bb219dddd5
+source-bound CRT determinant/derivative receipt 2711 control2Fifth trueNoncubicPivot 5 9e8447e21e9b7f6fa299fb013bc3a193222c9637719cd27dcf5e9e1bfa188d46
+true ν grade caps after original chronological cut 1 [2, 2, 2, 6]
+physical cut over Q(t) 1 12 17 3 removed [('hF', 1)] remaining 2
+complete physical cut, rational t component, coefficient place, s gcd, ν exclusions 1 12 476 1297 0 []
+complete physical cut, rational t component, coefficient place, s gcd, ν exclusions 1 12 476 1713 0 []
+complete physical cut, rational t component, coefficient place, s gcd, ν exclusions 1 12 476 2416 0 []
+physical cut over Q(t) 1 4 1 2 removed [] remaining 2
+complete physical cut, rational t component, coefficient place, s gcd, ν exclusions 1 4 1509 1297 0 []
+complete physical cut, rational t component, coefficient place, s gcd, ν exclusions 1 4 1509 1713 0 []
+complete physical cut, rational t component, coefficient place, s gcd, ν exclusions 1 4 1509 2416 0 []
+source-bound CRT determinant/derivative receipt 2711 control0Quadratic trueNoncubicPivot 2 69f1b11d5857d8794d3548ad2af0d3641a58f94ff11a56364a7963ada3cbfd55
+source-bound CRT determinant/derivative receipt 2711 control1Quadratic trueNoncubicPivot 2 81aae60490eb54fa58b7767fbd938b5c401e66578e083c182d54ee430830bf1f
+source-bound CRT determinant/derivative receipt 2711 control2Quadratic trueNoncubicPivot 2 3fcba902a3d57372859c5e76b620eec635bd26a4e2ea42150e502b0c76459a8e
+twelve complete original-weight noncubic-star fifth-sector coefficient receipts

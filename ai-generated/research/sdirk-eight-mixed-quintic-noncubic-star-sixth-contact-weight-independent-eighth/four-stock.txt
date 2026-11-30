@@ -1,0 +1,196 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary0Empty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary0f
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary0h
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary0u
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary0v
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary0a =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary1Empty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary1f
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary1h
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary1u
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary1v
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary1a =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary2Empty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary2f
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary2h
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary2u
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary2v
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary2a =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control0Empty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.gate 2711
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control0f
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control0h
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control0u
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control0v
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control0a =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control1Empty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.gate 2711
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control1f
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control1h
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control1u
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control1v
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control1a =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control2Empty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.gate 2711
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control2f
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control2h
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control2u
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control2v
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control2a =
+    true
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary0Empty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary0f
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary0h
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary0u
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary0v
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary0a =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary1Empty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary1f
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary1h
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary1u
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary1v
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary1a =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary2Empty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary2f
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary2h
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary2u
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary2v
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary2a =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control0Empty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.gate 2711
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control0f
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control0h
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control0u
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control0v
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control0a =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control1Empty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.gate 2711
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control1f
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control1h
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control1u
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control1v
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control1a =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control2Empty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.gate 2711
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control2f
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control2h
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control2u
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control2v
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control2a =
+    true
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary0Empty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary0f
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary0h
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary0u
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary0v
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary0a =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary1Empty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary1f
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary1h
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary1u
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary1v
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary1a =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary2Empty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary2f
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary2h
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary2u
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary2v
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary2a =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control0Empty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.gate 2711
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control0f
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control0h
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control0u
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control0v
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control0a =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control1Empty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.gate 2711
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control1f
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control1h
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control1u
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control1v
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control1a =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control2Empty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.gate 2711
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control2f
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control2h
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control2u
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control2v
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control2a =
+    true
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary0Empty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary0f
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary0h
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary0u
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary0v
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary0a =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary1Empty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary1f
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary1h
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary1u
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary1v
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary1a =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary2Empty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary2f
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary2h
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary2u
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary2v
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.primary2a =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control0Empty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.gate 2711
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control0f
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control0h
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control0u
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control0v
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control0a =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control1Empty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.gate 2711
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control1f
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control1h
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control1u
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control1v
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control1a =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control2Empty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.gate 2711
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control2f
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control2h
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control2u
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control2v
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarSixthNoncontact.control2a =
+    true

@@ -1,0 +1,388 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary0FifthEmpty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary0Fifthf
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary0Fifthh
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary0Fifthu
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary0Fifthv
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary0Fiftha =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary0QuadraticEmpty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary0Quadraticf
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary0Quadratich
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary0Quadraticu
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary0Quadraticv
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary0Quadratica =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary1FifthEmpty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary1Fifthf
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary1Fifthh
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary1Fifthu
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary1Fifthv
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary1Fiftha =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary1QuadraticEmpty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary1Quadraticf
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary1Quadratich
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary1Quadraticu
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary1Quadraticv
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary1Quadratica =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary2FifthEmpty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary2Fifthf
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary2Fifthh
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary2Fifthu
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary2Fifthv
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary2Fiftha =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary2QuadraticEmpty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary2Quadraticf
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary2Quadratich
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary2Quadraticu
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary2Quadraticv
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary2Quadratica =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control0FifthEmpty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.gate 2711
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control0Fifthf
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control0Fifthh
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control0Fifthu
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control0Fifthv
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control0Fiftha =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control0QuadraticEmpty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.gate 2711
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control0Quadraticf
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control0Quadratich
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control0Quadraticu
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control0Quadraticv
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control0Quadratica =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control1FifthEmpty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.gate 2711
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control1Fifthf
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control1Fifthh
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control1Fifthu
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control1Fifthv
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control1Fiftha =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control1QuadraticEmpty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.gate 2711
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control1Quadraticf
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control1Quadratich
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control1Quadraticu
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control1Quadraticv
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control1Quadratica =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control2FifthEmpty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.gate 2711
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control2Fifthf
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control2Fifthh
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control2Fifthu
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control2Fifthv
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control2Fiftha =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control2QuadraticEmpty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.gate 2711
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control2Quadraticf
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control2Quadratich
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control2Quadraticu
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control2Quadraticv
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control2Quadratica =
+    true
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary0FifthEmpty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary0Fifthf
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary0Fifthh
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary0Fifthu
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary0Fifthv
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary0Fiftha =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary0QuadraticEmpty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary0Quadraticf
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary0Quadratich
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary0Quadraticu
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary0Quadraticv
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary0Quadratica =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary1FifthEmpty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary1Fifthf
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary1Fifthh
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary1Fifthu
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary1Fifthv
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary1Fiftha =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary1QuadraticEmpty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary1Quadraticf
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary1Quadratich
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary1Quadraticu
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary1Quadraticv
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary1Quadratica =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary2FifthEmpty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary2Fifthf
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary2Fifthh
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary2Fifthu
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary2Fifthv
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary2Fiftha =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary2QuadraticEmpty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary2Quadraticf
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary2Quadratich
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary2Quadraticu
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary2Quadraticv
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary2Quadratica =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control0FifthEmpty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.gate 2711
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control0Fifthf
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control0Fifthh
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control0Fifthu
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control0Fifthv
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control0Fiftha =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control0QuadraticEmpty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.gate 2711
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control0Quadraticf
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control0Quadratich
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control0Quadraticu
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control0Quadraticv
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control0Quadratica =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control1FifthEmpty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.gate 2711
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control1Fifthf
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control1Fifthh
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control1Fifthu
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control1Fifthv
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control1Fiftha =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control1QuadraticEmpty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.gate 2711
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control1Quadraticf
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control1Quadratich
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control1Quadraticu
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control1Quadraticv
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control1Quadratica =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control2FifthEmpty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.gate 2711
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control2Fifthf
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control2Fifthh
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control2Fifthu
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control2Fifthv
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control2Fiftha =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control2QuadraticEmpty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.gate 2711
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control2Quadraticf
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control2Quadratich
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control2Quadraticu
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control2Quadraticv
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control2Quadratica =
+    true
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary0FifthEmpty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary0Fifthf
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary0Fifthh
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary0Fifthu
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary0Fifthv
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary0Fiftha =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary0QuadraticEmpty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary0Quadraticf
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary0Quadratich
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary0Quadraticu
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary0Quadraticv
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary0Quadratica =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary1FifthEmpty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary1Fifthf
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary1Fifthh
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary1Fifthu
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary1Fifthv
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary1Fiftha =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary1QuadraticEmpty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary1Quadraticf
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary1Quadratich
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary1Quadraticu
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary1Quadraticv
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary1Quadratica =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary2FifthEmpty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary2Fifthf
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary2Fifthh
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary2Fifthu
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary2Fifthv
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary2Fiftha =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary2QuadraticEmpty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary2Quadraticf
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary2Quadratich
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary2Quadraticu
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary2Quadraticv
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary2Quadratica =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control0FifthEmpty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.gate 2711
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control0Fifthf
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control0Fifthh
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control0Fifthu
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control0Fifthv
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control0Fiftha =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control0QuadraticEmpty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.gate 2711
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control0Quadraticf
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control0Quadratich
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control0Quadraticu
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control0Quadraticv
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control0Quadratica =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control1FifthEmpty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.gate 2711
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control1Fifthf
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control1Fifthh
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control1Fifthu
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control1Fifthv
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control1Fiftha =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control1QuadraticEmpty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.gate 2711
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control1Quadraticf
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control1Quadratich
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control1Quadraticu
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control1Quadraticv
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control1Quadratica =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control2FifthEmpty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.gate 2711
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control2Fifthf
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control2Fifthh
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control2Fifthu
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control2Fifthv
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control2Fiftha =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control2QuadraticEmpty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.gate 2711
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control2Quadraticf
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control2Quadratich
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control2Quadraticu
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control2Quadraticv
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control2Quadratica =
+    true
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary0FifthEmpty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary0Fifthf
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary0Fifthh
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary0Fifthu
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary0Fifthv
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary0Fiftha =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary0QuadraticEmpty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary0Quadraticf
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary0Quadratich
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary0Quadraticu
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary0Quadraticv
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary0Quadratica =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary1FifthEmpty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary1Fifthf
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary1Fifthh
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary1Fifthu
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary1Fifthv
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary1Fiftha =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary1QuadraticEmpty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary1Quadraticf
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary1Quadratich
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary1Quadraticu
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary1Quadraticv
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary1Quadratica =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary2FifthEmpty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary2Fifthf
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary2Fifthh
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary2Fifthu
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary2Fifthv
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary2Fiftha =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary2QuadraticEmpty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.gate 977
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary2Quadraticf
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary2Quadratich
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary2Quadraticu
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary2Quadraticv
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.primary2Quadratica =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control0FifthEmpty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.gate 2711
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control0Fifthf
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control0Fifthh
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control0Fifthu
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control0Fifthv
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control0Fiftha =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control0QuadraticEmpty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.gate 2711
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control0Quadraticf
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control0Quadratich
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control0Quadraticu
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control0Quadraticv
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control0Quadratica =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control1FifthEmpty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.gate 2711
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control1Fifthf
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control1Fifthh
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control1Fifthu
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control1Fifthv
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control1Fiftha =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control1QuadraticEmpty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.gate 2711
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control1Quadraticf
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control1Quadratich
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control1Quadraticu
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control1Quadraticv
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control1Quadratica =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control2FifthEmpty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.gate 2711
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control2Fifthf
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control2Fifthh
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control2Fifthu
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control2Fifthv
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control2Fiftha =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control2QuadraticEmpty :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.gate 2711
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control2Quadraticf
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control2Quadratich
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control2Quadraticu
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control2Quadraticv
+      RKCert.Portable.SDIRK8GenuineMixedQuinticNoncubicStarFifthPivots.control2Quadratica =
+    true

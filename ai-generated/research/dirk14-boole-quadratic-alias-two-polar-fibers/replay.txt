@@ -1,0 +1,7 @@
+Joint four-contact radius 1e-106; offset [2.4016799e-140 +/- 4.16e-148] derivative [1.2998012e-100 +/- 2.76e-108]
+Selected true second ratio, third discriminant and fourth B0: [1.004115318071726 +/- 1.65e-16] [4.124903553173732e-6 +/- 3.81e-23] [0.01882676410538868 +/- 4.86e-18]
+On lower-height polar fiber E = [-0.5491503823727470 +/- 3.19e-17] ; x = [0.9575300079333058 +/- 1.67e-17]
+unsquared third contrast solves h= [0.13258744144581 +/- 2.77e-15] ; strict remaining first defect [0.0025447085273404 +/- 3.62e-17] ; guarded height distance to a double root [0.037811273877716 +/- 4.05e-16]
+On lower-height polar fiber E = [-0.4538891410576892 +/- 1.06e-17] ; x = [0.6299510848143042 +/- 4.98e-17]
+unsquared third contrast solves h= [0.032771292000479 +/- 2.73e-16] ; strict remaining first defect [-0.0021224050215730 +/- 6.13e-18] ; guarded height distance to a double root [-0.00085551767894133 +/- 1.22e-18]
+Both isolated polar pairs fail a true seventh read with the simple-root height free.

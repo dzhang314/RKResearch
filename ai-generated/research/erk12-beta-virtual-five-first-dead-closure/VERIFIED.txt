@@ -1,0 +1,6 @@
+$ python3 -B check.py
+Exact truthful B5/L4, low donor ranks 6/7 plus nominal 6/9, all five rough units by grade six;
+first-dead x=3/20, live y=27/100, A[y,x]=11907/62500.
+Independent exact actual e-family grade-six slope e^5/208.
+Exact rational Christoffel and Radau identities, B intercept 1/210, dead f4 integral, and three rooted Fubini adjoints pass.
+Exact late contact variance (1-s)^4/72 with no sign fit.

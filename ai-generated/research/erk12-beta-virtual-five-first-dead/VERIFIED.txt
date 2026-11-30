@@ -1,0 +1,9 @@
+$ python3 -B build.py
+Exact truthful B5/L4, low donor ranks 6/7 plus nominal 6/9, all five rough units by grade six;
+first-dead x=3/20, live y=27/100, A[y,x]=11907/62500.
+Exact full pA,pCA and literal through-six pC²A and carrier A constraints.
+Canonical literal byte match.
+$ python3 -B replay.py
+Exact literal p9: 486 true conditions and all 572 flats through eleven; size-ten defect 6807588223932059/1487612194548480000000
+Exact literal carrier R null through seven, and both full/graded adjoints agree.
+Exact Θ recurrence through fifteen: 141083 profiles; genuine size-sixteen triple separation 4177248169415651/2359010787328000000000000000

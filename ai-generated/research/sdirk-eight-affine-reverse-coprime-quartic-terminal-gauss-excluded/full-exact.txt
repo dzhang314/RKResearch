@@ -1,0 +1,129 @@
+symbolic original cubic divided by affine, terminal contact gap bounds: star 2, arithmetic 5
+full affine terminal Gauss arithmetic 30119 4375 6676 True True [(('gap degree', 2), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 4)]
+full affine terminal Gauss arithmetic 30119 4375 6676 True False [(('gap degree', 5), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 10)]
+full affine terminal Gauss arithmetic 30119 4375 6676 False True [(('gap degree', 2), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 4)]
+full affine terminal Gauss arithmetic 30119 4375 6676 False False [(('gap degree', 5), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 10)]
+full affine terminal Gauss arithmetic 30119 4375 7520 True True [(('gap degree', 2), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 4)]
+full affine terminal Gauss arithmetic 30119 4375 7520 True False [(('gap degree', 5), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 10)]
+full affine terminal Gauss arithmetic 30119 4375 7520 False True [(('gap degree', 2), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 4)]
+full affine terminal Gauss arithmetic 30119 4375 7520 False False [(('gap degree', 5), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 10)]
+full affine terminal Gauss arithmetic 30119 4375 22600 True True [(('gap degree', 2), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 4)]
+full affine terminal Gauss arithmetic 30119 4375 22600 True False [(('gap degree', 5), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 10)]
+full affine terminal Gauss arithmetic 30119 4375 22600 False True [(('gap degree', 2), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 4)]
+full affine terminal Gauss arithmetic 30119 4375 22600 False False [(('gap degree', 5), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 10)]
+full affine terminal Gauss arithmetic 30119 4375 23444 True True [(('gap degree', 2), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 4)]
+full affine terminal Gauss arithmetic 30119 4375 23444 True False [(('gap degree', 5), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 10)]
+full affine terminal Gauss arithmetic 30119 4375 23444 False True [(('gap degree', 2), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 4)]
+full affine terminal Gauss arithmetic 30119 4375 23444 False False [(('gap degree', 5), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 10)]
+full affine terminal Gauss arithmetic 30119 25744 6676 True True [(('gap degree', 2), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 4)]
+full affine terminal Gauss arithmetic 30119 25744 6676 True False [(('gap degree', 5), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 10)]
+full affine terminal Gauss arithmetic 30119 25744 6676 False True [(('gap degree', 2), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 4)]
+full affine terminal Gauss arithmetic 30119 25744 6676 False False [(('gap degree', 5), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 10)]
+full affine terminal Gauss arithmetic 30119 25744 7520 True True [(('gap degree', 2), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 4)]
+full affine terminal Gauss arithmetic 30119 25744 7520 True False [(('gap degree', 5), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 10)]
+full affine terminal Gauss arithmetic 30119 25744 7520 False True [(('gap degree', 2), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 4)]
+full affine terminal Gauss arithmetic 30119 25744 7520 False False [(('gap degree', 5), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 10)]
+full affine terminal Gauss arithmetic 30119 25744 22600 True True [(('gap degree', 2), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 4)]
+full affine terminal Gauss arithmetic 30119 25744 22600 True False [(('gap degree', 5), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 10)]
+full affine terminal Gauss arithmetic 30119 25744 22600 False True [(('gap degree', 2), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 4)]
+full affine terminal Gauss arithmetic 30119 25744 22600 False False [(('gap degree', 5), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 10)]
+full affine terminal Gauss arithmetic 30119 25744 23444 True True [(('gap degree', 2), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 4)]
+full affine terminal Gauss arithmetic 30119 25744 23444 True False [(('gap degree', 5), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 10)]
+full affine terminal Gauss arithmetic 30119 25744 23444 False True [(('gap degree', 2), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 4)]
+full affine terminal Gauss arithmetic 30119 25744 23444 False False [(('gap degree', 5), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 10)]
+full affine terminal Gauss arithmetic 30137 8208 2509 True True [(('gap degree', 2), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 4)]
+full affine terminal Gauss arithmetic 30137 8208 2509 True False [(('gap degree', 5), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 10)]
+full affine terminal Gauss arithmetic 30137 8208 2509 False True [(('gap degree', 2), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 4)]
+full affine terminal Gauss arithmetic 30137 8208 2509 False False [(('gap degree', 5), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 10)]
+full affine terminal Gauss arithmetic 30137 8208 8088 True True [(('gap degree', 2), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 4)]
+full affine terminal Gauss arithmetic 30137 8208 8088 True False [(('gap degree', 5), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 10)]
+full affine terminal Gauss arithmetic 30137 8208 8088 False True [(('gap degree', 2), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 4)]
+full affine terminal Gauss arithmetic 30137 8208 8088 False False [(('gap degree', 5), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 10)]
+full affine terminal Gauss arithmetic 30137 8208 22050 True True [(('gap degree', 2), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 4)]
+full affine terminal Gauss arithmetic 30137 8208 22050 True False [(('gap degree', 5), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 10)]
+full affine terminal Gauss arithmetic 30137 8208 22050 False True [(('gap degree', 2), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 4)]
+full affine terminal Gauss arithmetic 30137 8208 22050 False False [(('gap degree', 5), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 10)]
+full affine terminal Gauss arithmetic 30137 8208 27629 True True [(('gap degree', 2), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 4)]
+full affine terminal Gauss arithmetic 30137 8208 27629 True False [(('gap degree', 5), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 10)]
+full affine terminal Gauss arithmetic 30137 8208 27629 False True [(('gap degree', 2), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 4)]
+full affine terminal Gauss arithmetic 30137 8208 27629 False False [(('gap degree', 5), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 10)]
+full affine terminal Gauss arithmetic 30137 21929 2509 True True [(('gap degree', 2), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 4)]
+full affine terminal Gauss arithmetic 30137 21929 2509 True False [(('gap degree', 5), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 10)]
+full affine terminal Gauss arithmetic 30137 21929 2509 False True [(('gap degree', 2), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 4)]
+full affine terminal Gauss arithmetic 30137 21929 2509 False False [(('gap degree', 5), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 10)]
+full affine terminal Gauss arithmetic 30137 21929 8088 True True [(('gap degree', 2), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 4)]
+full affine terminal Gauss arithmetic 30137 21929 8088 True False [(('gap degree', 5), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 10)]
+full affine terminal Gauss arithmetic 30137 21929 8088 False True [(('gap degree', 2), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 4)]
+full affine terminal Gauss arithmetic 30137 21929 8088 False False [(('gap degree', 5), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 10)]
+full affine terminal Gauss arithmetic 30137 21929 22050 True True [(('gap degree', 2), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 4)]
+full affine terminal Gauss arithmetic 30137 21929 22050 True False [(('gap degree', 5), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 10)]
+full affine terminal Gauss arithmetic 30137 21929 22050 False True [(('gap degree', 2), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 4)]
+full affine terminal Gauss arithmetic 30137 21929 22050 False False [(('gap degree', 5), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 10)]
+full affine terminal Gauss arithmetic 30137 21929 27629 True True [(('gap degree', 2), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 4)]
+full affine terminal Gauss arithmetic 30137 21929 27629 True False [(('gap degree', 5), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 10)]
+full affine terminal Gauss arithmetic 30137 21929 27629 False True [(('gap degree', 2), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 4)]
+full affine terminal Gauss arithmetic 30137 21929 27629 False False [(('gap degree', 5), 1), (('true fifth vs four Gauss (terminal derivative)', 2, 3, 0), 10)]
+terminal-Gauss paid rear-gap component norm receipt aaTerm22050V21929At30137 ac8a08c1289721680dad62cf69f6cd720d233bb5f0cebfa0cea34aa4f54991c0
+terminal-Gauss paid rear-gap component norm receipt aaTerm22050V8208At30137 d099add2ef44bcae484e0a80986e43874bc92bfbd1ff0c79417e7c755510ee6e
+terminal-Gauss paid rear-gap component norm receipt aaTerm22600V25744At30119 1976ffbdd627676a73603fbb660adc89d470f1a33eed10b9943e519e8315b662
+terminal-Gauss paid rear-gap component norm receipt aaTerm22600V4375At30119 9b8e95e3a6dfe225b6a8e7de9943a198d03ac861d0e2ad5c6cadc4b35418577d
+terminal-Gauss paid rear-gap component norm receipt aaTerm23444V25744At30119 9309c8caefa3bc6bc0234c6379446b306c4e1aff111496af7bbc0732c0a00c54
+terminal-Gauss paid rear-gap component norm receipt aaTerm23444V4375At30119 c00a9a888f9d60cc6671432694b152031e6fddcf00ad58462f4e4b90ac628aed
+terminal-Gauss paid rear-gap component norm receipt aaTerm2509V21929At30137 91ee697a738109b824737d04b7fe8e2c5f8aeeba2224d72a7cd1bae64d066e32
+terminal-Gauss paid rear-gap component norm receipt aaTerm2509V8208At30137 6d022f50ebc29eef6a01d4794cef50e6bd922e221f17f3eb6ed21c7427ec4f43
+terminal-Gauss paid rear-gap component norm receipt aaTerm27629V21929At30137 15ac3e79f009dd4143b02a13a58ce923bb5ccc0cd6aa85fdbbf040304fe3d059
+terminal-Gauss paid rear-gap component norm receipt aaTerm27629V8208At30137 10c53fcf7d0e3234dd0e6be47736f9d9c0b1c229733edd27bce9afe83c3e9e2f
+terminal-Gauss paid rear-gap component norm receipt aaTerm6676V25744At30119 121e8c437ea499ac4d215dc30abe4384763b0eca39f0fa5ae72486a0e0a64ca2
+terminal-Gauss paid rear-gap component norm receipt aaTerm6676V4375At30119 acf2b3d932b847984bc128a28608ae5b4fb635505cfa21d974d155db1eb66431
+terminal-Gauss paid rear-gap component norm receipt aaTerm7520V25744At30119 ee43dd8799ea36dce8868d973ec034f7dd720829dc4b5ac4a3e42bd91837a57c
+terminal-Gauss paid rear-gap component norm receipt aaTerm7520V4375At30119 b0b399defa80d8b1070a6f8545b846e5c663c874ec8f8bff9a678057ced602e1
+terminal-Gauss paid rear-gap component norm receipt aaTerm8088V21929At30137 deb27b9a3ee98c188767c3a411ea42a827dbeb4a6893959074febeb9a6ad46c6
+terminal-Gauss paid rear-gap component norm receipt aaTerm8088V8208At30137 e7a519ba562287fdcae66ecb19a901f1378d314d2072af60cecb1355ce3bd9fa
+terminal-Gauss paid rear-gap component norm receipt asTerm22050V21929At30137 7c4ee3e53e10aafcbfbfe9730bbc14780ce00d33fb3bd88a9c3fef1bed80bc5b
+terminal-Gauss paid rear-gap component norm receipt asTerm22050V8208At30137 07fefa4c1bf590901c524028f919d168b1859247e49eb570177426519db1bf5b
+terminal-Gauss paid rear-gap component norm receipt asTerm22600V25744At30119 b708c8842ba4a82f222f540f819a4a418acfd73a89f161e0c0d1ad65c5ad7fdb
+terminal-Gauss paid rear-gap component norm receipt asTerm22600V4375At30119 cc0dd50aaa1855b436e629ab40d180ccf3b7e3e1237d1280ae1c379fd5161b71
+terminal-Gauss paid rear-gap component norm receipt asTerm23444V25744At30119 409638b553b5c84aa96d9a25313c203d872471b154f887b1983d895d5d751f4a
+terminal-Gauss paid rear-gap component norm receipt asTerm23444V4375At30119 d034a5e38b89348c6535753dfdb08463a23583997adca10def1cc6652064d010
+terminal-Gauss paid rear-gap component norm receipt asTerm2509V21929At30137 6f50acf493f377c4b9e6898a831b7e6569c31c9472b9f425f28855a165de5054
+terminal-Gauss paid rear-gap component norm receipt asTerm2509V8208At30137 b94b087f35b6167abbae7ef9890a7aff40173589301dbc6efeba36185e2ab92a
+terminal-Gauss paid rear-gap component norm receipt asTerm27629V21929At30137 072c2f12190eedd808342397459b4c2a6c226d5af3ee459fc4732e6744b4a6c9
+terminal-Gauss paid rear-gap component norm receipt asTerm27629V8208At30137 96f9f1be113867e3ca807a332d1ed32afcb98bb8b95b09a0ad96b6c82c0b00d0
+terminal-Gauss paid rear-gap component norm receipt asTerm6676V25744At30119 9ee53454220054279aa98ce8b54ddd7d5f2dc76a942ed85da7d9a025f24693a9
+terminal-Gauss paid rear-gap component norm receipt asTerm6676V4375At30119 043b0bd57b03cf5673d49153af9283fb30103f30e0db2cff87696b92b9788348
+terminal-Gauss paid rear-gap component norm receipt asTerm7520V25744At30119 653b939fe5bc133a6c092f83ec2d58a0bf10bd2b463e74689ecea50f5b701b55
+terminal-Gauss paid rear-gap component norm receipt asTerm7520V4375At30119 a52131c9217afd30188bf5e4077b4f4508d2f33516f622f3aa81936439022d77
+terminal-Gauss paid rear-gap component norm receipt asTerm8088V21929At30137 a1a39f24f48715ac9f006e245867f0ea835ee80ed70cd43872436f862ffb5fcb
+terminal-Gauss paid rear-gap component norm receipt asTerm8088V8208At30137 ea7fe543895eb6e636a23789efe1107646b6fee8f1a8d4cac22ee1b2707fb1d0
+terminal-Gauss paid rear-gap component norm receipt saTerm22050V21929At30137 ae911a2a73e475b5957a549d220ae41fbe8e87d0d5d3e500865971a0e29820b2
+terminal-Gauss paid rear-gap component norm receipt saTerm22050V8208At30137 ae911a2a73e475b5957a549d220ae41fbe8e87d0d5d3e500865971a0e29820b2
+terminal-Gauss paid rear-gap component norm receipt saTerm22600V25744At30119 d3efcb3c961a36173927a5294abb59abda69ea78051e4f861f38120b516279f7
+terminal-Gauss paid rear-gap component norm receipt saTerm22600V4375At30119 d3efcb3c961a36173927a5294abb59abda69ea78051e4f861f38120b516279f7
+terminal-Gauss paid rear-gap component norm receipt saTerm23444V25744At30119 892cb3f24aa749501895e6e52bcd6a9da7a21beeed26e21b32b97cc9d9dabeff
+terminal-Gauss paid rear-gap component norm receipt saTerm23444V4375At30119 892cb3f24aa749501895e6e52bcd6a9da7a21beeed26e21b32b97cc9d9dabeff
+terminal-Gauss paid rear-gap component norm receipt saTerm2509V21929At30137 cd7faa4e223a106a9f13cc68a2cfccba0842e9d5a9f7ca7b1dc0bb7c025509ff
+terminal-Gauss paid rear-gap component norm receipt saTerm2509V8208At30137 cd7faa4e223a106a9f13cc68a2cfccba0842e9d5a9f7ca7b1dc0bb7c025509ff
+terminal-Gauss paid rear-gap component norm receipt saTerm27629V21929At30137 49de210a6435eb5f7b707a3e9b432a37c1564d11b20d049cb64a9c0989f54b4e
+terminal-Gauss paid rear-gap component norm receipt saTerm27629V8208At30137 49de210a6435eb5f7b707a3e9b432a37c1564d11b20d049cb64a9c0989f54b4e
+terminal-Gauss paid rear-gap component norm receipt saTerm6676V25744At30119 f2597c998af340a9c178c3d873534ece970f2811bd64747af7ec28c8437f7fb5
+terminal-Gauss paid rear-gap component norm receipt saTerm6676V4375At30119 f2597c998af340a9c178c3d873534ece970f2811bd64747af7ec28c8437f7fb5
+terminal-Gauss paid rear-gap component norm receipt saTerm7520V25744At30119 d2fc00715bac5dab9aecfdfb1221d9b1a31c97771df32b6decf9e73ad8c476f3
+terminal-Gauss paid rear-gap component norm receipt saTerm7520V4375At30119 d2fc00715bac5dab9aecfdfb1221d9b1a31c97771df32b6decf9e73ad8c476f3
+terminal-Gauss paid rear-gap component norm receipt saTerm8088V21929At30137 f99feedc72f05441df95b69ffd28e2c754a2b5611ce19d12b8b167036c387a43
+terminal-Gauss paid rear-gap component norm receipt saTerm8088V8208At30137 f99feedc72f05441df95b69ffd28e2c754a2b5611ce19d12b8b167036c387a43
+terminal-Gauss paid rear-gap component norm receipt ssTerm22050V21929At30137 b47b05e1db9cf72b1e962ee974e3a6605f70787acd4ec34f8f3b8674c686aa05
+terminal-Gauss paid rear-gap component norm receipt ssTerm22050V8208At30137 b47b05e1db9cf72b1e962ee974e3a6605f70787acd4ec34f8f3b8674c686aa05
+terminal-Gauss paid rear-gap component norm receipt ssTerm22600V25744At30119 8673dc55a17fa5f6e4015b27b5338ddc90683f9e7cf54a3afc4676755c76f7f1
+terminal-Gauss paid rear-gap component norm receipt ssTerm22600V4375At30119 8673dc55a17fa5f6e4015b27b5338ddc90683f9e7cf54a3afc4676755c76f7f1
+terminal-Gauss paid rear-gap component norm receipt ssTerm23444V25744At30119 16e771ccd0d58b954908f91b41450b48685700a0b1748861500d79807ba631c0
+terminal-Gauss paid rear-gap component norm receipt ssTerm23444V4375At30119 16e771ccd0d58b954908f91b41450b48685700a0b1748861500d79807ba631c0
+terminal-Gauss paid rear-gap component norm receipt ssTerm2509V21929At30137 fd24208c8045e35aad6218dfb76b1364f6e6d8f4513c25998725e29b0f80dcbc
+terminal-Gauss paid rear-gap component norm receipt ssTerm2509V8208At30137 fd24208c8045e35aad6218dfb76b1364f6e6d8f4513c25998725e29b0f80dcbc
+terminal-Gauss paid rear-gap component norm receipt ssTerm27629V21929At30137 1fcead0c88219d6988bc27ed2dfa68709f785e878cff3f25c521affea1b94f80
+terminal-Gauss paid rear-gap component norm receipt ssTerm27629V8208At30137 1fcead0c88219d6988bc27ed2dfa68709f785e878cff3f25c521affea1b94f80
+terminal-Gauss paid rear-gap component norm receipt ssTerm6676V25744At30119 6b5d05c44d7c17a0e489b3cdeba67b43f859a09c05d23e3da5454c6dcd6667ba
+terminal-Gauss paid rear-gap component norm receipt ssTerm6676V4375At30119 6b5d05c44d7c17a0e489b3cdeba67b43f859a09c05d23e3da5454c6dcd6667ba
+terminal-Gauss paid rear-gap component norm receipt ssTerm7520V25744At30119 0a85834f099828eed4885fa41bd8dc8670c8b5b723bb138e61be3f9e265c80ab
+terminal-Gauss paid rear-gap component norm receipt ssTerm7520V4375At30119 0a85834f099828eed4885fa41bd8dc8670c8b5b723bb138e61be3f9e265c80ab
+terminal-Gauss paid rear-gap component norm receipt ssTerm8088V21929At30137 517aef4f1d70d323c1fbdaf18653c671ae18a75770d4af0ce51fab41f71a73b2
+terminal-Gauss paid rear-gap component norm receipt ssTerm8088V8208At30137 517aef4f1d70d323c1fbdaf18653c671ae18a75770d4af0ce51fab41f71a73b2

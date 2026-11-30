@@ -1,0 +1,34 @@
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+arithmetic linearized shape-pencil entries gamma,z,s [[(7, 1, 5), (6, 1, 5), (5, 1, 5)], [(7, 1, 5), (6, 1, 5), (5, 1, 5)], [(19, 1, 13), (18, 1, 13), (17, 1, 13)]] cross-products [(11, 2, 10), (12, 2, 10), (13, 2, 10)] det (30, 3, 23)
+actual rows 014 with (z,y) and compensated (gamma,s) grades (15, 2, 15, 3) (60, 0, 23, 9) (140, 0, 50) 3 (140, 0, 41)
+actual rows 045 with (z,y) and compensated (gamma,s) grades (17, 2, 17, 6) (64, 0, 34, 18) (176, 0, 80) 4 (176, 0, 68)
+genuine fixed cuts, original (gamma,s) grades [('q0', (4, 2)), ('q1', (4, 2)), ('q2', (4, 1)), ('disp', (8, 4)), ('slopeA', (8, 4)), ('slopeT', (8, 4)), ('cubic', (4, 3)), ('A4', (0, 2)), ('T4', (0, 2)), ('sixth', (16, 7))]
+original gamma-adic initial q2 3 nonzero number-field coefficient 4333a7d69eba58c76f54061fd17cb082f76fd38cb63ffd11887b68ca6f170222
+original gamma-adic initial slopeA 9 nonzero number-field coefficient 8e8b49cd20ba544d9ce758b4e1a5e974e53d55e27c1c7f504cb6ed9b658db1ea
+original gamma-adic initial cubic 6 nonzero number-field coefficient 7f492da8f9d6df84be151652ceccd9f19dff47b05fec84766182cf2e97b0eaf6
+original gamma-adic initial sixth 9 nonzero number-field coefficient 762617c1d2cafdcde06e465ddfba028bd782d74d06b3d14b653a10df490780de
+degree-preserving clock sections 1783 0 2 41 68
+degree-preserving clock sections 1783 1 2 140 176
+physical cut 1783 q0 (4, 2) true primary degree, comparison residue degree and leading pair 444 624 348 682
+physical cut 1783 q1 (4, 2) true primary degree, comparison residue degree and leading pair 444 624 1204 672
+physical cut 1783 q2 (4, 1) true primary degree, comparison residue degree and leading pair 301 447 1376 909
+physical cut 1783 disp (8, 4) true primary degree, comparison residue degree and leading pair 888 1248 896 1080
+physical cut 1783 slopeA (8, 4) true primary degree, comparison residue degree and leading pair 879 1246 1062 632
+physical cut 1783 slopeT (8, 4) true primary degree, comparison residue degree and leading pair 888 1248 12 1019
+physical cut 1783 cubic (4, 3) true primary degree, comparison residue degree and leading pair 578 799 1695 28
+physical cut 1783 A4 (0, 2) true primary degree, comparison residue degree and leading pair 280 352 503 299
+physical cut 1783 T4 (0, 2) true primary degree, comparison residue degree and leading pair 280 352 1151 1430
+physical cut 1783 sixth (16, 7) true primary degree, comparison residue degree and leading pair 1627 2318 1350 1119
+degree-preserving clock sections 114689 0 2 41 68
+degree-preserving clock sections 114689 1 2 140 176
+physical cut 114689 q0 (4, 2) true primary degree, comparison residue degree and leading pair 444 624 33230 93355
+physical cut 114689 q1 (4, 2) true primary degree, comparison residue degree and leading pair 444 624 42777 34847
+physical cut 114689 q2 (4, 1) true primary degree, comparison residue degree and leading pair 301 447 27923 62510
+physical cut 114689 disp (8, 4) true primary degree, comparison residue degree and leading pair 888 1248 62489 56970
+physical cut 114689 slopeA (8, 4) true primary degree, comparison residue degree and leading pair 879 1246 59675 62571
+physical cut 114689 slopeT (8, 4) true primary degree, comparison residue degree and leading pair 888 1248 12431 47939
+physical cut 114689 cubic (4, 3) true primary degree, comparison residue degree and leading pair 578 799 43545 11972
+physical cut 114689 A4 (0, 2) true primary degree, comparison residue degree and leading pair 280 352 37291 24813
+physical cut 114689 T4 (0, 2) true primary degree, comparison residue degree and leading pair 280 352 103768 21009
+physical cut 114689 sixth (16, 7) true primary degree, comparison residue degree and leading pair 1627 2318 54462 63250
+source-bound reduced pairs and importing Lean gates 24 12

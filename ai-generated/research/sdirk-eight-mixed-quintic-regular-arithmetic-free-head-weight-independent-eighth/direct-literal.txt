@@ -1,0 +1,15 @@
+reconstructed by literal coordinates: 23 fourths, 25 diagonals at each, 9 paid raw fifth tap samples per pair, multigrades verified
+degree-preserving clock sections 1783 0 2 41 68
+degree-preserving clock sections 1783 1 2 140 176
+physical cut 1783 q0 (4, 2) true primary degree, comparison residue degree and leading pair 444 624 348 682
+physical cut 1783 q1 (4, 2) true primary degree, comparison residue degree and leading pair 444 624 1204 672
+physical cut 1783 q2 (4, 1) true primary degree, comparison residue degree and leading pair 301 447 1376 909
+physical cut 1783 disp (8, 4) true primary degree, comparison residue degree and leading pair 888 1248 896 1080
+physical cut 1783 slopeA (8, 4) true primary degree, comparison residue degree and leading pair 879 1246 1062 632
+physical cut 1783 slopeT (8, 4) true primary degree, comparison residue degree and leading pair 888 1248 12 1019
+physical cut 1783 cubic (4, 3) true primary degree, comparison residue degree and leading pair 578 799 1695 28
+physical cut 1783 A4 (0, 2) true primary degree, comparison residue degree and leading pair 280 352 503 299
+physical cut 1783 T4 (0, 2) true primary degree, comparison residue degree and leading pair 280 352 1151 1430
+physical cut 1783 sixth (16, 7) true primary degree, comparison residue degree and leading pair 1627 2318 1350 1119
+source-bound reduced pairs and importing Lean gates 12 12
+all ten original physical cuts and both finite clock sections verified from separate tap grids, including literal four-predecessor sixth sampling

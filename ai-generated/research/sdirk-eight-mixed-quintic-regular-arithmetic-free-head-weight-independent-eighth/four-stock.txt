@@ -1,0 +1,392 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.A4Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.gate 1783 281
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.A4F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.A4H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.A4U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.A4V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.A4Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.T4Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.gate 1783 281
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.T4F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.T4H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.T4U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.T4V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.T4Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.clockAt0Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.gate 1783 42
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.clockAt0F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.clockAt0H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.clockAt0U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.clockAt0V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.clockAt0Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.clockAt1Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.gate 1783 141
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.clockAt1F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.clockAt1H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.clockAt1U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.clockAt1V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.clockAt1Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.cubicChecked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.gate 1783 579
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.cubicF
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.cubicH
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.cubicU
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.cubicV
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.cubicQ =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.dispChecked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.gate 1783 889
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.dispF
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.dispH
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.dispU
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.dispV
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.dispQ =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q0Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.gate 1783 445
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q0F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q0H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q0U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q0V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q0Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q1Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.gate 1783 445
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q1F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q1H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q1U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q1V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q1Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q2Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.gate 1783 302
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q2F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q2H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q2U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q2V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q2Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.sixthChecked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.gate 1783 1628
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.sixthF
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.sixthH
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.sixthU
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.sixthV
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.sixthQ =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.slopeAChecked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.gate 1783 880
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.slopeAF
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.slopeAH
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.slopeAU
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.slopeAV
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.slopeAQ =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.slopeTChecked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.gate 1783 889
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.slopeTF
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.slopeTH
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.slopeTU
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.slopeTV
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.slopeTQ =
+    true
+12 source-bound gate names imported
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.A4Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.gate 1783 281
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.A4F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.A4H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.A4U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.A4V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.A4Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.T4Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.gate 1783 281
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.T4F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.T4H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.T4U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.T4V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.T4Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.clockAt0Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.gate 1783 42
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.clockAt0F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.clockAt0H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.clockAt0U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.clockAt0V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.clockAt0Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.clockAt1Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.gate 1783 141
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.clockAt1F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.clockAt1H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.clockAt1U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.clockAt1V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.clockAt1Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.cubicChecked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.gate 1783 579
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.cubicF
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.cubicH
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.cubicU
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.cubicV
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.cubicQ =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.dispChecked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.gate 1783 889
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.dispF
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.dispH
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.dispU
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.dispV
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.dispQ =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q0Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.gate 1783 445
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q0F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q0H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q0U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q0V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q0Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q1Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.gate 1783 445
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q1F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q1H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q1U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q1V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q1Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q2Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.gate 1783 302
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q2F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q2H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q2U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q2V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q2Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.sixthChecked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.gate 1783 1628
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.sixthF
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.sixthH
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.sixthU
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.sixthV
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.sixthQ =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.slopeAChecked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.gate 1783 880
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.slopeAF
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.slopeAH
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.slopeAU
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.slopeAV
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.slopeAQ =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.slopeTChecked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.gate 1783 889
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.slopeTF
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.slopeTH
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.slopeTU
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.slopeTV
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.slopeTQ =
+    true
+12 source-bound gate names imported
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.A4Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.gate 1783 281
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.A4F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.A4H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.A4U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.A4V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.A4Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.T4Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.gate 1783 281
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.T4F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.T4H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.T4U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.T4V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.T4Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.clockAt0Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.gate 1783 42
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.clockAt0F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.clockAt0H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.clockAt0U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.clockAt0V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.clockAt0Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.clockAt1Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.gate 1783 141
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.clockAt1F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.clockAt1H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.clockAt1U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.clockAt1V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.clockAt1Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.cubicChecked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.gate 1783 579
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.cubicF
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.cubicH
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.cubicU
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.cubicV
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.cubicQ =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.dispChecked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.gate 1783 889
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.dispF
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.dispH
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.dispU
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.dispV
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.dispQ =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q0Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.gate 1783 445
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q0F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q0H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q0U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q0V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q0Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q1Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.gate 1783 445
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q1F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q1H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q1U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q1V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q1Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q2Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.gate 1783 302
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q2F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q2H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q2U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q2V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q2Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.sixthChecked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.gate 1783 1628
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.sixthF
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.sixthH
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.sixthU
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.sixthV
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.sixthQ =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.slopeAChecked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.gate 1783 880
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.slopeAF
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.slopeAH
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.slopeAU
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.slopeAV
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.slopeAQ =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.slopeTChecked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.gate 1783 889
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.slopeTF
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.slopeTH
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.slopeTU
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.slopeTV
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.slopeTQ =
+    true
+12 source-bound gate names imported
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.A4Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.gate 1783 281
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.A4F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.A4H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.A4U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.A4V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.A4Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.T4Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.gate 1783 281
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.T4F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.T4H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.T4U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.T4V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.T4Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.clockAt0Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.gate 1783 42
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.clockAt0F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.clockAt0H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.clockAt0U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.clockAt0V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.clockAt0Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.clockAt1Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.gate 1783 141
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.clockAt1F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.clockAt1H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.clockAt1U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.clockAt1V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.clockAt1Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.cubicChecked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.gate 1783 579
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.cubicF
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.cubicH
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.cubicU
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.cubicV
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.cubicQ =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.dispChecked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.gate 1783 889
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.dispF
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.dispH
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.dispU
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.dispV
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.dispQ =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q0Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.gate 1783 445
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q0F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q0H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q0U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q0V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q0Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q1Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.gate 1783 445
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q1F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q1H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q1U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q1V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q1Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q2Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.gate 1783 302
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q2F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q2H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q2U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q2V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.q2Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.sixthChecked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.gate 1783 1628
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.sixthF
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.sixthH
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.sixthU
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.sixthV
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.sixthQ =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.slopeAChecked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.gate 1783 880
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.slopeAF
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.slopeAH
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.slopeAU
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.slopeAV
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.slopeAQ =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.slopeTChecked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.gate 1783 889
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.slopeTF
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.slopeTH
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.slopeTU
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.slopeTV
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticFreeHead.slopeTQ =
+    true
+12 source-bound gate names imported

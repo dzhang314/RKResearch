@@ -1,0 +1,18 @@
+dirk14-m5-nonzero-pool-high-head-degenerate-early-clean-exclusion 8
+dirk14-m5-nonzero-pool-high-head-degenerate-four-five-exclusion 8
+dirk14-m5-nonzero-pool-high-head-degenerate-early-reverse-exclusion 8
+Verified 3 direct mathematical endpoint manifests and all entries.
+1237: grouped products (1205, 328, 1143, 1019, 1192, 328, 563, 846); 306 verified nonzero guards.
+1361: grouped products (1192, 841, 293, 475, 381, 841, 1172, 915); 306 verified nonzero guards.
+202751: grouped products (69227, 142202, 90693, 85166, 137399, 142202, 190775, 76097); 306 verified nonzero guards.
+202987: grouped products (195793, 12090, 184274, 16154, 161921, 12090, 34241, 72256); 306 verified nonzero guards.
+Lifted integer synthetic/Horner/Bareiss agrees with modular elimination.
+dirk14-m5-nonzero-pool-high-head-degenerate-early-clean-exclusion 8
+dirk14-m5-nonzero-pool-high-head-degenerate-four-five-exclusion 8
+dirk14-m5-nonzero-pool-high-head-degenerate-early-reverse-exclusion 8
+Verified 3 direct mathematical endpoint manifests and all entries.
+1237: grouped products (1205, 328, 1143, 1019, 1192, 328, 563, 846); 306 verified nonzero guards.
+1361: grouped products (1192, 841, 293, 475, 381, 841, 1172, 915); 306 verified nonzero guards.
+202751: grouped products (69227, 142202, 90693, 85166, 137399, 142202, 190775, 76097); 306 verified nonzero guards.
+202987: grouped products (195793, 12090, 184274, 16154, 161921, 12090, 34241, 72256); 306 verified nonzero guards.
+Lifted integer synthetic/Horner/Bareiss agrees with modular elimination and FLINT.

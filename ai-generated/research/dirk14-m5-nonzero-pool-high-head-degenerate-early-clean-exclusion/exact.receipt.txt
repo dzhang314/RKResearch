@@ -1,0 +1,18 @@
+dirk14-m5-nonzero-pool-high-head-degenerate-early-reverse-exclusion 8
+dirk14-m5-nonzero-pool-high-head-degenerate-four-five-exclusion 8
+dirk14-m5-nonzero-pool-high-head-distinct-entry-exclusion 8
+Verified 3 direct mathematical endpoint manifests and all entries.
+1237: grouped products (1207, 1236, 338, 1226, 307, 734, 880); 390 exact fixed guards.
+1361: grouped products (208, 155, 864, 702, 882, 447, 150); 390 exact fixed guards.
+202751: grouped products (52691, 81752, 58446, 175811, 14960, 29207, 182133); 390 exact fixed guards.
+202987: grouped products (65499, 182695, 174647, 172595, 50050, 90939, 82454); 390 exact fixed guards.
+Integer-cleared synthetic/Horner and Bareiss agree with independent modular polynomial arithmetic.
+dirk14-m5-nonzero-pool-high-head-degenerate-early-reverse-exclusion 8
+dirk14-m5-nonzero-pool-high-head-degenerate-four-five-exclusion 8
+dirk14-m5-nonzero-pool-high-head-distinct-entry-exclusion 8
+Verified 3 direct mathematical endpoint manifests and all entries.
+1237: grouped products (1207, 1236, 338, 1226, 307, 734, 880); 390 exact fixed guards.
+1361: grouped products (208, 155, 864, 702, 882, 447, 150); 390 exact fixed guards.
+202751: grouped products (52691, 81752, 58446, 175811, 14960, 29207, 182133); 390 exact fixed guards.
+202987: grouped products (65499, 182695, 174647, 172595, 50050, 90939, 82454); 390 exact fixed guards.
+Integer-cleared synthetic/Horner and Bareiss agree with independent modular polynomial arithmetic and FLINT.

@@ -1,0 +1,3 @@
+Exact quartic test-space determinant: Res(P,P').
+Exact fourth-root identity after multiplying the fifth gate by lambda.
+Both centered fifth-contact identities passed.

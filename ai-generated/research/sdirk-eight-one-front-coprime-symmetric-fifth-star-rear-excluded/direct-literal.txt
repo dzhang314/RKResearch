@@ -1,0 +1,8 @@
+independent reduced Gauss sum degrees 20297 1992 209 182 97
+independent four Cramer equations, true two-pair quadratic-algebra stage solves and true 5x5 tap determinant 20297 1992 97
+independent reduced Gauss sum degrees 20297 18305 209 182 97
+independent four Cramer equations, true two-pair quadratic-algebra stage solves and true 5x5 tap determinant 20297 18305 97
+independent reduced Gauss sum degrees 20887 8241 209 182 97
+independent four Cramer equations, true two-pair quadratic-algebra stage solves and true 5x5 tap determinant 20887 8241 97
+independent reduced Gauss sum degrees 20887 12646 209 182 97
+independent four Cramer equations, true two-pair quadratic-algebra stage solves and true 5x5 tap determinant 20887 12646 97

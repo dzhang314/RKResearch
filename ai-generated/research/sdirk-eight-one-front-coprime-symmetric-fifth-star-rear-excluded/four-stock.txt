@@ -1,0 +1,328 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.allRootSeparationAt20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.allRootSeparationAt20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.allRootSeparationAt20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.allRootSeparationAt20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.allRootSeparationAt20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.allRootSeparationAt20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.allRootSeparationAt28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.allRootSeparationAt28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.allRootSeparationAt28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.allRootSeparationAt28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.allRootSeparationAt28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.allRootSeparationAt28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v17431At20353FifthSlopes :
+  RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v17431At20353FifthSlopesf
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v17431At20353FifthSlopesh
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v17431At20353FifthSlopesu
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v17431At20353FifthSlopesv
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v17431At20353FifthSlopesa =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v17431At20353TrueSixth :
+  RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v17431At20353TrueSixthf
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v17431At20353TrueSixthh
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v17431At20353TrueSixthu
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v17431At20353TrueSixthv
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v17431At20353TrueSixtha =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v22826At28921FifthSlopes :
+  RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v22826At28921FifthSlopesf
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v22826At28921FifthSlopesh
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v22826At28921FifthSlopesu
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v22826At28921FifthSlopesv
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v22826At28921FifthSlopesa =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v22826At28921TrueSixth :
+  RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v22826At28921TrueSixthf
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v22826At28921TrueSixthh
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v22826At28921TrueSixthu
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v22826At28921TrueSixthv
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v22826At28921TrueSixtha =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v2922At20353FifthSlopes :
+  RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v2922At20353FifthSlopesf
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v2922At20353FifthSlopesh
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v2922At20353FifthSlopesu
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v2922At20353FifthSlopesv
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v2922At20353FifthSlopesa =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v2922At20353TrueSixth :
+  RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v2922At20353TrueSixthf
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v2922At20353TrueSixthh
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v2922At20353TrueSixthu
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v2922At20353TrueSixthv
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v2922At20353TrueSixtha =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v6095At28921FifthSlopes :
+  RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v6095At28921FifthSlopesf
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v6095At28921FifthSlopesh
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v6095At28921FifthSlopesu
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v6095At28921FifthSlopesv
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v6095At28921FifthSlopesa =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v6095At28921TrueSixth :
+  RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v6095At28921TrueSixthf
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v6095At28921TrueSixthh
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v6095At28921TrueSixthu
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v6095At28921TrueSixthv
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v6095At28921TrueSixtha =
+    true
+10 complete width-ten symmetric-fifth arithmetic receipts publicly imported
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.allRootSeparationAt20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.allRootSeparationAt20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.allRootSeparationAt20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.allRootSeparationAt20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.allRootSeparationAt20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.allRootSeparationAt20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.allRootSeparationAt28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.allRootSeparationAt28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.allRootSeparationAt28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.allRootSeparationAt28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.allRootSeparationAt28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.allRootSeparationAt28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v17431At20353FifthSlopes :
+  RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v17431At20353FifthSlopesf
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v17431At20353FifthSlopesh
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v17431At20353FifthSlopesu
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v17431At20353FifthSlopesv
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v17431At20353FifthSlopesa =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v17431At20353TrueSixth :
+  RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v17431At20353TrueSixthf
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v17431At20353TrueSixthh
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v17431At20353TrueSixthu
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v17431At20353TrueSixthv
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v17431At20353TrueSixtha =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v22826At28921FifthSlopes :
+  RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v22826At28921FifthSlopesf
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v22826At28921FifthSlopesh
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v22826At28921FifthSlopesu
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v22826At28921FifthSlopesv
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v22826At28921FifthSlopesa =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v22826At28921TrueSixth :
+  RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v22826At28921TrueSixthf
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v22826At28921TrueSixthh
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v22826At28921TrueSixthu
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v22826At28921TrueSixthv
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v22826At28921TrueSixtha =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v2922At20353FifthSlopes :
+  RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v2922At20353FifthSlopesf
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v2922At20353FifthSlopesh
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v2922At20353FifthSlopesu
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v2922At20353FifthSlopesv
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v2922At20353FifthSlopesa =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v2922At20353TrueSixth :
+  RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v2922At20353TrueSixthf
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v2922At20353TrueSixthh
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v2922At20353TrueSixthu
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v2922At20353TrueSixthv
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v2922At20353TrueSixtha =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v6095At28921FifthSlopes :
+  RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v6095At28921FifthSlopesf
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v6095At28921FifthSlopesh
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v6095At28921FifthSlopesu
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v6095At28921FifthSlopesv
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v6095At28921FifthSlopesa =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v6095At28921TrueSixth :
+  RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v6095At28921TrueSixthf
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v6095At28921TrueSixthh
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v6095At28921TrueSixthu
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v6095At28921TrueSixthv
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v6095At28921TrueSixtha =
+    true
+10 complete width-ten symmetric-fifth arithmetic receipts publicly imported
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.allRootSeparationAt20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.allRootSeparationAt20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.allRootSeparationAt20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.allRootSeparationAt20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.allRootSeparationAt20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.allRootSeparationAt20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.allRootSeparationAt28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.allRootSeparationAt28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.allRootSeparationAt28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.allRootSeparationAt28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.allRootSeparationAt28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.allRootSeparationAt28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v17431At20353FifthSlopes :
+  RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v17431At20353FifthSlopesf
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v17431At20353FifthSlopesh
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v17431At20353FifthSlopesu
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v17431At20353FifthSlopesv
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v17431At20353FifthSlopesa =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v17431At20353TrueSixth :
+  RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v17431At20353TrueSixthf
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v17431At20353TrueSixthh
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v17431At20353TrueSixthu
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v17431At20353TrueSixthv
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v17431At20353TrueSixtha =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v22826At28921FifthSlopes :
+  RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v22826At28921FifthSlopesf
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v22826At28921FifthSlopesh
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v22826At28921FifthSlopesu
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v22826At28921FifthSlopesv
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v22826At28921FifthSlopesa =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v22826At28921TrueSixth :
+  RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v22826At28921TrueSixthf
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v22826At28921TrueSixthh
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v22826At28921TrueSixthu
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v22826At28921TrueSixthv
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v22826At28921TrueSixtha =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v2922At20353FifthSlopes :
+  RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v2922At20353FifthSlopesf
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v2922At20353FifthSlopesh
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v2922At20353FifthSlopesu
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v2922At20353FifthSlopesv
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v2922At20353FifthSlopesa =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v2922At20353TrueSixth :
+  RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v2922At20353TrueSixthf
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v2922At20353TrueSixthh
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v2922At20353TrueSixthu
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v2922At20353TrueSixthv
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v2922At20353TrueSixtha =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v6095At28921FifthSlopes :
+  RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v6095At28921FifthSlopesf
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v6095At28921FifthSlopesh
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v6095At28921FifthSlopesu
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v6095At28921FifthSlopesv
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v6095At28921FifthSlopesa =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v6095At28921TrueSixth :
+  RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v6095At28921TrueSixthf
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v6095At28921TrueSixthh
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v6095At28921TrueSixthu
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v6095At28921TrueSixthv
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v6095At28921TrueSixtha =
+    true
+10 complete width-ten symmetric-fifth arithmetic receipts publicly imported
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.allRootSeparationAt20353 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.allRootSeparationAt20353f
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.allRootSeparationAt20353h
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.allRootSeparationAt20353u
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.allRootSeparationAt20353v
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.allRootSeparationAt20353a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.allRootSeparationAt28921 :
+  RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.allRootSeparationAt28921f
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.allRootSeparationAt28921h
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.allRootSeparationAt28921u
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.allRootSeparationAt28921v
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.allRootSeparationAt28921a =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v17431At20353FifthSlopes :
+  RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v17431At20353FifthSlopesf
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v17431At20353FifthSlopesh
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v17431At20353FifthSlopesu
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v17431At20353FifthSlopesv
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v17431At20353FifthSlopesa =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v17431At20353TrueSixth :
+  RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v17431At20353TrueSixthf
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v17431At20353TrueSixthh
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v17431At20353TrueSixthu
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v17431At20353TrueSixthv
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v17431At20353TrueSixtha =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v22826At28921FifthSlopes :
+  RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v22826At28921FifthSlopesf
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v22826At28921FifthSlopesh
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v22826At28921FifthSlopesu
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v22826At28921FifthSlopesv
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v22826At28921FifthSlopesa =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v22826At28921TrueSixth :
+  RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v22826At28921TrueSixthf
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v22826At28921TrueSixthh
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v22826At28921TrueSixthu
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v22826At28921TrueSixthv
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v22826At28921TrueSixtha =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v2922At20353FifthSlopes :
+  RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v2922At20353FifthSlopesf
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v2922At20353FifthSlopesh
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v2922At20353FifthSlopesu
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v2922At20353FifthSlopesv
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v2922At20353FifthSlopesa =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v2922At20353TrueSixth :
+  RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.gate 20353
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v2922At20353TrueSixthf
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v2922At20353TrueSixthh
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v2922At20353TrueSixthu
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v2922At20353TrueSixthv
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v2922At20353TrueSixtha =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v6095At28921FifthSlopes :
+  RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v6095At28921FifthSlopesf
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v6095At28921FifthSlopesh
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v6095At28921FifthSlopesu
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v6095At28921FifthSlopesv
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v6095At28921FifthSlopesa =
+    true
+RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v6095At28921TrueSixth :
+  RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.gate 28921
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v6095At28921TrueSixthf
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v6095At28921TrueSixthh
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v6095At28921TrueSixthu
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v6095At28921TrueSixthv
+      RKCert.Portable.SDIRK8OneFrontCoprimeSymmetricStarSlice.v6095At28921TrueSixtha =
+    true
+10 complete width-ten symmetric-fifth arithmetic receipts publicly imported

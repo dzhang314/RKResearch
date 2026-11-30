@@ -1,0 +1,26 @@
+coprime generic fifth s/g True 0 (0, 21, 24, 0, 1) (0, 7, 12, 0, 1) [0, 0, 6, 0, 0, 0, 0, 1]
+exact two fifth readings force h(y)=H(y); slopes have no common zero on the symmetric component 7 9 ordinary ranks (2, 2)
+symmetric original curve grades 3 E (0, 4, 4, 0, 0) q (0, 6, 4, 0, 1) (0, 6, 4, 0, 1) delta (0, 6, 0, 0, 1) calib (0, 4, 0, 0, 1) (0, 6, 0, 0, 1) (0, 6, 0, 0, 1) (0, 4, 0, 0, 1)
+symmetric head physical ratio finite 12 [16, 16, 12, 12, 12, 12, 12]
+symmetric rear physical ratio 0 38 36 original univariate necessary primary 297 absolute 594
+genuine final common pole divisor degree 44
+original necessary scalar factored by certified nonunits only at forbidden diagonal, affine pole, or terminal q; regular degree 97
+genuine coordinate hashes for source determinant, regular projection, final pole divisor and complement be43c2dffcaa1403456642defe2cc39c7b0b4bcda61501706a2fe1046d670aa7 50bde6caf29fe0f046e184644111d2c137e0e354a5b64a405cecc7f16041ac6f f9a65fa3e77c93be7d113be3a1914cda541799a8109a2c9c90c06f4e1385ba6d f59d15e0e71970515f41ff87d8fbb476fdc7ba97e00bce0f97f6cb1c50dd945e
+symmetric residue physical scalar 20353 2922 297 distinct 183 good 97 squarefreedup 0 guards {'diag': 1, 'pole': 68, 'qx': 17}
+symmetric fifth actual sixth and missing quadratic 20353 2922 factors 11 physical residual 97 ranks [((2, 5, 0, 0), 97)]
+symmetric residue physical scalar 20353 17431 297 distinct 183 good 97 squarefreedup 0 guards {'diag': 1, 'pole': 68, 'qx': 17}
+symmetric fifth actual sixth and missing quadratic 20353 17431 factors 10 physical residual 97 ranks [((2, 5, 0, 0), 97)]
+symmetric residue physical scalar 28921 6095 297 distinct 183 good 97 squarefreedup 0 guards {'diag': 1, 'pole': 68, 'qx': 17}
+symmetric fifth actual sixth and missing quadratic 28921 6095 factors 17 physical residual 97 ranks [((2, 5, 0, 0), 97)]
+symmetric residue physical scalar 28921 22826 297 distinct 183 good 97 squarefreedup 0 guards {'diag': 1, 'pole': 68, 'qx': 17}
+symmetric fifth actual sixth and missing quadratic 28921 22826 factors 12 physical residual 97 ranks [((2, 5, 0, 0), 97)]
+symmetric fifth bounded scalar/chronology arithmetic receipt allRootSeparationAt20353 76a9b6d674db5e1600f656f3315c655e6605af339f8fbe8f1b00cb4873f706c0
+symmetric fifth bounded scalar/chronology arithmetic receipt allRootSeparationAt28921 38a738c76a33bd2d69554a3b4682b156e52cf16cbbec4b2f5cdd6f3fda348f9a
+symmetric fifth bounded scalar/chronology arithmetic receipt v17431At20353FifthSlopes 7f95ffdd1e1b86d94867c1bd94aa7ec9a163bb6f478f26d00e4f0fdd50e2c87d
+symmetric fifth bounded scalar/chronology arithmetic receipt v17431At20353TrueSixth 625db69f137e2a17d9c4d6c351f0cb20e7a819f3e6364b8e082f632f168cab51
+symmetric fifth bounded scalar/chronology arithmetic receipt v22826At28921FifthSlopes 73d46fb7c6844e8a0cb41eee073250912dce1a13c33febc7fc0ecb9260367c3c
+symmetric fifth bounded scalar/chronology arithmetic receipt v22826At28921TrueSixth f9c923a9c2e9aa7abb462c68b2526de15c3df996a1fdcd0fc3972b8c848c58e4
+symmetric fifth bounded scalar/chronology arithmetic receipt v2922At20353FifthSlopes f4cf7d804921285d7012a21103011f4ae34bf60ab25c526e7f2a085f30bab469
+symmetric fifth bounded scalar/chronology arithmetic receipt v2922At20353TrueSixth d12f4550466253a6628cf093ab1418067415cd09e0ab4ace3dddd3e7e7dfb502
+symmetric fifth bounded scalar/chronology arithmetic receipt v6095At28921FifthSlopes 2a61185e3efc4627b00a8b586af6fcb9de0a47c20920751ba1bbd0abab0717a5
+symmetric fifth bounded scalar/chronology arithmetic receipt v6095At28921TrueSixth 8e3326fd42f12d11cd148d531803c81a78f4c20a968a57dca2c8064e0eb133f4

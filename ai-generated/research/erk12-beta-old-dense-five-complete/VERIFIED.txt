@@ -1,0 +1,1 @@
+Exact one-label identities: early copies, mixed cubic defect, Lobatto failure 1/90, and both positive terminal tests.

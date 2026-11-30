@@ -1,0 +1,38 @@
+dirk14-m4-two-two-active-grid-distinct-traces-exclusion 8
+dirk14-m4-two-two-offgrid-no-head-exclusion 9
+dirk14-m4-rank-three-two-core-low-head-residual 1
+Verified 3 frozen direct packet manifests and all entries.
+README.md: OK
+PINNED.tsv: OK
+verify_inputs.py: OK
+replay.py: OK
+replay.sh: OK
+NoHeadExtra.lean: OK
+inputs.receipt.txt: OK
+exact.receipt.txt: OK
+lean.receipt.txt: OK
+dirk14-width-nineteen-full-eleven-dispatch 8
+dirk14-m4-rank-three-two-core-low-head-residual 1
+dirk14-m4-rank-three-two-core-high-head-exclusion 5
+dirk14-m4-two-core-chronology 5
+dirk14-m4-one-one-invisible-late-head-exclusion 8
+dirk14-m4-one-one-early-heads-tail-kernel 8
+Verified 6 frozen direct packet manifests and all entries.
+1237: 30 zero-diagonal determinants, 720 pivots and 720 quintic Sylvesters (615, 153, 380); 7230 determinant cross-checks.
+1361: 30 zero-diagonal determinants, 720 pivots and 720 quintic Sylvesters (1320, 388, 527); 7230 determinant cross-checks.
+202751: 30 zero-diagonal determinants, 720 pivots and 720 quintic Sylvesters (124749, 8012, 121176); 7230 determinant cross-checks.
+202987: 30 zero-diagonal determinants, 720 pivots and 720 quintic Sylvesters (33195, 102074, 114550); 7230 determinant cross-checks.
+Finite elimination equals integral Bareiss.
+README.md: OK
+replay.py: OK
+verify_inputs.py: OK
+PINNED.tsv: OK
+LateHeadExclusion.lean: OK
+exact.receipt.txt: OK
+inputs.receipt.txt: OK
+lean.receipt.txt: OK
+1237: 30 unequal centers 263; 720 each (six reads/pivot/homogeneous Sylvester) (793, 153, 1202); 7920 checked determinants.
+1361: 30 unequal centers 141; 720 each (six reads/pivot/homogeneous Sylvester) (242, 388, 1001); 7920 checked determinants.
+202751: 30 unequal centers 119350; 720 each (six reads/pivot/homogeneous Sylvester) (166469, 8012, 180454); 7920 checked determinants.
+202987: 30 unequal centers 103991; 720 each (six reads/pivot/homogeneous Sylvester) (123196, 102074, 8873); 7920 checked determinants.
+Finite elimination and integer Bareiss agree.

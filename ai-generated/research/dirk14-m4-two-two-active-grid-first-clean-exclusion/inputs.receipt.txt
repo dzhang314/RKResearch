@@ -1,0 +1,5 @@
+dirk14-m4-two-two-active-grid-distinct-traces-exclusion 8
+dirk14-m4-two-two-active-literal-origin-exclusion 8
+dirk14-m4-two-two-offgrid-no-head-exclusion 9
+dirk14-m4-two-two-no-head-complete 8
+Verified 4 frozen direct packet manifests and all entries.

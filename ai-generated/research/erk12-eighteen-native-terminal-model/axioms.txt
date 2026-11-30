@@ -1,0 +1,15 @@
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.unitSix_scalar_moments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_unit_clock_marker_model' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_unit_clock_marker_normalized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.live_grade_six_axis_kills_six_of_flat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_sharp_terminal_model' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

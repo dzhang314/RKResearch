@@ -1,0 +1,56 @@
+genuine restricted front fifth True (3, 23, 5, 1)
+genuine restricted front fifth True (3, 23, 5, 1)
+true strengthened front True (0, 138, 27, 0) (0, 30, 11, 1) {'g': 12, 'LaLb': 4}
+arithmetic original source True (0, 6, 11, 3, 0) (0, 9, 14, 5, 0) (3, 9, 23, 7, 1)
+original free-fourth singular diagonal True (0, 21, 0, 0)
+arithmetic original 3-coordinate projection, genuine paid fourth True (11, 628, 623) (0, 0, 183, 52, 0) (0, 0, 119, 42, 0)
+arith original leading s gcd factors True [(1, 12, 'g'), (3, 2, 'g**3 - g**2/2 + g/10 - 1/120'), (4, 1, 'g**4 - g**3/2 + 3*g**2/28 - g/84 + 1/1680')]
+original retained arithmetic field: fourth finite gcd True Q21 21 42 11 2
+original retained arithmetic field: fourth finite gcd True Q4 4 37 11 4
+original retained arithmetic field: fourth finite gcd True I1 3 40 8 1
+original retained arithmetic field: fourth finite gcd True I2 4 41 8 0
+arithmetic original diagonal True (139, 7928, 7900) (0, 0, 2569, 0, 0)
+original retained arithmetic diagonal factors True g 232 (0, 0, 2337, 0, 0)
+original retained arithmetic diagonal factors True Q21 20 (0, 0, 1917, 0, 0)
+original retained arithmetic diagonal factors True Q4 48 (0, 0, 1725, 0, 0)
+original retained arithmetic diagonal factors True I1 6 (0, 0, 1707, 0, 0)
+original retained arithmetic diagonal factors True I2 3 (0, 0, 1695, 0, 0)
+complete original-integral core; literal first-to-fifth and arithmetic gap gcd 30119 4375 True 1695 [((1, 1), 1695)] [((1,), 1695)] [((6, 0), 1695)]
+all finite component norms / number of irreducible components 30119 4375 True 15
+complete original-integral core; literal first-to-fifth and arithmetic gap gcd 30119 25744 True 1695 [((1, 1), 1695)] [((1,), 1695)] [((6, 0), 1695)]
+all finite component norms / number of irreducible components 30119 25744 True 15
+complete original-integral core; literal first-to-fifth and arithmetic gap gcd 30137 8208 True 1695 [((1, 1), 1695)] [((1,), 1695)] [((6, 0), 1695)]
+all finite component norms / number of irreducible components 30137 8208 True 11
+complete original-integral core; literal first-to-fifth and arithmetic gap gcd 30137 21929 True 1695 [((1, 1), 1695)] [((1,), 1695)] [((6, 0), 1695)]
+all finite component norms / number of irreducible components 30137 21929 True 11
+genuine restricted front fifth False (3, 23, 5, 1)
+genuine restricted front fifth False (3, 23, 5, 1)
+true strengthened front False (0, 138, 27, 1) (0, 30, 11, 1) {'g': 12, 'LaLb': 4}
+arithmetic original source False (0, 6, 11, 3, 1) (0, 9, 14, 5, 1) (3, 9, 23, 7, 1)
+original free-fourth singular diagonal False (0, 21, 0, 1)
+arithmetic original 3-coordinate projection, genuine paid fourth False (14, 799, 745) (0, 0, 183, 52, 1) (0, 0, 119, 42, 1)
+arith original leading s gcd factors False [(1, 9, 'g'), (3, 1, 'g**3 + g**2*(-10/7 + 6*sqrt(2)/7) + g*(1 - 7*sqrt(2)/10) - 157/840 + 37*sqrt(2)/280')]
+original retained arithmetic field: fourth finite gcd False Q21 42 42 11 2
+original retained arithmetic field: fourth finite gcd False Q4 8 37 11 4
+original retained arithmetic field: fourth finite gcd False I1 6 40 10 1
+arithmetic original diagonal False (211, 12038, 12008) (0, 0, 2569, 0, 1)
+original retained arithmetic diagonal factors False g 172 (0, 0, 2397, 0, 1)
+original retained arithmetic diagonal factors False Q21 20 (0, 0, 1977, 0, 1)
+original retained arithmetic diagonal factors False Q4 48 (0, 0, 1785, 0, 1)
+original retained arithmetic diagonal factors False I1 3 (0, 0, 1776, 0, 1)
+complete original-integral core; literal first-to-fifth and arithmetic gap gcd 30119 4375 False 1776 [((1, 1), 1776)] [((1,), 1776)] [((6, 0), 1776)]
+all finite component norms / number of irreducible components 30119 4375 False 5
+complete original-integral core; literal first-to-fifth and arithmetic gap gcd 30119 25744 False 1776 [((1, 1), 1776)] [((1,), 1776)] [((6, 0), 1776)]
+all finite component norms / number of irreducible components 30119 25744 False 4
+complete original-integral core; literal first-to-fifth and arithmetic gap gcd 30137 8208 False 1776 [((1, 1), 1776)] [((1,), 1776)] [((6, 0), 1776)]
+all finite component norms / number of irreducible components 30137 8208 False 9
+complete original-integral core; literal first-to-fifth and arithmetic gap gcd 30137 21929 False 1776 [((1, 1), 1776)] [((1,), 1776)] [((6, 0), 1776)]
+all finite component norms / number of irreducible components 30137 21929 False 7
+ordered irreducible component-norm ledger av21929At30137 45b91828298aeed62a03903ec3b4439a442a2ed5d977cdba4375c529bd4f7f5e
+ordered irreducible component-norm ledger av25744At30119 4e5de0b27218c049a61a379696f248d0d6cca9e5c3c970a6e94abc4b9d54f802
+ordered irreducible component-norm ledger av4375At30119 b3c1db1d145bd86a48ca3368361142e6d5230bb325dac8b54539beff9ce0c932
+ordered irreducible component-norm ledger av8208At30137 295658772fff2e90e8927e89d73011c3d4f555d0b865536776c460441efc6d31
+ordered irreducible component-norm ledger sv21929At30137 cef5238bce8e6fc50031bd44e23839b281df360ad9ad648b66d97650c058cef8
+ordered irreducible component-norm ledger sv25744At30119 ee6f27343f749593cb67dc7c12a81039e95408e680f9d34921a9e18f0d82438f
+ordered irreducible component-norm ledger sv4375At30119 52d9a84b82ec57258db040afb0114b1e780031962d60afd36f5514e02b96ba82
+ordered irreducible component-norm ledger sv8208At30137 8147b55b617e2f93dd42e97fd891168d1671ef99436fe104c8fb006e4652f017

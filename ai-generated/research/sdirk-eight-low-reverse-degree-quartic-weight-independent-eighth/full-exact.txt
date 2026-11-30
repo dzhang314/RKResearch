@@ -1,0 +1,19 @@
+adjacent monic determinant constants 1/44100 and 1/2800; interval moments verified
+pure-profile full quartics star 1031 752 316 resultant 929
+star true terminal and fourth bidegrees gamma,y (9, 0, 0) (5, 0, 2)
+true fourth/fifth slope resultant star 1031 752 316 gamma degree 9 in 3 fields; fourth degree 18 all fixed (2,3) Sylvesters units
+pure-profile full quartics arithmetic 1031 752 316 resultant 394
+arithmetic true terminal and fourth bidegrees gamma,y (9, 0, 0) (5, 0, 2)
+true fourth/fifth slope resultant arithmetic 1031 752 316 gamma degree 9 in 5 fields; fourth degree 18 all fixed (2,3) Sylvesters units
+pure-profile full quartics star 1129 203 238 resultant 460
+true fourth/fifth slope resultant star 1129 203 238 gamma degree 9 in 1 fields; fourth degree 18 all fixed (2,3) Sylvesters units
+pure-profile full quartics arithmetic 1129 203 238 resultant 266
+true fourth/fifth slope resultant arithmetic 1129 203 238 gamma degree 9 in 3 fields; fourth degree 18 all fixed (2,3) Sylvesters units
+packed arithmeticCofactor1031 1f5560a6aa8c66aa66c9e429dcf58c1ff030868cebb7e8e9625a350f676dedce
+packed arithmeticCofactor1129 48dc5130fc357b0f8ca9f57cd7b53c36779500bac38d67ee6cc96911a0abbbdc
+packed arithmeticPure1031 8aa9a17da1c1241d7d8577ced2af9c2b63cac1d23c7047168824d995de06a46a
+packed arithmeticPure1129 49f59dd05780eecfce93669b3ff25798673081bfa8bc9456cf7eb179121d01dc
+packed starCofactor1031 65f27a0cb4cacc35828b49ea16842e612d61e4b27bb51ba18e03ef5f6be7369a
+packed starCofactor1129 65e203eda1a8d30db487431b3291ee73b313aa0d65ac5b2b874e91076bf4f224
+packed starPure1031 d2cf81c8bd2294a70d6eef4cca2c669e22e2e8d4b8c2f6d0df9a1f5217f5acca
+packed starPure1129 16bea77c66a845c88baeedc755a8960bb9435a400e8a882b3e32da6b661c2805

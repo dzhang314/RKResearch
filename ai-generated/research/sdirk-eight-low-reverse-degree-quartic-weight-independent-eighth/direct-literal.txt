@@ -1,0 +1,10 @@
+exact integral norm of the fixed pure-profile head/tail quartic resultant star 467203019797999182935861475449466284749060820311831496099389646736608236404736000000000000000000000000
+exact integral norm of the fixed pure-profile head/tail quartic resultant arithmetic 664756298617944930568681625041747012664220798970968712208799494789905384472576000000000000000000000000
+independent six ordinary-site row determinant, no nodal divisions star 1783 79 191 weighted fifth count 36
+independent six ordinary-site row determinant, no nodal divisions star 1783 1704 191 weighted fifth count 36
+independent six ordinary-site row determinant, no nodal divisions arithmetic 1783 79 191 weighted fifth count 36
+independent six ordinary-site row determinant, no nodal divisions arithmetic 1783 1704 191 weighted fifth count 36
+independent six ordinary-site row determinant, no nodal divisions star 65521 181 34073 weighted fifth count 36
+independent six ordinary-site row determinant, no nodal divisions star 65521 65340 34073 weighted fifth count 36
+independent six ordinary-site row determinant, no nodal divisions arithmetic 65521 181 34073 weighted fifth count 36
+independent six ordinary-site row determinant, no nodal divisions arithmetic 65521 65340 34073 weighted fifth count 36

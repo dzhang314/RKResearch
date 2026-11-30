@@ -1,0 +1,131 @@
+{
+  "version": 1,
+  "baseline": "8cfc4415cbb3af8c484b17d876e68c809ab8f0bc",
+  "relativeTo": "ai-generated/research",
+  "lean": {
+    "release": "4.36.0",
+    "commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+  },
+  "projectImportsAlreadyInBaseline": {
+    "ERK12WidthEighteenAllRawCensus": {
+      "source": "ai-generated/research/erk12-eighteen-native-all-raw-census/ERK12WidthEighteenAllRawCensus.lean",
+      "sha256": "634644d0d7e15cd85801c96e165ee155d9245b7b267db043d5215ef806f9f325"
+    },
+    "ERK12WidthEighteenAllRawFold": {
+      "source": "ai-generated/research/erk12-eighteen-native-all-raw-fold/ERK12WidthEighteenAllRawFold.lean",
+      "sha256": "4c53eeedfd5b37a47a1cf3cadd0756ca5c0a7477454a239cf12eedd80c347be6"
+    },
+    "ERK12WidthEighteenAllRawSpillSaturation": {
+      "source": "ai-generated/research/erk12-eighteen-native-all-raw-spill-saturation/ERK12WidthEighteenAllRawSpillSaturation.lean",
+      "sha256": "79b30ded58e5b45de7aa8892de3fc6cd2abb741d463f8a15459f84ea90def247"
+    },
+    "ERK12WidthEighteenAllRawUniquePair": {
+      "source": "ai-generated/research/erk12-eighteen-native-all-raw-unique-pair/ERK12WidthEighteenAllRawUniquePair.lean",
+      "sha256": "e80218a67c7221df602593e41e226dd2848b5d0e5dbb9a56d65640b1ddd397c9"
+    },
+    "ERK12WidthEighteenDistinctNewtonExit": {
+      "source": "ai-generated/research/erk12-eighteen-native-distinct-newton-exit/ERK12WidthEighteenDistinctNewtonExit.lean",
+      "sha256": "caaf0d42021ed8327cc15d74d04057ec467720283783294bc41dcc67164d5bf5"
+    },
+    "ERK12WidthEighteenRawNumericalRank": {
+      "source": "ai-generated/research/erk12-eighteen-native-raw-numerical-rank/ERK12WidthEighteenRawNumericalRank.lean",
+      "sha256": "ebf1a3b6038a96e9d639fcdc2cfb4c0468da905f07956ca0f082464c1dfafa50"
+    },
+    "ERK12WidthEighteenReverseBand": {
+      "source": "ai-generated/research/erk12-eighteen-native-sharp-reverse-band/ERK12WidthEighteenReverseBand.lean",
+      "sha256": "2225c20347ad3fb5d7158ea38a6df8aeb87c4bf6b8f8114f7163fec7d9bfa0a2"
+    },
+    "ERK12WidthEighteenSaturatedRead": {
+      "source": "ai-generated/research/erk12-eighteen-native-saturated-read-split/ERK12WidthEighteenSaturatedRead.lean",
+      "sha256": "fdf4bee956f38a49f8189b8c09cb0789af5745384a4805bfff8a9f562f78d736"
+    },
+    "ERK12WidthEighteenSpillSpread": {
+      "source": "ai-generated/research/erk12-eighteen-native-spill-spread/ERK12WidthEighteenSpillSpread.lean",
+      "sha256": "e8ef030e2a70584b5d6c85b686fcd1db9d8110393b6fe5b7d790ee2165e8f3c2"
+    },
+    "ERKNativeGhostRelativeRank": {
+      "source": "ai-generated/research/erk-native-ghost-relative-rank/ERKNativeGhostRelativeRank.lean",
+      "sha256": "5eda448a83c2439713df4c02f93a35634fa7a0dc4272cbd6091e749864716eda"
+    },
+    "RKCert.ReviewedNative.WeightedClockBand": {
+      "source": "ai-generated/lean/RKCert/ReviewedNative/WeightedClockBand.lean",
+      "sha256": "324fd188d5e1a25d283bb05e7241bc0ab6ddbb60fbbff816c8f768583fab0d81"
+    }
+  },
+  "directExternalImportsOfDelta": [
+    "Mathlib.Tactic.LinearCombination",
+    "Mathlib.Tactic.Ring"
+  ],
+  "orderedSources": [
+    {
+      "module": "ERK12WidthEighteenSaturatedSpillPrimitives",
+      "source": "erk12-eighteen-native-saturated-spill-primitives/ERK12WidthEighteenSaturatedSpillPrimitives.lean",
+      "sha256": "6784f4e7760067d097d91b9c2abcaaef95db2b1fc1fc0b7062ebe9f602894d01",
+      "imports": [
+        "ERK12WidthEighteenAllRawFold",
+        "ERK12WidthEighteenSaturatedRead",
+        "Mathlib.Tactic.LinearCombination",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenSaturatedSpillExit",
+      "source": "erk12-eighteen-native-saturated-spill-exit/ERK12WidthEighteenSaturatedSpillExit.lean",
+      "sha256": "4c67f018fe6cad9889f3df39570681b77dcac56ddae35c23622306e0ac846b43",
+      "imports": [
+        "ERK12WidthEighteenSaturatedSpillPrimitives",
+        "ERK12WidthEighteenDistinctNewtonExit",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenAllRawLateSpill",
+      "source": "erk12-eighteen-native-all-raw-late-spill/ERK12WidthEighteenAllRawLateSpill.lean",
+      "sha256": "6019a046ec563012996010c280474b94218474547da66ed757b0026a7a9911c2",
+      "imports": [
+        "ERK12WidthEighteenAllRawSpillSaturation",
+        "ERK12WidthEighteenSaturatedSpillExit",
+        "ERK12WidthEighteenAllRawUniquePair"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenVisibleQuinticKernel",
+      "source": "erk12-eighteen-native-visible-quintic-kernel/ERK12WidthEighteenVisibleQuinticKernel.lean",
+      "sha256": "5765d01b8762e09356ac7fd10141f793180aac5bda98217467b0fac2d692b5ed",
+      "imports": [
+        "ERK12WidthEighteenSpillSpread",
+        "ERK12WidthEighteenReverseBand",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    {
+      "module": "ERKNativeWeightedMaskRank",
+      "source": "erk-native-weighted-mask-rank/ERKNativeWeightedMaskRank.lean",
+      "sha256": "567f5c84fa08988c3b80fe7da33933e7acdf91792acf507e47d81da456ab4ef6",
+      "imports": [
+        "ERKNativeGhostRelativeRank",
+        "RKCert.ReviewedNative.WeightedClockBand"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenRawRankGeneral",
+      "source": "erk12-eighteen-native-raw-rank-general/ERK12WidthEighteenRawRankGeneral.lean",
+      "sha256": "475092d87b54f053693a0b51308972f833679e4a7450523c0d4916132d1bf8bc",
+      "imports": [
+        "ERKNativeWeightedMaskRank",
+        "ERK12WidthEighteenRawNumericalRank"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenVisibleGhostCount",
+      "source": "erk12-eighteen-native-visible-ghost-count/ERK12WidthEighteenVisibleGhostCount.lean",
+      "sha256": "dc7542005b8d12ee43537252e70f76d4cd1189b49ec036cc6400f92adcb0f33e",
+      "imports": [
+        "ERK12WidthEighteenVisibleQuinticKernel",
+        "ERK12WidthEighteenRawRankGeneral",
+        "ERK12WidthEighteenAllRawCensus"
+      ]
+    }
+  ]
+}

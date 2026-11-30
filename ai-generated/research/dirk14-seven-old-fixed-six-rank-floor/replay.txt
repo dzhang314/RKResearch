@@ -1,0 +1,3 @@
+Clean seventh: exact unary excess cannot vanish at a live D4 feature determinant.
+Nonzero height: cubic required; two original unary excesses have coprime quadratic factors.
+No pure-old grade-seven rank loss in the fixed-six, moving-seventh P4 decoder.

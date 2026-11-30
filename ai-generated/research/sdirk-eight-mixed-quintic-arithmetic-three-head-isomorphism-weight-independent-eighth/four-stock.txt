@@ -1,0 +1,712 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1129globalCrossChecked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 1129 762
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1129globalCrossF
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1129globalCrossH
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1129globalCrossU
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1129globalCrossV
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1129globalCrossQ =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1129globalShapeChecked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 1129 1000
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1129globalShapeF
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1129globalShapeH
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1129globalShapeU
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1129globalShapeV
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1129globalShapeQ =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1783globalCrossChecked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 1783 762
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1783globalCrossF
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1783globalCrossH
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1783globalCrossU
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1783globalCrossV
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1783globalCrossQ =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1783globalShapeChecked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 1783 1000
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1783globalShapeF
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1783globalShapeH
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1783globalShapeU
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1783globalShapeV
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1783globalShapeQ =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual0Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 2711 4
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual0F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual0H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual0U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual0V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual0Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual1Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 2711 4
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual1F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual1H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual1U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual1V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual1Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual2Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 2711 4
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual2F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual2H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual2U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual2V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual2Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock00Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 2711 42
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock00F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock00H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock00U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock00V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock00Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock01Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 2711 41
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock01F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock01H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock01U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock01V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock01Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock10Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 2711 42
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock10F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock10H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock10U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock10V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock10Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock11Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 2711 41
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock11F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock11H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock11U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock11V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock11Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock20Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 2711 42
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock20F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock20H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock20U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock20V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock20Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock21Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 2711 41
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock21F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock21H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock21U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock21V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock21Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual0Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 977 4
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual0F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual0H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual0U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual0V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual0Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual1Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 977 4
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual1F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual1H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual1U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual1V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual1Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual2Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 977 4
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual2F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual2H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual2U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual2V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual2Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock00Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 977 42
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock00F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock00H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock00U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock00V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock00Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock01Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 977 41
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock01F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock01H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock01U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock01V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock01Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock10Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 977 42
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock10F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock10H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock10U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock10V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock10Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock11Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 977 41
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock11F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock11H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock11U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock11V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock11Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock20Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 977 42
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock20F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock20H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock20U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock20V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock20Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock21Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 977 41
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock21F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock21H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock21U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock21V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock21Q =
+    true
+22 source-bound gate names imported
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1129globalCrossChecked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 1129 762
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1129globalCrossF
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1129globalCrossH
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1129globalCrossU
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1129globalCrossV
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1129globalCrossQ =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1129globalShapeChecked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 1129 1000
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1129globalShapeF
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1129globalShapeH
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1129globalShapeU
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1129globalShapeV
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1129globalShapeQ =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1783globalCrossChecked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 1783 762
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1783globalCrossF
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1783globalCrossH
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1783globalCrossU
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1783globalCrossV
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1783globalCrossQ =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1783globalShapeChecked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 1783 1000
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1783globalShapeF
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1783globalShapeH
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1783globalShapeU
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1783globalShapeV
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1783globalShapeQ =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual0Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 2711 4
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual0F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual0H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual0U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual0V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual0Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual1Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 2711 4
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual1F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual1H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual1U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual1V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual1Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual2Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 2711 4
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual2F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual2H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual2U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual2V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual2Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock00Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 2711 42
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock00F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock00H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock00U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock00V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock00Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock01Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 2711 41
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock01F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock01H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock01U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock01V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock01Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock10Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 2711 42
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock10F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock10H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock10U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock10V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock10Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock11Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 2711 41
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock11F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock11H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock11U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock11V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock11Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock20Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 2711 42
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock20F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock20H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock20U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock20V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock20Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock21Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 2711 41
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock21F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock21H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock21U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock21V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock21Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual0Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 977 4
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual0F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual0H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual0U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual0V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual0Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual1Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 977 4
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual1F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual1H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual1U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual1V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual1Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual2Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 977 4
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual2F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual2H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual2U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual2V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual2Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock00Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 977 42
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock00F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock00H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock00U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock00V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock00Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock01Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 977 41
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock01F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock01H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock01U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock01V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock01Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock10Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 977 42
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock10F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock10H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock10U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock10V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock10Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock11Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 977 41
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock11F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock11H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock11U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock11V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock11Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock20Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 977 42
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock20F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock20H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock20U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock20V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock20Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock21Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 977 41
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock21F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock21H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock21U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock21V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock21Q =
+    true
+22 source-bound gate names imported
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1129globalCrossChecked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 1129 762
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1129globalCrossF
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1129globalCrossH
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1129globalCrossU
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1129globalCrossV
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1129globalCrossQ =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1129globalShapeChecked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 1129 1000
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1129globalShapeF
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1129globalShapeH
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1129globalShapeU
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1129globalShapeV
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1129globalShapeQ =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1783globalCrossChecked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 1783 762
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1783globalCrossF
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1783globalCrossH
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1783globalCrossU
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1783globalCrossV
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1783globalCrossQ =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1783globalShapeChecked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 1783 1000
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1783globalShapeF
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1783globalShapeH
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1783globalShapeU
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1783globalShapeV
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1783globalShapeQ =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual0Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 2711 4
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual0F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual0H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual0U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual0V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual0Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual1Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 2711 4
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual1F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual1H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual1U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual1V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual1Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual2Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 2711 4
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual2F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual2H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual2U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual2V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual2Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock00Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 2711 42
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock00F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock00H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock00U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock00V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock00Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock01Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 2711 41
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock01F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock01H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock01U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock01V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock01Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock10Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 2711 42
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock10F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock10H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock10U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock10V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock10Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock11Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 2711 41
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock11F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock11H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock11U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock11V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock11Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock20Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 2711 42
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock20F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock20H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock20U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock20V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock20Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock21Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 2711 41
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock21F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock21H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock21U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock21V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock21Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual0Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 977 4
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual0F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual0H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual0U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual0V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual0Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual1Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 977 4
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual1F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual1H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual1U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual1V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual1Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual2Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 977 4
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual2F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual2H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual2U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual2V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual2Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock00Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 977 42
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock00F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock00H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock00U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock00V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock00Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock01Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 977 41
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock01F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock01H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock01U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock01V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock01Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock10Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 977 42
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock10F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock10H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock10U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock10V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock10Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock11Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 977 41
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock11F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock11H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock11U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock11V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock11Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock20Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 977 42
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock20F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock20H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock20U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock20V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock20Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock21Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 977 41
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock21F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock21H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock21U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock21V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock21Q =
+    true
+22 source-bound gate names imported
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1129globalCrossChecked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 1129 762
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1129globalCrossF
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1129globalCrossH
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1129globalCrossU
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1129globalCrossV
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1129globalCrossQ =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1129globalShapeChecked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 1129 1000
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1129globalShapeF
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1129globalShapeH
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1129globalShapeU
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1129globalShapeV
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1129globalShapeQ =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1783globalCrossChecked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 1783 762
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1783globalCrossF
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1783globalCrossH
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1783globalCrossU
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1783globalCrossV
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1783globalCrossQ =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1783globalShapeChecked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 1783 1000
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1783globalShapeF
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1783globalShapeH
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1783globalShapeU
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1783globalShapeV
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p1783globalShapeQ =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual0Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 2711 4
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual0F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual0H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual0U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual0V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual0Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual1Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 2711 4
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual1F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual1H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual1U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual1V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual1Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual2Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 2711 4
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual2F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual2H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual2U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual2V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711actual2Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock00Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 2711 42
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock00F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock00H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock00U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock00V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock00Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock01Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 2711 41
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock01F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock01H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock01U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock01V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock01Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock10Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 2711 42
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock10F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock10H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock10U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock10V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock10Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock11Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 2711 41
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock11F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock11H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock11U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock11V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock11Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock20Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 2711 42
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock20F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock20H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock20U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock20V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock20Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock21Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 2711 41
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock21F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock21H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock21U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock21V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p2711clock21Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual0Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 977 4
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual0F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual0H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual0U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual0V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual0Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual1Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 977 4
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual1F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual1H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual1U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual1V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual1Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual2Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 977 4
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual2F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual2H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual2U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual2V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977actual2Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock00Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 977 42
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock00F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock00H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock00U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock00V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock00Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock01Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 977 41
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock01F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock01H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock01U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock01V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock01Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock10Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 977 42
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock10F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock10H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock10U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock10V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock10Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock11Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 977 41
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock11F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock11H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock11U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock11V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock11Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock20Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 977 42
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock20F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock20H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock20U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock20V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock20Q =
+    true
+RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock21Checked :
+  RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.gate 977 41
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock21F
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock21H
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock21U
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock21V
+      RKCert.Portable.SDIRK8GenuineMixedQuinticArithmeticThreeHeadIsomorphism.p977clock21Q =
+    true
+22 source-bound gate names imported

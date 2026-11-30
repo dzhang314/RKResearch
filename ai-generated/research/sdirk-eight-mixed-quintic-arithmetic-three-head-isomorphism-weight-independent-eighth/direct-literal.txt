@@ -1,0 +1,17 @@
+reconstructed by literal coordinates: 23 fourths, 25 diagonals at each, 9 paid raw fifth tap samples per pair, multigrades verified
+independent shape/cross interpolation with holdouts: 7 fourths, 12 diagonals, 5 literal fifth-tap samples at each
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+original ordered cubic gamma pad 2 input and output grades (9, 0, 0, 3) (9, 0, 2, 2) (26, 0, 6, 0) (132, 0, 0) norm 264=36+4*12+180; original Sturm [133, 127, 47] 6 negative and 80 positive
+original K and paid fifth-cross grades (9,3), (4,3); ordered resultant degree 39; rational norm irreducible 78; Sturm [58, 58, 20] 0 negative and 38 positive
+global fixed-height grades, paid reduced gcd and primary lead 1783 0 (584, 800) 39 1507
+global fixed-height grades, paid reduced gcd and primary lead 1783 1 (759, 1128) 129 287
+H78 regular place 977 gamma,v,s,singular y,other y 221 871 695 231 937 s grades 3/3, y grades 2/1
+suffix 977 591 all original divided pads units at singular J; other fifth full cubic ratio, coprime mixture 1
+suffix 977 613 all original divided pads units at singular J; other fifth full cubic ratio, coprime mixture 1
+suffix 977 754 all original divided pads units at singular J; other fifth full cubic ratio, coprime mixture 1
+H78 regular place 2711 gamma,v,s,singular y,other y 2504 1739 438 411 2283 s grades 3/3, y grades 2/1
+suffix 2711 1297 all original divided pads units at singular J; other fifth full cubic ratio, coprime mixture 1
+suffix 2711 1713 all original divided pads units at singular J; other fifth full cubic ratio, coprime mixture 1
+suffix 2711 2416 all original divided pads units at singular J; other fifth full cubic ratio, coprime mixture 1
+bound finite Bezout receipts 20
+all 18 finite source pairs and 2 full projected height receipts rebuilt without symbolically reduced planes or slopes

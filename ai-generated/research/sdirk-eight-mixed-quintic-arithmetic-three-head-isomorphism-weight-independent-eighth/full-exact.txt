@@ -1,0 +1,20 @@
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+original ordered cubic gamma pad 2 input and output grades (9, 0, 0, 3) (9, 0, 2, 2) (26, 0, 6, 0) (132, 0, 0) norm 264=36+4*12+180; original Sturm [133, 127, 47] 6 negative and 80 positive
+original K and paid fifth-cross grades (9,3), (4,3); ordered resultant degree 39; rational norm irreducible 78; Sturm [58, 58, 20] 0 negative and 38 positive
+arithmetic linearized shape-pencil entries gamma,z,s [[(7, 1, 5), (6, 1, 5), (5, 1, 5)], [(7, 1, 5), (6, 1, 5), (5, 1, 5)], [(19, 1, 13), (18, 1, 13), (17, 1, 13)]] cross-products [(11, 2, 10), (12, 2, 10), (13, 2, 10)] det (30, 3, 23)
+actual rows 014 with (z,y) and compensated (gamma,s) grades (15, 2, 15, 3) (60, 0, 23, 9) (140, 0, 50) 3 (140, 0, 41)
+actual rows 045 with (z,y) and compensated (gamma,s) grades (17, 2, 17, 6) (64, 0, 34, 18) (176, 0, 80) 4 (176, 0, 68)
+original gamma-adic valuation 12, initial number-field coefficient SHA256 b05f69e811a78fcddc57ae5bc7fd090641fa8f3a956f79ba4f5e6661f8a687e2
+global fixed-height grades, paid reduced gcd and primary lead 1783 0 (584, 800) 39 1507
+global fixed-height grades, paid reduced gcd and primary lead 1783 1 (759, 1128) 129 287
+global fixed-height grades, paid reduced gcd and primary lead 1129 0 (584, 800) 39 50
+global fixed-height grades, paid reduced gcd and primary lead 1129 1 (759, 1128) 129 135
+H78 regular place 977 gamma,v,s,singular y,other y 221 871 695 231 937 s grades 3/3, y grades 2/1
+suffix 977 591 all original divided pads units at singular J; other fifth full cubic ratio, coprime mixture 1
+suffix 977 613 all original divided pads units at singular J; other fifth full cubic ratio, coprime mixture 1
+suffix 977 754 all original divided pads units at singular J; other fifth full cubic ratio, coprime mixture 1
+H78 regular place 2711 gamma,v,s,singular y,other y 2504 1739 438 411 2283 s grades 3/3, y grades 2/1
+suffix 2711 1297 all original divided pads units at singular J; other fifth full cubic ratio, coprime mixture 1
+suffix 2711 1713 all original divided pads units at singular J; other fifth full cubic ratio, coprime mixture 1
+suffix 2711 2416 all original divided pads units at singular J; other fifth full cubic ratio, coprime mixture 1
+bound finite Bezout receipts 22

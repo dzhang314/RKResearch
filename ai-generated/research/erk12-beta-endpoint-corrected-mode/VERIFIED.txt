@@ -1,0 +1,9 @@
+Python 3.12 / exact rationals and outward rational intervals; no pinned Lean slot.
+Replay python3 -B exact_mesh.py.
+Two exact one-variable root solves, live quadratic discriminant and strict receiver equations.
+True prefix V6 ranks 10,11,12; all 185 interior virtual B6 reads and a genuine terminal size-six correction.
+Simple 14-site effective real mesh, ordinary effective masses all nonzero, reference B-square/cross pay.
+Rooted full census 7813, V6 adjoint inputs 37 each for five rows, Beta7 85, ordinary8 200.
+Flat Beta11 912, ordinary flat through12 1653, all 1205 true V10 prefix-null reads.
+Original V6 through V10 prefix ranks 12,15,16,17,18; V11 all-20 rank20.
+Not ordinary9: separated true size-nine residual -0.00037248986729....

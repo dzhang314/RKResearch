@@ -1,0 +1,138 @@
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+original bivariate paid distinct singleton gaps star 2 0 [('2*t + y - 2', 2), ('-r + y', 2)]
+built star 0 0 [(2, 2), (13, 6), (20, 10), (4, 0)]
+res2 (2, 2) (13, 6)
+separate eighth, matched endpoint, complete paid projection star 2 0 34 28 [('2*t + r - 2', 6)]
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four star 2 last 65521 181 34073 full and supported clock fields 28 25 25
+original bivariate paid distinct singleton gaps star 2 1 [('2*t + y - 2', 2), ('-r + y', 2)]
+built star 0 1 [(2, 2), (13, 6), (20, 10), (4, 0)]
+res2 (2, 2) (13, 6)
+separate eighth, matched endpoint, complete paid projection star 2 1 34 28 [('2*t + r - 2', 6)]
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four star 2 ninth 65521 181 34073 full and supported clock fields 28 25 25
+original bivariate paid distinct singleton gaps star 3 0 [('-2*t + y - 2', 2), ('-r + y', 2)]
+built star 1 0 [(2, 2), (13, 6), (20, 10), (4, 0)]
+res2 (2, 2) (13, 6)
+separate eighth, matched endpoint, complete paid projection star 3 0 34 28 [('-2*t + r - 2', 6)]
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four star 3 last 65521 181 34073 full and supported clock fields 28 25 25
+original bivariate paid distinct singleton gaps star 3 1 [('-2*t + y - 2', 2), ('-r + y', 2)]
+built star 1 1 [(2, 2), (13, 6), (20, 10), (4, 0)]
+res2 (2, 2) (13, 6)
+separate eighth, matched endpoint, complete paid projection star 3 1 34 28 [('-2*t + r - 2', 6)]
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four star 3 ninth 65521 181 34073 full and supported clock fields 28 25 25
+original bivariate paid distinct singleton gaps star 4 0 [('-2*t + y - 2', 2), ('2*t + y - 2', 2)]
+built star 2 0 [(6, 2), (35, 6), (49, 10), (9, 0)]
+res2 (6, 2) (35, 6)
+separate eighth, matched endpoint, complete paid projection star 4 0 102 96 [('r + 1', 6)]
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four star 4 last 65521 181 34073 full and supported clock fields 96 85 85
+original bivariate paid distinct singleton gaps star 4 1 [('-2*t + y - 2', 2), ('2*t + y - 2', 2)]
+built star 2 1 [(6, 2), (35, 6), (49, 10), (9, 0)]
+res2 (6, 2) (35, 6)
+separate eighth, matched endpoint, complete paid projection star 4 1 102 96 [('r + 1', 6)]
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four star 4 ninth 65521 181 34073 full and supported clock fields 96 85 85
+original bivariate paid distinct singleton gaps star 5 0 [('-2*t + y - 2', 2), ('2*t + y - 2', 2)]
+built star 3 0 [(6, 2), (21, 4), (35, 8), (9, 0)]
+res2 (6, 2) (21, 4)
+separate eighth, matched endpoint, complete paid projection star 5 0 66 60 [('r + 1', 6)]
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four star 5 last 65521 181 34073 full and supported clock fields 60 60 60
+original bivariate paid distinct singleton gaps star 5 1 [('-2*t + y - 2', 2), ('2*t + y - 2', 2)]
+built star 3 1 [(6, 2), (21, 4), (35, 8), (9, 0)]
+res2 (6, 2) (21, 4)
+separate eighth, matched endpoint, complete paid projection star 5 1 66 60 [('r + 1', 6)]
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four star 5 ninth 65521 181 34073 full and supported clock fields 60 60 60
+separate eighth one-match: original held-out projected heights, inverse Hilbert kernel and direct full rectangular ranks star 65521 181 34073
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four star 2 last 65521 65340 34073 full and supported clock fields 28 25 25
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four star 2 ninth 65521 65340 34073 full and supported clock fields 28 25 25
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four star 3 last 65521 65340 34073 full and supported clock fields 28 25 25
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four star 3 ninth 65521 65340 34073 full and supported clock fields 28 25 25
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four star 4 last 65521 65340 34073 full and supported clock fields 96 85 85
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four star 4 ninth 65521 65340 34073 full and supported clock fields 96 85 85
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four star 5 last 65521 65340 34073 full and supported clock fields 60 60 60
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four star 5 ninth 65521 65340 34073 full and supported clock fields 60 60 60
+separate eighth one-match: original held-out projected heights, inverse Hilbert kernel and direct full rectangular ranks star 65521 65340 34073
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+original bivariate paid distinct singleton gaps arithmetic 2 0 [('-4*t + y - 3', 2), ('-r + y', 2)]
+built arithmetic 0 0 [(2, 2), (13, 6), (20, 10), (4, 0)]
+res2 (2, 2) (13, 6)
+separate eighth, matched endpoint, complete paid projection arithmetic 2 0 36 30 [('-4*t + r - 3', 6)]
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four arithmetic 2 last 65521 181 34073 full and supported clock fields 30 26 26
+original bivariate paid distinct singleton gaps arithmetic 2 1 [('-4*t + y - 3', 2), ('-r + y', 2)]
+built arithmetic 0 1 [(2, 2), (13, 6), (20, 10), (4, 0)]
+res2 (2, 2) (13, 6)
+separate eighth, matched endpoint, complete paid projection arithmetic 2 1 36 30 [('-4*t + r - 3', 6)]
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four arithmetic 2 ninth 65521 181 34073 full and supported clock fields 30 26 26
+original bivariate paid distinct singleton gaps arithmetic 3 0 [('-2*t + y - 2', 2), ('-r + y', 2)]
+built arithmetic 1 0 [(2, 2), (13, 6), (20, 10), (4, 0)]
+res2 (2, 2) (13, 6)
+separate eighth, matched endpoint, complete paid projection arithmetic 3 0 36 30 [('-2*t + r - 2', 6)]
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four arithmetic 3 last 65521 181 34073 full and supported clock fields 30 26 26
+original bivariate paid distinct singleton gaps arithmetic 3 1 [('-2*t + y - 2', 2), ('-r + y', 2)]
+built arithmetic 1 1 [(2, 2), (13, 6), (20, 10), (4, 0)]
+res2 (2, 2) (13, 6)
+separate eighth, matched endpoint, complete paid projection arithmetic 3 1 36 30 [('-2*t + r - 2', 6)]
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four arithmetic 3 ninth 65521 181 34073 full and supported clock fields 30 26 26
+original bivariate paid distinct singleton gaps arithmetic 4 0 [('-2*t + y - 2', 2), ('-4*t + y - 3', 2)]
+built arithmetic 2 0 [(6, 2), (35, 6), (49, 10), (9, 0)]
+res2 (6, 2) (35, 6)
+separate eighth, matched endpoint, complete paid projection arithmetic 4 0 104 98 [('r + 1', 6)]
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four arithmetic 4 last 65521 181 34073 full and supported clock fields 98 86 86
+original bivariate paid distinct singleton gaps arithmetic 4 1 [('-2*t + y - 2', 2), ('-4*t + y - 3', 2)]
+built arithmetic 2 1 [(6, 2), (35, 6), (49, 10), (9, 0)]
+res2 (6, 2) (35, 6)
+separate eighth, matched endpoint, complete paid projection arithmetic 4 1 104 98 [('r + 1', 6)]
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four arithmetic 4 ninth 65521 181 34073 full and supported clock fields 98 86 86
+original bivariate paid distinct singleton gaps arithmetic 5 0 [('-2*t + y - 2', 2), ('-4*t + y - 3', 2)]
+built arithmetic 3 0 [(6, 2), (21, 4), (35, 8), (9, 0)]
+res2 (6, 2) (21, 4)
+separate eighth, matched endpoint, complete paid projection arithmetic 5 0 66 60 [('r + 1', 6)]
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four arithmetic 5 last 65521 181 34073 full and supported clock fields 60 60 60
+original bivariate paid distinct singleton gaps arithmetic 5 1 [('-2*t + y - 2', 2), ('-4*t + y - 3', 2)]
+built arithmetic 3 1 [(6, 2), (21, 4), (35, 8), (9, 0)]
+res2 (6, 2) (21, 4)
+separate eighth, matched endpoint, complete paid projection arithmetic 5 1 66 60 [('r + 1', 6)]
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four arithmetic 5 ninth 65521 181 34073 full and supported clock fields 60 60 60
+separate eighth one-match: original held-out projected heights, inverse Hilbert kernel and direct full rectangular ranks arithmetic 65521 181 34073
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four arithmetic 2 last 65521 65340 34073 full and supported clock fields 30 26 26
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four arithmetic 2 ninth 65521 65340 34073 full and supported clock fields 30 26 26
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four arithmetic 3 last 65521 65340 34073 full and supported clock fields 30 26 26
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four arithmetic 3 ninth 65521 65340 34073 full and supported clock fields 30 26 26
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four arithmetic 4 last 65521 65340 34073 full and supported clock fields 98 86 86
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four arithmetic 4 ninth 65521 65340 34073 full and supported clock fields 98 86 86
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four arithmetic 5 last 65521 65340 34073 full and supported clock fields 60 60 60
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four arithmetic 5 ninth 65521 65340 34073 full and supported clock fields 60 60 60
+separate eighth one-match: original held-out projected heights, inverse Hilbert kernel and direct full rectangular ranks arithmetic 65521 65340 34073
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four star 2 last 65519 4860 16708 full and supported clock fields 28 25 25
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four star 2 ninth 65519 4860 16708 full and supported clock fields 28 25 25
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four star 3 last 65519 4860 16708 full and supported clock fields 28 25 25
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four star 3 ninth 65519 4860 16708 full and supported clock fields 28 25 25
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four star 4 last 65519 4860 16708 full and supported clock fields 96 85 85
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four star 4 ninth 65519 4860 16708 full and supported clock fields 96 85 85
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four star 5 last 65519 4860 16708 full and supported clock fields 60 60 60
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four star 5 ninth 65519 4860 16708 full and supported clock fields 60 60 60
+separate eighth one-match: original held-out projected heights, inverse Hilbert kernel and direct full rectangular ranks star 65519 4860 16708
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four star 2 last 65519 60659 16708 full and supported clock fields 28 25 25
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four star 2 ninth 65519 60659 16708 full and supported clock fields 28 25 25
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four star 3 last 65519 60659 16708 full and supported clock fields 28 25 25
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four star 3 ninth 65519 60659 16708 full and supported clock fields 28 25 25
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four star 4 last 65519 60659 16708 full and supported clock fields 96 85 85
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four star 4 ninth 65519 60659 16708 full and supported clock fields 96 85 85
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four star 5 last 65519 60659 16708 full and supported clock fields 60 60 60
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four star 5 ninth 65519 60659 16708 full and supported clock fields 60 60 60
+separate eighth one-match: original held-out projected heights, inverse Hilbert kernel and direct full rectangular ranks star 65519 60659 16708
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four arithmetic 2 last 65519 4860 16708 full and supported clock fields 30 26 26
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four arithmetic 2 ninth 65519 4860 16708 full and supported clock fields 30 26 26
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four arithmetic 3 last 65519 4860 16708 full and supported clock fields 30 26 26
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four arithmetic 3 ninth 65519 4860 16708 full and supported clock fields 30 26 26
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four arithmetic 4 last 65519 4860 16708 full and supported clock fields 98 86 86
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four arithmetic 4 ninth 65519 4860 16708 full and supported clock fields 98 86 86
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four arithmetic 5 last 65519 4860 16708 full and supported clock fields 60 60 60
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four arithmetic 5 ninth 65519 4860 16708 full and supported clock fields 60 60 60
+separate eighth one-match: original held-out projected heights, inverse Hilbert kernel and direct full rectangular ranks arithmetic 65519 4860 16708
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four arithmetic 2 last 65519 60659 16708 full and supported clock fields 30 26 26
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four arithmetic 2 ninth 65519 60659 16708 full and supported clock fields 30 26 26
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four arithmetic 3 last 65519 60659 16708 full and supported clock fields 30 26 26
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four arithmetic 3 ninth 65519 60659 16708 full and supported clock fields 30 26 26
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four arithmetic 4 last 65519 60659 16708 full and supported clock fields 98 86 86
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four arithmetic 4 ninth 65519 60659 16708 full and supported clock fields 98 86 86
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four arithmetic 5 last 65519 60659 16708 full and supported clock fields 60 60 60
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four arithmetic 5 ninth 65519 60659 16708 full and supported clock fields 60 60 60
+separate eighth one-match: original held-out projected heights, inverse Hilbert kernel and direct full rectangular ranks arithmetic 65519 60659 16708

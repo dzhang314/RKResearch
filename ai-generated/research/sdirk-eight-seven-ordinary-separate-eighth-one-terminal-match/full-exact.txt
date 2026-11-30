@@ -1,0 +1,130 @@
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+original bivariate paid distinct singleton gaps star 2 0 [('2*t + y - 2', 2), ('-r + y', 2)]
+built star 0 0 [(2, 2), (13, 6), (20, 10), (4, 0)]
+res2 (2, 2) (13, 6)
+separate eighth, matched endpoint, complete paid projection star 2 0 34 28 [('2*t + r - 2', 6)]
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four star 2 last 1031 279 316 full and supported clock fields 28 25 25
+original bivariate paid distinct singleton gaps star 2 1 [('2*t + y - 2', 2), ('-r + y', 2)]
+built star 0 1 [(2, 2), (13, 6), (20, 10), (4, 0)]
+res2 (2, 2) (13, 6)
+separate eighth, matched endpoint, complete paid projection star 2 1 34 28 [('2*t + r - 2', 6)]
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four star 2 ninth 1031 279 316 full and supported clock fields 28 25 25
+original bivariate paid distinct singleton gaps star 3 0 [('-2*t + y - 2', 2), ('-r + y', 2)]
+built star 1 0 [(2, 2), (13, 6), (20, 10), (4, 0)]
+res2 (2, 2) (13, 6)
+separate eighth, matched endpoint, complete paid projection star 3 0 34 28 [('-2*t + r - 2', 6)]
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four star 3 last 1031 279 316 full and supported clock fields 28 25 25
+original bivariate paid distinct singleton gaps star 3 1 [('-2*t + y - 2', 2), ('-r + y', 2)]
+built star 1 1 [(2, 2), (13, 6), (20, 10), (4, 0)]
+res2 (2, 2) (13, 6)
+separate eighth, matched endpoint, complete paid projection star 3 1 34 28 [('-2*t + r - 2', 6)]
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four star 3 ninth 1031 279 316 full and supported clock fields 28 25 25
+original bivariate paid distinct singleton gaps star 4 0 [('-2*t + y - 2', 2), ('2*t + y - 2', 2)]
+built star 2 0 [(6, 2), (35, 6), (49, 10), (9, 0)]
+res2 (6, 2) (35, 6)
+separate eighth, matched endpoint, complete paid projection star 4 0 102 96 [('r + 1', 6)]
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four star 4 last 1031 279 316 full and supported clock fields 96 85 85
+original bivariate paid distinct singleton gaps star 4 1 [('-2*t + y - 2', 2), ('2*t + y - 2', 2)]
+built star 2 1 [(6, 2), (35, 6), (49, 10), (9, 0)]
+res2 (6, 2) (35, 6)
+separate eighth, matched endpoint, complete paid projection star 4 1 102 96 [('r + 1', 6)]
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four star 4 ninth 1031 279 316 full and supported clock fields 96 85 85
+original bivariate paid distinct singleton gaps star 5 0 [('-2*t + y - 2', 2), ('2*t + y - 2', 2)]
+built star 3 0 [(6, 2), (21, 4), (35, 8), (9, 0)]
+res2 (6, 2) (21, 4)
+separate eighth, matched endpoint, complete paid projection star 5 0 66 60 [('r + 1', 6)]
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four star 5 last 1031 279 316 full and supported clock fields 60 60 60
+original bivariate paid distinct singleton gaps star 5 1 [('-2*t + y - 2', 2), ('2*t + y - 2', 2)]
+built star 3 1 [(6, 2), (21, 4), (35, 8), (9, 0)]
+res2 (6, 2) (21, 4)
+separate eighth, matched endpoint, complete paid projection star 5 1 66 60 [('r + 1', 6)]
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four star 5 ninth 1031 279 316 full and supported clock fields 60 60 60
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+original bivariate paid distinct singleton gaps arithmetic 2 0 [('-4*t + y - 3', 2), ('-r + y', 2)]
+built arithmetic 0 0 [(2, 2), (13, 6), (20, 10), (4, 0)]
+res2 (2, 2) (13, 6)
+separate eighth, matched endpoint, complete paid projection arithmetic 2 0 36 30 [('-4*t + r - 3', 6)]
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four arithmetic 2 last 1031 279 316 full and supported clock fields 30 26 26
+original bivariate paid distinct singleton gaps arithmetic 2 1 [('-4*t + y - 3', 2), ('-r + y', 2)]
+built arithmetic 0 1 [(2, 2), (13, 6), (20, 10), (4, 0)]
+res2 (2, 2) (13, 6)
+separate eighth, matched endpoint, complete paid projection arithmetic 2 1 36 30 [('-4*t + r - 3', 6)]
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four arithmetic 2 ninth 1031 279 316 full and supported clock fields 30 26 26
+original bivariate paid distinct singleton gaps arithmetic 3 0 [('-2*t + y - 2', 2), ('-r + y', 2)]
+built arithmetic 1 0 [(2, 2), (13, 6), (20, 10), (4, 0)]
+res2 (2, 2) (13, 6)
+separate eighth, matched endpoint, complete paid projection arithmetic 3 0 36 30 [('-2*t + r - 2', 6)]
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four arithmetic 3 last 1031 279 316 full and supported clock fields 30 26 26
+original bivariate paid distinct singleton gaps arithmetic 3 1 [('-2*t + y - 2', 2), ('-r + y', 2)]
+built arithmetic 1 1 [(2, 2), (13, 6), (20, 10), (4, 0)]
+res2 (2, 2) (13, 6)
+separate eighth, matched endpoint, complete paid projection arithmetic 3 1 36 30 [('-2*t + r - 2', 6)]
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four arithmetic 3 ninth 1031 279 316 full and supported clock fields 30 26 26
+original bivariate paid distinct singleton gaps arithmetic 4 0 [('-2*t + y - 2', 2), ('-4*t + y - 3', 2)]
+built arithmetic 2 0 [(6, 2), (35, 6), (49, 10), (9, 0)]
+res2 (6, 2) (35, 6)
+separate eighth, matched endpoint, complete paid projection arithmetic 4 0 104 98 [('r + 1', 6)]
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four arithmetic 4 last 1031 279 316 full and supported clock fields 98 86 86
+original bivariate paid distinct singleton gaps arithmetic 4 1 [('-2*t + y - 2', 2), ('-4*t + y - 3', 2)]
+built arithmetic 2 1 [(6, 2), (35, 6), (49, 10), (9, 0)]
+res2 (6, 2) (35, 6)
+separate eighth, matched endpoint, complete paid projection arithmetic 4 1 104 98 [('r + 1', 6)]
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four arithmetic 4 ninth 1031 279 316 full and supported clock fields 98 86 86
+original bivariate paid distinct singleton gaps arithmetic 5 0 [('-2*t + y - 2', 2), ('-4*t + y - 3', 2)]
+built arithmetic 3 0 [(6, 2), (21, 4), (35, 8), (9, 0)]
+res2 (6, 2) (21, 4)
+separate eighth, matched endpoint, complete paid projection arithmetic 5 0 66 60 [('r + 1', 6)]
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four arithmetic 5 last 1031 279 316 full and supported clock fields 60 60 60
+original bivariate paid distinct singleton gaps arithmetic 5 1 [('-2*t + y - 2', 2), ('-4*t + y - 3', 2)]
+built arithmetic 3 1 [(6, 2), (21, 4), (35, 8), (9, 0)]
+res2 (6, 2) (21, 4)
+separate eighth, matched endpoint, complete paid projection arithmetic 5 1 66 60 [('r + 1', 6)]
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four arithmetic 5 ninth 1031 279 316 full and supported clock fields 60 60 60
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four star 2 last 5023 849 3020 full and supported clock fields 28 25 25
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four star 2 ninth 5023 849 3020 full and supported clock fields 28 25 25
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four star 3 last 5023 849 3020 full and supported clock fields 28 25 25
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four star 3 ninth 5023 849 3020 full and supported clock fields 28 25 25
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four star 4 last 5023 849 3020 full and supported clock fields 96 85 85
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four star 4 ninth 5023 849 3020 full and supported clock fields 96 85 85
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four star 5 last 5023 849 3020 full and supported clock fields 60 60 60
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four star 5 ninth 5023 849 3020 full and supported clock fields 60 60 60
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four arithmetic 2 last 5023 849 3020 full and supported clock fields 30 26 26
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four arithmetic 2 ninth 5023 849 3020 full and supported clock fields 30 26 26
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four arithmetic 3 last 5023 849 3020 full and supported clock fields 30 26 26
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four arithmetic 3 ninth 5023 849 3020 full and supported clock fields 30 26 26
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four arithmetic 4 last 5023 849 3020 full and supported clock fields 98 86 86
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four arithmetic 4 ninth 5023 849 3020 full and supported clock fields 98 86 86
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four arithmetic 5 last 5023 849 3020 full and supported clock fields 60 60 60
+separate eighth; all actual double-kernel/calibrated cardinal matrix ranks four arithmetic 5 ninth 5023 849 3020 full and supported clock fields 60 60 60
+packed arithmeticLast2At1031 ba45a214d7e63a6c8df069b73bb18b2c84eeb02cbaeeeea49d66953df5e56b44
+packed arithmeticLast2At5023 1a338ee6fdb10f60a1a4481eaf677b2f69afb3c335d959e6b0940e7a9cd85af6
+packed arithmeticLast3At1031 5c49c3e4a7a3ce8aeab8984073cc3bd31d8055f6bf67637fd34719455dd27dbe
+packed arithmeticLast3At5023 935fff1b2401bb77deccdc52bbd4aefd434236b543c657139424d7c90d7f1fbb
+packed arithmeticLast4At1031 dbfe0864cc7c50efc2ac0a7fab52673f977ad785090c302e37cc57b484fdf860
+packed arithmeticLast4At5023 3f4d35969b575ede03189f628796b80a7550b241692506ed2d092aa6fc024ad7
+packed arithmeticLast5At1031 5fc936f4a6e22c5a71f2fc9076167dc0cedc1983664baf38a4f96c9f17a252ea
+packed arithmeticLast5At5023 30a950ffe32874958d4cc1f5fdfc7a33f9f7048a25225f88d047a5b2a1a35307
+packed arithmeticNinth2At1031 1fdcbacdfead5816353082e181782c62a4ae6d8f10fe01e6f4e8dad19d6960d6
+packed arithmeticNinth2At5023 c0e5a6734a51d0deaa26ae35371529a669cb28f7143d3ef44f0aa4483453fd57
+packed arithmeticNinth3At1031 d059cc46e4c050729509b34aa37addc6f8ea05c51b547d43af177cca55f4c1d4
+packed arithmeticNinth3At5023 b98f2f2746095ef36f5edda00dae93042e6557a421f3b123d1ac369204b4cf3a
+packed arithmeticNinth4At1031 bf367bd75b84fc7c216fc783239417850e887ff7dd4120c7842452eec95b321d
+packed arithmeticNinth4At5023 422cd01ca27c8449ec2850a6f28f55b138825fa72ad5553523b0e9a3598c61bb
+packed arithmeticNinth5At1031 bd7d80217df0a01e7fa0ca8cc66b2bc0bce20ee69ef88b8140a1bb1db27b232c
+packed arithmeticNinth5At5023 788adef1801747ea2dcffb5b168fbd9e256b61bffb3c5996f565dee6abf562a2
+packed starLast2At1031 61fadb12b079d22ebd3af66be4366b1ae0460165efbfd93cec99a3b713ccfead
+packed starLast2At5023 a2794fa025cea0c5f06cf182a8407d6f911d2302836ebb56e72c328d9e1069fd
+packed starLast3At1031 7a52b730d5009c16a200aff23d32fbf7824666255002b14ddfe18449fef8e721
+packed starLast3At5023 2e3db1b8518e68a574d22b68abfa1af7dfe8ceddf0f76dfc1f2289ebf04b6bcd
+packed starLast4At1031 c61958f027b4a80583636b3840a644bc116f30fd952b7fe94425f8b6add18be7
+packed starLast4At5023 57fd56f7d25ad3df3e7279475388a8543b5b6d0fba54f2598c1b9f84b52ed4a0
+packed starLast5At1031 4a89da80f57de87b2ae44bab5c8a1aeab3102d16b6fadfef5b7028bd9903c0fc
+packed starLast5At5023 a8a184b647e370633bbef80475494dd84c2560cdf415b72d73af08bf7d583b76
+packed starNinth2At1031 f7914de91fcf4acf3ee35d6bd49aab94e4e1b7403c6e157841b707f6ccaee448
+packed starNinth2At5023 da1fc38f086f93a138fe5524c35680feb7918ff4d7f848750e870d23a592d481
+packed starNinth3At1031 7029580abd08196841af6f1d7b64ac3b9e3c7735883eeeb870e1d82faa13157a
+packed starNinth3At5023 8904c0be4eadf6b61200bd9dbc0670dcb71916c21fd25f8fc0c69f34e446c045
+packed starNinth4At1031 d7442260c5b5e3508622ab6201e8c517dd24435c782b8d05ff0f07d7abb67857
+packed starNinth4At5023 d69431e79563b5e1695111102c118fd369e4cd13594840d7795f36fdba9fa559
+packed starNinth5At1031 732c7d86f4b78344c1dee138d756188b927cca5dfa6c47b4d8857a933311069b
+packed starNinth5At5023 d911bf8051669a0f9ea9db815a085ceb695e922af8dbf01afca8efd1e203d38b

@@ -1,0 +1,2 @@
+true shared tap and cubic, u=2r, causal transfer, four literal primitive comparisons
+restored fourth scalar ratio has nonzero second-contact slope

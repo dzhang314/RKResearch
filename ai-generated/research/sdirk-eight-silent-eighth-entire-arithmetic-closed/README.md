@@ -1,6 +1,6 @@
-# All quadratic reverse numerators excluded at the actual silent eighth
+# Quadratic reverse numerators at the actual silent eighth: conditional coverage
 
-There is **no real strict ten-stage order-eight SDIRK tableau** on the arithmetic mixed-quintic, quadratic-reverse, actual silent-eighth chart. The original-field proof covers both shared and coprime profiles. Combined with the earlier cases below, it excludes **all quadratic reverse numerators** when the first stage alone has nonzero quadratic defect, first is ordinarily and reversely silent, the nine later clocks are distinct, and among them only physical eighth is ordinarily silent and is actually reverse-live. The conclusion holds over every characteristic-zero field. The unrestricted real stage interval remains **10–11**. Affine or constant reverse numerators, other silent placements, repeated clocks and other defect/support patterns are not excluded by this argument.
+There is **no real strict ten-stage order-eight SDIRK tableau** on the arithmetic mixed-quintic, quadratic-reverse, actual silent-eighth chart. The original-field proof covers both shared and coprime profiles. The table below gives an exclusion for **all quadratic reverse numerators only conditional on the original terminal-weight premise in its derivative-dependent branches** (see the [erratum](TERMINAL-WEIGHT-ERRATUM.md)) when the first stage alone has nonzero quadratic defect, first is ordinarily and reversely silent, the nine later clocks are distinct, and among them only physical eighth is ordinarily silent and is actually reverse-live. The conclusion holds over every characteristic-zero field. The unrestricted real stage interval remains **10–11**. Affine or constant reverse numerators, other silent placements, repeated clocks and other defect/support patterns are not excluded by this argument.
 
 ## Three original fifth compatibility equations
 
@@ -71,11 +71,11 @@ The [nine-site Padé ledger](../sdirk-eight-silent-one-nine-site-pade/README.md#
 | \(\deg S\) | Shape | Literal star head | Literal arithmetic head |
 |---|---|---|---|
 | 0, 1, 2 | impossible by the paid orthogonality and \(S\ne0\) | [Padé](../sdirk-eight-silent-one-nine-site-pade/README.md) | same |
-| 3 | pure \(L_3\) | [pure cubic](../sdirk-eight-silent-one-eight-reverse-live-quadratic-T-pure-cubic-silent8-closed/README.md) | same |
-| 4 | pure \(L_4\) or mixed \(L_3,L_4\) | [pure fourth](../sdirk-eight-silent-one-eight-reverse-live-quadratic-T-pure-cubic-silent8-closed/README.md), [mixed quartic](../sdirk-eight-silent-one-eight-reverse-live-quadratic-T-mixed-quartic-silent8-closed/README.md) | same |
+| 3 | pure \(L_3\); terminal-derivative step conditional | [pure cubic](../sdirk-eight-silent-one-eight-reverse-live-quadratic-T-pure-cubic-silent8-closed/README.md) | same |
+| 4 | pure \(L_4\) (unaffected scalar argument) or mixed \(L_3,L_4\) (terminal-derivative step conditional) | [pure fourth](../sdirk-eight-silent-one-eight-reverse-live-quadratic-T-pure-cubic-silent8-closed/README.md), [mixed quartic](../sdirk-eight-silent-one-eight-reverse-live-quadratic-T-mixed-quartic-silent8-closed/README.md) | same |
 | 5 | \(\eta=0\) | [affine multiple of \(L_4\)](../sdirk-eight-silent-one-eight-reverse-live-quadratic-T-zero-l3-silent8-closed/README.md) | same |
 | 5 | \(\eta\ne0\) | [entire star](../sdirk-eight-silent-eighth-entire-star-closed/README.md) | this packet |
 
 The two head types exhaust the literal first two ordinary-stage responses from the [original three-head pencil](../sdirk-eight-silent-one-eight-reverse-live-quadratic-T-regular-fifth-slope-closed/README.md). Both signs of \(t\) and every rear embedding are covered. No silent-stage relabeling is used.
 
-The [separate placement corollary](PLACEMENT.md) combines this degree-two theorem with the prior constant and affine ledgers to rule out the **entire physical reverse-live silent-eighth placement** under the same support and chronology. It does not change the unrestricted stage interval.
+The [separate placement corollary](PLACEMENT.md) combines these degree-two cases with the prior constant and affine ledgers; the **entire physical reverse-live silent-eighth exclusion is conditional**, not currently established without the missing original-weight premise under the same support and chronology. It does not change the unrestricted stage interval.

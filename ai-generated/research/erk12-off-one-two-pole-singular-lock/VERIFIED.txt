@@ -1,0 +1,15 @@
+Exact rank-one scalar reduction and surviving nominal y root.
+Literal signed ordinary Vandermonde Gram denominator verified: -1/31052236723200000
+All four non-midpoint zero-constant scales: determinant vanishes only at d=0,e.
+Complete exact resultant factor pattern and degree-75 irreducibility mod373
+Simple finite place (131,25,1); unit coprime deflated second-clock cubics: (107, 92, (0, 1), [[97, 1, 29, 30], [77, 55, 0, 51], [88, 14, 21, 30]])
+Exceptional nonresonant q factor and true-moments e gcd: [-2, 0, 3] [[], ['1']]
+Exceptional nonresonant q factor and true-moments e gcd: [-5, 0, 9] [['1']]
+Exceptional nonresonant q factor and true-moments e gcd: [-4, 0, 7] [['1']]
+Resonance k, q defining poly, both guarded e gcds 1: 0 [-2, 0, 5]
+Resonance k, q defining poly, both guarded e gcds 1: 1 [-3, 0, 7]
+Resonance k, q defining poly, both guarded e gcds 1: 2 [-2, 3]
+Resonance k, q defining poly, both guarded e gcds 1: 2 [2, 3]
+Resonance k, q defining poly, both guarded e gcds 1: 3 [-5, 0, 11]
+Resonance k, q defining poly, both guarded e gcds 1: 4 [-6, 0, 13]
+Resonance k, q defining poly, both guarded e gcds 1: 5 [-7, 0, 15]

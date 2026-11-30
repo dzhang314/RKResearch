@@ -1,0 +1,7 @@
+Q/G degree (5, 5) (9, 7, 3)
+k 1 H degree (6, 3) E0 factor [(45, 1)]
+D resultant deg (30, 20)
+branch E deg 45 common Y degrees 1 0
+k 2 H degree (6, 3) E0 factor [(45, 1)]
+D resultant deg (30, 20)
+branch E deg 45 common Y degrees 1 0

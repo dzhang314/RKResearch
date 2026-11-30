@@ -1,0 +1,6 @@
+Python 3.12 / exact SymPy rational and algebraic quotient arithmetic, FLINT ground type.
+Exact first compatibility, second double factor, two full resultants and guarded quotients pass.
+Only guarded wedge-leading zero: the cubic fibre, with complete first-new kernel evaluation loss.
+The other guarded singular fibre is quadratic, with a live endpoint cross-product.
+All three cubic x embeddings and both remaining y roots satisfy the exact post-endpoint obstruction.
+No new order endpoint and no general stage bound asserted.

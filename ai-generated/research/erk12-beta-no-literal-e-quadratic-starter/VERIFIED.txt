@@ -1,0 +1,11 @@
+Python 3.12; original old rational bank and exact outward rational interval operators as in dependencies.
+Replay: python3 -B quad_mesh.py
+Old original B6 and first-nine V5 decoder checked exactly over Q.
+Real first-new compatibility and next donor: two sign-bracketed, simple univariate roots, live exact systems.
+First 10/11/12 physical V6 ranks: 10/11/12; all 222 rooted virtual B6 reads.
+Fourteen distinct effective scalar sites, all weights live; all seven new real sites simple.
+Rooted census 7813, projected V6 checks 37 per five rows, first Beta through 7: 85; ordinary through 8: 200.
+First Beta flattening through 11: 912; ordinary flattening through 12: 1653.
+Separated first order-nine failure: root with a leaf and a seven-bush; normalized residual 0.00394114 ... 0.00394115.
+Original first-19 V10 rank 19 and all-20 V11 rank 20.
+Syzygies, exact algebraic equality and scope: README.

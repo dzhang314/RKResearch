@@ -1,0 +1,5 @@
+Python 3.12; exact rational original old bank, exact normalized contrasts; no shared pinned Lean.
+Replay: python3 -B rank_lock.py
+Old original B6: all 37 inputs; exact E1/E2 minor = 1/139968.
+Scalar numerator dimensions V10,V11 = 13,14.
+Rooted normalization and chronological contradiction are proved in README; not Lean-formalized.

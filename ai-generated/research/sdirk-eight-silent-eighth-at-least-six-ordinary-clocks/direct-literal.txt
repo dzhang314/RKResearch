@@ -1,0 +1,8 @@
+physical seven-point rule at all four true ordinary nodes, primitive-element norm star A Last -3724852975738323030483657805568
+physical seven-point rule at all four true ordinary nodes, primitive-element norm star A Ninth -107422513496780833672140947456
+physical seven-point rule at all four true ordinary nodes, primitive-element norm star B Last -3724852975738323030483657805568
+physical seven-point rule at all four true ordinary nodes, primitive-element norm star B Ninth -107422513496780833672140947456
+physical seven-point rule at all four true ordinary nodes, primitive-element norm arithmetic A Last -322172258086966803490856711900
+physical seven-point rule at all four true ordinary nodes, primitive-element norm arithmetic A Ninth 433601388060970589108312473600
+physical seven-point rule at all four true ordinary nodes, primitive-element norm arithmetic B Last 140544493003221265061433573376
+physical seven-point rule at all four true ordinary nodes, primitive-element norm arithmetic B Ninth -262650184633482227086512075622400

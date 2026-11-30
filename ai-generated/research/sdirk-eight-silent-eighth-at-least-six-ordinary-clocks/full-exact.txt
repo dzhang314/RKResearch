@@ -1,0 +1,8 @@
+star A Last normalized 420^2-moment determinant [387884, -7700, -875014, -145040, 102228, 248080] absolute field norm -3724852975738323030483657805568
+star A Ninth normalized 420^2-moment determinant [80444, 9688, -172844, 108808, -9632, -232568] absolute field norm -107422513496780833672140947456
+star B Last normalized 420^2-moment determinant [387884, -7700, -875014, 145040, -102228, -248080] absolute field norm -3724852975738323030483657805568
+star B Ninth normalized 420^2-moment determinant [80444, 9688, -172844, -108808, 9632, 232568] absolute field norm -107422513496780833672140947456
+arithmetic A Last normalized 420^2-moment determinant [3993654, -7518714, 1240841, 2836596, -5320994, 849730] absolute field norm -322172258086966803490856711900
+arithmetic A Ninth normalized 420^2-moment determinant [1872990, -1875524, -751254, 983248, -1238944, 171584] absolute field norm 433601388060970589108312473600
+arithmetic B Last normalized 420^2-moment determinant [7421736, -3990224, 298984, 5249664, -2822064, 207760] absolute field norm 140544493003221265061433573376
+arithmetic B Ninth normalized 420^2-moment determinant [9036580, -1348186, -913416, 6144992, -890736, -141554] absolute field norm -262650184633482227086512075622400

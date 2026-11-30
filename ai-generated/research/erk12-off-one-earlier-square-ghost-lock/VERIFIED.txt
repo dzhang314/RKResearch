@@ -1,0 +1,2 @@
+Radau scale irreducible mod31; raw e-field gcd degree16, live determinant removes degree12;
+remaining exact candidate (u-1)^4, NOT discarded by saturation.

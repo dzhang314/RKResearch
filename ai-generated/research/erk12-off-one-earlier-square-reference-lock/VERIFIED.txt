@@ -1,0 +1,3 @@
+Original V5 old/raw augmented ranks 7/9 and 8/9; exact nominal primitive gcds:
+X**2*(X - 1) X**2*(X - 1)**2*(2*X - 1)/2
+Exact Radau scale and half-scale polynomials are coprime.

@@ -1,0 +1,20 @@
+independent universal raw ordinary rank-one Hankel support 20353 star removed physical g power 0 resultant degrees (40, 0, 16) (40, 0, 16) squarefree mask (15, 0, 6)
+all 20 ordered physical ordinary placements via independent Hankel and masked first moment star star 20353 2922
+independent universal raw ordinary rank-one Hankel support 20353 arithmetic removed physical g power 0 resultant degrees (40, 0, 16) (40, 0, 16) squarefree mask (30, 0, 12)
+all 20 ordered physical ordinary placements via independent Hankel and masked first moment star arithmetic 20353 2922
+all 20 ordered physical ordinary placements via independent Hankel and masked first moment arithmetic star 20353 2922
+all 20 ordered physical ordinary placements via independent Hankel and masked first moment arithmetic arithmetic 20353 2922
+all 20 ordered physical ordinary placements via independent Hankel and masked first moment star star 20353 17431
+all 20 ordered physical ordinary placements via independent Hankel and masked first moment star arithmetic 20353 17431
+all 20 ordered physical ordinary placements via independent Hankel and masked first moment arithmetic star 20353 17431
+all 20 ordered physical ordinary placements via independent Hankel and masked first moment arithmetic arithmetic 20353 17431
+independent universal raw ordinary rank-one Hankel support 28921 star removed physical g power 0 resultant degrees (40, 0, 16) (40, 0, 16) squarefree mask (15, 0, 6)
+all 20 ordered physical ordinary placements via independent Hankel and masked first moment star star 28921 6095
+independent universal raw ordinary rank-one Hankel support 28921 arithmetic removed physical g power 0 resultant degrees (40, 0, 16) (40, 0, 16) squarefree mask (30, 0, 12)
+all 20 ordered physical ordinary placements via independent Hankel and masked first moment star arithmetic 28921 6095
+all 20 ordered physical ordinary placements via independent Hankel and masked first moment arithmetic star 28921 6095
+all 20 ordered physical ordinary placements via independent Hankel and masked first moment arithmetic arithmetic 28921 6095
+all 20 ordered physical ordinary placements via independent Hankel and masked first moment star star 28921 22826
+all 20 ordered physical ordinary placements via independent Hankel and masked first moment star arithmetic 28921 22826
+all 20 ordered physical ordinary placements via independent Hankel and masked first moment arithmetic star 28921 22826
+all 20 ordered physical ordinary placements via independent Hankel and masked first moment arithmetic arithmetic 28921 22826

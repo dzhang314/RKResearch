@@ -1,0 +1,2356 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB10V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB10V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB10V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB10V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB10V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB10V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB10V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB10V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB10V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB10V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB10V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB10V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB8V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB8V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB8V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB8V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB8V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB8V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB8V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB8V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB8V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB8V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB8V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB8V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB9V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB9V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB9V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB9V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB9V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB9V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB9V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB9V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB9V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB9V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB9V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB9V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA10V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA10V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA10V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA10V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA10V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA10V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA10V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA10V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA10V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA10V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA10V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA10V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA8V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA8V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA8V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA8V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA8V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA8V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA8V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA8V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA8V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA8V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA8V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA8V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA9V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA9V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA9V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA9V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA9V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA9V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA9V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA9V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA9V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA9V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA9V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA9V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBothOutsideV17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBothOutsideV17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBothOutsideV17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBothOutsideV17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBothOutsideV17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBothOutsideV17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBothOutsideV2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBothOutsideV2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBothOutsideV2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBothOutsideV2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBothOutsideV2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBothOutsideV2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB10V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB10V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB10V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB10V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB10V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB10V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB10V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB10V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB10V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB10V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB10V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB10V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB8V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB8V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB8V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB8V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB8V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB8V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB8V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB8V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB8V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB8V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB8V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB8V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB9V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB9V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB9V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB9V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB9V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB9V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB9V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB9V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB9V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB9V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB9V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB9V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA10V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA10V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA10V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA10V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA10V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA10V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA10V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA10V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA10V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA10V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA10V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA10V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA8V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA8V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA8V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA8V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA8V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA8V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA8V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA8V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA8V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA8V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA8V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA8V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA9V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA9V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA9V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA9V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA9V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA9V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA9V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA9V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA9V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA9V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA9V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA9V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBothOutsideV17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBothOutsideV17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBothOutsideV17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBothOutsideV17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBothOutsideV17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBothOutsideV17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBothOutsideV2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBothOutsideV2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBothOutsideV2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBothOutsideV2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBothOutsideV2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBothOutsideV2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB10V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB10V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB10V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB10V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB10V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB10V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB10V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB10V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB10V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB10V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB10V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB10V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB8V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB8V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB8V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB8V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB8V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB8V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB8V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB8V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB8V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB8V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB8V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB8V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB9V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB9V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB9V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB9V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB9V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB9V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB9V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB9V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB9V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB9V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB9V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB9V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA10V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA10V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA10V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA10V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA10V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA10V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA10V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA10V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA10V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA10V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA10V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA10V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA8V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA8V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA8V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA8V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA8V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA8V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA8V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA8V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA8V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA8V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA8V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA8V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA9V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA9V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA9V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA9V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA9V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA9V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA9V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA9V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA9V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA9V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA9V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA9V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBothOutsideV17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBothOutsideV17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBothOutsideV17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBothOutsideV17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBothOutsideV17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBothOutsideV17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBothOutsideV2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBothOutsideV2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBothOutsideV2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBothOutsideV2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBothOutsideV2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBothOutsideV2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB10V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB10V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB10V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB10V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB10V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB10V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB10V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB10V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB10V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB10V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB10V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB10V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB8V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB8V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB8V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB8V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB8V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB8V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB8V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB8V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB8V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB8V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB8V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB8V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB9V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB9V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB9V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB9V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB9V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB9V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB9V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB9V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB9V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB9V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB9V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB9V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA10V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA10V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA10V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA10V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA10V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA10V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA10V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA10V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA10V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA10V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA10V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA10V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA8V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA8V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA8V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA8V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA8V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA8V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA8V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA8V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA8V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA8V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA8V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA8V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA9V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA9V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA9V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA9V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA9V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA9V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA9V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA9V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA9V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA9V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA9V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA9V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBothOutsideV17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBothOutsideV17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBothOutsideV17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBothOutsideV17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBothOutsideV17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBothOutsideV17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBothOutsideV2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBothOutsideV2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBothOutsideV2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBothOutsideV2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBothOutsideV2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBothOutsideV2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAt10And8 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(-8740, 5480), (-18648, -30240), (-19404, -162288), (69445, 50410), (158067, 151200), (622692, 257544),
+        (1404180, 978840), (1876392, 1360800), (2587788, 1841616)]
+      (-1, -1) 2 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAt10And9 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(-2185, 1370), (-4662, -7560), (-4851, -40572), (351045, 244710), (469098, 340200), (646947, 460404),
+        (6107875, 4428250), (4833738, 3213000), (3283245, 2707740)]
+      (-1, -1) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAt8And10 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(0, -2720), (-14976, 0), (0, -16128), (0, 2315), (-936, 0), (0, -38304), (0, 0), (13824, 0), (0, 0)] (1, 1) 2
+      false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAt8And9 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(-351045, 244710), (469098, -340200), (-646947, 460404), (2185, 1370), (-4662, 7560), (4851, -40572),
+        (-2185, -1370), (-4662, 7560), (-4851, 40572)]
+      (1, 1) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAt9And10 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(0, -85), (-468, 0), (0, -504), (0, 0), (432, 0), (0, 0), (0, 85), (-468, 0), (0, 504)] (1, 1) 1 true =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAt9And8 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(0, 0), (27, 0), (0, 0), (5270, 3730), (4572, 3240), (4032, 2772), (196915, 139235), (82467, 58320),
+        (34524, 24444)]
+      (-1, -1) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAt10And8 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(-2185, 1370), (-4662, -7560), (-4851, -40572), (-2373995, 1450370), (2323818, -1277640), (-2344797, 1070748),
+        (351045, 244710), (469098, 340200), (646947, 460404)]
+      (3, 1) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAt10And9 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(-2185, 1370), (-4662, -7560), (-4851, -40572), (351045, 244710), (469098, 340200), (646947, 460404),
+        (-2373995, 1450370), (2323818, -1277640), (-2344797, 1070748)]
+      (-1, -1) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAt8And10 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(0, -85), (-468, 0), (0, -504), (-3150640, 2227760), (1319472, -933120), (-552384, 391104), (0, 0), (432, 0),
+        (0, 0)]
+      (1, -1) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAt8And9 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(-15885, -71740), (-76314, -287280), (-869211, 45864), (-25035, -78420), (-207354, -126000), (-661941, 349272),
+        (-2375, 15060), (41286, 277200), (791595, -695016)]
+      (1, -1) 2 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAt9And10 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(0, -85), (-468, 0), (0, -504), (0, 0), (432, 0), (0, 0), (-3150640, 2227760), (1319472, -933120),
+        (-552384, 391104)]
+      (1, 1) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAt9And8 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(-15885, -71740), (-76314, -287280), (-869211, 45864), (-2375, 15060), (41286, 277200), (791595, -695016),
+        (-25035, -78420), (-207354, -126000), (-661941, 349272)]
+      (3, 1) 2 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAt10And8 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(-2185, 1370), (-4662, -7560), (-4851, -40572), (217375, -155140), (335538, -226800), (504945, -342216),
+        (16810335, -11883250), (10407978, -7371000), (6465501, -4559940)]
+      (0, 1) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAt10And9 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(-2185, 1370), (-4662, -7560), (-4851, -40572), (16810335, -11883250), (10407978, -7371000), (6465501, -4559940),
+        (706945255, -501535870), (208409418, -145613160), (59293773, -43794828)]
+      (0, 2) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAt8And10 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(-2185, -1370), (-4662, 7560), (-4851, 40572), (217375, 155140), (335538, 226800), (504945, 342216),
+        (16810335, 11883250), (10407978, 7371000), (6465501, 4559940)]
+      (0, -1) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAt8And9 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(54125, 38310), (43086, 30600), (34335, 24444), (-10635, -7510), (11886, 8280), (-13041, -9324),
+        (-5983395, -4230930), (1853646, 1310760), (-574497, -405972)]
+      (0, -2) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAt9And10 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(-2185, -1370), (-4662, 7560), (-4851, 40572), (16810335, 11883250), (10407978, 7371000), (6465501, 4559940),
+        (706945255, 501535870), (208409418, 145613160), (59293773, 43794828)]
+      (0, -2) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAt9And8 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(54125, -38310), (43086, -30600), (34335, -24444), (-10635, 7510), (11886, -8280), (-13041, 9324),
+        (-5983395, 4230930), (1853646, -1310760), (-574497, 405972)]
+      (0, 2) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAt10And8 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(-2185, 1370), (-4662, -7560), (-4851, -40572), (-474973685, 335858130), (150540138, -106437240),
+        (-47668131, 33768252), (16810335, -11883250), (10407978, -7371000), (6465501, -4559940)]
+      (2, -2) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAt10And9 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(-2185, 1370), (-4662, -7560), (-4851, -40572), (16810335, -11883250), (10407978, -7371000), (6465501, -4559940),
+        (-474973685, 335858130), (150540138, -106437240), (-47668131, 33768252)]
+      (0, 2) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAt8And10 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(-2185, -1370), (-4662, 7560), (-4851, 40572), (-474973685, -335858130), (150540138, 106437240),
+        (-47668131, -33768252), (16810335, 11883250), (10407978, 7371000), (6465501, 4559940)]
+      (2, 2) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAt8And9 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(115, 0), (-1332, 0), (-7056, 0), (0, 340), (-1872, 0), (0, 2016), (0, -340), (-1872, 0), (0, -2016)] (1, 1) 1
+      false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAt9And10 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(-2185, -1370), (-4662, 7560), (-4851, 40572), (16810335, 11883250), (10407978, 7371000), (6465501, 4559940),
+        (-474973685, -335858130), (150540138, 106437240), (-47668131, -33768252)]
+      (0, -2) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAt9And8 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(115, 0), (-1332, 0), (-7056, 0), (0, -340), (-1872, 0), (0, -2016), (0, 340), (-1872, 0), (0, 2016)] (1, -1) 1
+      false =
+    true
+56 bounded gcd receipts and 24 original quadratic-field terminal gates publicly imported
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB10V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB10V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB10V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB10V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB10V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB10V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB10V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB10V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB10V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB10V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB10V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB10V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB8V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB8V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB8V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB8V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB8V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB8V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB8V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB8V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB8V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB8V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB8V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB8V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB9V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB9V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB9V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB9V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB9V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB9V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB9V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB9V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB9V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB9V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB9V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB9V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA10V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA10V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA10V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA10V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA10V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA10V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA10V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA10V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA10V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA10V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA10V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA10V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA8V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA8V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA8V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA8V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA8V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA8V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA8V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA8V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA8V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA8V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA8V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA8V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA9V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA9V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA9V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA9V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA9V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA9V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA9V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA9V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA9V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA9V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA9V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA9V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBothOutsideV17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBothOutsideV17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBothOutsideV17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBothOutsideV17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBothOutsideV17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBothOutsideV17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBothOutsideV2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBothOutsideV2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBothOutsideV2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBothOutsideV2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBothOutsideV2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBothOutsideV2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB10V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB10V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB10V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB10V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB10V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB10V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB10V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB10V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB10V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB10V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB10V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB10V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB8V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB8V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB8V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB8V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB8V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB8V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB8V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB8V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB8V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB8V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB8V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB8V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB9V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB9V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB9V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB9V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB9V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB9V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB9V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB9V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB9V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB9V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB9V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB9V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA10V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA10V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA10V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA10V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA10V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA10V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA10V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA10V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA10V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA10V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA10V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA10V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA8V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA8V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA8V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA8V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA8V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA8V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA8V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA8V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA8V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA8V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA8V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA8V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA9V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA9V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA9V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA9V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA9V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA9V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA9V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA9V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA9V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA9V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA9V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA9V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBothOutsideV17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBothOutsideV17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBothOutsideV17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBothOutsideV17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBothOutsideV17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBothOutsideV17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBothOutsideV2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBothOutsideV2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBothOutsideV2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBothOutsideV2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBothOutsideV2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBothOutsideV2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB10V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB10V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB10V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB10V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB10V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB10V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB10V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB10V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB10V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB10V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB10V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB10V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB8V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB8V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB8V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB8V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB8V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB8V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB8V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB8V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB8V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB8V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB8V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB8V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB9V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB9V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB9V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB9V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB9V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB9V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB9V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB9V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB9V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB9V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB9V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB9V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA10V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA10V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA10V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA10V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA10V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA10V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA10V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA10V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA10V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA10V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA10V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA10V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA8V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA8V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA8V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA8V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA8V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA8V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA8V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA8V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA8V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA8V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA8V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA8V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA9V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA9V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA9V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA9V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA9V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA9V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA9V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA9V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA9V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA9V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA9V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA9V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBothOutsideV17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBothOutsideV17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBothOutsideV17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBothOutsideV17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBothOutsideV17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBothOutsideV17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBothOutsideV2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBothOutsideV2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBothOutsideV2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBothOutsideV2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBothOutsideV2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBothOutsideV2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB10V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB10V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB10V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB10V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB10V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB10V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB10V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB10V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB10V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB10V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB10V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB10V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB8V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB8V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB8V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB8V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB8V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB8V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB8V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB8V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB8V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB8V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB8V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB8V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB9V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB9V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB9V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB9V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB9V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB9V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB9V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB9V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB9V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB9V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB9V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB9V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA10V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA10V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA10V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA10V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA10V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA10V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA10V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA10V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA10V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA10V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA10V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA10V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA8V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA8V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA8V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA8V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA8V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA8V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA8V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA8V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA8V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA8V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA8V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA8V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA9V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA9V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA9V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA9V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA9V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA9V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA9V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA9V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA9V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA9V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA9V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA9V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBothOutsideV17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBothOutsideV17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBothOutsideV17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBothOutsideV17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBothOutsideV17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBothOutsideV17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBothOutsideV2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBothOutsideV2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBothOutsideV2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBothOutsideV2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBothOutsideV2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBothOutsideV2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAt10And8 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(-8740, 5480), (-18648, -30240), (-19404, -162288), (69445, 50410), (158067, 151200), (622692, 257544),
+        (1404180, 978840), (1876392, 1360800), (2587788, 1841616)]
+      (-1, -1) 2 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAt10And9 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(-2185, 1370), (-4662, -7560), (-4851, -40572), (351045, 244710), (469098, 340200), (646947, 460404),
+        (6107875, 4428250), (4833738, 3213000), (3283245, 2707740)]
+      (-1, -1) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAt8And10 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(0, -2720), (-14976, 0), (0, -16128), (0, 2315), (-936, 0), (0, -38304), (0, 0), (13824, 0), (0, 0)] (1, 1) 2
+      false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAt8And9 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(-351045, 244710), (469098, -340200), (-646947, 460404), (2185, 1370), (-4662, 7560), (4851, -40572),
+        (-2185, -1370), (-4662, 7560), (-4851, 40572)]
+      (1, 1) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAt9And10 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(0, -85), (-468, 0), (0, -504), (0, 0), (432, 0), (0, 0), (0, 85), (-468, 0), (0, 504)] (1, 1) 1 true =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAt9And8 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(0, 0), (27, 0), (0, 0), (5270, 3730), (4572, 3240), (4032, 2772), (196915, 139235), (82467, 58320),
+        (34524, 24444)]
+      (-1, -1) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAt10And8 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(-2185, 1370), (-4662, -7560), (-4851, -40572), (-2373995, 1450370), (2323818, -1277640), (-2344797, 1070748),
+        (351045, 244710), (469098, 340200), (646947, 460404)]
+      (3, 1) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAt10And9 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(-2185, 1370), (-4662, -7560), (-4851, -40572), (351045, 244710), (469098, 340200), (646947, 460404),
+        (-2373995, 1450370), (2323818, -1277640), (-2344797, 1070748)]
+      (-1, -1) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAt8And10 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(0, -85), (-468, 0), (0, -504), (-3150640, 2227760), (1319472, -933120), (-552384, 391104), (0, 0), (432, 0),
+        (0, 0)]
+      (1, -1) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAt8And9 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(-15885, -71740), (-76314, -287280), (-869211, 45864), (-25035, -78420), (-207354, -126000), (-661941, 349272),
+        (-2375, 15060), (41286, 277200), (791595, -695016)]
+      (1, -1) 2 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAt9And10 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(0, -85), (-468, 0), (0, -504), (0, 0), (432, 0), (0, 0), (-3150640, 2227760), (1319472, -933120),
+        (-552384, 391104)]
+      (1, 1) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAt9And8 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(-15885, -71740), (-76314, -287280), (-869211, 45864), (-2375, 15060), (41286, 277200), (791595, -695016),
+        (-25035, -78420), (-207354, -126000), (-661941, 349272)]
+      (3, 1) 2 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAt10And8 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(-2185, 1370), (-4662, -7560), (-4851, -40572), (217375, -155140), (335538, -226800), (504945, -342216),
+        (16810335, -11883250), (10407978, -7371000), (6465501, -4559940)]
+      (0, 1) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAt10And9 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(-2185, 1370), (-4662, -7560), (-4851, -40572), (16810335, -11883250), (10407978, -7371000), (6465501, -4559940),
+        (706945255, -501535870), (208409418, -145613160), (59293773, -43794828)]
+      (0, 2) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAt8And10 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(-2185, -1370), (-4662, 7560), (-4851, 40572), (217375, 155140), (335538, 226800), (504945, 342216),
+        (16810335, 11883250), (10407978, 7371000), (6465501, 4559940)]
+      (0, -1) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAt8And9 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(54125, 38310), (43086, 30600), (34335, 24444), (-10635, -7510), (11886, 8280), (-13041, -9324),
+        (-5983395, -4230930), (1853646, 1310760), (-574497, -405972)]
+      (0, -2) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAt9And10 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(-2185, -1370), (-4662, 7560), (-4851, 40572), (16810335, 11883250), (10407978, 7371000), (6465501, 4559940),
+        (706945255, 501535870), (208409418, 145613160), (59293773, 43794828)]
+      (0, -2) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAt9And8 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(54125, -38310), (43086, -30600), (34335, -24444), (-10635, 7510), (11886, -8280), (-13041, 9324),
+        (-5983395, 4230930), (1853646, -1310760), (-574497, 405972)]
+      (0, 2) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAt10And8 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(-2185, 1370), (-4662, -7560), (-4851, -40572), (-474973685, 335858130), (150540138, -106437240),
+        (-47668131, 33768252), (16810335, -11883250), (10407978, -7371000), (6465501, -4559940)]
+      (2, -2) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAt10And9 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(-2185, 1370), (-4662, -7560), (-4851, -40572), (16810335, -11883250), (10407978, -7371000), (6465501, -4559940),
+        (-474973685, 335858130), (150540138, -106437240), (-47668131, 33768252)]
+      (0, 2) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAt8And10 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(-2185, -1370), (-4662, 7560), (-4851, 40572), (-474973685, -335858130), (150540138, 106437240),
+        (-47668131, -33768252), (16810335, 11883250), (10407978, 7371000), (6465501, 4559940)]
+      (2, 2) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAt8And9 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(115, 0), (-1332, 0), (-7056, 0), (0, 340), (-1872, 0), (0, 2016), (0, -340), (-1872, 0), (0, -2016)] (1, 1) 1
+      false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAt9And10 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(-2185, -1370), (-4662, 7560), (-4851, 40572), (16810335, 11883250), (10407978, 7371000), (6465501, 4559940),
+        (-474973685, -335858130), (150540138, 106437240), (-47668131, -33768252)]
+      (0, -2) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAt9And8 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(115, 0), (-1332, 0), (-7056, 0), (0, -340), (-1872, 0), (0, -2016), (0, 340), (-1872, 0), (0, 2016)] (1, -1) 1
+      false =
+    true
+56 bounded gcd receipts and 24 original quadratic-field terminal gates publicly imported
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB10V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB10V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB10V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB10V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB10V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB10V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB10V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB10V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB10V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB10V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB10V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB10V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB8V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB8V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB8V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB8V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB8V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB8V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB8V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB8V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB8V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB8V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB8V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB8V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB9V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB9V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB9V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB9V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB9V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB9V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB9V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB9V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB9V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB9V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB9V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB9V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA10V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA10V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA10V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA10V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA10V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA10V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA10V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA10V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA10V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA10V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA10V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA10V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA8V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA8V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA8V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA8V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA8V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA8V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA8V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA8V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA8V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA8V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA8V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA8V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA9V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA9V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA9V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA9V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA9V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA9V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA9V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA9V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA9V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA9V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA9V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA9V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBothOutsideV17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBothOutsideV17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBothOutsideV17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBothOutsideV17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBothOutsideV17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBothOutsideV17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBothOutsideV2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBothOutsideV2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBothOutsideV2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBothOutsideV2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBothOutsideV2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBothOutsideV2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB10V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB10V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB10V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB10V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB10V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB10V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB10V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB10V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB10V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB10V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB10V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB10V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB8V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB8V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB8V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB8V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB8V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB8V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB8V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB8V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB8V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB8V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB8V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB8V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB9V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB9V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB9V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB9V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB9V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB9V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB9V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB9V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB9V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB9V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB9V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB9V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA10V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA10V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA10V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA10V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA10V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA10V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA10V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA10V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA10V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA10V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA10V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA10V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA8V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA8V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA8V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA8V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA8V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA8V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA8V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA8V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA8V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA8V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA8V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA8V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA9V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA9V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA9V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA9V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA9V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA9V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA9V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA9V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA9V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA9V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA9V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA9V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBothOutsideV17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBothOutsideV17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBothOutsideV17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBothOutsideV17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBothOutsideV17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBothOutsideV17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBothOutsideV2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBothOutsideV2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBothOutsideV2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBothOutsideV2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBothOutsideV2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBothOutsideV2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB10V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB10V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB10V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB10V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB10V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB10V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB10V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB10V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB10V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB10V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB10V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB10V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB8V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB8V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB8V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB8V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB8V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB8V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB8V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB8V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB8V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB8V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB8V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB8V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB9V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB9V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB9V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB9V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB9V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB9V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB9V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB9V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB9V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB9V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB9V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB9V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA10V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA10V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA10V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA10V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA10V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA10V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA10V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA10V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA10V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA10V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA10V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA10V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA8V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA8V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA8V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA8V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA8V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA8V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA8V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA8V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA8V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA8V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA8V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA8V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA9V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA9V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA9V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA9V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA9V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA9V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA9V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA9V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA9V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA9V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA9V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA9V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBothOutsideV17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBothOutsideV17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBothOutsideV17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBothOutsideV17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBothOutsideV17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBothOutsideV17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBothOutsideV2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBothOutsideV2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBothOutsideV2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBothOutsideV2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBothOutsideV2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBothOutsideV2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB10V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB10V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB10V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB10V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB10V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB10V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB10V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB10V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB10V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB10V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB10V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB10V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB8V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB8V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB8V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB8V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB8V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB8V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB8V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB8V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB8V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB8V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB8V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB8V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB9V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB9V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB9V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB9V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB9V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB9V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB9V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB9V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB9V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB9V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB9V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB9V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA10V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA10V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA10V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA10V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA10V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA10V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA10V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA10V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA10V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA10V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA10V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA10V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA8V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA8V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA8V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA8V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA8V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA8V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA8V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA8V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA8V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA8V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA8V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA8V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA9V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA9V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA9V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA9V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA9V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA9V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA9V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA9V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA9V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA9V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA9V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA9V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBothOutsideV17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBothOutsideV17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBothOutsideV17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBothOutsideV17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBothOutsideV17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBothOutsideV17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBothOutsideV2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBothOutsideV2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBothOutsideV2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBothOutsideV2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBothOutsideV2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBothOutsideV2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAt10And8 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(-8740, 5480), (-18648, -30240), (-19404, -162288), (69445, 50410), (158067, 151200), (622692, 257544),
+        (1404180, 978840), (1876392, 1360800), (2587788, 1841616)]
+      (-1, -1) 2 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAt10And9 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(-2185, 1370), (-4662, -7560), (-4851, -40572), (351045, 244710), (469098, 340200), (646947, 460404),
+        (6107875, 4428250), (4833738, 3213000), (3283245, 2707740)]
+      (-1, -1) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAt8And10 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(0, -2720), (-14976, 0), (0, -16128), (0, 2315), (-936, 0), (0, -38304), (0, 0), (13824, 0), (0, 0)] (1, 1) 2
+      false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAt8And9 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(-351045, 244710), (469098, -340200), (-646947, 460404), (2185, 1370), (-4662, 7560), (4851, -40572),
+        (-2185, -1370), (-4662, 7560), (-4851, 40572)]
+      (1, 1) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAt9And10 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(0, -85), (-468, 0), (0, -504), (0, 0), (432, 0), (0, 0), (0, 85), (-468, 0), (0, 504)] (1, 1) 1 true =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAt9And8 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(0, 0), (27, 0), (0, 0), (5270, 3730), (4572, 3240), (4032, 2772), (196915, 139235), (82467, 58320),
+        (34524, 24444)]
+      (-1, -1) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAt10And8 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(-2185, 1370), (-4662, -7560), (-4851, -40572), (-2373995, 1450370), (2323818, -1277640), (-2344797, 1070748),
+        (351045, 244710), (469098, 340200), (646947, 460404)]
+      (3, 1) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAt10And9 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(-2185, 1370), (-4662, -7560), (-4851, -40572), (351045, 244710), (469098, 340200), (646947, 460404),
+        (-2373995, 1450370), (2323818, -1277640), (-2344797, 1070748)]
+      (-1, -1) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAt8And10 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(0, -85), (-468, 0), (0, -504), (-3150640, 2227760), (1319472, -933120), (-552384, 391104), (0, 0), (432, 0),
+        (0, 0)]
+      (1, -1) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAt8And9 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(-15885, -71740), (-76314, -287280), (-869211, 45864), (-25035, -78420), (-207354, -126000), (-661941, 349272),
+        (-2375, 15060), (41286, 277200), (791595, -695016)]
+      (1, -1) 2 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAt9And10 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(0, -85), (-468, 0), (0, -504), (0, 0), (432, 0), (0, 0), (-3150640, 2227760), (1319472, -933120),
+        (-552384, 391104)]
+      (1, 1) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAt9And8 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(-15885, -71740), (-76314, -287280), (-869211, 45864), (-2375, 15060), (41286, 277200), (791595, -695016),
+        (-25035, -78420), (-207354, -126000), (-661941, 349272)]
+      (3, 1) 2 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAt10And8 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(-2185, 1370), (-4662, -7560), (-4851, -40572), (217375, -155140), (335538, -226800), (504945, -342216),
+        (16810335, -11883250), (10407978, -7371000), (6465501, -4559940)]
+      (0, 1) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAt10And9 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(-2185, 1370), (-4662, -7560), (-4851, -40572), (16810335, -11883250), (10407978, -7371000), (6465501, -4559940),
+        (706945255, -501535870), (208409418, -145613160), (59293773, -43794828)]
+      (0, 2) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAt8And10 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(-2185, -1370), (-4662, 7560), (-4851, 40572), (217375, 155140), (335538, 226800), (504945, 342216),
+        (16810335, 11883250), (10407978, 7371000), (6465501, 4559940)]
+      (0, -1) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAt8And9 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(54125, 38310), (43086, 30600), (34335, 24444), (-10635, -7510), (11886, 8280), (-13041, -9324),
+        (-5983395, -4230930), (1853646, 1310760), (-574497, -405972)]
+      (0, -2) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAt9And10 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(-2185, -1370), (-4662, 7560), (-4851, 40572), (16810335, 11883250), (10407978, 7371000), (6465501, 4559940),
+        (706945255, 501535870), (208409418, 145613160), (59293773, 43794828)]
+      (0, -2) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAt9And8 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(54125, -38310), (43086, -30600), (34335, -24444), (-10635, 7510), (11886, -8280), (-13041, 9324),
+        (-5983395, 4230930), (1853646, -1310760), (-574497, 405972)]
+      (0, 2) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAt10And8 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(-2185, 1370), (-4662, -7560), (-4851, -40572), (-474973685, 335858130), (150540138, -106437240),
+        (-47668131, 33768252), (16810335, -11883250), (10407978, -7371000), (6465501, -4559940)]
+      (2, -2) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAt10And9 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(-2185, 1370), (-4662, -7560), (-4851, -40572), (16810335, -11883250), (10407978, -7371000), (6465501, -4559940),
+        (-474973685, 335858130), (150540138, -106437240), (-47668131, 33768252)]
+      (0, 2) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAt8And10 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(-2185, -1370), (-4662, 7560), (-4851, 40572), (-474973685, -335858130), (150540138, 106437240),
+        (-47668131, -33768252), (16810335, 11883250), (10407978, 7371000), (6465501, 4559940)]
+      (2, 2) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAt8And9 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(115, 0), (-1332, 0), (-7056, 0), (0, 340), (-1872, 0), (0, 2016), (0, -340), (-1872, 0), (0, -2016)] (1, 1) 1
+      false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAt9And10 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(-2185, -1370), (-4662, 7560), (-4851, 40572), (16810335, 11883250), (10407978, 7371000), (6465501, 4559940),
+        (-474973685, -335858130), (150540138, 106437240), (-47668131, -33768252)]
+      (0, -2) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAt9And8 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(115, 0), (-1332, 0), (-7056, 0), (0, -340), (-1872, 0), (0, -2016), (0, 340), (-1872, 0), (0, 2016)] (1, -1) 1
+      false =
+    true
+56 bounded gcd receipts and 24 original quadratic-field terminal gates publicly imported
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB10V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB10V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB10V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB10V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB10V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB10V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB10V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB10V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB10V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB10V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB10V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB10V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB8V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB8V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB8V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB8V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB8V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB8V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB8V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB8V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB8V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB8V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB8V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB8V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB9V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB9V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB9V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB9V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB9V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB9V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB9V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB9V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB9V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB9V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB9V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAOutsideB9V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA10V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA10V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA10V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA10V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA10V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA10V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA10V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA10V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA10V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA10V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA10V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA10V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA8V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA8V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA8V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA8V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA8V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA8V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA8V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA8V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA8V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA8V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA8V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA8V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA9V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA9V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA9V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA9V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA9V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA9V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA9V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA9V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA9V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA9V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA9V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBOutsideA9V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBothOutsideV17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBothOutsideV17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBothOutsideV17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBothOutsideV17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBothOutsideV17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBothOutsideV17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBothOutsideV2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBothOutsideV2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBothOutsideV2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBothOutsideV2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBothOutsideV2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticBothOutsideV2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB10V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB10V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB10V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB10V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB10V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB10V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB10V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB10V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB10V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB10V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB10V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB10V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB8V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB8V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB8V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB8V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB8V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB8V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB8V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB8V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB8V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB8V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB8V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB8V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB9V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB9V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB9V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB9V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB9V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB9V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB9V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB9V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB9V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB9V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB9V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAOutsideB9V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA10V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA10V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA10V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA10V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA10V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA10V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA10V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA10V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA10V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA10V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA10V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA10V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA8V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA8V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA8V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA8V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA8V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA8V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA8V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA8V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA8V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA8V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA8V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA8V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA9V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA9V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA9V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA9V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA9V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA9V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA9V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA9V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA9V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA9V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA9V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBOutsideA9V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBothOutsideV17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBothOutsideV17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBothOutsideV17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBothOutsideV17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBothOutsideV17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBothOutsideV17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBothOutsideV2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBothOutsideV2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBothOutsideV2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBothOutsideV2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBothOutsideV2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarBothOutsideV2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB10V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB10V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB10V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB10V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB10V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB10V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB10V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB10V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB10V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB10V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB10V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB10V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB8V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB8V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB8V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB8V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB8V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB8V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB8V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB8V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB8V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB8V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB8V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB8V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB9V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB9V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB9V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB9V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB9V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB9V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB9V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB9V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB9V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB9V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB9V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAOutsideB9V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA10V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA10V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA10V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA10V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA10V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA10V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA10V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA10V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA10V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA10V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA10V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA10V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA8V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA8V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA8V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA8V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA8V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA8V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA8V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA8V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA8V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA8V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA8V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA8V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA9V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA9V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA9V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA9V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA9V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA9V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA9V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA9V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA9V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA9V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA9V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBOutsideA9V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBothOutsideV17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBothOutsideV17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBothOutsideV17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBothOutsideV17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBothOutsideV17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBothOutsideV17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBothOutsideV2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBothOutsideV2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBothOutsideV2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBothOutsideV2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBothOutsideV2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticBothOutsideV2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB10V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB10V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB10V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB10V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB10V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB10V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB10V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB10V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB10V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB10V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB10V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB10V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB8V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB8V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB8V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB8V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB8V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB8V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB8V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB8V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB8V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB8V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB8V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB8V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB9V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB9V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB9V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB9V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB9V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB9V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB9V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB9V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB9V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB9V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB9V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAOutsideB9V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA10V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA10V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA10V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA10V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA10V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA10V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA10V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA10V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA10V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA10V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA10V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA10V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA8V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA8V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA8V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA8V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA8V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA8V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA8V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA8V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA8V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA8V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA8V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA8V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA9V17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA9V17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA9V17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA9V17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA9V17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA9V17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA9V2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA9V2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA9V2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA9V2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA9V2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBOutsideA9V2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBothOutsideV17431 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBothOutsideV17431f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBothOutsideV17431h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBothOutsideV17431u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBothOutsideV17431v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBothOutsideV17431a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBothOutsideV2922 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.gate 20353
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBothOutsideV2922f
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBothOutsideV2922h
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBothOutsideV2922u
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBothOutsideV2922v
+      RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarBothOutsideV2922a =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAt10And8 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(-8740, 5480), (-18648, -30240), (-19404, -162288), (69445, 50410), (158067, 151200), (622692, 257544),
+        (1404180, 978840), (1876392, 1360800), (2587788, 1841616)]
+      (-1, -1) 2 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAt10And9 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(-2185, 1370), (-4662, -7560), (-4851, -40572), (351045, 244710), (469098, 340200), (646947, 460404),
+        (6107875, 4428250), (4833738, 3213000), (3283245, 2707740)]
+      (-1, -1) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAt8And10 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(0, -2720), (-14976, 0), (0, -16128), (0, 2315), (-936, 0), (0, -38304), (0, 0), (13824, 0), (0, 0)] (1, 1) 2
+      false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAt8And9 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(-351045, 244710), (469098, -340200), (-646947, 460404), (2185, 1370), (-4662, 7560), (4851, -40572),
+        (-2185, -1370), (-4662, 7560), (-4851, 40572)]
+      (1, 1) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAt9And10 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(0, -85), (-468, 0), (0, -504), (0, 0), (432, 0), (0, 0), (0, 85), (-468, 0), (0, 504)] (1, 1) 1 true =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticArithmeticAt9And8 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(0, 0), (27, 0), (0, 0), (5270, 3730), (4572, 3240), (4032, 2772), (196915, 139235), (82467, 58320),
+        (34524, 24444)]
+      (-1, -1) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAt10And8 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(-2185, 1370), (-4662, -7560), (-4851, -40572), (-2373995, 1450370), (2323818, -1277640), (-2344797, 1070748),
+        (351045, 244710), (469098, 340200), (646947, 460404)]
+      (3, 1) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAt10And9 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(-2185, 1370), (-4662, -7560), (-4851, -40572), (351045, 244710), (469098, 340200), (646947, 460404),
+        (-2373995, 1450370), (2323818, -1277640), (-2344797, 1070748)]
+      (-1, -1) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAt8And10 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(0, -85), (-468, 0), (0, -504), (-3150640, 2227760), (1319472, -933120), (-552384, 391104), (0, 0), (432, 0),
+        (0, 0)]
+      (1, -1) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAt8And9 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(-15885, -71740), (-76314, -287280), (-869211, 45864), (-25035, -78420), (-207354, -126000), (-661941, 349272),
+        (-2375, 15060), (41286, 277200), (791595, -695016)]
+      (1, -1) 2 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAt9And10 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(0, -85), (-468, 0), (0, -504), (0, 0), (432, 0), (0, 0), (-3150640, 2227760), (1319472, -933120),
+        (-552384, 391104)]
+      (1, 1) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.arithmeticStarAt9And8 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(-15885, -71740), (-76314, -287280), (-869211, 45864), (-2375, 15060), (41286, 277200), (791595, -695016),
+        (-25035, -78420), (-207354, -126000), (-661941, 349272)]
+      (3, 1) 2 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAt10And8 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(-2185, 1370), (-4662, -7560), (-4851, -40572), (217375, -155140), (335538, -226800), (504945, -342216),
+        (16810335, -11883250), (10407978, -7371000), (6465501, -4559940)]
+      (0, 1) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAt10And9 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(-2185, 1370), (-4662, -7560), (-4851, -40572), (16810335, -11883250), (10407978, -7371000), (6465501, -4559940),
+        (706945255, -501535870), (208409418, -145613160), (59293773, -43794828)]
+      (0, 2) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAt8And10 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(-2185, -1370), (-4662, 7560), (-4851, 40572), (217375, 155140), (335538, 226800), (504945, 342216),
+        (16810335, 11883250), (10407978, 7371000), (6465501, 4559940)]
+      (0, -1) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAt8And9 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(54125, 38310), (43086, 30600), (34335, 24444), (-10635, -7510), (11886, 8280), (-13041, -9324),
+        (-5983395, -4230930), (1853646, 1310760), (-574497, -405972)]
+      (0, -2) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAt9And10 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(-2185, -1370), (-4662, 7560), (-4851, 40572), (16810335, 11883250), (10407978, 7371000), (6465501, 4559940),
+        (706945255, 501535870), (208409418, 145613160), (59293773, 43794828)]
+      (0, -2) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starArithmeticAt9And8 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(54125, -38310), (43086, -30600), (34335, -24444), (-10635, 7510), (11886, -8280), (-13041, 9324),
+        (-5983395, 4230930), (1853646, -1310760), (-574497, 405972)]
+      (0, 2) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAt10And8 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(-2185, 1370), (-4662, -7560), (-4851, -40572), (-474973685, 335858130), (150540138, -106437240),
+        (-47668131, 33768252), (16810335, -11883250), (10407978, -7371000), (6465501, -4559940)]
+      (2, -2) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAt10And9 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(-2185, 1370), (-4662, -7560), (-4851, -40572), (16810335, -11883250), (10407978, -7371000), (6465501, -4559940),
+        (-474973685, 335858130), (150540138, -106437240), (-47668131, 33768252)]
+      (0, 2) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAt8And10 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(-2185, -1370), (-4662, 7560), (-4851, 40572), (-474973685, -335858130), (150540138, 106437240),
+        (-47668131, -33768252), (16810335, 11883250), (10407978, 7371000), (6465501, 4559940)]
+      (2, 2) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAt8And9 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(115, 0), (-1332, 0), (-7056, 0), (0, 340), (-1872, 0), (0, 2016), (0, -340), (-1872, 0), (0, -2016)] (1, 1) 1
+      false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAt9And10 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(-2185, -1370), (-4662, 7560), (-4851, 40572), (16810335, 11883250), (10407978, 7371000), (6465501, 4559940),
+        (-474973685, -335858130), (150540138, 106437240), (-47668131, -33768252)]
+      (0, -2) 1 false =
+    true
+RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.starStarAt9And8 :
+  RKCert.Portable.SDIRK8UndetectedLastFiveNotBothHeadMatches.tailGate
+      [(115, 0), (-1332, 0), (-7056, 0), (0, -340), (-1872, 0), (0, -2016), (0, 340), (-1872, 0), (0, 2016)] (1, -1) 1
+      false =
+    true
+56 bounded gcd receipts and 24 original quadratic-field terminal gates publicly imported

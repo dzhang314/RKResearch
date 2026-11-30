@@ -1,0 +1,350 @@
+full physical bivariate star mask cubic grades (0, 0, 6, 3, 0, 3) a (0, 0, 6, 0, 0, 3) raw (0, 0, 27, 0, 0, 12) new (0, 0, 15, 0, 0, 6) paid g 0
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+generic nonzero head; true sixth projection after d compensation star (0, 0, 12, 8, 7, 0) [(-1, -1, -1, -1, -1, -1), (0, 0, 4, 0, 1, 0), (0, 0, 4, 0, 3, 0)] F0,F1 [(0, 0, 4, 4, 2, 0), (0, 0, 4, 4, 3, 0)]
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star star 20353 2922 2 6 15 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star star 20353 2922 2 7 15 30
+true single fixed terminal star star 2 8 original free coordinate degree 9 paid guard factors []
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star star 20353 2922 2 8 9 18
+true single fixed terminal star star 2 9 original free coordinate degree 9 paid guard factors []
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star star 20353 2922 2 9 9 18
+true single fixed terminal star star 2 10 original free coordinate degree 6 paid guard factors []
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star star 20353 2922 2 10 6 12
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star star 20353 2922 3 6 15 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star star 20353 2922 3 7 15 30
+true single fixed terminal star star 3 8 original free coordinate degree 9 paid guard factors []
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star star 20353 2922 3 8 9 18
+true single fixed terminal star star 3 9 original free coordinate degree 9 paid guard factors []
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star star 20353 2922 3 9 9 18
+true single fixed terminal star star 3 10 original free coordinate degree 6 paid guard factors []
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star star 20353 2922 3 10 6 12
+full physical bivariate arithmetic mask cubic grades (0, 0, 6, 3, 0, 3) a (0, 0, 6, 0, 0, 3) raw (0, 0, 36, 0, 0, 15) new (0, 0, 30, 0, 0, 12) paid g 0
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 20353 2922 2 6 30 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 20353 2922 2 7 30 30
+true single fixed terminal star arithmetic 2 8 original free coordinate degree 7 paid guard factors [('gamma', 1), ('gamma', 1)]
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 20353 2922 2 8 7 14
+true single fixed terminal star arithmetic 2 9 original free coordinate degree 8 paid guard factors [('k-num', 1)]
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 20353 2922 2 9 8 16
+true single fixed terminal star arithmetic 2 10 original free coordinate degree 6 paid guard factors []
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 20353 2922 2 10 6 12
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 20353 2922 3 6 30 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 20353 2922 3 7 30 30
+true single fixed terminal star arithmetic 3 8 original free coordinate degree 7 paid guard factors [('gamma', 1), ('gamma', 1)]
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 20353 2922 3 8 7 14
+true single fixed terminal star arithmetic 3 9 original free coordinate degree 8 paid guard factors [('k-num', 1)]
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 20353 2922 3 9 8 16
+true single fixed terminal star arithmetic 3 10 original free coordinate degree 6 paid guard factors []
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 20353 2922 3 10 6 12
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+generic nonzero head; true sixth projection after d compensation arithmetic (1, 0, 12, 8, 7, 0) [(1, 0, 4, 0, 0, 0), (1, 0, 4, 0, 2, 0), (1, 0, 4, 0, 3, 0)] F0,F1 [(1, 0, 4, 4, 2, 0), (1, 0, 4, 4, 3, 0)]
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 20353 2922 2 6 15 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 20353 2922 2 7 15 30
+true single fixed terminal arithmetic star 2 8 original free coordinate degree 9 paid guard factors []
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 20353 2922 2 8 9 18
+true single fixed terminal arithmetic star 2 9 original free coordinate degree 9 paid guard factors []
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 20353 2922 2 9 9 18
+true single fixed terminal arithmetic star 2 10 original free coordinate degree 6 paid guard factors []
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 20353 2922 2 10 6 12
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 20353 2922 3 6 15 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 20353 2922 3 7 15 30
+true single fixed terminal arithmetic star 3 8 original free coordinate degree 9 paid guard factors []
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 20353 2922 3 8 9 18
+true single fixed terminal arithmetic star 3 9 original free coordinate degree 9 paid guard factors []
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 20353 2922 3 9 9 18
+true single fixed terminal arithmetic star 3 10 original free coordinate degree 6 paid guard factors []
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 20353 2922 3 10 6 12
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 20353 2922 2 6 30 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 20353 2922 2 7 30 30
+true single fixed terminal arithmetic arithmetic 2 8 original free coordinate degree 7 paid guard factors [('gamma', 1), ('gamma', 1)]
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 20353 2922 2 8 7 14
+true single fixed terminal arithmetic arithmetic 2 9 original free coordinate degree 8 paid guard factors [('k-num', 1)]
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 20353 2922 2 9 8 16
+true single fixed terminal arithmetic arithmetic 2 10 original free coordinate degree 6 paid guard factors []
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 20353 2922 2 10 6 12
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 20353 2922 3 6 30 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 20353 2922 3 7 30 30
+true single fixed terminal arithmetic arithmetic 3 8 original free coordinate degree 7 paid guard factors [('gamma', 1), ('gamma', 1)]
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 20353 2922 3 8 7 14
+true single fixed terminal arithmetic arithmetic 3 9 original free coordinate degree 9 paid guard factors []
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 20353 2922 3 9 9 18
+true single fixed terminal arithmetic arithmetic 3 10 original free coordinate degree 5 paid guard factors [('k-num', 1)]
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 20353 2922 3 10 5 10
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star star 20353 17431 2 6 15 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star star 20353 17431 2 7 15 30
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star star 20353 17431 2 8 9 18
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star star 20353 17431 2 9 9 18
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star star 20353 17431 2 10 6 12
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star star 20353 17431 3 6 15 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star star 20353 17431 3 7 15 30
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star star 20353 17431 3 8 9 18
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star star 20353 17431 3 9 9 18
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star star 20353 17431 3 10 6 12
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 20353 17431 2 6 30 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 20353 17431 2 7 30 30
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 20353 17431 2 8 7 14
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 20353 17431 2 9 8 16
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 20353 17431 2 10 6 12
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 20353 17431 3 6 30 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 20353 17431 3 7 30 30
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 20353 17431 3 8 7 14
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 20353 17431 3 9 8 16
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 20353 17431 3 10 6 12
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 20353 17431 2 6 15 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 20353 17431 2 7 15 30
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 20353 17431 2 8 9 18
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 20353 17431 2 9 9 18
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 20353 17431 2 10 6 12
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 20353 17431 3 6 15 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 20353 17431 3 7 15 30
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 20353 17431 3 8 9 18
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 20353 17431 3 9 9 18
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 20353 17431 3 10 6 12
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 20353 17431 2 6 30 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 20353 17431 2 7 30 30
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 20353 17431 2 8 7 14
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 20353 17431 2 9 8 16
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 20353 17431 2 10 6 12
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 20353 17431 3 6 30 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 20353 17431 3 7 30 30
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 20353 17431 3 8 7 14
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 20353 17431 3 9 9 18
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 20353 17431 3 10 5 10
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star star 28921 6095 2 6 15 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star star 28921 6095 2 7 15 30
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star star 28921 6095 2 8 9 18
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star star 28921 6095 2 9 9 18
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star star 28921 6095 2 10 6 12
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star star 28921 6095 3 6 15 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star star 28921 6095 3 7 15 30
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star star 28921 6095 3 8 9 18
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star star 28921 6095 3 9 9 18
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star star 28921 6095 3 10 6 12
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 28921 6095 2 6 30 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 28921 6095 2 7 30 30
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 28921 6095 2 8 7 14
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 28921 6095 2 9 8 16
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 28921 6095 2 10 6 12
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 28921 6095 3 6 30 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 28921 6095 3 7 30 30
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 28921 6095 3 8 7 14
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 28921 6095 3 9 8 16
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 28921 6095 3 10 6 12
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 28921 6095 2 6 15 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 28921 6095 2 7 15 30
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 28921 6095 2 8 9 18
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 28921 6095 2 9 9 18
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 28921 6095 2 10 6 12
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 28921 6095 3 6 15 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 28921 6095 3 7 15 30
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 28921 6095 3 8 9 18
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 28921 6095 3 9 9 18
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 28921 6095 3 10 6 12
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 28921 6095 2 6 30 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 28921 6095 2 7 30 30
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 28921 6095 2 8 7 14
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 28921 6095 2 9 8 16
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 28921 6095 2 10 6 12
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 28921 6095 3 6 30 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 28921 6095 3 7 30 30
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 28921 6095 3 8 7 14
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 28921 6095 3 9 9 18
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 28921 6095 3 10 5 10
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star star 28921 22826 2 6 15 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star star 28921 22826 2 7 15 30
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star star 28921 22826 2 8 9 18
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star star 28921 22826 2 9 9 18
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star star 28921 22826 2 10 6 12
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star star 28921 22826 3 6 15 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star star 28921 22826 3 7 15 30
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star star 28921 22826 3 8 9 18
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star star 28921 22826 3 9 9 18
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star star 28921 22826 3 10 6 12
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 28921 22826 2 6 30 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 28921 22826 2 7 30 30
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 28921 22826 2 8 7 14
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 28921 22826 2 9 8 16
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 28921 22826 2 10 6 12
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 28921 22826 3 6 30 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 28921 22826 3 7 30 30
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 28921 22826 3 8 7 14
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 28921 22826 3 9 8 16
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 28921 22826 3 10 6 12
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 28921 22826 2 6 15 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 28921 22826 2 7 15 30
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 28921 22826 2 8 9 18
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 28921 22826 2 9 9 18
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 28921 22826 2 10 6 12
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 28921 22826 3 6 15 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 28921 22826 3 7 15 30
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 28921 22826 3 8 9 18
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 28921 22826 3 9 9 18
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 28921 22826 3 10 6 12
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 28921 22826 2 6 30 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 28921 22826 2 7 30 30
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 28921 22826 2 8 7 14
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 28921 22826 2 9 8 16
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 28921 22826 2 10 6 12
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 28921 22826 3 6 30 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 28921 22826 3 7 30 30
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 28921 22826 3 8 7 14
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 28921 22826 3 9 9 18
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 28921 22826 3 10 5 10
+individual terminal cardinal full-support receipt arithmeticArithmeticHead2At10V17431P20353 dfaa60bf24884bca5bed65bfa97969bccfee51242dbadcb8758bf4dd2f37be6e
+individual terminal cardinal full-support receipt arithmeticArithmeticHead2At10V22826P28921 7dee1538ee3b3f23c909261192cdeac97ba1dd139098fda2dad1ef1edb6205b0
+individual terminal cardinal full-support receipt arithmeticArithmeticHead2At10V2922P20353 55ddf73db26387e9b0cb9bd2a2426a830d3336f659ae0419269d4ed708ef8536
+individual terminal cardinal full-support receipt arithmeticArithmeticHead2At10V6095P28921 8483ce86f8735787a31e063a6f4c15091f91cc358f8e1e424189e49fabd449cc
+individual terminal cardinal full-support receipt arithmeticArithmeticHead2At6V17431P20353 4dbc945dc41386cb4c511637f7a65ffa6ea2e1f33ca8874ed36e9077f42562e2
+individual terminal cardinal full-support receipt arithmeticArithmeticHead2At6V22826P28921 246e9337bac6b1d0b3147e058661dfbf3a44374f15ea26d8e914b37de960ba49
+individual terminal cardinal full-support receipt arithmeticArithmeticHead2At6V2922P20353 91c16d6ac072fdaf35a47064ed4ba940234811136a94c8ed4fc35a46a496e3d3
+individual terminal cardinal full-support receipt arithmeticArithmeticHead2At6V6095P28921 d351956a17690944a77c62b13ee5e83d5ab0002f989b01c24d8bd82586782701
+individual terminal cardinal full-support receipt arithmeticArithmeticHead2At7V17431P20353 15e3ed560f27f49283d45e5d0b39bc0d6dd4b9dec7ab2c759391faeb7ecee38b
+individual terminal cardinal full-support receipt arithmeticArithmeticHead2At7V22826P28921 c3164ccdf5abadfccf6eeac0ffae00ce0e3f775a711d9c11ab870d0364e33a20
+individual terminal cardinal full-support receipt arithmeticArithmeticHead2At7V2922P20353 9952a7d296cd6b25416760820743d44705a0bfb5351e7f397acbc3400da80a54
+individual terminal cardinal full-support receipt arithmeticArithmeticHead2At7V6095P28921 c8cdcb8c7b13f9cee99ac3b26257848640494f0f6974fafe8f16e2b5efa4ccaf
+individual terminal cardinal full-support receipt arithmeticArithmeticHead2At8V17431P20353 396012a03a7e24e06e5b2c20f1d8ea24c1d5cf31b2babbc517a0de34cc256d44
+individual terminal cardinal full-support receipt arithmeticArithmeticHead2At8V22826P28921 45373429f2cfaaaaa78ff6932f82e352173c859f2f797608593bd2ef41f9744d
+individual terminal cardinal full-support receipt arithmeticArithmeticHead2At8V2922P20353 18260af18f93b4ce2d98222e570cd6846b4cbe0c306937f1dbfe403a1d0047d3
+individual terminal cardinal full-support receipt arithmeticArithmeticHead2At8V6095P28921 c52efb45c98f6cdedb9b26fbeccf84eda91d8e2aa0949b8ad871655eb9d1a566
+individual terminal cardinal full-support receipt arithmeticArithmeticHead2At9V17431P20353 15991277203725d115c18fb56c182d48c06d93281600fd3228c1acf2b6974d38
+individual terminal cardinal full-support receipt arithmeticArithmeticHead2At9V22826P28921 3e720a91d4683ab967ae07ecae041deae723efd7a2a28944c993dd40116d4e2c
+individual terminal cardinal full-support receipt arithmeticArithmeticHead2At9V2922P20353 0a30be2fdfbf16422e678a6aa800a172852e986aa636d0e8bcc6e9ef1fb88d80
+individual terminal cardinal full-support receipt arithmeticArithmeticHead2At9V6095P28921 ad4b36600b3d07b3964423924764776d2b40859e7ab5d6213b3ec30ac32881bd
+individual terminal cardinal full-support receipt arithmeticArithmeticHead3At10V17431P20353 4ae3423f9287983fcf7e2122cb0ca28e698adf03284644079aa4463959bf5260
+individual terminal cardinal full-support receipt arithmeticArithmeticHead3At10V22826P28921 67f25731ac117906ac3bf02149e3fda2db6506d016c014c6379c42a1d61670c4
+individual terminal cardinal full-support receipt arithmeticArithmeticHead3At10V2922P20353 de0fbf968c8823c72e1aba427752c6375a72113291a1820e82c708c2cfe1ba39
+individual terminal cardinal full-support receipt arithmeticArithmeticHead3At10V6095P28921 4ec854b12e9c3a065d57c3dec8cfe7b293b0f1679bac5c4ef60bdb3852e35c24
+individual terminal cardinal full-support receipt arithmeticArithmeticHead3At6V17431P20353 1a76f7d71389be058ce157358a049e02614321875e7178b1e3bd0f626a6dbb8e
+individual terminal cardinal full-support receipt arithmeticArithmeticHead3At6V22826P28921 cec6719df4e5579fb97db697ebefa7cf7c607e3ea1ff6ca6779740470bf47fd5
+individual terminal cardinal full-support receipt arithmeticArithmeticHead3At6V2922P20353 4f539788288cdb0668fb8c70ff5528c07a404d4397c35223b449b934d4fb7506
+individual terminal cardinal full-support receipt arithmeticArithmeticHead3At6V6095P28921 b2f3ad4c11230b8f15c30fac34263ff08ea8244d08120e7ccfe374284d880d56
+individual terminal cardinal full-support receipt arithmeticArithmeticHead3At7V17431P20353 d3cd4f64136aeedce8f4ef3aa6dadec2271a466bf67fa214bc21b87478b37012
+individual terminal cardinal full-support receipt arithmeticArithmeticHead3At7V22826P28921 ffd91815235c590179a0d887a0e79277cf15bc74d24f8750a4972bcd8903bcd0
+individual terminal cardinal full-support receipt arithmeticArithmeticHead3At7V2922P20353 283dc87d8ef3c1af5600b6f49cd6c871b8264150d9eecc32cced2f92058d89ee
+individual terminal cardinal full-support receipt arithmeticArithmeticHead3At7V6095P28921 73d8fde5ee0c1ef7eadb45fee4e59754908eccb17ced9d809f35f077c184cae3
+individual terminal cardinal full-support receipt arithmeticArithmeticHead3At8V17431P20353 7144e1404274bf911905db7ca057715a0a92998ff639d386074ee820ea95e65c
+individual terminal cardinal full-support receipt arithmeticArithmeticHead3At8V22826P28921 f4cbbc2f214c970a4458aaba54a32165429f4542adc9b51eddd86b2c8a641a75
+individual terminal cardinal full-support receipt arithmeticArithmeticHead3At8V2922P20353 45c32b095c4bc75f0c0534c00d162d17e33d9d2ea939ea7cdc328f4aa760e166
+individual terminal cardinal full-support receipt arithmeticArithmeticHead3At8V6095P28921 9be7c2138def6f3550ae01395c0144a46e4e4b49189a3aedcf6b86403538ae33
+individual terminal cardinal full-support receipt arithmeticArithmeticHead3At9V17431P20353 608e6ab41c77fc24ec622fb8b187cdefa36c7adc719c9ebb78cd9284727a0430
+individual terminal cardinal full-support receipt arithmeticArithmeticHead3At9V22826P28921 af7375e2b557cda7b531fa28a1e040569ef98472c1e206de4f2956a1d6a667c4
+individual terminal cardinal full-support receipt arithmeticArithmeticHead3At9V2922P20353 5c7110367c460fdb299ae946f827a3161f2e26040956f7c91878f77847a1fff5
+individual terminal cardinal full-support receipt arithmeticArithmeticHead3At9V6095P28921 b6e35c46ea65818bfa4cb8b834bc321cefe0ea9902a4f89c8af6fbce7f8acac8
+individual terminal cardinal full-support receipt arithmeticStarHead2At10V17431P20353 dfc1193c5ac624a2a4142cd074fa3da8c5b00241551805f47eb6c864a04a1bfb
+individual terminal cardinal full-support receipt arithmeticStarHead2At10V22826P28921 43745df325d94da7098ad3ce78db0d514cfcdb286f60aeb9e55a069863b58a8e
+individual terminal cardinal full-support receipt arithmeticStarHead2At10V2922P20353 6318adb9159a98909a437e8f2fc65e7fc1e69aa7fb4c3ce4571a44f898e4cc75
+individual terminal cardinal full-support receipt arithmeticStarHead2At10V6095P28921 7e066129f1101b301d051df3e1557b85fab70e328259db7f24186853dbde79c8
+individual terminal cardinal full-support receipt arithmeticStarHead2At6V17431P20353 36893a9bfaddb444ab39a9058e9da94c37772b5f6e24443dd16e580a22d2f4e0
+individual terminal cardinal full-support receipt arithmeticStarHead2At6V22826P28921 896db34d99a8b4851336af423fb7b36480812117c7cf9b2e48a0aae297cbde4f
+individual terminal cardinal full-support receipt arithmeticStarHead2At6V2922P20353 d8d71a7998bb5fd3615058d19ebc9bc402b5035dc8e4b9c0eb8b532bfcd95e18
+individual terminal cardinal full-support receipt arithmeticStarHead2At6V6095P28921 1a09dfb43ee0ff5cbe0af8c8a62d65a7a388af97e6faf36f7159516d88ed5592
+individual terminal cardinal full-support receipt arithmeticStarHead2At7V17431P20353 2d2514995c7d9a04ab97ce05a491a388080e8d5777b70b8c1373946f5a2891e9
+individual terminal cardinal full-support receipt arithmeticStarHead2At7V22826P28921 3f70e1142df21f7fc34ede7ddbaa731b5fd267560cb0796fb9fd643cd7d17c5b
+individual terminal cardinal full-support receipt arithmeticStarHead2At7V2922P20353 0c9582df537670a98df7ac2f0e592ebbc66396834763095c4e8d6afe6cb1575e
+individual terminal cardinal full-support receipt arithmeticStarHead2At7V6095P28921 ae7c41188caf63fc88d5f09cfa20413cd3cc974eff7d5ba51e44c88a13c227c3
+individual terminal cardinal full-support receipt arithmeticStarHead2At8V17431P20353 1448c5ec716ecad510a5ff4af4bc4c86b1797d6da43ce87752a7316d95f35621
+individual terminal cardinal full-support receipt arithmeticStarHead2At8V22826P28921 02fc7288d1e37d3ae041ef30e8297c1aade26d015821eb2eb652002b576493de
+individual terminal cardinal full-support receipt arithmeticStarHead2At8V2922P20353 d26e933e9127898495f253df509dec2da852e42fd2dbff82d0108ceb67322ff9
+individual terminal cardinal full-support receipt arithmeticStarHead2At8V6095P28921 b00bece10966e3c57ece620be9013ae44659e7480c2a389b0c257ee1e9fb77e9
+individual terminal cardinal full-support receipt arithmeticStarHead2At9V17431P20353 756554190b81201dee81e4fb8723c91b96c2796dacf2de338e69f70c8e69216b
+individual terminal cardinal full-support receipt arithmeticStarHead2At9V22826P28921 2652c35c1fb5eb22c7ecb041213c7f0144d0b1582663f532282b5722c4979d30
+individual terminal cardinal full-support receipt arithmeticStarHead2At9V2922P20353 1344a45966dd697970acbc036bbf32a06d7f26d9f0816d4c2c0db639931f2a29
+individual terminal cardinal full-support receipt arithmeticStarHead2At9V6095P28921 31eaa0b972e5e31d429a1b8cf1b32817cf1132fae3876a4f1a232f2b83f5a80c
+individual terminal cardinal full-support receipt arithmeticStarHead3At10V17431P20353 045e967f9df2ceb88abfad1590b8f858876dbc55f34f9e690221ed6a63e1542b
+individual terminal cardinal full-support receipt arithmeticStarHead3At10V22826P28921 3a7616d2f86dd9b91262dd4504c842db5ece438d31af09335511d59d2f1eddc5
+individual terminal cardinal full-support receipt arithmeticStarHead3At10V2922P20353 b9017687abb6be1b8ce17d1cf068832a8ceab04f7ddec4502e617f19a27d30cf
+individual terminal cardinal full-support receipt arithmeticStarHead3At10V6095P28921 692b5b88b3cb875e37f2d0c6c538db4de71a583f657ed1e8f97c583c1ce6cf80
+individual terminal cardinal full-support receipt arithmeticStarHead3At6V17431P20353 95131f59b3e837d64c1a251868d1966bf65dcf4bf5274635888edd0f38a96d32
+individual terminal cardinal full-support receipt arithmeticStarHead3At6V22826P28921 c565c8eca1773f23b11d7dcb657157bb46a613bc897a9a0703350021cc41b266
+individual terminal cardinal full-support receipt arithmeticStarHead3At6V2922P20353 a7e49a211449745ed569edfdbfb847a914c3aedae3792de854f7f180d484a546
+individual terminal cardinal full-support receipt arithmeticStarHead3At6V6095P28921 38c3aca36d81985561035b816203477d11bb5274682e3f2e4da732f6def3e7f6
+individual terminal cardinal full-support receipt arithmeticStarHead3At7V17431P20353 05f211ab3a1ade289503fd03af3737c676777871e47d4ba97ad34fad537a276e
+individual terminal cardinal full-support receipt arithmeticStarHead3At7V22826P28921 35fd7240f38d0556c689516e9f19d05f3428c0db1359acb74a08640e53678961
+individual terminal cardinal full-support receipt arithmeticStarHead3At7V2922P20353 d12cdd01e61e902714566ab6b108135f95acf35146b8d30f9fe67f1f1128bbec
+individual terminal cardinal full-support receipt arithmeticStarHead3At7V6095P28921 077afbb030e48777040029fc92afb5d99d70ba4a3073887e9dab5eabeaf85624
+individual terminal cardinal full-support receipt arithmeticStarHead3At8V17431P20353 accf0064d46a8c773ffcc5a337f12181ff19f4e97966d15e8348ff80ef0a69f1
+individual terminal cardinal full-support receipt arithmeticStarHead3At8V22826P28921 807c055094bd400f4ff407ec4950516a2687d7fbae5d3e1df888ffb11ecab593
+individual terminal cardinal full-support receipt arithmeticStarHead3At8V2922P20353 ba9f9a2e70b5496f690aef3a982722adc7458ded5d88e6fdf220e5389a8f4c5a
+individual terminal cardinal full-support receipt arithmeticStarHead3At8V6095P28921 985dafa9546d4dc01603e7b4c032331e40db78e8d6dd6e924ff7c131981cc63b
+individual terminal cardinal full-support receipt arithmeticStarHead3At9V17431P20353 dd6e3f917ef09cd71b9fe40998d30a64602098d07583aa3854923ba173f6608e
+individual terminal cardinal full-support receipt arithmeticStarHead3At9V22826P28921 74705b47079bdf58dd4e657fc2382522e81faf4754a398a497af6cc1e7e740fb
+individual terminal cardinal full-support receipt arithmeticStarHead3At9V2922P20353 5f923dcb5750d0171db19a73d6e03c30241d0ce19cdadcec251cff61b79eecdb
+individual terminal cardinal full-support receipt arithmeticStarHead3At9V6095P28921 7c57c6620946b50baa651f77434583b2f1255f28592a47010142bec357b3f4d5
+individual terminal cardinal full-support receipt starArithmeticHead2At10V17431P20353 9c8ae86191b0f9a0575d88f1c915c9eb68e8f145a3bf04ffdfa1741ed811e3c3
+individual terminal cardinal full-support receipt starArithmeticHead2At10V22826P28921 ae647d1a526a99fca34638f5ea910b8d5d7ce6e735a3e688a56c4bbac854efc9
+individual terminal cardinal full-support receipt starArithmeticHead2At10V2922P20353 383684dbe9a0bd8841e7336b37dced643a9c2217aa9aff3f78b5d5a6656e21bc
+individual terminal cardinal full-support receipt starArithmeticHead2At10V6095P28921 0a1fbccd05fbc3d4423d88a82c1956271eafe776d6071b7f813943a84378c4b3
+individual terminal cardinal full-support receipt starArithmeticHead2At6V17431P20353 2bed46d60c5c7d1c12c3e456de3d968ec7a9182bbfa46c5c0b14c4fa1f808fce
+individual terminal cardinal full-support receipt starArithmeticHead2At6V22826P28921 78af42bb1e3fa4817880e3097fbda87527acf80711eadc4b7fa0aa96e4ad2172
+individual terminal cardinal full-support receipt starArithmeticHead2At6V2922P20353 063b61c2153d6114707e897459890d1f208ae393df29e7dae77c2716b7b024a5
+individual terminal cardinal full-support receipt starArithmeticHead2At6V6095P28921 942110ca310f043b5678caaee89e6a227eda3539e1d303e6b512cefb99724fcf
+individual terminal cardinal full-support receipt starArithmeticHead2At7V17431P20353 647a92702df1cde1888c5c2ff8f0ccdf9aa7e13dea4acef48efb92f834666988
+individual terminal cardinal full-support receipt starArithmeticHead2At7V22826P28921 62490df4b336fefffb5270789bcb300c434767e3ae304849eaef86f355c1cb08
+individual terminal cardinal full-support receipt starArithmeticHead2At7V2922P20353 abc9d1823ba7a24703e2d596e2d6f582be2df925293aa40d6e13eff7c541bde9
+individual terminal cardinal full-support receipt starArithmeticHead2At7V6095P28921 f9693cad4ae33f68dd025f46df78a027197b534b07f356087db7d3b72ba074ab
+individual terminal cardinal full-support receipt starArithmeticHead2At8V17431P20353 4608d521802b960fd262e87ade6a0c805beeb21665cb580a83b9e0c2811edd91
+individual terminal cardinal full-support receipt starArithmeticHead2At8V22826P28921 b71e8a15a1d029601aee6195a3d14cb36c781c70c307e324bcf53a115c105920
+individual terminal cardinal full-support receipt starArithmeticHead2At8V2922P20353 9e4f8703c189bd35b309cb59ee8753c155828e583439f0d9c6ce1e146d21b3f3
+individual terminal cardinal full-support receipt starArithmeticHead2At8V6095P28921 baefef85da97f01b2643b4efd99e609a3dbf4434422f80a49c1080364a6a5121
+individual terminal cardinal full-support receipt starArithmeticHead2At9V17431P20353 0134aa1f1fed2babd82963377ac07b719c39a0b424451f11f6a186a29f843516
+individual terminal cardinal full-support receipt starArithmeticHead2At9V22826P28921 61eb7adf47bb1adda1ee22b8eef2ada1f70fb320751fb35cd00e7f03134ee1fa
+individual terminal cardinal full-support receipt starArithmeticHead2At9V2922P20353 179d5a9b91d02a29e655873676fcd9a274b0252b88ac6da174c7a25a12ae030a
+individual terminal cardinal full-support receipt starArithmeticHead2At9V6095P28921 79670aac8fed144ec3f0ef62c53318106392ebafb2d84852fe3f8a5ef62651fa
+individual terminal cardinal full-support receipt starArithmeticHead3At10V17431P20353 383684dbe9a0bd8841e7336b37dced643a9c2217aa9aff3f78b5d5a6656e21bc
+individual terminal cardinal full-support receipt starArithmeticHead3At10V22826P28921 0a1fbccd05fbc3d4423d88a82c1956271eafe776d6071b7f813943a84378c4b3
+individual terminal cardinal full-support receipt starArithmeticHead3At10V2922P20353 9c8ae86191b0f9a0575d88f1c915c9eb68e8f145a3bf04ffdfa1741ed811e3c3
+individual terminal cardinal full-support receipt starArithmeticHead3At10V6095P28921 ae647d1a526a99fca34638f5ea910b8d5d7ce6e735a3e688a56c4bbac854efc9
+individual terminal cardinal full-support receipt starArithmeticHead3At6V17431P20353 063b61c2153d6114707e897459890d1f208ae393df29e7dae77c2716b7b024a5
+individual terminal cardinal full-support receipt starArithmeticHead3At6V22826P28921 942110ca310f043b5678caaee89e6a227eda3539e1d303e6b512cefb99724fcf
+individual terminal cardinal full-support receipt starArithmeticHead3At6V2922P20353 2bed46d60c5c7d1c12c3e456de3d968ec7a9182bbfa46c5c0b14c4fa1f808fce
+individual terminal cardinal full-support receipt starArithmeticHead3At6V6095P28921 78af42bb1e3fa4817880e3097fbda87527acf80711eadc4b7fa0aa96e4ad2172
+individual terminal cardinal full-support receipt starArithmeticHead3At7V17431P20353 abc9d1823ba7a24703e2d596e2d6f582be2df925293aa40d6e13eff7c541bde9
+individual terminal cardinal full-support receipt starArithmeticHead3At7V22826P28921 f9693cad4ae33f68dd025f46df78a027197b534b07f356087db7d3b72ba074ab
+individual terminal cardinal full-support receipt starArithmeticHead3At7V2922P20353 647a92702df1cde1888c5c2ff8f0ccdf9aa7e13dea4acef48efb92f834666988
+individual terminal cardinal full-support receipt starArithmeticHead3At7V6095P28921 62490df4b336fefffb5270789bcb300c434767e3ae304849eaef86f355c1cb08
+individual terminal cardinal full-support receipt starArithmeticHead3At8V17431P20353 9e4f8703c189bd35b309cb59ee8753c155828e583439f0d9c6ce1e146d21b3f3
+individual terminal cardinal full-support receipt starArithmeticHead3At8V22826P28921 baefef85da97f01b2643b4efd99e609a3dbf4434422f80a49c1080364a6a5121
+individual terminal cardinal full-support receipt starArithmeticHead3At8V2922P20353 4608d521802b960fd262e87ade6a0c805beeb21665cb580a83b9e0c2811edd91
+individual terminal cardinal full-support receipt starArithmeticHead3At8V6095P28921 b71e8a15a1d029601aee6195a3d14cb36c781c70c307e324bcf53a115c105920
+individual terminal cardinal full-support receipt starArithmeticHead3At9V17431P20353 179d5a9b91d02a29e655873676fcd9a274b0252b88ac6da174c7a25a12ae030a
+individual terminal cardinal full-support receipt starArithmeticHead3At9V22826P28921 79670aac8fed144ec3f0ef62c53318106392ebafb2d84852fe3f8a5ef62651fa
+individual terminal cardinal full-support receipt starArithmeticHead3At9V2922P20353 0134aa1f1fed2babd82963377ac07b719c39a0b424451f11f6a186a29f843516
+individual terminal cardinal full-support receipt starArithmeticHead3At9V6095P28921 61eb7adf47bb1adda1ee22b8eef2ada1f70fb320751fb35cd00e7f03134ee1fa
+individual terminal cardinal full-support receipt starStarHead2At10V17431P20353 e502fa3f899fde82f5c5d544400d02a21d6c5951fbb6088b5298837b2fca01ed
+individual terminal cardinal full-support receipt starStarHead2At10V22826P28921 e6ef75c1dca5c44eb5a70594df357d018f33f888231a164a2893dfde75e57c39
+individual terminal cardinal full-support receipt starStarHead2At10V2922P20353 980d78d957d9c27e71261691847aad6b3fa25c95de4aa7eb0335e1e6212ed451
+individual terminal cardinal full-support receipt starStarHead2At10V6095P28921 107feac680d03cbcfad347ee63b2dcc27ea9f7d2646b605e50e58261ee0ed514
+individual terminal cardinal full-support receipt starStarHead2At6V17431P20353 349471583b82c6101b1fd288a3b7ade5fc4f1ff0e8275da289fe61f7efbb8ffb
+individual terminal cardinal full-support receipt starStarHead2At6V22826P28921 8c83e3e29773c56edc196658d965324b244a9c1c0460648ca1841c314b22eadd
+individual terminal cardinal full-support receipt starStarHead2At6V2922P20353 8605ee99679bbc2fdf0527cc60e7a1b7b81aff2be3360e02ce5b4afd290eebb4
+individual terminal cardinal full-support receipt starStarHead2At6V6095P28921 aa3fbe1cdd751fab4b71f7e9765cc62e5b9477481de63b7fa6192db5cb7a3525
+individual terminal cardinal full-support receipt starStarHead2At7V17431P20353 396f88bad1ce17c2b8d8118cd2ed2557a3ac06d769f9bab720ce41794d92b41e
+individual terminal cardinal full-support receipt starStarHead2At7V22826P28921 40c9f49d8e37a5ac2801933a7a15b000fc239e89b90d4731e3e3fc744e709637
+individual terminal cardinal full-support receipt starStarHead2At7V2922P20353 88e42ce8e808e4f856f1e864b583c61f08bf4ac655950d8f28bca2f06b43de3f
+individual terminal cardinal full-support receipt starStarHead2At7V6095P28921 f7f2e64facf3b94ea856f826eff4971e4bf41b21f42a4c45f125fa8e8b9e3e27
+individual terminal cardinal full-support receipt starStarHead2At8V17431P20353 1512c1061a40aeffc56e5acf4bb921b3e411478d058eaa0899e713139165888d
+individual terminal cardinal full-support receipt starStarHead2At8V22826P28921 e02bbcc3fbbcc9b11873ffb82686096cbf3ae7c86813a31b9a6c97d5640a5066
+individual terminal cardinal full-support receipt starStarHead2At8V2922P20353 6f3431c144a7aaf094772c0ca6deca3b8bb0c7b2750ab4306ad1bf01418a036c
+individual terminal cardinal full-support receipt starStarHead2At8V6095P28921 cb531569e3db1829e128cf8f8ed69343cbb8b61662ec2679404a7a43b5f5be24
+individual terminal cardinal full-support receipt starStarHead2At9V17431P20353 4d00324d905bd7a173d9a2f1a2b6569401f6f794012da3d3813cf172c0a1a981
+individual terminal cardinal full-support receipt starStarHead2At9V22826P28921 1f554640486f61de49fb4824d22750b386dcbe914d3740505594fd9453f9e472
+individual terminal cardinal full-support receipt starStarHead2At9V2922P20353 cd1a16a0905e4b170fb8aae66b88cf2bd3c6eb7d3e2bbfb69ab0a3e217fe8337
+individual terminal cardinal full-support receipt starStarHead2At9V6095P28921 77c806b9d88ad43081e7b72a279a422ea31ce77a2380194af8a527f9c0d2bec1
+individual terminal cardinal full-support receipt starStarHead3At10V17431P20353 980d78d957d9c27e71261691847aad6b3fa25c95de4aa7eb0335e1e6212ed451
+individual terminal cardinal full-support receipt starStarHead3At10V22826P28921 107feac680d03cbcfad347ee63b2dcc27ea9f7d2646b605e50e58261ee0ed514
+individual terminal cardinal full-support receipt starStarHead3At10V2922P20353 e502fa3f899fde82f5c5d544400d02a21d6c5951fbb6088b5298837b2fca01ed
+individual terminal cardinal full-support receipt starStarHead3At10V6095P28921 e6ef75c1dca5c44eb5a70594df357d018f33f888231a164a2893dfde75e57c39
+individual terminal cardinal full-support receipt starStarHead3At6V17431P20353 8605ee99679bbc2fdf0527cc60e7a1b7b81aff2be3360e02ce5b4afd290eebb4
+individual terminal cardinal full-support receipt starStarHead3At6V22826P28921 aa3fbe1cdd751fab4b71f7e9765cc62e5b9477481de63b7fa6192db5cb7a3525
+individual terminal cardinal full-support receipt starStarHead3At6V2922P20353 349471583b82c6101b1fd288a3b7ade5fc4f1ff0e8275da289fe61f7efbb8ffb
+individual terminal cardinal full-support receipt starStarHead3At6V6095P28921 8c83e3e29773c56edc196658d965324b244a9c1c0460648ca1841c314b22eadd
+individual terminal cardinal full-support receipt starStarHead3At7V17431P20353 88e42ce8e808e4f856f1e864b583c61f08bf4ac655950d8f28bca2f06b43de3f
+individual terminal cardinal full-support receipt starStarHead3At7V22826P28921 f7f2e64facf3b94ea856f826eff4971e4bf41b21f42a4c45f125fa8e8b9e3e27
+individual terminal cardinal full-support receipt starStarHead3At7V2922P20353 396f88bad1ce17c2b8d8118cd2ed2557a3ac06d769f9bab720ce41794d92b41e
+individual terminal cardinal full-support receipt starStarHead3At7V6095P28921 40c9f49d8e37a5ac2801933a7a15b000fc239e89b90d4731e3e3fc744e709637
+individual terminal cardinal full-support receipt starStarHead3At8V17431P20353 6f3431c144a7aaf094772c0ca6deca3b8bb0c7b2750ab4306ad1bf01418a036c
+individual terminal cardinal full-support receipt starStarHead3At8V22826P28921 cb531569e3db1829e128cf8f8ed69343cbb8b61662ec2679404a7a43b5f5be24
+individual terminal cardinal full-support receipt starStarHead3At8V2922P20353 1512c1061a40aeffc56e5acf4bb921b3e411478d058eaa0899e713139165888d
+individual terminal cardinal full-support receipt starStarHead3At8V6095P28921 e02bbcc3fbbcc9b11873ffb82686096cbf3ae7c86813a31b9a6c97d5640a5066
+individual terminal cardinal full-support receipt starStarHead3At9V17431P20353 cd1a16a0905e4b170fb8aae66b88cf2bd3c6eb7d3e2bbfb69ab0a3e217fe8337
+individual terminal cardinal full-support receipt starStarHead3At9V22826P28921 77c806b9d88ad43081e7b72a279a422ea31ce77a2380194af8a527f9c0d2bec1
+individual terminal cardinal full-support receipt starStarHead3At9V2922P20353 4d00324d905bd7a173d9a2f1a2b6569401f6f794012da3d3813cf172c0a1a981
+individual terminal cardinal full-support receipt starStarHead3At9V6095P28921 1f554640486f61de49fb4824d22750b386dcbe914d3740505594fd9453f9e472

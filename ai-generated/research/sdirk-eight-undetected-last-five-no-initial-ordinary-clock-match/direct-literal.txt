@@ -1,0 +1,190 @@
+full physical bivariate star mask cubic grades (0, 0, 6, 3, 0, 3) a (0, 0, 6, 0, 0, 3) raw (0, 0, 27, 0, 0, 12) new (0, 0, 15, 0, 0, 6) paid g 0
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+generic nonzero head; true sixth projection after d compensation star (0, 0, 12, 8, 7, 0) [(-1, -1, -1, -1, -1, -1), (0, 0, 4, 0, 1, 0), (0, 0, 4, 0, 3, 0)] F0,F1 [(0, 0, 4, 4, 2, 0), (0, 0, 4, 4, 3, 0)]
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star star 38833 11785 2 6 15 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star star 38833 11785 2 7 15 30
+true single fixed terminal star star 2 8 original free coordinate degree 9 paid guard factors []
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star star 38833 11785 2 8 9 18
+true single fixed terminal star star 2 9 original free coordinate degree 9 paid guard factors []
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star star 38833 11785 2 9 9 18
+true single fixed terminal star star 2 10 original free coordinate degree 6 paid guard factors []
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star star 38833 11785 2 10 6 12
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star star 38833 11785 3 6 15 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star star 38833 11785 3 7 15 30
+true single fixed terminal star star 3 8 original free coordinate degree 9 paid guard factors []
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star star 38833 11785 3 8 9 18
+true single fixed terminal star star 3 9 original free coordinate degree 9 paid guard factors []
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star star 38833 11785 3 9 9 18
+true single fixed terminal star star 3 10 original free coordinate degree 6 paid guard factors []
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star star 38833 11785 3 10 6 12
+full physical bivariate arithmetic mask cubic grades (0, 0, 6, 3, 0, 3) a (0, 0, 6, 0, 0, 3) raw (0, 0, 36, 0, 0, 15) new (0, 0, 30, 0, 0, 12) paid g 0
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 38833 11785 2 6 30 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 38833 11785 2 7 30 30
+true single fixed terminal star arithmetic 2 8 original free coordinate degree 7 paid guard factors [('gamma', 1), ('gamma', 1)]
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 38833 11785 2 8 7 14
+true single fixed terminal star arithmetic 2 9 original free coordinate degree 8 paid guard factors [('k-num', 1)]
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 38833 11785 2 9 8 16
+true single fixed terminal star arithmetic 2 10 original free coordinate degree 6 paid guard factors []
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 38833 11785 2 10 6 12
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 38833 11785 3 6 30 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 38833 11785 3 7 30 30
+true single fixed terminal star arithmetic 3 8 original free coordinate degree 7 paid guard factors [('gamma', 1), ('gamma', 1)]
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 38833 11785 3 8 7 14
+true single fixed terminal star arithmetic 3 9 original free coordinate degree 8 paid guard factors [('k-num', 1)]
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 38833 11785 3 9 8 16
+true single fixed terminal star arithmetic 3 10 original free coordinate degree 6 paid guard factors []
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 38833 11785 3 10 6 12
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+generic nonzero head; true sixth projection after d compensation arithmetic (1, 0, 12, 8, 7, 0) [(1, 0, 4, 0, 0, 0), (1, 0, 4, 0, 2, 0), (1, 0, 4, 0, 3, 0)] F0,F1 [(1, 0, 4, 4, 2, 0), (1, 0, 4, 4, 3, 0)]
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 38833 11785 2 6 15 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 38833 11785 2 7 15 30
+true single fixed terminal arithmetic star 2 8 original free coordinate degree 9 paid guard factors []
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 38833 11785 2 8 9 18
+true single fixed terminal arithmetic star 2 9 original free coordinate degree 9 paid guard factors []
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 38833 11785 2 9 9 18
+true single fixed terminal arithmetic star 2 10 original free coordinate degree 6 paid guard factors []
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 38833 11785 2 10 6 12
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 38833 11785 3 6 15 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 38833 11785 3 7 15 30
+true single fixed terminal arithmetic star 3 8 original free coordinate degree 9 paid guard factors []
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 38833 11785 3 8 9 18
+true single fixed terminal arithmetic star 3 9 original free coordinate degree 9 paid guard factors []
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 38833 11785 3 9 9 18
+true single fixed terminal arithmetic star 3 10 original free coordinate degree 6 paid guard factors []
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 38833 11785 3 10 6 12
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 38833 11785 2 6 30 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 38833 11785 2 7 30 30
+true single fixed terminal arithmetic arithmetic 2 8 original free coordinate degree 7 paid guard factors [('gamma', 1), ('gamma', 1)]
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 38833 11785 2 8 7 14
+true single fixed terminal arithmetic arithmetic 2 9 original free coordinate degree 8 paid guard factors [('k-num', 1)]
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 38833 11785 2 9 8 16
+true single fixed terminal arithmetic arithmetic 2 10 original free coordinate degree 6 paid guard factors []
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 38833 11785 2 10 6 12
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 38833 11785 3 6 30 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 38833 11785 3 7 30 30
+true single fixed terminal arithmetic arithmetic 3 8 original free coordinate degree 7 paid guard factors [('gamma', 1), ('gamma', 1)]
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 38833 11785 3 8 7 14
+true single fixed terminal arithmetic arithmetic 3 9 original free coordinate degree 9 paid guard factors []
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 38833 11785 3 9 9 18
+true single fixed terminal arithmetic arithmetic 3 10 original free coordinate degree 5 paid guard factors [('k-num', 1)]
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 38833 11785 3 10 5 10
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star star 38833 27048 2 6 15 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star star 38833 27048 2 7 15 30
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star star 38833 27048 2 8 9 18
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star star 38833 27048 2 9 9 18
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star star 38833 27048 2 10 6 12
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star star 38833 27048 3 6 15 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star star 38833 27048 3 7 15 30
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star star 38833 27048 3 8 9 18
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star star 38833 27048 3 9 9 18
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star star 38833 27048 3 10 6 12
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 38833 27048 2 6 30 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 38833 27048 2 7 30 30
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 38833 27048 2 8 7 14
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 38833 27048 2 9 8 16
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 38833 27048 2 10 6 12
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 38833 27048 3 6 30 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 38833 27048 3 7 30 30
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 38833 27048 3 8 7 14
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 38833 27048 3 9 8 16
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 38833 27048 3 10 6 12
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 38833 27048 2 6 15 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 38833 27048 2 7 15 30
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 38833 27048 2 8 9 18
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 38833 27048 2 9 9 18
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 38833 27048 2 10 6 12
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 38833 27048 3 6 15 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 38833 27048 3 7 15 30
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 38833 27048 3 8 9 18
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 38833 27048 3 9 9 18
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 38833 27048 3 10 6 12
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 38833 27048 2 6 30 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 38833 27048 2 7 30 30
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 38833 27048 2 8 7 14
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 38833 27048 2 9 8 16
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 38833 27048 2 10 6 12
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 38833 27048 3 6 30 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 38833 27048 3 7 30 30
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 38833 27048 3 8 7 14
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 38833 27048 3 9 9 18
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 38833 27048 3 10 5 10
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star star 39503 14094 2 6 15 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star star 39503 14094 2 7 15 30
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star star 39503 14094 2 8 9 18
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star star 39503 14094 2 9 9 18
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star star 39503 14094 2 10 6 12
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star star 39503 14094 3 6 15 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star star 39503 14094 3 7 15 30
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star star 39503 14094 3 8 9 18
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star star 39503 14094 3 9 9 18
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star star 39503 14094 3 10 6 12
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 39503 14094 2 6 30 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 39503 14094 2 7 30 30
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 39503 14094 2 8 7 14
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 39503 14094 2 9 8 16
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 39503 14094 2 10 6 12
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 39503 14094 3 6 30 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 39503 14094 3 7 30 30
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 39503 14094 3 8 7 14
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 39503 14094 3 9 8 16
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 39503 14094 3 10 6 12
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 39503 14094 2 6 15 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 39503 14094 2 7 15 30
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 39503 14094 2 8 9 18
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 39503 14094 2 9 9 18
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 39503 14094 2 10 6 12
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 39503 14094 3 6 15 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 39503 14094 3 7 15 30
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 39503 14094 3 8 9 18
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 39503 14094 3 9 9 18
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 39503 14094 3 10 6 12
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 39503 14094 2 6 30 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 39503 14094 2 7 30 30
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 39503 14094 2 8 7 14
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 39503 14094 2 9 8 16
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 39503 14094 2 10 6 12
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 39503 14094 3 6 30 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 39503 14094 3 7 30 30
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 39503 14094 3 8 7 14
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 39503 14094 3 9 9 18
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 39503 14094 3 10 5 10
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star star 39503 25409 2 6 15 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star star 39503 25409 2 7 15 30
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star star 39503 25409 2 8 9 18
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star star 39503 25409 2 9 9 18
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star star 39503 25409 2 10 6 12
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star star 39503 25409 3 6 15 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star star 39503 25409 3 7 15 30
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star star 39503 25409 3 8 9 18
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star star 39503 25409 3 9 9 18
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star star 39503 25409 3 10 6 12
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 39503 25409 2 6 30 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 39503 25409 2 7 30 30
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 39503 25409 2 8 7 14
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 39503 25409 2 9 8 16
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 39503 25409 2 10 6 12
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 39503 25409 3 6 30 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 39503 25409 3 7 30 30
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 39503 25409 3 8 7 14
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 39503 25409 3 9 8 16
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units star arithmetic 39503 25409 3 10 6 12
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 39503 25409 2 6 15 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 39503 25409 2 7 15 30
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 39503 25409 2 8 9 18
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 39503 25409 2 9 9 18
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 39503 25409 2 10 6 12
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 39503 25409 3 6 15 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 39503 25409 3 7 15 30
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 39503 25409 3 8 9 18
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 39503 25409 3 9 9 18
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic star 39503 25409 3 10 6 12
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 39503 25409 2 6 30 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 39503 25409 2 7 30 30
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 39503 25409 2 8 7 14
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 39503 25409 2 9 8 16
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 39503 25409 2 10 6 12
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 39503 25409 3 6 30 30
+fixed initial silent peg at nonterminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 39503 25409 3 7 30 30
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 39503 25409 3 8 7 14
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 39503 25409 3 9 9 18
+fixed initial silent peg at terminal ordinary stage; separate degree-seven twist and terminal units arithmetic arithmetic 39503 25409 3 10 5 10

@@ -1,0 +1,84 @@
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+full physical bivariate star mask cubic grades (0, 0, 6, 3, 0, 3) a (0, 0, 6, 0, 0, 3) raw (0, 0, 27, 0, 0, 12) new (0, 0, 15, 0, 0, 6) paid g 0
+original gamma unit gcd star star 6 7 15
+original gamma unit gcd star star 6 8 15
+original gamma unit gcd star star 6 9 15
+original gamma unit gcd star star 6 10 15
+original gamma unit gcd star star 7 6 15
+original gamma unit gcd star star 7 8 15
+original gamma unit gcd star star 7 9 15
+original gamma unit gcd star star 7 10 15
+original gamma unit gcd star star 8 6 15
+original gamma unit gcd star star 8 7 15
+exact rear three-site determinant or exceptional k=0 star star 8 9 377/642252800*t 0
+exact rear three-site determinant or exceptional k=0 star star 8 10 -1945015431932/49433168575*t - 55013344096/1977326743 -8*t - 7
+original gamma unit gcd star star 9 6 15
+original gamma unit gcd star star 9 7 15
+exact rear three-site determinant or exceptional k=0 star star 9 8 -377/642252800*t 0
+exact rear three-site determinant or exceptional k=0 star star 9 10 1945015431932/49433168575*t + 55013344096/1977326743 -8*t - 7
+original gamma unit gcd star star 10 6 15
+original gamma unit gcd star star 10 7 15
+exact rear three-site determinant or exceptional k=0 star star 10 8 1945015431932/49433168575*t - 55013344096/1977326743 8*t - 7
+exact rear three-site determinant or exceptional k=0 star star 10 9 -1945015431932/49433168575*t + 55013344096/1977326743 8*t - 7
+full physical bivariate arithmetic mask cubic grades (0, 0, 6, 3, 0, 3) a (0, 0, 6, 0, 0, 3) raw (0, 0, 36, 0, 0, 15) new (0, 0, 30, 0, 0, 12) paid g 0
+original gamma unit gcd star arithmetic 6 7 30
+original gamma unit gcd star arithmetic 6 8 30
+original gamma unit gcd star arithmetic 6 9 30
+original gamma unit gcd star arithmetic 6 10 30
+original gamma unit gcd star arithmetic 7 6 30
+original gamma unit gcd star arithmetic 7 8 30
+original gamma unit gcd star arithmetic 7 9 30
+original gamma unit gcd star arithmetic 7 10 30
+original gamma unit gcd star arithmetic 8 6 30
+original gamma unit gcd star arithmetic 8 7 30
+exact rear three-site determinant or exceptional k=0 star arithmetic 8 9 109007761232/130203045*t + 8564458576/14467005 -8*t - 7
+exact rear three-site determinant or exceptional k=0 star arithmetic 8 10 -820895368/69206436005*t - 580460148/69206436005 -4*t - 1
+original gamma unit gcd star arithmetic 9 6 30
+original gamma unit gcd star arithmetic 9 7 30
+exact rear three-site determinant or exceptional k=0 star arithmetic 9 8 -109007761232/130203045*t + 8564458576/14467005 8*t - 7
+exact rear three-site determinant or exceptional k=0 star arithmetic 9 10 -1273851367088/69206436005*t - 900743941008/69206436005 -8*t - 7
+original gamma unit gcd star arithmetic 10 6 30
+original gamma unit gcd star arithmetic 10 7 30
+exact rear three-site determinant or exceptional k=0 star arithmetic 10 8 820895368/69206436005*t - 580460148/69206436005 4*t - 1
+exact rear three-site determinant or exceptional k=0 star arithmetic 10 9 1273851367088/69206436005*t - 900743941008/69206436005 8*t - 7
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+original gamma unit gcd arithmetic star 6 7 15
+original gamma unit gcd arithmetic star 6 8 15
+original gamma unit gcd arithmetic star 6 9 15
+original gamma unit gcd arithmetic star 6 10 15
+original gamma unit gcd arithmetic star 7 6 15
+original gamma unit gcd arithmetic star 7 8 15
+original gamma unit gcd arithmetic star 7 9 15
+original gamma unit gcd arithmetic star 7 10 15
+original gamma unit gcd arithmetic star 8 6 15
+original gamma unit gcd arithmetic star 8 7 15
+exact rear three-site determinant or exceptional k=0 arithmetic star 8 9 3067389803/26270812540666575*t - 254396269/21016650032533260 -t + 5/4
+exact rear three-site determinant or exceptional k=0 arithmetic star 8 10 25479/10035200*t - 3603/2007040 0
+original gamma unit gcd arithmetic star 9 6 15
+original gamma unit gcd arithmetic star 9 7 15
+exact rear three-site determinant or exceptional k=0 arithmetic star 9 8 -3067389803/26270812540666575*t + 254396269/21016650032533260 -t + 5/4
+exact rear three-site determinant or exceptional k=0 arithmetic star 9 10 -25479/10035200*t + 3603/2007040 0
+original gamma unit gcd arithmetic star 10 6 15
+original gamma unit gcd arithmetic star 10 7 15
+exact rear three-site determinant or exceptional k=0 arithmetic star 10 8 105694413/98866337150*t + 8098479/9886633715 -8*t - 4
+exact rear three-site determinant or exceptional k=0 arithmetic star 10 9 -105694413/98866337150*t - 8098479/9886633715 -8*t - 4
+original gamma unit gcd arithmetic arithmetic 6 7 30
+original gamma unit gcd arithmetic arithmetic 6 8 30
+original gamma unit gcd arithmetic arithmetic 6 9 30
+original gamma unit gcd arithmetic arithmetic 6 10 30
+original gamma unit gcd arithmetic arithmetic 7 6 30
+original gamma unit gcd arithmetic arithmetic 7 8 30
+original gamma unit gcd arithmetic arithmetic 7 9 30
+original gamma unit gcd arithmetic arithmetic 7 10 30
+original gamma unit gcd arithmetic arithmetic 8 6 30
+original gamma unit gcd arithmetic arithmetic 8 7 30
+exact rear three-site determinant or exceptional k=0 arithmetic arithmetic 8 9 2331729/69206436005*t - 6624549/276825744020 0
+exact rear three-site determinant or exceptional k=0 arithmetic arithmetic 8 10 -117/513802240 t + 5/4
+original gamma unit gcd arithmetic arithmetic 9 6 30
+original gamma unit gcd arithmetic arithmetic 9 7 30
+exact rear three-site determinant or exceptional k=0 arithmetic arithmetic 9 8 8991/25088*t + 7947/31360 -8*t - 4
+exact rear three-site determinant or exceptional k=0 arithmetic arithmetic 9 10 0 0
+original gamma unit gcd arithmetic arithmetic 10 6 30
+original gamma unit gcd arithmetic arithmetic 10 7 30
+exact rear three-site determinant or exceptional k=0 arithmetic arithmetic 10 8 551403/553651488040*t + 876501/1107302976080 -3*t - 3/4
+exact rear three-site determinant or exceptional k=0 arithmetic arithmetic 10 9 275051547/69206436005*t + 777626739/276825744020 -8*t - 4

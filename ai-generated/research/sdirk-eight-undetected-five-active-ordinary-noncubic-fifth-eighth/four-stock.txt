@@ -1,0 +1,776 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV11447At25873Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 25873
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV11447At25873Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV11447At25873Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV11447At25873Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV11447At25873Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV11447At25873Liftsa =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV11447At25873Outer :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 25873
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV11447At25873Outerf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV11447At25873Outerh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV11447At25873Outeru
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV11447At25873Outerv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV11447At25873Outera =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV14426At25873Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 25873
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV14426At25873Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV14426At25873Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV14426At25873Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV14426At25873Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV14426At25873Liftsa =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV14426At25873Outer :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 25873
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV14426At25873Outerf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV14426At25873Outerh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV14426At25873Outeru
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV14426At25873Outerv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV14426At25873Outera =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV17431At20353Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 20353
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV17431At20353Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV17431At20353Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV17431At20353Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV17431At20353Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV17431At20353Liftsa =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV17431At20353Outer :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 20353
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV17431At20353Outerf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV17431At20353Outerh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV17431At20353Outeru
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV17431At20353Outerv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV17431At20353Outera =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV2922At20353Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 20353
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV2922At20353Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV2922At20353Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV2922At20353Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV2922At20353Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV2922At20353Liftsa =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV2922At20353Outer :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 20353
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV2922At20353Outerf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV2922At20353Outerh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV2922At20353Outeru
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV2922At20353Outerv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV2922At20353Outera =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV11447At25873Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 25873
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV11447At25873Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV11447At25873Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV11447At25873Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV11447At25873Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV11447At25873Liftsa =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV11447At25873Outer :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 25873
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV11447At25873Outerf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV11447At25873Outerh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV11447At25873Outeru
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV11447At25873Outerv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV11447At25873Outera =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV14426At25873Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 25873
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV14426At25873Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV14426At25873Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV14426At25873Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV14426At25873Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV14426At25873Liftsa =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV14426At25873Outer :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 25873
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV14426At25873Outerf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV14426At25873Outerh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV14426At25873Outeru
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV14426At25873Outerv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV14426At25873Outera =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV17431At20353Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 20353
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV17431At20353Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV17431At20353Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV17431At20353Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV17431At20353Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV17431At20353Liftsa =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV17431At20353Outer :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 20353
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV17431At20353Outerf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV17431At20353Outerh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV17431At20353Outeru
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV17431At20353Outerv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV17431At20353Outera =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV2922At20353Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 20353
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV2922At20353Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV2922At20353Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV2922At20353Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV2922At20353Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV2922At20353Liftsa =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV2922At20353Outer :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 20353
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV2922At20353Outerf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV2922At20353Outerh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV2922At20353Outeru
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV2922At20353Outerv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV2922At20353Outera =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV11447At25873Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 25873
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV11447At25873Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV11447At25873Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV11447At25873Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV11447At25873Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV11447At25873Liftsa =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV14426At25873Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 25873
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV14426At25873Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV14426At25873Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV14426At25873Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV14426At25873Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV14426At25873Liftsa =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV17431At20353Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 20353
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV17431At20353Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV17431At20353Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV17431At20353Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV17431At20353Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV17431At20353Liftsa =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV2922At20353Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 20353
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV2922At20353Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV2922At20353Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV2922At20353Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV2922At20353Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV2922At20353Liftsa =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV11447At25873Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 25873
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV11447At25873Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV11447At25873Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV11447At25873Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV11447At25873Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV11447At25873Liftsa =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV14426At25873Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 25873
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV14426At25873Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV14426At25873Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV14426At25873Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV14426At25873Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV14426At25873Liftsa =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV17431At20353Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 20353
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV17431At20353Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV17431At20353Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV17431At20353Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV17431At20353Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV17431At20353Liftsa =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV2922At20353Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 20353
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV2922At20353Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV2922At20353Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV2922At20353Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV2922At20353Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV2922At20353Liftsa =
+    true
+24 source-bound head, diagonal and descendants receipts publicly imported
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV11447At25873Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 25873
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV11447At25873Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV11447At25873Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV11447At25873Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV11447At25873Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV11447At25873Liftsa =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV11447At25873Outer :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 25873
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV11447At25873Outerf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV11447At25873Outerh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV11447At25873Outeru
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV11447At25873Outerv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV11447At25873Outera =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV14426At25873Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 25873
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV14426At25873Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV14426At25873Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV14426At25873Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV14426At25873Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV14426At25873Liftsa =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV14426At25873Outer :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 25873
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV14426At25873Outerf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV14426At25873Outerh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV14426At25873Outeru
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV14426At25873Outerv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV14426At25873Outera =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV17431At20353Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 20353
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV17431At20353Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV17431At20353Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV17431At20353Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV17431At20353Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV17431At20353Liftsa =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV17431At20353Outer :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 20353
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV17431At20353Outerf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV17431At20353Outerh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV17431At20353Outeru
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV17431At20353Outerv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV17431At20353Outera =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV2922At20353Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 20353
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV2922At20353Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV2922At20353Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV2922At20353Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV2922At20353Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV2922At20353Liftsa =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV2922At20353Outer :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 20353
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV2922At20353Outerf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV2922At20353Outerh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV2922At20353Outeru
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV2922At20353Outerv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV2922At20353Outera =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV11447At25873Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 25873
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV11447At25873Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV11447At25873Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV11447At25873Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV11447At25873Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV11447At25873Liftsa =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV11447At25873Outer :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 25873
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV11447At25873Outerf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV11447At25873Outerh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV11447At25873Outeru
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV11447At25873Outerv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV11447At25873Outera =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV14426At25873Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 25873
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV14426At25873Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV14426At25873Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV14426At25873Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV14426At25873Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV14426At25873Liftsa =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV14426At25873Outer :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 25873
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV14426At25873Outerf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV14426At25873Outerh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV14426At25873Outeru
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV14426At25873Outerv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV14426At25873Outera =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV17431At20353Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 20353
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV17431At20353Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV17431At20353Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV17431At20353Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV17431At20353Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV17431At20353Liftsa =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV17431At20353Outer :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 20353
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV17431At20353Outerf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV17431At20353Outerh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV17431At20353Outeru
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV17431At20353Outerv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV17431At20353Outera =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV2922At20353Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 20353
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV2922At20353Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV2922At20353Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV2922At20353Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV2922At20353Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV2922At20353Liftsa =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV2922At20353Outer :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 20353
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV2922At20353Outerf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV2922At20353Outerh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV2922At20353Outeru
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV2922At20353Outerv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV2922At20353Outera =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV11447At25873Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 25873
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV11447At25873Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV11447At25873Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV11447At25873Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV11447At25873Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV11447At25873Liftsa =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV14426At25873Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 25873
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV14426At25873Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV14426At25873Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV14426At25873Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV14426At25873Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV14426At25873Liftsa =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV17431At20353Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 20353
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV17431At20353Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV17431At20353Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV17431At20353Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV17431At20353Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV17431At20353Liftsa =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV2922At20353Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 20353
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV2922At20353Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV2922At20353Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV2922At20353Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV2922At20353Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV2922At20353Liftsa =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV11447At25873Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 25873
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV11447At25873Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV11447At25873Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV11447At25873Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV11447At25873Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV11447At25873Liftsa =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV14426At25873Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 25873
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV14426At25873Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV14426At25873Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV14426At25873Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV14426At25873Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV14426At25873Liftsa =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV17431At20353Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 20353
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV17431At20353Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV17431At20353Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV17431At20353Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV17431At20353Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV17431At20353Liftsa =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV2922At20353Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 20353
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV2922At20353Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV2922At20353Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV2922At20353Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV2922At20353Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV2922At20353Liftsa =
+    true
+24 source-bound head, diagonal and descendants receipts publicly imported
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV11447At25873Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 25873
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV11447At25873Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV11447At25873Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV11447At25873Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV11447At25873Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV11447At25873Liftsa =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV11447At25873Outer :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 25873
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV11447At25873Outerf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV11447At25873Outerh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV11447At25873Outeru
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV11447At25873Outerv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV11447At25873Outera =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV14426At25873Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 25873
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV14426At25873Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV14426At25873Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV14426At25873Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV14426At25873Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV14426At25873Liftsa =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV14426At25873Outer :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 25873
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV14426At25873Outerf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV14426At25873Outerh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV14426At25873Outeru
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV14426At25873Outerv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV14426At25873Outera =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV17431At20353Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 20353
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV17431At20353Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV17431At20353Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV17431At20353Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV17431At20353Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV17431At20353Liftsa =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV17431At20353Outer :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 20353
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV17431At20353Outerf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV17431At20353Outerh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV17431At20353Outeru
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV17431At20353Outerv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV17431At20353Outera =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV2922At20353Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 20353
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV2922At20353Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV2922At20353Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV2922At20353Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV2922At20353Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV2922At20353Liftsa =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV2922At20353Outer :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 20353
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV2922At20353Outerf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV2922At20353Outerh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV2922At20353Outeru
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV2922At20353Outerv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV2922At20353Outera =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV11447At25873Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 25873
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV11447At25873Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV11447At25873Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV11447At25873Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV11447At25873Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV11447At25873Liftsa =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV11447At25873Outer :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 25873
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV11447At25873Outerf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV11447At25873Outerh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV11447At25873Outeru
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV11447At25873Outerv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV11447At25873Outera =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV14426At25873Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 25873
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV14426At25873Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV14426At25873Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV14426At25873Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV14426At25873Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV14426At25873Liftsa =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV14426At25873Outer :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 25873
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV14426At25873Outerf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV14426At25873Outerh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV14426At25873Outeru
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV14426At25873Outerv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV14426At25873Outera =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV17431At20353Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 20353
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV17431At20353Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV17431At20353Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV17431At20353Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV17431At20353Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV17431At20353Liftsa =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV17431At20353Outer :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 20353
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV17431At20353Outerf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV17431At20353Outerh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV17431At20353Outeru
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV17431At20353Outerv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV17431At20353Outera =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV2922At20353Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 20353
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV2922At20353Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV2922At20353Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV2922At20353Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV2922At20353Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV2922At20353Liftsa =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV2922At20353Outer :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 20353
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV2922At20353Outerf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV2922At20353Outerh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV2922At20353Outeru
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV2922At20353Outerv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV2922At20353Outera =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV11447At25873Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 25873
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV11447At25873Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV11447At25873Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV11447At25873Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV11447At25873Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV11447At25873Liftsa =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV14426At25873Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 25873
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV14426At25873Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV14426At25873Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV14426At25873Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV14426At25873Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV14426At25873Liftsa =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV17431At20353Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 20353
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV17431At20353Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV17431At20353Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV17431At20353Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV17431At20353Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV17431At20353Liftsa =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV2922At20353Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 20353
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV2922At20353Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV2922At20353Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV2922At20353Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV2922At20353Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV2922At20353Liftsa =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV11447At25873Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 25873
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV11447At25873Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV11447At25873Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV11447At25873Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV11447At25873Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV11447At25873Liftsa =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV14426At25873Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 25873
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV14426At25873Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV14426At25873Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV14426At25873Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV14426At25873Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV14426At25873Liftsa =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV17431At20353Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 20353
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV17431At20353Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV17431At20353Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV17431At20353Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV17431At20353Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV17431At20353Liftsa =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV2922At20353Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 20353
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV2922At20353Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV2922At20353Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV2922At20353Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV2922At20353Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV2922At20353Liftsa =
+    true
+24 source-bound head, diagonal and descendants receipts publicly imported
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV11447At25873Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 25873
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV11447At25873Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV11447At25873Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV11447At25873Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV11447At25873Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV11447At25873Liftsa =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV11447At25873Outer :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 25873
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV11447At25873Outerf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV11447At25873Outerh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV11447At25873Outeru
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV11447At25873Outerv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV11447At25873Outera =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV14426At25873Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 25873
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV14426At25873Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV14426At25873Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV14426At25873Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV14426At25873Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV14426At25873Liftsa =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV14426At25873Outer :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 25873
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV14426At25873Outerf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV14426At25873Outerh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV14426At25873Outeru
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV14426At25873Outerv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV14426At25873Outera =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV17431At20353Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 20353
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV17431At20353Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV17431At20353Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV17431At20353Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV17431At20353Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV17431At20353Liftsa =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV17431At20353Outer :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 20353
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV17431At20353Outerf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV17431At20353Outerh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV17431At20353Outeru
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV17431At20353Outerv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV17431At20353Outera =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV2922At20353Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 20353
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV2922At20353Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV2922At20353Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV2922At20353Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV2922At20353Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV2922At20353Liftsa =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV2922At20353Outer :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 20353
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV2922At20353Outerf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV2922At20353Outerh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV2922At20353Outeru
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV2922At20353Outerv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticArithmeticV2922At20353Outera =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV11447At25873Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 25873
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV11447At25873Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV11447At25873Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV11447At25873Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV11447At25873Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV11447At25873Liftsa =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV11447At25873Outer :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 25873
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV11447At25873Outerf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV11447At25873Outerh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV11447At25873Outeru
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV11447At25873Outerv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV11447At25873Outera =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV14426At25873Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 25873
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV14426At25873Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV14426At25873Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV14426At25873Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV14426At25873Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV14426At25873Liftsa =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV14426At25873Outer :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 25873
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV14426At25873Outerf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV14426At25873Outerh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV14426At25873Outeru
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV14426At25873Outerv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV14426At25873Outera =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV17431At20353Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 20353
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV17431At20353Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV17431At20353Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV17431At20353Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV17431At20353Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV17431At20353Liftsa =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV17431At20353Outer :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 20353
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV17431At20353Outerf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV17431At20353Outerh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV17431At20353Outeru
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV17431At20353Outerv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV17431At20353Outera =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV2922At20353Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 20353
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV2922At20353Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV2922At20353Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV2922At20353Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV2922At20353Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV2922At20353Liftsa =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV2922At20353Outer :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 20353
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV2922At20353Outerf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV2922At20353Outerh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV2922At20353Outeru
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV2922At20353Outerv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.arithmeticStarV2922At20353Outera =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV11447At25873Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 25873
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV11447At25873Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV11447At25873Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV11447At25873Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV11447At25873Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV11447At25873Liftsa =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV14426At25873Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 25873
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV14426At25873Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV14426At25873Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV14426At25873Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV14426At25873Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV14426At25873Liftsa =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV17431At20353Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 20353
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV17431At20353Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV17431At20353Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV17431At20353Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV17431At20353Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV17431At20353Liftsa =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV2922At20353Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 20353
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV2922At20353Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV2922At20353Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV2922At20353Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV2922At20353Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starArithmeticV2922At20353Liftsa =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV11447At25873Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 25873
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV11447At25873Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV11447At25873Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV11447At25873Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV11447At25873Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV11447At25873Liftsa =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV14426At25873Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 25873
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV14426At25873Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV14426At25873Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV14426At25873Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV14426At25873Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV14426At25873Liftsa =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV17431At20353Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 20353
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV17431At20353Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV17431At20353Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV17431At20353Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV17431At20353Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV17431At20353Liftsa =
+    true
+RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV2922At20353Lifts :
+  RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.gate 20353
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV2922At20353Liftsf
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV2922At20353Liftsh
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV2922At20353Liftsu
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV2922At20353Liftsv
+      RKCert.Portable.SDIRK8UndetectedOrdinaryNoncubicFifthEighth.starStarV2922At20353Liftsa =
+    true
+24 source-bound head, diagonal and descendants receipts publicly imported

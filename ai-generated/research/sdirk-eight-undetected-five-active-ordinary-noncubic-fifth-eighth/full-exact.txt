@@ -1,0 +1,45 @@
+full physical bivariate star mask cubic grades (0, 0, 6, 3, 0, 3) a (0, 0, 6, 0, 0, 3) raw (0, 0, 27, 0, 0, 12) new (0, 0, 15, 0, 0, 6) paid g 0
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+original noncubic fifth, full grades, all common residues and genuine sixth/seventh star star 20353 2922 [114, 114] 114
+full physical bivariate arithmetic mask cubic grades (0, 0, 6, 3, 0, 3) a (0, 0, 6, 0, 0, 3) raw (0, 0, 36, 0, 0, 15) new (0, 0, 30, 0, 0, 12) paid g 0
+original noncubic fifth, full grades, all common residues and genuine sixth/seventh star arithmetic 20353 2922 [228, 228] 228
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+original g,y fourth projections; before and after the double monic cubic compensation [(12, 21), (12, 23), (12, 15), (12, 17)]
+original noncubic fifth, full grades, all common residues and genuine sixth/seventh arithmetic star 20353 2922 [297, 327] 207
+original noncubic fifth, full grades, all common residues and genuine sixth/seventh arithmetic arithmetic 20353 2922 [594, 654] 414
+original noncubic fifth, full grades, all common residues and genuine sixth/seventh star star 20353 17431 [114, 114] 114
+original noncubic fifth, full grades, all common residues and genuine sixth/seventh star arithmetic 20353 17431 [228, 228] 228
+original noncubic fifth, full grades, all common residues and genuine sixth/seventh arithmetic star 20353 17431 [297, 327] 207
+original noncubic fifth, full grades, all common residues and genuine sixth/seventh arithmetic arithmetic 20353 17431 [594, 654] 414
+original noncubic fifth, full grades, all common residues and genuine sixth/seventh star star 25873 11447 [114, 114] 114
+original noncubic fifth, full grades, all common residues and genuine sixth/seventh star arithmetic 25873 11447 [228, 228] 228
+original noncubic fifth, full grades, all common residues and genuine sixth/seventh arithmetic star 25873 11447 [297, 327] 207
+original noncubic fifth, full grades, all common residues and genuine sixth/seventh arithmetic arithmetic 25873 11447 [594, 654] 414
+original noncubic fifth, full grades, all common residues and genuine sixth/seventh star star 25873 14426 [114, 114] 114
+original noncubic fifth, full grades, all common residues and genuine sixth/seventh star arithmetic 25873 14426 [228, 228] 228
+original noncubic fifth, full grades, all common residues and genuine sixth/seventh arithmetic star 25873 14426 [297, 327] 207
+original noncubic fifth, full grades, all common residues and genuine sixth/seventh arithmetic arithmetic 25873 14426 [594, 654] 414
+free-fifth bounded arithmetic receipt arithmeticArithmeticV11447At25873Lifts e54d3e4628727c6db7cff14010ea5c7564c18d89d7a822474f0158bc4b8b26f1
+free-fifth bounded arithmetic receipt arithmeticArithmeticV11447At25873Outer 54d709bafa6351757fdec5d6a7347b0043c603cc98b1e5c362e05d2b59711c5d
+free-fifth bounded arithmetic receipt arithmeticArithmeticV14426At25873Lifts 2c48f003947fface1d457002ac33b5d5ffd0e7b257e2decf45afab94f3ea1f22
+free-fifth bounded arithmetic receipt arithmeticArithmeticV14426At25873Outer 903326690f905e30f03899f096400ceefff2042abea9fc3482626f62837323e2
+free-fifth bounded arithmetic receipt arithmeticArithmeticV17431At20353Lifts 70d0f81251c8fed04df6f7e3f1266d2178b6b3b9826af93f5f8dee51c7313b53
+free-fifth bounded arithmetic receipt arithmeticArithmeticV17431At20353Outer 7c404032c99f8815dc56f3ee21113bf9ed7109fbc8ae3ece6b076abd0aa1e1e8
+free-fifth bounded arithmetic receipt arithmeticArithmeticV2922At20353Lifts a44cc9570cc5025e5084943e07a9fd700b6bf04417cb3d86772e067dcdb3c96b
+free-fifth bounded arithmetic receipt arithmeticArithmeticV2922At20353Outer e5eb7cbf794375cf3545c31c00fdb617ab15d23d4331077f6b1aac27fda6edbf
+free-fifth bounded arithmetic receipt arithmeticStarV11447At25873Lifts 22d0f925eb1fb1b6cb995a9bfa3d4294c35d0d05bbef4a76e30d7e353df92f54
+free-fifth bounded arithmetic receipt arithmeticStarV11447At25873Outer cff620991a870c566767d05a3ba36def44c9a95270198703da6606aaa17d4e1b
+free-fifth bounded arithmetic receipt arithmeticStarV14426At25873Lifts 2806afb9091a3e8b593e945be2d888848f1717d486011aba09b778c9d2836e32
+free-fifth bounded arithmetic receipt arithmeticStarV14426At25873Outer e1f0706b2c5c2865de2a60c941cdc4234a76d9ae1950e8f8a500914cd7ed6ebf
+free-fifth bounded arithmetic receipt arithmeticStarV17431At20353Lifts 6891635ac3465373e9b22eb76a9962bbfee68a18340a3154d9a2bf6e8cd3dada
+free-fifth bounded arithmetic receipt arithmeticStarV17431At20353Outer fd7420f776f9613d4ac2cb456c809b9a5c0103aa46b1c704e0b2ba2327f5b9a1
+free-fifth bounded arithmetic receipt arithmeticStarV2922At20353Lifts 7ae98ce253d02e0e2aee63e8faaaef5df81720faeadb9e1e29e3e05bc0dc9f63
+free-fifth bounded arithmetic receipt arithmeticStarV2922At20353Outer 0d2c13394aaa975da4d28daf11518fd4d12c3fc8268df7d6c13f589a4ca97de8
+free-fifth bounded arithmetic receipt starArithmeticV11447At25873Lifts 2caa8cde53ac4fbccbd174bcc799660296b567aa92ab210d7979a48804519e40
+free-fifth bounded arithmetic receipt starArithmeticV14426At25873Lifts 2caa8cde53ac4fbccbd174bcc799660296b567aa92ab210d7979a48804519e40
+free-fifth bounded arithmetic receipt starArithmeticV17431At20353Lifts 96c23b4128d7324832a0ad38eb75a13b5820d0d856b744ae466dd85a1c026ae6
+free-fifth bounded arithmetic receipt starArithmeticV2922At20353Lifts 96c23b4128d7324832a0ad38eb75a13b5820d0d856b744ae466dd85a1c026ae6
+free-fifth bounded arithmetic receipt starStarV11447At25873Lifts 2404378c89866c23e4259c43375d65638a3dc15b21cd3abe439e8d7befad36d9
+free-fifth bounded arithmetic receipt starStarV14426At25873Lifts 2404378c89866c23e4259c43375d65638a3dc15b21cd3abe439e8d7befad36d9
+free-fifth bounded arithmetic receipt starStarV17431At20353Lifts ecdb9cb96c866303dc23227019511cc51c5837131c40b4f2c54d98342163e3a1
+free-fifth bounded arithmetic receipt starStarV2922At20353Lifts ecdb9cb96c866303dc23227019511cc51c5837131c40b4f2c54d98342163e3a1

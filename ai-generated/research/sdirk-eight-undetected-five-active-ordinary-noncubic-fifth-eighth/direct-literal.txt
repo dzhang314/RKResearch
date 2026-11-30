@@ -1,0 +1,25 @@
+full physical bivariate star mask cubic grades (0, 0, 6, 3, 0, 3) a (0, 0, 6, 0, 0, 3) raw (0, 0, 27, 0, 0, 12) new (0, 0, 15, 0, 0, 6) paid g 0
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+independent universal raw ordinary rank-one Hankel support 28921 star removed physical g power 0 resultant degrees (40, 0, 16) (40, 0, 16) squarefree mask (15, 0, 6)
+original noncubic fifth, full grades, all common residues and genuine sixth/seventh star star 28921 6095 [114, 114] 114
+full physical bivariate arithmetic mask cubic grades (0, 0, 6, 3, 0, 3) a (0, 0, 6, 0, 0, 3) raw (0, 0, 36, 0, 0, 15) new (0, 0, 30, 0, 0, 12) paid g 0
+independent universal raw ordinary rank-one Hankel support 28921 arithmetic removed physical g power 0 resultant degrees (40, 0, 16) (40, 0, 16) squarefree mask (30, 0, 12)
+original noncubic fifth, full grades, all common residues and genuine sixth/seventh star arithmetic 28921 6095 [228, 228] 228
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+original g,y fourth projections; before and after the double monic cubic compensation [(12, 21), (12, 23), (12, 15), (12, 17)]
+original noncubic fifth, full grades, all common residues and genuine sixth/seventh arithmetic star 28921 6095 [297, 327] 207
+original noncubic fifth, full grades, all common residues and genuine sixth/seventh arithmetic arithmetic 28921 6095 [594, 654] 414
+original noncubic fifth, full grades, all common residues and genuine sixth/seventh star star 28921 22826 [114, 114] 114
+original noncubic fifth, full grades, all common residues and genuine sixth/seventh star arithmetic 28921 22826 [228, 228] 228
+original noncubic fifth, full grades, all common residues and genuine sixth/seventh arithmetic star 28921 22826 [297, 327] 207
+original noncubic fifth, full grades, all common residues and genuine sixth/seventh arithmetic arithmetic 28921 22826 [594, 654] 414
+independent universal raw ordinary rank-one Hankel support 38833 star removed physical g power 0 resultant degrees (40, 0, 16) (40, 0, 16) squarefree mask (15, 0, 6)
+original noncubic fifth, full grades, all common residues and genuine sixth/seventh star star 38833 11785 [114, 114] 114
+independent universal raw ordinary rank-one Hankel support 38833 arithmetic removed physical g power 0 resultant degrees (40, 0, 16) (40, 0, 16) squarefree mask (30, 0, 12)
+original noncubic fifth, full grades, all common residues and genuine sixth/seventh star arithmetic 38833 11785 [228, 228] 228
+original noncubic fifth, full grades, all common residues and genuine sixth/seventh arithmetic star 38833 11785 [297, 327] 207
+original noncubic fifth, full grades, all common residues and genuine sixth/seventh arithmetic arithmetic 38833 11785 [594, 654] 414
+original noncubic fifth, full grades, all common residues and genuine sixth/seventh star star 38833 27048 [114, 114] 114
+original noncubic fifth, full grades, all common residues and genuine sixth/seventh star arithmetic 38833 27048 [228, 228] 228
+original noncubic fifth, full grades, all common residues and genuine sixth/seventh arithmetic star 38833 27048 [297, 327] 207
+original noncubic fifth, full grades, all common residues and genuine sixth/seventh arithmetic arithmetic 38833 27048 [594, 654] 414

@@ -1,0 +1,21 @@
+coprime generic fifth s/g True 0 (0, 21, 24, 0, 1) (0, 7, 12, 0, 1) [0, 0, 6, 0, 0, 0, 0, 1]
+literal three strict delivery taps at two fifth amplitudes; held-out grid 38833 11785 True 0 36
+coprime generic fifth s/g True 1 (0, 21, 24, 0, 1) (0, 7, 12, 0, 1) [0, 0, 0, 6, 0, 0, 0, 1]
+literal three strict delivery taps at two fifth amplitudes; held-out grid 38833 11785 True 1 36
+coprime generic fifth s/g False 0 (0, 21, 24, 0, 1) (0, 7, 12, 0, 1) [0, 0, 6, 0, 0, 0, 0, 1]
+literal three strict delivery taps at two fifth amplitudes; held-out grid 38833 11785 False 0 36
+coprime generic fifth s/g False 1 (0, 21, 24, 0, 1) (0, 7, 12, 0, 1) [0, 0, 0, 6, 0, 0, 0, 1]
+literal three strict delivery taps at two fifth amplitudes; held-out grid 38833 11785 False 1 36
+literal three strict delivery taps at two fifth amplitudes; held-out grid 38833 27048 True 0 36
+literal three strict delivery taps at two fifth amplitudes; held-out grid 38833 27048 True 1 36
+literal three strict delivery taps at two fifth amplitudes; held-out grid 38833 27048 False 0 36
+literal three strict delivery taps at two fifth amplitudes; held-out grid 38833 27048 False 1 36
+literal three strict delivery taps at two fifth amplitudes; held-out grid 39503 14094 True 0 36
+literal three strict delivery taps at two fifth amplitudes; held-out grid 39503 14094 True 1 36
+literal three strict delivery taps at two fifth amplitudes; held-out grid 39503 14094 False 0 36
+literal three strict delivery taps at two fifth amplitudes; held-out grid 39503 14094 False 1 36
+literal three strict delivery taps at two fifth amplitudes; held-out grid 39503 25409 True 0 36
+literal three strict delivery taps at two fifth amplitudes; held-out grid 39503 25409 True 1 36
+literal three strict delivery taps at two fifth amplitudes; held-out grid 39503 25409 False 0 36
+literal three strict delivery taps at two fifth amplitudes; held-out grid 39503 25409 False 1 36
+two exact rear pole resultants reproduced

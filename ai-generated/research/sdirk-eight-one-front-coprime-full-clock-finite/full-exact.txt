@@ -1,0 +1,44 @@
+coprime generic fifth s/g True 0 (0, 21, 24, 0, 1) (0, 7, 12, 0, 1) [0, 0, 6, 0, 0, 0, 0, 1]
+original primitive tilted-independent fourth/fifth, no vertical exceptional center True 0 (7, 12) (3, 3, 0) star-linear+quadratic
+coprime generic fifth s/g True 1 (0, 21, 24, 0, 1) (0, 7, 12, 0, 1) [0, 0, 0, 6, 0, 0, 0, 1]
+original primitive tilted-independent fourth/fifth, no vertical exceptional center True 1 (7, 12) (3, 3, 0) star-linear+quadratic
+coprime generic fifth s/g False 0 (0, 21, 24, 0, 1) (0, 7, 12, 0, 1) [0, 0, 6, 0, 0, 0, 0, 1]
+original primitive tilted-independent fourth/fifth, no vertical exceptional center False 0 (7, 12) (3, 3, 0) cubic
+coprime generic fifth s/g False 1 (0, 21, 24, 0, 1) (0, 7, 12, 0, 1) [0, 0, 0, 6, 0, 0, 0, 1]
+original primitive tilted-independent fourth/fifth, no vertical exceptional center False 1 (7, 12) (3, 3, 0) cubic
+original front/finite rear checked gate ArithmeticPoleAt20353 72a590b4ac9facedf1c1e631362c16f51d0ab7b9c0055a4196fbb8e1850f7998
+original front/finite rear checked gate ArithmeticPoleAt28921 dbac8741d2ac9f8c268b365cab4eb99a664944912f870d373bbbeca9f350d764
+original front/finite rear checked gate StarPoleAt20353 eb8b6f2ad3cd5bebfddf8c5b845dc0f5fc57e4f49e3085449fa0277d25d2b8fe
+original front/finite rear checked gate StarPoleAt28921 3a804600eadbb896398e2f00821a113358bf5f3f7836e23d77680a5c0b6af8fb
+original front/finite rear checked gate arithmeticSecondFifthV17431At20353 826602a3d4db2194aca4479e5d6d05029d1bb7f181810c100e36e61cc6ec362c
+original front/finite rear checked gate arithmeticSecondFifthV22826At28921 bf3b966c9a4981d5c87f10dd2624dc932b16ef0601c41acba2859733c56e9150
+original front/finite rear checked gate arithmeticSecondFifthV2922At20353 1044afad92a45c0c7d5d7b58d11d7bf832419ab5caa8244b09d948c0f495724e
+original front/finite rear checked gate arithmeticSecondFifthV6095At28921 52c7cfd92dc0daded5eacb3942df22c283652af42c2a3557ea1c857cc126caa9
+original front/finite rear checked gate arithmeticSecondFourthV17431At20353 fc4e0e4f247c418e367189f95a61ac98a3ba5a07e87b7217b005e1180acc34ea
+original front/finite rear checked gate arithmeticSecondFourthV22826At28921 6e96378ca3115435a3aac39a55e526fdae2c6421415fbb75f154dc2d3a337124
+original front/finite rear checked gate arithmeticSecondFourthV2922At20353 9d9c3b1a9e7c2153d64bb4d070f347e495a6307eed90a2a647df36038e732e5e
+original front/finite rear checked gate arithmeticSecondFourthV6095At28921 9a798d72dbc9af0bd1f356f07b76555bc63c5f95af99b5daff68d69da8c24b63
+original front/finite rear checked gate arithmeticThirdFifthV17431At20353 4d6371a9a674a9b7f2334824a692939524752a6b7847f3b72642f4b4f177eb7b
+original front/finite rear checked gate arithmeticThirdFifthV22826At28921 c31baf77cb2d33282d60864d2c80abcfb54f67c147ce183d1f8db5d607170023
+original front/finite rear checked gate arithmeticThirdFifthV2922At20353 a53771242876d14f789f0ec6dae0a6137c0728ff78a6e5f2cba2a2641ede2482
+original front/finite rear checked gate arithmeticThirdFifthV6095At28921 5c34b1f79ecdd32f07cad860867750082ab71d72afb4330d48f7c6a119ee3e37
+original front/finite rear checked gate arithmeticThirdFourthV17431At20353 a00be99d5c1529245e339df9612c579d7972c8beb5b10440303b26c723ec739d
+original front/finite rear checked gate arithmeticThirdFourthV22826At28921 d1ee878857acae712a14d1b68c68fca08ea255777c464bb1d0efc162030b9831
+original front/finite rear checked gate arithmeticThirdFourthV2922At20353 fa3b990e3ef27ca67566a90e78d5b1764ab79b3cf51fa66940c6e52c48131a6f
+original front/finite rear checked gate arithmeticThirdFourthV6095At28921 a1bcc6b06225c435bb4cb246c2d83c470a8fc3bfb8dcf994d6083b98d2c62f92
+original front/finite rear checked gate starSecondFifthV17431At20353 ee14a9242219aca25a75e178e84fccbab577303bff3448d4c612646f50fb85b6
+original front/finite rear checked gate starSecondFifthV22826At28921 ccc71454044aae35413682fe625e4391482168bf8a1126ea7afffcc125def2f7
+original front/finite rear checked gate starSecondFifthV2922At20353 ba717ceeddf0213d545d389a5e0c81ab27621ddbec131dafb58d4be37a268fff
+original front/finite rear checked gate starSecondFifthV6095At28921 5fe541ac81f353c19e1530edc2f70e677ede4189e94e79e22dd36e8b689d35f0
+original front/finite rear checked gate starSecondFourthV17431At20353 2c0755ca7c11b73fb4720f61432511b110be04ab050605763278488b6976827c
+original front/finite rear checked gate starSecondFourthV22826At28921 f9de29c4e3fb31683e943817056fda4869e4ead36a4f39a4a89effc27f5150e1
+original front/finite rear checked gate starSecondFourthV2922At20353 cb170d2fe0ceb619ae13bafbd172a189e7f43fe93582cc9b4fe8bf9d6b1bd159
+original front/finite rear checked gate starSecondFourthV6095At28921 a0844abaaaabe0cd9854009ef7aac7a5410fa8db05416a6b04a8f6e7d4c0db97
+original front/finite rear checked gate starThirdFifthV17431At20353 ba717ceeddf0213d545d389a5e0c81ab27621ddbec131dafb58d4be37a268fff
+original front/finite rear checked gate starThirdFifthV22826At28921 5fe541ac81f353c19e1530edc2f70e677ede4189e94e79e22dd36e8b689d35f0
+original front/finite rear checked gate starThirdFifthV2922At20353 ee14a9242219aca25a75e178e84fccbab577303bff3448d4c612646f50fb85b6
+original front/finite rear checked gate starThirdFifthV6095At28921 ccc71454044aae35413682fe625e4391482168bf8a1126ea7afffcc125def2f7
+original front/finite rear checked gate starThirdFourthV17431At20353 cb170d2fe0ceb619ae13bafbd172a189e7f43fe93582cc9b4fe8bf9d6b1bd159
+original front/finite rear checked gate starThirdFourthV22826At28921 a0844abaaaabe0cd9854009ef7aac7a5410fa8db05416a6b04a8f6e7d4c0db97
+original front/finite rear checked gate starThirdFourthV2922At20353 2c0755ca7c11b73fb4720f61432511b110be04ab050605763278488b6976827c
+original front/finite rear checked gate starThirdFourthV6095At28921 f9de29c4e3fb31683e943817056fda4869e4ead36a4f39a4a89effc27f5150e1

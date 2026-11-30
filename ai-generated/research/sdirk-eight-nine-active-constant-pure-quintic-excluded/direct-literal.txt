@@ -1,0 +1,44 @@
+degrees True True 5 5 0
+direct six-peg degree-nine coefficient solve at physical sites vs full consistency 20353 2922 True True []
+degrees True False 5 5 6
+direct six-peg degree-nine coefficient solve at physical sites vs full consistency 20353 2922 True False [(('inconsistent six physical pegs', 0), 90)]
+degrees False True 1 5 2
+degrees False True 2 5 2
+degrees False True 2 5 2
+direct six-peg degree-nine coefficient solve at physical sites vs full consistency 20353 2922 False True [(('inconsistent six physical pegs', 0), 30)]
+degrees False False 1 5 5
+degrees False False 2 5 5
+degrees False False 2 5 5
+direct six-peg degree-nine coefficient solve at physical sites vs full consistency 20353 2922 False False [(('inconsistent six physical pegs', 0), 75)]
+degrees True True 5 5 0
+direct six-peg degree-nine coefficient solve at physical sites vs full consistency 20353 17431 True True []
+degrees True False 5 5 6
+direct six-peg degree-nine coefficient solve at physical sites vs full consistency 20353 17431 True False [(('inconsistent six physical pegs', 0), 90)]
+degrees False True 1 5 2
+degrees False True 4 5 2
+direct six-peg degree-nine coefficient solve at physical sites vs full consistency 20353 17431 False True [(('inconsistent six physical pegs', 0), 30)]
+degrees False False 1 5 5
+degrees False False 4 5 5
+direct six-peg degree-nine coefficient solve at physical sites vs full consistency 20353 17431 False False [(('inconsistent six physical pegs', 0), 75)]
+degrees True True 1 5 0
+degrees True True 4 5 0
+direct six-peg degree-nine coefficient solve at physical sites vs full consistency 28921 6095 True True []
+degrees True False 1 5 6
+degrees True False 4 5 6
+direct six-peg degree-nine coefficient solve at physical sites vs full consistency 28921 6095 True False [(('inconsistent six physical pegs', 0), 90)]
+degrees False True 5 5 2
+direct six-peg degree-nine coefficient solve at physical sites vs full consistency 28921 6095 False True [(('inconsistent six physical pegs', 0), 30)]
+degrees False False 5 5 5
+direct six-peg degree-nine coefficient solve at physical sites vs full consistency 28921 6095 False False [(('inconsistent six physical pegs', 0), 75)]
+degrees True True 1 5 0
+degrees True True 4 5 0
+direct six-peg degree-nine coefficient solve at physical sites vs full consistency 28921 22826 True True []
+degrees True False 1 5 6
+degrees True False 4 5 6
+direct six-peg degree-nine coefficient solve at physical sites vs full consistency 28921 22826 True False [(('inconsistent six physical pegs', 0), 90)]
+degrees False True 2 5 2
+degrees False True 3 5 2
+direct six-peg degree-nine coefficient solve at physical sites vs full consistency 28921 22826 False True [(('inconsistent six physical pegs', 0), 30)]
+degrees False False 2 5 5
+degrees False False 3 5 5
+direct six-peg degree-nine coefficient solve at physical sites vs full consistency 28921 22826 False False [(('inconsistent six physical pegs', 0), 75)]

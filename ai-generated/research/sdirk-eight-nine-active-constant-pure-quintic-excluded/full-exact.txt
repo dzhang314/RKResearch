@@ -1,0 +1,32 @@
+original quintic diagonal component / paid rear True 5 True 0
+nine-active quintic six pegs and five coefficient rows 30119 4375 True True [] []
+original quintic diagonal component / paid rear True 5 False 6
+nine-active quintic six pegs and five coefficient rows 30119 4375 True False [(((), 0), 90)] [(('five coefficient rows', 0), 90)]
+original quintic diagonal component / paid rear False 5 True 2
+nine-active quintic six pegs and five coefficient rows 30119 4375 False True [(((), 0), 30)] [(('five coefficient rows', 0), 30)]
+original quintic diagonal component / paid rear False 5 False 5
+nine-active quintic six pegs and five coefficient rows 30119 4375 False False [(((), 0), 75)] [(('five coefficient rows', 0), 75)]
+nine-active quintic six pegs and five coefficient rows 30119 25744 True True [] []
+nine-active quintic six pegs and five coefficient rows 30119 25744 True False [(((), 0), 90)] [(('five coefficient rows', 0), 90)]
+nine-active quintic six pegs and five coefficient rows 30119 25744 False True [(((), 0), 30)] [(('five coefficient rows', 0), 30)]
+nine-active quintic six pegs and five coefficient rows 30119 25744 False False [(((), 0), 75)] [(('five coefficient rows', 0), 75)]
+nine-active quintic six pegs and five coefficient rows 30137 8208 True True [] []
+nine-active quintic six pegs and five coefficient rows 30137 8208 True False [(((), 0), 90)] [(('five coefficient rows', 0), 90)]
+nine-active quintic six pegs and five coefficient rows 30137 8208 False True [(((), 0), 30)] [(('five coefficient rows', 0), 30)]
+nine-active quintic six pegs and five coefficient rows 30137 8208 False False [(((), 0), 75)] [(('five coefficient rows', 0), 75)]
+nine-active quintic six pegs and five coefficient rows 30137 21929 True True [] []
+nine-active quintic six pegs and five coefficient rows 30137 21929 True False [(((), 0), 90)] [(('five coefficient rows', 0), 90)]
+nine-active quintic six pegs and five coefficient rows 30137 21929 False True [(((), 0), 30)] [(('five coefficient rows', 0), 30)]
+nine-active quintic six pegs and five coefficient rows 30137 21929 False False [(((), 0), 75)] [(('five coefficient rows', 0), 75)]
+nine-live true fourth and six-peg quintic nodal norm receipt aav21929At30137 6f64e8bce2966361c883a48aa9b3cc3b534435e1d7588ae6e95fb75dd5418694
+nine-live true fourth and six-peg quintic nodal norm receipt aav25744At30119 357126247d6ba171f125d96454e6fa2eb99065c6cea6a827960a706c82ab86c7
+nine-live true fourth and six-peg quintic nodal norm receipt aav4375At30119 21da1cc583691162f36fc4eac9e2eb3491210e662af18da17c2474ca7a414044
+nine-live true fourth and six-peg quintic nodal norm receipt aav8208At30137 ea317a0ec431aece3f2c07d6a67abc0f6323f5434250edfd7a9593a10fc90169
+nine-live true fourth and six-peg quintic nodal norm receipt asv21929At30137 bbb153bc480603f7626f95e72637f65b00da3d811e0fb276356354524077442c
+nine-live true fourth and six-peg quintic nodal norm receipt asv25744At30119 fb1bf50f084c506a8e10cd449d47505b28a24e6d14c02c74c496c6ceaa400874
+nine-live true fourth and six-peg quintic nodal norm receipt asv4375At30119 5d813440d47fa8b14302b80cf16f37f8d0e3180bb3616dbb32038ea99f98bf7f
+nine-live true fourth and six-peg quintic nodal norm receipt asv8208At30137 c2ab2a10c29661c42af00048454b5457f182fe62cb639142875620bc1ea2e23d
+nine-live true fourth and six-peg quintic nodal norm receipt sav21929At30137 006be6d19b49412a8795477c4c09158afa5730202b0a1e8af78179e050089cc6
+nine-live true fourth and six-peg quintic nodal norm receipt sav25744At30119 caaca74bffa42d83c70e066db27b6dde786d998cfb8795a363648b1f46e9a1ea
+nine-live true fourth and six-peg quintic nodal norm receipt sav4375At30119 caaca74bffa42d83c70e066db27b6dde786d998cfb8795a363648b1f46e9a1ea
+nine-live true fourth and six-peg quintic nodal norm receipt sav8208At30137 006be6d19b49412a8795477c4c09158afa5730202b0a1e8af78179e050089cc6

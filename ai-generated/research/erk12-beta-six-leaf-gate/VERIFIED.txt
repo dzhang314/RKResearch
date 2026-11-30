@@ -1,0 +1,1 @@
+True rooted leaf six gates, D(1)/D(2), signed group algebra, and two-helper square verified.

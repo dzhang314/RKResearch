@@ -1,0 +1,1 @@
+Regular collision determinant and all three singular κ payoffs checked exactly.

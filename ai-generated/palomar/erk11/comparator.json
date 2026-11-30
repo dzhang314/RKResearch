@@ -3,6 +3,5 @@
   "solution_module": "Solution",
   "theorem_names": ["erk_order_eleven_lower", "erk_order_eleven_attained"],
   "definition_names": [],
-  "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"],
-  "external_kernels": {"nanoda": ["nanoda_bin"]}
+  "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"]
 }

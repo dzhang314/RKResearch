@@ -16,4 +16,4 @@ lake build +Challenge:olean +Solution:olean
 lake comparator --config comparator.json
 ```
 
-The second command requires Linux with Bubblewrap and the configured NanoDa executable on `PATH`. The allowed axioms are `propext`, `Classical.choice`, and `Quot.sound`. The certificate is covered by the repository's Apache-2.0 license.
+The second command requires Linux with Bubblewrap. Palomar configures its own Lean kernel and NanoDa checks; its submission configuration does not accept a user-supplied kernel command. The allowed axioms are `propext`, `Classical.choice`, and `Quot.sound`. The certificate is covered by the repository's Apache-2.0 license.

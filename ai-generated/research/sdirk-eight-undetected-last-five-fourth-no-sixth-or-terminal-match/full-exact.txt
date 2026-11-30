@@ -1,0 +1,74 @@
+full physical bivariate star mask cubic grades (0, 0, 6, 3, 0, 3) a (0, 0, 6, 0, 0, 3) raw (0, 0, 27, 0, 0, 12) new (0, 0, 15, 0, 0, 6) paid g 0
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+generic nonzero head; true sixth projection after d compensation star (0, 0, 12, 8, 7, 0) [(-1, -1, -1, -1, -1, -1), (0, 0, 4, 0, 1, 0), (0, 0, 4, 0, 3, 0)] F0,F1 [(0, 0, 4, 4, 2, 0), (0, 0, 4, 4, 3, 0)]
+actual s=ordinary star sixth paid [('H', 2)] original (g,z) (12, 9)
+degree-exact fixed physical fourth-ordinary match; both independent residues unit star star 20353 2922 sixth gamma 207 irreducibles [(1, 1), (4, 1), (7, 1), (14, 1), (15, 2), (27, 1), (34, 1), (35, 1), (55, 1)]
+actual s=ordinary star last paid [] original (g,z) (19, 8)
+degree-exact fixed physical fourth-ordinary match; both independent residues unit star star 20353 2922 last gamma 234 irreducibles [(1, 3), (3, 1), (4, 2), (5, 1), (7, 1), (8, 1), (9, 1), (18, 1), (78, 1), (95, 1)]
+full physical bivariate arithmetic mask cubic grades (0, 0, 6, 3, 0, 3) a (0, 0, 6, 0, 0, 3) raw (0, 0, 36, 0, 0, 15) new (0, 0, 30, 0, 0, 12) paid g 0
+degree-exact fixed physical fourth-ordinary match; both independent residues unit star arithmetic 20353 2922 sixth gamma 414 irreducibles [(1, 8), (2, 4), (3, 1), (5, 1), (6, 2), (8, 3), (10, 3), (13, 2), (20, 1), (30, 1), (42, 1), (50, 1), (156, 1)]
+degree-exact fixed physical fourth-ordinary match; both independent residues unit star arithmetic 20353 2922 last gamma 468 irreducibles [(1, 2), (2, 3), (3, 2), (4, 1), (6, 1), (7, 2), (14, 1), (18, 1), (26, 1), (36, 1), (60, 1), (63, 1), (91, 1), (122, 1)]
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+generic nonzero head; true sixth projection after d compensation arithmetic (1, 0, 12, 8, 7, 0) [(1, 0, 4, 0, 0, 0), (1, 0, 4, 0, 2, 0), (1, 0, 4, 0, 3, 0)] F0,F1 [(1, 0, 4, 4, 2, 0), (1, 0, 4, 4, 3, 0)]
+actual s=ordinary arithmetic sixth paid [('H', 2)] original (g,z) (12, 9)
+degree-exact fixed physical fourth-ordinary match; both independent residues unit arithmetic star 20353 2922 sixth gamma 207 irreducibles [(1, 1), (15, 1), (17, 1), (23, 1), (62, 1), (89, 1)]
+actual s=ordinary arithmetic last paid [] original (g,z) (19, 8)
+degree-exact fixed physical fourth-ordinary match; both independent residues unit arithmetic star 20353 2922 last gamma 234 irreducibles [(1, 1), (2, 1), (13, 1), (16, 1), (32, 1), (41, 1), (51, 1), (78, 1)]
+degree-exact fixed physical fourth-ordinary match; both independent residues unit arithmetic arithmetic 20353 2922 sixth gamma 414 irreducibles [(1, 2), (3, 2), (5, 1), (7, 1), (20, 1), (30, 1), (40, 1), (304, 1)]
+degree-exact fixed physical fourth-ordinary match; both independent residues unit arithmetic arithmetic 20353 2922 last gamma 468 irreducibles [(1, 2), (3, 1), (5, 1), (6, 2), (9, 1), (11, 1), (23, 1), (31, 1), (56, 1), (316, 1)]
+degree-exact fixed physical fourth-ordinary match; both independent residues unit star star 20353 17431 sixth gamma 207 irreducibles [(1, 1), (4, 1), (7, 1), (14, 1), (15, 2), (27, 1), (34, 1), (35, 1), (55, 1)]
+degree-exact fixed physical fourth-ordinary match; both independent residues unit star star 20353 17431 last gamma 234 irreducibles [(1, 3), (3, 1), (4, 2), (5, 1), (7, 1), (8, 1), (9, 1), (18, 1), (78, 1), (95, 1)]
+degree-exact fixed physical fourth-ordinary match; both independent residues unit star arithmetic 20353 17431 sixth gamma 414 irreducibles [(1, 8), (2, 4), (3, 1), (5, 1), (6, 2), (8, 3), (10, 3), (13, 2), (20, 1), (30, 1), (42, 1), (50, 1), (156, 1)]
+degree-exact fixed physical fourth-ordinary match; both independent residues unit star arithmetic 20353 17431 last gamma 468 irreducibles [(1, 2), (2, 3), (3, 2), (4, 1), (6, 1), (7, 2), (14, 1), (18, 1), (26, 1), (36, 1), (60, 1), (63, 1), (91, 1), (122, 1)]
+degree-exact fixed physical fourth-ordinary match; both independent residues unit arithmetic star 20353 17431 sixth gamma 207 irreducibles [(2, 2), (16, 1), (57, 1), (58, 1), (72, 1)]
+degree-exact fixed physical fourth-ordinary match; both independent residues unit arithmetic star 20353 17431 last gamma 234 irreducibles [(3, 1), (7, 1), (42, 1), (49, 1), (133, 1)]
+degree-exact fixed physical fourth-ordinary match; both independent residues unit arithmetic arithmetic 20353 17431 sixth gamma 414 irreducibles [(2, 1), (8, 1), (9, 1), (11, 1), (15, 1), (20, 1), (30, 1), (31, 1), (38, 1), (58, 1), (76, 1), (116, 1)]
+degree-exact fixed physical fourth-ordinary match; both independent residues unit arithmetic arithmetic 20353 17431 last gamma 468 irreducibles [(1, 2), (3, 2), (6, 2), (7, 1), (10, 1), (21, 1), (22, 1), (30, 1), (70, 1), (76, 1), (95, 1), (117, 1)]
+degree-exact fixed physical fourth-ordinary match; both independent residues unit star star 28921 6095 sixth gamma 207 irreducibles [(1, 3), (2, 2), (4, 1), (6, 1), (8, 1), (19, 1), (25, 1), (49, 1), (89, 1)]
+degree-exact fixed physical fourth-ordinary match; both independent residues unit star star 28921 6095 last gamma 234 irreducibles [(1, 1), (2, 3), (3, 1), (5, 1), (8, 2), (10, 1), (15, 1), (42, 1), (48, 1), (88, 1)]
+degree-exact fixed physical fourth-ordinary match; both independent residues unit star arithmetic 28921 6095 sixth gamma 414 irreducibles [(1, 5), (2, 2), (3, 3), (5, 1), (7, 2), (8, 1), (10, 1), (18, 1), (27, 1), (30, 1), (35, 1), (43, 1), (92, 1), (114, 1)]
+degree-exact fixed physical fourth-ordinary match; both independent residues unit star arithmetic 28921 6095 last gamma 468 irreducibles [(1, 4), (2, 1), (4, 1), (5, 1), (9, 2), (12, 1), (13, 3), (19, 1), (22, 1), (33, 1), (42, 1), (47, 1), (60, 1), (161, 1)]
+degree-exact fixed physical fourth-ordinary match; both independent residues unit arithmetic star 28921 6095 sixth gamma 207 irreducibles [(1, 2), (4, 1), (16, 1), (34, 1), (75, 1), (76, 1)]
+degree-exact fixed physical fourth-ordinary match; both independent residues unit arithmetic star 28921 6095 last gamma 234 irreducibles [(3, 1), (4, 1), (7, 1), (15, 1), (205, 1)]
+degree-exact fixed physical fourth-ordinary match; both independent residues unit arithmetic arithmetic 28921 6095 sixth gamma 414 irreducibles [(1, 1), (3, 1), (5, 1), (35, 1), (38, 1), (51, 1), (73, 1), (208, 1)]
+degree-exact fixed physical fourth-ordinary match; both independent residues unit arithmetic arithmetic 28921 6095 last gamma 468 irreducibles [(1, 2), (6, 1), (8, 2), (9, 1), (11, 1), (17, 1), (26, 1), (110, 1), (116, 1), (155, 1)]
+degree-exact fixed physical fourth-ordinary match; both independent residues unit star star 28921 22826 sixth gamma 207 irreducibles [(1, 3), (2, 2), (4, 1), (6, 1), (8, 1), (19, 1), (25, 1), (49, 1), (89, 1)]
+degree-exact fixed physical fourth-ordinary match; both independent residues unit star star 28921 22826 last gamma 234 irreducibles [(1, 1), (2, 3), (3, 1), (5, 1), (8, 2), (10, 1), (15, 1), (42, 1), (48, 1), (88, 1)]
+degree-exact fixed physical fourth-ordinary match; both independent residues unit star arithmetic 28921 22826 sixth gamma 414 irreducibles [(1, 5), (2, 2), (3, 3), (5, 1), (7, 2), (8, 1), (10, 1), (18, 1), (27, 1), (30, 1), (35, 1), (43, 1), (92, 1), (114, 1)]
+degree-exact fixed physical fourth-ordinary match; both independent residues unit star arithmetic 28921 22826 last gamma 468 irreducibles [(1, 4), (2, 1), (4, 1), (5, 1), (9, 2), (12, 1), (13, 3), (19, 1), (22, 1), (33, 1), (42, 1), (47, 1), (60, 1), (161, 1)]
+degree-exact fixed physical fourth-ordinary match; both independent residues unit arithmetic star 28921 22826 sixth gamma 207 irreducibles [(2, 1), (4, 1), (5, 1), (196, 1)]
+degree-exact fixed physical fourth-ordinary match; both independent residues unit arithmetic star 28921 22826 last gamma 234 irreducibles [(2, 1), (4, 2), (5, 1), (7, 1), (8, 1), (16, 1), (31, 1), (64, 1), (93, 1)]
+degree-exact fixed physical fourth-ordinary match; both independent residues unit arithmetic arithmetic 28921 22826 sixth gamma 414 irreducibles [(1, 2), (2, 1), (3, 1), (4, 1), (7, 1), (12, 1), (14, 1), (20, 1), (22, 1), (61, 1), (89, 1), (178, 1)]
+degree-exact fixed physical fourth-ordinary match; both independent residues unit arithmetic arithmetic 28921 22826 last gamma 468 irreducibles [(3, 1), (7, 1), (8, 1), (30, 1), (33, 1), (55, 1), (72, 1), (122, 1), (138, 1)]
+physical fourth endpoint, weighted terminal cardinal receipt arithmeticArithmeticFourthAtLastV17431At20353 d6edc1b53963d2a04b5962a7c706c70bd7c0ffcd7ec1c08c2714304683bc6d0b
+physical fourth endpoint, weighted terminal cardinal receipt arithmeticArithmeticFourthAtLastV22826At28921 f0cfc5c3187838f4a17c5369c7ea3fe7e6a84326c95edfca07d8a5ccfaca362f
+physical fourth endpoint, weighted terminal cardinal receipt arithmeticArithmeticFourthAtLastV2922At20353 83f7fa933b4119cca99af5db3e7080774b6bec6967814011a5f0a1fa9a2eac1e
+physical fourth endpoint, weighted terminal cardinal receipt arithmeticArithmeticFourthAtLastV6095At28921 a3f01b5e089391bd17851c669804ad0eb6efa4632748ccf4da9c2f7683c0c4dc
+physical fourth endpoint, weighted terminal cardinal receipt arithmeticArithmeticFourthAtSixthV17431At20353 6faf16a2c4169c504d283de2255bf78ac008dd9b115278af8abd1b0b2bebe292
+physical fourth endpoint, weighted terminal cardinal receipt arithmeticArithmeticFourthAtSixthV22826At28921 b374e24f92fdf344515d3928a0ade3a2cd11e24a29e9789e1fc8587e1fd2d308
+physical fourth endpoint, weighted terminal cardinal receipt arithmeticArithmeticFourthAtSixthV2922At20353 b4d674bd871813aeaef9dc1b4a5aaf28d137f9384f9e2c804942e85aa887b51f
+physical fourth endpoint, weighted terminal cardinal receipt arithmeticArithmeticFourthAtSixthV6095At28921 277fec69c0b7ca6bf1aea20143f75aaa8b9dc30cb8a03374e3b0c60529e84da7
+physical fourth endpoint, weighted terminal cardinal receipt arithmeticStarFourthAtLastV17431At20353 10892dae4ff161280b24db906e01260c35ce3a01d463e28d0be991a0ffb0e217
+physical fourth endpoint, weighted terminal cardinal receipt arithmeticStarFourthAtLastV22826At28921 620f6190498460fdaf5a5fc96e6064b1abd1e0ebc9b4fcc92c9204036e2dd750
+physical fourth endpoint, weighted terminal cardinal receipt arithmeticStarFourthAtLastV2922At20353 d78a5cdc7272a6a3e53b618cfdfd532f5866db7dbc3b8ff897ff414cb641c062
+physical fourth endpoint, weighted terminal cardinal receipt arithmeticStarFourthAtLastV6095At28921 9abb14deeaf0dea10c7bdfeb60f3b79e40c972d991d35737b9daaf629531950d
+physical fourth endpoint, weighted terminal cardinal receipt arithmeticStarFourthAtSixthV17431At20353 03f8f6a663c4d0c1a018d0b11a99a8f282a3892ccc30d4decc50d805b44c26b0
+physical fourth endpoint, weighted terminal cardinal receipt arithmeticStarFourthAtSixthV22826At28921 9f23d3ed66bd1cec6a8f0256d94ed88653ad39312150c5fdd3285e1de4d79927
+physical fourth endpoint, weighted terminal cardinal receipt arithmeticStarFourthAtSixthV2922At20353 2d99b51225fe7305925fdced535d565266d9d48930ef95fc38b6a3fb52abf238
+physical fourth endpoint, weighted terminal cardinal receipt arithmeticStarFourthAtSixthV6095At28921 6ee6cd91846ecb75c74e4a8a00604998df7b995b68d353b2d75374b8bf7ebd23
+physical fourth endpoint, weighted terminal cardinal receipt starArithmeticFourthAtLastV17431At20353 df16608eb8c091f710c277a39d72ff2b2161f03cd8ffd31d4db75935be49d9e1
+physical fourth endpoint, weighted terminal cardinal receipt starArithmeticFourthAtLastV22826At28921 af8e443b108731dab34cbf19fa738779ca4c4c40a0e1f1e3d543e7c652fec38d
+physical fourth endpoint, weighted terminal cardinal receipt starArithmeticFourthAtLastV2922At20353 df16608eb8c091f710c277a39d72ff2b2161f03cd8ffd31d4db75935be49d9e1
+physical fourth endpoint, weighted terminal cardinal receipt starArithmeticFourthAtLastV6095At28921 af8e443b108731dab34cbf19fa738779ca4c4c40a0e1f1e3d543e7c652fec38d
+physical fourth endpoint, weighted terminal cardinal receipt starArithmeticFourthAtSixthV17431At20353 6e156810124f2d52f6797de76a280747a53acb6c8a697260e1b1fe0c84e986b8
+physical fourth endpoint, weighted terminal cardinal receipt starArithmeticFourthAtSixthV22826At28921 17701c68f590c0d6367e0511b6278790995dfbc36f216a4e355e57fdebd2cc20
+physical fourth endpoint, weighted terminal cardinal receipt starArithmeticFourthAtSixthV2922At20353 6e156810124f2d52f6797de76a280747a53acb6c8a697260e1b1fe0c84e986b8
+physical fourth endpoint, weighted terminal cardinal receipt starArithmeticFourthAtSixthV6095At28921 17701c68f590c0d6367e0511b6278790995dfbc36f216a4e355e57fdebd2cc20
+physical fourth endpoint, weighted terminal cardinal receipt starStarFourthAtLastV17431At20353 5aeaa812b8aa3d5b33088a41bdab92af4584796cae11e7f406c21f32f11ea714
+physical fourth endpoint, weighted terminal cardinal receipt starStarFourthAtLastV22826At28921 8ef2bc4b429e0797ef887b8979050742bd166949b3eec957d654e96de34ebf16
+physical fourth endpoint, weighted terminal cardinal receipt starStarFourthAtLastV2922At20353 84f44756857deb987b5a38567e55d7c3414b5b8c96edeb50b9aa2b366c3fecd3
+physical fourth endpoint, weighted terminal cardinal receipt starStarFourthAtLastV6095At28921 8941a8047205db7aae603f25c94d7458e908a5e4899e68d2441ad7384e17cb92
+physical fourth endpoint, weighted terminal cardinal receipt starStarFourthAtSixthV17431At20353 c587731baeb4c364299ac7d53909d4a80b3c03da7272fd40aae55280aa5602b4
+physical fourth endpoint, weighted terminal cardinal receipt starStarFourthAtSixthV22826At28921 14c3b2f0f02ab9a9946455d92eeb6587f7fd23f8c309eacaa9d6c0874cc09fb4
+physical fourth endpoint, weighted terminal cardinal receipt starStarFourthAtSixthV2922At20353 3fde0b61fb9557b99cc55bebec036fd84caf83cf3d319f4df354e82264b37dca
+physical fourth endpoint, weighted terminal cardinal receipt starStarFourthAtSixthV6095At28921 19af02eaca5a8c16988abfa722f3fd0fee222814bb972ca3203f017b6ea89b0e

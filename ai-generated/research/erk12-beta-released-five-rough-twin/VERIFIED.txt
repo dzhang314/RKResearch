@@ -1,0 +1,20 @@
+Exact degree-12 field, oriented x / matched Radau y: (0.14747688708729598, 0.14747688708729598) (0.2655756032646429, 0.2655756032646429)
+Third donor chosen by exact scalar linear rank-loss equation: (0.5124675432870716, 0.5124675432870716)
+Independent literal actuators through grades six, six, seven, with causal degree-five/six/seven multipliers.
+Strict x,y taps and grade-six donor rank; a_yx (0.11676374790690329, 0.11676374790690329) ; first actual x size-five primitive defect ((), (), (), ())
+True late unit donor, nonzero higher input and two scalar candidates.
+True physical repeated clock; first difference at stage-profile size 8 ; first later twin-contrast transmission at size 9
+Complete actual prefix ranks V7-10: [14, 16, 17, 18] ; sole V10 row annihilates all 1205 original rooted shapes.
+Literal SHA-256 93ff3fd08a82c990cfab92a0316eb98398a33cec5b3a580b8a42a98c6d92ca4a 128639
+Exact degree-12 field, oriented x / matched Radau y: (0.14747688708729598, 0.14747688708729598) (0.2655756032646429, 0.2655756032646429)
+Third donor chosen by exact scalar linear rank-loss equation: (0.5124675432870716, 0.5124675432870716)
+Independent literal actuators through grades six, six, seven, with causal degree-five/six/seven multipliers.
+Strict x,y taps and grade-six donor rank; a_yx (0.11676374790690329, 0.11676374790690329) ; first actual x size-five primitive defect ((), (), (), ())
+True late unit donor, nonzero higher input and two scalar candidates.
+True physical repeated clock; first difference at stage-profile size 9 ; first later twin-contrast transmission at size 10
+Complete actual prefix ranks V7-10: [14, 15, 17, 18] ; sole V10 row annihilates all 1205 original rooted shapes.
+Literal SHA-256 4c95779ed1bd69bb8ca4807f8d83a284445f708670f73a309c3beb3d7095cba8 123309
+Independent original-row replay: 1205 exact V10 checks; true size 8 twin difference and size 9 outward transfer.
+Literal SHA-256 93ff3fd08a82c990cfab92a0316eb98398a33cec5b3a580b8a42a98c6d92ca4a
+Independent original-row replay: 1205 exact V10 checks; true size 9 twin difference and size 10 outward transfer.
+Literal SHA-256 4c95779ed1bd69bb8ca4807f8d83a284445f708670f73a309c3beb3d7095cba8

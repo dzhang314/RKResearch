@@ -1,0 +1,41 @@
+'RKResearch.Certified.Graded.SDIRKSeven.Border.ScalarCrossContacts.hiddenCenter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+'RKResearch.Certified.Graded.SDIRKSeven.Border.actual_clock_stable_double_pure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+'RKResearch.Certified.Graded.SDIRKSeven.Border.actual_clock_stable_pure_off_head' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+'RKResearch.Certified.Graded.SDIRKSeven.Border.actual_clock_stable_rear_A_of_replays' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+'RKResearch.Certified.Graded.SDIRKSeven.Border.actual_double_cubic_pure_contact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+'RKResearch.Certified.Graded.SDIRKSeven.Border.actual_double_cubic_pure_rear_A' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ _private.SDIRKSevenHiddenSimpleLeaf.0.RKResearch.Certified.MixedResidue.AAFour.hiddenSimpleCheckedG._native.native_decide.ax_1_1,
+ _private.SDIRKSevenHiddenSimpleLeaf.0.RKResearch.Certified.MixedResidue.AAFour.hiddenSimpleCheckedZ._native.native_decide.ax_1_1]
+
+'RKResearch.Certified.Graded.SDIRKSeven.Border.actual_double_cubic_pure_rear_A_of_replays' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+'RKResearch.Certified.Graded.SDIRKSeven.Border.actual_five_clock_hidden_double_pure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+'RKResearch.Certified.Graded.SDIRKSeven.Border.actual_hidden_third_arithmetic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+'RKResearch.Certified.SDIRKSevenHiddenScalar.headClone_scalar_rank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

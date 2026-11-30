@@ -1,0 +1,3 @@
+643 [69, 101, 265, 322, 379, 543, 575] 105 paired cases; primitive / cleared products (190, 189) (84, 246)
+673 [122, 129, 309, 337, 365, 545, 552] 105 paired cases; primitive / cleared products (162, 312) (509, 407)
+1321 [86, 267, 486, 661, 836, 1055, 1236] 105 paired cases; primitive / cleared products (1022, 882) (160, 500)

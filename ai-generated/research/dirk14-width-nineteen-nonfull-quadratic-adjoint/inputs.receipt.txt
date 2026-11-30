@@ -1,0 +1,5 @@
+ai-generated/research/dirk13-real-seventeen-quadratic-adjoint-flag/README.md OK
+ai-generated/research/dirk13-real-seventeen-terminal-must-miss-one/README.md OK
+../dirk14-width-nineteen-original-rank-ingress/SHA256SUMS OK
+../dirk14-width-nineteen-full-eleven-forces-marked-c2/README.md OK
+../dirk14-width-nineteen-full-eleven-forces-marked-c2/SHA256SUMS OK

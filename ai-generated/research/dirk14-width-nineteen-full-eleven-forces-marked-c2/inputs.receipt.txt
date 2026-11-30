@@ -1,0 +1,6 @@
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-GRADE-SIX.md OK
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-ORDER-FOURTEEN.md OK
+ai-generated/research/dirk13-real-forward-grade-six-four-impossible/README.md OK
+ai-generated/research/dirk13-real-seventeen-forces-c2/README.md OK
+ai-generated/lower-bounds/proof-dependencies/dirk_multigrade_confluent_cut_rank_and_weighted_reflection_20261123.md OK
+../dirk14-width-nineteen-original-rank-ingress/SHA256SUMS OK

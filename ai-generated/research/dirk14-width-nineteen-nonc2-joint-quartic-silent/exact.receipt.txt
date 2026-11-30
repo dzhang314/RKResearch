@@ -1,0 +1,2 @@
+Four exact integrated column polynomials: [[[0, Fraction(1, 1), Fraction(-13, 2), Fraction(14, 1), Fraction(-25, 2), Fraction(4, 1)], [0, Fraction(0, 1), Fraction(1, 2), Fraction(-13, 3), Fraction(21, 2), Fraction(-10, 1), Fraction(10, 3)]], [[0, Fraction(-1, 1), Fraction(21, 2), Fraction(-110, 3), Fraction(115, 2), Fraction(-42, 1), Fraction(35, 3)], [0, Fraction(0, 1), Fraction(-1, 2), Fraction(7, 1), Fraction(-55, 2), Fraction(46, 1), Fraction(-35, 1), Fraction(10, 1)]]]
+Determinant = T^4 (T-1)^6 (10 T^2-15 T+6)/9

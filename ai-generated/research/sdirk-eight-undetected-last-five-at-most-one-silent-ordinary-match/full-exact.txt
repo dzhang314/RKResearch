@@ -1,0 +1,256 @@
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+generic nonzero head; true sixth projection after d compensation star (0, 0, 12, 8, 7, 0) [(-1, -1, -1, -1, -1, -1), (0, 0, 4, 0, 1, 0), (0, 0, 4, 0, 3, 0)] F0,F1 [(0, 0, 4, 4, 2, 0), (0, 0, 4, 4, 3, 0)]
+original fixed-content lift at tilt, front, rear, complement, guard power, raw g+w degree, paid, retained 3 star star () 2 22 0 22
+original fixed-content lift at tilt, front, rear, complement, guard power, raw g+w degree, paid, retained 3 star star (0,) 2 57 18 39
+original fixed-content lift at tilt, front, rear, complement, guard power, raw g+w degree, paid, retained 3 star star (1,) 2 57 18 39
+original fixed-content lift at tilt, front, rear, complement, guard power, raw g+w degree, paid, retained 3 star star (2,) 2 54 18 36
+original fixed-content lift at tilt, front, rear, complement, guard power, raw g+w degree, paid, retained 3 star star (0, 1) 2 80 18 62
+original fixed-content lift at tilt, front, rear, complement, guard power, raw g+w degree, paid, retained 3 star star (0, 2) 2 78 18 60
+original fixed-content lift at tilt, front, rear, complement, guard power, raw g+w degree, paid, retained 3 star star (1, 2) 2 78 18 60
+two matched later clocks; raw physical ranked placements, including both missing orders 3 star star 20353 2922 () true grade 22 finite support 22 [('individual-terminal-cross', 84), ('necessary-fifth-sixth-cross', 88), ('terminal-not-independent', 4)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 star star 20353 2922 (0,) true grade 39 finite support 39 [('individual-terminal-cross', 156), ('necessary-fifth-sixth-cross', 156)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 star star 20353 2922 (1,) true grade 39 finite support 39 [('individual-terminal-cross', 156), ('necessary-fifth-sixth-cross', 156)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 star star 20353 2922 (2,) true grade 36 finite support 36 [('individual-terminal-cross', 144), ('necessary-fifth-sixth-cross', 144)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 star star 20353 2922 (0, 1) true grade 62 finite support 62 [('individual-terminal-cross', 248), ('necessary-fifth-sixth-cross', 248), ('other-mask', 124)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 star star 20353 2922 (0, 2) true grade 60 finite support 60 [('individual-terminal-cross', 240), ('necessary-fifth-sixth-cross', 240), ('other-mask', 120)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 star star 20353 2922 (1, 2) true grade 60 finite support 60 [('individual-terminal-cross', 224), ('necessary-fifth-sixth-cross', 240), ('other-mask', 120), ('terminal-not-independent', 16)]
+original fixed-content lift at tilt, front, rear, complement, guard power, raw g+w degree, paid, retained 3 star arithmetic () 2 23 3 20
+original fixed-content lift at tilt, front, rear, complement, guard power, raw g+w degree, paid, retained 3 star arithmetic (0,) 2 57 23 34
+original fixed-content lift at tilt, front, rear, complement, guard power, raw g+w degree, paid, retained 3 star arithmetic (1,) 2 57 18 39
+original fixed-content lift at tilt, front, rear, complement, guard power, raw g+w degree, paid, retained 3 star arithmetic (2,) 2 54 18 36
+original fixed-content lift at tilt, front, rear, complement, guard power, raw g+w degree, paid, retained 3 star arithmetic (0, 1) 4 82 24 58
+original fixed-content lift at tilt, front, rear, complement, guard power, raw g+w degree, paid, retained 3 star arithmetic (0, 2) 4 78 24 54
+original fixed-content lift at tilt, front, rear, complement, guard power, raw g+w degree, paid, retained 3 star arithmetic (1, 2) 2 78 18 60
+two matched later clocks; raw physical ranked placements, including both missing orders 3 star arithmetic 20353 2922 () true grade 20 finite support 20 [('individual-terminal-cross', 80), ('necessary-fifth-sixth-cross', 80)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 star arithmetic 20353 2922 (0,) true grade 34 finite support 34 [('individual-terminal-cross', 136), ('necessary-fifth-sixth-cross', 136)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 star arithmetic 20353 2922 (1,) true grade 39 finite support 39 [('individual-terminal-cross', 156), ('necessary-fifth-sixth-cross', 156)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 star arithmetic 20353 2922 (2,) true grade 36 finite support 36 [('individual-terminal-cross', 144), ('necessary-fifth-sixth-cross', 144)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 star arithmetic 20353 2922 (0, 1) true grade 58 finite support 58 [('individual-terminal-cross', 232), ('necessary-fifth-sixth-cross', 232), ('other-mask', 116)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 star arithmetic 20353 2922 (0, 2) true grade 54 finite support 54 [('individual-terminal-cross', 216), ('necessary-fifth-sixth-cross', 216), ('other-mask', 108)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 star arithmetic 20353 2922 (1, 2) true grade 60 finite support 60 [('individual-terminal-cross', 240), ('necessary-fifth-sixth-cross', 240), ('other-mask', 120)]
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+generic nonzero head; true sixth projection after d compensation arithmetic (1, 0, 12, 8, 7, 0) [(1, 0, 4, 0, 0, 0), (1, 0, 4, 0, 2, 0), (1, 0, 4, 0, 3, 0)] F0,F1 [(1, 0, 4, 4, 2, 0), (1, 0, 4, 4, 3, 0)]
+original fixed-content lift at tilt, front, rear, complement, guard power, raw g+w degree, paid, retained 3 arithmetic star () 2 24 0 24
+original fixed-content lift at tilt, front, rear, complement, guard power, raw g+w degree, paid, retained 3 arithmetic star (0,) 2 57 18 39
+original fixed-content lift at tilt, front, rear, complement, guard power, raw g+w degree, paid, retained 3 arithmetic star (1,) 2 57 18 39
+original fixed-content lift at tilt, front, rear, complement, guard power, raw g+w degree, paid, retained 3 arithmetic star (2,) 2 54 18 36
+original fixed-content lift at tilt, front, rear, complement, guard power, raw g+w degree, paid, retained 3 arithmetic star (0, 1) 2 84 18 66
+original fixed-content lift at tilt, front, rear, complement, guard power, raw g+w degree, paid, retained 3 arithmetic star (0, 2) 2 78 18 60
+original fixed-content lift at tilt, front, rear, complement, guard power, raw g+w degree, paid, retained 3 arithmetic star (1, 2) 2 78 18 60
+two matched later clocks; raw physical ranked placements, including both missing orders 3 arithmetic star 20353 2922 () true grade 24 finite support 24 [('individual-terminal-cross', 96), ('necessary-fifth-sixth-cross', 96)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 arithmetic star 20353 2922 (0,) true grade 39 finite support 39 [('individual-terminal-cross', 156), ('necessary-fifth-sixth-cross', 156)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 arithmetic star 20353 2922 (1,) true grade 39 finite support 39 [('individual-terminal-cross', 156), ('necessary-fifth-sixth-cross', 156)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 arithmetic star 20353 2922 (2,) true grade 36 finite support 36 [('individual-terminal-cross', 144), ('necessary-fifth-sixth-cross', 144)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 arithmetic star 20353 2922 (0, 1) true grade 66 finite support 66 [('individual-terminal-cross', 264), ('necessary-fifth-sixth-cross', 264), ('other-mask', 132)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 arithmetic star 20353 2922 (0, 2) true grade 60 finite support 60 [('individual-terminal-cross', 240), ('necessary-fifth-sixth-cross', 240), ('other-mask', 120)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 arithmetic star 20353 2922 (1, 2) true grade 60 finite support 60 [('individual-terminal-cross', 240), ('necessary-fifth-sixth-cross', 240), ('other-mask', 120)]
+original fixed-content lift at tilt, front, rear, complement, guard power, raw g+w degree, paid, retained 3 arithmetic arithmetic () 2 24 2 22
+original fixed-content lift at tilt, front, rear, complement, guard power, raw g+w degree, paid, retained 3 arithmetic arithmetic (0,) 2 57 20 37
+original fixed-content lift at tilt, front, rear, complement, guard power, raw g+w degree, paid, retained 3 arithmetic arithmetic (1,) 2 57 18 39
+original fixed-content lift at tilt, front, rear, complement, guard power, raw g+w degree, paid, retained 3 arithmetic arithmetic (2,) 2 54 18 36
+original fixed-content lift at tilt, front, rear, complement, guard power, raw g+w degree, paid, retained 3 arithmetic arithmetic (0, 1) 2 84 22 62
+original fixed-content lift at tilt, front, rear, complement, guard power, raw g+w degree, paid, retained 3 arithmetic arithmetic (0, 2) 2 78 22 56
+original fixed-content lift at tilt, front, rear, complement, guard power, raw g+w degree, paid, retained 3 arithmetic arithmetic (1, 2) 2 78 18 60
+two matched later clocks; raw physical ranked placements, including both missing orders 3 arithmetic arithmetic 20353 2922 () true grade 22 finite support 22 [('individual-terminal-cross', 88), ('necessary-fifth-sixth-cross', 88)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 arithmetic arithmetic 20353 2922 (0,) true grade 37 finite support 37 [('individual-terminal-cross', 148), ('necessary-fifth-sixth-cross', 148)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 arithmetic arithmetic 20353 2922 (1,) true grade 39 finite support 39 [('individual-terminal-cross', 156), ('necessary-fifth-sixth-cross', 156)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 arithmetic arithmetic 20353 2922 (2,) true grade 36 finite support 36 [('individual-terminal-cross', 144), ('necessary-fifth-sixth-cross', 144)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 arithmetic arithmetic 20353 2922 (0, 1) true grade 62 finite support 62 [('individual-terminal-cross', 248), ('necessary-fifth-sixth-cross', 248), ('other-mask', 124)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 arithmetic arithmetic 20353 2922 (0, 2) true grade 56 finite support 56 [('individual-terminal-cross', 224), ('necessary-fifth-sixth-cross', 224), ('other-mask', 112)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 arithmetic arithmetic 20353 2922 (1, 2) true grade 60 finite support 59 [('individual-terminal-cross', 240), ('necessary-fifth-sixth-cross', 240), ('other-mask', 116)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 star star 20353 17431 () true grade 22 finite support 22 [('individual-terminal-cross', 84), ('necessary-fifth-sixth-cross', 88), ('terminal-not-independent', 4)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 star star 20353 17431 (0,) true grade 39 finite support 39 [('individual-terminal-cross', 156), ('necessary-fifth-sixth-cross', 156)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 star star 20353 17431 (1,) true grade 39 finite support 39 [('individual-terminal-cross', 156), ('necessary-fifth-sixth-cross', 156)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 star star 20353 17431 (2,) true grade 36 finite support 36 [('individual-terminal-cross', 144), ('necessary-fifth-sixth-cross', 144)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 star star 20353 17431 (0, 1) true grade 62 finite support 62 [('individual-terminal-cross', 248), ('necessary-fifth-sixth-cross', 248), ('other-mask', 124)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 star star 20353 17431 (0, 2) true grade 60 finite support 60 [('individual-terminal-cross', 240), ('necessary-fifth-sixth-cross', 240), ('other-mask', 120)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 star star 20353 17431 (1, 2) true grade 60 finite support 60 [('individual-terminal-cross', 224), ('necessary-fifth-sixth-cross', 240), ('other-mask', 120), ('terminal-not-independent', 16)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 star arithmetic 20353 17431 () true grade 20 finite support 20 [('individual-terminal-cross', 80), ('necessary-fifth-sixth-cross', 80)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 star arithmetic 20353 17431 (0,) true grade 34 finite support 34 [('individual-terminal-cross', 136), ('necessary-fifth-sixth-cross', 136)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 star arithmetic 20353 17431 (1,) true grade 39 finite support 39 [('individual-terminal-cross', 156), ('necessary-fifth-sixth-cross', 156)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 star arithmetic 20353 17431 (2,) true grade 36 finite support 36 [('individual-terminal-cross', 144), ('necessary-fifth-sixth-cross', 144)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 star arithmetic 20353 17431 (0, 1) true grade 58 finite support 58 [('individual-terminal-cross', 232), ('necessary-fifth-sixth-cross', 232), ('other-mask', 116)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 star arithmetic 20353 17431 (0, 2) true grade 54 finite support 54 [('individual-terminal-cross', 216), ('necessary-fifth-sixth-cross', 216), ('other-mask', 108)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 star arithmetic 20353 17431 (1, 2) true grade 60 finite support 60 [('individual-terminal-cross', 240), ('necessary-fifth-sixth-cross', 240), ('other-mask', 120)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 arithmetic star 20353 17431 () true grade 24 finite support 24 [('individual-terminal-cross', 96), ('necessary-fifth-sixth-cross', 96)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 arithmetic star 20353 17431 (0,) true grade 39 finite support 39 [('individual-terminal-cross', 156), ('necessary-fifth-sixth-cross', 156)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 arithmetic star 20353 17431 (1,) true grade 39 finite support 39 [('individual-terminal-cross', 156), ('necessary-fifth-sixth-cross', 156)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 arithmetic star 20353 17431 (2,) true grade 36 finite support 36 [('individual-terminal-cross', 144), ('necessary-fifth-sixth-cross', 144)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 arithmetic star 20353 17431 (0, 1) true grade 66 finite support 66 [('individual-terminal-cross', 264), ('necessary-fifth-sixth-cross', 264), ('other-mask', 132)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 arithmetic star 20353 17431 (0, 2) true grade 60 finite support 60 [('individual-terminal-cross', 240), ('necessary-fifth-sixth-cross', 240), ('other-mask', 120)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 arithmetic star 20353 17431 (1, 2) true grade 60 finite support 60 [('individual-terminal-cross', 240), ('necessary-fifth-sixth-cross', 240), ('other-mask', 120)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 arithmetic arithmetic 20353 17431 () true grade 22 finite support 22 [('individual-terminal-cross', 88), ('necessary-fifth-sixth-cross', 88)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 arithmetic arithmetic 20353 17431 (0,) true grade 37 finite support 37 [('individual-terminal-cross', 148), ('necessary-fifth-sixth-cross', 148)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 arithmetic arithmetic 20353 17431 (1,) true grade 39 finite support 39 [('individual-terminal-cross', 156), ('necessary-fifth-sixth-cross', 156)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 arithmetic arithmetic 20353 17431 (2,) true grade 36 finite support 36 [('individual-terminal-cross', 144), ('necessary-fifth-sixth-cross', 144)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 arithmetic arithmetic 20353 17431 (0, 1) true grade 62 finite support 62 [('individual-terminal-cross', 248), ('necessary-fifth-sixth-cross', 248), ('other-mask', 124)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 arithmetic arithmetic 20353 17431 (0, 2) true grade 56 finite support 56 [('individual-terminal-cross', 224), ('necessary-fifth-sixth-cross', 224), ('other-mask', 112)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 arithmetic arithmetic 20353 17431 (1, 2) true grade 60 finite support 59 [('individual-terminal-cross', 240), ('necessary-fifth-sixth-cross', 240), ('other-mask', 116)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 star star 28921 6095 () true grade 22 finite support 22 [('individual-terminal-cross', 84), ('necessary-fifth-sixth-cross', 88), ('terminal-not-independent', 4)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 star star 28921 6095 (0,) true grade 39 finite support 39 [('individual-terminal-cross', 156), ('necessary-fifth-sixth-cross', 156)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 star star 28921 6095 (1,) true grade 39 finite support 39 [('individual-terminal-cross', 156), ('necessary-fifth-sixth-cross', 156)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 star star 28921 6095 (2,) true grade 36 finite support 36 [('individual-terminal-cross', 144), ('necessary-fifth-sixth-cross', 144)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 star star 28921 6095 (0, 1) true grade 62 finite support 62 [('individual-terminal-cross', 248), ('necessary-fifth-sixth-cross', 248), ('other-mask', 124)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 star star 28921 6095 (0, 2) true grade 60 finite support 60 [('individual-terminal-cross', 240), ('necessary-fifth-sixth-cross', 240), ('other-mask', 120)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 star star 28921 6095 (1, 2) true grade 60 finite support 60 [('individual-terminal-cross', 224), ('necessary-fifth-sixth-cross', 240), ('other-mask', 120), ('terminal-not-independent', 16)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 star arithmetic 28921 6095 () true grade 20 finite support 20 [('individual-terminal-cross', 80), ('necessary-fifth-sixth-cross', 80)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 star arithmetic 28921 6095 (0,) true grade 34 finite support 34 [('individual-terminal-cross', 136), ('necessary-fifth-sixth-cross', 136)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 star arithmetic 28921 6095 (1,) true grade 39 finite support 39 [('individual-terminal-cross', 156), ('necessary-fifth-sixth-cross', 156)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 star arithmetic 28921 6095 (2,) true grade 36 finite support 36 [('individual-terminal-cross', 144), ('necessary-fifth-sixth-cross', 144)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 star arithmetic 28921 6095 (0, 1) true grade 58 finite support 58 [('individual-terminal-cross', 232), ('necessary-fifth-sixth-cross', 232), ('other-mask', 116)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 star arithmetic 28921 6095 (0, 2) true grade 54 finite support 54 [('individual-terminal-cross', 216), ('necessary-fifth-sixth-cross', 216), ('other-mask', 108)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 star arithmetic 28921 6095 (1, 2) true grade 60 finite support 60 [('individual-terminal-cross', 240), ('necessary-fifth-sixth-cross', 240), ('other-mask', 120)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 arithmetic star 28921 6095 () true grade 24 finite support 24 [('individual-terminal-cross', 96), ('necessary-fifth-sixth-cross', 96)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 arithmetic star 28921 6095 (0,) true grade 39 finite support 39 [('individual-terminal-cross', 156), ('necessary-fifth-sixth-cross', 156)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 arithmetic star 28921 6095 (1,) true grade 39 finite support 39 [('individual-terminal-cross', 156), ('necessary-fifth-sixth-cross', 156)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 arithmetic star 28921 6095 (2,) true grade 36 finite support 36 [('individual-terminal-cross', 144), ('necessary-fifth-sixth-cross', 144)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 arithmetic star 28921 6095 (0, 1) true grade 66 finite support 66 [('individual-terminal-cross', 264), ('necessary-fifth-sixth-cross', 264), ('other-mask', 132)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 arithmetic star 28921 6095 (0, 2) true grade 60 finite support 60 [('individual-terminal-cross', 240), ('necessary-fifth-sixth-cross', 240), ('other-mask', 120)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 arithmetic star 28921 6095 (1, 2) true grade 60 finite support 60 [('individual-terminal-cross', 240), ('necessary-fifth-sixth-cross', 240), ('other-mask', 120)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 arithmetic arithmetic 28921 6095 () true grade 22 finite support 22 [('individual-terminal-cross', 88), ('necessary-fifth-sixth-cross', 88)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 arithmetic arithmetic 28921 6095 (0,) true grade 37 finite support 37 [('individual-terminal-cross', 148), ('necessary-fifth-sixth-cross', 148)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 arithmetic arithmetic 28921 6095 (1,) true grade 39 finite support 39 [('individual-terminal-cross', 156), ('necessary-fifth-sixth-cross', 156)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 arithmetic arithmetic 28921 6095 (2,) true grade 36 finite support 36 [('individual-terminal-cross', 144), ('necessary-fifth-sixth-cross', 144)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 arithmetic arithmetic 28921 6095 (0, 1) true grade 62 finite support 62 [('individual-terminal-cross', 248), ('necessary-fifth-sixth-cross', 248), ('other-mask', 124)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 arithmetic arithmetic 28921 6095 (0, 2) true grade 56 finite support 56 [('individual-terminal-cross', 224), ('necessary-fifth-sixth-cross', 224), ('other-mask', 112)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 arithmetic arithmetic 28921 6095 (1, 2) true grade 60 finite support 59 [('individual-terminal-cross', 240), ('necessary-fifth-sixth-cross', 240), ('other-mask', 116)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 star star 28921 22826 () true grade 22 finite support 22 [('individual-terminal-cross', 84), ('necessary-fifth-sixth-cross', 88), ('terminal-not-independent', 4)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 star star 28921 22826 (0,) true grade 39 finite support 39 [('individual-terminal-cross', 156), ('necessary-fifth-sixth-cross', 156)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 star star 28921 22826 (1,) true grade 39 finite support 39 [('individual-terminal-cross', 156), ('necessary-fifth-sixth-cross', 156)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 star star 28921 22826 (2,) true grade 36 finite support 36 [('individual-terminal-cross', 144), ('necessary-fifth-sixth-cross', 144)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 star star 28921 22826 (0, 1) true grade 62 finite support 62 [('individual-terminal-cross', 248), ('necessary-fifth-sixth-cross', 248), ('other-mask', 124)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 star star 28921 22826 (0, 2) true grade 60 finite support 60 [('individual-terminal-cross', 240), ('necessary-fifth-sixth-cross', 240), ('other-mask', 120)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 star star 28921 22826 (1, 2) true grade 60 finite support 60 [('individual-terminal-cross', 224), ('necessary-fifth-sixth-cross', 240), ('other-mask', 120), ('terminal-not-independent', 16)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 star arithmetic 28921 22826 () true grade 20 finite support 20 [('individual-terminal-cross', 80), ('necessary-fifth-sixth-cross', 80)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 star arithmetic 28921 22826 (0,) true grade 34 finite support 34 [('individual-terminal-cross', 136), ('necessary-fifth-sixth-cross', 136)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 star arithmetic 28921 22826 (1,) true grade 39 finite support 39 [('individual-terminal-cross', 156), ('necessary-fifth-sixth-cross', 156)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 star arithmetic 28921 22826 (2,) true grade 36 finite support 36 [('individual-terminal-cross', 144), ('necessary-fifth-sixth-cross', 144)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 star arithmetic 28921 22826 (0, 1) true grade 58 finite support 58 [('individual-terminal-cross', 232), ('necessary-fifth-sixth-cross', 232), ('other-mask', 116)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 star arithmetic 28921 22826 (0, 2) true grade 54 finite support 54 [('individual-terminal-cross', 216), ('necessary-fifth-sixth-cross', 216), ('other-mask', 108)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 star arithmetic 28921 22826 (1, 2) true grade 60 finite support 60 [('individual-terminal-cross', 240), ('necessary-fifth-sixth-cross', 240), ('other-mask', 120)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 arithmetic star 28921 22826 () true grade 24 finite support 24 [('individual-terminal-cross', 96), ('necessary-fifth-sixth-cross', 96)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 arithmetic star 28921 22826 (0,) true grade 39 finite support 39 [('individual-terminal-cross', 156), ('necessary-fifth-sixth-cross', 156)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 arithmetic star 28921 22826 (1,) true grade 39 finite support 39 [('individual-terminal-cross', 156), ('necessary-fifth-sixth-cross', 156)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 arithmetic star 28921 22826 (2,) true grade 36 finite support 36 [('individual-terminal-cross', 144), ('necessary-fifth-sixth-cross', 144)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 arithmetic star 28921 22826 (0, 1) true grade 66 finite support 66 [('individual-terminal-cross', 264), ('necessary-fifth-sixth-cross', 264), ('other-mask', 132)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 arithmetic star 28921 22826 (0, 2) true grade 60 finite support 60 [('individual-terminal-cross', 240), ('necessary-fifth-sixth-cross', 240), ('other-mask', 120)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 arithmetic star 28921 22826 (1, 2) true grade 60 finite support 60 [('individual-terminal-cross', 240), ('necessary-fifth-sixth-cross', 240), ('other-mask', 120)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 arithmetic arithmetic 28921 22826 () true grade 22 finite support 22 [('individual-terminal-cross', 88), ('necessary-fifth-sixth-cross', 88)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 arithmetic arithmetic 28921 22826 (0,) true grade 37 finite support 37 [('individual-terminal-cross', 148), ('necessary-fifth-sixth-cross', 148)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 arithmetic arithmetic 28921 22826 (1,) true grade 39 finite support 39 [('individual-terminal-cross', 156), ('necessary-fifth-sixth-cross', 156)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 arithmetic arithmetic 28921 22826 (2,) true grade 36 finite support 36 [('individual-terminal-cross', 144), ('necessary-fifth-sixth-cross', 144)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 arithmetic arithmetic 28921 22826 (0, 1) true grade 62 finite support 62 [('individual-terminal-cross', 248), ('necessary-fifth-sixth-cross', 248), ('other-mask', 124)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 arithmetic arithmetic 28921 22826 (0, 2) true grade 56 finite support 56 [('individual-terminal-cross', 224), ('necessary-fifth-sixth-cross', 224), ('other-mask', 112)]
+two matched later clocks; raw physical ranked placements, including both missing orders 3 arithmetic arithmetic 28921 22826 (1, 2) true grade 60 finite support 59 [('individual-terminal-cross', 240), ('necessary-fifth-sixth-cross', 240), ('other-mask', 116)]
+two marked silent clocks paid-content receipt arithmeticArithmeticUnmarked10V17431P20353 dea605d022b4946af49246a73ea528875ae179daf6aea34caaf83d9b0cff1071
+two marked silent clocks paid-content receipt arithmeticArithmeticUnmarked10V22826P28921 23ba7f78b7defd1565debe3efed460ccd1401489b861d44ef887b1e570749be5
+two marked silent clocks paid-content receipt arithmeticArithmeticUnmarked10V2922P20353 a3fc13d533e5f1a3417a18c80dacd281c8ed8870c98ea5dda5312f71068608f5
+two marked silent clocks paid-content receipt arithmeticArithmeticUnmarked10V6095P28921 d27fecabc94fd21e453b369945c9b308f8370ce710b07cfa7526d196c666cee3
+two marked silent clocks paid-content receipt arithmeticArithmeticUnmarked810V17431P20353 488ecc865388b2f9cb4956215245ed8f355a9f6ef12ebd4d40c9ebb548a5eed9
+two marked silent clocks paid-content receipt arithmeticArithmeticUnmarked810V22826P28921 0db714ac62d1e348aba60c793025fed64e69c68317aff95f80ccfa7aa055ab0d
+two marked silent clocks paid-content receipt arithmeticArithmeticUnmarked810V2922P20353 3d2dd1f7622cc784298519133aa9bc33aceb3461809f66e7f72155366025d3dd
+two marked silent clocks paid-content receipt arithmeticArithmeticUnmarked810V6095P28921 8f93ee0f613a7f1ff3765f503c9582ddef01ed2ace8d43d673583cec738e38dd
+two marked silent clocks paid-content receipt arithmeticArithmeticUnmarked89V17431P20353 7dfe0b611b14a6c277f760df3d899a54df2acc1392e6c289e6dc91f8f5b77812
+two marked silent clocks paid-content receipt arithmeticArithmeticUnmarked89V22826P28921 f9b91e87f9d86ed35fc07686c189b546701cc87651e6e77bcd7a86f784366b79
+two marked silent clocks paid-content receipt arithmeticArithmeticUnmarked89V2922P20353 624f8697cb96597af6d54e36c62cf1a43d4df5fdea0e25add09110f126a83b2b
+two marked silent clocks paid-content receipt arithmeticArithmeticUnmarked89V6095P28921 6ac4615f1138cb2b29d4888a6a051e51fce90be0110201a3a3710cc444fda7ba
+two marked silent clocks paid-content receipt arithmeticArithmeticUnmarked8V17431P20353 398f911f09345498e9685f035b816b9d2249906c0a25e4e17920301ff659b8cd
+two marked silent clocks paid-content receipt arithmeticArithmeticUnmarked8V22826P28921 e5b56ae6a3ce18f2aa6a82bb1d49aa2a71bc8e4ca21aaf2faeca7a3b1529ff64
+two marked silent clocks paid-content receipt arithmeticArithmeticUnmarked8V2922P20353 c40a3b78c3b84d4591ce5c45c7e1f2691a2f504dc179431251df21564580e70b
+two marked silent clocks paid-content receipt arithmeticArithmeticUnmarked8V6095P28921 db6a3743b0d44d3a5c61940ee5f9450e798322be7eb0bb9fbb972063db92f4f1
+two marked silent clocks paid-content receipt arithmeticArithmeticUnmarked910V17431P20353 ec453198d0b3eb02a3712328d8886562c57053506da90a704497af8ab679a759
+two marked silent clocks paid-content receipt arithmeticArithmeticUnmarked910V22826P28921 d02a92e3e7c1f014b95d6737992d8e20a5d71f28791a316d63871ebc950017b5
+two marked silent clocks paid-content receipt arithmeticArithmeticUnmarked910V2922P20353 2d0eb828bc16cdb4f1b7fe9b1c64076cc1ff7961c13d3579fa2e645549efc5db
+two marked silent clocks paid-content receipt arithmeticArithmeticUnmarked910V6095P28921 82006a9f9c8c79d8fc3c3f571d88ccc6b1b6aa0150f1961946ab86ae5b144c8c
+two marked silent clocks paid-content receipt arithmeticArithmeticUnmarked9V17431P20353 fb888bb36937db4d9ae442cfdf0f85eba74304867abb50ac432a0e1d5010218e
+two marked silent clocks paid-content receipt arithmeticArithmeticUnmarked9V22826P28921 e3d7e7e73de2f62356787ae18462047366a984bc576f49aeb7c3f7f222394264
+two marked silent clocks paid-content receipt arithmeticArithmeticUnmarked9V2922P20353 4c2537e4a8752b53600b3e455fab2b94dd1a73cdd3650c43ef4518b56b9ac300
+two marked silent clocks paid-content receipt arithmeticArithmeticUnmarked9V6095P28921 30d9b34cbdc127007c92be01076895ee0b96e598edac0413984fa109f126c846
+two marked silent clocks paid-content receipt arithmeticArithmeticUnmarkedAllV17431P20353 75cc5c91a6e0cf97bf28dafce6cfec4737aeb6a115d8e41f931224cb1f157227
+two marked silent clocks paid-content receipt arithmeticArithmeticUnmarkedAllV22826P28921 c112ec1083efd206e2959a12143542cb849f27aa5ea529930bd7deb8568aa05f
+two marked silent clocks paid-content receipt arithmeticArithmeticUnmarkedAllV2922P20353 ec1f4392f348a272dfd63786421e653d9385599a61ff7f4a0f8a61b88a2f6fc6
+two marked silent clocks paid-content receipt arithmeticArithmeticUnmarkedAllV6095P28921 d180b4b1fbd920c4159fa73692b2db541002a0631526e6effaa59e4ce8836858
+two marked silent clocks paid-content receipt arithmeticStarUnmarked10V17431P20353 75cbf89108c8c62909edd66dbe2b4b899df949242e286e2ea0b52ae97b1fb799
+two marked silent clocks paid-content receipt arithmeticStarUnmarked10V22826P28921 b5f2aada9b560d5ec7795b8311ec1b22a7713e4f79a3aa95659442641b064359
+two marked silent clocks paid-content receipt arithmeticStarUnmarked10V2922P20353 98f60b887457adb425b2225871dead8cade736ae8a0f077456a926d8594fc9b1
+two marked silent clocks paid-content receipt arithmeticStarUnmarked10V6095P28921 c091377a73a4535fe4ad86f9a7465cc52f4fe94fea2c752f73160e31c33673de
+two marked silent clocks paid-content receipt arithmeticStarUnmarked810V17431P20353 8bbb98b2233c750d15b30a359cdbd6d364cd46d23183411a436a563a94488d52
+two marked silent clocks paid-content receipt arithmeticStarUnmarked810V22826P28921 bda63ca3411449e8034e697077abecd27d9bbfdfb9576667670a0cce596906ee
+two marked silent clocks paid-content receipt arithmeticStarUnmarked810V2922P20353 2e7b16fab4dd65baf80ae2c0d935efe4f69879bf1e88cc35857bad28d5be20b3
+two marked silent clocks paid-content receipt arithmeticStarUnmarked810V6095P28921 835296158e3b4ca2f0df733b807deef9236112a410f6a55b61bba7a865f81891
+two marked silent clocks paid-content receipt arithmeticStarUnmarked89V17431P20353 6aff8c80c47cc91fcbde55ac905ba7c50edcfa2684113bc26d6e5dfb2b99f865
+two marked silent clocks paid-content receipt arithmeticStarUnmarked89V22826P28921 13be42b06daea11d3d563fd608a7420f44bf06fbeccc267e72ae10f471f35610
+two marked silent clocks paid-content receipt arithmeticStarUnmarked89V2922P20353 920d4d6b548131ebea0086b8bdc4c73cabec358392b5e5cc48e0578f9b56215c
+two marked silent clocks paid-content receipt arithmeticStarUnmarked89V6095P28921 67528481f2e4f5422fde8f23e633a44e351104bf1583baa0ccbea228edbe0efe
+two marked silent clocks paid-content receipt arithmeticStarUnmarked8V17431P20353 3cc2bf741834ba17ce62f0e1dd56b873e1749ab76d48d307a2b14a7341a9a24e
+two marked silent clocks paid-content receipt arithmeticStarUnmarked8V22826P28921 aefd3448e5e795d04091219fb866c73d61b1b2a1498062bad5b3c9048c67ebbd
+two marked silent clocks paid-content receipt arithmeticStarUnmarked8V2922P20353 3a4d1d7003990190204fa5db2f33ef170dbe8c066aaf46a6f15ce982b6776af1
+two marked silent clocks paid-content receipt arithmeticStarUnmarked8V6095P28921 291882acc1679eb9c197066f0c822fe1c1f4ae8011b3a60fa72fcc471cac3bed
+two marked silent clocks paid-content receipt arithmeticStarUnmarked910V17431P20353 9843ded7c29ea5506aa6aed55f909db68977a86fdd7c9ea53ee561a6102bcc2a
+two marked silent clocks paid-content receipt arithmeticStarUnmarked910V22826P28921 aa43678f789077755e8e3b9063ac7908e5cccf7107785d1b15c39b6d64bd720d
+two marked silent clocks paid-content receipt arithmeticStarUnmarked910V2922P20353 ae1d2cf24fcd8a3bd618da3afddef2d223d36c1d93798483e668793ea44b9023
+two marked silent clocks paid-content receipt arithmeticStarUnmarked910V6095P28921 49a71bfeb8fdde84f91a2d0011294efa43cb48ab77857eecc7b71867549e0354
+two marked silent clocks paid-content receipt arithmeticStarUnmarked9V17431P20353 f550671bb605ef05c34ec6e7b98dbd8bccf271075a657e93c42591bef83bf03c
+two marked silent clocks paid-content receipt arithmeticStarUnmarked9V22826P28921 0ee2cb155c3819f52f722c66c9c6ada6171838bb7fa8e529b9641c7a86a99308
+two marked silent clocks paid-content receipt arithmeticStarUnmarked9V2922P20353 fb0ef8c0b3c67c13bfe0f23d6bda1d5fda1a004ff84970cec7cdce5896c30598
+two marked silent clocks paid-content receipt arithmeticStarUnmarked9V6095P28921 e2c763527906a8f638cfed2c6c4d4467283a05de0aa98467a77f85bb8a273b1e
+two marked silent clocks paid-content receipt arithmeticStarUnmarkedAllV17431P20353 11ae4031f665d0461225eb744b37dc942b84a719573a3dca073cee85d4eec254
+two marked silent clocks paid-content receipt arithmeticStarUnmarkedAllV22826P28921 74e376b119a294ac3220db19709181da2bae3382f0c2ddd3b5aa8b11203c801b
+two marked silent clocks paid-content receipt arithmeticStarUnmarkedAllV2922P20353 dfe19195cc5cd65b849503db7812be4e95f545027667953042bca68766a6d919
+two marked silent clocks paid-content receipt arithmeticStarUnmarkedAllV6095P28921 3fc78f47adab682cf5718fb0344580532f6891a31bb8889bc53b6559eb3c9a46
+two marked silent clocks paid-content receipt starArithmeticUnmarked10V17431P20353 b6aaf88ab6ff85028ce66762e148bb813613cdb4b469a59ad2defe306ae747b9
+two marked silent clocks paid-content receipt starArithmeticUnmarked10V22826P28921 52438c401094510f1edc257b6a01070f520eff89ce1882c36e4a8f7a77a6b190
+two marked silent clocks paid-content receipt starArithmeticUnmarked10V2922P20353 b6aaf88ab6ff85028ce66762e148bb813613cdb4b469a59ad2defe306ae747b9
+two marked silent clocks paid-content receipt starArithmeticUnmarked10V6095P28921 52438c401094510f1edc257b6a01070f520eff89ce1882c36e4a8f7a77a6b190
+two marked silent clocks paid-content receipt starArithmeticUnmarked810V17431P20353 e790ad970fd44a19260d9204951ac8f132910639e29d85e3e665eb942cd3d92f
+two marked silent clocks paid-content receipt starArithmeticUnmarked810V22826P28921 a1d59def54dad8f6ddc1f4332039fd2218748efa4a214b7f2663321b2dd418e7
+two marked silent clocks paid-content receipt starArithmeticUnmarked810V2922P20353 e790ad970fd44a19260d9204951ac8f132910639e29d85e3e665eb942cd3d92f
+two marked silent clocks paid-content receipt starArithmeticUnmarked810V6095P28921 a1d59def54dad8f6ddc1f4332039fd2218748efa4a214b7f2663321b2dd418e7
+two marked silent clocks paid-content receipt starArithmeticUnmarked89V17431P20353 6e407f21406a19dabcbbe1a6c92b440d14b137404ffd9a6d30a5259213f692c2
+two marked silent clocks paid-content receipt starArithmeticUnmarked89V22826P28921 53732b71f5f6c7d9a36c7c4284c9405cca271af504a676f7cf6b1d68c8366770
+two marked silent clocks paid-content receipt starArithmeticUnmarked89V2922P20353 6e407f21406a19dabcbbe1a6c92b440d14b137404ffd9a6d30a5259213f692c2
+two marked silent clocks paid-content receipt starArithmeticUnmarked89V6095P28921 53732b71f5f6c7d9a36c7c4284c9405cca271af504a676f7cf6b1d68c8366770
+two marked silent clocks paid-content receipt starArithmeticUnmarked8V17431P20353 ab7a292424a7ad7ccc2a595f08c4d565ccfdedbbcf291dc6b05109e5f20dc727
+two marked silent clocks paid-content receipt starArithmeticUnmarked8V22826P28921 ec6f2fbb228b1353ad19e4a48e63cb2bb3bfb06f6113b891d37fb0ddfc5c2eda
+two marked silent clocks paid-content receipt starArithmeticUnmarked8V2922P20353 ab7a292424a7ad7ccc2a595f08c4d565ccfdedbbcf291dc6b05109e5f20dc727
+two marked silent clocks paid-content receipt starArithmeticUnmarked8V6095P28921 ec6f2fbb228b1353ad19e4a48e63cb2bb3bfb06f6113b891d37fb0ddfc5c2eda
+two marked silent clocks paid-content receipt starArithmeticUnmarked910V17431P20353 81bc0dd56e0444b87deb47fbe0bc32cf4243a24128bd3587d16f4858cfd1cb4f
+two marked silent clocks paid-content receipt starArithmeticUnmarked910V22826P28921 973e3db13099f27a282dac6f6291db94f8227fd0e9d0bfb205f3962b5b119e84
+two marked silent clocks paid-content receipt starArithmeticUnmarked910V2922P20353 81bc0dd56e0444b87deb47fbe0bc32cf4243a24128bd3587d16f4858cfd1cb4f
+two marked silent clocks paid-content receipt starArithmeticUnmarked910V6095P28921 973e3db13099f27a282dac6f6291db94f8227fd0e9d0bfb205f3962b5b119e84
+two marked silent clocks paid-content receipt starArithmeticUnmarked9V17431P20353 49341a2b8957d3b09c166e725e71958de5e268edac50a2fd49155d316f5d6263
+two marked silent clocks paid-content receipt starArithmeticUnmarked9V22826P28921 a925aa7a16bb75f47c134c479a862488391dd71904fba87ad1cbde6dd886b203
+two marked silent clocks paid-content receipt starArithmeticUnmarked9V2922P20353 49341a2b8957d3b09c166e725e71958de5e268edac50a2fd49155d316f5d6263
+two marked silent clocks paid-content receipt starArithmeticUnmarked9V6095P28921 a925aa7a16bb75f47c134c479a862488391dd71904fba87ad1cbde6dd886b203
+two marked silent clocks paid-content receipt starArithmeticUnmarkedAllV17431P20353 153a83a23d36d901a2591116ae6089825edb5be94ed1990914efd1c147c46fcc
+two marked silent clocks paid-content receipt starArithmeticUnmarkedAllV22826P28921 79b4f34a57aad76358a1feb713b982b626ee7d6ec0a67369073a080d8e90e118
+two marked silent clocks paid-content receipt starArithmeticUnmarkedAllV2922P20353 153a83a23d36d901a2591116ae6089825edb5be94ed1990914efd1c147c46fcc
+two marked silent clocks paid-content receipt starArithmeticUnmarkedAllV6095P28921 79b4f34a57aad76358a1feb713b982b626ee7d6ec0a67369073a080d8e90e118
+two marked silent clocks paid-content receipt starStarUnmarked10V17431P20353 47aeb9c7d9570283f42405f16b919ce56e17762ceb0cb495dc379fcc946bffa8
+two marked silent clocks paid-content receipt starStarUnmarked10V22826P28921 e8fcb3ac33b7fd901ba1b8b00f254a67cb8880a13c392f473057bc7ca0e8f8d2
+two marked silent clocks paid-content receipt starStarUnmarked10V2922P20353 47aeb9c7d9570283f42405f16b919ce56e17762ceb0cb495dc379fcc946bffa8
+two marked silent clocks paid-content receipt starStarUnmarked10V6095P28921 e8fcb3ac33b7fd901ba1b8b00f254a67cb8880a13c392f473057bc7ca0e8f8d2
+two marked silent clocks paid-content receipt starStarUnmarked810V17431P20353 c7d57b370ce1ef8a5bb0404da5bdb355ebe5deb836f63178c2e92ca01eb2519d
+two marked silent clocks paid-content receipt starStarUnmarked810V22826P28921 36db8ce591f5c20b7ac9b21547148ff566a755e87cd6bee49b02a0951fff643b
+two marked silent clocks paid-content receipt starStarUnmarked810V2922P20353 c7d57b370ce1ef8a5bb0404da5bdb355ebe5deb836f63178c2e92ca01eb2519d
+two marked silent clocks paid-content receipt starStarUnmarked810V6095P28921 36db8ce591f5c20b7ac9b21547148ff566a755e87cd6bee49b02a0951fff643b
+two marked silent clocks paid-content receipt starStarUnmarked89V17431P20353 d9185a02c6f13aa97c47a50814ecfde6bd5401b55bdb8e641a5a14b14362d8e8
+two marked silent clocks paid-content receipt starStarUnmarked89V22826P28921 507c886b69017c13e92d583bec695127c318e5bdeedbe005bd136f7e1f4069f5
+two marked silent clocks paid-content receipt starStarUnmarked89V2922P20353 d9185a02c6f13aa97c47a50814ecfde6bd5401b55bdb8e641a5a14b14362d8e8
+two marked silent clocks paid-content receipt starStarUnmarked89V6095P28921 507c886b69017c13e92d583bec695127c318e5bdeedbe005bd136f7e1f4069f5
+two marked silent clocks paid-content receipt starStarUnmarked8V17431P20353 c954cb91062a7505df00ec5b9335deceba5c19764b961eef4fcd2777a96c569e
+two marked silent clocks paid-content receipt starStarUnmarked8V22826P28921 045f5f75d9bd67e312ff195b8eeb4ec86958e91d338b3c60ba62b7d56cf26f56
+two marked silent clocks paid-content receipt starStarUnmarked8V2922P20353 c954cb91062a7505df00ec5b9335deceba5c19764b961eef4fcd2777a96c569e
+two marked silent clocks paid-content receipt starStarUnmarked8V6095P28921 045f5f75d9bd67e312ff195b8eeb4ec86958e91d338b3c60ba62b7d56cf26f56
+two marked silent clocks paid-content receipt starStarUnmarked910V17431P20353 31b6026ee1265135815c7e124afc3a62c77ef30861115da4d537ea7ff300635d
+two marked silent clocks paid-content receipt starStarUnmarked910V22826P28921 9bad27e380da16fbdeb2b0ad98e1fe71f586256edafff655bc99bc2c743df6e9
+two marked silent clocks paid-content receipt starStarUnmarked910V2922P20353 31b6026ee1265135815c7e124afc3a62c77ef30861115da4d537ea7ff300635d
+two marked silent clocks paid-content receipt starStarUnmarked910V6095P28921 9bad27e380da16fbdeb2b0ad98e1fe71f586256edafff655bc99bc2c743df6e9
+two marked silent clocks paid-content receipt starStarUnmarked9V17431P20353 0ccb2970a11a5af94cae87047fedb4f509e8bb731b4d11fad18e8f932fee11fc
+two marked silent clocks paid-content receipt starStarUnmarked9V22826P28921 40ddc872ff0176aacffa89f80b3aaa998da9134f13b4e5578881290a2577af2a
+two marked silent clocks paid-content receipt starStarUnmarked9V2922P20353 0ccb2970a11a5af94cae87047fedb4f509e8bb731b4d11fad18e8f932fee11fc
+two marked silent clocks paid-content receipt starStarUnmarked9V6095P28921 40ddc872ff0176aacffa89f80b3aaa998da9134f13b4e5578881290a2577af2a
+two marked silent clocks paid-content receipt starStarUnmarkedAllV17431P20353 ce5bdb7e424af7123417a18cafe025ff4049179a57cedaeb3596ea161eecd709
+two marked silent clocks paid-content receipt starStarUnmarkedAllV22826P28921 75dada876cc53a246bf2efdb76dccc510a60c8faf9d4127d94287807c5ea56f6
+two marked silent clocks paid-content receipt starStarUnmarkedAllV2922P20353 ce5bdb7e424af7123417a18cafe025ff4049179a57cedaeb3596ea161eecd709
+two marked silent clocks paid-content receipt starStarUnmarkedAllV6095P28921 75dada876cc53a246bf2efdb76dccc510a60c8faf9d4127d94287807c5ea56f6

@@ -1,0 +1,4 @@
+$ python3 -B check.py
+Exact head: the three separate initial rough axes in V5, 7813 true early nulls through12; actual square and next triple separate.
+Exact rational Christoffel and Radau identities, B intercept 1/210, dead f4 integral, and three rooted Fubini adjoints pass.
+Exact 9-site dual echelon: pure degree 7, h degree ≤4, and D degree ≤5.

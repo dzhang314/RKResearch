@@ -1,0 +1,2 @@
+$ python3 -B check.py
+Exact rational Christoffel and Radau identities, B intercept 1/210, dead f4 integral, and three rooted Fubini adjoints pass.

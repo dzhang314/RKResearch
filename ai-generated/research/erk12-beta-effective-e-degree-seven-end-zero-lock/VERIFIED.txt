@@ -1,0 +1,13 @@
+0.05 Exact degree-12 field, oriented x / matched Radau y: (0.14747688708729598, 0.14747688708729598) (0.2655756032646429, 0.2655756032646429)
+Exact moved-e degree-seven joint root: 1.5168361207812308e-40 3.4244199111350665e-32
+Guarded original clocks [('e', (0.6046496089512394, 0.6046496089512394)), ('x', (0.7488651068896399, 0.7488651068896399)), ('y', (0.45340341123653904, 0.45340341123653904)), ('d0', (0.636416537325982, 0.636416537325982)), ('d1', (0.9031324716051915, 0.9031324716051915))]
+Exact 4×4 paying matrix pivot floor 3.143506471299577e-08
+Two first-new-clock causal polynomials total degrees 4 5
+Absolute Sylvester determinant certificate (220.2204591976541, 220.2204591990481) pivot floor 0.005456183237999823
+Exact moved-e degree-seven joint root: 1.5168361207812308e-40 3.4244199111350665e-32
+Guarded original clocks [('e', (0.6046496089512394, 0.6046496089512394)), ('x', (0.7488651068896399, 0.7488651068896399)), ('y', (0.45340341123653904, 0.45340341123653904)), ('d0', (0.636416537325982, 0.636416537325982)), ('d1', (0.9031324716051915, 0.9031324716051915))]
+Actual e is the identical polynomial decoder row; actual first12 V6 rank and all 6×37 virtual B6 inputs: 222
+Extra degree-thirteen p reference discrepancy from continuous: -1/154594440 (-6.468537937069406e-09, -6.468537937069406e-09)
+Actual b reference through degree15, both H-square payouts, real 6+5 mixed terms, all five V6-projected adjoints; genuine carrier mass at e.
+Actual 37 V6 lifted profiles, first12 rank12, V6+CV6 rank15, genuine H7: (((), (), (), ()),) (-20.668678882025688, -20.668678882025688)
+Same H terminal-exception scalar integrals 1/24024 1/24024 1/429

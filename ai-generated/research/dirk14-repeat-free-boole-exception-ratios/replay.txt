@@ -1,0 +1,5 @@
+Literal old cubic height at -1: -(rho + 1)*(3*rho + 5)/(6*(3*rho - 2)*(16*rho - 5))
+Difference from its four-point dirty cubic: -5*(170*rho**2 - 165*rho + 36)/(4*(3*rho - 2)*(16*rho - 5))
+Exactly three nonpolar old exception ratios from the shallow rank.
+At -5/3 the fourth old evaluation is literal, but its primitive has leading correction: 71/264
+At -5/3 the two shallow dirty decoder residues really span B4 P1.

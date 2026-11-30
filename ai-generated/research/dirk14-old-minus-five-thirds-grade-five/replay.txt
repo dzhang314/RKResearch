@@ -1,0 +1,7 @@
+Exact old Gram scale: [0.0890138860239446606036 +/- 3.5e-25] live late silent Gauss node: [0.0268511224917664996788 +/- 4.47e-23]
+Eleven simple late replacement roots, no collisions; all fifteen scalar weights live.
+Exact signed first, second and third grade-five moments through degrees 9, 5, 1.
+Causal literal A(c³) defect live at eleven late rows; ζ is a live-weight, zero-mark donor.
+ζ sigma divisor: [5.68029563878405407 +/- 1.42e-18]
+Strict normalized size-nine one-leaf/bush defect: [0.06432772309429857236 +/- 9.81e-22]
+Literal rooted enclosures through eight and then maximum child size six: [1, 1, 2, 4, 9, 20, 48, 115, 123, 222, 415, 741, 1301, 1983] 4985

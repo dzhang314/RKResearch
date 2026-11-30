@@ -1,0 +1,4 @@
+0.12 Actual linear-pole z ingress, exact donor rank 11; pole 5188021/16510000
+0.51 Actual full pA bound to live Δ; actual full pCA bound to the explicitly honest V7 residual.
+5.97 Exact rooted p9,b10,ΔV10,W1V7 counts [486, 1205, 1205, 85] explicit p10 failure =8µ: 5.794431145489203e-11
+5.99 Three oriented real variable clocks; safe actual stage recipe.

@@ -1,0 +1,10 @@
+dirk14-m5-two-two-nonzero-pool-support-and-residues 8
+dirk14-m5-zero-pool-escaping-matched-roof-exclusion 8
+dirk14-m5-zero-pool-grid-escape-early-theta-exclusion 8
+dirk14-m5-zero-pool-grid-escape-late-theta-exclusion 8
+dirk14-m5-nonzero-pool-gamma-zero-projected-later 9
+Verified 5 direct mathematical endpoint manifests and all entries.
+202751: fixed debit at 1, all 720 first-five tuples; companion/pivot/padded resultant/clock products (94999, 42272, 190875, 83063).
+202987: fixed debit at 1, all 720 first-five tuples; companion/pivot/padded resultant/clock products (120257, 43625, 39414, 193760).
+202751: each early position, 360 first-four tuples; headed products (117376, 117376).
+202987: each early position, 360 first-four tuples; headed products (40076, 40076).

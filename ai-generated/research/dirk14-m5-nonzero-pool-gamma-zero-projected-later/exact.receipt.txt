@@ -1,0 +1,7 @@
+dirk14-m5-nonzero-pool-gamma-zero-projected-fourth 9
+dirk14-m5-zero-pool-grid-escape-late-theta-exclusion 8
+Verified 2 direct mathematical endpoint manifests and all entries.
+202751: projected position 5: all 720 proper orders; companion/pivot/padded resultant/clock products (94999, 64221, 55404, 83063).
+202987: projected position 5: all 720 proper orders; companion/pivot/padded resultant/clock products (120257, 202720, 192118, 193760).
+202751: projected position 6: all 720 proper orders; companion/pivot/padded resultant/clock products (94999, 64221, 55404, 83063).
+202987: projected position 6: all 720 proper orders; companion/pivot/padded resultant/clock products (120257, 202720, 192118, 193760).

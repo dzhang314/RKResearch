@@ -1,0 +1,8 @@
+dirk14-m5-nonzero-pool-gamma-zero-early-theta 11
+dirk14-m5-zero-pool-grid-escape-early-theta-exclusion 8
+Verified 2 direct mathematical endpoint manifests and all entries.
+1237: all 120 ordered triples; fixed arbitrary-head divided difference product 657.
+202751: all 120 ordered triples; fixed arbitrary-head divided difference product 14484.
+202987: all 120 ordered triples; fixed arbitrary-head divided difference product 162712.
+202751: 360 ordered first-four tuples; pinned true quadratic head resultant product 74091.
+202987: 360 ordered first-four tuples; pinned true quadratic head resultant product 67193.

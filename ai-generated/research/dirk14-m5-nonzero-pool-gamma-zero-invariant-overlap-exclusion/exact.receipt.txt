@@ -1,0 +1,5 @@
+dirk14-m5-two-two-nonzero-pool-support-and-residues 8
+dirk14-m5-nonzero-pool-gamma-zero-early-theta 11
+dirk14-m5-nonzero-pool-gamma-zero-projected-later 9
+Verified 3 direct mathematical endpoint manifests and all entries.
+60 exact signed mass and quadratic-hull examples agree.

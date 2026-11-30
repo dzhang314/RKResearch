@@ -1,0 +1,5 @@
+dirk14-m5-nonzero-pool-gamma-zero-projected-third 9
+dirk14-m5-zero-pool-grid-escape-late-theta-exclusion 8
+Verified 2 direct mathematical endpoint manifests and all entries.
+202751: all 720 first-five tuples; companion/pivot/padded resultant/clock products (94999, 25651, 99389, 83063).
+202987: all 720 first-five tuples; companion/pivot/padded resultant/clock products (120257, 199935, 49644, 193760).

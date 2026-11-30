@@ -1,0 +1,17 @@
+# Grade-valid first-three theta replay across both backends
+dirk14-m5-zero-pool-escaping-grid-escape-classification 8
+dirk14-m5-offgrid-singleton-correction-exclusion 8
+Verified 2 direct mathematical endpoint manifests and all entries.
+202751: 1440 fixed first/second repairs, head/final products 170441/202574.
+  720 third repairs, true quadratic prefix / affine prefix / (4,4) products 171063/165729/195707.
+202987: 1440 fixed first/second repairs, head/final products 22901/166822.
+  720 third repairs, true quadratic prefix / affine prefix / (4,4) products 147763/127967/62395.
+Independent integer Bareiss and modular arithmetic agree.
+dirk14-m5-zero-pool-escaping-grid-escape-classification 8
+dirk14-m5-offgrid-singleton-correction-exclusion 8
+Verified 2 direct mathematical endpoint manifests and all entries.
+202751: 1440 fixed first/second repairs, head/final products 170441/202574.
+  720 third repairs, true quadratic prefix / affine prefix / (4,4) products 171063/165729/195707.
+202987: 1440 fixed first/second repairs, head/final products 22901/166822.
+  720 third repairs, true quadratic prefix / affine prefix / (4,4) products 147763/127967/62395.
+Independent integer Bareiss and modular arithmetic agree with FLINT.

@@ -1,0 +1,8 @@
+independent simple-pole and distinct Gauss-row reconstruction 15233 7068 120 288 36
+independent quotient coprimality 15233 7068 {'affine pole Gauss': 36} remaining 0
+independent simple-pole and distinct Gauss-row reconstruction 15233 8165 120 288 36
+independent quotient coprimality 15233 8165 {'affine pole Gauss': 36} remaining 0
+independent simple-pole and distinct Gauss-row reconstruction 15289 7348 120 288 36
+independent quotient coprimality 15289 7348 {'affine pole Gauss': 36} remaining 0
+independent simple-pole and distinct Gauss-row reconstruction 15289 7941 120 288 36
+independent quotient coprimality 15289 7941 {'affine pole Gauss': 36} remaining 0

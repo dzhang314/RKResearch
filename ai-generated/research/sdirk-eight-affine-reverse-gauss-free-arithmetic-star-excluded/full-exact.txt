@@ -1,0 +1,14 @@
+exact homogeneous reverse-fourth mask; star secant separated-pole nonzero derivative
+exact arithmetic-head rational functions 12 (1, 13) 14 50
+original arithmetic front Cramer content and source grades 68 (0, 12, 3, 0, 3, 1) (0, 36, 6, 0, 6, 1)
+original arithmetic head fifth removed (0, 36, 12, 0, 0, 1) (0, 96, 24, 0, 0, 1)
+true projected gamma degrees 120 288
+original marked-cubic norm^3 paid 84 252
+full degree specialization, genuinely divided diagonal pair coprime 30119 4375 84 252
+full degree specialization, genuinely divided diagonal pair coprime 30119 25744 84 252
+full degree specialization, genuinely divided diagonal pair coprime 30137 8208 84 252
+full degree specialization, genuinely divided diagonal pair coprime 30137 21929 84 252
+exact reduced arithmetic/star diagonal pair arithV21929At30137 828becb22a4003335d7f3973c74108f6f5bec69a1c220534dc96850e7d11bfdc
+exact reduced arithmetic/star diagonal pair arithV25744At30119 4d663f6af3765382af32cae434c9652e7fb5ff2b72d1985ca7638076ee1f20ce
+exact reduced arithmetic/star diagonal pair arithV4375At30119 6e3aa9880e481f6f476c3002525bd2b1d1985fd3212801ec0aef334144a6ef29
+exact reduced arithmetic/star diagonal pair arithV8208At30137 0182de50f184bcc20ff9c2229ee02e6763e598f6f6bdae6ae4d1644cf841fdcf

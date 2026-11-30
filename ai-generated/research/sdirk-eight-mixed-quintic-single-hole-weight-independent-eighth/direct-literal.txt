@@ -1,0 +1,6 @@
+direct literal grid 24 actual scalar/three-tap holdouts verified; coefficientwise pair 65521 starCubic height 12 21 cd9f2e021b419134716087e52ff24cbf8cf454c86a72f6338d643920d2c95c03
+direct literal grid 123 actual scalar/three-tap holdouts verified; coefficientwise pair 65521 starCubic vertical 69 114 45b03a875c02d65a8a8a6409c5d59fbe5f64b0ad0841e8f4f39999e1d8df86d9
+direct literal grid 45 actual scalar/three-tap holdouts verified; coefficientwise pair 65521 starNoncubic height 30 42 29ba19dd8f7171d11a1867282a41a0e9e038ee1acf65212bffd42882a17e9e7d
+direct literal grid 123 actual scalar/three-tap holdouts verified; coefficientwise pair 65521 starNoncubic vertical 69 114 a664dfa32548cfd455e1d46624332ba9c8151afbb81b7bac9dace99bd11e536b
+direct literal grid 94 actual scalar/three-tap holdouts verified; coefficientwise pair 65521 arithmetic height 66 91 7b2c039edf59296d30532debc5ee8d50e84888128beea855dc16dc9b59aac150
+direct literal grid 299 actual scalar/three-tap holdouts verified; coefficientwise pair 65521 arithmetic vertical 186 284 716688a65e7c243312c3d67f904bd7ee5198ba9f360ba8eb73515b243f10bfc7

@@ -1,0 +1,51 @@
+exact 4x4 cubic kernel determinant 27/274400000
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+true five-peg cofactor arithmetic (33, 10, 0, 7) [('g', 5), ('sA', 1), ('sB', 1), ('x-a', 1), ('x-b', 1), ('x-q', 1)] (25, 7, 0, 7)
+true cubic fifth arithmetic (9, 1, 1, 3) [('g', 2), ('y-A', 1), ('y-B', 1), ('y-s', 1)]
+true parent degrees arithmetic (9, 2, 2, 3) (9, 2, 2, 3) (20, 4, 0, 6) (25, 7, 0, 7) (4, 2, 2, 0)
+upper degree g,s,y,total before fifth [96, 24, 12, 30] [120, 35, 14, 42]
+outer original degree caps ([240, 66], [296, 91])
+arithmetic arithmetic-fifth nonnull, two source projections in s degrees 16 and 12 in g
+  gamma Bezout degrees/leading [(16, 128), (12, 134)] digest ffe09b2c12069df9e406218a97fee2bd2902cfdb512df5cbb518e24be74aadc7
+  gamma Bezout degrees/leading [(16, 83), (12, 413)] digest 772aca7cacf77dbc4c9d48cba31070d71a9030829e28b93fbc7c0d018c15b7d9
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+true five-peg cofactor star (33, 10, 0, 7) [('g', 5), ('sA', 1), ('sB', 1), ('x-a', 1), ('x-b', 1), ('x-q', 1)] (25, 7, 0, 7)
+true cubic fifth star (9, 1, 1, 3) [('g', 2), ('y-A', 1), ('y-B', 1), ('y-s', 1)]
+cubic original fifth deflations after true fifth substitution [('true fourth Legendre pivot', 1)]
+true parent degrees starCubic (9, 0, 0, 3) (9, 0, 0, 3) (20, 4, 0, 6) (25, 7, 0, 7) (4, 2, 2, 0)
+upper degree g,s,y,total before fifth [96, 12, 0, 12] [120, 21, 0, 21]
+outer original degree caps ([96, 12], [120, 21])
+true vertical first projector and exact g-adic valuation starCubic 90 21
+single-hole diagonal cap / max individual fourth clocks starCubic 3456 21
+coefficientwise pair 1031 starCubic height 12 21 d604d05505c8f3515eb83ac1889be9f619aaf3c14675fb2d00a9fa36e50f167f
+coefficientwise pair 1031 starCubic vertical 69 114 a036988418a5b5673dceb9adc535f4de417e2bd71d6c515d95078f6ba726f971
+true parent degrees starNoncubic (9, 3, 0, 3) (9, 3, 0, 3) (20, 4, 0, 6) (25, 7, 0, 7) (4, 2, 2, 0)
+upper degree g,s,y,total before fifth [96, 30, 0, 30] [120, 42, 0, 42]
+outer original degree caps ([96, 30], [120, 42])
+true vertical first projector and exact g-adic valuation starNoncubic 90 21
+single-hole diagonal cap / max individual fourth clocks starNoncubic 7632 42
+coefficientwise pair 1031 starNoncubic height 30 42 238a2950a208f98996d925469ccdc2019e462e7efcbbbafa56aace26422fbdeb
+coefficientwise pair 1031 starNoncubic vertical 69 114 4bb7a76222af12fc610ea14808a145759009370472a94a66277de2e2559873ef
+true vertical first projector and exact g-adic valuation arithmetic 228 42
+single-hole diagonal cap / max individual fourth clocks arithmetic 41376 91
+coefficientwise pair 1031 arithmetic height 66 91 02393e4739d890fd6cf9449f6569768bf66c4d314aa2819877b4fe6e750b75b6
+coefficientwise pair 1031 arithmetic vertical 186 284 4533ddcd0b16dede7b5593f1f1848b85cf3f89967718e29f91b1c9e8b65efcfe
+single-hole diagonal cap / max individual fourth clocks starCubic 3456 21
+coefficientwise pair 1783 starCubic height 12 21 b5a193d62cf5e44f4e30c8e41e023b4b8b06bc0e71e1953a0441134862d829d0
+coefficientwise pair 1783 starCubic vertical 69 114 6defa700df52e90bb1b8fd1c4d9da6b6f5a6ed7f747b64f4701926dafb5d3535
+single-hole diagonal cap / max individual fourth clocks starNoncubic 7632 42
+coefficientwise pair 1783 starNoncubic height 30 42 0444c85af7b6702445b7a69e962815fb50c9f741e08b4ecfc7880f57aa252a54
+coefficientwise pair 1783 starNoncubic vertical 69 114 44ca7f6b0e3d1b6a51c6e1a3ee492b255bd9c5bb79669a8711de80a7dc2458ad
+single-hole diagonal cap / max individual fourth clocks arithmetic 41376 91
+coefficientwise pair 1783 arithmetic height 66 91 27e2fc968fa5ba0a55fa3ef9de48a3da7e28e153018de5110f4fb33a9d73d8d8
+coefficientwise pair 1783 arithmetic vertical 186 284 cf52464f9f66acb4ed242e76a17979b73f63f0ea4d72e35be3ef0fe9e8d852a2
+single-hole diagonal cap / max individual fourth clocks starCubic 3456 21
+coefficientwise pair 65521 starCubic height 12 21 cd9f2e021b419134716087e52ff24cbf8cf454c86a72f6338d643920d2c95c03
+coefficientwise pair 65521 starCubic vertical 69 114 45b03a875c02d65a8a8a6409c5d59fbe5f64b0ad0841e8f4f39999e1d8df86d9
+single-hole diagonal cap / max individual fourth clocks starNoncubic 7632 42
+coefficientwise pair 65521 starNoncubic height 30 42 29ba19dd8f7171d11a1867282a41a0e9e038ee1acf65212bffd42882a17e9e7d
+coefficientwise pair 65521 starNoncubic vertical 69 114 a664dfa32548cfd455e1d46624332ba9c8151afbb81b7bac9dace99bd11e536b
+single-hole diagonal cap / max individual fourth clocks arithmetic 41376 91
+coefficientwise pair 65521 arithmetic height 66 91 7b2c039edf59296d30532debc5ee8d50e84888128beea855dc16dc9b59aac150
+coefficientwise pair 65521 arithmetic vertical 186 284 716688a65e7c243312c3d67f904bd7ee5198ba9f360ba8eb73515b243f10bfc7
+twelve complete height and vertical receipts, with a third original-field reduction crosschecked by direct taps

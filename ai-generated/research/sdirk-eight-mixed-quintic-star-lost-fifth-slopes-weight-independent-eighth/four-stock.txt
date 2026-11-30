@@ -1,0 +1,132 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starMinusMainTrueLostFifthSlope :
+  RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.gate 12 1031
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starMinusMainf
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starMinusMainh
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starMinusMainu
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starMinusMainv
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starMinusMaina =
+    true
+RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starPlusMainTrueLostFifthSlope :
+  RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.gate 12 1031
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starPlusMainf
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starPlusMainh
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starPlusMainu
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starPlusMainv
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starPlusMaina =
+    true
+RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starMinusControlTrueLostFifthSlope :
+  RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.gate 12 1783
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starMinusControlf
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starMinusControlh
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starMinusControlu
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starMinusControlv
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starMinusControla =
+    true
+RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starPlusControlTrueLostFifthSlope :
+  RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.gate 12 1783
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starPlusControlf
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starPlusControlh
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starPlusControlu
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starPlusControlv
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starPlusControla =
+    true
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starMinusMainTrueLostFifthSlope :
+  RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.gate 12 1031
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starMinusMainf
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starMinusMainh
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starMinusMainu
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starMinusMainv
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starMinusMaina =
+    true
+RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starPlusMainTrueLostFifthSlope :
+  RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.gate 12 1031
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starPlusMainf
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starPlusMainh
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starPlusMainu
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starPlusMainv
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starPlusMaina =
+    true
+RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starMinusControlTrueLostFifthSlope :
+  RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.gate 12 1783
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starMinusControlf
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starMinusControlh
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starMinusControlu
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starMinusControlv
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starMinusControla =
+    true
+RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starPlusControlTrueLostFifthSlope :
+  RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.gate 12 1783
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starPlusControlf
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starPlusControlh
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starPlusControlu
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starPlusControlv
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starPlusControla =
+    true
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starMinusMainTrueLostFifthSlope :
+  RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.gate 12 1031
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starMinusMainf
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starMinusMainh
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starMinusMainu
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starMinusMainv
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starMinusMaina =
+    true
+RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starPlusMainTrueLostFifthSlope :
+  RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.gate 12 1031
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starPlusMainf
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starPlusMainh
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starPlusMainu
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starPlusMainv
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starPlusMaina =
+    true
+RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starMinusControlTrueLostFifthSlope :
+  RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.gate 12 1783
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starMinusControlf
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starMinusControlh
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starMinusControlu
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starMinusControlv
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starMinusControla =
+    true
+RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starPlusControlTrueLostFifthSlope :
+  RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.gate 12 1783
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starPlusControlf
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starPlusControlh
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starPlusControlu
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starPlusControlv
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starPlusControla =
+    true
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starMinusMainTrueLostFifthSlope :
+  RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.gate 12 1031
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starMinusMainf
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starMinusMainh
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starMinusMainu
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starMinusMainv
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starMinusMaina =
+    true
+RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starPlusMainTrueLostFifthSlope :
+  RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.gate 12 1031
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starPlusMainf
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starPlusMainh
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starPlusMainu
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starPlusMainv
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starPlusMaina =
+    true
+RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starMinusControlTrueLostFifthSlope :
+  RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.gate 12 1783
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starMinusControlf
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starMinusControlh
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starMinusControlu
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starMinusControlv
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starMinusControla =
+    true
+RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starPlusControlTrueLostFifthSlope :
+  RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.gate 12 1783
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starPlusControlf
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starPlusControlh
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starPlusControlu
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starPlusControlv
+      RKCert.Portable.SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.starPlusControla =
+    true

@@ -1,0 +1,6 @@
+7ff0f25866083942cdd1b3e13e67eacaaf63cf8ab17b070f1b9fdbcbfd099976  README.md
+80e083fbd2ed3fbaadd73fbba290edda07d2ece10e5f52de0e1737267e923fef  ./certify.py
+b76aee68572088ad6e7eecb89fac36921e5f4e3c11a5500cc8f43dba391c6702  ./direct.py
+0d397c5c4291628a020191de8b7e202e6433a1c3060e98f0d2c16bcb4c75b1ba  ./lost.py
+16d340a70a592ef782f991cb6c7c57197dda5b7072b5eb0d4bee8ca37fbb03f6  ./stock.py
+ee1052e1ab1983b64cfea3d4f4e63ce1692da2a294ac0b8012621ae39cceafa7  ../../lean/RKCert/ReviewedNative/SDIRK8MixedQuinticLostFifthSlopesWeightIndependentEighth.lean

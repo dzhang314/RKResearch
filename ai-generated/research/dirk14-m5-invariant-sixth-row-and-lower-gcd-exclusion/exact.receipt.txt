@@ -1,0 +1,24 @@
+dirk14-m4-invariant-fourth-five-head 5
+dirk14-m5-nonzero-pool-invariant-cubic-active-zero-active-fifth 9
+dirk14-m5-nonzero-pool-invariant-cubic-active-zero-dormant-fifth 8
+dirk14-m5-nonzero-pool-invariant-cubic-actual-overlap-exclusion 9
+dirk14-m5-invariant-high-gamma-exact-support 8
+Verified 5 direct mathematical endpoint manifests and all entries.
+dormant fifth integer numerator [5670, -78750, 375375, -800415, 783783, -287001] denominator 35 rational gcd [1]
+sigma=-1 integer numerator [68040, -850500, 3742200, -7484400, 6949800, -2432430] denominator 49 rational gcd [1]
+1237 fixed determinant products [336, 377]
+1361 fixed determinant products [1327, 1220]
+202751 fixed determinant products [175620, 149643]
+202987 fixed determinant products [147063, 8297]
+dirk14-m4-invariant-fourth-five-head 5
+dirk14-m5-nonzero-pool-invariant-cubic-active-zero-active-fifth 9
+dirk14-m5-nonzero-pool-invariant-cubic-active-zero-dormant-fifth 8
+dirk14-m5-nonzero-pool-invariant-cubic-actual-overlap-exclusion 9
+dirk14-m5-invariant-high-gamma-exact-support 8
+Verified 5 direct mathematical endpoint manifests and all entries.
+dormant fifth integer numerator [5670, -78750, 375375, -800415, 783783, -287001] denominator 35 rational gcd [1]
+sigma=-1 integer numerator [68040, -850500, 3742200, -7484400, 6949800, -2432430] denominator 49 rational gcd [1]
+1237 fixed determinant products [336, 377]
+1361 fixed determinant products [1327, 1220]
+202751 fixed determinant products [175620, 149643]
+202987 fixed determinant products [147063, 8297]

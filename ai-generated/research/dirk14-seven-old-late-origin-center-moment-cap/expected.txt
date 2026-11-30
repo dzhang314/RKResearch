@@ -1,0 +1,4 @@
+Branch -1 : separated proper roots and unit cardinal weights; two live trace signs 1 1
+Branch 1 : separated proper roots and unit cardinal weights; two live trace signs -1 -1
+The full centered moment cubic family is excluded at order twelve under local D1.
+No D2 tie, no fixed mass split, and no assumed order of the later five arms.

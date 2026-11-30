@@ -1,0 +1,9 @@
+Exact fifth clock 42/23 pays the genuine quadratic marked gate.
+Exact sixth clock 6/5, self tap -9/50, h=2328/11875; free real branch derivative nonzero.
+Exact seventh clock in (1.70269,1.70271), 315Y^2-46762Y+78708=0; all denominators invert modulo it.
+Seven causal rows, seven distinct labels, five live diffuse contacts; all 84 original scalar and marked reads.
+Exact five weighted moments; selected degree-six density for the positive reference weight has six simple guarded real roots.
+Density roots [0.0674580076894 +/- 4.88e-14] [0.212512442667 +/- 4.30e-13] [0.406612308196 +/- 1.62e-13] [0.615004865822 +/- 7.41e-14] [0.802426788506 +/- 9.51e-14] [0.938191710045 +/- 1.80e-13]
+Fourteen scalar labels, exact P13, fifteen live physical weights after old/new overlap split.
+Old bank scale a=2, ratio [0.466270996155 +/- 2.76e-13] literal copies checked; earliest restore divisor [0.315859852775 +/- 1.25e-13]
+All five earned assigned amplitudes bind to the same scalar weight shape; remaining reverse rows unsolved.

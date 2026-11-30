@@ -1,0 +1,4 @@
+Exact fifth clock 42/23 pays the genuine quadratic marked gate.
+Exact sixth clock 6/5, self tap -9/50, h=2328/11875; free real branch derivative nonzero.
+Exact seventh clock in (1.70269,1.70271), 315Y^2-46762Y+78708=0; all denominators invert modulo it.
+Seven causal rows, seven distinct labels, five live diffuse contacts; all 84 original scalar and marked reads.

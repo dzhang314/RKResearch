@@ -1,0 +1,12 @@
+Exact fifth clock 42/23 pays the genuine quadratic marked gate.
+Exact sixth clock 6/5, self tap -9/50, h=2328/11875; free real branch derivative nonzero.
+Exact seventh clock in (1.70269,1.70271), 315Y^2-46762Y+78708=0; all denominators invert modulo it.
+Seven causal rows, seven distinct labels, five live diffuse contacts; all 84 original scalar and marked reads.
+Eighth guarded plus branch at Y=5/2: [0.1362097581332 +/- 6.10e-15] h [0.1711679955390 +/- 4.21e-14] seventh tap [3.227948630023 +/- 9.15e-14]
+Eight distinct actual reverse rows and 96 literal reads; three genuine degree-five top ratios.
+Core polynomials degree D,C,hnum,N 3 12 18 31
+Exact collision multiplicities [5, 0, 3, 3, 3, 3, 3, 3] leave degree 8
+Strict sign-bracketed ninth root [1.84499450916908681 +/- 3.06e-18] determinant [-9.24572974e-11 +/- 8.83e-21] h [0.180364613872 +/- 3.97e-13] mu [0.00849120269574 +/- 2.44e-15]
+Nine actual causal reverse rows and all 108 literal original reads; scalar matching not supplied.
+Scalar scale polynomial degrees 10 11 leading normalized contact moments [-8.0920245442664 +/- 9.2e-16] [-91.752178582590 +/- 4.72e-13]
+Normalized Sylvester determinant [1.6523206383917170541e-79 +/- 8.51e-100]

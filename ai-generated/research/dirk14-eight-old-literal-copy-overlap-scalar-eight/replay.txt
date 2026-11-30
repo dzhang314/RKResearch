@@ -1,0 +1,10 @@
+Exact fifth clock 42/23 pays the genuine quadratic marked gate.
+Exact sixth clock 6/5, self tap -9/50, h=2328/11875; free real branch derivative nonzero.
+Exact seventh clock in (1.70269,1.70271), 315Y^2-46762Y+78708=0; all denominators invert modulo it.
+Seven causal rows, seven distinct labels, five live diffuse contacts; all 84 original scalar and marked reads.
+Eighth guarded plus branch at Y=5/2: [0.1362097581332 +/- 6.10e-15] h [0.1711679955390 +/- 4.21e-14] seventh tap [3.227948630023 +/- 9.15e-14]
+Eight distinct actual reverse rows and 96 literal reads; three genuine degree-five top ratios.
+Six exact moment equations, strict nonzero leading-scale moment: [-73.069142510712 +/- 4.38e-14]
+Five simple actual quintic roots: [0.0848880518673 +/- 6.22e-15] [0.265575603281 +/- 1.58e-13] [0.500000000021 +/- 1.68e-13] [0.734424396752 +/- 1.29e-13] [0.915111948146 +/- 1.40e-13]
+X scale -10^9; 14 scalar sites and 15 live physical weights; 6 actual existing h values bind.
+True old bank ratio [9.15111947218e-10 +/- 4.06e-22] earliest restore divisor [1.05056711031e+17 +/- 2.76e+5] ; four causal reverse rows still unsolved.

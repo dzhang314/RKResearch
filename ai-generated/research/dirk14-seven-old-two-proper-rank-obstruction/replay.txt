@@ -1,0 +1,2 @@
+Exact two-proper determinant l³s³(s−l)³/120, and the dirty singleton Lobatto gate s=1.
+The two B² primitive modes have one-point compatibility determinant −B⁴.

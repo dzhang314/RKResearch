@@ -1,0 +1,8 @@
+dirk14-m5-nonzero-pool-high-head-degenerate-four-five-exclusion 8
+dirk14-m5-nonzero-pool-high-head-degenerate-early-clean-exclusion 8
+dirk14-m5-nonzero-pool-high-head-degenerate-six-knot-one-extra-closure 8
+dirk14-m5-nonzero-pool-high-head-degenerate-seven-before-clean-exclusion 8
+dirk14-m5-nonzero-pool-high-head-degenerate-seven-head-late-exclusion 9
+Verified 5 direct mathematical endpoint manifests and all entries.
+Weighted prefix counts 0..5, six with ≤1 extra, six with both extras and 5/6/7 earlier heads: no uncovered case.
+Counts ≥7 and the all-four-live fork are explicitly not dispatched.

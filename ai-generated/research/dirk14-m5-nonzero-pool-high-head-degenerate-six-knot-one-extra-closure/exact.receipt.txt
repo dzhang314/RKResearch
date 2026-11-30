@@ -1,0 +1,52 @@
+dirk14-m5-nonzero-pool-high-head-degenerate-paired-clean-exclusion 8
+dirk14-m5-nonzero-pool-high-head-degenerate-early-clean-exclusion 8
+dirk14-m5-nonzero-pool-high-head-degenerate-late-sixth-exclusion 9
+dirk14-m5-nonzero-pool-high-head-degenerate-six-before-clean-exclusion 8
+Verified 4 direct mathematical endpoint manifests and all entries.
+dirk14-m5-nonzero-pool-high-head-degenerate-paired-clean-exclusion 8
+dirk14-m5-nonzero-pool-high-head-degenerate-four-five-exclusion 8
+dirk14-m5-nonzero-pool-high-head-degenerate-early-clean-exclusion 8
+Verified 3 direct mathematical endpoint manifests and all entries.
+1237: grouped products (509, 770, 1131, 298, 465, 83, 970, 728); 960 exact nonzero guards.
+1361: grouped products (478, 1129, 1225, 441, 196, 716, 1288, 449); 960 exact nonzero guards.
+202751: grouped products (167426, 185746, 182560, 7447, 107328, 108786, 82491, 55224); 960 exact nonzero guards.
+202987: grouped products (137511, 15352, 15890, 15111, 159628, 179102, 46403, 19990); 960 exact nonzero guards.
+Stdlib finite quotient arithmetic and integer/modular multiplication determinants agree.
+dirk14-m5-nonzero-pool-high-head-degenerate-paired-clean-exclusion 8
+dirk14-m5-nonzero-pool-high-head-fixed-clean-exclusion 8
+dirk14-m5-nonzero-pool-high-head-degenerate-early-clean-exclusion 8
+Verified 3 direct mathematical endpoint manifests and all entries.
+1237: 30 ordered residue assignments, product 607, modular zeros [].
+1361: 30 ordered residue assignments, product 0, modular zeros [(228, 937)].
+202751: 30 ordered residue assignments, product 88384, modular zeros [].
+202987: 30 ordered residue assignments, product 1281, modular zeros [].
+Independent lifted rational and finite-field residue arithmetic agree.
+No-extra paired and both single-extra splits dispatched; both-extra explicitly left open.
+dirk14-m5-nonzero-pool-high-head-degenerate-paired-clean-exclusion 8
+dirk14-m5-nonzero-pool-high-head-degenerate-early-clean-exclusion 8
+dirk14-m5-nonzero-pool-high-head-degenerate-late-sixth-exclusion 9
+dirk14-m5-nonzero-pool-high-head-degenerate-six-before-clean-exclusion 8
+Verified 4 direct mathematical endpoint manifests and all entries.
+dirk14-m5-nonzero-pool-high-head-degenerate-paired-clean-exclusion 8
+dirk14-m5-nonzero-pool-high-head-degenerate-four-five-exclusion 8
+dirk14-m5-nonzero-pool-high-head-degenerate-early-clean-exclusion 8
+Verified 3 direct mathematical endpoint manifests and all entries.
+1237: grouped products (509, 770, 1131, 298, 465, 83, 970, 728); 960 exact nonzero guards.
+1361: grouped products (478, 1129, 1225, 441, 196, 716, 1288, 449); 960 exact nonzero guards.
+202751: grouped products (167426, 185746, 182560, 7447, 107328, 108786, 82491, 55224); 960 exact nonzero guards.
+202987: grouped products (137511, 15352, 15890, 15111, 159628, 179102, 46403, 19990); 960 exact nonzero guards.
+Stdlib finite quotient arithmetic and integer/modular multiplication determinants agree.
+1237: 60 fixed ordered-pair/extra choices, 68 linear and 26 quadratic late labels; all extension gcds nonzero.
+1361: 60 fixed ordered-pair/extra choices, 64 linear and 28 quadratic late labels; all extension gcds nonzero.
+202751: 60 fixed ordered-pair/extra choices, 52 linear and 34 quadratic late labels; all extension gcds nonzero.
+202987: 60 fixed ordered-pair/extra choices, 48 linear and 36 quadratic late labels; all extension gcds nonzero.
+dirk14-m5-nonzero-pool-high-head-degenerate-paired-clean-exclusion 8
+dirk14-m5-nonzero-pool-high-head-fixed-clean-exclusion 8
+dirk14-m5-nonzero-pool-high-head-degenerate-early-clean-exclusion 8
+Verified 3 direct mathematical endpoint manifests and all entries.
+1237: 30 ordered residue assignments, product 607, modular zeros [].
+1361: 30 ordered residue assignments, product 0, modular zeros [(228, 937)].
+202751: 30 ordered residue assignments, product 88384, modular zeros [].
+202987: 30 ordered residue assignments, product 1281, modular zeros [].
+Independent lifted rational and finite-field residue arithmetic agree with FLINT.
+No-extra paired and both single-extra splits dispatched; both-extra explicitly left open.

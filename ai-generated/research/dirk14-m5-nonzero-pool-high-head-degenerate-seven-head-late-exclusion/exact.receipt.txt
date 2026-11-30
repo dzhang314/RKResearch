@@ -1,0 +1,28 @@
+dirk14-m5-nonzero-pool-high-head-degenerate-seven-before-clean-exclusion 8
+dirk14-m5-nonzero-pool-high-head-degenerate-paired-clean-exclusion 8
+dirk14-m5-nonzero-pool-high-head-degenerate-early-clean-exclusion 8
+dirk14-m5-nonzero-pool-high-head-degenerate-six-before-clean-exclusion 8
+dirk14-m5-nonzero-pool-high-head-degenerate-four-five-exclusion 8
+Verified 5 direct mathematical endpoint manifests and all entries.
+1361: 30 ordered pairs; 870 grouped unit guards (1330, 248, 136, 512, 1124, 1177, 1023, 196, 895, 59, 450).
+202751: 30 ordered pairs; 870 grouped unit guards (162974, 127659, 60754, 32626, 71407, 26004, 3425, 107328, 71145, 122909, 94953).
+202987: 30 ordered pairs; 870 grouped unit guards (39760, 51815, 12732, 48545, 130900, 47970, 125823, 159628, 21484, 90845, 18797).
+Independent stdlib monic-algebra inversions and integer/modular determinants agree.
+dirk14-m5-nonzero-pool-high-head-degenerate-seven-before-clean-exclusion 8
+dirk14-m5-nonzero-pool-high-head-degenerate-paired-clean-exclusion 8
+dirk14-m5-nonzero-pool-high-head-degenerate-early-clean-exclusion 8
+dirk14-m5-nonzero-pool-high-head-degenerate-six-before-clean-exclusion 8
+dirk14-m5-nonzero-pool-high-head-degenerate-four-five-exclusion 8
+Verified 5 direct mathematical endpoint manifests and all entries.
+1361: 30 ordered pairs; 870 grouped unit guards (1330, 248, 136, 512, 1124, 1177, 1023, 196, 895, 59, 450).
+202751: 30 ordered pairs; 870 grouped unit guards (162974, 127659, 60754, 32626, 71407, 26004, 3425, 107328, 71145, 122909, 94953).
+202987: 30 ordered pairs; 870 grouped unit guards (39760, 51815, 12732, 48545, 130900, 47970, 125823, 159628, 21484, 90845, 18797).
+Independent stdlib monic-algebra inversions and integer/modular determinants agree.
+one_late 1237: all 30 ordered pairs; extension receipt Counter({('computation extension', 1): 28, ('computation extension', 2): 14, ('computation extension', 3): 10, ('computation extension', 4): 10, ('computation extension', 5): 6, ('computation extension', 6): 4}); redundant hits [(731, 435, 'both')].
+one_late 1361: all 30 ordered pairs; extension receipt Counter({('computation extension', 1): 30, ('computation extension', 4): 10, ('computation extension', 2): 10, ('computation extension', 3): 8, ('computation extension', 6): 6, ('computation extension', 5): 6}); redundant hits [].
+one_late 202751: all 30 ordered pairs; extension receipt Counter({('computation extension', 1): 38, ('computation extension', 2): 20, ('computation extension', 3): 8, ('computation extension', 4): 8, ('computation extension', 6): 6, ('computation extension', 5): 2}); redundant hits [].
+one_late 202987: all 30 ordered pairs; extension receipt Counter({('computation extension', 1): 42, ('computation extension', 2): 24, ('computation extension', 3): 10, ('computation extension', 5): 8, ('computation extension', 4): 2, ('computation extension', 6): 2}); redundant hits [].
+two_late 1237: all 30 ordered pairs; extension receipt Counter({('extension', 1): 28, ('extension', 2): 14, ('extension', 3): 10, ('extension', 4): 10, ('extension', 5): 6, ('extension', 6): 4}); redundant hits [(731, 803, 'special late 0'), (731, 803, 'divisibility')].
+two_late 1361: all 30 ordered pairs; extension receipt Counter({('extension', 1): 30, ('extension', 4): 10, ('extension', 2): 10, ('extension', 3): 8, ('extension', 6): 6, ('extension', 5): 6}); redundant hits [].
+two_late 202751: all 30 ordered pairs; extension receipt Counter({('extension', 1): 38, ('extension', 2): 20, ('extension', 3): 8, ('extension', 4): 8, ('extension', 6): 6, ('extension', 5): 2}); redundant hits [].
+two_late 202987: all 30 ordered pairs; extension receipt Counter({('extension', 1): 42, ('extension', 2): 24, ('extension', 3): 10, ('extension', 5): 8, ('extension', 4): 2, ('extension', 6): 2}); redundant hits [].

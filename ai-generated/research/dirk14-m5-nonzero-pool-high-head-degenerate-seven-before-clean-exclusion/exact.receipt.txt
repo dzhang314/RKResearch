@@ -1,0 +1,20 @@
+dirk14-m5-nonzero-pool-high-head-degenerate-paired-clean-exclusion 8
+dirk14-m5-nonzero-pool-high-head-degenerate-six-before-clean-exclusion 8
+dirk14-m5-nonzero-pool-high-head-degenerate-six-knot-one-extra-closure 8
+dirk14-m5-nonzero-pool-high-head-degenerate-four-five-exclusion 8
+Verified 4 direct mathematical endpoint manifests and all entries.
+1237: 30 fixed projective charts, affine gcd 1 and nonzero infinity, products (748, 870, 1162, 664); degrees {(3, 9, 9): 30}.
+1361: 30 fixed projective charts, affine gcd 1 and nonzero infinity, products (1, 797, 625, 736); degrees {(3, 9, 9): 30}.
+202751: 30 fixed projective charts, affine gcd 1 and nonzero infinity, products (116740, 91181, 201062, 113035); degrees {(3, 9, 9): 30}.
+202987: 30 fixed projective charts, affine gcd 1 and nonzero infinity, products (128582, 134139, 52581, 140727); degrees {(3, 9, 9): 30}.
+Exact Legendre coefficient identity and independent rational/modular checks agree.
+dirk14-m5-nonzero-pool-high-head-degenerate-paired-clean-exclusion 8
+dirk14-m5-nonzero-pool-high-head-degenerate-six-before-clean-exclusion 8
+dirk14-m5-nonzero-pool-high-head-degenerate-six-knot-one-extra-closure 8
+dirk14-m5-nonzero-pool-high-head-degenerate-four-five-exclusion 8
+Verified 4 direct mathematical endpoint manifests and all entries.
+1237: 30 fixed projective charts, affine gcd 1 and nonzero infinity, products (748, 870, 1162, 664); degrees {(3, 9, 9): 30}.
+1361: 30 fixed projective charts, affine gcd 1 and nonzero infinity, products (1, 797, 625, 736); degrees {(3, 9, 9): 30}.
+202751: 30 fixed projective charts, affine gcd 1 and nonzero infinity, products (116740, 91181, 201062, 113035); degrees {(3, 9, 9): 30}.
+202987: 30 fixed projective charts, affine gcd 1 and nonzero infinity, products (128582, 134139, 52581, 140727); degrees {(3, 9, 9): 30}.
+Exact Legendre coefficient identity and independent rational/modular checks agree with FLINT.

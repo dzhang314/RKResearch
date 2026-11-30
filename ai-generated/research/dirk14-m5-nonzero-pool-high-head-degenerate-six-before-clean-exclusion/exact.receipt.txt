@@ -1,0 +1,18 @@
+dirk14-m5-nonzero-pool-high-head-degenerate-paired-clean-exclusion 8
+dirk14-m5-nonzero-pool-high-head-fixed-clean-exclusion 8
+dirk14-m5-nonzero-pool-high-head-degenerate-early-clean-exclusion 8
+Verified 3 direct mathematical endpoint manifests and all entries.
+1237: 30 ordered residue assignments, product 607, modular zeros [].
+1361: 30 ordered residue assignments, product 0, modular zeros [(228, 937)].
+202751: 30 ordered residue assignments, product 88384, modular zeros [].
+202987: 30 ordered residue assignments, product 1281, modular zeros [].
+Independent lifted rational and finite-field residue arithmetic agree.
+dirk14-m5-nonzero-pool-high-head-degenerate-paired-clean-exclusion 8
+dirk14-m5-nonzero-pool-high-head-fixed-clean-exclusion 8
+dirk14-m5-nonzero-pool-high-head-degenerate-early-clean-exclusion 8
+Verified 3 direct mathematical endpoint manifests and all entries.
+1237: 30 ordered residue assignments, product 607, modular zeros [].
+1361: 30 ordered residue assignments, product 0, modular zeros [(228, 937)].
+202751: 30 ordered residue assignments, product 88384, modular zeros [].
+202987: 30 ordered residue assignments, product 1281, modular zeros [].
+Independent lifted rational and finite-field residue arithmetic agree with FLINT.

@@ -1,0 +1,1 @@
+Exact determinant, four exceptional transfers, divided-difference signs and both nonzero quartic guards checked.

@@ -1,0 +1,26 @@
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+entire two-slope fourth and diagonal fields; six-label rank one and seven-label square annihilator star Second 1031 279 316 1 4 8
+entire two-slope fourth and diagonal fields; six-label rank one and seven-label square annihilator star Third 1031 279 316 1 4 8
+entire two-slope fourth and diagonal fields; six-label rank one and seven-label square annihilator star Fourth 1031 279 316 1 4 8
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+entire two-slope fourth and diagonal fields; six-label rank one and seven-label square annihilator arithmetic Second 1031 279 316 3 12 24
+entire two-slope fourth and diagonal fields; six-label rank one and seven-label square annihilator arithmetic Third 1031 279 316 3 12 24
+entire two-slope fourth and diagonal fields; six-label rank one and seven-label square annihilator arithmetic Fourth 1031 279 316 2 8 16
+entire two-slope fourth and diagonal fields; six-label rank one and seven-label square annihilator star Second 1783 79 191 1 4 8
+entire two-slope fourth and diagonal fields; six-label rank one and seven-label square annihilator star Third 1783 79 191 1 4 8
+entire two-slope fourth and diagonal fields; six-label rank one and seven-label square annihilator star Fourth 1783 79 191 1 4 8
+entire two-slope fourth and diagonal fields; six-label rank one and seven-label square annihilator arithmetic Second 1783 79 191 3 12 24
+entire two-slope fourth and diagonal fields; six-label rank one and seven-label square annihilator arithmetic Third 1783 79 191 3 12 24
+entire two-slope fourth and diagonal fields; six-label rank one and seven-label square annihilator arithmetic Fourth 1783 79 191 2 8 16
+packed arithmeticCopyFourth1031 55766df6b34cd6f45827e05bff01e5dddd658de184ced850f2b3adc6ab5e0ba4
+packed arithmeticCopyFourth1783 5668827c212cf0193e05562054ceb5c6f0426591510d508026456daba0f55692
+packed arithmeticCopySecond1031 bb5965f2da1a59dd34f6703204d598e557d6268bf223bd9ea8f3c6feeeb4f58f
+packed arithmeticCopySecond1783 0eac5594188d942544eba5d03041cf9ef3f170d99d47d9baecd307dd0a42f1e6
+packed arithmeticCopyThird1031 95bbc287b845b208a6cc133e8792099379126d1692197664e7341eed9cf6d164
+packed arithmeticCopyThird1783 3812a9dce813dafe9111e1f52269ec32f5a74ff7529a63e16e333550bc4f4531
+packed starCopyFourth1031 31f8bfa6d75e601fb4e8af50d9fa9b805a0b52b6b4f97024b4883dd0acaf4f2e
+packed starCopyFourth1783 724e52d779079a2d4e760a768f8ad1baeb64f2bdea1cc3400e7cafd87c10c22e
+packed starCopySecond1031 13359e2143d7ce8b05c9c7183446753250367b9aca9ca6521af65f84d8f00acd
+packed starCopySecond1783 22d95354c285b0814594406114eba8372be46955451ae1b0920aedb3deb1efb1
+packed starCopyThird1031 9cea64dda48a349b8ed648f689d1ccce4cd27e889bfbdc868b008e4d8e4c53e3
+packed starCopyThird1783 b4ebbc7081c3d1feed73e9db74ca5306474b654d426d9957d5833d9e98667cb6

@@ -1,0 +1,50 @@
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+entire two-slope fourth and diagonal fields; six-label rank one and seven-label square annihilator star Second 5023 849 3020 1 4 8
+literal-equal earlier reading and actual unit-amplitude slopes; direct six singleton original mass-square sum star Second 5023 849 3020
+entire two-slope fourth and diagonal fields; six-label rank one and seven-label square annihilator star Third 5023 849 3020 1 4 8
+literal-equal earlier reading and actual unit-amplitude slopes; direct six singleton original mass-square sum star Third 5023 849 3020
+entire two-slope fourth and diagonal fields; six-label rank one and seven-label square annihilator star Fourth 5023 849 3020 1 4 8
+literal-equal earlier reading and actual unit-amplitude slopes; direct six singleton original mass-square sum star Fourth 5023 849 3020
+entire two-slope fourth and diagonal fields; six-label rank one and seven-label square annihilator star Second 5023 4174 3020 1 4 8
+literal-equal earlier reading and actual unit-amplitude slopes; direct six singleton original mass-square sum star Second 5023 4174 3020
+entire two-slope fourth and diagonal fields; six-label rank one and seven-label square annihilator star Third 5023 4174 3020 1 4 8
+literal-equal earlier reading and actual unit-amplitude slopes; direct six singleton original mass-square sum star Third 5023 4174 3020
+entire two-slope fourth and diagonal fields; six-label rank one and seven-label square annihilator star Fourth 5023 4174 3020 1 4 8
+literal-equal earlier reading and actual unit-amplitude slopes; direct six singleton original mass-square sum star Fourth 5023 4174 3020
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+entire two-slope fourth and diagonal fields; six-label rank one and seven-label square annihilator arithmetic Second 5023 849 3020 3 12 24
+literal-equal earlier reading and actual unit-amplitude slopes; direct six singleton original mass-square sum arithmetic Second 5023 849 3020
+entire two-slope fourth and diagonal fields; six-label rank one and seven-label square annihilator arithmetic Third 5023 849 3020 3 12 24
+literal-equal earlier reading and actual unit-amplitude slopes; direct six singleton original mass-square sum arithmetic Third 5023 849 3020
+entire two-slope fourth and diagonal fields; six-label rank one and seven-label square annihilator arithmetic Fourth 5023 849 3020 2 8 16
+literal-equal earlier reading and actual unit-amplitude slopes; direct six singleton original mass-square sum arithmetic Fourth 5023 849 3020
+entire two-slope fourth and diagonal fields; six-label rank one and seven-label square annihilator arithmetic Second 5023 4174 3020 3 12 24
+literal-equal earlier reading and actual unit-amplitude slopes; direct six singleton original mass-square sum arithmetic Second 5023 4174 3020
+entire two-slope fourth and diagonal fields; six-label rank one and seven-label square annihilator arithmetic Third 5023 4174 3020 3 12 24
+literal-equal earlier reading and actual unit-amplitude slopes; direct six singleton original mass-square sum arithmetic Third 5023 4174 3020
+entire two-slope fourth and diagonal fields; six-label rank one and seven-label square annihilator arithmetic Fourth 5023 4174 3020 2 8 16
+literal-equal earlier reading and actual unit-amplitude slopes; direct six singleton original mass-square sum arithmetic Fourth 5023 4174 3020
+entire two-slope fourth and diagonal fields; six-label rank one and seven-label square annihilator star Second 65521 181 34073 1 4 8
+literal-equal earlier reading and actual unit-amplitude slopes; direct six singleton original mass-square sum star Second 65521 181 34073
+entire two-slope fourth and diagonal fields; six-label rank one and seven-label square annihilator star Third 65521 181 34073 1 4 8
+literal-equal earlier reading and actual unit-amplitude slopes; direct six singleton original mass-square sum star Third 65521 181 34073
+entire two-slope fourth and diagonal fields; six-label rank one and seven-label square annihilator star Fourth 65521 181 34073 1 4 8
+literal-equal earlier reading and actual unit-amplitude slopes; direct six singleton original mass-square sum star Fourth 65521 181 34073
+entire two-slope fourth and diagonal fields; six-label rank one and seven-label square annihilator star Second 65521 65340 34073 1 4 8
+literal-equal earlier reading and actual unit-amplitude slopes; direct six singleton original mass-square sum star Second 65521 65340 34073
+entire two-slope fourth and diagonal fields; six-label rank one and seven-label square annihilator star Third 65521 65340 34073 1 4 8
+literal-equal earlier reading and actual unit-amplitude slopes; direct six singleton original mass-square sum star Third 65521 65340 34073
+entire two-slope fourth and diagonal fields; six-label rank one and seven-label square annihilator star Fourth 65521 65340 34073 1 4 8
+literal-equal earlier reading and actual unit-amplitude slopes; direct six singleton original mass-square sum star Fourth 65521 65340 34073
+entire two-slope fourth and diagonal fields; six-label rank one and seven-label square annihilator arithmetic Second 65521 181 34073 3 12 24
+literal-equal earlier reading and actual unit-amplitude slopes; direct six singleton original mass-square sum arithmetic Second 65521 181 34073
+entire two-slope fourth and diagonal fields; six-label rank one and seven-label square annihilator arithmetic Third 65521 181 34073 3 12 24
+literal-equal earlier reading and actual unit-amplitude slopes; direct six singleton original mass-square sum arithmetic Third 65521 181 34073
+entire two-slope fourth and diagonal fields; six-label rank one and seven-label square annihilator arithmetic Fourth 65521 181 34073 2 8 16
+literal-equal earlier reading and actual unit-amplitude slopes; direct six singleton original mass-square sum arithmetic Fourth 65521 181 34073
+entire two-slope fourth and diagonal fields; six-label rank one and seven-label square annihilator arithmetic Second 65521 65340 34073 3 12 24
+literal-equal earlier reading and actual unit-amplitude slopes; direct six singleton original mass-square sum arithmetic Second 65521 65340 34073
+entire two-slope fourth and diagonal fields; six-label rank one and seven-label square annihilator arithmetic Third 65521 65340 34073 3 12 24
+literal-equal earlier reading and actual unit-amplitude slopes; direct six singleton original mass-square sum arithmetic Third 65521 65340 34073
+entire two-slope fourth and diagonal fields; six-label rank one and seven-label square annihilator arithmetic Fourth 65521 65340 34073 2 8 16
+literal-equal earlier reading and actual unit-amplitude slopes; direct six singleton original mass-square sum arithmetic Fourth 65521 65340 34073

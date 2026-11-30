@@ -1,0 +1,11 @@
+Exact degree-12 field, oriented x / matched Radau y: (0.14747688708729598, 0.14747688708729598) (0.2655756032646429, 0.2655756032646429)
+No-hole exact contraction displacement/radius and gain 5.427558804724996e-50 6.104690017776798e-37
+Guarded exact effective-e early clocks [('x', (0.15644288371020007, 0.15644288371020007)), ('y', (0.7765742467399511, 0.7765742467399511)), ('e', (0.5, 0.5)), ('d0', (0.9628305376072, 0.9628305376072)), ('d1', (0.8301034512140042, 0.8301034512140042))]
+Separated degree-eight already-causal divided cubics: [(97.48985169726996, 97.48985169726996), (43.39082298945055, 43.39082298945055)]
+Degree-nine next-clock Sylvester pivots: [(-1.7828554943377903, -1.7828554943377903), (-1.7828554943377903, -1.7828554943377903), (-7.31161522320249, -7.31161522320249), (22.553798178281678, 22.553798178281678), (1.4428624368850271, 1.4428624368850271), (-0.014014054414580021, -0.014014054414580021)]
+No-hole exact contraction displacement/radius and gain 5.427558804724996e-50 6.104690017776798e-37
+Guarded exact effective-e early clocks [('x', (0.15644288371020007, 0.15644288371020007)), ('y', (0.7765742467399511, 0.7765742467399511)), ('e', (0.5, 0.5)), ('d0', (0.9628305376072, 0.9628305376072)), ('d1', (0.8301034512140042, 0.8301034512140042))]
+Actual e is the identical polynomial decoder row; actual first12 V6 rank and all 5×37 virtual B6 inputs: 185
+Extra degree-eleven p reference discrepancy from continuous: -1/9513504 (-1.0511374147737784e-07, -1.0511374147737784e-07)
+Actual b reference through degree13, both H-square payouts, real 6+5 mixed terms, all five V6-projected adjoints; genuine carrier mass at e.
+True first14 V7 rank and all five real virtual compensated rows, 5×85 original inputs verified.

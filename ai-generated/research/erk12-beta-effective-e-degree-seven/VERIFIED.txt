@@ -1,0 +1,12 @@
+Exact degree-12 field, oriented x / matched Radau y: (0.14747688708729598, 0.14747688708729598) (0.2655756032646429, 0.2655756032646429)
+Exact moved-e degree-seven joint root: 1.5168361207812308e-40 3.4244199111350665e-32
+Guarded original clocks [('e', (0.6046496089512394, 0.6046496089512394)), ('x', (0.7488651068896399, 0.7488651068896399)), ('y', (0.45340341123653904, 0.45340341123653904)), ('d0', (0.636416537325982, 0.636416537325982)), ('d1', (0.9031324716051915, 0.9031324716051915))]
+Exact degree-12 field, oriented x / matched Radau y: (0.14747688708729598, 0.14747688708729598) (0.2655756032646429, 0.2655756032646429)
+Exact moved-e degree-seven joint root: 1.5168361207812308e-40 3.4244199111350665e-32
+Guarded original clocks [('e', (0.6046496089512394, 0.6046496089512394)), ('x', (0.7488651068896399, 0.7488651068896399)), ('y', (0.45340341123653904, 0.45340341123653904)), ('d0', (0.636416537325982, 0.636416537325982)), ('d1', (0.9031324716051915, 0.9031324716051915))]
+Actual e is the identical polynomial decoder row; actual first12 V6 rank and all 6×37 virtual B6 inputs: 222
+Extra degree-thirteen p reference discrepancy from continuous: -1/154594440 (-6.468537937069406e-09, -6.468537937069406e-09)
+Actual b reference through degree15, both H-square payouts, real 6+5 mixed terms, all five V6-projected adjoints; genuine carrier mass at e.
+Original V10 rank exactly18 with sole true V10 carrier: [1205, 85, 200, 572, 913] census 7813
+Separated size-ten failure of former affine numerator carrier ((), (), (), (), ((), (), (), ())) (-20.668678900491138, -20.668678863560235)
+Separated ordinary size-nine diagnostic ((), ((), (), (), (), (), ())) (-9.902574757685048e-05, -9.902574757427567e-05)

@@ -1,0 +1,4 @@
+independent direct calibrated arithmetic rear, Gauss trace, Cramer missing clock and true 5x5 sixth determinant 20297 1992 592 335
+independent direct calibrated arithmetic rear, Gauss trace, Cramer missing clock and true 5x5 sixth determinant 20297 18305 592 335
+independent direct calibrated arithmetic rear, Gauss trace, Cramer missing clock and true 5x5 sixth determinant 20887 8241 592 335
+independent direct calibrated arithmetic rear, Gauss trace, Cramer missing clock and true 5x5 sixth determinant 20887 12646 592 335

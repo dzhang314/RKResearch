@@ -1,0 +1,54 @@
+symmetric original curve grades 3 E (0, 4, 4, 0, 0) q (0, 6, 4, 0, 1) (0, 6, 4, 0, 1) delta (0, 6, 0, 0, 1) calib (0, 4, 0, 0, 1) (0, 6, 0, 0, 1) (0, 6, 0, 0, 1) (0, 4, 0, 0, 1)
+symmetric head physical ratio finite 12 [16, 16, 12, 12, 12, 12, 12]
+paid Legendre-terminal content and actual nonzero terminal gap 4 1
+symmetric-arithmetic tail, nodal determinant original grades (5, 38) 0 (10, 98) (9, 94) 4
+exact two-variable integer resultant sample 0 812
+exact two-variable integer resultant sample 1 812
+exact two-variable integer resultant sample 2 812
+exact two-variable integer resultant sample 3 812
+exact two-variable integer resultant sample 4 812
+exact two-variable integer resultant sample 5 812
+exact two-variable integer resultant sample 6 812
+exact two-variable integer resultant sample 7 812
+exact two-variable integer resultant sample 8 812
+exact two-variable integer resultant sample 9 812
+exact two-variable integer resultant sample 10 812
+exact two-variable integer resultant sample 11 812
+exact two-variable integer resultant sample 12 812
+exact two-variable integer resultant sample 13 812
+exact two-variable integer resultant sample 14 812
+symmetric original curve grades 3 E (0, 4, 4, 0, 0) q (0, 6, 4, 0, 1) (0, 6, 4, 0, 1) delta (0, 6, 0, 0, 1) calib (0, 4, 0, 0, 1) (0, 6, 0, 0, 1) (0, 6, 0, 0, 1) (0, 4, 0, 0, 1)
+symmetric head physical ratio finite 12 [16, 16, 12, 12, 12, 12, 12]
+symmetric rear physical ratio 0 38 36 original univariate necessary primary 297 absolute 594
+genuine final common pole divisor degree 44
+original necessary scalar factored by certified nonunits only at forbidden diagonal, affine pole, or terminal q; regular degree 97
+complete symmetric arithmetic true field saturation 812 335 44 24
+original arithmetic determinant, paid residual and common pole hashes 11c1e12197503fa76d4e08b0ccb431ca59691f6b613ba0db0d91dff837361e75 416250fa0cace7a41e47c40f25e49ab8c4ba5de3088c03ef746d22ca89e05166 f9a65fa3e77c93be7d113be3a1914cda541799a8109a2c9c90c06f4e1385ba6d
+arithmetic resultant test 20353 2922 0 (38, 5) (94, 9) 812 421
+first direct-guard split 20353 2922 335 0 [('diag', 1), ('pole', 68), ('qx', 17)]
+arithmetic full remainder g true-u profiles 20353 2922 Counter({(5, 9, 1, 1): 335}) veto Counter() regular 335
+arithmetic resultant test 20353 2922 0 (38, 5) (94, 9) 812 421
+unreduced true sixth arithmetic and true pair 20353 2922 335 Counter({(2, 5, 0, 0): 335})
+arithmetic resultant test 20353 17431 0 (38, 5) (94, 9) 812 421
+first direct-guard split 20353 17431 335 0 [('diag', 1), ('pole', 68), ('qx', 17)]
+arithmetic full remainder g true-u profiles 20353 17431 Counter({(5, 9, 1, 1): 335}) veto Counter() regular 335
+arithmetic resultant test 20353 17431 0 (38, 5) (94, 9) 812 421
+unreduced true sixth arithmetic and true pair 20353 17431 335 Counter({(2, 5, 0, 0): 335})
+arithmetic resultant test 28921 6095 0 (38, 5) (94, 9) 812 421
+first direct-guard split 28921 6095 335 0 [('diag', 1), ('pole', 68), ('qx', 17)]
+arithmetic full remainder g true-u profiles 28921 6095 Counter({(5, 9, 1, 1): 335}) veto Counter() regular 335
+arithmetic resultant test 28921 6095 0 (38, 5) (94, 9) 812 421
+unreduced true sixth arithmetic and true pair 28921 6095 335 Counter({(2, 5, 0, 0): 335})
+arithmetic resultant test 28921 22826 0 (38, 5) (94, 9) 812 421
+first direct-guard split 28921 22826 335 0 [('diag', 1), ('pole', 68), ('qx', 17)]
+arithmetic full remainder g true-u profiles 28921 22826 Counter({(5, 9, 1, 1): 335}) veto Counter() regular 335
+arithmetic resultant test 28921 22826 0 (38, 5) (94, 9) 812 421
+unreduced true sixth arithmetic and true pair 28921 22826 335 Counter({(2, 5, 0, 0): 335})
+symmetric arithmetic rear structural/descendant gate v17431At20353RearGcd 760fdd081f7b7cedefa728b1e0ff4870bac4982af82ca5b809799d784f0bb422
+symmetric arithmetic rear structural/descendant gate v17431At20353TrueSixth c69037e479f30257d76afe2669dabdaad481a3caee5ae24f47b8ab08d644dba3
+symmetric arithmetic rear structural/descendant gate v22826At28921RearGcd 3157f86d166ccfcbe4f96d3f66fe9093b175280bfe95f0118738dbeeb26d9434
+symmetric arithmetic rear structural/descendant gate v22826At28921TrueSixth a9c82a9b3f78913c449f8599f6a2b4444c20976d7b407a732b6c50a3b65f6ff0
+symmetric arithmetic rear structural/descendant gate v2922At20353RearGcd 475cee8d0b9ff2b590dbc4b9ac2c06607afdd20deb6001922e742160a8175c3d
+symmetric arithmetic rear structural/descendant gate v2922At20353TrueSixth a8a98cd28da9c5284a1c07f2d0170c4cc6e8e48f7eedee4d8307071a9af54c17
+symmetric arithmetic rear structural/descendant gate v6095At28921RearGcd f7c9d07df41467fa31a45a84d28c73d1016abe01d7f723daa373204b6107c2b4
+symmetric arithmetic rear structural/descendant gate v6095At28921TrueSixth 918aa102a3cb3aa1c09df22c7d419d6825fb395974bd2769e4ff38a747b93ada

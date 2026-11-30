@@ -1,0 +1,9 @@
+strict four-variable inclusion; 13 live scalar sites, gap > .021 and |U| > 3e-8
+eta=X_*, old scale s and true first singleton r: [0.2993332457585 +/- 1.69e-14] [0.3310327792963 +/- 2.05e-14] [2.681218263380 +/- 4.04e-13]
+three remaining singleton labels: [0.02413942752105 +/- 2.77e-15] [0.1308087034654 +/- 1.83e-14] [0.5144569840122 +/- 1.79e-15]
+actual old quadratic root, copy/restore/rank checks and 200 rooted profiles: [1.523442944011 +/- 3.54e-13]
+72 actual low reads before sole repeat; scalar degree thirteen; strict order-15 scalar error: [-7.535862411643e-9 +/- 3.94e-22]
+prescribed regular high X and height: [1.121581873063 +/- 1.52e-13] [-2.138586308659 +/- 3.59e-13]
+unused physical label and three strict actual high residuals: [0.024139427521 +/- 5.28e-14] [0.2786264049 +/- 4.73e-11] [-0.06408756021 +/- 4.15e-12] [-0.5732780234 +/- 3.78e-13]
+unused physical label and three strict actual high residuals: [0.13080870347 +/- 4.59e-12] [-0.9272388186 +/- 1.96e-11] [0.2795035267 +/- 1.03e-11] [2.544686018 +/- 4.08e-10]
+unused physical label and three strict actual high residuals: [0.51445698401 +/- 2.20e-12] [13.07632802 +/- 4.92e-9] [-3.055166167 +/- 4.00e-10] [-27.36102105 +/- 3.94e-9]

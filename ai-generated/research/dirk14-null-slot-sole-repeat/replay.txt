@@ -1,0 +1,4 @@
+transported exact distinct core: 56 actual scalar/marked reads
+reinserted first trapezoid, no opposing repeat yet: 72 physical low reads
+six normalized singleton clocks: [0.333333333333 +/- 3.34e-13] [0.133333333333 +/- 3.34e-13] [0.424242424242 +/- 4.25e-13] [0.625000000000 +/- 3e-17] [0.666253530073 +/- 1.60e-13] [0.296112680032 +/- 3.74e-13]
+forced regular next clock and height, not a scalar attachment: [0.795800507969 +/- 3.79e-13] [-0.000201976690624 +/- 4.92e-16]

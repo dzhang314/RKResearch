@@ -1,0 +1,3 @@
+strict real negative scale root for a=3: -0.079225345619355
+two old shape sites strictly above 1: 1.0792253456194 1.2376760368581
+actual old z, live root/copy/restore/rank guards and 200 rooted enclosures: 1.8722435748113

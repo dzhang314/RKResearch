@@ -1,0 +1,8 @@
+external old shape sites, a and s: [1.0947710209041 +/- 5.26e-15] [1.3076292221002 +/- 4.16e-14] [3.2460262553410 +/- 4.11e-14] [-0.094771020904095 +/- 2.50e-16]
+strict old guard replay and old z: [1.9637973784545 +/- 4.40e-14]
+strict |U|>1e-9, all 13 live |b|>1e-6 and gap >.032; 72 true low readings
+scalar degree thirteen and strict scalar order-15 error: [3.515427581873e-8 +/- 9.28e-22]
+regular forced next position: [1.305629985727 +/- 5.90e-14]
+unused candidate X and three strict high debts: [0.070719880080 +/- 1.90e-13] [-1.10965987e-6 +/- 3.64e-15] [-1.46881795e-6 +/- 3.48e-15] [-1.86670004e-6 +/- 1.09e-15]
+unused candidate X and three strict high debts: [0.24416383431 +/- 4.71e-12] [3.72250422e-5 +/- 4.46e-15] [4.96198137e-5 +/- 9.77e-15] [6.63756203e-5 +/- 1.96e-14]
+unused candidate X and three strict high debts: [0.61444226718 +/- 1.78e-12] [0.000194979517 +/- 3.86e-13] [0.000266922427 +/- 2.38e-13] [0.000423781221 +/- 2.23e-14]

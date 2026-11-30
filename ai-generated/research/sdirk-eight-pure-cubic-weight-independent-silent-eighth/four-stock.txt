@@ -1,0 +1,132 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.arithmeticMainLiteralFifth :
+  RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.gate 1031
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.arithmeticMainf
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.arithmeticMainh
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.arithmeticMainu
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.arithmeticMainv
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.arithmeticMaina =
+    true
+RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.starMainLiteralFifth :
+  RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.gate 1031
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.starMainf
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.starMainh
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.starMainu
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.starMainv
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.starMaina =
+    true
+RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.arithmeticControlLiteralFifth :
+  RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.gate 1129
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.arithmeticControlf
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.arithmeticControlh
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.arithmeticControlu
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.arithmeticControlv
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.arithmeticControla =
+    true
+RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.starControlLiteralFifth :
+  RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.gate 1129
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.starControlf
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.starControlh
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.starControlu
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.starControlv
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.starControla =
+    true
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.arithmeticMainLiteralFifth :
+  RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.gate 1031
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.arithmeticMainf
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.arithmeticMainh
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.arithmeticMainu
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.arithmeticMainv
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.arithmeticMaina =
+    true
+RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.starMainLiteralFifth :
+  RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.gate 1031
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.starMainf
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.starMainh
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.starMainu
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.starMainv
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.starMaina =
+    true
+RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.arithmeticControlLiteralFifth :
+  RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.gate 1129
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.arithmeticControlf
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.arithmeticControlh
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.arithmeticControlu
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.arithmeticControlv
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.arithmeticControla =
+    true
+RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.starControlLiteralFifth :
+  RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.gate 1129
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.starControlf
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.starControlh
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.starControlu
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.starControlv
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.starControla =
+    true
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.arithmeticMainLiteralFifth :
+  RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.gate 1031
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.arithmeticMainf
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.arithmeticMainh
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.arithmeticMainu
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.arithmeticMainv
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.arithmeticMaina =
+    true
+RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.starMainLiteralFifth :
+  RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.gate 1031
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.starMainf
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.starMainh
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.starMainu
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.starMainv
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.starMaina =
+    true
+RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.arithmeticControlLiteralFifth :
+  RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.gate 1129
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.arithmeticControlf
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.arithmeticControlh
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.arithmeticControlu
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.arithmeticControlv
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.arithmeticControla =
+    true
+RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.starControlLiteralFifth :
+  RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.gate 1129
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.starControlf
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.starControlh
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.starControlu
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.starControlv
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.starControla =
+    true
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.arithmeticMainLiteralFifth :
+  RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.gate 1031
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.arithmeticMainf
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.arithmeticMainh
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.arithmeticMainu
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.arithmeticMainv
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.arithmeticMaina =
+    true
+RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.starMainLiteralFifth :
+  RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.gate 1031
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.starMainf
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.starMainh
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.starMainu
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.starMainv
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.starMaina =
+    true
+RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.arithmeticControlLiteralFifth :
+  RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.gate 1129
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.arithmeticControlf
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.arithmeticControlh
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.arithmeticControlu
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.arithmeticControlv
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.arithmeticControla =
+    true
+RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.starControlLiteralFifth :
+  RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.gate 1129
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.starControlf
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.starControlh
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.starControlu
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.starControlv
+      RKCert.Portable.SDIRK8PureCubicWeightIndependentEighth.starControla =
+    true

@@ -1,0 +1,26 @@
+dirk14-m5-two-two-unsaturated-gamma-zero-transfer 5
+dirk14-m5-invariant-high-gamma-exact-support 8
+dirk14-m4-rank-three-fifth-ingress 5
+dirk14-m4-rank-three-two-core-high-head-exclusion 5
+dirk14-m4-rank-three-corefree-minimal-prefix 5
+dirk14-m4-rank-three-corefree-four-head-pencil-exclusion 5
+dirk14-m4-rank-three-corefree-exactly-five-heads 5
+dirk14-m4-rank-three-corefree-two-core-exclusion 5
+Verified 8 direct mathematical endpoint manifests and all entries.
+1237 30 ordered roots; six nonzero integral products [366, 263, 263, 209, 263, 263]
+1361 30 ordered roots; six nonzero integral products [295, 141, 141, 1045, 141, 141]
+202751 30 ordered roots; six nonzero integral products [155223, 119350, 119350, 28437, 119350, 119350]
+202987 30 ordered roots; six nonzero integral products [56164, 103991, 103991, 137018, 103991, 103991]
+dirk14-m5-two-two-unsaturated-gamma-zero-transfer 5
+dirk14-m5-invariant-high-gamma-exact-support 8
+dirk14-m4-rank-three-fifth-ingress 5
+dirk14-m4-rank-three-two-core-high-head-exclusion 5
+dirk14-m4-rank-three-corefree-minimal-prefix 5
+dirk14-m4-rank-three-corefree-four-head-pencil-exclusion 5
+dirk14-m4-rank-three-corefree-exactly-five-heads 5
+dirk14-m4-rank-three-corefree-two-core-exclusion 5
+Verified 8 direct mathematical endpoint manifests and all entries.
+1237 30 ordered roots; six nonzero integral products [366, 263, 263, 209, 263, 263]
+1361 30 ordered roots; six nonzero integral products [295, 141, 141, 1045, 141, 141]
+202751 30 ordered roots; six nonzero integral products [155223, 119350, 119350, 28437, 119350, 119350]
+202987 30 ordered roots; six nonzero integral products [56164, 103991, 103991, 137018, 103991, 103991]

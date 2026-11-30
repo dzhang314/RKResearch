@@ -1,0 +1,14 @@
+Real branch 0 y= (-4.456855101437362, -4.456855101437362) H(y)= (-2665.7807710019333, -2665.7807710019333) true y→x= (-1282299.2389239308, -1282299.2389239308) shared defect ratio= (5281447.8043151945, 5281447.8043151945)
+Real branch 1 y= (0.2622374199423538, 0.2622374199423538) H(y)= (-4.7860609124455586e-05, -4.7860609124455586e-05) true y→x= (0.11231816183665501, 0.11231816183665501) shared defect ratio= (0.09482149159570195, 0.09482149159570195)
+Real branch 2 y= (0.6808554495566358, 0.6808554495566358) H(y)= (0.002114574711172644, 0.002114574711172644) true y→x= (8.195316430069091, 8.195316430069091) shared defect ratio= (-4.18939775050808, -4.18939775050808)
+Actual width 7/8/9 through-five ranks, 9/10/11/12 through-six ranks, both physical rough reads, e null with true witness ((), (), (), (), ())
+Four independent actual reference moment columns; real e may use its causal degree-six pulse (0,0,0,1).
+Real branch 0 y= (-4.456855101437362, -4.456855101437362) H(y)= (-2665.7807710019333, -2665.7807710019333) true y→x= (-1282299.2389239308, -1282299.2389239308) shared defect ratio= (5281447.8043151945, 5281447.8043151945)
+Real branch 1 y= (0.2622374199423538, 0.2622374199423538) H(y)= (-4.7860609124455586e-05, -4.7860609124455586e-05) true y→x= (0.11231816183665501, 0.11231816183665501) shared defect ratio= (0.09482149159570195, 0.09482149159570195)
+Real branch 2 y= (0.6808554495566358, 0.6808554495566358) H(y)= (0.002114574711172644, 0.002114574711172644) true y→x= (8.195316430069091, 8.195316430069091) shared defect ratio= (-4.18939775050808, -4.18939775050808)
+Actual width 7/8/9 through-five ranks, 9/10/11/12 through-six ranks, both physical rough reads, e null with true witness ((), (), (), (), ())
+Four independent actual reference moment columns; real e may use its causal degree-six pulse (0,0,0,1).
+Exact real paid ordinary split roots: [(0.08488805544786808, 0.08488805544786808), (0.2655754335300676, 0.2655754335300676), (0.7344243967331158, 0.7344243967331158), (0.9151119481392379, 0.9151119481392379)]
+Real moved-hole fourth pulse and ordinary reserve are consistently guarded.
+Independent true original shape split replay 2521 [1205, 85, 572, 913] both V10, ordinary7, flat11/12; exactly (0,0,0,unit e tap).
+Independent true original shape split replay 2687 [1205, 85, 572, 913] both V10, ordinary7, flat11/12; exactly (0,0,0,unit e tap).

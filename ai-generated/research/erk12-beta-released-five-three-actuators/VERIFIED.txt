@@ -1,0 +1,15 @@
+0.05 Exact degree-12 field, oriented x / matched Radau y: (0.14747688708729598, 0.14747688708729598) (0.2655756032646429, 0.2655756032646429)
+0.12 Third donor chosen by exact scalar linear rank-loss equation: (0.5124675432870716, 0.5124675432870716)
+0.54 Independent literal actuators through grades six, six, seven, with causal degree-five/six/seven multipliers.
+0.64 Strict x,y taps and grade-six donor rank; a_yx (0.11676374790690329, 0.11676374790690329) ; first actual x size-five primitive defect ((), (), (), ())
+0.64 True late unit donor, nonzero higher input and two scalar candidates.
+10.49 All 1205 actual V10 profiles killed by each independent carrier; late grade11 differs and no combination kills V11.
+0.05 Exact degree-12 field, oriented x / matched Radau y: (0.14747688708729598, 0.14747688708729598) (0.2655756032646429, 0.2655756032646429)
+0.15 Third donor chosen by exact scalar linear rank-loss equation: (0.5124675432870716, 0.5124675432870716)
+0.44 Independent literal actuators through grades six, six, seven, with causal degree-five/six/seven multipliers.
+0.54 Strict x,y taps and grade-six donor rank; a_yx (0.11676374790690329, 0.11676374790690329) ; first actual x size-five primitive defect ((), (), (), ())
+0.54 True late unit donor, nonzero higher input and two scalar candidates.
+Literal SHA-256 9e130a9060498678a304867f665cf470b9ab21fcc52ce7bf096804b75f5e1e67 975281
+Strict 19-stage actual prefix, Φ5 ranks 7/8/9, true Φ6 rank 12, two size-six source taps plus a size-seven-only source.
+Two independent actual V10 annihilators (1205 each), no surviving combination in V11; true late grade11 read.
+Literal SHA-256 9e130a9060498678a304867f665cf470b9ab21fcc52ce7bf096804b75f5e1e67

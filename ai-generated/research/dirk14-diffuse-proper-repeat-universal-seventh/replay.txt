@@ -1,0 +1,1 @@
+shape primitives, exact adjusted polynomial ratios, and universal beta eliminant

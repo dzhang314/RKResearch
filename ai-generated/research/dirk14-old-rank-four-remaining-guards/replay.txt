@@ -1,0 +1,2 @@
+two true dirty-origin reads force the forbidden beta=0 branch
+two raw nominal-clean residual functionals have a nonzero moment determinant

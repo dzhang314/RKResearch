@@ -1,0 +1,2 @@
+both literal dirty-seventh gates, with nonzero regular quadratic resultant
+the separated second clean is a collision; actual unsquared collision is impossible

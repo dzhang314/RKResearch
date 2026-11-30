@@ -1,0 +1,6 @@
+orientation 1: 54 true low reads, 85 actual rooted profiles through seven, true clean copies
+strict scalar hull, guarded midpoint, and nonzero factored seventh marked gate
+non-third clean repeat excluded by exact scalar remainder
+orientation -1: 54 true low reads, 85 actual rooted profiles through seven, true clean copies
+strict scalar hull, guarded midpoint, and nonzero factored seventh marked gate
+non-third clean repeat excluded by exact scalar remainder

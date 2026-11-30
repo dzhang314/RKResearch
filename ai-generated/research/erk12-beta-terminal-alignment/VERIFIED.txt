@@ -1,0 +1,1 @@
+Exact rational true Beta adjoint polynomial identities hold.

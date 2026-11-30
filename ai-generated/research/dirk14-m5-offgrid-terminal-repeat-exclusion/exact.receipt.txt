@@ -1,0 +1,17 @@
+# Independent exact terminal-repeat replay, both backends
+dirk14-m5-two-two-zero-pool-escaping-offgrid-overlap 10
+dirk14-m5-offgrid-singleton-correction-exclusion 8
+Verified 2 direct mathematical endpoint manifests and all entries.
+202751: 10800 stable 14x14 determinants product 67765; 2880 repeated-clean primitives product 45662.
+  43200 affine head determinants product 132867; 10800 degree-(4,5) Sylvester determinants product 123619.
+202987: 10800 stable 14x14 determinants product 158314; 2880 repeated-clean primitives product 332.
+  43200 affine head determinants product 175612; 10800 degree-(4,5) Sylvester determinants product 121962.
+Exact integer Bareiss and finite modular arithmetic agree.
+dirk14-m5-two-two-zero-pool-escaping-offgrid-overlap 10
+dirk14-m5-offgrid-singleton-correction-exclusion 8
+Verified 2 direct mathematical endpoint manifests and all entries.
+202751: 10800 stable 14x14 determinants product 67765; 2880 repeated-clean primitives product 45662.
+  43200 affine head determinants product 132867; 10800 degree-(4,5) Sylvester determinants product 123619.
+202987: 10800 stable 14x14 determinants product 158314; 2880 repeated-clean primitives product 332.
+  43200 affine head determinants product 175612; 10800 degree-(4,5) Sylvester determinants product 121962.
+Exact integer Bareiss and finite modular arithmetic agree with independent FLINT.

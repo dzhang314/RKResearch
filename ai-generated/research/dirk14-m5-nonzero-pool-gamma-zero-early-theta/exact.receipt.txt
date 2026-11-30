@@ -1,0 +1,13 @@
+dirk14-m5-nonzero-pool-gamma-zero-fixed-literal-reduction 8
+dirk14-m5-nonzero-pool-high-head-penultimate 9
+Verified 2 direct mathematical endpoint manifests and all entries.
+Existing unrestricted all-tree DIRK14 stage floor: pinned source verified.
+1237: 120 ordered distinct proper triples; pivot and last-read products (82, 196).
+1361: 120 ordered distinct proper triples; pivot and last-read products (67, 205).
+202751: 120 ordered distinct proper triples; pivot and last-read products (101980, 18913).
+202987: 120 ordered distinct proper triples; pivot and last-read products (187978, 65220).
+Independent integer Bareiss and modular elimination agree, with no third-head division.
+FLINT 1237: 120 ordered proper triples, products (82, 196).
+FLINT 1361: 120 ordered proper triples, products (67, 205).
+FLINT 202751: 120 ordered proper triples, products (101980, 18913).
+FLINT 202987: 120 ordered proper triples, products (187978, 65220).

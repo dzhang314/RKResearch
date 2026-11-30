@@ -1,0 +1,90 @@
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+entire original ordinal and masked resultant star 2 last ordinal degrees (2, 2) mask degrees (2, 2) full projection 8
+complete one matched terminal star 2 last 65521 181 34073 true parent and full joint fifth fields 8 8
+entire original ordinal and masked resultant star 2 ninth ordinal degrees (2, 2) mask degrees (2, 2) full projection 8
+complete one matched terminal star 2 ninth 65521 181 34073 true parent and full joint fifth fields 8 8
+entire original ordinal and masked resultant star 3 last ordinal degrees (2, 2) mask degrees (2, 2) full projection 8
+complete one matched terminal star 3 last 65521 181 34073 true parent and full joint fifth fields 8 8
+entire original ordinal and masked resultant star 3 ninth ordinal degrees (2, 2) mask degrees (2, 2) full projection 8
+complete one matched terminal star 3 ninth 65521 181 34073 true parent and full joint fifth fields 8 8
+entire original ordinal and masked resultant star 4 last ordinal degrees (6, 2) mask degrees (10, 2) full projection 28
+complete one matched terminal star 4 last 65521 181 34073 true parent and full joint fifth fields 28 28
+entire original ordinal and masked resultant star 4 ninth ordinal degrees (6, 2) mask degrees (10, 2) full projection 28
+complete one matched terminal star 4 ninth 65521 181 34073 true parent and full joint fifth fields 28 28
+entire original ordinal and masked resultant star 5 last ordinal degrees (6, 2) mask degrees (10, 2) full projection 28
+complete one matched terminal star 5 last 65521 181 34073 true parent and full joint fifth fields 28 28
+entire original ordinal and masked resultant star 5 ninth ordinal degrees (6, 2) mask degrees (10, 2) full projection 28
+complete one matched terminal star 5 ninth 65521 181 34073 true parent and full joint fifth fields 28 28
+one-overlap original full-degree resultant from held-out actual taps and closed-rule five-peg masked ranks; three singleton pair minors all nonzero 65521 181 34073 star
+complete one matched terminal star 2 last 65521 65340 34073 true parent and full joint fifth fields 8 8
+complete one matched terminal star 2 ninth 65521 65340 34073 true parent and full joint fifth fields 8 8
+complete one matched terminal star 3 last 65521 65340 34073 true parent and full joint fifth fields 8 8
+complete one matched terminal star 3 ninth 65521 65340 34073 true parent and full joint fifth fields 8 8
+complete one matched terminal star 4 last 65521 65340 34073 true parent and full joint fifth fields 28 28
+complete one matched terminal star 4 ninth 65521 65340 34073 true parent and full joint fifth fields 28 28
+complete one matched terminal star 5 last 65521 65340 34073 true parent and full joint fifth fields 28 28
+complete one matched terminal star 5 ninth 65521 65340 34073 true parent and full joint fifth fields 28 28
+one-overlap original full-degree resultant from held-out actual taps and closed-rule five-peg masked ranks; three singleton pair minors all nonzero 65521 65340 34073 star
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+entire original ordinal and masked resultant arithmetic 2 last ordinal degrees (2, 2) mask degrees (2, 2) full projection 8
+complete one matched terminal arithmetic 2 last 65521 181 34073 true parent and full joint fifth fields 8 8
+entire original ordinal and masked resultant arithmetic 2 ninth ordinal degrees (2, 2) mask degrees (2, 2) full projection 8
+complete one matched terminal arithmetic 2 ninth 65521 181 34073 true parent and full joint fifth fields 8 8
+entire original ordinal and masked resultant arithmetic 3 last ordinal degrees (2, 2) mask degrees (2, 2) full projection 8
+complete one matched terminal arithmetic 3 last 65521 181 34073 true parent and full joint fifth fields 8 8
+entire original ordinal and masked resultant arithmetic 3 ninth ordinal degrees (2, 2) mask degrees (2, 2) full projection 8
+complete one matched terminal arithmetic 3 ninth 65521 181 34073 true parent and full joint fifth fields 8 8
+entire original ordinal and masked resultant arithmetic 4 last ordinal degrees (6, 2) mask degrees (10, 2) full projection 30
+complete one matched terminal arithmetic 4 last 65521 181 34073 true parent and full joint fifth fields 30 30
+entire original ordinal and masked resultant arithmetic 4 ninth ordinal degrees (6, 2) mask degrees (10, 2) full projection 30
+complete one matched terminal arithmetic 4 ninth 65521 181 34073 true parent and full joint fifth fields 30 30
+entire original ordinal and masked resultant arithmetic 5 last ordinal degrees (6, 2) mask degrees (10, 2) full projection 30
+complete one matched terminal arithmetic 5 last 65521 181 34073 true parent and full joint fifth fields 30 30
+entire original ordinal and masked resultant arithmetic 5 ninth ordinal degrees (6, 2) mask degrees (10, 2) full projection 30
+complete one matched terminal arithmetic 5 ninth 65521 181 34073 true parent and full joint fifth fields 30 30
+one-overlap original full-degree resultant from held-out actual taps and closed-rule five-peg masked ranks; three singleton pair minors all nonzero 65521 181 34073 arithmetic
+complete one matched terminal arithmetic 2 last 65521 65340 34073 true parent and full joint fifth fields 8 8
+complete one matched terminal arithmetic 2 ninth 65521 65340 34073 true parent and full joint fifth fields 8 8
+complete one matched terminal arithmetic 3 last 65521 65340 34073 true parent and full joint fifth fields 8 8
+complete one matched terminal arithmetic 3 ninth 65521 65340 34073 true parent and full joint fifth fields 8 8
+complete one matched terminal arithmetic 4 last 65521 65340 34073 true parent and full joint fifth fields 30 30
+complete one matched terminal arithmetic 4 ninth 65521 65340 34073 true parent and full joint fifth fields 30 30
+complete one matched terminal arithmetic 5 last 65521 65340 34073 true parent and full joint fifth fields 30 30
+complete one matched terminal arithmetic 5 ninth 65521 65340 34073 true parent and full joint fifth fields 30 30
+one-overlap original full-degree resultant from held-out actual taps and closed-rule five-peg masked ranks; three singleton pair minors all nonzero 65521 65340 34073 arithmetic
+complete one matched terminal star 2 last 65519 4860 16708 true parent and full joint fifth fields 8 8
+complete one matched terminal star 2 ninth 65519 4860 16708 true parent and full joint fifth fields 8 8
+complete one matched terminal star 3 last 65519 4860 16708 true parent and full joint fifth fields 8 8
+complete one matched terminal star 3 ninth 65519 4860 16708 true parent and full joint fifth fields 8 8
+complete one matched terminal star 4 last 65519 4860 16708 true parent and full joint fifth fields 28 28
+complete one matched terminal star 4 ninth 65519 4860 16708 true parent and full joint fifth fields 28 28
+complete one matched terminal star 5 last 65519 4860 16708 true parent and full joint fifth fields 28 28
+complete one matched terminal star 5 ninth 65519 4860 16708 true parent and full joint fifth fields 28 28
+one-overlap original full-degree resultant from held-out actual taps and closed-rule five-peg masked ranks; three singleton pair minors all nonzero 65519 4860 16708 star
+complete one matched terminal star 2 last 65519 60659 16708 true parent and full joint fifth fields 8 8
+complete one matched terminal star 2 ninth 65519 60659 16708 true parent and full joint fifth fields 8 8
+complete one matched terminal star 3 last 65519 60659 16708 true parent and full joint fifth fields 8 8
+complete one matched terminal star 3 ninth 65519 60659 16708 true parent and full joint fifth fields 8 8
+complete one matched terminal star 4 last 65519 60659 16708 true parent and full joint fifth fields 28 28
+complete one matched terminal star 4 ninth 65519 60659 16708 true parent and full joint fifth fields 28 28
+complete one matched terminal star 5 last 65519 60659 16708 true parent and full joint fifth fields 28 28
+complete one matched terminal star 5 ninth 65519 60659 16708 true parent and full joint fifth fields 28 28
+one-overlap original full-degree resultant from held-out actual taps and closed-rule five-peg masked ranks; three singleton pair minors all nonzero 65519 60659 16708 star
+complete one matched terminal arithmetic 2 last 65519 4860 16708 true parent and full joint fifth fields 8 8
+complete one matched terminal arithmetic 2 ninth 65519 4860 16708 true parent and full joint fifth fields 8 8
+complete one matched terminal arithmetic 3 last 65519 4860 16708 true parent and full joint fifth fields 8 8
+complete one matched terminal arithmetic 3 ninth 65519 4860 16708 true parent and full joint fifth fields 8 8
+complete one matched terminal arithmetic 4 last 65519 4860 16708 true parent and full joint fifth fields 30 30
+complete one matched terminal arithmetic 4 ninth 65519 4860 16708 true parent and full joint fifth fields 30 30
+complete one matched terminal arithmetic 5 last 65519 4860 16708 true parent and full joint fifth fields 30 30
+complete one matched terminal arithmetic 5 ninth 65519 4860 16708 true parent and full joint fifth fields 30 30
+one-overlap original full-degree resultant from held-out actual taps and closed-rule five-peg masked ranks; three singleton pair minors all nonzero 65519 4860 16708 arithmetic
+complete one matched terminal arithmetic 2 last 65519 60659 16708 true parent and full joint fifth fields 8 8
+complete one matched terminal arithmetic 2 ninth 65519 60659 16708 true parent and full joint fifth fields 8 8
+complete one matched terminal arithmetic 3 last 65519 60659 16708 true parent and full joint fifth fields 8 8
+complete one matched terminal arithmetic 3 ninth 65519 60659 16708 true parent and full joint fifth fields 8 8
+complete one matched terminal arithmetic 4 last 65519 60659 16708 true parent and full joint fifth fields 30 30
+complete one matched terminal arithmetic 4 ninth 65519 60659 16708 true parent and full joint fifth fields 30 30
+complete one matched terminal arithmetic 5 last 65519 60659 16708 true parent and full joint fifth fields 30 30
+complete one matched terminal arithmetic 5 ninth 65519 60659 16708 true parent and full joint fifth fields 30 30
+one-overlap original full-degree resultant from held-out actual taps and closed-rule five-peg masked ranks; three singleton pair minors all nonzero 65519 60659 16708 arithmetic

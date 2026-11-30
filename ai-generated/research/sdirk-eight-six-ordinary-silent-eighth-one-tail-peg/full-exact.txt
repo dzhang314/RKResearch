@@ -1,0 +1,82 @@
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+entire original ordinal and masked resultant star 2 last ordinal degrees (2, 2) mask degrees (2, 2) full projection 8
+complete one matched terminal star 2 last 1129 203 238 true parent and full joint fifth fields 8 8
+entire original ordinal and masked resultant star 2 ninth ordinal degrees (2, 2) mask degrees (2, 2) full projection 8
+complete one matched terminal star 2 ninth 1129 203 238 true parent and full joint fifth fields 8 8
+entire original ordinal and masked resultant star 3 last ordinal degrees (2, 2) mask degrees (2, 2) full projection 8
+complete one matched terminal star 3 last 1129 203 238 true parent and full joint fifth fields 8 8
+entire original ordinal and masked resultant star 3 ninth ordinal degrees (2, 2) mask degrees (2, 2) full projection 8
+complete one matched terminal star 3 ninth 1129 203 238 true parent and full joint fifth fields 8 8
+entire original ordinal and masked resultant star 4 last ordinal degrees (6, 2) mask degrees (10, 2) full projection 28
+complete one matched terminal star 4 last 1129 203 238 true parent and full joint fifth fields 28 28
+entire original ordinal and masked resultant star 4 ninth ordinal degrees (6, 2) mask degrees (10, 2) full projection 28
+complete one matched terminal star 4 ninth 1129 203 238 true parent and full joint fifth fields 28 28
+entire original ordinal and masked resultant star 5 last ordinal degrees (6, 2) mask degrees (10, 2) full projection 28
+complete one matched terminal star 5 last 1129 203 238 true parent and full joint fifth fields 28 28
+entire original ordinal and masked resultant star 5 ninth ordinal degrees (6, 2) mask degrees (10, 2) full projection 28
+complete one matched terminal star 5 ninth 1129 203 238 true parent and full joint fifth fields 28 28
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+entire original ordinal and masked resultant arithmetic 2 last ordinal degrees (2, 2) mask degrees (2, 2) full projection 8
+complete one matched terminal arithmetic 2 last 1129 203 238 true parent and full joint fifth fields 8 8
+entire original ordinal and masked resultant arithmetic 2 ninth ordinal degrees (2, 2) mask degrees (2, 2) full projection 8
+complete one matched terminal arithmetic 2 ninth 1129 203 238 true parent and full joint fifth fields 8 8
+entire original ordinal and masked resultant arithmetic 3 last ordinal degrees (2, 2) mask degrees (2, 2) full projection 8
+complete one matched terminal arithmetic 3 last 1129 203 238 true parent and full joint fifth fields 8 8
+entire original ordinal and masked resultant arithmetic 3 ninth ordinal degrees (2, 2) mask degrees (2, 2) full projection 8
+complete one matched terminal arithmetic 3 ninth 1129 203 238 true parent and full joint fifth fields 8 8
+entire original ordinal and masked resultant arithmetic 4 last ordinal degrees (6, 2) mask degrees (10, 2) full projection 30
+complete one matched terminal arithmetic 4 last 1129 203 238 true parent and full joint fifth fields 30 30
+entire original ordinal and masked resultant arithmetic 4 ninth ordinal degrees (6, 2) mask degrees (10, 2) full projection 30
+complete one matched terminal arithmetic 4 ninth 1129 203 238 true parent and full joint fifth fields 30 30
+entire original ordinal and masked resultant arithmetic 5 last ordinal degrees (6, 2) mask degrees (10, 2) full projection 30
+complete one matched terminal arithmetic 5 last 1129 203 238 true parent and full joint fifth fields 30 30
+entire original ordinal and masked resultant arithmetic 5 ninth ordinal degrees (6, 2) mask degrees (10, 2) full projection 30
+complete one matched terminal arithmetic 5 ninth 1129 203 238 true parent and full joint fifth fields 30 30
+complete one matched terminal star 2 last 5023 849 3020 true parent and full joint fifth fields 8 8
+complete one matched terminal star 2 ninth 5023 849 3020 true parent and full joint fifth fields 8 8
+complete one matched terminal star 3 last 5023 849 3020 true parent and full joint fifth fields 8 8
+complete one matched terminal star 3 ninth 5023 849 3020 true parent and full joint fifth fields 8 8
+complete one matched terminal star 4 last 5023 849 3020 true parent and full joint fifth fields 28 28
+complete one matched terminal star 4 ninth 5023 849 3020 true parent and full joint fifth fields 28 28
+complete one matched terminal star 5 last 5023 849 3020 true parent and full joint fifth fields 28 28
+complete one matched terminal star 5 ninth 5023 849 3020 true parent and full joint fifth fields 28 28
+complete one matched terminal arithmetic 2 last 5023 849 3020 true parent and full joint fifth fields 8 8
+complete one matched terminal arithmetic 2 ninth 5023 849 3020 true parent and full joint fifth fields 8 8
+complete one matched terminal arithmetic 3 last 5023 849 3020 true parent and full joint fifth fields 8 8
+complete one matched terminal arithmetic 3 ninth 5023 849 3020 true parent and full joint fifth fields 8 8
+complete one matched terminal arithmetic 4 last 5023 849 3020 true parent and full joint fifth fields 30 30
+complete one matched terminal arithmetic 4 ninth 5023 849 3020 true parent and full joint fifth fields 30 30
+complete one matched terminal arithmetic 5 last 5023 849 3020 true parent and full joint fifth fields 30 30
+complete one matched terminal arithmetic 5 ninth 5023 849 3020 true parent and full joint fifth fields 30 30
+packed arithmeticLast2At1129 15f1b5442a7948aef87d2023c4f36e43666bf2e0a6763b939c73c74c04f93dd8
+packed arithmeticLast2At5023 dd7487eb3a7d95682b36d77fbe20d333768967dee3621742b279a82a90d327a9
+packed arithmeticLast3At1129 3559918da78e4efeaded3dd9aea4cc8e0c6c8ea75775eb1fc1b249111389aa98
+packed arithmeticLast3At5023 ea8d7485798c8973e3f23e1750597b85d927ae207e1350ca2c275c39b6d9f70d
+packed arithmeticLast4At1129 a6f2e1e4cffa6af65828d6c4d81f15cf05397d5832997dac63e0ac3a6a3a919b
+packed arithmeticLast4At5023 4bf6a187b31b8790280cfd97de5a3335eff3f36aaeffe1f05b21bbc0c8d5a071
+packed arithmeticLast5At1129 b9242454182499f2f36237003785f6be69af1eec2e4806fd74dbb9f5320d5976
+packed arithmeticLast5At5023 4ee05bdbe5179a52fdcfcba9275f625c241976d704b569fb16f729edf2d2d2e8
+packed arithmeticNinth2At1129 6464aafa1173f19da40b2a4425865c68cd6445caaa24d4d27e4ced0c17a3b450
+packed arithmeticNinth2At5023 62e51a27f409028540f4062a0ac2ebb3431db4ff0a7d5bc992095abaf54a5f41
+packed arithmeticNinth3At1129 c87d5e5c4bcb7a99400b9cab4dd2661564dcd3574ae5eb8593b5d1267435f32e
+packed arithmeticNinth3At5023 7828683bc6097b2ad68b62851bab1a7c452b96cf4e144001f2c14aa97ce9f92a
+packed arithmeticNinth4At1129 eae712e343150ce94cc350ced3ffc7a80a53eeb4e29e0611578f79c9ee6be4a0
+packed arithmeticNinth4At5023 af4ed3a360033caff86ca9c5c4930ed362bfc9b8f5307f89d6fe7794c7309cc0
+packed arithmeticNinth5At1129 f5a7f6cb9a16fc04505df6efcb6fd899ac44a63bde682ae7c853b55719d8049e
+packed arithmeticNinth5At5023 f9c59431027fb44ba9cc802798d66cf49213b7965eee567f17d629beda573ad2
+packed starLast2At1129 422025adcb1481e9bba5bdd95bd5d3d5d538ace9a91351eb0fe50af235ef3b31
+packed starLast2At5023 47495e1b84206052b6423c4a7f629be70932184522a7ff59b7f19768293c82b1
+packed starLast3At1129 0433286de4b5d4561f7e3b82c925258a55ee8f60c2f3b9395bf5b213008fa7bc
+packed starLast3At5023 85e3df61c56c43a7b2703d4ea9ab45f0bc6e04d191d7b51356d93f2d351aec59
+packed starLast4At1129 cf0c0f188664fb29030844b4d870413248c6d6e80f4129a5a0e8840db5d1f432
+packed starLast4At5023 52fd6716f6cfa2ea28c7ab9a87a04222f25b6c9a96456d74dc5bc069e740f47a
+packed starLast5At1129 c1f92b538625165b2d64e91f7ce8aaf18a11cbd78a7e4dbca5b59cff284c508d
+packed starLast5At5023 860726b277b34e5ec564c9c00d424c38bbac140762f21c2885c133a06e23a1b1
+packed starNinth2At1129 644b49b5368aaf4a09752f77f05aa6cd337b4d25b4079c2ddd53fea291f1bbf5
+packed starNinth2At5023 5a45c919149fb9a94e6b5650275fdaf14b6f2e9137fc86a801ba11dddea001b8
+packed starNinth3At1129 10ed2a243bde28c881b4d763aeb1ec41ea4d362afe2856b9eab30be70556c9be
+packed starNinth3At5023 64604e8ba2a64297ad2e6731fdc6c603fcb6fef655e20e4e425e774d18094e54
+packed starNinth4At1129 bd7e56253835626de577ceef7b0ecc6c241d27f21c23e011761f33fbbe3f6fda
+packed starNinth4At5023 b3bdedd36ad826e6cb3480aaf5789c973cf4011769374942fb218ce7c88d533f
+packed starNinth5At1129 7566a2938d57e518a10a6ecf69bfae038e7a461dc7c751cc4d50e6a1a1eef70a
+packed starNinth5At5023 d8173775289facef805c87952c422614048e9aaba53d5324524f6273d6780c5b

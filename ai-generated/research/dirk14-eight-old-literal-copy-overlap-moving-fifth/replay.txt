@@ -1,0 +1,2 @@
+Five actual causal rows, 45 original low reads, and exact common fifth over Q(r,u).
+Uniform independent real controls r in [1.499,1.501], u in [1.999,2.001]; all actual divisors, h guards, and gaps >0.1.

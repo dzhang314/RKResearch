@@ -1,0 +1,11 @@
+Exact fifth clock 42/23 pays the genuine quadratic marked gate.
+Exact sixth clock 6/5, self tap -9/50, h=2328/11875; free real branch derivative nonzero.
+Exact seventh clock in (1.70269,1.70271), 315Y^2-46762Y+78708=0; all denominators invert modulo it.
+Seven causal rows, seven distinct labels, five live diffuse contacts; all 84 original scalar and marked reads.
+Eighth guarded plus branch at Y=5/2: [0.1362097581332 +/- 6.10e-15] h [0.1711679955390 +/- 4.21e-14] seventh tap [3.227948630023 +/- 9.15e-14]
+Eight distinct actual reverse rows and 96 literal reads; three genuine degree-five top ratios.
+Core polynomials degree D,C,hnum,N 3 12 18 31
+Exact collision multiplicities [5, 0, 3, 3, 3, 3, 3, 3] leave degree 8
+Degree-eight actual numerator divided exactly by D times G^2 leaves one linear factor.
+Simple positive exterior ninth [102.511898086504384 +/- 1.81e-16] raw E0 slope [18479.053688521 +/- 4.63e-11] h [25341.8545607 +/- 4.92e-8] mu [0.0214850772802 +/- 4.10e-14]
+All 108 original reads verified exactly in the initial two-quadratic tower; no scalar attachment.

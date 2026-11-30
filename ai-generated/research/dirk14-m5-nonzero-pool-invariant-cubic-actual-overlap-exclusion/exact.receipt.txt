@@ -1,0 +1,24 @@
+dirk14-m5-nonzero-pool-invariant-cubic-divisor-repeated-fourth 8
+dirk14-m5-nonzero-pool-invariant-cubic-active-zero-dormant-fifth 8
+dirk14-m5-nonzero-pool-invariant-cubic-active-zero-active-fifth 9
+Verified 3 direct mathematical endpoint manifests and all entries.
+regular [(21, (0, 2, 3, 1, 0, 1, 0, 2), 12, 2992), (48, (0, 0, 0, 0, 0, 12, 8, 7), 21, 6562), (48, (0, 0, 0, 0, 0, 11, 7, 6), 24, 6168), (48, (0, 0, 0, 0, 0, 10, 9, 5), 24, 5853)]
+inside [(9, (0, 0, 0, 0, 0, 3, 2, 1), 3, 100), (21, (0, 2, 3, 1, 0, 1, 0, 2), 12, 2992)]
+endpoint [(3, (0, 0, 0, 0, 0, 0, 0, 0), 3, 10), (12, (0, 0, 0, 0, 0, 3, 2, 2), 5, 78), (13, (0, 0, 0, 0, 1, 3, 2, 2), 5, 84), (13, (0, 0, 0, 1, 0, 3, 2, 2), 5, 70)]
+1237 small fixed products (233, 615, 960, 1109) 30 pairs in three reduced templates; leading products {'regular': [796, 247, 531, 659], 'inside': [284, 796], 'endpoint': [745, 643, 806, 409]}
+1361 small fixed products (105, 879, 610, 1098) 30 pairs in three reduced templates; leading products {'regular': [1080, 952, 98, 987], 'inside': [186, 1080], 'endpoint': [585, 1360, 200, 1319]}
+202751 small fixed products (180564, 130113, 14738, 77399) 30 pairs in three reduced templates; leading products {'regular': [208, 3863, 13753, 108670], 'inside': [192050, 208], 'endpoint': [60781, 19712, 54156, 26647]}
+202987 small fixed products (83393, 123368, 173872, 198121) 30 pairs in three reduced templates; leading products {'regular': [193545, 147694, 6190, 108256], 'inside': [131731, 193545], 'endpoint': [116408, 88198, 90349, 157036]}
+Independent exact integer sparse determinants and finite Euclid verified.
+dirk14-m5-nonzero-pool-invariant-cubic-divisor-repeated-fourth 8
+dirk14-m5-nonzero-pool-invariant-cubic-active-zero-dormant-fifth 8
+dirk14-m5-nonzero-pool-invariant-cubic-active-zero-active-fifth 9
+Verified 3 direct mathematical endpoint manifests and all entries.
+regular [(21, (0, 2, 3, 1, 0, 1, 0, 2), 12, 2992), (48, (0, 0, 0, 0, 0, 12, 8, 7), 21, 6562), (48, (0, 0, 0, 0, 0, 11, 7, 6), 24, 6168), (48, (0, 0, 0, 0, 0, 10, 9, 5), 24, 5853)]
+inside [(9, (0, 0, 0, 0, 0, 3, 2, 1), 3, 100), (21, (0, 2, 3, 1, 0, 1, 0, 2), 12, 2992)]
+endpoint [(3, (0, 0, 0, 0, 0, 0, 0, 0), 3, 10), (12, (0, 0, 0, 0, 0, 3, 2, 2), 5, 78), (13, (0, 0, 0, 0, 1, 3, 2, 2), 5, 84), (13, (0, 0, 0, 1, 0, 3, 2, 2), 5, 70)]
+1237 small fixed products (233, 615, 960, 1109) 30 pairs in three reduced templates; leading products {'regular': [796, 247, 531, 659], 'inside': [284, 796], 'endpoint': [745, 643, 806, 409]}
+1361 small fixed products (105, 879, 610, 1098) 30 pairs in three reduced templates; leading products {'regular': [1080, 952, 98, 987], 'inside': [186, 1080], 'endpoint': [585, 1360, 200, 1319]}
+202751 small fixed products (180564, 130113, 14738, 77399) 30 pairs in three reduced templates; leading products {'regular': [208, 3863, 13753, 108670], 'inside': [192050, 208], 'endpoint': [60781, 19712, 54156, 26647]}
+202987 small fixed products (83393, 123368, 173872, 198121) 30 pairs in three reduced templates; leading products {'regular': [193545, 147694, 6190, 108256], 'inside': [131731, 193545], 'endpoint': [116408, 88198, 90349, 157036]}
+Independent exact integer sparse determinants and finite Euclid agree with FLINT.

@@ -1,0 +1,4 @@
+Both supported seven-site outputs match all seven exact adjoint moments.
+Four causal contact rows on the three h-density coefficients; all triple ranks: [3, 3, 3, 3]
+Proper h must vanish, contrary to the first live proper contact.
+Fixed scalar/local-D1 geometry: no order twelve; D2 and D3 were not specialized.

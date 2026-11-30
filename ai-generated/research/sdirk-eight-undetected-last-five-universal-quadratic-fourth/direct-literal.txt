@@ -1,0 +1,58 @@
+full physical bivariate star mask cubic grades (0, 0, 6, 3, 0, 3) a (0, 0, 6, 0, 0, 3) raw (0, 0, 27, 0, 0, 12) new (0, 0, 15, 0, 0, 6) paid g 0
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+generic nonzero head; true sixth projection after d compensation star (0, 0, 12, 8, 7, 0) [(-1, -1, -1, -1, -1, -1), (0, 0, 4, 0, 1, 0), (0, 0, 4, 0, 3, 0)] F0,F1 [(0, 0, 4, 4, 2, 0), (0, 0, 4, 4, 3, 0)]
+original degree-two all-match fourth, before and after explicit paid constant-in-s factors star star (29, 20, 2) (22, 12, 2)
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero star star 38833 11785 774 15 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero star star 38833 11785 5888 15 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero star star 38833 11785 32180 15 30
+full physical bivariate arithmetic mask cubic grades (0, 0, 6, 3, 0, 3) a (0, 0, 6, 0, 0, 3) raw (0, 0, 36, 0, 0, 15) new (0, 0, 30, 0, 0, 12) paid g 0
+original degree-two all-match fourth, before and after explicit paid constant-in-s factors star arithmetic (31, 24, 2) (25, 15, 2)
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero star arithmetic 38833 11785 774 30 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero star arithmetic 38833 11785 5888 30 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero star arithmetic 38833 11785 32180 30 30
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+generic nonzero head; true sixth projection after d compensation arithmetic (1, 0, 12, 8, 7, 0) [(1, 0, 4, 0, 0, 0), (1, 0, 4, 0, 2, 0), (1, 0, 4, 0, 3, 0)] F0,F1 [(1, 0, 4, 4, 2, 0), (1, 0, 4, 4, 3, 0)]
+original degree-two all-match fourth, before and after explicit paid constant-in-s factors arithmetic star (29, 20, 2) (22, 12, 2)
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero arithmetic star 38833 11785 217 15 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero arithmetic star 38833 11785 18906 15 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero arithmetic star 38833 11785 28703 15 30
+original degree-two all-match fourth, before and after explicit paid constant-in-s factors arithmetic arithmetic (31, 24, 2) (25, 15, 2)
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero arithmetic arithmetic 38833 11785 217 30 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero arithmetic arithmetic 38833 11785 18906 30 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero arithmetic arithmetic 38833 11785 28703 30 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero star star 38833 27048 774 15 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero star star 38833 27048 5888 15 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero star star 38833 27048 32180 15 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero star arithmetic 38833 27048 774 30 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero star arithmetic 38833 27048 5888 30 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero star arithmetic 38833 27048 32180 30 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero arithmetic star 38833 27048 2684 15 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero arithmetic star 38833 27048 10689 15 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero arithmetic star 38833 27048 16488 15 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero arithmetic arithmetic 38833 27048 2684 30 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero arithmetic arithmetic 38833 27048 10689 30 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero arithmetic arithmetic 38833 27048 16488 30 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero star star 39503 14094 9088 15 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero star star 39503 14094 34521 15 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero star star 39503 14094 35406 15 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero star arithmetic 39503 14094 9088 30 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero star arithmetic 39503 14094 34521 30 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero star arithmetic 39503 14094 35406 30 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero arithmetic star 39503 14094 16060 15 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero arithmetic star 39503 14094 22714 15 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero arithmetic star 39503 14094 28828 15 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero arithmetic arithmetic 39503 14094 16060 30 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero arithmetic arithmetic 39503 14094 22714 30 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero arithmetic arithmetic 39503 14094 28828 30 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero star star 39503 25409 9088 15 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero star star 39503 25409 34521 15 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero star star 39503 25409 35406 15 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero star arithmetic 39503 25409 9088 30 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero star arithmetic 39503 25409 34521 30 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero star arithmetic 39503 25409 35406 30 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero arithmetic star 39503 25409 68 15 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero arithmetic star 39503 25409 17850 15 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero arithmetic star 39503 25409 33010 15 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero arithmetic arithmetic 39503 25409 68 30 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero arithmetic arithmetic 39503 25409 17850 30 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero arithmetic arithmetic 39503 25409 33010 30 30

@@ -1,0 +1,106 @@
+full physical bivariate star mask cubic grades (0, 0, 6, 3, 0, 3) a (0, 0, 6, 0, 0, 3) raw (0, 0, 27, 0, 0, 12) new (0, 0, 15, 0, 0, 6) paid g 0
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+generic nonzero head; true sixth projection after d compensation star (0, 0, 12, 8, 7, 0) [(-1, -1, -1, -1, -1, -1), (0, 0, 4, 0, 1, 0), (0, 0, 4, 0, 3, 0)] F0,F1 [(0, 0, 4, 4, 2, 0), (0, 0, 4, 4, 3, 0)]
+original degree-two all-match fourth, before and after explicit paid constant-in-s factors star star (29, 20, 2) (22, 12, 2)
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero star star 20353 2922 9260 15 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero star star 20353 2922 15085 15 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero star star 20353 2922 16370 15 30
+full physical bivariate arithmetic mask cubic grades (0, 0, 6, 3, 0, 3) a (0, 0, 6, 0, 0, 3) raw (0, 0, 36, 0, 0, 15) new (0, 0, 30, 0, 0, 12) paid g 0
+original degree-two all-match fourth, before and after explicit paid constant-in-s factors star arithmetic (31, 24, 2) (25, 15, 2)
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero star arithmetic 20353 2922 9260 30 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero star arithmetic 20353 2922 15085 30 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero star arithmetic 20353 2922 16370 30 30
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+generic nonzero head; true sixth projection after d compensation arithmetic (1, 0, 12, 8, 7, 0) [(1, 0, 4, 0, 0, 0), (1, 0, 4, 0, 2, 0), (1, 0, 4, 0, 3, 0)] F0,F1 [(1, 0, 4, 4, 2, 0), (1, 0, 4, 4, 3, 0)]
+original degree-two all-match fourth, before and after explicit paid constant-in-s factors arithmetic star (29, 20, 2) (22, 12, 2)
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero arithmetic star 20353 2922 2290 15 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero arithmetic star 20353 2922 4128 15 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero arithmetic star 20353 2922 9714 15 30
+original degree-two all-match fourth, before and after explicit paid constant-in-s factors arithmetic arithmetic (31, 24, 2) (25, 15, 2)
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero arithmetic arithmetic 20353 2922 2290 30 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero arithmetic arithmetic 20353 2922 4128 30 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero arithmetic arithmetic 20353 2922 9714 30 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero star star 20353 17431 9260 15 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero star star 20353 17431 15085 15 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero star star 20353 17431 16370 15 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero star arithmetic 20353 17431 9260 30 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero star arithmetic 20353 17431 15085 30 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero star arithmetic 20353 17431 16370 30 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero arithmetic star 20353 17431 233 15 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero arithmetic star 20353 17431 9808 15 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero arithmetic star 20353 17431 14554 15 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero arithmetic arithmetic 20353 17431 233 30 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero arithmetic arithmetic 20353 17431 9808 30 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero arithmetic arithmetic 20353 17431 14554 30 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero star star 28921 6095 17830 15 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero star star 28921 6095 18128 15 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero star star 28921 6095 21893 15 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero star arithmetic 28921 6095 17830 30 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero star arithmetic 28921 6095 18128 30 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero star arithmetic 28921 6095 21893 30 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero arithmetic star 28921 6095 9712 15 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero arithmetic star 28921 6095 15194 15 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero arithmetic star 28921 6095 15499 15 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero arithmetic arithmetic 28921 6095 9712 30 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero arithmetic arithmetic 28921 6095 15194 30 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero arithmetic arithmetic 28921 6095 15499 30 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero star star 28921 22826 17830 15 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero star star 28921 22826 18128 15 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero star star 28921 22826 21893 15 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero star arithmetic 28921 22826 17830 30 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero star arithmetic 28921 22826 18128 30 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero star arithmetic 28921 22826 21893 30 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero arithmetic star 28921 22826 1595 15 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero arithmetic star 28921 22826 1770 15 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero arithmetic star 28921 22826 14093 15 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero arithmetic arithmetic 28921 22826 1595 30 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero arithmetic arithmetic 28921 22826 1770 30 30
+fixed cubic ordinary anchor at either nonterminal order; universal fourth polynomial nonzero arithmetic arithmetic 28921 22826 14093 30 30
+nonvertical physical fourth quadratic receipt arithmeticArithmeticRoot14093V22826At28921 ffcf1564b03a1db34642f8f231f4c1a884dc26e987ed47056c4f602b52f5f8c7
+nonvertical physical fourth quadratic receipt arithmeticArithmeticRoot14554V17431At20353 f4f5002b38913aa00dcb517905927989406973247ffc7a202874ecd20d040d80
+nonvertical physical fourth quadratic receipt arithmeticArithmeticRoot15194V6095At28921 a2ef7c2461d8b95f493e21dfd173258c3bd619533e3e4fa8b47f47ed9b5b9bc6
+nonvertical physical fourth quadratic receipt arithmeticArithmeticRoot15499V6095At28921 5226d4642a8acba58f6cc62df69281b8d9fe02c25af140cb86fd90285eb41b4b
+nonvertical physical fourth quadratic receipt arithmeticArithmeticRoot1595V22826At28921 ede6811a1213a99f96d47fd37cd9186509a5fde82bbe6ba2407d5146c19d4744
+nonvertical physical fourth quadratic receipt arithmeticArithmeticRoot1770V22826At28921 4dbfff01cd19f5bc11b11d6f37b83aaa727703ba18515ac7be3787fa606f9748
+nonvertical physical fourth quadratic receipt arithmeticArithmeticRoot2290V2922At20353 e3ad8ab490bfad3dd750aa68de6db42eb89cf832ad0a409b73d0487d677c1460
+nonvertical physical fourth quadratic receipt arithmeticArithmeticRoot233V17431At20353 1dcf79e79986f690fbe30d1348e8dde5ff76bbcc016d9892295ce44a8511536c
+nonvertical physical fourth quadratic receipt arithmeticArithmeticRoot4128V2922At20353 cfdd113e347e0d67bce60b1266ac0c6c3b22eeaee82d188176acb0fc48068133
+nonvertical physical fourth quadratic receipt arithmeticArithmeticRoot9712V6095At28921 ebc3f182b1b588eef196e9d768dfe1336f8dc4f9d798d596249f214dd84af1e2
+nonvertical physical fourth quadratic receipt arithmeticArithmeticRoot9714V2922At20353 9f882bba4b41cf3be3768b5cb8ec4223587963e883bb744f57424ca91ee559d1
+nonvertical physical fourth quadratic receipt arithmeticArithmeticRoot9808V17431At20353 6e24ebdb3db69d0d3bbc70e1278bd3de7ae191f020c69c9ad973e90361d6aae0
+nonvertical physical fourth quadratic receipt arithmeticStarRoot14093V22826At28921 22acc247ca8f2814649fc666c17e4ab13b97a71b9a9b8d52eccbdadf6bf5fa85
+nonvertical physical fourth quadratic receipt arithmeticStarRoot14554V17431At20353 018ab29e154681a53e7fd6431a686a7d4a014fc368e8fa6034f05ba0bf8f99a3
+nonvertical physical fourth quadratic receipt arithmeticStarRoot15194V6095At28921 a826b6a8d43be8d2d8c50d43e4f74bfee73a52f43ab10267f4f63c38543c61f5
+nonvertical physical fourth quadratic receipt arithmeticStarRoot15499V6095At28921 c2e30c0a148e6b5c18d01a87ed5ce6bcdb7c79bc6f04ff0adeab26b12232156f
+nonvertical physical fourth quadratic receipt arithmeticStarRoot1595V22826At28921 52b8c84921d278dc5d481ae79f9af90a1717543d93ffe65bca41acca55b5e53a
+nonvertical physical fourth quadratic receipt arithmeticStarRoot1770V22826At28921 b8535658b7276ca6244f81012fba038aa95bf7e7094aadb1d8753a6c948c6963
+nonvertical physical fourth quadratic receipt arithmeticStarRoot2290V2922At20353 733be4a5860a4fc69eae3c07c2a1e7b97894105b916afca4f06bb196cb75e26a
+nonvertical physical fourth quadratic receipt arithmeticStarRoot233V17431At20353 6e2c9faeed5f428c6b7db2b965ec06bec16b53943d1bd5b89213931d08a4a104
+nonvertical physical fourth quadratic receipt arithmeticStarRoot4128V2922At20353 57553fafc597704b2b13a1f8533036ecf1d4062fbf9fd01f77f1a5798f87961b
+nonvertical physical fourth quadratic receipt arithmeticStarRoot9712V6095At28921 0924ab29e8854866a4fd1c6561a5b33dd9b8189abb22614d51ff2808482c37c5
+nonvertical physical fourth quadratic receipt arithmeticStarRoot9714V2922At20353 0394af71d87a2d4af89d80bdff7d3feac05fe59e0b7d7af30fc266c9760e9574
+nonvertical physical fourth quadratic receipt arithmeticStarRoot9808V17431At20353 dd9b356b9f91afb8663d4b754998391a5eb3c46c8b98de72e81a07bcbda81711
+nonvertical physical fourth quadratic receipt starArithmeticRoot15085V17431At20353 c1a1a420fc3f87c32516532e83683168946ba3882a986d9dbb2493d9e0c8f44b
+nonvertical physical fourth quadratic receipt starArithmeticRoot15085V2922At20353 8f9dfa707f2eaa56f728e69d71083b88d212217e8ce8d5901c6115e8bb7c7c9e
+nonvertical physical fourth quadratic receipt starArithmeticRoot16370V17431At20353 88e8fe6246100ebbf477a984020ca03895950db1e4afa27b5508e8c65929a0e0
+nonvertical physical fourth quadratic receipt starArithmeticRoot16370V2922At20353 370f2ef95b935405f2dc6450a3a6b313ab4d2304aa7ac19be66949bdaa5775cb
+nonvertical physical fourth quadratic receipt starArithmeticRoot17830V22826At28921 64968d3110456099a759ca0ec57bed099bcd957bfdae3199b8408107c29e201e
+nonvertical physical fourth quadratic receipt starArithmeticRoot17830V6095At28921 523961f556d5d065c9319174cefa51d7c2fe777ebd0a026629501a7f4883cc49
+nonvertical physical fourth quadratic receipt starArithmeticRoot18128V22826At28921 048eaf7326324641c2938d293cfa6ccda38cac9c4581ca17a188dd3afc52eba4
+nonvertical physical fourth quadratic receipt starArithmeticRoot18128V6095At28921 95f28c7ba64bfa3a30c227747b1209536903a755731553c9ec9004058ca8533e
+nonvertical physical fourth quadratic receipt starArithmeticRoot21893V22826At28921 96aad6ea5e54eeafa3b33f10b6a03dd58279db0314c34deb93a87a93a2a7d255
+nonvertical physical fourth quadratic receipt starArithmeticRoot21893V6095At28921 d9112159defc809becd8ff5bc501f2587dfabf078e7aa203c6f5140481ae2df0
+nonvertical physical fourth quadratic receipt starArithmeticRoot9260V17431At20353 e4a2be78b542b9f536bf307901bacb2b1fb30e0efe912f24345a42d0efb78192
+nonvertical physical fourth quadratic receipt starArithmeticRoot9260V2922At20353 03fdbb94446cce7931f1a316c0319415f532f9e967ef5d573b5c42b4d0421875
+nonvertical physical fourth quadratic receipt starStarRoot15085V17431At20353 ab6d6e7a5c0f8829b2e191c12dd6c55d362d4be63a5bc89404a7cd9ec845b0fc
+nonvertical physical fourth quadratic receipt starStarRoot15085V2922At20353 ab6d6e7a5c0f8829b2e191c12dd6c55d362d4be63a5bc89404a7cd9ec845b0fc
+nonvertical physical fourth quadratic receipt starStarRoot16370V17431At20353 c400de95cac91ecb92c7b1d46fa5ef4b3b27e8642736095e1f4294975e7389e7
+nonvertical physical fourth quadratic receipt starStarRoot16370V2922At20353 c400de95cac91ecb92c7b1d46fa5ef4b3b27e8642736095e1f4294975e7389e7
+nonvertical physical fourth quadratic receipt starStarRoot17830V22826At28921 c8927d872bc7acdcdeb4e329e02129db744d56639bd76bc46fcc9a90234782ec
+nonvertical physical fourth quadratic receipt starStarRoot17830V6095At28921 c8927d872bc7acdcdeb4e329e02129db744d56639bd76bc46fcc9a90234782ec
+nonvertical physical fourth quadratic receipt starStarRoot18128V22826At28921 d5f613014fa305464a6e705abd419c507325c6e3900dd36bdafb57cc34e910f0
+nonvertical physical fourth quadratic receipt starStarRoot18128V6095At28921 d5f613014fa305464a6e705abd419c507325c6e3900dd36bdafb57cc34e910f0
+nonvertical physical fourth quadratic receipt starStarRoot21893V22826At28921 ccf20a00c0062a364caf7ec7183aa5709ed3eb08adf93b14b8c466ad7c74718a
+nonvertical physical fourth quadratic receipt starStarRoot21893V6095At28921 ccf20a00c0062a364caf7ec7183aa5709ed3eb08adf93b14b8c466ad7c74718a
+nonvertical physical fourth quadratic receipt starStarRoot9260V17431At20353 d022780c6f2190a5001d178d1a6150eb0e5eff7d6f8f44b8d040777ec3c57131
+nonvertical physical fourth quadratic receipt starStarRoot9260V2922At20353 d022780c6f2190a5001d178d1a6150eb0e5eff7d6f8f44b8d040777ec3c57131

@@ -1,0 +1,5 @@
+dirk14-m5-nonzero-pool-high-head-local-escape 8
+dirk14-m5-two-two-nonzero-pool-support-and-residues 8
+Verified 2 direct mathematical endpoint manifests and all entries.
+Unrestricted characteristic-zero order-14 stage floor: pinned source verified.
+200 exact rooted columns and ordinary outputs agree in the tail-restriction example.

@@ -1,0 +1,20 @@
+dirk14-m5-nonzero-pool-high-head-degenerate-early-reverse-exclusion 8
+dirk14-m5-two-two-nonzero-pool-support-and-residues 8
+dirk14-m5-nonzero-pool-high-head-fixed-clean-exclusion 8
+Verified 3 direct mathematical endpoint manifests and all entries.
+Analytic four-clock formula agrees with independent literal rational integration on 8 guarded examples.
+1237: grouped products (1205, 457, 741, 86, 300, 457, 622, 322, 932); all 486 guards independently nonzero.
+1361: grouped products (1192, 1278, 222, 512, 326, 1156, 1042, 225, 1053); all 486 guards independently nonzero.
+202751: grouped products (69227, 188653, 51923, 6651, 13885, 72440, 170363, 170332, 147829); all 486 guards independently nonzero.
+202987: grouped products (195793, 133997, 56123, 191944, 55809, 105997, 165100, 61868, 171951); all 486 guards independently nonzero.
+Cleared integer/Horner/Bareiss agrees with independent modular path.
+dirk14-m5-nonzero-pool-high-head-degenerate-early-reverse-exclusion 8
+dirk14-m5-two-two-nonzero-pool-support-and-residues 8
+dirk14-m5-nonzero-pool-high-head-fixed-clean-exclusion 8
+Verified 3 direct mathematical endpoint manifests and all entries.
+Analytic four-clock formula agrees with independent literal rational integration on 8 guarded examples.
+1237: grouped products (1205, 457, 741, 86, 300, 457, 622, 322, 932); all 486 guards independently nonzero.
+1361: grouped products (1192, 1278, 222, 512, 326, 1156, 1042, 225, 1053); all 486 guards independently nonzero.
+202751: grouped products (69227, 188653, 51923, 6651, 13885, 72440, 170363, 170332, 147829); all 486 guards independently nonzero.
+202987: grouped products (195793, 133997, 56123, 191944, 55809, 105997, 165100, 61868, 171951); all 486 guards independently nonzero.
+Cleared integer/Horner/Bareiss agrees with independent modular path and FLINT calculations.

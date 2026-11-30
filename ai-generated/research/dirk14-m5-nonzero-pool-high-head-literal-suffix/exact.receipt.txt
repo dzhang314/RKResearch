@@ -1,0 +1,9 @@
+dirk14-m5-nonzero-pool-high-head-penultimate 9
+dirk14-m5-nonzero-pool-high-head-local-escape 8
+dirk14-m5-nonzero-pool-high-head-distinct-entry-exclusion 8
+dirk14-m5-nonzero-pool-high-head-fixed-clean-exclusion 8
+Verified 4 direct mathematical endpoint manifests and all entries.
+Unrestricted characteristic-zero width floor source verified.
+Literal second-proper D1, D2, D3 and D4 agree exactly, including zero terminal/defect factors.
+kappa=1: 4/24 exact simulated orders have simultaneous carriers, all with both zero-mass classes first.
+kappa=0: 4/24 exact simulated orders have simultaneous carriers, all with both zero-mass classes first.

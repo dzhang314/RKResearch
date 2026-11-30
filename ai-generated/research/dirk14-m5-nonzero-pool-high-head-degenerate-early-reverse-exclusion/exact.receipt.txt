@@ -1,0 +1,6 @@
+dirk14-m5-nonzero-pool-high-head-literal-suffix 9
+dirk14-m5-nonzero-pool-high-head-local-escape 8
+dirk14-m5-nonzero-pool-high-head-distinct-entry-exclusion 8
+dirk14-m5-two-two-nonzero-pool-support-and-residues 8
+Verified 4 direct mathematical endpoint manifests and all entries.
+216 independent exact primitive pairs and all guarded two-source interpolation examples passed.

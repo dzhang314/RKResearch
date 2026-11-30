@@ -1,0 +1,13 @@
+Twenty literal physical rows; two true zero-mass forward helpers.
+Three-mode restore pivot live; size-seven helper discrepancy rank two.
+Thirteen live scalar sites exact on P13; raw D0 and true b^T A=b^T(1-c).
+All 200 original rooted tests through order eight; strict mixed order-nine failure.
+The repaired active rows are pure on all through-size-seven stage profiles.
+Through raw grade 1 exact rational matrix / augmented ranks 8 8
+Through raw grade 2 exact rational matrix / augmented ranks 16 16
+Through raw grade 3 exact rational matrix / augmented ranks 24 24
+Through raw grade 4 exact rational matrix / augmented ranks 32 32
+Through raw grade 5 exact rational matrix / augmented ranks 40 40
+Through raw grade 6 exact rational matrix / augmented ranks 48 48
+Highest paid consecutive degree 6 and Z7 rank 7
+Actual rooted failures by size through ten: {10: 230}

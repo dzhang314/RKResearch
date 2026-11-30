@@ -1,0 +1,36 @@
+exact adjacent monic Wronskian and beta4 1/2800 4/63
+original rear diagonal/gap/multiplicity True 1 2 2
+original rear diagonal/gap/multiplicity True 4 2 2
+nine-active full shared denominator mixed quintic and six-peg/fifth exclusion 30119 4375 True True [(((), 0), 30)] [(('fifth', 0, 3, 6, 0), 30)]
+original rear diagonal/gap/multiplicity False 23 1 1
+nine-active full shared denominator mixed quintic and six-peg/fifth exclusion 30119 4375 True False [(((), 0), 69)] [(('fifth', 0, 3, 6, 0), 69)]
+nine-active full shared denominator mixed quintic and six-peg/fifth exclusion 30119 4375 False True [(((), 0), 30)] [(('fifth', 0, 3, 6, 0), 30)]
+nine-active full shared denominator mixed quintic and six-peg/fifth exclusion 30119 4375 False False [(((), 0), 69)] [(('fifth', 0, 3, 6, 0), 69)]
+nine-active full shared denominator mixed quintic and six-peg/fifth exclusion 30119 25744 True True [(((), 0), 30)] [(('fifth', 0, 3, 6, 0), 30)]
+nine-active full shared denominator mixed quintic and six-peg/fifth exclusion 30119 25744 True False [(((), 0), 69)] [(('fifth', 0, 3, 6, 0), 69)]
+nine-active full shared denominator mixed quintic and six-peg/fifth exclusion 30119 25744 False True [(((), 0), 30)] [(('fifth', 0, 3, 6, 0), 30)]
+nine-active full shared denominator mixed quintic and six-peg/fifth exclusion 30119 25744 False False [(((), 0), 69)] [(('fifth', 0, 3, 6, 0), 69)]
+nine-active full shared denominator mixed quintic and six-peg/fifth exclusion 30137 8208 True True [(((), 0), 30)] [(('fifth', 0, 3, 6, 0), 30)]
+nine-active full shared denominator mixed quintic and six-peg/fifth exclusion 30137 8208 True False [(((), 0), 69)] [(('fifth', 0, 3, 6, 0), 69)]
+nine-active full shared denominator mixed quintic and six-peg/fifth exclusion 30137 8208 False True [(((), 0), 30)] [(('fifth', 0, 3, 6, 0), 30)]
+nine-active full shared denominator mixed quintic and six-peg/fifth exclusion 30137 8208 False False [(((), 0), 69)] [(('fifth', 0, 3, 6, 0), 69)]
+nine-active full shared denominator mixed quintic and six-peg/fifth exclusion 30137 21929 True True [(((), 0), 30)] [(('fifth', 0, 3, 6, 0), 30)]
+nine-active full shared denominator mixed quintic and six-peg/fifth exclusion 30137 21929 True False [(((), 0), 69)] [(('fifth', 0, 3, 6, 0), 69)]
+nine-active full shared denominator mixed quintic and six-peg/fifth exclusion 30137 21929 False True [(((), 0), 30)] [(('fifth', 0, 3, 6, 0), 30)]
+nine-active full shared denominator mixed quintic and six-peg/fifth exclusion 30137 21929 False False [(((), 0), 69)] [(('fifth', 0, 3, 6, 0), 69)]
+nine-live direct fourth/fifth product norm and Gauss reconstruction receipt aav21929At30137 8b35c5611631651d4fcf243c2f0a59a030f51072fdcc083a38a8013a08be8a84
+nine-live direct fourth/fifth product norm and Gauss reconstruction receipt aav25744At30119 05385b25b1347dee5f9b7c43f39cf08e6696037ce8e40253b505ddcafbc42676
+nine-live direct fourth/fifth product norm and Gauss reconstruction receipt aav4375At30119 e6239a1cc47cd4d289281f51e99291b1ef459f7b9cc7be623ed80c4a406f2263
+nine-live direct fourth/fifth product norm and Gauss reconstruction receipt aav8208At30137 273edc7dbd6e1241c212034d749ca1f441c1f82a0b91da17799e1273f4e9490b
+nine-live direct fourth/fifth product norm and Gauss reconstruction receipt asv21929At30137 d60fef3e64ad801c5b59d6c9b34b8ddd1f646a080c9a66b5ab0494c4bd9eac36
+nine-live direct fourth/fifth product norm and Gauss reconstruction receipt asv25744At30119 f3c38cd09d05651c51f0a42c9c2d6c930699d34922c77cc45323d6550a4bb51b
+nine-live direct fourth/fifth product norm and Gauss reconstruction receipt asv4375At30119 62e9dbcdf19b5a746b2263631a250c43a106c5499fd36ce27b1de33f68f50070
+nine-live direct fourth/fifth product norm and Gauss reconstruction receipt asv8208At30137 cc2483ff9d0a21a9be91b815846afb0fc38506fb47e3b220d06de687e9455654
+nine-live direct fourth/fifth product norm and Gauss reconstruction receipt sav21929At30137 1ba7eacc418aac769babb9633ec69e1ae237ddde949894ef22b6e1642ddd8b43
+nine-live direct fourth/fifth product norm and Gauss reconstruction receipt sav25744At30119 dd7a7dcb4ddbcb811969fc73742d15406bb27efd07912bd7ea5a0980a3055631
+nine-live direct fourth/fifth product norm and Gauss reconstruction receipt sav4375At30119 d0b29b2a44b21d1de7f0b734e77b07a3bce88725f24333a7cd4f459eef485092
+nine-live direct fourth/fifth product norm and Gauss reconstruction receipt sav8208At30137 1bf165e5872c73792fb10f9b9e8325c3185c53034308ae413b87ce39d27f28e6
+nine-live direct fourth/fifth product norm and Gauss reconstruction receipt ssv21929At30137 55221384b65093a2dd559c47c51e333da7d5271a2f6feac4e0f35414e4e3ea05
+nine-live direct fourth/fifth product norm and Gauss reconstruction receipt ssv25744At30119 0d39b30b780f16c1213676dbea410c81d3e42ce9681022a8f0ee0033586db61c
+nine-live direct fourth/fifth product norm and Gauss reconstruction receipt ssv4375At30119 0d39b30b780f16c1213676dbea410c81d3e42ce9681022a8f0ee0033586db61c
+nine-live direct fourth/fifth product norm and Gauss reconstruction receipt ssv8208At30137 55221384b65093a2dd559c47c51e333da7d5271a2f6feac4e0f35414e4e3ea05

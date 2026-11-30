@@ -1,0 +1,1 @@
+raw three-donor scalar functional, causal support, and divided-difference degree loss

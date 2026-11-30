@@ -1,0 +1,2 @@
+exact double primitive commutator, also at lambda=0 and 2lambda−1=0
+homogeneous fifth-contact implication and fourth restored diagonal identity

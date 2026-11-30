@@ -1,0 +1,28 @@
+dirk14-m5-invariant-high-gamma-exact-support 8
+dirk14-m5-nonzero-pool-invariant-cubic-divisor-repeated-fourth 8
+dirk14-m5-nonzero-pool-invariant-cubic-actual-overlap-exclusion 9
+dirk14-m5-nonzero-pool-invariant-cubic-active-zero-active-fifth 9
+dirk14-m5-invariant-high-gamma-origin-monomial-exclusion 9
+Verified 5 direct mathematical endpoint manifests and all entries.
+Sylvester 01: 133 exact integer Bareiss evaluation identities.
+Sylvester 01: exact removed exponents (6, 12, 6, 7, 2, 6, 12, 12, 6); reduced degree 27.
+Sylvester 02: 397 exact integer Bareiss evaluation identities.
+Sylvester 02: exact removed exponents (18, 18, 0, 0, 0, 18, 24, 36, 18); reduced degree 156.
+1237 leading residues [83, 292] unit gcd
+1361 leading residues [49, 1087] unit gcd
+202751 leading residues [181099, 89240] unit gcd
+202987 leading residues [140264, 49328] unit gcd
+Exact resultant source 4b8e2590aa1005dc7c30e5c7bdfed0ebd56a870d7928ca8a852d8b7875071ee6
+dirk14-m5-invariant-high-gamma-exact-support 8
+dirk14-m5-nonzero-pool-invariant-cubic-divisor-repeated-fourth 8
+dirk14-m5-nonzero-pool-invariant-cubic-actual-overlap-exclusion 9
+dirk14-m5-nonzero-pool-invariant-cubic-active-zero-active-fifth 9
+dirk14-m5-invariant-high-gamma-origin-monomial-exclusion 9
+Verified 5 direct mathematical endpoint manifests and all entries.
+Sylvester 01: exact removed exponents (6, 12, 6, 7, 2, 6, 12, 12, 6); reduced degree 27.
+Sylvester 02: exact removed exponents (18, 18, 0, 0, 0, 18, 24, 36, 18); reduced degree 156.
+1237 leading residues [83, 292] unit gcd
+1361 leading residues [49, 1087] unit gcd
+202751 leading residues [181099, 89240] unit gcd
+202987 leading residues [140264, 49328] unit gcd
+Exact resultant source 4b8e2590aa1005dc7c30e5c7bdfed0ebd56a870d7928ca8a852d8b7875071ee6

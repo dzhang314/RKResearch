@@ -1,0 +1,18 @@
+dirk14-m5-invariant-high-gamma-exact-support 8
+dirk14-m5-nonzero-pool-invariant-cubic-divisor-repeated-fourth 8
+dirk14-m5-nonzero-pool-invariant-cubic-active-zero-active-fifth 9
+Verified 3 direct mathematical endpoint manifests and all entries.
+1237 9 guarded degrees and 3 constant gcds; leading residues [[385, 370, 772], [94, 385, 703], [587, 703, 505]]
+1361 9 guarded degrees and 3 constant gcds; leading residues [[645, 1352, 770], [1281, 645, 164], [1112, 1118, 326]]
+202751 9 guarded degrees and 3 constant gcds; leading residues [[23553, 57298, 159455], [22560, 23553, 192788], [12121, 148952, 184666]]
+202987 9 guarded degrees and 3 constant gcds; leading residues [[60739, 195988, 33979], [82650, 60739, 198741], [33118, 16180, 15039]]
+Exact removed powers and integer determinant replay verified.
+dirk14-m5-invariant-high-gamma-exact-support 8
+dirk14-m5-nonzero-pool-invariant-cubic-divisor-repeated-fourth 8
+dirk14-m5-nonzero-pool-invariant-cubic-active-zero-active-fifth 9
+Verified 3 direct mathematical endpoint manifests and all entries.
+1237 9 guarded degrees and 3 constant gcds; leading residues [[385, 370, 772], [94, 385, 703], [587, 703, 505]]
+1361 9 guarded degrees and 3 constant gcds; leading residues [[645, 1352, 770], [1281, 645, 164], [1112, 1118, 326]]
+202751 9 guarded degrees and 3 constant gcds; leading residues [[23553, 57298, 159455], [22560, 23553, 192788], [12121, 148952, 184666]]
+202987 9 guarded degrees and 3 constant gcds; leading residues [[60739, 195988, 33979], [82650, 60739, 198741], [33118, 16180, 15039]]
+Exact removed powers and integer determinant replay agree with FLINT.

@@ -49,30 +49,50 @@ For nonzero \(Q\) use the
 with the
 [delayed common-root audit](../erk12-eighteen-three-zero-h-silent-complete/README.md#4-delayed-fixed-comparison-retaining-arbitrary-local-core-masks).
 For that audit, a true localized common input cleared on the
-entire prefix would force at least \(6+r-t\) output numerator
+entire prefix forces at least \(6+r-t\) output numerator
 zeros, more than degree \(5+r-t\) for \(t\) common interior
-model roots; thus the lone degenerate early detector is
-excluded, as in the published proof. The central reasoning
-uses only these actual flags and their first \(r+4\) events.
-Its sole full-coordinate exception is \(r=t=5\) with all
-five common model nodes unbegun at cut \(r+3=8\).
-If at least one common opening belongs to the measured
-prefix, use the first such opening: at least eight preceding
-normal roots kill both numerators, and the genuine common
-tie makes the invertible five-node primitive send a full
-free space to a four-dimensional coordinate space,
-impossible. In particular this applies when the measured
-prefix has more reveals than there are effective head
-labels \(N\): before any common opening, \(U=0,\ Q\propto D\)
-in this exception, and each distinct normal nonzero clock
-must have a nonzero head; numeric zero supplies no reveal.
-For an actual literal \(e_{18}\) this exceptional first
-opening always belongs to the measured nonterminal prefix:
-otherwise the five true grade-five profiles with zero
-numerator would be supported only at literal terminal,
-contradicting real model separation of their five
-independent scalar polynomials. The genuine \(Ae_{18}=0\)
-also pays the ordinary literal-root transversality directly.
+model roots. For \(t<5\), the resulting zero numerator
+contradicts the fixed primitive at a noncommon node, as
+in the published proof. A degenerate first detector with
+a subsequent independent one is already forbidden by
+the two actual zero outputs and nonzero diagonal primitive.
+
+For \(t=5\) in this genuine one-escape shape,
+\(r=5,\ U=0,\ Q=\kappa D\) with \(\kappa\ne0\).
+If any common node has a nondegenerate first detector,
+its actual tie on a zero output numerator forbids a
+lone degenerate detector at any other node, by the same
+nonzero off-diagonal primitive. Otherwise all measured
+rows satisfy \(g=c-\kappa w=0\): at ordinary clocks
+divide \(XD=wQ\) there by \(D\), and at each common
+clock its sole local read kills the localized input
+\(XD/(X-\xi)-wQ/(X-\xi)\), whose value on that fibre is
+\(D'(\xi)g\). There is at most one effective read at
+each distinct nonzero numerical clock and none at zero,
+so the measured prefix has at least eleven distinct
+nonzero clocks. The input \(Cg\) is genuinely grade
+five, since \(Cw\in F_5\), with nonzero scalar model
+\(X^2\). It vanishes through the measured prefix.
+Its true advance is \(c^3/3+wR(c)\), \(\deg R\le5\),
+and is also zero there. Since \(w=c/\kappa\ne0\) at
+all eleven clocks, \(R=-\kappa X^2/3\) identically.
+Thus \(A(Cg)=C^2g/3\) on the entire original tableau.
+The genuine \(Cg\) is not numerically zero by scalar
+separation and vanishes on every zero-clock row.
+At its first nonzero stage this equation contradicts
+strictness. This pays the all-degenerate option without
+any restriction on late raw support of \(T\).
+
+The central reasoning now uses only these actual flags
+and their first \(r+4\) events. If all five common model
+nodes are unbegun at cut \(r+3=8\), a genuine common
+opening still occurs in the prefix by the preceding
+paragraph. At its first such opening the earlier eight
+normal roots kill both numerators. The genuine common
+tie makes the invertible five-node primitive send a
+full free space into a four-dimensional coordinate
+space, impossible. This finishes the nonzero numerator
+with only the stated measured-prefix premises.
 
 For \(Q=0\), each nonmodel nonzero early clock has its
 constant read clearable by \(U\), and numerical zero is

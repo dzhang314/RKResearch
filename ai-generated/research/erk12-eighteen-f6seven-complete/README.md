@@ -75,17 +75,28 @@ The ordinary \(bP_4\) tests kill each living pool,
 and paid \(hP_2\) kills each possible combined local
 pool by the strengthened three-pool count.
 
-A nonzero living advance could therefore occupy only
-the sole original living repeated pair, with both
-members truly in this suffix. If their \(h/b\) ratios
-differ, the two local tests kill that pair as well.
-Thus if any such living advance persists, its two
-physical \(h/b\) ratios agree, and their balanced
-original contrast \(e_i/b_i-e_j/b_j\) lies in \(E_6\)
-by \(hP_3\). It has zero actual origin read and
-ordinary moments, so is a genuine grade-six pure.
-Choose it as \(\eta\), with nonzero living projection,
-supported entirely on that late repeated clock.
+If such an advance has a nonzero living part, choose that
+**actual original advance** as \(\eta\). Its input is the
+latest-representative original lift in \(U\subset F_5\),
+so applying the original \(A\) gives a genuine grade-six
+pure, with zero true scalar model. Original strictness
+puts the entire advance after the earliest input position
+of that suffix. The ordinary separate pools just proved
+force its nonzero living reads to be exactly the two
+members of the sole original repeated living pair,
+both physically in the suffix. They need not have
+equal \(h/b\) ratios: at their clock an actual raw tap
+may contribute to the separate \(h\)-pool as well.
+No restriction on the numerical clock of the raw portion
+of this advance is needed.
+
+Sections 3–5 below use precisely this actual grade-six
+purity, the fact that both living peers are late, and
+the complete early zero of \(\eta\) (and \(C\eta\)).
+These facts give the added line \(F_6/H_6\), the original
+early comparison and its rank, and the displayed
+grade-seven bank. None of those steps requires a
+one-clock raw portion or a zero subsequent advance.
 
 If all those advances are raw, their separate \(h\)
 pools vanish and their support remains in the late
@@ -105,8 +116,9 @@ raw peers at one clock. Five active distinct fail the
 A silent nonendpoint living row or an active repeated
 nonendpoint with different \(b/h\) gives a forbidden
 fourth and fifth tap. If two living nonendpoint peers
-have equal \(h/b\), their balanced contrast gives the
-same late pure \(\eta\) as above. Otherwise an endpoint
+have equal \(h/b\), their balanced contrast is an
+alternative late pure \(\eta\), by its true \(hP_3\),
+ordinary moment, and origin tests. Otherwise an endpoint
 alternative must include an exterior living row at
 clock one. Its axis if silent, or true active balanced
 same-clock raw/living pair if repeated, lies in \(E_6\)
@@ -188,8 +200,28 @@ through grade five. \(T,\eta\) vanish on the prefix.
 A lone degenerate detector would clear the whole
 input there, yielding at least \(6+r-t\) output
 numerator zeros, above its degree \(5+r-t\) for
-\(t\) common model nodes. This is the same exact
+\(t\) common model nodes. For \(t<5\), the resulting
+zero numerator contradicts its fixed nonzero primitive
+at a noncommon model node by the
 [delayed transversality proof](../erk12-eighteen-three-zero-h-silent-complete/README.md#4-delayed-fixed-comparison-retaining-arbitrary-local-core-masks).
+
+For \(t=5\), use the actual early interior living
+row at a clock \(\gamma_0\) from §3. The raw head
+and raw core are zero at this row, so its read of
+its own localized scalar/head input is nonzero:
+\(XD/(X-\gamma_0)\) is nonzero there.
+The first effective detector at \(\gamma_0\) is
+therefore nondegenerate. Otherwise this living
+read would be a second independent local read,
+which the two genuine zero output reads and
+nonzero diagonal primitive already forbid.
+If any other common node \(\xi\) has a lone
+degenerate detector, its localized input clears
+the entire prefix as above, giving zero output
+numerator. The genuine \(\gamma_0\) tie then
+forces the output scalar value there to be zero.
+This is the fixed nonzero off-diagonal primitive
+\(J[XD/(X-\xi)](\gamma_0)\), contradiction.
 No condition on the late advance of \(\eta\) is used.
 
 If all five common axes are still free at the

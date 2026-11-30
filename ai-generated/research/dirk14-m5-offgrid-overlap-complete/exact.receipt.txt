@@ -1,0 +1,19 @@
+# Independent canonical off-grid exclusion replays
+dirk14-m5-two-two-zero-pool-escaping-offgrid-overlap 10
+dirk14-m5-offgrid-singleton-correction-exclusion 8
+dirk14-m5-offgrid-fixed-pair-exclusion 8
+Verified 3 direct mathematical endpoint manifests and all entries.
+202751: 720 canonical systems, rank product 78096, quotient products 26602/148349.
+  Homogeneous (4,1) product 110261; canonical final (4,5) product 195805.
+202987: 720 canonical systems, rank product 145946, quotient products 8380/188242.
+  Homogeneous (4,1) product 54428; canonical final (4,5) product 86835.
+Independent integer Bareiss and finite polynomial arithmetic agree.
+dirk14-m5-two-two-zero-pool-escaping-offgrid-overlap 10
+dirk14-m5-offgrid-singleton-correction-exclusion 8
+dirk14-m5-offgrid-fixed-pair-exclusion 8
+Verified 3 direct mathematical endpoint manifests and all entries.
+202751: 720 canonical systems, rank product 78096, quotient products 26602/148349.
+  Homogeneous (4,1) product 110261; canonical final (4,5) product 195805.
+202987: 720 canonical systems, rank product 145946, quotient products 8380/188242.
+  Homogeneous (4,1) product 54428; canonical final (4,5) product 86835.
+Independent integer Bareiss and finite polynomial arithmetic agree with FLINT.

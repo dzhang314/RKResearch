@@ -1,0 +1,4 @@
+Both original no-self seventh residuals divide by 5 earned contact factors and share the same noncontact quadratic over Q(theta).
+Outward common root of the actual ninth and both scalar gates; radius 1e-100 preconditioned offset [4.589880e-146 +/- 4.51e-153] derivative error [3.390411e-59 +/- 8.15e-67]
+Joint ninth: physical w derivative [3.17669719106 +/- 3.46e-12] true sixth-diagonal derivative [-122.628952419 +/- 4.80e-11] nonzero seventh leading coefficient [0.006456825938 +/- 2.27e-13]
+Open actual local controls (r,u,v8); no tenth or full order claim.

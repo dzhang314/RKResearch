@@ -1,0 +1,11 @@
+Both original no-self seventh residuals divide by 5 earned contact factors and share the same noncontact quadratic over Q(theta).
+Outward common root of the actual ninth and both scalar gates; radius 1e-100 preconditioned offset [4.589880e-146 +/- 4.51e-153] derivative error [3.390411e-59 +/- 8.15e-67]
+Four separated actual quartic roots: [0.0777249927847 +/- 2.18e-14] [0.502442985260 +/- 4.74e-13] [0.748053350318 +/- 2.61e-13] [0.925616672895 +/- 1.29e-13]
+Exact P13 scalar rule on 14 labels, 15 live physical weights, seven actual marked amplitudes bound.
+All old-bank poles and literal copy taps guarded; restore divisor [0.30876132518 +/- 4.90e-12] ; three causal rows unsolved.
+raw first-nine high-coordinate pivot (0, 1) [-0.00248247697751 +/- 2.17e-15]
+actual filler X [0.07772499278 +/- 4.68e-12] ordinary hull [-139.75874 +/- 4.41e-6] D pivot [-8.5564515e-5 +/- 8.75e-14] two normalized original gates [2.865170822738e-6 +/- 3.03e-19] [-0.002926906533504 +/- 8.78e-17]
+actual filler X [0.5024429853 +/- 3.96e-11] ordinary hull [0.36214473 +/- 3.14e-9] D pivot [-0.0013571357 +/- 4.93e-11] two normalized original gates [0.0004333155106306 +/- 3.02e-17] [-0.009649605396607 +/- 2.88e-16]
+actual filler X [0.7480533503 +/- 1.83e-11] ordinary hull [-6023.4764 +/- 4.78e-5] D pivot [5.0950269e-5 +/- 1.32e-13] two normalized original gates [-5.434413757127e-5 +/- 3.21e-18] [0.005693997740819 +/- 2.66e-16]
+actual filler X [0.9256166729 +/- 4.88e-12] ordinary hull [-94198.823 +/- 4.22e-4] D pivot [2.1565882e-6 +/- 4.98e-14] two normalized original gates [-8.498517055872e-6 +/- 2.97e-19] [0.01179899919933 +/- 4.31e-15]
+Divided-gate values at the u contact (limit only): [0.0004370793273573 +/- 4.20e-17] [-0.008159141580789 +/- 4.00e-16] D pivot [-0.00127402478 +/- 4.89e-12]

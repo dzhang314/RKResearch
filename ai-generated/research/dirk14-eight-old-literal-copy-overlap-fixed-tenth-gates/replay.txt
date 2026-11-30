@@ -1,0 +1,10 @@
+Both original no-self seventh residuals divide by 5 earned contact factors and share the same noncontact quadratic over Q(theta).
+Outward common root of the actual ninth and both scalar gates; radius 1e-100 preconditioned offset [4.589880e-146 +/- 4.51e-153] derivative error [3.390411e-59 +/- 8.15e-67]
+Four separated actual quartic roots: [0.0777249927847 +/- 2.18e-14] [0.502442985260 +/- 4.74e-13] [0.748053350318 +/- 2.61e-13] [0.925616672895 +/- 1.29e-13]
+Exact P13 scalar rule on 14 labels, 15 live physical weights, seven actual marked amplitudes bound.
+All old-bank poles and literal copy taps guarded; restore divisor [0.30876132518 +/- 4.90e-12] ; three causal rows unsolved.
+Fixed scalar tenth candidate X [0.07772499278 +/- 4.68e-12] det [2.443679e+12 +/- 7.25e+4] actual h minus scalar h [0.03510701365 +/- 2.39e-12] remaining actual marked residual [0.01731171161 +/- 4.21e-12]
+Fixed scalar tenth candidate X [0.5024429853 +/- 3.96e-11] det [1.997593e+11 +/- 5.90e+3] actual h minus scalar h [0.0003596087184 +/- 2.81e-14] remaining actual marked residual [-4.689141163e-9 +/- 4.18e-19]
+Fixed scalar tenth candidate X [0.7480533503 +/- 1.83e-11] det [-1.728312e+16 +/- 3.84e+9] actual h minus scalar h [0.1457749822 +/- 4.33e-11] remaining actual marked residual [0.0003157051454 +/- 9.10e-16]
+Fixed scalar tenth candidate X [0.9256166729 +/- 4.88e-12] det [-7.330118e+17 +/- 2.98e+10] actual h minus scalar h [0.1615234714 +/- 1.90e-11] remaining actual marked residual [0.004224244547 +/- 2.31e-13]
+All four fixed filler choices fail both actual tenth gates, independently of the old-copy assignment.

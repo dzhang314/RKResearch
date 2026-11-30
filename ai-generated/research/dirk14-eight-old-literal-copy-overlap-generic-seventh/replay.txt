@@ -1,0 +1,6 @@
+Exact generic two-parameter fifth
+Actual independently moving r,u and common no-self fifth
+Actual sixth quadratic with independent physical w, C,R interpolated
+First 54 exact reads, actual ordinary-contact factors, and both reduced literal seventh residuals verified.
+Generic true seventh common quadratic, exact fraction-free quotient identities
+Specializes to the original live seventh quadratic.

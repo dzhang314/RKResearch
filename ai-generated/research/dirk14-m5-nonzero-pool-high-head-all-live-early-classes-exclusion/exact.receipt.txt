@@ -1,0 +1,9 @@
+dirk14-m5-nonzero-pool-high-head-local-escape 8
+dirk14-m5-nonzero-pool-high-head-distinct-entry-exclusion 8
+dirk14-m5-nonzero-pool-high-head-literal-suffix 9
+dirk14-m5-nonzero-pool-high-head-degenerate-early-reverse-exclusion 8
+dirk14-m5-nonzero-pool-high-head-degenerate-four-five-exclusion 8
+Verified 5 direct mathematical endpoint manifests and all entries.
+kappa=1: independent triples and two-way simultaneous ordering on 24/24 cases.
+kappa=0: independent triples and two-way simultaneous ordering on 16/24 cases.
+Independent exact degree-six integration-by-parts check has strict nonzero sign.

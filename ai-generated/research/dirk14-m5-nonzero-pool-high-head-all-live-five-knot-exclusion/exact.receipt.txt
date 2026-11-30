@@ -1,0 +1,16 @@
+dirk14-m5-nonzero-pool-high-head-all-live-early-classes-exclusion 8
+dirk14-m5-nonzero-pool-high-head-degenerate-four-five-exclusion 8
+Verified 2 direct mathematical endpoint manifests and all entries.
+1237: 30 fixed cubics, products (1064, 1041, 131, 689) for three matched-head and one affine-hull tests.
+1361: 30 fixed cubics, products (370, 314, 1307, 173) for three matched-head and one affine-hull tests.
+202751: 30 fixed cubics, products (166966, 36376, 173195, 171068) for three matched-head and one affine-hull tests.
+202987: 30 fixed cubics, products (29507, 191559, 136134, 109622) for three matched-head and one affine-hull tests.
+Exact lifted integral and modular/Bareiss arithmetic agree.
+dirk14-m5-nonzero-pool-high-head-all-live-early-classes-exclusion 8
+dirk14-m5-nonzero-pool-high-head-degenerate-four-five-exclusion 8
+Verified 2 direct mathematical endpoint manifests and all entries.
+1237: 30 fixed cubics, products (1064, 1041, 131, 689) for three matched-head and one affine-hull tests.
+1361: 30 fixed cubics, products (370, 314, 1307, 173) for three matched-head and one affine-hull tests.
+202751: 30 fixed cubics, products (166966, 36376, 173195, 171068) for three matched-head and one affine-hull tests.
+202987: 30 fixed cubics, products (29507, 191559, 136134, 109622) for three matched-head and one affine-hull tests.
+Exact lifted integral and modular/Bareiss arithmetic agree with FLINT.

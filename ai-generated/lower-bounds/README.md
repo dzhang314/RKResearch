@@ -15,7 +15,7 @@ The table lists ERK / DIRK / strict SDIRK for each order. Rings are nonzero comm
 | 9 | 12 / 10 / 13 | 12 / 10 / 13 | 13 / 10 / 13 |
 | 10 | 14 / 11 / 15 | 14 / 11 / 15 | **15** / 11 / 15 |
 | 11 | 17 / 13 / 18 | 17 / 13 / 18 | 17 / 13 / 18 |
-| 12 | 18 / 15 / 21 | 18 / 15 / 21 | 18 / 15 / 21 |
+| 12 | 18 / 15 / 21 | 18 / 15 / 21 | **19** / 15 / 21 |
 | 13 | 20 / 17 / 25 | 20 / **18** / 25 | 20 / **18** / 25 |
 | 14 | 21 / 19 / 28 | 21 / 19 / 28 | 21 / 19 / 28 |
 | 15 | 23 / 20 / 32 | 23 / 21 / 32 | 23 / 21 / 32 |
@@ -36,6 +36,7 @@ Every real statement in the last column transfers by real-closed-field theory: f
 - [All-ring ERK lower bound: fifth-degree surplus](paid-beta/01-PAID-GRADE-FIVE-SURPLUS.md) and [doubling surplus](paid-beta/02-PAID-DOUBLING-SURPLUS.md): the stronger entries at orders 10–20 are proved algebraically and have not yet been formalized in Lean.
 - [Finite paid-field ERK argument at orders 18 and 19](paid-beta/03-PAID-ORDER-EIGHTEEN-NINETEEN.md): the arbitrary-ring floors equal the characteristic-zero values 27 and 29.
 - [Paid order-14 ERK argument](paid-beta/04-PAID-ORDER-FOURTEEN.md): the arbitrary-ring floor matches the characteristic-zero value of 21. The proof uses two chronological root tests and an exact integer norm certificate.
+- [Order-twelve ERK over ordered fields](../research/erk12-eighteen-last-minimum-complete/README.md): at least nineteen stages. The written case analysis is supported by exact finite replays and Lean checks of components, not a single native lower theorem. The unordered characteristic-zero and uniform arbitrary-ring floors remain eighteen.
 - [Paid order-12 ERK proof](paid-beta/05-PAID-ORDER-TWELVE.md): ranks, physical stage order and the exact exceptional-prime calculation give the characteristic-zero floor of 18 over every nonzero commutative unital ring.
 - [Rational DIRK order ten](../research/causal-profile-reduction/dirk-order10-rational-lower-twelve.md): at least 12 stages over the rationals and every commutative coefficient ring embedded in them. The real minimum is exactly 11, so neither of the two field columns changes. The full rational lower-bound proof includes mathematical steps that are not yet formalized in Lean.
 - [Unrestricted DIRK order thirteen](../research/dirk13-real-eighteen-lower/README.md): at least 18 stages over the reals and every ordered field, by exact signed chronology. The [all-tests audit](../research/dirk13-characteristic-zero-eighteen-lower/README.md) extends this to every characteristic-zero field and nonzero commutative ring of characteristic zero. The all-characteristics arbitrary-ring floor remains 17.

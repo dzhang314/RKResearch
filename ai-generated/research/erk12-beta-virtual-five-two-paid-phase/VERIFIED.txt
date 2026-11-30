@@ -1,0 +1,10 @@
+Exact shared H/K phases: pure p11/b12 moment budgets and all linear and paired low moments.
+Five oriented ordinary roots: (0.008661952656787335, 0.008661952656787335) (0.0905702465258688, 0.0905702465258688) (0.4999966298760453, 0.4999966298760453) (0.7339012903065397, 0.7339012903065397) (0.9121808636417664, 0.9121808636417664)
+Oriented y and actual A[y,x]: (0.25507235186544996, 0.25507235186544996) (0.14878948624022614, 0.14878948624022614)
+Nonflat first-Beta-seven and ordinary-eight defects (-0.0008060839319636929, -0.0008060839319636929) (-0.005642587523745851, -0.005642587523745851)
+Exact shared H/K phases: pure p11/b12 moment budgets and all linear and paired low moments.
+Canonical raw literal SHA-256 0b44677e45dd7761120609d2060f56857a8ccfbd9ae3af055569fdae351cc5ae bytes 152989
+Literal byte match.
+Literal raw rooted replay: 37 shifted through size 6, 85 ordinary through size 7, 913 ordinary flats through 12, 572 shifted flats through 11.
+Actual bA=p, both scalar budgets, all literal grade-six H/K reads, nonflat size-7/8 failures.
+Raw literal SHA-256 0b44677e45dd7761120609d2060f56857a8ccfbd9ae3af055569fdae351cc5ae

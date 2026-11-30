@@ -1,0 +1,9 @@
+0.96s Guarded independent reserves p0, pe (0.011903473778178004, 0.011903473778178004) (0.06473420609216045, 0.06473420609216045) ; retained cubic clocks (0.008661048592047162, 0.008661048592047162) (0.09057019833374985, 0.09057019833374985) (0.49999640693957, 0.49999640693957)
+3.67s three full, two actual graded adjoints and exact chronological low reads
+119.13s 486 1205 200 85 ; explicit p10 failures (one high+three leaves and unary bush) (-2.244406658650371e-06, -2.244406658650371e-06) (-3.766828786357579e-07, -3.766828786357579e-07)
+2.87s three full, two actual graded adjoints and exact chronological low reads
+Canonical decompressed SHA-256 a66135d3265ecd576d7a2618cc28206e63766aae53e442b79b1604346463d59f 647784
+Exact literal byte match.
+Independent raw leaf-graft counts p9, ordinary10, flat12, shifted-flat11, S8, SC7: 486 1205 913 572 200 85
+Strict physical 20 rows, exact bA=p, actual signed H/K primitive reconstruction and explicit p10/b11 failures.
+Canonical decompressed SHA-256 a66135d3265ecd576d7a2618cc28206e63766aae53e442b79b1604346463d59f

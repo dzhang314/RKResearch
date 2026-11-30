@@ -1,0 +1,5 @@
+Separated third-last branch: (0.14721394220833942, 0.14721394220833942)
+Separated third-last branch: (0.48501672502025456, 0.48501672502025456)
+Separated third-last branch: (0.9128158246411694, 0.9128158246411694)
+Fourth-last pC^2 and SC necessary cubics: exact gcd 1 in the irreducible third-clock cubic field.
+All three real third-clock branches excluded at a fourth distinct ordinary live site.

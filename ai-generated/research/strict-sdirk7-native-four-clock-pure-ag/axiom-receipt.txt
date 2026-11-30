@@ -1,0 +1,18 @@
+'RKResearch.Certified.Graded.SDIRKSeven.Border.no_actual_four_live_pure_third_G_of_replay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+'RKResearch.Certified.Graded.SDIRKSeven.Border.actual_hidden_four_live_G_mask_of_replays' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+'RKResearch.Certified.Graded.SDIRKSeven.Border.actual_hidden_four_live_G_mask' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ _private.SDIRKSevenFourClockGZLeaf.0.RKResearch.Certified.MixedResidue.AAFour.fourClockGZChecked._native.native_decide.ax_1_1,
+ _private.SDIRKSevenFourClockPureAGLeaf.0.RKResearch.Certified.MixedResidue.AAFour.pureAGChecked._native.native_decide.ax_1_1]
+
+'RKResearch.Certified.MixedResidue.AAFour.pureAGChecked' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ pureAGChecked._native.native_decide.ax_1_1]

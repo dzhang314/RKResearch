@@ -1,0 +1,19 @@
+'RKResearch.Certified.Graded.SDIRKSeven.Border.actual_singular_linear_gap_contact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ _private.SDIRKSevenSingularLinearLeaf.0.RKResearch.Certified.MixedResidue.AAFour.singularLinearTailA._native.native_decide.ax_1_1,
+ _private.SDIRKSevenSingularLinearLeaf.0.RKResearch.Certified.MixedResidue.AAFour.singularLinearTailZ._native.native_decide.ax_1_1]
+
+'RKResearch.Certified.Graded.SDIRKSeven.Border.actual_singular_linear_gap_contact_of_replay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+'RKResearch.Certified.MixedResidue.AAFour.causalFixedPseudoRemainder_zero' depends on axioms: [propext, Quot.sound]
+
+'RKResearch.Certified.MixedResidue.AAFour.causalPseudoStep_read' depends on axioms: [propext, Quot.sound]
+
+'RKResearch.Certified.MixedResidue.AAFour.singularLinearTail_checked' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ singularLinearTailA._native.native_decide.ax_1_1,
+ singularLinearTailZ._native.native_decide.ax_1_1]

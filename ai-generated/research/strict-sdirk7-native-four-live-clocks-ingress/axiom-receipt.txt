@@ -1,0 +1,11 @@
+'RKResearch.Certified.Graded.SDIRKSeven.Border.actual_at_most_four_live_clock_legendre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+'RKResearch.Certified.Graded.SDIRKSeven.Border.fourClockD_read' depends on axioms: [propext, Quot.sound]
+
+'RKResearch.Certified.Graded.SDIRKSeven.Border.fourClockD₃_factor' depends on axioms: [propext, Quot.sound]
+
+'RKResearch.Certified.Graded.SDIRKSeven.Border.actual_four_clock_rear_cuts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

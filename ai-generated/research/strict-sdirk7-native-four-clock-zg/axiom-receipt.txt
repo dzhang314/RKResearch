@@ -1,0 +1,13 @@
+'RKResearch.Certified.MixedResidue.AAFour.fourClockGZChecked' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ fourClockGZChecked._native.native_decide.ax_1_1]
+
+'RKResearch.Certified.Graded.SDIRKSeven.Border.no_actual_four_live_GZ_of_replay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+'RKResearch.Certified.Graded.SDIRKSeven.Border.no_actual_four_live_GZ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ _private.SDIRKSevenFourClockGZLeaf.0.RKResearch.Certified.MixedResidue.AAFour.fourClockGZChecked._native.native_decide.ax_1_1]

@@ -1,0 +1,31 @@
+'RKResearch.Certified.Graded.SDIRKSeven.Border.actual_singular_adjoint_head_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+'RKResearch.Certified.Graded.SDIRKSeven.Border.actual_singular_advance_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+'RKResearch.Certified.Graded.SDIRKSeven.Border.actual_singular_front_advance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+'RKResearch.Certified.Graded.SDIRKSeven.Border.actual_suffix_singular_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+'RKResearch.Certified.Graded.SDIRKSeven.Border.actual_weighted_singular_advance_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+'RKResearch.Certified.Graded.SDIRKSeven.FractionFreeSquare.clockDen_mul_adjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+'RKResearch.Certified.Graded.SDIRKSeven.FractionFreeSquare.clockDen_mul_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+'RKResearch.Certified.Graded.SDIRKSeven.FractionFreeSquare.squareGate_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

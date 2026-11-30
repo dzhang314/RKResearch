@@ -1,0 +1,44 @@
+'RKResearch.Certified.Graded.SDIRKSeven.Border.actual_fixed_stride_cardinal_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+'RKResearch.Certified.Graded.SDIRKSeven.Border.actual_fixed_stride_clock_bank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+'RKResearch.Certified.Graded.SDIRKSeven.Border.actual_singular_rear_nonexceptional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ _private.SDIRKSevenSimpleGhostLeaf.0.RKResearch.Certified.MixedResidue.AAFour.simpleGhostAG._native.native_decide.ax_1_1,
+ _private.SDIRKSevenSimpleGhostLeaf.0.RKResearch.Certified.MixedResidue.AAFour.simpleGhostAZ._native.native_decide.ax_1_1,
+ _private.SDIRKSevenSimpleGhostLeaf.0.RKResearch.Certified.MixedResidue.AAFour.simpleGhostZG._native.native_decide.ax_1_1,
+ _private.SDIRKSevenSingularFixedLeaf.0.RKResearch.Certified.MixedResidue.AAFour.fixedSingularCheckedA1._native.native_decide.ax_1_1,
+ _private.SDIRKSevenSingularFixedLeaf.0.RKResearch.Certified.MixedResidue.AAFour.fixedSingularCheckedA2._native.native_decide.ax_1_1,
+ _private.SDIRKSevenSingularFixedLeaf.0.RKResearch.Certified.MixedResidue.AAFour.fixedSingularCheckedZ1._native.native_decide.ax_1_1,
+ _private.SDIRKSevenSingularFixedLeaf.0.RKResearch.Certified.MixedResidue.AAFour.fixedSingularCheckedZ2._native.native_decide.ax_1_1]
+
+'RKResearch.Certified.Graded.SDIRKSeven.Border.actual_singular_rear_nonexceptional_of_replays' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+'RKResearch.Certified.Graded.SDIRKSeven.Border.no_actual_singular_rear_fixed_stride' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ _private.SDIRKSevenSingularFixedLeaf.0.RKResearch.Certified.MixedResidue.AAFour.fixedSingularCheckedA1._native.native_decide.ax_1_1,
+ _private.SDIRKSevenSingularFixedLeaf.0.RKResearch.Certified.MixedResidue.AAFour.fixedSingularCheckedA2._native.native_decide.ax_1_1,
+ _private.SDIRKSevenSingularFixedLeaf.0.RKResearch.Certified.MixedResidue.AAFour.fixedSingularCheckedZ1._native.native_decide.ax_1_1,
+ _private.SDIRKSevenSingularFixedLeaf.0.RKResearch.Certified.MixedResidue.AAFour.fixedSingularCheckedZ2._native.native_decide.ax_1_1]
+
+'RKResearch.Certified.Graded.SDIRKSeven.Border.no_actual_singular_rear_fixed_stride_of_replays' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+'RKResearch.Certified.MixedResidue.AAFour.fixedMeanSix_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'RKResearch.Certified.MixedResidue.AAFour.fixedNodalCoeffs_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+'RKResearch.Certified.MixedResidue.AAFour.no_fixed_singular_contact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

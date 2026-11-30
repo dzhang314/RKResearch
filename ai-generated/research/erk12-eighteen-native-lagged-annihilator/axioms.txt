@@ -1,0 +1,9 @@
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.finrank_sup_map_lagged' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_great_six_reflected_annihilator_escape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_great_six_annihilator_escape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

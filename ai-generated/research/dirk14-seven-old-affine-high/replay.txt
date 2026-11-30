@@ -1,0 +1,7 @@
+14 distinct live numerical sites, min gap .026 and pooled |b|>1e-6
+72 literal low reads, exact affine cofactor and degree-13 scalar quadrature
+four free physical sites and their live two-mode restore pivots: [-0.477420829724 +/- 4.96e-13] [0.149866012469 +/- 4.58e-13] [0.763642774542 +/- 1.82e-13] [0.925332522533 +/- 2.41e-14]
+strict actual scalar and two high marked debts at first legal ninth: [1.00659928295 +/- 3.12e-12] [0.216818615105 +/- 1.43e-13] [0.269400137501 +/- 1.89e-13]
+affine slope mu and nonzero derivative with old scale: [-1.250319945 +/- 9.29e-11] [1.931872198 +/- 2.28e-10]
+two high marked derivative determinant wrt true (s,eta): [28.4814990665 +/- 2.74e-11]
+first high mark derivative w.r.t. affine slope at fixed eta: [3.36974022766 +/- 3.50e-12]

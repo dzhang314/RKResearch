@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "baseline": "ae297e2ce0bd0ae4d921b0f18cd9c417d308267d",
+  "relativeTo": "ai-generated/research",
+  "lean": {
+    "release": "4.36.0",
+    "commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+  },
+  "projectImportsAlreadyInBaseline": {
+    "ERK12AffineCardinalUnit": {
+      "source": "ai-generated/research/erk12-native-affine-cardinal-determinant/ERK12AffineCardinalUnit.lean",
+      "sha256": "d7dcaaabfa62725c7b6fcaab91831288f5b257710f77f3fbaac10f9bea08ed8b"
+    },
+    "ERK12NativeCardinalPrimitive": {
+      "source": "ai-generated/research/erk12-native-cardinal-primitive/ERK12NativeCardinalPrimitive.lean",
+      "sha256": "fc12d101516f104e4045db45499988bd0c77c1f30d1b4f1102325164485793ac"
+    },
+    "ERK12WidthEighteenQZeroOneStep": {
+      "source": "ai-generated/research/erk12-eighteen-native-next-cardinal-payment/ERK12WidthEighteenQZeroOneStep.lean",
+      "sha256": "93839820222879a5f10ebac9caef91e833fc9c357f3ed9698f7ab332e6ed9ac0"
+    },
+    "ERK12WidthEighteenQZeroRealModels": {
+      "source": "ai-generated/research/erk12-eighteen-native-qzero-five-constants/ERK12WidthEighteenQZeroRealModels.lean",
+      "sha256": "964b8a575d002aa06f88794be0439979c8f3fa9b660625ab87bc112380edf92d"
+    },
+    "ERK12WidthEighteenZeroHeadForeignBudget": {
+      "source": "ai-generated/research/erk12-eighteen-native-zero-head-foreign-budget/ERK12WidthEighteenZeroHeadForeignBudget.lean",
+      "sha256": "2f8978f95c3fee0b71e16f0f8c70ee3db2de13e1cf0f4e03655c200955944f7f"
+    },
+    "ERKNativeBlockMatchClockStep": {
+      "source": "ai-generated/research/erk-native-block-match-clock-step/ERKNativeBlockMatchClockStep.lean",
+      "sha256": "a9ccf452f1bf21bcf79a881614bc20d50443eb0eaa13efd948b0085d4cc2004d"
+    },
+    "ERKNativeBlockMatchPenultimate": {
+      "source": "ai-generated/research/erk-native-block-match-penultimate/ERKNativeBlockMatchPenultimate.lean",
+      "sha256": "f346bc92bd50f7b6aa2f2fc7148849843c0ffe405f5f6f9f959e7238170bca94"
+    }
+  },
+  "directExternalImportsOfDelta": [
+    "Mathlib.Algebra.Polynomial.Degree.SmallDegree",
+    "Mathlib.LinearAlgebra.Lagrange",
+    "Mathlib.LinearAlgebra.Matrix.NonsingularInverse",
+    "Mathlib.Tactic.FieldSimp",
+    "Mathlib.Tactic.FinCases",
+    "Mathlib.Tactic.LinearCombination",
+    "Mathlib.Tactic.Ring"
+  ],
+  "orderedSources": [
+    {
+      "module": "ERK12AffineCardinalLinear",
+      "source": "erk12-native-affine-cardinal-four-reads/ERK12AffineCardinalLinear.lean",
+      "sha256": "da4aa7b1ecfee4c128f5b08fa691d3624e8873ec96b80cf363bf646888529197",
+      "imports": [
+        "ERK12AffineCardinalUnit",
+        "Mathlib.LinearAlgebra.Lagrange",
+        "Mathlib.LinearAlgebra.Matrix.NonsingularInverse",
+        "Mathlib.Tactic.LinearCombination",
+        "Mathlib.Tactic.FinCases"
+      ]
+    },
+    {
+      "module": "ERK12AffineCardinalUnscaled",
+      "source": "erk12-native-affine-cardinal-unscaled/ERK12AffineCardinalUnscaled.lean",
+      "sha256": "8ed7d808b92cec3201d301c763415464cc2519c071195bd4393e3c40b849ab0d",
+      "imports": [
+        "ERK12AffineCardinalLinear",
+        "ERK12NativeCardinalPrimitive",
+        "Mathlib.Algebra.Polynomial.Degree.SmallDegree",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.LinearCombination",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenQZeroAffineContact",
+      "source": "erk12-eighteen-native-qzero-rank-one-exit/ERK12WidthEighteenQZeroAffineContact.lean",
+      "sha256": "2a947ffe767277bf01165685800a81a1c8d7bacdd9b69b278cb18ef25b0922ea",
+      "imports": [
+        "ERK12WidthEighteenQZeroOneStep",
+        "ERK12AffineCardinalUnscaled",
+        "ERKNativeBlockMatchPenultimate",
+        "Mathlib.Tactic.LinearCombination"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenQZeroRankOneReal",
+      "source": "erk12-eighteen-native-qzero-rank-one-exit/ERK12WidthEighteenQZeroRankOneReal.lean",
+      "sha256": "3e827789c2ea4370420d4ec5bf3c7c13d89339a8ea515a1326d40eca359ac858",
+      "imports": [
+        "ERK12WidthEighteenQZeroRealModels",
+        "ERK12WidthEighteenQZeroAffineContact"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenQZeroRawOpening",
+      "source": "erk12-eighteen-native-qzero-actual-foreign-budget/ERK12WidthEighteenQZeroRawOpening.lean",
+      "sha256": "a1f86f645eb5d22d4b7d4c54e36bedbf4761a7c5ee064537c5f06d3f3b2e83d6",
+      "imports": [
+        "ERK12WidthEighteenQZeroOneStep",
+        "ERKNativeBlockMatchClockStep"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenQZeroForeignCapActual",
+      "source": "erk12-eighteen-native-qzero-actual-foreign-budget/ERK12WidthEighteenQZeroForeignCapActual.lean",
+      "sha256": "b8598e155463369de33c85b32582ee9a1229d540dd9513d0b4aaa6b284e0fb95",
+      "imports": [
+        "ERK12WidthEighteenQZeroRawOpening",
+        "ERK12WidthEighteenZeroHeadForeignBudget",
+        "Mathlib.Tactic.LinearCombination"
+      ]
+    }
+  ]
+}

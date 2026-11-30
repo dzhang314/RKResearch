@@ -1,0 +1,90 @@
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+literal one-end late eighth copy: full and genuine paid resultant degrees star 2 last 10 8
+complete sole matched terminal and late copied silent eighth star 2 last 65521 181 34073 true parent and full joint fifth fields 8 8
+literal one-end late eighth copy: full and genuine paid resultant degrees star 2 ninth 10 8
+complete sole matched terminal and late copied silent eighth star 2 ninth 65521 181 34073 true parent and full joint fifth fields 8 8
+literal one-end late eighth copy: full and genuine paid resultant degrees star 3 last 10 8
+complete sole matched terminal and late copied silent eighth star 3 last 65521 181 34073 true parent and full joint fifth fields 8 8
+literal one-end late eighth copy: full and genuine paid resultant degrees star 3 ninth 10 8
+complete sole matched terminal and late copied silent eighth star 3 ninth 65521 181 34073 true parent and full joint fifth fields 8 8
+literal one-end late eighth copy: full and genuine paid resultant degrees star 4 last 32 30
+complete sole matched terminal and late copied silent eighth star 4 last 65521 181 34073 true parent and full joint fifth fields 30 30
+literal one-end late eighth copy: full and genuine paid resultant degrees star 4 ninth 32 30
+complete sole matched terminal and late copied silent eighth star 4 ninth 65521 181 34073 true parent and full joint fifth fields 30 30
+literal one-end late eighth copy: full and genuine paid resultant degrees star 5 last 32 30
+complete sole matched terminal and late copied silent eighth star 5 last 65521 181 34073 true parent and full joint fifth fields 30 30
+literal one-end late eighth copy: full and genuine paid resultant degrees star 5 ninth 32 30
+complete sole matched terminal and late copied silent eighth star 5 ninth 65521 181 34073 true parent and full joint fifth fields 30 30
+late ordinary copy, entire raw paid projection and actual remaining three-singleton moment rank from trial taps and quadrature 65521 181 34073 star
+complete sole matched terminal and late copied silent eighth star 2 last 65521 65340 34073 true parent and full joint fifth fields 8 8
+complete sole matched terminal and late copied silent eighth star 2 ninth 65521 65340 34073 true parent and full joint fifth fields 8 8
+complete sole matched terminal and late copied silent eighth star 3 last 65521 65340 34073 true parent and full joint fifth fields 8 8
+complete sole matched terminal and late copied silent eighth star 3 ninth 65521 65340 34073 true parent and full joint fifth fields 8 8
+complete sole matched terminal and late copied silent eighth star 4 last 65521 65340 34073 true parent and full joint fifth fields 30 30
+complete sole matched terminal and late copied silent eighth star 4 ninth 65521 65340 34073 true parent and full joint fifth fields 30 30
+complete sole matched terminal and late copied silent eighth star 5 last 65521 65340 34073 true parent and full joint fifth fields 30 30
+complete sole matched terminal and late copied silent eighth star 5 ninth 65521 65340 34073 true parent and full joint fifth fields 30 30
+late ordinary copy, entire raw paid projection and actual remaining three-singleton moment rank from trial taps and quadrature 65521 65340 34073 star
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+literal one-end late eighth copy: full and genuine paid resultant degrees arithmetic 2 last 10 8
+complete sole matched terminal and late copied silent eighth arithmetic 2 last 65521 181 34073 true parent and full joint fifth fields 8 8
+literal one-end late eighth copy: full and genuine paid resultant degrees arithmetic 2 ninth 10 8
+complete sole matched terminal and late copied silent eighth arithmetic 2 ninth 65521 181 34073 true parent and full joint fifth fields 8 8
+literal one-end late eighth copy: full and genuine paid resultant degrees arithmetic 3 last 10 8
+complete sole matched terminal and late copied silent eighth arithmetic 3 last 65521 181 34073 true parent and full joint fifth fields 8 8
+literal one-end late eighth copy: full and genuine paid resultant degrees arithmetic 3 ninth 10 8
+complete sole matched terminal and late copied silent eighth arithmetic 3 ninth 65521 181 34073 true parent and full joint fifth fields 8 8
+literal one-end late eighth copy: full and genuine paid resultant degrees arithmetic 4 last 34 32
+complete sole matched terminal and late copied silent eighth arithmetic 4 last 65521 181 34073 true parent and full joint fifth fields 32 32
+literal one-end late eighth copy: full and genuine paid resultant degrees arithmetic 4 ninth 34 32
+complete sole matched terminal and late copied silent eighth arithmetic 4 ninth 65521 181 34073 true parent and full joint fifth fields 32 32
+literal one-end late eighth copy: full and genuine paid resultant degrees arithmetic 5 last 34 32
+complete sole matched terminal and late copied silent eighth arithmetic 5 last 65521 181 34073 true parent and full joint fifth fields 32 32
+literal one-end late eighth copy: full and genuine paid resultant degrees arithmetic 5 ninth 34 32
+complete sole matched terminal and late copied silent eighth arithmetic 5 ninth 65521 181 34073 true parent and full joint fifth fields 32 32
+late ordinary copy, entire raw paid projection and actual remaining three-singleton moment rank from trial taps and quadrature 65521 181 34073 arithmetic
+complete sole matched terminal and late copied silent eighth arithmetic 2 last 65521 65340 34073 true parent and full joint fifth fields 8 8
+complete sole matched terminal and late copied silent eighth arithmetic 2 ninth 65521 65340 34073 true parent and full joint fifth fields 8 8
+complete sole matched terminal and late copied silent eighth arithmetic 3 last 65521 65340 34073 true parent and full joint fifth fields 8 8
+complete sole matched terminal and late copied silent eighth arithmetic 3 ninth 65521 65340 34073 true parent and full joint fifth fields 8 8
+complete sole matched terminal and late copied silent eighth arithmetic 4 last 65521 65340 34073 true parent and full joint fifth fields 32 32
+complete sole matched terminal and late copied silent eighth arithmetic 4 ninth 65521 65340 34073 true parent and full joint fifth fields 32 32
+complete sole matched terminal and late copied silent eighth arithmetic 5 last 65521 65340 34073 true parent and full joint fifth fields 32 32
+complete sole matched terminal and late copied silent eighth arithmetic 5 ninth 65521 65340 34073 true parent and full joint fifth fields 32 32
+late ordinary copy, entire raw paid projection and actual remaining three-singleton moment rank from trial taps and quadrature 65521 65340 34073 arithmetic
+complete sole matched terminal and late copied silent eighth star 2 last 65519 4860 16708 true parent and full joint fifth fields 8 8
+complete sole matched terminal and late copied silent eighth star 2 ninth 65519 4860 16708 true parent and full joint fifth fields 8 8
+complete sole matched terminal and late copied silent eighth star 3 last 65519 4860 16708 true parent and full joint fifth fields 8 8
+complete sole matched terminal and late copied silent eighth star 3 ninth 65519 4860 16708 true parent and full joint fifth fields 8 8
+complete sole matched terminal and late copied silent eighth star 4 last 65519 4860 16708 true parent and full joint fifth fields 30 30
+complete sole matched terminal and late copied silent eighth star 4 ninth 65519 4860 16708 true parent and full joint fifth fields 30 30
+complete sole matched terminal and late copied silent eighth star 5 last 65519 4860 16708 true parent and full joint fifth fields 30 30
+complete sole matched terminal and late copied silent eighth star 5 ninth 65519 4860 16708 true parent and full joint fifth fields 30 30
+late ordinary copy, entire raw paid projection and actual remaining three-singleton moment rank from trial taps and quadrature 65519 4860 16708 star
+complete sole matched terminal and late copied silent eighth star 2 last 65519 60659 16708 true parent and full joint fifth fields 8 8
+complete sole matched terminal and late copied silent eighth star 2 ninth 65519 60659 16708 true parent and full joint fifth fields 8 8
+complete sole matched terminal and late copied silent eighth star 3 last 65519 60659 16708 true parent and full joint fifth fields 8 8
+complete sole matched terminal and late copied silent eighth star 3 ninth 65519 60659 16708 true parent and full joint fifth fields 8 8
+complete sole matched terminal and late copied silent eighth star 4 last 65519 60659 16708 true parent and full joint fifth fields 30 30
+complete sole matched terminal and late copied silent eighth star 4 ninth 65519 60659 16708 true parent and full joint fifth fields 30 30
+complete sole matched terminal and late copied silent eighth star 5 last 65519 60659 16708 true parent and full joint fifth fields 30 30
+complete sole matched terminal and late copied silent eighth star 5 ninth 65519 60659 16708 true parent and full joint fifth fields 30 30
+late ordinary copy, entire raw paid projection and actual remaining three-singleton moment rank from trial taps and quadrature 65519 60659 16708 star
+complete sole matched terminal and late copied silent eighth arithmetic 2 last 65519 4860 16708 true parent and full joint fifth fields 8 8
+complete sole matched terminal and late copied silent eighth arithmetic 2 ninth 65519 4860 16708 true parent and full joint fifth fields 8 8
+complete sole matched terminal and late copied silent eighth arithmetic 3 last 65519 4860 16708 true parent and full joint fifth fields 8 8
+complete sole matched terminal and late copied silent eighth arithmetic 3 ninth 65519 4860 16708 true parent and full joint fifth fields 8 8
+complete sole matched terminal and late copied silent eighth arithmetic 4 last 65519 4860 16708 true parent and full joint fifth fields 32 32
+complete sole matched terminal and late copied silent eighth arithmetic 4 ninth 65519 4860 16708 true parent and full joint fifth fields 32 32
+complete sole matched terminal and late copied silent eighth arithmetic 5 last 65519 4860 16708 true parent and full joint fifth fields 32 32
+complete sole matched terminal and late copied silent eighth arithmetic 5 ninth 65519 4860 16708 true parent and full joint fifth fields 32 32
+late ordinary copy, entire raw paid projection and actual remaining three-singleton moment rank from trial taps and quadrature 65519 4860 16708 arithmetic
+complete sole matched terminal and late copied silent eighth arithmetic 2 last 65519 60659 16708 true parent and full joint fifth fields 8 8
+complete sole matched terminal and late copied silent eighth arithmetic 2 ninth 65519 60659 16708 true parent and full joint fifth fields 8 8
+complete sole matched terminal and late copied silent eighth arithmetic 3 last 65519 60659 16708 true parent and full joint fifth fields 8 8
+complete sole matched terminal and late copied silent eighth arithmetic 3 ninth 65519 60659 16708 true parent and full joint fifth fields 8 8
+complete sole matched terminal and late copied silent eighth arithmetic 4 last 65519 60659 16708 true parent and full joint fifth fields 32 32
+complete sole matched terminal and late copied silent eighth arithmetic 4 ninth 65519 60659 16708 true parent and full joint fifth fields 32 32
+complete sole matched terminal and late copied silent eighth arithmetic 5 last 65519 60659 16708 true parent and full joint fifth fields 32 32
+complete sole matched terminal and late copied silent eighth arithmetic 5 ninth 65519 60659 16708 true parent and full joint fifth fields 32 32
+late ordinary copy, entire raw paid projection and actual remaining three-singleton moment rank from trial taps and quadrature 65519 60659 16708 arithmetic

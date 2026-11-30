@@ -1,0 +1,82 @@
+star exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 0, 0), (0, 0, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 1, 1), (-1, -1, -1)]
+literal one-end late eighth copy: full and genuine paid resultant degrees star 2 last 10 8
+complete sole matched terminal and late copied silent eighth star 2 last 1031 279 316 true parent and full joint fifth fields 8 8
+literal one-end late eighth copy: full and genuine paid resultant degrees star 2 ninth 10 8
+complete sole matched terminal and late copied silent eighth star 2 ninth 1031 279 316 true parent and full joint fifth fields 8 8
+literal one-end late eighth copy: full and genuine paid resultant degrees star 3 last 10 8
+complete sole matched terminal and late copied silent eighth star 3 last 1031 279 316 true parent and full joint fifth fields 8 8
+literal one-end late eighth copy: full and genuine paid resultant degrees star 3 ninth 10 8
+complete sole matched terminal and late copied silent eighth star 3 ninth 1031 279 316 true parent and full joint fifth fields 8 8
+literal one-end late eighth copy: full and genuine paid resultant degrees star 4 last 32 30
+complete sole matched terminal and late copied silent eighth star 4 last 1031 279 316 true parent and full joint fifth fields 30 30
+literal one-end late eighth copy: full and genuine paid resultant degrees star 4 ninth 32 30
+complete sole matched terminal and late copied silent eighth star 4 ninth 1031 279 316 true parent and full joint fifth fields 30 30
+literal one-end late eighth copy: full and genuine paid resultant degrees star 5 last 32 30
+complete sole matched terminal and late copied silent eighth star 5 last 1031 279 316 true parent and full joint fifth fields 30 30
+literal one-end late eighth copy: full and genuine paid resultant degrees star 5 ninth 32 30
+complete sole matched terminal and late copied silent eighth star 5 ninth 1031 279 316 true parent and full joint fifth fields 30 30
+arithmetic exact fifth degrees (gamma,s,y) [(4, 2, 0), (0, 2, 0), (0, 2, 0), (4, 1, 1), (4, 1, 1), (4, 3, 1), (4, 3, 1), (4, 2, 2), (0, 3, 1), (0, 1, 1)]
+literal one-end late eighth copy: full and genuine paid resultant degrees arithmetic 2 last 10 8
+complete sole matched terminal and late copied silent eighth arithmetic 2 last 1031 279 316 true parent and full joint fifth fields 8 8
+literal one-end late eighth copy: full and genuine paid resultant degrees arithmetic 2 ninth 10 8
+complete sole matched terminal and late copied silent eighth arithmetic 2 ninth 1031 279 316 true parent and full joint fifth fields 8 8
+literal one-end late eighth copy: full and genuine paid resultant degrees arithmetic 3 last 10 8
+complete sole matched terminal and late copied silent eighth arithmetic 3 last 1031 279 316 true parent and full joint fifth fields 8 8
+literal one-end late eighth copy: full and genuine paid resultant degrees arithmetic 3 ninth 10 8
+complete sole matched terminal and late copied silent eighth arithmetic 3 ninth 1031 279 316 true parent and full joint fifth fields 8 8
+literal one-end late eighth copy: full and genuine paid resultant degrees arithmetic 4 last 34 32
+complete sole matched terminal and late copied silent eighth arithmetic 4 last 1031 279 316 true parent and full joint fifth fields 32 32
+literal one-end late eighth copy: full and genuine paid resultant degrees arithmetic 4 ninth 34 32
+complete sole matched terminal and late copied silent eighth arithmetic 4 ninth 1031 279 316 true parent and full joint fifth fields 32 32
+literal one-end late eighth copy: full and genuine paid resultant degrees arithmetic 5 last 34 32
+complete sole matched terminal and late copied silent eighth arithmetic 5 last 1031 279 316 true parent and full joint fifth fields 32 32
+literal one-end late eighth copy: full and genuine paid resultant degrees arithmetic 5 ninth 34 32
+complete sole matched terminal and late copied silent eighth arithmetic 5 ninth 1031 279 316 true parent and full joint fifth fields 32 32
+complete sole matched terminal and late copied silent eighth star 2 last 1129 203 238 true parent and full joint fifth fields 8 8
+complete sole matched terminal and late copied silent eighth star 2 ninth 1129 203 238 true parent and full joint fifth fields 8 8
+complete sole matched terminal and late copied silent eighth star 3 last 1129 203 238 true parent and full joint fifth fields 8 8
+complete sole matched terminal and late copied silent eighth star 3 ninth 1129 203 238 true parent and full joint fifth fields 8 8
+complete sole matched terminal and late copied silent eighth star 4 last 1129 203 238 true parent and full joint fifth fields 30 30
+complete sole matched terminal and late copied silent eighth star 4 ninth 1129 203 238 true parent and full joint fifth fields 30 30
+complete sole matched terminal and late copied silent eighth star 5 last 1129 203 238 true parent and full joint fifth fields 30 30
+complete sole matched terminal and late copied silent eighth star 5 ninth 1129 203 238 true parent and full joint fifth fields 30 30
+complete sole matched terminal and late copied silent eighth arithmetic 2 last 1129 203 238 true parent and full joint fifth fields 8 8
+complete sole matched terminal and late copied silent eighth arithmetic 2 ninth 1129 203 238 true parent and full joint fifth fields 8 8
+complete sole matched terminal and late copied silent eighth arithmetic 3 last 1129 203 238 true parent and full joint fifth fields 8 8
+complete sole matched terminal and late copied silent eighth arithmetic 3 ninth 1129 203 238 true parent and full joint fifth fields 8 8
+complete sole matched terminal and late copied silent eighth arithmetic 4 last 1129 203 238 true parent and full joint fifth fields 32 32
+complete sole matched terminal and late copied silent eighth arithmetic 4 ninth 1129 203 238 true parent and full joint fifth fields 32 32
+complete sole matched terminal and late copied silent eighth arithmetic 5 last 1129 203 238 true parent and full joint fifth fields 32 32
+complete sole matched terminal and late copied silent eighth arithmetic 5 ninth 1129 203 238 true parent and full joint fifth fields 32 32
+packed arithmeticLast2At1031 95b7d87ebde5144c289683643ba7b03e84ba27522a30ca76d818e1b6d95dc267
+packed arithmeticLast2At1129 6764c6e7b0fa9ace14d534edacbdc2860e36a8874d32fc93c7b4a0fa6ddff1c7
+packed arithmeticLast3At1031 453546e99278084a108689ec2a5a7959f768b1810aebfc1fb65320555626c7bb
+packed arithmeticLast3At1129 d8c7fe00024ce4f442f75e7e89aa914cb5c9f7831846180eb77a0c98578b2479
+packed arithmeticLast4At1031 0d604bdad4654cdfde8e5d1c93592cecf73d7f2f4d76a99b76de7810bb1eefc2
+packed arithmeticLast4At1129 a0ed1e25600141178239f6062e809a3eb9fd8eab81dda3732be69a7fb21ea5af
+packed arithmeticLast5At1031 70f2e5ef80ef802b69035bbcfa87c8ba997985e9997537eac3d544e8e05c7eb9
+packed arithmeticLast5At1129 7083d8b781f69f237e47de647c162281129cd1845766b2ebb3e272aefc0ce9f2
+packed arithmeticNinth2At1031 f028a3851672f41ea270a5c49e9c38ecf17c91e634437c23a81766dbc5278ee8
+packed arithmeticNinth2At1129 011c76ae62ccc0e8baecae6477807287f9bcfb46f2cf7eba5e273628d636a317
+packed arithmeticNinth3At1031 bc651943a77919ce31b0889d175d8f9ba8272fcb94410294ae8c27c0f23016b6
+packed arithmeticNinth3At1129 195090d486ee41bae7ae015b6765b03d6758041c021016ac1b5e03641f089b2d
+packed arithmeticNinth4At1031 b51c7985d5e45e7847c87d31bf19c75fcaccc905caec035252cd74d3a4d58194
+packed arithmeticNinth4At1129 7c8715a6fe4b3681d8cd18176e0764abfd640cf39b9688b12ce4536ac26aeba9
+packed arithmeticNinth5At1031 d2704b800258d6cf6b0c1f5f547953bac74504a8f0bec0a70572babd2a3060bc
+packed arithmeticNinth5At1129 e8d122bde5feec2d9df262d8b4fb2a1ce642fb3f933900caa4b893aef6efaaf8
+packed starLast2At1031 de22f5791d2cbd99dccd575ebb7f76fd849b0ecdfd60f263b7e2d1793fa1b793
+packed starLast2At1129 a1f74c246e367dcc0e1c5edb35cad9891f06067ffe82d1589b486862668414e8
+packed starLast3At1031 805f0c18a7a3ffb619df5f4bab8a78e8df77e24f3c319d55dff64bbbd464d7bc
+packed starLast3At1129 b1ad939c737e47cb874a271f03117bb395785234a38e470f60af5149e65cd0cd
+packed starLast4At1031 0917ccd3d891407d85a0474dd3133b432e31326baf443ba0fa83091faaf2e813
+packed starLast4At1129 0e490538a1bf29f4866c699a9f20bc32c5f8ed7c667591427b42713e31e3104c
+packed starLast5At1031 f7bd3c29de420b5e63b3b93dddc5e48e3ca778600fe2ca94729140e81442ae96
+packed starLast5At1129 7f0dec647327a30531ac39e2958c31fccee33574474311c6982a699493f2298f
+packed starNinth2At1031 de72bcfee742b04744bbcf66e19d7e95a2ae99205bc796ed14ab25138a91b066
+packed starNinth2At1129 bd3578a20e32532b84bfd69960ddf93cfc3dcaa31933537a75cc03651daa8ff5
+packed starNinth3At1031 6d9835950deca047422fc5f8bb2cd82465417409a69be67e56450dcb4b73157f
+packed starNinth3At1129 424609784be86cf2f0e672ef1a07810f0fdbb471ee18580c94aab01f0caf5e21
+packed starNinth4At1031 b19eb8473ddbe27b930ecd69fff4edbb4732b000cf1651371a2c319094531ca6
+packed starNinth4At1129 e9ba27b0296d186275587250adc1283cd4000c734ad7c7a2ba75a966d866b5ea
+packed starNinth5At1031 c3003dfeb1d2a220edbb394914aec5eb24bc64df687a48761ab71c04f66dcdc5
+packed starNinth5At1129 e7bf00b49d42c53312c8ae45a2e3c04a32dffeceabe107b3713fb9e6a1956281

@@ -1,0 +1,2 @@
+literal initial signed/ordinary scalar model, both distinct two-mark equations and 115 full-degree 3x9-by-diagonal integer resultants checked
+both complete degree 90 coefficients matched; original field gcd g^18, no physical norm or one-mark division

@@ -1,0 +1,5 @@
+original degrees L,K45,K56 (7, 3) (17, 9) (17, 9)
+primitive original resultants degree 90 f07c63974cdb9ff4716babf3877d7d94bf93110d1724aee52fbd630d38f13e0c 0bc5cd80e6a0fa2aaa83ca9c8db57e9c1cb71813575fd47b6b54746c745a8ce3
+complete original gcd g^18
+additional full-degree coprimality receipt at 103
+lossless base-10^7 receipt transport and coefficientwise no-carry bound checked

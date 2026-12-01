@@ -1,0 +1,3 @@
+Exact five-site fixture: old rank five, two-dimensional moment kernel, and full affine primitive trace family.
+Exact four double-root constraints kill every degree-at-most-seven primitive.
+Two-copy Wronskian identity agrees with the general causal obstruction.

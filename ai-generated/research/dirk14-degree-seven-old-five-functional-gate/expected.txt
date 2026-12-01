@@ -1,0 +1,2 @@
+Exact degree-six density form, with degree-seven terms cancelled and the first three densities independent.
+The true D6 degree-14 slack and the top-correction slack cancel exactly against the actual rank-one unary remainder.

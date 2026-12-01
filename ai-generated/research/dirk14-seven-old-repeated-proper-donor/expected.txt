@@ -1,0 +1,10 @@
+Exact old decoder: through-five purity, three size-six restores, and actual Z7 coefficient rank 7 from 85 inputs.
+Non-reflected exact degree-13 scalar hull; repeated label -1/2 and first six-tail co-site 1237838263290730/2536886881044829
+The actual later repeat's seven-output weighted q0 read is nonzero; outward stage construction remains separate.
+Four exact isolated proper simple roots and every actual scalar, old/helper and weight guard checked.
+Actual augmented linear-cofactor plus repeat-split padded rank 3/3; leading minor 16146 modulo 65521.
+A true unary size-eight residual direction separates the repeated proper old-input profiles.
+Two independent actual g profile reads, with their padded changes tied by the one repeated scalar label; beta = 0
+Literal original tableau: 20 row sums, seven lifted defects, actual local pair, and zero helper rows checked.
+Literal original check: 1205 through ten and all retained 336 enclose their exact identities.
+Strict size-eleven failure: two leaves and the size-eight bush; separated failures 575

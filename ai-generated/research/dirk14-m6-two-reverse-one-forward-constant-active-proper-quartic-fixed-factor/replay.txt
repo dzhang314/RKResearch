@@ -1,0 +1,7 @@
+dirk14-m6-two-reverse-one-forward-constant-active-proper-quartic-sixth-clean 7
+dirk14-m6-two-reverse-one-forward-constant-active-proper-quartic-fifth-clean 7
+dirk14-m6-two-reverse-one-forward-constant-active-proper-multiclean-quartic-maximal 6
+dirk14-m6-two-reverse-one-forward-constant-regular-complete 6
+Verified 4 direct mathematical endpoint manifests and all entries.
+202751 all 30 ordered grids; factor-field counts [76, 76, 92, 138] : linear and quadratic fixed-factor cases, gcd and independent dimension-four norms agree
+202987 all 30 ordered grids; factor-field counts [76, 76, 94, 114] : linear and quadratic fixed-factor cases, gcd and independent dimension-four norms agree

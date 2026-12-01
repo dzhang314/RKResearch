@@ -1,0 +1,4 @@
+dirk14-m6-two-two-live-bw-gram-formal-clean-profile 6
+Verified 1 direct mathematical endpoint manifests and all entries.
+All degree-guarded numerator cases 45
+Signed formal/head orthogonal mass identity 48

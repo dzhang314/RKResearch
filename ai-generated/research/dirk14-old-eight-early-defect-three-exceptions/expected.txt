@@ -1,0 +1,3 @@
+Safe size-eight old rank five at both quadratic exceptions; exact reduced minor and denominator guards.
+At r=-5/3 exact extra old evaluation, zero true cubic height and safe rank-three minor.
+Degree-thirteen Jacobi pair determinants have exact monic gcd a; both chronological-overlap degree bounds.

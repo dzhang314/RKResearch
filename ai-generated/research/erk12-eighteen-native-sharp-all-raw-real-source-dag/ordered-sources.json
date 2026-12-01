@@ -1,0 +1,164 @@
+{
+  "version": 1,
+  "baseline": "5c5ce08163a68385aebb995350b59444fb3bf76c",
+  "relativeTo": "ai-generated/research",
+  "lean": {
+    "release": "4.36.0",
+    "commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+  },
+  "projectImportsAlreadyInBaseline": {
+    "ERK12NativeCommonConsecutivePaidOpeningsExit": {
+      "source": "ai-generated/research/erk12-native-common-consecutive-paid-openings-exit/ERK12NativeCommonConsecutivePaidOpeningsExit.lean",
+      "sha256": "6ee4389ee339fd297f6c95fce0315b8e066df5fded001b2b1073a94c3aac9415"
+    },
+    "ERK12NativeOneFreeConstantShiftExit": {
+      "source": "ai-generated/research/erk12-native-one-free-constant-shift-exit/ERK12NativeOneFreeConstantShiftExit.lean",
+      "sha256": "184fc0a68c6f011f7529c5a67166870904fd97162d3154f616933797ada908e6"
+    },
+    "ERK12NativeOneFreeLinearShiftExit": {
+      "source": "ai-generated/research/erk12-native-one-free-linear-shift-exit/ERK12NativeOneFreeLinearShiftExit.lean",
+      "sha256": "133f68f847136accf81ff0fde28deb94a5c7235806834c0949b51c16a1683196"
+    },
+    "ERK12NativeTwoFreePayoutOneParameter": {
+      "source": "ai-generated/research/erk12-native-two-free-payout-one-parameter/ERK12NativeTwoFreePayoutOneParameter.lean",
+      "sha256": "46d96c9f1929fcb3b041595a41cc3464c66fa7a59b03f94e9e3c58e490e7c7a2"
+    },
+    "ERK12WidthEighteenCommonNonzeroQReal": {
+      "source": "ai-generated/research/erk12-eighteen-native-common-nonzero-q-real/ERK12WidthEighteenCommonNonzeroQReal.lean",
+      "sha256": "ee08170c47fffe516a0724b6562a5ee783bacb0618bfe6abaa973f46cb627aee"
+    },
+    "ERK12WidthEighteenQZeroBeforeFifthPayment": {
+      "source": "ai-generated/research/erk12-eighteen-native-qzero-before-fifth-payment/ERK12WidthEighteenQZeroBeforeFifthPayment.lean",
+      "sha256": "8c07f3df4b27601fd600356d0e17a23c1d36c41636c26e4ff5416823fbfb053a"
+    },
+    "ERK12WidthEighteenQZeroFourthOpening": {
+      "source": "ai-generated/research/erk12-eighteen-native-qzero-fourth-opening/ERK12WidthEighteenQZeroFourthOpening.lean",
+      "sha256": "92f60a16bf130b2175f8bed1c5df8eb035ba9efad4bd0b26b0f09163ef188a34"
+    },
+    "ERK12WidthEighteenQZeroPentaReal": {
+      "source": "ai-generated/research/erk12-eighteen-native-qzero-rank-five-exit/ERK12WidthEighteenQZeroPentaReal.lean",
+      "sha256": "43e5e06831b6db310f4b8ac765f1c6404a6753161ca56dd7f123a56c28521ef5"
+    },
+    "ERK12WidthEighteenQZeroRankFourReal": {
+      "source": "ai-generated/research/erk12-eighteen-native-qzero-rank-four-exit/ERK12WidthEighteenQZeroRankFourReal.lean",
+      "sha256": "75c4fe2e3dd2ab730ba6ccea6aec0ebfe96a04c4c9d4819748db34b410c9f46f"
+    },
+    "ERK12WidthEighteenQZeroRankOneReal": {
+      "source": "ai-generated/research/erk12-eighteen-native-qzero-rank-one-exit/ERK12WidthEighteenQZeroRankOneReal.lean",
+      "sha256": "3e827789c2ea4370420d4ec5bf3c7c13d89339a8ea515a1326d40eca359ac858"
+    },
+    "ERK12WidthEighteenQZeroRankThreeReal": {
+      "source": "ai-generated/research/erk12-eighteen-native-qzero-rank-three-exit/ERK12WidthEighteenQZeroRankThreeReal.lean",
+      "sha256": "1687a1c1aa5a4edcc6173a067afe6ccf9ca028a98301e975bec1446ab353ad53"
+    },
+    "ERK12WidthEighteenQZeroRankTwoNoEarlyMark": {
+      "source": "ai-generated/research/erk12-eighteen-native-qzero-rank-two-no-early-mark/ERK12WidthEighteenQZeroRankTwoNoEarlyMark.lean",
+      "sha256": "cfb119560309ec3ef0a2cc34dba1532bd495b6572b6ce6670f06f9a1c17c6829"
+    },
+    "ERK12WidthEighteenQZeroRealModels": {
+      "source": "ai-generated/research/erk12-eighteen-native-qzero-five-constants/ERK12WidthEighteenQZeroRealModels.lean",
+      "sha256": "964b8a575d002aa06f88794be0439979c8f3fa9b660625ab87bc112380edf92d"
+    },
+    "ERKNativeFiniteClockFactors": {
+      "source": "ai-generated/research/erk12-native-finite-clock-factors/ERKNativeFiniteClockFactors.lean",
+      "sha256": "79759ea2c159bc85b8938cd1429aebd147039b7b5befcf1fc2b38508f1b3a206"
+    }
+  },
+  "directExternalImportsOfDelta": [
+    "Mathlib.Tactic.LinearCombination",
+    "Mathlib.Tactic.NormNum",
+    "Mathlib.Tactic.Ring"
+  ],
+  "orderedSources": [
+    {
+      "module": "ERK12WidthEighteenQZeroRankTwoEarlyMarkCap",
+      "source": "erk12-eighteen-native-qzero-rank-two-early-mark-cap/ERK12WidthEighteenQZeroRankTwoEarlyMarkCap.lean",
+      "sha256": "944245b02a5ddaf3475dddbf21caf2a81307525a07f9bd1a90c0aa6eb708da85",
+      "imports": [
+        "ERK12WidthEighteenQZeroBeforeFifthPayment",
+        "ERK12WidthEighteenQZeroFourthOpening"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenQZeroBeforeFifthFactoredPayment",
+      "source": "erk12-eighteen-native-qzero-before-fifth-factored-payment/ERK12WidthEighteenQZeroBeforeFifthFactoredPayment.lean",
+      "sha256": "690320e369c88d790d022151ba6abc164ffc927dcbeb27a7f570169b8edfc6a8",
+      "imports": [
+        "ERK12WidthEighteenQZeroBeforeFifthPayment",
+        "ERKNativeFiniteClockFactors",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenQZeroRankTwoOneBeforeFourth",
+      "source": "erk12-eighteen-native-qzero-rank-two-early-exits/ERK12WidthEighteenQZeroRankTwoOneBeforeFourth.lean",
+      "sha256": "bf01f28e4cc758da7bdde2dfefc6ca9ed736395b2b1539f294c6861692e2ace4",
+      "imports": [
+        "ERK12WidthEighteenQZeroBeforeFifthFactoredPayment",
+        "ERK12WidthEighteenQZeroFourthOpening",
+        "ERK12NativeCommonConsecutivePaidOpeningsExit",
+        "Mathlib.Tactic.NormNum"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenQZeroRankTwoTwoBeforeFourth",
+      "source": "erk12-eighteen-native-qzero-rank-two-early-exits/ERK12WidthEighteenQZeroRankTwoTwoBeforeFourth.lean",
+      "sha256": "bc4b5fe529f0b145fe640cef15e70757f046394056a89464fef2a17b9ccc136a",
+      "imports": [
+        "ERK12WidthEighteenQZeroBeforeFifthPayment",
+        "ERK12WidthEighteenQZeroFourthOpening",
+        "ERK12NativeTwoFreePayoutOneParameter",
+        "ERKNativeFiniteClockFactors",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenQZeroBetweenMark",
+      "source": "erk12-eighteen-native-qzero-between-mark/ERK12WidthEighteenQZeroBetweenMark.lean",
+      "sha256": "66079e23ac388a53caddcdcbdd354886aae3a65f914a081779af7efd4a9d126c",
+      "imports": [
+        "ERK12WidthEighteenQZeroFourthOpening"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenQZeroRankTwoLaterMarkFalse",
+      "source": "erk12-eighteen-native-qzero-rank-two-early-exits/ERK12WidthEighteenQZeroRankTwoLaterMarkFalse.lean",
+      "sha256": "0f32eb9d84f10809ae53725edad6666a89afb05d1e2563dd5b5e3f6284dfbee9",
+      "imports": [
+        "ERK12WidthEighteenQZeroBetweenMark",
+        "ERK12WidthEighteenQZeroBeforeFifthFactoredPayment",
+        "ERK12NativeOneFreeConstantShiftExit",
+        "ERK12NativeOneFreeLinearShiftExit",
+        "Mathlib.Tactic.LinearCombination",
+        "Mathlib.Tactic.NormNum"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenQZeroRankTwoReal",
+      "source": "erk12-eighteen-native-qzero-rank-two-real/ERK12WidthEighteenQZeroRankTwoReal.lean",
+      "sha256": "f1cb17720a0739406a6d2223f18c71e770701181915dbbbc8ac676f97636abf0",
+      "imports": [
+        "ERK12WidthEighteenQZeroRealModels",
+        "ERK12WidthEighteenQZeroRankTwoNoEarlyMark",
+        "ERK12WidthEighteenQZeroRankTwoEarlyMarkCap",
+        "ERK12WidthEighteenQZeroRankTwoOneBeforeFourth",
+        "ERK12WidthEighteenQZeroRankTwoTwoBeforeFourth",
+        "ERK12WidthEighteenQZeroRankTwoLaterMarkFalse"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenSharpAllRawReal",
+      "source": "erk12-eighteen-native-sharp-all-raw-real/ERK12WidthEighteenSharpAllRawReal.lean",
+      "sha256": "f087c6d2fb00b1252159999c6cc0e8c79471ecbc77611f668a96225945dba14f",
+      "imports": [
+        "ERK12WidthEighteenCommonNonzeroQReal",
+        "ERK12WidthEighteenQZeroRankOneReal",
+        "ERK12WidthEighteenQZeroRankTwoReal",
+        "ERK12WidthEighteenQZeroRankThreeReal",
+        "ERK12WidthEighteenQZeroRankFourReal",
+        "ERK12WidthEighteenQZeroPentaReal"
+      ]
+    }
+  ]
+}

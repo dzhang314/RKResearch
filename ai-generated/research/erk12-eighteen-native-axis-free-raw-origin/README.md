@@ -1,0 +1,9 @@
+# A living non-Legendre abscissa rules out an extra raw sextic origin direction
+
+Let an original strict eighteen-stage tableau satisfy the order-twelve equations over a characteristic-zero field. Denote the pure sextic space by F6, the numerical tree space by E6, and the kernel of the diagonal matrix of original output weights by G. If one actual nonzero-weight stage has zero coordinate evaluation on F6 and its abscissa is not a root of the fixed six-degree shifted Legendre polynomial, then G ∩ E6 = F6 ∩ G. In particular, when F6 is contained in G, any original nonzero-weight stage at a non-Legendre abscissa suffices; the abscissa zero or one is sufficient. Neither a minimum pure rank nor last-active, alignment, terminal-axis, signs, or assumed distinctness of stage abscissae is needed.
+
+The existing rank-debit theorem would supply an original vector v in G ∩ E6 with v(0)=1 and v−L6(c) in F6. This forces the original zero-index weight to be zero. At the nominated nonzero-weight stage, v vanishes, and the local hypothesis kills v−L6(c), forcing L6 to vanish there. This eliminates the rank debit, and the reverse subspace inclusion is automatic.
+
+At real coefficients the known exact six shifted-Legendre roots all lie strictly between zero and one. Thus a positive debit while F6 is raw is restricted to original nonzero-weight stages using only that fixed six-point grid, and is impossible in the aligned case since the actual last nonzero output weight then has abscissa one. These last two interpretations combine the present results with existing interfaces; no new standalone real or width exclusion is asserted here.
+
+Standalone Lean 4.36.0; bounded serial 30s, -j1 -M2200 and default logical limits. The five endpoints use propext, Classical.choice, and Quot.sound only. Supply the public dependency in CHAIN.tsv on LEAN_PATH and compile the module in ORDER.txt.

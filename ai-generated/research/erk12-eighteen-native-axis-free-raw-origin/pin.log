@@ -1,0 +1,20 @@
+ERK12WidthEighteenAxisFreeRawOrigin
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_raw_six_origin_debit_forces_zero_origin_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_raw_six_origin_debit_forces_living_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_raw_six_origin_free_at_living_nonroot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_entirely_raw_six_origin_free_at_living_nonroot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_entirely_raw_six_origin_free_at_living_endpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m8.986s
+user	0m2.203s
+sys	0m1.676s

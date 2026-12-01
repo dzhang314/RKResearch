@@ -1,0 +1,9 @@
+dirk14-m6-one-one-node-local-constant-cleanless-menu 6
+dirk14-m6-one-one-node-local-constant-two-shared-aar-weighted-sixth-diagonal 5
+dirk14-m6-one-one-node-local-constant-two-shared-aar-seven-weighted-rank-one 5
+dirk14-m6-one-one-node-local-constant-two-shared-aar-weighted-fourth 6
+Verified 4 direct mathematical endpoint manifests and all entries.
+integer two-row determinant = 10 R^2 (explicit coefficient convolution)
+1237 15 fixed AAR pairs: no quadratic square and no affine reciprocal on the actual a,b,z
+202751 15 fixed AAR pairs: no quadratic square and no affine reciprocal on the actual a,b,z
+202987 15 fixed AAR pairs: no quadratic square and no affine reciprocal on the actual a,b,z

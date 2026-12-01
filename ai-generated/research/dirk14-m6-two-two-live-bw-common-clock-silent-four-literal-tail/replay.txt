@@ -1,0 +1,5 @@
+dirk14-m6-two-two-live-bw-invariant-common-reverse-clock-d-support 6
+dirk14-m6-two-two-live-bw-common-clock-silent-four-first-five 6
+dirk14-width-nineteen-full-eleven-dispatch 8
+Verified 3 direct mathematical endpoint manifests and all entries.
+Actual raw17 reflected calibration and raw16 ghost controls 480 960

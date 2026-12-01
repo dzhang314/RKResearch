@@ -1,0 +1,3 @@
+physical shared-head and first-off equations: exact, nonzero head tap
+proper overlap forces polynomial gamma6 and non-tilted old Jacobi contact
+sixth correction pad fixes degree-fourteen scalar excess 1/154594440

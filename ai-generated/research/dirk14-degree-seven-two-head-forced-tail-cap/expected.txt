@@ -1,0 +1,3 @@
+Each of two actual seven-row heads forces exactly two distinct real proper tail labels and fourteen live scalar weights.
+Both orientations fail the original eighth three-mark augmented determinant on each head, with strict outward signs.
+Independently the actual forced signed scalar pairing H with the first old size-seven residual exceeds .001 in normalized height.

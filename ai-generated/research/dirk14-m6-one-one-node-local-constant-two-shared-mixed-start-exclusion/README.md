@@ -1,0 +1,25 @@
+# Original real DIRK14 M6 (1,1), two shared roots: no ARA or RAA start
+
+**Exact scoped theorem.** In the original real ordinary lower triangular width-19 order-14 tableau, full E11 and M6 double gain, take the node-local constant-forward (1,1) [cleanless two-shared chart](../dirk14-m6-one-one-node-local-constant-cleanless-menu/README.md). Neither actual retained orientation can begin ARA or RAA. Together with the [separate AAR exclusion](../dirk14-m6-one-one-node-local-constant-two-shared-aar-start-exclusion/README.md), each actual first-three prefix has at most one mark. No other original rank cell or unrestricted width is excluded.
+
+## 1. True first three and the physical fourth through seventh
+
+The [original raw boundaries](../dirk14-m6-one-one-node-local-constant-raw-boundaries/README.md) and [two-sided early chronology](../dirk14-m6-one-one-node-local-constant-two-sided-third/README.md) retain the actual earlier-forward representative of the unique physical duplicate and give actual distinct nonzero weighted heads at the first three retained positions. In a supposed mixed start the physical order is a,b,z or b,a,z, with regular a and fixed proper marks b,z. The shared exact scalar primitive φ on the actual first three is earned before using its symmetric listing order. The real a satisfies its quadratic in b,z and calibrates the subsequent true regular profile; the third z is a **mark**, not a regular. The signed inverse sources are ordinary class sums on these actual retained rows. There are two genuine nonzero amplitude classes at each of the only two marked labels and precisely eleven distinct regular head labels.
+
+With both marks seen, a next actual head must be a new weighted regular, a pure numeric-zero regular against the initialized clean, or a pure proper second amplitude at one of b,z. This is the actual same-clock shear classification; no fourth or later fresh marked label is available and identical-class raw copies do not add a retained head. A new weighted regular can have numeric one. No assumption on individual raw positivity enters.
+
+* **Fourth.** The [true mixed weighted-fourth proof](../dirk14-m6-one-one-node-local-constant-two-shared-mixed-weighted-fourth/README.md) excludes pure numeric zero and both proper repeats, checking both earlier quadratic roots and the actual regular calibration at a. Hence the fourth is a weighted regular.
+* **Fifth.** A proper repeat at fifth would have only two earlier regulars (a and the fourth), so nine of the eleven regulars would precede its first occurrence in the opposite bank. The [single formal-cardinal budget](../dirk14-m6-one-one-node-local-constant-shared-formal-cardinal-regular-budget/README.md) allows at most eight. The [mixed numeric-zero fifth proof](../dirk14-m6-one-one-node-local-constant-two-shared-mixed-zero-fifth-exclusion/README.md) excludes the pure zero by its actual complete quadratic/quintic and true sixth tests. Thus fifth is weighted regular.
+* **Sixth.** The [saturated mixed proper sixth](../dirk14-m6-one-one-node-local-constant-two-shared-mixed-weighted-fifth-proper-sixth-exclusion/README.md) excludes a proper repeat. The [universal grade-six weighted-prefix gate](../dirk14-m6-one-one-node-local-constant-universal-weighted-prefix-gates/README.md) excludes a pure numeric zero now that its preceding five are actual weighted. Hence sixth is weighted regular.
+* **Seventh.** The [proper mixed seventh](../dirk14-m6-one-one-node-local-constant-two-shared-mixed-weighted-sixth-proper-seventh-exclusion/README.md) excludes both actual repeats, retaining the affine pole at the other mark as a distinct projective branch. The same universal gate excludes both a pure numeric-zero seventh (without assuming its diagonal zero) and seven genuinely weighted heads (retaining its actual nonzero seventh diagonal).
+
+For the universal gates the genuine first-three premises hold here exactly: a,b,z are the actual nonzero weighted clocks, with actual ratios φ on all three including the marked z, and the genuine third relation gives z/a=−r(r+1)/(r²−4r+1), r=b/a. No denominator is made nonzero by an assumed ordering or regularity of z. The original shared-constant regime pays the true compensated head/primitive bands in both orientations. Thus the universal arithmetic replacements are genuinely applicable to these mixed profiles, not borrowed from AAR merely by analogy.
+
+A seventh head must exist in the actual list of fifteen. All of its possible types have been ruled out, proving the mixed theorem. The first three are genuinely distinct and can contain at most two of the only two proper marks. AAR was independently excluded, so both actual directions now have at most one mark in their first three; if one starts with a mark its first three must be **ARR**. That start and RRR/RAR/RRA are not excluded by this dispatch. The unrestricted real interval stays unchanged.
+
+~~~sh
+bash replay.sh
+sha256sum -c SHA256SUMS
+~~~
+
+This verifies the immutable canonical inputs. Each arithmetic child includes its own exact replay; there is no new Lean theorem.

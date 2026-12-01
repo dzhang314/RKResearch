@@ -1,0 +1,11 @@
+dirk14-m6-one-one-node-local-constant-cleanless-menu 6
+dirk14-m6-one-one-node-local-constant-raw-boundaries 5
+dirk14-m6-one-one-node-local-constant-two-sided-third 6
+dirk14-m6-one-one-node-local-constant-two-shared-aar-start-exclusion 5
+dirk14-m6-one-one-node-local-constant-two-shared-mixed-weighted-fourth 6
+dirk14-m6-one-one-node-local-constant-shared-formal-cardinal-regular-budget 5
+dirk14-m6-one-one-node-local-constant-two-shared-mixed-zero-fifth-exclusion 6
+dirk14-m6-one-one-node-local-constant-two-shared-mixed-weighted-fifth-proper-sixth-exclusion 6
+dirk14-m6-one-one-node-local-constant-universal-weighted-prefix-gates 6
+dirk14-m6-one-one-node-local-constant-two-shared-mixed-weighted-sixth-proper-seventh-exclusion 6
+Verified 10 direct mathematical endpoint manifests and all entries.

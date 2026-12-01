@@ -1,0 +1,8 @@
+dirk14-m6-corefree-two-forward-affine-saturated-coprime-terminal-exclusion 5
+dirk14-m6-corefree-two-forward-affine-saturated-single-terminal-root-exclusion 5
+dirk14-m6-corefree-two-forward-affine-saturated-two-terminal-roots-fixed-quintic-exclusion 6
+dirk14-m6-corefree-two-forward-affine-saturated-two-terminal-roots-origin-exclusion 5
+dirk14-m6-corefree-two-forward-affine-saturated-three-terminal-roots-exclusion 6
+dirk14-m6-corefree-two-forward-zero-pool-exclusion 5
+dirk14-m6-original-zero-reverse-two-forward-constant-complete 5
+Verified 7 direct mathematical endpoint manifests and all entries.

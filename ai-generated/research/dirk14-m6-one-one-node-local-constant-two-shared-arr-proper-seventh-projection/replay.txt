@@ -1,0 +1,12 @@
+dirk14-m6-one-one-node-local-constant-cleanless-menu 6
+dirk14-m6-one-one-node-local-constant-raw-boundaries 5
+dirk14-m6-one-one-node-local-constant-two-sided-third 6
+dirk14-m6-one-one-node-local-constant-three-shared-three-three-exclusion 6
+dirk14-m6-one-one-node-local-constant-shared-formal-cardinal-regular-budget 5
+dirk14-m6-one-one-node-local-constant-two-shared-aar-weighted-sixth-proper-seventh-exclusion 6
+dirk14-m6-one-one-node-local-constant-two-shared-arr-weighted-fifth-proper-sixth-exclusion 7
+dirk14-m6-one-one-node-local-constant-universal-weighted-prefix-gates 6
+Verified 8 direct mathematical endpoint manifests and all entries.
+1237 30 fixed nonzero J1(Lambda) guards with independent reflected-mass identity
+202751 30 fixed nonzero J1(Lambda) guards with independent reflected-mass identity
+202987 30 fixed nonzero J1(Lambda) guards with independent reflected-mass identity

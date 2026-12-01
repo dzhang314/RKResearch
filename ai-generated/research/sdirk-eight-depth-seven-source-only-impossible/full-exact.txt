@@ -1,0 +1,15 @@
+eq [[12, 1, 1], [12, 1, 1], [12, 1, 1], [12, 1, 2], [12, 2, 1]]
+all raw projected gcd factors: g^24 L^3 d5 d7^2 d17^2 d28
+degree 7 pivots [0]
+reduced linear matrix [['1', 'K6', 'K6', 'K6'], ['0', '0', '0', '0'], ['0', '0', '0', '0']]
+rank1 defect 6
+actual finite first-clock degree 2
+original full degree 7 clock algebra Euclid: two genuine regular quartics coprime, complete quadratic exceptional donor algebra gives symmetric constant-coefficient free-mass quintics, both coprime
+field 7 complete clock phase 193 76 145 31 original exact saturation; two regular quartics coprime; both singular donors [73, 122] retain free scalar, both pairs of quintics coprime
+field 7 complete clock phase 193 76 163 49 original exact saturation; two regular quartics coprime; both singular donors [74, 121] retain free scalar, both pairs of quintics coprime
+degree 28 pivots [0]
+reduced linear matrix [['1', 'K27', 'K27', 'K27'], ['0', '0', '0', '0'], ['0', '0', '0', '0']]
+rank1 defect 27
+actual finite first-clock degree 1
+original full degree 28 clock algebra Euclid: two genuine regular quartics coprime, complete quadratic exceptional donor algebra gives symmetric constant-coefficient free-mass quintics, both coprime
+field 28 complete clock phase 103 84 55 49 original exact saturation; two regular quartics coprime; both singular donors [21, 84] retain free scalar, both pairs of quintics coprime

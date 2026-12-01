@@ -1,0 +1,9 @@
+literal singular 193 76 145 31 donor 73 all 193 free masses, including 5 zero-mass evaluations; both degree-five determinants reproduced
+literal singular 193 76 145 31 donor 122 all 193 free masses, including 5 zero-mass evaluations; both degree-five determinants reproduced
+literal regular 193 76 145 31 174 independent seven-equation weight solves reproduce both quartics
+literal singular 193 76 163 49 donor 74 all 193 free masses, including 5 zero-mass evaluations; both degree-five determinants reproduced
+literal singular 193 76 163 49 donor 121 all 193 free masses, including 5 zero-mass evaluations; both degree-five determinants reproduced
+literal regular 193 76 163 49 178 independent seven-equation weight solves reproduce both quartics
+literal singular 103 84 55 49 donor 21 all 103 free masses, including 5 zero-mass evaluations; both degree-five determinants reproduced
+literal singular 103 84 55 49 donor 84 all 103 free masses, including 5 zero-mass evaluations; both degree-five determinants reproduced
+literal regular 103 84 55 49 86 independent seven-equation weight solves reproduce both quartics

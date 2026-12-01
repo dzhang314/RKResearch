@@ -1,0 +1,3 @@
+Fourth-last actual contact: A+tB(w)-t²C(w), exact normalized quadratic discriminant.
+Exact fourth-cofactor matching remainder degree 2 ; the three-root multiplication determinant is nonzero at narrow seed.
+No choice of which one of the remaining cubic sites goes fourth-last matches the global cofactor at this seed.

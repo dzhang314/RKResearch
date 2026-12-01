@@ -1,0 +1,7 @@
+dirk14-m6-two-reverse-one-forward-constant-fourth-clean-exclusion 6
+Verified 1 direct mathematical endpoint manifests and all entries.
+universal integer factor exact: r^15 (r-1)^17 (2r-1)^10 (r-2)^5; residual degree 38
+1237: six full R0 degree 38, contact degree 391, both gcds 1; leading products 223, 387
+1361: six full R0 degree 38, contact degree 391, both gcds 1; leading products 111, 755
+202751: six full R0 degree 38, contact degree 391, both gcds 1; leading products 34560, 169829
+202987: six full R0 degree 38, contact degree 391, both gcds 1; leading products 136319, 9227

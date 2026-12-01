@@ -1,0 +1,2 @@
+Exact low coefficient exclusion of d=1, d=3 and the four-contact d=2 monomial.
+Exact simple-origin coefficient for the separated fourth update: k=−ηF(0).

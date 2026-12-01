@@ -1,0 +1,112 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+'RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.nonverticalHeadControls' does not depend on any axioms
+RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.nonverticalHeadControls :
+  RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.unit 205
+        (RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.a0 *
+            RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.s0 +
+          RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.b0 *
+            RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.t0) =
+      true ∧
+    RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.unit 220
+          (RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.a1 *
+              RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.s1 +
+            RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.b1 *
+              RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.t1) =
+        true ∧
+      RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.unit 112
+            (RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.a2 *
+                RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.s2 +
+              RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.b2 *
+                RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.t2) =
+          true ∧
+        RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.unit 112
+            (RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.a3 *
+                RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.s3 +
+              RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.b3 *
+                RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.t3) =
+          true
+four strict polynomial unit identities imported
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+'RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.nonverticalHeadControls' does not depend on any axioms
+RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.nonverticalHeadControls :
+  RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.unit 205
+        (RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.a0 *
+            RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.s0 +
+          RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.b0 *
+            RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.t0) =
+      true ∧
+    RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.unit 220
+          (RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.a1 *
+              RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.s1 +
+            RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.b1 *
+              RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.t1) =
+        true ∧
+      RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.unit 112
+            (RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.a2 *
+                RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.s2 +
+              RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.b2 *
+                RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.t2) =
+          true ∧
+        RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.unit 112
+            (RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.a3 *
+                RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.s3 +
+              RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.b3 *
+                RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.t3) =
+          true
+four strict polynomial unit identities imported
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.nonverticalHeadControls' does not depend on any axioms
+RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.nonverticalHeadControls :
+  RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.unit 205
+        (RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.a0 *
+            RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.s0 +
+          RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.b0 *
+            RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.t0) =
+      true ∧
+    RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.unit 220
+          (RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.a1 *
+              RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.s1 +
+            RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.b1 *
+              RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.t1) =
+        true ∧
+      RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.unit 112
+            (RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.a2 *
+                RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.s2 +
+              RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.b2 *
+                RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.t2) =
+          true ∧
+        RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.unit 112
+            (RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.a3 *
+                RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.s3 +
+              RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.b3 *
+                RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.t3) =
+          true
+four strict polynomial unit identities imported
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+'RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.nonverticalHeadControls' does not depend on any axioms
+RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.nonverticalHeadControls :
+  RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.unit 205
+        (RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.a0 *
+            RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.s0 +
+          RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.b0 *
+            RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.t0) =
+      true ∧
+    RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.unit 220
+          (RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.a1 *
+              RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.s1 +
+            RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.b1 *
+              RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.t1) =
+        true ∧
+      RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.unit 112
+            (RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.a2 *
+                RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.s2 +
+              RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.b2 *
+                RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.t2) =
+          true ∧
+        RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.unit 112
+            (RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.a3 *
+                RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.s3 +
+              RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.b3 *
+                RKCert.Portable.SDIRK8DepthEightThreeFiveRatioFaces.t3) =
+          true
+four strict polynomial unit identities imported

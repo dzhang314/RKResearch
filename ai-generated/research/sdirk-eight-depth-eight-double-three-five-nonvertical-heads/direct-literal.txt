@@ -1,0 +1,4 @@
+literal short 1 all 136 full-degree original integer diagonal interpolation sites; raw clock-cut, no-mark and required full resultant coefficients matched
+literal short 2 all 148 full-degree original integer diagonal interpolation sites; raw clock-cut, no-mark and required full resultant coefficients matched
+literal long 1 all 106 full-degree original integer diagonal interpolation sites; raw clock-cut, no-mark and required full resultant coefficients matched
+literal long 2 all 118 full-degree original integer diagonal interpolation sites; raw clock-cut, no-mark and required full resultant coefficients matched

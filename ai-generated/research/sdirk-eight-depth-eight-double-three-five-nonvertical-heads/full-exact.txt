@@ -1,0 +1,4 @@
+short height-3 double ratio 1 raw binary and long a|cd resultant degrees 162 118 complete original gcd g^37
+short height-3 double ratio 2 raw binary and long a|cd resultant degrees 204 127 complete original gcd g^55
+long height-5 double ratio 1 raw true trilinear resultant g^30 times irreducible degree 54 ; original short-ratio gcd linear, unit centering slope, repeated physical long third clock; quartic nodal norm degree 59 coprime
+long height-5 double ratio 2 raw true trilinear resultant g^45 times irreducible degree 48 ; original short-ratio gcd linear, unit centering slope, repeated physical long third clock; quartic nodal norm degree 65 coprime

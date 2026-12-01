@@ -1,0 +1,8 @@
+dirk14-m6-one-one-node-local-constant-gram-clean-exits 6
+dirk14-m6-one-one-node-local-constant-one-clean-extra-root 6
+dirk14-m6-two-two-saturated-zero-pool-reverse-cubic-exclusion 6
+Verified 3 direct mathematical endpoint manifests and all entries.
+1237 fixed heads; two constant tests; two 48-pole tests; two-sided rank [734, 640, 640, 638, 638, 633]
+1361 fixed heads; two constant tests; two 48-pole tests; two-sided rank [822, 1201, 1201, 529, 529, 1195]
+202751 fixed heads; two constant tests; two 48-pole tests; two-sided rank [1108, 66480, 66480, 78465, 78465, 158595]
+202987 fixed heads; two constant tests; two 48-pole tests; two-sided rank [187556, 53735, 53735, 180056, 180056, 202198]

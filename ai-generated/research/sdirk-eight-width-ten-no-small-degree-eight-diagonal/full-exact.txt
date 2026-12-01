@@ -1,0 +1,8 @@
+original local coefficient gcd = -32 u^6 beta^3 j^2
+rank-regular rational fourth and B [(23, 12, 12), (23, 12, 12), (6, 8, 8), (10, 8, 8)] local [(4, 14, 0), (4, 14, 0), (4, 14, 0), (4, 14, 0), (0, 14, 0), (0, 14, 0), (0, 14, 0), (0, 14, 0)]
+raw first full (79, 58, 44) 161890
+primitive original inputs 35789363515af471cb659fc00596baaa2c3bf914711937938f5c98f8d11bef42 c5127a9ec6b5962064176d43267d8e0b680096b2a3fc657a6e9fcdd7c3bc1f5e 0d14a821f157583f435c000286661868e3e3d4951d803a5c1c1a5342152bb1c0 a61e3c596f3782962909c19ae92ac4348e9361f070f8231a559a9e9dbbdc1109
+certified ordinary triple-resultant reductions 786433 accepted 64932 erasures [('PRS1', 48), ('PRS3', 554), ('nonseparating', 2)] orders/degrees [(5562, 54689), (5611, 55535), (5562, 33596)]
+certified ordinary triple-resultant reductions 1179649 accepted 65172 erasures [('PRS1', 22), ('PRS3', 342)] orders/degrees [(5562, 54689), (5611, 55535), (5562, 33596)]
+anchor positive leading first-place modular divisors / all associates / primitive / second-place, by degree [(9, 27275, 13273, 1), (49, 11802, 9140, 1), (198, 3889, 3457, 1), (660, 1171, 1097, 1), (1908, 255, 245, 1), (4951, 54, 54, 0), (11780, 14, 14, 0), (26114, 2, 2, 0)]
+complete remaining normalized integer polynomials [[-1, 6], [1, -12, 36], [-1, 18, -108, 216], [1, -24, 216, -864, 1296], [-1, 30, -360, 2160, -6480, 7776]]

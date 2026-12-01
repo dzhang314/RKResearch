@@ -1,0 +1,64 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+'RKCert.Portable.SDIRK8WidthTenSmallDiagonalPolynomial.remainingAreSixthPowers' does not depend on any axioms
+'RKCert.Portable.SDIRK8WidthTenSmallDiagonalPolynomial.uniqueBoundedLiftFirst' depends on axioms: [propext, Quot.sound]
+'RKCert.Portable.SDIRK8WidthTenSmallDiagonalPolynomial.uniqueBoundedLiftSecond' depends on axioms: [propext, Quot.sound]
+'RKCert.Portable.SDIRK8WidthTenSmallDiagonalPolynomial.interpolationCounts' does not depend on any axioms
+RKCert.Portable.SDIRK8WidthTenSmallDiagonalPolynomial.remainingAreSixthPowers :
+  RKCert.Portable.SDIRK8WidthTenSmallDiagonalPolynomial.remaining =
+    List.map RKCert.Portable.SDIRK8WidthTenSmallDiagonalPolynomial.powSixth [1, 2, 3, 4, 5]
+RKCert.Portable.SDIRK8WidthTenSmallDiagonalPolynomial.uniqueBoundedLiftFirst (a b : Int) (a0 : -32767 ≤ a)
+  (a1 : a ≤ 32767) (b0 : -32767 ≤ b) (b1 : b ≤ 32767) (h : a % 786433 = b % 786433) : a = b
+RKCert.Portable.SDIRK8WidthTenSmallDiagonalPolynomial.uniqueBoundedLiftSecond (a b : Int) (a0 : -32767 ≤ a)
+  (a1 : a ≤ 32767) (b0 : -32767 ≤ b) (b1 : b ≤ 32767) (h : a % 1179649 = b % 1179649) : a = b
+RKCert.Portable.SDIRK8WidthTenSmallDiagonalPolynomial.interpolationCounts :
+  65536 - 604 > 61722 ∧ 65536 - 364 > 61722 ∧ 270 * 79 + 918 * 43 = 60804 ∧ 270 * 79 + 918 * 44 = 61722
+both signed lifting theorems, remaining integer powers and interpolation margins imported
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+'RKCert.Portable.SDIRK8WidthTenSmallDiagonalPolynomial.remainingAreSixthPowers' does not depend on any axioms
+'RKCert.Portable.SDIRK8WidthTenSmallDiagonalPolynomial.uniqueBoundedLiftFirst' depends on axioms: [propext, Quot.sound]
+'RKCert.Portable.SDIRK8WidthTenSmallDiagonalPolynomial.uniqueBoundedLiftSecond' depends on axioms: [propext, Quot.sound]
+'RKCert.Portable.SDIRK8WidthTenSmallDiagonalPolynomial.interpolationCounts' does not depend on any axioms
+RKCert.Portable.SDIRK8WidthTenSmallDiagonalPolynomial.remainingAreSixthPowers :
+  RKCert.Portable.SDIRK8WidthTenSmallDiagonalPolynomial.remaining =
+    List.map RKCert.Portable.SDIRK8WidthTenSmallDiagonalPolynomial.powSixth [1, 2, 3, 4, 5]
+RKCert.Portable.SDIRK8WidthTenSmallDiagonalPolynomial.uniqueBoundedLiftFirst (a b : Int) (a0 : -32767 ≤ a)
+  (a1 : a ≤ 32767) (b0 : -32767 ≤ b) (b1 : b ≤ 32767) (h : a % 786433 = b % 786433) : a = b
+RKCert.Portable.SDIRK8WidthTenSmallDiagonalPolynomial.uniqueBoundedLiftSecond (a b : Int) (a0 : -32767 ≤ a)
+  (a1 : a ≤ 32767) (b0 : -32767 ≤ b) (b1 : b ≤ 32767) (h : a % 1179649 = b % 1179649) : a = b
+RKCert.Portable.SDIRK8WidthTenSmallDiagonalPolynomial.interpolationCounts :
+  65536 - 604 > 61722 ∧ 65536 - 364 > 61722 ∧ 270 * 79 + 918 * 43 = 60804 ∧ 270 * 79 + 918 * 44 = 61722
+both signed lifting theorems, remaining integer powers and interpolation margins imported
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'RKCert.Portable.SDIRK8WidthTenSmallDiagonalPolynomial.remainingAreSixthPowers' does not depend on any axioms
+'RKCert.Portable.SDIRK8WidthTenSmallDiagonalPolynomial.uniqueBoundedLiftFirst' depends on axioms: [propext, Quot.sound]
+'RKCert.Portable.SDIRK8WidthTenSmallDiagonalPolynomial.uniqueBoundedLiftSecond' depends on axioms: [propext, Quot.sound]
+'RKCert.Portable.SDIRK8WidthTenSmallDiagonalPolynomial.interpolationCounts' does not depend on any axioms
+RKCert.Portable.SDIRK8WidthTenSmallDiagonalPolynomial.remainingAreSixthPowers :
+  RKCert.Portable.SDIRK8WidthTenSmallDiagonalPolynomial.remaining =
+    List.map RKCert.Portable.SDIRK8WidthTenSmallDiagonalPolynomial.powSixth [1, 2, 3, 4, 5]
+RKCert.Portable.SDIRK8WidthTenSmallDiagonalPolynomial.uniqueBoundedLiftFirst (a b : Int) (a0 : -32767 ≤ a)
+  (a1 : a ≤ 32767) (b0 : -32767 ≤ b) (b1 : b ≤ 32767) (h : a % 786433 = b % 786433) : a = b
+RKCert.Portable.SDIRK8WidthTenSmallDiagonalPolynomial.uniqueBoundedLiftSecond (a b : Int) (a0 : -32767 ≤ a)
+  (a1 : a ≤ 32767) (b0 : -32767 ≤ b) (b1 : b ≤ 32767) (h : a % 1179649 = b % 1179649) : a = b
+RKCert.Portable.SDIRK8WidthTenSmallDiagonalPolynomial.interpolationCounts :
+  65536 - 604 > 61722 ∧ 65536 - 364 > 61722 ∧ 270 * 79 + 918 * 43 = 60804 ∧ 270 * 79 + 918 * 44 = 61722
+both signed lifting theorems, remaining integer powers and interpolation margins imported
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+'RKCert.Portable.SDIRK8WidthTenSmallDiagonalPolynomial.remainingAreSixthPowers' does not depend on any axioms
+'RKCert.Portable.SDIRK8WidthTenSmallDiagonalPolynomial.uniqueBoundedLiftFirst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Portable.SDIRK8WidthTenSmallDiagonalPolynomial.uniqueBoundedLiftSecond' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Portable.SDIRK8WidthTenSmallDiagonalPolynomial.interpolationCounts' does not depend on any axioms
+RKCert.Portable.SDIRK8WidthTenSmallDiagonalPolynomial.remainingAreSixthPowers :
+  RKCert.Portable.SDIRK8WidthTenSmallDiagonalPolynomial.remaining =
+    List.map RKCert.Portable.SDIRK8WidthTenSmallDiagonalPolynomial.powSixth [1, 2, 3, 4, 5]
+RKCert.Portable.SDIRK8WidthTenSmallDiagonalPolynomial.uniqueBoundedLiftFirst (a b : Int) (a0 : -32767 ≤ a)
+  (a1 : a ≤ 32767) (b0 : -32767 ≤ b) (b1 : b ≤ 32767) (h : a % 786433 = b % 786433) : a = b
+RKCert.Portable.SDIRK8WidthTenSmallDiagonalPolynomial.uniqueBoundedLiftSecond (a b : Int) (a0 : -32767 ≤ a)
+  (a1 : a ≤ 32767) (b0 : -32767 ≤ b) (b1 : b ≤ 32767) (h : a % 1179649 = b % 1179649) : a = b
+RKCert.Portable.SDIRK8WidthTenSmallDiagonalPolynomial.interpolationCounts :
+  65536 - 604 > 61722 ∧ 65536 - 364 > 61722 ∧ 270 * 79 + 918 * 43 = 60804 ∧ 270 * 79 + 918 * 44 = 61722
+both signed lifting theorems, remaining integer powers and interpolation margins imported

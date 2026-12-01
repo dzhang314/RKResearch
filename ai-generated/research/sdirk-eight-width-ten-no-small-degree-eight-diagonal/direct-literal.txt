@@ -1,0 +1,7 @@
+rank-regular rational fourth and B [(23, 12, 12), (23, 12, 12), (6, 8, 8), (10, 8, 8)] local [(4, 14, 0), (4, 14, 0), (4, 14, 0), (4, 14, 0), (0, 14, 0), (0, 14, 0), (0, 14, 0), (0, 14, 0)]
+raw first full (79, 58, 44) 161890
+primitive original inputs 35789363515af471cb659fc00596baaa2c3bf914711937938f5c98f8d11bef42 c5127a9ec6b5962064176d43267d8e0b680096b2a3fc657a6e9fcdd7c3bc1f5e 0d14a821f157583f435c000286661868e3e3d4951d803a5c1c1a5342152bb1c0 a61e3c596f3782962909c19ae92ac4348e9361f070f8231a559a9e9dbbdc1109
+direct complete forward FFT and independent off-grid 270-point projective norms 786433 [(2, [774699, 525616]), (4, [445744, 388802]), (5, [54590, 676278])]
+direct complete forward FFT and independent off-grid 270-point projective norms 1179649 [(2, [387654, 63782]), (3, [462086, 645239]), (4, [83121, 463805])]
+anchor positive constant first-place modular divisors / all associates / primitive / second-place, by degree [(6, 14434, 5477, 1), (25, 3272, 1940, 1), (85, 671, 467, 1), (250, 98, 73, 1), (663, 15, 12, 1), (1624, 1, 1, 0), (3729, 0, 0, 0), (8118, 1, 1, 0)]
+complete remaining normalized integer polynomials [[-1, 6], [1, -12, 36], [-1, 18, -108, 216], [1, -24, 216, -864, 1296], [-1, 30, -360, 2160, -6480, 7776]]

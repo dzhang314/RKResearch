@@ -1,0 +1,49 @@
+# The six outer physical pairs already fix the odd Legendre curve
+
+In any lower triangular ordinary order-at-least-eight tableau of width at most ten and common diagonal γ≠0 over a characteristic-zero field, the evaluations of **(1,c,c²,c³,z,cz)**, with z=2(Ac−c²/2)/γ², on the first three and the last three chronological stages form an invertible 6×6 matrix. In particular these six pairs already determine both original Legendre curves: the odd coefficients of L₃(c)=z[D₃(c)+F₁(c)z] follow by one nonsingular solve, without either fourth clock. This does not assert that a real ten-stage tableau exists or change the stage interval 10–11.
+
+## Rank loss forces two small original equations with no slope division
+
+The [true two opening triples](../sdirk-eight-depth-nine-unequal-ratios-finite-diagonals/README.md), [six distinct clock theorem](../sdirk-eight-depth-nine-six-outer-three-clocks-distinct/README.md), and [regular original quartic calibration](../sdirk-eight-depth-nine-quartic-rank-three/README.md) apply to all candidates by the [width-ten full chain and nonvanishing](../sdirk-eight-width-ten-full-active-chain/README.md). In the same physical c-coordinate let D_f and D_R=λD_r interpolate the *ordinary* individual normalized defects on the separate triples, P_f and P_R=P_r/λ the even Legendre value L divided by those defects. λ is the paid true same-stage rescaling, not a comparison of two raw weights. Let Φ_f,Φ_r be the two monic three-site polynomials. They are coprime, including at infinity. From L=z(A+Bz), both interpolants obey P=A+BD as polynomial identities. Put h=D_f−D_R, r=P_f+B D_R=P_R+B D_f. Neither vanishes: otherwise the four original fit quadratics would span at most two dimensions, contrary to rank three. Write
+```
+Φ_f E_f=L−D_fP_f,        Φ_r E_r=L−D_RP_R,
+Φ_f E_f−Φ_r E_r=−h r .
+```
+E_f,E_r are linear forms independent of λ. Homogenize in the two clock coordinates: D,P,h,r are binary quadratics, Φ are cubics, E linear, whether or not leading terms vanish.
+
+A rank loss gives a nonzero homogeneous feature f₃(c)+ℓ₁(c)z vanishing at the six points. On the two triples substitute D_f and D_R, respectively. The two resulting cubics are mΦ_f,nΦ_r for scalars m,n, so ℓ₁h=mΦ_f−nΦ_r. The two scalars cannot both be zero: h≠0, and a nonzero cubic of the clock alone cannot vanish at all six distinct clocks. Reducing this identity and the displayed product identity modulo the whole binary quadratic h shows that **both** Φ_f and Φ_r times nE_f−mE_r are divisible by h. The cubics have no common homogeneous irreducible factor, so h divides nE_f−mE_r itself; comparing degrees gives zero. This argument includes repeated roots and the infinity root of h, and does not divide by either m or n. Hence E_f=mE, E_r=nE for a single linear E and r=−Eℓ₁, by cancellation only of the genuine nonzero h.
+
+Thus H=det(E_f,E_r)=0 and the polarization T=r(E_f-perp,E_r-perp)=0. For a form e₀+e₁c, its perpendicular point is (−e₀,e₁). The latter test survives even when one E-side is identically zero; it selects the *complementary* quadratic r, not h. From the original rank-three quadratics its projective coefficient vector is
+```
+(P_f × D_r) × (P_r × D_f)
+```
+because these two planes intersect in the nonzero line r. Each plane is genuinely two-dimensional; proportionality in either pair would make all four quadratics span at most two by the same original fit. The computation uses calibrated polynomial representatives of the four lines and never divides by a coefficient of E, h or r. After clearing the true one-end units (γ, u−v and, at either s, s,s−1,s−2,β,k,j) and rational content, exact symmetry gives H,T in γ,σ=u+v,π=uv of degrees (9,6,6),(19,14,14). Alongside the [original](../sdirk-eight-depth-nine-first-ratios-algebraically-dependent/README.md) [Segres](../sdirk-eight-depth-nine-unequal-ratios-finite-diagonals/README.md) S,G, their total ratio degrees are respectively 6,14,18,15. The literal path instead uses the actual interpolation remainder and the quartic cofactors' concrete linear combination.
+
+## Two genuine plane factors; keep all isolated intersections
+
+Take the complete original π-resultants H/G and H/S. The first factors (up to nonzero numerical content) as
+```
+γ⁸ D₁₂(γ)² M₉₀,₄₂(γ,σ) M₁₀₀,₄₈(γ,σ).
+```
+The second divided exactly by γ³⁶ has primitive part R of bidegree (342,108). D₁₂ is precisely the [separately excluded twelve-real-diagonal field](../sdirk-eight-depth-nine-twelve-real-gaussian-diagonals-impossible/README.md). Every possible physical point now lies on at least one of the two named plane factors. We test **both**, retaining all intersections with them; a projected bivariate gcd alone would not justify deleting isolated points. The full integer inner resultants are reconstructed by deterministic centered CRT: their γ,σ bounds are (222,90) and (414,108), with normalized actual bidegrees (222,90) and (378,108). Pointwise Hadamard on the two-torus followed by coefficient extraction bounds the absolute coefficients by 2^794 and 2^1386; the primary 26 and 45 primes give 806 and 1395 modulus bits. The independent literal reconstruction uses disjoint arithmetic primes.
+
+For each M take the original A₀=Resσ(M,R), A₁=Resσ(M,Resπ(H,S+G)), A₂=Resσ(M,Resπ(H,S+T)). A common finite input forces every padded determinant to vanish, without assuming its leading coefficient at that input. A₀ has the following original orders and degrees, not guesses made at a reduction:
+
+| M | σ roots at γ=0 (slope:count) | ord₀A₀ | σ roots at 1/γ=0 | degγ A₀ |
+|---|---|---:|---|---:|
+| M₉₀,₄₂ | −1:6, 0:36 | 126 | 0:34, 1:8 | 23,644 |
+| M₁₀₀,₄₈ | −1:6, 0:42 | 174 | 0:37, 1:11 | 26,571 |
+
+Over the corresponding rational Laurent fields, each slope t contributes its root multiplicity times the initial order of R(γ,γᵗY) (use γ⁻¹ at infinity); also include the σ-leading coefficient of M to power 108. For each common residual factor h work in ℚ[α]/h and translate by the genuine α. [Exact output](full-exact.txt) lists all factors and all higher slopes, multiplicities and additional orders; no repeated branch is credited early. At infinity, M₉₀,₄₂ has one simple branch for each root of 35α⁴+140α³+200α²+120α+24, with extra order 2 at slope 1. M₁₀₀,₄₈ has one simple branch at α=2, slope 0, extra order 9. At those two initially common tangents, exact Hensel coefficients are computed until the first nonzero coefficient of the original R appears; the independent replay uses full formal Horner series instead. These are contact limits, not finite physical tableaux.
+
+The exact common section (γ,σ,π)=(1/6,4,4) lies on S,G,H,T and both M. Hence **each** of A₀,A₁,A₂ is divisible in ℚ[γ] by 6γ−1, including after the strict original origin powers are removed from A₀. The [independent original one-sixth theorem](../sdirk-eight-depth-nine-sixth-diagonal-impossible/README.md) licenses this division on physical candidates. We remove exactly one copy from all three before using their gcd. Thus a *different* characteristic-zero root cannot be discarded merely because it reduces to 1/6.
+
+At 65,537 and 786,433 all input degrees survive. The first original strict polynomial preserves degree and unit constant at both places; the primitive normalization of R is compared directly to the raw reduction. The raw outer degrees are (23,644,25,156,25,156) and (26,571,28,299,28,299). For M₉₀,₄₂ the three reduced quotients have constant gcd at each place. For M₁₀₀,₄₈ their gcd has degree **3,041**, squarefree and coprime to 6γ−1 at each. These alone are not an exclusion of the second plane.
+
+## All remaining original lifts, both end assignments
+
+Any true γ root is algebraic by the nonzero A₀. Its leading unit allows the selected place to be extended integrally to the actual root, and the strict constant unit excludes γ=0 in every reduction. On each remaining residue field the full σ-degrees of M,R and the two companions are 48,108,108,108, ensuring integrality of an actual σ before the common linear σ-gcd fixes its residue. At that residue the original π-degrees of S,G,H,T are exactly 18,14,6,14; again a leading unit gives π-integrality and the monic common gcd is linear. Then both physical ordered lifts are integral by X²−σX+π. We test its **whole** quadratic algebra, split or irreducible; u−v, all one-end guards and the actual J₀,q₀,q₁ cofactors are units there. Thus the actual fourth clock and its even calibration are forced, with the [original fourth cubic](../sdirk-eight-depth-nine-finitely-many-tableaux/README.md#once-the-ratios-are-fixed-there-are-at-most-three-ordered-fourth-clock-pairs) evaluating to a unit on both root assignments.
+
+The complete irreducible diagonal degrees at 65,537 are 1,2,24,388,395,512,760,959; at 786,433 they are 1,1,1,3,3,8,9,53,304,419,2239. No proof assumes that a specified real embedding takes an unrelated numerical reduction. Neither the false plane, projective infinity nor a possibly ill-conditioned numerical fourth is used to delete an original lift.
+
+**Cold reproduction:** python-flint 0.9.0, SymPy and a C compiler; `python3 -Bu certify.py` (a few minutes), `python3 -Bu direct.py` (a few minutes), `python3 -Bu kernel.py`. The second reads literal rooted rows and physical interpolants, rebuilds both complete integer inner determinants with fresh primes, uses independent field jets, compares every outer transform to the *entire* padded scalar ordinary grid, and reconstructs actual fourth-row taps by adjugates on every residue field. `python3 -Bu stock.py LEAN EMPTY_DIRECTORY` compiles the [portable module](../../lean/RKCert/ReviewedNative/SDIRK8DepthNineSixOuterOddRank.lean) and separate consumer on stock 4.34.1, 4.35.0, 4.36.0, 4.37.0-rc1. Only the two complete finite Bézout certificates are kernel-checked; the rank, valuation and characteristic-zero transfer are source proofs.

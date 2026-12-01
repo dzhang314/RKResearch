@@ -1,0 +1,19 @@
+bounded inner (222, 90) cap (222, 90) L1 bits (31, 60) coefficient bound 794 primes 27 modulus bits 811 digest 19efd554771959c651669f2166dd9a6807214bbcc267eaef6c7acdbcb18748b5
+bounded inner (378, 108) cap (414, 108) L1 bits (31, 138) coefficient bound 1386 primes 47 modulus bits 1411 digest 07dcc65c4bf3fe2a69d9c404c697d0ceee2a75c20631dc7c24003e7bbb01b504
+true original E/G projection: gamma^8 D12^2 M(90,42) M(100,48); E/S exact gamma^36 removal, remaining (342,108); both planes retain common true-polynomial section (1/6,4,4)
+independent derivative and Horner jets 42 origin degree/valuation 126
+independent derivative and Horner jets 42 infinity degree/valuation -23644
+independent derivative and Horner jets 48 origin degree/valuation 174
+independent derivative and Horner jets 48 infinity degree/valuation -26571
+complete modular projections 65537 42 three raw degrees [23644, 25156, 25156] origin 126 after true 1/6 removal gcd 0
+independent all padded ordinary scalar grids 65537 (90, 42) [(24085, [24083, 1, 1, 0]), (25597, [25595, 0, 1, 1]), (25597, [25595, 0, 1, 1])]
+complete modular projections 65537 48 three raw degrees [26571, 28299, 28299] origin 174 after true 1/6 removal gcd 3041
+independent all padded ordinary scalar grids 65537 (100, 48) [(27217, [27215, 1, 1, 0]), (28945, [28943, 0, 1, 1]), (28945, [28943, 0, 1, 1])]
+full local fields 65537 [1, 2, 24, 388, 395, 512, 760, 959] four terminal degrees retained, true both-label fourth obstruction coprime
+separate seven-probe fourth tap adjugates/clock wedge rather than the primary local cubic 65537
+complete modular projections 786433 42 three raw degrees [23644, 25156, 25156] origin 126 after true 1/6 removal gcd 0
+independent all padded ordinary scalar grids 786433 (90, 42) [(24085, [24084, 1, 0, 0]), (25597, [25596, 0, 0, 1]), (25597, [25596, 0, 0, 1])]
+complete modular projections 786433 48 three raw degrees [26571, 28299, 28299] origin 174 after true 1/6 removal gcd 3041
+independent all padded ordinary scalar grids 786433 (100, 48) [(27217, [27216, 1, 0, 0]), (28945, [28943, 1, 0, 1]), (28945, [28943, 1, 0, 1])]
+full local fields 786433 [1, 1, 1, 3, 3, 8, 9, 53, 304, 419, 2239] four terminal degrees retained, true both-label fourth obstruction coprime
+separate seven-probe fourth tap adjugates/clock wedge rather than the primary local cubic 786433

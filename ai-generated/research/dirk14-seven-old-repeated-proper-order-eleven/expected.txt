@@ -1,0 +1,10 @@
+Exact old decoder: through-five purity, three size-six restores, and actual Z7 coefficient rank 7 from 85 inputs.
+Non-reflected exact degree-13 scalar hull; repeated label -1/2 and first six-tail co-site 1237838263290730/2536886881044829
+The actual later repeat's seven-output weighted q0 read is nonzero; outward stage construction remains separate.
+Actual augmented linear-cofactor plus repeat-split padded rank 3/3; leading minor 16146 modulo 65521.
+Exact q0,q1 plus zero-first-read compatibility minor: 65266 mod 65521.
+Four exact isolated proper simple roots and every actual scalar, old/helper and weight guard checked.
+Live final-two h contacts, 4x4 cofactor pivot and nonzero true s-row leverage.
+Literal 13 new rows assembled causally; true h targets, D2 tie and both unpadded actions on Z7 enclosed.
+Actual physical 20 rows, seven defect lifts, 3047 rooted checks through eleven and 336 retained higher reads.
+Strict size-twelve failure: 1363/10^9 < b(c^3 A(c^7)) - 1/96 < 1364/10^9; separated failures 2350

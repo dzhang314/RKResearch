@@ -1,0 +1,16 @@
+complete exact degree-12 fifth zero-pivot diagonal; p=1009: full r degrees 3,6,6,6 and common gcd 1
+1009: complete gamma degree 4 and r degree 3; four full s degree-five gates have gcd 1
+exact degree-148 projections; remove gamma, exact degree-4 Gauss and degree-16 rank-loss fibers; retain complete degree 66
+cubic 2 marked continued unit True rear/degree/xidegree/resultant-norm [('star', 2, 4, 502), ('arith', 5, 4, 697)]
+cubic 5 marked continued unit True rear/degree/xidegree/resultant-norm [('star', 2, 4, 271), ('arith', 5, 4, 860)]
+cubic 15 marked continued unit True rear/degree/xidegree/resultant-norm [('star', 2, 4, 796), ('arith', 5, 4, 104)]
+cubic 21 marked continued unit True rear/degree/xidegree/resultant-norm [('star', 2, 4, 766), ('arith', 5, 4, 572)]
+cubic 23 marked continued unit True rear/degree/xidegree/resultant-norm [('star', 2, 4, 764), ('arith', 5, 4, 197)]
+exact 847-degree projection: factors 1^42, 4^6, 4^27, 12, 12, 30, 144^2, 331
+line 1 marked continued unit True rear/degree/xidegree/resultant-norm [('star', 2, 4, 12), ('arith', 5, 4, 953)]
+line 19 marked continued unit True rear/degree/xidegree/resultant-norm [('star', 2, 4, 202), ('arith', 5, 4, 28)]
+line 33 marked continued unit True rear/degree/xidegree/resultant-norm [('star', 2, 4, 597), ('arith', 5, 4, 880)]
+line 65 marked continued unit True rear/degree/xidegree/resultant-norm [('star', 2, 4, 600), ('arith', 5, 4, 966)]
+line 100 marked continued unit True rear/degree/xidegree/resultant-norm [('star', 2, 4, 203), ('arith', 5, 4, 416)]
+line 113 marked continued unit True rear/degree/xidegree/resultant-norm [('star', 2, 4, 866), ('arith', 5, 4, 612)]
+exact guard prune: degree-4 and both degree-12 via alpha; degree-30 via det; degree-144 via auxiliary; full degree-331 retained

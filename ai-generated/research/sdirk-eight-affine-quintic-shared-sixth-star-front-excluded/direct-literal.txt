@@ -1,0 +1,14 @@
+exact degree-148 projections; remove gamma, exact degree-4 Gauss and degree-16 rank-loss fibers; retain complete degree 66
+cubic 2 [['star', 0, 0, 0], ['arith', 0, 0, 0]]
+cubic 5 [['star', 0, 0, 0], ['arith', 0, 0, 0]]
+cubic 15 [['star', 0, 0, 0], ['arith', 0, 0, 0]]
+cubic 21 [['star', 0, 0, 0], ['arith', 0, 0, 0]]
+cubic 23 [['star', 0, 0, 0], ['arith', 0, 0, 0]]
+exact 847-degree projection: factors 1^42, 4^6, 4^27, 12, 12, 30, 144^2, 331
+line 1 [['star', 0, 0, 0], ['arith', 0, 0, 0]]
+line 19 [['star', 0, 0, 0], ['arith', 0, 0, 0]]
+line 33 [['star', 0, 0, 0], ['arith', 0, 0, 0]]
+line 65 [['star', 0, 0, 0], ['arith', 0, 0, 0]]
+line 100 [['star', 0, 0, 0], ['arith', 0, 0, 0]]
+line 113 [['star', 0, 0, 0], ['arith', 0, 0, 0]]
+exact guard prune: degree-4 and both degree-12 via alpha; degree-30 via det; degree-144 via auxiliary; full degree-331 retained

@@ -1,0 +1,192 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.commonLinearDet (a b c d n : Int) (h : a * n + b = 0)
+  (k : c * n + d = 0) : a * d - b * c = 0
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit0 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 502 605 301 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit1 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 697 857 592 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit2 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 271 592 159 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit3 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 860 623 531 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit4 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 796 90 71 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit5 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 104 456 47 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit6 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 766 191 145 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit7 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 572 725 411 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit8 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 764 696 527 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit9 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 197 210 41 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit10 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 12 925 11 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit11 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 953 18 17 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit12 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 202 5 1 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit13 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 28 973 27 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit14 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 597 120 71 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit15 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 880 219 191 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit16 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 600 523 311 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit17 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 966 657 629 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit18 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 203 169 34 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit19 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 416 114 47 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit20 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 866 127 109 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit21 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 612 948 575 = true
+23 determinant and norm receipts publicly imported
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.commonLinearDet (a b c d n : Int) (h : a * n + b = 0)
+  (k : c * n + d = 0) : a * d - b * c = 0
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit0 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 502 605 301 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit1 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 697 857 592 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit2 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 271 592 159 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit3 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 860 623 531 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit4 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 796 90 71 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit5 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 104 456 47 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit6 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 766 191 145 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit7 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 572 725 411 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit8 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 764 696 527 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit9 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 197 210 41 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit10 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 12 925 11 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit11 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 953 18 17 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit12 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 202 5 1 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit13 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 28 973 27 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit14 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 597 120 71 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit15 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 880 219 191 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit16 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 600 523 311 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit17 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 966 657 629 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit18 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 203 169 34 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit19 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 416 114 47 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit20 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 866 127 109 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit21 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 612 948 575 = true
+23 determinant and norm receipts publicly imported
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.commonLinearDet (a b c d n : Int) (h : a * n + b = 0)
+  (k : c * n + d = 0) : a * d - b * c = 0
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit0 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 502 605 301 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit1 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 697 857 592 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit2 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 271 592 159 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit3 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 860 623 531 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit4 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 796 90 71 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit5 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 104 456 47 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit6 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 766 191 145 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit7 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 572 725 411 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit8 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 764 696 527 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit9 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 197 210 41 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit10 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 12 925 11 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit11 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 953 18 17 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit12 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 202 5 1 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit13 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 28 973 27 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit14 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 597 120 71 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit15 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 880 219 191 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit16 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 600 523 311 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit17 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 966 657 629 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit18 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 203 169 34 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit19 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 416 114 47 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit20 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 866 127 109 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit21 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 612 948 575 = true
+23 determinant and norm receipts publicly imported
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.commonLinearDet (a b c d n : Int) (h : a * n + b = 0)
+  (k : c * n + d = 0) : a * d - b * c = 0
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit0 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 502 605 301 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit1 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 697 857 592 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit2 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 271 592 159 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit3 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 860 623 531 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit4 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 796 90 71 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit5 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 104 456 47 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit6 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 766 191 145 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit7 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 572 725 411 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit8 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 764 696 527 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit9 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 197 210 41 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit10 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 12 925 11 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit11 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 953 18 17 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit12 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 202 5 1 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit13 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 28 973 27 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit14 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 597 120 71 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit15 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 880 219 191 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit16 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 600 523 311 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit17 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 966 657 629 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit18 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 203 169 34 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit19 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 416 114 47 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit20 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 866 127 109 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.unit21 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthStar.normUnit 612 948 575 = true
+23 determinant and norm receipts publicly imported

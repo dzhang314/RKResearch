@@ -1,0 +1,8 @@
+independent literal prefix solves and point cardinals 1009 440 4 four complete slices over 352 probes
+independent literal prefix solves and point cardinals 1009 440 7 four complete slices over 352 probes
+independent literal prefix solves and point cardinals 1009 440 9 four complete slices over 352 probes
+entire bivariate Sylvester projection 3 degree 16708 leading residue 235
+entire bivariate Sylvester projection 2 degree 20068 leading residue 980
+entire bivariate Sylvester projection 1 degree 23272 leading residue 269
+entire bivariate Sylvester projection 0 degree 23272 leading residue 653
+unreduced four-projection residue gcd degree 13938 ; this is a degree bound in the quadratic base, not a list of characteristic-zero candidate roots

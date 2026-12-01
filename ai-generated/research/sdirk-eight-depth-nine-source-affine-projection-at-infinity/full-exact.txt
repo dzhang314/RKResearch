@@ -1,0 +1,9 @@
+infinity center 0 orbit 4 over the quadratic base 2 four valuations -396 -396 -340 -287 all exact leading terms preserve the selected place
+infinity center 0 orbit 4 over the quadratic base 2 four valuations -400 -400 -344 -290 all exact leading terms preserve the selected place
+infinity center 0 orbit 16 over the quadratic base 8 four valuations -431 -431 -372 -308 all exact leading terms preserve the selected place
+infinity center 1 orbit 2 over the quadratic base 1 four valuations -530 -530 -454 -382 all exact leading terms preserve the selected place
+infinity center 1 orbit 4 over the quadratic base 2 four valuations -566 -566 -487 -404 all exact leading terms preserve the selected place
+infinity center 1/2 orbit 2 over the quadratic base 1 four valuations -588 -588 -504 -426 all exact leading terms preserve the selected place
+infinity center 1/2 orbit 4 over the quadratic base 2 four valuations -620 -620 -533 -445 all exact leading terms preserve the selected place
+original/projected degrees 23272 23272 20068 16708 leading coefficients in original primitive convention 602 197 135 944
+predicted leading coefficients for public uncancelled incidence parametrization 653 269 980 235

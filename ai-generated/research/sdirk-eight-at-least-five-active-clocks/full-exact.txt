@@ -1,0 +1,4 @@
+double true x-degrees 3 4 original resultant g-degree 12 rational Gaussian gcd 1
+progression true x-degrees 3 4 original resultant g-degree 12 rational Gaussian gcd 1
+silent true x-degrees 3 3 original resultant g-degree 9 rational Gaussian gcd 1
+original signed silent numerator, irreducible cubic and cleared true forward clean-shift identity

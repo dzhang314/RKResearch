@@ -1,0 +1,2 @@
+rational centered triple-quadratic algebra: 36 multiplication-unit matrices on the 12 ordered pairs
+split 103: all four roots 7,30,74,97; all 12 oriented neighbor choices exclude double/progression/silent-feed

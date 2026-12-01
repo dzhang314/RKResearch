@@ -1,0 +1,4 @@
+Actual rational F8 source example: [[][[][]]] h scale 1/96 ; nonunary [[][][[][]]] mean defect -1/5760
+Actual rational R6: exact first three reverse words; literal endpoints; old excess ranks 2 and 4.
+G endpoint constants: [-1/132, 1/132] moments [-1/5544, 1/5544] ; six signed-square mesh roots and exact positive endpoint donor magnitudes.
+Both diagonal square eliminations and the mixed surviving endpoint term checked.

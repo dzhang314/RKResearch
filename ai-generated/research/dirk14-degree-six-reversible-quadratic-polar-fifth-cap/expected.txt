@@ -1,0 +1,2 @@
+The actual original second mark, without slope division, forces X*((8a-b^2)*X+2ab)/(3*(16a-3b^2)).
+Exact f=1 fifth square and incompatible live-height original zero equations.

@@ -1,0 +1,7 @@
+dirk14-m6-two-reverse-one-forward-constant-regular-fixed-quintic 5
+dirk14-m6-two-two-saturated-zero-pool-reverse-cubic-exclusion 6
+Verified 2 direct mathematical endpoint manifests and all entries.
+1237: six clean-quadratic norms 802; six degree-five-pair Sylvester determinants 998; Euclid agrees
+1361: six clean-quadratic norms 749; six degree-five-pair Sylvester determinants 1058; Euclid agrees
+202751: six clean-quadratic norms 91646; six degree-five-pair Sylvester determinants 167166; Euclid agrees
+202987: six clean-quadratic norms 186140; six degree-five-pair Sylvester determinants 53819; Euclid agrees

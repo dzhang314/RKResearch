@@ -1,0 +1,14 @@
+dirk14-m6-one-one-matching-affine-cleanless-shared-structure 6
+dirk14-m6-one-one-matching-affine-class-coprime-cleanless-complete 6
+dirk14-m6-one-one-matching-affine-two-three-shared-off-endpoint-exclusion 6
+dirk14-m6-one-one-matching-affine-one-shared-polar-sixth-reduction 6
+dirk14-m6-one-one-matching-affine-one-shared-polar-fixed-moment-exclusion 6
+Verified 5 direct mathematical endpoint manifests and all entries.
+202751 complete simple proper residues (8122, 39185, 86172, 116580, 163567, 194630)
+degree 3 marked/regular 60 20 outer degrees 9 6 exact guard degree 3 residual degrees 6 3 sha256 e6aa6c4076cc3f1a2818c4193c465b6a14e8fa785422e6cf6332a0def3e2f8f6
+degree 4 marked/regular 30 15 outer degrees 16 12 exact guard degree 6 residual degrees 10 6 sha256 5b257c821897e3b09e588a063750223489a749ac02f8c0b0e1727d5fae889a37
+degree 5 marked/regular 6 6 outer degrees 25 20 exact guard degree 10 residual degrees 15 10 sha256 3ee070804e745328369e90b728b7cfdcf33308197d6daf2ef6b61035df4f1234
+202987 complete simple proper residues (9318, 19286, 22445, 180543, 183702, 193670)
+degree 3 marked/regular 60 20 outer degrees 9 6 exact guard degree 3 residual degrees 6 3 sha256 43bce8c4083719b35ca8b1ef2f4b45a00f37352cc732c62acabdcde75de8f828
+degree 4 marked/regular 30 15 outer degrees 16 12 exact guard degree 6 residual degrees 10 6 sha256 7ebbbc038ce5212d056c119317e37386f71428eae9211b5d3879f8f146d0937d
+degree 5 marked/regular 6 6 outer degrees 25 20 exact guard degree 10 residual degrees 15 10 sha256 878e1a0d1f7829fcabf9a57617a8eab80b323f1d67bf62837d8a60438bab526f

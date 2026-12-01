@@ -1,0 +1,3 @@
+Exact masked full/hyperplane rank grades, original sixth shift, and sparse square degrees.
+Exact true second-row factor, last-copy and shared all-copy indicator identities.
+Exact separate six-interior-node Jacobi/Lobatto orthogonality through the true scalar degree.

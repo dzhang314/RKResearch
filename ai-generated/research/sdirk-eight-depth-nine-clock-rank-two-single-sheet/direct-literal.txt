@@ -1,0 +1,3 @@
+complete independent integer sections 409
+original leading and single full pi=1 companion degrees 16,343; exact gcd constant; primitive companion digest 9e8a8261b43afa2174364d0ea6d2eeee39b9c54e009164ae900e0e2ae0f2f01d
+both eliminant degrees preserved and complete Bezout gcd one at 1009,1013; pinned original three-plane-factorization manifests ('1a9e6b497a94d84cd00bdbf081cf3dc4373d436c6b88bf566fb761312dc6c0af', '3a131bd1d8c1d2b0de88ef1926513eec79a4c1ca04b169f2d89548aeda10efce')

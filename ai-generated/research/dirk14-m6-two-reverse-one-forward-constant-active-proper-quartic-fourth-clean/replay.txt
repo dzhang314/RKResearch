@@ -1,0 +1,9 @@
+dirk14-m6-two-reverse-one-forward-constant-active-proper-multiclean-quartic-maximal 6
+dirk14-m6-two-reverse-one-forward-constant-first-three-finite 6
+dirk14-m6-two-reverse-one-forward-constant-fifth-clean-exclusion 6
+Verified 3 direct mathematical endpoint manifests and all entries.
+integer exact: three guarded primitive factors
+1237 30 pairs / 90 fourth tests [821, 320, 455, 1007, 1145, 320, 403] 90 gap tests [890, 890, 662]
+1361 30 pairs / 90 fourth tests [491, 88, 621, 1232, 585, 88, 1218] 90 gap tests [769, 769, 16]
+202751 30 pairs / 90 fourth tests [76000, 177090, 198186, 129976, 83943, 177090, 29224] 90 gap tests [72233, 72233, 157533]
+202987 30 pairs / 90 fourth tests [73297, 85340, 158558, 37388, 75853, 85340, 186563] 90 gap tests [815, 815, 28669]

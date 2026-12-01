@@ -1,0 +1,4 @@
+independent actual zero fifth rank minors; separate projections and five anchors 3121 1752 275 257 203 149 [298, 745]
+independent actual zero fifth rank minors; separate projections and five anchors 3121 1369 275 257 203 149 [298, 745]
+independent actual zero fifth rank minors; separate projections and five anchors 4919 4378 275 257 203 149 [298, 745]
+independent actual zero fifth rank minors; separate projections and five anchors 4919 541 275 257 203 149 [298, 745]

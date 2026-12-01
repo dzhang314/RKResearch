@@ -1,0 +1,13 @@
+original arithmetic fifth initial (9, 2, 3, 1) (0, 3, 4, 1) (4, 3, 4, 1)
+original arithmetic fifth gamma resultant (0, 35, 48, 1)
+original arithmetic fifth Y resultant (0, 0, 257, 1)
+original arithmetic fifth exceptional cubic exponent and generic degree 36 149
+original arithmetic fifth exceptional fourth before/after paid gap 2 1
+verified marked fifth arithmetic complete 20353 17431 [(('diagonal', False, 9, 4, 1), 149), (('fourth', False, 3, 35, 1), 149), (('fourth', True, 2, 26, 1), 3), (('rear', False, False, 0), 745), (('rear', False, True, 0), 298)]
+verified marked fifth arithmetic complete 20353 2922 [(('diagonal', False, 9, 4, 1), 149), (('fourth', False, 3, 35, 1), 149), (('fourth', True, 2, 26, 1), 3), (('rear', False, False, 0), 745), (('rear', False, True, 0), 298)]
+verified marked fifth arithmetic complete 28921 22826 [(('diagonal', False, 9, 4, 1), 149), (('fourth', False, 3, 35, 1), 149), (('fourth', True, 2, 26, 1), 3), (('rear', False, False, 0), 745), (('rear', False, True, 0), 298)]
+verified marked fifth arithmetic complete 28921 6095 [(('diagonal', False, 9, 4, 1), 149), (('fourth', False, 3, 35, 1), 149), (('fourth', True, 2, 26, 1), 3), (('rear', False, False, 0), 745), (('rear', False, True, 0), 298)]
+verified true marked fifth arithmetic-front norm receipt fullV17431At20353 426ea4fbbf6ccc51a0a82c19df1e74d0ff8e5f92cf6f136f44f167581871929f
+verified true marked fifth arithmetic-front norm receipt fullV22826At28921 551d78c35874d66d72801fa51505940768c379945abdbb143faa72a7cd6f7389
+verified true marked fifth arithmetic-front norm receipt fullV2922At20353 80c904af4d520d18da58bb15c1621ac9efd95bff2a90644aba3d8c22d059ecb4
+verified true marked fifth arithmetic-front norm receipt fullV6095At28921 76df6220de707ff4259859407ff862ec9151e25ef17798f844729ecdd5d47de0

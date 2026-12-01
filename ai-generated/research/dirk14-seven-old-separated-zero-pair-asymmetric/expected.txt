@@ -1,0 +1,18 @@
+Exact even deformation leaves all three hull moments and changes scalar U^15 defect by -128 sigma/72765.
+All scalar/cardinal, raw proper-gap, P2 rank, and actual contact cofactor guards are strict.
+Rational-centred radius 10^-30 cube: witnessed self-map and sup-norm Banach contraction < 1/4.
+Squared radii displays 0.291395349976892132 0.129191428001047162 0.387366156171251998
+Derived last square and paired U displays 0.785790749990358569 0.751579319138389044
+Uniform 9 simple real moving clocks, all literal weights, old/helper separation, restore and co-site pivots for |sigma|<=10^-18.
+All scalar/cardinal, raw proper-gap, P2 rank, and actual contact cofactor guards are strict.
+Rational-centred radius 10^-30 cube: witnessed self-map and sup-norm Banach contraction < 1/4.
+Squared radii displays 0.291395349976892132 0.129191428001047162 0.387366156171251998
+Derived last square and paired U displays 0.785790749990358569 0.751579319138389044
+Orientation, third-last actual label, D3, tangential dD3/dσ, local predicted step y- 3 0.00752917904 1.63610211 -0.00460190044
+Orientation, third-last actual label, D3, tangential dD3/dσ, local predicted step y- 4 0.00185256689 0.103901147 -0.0178300908
+Orientation, third-last actual label, D3, tangential dD3/dσ, local predicted step y- 5 -0.0795700256 -4.05198488 -0.0196372958
+Orientation, third-last actual label, D3, tangential dD3/dσ, local predicted step y- 6 -9.68417378e-5 -0.00491446491 -0.0197054490
+Orientation, third-last actual label, D3, tangential dD3/dσ, local predicted step y+ 3 0.00752917904 1.63610211 -0.00460190044
+Orientation, third-last actual label, D3, tangential dD3/dσ, local predicted step y+ 4 0.00185256689 0.103901147 -0.0178300908
+Orientation, third-last actual label, D3, tangential dD3/dσ, local predicted step y+ 5 -0.0795700256 -4.05198488 -0.0196372958
+Orientation, third-last actual label, D3, tangential dD3/dσ, local predicted step y+ 6 -9.68417378e-5 -0.00491446491 -0.0197054490

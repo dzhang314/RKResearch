@@ -1,0 +1,38 @@
+dirk14-m4-rank-three-fifth-ingress 5
+dirk14-m6-original-low-core-exits 8
+dirk14-m6-corefree-affine-quintic-clean-exclusion 9
+dirk14-m6-corefree-fixed-quintic-seven-head-chronology 7
+dirk14-m6-corefree-affine-reflected-coprime-dual-exclusion 7
+dirk14-m6-corefree-two-forward-constant-unsaturated-two-ghost-exclusion 6
+dirk14-m6-corefree-two-forward-affine-unsaturated-inactive-signed-duplicate-exclusion 6
+dirk14-m6-corefree-two-forward-affine-saturated-two-terminal-roots-fixed-quintic-exclusion 6
+Verified 8 direct mathematical endpoint manifests and all entries.
+1237 184 fixed-rho 866 rank=24 guards (193, 78, 469, 479) norm degrees 132 72 gcd 42 leading 1071 93
+1237 435 fixed-rho 1047 rank=24 guards (261, 246, 631, 575) norm degrees 132 72 gcd 42 leading 1148 1151
+1237 507 fixed-rho 1021 rank=24 guards (256, 952, 1208, 265) norm degrees 132 72 gcd 42 leading 1054 328
+1237 731 fixed-rho 859 rank=24 guards (427, 790, 1193, 828) norm degrees 132 72 gcd 42 leading 236 865
+1237 803 fixed-rho 639 rank=24 guards (891, 1220, 561, 142) norm degrees 132 72 gcd 42 leading 161 163
+1237 1054 fixed-rho 763 rank=24 guards (252, 635, 1226, 676) norm degrees 132 72 gcd 42 leading 984 874
+1237 products [785, 752, 806, 788, 201, 678]
+1361 228 fixed-rho 1098 rank=24 guards (637, 950, 599, 1330) norm degrees 132 72 gcd 42 leading 413 920
+1361 425 fixed-rho 165 rank=24 guards (192, 381, 618, 753) norm degrees 132 72 gcd 42 leading 1187 651
+1361 610 fixed-rho 852 rank=24 guards (1044, 1010, 367, 198) norm degrees 132 72 gcd 42 leading 656 87
+1361 752 fixed-rho 1207 rank=24 guards (652, 1204, 54, 1341) norm degrees 132 72 gcd 42 leading 893 130
+1361 937 fixed-rho 185 rank=24 guards (105, 1106, 813, 129) norm degrees 132 72 gcd 42 leading 159 1096
+1361 1134 fixed-rho 113 rank=24 guards (1150, 568, 644, 433) norm degrees 132 72 gcd 42 leading 1192 888
+1361 products [815, 389, 522, 595, 736, 141]
+202751 8122 fixed-rho 117207 rank=24 guards (3619, 128227, 171902, 89265) norm degrees 132 72 gcd 42 leading 99597 155287
+202751 39185 fixed-rho 129056 rank=24 guards (103863, 44317, 100911, 143824) norm degrees 132 72 gcd 42 leading 8026 194670
+202751 86172 fixed-rho 136737 rank=24 guards (136877, 123657, 76382, 145278) norm degrees 132 72 gcd 42 leading 139844 150788
+202751 116580 fixed-rho 107984 rank=24 guards (91175, 105875, 51457, 41827) norm degrees 132 72 gcd 42 leading 16434 115383
+202751 163567 fixed-rho 146233 rank=24 guards (67946, 119088, 143435, 46263) norm degrees 132 72 gcd 42 leading 176110 109887
+202751 194630 fixed-rho 142841 rank=24 guards (189970, 170317, 186397, 135371) norm degrees 132 72 gcd 42 leading 110817 19098
+202751 products [154087, 40352, 84751, 3954, 178883, 136884]
+202987 9318 fixed-rho 182566 rank=24 guards (154047, 195527, 171745, 43765) norm degrees 132 72 gcd 42 leading 62896 46703
+202987 19286 fixed-rho 199776 rank=24 guards (176602, 69323, 23049, 29760) norm degrees 132 72 gcd 42 leading 85216 180849
+202987 22445 fixed-rho 183599 rank=24 guards (197273, 188120, 189633, 85662) norm degrees 132 72 gcd 42 leading 87887 43307
+202987 180543 fixed-rho 20468 rank=24 guards (29576, 188389, 42232, 125328) norm degrees 132 72 gcd 42 leading 130677 22266
+202987 183702 fixed-rho 115910 rank=24 guards (86631, 17525, 53525, 152186) norm degrees 132 72 gcd 42 leading 105075 109100
+202987 193670 fixed-rho 125846 rank=24 guards (22320, 73230, 186376, 81498) norm degrees 132 72 gcd 42 leading 136857 76647
+202987 products [172557, 77243, 13307, 128869, 85087, 16111]
+Verified integer pointwise Gaussian/interpolation. Standard library only.

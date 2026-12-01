@@ -1,0 +1,4 @@
+Five literal moving reverse rows, all six scalar actions and three marked actions, verified exactly in Q(r).
+At r=3/2, the return has actual nonzero tap 225/58564 in the third proper row.
+Exact signed P13 scalar rule on 12 distinct sites, all 15 physical old/late weights live.
+True split origin heights, eight BP7 adjoint moments, and nonzero next diffuse moment and restore divisor.

@@ -1,0 +1,9 @@
+a1 degree 160 place (37, 34) closure ((1, 1, 1, 0),)
+a1 degree 40 place (17, 15) closure ('endpoint', 5)
+a1 degree 8 place (23, 8) closure ((1, 4, 4, 0),)
+a1 degree 5 place (13, 12) closure saturated p gcd one
+b0 degree 20 place (13, 11) closure ('collision', 12)
+b0 degree 80 place (13, 8) closure ((1, 3, 0, 0),)
+b1 degree 80 place (41, 10) closure ((1, 3, 1, 0),)
+b1 degree 288 place (31, 18) closure ((1, 2, 0, 0),)
+PASS: no simultaneous pure-determinant degeneracy at last or penultimate truthful old site

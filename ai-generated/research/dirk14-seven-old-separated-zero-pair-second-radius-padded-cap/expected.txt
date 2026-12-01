@@ -1,0 +1,12 @@
+Original shape-independent coefficient ranks: Z7 7 via 85, shallow Z8 8 via 152.
+Uniform exact scalar/cardinal separation, live-signs and primitive pivot in second-radius bracket. [1, 1, 1, -1, 1, 1]
+Original scalar pivot zero is incompatible; co-site moment numerator/denominator gcd one.
+Signed six-tail chronology proves the original co-site affine moment.
+All four actual padded P2 rank minors: exact numerator gcd (11979 b - 8621)^3.
+The original degree-thirteen scalar pivot already precludes its sole real root.
+Narrow exact rational crossing bracket 18467/81920 7387/32768
+Actual cofactor numerator endpoint signs -1 1 ; rank minor, live affine pivot, co-site cofactor signs [-1, 1, 1]
+Certified all contact pivots and nonzero pooled marker across bracket 64 6
+A genuine real contact zero exists, with a unique quadratic solving both actual chronology read equations at that zero.
+Actual further padded h action signs at the contact root bracket midpoint [-1, -1]
+Both genuine padded U h actions are strictly nonzero throughout the exact contact bracket 256 8

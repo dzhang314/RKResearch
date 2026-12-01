@@ -1,0 +1,2 @@
+Exact selected h=133/15−3√241/5 with live self denominator and both original marked equations.
+All 54 actual low reads: D5=h*T5+U and Ahat(X²h)=h*R2+mu*U, with new U and mu both exactly nonzero.

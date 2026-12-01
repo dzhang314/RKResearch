@@ -1,0 +1,1 @@
+Exact rightmost-pivot chronology, constants, weighted projection, and nonmultiplicative triple example.

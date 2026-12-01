@@ -1,0 +1,7 @@
+# ERK12 minimum: literal earliest-silent living read
+
+For original strict real/characteristic-zero width-eighteen `HasOrder 12`, this file handles the delayed-aligned, growing-visible minimum sextic frame with genuinely raw original origin. It assumes the separate `LegendreSixOmittedPrimitiveLaw`: the ordinary primitive of X times the monic hull of at most four distinct roots of the fixed shifted Legendre polynomial is nonzero at any omitted root.
+
+If fewer than four original living nonunit scores have nonzero h, the literal seven-score lift gives a true supported E5 sample of X times their hull. Every original predecessor of the earliest silent living score has value zero in that input: an excluded coordinate is masked, the origin is zero, and an earlier living score occurs in the active hull. Strictness therefore says the actual row advance is zero. Its difference from the scalar primitive is through F6, whose read there is zero by the genuine side-specific weight record. The separate scalar law gives the contradiction. The four original living h marks then put F3 in the invariant core and force head length at most three. Neither the supported input nor the chronology is assumed.
+
+Direct sources: MinimumSevenScoreLift, MinimumLostOriginGaussian and MinimumCubicCore. Checked pinned Lean 4.36.0 / Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842, standard axioms only. The scalar primitive law is intentionally a parameter here; this is not an unrestricted real or field stage exclusion.

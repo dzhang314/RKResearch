@@ -1,0 +1,10 @@
+dirk14-m6-one-one-node-local-constant-cleanless-menu 6
+dirk14-m6-one-one-node-local-constant-raw-boundaries 5
+dirk14-m6-one-one-node-local-constant-two-sided-third 6
+dirk14-m6-one-one-node-local-constant-three-shared-three-three-exclusion 6
+dirk14-m6-one-one-node-local-constant-three-shared-four-one-exclusion 6
+dirk14-m6-one-one-node-local-constant-three-shared-three-one-exclusion 6
+dirk14-m6-one-one-node-local-constant-three-shared-two-two-exclusion 6
+Verified 7 direct mathematical endpoint manifests and all entries.
+202751 2880 paired early fibres; 5760 actual fourth amplitudes; 17280 pure guards; 11520 fixed-sextic leading checks; 5760 regular pairs and 17280 genuine constant-mate pairs; max extension 12
+202987 2880 paired early fibres; 5760 actual fourth amplitudes; 17280 pure guards; 11520 fixed-sextic leading checks; 5760 regular pairs and 17280 genuine constant-mate pairs; max extension 12

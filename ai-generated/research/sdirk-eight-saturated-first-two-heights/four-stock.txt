@@ -1,0 +1,56 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+'RKCert.Portable.SDIRK8SaturatedFirstHeights.singletonPole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.Portable.SDIRK8SaturatedFirstHeights.twoFeedVandermonde' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Portable.SDIRK8SaturatedFirstHeights.singletonThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+RKCert.Portable.SDIRK8SaturatedFirstHeights.singletonPole (a : Int) :
+  4 * (2 * a) * (3 * a) ^ 2 - ((3 * a) ^ 2 + 2 * (3 * a) * (2 * a) - (2 * a) ^ 2) * (2 * (3 * a) - 2 * a) = 4 * a ^ 3
+RKCert.Portable.SDIRK8SaturatedFirstHeights.twoFeedVandermonde (u v a b : Int) :
+  a * u ^ 2 + b * v ^ 2 - v * (a * u + b * v) = a * u * (u - v) ∧
+    a * u ^ 2 + b * v ^ 2 - u * (a * u + b * v) = b * v * (v - u)
+RKCert.Portable.SDIRK8SaturatedFirstHeights.singletonThree (w y k x z : Int) :
+  2 * k * ((2 * x - z) * y - w) = k * ((3 * x - 2 * z) * y - (2 * w - x * y))
+the three exact head identities imported
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+'RKCert.Portable.SDIRK8SaturatedFirstHeights.singletonPole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.Portable.SDIRK8SaturatedFirstHeights.twoFeedVandermonde' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Portable.SDIRK8SaturatedFirstHeights.singletonThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+RKCert.Portable.SDIRK8SaturatedFirstHeights.singletonPole (a : Int) :
+  4 * (2 * a) * (3 * a) ^ 2 - ((3 * a) ^ 2 + 2 * (3 * a) * (2 * a) - (2 * a) ^ 2) * (2 * (3 * a) - 2 * a) = 4 * a ^ 3
+RKCert.Portable.SDIRK8SaturatedFirstHeights.twoFeedVandermonde (u v a b : Int) :
+  a * u ^ 2 + b * v ^ 2 - v * (a * u + b * v) = a * u * (u - v) ∧
+    a * u ^ 2 + b * v ^ 2 - u * (a * u + b * v) = b * v * (v - u)
+RKCert.Portable.SDIRK8SaturatedFirstHeights.singletonThree (w y k x z : Int) :
+  2 * k * ((2 * x - z) * y - w) = k * ((3 * x - 2 * z) * y - (2 * w - x * y))
+the three exact head identities imported
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'RKCert.Portable.SDIRK8SaturatedFirstHeights.singletonPole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.Portable.SDIRK8SaturatedFirstHeights.twoFeedVandermonde' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Portable.SDIRK8SaturatedFirstHeights.singletonThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+RKCert.Portable.SDIRK8SaturatedFirstHeights.singletonPole (a : Int) :
+  4 * (2 * a) * (3 * a) ^ 2 - ((3 * a) ^ 2 + 2 * (3 * a) * (2 * a) - (2 * a) ^ 2) * (2 * (3 * a) - 2 * a) = 4 * a ^ 3
+RKCert.Portable.SDIRK8SaturatedFirstHeights.twoFeedVandermonde (u v a b : Int) :
+  a * u ^ 2 + b * v ^ 2 - v * (a * u + b * v) = a * u * (u - v) ∧
+    a * u ^ 2 + b * v ^ 2 - u * (a * u + b * v) = b * v * (v - u)
+RKCert.Portable.SDIRK8SaturatedFirstHeights.singletonThree (w y k x z : Int) :
+  2 * k * ((2 * x - z) * y - w) = k * ((3 * x - 2 * z) * y - (2 * w - x * y))
+the three exact head identities imported
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+'RKCert.Portable.SDIRK8SaturatedFirstHeights.singletonPole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.Portable.SDIRK8SaturatedFirstHeights.twoFeedVandermonde' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKCert.Portable.SDIRK8SaturatedFirstHeights.singletonThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+RKCert.Portable.SDIRK8SaturatedFirstHeights.singletonPole (a : Int) :
+  4 * (2 * a) * (3 * a) ^ 2 - ((3 * a) ^ 2 + 2 * (3 * a) * (2 * a) - (2 * a) ^ 2) * (2 * (3 * a) - 2 * a) = 4 * a ^ 3
+RKCert.Portable.SDIRK8SaturatedFirstHeights.twoFeedVandermonde (u v a b : Int) :
+  a * u ^ 2 + b * v ^ 2 - v * (a * u + b * v) = a * u * (u - v) ∧
+    a * u ^ 2 + b * v ^ 2 - u * (a * u + b * v) = b * v * (v - u)
+RKCert.Portable.SDIRK8SaturatedFirstHeights.singletonThree (w y k x z : Int) :
+  2 * k * ((2 * x - z) * y - w) = k * ((3 * x - 2 * z) * y - (2 * w - x * y))
+the three exact head identities imported

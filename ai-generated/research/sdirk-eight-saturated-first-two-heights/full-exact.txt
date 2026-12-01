@@ -1,0 +1,2 @@
+literal five-row [A,R]N1 and shifted row 2 verified with arbitrary chronological skips
+singleton physical feed and impossible simultaneous zero coefficient confirmed in the original integer polynomial ring

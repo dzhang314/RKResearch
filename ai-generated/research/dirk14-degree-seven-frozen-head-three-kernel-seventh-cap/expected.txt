@@ -1,0 +1,2 @@
+Exact separated degree-seven-fold seventh test: affine slope and constant have no common zero (all four pivots live).
+After removing the exact zero dilation, degree-eight and degree-six eliminants are coprime with seven live quotient pivots.

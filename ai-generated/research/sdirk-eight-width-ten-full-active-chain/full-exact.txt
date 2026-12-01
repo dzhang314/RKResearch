@@ -1,0 +1,1 @@
+16 pinned antecedents; 9 height placements, 7 diagonal fields, and the unique ordered nine-edge path at width ten

@@ -1,0 +1,4 @@
+full old cubic rank seven: losing actual t,r columns contradicts the independent two primitive reads
+regular A/B alignment, with genuine simultaneous-zero guard: H=0 forces the old pivot to zero, which is retained
+regular first-unshared determinant has only the original early collisions, even at the vanished old pivot
+quadratic exceptional fibres force rho=0 and the singular old pivot, then have the same forbidden first-unshared determinant

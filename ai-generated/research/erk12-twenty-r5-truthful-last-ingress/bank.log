@@ -1,0 +1,4 @@
+true rational old stages: [[], [Fraction(1, 5)], [Fraction(1, 40), Fraction(3, 8)], [Fraction(12, 95), Fraction(1, 19), Fraction(8, 19)], [Fraction(2, 7), Fraction(5, 84), Fraction(-10, 21), Fraction(95, 84)]]
+all 15 actual low words, literal I_h D_R, and actual endpoint evaluation pass
+monic cubic synthetic second root 5/7 nominal-zero quartic actual J [Fraction(0, 1), Fraction(-1, 1750), Fraction(1, 1750)]
+nonzero actual highest mixed read at h: -1/10500

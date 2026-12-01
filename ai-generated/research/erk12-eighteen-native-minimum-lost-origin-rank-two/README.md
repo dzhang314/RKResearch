@@ -1,0 +1,11 @@
+# Real ERK12 minimum lost-origin chart: head length two
+
+The original width-eighteen strict tableau retains ordinary `HasOrder 12`, the minimum sextic rank, the genuine last active output, the delayed-aligned and growing-visible records, and literal zero weight at the original physical origin.
+
+1. MinimumQuarticScoreRows: every h times true quartic annihilator uses the same supported score row gamma modulo hP4. The living unit line coefficient vanishes because its measured terminal read is injective. Gamma has zero constant read.
+2. MinimumRankThreeScores: for a true pair w and Yw in F4, compare the two profile polynomials on at least six genuine internal raw h labels, all disjoint from the seven physical scores. This forces Q = XP exactly. Then the global pair of identities yields an affine polynomial times gamma equal to zero. Distinct score clocks and the nonzero zero-mean gamma make both affine coefficients zero. The surviving P is cubic and has four true distinct living off-unit roots, so the actual w is h-silent. For head length three the verified original F4 payment and silent core localization contradict w outside U.
+3. MinimumLostOriginRankTwo: the seventh score is the raw original origin, along with the six living nonunit Gaussian roots. The native exact real omitted primitive earns four actual h-active living labels. Combining with the previous cubic upper gives r = 2 and F3 contained in U, with no extra finite scalar assumption.
+
+Cold order is the numbering above. Direct prior dependencies are the published MinimumSevenScoreBasis, MinimumSilentFibrePurity and MinimumLostOriginRealCubic, plus the independently checked paired-quartic and ScoreNoEigen packet (manifest 47086b3fc6653134807033aa4ee05d8189d0d52714fd1d4a3dda8b6520c4f28c); its public NativeClockChainPeel dependency has fixed SHA256 ca97671c91d60c8186f860b94aa19c25037cddfa81e85b6e23af6b82a5297e73.
+
+Verified on pinned Lean 4.36.0 (611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9) / Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842 with standard axioms only; minor unused-parameter lint. The subgroup result is exact but not a full width-eighteen exclusion. No ordinary order on a reduced bank or raw-clock distinctness is assumed.

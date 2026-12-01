@@ -1,0 +1,3 @@
+first row fixes cubic and quadratic shapes, with sigma(ell)=ell^3/10
+actual second-row donor-null primitive = -5 t^2 (t-ell)^2 / (6 ell)
+optional lower H-rank/full-quartic gate = ell^3 t^2 (t-ell)^2 / 24

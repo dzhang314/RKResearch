@@ -1,0 +1,2 @@
+dirk14-m6-original-low-core-exits 8
+Verified 1 direct mathematical endpoint manifests and all entries.

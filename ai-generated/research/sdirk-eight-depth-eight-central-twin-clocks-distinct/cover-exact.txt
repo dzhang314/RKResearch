@@ -1,0 +1,8 @@
+equal end ratios, no division: diagonal gcd g^48 f24 f120^2 f336^3
+section 0 outer degrees [319, 286, 294, 397] true gcd: g degree 38 ordered cubic multiplicities [0, 1, 2, 1]
+section 1 outer degrees [319, 284, 290, 395] true gcd: g degree 40 ordered cubic multiplicities [0, 2, 3, 0]
+section 2 outer degrees [329, 298, 298, 411] true gcd: g degree 32 ordered cubic multiplicities [0, 1, 0, 0]
+whole (0,2)-mark projection after g^18 is component (42,9) and three (5,3) section factors with exponents [3, 2, 1]
+large component original Z[g] method: paired gcd degree 70, valuation 16; complete gcd = g^14
+large component proof place 1009 strict first degree 1702; no common finite root (intermediate gcd degree 54 )
+large component proof place 1013 strict first degree 1702; no common finite root (intermediate gcd degree 54 )

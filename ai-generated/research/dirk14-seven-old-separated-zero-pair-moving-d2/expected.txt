@@ -1,0 +1,24 @@
+Exact scalar squared radial root, repeated U clock 965/1287 5902/70455
+retained D1 (4, 4)
+retained D2 (8, 8)
+retained D3 (12, 12)
+retained D4 (16, 16)
+retained D5 (20, 20)
+retained D6 (24, 24)
+original localized D1 (29, 29)
+genuine h on Z7 (32, 32)
+genuine h on shallow Z8 (33, 33)
+raw D2 on shallow Z8 (34, 34)
+True h image dimension after shallow conditions 3 remaining kernel 11
+Released exact D2 shallow axis pays the first original 88-read.
+Raw h, D2 and joint affine image ranks 3 3 5
+Optional constant tie coefficient/augmented ranks (37, 37)
+Optional tie raw h coordinates and fixed-h precise rank [9, 8] 39
+True generic action coefficient rank candidate 2
+Pivot, augmented degrees, common and pole overlap 2 [3, 3] 2 2
+The affine compatibility intersection has a nonzero action pivot.
+Specialized full undivided rank (41, 41)
+Both true next Z7 actions pass independently.
+Fixed true h plus its action: six free charges and true D2 image dimension two.
+Finite projective slopes: the sole augmented candidate annihilates the entire coefficient matrix, not its right side.
+Omitted projective direction: original undivided coefficient/augmented rank 1/2.

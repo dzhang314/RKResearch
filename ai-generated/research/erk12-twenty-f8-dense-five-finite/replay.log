@@ -1,0 +1,7 @@
+starting exact three-variable old S-plane solver
+literal true node field and every old word checked
+literal decoder determinant -a**3*b*r*(-a + r)*(a - 1)*(a - b)*(-b + r)*(b - 1)*(2*b - 1)*(r - 1)/(4*(2*a - 1)*(6*a*b - 4*a - 4*b + 3)*(2*a*b*r - a*b - a*r - b*r + r))
+all actual old specialization denominators checked
+true first two S primitive: irreducible primitive (5,4)
+one finite open place 101 2 15 nodal eps shift tau 17 85 87 pair coefficients [1, 48, 53, 2, 68, 21, 24] norm unit 11
+actual head contact spans the four dual coordinates; determinant 44884160323782064431049904/508947195424394805908203125

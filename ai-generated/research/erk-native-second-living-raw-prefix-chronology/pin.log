@@ -1,0 +1,61 @@
+ERKTwoLivingRawPrefixChronology
+ERKTwoLivingRawPrefixChronology.lean:31:8: warning: automatically included section variable(s) unused in theorem `_private.ERKTwoLivingRawPrefixChronology.0.RKResearch.Certified.Graded.raw_prefix_clock_product`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ERKTwoLivingRawPrefixChronology.lean:61:8: warning: automatically included section variable(s) unused in theorem `_private.ERKTwoLivingRawPrefixChronology.0.RKResearch.Certified.Graded.raw_prefix_cubic_coeffs`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ERKTwoLivingRawPrefixChronology.lean:96:17: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+ERKTwoLivingRawPrefixChronology.lean:99:22: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+ERKTwoLivingRawPrefixChronology.lean:89:8: warning: automatically included section variable(s) unused in theorem `_private.ERKTwoLivingRawPrefixChronology.0.RKResearch.Certified.Graded.raw_prefix_single_primitive_value`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ERKTwoLivingRawPrefixChronology.lean:147:8: warning: automatically included section variable(s) unused in theorem `_private.ERKTwoLivingRawPrefixChronology.0.RKResearch.Certified.Graded.raw_prefix_delta_living_zero`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ERKTwoLivingRawPrefixChronology.lean:178:22: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+ERKTwoLivingRawPrefixChronology.lean:199:19: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+ERKTwoLivingRawPrefixChronology.lean:200:14: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+ERKTwoLivingRawPrefixChronology.lean:167:23: warning: Variable name `ij` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ij
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'RKResearch.Certified.Graded.clean_six_raw_first_requires_intervening_raw_for_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.clean_second_distinct_nonzero_living_has_seven_raw_predecessors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m13.576s
+user	0m2.495s
+sys	0m3.084s

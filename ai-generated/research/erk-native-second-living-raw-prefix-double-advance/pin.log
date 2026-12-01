@@ -1,0 +1,55 @@
+ERKTwoLivingRawPrefixDoubleAdvance
+ERKTwoLivingRawPrefixDoubleAdvance.lean:32:8: warning: automatically included section variable(s) unused in theorem `_private.ERKTwoLivingRawPrefixDoubleAdvance.0.RKResearch.Certified.Graded.raw_prefix_clock_product`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ERKTwoLivingRawPrefixDoubleAdvance.lean:62:8: warning: automatically included section variable(s) unused in theorem `_private.ERKTwoLivingRawPrefixDoubleAdvance.0.RKResearch.Certified.Graded.raw_prefix_cubic_coeffs`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ERKTwoLivingRawPrefixDoubleAdvance.lean:97:17: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+ERKTwoLivingRawPrefixDoubleAdvance.lean:100:22: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+ERKTwoLivingRawPrefixDoubleAdvance.lean:90:8: warning: automatically included section variable(s) unused in theorem `_private.ERKTwoLivingRawPrefixDoubleAdvance.0.RKResearch.Certified.Graded.raw_prefix_single_primitive_value`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ERKTwoLivingRawPrefixDoubleAdvance.lean:132:8: warning: automatically included section variable(s) unused in theorem `_private.ERKTwoLivingRawPrefixDoubleAdvance.0.RKResearch.Certified.Graded.raw_prefix_delta_living_zero`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ERKTwoLivingRawPrefixDoubleAdvance.lean:158:25: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ERKTwoLivingRawPrefixDoubleAdvance.lean:158:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ERKTwoLivingRawPrefixDoubleAdvance.lean:182:8: warning: automatically included section variable(s) unused in theorem `_private.ERKTwoLivingRawPrefixDoubleAdvance.0.RKResearch.Certified.Graded.raw_prefix_strict_advance_zero`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'RKResearch.Certified.Graded.raw_prefix_cubic_delta_double_primitive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.clean_six_raw_first_requires_two_raw_before_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m5.612s
+user	0m2.819s
+sys	0m1.070s

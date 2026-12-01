@@ -1,0 +1,23 @@
+ERKTwoLivingRawPrefixCubic
+ERKTwoLivingRawPrefixCubic.lean:20:0: warning: automatically included section variable(s) unused in theorem `RKResearch.Certified.Graded.raw_prefix_cubic_degree`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Try this:
+  [apply] ring_nf
+
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+'RKResearch.Certified.Graded.raw_prefix_cubic_first_three_moments_shape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.raw_prefix_cubic_two_distinct_live_moments_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m4.002s
+user	0m2.453s
+sys	0m0.987s

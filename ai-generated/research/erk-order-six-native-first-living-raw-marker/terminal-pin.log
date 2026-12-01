@@ -1,0 +1,8 @@
+ERKOrderSixSevenTerminalAxis
+'RKResearch.Certified.Graded.order_six_seven_stage_terminal_axis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.916s
+user	0m1.390s
+sys	0m0.511s

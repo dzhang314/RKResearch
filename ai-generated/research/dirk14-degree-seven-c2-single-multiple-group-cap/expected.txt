@@ -1,0 +1,1 @@
+Exact original same-clock defect input, first-singleton tap, and all-one scalar-square degree.

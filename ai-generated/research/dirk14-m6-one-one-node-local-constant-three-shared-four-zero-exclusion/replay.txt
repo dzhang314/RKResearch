@@ -1,0 +1,13 @@
+dirk14-m6-one-one-node-local-constant-cleanless-menu 6
+dirk14-m6-one-one-node-local-constant-raw-boundaries 5
+dirk14-m6-one-one-node-local-constant-two-sided-third 6
+dirk14-m6-one-one-node-local-constant-three-shared-five-exclusion 6
+dirk14-m6-one-one-node-local-constant-three-shared-four-four-exclusion 6
+dirk14-m6-one-one-node-local-constant-three-shared-three-three-exclusion 6
+dirk14-m6-one-one-node-local-constant-three-shared-four-one-exclusion 6
+Verified 7 direct mathematical endpoint manifests and all entries.
+1237 120 distinct AAA triples excluded; 30 ordered AAR rational profiles and pure guards checked
+202751 120 distinct AAA triples excluded; 30 ordered AAR rational profiles and pure guards checked
+202987 120 distinct AAA triples excluded; 30 ordered AAR rational profiles and pure guards checked
+202751 AAR: 2400 paired; 9600 shared / 4800 distinct; 14400 pure and regular, 4800 mate and 9600 other-mark rejections; max extension 40
+202987 AAR: 2400 paired; 9600 shared / 4800 distinct; 14400 pure and regular, 4800 mate and 9600 other-mark rejections; max extension 40

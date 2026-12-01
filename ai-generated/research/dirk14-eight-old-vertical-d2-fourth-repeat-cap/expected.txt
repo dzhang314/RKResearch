@@ -1,0 +1,3 @@
+The actual regular fourth has the balanced repeated contact.
+Exact true waiting conditions prevent any nonflat group other than the fourth.
+Independent true quadratic and linear difference have only collision roots, without height-pivot division.

@@ -1,0 +1,12 @@
+dirk14-m4-rank-three-fifth-ingress 5
+dirk14-m6-original-low-core-exits 8
+dirk14-m6-corefree-affine-quintic-clean-exclusion 9
+dirk14-m6-corefree-fixed-quintic-seven-head-chronology 7
+dirk14-m6-corefree-affine-reflected-coprime-dual-exclusion 7
+dirk14-m6-corefree-two-forward-constant-full-fourth-exclusion 5
+dirk14-m6-corefree-two-forward-constant-unsaturated-two-ghost-exclusion 6
+Verified 7 direct mathematical endpoint manifests and all entries.
+1237: all 6 pivots and 30 off-a proper roots; products 742 / 1036
+1361: all 6 pivots and 30 off-a proper roots; products 1277 / 1195
+202751: all 6 pivots and 30 off-a proper roots; products 127057 / 106886
+202987: all 6 pivots and 30 off-a proper roots; products 134672 / 19420

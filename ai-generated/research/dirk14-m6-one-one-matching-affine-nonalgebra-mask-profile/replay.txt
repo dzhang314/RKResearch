@@ -1,0 +1,7 @@
+dirk14-m6-one-one-matching-affine-literal-class-ingress 5
+dirk14-m6-one-one-matching-affine-nonalgebra-raw-boundaries 5
+dirk14-m6-one-one-node-local-constant-gram-clean-exits 6
+Verified 3 direct mathematical endpoint manifests and all entries.
+on-mask q/qw and ordinary numerator degree cases 70
+marked/separate actual square-node degree alternatives 18
+exact mask q=0, qw!=0 and independent pole/omitted term checks 3

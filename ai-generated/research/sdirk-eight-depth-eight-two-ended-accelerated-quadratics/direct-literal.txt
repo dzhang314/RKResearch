@@ -1,0 +1,2 @@
+all 3456 literal rooted-factorial versus exact Volterra checks across 27 ternary middle words; multidegree (7,3,3) proved by full tensor grid
+exact interchange symmetry of the grade-seven no-mark coupling checked independently

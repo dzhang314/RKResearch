@@ -1,0 +1,5 @@
+e3bfe937a5678eaa22fa83094589b1b821e6d7dbb0cde1fbf67aa7cb921e2254  README.md
+15c02b5e7d450666762bd5e2b511dc10648f26d2dcd5bbb91403a26af9c993af  model.py
+bd7fadb7197ef8cf3713c0aca6367772fc3ffefc250350b846193e304be45e97  direct.py
+aa383cbbf1a78b3960ac967e03c9ae04537fc381a36f5e482225da6b66fbc3d9  stock.py
+a97c55db0c0d4c052646126c53562d5adc50947c166c0cc4a824aeacdbb0c6b4  ../../lean/RKCert/ReviewedNative/SDIRK8AcceleratedQuadratics.lean

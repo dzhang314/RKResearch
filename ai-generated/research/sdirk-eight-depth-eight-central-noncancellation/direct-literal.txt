@@ -1,0 +1,5 @@
+lost 115 complete integer diagonal specializations, all full resultant degrees and both original coefficient hashes identical
+cancel 190 complete integer diagonal specializations, all full resultant degrees and both original coefficient hashes identical
+vertical1 106 complete integer diagonal specializations, all full resultant degrees and both original coefficient hashes identical
+vertical2 118 complete integer diagonal specializations, all full resultant degrees and both original coefficient hashes identical
+nested ring elimination separately interpolated at ten first-ratio values per diagonal; no root or pole specialized

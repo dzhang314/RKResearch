@@ -1,0 +1,1 @@
+12 literal five/six/seven-site cross calibrations: actual signed and ordinary moment polynomials agree coefficientwise on all six reference fields

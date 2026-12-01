@@ -1,0 +1,1 @@
+complete residue-field products: 6

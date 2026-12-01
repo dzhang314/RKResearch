@@ -1,0 +1,7 @@
+Hilbert and reflected determinant 1 1 1
+Hilbert and reflected determinant 2 1/12 -1/12
+Hilbert and reflected determinant 3 1/2160 -1/2160
+Hilbert and reflected determinant 4 1/6048000 1/6048000
+Hilbert and reflected determinant 5 1/266716800000 1/266716800000
+even flags [1, 4, 9, 12, 13] allowed odd ranks [(2, 2), (2, 3), (3, 2)] silent pure lower bound when t=3: 1
+all original coefficients of both first-departure identities and arbitrary-clock sink commutator checked

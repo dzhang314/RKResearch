@@ -1,0 +1,171 @@
+rank-regular rational fourth and B [(23, 12, 12), (23, 12, 12), (6, 8, 8), (10, 8, 8)] local [(4, 14, 0), (4, 14, 0), (4, 14, 0), (4, 14, 0), (0, 14, 0), (0, 14, 0), (0, 14, 0), (0, 14, 0)]
+raw first full (79, 58, 44) 161890
+primitive original inputs 35789363515af471cb659fc00596baaa2c3bf914711937938f5c98f8d11bef42 c5127a9ec6b5962064176d43267d8e0b680096b2a3fc657a6e9fcdd7c3bc1f5e 0d14a821f157583f435c000286661868e3e3d4951d803a5c1c1a5342152bb1c0 a61e3c596f3782962909c19ae92ac4348e9361f070f8231a559a9e9dbbdc1109
+clock-row-pairs integer even/odd tensors fc314bfc75a4a9b46962bd932a1399504751e19e7d1df051610a18065dd9f7d6 1853d66901317db7151bec516c7a5af661c6821f3f688045d14a2161fdd32be9 80dcf20f8a2dc3b29e6311f8d280b32a1803d5d422f4e43d61bef9e7b9b5c501 29177b71bf4fde2e228b5bfcf540939595b2faca72b6257fa3d75c110f682c77 02fc8312a52d9b66f74e819b4513f48bcf801bf721910d0de500afd620d03065 6af50cee0fa2e6c2c3011d9e0c084400414ac32e8fa60a82a1c903db9415b89d
+even-fit-pairs integer even/odd tensors e38b14a0da83765976ab8ea74669dd349c8a84f14e9e4aaa048e46b8d3b2493b fb8ce778bc6774a75f76c39457871f376dd583d557c8fa11fa6bdfdc31b33cde f8607c8321b4667afb5187b296429efaa31588da4f577a0a613a95f45a2bac7a bf721347be156dedec73519da44902ed52f9860643f960877d2a684b8e31b474 f0382ddae2787fa0b571353900d4fe10edec7761b18eeb5023622f83f54eff36 4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945
+residue 1 complete affine tangent gcd 0 infinity False
+usable projective coordinate order (0, 1, 2)
+residue 1 complete affine tangent gcd 0 infinity True
+residue 1 complete affine tangent gcd 3 infinity False
+residue 1 complete affine tangent gcd 3 infinity False
+unique common slope m= 3 coordinate denominators bits 1 2
+usable projective coordinate order (1, 0, 2)
+residue 1 complete affine tangent gcd 2 infinity False
+residue 1 complete affine tangent gcd 2 infinity False
+unique common slope m= 2 coordinate denominators bits 5 9
+usable projective coordinate order (0, 1, 2)
+residue 1 complete affine tangent gcd 2 infinity False
+residue 1 complete affine tangent gcd 2 infinity False
+unique common slope m= 2 coordinate denominators bits 6 10
+usable projective coordinate order (0, 1, 2)
+residue 1 complete affine tangent gcd 0 infinity False
+residue 1 complete affine tangent gcd 0 infinity False
+usable projective coordinate order (0, 1, 2)
+residue 1 complete affine tangent gcd 0 infinity True
+residue 1 complete affine tangent gcd 5 infinity False
+residue 1 complete affine tangent gcd 5 infinity False
+unique common slope m= 5 coordinate denominators bits 1 1
+usable projective coordinate order (1, 0, 2)
+residue 1 complete affine tangent gcd 2 infinity False
+residue 1 complete affine tangent gcd 2 infinity False
+unique common slope m= 2 coordinate denominators bits 3 5
+usable projective coordinate order (0, 1, 2)
+residue 1 complete affine tangent gcd 2 infinity False
+residue 1 complete affine tangent gcd 2 infinity False
+unique common slope m= 2 coordinate denominators bits 2 5
+usable projective coordinate order (0, 1, 2)
+residue 1 complete affine tangent gcd 0 infinity False
+residue 1 complete affine tangent gcd 0 infinity False
+usable projective coordinate order (0, 1, 2)
+residue 3 complete affine tangent gcd 0 infinity True
+residue 3 complete affine tangent gcd 3 infinity False
+unique common slope m= 3 coordinate denominators bits 1 2
+usable projective coordinate order (1, 0, 2)
+residue 3 complete affine tangent gcd 2 infinity False
+unique common slope m= 2 coordinate denominators bits 5 8
+usable projective coordinate order (0, 1, 2)
+residue 3 complete affine tangent gcd 2 infinity False
+unique common slope m= 2 coordinate denominators bits 4 7
+usable projective coordinate order (0, 1, 2)
+residue 3 complete affine tangent gcd 0 infinity False
+usable projective coordinate order (0, 1, 2)
+residue 3 complete affine tangent gcd 0 infinity True
+residue 3 complete affine tangent gcd 3 infinity False
+unique common slope m= 3 coordinate denominators bits 1 2
+usable projective coordinate order (1, 0, 2)
+residue 3 complete affine tangent gcd 2 infinity False
+unique common slope m= 2 coordinate denominators bits 5 13
+usable projective coordinate order (0, 1, 2)
+residue 3 complete affine tangent gcd 2 infinity False
+unique common slope m= 2 coordinate denominators bits 6 14
+usable projective coordinate order (0, 1, 2)
+residue 3 complete affine tangent gcd 0 infinity False
+usable projective coordinate order (0, 1, 2)
+finite nonshared L1: five complete root fields; r=2 belongs to the shared L2 case
+complete independent residue-centre census C project on partner projection degree 22 component (degree, distinct partners) [(1, 1), (1, 1), (1, 1), (1, 1), (1, 1), (1, 1), (1, 1), (3, 1), (3, 1), (3, 1), (3, 1)] absolute joint points 19 original-field pieces [1, 2, 4, 6, 6]
+residue 1 complete affine tangent gcd 0 infinity False
+residue 1 complete affine tangent gcd 0 infinity False
+residue 1 complete affine tangent gcd 0 infinity False
+residue 1 complete affine tangent gcd 0 infinity False
+usable projective coordinate order (0, 1, 2)
+residue 3 complete affine tangent gcd 0 infinity False
+residue 3 complete affine tangent gcd 0 infinity False
+usable projective coordinate order (0, 1, 2)
+residue 3 complete affine tangent gcd 0 infinity False
+residue 3 complete affine tangent gcd 0 infinity False
+usable projective coordinate order (0, 1, 2)
+residue 1 complete affine tangent gcd 0 infinity False
+usable projective coordinate order (0, 1, 2)
+conic point on already-paid L1 2
+complete independent residue-centre census shared project on partner projection degree 102 component (degree, distinct partners) [(1, 1), (1, 1), (1, 1), (1, 1), (1, 1), (1, 1), (1, 1), (1, 1), (1, 1), (1, 1), (1, 1), (3, 1), (3, 1), (3, 1), (3, 1)] absolute joint points 23 original-field pieces [1, 1, 1, 1, 1, 2, 2, 2, 3, 3, 6]
+residue 1 complete affine tangent gcd 0 infinity False
+residue 1 complete affine tangent gcd 0 infinity False
+usable projective coordinate order (0, 1, 2)
+residue 1 complete affine tangent gcd 0 infinity False
+residue 1 complete affine tangent gcd 0 infinity False
+usable projective coordinate order (0, 1, 2)
+residue 1 complete affine tangent gcd 0 infinity True
+residue 1 complete affine tangent gcd 3 infinity False
+unique common slope m= 3 coordinate denominators bits 1 4
+usable projective coordinate order (1, 0, 2)
+residue 1 complete affine tangent gcd 0 infinity False
+usable projective coordinate order (0, 1, 2)
+residue 1 complete affine tangent gcd 0 infinity True
+residue 1 complete affine tangent gcd 3 infinity False
+unique common slope m= 3 coordinate denominators bits 1 10
+usable projective coordinate order (1, 0, 2)
+residue 1 complete affine tangent gcd 0 infinity False
+usable projective coordinate order (0, 1, 2)
+residue 1 complete affine tangent gcd 0 infinity False
+residue 1 complete affine tangent gcd 0 infinity False
+usable projective coordinate order (0, 1, 2)
+residue 3 complete affine tangent gcd 0 infinity False
+residue 3 complete affine tangent gcd 0 infinity False
+usable projective coordinate order (0, 1, 2)
+residue 1 complete affine tangent gcd 0 infinity False
+usable projective coordinate order (0, 1, 2)
+positive valuation with both ratio invariants integral: every residue and lifted tangent closed
+residue 1 complete affine tangent gcd 0 infinity False
+residue 1 complete affine tangent gcd 0 infinity False
+usable projective coordinate order (2, 1, 0)
+residue 1 complete affine tangent gcd 0 infinity False
+residue 1 complete affine tangent gcd 0 infinity False
+usable projective coordinate order (2, 1, 0)
+residue 1 complete affine tangent gcd 2 infinity False
+unique common slope m= 2 coordinate denominators bits 5 4
+usable projective coordinate order (0, 1, 2)
+residue 1 complete affine tangent gcd 0 infinity False
+usable projective coordinate order (0, 1, 2)
+residue 1 complete affine tangent gcd 2 infinity False
+unique common slope m= 2 coordinate denominators bits 6 6
+usable projective coordinate order (0, 1, 2)
+residue 1 complete affine tangent gcd 0 infinity False
+usable projective coordinate order (0, 1, 2)
+residue 1 complete affine tangent gcd 0 infinity False
+residue 1 complete affine tangent gcd 0 infinity False
+usable projective coordinate order (0, 1, 2)
+positive valuation at ratio infinity: all three projective first-field factors, both weights and every directional lift closed
+span witness finite L1 x + (-1) modulus [786432, 1] degree 9 size 55 minor rows [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 55, 56, 57, 58, 60, 61] det 47106
+span witness finite L1 x^2 + (-2)*x + (-1)/f/f/f modulus [156435, 1] degree 2 size 6 minor rows [0, 1, 2, 3, 4, 5] det 245106
+span witness finite L1 x^2 + (-2)*x + (-1)/f/f/f modulus [629996, 1] degree 2 size 6 minor rows [0, 1, 2, 3, 4, 5] det 251221
+span witness finite L1 2*x^2 + (-6)*x + 3/f/f/f modulus [141981, 1] degree 3 size 10 minor rows [0, 1, 2, 3, 4, 5, 6, 7, 9, 11] det 536945
+span witness finite L1 2*x^2 + (-6)*x + 3/f/f/f modulus [644449, 1] degree 3 size 10 minor rows [0, 1, 2, 3, 4, 5, 6, 7, 9, 11] det 469634
+span witness finite L1 4*x^3 + (-12)*x^2 + 3*x + 2/f/f/f modulus [393217, 196609, 786430, 1] degree 2 size 18 minor rows [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17] det 117188
+span witness finite L1 x^3 + (-4)*x^2 + (-1)*x + 2/f/f/f modulus [2, 786432, 786429, 1] degree 2 size 18 minor rows [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17] det 203251
+span witness C 4*x^4 + (-40)*x^3 + 128*x^2 + (-140)*x + 25 modulus [14451, 1] degree 3 size 10 minor rows [0, 1, 2, 3, 4, 5, 6, 7, 9, 10] det 722810
+span witness C 4*x^4 + (-40)*x^3 + 128*x^2 + (-140)*x + 25 modulus [298416, 1] degree 3 size 10 minor rows [0, 1, 2, 3, 4, 5, 6, 7, 9, 10] det 571057
+span witness C 4*x^4 + (-40)*x^3 + 128*x^2 + (-140)*x + 25 modulus [488012, 1] degree 3 size 10 minor rows [0, 1, 2, 3, 4, 5, 6, 7, 9, 10] det 267254
+span witness C 4*x^4 + (-40)*x^3 + 128*x^2 + (-140)*x + 25 modulus [771977, 1] degree 3 size 10 minor rows [0, 1, 2, 3, 4, 5, 6, 7, 9, 10] det 5068
+span witness C 32*x^6 + (-480)*x^5 + 2784*x^4 + (-7888)*x^3 + 11226*x^2 + (-7230)*x modulus [303301, 360282, 360478, 1] degree 3 size 30 minor rows [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 27, 28, 29, 30, 31, 32] det 330651
+span witness C 32*x^6 + (-480)*x^5 + 2784*x^4 + (-7888)*x^3 + 11226*x^2 + (-7230)*x modulus [286491, 32972, 425940, 1] degree 3 size 30 minor rows [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 27, 28, 29, 30, 31, 32] det 322342
+span witness C 8*x^6 + (-136)*x^5 + 844*x^4 + (-2352)*x^3 + 2874*x^2 + (-1106)*x +  modulus [125824, 447640, 360477, 1] degree 3 size 30 minor rows [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 27, 28, 29, 30, 31, 32] det 415147
+span witness C 8*x^6 + (-136)*x^5 + 844*x^4 + (-2352)*x^3 + 2874*x^2 + (-1106)*x +  modulus [267362, 338833, 425939, 1] degree 3 size 30 minor rows [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 27, 28, 29, 30, 31, 32] det 588578
+span witness C 2*x + (-9) modulus [393212, 1] degree 6 size 28 minor rows [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 25, 26, 28, 29] det 686239
+span witness shared 2*x^2 + (-30)*x + 39 modulus [207437, 1] degree 3 size 10 minor rows [0, 1, 2, 3, 4, 5, 6, 7, 9, 10] det 513245
+span witness shared 2*x^2 + (-30)*x + 39 modulus [578981, 1] degree 3 size 10 minor rows [0, 1, 2, 3, 4, 5, 6, 7, 9, 10] det 173231
+span witness shared 2*x^2 + 1122*x + (-328281) modulus [214837, 1] degree 3 size 10 minor rows [0, 1, 2, 3, 4, 5, 6, 7, 9, 10] det 283250
+span witness shared 2*x^2 + 1122*x + (-328281) modulus [572157, 1] degree 3 size 10 minor rows [0, 1, 2, 3, 4, 5, 6, 7, 9, 10] det 395505
+span witness shared x + (-11)/f modulus [786422, 1] degree 6 size 28 minor rows [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 31, 33, 35] det 405470
+span witness shared x + 565/f modulus [565, 1] degree 6 size 28 minor rows [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 31, 33, 35] det 248314
+span witness shared 9*x^2 + 2832*x + (-1297856) modulus [22551, 1] degree 1 size 3 minor rows [0, 1, 3] det 513368
+span witness shared 9*x^2 + 2832*x + (-1297856) modulus [239908, 1] degree 1 size 3 minor rows [0, 1, 3] det 286094
+span witness shared 3*x + (-904) modulus [261843, 1] degree 4 size 15 minor rows [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 14, 16, 17] det 541955
+span witness shared 3*x + 2008 modulus [524958, 1] degree 4 size 15 minor rows [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 14, 16, 17] det 200140
+span witness shared x^6 + 702*x^5 + (-737871)*x^4 + (-205934150)*x^3 + 161269961238*x^2  modulus [581057, 380491, 247345, 1] degree 1 size 9 minor rows [0, 1, 2, 3, 4, 5, 9, 10, 11] det 157542
+span witness shared x^6 + 702*x^5 + (-737871)*x^4 + (-205934150)*x^3 + 161269961238*x^2  modulus [432319, 400230, 539790, 1] degree 1 size 9 minor rows [0, 1, 2, 3, 4, 5, 9, 10, 11] det 525962
+span witness shared x^3 + (-681)*x^2 + 5400*x + 33257933 modulus [227747, 5400, 785752, 1] degree 4 size 45 minor rows [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 36, 37, 38, 42, 43, 44, 48, 49, 50, 51, 52, 53] det 428624
+span witness shared x^3 + 1503*x^2 + (-12072)*x + (-386338699) modulus [586337, 774361, 1503, 1] degree 4 size 45 minor rows [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 36, 37, 38, 42, 43, 44, 48, 49, 50, 51, 52, 53] det 204698
+span witness shared x + (-4)/0 modulus [786429, 1] degree 9 size 55 minor rows [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 55, 56, 58, 59, 60, 64] det 404550
+span witness shared x + (-4)/1 modulus [713091, 1] degree 5 size 21 minor rows [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 12, 13, 15, 16, 17, 18, 19, 27, 28, 29, 30] det 591070
+span witness shared x + (-4)/2 modulus [558223, 1] degree 5 size 21 minor rows [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 12, 13, 15, 16, 17, 18, 19, 27, 28, 29, 30] det 342799
+span witness ratio infinity 3*x^2 + (-6)*x + 2/0 modulus [313158, 1] degree 3 size 10 minor rows [0, 1, 2, 3, 4, 5, 6, 7, 9, 11] det 70066
+span witness ratio infinity 3*x^2 + (-6)*x + 2/0 modulus [473275, 1] degree 3 size 10 minor rows [0, 1, 2, 3, 4, 5, 6, 7, 9, 11] det 83013
+span witness ratio infinity 3*x^2 + (-6)*x + 2/1 modulus [218501, 1] degree 3 size 10 minor rows [0, 1, 2, 3, 4, 5, 6, 7, 9, 10] det 41396
+span witness ratio infinity 3*x^2 + (-6)*x + 2/1 modulus [567928, 1] degree 3 size 10 minor rows [0, 1, 2, 3, 4, 5, 6, 7, 9, 10] det 255279
+span witness ratio infinity x + (-1)/0/0/f modulus [294911, 1] degree 3 size 10 minor rows [0, 1, 2, 3, 4, 5, 6, 7, 9, 11] det 740758
+span witness ratio infinity x + (-1)/0/1/f modulus [196607, 1] degree 3 size 10 minor rows [0, 1, 2, 3, 4, 5, 6, 7, 9, 11] det 90979
+span witness ratio infinity half x^2 + 60*x + (-5040) modulus [151685, 1] degree 1 size 3 minor rows [0, 1, 3] det 618268
+span witness ratio infinity half x^2 + 60*x + (-5040) modulus [634808, 1] degree 1 size 3 minor rows [0, 1, 3] det 643395
+span witness ratio infinity half x + (-56) modulus [786377, 1] degree 4 size 15 minor rows [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 14, 16, 18] det 12905
+span witness ratio infinity half x + 126 modulus [126, 1] degree 4 size 15 minor rows [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 14, 16, 18] det 740552
+distinct terminal charts 29 residue embeddings 43 max homogeneous degree 9 max base-field minor size 55 total certified ranks 744

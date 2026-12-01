@@ -1,0 +1,9 @@
+direct beta-integral determinant 1 1
+direct beta-integral determinant 2 -1/12
+direct beta-integral determinant 3 -1/2160
+direct beta-integral determinant 4 1/6048000
+direct beta-integral determinant 5 1/266716800000
+49 original physical matrix pairs: all first-four pivot, true tap, arbitrary sink checks; coordinate polynomial degree at most five in each parameter
+permitted dimensions 2 2 minimum pure weight-kernel 0
+permitted dimensions 2 3 minimum pure weight-kernel 0
+permitted dimensions 3 2 minimum pure weight-kernel 1

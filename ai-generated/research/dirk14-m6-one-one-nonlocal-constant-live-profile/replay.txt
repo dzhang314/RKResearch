@@ -1,0 +1,8 @@
+dirk14-m6-original-one-one-dispatch 5
+dirk14-m6-original-low-core-exits 8
+dirk14-m6-one-one-node-local-constant-gram-clean-exits 6
+Verified 3 direct mathematical endpoint manifests and all entries.
+1237 literal degree-three/four and already-anchored degree-four/five primitives [(120, 92), (90, 274), (60, 117), (30, 708)]
+1361 literal degree-three/four and already-anchored degree-four/five primitives [(120, 1027), (90, 762), (60, 1333), (30, 1033)]
+202751 literal degree-three/four and already-anchored degree-four/five primitives [(120, 75071), (90, 94300), (60, 166167), (30, 43408)]
+202987 literal degree-three/four and already-anchored degree-four/five primitives [(120, 131877), (90, 127493), (60, 167497), (30, 168914)]

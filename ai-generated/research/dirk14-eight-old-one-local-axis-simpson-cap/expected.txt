@@ -1,0 +1,1 @@
+Exact true D3 Simpson rule, D4 normalization, and separated next D4 hull obstruction.

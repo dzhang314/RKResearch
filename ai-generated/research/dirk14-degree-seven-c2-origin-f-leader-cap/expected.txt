@@ -1,0 +1,3 @@
+origin-split separated predecessor determinant forces sigma=12/7
+early origin cubic contact: nonzero Bezout; late origin actual Af: determinant 1/49000
+co-site quiet: exact Lobatto primitive, nonzero at both interior leaders

@@ -1,0 +1,2 @@
+co-site first quiet quotient: Radau quartic, degree-six predecessor moments
+original undivided pure-suffix obstruction: -2 t^4 (t-1)^4 (7t^2-7t+2)/3675

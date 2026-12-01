@@ -1,0 +1,6 @@
+dirk14-m6-two-two-live-bw-gram-formal-clean-profile 6
+dirk14-m6-original-low-core-exits 8
+Verified 2 direct mathematical endpoint manifests and all entries.
+Formal Gram/cardinal input exact replay matched 55cab515edb9b89c73d87d6b876c8cdb52f95290663008fb53c3a0bbd0d5e107
+Two distinct signed ordinary classes: exact raw square moments 310 128
+Paid cubic and locked scalar moments: stages 12 13 scalar 8 9

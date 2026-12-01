@@ -1,0 +1,1 @@
+Only the separated square-height ratio r=-1 survives the second; its true affine third scalar requires z=0, a collision.

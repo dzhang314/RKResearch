@@ -1,0 +1,9 @@
+# exact Mathlib revision fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+batch	module	canonicalSourceRelativeToMathlib	sha256
+1	Mathlib.Data.Nat.Factorial.Cast	Mathlib/Data/Nat/Factorial/Cast.lean	45c19d981bac79711fe4f4bd992bf0ffee1bb761a686e355d4690cb01be64d39
+1	Mathlib.Data.Nat.Choose.Cast	Mathlib/Data/Nat/Choose/Cast.lean	a31b3e95c04d161eb1f2c542b5b0b8bbcaaee7163586d107eac760d64bdf8e82
+1	Mathlib.Data.Nat.Choose.Vandermonde	Mathlib/Data/Nat/Choose/Vandermonde.lean	8de2eb7a3b6a5d8c802cffbd8a4ea09acb8daef85d5da7087130d1d59fca9734
+2	Mathlib.Tactic.Positivity.Finset	Mathlib/Tactic/Positivity/Finset.lean	4e6869cbaef239b2a37e8bff758c15d6e4b000d197d3020801fdf136b7c464fc
+2	Mathlib.Tactic.Positivity	Mathlib/Tactic/Positivity.lean	d8c5ebffa9aa44b8563391152c640bbdc909040a9f1677df970496df0885f291
+2	Mathlib.Algebra.Polynomial.HasseDeriv	Mathlib/Algebra/Polynomial/HasseDeriv.lean	db4c8261d7487050957e7362f453daeb5b96e3befd96a5f37806031b41e0f28d
+3	Mathlib.Algebra.Polynomial.Taylor	Mathlib/Algebra/Polynomial/Taylor.lean	9d5c9cd0fffb0cf987e7396e84d454eb2b484dcff6781f61b9d528759ddd784c

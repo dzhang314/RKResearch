@@ -1,0 +1,3 @@
+'PureTailReceipt.exactAntepenultimateIntegrals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PureTailReceipt.exactPenultimateIntegrals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PureTailReceipt.exactRankFactor' depends on axioms: [propext, Classical.choice, Quot.sound]

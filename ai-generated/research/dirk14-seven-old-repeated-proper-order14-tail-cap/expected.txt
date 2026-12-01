@@ -1,0 +1,2 @@
+Exact quadratic penultimate contact forces z=3y for positive z.
+Exact actual top-three cross factor: 3 a^2 y (3y-a)^3 / (16 (y-a)).

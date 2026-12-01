@@ -1,0 +1,26 @@
+dirk14-m6-one-one-node-local-constant-two-shared-rrr-regular-fourth-zero-fifth-exact-norm 8
+dirk14-m6-one-one-node-local-constant-cleanless-menu 6
+dirk14-m6-one-one-node-local-constant-raw-boundaries 5
+dirk14-m6-one-one-node-local-constant-two-sided-third 6
+dirk14-m6-one-one-node-local-constant-two-shared-rrr-regular-fourth-zero-fifth-singular-exclusion 10
+dirk14-m6-one-one-node-local-constant-two-shared-arr-regular-fourth-zero-fifth-exclusion 9
+dirk14-m6-one-one-node-local-constant-two-shared-arr-marked-fourth-zero-fifth-exclusion 8
+dirk14-m6-one-one-node-local-constant-shared-formal-cardinal-regular-budget 5
+dirk14-m6-one-one-node-local-constant-three-shared-three-three-exclusion 6
+dirk14-m6-one-one-node-local-constant-gram-clean-exits 6
+Verified 10 direct mathematical endpoint manifests and all entries.
+universal exact old-clock and ratio content divisions; weighted degree 11 and outer bound 412
+r^64 dilation
+(r+1)^40 by normalized zero, simple, and infinite clauses
+(r-2)^8(2r-1)^8 simple zero lifts
+M^16 with exact second-order centering at infinity; J^8 by first-order infinity
+golden-ratio power 4 by exact simple zero
+S^8 from the unique exact algebraic double root; coefficient-square to second order
+202751 15 degree-412 norms, 15 degree-140 exact quotients
+202751 30 J (3,12), 30 K (4,16), 180 S (3,16) nonzero true clock determinants
+202751 2100 guarded fourth/scale lifts, 4200 true marked and 2100 regular (2,3) sixth rejects
+202751 degree-140 coefficient stream 27ecf4056a455116c1a6f11d81eeadd300dd34a3999a8dd10dc3598c7ba27ef2
+202987 15 degree-412 norms, 15 degree-140 exact quotients
+202987 30 J (3,12), 30 K (4,16), 180 S (3,16) nonzero true clock determinants
+202987 2100 guarded fourth/scale lifts, 4200 true marked and 2100 regular (2,3) sixth rejects
+202987 degree-140 coefficient stream b4ba7a7b8d2cbb467ce15149e804f4b46a1006fbb1b760ff452f3f4d2d0b48b0

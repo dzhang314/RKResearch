@@ -1,0 +1,3 @@
+Exact earliest quiet determinant at r=17/100: only the three old collision clocks are zeros; both low-feature poles fail the undivided primitive test.
+Exact intrinsic density rank five already on the displayed literal prefix; the augmented fixed-geometry rank is seven.
+Both moving-detector coefficients vanish exactly; the cleared last-height equation's only root is the excluded feature pole.

@@ -1,0 +1,4 @@
+p=1,t=2,s=3,tau=10: exact r determinant degree 3 after all live distinct factors; unique quartic completion
+actual next single-innovation read on W 3 gcd with actual free four-node factor 0
+exact cardinal guards [((19663265/6531468, 126210857/41922955), 1)]
+all four actual free scalar roots are real and simple separated; all ten physical cardinal masses live with signs [1, 1, -1, -1, 1, -1, 1, 1, 1, 1]

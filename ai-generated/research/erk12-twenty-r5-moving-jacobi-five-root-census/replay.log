@@ -1,0 +1,6 @@
+exact root 0 early labels (7, 4, 1, 6) old rho,r 5 2 guards a,b (1, 3) six tails, min abs 1.20125530632632e-13
+exact root 1 early labels (6, 4, 5, 7) old rho,r 5 2 guards a,b (1, 3) six tails, min abs 1.2479531036766103e-11
+exact root 2 early labels (7, 2, 4, 3) old rho,r 6 5 guards a,b (1, 2) six tails, min abs 4.6991588029102634e-11
+exact root 4 early labels (5, 2, 3, 7) old rho,r 6 4 guards a,b (1, 2) six tails, min abs 6.647016545626291e-13
+exact root 5 early labels (6, 4, 5, 1) old rho,r 5 2 guards a,b (1, 3) six tails, min abs 1.0145556938745898e-11
+PASS: five actual guarded exact roots, thirty genuine depth-five tail vetoes

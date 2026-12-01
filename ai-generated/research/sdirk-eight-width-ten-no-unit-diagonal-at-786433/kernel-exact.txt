@@ -1,0 +1,1 @@
+kernel source: nonlinear residue accounting, relative finite-pair accounting and 786433 endpoint height implication

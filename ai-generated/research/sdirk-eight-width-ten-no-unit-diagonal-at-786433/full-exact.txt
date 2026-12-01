@@ -1,0 +1,29 @@
+original local coefficient gcd = -32 u^6 beta^3 j^2
+rank-regular rational fourth and B [(23, 12, 12), (23, 12, 12), (6, 8, 8), (10, 8, 8)] local [(4, 14, 0), (4, 14, 0), (4, 14, 0), (4, 14, 0), (0, 14, 0), (0, 14, 0), (0, 14, 0), (0, 14, 0)]
+raw first full (79, 58, 44) 161890
+primitive original inputs 35789363515af471cb659fc00596baaa2c3bf914711937938f5c98f8d11bef42 c5127a9ec6b5962064176d43267d8e0b680096b2a3fc657a6e9fcdd7c3bc1f5e 0d14a821f157583f435c000286661868e3e3d4951d803a5c1c1a5342152bb1c0 a61e3c596f3782962909c19ae92ac4348e9361f070f8231a559a9e9dbbdc1109
+original local coefficient gcd = -32 u^6 beta^3 j^2
+clock-row-pairs integer even/odd tensors fc314bfc75a4a9b46962bd932a1399504751e19e7d1df051610a18065dd9f7d6 1853d66901317db7151bec516c7a5af661c6821f3f688045d14a2161fdd32be9 80dcf20f8a2dc3b29e6311f8d280b32a1803d5d422f4e43d61bef9e7b9b5c501 29177b71bf4fde2e228b5bfcf540939595b2faca72b6257fa3d75c110f682c77 02fc8312a52d9b66f74e819b4513f48bcf801bf721910d0de500afd620d03065 6af50cee0fa2e6c2c3011d9e0c084400414ac32e8fa60a82a1c903db9415b89d
+even-fit-pairs integer even/odd tensors e38b14a0da83765976ab8ea74669dd349c8a84f14e9e4aaa048e46b8d3b2493b fb8ce778bc6774a75f76c39457871f376dd583d557c8fa11fa6bdfdc31b33cde f8607c8321b4667afb5187b296429efaa31588da4f577a0a613a95f45a2bac7a bf721347be156dedec73519da44902ed52f9860643f960877d2a684b8e31b474 f0382ddae2787fa0b571353900d4fe10edec7761b18eeb5023622f83f54eff36 4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945
+original cubic x quartic field: S has degree 18 in opposite ratio; G,H-,H+ identically zero; monic degrees 3,4
+saturated collision identity on gamma,r: exact G=A B, E=A^2 D; degrees A,B,K(e=0) (5, 8) (11, 21) (68, 72)
+section tape clock [('retained', 64932), ('PRS1', 48), ('PRS3', 554), ('nonseparating', 2)]
+section tape even [('retained', 64932), ('PRS1', 48), ('PRS3', 554), ('nonseparating', 2)]
+whole original same-point fibre: gamma degree, projected S/G degree, remaining finite bidegrees, projective line gcd degree and extra endpoint 2 270 [(1, 1)] 0 False
+complete colliding classes, unit product B²K at the only actual residue pair 2 [741870, 754625]
+whole original same-point fibre: gamma degree, projected S/G degree, remaining finite bidegrees, projective line gcd degree and extra endpoint 4 270 [(1, 1)] 0 False
+complete colliding classes, unit product B²K at the only actual residue pair 4 [424436, 569620, 155420, 347805]
+whole original same-point fibre: gamma degree, projected S/G degree, remaining finite bidegrees, projective line gcd degree and extra endpoint 6 270 [(1, 1)] 0 False
+complete colliding classes, unit product B²K at the only actual residue pair 6 [271241, 83962, 411623, 245887, 483099, 773406]
+whole original same-point fibre: gamma degree, projected S/G degree, remaining finite bidegrees, projective line gcd degree and extra endpoint 7 269 [] 1 False
+degree seven only at [sigma:pi:z]=[0:1:0]; authentic pi-leading G slope unit, E value [74508, 408317, 330208, 9626, 784454, 349187, 604943]
+whole original same-point fibre: gamma degree, projected S/G degree, remaining finite bidegrees, projective line gcd degree and extra endpoint 12 270 [(18, 1)] 0 False
+complete Gaussian-j field all 18 lifts, opposite-ratio degree, residual singular-pair count 18 0
+complete original primitive Gaussian-j gamma resultant [1, -180, 11250, -343740, 5921910, -61948800, 407646000, -1701000000, 4433486400, -6943104000, 6096384000, -2667168000, 444528000]
+whole original same-point fibre: gamma degree, projected S/G degree, remaining finite bidegrees, projective line gcd degree and extra endpoint 15 270 [(1, 1)] 0 False
+complete colliding classes, unit product B²K at the only actual residue pair 15 [96934, 442068, 521064, 584840, 136001, 663725, 133961, 77500, 262200, 110292, 50423, 629793, 639921, 349975, 106739]
+whole original same-point fibre: gamma degree, projected S/G degree, remaining finite bidegrees, projective line gcd degree and extra endpoint 20 270 [(1, 1)] 0 False
+complete colliding classes, unit product B²K at the only actual residue pair 20 [508381, 617262, 51828, 161499, 437632, 463215, 710901, 658582, 417297, 121870, 318912, 190696, 274829, 30650, 224517, 603198, 162232, 604473, 279298, 611282]
+whole original same-point fibre: gamma degree, projected S/G degree, remaining finite bidegrees, projective line gcd degree and extra endpoint 23 270 [(1, 1)] 0 False
+complete colliding classes, unit product B²K at the only actual residue pair 23 [508582, 8386, 645043, 371927, 17763, 329030, 725777, 8582, 442290, 221941, 708492, 679317, 397023, 142592, 552238, 74391, 438287, 293694, 56189, 754117, 195210, 541711, 458303]
+all eight nonlinear residue factors excluded at 786433; the linear sixth tube is separate; no origin or negative-valuation inference

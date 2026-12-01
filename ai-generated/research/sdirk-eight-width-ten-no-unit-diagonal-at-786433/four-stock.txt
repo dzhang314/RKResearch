@@ -1,0 +1,42 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+'RKCert.Portable.SDIRK8WidthTenAllResidueUnits.nonlinearFieldAccounting' does not depend on any axioms
+'RKCert.Portable.SDIRK8WidthTenAllResidueUnits.finitePairAccounting' does not depend on any axioms
+'RKCert.Portable.SDIRK8WidthTenAllResidueUnits.endpointHeight' depends on axioms: [propext, Quot.sound]
+RKCert.Portable.SDIRK8WidthTenAllResidueUnits.nonlinearFieldAccounting :
+  [2, 4, 6, 15, 20, 23].sum = 70 ∧ 1 + 7 + 12 + 70 = 90
+RKCert.Portable.SDIRK8WidthTenAllResidueUnits.finitePairAccounting : 6 + 18 = 24
+RKCert.Portable.SDIRK8WidthTenAllResidueUnits.endpointHeight (a b : Int) (ha : a ≠ 0) (hb : b ≠ 0)
+  (h : 786433 ∣ a ∨ 786433 ∣ b) : 786433 ≤ a.natAbs ∨ 786433 ≤ b.natAbs
+all three residue-accounting and endpoint-height theorems imported
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+'RKCert.Portable.SDIRK8WidthTenAllResidueUnits.nonlinearFieldAccounting' does not depend on any axioms
+'RKCert.Portable.SDIRK8WidthTenAllResidueUnits.finitePairAccounting' does not depend on any axioms
+'RKCert.Portable.SDIRK8WidthTenAllResidueUnits.endpointHeight' depends on axioms: [propext, Quot.sound]
+RKCert.Portable.SDIRK8WidthTenAllResidueUnits.nonlinearFieldAccounting :
+  [2, 4, 6, 15, 20, 23].sum = 70 ∧ 1 + 7 + 12 + 70 = 90
+RKCert.Portable.SDIRK8WidthTenAllResidueUnits.finitePairAccounting : 6 + 18 = 24
+RKCert.Portable.SDIRK8WidthTenAllResidueUnits.endpointHeight (a b : Int) (ha : a ≠ 0) (hb : b ≠ 0)
+  (h : 786433 ∣ a ∨ 786433 ∣ b) : 786433 ≤ a.natAbs ∨ 786433 ≤ b.natAbs
+all three residue-accounting and endpoint-height theorems imported
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'RKCert.Portable.SDIRK8WidthTenAllResidueUnits.nonlinearFieldAccounting' does not depend on any axioms
+'RKCert.Portable.SDIRK8WidthTenAllResidueUnits.finitePairAccounting' does not depend on any axioms
+'RKCert.Portable.SDIRK8WidthTenAllResidueUnits.endpointHeight' depends on axioms: [propext, Quot.sound]
+RKCert.Portable.SDIRK8WidthTenAllResidueUnits.nonlinearFieldAccounting :
+  [2, 4, 6, 15, 20, 23].sum = 70 ∧ 1 + 7 + 12 + 70 = 90
+RKCert.Portable.SDIRK8WidthTenAllResidueUnits.finitePairAccounting : 6 + 18 = 24
+RKCert.Portable.SDIRK8WidthTenAllResidueUnits.endpointHeight (a b : Int) (ha : a ≠ 0) (hb : b ≠ 0)
+  (h : 786433 ∣ a ∨ 786433 ∣ b) : 786433 ≤ a.natAbs ∨ 786433 ≤ b.natAbs
+all three residue-accounting and endpoint-height theorems imported
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+'RKCert.Portable.SDIRK8WidthTenAllResidueUnits.nonlinearFieldAccounting' does not depend on any axioms
+'RKCert.Portable.SDIRK8WidthTenAllResidueUnits.finitePairAccounting' does not depend on any axioms
+'RKCert.Portable.SDIRK8WidthTenAllResidueUnits.endpointHeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKCert.Portable.SDIRK8WidthTenAllResidueUnits.nonlinearFieldAccounting :
+  [2, 4, 6, 15, 20, 23].sum = 70 ∧ 1 + 7 + 12 + 70 = 90
+RKCert.Portable.SDIRK8WidthTenAllResidueUnits.finitePairAccounting : 6 + 18 = 24
+RKCert.Portable.SDIRK8WidthTenAllResidueUnits.endpointHeight (a b : Int) (ha : a ≠ 0) (hb : b ≠ 0)
+  (h : 786433 ∣ a ∨ 786433 ∣ b) : 786433 ≤ a.natAbs ∨ 786433 ≤ b.natAbs
+all three residue-accounting and endpoint-height theorems imported

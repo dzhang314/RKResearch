@@ -1,0 +1,7 @@
+double middle physical linear labelling fixture 7 (-2) diagonal 33391/1650 consecutive feed (-12291/550)
+double middle physical linear labelling fixture (-2) 7 diagonal (-1741/825) consecutive feed 12291/550
+positive order-eight Euler-extrapolation control: [1, 1, 2, 4, 9, 20, 48, 115] total 200 distinct rooted conditions
+independent deliberately broken weight rejected at ordinary rooted tree 1:0
+genuine quadratic-field constructor control: forbidden opening guard
+genuine quadratic-field constructor control: clock Segre
+four pre-existing complete Segre intersections pass both calibrations and fail the actual fourth: [(761, 683), (683, 761), (393, 34), (34, 393)]

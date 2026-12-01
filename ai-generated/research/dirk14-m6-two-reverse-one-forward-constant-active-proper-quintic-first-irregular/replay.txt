@@ -1,0 +1,6 @@
+dirk14-m6-two-reverse-one-forward-constant-active-esquare-structure 5
+dirk14-m6-two-reverse-one-forward-constant-active-origin-zero-scalar-exclusion 5
+dirk14-m6-two-reverse-one-forward-constant-nine-early-exclusion 6
+dirk14-m6-two-reverse-one-forward-constant-regular-complete 6
+dirk14-m6-two-two-saturated-zero-pool-reverse-cubic-exclusion 6
+Verified 5 direct mathematical endpoint manifests and all entries.

@@ -1,0 +1,48 @@
+Uniform original scalar geometry and live signed cardinal weights, signs by squared site [1, 1, 1, 1, -1, 1]
+Literal centered moving pair and primitive pivot guarded; degree-14 scalar defect strictly varies.
+Exact genuinely moved first radius / last-radius square / pair U 111/200 729276749/972812269 888264525752721/10750237286001010
+retained D1 (4, 4)
+retained D2 (8, 8)
+retained D3 (12, 12)
+retained D4 (16, 16)
+retained D5 (20, 20)
+retained D6 (24, 24)
+original localized D1 (29, 29)
+genuine h on Z7 (32, 32)
+genuine h on shallow Z8 (33, 33)
+raw D2 on shallow Z8 (34, 34)
+True h image dimension after shallow conditions 3 remaining kernel 11
+True generic action coefficient rank candidate 2
+Pivot, augmented degrees, common and pole overlap 2 [3, 3] 2 2
+Specialized full undivided rank (41, 41)
+Both true next Z7 actions pass independently.
+Actual h on P6 shallow test sign -1
+D3 affine remainder rank / affine pole RHS live 2 True
+First nonzero literal reduced D3 determinant index/sign 1 -1
+D3 remainder symbolic gcd degree 0
+Both untied c^8 identities hold literally; actual h and D2 reads are nonzero.
+Literal count, total through eleven, size-twelve fail/total, and first failure 3047 1814 4766 (12, ((), (), (), (((), (), (), (), (), ()),)))
+All 67 shallow cubic reads and all 336 retained max-child-seven reads pass.
+Exact genuinely moved first radius / last-radius square / pair U 9/16 4570109/6079645 40916185713/418948509490
+retained D1 (4, 4)
+retained D2 (8, 8)
+retained D3 (12, 12)
+retained D4 (16, 16)
+retained D5 (20, 20)
+retained D6 (24, 24)
+original localized D1 (29, 29)
+genuine h on Z7 (32, 32)
+genuine h on shallow Z8 (33, 33)
+raw D2 on shallow Z8 (34, 34)
+True h image dimension after shallow conditions 3 remaining kernel 11
+True generic action coefficient rank candidate 2
+Pivot, augmented degrees, common and pole overlap 2 [3, 3] 2 2
+Specialized full undivided rank (41, 41)
+Both true next Z7 actions pass independently.
+Actual h on P6 shallow test sign -1
+D3 affine remainder rank / affine pole RHS live 2 True
+First nonzero literal reduced D3 determinant index/sign 1 -1
+D3 remainder symbolic gcd degree 0
+Both untied c^8 identities hold literally; actual h and D2 reads are nonzero.
+Literal count, total through eleven, size-twelve fail/total, and first failure 3047 1814 4766 (12, ((), (), (), (((), (), (), (), (), ()),)))
+All 67 shallow cubic reads and all 336 retained max-child-seven reads pass.

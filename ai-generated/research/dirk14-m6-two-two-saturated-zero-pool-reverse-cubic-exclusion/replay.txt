@@ -1,0 +1,7 @@
+dirk14-m6-two-two-zero-pool-seven-labels-unmatched 5
+Verified 1 direct mathematical endpoint manifests and all entries.
+universal rational signed determinant identity (12 terms): PASS
+1237: 60 proper, 45 endpoint; direct 210 determinants; products 164, 1183, total 1040
+1361: 60 proper, 45 endpoint; direct 210 determinants; products 881, 173, total 1342
+202751: 60 proper, 45 endpoint; direct 210 determinants; products 145337, 101624, total 127942
+202987: 60 proper, 45 endpoint; direct 210 determinants; products 51888, 200714, total 197010

@@ -1,0 +1,11 @@
+dirk14-m6-one-one-node-local-constant-cleanless-menu 6
+dirk14-m6-one-one-node-local-constant-raw-boundaries 5
+dirk14-m6-one-one-node-local-constant-two-sided-third 6
+dirk14-m6-one-one-node-local-constant-three-shared-four-zero-exclusion 7
+dirk14-m6-one-one-node-local-constant-three-shared-two-two-exclusion 6
+Verified 5 direct mathematical endpoint manifests and all entries.
+1237 30 true AAR prefixes, all 90 pure fourths (clock 0 or either earlier mark) fail
+202751 30 true AAR prefixes, all 90 pure fourths (clock 0 or either earlier mark) fail
+202751 60 proper-pure fifths give a fixed distinct earlier fourth and a full-degree squarefree guarded pole quadratic
+202987 30 true AAR prefixes, all 90 pure fourths (clock 0 or either earlier mark) fail
+202987 60 proper-pure fifths give a fixed distinct earlier fourth and a full-degree squarefree guarded pole quadratic

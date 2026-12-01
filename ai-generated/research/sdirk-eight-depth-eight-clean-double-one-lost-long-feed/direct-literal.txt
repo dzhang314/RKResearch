@@ -1,0 +1,2 @@
+literal Vandermonde and exact two donor slopes, matching both squared residues on all components 1031
+literal Vandermonde and exact two donor slopes, matching both squared residues on all components 10009

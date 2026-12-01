@@ -1,0 +1,2 @@
+complete place 1031 316 gamma factors [1, 2, 2, 6, 31] full cubic x pivot, ten separate clocks, eight live solved weights and both nonzero individual squares on both donor assignments
+complete place 10009 992 gamma factors [1, 1, 9, 12, 19] full cubic x pivot, ten separate clocks, eight live solved weights and both nonzero individual squares on both donor assignments

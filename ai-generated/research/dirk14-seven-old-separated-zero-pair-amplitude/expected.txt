@@ -1,0 +1,4 @@
+Exact scalar squared radial root, repeated U clock 965/1287 5902/70455
+Base co-site row difference and all nine terminal charge directions checked on the 37 true low profiles.
+Sharp limitation in the restored chart: a genuine size-fifteen original tree changes at amplitudes 1 and -2.
+All-tree invariance through fourteen follows from the single-large-child induction in README.md.

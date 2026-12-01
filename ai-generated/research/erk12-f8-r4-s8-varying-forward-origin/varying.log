@@ -1,0 +1,10 @@
+sign 1 signed bidegrees F,slope1,rhs1,slope2,rhs2,horizon-eliminant [(20, 16), (18, 13), (19, 14), (20, 13), (21, 14), (39, 27)]
+actual matched fifth primitive degrees 3 3
+matched fifth numerator monic coefficients high-to-low: [1, 39*sqrt(3)/115 + 204/115, 17*sqrt(3)/115 + 142/115, 39/115 - sqrt(3)/115]
+matched fifth denominator monic coefficients high-to-low: [1, 4*sqrt(3)/13 + 59/26, 2*sqrt(3)/13 + 49/26, 1/2]
+sign -1 signed bidegrees F,slope1,rhs1,slope2,rhs2,horizon-eliminant [(20, 16), (18, 13), (19, 14), (20, 13), (21, 14), (39, 27)]
+actual matched fifth primitive degrees 3 3
+matched fifth numerator monic coefficients high-to-low: [1, 204/115 - 39*sqrt(3)/115, 142/115 - 17*sqrt(3)/115, sqrt(3)/115 + 39/115]
+matched fifth denominator monic coefficients high-to-low: [1, 59/26 - 4*sqrt(3)/13, 49/26 - 2*sqrt(3)/13, 1/2]
+split root 82062379 preserved h-degrees 16 27 modular ell resultant degree 708 matched quotient determinant 659956914
+split root 917937628 preserved h-degrees 16 27 modular ell resultant degree 708 matched quotient determinant 594818722

@@ -1,0 +1,7 @@
+dirk14-m6-original-low-core-exits 8
+dirk14-m6-two-two-live-bw-gram-formal-clean-profile 6
+dirk14-m6-two-two-saturated-zero-pool-reverse-cubic-exclusion 6
+dirk14-m6-invariant-fourth-two-nonzero-core-clocks 6
+Verified 4 direct mathematical endpoint manifests and all entries.
+Full-live nonconstant trace support patterns on raw counts 2/3/4 [[], [], [(2, 36), (4, 24)]]
+Four-distinct barycentric, signed division and local null-Gram identities 120

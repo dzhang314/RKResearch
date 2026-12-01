@@ -1,5 +1,7 @@
 # A truthful quartic weighted \(p\) observation still cannot close the seven-old splice
 
+> **Erratum.** The pure-cubic truthful-average exclusion below used an incorrect physical leaf after rescaling. That part of the exclusion is withdrawn pending a corrected proof. [Current scope and correction](../erk12-f8-four-shared-truthful-horizon-erratum/README.md).
+
 Retain the actual \(F_8\) guarded dense-five
 forward family and the original three signed
 old pairs and four shared scalar observations

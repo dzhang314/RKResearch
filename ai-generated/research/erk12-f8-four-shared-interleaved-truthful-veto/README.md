@@ -1,5 +1,7 @@
 # A truthful quartic weighted p average still cannot accommodate a real interleave
 
+> **Erratum.** The pure-cubic truthful-average exclusion below inherits an incorrect physical leaf after rescaling. That part of the exclusion is withdrawn pending a corrected proof. [Current scope and correction](../erk12-f8-four-shared-truthful-horizon-erratum/README.md).
+
 Keep the precise guarded seven-old F8 architecture
 and folds from the
 [truthful weighted p veto](../erk12-f8-four-shared-truthful-average-veto).

@@ -1,0 +1,46 @@
+STOCK 4.36.0
+'RKResearch.Certified.Graded.ERK12.QZeroSquare.checkPair_of_three_memos' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.ERK12.QZeroSquare.checkPair_of_two_memos' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.ERK12.QZeroSquare.checkPair_of_memo' depends on axioms: [propext, Quot.sound]
+4.36.0 ERK12QZeroSquareMemoPair01
+'RKResearch.Certified.Graded.ERK12.QZeroSquare.memo_pair_0_1' depends on axioms: [propext, Quot.sound]
+4.36.0 ERK12QZeroSquareMemoPair02
+'RKResearch.Certified.Graded.ERK12.QZeroSquare.memo_pair_0_2' depends on axioms: [propext, Quot.sound]
+4.36.0 ERK12QZeroSquareMemoPair03
+'RKResearch.Certified.Graded.ERK12.QZeroSquare.memo_pair_0_3' depends on axioms: [propext, Quot.sound]
+4.36.0 ERK12QZeroSquareMemoPair04
+'RKResearch.Certified.Graded.ERK12.QZeroSquare.memo_pair_0_4' depends on axioms: [propext, Quot.sound]
+4.36.0 ERK12QZeroSquareMemoPair10
+'RKResearch.Certified.Graded.ERK12.QZeroSquare.memo_pair_1_0' depends on axioms: [propext, Quot.sound]
+4.36.0 ERK12QZeroSquareMemoPair12
+'RKResearch.Certified.Graded.ERK12.QZeroSquare.memo_pair_1_2' depends on axioms: [propext, Quot.sound]
+4.36.0 ERK12QZeroSquareMemoPair13
+'RKResearch.Certified.Graded.ERK12.QZeroSquare.memo_pair_1_3' depends on axioms: [propext, Quot.sound]
+4.36.0 ERK12QZeroSquareMemoPair14
+'RKResearch.Certified.Graded.ERK12.QZeroSquare.memo_pair_1_4' depends on axioms: [propext, Quot.sound]
+4.36.0 ERK12QZeroSquareMemoPair20
+'RKResearch.Certified.Graded.ERK12.QZeroSquare.memo_pair_2_0' depends on axioms: [propext, Quot.sound]
+4.36.0 ERK12QZeroSquareMemoPair21
+'RKResearch.Certified.Graded.ERK12.QZeroSquare.memo_pair_2_1' depends on axioms: [propext, Quot.sound]
+4.36.0 ERK12QZeroSquareMemoPair23
+'RKResearch.Certified.Graded.ERK12.QZeroSquare.memo_pair_2_3' depends on axioms: [propext, Quot.sound]
+4.36.0 ERK12QZeroSquareMemoPair24
+'RKResearch.Certified.Graded.ERK12.QZeroSquare.memo_pair_2_4' depends on axioms: [propext, Quot.sound]
+4.36.0 ERK12QZeroSquareMemoPair30
+'RKResearch.Certified.Graded.ERK12.QZeroSquare.memo_pair_3_0' depends on axioms: [propext, Quot.sound]
+4.36.0 ERK12QZeroSquareMemoPair31
+'RKResearch.Certified.Graded.ERK12.QZeroSquare.memo_pair_3_1' depends on axioms: [propext, Quot.sound]
+4.36.0 ERK12QZeroSquareMemoPair32
+'RKResearch.Certified.Graded.ERK12.QZeroSquare.memo_pair_3_2' depends on axioms: [propext, Quot.sound]
+4.36.0 ERK12QZeroSquareMemoPair34
+'RKResearch.Certified.Graded.ERK12.QZeroSquare.memo_pair_3_4' depends on axioms: [propext, Quot.sound]
+4.36.0 ERK12QZeroSquareMemoPair40
+'RKResearch.Certified.Graded.ERK12.QZeroSquare.memo_pair_4_0' depends on axioms: [propext, Quot.sound]
+4.36.0 ERK12QZeroSquareMemoPair41
+'RKResearch.Certified.Graded.ERK12.QZeroSquare.memo_pair_4_1' depends on axioms: [propext, Quot.sound]
+4.36.0 ERK12QZeroSquareMemoPair42
+'RKResearch.Certified.Graded.ERK12.QZeroSquare.memo_pair_4_2' depends on axioms: [propext, Quot.sound]
+4.36.0 ERK12QZeroSquareMemoPair43
+'RKResearch.Certified.Graded.ERK12.QZeroSquare.memo_pair_4_3' depends on axioms: [propext, Quot.sound]
+4.36.0 ERK12QZeroSquareAllPairs
+'RKResearch.Certified.Graded.ERK12.QZeroSquare.all_square_box_pairs' depends on axioms: [propext, Quot.sound]

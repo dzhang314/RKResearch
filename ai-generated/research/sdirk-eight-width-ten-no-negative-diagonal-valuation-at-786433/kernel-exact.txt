@@ -1,0 +1,1 @@
+kernel source: six boundary multiplicities, nonzero P starting orders and explicit small unit slope denominators

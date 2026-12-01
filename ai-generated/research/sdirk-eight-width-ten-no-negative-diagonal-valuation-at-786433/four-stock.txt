@@ -1,0 +1,40 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+'RKCert.Portable.SDIRK8WidthTenNoNegativeValuation.supportMultiplicity' does not depend on any axioms
+'RKCert.Portable.SDIRK8WidthTenNoNegativeValuation.firstNonzeroPOrders' does not depend on any axioms
+'RKCert.Portable.SDIRK8WidthTenNoNegativeValuation.rationalSlopeDenominators' does not depend on any axioms
+RKCert.Portable.SDIRK8WidthTenNoNegativeValuation.supportMultiplicity :
+  12 * (5 + 2 * 2 + 3 * 2) + 3 * (1 + 14) + 3 * 15 = 270
+RKCert.Portable.SDIRK8WidthTenNoNegativeValuation.firstNonzeroPOrders : [12, 2, 16, 16, 16, 16].max? = some 16
+RKCert.Portable.SDIRK8WidthTenNoNegativeValuation.rationalSlopeDenominators :
+  Nat.gcd 786433 (2 * 3 * 4 * 5 * 8 * 22 * 262) = 1
+all three boundary multiplicity and denominator bookkeeping theorems imported
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+'RKCert.Portable.SDIRK8WidthTenNoNegativeValuation.supportMultiplicity' does not depend on any axioms
+'RKCert.Portable.SDIRK8WidthTenNoNegativeValuation.firstNonzeroPOrders' does not depend on any axioms
+'RKCert.Portable.SDIRK8WidthTenNoNegativeValuation.rationalSlopeDenominators' does not depend on any axioms
+RKCert.Portable.SDIRK8WidthTenNoNegativeValuation.supportMultiplicity :
+  12 * (5 + 2 * 2 + 3 * 2) + 3 * (1 + 14) + 3 * 15 = 270
+RKCert.Portable.SDIRK8WidthTenNoNegativeValuation.firstNonzeroPOrders : [12, 2, 16, 16, 16, 16].max? = some 16
+RKCert.Portable.SDIRK8WidthTenNoNegativeValuation.rationalSlopeDenominators :
+  Nat.gcd 786433 (2 * 3 * 4 * 5 * 8 * 22 * 262) = 1
+all three boundary multiplicity and denominator bookkeeping theorems imported
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'RKCert.Portable.SDIRK8WidthTenNoNegativeValuation.supportMultiplicity' does not depend on any axioms
+'RKCert.Portable.SDIRK8WidthTenNoNegativeValuation.firstNonzeroPOrders' does not depend on any axioms
+'RKCert.Portable.SDIRK8WidthTenNoNegativeValuation.rationalSlopeDenominators' does not depend on any axioms
+RKCert.Portable.SDIRK8WidthTenNoNegativeValuation.supportMultiplicity :
+  12 * (5 + 2 * 2 + 3 * 2) + 3 * (1 + 14) + 3 * 15 = 270
+RKCert.Portable.SDIRK8WidthTenNoNegativeValuation.firstNonzeroPOrders : [12, 2, 16, 16, 16, 16].max? = some 16
+RKCert.Portable.SDIRK8WidthTenNoNegativeValuation.rationalSlopeDenominators :
+  Nat.gcd 786433 (2 * 3 * 4 * 5 * 8 * 22 * 262) = 1
+all three boundary multiplicity and denominator bookkeeping theorems imported
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+'RKCert.Portable.SDIRK8WidthTenNoNegativeValuation.supportMultiplicity' does not depend on any axioms
+'RKCert.Portable.SDIRK8WidthTenNoNegativeValuation.firstNonzeroPOrders' does not depend on any axioms
+'RKCert.Portable.SDIRK8WidthTenNoNegativeValuation.rationalSlopeDenominators' does not depend on any axioms
+RKCert.Portable.SDIRK8WidthTenNoNegativeValuation.supportMultiplicity :
+  12 * (5 + 2 * 2 + 3 * 2) + 3 * (1 + 14) + 3 * 15 = 270
+RKCert.Portable.SDIRK8WidthTenNoNegativeValuation.firstNonzeroPOrders : [12, 2, 16, 16, 16, 16].max? = some 16
+RKCert.Portable.SDIRK8WidthTenNoNegativeValuation.rationalSlopeDenominators :
+  Nat.gcd 786433 (2 * 3 * 4 * 5 * 8 * 22 * 262) = 1
+all three boundary multiplicity and denominator bookkeeping theorems imported

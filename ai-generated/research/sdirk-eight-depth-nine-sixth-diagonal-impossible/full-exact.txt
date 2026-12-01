@@ -1,0 +1,9 @@
+original strict degree 536 full projection 540, removed physical factor (u-2)^4 ; original coefficient digest 01af24ddb539b6c8c3448b41f208fc7e42102d96e959ffde85242b45ea539fd8
+degree pattern 1009 [2, 2, 2, 3, 3, 9, 9, 20, 24, 32, 215, 215] retained 315
+degree pattern 1019 [4, 4, 4, 24, 24, 134, 171, 171] retained 32
+degree pattern 1021 [1, 1, 2, 2, 11, 11, 26, 482] retained 16
+degree pattern 1033 [1, 1, 2, 2, 4, 4, 4, 6, 6, 76, 76, 102, 252] retained 10
+degree pattern 1039 [3, 3, 30, 94, 203, 203] retained 2
+place 1009 u degree 2 opposite degrees 18/15, one linear gcd; original fourth pivot, all paid denominators and five coefficients nonzero
+place 1013 u degree 2 opposite degrees 18/15, one linear gcd; original fourth pivot, all paid denominators and five coefficients nonzero
+two explicit Bezout units and all exact factor-degree subset partitions verified

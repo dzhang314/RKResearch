@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "baseline": "b8ff9e658f2f094bab1b6ff3cb43cb11a391e67a",
+  "relativeTo": "ai-generated/research",
+  "lean": {
+    "release": "4.36.0",
+    "commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+  },
+  "projectImportsAlreadyInBaseline": {
+    "ERK12NativeAnchoredDerivativeFamily": {
+      "source": "ai-generated/research/erk12-native-anchored-derivative-family/ERK12NativeAnchoredDerivativeFamily.lean",
+      "sha256": "db361401e6a67a8643cd296abe459af28fcd02e16b3fd41b2ea07e8123666533"
+    },
+    "ERK12NativeAnchoredScalarAdvance": {
+      "source": "ai-generated/research/erk12-native-anchored-scalar-advance/ERK12NativeAnchoredScalarAdvance.lean",
+      "sha256": "1de63fe184924ebb2567c33befe6ea4708c6d4e209145a2977515543303f73bf"
+    },
+    "ERK12NativeAnchoredScalarSurjection": {
+      "source": "ai-generated/research/erk12-native-anchored-scalar-surjection/ERK12NativeAnchoredScalarSurjection.lean",
+      "sha256": "4dbab459036fa5ff996e09158374151e5f89b4a570acf073249cb18f50833c7c"
+    },
+    "ERK12NativeFixedCompletionJacobi": {
+      "source": "ai-generated/research/erk12-native-fixed-completion-jacobi/ERK12NativeFixedCompletionJacobi.lean",
+      "sha256": "96662794691335ae3fb50ab19148d77de22091dfc01a3850f0986918401d2954"
+    },
+    "ERK12NativeFixedOriginMonomialSwitch": {
+      "source": "ai-generated/research/erk12-native-fixed-origin-monomial-switch/ERK12NativeFixedOriginMonomialSwitch.lean",
+      "sha256": "a7bf2a94151c7754ce0c248d76203a6e96afa74b28ee162ba1805c2ea3a31002"
+    },
+    "ERK12NativeNonzeroReadSmallFlagProfile": {
+      "source": "ai-generated/research/erk12-native-nonzero-read-small-flag-profile/ERK12NativeNonzeroReadSmallFlagProfile.lean",
+      "sha256": "8db8761dd71b47087b8d36e8d4a211059d593901ac353bd1900154189de2bb22"
+    },
+    "ERK12NativeZeroReadSmallFlagProfile": {
+      "source": "ai-generated/research/erk12-native-zero-read-small-flag-profile/ERK12NativeZeroReadSmallFlagProfile.lean",
+      "sha256": "b11e9573c43fd3e7e8aa913c2340b49f44462814f8a42c7ef95a87ba9de14e87"
+    },
+    "ERK12WidthEighteenQZeroR3FifthOpeningPayment": {
+      "source": "ai-generated/research/erk12-eighteen-native-qzero-r3-fifth-opening-payment/ERK12WidthEighteenQZeroR3FifthOpeningPayment.lean",
+      "sha256": "307fcbdf9b6f6b64eba724df06e665734d552e9beb56b0a8a421ce22a3e9acb9"
+    },
+    "ERKNativeAnchoredFixedProfilePole": {
+      "source": "ai-generated/research/erk12-native-anchored-fixed-profile-pole/ERKNativeAnchoredFixedProfilePole.lean",
+      "sha256": "1b007d137b1fcee7acee7556814eb48ec6bb4de84fa329a0905b6261e8286aa5"
+    }
+  },
+  "directExternalImportsOfDelta": [
+    "Mathlib.Algebra.Polynomial.Div",
+    "Mathlib.LinearAlgebra.Dimension.Constructions",
+    "Mathlib.LinearAlgebra.Prod",
+    "Mathlib.Tactic.LinearCombination",
+    "Mathlib.Tactic.NormNum",
+    "Mathlib.Tactic.Ring"
+  ],
+  "orderedSources": [
+    {
+      "module": "ERK12NativeAnchoredOneFreeSurjection",
+      "source": "erk12-native-anchored-one-free-surjection/ERK12NativeAnchoredOneFreeSurjection.lean",
+      "sha256": "103396f5ff86980d456f6fb5cfabd27df21c07dc345e30613ceff7d08d25eeaf",
+      "imports": [
+        "ERKNativeAnchoredFixedProfilePole",
+        "ERK12NativeAnchoredScalarAdvance",
+        "Mathlib.LinearAlgebra.Dimension.Constructions",
+        "Mathlib.LinearAlgebra.Prod"
+      ]
+    },
+    {
+      "module": "ERK12NativeFixedJacobiPowerNormalization",
+      "source": "erk12-native-fixed-jacobi-power-normalization/ERK12NativeFixedJacobiPowerNormalization.lean",
+      "sha256": "834fdfe8fffe83df0a9ad307578a9753148fb0ec7f1ccd7fd3a2414781be3617",
+      "imports": [
+        "ERK12NativeNonzeroReadSmallFlagProfile",
+        "ERK12NativeFixedCompletionJacobi",
+        "Mathlib.Tactic.LinearCombination",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    {
+      "module": "ERK12NativeFixedJacobiEndpointDivision",
+      "source": "erk12-native-fixed-jacobi-endpoint-division/ERK12NativeFixedJacobiEndpointDivision.lean",
+      "sha256": "2086ea1d93c39f6f266bfb1b95e5504830f97e7f726ccd53fac9b47c90e6a1c8",
+      "imports": [
+        "ERK12NativeFixedCompletionJacobi",
+        "Mathlib.Algebra.Polynomial.Div",
+        "Mathlib.Tactic.LinearCombination",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    {
+      "module": "ERK12NativeFixedJacobiPowerSwitch",
+      "source": "erk12-native-fixed-jacobi-power-switch/ERK12NativeFixedJacobiPowerSwitch.lean",
+      "sha256": "a550c62ecad65b489916c02e7d444911cde1f5d152bc9d8240b88cc19c28bc8d",
+      "imports": [
+        "ERKNativeAnchoredFixedProfilePole",
+        "ERK12NativeFixedJacobiEndpointDivision",
+        "ERK12NativeAnchoredDerivativeFamily",
+        "Mathlib.Tactic.LinearCombination",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    {
+      "module": "ERK12NativeFixedOneFreeOpeningExit",
+      "source": "erk12-native-fixed-one-free-opening-exit/ERK12NativeFixedOneFreeOpeningExit.lean",
+      "sha256": "115beb256f944c9b8e334491ecfc0314150da7a428f2cfd28f8b318a1ef0e566",
+      "imports": [
+        "ERK12NativeZeroReadSmallFlagProfile",
+        "ERK12NativeFixedOriginMonomialSwitch",
+        "ERK12NativeFixedJacobiPowerNormalization",
+        "ERK12NativeFixedJacobiPowerSwitch",
+        "Mathlib.Tactic.NormNum"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenQZeroR3OneOpeningMark",
+      "source": "erk12-eighteen-native-qzero-r3-one-opening-mark/ERK12WidthEighteenQZeroR3OneOpeningMark.lean",
+      "sha256": "e02c00d4293125ba44d4367ab84057f759c9cbe909ccfeee793471d57e59ff0c",
+      "imports": [
+        "ERK12WidthEighteenQZeroR3FifthOpeningPayment",
+        "ERK12NativeAnchoredOneFreeSurjection",
+        "ERK12NativeAnchoredScalarSurjection",
+        "ERK12NativeFixedOneFreeOpeningExit"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+Exact regular M02 liveness and M11/cubic identity.
+Unique real early square, guarded in (15/100,16/100).
+The even support column cannot vanish off the old polar locus.
+Exact remaining regular compatibility degree: 5
+Guarded denominators are units modulo the compatibility polynomial.
+Last physical arm ratio: gcd degrees 0 (fourth square), 0 (other two squares).
+No regular moving-radius local-D1 chart of order twelve; singular fourth gate not asserted.

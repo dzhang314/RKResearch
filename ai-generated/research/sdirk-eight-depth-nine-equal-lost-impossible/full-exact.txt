@@ -1,0 +1,7 @@
+degree 1 diagonal [-1, 4] full opposite norm degree 6 removed u, u-1, u-2 powers [1, 0, 0] live ratio degree 5 ; all ten original mask gcds constant; two full polynomial controls [1009, 1013]
+degree 1 diagonal [-1, 6] full opposite norm degree 6 removed u, u-1, u-2 powers [2, 0, 1] live ratio degree 3 ; all ten original mask gcds constant; two full polynomial controls [1009, 1013]
+degree 1 diagonal [-1, 12] full opposite norm degree 6 removed u, u-1, u-2 powers [1, 0, 0] live ratio degree 5 ; all ten original mask gcds constant; two full polynomial controls [1009, 1013]
+degree 3 diagonal [-1, 0, 0, 210] full opposite norm degree 18 removed u, u-1, u-2 powers [0, 3, 0] live ratio degree 15 ; all ten original mask gcds constant; two full polynomial controls [1009, 1013]
+degree 2 diagonal [1, -8, 8] full opposite norm degree 12 removed u, u-1, u-2 powers [0, 0, 2] live ratio degree 10 ; all ten original mask gcds constant; two full polynomial controls [1009, 1013]
+degree 2 diagonal [1, -12, 24] full opposite norm degree 12 removed u, u-1, u-2 powers [0, 2, 0] live ratio degree 10 ; all ten original mask gcds constant; two full polynomial controls [1009, 1013]
+all 120 original mask residues multiplied in their full ratio quotient; twelve explicit unit inverses verified without compressed hashes

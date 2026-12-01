@@ -1,0 +1,6 @@
+exact quotient field [-1, 4] physical-axis degree 5 after only original vertical/source divisions; all ten simultaneous ratio gcds are 1
+exact quotient field [-1, 6] physical-axis degree 3 after only original vertical/source divisions; all ten simultaneous ratio gcds are 1
+exact quotient field [-1, 12] physical-axis degree 5 after only original vertical/source divisions; all ten simultaneous ratio gcds are 1
+exact quotient field [-1, 0, 0, 210] physical-axis degree 5 after only original vertical/source divisions; all ten simultaneous ratio gcds are 1
+exact quotient field [1, -8, 8] physical-axis degree 5 after only original vertical/source divisions; all ten simultaneous ratio gcds are 1
+exact quotient field [1, -12, 24] physical-axis degree 5 after only original vertical/source divisions; all ten simultaneous ratio gcds are 1

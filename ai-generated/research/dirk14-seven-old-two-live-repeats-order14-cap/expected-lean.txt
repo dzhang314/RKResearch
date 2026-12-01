@@ -1,0 +1,3 @@
+'TwoRepeatTailReceipt.exactFourColumnFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoRepeatTailReceipt.exactTwoEndDifference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoRepeatTailReceipt.exactTwoEndConsequence' depends on axioms: [propext, Classical.choice, Quot.sound]

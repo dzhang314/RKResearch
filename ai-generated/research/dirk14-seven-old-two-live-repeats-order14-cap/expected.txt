@@ -1,0 +1,2 @@
+Exact combined two/three-site supports and all four normalized cardinal taps checked.
+Exact full cross numerator (y-z)[3(a-b)^3+(b-3a)A], with A=a^2-2a(y+z)+6yz.

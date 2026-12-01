@@ -1,0 +1,4 @@
+dirk14-m6-one-one-node-local-constant-gram-clean-exits 6
+Verified 1 direct mathematical endpoint manifests and all entries.
+14-head sharp degree ledger: W <= 5, U constant, quadratic pole impossible
+next scalar moments match the fixed Lobatto measure, not the uniform integral

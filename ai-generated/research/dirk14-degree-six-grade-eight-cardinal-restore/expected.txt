@@ -1,0 +1,3 @@
+Exact rational fixture: both left-null identities hold for nonzero trial H and U contact residuals.
+Exact six-row H minor forces seventh H and the third U contact follows from the two paid U contacts.
+Both full nine-node divided-cardinal kernel continuations are exact polynomial identities, before any filler-root assumption.

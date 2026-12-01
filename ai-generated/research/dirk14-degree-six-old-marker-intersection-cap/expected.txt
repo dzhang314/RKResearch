@@ -1,0 +1,2 @@
+True old I interpolates the scaled physical top defects: live at 1−a and 1−ar, zero at the three literal primitive copies.
+Strict outward: 1.43e−7 < integral I p1 < 1.44e−7; 3.67e−7 < integral I p2 < 3.69e−7.

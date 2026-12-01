@@ -1,0 +1,7 @@
+Non-reflected exact degree-13 scalar hull; repeated label -1/2 and first six-tail co-site 1237838263290730/2536886881044829
+The actual later repeat's seven-output weighted q0 read is nonzero; outward stage construction remains separate.
+The signed scalar rule has exact degree-13 precision and a negative-definite 2D complement.
+Four exact isolated proper simple roots and every actual scalar, old/helper and weight guard checked.
+All nine sites have y<1 and nonzero kappa; the original pooled weights include two exact negatives.
+All 18 exact primitive decompositions and the actual r/s cardinal terms agree.
+The three integral reads on the quadratic input space are independent.

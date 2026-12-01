@@ -1,0 +1,12 @@
+dirk14-m6-two-two-live-bw-common-clock-silent-late-forward-eigenline 6
+dirk14-m6-two-two-live-bw-common-clock-silent-four-shared-tail 6
+dirk14-m6-two-two-live-bw-invariant-common-reverse-clock-d-support 6
+dirk14-width-nineteen-full-eleven-dispatch 8
+Verified 4 direct mathematical endpoint manifests and all entries.
+Unconditional native input bytes: ai-generated/lean/RKCert/DirkOrder14Bound.lean 43ebecd0ed84171f2548a738b52209f4d990f2cd4947494c8ec19a8b3ad0bb31
+Unconditional native input bytes: ai-generated/lean/DIRK-ORDER-FOURTEEN.md 83e6610d2fb7c3f62fa9c44729e9d23c7c235350de5e8771b4923f2be4a053cd
+literal 19→18 signed chronological quotient, row-sum, D1 and A,C intertwinings = 24
+grade 0–13 original product controls = 8928; exact through grade eleven 4656
+genuinely nonzero grade-twelve ghost defects and nonzero one-step advances killed = 24
+grade-thirteen sole grade-twelve-child placement controls = 24
+Three actual eigenline placements contradict the prior native stage floor; no new native run.

@@ -1,0 +1,10 @@
+module
+
+public import RKCert.ReviewedNative.NearOrderClockReanchor
+
+#print axioms RKResearch.Certified.NearOrderClockReanchor.editedMatrix_strict
+#print axioms RKResearch.Certified.NearOrderClockReanchor.editedMatrix_before
+#print axioms RKResearch.Certified.NearOrderClockReanchor.editedWeights_at_anchor
+#print axioms RKResearch.Certified.NearOrderClockReanchor.phi_edited
+#print axioms RKResearch.Certified.NearOrderClockReanchor.phi_edited_of_ne
+#print axioms RKResearch.Certified.NearOrderClockReanchor.hasOrder_edited_iff

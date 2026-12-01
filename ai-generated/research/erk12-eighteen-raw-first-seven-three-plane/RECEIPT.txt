@@ -1,0 +1,5 @@
+Five-dimension span and exact polynomial left witness: -y**4*(y - 1)**3
+Five-dimension span and exact polynomial left witness: -y**3*(y - 1)**3
+Five-dimension span and exact polynomial left witness: -y**3*(y - 1)**3*(7*y - 4)*(7*y - 3)/6
+Five specialized rational row identities passed; 3/7 violates eta=d*alpha.
+3/7 independently has nonzero mod-101 Legendre resultant 96.

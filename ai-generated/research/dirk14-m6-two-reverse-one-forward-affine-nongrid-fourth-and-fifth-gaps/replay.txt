@@ -1,0 +1,5 @@
+dirk14-m6-two-reverse-one-forward-affine-nongrid-trailing-pure-gap 6
+Verified 1 direct mathematical endpoint manifests and all entries.
+1237 210 first/second and 210 third [1227, 1071, 38, 358] [399, 1148, 1032, 996]
+202751 210 first/second and 210 third [163511, 148451, 176118, 183298] [152450, 11479, 25315, 6364]
+202987 210 first/second and 210 third [22649, 65533, 53323, 200926] [7539, 168010, 107339, 75287]

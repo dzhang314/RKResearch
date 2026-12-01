@@ -1,0 +1,8 @@
+four original auxiliary resultants: W versus S+tSprime, t=0,1,2,3, both quadratic coordinate degrees [[222, 222], [228, 228], [228, 228], [228, 228]] all exactly zero on the common degree-84 orientation
+all-rank original factor 1 degree 6 two complete fields [(1009, 86, [(440, 0), (571, 1)]), (1033, 55, [(405, 0), (630, 1)])]
+all-rank original factor 2 degree 14 two complete fields [(1009, 688, [(440, 2), (571, 0)]), (1033, 999, [(405, 2), (630, 0)])]
+all-rank original factor 3 degree 84 two complete fields [(1009, 940, [(440, 0), (571, 2)]), (1033, 1026, [(405, 2), (630, 0)])]
+all-rank original factor 4 degree 346 two complete fields [(1009, 644, [(440, 0), (571, 2)]), (1033, 970, [(405, 2), (630, 0)])]
+all-rank original factor 5 degree 6 two complete fields [(1009, 400, [(440, 1), (571, 0)]), (1033, 777, [(405, 1), (630, 0)])]
+all-rank original factor 6 degree 6 two complete fields [(1009, 861, [(440, 1), (571, 0)]), (1153, 1117, [(199, 0), (956, 1)])]
+stock full common divisors of the degree-18 clock equation and all four reduced incidence rows on all twenty-four base orientations

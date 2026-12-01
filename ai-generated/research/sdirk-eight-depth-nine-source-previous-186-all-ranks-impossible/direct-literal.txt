@@ -1,0 +1,13 @@
+literal complete polynomials from 352 independent finite clock experiments per base sign: 1 1009 86
+literal complete polynomials from 352 independent finite clock experiments per base sign: 1 1033 55
+literal complete polynomials from 352 independent finite clock experiments per base sign: 2 1009 688
+literal complete polynomials from 352 independent finite clock experiments per base sign: 2 1033 999
+literal complete polynomials from 352 independent finite clock experiments per base sign: 3 1009 940
+literal complete polynomials from 352 independent finite clock experiments per base sign: 3 1033 1026
+literal complete polynomials from 352 independent finite clock experiments per base sign: 4 1009 644
+literal complete polynomials from 352 independent finite clock experiments per base sign: 4 1033 970
+literal complete polynomials from 352 independent finite clock experiments per base sign: 5 1009 400
+literal complete polynomials from 352 independent finite clock experiments per base sign: 5 1033 777
+literal complete polynomials from 352 independent finite clock experiments per base sign: 6 1009 861
+literal complete polynomials from 352 independent finite clock experiments per base sign: 6 1153 1117
+8448 good clock probes over all twelve complete places; two independent 14-unknown physical reconstructions on their true quadratic fourth fields

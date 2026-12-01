@@ -1,0 +1,9 @@
+dirk14-m6-original-one-one-dispatch 5
+dirk14-m6-original-low-core-exits 8
+dirk14-m6-one-one-node-local-constant-gram-clean-exits 6
+dirk14-m6-one-one-nonlocal-constant-live-profile 6
+Verified 4 direct mathematical endpoint manifests and all entries.
+1237 all 60 anchored quartic two-primitive determinants; product 207
+1361 all 60 anchored quartic two-primitive determinants; product 570
+202751 all 60 anchored quartic two-primitive determinants; product 68561
+202987 all 60 anchored quartic two-primitive determinants; product 52736

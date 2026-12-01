@@ -1,0 +1,4 @@
+Exact scalar and fourth contact leave s(R), with R=7/11 rejected undivided.
+Cross-multiplied odd trace: (6292 R^2 - 5720 R + 580) T = 429 (11 R - 7).
+All guarded local-D1 center-pair charts with first square 3/7 are excluded at order twelve.
+No even center moment or D2 tie imposed.

@@ -1,0 +1,6 @@
+direct degree 2 unique reflected ratio, all central degree partitions [1, 1] true five-row augmented defect determinants nonzero
+direct degree 3 unique reflected ratio, all central degree partitions [1, 1] true five-row augmented defect determinants nonzero
+direct degree 3 unique reflected ratio, all central degree partitions [1, 1] true five-row augmented defect determinants nonzero
+direct degree 5 unique reflected ratio, all central degree partitions [2] true five-row augmented defect determinants nonzero
+direct degree 5 unique reflected ratio, all central degree partitions [2] true five-row augmented defect determinants nonzero
+all 18 initial residual embeddings and both true central roots represented; no normalized starting weights used

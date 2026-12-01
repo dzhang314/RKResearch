@@ -1,0 +1,2 @@
+Exact one- and two-contact repeated-origin determinants have only collisions.
+Exact fourth-contact polar return: scalar root p=7/36, unavoidable true masked D6 residue −1/63.

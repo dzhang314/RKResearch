@@ -1,0 +1,2 @@
+exact long3--5 determinant = -21504 gamma^4 v^3 (v-1)^2 (v-2) D9; raw two-coefficient minor equals L times this determinant
+five opposite short delayed profiles: mixed coefficient determinants [-8, 0, 0, 0, 0, 0, 0, 0] ; their full polynomial is -8

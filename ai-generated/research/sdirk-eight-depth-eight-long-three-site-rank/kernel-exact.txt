@@ -1,0 +1,1 @@
+all four polynomial determinant coefficients, by the eight complete mixed-block determinants

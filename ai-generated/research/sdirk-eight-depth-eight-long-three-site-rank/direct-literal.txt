@@ -1,0 +1,2 @@
+ten whole integer-gamma sections verify every v coefficient of the literal rooted three-by-three and two-by-two determinants
+ordinary-monomial integration recovered every column; all four complete short-shift sections give the constant determinant -8

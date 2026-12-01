@@ -1,0 +1,5 @@
+Both complementary scalar parametrizations: universal mixed identities and true A02 liveness.
+Original signed-fourth root/contact system after linear unpadded compatibility: coefficient determinant zero.
+Both undivided augmented minors leave the same irreducible degree-five signed-fourth polynomial.
+The actual monic-Q5 coefficient pivot is coprime to that polynomial.
+No order-twelve scalar-coordinate pole is lost in the subsequent regular census.

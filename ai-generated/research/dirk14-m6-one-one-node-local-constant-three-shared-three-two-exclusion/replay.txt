@@ -1,0 +1,10 @@
+dirk14-m6-one-one-node-local-constant-cleanless-menu 6
+dirk14-m6-one-one-node-local-constant-raw-boundaries 5
+dirk14-m6-one-one-node-local-constant-two-sided-third 6
+dirk14-m6-one-one-node-local-constant-three-shared-five-exclusion 6
+dirk14-m6-one-one-node-local-constant-three-shared-four-four-exclusion 6
+dirk14-m6-one-one-node-local-constant-three-shared-three-three-exclusion 6
+dirk14-m6-one-one-node-local-constant-three-shared-four-two-exclusion 6
+Verified 7 direct mathematical endpoint manifests and all entries.
+202751 3600 paired profiles; 7200 shared / 14400 distinct amplitude branches; 43200 pure guards; 194400 joint placements; every scalar pair pays infinity; clock-degree drops 0 0 single gate drops 0 max extension 60
+202987 3600 paired profiles; 7200 shared / 14400 distinct amplitude branches; 43200 pure guards; 194400 joint placements; every scalar pair pays infinity; clock-degree drops 0 0 single gate drops 0 max extension 60

@@ -1,0 +1,5 @@
+Strict common-root contraction, six distinct real nodes, genuine off-mesh u, all G5 guards.
+chronology (4, 5, 1, 0, 2, 3) actual affine determinant in 2.22e-8 2.23e-8
+chronology (5, 4, 1, 0, 2, 3) actual affine determinant in -8.41e-8 -8.40e-8
+chronology (4, 5, 1, 0, 3, 2) actual affine determinant in -4.15e-10 -4.14e-10
+chronology (5, 4, 1, 0, 3, 2) actual affine determinant in -1.15e-9 -1.14e-9

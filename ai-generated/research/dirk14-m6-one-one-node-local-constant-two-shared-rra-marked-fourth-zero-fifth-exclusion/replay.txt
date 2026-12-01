@@ -1,0 +1,9 @@
+dirk14-m6-one-one-node-local-constant-cleanless-menu 6
+dirk14-m6-one-one-node-local-constant-raw-boundaries 5
+dirk14-m6-one-one-node-local-constant-two-sided-third 6
+dirk14-m6-one-one-node-local-constant-two-shared-rra-zero-fourth-exclusion 6
+dirk14-m6-one-one-node-local-constant-two-shared-arr-marked-fourth-zero-fifth-exclusion 8
+Verified 5 direct mathematical endpoint manifests and all entries.
+exact integer G-homogenization bounds and r^4(r+1)^2 factors verified
+202751 30 full degree-16 eliminants; 480 phases; 960 pure-sixth and 480 full (4,5) weighted-sixth rejects
+202987 30 full degree-16 eliminants; 480 phases; 960 pure-sixth and 480 full (4,5) weighted-sixth rejects

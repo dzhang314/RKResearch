@@ -1,0 +1,8 @@
+label 528 place (43, 31) t-degree 4 forbidden () blocks ((1, 1), (1, 2), (2, 3)) late zeros killed 2
+label 96 place (37, 32) t-degree 3 forbidden (('disc', 6),) blocks ((1, 4), (2, 3)) late zeros killed 0
+label 16 place (17, 15) t-degree 3 forbidden (('N0', 16),) blocks ((3, 3),) late zeros killed 0
+label 16 place (31, 21) t-degree 3 forbidden (('N1', 17),) blocks ((3, 2),) late zeros killed 0
+label 2 has no real root
+label 4 place (19, 7) t-degree 3 forbidden (('t-1', 1), ('N1', 1)) blocks ((3, 2),) late zeros killed 0
+label 4 place (43, 39) t-degree 3 forbidden (('G(t)', 2),) blocks ((1, 2), (2, 3)) late zeros killed 0
+PASS: every regular scalar-one label factor and true contact

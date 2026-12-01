@@ -1,0 +1,23 @@
+Uniform original scalar geometry and live signed cardinal weights, signs by squared site [1, 1, 1, 1, -1, 1]
+Literal centered moving pair and primitive pivot guarded; degree-14 scalar defect strictly varies.
+Exact genuinely moved first radius / last-radius square / pair U 9/16 4570109/6079645 40916185713/418948509490
+retained D1 (4, 4)
+retained D2 (8, 8)
+retained D3 (12, 12)
+retained D4 (16, 16)
+retained D5 (20, 20)
+retained D6 (24, 24)
+original localized D1 (29, 29)
+genuine h on Z7 (32, 32)
+genuine h on shallow Z8 (33, 33)
+raw D2 on shallow Z8 (34, 34)
+True h image dimension after shallow conditions 3 remaining kernel 11
+True generic action coefficient rank candidate 2
+Pivot, augmented degrees, common and pole overlap 2 [3, 3] 2 2
+Specialized full undivided rank (41, 41)
+Both true next Z7 actions pass independently.
+True seven-output Vandermonde moments, contacts and h·Bc⁶ cofactor checked exactly.
+Exact interval target signs [-1, 1]
+Certified both determinant signs on the whole rational interval with 77554 pieces, max depth 18
+The same two true action functionals have uniform rank two on P2.
+The last actual two contacts cannot be met by their common quadratic kernel.

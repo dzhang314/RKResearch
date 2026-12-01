@@ -1,0 +1,7 @@
+dirk14-m6-one-one-node-local-constant-one-clean-affine-physical-rank 5
+dirk14-m6-one-one-node-local-constant-one-clean-affine-reflected-early-pure-exclusion 6
+dirk14-m6-one-one-node-local-constant-one-clean-affine-reflected-sixth-gates 6
+dirk14-m6-one-one-node-local-constant-one-clean-affine-reflected-pure-seventh-exclusion 6
+dirk14-m6-one-one-node-local-constant-one-clean-affine-reflected-weighted-seventh-exclusion 6
+dirk14-m6-one-one-node-local-constant-two-sided-third 6
+Verified 6 direct mathematical endpoint manifests and all entries.

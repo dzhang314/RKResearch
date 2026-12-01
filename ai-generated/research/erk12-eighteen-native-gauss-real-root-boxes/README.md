@@ -1,0 +1,5 @@
+# ERK12: six exact real Gaussian root boxes
+
+`ERK12WidthEighteenGaussRealRootBoxes.lean` certifies that the precise shifted Legendre degree-six model already used by the actual lost-origin theorem has exactly six distinct real roots, one in each supplied rational box of width 10^-12. Explicit scaled endpoint signs, continuity and IVT prove existence, strict box separation proves distinctness, and polynomial degree bounds prove exhaustiveness; no numerical root solver enters the theorem. The numeric enumeration is increasing and is not an assertion about physical stage order.
+
+Direct project sources: `ERK12WidthEighteenLegendreSixModel` and the portable exact `ERK12WidthEighteenGaussOmittedIntervals`. Mathlib imports are as declared. Checked with pinned Lean 4.36.0 and Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842; `real_shifted_legendre_six_exact_boxes` has only propext, Classical.choice and Quot.sound. This Mathlib-facing real module was not independently rebuilt on other Lean releases. No tableau contradiction or omitted primitive nonvanishing is asserted here.

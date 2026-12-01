@@ -1,0 +1,8 @@
+dirk14-m6-two-reverse-one-forward-constant-active-proper-quintic-reflected-fifth-delay 6
+dirk14-m6-two-reverse-one-forward-constant-fifth-clean-exclusion 6
+dirk14-m6-two-reverse-one-forward-constant-seventh-nozero-fourth-gap 6
+Verified 3 direct mathematical endpoint manifests and all entries.
+1237 28 full ratio components; padded (5,5) and Euclidean gcd pass; polar check zero residues 0
+1361 24 full ratio components; padded (5,5) and Euclidean gcd pass; polar check zero residues 2
+202751 40 full ratio components; padded (5,5) and Euclidean gcd pass; polar check zero residues 0
+202987 36 full ratio components; padded (5,5) and Euclidean gcd pass; polar check zero residues 0

@@ -1,0 +1,2 @@
+Two exact primitive-contact generators; their simultaneous restoration fails at the first physical noncopy.
+The constant-cost P4 and pure P5 Lobatto second contacts have only collision roots.

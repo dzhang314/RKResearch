@@ -1,0 +1,20 @@
+original bounded inner {'cap': [318, 144], 'l1': [24, 138], 'bound': 1122, 'primes': 37, 'modbits': 1147, 'terms': 43486, 'content': '16777216', 'sha': '3cb267554884ea414a3b03f9518b00427c18a7b24f605dd02a015e5df6f04080'}
+original bounded inner {'cap': [318, 126], 'l1': [23, 138], 'bound': 1104, 'primes': 36, 'modbits': 1116, 'terms': 38326, 'content': '16777216', 'sha': '1a593db578fec32ac5f84672a210207f0e2b42453e7033bd74524c8446604aa4'}
+original common linear division at gamma=1/6, sigma=4, pi=4 for both complete norms
+  sub False -1 4*x + (-3) 1 6 6 gcd degree 0
+  sub False 0 x + (-4) 1/2 2 9 gcd degree 0
+  sub False 0 x + (-4) 1 1 12 gcd degree 0
+  sub False 0 3*x + (-8) 1/2 2 3 gcd degree 0
+  sub False 0 3*x + (-8) 1 1 6 gcd degree 0
+  sub False 0 x^3 + (-9)*x^2 + 24*x + (-19) 1/2 2 3 gcd degree 0
+  sub False 0 x^3 + (-9)*x^2 + 24*x + (-19) 1 1 6 gcd degree 0
+original order of first full outer at zero 618 all 28 roots counted
+  sub True 0 4*x^2 + x + (-2) 1 1 12 gcd degree 0
+  sub True 0 2*x^3 + (-8)*x^2 + x + 2 1 1 12 gcd degree 0
+  sub True 1 x + 1 1 2 12 gcd degree 0
+  sub True 1 x + 1 2 1 12 gcd degree 0
+original order of first full outer at infinity -16188 all 28 roots counted
+1009 raw degrees [16188, 15252] orders (origin, one sixth) [(618, 1), (606, 1)] first strict degree, leading and constant 15569 179 706 full divided gcd 1871
+1009 full residual degrees [1, 2, 3, 4, 28, 506, 541, 786] ; each sigma/pi degree one, remaining input degrees intact, both ordered fourths and all five fit tests give units
+1013 raw degrees [16188, 15252] orders (origin, one sixth) [(618, 1), (606, 1)] first strict degree, leading and constant 15569 802 491 full divided gcd 1871
+1013 full residual degrees [1, 1, 1, 20, 78, 132, 552, 1086] ; each sigma/pi degree one, remaining input degrees intact, both ordered fourths and all five fit tests give units

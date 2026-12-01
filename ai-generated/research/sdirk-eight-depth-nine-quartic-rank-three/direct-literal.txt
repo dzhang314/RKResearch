@@ -1,0 +1,7 @@
+distinct original interval of primes 38 1141 centered CRT agrees coefficientwise via primitive digest 3cb267554884ea414a3b03f9518b00427c18a7b24f605dd02a015e5df6f04080
+distinct original interval of primes 37 1111 centered CRT agrees coefficientwise via primitive digest 1a593db578fec32ac5f84672a210207f0e2b42453e7033bd74524c8446604aa4
+319 full distinct gamma sections reproduce both entire fixed pi-resultants modulo unrelated 2003, independently of three-variable elimination
+independent original Taylor/derivative initial forms at zero : full 28 roots; resultant order 618
+independent original Taylor/derivative initial forms at infinity : full 28 roots; resultant order -16188
+1009 both moment-based quartic reconstructions, actual fourth row three-tap solves, all ordered quadratic-root units and five sparse coefficient probes on all 1871 gamma residues matched
+1013 both moment-based quartic reconstructions, actual fourth row three-tap solves, all ordered quadratic-root units and five sparse coefficient probes on all 1871 gamma residues matched

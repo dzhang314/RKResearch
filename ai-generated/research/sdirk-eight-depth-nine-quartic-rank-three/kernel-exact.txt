@@ -1,0 +1,1 @@
+two complete degree-1871 finite Bezout identities; exact no-carry base 2^44, 24 digits per block

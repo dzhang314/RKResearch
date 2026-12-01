@@ -1,0 +1,6 @@
+dirk14-m6-two-reverse-one-forward-constant-fifth-clean-exclusion 6
+Verified 1 direct mathematical endpoint manifests and all entries.
+1237: 30 inverse-residue guards and 6 coprime degree-38/135 pairs; products 422, 223, 461
+1361: 30 inverse-residue guards and 6 coprime degree-38/135 pairs; products 422, 111, 629
+202751: 30 inverse-residue guards and 6 coprime degree-38/135 pairs; products 188565, 34560, 131284
+202987: 30 inverse-residue guards and 6 coprime degree-38/135 pairs; products 145998, 136319, 110634

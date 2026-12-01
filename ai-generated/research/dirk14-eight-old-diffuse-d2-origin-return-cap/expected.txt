@@ -1,0 +1,2 @@
+Exact second height forcing, separated third label and height, original polar square, and zero-height overlap rejection.
+Original Xh and X^2h sixth-row reads have a nonzero resultant at every prior guard, including a zero new scalar pivot.

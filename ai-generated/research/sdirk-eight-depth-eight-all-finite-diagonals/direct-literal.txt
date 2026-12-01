@@ -1,0 +1,3 @@
+literal original complementary quadratic norm: all three coefficients vanish on D48, with nonzero true quadratic leader
+literal D42 all 6 place factors; both donor assignments; all retained nonzero values matched
+literal D48 all 4 place factors; both donor assignments; all retained nonzero values matched

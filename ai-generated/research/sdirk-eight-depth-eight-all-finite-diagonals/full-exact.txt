@@ -1,0 +1,4 @@
+exact original D48 divides the three complete resultants of E with F,G,F+G, bidegrees (70,42),(90,54),(90,54)
+D42 every original component place and BOTH donor orientations checked, v degrees [1, 2, 2, 3, 3, 7] ; all branch residuals nonzero
+D48 every original component place and BOTH donor orientations checked, v degrees [2, 3, 4, 15] ; all branch residuals nonzero
+three true nodal products and nine individual weights/taps, all linear and both nonlinear controls transported

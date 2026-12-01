@@ -1,0 +1,17 @@
+dirk14-m6-one-one-node-local-constant-cleanless-menu 6
+dirk14-m6-one-one-node-local-constant-raw-boundaries 5
+dirk14-m6-one-one-node-local-constant-two-sided-third 6
+dirk14-m6-one-one-node-local-constant-three-shared-three-three-exclusion 6
+dirk14-m6-one-one-node-local-constant-three-shared-four-one-exclusion 6
+dirk14-m6-one-one-node-local-constant-three-shared-four-zero-exclusion 7
+dirk14-m6-one-one-node-local-constant-three-shared-three-one-exclusion 6
+dirk14-m6-one-one-node-local-constant-three-shared-two-two-exclusion 6
+dirk14-m6-one-one-node-local-constant-three-shared-two-one-double-shared-marked-exclusion 6
+dirk14-m6-one-one-node-local-constant-three-shared-two-one-single-shared-marked-exclusion 6
+Verified 10 direct mathematical endpoint manifests and all entries.
+202751 RAR/AAR regular: 2160 early cores; 5760 shared / 2880 distinct fourth roots; 25920 pure guards; 51840 weighted pairs with 11520 constant mates and full partner leading; max extension 24
+202751 RAR/AAR marked single: 2880 paired early fibres; 5760 actual fourth amplitudes; 17280 pure guards; 11520 fixed-sextic leading checks; 5760 regular pairs and 17280 genuine constant-mate pairs; max extension 12
+202751 RAR/AAR marked double: 1440 products, both physical orderings, incompatible with the actual marked fourth; max extension 6
+202987 RAR/AAR regular: 2160 early cores; 5760 shared / 2880 distinct fourth roots; 25920 pure guards; 51840 weighted pairs with 11520 constant mates and full partner leading; max extension 24
+202987 RAR/AAR marked single: 2880 paired early fibres; 5760 actual fourth amplitudes; 17280 pure guards; 11520 fixed-sextic leading checks; 5760 regular pairs and 17280 genuine constant-mate pairs; max extension 12
+202987 RAR/AAR marked double: 1440 products, both physical orderings, incompatible with the actual marked fourth; max extension 6

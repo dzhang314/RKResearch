@@ -1,0 +1,9 @@
+'RKResearch.Certified.Graded.ERK12.QZeroSquare.real_qzero_scalar_chart_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_real_minimum_nonzero_late_numerator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_real_minimum_qzero_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

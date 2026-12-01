@@ -1,0 +1,6 @@
+Exact 1-helper S restores, live 3x3 pivot; P13 scalar rule with both genuinely live repeated proper pairs.
+Actual D0=D1=0, proper-pair D2, all seven original Z7 moment groups; one size-eight pair flat, the other nonflat.
+85 actual original inputs: exact Z7 coefficient rank 6; 20 lower triangular rows and all seven original (not surrogate) adjoint lifts.
+All 3047 complete original rooted conditions through size 11; all 336 retained size-seven-child clock pads through size 14.
+Strict order-12 failure: root with three leaves and the size-eight bush; failures in full size-12 census = 1495
+Exact defect in [1,g,sqrt(15),g*sqrt(15)] = [12737/6735960000,0,0,0]

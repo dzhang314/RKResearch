@@ -1,0 +1,2 @@
+original exact antisymmetric bilinear coefficient -1792*g^2*u^3*(u-1)^2*(u-2)*D(7,6); no cofactor pivot
+original divided-free nodal identity: Tbar V - h_d U = 16*u^7*(u-1)^2*(u-2) times the three occupied first clocks; normalized accelerator equals k(T-z)

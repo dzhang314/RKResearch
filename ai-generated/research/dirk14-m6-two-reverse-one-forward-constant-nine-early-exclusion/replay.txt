@@ -1,0 +1,28 @@
+dirk14-m6-two-reverse-one-forward-constant-head-hull-residue 5
+dirk14-m6-two-reverse-one-forward-constant-eighth-clean-complete 6
+dirk14-m6-two-two-saturated-zero-pool-reverse-cubic-exclusion 6
+Verified 3 direct mathematical endpoint manifests and all entries.
+1237, a=184: degree-4 tail, split degree 3; 12 + 36 cubics, 6 P-ratios, 12 padded Q/E pairs nonzero
+1237, a=435: degree-4 tail, split degree 4; 12 + 36 cubics, 6 P-ratios, 12 padded Q/E pairs nonzero
+1237, a=507: degree-4 tail, split degree 3; 12 + 36 cubics, 6 P-ratios, 12 padded Q/E pairs nonzero
+1237, a=731: degree-4 tail, split degree 2; 12 + 36 cubics, 6 P-ratios, 12 padded Q/E pairs nonzero
+1237, a=803: degree-4 tail, split degree 3; 12 + 36 cubics, 6 P-ratios, 12 padded Q/E pairs nonzero
+1237, a=1054: degree-4 tail, split degree 2; 12 + 36 cubics, 6 P-ratios, 12 padded Q/E pairs nonzero
+1361, a=228: degree-4 tail, split degree 2; 12 + 36 cubics, 6 P-ratios, 12 padded Q/E pairs nonzero
+1361, a=425: degree-4 tail, split degree 2; 12 + 36 cubics, 6 P-ratios, 12 padded Q/E pairs nonzero
+1361, a=610: degree-4 tail, split degree 3; 12 + 36 cubics, 6 P-ratios, 12 padded Q/E pairs nonzero
+1361, a=752: degree-4 tail, split degree 2; 12 + 36 cubics, 6 P-ratios, 12 padded Q/E pairs nonzero
+1361, a=937: degree-4 tail, split degree 3; 12 + 36 cubics, 6 P-ratios, 12 padded Q/E pairs nonzero
+1361, a=1134: degree-4 tail, split degree 2; 12 + 36 cubics, 6 P-ratios, 12 padded Q/E pairs nonzero
+202751, a=8122: degree-4 tail, split degree 2; 12 + 36 cubics, 6 P-ratios, 12 padded Q/E pairs nonzero
+202751, a=39185: degree-4 tail, split degree 2; 12 + 36 cubics, 6 P-ratios, 12 padded Q/E pairs nonzero
+202751, a=86172: degree-4 tail, split degree 2; 12 + 36 cubics, 6 P-ratios, 12 padded Q/E pairs nonzero
+202751, a=116580: degree-4 tail, split degree 4; 12 + 36 cubics, 6 P-ratios, 12 padded Q/E pairs nonzero
+202751, a=163567: degree-4 tail, split degree 2; 12 + 36 cubics, 6 P-ratios, 12 padded Q/E pairs nonzero
+202751, a=194630: degree-4 tail, split degree 1; 12 + 36 cubics, 6 P-ratios, 12 padded Q/E pairs nonzero
+202987, a=9318: degree-4 tail, split degree 2; 12 + 36 cubics, 6 P-ratios, 12 padded Q/E pairs nonzero
+202987, a=19286: degree-4 tail, split degree 3; 12 + 36 cubics, 6 P-ratios, 12 padded Q/E pairs nonzero
+202987, a=22445: degree-4 tail, split degree 4; 12 + 36 cubics, 6 P-ratios, 12 padded Q/E pairs nonzero
+202987, a=180543: degree-4 tail, split degree 4; 12 + 36 cubics, 6 P-ratios, 12 padded Q/E pairs nonzero
+202987, a=183702: degree-4 tail, split degree 2; 12 + 36 cubics, 6 P-ratios, 12 padded Q/E pairs nonzero
+202987, a=193670: degree-4 tail, split degree 3; 12 + 36 cubics, 6 P-ratios, 12 padded Q/E pairs nonzero

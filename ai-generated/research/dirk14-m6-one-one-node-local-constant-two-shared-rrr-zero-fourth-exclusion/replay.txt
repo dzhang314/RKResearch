@@ -1,0 +1,13 @@
+dirk14-m6-one-one-node-local-constant-cleanless-menu 6
+dirk14-m6-one-one-node-local-constant-raw-boundaries 5
+dirk14-m6-one-one-node-local-constant-two-sided-third 6
+dirk14-m6-one-one-node-local-constant-three-shared-four-zero-exclusion 7
+dirk14-m6-one-one-node-local-constant-two-shared-arr-zero-fourth-exclusion 6
+dirk14-m6-one-one-node-local-constant-two-shared-rra-start-exclusion 5
+Verified 6 direct mathematical endpoint manifests and all entries.
+2591 30 true degree-four scale polynomials 336a4adf183775d4c4e87414f5d3ab37dfb2485531396300f8e475c3e39ba99f
+120 complete early phases, 240 true marked fifth and 120 full (2,3) regular fifth rejects
+5581 30 true degree-four scale polynomials 62e6146f5e5f606ffd3ae01ee972664b81a4d9231f90e4d32823421a229b695c
+120 complete early phases, 240 true marked fifth and 120 full (2,3) regular fifth rejects
+202751 30 true degree-four scale polynomials 6b5cbfa2c3f1008bf2b29f3c2ddd12117021d6b60ba53725f9d4ee3204259a3c
+120 complete early phases, 240 true marked fifth and 120 full (2,3) regular fifth rejects

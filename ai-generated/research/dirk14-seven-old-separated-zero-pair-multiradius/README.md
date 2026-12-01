@@ -73,9 +73,11 @@ Thus \(x\mapsto x-YF(x)\) is a contraction and maps
 the complete closed cube into itself. Its unique fixed
 point solves all three scalar equations.
 
-The same interval bounds check nonzero original
-cardinal weights (magnitude greater than \(1/50\)),
-squared-site gaps greater than \(1/40\) versus each
+The same interval bounds check that the six squared-site
+cardinal masses have magnitude greater than \(1/50\).
+For a reflected pair, each individual physical weight is
+half its squared-site mass, so its magnitude exceeds
+\(1/100\). They also check squared-site gaps greater than \(1/40\) versus each
 other and the relevant old/helper obstructions,
 proper clocks, nonzero \(P_2\) minor, and nonzero
 true last/pooled cofactor values. Division uses only

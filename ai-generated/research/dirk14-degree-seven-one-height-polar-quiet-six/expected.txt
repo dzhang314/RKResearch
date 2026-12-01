@@ -1,0 +1,4 @@
+Embedding +1: original undivided fifth quadratic square, nonzero marked fifth, and exact causal quiet sixth P5 and three marked reads.
+Embedding +1: exact literal six rows, actual nonflat same-clock pair, feature rank six, and all 85 rooted profiles with ranks 0/1/2/3/4.
+Embedding -1: original undivided fifth quadratic square, nonzero marked fifth, and exact causal quiet sixth P5 and three marked reads.
+Embedding -1: exact literal six rows, actual nonflat same-clock pair, feature rank six, and all 85 rooted profiles with ranks 0/1/2/3/4.

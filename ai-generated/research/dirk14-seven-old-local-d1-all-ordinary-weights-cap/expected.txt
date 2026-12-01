@@ -1,0 +1,2 @@
+Exact split-integral determinant (1-u^2)^4/180 and last-live physical h formula.
+Exact maximal-zero nine-label quotient: three zero ordinary weights, live degree-five interpolant and both full Lagrange identities.

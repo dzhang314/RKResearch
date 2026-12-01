@@ -1,0 +1,18 @@
+exact distinct q/x ratio factor: bidegree (108,168), diagonal and guards paid
+original distinct first-two norm: live bidegree (48,72)
+no common component; exact witness (prime,p,s)=(13,9,3), offdiag 1
+PASS: finite shared-final scalar projection, degree bound 15840
+all 15841 signed integer samples and both external exact samples retain degrees
+exact signed interpolation audit at s= -7921
+exact signed interpolation audit at s= 7921
+exact signed interpolation audit at s= -17
+exact signed interpolation audit at s= 17
+exact signed interpolation audit at s= 1024
+matched exact forbidden guard through simple cubic p block, s label 16 place (17, 10)
+matched exact forbidden guard through simple cubic p block, s label 36 place (13, 2)
+degree-four forbidden endpoint saturation powers 6/6, residue gcd one
+exact guarded powers (540,24,6,6); free degree 12732 remains
+all 58 distinct residue factors: 125b4dfac85b5e2aed9fd7efe7aa4493da70c58809e23c1ccc7255b727360f08
+first/contact/λ-infinity/fallback/ordered counts: 18 8 0 0 8
+ordered (q,x,t) after residue conjugacy: 1800 ; two physical head contacts per ordered triple
+PASS: all original shared-final scalar labels excluded, both W_s and W_p

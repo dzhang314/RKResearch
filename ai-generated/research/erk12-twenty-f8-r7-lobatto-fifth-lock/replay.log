@@ -1,0 +1,8 @@
+exact old rough clock index 1 cumulative first choices 60
+exact old rough clock index 2 cumulative first choices 120
+exact old rough clock index 3 cumulative first choices 180
+exact old rough clock index 4 cumulative first choices 240
+exact old rough clock index 5 cumulative first choices 300
+exact old rough clock index 6 cumulative first choices 360
+all 360 first feasible fibres fail true normalized fourth/fifth factorization
+PASS: 300 singleton and 60 full one-parameter fibres, not sampled parameters

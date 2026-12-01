@@ -1,0 +1,2 @@
+Exact original three-mark determinant: constant and linear terms zero; quadratic term has precisely the six old clock roots.
+Seven literal distinct rows at 0,1,2,3,3/2,4,5/2: all 63 original scalar/marked reads, actual seventh self zero, both seventh heights live.

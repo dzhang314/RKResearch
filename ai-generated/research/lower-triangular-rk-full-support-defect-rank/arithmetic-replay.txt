@@ -1,0 +1,48 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+'RKResearch.Portable.FullSupportDefectRank.cubicPivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Portable.FullSupportDefectRank.twoHeights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Portable.FullSupportDefectRank.shiftToN' depends on axioms: [propext, Classical.choice, Quot.sound]
+RKResearch.Portable.FullSupportDefectRank.cubicPivot (g x : Int) :
+  3 * g * x ^ 2 + 3 * g ^ 2 * (x - g) - x ^ 3 = (g + x) * (4 * g * x - 2 * g ^ 2 - x ^ 2) + g ^ 2 * (x - g)
+RKResearch.Portable.FullSupportDefectRank.twoHeights (a b : Int) :
+  4 * a - 2 - a ^ 2 - (4 * b - 2 - b ^ 2) = (a - b) * (4 - a - b)
+RKResearch.Portable.FullSupportDefectRank.shiftToN (g h nh n2h nh2 : Int) :
+  2 * (g ^ 3 + 3 * g ^ 2 * h + g * h ^ 2 + 2 * g * nh + nh2) - (g ^ 3 + 3 * g ^ 2 * h + 3 * g * nh + n2h) -
+      (g + h) * (g ^ 2 + 2 * g * h + nh) =
+    2 * nh2 - n2h - h * nh
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+'RKResearch.Portable.FullSupportDefectRank.cubicPivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Portable.FullSupportDefectRank.twoHeights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Portable.FullSupportDefectRank.shiftToN' depends on axioms: [propext, Classical.choice, Quot.sound]
+RKResearch.Portable.FullSupportDefectRank.cubicPivot (g x : Int) :
+  3 * g * x ^ 2 + 3 * g ^ 2 * (x - g) - x ^ 3 = (g + x) * (4 * g * x - 2 * g ^ 2 - x ^ 2) + g ^ 2 * (x - g)
+RKResearch.Portable.FullSupportDefectRank.twoHeights (a b : Int) :
+  4 * a - 2 - a ^ 2 - (4 * b - 2 - b ^ 2) = (a - b) * (4 - a - b)
+RKResearch.Portable.FullSupportDefectRank.shiftToN (g h nh n2h nh2 : Int) :
+  2 * (g ^ 3 + 3 * g ^ 2 * h + g * h ^ 2 + 2 * g * nh + nh2) - (g ^ 3 + 3 * g ^ 2 * h + 3 * g * nh + n2h) -
+      (g + h) * (g ^ 2 + 2 * g * h + nh) =
+    2 * nh2 - n2h - h * nh
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'RKResearch.Portable.FullSupportDefectRank.cubicPivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Portable.FullSupportDefectRank.twoHeights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Portable.FullSupportDefectRank.shiftToN' depends on axioms: [propext, Classical.choice, Quot.sound]
+RKResearch.Portable.FullSupportDefectRank.cubicPivot (g x : Int) :
+  3 * g * x ^ 2 + 3 * g ^ 2 * (x - g) - x ^ 3 = (g + x) * (4 * g * x - 2 * g ^ 2 - x ^ 2) + g ^ 2 * (x - g)
+RKResearch.Portable.FullSupportDefectRank.twoHeights (a b : Int) :
+  4 * a - 2 - a ^ 2 - (4 * b - 2 - b ^ 2) = (a - b) * (4 - a - b)
+RKResearch.Portable.FullSupportDefectRank.shiftToN (g h nh n2h nh2 : Int) :
+  2 * (g ^ 3 + 3 * g ^ 2 * h + g * h ^ 2 + 2 * g * nh + nh2) - (g ^ 3 + 3 * g ^ 2 * h + 3 * g * nh + n2h) -
+      (g + h) * (g ^ 2 + 2 * g * h + nh) =
+    2 * nh2 - n2h - h * nh
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+'RKResearch.Portable.FullSupportDefectRank.cubicPivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Portable.FullSupportDefectRank.twoHeights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Portable.FullSupportDefectRank.shiftToN' depends on axioms: [propext, Classical.choice, Quot.sound]
+RKResearch.Portable.FullSupportDefectRank.cubicPivot (g x : Int) :
+  3 * g * x ^ 2 + 3 * g ^ 2 * (x - g) - x ^ 3 = (g + x) * (4 * g * x - 2 * g ^ 2 - x ^ 2) + g ^ 2 * (x - g)
+RKResearch.Portable.FullSupportDefectRank.twoHeights (a b : Int) :
+  4 * a - 2 - a ^ 2 - (4 * b - 2 - b ^ 2) = (a - b) * (4 - a - b)
+RKResearch.Portable.FullSupportDefectRank.shiftToN (g h nh n2h nh2 : Int) :
+  2 * (g ^ 3 + 3 * g ^ 2 * h + g * h ^ 2 + 2 * g * nh + nh2) - (g ^ 3 + 3 * g ^ 2 * h + 3 * g * nh + n2h) -
+      (g + h) * (g ^ 2 + 2 * g * h + nh) =
+    2 * nh2 - n2h - h * nh

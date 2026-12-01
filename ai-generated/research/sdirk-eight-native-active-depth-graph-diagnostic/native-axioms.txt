@@ -1,0 +1,13 @@
+'RKResearch.Certified.Graded.SDIRKEightDepth.LevelCover.hop_raises' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.SDIRKEightDepth.LevelCover.tall7_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.SDIRKEightDepth.LevelCover.pair_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.SDIRKEightDepth.tall7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.SDIRKEightDepth.pair15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.SDIRKEightDepth.no_common_LM' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.SDIRKEightDepth.no_common_LP' depends on axioms: [propext, Quot.sound]

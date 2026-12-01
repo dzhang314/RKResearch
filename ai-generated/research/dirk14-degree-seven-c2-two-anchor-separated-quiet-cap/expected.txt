@@ -1,0 +1,5 @@
+two degree-five predecessor hull moments and endpoint guards: exact
+normalized f-height shape and three original action interpolants: exact
+new-clock numerator = -t^4 (t-1)^4 A(t)^2 / (180 (sigma-2))
+constant and linear centred-action endpoint substitutions: exact
+retained-height anchor Sylvester determinant = (3 sigma-4)^2 / 14400

@@ -1,0 +1,7 @@
+dirk14-m6-two-reverse-one-forward-constant-active-proper-quartic-fixed-factor 6
+dirk14-m6-two-reverse-one-forward-constant-active-proper-quartic-fifth-clean 7
+dirk14-m6-two-reverse-one-forward-constant-active-proper-quartic-fourth-clean 6
+dirk14-m6-two-reverse-one-forward-constant-active-proper-quartic-sixth-clean 7
+Verified 4 direct mathematical endpoint manifests and all entries.
+202751 joint ratio/fixed-divisor coverage [1380, 760, 760, 920, 1380] regular-hull residue leading drops 0 ; gcd / quotient ranks and theta-fourth direct combined ranks agree
+202987 joint ratio/fixed-divisor coverage [1140, 760, 760, 940, 1140] regular-hull residue leading drops 2 ; gcd / quotient ranks and theta-fourth direct combined ranks agree

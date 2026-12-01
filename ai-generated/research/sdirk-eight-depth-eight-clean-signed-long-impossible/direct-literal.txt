@@ -1,0 +1,5 @@
+literal two donor/sink collision assignments 151 47 [(37, 74), (7, 29)]
+literal two donor/sink collision assignments 383 138 [(145, 373), (20, 142)]
+literal two donor/sink collision assignments 1009 571 [(928, 908), (226, 334)]
+literal two donor/sink collision assignments 1031 474 [(522, 667), (68, 525)]
+independent Hilbert determinant 1/6048000

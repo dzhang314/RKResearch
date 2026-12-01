@@ -1,0 +1,4 @@
+dirk14-m6-two-reverse-one-forward-affine-nongrid-all-heads-after-fifth 6
+Verified 1 direct mathematical endpoint manifests and all entries.
+202751 840 fixed prefixes; t/k/lambda/gap/end [1680, 3360, 6720, 6720, 20160] [840, 1680, 3360, 3360, 10080]
+202987 840 fixed prefixes; t/k/lambda/gap/end [1680, 3360, 6720, 6720, 20160] [840, 1680, 3360, 3360, 10080]

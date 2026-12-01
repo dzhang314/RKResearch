@@ -1,0 +1,5 @@
+True undivided fourth augmented minors force the irreducible septic and one a(r).
+One affine quotient control remains over the entire degree-seven algebra.
+Four support augmented minors: degrees 6, 3, 6, 4; common degree 2.
+The common degree-two factor is entirely a live denominator factor.
+No order-twelve support solution in any guarded singular real branch.

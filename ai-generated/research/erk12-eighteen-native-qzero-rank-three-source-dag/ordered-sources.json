@@ -1,0 +1,175 @@
+{
+  "version": 1,
+  "baseline": "666ca1e6c21ffde977d4ae934f0f07ba57f2b3ac",
+  "relativeTo": "ai-generated/research",
+  "lean": {
+    "release": "4.36.0",
+    "commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+  },
+  "projectImportsAlreadyInBaseline": {
+    "ERK12NativeAnchoredDerivativeFamily": {
+      "source": "ai-generated/research/erk12-native-anchored-derivative-family/ERK12NativeAnchoredDerivativeFamily.lean",
+      "sha256": "db361401e6a67a8643cd296abe459af28fcd02e16b3fd41b2ea07e8123666533"
+    },
+    "ERK12NativeAnchoredScalarAdvance": {
+      "source": "ai-generated/research/erk12-native-anchored-scalar-advance/ERK12NativeAnchoredScalarAdvance.lean",
+      "sha256": "1de63fe184924ebb2567c33befe6ea4708c6d4e209145a2977515543303f73bf"
+    },
+    "ERK12NativeFiveGridLiftStep": {
+      "source": "ai-generated/research/erk12-native-five-grid-lift-step/ERK12NativeFiveGridLiftStep.lean",
+      "sha256": "e0b2efce977bb7e768392cc73bf7b93eb86d7eabcece8fa8c6205a1efe76d8e8"
+    },
+    "ERK12NativeFixedCompletionJacobi": {
+      "source": "ai-generated/research/erk12-native-fixed-completion-jacobi/ERK12NativeFixedCompletionJacobi.lean",
+      "sha256": "96662794691335ae3fb50ab19148d77de22091dfc01a3850f0986918401d2954"
+    },
+    "ERK12NativeFourModelAnchoredLift": {
+      "source": "ai-generated/research/erk12-native-four-model-anchored-lift/ERK12NativeFourModelAnchoredLift.lean",
+      "sha256": "87c288ea073d2fd6a48d31cca3fb681e9db2e1496be9e62a68a0c629de3353c1"
+    },
+    "ERK12WidthEighteenFreeModelKeepsTies": {
+      "source": "ai-generated/research/erk12-eighteen-native-free-model-keeps-ties/ERK12WidthEighteenFreeModelKeepsTies.lean",
+      "sha256": "69d81237794cb72f7cbefccb1ce63ea899a1d3abb580a80b018bcab2e5d04a83"
+    },
+    "ERK12WidthEighteenQZeroR3NoOpeningMark": {
+      "source": "ai-generated/research/erk12-eighteen-native-qzero-r3-no-opening-mark/ERK12WidthEighteenQZeroR3NoOpeningMark.lean",
+      "sha256": "c8714d85c6a82b00892ea0930fc6c0070e82ac8dc80af229177b91d4dbabac03"
+    },
+    "ERK12WidthEighteenQZeroR3OneOpeningMark": {
+      "source": "ai-generated/research/erk12-eighteen-native-qzero-r3-one-opening-mark/ERK12WidthEighteenQZeroR3OneOpeningMark.lean",
+      "sha256": "e02c00d4293125ba44d4367ab84057f759c9cbe909ccfeee793471d57e59ff0c"
+    },
+    "ERK12WidthEighteenQZeroR3TwoMarksBeforeFourth": {
+      "source": "ai-generated/research/erk12-eighteen-native-qzero-r3-two-marks-before-fourth/ERK12WidthEighteenQZeroR3TwoMarksBeforeFourth.lean",
+      "sha256": "d7e9f3a34c8385b2b8adf2c747b9fcd7adf6ddaea9bba1a944abd7262cce5a4c"
+    },
+    "ERK12WidthEighteenQZeroR3TwoMarksTiming": {
+      "source": "ai-generated/research/erk12-eighteen-native-qzero-r3-two-marks-timing/ERK12WidthEighteenQZeroR3TwoMarksTiming.lean",
+      "sha256": "64d75bfff33eba60a054296f370137ad377afd6c61f52ecacbdce6bb96d9da93"
+    },
+    "ERKNativeAnchoredFixedProfilePole": {
+      "source": "ai-generated/research/erk12-native-anchored-fixed-profile-pole/ERKNativeAnchoredFixedProfilePole.lean",
+      "sha256": "1b007d137b1fcee7acee7556814eb48ec6bb4de84fa329a0905b6261e8286aa5"
+    },
+    "ERKNativeFinitePolynomialMultiplier": {
+      "source": "ai-generated/research/erk12-native-missing-model-canonical/ERKNativeFinitePolynomialMultiplier.lean",
+      "sha256": "e2146fe303f6d03888047afd295c988abe6a4851312676ac56a260161082488f"
+    },
+    "ERKNativeShiftedEulerMonomial": {
+      "source": "ai-generated/research/erk12-native-shifted-euler-monomial/ERKNativeShiftedEulerMonomial.lean",
+      "sha256": "41cbad903a7b072e1c9cb24ce25ede4da4afe34538c8d0ae8d982949bc168b24"
+    }
+  },
+  "directExternalImportsOfDelta": [
+    "Mathlib.LinearAlgebra.Dimension.Constructions",
+    "Mathlib.LinearAlgebra.Prod",
+    "Mathlib.Tactic.FieldSimp",
+    "Mathlib.Tactic.LinearCombination",
+    "Mathlib.Tactic.NormNum",
+    "Mathlib.Tactic.Ring"
+  ],
+  "orderedSources": [
+    {
+      "module": "ERK12WidthEighteenQZeroR3SecondMarkPayment",
+      "source": "erk12-eighteen-native-qzero-r3-second-mark-payment/ERK12WidthEighteenQZeroR3SecondMarkPayment.lean",
+      "sha256": "6bb94a031c426be6ebe96c399e4056cde2cb444416657a3ec72daefd3682810b",
+      "imports": [
+        "ERK12WidthEighteenQZeroR3TwoMarksTiming",
+        "ERK12WidthEighteenFreeModelKeepsTies",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    {
+      "module": "ERK12NativeAnchoredOneFreeShiftSurjection",
+      "source": "erk12-native-anchored-one-free-shift-surjection/ERK12NativeAnchoredOneFreeShiftSurjection.lean",
+      "sha256": "22c0aba35402b96093d5638c316836e47fb0e4685c9a0b2130eb8202feec8026",
+      "imports": [
+        "ERKNativeAnchoredFixedProfilePole",
+        "ERK12NativeAnchoredScalarAdvance",
+        "Mathlib.LinearAlgebra.Dimension.Constructions",
+        "Mathlib.LinearAlgebra.Prod"
+      ]
+    },
+    {
+      "module": "ERK12NativeOneFreeLinearDeflation",
+      "source": "erk12-native-one-free-linear-deflation/ERK12NativeOneFreeLinearDeflation.lean",
+      "sha256": "1b79c24a1d59d566a5d9c643e67ea5c195d166ef8ed75f3288dff5811167ea7b",
+      "imports": [
+        "ERK12NativeFiveGridLiftStep",
+        "ERKNativeAnchoredFixedProfilePole",
+        "Mathlib.Tactic.LinearCombination",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    {
+      "module": "ERK12NativeOneFreeLinearJacobiRead",
+      "source": "erk12-native-one-free-linear-jacobi-read/ERK12NativeOneFreeLinearJacobiRead.lean",
+      "sha256": "e0669366f2a5a9b836c71b1c6d88efb0545b3601d7f08c9f8c37859156dd3b15",
+      "imports": [
+        "ERK12NativeFixedCompletionJacobi",
+        "ERK12NativeOneFreeLinearDeflation",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.LinearCombination",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    {
+      "module": "ERK12NativeOneFreeLinearCardinalMultiplier",
+      "source": "erk12-native-one-free-linear-cardinal-multiplier/ERK12NativeOneFreeLinearCardinalMultiplier.lean",
+      "sha256": "9e76762fda953d8bcd202e341e223cbebaede934b889d024254a6ea3b9b28329",
+      "imports": [
+        "ERK12NativeOneFreeLinearJacobiRead",
+        "ERK12NativeFourModelAnchoredLift",
+        "ERK12NativeAnchoredDerivativeFamily",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    {
+      "module": "ERK12NativeOneFreeLinearPoleExit",
+      "source": "erk12-native-one-free-linear-pole-exit/ERK12NativeOneFreeLinearPoleExit.lean",
+      "sha256": "b751bd01aff04deedfd2cfca59b1eec672b22bd43f7e5f94b0c1113082bb4193",
+      "imports": [
+        "ERKNativeFinitePolynomialMultiplier",
+        "ERKNativeShiftedEulerMonomial",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.LinearCombination",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    {
+      "module": "ERK12NativeOneFreeLinearShiftExit",
+      "source": "erk12-native-one-free-linear-shift-exit/ERK12NativeOneFreeLinearShiftExit.lean",
+      "sha256": "133f68f847136accf81ff0fde28deb94a5c7235806834c0949b51c16a1683196",
+      "imports": [
+        "ERK12NativeAnchoredOneFreeShiftSurjection",
+        "ERK12NativeOneFreeLinearCardinalMultiplier",
+        "ERK12NativeOneFreeLinearPoleExit",
+        "Mathlib.Tactic.LinearCombination",
+        "Mathlib.Tactic.NormNum"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenQZeroR3TwoMarksAfterFourth",
+      "source": "erk12-eighteen-native-qzero-r3-two-marks-after-fourth/ERK12WidthEighteenQZeroR3TwoMarksAfterFourth.lean",
+      "sha256": "f0c505a0f740ca7d46286544d5ef2369eb5770e8a1d42e5fb2240d26e3c9099b",
+      "imports": [
+        "ERK12WidthEighteenQZeroR3SecondMarkPayment",
+        "ERK12NativeOneFreeLinearShiftExit"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenQZeroRankThreeReal",
+      "source": "erk12-eighteen-native-qzero-rank-three-exit/ERK12WidthEighteenQZeroRankThreeReal.lean",
+      "sha256": "1687a1c1aa5a4edcc6173a067afe6ccf9ca028a98301e975bec1446ab353ad53",
+      "imports": [
+        "ERK12WidthEighteenQZeroR3NoOpeningMark",
+        "ERK12WidthEighteenQZeroR3OneOpeningMark",
+        "ERK12WidthEighteenQZeroR3TwoMarksBeforeFourth",
+        "ERK12WidthEighteenQZeroR3TwoMarksAfterFourth"
+      ]
+    }
+  ]
+}

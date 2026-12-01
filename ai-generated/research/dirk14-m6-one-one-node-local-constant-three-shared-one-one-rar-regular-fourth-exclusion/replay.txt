@@ -1,0 +1,10 @@
+dirk14-m6-one-one-node-local-constant-cleanless-menu 6
+dirk14-m6-one-one-node-local-constant-raw-boundaries 5
+dirk14-m6-one-one-node-local-constant-two-sided-third 6
+dirk14-m6-one-one-node-local-constant-three-shared-three-three-exclusion 6
+dirk14-m6-one-one-node-local-constant-three-shared-four-one-exclusion 6
+dirk14-m6-one-one-node-local-constant-three-shared-three-one-exclusion 6
+dirk14-m6-one-one-node-local-constant-three-shared-two-two-exclusion 6
+Verified 7 direct mathematical endpoint manifests and all entries.
+202751 6480 paired cores; shared / distinct 8640 17280 77760 pure guards; paired weighted 233280 constant mates with full partner leading 0 max extension 120
+202987 6480 paired cores; shared / distinct 8640 17280 77760 pure guards; paired weighted 233280 constant mates with full partner leading 0 max extension 120

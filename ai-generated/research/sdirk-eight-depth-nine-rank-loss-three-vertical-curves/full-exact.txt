@@ -1,0 +1,11 @@
+Original rank resultants: [(350, 108), (334, 99), (359, 108)] ; common divisor (235,60) has one (173,42) factor plus the three vertical cubics and gamma^44
+c 0 vertical multiplicity 3 exact inner (325, 88) outer bound 1239 actual degree/order 1154 125 digest 23f46490d8e74ea71e1059cd5e8b13c10602d853d51ad4a19ecf6c17061185ba
+  p 1009 complete inner and outer degrees [[325, 88], [309, 80], [333, 88], [352, 120]] [1154, 1092, 1178, 1366] ; strict lc/constant 155 552 ; Bezout unit, ell 1
+  p 2011 complete inner and outer degrees [[325, 88], [309, 80], [333, 88], [352, 120]] [1154, 1092, 1178, 1366] ; strict lc/constant 1467 1589 ; Bezout unit, ell 1
+c 1 vertical multiplicity 2 exact inner (348, 88) outer bound 1308 actual degree/order 1164 128 digest 1a2a7b7269a44e69fc854f0e74d02e6a16ea3ba91bd61275a66f3e5e9b8450e9
+  p 1009 complete inner and outer degrees [[348, 88], [330, 80], [356, 88], [352, 120]] [1164, 1094, 1188, 1416] ; strict lc/constant 146 565 ; Bezout unit, ell 1
+  p 2011 complete inner and outer degrees [[348, 88], [330, 80], [356, 88], [352, 120]] [1164, 1094, 1188, 1416] ; strict lc/constant 1243 1226 ; Bezout unit, ell 1
+c 2 vertical multiplicity 1 exact inner (368, 88) outer bound 1368 actual degree/order 1210 118 digest 33f9cef315afc605cbe760d359c07e918cfa5fc411153b71d67b44a233f1f745
+  p 1009 complete inner and outer degrees [[368, 88], [344, 80], [376, 88], [352, 120]] [1210, 1142, 1234, 1412] ; strict lc/constant 359 390 ; Bezout unit, ell 1
+  p 2011 complete inner and outer degrees [[368, 88], [344, 80], [376, 88], [352, 120]] [1210, 1142, 1234, 1412] ; strict lc/constant 1535 656 ; Bezout unit, ell 1
+stock explicit polynomial Bezout units: 6

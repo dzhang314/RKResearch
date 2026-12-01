@@ -1,0 +1,7 @@
+43 integer rooted-word sections, independent physical Legendre interpolation and exact lex descent reconstruct the five whole symmetric inputs
+c 0 p 1009 four full projected gamma sections verified at [1240, 1168, 1264, 1417] distinct field elements; strict gcd one
+c 0 p 2011 four full projected gamma sections verified at [1240, 1168, 1264, 1417] distinct field elements; strict gcd one
+c 1 p 1009 four full projected gamma sections verified at [1309, 1231, 1333, 1417] distinct field elements; strict gcd one
+c 1 p 2011 four full projected gamma sections verified at [1309, 1231, 1333, 1417] distinct field elements; strict gcd one
+c 2 p 1009 four full projected gamma sections verified at [1369, 1273, 1393, 1417] distinct field elements; strict gcd one
+c 2 p 2011 four full projected gamma sections verified at [1369, 1273, 1393, 1417] distinct field elements; strict gcd one

@@ -1,0 +1,6 @@
+9a5d0fc710596c860ce15fe83b4c1ab5b375615e0c8e3ae38ebc92351a2d8085  ../sdirk-eight-depth-seven-source-only-impossible/README.md
+9bc0c1218999163b21e0acc1e08d6624cccd10ff802fb520619142def2d68e5b  ../sdirk-eight-saturated-first-two-heights/README.md
+30c7abcf4b0dbd0653743b8c719504cef7eea55875b6e40fd429e09c93ef1515  ../sdirk-eight-saturated-signed-reverse-heights/README.md
+8432e77b32d9c242cb5f723e20402c91e059cc117c77e4657b99508df7f7414b  ../sdirk-eight-depth-eight-double-three-five-impossible/README.md
+9d9d3a4cb87323df79597fdfdc9d5cbdc0a9ae67c3cbe228fd63ca5692c656d3  ../sdirk-eight-depth-eight-double-first-nonzero-second/README.md
+70df671db2a8f11898f15c9632973bf93a2ee15cb84804a32ac399113aefe707  ../sdirk-eight-depth-eight-central-noncancellation/README.md

@@ -1,0 +1,2 @@
+independent nine-node reads 1009 field probes per determinant 7x7; 25 fixed Sylvester evaluations; norm degrees [15, 20, 15] and zero-ratio degrees [2, 4, 4] ; both charts empty
+independent nine-node reads 1031 field probes per determinant 7x7; 25 fixed Sylvester evaluations; norm degrees [15, 20, 15] and zero-ratio degrees [2, 4, 4] ; both charts empty

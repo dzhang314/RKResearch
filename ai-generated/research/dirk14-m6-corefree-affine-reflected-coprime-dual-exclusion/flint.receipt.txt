@@ -1,0 +1,9 @@
+dirk14-m6-corefree-affine-reflected-fixed-quintic-reduction 5
+dirk14-m6-corefree-fixed-quintic-seven-head-chronology 7
+dirk14-m6-corefree-constant-reflection-complete 7
+Verified 3 direct mathematical endpoint manifests and all entries.
+1237: six degree-six-prefix cubic/linear fit obstructions; uniquely centered high ratio degree-three product 578
+1361: six degree-six-prefix cubic/linear fit obstructions; uniquely centered high ratio degree-three product 464
+202751: six degree-six-prefix cubic/linear fit obstructions; uniquely centered high ratio degree-three product 50794
+202987: six degree-six-prefix cubic/linear fit obstructions; uniquely centered high ratio degree-three product 85917
+Fraction, modular Euclid and quotient-column rank agree; FLINT agrees.

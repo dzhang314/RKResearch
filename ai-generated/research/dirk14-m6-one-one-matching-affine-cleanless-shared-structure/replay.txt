@@ -1,0 +1,6 @@
+dirk14-m6-one-one-matching-affine-literal-class-ingress 5
+dirk14-m6-original-low-core-exits 8
+dirk14-m6-one-one-node-local-constant-gram-clean-exits 6
+dirk14-m6-one-one-node-local-constant-cleanless-menu 6
+Verified 4 direct mathematical endpoint manifests and all entries.
+exact signed-support and ordinary-difference degree budgets in all 31 count cases

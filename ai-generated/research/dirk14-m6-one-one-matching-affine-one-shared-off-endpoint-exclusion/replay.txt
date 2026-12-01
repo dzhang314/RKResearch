@@ -1,0 +1,10 @@
+dirk14-m6-one-one-matching-affine-cleanless-shared-structure 6
+dirk14-m6-one-one-matching-affine-literal-class-ingress 5
+dirk14-m6-one-one-matching-affine-class-coprime-cleanless-complete 6
+dirk14-m6-matching-affine-reciprocal-propagation 6
+dirk14-m6-one-one-node-local-constant-one-clean-affine-reflected-sixth-gates 6
+dirk14-m6-one-one-node-local-constant-one-clean-affine-reflected-pure-seventh-exclusion 6
+dirk14-m6-one-one-node-local-constant-one-clean-affine-reflected-weighted-seventh-exclusion 6
+Verified 7 direct mathematical endpoint manifests and all entries.
+all 105 literal ordered pairs: two good chronology gates cannot coexist
+in a bank opposite a good bank, first mark is at least seven

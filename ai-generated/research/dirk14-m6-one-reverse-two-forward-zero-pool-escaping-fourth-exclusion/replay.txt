@@ -1,0 +1,7 @@
+dirk14-m4-rank-three-fifth-ingress 5
+dirk14-m6-one-reverse-two-forward-zero-pool-true-e10 5
+Verified 2 direct mathematical endpoint manifests and all entries.
+1237: all 60 distinct proper reflected placements commute with exchanging the first two; nonzero product 164
+1361: all 60 distinct proper reflected placements commute with exchanging the first two; nonzero product 881
+202751: all 60 distinct proper reflected placements commute with exchanging the first two; nonzero product 145337
+202987: all 60 distinct proper reflected placements commute with exchanging the first two; nonzero product 51888

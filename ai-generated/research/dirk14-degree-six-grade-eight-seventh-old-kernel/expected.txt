@@ -1,0 +1,3 @@
+Exact degree-eleven separated seventh equation after removing eta=0; height and affine simultaneous poles excluded.
+Exact Sturm signs (−∞,+∞), bound, #isolations: 9 2 1 7
+All 7 roots give separated literal sevenths, both h and U live, and no physical old-new clock collision; 44 outward guards each.

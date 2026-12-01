@@ -1,0 +1,11 @@
+dirk14-m6-one-one-node-local-constant-cleanless-menu 6
+dirk14-m6-one-one-node-local-constant-raw-boundaries 5
+dirk14-m6-one-one-node-local-constant-two-sided-third 6
+dirk14-m6-one-one-node-local-constant-three-shared-four-zero-exclusion 7
+dirk14-m6-one-one-node-local-constant-two-shared-rrr-marked-fourth-zero-fifth-exclusion 8
+dirk14-m6-one-one-node-local-constant-two-shared-arr-marked-fourth-zero-fifth-exclusion 8
+Verified 6 direct mathematical endpoint manifests and all entries.
+true pure-fifth primitive pair reconstructed over Q(r)[x]
+exact padded degree-45 resultant identity and all three old-clock factors verified
+202751 10 old-clock (2,2) guards, 180 complete genuine (4,8) scale/fourth pairs all reject
+202987 10 old-clock (2,2) guards, 180 complete genuine (4,8) scale/fourth pairs all reject

@@ -1,0 +1,4 @@
+maximal paths full-degree Euclid mod 11 [7, 6, 5, 4, 3, 0]
+two marks full-degree Euclid mod 11 [7, 5, 4, 3, 2, 1, 0]
+all seven single marks and all 21 ordered double marks (10 interior) agree over Q[g]
+all 70 interior-pair/skipped-level paths and all 35 width-ten triple-match block patterns covered

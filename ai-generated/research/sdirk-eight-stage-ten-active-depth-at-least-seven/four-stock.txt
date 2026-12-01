@@ -1,0 +1,168 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+RKCert.Portable.SDIRK8TenStageActiveDepthSeven.allSkippedVertices :
+  ((List.range 7).all fun r =>
+      (List.range 7).all fun s =>
+        (List.range 7).all fun skip =>
+          decide ¬(0 < r ∧ r < s ∧ s < 6) || RKCert.Portable.SDIRK8TenStageActiveDepthSeven.maskOK r s skip) =
+    true
+RKCert.Portable.SDIRK8TenStageActiveDepthSeven.gridTall :
+  ((List.range 8).all fun g =>
+      RKCert.Portable.SDIRK8TenStageActiveDepthSeven.moment
+          (RKCert.Portable.SDIRK8TenStageActiveDepthSeven.advance (↑g) 7 [1]) ==
+        RKCert.Portable.SDIRK8TenStageActiveDepthSeven.hor RKCert.Portable.SDIRK8TenStageActiveDepthSeven.L ↑g) =
+    true
+RKCert.Portable.SDIRK8TenStageActiveDepthSeven.gridPair12 :
+  ((List.range 8).all fun g => RKCert.Portable.SDIRK8TenStageActiveDepthSeven.pairOK 1 2 ↑g) = true
+RKCert.Portable.SDIRK8TenStageActiveDepthSeven.gridPair13 :
+  ((List.range 8).all fun g => RKCert.Portable.SDIRK8TenStageActiveDepthSeven.pairOK 1 3 ↑g) = true
+RKCert.Portable.SDIRK8TenStageActiveDepthSeven.gridPair14 :
+  ((List.range 8).all fun g => RKCert.Portable.SDIRK8TenStageActiveDepthSeven.pairOK 1 4 ↑g) = true
+RKCert.Portable.SDIRK8TenStageActiveDepthSeven.gridPair15 :
+  ((List.range 8).all fun g => RKCert.Portable.SDIRK8TenStageActiveDepthSeven.pairOK 1 5 ↑g) = true
+RKCert.Portable.SDIRK8TenStageActiveDepthSeven.gridPair23 :
+  ((List.range 8).all fun g => RKCert.Portable.SDIRK8TenStageActiveDepthSeven.pairOK 2 3 ↑g) = true
+RKCert.Portable.SDIRK8TenStageActiveDepthSeven.gridPair24 :
+  ((List.range 8).all fun g => RKCert.Portable.SDIRK8TenStageActiveDepthSeven.pairOK 2 4 ↑g) = true
+RKCert.Portable.SDIRK8TenStageActiveDepthSeven.gridPair25 :
+  ((List.range 8).all fun g => RKCert.Portable.SDIRK8TenStageActiveDepthSeven.pairOK 2 5 ↑g) = true
+RKCert.Portable.SDIRK8TenStageActiveDepthSeven.gridPair34 :
+  ((List.range 8).all fun g => RKCert.Portable.SDIRK8TenStageActiveDepthSeven.pairOK 3 4 ↑g) = true
+RKCert.Portable.SDIRK8TenStageActiveDepthSeven.gridPair35 :
+  ((List.range 8).all fun g => RKCert.Portable.SDIRK8TenStageActiveDepthSeven.pairOK 3 5 ↑g) = true
+RKCert.Portable.SDIRK8TenStageActiveDepthSeven.gridPair45 :
+  ((List.range 8).all fun g => RKCert.Portable.SDIRK8TenStageActiveDepthSeven.pairOK 4 5 ↑g) = true
+RKCert.Portable.SDIRK8TenStageActiveDepthSeven.tallUnit :
+  RKCert.Portable.SDIRK8TenStageActiveDepthSeven.bez 31153860391460830468202024531525633 158462369749861031664347643905
+      562962838388737 92235127786380984320 2923114781450402100245347810225416384856807505920 =
+    true
+RKCert.Portable.SDIRK8TenStageActiveDepthSeven.twoMarksUnit :
+  RKCert.Portable.SDIRK8TenStageActiveDepthSeven.bez 31153860391460830468202024531525633 2417943875764389549506568
+      73789228094651957251 792286460919709092252018606088 383138500589663571981711496389542442287461550189772806 =
+    true
+14 depth path, marked target, and unit certificates publicly imported
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+RKCert.Portable.SDIRK8TenStageActiveDepthSeven.allSkippedVertices :
+  ((List.range 7).all fun r =>
+      (List.range 7).all fun s =>
+        (List.range 7).all fun skip =>
+          decide ¬(0 < r ∧ r < s ∧ s < 6) || RKCert.Portable.SDIRK8TenStageActiveDepthSeven.maskOK r s skip) =
+    true
+RKCert.Portable.SDIRK8TenStageActiveDepthSeven.gridTall :
+  ((List.range 8).all fun g =>
+      RKCert.Portable.SDIRK8TenStageActiveDepthSeven.moment
+          (RKCert.Portable.SDIRK8TenStageActiveDepthSeven.advance (↑g) 7 [1]) ==
+        RKCert.Portable.SDIRK8TenStageActiveDepthSeven.hor RKCert.Portable.SDIRK8TenStageActiveDepthSeven.L ↑g) =
+    true
+RKCert.Portable.SDIRK8TenStageActiveDepthSeven.gridPair12 :
+  ((List.range 8).all fun g => RKCert.Portable.SDIRK8TenStageActiveDepthSeven.pairOK 1 2 ↑g) = true
+RKCert.Portable.SDIRK8TenStageActiveDepthSeven.gridPair13 :
+  ((List.range 8).all fun g => RKCert.Portable.SDIRK8TenStageActiveDepthSeven.pairOK 1 3 ↑g) = true
+RKCert.Portable.SDIRK8TenStageActiveDepthSeven.gridPair14 :
+  ((List.range 8).all fun g => RKCert.Portable.SDIRK8TenStageActiveDepthSeven.pairOK 1 4 ↑g) = true
+RKCert.Portable.SDIRK8TenStageActiveDepthSeven.gridPair15 :
+  ((List.range 8).all fun g => RKCert.Portable.SDIRK8TenStageActiveDepthSeven.pairOK 1 5 ↑g) = true
+RKCert.Portable.SDIRK8TenStageActiveDepthSeven.gridPair23 :
+  ((List.range 8).all fun g => RKCert.Portable.SDIRK8TenStageActiveDepthSeven.pairOK 2 3 ↑g) = true
+RKCert.Portable.SDIRK8TenStageActiveDepthSeven.gridPair24 :
+  ((List.range 8).all fun g => RKCert.Portable.SDIRK8TenStageActiveDepthSeven.pairOK 2 4 ↑g) = true
+RKCert.Portable.SDIRK8TenStageActiveDepthSeven.gridPair25 :
+  ((List.range 8).all fun g => RKCert.Portable.SDIRK8TenStageActiveDepthSeven.pairOK 2 5 ↑g) = true
+RKCert.Portable.SDIRK8TenStageActiveDepthSeven.gridPair34 :
+  ((List.range 8).all fun g => RKCert.Portable.SDIRK8TenStageActiveDepthSeven.pairOK 3 4 ↑g) = true
+RKCert.Portable.SDIRK8TenStageActiveDepthSeven.gridPair35 :
+  ((List.range 8).all fun g => RKCert.Portable.SDIRK8TenStageActiveDepthSeven.pairOK 3 5 ↑g) = true
+RKCert.Portable.SDIRK8TenStageActiveDepthSeven.gridPair45 :
+  ((List.range 8).all fun g => RKCert.Portable.SDIRK8TenStageActiveDepthSeven.pairOK 4 5 ↑g) = true
+RKCert.Portable.SDIRK8TenStageActiveDepthSeven.tallUnit :
+  RKCert.Portable.SDIRK8TenStageActiveDepthSeven.bez 31153860391460830468202024531525633 158462369749861031664347643905
+      562962838388737 92235127786380984320 2923114781450402100245347810225416384856807505920 =
+    true
+RKCert.Portable.SDIRK8TenStageActiveDepthSeven.twoMarksUnit :
+  RKCert.Portable.SDIRK8TenStageActiveDepthSeven.bez 31153860391460830468202024531525633 2417943875764389549506568
+      73789228094651957251 792286460919709092252018606088 383138500589663571981711496389542442287461550189772806 =
+    true
+14 depth path, marked target, and unit certificates publicly imported
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+RKCert.Portable.SDIRK8TenStageActiveDepthSeven.allSkippedVertices :
+  ((List.range 7).all fun r =>
+      (List.range 7).all fun s =>
+        (List.range 7).all fun skip =>
+          decide ¬(0 < r ∧ r < s ∧ s < 6) || RKCert.Portable.SDIRK8TenStageActiveDepthSeven.maskOK r s skip) =
+    true
+RKCert.Portable.SDIRK8TenStageActiveDepthSeven.gridTall :
+  ((List.range 8).all fun g =>
+      RKCert.Portable.SDIRK8TenStageActiveDepthSeven.moment
+          (RKCert.Portable.SDIRK8TenStageActiveDepthSeven.advance (↑g) 7 [1]) ==
+        RKCert.Portable.SDIRK8TenStageActiveDepthSeven.hor RKCert.Portable.SDIRK8TenStageActiveDepthSeven.L ↑g) =
+    true
+RKCert.Portable.SDIRK8TenStageActiveDepthSeven.gridPair12 :
+  ((List.range 8).all fun g => RKCert.Portable.SDIRK8TenStageActiveDepthSeven.pairOK 1 2 ↑g) = true
+RKCert.Portable.SDIRK8TenStageActiveDepthSeven.gridPair13 :
+  ((List.range 8).all fun g => RKCert.Portable.SDIRK8TenStageActiveDepthSeven.pairOK 1 3 ↑g) = true
+RKCert.Portable.SDIRK8TenStageActiveDepthSeven.gridPair14 :
+  ((List.range 8).all fun g => RKCert.Portable.SDIRK8TenStageActiveDepthSeven.pairOK 1 4 ↑g) = true
+RKCert.Portable.SDIRK8TenStageActiveDepthSeven.gridPair15 :
+  ((List.range 8).all fun g => RKCert.Portable.SDIRK8TenStageActiveDepthSeven.pairOK 1 5 ↑g) = true
+RKCert.Portable.SDIRK8TenStageActiveDepthSeven.gridPair23 :
+  ((List.range 8).all fun g => RKCert.Portable.SDIRK8TenStageActiveDepthSeven.pairOK 2 3 ↑g) = true
+RKCert.Portable.SDIRK8TenStageActiveDepthSeven.gridPair24 :
+  ((List.range 8).all fun g => RKCert.Portable.SDIRK8TenStageActiveDepthSeven.pairOK 2 4 ↑g) = true
+RKCert.Portable.SDIRK8TenStageActiveDepthSeven.gridPair25 :
+  ((List.range 8).all fun g => RKCert.Portable.SDIRK8TenStageActiveDepthSeven.pairOK 2 5 ↑g) = true
+RKCert.Portable.SDIRK8TenStageActiveDepthSeven.gridPair34 :
+  ((List.range 8).all fun g => RKCert.Portable.SDIRK8TenStageActiveDepthSeven.pairOK 3 4 ↑g) = true
+RKCert.Portable.SDIRK8TenStageActiveDepthSeven.gridPair35 :
+  ((List.range 8).all fun g => RKCert.Portable.SDIRK8TenStageActiveDepthSeven.pairOK 3 5 ↑g) = true
+RKCert.Portable.SDIRK8TenStageActiveDepthSeven.gridPair45 :
+  ((List.range 8).all fun g => RKCert.Portable.SDIRK8TenStageActiveDepthSeven.pairOK 4 5 ↑g) = true
+RKCert.Portable.SDIRK8TenStageActiveDepthSeven.tallUnit :
+  RKCert.Portable.SDIRK8TenStageActiveDepthSeven.bez 31153860391460830468202024531525633 158462369749861031664347643905
+      562962838388737 92235127786380984320 2923114781450402100245347810225416384856807505920 =
+    true
+RKCert.Portable.SDIRK8TenStageActiveDepthSeven.twoMarksUnit :
+  RKCert.Portable.SDIRK8TenStageActiveDepthSeven.bez 31153860391460830468202024531525633 2417943875764389549506568
+      73789228094651957251 792286460919709092252018606088 383138500589663571981711496389542442287461550189772806 =
+    true
+14 depth path, marked target, and unit certificates publicly imported
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+RKCert.Portable.SDIRK8TenStageActiveDepthSeven.allSkippedVertices :
+  ((List.range 7).all fun r =>
+      (List.range 7).all fun s =>
+        (List.range 7).all fun skip =>
+          decide ¬(0 < r ∧ r < s ∧ s < 6) || RKCert.Portable.SDIRK8TenStageActiveDepthSeven.maskOK r s skip) =
+    true
+RKCert.Portable.SDIRK8TenStageActiveDepthSeven.gridTall :
+  ((List.range 8).all fun g =>
+      RKCert.Portable.SDIRK8TenStageActiveDepthSeven.moment
+          (RKCert.Portable.SDIRK8TenStageActiveDepthSeven.advance (↑g) 7 [1]) ==
+        RKCert.Portable.SDIRK8TenStageActiveDepthSeven.hor RKCert.Portable.SDIRK8TenStageActiveDepthSeven.L ↑g) =
+    true
+RKCert.Portable.SDIRK8TenStageActiveDepthSeven.gridPair12 :
+  ((List.range 8).all fun g => RKCert.Portable.SDIRK8TenStageActiveDepthSeven.pairOK 1 2 ↑g) = true
+RKCert.Portable.SDIRK8TenStageActiveDepthSeven.gridPair13 :
+  ((List.range 8).all fun g => RKCert.Portable.SDIRK8TenStageActiveDepthSeven.pairOK 1 3 ↑g) = true
+RKCert.Portable.SDIRK8TenStageActiveDepthSeven.gridPair14 :
+  ((List.range 8).all fun g => RKCert.Portable.SDIRK8TenStageActiveDepthSeven.pairOK 1 4 ↑g) = true
+RKCert.Portable.SDIRK8TenStageActiveDepthSeven.gridPair15 :
+  ((List.range 8).all fun g => RKCert.Portable.SDIRK8TenStageActiveDepthSeven.pairOK 1 5 ↑g) = true
+RKCert.Portable.SDIRK8TenStageActiveDepthSeven.gridPair23 :
+  ((List.range 8).all fun g => RKCert.Portable.SDIRK8TenStageActiveDepthSeven.pairOK 2 3 ↑g) = true
+RKCert.Portable.SDIRK8TenStageActiveDepthSeven.gridPair24 :
+  ((List.range 8).all fun g => RKCert.Portable.SDIRK8TenStageActiveDepthSeven.pairOK 2 4 ↑g) = true
+RKCert.Portable.SDIRK8TenStageActiveDepthSeven.gridPair25 :
+  ((List.range 8).all fun g => RKCert.Portable.SDIRK8TenStageActiveDepthSeven.pairOK 2 5 ↑g) = true
+RKCert.Portable.SDIRK8TenStageActiveDepthSeven.gridPair34 :
+  ((List.range 8).all fun g => RKCert.Portable.SDIRK8TenStageActiveDepthSeven.pairOK 3 4 ↑g) = true
+RKCert.Portable.SDIRK8TenStageActiveDepthSeven.gridPair35 :
+  ((List.range 8).all fun g => RKCert.Portable.SDIRK8TenStageActiveDepthSeven.pairOK 3 5 ↑g) = true
+RKCert.Portable.SDIRK8TenStageActiveDepthSeven.gridPair45 :
+  ((List.range 8).all fun g => RKCert.Portable.SDIRK8TenStageActiveDepthSeven.pairOK 4 5 ↑g) = true
+RKCert.Portable.SDIRK8TenStageActiveDepthSeven.tallUnit :
+  RKCert.Portable.SDIRK8TenStageActiveDepthSeven.bez 31153860391460830468202024531525633 158462369749861031664347643905
+      562962838388737 92235127786380984320 2923114781450402100245347810225416384856807505920 =
+    true
+RKCert.Portable.SDIRK8TenStageActiveDepthSeven.twoMarksUnit :
+  RKCert.Portable.SDIRK8TenStageActiveDepthSeven.bez 31153860391460830468202024531525633 2417943875764389549506568
+      73789228094651957251 792286460919709092252018606088 383138500589663571981711496389542442287461550189772806 =
+    true
+14 depth path, marked target, and unit certificates publicly imported

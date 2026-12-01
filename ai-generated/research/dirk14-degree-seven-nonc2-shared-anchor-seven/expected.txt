@@ -1,0 +1,3 @@
+Inserted physical clock-1 anchor has actual nonzero quadratic defect; its earlier tap feeds all four live old heights.
+All six scalar column reads and three marked shifts exactly preserved on the actual off-anchor rows.
+All 85 original rooted profiles give exact ranks 1/2/3/4/5, two genuine quiet coordinates, and rank-seven degree-seven decoder restriction.

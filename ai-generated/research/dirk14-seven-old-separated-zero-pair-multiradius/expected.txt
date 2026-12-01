@@ -1,0 +1,4 @@
+All scalar/cardinal, raw proper-gap, P2 rank, and actual contact cofactor guards are strict.
+Rational-centred radius 10^-30 cube: witnessed self-map and sup-norm Banach contraction < 1/4.
+Squared radii displays 0.291395349976892132 0.129191428001047162 0.387366156171251998
+Derived last square and paired U displays 0.785790749990358569 0.751579319138389044

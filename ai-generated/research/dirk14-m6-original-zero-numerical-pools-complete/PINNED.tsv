@@ -1,0 +1,6 @@
+packet	manifest_sha256
+dirk14-m6-original-low-core-exits	a2bc8462e9a01d0e019ab7bcef0e4971689245368c6302cc9419e8640bb8d930
+dirk14-m6-corefree-two-forward-zero-pool-exclusion	6ad677ad6ac28fae0051ffc04c022d80c81daf2fa3009fa726acc11e2764c62d
+dirk14-m6-one-reverse-two-forward-zero-pool-complete	8e72d0b847485a165b13a8e0dd49b0c6f48f459050250b85d5c961185e303e61
+dirk14-m6-two-two-unsaturated-zero-pool-complete	1c7f6732c1d81bd9579ba3ce36ba72e23d7f3d903459fc38ed5fe266f2a8b18c
+dirk14-m6-two-two-saturated-zero-pool-reverse-cubic-exclusion	2b8faa5a93357bae53a2459f37298311300bfa5101d2aad61888aea68b11703e

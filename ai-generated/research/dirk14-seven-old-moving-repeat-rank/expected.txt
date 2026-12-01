@@ -1,0 +1,6 @@
+Independent exact rational quotient replay agrees on all four input actions and the s-control.
+Two-dimensional closed-box contraction: centre displacement < radius/2, full derivative norm < 1/4.
+Four uniform, simple real quartic isolators; every distinct-site gap > 1/100; all weights, restores and normalized-rank pivots live.
+The true non-repeated s-control remains independent on the two-input kernel.
+Necessary actual last-two contact fails on every one of the 20 ordered last pairs; all |residual| > 1/20.
+Contact signs in lexicographic (last,penultimate) order: +-++----++++-+-+-+--

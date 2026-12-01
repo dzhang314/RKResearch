@@ -1,0 +1,6 @@
+complete rooted 1837-site original cofactor projection, both source signs: 1873 fixed scale 396
+complete rooted 1837-site original cofactor projection, both source signs: 1889 fixed scale 720
+independent dyadic exact count, all original brackets and four full literal incidence orientations: 84 [38, 0]
+independent dyadic exact count, all original brackets and four full literal incidence orientations: 108 [32, 0]
+independent dyadic exact count, all original brackets and four full literal incidence orientations: 144 [42, 0]
+independent dyadic exact count, all original brackets and four full literal incidence orientations: 180 [52, 0]

@@ -1,0 +1,6 @@
+additional irreducible 84 positive/negative real roots [38, 0] simple common cofactor root on the exact orientation and empty opposite incidence at [84, 803]
+additional irreducible 108 positive/negative real roots [32, 0] simple common cofactor root on the exact orientation and empty opposite incidence at [234, 922]
+additional irreducible 144 positive/negative real roots [42, 0] simple common cofactor root on the exact orientation and empty opposite incidence at [751, 787]
+additional irreducible 180 positive/negative real roots [52, 0] simple common cofactor root on the exact orientation and empty opposite incidence at [680, 625]
+original quadratic-coordinate resultant degrees 804,804; full norm degree 1608 and strict squarefree degree 978; six previous and four additional factors; control primes 1873 1889
+stock full common divisors of the degree-18 clock equation and all four reduced incidence rows on all sixteen base orientations

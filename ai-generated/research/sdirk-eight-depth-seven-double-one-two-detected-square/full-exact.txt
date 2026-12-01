@@ -1,0 +1,10 @@
+first-clock 4153b66e10dd2e061a56df03f066b4bb581a5d9ab08fdab0ca34336ad62a2b09 and four Lagrange supports with five live endpoint pivots in original degree-42 field
+actual paid 8! b^T N^3 d^2 nonzero: original remainder degree 41 ascending rational checksum 9351660c33d80c64f55c316cc1ff5b5cb2f3bd4849eb2d5fc2adb4d702f09ca5
+reduction 101 17 clocks [17, 25, 33, 76, 53] last row [56, 28, 92, 55, 20] defects [94, 97, 96, 46, 53] moment 90
+reduction 103 3 clocks [3, 32, 61, 41, 56] last row [37, 1, 48, 81, 87] defects [56, 83, 52, 90, 6] moment 86
+signed endpoint product 0 nonzero in K; degree 7 ascending checksum b2abac5810370f9dd2737686ba31870214b783afd6acdd79f01d237b0090dc0e
+signed endpoint product 1 nonzero in K; degree 41 ascending checksum 28adec7e4d5176c0f14a68fd7738d66b607ef25aff95616dc0958b69eb58e878
+signed endpoint product 2 nonzero in K; degree 41 ascending checksum 82ee5548ab092269ffdee6f2473ae89d22bd0ef3ec2a3d4e3e6966a0e7bd96a1
+signed endpoint product 3 nonzero in K; degree 41 ascending checksum 83ec15d48cba7b7a02a4eb03dd0ca1d9e786e8366152dfdb27d09ed5319997fa
+signed endpoint product 4 nonzero in K; degree 41 ascending checksum 26c6cc5e6b6be72fec26e9fdd86530a63eb07ec8cba331f4bfc5c380ed690378
+conditionally paid signed square equals the previous original degree-41 nonzero value; Bd=0 not excluded

@@ -1,0 +1,7 @@
+dirk14-m6-one-one-matching-affine-literal-class-ingress 5
+dirk14-m6-one-one-matching-affine-cleanless-shared-structure 6
+dirk14-m6-one-one-matching-affine-class-coprime-cleanless-complete 6
+dirk14-m6-one-one-matching-affine-one-shared-complete 5
+dirk14-m6-one-one-matching-affine-two-three-shared-off-endpoint-exclusion 6
+dirk14-m6-one-one-matching-affine-two-three-shared-polar-exclusion 6
+Verified 6 direct mathematical endpoint manifests and all entries.

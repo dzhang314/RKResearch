@@ -1,0 +1,12 @@
+dirk14-m6-one-one-node-local-constant-cleanless-menu 6
+dirk14-m6-one-one-node-local-constant-raw-boundaries 5
+dirk14-m6-one-one-node-local-constant-two-sided-third 6
+dirk14-m6-one-one-node-local-constant-three-shared-five-exclusion 6
+dirk14-m6-one-one-node-local-constant-three-shared-four-four-exclusion 6
+dirk14-m6-one-one-node-local-constant-three-shared-four-three-exclusion 6
+dirk14-m6-one-one-node-local-constant-three-shared-three-three-exclusion 6
+Verified 7 direct mathematical endpoint manifests and all entries.
+202751 regular-third: 7200 paired; 14400 shared / 28800 distinct; 43200 pure and regular, 28800 mate and 57600 other-mark rejections; max extension 120
+202751 distinct-mark third: 4800 paired; 19200 shared / 9600 all distinct; 28800 pure and regular, 9600 mate and 19200 other-mark rejections; max extension 40
+202987 regular-third: 7200 paired; 14400 shared / 28800 distinct; 43200 pure and regular, 28800 mate and 57600 other-mark rejections; max extension 160
+202987 distinct-mark third: 4800 paired; 19200 shared / 9600 all distinct; 28800 pure and regular, 9600 mate and 19200 other-mark rejections; max extension 40

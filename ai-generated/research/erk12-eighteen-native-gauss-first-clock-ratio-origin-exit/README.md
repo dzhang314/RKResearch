@@ -1,0 +1,7 @@
+# Real Gaussian ratios and the original raw-origin equality
+
+For any two real roots x and y of the fixed shifted degree-six Legendre polynomial, the ratio y/x is not 1/2, 3/7, or 4/7, and it does not satisfy 14(y/x)^2−14(y/x)+3=0. The six original real root boxes have already been proved to contain all possible roots. The arithmetic module checks all 180 exact strict cross-product separations of their ratio intervals from five target intervals, three points and two quadratic root brackets. The real module carries the integer inequalities to actual roots and uses elementary quadratic comparisons. It uses no floating-point estimates, physical chronological ordering, or declared stage grid.
+
+As a separate conditional consequence, an original wholly raw pure sextic of a strict real order-twelve width-eighteen tableau has no extra numerical raw origin direction if any two original living abscissae satisfy one of the candidate ratios. At least one of the two is then not a shifted Legendre root, and the axis-free raw-origin result applies. This module does not pay the candidate ratio from the exact-eight hypotheses: the two-plane and three-plane arguments that do so are separate written research results. There is no new unconditional stage bound.
+
+Replay ORDER.txt under Lean 4.36.0, -j1 -M2200, default logical options and a 30-second cap per module. CHAIN.tsv pins public dependencies at BASELINE.txt. The two integer endpoints use propext only, and both real endpoints use only propext, Classical.choice, Quot.sound.

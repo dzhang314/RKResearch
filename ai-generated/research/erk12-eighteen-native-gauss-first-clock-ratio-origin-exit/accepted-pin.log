@@ -1,0 +1,23 @@
+ERK12GaussFirstClockRatioReceipts
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.GaussIntervals.first_clock_ratio_target_pos' depends on axioms: [propext]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.GaussIntervals.first_clock_gauss_ratio_receipts' depends on axioms: [propext]
+
+real	0m0.343s
+user	0m0.229s
+sys	0m0.103s
+ERK12WidthEighteenGaussFirstClockRatios
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.real_gauss_first_clock_ratios_excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m3.027s
+user	0m2.411s
+sys	0m0.591s
+ERK12WidthEighteenGaussRatioOriginExit
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_entire_raw_origin_free_of_first_clock_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.533s
+user	0m0.867s
+sys	0m0.536s

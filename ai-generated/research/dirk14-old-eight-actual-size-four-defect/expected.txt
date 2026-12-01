@@ -1,0 +1,7 @@
+Seven exact Jacobi roots, eight real R roots, eleven real K roots; twelve distinct proper late sites and separate three old copies.
+All scalar weights live, four positive locked Radau masses; P13 and Xi P9 / Xi^2 P5 / Xi^3 P1 enclosures.
+Literal 20 lower-triangular rows and true size-four-input A(c^3) discrepancy at eleven late sites.
+All true sigma/three defect-mode restores and D0/D1 placements; seven-column causal correction pivot (0, 1, 2, 4, 5, 7, 9)
+486 complete original conditions through nine and 4937 max-child-six conditions through fourteen.
+Strict order-ten failure with two leaves and size-seven bush; failures in size-ten census 374
+Unnormalized first error enclosure: [0.001202257845761520400606929 +/- 4.56e-28]

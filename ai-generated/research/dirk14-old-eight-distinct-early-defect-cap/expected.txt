@@ -1,0 +1,2 @@
+Exact safe original old determinant in Q(r) on c^6, c^3 A(c^2), (A(c^2))^2, c^2 A(c^2).
+Live-cofactor degrees, signed square tests, full rank at original size eleven and incompatible last-column moments.

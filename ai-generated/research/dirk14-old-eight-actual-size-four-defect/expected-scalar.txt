@@ -1,0 +1,2 @@
+Seven exact Jacobi roots, eight real R roots, eleven real K roots; twelve distinct proper late sites and separate three old copies.
+All scalar weights live, four positive locked Radau masses; P13 and Xi P9 / Xi^2 P5 / Xi^3 P1 enclosures.

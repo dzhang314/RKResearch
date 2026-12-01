@@ -1,0 +1,8 @@
+independently reconstructed two primitive symmetric quartic minors and four literal fourth-clock minor inputs
+five full original projected polynomial sections from independent exact bivariate pi elimination and complete gamma interpolation
+small 1009 four complete literal resultant arrays match and strict gcd is one
+small 1013 four complete literal resultant arrays match and strict gcd is one
+main 1009 four complete literal resultant arrays match and strict gcd is one
+main 1013 four complete literal resultant arrays match and strict gcd is one
+small independent third place 12503 full scalar Sylvester sections [691, 655, 961, 913] strict degree and leading/constant preserved, complete gcd one
+main independent third place 12503 full scalar Sylvester sections [7497, 7029, 10369, 9745] strict degree and leading/constant preserved, complete gcd one

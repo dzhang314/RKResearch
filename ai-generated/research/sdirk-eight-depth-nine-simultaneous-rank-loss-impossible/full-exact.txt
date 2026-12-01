@@ -1,0 +1,20 @@
+original quartic-rank projection g^3 (4g-1) C(4,3) M(52,28); four original mixed inner degrees [(134, 72), (134, 63), (192, 96), (192, 84)]
+small original outer degree and zero order: 662 26
+main original zero valuation 310
+  ('edge', '-1', 7, '-53')
+  ('translation', '-1', '4*x + (-3)', 6, '12', [('1', 6, '2')])
+  ('edge', '0', 21, '6')
+  ('translation', '0', 'x + (-4)', 3, '15', [('1/2', 2, '9/2'), ('1', 1, '6')])
+  ('translation', '0', '3*x + (-8)', 3, '6', [('1/2', 2, '3/2'), ('1', 1, '3')])
+  ('translation', '0', 'x^3 + (-9)*x^2 + 24*x + (-19)', 3, '18', [('1/2', 2, '3/2'), ('1', 1, '3')])
+main original infinity valuation -7394
+  ('edge', '0', 25, '-134')
+  ('translation', '0', '4*x^2 + x + (-2)', 1, '12', [('1', 1, '6')])
+  ('translation', '0', '2*x^3 + (-8)*x^2 + x + 2', 1, '18', [('1', 1, '6')])
+  ('edge', '1', 3, '-116')
+  ('translation', '1', 'x + 1', 3, '18', [('1', 2, '6'), ('2', 1, '6')])
+small 1009 original strict degree 636 lc,constant 222 648 all residual degrees [662, 626, 922, 874] ; complete strict Bezout ell 1
+small 1013 original strict degree 636 lc,constant 746 890 all residual degrees [662, 626, 922, 874] ; complete strict Bezout ell 1
+main 1009 original strict degree 7083 lc,constant 120 135 all residual degrees [7394, 6926, 10232, 9608] ; complete strict Bezout ell 1
+main 1013 original strict degree 7083 lc,constant 828 623 all residual degrees [7394, 6926, 10232, 9608] ; complete strict Bezout ell 1
+stock explicit polynomial Bezout units: 4

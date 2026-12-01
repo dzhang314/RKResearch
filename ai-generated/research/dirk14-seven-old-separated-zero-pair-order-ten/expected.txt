@@ -1,0 +1,26 @@
+Exact scalar squared radial root, repeated U clock 965/1287 5902/70455
+retained D1 (4, 4)
+retained D2 (8, 8)
+retained D3 (12, 12)
+retained D4 (16, 16)
+retained D5 (20, 20)
+retained D6 (24, 24)
+original localized D1 (29, 29)
+genuine h on Z7 (32, 32)
+genuine h on shallow Z8 (33, 33)
+raw D2 on shallow Z8 (34, 34)
+True h image dimension after shallow conditions 3 remaining kernel 11
+The actual paired h has nonzero pooled value.
+Physical original conditions size 1 1 failures 0
+Physical original conditions size 2 1 failures 0
+Physical original conditions size 3 2 failures 0
+Physical original conditions size 4 4 failures 0
+Physical original conditions size 5 9 failures 0
+Physical original conditions size 6 20 failures 0
+Physical original conditions size 7 48 failures 0
+Physical original conditions size 8 115 failures 0
+Physical original conditions size 9 286 failures 0
+Physical original conditions size 10 719 failures 0
+Physical original conditions size 11 1842 failures 575
+First failed original rooted shape: (11, ((), (), ((), (), (), (), (), (), ())))
+All 336 true size-seven mixed reads through order fourteen.

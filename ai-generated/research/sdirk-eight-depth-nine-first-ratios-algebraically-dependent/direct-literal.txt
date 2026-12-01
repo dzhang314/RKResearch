@@ -1,0 +1,3 @@
+69 independent integer diagonal slices and complete bivariate (18,18) tensors recover every original primitive coefficient
+literal residue axis 3 6 all true field factors and independently solved original square minors nonzero
+literal residue axis 3 3 all true field factors and independently solved original square minors nonzero

@@ -1,0 +1,4 @@
+full original bilinear cofactor divisor and exact Segre identity; strict tensor degree (42,18,18), 19 coefficients have only integer common content 168955354770571264
+complete 1009 place g,u 3 6 full opposite irreducible degrees [18] all guarded third-clock cofactors, ordered middle and true five-row squares separate
+complete 1009 place g,u 3 3 full opposite irreducible degrees [1, 3, 14] all guarded third-clock cofactors, ordered middle and true five-row squares separate
+complete lossless original 1009 quotient-ring dot products for four components; carry bound <10^9 throughout

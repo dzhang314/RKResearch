@@ -1,6 +1,6 @@
 # The truly last shared r is impossible in the four-shared-seven-old order-twelve chart
 
-> **Erratum.** The exhaustive truthful-average dispatch below inherits an incorrect physical leaf after rescaling in its pure-cubic non-dark branch. The terminal dark cardinal argument is unaffected; do not use this packet as an exhaustive terminal exclusion. [Current scope and correction](../erk12-f8-four-shared-truthful-horizon-erratum/README.md).
+> **Erratum.** The historical pure-cubic calculation below omitted the physical scale after rescaling. The [verified replacement](../erk12-f8-four-shared-truthful-horizon-correction/README.md) restores the exclusion for physical p other than −1/2. Do not use the calculation below to exclude p = −1/2. The terminal dark cardinal argument is unaffected.
 
 Use the actual guarded canonical dense-five F8,
 three signed old pairs at \(0,a,b\), rough \(p,p\)

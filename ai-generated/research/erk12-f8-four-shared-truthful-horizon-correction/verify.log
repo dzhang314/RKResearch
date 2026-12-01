@@ -1,0 +1,3 @@
+actual mixed leaf retains tau=1/p; corrected exact resultant still forces K=0 when t is not the physical endpoint
+singular t=1/2 still forces the literal tap zero; corrected quartic residual is (tau+2)*t²*(t-1)²/5
+at tau=-2 the entire actual enlarged {f(1)=0} ambient space pays this high functional; exterior exception is real at the reduced gate

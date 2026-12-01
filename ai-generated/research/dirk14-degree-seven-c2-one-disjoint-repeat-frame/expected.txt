@@ -1,0 +1,3 @@
+Original first-off primitive taps, head-local residual and pair-pool adjacency identity: exact.
+Auxiliary nonzero-pool redistribution preserves the original scalar and marked tap formulas.
+Zero auxiliary origin, true cubic-height rescaling and original degree-thirteen monomial-square budget: exact.

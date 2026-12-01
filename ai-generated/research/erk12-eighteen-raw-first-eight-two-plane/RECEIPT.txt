@@ -1,0 +1,2 @@
+Two modular residues and quadratic remainder/Bézout identity passed.
+All 36 exact positive Gaussian ratio intervals avoid all candidate intervals.

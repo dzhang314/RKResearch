@@ -1,0 +1,4 @@
+Original zero-pool return with zero, one or two intervening off clocks: exact early contradictions.
+Actual off-row tap, undivided return mark, and two incompatible monomial self pivots: exact.
+Exact low-degree scalar centering and double integration, with no slope division.
+Four-contact interpolation, forced zero original repeat tap, and guarded separated-fourth/fifth factors: exact.

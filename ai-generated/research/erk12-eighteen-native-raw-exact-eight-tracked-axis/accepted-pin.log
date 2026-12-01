@@ -1,0 +1,109 @@
+ERKOrderSixTrackedTerminalRank
+'RKResearch.Certified.Graded.order_six_last_active_cubic_axis_is_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.order_six_maximum_pure_cubic_rank_forces_terminal_axis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.order_six_off_terminal_axis_pure_cubic_width_debit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m3.869s
+user	0m1.592s
+sys	0m1.111s
+ERKCleanReceiverTrackedRawPrefix
+ERKCleanReceiverTrackedRawPrefix.lean:147:8: warning: automatically included section variable(s) unused in theorem `_private.ERKCleanReceiverTrackedRawPrefix.0.RKResearch.Certified.Graded.original_prefix_grade_three_from_full_copy`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ERKCleanReceiverTrackedRawPrefix.lean:167:74: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ERKCleanReceiverTrackedRawPrefix.lean:167:78: warning: Unused tactic linter: `rfl` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ERKCleanReceiverTrackedRawPrefix.lean:167:78: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'RKResearch.Certified.Graded.tracked_raw_prefix_representatives' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.tracked_raw_order_six_prefix_paid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.clean_tracked_last_active_cubic_axis_lifts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.385s
+user	0m1.872s
+sys	0m0.490s
+ERKCleanCubicMarkerDoubleAdvance
+ERKCleanCubicMarkerDoubleAdvance.lean:32:8: warning: automatically included section variable(s) unused in theorem `_private.ERKCleanCubicMarkerDoubleAdvance.0.RKResearch.Certified.Graded.raw_prefix_clock_product`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ERKCleanCubicMarkerDoubleAdvance.lean:62:8: warning: automatically included section variable(s) unused in theorem `_private.ERKCleanCubicMarkerDoubleAdvance.0.RKResearch.Certified.Graded.raw_prefix_cubic_coeffs`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ERKCleanCubicMarkerDoubleAdvance.lean:97:17: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+ERKCleanCubicMarkerDoubleAdvance.lean:100:22: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+ERKCleanCubicMarkerDoubleAdvance.lean:90:8: warning: automatically included section variable(s) unused in theorem `_private.ERKCleanCubicMarkerDoubleAdvance.0.RKResearch.Certified.Graded.raw_prefix_single_primitive_value`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ERKCleanCubicMarkerDoubleAdvance.lean:132:8: warning: automatically included section variable(s) unused in theorem `_private.ERKCleanCubicMarkerDoubleAdvance.0.RKResearch.Certified.Graded.raw_prefix_delta_living_zero`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ERKCleanCubicMarkerDoubleAdvance.lean:158:8: warning: automatically included section variable(s) unused in theorem `_private.ERKCleanCubicMarkerDoubleAdvance.0.RKResearch.Certified.Graded.raw_prefix_strict_advance_zero`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'RKResearch.Certified.Graded.clean_localized_grade_three_requires_two_raw_before_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m3.326s
+user	0m2.150s
+sys	0m0.610s
+ERK12WidthEighteenRawExactEightTrackedAxis
+'RKResearch.Certified.Graded.clean_tracked_cubic_axis_requires_two_raw_before_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.two_later_raw_increase_total_internal_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ERK12WidthEighteenRawExactEightTrackedAxis.lean:76:8: warning: automatically included section variable(s) unused in theorem `_private.ERK12WidthEighteenRawExactEightTrackedAxis.0.RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_second_distinct_nonzero_living`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_entire_raw_exact_eight_tracked_prefix_off_axis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.266s
+user	0m1.475s
+sys	0m0.560s

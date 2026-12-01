@@ -1,0 +1,11 @@
+18a342c8c2a30c236e41acd661fd9dd0f3a45778fefed7bf712e863c4ff4c2ff  README.md
+50aefe6cdb0fdab7fd016b4724c5adcd3fc0e3e4280b5a3e5d3840e5479c25ea  replay.py
+611bf46f889a423e81c33236b7527aede39a7ce86ac17938fdc59b359d56d866  symbolic.py
+c10ce07fd8148a13382cd2726a4fa5d0f96193dda2f34f37bc73896fb6aa8d55  expected.txt
+1b05607514d065463148d0e0e1d321f1b882c31ddab825d95c66d548b5a10eaf  ../dirk14-degree-six-reversible-quadratic-old-root/README.md
+4f95676ad129ef4d27b483894d2a46e9235b2e1f173c1e48c9a1cb3c105668d6  ../dirk14-degree-six-reversible-quadratic-old-root/gate.py
+c4cb0320fea911128398f92ae7f6bb34ac35291f61c50059dbdd54c193f4fa4a  ../dirk14-degree-six-reversible-quadratic-old-root/root.py
+38e97a064a1694f5a408a7a06dc310954a6a6fef0efbe0ebffaff7fde132d0c7  ../dirk14-ten-old-degree-six/replay.py
+4b881952453169c84e8d00d143dde98036733f17a7198165a6e6a2492eeb3f7b  ../dirk14-ten-old-degree-six/old8.json
+99e1cb6159a3b765af67585d69e1e232aa896159700c2a23237ece3de0fddd1a  ../dirk14-degree-six-vertical-d1-repeat-three-rows/README.md
+27e18bf33169a97ec189d60496eda23c5ba2d2a5896cde230b6fe984e658ae09  ../dirk14-degree-six-vertical-d1-repeat-three-rows/replay.py

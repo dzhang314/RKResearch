@@ -1,0 +1,13 @@
+true tall 8/7 ascending [1, -72, 2016, -28224, 211680, -846720, 1693440, -1451520, 362880] [1, -56, 1176, -11760, 58800, -141120, 141120, -40320]
+eight one-mark and 28 two-mark identities in Q[g]; interior multipliers 9*r*(7-s); P [1, -56, 1088, -9184, 33936, -47040, 13440]
+mod 11 degree-preserving Euclid [8, 7, 6, 5, 0]
+mod 11 degree-preserving Euclid [8, 6, 5, 4, 3, 2, 1, 0]
+real bracket /1000 40 41 homogeneous endpoint readings 1161563373568000000000 -506753658797565691520
+real bracket /1000 57 58 homogeneous endpoint readings -591800590480140437120 16967732960114606080
+real bracket /1000 82 83 homogeneous endpoint readings 533134204167390330880 -96695010225407841920
+real bracket /1000 122 123 homogeneous endpoint readings -827563340080033464320 778245161848868817280
+real bracket /1000 192 193 homogeneous endpoint readings 9522667237702453166080 -222354144355765397120
+real bracket /1000 338 339 homogeneous endpoint readings -51767183187846128107520 145725116648569564113280
+real bracket /1000 722 723 homogeneous endpoint readings 897672257144481567047680 -21289474313295061931054720
+real bracket /1000 2442 2443 homogeneous endpoint readings -64471381197871986069522513920 28125099230789100738949482880
+all 120 one-skipped-level markings; six exact 13-row profiles: singleton [1, 2, 3, 4, 5, 6]

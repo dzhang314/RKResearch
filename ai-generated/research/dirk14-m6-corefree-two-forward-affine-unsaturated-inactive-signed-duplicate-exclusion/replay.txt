@@ -1,0 +1,26 @@
+dirk14-m6-original-low-core-exits 8
+dirk14-m6-corefree-affine-quintic-clean-exclusion 9
+dirk14-m6-corefree-fixed-quintic-seven-head-chronology 7
+dirk14-m6-corefree-affine-reflected-coprime-dual-exclusion 7
+dirk14-m6-corefree-two-forward-constant-unsaturated-two-ghost-exclusion 6
+dirk14-m6-corefree-two-forward-constant-unsaturated-signed-duplicate-exclusion 6
+dirk14-m6-corefree-two-forward-affine-saturated-two-terminal-roots-fixed-quintic-exclusion 6
+dirk14-m6-corefree-two-forward-constant-full-fourth-exclusion 5
+Verified 8 direct mathematical endpoint manifests and all entries.
+Exact scalar parent: dirk14-m6-corefree-two-forward-constant-unsaturated-signed-duplicate-exclusion
+1237: all 6 pivots and 30 off-a proper roots; products 742 / 1036
+1361: all 6 pivots and 30 off-a proper roots; products 1277 / 1195
+202751: all 6 pivots and 30 off-a proper roots; products 127057 / 106886
+202987: all 6 pivots and 30 off-a proper roots; products 134672 / 19420
+Exact scalar parent: dirk14-m6-corefree-fixed-quintic-seven-head-chronology
+1237: all six omitted labels; products [929, 748, 43, 911, 402]; six guarded denominator/unit-and-fit tests
+1361: all six omitted labels; products [265, 954, 661, 148, 267]; six guarded denominator/unit-and-fit tests
+202751: all six omitted labels; products [191989, 17022, 57197, 15116, 1036]; six guarded denominator/unit-and-fit tests
+202987: all six omitted labels; products [106835, 21689, 32326, 88910, 53046]; six guarded denominator/unit-and-fit tests
+Fraction replay, modular Euclid and independent quotient-column ranks agree; FLINT optional.
+Exact scalar parent: dirk14-m6-corefree-affine-reflected-coprime-dual-exclusion
+1237: six degree-six-prefix cubic/linear fit obstructions; uniquely centered high ratio degree-three product 578
+1361: six degree-six-prefix cubic/linear fit obstructions; uniquely centered high ratio degree-three product 464
+202751: six degree-six-prefix cubic/linear fit obstructions; uniquely centered high ratio degree-three product 50794
+202987: six degree-six-prefix cubic/linear fit obstructions; uniquely centered high ratio degree-three product 85917
+Fraction, modular Euclid and quotient-column rank agree; FLINT optional.

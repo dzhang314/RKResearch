@@ -1,0 +1,4 @@
+dirk14-m6-original-low-core-exits 8
+dirk14-m6-corefree-two-forward-constant-full-fourth-exclusion 5
+dirk14-m6-corefree-two-forward-affine-saturated-coprime-terminal-exclusion 5
+Verified 3 direct mathematical endpoint manifests and all entries.

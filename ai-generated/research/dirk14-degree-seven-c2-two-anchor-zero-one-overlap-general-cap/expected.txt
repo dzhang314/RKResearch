@@ -1,0 +1,4 @@
+disjoint eight-site cofactor pads at W8 annihilate exactly B P2
+proper head two-site split: original scalar and marked degrees preserved
+actual cubic multiplier after splitting = (1-s)/3, first height = 1/6
+signed positivity transfer uses original B^2 and scalar degree at most 13

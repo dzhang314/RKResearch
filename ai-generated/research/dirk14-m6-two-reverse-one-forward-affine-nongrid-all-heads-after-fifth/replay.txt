@@ -1,0 +1,4 @@
+dirk14-m6-two-reverse-one-forward-affine-nongrid-fourth-and-fifth-gaps 6
+Verified 1 direct mathematical endpoint manifests and all entries.
+202751 840 first/second and 840 third [65414, 200448, 72102] [67150, 172707, 95779]
+202987 840 first/second and 840 third [45843, 764, 132501] [48587, 120941, 144745]

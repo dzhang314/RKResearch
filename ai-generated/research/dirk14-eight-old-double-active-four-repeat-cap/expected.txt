@@ -1,0 +1,1 @@
+Polar primitive has no additional double root; the actual zero-height normal residual has no real separated zero.

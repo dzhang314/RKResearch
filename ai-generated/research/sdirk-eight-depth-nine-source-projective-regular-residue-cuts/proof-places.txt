@@ -1,0 +1,5 @@
+second place 1031 559 genuine strict minor 3 degree 14656 constant/leading units 730 957
+second place 1031 559 genuine strict minor 2 degree 17494 constant/leading units 51 998
+second place 1031 559 genuine strict minor 1 degree 20362 constant/leading units 757 632
+second place 1031 559 genuine strict minor 0 degree 20362 constant/leading units 234 895
+complete strict reduced geometric diagonals at the two places: 644 and 646; V-leading coefficients are units on both

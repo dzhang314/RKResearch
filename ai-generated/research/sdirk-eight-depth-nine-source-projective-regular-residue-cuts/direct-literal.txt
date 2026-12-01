@@ -1,0 +1,3 @@
+place 1009 440 rank-three nonvertical exclusions 328 vertical left 85 whole-zero cofactor vector left 231 residue fields tested 34
+place 1031 559 rank-three nonvertical exclusions 328 vertical left 87 whole-zero cofactor vector left 231 residue fields tested 30
+independent literal rooted scalar words, ordinary-power homogeneous nodal products and ordered pivot residues agree on every excluded field

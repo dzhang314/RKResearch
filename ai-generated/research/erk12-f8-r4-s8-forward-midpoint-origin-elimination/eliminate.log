@@ -1,0 +1,12 @@
+input (ell,h) degrees [(20, 16), (19, 14), (21, 14), (22, 15)]
+resultant degree bounds [584, 616, 652]
+coefficient bound bits [1147, 1246, 1140]
+CRT accepted prime counts [39, 42, 39]
+CRT product bits [1166, 1256, 1166] floor(product / (2 * bound)) [484905, 588, 64339272]
+two fresh split primes verified at both embeddings [1000001759, 1000001773]
+exact degree 352 removed ell and ell+1 powers [136, 72] saturated degree 144
+exact degree 384 removed ell and ell+1 powers [120, 72] saturated degree 192
+exact degree 388 removed ell and ell+1 powers [132, 96] saturated degree 160
+split root 82062379 degree-preserving coprime pair indices 0 and 1 + 1 * 2
+split root 917937628 degree-preserving coprime pair indices 0 and 1 + 1 * 2
+saturated signed integer-pair coefficients sha256 07d78ca1060303ff98e15b95b652eb40ecf93a237f39b8d8ef6debb71e9831c5

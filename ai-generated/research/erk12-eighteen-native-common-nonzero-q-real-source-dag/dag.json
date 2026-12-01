@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "baseline": "d69b439090cd73d9c180587244864742bdfa6146",
+  "relativeTo": "ai-generated/research",
+  "lean": {
+    "release": "4.36.0",
+    "commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+  },
+  "projectImportsAlreadyInBaseline": {
+    "ERK12NativeCommonClockDeflation": {
+      "source": "ai-generated/research/erk12-native-common-clock-deflation/ERK12NativeCommonClockDeflation.lean",
+      "sha256": "56ce1c48ce896229ddc315753a1f1b76bd313d73cf28bf561d5c2e8e147f5673"
+    },
+    "ERK12NativeCommonPaidInverseClockCommute": {
+      "source": "ai-generated/research/erk12-native-common-paid-inverse-clock-commute/ERK12NativeCommonPaidInverseClockCommute.lean",
+      "sha256": "b5048f26cb59f921a5e1a0c223418380008d61d8bb26e3b2374f0dbe98f851b0"
+    },
+    "ERK12NativeLiteralFreeScalarSurjection": {
+      "source": "ai-generated/research/erk12-native-literal-free-scalar-surjection/ERK12NativeLiteralFreeScalarSurjection.lean",
+      "sha256": "933895b0830c9cb37a6d3704df8f201d4c6c1991d63be9d83be15aa907374794"
+    },
+    "ERK12NativeOneFreeLinearJacobiRead": {
+      "source": "ai-generated/research/erk12-native-one-free-linear-jacobi-read/ERK12NativeOneFreeLinearJacobiRead.lean",
+      "sha256": "e0669366f2a5a9b836c71b1c6d88efb0545b3601d7f08c9f8c37859156dd3b15"
+    },
+    "ERK12NativeOneFreeShiftedLift": {
+      "source": "ai-generated/research/erk12-native-one-free-shifted-lift/ERK12NativeOneFreeShiftedLift.lean",
+      "sha256": "f0603fe052979ba75c779e07fbe828a63ae88cacbc38c169c256962bd7da5781"
+    },
+    "ERK12WidthEighteenCommonCentralTwoFalse": {
+      "source": "ai-generated/research/erk12-eighteen-native-common-central-two-false/ERK12WidthEighteenCommonCentralTwoFalse.lean",
+      "sha256": "f65c4901c33de71ce6e57daae94ff25358e44305c2c0d938b628fd8ae7614509"
+    },
+    "ERK12WidthEighteenCommonOneFreeTiming": {
+      "source": "ai-generated/research/erk12-eighteen-native-common-one-free-timing/ERK12WidthEighteenCommonOneFreeTiming.lean",
+      "sha256": "e1c2b9b9f6ceebf72c1bcaadfb11e4350da5481d509785b12b350283e80afc23"
+    },
+    "ERK12WidthEighteenCommonOpeningScheme": {
+      "source": "ai-generated/research/erk12-eighteen-native-common-opening-scheme/ERK12WidthEighteenCommonOpeningScheme.lean",
+      "sha256": "fd0153c39ccc26fa244cb2d39593a1a3666988516008594ef763e2ca2cc689f0"
+    },
+    "ERK12WidthEighteenCommonTwoEventBudget": {
+      "source": "ai-generated/research/erk12-eighteen-native-common-two-event-budget/ERK12WidthEighteenCommonTwoEventBudget.lean",
+      "sha256": "2179b2f846d49550ee7e7e0cf79f0b595601974f95f422d7b9b5a8c216d317a4"
+    },
+    "ERK12WidthEighteenCommonZeroFreeReal": {
+      "source": "ai-generated/research/erk12-eighteen-native-common-zero-free-real/ERK12WidthEighteenCommonZeroFreeReal.lean",
+      "sha256": "bebfc50e99f6032a436f2997fe8233e5bb19ab388c74a6bbbb2525b012c46aa6"
+    },
+    "ERK12WidthEighteenQZeroRealModels": {
+      "source": "ai-generated/research/erk12-eighteen-native-qzero-five-constants/ERK12WidthEighteenQZeroRealModels.lean",
+      "sha256": "964b8a575d002aa06f88794be0439979c8f3fa9b660625ab87bc112380edf92d"
+    },
+    "ERKNativeAnchoredFixedProfilePole": {
+      "source": "ai-generated/research/erk12-native-anchored-fixed-profile-pole/ERKNativeAnchoredFixedProfilePole.lean",
+      "sha256": "1b007d137b1fcee7acee7556814eb48ec6bb4de84fa329a0905b6261e8286aa5"
+    }
+  },
+  "directExternalImportsOfDelta": [
+    "Mathlib.Tactic.FieldSimp",
+    "Mathlib.Tactic.LinearCombination",
+    "Mathlib.Tactic.NormNum",
+    "Mathlib.Tactic.Ring"
+  ],
+  "orderedSources": [
+    {
+      "module": "ERK12NativeCommonUnshiftedFreePole",
+      "source": "erk12-native-common-unshifted-free-pole/ERK12NativeCommonUnshiftedFreePole.lean",
+      "sha256": "905081c4e940662d09251a7a6051b47c80d0d8614f18b6feb32bfe0f83a253d1",
+      "imports": [
+        "ERK12NativeOneFreeShiftedLift",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.LinearCombination",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    {
+      "module": "ERK12NativeCommonConsecutiveOpeningsProfile",
+      "source": "erk12-native-common-consecutive-openings-profile/ERK12NativeCommonConsecutiveOpeningsProfile.lean",
+      "sha256": "1f6cd66a00ddf962404f0a75f109d276f168b080302eab7eb9706da22a34007b",
+      "imports": [
+        "ERK12NativeCommonPaidInverseClockCommute",
+        "ERK12NativeCommonUnshiftedFreePole",
+        "ERK12NativeCommonClockDeflation",
+        "ERKNativeAnchoredFixedProfilePole",
+        "ERK12NativeOneFreeLinearJacobiRead",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.LinearCombination",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    {
+      "module": "ERK12NativeCommonConsecutiveOpeningsPoleExit",
+      "source": "erk12-native-common-consecutive-openings-pole-exit/ERK12NativeCommonConsecutiveOpeningsPoleExit.lean",
+      "sha256": "d8fc427e653b878f7f45d211b35c2ceb7d82b77aba363b84867b65b9c38510a1",
+      "imports": [
+        "ERK12NativeCommonConsecutiveOpeningsProfile",
+        "ERK12NativeOneFreeLinearJacobiRead",
+        "Mathlib.Tactic.LinearCombination",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    {
+      "module": "ERK12NativeCommonConsecutivePaidOpeningsExit",
+      "source": "erk12-native-common-consecutive-paid-openings-exit/ERK12NativeCommonConsecutivePaidOpeningsExit.lean",
+      "sha256": "6ee4389ee339fd297f6c95fce0315b8e066df5fded001b2b1073a94c3aac9415",
+      "imports": [
+        "ERK12NativeLiteralFreeScalarSurjection",
+        "ERK12NativeCommonConsecutiveOpeningsPoleExit"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenCommonOneFreeCentralFalse",
+      "source": "erk12-eighteen-native-common-one-free-central-false/ERK12WidthEighteenCommonOneFreeCentralFalse.lean",
+      "sha256": "410595780b1137240af559ff601c54cd9e3f14315361d5c60174f4331559a370",
+      "imports": [
+        "ERK12WidthEighteenCommonOneFreeTiming",
+        "ERK12NativeCommonConsecutivePaidOpeningsExit"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenCommonNonzeroQReal",
+      "source": "erk12-eighteen-native-common-nonzero-q-real/ERK12WidthEighteenCommonNonzeroQReal.lean",
+      "sha256": "ee08170c47fffe516a0724b6562a5ee783bacb0618bfe6abaa973f46cb627aee",
+      "imports": [
+        "ERK12WidthEighteenCommonZeroFreeReal",
+        "ERK12WidthEighteenCommonOneFreeCentralFalse",
+        "ERK12WidthEighteenCommonCentralTwoFalse",
+        "ERK12WidthEighteenCommonOpeningScheme",
+        "ERK12WidthEighteenCommonTwoEventBudget",
+        "ERK12WidthEighteenQZeroRealModels"
+      ]
+    }
+  ]
+}

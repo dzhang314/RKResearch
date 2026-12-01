@@ -1,0 +1,8 @@
+zero-allowed original weight and signed donor identities confirmed over the integer coefficient ring
+forward double heights (1, 2) reverse singleton set 1234 retained ['d42']
+forward double heights (1, 3) reverse singleton set 1235 retained ['d42']
+forward double heights (1, 4) reverse singleton set 1245 retained []
+forward double heights (2, 3) reverse singleton set 1236 retained ['d42']
+forward double heights (2, 4) reverse singleton set 1246 retained []
+forward double heights (3, 4) reverse singleton set 1256 retained []
+reverse singleton suffix alone excludes (1,4),(2,4),(3,4); three opposite suffixes d42 only; earlier exclusions remain separate

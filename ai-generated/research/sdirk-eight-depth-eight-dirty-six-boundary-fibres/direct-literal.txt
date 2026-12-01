@@ -1,0 +1,14 @@
+exact whole divided square, tridegrees/factors: [([80, 49, 8], 1), ([1, 0, 0], 6)]
+other exact factor g^6 rational content 534362651099136 F 31239 0cab3c20c47759a7f745aecff010f0f85f2304b5abdd0349d72b7de8f1936b3e
+72 65537 20812 172 scalar x-resultants and independent Newton remainder agree
+72 786433 786283 172 scalar x-resultants and independent Newton remainder agree
+42 786433 354537 172 scalar x-resultants and independent Newton remainder agree
+42 1009 840 172 scalar x-resultants and independent Newton remainder agree
+84 65537 41356 172 scalar x-resultants and independent Newton remainder agree
+84 1009 641 172 scalar x-resultants and independent Newton remainder agree
+3:1 65537 62469 172 scalar x-resultants and independent Newton remainder agree
+3:1 786433 35684 172 scalar x-resultants and independent Newton remainder agree
+3:2 1013 657 172 scalar x-resultants and independent Newton remainder agree
+3:2 1019 707 172 scalar x-resultants and independent Newton remainder agree
+3:3 65537 59178 172 scalar x-resultants and independent Newton remainder agree
+3:3 1021 691 172 scalar x-resultants and independent Newton remainder agree

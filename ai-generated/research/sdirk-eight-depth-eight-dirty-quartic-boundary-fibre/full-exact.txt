@@ -1,0 +1,5 @@
+irreducible original diagonal quartic; D42 v-degree 18, D9 v-degree 3, exact monic D9 divides and leaves v-degree 15
+exact whole divided square, tridegrees/factors: [([80, 49, 8], 1), ([1, 0, 0], 6)]
+other exact factor g^6 rational content 534362651099136 F 31239 0cab3c20c47759a7f745aecff010f0f85f2304b5abdd0349d72b7de8f1936b3e
+complete place [65537, 42419, 15, 17697, 171] original D9 unit lead 30148 monic forbidden cubic [59295, 53210, 65303, 1] three roots [39409, 40003, 51896]
+complete place [786433, 757788, 15, 775762, 171] original D9 unit lead 692364 monic forbidden cubic [531428, 659225, 174748, 1] three roots [352763, 520286, 525069]

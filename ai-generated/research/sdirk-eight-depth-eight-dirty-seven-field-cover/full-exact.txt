@@ -1,0 +1,9 @@
+exact whole divided square, tridegrees/factors: [([80, 49, 8], 1), ([1, 0, 0], 6)]
+other exact factor g^6 rational content 534362651099136 F 31239 0cab3c20c47759a7f745aecff010f0f85f2304b5abdd0349d72b7de8f1936b3e
+complete original inner bidegree (253,117), 27177 terms; two primitive reparameterization contents 1099511627776 72822185941307271915369941126925899903328131728334903843020989234413568 ; L1 coefficient bits 100 604
+centered exact CRT over 730 residues, 22596 bits
+730 primes, 22596 product bits vs coefficient bound <2^22572. Reconstructed degree 8544, origin order 696, largest coefficient 18523 bits, integer content 1249 bits
+padded centered-hex SHA256 3c47a7919cd7e2363d632fdd59bb019f625d780f1ed5d7f77ac2ed462154ccf8
+exact original boundary divisions: origin^696; degree72^6, 42^12, 84^2, three cubics^2,^4,^6, quartic^12; divided degree 6660
+fresh full NTT and independent equispaced padded scalar resultant grids 65537 [[9469, [9467, 0, 2, 0]], [14941, [14939, 0, 2, 0]], [12511, [12509, 0, 2, 0]]] gcd orders [1620, 0]
+fresh full NTT and independent equispaced padded scalar resultant grids 786433 [[9469, [9468, 0, 1, 0]], [14941, [14940, 0, 1, 0]], [12511, [12509, 0, 2, 0]]] gcd orders [1620, 0]

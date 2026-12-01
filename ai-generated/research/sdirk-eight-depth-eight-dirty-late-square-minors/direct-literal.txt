@@ -1,0 +1,6 @@
+reference factor 1 six- and seven-site original weighted defect solves, all five literal determinant values and square residuals match
+reference factor 2 six- and seven-site original weighted defect solves, all five literal determinant values and square residuals match
+reference factor 2 six- and seven-site original weighted defect solves, all five literal determinant values and square residuals match
+reference factor 3 six- and seven-site original weighted defect solves, all five literal determinant values and square residuals match
+reference factor 3 six- and seven-site original weighted defect solves, all five literal determinant values and square residuals match
+reference factor 7 six- and seven-site original weighted defect solves, all five literal determinant values and square residuals match

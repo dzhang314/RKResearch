@@ -1,0 +1,4 @@
+exact whole divided square, tridegrees/factors: [([80, 49, 8], 1), ([1, 0, 0], 6)]
+other exact factor g^6 rational content 534362651099136 F 31239 0cab3c20c47759a7f745aecff010f0f85f2304b5abdd0349d72b7de8f1936b3e
+both companion pairs preserve both source tridegrees and attain original inner v-caps 189,171 at both controls
+24 independent specialized x-then-v scalar determinants at non-NTT prime 65521 match reconstructed whole-integer norm in the rescaled diagonal

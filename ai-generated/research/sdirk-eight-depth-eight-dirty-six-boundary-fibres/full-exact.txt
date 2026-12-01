@@ -1,0 +1,8 @@
+exact whole divided square, tridegrees/factors: [([80, 49, 8], 1), ([1, 0, 0], 6)]
+other exact factor g^6 rational content 534362651099136 F 31239 0cab3c20c47759a7f745aecff010f0f85f2304b5abdd0349d72b7de8f1936b3e
+72 exact removed power 1 two remaining quotient degrees/leading units/actual x-resultant v degrees [[65537, 20812, 17, 64412, 171], [786433, 786283, 17, 421502, 171]]
+42 exact removed power 3 two remaining quotient degrees/leading units/actual x-resultant v degrees [[786433, 354537, 15, 351368, 171], [1009, 840, 15, 213, 171]]
+84 exact removed power 1 two remaining quotient degrees/leading units/actual x-resultant v degrees [[65537, 41356, 17, 44028, 171], [1009, 641, 17, 638, 171]]
+3:1 exact removed power 1 two remaining quotient degrees/leading units/actual x-resultant v degrees [[65537, 62469, 17, 21335, 171], [786433, 35684, 17, 73418, 171]]
+3:2 exact removed power 1 two remaining quotient degrees/leading units/actual x-resultant v degrees [[1013, 657, 17, 459, 171], [1019, 707, 17, 119, 171]]
+3:3 exact removed power 1 two remaining quotient degrees/leading units/actual x-resultant v degrees [[65537, 59178, 17, 10863, 171], [1021, 691, 17, 738, 171]]

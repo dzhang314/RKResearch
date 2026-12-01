@@ -1,0 +1,4 @@
+exact whole divided square, tridegrees/factors: [([80, 49, 8], 1), ([1, 0, 0], 6)]
+other exact factor g^6 rational content 534362651099136 F 31239 0cab3c20c47759a7f745aecff010f0f85f2304b5abdd0349d72b7de8f1936b3e
+65537 42419 ascending original quotient, exact 19-coefficient convolution, 172 independent padded x-determinants and full residual gcd matched
+786433 757788 ascending original quotient, exact 19-coefficient convolution, 172 independent padded x-determinants and full residual gcd matched

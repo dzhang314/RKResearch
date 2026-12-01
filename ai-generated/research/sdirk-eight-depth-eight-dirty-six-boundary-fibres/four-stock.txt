@@ -1,0 +1,68 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+'RKCert.Portable.SDIRK8DepthEightDirtySixBoundaryFibres.allTwelveDirtyBoundaryUnits' does not depend on any axioms
+RKCert.Portable.SDIRK8DepthEightDirtySixBoundaryFibres.allTwelveDirtyBoundaryUnits :
+  (RKCert.Portable.SDIRK8DepthEightDirtySixBoundaryFibres.unit0 &&
+                          RKCert.Portable.SDIRK8DepthEightDirtySixBoundaryFibres.unit1 &&
+                        RKCert.Portable.SDIRK8DepthEightDirtySixBoundaryFibres.unit2 &&
+                      RKCert.Portable.SDIRK8DepthEightDirtySixBoundaryFibres.unit3 &&
+                    RKCert.Portable.SDIRK8DepthEightDirtySixBoundaryFibres.unit4 &&
+                  RKCert.Portable.SDIRK8DepthEightDirtySixBoundaryFibres.unit5 &&
+                RKCert.Portable.SDIRK8DepthEightDirtySixBoundaryFibres.unit6 &&
+              RKCert.Portable.SDIRK8DepthEightDirtySixBoundaryFibres.unit7 &&
+            RKCert.Portable.SDIRK8DepthEightDirtySixBoundaryFibres.unit8 &&
+          RKCert.Portable.SDIRK8DepthEightDirtySixBoundaryFibres.unit9 &&
+        RKCert.Portable.SDIRK8DepthEightDirtySixBoundaryFibres.unit10 &&
+      RKCert.Portable.SDIRK8DepthEightDirtySixBoundaryFibres.unit11) =
+    true
+all twelve dirty boundary units imported
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+'RKCert.Portable.SDIRK8DepthEightDirtySixBoundaryFibres.allTwelveDirtyBoundaryUnits' does not depend on any axioms
+RKCert.Portable.SDIRK8DepthEightDirtySixBoundaryFibres.allTwelveDirtyBoundaryUnits :
+  (RKCert.Portable.SDIRK8DepthEightDirtySixBoundaryFibres.unit0 &&
+                          RKCert.Portable.SDIRK8DepthEightDirtySixBoundaryFibres.unit1 &&
+                        RKCert.Portable.SDIRK8DepthEightDirtySixBoundaryFibres.unit2 &&
+                      RKCert.Portable.SDIRK8DepthEightDirtySixBoundaryFibres.unit3 &&
+                    RKCert.Portable.SDIRK8DepthEightDirtySixBoundaryFibres.unit4 &&
+                  RKCert.Portable.SDIRK8DepthEightDirtySixBoundaryFibres.unit5 &&
+                RKCert.Portable.SDIRK8DepthEightDirtySixBoundaryFibres.unit6 &&
+              RKCert.Portable.SDIRK8DepthEightDirtySixBoundaryFibres.unit7 &&
+            RKCert.Portable.SDIRK8DepthEightDirtySixBoundaryFibres.unit8 &&
+          RKCert.Portable.SDIRK8DepthEightDirtySixBoundaryFibres.unit9 &&
+        RKCert.Portable.SDIRK8DepthEightDirtySixBoundaryFibres.unit10 &&
+      RKCert.Portable.SDIRK8DepthEightDirtySixBoundaryFibres.unit11) =
+    true
+all twelve dirty boundary units imported
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'RKCert.Portable.SDIRK8DepthEightDirtySixBoundaryFibres.allTwelveDirtyBoundaryUnits' does not depend on any axioms
+RKCert.Portable.SDIRK8DepthEightDirtySixBoundaryFibres.allTwelveDirtyBoundaryUnits :
+  (RKCert.Portable.SDIRK8DepthEightDirtySixBoundaryFibres.unit0 &&
+                          RKCert.Portable.SDIRK8DepthEightDirtySixBoundaryFibres.unit1 &&
+                        RKCert.Portable.SDIRK8DepthEightDirtySixBoundaryFibres.unit2 &&
+                      RKCert.Portable.SDIRK8DepthEightDirtySixBoundaryFibres.unit3 &&
+                    RKCert.Portable.SDIRK8DepthEightDirtySixBoundaryFibres.unit4 &&
+                  RKCert.Portable.SDIRK8DepthEightDirtySixBoundaryFibres.unit5 &&
+                RKCert.Portable.SDIRK8DepthEightDirtySixBoundaryFibres.unit6 &&
+              RKCert.Portable.SDIRK8DepthEightDirtySixBoundaryFibres.unit7 &&
+            RKCert.Portable.SDIRK8DepthEightDirtySixBoundaryFibres.unit8 &&
+          RKCert.Portable.SDIRK8DepthEightDirtySixBoundaryFibres.unit9 &&
+        RKCert.Portable.SDIRK8DepthEightDirtySixBoundaryFibres.unit10 &&
+      RKCert.Portable.SDIRK8DepthEightDirtySixBoundaryFibres.unit11) =
+    true
+all twelve dirty boundary units imported
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+'RKCert.Portable.SDIRK8DepthEightDirtySixBoundaryFibres.allTwelveDirtyBoundaryUnits' does not depend on any axioms
+RKCert.Portable.SDIRK8DepthEightDirtySixBoundaryFibres.allTwelveDirtyBoundaryUnits :
+  (RKCert.Portable.SDIRK8DepthEightDirtySixBoundaryFibres.unit0 &&
+                          RKCert.Portable.SDIRK8DepthEightDirtySixBoundaryFibres.unit1 &&
+                        RKCert.Portable.SDIRK8DepthEightDirtySixBoundaryFibres.unit2 &&
+                      RKCert.Portable.SDIRK8DepthEightDirtySixBoundaryFibres.unit3 &&
+                    RKCert.Portable.SDIRK8DepthEightDirtySixBoundaryFibres.unit4 &&
+                  RKCert.Portable.SDIRK8DepthEightDirtySixBoundaryFibres.unit5 &&
+                RKCert.Portable.SDIRK8DepthEightDirtySixBoundaryFibres.unit6 &&
+              RKCert.Portable.SDIRK8DepthEightDirtySixBoundaryFibres.unit7 &&
+            RKCert.Portable.SDIRK8DepthEightDirtySixBoundaryFibres.unit8 &&
+          RKCert.Portable.SDIRK8DepthEightDirtySixBoundaryFibres.unit9 &&
+        RKCert.Portable.SDIRK8DepthEightDirtySixBoundaryFibres.unit10 &&
+      RKCert.Portable.SDIRK8DepthEightDirtySixBoundaryFibres.unit11) =
+    true
+all twelve dirty boundary units imported

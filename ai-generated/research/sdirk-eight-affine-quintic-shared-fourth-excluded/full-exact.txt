@@ -1,0 +1,108 @@
+original marked fourth fifth-parent grades True (14, 3, 2, 1) (14, 3, 2, 1) (84, 0, 2, 0)
+original marked fourth paid True g 1 9 75
+original marked fourth paid True head 9 2 57
+original marked fourth paid True leading C 6 1 51
+original marked fourth paid True Gaussian mark 4 3 39
+original marked fourth paid True smooth at deficient fourth 9 1 30
+true marked fourth, both literal fifth rows and finite rear wing 20353 2922 True 16370 True [(('complete', 3, 1, 0), 60), (('early', 3, 3, 1), 30), (('rear local', 1, False), 60)]
+true marked fourth, both literal fifth rows and finite rear wing 20353 2922 True 15085 True [(('complete', 3, 1, 0), 60), (('early', 3, 3, 1), 30), (('rear local', 1, False), 60)]
+true marked fourth, both literal fifth rows and finite rear wing 20353 2922 True 9260 True [(('complete', 3, 1, 0), 60), (('early', 3, 3, 1), 30), (('rear local', 1, False), 60)]
+true marked fourth, both literal fifth rows and finite rear wing 20353 2922 True 16370 False [(('complete', 3, 1, 0), 150), (('early', 3, 3, 1), 30), (('rear local', 1, False), 150)]
+true marked fourth, both literal fifth rows and finite rear wing 20353 2922 True 15085 False [(('complete', 3, 1, 0), 150), (('early', 3, 3, 1), 30), (('rear local', 1, False), 150)]
+true marked fourth, both literal fifth rows and finite rear wing 20353 2922 True 9260 False [(('complete', 3, 1, 0), 150), (('early', 3, 3, 1), 30), (('rear local', 1, False), 150)]
+original marked fourth fifth-parent grades False (14, 3, 2, 1) (14, 3, 2, 1) (84, 0, 2, 1)
+original marked fourth paid False g 1 9 75
+original marked fourth paid False head 9 2 57
+original marked fourth paid False leading C 6 1 51
+original marked fourth paid False Gaussian mark 4 3 39
+original marked fourth paid False smooth at deficient fourth 9 1 30
+true marked fourth, both literal fifth rows and finite rear wing 20353 2922 False 9714 True [(('complete', 3, 1, 0), 60), (('early', 3, 3, 1), 30), (('rear local', 1, False), 60)]
+true marked fourth, both literal fifth rows and finite rear wing 20353 2922 False 4128 True [(('complete', 3, 1, 0), 60), (('early', 3, 3, 1), 30), (('rear local', 1, False), 60)]
+true marked fourth, both literal fifth rows and finite rear wing 20353 2922 False 2290 True [(('complete', 3, 1, 0), 60), (('early', 3, 3, 1), 30), (('rear local', 1, False), 60)]
+true marked fourth, both literal fifth rows and finite rear wing 20353 2922 False 9714 False [(('complete', 3, 1, 0), 150), (('early', 3, 3, 1), 30), (('rear local', 1, False), 150)]
+true marked fourth, both literal fifth rows and finite rear wing 20353 2922 False 4128 False [(('complete', 3, 1, 0), 150), (('early', 3, 3, 1), 30), (('rear local', 1, False), 150)]
+true marked fourth, both literal fifth rows and finite rear wing 20353 2922 False 2290 False [(('complete', 3, 1, 0), 150), (('early', 3, 3, 1), 30), (('rear local', 1, False), 150)]
+true marked fourth, both literal fifth rows and finite rear wing 20353 17431 True 16370 True [(('complete', 3, 1, 0), 60), (('early', 3, 3, 1), 30), (('rear local', 1, False), 60)]
+true marked fourth, both literal fifth rows and finite rear wing 20353 17431 True 15085 True [(('complete', 3, 1, 0), 60), (('early', 3, 3, 1), 30), (('rear local', 1, False), 60)]
+true marked fourth, both literal fifth rows and finite rear wing 20353 17431 True 9260 True [(('complete', 3, 1, 0), 60), (('early', 3, 3, 1), 30), (('rear local', 1, False), 60)]
+true marked fourth, both literal fifth rows and finite rear wing 20353 17431 True 16370 False [(('complete', 3, 1, 0), 150), (('early', 3, 3, 1), 30), (('rear local', 1, False), 150)]
+true marked fourth, both literal fifth rows and finite rear wing 20353 17431 True 15085 False [(('complete', 3, 1, 0), 150), (('early', 3, 3, 1), 30), (('rear local', 1, False), 150)]
+true marked fourth, both literal fifth rows and finite rear wing 20353 17431 True 9260 False [(('complete', 3, 1, 0), 150), (('early', 3, 3, 1), 30), (('rear local', 1, False), 150)]
+true marked fourth, both literal fifth rows and finite rear wing 20353 17431 False 14554 True [(('complete', 3, 1, 0), 60), (('early', 3, 3, 1), 30), (('rear local', 1, False), 60)]
+true marked fourth, both literal fifth rows and finite rear wing 20353 17431 False 9808 True [(('complete', 3, 1, 0), 60), (('early', 3, 3, 1), 30), (('rear local', 1, False), 60)]
+true marked fourth, both literal fifth rows and finite rear wing 20353 17431 False 233 True [(('complete', 3, 1, 0), 60), (('early', 3, 3, 1), 30), (('rear local', 1, False), 60)]
+true marked fourth, both literal fifth rows and finite rear wing 20353 17431 False 14554 False [(('complete', 3, 1, 0), 150), (('early', 3, 3, 1), 30), (('rear local', 1, False), 150)]
+true marked fourth, both literal fifth rows and finite rear wing 20353 17431 False 9808 False [(('complete', 3, 1, 0), 150), (('early', 3, 3, 1), 30), (('rear local', 1, False), 150)]
+true marked fourth, both literal fifth rows and finite rear wing 20353 17431 False 233 False [(('complete', 3, 1, 0), 150), (('early', 3, 3, 1), 30), (('rear local', 1, False), 150)]
+true marked fourth, both literal fifth rows and finite rear wing 28921 6095 True 21893 True [(('complete', 3, 1, 0), 60), (('early', 3, 3, 1), 30), (('rear local', 1, False), 60)]
+true marked fourth, both literal fifth rows and finite rear wing 28921 6095 True 18128 True [(('complete', 3, 1, 0), 60), (('early', 3, 3, 1), 30), (('rear local', 1, False), 60)]
+true marked fourth, both literal fifth rows and finite rear wing 28921 6095 True 17830 True [(('complete', 3, 1, 0), 60), (('early', 3, 3, 1), 30), (('rear local', 1, False), 60)]
+true marked fourth, both literal fifth rows and finite rear wing 28921 6095 True 21893 False [(('complete', 3, 1, 0), 150), (('early', 3, 3, 1), 30), (('rear local', 1, False), 150)]
+true marked fourth, both literal fifth rows and finite rear wing 28921 6095 True 18128 False [(('complete', 3, 1, 0), 150), (('early', 3, 3, 1), 30), (('rear local', 1, False), 150)]
+true marked fourth, both literal fifth rows and finite rear wing 28921 6095 True 17830 False [(('complete', 3, 1, 0), 150), (('early', 3, 3, 1), 30), (('rear local', 1, False), 150)]
+true marked fourth, both literal fifth rows and finite rear wing 28921 6095 False 15499 True [(('complete', 3, 1, 0), 60), (('early', 3, 3, 1), 30), (('rear local', 1, False), 60)]
+true marked fourth, both literal fifth rows and finite rear wing 28921 6095 False 15194 True [(('complete', 3, 1, 0), 60), (('early', 3, 3, 1), 30), (('rear local', 1, False), 60)]
+true marked fourth, both literal fifth rows and finite rear wing 28921 6095 False 9712 True [(('complete', 3, 1, 0), 60), (('early', 3, 3, 1), 30), (('rear local', 1, False), 60)]
+true marked fourth, both literal fifth rows and finite rear wing 28921 6095 False 15499 False [(('complete', 3, 1, 0), 150), (('early', 3, 3, 1), 30), (('rear local', 1, False), 150)]
+true marked fourth, both literal fifth rows and finite rear wing 28921 6095 False 15194 False [(('complete', 3, 1, 0), 150), (('early', 3, 3, 1), 30), (('rear local', 1, False), 150)]
+true marked fourth, both literal fifth rows and finite rear wing 28921 6095 False 9712 False [(('complete', 3, 1, 0), 150), (('early', 3, 3, 1), 30), (('rear local', 1, False), 150)]
+true marked fourth, both literal fifth rows and finite rear wing 28921 22826 True 21893 True [(('complete', 3, 1, 0), 60), (('early', 3, 3, 1), 30), (('rear local', 1, False), 60)]
+true marked fourth, both literal fifth rows and finite rear wing 28921 22826 True 18128 True [(('complete', 3, 1, 0), 60), (('early', 3, 3, 1), 30), (('rear local', 1, False), 60)]
+true marked fourth, both literal fifth rows and finite rear wing 28921 22826 True 17830 True [(('complete', 3, 1, 0), 60), (('early', 3, 3, 1), 30), (('rear local', 1, False), 60)]
+true marked fourth, both literal fifth rows and finite rear wing 28921 22826 True 21893 False [(('complete', 3, 1, 0), 150), (('early', 3, 3, 1), 30), (('rear local', 1, False), 150)]
+true marked fourth, both literal fifth rows and finite rear wing 28921 22826 True 18128 False [(('complete', 3, 1, 0), 150), (('early', 3, 3, 1), 30), (('rear local', 1, False), 150)]
+true marked fourth, both literal fifth rows and finite rear wing 28921 22826 True 17830 False [(('complete', 3, 1, 0), 150), (('early', 3, 3, 1), 30), (('rear local', 1, False), 150)]
+true marked fourth, both literal fifth rows and finite rear wing 28921 22826 False 14093 True [(('complete', 3, 1, 0), 60), (('early', 3, 3, 1), 30), (('rear local', 1, False), 60)]
+true marked fourth, both literal fifth rows and finite rear wing 28921 22826 False 1770 True [(('complete', 3, 1, 0), 60), (('early', 3, 3, 1), 30), (('rear local', 1, False), 60)]
+true marked fourth, both literal fifth rows and finite rear wing 28921 22826 False 1595 True [(('complete', 3, 1, 0), 60), (('early', 3, 3, 1), 30), (('rear local', 1, False), 60)]
+true marked fourth, both literal fifth rows and finite rear wing 28921 22826 False 14093 False [(('complete', 3, 1, 0), 150), (('early', 3, 3, 1), 30), (('rear local', 1, False), 150)]
+true marked fourth, both literal fifth rows and finite rear wing 28921 22826 False 1770 False [(('complete', 3, 1, 0), 150), (('early', 3, 3, 1), 30), (('rear local', 1, False), 150)]
+true marked fourth, both literal fifth rows and finite rear wing 28921 22826 False 1595 False [(('complete', 3, 1, 0), 150), (('early', 3, 3, 1), 30), (('rear local', 1, False), 150)]
+true marked fourth finite rear and fifth ghost-free norm receipt aaS14093V22826At28921 ea4d9ef3fea0a1295ec3708bcf08a582513ce41995c3bb9576052974ba94edcc
+true marked fourth finite rear and fifth ghost-free norm receipt aaS14554V17431At20353 2ca1e8b1c44def2dbbbb056f05198d9ae8279020040e0ca370c290421b13a70a
+true marked fourth finite rear and fifth ghost-free norm receipt aaS15194V6095At28921 fca07f387df8768371aef2e791c2b7526c8f75e4dce82cf0dc934610baf76b76
+true marked fourth finite rear and fifth ghost-free norm receipt aaS15499V6095At28921 4acc6e5b6ec72f46d6502d9767226dc57fffdbf68375509ff83c5582f56266d8
+true marked fourth finite rear and fifth ghost-free norm receipt aaS1595V22826At28921 cd69c5dfd33ac799dd2131d48922991b246975401127853b56ff76c19e344cf7
+true marked fourth finite rear and fifth ghost-free norm receipt aaS1770V22826At28921 da72930eb3f64d91554cf925161b82bc449d0518c7dfa9cdd10fb497adb18199
+true marked fourth finite rear and fifth ghost-free norm receipt aaS2290V2922At20353 e5957cc46500ed071da9e713dbf9edb63af5504cbb76eb2b183ce1f2fa5806bb
+true marked fourth finite rear and fifth ghost-free norm receipt aaS233V17431At20353 c702440e71e284e3bc130d4427f9c3e705fb1bb9991f591aa3b157bffbe532e7
+true marked fourth finite rear and fifth ghost-free norm receipt aaS4128V2922At20353 d3c73c02708bd5499354c982638ef197cb68988fa46e2ab0e44e50029b8f4185
+true marked fourth finite rear and fifth ghost-free norm receipt aaS9712V6095At28921 10d4aa423b7184db704a5ed3a73d80bfb7afdf3b7a7f6b360c3750031baa0c35
+true marked fourth finite rear and fifth ghost-free norm receipt aaS9714V2922At20353 92e614ca1bccb9cf8021f8ddfaf30234a29e9929bbf500827c79d3530d9d0a57
+true marked fourth finite rear and fifth ghost-free norm receipt aaS9808V17431At20353 6fca2ead801710440baa9949a4d80220fe7a1137ea71690371790dd9052577a1
+true marked fourth finite rear and fifth ghost-free norm receipt asS14093V22826At28921 f60add17fda77d7d91de656ae9bfa340497f4a16677d589e2da3dde07db93968
+true marked fourth finite rear and fifth ghost-free norm receipt asS14554V17431At20353 60b0cd4d5c3a4d221cf73211321e57a85ffdb70c6bc1545e57a14141eca641df
+true marked fourth finite rear and fifth ghost-free norm receipt asS15194V6095At28921 8b175076f28218820b4867aa7f49663aa51860d03cefe0c851b8e3fa97299dc5
+true marked fourth finite rear and fifth ghost-free norm receipt asS15499V6095At28921 a28aacd31fe00b523390aa83e9245e54d67e2e1a76f35f9701451974e9002ec1
+true marked fourth finite rear and fifth ghost-free norm receipt asS1595V22826At28921 ddbd1a8e3facc453a37501f24c25135ed9f2d00a2fb71dbc40058ecc585c9e93
+true marked fourth finite rear and fifth ghost-free norm receipt asS1770V22826At28921 03f907ce9141f397c96bc5f2d41141dec4a1524d1eec59191ff66d53ecbab32a
+true marked fourth finite rear and fifth ghost-free norm receipt asS2290V2922At20353 2de3e9140c22177cef5823f9af7ec0c1a06c5109d6c7b9b00e221dd324d8c13a
+true marked fourth finite rear and fifth ghost-free norm receipt asS233V17431At20353 3911536ef5f96955460ebde4c2720d5412fddcae1fc237613c3cbc4922af3981
+true marked fourth finite rear and fifth ghost-free norm receipt asS4128V2922At20353 fdc72dedea7f61b918a81bad0e293feeb5128ea7d8420e629a92aa2e3c74febe
+true marked fourth finite rear and fifth ghost-free norm receipt asS9712V6095At28921 3fd1141155420ed00d97ea04f11205192c667f0d6fbca56cc82c894878b45b71
+true marked fourth finite rear and fifth ghost-free norm receipt asS9714V2922At20353 33182720018f0e90524ff62b677a94204686620a4985a0088833a4f7485bf7fa
+true marked fourth finite rear and fifth ghost-free norm receipt asS9808V17431At20353 7754f09d08ba00896ffbbccb00261acd13a8cc462cb0b0c18ddc68073b15103c
+true marked fourth finite rear and fifth ghost-free norm receipt saS15085V17431At20353 8df86269cb8186da81f50f7aaabb7c36e7c0820c833dab6d5f2327c9a6cf7813
+true marked fourth finite rear and fifth ghost-free norm receipt saS15085V2922At20353 011cf818236339cb33d897cf68bb1bd5064133adc9c9c5df815423072c10b794
+true marked fourth finite rear and fifth ghost-free norm receipt saS16370V17431At20353 83baee4d78a05d02faea365017ce3b7ba581fe0b8848920ad17b3356bcb9e9ed
+true marked fourth finite rear and fifth ghost-free norm receipt saS16370V2922At20353 53097c1bd0003ad9481d646f643b45553e7c6b6cf56a2638aaf38cd5f6bf0609
+true marked fourth finite rear and fifth ghost-free norm receipt saS17830V22826At28921 152d110134f59785f9cd8986a8aec81d0430d6ab271bda1e68b92a29bf67314c
+true marked fourth finite rear and fifth ghost-free norm receipt saS17830V6095At28921 a64809fe91c5877f6bcfb06a7ee67a87096e7bcc23820e0befdba7d7e5224c4c
+true marked fourth finite rear and fifth ghost-free norm receipt saS18128V22826At28921 f479a156ce7454b3ea78277a116e7b793b7a75029326a9d352d396a335daa2fb
+true marked fourth finite rear and fifth ghost-free norm receipt saS18128V6095At28921 be01b8cd5c61acce9a16687839f6114c58e01c1d5fd4057821fbb42a1a192ce2
+true marked fourth finite rear and fifth ghost-free norm receipt saS21893V22826At28921 72938009bf542d9b6ced7bb76d172b443850101f996044fab7de4d126c94b96b
+true marked fourth finite rear and fifth ghost-free norm receipt saS21893V6095At28921 3d237e650df36cd90dd0d9992d84a904bb495ab615a12dab67055b1be5487f57
+true marked fourth finite rear and fifth ghost-free norm receipt saS9260V17431At20353 b99a6af287a27ef1d68115c95e3dd857c7bce014b31f4a55746bb69d197d0942
+true marked fourth finite rear and fifth ghost-free norm receipt saS9260V2922At20353 a8c5bc26e0ce53cb4c8eeaa9081a83b7e5402cc3dd09ce0690515fa2e845f7dd
+true marked fourth finite rear and fifth ghost-free norm receipt ssS15085V17431At20353 8486ed6e0426211afe5e9afbe69bd131f7627f8595aee3c13e1a6ed5b74ce17f
+true marked fourth finite rear and fifth ghost-free norm receipt ssS15085V2922At20353 8486ed6e0426211afe5e9afbe69bd131f7627f8595aee3c13e1a6ed5b74ce17f
+true marked fourth finite rear and fifth ghost-free norm receipt ssS16370V17431At20353 8cf1bf0d185190548f4161f2dc071e7af5263f633662abc029bfab2895f6a7ec
+true marked fourth finite rear and fifth ghost-free norm receipt ssS16370V2922At20353 8cf1bf0d185190548f4161f2dc071e7af5263f633662abc029bfab2895f6a7ec
+true marked fourth finite rear and fifth ghost-free norm receipt ssS17830V22826At28921 aa67e6beebf83d93a77f34c86c4ae42af1855d3d679388220a684240ec331abb
+true marked fourth finite rear and fifth ghost-free norm receipt ssS17830V6095At28921 aa67e6beebf83d93a77f34c86c4ae42af1855d3d679388220a684240ec331abb
+true marked fourth finite rear and fifth ghost-free norm receipt ssS18128V22826At28921 f61172ea913e0e3b22c908d8a4dfb776e3aa6b06285816ef1145843d58d6297f
+true marked fourth finite rear and fifth ghost-free norm receipt ssS18128V6095At28921 f61172ea913e0e3b22c908d8a4dfb776e3aa6b06285816ef1145843d58d6297f
+true marked fourth finite rear and fifth ghost-free norm receipt ssS21893V22826At28921 f4572879357f4db7423ec14a6238054ba094a9465aeaffe9686786d3c7a06b27
+true marked fourth finite rear and fifth ghost-free norm receipt ssS21893V6095At28921 f4572879357f4db7423ec14a6238054ba094a9465aeaffe9686786d3c7a06b27
+true marked fourth finite rear and fifth ghost-free norm receipt ssS9260V17431At20353 bad3246a96d455852809a830e6d9a87a6be76d63618f4dbfb56ae48757a53ed9
+true marked fourth finite rear and fifth ghost-free norm receipt ssS9260V2922At20353 bad3246a96d455852809a830e6d9a87a6be76d63618f4dbfb56ae48757a53ed9

@@ -1,0 +1,7 @@
+dirk14-m6-two-reverse-one-forward-constant-first-three-finite 6
+Verified 1 direct mathematical endpoint manifests and all entries.
+exact padded Sylvester r-adic lower valuation: 6
+1237: all six degrees R=85 S0=22; coprime 6/6; leading products 67, 1078
+1361: all six degrees R=85 S0=22; coprime 6/6; leading products 1082, 1274
+202751: all six degrees R=85 S0=22; coprime 6/6; leading products 26022, 46290
+202987: all six degrees R=85 S0=22; coprime 6/6; leading products 123053, 23174

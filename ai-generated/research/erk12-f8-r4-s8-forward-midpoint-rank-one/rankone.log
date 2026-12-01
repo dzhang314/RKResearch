@@ -1,0 +1,7 @@
+literal origin second and third fail; origin fourth requires 3 T^2 - 7 T + 3 = 0
+algebraic branch 1 original degrees (A,W): [(12, 0), (16, 4), (20, 13), (12, 0), (12, 0), (12, 0), (12, 0)]
+algebraic branch -1 original degrees (A,W): [(12, 0), (16, 4), (20, 13), (12, 0), (12, 0), (12, 0), (12, 0)]
+split prime 1000000093 root 484185867 E degree 12 E leading coefficient 998744063 W eliminant multiplication determinant 60283914
+split prime 1000000093 root 515814226 E degree 12 E leading coefficient 242104461 W eliminant multiplication determinant 52889164
+split prime 1000000223 root 227689026 E degree 12 E leading coefficient 423197122 W eliminant multiplication determinant 649579334
+split prime 1000000223 root 772311197 E degree 12 E leading coefficient 611989937 W eliminant multiplication determinant 548736334

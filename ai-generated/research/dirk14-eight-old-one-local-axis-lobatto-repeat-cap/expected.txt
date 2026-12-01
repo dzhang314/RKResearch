@@ -1,0 +1,1 @@
+Exact Lobatto marks and flat nonendpoint repeats; true new scalar/marked determinant has only collision roots.

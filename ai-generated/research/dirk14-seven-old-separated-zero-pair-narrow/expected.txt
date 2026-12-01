@@ -1,0 +1,5 @@
+Narrow exact tail y,z,v: 1/3 2/3 4/7 other squared radius 80635/107913 scalar pivot 290816/289460658375
+Narrow actual six-hull free coordinates -3076420/20395557 -3076420/2913651 1/7
+All actual scalar, restore, first co-site and quadratic-kernel guards pass.
+First narrow clock/true chronology residue displays 0.0622153490261 2533288.50535 -300440.741988 1.02155915678e-6 -0.00814264696853
+Local actual h triple guard and unpooled cofactor normalization live; remaining four genuine chronology equations: [-1, -1, -1, 1]

@@ -1,0 +1,3 @@
+Exact (Z P3)' plus Z P2 determinant has only split four-root guards.
+Actual D0/D1 last-ordinary column forces nonzero h at that column.
+Real positive endpoint argument excludes order eleven in the terminal-pair scope.

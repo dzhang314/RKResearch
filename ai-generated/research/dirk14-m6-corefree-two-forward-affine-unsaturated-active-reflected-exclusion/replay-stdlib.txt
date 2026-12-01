@@ -1,0 +1,133 @@
+dirk14-m4-rank-three-fifth-ingress 5
+dirk14-m6-corefree-fixed-quintic-seven-head-chronology 7
+dirk14-m6-corefree-affine-reflected-coprime-dual-exclusion 7
+dirk14-m6-corefree-affine-reflected-active-single-pole-exclusion 6
+dirk14-m6-corefree-two-forward-constant-unsaturated-signed-duplicate-exclusion 6
+dirk14-m6-corefree-two-forward-affine-unsaturated-inactive-two-ghost-exclusion 7
+dirk14-m6-corefree-two-forward-affine-unsaturated-active-reflected-reduction 5
+Verified 7 direct mathematical endpoint manifests and all entries.
+1237 clean 184 pole 435: guards [1065, 47, 970, 173], rank 60 determinant 1193
+1237 clean 184 pole 507: guards [696, 34, 415, 1188], rank 60 determinant 865
+1237 clean 184 pole 731: guards [785, 574, 822, 281], rank 60 determinant 1156
+1237 clean 184 pole 803: guards [416, 1107, 68, 1130], rank 60 determinant 174
+1237 clean 184 pole 1054: guards [212, 500, 469, 837], rank 60 determinant 17
+1237 clean 435 pole 184: guards [20, 268, 8, 51], rank 60 determinant 258
+1237 clean 435 pole 507: guards [312, 1170, 629, 1071], rank 60 determinant 562
+1237 clean 435 pole 731: guards [1223, 977, 172, 896], rank 60 determinant 1236
+1237 clean 435 pole 803: guards [323, 688, 1047, 735], rank 60 determinant 587
+1237 clean 435 pole 1054: guards [278, 669, 970, 64], rank 60 determinant 686
+1237 clean 507 pole 184: guards [351, 154, 644, 563], rank 60 determinant 599
+1237 clean 507 pole 435: guards [208, 568, 876, 501], rank 60 determinant 95
+1237 clean 507 pole 731: guards [133, 110, 623, 910], rank 60 determinant 434
+1237 clean 507 pole 803: guards [984, 189, 469, 1234], rank 60 determinant 514
+1237 clean 507 pole 1054: guards [841, 909, 417, 161], rank 60 determinant 215
+1237 clean 731 pole 184: guards [549, 231, 1002, 58], rank 60 determinant 797
+1237 clean 731 pole 435: guards [460, 668, 697, 571], rank 60 determinant 778
+1237 clean 731 pole 507: guards [1154, 24, 888, 63], rank 60 determinant 1005
+1237 clean 731 pole 803: guards [571, 749, 760, 87], rank 60 determinant 622
+1237 clean 731 pole 1054: guards [482, 272, 408, 1140], rank 60 determinant 1159
+1237 clean 803 pole 184: guards [524, 888, 611, 246], rank 60 determinant 753
+1237 clean 803 pole 435: guards [731, 832, 999, 471], rank 60 determinant 987
+1237 clean 803 pole 507: guards [1160, 589, 76, 379], rank 60 determinant 376
+1237 clean 803 pole 731: guards [433, 882, 1190, 503], rank 60 determinant 597
+1237 clean 803 pole 1054: guards [1069, 260, 583, 124], rank 60 determinant 284
+1237 clean 1054 pole 184: guards [608, 511, 188, 774], rank 60 determinant 833
+1237 clean 1054 pole 435: guards [895, 492, 928, 964], rank 60 determinant 169
+1237 clean 1054 pole 507: guards [450, 520, 607, 750], rank 60 determinant 69
+1237 clean 1054 pole 731: guards [440, 23, 1028, 587], rank 60 determinant 416
+1237 clean 1054 pole 803: guards [1232, 112, 229, 650], rank 60 determinant 1221
+1237: products of 30 choices [223, 1188, 1142, 455, 329]
+1361 clean 228 pole 425: guards [1094, 627, 1183, 1264], rank 60 determinant 905
+1361 clean 228 pole 610: guards [520, 113, 12, 1130], rank 60 determinant 403
+1361 clean 228 pole 752: guards [1205, 1063, 1035, 163], rank 60 determinant 1187
+1361 clean 228 pole 937: guards [631, 529, 531, 86], rank 60 determinant 652
+1361 clean 228 pole 1134: guards [1035, 657, 209, 156], rank 60 determinant 1315
+1361 clean 425 pole 228: guards [1061, 970, 873, 604], rank 60 determinant 1031
+1361 clean 425 pole 610: guards [438, 1242, 144, 101], rank 60 determinant 941
+1361 clean 425 pole 752: guards [1147, 707, 172, 250], rank 60 determinant 1133
+1361 clean 425 pole 937: guards [1141, 449, 96, 146], rank 60 determinant 392
+1361 clean 425 pole 1134: guards [524, 205, 705, 1185], rank 60 determinant 825
+1361 clean 610 pole 228: guards [1018, 334, 638, 1262], rank 60 determinant 1158
+1361 clean 610 pole 425: guards [852, 247, 492, 276], rank 60 determinant 739
+1361 clean 610 pole 752: guards [611, 306, 113, 440], rank 60 determinant 84
+1361 clean 610 pole 937: guards [766, 677, 146, 84], rank 60 determinant 1207
+1361 clean 610 pole 1134: guards [600, 532, 689, 561], rank 60 determinant 586
+1361 clean 752 pole 228: guards [1006, 832, 556, 780], rank 60 determinant 1056
+1361 clean 752 pole 425: guards [1256, 1017, 1177, 312], rank 60 determinant 1227
+1361 clean 752 pole 610: guards [793, 1232, 538, 138], rank 60 determinant 791
+1361 clean 752 pole 937: guards [828, 306, 82, 200], rank 60 determinant 500
+1361 clean 752 pole 1134: guards [1078, 1068, 682, 623], rank 60 determinant 1277
+1361 clean 937 pole 228: guards [886, 492, 528, 794], rank 60 determinant 771
+1361 clean 937 pole 425: guards [1323, 317, 77, 440], rank 60 determinant 289
+1361 clean 937 pole 610: guards [628, 1070, 1168, 1192], rank 60 determinant 932
+1361 clean 937 pole 752: guards [867, 1124, 193, 1252], rank 60 determinant 1279
+1361 clean 937 pole 1134: guards [609, 1078, 934, 679], rank 60 determinant 34
+1361 clean 1134 pole 228: guards [189, 1345, 1355, 759], rank 60 determinant 264
+1361 clean 1134 pole 425: guards [1255, 134, 372, 1101], rank 60 determinant 1042
+1361 clean 1134 pole 610: guards [522, 1044, 1082, 861], rank 60 determinant 1062
+1361 clean 1134 pole 752: guards [261, 220, 532, 155], rank 60 determinant 1257
+1361 clean 1134 pole 937: guards [889, 1176, 664, 92], rank 60 determinant 576
+1361: products of 30 choices [784, 910, 951, 400, 1297]
+202751 clean 8122 pole 39185: guards [11044, 88539, 183575, 64590], rank 60 determinant 172865
+202751 clean 8122 pole 86172: guards [46108, 201243, 181365, 86337], rank 60 determinant 20213
+202751 clean 8122 pole 116580: guards [176374, 134323, 100122, 136053], rank 60 determinant 53243
+202751 clean 8122 pole 163567: guards [8687, 159975, 25734, 99146], rank 60 determinant 172971
+202751 clean 8122 pole 194630: guards [69948, 86729, 56257, 41761], rank 60 determinant 44138
+202751 clean 39185 pole 8122: guards [59295, 85450, 127654, 120164], rank 60 determinant 32902
+202751 clean 39185 pole 86172: guards [21091, 68539, 19053, 113434], rank 60 determinant 189461
+202751 clean 39185 pole 116580: guards [155788, 123721, 158976, 49342], rank 60 determinant 40074
+202751 clean 39185 pole 163567: guards [185517, 65557, 98010, 67117], rank 60 determinant 85133
+202751 clean 39185 pole 194630: guards [117584, 109316, 81377, 1739], rank 60 determinant 23312
+202751 clean 86172 pole 8122: guards [145492, 18563, 30099, 189770], rank 60 determinant 141758
+202751 clean 86172 pole 39185: guards [83628, 63546, 161644, 27123], rank 60 determinant 105992
+202751 clean 86172 pole 116580: guards [109645, 115871, 64152, 57289], rank 60 determinant 1365
+202751 clean 86172 pole 163567: guards [44062, 174008, 111870, 96948], rank 60 determinant 112474
+202751 clean 86172 pole 194630: guards [184949, 112732, 116160, 143522], rank 60 determinant 46081
+202751 clean 116580 pole 8122: guards [201941, 5850, 200809, 117226], rank 60 determinant 142142
+202751 clean 116580 pole 39185: guards [79283, 165819, 3540, 130217], rank 60 determinant 166307
+202751 clean 116580 pole 86172: guards [74899, 118333, 30205, 141538], rank 60 determinant 87764
+202751 clean 116580 pole 163567: guards [198277, 4511, 196943, 75031], rank 60 determinant 73382
+202751 clean 116580 pole 194630: guards [75619, 79015, 13887, 22239], rank 60 determinant 37263
+202751 clean 163567 pole 8122: guards [173561, 132401, 197055, 184702], rank 60 determinant 63229
+202751 clean 163567 pole 39185: guards [105381, 139378, 17474, 183405], rank 60 determinant 145738
+202751 clean 163567 pole 86172: guards [171027, 163150, 169139, 164561], rank 60 determinant 9981
+202751 clean 163567 pole 116580: guards [179059, 38679, 31077, 16875], rank 60 determinant 18783
+202751 clean 163567 pole 194630: guards [176525, 147070, 79686, 30], rank 60 determinant 166590
+202751 clean 194630 pole 8122: guards [1846, 39214, 190605, 193462], rank 60 determinant 174942
+202751 clean 194630 pole 39185: guards [114893, 173044, 167674, 198584], rank 60 determinant 12211
+202751 clean 194630 pole 86172: guards [114001, 150325, 129700, 149879], rank 60 determinant 13867
+202751 clean 194630 pole 116580: guards [58230, 65073, 112021, 127616], rank 60 determinant 78863
+202751 clean 194630 pole 163567: guards [57338, 50900, 15192, 61481], rank 60 determinant 115302
+202751: products of 30 choices [157548, 101090, 56703, 69686, 52596]
+202987 clean 9318 pole 19286: guards [3693, 98804, 105581, 162241], rank 60 determinant 5521
+202987 clean 9318 pole 22445: guards [45489, 16675, 76182, 97882], rank 60 determinant 185158
+202987 clean 9318 pole 180543: guards [60534, 60084, 58960, 19668], rank 60 determinant 3479
+202987 clean 9318 pole 183702: guards [102330, 54334, 41372, 110888], rank 60 determinant 194044
+202987 clean 9318 pole 193670: guards [140528, 9047, 3955, 36335], rank 60 determinant 108518
+202987 clean 19286 pole 9318: guards [134798, 53829, 207, 51763], rank 60 determinant 154137
+202987 clean 19286 pole 22445: guards [21205, 152695, 181133, 34759], rank 60 determinant 74983
+202987 clean 19286 pole 180543: guards [43027, 144041, 89315, 158388], rank 60 determinant 78813
+202987 clean 19286 pole 183702: guards [103569, 73862, 66323, 54133], rank 60 determinant 38782
+202987 clean 19286 pole 193670: guards [132421, 148768, 110299, 152983], rank 60 determinant 151674
+202987 clean 22445 pole 9318: guards [64276, 36373, 138543, 161289], rank 60 determinant 72114
+202987 clean 22445 pole 19286: guards [17476, 164876, 103423, 185189], rank 60 determinant 72842
+202987 clean 22445 pole 180543: guards [157358, 90836, 172989, 176576], rank 60 determinant 51701
+202987 clean 22445 pole 183702: guards [121348, 25739, 104118, 80579], rank 60 determinant 143394
+202987 clean 22445 pole 193670: guards [74548, 153662, 97861, 16671], rank 60 determinant 25877
+202987 clean 180543 pole 9318: guards [137617, 17684, 142554, 158907], rank 60 determinant 2446
+202987 clean 180543 pole 19286: guards [164079, 193703, 121155, 124575], rank 60 determinant 80641
+202987 clean 180543 pole 22445: guards [115650, 95146, 119714, 102879], rank 60 determinant 1461
+202987 clean 180543 pole 183702: guards [123876, 160659, 79606, 173978], rank 60 determinant 155714
+202987 clean 180543 pole 193670: guards [150338, 15696, 64606, 46337], rank 60 determinant 68466
+202987 clean 183702 pole 9318: guards [121465, 149212, 202897, 2087], rank 60 determinant 127250
+202987 clean 183702 pole 19286: guards [34101, 53312, 183162, 39614], rank 60 determinant 46593
+202987 clean 183702 pole 22445: guards [36797, 17855, 22841, 28412], rank 60 determinant 114544
+202987 clean 183702 pole 180543: guards [166390, 171501, 90144, 41666], rank 60 determinant 175671
+202987 clean 183702 pole 193670: guards [81722, 118538, 90771, 12105], rank 60 determinant 78534
+202987 clean 193670 pole 9318: guards [187574, 160097, 102241, 124304], rank 60 determinant 43568
+202987 clean 193670 pole 19286: guards [128630, 141539, 31674, 191546], rank 60 determinant 48420
+202987 clean 193670 pole 22445: guards [29146, 135393, 15842, 51867], rank 60 determinant 5754
+202987 clean 193670 pole 180543: guards [152205, 93659, 33809, 57377], rank 60 determinant 9380
+202987 clean 193670 pole 183702: guards [52721, 127230, 190112, 95461], rank 60 determinant 61879
+202987: products of 30 choices [59528, 189177, 127344, 102827, 126803]
+Exact stdlib modular Gaussian and rational specialization verified. Standard library only.

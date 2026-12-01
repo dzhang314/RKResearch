@@ -1,0 +1,9 @@
+dirk14-m6-original-low-core-exits 8
+dirk14-m6-original-zero-reverse-one-forward-complete 5
+dirk14-m6-corefree-two-forward-zero-pool-exclusion 5
+dirk14-m6-original-zero-reverse-two-forward-constant-complete 5
+dirk14-m6-corefree-two-forward-affine-saturated-complete 5
+dirk14-m6-corefree-two-forward-affine-unsaturated-inactive-signed-duplicate-exclusion 6
+dirk14-m6-corefree-two-forward-affine-unsaturated-inactive-two-ghost-exclusion 7
+dirk14-m6-corefree-two-forward-affine-unsaturated-active-reflected-exclusion 7
+Verified 8 direct mathematical endpoint manifests and all entries.

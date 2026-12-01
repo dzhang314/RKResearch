@@ -1,0 +1,7 @@
+dirk14-m6-one-one-node-local-constant-cleanless-menu 6
+dirk14-m6-one-one-node-local-constant-three-shared-two-two-exclusion 6
+dirk14-m6-one-one-node-local-constant-two-shared-mixed-weighted-fourth 6
+dirk14-m6-one-one-node-local-constant-two-shared-aar-zero-fifth-exclusion 6
+Verified 4 direct mathematical endpoint manifests and all entries.
+202751 60 mixed quadratic fibres, 300 paid full quintic fourths, 600 proper and 300 full (4,5) sixth tests; max field degree 10
+202987 60 mixed quadratic fibres, 300 paid full quintic fourths, 600 proper and 300 full (4,5) sixth tests; max field degree 10

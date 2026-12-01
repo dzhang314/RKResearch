@@ -1,0 +1,2 @@
+Exact masked shared-block scalar projection despite failure of unmasked constant reconstruction.
+Exact true visible off-pair taps, zero-pool self and shared-origin primitive contradiction.

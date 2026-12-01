@@ -1,0 +1,4 @@
+strict real positive Jacobi mesh, distinct clocks a,b,rho,r = labels 2,3,7,5
+the cubic root derivative: [-14.3062651645165,-14.3062651645165]
+the genuine depth-five quotient derivative: [0.734717152577961,0.734717152577961]
+PASS: certified nonzero derivatives on an actual strict positive mesh

@@ -1,0 +1,6 @@
+literal four-row frame determinant: -a**2*b*rho**2*(a - b)/(2*(3*a - 2*rho))
+old decoder fifth denominator at z=0: -a*r*(r - rho)/2
+exact distinct-clock moving cubic root derivative: -2*rho*(-a + r)*(-b + r)/(a*r*(3*b - 2*rho)*(r - rho))
+exact actual mixed-depth-five coefficient derivative: -rho*(-a + r)*(-b + r)*(2*r - 5*rho)/(6*r*(3*b - 2*rho)*(r - rho))
+both exact equal-clock similarity rows and their collision pivots paid
+PASS: true rough-fifth sensitivity, extra quartic line, and separate equal-clock gauges

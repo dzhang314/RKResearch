@@ -1,0 +1,9 @@
+dirk14-m6-two-reverse-one-forward-constant-active-esquare-structure 5
+dirk14-width-nineteen-full-eleven-dispatch 8
+dirk14-m6-original-low-core-exits 8
+Verified 3 direct mathematical endpoint manifests and all entries.
+exact scalar Gram: degree-six Hilbert rank 7, literal terminal b_s=1/56, endpoint kernel=49, Schur=1/448
+fixed degree 3: 7 positive and 4 negative head residues, 5 clean directions, one mask radical
+fixed degree 4: 8 positive and 4 negative head residues, 4 clean directions, one mask radical
+fixed degree 5: 9 positive and 4 negative head residues, 3 clean directions, one mask radical
+dimension check: actual pure ranks 4+5 cannot be orthogonal in the nondegenerate rank-8 complement

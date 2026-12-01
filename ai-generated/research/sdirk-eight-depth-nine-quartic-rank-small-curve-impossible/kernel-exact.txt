@@ -1,0 +1,1 @@
+two lossless entire degree-267 strict small-curve Bezout units, base 2^40

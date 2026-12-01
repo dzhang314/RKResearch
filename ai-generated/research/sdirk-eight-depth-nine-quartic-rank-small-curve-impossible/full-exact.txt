@@ -1,0 +1,3 @@
+original quartic cofactors and independent whole clock Segre; first two inner degrees (86,56),(86,51); outer degrees 471,453 and original gamma orders 6,6; primitive gcd degree 273, strict degree 267
+2003 complete inner (318,144), outer degree 1476 strict original degree, leading unit, constant unit, gcd 267 1847 1508 0
+2011 complete inner (318,144), outer degree 1476 strict original degree, leading unit, constant unit, gcd 267 31 1549 0

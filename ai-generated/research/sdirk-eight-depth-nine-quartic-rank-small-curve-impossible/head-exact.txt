@@ -1,0 +1,1 @@
+both original head quadratics normalized to monic: true vertices and squared root radii; original pi-resultant = (sigma-2)^5 C; sigma=2 carried separately by 4g^2-16g+3; C is the same original (4,3) rank-loss factor

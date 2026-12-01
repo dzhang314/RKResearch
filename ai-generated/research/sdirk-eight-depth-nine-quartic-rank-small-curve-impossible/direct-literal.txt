@@ -1,0 +1,3 @@
+literal three-node Legendre interpolation and 69 rooted clock sections; exact independent original inner and outer determinants, original gcd degree 273 and strict degree 267
+2003 all 1531 independent two-step scalar sections reproduce the full clock Segre companion; specialized degree drops padded at both eliminations
+2011 all 1531 independent two-step scalar sections reproduce the full clock Segre companion; specialized degree drops padded at both eliminations

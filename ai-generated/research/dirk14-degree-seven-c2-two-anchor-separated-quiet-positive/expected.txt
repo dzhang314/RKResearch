@@ -1,0 +1,8 @@
+separated clocks [0, -1, 2, 1/4, 4/5 - sqrt(2)/10, sqrt(2)/10 + 4/5, 1]
+quiet original row [7/93, 0, 0, 128/339, 1125*sqrt(2)/14012 + 2875/10509, 2875/10509 - 1125*sqrt(2)/14012, 0]
+genuine slope on C3 -1/128 + 3*sqrt(2)/512
+true cubic heights -1/6 84224*sqrt(2)/1965693 + 3113152/9828465 and new f ingress 1/2880
+q on off sites [0, 1, 64/125 - 256*sqrt(2)/125, 64/125 + 256*sqrt(2)/125, 0]
+actual ordinary rooted profiles through size 7: [1, 1, 2, 4, 9, 20, 48] cumulative 85
+cumulative actual defect grades: [0, 0, 0, 1, 3, 4, 5]
+quiet row scalar child c^6 action defect: 19/84000

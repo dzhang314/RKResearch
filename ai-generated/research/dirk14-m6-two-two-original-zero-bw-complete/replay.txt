@@ -1,0 +1,13 @@
+dirk14-m6-two-two-zero-bw-single-nongrid-gate 6
+dirk14-m6-two-two-saturated-zero-pool-reverse-cubic-exclusion 6
+dirk14-m6-two-reverse-one-forward-affine-nongrid-trailing-pure-gap 6
+dirk14-m6-two-reverse-one-forward-affine-nongrid-fourth-and-fifth-gaps 6
+dirk14-m6-two-reverse-one-forward-affine-nongrid-all-heads-after-fifth 6
+dirk14-m6-two-reverse-one-forward-affine-nongrid-sixth-exclusion 6
+Verified 6 direct mathematical endpoint manifests and all entries.
+dirk14-m6-two-two-zero-bw-single-nongrid-gate exact gates matched 1b54e6ef163501c830b3caa85a73ba28895ab2b77ee7b04c2d8e57ede1817fa5
+dirk14-m6-two-two-saturated-zero-pool-reverse-cubic-exclusion exact gates matched 4d2d55a0157ef37037e221b53968cf6690a4d7277efaaf91cf7fa2784ce429cb
+dirk14-m6-two-reverse-one-forward-affine-nongrid-trailing-pure-gap exact gates matched 94f4f0d841b444de34cf27bd59e57654d98df5da5b8513c7b675a59d04689872
+dirk14-m6-two-reverse-one-forward-affine-nongrid-fourth-and-fifth-gaps exact gates matched cdbf4e7e84ca84aacccff242e95cc1a6b655054f5afc7e6267adc8acd1da56fa
+dirk14-m6-two-reverse-one-forward-affine-nongrid-all-heads-after-fifth exact gates matched a45c48a0b29be77185696ec45b985a4ca21b1b6e5ea9bf769a597539048803f4
+dirk14-m6-two-reverse-one-forward-affine-nongrid-sixth-exclusion exact gates matched 099fd4cb21a1f3801b9ed3b9a780c646ef2164c8513c1c25b5a7deadbd3f1cf2

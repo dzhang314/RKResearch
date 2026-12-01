@@ -1,0 +1,8 @@
+dirk14-width-nineteen-full-eleven-dispatch 8
+dirk14-m6-original-low-core-exits 8
+dirk14-m6-two-two-saturated-zero-pool-reverse-cubic-exclusion 6
+dirk14-m6-original-zero-numerical-pools-complete 5
+Verified 4 direct mathematical endpoint manifests and all entries.
+Nongrid third: ordered-prefix swap identified 21 positive 13 negative 8
+Nongrid first/second: fixed proper pairs 42 real positive roots 44 real negative roots 6 nonreal pairs 17
+No half-ratio or double real root; exactly seven numerical head directions.

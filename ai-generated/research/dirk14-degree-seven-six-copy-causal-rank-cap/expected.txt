@@ -1,0 +1,2 @@
+Exact reflection for six old sites: the true trace slope is −alpha in physical c.
+Exact leading cancellation: literal corrected primitive has degree at most seven and derivative remains the actual evaluation on all six sites.

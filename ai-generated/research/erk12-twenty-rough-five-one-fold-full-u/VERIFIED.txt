@@ -1,0 +1,3 @@
+Literal F7: true through size four; ranks 2 / 3 / 4 in actual H / nonunary six / combined U.
+True endpoint scalar/matched square, singular mass split, and mixed incidence checked.
+Three guarded eliminants degrees 196 / 160 / 160. Pairwise exact gcd: G5(l)^12 up to scale.

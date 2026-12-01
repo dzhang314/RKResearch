@@ -1,0 +1,3 @@
+dirk14-m6-one-one-node-local-constant-shared-formal-cardinal-regular-budget 5
+dirk14-m6-one-one-node-local-constant-two-shared-aar-weighted-fourth 6
+Verified 2 direct mathematical endpoint manifests and all entries.

@@ -1,0 +1,4 @@
+complete original fixed-u/v section 3 degree 918 exact zero order 24 coefficient digest b43a454440e4b3eb33370344ba87bbb552641f674c23abd672b1a64e0e7fa1fc
+complete original fixed-u/v section 4 degree 918 exact zero order 24 coefficient digest ebf1a53240dcb8991bea3e340a74ca601b7ad4035b0de4198d20c53c9b23ca9d
+full original primitive gcd gamma^24; every nonzero diagonal has two nonzero ratio-axis projections, with individual degree <= 540
+stock explicit polynomial Bezout units: 5

@@ -1,0 +1,4 @@
+two exact 919-point literal rooted-word/Legendre axes and their complete primitive gcd reproduced
+side field degree 2 simple place 1019 913 direct remainder in X of L(gamma X) mod quadratic gives a full-degree strict unit pair
+side field degree 5 simple place 1009 72 direct remainder in X of L(gamma X) mod quadratic gives a full-degree strict unit pair
+side field degree 3 simple place 1009 50 direct remainder in X of L(gamma X) mod quadratic gives a full-degree strict unit pair

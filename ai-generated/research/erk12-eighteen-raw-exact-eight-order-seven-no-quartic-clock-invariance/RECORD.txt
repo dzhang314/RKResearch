@@ -1,0 +1,5 @@
+symbolic dual 0 : -42*(8*z - 7)
+symbolic dual 1 : 42*(z - 1)*(4*z - 3)
+symbolic dual 2 : -7*(z - 1)**2*(8*z - 5)
+symbolic dual 3 : 7*(z - 1)*(16*z**2 - 5*z - 5)
+checked W dual, symbolic model for all z, two zero-fibre basis columns, three exact row expansions

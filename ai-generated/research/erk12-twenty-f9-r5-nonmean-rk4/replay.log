@@ -1,0 +1,5 @@
+v resultant factors [(0, 4, 3), (4, 0, 3), (16, 16, 1)]
+stripped t resultant factors [(4, 9), (76, 1)]
+small factors [66*l**4 - 132*l**3 + 84*l**2 - 18*l + 1]
+degree76 factor digest 576793b36834d1763166bee09f95bf70510d2c32f7aca8f616d7701c08af04de
+Guarded place p,l,t,v; final three roots; six late gates: 137 27 5 107 [96, 118, 122] [10, 32, 135, 8, 122, 44]

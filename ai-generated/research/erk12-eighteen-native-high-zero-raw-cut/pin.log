@@ -1,0 +1,17 @@
+ERK12WidthEighteenHighZeroRaw
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_high_zero_forces_entire_raw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_eleven_total_zeros_force_entire_raw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_entire_raw_earliest_living_nonzero_has_six_raw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_eleven_total_zeros_earliest_living_nonzero_has_six_raw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.893s
+user	0m1.178s
+sys	0m0.527s

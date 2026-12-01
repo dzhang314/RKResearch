@@ -1,0 +1,3 @@
+Two literal h-zero rows cannot share the fixed three-dirty-tap functional: exact cubic/quartic primitive determinant.
+At most one completed dirty pair cannot pay the original oriented degree-four scalar test, regardless of signed weights.
+Two independently completed nonzero dirty pairs would give three double roots of a nonzero primitive of degree at most five.

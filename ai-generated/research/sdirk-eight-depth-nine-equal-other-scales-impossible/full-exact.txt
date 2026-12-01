@@ -1,0 +1,7 @@
+original other 308 plus projection degrees [79] entire primitive gcd g^7
+original singular 308 plus projection degrees [189, 189, 189] entire primitive gcd g^16
+original nonhit 308 plus projection degrees [648] entire primitive gcd g^24
+original hit0 308 plus projection degrees [31, 184] entire primitive gcd g^3
+original hit1 308 plus projection degrees [35, 194] entire primitive gcd g^0
+original hit2 308 plus projection degrees [36, 194] entire primitive gcd g^0
+lossless blocked coefficient check of both strict parity-norm / six-mask product Bezout identities

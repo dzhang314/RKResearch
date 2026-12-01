@@ -1,0 +1,4 @@
+actual r cardinal adds the leading coefficient test; original s←t aliases and normalized p,t,s covector match exactly
+actual true quartic p and zero t-Cd payment give nonzero pure t cubic mode
+original r alias and high f force K=0; at singular t=1/2, high f still forces actual r<-t tap zero
+actual leading quartic equation is then 3*t^2*(t-1)^2/5, nonzero for every live distinct t

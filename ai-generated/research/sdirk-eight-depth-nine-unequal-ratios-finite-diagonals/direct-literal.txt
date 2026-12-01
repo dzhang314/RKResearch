@@ -1,0 +1,3 @@
+17 complete integer g slices with separate three-site Lagrange fits reconstruct all 4199 primitive three-variable quartic-Segre coefficients
+literal complete degree-540 projections on both axes at 1009 3 componentwise opposite gcd and two independently expanded genuine five-stage squares
+literal complete degree-540 projections on both axes at 1013 4 componentwise opposite gcd and two independently expanded genuine five-stage squares

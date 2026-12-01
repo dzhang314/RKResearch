@@ -1,0 +1,5 @@
+full original bilinear cofactor divisor and exact Segre identity; strict tensor degree (42,18,18), 19 coefficients have only integer common content 168955354770571264
+complete original quartic Segre, integer factor 1024*g^6*(u-v), two paid one-variable divisors, primitive exact residual degrees (16,15,15)
+two original leading degrees 540/540 at 1009 3 complete simple u degrees [1, 1, 1, 1, 12, 12, 22, 490] ; unique v at each, all actual ordinary and mirror fifth-row square separators nonzero
+two original leading degrees 540/540 at 1013 4 complete simple u degrees [4, 4, 12, 12, 14, 32, 96, 366] ; unique v at each, all actual ordinary and mirror fifth-row square separators nonzero
+lossless blocked coefficient check of four true degree-540 Bezout identities: both complete projection places, original and normalized mirror square residuals

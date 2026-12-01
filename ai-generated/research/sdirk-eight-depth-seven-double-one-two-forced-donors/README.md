@@ -1,0 +1,25 @@
+# At depth seven, doubling heights 1 and 2 requires the donor shifts 1±√2
+
+Over any characteristic-zero field let a lower triangular RK tableau of at most ten stages, common nonzero diagonal g and ordinary order at least eight have exact active dependency depth seven. Suppose its doubled true forward heights are precisely **1 and 2**. The two normalized forward donor shifts, as an unordered pair, must then be the two roots of T²−2T−1. The [previous source proof](../sdirk-eight-depth-seven-double-one-two-detected-square/README.md) already forces Bd=0 in this placement, so the entire remaining case has **both** Bd=0 and this fixed pair. The proof does not exclude that case, layouts {1,5} or {1,6}, other depths, or change the real 10–11 stage interval.
+
+Use h=(c−g1)/g, n=(A−gI)/g, d=Ac−c²/2. The actual distinct nonzero height-1 shifts a,b add to 2; put β=1+ab. If β=0 the conclusion follows. If β≠0, the [unconditional five-clock/singular-rank theorem](../sdirk-eight-at-least-five-active-clocks/README.md) applied with the established original Bd=0 gives d·N²1=0, where N=gn. Every height-2 stage has nonzero N²1 there, hence is clean; its true normalized shift x satisfies
+```
+C(x)=x³−6x²+3x+4=0.
+```
+Also the source defect and the two donor defects are g²/2, βg²/2, βg²/2. Thus their original output weights are all zero. None of these assertions compares original weights at different stages.
+
+There are two height-2 stages and their shifts s,t are distinct by the [physical two-doubleton theorem](../sdirk-eight-depth-seven-two-distinct-interior-doubletons/README.md). Alternatively, at any such clean stage of shift x the true sums Y=Σ nᵢⱼ hⱼ=(x²−2x−1)/2 and Z=Σ nᵢⱼ hⱼ²=xY/2 determine its two individual donor taps uniquely, by the Vandermonde in a,b≠0 and a≠b. Its source tap follows from the row sum. Equal shifts would therefore make its whole strict row identical to its twin on all prior sites, contradicting full stage separation. There is no edge between stages of the same height. This argument allows a zero skipped donor tap and does not divide by a later output weight.
+
+The five remaining true original heights 3,…,7 are singletons. Reversing the *fixed cover* 7−height, the [signed five-singleton replay](../sdirk-eight-depth-seven-double-one-two-detected-square/README.md) furnishes their five reflected clocks, inch by inch, as the same exact elements c′ of K=ℚ[g]/(d42) computed in the [five-stage source](../sdirk-eight-depth-seven-no-singleton-first/README.md). The first is g, the next two use the calibrated actual singleton ratio, the last two genuine unit-slope bilinears. Hence the actual late ordinary clock set is L={1−c′}; it does not use a weight-normalized comparison between the ends. These constraints and d42 irreducibility cover every embedding of the original field, not just one isolated real diagonal.
+
+Write z for the omitted third root of C. Since s,t are two distinct actual roots, s+t=6−z and st=z²−6z+3, by Vieta. Regardless of other possible clock coincidences or original zero weights, the seven sites g(1+s),g(1+t),L cover the entire ordinary support. The degree-seven polynomial
+```
+P(y)=[y²−g(8−z)y+g²(z²−7z+10)] ∏_(ℓ∈L)(y−ℓ)
+```
+must have integral zero on [0,1], since its genuine quadrature read is zero. Repetition across the early and late sites does not invalidate this nodal polynomial. Put Iⱼ=∫₀¹ yʲ∏(y−ℓ)dy. The necessary zero is the following explicit element of the finite K-algebra K[Z]/C:
+```
+Q(Z)=I₂−8g I₁+10g² I₀ + Z(g I₁−7g² I₀) + Z² g² I₀.
+```
+Here “necessary zero” means its evaluation at the *actual* omitted root must be zero, not that Q would vanish on every factor. Compute the determinant of multiplication by Q on the full monic three-coordinate algebra. Its reduced value is a nonzero degree-41 representative in K; exact Euclid inverts it modulo d42. Its ascending-rational coefficient checksum is 928ef01ea704b62aa836c9ead98bfcfb3844e497c54e5d1dd7618e1d481bae2d. Thus Q is a unit even if C splits over K. It cannot vanish at any choice of the omitted root in any extension. This contradicts the necessary quadrature moment and excludes β≠0.
+
+`python3 -Bu certify.py` (python-flint 0.9.0) starts from the original five-clock field calculation, constructs the true integrals and multiplication determinant, and verifies its actual original-field inverse. `python3 -Bu direct.py` (standard library) independently reconstructs the five late clocks by the older literal cut search at (101,17) and (103,3), integrates the seven-factor polynomial directly in each full cubic quotient, and certifies the inverse by multiplication there. The two residue quadratics in ascending order are (79,10,17) and (26,13,19); their multiplication determinants reduce to 1 and 41. These controls do not assume a physical tableau admits specialization. The [stock Init source](../../lean/RKCert/ReviewedNative/SDIRK8DepthSevenDoubleDonors.lean) verifies both complete coefficientwise Bézout inverse identities; `python3 -Bu stock.py LEAN EMPTY_DIRECTORY` checks an independent public consumer. These components are not an end-to-end native proof from HasOrder.

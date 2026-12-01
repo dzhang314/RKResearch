@@ -1,0 +1,7 @@
+# ERK12: exact two-unit quiet rank-two core census
+
+The original growing-visible delayed minimum tableau has exactly the stated two genuine living unit positions. Their weights oppose and every actual F6 pure has equal amplitudes there. If the actual core is h-silent, then each original core column decomposes, coordinate by coordinate, as the mask on h-silent internal raw axes plus its common unit amplitude times the literal unit-pair indicator. This exact decomposition uses neither projected rooted order nor stage deletion.
+
+For a length-two head, U has rank three. If its living amplitude vanishes, it is exactly the three genuine silent raw axes. Otherwise the pure unit pair itself is in U, and the other two independent axes are exactly the silent internal raw mask. The direct sum is witnessed by the nonzero original terminal read. The theorem keeps the exact original peer identities and opposite weights, but makes no claim about earliest mask placement.
+
+Cold sequence: public ERK12WidthEighteenMinimumUnitPairCancellation (source SHA256 ae12896203d952fc4b9b60106115fa4940b57964901c6f8ee6b3ef16c4e2e951), then MinimumTwoUnitCoreDecomposition → MinimumTwoUnitCoreCensus. The other public dependency is MinimumSilentRawCore. Verified with pinned Lean 4.36.0 / Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842; both endpoints standard-only, minor lint. This packet is separate from the actual real lost-origin reduction and the remaining chronology.

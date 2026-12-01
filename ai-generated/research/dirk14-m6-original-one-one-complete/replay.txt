@@ -1,0 +1,8 @@
+dirk14-m6-original-one-one-dispatch 5
+dirk14-m6-original-one-one-local-complete 5
+dirk14-m6-one-one-nonlocal-constant-live-complete 6
+dirk14-m6-one-one-nonlocal-affine-live-profile 6
+dirk14-m6-one-one-nonlocal-affine-coprime-complete 6
+dirk14-m6-one-one-nonlocal-affine-divisible-complete 6
+dirk14-m6-one-one-nonlocal-zero-bw-complete 6
+Verified 7 direct mathematical endpoint manifests and all entries.

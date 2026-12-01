@@ -1,0 +1,2 @@
+Two actual scalar hull primitives exclude old co-sites 1 and r and leave only the true U polar at z.
+The doubly clocked true h mark fails at the last repeated z in both real polar embeddings.

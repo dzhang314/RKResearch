@@ -1,0 +1,3 @@
+rational 3D box radius 1e-60, outward Newton displacement <1e-88, contraction norm <1e-35, actual Gauss pivots live
+four simple free coordinates in exact rational brackets, physical mesh separation >.028, signed masses [-1, 1, 1, 1, 1, -1, 1, 1, 1, -1]
+true four/six predecessor frames, actual live raw p2/t/r innovation coefficients, and independent original D_s,D_u on V

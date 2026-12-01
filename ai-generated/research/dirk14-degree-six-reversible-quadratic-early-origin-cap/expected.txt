@@ -1,0 +1,2 @@
+Exact F=fX origin-first-third closure, with the live fourth height and the squared collision factor.
+Exact original f=1 second-mark condition and specialized fifth repeated factor with no division by 1-f.

@@ -1,0 +1,3 @@
+'EndpointPadReceipt.paddedSizeBounds' does not depend on any axioms
+'EndpointPadReceipt.actualMomentBudgets' does not depend on any axioms
+'EndpointPadReceipt.interpolationDegrees' does not depend on any axioms

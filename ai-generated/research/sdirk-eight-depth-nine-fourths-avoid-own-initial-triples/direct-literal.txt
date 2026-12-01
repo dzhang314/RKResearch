@@ -1,0 +1,6 @@
+both literal chronological orientations and six full residues 0 1019 913 over 322 distinct gamma values; complete strict common gcd one
+both literal chronological orientations and six full residues 0 1021 871 over 322 distinct gamma values; complete strict common gcd one
+both literal chronological orientations and six full residues 1 1009 72 over 352 distinct gamma values; complete strict common gcd one
+both literal chronological orientations and six full residues 1 1021 236 over 352 distinct gamma values; complete strict common gcd one
+both literal chronological orientations and six full residues 2 1009 50 over 352 distinct gamma values; complete strict common gcd one
+both literal chronological orientations and six full residues 2 1013 929 over 352 distinct gamma values; complete strict common gcd one

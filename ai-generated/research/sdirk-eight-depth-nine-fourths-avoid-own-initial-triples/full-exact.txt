@@ -1,0 +1,9 @@
+occupied site 0 ratio field degree 2 place 1019 913 raw six projection degrees 156 150 298 150 313 298 complete strict gcd one
+occupied site 0 ratio field degree 2 place 1021 871 raw six projection degrees 156 150 298 150 313 298 complete strict gcd one
+original first wedge projection nominal/exact/zero-order/strict degree 174 156 24 132
+occupied site 1 ratio field degree 5 place 1009 72 raw six projection degrees 174 168 336 168 351 336 complete strict gcd one
+occupied site 1 ratio field degree 5 place 1021 236 raw six projection degrees 174 168 336 168 351 336 complete strict gcd one
+original first wedge projection nominal/exact/zero-order/strict degree 198 174 24 150
+occupied site 2 ratio field degree 3 place 1009 50 raw six projection degrees 174 168 328 168 343 328 complete strict gcd one
+occupied site 2 ratio field degree 3 place 1013 929 raw six projection degrees 174 168 328 168 343 328 complete strict gcd one
+original first wedge projection nominal/exact/zero-order/strict degree 198 174 24 150

@@ -1,0 +1,1 @@
+Exact common-root determinant for two independent degree-four profiles with a pure anchored first read.

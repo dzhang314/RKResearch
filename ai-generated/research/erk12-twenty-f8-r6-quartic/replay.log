@@ -1,0 +1,19 @@
+True rooted forward source counts 9/11/19; ranks 1/2/3 uniformly in alpha!=0.
+Size-six unary source also in the zero-mean physical size-six space; common cubic and full B6 sum verified.
+Exact reduced resultant: discarded guard factors, endpoint collision quartic, irreducible degree 29: db347fe3bdd5e35df9caa062ff3d3af1e1ec2455bde70ca8c61275ec32566152
+Real factor root  1/11: six isolated real nodes; only second index 2; 12 predecessor guards.
+Real factor root  2/11: six isolated real nodes; only second index 6; 12 predecessor guards.
+Real factor root  3/11: six isolated real nodes; only second index 5; 12 predecessor guards.
+Real factor root  4/11: six isolated real nodes; only second index 5; 12 predecessor guards.
+Real factor root  5/11: six isolated real nodes; only second index 4; 12 predecessor guards.
+Real factor root  6/11: six isolated real nodes; only second index 6; 12 predecessor guards.
+Real factor root  7/11: six isolated real nodes; only second index 3; 12 predecessor guards.
+Real factor root  8/11: six isolated real nodes; only second index 4; 12 predecessor guards.
+Real factor root  9/11: six isolated real nodes; only second index 6; 12 predecessor guards.
+Real factor root 10/11: six isolated real nodes; only second index 3; 12 predecessor guards.
+Real factor root 11/11: six isolated real nodes; only second index 2; 12 predecessor guards.
+All 132 exact predecessor tests separated by 49/10000 (exterior clocks included).
+(137, 36, 6) true decoder det 61 actual fourth span ['LLLL', 'XLLL'] true fourth/clock-prefixed span ['LLLL', 'XLLLL', 'XLLL', 'XXLLL']
+(137, 36, -6) true decoder det 60 actual fourth span ['LLLL', 'XLLL'] true fourth/clock-prefixed span ['LLLL', 'XLLLL', 'XLLL', 'XXLLL']
+(139, 40, 57) true decoder det 51 actual fourth span ['LLLL', 'XLLL'] true fourth/clock-prefixed span ['LLLL', 'XLLLL', 'XLLL', 'XXLLL']
+(139, 40, -57) true decoder det 2 actual fourth span ['LLLL', 'XLLL'] true fourth/clock-prefixed span ['LLLL', 'XLLLL', 'XLLL', 'XXLLL']

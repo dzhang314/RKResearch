@@ -1,0 +1,8 @@
+literal five-slice integral common content, double 3 : g^36
+literal five-slice integral common content, double 4 : g^36
+literal five-slice integral common content, double 5 : g^36
+literal five-slice integral common content, double 6 : g^36
+literal five-slice integral common content, double 7 : g^36
+double 3 all 379 literal inner norm values and supplied unit Bezout identity verified directly
+double 5 all 379 literal inner norm values and supplied unit Bezout identity verified directly
+no root-at-infinity assumption on any physical slope or original diagonal

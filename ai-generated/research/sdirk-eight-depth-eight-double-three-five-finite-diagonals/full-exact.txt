@@ -1,0 +1,8 @@
+3 exact five Q[g] slice degrees [162, 204, 120, 204, 204] primitive gcd g^36
+4 exact five Q[g] slice degrees [-1, -1, -1, 204, 204] primitive gcd g^36
+5 exact five Q[g] slice degrees [-1, -1, -1, 204, 204] primitive gcd g^36
+6 exact five Q[g] slice degrees [-1, -1, -1, 204, 204] primitive gcd g^36
+7 exact five Q[g] slice degrees [-1, -1, -1, 204, 204] primitive gcd g^36
+double 3 (g,p)=(3,1009) front/rear norms 126 126 inner norm 360 unit gcd; Bezout lengths 360 126
+double 5 (g,p)=(3,1009) front/rear norms 126 126 inner norm 360 unit gcd; Bezout lengths 360 126
+full-degree proof place certifies a nonzero original univariate diagonal obstruction, not a finite-field exclusion

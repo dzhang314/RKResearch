@@ -1,0 +1,8 @@
+dirk14-m6-one-one-node-local-constant-cleanless-menu 6
+dirk14-m6-one-one-node-local-constant-shared-formal-cardinal-regular-budget 5
+dirk14-m6-one-one-node-local-constant-two-shared-aar-weighted-fifth-proper-sixth-exclusion 6
+dirk14-m6-one-one-node-local-constant-two-shared-mixed-weighted-fourth 6
+Verified 4 direct mathematical endpoint manifests and all entries.
+1237 120 mixed proper-sixth fibres, true a-root fit and full (2,8) no common fourth
+202751 120 mixed proper-sixth fibres, true a-root fit and full (2,8) no common fourth
+202987 120 mixed proper-sixth fibres, true a-root fit and full (2,8) no common fourth

@@ -1,0 +1,10 @@
+dirk14-m6-two-reverse-one-forward-constant-active-proper-quartic-quadratic-complement 6
+dirk14-m6-two-reverse-one-forward-constant-active-proper-quartic-fixed-factor 6
+dirk14-m6-two-reverse-one-forward-constant-active-proper-multiclean-quartic-maximal 6
+dirk14-m6-two-reverse-one-forward-constant-active-proper-quartic-fifth-clean 7
+dirk14-m6-two-two-saturated-zero-pool-reverse-cubic-exclusion 6
+dirk14-m6-two-reverse-one-forward-constant-nine-early-exclusion 6
+Verified 6 direct mathematical endpoint manifests and all entries.
+1237 30 grids: reflected ratio factor-field counts [68, 68, 86, 112] , pencil contact gcd and dimension-four ideal ranks agree
+202751 30 grids: reflected ratio factor-field counts [76, 76, 92, 138] , pencil contact gcd and dimension-four ideal ranks agree
+202987 30 grids: reflected ratio factor-field counts [76, 76, 94, 114] , pencil contact gcd and dimension-four ideal ranks agree

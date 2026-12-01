@@ -1,0 +1,2 @@
+two original necessary readings after the shared physical guard: (12, 3, 3) (18, 6, 2) ; 172 348 coefficients
+full original d-resultant degree (68,24), identically 896 gamma^8 D9^2 D42; D42 denotes the long factor, not the central polynomial of the same bidegree

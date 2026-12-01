@@ -1,0 +1,144 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+'RKCert.Portable.SDIRK8DepthEightOnlyLongD42.fullOriginalFactorizationArithmetic' does not depend on any axioms
+RKCert.Portable.SDIRK8DepthEightOnlyLongD42.fullOriginalFactorizationArithmetic :
+  (RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section0 && RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section1 &&
+                                                                RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section2 &&
+                                                              RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section3 &&
+                                                            RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section4 &&
+                                                          RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section5 &&
+                                                        RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section6 &&
+                                                      RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section7 &&
+                                                    RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section8 &&
+                                                  RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section9 &&
+                                                RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section10 &&
+                                              RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section11 &&
+                                            RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section12 &&
+                                          RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section13 &&
+                                        RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section14 &&
+                                      RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section15 &&
+                                    RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section16 &&
+                                  RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section17 &&
+                                RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section18 &&
+                              RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section19 &&
+                            RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section20 &&
+                          RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section21 &&
+                        RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section22 &&
+                      RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section23 &&
+                    RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section24 &&
+                  RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section25 &&
+                RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section26 &&
+              RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section27 &&
+            RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section28 &&
+          RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section29 &&
+        RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section30 &&
+      RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section31) =
+    true
+full long D42 factorization imported
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+'RKCert.Portable.SDIRK8DepthEightOnlyLongD42.fullOriginalFactorizationArithmetic' does not depend on any axioms
+RKCert.Portable.SDIRK8DepthEightOnlyLongD42.fullOriginalFactorizationArithmetic :
+  (RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section0 && RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section1 &&
+                                                                RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section2 &&
+                                                              RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section3 &&
+                                                            RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section4 &&
+                                                          RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section5 &&
+                                                        RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section6 &&
+                                                      RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section7 &&
+                                                    RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section8 &&
+                                                  RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section9 &&
+                                                RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section10 &&
+                                              RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section11 &&
+                                            RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section12 &&
+                                          RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section13 &&
+                                        RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section14 &&
+                                      RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section15 &&
+                                    RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section16 &&
+                                  RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section17 &&
+                                RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section18 &&
+                              RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section19 &&
+                            RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section20 &&
+                          RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section21 &&
+                        RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section22 &&
+                      RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section23 &&
+                    RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section24 &&
+                  RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section25 &&
+                RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section26 &&
+              RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section27 &&
+            RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section28 &&
+          RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section29 &&
+        RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section30 &&
+      RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section31) =
+    true
+full long D42 factorization imported
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'RKCert.Portable.SDIRK8DepthEightOnlyLongD42.fullOriginalFactorizationArithmetic' does not depend on any axioms
+RKCert.Portable.SDIRK8DepthEightOnlyLongD42.fullOriginalFactorizationArithmetic :
+  (RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section0 && RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section1 &&
+                                                                RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section2 &&
+                                                              RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section3 &&
+                                                            RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section4 &&
+                                                          RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section5 &&
+                                                        RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section6 &&
+                                                      RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section7 &&
+                                                    RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section8 &&
+                                                  RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section9 &&
+                                                RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section10 &&
+                                              RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section11 &&
+                                            RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section12 &&
+                                          RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section13 &&
+                                        RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section14 &&
+                                      RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section15 &&
+                                    RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section16 &&
+                                  RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section17 &&
+                                RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section18 &&
+                              RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section19 &&
+                            RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section20 &&
+                          RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section21 &&
+                        RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section22 &&
+                      RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section23 &&
+                    RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section24 &&
+                  RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section25 &&
+                RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section26 &&
+              RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section27 &&
+            RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section28 &&
+          RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section29 &&
+        RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section30 &&
+      RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section31) =
+    true
+full long D42 factorization imported
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+'RKCert.Portable.SDIRK8DepthEightOnlyLongD42.fullOriginalFactorizationArithmetic' does not depend on any axioms
+RKCert.Portable.SDIRK8DepthEightOnlyLongD42.fullOriginalFactorizationArithmetic :
+  (RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section0 && RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section1 &&
+                                                                RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section2 &&
+                                                              RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section3 &&
+                                                            RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section4 &&
+                                                          RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section5 &&
+                                                        RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section6 &&
+                                                      RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section7 &&
+                                                    RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section8 &&
+                                                  RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section9 &&
+                                                RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section10 &&
+                                              RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section11 &&
+                                            RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section12 &&
+                                          RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section13 &&
+                                        RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section14 &&
+                                      RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section15 &&
+                                    RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section16 &&
+                                  RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section17 &&
+                                RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section18 &&
+                              RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section19 &&
+                            RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section20 &&
+                          RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section21 &&
+                        RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section22 &&
+                      RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section23 &&
+                    RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section24 &&
+                  RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section25 &&
+                RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section26 &&
+              RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section27 &&
+            RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section28 &&
+          RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section29 &&
+        RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section30 &&
+      RKCert.Portable.SDIRK8DepthEightOnlyLongD42.section31) =
+    true
+full long D42 factorization imported

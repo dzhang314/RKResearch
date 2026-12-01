@@ -1,0 +1,1 @@
+exact integer signed convolution for all 7 square sections and 25 original resultant sections; safe bit radix 198

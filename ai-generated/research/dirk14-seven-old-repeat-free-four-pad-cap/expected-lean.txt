@@ -1,0 +1,3 @@
+'FourPadDegreeReceipt.actualActionDegrees' does not depend on any axioms
+'FourPadDegreeReceipt.exactMomentDegrees' does not depend on any axioms
+'FourPadDegreeReceipt.exactTestIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]

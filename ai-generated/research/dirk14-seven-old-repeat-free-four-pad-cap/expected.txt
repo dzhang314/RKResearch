@@ -1,0 +1,2 @@
+Exact nine-site quotient with live endpoint weights: P2 marker, P6 interpolant, both forced endpoint identities.
+Independent zero-endpoint-weight case: the same strict positive-square obstruction with no endpoint divisor.

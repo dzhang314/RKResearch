@@ -1,0 +1,4 @@
+Exact fourth-occurrence repeat saturation: no next separated off label.
+Seven literal reverse rows in Q(sqrt(5)); all six scalar and both actual marked read families, and independent proper repeat.
+Twelve distinct real scalar labels, 20 physical slots, all prescribed weights live, and both hull tests exactly through degree 13.
+The repeat weights are actual halves with distinct heights; pooled S has precisely the seven BP6 moments.

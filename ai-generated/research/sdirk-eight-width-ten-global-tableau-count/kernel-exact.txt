@@ -1,0 +1,1 @@
+kernel source: two entire degree-540 section Bezout identities, losslessly packed without carries; projective and mixed-volume bound arithmetic

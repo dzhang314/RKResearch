@@ -1,0 +1,7 @@
+original local coefficient gcd = -32 u^6 beta^3 j^2
+rank-regular rational fourth and B [(23, 12, 12), (23, 12, 12), (6, 8, 8), (10, 8, 8)] local [(4, 14, 0), (4, 14, 0), (4, 14, 0), (4, 14, 0), (0, 14, 0), (0, 14, 0), (0, 14, 0), (0, 14, 0)]
+raw first full (79, 58, 44) 161890
+complete original S,G,alternating H primitive hashes 35789363515af471cb659fc00596baaa2c3bf914711937938f5c98f8d11bef42 c5127a9ec6b5962064176d43267d8e0b680096b2a3fc657a6e9fcdd7c3bc1f5e 0d14a821f157583f435c000286661868e3e3d4951d803a5c1c1a5342152bb1c0
+complete original S/G section, no alternate fourth zero 1009 3 ordered degrees [1, 1, 1, 1, 12, 12, 22, 490] sum 540
+complete original S/G section, no alternate fourth zero 1013 4 ordered degrees [4, 4, 12, 12, 14, 32, 96, 366] sum 540
+seven full integer-polytope normalized volumes [34776, 10585, 387362, 176401, 1182458, 884052, 2151360] ; mixed volume 56862 ; global ordered bound 113724

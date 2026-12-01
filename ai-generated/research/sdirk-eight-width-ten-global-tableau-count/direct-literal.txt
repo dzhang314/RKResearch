@@ -1,0 +1,5 @@
+rank-regular rational fourth and B [(23, 12, 12), (23, 12, 12), (6, 8, 8), (10, 8, 8)] local [(4, 14, 0), (4, 14, 0), (4, 14, 0), (4, 14, 0), (0, 14, 0), (0, 14, 0), (0, 14, 0), (0, 14, 0)]
+raw first full (79, 58, 44) 161890
+literal signed factorial clock / even interpolation / actual fourth-tap hashes 35789363515af471cb659fc00596baaa2c3bf914711937938f5c98f8d11bef42 c5127a9ec6b5962064176d43267d8e0b680096b2a3fc657a6e9fcdd7c3bc1f5e 0d14a821f157583f435c000286661868e3e3d4951d803a5c1c1a5342152bb1c0
+full projective resultant at 1009 3 = 701 ; leading form resultant 127 ; quotient degrees 270 269
+full projective resultant at 1013 4 = 678 ; leading form resultant 880 ; quotient degrees 270 269

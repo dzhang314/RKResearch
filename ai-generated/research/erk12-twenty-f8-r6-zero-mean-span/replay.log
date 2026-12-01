@@ -1,0 +1,8 @@
+Symmetric irreducible degree-26 factor of the genuine second-clock resultant: 5da1ea1404967e14c2bae965f53b2ce091eb065f4446c4c22500672df444c518
+Root 1/6: all six real clock boxes, unique possible second box 6, twelve forbidden predecessor choices.
+Root 2/6: all six real clock boxes, unique possible second box 5, twelve forbidden predecessor choices.
+Root 3/6: all six real clock boxes, unique possible second box 3, twelve forbidden predecessor choices.
+Root 4/6: all six real clock boxes, unique possible second box 4, twelve forbidden predecessor choices.
+Root 5/6: all six real clock boxes, unique possible second box 2, twelve forbidden predecessor choices.
+Root 6/6: all six real clock boxes, unique possible second box 1, twelve forbidden predecessor choices.
+All 72 exact predecessor tests exceed 43/10000 in magnitude, including exterior phases.

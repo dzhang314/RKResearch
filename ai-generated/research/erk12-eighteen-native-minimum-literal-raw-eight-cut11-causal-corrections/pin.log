@@ -1,0 +1,54 @@
+ERK12RawEightTriplePrimitiveReads
+ERK12RawEightTriplePrimitiveReads.lean:22:2: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ERK12RawEightTriplePrimitiveReads.lean:22:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'RKResearch.Certified.Graded.ERK12.RawEightTriple.triple_cPrim_actual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.540s
+user	0m1.058s
+sys	0m0.472s
+ERK12WidthEighteenMinimumLiteralRawEightCut11CausalCardinal
+ERK12WidthEighteenMinimumLiteralRawEightCut11CausalCardinal.lean:31:8: warning: automatically included section variable(s) unused in theorem `_private.ERK12WidthEighteenMinimumLiteralRawEightCut11CausalCardinal.0.RKResearch.Certified.Graded.ERK12.WidthEighteen.raw_eight_tap_of_unopened`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ERK12WidthEighteenMinimumLiteralRawEightCut11CausalCardinal.lean:39:8: warning: automatically included section variable(s) unused in theorem `_private.ERK12WidthEighteenMinimumLiteralRawEightCut11CausalCardinal.0.RKResearch.Certified.Graded.ERK12.WidthEighteen.raw_eight_tap_linear_single`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ERK12WidthEighteenMinimumLiteralRawEightCut11CausalCardinal.lean:60:8: warning: automatically included section variable(s) unused in theorem `_private.ERK12WidthEighteenMinimumLiteralRawEightCut11CausalCardinal.0.RKResearch.Certified.Graded.ERK12.WidthEighteen.raw_eight_neg_weighted_sum`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_raw_eight_cut11_causal_cardinal_correction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.337s
+user	0m1.004s
+sys	0m0.309s
+ERK12WidthEighteenMinimumLiteralRawEightCut11Corrections
+ERK12WidthEighteenMinimumLiteralRawEightCut11Corrections.lean:16:8: warning: automatically included section variable(s) unused in theorem `_private.ERK12WidthEighteenMinimumLiteralRawEightCut11Corrections.0.RKResearch.Certified.Graded.ERK12.WidthEighteen.raw_eight_basis_leading`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_raw_eight_cut11_clipped_corrections' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.142s
+user	0m0.855s
+sys	0m0.289s

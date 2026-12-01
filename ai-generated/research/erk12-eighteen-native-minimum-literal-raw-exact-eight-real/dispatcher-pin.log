@@ -1,0 +1,11 @@
+ERK12WidthEighteenMinimumLiteralRawExactEightReal
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_real_minimum_literal_entire_raw_exact_eight_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_real_minimum_literal_entire_raw_at_least_nine_internal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.974s
+user	0m1.126s
+sys	0m0.843s

@@ -1,0 +1,19 @@
+ERK12RawEightTripleCached4
+'RKResearch.Certified.Graded.ERK12.RawEightTriple.triple_first_4' depends on axioms: [propext, Quot.sound]
+
+real	0m3.901s
+user	0m3.782s
+sys	0m0.118s
+ERK12RawEightTripleChecks
+'RKResearch.Certified.Graded.ERK12.RawEightTriple.triple_pass_of_distinct' depends on axioms: [propext, Quot.sound]
+
+real	0m0.229s
+user	0m0.149s
+sys	0m0.077s
+ERK12RawEightTripleSelectors
+'RKResearch.Certified.Graded.ERK12.RawEightTriple.omit_one_guard' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.ERK12.RawEightTriple.omit_two_guard' depends on axioms: [propext, Quot.sound]
+
+real	0m0.476s
+user	0m0.388s
+sys	0m0.087s

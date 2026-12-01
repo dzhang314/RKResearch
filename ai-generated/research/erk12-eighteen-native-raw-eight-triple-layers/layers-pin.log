@@ -1,0 +1,15 @@
+ERK12RawEightTripleFixedReceipts
+
+real	0m2.366s
+user	0m1.535s
+sys	0m0.265s
+ERK12RawEightTripleCardinalReceipts
+
+real	0m2.409s
+user	0m2.310s
+sys	0m0.102s
+ERK12RawEightTripleCrossReceipts
+
+real	0m1.279s
+user	0m1.213s
+sys	0m0.068s

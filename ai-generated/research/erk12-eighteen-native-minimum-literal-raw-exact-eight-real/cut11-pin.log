@@ -1,0 +1,19 @@
+ERK12RawEightTripleScalarExit
+'RKResearch.Certified.Graded.ERK12.RawEightTriple.paid_triple_affine_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.RawEightTriple.real_paid_three_stage_reads_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.042s
+user	0m1.525s
+sys	0m0.507s
+ERK12WidthEighteenMinimumLiteralRawEightCut11Real
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_real_minimum_literal_raw_eight_cut11_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.534s
+user	0m1.196s
+sys	0m0.337s

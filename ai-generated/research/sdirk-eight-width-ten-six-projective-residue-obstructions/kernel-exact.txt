@@ -1,0 +1,1 @@
+kernel source: four exact caps, erasure margin, finite support degrees, full affine gcd and linear residue

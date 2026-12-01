@@ -1,0 +1,23 @@
+literal forward dual degree bounds [9, 8, 7]
+contact span degree (9, 4, 11) 559
+head input (3, 1, 4, 5) (6, 1, 4, 6) 129 246
+head resultant (0, 9, 36, 48) 8704
+head factor degrees [((0, 9, 36, 48), 1)]
+head not original units [((0, 9, 36, 48), 8704)]
+last_late input (4, 0, 4, 4) (4, 1, 10, 6) 125 487
+last_late resultant (0, 4, 56, 40) 9875
+last_late factor degrees [((0, 4, 36, 40), 1), ((0, 0, 1, 0), 4), ((0, 0, 4, 0), 4)]
+last_late not original units [((0, 4, 36, 40), 5775)]
+last_old input (4, 0, 4, 4) (5, 1, 10, 13) 125 1399
+last_old resultant (0, 4, 60, 72) 19245
+last_old factor degrees [((0, 0, 4, 4), 1), ((0, 0, 4, 8), 1), ((0, 4, 28, 48), 1), ((0, 0, 1, 1), 4), ((0, 0, 1, 0), 4), ((0, 0, 4, 0), 4), ((0, 0, 0, 1), 8)]
+last_old not original units [((0, 4, 28, 48), 5145)]
+penult_late input (4, 0, 4, 4) (4, 1, 6, 10) 125 415
+penult_late resultant (0, 4, 40, 56) 9235
+penult_late factor degrees [((0, 4, 40, 36), 1), ((0, 0, 0, 1), 4), ((0, 0, 0, 4), 4)]
+penult_late not original units [((0, 4, 40, 36), 5935)]
+penult_old input (4, 0, 4, 4) (5, 1, 17, 6) 125 1250
+penult_old resultant (0, 4, 88, 44) 18125
+penult_old factor degrees [((0, 0, 4, 4), 1), ((0, 0, 8, 4), 1), ((0, 4, 48, 28), 1), ((0, 0, 0, 1), 4), ((0, 0, 1, 0), 4), ((0, 0, 1, 1), 4), ((0, 0, 1, 0), 4), ((0, 0, 4, 0), 4)]
+penult_old not original units [((0, 4, 48, 28), 5945)]
+PASS: guarded (degree nine, quartic, quartic) paired-final scalar reduction

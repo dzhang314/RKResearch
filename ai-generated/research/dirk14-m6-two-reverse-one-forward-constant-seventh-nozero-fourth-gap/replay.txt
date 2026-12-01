@@ -1,0 +1,6 @@
+dirk14-m6-two-reverse-one-forward-constant-sixth-clean-exclusion 6
+Verified 1 direct mathematical endpoint manifests and all entries.
+1237: 6 guards, both nested gcds 6/6, 30 residue guards; leading/guard products (223, 370, 996, 422)
+1361: 6 guards, both nested gcds 6/6, 30 residue guards; leading/guard products (111, 1049, 1353, 422)
+202751: 6 guards, both nested gcds 6/6, 30 residue guards; leading/guard products (34560, 192073, 20111, 188565)
+202987: 6 guards, both nested gcds 6/6, 30 residue guards; leading/guard products (136319, 21819, 46034, 145998)

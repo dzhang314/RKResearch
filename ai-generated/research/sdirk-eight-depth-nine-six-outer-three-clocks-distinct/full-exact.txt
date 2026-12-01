@@ -1,0 +1,24 @@
+role 0 1 original bidegrees (18, 60) (7, 16) full projection degree 708 irreducible main 690 full polynomial digest ca2bcbd2e5707d41c42dd8cff50a1dccfb87d72b4e6f1614fac01db52b9e3cc8
+exact quadratic u-field: specialized degrees 57,15, original finite gcd one; the other rational factor u=2 is physically forbidden
+main field certified by full factor-degree patterns at [1009, 1013, 1019]
+complete original irreducible-field place 1013 726 502 degrees 60 16 true fourth unit 1
+complete original irreducible-field place 1021 622 209 degrees 60 16 true fourth unit 47
+role 0 2 original bidegrees (18, 60) (7, 16) full projection degree 708 irreducible main 690 full polynomial digest a0f2cf248d273b9bd4853595d380560bd91b43110611d508c5086be5cd1d9fdd
+exact quadratic u-field: specialized degrees 57,15, original finite gcd one; the other rational factor u=2 is physically forbidden
+main field certified by full factor-degree patterns at [1009, 1013]
+complete original irreducible-field place 1009 402 789 degrees 60 16 true fourth unit 681
+complete original irreducible-field place 1021 298 494 degrees 60 16 true fourth unit 530
+role 1 1 original bidegrees (60, 18) (17, 8) full projection degree 624 irreducible main 623 full polynomial digest 6ec0569369562766cf47275d0990f926bdd852ad0bbcfa8d7cf1e58955d7f682
+original sigma=4 yields pi=4 only, hence both ratios equal 2, forbidden
+main field certified by full factor-degree patterns at [1009, 1013, 1019, 1031, 1033]
+complete original irreducible-field place 1009 349 501 degrees 18 8 true fourth unit 421
+complete original irreducible-field place 1013 885 867 degrees 18 8 true fourth unit 337
+role 1 2 original bidegrees (60, 60) (16, 16) full projection degree 1230 irreducible main 1212 full polynomial digest d7cf171d3257d27271cd299f133e87161626907d29be4081a54f2a0eacbc2bd6
+exact quadratic u-field: specialized degrees 57,15, original finite gcd one; the other rational factor u=2 is physically forbidden
+main field certified by full factor-degree patterns at [1009, 1013, 1019]
+complete original irreducible-field place 1009 662 53 degrees 60 16 true fourth unit 572
+complete original irreducible-field place 1019 726 957 degrees 60 16 true fourth unit 153
+role 2 2 original bidegrees (60, 18) (17, 8) full projection degree 624 irreducible main 624 full polynomial digest c02a8c95306ca382348e16ab350b440d7019e23a3bc9ff1cb0ed20bde8dd2a09
+main field certified by full factor-degree patterns at [1009, 1013, 1019, 1031]
+complete original irreducible-field place 1031 261 287 degrees 18 8 true fourth unit 943
+complete original irreducible-field place 1033 999 469 degrees 18 8 true fourth unit 97

@@ -1,0 +1,15 @@
+independent centered integer projection cap 708 coefficient bound 2^3632 CRT primes and product bits 118 3658 actual degree 708
+literal alternate ordered fourth-stage wedge 0 1 1013 norm 440
+literal alternate ordered fourth-stage wedge 0 1 1021 norm 9
+independent centered integer projection cap 708 coefficient bound 2^3232 CRT primes and product bits 105 3255 actual degree 708
+literal alternate ordered fourth-stage wedge 0 2 1009 norm 471
+literal alternate ordered fourth-stage wedge 0 2 1021 norm 805
+independent centered integer projection cap 642 coefficient bound 2^1470 CRT primes and product bits 48 1488 actual degree 624
+literal alternate ordered fourth-stage wedge 1 1 1009 norm 429
+literal alternate ordered fourth-stage wedge 1 1 1013 norm 22
+independent centered integer projection cap 1728 coefficient bound 2^4544 CRT primes and product bits 147 4557 actual degree 1230
+literal alternate ordered fourth-stage wedge 1 2 1009 norm 590
+literal alternate ordered fourth-stage wedge 1 2 1019 norm 910
+independent centered integer projection cap 642 coefficient bound 2^1252 CRT primes and product bits 41 1271 actual degree 624
+literal alternate ordered fourth-stage wedge 2 2 1031 norm 53
+literal alternate ordered fourth-stage wedge 2 2 1033 norm 527

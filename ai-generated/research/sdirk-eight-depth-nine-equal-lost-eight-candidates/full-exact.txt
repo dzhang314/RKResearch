@@ -1,0 +1,12 @@
+scale 1 mask separate original projection degrees [416, 416] gcd powers [84, 0, 5, 0, 2, 0, 0]
+scale 1 mask repeated original projection degrees [330, 582] gcd powers [72, 3, 8, 3, 4, 1, 2]
+scale 1 mask singular original projection degrees [166, 166, 166] gcd powers [36, 0, 4, 0, 2, 0, 0]
+scale 1 mask hit0 original projection degrees [41, 163] gcd powers [4, 0, 3, 0, 0, 1, 0]
+scale 1 mask hit1 original projection degrees [47, 179] gcd powers [1, 0, 2, 0, 1, 0, 1]
+scale 1 mask hit2 original projection degrees [48, 180] gcd powers [0, 0, 2, 0, 0, 0, 0]
+scale 1 mask odd-lost original projection degrees [28, 67] gcd powers [6, 2, 3, 2, 0, 0, 0]
+scale 1 mask other-scale original projection degrees [94, 79] gcd powers [12, 4, 4, 4, 0, 0, 0]
+scale -1 mask separate original projection degrees [412, 412, 94] gcd powers [12, 0, 4, 0, 0, 0, 0]
+scale -1 mask repeated original projection degrees [330, 578, 94] gcd powers [12, 3, 4, 3, 0, 0, 0]
+six primitive nonzero rational irreducible diagonal factors of degrees 1,1,1,3,2,2; exactly eight distinct possible real roots, no existence claim
+ten complete strict-deflated original gcd factorizations and eight exact disjoint rational sign brackets in stock Init

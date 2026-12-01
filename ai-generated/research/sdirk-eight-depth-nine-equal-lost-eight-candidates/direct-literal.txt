@@ -1,0 +1,4 @@
+independent full degree-bounded interpolation at 1009 phase 1 all 17 projected polynomials; finite masks, literal third/fourth tap pencils and actual trace/sum calibrations verified
+independent full degree-bounded interpolation at 1013 phase 1 all 17 projected polynomials; finite masks, literal third/fourth tap pencils and actual trace/sum calibrations verified
+independent full degree-bounded interpolation at 1009 phase -1 all 5 projected polynomials; finite masks, literal third/fourth tap pencils and actual trace/sum calibrations verified
+independent full degree-bounded interpolation at 1013 phase -1 all 5 projected polynomials; finite masks, literal third/fourth tap pencils and actual trace/sum calibrations verified

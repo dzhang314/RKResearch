@@ -1,0 +1,10 @@
+eq [[12, 1, 1], [12, 1, 1], [12, 1, 1], [12, 1, 2], [12, 2, 1]]
+all raw projected gcd factors: g^24 L^3 d5 d7^2 d17^2 d28
+full original integer bilateral tensors agree on 13x3x3 grid (actual g degree 12; source bound <=16 checked via exact older raw coefficients)
+eq [[12, 1, 1], [12, 1, 1], [12, 1, 1], [12, 1, 2], [12, 2, 1]]
+all raw projected gcd factors: g^24 L^3 d5 d7^2 d17^2 d28
+literal complete split control 5 59 46 [(55, 5, [18, 0, 9])]
+literal complete split control 7 61 44 [(29, 11, [0, 0, 0]), (51, 33, [0, 0, 0])]
+literal complete split control 17 61 27 [(15, 38, [12, 0, 47]), (24, 47, [12, 0, 26])]
+literal complete split control 28 53 7 [(49, 5, [0, 0, 0])]
+independent Descartes totals 3+10 positive and no negative roots

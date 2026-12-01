@@ -1,0 +1,42 @@
+# Width-ten strict SDIRK order eight, depth seven: only 13 possible real diagonals
+
+For a lower triangular real RK tableau of at most ten stages, a common nonzero diagonal g, ordinary order at least eight and exact active dependency depth seven, **g must be a zero of d7 or d28** from the [original public factor list](../sdirk-eight-ten-stage-depth-seven-finite-real-diagonals/candidates.json). These two distinct irreducible polynomials have exactly 3 and 10 real zeros respectively, all positive. The fixed-cover four middle clocks have at most two possible ordered tuples per d7 embedding and one per d28 embedding. These are necessary conditions, not witnesses. The field and clock-rank reduction is valid over every characteristic-zero field; only the real root count uses an ordering. Together with the [depth floor](../sdirk-eight-native-active-depth-endpoint/README.md), any real width-ten candidate outside those thirteen diagonals needs depth ≥8. The unrestricted stage interval stays 10–11.
+
+## One genuine rising cover for both residual graphs
+
+After the [complete {1,2} exclusion](../sdirk-eight-depth-seven-double-one-two-impossible/README.md) the only true forward doubled-height sets are {1,5} and {1,6}. Each admits a strictly rising cover of heights 0–7 doubled at 1 and 6, with singleton endpoints and the four singleton middle sites 2,3,4,5. This need not be the true forward or reverse height at every vertex.
+
+For {1,5}, test the original two distinct clocks at level 5 against their possible taps into the singleton at 6. The initial two signed fixed reverse labels are singleton, with nonzero end weight and individual neighboring feed on a seven-hop path. If an original level-5 vertex feeds that singleton, the [signed singleton law](../sdirk-eight-saturated-signed-reverse-heights/README.md) applied at the fixed next label forces its reflected shift twice the first shift, regardless of its original weight. Therefore at most one of the two distinct level-5 clocks can feed 6; at least one does on a full path. The other feeds only the unique sink and does feed it. Move that vertex up to label 6, preserving strict rise on every edge. For {1,6} nothing moves. At the tail both label-6 vertices now feed only the unique sink and are two genuine reverse height-1 neighbors. There cannot be a third such neighbor: their distinct nonzero shifts all solve the same quadratic for the universal signed β. At the forward head both label-1 vertices were already true height 1.
+
+On the forward source and two donors the [double-first commutator](../sdirk-eight-saturated-first-two-heights/README.md) vanishes globally. The sole label-2 vertex has nonzero two-hop input, and a full path supplies the next consecutive feed. Hence h₃=3h₂/2. In reverse use the signed two-donor counterpart on the actual source and two true neighbors, with the singleton at fixed label 2 and its live next feed. A three-hop path to the indicated fixed label 3 must pass through the unique fixed label 2, so the same commutator yields the reflected 3/2 law. This does not assert later complements are true reverse heights; nonzero signed starting weights are only needed at the proved genuine beginning. Thus the four original forward clocks at labels 2,3,4,5, in order, are
+```
+x,      (3x−g)/2,      (3y+g−1)/2,      y.
+```
+No nonzero interior original output was canceled.
+
+## Complete center reconstruction with all singular maps retained
+
+Use the [five original grade-seven singleton covariances](../sdirk-eight-ten-stage-depth-seven-finite-real-diagonals/README.md) on the quartet 2345: a|c, a|d, b|d, a|cd, ab|d. Substitute the four displayed clocks and clear only the numerical 2. The resulting original ℤ[g,x,y] polynomials have degrees (12,1,1) three times, (12,1,2), (12,2,1). Combine the existing exact necessary projection for quartet 2345 with the gcd of all nonzero pairwise x-resultants of the nonzero original pairwise y-resultants, using their original degrees in the eliminated variable. Every finite genuine pair gives these necessary zeros by the homogeneous Sylvester common-root implication; zero or degree-dropping specialized polynomials do not invalidate it. The resulting **original** univariate gcd, up to a nonzero scalar, is
+```
+g²⁴ L³ d5 d7² d17² d28.
+```
+Only g (strict) and L=8!bᵀN⁷1 (the already proved [depth-seven nonvanishing](../sdirk-eight-tall-root-active-depth-at-least-eight/README.md)) are removed at this point.
+
+For each surviving irreducible factor work in its actual number field K=ℚ[g]/d. The three genuine bilinear equations in (xy,x,y,1) have rank one, with a unit xy pivot. Write the resulting row xy+A x+B y+C=0. In all four **original fields** C−AB is nonzero. Hence x+B cannot vanish at any finite solution and y=−(Ax+C)/(x+B) without losing a vertical or zero-slope branch. Substitute this into both trilinears, retaining the exact original powers of the denominator, and take their complete gcd G in K[x]. Its degrees for d5,d7,d17,d28 are 1,2,2,1. The quotient calculations below are in K[x]/G, without selecting just a favorable root or presuming every quadratic is irreducible. In each quotient the inverse of x+B used in y is paid by Euclid.
+
+## A grade-six check that the seven-slot projections alone did not supply
+
+In original physical units let N=A−gI, C=diag(c), and z=1, r=bᵀ. Use the signed orientation analog with strict M=Nᵀ, reflected C′=I−C, unnormalized z′=b and terminal 1ᵀ. Define the actual forward grade-three column and calibration
+```
+V=(C−xI)N²z−aN³z,
+a=[rN⁴(C−xI)N²z]/[rN⁷z].
+```
+N²z starts at cover label 2; the true singleton mark at 2 advances it to ≥3. N³z also starts at ≥3. The row rN⁴ is zero above 3 and its singleton value at 3 is nonzero, since its product with N³z is the nonzero seven-hop read. The chosen calibration rN⁴V=0 therefore implies V starts at ≥4. This need not make V nonzero as a physical vector. In reverse use the same three-slot construction with actual reflected label-2 clock 1−y and its own unnormalized starting column; call the resulting terminal-side row V*. The identical nonzero seven-hop reading pays the denominator. It is supported through original label 3. Thus the three original scalars V*V, V*NV, V*CV vanish, at degrees 6,7,7. This argument only needs the two fixed singleton label-2 and label-3 sites at each end, and does not interchange their original weights.
+
+In the scalar model replace N by J−gI, C by multiplication by Y, z by 1; for the other side use the same polynomial in 1−Y; integrate ordinary products on [0,1]. Both calibrations and all three original laboratory reads are therefore polynomials/rational constants in the exact clock quotient. The nominal seven-hop middle N test vanishes identically on all four fields. The gcd of G with the actual identity and C readings has degree respectively 0,2,0,1. In particular both possible roots of the d17 clock pair are excluded and d5 is excluded, over *every* embedding. Nothing stronger is inferred on d7/d28 just because the necessary reads vanish.
+
+## Replays
+
+* `python3 -Bu certify.py` (python-flint 0.9.0, <1 second) recomputes the original projections, number-field ranks, clocks, delayed cubics and all six finite phase tests, then verifies the inherited d7/d28 isolator counts.
+* `python3 -Bu direct.py` (python-flint only to compare the two original tensors) starts from literal tree factorials. The raw mean-substituted five tensors agree with the complete integer polynomials on 17×3×3 values; degrees before substitution are ≤14 in g, with at most two mean factors adding ≤2, and ≤2 in each clock. The independent path performs full finite-clock searches at four split control places and tests the six ordered phases by literal forward/reverse operator words; it counts the positive roots by the independent Descartes algorithm instead of the initial Sturm calculation.
+* `python3 -Bu kernel.py` verifies transport from the [numeric controls](controls.json) into the [portable Init module](../../lean/RKCert/ReviewedNative/SDIRK8DepthSevenBilateralThirteen.lean). The kernel checks both calibration relations and the three true pairings on every control. `python3 -Bu stock.py LEAN EMPTY_DIRECTORY` builds it and a separate public consumer. The modular controls are not needed to specialize a hypothetical tableau; all exclusions use the original characteristic-zero gcds. The graph, field computations and width corollary are source proofs, not an end-to-end native HasOrder theorem.

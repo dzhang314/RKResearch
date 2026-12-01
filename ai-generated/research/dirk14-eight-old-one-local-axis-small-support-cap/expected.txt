@@ -1,0 +1,3 @@
+Exact true D3 Simpson rule, D4 normalization, and separated next D4 hull obstruction.
+First pure P4/action of s forces exactly the two real double contacts, with live D5 calibration and flat waiting hulls.
+Both actual real embeddings give second pure scalar/mark gcd x^4(x-w)^4, collisions only.

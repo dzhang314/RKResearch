@@ -60,8 +60,28 @@ Put \(\mathbf h\coloneqq\mathbf c-\gamma\mathbf1=N\mathbf1\). Expanding the same
 \]
 For example, suppose graph heights zero and one each have one stage. The height-one stage \(j\) then has \(h_j\ne0\). Every height-two stage \(i\) has a nonzero strict entry \(N_{ij}\) from this unique height-one stage. Other strict predecessors have height zero and \(h=0\); also \((N^2\mathbf h)_i=(N^3\mathbf1)_i=0\). Equation (3) gives \(2N_{ij}h_j^2=h_iN_{ij}h_j\), hence \(c_i=2c_j-\gamma\). At depth seven and width ten, the separate [two-distinct-doubleton result](../sdirk-eight-depth-seven-two-distinct-interior-doubletons/README.md) requires different clocks in each doubleton. Under full output support, a singleton at height one therefore forces a singleton at height two as well.
 
+## Remove full output support for strict SDIRK8
+
+For the specific order-eight application, the nonsingular triangular structure gives the same conclusion even if some \(b_i=0\). This is separate from the signed-pairing argument: it uses the grade-by-grade proof of the [nonsingular stage floor](../../lower-bounds/characteristic-zero/sdirk_saturated_weighted_mirror_duality_20261123.md).
+
+Let \(E_k\) be the span of all Butcher weight vectors through degree \(k\), without a zero-profile requirement, and set
+\[
+                   R\coloneqq CA-AC-A^2.
+  \tag{4}
+\]
+The exact profile of \(R\mathbf v\) is zero whenever \(\mathbf v\) has a tree profile. In the scalar polynomial model this is the identity \(xJf-J(xf)-J^2 f=0\) for integration \(J\) from zero. Hence \(R E_k\subseteq K_{k+2}\). The matrix \(R\) is lower triangular with diagonal entries \(-a_{ii}^2\), so it is invertible.
+
+At degree three, the first four scalar powers of \(\mathbf c\) are independent modulo \(K_3\): pair them against powers zero through three and use the \(4\times4\) Hilbert matrix. This requires order eight but not a nondegenerate stage pairing. At degree five, the first three scalar powers similarly split off modulo \(K_5\), and at degree seven the constant splits off modulo \(K_7\). Writing \(e_k=\dim E_k\), these three statements give
+\[
+       e_3\ge4+\dim K_3,\qquad
+       e_5\ge3+e_3,\qquad
+       s\ge e_7\ge1+e_5 .
+\]
+Thus \(\dim K_3\le s-8\le2\). The physical two-coordinate independence above did not use the individual output weights, so it still gives \(K_3=\operatorname{span}(\mathbf d,N\mathbf d)\). Both literal identities and the graph-height consequences now follow at order eight with arbitrary \(b_i\). In particular, graph activity no longer needs to be upgraded to nonzero individual weights to apply those consequences.
+
+
 ## Scope and replay
 
-This uses **nonzero individual output weights at all physical stages**. It does not follow merely from every stage being an ancestor of a nonzero output. With silent output weights the projected degree-three defect rank is still at most two when \(s\le10\), by the non-strict dimension bound on the weighted coordinates. That statement does not imply the two literal identities.
+The general even-order strict rank bound uses nonzero individual output weights at all physical stages. The special order-eight SDIRK conclusion above removes that assumption by using the nonzero common diagonal and the eight-order moment budget instead.
 
 The argument above establishes the rank and row statements in ordinary mathematics. [FirstDeparture.lean](FirstDeparture.lean) checks the integer polynomial identities used at the first departure and in the height-one test; the quotient and tableau transport are not claimed as native Lean theorems. Check the arithmetic with `lean FirstDeparture.lean`.

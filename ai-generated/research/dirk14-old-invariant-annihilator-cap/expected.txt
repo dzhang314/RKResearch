@@ -1,0 +1,3 @@
+Exact degree-two endpoint obstruction is the oriented nonzero primitive -u^3/6, regardless of signed donor taps.
+Symbolic clock projectors preserve each numerical pool; the written argument uses the same finite product for any number of clocks.
+True unary and clock pads use the original tree factorial scalings; a plateau from grade three suffices.

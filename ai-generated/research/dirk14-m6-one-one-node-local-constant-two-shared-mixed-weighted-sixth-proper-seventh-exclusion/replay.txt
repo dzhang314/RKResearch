@@ -1,0 +1,8 @@
+dirk14-m6-one-one-node-local-constant-cleanless-menu 6
+dirk14-m6-one-one-node-local-constant-shared-formal-cardinal-regular-budget 5
+dirk14-m6-one-one-node-local-constant-two-shared-mixed-weighted-fourth 6
+dirk14-m6-one-one-node-local-constant-universal-weighted-prefix-gates 6
+dirk14-m6-one-one-node-local-constant-two-shared-aar-weighted-sixth-proper-seventh-exclusion 6
+Verified 5 direct mathematical endpoint manifests and all entries.
+202751 120 off-pole full (22,42) gates, exactly removed fixed (4+2) divisor, residual (16,36) coprime; 120 active-pole full (8,20) projective gates coprime
+202987 120 off-pole full (22,42) gates, exactly removed fixed (4+2) divisor, residual (16,36) coprime; 120 active-pole full (8,20) projective gates coprime

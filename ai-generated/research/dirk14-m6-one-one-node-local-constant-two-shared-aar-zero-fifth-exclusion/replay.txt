@@ -1,0 +1,11 @@
+dirk14-m6-one-one-node-local-constant-cleanless-menu 6
+dirk14-m6-one-one-node-local-constant-raw-boundaries 5
+dirk14-m6-one-one-node-local-constant-two-sided-third 6
+dirk14-m6-one-one-node-local-constant-gram-clean-exits 6
+dirk14-m6-one-one-node-local-constant-three-shared-two-two-exclusion 6
+dirk14-m6-one-one-node-local-constant-two-shared-aar-weighted-fourth 6
+dirk14-m6-one-one-node-local-constant-shared-formal-cardinal-regular-budget 5
+dirk14-m6-one-one-node-local-constant-two-shared-aar-proper-repeat-fifth-exclusion 5
+Verified 8 direct mathematical endpoint manifests and all entries.
+202751 30 full leading quintics; 150 paid fourths; 300 proper-pure sixth rejects; 150 full (4,5) sixth tests; max extension 5
+202987 30 full leading quintics; 150 paid fourths; 300 proper-pure sixth rejects; 150 full (4,5) sixth tests; max extension 5

@@ -1,0 +1,14 @@
+raw fifth clean augmented determinant a**2*x*y**2*(x - 1)*(x - y)**2*(y - 1)/(8*(2*x - 3))
+actual identical-tap raw fifth walls; singular f_x=0 guarded
+actual raw6 core det 3*a**2*(u - 2)
+f7 true -a*k*u*(u - 2)*(u - 1)/(a - 2)
+true late-rough rank minor -a**9*k*u**3*(u - 2)**3*(u - 1)**2/(64*(a - 2))
+two exact real pair reads; actual prime seven contact a*v**3*(v - 2)*(3*v**2 - 15*v + 20)/48
+actual low determinant at sixth 12*(u - 2)
+row6 [-u*(2*u**2 + u - 12)/12, -u**2*(u - 2)*(u + 2)/12, u**2*(u - 1)/3, u**2*(u - 1)/12, u**2*(u - 2)*(u - 1)/12]
+true early-rough rank minors, distinct/repeated -8*k*u**3*(u - 2)**3*(u - 1)**2*(u - w)/5 2*k*u**4*(u - 2)*(u - 1)**2*(3*u**2 - 15*u + 20)
+actual endpoint f complement at k=0 T**3*(3*T**2 - 15*T + 20)/30
+actual endpoint f complement slope -T**2*u*(u - 2)*(u - 1)*(-12*T**3 + 15*T**2*u + 45*T**2 - 60*T*u - 40*T + 60*u)/(30*w*(u - w)*(w - 2)*(w - 1))
+literal positive real dense-five (8), all 17 genuine rooted derivatives; actual size-six rank 4
+literal frame determinant: 67392/12969970703125
+rows: [[], ['2/5'], ['3/20', '1/20'], ['-1/5', '-1/5', '4/5'], ['6/5', '3/5', '-8/5', '1/5'], ['-9/20', '-3/4', '6/5', '3/10', '3/10'], ['-16/85', '-52/85', '72/85', '-12/85', '36/85', '8/17'], ['19/144', '-5/48', '-5/72', '5/6', '5/48', '-35/72', '85/144']]

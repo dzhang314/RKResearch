@@ -1,0 +1,3 @@
+Six exact Lobatto moment equations and six disjoint rational reverse-clock isolators.
+All 156 original support cases (6,30,60,60) strictly separated from zero by 4/10^6.
+Exact negative/positive counts by support size: [[6, 0], [7, 23], [46, 14], [16, 44]]

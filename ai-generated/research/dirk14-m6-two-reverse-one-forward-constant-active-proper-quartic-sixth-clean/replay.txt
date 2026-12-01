@@ -1,0 +1,10 @@
+dirk14-m6-two-reverse-one-forward-constant-active-proper-quartic-fifth-clean 7
+dirk14-m6-two-reverse-one-forward-constant-active-proper-quartic-fourth-clean 6
+dirk14-m6-two-reverse-one-forward-constant-active-proper-multiclean-quartic-maximal 6
+Verified 3 direct mathematical endpoint manifests and all entries.
+202751 earlier theta: 90 charts; fixed clean pencil degree-two units and independent fourth-head ideal ranks [{2: 76}, {2: 76}, {2: 92}]
+202987 earlier theta: 90 charts; fixed clean pencil degree-two units and independent fourth-head ideal ranks [{2: 76}, {2: 76}, {2: 94}]
+1237 all 30 later-theta charts: four fixed residue pivots invertible; padded (4,9) replay agrees, gcd one
+1361 all 30 later-theta charts: four fixed residue pivots invertible; padded (4,9) replay agrees, gcd one
+202751 all 30 later-theta charts: four fixed residue pivots invertible; padded (4,9) replay agrees, gcd one
+202987 all 30 later-theta charts: four fixed residue pivots invertible; padded (4,9) replay agrees, gcd one

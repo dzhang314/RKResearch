@@ -1,0 +1,5 @@
+dirk14-m6-one-one-node-local-constant-raw-boundaries 5
+Verified 1 direct mathematical endpoint manifests and all entries.
+121 independent padded integer evaluations certify degree-120 resultant
+squarefree degree 62; 12 isolated real ratios; both u-leads guarded; no zero-head quartic pole
+ratio brackets in thousandths [(-75000, -74000), (-14, -13), (313, 314), (354, 355), (393, 394), (433, 434), (452, 453), (2208, 2209), (2307, 2308), (2538, 2539), (2824, 2825), (3186, 3187)]

@@ -1,0 +1,10 @@
+dirk14-m6-one-one-node-local-constant-cleanless-menu 6
+dirk14-m6-one-one-node-local-constant-raw-boundaries 5
+dirk14-m6-one-one-node-local-constant-two-sided-third 6
+dirk14-m6-one-one-node-local-constant-three-shared-four-zero-exclusion 7
+dirk14-m6-one-one-node-local-constant-three-shared-three-three-exclusion 6
+dirk14-m6-one-one-node-local-constant-shared-formal-cardinal-regular-budget 5
+Verified 6 direct mathematical endpoint manifests and all entries.
+1237 60 ARR pure-fourth branches: actual new-mark and full (3,4) regular fifth both fail
+202751 60 ARR pure-fourth branches: actual new-mark and full (3,4) regular fifth both fail
+202987 60 ARR pure-fourth branches: actual new-mark and full (3,4) regular fifth both fail

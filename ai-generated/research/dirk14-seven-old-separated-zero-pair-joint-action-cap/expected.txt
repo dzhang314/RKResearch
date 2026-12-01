@@ -1,0 +1,35 @@
+Exact scalar squared radial root, repeated U clock 965/1287 5902/70455
+retained D1 (4, 4)
+retained D2 (8, 8)
+retained D3 (12, 12)
+retained D4 (16, 16)
+retained D5 (20, 20)
+retained D6 (24, 24)
+original localized D1 (29, 29)
+genuine h on Z7 (32, 32)
+genuine h on shallow Z8 (33, 33)
+raw D2 on shallow Z8 (34, 34)
+True h image dimension after shallow conditions 3 remaining kernel 11
+Released exact D2 shallow axis pays the first original 88-read.
+Raw h, D2 and joint affine image ranks 3 3 5
+Optional constant tie coefficient/augmented ranks (37, 37)
+Optional tie raw h coordinates and fixed-h precise rank [9, 8] 39
+True generic action coefficient rank candidate 2
+Pivot, augmented degrees, common and pole overlap 2 [3, 3] 2 2
+The affine compatibility intersection has a nonzero action pivot.
+Specialized full undivided rank (41, 41)
+Both true next Z7 actions pass independently.
+Moving h actual action matrix coefficient rank 2 pivot at [False, False, False]
+Moving h pivot, augmented degrees, common / overlap 2 [3, 3] 2 2
+Reduced moving h residual degrees [1, 1]
+The true moving h line has independent affine direction.
+Away from the D2 pole the only reduced determinant root is an excluded h pivot.
+Both rank-zero D2 pole orientations fail their actual RHS; all square-free guards checked.
+Pole h-plane generic coefficient rank / pivot / aug degrees/gcd / pivot overlap 1 1 [2, 2, 2] 1 1
+Restricted h-plane augmented reduced degrees [1, 1, 1]
+Original rank-one h plane and its rank-zero subline both excluded.
+Pole h-plane generic coefficient rank / pivot / aug degrees/gcd / pivot overlap 2 2 [3, 3] 2 2
+Restricted h-plane augmented reduced degrees [1, 1]
+The other h-pivot plane gives exactly one genuine rank-two h.
+The lone exceptional h fails D2 on both its regular branch and the original rank-zero pole.
+Both true Z7 actions force the original fixed h; its D2 rigidity is the separate predecessor.

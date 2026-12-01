@@ -1,0 +1,57 @@
+README.md: OK
+literal.py: OK
+orbit.py: OK
+head.py: OK
+jacobian.py: OK
+replay.sh: OK
+replay.log: OK
+README.md: OK
+README.md: OK
+README.md: OK
+sources.py: OK
+eliminate.py: OK
+bank.py: OK
+replay.log: OK
+README.md: OK
+certificate.py: OK
+replay.log: OK
+README.md: OK
+identities.py: OK
+replay.log: OK
+README.md: OK
+groups.py: OK
+two_groups.py: OK
+replay.log: OK
+True rooted forward source counts 9/11/19; ranks 1/2/3 uniformly in alpha!=0.
+Size-six unary source also in the zero-mean physical size-six space; common cubic and full B6 sum verified.
+Exact reduced resultant: discarded guard factors, endpoint collision quartic, irreducible degree 29: db347fe3bdd5e35df9caa062ff3d3af1e1ec2455bde70ca8c61275ec32566152
+Real factor root  1/11: six isolated real nodes; only second index 2; 12 predecessor guards.
+Real factor root  2/11: six isolated real nodes; only second index 6; 12 predecessor guards.
+Real factor root  3/11: six isolated real nodes; only second index 5; 12 predecessor guards.
+Real factor root  4/11: six isolated real nodes; only second index 5; 12 predecessor guards.
+Real factor root  5/11: six isolated real nodes; only second index 4; 12 predecessor guards.
+Real factor root  6/11: six isolated real nodes; only second index 6; 12 predecessor guards.
+Real factor root  7/11: six isolated real nodes; only second index 3; 12 predecessor guards.
+Real factor root  8/11: six isolated real nodes; only second index 4; 12 predecessor guards.
+Real factor root  9/11: six isolated real nodes; only second index 6; 12 predecessor guards.
+Real factor root 10/11: six isolated real nodes; only second index 3; 12 predecessor guards.
+Real factor root 11/11: six isolated real nodes; only second index 2; 12 predecessor guards.
+All 132 exact predecessor tests separated by 49/10000 (exterior clocks included).
+Symmetric irreducible degree-26 factor of the genuine second-clock resultant: 5da1ea1404967e14c2bae965f53b2ce091eb065f4446c4c22500672df444c518
+Root 1/6: all six real clock boxes, unique possible second box 6, twelve forbidden predecessor choices.
+Root 2/6: all six real clock boxes, unique possible second box 5, twelve forbidden predecessor choices.
+Root 3/6: all six real clock boxes, unique possible second box 3, twelve forbidden predecessor choices.
+Root 4/6: all six real clock boxes, unique possible second box 4, twelve forbidden predecessor choices.
+Root 5/6: all six real clock boxes, unique possible second box 2, twelve forbidden predecessor choices.
+Root 6/6: all six real clock boxes, unique possible second box 1, twelve forbidden predecessor choices.
+All 72 exact predecessor tests exceed 43/10000 in magnitude, including exterior phases.
+Factored the actual old third-dirty Ld residual into one rational equation on w,z.
+Both affine degeneracies audited: Delta cannot vanish; a+b=0 has the unique guarded pair.
+Literal endpoint last: m_lit,1=0 and exact true early Ld forces w=z.
+Literal endpoint second-last: the actual mL moments force nu=30 I_l S.
+One nonliteral zero: second dirty uses exact mesh numerator gcd=1 (degrees 15/22); third dirty contradicts w=z.
+The only nonendpoint first-clock factors are 3l−5 and this degree18: 8f634a3483ff52ecaba4e53e3dc4bff6b2216996a692eb89a561ff3752132351
+The linear factor l=5/3 forces the forbidden N(0)=0.
+Same-plane guarded coprime place (degree,p,l,z,resultant): 18 101 5 70 92
+Same-plane guarded coprime place (degree,p,l,z,resultant): 1 101 100 0 10
+Two live groups: original resultant = -18000*l^21*(l−1)^16*(9*l^2−14*l+9).

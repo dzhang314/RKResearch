@@ -1,0 +1,3 @@
+independent literal three-donor interpolation and actual full signed divided difference J [((1, 0, -1), 2), ((2, 0, -1), 1), ((4, 0, -1), 2), ((7, 0, -1), 2), ((9, 0, -1), 1), ((18, 0, -1), 1), ((21, 0, -1), 1), ((22, 0, -1), 1), ((26, 0, -1), 1), ((28, 0, -1), 1), ((30, 0, -1), 1)]
+independent literal three-donor interpolation and actual full signed divided difference D [((2, 0, -1), 1), ((4, 0, -1), 1), ((6, 0, -1), 2), ((18, 0, -1), 1), ((36, 0, -1), 1)]
+independent literal three-donor interpolation and actual full signed divided difference R [((6, 1, 3), 1), ((17, 1, 3), 1), ((22, 1, 3), 1), ((40, 1, 3), 1), ((1435, 1, 3), 1)]

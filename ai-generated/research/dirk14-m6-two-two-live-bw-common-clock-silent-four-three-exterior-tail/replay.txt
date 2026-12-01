@@ -1,0 +1,6 @@
+dirk14-m6-two-two-live-bw-common-clock-silent-four-literal-tail 6
+dirk14-m6-two-two-saturated-zero-pool-reverse-cubic-exclusion 6
+dirk14-m6-two-two-live-bw-no-extra-common-roots 6
+Verified 3 direct mathematical endpoint manifests and all entries.
+Actual exterior raw16 ratio and raw15 repeat-rejection identities 190
+Third exterior homogeneous cubic and exact primitive samples 36

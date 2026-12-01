@@ -1,0 +1,24 @@
+actual h-leading coefficient: nonzero rational × ell^12(ell+1)^8
+resultant degree bounds [1164, 480]
+coefficient bound bits [2286, 995]
+CRT accepted prime counts [77, 34]
+CRT product bits [2303, 1017] floor(product / (2 * bound)) [49489, 1928056]
+two fresh split primes verified at both embeddings [1000003643, 1000003679]
+exact projection degrees 708 276
+verified exact guard divisions and monic degrees: singular/regular 120 164
+split root 82062379 singular projection coprime to alternate Jacobi resultant regular factor degrees [23, 25, 56, 60]
+  degree 23 unique h; original Delta, slope, rho units; zero fifth gcd
+  degree 25 unique h; original Delta, slope, rho units; zero fifth gcd
+  degree 56 unique h; original Delta, slope, rho units; zero fifth gcd
+  degree 60 unique h; original Delta, slope, rho units; zero fifth gcd
+complete regular degree 164
+split root 917937628 singular projection coprime to alternate Jacobi resultant regular factor degrees [2, 3, 7, 11, 12, 64, 65]
+  degree 2 unique h; original Delta, slope, rho units; zero fifth gcd
+  degree 3 unique h; original Delta, slope, rho units; zero fifth gcd
+  degree 7 unique h; original Delta, slope, rho units; zero fifth gcd
+  degree 11 unique h; original Delta, slope, rho units; zero fifth gcd
+  degree 12 unique h; original Delta, slope, rho units; zero fifth gcd
+  degree 64 unique h; original Delta, slope, rho units; zero fifth gcd
+  degree 65 unique h; original Delta, slope, rho units; zero fifth gcd
+complete regular degree 164
+exact monic projection pair hash e10a6347d92527c8e0d6ecf0632d08858fc03c3f25918854415234cea303be80

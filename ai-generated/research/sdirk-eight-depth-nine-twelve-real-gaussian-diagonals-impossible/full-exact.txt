@@ -1,0 +1,4 @@
+original primitive degree-twelve norm irreducible also at 47; exact rational Sturm variations [12, 0] all 12 real
+two exact forbidden linear divisions per ratio in Q[gamma]/D12; residual quartic Segre bidegree (13,13); common coefficient denominator 8278134905049030
+complete place 1087 gamma 878 forbidden ratio 1034 two full original degrees 468; all residual factor degrees [4, 4, 14, 14, 113, 113, 206] true fourth CRT gcd one
+complete place 1093 gamma 29 forbidden ratio 980 two full original degrees 468; all residual factor degrees [2, 2, 2, 2, 2, 5, 5, 5, 5, 6, 55, 55, 156, 166] true fourth CRT gcd one

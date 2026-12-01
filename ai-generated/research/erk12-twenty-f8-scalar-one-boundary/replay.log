@@ -1,0 +1,9 @@
+exact candidate factors 0 ((5, 1),)
+simple place (0, 5) (101, 90) saturated t degrees 3 [] extension blocks ((1, 4), (1, 4), (1, 3)) ordered late zeros killed 0
+exact candidate factors 1 ((1, 4), (4, 4), (16, 1))
+simple place (1, 16) (109, 107) saturated t degrees 4 [(4, 1)] extension blocks ((1, 3), (2, 4)) ordered late zeros killed 0
+exact candidate factors 2 ((1, 1), (1, 12), (4, 12), (5, 1), (42, 1))
+simple place (2, 1) (101, 44) saturated t degrees 4 [(3, 1)] extension blocks ((1, 3), (2, 3)) ordered late zeros killed 0
+simple place (2, 5) (103, 48) saturated t degrees 4 [] extension blocks ((1, 4), (1, 2), (2, 3)) ordered late zeros killed 0
+simple place (2, 42) (101, 78) saturated t degrees 4 [] extension blocks ((1, 2), (1, 4), (2, 1)) ordered late zeros killed 4
+PASS: all algebraic scalar-one leading, nodal and pair-sum exceptional fibres

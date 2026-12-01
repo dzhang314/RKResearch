@@ -1,0 +1,9 @@
+dirk14-m6-one-one-node-local-constant-cleanless-menu 6
+dirk14-m6-one-one-node-local-constant-raw-boundaries 5
+dirk14-m6-one-one-node-local-constant-gram-clean-exits 6
+dirk14-m6-one-one-node-local-constant-two-shared-aar-weighted-fourth 6
+dirk14-m6-one-one-node-local-constant-shared-formal-cardinal-regular-budget 5
+Verified 5 direct mathematical endpoint manifests and all entries.
+1237 60 exact saturated opposite hulls; pole determined, full (2,8) fourth determinant nonzero
+202751 60 exact saturated opposite hulls; pole determined, full (2,8) fourth determinant nonzero
+202987 60 exact saturated opposite hulls; pole determined, full (2,8) fourth determinant nonzero

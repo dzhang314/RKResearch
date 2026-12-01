@@ -1,0 +1,7 @@
+Exact exterior first nonflat primitive gcds and balanced third-endpoint guards.
+Exact signed low-degree coefficient transfer, independent of a waiting-row pivot.
+Exact two-history subtraction and p(y)/h0 mark correction, without a new height or axis-distance denominator.
+Exact third scalar residual reduces to a single guarded real square.
+Guarded square root forces FR-kQ=(g/5)t(t-z); every fourth root is already used, irrespective of polar slope.
+Only the separated square-height ratio r=-1 survives the second; its true affine third scalar requires z=0, a collision.
+Exact Lobatto marks and flat nonendpoint repeats; true new scalar/marked determinant has only collision roots.

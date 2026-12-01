@@ -1,0 +1,6 @@
+Exact rational double-h factor: only the squared Phi gate remains on live contacts; no division by h_v.
+All 9 simple original nodal isolators, strict physical gap/live weights, and actual restore/contact guards passed.
+All-four exact root: radius 10^-32 rational cube, centre shift < r/4, sup contraction < 1/4.
+a,b,c and the first even coefficient displays 0.2886910309719713125 0.1499342219094277485 0.3715226090073224313 -0.05154191407207161702
+Original ordinary clock order displays 0.52044442590439 -0.54153401358810 0.023023649673814 0.58792463203061 -0.62562052585516 -0.35223184157321 0.44463972620506 0.88711761127141 -0.88769661127394
+Original strict double-h obstruction on the four-root cube; the last two clocks also violate the universal regular width condition. -0.00126114216784

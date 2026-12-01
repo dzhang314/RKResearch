@@ -1,0 +1,6 @@
+rooted physical-clock recurrences same regular 1033 complete axes of both ordinary root signs and all fourteen source/sink/central guards, without identifying the ordered fourth clocks
+rooted physical-clock recurrences same regular 1049 complete axes of both ordinary root signs and all fourteen source/sink/central guards, without identifying the ordered fourth clocks
+rooted physical-clock recurrences same lost 1009 complete axes of both ordinary root signs and all fourteen source/sink/central guards, without identifying the ordered fourth clocks
+rooted physical-clock recurrences same lost 1033 complete axes of both ordinary root signs and all fourteen source/sink/central guards, without identifying the ordered fourth clocks
+rooted physical-clock recurrences conjugate 1009 complete axes of both ordinary root signs and all fourteen source/sink/central guards, without identifying the ordered fourth clocks
+rooted physical-clock recurrences conjugate 1033 complete axes of both ordinary root signs and all fourteen source/sink/central guards, without identifying the ordered fourth clocks

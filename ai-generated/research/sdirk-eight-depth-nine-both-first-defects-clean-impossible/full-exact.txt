@@ -1,0 +1,4 @@
+same regular original irreducible gamma norm degree 56 all 7 literal additional-sink-clock/cofactor/ordered-pair guards have integer gcd 1; two controls [1033, 1049]
+same lost original irreducible gamma norm degree 14 all 7 literal additional-sink-clock/cofactor/ordered-pair guards have integer gcd 1; two controls [1009, 1033]
+conjugate original irreducible gamma norm degree 42 all 7 literal additional-sink-clock/cofactor/ordered-pair guards have integer gcd 1; two controls [1009, 1033]
+all forty-two additional-clock and calibration residues multiplied in their full diagonal quotients; six explicit unit inverses verified without compressed hashes

@@ -1,0 +1,15 @@
+dirk14-m6-original-low-core-exits 8
+dirk14-m6-two-two-saturated-zero-pool-reverse-cubic-exclusion 6
+dirk14-m6-two-reverse-one-forward-constant-active-esquare-structure 5
+dirk14-m6-two-reverse-one-forward-constant-first-three-finite 6
+dirk14-m6-two-reverse-one-forward-constant-fourth-clean-exclusion 6
+dirk14-m6-two-reverse-one-forward-constant-fifth-clean-exclusion 6
+dirk14-m6-two-reverse-one-forward-constant-sixth-clean-exclusion 6
+dirk14-m6-two-reverse-one-forward-constant-seventh-nozero-fourth-gap 6
+dirk14-m6-two-reverse-one-forward-constant-fifth-zero-gap 6
+dirk14-m6-two-reverse-one-forward-constant-seventh-clean-complete 6
+dirk14-m6-two-reverse-one-forward-constant-eighth-nozero 6
+dirk14-m6-two-reverse-one-forward-constant-eighth-clean-complete 6
+dirk14-m6-two-reverse-one-forward-constant-nine-early-exclusion 6
+dirk14-m6-two-reverse-one-forward-constant-regular-complete 6
+Verified 14 direct mathematical endpoint manifests and all entries.

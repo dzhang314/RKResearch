@@ -1,0 +1,2 @@
+True fourth scalar/height gate: no polar division at 2z=r, and the only zero mark is z=2r.
+Actual zero-mark fourth is the Simpson high-only axis; exact separated and repeated fifth constraints and aliases are covered.

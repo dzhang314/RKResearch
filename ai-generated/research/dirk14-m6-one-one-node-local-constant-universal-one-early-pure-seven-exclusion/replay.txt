@@ -1,0 +1,10 @@
+dirk14-m6-one-one-node-local-constant-gram-clean-exits 6
+dirk14-m6-one-one-node-local-constant-raw-boundaries 5
+dirk14-m6-one-one-node-local-constant-two-sided-third 6
+dirk14-m6-one-one-node-local-constant-two-shared-aar-weighted-sixth-diagonal 5
+dirk14-m6-one-one-node-local-constant-two-shared-aar-seven-weighted-exclusion 6
+dirk14-m6-one-one-node-local-constant-universal-weighted-prefix-gates 6
+Verified 6 direct mathematical endpoint manifests and all entries.
+true initial φ difference is nonzero on its ratio guards
+true ℓ=3 and nonzero first tail moment: 10(w/v)² determinant
+true ℓ=3,4 and zero first tail moment: −(w−v)² determinant

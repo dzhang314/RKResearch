@@ -1,0 +1,6 @@
+dirk14-m6-two-two-live-bw-gram-formal-clean-profile 6
+dirk14-m6-two-two-live-bw-no-extra-common-roots 6
+dirk14-m6-two-two-live-bw-eleven-head-cubic-anomaly 6
+Verified 3 direct mathematical endpoint manifests and all entries.
+Head labels, paid rational numerator fit degree, square degree 12 9 10
+Head labels, paid rational numerator fit degree, square degree 13 10 12

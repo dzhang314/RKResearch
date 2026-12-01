@@ -1,0 +1,3 @@
+Canonical true fifth determinant: three simple earlier proper roots, and the marked interpolation used at each.
+All actual repeat-fourth moment possibilities reduce to b=-cw, a=cw^2/5, with the original normalization.
+The k=0 monomial branch needs two unequal self taps for any nonzero-clock height change.

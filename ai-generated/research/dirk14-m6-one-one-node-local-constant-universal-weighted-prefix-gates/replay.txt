@@ -1,0 +1,11 @@
+dirk14-m6-one-one-node-local-constant-cleanless-menu 6
+dirk14-m6-one-one-node-local-constant-raw-boundaries 5
+dirk14-m6-one-one-node-local-constant-two-sided-third 6
+dirk14-m6-one-one-node-local-constant-three-shared-four-zero-exclusion 7
+dirk14-m6-one-one-node-local-constant-two-shared-aar-weighted-sixth-diagonal 5
+dirk14-m6-one-one-node-local-constant-two-shared-aar-zero-sixth-exclusion 6
+dirk14-m6-one-one-node-local-constant-two-shared-aar-seven-weighted-rank-one 5
+dirk14-m6-one-one-node-local-constant-two-shared-aar-zero-seventh-exclusion 6
+dirk14-m6-one-one-node-local-constant-two-shared-aar-seven-weighted-exclusion 6
+Verified 9 direct mathematical endpoint manifests and all entries.
+universal exact discriminant, reciprocal-affine and reciprocal h2 identities verified over Q(r)

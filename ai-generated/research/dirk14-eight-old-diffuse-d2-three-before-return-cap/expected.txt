@@ -1,0 +1,2 @@
+Exact first-mark quotient and integration-by-parts identity; returned origin forces an early monomial of degree 1, 2, or 3.
+Exact incompatible first-deviation taps; the final BP7 test is a degree-at-most-ten squared scalar integrand.

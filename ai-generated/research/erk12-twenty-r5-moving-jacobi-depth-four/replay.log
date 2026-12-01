@@ -1,0 +1,5 @@
+strict real 3-parameter quadrature box; all eight masses >1/100
+genuine donor nonzero minors: [0.00986948750070765,0.00986948750070765] [-0.000157383534628503,-0.000157383534628503] [-3.46396709179613e-06,-3.46396709179612e-06]
+original 15×15 triangular tap system has exactly rank 12
+actual three gate intervals at this open box (not asserted zero): [[-1.63935415560399e-06,-1.63935415560394e-06], [-3.01276581673541e-07,-3.01276581673525e-07], [-3.83940795098257e-08,-3.83940795098216e-08]]
+PASS: true affine depth-four directions and recipient projection

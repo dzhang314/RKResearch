@@ -1,0 +1,5 @@
+literal four-row lower frame determinant: -a**2*b*rho**2*(a - b)/(2*(3*a - 2*rho))
+actual cubic span: Y(Y−rho)(Y−r); genuine clock prefix adds Y·sigma3
+actual nominal-zero cubic primitive contributes exactly J2, rank one
+actual pure cubic next primitive residue modulo the separate span: r(r−rho)Y(Y−rho)/4
+PASS: original actual old word and depth-four reduction identities

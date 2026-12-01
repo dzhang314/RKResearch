@@ -1,0 +1,7 @@
+projective two-equation null line, Cramer no-common-zero guard, all three duplicated-clock rows, and initial R4 minor checked
+nonzero fourth extension, true N-squared-defect quadratic forces shift sum 2(u+1), even at zero signed starting coordinate
+all five antisymmetric monomial moments independent of the unknown third-clock product; signed/ordinary Legendre relation bidegree (4,4)
+ordinary square stamp fixes third-shift product, with primitive numerator factor (u - 2)*(u**2 - 2*u - 1)
+three original necessary tensor families, all irreducible bidegrees after only strict g and live 3u−2: [[(42, 36), (48, 36), (9, 9), (7, 3)], [(5, 3), (27, 3), (42, 18), (5, 3), (5, 3)], [(42, 36), (7, 3)]]
+all six actual ratio guard polynomials impossible, by original diagonal-norm Euclid; includes normalized-square denominator and possibly silent second feed
+original strict first-ratio projection g eliminated: u^63 (u−2)^30 times single irreducible degree 150; actual regular short ratio lies on the latter

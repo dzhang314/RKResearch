@@ -1,0 +1,4 @@
+literal projective 73 35 33 complementary pairs and noncomplement controls, 1 actual starting-weight-zero pair, 1 ordinary square pairs
+literal projective 73 13 33 complementary pairs and noncomplement controls, 1 actual starting-weight-zero pair, 1 ordinary square pairs
+literal projective 73 10 33 complementary pairs and noncomplement controls, 1 actual starting-weight-zero pair, 0 ordinary square pairs
+three independent simple reductions of the stored original irreducible ratio

@@ -1,0 +1,9 @@
+dirk14-m6-two-reverse-one-forward-affine-shared-nongrid-reduction 5
+dirk14-m6-two-two-saturated-zero-pool-reverse-cubic-exclusion 6
+dirk14-width-nineteen-full-eleven-dispatch 8
+Verified 3 direct mathematical endpoint manifests and all entries.
+exact integer marked primitive factors
+1237 42 first-or-second resultants and 42 third scalar values nonzero 15 104
+1361 42 first-or-second resultants and 42 third scalar values nonzero 41 1111
+202751 42 first-or-second resultants and 42 third scalar values nonzero 76427 132170
+202987 42 first-or-second resultants and 42 third scalar values nonzero 102491 113178

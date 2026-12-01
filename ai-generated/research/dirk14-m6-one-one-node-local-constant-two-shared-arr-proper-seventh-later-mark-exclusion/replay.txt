@@ -1,0 +1,6 @@
+dirk14-m6-one-one-node-local-constant-two-shared-arr-proper-seventh-projection 6
+Verified 1 direct mathematical endpoint manifests and all entries.
+202751 30 full degree-12 later-mark eliminants 8bf5088980f9679da44807424e1a38bc204a2aac2160ee8dddb352298468d089
+360 actual early phases; both genuine quartic reads fail on each
+202987 30 full degree-12 later-mark eliminants aa1afc34e7534da8335d4a636424464bafb46cab968f36ec520433783ea2e242
+360 actual early phases; both genuine quartic reads fail on each

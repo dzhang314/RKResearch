@@ -1,0 +1,2 @@
+long shift 1 three original (gamma,x) degrees [(12, 1), (17, 1), (21, 2)] ; two full x-resultant gamma degrees [27, 41] ; gcd gamma power 6 times the live quintic [-1, 35, -420, 2100, -4200, 2520]
+long shift 2 three original (gamma,x) degrees [(12, 1), (18, 1), (23, 2)] ; two full x-resultant gamma degrees [28, 43] ; gcd gamma power 9 times the live quintic [-1, 30, -300, 1200, -1800, 720]

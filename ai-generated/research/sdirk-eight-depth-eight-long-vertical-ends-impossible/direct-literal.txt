@@ -1,0 +1,2 @@
+literal long shift 1 all integer gamma coefficients matched on three complete short-ratio sections; independent 2-by-2 and 3-by-3 determinant coefficients and exact gcd matched
+literal long shift 2 all integer gamma coefficients matched on three complete short-ratio sections; independent 2-by-2 and 3-by-3 determinant coefficients and exact gcd matched

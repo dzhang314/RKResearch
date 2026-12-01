@@ -1,0 +1,7 @@
+dirk14-m6-one-one-matching-affine-literal-class-ingress 5
+dirk14-m6-one-one-matching-affine-nonalgebra-raw-boundaries 5
+dirk14-m6-one-one-node-local-constant-gram-clean-exits 6
+dirk14-m6-one-one-matching-affine-nonalgebra-mask-profile 6
+Verified 4 direct mathematical endpoint manifests and all entries.
+exact degree ledgers 20 4
+formal signed support, norm and actual scalar/first q pools checked independently

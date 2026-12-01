@@ -1,0 +1,5 @@
+origin third, first nonhalf: true minors force t=ell/(1+ell) and R_t/R_ell=(2ell+1)/(1+ell)^3
+origin third, first half: uneliminated second tap gives the same law (t=1/3, alpha=5/81)
+zero-second third determinant: ell**3*z**3*(-ell + z)*(z - 1)*(ell**2*z + ell**2 - 4*ell*z + ell + z)/(8*(2*ell - 1)**2)
+origin second: actual third/fourth determinants and matched-last resultant -12 verified
+origin third: regular actual fourth ratio including D_nu=0 incompatibility, both real signs

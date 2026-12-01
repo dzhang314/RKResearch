@@ -1,0 +1,4 @@
+Exact returned two-mark integration-by-parts identity and zero constant-quotient transfer.
+Exact rank-two quotient tests reduce the four-clock height to the two normalized cubic shapes.
+Original D4 on the first three proper rows excludes both nonmonomial quotient branches.
+The actual D4/D5 scalar hulls exclude the monomial fourth-power height.

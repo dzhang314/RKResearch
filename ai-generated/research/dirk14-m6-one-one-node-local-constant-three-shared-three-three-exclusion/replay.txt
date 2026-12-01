@@ -1,0 +1,9 @@
+dirk14-m6-one-one-node-local-constant-cleanless-menu 6
+dirk14-m6-one-one-node-local-constant-raw-boundaries 5
+dirk14-m6-one-one-node-local-constant-two-sided-third 6
+dirk14-m6-one-one-node-local-constant-three-shared-five-exclusion 6
+dirk14-m6-one-one-node-local-constant-three-shared-four-four-exclusion 6
+dirk14-m6-one-one-node-local-constant-three-shared-four-three-exclusion 6
+Verified 6 direct mathematical endpoint manifests and all entries.
+202751 2000 paired early profiles; 24000 same / 48000 different marked amplitudes; 72000 pure and 72000 regular, 48000 opposite mate and 96000 other-mark rejections; max extension 80
+202987 2000 paired early profiles; 24000 same / 48000 different marked amplitudes; 72000 pure and 72000 regular, 48000 opposite mate and 96000 other-mark rejections; max extension 80

@@ -1,0 +1,134 @@
+ERKThreeLivingRawLateMarkerScalar
+ERKThreeLivingRawLateMarkerScalar.lean:31:25: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ERKThreeLivingRawLateMarkerScalar.lean:31:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'RKResearch.Certified.Graded.raw_prefix_polynomial_fubini' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.raw_prefix_late_marker_model_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.raw_prefix_late_marker_model_receipts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.raw_prefix_cubic_at_old_clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m6.497s
+user	0m3.704s
+sys	0m1.092s
+ERKThreeLivingRawLateRank
+'RKResearch.Certified.Graded.raw_prefix_late_sextic_detected_at_marker' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.811s
+user	0m1.202s
+sys	0m0.588s
+ERKThreeLivingRawLateWords
+'RKResearch.Certified.Graded.raw_prefix_genuine_late_operator_relations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m4.257s
+user	0m3.596s
+sys	0m0.654s
+ERKThreeLivingRawLateCoordinates
+'RKResearch.Certified.Graded.raw_prefix_late_two_raw_operator_conflict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.905s
+user	0m2.126s
+sys	0m0.599s
+ERKThreeLivingRawFirstMarkerModel
+ERKThreeLivingRawFirstMarkerModel.lean:32:8: warning: automatically included section variable(s) unused in theorem `_private.ERKThreeLivingRawFirstMarkerModel.0.RKResearch.Certified.Graded.raw_prefix_clock_product`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ERKThreeLivingRawFirstMarkerModel.lean:62:8: warning: automatically included section variable(s) unused in theorem `_private.ERKThreeLivingRawFirstMarkerModel.0.RKResearch.Certified.Graded.raw_prefix_cubic_coeffs`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ERKThreeLivingRawFirstMarkerModel.lean:97:17: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+ERKThreeLivingRawFirstMarkerModel.lean:100:22: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+ERKThreeLivingRawFirstMarkerModel.lean:90:8: warning: automatically included section variable(s) unused in theorem `_private.ERKThreeLivingRawFirstMarkerModel.0.RKResearch.Certified.Graded.raw_prefix_single_primitive_value`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'RKResearch.Certified.Graded.clean_first_six_original_cubic_model' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.984s
+user	0m1.469s
+sys	0m0.509s
+ERKThreeLivingRawScopeGeometry
+ERKThreeLivingRawScopeGeometry.lean:34:8: warning: automatically included section variable(s) unused in theorem `_private.ERKThreeLivingRawScopeGeometry.0.RKResearch.Certified.Graded.raw_prefix_clock_product`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ERKThreeLivingRawScopeGeometry.lean:58:8: warning: automatically included section variable(s) unused in theorem `_private.ERKThreeLivingRawScopeGeometry.0.RKResearch.Certified.Graded.raw_prefix_delta_living_zero`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ERKThreeLivingRawScopeGeometry.lean:84:8: warning: automatically included section variable(s) unused in theorem `_private.ERKThreeLivingRawScopeGeometry.0.RKResearch.Certified.Graded.raw_prefix_strict_advance_zero`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ERKThreeLivingRawScopeGeometry.lean:95:0: warning: automatically included section variable(s) unused in theorem `RKResearch.Certified.Graded.raw_prefix_exact_eight_three_late_raw_cover`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ERKThreeLivingRawScopeGeometry.lean:96:38: warning: Variable name `ri` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ri
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'RKResearch.Certified.Graded.raw_prefix_exact_eight_three_late_raw_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.raw_prefix_genuine_two_raw_operator_geometry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.156s
+user	0m1.829s
+sys	0m0.322s
+ERK12WidthEighteenRawExactEightFirstSix
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_entirely_raw_eight_first_six_chronological_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.641s
+user	0m1.225s
+sys	0m0.722s
+ERK12WidthEighteenRawExactEightFirstFloor
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_entirely_raw_eight_first_living_has_seven_raw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.246s
+user	0m1.458s
+sys	0m0.777s

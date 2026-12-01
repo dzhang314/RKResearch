@@ -1,0 +1,6 @@
+72 exact forbidden multiplicity 1 complete good places (p,g,degree,unit,gcds,combined slope) [(65537, 20812, 17, 64412, [0, 0, 0, 0], 1), (786433, 786283, 17, 421502, [0, 0, 0, 0], 1)]
+42 exact forbidden multiplicity 3 complete good places (p,g,degree,unit,gcds,combined slope) [(786433, 354537, 15, 351368, [0, 0, 0, 0], 1), (1009, 840, 15, 213, [0, 0, 0, 0], 1)]
+84 exact forbidden multiplicity 1 complete good places (p,g,degree,unit,gcds,combined slope) [(65537, 41356, 17, 44028, [0, 0, 0, 0], 1), (1009, 641, 17, 638, [0, 0, 0, 0], 1)]
+3:1 exact forbidden multiplicity 1 complete good places (p,g,degree,unit,gcds,combined slope) [(65537, 62469, 17, 21335, [0, 0, 0, 0], 1), (786433, 35684, 17, 73418, [0, 0, 0, 0], 1)]
+3:2 exact forbidden multiplicity 1 complete good places (p,g,degree,unit,gcds,combined slope) [(1013, 657, 17, 459, [0, 0, 0, 0], 1), (1019, 707, 17, 119, [0, 0, 0, 0], 1)]
+3:3 exact forbidden multiplicity 1 complete good places (p,g,degree,unit,gcds,combined slope) [(65537, 59178, 17, 10863, [0, 0, 0, 0], 1), (1021, 691, 17, 738, [0, 0, 0, 0], 1)]

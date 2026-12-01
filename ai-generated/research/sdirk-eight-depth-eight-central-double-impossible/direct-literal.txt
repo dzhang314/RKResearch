@@ -1,0 +1,18 @@
+ordered (u,v) construction at 1009 degree-5972/8672 projections: whole gcd g^512 times the square of the complete degree-726 residue
+literal three-tap prefix and all six endpoint readings: both four-stage quartic mismatches units on whole quadratic, gamma degree 2
+literal three-tap prefix and all six endpoint readings: both four-stage quartic mismatches units on whole quadratic, gamma degree 2
+literal three-tap prefix and all six endpoint readings: both four-stage quartic mismatches units on whole quadratic, gamma degree 4
+literal three-tap prefix and all six endpoint readings: both four-stage quartic mismatches units on whole quadratic, gamma degree 6
+literal three-tap prefix and all six endpoint readings: both four-stage quartic mismatches units on whole quadratic, gamma degree 11
+literal three-tap prefix and all six endpoint readings: both four-stage quartic mismatches units on whole quadratic, gamma degree 20
+literal three-tap prefix and all six endpoint readings: both four-stage quartic mismatches units on whole quadratic, gamma degree 26
+literal three-tap prefix and all six endpoint readings: both four-stage quartic mismatches units on whole quadratic, gamma degree 36
+literal three-tap prefix and all six endpoint readings: both four-stage quartic mismatches units on whole quadratic, gamma degree 62
+literal three-tap prefix and all six endpoint readings: both four-stage quartic mismatches units on whole quadratic, gamma degree 186
+literal three-tap prefix and all six endpoint readings: both four-stage quartic mismatches units on whole quadratic, gamma degree 371
+ordered (u,v) construction at 1013 degree-5972/8672 projections: whole gcd g^512 times the square of the complete degree-726 residue
+literal three-tap prefix and all six endpoint readings: both four-stage quartic mismatches units on whole quadratic, gamma degree 8
+literal three-tap prefix and all six endpoint readings: both four-stage quartic mismatches units on whole quadratic, gamma degree 44
+literal three-tap prefix and all six endpoint readings: both four-stage quartic mismatches units on whole quadratic, gamma degree 46
+literal three-tap prefix and all six endpoint readings: both four-stage quartic mismatches units on whole quadratic, gamma degree 213
+literal three-tap prefix and all six endpoint readings: both four-stage quartic mismatches units on whole quadratic, gamma degree 415

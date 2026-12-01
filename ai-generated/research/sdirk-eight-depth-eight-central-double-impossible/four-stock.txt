@@ -1,0 +1,148 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+'RKCert.Portable.SDIRK8DepthEightCentralImpossible.bothFourthFitsExcludedEverywhere' does not depend on any axioms
+RKCert.Portable.SDIRK8DepthEightCentralImpossible.bothFourthFitsExcludedEverywhere :
+  (RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue0 &&
+                                                                  RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue1 &&
+                                                                RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue2 &&
+                                                              RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue3 &&
+                                                            RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue4 &&
+                                                          RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue5 &&
+                                                        RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue6 &&
+                                                      RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue7 &&
+                                                    RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue8 &&
+                                                  RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue9 &&
+                                                RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue10 &&
+                                              RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue11 &&
+                                            RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue12 &&
+                                          RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue13 &&
+                                        RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue14 &&
+                                      RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue15 &&
+                                    RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue16 &&
+                                  RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue17 &&
+                                RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue18 &&
+                              RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue19 &&
+                            RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue20 &&
+                          RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue21 &&
+                        RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue22 &&
+                      RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue23 &&
+                    RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue24 &&
+                  RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue25 &&
+                RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue26 &&
+              RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue27 &&
+            RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue28 &&
+          RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue29 &&
+        RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue30 &&
+      RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue31) =
+    true
+all central-double mismatch norms imported
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+'RKCert.Portable.SDIRK8DepthEightCentralImpossible.bothFourthFitsExcludedEverywhere' does not depend on any axioms
+RKCert.Portable.SDIRK8DepthEightCentralImpossible.bothFourthFitsExcludedEverywhere :
+  (RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue0 &&
+                                                                  RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue1 &&
+                                                                RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue2 &&
+                                                              RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue3 &&
+                                                            RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue4 &&
+                                                          RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue5 &&
+                                                        RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue6 &&
+                                                      RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue7 &&
+                                                    RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue8 &&
+                                                  RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue9 &&
+                                                RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue10 &&
+                                              RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue11 &&
+                                            RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue12 &&
+                                          RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue13 &&
+                                        RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue14 &&
+                                      RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue15 &&
+                                    RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue16 &&
+                                  RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue17 &&
+                                RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue18 &&
+                              RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue19 &&
+                            RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue20 &&
+                          RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue21 &&
+                        RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue22 &&
+                      RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue23 &&
+                    RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue24 &&
+                  RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue25 &&
+                RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue26 &&
+              RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue27 &&
+            RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue28 &&
+          RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue29 &&
+        RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue30 &&
+      RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue31) =
+    true
+all central-double mismatch norms imported
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'RKCert.Portable.SDIRK8DepthEightCentralImpossible.bothFourthFitsExcludedEverywhere' does not depend on any axioms
+RKCert.Portable.SDIRK8DepthEightCentralImpossible.bothFourthFitsExcludedEverywhere :
+  (RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue0 &&
+                                                                  RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue1 &&
+                                                                RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue2 &&
+                                                              RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue3 &&
+                                                            RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue4 &&
+                                                          RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue5 &&
+                                                        RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue6 &&
+                                                      RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue7 &&
+                                                    RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue8 &&
+                                                  RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue9 &&
+                                                RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue10 &&
+                                              RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue11 &&
+                                            RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue12 &&
+                                          RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue13 &&
+                                        RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue14 &&
+                                      RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue15 &&
+                                    RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue16 &&
+                                  RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue17 &&
+                                RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue18 &&
+                              RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue19 &&
+                            RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue20 &&
+                          RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue21 &&
+                        RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue22 &&
+                      RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue23 &&
+                    RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue24 &&
+                  RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue25 &&
+                RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue26 &&
+              RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue27 &&
+            RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue28 &&
+          RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue29 &&
+        RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue30 &&
+      RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue31) =
+    true
+all central-double mismatch norms imported
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+'RKCert.Portable.SDIRK8DepthEightCentralImpossible.bothFourthFitsExcludedEverywhere' does not depend on any axioms
+RKCert.Portable.SDIRK8DepthEightCentralImpossible.bothFourthFitsExcludedEverywhere :
+  (RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue0 &&
+                                                                  RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue1 &&
+                                                                RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue2 &&
+                                                              RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue3 &&
+                                                            RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue4 &&
+                                                          RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue5 &&
+                                                        RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue6 &&
+                                                      RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue7 &&
+                                                    RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue8 &&
+                                                  RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue9 &&
+                                                RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue10 &&
+                                              RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue11 &&
+                                            RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue12 &&
+                                          RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue13 &&
+                                        RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue14 &&
+                                      RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue15 &&
+                                    RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue16 &&
+                                  RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue17 &&
+                                RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue18 &&
+                              RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue19 &&
+                            RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue20 &&
+                          RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue21 &&
+                        RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue22 &&
+                      RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue23 &&
+                    RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue24 &&
+                  RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue25 &&
+                RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue26 &&
+              RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue27 &&
+            RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue28 &&
+          RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue29 &&
+        RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue30 &&
+      RKCert.Portable.SDIRK8DepthEightCentralImpossible.residue31) =
+    true
+all central-double mismatch norms imported

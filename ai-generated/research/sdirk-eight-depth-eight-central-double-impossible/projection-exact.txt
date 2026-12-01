@@ -1,0 +1,4 @@
+original sigma,pi bicubics and endpoint Legendre: degrees [((7, 3, 3), 3), ((17, 3, 3), 3), ((16, 15, 14), 15)]
+first original pi determinant degree (146,45); full sigma determinant nominal bound 3204, actual gamma degree 3164 and zero order 50; maximum coefficient bits 8623
+complete place 1009 first original leading and strict constant units; second determinant degree 4424 ; squarefree cumulative gamma degrees [2, 2, 4, 6, 11, 20, 26, 36, 62, 186, 371]
+complete place 1013 first original leading and strict constant units; second determinant degree 4424 ; squarefree cumulative gamma degrees [8, 44, 46, 213, 415]

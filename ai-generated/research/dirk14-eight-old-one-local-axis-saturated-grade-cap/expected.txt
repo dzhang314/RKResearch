@@ -1,0 +1,1 @@
+Exact same-label scalar subtraction, unique normalized Lobatto endpoint, and second pure exit collision.

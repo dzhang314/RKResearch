@@ -1,0 +1,2 @@
+181 ordered pairs 20 pivots {(0, 1): 20} cubic coefficient determinants [47, 90, 6, 174, 168, 151, 9, 98, 176, 8, 161, 25, 132, 157, 131, 125, 44, 141, 101, 46]
+491 ordered pairs 20 pivots {(0, 1): 20} cubic coefficient determinants [354, 52, 392, 353, 227, 182, 79, 481, 98, 336, 8, 379, 158, 432, 375, 256, 199, 489, 184, 379]

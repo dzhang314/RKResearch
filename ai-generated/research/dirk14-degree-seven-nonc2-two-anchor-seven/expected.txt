@@ -1,0 +1,4 @@
+Embedding +1: both distinct physical anchors active, first proper quiet true, all 85 original profiles and ranks 1/2/3/4/5.
+Embedding +1: exact separated eighth and same-numeric primitive guards leave no independent eighth in this fixture.
+Embedding -1: both distinct physical anchors active, first proper quiet true, all 85 original profiles and ranks 1/2/3/4/5.
+Embedding -1: exact separated eighth and same-numeric primitive guards leave no independent eighth in this fixture.

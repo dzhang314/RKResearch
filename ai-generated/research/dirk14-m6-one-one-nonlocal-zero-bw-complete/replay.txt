@@ -1,0 +1,10 @@
+dirk14-m6-one-one-nonlocal-zero-bw-reduction 6
+dirk14-m6-one-one-nonlocal-constant-live-complete 6
+dirk14-m6-one-one-nonlocal-affine-coprime-complete 6
+dirk14-m6-one-one-nonlocal-affine-divisible-complete 6
+Verified 4 direct mathematical endpoint manifests and all entries.
+dirk14-m6-one-one-nonlocal-zero-bw-reduction exact replay matched d6325f6c2c38210d157227f523d5c5a3665f69e3712e3faa3e09f0ca61a02208
+dirk14-m6-one-one-nonlocal-constant-live-complete exact replay matched effb82a2d3240c96c21f569c944082f5d1753b102cae5ef43018328e751a1175
+dirk14-m6-one-one-nonlocal-affine-coprime-complete exact replay matched fe1508fcfc216e8f835545af50e023edecda8c7eb62e278ad630321ca3b38325
+dirk14-m6-one-one-nonlocal-affine-divisible-complete exact replay matched e530f4c199243ee61b49907d87e03951d5075f7ccdc984e796c9f97a3a63e8bd
+Raw two-cut theta and nu sample identities 108 108

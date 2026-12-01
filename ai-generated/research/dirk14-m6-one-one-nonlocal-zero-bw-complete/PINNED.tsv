@@ -1,0 +1,5 @@
+packet	manifest_sha256
+dirk14-m6-one-one-nonlocal-zero-bw-reduction	60e4889a1dc1c399317a8a6433f398f4f92d48e4b592af062a6260c02d5472de
+dirk14-m6-one-one-nonlocal-constant-live-complete	09a6141279c6b47e79e11acca226536d9933d090193ce5ca8a20ed381c43f50c
+dirk14-m6-one-one-nonlocal-affine-coprime-complete	040a179937182d785a5ba44dd24c023e64d6413fcb03687e2dd1f1bfa6c4bed1
+dirk14-m6-one-one-nonlocal-affine-divisible-complete	22222a553e9f6e636b8805814c027b5771f36fdb3dbbbfe8a7aa5b098adbb695

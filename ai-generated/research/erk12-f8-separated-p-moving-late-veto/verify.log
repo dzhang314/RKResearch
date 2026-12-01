@@ -1,0 +1,10 @@
+rational 3D box radius 1e-60, outward Newton displacement <1e-88, contraction norm <1e-35, actual Gauss pivots live
+four simple free coordinates in exact rational brackets, physical mesh separation >.028, signed masses [-1, 1, 1, 1, 1, -1, 1, 1, 1, -1]
+actual non-dark adjoint profile dual, stable N and final three nonzero normalization guards
+exact guard saturation: only forbidden a=0,1,b common factors
+(5, 6) exact Sylvester sign -1
+(5, 7) exact Sylvester sign -1
+(6, 5) exact Sylvester sign 1
+(6, 7) exact Sylvester sign -1
+(7, 5) exact Sylvester sign -1
+(7, 6) exact Sylvester sign 1

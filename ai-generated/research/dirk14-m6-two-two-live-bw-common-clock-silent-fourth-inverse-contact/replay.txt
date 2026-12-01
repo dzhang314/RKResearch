@@ -1,0 +1,10 @@
+dirk14-m6-two-two-live-bw-common-clock-silent-four-first-five 6
+dirk14-m6-two-two-live-bw-common-clock-silent-four-three-exterior-tail 6
+dirk14-m6-two-two-live-bw-no-extra-common-roots 6
+dirk14-m6-two-two-saturated-zero-pool-reverse-cubic-exclusion 6
+Verified 4 direct mathematical endpoint manifests and all entries.
+guarded exact primitive and fourth raw diagonal controls = 39
+exceptional zero fibre 3r^2−7r+3: exact quadratic-field h2(0)=78r/175, both roots
+fixed rational sample a=1/3, b=4/9, c=28/69; degrees 7/5, rational gcd 1
+Sylvester receipts (prime, lead7, lead5, determinant) = [(101, 85, 66, 11), (1009, 197, 927, 413), (1237, 533, 926, 848)]
+Nonzero padded resultant certified only as a necessary two-clock locus; no chart exclusion.

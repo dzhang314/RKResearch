@@ -1,0 +1,5 @@
+literal 29→20 folds, all seven signed and both endpoint folded rows [(8, 0), (14, 7), (15, 10), (16, 11), (17, 0), (18, 0), (19, 13), (20, 12), (21, 7)]
+canonical exact literal SHA-256: 149bef265096625c7277e826db1932b8e335398a7527527ee99edf3c1523b92c
+all exact rooted equalities through 11: 3047
+first failing size-12 tree in this sorted census: ((), (), (), (), (), ((), (), (), (), ()))
+first failing residual degree: 7

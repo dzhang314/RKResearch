@@ -1,0 +1,7 @@
+Two exceptional one-designated-clock factors of degree 12; both-quartic guarded factors 12, 12, 72.
+p=e exact degree-12 field third trace is nonzero.
+q=e exact degree-12 field third trace is nonzero.
+Two exact short-field linear gcds force p=q=r or p=q=5r/2.
+Degree-72 good place 29 : exact third-moment residue 20
+Degree-72 good place 37 : exact third-moment residue 31
+True missing r primitive, strict-positive paired kernel, and exact first-two Möbius factor.

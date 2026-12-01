@@ -1,0 +1,10 @@
+center quadratic ramification parameter gamma=t^1 successive relative slopes 1 orbit over quadratic base 2 four t-orders 65 65 61 46
+center quadratic ramification parameter gamma=t^1 successive relative slopes 1,1 orbit over quadratic base 4 four t-orders 97 97 89 64
+center 2 ramification parameter gamma=t^1 successive relative slopes 2 orbit over quadratic base 2 four t-orders 244 244 212 177
+center 2 ramification parameter gamma=t^1 successive relative slopes 2,1 orbit over quadratic base 2 four t-orders 280 280 244 198
+center 2 ramification parameter gamma=t^1 successive relative slopes 2,1 orbit over quadratic base 2 four t-orders 276 276 240 195
+center 1 ramification parameter gamma=t^2 successive relative slopes 1/2 orbit over quadratic base 2 four t-orders 216 216 192 160
+center 1 ramification parameter gamma=t^2 successive relative slopes 1/2,1,1 orbit over quadratic base 2 four t-orders 288 288 256 202
+center 1 ramification parameter gamma=t^2 successive relative slopes 1/2,1,1 orbit over quadratic base 2 four t-orders 288 288 256 202
+exact gamma orders 2910 2910 2574 2052 primitive trailing residues 505 273 324 133
+predicted first nonzero coefficients in public unscaled convention 1002 214 334 761

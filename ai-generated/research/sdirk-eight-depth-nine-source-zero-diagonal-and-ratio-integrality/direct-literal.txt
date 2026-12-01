@@ -1,0 +1,6 @@
+independent direct physical prefix and cardinal control at 1009 11 440 over 352 literal ratios
+projected minor 3 entire order at zero 2052 first nonzero public residue 761
+projected minor 2 entire order at zero 2574 first nonzero public residue 334
+projected minor 1 entire order at zero 2910 first nonzero public residue 214
+projected minor 0 entire order at zero 2910 first nonzero public residue 1002
+entire strict reduced gcd degree 11886; squarefree degree 644; coprime to full opposite-ratio leading coefficient of degree 42

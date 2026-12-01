@@ -1,0 +1,2 @@
+1009 12 independent nine-weight and four-site signed solves; both physical site determinants matched [12, 12]
+1031 12 independent nine-weight and four-site signed solves; both physical site determinants matched [12, 12]

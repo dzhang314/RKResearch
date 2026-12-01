@@ -1,0 +1,9 @@
+true height-two and height-three fits: [[[84,38,13],41341,"205bcccb2875ab1a82e8c65861c47f0300c17ef43f59768069a8d6ba2950990f","2097152/42875"],[[91,41,14],51548,"4d1518ab6e86e1bcb46a6baee910d4313889be12d03d621de02bbf825c4933f0","33554432/42875"]]
+G=2g,V=v-1 content divisors 1099511627776 13251976459579291128241565498333640999480716362245940872559543846102072011710737620860526557191471104 ; L1 bits 100 839 ; bound 30402
+centered exact CRT over 983 residues, 30412 bits
+983 primes, CRT modulus bit length 30412; exact degree 11576, origin order 1140, max coefficient 24832 bits, content 1804 bits
+padded centered-hex SHA256 345ff45522ee09433ab96cb399d135ebfc6f1553c8a793f8a8a10d8d9ef1e964
+original boundary norm factorizations {'L': [(1, 24), (72, 1), (42, 3)], 'D9': [(1, 24), (84, 1), (42, 3), (4, 6)], 'D48': [(1, 174), (3, 1), (240, 1), (942, 1), (72, 2), (3, 2), (3, 3), (42, 3)]}
+exact Z[G] factor division: origin 1140, 72^9,42^18,84^3, cubics ^3,^6,^9; cofactor degree 8726
+fresh full NTT and unrelated equispaced FLINT padded scalar checks 65537 [[12853, [12851, 0, 2, 0]], [13321, [13320, 0, 1, 0]], [13897, [13895, 0, 2, 0]], [14401, [14400, 0, 1, 0]]] residual gcd staircase [1960, 0, 0]
+fresh full NTT and unrelated equispaced FLINT padded scalar checks 786433 [[12853, [12852, 0, 1, 0]], [13321, [13320, 0, 1, 0]], [13897, [13896, 0, 1, 0]], [14401, [14400, 0, 1, 0]]] residual gcd staircase [1960, 0, 0]

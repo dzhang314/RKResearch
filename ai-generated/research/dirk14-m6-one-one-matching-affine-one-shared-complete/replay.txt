@@ -1,0 +1,5 @@
+dirk14-m6-one-one-matching-affine-cleanless-shared-structure 6
+dirk14-m6-one-one-matching-affine-one-shared-off-endpoint-exclusion 6
+dirk14-m6-one-one-matching-affine-one-shared-polar-sixth-reduction 6
+dirk14-m6-one-one-matching-affine-one-shared-polar-fixed-moment-exclusion 6
+Verified 4 direct mathematical endpoint manifests and all entries.

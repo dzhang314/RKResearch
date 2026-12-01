@@ -1,0 +1,7 @@
+independent true signed first-block 4x4 compatibility determinant, no z2 or z3 divisions
+literal full diagonal polynomials 1 162 72 all primitive factors matched
+literal full diagonal polynomials 2 204 90 all primitive factors matched
+literal six-prefix signed and ordinary cases, every rear factor at 89 20 both separating minors and both ordinary nodal reads live
+literal six-prefix signed and ordinary cases, every rear factor at 89 59 both separating minors and both ordinary nodal reads live
+literal six-prefix signed and ordinary cases, every rear factor at 83 12 both separating minors and both ordinary nodal reads live
+literal six-prefix signed and ordinary cases, every rear factor at 83 35 both separating minors and both ordinary nodal reads live

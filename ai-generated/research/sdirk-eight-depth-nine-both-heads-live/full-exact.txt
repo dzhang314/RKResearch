@@ -1,0 +1,8 @@
+original eliminated physical first-three-feed identity 2u^4(u-2)(u-1)^2
+u 1 original projection degrees 162 72 strict candidate irreducibles degrees 3 and 12
+u 1 degree 3 p,g 89 20 complete rear degrees [2] all poles/pivots live, two square and two nodal contradictions
+u 1 degree 12 p,g 89 59 complete rear degrees [1] all poles/pivots live, two square and two nodal contradictions
+u 2 original projection degrees 204 90 strict candidate irreducibles degrees 3 and 12
+u 2 degree 3 p,g 83 12 complete rear degrees [1, 1] all poles/pivots live, two square and two nodal contradictions
+u 2 degree 12 p,g 83 35 complete rear degrees [1] all poles/pivots live, two square and two nodal contradictions
+all five actual extension-field six-site left separators and both nodal values transported to Init

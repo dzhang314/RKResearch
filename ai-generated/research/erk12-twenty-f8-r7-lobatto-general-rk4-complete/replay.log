@@ -1,0 +1,32 @@
+checked old seed labels 1 2 survivors 0
+checked old seed labels 1 4 survivors 0
+checked old seed labels 1 5 survivors 0
+checked old seed labels 2 1 survivors 0
+checked old seed labels 2 4 survivors 0
+checked old seed labels 2 5 survivors 0
+checked old seed labels 4 1 survivors 0
+checked old seed labels 4 2 survivors 0
+checked old seed labels 4 5 survivors 0
+checked old seed labels 5 1 survivors 0
+checked old seed labels 5 2 survivors 0
+checked old seed labels 5 4 survivors 0
+all exact first+fifth survivors: []
+('u Delta', 'considered') 20
+('u Delta', 'inconsistent') 20
+('u one', 'considered') 68
+('u one', 'dimension', 1) 32
+('u one', 'dimension', 2) 36
+('u one', 'first veto') 340
+('u one', 'varying d7') 68
+('u regular', 'considered') 388
+('u regular', 'dimension', 0) 152
+('u regular', 'dimension', 1) 236
+('u regular', 'first veto') 1940
+('u regular', 'fixed d7') 356
+('u regular', 'varying d7') 32
+row6 Delta inconsistent 4
+row6 one compatible 12
+row6 one five-site tests 180
+row6 one four-site tests 240
+row6 regular 68
+PASS: complete rank-two extension scope; no seventh row survives

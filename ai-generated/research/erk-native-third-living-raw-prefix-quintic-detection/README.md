@@ -1,0 +1,9 @@
+# A third living abscissa detects the original pure quintic before the raw marker
+
+The actual vector endpoint assumes a strict explicit tableau over a characteristic-zero field, original stages i<j<k with three distinct nonzero abscissae and nonzero output weights, and vanishing of the whole pure sextic on the nonzero-weight stages. Before k, every nonzero-weight abscissa is zero or one of the earlier two x,y. All zero-weight stages at or after a specified original stage r are among the three named physical positions r,u,v. The normalized grade-three cubic model is genuine modulo the original pure cubic space, with nonzero leading coefficient; its actual vector vanishes strictly before r.
+
+Under those hypotheses the restriction of the **original** pure quintic space to sites strictly before r is injective. The five marked vectors g,Cg,Ag,C²g,CAg have independent scalar models. Their simultaneous evaluations at r,u,v,i,j are injective: if these five coordinates vanish, all true predecessors of k vanish, whence the polynomial model and its first primitive meet the Hermite constraints at 0,x,y,z. Three double roots and a separate simple root cannot fit in degree six. The square evaluation map is therefore onto. Matching any original pure quintic that vanishes before r and repeating the same Hermite argument forces that quintic to vanish on all original coordinates.
+
+The scalar file also checks the two polynomial identities for the normalized model. The actual vector endpoint is a detection result under the explicit census/model hypotheses, not an exact-eight branch exclusion, and it does not pay those hypotheses from the chronology by itself.
+
+Lean 4.36.0, bounded serial 30 seconds per file, -j1 -M2200 with default logical limits. All four displayed axioms audits report only propext, Classical.choice, and Quot.sound. Verify SHA256SUMS, supply CHAIN.tsv on LEAN_PATH, then replay modules in ORDER.txt.

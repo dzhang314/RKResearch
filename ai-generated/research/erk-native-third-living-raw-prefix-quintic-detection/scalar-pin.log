@@ -1,0 +1,14 @@
+ERKThreeLivingRawSyzygyScalar
+'RKResearch.Certified.Graded.raw_prefix_three_clock_hermite_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.raw_prefix_cubic_five_coefficients_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.raw_prefix_cubic_five_scalar_relations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m5.897s
+user	0m4.102s
+sys	0m0.944s

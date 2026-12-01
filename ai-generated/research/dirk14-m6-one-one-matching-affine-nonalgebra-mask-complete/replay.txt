@@ -1,0 +1,8 @@
+dirk14-m6-one-one-matching-affine-nonalgebra-mask-profile 6
+dirk14-m6-one-one-matching-affine-nonalgebra-raw-boundaries 5
+dirk14-m6-original-low-core-exits 8
+dirk14-m6-one-one-node-local-constant-gram-clean-exits 6
+Verified 4 direct mathematical endpoint manifests and all entries.
+1237 six omitted choices, both 5/6 chronology and L placements; products [742, 748, 402, 751, 303] sha256 5ec263121fcfb114d2140043f47db54a83ebfd587095454d60e1444c2a46b3ee
+202751 six omitted choices, both 5/6 chronology and L placements; products [127057, 17022, 1036, 13663, 165712] sha256 38c8ffa14e7f199803ab413ffb249322e318ec02e75e0b70613cbb24cf70b3fa
+202987 six omitted choices, both 5/6 chronology and L placements; products [134672, 21689, 53046, 32264, 71058] sha256 554b3004d1ef00b305f4c65ebf7a8d54498d1bca4c066c15f92a1a3ba035ab7b

@@ -1,0 +1,4 @@
+dirk14-m6-corefree-affine-reflected-fixed-quintic-reduction 5
+dirk14-m6-corefree-affine-reflected-coprime-dual-exclusion 7
+dirk14-m6-corefree-fixed-quintic-seven-head-chronology 7
+Verified 3 direct mathematical endpoint manifests and all entries.

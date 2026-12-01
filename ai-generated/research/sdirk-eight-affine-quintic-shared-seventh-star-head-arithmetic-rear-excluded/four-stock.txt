@@ -1,0 +1,72 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.affineAt1009 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.normUnit 1009 77 629 48 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.affineAt20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.normUnit 20353 3859 11677 2214 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.cubicAt1009 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.normUnit 1009 593 895 526 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.cubicAt20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.normUnit 20353 19397 14328 13655 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.lostA14511At20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.normUnit 20353 7059 9806 3401 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.lostA441At1009 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.normUnit 1009 706 333 233 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.lostA572At1009 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.normUnit 1009 303 676 203 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.lostA5846At20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.normUnit 20353 13729 10917 7364 = true
+8 regular and lost marked-seventh mixed-end receipts publicly imported
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.affineAt1009 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.normUnit 1009 77 629 48 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.affineAt20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.normUnit 20353 3859 11677 2214 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.cubicAt1009 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.normUnit 1009 593 895 526 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.cubicAt20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.normUnit 20353 19397 14328 13655 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.lostA14511At20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.normUnit 20353 7059 9806 3401 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.lostA441At1009 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.normUnit 1009 706 333 233 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.lostA572At1009 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.normUnit 1009 303 676 203 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.lostA5846At20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.normUnit 20353 13729 10917 7364 = true
+8 regular and lost marked-seventh mixed-end receipts publicly imported
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.affineAt1009 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.normUnit 1009 77 629 48 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.affineAt20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.normUnit 20353 3859 11677 2214 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.cubicAt1009 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.normUnit 1009 593 895 526 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.cubicAt20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.normUnit 20353 19397 14328 13655 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.lostA14511At20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.normUnit 20353 7059 9806 3401 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.lostA441At1009 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.normUnit 1009 706 333 233 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.lostA572At1009 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.normUnit 1009 303 676 203 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.lostA5846At20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.normUnit 20353 13729 10917 7364 = true
+8 regular and lost marked-seventh mixed-end receipts publicly imported
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.affineAt1009 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.normUnit 1009 77 629 48 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.affineAt20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.normUnit 20353 3859 11677 2214 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.cubicAt1009 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.normUnit 1009 593 895 526 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.cubicAt20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.normUnit 20353 19397 14328 13655 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.lostA14511At20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.normUnit 20353 7059 9806 3401 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.lostA441At1009 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.normUnit 1009 706 333 233 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.lostA572At1009 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.normUnit 1009 303 676 203 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.lostA5846At20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSeventhMixedEnds.normUnit 20353 13729 10917 7364 = true
+8 regular and lost marked-seventh mixed-end receipts publicly imported

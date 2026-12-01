@@ -1,0 +1,8 @@
+direct early Legendre-kernel fit, literal reverse primitive, heterogeneous fourth determinant 3121 2740 False 237
+direct early Legendre-kernel fit, literal reverse primitive, heterogeneous fourth determinant 3121 2740 True 1046
+complete alternate rank-loss calibration 3121 2740 [(('holes', 1, 3), 12)]
+complete alternate rank-loss calibration 3121 385 [(('holes', 1, 3), 12)]
+direct early Legendre-kernel fit, literal reverse primitive, heterogeneous fourth determinant 4919 3839 False 237
+direct early Legendre-kernel fit, literal reverse primitive, heterogeneous fourth determinant 4919 3839 True 1046
+complete alternate rank-loss calibration 4919 3839 [(('holes', 1, 3), 12)]
+complete alternate rank-loss calibration 4919 1084 [(('holes', 1, 3), 12)]

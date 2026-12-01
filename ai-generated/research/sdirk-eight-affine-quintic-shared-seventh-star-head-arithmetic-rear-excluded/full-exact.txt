@@ -1,0 +1,13 @@
+true affine-fifth raw q-resultant exact division g 6
+true affine-fifth raw q-resultant exact division quarter 2
+true affine-fifth raw q-resultant exact division quartic lead 1
+original marked seventh head/rear g projection False (0, 3, 6) (0, 0, 237) (0, 0, 237)
+complete calibrated star/arithmetic seventh 1009 False [(('actual fourth', 1, 2, 3, 0), 237), (('gap', 1, 5, 3, 1), 237), (('r parents', 1, 3, 24, 1), 237)]
+original marked seventh head/rear g projection True (0, 15, 29) (0, 0, 1154) (0, 0, 1046)
+complete calibrated star/arithmetic seventh 1009 True [(('actual fourth', 1, 2, 3, 0), 1046), (('gap', 1, 5, 3, 1), 1046), (('r parents', 1, 15, 24, 1), 1046)]
+complete alternate rank-loss calibration 1009 572 [(('genuine fourth', 1, 3, 0), 36), (('holes', 1, 3), 12)]
+complete alternate rank-loss calibration 1009 441 [(('genuine fourth', 1, 3, 0), 36), (('holes', 1, 3), 12)]
+complete calibrated star/arithmetic seventh 20353 False [(('actual fourth', 1, 2, 3, 0), 237), (('gap', 1, 5, 3, 1), 237), (('r parents', 1, 3, 24, 1), 237)]
+complete calibrated star/arithmetic seventh 20353 True [(('actual fourth', 1, 2, 3, 0), 1046), (('gap', 1, 5, 3, 1), 1046), (('r parents', 1, 15, 24, 1), 1046)]
+complete alternate rank-loss calibration 20353 14511 [(('genuine fourth', 1, 3, 0), 36), (('holes', 1, 3), 12)]
+complete alternate rank-loss calibration 20353 5846 [(('genuine fourth', 1, 3, 0), 36), (('holes', 1, 3), 12)]

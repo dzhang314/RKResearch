@@ -1,0 +1,8 @@
+literal pure contact and actual third-last late mask
+exact projection 0 280 large label 124 place (31, 10) p degree/split/q survivors/early survivors ((1, 2, 1, 0),)
+label 5 exact p=s factors 4 1 place (13, 12) no common p
+exact projection 1 568 large label 272 place (47, 41) p degree/split/q survivors/early survivors ((1, 2, 1, 0),)
+label 5 exact p=s factors 4 2 place (13, 12) no common p
+exact projection 2 2628 large label 1224 place (29, 6) p degree/split/q survivors/early survivors ((1, 2, 1, 0),)
+label 5 exact p=s factors 4 9 place (13, 12) no common p
+PASS: every guarded real movable-old third-interior chronology fails ordinary 12

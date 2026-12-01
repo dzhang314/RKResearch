@@ -1,0 +1,6 @@
+symmetric q-spike norm: bidegree (252,252), total degree 264, 34855 terms
+exact live q-spike factor (168,168) in physical clocks; removed only N(1), M(p)M(s), quartic discriminant
+real contact: exact cubic and sextic, only the (36,48) factor remains
+C2 primitive and irreducible; nonidentity at (prime,p,s)=(17,8,3), norm 15
+pure simultaneous determinant boundary excluded: final primitive residue 5
+PASS: actual nonzero fourth-site spike, genuine contact and exact symmetric projection

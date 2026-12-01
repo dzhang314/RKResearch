@@ -1,0 +1,3 @@
+Exact affine guard-causal seventh diagonal, and both actual extra scalar/marked outputs reduced to quadratics.
+Exact resultant numerator factors are original r,w,z or third-quotient guards; all denominator factors are live, with no leading-coefficient division.
+All three quiet primitive quotients span P2 by literal separated donor values; both quiet existing-label collisions are identified.

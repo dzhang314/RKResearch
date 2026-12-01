@@ -1,0 +1,220 @@
+# Allowing a receiving and transmitting scalar origin does not close this no-fold R4/S8 chart
+
+This treats a distinct 20-row allocation, with a literal
+eight-row dense-five forward head, four original old RK3 rows and
+their four signed twins, and eight raw scalar sites. The four
+negative old copies are folded only into their scalar matches.
+There is **no assumed forward fold**: the counting target is
+\(8+8+8-4=20\). In particular the scalar reverse origin may both
+receive and transmit; its primal clock-one row need not be the
+literal forward endpoint (and a genuine transmission prevents
+that equality).
+
+Retain the actual old word/pair spaces and whole-row
+\(I_\rho D_R\) of the
+[R4 entrance](../erk12-twenty-f8-r4-s9-two-mode-entrance),
+and its actual forward source spaces \(H\subset B_5\),
+\(\dim H\ge3\), \(B_6,B_7\), with the literal forward endpoint
+one. Use exact degree-eleven quadrature at origin and seven
+distinct other labels outside \(\{0,1\}\), all masses live.
+The origin may appear anywhere in scalar chronology, with
+arbitrary genuine causal taps, including nonzero incoming and
+outgoing coefficients there. No mass positivity is needed.
+The conclusion concerns this architecture, not arbitrary real
+ordinary ERK12 width twenty.
+
+## A real endpoint observation, not a fictitious origin carrier value
+
+Use the original off-origin \(R_i=1/[\lambda_i y_i(1-y_i)Q'(y_i)]\)
+with \(Q\) the product over the seven nonzero scalar clocks.
+There is no \(R(0)\). The true cubic values are honest even
+with origin reception, by causal induction before cubic
+primitive error starts. The original cubic primitive defect
+on an input \(v\in V_3=Y(Y-\rho)\langle1,Y\rangle\) is of the form
+\[
+       \delta(v)_i=a(v)R_i\quad(y_i\ne0),\qquad
+       \delta(v)_0=d(v).
+\]
+Indeed \(B_7\) annihilates it, and \(h(x_0)=h(1)=0\) for
+those test sources, giving one dimension on the seven nonzero
+labels and leaving the *actual* origin value unrestricted at
+this point. The first nonzero scalar label \(\ell\) has
+\(a(v)=-I_\ell v/R_\ell\), since an earlier origin can only
+observe the cubic input value \(v(0)=0\).
+This functional is nonzero by the original primitives
+of \(Y(Y-\rho)\) and
+\(g=Y(Y-\rho)(Y-\rho/2)\).
+If \(\ell=\rho\), its value on \(g\) is zero and so all
+nonzero-label defects for \(g\) are zero. The next nonzero
+label \(t\) can only observe earlier \(g(\rho)=g(0)=0\),
+yet \(I_tg=t^2(t-\rho)^2/4\ne0\).
+Thus \(\ell\ne\rho\), and \(a\) and \(I_\rho\) are independent
+on \(V_3\), since \(I_\rho g=0\), \(I_\ell g\ne0\).
+
+Let \(C_{h,j}=\sum_i\lambda_i h(x_i)\Gamma_{ij}\) and
+\(K_h(j)=C_{h,j}-\lambda_j I_{x_j}h\), including the origin
+index. For \(h\in H\), put \(E_h=\mathcal E_h(Y)\).
+The true old clock effects pay \(Y(Y-\rho)\mathbb R[Y]_{\le3}\)
+as before. Define on the **nonzero** labels
+\[
+ T_h^0=\sum_{i\ne0}K_h(i)R_i+
+                     (I_1h)\sum_{i\ne0}\lambda_i x_iR_i,
+ \qquad T_h^1=\sum_{i\ne0}K_h(i)y_i R_i .
+\]
+The original paired cubic primitive has scalar value
+\(\delta(v)\), and its true larger-source endpoint gives
+\((I_1h)\lambda_0d(v)\) at the origin. Adding this to
+the scalar adjoint term gives
+\[
+ [K_h(0)+(I_1h)\lambda_0]d(v)=C_{h,0}d(v).
+\]
+This is the exact cancellation of the primitive subtraction,
+**not** cancellation of the genuine transmitting column.
+The corresponding clock prefix multiplies the origin value by
+\(x_0=1\), so gives the same origin term at the size-twelve
+paired tree. Thus the actual two tests on \(H\) are
+\[
+ \begin{split}
+ (I_\rho v/\rho) E_h+a(v)T_h^0+d(v)C_{h,0}&=0,\\
+ (1-\rho)(I_\rho v/\rho) E_h+a(v)(T_h^0-T_h^1)
+                                             +d(v)C_{h,0}&=0 .
+ \end{split}
+\]
+The first holds also on the genuine \(B_6\) sources at their
+appropriate sizes. The paired parent remainders vanish at
+both primal endpoints; their origin component vanishes and
+their interior B7 barycentric terms cancel. Thus this
+derivation applies even if the original scalar origin is a
+real receiving and transmitting row.
+
+If \(a,d\) are independent, subtract \((1-\rho)\) times
+the first pair to get \(C_{h,0}=0\) and \(T_h^1=\rho T_h^0\).
+Independence of \(I_\rho,a\) gives \(E_h=T_h^0=0\).
+The nonzero-label adjoint now has all five pure moments,
+so is affine numerator divided by \(y_iQ'(y_i)\).
+On \(I_1h=0\) its two Gram moments are zero and also
+\(K_h(0)=0\). The sign-independent exact two-coordinate
+[Gram](../erk12-twenty-r5-signed-gram-extension) forces
+\(K_h=0\). The last-two *nonzero* causal columns still
+give the degree-six root multiplicity contradiction: any
+origin receiver between/after these has \(h(1)=0\) and
+contributes zero to those adjoint columns. Hence independent
+origin amplitude cannot give order twelve.
+
+## Proportional origin really gives a new local coordinate
+
+In the remaining branch \(d\) is proportional to \(a\).
+The genuine cubic defects have the one-dimensional full
+image generated by \(S\), with \(S_i=R_i\) off origin and
+a possible actual \(S_0\ne0\). A cubic input in \(\ker a\)
+with nonzero \(I_\rho\) forces \(\mathcal E_{B_6}(Y)=0\)
+by the genuine first paired equation; its entire actual
+defect, including origin, is zero. With the endpoint-zero
+clock tests this pays all four polynomial moments on
+\(B_6\) and all five on \(H\) as in the
+[rank-one R4 proof](../erk12-twenty-f8-r4-s9-rank-one-veto).
+
+Take nonzero \(h\in H\) with \(I_1h=0\) and with zero
+value at the last nonzero-labelled scalar receiver.
+As above \(K_h\ne0\) by the last two nonzero causal
+columns. The space of actual repaired defects has
+an ambient three-dimensional carrier space: off-origin
+\(R\langle1,Y\rangle\) by the B6 tests, and an arbitrary
+value at origin. The functional \(K_h\) on that space
+is nonzero: its nonzero-label affine numerator uses the
+exact nondegenerate two-coordinate Gram, and otherwise
+\(K_h(0)\ne0\) pairs with the free origin value.
+The two cubic pairs give \(\langle K_h,S\rangle
+=\langle K_h,YS\rangle=0\), since both \(E_h,I_1h\) are
+zero. Those two actual vectors are independent on the
+nonzero sites. The genuine high paired unary then puts
+every repaired defect in their span. The actual fourth
+datum \((0,g)\) has \(a(g)\ne0\), and therefore gives
+\(\Gamma S\) itself in that span. Subtract it from the
+repaired defects for arbitrary original old \(f\):
+\[
+       \Gamma S\in S\langle1,Y\rangle,qquad
+       \Gamma f-If\in S\langle1,Y\rangle
+                     \quad(f\in Y\mathbb R[Y]_{\le3}).
+\]
+These are full raw scalar-vector statements **including
+the origin**, not an interpolation on a nonexistent
+\(R(0)\).
+
+## Complete early schedule dispatch
+
+The true local observations in these equations are
+\(f(y)+\eta S_y\). If \(S_0=0\), the origin is zero
+on this data space and can be skipped *only for these
+necessary tests*, not for physical stage counting. If
+the origin comes first, its actual cubic primitive defect
+there is zero, so \(S_0=0\) as well.
+The seven nonzero nodes still face the same third/fourth
+rank-one incompatibility, which depended only on these
+local equations. Thus consider \(S_0\ne0\) later in
+chronology.
+
+The first two actual stages with clocks \(\ell,t\) used
+below have live \(S\) values. When \(t\ne0\), live \(S_t\)
+is forced by the same original two donor-null primitives:
+otherwise both \(I_t[Y(Y-\ell)]\) and
+\(I_t[Y^2(Y-\ell)]\) would have to vanish.
+When that stage is origin, liveness is the stated \(S_0\ne0\).
+Let \(u=S_t/S_\ell\).
+Eliminating the actual scalar-only input \(\eta\) as in
+the rank-one companion, the third row on all four
+polynomials must satisfy
+\[
+ I_z-(S_z/S_\ell)V_z\in\langle U_t\rangle,\quad
+ U_t=\operatorname{ev}_t-u\operatorname{ev}_\ell,\quad
+ V_z=\frac{t-z}{t-\ell}I_\ell
+                  +\frac{z-\ell}{(t-\ell)u}I_t .
+\]
+
+* **Origin second:** Here \(t=0\), \(U_t=-u\operatorname{ev}_\ell\),
+  \(V_z=(z/\ell)I_\ell\). At the next genuine nonzero
+  receiver, test \(Y(Y-\ell),Y^2(Y-\ell)\) to require
+  proportional first/next primitives. Their exact determinant
+  is \(\ell^3z^2(z-\ell)^2/24\ne0\).
+* **Origin third:** Set \(z=0\). Its actual \(S_0\ne0\)
+  would require \(V_0\) proportional to \(U_t\).
+  Normalize the local variable by \(\ell\), so \(\ell=1\).
+  On \(Y^j\) for \(j=1,2,3,4\) the two coordinates satisfy
+  \((V_0)_j=-t(U_t)_j/[u(t-1)(j+1)]\).
+  For real \(t\ne0,1\), at least two of \(t^j-u\) are
+  nonzero: if \(t=-1\) at most two powers coincide; otherwise
+  they are all distinct. Their different ratios cannot be
+  proportional.
+* **Origin fourth:** The first three clocks are nonzero, so
+  the companion's original third-row calculation fixes
+  \(z=-t(t+1)/C\), \(u=t^3(2-t)/(2t-1)\), and the actual
+  third ratio \(q_z\), in normalized \(\ell=1\) units with
+  \(C=t^2-4t+1\). Test the zero fourth row *without* the
+  automatic zero from its fourth determinant: because
+  \(I_0=0\) and \(S_0\ne0\), it actually needs
+  \(V_0\in\langle U_t,U_z\rangle\).
+  The exact three-by-three minor on \(Y,Y^2,Y^3\) equals
+  \(t^4(t-1)^3(t+1)^2(t^2-t+1)/(4C^4)\).
+  It is nonzero for the original guards (including
+  \(t=-1\) forbidden since \(z=0\)) and real
+  \(t^2-t+1>0\). No division by the third carrier is made.
+* **Origin later:** The first four nonzero clocks already
+  violate the true fourth determinant of the rank-one
+  companion.
+
+Thus the proportional origin creates a real extra observation
+in principle, but no position of its nonzero value pays the
+original high system. These proofs do not merge an actual
+transmitting endpoint row or ignore its contribution to the
+literal output. Other forward source spans (in particular
+without literal forward endpoint one), scalar multiplicities,
+or unrelated stage architectures remain outside this veto.
+
+## Replay
+
+    sha256sum -c MANIFEST.sha256
+    SYMPY_GROUND_TYPES=flint python3 -B origin.py
+
+The exact checker verifies the special zero-second/third/fourth
+identities; the nonzero-scalar core comes from the preceding
+rank-one proof. No numeric fit was used to exclude a schedule.

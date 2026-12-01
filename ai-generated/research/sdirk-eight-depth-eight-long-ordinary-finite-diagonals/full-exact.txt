@@ -1,0 +1,7 @@
+original full Theta factorization bidegree (204,126), irreducibles [('D42', (42, 18)), ('D48', (48, 24)), ('D9', (9, 3)), ('L', (7, 3)), ('g', (1, 0)), ('v', (0, 1)), ('v1', (0, 1)), ('v2', (0, 1))]
+original singular-map condition, both retained alternate source charts; degree-1/2 coprime controls [(453, 159, 714, [337, 119], [872, 282, 656]), (487, 465, 248, [442, 195], [456, 685, 1000]), (547, 868, 98, [795, 143], [653, 605, 472])]
+v1 all D(v) place degrees [1] ; full-degree x gate, every projected x covered, nonzero original-scalar reduction
+v2 all D(v) place degrees [1] ; full-degree x gate, every projected x covered, nonzero original-scalar reduction
+D42 all D(v) place degrees [1, 2, 2, 3, 3, 7] ; full-degree x gate, every projected x covered, nonzero original-scalar reduction
+D48 all D(v) place degrees [2, 3, 4, 15] ; full-degree x gate, every projected x covered, nonzero original-scalar reduction
+lossless four genuine local-field residuals and three distinct rank-component controls transported to Init

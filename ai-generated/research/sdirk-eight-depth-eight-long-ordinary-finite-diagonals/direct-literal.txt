@@ -1,0 +1,6 @@
+127 literal-integer long-ratio slices, full true clock Bezoutian matched the original two-variable factor product
+literal D9 three split places: singular slope/constant and separate reduced first-clock linear/quadratic branch verified
+literal D42 all v and x field factors enumerated; matched genuine deficit and every initial pivot
+literal D48 all v and x field factors enumerated; matched genuine deficit and every initial pivot
+literal v1 all v and x field factors enumerated; matched genuine deficit and every initial pivot
+literal v2 all v and x field factors enumerated; matched genuine deficit and every initial pivot

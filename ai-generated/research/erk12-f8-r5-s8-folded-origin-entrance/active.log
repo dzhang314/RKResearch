@@ -1,0 +1,10 @@
+literal r,m=1/3,1/2 on monic J7+(223/1820)J6+(121/4056)J5
+actual old two-horizon (0,r,m) low words checked, literal I_m decoder equals raw row
+raw actual origin receives cubic at zero [0.00122040970920 +/- 4.97e-15] with zero outgoing origin column; reverse raw location 2
+actual canonical forward profiles honest through 5; all 20 size-six defects in X(X-1)P3
+26→20 physical rows via five negative folds and one actual forward-endpoint fold
+raw actual origin receives cubic at zero [0.00244081941839 +/- 7.71e-17] with zero outgoing origin column; reverse raw location 7
+actual canonical forward profiles honest through 5; all 20 size-six defects in X(X-1)P3
+26→20 physical rows via five negative folds and one actual forward-endpoint fold
+the two raw receiving-origin choices gauge-cancel after literal fold; physical entries agree
+independent literal 1205 through10 and 1842 at11; first strict failure [[][][][][[][][][][]]] [-0.00163385567776872 +/- 4.98e-18]

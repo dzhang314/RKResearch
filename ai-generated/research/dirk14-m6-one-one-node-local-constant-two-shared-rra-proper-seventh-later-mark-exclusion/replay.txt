@@ -1,0 +1,9 @@
+dirk14-m6-one-one-node-local-constant-two-shared-arr-proper-seventh-projection 6
+dirk14-m6-one-one-node-local-constant-two-shared-rra-weighted-fifth-proper-sixth-exclusion 7
+dirk14-m6-one-one-node-local-constant-two-shared-rra-regular-fourth-zero-fifth-exclusion 9
+dirk14-m6-one-one-node-local-constant-two-shared-rra-zero-fourth-exclusion 6
+Verified 4 direct mathematical endpoint manifests and all entries.
+202751 30 full degree-14 later-mark eliminants f5a5e48d3f4d483cf88c2ef49aeda061139cbe059fe82165dfa39da18f4d2ab2
+420 actual early phases; both genuine quartic reads fail on each
+202987 30 full degree-14 later-mark eliminants cee774bc0afa6e7a9a80cb8a0cf6047a2e4fecbf5845a5b03eca008f38cf4c18
+420 actual early phases; both genuine quartic reads fail on each

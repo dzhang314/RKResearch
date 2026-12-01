@@ -1,0 +1,5 @@
+true Theta_4 sections 3,4; degrees 204/204, original primitive gcd g^36
+original v-coefficient degrees [(5, 3), (6, 3), (7, 3), (7, 3)] six u-resultant degrees [28, 31, 31, 34, 34, 34] ; primitive gcd = g^7
+p 1009 complete modular controls for both original gcds; cubic combination ell 1
+p 1013 complete modular controls for both original gcds; cubic combination ell 1
+stock explicit polynomial Bezout units: 4

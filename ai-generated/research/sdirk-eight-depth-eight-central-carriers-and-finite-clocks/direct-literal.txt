@@ -1,0 +1,1 @@
+literal graded cut/three-by-three Bezoutians give both primitive Theta sections; independent full diagonal grids reproduce six original no-mark coefficient resultants

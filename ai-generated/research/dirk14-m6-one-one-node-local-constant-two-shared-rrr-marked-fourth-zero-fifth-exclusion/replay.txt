@@ -1,0 +1,13 @@
+dirk14-m6-one-one-node-local-constant-cleanless-menu 6
+dirk14-m6-one-one-node-local-constant-raw-boundaries 5
+dirk14-m6-one-one-node-local-constant-two-sided-third 6
+dirk14-m6-one-one-node-local-constant-three-shared-three-three-exclusion 6
+dirk14-m6-one-one-node-local-constant-two-shared-rrr-zero-fourth-exclusion 6
+dirk14-m6-one-one-node-local-constant-two-shared-arr-marked-fourth-zero-fifth-exclusion 8
+dirk14-m6-one-one-node-local-constant-two-shared-arr-regular-fourth-zero-fifth-exclusion 9
+Verified 7 direct mathematical endpoint manifests and all entries.
+exact three-regular quartic coefficients and r^16(r+1)^4 padded determinant factors verified over Q[r]
+202751 30 full degree-58 projections c5688260df5b1068ce7b82d62f68150964431e5b647563bb0c4f8be19e11d66f
+1740 unique true fourth-clock residues: all new-mark and padded (3,4) new-regular sixth tests fail
+202987 30 full degree-58 projections 9e88f596ce8930b80a946d3fe0f52fd62956a8e0b7f903ce15ec7ce960694609
+1740 unique true fourth-clock residues: all new-mark and padded (3,4) new-regular sixth tests fail

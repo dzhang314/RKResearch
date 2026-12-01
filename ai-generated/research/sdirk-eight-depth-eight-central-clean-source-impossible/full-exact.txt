@@ -1,0 +1,6 @@
+exact specialization C(g,U) in Z[U]/(U^2-2U-1) has degree 42 in g, nonzero constant
+place 1031 U= 559 full squarefree gamma factor degrees [42]
+ gamma degree 42 ; unique opposite ratio, middle degree pattern [1, 1] ; both ordinary rows, nine true weight units, four tail-product pivots; strict-square remainder degree 41 constant 846
+place 1009 U= 571 full squarefree gamma factor degrees [1, 41]
+ gamma degree 1 ; unique opposite ratio, middle degree pattern [2] ; both ordinary rows, nine true weight units, four tail-product pivots; strict-square remainder degree 0 constant 934
+ gamma degree 41 ; unique opposite ratio, middle degree pattern [1, 1] ; both ordinary rows, nine true weight units, four tail-product pivots; strict-square remainder degree 40 constant 341

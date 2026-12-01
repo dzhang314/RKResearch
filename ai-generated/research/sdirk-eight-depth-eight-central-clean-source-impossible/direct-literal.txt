@@ -1,0 +1,3 @@
+literal field 1031 42 actual two-root prefix, nine-cardinal quadrature, four-cardinal tail and full strict-square remainder matched
+literal field 1009 1 actual two-root prefix, nine-cardinal quadrature, four-cardinal tail and full strict-square remainder matched
+literal field 1009 41 actual two-root prefix, nine-cardinal quadrature, four-cardinal tail and full strict-square remainder matched

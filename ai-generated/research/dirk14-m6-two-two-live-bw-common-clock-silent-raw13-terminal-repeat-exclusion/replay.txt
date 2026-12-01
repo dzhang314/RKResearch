@@ -1,0 +1,6 @@
+dirk14-m6-two-two-live-bw-common-clock-silent-fourth-exterior-exclusion 6
+dirk14-m6-two-two-live-bw-common-clock-silent-fourth-inverse-contact 6
+Verified 2 direct mathematical endpoint manifests and all entries.
+Universal rational-function identities in Q(r): nonzero primitive, both head intercepts, forced s/alpha, and contradictory T checked.
+Independent signed rational interpolation and nonzero measured terminal-read controls = 84
+Actual raw13 terminal repeat excluded; raw12 repeat and seven distinct sites remain outside.

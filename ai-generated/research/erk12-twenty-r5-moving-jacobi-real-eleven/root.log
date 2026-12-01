@@ -1,0 +1,5 @@
+exact contraction radius 10^-34 in all ten original variables
+fixed point derivative norm upper < 10^-12; center displacement < 10^-55
+ALL raw equations: seven Q(y_i) and three original compatibility minors
+all eight weights > 1/100; true donor minors [0.0881909571663795,0.0881909571663795] [0.00149372027770989,0.00149372027770989] [-2.57232837273545e-05,-2.57232837273545e-05]
+PASS: unique guarded real three-gate mesh, not yet ordinary order twelve

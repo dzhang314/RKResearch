@@ -1,0 +1,10 @@
+exact contraction radius 10^-34 in all ten original variables
+fixed point derivative norm upper < 10^-12; center displacement < 10^-55
+ALL raw equations: seven Q(y_i) and three original compatibility minors
+all eight weights > 1/100; true donor minors [0.0881909571663795,0.0881909571663795] [0.00149372027770989,0.00149372027770989] [-2.57232837273545e-05,-2.57232837273545e-05]
+PASS: unique guarded real three-gate mesh, not yet ordinary order twelve
+literal old and scalar formulas cross-checked: 7 cubic and 20 separate/paired B6 values
+all direct enclosure radii <= 10^-18; equality from the exact root and three guarded row solves
+literal 26→20 strict with no additional physical row identifications
+original size-twelve residual on 5 leaves plus 6-bush: [-2.43623031537886e-06,-2.43623031537886e-06]
+PASS: the true depth-four construction is exact order eleven, not twelve

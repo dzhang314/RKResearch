@@ -1,0 +1,6 @@
+Actual old F9 ranks 2,4; literal midpoint primitive and independent on-mesh compensator guards.
+Actual guarded four-row R bank: true length-two decoder and actual cubic/clock-prefixed rank four.
+Exact rational quartic-field gcd is (w-v)^2, a guarded collision.
+Characteristic-zero guarded factorization: v-resultant degree 515; remaining irreducible factors 4 and 60.
+Good place 19: v=16, w=7, u=4; degree-preserving linear gcd, no remaining cubic contact.
+Good place 23: v=20, w=16, u=17; degree-preserving linear gcd, no remaining cubic contact.

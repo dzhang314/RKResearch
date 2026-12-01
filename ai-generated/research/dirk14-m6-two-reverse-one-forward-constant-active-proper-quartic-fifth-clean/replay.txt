@@ -1,0 +1,12 @@
+dirk14-m6-two-reverse-one-forward-constant-active-proper-quartic-fourth-clean 6
+dirk14-m6-two-reverse-one-forward-constant-active-proper-multiclean-quartic-maximal 6
+dirk14-m6-two-reverse-one-forward-constant-first-three-finite 6
+Verified 3 direct mathematical endpoint manifests and all entries.
+integer exact first-three G_i divisions: residual degrees 7,7,8
+202751 all 90 earlier-theta charts: guarded units, four minors, Euclidean gcd and expanded ideal rank agree
+202987 all 90 earlier-theta charts: guarded units, four minors, Euclidean gcd and expanded ideal rank agree
+integer exact original Res_u(F1,F2) guard degree 40; residual degree 16
+1237 all 30 fourth-theta charts: full original degree and residual 16; padded interpolation match, gcd one
+1361 all 30 fourth-theta charts: full original degree and residual 16; padded interpolation match, gcd one
+202751 all 30 fourth-theta charts: full original degree and residual 16; padded interpolation match, gcd one
+202987 all 30 fourth-theta charts: full original degree and residual 16; padded interpolation match, gcd one

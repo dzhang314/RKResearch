@@ -1,0 +1,7 @@
+dirk14-m6-two-two-zero-pool-seven-labels-unmatched 5
+dirk14-m6-two-two-unsaturated-zero-pool-exceptional-guarded-exclusion 6
+dirk14-m6-two-two-early-repeat-primitive-guards 7
+dirk14-m6-two-two-unsaturated-zero-pool-exceptional-proper-second-pole-exclusion 5
+dirk14-m6-two-two-unsaturated-zero-pool-exceptional-missing-origin-exclusion 5
+dirk14-m6-two-two-unsaturated-zero-pool-fixed-support-exclusion 5
+Verified 6 direct mathematical endpoint manifests and all entries.

@@ -1,0 +1,6 @@
+dirk14-width-nineteen-full-eleven-dispatch 8
+dirk14-m6-original-low-core-exits 8
+dirk14-m6-one-forward-local-reverse-unsaturated-affine-exits 5
+dirk14-m6-one-forward-local-reverse-saturated-nonzero-pool-exclusion 5
+Verified 4 direct mathematical endpoint manifests and all entries.
+exact P6 Gram and literal endpoint: b_s=1/56, Schur=1/448; paid q degrees 0..9; pure ranks 4+5 > 8

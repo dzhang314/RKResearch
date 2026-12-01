@@ -1,0 +1,6 @@
+Actual quotient multiplication determinant degree: 3.
+All six coefficient minors: common degree 3, only live denominator factors.
+All four augmented support minors: common degree 10, only t=0 remains guarded.
+The exact surviving support solution has zero pooled densities.
+Undivided last-arm guard is coprime to Q5: all five possible last arms fail.
+No local-D1 order twelve anywhere on this guarded exact affine pencil.

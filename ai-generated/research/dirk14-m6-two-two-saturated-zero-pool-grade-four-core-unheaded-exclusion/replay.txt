@@ -1,0 +1,11 @@
+dirk14-m6-two-two-zero-pool-seven-labels-unmatched 5
+dirk14-m6-one-reverse-two-forward-zero-pool-invariant-fourth-exclusion 6
+Verified 2 direct mathematical endpoint manifests and all entries.
+1237: all six L5-L7 nonzero fixed proper values; product 230
+1361: all six L5-L7 nonzero fixed proper values; product 1320
+202751: all six L5-L7 nonzero fixed proper values; product 155055
+202987: all six L5-L7 nonzero fixed proper values; product 123420
+1237: 20 third collinearity determinants, 60/60 simple/repeat integrals; products [1081, 117, 330]
+1361: 20 third collinearity determinants, 60/60 simple/repeat integrals; products [663, 1333, 477]
+202751: 20 third collinearity determinants, 60/60 simple/repeat integrals; products [151411, 166167, 73438]
+202987: 20 third collinearity determinants, 60/60 simple/repeat integrals; products [15831, 167497, 78163]

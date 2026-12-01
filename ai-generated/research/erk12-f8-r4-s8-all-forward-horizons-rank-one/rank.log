@@ -1,0 +1,3 @@
+original origin-second and origin-third paired integral determinants checked
+original fourth minor on Y,Y^2,Y^3: T**4*(T - 1)**3*(T + 1)**2*(T**2 - T + 1)/(4*(T**2 - 4*T + 1)**4)
+strict real factor (T-1/2)^2+3/4; no real zero-fourth compatibility

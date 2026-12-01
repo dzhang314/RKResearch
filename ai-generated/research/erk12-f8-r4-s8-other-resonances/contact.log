@@ -1,0 +1,3 @@
+exact degree-five orthogonality and nonzero resonance contact
+C(d) = (4620*d**4 - 9240*d**3 + 6111*d**2 - 1491*d + 100)/27720
+gcd(C,G_5)=1; midpoint contact 2/3465

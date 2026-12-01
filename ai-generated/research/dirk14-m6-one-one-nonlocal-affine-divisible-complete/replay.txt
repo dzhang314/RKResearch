@@ -1,0 +1,8 @@
+dirk14-m6-one-one-nonlocal-affine-live-profile 6
+dirk14-m6-original-low-core-exits 8
+dirk14-m6-one-one-node-local-constant-gram-clean-exits 6
+Verified 3 direct mathematical endpoint manifests and all entries.
+1237 120 actual (a,theta,nu), j3,j4,j5-theta,j5-nu,j5-late,j6,j7 [966, 358, 366, 1056, 673, 796, 812] gate stream sha256 c82ecbfedcc0fa51ce92012443c61c63fc4a94d3b58184fc3b2a4096c9f25ec7
+1361 120 actual (a,theta,nu), j3,j4,j5-theta,j5-nu,j5-late,j6,j7 [849, 669, 597, 1047, 905, 793, 1092] gate stream sha256 921d7bb8be5e8e7a29471b707b1c1fe1e321654289c6388f0c5bb3fcf650d8fe
+202751 120 actual (a,theta,nu), j3,j4,j5-theta,j5-nu,j5-late,j6,j7 [109685, 19530, 98860, 73341, 194014, 65627, 9622] gate stream sha256 1454e9d5b877c54569490a115bf995ffdf7b2a43eb9315a6d776122b2527ce3a
+202987 120 actual (a,theta,nu), j3,j4,j5-theta,j5-nu,j5-late,j6,j7 [136365, 137467, 26701, 118934, 7097, 32704, 149637] gate stream sha256 08c4f887de668f70e017e9307ea5bef606ad29070ca570966f20fc05b2f62905

@@ -1,0 +1,20 @@
+original marked fifth head True True (9, 2, 2, 0) (4, 2, 2, 0)
+original marked fifth diagonal and retained degree True 26 17
+marked fifth/literal fourth STAR census 20353 16370 [(('head', 1, 2, 2, 1), 17), (('rear', False, 0), 85), (('rear', True, 0), 34)]
+marked fifth/literal fourth STAR census 20353 15085 [(('head', 1, 2, 2, 1), 17), (('rear', False, 0), 85), (('rear', True, 0), 34)]
+marked fifth/literal fourth STAR census 20353 9260 [(('head', 1, 2, 2, 1), 17), (('rear', False, 0), 85), (('rear', True, 0), 34)]
+original marked fifth head False True (9, 5, 0, 0) (4, 6, 0, 0)
+original marked fifth diagonal and retained degree False 74 74
+marked fifth/literal fourth STAR census 20353 None [(('head', 1, 5, 6, 1), 74), (('rear', False, 0), 370), (('rear', True, 0), 148)]
+marked fifth/literal fourth STAR census 28921 21893 [(('head', 1, 2, 2, 1), 17), (('rear', False, 0), 85), (('rear', True, 0), 34)]
+marked fifth/literal fourth STAR census 28921 18128 [(('head', 1, 2, 2, 1), 17), (('rear', False, 0), 85), (('rear', True, 0), 34)]
+marked fifth/literal fourth STAR census 28921 17830 [(('head', 1, 2, 2, 1), 17), (('rear', False, 0), 85), (('rear', True, 0), 34)]
+marked fifth/literal fourth STAR census 28921 None [(('head', 1, 5, 6, 1), 74), (('rear', False, 0), 370), (('rear', True, 0), 148)]
+verified true marked fifth star-front norm receipt affineAt20353 f21568e461dac414ec8506540bc73a9bc49c248bdb0151e65eb7b43969f137ba
+verified true marked fifth star-front norm receipt affineAt28921 6feb1206715e941d6ab625bec4b7fa8649806455e680aa85227978a89ea5db6a
+verified true marked fifth star-front norm receipt cubicY15085At20353 2f001fea19ae8fc5e3a481216e15def3d01c76f700e5d2cb3dfcf807d7c608e6
+verified true marked fifth star-front norm receipt cubicY16370At20353 46a57ea842c22f5ad410842f283f0b7de6c5e74ad21441fa4bbd7639fdc59288
+verified true marked fifth star-front norm receipt cubicY17830At28921 7f491603d2e9f55d62ed4740be8845485d7a800fe8344eeee5fe87832f0fd69e
+verified true marked fifth star-front norm receipt cubicY18128At28921 cd165bd9635e7335812fde05752a15c8a84ad3e229a24fb9c54a4aa3bd629697
+verified true marked fifth star-front norm receipt cubicY21893At28921 be1575cc2f3867a1251bfc9409f242226de2f94607945b77c15ca6e43fd0c5e2
+verified true marked fifth star-front norm receipt cubicY9260At20353 f293aefabec7abe6aa127c451e41d9da394403b09bee3f899f54414b4b37920e

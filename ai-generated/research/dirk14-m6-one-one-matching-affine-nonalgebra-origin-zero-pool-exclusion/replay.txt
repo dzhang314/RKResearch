@@ -1,0 +1,6 @@
+dirk14-m6-one-one-matching-affine-nonalgebra-origin-profile 6
+dirk14-m6-one-one-matching-affine-nonalgebra-offmask-no-clean-complete 6
+dirk14-m6-one-one-matching-affine-nonalgebra-mask-complete 6
+Verified 3 direct mathematical endpoint manifests and all entries.
+exact origin Hermite double-zero, `U=x` and quadratic pivot fixtures 16
+same first-support counts and fixed two-cut conditions as inherited proof

@@ -1,0 +1,9 @@
+dirk14-m6-one-one-matching-affine-nonalgebra-origin-profile 6
+dirk14-m6-one-one-matching-affine-nonalgebra-offmask-no-clean-complete 6
+dirk14-m6-one-one-matching-affine-two-three-shared-off-endpoint-exclusion 6
+dirk14-m6-one-one-matching-affine-one-shared-polar-sixth-reduction 6
+dirk14-m6-one-one-matching-affine-one-shared-polar-fixed-moment-exclusion 6
+dirk14-m6-one-one-matching-affine-two-three-shared-polar-exclusion 6
+Verified 6 direct mathematical endpoint manifests and all entries.
+true nonzero origin-pool projection and far pure fixtures 16
+overlapping extreme interval/degree cases 63 (including all common-root counts 1,2,3)

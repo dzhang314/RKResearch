@@ -1,0 +1,9 @@
+dirk14-m6-one-one-matching-affine-nonalgebra-offmask-proper-profile 6
+dirk14-m6-one-one-matching-affine-nonalgebra-raw-boundaries 5
+dirk14-m6-one-one-matching-affine-literal-class-ingress 5
+dirk14-m6-one-one-node-local-constant-gram-clean-exits 6
+dirk14-m6-one-one-matching-affine-cleanless-shared-structure 6
+dirk14-m6-one-one-matching-affine-nonalgebra-mask-profile 6
+Verified 6 direct mathematical endpoint manifests and all entries.
+literal origin numerator cases 50
+exact raw signed gram and origin formal q/qw guard fixtures 4

@@ -1,0 +1,5 @@
+Exact actual ninth mark-difference quadratic after elimination of the independent repeated tap.
+Exact rational Cramer pencils and three prescribed cardinal moment sums 70,35,21.
+Two-variable rational Banach box: all derivative pivots live, preconditioner invertible, strict inclusion.
+Exact signed scalar rule: degree 13, all twelve sites distinct, both repeated weights individually live.
+Actual ninth row: same real scale and first filler root, independent repeated tap strictly live, both marks and all six scalars.

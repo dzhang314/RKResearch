@@ -1,0 +1,8 @@
+Exact 1-helper S restores, live 3x3 pivot; P13 scalar rule with both genuinely live repeated proper pairs.
+Actual D0=D1=0, proper-pair D2, all seven original Z7 moment groups; one size-eight pair flat, the other nonflat.
+Exact tail contacts at the last singleton and penultimate proper row; independent rank-two cofactor fit and nonzero marked output pivot.
+Literal pointwise D0=D1=0, unchanged vertical D2, exact H=N^T D2 and actual D3 tie; H kills BP5, helper, and true unary Z8 sources.
+Exact H cofactor coefficients (R0,R1) = [[54326161532795545418549957583528092153128/38614243552777881242763350509206158852699341875,1310893954465733754745465215430702072/1601254138618199512451310408841225745498625,0,0], [-3579665771894952660339196619733766176472/74343942150130691649525126124771195326721875,-2178526732780681304891820865142241910216/40031353465454987811282760221030643637465625,0,0]]
+20 literal stages, seven original adjoint lifts, all 7813 ordinary rooted conditions through twelve, and all 336 retained high clock pads.
+Strict first order-13 failure: four leaves plus size-eight bush; total failures = 4649
+Exact order-13 defect in [1,g,sqrt(15),g*sqrt(15)] = [-513269/748197777600,0,0,0]

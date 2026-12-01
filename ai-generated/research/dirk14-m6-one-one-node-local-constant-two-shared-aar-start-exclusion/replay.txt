@@ -1,0 +1,13 @@
+dirk14-m6-one-one-node-local-constant-cleanless-menu 6
+dirk14-m6-one-one-node-local-constant-raw-boundaries 5
+dirk14-m6-one-one-node-local-constant-two-sided-third 6
+dirk14-m6-one-one-node-local-constant-two-shared-aar-weighted-fourth 6
+dirk14-m6-one-one-node-local-constant-two-shared-aar-proper-repeat-fifth-exclusion 5
+dirk14-m6-one-one-node-local-constant-two-shared-aar-zero-fifth-exclusion 6
+dirk14-m6-one-one-node-local-constant-two-shared-aar-weighted-fifth-proper-sixth-exclusion 6
+dirk14-m6-one-one-node-local-constant-two-shared-aar-zero-sixth-exclusion 6
+dirk14-m6-one-one-node-local-constant-two-shared-aar-weighted-sixth-proper-seventh-exclusion 6
+dirk14-m6-one-one-node-local-constant-two-shared-aar-zero-seventh-exclusion 6
+dirk14-m6-one-one-node-local-constant-two-shared-aar-seven-weighted-exclusion 6
+dirk14-m6-one-one-node-local-constant-two-shared-aar-seven-weighted-rank-one 5
+Verified 12 direct mathematical endpoint manifests and all entries.

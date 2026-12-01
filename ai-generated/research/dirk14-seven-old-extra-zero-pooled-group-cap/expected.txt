@@ -1,0 +1,2 @@
+All ghost placements: triple 84, pair plus live repeat 756 (660/21/15/60), pair plus singletons 36 (28/8).
+Exact common normalized ghost ratio, two-end support consequence, and both nonzero cross factors checked.

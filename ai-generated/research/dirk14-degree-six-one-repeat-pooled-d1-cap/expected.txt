@@ -1,0 +1,11 @@
+Exact nine-site pooled degree budgets, including the true degree-thirteen equal-height input test.
+Strict 768-bit 2D contraction: both true old-only mod-Q remainder equations on a common real root.
+Ten-old scalar and Gram pivots, old-site gaps, live quadratic eliminant, and both mod-Q units are uniformly guarded.
+isolated real ninth clock, literal causal ten-row degree-six feature inverse
+five true evaluation copies on every old vector
+three literal integration copies; the other two are exact leading-coordinate defects
+leading-coordinate defects at 1 and 2: 1/2688 653/924
+85 actual rooted stage profiles: dim F6=3, dim F7=5, dim Z7=2
+the grade-seven residual is exactly the five-copy monic hull times P1
+Reused the exact ninth compatibility; the moving tenth physical integration copy has a live literal feature pivot.
+Both actual old-kernel polynomials are coprime: live Euclidean remainder degrees 4,3,2,1,0 on the exact real box.

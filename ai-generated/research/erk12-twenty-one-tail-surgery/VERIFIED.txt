@@ -1,0 +1,5 @@
+Both split rank minors: [(97, 42), (62, 12)] ; last three clocks distinct and all weights nonzero.
+All first-19-preserving two-to-one replacements excluded.
+Only candidate terminal clock in (499/1000,501/1000) fails: actual unary minor in (-137/1000,-136/1000).
+Only candidate terminal clock in (999/1000,1001/1000) fails: actual unary minor in (136/1000,137/1000).
+All first-18-preserving three-to-two replacements excluded.

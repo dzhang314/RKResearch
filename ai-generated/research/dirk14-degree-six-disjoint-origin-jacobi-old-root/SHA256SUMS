@@ -1,0 +1,10 @@
+b5ff3a577b0d2f27c33fd81b6797c696c1bf02a2b39df655f1a5a89b4e8c758a  README.md
+945c949f0fbd6be4df61dfef1d9fdc8e37d19dc686fdc2502a673fd651f03117  replay.py
+0eacbd5725304c02049798a0e7f908a15fa2d8b2c4d2941b28f221b33b1d3d80  expected.txt
+e639d70801d819f05fbd1bb4c257f134abdd43a9c22472e5b1c128a14a670218  ../dirk14-moving-old-jacobi-ten/README.md
+4c61042b0ce754f9ebb648b7474e739f6fa1a3bd33aafaf79f9e6f4d208692a4  ../dirk14-moving-old-jacobi-ten/old8.json
+cd5bcbd489737b32a81b5f04e4606bf22f455a92f7938c8af5659df76ed469e1  ../dirk14-moving-old-jacobi-ten/poly.py
+890185efb13838893900a51fad060504cd74eafc325941b93b7bc0bf3d4a40f5  ../dirk14-moving-old-jacobi-ten/generic.py
+b06a36db66c3d2c4488051b602f76bbee36dee6176a5e357745ddec5e58d46cd  ../dirk14-moving-old-jacobi-ten/compat.py
+4f95676ad129ef4d27b483894d2a46e9235b2e1f173c1e48c9a1cb3c105668d6  ../dirk14-degree-six-reversible-quadratic-old-root/gate.py
+6a85a91a6d376bb0cf35d0a39d6f721d6e743ce446f472f7aa614f10debfd05c  ../dirk14-degree-six-live-d1-disjoint-complete-cap/README.md

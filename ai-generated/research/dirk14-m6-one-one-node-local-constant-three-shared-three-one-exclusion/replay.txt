@@ -1,0 +1,12 @@
+dirk14-m6-one-one-node-local-constant-cleanless-menu 6
+dirk14-m6-one-one-node-local-constant-raw-boundaries 5
+dirk14-m6-one-one-node-local-constant-two-sided-third 6
+dirk14-m6-one-one-node-local-constant-three-shared-five-exclusion 6
+dirk14-m6-one-one-node-local-constant-three-shared-three-three-exclusion 6
+dirk14-m6-one-one-node-local-constant-three-shared-four-one-exclusion 6
+dirk14-m6-one-one-node-local-constant-three-shared-three-two-exclusion 6
+Verified 7 direct mathematical endpoint manifests and all entries.
+202751 RAR: 3600 paired; 7200 shared / 14400 distinct; 43200 pure guards; 194400 weighted pairs; clock drops 0 0 no single gate drops; max extension 60
+202751 RAA: 2400 paired; 9600 shared / 4800 distinct; 28800 pure guards; 86400 weighted pairs; clock drops 0 0 19200 constant mate drops paired with full leading; max extension 20
+202987 RAR: 3600 paired; 7200 shared / 14400 distinct; 43200 pure guards; 194400 weighted pairs; clock drops 0 0 no single gate drops; max extension 80
+202987 RAA: 2400 paired; 9600 shared / 4800 distinct; 28800 pure guards; 86400 weighted pairs; clock drops 0 0 19200 constant mate drops paired with full leading; max extension 20

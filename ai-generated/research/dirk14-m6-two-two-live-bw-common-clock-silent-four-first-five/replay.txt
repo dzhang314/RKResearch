@@ -1,0 +1,6 @@
+dirk14-m6-two-two-live-bw-invariant-common-reverse-clock-d-support 6
+dirk14-m6-invariant-fourth-two-nonzero-core-clocks 6
+dirk14-m6-two-two-live-bw-no-extra-common-roots 6
+Verified 3 direct mathematical endpoint manifests and all entries.
+Exact signed opening controls and covered resonant placements 228 42
+Distinct second-head and original row6 return identities 684

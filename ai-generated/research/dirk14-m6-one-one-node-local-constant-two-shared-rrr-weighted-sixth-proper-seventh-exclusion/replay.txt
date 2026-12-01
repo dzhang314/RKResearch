@@ -1,0 +1,19 @@
+dirk14-m6-one-one-node-local-constant-cleanless-menu 6
+dirk14-m6-one-one-node-local-constant-raw-boundaries 5
+dirk14-m6-one-one-node-local-constant-two-sided-third 6
+dirk14-m6-one-one-node-local-constant-two-shared-rra-start-exclusion 5
+dirk14-m6-one-one-node-local-constant-shared-formal-cardinal-regular-budget 5
+dirk14-m6-one-one-node-local-constant-two-shared-rrr-marked-fourth-zero-fifth-exclusion 8
+dirk14-m6-one-one-node-local-constant-two-shared-arr-proper-seventh-projection 6
+dirk14-m6-one-one-node-local-constant-two-shared-aar-weighted-sixth-proper-seventh-exclusion 6
+Verified 8 direct mathematical endpoint manifests and all entries.
+exact guard divisions and norm weighted-degree bound 40
+r=-1: each of four scale roots pays valuation 3/2
+r=1: two collision roots each pay valuation 3
+r=2,1/2 and allowed zero-scale parameter: exact simple scale-zero factor
+202751 30 full degree-40 norms, 30 guarded degree-24 quotients b2064586a8f63dcb326df4f9bbe0da1caa3cc8999bb6764472fabf912a44f0f6
+202751 60 genuine nonzero-scale complements (3,3) reject
+202751 720 chronological H7/Fubini phases; all 1440 actual quartic reads reject
+202987 30 full degree-40 norms, 30 guarded degree-24 quotients 072ee684d7ce0e9079ee99ddfb250ec1d58e9d025917d31f0a06bcda0b3a4b79
+202987 60 genuine nonzero-scale complements (3,3) reject
+202987 720 chronological H7/Fubini phases; all 1440 actual quartic reads reject

@@ -1,0 +1,2 @@
+100 independent literal covariance, full signed Legendre fit and support-collision probes
+both entire original quadratic norms, coefficient-for-coefficient, via separate 3-by-3 cubic Bezoutians; primitive gcd = g^4

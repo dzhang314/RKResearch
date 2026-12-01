@@ -1,0 +1,2 @@
+original covariance, Legendre and collision rows (g,v,x): (9,3,3),(11,3,3),(7,3,1)
+two quadratic norms on x=2a/3 have degrees 88,92 and exact Q[g] gcd g^4

@@ -1,0 +1,3 @@
+'EndpointMomentReceipt.newOriginDefects' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EndpointMomentReceipt.newTerminalDefects' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EndpointMomentReceipt.properPrimitiveIntegrals' depends on axioms: [propext, Classical.choice, Quot.sound]

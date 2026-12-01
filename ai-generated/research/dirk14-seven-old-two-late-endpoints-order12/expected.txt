@@ -1,0 +1,6 @@
+Exact old decoder: through-five purity, three size-six restores, and actual Z7 coefficient rank 7 from 85 inputs.
+Exact simultaneous two-gate root: displacement < radius/2 and derivative norm < 1/4.
+Three isolated proper cubic fillers, all scalar weights/separations and nonzero actual s leverage certified.
+Literal endpoint raw rows: actual D0=D1=0, local D2 at X=1, H=N^T D2, D3 tie and both unpadded Z7 actions.
+Original 20 physical rows, seven defect lifts, all 7813 rooted inputs through twelve and 336 retained higher reads.
+Strict order13 failure: 5668/10^9 < b(c^4 A(c^7)) - 1/104 < 5669/10^9; separated failures 6248

@@ -1,0 +1,2 @@
+Exact four-site origin support and two live marked height taps checked.
+Exact late-column quartic factor; rational Sturm variations at -infinity/+infinity are both two.

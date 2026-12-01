@@ -1,0 +1,11 @@
+ERKCleanReceiverRawPrefixFloor
+'RKResearch.Certified.Graded.clean_first_living_nonzero_order_on_original_raw_prefix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.clean_first_living_nonzero_raw_prefix_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.914s
+user	0m1.270s
+sys	0m0.474s

@@ -1,0 +1,14 @@
+exact root-window and positive-mass bounds paid; mu: 1/2561328
+signs on rational bracket ends: [-9.48011335108917e-16,-9.48011335108917e-16] [2.25601037156438e-15,2.25601037156438e-15]
+uniform implicit derivative enclosure: [3.20397083615867e-05,3.20407257718773e-05]
+physical first-two determinant and old pivots: [-0.00612256097836359,-0.00612256097546284] [7.77316282773284,7.77316283229039] [5.7929535311832,5.79295353688307]
+live paired k and final-r denominator: [-0.000428237349741209,-0.000428237319797825] [2.52736085030956e-06,2.52736089197461e-06]
+PASS: unique real first-two anchor, all actual quartic scalar rows attach
+starting exact three-variable old S-plane solver
+literal true node field and every old word checked
+literal decoder determinant -a**3*b*r*(-a + r)*(a - 1)*(a - b)*(-b + r)*(b - 1)*(2*b - 1)*(r - 1)/(4*(2*a - 1)*(6*a*b - 4*a - 4*b + 3)*(2*a*b*r - a*b - a*r - b*r + r))
+all actual old specialization denominators checked
+exact strict 27→20 candidate relay; physical intended aliases [(14, 7), (15, 13), (16, 9), (17, 9), (18, 12), (19, 8), (20, 7)]
+equal/overlapping clocks distinguished by original physical coefficients: [(4, 3), (21, 13), (22, 9), (23, 9), (23, 22), (24, 12), (25, 8), (26, 7)]
+minimum certified chosen coefficient gap > 1/100000
+PASS: no accidental fusion; old mixed clock = first receiver is not same stage

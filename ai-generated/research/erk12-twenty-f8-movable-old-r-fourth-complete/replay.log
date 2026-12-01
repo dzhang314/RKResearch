@@ -1,0 +1,12 @@
+symmetric q-spike norm: bidegree (252,252), total degree 264, 34855 terms
+exact live q-spike factor (168,168) in physical clocks; removed only N(1), M(p)M(s), quartic discriminant
+real contact: exact cubic and sextic, only the (36,48) factor remains
+C2 primitive and irreducible; nonidentity at (prime,p,s)=(17,8,3), norm 15
+pure simultaneous determinant boundary excluded: final primitive residue 5
+PASS: actual nonzero fourth-site spike, genuine contact and exact symmetric projection
+exact factor product: s^432·(132G)^1080·Q5^108·J7560
+independent finite-prime degree profiles prove both eligible factors irreducible
+Q5: exact p=s saturation powers 12 and 9; no common p at (13,s=12)
+J7560: prime 19, s=16 and p=3, four roots [4,7,13,17]
+one original late (q,x,r,l)=(17,7,3,13); original early F residues 14 and 10
+PASS: no real actual order 12 in the distinct movable fourth truthful-site chart

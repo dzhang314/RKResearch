@@ -1,0 +1,6 @@
+Two-variable rational Banach box: all derivative pivots live, preconditioner invertible, strict inclusion.
+All six true suffix orders have their exact eight-read pivots; a masked D6 test blocks every fixed-data order-14 completion.
+Masked D6 signs in lexicographic chronology: [(-1, -1), (-1, -1), (1, 1), (1, 1), (-1, -1), (-1, -1)]
+Twenty actual forward DIRK rows, 15 live physical weights, exact scalar rule and genuine restore.
+All 20,299 original rooted conditions through size 13 independently finite-enclosed.
+Strict order-14 mixed bush defect: 1.8e-6 < 98 b·[c^6 A(c^6)]−1 < 2.0e-6.

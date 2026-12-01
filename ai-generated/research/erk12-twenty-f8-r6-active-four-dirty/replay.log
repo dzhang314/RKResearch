@@ -1,0 +1,5 @@
+Factored the actual old third-dirty Ld residual into one rational equation on w,z.
+Both affine degeneracies audited: Delta cannot vanish; a+b=0 has the unique guarded pair.
+Literal endpoint last: m_lit,1=0 and exact true early Ld forces w=z.
+Literal endpoint second-last: the actual mL moments force nu=30 I_l S.
+One nonliteral zero: second dirty uses exact mesh numerator gcd=1 (degrees 15/22); third dirty contradicts w=z.

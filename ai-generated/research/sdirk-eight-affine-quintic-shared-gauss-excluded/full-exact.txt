@@ -1,0 +1,129 @@
+true marked Gauss x,c,d cubic rear profiles (3, 3, 0) (3, 3, 2) (3, 3, 3) (3, 14, 0) g removed 1
+true shared Gaussian quintic finite sections 30119 4375 23444 True True [(('6/7 common', 0, 2), 6), (('fifth pass', False), 6), (('fourth pass', False), 3)]
+true shared Gaussian quintic finite sections 30119 4375 23444 True False [(('6/7 common', 0, 2), 28), (('fifth pass', False), 28), (('fourth pass', False), 14)]
+true shared Gaussian quintic finite sections 30119 4375 23444 False True [(('6/7 common', 0, 2), 6), (('fifth pass', False), 6), (('fourth pass', False), 3)]
+true shared Gaussian quintic finite sections 30119 4375 23444 False False [(('6/7 common', 0, 2), 28), (('fifth pass', False), 28), (('fourth pass', False), 14)]
+true shared Gaussian quintic finite sections 30119 4375 22600 True True [(('6/7 common', 0, 2), 6), (('fifth pass', False), 6), (('fourth pass', False), 3)]
+true shared Gaussian quintic finite sections 30119 4375 22600 True False [(('6/7 common', 0, 2), 28), (('fifth pass', False), 28), (('fourth pass', False), 14)]
+true shared Gaussian quintic finite sections 30119 4375 22600 False True [(('6/7 common', 0, 2), 6), (('fifth pass', False), 6), (('fourth pass', False), 3)]
+true shared Gaussian quintic finite sections 30119 4375 22600 False False [(('6/7 common', 0, 2), 28), (('fifth pass', False), 28), (('fourth pass', False), 14)]
+true shared Gaussian quintic finite sections 30119 4375 7520 True True [(('6/7 common', 0, 2), 6), (('fifth pass', False), 6), (('fourth pass', False), 3)]
+true shared Gaussian quintic finite sections 30119 4375 7520 True False [(('6/7 common', 0, 2), 28), (('fifth pass', False), 28), (('fourth pass', False), 14)]
+true shared Gaussian quintic finite sections 30119 4375 7520 False True [(('6/7 common', 0, 2), 6), (('fifth pass', False), 6), (('fourth pass', False), 3)]
+true shared Gaussian quintic finite sections 30119 4375 7520 False False [(('6/7 common', 0, 2), 28), (('fifth pass', False), 28), (('fourth pass', False), 14)]
+true shared Gaussian quintic finite sections 30119 4375 6676 True True [(('6/7 common', 0, 2), 6), (('fifth pass', False), 6), (('fourth pass', False), 3)]
+true shared Gaussian quintic finite sections 30119 4375 6676 True False [(('6/7 common', 0, 2), 28), (('fifth pass', False), 28), (('fourth pass', False), 14)]
+true shared Gaussian quintic finite sections 30119 4375 6676 False True [(('6/7 common', 0, 2), 6), (('fifth pass', False), 6), (('fourth pass', False), 3)]
+true shared Gaussian quintic finite sections 30119 4375 6676 False False [(('6/7 common', 0, 2), 28), (('fifth pass', False), 28), (('fourth pass', False), 14)]
+true shared Gaussian quintic finite sections 30119 25744 23444 True True [(('6/7 common', 0, 2), 6), (('fifth pass', False), 6), (('fourth pass', False), 3)]
+true shared Gaussian quintic finite sections 30119 25744 23444 True False [(('6/7 common', 0, 2), 28), (('fifth pass', False), 28), (('fourth pass', False), 14)]
+true shared Gaussian quintic finite sections 30119 25744 23444 False True [(('6/7 common', 0, 2), 6), (('fifth pass', False), 6), (('fourth pass', False), 3)]
+true shared Gaussian quintic finite sections 30119 25744 23444 False False [(('6/7 common', 0, 2), 28), (('fifth pass', False), 28), (('fourth pass', False), 14)]
+true shared Gaussian quintic finite sections 30119 25744 22600 True True [(('6/7 common', 0, 2), 6), (('fifth pass', False), 6), (('fourth pass', False), 3)]
+true shared Gaussian quintic finite sections 30119 25744 22600 True False [(('6/7 common', 0, 2), 28), (('fifth pass', False), 28), (('fourth pass', False), 14)]
+true shared Gaussian quintic finite sections 30119 25744 22600 False True [(('6/7 common', 0, 2), 6), (('fifth pass', False), 6), (('fourth pass', False), 3)]
+true shared Gaussian quintic finite sections 30119 25744 22600 False False [(('6/7 common', 0, 2), 28), (('fifth pass', False), 28), (('fourth pass', False), 14)]
+true shared Gaussian quintic finite sections 30119 25744 7520 True True [(('6/7 common', 0, 2), 6), (('fifth pass', False), 6), (('fourth pass', False), 3)]
+true shared Gaussian quintic finite sections 30119 25744 7520 True False [(('6/7 common', 0, 2), 28), (('fifth pass', False), 28), (('fourth pass', False), 14)]
+true shared Gaussian quintic finite sections 30119 25744 7520 False True [(('6/7 common', 0, 2), 6), (('fifth pass', False), 6), (('fourth pass', False), 3)]
+true shared Gaussian quintic finite sections 30119 25744 7520 False False [(('6/7 common', 0, 2), 28), (('fifth pass', False), 28), (('fourth pass', False), 14)]
+true shared Gaussian quintic finite sections 30119 25744 6676 True True [(('6/7 common', 0, 2), 6), (('fifth pass', False), 6), (('fourth pass', False), 3)]
+true shared Gaussian quintic finite sections 30119 25744 6676 True False [(('6/7 common', 0, 2), 28), (('fifth pass', False), 28), (('fourth pass', False), 14)]
+true shared Gaussian quintic finite sections 30119 25744 6676 False True [(('6/7 common', 0, 2), 6), (('fifth pass', False), 6), (('fourth pass', False), 3)]
+true shared Gaussian quintic finite sections 30119 25744 6676 False False [(('6/7 common', 0, 2), 28), (('fifth pass', False), 28), (('fourth pass', False), 14)]
+true shared Gaussian quintic finite sections 30137 8208 27629 True True [(('6/7 common', 0, 2), 6), (('fifth pass', False), 6), (('fourth pass', False), 3)]
+true shared Gaussian quintic finite sections 30137 8208 27629 True False [(('6/7 common', 0, 2), 28), (('fifth pass', False), 28), (('fourth pass', False), 14)]
+true shared Gaussian quintic finite sections 30137 8208 27629 False True [(('6/7 common', 0, 2), 6), (('fifth pass', False), 6), (('fourth pass', False), 3)]
+true shared Gaussian quintic finite sections 30137 8208 27629 False False [(('6/7 common', 0, 2), 28), (('fifth pass', False), 28), (('fourth pass', False), 14)]
+true shared Gaussian quintic finite sections 30137 8208 22050 True True [(('6/7 common', 0, 2), 6), (('fifth pass', False), 6), (('fourth pass', False), 3)]
+true shared Gaussian quintic finite sections 30137 8208 22050 True False [(('6/7 common', 0, 2), 28), (('fifth pass', False), 28), (('fourth pass', False), 14)]
+true shared Gaussian quintic finite sections 30137 8208 22050 False True [(('6/7 common', 0, 2), 6), (('fifth pass', False), 6), (('fourth pass', False), 3)]
+true shared Gaussian quintic finite sections 30137 8208 22050 False False [(('6/7 common', 0, 2), 28), (('fifth pass', False), 28), (('fourth pass', False), 14)]
+true shared Gaussian quintic finite sections 30137 8208 8088 True True [(('6/7 common', 0, 2), 6), (('fifth pass', False), 6), (('fourth pass', False), 3)]
+true shared Gaussian quintic finite sections 30137 8208 8088 True False [(('6/7 common', 0, 2), 28), (('fifth pass', False), 28), (('fourth pass', False), 14)]
+true shared Gaussian quintic finite sections 30137 8208 8088 False True [(('6/7 common', 0, 2), 6), (('fifth pass', False), 6), (('fourth pass', False), 3)]
+true shared Gaussian quintic finite sections 30137 8208 8088 False False [(('6/7 common', 0, 2), 28), (('fifth pass', False), 28), (('fourth pass', False), 14)]
+true shared Gaussian quintic finite sections 30137 8208 2509 True True [(('6/7 common', 0, 2), 6), (('fifth pass', False), 6), (('fourth pass', False), 3)]
+true shared Gaussian quintic finite sections 30137 8208 2509 True False [(('6/7 common', 0, 2), 28), (('fifth pass', False), 28), (('fourth pass', False), 14)]
+true shared Gaussian quintic finite sections 30137 8208 2509 False True [(('6/7 common', 0, 2), 6), (('fifth pass', False), 6), (('fourth pass', False), 3)]
+true shared Gaussian quintic finite sections 30137 8208 2509 False False [(('6/7 common', 0, 2), 28), (('fifth pass', False), 28), (('fourth pass', False), 14)]
+true shared Gaussian quintic finite sections 30137 21929 27629 True True [(('6/7 common', 0, 2), 6), (('fifth pass', False), 6), (('fourth pass', False), 3)]
+true shared Gaussian quintic finite sections 30137 21929 27629 True False [(('6/7 common', 0, 2), 28), (('fifth pass', False), 28), (('fourth pass', False), 14)]
+true shared Gaussian quintic finite sections 30137 21929 27629 False True [(('6/7 common', 0, 2), 6), (('fifth pass', False), 6), (('fourth pass', False), 3)]
+true shared Gaussian quintic finite sections 30137 21929 27629 False False [(('6/7 common', 0, 2), 28), (('fifth pass', False), 28), (('fourth pass', False), 14)]
+true shared Gaussian quintic finite sections 30137 21929 22050 True True [(('6/7 common', 0, 2), 6), (('fifth pass', False), 6), (('fourth pass', False), 3)]
+true shared Gaussian quintic finite sections 30137 21929 22050 True False [(('6/7 common', 0, 2), 28), (('fifth pass', False), 28), (('fourth pass', False), 14)]
+true shared Gaussian quintic finite sections 30137 21929 22050 False True [(('6/7 common', 0, 2), 6), (('fifth pass', False), 6), (('fourth pass', False), 3)]
+true shared Gaussian quintic finite sections 30137 21929 22050 False False [(('6/7 common', 0, 2), 28), (('fifth pass', False), 28), (('fourth pass', False), 14)]
+true shared Gaussian quintic finite sections 30137 21929 8088 True True [(('6/7 common', 0, 2), 6), (('fifth pass', False), 6), (('fourth pass', False), 3)]
+true shared Gaussian quintic finite sections 30137 21929 8088 True False [(('6/7 common', 0, 2), 28), (('fifth pass', False), 28), (('fourth pass', False), 14)]
+true shared Gaussian quintic finite sections 30137 21929 8088 False True [(('6/7 common', 0, 2), 6), (('fifth pass', False), 6), (('fourth pass', False), 3)]
+true shared Gaussian quintic finite sections 30137 21929 8088 False False [(('6/7 common', 0, 2), 28), (('fifth pass', False), 28), (('fourth pass', False), 14)]
+true shared Gaussian quintic finite sections 30137 21929 2509 True True [(('6/7 common', 0, 2), 6), (('fifth pass', False), 6), (('fourth pass', False), 3)]
+true shared Gaussian quintic finite sections 30137 21929 2509 True False [(('6/7 common', 0, 2), 28), (('fifth pass', False), 28), (('fourth pass', False), 14)]
+true shared Gaussian quintic finite sections 30137 21929 2509 False True [(('6/7 common', 0, 2), 6), (('fifth pass', False), 6), (('fourth pass', False), 3)]
+true shared Gaussian quintic finite sections 30137 21929 2509 False False [(('6/7 common', 0, 2), 28), (('fifth pass', False), 28), (('fourth pass', False), 14)]
+complete shared Gaussian fourth/fifth/middle pair norm receipt aaG22050V21929At30137 75c31e745fcf6a9d7a2318f8ff6a3f06b9023bfd50ca537f02b9fc6e7fe031ea
+complete shared Gaussian fourth/fifth/middle pair norm receipt aaG22050V8208At30137 bb9f3c6ad8c0aabd7fe2dc1592d90bdca23deca687c3c618916fc0eb6d335c8f
+complete shared Gaussian fourth/fifth/middle pair norm receipt aaG22600V25744At30119 014b9939d51e80cea52c620aec6ec124dbaf0d5effa3cb6651342914633d921c
+complete shared Gaussian fourth/fifth/middle pair norm receipt aaG22600V4375At30119 90e1d0ab7e3ab9ccdfcbfb8622543a3a400e13ee6a8b96c59d0f4530f9bbcebf
+complete shared Gaussian fourth/fifth/middle pair norm receipt aaG23444V25744At30119 ee9b296b4cfa7857d9b3e17183f9a39f8c060176b98d5a73b6c9fecf4188e635
+complete shared Gaussian fourth/fifth/middle pair norm receipt aaG23444V4375At30119 690b45f339309873029f275f47e160ee4eed7c80084e05bf653efc41e99a7198
+complete shared Gaussian fourth/fifth/middle pair norm receipt aaG2509V21929At30137 4a99dda6fb3229e4fb22ccf02b86b64d97ee53f8cc89aec8ade90d2daaac035e
+complete shared Gaussian fourth/fifth/middle pair norm receipt aaG2509V8208At30137 47f1839692f69f8248bd7a1fc676674af55ce7820ecdb888f390f7a83bca8655
+complete shared Gaussian fourth/fifth/middle pair norm receipt aaG27629V21929At30137 8ade16c9eb17ed95a29ef8d5f2afacadcdffccbde8cbd190dd78d74adaae2825
+complete shared Gaussian fourth/fifth/middle pair norm receipt aaG27629V8208At30137 2f2ffcc4b5021068d70ba4ce58afc468cf6a47ba8105981e60173a125cb0ac2b
+complete shared Gaussian fourth/fifth/middle pair norm receipt aaG6676V25744At30119 327007c497bf912e856a5098af43cb43444da788258daa5303bf8f9f4640e379
+complete shared Gaussian fourth/fifth/middle pair norm receipt aaG6676V4375At30119 287a67f8c98471d92cc41a87d6cf33767dcc3046aa2bf11d0fb399cd0d181e9c
+complete shared Gaussian fourth/fifth/middle pair norm receipt aaG7520V25744At30119 ac18c367bc23e5b57281efff59661602f08024ecf69bce9efdacd25d31d43627
+complete shared Gaussian fourth/fifth/middle pair norm receipt aaG7520V4375At30119 a31ad8a867fd36be3251328975f9e158782a4056c0a64003ce7c38e2f0b9d8ef
+complete shared Gaussian fourth/fifth/middle pair norm receipt aaG8088V21929At30137 a69e280887071aaaa9fd2fb0a74d6ff4ba3bf80e35b1498c42d5e950c05ed94d
+complete shared Gaussian fourth/fifth/middle pair norm receipt aaG8088V8208At30137 d10a1123921ab2e2559f8eaa8e2d11b22ce246247e81aeacbec53397519c0bf8
+complete shared Gaussian fourth/fifth/middle pair norm receipt asG22050V21929At30137 53b1be11636ba3f38d827f6616d85f44470a96b37a6ee54ecc4ac0754add44ac
+complete shared Gaussian fourth/fifth/middle pair norm receipt asG22050V8208At30137 115df9ca022d269c54e0f840246f356d430460afeec5b22373504df139f70005
+complete shared Gaussian fourth/fifth/middle pair norm receipt asG22600V25744At30119 b82315aa3664a9a33a6392793793cb5f5d91eb1b0d79ca60c2768c86e0d98325
+complete shared Gaussian fourth/fifth/middle pair norm receipt asG22600V4375At30119 4e9a6a2d921cbec68d2144701e008f4431a2734ef8ca6b2b8a3e63141890a369
+complete shared Gaussian fourth/fifth/middle pair norm receipt asG23444V25744At30119 9d4a482301ad194e9b7963ae2c4978004b6b6e0567c3f43f0dbeeb483e3c936d
+complete shared Gaussian fourth/fifth/middle pair norm receipt asG23444V4375At30119 e71ab65e5908c57ef93cb1840da37e78259396d8bd860e15d820a892cf7707e5
+complete shared Gaussian fourth/fifth/middle pair norm receipt asG2509V21929At30137 dde2b21f22c29b4e877dd07e133c9a3c9c93e08a4e349bf488d7fa91028c0cf6
+complete shared Gaussian fourth/fifth/middle pair norm receipt asG2509V8208At30137 31de38258c59c1fd9315cf9049d01b0f3430ae03e4486dc4ac37fe91f995e06a
+complete shared Gaussian fourth/fifth/middle pair norm receipt asG27629V21929At30137 3f3213bbfa801866352602aeb8768ee82d79c40cd65213094ccadaa4876304f6
+complete shared Gaussian fourth/fifth/middle pair norm receipt asG27629V8208At30137 9c32b4877abdfabc6fb20491c3f7d8901c973dadd0d210eb44b42a2d829d6d8a
+complete shared Gaussian fourth/fifth/middle pair norm receipt asG6676V25744At30119 23cd2119b0b6660a20a1ab9da9e7c87939d315e6354ccda2f88661d4ffe31b4a
+complete shared Gaussian fourth/fifth/middle pair norm receipt asG6676V4375At30119 57543eccd18cc9caf6cfb0ae497d182ce7dc1fba1e054bda21405b7d8a552feb
+complete shared Gaussian fourth/fifth/middle pair norm receipt asG7520V25744At30119 48cc6d944798c7d349e699a9b9a2b570631ca5b6c385c928b02ad9e3ed2c2584
+complete shared Gaussian fourth/fifth/middle pair norm receipt asG7520V4375At30119 4b06bdaae7446c2273e4baf91c6f8959cb8ffa4193bdf1559aae6422949a8648
+complete shared Gaussian fourth/fifth/middle pair norm receipt asG8088V21929At30137 4c27d20c069ac2f8c5c0f23f9aaae0dd9b8609cf2a158d43657b367dbc13c062
+complete shared Gaussian fourth/fifth/middle pair norm receipt asG8088V8208At30137 635ac9996e83cd6ecc8f89aa2ddab140bbfec2d66174cf66cc026b1ea673004e
+complete shared Gaussian fourth/fifth/middle pair norm receipt saG22050V21929At30137 2387b5b144db60d8e2b4bbb1e004462e0e2389b96c141c8991ae2695badf6165
+complete shared Gaussian fourth/fifth/middle pair norm receipt saG22050V8208At30137 2387b5b144db60d8e2b4bbb1e004462e0e2389b96c141c8991ae2695badf6165
+complete shared Gaussian fourth/fifth/middle pair norm receipt saG22600V25744At30119 6a9975ace213c77ee9d72f85ba9d89b34ac6a2337b2599824e538e24560ab0c0
+complete shared Gaussian fourth/fifth/middle pair norm receipt saG22600V4375At30119 6a9975ace213c77ee9d72f85ba9d89b34ac6a2337b2599824e538e24560ab0c0
+complete shared Gaussian fourth/fifth/middle pair norm receipt saG23444V25744At30119 4aa92b80b92650b057cb2bbec58dbdbc5be36716a7dce4f9f5acf8d6fd12713b
+complete shared Gaussian fourth/fifth/middle pair norm receipt saG23444V4375At30119 4aa92b80b92650b057cb2bbec58dbdbc5be36716a7dce4f9f5acf8d6fd12713b
+complete shared Gaussian fourth/fifth/middle pair norm receipt saG2509V21929At30137 c3b10fe7bc3c01696c44a8b15a84d6abf1e9fb78b3859506e474480da298f6a0
+complete shared Gaussian fourth/fifth/middle pair norm receipt saG2509V8208At30137 c3b10fe7bc3c01696c44a8b15a84d6abf1e9fb78b3859506e474480da298f6a0
+complete shared Gaussian fourth/fifth/middle pair norm receipt saG27629V21929At30137 9eef6c5c7bc7a1fe39f893652333a0e5b84e0b6121e22c07705bbe2a339d807f
+complete shared Gaussian fourth/fifth/middle pair norm receipt saG27629V8208At30137 9eef6c5c7bc7a1fe39f893652333a0e5b84e0b6121e22c07705bbe2a339d807f
+complete shared Gaussian fourth/fifth/middle pair norm receipt saG6676V25744At30119 953d076617d493b170132011b2c2d5796eea2d85898f6c7c78cac8edee91b9a0
+complete shared Gaussian fourth/fifth/middle pair norm receipt saG6676V4375At30119 953d076617d493b170132011b2c2d5796eea2d85898f6c7c78cac8edee91b9a0
+complete shared Gaussian fourth/fifth/middle pair norm receipt saG7520V25744At30119 76794b92e6a90d42685efbb5aa7ff13e3e04334e148a57db57bd504e66d5aa5a
+complete shared Gaussian fourth/fifth/middle pair norm receipt saG7520V4375At30119 76794b92e6a90d42685efbb5aa7ff13e3e04334e148a57db57bd504e66d5aa5a
+complete shared Gaussian fourth/fifth/middle pair norm receipt saG8088V21929At30137 d7a273057dcc9c99066f12119f4a29c1fdf0f5c333096fcd1c5ca5472d528059
+complete shared Gaussian fourth/fifth/middle pair norm receipt saG8088V8208At30137 d7a273057dcc9c99066f12119f4a29c1fdf0f5c333096fcd1c5ca5472d528059
+complete shared Gaussian fourth/fifth/middle pair norm receipt ssG22050V21929At30137 3e23ade095c09d511347037f9b083763389baff80d023b3ac7fdbbdeab0a2e57
+complete shared Gaussian fourth/fifth/middle pair norm receipt ssG22050V8208At30137 3e23ade095c09d511347037f9b083763389baff80d023b3ac7fdbbdeab0a2e57
+complete shared Gaussian fourth/fifth/middle pair norm receipt ssG22600V25744At30119 2b71d2ac99e059d4c5f906c585f71bdb4b61fc50bca3fbe874c3f93779ba8457
+complete shared Gaussian fourth/fifth/middle pair norm receipt ssG22600V4375At30119 2b71d2ac99e059d4c5f906c585f71bdb4b61fc50bca3fbe874c3f93779ba8457
+complete shared Gaussian fourth/fifth/middle pair norm receipt ssG23444V25744At30119 83e52655a8086379dacdf492a19ec4c86ddb2d5074d70f6ff0703784da32ee32
+complete shared Gaussian fourth/fifth/middle pair norm receipt ssG23444V4375At30119 83e52655a8086379dacdf492a19ec4c86ddb2d5074d70f6ff0703784da32ee32
+complete shared Gaussian fourth/fifth/middle pair norm receipt ssG2509V21929At30137 8a26e6d9b9c8bdaeb27bfef7e6723a52de31382d663e9d2b4c9d62c08c6268bf
+complete shared Gaussian fourth/fifth/middle pair norm receipt ssG2509V8208At30137 8a26e6d9b9c8bdaeb27bfef7e6723a52de31382d663e9d2b4c9d62c08c6268bf
+complete shared Gaussian fourth/fifth/middle pair norm receipt ssG27629V21929At30137 0b1e251aacf0dc2a465e675887ae2f496d8e55e4e4dfe3b8a1790d3bca6da82a
+complete shared Gaussian fourth/fifth/middle pair norm receipt ssG27629V8208At30137 0b1e251aacf0dc2a465e675887ae2f496d8e55e4e4dfe3b8a1790d3bca6da82a
+complete shared Gaussian fourth/fifth/middle pair norm receipt ssG6676V25744At30119 bd8a79ab7f8e0edfb80f40fea93ce87c2733e724fad6c6d0c6d9ca161ddd21d2
+complete shared Gaussian fourth/fifth/middle pair norm receipt ssG6676V4375At30119 bd8a79ab7f8e0edfb80f40fea93ce87c2733e724fad6c6d0c6d9ca161ddd21d2
+complete shared Gaussian fourth/fifth/middle pair norm receipt ssG7520V25744At30119 be63774daa4a08080c382ed7bf58f502ea5c8760950de3e443201c84fe700336
+complete shared Gaussian fourth/fifth/middle pair norm receipt ssG7520V4375At30119 be63774daa4a08080c382ed7bf58f502ea5c8760950de3e443201c84fe700336
+complete shared Gaussian fourth/fifth/middle pair norm receipt ssG8088V21929At30137 867109c3e089837f8ea8804fca82697f53d540de36905b5c0c5035de5461a5d2
+complete shared Gaussian fourth/fifth/middle pair norm receipt ssG8088V8208At30137 867109c3e089837f8ea8804fca82697f53d540de36905b5c0c5035de5461a5d2

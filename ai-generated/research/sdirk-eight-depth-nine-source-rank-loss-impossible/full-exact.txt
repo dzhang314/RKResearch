@@ -1,0 +1,7 @@
+irreducible original diagonal factor 1 degree 6 mask 2 both complete simple places [(1009, 86), (1033, 55)] fourth factor degrees [[], []]
+irreducible original diagonal factor 2 degree 14 mask u both complete simple places [(1009, 688), (1033, 999)] fourth factor degrees [[], []]
+irreducible original diagonal factor 3 degree 84 mask W both complete simple places [(1009, 940), (1033, 1026)] fourth factor degrees [[], []]
+irreducible original diagonal factor 4 degree 346 mask S both complete simple places [(1009, 727), (1033, 970)] fourth factor degrees [[1, 1], [2]]
+irreducible original diagonal factor 5 degree 6 mask 1 both complete simple places [(1009, 400), (1033, 777)] fourth factor degrees [[], []]
+irreducible original diagonal factor 6 degree 6 mask 0 both complete simple places [(1009, 861), (1153, 1117)] fourth factor degrees [[], []]
+exact transport of 27 weight-times-tap and 27 clock-times-weighted-tap products plus six nonzero source-square residuals on all three ordered fourth factors

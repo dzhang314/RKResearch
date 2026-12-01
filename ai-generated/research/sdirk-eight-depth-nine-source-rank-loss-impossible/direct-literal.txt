@@ -1,0 +1,12 @@
+literal entire place 1 1009 86 with both base signs, every allowed reverse ratio and every carried fourth root
+literal entire place 1 1033 55 with both base signs, every allowed reverse ratio and every carried fourth root
+literal entire place 2 1009 688 with both base signs, every allowed reverse ratio and every carried fourth root
+literal entire place 2 1033 999 with both base signs, every allowed reverse ratio and every carried fourth root
+literal entire place 3 1009 940 with both base signs, every allowed reverse ratio and every carried fourth root
+literal entire place 3 1033 1026 with both base signs, every allowed reverse ratio and every carried fourth root
+literal entire place 4 1009 727 with both base signs, every allowed reverse ratio and every carried fourth root
+literal entire place 4 1033 970 with both base signs, every allowed reverse ratio and every carried fourth root
+literal entire place 5 1009 400 with both base signs, every allowed reverse ratio and every carried fourth root
+literal entire place 5 1033 777 with both base signs, every allowed reverse ratio and every carried fourth root
+literal entire place 6 1009 861 with both base signs, every allowed reverse ratio and every carried fourth root
+literal entire place 6 1153 1117 with both base signs, every allowed reverse ratio and every carried fourth root

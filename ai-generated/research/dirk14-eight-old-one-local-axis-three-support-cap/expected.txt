@@ -1,0 +1,3 @@
+Exact six chronological Lobatto assignments: endpoint first or second impossible; endpoint third has the earned balanced heights.
+Exact divided-difference reduction and denominator-free square.
+Exact contact transfer, no division by a new mark or height pivot.

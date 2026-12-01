@@ -1,0 +1,5 @@
+# ERK12: native small-quartic exit on seven actual scores
+
+In the original width-eighteen strict order-12 minimum chart with the delayed-aligned and growing-visible records, if a length-two head has F3 inside its invariant core and F4 rank three, then the seven-distinct-score/four-active-living-mark chart is impossible. The original F4 equals U and F3 together with its clock shift generates U. The exact same-clock of each actual lift and native silence show products of two F3 inputs stay inside U; algebraic expansion of the one-clock lifts gives full product closure. The published native rank-three off-core derivative test then applies without dropping any physical row or assuming shorter rooted order.
+
+Direct project dependencies: MinimumRankTwoQuarticGeometry, MinimumCoreScoreSilence, and public RKCert.ReviewedNative.ERKGradeEightOffCore. Checked pinned Lean 4.36.0 / Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842; both printed theorems use only standard axioms. The actual real lost-origin chart earning the score and mark premises is joined separately. No complete width-eighteen exclusion is claimed.

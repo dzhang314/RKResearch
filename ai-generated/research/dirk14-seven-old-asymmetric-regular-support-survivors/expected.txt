@@ -1,0 +1,19 @@
+Forced early cubic, exact signed-fourth norm of degree 15.
+All last-arm guards retained; signed last-arm quintic.
+Real signed-last root counts in (-1,1): [2, 3, 3, 3, 3]
+Root interval pair / 10^7: 0 0 (-9212081, -9212080) (-7385353, -7385352) ; proper Q5 roots 4
+Root interval pair / 10^7: 0 1 (-9212081, -9212080) (-6251542, -6251541) ; proper Q5 roots 4
+Root interval pair / 10^7: 1 0 (-7294137, -7294136) (-9324489, -9324488) ; proper Q5 roots 5
+Root interval pair / 10^7: 1 1 (-7294137, -7294136) (-7123154, -7123153) ; proper Q5 roots 4
+Root interval pair / 10^7: 1 2 (-7294137, -7294136) (-3945451, -3945450) ; proper Q5 roots 5
+Root interval pair / 10^7: 2 0 (7299865, 7299866) (-9306795, -9306794) ; proper Q5 roots 5
+Root interval pair / 10^7: 2 1 (7299865, 7299866) (4198750, 4198751) ; proper Q5 roots 5
+Root interval pair / 10^7: 2 2 (7299865, 7299866) (9614247, 9614248) ; proper Q5 roots 3
+Root interval pair / 10^7: 3 0 (7741423, 7741424) (-9298665, -9298664) ; proper Q5 roots 5
+Root interval pair / 10^7: 3 1 (7741423, 7741424) (5868235, 5868236) ; proper Q5 roots 5
+Root interval pair / 10^7: 3 2 (7741423, 7741424) (9798289, 9798290) ; proper Q5 roots 3
+Root interval pair / 10^7: 4 0 (9309559, 9309560) (-9312965, -9312964) ; proper Q5 roots 5
+Root interval pair / 10^7: 4 1 (9309559, 9309560) (2215257, 2215258) ; proper Q5 roots 5
+Root interval pair / 10^7: 4 2 (9309559, 9309560) (7651375, 7651376) ; proper Q5 roots 4
+Eight guarded real scalar/five-row survivors: [(1, 0), (1, 2), (2, 0), (2, 1), (3, 0), (3, 1), (4, 0), (4, 1)]
+No actual 20-row completion or new order assertion.

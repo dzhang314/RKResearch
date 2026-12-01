@@ -1,0 +1,5 @@
+packet	manifest_sha256
+dirk14-m6-one-reverse-two-forward-zero-pool-true-e10	9057a8e5a46d15519a7378aa2991321d140d372f34fa7a6fcc44cc159b9a0526
+dirk14-m6-one-reverse-two-forward-unsaturated-zero-pool-exclusion	2a56187ba1e0f96660893349ec42ffc2e7f19dfdea2003d54768ec208b052378
+dirk14-m6-one-reverse-two-forward-zero-pool-invariant-fourth-exclusion	61387bfbb06e386d9da4edd8626a81127995cc4b85be6d84cd7d91bc9f58b4a1
+dirk14-m6-one-reverse-two-forward-zero-pool-escaping-fourth-exclusion	3f38e16c55bef19d9969dc0de8c15cf2a4763998294587a6795593352c438333

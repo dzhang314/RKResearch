@@ -1,0 +1,5 @@
+dirk14-m6-one-reverse-two-forward-zero-pool-true-e10 5
+dirk14-m6-one-reverse-two-forward-unsaturated-zero-pool-exclusion 6
+dirk14-m6-one-reverse-two-forward-zero-pool-invariant-fourth-exclusion 6
+dirk14-m6-one-reverse-two-forward-zero-pool-escaping-fourth-exclusion 6
+Verified 4 direct mathematical endpoint manifests and all entries.

@@ -1,0 +1,5 @@
+229 literal gamma sections of the padded (6,18) determinant reproduce the complete original polynomial and multiplicities
+literal two-place audit, original field 24 forbidden original shift separated
+literal two-place audit, original field 120 forbidden original shift separated
+literal two-place audit, original field 336 forbidden original shift separated
+literal two-place audit, original field 72 including both actual central roots

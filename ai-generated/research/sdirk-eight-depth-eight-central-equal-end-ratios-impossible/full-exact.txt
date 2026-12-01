@@ -1,0 +1,13 @@
+original equal-end M,K02 degree-156 gamma resultant: g^48 f24^2 f120^4 f336^6 f72; all four primitive irreducible
+original field 24 true ratio orders at 0,1,2 [0, 0, 1] strict input degrees [5, 17]
+  simple place 1009 1006 strict common u gcd = 1
+  simple place 1061 782 strict common u gcd = 1
+original field 120 true ratio orders at 0,1,2 [0, 1, 0] strict input degrees [5, 17]
+  simple place 1009 974 strict common u gcd = 1
+  simple place 1019 487 strict common u gcd = 1
+original field 336 true ratio orders at 0,1,2 [1, 0, 0] strict input degrees [5, 17]
+  simple place 1019 992 strict common u gcd = 1
+  simple place 1021 765 strict common u gcd = 1
+original field 72 true ratio orders at 0,1,2 [0, 0, 0] strict input degrees [6, 18]
+  simple place 1009 202 unique initial ratio 912 full irreducible middle quadratic [40, 1008, 1] actual d^2 residual [100, 302] four chain controls zero
+  simple place 1019 609 unique initial ratio 172 full irreducible middle quadratic [919, 1018, 1] actual d^2 residual [4, 245] four chain controls zero

@@ -1,0 +1,180 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+'RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.strictVerticalCertificates' does not depend on any axioms
+RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.strictVerticalCertificates :
+  RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.unit 18
+        (RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.a0 * RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.s0 +
+          RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.b0 * RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.t0) =
+      true ∧
+    RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.unit 16
+          (RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.a1 * RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.s1 +
+            RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.b1 * RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.t1) =
+        true ∧
+      RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.unit 16
+            (RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.a2 * RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.s2 +
+              RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.b2 * RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.t2) =
+          true ∧
+        RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.unit 14
+              (RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.a3 * RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.s3 +
+                RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.b3 * RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.t3) =
+            true ∧
+          RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.unit 101
+                (RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.a4 * RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.s4 +
+                  RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.b4 * RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.t4) =
+              true ∧
+            RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.unit 89
+                  (RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.a5 * RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.s5 +
+                    RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.b5 *
+                      RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.t5) =
+                true ∧
+              RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.separate 67 44 [21, 1, 18, 51, 1]
+                    [[61, 53, 63, 45, 61], [22, 37, 32, 4, 61], [31, 3, 65, 27, 15], [0, 0, 21, 15, 63]]
+                    [9, 49, 4, 54, 9] [15, 23, 31, 50, 52, 6, 27] =
+                  true ∧
+                RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.separate 71 18 [22, 46, 52, 62, 1]
+                      [[62, 14, 62, 14, 6], [27, 62, 15, 13, 9], [61, 20, 6, 42, 5], [0, 0, 27, 65, 33]]
+                      [38, 49, 38, 49, 9] [65, 3, 11, 18, 35, 55, 4] =
+                    true ∧
+                  RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.separate 67 27 [13, 66, 51, 21, 1]
+                        [[63, 60, 29, 57, 49], [59, 49, 5, 2, 57], [51, 19, 44, 59, 27], [0, 0, 7, 24, 10]]
+                        [4, 29, 26, 25, 14] [2, 52, 22, 33, 64, 65, 66] =
+                      true ∧
+                    RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.separate 71 26 [39, 13, 9, 34, 1]
+                        [[42, 61, 35, 33, 37], [6, 53, 50, 8, 59], [11, 45, 16, 14, 70], [0, 0, 56, 60, 12]]
+                        [15, 25, 40, 6, 5] [61, 59, 25, 16, 20, 51, 11] =
+                      true
+strict cofactors, square separators and nodal integrals imported
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+'RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.strictVerticalCertificates' does not depend on any axioms
+RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.strictVerticalCertificates :
+  RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.unit 18
+        (RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.a0 * RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.s0 +
+          RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.b0 * RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.t0) =
+      true ∧
+    RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.unit 16
+          (RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.a1 * RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.s1 +
+            RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.b1 * RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.t1) =
+        true ∧
+      RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.unit 16
+            (RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.a2 * RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.s2 +
+              RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.b2 * RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.t2) =
+          true ∧
+        RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.unit 14
+              (RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.a3 * RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.s3 +
+                RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.b3 * RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.t3) =
+            true ∧
+          RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.unit 101
+                (RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.a4 * RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.s4 +
+                  RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.b4 * RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.t4) =
+              true ∧
+            RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.unit 89
+                  (RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.a5 * RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.s5 +
+                    RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.b5 *
+                      RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.t5) =
+                true ∧
+              RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.separate 67 44 [21, 1, 18, 51, 1]
+                    [[61, 53, 63, 45, 61], [22, 37, 32, 4, 61], [31, 3, 65, 27, 15], [0, 0, 21, 15, 63]]
+                    [9, 49, 4, 54, 9] [15, 23, 31, 50, 52, 6, 27] =
+                  true ∧
+                RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.separate 71 18 [22, 46, 52, 62, 1]
+                      [[62, 14, 62, 14, 6], [27, 62, 15, 13, 9], [61, 20, 6, 42, 5], [0, 0, 27, 65, 33]]
+                      [38, 49, 38, 49, 9] [65, 3, 11, 18, 35, 55, 4] =
+                    true ∧
+                  RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.separate 67 27 [13, 66, 51, 21, 1]
+                        [[63, 60, 29, 57, 49], [59, 49, 5, 2, 57], [51, 19, 44, 59, 27], [0, 0, 7, 24, 10]]
+                        [4, 29, 26, 25, 14] [2, 52, 22, 33, 64, 65, 66] =
+                      true ∧
+                    RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.separate 71 26 [39, 13, 9, 34, 1]
+                        [[42, 61, 35, 33, 37], [6, 53, 50, 8, 59], [11, 45, 16, 14, 70], [0, 0, 56, 60, 12]]
+                        [15, 25, 40, 6, 5] [61, 59, 25, 16, 20, 51, 11] =
+                      true
+strict cofactors, square separators and nodal integrals imported
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.strictVerticalCertificates' does not depend on any axioms
+RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.strictVerticalCertificates :
+  RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.unit 18
+        (RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.a0 * RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.s0 +
+          RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.b0 * RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.t0) =
+      true ∧
+    RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.unit 16
+          (RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.a1 * RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.s1 +
+            RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.b1 * RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.t1) =
+        true ∧
+      RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.unit 16
+            (RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.a2 * RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.s2 +
+              RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.b2 * RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.t2) =
+          true ∧
+        RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.unit 14
+              (RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.a3 * RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.s3 +
+                RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.b3 * RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.t3) =
+            true ∧
+          RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.unit 101
+                (RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.a4 * RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.s4 +
+                  RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.b4 * RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.t4) =
+              true ∧
+            RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.unit 89
+                  (RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.a5 * RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.s5 +
+                    RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.b5 *
+                      RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.t5) =
+                true ∧
+              RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.separate 67 44 [21, 1, 18, 51, 1]
+                    [[61, 53, 63, 45, 61], [22, 37, 32, 4, 61], [31, 3, 65, 27, 15], [0, 0, 21, 15, 63]]
+                    [9, 49, 4, 54, 9] [15, 23, 31, 50, 52, 6, 27] =
+                  true ∧
+                RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.separate 71 18 [22, 46, 52, 62, 1]
+                      [[62, 14, 62, 14, 6], [27, 62, 15, 13, 9], [61, 20, 6, 42, 5], [0, 0, 27, 65, 33]]
+                      [38, 49, 38, 49, 9] [65, 3, 11, 18, 35, 55, 4] =
+                    true ∧
+                  RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.separate 67 27 [13, 66, 51, 21, 1]
+                        [[63, 60, 29, 57, 49], [59, 49, 5, 2, 57], [51, 19, 44, 59, 27], [0, 0, 7, 24, 10]]
+                        [4, 29, 26, 25, 14] [2, 52, 22, 33, 64, 65, 66] =
+                      true ∧
+                    RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.separate 71 26 [39, 13, 9, 34, 1]
+                        [[42, 61, 35, 33, 37], [6, 53, 50, 8, 59], [11, 45, 16, 14, 70], [0, 0, 56, 60, 12]]
+                        [15, 25, 40, 6, 5] [61, 59, 25, 16, 20, 51, 11] =
+                      true
+strict cofactors, square separators and nodal integrals imported
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+'RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.strictVerticalCertificates' does not depend on any axioms
+RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.strictVerticalCertificates :
+  RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.unit 18
+        (RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.a0 * RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.s0 +
+          RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.b0 * RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.t0) =
+      true ∧
+    RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.unit 16
+          (RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.a1 * RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.s1 +
+            RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.b1 * RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.t1) =
+        true ∧
+      RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.unit 16
+            (RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.a2 * RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.s2 +
+              RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.b2 * RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.t2) =
+          true ∧
+        RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.unit 14
+              (RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.a3 * RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.s3 +
+                RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.b3 * RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.t3) =
+            true ∧
+          RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.unit 101
+                (RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.a4 * RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.s4 +
+                  RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.b4 * RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.t4) =
+              true ∧
+            RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.unit 89
+                  (RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.a5 * RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.s5 +
+                    RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.b5 *
+                      RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.t5) =
+                true ∧
+              RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.separate 67 44 [21, 1, 18, 51, 1]
+                    [[61, 53, 63, 45, 61], [22, 37, 32, 4, 61], [31, 3, 65, 27, 15], [0, 0, 21, 15, 63]]
+                    [9, 49, 4, 54, 9] [15, 23, 31, 50, 52, 6, 27] =
+                  true ∧
+                RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.separate 71 18 [22, 46, 52, 62, 1]
+                      [[62, 14, 62, 14, 6], [27, 62, 15, 13, 9], [61, 20, 6, 42, 5], [0, 0, 27, 65, 33]]
+                      [38, 49, 38, 49, 9] [65, 3, 11, 18, 35, 55, 4] =
+                    true ∧
+                  RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.separate 67 27 [13, 66, 51, 21, 1]
+                        [[63, 60, 29, 57, 49], [59, 49, 5, 2, 57], [51, 19, 44, 59, 27], [0, 0, 7, 24, 10]]
+                        [4, 29, 26, 25, 14] [2, 52, 22, 33, 64, 65, 66] =
+                      true ∧
+                    RKCert.Portable.SDIRK8DepthNineNoVerticalEnds.separate 71 26 [39, 13, 9, 34, 1]
+                        [[42, 61, 35, 33, 37], [6, 53, 50, 8, 59], [11, 45, 16, 14, 70], [0, 0, 56, 60, 12]]
+                        [15, 25, 40, 6, 5] [61, 59, 25, 16, 20, 51, 11] =
+                      true
+strict cofactors, square separators and nodal integrals imported

@@ -1,0 +1,11 @@
+double vertical 1 1 three exact pencil coefficients of degrees 12,11,11, rational gcd gamma^2
+double vertical 1 2 three exact pencil coefficients of degrees 12,11,11, rational gcd gamma^3
+double vertical 2 1 three exact pencil coefficients of degrees 12,11,11, rational gcd gamma^3
+double vertical 2 2 three exact pencil coefficients of degrees 12,11,11, rational gcd gamma^4
+single vertical 1 all three original last-clock resultants, exact content pure units; true g projections degrees [174, 168, 168] gcd gamma^24 times one irreducible of degree 96
+complete pole-free place 67 41 other ratio and local third clock 43 18 physical square residual 9 seven-site nodal 16
+complete pole-free place 71 68 other ratio and local third clock 17 54 physical square residual 52 seven-site nodal 51
+single vertical 2 all three original last-clock resultants, exact content pure units; true g projections degrees [150, 144, 144] gcd gamma^18 times one irreducible of degree 84
+complete pole-free place 67 2 other ratio and local third clock 34 35 physical square residual 55 seven-site nodal 22
+complete pole-free place 71 61 other ratio and local third clock 4 56 physical square residual 12 seven-site nodal 50
+six complete strict original cofactor Bezout controls, four five-row separators and four seven-site integrals reproduced

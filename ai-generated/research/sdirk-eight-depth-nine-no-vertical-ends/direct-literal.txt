@@ -1,0 +1,10 @@
+doubly vertical literal original raw pencils 1 1 all three coefficients match
+doubly vertical literal original raw pencils 1 2 all three coefficients match
+doubly vertical literal original raw pencils 2 1 all three coefficients match
+doubly vertical literal original raw pencils 2 2 all three coefficients match
+single vertical 1 199 original diagonal grids and all three independently recovered projected polynomials matched
+literal physical 67 41 separating 5x5 determinant 27 zero Legendre control, scaled ordinary seven-site integral 44
+literal physical 71 68 separating 5x5 determinant 58 zero Legendre control, scaled ordinary seven-site integral 18
+single vertical 2 175 original diagonal grids and all three independently recovered projected polynomials matched
+literal physical 67 2 separating 5x5 determinant 30 zero Legendre control, scaled ordinary seven-site integral 27
+literal physical 71 61 separating 5x5 determinant 42 zero Legendre control, scaled ordinary seven-site integral 26

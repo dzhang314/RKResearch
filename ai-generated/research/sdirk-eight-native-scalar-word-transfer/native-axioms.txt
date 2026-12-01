@@ -1,0 +1,9 @@
+'RKResearch.Certified.Graded.ScalarWordMoments.foldTree_treeRow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ScalarWordMoments.expectation_eq_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ScalarWordMoments.row_eval_eq_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

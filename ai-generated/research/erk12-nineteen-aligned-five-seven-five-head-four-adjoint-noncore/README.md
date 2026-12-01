@@ -323,7 +323,7 @@ the forward fixed quartic test. The \(\kappa\) discrepancy
 is zero by (8) since there is no \(U\) there. Every
 other nonhonest read is either at a marked \(U\) clock
 or is dirty and fitted. Some fixed positive interior
-outside \(G\) is honest: if \(\kappa\) is interior and
+outside \(G\) is honest: if \(\kappa\) is a fixed interior label in \(\Xi\) and
 \(Q(\kappa)\ne0\), it is a \(P\)-root and already marked.
 
 **If \(Q(\kappa)=0\) and \(\kappa\) is a \(U\) clock.**

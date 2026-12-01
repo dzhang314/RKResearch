@@ -1,0 +1,13 @@
+dirk14-m6-one-one-node-local-constant-cleanless-menu 6
+dirk14-m6-one-one-node-local-constant-raw-boundaries 5
+dirk14-m6-one-one-node-local-constant-two-sided-third 6
+dirk14-m6-one-one-node-local-constant-three-shared-three-three-exclusion 6
+dirk14-m6-one-one-node-local-constant-three-shared-four-one-exclusion 6
+dirk14-m6-one-one-node-local-constant-three-shared-four-zero-exclusion 7
+dirk14-m6-one-one-node-local-constant-three-shared-two-two-exclusion 6
+dirk14-m6-one-one-node-local-constant-three-shared-two-one-single-shared-marked-exclusion 6
+Verified 8 direct mathematical endpoint manifests and all entries.
+202751 960 paired early histories; both actual fourths are forced weighted regular by 1920 guarded mate contacts and pure tests
+202751 5760 reconstructed true regular fourths; 5760 pure fifth and 5760 constant marked fifth rejects; 11520 fixed-sextic leading products and 5760 regular pairs; max extension 12
+202987 960 paired early histories; both actual fourths are forced weighted regular by 1920 guarded mate contacts and pure tests
+202987 5760 reconstructed true regular fourths; 5760 pure fifth and 5760 constant marked fifth rejects; 11520 fixed-sextic leading products and 5760 regular pairs; max extension 12

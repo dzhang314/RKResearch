@@ -1,0 +1,3 @@
+two-to-four overlap local and advance ranks checked, with live head conversion
+actual normalized second quartic residual = r^3 (r-1)^3 / (10 (2r-1))
+all-five scalar hull is the endpoint Jacobi degree-eight polynomial

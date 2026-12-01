@@ -1,0 +1,8 @@
+dirk14-m6-corefree-affine-reflected-fixed-quintic-reduction 5
+dirk14-m6-corefree-affine-reflected-coprime-dual-exclusion 7
+dirk14-m6-corefree-fixed-quintic-seven-head-chronology 7
+Verified 3 direct mathematical endpoint manifests and all entries.
+1237: 60 omitted-a/unordered-distinct-pole choices; product 433; all 120 ordered choices product 702
+1361: 60 omitted-a/unordered-distinct-pole choices; product 178; all 120 ordered choices product 381
+202751: 60 omitted-a/unordered-distinct-pole choices; product 120868; all 120 ordered choices product 52870
+202987: 60 omitted-a/unordered-distinct-pole choices; product 8926; all 120 ordered choices product 102572

@@ -1,0 +1,4 @@
+seven/eight-site cofactors: exact reciprocal sign and polynomial moments
+nonpolynomial overlap transfer uses P7 times X P5, degrees through 13
+polynomial overlap transfer uses P8 times P5, three off Z8 conditions
+disjoint actual Jacobi old-value mismatch: endpoint primitive normalization verified

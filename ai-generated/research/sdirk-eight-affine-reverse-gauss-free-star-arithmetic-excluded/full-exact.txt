@@ -1,0 +1,39 @@
+exact literal arithmetic donor interpolation and homogeneous reverse-fourth mask
+original exact star/arithmetic preliminary 0 (0, 14, 0, 5) (0, 74, 0, 10) (0, 208, 0, 48)
+TRUE first arithmetic diagonal 0 510
+true inadmissible diagonal factors 0 zero [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+true inadmissible diagonal factors 0 second F []
+true inadmissible diagonal factors 0 qSlope []
+true inadmissible diagonal factors 0 Qterminal [5, 5, 5, 5]
+true inadmissible diagonal factors 0 Gauss-terminal []
+true inadmissible diagonal factors 0 Gauss pole [20, 20, 20, 20, 12, 12, 12, 12, 12]
+exact retained singular g sector 0 r8=0 [(12, 1)] multiplicities [12]
+exact retained singular g sector 0 tail Gauss [(36, 1)] multiplicities [36, 36]
+generically admissible diagonal cap excluding special g 0 244
+ordinary remaining diagonal vs true reverse common condition 30119 0 244 1712
+unique simple exceptional gap after original bad-resultant and all constraints 30119 0 r8=0 12
+unique simple exceptional gap after original bad-resultant and all constraints 30119 0 tail Gauss 36
+ordinary remaining diagonal vs true reverse common condition 30137 0 244 1712
+unique simple exceptional gap after original bad-resultant and all constraints 30137 0 r8=0 12
+unique simple exceptional gap after original bad-resultant and all constraints 30137 0 tail Gauss 36
+original exact star/arithmetic preliminary 1 (0, 14, 0, 5) (0, 98, 0, 10) (0, 256, 0, 48)
+TRUE first arithmetic diagonal 1 630
+true inadmissible diagonal factors 1 zero [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+true inadmissible diagonal factors 1 second F [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]
+true inadmissible diagonal factors 1 qSlope []
+true inadmissible diagonal factors 1 Qterminal [5, 5, 5, 5]
+true inadmissible diagonal factors 1 Gauss-terminal []
+true inadmissible diagonal factors 1 Gauss pole [20, 20, 20, 20, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12]
+exact retained singular g sector 1 r8=0 [(12, 1)] multiplicities [12, 12]
+exact retained singular g sector 1 tail Gauss [(36, 1)] multiplicities [36, 36]
+generically admissible diagonal cap excluding special g 1 172
+ordinary remaining diagonal vs true reverse common condition 30119 1 172 1952
+unique simple exceptional gap after original bad-resultant and all constraints 30119 1 r8=0 12
+unique simple exceptional gap after original bad-resultant and all constraints 30119 1 tail Gauss 36
+ordinary remaining diagonal vs true reverse common condition 30137 1 172 1952
+unique simple exceptional gap after original bad-resultant and all constraints 30137 1 r8=0 12
+unique simple exceptional gap after original bad-resultant and all constraints 30137 1 tail Gauss 36
+exact remaining star/arithmetic diagonal pair law0At30119 42b1a8ae8284d673edd5f8aac0372fcad5fdc9cbf42a4717b453c8beba32126a
+exact remaining star/arithmetic diagonal pair law0At30137 c5cf39f47abe40f03369fe2aaf48f31470fef9662f379498e009057e46b37898
+exact remaining star/arithmetic diagonal pair law1At30119 4d70c994fa3079e78d144e80610a1d6ebc62fd4a5e19b0450e2d540d7b703db0
+exact remaining star/arithmetic diagonal pair law1At30137 ebcaafbcedcbf46429dbce914ee5ec584a162c927abf3f425f142877f9881d7c

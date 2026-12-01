@@ -1,0 +1,12 @@
+star front arithmetic rear original raw grades 15233 0 (0, 14, 0, 5) (0, 0, 0, 0) (1, 10, 0, 3) (0, 16, 0, 4) (0, 0, 0, 2) two sections (0, 74, 0, 10) (0, 208, 0, 48)
+complete star/arith simultaneous projected degrees 15233 0 510 1712 266
+independent full direct residual after exported boundary candidates 15233 0 {'g': 22, 'qX': 20, 'poleGauss': 140, 'J': 12, 'tailGaussD': 72} 0 [] mask content factors [((0, 0, 0, 1), 1), ((0, 0, 0, 1), 1)]
+star front arithmetic rear original raw grades 15233 1 (0, 14, 0, 5) (0, 0, 0, 0) (1, 10, 0, 3) (0, 16, 0, 4) (0, 0, 0, 2) two sections (0, 98, 0, 10) (0, 256, 0, 48)
+complete star/arith simultaneous projected degrees 15233 1 630 1952 458
+independent full direct residual after exported boundary candidates 15233 1 {'g': 22, 'F': 120, 'qX': 20, 'poleGauss': 200, 'J': 24, 'tailGaussD': 72} 0 [] mask content factors [((0, 0, 0, 1), 1), ((0, 0, 0, 1), 1)]
+star front arithmetic rear original raw grades 15289 0 (0, 14, 0, 5) (0, 0, 0, 0) (1, 10, 0, 3) (0, 16, 0, 4) (0, 0, 0, 2) two sections (0, 74, 0, 10) (0, 208, 0, 48)
+complete star/arith simultaneous projected degrees 15289 0 510 1712 266
+independent full direct residual after exported boundary candidates 15289 0 {'g': 22, 'qX': 20, 'poleGauss': 140, 'J': 12, 'tailGaussD': 72} 0 [] mask content factors [((0, 0, 0, 1), 1), ((0, 0, 0, 1), 1)]
+star front arithmetic rear original raw grades 15289 1 (0, 14, 0, 5) (0, 0, 0, 0) (1, 10, 0, 3) (0, 16, 0, 4) (0, 0, 0, 2) two sections (0, 98, 0, 10) (0, 256, 0, 48)
+complete star/arith simultaneous projected degrees 15289 1 630 1952 458
+independent full direct residual after exported boundary candidates 15289 1 {'g': 22, 'F': 120, 'qX': 20, 'poleGauss': 200, 'J': 24, 'tailGaussD': 72} 0 [] mask content factors [((0, 0, 0, 1), 1), ((0, 0, 0, 1), 1)]

@@ -1,0 +1,30 @@
+original exact star/arithmetic preliminary 0 (0, 14, 0, 5) (0, 74, 0, 10) (0, 208, 0, 48)
+TRUE first arithmetic diagonal 0 510
+true inadmissible diagonal factors 0 zero [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+true inadmissible diagonal factors 0 second F []
+true inadmissible diagonal factors 0 qSlope []
+true inadmissible diagonal factors 0 Qterminal [5, 5, 5, 5]
+true inadmissible diagonal factors 0 Gauss-terminal []
+true inadmissible diagonal factors 0 Gauss pole [20, 20, 20, 20, 12, 12, 12, 12, 12]
+exact retained singular g sector 0 r8=0 [(12, 1)] multiplicities [12]
+exact retained singular g sector 0 tail Gauss [(36, 1)] multiplicities [36, 36]
+generically admissible diagonal cap excluding special g 0 244
+actual original fourth cut gap 0 r8=0 12 1
+all true common gaps satisfy 0 r8=0 12 1
+actual original fourth cut gap 0 tail Gauss 36 1
+all true common gaps satisfy 0 tail Gauss 36 1
+original exact star/arithmetic preliminary 1 (0, 14, 0, 5) (0, 98, 0, 10) (0, 256, 0, 48)
+TRUE first arithmetic diagonal 1 630
+true inadmissible diagonal factors 1 zero [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+true inadmissible diagonal factors 1 second F [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]
+true inadmissible diagonal factors 1 qSlope []
+true inadmissible diagonal factors 1 Qterminal [5, 5, 5, 5]
+true inadmissible diagonal factors 1 Gauss-terminal []
+true inadmissible diagonal factors 1 Gauss pole [20, 20, 20, 20, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12]
+exact retained singular g sector 1 r8=0 [(12, 1)] multiplicities [12, 12]
+exact retained singular g sector 1 tail Gauss [(36, 1)] multiplicities [36, 36]
+generically admissible diagonal cap excluding special g 1 172
+actual original fourth cut gap 1 r8=0 12 1
+all true common gaps satisfy 1 r8=0 12 1
+actual original fourth cut gap 1 tail Gauss 36 1
+all true common gaps satisfy 1 tail Gauss 36 1

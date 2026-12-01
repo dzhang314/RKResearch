@@ -1,0 +1,2 @@
+independent literal factorial, coefficient interpolation, and exact number-field branch nodes: 687
+all 36 five-mark geometries impossible; verified 45 distinct within-profile residual four-clock tuples across 15 layouts

@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "baseline": "088620fc8537035ba0cb53f0576af70f961a16f9",
+  "relativeTo": "ai-generated/research",
+  "lean": {
+    "release": "4.36.0",
+    "commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+  },
+  "projectImportsAlreadyInBaseline": {
+    "ERK12NativeTwoFreeCardinalColumns": {
+      "source": "ai-generated/research/erk12-native-two-free-cardinal-columns/ERK12NativeTwoFreeCardinalColumns.lean",
+      "sha256": "08b8e0109cf7325475fef6c5ece831bbb750a31371f2dbcf80093952ad72f7ce"
+    },
+    "ERK12WidthEighteenQZeroR3FifthOpeningPayment": {
+      "source": "ai-generated/research/erk12-eighteen-native-qzero-r3-fifth-opening-payment/ERK12WidthEighteenQZeroR3FifthOpeningPayment.lean",
+      "sha256": "307fcbdf9b6f6b64eba724df06e665734d552e9beb56b0a8a421ce22a3e9acb9"
+    },
+    "ERKNativeFinitePolynomialMultiplier": {
+      "source": "ai-generated/research/erk12-native-missing-model-canonical/ERKNativeFinitePolynomialMultiplier.lean",
+      "sha256": "e2146fe303f6d03888047afd295c988abe6a4851312676ac56a260161082488f"
+    }
+  },
+  "directExternalImportsOfDelta": [
+    "Mathlib.Algebra.Polynomial.BigOperators",
+    "Mathlib.Algebra.Polynomial.Degree.SmallDegree",
+    "Mathlib.LinearAlgebra.Matrix.Determinant.Basic",
+    "Mathlib.LinearAlgebra.Matrix.Nondegenerate",
+    "Mathlib.LinearAlgebra.Matrix.Notation",
+    "Mathlib.Tactic.FieldSimp",
+    "Mathlib.Tactic.FinCases",
+    "Mathlib.Tactic.LinearCombination",
+    "Mathlib.Tactic.NormNum",
+    "Mathlib.Tactic.Ring"
+  ],
+  "orderedSources": [
+    {
+      "module": "ERK12WidthEighteenQZeroR3TwoMarksTiming",
+      "source": "erk12-eighteen-native-qzero-r3-two-marks-timing/ERK12WidthEighteenQZeroR3TwoMarksTiming.lean",
+      "sha256": "64d75bfff33eba60a054296f370137ad377afd6c61f52ecacbdce6bb96d9da93",
+      "imports": [
+        "ERK12WidthEighteenQZeroR3FifthOpeningPayment"
+      ]
+    },
+    {
+      "module": "ERK12NativeCenteredCardinalFourthData",
+      "source": "erk12-native-centered-cardinal-fourth-data/ERK12NativeCenteredCardinalFourthData.lean",
+      "sha256": "7ace8db149676c5aebc4d5ed485ae513db9bab5bbed6ab3cdac2b3796d53c2db",
+      "imports": [
+        "Mathlib.LinearAlgebra.Matrix.Determinant.Basic",
+        "Mathlib.LinearAlgebra.Matrix.Notation",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Tactic.LinearCombination"
+      ]
+    },
+    {
+      "module": "ERK12NativeCenteredCardinalFourthUnit",
+      "source": "erk12-native-centered-cardinal-fourth-bezout/ERK12NativeCenteredCardinalFourthUnit.lean",
+      "sha256": "4dcf89f6794798271fa235571ad9162fb3ccfc429658ffa288ec79dba652530f",
+      "imports": [
+        "ERK12NativeCenteredCardinalFourthData",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    {
+      "module": "ERK12NativeCenteredCardinalFourthMinors",
+      "source": "erk12-native-centered-cardinal-fourth-bezout/ERK12NativeCenteredCardinalFourthMinors.lean",
+      "sha256": "4aebd7cf45c0d149140200abe617094ace1408c06a4350704176989542616318",
+      "imports": [
+        "ERK12NativeCenteredCardinalFourthData",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    {
+      "module": "ERK12NativeCenteredCardinalFourthBezout",
+      "source": "erk12-native-centered-cardinal-fourth-bezout/ERK12NativeCenteredCardinalFourthBezout.lean",
+      "sha256": "9a65b72f767657981edceb51b4927a8dc51081804af206d214bb559566a937a1",
+      "imports": [
+        "ERK12NativeCenteredCardinalFourthUnit",
+        "ERK12NativeCenteredCardinalFourthMinors",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    {
+      "module": "ERK12NativeCenteredCardinalFourthLinear",
+      "source": "erk12-native-centered-cardinal-fourth-linear/ERK12NativeCenteredCardinalFourthLinear.lean",
+      "sha256": "dd13b1954a0f30ca82cab1d5912399d315668849b15460d5166d2657b67a4dd7",
+      "imports": [
+        "ERK12NativeCenteredCardinalFourthBezout",
+        "ERKNativeFinitePolynomialMultiplier",
+        "Mathlib.LinearAlgebra.Matrix.Nondegenerate",
+        "Mathlib.Algebra.Polynomial.BigOperators",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.LinearCombination",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    {
+      "module": "ERK12NativeCenteredCardinalFourthBinding",
+      "source": "erk12-native-centered-cardinal-fourth-binding/ERK12NativeCenteredCardinalFourthBinding.lean",
+      "sha256": "80f89a5af8334837b23bb63da79ac9c4c9a3b5f58ea0d549297778619a23691b",
+      "imports": [
+        "ERK12NativeCenteredCardinalFourthLinear",
+        "ERK12NativeTwoFreeCardinalColumns",
+        "Mathlib.Algebra.Polynomial.Degree.SmallDegree",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.LinearCombination",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenQZeroR3TwoMarksBeforeFourth",
+      "source": "erk12-eighteen-native-qzero-r3-two-marks-before-fourth/ERK12WidthEighteenQZeroR3TwoMarksBeforeFourth.lean",
+      "sha256": "d7e9f3a34c8385b2b8adf2c747b9fcd7adf6ddaea9bba1a944abd7262cce5a4c",
+      "imports": [
+        "ERK12WidthEighteenQZeroR3TwoMarksTiming",
+        "ERK12NativeCenteredCardinalFourthBinding",
+        "Mathlib.Tactic.Ring"
+      ]
+    }
+  ]
+}

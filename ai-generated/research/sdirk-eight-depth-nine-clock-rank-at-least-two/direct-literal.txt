@@ -1,0 +1,5 @@
+15 independent integer rooted-word pencil diagonals; lexical symmetric descent and five full integral gamma-section interpolations recover the planar carrier and all three original pi-resultants
+independent original origin twelve Laurent roots; order 210 translated costs [('2*x^2 + (-14)*x + 23', '0', '1', 1, '1'), ('x + (-2)', '0', '1', 3, '14'), ('x + (-3)', '0', '1/2', 6, '29/2'), ('x + (-3)', '0', '1', 1, '19')]
+independent original infinity twelve Laurent roots; order -4008 translated costs [('2*x + (-1)', '0', '1', 2, '2'), ('x + (-1)', '0', '1', 6, '24')]
+independent three complete outer arrays 1009 full strict degree 3798 coprimality degree zero
+independent three complete outer arrays 1013 full strict degree 3798 coprimality degree zero

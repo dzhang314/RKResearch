@@ -1,0 +1,10 @@
+pi^8 coefficient depends on gamma only; its gcd with all three original sigma-resultants at pi=0 is constant
+original plane degrees (114, 72) (105, 64) exact gcd = numeric * gamma^5 * (36,12); L digest ec84045f635f8f402f907928b7c2a4130860207e7947ea4477edebf590232b51
+original three entire pi-resultants [((136, 73), '6fcff1fe5014f1bf7f01a2f82355c41f9836ac35be1277ea524b6c92943712df'), ((172, 96), 'ca4ea0a22f96775286a1aa9c06e8c40cbc3dfa09053a35fab4b0f65972de69a4'), ((177, 96), 'a0d3d4ed57f3414fc587479ef05bb76790ddc71b1e55af4a5e24a05caff7d332')]
+fixed sigma degrees 12 73 diagonal cap 4260 grid 8192 L1 bit bounds 114 445 coefficient bound exponent 13662 primes 441 modulus bits 13665
+centered exact CRT over 441 residues, 13665 bits
+complete original degree 4008 exact origin order 210 max coefficient bits 11417 centered padded hex digest c020d679d99b1138177b8ed56c3fae897cebb92c5ff3c4b70d90d188fcc720b4
+fresh original outer equispaced control 65537 [4261, [4258, 1, 2, 0]]
+fresh original outer equispaced control 786433 [4261, [4260, 0, 1, 0]]
+proof 1009 raw outer degrees [4008, 5134, 5194] strict leading/constant 519 13 first companion gcd degree 63 separator 1 full gcd degree 0
+proof 1013 raw outer degrees [4008, 5134, 5194] strict leading/constant 570 92 first companion gcd degree 63 separator 1 full gcd degree 0

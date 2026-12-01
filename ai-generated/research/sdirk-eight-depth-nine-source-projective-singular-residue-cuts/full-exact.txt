@@ -1,0 +1,2 @@
+whole place 1009 440 prior/vertical/singular/limiting-T/remaining geometric sizes 328 85 179 42 10
+whole place 1031 559 prior/vertical/singular/limiting-T/remaining geometric sizes 328 87 180 42 9

@@ -1,0 +1,1 @@
+kernel source: original weighted-leading integer Bezout, half-face product and all seven residues, two exact joint-centre counts

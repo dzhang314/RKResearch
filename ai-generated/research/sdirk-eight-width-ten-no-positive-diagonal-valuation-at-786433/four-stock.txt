@@ -1,0 +1,92 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+'RKCert.Portable.SDIRK8WidthTenNoPositiveValuation.sharedLeadingBezout' does not depend on any axioms
+'RKCert.Portable.SDIRK8WidthTenNoPositiveValuation.halfFaceProduct' does not depend on any axioms
+'RKCert.Portable.SDIRK8WidthTenNoPositiveValuation.halfFaceUnitResidues' does not depend on any axioms
+'RKCert.Portable.SDIRK8WidthTenNoPositiveValuation.jointCentreCounts' does not depend on any axioms
+RKCert.Portable.SDIRK8WidthTenNoPositiveValuation.sharedLeadingBezout :
+  RKCert.Portable.SDIRK8WidthTenNoPositiveValuation.addCoeffs
+      (RKCert.Portable.SDIRK8WidthTenNoPositiveValuation.mulCoeffs [-69, 65, -20, 2]
+        [-27501, 41475, -21554, 4654, -357])
+      (RKCert.Portable.SDIRK8WidthTenNoPositiveValuation.mulCoeffs [-608, 1148, -825, 284, -47, 3] [3121, -1754, 238]) =
+    [1, 0, 0, 0, 0, 0, 0, 0]
+RKCert.Portable.SDIRK8WidthTenNoPositiveValuation.halfFaceProduct :
+  RKCert.Portable.SDIRK8WidthTenNoPositiveValuation.mulCoeffs [-5040, 60, 1]
+      (RKCert.Portable.SDIRK8WidthTenNoPositiveValuation.mulCoeffs
+        (RKCert.Portable.SDIRK8WidthTenNoPositiveValuation.mulCoeffs [-56, 1] [-56, 1])
+        (RKCert.Portable.SDIRK8WidthTenNoPositiveValuation.mulCoeffs [126, 1] [126, 1])) =
+    [-250927165440, 7965941760, 36945216, -2246160, -5852, 200, 1]
+RKCert.Portable.SDIRK8WidthTenNoPositiveValuation.halfFaceUnitResidues :
+  List.map (fun z => z % 786433) [-250927165440, 7965941760, 36945216, -2246160, -5852, 200, 1] =
+    [11870, 161903, 769298, 113139, 780581, 200, 1]
+RKCert.Portable.SDIRK8WidthTenNoPositiveValuation.jointCentreCounts :
+  1 + 2 + 4 + 6 + 6 = 19 ∧ 5 + 3 * 2 + 2 * 3 + 6 = 23
+all four weighted face and exact centre arithmetic receipts imported
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+'RKCert.Portable.SDIRK8WidthTenNoPositiveValuation.sharedLeadingBezout' does not depend on any axioms
+'RKCert.Portable.SDIRK8WidthTenNoPositiveValuation.halfFaceProduct' does not depend on any axioms
+'RKCert.Portable.SDIRK8WidthTenNoPositiveValuation.halfFaceUnitResidues' does not depend on any axioms
+'RKCert.Portable.SDIRK8WidthTenNoPositiveValuation.jointCentreCounts' does not depend on any axioms
+RKCert.Portable.SDIRK8WidthTenNoPositiveValuation.sharedLeadingBezout :
+  RKCert.Portable.SDIRK8WidthTenNoPositiveValuation.addCoeffs
+      (RKCert.Portable.SDIRK8WidthTenNoPositiveValuation.mulCoeffs [-69, 65, -20, 2]
+        [-27501, 41475, -21554, 4654, -357])
+      (RKCert.Portable.SDIRK8WidthTenNoPositiveValuation.mulCoeffs [-608, 1148, -825, 284, -47, 3] [3121, -1754, 238]) =
+    [1, 0, 0, 0, 0, 0, 0, 0]
+RKCert.Portable.SDIRK8WidthTenNoPositiveValuation.halfFaceProduct :
+  RKCert.Portable.SDIRK8WidthTenNoPositiveValuation.mulCoeffs [-5040, 60, 1]
+      (RKCert.Portable.SDIRK8WidthTenNoPositiveValuation.mulCoeffs
+        (RKCert.Portable.SDIRK8WidthTenNoPositiveValuation.mulCoeffs [-56, 1] [-56, 1])
+        (RKCert.Portable.SDIRK8WidthTenNoPositiveValuation.mulCoeffs [126, 1] [126, 1])) =
+    [-250927165440, 7965941760, 36945216, -2246160, -5852, 200, 1]
+RKCert.Portable.SDIRK8WidthTenNoPositiveValuation.halfFaceUnitResidues :
+  List.map (fun z => z % 786433) [-250927165440, 7965941760, 36945216, -2246160, -5852, 200, 1] =
+    [11870, 161903, 769298, 113139, 780581, 200, 1]
+RKCert.Portable.SDIRK8WidthTenNoPositiveValuation.jointCentreCounts :
+  1 + 2 + 4 + 6 + 6 = 19 ∧ 5 + 3 * 2 + 2 * 3 + 6 = 23
+all four weighted face and exact centre arithmetic receipts imported
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'RKCert.Portable.SDIRK8WidthTenNoPositiveValuation.sharedLeadingBezout' does not depend on any axioms
+'RKCert.Portable.SDIRK8WidthTenNoPositiveValuation.halfFaceProduct' does not depend on any axioms
+'RKCert.Portable.SDIRK8WidthTenNoPositiveValuation.halfFaceUnitResidues' does not depend on any axioms
+'RKCert.Portable.SDIRK8WidthTenNoPositiveValuation.jointCentreCounts' does not depend on any axioms
+RKCert.Portable.SDIRK8WidthTenNoPositiveValuation.sharedLeadingBezout :
+  RKCert.Portable.SDIRK8WidthTenNoPositiveValuation.addCoeffs
+      (RKCert.Portable.SDIRK8WidthTenNoPositiveValuation.mulCoeffs [-69, 65, -20, 2]
+        [-27501, 41475, -21554, 4654, -357])
+      (RKCert.Portable.SDIRK8WidthTenNoPositiveValuation.mulCoeffs [-608, 1148, -825, 284, -47, 3] [3121, -1754, 238]) =
+    [1, 0, 0, 0, 0, 0, 0, 0]
+RKCert.Portable.SDIRK8WidthTenNoPositiveValuation.halfFaceProduct :
+  RKCert.Portable.SDIRK8WidthTenNoPositiveValuation.mulCoeffs [-5040, 60, 1]
+      (RKCert.Portable.SDIRK8WidthTenNoPositiveValuation.mulCoeffs
+        (RKCert.Portable.SDIRK8WidthTenNoPositiveValuation.mulCoeffs [-56, 1] [-56, 1])
+        (RKCert.Portable.SDIRK8WidthTenNoPositiveValuation.mulCoeffs [126, 1] [126, 1])) =
+    [-250927165440, 7965941760, 36945216, -2246160, -5852, 200, 1]
+RKCert.Portable.SDIRK8WidthTenNoPositiveValuation.halfFaceUnitResidues :
+  List.map (fun z => z % 786433) [-250927165440, 7965941760, 36945216, -2246160, -5852, 200, 1] =
+    [11870, 161903, 769298, 113139, 780581, 200, 1]
+RKCert.Portable.SDIRK8WidthTenNoPositiveValuation.jointCentreCounts :
+  1 + 2 + 4 + 6 + 6 = 19 ∧ 5 + 3 * 2 + 2 * 3 + 6 = 23
+all four weighted face and exact centre arithmetic receipts imported
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+'RKCert.Portable.SDIRK8WidthTenNoPositiveValuation.sharedLeadingBezout' does not depend on any axioms
+'RKCert.Portable.SDIRK8WidthTenNoPositiveValuation.halfFaceProduct' does not depend on any axioms
+'RKCert.Portable.SDIRK8WidthTenNoPositiveValuation.halfFaceUnitResidues' does not depend on any axioms
+'RKCert.Portable.SDIRK8WidthTenNoPositiveValuation.jointCentreCounts' does not depend on any axioms
+RKCert.Portable.SDIRK8WidthTenNoPositiveValuation.sharedLeadingBezout :
+  RKCert.Portable.SDIRK8WidthTenNoPositiveValuation.addCoeffs
+      (RKCert.Portable.SDIRK8WidthTenNoPositiveValuation.mulCoeffs [-69, 65, -20, 2]
+        [-27501, 41475, -21554, 4654, -357])
+      (RKCert.Portable.SDIRK8WidthTenNoPositiveValuation.mulCoeffs [-608, 1148, -825, 284, -47, 3] [3121, -1754, 238]) =
+    [1, 0, 0, 0, 0, 0, 0, 0]
+RKCert.Portable.SDIRK8WidthTenNoPositiveValuation.halfFaceProduct :
+  RKCert.Portable.SDIRK8WidthTenNoPositiveValuation.mulCoeffs [-5040, 60, 1]
+      (RKCert.Portable.SDIRK8WidthTenNoPositiveValuation.mulCoeffs
+        (RKCert.Portable.SDIRK8WidthTenNoPositiveValuation.mulCoeffs [-56, 1] [-56, 1])
+        (RKCert.Portable.SDIRK8WidthTenNoPositiveValuation.mulCoeffs [126, 1] [126, 1])) =
+    [-250927165440, 7965941760, 36945216, -2246160, -5852, 200, 1]
+RKCert.Portable.SDIRK8WidthTenNoPositiveValuation.halfFaceUnitResidues :
+  List.map (fun z => z % 786433) [-250927165440, 7965941760, 36945216, -2246160, -5852, 200, 1] =
+    [11870, 161903, 769298, 113139, 780581, 200, 1]
+RKCert.Portable.SDIRK8WidthTenNoPositiveValuation.jointCentreCounts :
+  1 + 2 + 4 + 6 + 6 = 19 ∧ 5 + 3 * 2 + 2 * 3 + 6 = 23
+all four weighted face and exact centre arithmetic receipts imported

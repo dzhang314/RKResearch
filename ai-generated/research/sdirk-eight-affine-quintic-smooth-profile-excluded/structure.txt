@@ -1,0 +1,2 @@
+degree-3 reproducing kernel and full marked C4 formula; squared norms 1 1/12 1/180 1/2800
+adjacent monic Wronskian is 1/2800; singular quintic exactly the affine multiple of monic L4

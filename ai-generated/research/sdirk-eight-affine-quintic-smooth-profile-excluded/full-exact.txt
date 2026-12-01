@@ -1,0 +1,32 @@
+constant exact gap True 4 True 0
+smooth quartic/free affine T nine-site literal seventh feasibility 30119 4375 True True []
+constant exact gap True 4 False 5
+smooth quartic/free affine T nine-site literal seventh feasibility 30119 4375 True False [((2, 4, 0, 2, 2), 40)]
+constant exact gap False 4 True 2
+smooth quartic/free affine T nine-site literal seventh feasibility 30119 4375 False True [((2, 4, 0, 2, 2), 16)]
+constant exact gap False 4 False 4
+smooth quartic/free affine T nine-site literal seventh feasibility 30119 4375 False False [((2, 4, 0, 2, 2), 32)]
+smooth quartic/free affine T nine-site literal seventh feasibility 30119 25744 True True []
+smooth quartic/free affine T nine-site literal seventh feasibility 30119 25744 True False [((2, 4, 0, 2, 2), 40)]
+smooth quartic/free affine T nine-site literal seventh feasibility 30119 25744 False True [((2, 4, 0, 2, 2), 16)]
+smooth quartic/free affine T nine-site literal seventh feasibility 30119 25744 False False [((2, 4, 0, 2, 2), 32)]
+smooth quartic/free affine T nine-site literal seventh feasibility 30137 8208 True True []
+smooth quartic/free affine T nine-site literal seventh feasibility 30137 8208 True False [((2, 4, 0, 2, 2), 40)]
+smooth quartic/free affine T nine-site literal seventh feasibility 30137 8208 False True [((2, 4, 0, 2, 2), 16)]
+smooth quartic/free affine T nine-site literal seventh feasibility 30137 8208 False False [((2, 4, 0, 2, 2), 32)]
+smooth quartic/free affine T nine-site literal seventh feasibility 30137 21929 True True []
+smooth quartic/free affine T nine-site literal seventh feasibility 30137 21929 True False [((2, 4, 0, 2, 2), 40)]
+smooth quartic/free affine T nine-site literal seventh feasibility 30137 21929 False True [((2, 4, 0, 2, 2), 16)]
+smooth quartic/free affine T nine-site literal seventh feasibility 30137 21929 False False [((2, 4, 0, 2, 2), 32)]
+smooth genuine-affine reverse seventh/fifth product norm receipt aav21929At30137 f6a29d04ca37c7a733a61a9db98921fed663b643087230d6efdc63aeb241a666
+smooth genuine-affine reverse seventh/fifth product norm receipt aav25744At30119 e4bfc24963ee42e8f128435cf0964a4fea8b4d3f3eb6f2327c40230876494369
+smooth genuine-affine reverse seventh/fifth product norm receipt aav4375At30119 7d5ae444adf530a85c45b6bd513a27f0acc6466b0175cee15a4ce4e28901cac9
+smooth genuine-affine reverse seventh/fifth product norm receipt aav8208At30137 1e5f768e2464469919b43b52e834ec17685c863c05112591f7cfd55756af1479
+smooth genuine-affine reverse seventh/fifth product norm receipt asv21929At30137 3e392d646999600c786edf12b75079d4693d97f5df247148e8693d5c57cb30a2
+smooth genuine-affine reverse seventh/fifth product norm receipt asv25744At30119 74713b7f3f55516e86227dfb484be2abcfeb5adf3a4d7242df8aa36e9b387759
+smooth genuine-affine reverse seventh/fifth product norm receipt asv4375At30119 aacb59cf4eebc04f6809f35ac717b1ab9805bde655142738a23add25630cb0af
+smooth genuine-affine reverse seventh/fifth product norm receipt asv8208At30137 277637be5a23c70fcae05300e5712e31bf53c79b0ea4bd202934be2e78c802ca
+smooth genuine-affine reverse seventh/fifth product norm receipt sav21929At30137 6cae7847958ea2c55beb7aba85feb2fb81cb17066288dfe30eb15f0c6691f5e3
+smooth genuine-affine reverse seventh/fifth product norm receipt sav25744At30119 c4760c19d963adbb129598d50e6f3c5427948fa8e05f5014a60803548821cf29
+smooth genuine-affine reverse seventh/fifth product norm receipt sav4375At30119 c4760c19d963adbb129598d50e6f3c5427948fa8e05f5014a60803548821cf29
+smooth genuine-affine reverse seventh/fifth product norm receipt sav8208At30137 6cae7847958ea2c55beb7aba85feb2fb81cb17066288dfe30eb15f0c6691f5e3

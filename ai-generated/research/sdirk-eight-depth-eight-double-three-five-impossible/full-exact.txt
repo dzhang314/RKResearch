@@ -1,0 +1,6 @@
+three original necessary tensor families, all irreducible bidegrees after only strict g and live 3u−2: [[(42, 36), (48, 36), (9, 9), (7, 3)], [(5, 3), (27, 3), (42, 18), (5, 3), (5, 3)], [(42, 36), (7, 3)]]
+p phase 73 64 35 6 long clocks [64, 10, 29, 72, 11] long endpoint products [44, 10, 69, 30, 3]
+placed weight 73 long actual defect square 34 short first five defects all nonzero; remaining five-node integral 42
+p phase 83 45 53 16 long clocks [45, 18, 74, 41, 37] long endpoint products [6, 9, 61, 5, 41]
+placed weight 83 long actual defect square 47 short first five defects all nonzero; remaining five-node integral 27
+two independent complete number-field places; both genuine 3/5 placements and the singular original weighted-defect split excluded

@@ -1,0 +1,2 @@
+literal complete place 73 g,u,v 64 35 6 full g and v gates; five local rows/columns; nonzero square 34 nonzero short third defects [57, 57] nonzero late five-node quadrature 42
+literal complete place 83 g,u,v 45 53 16 full g and v gates; five local rows/columns; nonzero square 47 nonzero short third defects [70, 70] nonzero late five-node quadrature 27

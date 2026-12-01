@@ -1,0 +1,1 @@
+True D1/D2 self conflict; at most four vertical off groups; four grade-pooling thresholds.

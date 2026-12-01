@@ -1,0 +1,5 @@
+Six exact Lobatto orthogonality moments, six proper root isolators and all six live effective weights.
+All 15 original first-two effective label pairs: their two quadratics have nonzero resultant, |resultant| > 10^-30.
+Resultant signs in lexicographic effective-label pair order: -++++-++--+++++
+All 30 original ordered b,c ghost-flat two-integral determinants have |determinant| > 10^-30.
+Ghost-flat signs in lexicographic ordered-pair order: ++++++++++-++++---+++---+++++-

@@ -1,0 +1,2 @@
+85 actual low inputs over Q(sqrt(15)): degree-four decoder, three restores, one-helper coefficient rank six.
+Exact last-proper endpoint taps and nonzero degree-two primitives; all live-count and marked Lagrange budgets.

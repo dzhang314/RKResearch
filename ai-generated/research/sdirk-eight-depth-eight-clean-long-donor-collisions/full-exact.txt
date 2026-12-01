@@ -1,0 +1,6 @@
+quadratic base place 151 47 D42 full irreducible 42, Frobenius guards 6,14,21,42
+quadratic base place 383 138 D42 full irreducible 42, Frobenius guards 6,14,21,42
+head 1009 571 895 short finite unit-cubic root 719 clocks [377, 868, 60, 426, 975, 352, 115] nonzero pivots [783, 951, 1003, 379, 403] source taps [491, 636, 323, 424]
+six true cases 1009 [('split', 799, 115, 828, 171, 201), ('split', 871, 599, 532, 717, 728), ('split', 588, 433, 32, 960, 129), ('split', 296, 374, 488, 779, 727), ('grade4', 853), ('grade4', 64)]
+head 1031 474 292 short finite unit-cubic root 573 clocks [546, 800, 693, 586, 299, 446, 740] nonzero pivots [318, 740, 240, 856, 25] source taps [254, 419, 230, 601]
+six true cases 1031 [('split', 782, 937, 981, 230, 274), ('split', 69, 505, 181, 443, 7), ('split', 559, 388, 273, 1025, 238), ('split', 457, 368, 294, 626, 903), ('grade4', 639), ('grade4', 474)]

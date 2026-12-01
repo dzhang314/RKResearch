@@ -1,0 +1,4 @@
+second divided difference: -49/72 + 7*sqrt(21)/72
+second divided difference: 7/9
+second divided difference: -49/72 - 7*sqrt(21)/72
+checked 3 exact gcds, 2 moments, 1 determinant, 7 Lobatto moments, 3 divided differences

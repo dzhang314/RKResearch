@@ -1,0 +1,9 @@
+dirk14-m6-two-two-live-bw-common-clock-silent-fourth-exterior-exclusion 6
+dirk14-m6-two-two-live-bw-common-clock-silent-raw13-terminal-repeat-exclusion 6
+dirk14-m6-two-two-live-bw-common-clock-silent-raw12-terminal-repeat-exclusion 6
+dirk14-m6-two-two-live-bw-common-clock-silent-eigenline-quotient-exclusion 8
+Verified 4 direct mathematical endpoint manifests and all entries.
+Universal Q(Σ) slopes and cleared square: seven exact alpha coefficients, three homogeneous pairs, including cleared Δ=0.
+signed rational three-head normalized square controls = 294; shared slope factorizations = 98
+signed seven-site affine barycentric checks = 15 (9 zero-numerator and 3 constant-numerator controls)
+Three distinct actual roots impossible. With separately pinned repeats and quotient, full original j=11 placement excluded.

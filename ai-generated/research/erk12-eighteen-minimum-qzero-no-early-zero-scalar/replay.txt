@@ -1,0 +1,4 @@
+prime=181 D roots=[52, 81, 91, 101, 130]; ordered pairs=20
+three constant equations rank 3; four homogeneous cubic rows rank 4 in every pair
+prime=491 D roots=[45, 232, 246, 260, 447]; ordered pairs=20
+three constant equations rank 3; four homogeneous cubic rows rank 4 in every pair

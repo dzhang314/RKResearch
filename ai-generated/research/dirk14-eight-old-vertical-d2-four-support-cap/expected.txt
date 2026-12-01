@@ -1,0 +1,1 @@
+Four physical support labels give the complete four-pad flag; the direct saturated proper-repeat test is nonzero.

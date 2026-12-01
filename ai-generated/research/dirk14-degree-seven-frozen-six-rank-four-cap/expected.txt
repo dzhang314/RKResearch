@@ -1,0 +1,3 @@
+Literal normalized six rows, true C(2), four inherited live dirty clocks, and exact rank-four height cubic verified.
+Dirty seventh: exact noncollision low pivot, two certified actual rank-four residuals with coprime quotients, and same-(clock,height) collisions excluded by decoder rank.
+Quiet seventh: actual zero-input scalar primitive tests give p and p' independent at every x outside {0,1}; at 0 or 1 the decoder rows alias.

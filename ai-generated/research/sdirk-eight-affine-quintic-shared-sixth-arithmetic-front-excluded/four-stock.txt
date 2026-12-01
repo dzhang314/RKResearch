@@ -1,0 +1,144 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.commonLinearDet (a b c d n : Int) (h : a * n + b = 0)
+  (k : c * n + d = 0) : a * d - b * c = 0
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit0 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 791 847 664 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit1 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 153 765 116 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit2 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 426 964 407 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit3 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 462 273 125 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit4 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 913 515 466 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit5 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 447 465 206 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit6 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 740 15 11 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit7 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 663 487 320 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit8 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 29 174 5 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit9 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 22 688 15 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit10 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 834 369 305 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit11 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 82 726 59 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit12 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 24 967 23 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit13 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 730 264 191 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit14 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 668 216 143 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit15 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 839 825 686 = true
+17 determinant and norm receipts publicly imported
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.commonLinearDet (a b c d n : Int) (h : a * n + b = 0)
+  (k : c * n + d = 0) : a * d - b * c = 0
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit0 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 791 847 664 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit1 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 153 765 116 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit2 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 426 964 407 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit3 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 462 273 125 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit4 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 913 515 466 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit5 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 447 465 206 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit6 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 740 15 11 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit7 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 663 487 320 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit8 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 29 174 5 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit9 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 22 688 15 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit10 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 834 369 305 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit11 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 82 726 59 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit12 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 24 967 23 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit13 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 730 264 191 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit14 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 668 216 143 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit15 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 839 825 686 = true
+17 determinant and norm receipts publicly imported
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.commonLinearDet (a b c d n : Int) (h : a * n + b = 0)
+  (k : c * n + d = 0) : a * d - b * c = 0
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit0 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 791 847 664 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit1 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 153 765 116 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit2 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 426 964 407 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit3 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 462 273 125 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit4 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 913 515 466 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit5 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 447 465 206 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit6 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 740 15 11 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit7 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 663 487 320 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit8 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 29 174 5 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit9 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 22 688 15 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit10 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 834 369 305 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit11 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 82 726 59 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit12 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 24 967 23 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit13 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 730 264 191 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit14 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 668 216 143 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit15 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 839 825 686 = true
+17 determinant and norm receipts publicly imported
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.commonLinearDet (a b c d n : Int) (h : a * n + b = 0)
+  (k : c * n + d = 0) : a * d - b * c = 0
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit0 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 791 847 664 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit1 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 153 765 116 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit2 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 426 964 407 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit3 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 462 273 125 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit4 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 913 515 466 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit5 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 447 465 206 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit6 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 740 15 11 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit7 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 663 487 320 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit8 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 29 174 5 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit9 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 22 688 15 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit10 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 834 369 305 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit11 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 82 726 59 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit12 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 24 967 23 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit13 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 730 264 191 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit14 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 668 216 143 = true
+RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.unit15 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedSixthArithmetic.normUnit 839 825 686 = true
+17 determinant and norm receipts publicly imported

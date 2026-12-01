@@ -1,0 +1,8 @@
+arithmetic sixth 1 [['star', 0, 0, 0], ['arith', 0, 0, 0]]
+arithmetic sixth 1 [['star', 0, 0, 0], ['arith', 0, 0, 0]]
+arithmetic sixth 1 [['star', 0, 0, 0], ['arith', 0, 0, 0]]
+arithmetic sixth 2 [['star', 0, 0, 0], ['arith', 0, 0, 0]]
+arithmetic sixth 2 [['star', 0, 0, 0], ['arith', 0, 0, 0]]
+arithmetic sixth 3 [['star', 0, 0, 0], ['arith', 0, 0, 0]]
+arithmetic sixth 243 [['star', 0, 0, 0], ['arith', 0, 0, 0]]
+arithmetic sixth 282 [['star', 0, 0, 0], ['arith', 0, 0, 0]]

@@ -1,0 +1,13 @@
+exact head-only exception passed: arithmetic-lost-fifth-slope-closed check_lost_fifth_slope.py
+exact head-only exception passed: arithmetic-early-rank-closed check_arithmetic_early_rank.py
+exact head-only exception passed: arithmetic-total-multiplier-loss-closed check_total_closed.py
+exact head-only exception passed: arithmetic-regular-finite check_pencil_drop.py
+exact arithmetic head scalar fingerprint 6f98464b9fd52d531c28306c4bdd2604005daaca37ad926dc25847420ee7ba60: original 4396, paid 3721, locator 12 squared and complement 3697; local 559=24+535, leading units in degrees 30,2,1
+arithmetic 1 continued mark unit True rear/degree/xidegree/resultant-norm [('star', 2, 4, 791), ('arith', 5, 4, 153)]
+arithmetic 1 continued mark unit True rear/degree/xidegree/resultant-norm [('star', 2, 4, 426), ('arith', 5, 4, 462)]
+arithmetic 1 continued mark unit True rear/degree/xidegree/resultant-norm [('star', 2, 4, 913), ('arith', 5, 4, 447)]
+arithmetic 2 continued mark unit True rear/degree/xidegree/resultant-norm [('star', 2, 4, 740), ('arith', 5, 4, 663)]
+arithmetic 2 continued mark unit True rear/degree/xidegree/resultant-norm [('star', 2, 4, 29), ('arith', 5, 4, 22)]
+arithmetic 3 continued mark unit True rear/degree/xidegree/resultant-norm [('star', 2, 4, 834), ('arith', 5, 4, 82)]
+arithmetic 243 continued mark unit True rear/degree/xidegree/resultant-norm [('star', 2, 4, 24), ('arith', 5, 4, 730)]
+arithmetic 282 continued mark unit True rear/degree/xidegree/resultant-norm [('star', 2, 4, 668), ('arith', 5, 4, 839)]

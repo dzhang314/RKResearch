@@ -1,0 +1,8 @@
+493eac91174d954f6b94d766ab6e842a78d170daacdaf0d75d02f10f0e725edb  README.md
+54da34e02aa6c4b6c1c1a780ce1264aec37e4b3db75921f0eb4976dab3ad0125  replay.py
+c5a0370f4ed80cfa4e5e7c5e5f0da921f28cdbb1d2d6f5a45401dc7526f0cfff  expected.txt
+1b05607514d065463148d0e0e1d321f1b882c31ddab825d95c66d548b5a10eaf  ../dirk14-degree-six-reversible-quadratic-old-root/README.md
+c4cb0320fea911128398f92ae7f6bb34ac35291f61c50059dbdd54c193f4fa4a  ../dirk14-degree-six-reversible-quadratic-old-root/root.py
+4f95676ad129ef4d27b483894d2a46e9235b2e1f173c1e48c9a1cb3c105668d6  ../dirk14-degree-six-reversible-quadratic-old-root/gate.py
+689bcf82933fca2ef5508bebd35836b050a798989ade4d88c03a112669cbd7b0  ../dirk14-degree-six-reversible-quadratic-three-rows/README.md
+aebf22cf09b2525d74d8f12a1da9d7482b2463fa50f8ef5d58b086ad02b9d9bc  ../dirk14-degree-six-reversible-quadratic-three-rows/replay.py

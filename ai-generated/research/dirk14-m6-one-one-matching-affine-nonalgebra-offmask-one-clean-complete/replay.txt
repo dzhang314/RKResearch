@@ -1,0 +1,9 @@
+dirk14-m6-one-one-matching-affine-nonalgebra-offmask-proper-profile 6
+dirk14-m6-one-one-matching-affine-nonalgebra-mask-complete 6
+dirk14-m6-one-one-matching-affine-nonalgebra-raw-boundaries 5
+dirk14-m6-one-one-node-local-constant-gram-clean-exits 6
+Verified 4 direct mathematical endpoint manifests and all entries.
+1237 all 30 proper clean/pole placements; short-five and 36x36 products [931, 374] gate stream sha256 e581c734e335045c5c7a780675b8970abd153a95a464a3db215b6e6ce07363ab
+1361 all 30 proper clean/pole placements; short-five and 36x36 products [432, 1063] gate stream sha256 650c72a89f4f72355a0bfd2e58c8939929d340a0f19f55414c5600c6d472acd3
+202751 all 30 proper clean/pole placements; short-five and 36x36 products [165036, 128459] gate stream sha256 aaf8a6f147aaf54397282b521a954ff272957988e0e59222308f6c3e5e926ef8
+202987 all 30 proper clean/pole placements; short-five and 36x36 products [131570, 28590] gate stream sha256 5cd8dfc6993c5e5ee800f1087a716fc97f5b045ba06dc0a18858a7ed355b4a82

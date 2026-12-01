@@ -1,0 +1,2 @@
+'SuffixLedgerReceipt.exactRestoreMoments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SuffixLedgerReceipt.exactMonomialFactors' depends on axioms: [propext, Classical.choice, Quot.sound]

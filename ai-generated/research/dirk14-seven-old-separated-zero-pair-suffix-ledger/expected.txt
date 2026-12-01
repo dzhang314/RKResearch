@@ -1,0 +1,4 @@
+Exact suffixes 6/7/8/9: power, rank-one/rank-zero, and full Hankel branches audited.
+Real narrow scalar fixture exits at its genuine fourth ordinary contact.
+Actual restored raw prefix conservation for all 7 defects, h/g/k; 20 original row sums and all weighted lifts.
+Conservation test has no asserted high targets or rooted order.

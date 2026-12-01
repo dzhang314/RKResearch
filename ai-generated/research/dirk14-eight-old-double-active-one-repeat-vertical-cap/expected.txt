@@ -1,0 +1,2 @@
+Exact Simpson first-normal calibration and no separated second normal with pooled-zero T.
+Both diffuse-T cases end in exact scalar determinants with collision roots only.

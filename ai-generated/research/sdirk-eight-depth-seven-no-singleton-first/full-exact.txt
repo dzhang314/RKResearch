@@ -1,0 +1,4 @@
+first-clock 4153b66e10dd2e061a56df03f066b4bb581a5d9ab08fdab0ca34336ad62a2b09 and four Lagrange supports with five live endpoint pivots in original degree-42 field
+actual paid 8! b^T N^3 d^2 nonzero: original remainder degree 41 ascending rational checksum 9351660c33d80c64f55c316cc1ff5b5cb2f3bd4849eb2d5fc2adb4d702f09ca5
+reduction 101 17 clocks [17, 25, 33, 76, 53] last row [56, 28, 92, 55, 20] defects [94, 97, 96, 46, 53] moment 90
+reduction 103 3 clocks [3, 32, 61, 41, 56] last row [37, 1, 48, 81, 87] defects [56, 83, 52, 90, 6] moment 86

@@ -1,0 +1,2 @@
+literal 101 17 unique finite control clocks (17, 25, 33, 76, 53) quadrature-propagated rows [[], [8], [59, 58], [33, 10, 16], [89, 78, 4, 67]] signed final row [56, 28, 92, 55, 20] true scaled defect-square 90
+literal 103 3 unique finite control clocks (3, 32, 61, 41, 56) quadrature-propagated rows [[], [29], [31, 27], [14, 1, 23], [84, 94, 76, 5]] signed final row [37, 1, 48, 81, 87] true scaled defect-square 86

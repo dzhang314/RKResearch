@@ -1,0 +1,3 @@
+Active eighth: all 72 original scalar/marked reads checked as exact rational functions of its actual self.
+Both pivots, actual seventh tap, h8, U8 and eight-source rank are live on [−1/2,−1/3]; all row poles excluded by exact Bernstein signs.
+Unique exact real cubic root on (−1/2,−1/3): original eighth Ahat U=0, with Ahat U independent of h P3+R U on the literal prefix.

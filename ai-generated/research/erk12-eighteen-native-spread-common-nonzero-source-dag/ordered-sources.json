@@ -1,0 +1,205 @@
+{
+  "version": 1,
+  "baseline": "36164c62626c9721b00c46c11a46d2b1ba6d8ebd",
+  "relativeTo": "ai-generated/research",
+  "lean": {
+    "release": "4.36.0",
+    "commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+  },
+  "projectImportsAlreadyInBaseline": {
+    "ERK12NativeAnchoredOneFreeSurjection": {
+      "source": "ai-generated/research/erk12-native-anchored-one-free-surjection/ERK12NativeAnchoredOneFreeSurjection.lean",
+      "sha256": "103396f5ff86980d456f6fb5cfabd27df21c07dc345e30613ceff7d08d25eeaf"
+    },
+    "ERK12NativeCommonConsecutivePaidOpeningsExit": {
+      "source": "ai-generated/research/erk12-native-common-consecutive-paid-openings-exit/ERK12NativeCommonConsecutivePaidOpeningsExit.lean",
+      "sha256": "6ee4389ee339fd297f6c95fce0315b8e066df5fded001b2b1073a94c3aac9415"
+    },
+    "ERK12NativeFixedOneFreeOpeningExit": {
+      "source": "ai-generated/research/erk12-native-fixed-one-free-opening-exit/ERK12NativeFixedOneFreeOpeningExit.lean",
+      "sha256": "115beb256f944c9b8e334491ecfc0314150da7a428f2cfd28f8b318a1ef0e566"
+    },
+    "ERK12NativeFixedSmallFlagEndpoint": {
+      "source": "ai-generated/research/erk12-native-fixed-small-flag-endpoint/ERK12NativeFixedSmallFlagEndpoint.lean",
+      "sha256": "8b83fb31122432bfd1b47b98c108976e67681b340a344f7191202b149e23930a"
+    },
+    "ERK12NativeOneFreeConstantShiftExit": {
+      "source": "ai-generated/research/erk12-native-one-free-constant-shift-exit/ERK12NativeOneFreeConstantShiftExit.lean",
+      "sha256": "184fc0a68c6f011f7529c5a67166870904fd97162d3154f616933797ada908e6"
+    },
+    "ERK12NativeOneFreeLinearShiftExit": {
+      "source": "ai-generated/research/erk12-native-one-free-linear-shift-exit/ERK12NativeOneFreeLinearShiftExit.lean",
+      "sha256": "133f68f847136accf81ff0fde28deb94a5c7235806834c0949b51c16a1683196"
+    },
+    "ERK12NativeRealFullSmallFlagSwitch": {
+      "source": "ai-generated/research/erk12-native-real-full-small-flag-switch/ERK12NativeRealFullSmallFlagSwitch.lean",
+      "sha256": "2bcfdfba1c48a4e4c33d1ddbacfc4ada562e3c3ea389728c6e76b400a2103852"
+    },
+    "ERK12NativeTwoFreePayoutOneParameter": {
+      "source": "ai-generated/research/erk12-native-two-free-payout-one-parameter/ERK12NativeTwoFreePayoutOneParameter.lean",
+      "sha256": "46d96c9f1929fcb3b041595a41cc3464c66fa7a59b03f94e9e3c58e490e7c7a2"
+    },
+    "ERK12WidthEighteenQZeroRealModels": {
+      "source": "ai-generated/research/erk12-eighteen-native-qzero-five-constants/ERK12WidthEighteenQZeroRealModels.lean",
+      "sha256": "964b8a575d002aa06f88794be0439979c8f3fa9b660625ab87bc112380edf92d"
+    },
+    "ERK12WidthEighteenSpreadCommonFreeResidualForeign": {
+      "source": "ai-generated/research/erk12-eighteen-native-spread-common-free-residual-foreign/ERK12WidthEighteenSpreadCommonFreeResidualForeign.lean",
+      "sha256": "7a3984aa1379a63fcecfe0baa5ea6ced01954e48d052afbe0418bb0e25b90387"
+    },
+    "ERK12WidthEighteenSpreadCommonMixedMaskPaid": {
+      "source": "ai-generated/research/erk12-eighteen-native-spread-common-mixed-mask-paid/ERK12WidthEighteenSpreadCommonMixedMaskPaid.lean",
+      "sha256": "9bc3ceb50e2602657fb52afc1752eb2fb3f6ef3131fe9e18ff87722ad4ca0b5d"
+    },
+    "ERK12WidthEighteenSpreadCommonOpeningOverrun": {
+      "source": "ai-generated/research/erk12-eighteen-native-spread-common-opening-overrun/ERK12WidthEighteenSpreadCommonOpeningOverrun.lean",
+      "sha256": "e4e5a40dc07c94089c2ff8a7f3ccece7f477304757d70a6327b47530d8d35112"
+    },
+    "ERK12WidthEighteenSpreadCommonOpeningScheme": {
+      "source": "ai-generated/research/erk12-eighteen-native-spread-common-opening-scheme/ERK12WidthEighteenSpreadCommonOpeningScheme.lean",
+      "sha256": "ca6bae821e77572683476e4970041b67d88b0b1b2db2c3f88711818f697770d4"
+    },
+    "ERK12WidthEighteenSpreadCommonScalarTransition": {
+      "source": "ai-generated/research/erk12-eighteen-native-spread-common-scalar-transition/ERK12WidthEighteenSpreadCommonScalarTransition.lean",
+      "sha256": "039591028c711e3262281c759782d44f00083767a74a02ad97411f0c4d195f80"
+    },
+    "ERK12WidthEighteenSpreadCommonSplitEvents": {
+      "source": "ai-generated/research/erk12-eighteen-native-spread-common-split-events/ERK12WidthEighteenSpreadCommonSplitEvents.lean",
+      "sha256": "8ef43dace99c4752aebd516237dcd88af88401eb98c712c3d8776a19b3874b4f"
+    },
+    "ERK12WidthEighteenVisibleDelayedFrame": {
+      "source": "ai-generated/research/erk12-eighteen-native-visible-delayed-frame/ERK12WidthEighteenVisibleDelayedFrame.lean",
+      "sha256": "34a698fd2abb64ab00618e93da0562e18d3d2f5066535db21c531cb63ca9397d"
+    },
+    "ERKNativeCommonCentralEventGeometry": {
+      "source": "ai-generated/research/erk-native-common-central-event-geometry/ERKNativeCommonCentralEventGeometry.lean",
+      "sha256": "1f42388e2ed59438d07a573b0d2f3b019225fbf7200af270abe7f1665ac8277e"
+    },
+    "ERKNativeCommonCentralFreeBudget": {
+      "source": "ai-generated/research/erk-native-common-central-free-budget/ERKNativeCommonCentralFreeBudget.lean",
+      "sha256": "fba3391115b1d1b307b6921def8aded73288ed31b814cd610f903d1deb13dda5"
+    },
+    "ERKNativeFiniteClockSaturatedNumerator": {
+      "source": "ai-generated/research/erk-native-finite-clock-saturated-numerator/ERKNativeFiniteClockSaturatedNumerator.lean",
+      "sha256": "614973ff38b1ad756a6cda0b1f5ba2c6159af3ad67f20b40a73f3d8326733059"
+    },
+    "ERKNativeTwoCommonOpeningSets": {
+      "source": "ai-generated/research/erk-native-two-common-opening-sets/ERKNativeTwoCommonOpeningSets.lean",
+      "sha256": "2c4acb605470604194300cfbfd834d8febb2fef448444211e5411fb23af16dc7"
+    }
+  },
+  "directExternalImportsOfDelta": [],
+  "orderedSources": [
+    {
+      "module": "ERK12WidthEighteenSpreadCommonAllBegunResidualFlag",
+      "source": "erk12-eighteen-native-spread-common-center-two-free/ERK12WidthEighteenSpreadCommonAllBegunResidualFlag.lean",
+      "sha256": "f153f037d96623f02c79a79294239899b15cf8a5a2530c27059040cf89e6391b",
+      "imports": [
+        "ERK12WidthEighteenSpreadCommonScalarTransition"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenSpreadCommonAllBegunEmptySupport",
+      "source": "erk12-eighteen-native-spread-common-center-zero-free/ERK12WidthEighteenSpreadCommonAllBegunEmptySupport.lean",
+      "sha256": "bfafb82f3b8abaf0661b6d084d034360ada4ca5becc82677579339646a0c04dd",
+      "imports": [
+        "ERK12WidthEighteenSpreadCommonAllBegunResidualFlag",
+        "ERK12WidthEighteenSpreadCommonFreeResidualForeign"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenSpreadCommonAllBegunLinearFull",
+      "source": "erk12-eighteen-native-spread-common-center-zero-free/ERK12WidthEighteenSpreadCommonAllBegunLinearFull.lean",
+      "sha256": "c9ec27b179e9ea385d9e13bc11273e4959e4131eea449ede315b58bba6cf550a",
+      "imports": [
+        "ERK12WidthEighteenSpreadCommonAllBegunEmptySupport"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenSpreadCommonZeroFreeReal",
+      "source": "erk12-eighteen-native-spread-common-center-zero-free/ERK12WidthEighteenSpreadCommonZeroFreeReal.lean",
+      "sha256": "c41a0d3ee7c1ad71d0bc0ad31081e68a1f06e2ba3155cd7e16f0fa84b1547373",
+      "imports": [
+        "ERK12WidthEighteenSpreadCommonAllBegunLinearFull",
+        "ERKNativeCommonCentralEventGeometry",
+        "ERK12NativeRealFullSmallFlagSwitch",
+        "ERK12NativeAnchoredOneFreeSurjection",
+        "ERK12NativeFixedOneFreeOpeningExit",
+        "ERK12NativeFixedSmallFlagEndpoint"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenSpreadCommonOneFreeResidualFlag",
+      "source": "erk12-eighteen-native-spread-common-one-free-timing/ERK12WidthEighteenSpreadCommonOneFreeResidualFlag.lean",
+      "sha256": "e4fa8b7805bbeb202e62ce6d1bf5a5dd9bd2a2a2099378382369c335b392a2b3",
+      "imports": [
+        "ERK12WidthEighteenSpreadCommonScalarTransition"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenSpreadCommonOneFreeSmallResidualFalse",
+      "source": "erk12-eighteen-native-spread-common-one-free-timing/ERK12WidthEighteenSpreadCommonOneFreeSmallResidualFalse.lean",
+      "sha256": "36f44ca217cee63fde9c1a8403063a7d145864d5a9b677dbb30ad3a8237c9f61",
+      "imports": [
+        "ERK12WidthEighteenSpreadCommonOneFreeResidualFlag",
+        "ERK12WidthEighteenSpreadCommonFreeResidualForeign",
+        "ERK12NativeOneFreeConstantShiftExit",
+        "ERK12NativeOneFreeLinearShiftExit"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenSpreadCommonOneFreeTiming",
+      "source": "erk12-eighteen-native-spread-common-one-free-timing/ERK12WidthEighteenSpreadCommonOneFreeTiming.lean",
+      "sha256": "9f8036b4a117f7d51d8893d96b7cb140dd7f57eefd0304525b1de8f7f4729275",
+      "imports": [
+        "ERK12WidthEighteenSpreadCommonOneFreeSmallResidualFalse",
+        "ERKNativeCommonCentralEventGeometry",
+        "ERKNativeTwoCommonOpeningSets"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenSpreadCommonOneFreeCentralFalse",
+      "source": "erk12-eighteen-native-spread-common-nonzero-real/ERK12WidthEighteenSpreadCommonOneFreeCentralFalse.lean",
+      "sha256": "e9046aeb405b7a593e2672bd624cb2bbb280eaf9eea75b267efe4298bbaa68c2",
+      "imports": [
+        "ERK12WidthEighteenSpreadCommonOneFreeTiming",
+        "ERK12NativeCommonConsecutivePaidOpeningsExit"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenSpreadCommonTwoFreePaidExclusion",
+      "source": "erk12-eighteen-native-spread-common-center-two-free/ERK12WidthEighteenSpreadCommonTwoFreePaidExclusion.lean",
+      "sha256": "81949c9ece0a6f702a520cd3bcb31a2a96c15f160c2172f2c823db9e10b19454",
+      "imports": [
+        "ERK12WidthEighteenSpreadCommonMixedMaskPaid",
+        "ERKNativeFiniteClockSaturatedNumerator",
+        "ERK12NativeTwoFreePayoutOneParameter"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenSpreadCommonCentralTwoFalse",
+      "source": "erk12-eighteen-native-spread-common-center-two-free/ERK12WidthEighteenSpreadCommonCentralTwoFalse.lean",
+      "sha256": "5ea1e83540735858f5159e2a26eb47f8a2cb6825b81f05295db3c826f2e5231d",
+      "imports": [
+        "ERK12WidthEighteenSpreadCommonOpeningOverrun",
+        "ERK12WidthEighteenSpreadCommonTwoFreePaidExclusion",
+        "ERKNativeCommonCentralFreeBudget"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenSpreadCommonNonzeroReal",
+      "source": "erk12-eighteen-native-spread-common-nonzero-real/ERK12WidthEighteenSpreadCommonNonzeroReal.lean",
+      "sha256": "648fe427bba7a09e18cf90584ef557fa9eabc5d89d95a9e10b58e46e3498eb3e",
+      "imports": [
+        "ERK12WidthEighteenSpreadCommonZeroFreeReal",
+        "ERK12WidthEighteenSpreadCommonOneFreeCentralFalse",
+        "ERK12WidthEighteenSpreadCommonCentralTwoFalse",
+        "ERK12WidthEighteenSpreadCommonOpeningScheme",
+        "ERK12WidthEighteenSpreadCommonSplitEvents",
+        "ERK12WidthEighteenQZeroRealModels",
+        "ERK12WidthEighteenVisibleDelayedFrame"
+      ]
+    }
+  ]
+}

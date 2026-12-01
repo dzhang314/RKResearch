@@ -1,0 +1,8 @@
+both actual profile readouts force D*t+r*(r+1)=0; singular D excluded exactly
+original fourth-receiver one-donor determinant eliminates every distinct live s
+D [(132*s**4 - 198*s**3 + 102*s**2 - 16*s + 1)/6, (132*s**4 - 198*s**3 + 105*s**2 - 19*s + 1)/12, (132*s**4 - 194*s**3 + 101*s**2 - 19*s + 1)/20, (137*s**4 - 199*s**3 + 101*s**2 - 19*s + 1)/30]
+Moments determinant factors -(17424*s**8 - 49104*s**7 + 56628*s**6 - 33456*s**5 + 10527*s**4 - 1746*s**3 + 187*s**2 - 20*s + 1)/720
+root/contact resultant factors [(8, 2), (24, 1)]
+weight equation degree 13
+weight resultant factors [(16, 1), (16, 1), (24, 1), (56, 1)]
+common (1, [])

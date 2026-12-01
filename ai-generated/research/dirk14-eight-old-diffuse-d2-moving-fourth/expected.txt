@@ -1,0 +1,3 @@
+Exact moving fourth proper row, true D0–D5 and three marked actions on all five physical reverse rows.
+The actual next two mark differences have no separated common root in this moving pencil, including its polar specialization.
+At z=3: exact signed degree-13 attachment, five real filler roots and all 13 scalar masses live; true diffuse BP7 cofactor.

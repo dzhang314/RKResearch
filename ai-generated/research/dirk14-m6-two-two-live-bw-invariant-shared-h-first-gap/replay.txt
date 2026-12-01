@@ -1,0 +1,4 @@
+dirk14-m6-two-two-live-bw-invariant-fourth-first-head 6
+dirk14-m6-two-two-live-bw-gram-formal-clean-profile 6
+Verified 2 direct mathematical endpoint manifests and all entries.
+Physical mask moment determinacy and local hyperplane occupancy 192 4

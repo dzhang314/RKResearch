@@ -1,0 +1,2 @@
+literal factorial calibration at 1009 4 440 all 1 factors; unnormalized prefixes, marked nodal row reads, 14 joint unknowns, 5 independent source-linear checks and both impossible nonzero squares
+literal factorial calibration at 97 3 84 all 3 factors; unnormalized prefixes, marked nodal row reads, 14 joint unknowns, 5 independent source-linear checks and both impossible nonzero squares

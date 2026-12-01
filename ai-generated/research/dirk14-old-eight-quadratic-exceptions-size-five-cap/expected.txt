@@ -1,0 +1,2 @@
+Exact shifted (1,1) degree-six Jacobi orthogonality and degree-36 old-ratio resultant gcd one.
+Actual size-five and size-six source degrees and signed terminal/integral budgets.

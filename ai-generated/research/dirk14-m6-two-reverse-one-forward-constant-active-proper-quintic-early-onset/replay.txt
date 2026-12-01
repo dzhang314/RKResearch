@@ -1,0 +1,29 @@
+dirk14-m6-two-reverse-one-forward-constant-active-proper-quintic-first-irregular 5
+dirk14-m6-two-reverse-one-forward-constant-active-origin-zero-scalar-exclusion 5
+dirk14-m6-two-reverse-one-forward-constant-fifth-zero-gap 6
+dirk14-m6-two-reverse-one-forward-constant-eighth-clean-complete 6
+Verified 4 direct mathematical endpoint manifests and all entries.
+1237, a=184: 16 components, 190 weighted roots; quotient norm (20) and padded resultant (40), Newton/Lagrange agree
+1237, a=435: 14 components, 190 weighted roots; quotient norm (20) and padded resultant (40), Newton/Lagrange agree
+1237, a=507: 19 components, 190 weighted roots; quotient norm (20) and padded resultant (40), Newton/Lagrange agree
+1237, a=731: 7 components, 190 weighted roots; quotient norm (20) and padded resultant (40), Newton/Lagrange agree
+1237, a=803: 10 components, 190 weighted roots; quotient norm (20) and padded resultant (40), Newton/Lagrange agree
+1237, a=1054: 10 components, 190 weighted roots; quotient norm (20) and padded resultant (40), Newton/Lagrange agree
+1361, a=228: 4 components, 190 weighted roots; quotient norm (20) and padded resultant (40), Newton/Lagrange agree
+1361, a=425: 14 components, 190 weighted roots; quotient norm (20) and padded resultant (40), Newton/Lagrange agree
+1361, a=610: 3 components, 190 weighted roots; quotient norm (20) and padded resultant (40), Newton/Lagrange agree
+1361, a=752: 21 components, 190 weighted roots; quotient norm (20) and padded resultant (40), Newton/Lagrange agree
+1361, a=937: 14 components, 190 weighted roots; quotient norm (20) and padded resultant (40), Newton/Lagrange agree
+1361, a=1134: 12 components, 190 weighted roots; quotient norm (20) and padded resultant (40), Newton/Lagrange agree
+202751, a=8122: 21 components, 190 weighted roots; quotient norm (20) and padded resultant (40), Newton/Lagrange agree
+202751, a=39185: 17 components, 190 weighted roots; quotient norm (20) and padded resultant (40), Newton/Lagrange agree
+202751, a=86172: 12 components, 190 weighted roots; quotient norm (20) and padded resultant (40), Newton/Lagrange agree
+202751, a=116580: 18 components, 190 weighted roots; quotient norm (20) and padded resultant (40), Newton/Lagrange agree
+202751, a=163567: 13 components, 190 weighted roots; quotient norm (20) and padded resultant (40), Newton/Lagrange agree
+202751, a=194630: 31 components, 190 weighted roots; quotient norm (20) and padded resultant (40), Newton/Lagrange agree
+202987, a=9318: 15 components, 190 weighted roots; quotient norm (20) and padded resultant (40), Newton/Lagrange agree
+202987, a=19286: 16 components, 190 weighted roots; quotient norm (20) and padded resultant (40), Newton/Lagrange agree
+202987, a=22445: 19 components, 190 weighted roots; quotient norm (20) and padded resultant (40), Newton/Lagrange agree
+202987, a=180543: 13 components, 190 weighted roots; quotient norm (20) and padded resultant (40), Newton/Lagrange agree
+202987, a=183702: 18 components, 190 weighted roots; quotient norm (20) and padded resultant (40), Newton/Lagrange agree
+202987, a=193670: 11 components, 190 weighted roots; quotient norm (20) and padded resultant (40), Newton/Lagrange agree

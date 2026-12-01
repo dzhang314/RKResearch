@@ -1,0 +1,8 @@
+old origin and co-site endpoint unchanged, with separate dirty and pure coordinate
+row 11 octic: unique root in [6382/100000, 6384/100000], all 9 raw pivots live
+row 12: all 10 causal hard pivots live; tap to row 11 nonzero
+square 12-feature decoder, actual old rank loss, and X*rho6=lambda*Lambda8 on all five pure sites
+actual affine seventh-moment closure: fixed c=7/8 excluded
+moved pure row: isolated in 79/100<c<4/5, live 4 and 10 pivots
+both old high moments remain paid; true Jacobi5+Jacobi6 contact and rank12
+candidate shared proper s>1/5 and first off 3s distinct from all old copy clocks

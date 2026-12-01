@@ -1,0 +1,52 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+'RKCert.Portable.SDIRK8WidthTenTwoAndCollisionDiagonals.localJacobianUnits' does not depend on any axioms
+'RKCert.Portable.SDIRK8WidthTenTwoAndCollisionDiagonals.boundaryEmbeddingCounts' does not depend on any axioms
+RKCert.Portable.SDIRK8WidthTenTwoAndCollisionDiagonals.localJacobianUnits :
+  16139 * 9593 % 100403 = 1 ∧
+    97579 * 5744 % 100537 = 1 ∧
+      52470 * 99132 % 100003 = 1 ∧ 68493 * 91581 % 100151 = 1 ∧ 91733 * 47970 % 100003 = 1 ∧ 12622 * 33207 % 100537 = 1
+RKCert.Portable.SDIRK8WidthTenTwoAndCollisionDiagonals.boundaryEmbeddingCounts :
+  75 + 563 + 70 + 180 + 284 + 728 = 1900 ∧
+    2 + 0 + 35 + 6 + (0 + 0 + 141 + 42) + (1 + 0 + 23 + 12) + (1 + 0 + 53 + 22) + (1 + 1 + 57 + 11) +
+        (3 + 1 + 113 + 19) =
+      544
+all six local Jacobian units and both field/real counts imported
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+'RKCert.Portable.SDIRK8WidthTenTwoAndCollisionDiagonals.localJacobianUnits' does not depend on any axioms
+'RKCert.Portable.SDIRK8WidthTenTwoAndCollisionDiagonals.boundaryEmbeddingCounts' does not depend on any axioms
+RKCert.Portable.SDIRK8WidthTenTwoAndCollisionDiagonals.localJacobianUnits :
+  16139 * 9593 % 100403 = 1 ∧
+    97579 * 5744 % 100537 = 1 ∧
+      52470 * 99132 % 100003 = 1 ∧ 68493 * 91581 % 100151 = 1 ∧ 91733 * 47970 % 100003 = 1 ∧ 12622 * 33207 % 100537 = 1
+RKCert.Portable.SDIRK8WidthTenTwoAndCollisionDiagonals.boundaryEmbeddingCounts :
+  75 + 563 + 70 + 180 + 284 + 728 = 1900 ∧
+    2 + 0 + 35 + 6 + (0 + 0 + 141 + 42) + (1 + 0 + 23 + 12) + (1 + 0 + 53 + 22) + (1 + 1 + 57 + 11) +
+        (3 + 1 + 113 + 19) =
+      544
+all six local Jacobian units and both field/real counts imported
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'RKCert.Portable.SDIRK8WidthTenTwoAndCollisionDiagonals.localJacobianUnits' does not depend on any axioms
+'RKCert.Portable.SDIRK8WidthTenTwoAndCollisionDiagonals.boundaryEmbeddingCounts' does not depend on any axioms
+RKCert.Portable.SDIRK8WidthTenTwoAndCollisionDiagonals.localJacobianUnits :
+  16139 * 9593 % 100403 = 1 ∧
+    97579 * 5744 % 100537 = 1 ∧
+      52470 * 99132 % 100003 = 1 ∧ 68493 * 91581 % 100151 = 1 ∧ 91733 * 47970 % 100003 = 1 ∧ 12622 * 33207 % 100537 = 1
+RKCert.Portable.SDIRK8WidthTenTwoAndCollisionDiagonals.boundaryEmbeddingCounts :
+  75 + 563 + 70 + 180 + 284 + 728 = 1900 ∧
+    2 + 0 + 35 + 6 + (0 + 0 + 141 + 42) + (1 + 0 + 23 + 12) + (1 + 0 + 53 + 22) + (1 + 1 + 57 + 11) +
+        (3 + 1 + 113 + 19) =
+      544
+all six local Jacobian units and both field/real counts imported
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+'RKCert.Portable.SDIRK8WidthTenTwoAndCollisionDiagonals.localJacobianUnits' does not depend on any axioms
+'RKCert.Portable.SDIRK8WidthTenTwoAndCollisionDiagonals.boundaryEmbeddingCounts' does not depend on any axioms
+RKCert.Portable.SDIRK8WidthTenTwoAndCollisionDiagonals.localJacobianUnits :
+  16139 * 9593 % 100403 = 1 ∧
+    97579 * 5744 % 100537 = 1 ∧
+      52470 * 99132 % 100003 = 1 ∧ 68493 * 91581 % 100151 = 1 ∧ 91733 * 47970 % 100003 = 1 ∧ 12622 * 33207 % 100537 = 1
+RKCert.Portable.SDIRK8WidthTenTwoAndCollisionDiagonals.boundaryEmbeddingCounts :
+  75 + 563 + 70 + 180 + 284 + 728 = 1900 ∧
+    2 + 0 + 35 + 6 + (0 + 0 + 141 + 42) + (1 + 0 + 23 + 12) + (1 + 0 + 53 + 22) + (1 + 1 + 57 + 11) +
+        (3 + 1 + 113 + 19) =
+      544
+all six local Jacobian units and both field/real counts imported

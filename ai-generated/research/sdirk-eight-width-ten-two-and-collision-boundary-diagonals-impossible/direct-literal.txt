@@ -1,0 +1,34 @@
+rank-regular rational fourth and B [(23, 12, 12), (23, 12, 12), (6, 8, 8), (10, 8, 8)] local [(4, 14, 0), (4, 14, 0), (4, 14, 0), (4, 14, 0), (0, 14, 0), (0, 14, 0), (0, 14, 0), (0, 14, 0)]
+raw first full (79, 58, 44) 161890
+primitive original inputs 35789363515af471cb659fc00596baaa2c3bf914711937938f5c98f8d11bef42 c5127a9ec6b5962064176d43267d8e0b680096b2a3fc657a6e9fcdd7c3bc1f5e 0d14a821f157583f435c000286661868e3e3d4951d803a5c1c1a5342152bb1c0 a61e3c596f3782962909c19ae92ac4348e9361f070f8231a559a9e9dbbdc1109
+two original restricted input factorizations 2 [[((3, 3), 1), ((27, 15), 1), ((1, 0), 12)], [((12, 15), 1), ((1, 0), 4)]]
+full primitive original restricted determinant (degree,origin) 2 918 276
+literal independent complete ordered determinant 2 18 15 918 918
+full integer irreducible 2 75 [11, 13, 19, 37, 41] 7a2cd191363abc16ca74d8902550d0b62642e371ef7ef45d98c201578d3dc715
+exact real roots (negative,positive; abs below/above one) [[2, 0], [35, 6]] 13
+complete joint projective fibre 2 75 100403 44196 1 [(49819, 99634)] 16139
+complete joint projective fibre 2 75 100537 99055 1 [(62083, 23625)] 97579
+full integer irreducible 2 563 [11, 23, 31] 2ac4ba6740a66388cb4ca562c4ddb25d89511ef1211b37ae99bf2336bb3549e0
+exact real roots (negative,positive; abs below/above one) [[0, 0], [141, 42]] 15
+complete joint projective fibre 2 563 100151 60420 0 [] 19807
+complete joint projective fibre 2 563 100267 30199 0 [] 16095
+two original restricted input factorizations same [[((28, 24), 1), ((7, 6), 2)], [((5, 8), 1), ((11, 21), 1)]]
+full primitive original restricted determinant (degree,origin) same 1618 102
+literal independent complete ordered determinant same 36 29 1794 1618
+full integer irreducible same 70 [17, 19, 23, 37] b22725e247ea3245488fcea3b4c82708ef0a14fa4552d1cc931605ad35df9fa9
+exact real roots (negative,positive; abs below/above one) [[1, 0], [23, 12]] 11
+complete joint projective fibre same 70 100003 81667 1 [(13792, 53391)] 52470
+complete joint projective fibre same 70 100151 92005 1 [(84337, 26425)] 68493
+full integer irreducible same 180 [11, 19, 29] cc3fcf049dd8789248a9b0cf6b3f70d2deb84eda40e1cc609a45ac511717976f
+exact real roots (negative,positive; abs below/above one) [[1, 0], [53, 22]] 19
+complete joint projective fibre same 180 100003 97643 1 [(88544, 51187)] 91733
+complete joint projective fibre same 180 100537 41777 1 [(41446, 49202)] 12622
+full integer irreducible same 284 [17, 19, 29, 31, 37] caafcaf2477de8967feaa61e878a0cce8a4fcce13e5606c0c4bcb995dc55f785
+exact real roots (negative,positive; abs below/above one) [[1, 1], [57, 11]] 18
+complete joint projective fibre same 284 100003 722 0 [] 16174
+complete joint projective fibre same 284 100267 50190 0 [] 10605
+full integer irreducible same 728 [11, 29, 37] 6e683ac185f3abe204dafc6df1c89454ce9b2d86aa5a0190d8579b42c78b70e0
+exact real roots (negative,positive; abs below/above one) [[3, 1], [113, 19]] 19
+complete joint projective fibre same 728 100151 35880 0 [] 99613
+complete joint projective fibre same 728 100267 89352 0 [] 17029
+whole 1900 nonrational diagonals excluded, exactly 544 real, besides already forbidden one sixth

@@ -1,0 +1,27 @@
+# The full ratio-two and equal-ratio boundary projections give no strict width-ten diagonal
+
+For ordinary Runge–Kutta order at least eight, width at most ten and a common nonzero diagonal, every nonzero diagonal γ on either of the **original** two boundary projections below is impossible over any characteristic-zero field. The candidate tableau is not assumed to have a ratio 2 or equal ratios. This rules out another **1,900 specific nonrational algebraic diagonals, exactly 544 of them real**, apart from the already [excluded γ=1/6](../sdirk-eight-depth-nine-sixth-diagonal-impossible/README.md). Arbitrary algebraic width-ten diagonals and the real 10–11 interval remain open.
+
+Write S,G for the two original symmetric calibration polynomials in γ,σ=u+v,π=uv of the [full clock/Legendre source](../sdirk-eight-width-ten-global-tableau-count/README.md). Denote the primitive parts of the two fixed-degree resultants in t by
+
+    A₂(γ) = Res_t(S(γ,2+t,2t),G(γ,2+t,2t)),                 t-degrees 18,15,
+    A₌(γ) = Res_t(S(γ,2t,t²),G(γ,2t,t²)),                   t-degrees 36,29.
+
+Direct **integer** determinant and factorization, with positive primitive signs, give
+
+    A₂ = γ²⁷⁶(6γ−1)⁴ P₇₅ P₅₆₃,
+    A₌ = γ¹⁰²(6γ−1)⁴ P₇₀² P₁₈₀² P₂₈₄ P₇₂₈.
+
+Here P_d is the particular degree-d irreducible integer polynomial constructed in the replay, not every algebraic diagonal of that degree. None of these nonrational factors is any of the four in the independent [zero/one-axis packet](../sdirk-eight-width-ten-zero-one-boundary-diagonals-impossible/README.md), since their degrees differ. On the equality line S splits into bidegrees (28,24),(7,6) with multiplicities 1,2; G splits into (5,8),(11,21) with multiplicity one. We use multiplicativity on all four pairs of original determinants. The independent check restricts the original *ordered* polynomials and interpolates their complete padded integer resultant at distinct integer diagonal values through the a priori bound, with an extra evaluation. Factor irreducibility is separately proved by the intersection of possible full-degree, squarefree modular subset-degree patterns. Exact Descartes subdivision includes an endpoint sign witness for each positive count; the real contributions of P₇₅,P₅₆₃,P₇₀,P₁₈₀,P₂₈₄,P₇₂₈ are 43,183,36,76,70,136.
+
+## Whole-fibre exclusion, not merely a forbidden reduction
+
+Use the same two original necessary fourths H₋,H₊ as in the [preceding proof](../sdirk-eight-width-ten-zero-one-boundary-diagonals-impossible/README.md#full-physical-fibre-at-the-selected-places). At each of the two split places of each P_d in places.json the full degree and squarefreeness are checked. Work at the displayed simple γ residue, using all four projectively homogenized rows S,G,H₋,H₊. The leading binary forms exclude **every** point at ratio infinity, including the endpoint invisible in their common affine coordinate. Pairwise eliminants and the joint gcd in each residual fibre find **all simultaneous** affine ratio pairs, not just independent diagonal zeros. The two Python routes use opposite projection coordinates and different combinations of the fourth equations.
+
+For d=563,284,728 the fourfold projective intersection is empty. For d=75 its only point is on π=2σ−4. For d=70,180 it is on σ²=4π; the sign or order of the two local roots of the quadratic is not chosen. A vanishing guard modulo a prime, standing alone, would not prove that the corresponding characteristic-zero pair is illegal.
+
+For each embedding of a field ℚ(γ) with γ a root of P_d, choose the listed residue place by irreducibility and its simple linear residue root, then extend its valuation to include all tableau entries. The prior global theorem makes these entries algebraic; they need not define an unramified extension. A projective representative of (σ,π,1) always reduces. Because the full intersection has no point at infinity, a surviving pair is integral and specializes to the single affine point above.
+
+The corresponding **original restricted** determinant is zero for this fixed γ. Both of its restricted t-polynomials retain the displayed full degrees at the chosen place. Their common finite root in characteristic zero is integral and specializes to their unique common t root modulo the prime, since the restricted residue gcd is linear. This supplies an original boundary solution (2+t,2t) or (2t,t²) of S=G=0 at the same reduction. At that point the full two-variable Jacobian of S,G with respect to **(σ,π)** is a residue unit in each of the six nonempty proof fibres. Subtracting the polynomial equations at this original boundary point and an arbitrary original common lift gives a two-by-two polynomial divided-difference matrix whose determinant reduces to that Jacobian. It is invertible in any extending valuation ring, even ramified. Thus both original lifts coincide. In the collision case this is proved in the symmetric coordinates: only *afterwards* do we conclude t²−σt+π has equal roots over the original field. We never invert u−v or a discriminant in a residue fibre where it vanishes. Each original boundary contradicts the previously proved true conditions u≠v and u,v≠2.
+
+Run `python3 -Bu certify.py`, `python3 -Bu direct.py`, and `python3 -Bu kernel.py` with python-flint 0.9.0 and the existing sibling dependencies. The literal determinant through degree 1,794 may take several minutes on one core. The included stock module checks the six explicit Jacobian inverse residues and both totals, not the full number-field elimination.

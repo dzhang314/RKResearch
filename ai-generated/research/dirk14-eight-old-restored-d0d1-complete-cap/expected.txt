@@ -1,0 +1,15 @@
+four H: 936
+high H: 6552
+nonzero pooled off: 9360
+one H, at most one exterior S: 52
+one H, early y: 36
+one H, late or always flat y: 180
+one H, middle y: 18
+one H, two exterior S: 26
+one local H: 1
+three including origin H: 468
+three proper H: 468
+true H zero: 1
+two H: 624
+two local H: 1
+All 14 dispatcher branches are mutually exclusive and exhaustive in the finite dispatch.

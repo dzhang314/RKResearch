@@ -1,0 +1,136 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV21929At30137 :
+  RKCert.Portable.SDIRK8AffineReverseEntireQuartic.gate 30137
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV21929At30137f
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV21929At30137h
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV21929At30137u
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV21929At30137v
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV21929At30137a =
+    true
+RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV25744At30119 :
+  RKCert.Portable.SDIRK8AffineReverseEntireQuartic.gate 30119
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV25744At30119f
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV25744At30119h
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV25744At30119u
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV25744At30119v
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV25744At30119a =
+    true
+RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV4375At30119 :
+  RKCert.Portable.SDIRK8AffineReverseEntireQuartic.gate 30119
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV4375At30119f
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV4375At30119h
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV4375At30119u
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV4375At30119v
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV4375At30119a =
+    true
+RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV8208At30137 :
+  RKCert.Portable.SDIRK8AffineReverseEntireQuartic.gate 30137
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV8208At30137f
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV8208At30137h
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV8208At30137u
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV8208At30137v
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV8208At30137a =
+    true
+4 exact arithmetic-arithmetic reduced diagonal Bezout receipts publicly imported
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV21929At30137 :
+  RKCert.Portable.SDIRK8AffineReverseEntireQuartic.gate 30137
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV21929At30137f
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV21929At30137h
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV21929At30137u
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV21929At30137v
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV21929At30137a =
+    true
+RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV25744At30119 :
+  RKCert.Portable.SDIRK8AffineReverseEntireQuartic.gate 30119
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV25744At30119f
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV25744At30119h
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV25744At30119u
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV25744At30119v
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV25744At30119a =
+    true
+RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV4375At30119 :
+  RKCert.Portable.SDIRK8AffineReverseEntireQuartic.gate 30119
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV4375At30119f
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV4375At30119h
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV4375At30119u
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV4375At30119v
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV4375At30119a =
+    true
+RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV8208At30137 :
+  RKCert.Portable.SDIRK8AffineReverseEntireQuartic.gate 30137
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV8208At30137f
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV8208At30137h
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV8208At30137u
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV8208At30137v
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV8208At30137a =
+    true
+4 exact arithmetic-arithmetic reduced diagonal Bezout receipts publicly imported
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV21929At30137 :
+  RKCert.Portable.SDIRK8AffineReverseEntireQuartic.gate 30137
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV21929At30137f
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV21929At30137h
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV21929At30137u
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV21929At30137v
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV21929At30137a =
+    true
+RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV25744At30119 :
+  RKCert.Portable.SDIRK8AffineReverseEntireQuartic.gate 30119
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV25744At30119f
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV25744At30119h
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV25744At30119u
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV25744At30119v
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV25744At30119a =
+    true
+RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV4375At30119 :
+  RKCert.Portable.SDIRK8AffineReverseEntireQuartic.gate 30119
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV4375At30119f
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV4375At30119h
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV4375At30119u
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV4375At30119v
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV4375At30119a =
+    true
+RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV8208At30137 :
+  RKCert.Portable.SDIRK8AffineReverseEntireQuartic.gate 30137
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV8208At30137f
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV8208At30137h
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV8208At30137u
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV8208At30137v
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV8208At30137a =
+    true
+4 exact arithmetic-arithmetic reduced diagonal Bezout receipts publicly imported
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV21929At30137 :
+  RKCert.Portable.SDIRK8AffineReverseEntireQuartic.gate 30137
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV21929At30137f
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV21929At30137h
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV21929At30137u
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV21929At30137v
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV21929At30137a =
+    true
+RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV25744At30119 :
+  RKCert.Portable.SDIRK8AffineReverseEntireQuartic.gate 30119
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV25744At30119f
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV25744At30119h
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV25744At30119u
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV25744At30119v
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV25744At30119a =
+    true
+RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV4375At30119 :
+  RKCert.Portable.SDIRK8AffineReverseEntireQuartic.gate 30119
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV4375At30119f
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV4375At30119h
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV4375At30119u
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV4375At30119v
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV4375At30119a =
+    true
+RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV8208At30137 :
+  RKCert.Portable.SDIRK8AffineReverseEntireQuartic.gate 30137
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV8208At30137f
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV8208At30137h
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV8208At30137u
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV8208At30137v
+      RKCert.Portable.SDIRK8AffineReverseEntireQuartic.arithV8208At30137a =
+    true
+4 exact arithmetic-arithmetic reduced diagonal Bezout receipts publicly imported

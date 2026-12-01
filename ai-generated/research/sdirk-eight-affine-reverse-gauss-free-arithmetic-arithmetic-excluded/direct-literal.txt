@@ -1,0 +1,16 @@
+true arithmetic/arithmetic fifth-reduced pair (0, 62, 12, 10, 0) (0, 184, 24, 48, 0)
+complete fourth-reduced pair (0, 172, 0, 20, 0) (0, 464, 0, 96, 0)
+complete independent arithmetic/arithmetic projected degrees 15233 7068 1140 3664 568
+arithmetic rear modular after diagnostic boundary factors only 15233 7068 {'g': 44, 'qX': 40, 'poleGauss': 340, 'tailGaussD': 144} 0 [] mask content factors [((0, 0, 0, 1, 0), 1), ((0, 0, 0, 1, 0), 1)]
+true arithmetic/arithmetic fifth-reduced pair (0, 62, 12, 10, 0) (0, 184, 24, 48, 0)
+complete fourth-reduced pair (0, 172, 0, 20, 0) (0, 464, 0, 96, 0)
+complete independent arithmetic/arithmetic projected degrees 15233 8165 1140 3664 568
+arithmetic rear modular after diagnostic boundary factors only 15233 8165 {'g': 44, 'qX': 40, 'poleGauss': 340, 'tailGaussD': 144} 0 [] mask content factors [((0, 0, 0, 1, 0), 1), ((0, 0, 0, 1, 0), 1)]
+true arithmetic/arithmetic fifth-reduced pair (0, 62, 12, 10, 0) (0, 184, 24, 48, 0)
+complete fourth-reduced pair (0, 172, 0, 20, 0) (0, 464, 0, 96, 0)
+complete independent arithmetic/arithmetic projected degrees 15289 7348 1140 3664 568
+arithmetic rear modular after diagnostic boundary factors only 15289 7348 {'g': 44, 'qX': 40, 'poleGauss': 340, 'tailGaussD': 144} 0 [] mask content factors [((0, 0, 0, 1, 0), 1), ((0, 0, 0, 1, 0), 1)]
+true arithmetic/arithmetic fifth-reduced pair (0, 62, 12, 10, 0) (0, 184, 24, 48, 0)
+complete fourth-reduced pair (0, 172, 0, 20, 0) (0, 464, 0, 96, 0)
+complete independent arithmetic/arithmetic projected degrees 15289 7941 1140 3664 568
+arithmetic rear modular after diagnostic boundary factors only 15289 7941 {'g': 44, 'qX': 40, 'poleGauss': 340, 'tailGaussD': 144} 0 [] mask content factors [((0, 0, 0, 1, 0), 1), ((0, 0, 0, 1, 0), 1)]

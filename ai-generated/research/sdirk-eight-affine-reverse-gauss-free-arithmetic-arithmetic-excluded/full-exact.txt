@@ -1,0 +1,91 @@
+original complete final arithmetic U,Cramer,end (0, 14, 0, 5, 0, 1) (0, 25, 3, 5, 3, 1) (0, 80, 6, 24, 6, 1) U vertical content (0, 0, 0, 0, 0, 0)
+original final arithmetic fifth projections (0, 62, 12, 10, 0, 1) (0, 184, 24, 48, 0, 1)
+original final arithmetic fourth projections (0, 172, 0, 20, 0, 1) (0, 464, 0, 96, 0, 1)
+genuine exceptional d=Gaussian equation and original norm (0, 8, 3, 2, 0, 1) (0, 9, 3, 0, 0, 1) (0, 36, 0, 0, 0, 1)
+original coefficient interpolation first complete diagonal 1 26 degree 1140
+original coefficient interpolation first complete diagonal 2 26 degree 1140
+original coefficient interpolation first complete diagonal 3 26 degree 1140
+original coefficient interpolation first complete diagonal 4 26 degree 1140
+original coefficient interpolation first complete diagonal 5 26 degree 1140
+original coefficient interpolation first complete diagonal 6 26 degree 1140
+original coefficient interpolation first complete diagonal 7 26 degree 1140
+original coefficient interpolation first complete diagonal 8 26 degree 1140
+original coefficient interpolation first complete diagonal 9 26 degree 1140
+original coefficient interpolation first complete diagonal 10 26 degree 1140
+original coefficient interpolation first complete diagonal 11 26 degree 1140
+original coefficient interpolation first complete diagonal 12 26 degree 1140
+original coefficient interpolation first complete diagonal 13 26 degree 1140
+original coefficient interpolation first complete diagonal 14 26 degree 1140
+original coefficient interpolation first complete diagonal 15 26 degree 1140
+original coefficient interpolation first complete diagonal 16 26 degree 1140
+original coefficient interpolation first complete diagonal 17 26 degree 1140
+original coefficient interpolation first complete diagonal 18 26 degree 1140
+original coefficient interpolation first complete diagonal 19 26 degree 1140
+original coefficient interpolation first complete diagonal 20 26 degree 1140
+original coefficient interpolation first complete diagonal 21 26 degree 1140
+original coefficient interpolation first complete diagonal 22 26 degree 1140
+original coefficient interpolation first complete diagonal 23 26 degree 1140
+original coefficient interpolation first complete diagonal 24 26 degree 1140
+original coefficient interpolation first complete diagonal 25 26 degree 1140
+original coefficient interpolation first complete diagonal 26 26 degree 1140
+original factor division g 1 44 remaining 1096
+original factor division Qterminal 5 8 remaining 1056
+original factor division LA 4 8 remaining 1024
+original factor division LB 4 8 remaining 992
+original factor division Gauss pole middle 12 23 remaining 716
+original factor division exceptional Gaussian eighth 36 4 remaining 572
+true residual degree 572
+full two diagonal and generic coprime degrees 30119 4375 1140 3664 572
+  gap control 30119 4375 1 1 1 1
+  gap control 30119 4375 1 1 1 1
+  gap control 30119 4375 2 1 1 1
+  gap control 30119 4375 2 1 1 1
+  gap control 30119 4375 2 1 1 1
+  gap control 30119 4375 4 1 1 1
+  gap control 30119 4375 7 1 1 1
+  gap control 30119 4375 8 1 1 1
+  gap control 30119 4375 9 1 1 1
+full two diagonal and generic coprime degrees 30119 25744 1140 3664 572
+  gap control 30119 25744 1 1 1 1
+  gap control 30119 25744 1 1 1 1
+  gap control 30119 25744 1 1 1 1
+  gap control 30119 25744 1 1 1 1
+  gap control 30119 25744 2 1 1 1
+  gap control 30119 25744 2 1 1 1
+  gap control 30119 25744 2 1 1 1
+  gap control 30119 25744 2 1 1 1
+  gap control 30119 25744 3 1 1 1
+  gap control 30119 25744 6 1 1 1
+  gap control 30119 25744 7 1 1 1
+  gap control 30119 25744 8 1 1 1
+full two diagonal and generic coprime degrees 30137 8208 1140 3664 572
+  gap control 30137 8208 1 1 1 1
+  gap control 30137 8208 1 1 1 1
+  gap control 30137 8208 1 1 1 1
+  gap control 30137 8208 1 1 1 1
+  gap control 30137 8208 2 1 1 1
+  gap control 30137 8208 2 1 1 1
+  gap control 30137 8208 2 1 1 1
+  gap control 30137 8208 2 1 1 1
+  gap control 30137 8208 2 1 1 1
+  gap control 30137 8208 5 1 1 1
+  gap control 30137 8208 5 1 1 1
+  gap control 30137 8208 5 1 1 1
+  gap control 30137 8208 7 1 1 1
+full two diagonal and generic coprime degrees 30137 21929 1140 3664 572
+  gap control 30137 21929 1 1 1 1
+  gap control 30137 21929 1 1 1 1
+  gap control 30137 21929 1 1 1 1
+  gap control 30137 21929 1 1 1 1
+  gap control 30137 21929 2 1 1 1
+  gap control 30137 21929 2 1 1 1
+  gap control 30137 21929 3 1 1 1
+  gap control 30137 21929 3 1 1 1
+  gap control 30137 21929 5 1 1 1
+  gap control 30137 21929 5 1 1 1
+  gap control 30137 21929 6 1 1 1
+  gap control 30137 21929 6 1 1 1
+complete retained 572-degree generic diagonal witness arithV21929At30137 a7dabe8722cf4f11931c1d4b22427d48316bb35d5256f89c74c70bbf512eb176
+complete retained 572-degree generic diagonal witness arithV25744At30119 d81b12128552561b8c8374fb62d5c5910cc0169fbadfa13a59625c3ee6bcc009
+complete retained 572-degree generic diagonal witness arithV4375At30119 dade4128e76c72e4b22eb168d37b385e7aaa2231b21087f3e15c9a69dfa77e41
+complete retained 572-degree generic diagonal witness arithV8208At30137 c4e8fe7c68e6f17181064c0ba2eb090bc0c36d7f8b434816b1a7c96272a30d9a

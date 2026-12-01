@@ -1,0 +1,11 @@
+original complete final arithmetic U,Cramer,end (0, 14, 0, 5, 0, 1) (0, 25, 3, 5, 3, 1) (-1, -1, -1, -1, -1, -1) U vertical content (0, 0, 0, 0, 0, 0)
+original final arithmetic fifth projections (0, 62, 12, 10, 0, 1) (-1, -1, -1, -1, -1, -1)
+original final arithmetic fourth projections (0, 172, 0, 20, 0, 1) (-1, -1, -1, -1, -1, -1)
+genuine exceptional d=Gaussian equation and original norm (0, 8, 3, 2, 0, 1) (0, 9, 3, 0, 0, 1) (0, 36, 0, 0, 0, 1)
+irreducible rational norm, genuine v and monic gap 72 1
+original line divides U, A and L(d); its Cramer specialization has zero Gauss RHS and nonzero denominators
+original U divided by genuine linear gap coprime to actual A: full unit-leading sections 30119 4375 [1, 1, 2, 2, 2, 4, 7, 8, 9]
+original U divided by genuine linear gap coprime to actual A: full unit-leading sections 30119 25744 [1, 1, 1, 1, 2, 2, 2, 2, 3, 6, 7, 8]
+original U divided by genuine linear gap coprime to actual A: full unit-leading sections 30137 8208 [1, 1, 1, 1, 2, 2, 2, 2, 2, 5, 5, 5, 7]
+original U divided by genuine linear gap coprime to actual A: full unit-leading sections 30137 21929 [1, 1, 1, 1, 2, 2, 3, 3, 5, 5, 6, 6]
+exact gcd of original U and actual A is the unique line dividing L(d) in the degree-72 rational field

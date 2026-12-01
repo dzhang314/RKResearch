@@ -1,0 +1,4 @@
+prime=181 D roots=[52, 81, 91, 101, 130] k^4 leaders=[49, 6, 172, 6, 49]
+prime=181 ordered distinct pairs=20; gcd of all six exact minors=1
+prime=491 D roots=[45, 232, 246, 260, 447] k^4 leaders=[87, 203, 152, 203, 87]
+prime=491 ordered distinct pairs=20; gcd of all six exact minors=1

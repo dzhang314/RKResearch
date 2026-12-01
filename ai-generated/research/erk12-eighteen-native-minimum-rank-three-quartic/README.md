@@ -1,0 +1,7 @@
+# ERK12: original paired-quartic head payment and nonlocalized score row
+
+MinimumRankThreeQuartic proves that in the original width-eighteen minimum sextic chart, the next clock power of the actual quintic head is unpaid. When head length is three and the actual cubic is inside the invariant core, the full F4 is the core and first two head powers. The proof combines a one-power peel with the actual outgoing Hermite rank gain, and proves the head is not itself in the core. It does not grant F4 payment at other head lengths.
+
+ScoreNoEigen is an independent finite-space lemma: a nonzero row supported on distinct numerical clocks, with zero mean on the original constant, is not localized by a nonzero affine factor. It assumes neither sign nor order of those distinct clocks.
+
+Cold order (the two new files are independent): public RKCert.ReviewedNative.NativeClockChainPeel if not already cached, then ERK12WidthEighteenMinimumRankThreeQuartic and ERK12WidthEighteenScoreNoEigen. The public source was checked at baseline ffff369e, SHA256 ca97671c91d60c8186f860b94aa19c25037cddfa81e85b6e23af6b82a5297e73. Other direct imports: MinimumLiveHead and ScoreSupportMask. Pinned Lean 4.36.0 / Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842. The files were recovered verbatim from the pre-reset passing source; standard axioms only, minor lint/deprecation in RankThreeQuartic. No width exclusion is claimed.

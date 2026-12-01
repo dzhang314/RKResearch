@@ -1,0 +1,6 @@
+dirk14-m6-one-one-matching-affine-one-shared-polar-sixth-reduction 6
+dirk14-m6-one-one-matching-affine-cleanless-shared-structure 6
+dirk14-m6-one-one-node-local-constant-gram-clean-exits 6
+Verified 3 direct mathematical endpoint manifests and all entries.
+202751 six marked (5,5) determinants, six regular (15,10) determinants after exact degree-ten guard 2cece2e0bd42d9c1356c003053724d42f78f90fd52e427ea9fb89cbe80e7da4d
+202987 six marked (5,5) determinants, six regular (15,10) determinants after exact degree-ten guard 81dfb067c550dd5acda469ddc3d1e68a77199c2ae2ea03f890ddf1b34b5a9fea

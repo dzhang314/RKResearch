@@ -1,0 +1,7 @@
+dirk14-m6-one-one-matching-affine-one-shared-off-endpoint-exclusion 6
+dirk14-m6-one-one-matching-affine-class-coprime-cleanless-complete 6
+dirk14-m6-one-one-node-local-constant-one-clean-affine-reflected-sixth-gates 6
+dirk14-m6-one-one-node-local-constant-one-clean-affine-reflected-pure-seventh-exclusion 6
+Verified 4 direct mathematical endpoint manifests and all entries.
+exact polar cross-shift: constant and two shifted coefficients
+five-node derivative moment coefficients for live indices 0 through 3 when lambda=ell+1

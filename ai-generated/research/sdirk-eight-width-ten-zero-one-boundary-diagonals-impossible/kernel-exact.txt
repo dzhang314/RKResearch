@@ -1,0 +1,1 @@
+standalone kernel arithmetic: four explicit inverse residues and algebraic/real root totals

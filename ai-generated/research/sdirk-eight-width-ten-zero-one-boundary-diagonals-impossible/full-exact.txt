@@ -1,0 +1,23 @@
+original local coefficient gcd = -32 u^6 beta^3 j^2
+rank-regular rational fourth and B [(23, 12, 12), (23, 12, 12), (6, 8, 8), (10, 8, 8)] local [(4, 14, 0), (4, 14, 0), (4, 14, 0), (4, 14, 0), (0, 14, 0), (0, 14, 0), (0, 14, 0), (0, 14, 0)]
+raw first full (79, 58, 44) 161890
+primitive original inputs 35789363515af471cb659fc00596baaa2c3bf914711937938f5c98f8d11bef42 c5127a9ec6b5962064176d43267d8e0b680096b2a3fc657a6e9fcdd7c3bc1f5e 0d14a821f157583f435c000286661868e3e3d4951d803a5c1c1a5342152bb1c0 a61e3c596f3782962909c19ae92ac4348e9361f070f8231a559a9e9dbbdc1109
+original axis, primitive determinant degree / origin 0 678 24
+original irreducible factor 0 79 complete modular subset-degree sieve [11, 13, 19] sha d92e9a08b7a3f9e3ccbd29282bd6ad2d7a5ca2a5112dc600a45958e50bd3ada0
+original irreducible factor 0 575 complete modular subset-degree sieve [17, 19, 23, 29, 31, 41] sha e21eff1112fd7b29eb39e78d7a84f496b9fbf431a922cb5818c48b86415e13b5
+original exact numbers of real roots (negative,positive; abs below/above one) 0 79 [[2, 1], [33, 3]] split depth 17
+all projective joint ratios at good place 0 79 (100267, 47447, 1, [(62186, 0)], 63207)
+all projective joint ratios at good place 0 79 (100537, 66234, 1, [(16858, 0)], 78369)
+original exact numbers of real roots (negative,positive; abs below/above one) 0 575 [[4, 2], [160, 15]] split depth 20
+all projective joint ratios at good place 0 575 (100003, 68388, 0, [], 10614)
+all projective joint ratios at good place 0 575 (100151, 37645, 0, [], 48695)
+original axis, primitive determinant degree / origin 1 870 78
+original irreducible factor 1 87 complete modular subset-degree sieve [23, 29, 31] sha 28c9b92c1c9d67e216850cf62c6c0b9c20f6c0d109689d2e7975c3af6e9d6bae
+original irreducible factor 1 705 complete modular subset-degree sieve [17, 19, 31, 37, 53] sha 2ab077650761c1716ad7b04fcb3caaa918b6c2a455fb14e5e73e75f593ea80f2
+original exact numbers of real roots (negative,positive; abs below/above one) 1 87 [[2, 0], [31, 4]] split depth 9
+all projective joint ratios at good place 1 87 (100003, 32812, 1, [(25050, 25049)], 24928)
+all projective joint ratios at good place 1 87 (100267, 54356, 1, [(63488, 63487)], 48931)
+original exact numbers of real roots (negative,positive; abs below/above one) 1 705 [[2, 0], [158, 27]] split depth 18
+all projective joint ratios at good place 1 705 (100003, 79523, 0, [], 82052)
+all projective joint ratios at good place 1 705 (100151, 37729, 0, [], 16612)
+all 1446 algebraic roots excluded, including 444 real roots; necessity is original and the entire ratio fibre is tested

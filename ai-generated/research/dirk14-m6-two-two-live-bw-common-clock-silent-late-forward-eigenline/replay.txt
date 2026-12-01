@@ -1,0 +1,9 @@
+dirk14-m6-two-two-live-bw-common-clock-silent-fourth-exterior-exclusion 6
+dirk14-m6-two-two-live-bw-common-clock-silent-fourth-inverse-contact 6
+dirk14-m6-two-two-live-bw-common-clock-silent-four-first-five 6
+dirk14-m6-two-two-live-bw-invariant-common-reverse-clock-d-support 6
+Verified 4 direct mathematical endpoint manifests and all entries.
+exact three-debut affine fits and no-common-root controls = 39; factor expansions = 234
+signed six-pool common-alpha tests = 156; five-pool physical terminal-repeat tests = 39
+four-raw eigenline kernel controls = 12 (6 ghost, 6 fully live)
+Original j=12/j=13 eigenlines only; earlier placements and stage bound unchanged.

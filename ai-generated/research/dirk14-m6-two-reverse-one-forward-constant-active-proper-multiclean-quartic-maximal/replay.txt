@@ -1,0 +1,7 @@
+dirk14-m6-two-reverse-one-forward-constant-active-esquare-structure 5
+dirk14-m6-two-two-saturated-zero-pool-reverse-cubic-exclusion 6
+Verified 2 direct mathematical endpoint manifests and all entries.
+1237 diagonal6 1016 primitive30 and full cubic-tail guards/products [263, 513, 438, 174, 338, 43, 792, 313] successful 30 failed []
+1361 diagonal6 1237 primitive30 and full cubic-tail guards/products [141, 1250, 949, 806, 864, 881, 802, 201] successful 30 failed []
+202751 diagonal6 106759 primitive30 and full cubic-tail guards/products [119350, 195219, 19971, 56756, 58446, 22785, 15145, 110215] successful 30 failed []
+202987 diagonal6 39960 primitive30 and full cubic-tail guards/products [103991, 195472, 71629, 121174, 174647, 99266, 191413, 64212] successful 30 failed []

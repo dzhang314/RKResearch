@@ -1,0 +1,7 @@
+dirk14-m6-one-one-node-local-constant-one-clean-affine-reflected-sixth-gates 6
+dirk14-m6-one-one-node-local-constant-one-clean-affine-reflected-early-pure-exclusion 6
+dirk14-m6-one-one-node-local-constant-universal-one-early-pure-seven-exclusion 6
+dirk14-m6-one-one-node-local-constant-two-shared-aar-seven-weighted-rank-one 5
+dirk14-m6-one-one-node-local-constant-two-shared-aar-seven-weighted-exclusion 6
+Verified 5 direct mathematical endpoint manifests and all entries.
+exact degree-three rational-shift numerator and origin F(0)=-1/w

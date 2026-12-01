@@ -1,0 +1,6 @@
+dirk14-m6-one-one-node-local-constant-one-clean-affine-reflected-sixth-gates 6
+dirk14-m6-one-one-node-local-constant-one-clean-affine-reflected-early-pure-exclusion 6
+dirk14-m6-one-one-node-local-constant-two-shared-aar-zero-seventh-exclusion 6
+Verified 3 direct mathematical endpoint manifests and all entries.
+actual pure-seventh cubic has fixed top coefficient -1
+last remaining pure-seventh live index forces Δ/v=-1/6 and -6/35

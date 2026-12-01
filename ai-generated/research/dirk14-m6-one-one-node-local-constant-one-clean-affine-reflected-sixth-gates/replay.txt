@@ -1,0 +1,12 @@
+dirk14-m6-one-one-node-local-constant-one-clean-affine-physical-rank 5
+dirk14-m6-one-one-node-local-constant-one-clean-affine-reflected-early-pure-exclusion 6
+dirk14-m6-one-one-node-local-constant-one-clean-coprime 6
+dirk14-m6-one-one-node-local-constant-two-sided-third 6
+dirk14-m6-one-one-node-local-constant-two-shared-aar-weighted-sixth-diagonal 5
+dirk14-m6-one-one-node-local-constant-two-shared-aar-zero-sixth-exclusion 6
+dirk14-m6-one-one-node-local-constant-universal-weighted-prefix-gates 6
+dirk14-m6-original-low-core-exits 8
+Verified 8 direct mathematical endpoint manifests and all entries.
+all four exact pure-sixth leading remainder coefficients are d_k
+weighted sixth, live index five: d4=-6v and d3=15v²
+exact five-node ordered-field Cauchy identity

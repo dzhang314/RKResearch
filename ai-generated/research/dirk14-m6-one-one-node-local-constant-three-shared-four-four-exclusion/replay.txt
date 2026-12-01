@@ -1,0 +1,6 @@
+dirk14-m6-one-one-node-local-constant-three-shared-five-exclusion 6
+dirk14-m6-one-one-node-local-constant-cleanless-menu 6
+Verified 2 direct mathematical endpoint manifests and all entries.
+1237 20 fixed triples, 2000 complete opposite pairs, max composition degree 40; every determinant excluded
+202751 20 fixed triples, 2000 complete opposite pairs, max composition degree 40; every determinant excluded
+202987 20 fixed triples, 2000 complete opposite pairs, max composition degree 40; every determinant excluded

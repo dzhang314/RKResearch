@@ -1,0 +1,5 @@
+literal rational forward projection and both folds verified (theta,e)=(3,9/20)
+actual projected flat source cumulative ranks 2,4,5; counts [1, 1, 2, 4, 9, 20, 28, 47]
+all three mesh coefficients and independent theta guard together
+nonzero H(theta)-membership/pilot-normalization pivot: [-0.0381430873314683,-0.0381402864797679]
+actual rank-two source contact moves with theta; derivative minors: [[0.000479705905015105,0.000479705905015105], [0.000779833076813594,0.000779833076813594], [0.000284385330709836,0.000284385330709836]]

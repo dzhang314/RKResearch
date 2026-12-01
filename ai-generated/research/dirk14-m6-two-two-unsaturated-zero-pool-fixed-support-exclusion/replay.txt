@@ -1,0 +1,5 @@
+dirk14-m4-rank-three-fifth-ingress 5
+dirk14-m6-one-reverse-two-forward-unsaturated-zero-pool-exclusion 6
+dirk14-m6-two-two-zero-pool-seven-labels-unmatched 5
+dirk14-m6-two-two-early-repeat-primitive-guards 7
+Verified 4 direct mathematical endpoint manifests and all entries.

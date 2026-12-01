@@ -1,0 +1,8 @@
+dirk14-width-nineteen-full-eleven-dispatch 8
+dirk14-m6-original-low-core-exits 8
+dirk14-m6-original-one-one-dispatch 5
+Verified 3 direct mathematical endpoint manifests and all entries.
+1237 reverse [count,zero_count,product] [(7, 0, 335), (42, 0, 1192), (105, 0, 787), (140, 0, 994), (105, 0, 395)] forward (30, 1036)
+1361 reverse [count,zero_count,product] [(7, 0, 430), (42, 0, 873), (105, 1, 0), (140, 0, 1164), (105, 0, 1000)] forward (30, 1195)
+202751 reverse [count,zero_count,product] [(7, 0, 166942), (42, 0, 96889), (105, 0, 78508), (140, 0, 65222), (105, 0, 24829)] forward (30, 106886)
+202987 reverse [count,zero_count,product] [(7, 0, 26186), (42, 0, 41766), (105, 0, 120340), (140, 0, 115647), (105, 0, 42565)] forward (30, 19420)

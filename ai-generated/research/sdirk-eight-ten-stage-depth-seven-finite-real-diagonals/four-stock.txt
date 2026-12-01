@@ -1,0 +1,232 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signsd5 :
+  RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signFlips RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d5
+      RKCert.Portable.SDIRK8DepthSevenRealDiagonals.rootsd5 =
+    true
+RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signsd7 :
+  RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signFlips RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d7
+      RKCert.Portable.SDIRK8DepthSevenRealDiagonals.rootsd7 =
+    true
+RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signsd9 :
+  RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signFlips RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d9
+      RKCert.Portable.SDIRK8DepthSevenRealDiagonals.rootsd9 =
+    true
+RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signsd17 :
+  RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signFlips RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d17
+      RKCert.Portable.SDIRK8DepthSevenRealDiagonals.rootsd17 =
+    true
+RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signsd24 :
+  RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signFlips RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d24
+      RKCert.Portable.SDIRK8DepthSevenRealDiagonals.rootsd24 =
+    true
+RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signsd28 :
+  RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signFlips RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d28
+      RKCert.Portable.SDIRK8DepthSevenRealDiagonals.rootsd28 =
+    true
+RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signsd33 :
+  RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signFlips RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d33
+      RKCert.Portable.SDIRK8DepthSevenRealDiagonals.rootsd33 =
+    true
+RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signsd39 :
+  RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signFlips RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d39
+      RKCert.Portable.SDIRK8DepthSevenRealDiagonals.rootsd39 =
+    true
+RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signsd42 :
+  RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signFlips RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d42
+      RKCert.Portable.SDIRK8DepthSevenRealDiagonals.rootsd42 =
+    true
+RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signsd81 :
+  RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signFlips RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d81
+      RKCert.Portable.SDIRK8DepthSevenRealDiagonals.rootsd81 =
+    true
+RKCert.Portable.SDIRK8DepthSevenRealDiagonals.distinctRealIntervals :
+  RKCert.Portable.SDIRK8DepthSevenRealDiagonals.allStarts.length = 97 ∧
+    RKCert.Portable.SDIRK8DepthSevenRealDiagonals.separated RKCert.Portable.SDIRK8DepthSevenRealDiagonals.allStarts =
+      true
+RKCert.Portable.SDIRK8DepthSevenRealDiagonals.degreeCensus :
+  RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d5.length - 1 +
+                      (RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d7.length - 1) +
+                    (RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d9.length - 1) +
+                  (RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d17.length - 1) +
+                (RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d24.length - 1) +
+              (RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d28.length - 1) +
+            (RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d33.length - 1) +
+          (RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d39.length - 1) +
+        (RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d42.length - 1) +
+      (RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d81.length - 1) =
+    285
+twelve exact finite-real projection receipts imported
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signsd5 :
+  RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signFlips RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d5
+      RKCert.Portable.SDIRK8DepthSevenRealDiagonals.rootsd5 =
+    true
+RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signsd7 :
+  RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signFlips RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d7
+      RKCert.Portable.SDIRK8DepthSevenRealDiagonals.rootsd7 =
+    true
+RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signsd9 :
+  RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signFlips RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d9
+      RKCert.Portable.SDIRK8DepthSevenRealDiagonals.rootsd9 =
+    true
+RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signsd17 :
+  RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signFlips RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d17
+      RKCert.Portable.SDIRK8DepthSevenRealDiagonals.rootsd17 =
+    true
+RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signsd24 :
+  RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signFlips RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d24
+      RKCert.Portable.SDIRK8DepthSevenRealDiagonals.rootsd24 =
+    true
+RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signsd28 :
+  RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signFlips RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d28
+      RKCert.Portable.SDIRK8DepthSevenRealDiagonals.rootsd28 =
+    true
+RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signsd33 :
+  RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signFlips RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d33
+      RKCert.Portable.SDIRK8DepthSevenRealDiagonals.rootsd33 =
+    true
+RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signsd39 :
+  RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signFlips RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d39
+      RKCert.Portable.SDIRK8DepthSevenRealDiagonals.rootsd39 =
+    true
+RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signsd42 :
+  RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signFlips RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d42
+      RKCert.Portable.SDIRK8DepthSevenRealDiagonals.rootsd42 =
+    true
+RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signsd81 :
+  RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signFlips RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d81
+      RKCert.Portable.SDIRK8DepthSevenRealDiagonals.rootsd81 =
+    true
+RKCert.Portable.SDIRK8DepthSevenRealDiagonals.distinctRealIntervals :
+  RKCert.Portable.SDIRK8DepthSevenRealDiagonals.allStarts.length = 97 ∧
+    RKCert.Portable.SDIRK8DepthSevenRealDiagonals.separated RKCert.Portable.SDIRK8DepthSevenRealDiagonals.allStarts =
+      true
+RKCert.Portable.SDIRK8DepthSevenRealDiagonals.degreeCensus :
+  RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d5.length - 1 +
+                      (RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d7.length - 1) +
+                    (RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d9.length - 1) +
+                  (RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d17.length - 1) +
+                (RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d24.length - 1) +
+              (RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d28.length - 1) +
+            (RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d33.length - 1) +
+          (RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d39.length - 1) +
+        (RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d42.length - 1) +
+      (RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d81.length - 1) =
+    285
+twelve exact finite-real projection receipts imported
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signsd5 :
+  RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signFlips RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d5
+      RKCert.Portable.SDIRK8DepthSevenRealDiagonals.rootsd5 =
+    true
+RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signsd7 :
+  RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signFlips RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d7
+      RKCert.Portable.SDIRK8DepthSevenRealDiagonals.rootsd7 =
+    true
+RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signsd9 :
+  RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signFlips RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d9
+      RKCert.Portable.SDIRK8DepthSevenRealDiagonals.rootsd9 =
+    true
+RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signsd17 :
+  RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signFlips RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d17
+      RKCert.Portable.SDIRK8DepthSevenRealDiagonals.rootsd17 =
+    true
+RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signsd24 :
+  RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signFlips RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d24
+      RKCert.Portable.SDIRK8DepthSevenRealDiagonals.rootsd24 =
+    true
+RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signsd28 :
+  RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signFlips RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d28
+      RKCert.Portable.SDIRK8DepthSevenRealDiagonals.rootsd28 =
+    true
+RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signsd33 :
+  RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signFlips RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d33
+      RKCert.Portable.SDIRK8DepthSevenRealDiagonals.rootsd33 =
+    true
+RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signsd39 :
+  RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signFlips RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d39
+      RKCert.Portable.SDIRK8DepthSevenRealDiagonals.rootsd39 =
+    true
+RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signsd42 :
+  RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signFlips RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d42
+      RKCert.Portable.SDIRK8DepthSevenRealDiagonals.rootsd42 =
+    true
+RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signsd81 :
+  RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signFlips RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d81
+      RKCert.Portable.SDIRK8DepthSevenRealDiagonals.rootsd81 =
+    true
+RKCert.Portable.SDIRK8DepthSevenRealDiagonals.distinctRealIntervals :
+  RKCert.Portable.SDIRK8DepthSevenRealDiagonals.allStarts.length = 97 ∧
+    RKCert.Portable.SDIRK8DepthSevenRealDiagonals.separated RKCert.Portable.SDIRK8DepthSevenRealDiagonals.allStarts =
+      true
+RKCert.Portable.SDIRK8DepthSevenRealDiagonals.degreeCensus :
+  RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d5.length - 1 +
+                      (RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d7.length - 1) +
+                    (RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d9.length - 1) +
+                  (RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d17.length - 1) +
+                (RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d24.length - 1) +
+              (RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d28.length - 1) +
+            (RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d33.length - 1) +
+          (RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d39.length - 1) +
+        (RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d42.length - 1) +
+      (RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d81.length - 1) =
+    285
+twelve exact finite-real projection receipts imported
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signsd5 :
+  RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signFlips RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d5
+      RKCert.Portable.SDIRK8DepthSevenRealDiagonals.rootsd5 =
+    true
+RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signsd7 :
+  RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signFlips RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d7
+      RKCert.Portable.SDIRK8DepthSevenRealDiagonals.rootsd7 =
+    true
+RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signsd9 :
+  RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signFlips RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d9
+      RKCert.Portable.SDIRK8DepthSevenRealDiagonals.rootsd9 =
+    true
+RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signsd17 :
+  RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signFlips RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d17
+      RKCert.Portable.SDIRK8DepthSevenRealDiagonals.rootsd17 =
+    true
+RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signsd24 :
+  RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signFlips RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d24
+      RKCert.Portable.SDIRK8DepthSevenRealDiagonals.rootsd24 =
+    true
+RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signsd28 :
+  RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signFlips RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d28
+      RKCert.Portable.SDIRK8DepthSevenRealDiagonals.rootsd28 =
+    true
+RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signsd33 :
+  RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signFlips RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d33
+      RKCert.Portable.SDIRK8DepthSevenRealDiagonals.rootsd33 =
+    true
+RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signsd39 :
+  RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signFlips RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d39
+      RKCert.Portable.SDIRK8DepthSevenRealDiagonals.rootsd39 =
+    true
+RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signsd42 :
+  RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signFlips RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d42
+      RKCert.Portable.SDIRK8DepthSevenRealDiagonals.rootsd42 =
+    true
+RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signsd81 :
+  RKCert.Portable.SDIRK8DepthSevenRealDiagonals.signFlips RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d81
+      RKCert.Portable.SDIRK8DepthSevenRealDiagonals.rootsd81 =
+    true
+RKCert.Portable.SDIRK8DepthSevenRealDiagonals.distinctRealIntervals :
+  RKCert.Portable.SDIRK8DepthSevenRealDiagonals.allStarts.length = 97 ∧
+    RKCert.Portable.SDIRK8DepthSevenRealDiagonals.separated RKCert.Portable.SDIRK8DepthSevenRealDiagonals.allStarts =
+      true
+RKCert.Portable.SDIRK8DepthSevenRealDiagonals.degreeCensus :
+  RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d5.length - 1 +
+                      (RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d7.length - 1) +
+                    (RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d9.length - 1) +
+                  (RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d17.length - 1) +
+                (RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d24.length - 1) +
+              (RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d28.length - 1) +
+            (RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d33.length - 1) +
+          (RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d39.length - 1) +
+        (RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d42.length - 1) +
+      (RKCert.Portable.SDIRK8DepthSevenRealDiagonals.d81.length - 1) =
+    285
+twelve exact finite-real projection receipts imported

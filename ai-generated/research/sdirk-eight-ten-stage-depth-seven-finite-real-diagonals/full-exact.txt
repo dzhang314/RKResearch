@@ -1,0 +1,26 @@
+slots 1234 raw cubic coefficient degrees [32, 31, 30, 29] [41, 40, 39, 38] binary resultant degree 204 factors {'L': 6, 'd39': 1, 'd42': 1, 'd9': 5, 'g': 36}
+slots 1235 raw cubic coefficient degrees [32, 31, 30, 29] [41, 40, 39, 38] binary resultant degree 204 factors {'L': 6, 'd39': 1, 'd42': 1, 'd9': 5, 'g': 36}
+slots 1236 raw cubic coefficient degrees [32, 31, 30, 29] [41, 40, 39, 38] binary resultant degree 204 factors {'L': 6, 'd39': 1, 'd42': 1, 'd9': 5, 'g': 36}
+slots 1245 raw cubic coefficient degrees [32, 31, 30, 29] [41, 40, 39, 38] binary resultant degree 204 factors {'L': 6, 'd81': 1, 'd9': 5, 'g': 36}
+slots 1246 raw cubic coefficient degrees [32, 31, 30, 29] [41, 40, 39, 38] binary resultant degree 204 factors {'L': 6, 'd81': 1, 'd9': 5, 'g': 36}
+slots 1256 raw cubic coefficient degrees [32, 31, 30, 29] [41, 40, 39, 38] binary resultant degree 204 factors {'L': 6, 'd24': 2, 'd33': 1, 'd9': 5, 'g': 36}
+slots 1345 raw cubic coefficient degrees [32, 31, 30, 29] [41, 40, 39, 38] binary resultant degree 204 factors {'L': 6, 'd17': 2, 'd28': 1, 'd5': 1, 'd7': 2, 'd9': 5, 'g': 36}
+slots 1346 raw cubic coefficient degrees [32, 31, 30, 29] [41, 40, 39, 38] binary resultant degree 204 factors {'L': 6, 'd17': 2, 'd28': 1, 'd5': 1, 'd7': 2, 'd9': 5, 'g': 36}
+slots 1356 raw cubic coefficient degrees [32, 31, 30, 29] [41, 40, 39, 38] binary resultant degree 204 factors {'L': 6, 'd81': 1, 'd9': 5, 'g': 36}
+slots 1456 raw cubic coefficient degrees [32, 31, 30, 29] [41, 40, 39, 38] binary resultant degree 204 factors {'L': 6, 'd39': 1, 'd42': 1, 'd9': 5, 'g': 36}
+slots 2345 raw cubic coefficient degrees [32, 31, 30, 29] [41, 40, 39, 38] binary resultant degree 204 factors {'L': 6, 'd17': 2, 'd28': 1, 'd5': 1, 'd7': 2, 'd9': 5, 'g': 36}
+slots 2346 raw cubic coefficient degrees [32, 31, 30, 29] [41, 40, 39, 38] binary resultant degree 204 factors {'L': 6, 'd17': 2, 'd28': 1, 'd5': 1, 'd7': 2, 'd9': 5, 'g': 36}
+slots 2356 raw cubic coefficient degrees [32, 31, 30, 29] [41, 40, 39, 38] binary resultant degree 204 factors {'L': 6, 'd81': 1, 'd9': 5, 'g': 36}
+slots 2456 raw cubic coefficient degrees [32, 31, 30, 29] [41, 40, 39, 38] binary resultant degree 204 factors {'L': 6, 'd39': 1, 'd42': 1, 'd9': 5, 'g': 36}
+slots 3456 raw cubic coefficient degrees [32, 31, 30, 29] [41, 40, 39, 38] binary resultant degree 204 factors {'L': 6, 'd39': 1, 'd42': 1, 'd9': 5, 'g': 36}
+d5 negative/zero/positive-infinity variations [5, 5, 0] real 5
+d7 negative/zero/positive-infinity variations [5, 5, 2] real 3
+d9 negative/zero/positive-infinity variations [6, 6, 3] real 3
+d17 negative/zero/positive-infinity variations [12, 12, 5] real 7
+d24 negative/zero/positive-infinity variations [15, 15, 9] real 6
+d28 negative/zero/positive-infinity variations [19, 19, 9] real 10
+d33 negative/zero/positive-infinity variations [20, 20, 13] real 7
+d39 negative/zero/positive-infinity variations [27, 27, 12] real 15
+d42 negative/zero/positive-infinity variations [29, 29, 13] real 16
+d81 negative/zero/positive-infinity variations [53, 53, 28] real 25
+strict noncancelling depth-seven union: degree 285, 97 distinct real candidates, all positive; five interior singletons: only d9 with three positive candidates

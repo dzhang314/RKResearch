@@ -1,0 +1,26 @@
+independent two-half-line Descartes d5 0 5 subdivisions 0 11
+independent two-half-line Descartes d7 0 3 subdivisions 0 8
+independent two-half-line Descartes d9 0 3 subdivisions 0 6
+independent two-half-line Descartes d17 0 7 subdivisions 0 20
+independent two-half-line Descartes d24 0 6 subdivisions 0 23
+independent two-half-line Descartes d28 0 10 subdivisions 0 38
+independent two-half-line Descartes d33 0 7 subdivisions 0 23
+independent two-half-line Descartes d39 0 15 subdivisions 0 38
+independent two-half-line Descartes d42 0 16 subdivisions 0 53
+independent two-half-line Descartes d81 0 25 subdivisions 0 49
+independent full literal integer 295-point resultant 1234 complete
+independent full literal integer 295-point resultant 1235 complete
+independent full literal integer 295-point resultant 1236 complete
+independent full literal integer 295-point resultant 1245 complete
+independent full literal integer 295-point resultant 1246 complete
+independent full literal integer 295-point resultant 1256 complete
+independent full literal integer 295-point resultant 1345 complete
+independent full literal integer 295-point resultant 1346 complete
+independent full literal integer 295-point resultant 1356 complete
+independent full literal integer 295-point resultant 1456 complete
+independent full literal integer 295-point resultant 2345 complete
+independent full literal integer 295-point resultant 2346 complete
+independent full literal integer 295-point resultant 2356 complete
+independent full literal integer 295-point resultant 2456 complete
+independent full literal integer 295-point resultant 3456 complete
+all 4425 determinant evaluations and 97 disjoint genuine real roots checked

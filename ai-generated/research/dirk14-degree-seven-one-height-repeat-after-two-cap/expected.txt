@@ -1,0 +1,4 @@
+True delayed first-height repeat forces the missing separated pseudo's clock to be 1, without division by its affine coefficients.
+The original delayed repeat quadratic has the earned live double root at both true Lobatto embeddings.
+Both height-only repeat embeddings, including zero actual repeat height, have a real high axis and fail the unpadded Ag equation.
+Live repeat mark: no separated sixth, co-site scalar and feature exits leave the already covered third height-site Lobatto copy.

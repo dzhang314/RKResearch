@@ -1,0 +1,11 @@
+12 physical clocks: [0, -1, 2, 4/7, 6/11 - sqrt(14)/11, sqrt(14)/11 + 6/11, 1, 1, 15/16, 9/14 - sqrt(11)/14, 1/3, 7/8]
+literal cubic anchor heights: -1/6 123296/431321 + 34128*sqrt(14)/431321
+original co-site marks: [1/35, 0]
+separated ninth original mark: 825/401408
+actual pure physical rows: (1, 8, 10, 11, 12)
+square P7 + F6 feature rank: 12
+unsquared determinant and exact squared rank-loss numerator: verified
+true density precursor rank after two added actions: 7
+original coefficients of A(c^2 q)+56 rho6/65 in (h,ch,q,cq,c^2q,c^3q): [-1243238/2925 + 38631*sqrt(14)/325, -1248638/2925 + 38631*sqrt(14)/325, 5108794534/25750725 - 499395024*sqrt(14)/8583575, -2672714767/7357350 + 124848756*sqrt(14)/1226225, -53/182, 27/13]
+cumulative original profile ranks F3,...,F7: (0, 1, 3, 4, 5)
+original rooted profiles checked through size seven: 85

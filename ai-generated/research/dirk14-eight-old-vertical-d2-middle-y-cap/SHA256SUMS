@@ -1,0 +1,8 @@
+0f27b66d623a3f0e43b461b914fd809aaef8987ffb68bed6736de3e0c6f9c916  README.md
+fb9e8e3e631d423011a83b0c5504b44d9913f5b30a7b8294a7b4396a59266d73  replay.py
+f8e8363b236c81804d3dc9816d97292fe7f8cb6aafd21411b498b1dbe7d236d4  expected.txt
+4d5ad041991070f3b2621670afc5481fa9a2543772ac8e3c2802a301a9e3d103  ../dirk14-eight-old-one-local-axis-small-support-cap/replay.py
+109e3667803d22c5b6db8833567c00ae541ad318e75ba1e7ef2b4d6d9566e45d  ../dirk14-eight-old-one-local-axis-regular-third-cap/replay.py
+db2a3c233ac5fd20569874e157408a1754efe6574dc887f9a5a585104e5f30bb  ../dirk14-eight-old-one-local-axis-monomial-third-cap/replay.py
+6515c831728146a6ffa31f3953b880739b15c898f6aa2f22d43507339896f9b6  ../dirk14-eight-old-one-local-axis-lobatto-repeat-cap/replay.py
+c1941d3d4ebff2233a02a200becbec4406ae681352b0da533e9d8f5b366dec85  ../dirk14-eight-old-one-local-axis-simpson-cap/replay.py

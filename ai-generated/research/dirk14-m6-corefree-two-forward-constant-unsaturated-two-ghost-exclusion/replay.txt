@@ -1,0 +1,35 @@
+dirk14-m4-rank-three-fifth-ingress 5
+dirk14-m6-corefree-fixed-quintic-seven-head-chronology 7
+dirk14-m6-corefree-affine-reflected-coprime-dual-exclusion 7
+dirk14-m6-corefree-two-forward-constant-full-fourth-exclusion 5
+dirk14-m6-corefree-two-forward-constant-saturated-fifth-exclusion 5
+Verified 5 direct mathematical endpoint manifests and all entries.
+Monic ordered-pair and ordered-triple arithmetic with Gaussian rank & integer Bareiss determinant.
+1237 omitted 184: H leading=469 norms (early extra,late extra,all regular)=[861, 831, 746]
+1237 omitted 435: H leading=631 norms (early extra,late extra,all regular)=[382, 913, 272]
+1237 omitted 507: H leading=1208 norms (early extra,late extra,all regular)=[166, 943, 748]
+1237 omitted 731: H leading=1193 norms (early extra,late extra,all regular)=[568, 170, 529]
+1237 omitted 803: H leading=561 norms (early extra,late extra,all regular)=[473, 716, 108]
+1237 omitted 1054: H leading=1226 norms (early extra,late extra,all regular)=[118, 1033, 176]
+1237: six assignments each max rank (12,12,24); products [875, 308, 309]
+1361 omitted 228: H leading=599 norms (early extra,late extra,all regular)=[426, 1358, 490]
+1361 omitted 425: H leading=618 norms (early extra,late extra,all regular)=[334, 200, 895]
+1361 omitted 610: H leading=367 norms (early extra,late extra,all regular)=[1314, 260, 741]
+1361 omitted 752: H leading=54 norms (early extra,late extra,all regular)=[482, 355, 1158]
+1361 omitted 937: H leading=813 norms (early extra,late extra,all regular)=[870, 583, 463]
+1361 omitted 1134: H leading=644 norms (early extra,late extra,all regular)=[347, 541, 137]
+1361: six assignments each max rank (12,12,24); products [1140, 477, 298]
+202751 omitted 8122: H leading=171902 norms (early extra,late extra,all regular)=[15976, 144361, 58462]
+202751 omitted 39185: H leading=100911 norms (early extra,late extra,all regular)=[71714, 82430, 135337]
+202751 omitted 86172: H leading=76382 norms (early extra,late extra,all regular)=[106860, 45091, 65604]
+202751 omitted 116580: H leading=51457 norms (early extra,late extra,all regular)=[70847, 179052, 12074]
+202751 omitted 163567: H leading=143435 norms (early extra,late extra,all regular)=[124551, 3181, 27300]
+202751 omitted 194630: H leading=186397 norms (early extra,late extra,all regular)=[98420, 106595, 33640]
+202751: six assignments each max rank (12,12,24); products [126595, 156933, 43431]
+202987 omitted 9318: H leading=171745 norms (early extra,late extra,all regular)=[81150, 195487, 141678]
+202987 omitted 19286: H leading=23049 norms (early extra,late extra,all regular)=[73616, 157652, 24045]
+202987 omitted 22445: H leading=189633 norms (early extra,late extra,all regular)=[61180, 174090, 167000]
+202987 omitted 180543: H leading=42232 norms (early extra,late extra,all regular)=[176132, 136305, 137233]
+202987 omitted 183702: H leading=53525 norms (early extra,late extra,all regular)=[66067, 26029, 109507]
+202987 omitted 193670: H leading=186376 norms (early extra,late extra,all regular)=[36361, 200701, 55568]
+202987: six assignments each max rank (12,12,24); products [111284, 48646, 150709]

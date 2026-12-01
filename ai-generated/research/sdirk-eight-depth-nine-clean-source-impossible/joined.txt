@@ -1,0 +1,2 @@
+1009,u=440: nine smooth reductions checked; the additional (g=596,V=1) crossing is retained and never used to finish
+1031,u=559: all nine remaining geometric reductions are exactly the three original smooth sextic sections, hence no genuine lift

@@ -1,0 +1,6 @@
+complete bivariate Newton specializations at 1009 440 vertical 0 degree 3 first nonzero raw I3 order 57
+complete bivariate Newton specializations at 1009 440 vertical 1 degree 3 first nonzero raw I3 order 38
+complete bivariate Newton specializations at 1009 440 vertical 2 degree 3 first nonzero raw I3 order 19
+complete bivariate Newton specializations at 1031 559 vertical 0 degree 3 first nonzero raw I3 order 57
+complete bivariate Newton specializations at 1031 559 vertical 1 degree 3 first nonzero raw I3 order 38
+complete bivariate Newton specializations at 1031 559 vertical 2 degree 3 first nonzero raw I3 order 19

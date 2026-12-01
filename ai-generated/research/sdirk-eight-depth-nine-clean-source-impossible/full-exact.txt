@@ -1,0 +1,3 @@
+vertical center 0 exact original minor orders 75 75 63 57 all common field orientations and transverse derivative units verified at both places
+vertical center 1 exact original minor orders 50 50 42 38 all common field orientations and transverse derivative units verified at both places
+vertical center 2 exact original minor orders 25 25 21 19 all common field orientations and transverse derivative units verified at both places

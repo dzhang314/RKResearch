@@ -1,0 +1,9 @@
+dirk14-m6-one-one-node-local-constant-cleanless-menu 6
+dirk14-m6-one-one-node-local-constant-raw-boundaries 5
+dirk14-m6-one-one-node-local-constant-two-sided-third 6
+dirk14-m6-one-one-node-local-constant-three-shared-three-three-exclusion 6
+dirk14-m6-one-one-node-local-constant-three-shared-four-zero-exclusion 7
+Verified 5 direct mathematical endpoint manifests and all entries.
+1237 15 unordered actual shared-mark pairs, two genuine products differ (all missing triples and both argument orders)
+202751 15 unordered actual shared-mark pairs, two genuine products differ (all missing triples and both argument orders)
+202987 15 unordered actual shared-mark pairs, two genuine products differ (all missing triples and both argument orders)

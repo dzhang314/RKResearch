@@ -1,0 +1,8 @@
+dirk14-m6-one-one-node-local-constant-three-shared-prefix 6
+dirk14-m6-one-one-node-local-constant-raw-boundaries 5
+dirk14-m6-one-one-node-local-constant-two-sided-third 6
+Verified 3 direct mathematical endpoint manifests and all entries.
+integer coefficient jets certify the universal forbidden factor and degree bound 39
+1237 20 missing sets; 200 complete first-three degrees; 600 own-fourth and 600 opposite-three exclusions
+202751 20 missing sets; 200 complete first-three degrees; 600 own-fourth and 600 opposite-three exclusions
+202987 20 missing sets; 200 complete first-three degrees; 600 own-fourth and 600 opposite-three exclusions

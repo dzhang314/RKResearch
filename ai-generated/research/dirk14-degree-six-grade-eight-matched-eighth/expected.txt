@@ -1,0 +1,3 @@
+Exhaustive exact matched eighth cubic root counts: 3,1,1,3,3,3,3 (17 total).
+All 17: disjoint literal labels, no Cramer/mark pivot loss, both new heights and actual seventh tap/self live.
+All 17 true eighth outputs Ahat U are nonzero and yield a distinct profile from h P3+R U on the actual eight rows.

@@ -1,0 +1,12 @@
+dirk14-width-nineteen-full-eleven-dispatch 8
+dirk14-m6-original-low-core-exits 8
+dirk14-m6-two-two-saturated-zero-pool-reverse-cubic-exclusion 6
+dirk14-m6-one-forward-local-reverse-saturated-nonzero-pool-exclusion 5
+dirk14-m6-one-forward-local-reverse-unsaturated-affine-exits 5
+dirk14-m6-two-reverse-one-forward-constant-rank-only-constant-exclusion 6
+dirk14-m6-two-reverse-one-forward-affine-shared-nongrid-reduction 5
+dirk14-m6-two-reverse-one-forward-affine-nongrid-trailing-pure-gap 6
+dirk14-m6-two-reverse-one-forward-affine-nongrid-fourth-and-fifth-gaps 6
+dirk14-m6-two-reverse-one-forward-affine-nongrid-all-heads-after-fifth 6
+dirk14-m6-two-reverse-one-forward-affine-nongrid-sixth-exclusion 6
+Verified 11 direct mathematical endpoint manifests and all entries.

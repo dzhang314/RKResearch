@@ -1,0 +1,8 @@
+12 physical clocks: [0, -1, 2, 4/7, 6/11 - sqrt(14)/11, sqrt(14)/11 + 6/11, 1, 1, 15/16, 1/8, 1/3, 7/8]
+literal cubic anchor heights: -1/6 123296/431321 + 34128*sqrt(14)/431321
+original co-site marks: [1/35, 0]
+separated ninth original mark: 825/401408
+actual pure physical rows: (1, 8, 10, 11, 12)
+square P7 + F6 feature rank: 12
+cumulative original profile ranks F3,...,F7: (0, 1, 3, 4, 5)
+original rooted profiles checked through size seven: 85

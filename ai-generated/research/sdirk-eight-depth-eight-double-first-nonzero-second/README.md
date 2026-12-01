@@ -1,0 +1,48 @@
+# Depth eight: the true double-first head cannot return to the common diagonal at height two
+
+Assume a characteristic-zero field, ordinary order at least eight, a lower triangular tableau of at most ten physical stages, equal nonzero diagonal `g`, and exact active dependency depth eight. Orient the actual graph from the original input, or as the signed reverse graph from the original outputs. If **true height 1 is double** in this orientation, the unique stage at true height 2 has clock different from `g` (in that orientation). Its height-3 successor has nonzero shift as well. The result applies in particular to the genuine forward head of a tableau doubled at original height 1, and to the genuine signed reverse head when the sole original double height is 6 or 7. No individual internal original weight is required nonzero. This rules out a real subcase, not the remaining nonzero-shift cases or width ten as a whole. The real stage interval stays 10–11.
+
+## Exact head law and the extra height
+
+There are ten active stages and one source and sink by the [forward saturation](../sdirk-eight-saturated-first-two-heights/README.md) and [signed reverse saturation](../sdirk-eight-saturated-signed-reverse-heights/README.md). In the chosen orientation write `C` for its clock matrix (the reverse clock is `I−C_forward`), `N` for its strict tap matrix (transposed in reverse), `z` for its starting column (ones or the original unnormalized weights). Write `n=N/g`, `h=(C−gI)/g`. In either orientation `nz=hz`; in reverse this is physical D₁, not division by any weight. Heights 2 through 8 are singletons since the nine levels and double height 1 exhaust all ten stages. The two distinct nonzero normalized shifts at height 1 are `a,b`, with `a+b=2`, `s=ab`, and `β=1+s`. On the actual height-2 row, `(n²z)₂≠0` by the two-feed Vandermonde, and `n³z` vanishes there. If its shift is `x`, the height-3 shift is `3x/2`; neither the commutator argument nor this assertion requires `x≠0`.
+
+For clarity, both orientations give this direct global identity on the true coordinates:
+```
+2h(h²−2h+sI)z = [(4+β)h−4β I] n²z − 3β n³z.
+```
+To see this, divide the actual grade-two defect by `g²`, obtaining `d=z/2+hz+nhz−h²z/2`. Insert the two [paid grade-three pivots](../sdirk-eight-saturated-signed-reverse-heights/README.md) `hd=βnd`, `2nh²z=n²hz+hn h z`, and `nz=hz`, then collect terms using `s=β−1`. For `x=0` the height-2 evaluation gives `β=0`, hence `s=−1`; this uses only the nonzero two-feed sum. The two height-1 shifts are therefore roots of `T²−2T−1`, without choosing their order or extracting a real square root. The clocks at heights 0,2,3 all equal `g`. The genuine cubic column
+```
+U = Q(C) z,       Q(y)=(y−g)((y−g)²−2g(y−g)−g²)
+                      = y³−5g y²+6g² y−2g³
+```
+has grade 3 but vanishes through height 3, including on silent signed rows. It is not asserted to be nonzero beyond the block.
+
+## Four slots starting at height four
+
+The four remaining slots cost at most four more grades. Let `W` be the true terminal read times `8!` of a four-slot word on `U`. In the scalar model this is the integral from 0 to 1 of the same word in `J−gI` and `y` applied to `Q(y)`, times `8!`. The physical mark sites `a,b,c,d` in this paragraph are singleton heights 4,5,6,7. At an earlier site `i`, replace the strict hop by `C−c_i I` in slot `i−4`; at a later site use slot `i−5` (slots count from zero at the input). The earlier columns advance at least one height and the later rows retreat at least one height, so a meet at the intervening singleton has rank at most one. This proves each covariance `W(empty)W(left,right)−W(left)W(right)=0`, even if its no-mark factor vanishes or some edges skip a level.
+
+Take the five rank-one constraints `a|c,a|d,b|d,a|cd,ab|d`. The homogeneous algorithm is the [original binary cubic construction](../sdirk-eight-ten-stage-depth-seven-finite-real-diagonals/README.md): map the first finite pair `(c_a,1)` by the two raw bilinears to `c,d`, then use the `b|d` bilinear in reverse for `b`. The map for a linear equation `B X+A Z=0` is `(-A,B)`; at an actual finite solution the output is proportional to `(c_i,1)`, including the zero multiple when both coefficients vanish. Substitution in the two trilinears yields two original homogeneous cubics in the first pair. Their 6-by-6 Sylvester determinant `Ψ(g)` vanishes at any physical solution, even if the specialized affine degrees drop: the shifts of both original cubics annihilate the degree-five monomial vector of `(c_a,1)`. No normalization of a map, mark, graph tap, or boundary integral is made.
+
+## Independent necessary equation from the long singleton end
+
+Reverse the fixed cover via `8−height`. Its sole double is now at label 7, with labels 0,…,6 single, regardless of whether these are that orientation's true heights. An eight-hop path supplies all successive taps along the fixed singleton prefix and a live source for the signed orientation. Thus use the genuine [grade-two acceleration](../sdirk-eight-depth-eight-two-ended-accelerated-quadratics/README.md) there, with its actual initial normalized ratio `v`. As a terminal-side row `H*` in the double-first coordinates it is supported at heights ≤5. Therefore `S(g,v)=8! H* N² U=0`: two hops from `U` start at height 6 or later. The reflected scalar polynomial for `H*` is
+```
+2P_v(1−y),  2P_v(y)=(v−1)²(v−2)y²−2gv(2v−1)(v−2)y+2g²v²(v−1).
+```
+For a *second* necessary equation use the long-end five-slot read directly on `H`, with mark sites at labels 3,4,5,6. Their true long-oriented clocks at 5 and 6 both equal `1−g`, by the assumed double-facing shifts at 3 and 2. Let `A` be the true clock at long label 3. Both covariances `3|5 = u+zA` and `3|56 = a+bA` vanish at the cut at label 4. Hence `F(g,v)=a z−b u=0`, including zero individual slopes. The same read uses the actual normalized polynomial `2P_v(y)` in long orientation; it does not equate raw weights between the two orientations. The original degrees in `(g,v)` are `(7,3)` for `S` and `(19,12)` for `F`.
+
+It follows that the **original** `P(g)=Res_v^{3,12}(S,F)` vanishes at any physical solution. As before, a finite common root supplies a nonzero monomial vector for the specialized Sylvester matrix even if either leading coefficient vanishes, both specialized polynomials vanish, or the long norm is zero. The original integral polynomials have `deg_g Ψ=204` and `deg_g P=118`. Exact Euclid in `Q[g]` gives
+```
+gcd(Ψ,P) = g^28   up to a nonzero rational constant.
+```
+This contradicts strict `g≠0`. No arithmetic reduction of a physical tableau, real isolation, or discarded modular component is needed. In particular even the degree-seven no-mark factor of `Ψ` is included.
+
+## Which original graph placements this covers
+
+If the sole original double is at height 7, both its vertices feed only the unique sink and must feed it, so true reverse height 1 is double. For original double 6, compare the two original height-6 vertices. If both feed the singleton at original height 7, the signed initial singleton-feed formulas on the reverse fixed labels 0,1,2 of the [signed rank proof](../sdirk-eight-saturated-signed-reverse-heights/README.md) make their entire word coordinates proportional (divide only by their respective nonzero feeds from the unique reverse label 1). Their individual starting weights may both vanish; the signed formula includes that case. They have no original outgoing edge except to 7 and the sink. The full ten-dimensional signed-word space forbids proportional coordinates. At least one feeds 7 on an eight-hop path. The other consequently feeds only the sink, and must feed it since every active vertex reaches that unique sink. This vertex and original 7 are true reverse height-1 vertices. Nine nonempty true reverse levels and ten total stages now force exactly one double, at true reverse height 1. This argument does **not** simply assume complementary fixed labels are true reverse heights. For an original double 1 no reversal is needed. These are applications of the stated orientation theorem; no other original geometry is asserted empty here.
+
+## Replay
+
+* `python3 -Bu certify.py` (python-flint 0.9.0) computes both complete original polynomials and the rational gcd. It also checks exact original `g` powers 36 and 28 separately and generates the full-degree mod-103 control for their strict cofactors.
+* `python3 -Bu direct.py` (same dependency) rebuilds `Ψ` using literal rooted factorials, four integer clock probes, and a 3-by-3 Bézoutian. It rebuilds `P` independently from the literal forward cubic, adjoint-side reflected marks, and two separately evaluated long covariances. At 142 distinct integer diagonals both actual v-degrees are full 3 and 12; interpolation covers the original bound `12·7+3·19=141`. Both primitive signed-normalized coefficient strings agree; the direct gcd is again `g^28`. Both exact replays are under a second in the test environment.
+* `python3 -Bu kernel.py` checks the lossless coefficient transport from [the numeric receipt](receipt.json) into the [stock Init module](../../lean/RKCert/ReviewedNative/SDIRK8DepthEightSecondShift.lean). `python3 -Bu stock.py LEAN EMPTY_DIRECTORY` builds it and its independent public consumer. The base-10⁷ encoding has no carries: each coefficient of the sum of the two products is bounded by `(169+91)·102² < 10⁷`. The kernel checks the full mod-103 Bézout unit identity. Both cofactors preserve degrees 168,90 at that place, providing a separate coprimality check; the primary result is the original-field Euclid. The tableau transport is the source proof, not a fully native `HasOrder` theorem.

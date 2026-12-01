@@ -1,0 +1,5 @@
+original four-slot binary resultant degree 204 SHA 8dd22be74f346a0f9dc0c6c30dc059c8bdead46dcb650f10dab8e2a229fbe51b
+original opposite cubic/twelve resultant degree 118 SHA 94bb5d87296d8623bf9f0571e045e0fe2eb41d60607ec698a168c3052a01c9d3
+exact primitive common gcd g^28; individual original powers 36 and 28
+independent full-degree residue Bezout for the strict factors at 103 degrees 168 90
+lossless base-10^7 receipt transport and coefficientwise no-carry bound checked

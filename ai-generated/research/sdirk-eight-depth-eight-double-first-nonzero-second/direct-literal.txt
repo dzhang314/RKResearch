@@ -1,0 +1,3 @@
+literal cubic donor, four first-clock probes and 3x3 Bezoutian: full degree 204 matched
+literal reflected operator, two independent covariances: 142 padded-degree-correct evaluations match the complete degree 118
+independent original common factor g^28 only; no assumed nonzero physical norm, ratio slope, or individual internal b

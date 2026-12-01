@@ -1,0 +1,10 @@
+dirk14-width-nineteen-full-eleven-dispatch 8
+dirk14-m6-original-low-core-exits 8
+dirk14-m6-one-forward-local-reverse-unsaturated-affine-exits 5
+dirk14-m6-two-two-saturated-zero-pool-reverse-cubic-exclusion 6
+Verified 4 direct mathematical endpoint manifests and all entries.
+exact left/right endpoint weights, degree-13 Lobatto anchor, and 8+9 tight Gram
+1237 30 ordered proper clean pairs: nonzero primitive product 263
+1361 30 ordered proper clean pairs: nonzero primitive product 141
+202751 30 ordered proper clean pairs: nonzero primitive product 119350
+202987 30 ordered proper clean pairs: nonzero primitive product 103991

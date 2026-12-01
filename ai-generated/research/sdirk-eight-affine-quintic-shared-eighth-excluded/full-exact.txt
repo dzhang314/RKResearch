@@ -1,0 +1,62 @@
+genuine original sextic-field source True (0, 10, 2, 0, 2, 1) (3, 25, 3, 0, 2, 0) (3, 12, 0, 0, 2, 1) (0, 9, 0, 0, 2, 0)
+actual fifth and seventh projections True (0, 68, 12, 0, 2, 1) (0, 111, 9, 0, 2, 1)
+genuine g degrees True (0, 256, 0, 0, 2, 0) (0, 312, 0, 0, 2, 1)
+original entire diagonal guard division True g 1 24 232
+original entire diagonal guard division True head calibration 9 4 196
+original entire diagonal guard division True monic leading 6 4 172
+original entire diagonal guard division True Gaussian mark 4 2 164
+genuine diagonal and literal head calibration coprime 20353 2922 7542 True 164 312
+genuine diagonal and literal head calibration coprime 20353 2922 14806 True 164 312
+genuine diagonal and literal head calibration coprime 20353 2922 18361 True 164 312
+genuine diagonal and literal head calibration coprime 20353 17431 7542 True 164 312
+genuine diagonal and literal head calibration coprime 20353 17431 14806 True 164 312
+genuine diagonal and literal head calibration coprime 20353 17431 18361 True 164 312
+genuine diagonal and literal head calibration coprime 28921 6095 10946 True 164 312
+genuine diagonal and literal head calibration coprime 28921 6095 23375 True 164 312
+genuine diagonal and literal head calibration coprime 28921 6095 23524 True 164 312
+genuine diagonal and literal head calibration coprime 28921 22826 10946 True 164 312
+genuine diagonal and literal head calibration coprime 28921 22826 23375 True 164 312
+genuine diagonal and literal head calibration coprime 28921 22826 23524 True 164 312
+genuine original sextic-field source False (0, 10, 2, 0, 2, 1) (3, 25, 3, 0, 2, 1) (3, 12, 0, 0, 2, 1) (0, 9, 0, 0, 2, 1)
+actual fifth and seventh projections False (0, 68, 12, 0, 2, 1) (0, 111, 9, 0, 2, 1)
+genuine g degrees False (0, 256, 0, 0, 2, 1) (0, 312, 0, 0, 2, 1)
+original entire diagonal guard division False g 1 21 235
+original entire diagonal guard division False head calibration 9 4 199
+original entire diagonal guard division False monic leading 6 3 181
+original entire diagonal guard division False Gaussian mark 4 0 181
+genuine diagonal and literal head calibration coprime 20353 2922 7542 False 181 312
+genuine diagonal and literal head calibration coprime 20353 2922 14806 False 181 312
+genuine diagonal and literal head calibration coprime 20353 2922 18361 False 181 312
+genuine diagonal and literal head calibration coprime 20353 17431 7542 False 181 312
+genuine diagonal and literal head calibration coprime 20353 17431 14806 False 181 312
+genuine diagonal and literal head calibration coprime 20353 17431 18361 False 181 312
+genuine diagonal and literal head calibration coprime 28921 6095 10946 False 181 312
+genuine diagonal and literal head calibration coprime 28921 6095 23375 False 181 312
+genuine diagonal and literal head calibration coprime 28921 6095 23524 False 181 312
+genuine diagonal and literal head calibration coprime 28921 22826 10946 False 181 312
+genuine diagonal and literal head calibration coprime 28921 22826 23375 False 181 312
+genuine diagonal and literal head calibration coprime 28921 22826 23524 False 181 312
+original shared-eighth reduced diagonal pair arithU10946V22826At28921 a310e64dbf130f217dfb78dcd519e81b2258c10c4aaa77ec8c7e411b3f078a48
+original shared-eighth reduced diagonal pair arithU10946V6095At28921 328534a5a82fa507511db29c277ba03525272c6a45df3e2a5ef4245725f1e459
+original shared-eighth reduced diagonal pair arithU14806V17431At20353 763984f7f9565894da075cfacc5fe00dc8a787bb45df05318a07aed17f5857d9
+original shared-eighth reduced diagonal pair arithU14806V2922At20353 3290adaa51e50fdb63cdafb5154c1b03828ad0a528d1601109c223a0e5ecf074
+original shared-eighth reduced diagonal pair arithU18361V17431At20353 5ef07dfd8113adf2bc5b391abffb5de1d0764ac634e4f74f13330ef877430d7e
+original shared-eighth reduced diagonal pair arithU18361V2922At20353 7e5376652ee0a8d7821d2f0d37483f219d046bb669ac1441a49f22e65dc67380
+original shared-eighth reduced diagonal pair arithU23375V22826At28921 34e5676b66303c39b3eb6e6969b8536a208b233c29c59a7ecaaafc8bbb286f54
+original shared-eighth reduced diagonal pair arithU23375V6095At28921 b002982a3084bb6d790554614ad4ce168d841d7521d6a027111eba078356c231
+original shared-eighth reduced diagonal pair arithU23524V22826At28921 75712075d9aa06f8785a629013be51fa57165a8f2e20ea8ecd9e2c4166c7668a
+original shared-eighth reduced diagonal pair arithU23524V6095At28921 b6ba0ff9266a2a68860673498dcb11f6c4e30c56d479318b0d2cc64876f014bd
+original shared-eighth reduced diagonal pair arithU7542V17431At20353 0aa5bb86712b35b7e43d228c545599c2691757e0fd3401a7eeca2affb21fa105
+original shared-eighth reduced diagonal pair arithU7542V2922At20353 72e4cc1e7302ee40e52ecc00b7e913b0d3c04c52108c7d642b75af6179b96266
+original shared-eighth reduced diagonal pair starU10946V22826At28921 589448d87a2599dbc7fb1821b2696ddd6ed9c9f643cfb2caaf50e86629ce72fd
+original shared-eighth reduced diagonal pair starU10946V6095At28921 892c39f50b6f3e5e01f05f3fbc9c8795abd6402d29f3244002b4334d913a2d56
+original shared-eighth reduced diagonal pair starU14806V17431At20353 473425a369bb9741ad40d20763b1d51f728aa13ec0276a39ccf54fea7b41ef91
+original shared-eighth reduced diagonal pair starU14806V2922At20353 3ea11c4e069028d2d1aec9dcd0ab09b2a46f45f02f2245823ec000a8e6da9a78
+original shared-eighth reduced diagonal pair starU18361V17431At20353 155e3e37d4c9546bf7fab5a1b5e7312e568d08c63d7a94b449566f1d5055324c
+original shared-eighth reduced diagonal pair starU18361V2922At20353 2a9c1e86cb8914e266901c07c19647d107e7e27b3f46461e9aacf5295db32cca
+original shared-eighth reduced diagonal pair starU23375V22826At28921 28ff63dd09dd3175d3ce75b40c23b1596f18f48705196a631f0d142d4c24adcd
+original shared-eighth reduced diagonal pair starU23375V6095At28921 1fe0ee1ff2ee4a69aac561706e6cc1e99e433a5a2ce7752c07e91a81e9f2cf64
+original shared-eighth reduced diagonal pair starU23524V22826At28921 d84361aac4f6d4034db3ba6c8765a5c7144041071f967f725251603ad73f3949
+original shared-eighth reduced diagonal pair starU23524V6095At28921 e7c1ecaafa36ac6d78ae7eabd916c0d53fe88d2fca512bbdeae3625073a195da
+original shared-eighth reduced diagonal pair starU7542V17431At20353 0ba6ff495223c0446f19b453cb802e8d4e2e8673ce58847e021c57d7f56b8d55
+original shared-eighth reduced diagonal pair starU7542V2922At20353 cbd45b1684457eb83150d68f6e3735959ba4458907e542f04701252051d7876a

@@ -1,0 +1,156 @@
+nongaus mark8 true source 15217 4873 429 True (0, 10, 2, 0) (3, 25, 3, 0) (3, 12, 0, 0) content (0, 23, 4, 0) (0, 0, 0, 0)
+nongaus mark8 true diagonals (0, 68, 12, 0) (0, 111, 9, 0) 256 312 gcd 86
+independent diagonal guard g 18
+independent diagonal guard delta 36
+independent diagonal guard leading C 24
+independent diagonal guard Gaussian mark 8
+GCDFINAL 0 []
+nongaus mark8 true source 15217 4873 429 False (0, 10, 2, 0) (3, 25, 3, 0) (3, 12, 0, 0) content (0, 23, 4, 0) (0, 0, 0, 0)
+nongaus mark8 true diagonals (0, 68, 12, 0) (0, 111, 9, 0) 256 312 gcd 72
+independent diagonal guard g 18
+independent diagonal guard delta 36
+independent diagonal guard leading C 18
+GCDFINAL 0 []
+nongaus mark8 true source 15217 4873 4167 True (0, 10, 2, 0) (3, 25, 3, 0) (3, 12, 0, 0) content (0, 23, 4, 0) (0, 0, 0, 0)
+nongaus mark8 true diagonals (0, 68, 12, 0) (0, 111, 9, 0) 256 312 gcd 86
+independent diagonal guard g 18
+independent diagonal guard delta 36
+independent diagonal guard leading C 24
+independent diagonal guard Gaussian mark 8
+GCDFINAL 0 []
+nongaus mark8 true source 15217 4873 4167 False (0, 10, 2, 0) (3, 25, 3, 0) (3, 12, 0, 0) content (0, 23, 4, 0) (0, 0, 0, 0)
+nongaus mark8 true diagonals (0, 68, 12, 0) (0, 111, 9, 0) 256 312 gcd 72
+independent diagonal guard g 18
+independent diagonal guard delta 36
+independent diagonal guard leading C 18
+GCDFINAL 0 []
+nongaus mark8 true source 15217 4873 10624 True (0, 10, 2, 0) (3, 25, 3, 0) (3, 12, 0, 0) content (0, 23, 4, 0) (0, 0, 0, 0)
+nongaus mark8 true diagonals (0, 68, 12, 0) (0, 111, 9, 0) 256 312 gcd 86
+independent diagonal guard g 18
+independent diagonal guard delta 36
+independent diagonal guard leading C 24
+independent diagonal guard Gaussian mark 8
+GCDFINAL 0 []
+nongaus mark8 true source 15217 4873 10624 False (0, 10, 2, 0) (3, 25, 3, 0) (3, 12, 0, 0) content (0, 23, 4, 0) (0, 0, 0, 0)
+nongaus mark8 true diagonals (0, 68, 12, 0) (0, 111, 9, 0) 256 312 gcd 72
+independent diagonal guard g 18
+independent diagonal guard delta 36
+independent diagonal guard leading C 18
+GCDFINAL 0 []
+nongaus mark8 true source 15217 10344 429 True (0, 10, 2, 0) (3, 25, 3, 0) (3, 12, 0, 0) content (0, 23, 4, 0) (0, 0, 0, 0)
+nongaus mark8 true diagonals (0, 68, 12, 0) (0, 111, 9, 0) 256 312 gcd 86
+independent diagonal guard g 18
+independent diagonal guard delta 36
+independent diagonal guard leading C 24
+independent diagonal guard Gaussian mark 8
+GCDFINAL 0 []
+nongaus mark8 true source 15217 10344 429 False (0, 10, 2, 0) (3, 25, 3, 0) (3, 12, 0, 0) content (0, 23, 4, 0) (0, 0, 0, 0)
+nongaus mark8 true diagonals (0, 68, 12, 0) (0, 111, 9, 0) 256 312 gcd 72
+independent diagonal guard g 18
+independent diagonal guard delta 36
+independent diagonal guard leading C 18
+GCDFINAL 0 []
+nongaus mark8 true source 15217 10344 4167 True (0, 10, 2, 0) (3, 25, 3, 0) (3, 12, 0, 0) content (0, 23, 4, 0) (0, 0, 0, 0)
+nongaus mark8 true diagonals (0, 68, 12, 0) (0, 111, 9, 0) 256 312 gcd 86
+independent diagonal guard g 18
+independent diagonal guard delta 36
+independent diagonal guard leading C 24
+independent diagonal guard Gaussian mark 8
+GCDFINAL 0 []
+nongaus mark8 true source 15217 10344 4167 False (0, 10, 2, 0) (3, 25, 3, 0) (3, 12, 0, 0) content (0, 23, 4, 0) (0, 0, 0, 0)
+nongaus mark8 true diagonals (0, 68, 12, 0) (0, 111, 9, 0) 256 312 gcd 72
+independent diagonal guard g 18
+independent diagonal guard delta 36
+independent diagonal guard leading C 18
+GCDFINAL 0 []
+nongaus mark8 true source 15217 10344 10624 True (0, 10, 2, 0) (3, 25, 3, 0) (3, 12, 0, 0) content (0, 23, 4, 0) (0, 0, 0, 0)
+nongaus mark8 true diagonals (0, 68, 12, 0) (0, 111, 9, 0) 256 312 gcd 86
+independent diagonal guard g 18
+independent diagonal guard delta 36
+independent diagonal guard leading C 24
+independent diagonal guard Gaussian mark 8
+GCDFINAL 0 []
+nongaus mark8 true source 15217 10344 10624 False (0, 10, 2, 0) (3, 25, 3, 0) (3, 12, 0, 0) content (0, 23, 4, 0) (0, 0, 0, 0)
+nongaus mark8 true diagonals (0, 68, 12, 0) (0, 111, 9, 0) 256 312 gcd 72
+independent diagonal guard g 18
+independent diagonal guard delta 36
+independent diagonal guard leading C 18
+GCDFINAL 0 []
+nongaus mark8 true source 15263 4076 2962 True (0, 10, 2, 0) (3, 25, 3, 0) (3, 12, 0, 0) content (0, 23, 4, 0) (0, 0, 0, 0)
+nongaus mark8 true diagonals (0, 68, 12, 0) (0, 111, 9, 0) 256 312 gcd 86
+independent diagonal guard g 18
+independent diagonal guard delta 36
+independent diagonal guard leading C 24
+independent diagonal guard Gaussian mark 8
+GCDFINAL 0 []
+nongaus mark8 true source 15263 4076 2962 False (0, 10, 2, 0) (3, 25, 3, 0) (3, 12, 0, 0) content (0, 23, 4, 0) (0, 0, 0, 0)
+nongaus mark8 true diagonals (0, 68, 12, 0) (0, 111, 9, 0) 256 312 gcd 72
+independent diagonal guard g 18
+independent diagonal guard delta 36
+independent diagonal guard leading C 18
+GCDFINAL 0 []
+nongaus mark8 true source 15263 4076 13591 True (0, 10, 2, 0) (3, 25, 3, 0) (3, 12, 0, 0) content (0, 23, 4, 0) (0, 0, 0, 0)
+nongaus mark8 true diagonals (0, 68, 12, 0) (0, 111, 9, 0) 256 312 gcd 86
+independent diagonal guard g 18
+independent diagonal guard delta 36
+independent diagonal guard leading C 24
+independent diagonal guard Gaussian mark 8
+GCDFINAL 0 []
+nongaus mark8 true source 15263 4076 13591 False (0, 10, 2, 0) (3, 25, 3, 0) (3, 12, 0, 0) content (0, 23, 4, 0) (0, 0, 0, 0)
+nongaus mark8 true diagonals (0, 68, 12, 0) (0, 111, 9, 0) 256 312 gcd 72
+independent diagonal guard g 18
+independent diagonal guard delta 36
+independent diagonal guard leading C 18
+GCDFINAL 0 []
+nongaus mark8 true source 15263 4076 13976 True (0, 10, 2, 0) (3, 25, 3, 0) (3, 12, 0, 0) content (0, 23, 4, 0) (0, 0, 0, 0)
+nongaus mark8 true diagonals (0, 68, 12, 0) (0, 111, 9, 0) 256 312 gcd 86
+independent diagonal guard g 18
+independent diagonal guard delta 36
+independent diagonal guard leading C 24
+independent diagonal guard Gaussian mark 8
+GCDFINAL 0 []
+nongaus mark8 true source 15263 4076 13976 False (0, 10, 2, 0) (3, 25, 3, 0) (3, 12, 0, 0) content (0, 23, 4, 0) (0, 0, 0, 0)
+nongaus mark8 true diagonals (0, 68, 12, 0) (0, 111, 9, 0) 256 312 gcd 72
+independent diagonal guard g 18
+independent diagonal guard delta 36
+independent diagonal guard leading C 18
+GCDFINAL 0 []
+nongaus mark8 true source 15263 11187 2962 True (0, 10, 2, 0) (3, 25, 3, 0) (3, 12, 0, 0) content (0, 23, 4, 0) (0, 0, 0, 0)
+nongaus mark8 true diagonals (0, 68, 12, 0) (0, 111, 9, 0) 256 312 gcd 86
+independent diagonal guard g 18
+independent diagonal guard delta 36
+independent diagonal guard leading C 24
+independent diagonal guard Gaussian mark 8
+GCDFINAL 0 []
+nongaus mark8 true source 15263 11187 2962 False (0, 10, 2, 0) (3, 25, 3, 0) (3, 12, 0, 0) content (0, 23, 4, 0) (0, 0, 0, 0)
+nongaus mark8 true diagonals (0, 68, 12, 0) (0, 111, 9, 0) 256 312 gcd 72
+independent diagonal guard g 18
+independent diagonal guard delta 36
+independent diagonal guard leading C 18
+GCDFINAL 0 []
+nongaus mark8 true source 15263 11187 13591 True (0, 10, 2, 0) (3, 25, 3, 0) (3, 12, 0, 0) content (0, 23, 4, 0) (0, 0, 0, 0)
+nongaus mark8 true diagonals (0, 68, 12, 0) (0, 111, 9, 0) 256 312 gcd 86
+independent diagonal guard g 18
+independent diagonal guard delta 36
+independent diagonal guard leading C 24
+independent diagonal guard Gaussian mark 8
+GCDFINAL 0 []
+nongaus mark8 true source 15263 11187 13591 False (0, 10, 2, 0) (3, 25, 3, 0) (3, 12, 0, 0) content (0, 23, 4, 0) (0, 0, 0, 0)
+nongaus mark8 true diagonals (0, 68, 12, 0) (0, 111, 9, 0) 256 312 gcd 72
+independent diagonal guard g 18
+independent diagonal guard delta 36
+independent diagonal guard leading C 18
+GCDFINAL 0 []
+nongaus mark8 true source 15263 11187 13976 True (0, 10, 2, 0) (3, 25, 3, 0) (3, 12, 0, 0) content (0, 23, 4, 0) (0, 0, 0, 0)
+nongaus mark8 true diagonals (0, 68, 12, 0) (0, 111, 9, 0) 256 312 gcd 86
+independent diagonal guard g 18
+independent diagonal guard delta 36
+independent diagonal guard leading C 24
+independent diagonal guard Gaussian mark 8
+GCDFINAL 0 []
+nongaus mark8 true source 15263 11187 13976 False (0, 10, 2, 0) (3, 25, 3, 0) (3, 12, 0, 0) content (0, 23, 4, 0) (0, 0, 0, 0)
+nongaus mark8 true diagonals (0, 68, 12, 0) (0, 111, 9, 0) 256 312 gcd 72
+independent diagonal guard g 18
+independent diagonal guard delta 36
+independent diagonal guard leading C 18
+GCDFINAL 0 []

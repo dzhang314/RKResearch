@@ -1,0 +1,776 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU10946V22826At28921 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 28921
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU10946V22826At28921f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU10946V22826At28921h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU10946V22826At28921u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU10946V22826At28921v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU10946V22826At28921a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU10946V6095At28921 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 28921
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU10946V6095At28921f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU10946V6095At28921h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU10946V6095At28921u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU10946V6095At28921v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU10946V6095At28921a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU14806V17431At20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 20353
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU14806V17431At20353f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU14806V17431At20353h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU14806V17431At20353u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU14806V17431At20353v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU14806V17431At20353a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU14806V2922At20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 20353
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU14806V2922At20353f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU14806V2922At20353h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU14806V2922At20353u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU14806V2922At20353v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU14806V2922At20353a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU18361V17431At20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 20353
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU18361V17431At20353f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU18361V17431At20353h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU18361V17431At20353u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU18361V17431At20353v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU18361V17431At20353a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU18361V2922At20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 20353
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU18361V2922At20353f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU18361V2922At20353h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU18361V2922At20353u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU18361V2922At20353v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU18361V2922At20353a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23375V22826At28921 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 28921
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23375V22826At28921f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23375V22826At28921h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23375V22826At28921u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23375V22826At28921v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23375V22826At28921a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23375V6095At28921 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 28921
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23375V6095At28921f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23375V6095At28921h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23375V6095At28921u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23375V6095At28921v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23375V6095At28921a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23524V22826At28921 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 28921
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23524V22826At28921f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23524V22826At28921h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23524V22826At28921u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23524V22826At28921v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23524V22826At28921a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23524V6095At28921 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 28921
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23524V6095At28921f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23524V6095At28921h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23524V6095At28921u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23524V6095At28921v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23524V6095At28921a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU7542V17431At20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 20353
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU7542V17431At20353f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU7542V17431At20353h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU7542V17431At20353u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU7542V17431At20353v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU7542V17431At20353a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU7542V2922At20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 20353
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU7542V2922At20353f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU7542V2922At20353h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU7542V2922At20353u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU7542V2922At20353v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU7542V2922At20353a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU10946V22826At28921 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 28921
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU10946V22826At28921f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU10946V22826At28921h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU10946V22826At28921u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU10946V22826At28921v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU10946V22826At28921a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU10946V6095At28921 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 28921
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU10946V6095At28921f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU10946V6095At28921h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU10946V6095At28921u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU10946V6095At28921v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU10946V6095At28921a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU14806V17431At20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 20353
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU14806V17431At20353f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU14806V17431At20353h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU14806V17431At20353u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU14806V17431At20353v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU14806V17431At20353a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU14806V2922At20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 20353
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU14806V2922At20353f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU14806V2922At20353h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU14806V2922At20353u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU14806V2922At20353v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU14806V2922At20353a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU18361V17431At20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 20353
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU18361V17431At20353f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU18361V17431At20353h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU18361V17431At20353u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU18361V17431At20353v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU18361V17431At20353a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU18361V2922At20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 20353
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU18361V2922At20353f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU18361V2922At20353h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU18361V2922At20353u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU18361V2922At20353v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU18361V2922At20353a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23375V22826At28921 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 28921
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23375V22826At28921f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23375V22826At28921h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23375V22826At28921u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23375V22826At28921v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23375V22826At28921a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23375V6095At28921 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 28921
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23375V6095At28921f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23375V6095At28921h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23375V6095At28921u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23375V6095At28921v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23375V6095At28921a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23524V22826At28921 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 28921
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23524V22826At28921f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23524V22826At28921h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23524V22826At28921u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23524V22826At28921v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23524V22826At28921a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23524V6095At28921 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 28921
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23524V6095At28921f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23524V6095At28921h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23524V6095At28921u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23524V6095At28921v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23524V6095At28921a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU7542V17431At20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 20353
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU7542V17431At20353f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU7542V17431At20353h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU7542V17431At20353u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU7542V17431At20353v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU7542V17431At20353a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU7542V2922At20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 20353
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU7542V2922At20353f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU7542V2922At20353h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU7542V2922At20353u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU7542V2922At20353v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU7542V2922At20353a =
+    true
+24 shared-eighth reduced diagonal Bezout receipts publicly imported
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU10946V22826At28921 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 28921
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU10946V22826At28921f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU10946V22826At28921h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU10946V22826At28921u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU10946V22826At28921v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU10946V22826At28921a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU10946V6095At28921 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 28921
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU10946V6095At28921f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU10946V6095At28921h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU10946V6095At28921u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU10946V6095At28921v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU10946V6095At28921a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU14806V17431At20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 20353
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU14806V17431At20353f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU14806V17431At20353h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU14806V17431At20353u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU14806V17431At20353v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU14806V17431At20353a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU14806V2922At20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 20353
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU14806V2922At20353f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU14806V2922At20353h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU14806V2922At20353u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU14806V2922At20353v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU14806V2922At20353a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU18361V17431At20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 20353
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU18361V17431At20353f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU18361V17431At20353h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU18361V17431At20353u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU18361V17431At20353v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU18361V17431At20353a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU18361V2922At20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 20353
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU18361V2922At20353f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU18361V2922At20353h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU18361V2922At20353u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU18361V2922At20353v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU18361V2922At20353a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23375V22826At28921 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 28921
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23375V22826At28921f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23375V22826At28921h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23375V22826At28921u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23375V22826At28921v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23375V22826At28921a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23375V6095At28921 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 28921
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23375V6095At28921f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23375V6095At28921h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23375V6095At28921u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23375V6095At28921v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23375V6095At28921a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23524V22826At28921 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 28921
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23524V22826At28921f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23524V22826At28921h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23524V22826At28921u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23524V22826At28921v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23524V22826At28921a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23524V6095At28921 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 28921
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23524V6095At28921f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23524V6095At28921h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23524V6095At28921u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23524V6095At28921v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23524V6095At28921a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU7542V17431At20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 20353
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU7542V17431At20353f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU7542V17431At20353h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU7542V17431At20353u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU7542V17431At20353v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU7542V17431At20353a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU7542V2922At20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 20353
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU7542V2922At20353f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU7542V2922At20353h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU7542V2922At20353u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU7542V2922At20353v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU7542V2922At20353a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU10946V22826At28921 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 28921
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU10946V22826At28921f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU10946V22826At28921h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU10946V22826At28921u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU10946V22826At28921v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU10946V22826At28921a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU10946V6095At28921 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 28921
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU10946V6095At28921f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU10946V6095At28921h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU10946V6095At28921u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU10946V6095At28921v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU10946V6095At28921a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU14806V17431At20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 20353
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU14806V17431At20353f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU14806V17431At20353h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU14806V17431At20353u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU14806V17431At20353v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU14806V17431At20353a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU14806V2922At20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 20353
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU14806V2922At20353f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU14806V2922At20353h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU14806V2922At20353u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU14806V2922At20353v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU14806V2922At20353a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU18361V17431At20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 20353
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU18361V17431At20353f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU18361V17431At20353h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU18361V17431At20353u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU18361V17431At20353v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU18361V17431At20353a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU18361V2922At20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 20353
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU18361V2922At20353f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU18361V2922At20353h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU18361V2922At20353u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU18361V2922At20353v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU18361V2922At20353a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23375V22826At28921 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 28921
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23375V22826At28921f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23375V22826At28921h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23375V22826At28921u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23375V22826At28921v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23375V22826At28921a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23375V6095At28921 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 28921
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23375V6095At28921f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23375V6095At28921h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23375V6095At28921u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23375V6095At28921v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23375V6095At28921a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23524V22826At28921 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 28921
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23524V22826At28921f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23524V22826At28921h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23524V22826At28921u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23524V22826At28921v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23524V22826At28921a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23524V6095At28921 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 28921
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23524V6095At28921f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23524V6095At28921h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23524V6095At28921u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23524V6095At28921v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23524V6095At28921a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU7542V17431At20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 20353
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU7542V17431At20353f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU7542V17431At20353h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU7542V17431At20353u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU7542V17431At20353v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU7542V17431At20353a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU7542V2922At20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 20353
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU7542V2922At20353f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU7542V2922At20353h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU7542V2922At20353u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU7542V2922At20353v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU7542V2922At20353a =
+    true
+24 shared-eighth reduced diagonal Bezout receipts publicly imported
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU10946V22826At28921 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 28921
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU10946V22826At28921f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU10946V22826At28921h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU10946V22826At28921u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU10946V22826At28921v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU10946V22826At28921a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU10946V6095At28921 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 28921
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU10946V6095At28921f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU10946V6095At28921h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU10946V6095At28921u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU10946V6095At28921v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU10946V6095At28921a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU14806V17431At20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 20353
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU14806V17431At20353f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU14806V17431At20353h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU14806V17431At20353u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU14806V17431At20353v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU14806V17431At20353a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU14806V2922At20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 20353
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU14806V2922At20353f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU14806V2922At20353h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU14806V2922At20353u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU14806V2922At20353v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU14806V2922At20353a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU18361V17431At20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 20353
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU18361V17431At20353f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU18361V17431At20353h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU18361V17431At20353u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU18361V17431At20353v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU18361V17431At20353a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU18361V2922At20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 20353
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU18361V2922At20353f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU18361V2922At20353h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU18361V2922At20353u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU18361V2922At20353v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU18361V2922At20353a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23375V22826At28921 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 28921
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23375V22826At28921f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23375V22826At28921h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23375V22826At28921u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23375V22826At28921v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23375V22826At28921a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23375V6095At28921 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 28921
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23375V6095At28921f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23375V6095At28921h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23375V6095At28921u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23375V6095At28921v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23375V6095At28921a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23524V22826At28921 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 28921
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23524V22826At28921f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23524V22826At28921h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23524V22826At28921u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23524V22826At28921v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23524V22826At28921a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23524V6095At28921 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 28921
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23524V6095At28921f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23524V6095At28921h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23524V6095At28921u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23524V6095At28921v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23524V6095At28921a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU7542V17431At20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 20353
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU7542V17431At20353f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU7542V17431At20353h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU7542V17431At20353u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU7542V17431At20353v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU7542V17431At20353a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU7542V2922At20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 20353
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU7542V2922At20353f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU7542V2922At20353h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU7542V2922At20353u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU7542V2922At20353v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU7542V2922At20353a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU10946V22826At28921 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 28921
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU10946V22826At28921f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU10946V22826At28921h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU10946V22826At28921u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU10946V22826At28921v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU10946V22826At28921a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU10946V6095At28921 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 28921
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU10946V6095At28921f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU10946V6095At28921h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU10946V6095At28921u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU10946V6095At28921v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU10946V6095At28921a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU14806V17431At20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 20353
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU14806V17431At20353f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU14806V17431At20353h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU14806V17431At20353u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU14806V17431At20353v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU14806V17431At20353a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU14806V2922At20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 20353
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU14806V2922At20353f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU14806V2922At20353h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU14806V2922At20353u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU14806V2922At20353v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU14806V2922At20353a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU18361V17431At20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 20353
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU18361V17431At20353f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU18361V17431At20353h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU18361V17431At20353u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU18361V17431At20353v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU18361V17431At20353a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU18361V2922At20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 20353
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU18361V2922At20353f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU18361V2922At20353h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU18361V2922At20353u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU18361V2922At20353v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU18361V2922At20353a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23375V22826At28921 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 28921
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23375V22826At28921f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23375V22826At28921h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23375V22826At28921u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23375V22826At28921v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23375V22826At28921a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23375V6095At28921 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 28921
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23375V6095At28921f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23375V6095At28921h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23375V6095At28921u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23375V6095At28921v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23375V6095At28921a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23524V22826At28921 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 28921
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23524V22826At28921f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23524V22826At28921h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23524V22826At28921u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23524V22826At28921v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23524V22826At28921a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23524V6095At28921 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 28921
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23524V6095At28921f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23524V6095At28921h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23524V6095At28921u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23524V6095At28921v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23524V6095At28921a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU7542V17431At20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 20353
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU7542V17431At20353f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU7542V17431At20353h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU7542V17431At20353u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU7542V17431At20353v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU7542V17431At20353a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU7542V2922At20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 20353
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU7542V2922At20353f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU7542V2922At20353h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU7542V2922At20353u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU7542V2922At20353v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU7542V2922At20353a =
+    true
+24 shared-eighth reduced diagonal Bezout receipts publicly imported
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU10946V22826At28921 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 28921
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU10946V22826At28921f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU10946V22826At28921h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU10946V22826At28921u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU10946V22826At28921v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU10946V22826At28921a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU10946V6095At28921 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 28921
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU10946V6095At28921f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU10946V6095At28921h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU10946V6095At28921u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU10946V6095At28921v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU10946V6095At28921a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU14806V17431At20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 20353
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU14806V17431At20353f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU14806V17431At20353h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU14806V17431At20353u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU14806V17431At20353v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU14806V17431At20353a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU14806V2922At20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 20353
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU14806V2922At20353f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU14806V2922At20353h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU14806V2922At20353u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU14806V2922At20353v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU14806V2922At20353a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU18361V17431At20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 20353
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU18361V17431At20353f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU18361V17431At20353h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU18361V17431At20353u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU18361V17431At20353v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU18361V17431At20353a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU18361V2922At20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 20353
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU18361V2922At20353f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU18361V2922At20353h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU18361V2922At20353u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU18361V2922At20353v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU18361V2922At20353a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23375V22826At28921 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 28921
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23375V22826At28921f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23375V22826At28921h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23375V22826At28921u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23375V22826At28921v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23375V22826At28921a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23375V6095At28921 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 28921
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23375V6095At28921f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23375V6095At28921h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23375V6095At28921u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23375V6095At28921v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23375V6095At28921a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23524V22826At28921 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 28921
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23524V22826At28921f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23524V22826At28921h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23524V22826At28921u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23524V22826At28921v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23524V22826At28921a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23524V6095At28921 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 28921
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23524V6095At28921f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23524V6095At28921h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23524V6095At28921u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23524V6095At28921v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU23524V6095At28921a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU7542V17431At20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 20353
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU7542V17431At20353f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU7542V17431At20353h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU7542V17431At20353u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU7542V17431At20353v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU7542V17431At20353a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU7542V2922At20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 20353
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU7542V2922At20353f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU7542V2922At20353h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU7542V2922At20353u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU7542V2922At20353v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.arithU7542V2922At20353a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU10946V22826At28921 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 28921
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU10946V22826At28921f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU10946V22826At28921h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU10946V22826At28921u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU10946V22826At28921v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU10946V22826At28921a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU10946V6095At28921 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 28921
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU10946V6095At28921f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU10946V6095At28921h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU10946V6095At28921u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU10946V6095At28921v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU10946V6095At28921a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU14806V17431At20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 20353
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU14806V17431At20353f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU14806V17431At20353h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU14806V17431At20353u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU14806V17431At20353v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU14806V17431At20353a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU14806V2922At20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 20353
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU14806V2922At20353f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU14806V2922At20353h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU14806V2922At20353u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU14806V2922At20353v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU14806V2922At20353a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU18361V17431At20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 20353
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU18361V17431At20353f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU18361V17431At20353h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU18361V17431At20353u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU18361V17431At20353v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU18361V17431At20353a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU18361V2922At20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 20353
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU18361V2922At20353f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU18361V2922At20353h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU18361V2922At20353u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU18361V2922At20353v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU18361V2922At20353a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23375V22826At28921 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 28921
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23375V22826At28921f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23375V22826At28921h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23375V22826At28921u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23375V22826At28921v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23375V22826At28921a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23375V6095At28921 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 28921
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23375V6095At28921f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23375V6095At28921h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23375V6095At28921u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23375V6095At28921v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23375V6095At28921a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23524V22826At28921 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 28921
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23524V22826At28921f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23524V22826At28921h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23524V22826At28921u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23524V22826At28921v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23524V22826At28921a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23524V6095At28921 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 28921
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23524V6095At28921f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23524V6095At28921h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23524V6095At28921u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23524V6095At28921v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU23524V6095At28921a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU7542V17431At20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 20353
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU7542V17431At20353f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU7542V17431At20353h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU7542V17431At20353u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU7542V17431At20353v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU7542V17431At20353a =
+    true
+RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU7542V2922At20353 :
+  RKCert.Portable.SDIRK8AffineQuinticSharedEighth.gate 20353
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU7542V2922At20353f
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU7542V2922At20353h
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU7542V2922At20353u
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU7542V2922At20353v
+      RKCert.Portable.SDIRK8AffineQuinticSharedEighth.starU7542V2922At20353a =
+    true
+24 shared-eighth reduced diagonal Bezout receipts publicly imported

@@ -1,0 +1,13 @@
+dirk14-m6-one-one-node-local-constant-cleanless-menu 6
+dirk14-m6-one-one-node-local-constant-raw-boundaries 5
+dirk14-m6-one-one-node-local-constant-two-sided-third 6
+dirk14-m6-one-one-node-local-constant-three-shared-three-three-exclusion 6
+dirk14-m6-one-one-node-local-constant-two-shared-rra-zero-fourth-exclusion 6
+dirk14-m6-one-one-node-local-constant-two-shared-rra-marked-fourth-zero-fifth-exclusion 8
+dirk14-m6-one-one-node-local-constant-two-shared-arr-regular-fourth-zero-fifth-exclusion 9
+Verified 7 direct mathematical endpoint manifests and all entries.
+exact Q[r] dynamic RRA E4 degree, four valuation factors, and common marked-root J fibre verified
+202751 30 full degree-126 projections 150c38f97e75c53301c249de0b701c1a5ba68b59cd82883c1dc51049e12818a1
+60 golden-ratio (4,5) cofactor tests; 3780 linear fourth phases; 2040 pure-fifth and 1740 of each sixth type reject
+202987 30 full degree-126 projections abd8c8497ad22b61b116d8994843a9798cb2bc83abc6ec5027ececd9fe208163
+60 golden-ratio (4,5) cofactor tests; 3780 linear fourth phases; 2040 pure-fifth and 1740 of each sixth type reject

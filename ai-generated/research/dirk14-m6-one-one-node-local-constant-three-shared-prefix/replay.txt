@@ -1,0 +1,5 @@
+dirk14-m6-one-one-node-local-constant-cleanless-menu 6
+Verified 1 direct mathematical endpoint manifests and all entries.
+1237 20 determinant and 60 affine projective fibres [1081, 319, 337, 741, 117]
+202751 20 determinant and 60 affine projective fibres [151411, 33891, 25989, 42855, 166167]
+202987 20 determinant and 60 affine projective fibres [15831, 1569, 113304, 37931, 167497]

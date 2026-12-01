@@ -1,0 +1,11 @@
+ERKCleanReceiverRawPrefixEquality
+'RKResearch.Certified.Graded.clean_first_living_six_raw_latest_same_clock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.clean_first_living_no_same_clock_at_least_seven_raw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.266s
+user	0m1.777s
+sys	0m0.489s

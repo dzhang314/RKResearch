@@ -1,0 +1,6 @@
+dirk14-m6-original-one-one-dispatch 5
+dirk14-m6-one-forward-local-reverse-saturated-nonzero-pool-exclusion 5
+dirk14-m6-one-forward-local-reverse-unsaturated-affine-exits 5
+dirk14-m6-one-one-node-local-constant-original-constant-forward-complete 5
+dirk14-m6-one-one-matching-affine-complete 5
+Verified 5 direct mathematical endpoint manifests and all entries.

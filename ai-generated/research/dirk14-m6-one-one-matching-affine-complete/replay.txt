@@ -1,0 +1,11 @@
+dirk14-m6-one-one-matching-affine-literal-class-ingress 5
+dirk14-m6-one-one-matching-affine-class-cleanless-complete 5
+dirk14-m6-one-one-matching-affine-one-clean-complete 6
+dirk14-m6-one-one-matching-affine-nonalgebra-mask-complete 6
+dirk14-m6-one-one-matching-affine-nonalgebra-offmask-proper-profile 6
+dirk14-m6-one-one-matching-affine-nonalgebra-offmask-no-clean-complete 6
+dirk14-m6-one-one-matching-affine-nonalgebra-offmask-one-clean-complete 6
+dirk14-m6-one-one-matching-affine-nonalgebra-origin-profile 6
+dirk14-m6-one-one-matching-affine-nonalgebra-origin-zero-pool-exclusion 6
+dirk14-m6-one-one-matching-affine-nonalgebra-origin-live-pool-exclusion 6
+Verified 10 direct mathematical endpoint manifests and all entries.

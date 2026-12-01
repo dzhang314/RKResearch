@@ -1,0 +1,9 @@
+dirk14-m6-two-reverse-one-forward-constant-active-zero-scalar-inertia-exclusion 6
+dirk14-m6-two-reverse-one-forward-constant-active-origin-nonzero-scalar-reduction 6
+dirk14-width-nineteen-full-eleven-dispatch 8
+Verified 3 direct mathematical endpoint manifests and all entries.
+exact integer local Gram congruence, including t=0: det=beta*h*d^2
+0 shared proper knots: 10 positive and 4 negative head entries, 2 positive clean directions, one radical
+1 shared proper knots: 9 positive and 4 negative head entries, 3 positive clean directions, one radical
+2 shared proper knots: 8 positive and 4 negative head entries, 4 positive clean directions, one radical
+same exact positive endpoint Schur and rank-8 pure-strip contradiction

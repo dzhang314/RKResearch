@@ -1,0 +1,2 @@
+Exact raw first zero-weight and first live zero-origin coordinates, even with nonzero later column.
+Exact supported live scalar/mark actions and nonzero first singleton tap at a zero-pooled off pair.

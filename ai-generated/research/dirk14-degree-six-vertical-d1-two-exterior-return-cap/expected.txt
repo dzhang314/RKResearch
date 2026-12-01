@@ -1,0 +1,3 @@
+Exact original cleared return square and exhaustive scalar-polar resultant.
+Nonpolar fifth is the same used-label collision on both real roots, with independent degree-loss and 1/3 specializations.
+True polar return mark is a height square, and its actual fifth has k=5ν and collision X*(X-1)/8.

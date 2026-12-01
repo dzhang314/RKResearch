@@ -1,0 +1,8 @@
+dirk14-m6-one-one-node-local-constant-two-shared-arr-proper-seventh-projection 6
+dirk14-m6-one-one-node-local-constant-two-shared-arr-proper-seventh-later-mark-exclusion 6
+dirk14-m6-one-one-node-local-constant-two-shared-arr-regular-fourth-zero-fifth-exclusion 9
+Verified 3 direct mathematical endpoint manifests and all entries.
+202751 marked fourth 76648c6e7d689f8d89097605effee1e9886d906c76ce91816ff5e3a34e5b85c4 840 complete phases; both true quartic reads fail
+202751 regular fourth 902859bc8854747e15d6c13a859d7e386b156d49beb449367c4242e912f5e6e1 1680 complete phases; both true quartic reads fail
+202987 marked fourth 1d82c554ef903336c95ba6144672c37ef591618ca9a847fd00cf071cd10c0552 840 complete phases; both true quartic reads fail
+202987 regular fourth 2530737c0ef4d6ba6a276122b2de1c34d54e49dca7ef46bc1798692e29afb459 1680 complete phases; both true quartic reads fail

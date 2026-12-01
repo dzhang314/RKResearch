@@ -1,0 +1,5 @@
+Exact guarded positive old dilation at the actual unweighted dirty row, in (2.01730,2.01732).
+Exact separated fourth quiet Jacobi contact in (.19820808,.19820814); original true high pivot live.
+Literal x/y rows and full 11-old feature pivots live; both original true high vector relations, with Jacobi primitive in the old action span.
+True old moment ranks 4 and 3 on P6 and XP5; all three old kernel polynomials vanish at the disjoint future origin.
+All 85 original physical old profiles through size seven cross-checked on the new actual x/y rows.

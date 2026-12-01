@@ -1,0 +1,7 @@
+original irreducible lambda7 diagonal, degree 7; lambda6 nonzero; singleton clocks fixed
+true delta-mask coefficient exactly 4(Y7-1)B(c7)/g^2; divided exact constant; delta bidegree (1,1), complete reciprocal k factor in interpolated T
+ordinary mixed moments exact cubic, fourth/fifth contact two bidegrees (4,1), homogeneous rear determinant degree eight; original-field pseudo-Euclid 8,3,2,1,0, nonzero unit
+exact original diagonal and final pseudo-Euclid unit path1009 12ef02bacb00724a6d235f28e1024907c7da5757426e2aee2758a13c57499194
+exact original diagonal and final pseudo-Euclid unit path1129 2bd349233080f11f145951cf337c6d62621fbf7451ac249696259376be5e9cd8
+exact original diagonal and final pseudo-Euclid unit terminal1009 bd7ea65d85cd8cfcb318391e6a29d8deebdf01adf80722d2a8a685cf5c2454bc
+exact original diagonal and final pseudo-Euclid unit terminal1129 cf2e055035e68c9f67c1afd096bf091745a48c321df157990b0b09fa2713a592

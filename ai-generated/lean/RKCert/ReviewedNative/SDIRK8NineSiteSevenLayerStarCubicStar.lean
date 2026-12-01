@@ -1,0 +1,38 @@
+module
+
+public import Init
+
+/-! Sparse seven-layer ten-stage obstruction: exact path-mask census, original donor slope factor, and original-field last Euclid unit. -/
+@[expose] public section
+namespace RKCert.Portable.SDIRK8NineSiteSevenLayerStarCubicStar
+set_option maxRecDepth 4000
+set_option maxHeartbeats 1500000
+def hit (m i : Nat) : Nat := if m.testBit i then 1 else 0
+def graphMask (m : Nat) : Bool :=
+  let a := hit m 1 + hit m 2
+  let b := hit m 3 + hit m 4
+  let c := hit m 7 + hit m 8
+  let h := hit m 0 + hit m 5 + hit m 6 + hit m 9
+  decide (a ≤ 1 → b ≤ 1 → c ≤ 1 →
+    (h+a+b+c ≤ 7 ∧ (h+a+b+c=7 → h=4 ∧ a=1 ∧ b=1 ∧ c=1)))
+theorem sevenLayerVertexMasks : (List.range 1024).all graphMask = true := by decide
+def atC (a : List Int) (i : Nat) : Int := a[i]?.getD 0
+def conv (a b : List Int) (i : Nat) : Int :=
+  (List.range (i+1)).foldl (fun h j => h + atC a j * atC b (i-j)) 0
+def slopeBlock (j : Nat) : Bool :=
+  (conv [4,-4] [-2,4,-1] j == conv [-4,4] [2,-4,1] j) &&
+  (conv [5,-1] [-2,4,-1] j - atC [-6,18,-9,1] j == conv [-4,4] [1] j)
+theorem exactSeventhSlopeFactor : (List.range 4).all slopeBlock = true := by decide
+def base : Nat := 1099511627776
+def bounded : Nat → Nat → Nat → Bool
+  | 0, _, n => n == 0
+  | k+1, l, n => n == 0 || (decide (n % base < l) && bounded k l (n >>> 40))
+def gate (p f h u v a : Nat) : Bool :=
+  decide (2 ≤ p ∧ 256*(p-1)^2 < base) && bounded 128 p f && bounded 128 p h &&
+  bounded 128 p u && bounded 128 p v && bounded 256 ((base-2)/p+1) a && (f*u+h*v == 1+p*a)
+theorem path1009 : gate 1009 0x100000001f500000001fc00000001cd00000002cb00000001b1000000025c000000030e 0x100000003ee00000001fb00000003480000000373000000019c0000000327 0x34b000000013c00000003ac00000003a800000003ee000000000c 0xa600000002620000000090000000032800000000bf000000009300000001f5 0x1000000024900000004fa00000006410000000c8c0000000ce80000000e5600000011090000000b620000000bb700000007c00000000455000000019a = true := by decide
+theorem path1129 : gate 1129 0x10000000231000000023800000002040000000320000000041900000003600000000317 0x10000000466000000023700000003ac00000003dc00000001cd00000001be 0x38f000000033800000001f400000001a900000003d400000003a9 0xda00000000c400000003a4000000037d00000002b800000001c300000001f4 0x1000000029f000000049600000008f20000000c7f00000011bc0000001577000000157a000000115e0000000e720000000aff00000006fa0000000356 = true := by decide
+theorem terminal1009 : gate 1009 0x100000001f500000001fc00000001cd00000002cb00000001b1000000025c000000030e 0x35c0000000116000000001a000000006700000001050000000176000000036f 0x332000000020800000000a0000000033d00000001c8000000024d 0x3ac00000001d10000000033000000033200000002cf00000000300000000288 0x3220000000426000000036200000005ff0000000988000000087b0000000d470000000bb300000007d200000008f300000007bc00000003dc00000003fd = true := by decide
+theorem terminal1129 : gate 1129 0x10000000231000000023800000002040000000320000000041900000003600000000317 0x65000000028500000000a100000002c700000000d900000001820000000344 0x2d700000001b700000003e0000000000200000000c3000000013b 0x1fb000000033800000003f000000002320000000057000000024b0000000184 0x2e00000002d500000004c2000000083d00000009010000000a7f0000000db60000000d6f0000000aab0000000770000000030f00000003b100000001fc = true := by decide
+end RKCert.Portable.SDIRK8NineSiteSevenLayerStarCubicStar
+end

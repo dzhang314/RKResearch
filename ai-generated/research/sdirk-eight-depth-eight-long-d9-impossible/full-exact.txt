@@ -1,0 +1,3 @@
+both undivided short coefficient conditions and the additional common-singleton cut: original (gamma,v) degrees [(21, 11), (20, 11), (53, 33)]
+original three ratio-resultant gamma degrees [146, 143, 416] ; complete Q-gcd is gamma^20 F42 with F42 irreducible
+in the original degree-42 field: deg_v D9/K0/L = 3/11/3; gcd(D9,K0) linear, its unique root also annihilates the proved live L

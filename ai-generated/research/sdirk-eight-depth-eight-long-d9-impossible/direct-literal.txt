@@ -1,0 +1,5 @@
+literal whole characteristic-zero ratio input (21, 11) ; 163 complete integer diagonal sections gave exact degree 146
+literal whole characteristic-zero ratio input (20, 11) ; 160 complete integer diagonal sections gave exact degree 143
+literal whole characteristic-zero ratio input (53, 33) ; 457 complete integer diagonal sections gave exact degree 416
+simple F42 place 1009 840 preserves v degrees 3/11 and common gcd one linear factor; exact original shared point annihilates L
+simple F42 place 1013 872 preserves v degrees 3/11 and common gcd one linear factor; exact original shared point annihilates L

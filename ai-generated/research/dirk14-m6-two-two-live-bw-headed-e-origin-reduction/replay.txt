@@ -1,0 +1,6 @@
+dirk14-m6-two-two-live-bw-twelve-thirteen-head-anomaly 6
+dirk14-m6-two-two-live-bw-no-extra-common-roots 6
+Verified 2 direct mathematical endpoint manifests and all entries.
+Physical head count, exceptional support, sharp residual degree, moments 13 1 12 [Fraction(1, 1)]
+Physical head count, exceptional support, sharp residual degree, moments 12 2 10 [Fraction(0, 1), Fraction(1, 1)]
+Strict distinct-nonzero two-class determinant checks 81

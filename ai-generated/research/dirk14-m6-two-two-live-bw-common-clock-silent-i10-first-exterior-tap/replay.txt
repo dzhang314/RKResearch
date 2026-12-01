@@ -1,0 +1,9 @@
+dirk14-m6-two-two-live-bw-common-clock-silent-fourth-exterior-exclusion 6
+dirk14-m6-two-two-live-bw-common-clock-silent-raw13-terminal-repeat-exclusion 6
+dirk14-m6-two-two-live-bw-common-clock-silent-raw12-terminal-repeat-exclusion 6
+dirk14-m6-two-two-live-bw-common-clock-silent-j11-complete-exclusion 6
+dirk14-m6-two-two-live-bw-common-clock-silent-eigenline-quotient-exclusion 8
+Verified 5 direct mathematical endpoint manifests and all entries.
+actual d compensation, same-clock shear and unchanged literal first tap = 36 (18 ghost, 18 fully live signed)
+delayed physical one-row mismatches = 36; distinct signed numerator drops = 12
+All three i=10 suffix types preserve the paid zero-tap comparison. Surviving i=10 must have nonzero A[11,10].

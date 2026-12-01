@@ -1,0 +1,3 @@
+Exact two-parameter marked first-four rows and three first-quiet primitives; full true P5+hP2 sixth-row reads.
+A changed literal six-row rational witness: strict four proper clocks, dirty-copy tap live and quiet diagonal zero, and true C(2).
+All 85 original rooted profiles verified through seven: exact F6=hP2 and F7=hP3 of ranks 3 and 4; decoder feature row rank six.

@@ -1,0 +1,10 @@
+dirk14-m6-two-two-live-bw-common-clock-silent-four-first-five 6
+dirk14-m6-two-two-live-bw-common-clock-silent-four-literal-tail 6
+dirk14-m6-two-two-live-bw-common-clock-silent-four-three-exterior-tail 6
+dirk14-m6-two-two-saturated-zero-pool-reverse-cubic-exclusion 6
+Verified 4 direct mathematical endpoint manifests and all entries.
+three-clock cubic and projective P controls, both placements = 76
+four raw signed compensations, physical taps and preserved diagonals = 152
+raw ordinary ghost controls / fully live signed controls = 76/76
+genuine four-amplitude double-return eigenline arithmetic = 152
+Arbitrary signed chronology, lower degree payments, and finite/infinity guards are mathematical premises; no stage-bound claim.

@@ -1,0 +1,8 @@
+irreducible 6 multiplicity 1 positive and negative real roots 6 0 exhaustive Descartes cells 34
+irreducible 14 multiplicity 1 positive and negative real roots 10 0 exhaustive Descartes cells 48
+irreducible 84 multiplicity 1 positive and negative real roots 44 0 exhaustive Descartes cells 1186
+irreducible 346 multiplicity 1 positive and negative real roots 114 0 exhaustive Descartes cells 1638
+irreducible 6 multiplicity 2 positive and negative real roots 6 0 exhaustive Descartes cells 42
+irreducible 6 multiplicity 3 positive and negative real roots 6 0 exhaustive Descartes cells 48
+complete norm degrees 956 964 992 ; gcd degree 620, strict squarefree degree 462; 186 positive disjoint algebraic roots; control primes 1249 1321
+stock full dense reductions: six complete norm-divisor products, two quotient combinations and their two coprime Bezout identities

@@ -1,0 +1,8 @@
+rooted physical pencil coefficients at 1153 distinct diagonal sites, both quadratic roots, complete three projected norms up to fixed scalar: 1249 [474, 787, 474]
+rooted physical pencil coefficients at 1153 distinct diagonal sites, both quadratic roots, complete three projected norms up to fixed scalar: 1321 [1028, 1230, 1028]
+independent dyadic projective Descartes count with all original rational endpoint sign changes: 6 [6, 0]
+independent dyadic projective Descartes count with all original rational endpoint sign changes: 14 [10, 0]
+independent dyadic projective Descartes count with all original rational endpoint sign changes: 84 [44, 0]
+independent dyadic projective Descartes count with all original rational endpoint sign changes: 346 [114, 0]
+independent dyadic projective Descartes count with all original rational endpoint sign changes: 6 [6, 0]
+independent dyadic projective Descartes count with all original rational endpoint sign changes: 6 [6, 0]

@@ -1,0 +1,2 @@
+22 by 13 integer grid, two independent x probes, original signed long fourth determinant and live short read
+actual unshifted source-clean weight and sixth short-node contour read matched at all six complete g=3 places

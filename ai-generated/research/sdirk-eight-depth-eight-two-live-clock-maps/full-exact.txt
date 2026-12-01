@@ -1,0 +1,2 @@
+whole integer (19,12) resultant, exact factor 258048*g^3*v^3*(v-1)^2*(v-2)*L*D9; A_d=3B_d, rH=gB_d, g^2 divides rP3
+g=3 at 1009, actual cubic and both long-slope units on all six v components: [1, 2, 2, 3, 3, 7]

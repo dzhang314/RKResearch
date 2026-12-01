@@ -1,0 +1,21 @@
+RKCert.Algebraic.ResidueLowestBlock.monomial_scale.{u_1, u_3} {R : Type u_1} {ι : Type u_3} [CommRing R] [Fintype ι]
+  (δ : R) (e : ι → ℕ) (x : ι → R) :
+  (RKCert.Algebraic.ResidueLowestBlock.monomial e fun i => δ * x i) =
+    (δ ^ ∑ i, e i) * RKCert.Algebraic.ResidueLowestBlock.monomial e x
+RKCert.Algebraic.ResidueLowestBlock.initialValue_eq_zero.{u_1, u_2, u_3} {R : Type u_1} {k : Type u_2} {ι : Type u_3}
+  [CommRing R] [IsDomain R] [CommRing k] [Fintype ι] (ρ : R →+* k) {δ : R} (hδ : δ ≠ 0) (hρ : ρ δ = 0) (d : ℕ)
+  (P : MvPolynomial ι R) (x : ι → R) (ord : ∀ e ∈ P.support, d ≤ ∑ i, e i)
+  (hroot : (MvPolynomial.eval fun i => δ * x i) P = 0) :
+  (RKCert.Algebraic.ResidueLowestBlock.initialValue ρ d P fun i => ρ (x i)) = 0
+RKCert.Algebraic.ResidueLowestBlock.no_normalized_common_root.{u_1, u_2, u_3, u_4} {R : Type u_1} {k : Type u_2}
+  {ι : Type u_3} {τ : Type u_4} [CommRing R] [IsDomain R] [CommRing k] [Fintype ι] [Nontrivial k] (ρ : R →+* k) {δ : R}
+  (hδ : δ ≠ 0) (hρ : ρ δ = 0) (P : τ → MvPolynomial ι R) (d : τ → ℕ)
+  (ord : ∀ (a : τ), ∀ e ∈ (P a).support, d a ≤ ∑ i, e i)
+  (empty :
+    ∀ (y : ι → k), (∃ j, y j ≠ 0) → ¬∀ (a : τ), RKCert.Algebraic.ResidueLowestBlock.initialValue ρ (d a) (P a) y = 0)
+  (x : ι → R) (norm : ∃ j, x j = 1) : ¬∀ (a : τ), (MvPolynomial.eval fun i => δ * x i) (P a) = 0
+'RKCert.Algebraic.ResidueLowestBlock.monomial_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.Algebraic.ResidueLowestBlock.initialValue_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.Algebraic.ResidueLowestBlock.no_normalized_common_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

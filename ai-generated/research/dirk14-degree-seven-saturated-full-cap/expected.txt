@@ -1,0 +1,3 @@
+All 48 reflected scalar monomial cancellations fit the true degree-thirteen budget for the six adjoint flags.
+Actual c^8 completes the decoder commutator degree, and B5 P5 has a six-coordinate cardinal test off all old sites.
+The weighted polynomial-square obstruction fits degree 13 for all three monomial exponents; true triangular C3 fails at the first nonzero clock.

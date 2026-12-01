@@ -1,0 +1,10 @@
+dirk14-m6-two-reverse-one-forward-constant-active-proper-quintic-early-onset 6
+dirk14-m6-two-reverse-one-forward-constant-first-three-finite 6
+dirk14-m6-two-reverse-one-forward-constant-fifth-clean-exclusion 6
+dirk14-m6-two-reverse-one-forward-constant-active-origin-zero-scalar-exclusion 5
+Verified 4 direct mathematical endpoint manifests and all entries.
+integer exact marked ratio degrees 10,10,12; three anchored-primitive factorizations
+1237 18 fixed marked profiles: repetition and zero-gap determinants [706, 432, 706, 432, 869, 23]
+1361 18 fixed marked profiles: repetition and zero-gap determinants [555, 67, 555, 67, 248, 1027]
+202751 18 fixed marked profiles: repetition and zero-gap determinants [26315, 104052, 26315, 104052, 74259, 42292]
+202987 18 fixed marked profiles: repetition and zero-gap determinants [91155, 114596, 91155, 114596, 65284, 163876]

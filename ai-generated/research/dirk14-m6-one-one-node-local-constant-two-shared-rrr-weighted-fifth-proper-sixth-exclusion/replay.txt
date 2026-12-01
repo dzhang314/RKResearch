@@ -1,0 +1,12 @@
+dirk14-m6-one-one-node-local-constant-cleanless-menu 6
+dirk14-m6-one-one-node-local-constant-raw-boundaries 5
+dirk14-m6-one-one-node-local-constant-two-sided-third 6
+dirk14-m6-one-one-node-local-constant-three-shared-four-zero-exclusion 7
+dirk14-m6-one-one-node-local-constant-three-shared-three-three-exclusion 6
+dirk14-m6-one-one-node-local-constant-shared-formal-cardinal-regular-budget 5
+dirk14-m6-one-one-node-local-constant-two-shared-arr-weighted-fifth-proper-sixth-exclusion 7
+dirk14-m6-one-one-node-local-constant-two-shared-rra-start-exclusion 5
+Verified 8 direct mathematical endpoint manifests and all entries.
+1237 30 actual RRR target pairs: full (5,5), all three minors independently coprime fdbc1058675f2d02df6b08bc1dbcffd1c9f08cd8d883e879dddbcc84d75d33b1
+202751 30 actual RRR target pairs: full (5,5), all three minors independently coprime 717ddedbd6e25d26b916ef41b2288d0049c9845fcf8c28029fa485e55a8ea5e6
+202987 30 actual RRR target pairs: full (5,5), all three minors independently coprime 379e8c0fdd1b0a48af3ba605cece28db9f04c77628782bb39f9c412508065738

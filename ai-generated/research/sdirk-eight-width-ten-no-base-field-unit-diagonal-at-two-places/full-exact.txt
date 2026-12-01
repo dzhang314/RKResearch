@@ -1,0 +1,27 @@
+original local coefficient gcd = -32 u^6 beta^3 j^2
+rank-regular rational fourth and B [(23, 12, 12), (23, 12, 12), (6, 8, 8), (10, 8, 8)] local [(4, 14, 0), (4, 14, 0), (4, 14, 0), (4, 14, 0), (0, 14, 0), (0, 14, 0), (0, 14, 0), (0, 14, 0)]
+raw first full (79, 58, 44) 161890
+primitive original inputs 35789363515af471cb659fc00596baaa2c3bf914711937938f5c98f8d11bef42 c5127a9ec6b5962064176d43267d8e0b680096b2a3fc657a6e9fcdd7c3bc1f5e 0d14a821f157583f435c000286661868e3e3d4951d803a5c1c1a5342152bb1c0 a61e3c596f3782962909c19ae92ac4348e9361f070f8231a559a9e9dbbdc1109
+original local coefficient gcd = -32 u^6 beta^3 j^2
+clock-row-pairs integer even/odd tensors fc314bfc75a4a9b46962bd932a1399504751e19e7d1df051610a18065dd9f7d6 1853d66901317db7151bec516c7a5af661c6821f3f688045d14a2161fdd32be9 80dcf20f8a2dc3b29e6311f8d280b32a1803d5d422f4e43d61bef9e7b9b5c501 29177b71bf4fde2e228b5bfcf540939595b2faca72b6257fa3d75c110f682c77 02fc8312a52d9b66f74e819b4513f48bcf801bf721910d0de500afd620d03065 6af50cee0fa2e6c2c3011d9e0c084400414ac32e8fa60a82a1c903db9415b89d
+even-fit-pairs integer even/odd tensors e38b14a0da83765976ab8ea74669dd349c8a84f14e9e4aaa048e46b8d3b2493b fb8ce778bc6774a75f76c39457871f376dd583d557c8fa11fa6bdfdc31b33cde f8607c8321b4667afb5187b296429efaa31588da4f577a0a613a95f45a2bac7a bf721347be156dedec73519da44902ed52f9860643f960877d2a684b8e31b474 f0382ddae2787fa0b571353900d4fe10edec7761b18eeb5023622f83f54eff36 4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945
+all nonzero base-field residues: entire projective support 786433 979 []
+all nonzero base-field residues: entire projective support 786433 11251 []
+all nonzero base-field residues: entire projective support 786433 41499 []
+all nonzero base-field residues: entire projective support 786433 72612 []
+all nonzero base-field residues: entire projective support 786433 78411 []
+all nonzero base-field residues: entire projective support 786433 174893 []
+all nonzero base-field residues: entire projective support 786433 552903 []
+all nonzero base-field residues: entire projective support 786433 566622 []
+all nonzero base-field residues: entire projective support 786433 655361 [(4, 4)]
+all nonzero base-field residues: entire projective support 1179649 290687 []
+all nonzero base-field residues: entire projective support 1179649 671221 []
+all nonzero base-field residues: entire projective support 1179649 724670 []
+all nonzero base-field residues: entire projective support 1179649 803909 []
+all nonzero base-field residues: entire projective support 1179649 983041 [(4, 4)]
+all nonzero base-field residues: entire projective support 1179649 1147294 []
+exact first nonzero Taylor order, content at both places 1 208758 305787
+exact first nonzero Taylor order, content at both places 2 262131 1048568
+exact first nonzero Taylor order, content at both places 3 571606 300669
+no projective tangent direction at the one-sixth collision 786433 binary degrees [2, 2] gcd 1 and excluded endpoint
+no projective tangent direction at the one-sixth collision 1179649 binary degrees [2, 2] gcd 1 and excluded endpoint

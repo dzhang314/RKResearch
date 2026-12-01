@@ -1,0 +1,46 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+'RKCert.Portable.SDIRK8WidthTenNoBaseFieldUnit.centersAreSixths' does not depend on any axioms
+'RKCert.Portable.SDIRK8WidthTenNoBaseFieldUnit.moduliCoprime' does not depend on any axioms
+'RKCert.Portable.SDIRK8WidthTenNoBaseFieldUnit.collisionIsTwo' does not depend on any axioms
+'RKCert.Portable.SDIRK8WidthTenNoBaseFieldUnit.highRationalHeight' depends on axioms: [propext, Quot.sound]
+RKCert.Portable.SDIRK8WidthTenNoBaseFieldUnit.centersAreSixths : 6 * 655361 % 786433 = 1 ∧ 6 * 983041 % 1179649 = 1
+RKCert.Portable.SDIRK8WidthTenNoBaseFieldUnit.moduliCoprime : Nat.gcd 786433 1179649 = 1
+RKCert.Portable.SDIRK8WidthTenNoBaseFieldUnit.collisionIsTwo : 2 + 2 = 4 ∧ 2 * 2 = 4
+RKCert.Portable.SDIRK8WidthTenNoBaseFieldUnit.highRationalHeight (a b : Int) (ha : a ≠ 0) (hb : b ≠ 0)
+  (h : 1179649 ∣ a ∨ 1179649 ∣ b) : 1179649 ≤ a.natAbs ∨ 1179649 ≤ b.natAbs
+all four no-base-field-unit bookkeeping theorems imported
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+'RKCert.Portable.SDIRK8WidthTenNoBaseFieldUnit.centersAreSixths' does not depend on any axioms
+'RKCert.Portable.SDIRK8WidthTenNoBaseFieldUnit.moduliCoprime' does not depend on any axioms
+'RKCert.Portable.SDIRK8WidthTenNoBaseFieldUnit.collisionIsTwo' does not depend on any axioms
+'RKCert.Portable.SDIRK8WidthTenNoBaseFieldUnit.highRationalHeight' depends on axioms: [propext, Quot.sound]
+RKCert.Portable.SDIRK8WidthTenNoBaseFieldUnit.centersAreSixths : 6 * 655361 % 786433 = 1 ∧ 6 * 983041 % 1179649 = 1
+RKCert.Portable.SDIRK8WidthTenNoBaseFieldUnit.moduliCoprime : Nat.gcd 786433 1179649 = 1
+RKCert.Portable.SDIRK8WidthTenNoBaseFieldUnit.collisionIsTwo : 2 + 2 = 4 ∧ 2 * 2 = 4
+RKCert.Portable.SDIRK8WidthTenNoBaseFieldUnit.highRationalHeight (a b : Int) (ha : a ≠ 0) (hb : b ≠ 0)
+  (h : 1179649 ∣ a ∨ 1179649 ∣ b) : 1179649 ≤ a.natAbs ∨ 1179649 ≤ b.natAbs
+all four no-base-field-unit bookkeeping theorems imported
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'RKCert.Portable.SDIRK8WidthTenNoBaseFieldUnit.centersAreSixths' does not depend on any axioms
+'RKCert.Portable.SDIRK8WidthTenNoBaseFieldUnit.moduliCoprime' does not depend on any axioms
+'RKCert.Portable.SDIRK8WidthTenNoBaseFieldUnit.collisionIsTwo' does not depend on any axioms
+'RKCert.Portable.SDIRK8WidthTenNoBaseFieldUnit.highRationalHeight' depends on axioms: [propext, Quot.sound]
+RKCert.Portable.SDIRK8WidthTenNoBaseFieldUnit.centersAreSixths : 6 * 655361 % 786433 = 1 ∧ 6 * 983041 % 1179649 = 1
+RKCert.Portable.SDIRK8WidthTenNoBaseFieldUnit.moduliCoprime : Nat.gcd 786433 1179649 = 1
+RKCert.Portable.SDIRK8WidthTenNoBaseFieldUnit.collisionIsTwo : 2 + 2 = 4 ∧ 2 * 2 = 4
+RKCert.Portable.SDIRK8WidthTenNoBaseFieldUnit.highRationalHeight (a b : Int) (ha : a ≠ 0) (hb : b ≠ 0)
+  (h : 1179649 ∣ a ∨ 1179649 ∣ b) : 1179649 ≤ a.natAbs ∨ 1179649 ≤ b.natAbs
+all four no-base-field-unit bookkeeping theorems imported
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+'RKCert.Portable.SDIRK8WidthTenNoBaseFieldUnit.centersAreSixths' does not depend on any axioms
+'RKCert.Portable.SDIRK8WidthTenNoBaseFieldUnit.moduliCoprime' does not depend on any axioms
+'RKCert.Portable.SDIRK8WidthTenNoBaseFieldUnit.collisionIsTwo' does not depend on any axioms
+'RKCert.Portable.SDIRK8WidthTenNoBaseFieldUnit.highRationalHeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKCert.Portable.SDIRK8WidthTenNoBaseFieldUnit.centersAreSixths : 6 * 655361 % 786433 = 1 ∧ 6 * 983041 % 1179649 = 1
+RKCert.Portable.SDIRK8WidthTenNoBaseFieldUnit.moduliCoprime : Nat.gcd 786433 1179649 = 1
+RKCert.Portable.SDIRK8WidthTenNoBaseFieldUnit.collisionIsTwo : 2 + 2 = 4 ∧ 2 * 2 = 4
+RKCert.Portable.SDIRK8WidthTenNoBaseFieldUnit.highRationalHeight (a b : Int) (ha : a ≠ 0) (hb : b ≠ 0)
+  (h : 1179649 ∣ a ∨ 1179649 ∣ b) : 1179649 ≤ a.natAbs ∨ 1179649 ≤ b.natAbs
+all four no-base-field-unit bookkeeping theorems imported

@@ -1,0 +1,13 @@
+verified nine-site affine/quartic dependency sdirk-eight-silent-one-nine-site-pade README.md 9a45d2869a84026046ec862fead2964cef1008748738a92e6a072e3b1cdd4df7
+verified nine-site affine/quartic dependency sdirk-eight-low-reverse-degree-quartic-weight-independent-eighth SOURCE-SHA256SUMS d023548ba2aab0100e0170b1209cedc1e1de9b56eaa4345fec44f77699f09c7b
+verified nine-site affine/quartic dependency sdirk-eight-affine-reverse-marked-gauss-quartic-excluded SOURCE-SHA256SUMS 372d68dd6c418ec28e6a94ca2114cc8daddf964ee87b64c70407b4304e12a6c1
+verified nine-site affine/quartic dependency sdirk-eight-affine-reverse-coprime-quartic-terminal-gauss-excluded SOURCE-SHA256SUMS bde3bf17e0a81f3ff1b8c27661095da655db41a048b121ca90e268ecde136c84
+verified nine-site affine/quartic dependency sdirk-eight-affine-reverse-quartic-all-gauss-star-rear-excluded SOURCE-SHA256SUMS cded0bd9bcfb86d813fb0702f7ff9e3e257030962e24073ecd3c5296ed061f08
+verified nine-site affine/quartic dependency sdirk-eight-affine-reverse-quartic-all-gauss-arithmetic-rear-excluded SOURCE-SHA256SUMS 216ee389bc49d48f53a8c5991f6f6ae60944e3bcb9d4357715cc766d841f09ca
+verified nine-site affine/quartic dependency sdirk-eight-clean-front-universal-fifth-clock SOURCE-SHA256SUMS ba7b0f328cf9a8d27422c6144de8930ecd52ef61375766d60f534578163cdd9a
+verified nine-site affine/quartic dependency sdirk-eight-nine-active-constant-nonunit-quintic-excluded SOURCE-SHA256SUMS 931651996972c90d0bfa8210739d2f9302526b2098d1461fa32ddcba230f166e
+verified nine-site affine/quartic dependency sdirk-eight-affine-reverse-gauss-free-star-star-excluded SOURCE-SHA256SUMS 2fbc6cf6d73a08cd62e979d4035afc45b811f47f1382890deb5410e0cc4e8cd1
+verified nine-site affine/quartic dependency sdirk-eight-affine-reverse-gauss-free-arithmetic-star-excluded SOURCE-SHA256SUMS 04ac81d7deab902e6534c8d8457299959b9cfb0b014eca8bc706aa04ee6dd9af
+verified nine-site affine/quartic dependency sdirk-eight-affine-reverse-gauss-free-star-arithmetic-excluded SOURCE-SHA256SUMS 37abb2f4a02cb3a9701de9d0eb63cc480b55733dcd92c00aed2bac8c5e5744b5
+verified nine-site affine/quartic dependency sdirk-eight-affine-reverse-gauss-free-arithmetic-arithmetic-excluded SOURCE-SHA256SUMS 926bcbc45222b9e7f5e8f15e5e8529740d2350a9fc0661a82054ea3c689122a3
+four literal geometries; shared T-root, any occupied Gauss root, and true silent eighth separated

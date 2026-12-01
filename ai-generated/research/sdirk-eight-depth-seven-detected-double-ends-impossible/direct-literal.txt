@@ -1,0 +1,6 @@
+literal 449 335 18 2 normalized donor pair 130 0 all 255 linear words, selected source-weight or fifth-order contradiction
+literal 449 335 18 2 normalized donor pair 130 59 all 255 linear words, selected source-weight or fifth-order contradiction
+literal 449 335 448 432 normalized donor pair 59 0 all 255 linear words, selected source-weight or fifth-order contradiction
+literal 449 335 448 432 normalized donor pair 59 130 all 255 linear words, selected source-weight or fifth-order contradiction
+literal 103 84 55 49 normalized donor pair 24 0 all 255 linear words, selected source-weight or fifth-order contradiction
+literal 103 84 55 49 normalized donor pair 24 24 all 255 linear words, selected source-weight or fifth-order contradiction

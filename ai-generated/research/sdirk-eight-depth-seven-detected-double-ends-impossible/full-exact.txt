@@ -1,0 +1,15 @@
+eq [[12, 1, 1], [12, 1, 1], [12, 1, 1], [12, 1, 2], [12, 2, 1]]
+all raw projected gcd factors: g^24 L^3 d5 d7^2 d17^2 d28
+degree 7 pivots [0]
+reduced linear matrix [['1', 'K6', 'K6', 'K6'], ['0', '0', '0', '0'], ['0', '0', '0', '0']]
+rank1 defect 6
+actual finite first-clock degree 2
+original field degree 7 both true donor quadratics factor as beta times a unit-slope linear; both nonzero roots are units in entire clock algebra
+complete field/clock phase 7 449 335 18 2 both integral donor pairs, invertible 35-word weighted system; zero reverse beta gives nonzero original b0, live reverse beta fails order five
+complete field/clock phase 7 449 335 448 432 both integral donor pairs, invertible 35-word weighted system; zero reverse beta gives nonzero original b0, live reverse beta fails order five
+degree 28 pivots [0]
+reduced linear matrix [['1', 'K27', 'K27', 'K27'], ['0', '0', '0', '0'], ['0', '0', '0', '0']]
+rank1 defect 27
+actual finite first-clock degree 1
+original field degree 28 both true donor quadratics factor as beta times a unit-slope linear; both nonzero roots are units in entire clock algebra
+complete field/clock phase 28 103 84 55 49 both integral donor pairs, invertible 35-word weighted system; zero reverse beta gives nonzero original b0, live reverse beta fails order five

@@ -1,0 +1,2 @@
+Literal extra old evaluation and h=0, sigma zero there, exact safe original rank-three minor.
+True size-five padding and signed scalar degrees, with off-overlap support for every actual adjoint pad.

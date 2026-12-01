@@ -1,0 +1,6 @@
+dirk14-m6-one-one-matching-affine-literal-class-ingress 5
+dirk14-m6-one-one-node-local-constant-gram-clean-exits 6
+Verified 2 direct mathematical endpoint manifests and all entries.
+original head/missing/subtraction degree cases 15
+actual q L^3 w^2 degree alternatives 6
+exact independent leading interpolation, simple residue and omitted support 3

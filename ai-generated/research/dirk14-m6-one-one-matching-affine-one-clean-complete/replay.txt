@@ -1,0 +1,9 @@
+dirk14-m6-one-one-matching-affine-one-clean-profile 6
+dirk14-m6-one-one-matching-affine-literal-class-ingress 5
+dirk14-m6-one-one-node-local-constant-gram-clean-exits 6
+dirk14-m6-one-one-matching-affine-class-coprime-cleanless-complete 6
+dirk14-m6-one-one-matching-affine-two-three-shared-off-endpoint-exclusion 6
+dirk14-m6-one-one-node-local-constant-one-clean-affine-reflected-sixth-gates 6
+Verified 6 direct mathematical endpoint manifests and all entries.
+single common root: both clean ranks <=7 impossible
+double then clean interleave: 49 centered placements; 1764 actual pure locations with disjoint five-plus-five weighted hulls

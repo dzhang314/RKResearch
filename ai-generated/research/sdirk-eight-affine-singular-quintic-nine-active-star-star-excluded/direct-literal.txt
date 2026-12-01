@@ -1,0 +1,14 @@
+cubic raw degree 76
+paid g [(1, 11)]
+paid k [(4, 1)]
+paid P_slope [(12, 3)]
+retained 25 [(25, 1)]
+direct original rear projection, literal fifth ranks, 7x7 physical system cubic 20353 50
+direct original rear projection, literal fifth ranks, 7x7 physical system cubic 28921 50
+line raw degree 140
+paid g [(1, 9)]
+paid k [(4, 2)]
+paid P_slope [(12, 3)]
+retained 87 [(87, 1)]
+direct original rear projection, literal fifth ranks, 7x7 physical system line 20353 174
+direct original rear projection, literal fifth ranks, 7x7 physical system line 28921 174

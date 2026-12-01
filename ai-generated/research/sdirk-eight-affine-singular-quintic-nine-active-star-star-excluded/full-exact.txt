@@ -1,0 +1,17 @@
+original centered star phase identity and both unordered secant evaluations verified
+cubic raw degree 76
+paid g [(1, 11)]
+paid k [(4, 1)]
+paid P_slope [(12, 3)]
+retained 25 [(25, 1)]
+cubic exact base 25 null-cone determinant reduced degree 24 gcd with genuine diagonal one
+line raw degree 140
+paid g [(1, 9)]
+paid k [(4, 2)]
+paid P_slope [(12, 3)]
+retained 87 [(87, 1)]
+line exact base 87 null-cone determinant reduced degree 86 gcd with genuine diagonal one
+exact singular star/star diagonal and reduced determinant cubicAt20353 728625102ace317f49370e59bf6283c68d495ac06b47be786f9ec7043eeb03fe
+exact singular star/star diagonal and reduced determinant cubicAt28921 cd74414f5a9530ef1abeafdc2640d5ce628d521f80ce77a05e51d17dbcf2d8ba
+exact singular star/star diagonal and reduced determinant lineAt20353 8122982898723c6b687325837777814df3e94f7775cd26a3cddbc6a53c1da97f
+exact singular star/star diagonal and reduced determinant lineAt28921 f9db970705acec72bc40e62f67e69749971cea516f715da2cb374351df020535

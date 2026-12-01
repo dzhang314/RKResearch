@@ -1,0 +1,26 @@
+dirk14-m6-two-reverse-one-forward-constant-seventh-clean-complete 6
+Verified 1 direct mathematical endpoint manifests and all entries.
+1237, a=184: 16 fourth-field components, 190 roots with multiplicities; all padded size-7 multiplication blocks have rank 35
+1237, a=435: 14 fourth-field components, 190 roots with multiplicities; all padded size-7 multiplication blocks have rank 35
+1237, a=507: 19 fourth-field components, 190 roots with multiplicities; all padded size-7 multiplication blocks have rank 35
+1237, a=731: 7 fourth-field components, 190 roots with multiplicities; all padded size-7 multiplication blocks have rank 35
+1237, a=803: 10 fourth-field components, 190 roots with multiplicities; all padded size-7 multiplication blocks have rank 35
+1237, a=1054: 10 fourth-field components, 190 roots with multiplicities; all padded size-7 multiplication blocks have rank 35
+1361, a=228: 4 fourth-field components, 190 roots with multiplicities; all padded size-7 multiplication blocks have rank 35
+1361, a=425: 14 fourth-field components, 190 roots with multiplicities; all padded size-7 multiplication blocks have rank 35
+1361, a=610: 3 fourth-field components, 190 roots with multiplicities; all padded size-7 multiplication blocks have rank 35
+1361, a=752: 21 fourth-field components, 190 roots with multiplicities; all padded size-7 multiplication blocks have rank 35
+1361, a=937: 14 fourth-field components, 190 roots with multiplicities; all padded size-7 multiplication blocks have rank 35
+1361, a=1134: 12 fourth-field components, 190 roots with multiplicities; all padded size-7 multiplication blocks have rank 35
+202751, a=8122: 21 fourth-field components, 190 roots with multiplicities; all padded size-7 multiplication blocks have rank 35
+202751, a=39185: 17 fourth-field components, 190 roots with multiplicities; all padded size-7 multiplication blocks have rank 35
+202751, a=86172: 12 fourth-field components, 190 roots with multiplicities; all padded size-7 multiplication blocks have rank 35
+202751, a=116580: 18 fourth-field components, 190 roots with multiplicities; all padded size-7 multiplication blocks have rank 35
+202751, a=163567: 13 fourth-field components, 190 roots with multiplicities; all padded size-7 multiplication blocks have rank 35
+202751, a=194630: 31 fourth-field components, 190 roots with multiplicities; all padded size-7 multiplication blocks have rank 35
+202987, a=9318: 15 fourth-field components, 190 roots with multiplicities; all padded size-7 multiplication blocks have rank 35
+202987, a=19286: 16 fourth-field components, 190 roots with multiplicities; all padded size-7 multiplication blocks have rank 35
+202987, a=22445: 19 fourth-field components, 190 roots with multiplicities; all padded size-7 multiplication blocks have rank 35
+202987, a=180543: 13 fourth-field components, 190 roots with multiplicities; all padded size-7 multiplication blocks have rank 35
+202987, a=183702: 18 fourth-field components, 190 roots with multiplicities; all padded size-7 multiplication blocks have rank 35
+202987, a=193670: 11 fourth-field components, 190 roots with multiplicities; all padded size-7 multiplication blocks have rank 35

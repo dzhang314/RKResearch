@@ -1,0 +1,3 @@
+541 exact independent rational rooted-word and physical Legendre sections; all complete modular Frobenius degrees recover positive strict irreducible degree 540
+p 1009 u-degree 12 two literal quadruples and both true fourth tap systems; all five original coefficients independently nonzero
+p 1013 u-degree 1 two literal quadruples and both true fourth tap systems; all five original coefficients independently nonzero

@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "baseline": "ee85671fdbed8f532f481b38dfb951596d4f53f1",
+  "relativeTo": "ai-generated/research",
+  "lean": {
+    "release": "4.36.0",
+    "commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+  },
+  "projectImportsAlreadyInBaseline": {
+    "ERK12NativeOneFreeTwoPaidInputs": {
+      "source": "ai-generated/research/erk12-native-one-free-two-paid-inputs/ERK12NativeOneFreeTwoPaidInputs.lean",
+      "sha256": "5cd86b01c2afb51b77fce46b627e28fd3b9b6f2aa519786e3f473a8e596c24a0"
+    },
+    "ERK12WidthEighteenClockMarkState": {
+      "source": "ai-generated/research/erk12-eighteen-native-paid-clock-mark-step/ERK12WidthEighteenClockMarkState.lean",
+      "sha256": "15be6164e435205193d805adf60573d85516f687de31aa3af2a90d2babcc3333"
+    },
+    "ERK12WidthEighteenFreeModelKeepsTies": {
+      "source": "ai-generated/research/erk12-eighteen-native-free-model-keeps-ties/ERK12WidthEighteenFreeModelKeepsTies.lean",
+      "sha256": "69d81237794cb72f7cbefccb1ce63ea899a1d3abb580a80b018bcab2e5d04a83"
+    },
+    "ERK12WidthEighteenQZeroR3ThreeMarksBeforeFourth": {
+      "source": "ai-generated/research/erk12-eighteen-native-qzero-r3-three-marks-before-fourth/ERK12WidthEighteenQZeroR3ThreeMarksBeforeFourth.lean",
+      "sha256": "b215fe4862603a729ff42af1a03e756a2185cc5c6e781f9aa06b98cf0d8f0552"
+    },
+    "ERK12WidthEighteenQZeroRealModels": {
+      "source": "ai-generated/research/erk12-eighteen-native-qzero-five-constants/ERK12WidthEighteenQZeroRealModels.lean",
+      "sha256": "964b8a575d002aa06f88794be0439979c8f3fa9b660625ab87bc112380edf92d"
+    },
+    "ERKNativeClockBlockEventSet": {
+      "source": "ai-generated/research/erk12-native-clock-block-event-set/ERKNativeClockBlockEventSet.lean",
+      "sha256": "e6e36caed997639323e22dc7b87e8a9c05461f93391fcc677575f0cf33cf2f30"
+    }
+  },
+  "directExternalImportsOfDelta": [
+    "Mathlib.Tactic.FieldSimp",
+    "Mathlib.Tactic.LinearCombination",
+    "Mathlib.Tactic.Ring"
+  ],
+  "orderedSources": [
+    {
+      "module": "ERKNativeClockBlockEventThreshold",
+      "source": "erk12-native-clock-block-event-threshold/ERKNativeClockBlockEventThreshold.lean",
+      "sha256": "15e68b259a73ddbfa14b30d8780e93f3d6c16d8fc37df1d51dd764fedc31b5b0",
+      "imports": [
+        "ERKNativeClockBlockEventSet"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenQZeroR3ThirdMarkAfterFourth",
+      "source": "erk12-eighteen-native-qzero-r3-third-mark-after-fourth/ERK12WidthEighteenQZeroR3ThirdMarkAfterFourth.lean",
+      "sha256": "16c0ffc295e016fcb63fb15f9c3717e607858b0b400199335f915bd4352b6ac1",
+      "imports": [
+        "ERK12WidthEighteenClockMarkState",
+        "ERK12WidthEighteenFreeModelKeepsTies",
+        "ERK12NativeOneFreeTwoPaidInputs",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.LinearCombination",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenQZeroR3MarkedChronology",
+      "source": "erk12-eighteen-native-qzero-r3-three-early-marks-exit/ERK12WidthEighteenQZeroR3MarkedChronology.lean",
+      "sha256": "f109fe9e6e856dff859852093d2f9dd607e76a289718d7e0f0f52a7269dc7602",
+      "imports": [
+        "ERKNativeClockBlockEventThreshold",
+        "ERK12WidthEighteenQZeroR3ThreeMarksBeforeFourth",
+        "ERK12WidthEighteenQZeroR3ThirdMarkAfterFourth",
+        "ERK12WidthEighteenQZeroRealModels"
+      ]
+    }
+  ]
+}

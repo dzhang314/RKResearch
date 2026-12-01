@@ -1,0 +1,4 @@
+Third-off regular square factor and singular-resultant branches: only the golden quadratic is separated.
+Golden singular third row: exact nonzero square coefficient and forced height, equal to the unified value.
+Regular fourth row: both true marked equations have resultant supported only at excluded ratio guards.
+Singular fourth row: exact live linear pseudo-remainder forces w=z,z,y,x in the four remaining ratio cases.

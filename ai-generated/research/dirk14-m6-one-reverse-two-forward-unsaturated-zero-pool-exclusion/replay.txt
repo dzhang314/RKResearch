@@ -1,0 +1,15 @@
+dirk14-m4-rank-three-fifth-ingress 5
+dirk14-m4-zero-pool-clean-chronology 5
+dirk14-m4-rank-three-zero-pool-fifth-exclusion 5
+dirk14-m6-one-reverse-two-forward-zero-pool-true-e10 5
+Verified 4 direct mathematical endpoint manifests and all entries.
+1237: 105 fixed proper triples, zero-third exclusions 15/30, products [1040, 1206, 662]
+1361: 105 fixed proper triples, zero-third exclusions 15/30, products [1342, 795, 181]
+202751: 105 fixed proper triples, zero-third exclusions 15/30, products [127942, 171700, 194376]
+202987: 105 fixed proper triples, zero-third exclusions 15/30, products [197010, 78010, 174187]
+Exact independent scalar leaf: dirk14-m4-zero-pool-clean-chronology
+1361 ([228, 425, 610, 752, 937, 1134], 650, [1111, 732, 732, 729, 80], 944, [724, 625, 714, 831, 258], 1157, 1237)
+1237 ([184, 435, 507, 731, 803, 1054], 289, [344, 1093, 1093, 267, 591], 866, [609, 578, 749, 294, 370], 328, 1016)
+Exact independent scalar leaf: dirk14-m4-rank-three-zero-pool-fifth-exclusion
+split 202751: counts [600, 600, 600, 1800]; exact norm products [103796, 5603, 120788, 66226]
+split 202987: counts [600, 600, 600, 1800]; exact norm products [94418, 133554, 14116, 193487]

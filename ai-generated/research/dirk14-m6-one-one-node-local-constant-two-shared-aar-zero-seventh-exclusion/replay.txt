@@ -1,0 +1,7 @@
+dirk14-m6-one-one-node-local-constant-cleanless-menu 6
+dirk14-m6-one-one-node-local-constant-two-shared-aar-weighted-sixth-diagonal 5
+dirk14-m6-one-one-node-local-constant-two-shared-aar-weighted-fourth 6
+Verified 3 direct mathematical endpoint manifests and all entries.
+1237 15 fixed proper pairs: affine reciprocal gate fails (direct divided differences and independent clearing)
+202751 15 fixed proper pairs: affine reciprocal gate fails (direct divided differences and independent clearing)
+202987 15 fixed proper pairs: affine reciprocal gate fails (direct divided differences and independent clearing)

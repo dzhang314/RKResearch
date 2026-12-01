@@ -1,0 +1,9 @@
+literal roots/physical Legendre input; complete 409,384,369 integral gamma sections, entire M/W digests 6239823fdbfb0a1df334e12eeb1bd16df16a2e22361f21b87eab22963c754768 2c53a5f1cbb3789af47ede53be2c0b7b9a3aead5aa9bb14f4ae3d1df0d434c2b
+independent derivative jets, formal zero 42 roots, order 676
+independent derivative jets, formal infinity 42 roots, order -38269
+65537 full outer degrees 38269,52593; strict first 37593 leading and constant 45031 33217 undivided companion gcd 3050 squarefree
+all factors 65537 [3, 86, 191, 443, 2327] sigma/pi gcd degrees 1/1, all input degrees intact, both ordered true fourths separated
+entire padded equispaced outer grids 65537 [(38812, [38811, 0, 1, 0]), (53317, [53314, 0, 3, 0])] and separate seven-probe true-tap adjugate cubic exclusion of both ordered roots
+786433 full outer degrees 38269,52593; strict first 37593 leading and constant 98682 540106 undivided companion gcd 3050 squarefree
+all factors 786433 [1, 3, 11, 14, 97, 285, 840, 1799] sigma/pi gcd degrees 1/1, all input degrees intact, both ordered true fourths separated
+entire padded equispaced outer grids 786433 [(38812, [38811, 0, 1, 0]), (53317, [53315, 0, 2, 0])] and separate seven-probe true-tap adjugate cubic exclusion of both ordered roots

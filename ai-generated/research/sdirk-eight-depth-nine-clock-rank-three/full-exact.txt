@@ -1,0 +1,18 @@
+bounded inner (350, 108) cap (408, 108) L1 bits (53, 76) coefficient bound 1320 primes 43 modulus bits 1333 digest b27d39023b46f21889c4e5a0da1f3a42ef8efe1b3d3b5e8004d5ba9860137d0a
+bounded inner (334, 99) cap (383, 99) L1 bits (53, 73) coefficient bound 1240 primes 41 modulus bits 1271 digest 94716e0465d7690c66e200c34b18e6fa2af96b4712bf0d8b90999040bcbc1f60
+bounded inner (368, 135) cap (368, 135) L1 bits (53, 60) coefficient bound 1282 primes 42 modulus bits 1302 digest 2c53a5f1cbb3789af47ede53be2c0b7b9a3aead5aa9bb14f4ae3d1df0d434c2b
+complete integer M and first input 6239823fdbfb0a1df334e12eeb1bd16df16a2e22361f21b87eab22963c754768 2c53a5f1cbb3789af47ede53be2c0b7b9a3aead5aa9bb14f4ae3d1df0d434c2b gcd quotient after exactly the three previously pinned vertical factors and origin
+rational translated edge False 0 [-4, 1] 2 4 12 gcd degree zero
+rational translated edge False 0 [11, -10, 2] 1/2 4 3 gcd degree zero
+rational translated edge False 0 [-2, 1] 1/2 4 2 gcd degree zero
+rational translated edge False 0 [-2, 1] 1 1 4 gcd degree zero
+rational translated edge False 0 [23, -14, 2] 1 5 2 gcd degree zero
+rational translated edge False 0 [-3, 1] 1/2 10 5 gcd degree zero
+rational translated edge False 0 [-3, 1] 1 3 6 gcd degree zero
+full original Newton order origin 42 676
+rational translated edge True 0 [-2, 1] 1 1 2 gcd degree zero
+full original Newton order infinity 42 -38269
+65537 full outer degrees 38269,52593; strict first 37593 leading and constant 45031 33217 undivided companion gcd 3050 squarefree
+all factors 65537 [3, 86, 191, 443, 2327] sigma/pi gcd degrees 1/1, all input degrees intact, both ordered true fourths separated
+786433 full outer degrees 38269,52593; strict first 37593 leading and constant 98682 540106 undivided companion gcd 3050 squarefree
+all factors 786433 [1, 3, 11, 14, 97, 285, 840, 1799] sigma/pi gcd degrees 1/1, all input degrees intact, both ordered true fourths separated

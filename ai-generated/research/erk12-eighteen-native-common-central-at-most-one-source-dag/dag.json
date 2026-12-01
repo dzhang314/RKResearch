@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "baseline": "8070ae0433723ed1aba3036d9501b88e3735d315",
+  "relativeTo": "ai-generated/research",
+  "lean": {
+    "release": "4.36.0",
+    "commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+  },
+  "projectImportsAlreadyInBaseline": {
+    "ERK12NativePaidFixedGridEvents": {
+      "source": "ai-generated/research/erk12-native-paid-fixed-grid-events/ERK12NativePaidFixedGridEvents.lean",
+      "sha256": "aa2376f3d8ef36abc44c6771cf7558e19ae6cbbbe341d386c86c662fcd24f560"
+    },
+    "ERK12NativeTwoFreeCardinalColumns": {
+      "source": "ai-generated/research/erk12-native-two-free-cardinal-columns/ERK12NativeTwoFreeCardinalColumns.lean",
+      "sha256": "08b8e0109cf7325475fef6c5ece831bbb750a31371f2dbcf80093952ad72f7ce"
+    },
+    "ERK12WidthEighteenCommonFreeResidualCapacity": {
+      "source": "ai-generated/research/erk12-eighteen-native-common-free-residual-capacity/ERK12WidthEighteenCommonFreeResidualCapacity.lean",
+      "sha256": "ca27d97c15933e87e852915ca12be83b41316110b28901d9ad91ab08048435ea"
+    },
+    "ERK12WidthEighteenCommonMixedMaskPaid": {
+      "source": "ai-generated/research/erk12-eighteen-native-common-mixed-mask-paid/ERK12WidthEighteenCommonMixedMaskPaid.lean",
+      "sha256": "639da1103a2c0b33c01f0d2f37e64b92f7f24e73894664a5e640bf1b6866cd91"
+    },
+    "ERK12WidthEighteenCommonOpeningScheme": {
+      "source": "ai-generated/research/erk12-eighteen-native-common-opening-scheme/ERK12WidthEighteenCommonOpeningScheme.lean",
+      "sha256": "fd0153c39ccc26fa244cb2d39593a1a3666988516008594ef763e2ca2cc689f0"
+    },
+    "ERK12WidthEighteenCommonTwoEventBudget": {
+      "source": "ai-generated/research/erk12-eighteen-native-common-two-event-budget/ERK12WidthEighteenCommonTwoEventBudget.lean",
+      "sha256": "2179b2f846d49550ee7e7e0cf79f0b595601974f95f422d7b9b5a8c216d317a4"
+    },
+    "ERKNativeCommonCentralEventGeometry": {
+      "source": "ai-generated/research/erk-native-common-central-event-geometry/ERKNativeCommonCentralEventGeometry.lean",
+      "sha256": "1f42388e2ed59438d07a573b0d2f3b019225fbf7200af270abe7f1665ac8277e"
+    },
+    "ERKNativeCommonCentralFreeBudget": {
+      "source": "ai-generated/research/erk-native-common-central-free-budget/ERKNativeCommonCentralFreeBudget.lean",
+      "sha256": "fba3391115b1d1b307b6921def8aded73288ed31b814cd610f903d1deb13dda5"
+    },
+    "ERKNativeFiniteClockFactors": {
+      "source": "ai-generated/research/erk12-native-finite-clock-factors/ERKNativeFiniteClockFactors.lean",
+      "sha256": "79759ea2c159bc85b8938cd1429aebd147039b7b5befcf1fc2b38508f1b3a206"
+    }
+  },
+  "directExternalImportsOfDelta": [
+    "Mathlib.Tactic.Ring"
+  ],
+  "orderedSources": [
+    {
+      "module": "ERK12WidthEighteenCommonScalarTransition",
+      "source": "erk12-eighteen-native-common-scalar-transition/ERK12WidthEighteenCommonScalarTransition.lean",
+      "sha256": "7e3bdb39e8c999154f40ebaa53d32b72d111401e451927b66ea3651be9f55e52",
+      "imports": [
+        "ERK12WidthEighteenCommonMixedMaskPaid",
+        "ERK12NativePaidFixedGridEvents",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    {
+      "module": "ERKNativeFiniteClockSaturatedNumerator",
+      "source": "erk-native-finite-clock-saturated-numerator/ERKNativeFiniteClockSaturatedNumerator.lean",
+      "sha256": "614973ff38b1ad756a6cda0b1f5ba2c6159af3ad67f20b40a73f3d8326733059",
+      "imports": [
+        "ERKNativeFiniteClockFactors"
+      ]
+    },
+    {
+      "module": "ERK12NativeTwoFreePayoutOneParameter",
+      "source": "erk12-native-two-free-payout-one-parameter/ERK12NativeTwoFreePayoutOneParameter.lean",
+      "sha256": "46d96c9f1929fcb3b041595a41cc3464c66fa7a59b03f94e9e3c58e490e7c7a2",
+      "imports": [
+        "ERK12NativeTwoFreeCardinalColumns",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenCommonTwoFreePaidExclusion",
+      "source": "erk12-eighteen-native-common-two-free-paid-exclusion/ERK12WidthEighteenCommonTwoFreePaidExclusion.lean",
+      "sha256": "da1b8e9d2112466f02ad6fe67defbeee0a8b49190b00defc684cd33e74cd7fbd",
+      "imports": [
+        "ERK12WidthEighteenCommonMixedMaskPaid",
+        "ERKNativeFiniteClockSaturatedNumerator",
+        "ERK12NativeTwoFreePayoutOneParameter"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenCommonCentralTwoFalse",
+      "source": "erk12-eighteen-native-common-central-two-false/ERK12WidthEighteenCommonCentralTwoFalse.lean",
+      "sha256": "f65c4901c33de71ce6e57daae94ff25358e44305c2c0d938b628fd8ae7614509",
+      "imports": [
+        "ERK12WidthEighteenCommonFreeResidualCapacity",
+        "ERK12WidthEighteenCommonTwoFreePaidExclusion",
+        "ERKNativeCommonCentralFreeBudget"
+      ]
+    }
+  ]
+}

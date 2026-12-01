@@ -1,0 +1,10 @@
+dirk14-m4-rank-three-fifth-ingress 5
+dirk14-m4-zero-pool-clean-chronology 5
+dirk14-m4-rank-three-zero-pool-fifth-exclusion 5
+Verified 3 direct mathematical endpoint manifests and all entries.
+1237: diagnostic residue zeros for two ordered placements, not used for lifting.
+1237: 360 entries, 600 represented assignments, products [0, 0, 168]
+1361: 360 entries, 600 represented assignments, products [570, 1299, 435]
+202751: 360 entries, 600 represented assignments, products [198139, 43477, 84175]
+202987: 360 entries, 600 represented assignments, products [13680, 164329, 97737]
+Direct modular and Fraction specialization agree. Standard library only.

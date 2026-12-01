@@ -1,0 +1,7 @@
+Exact divided-difference reduction and denominator-free square.
+Exact contact transfer, no division by a new mark or height pivot.
+The exact cubic third row and both literal fourth marked numerators share the proved separated root (square check).
+The frozen four off rows pay all six actual scalars and both marks in the cubic quotient.
+Exact saturated identity: after C^2 and v^2 only degree two remains, with no division by the height pivot.
+At the fixed literal head the saturated quadratic is a strictly positive constant times (v-w)^2.
+All separated fifth off rows are excluded, including the singular height-pivot case; no moving-head or full-width claim.

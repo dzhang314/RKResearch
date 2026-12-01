@@ -1,0 +1,3 @@
+literal paid cut search and full signed five-prefix rank at 97,35; actual cubic boundary pair sum 10
+six independent 35-by-35 one-crossing physical block solves at distinct products [0, 9, 16, 21, 24, 86] reconstruct both original quintics
+two literal nonlinear physical square reads and the complete degree-preserving Bezout identity pass

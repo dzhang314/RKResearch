@@ -1,0 +1,10 @@
+1234 original degrees 204 111 140; intersection [('L', 3), ('d42', 1), ('g', 18)]
+unique actual common first-clock candidate in original degree-42 field 4153b66e10dd2e061a56df03f066b4bb581a5d9ab08fdab0ca34336ad62a2b09
+1235 original degrees 204 111 140; intersection [('L', 3), ('d42', 1), ('g', 18)]
+unique actual common first-clock candidate in original degree-42 field 4153b66e10dd2e061a56df03f066b4bb581a5d9ab08fdab0ca34336ad62a2b09
+1236 original degrees 204 111 140; intersection [('L', 3), ('d42', 1), ('g', 18)]
+unique actual common first-clock candidate in original degree-42 field 4153b66e10dd2e061a56df03f066b4bb581a5d9ab08fdab0ca34336ad62a2b09
+1245 original degrees 204 111 140; intersection [('L', 3), ('g', 18)]
+1246 original degrees 204 111 140; intersection [('L', 3), ('g', 18)]
+1256 original degrees 204 111 140; intersection [('L', 3), ('g', 18)]
+single first interior level requires singleton 2 and 3, and one of 16 positive degree-42 diagonals; not existence

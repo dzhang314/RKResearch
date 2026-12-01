@@ -1,0 +1,17 @@
+1234 d39 literal original-field common root none
+1234 d42 literal original-field common root 4153b66e10dd2e061a56df03f066b4bb581a5d9ab08fdab0ca34336ad62a2b09
+1234 d9 literal original-field common root none
+1235 d39 literal original-field common root none
+1235 d42 literal original-field common root 4153b66e10dd2e061a56df03f066b4bb581a5d9ab08fdab0ca34336ad62a2b09
+1235 d9 literal original-field common root none
+1236 d39 literal original-field common root none
+1236 d42 literal original-field common root 4153b66e10dd2e061a56df03f066b4bb581a5d9ab08fdab0ca34336ad62a2b09
+1236 d9 literal original-field common root none
+1245 d81 literal original-field common root none
+1245 d9 literal original-field common root none
+1246 d81 literal original-field common root none
+1246 d9 literal original-field common root none
+1256 d24 literal original-field common root none
+1256 d33 literal original-field common root none
+1256 d9 literal original-field common root none
+all irreducible scalar factors checked directly with literal matrices and exact original-field Euclid

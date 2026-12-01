@@ -1,0 +1,48 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+'RKCert.Portable.SDIRK8DepthSevenSingleFirstLevel.actualFeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.Portable.SDIRK8DepthSevenSingleFirstLevel.kernelEliminate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKCert.Portable.SDIRK8DepthSevenSingleFirstLevel.actualFeed (g t s : Int) :
+  g ^ 2 * (2 * t) * (g ^ 2 + 4 * g * t + 2 * s * t - 4 * t ^ 2) -
+      (g ^ 2 + 2 * g * t - t ^ 2) * (2 * g ^ 2 * t + s * (2 * g * t - t ^ 2)) =
+    t * (s * (4 * t * g ^ 2 - (g ^ 2 + 2 * g * t - t ^ 2) * (2 * g - t)) - 2 * g ^ 2 * t * (3 * t - 2 * g))
+RKCert.Portable.SDIRK8DepthSevenSingleFirstLevel.kernelEliminate (s m t n w l : Int) :
+  (s * m - t * n) * w - m * (s * w - 2 * t * l) = t * (2 * m * l - n * w)
+both exact scalar lemmas imported
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+'RKCert.Portable.SDIRK8DepthSevenSingleFirstLevel.actualFeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.Portable.SDIRK8DepthSevenSingleFirstLevel.kernelEliminate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKCert.Portable.SDIRK8DepthSevenSingleFirstLevel.actualFeed (g t s : Int) :
+  g ^ 2 * (2 * t) * (g ^ 2 + 4 * g * t + 2 * s * t - 4 * t ^ 2) -
+      (g ^ 2 + 2 * g * t - t ^ 2) * (2 * g ^ 2 * t + s * (2 * g * t - t ^ 2)) =
+    t * (s * (4 * t * g ^ 2 - (g ^ 2 + 2 * g * t - t ^ 2) * (2 * g - t)) - 2 * g ^ 2 * t * (3 * t - 2 * g))
+RKCert.Portable.SDIRK8DepthSevenSingleFirstLevel.kernelEliminate (s m t n w l : Int) :
+  (s * m - t * n) * w - m * (s * w - 2 * t * l) = t * (2 * m * l - n * w)
+both exact scalar lemmas imported
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'RKCert.Portable.SDIRK8DepthSevenSingleFirstLevel.actualFeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.Portable.SDIRK8DepthSevenSingleFirstLevel.kernelEliminate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKCert.Portable.SDIRK8DepthSevenSingleFirstLevel.actualFeed (g t s : Int) :
+  g ^ 2 * (2 * t) * (g ^ 2 + 4 * g * t + 2 * s * t - 4 * t ^ 2) -
+      (g ^ 2 + 2 * g * t - t ^ 2) * (2 * g ^ 2 * t + s * (2 * g * t - t ^ 2)) =
+    t * (s * (4 * t * g ^ 2 - (g ^ 2 + 2 * g * t - t ^ 2) * (2 * g - t)) - 2 * g ^ 2 * t * (3 * t - 2 * g))
+RKCert.Portable.SDIRK8DepthSevenSingleFirstLevel.kernelEliminate (s m t n w l : Int) :
+  (s * m - t * n) * w - m * (s * w - 2 * t * l) = t * (2 * m * l - n * w)
+both exact scalar lemmas imported
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+'RKCert.Portable.SDIRK8DepthSevenSingleFirstLevel.actualFeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.Portable.SDIRK8DepthSevenSingleFirstLevel.kernelEliminate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKCert.Portable.SDIRK8DepthSevenSingleFirstLevel.actualFeed (g t s : Int) :
+  g ^ 2 * (2 * t) * (g ^ 2 + 4 * g * t + 2 * s * t - 4 * t ^ 2) -
+      (g ^ 2 + 2 * g * t - t ^ 2) * (2 * g ^ 2 * t + s * (2 * g * t - t ^ 2)) =
+    t * (s * (4 * t * g ^ 2 - (g ^ 2 + 2 * g * t - t ^ 2) * (2 * g - t)) - 2 * g ^ 2 * t * (3 * t - 2 * g))
+RKCert.Portable.SDIRK8DepthSevenSingleFirstLevel.kernelEliminate (s m t n w l : Int) :
+  (s * m - t * n) * w - m * (s * w - 2 * t * l) = t * (2 * m * l - n * w)
+both exact scalar lemmas imported

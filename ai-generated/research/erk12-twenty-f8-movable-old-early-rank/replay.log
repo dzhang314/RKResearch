@@ -1,0 +1,4 @@
+actual evaluation determinant: only the original t=r/2 branch
+exact projection degree 64: one live irreducible label degree 44
+simple place (29,l=27,r=22,t=11), splitting degree 2, three nonzero paired guards
+PASS: true first-two rank drop; 24 original late tests, six at each actual r placement

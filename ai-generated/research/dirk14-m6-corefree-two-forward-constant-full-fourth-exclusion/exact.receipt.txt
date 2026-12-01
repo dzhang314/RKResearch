@@ -1,0 +1,6 @@
+dirk14-m6-original-low-core-exits 8
+dirk14-m6-corefree-affine-quintic-clean-exclusion 9
+dirk14-m6-corefree-fixed-quintic-seven-head-chronology 7
+dirk14-m6-corefree-affine-reflected-coprime-dual-exclusion 7
+dirk14-m6-corefree-two-forward-zero-pool-exclusion 5
+Verified 5 direct mathematical endpoint manifests and all entries.

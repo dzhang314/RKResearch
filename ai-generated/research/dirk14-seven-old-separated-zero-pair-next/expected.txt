@@ -1,0 +1,32 @@
+Exact scalar squared radial root, repeated U clock 965/1287 5902/70455
+retained D1 (4, 4)
+retained D2 (8, 8)
+retained D3 (12, 12)
+retained D4 (16, 16)
+retained D5 (20, 20)
+retained D6 (24, 24)
+original localized D1 (29, 29)
+genuine h on Z7 (32, 32)
+genuine h on shallow Z8 (33, 33)
+raw D2 on shallow Z8 (34, 34)
+True h image dimension after shallow conditions 3 remaining kernel 11
+Released exact D2 shallow axis pays the first original 88-read.
+Raw h, D2 and joint affine image ranks 3 3 5
+Optional constant tie coefficient/augmented ranks (37, 37)
+Optional tie raw h coordinates and fixed-h precise rank [9, 8] 39
+True generic action coefficient rank candidate 2
+Pivot, augmented degrees, common and pole overlap 2 [3, 3] 2 2
+The affine compatibility intersection has a nonzero action pivot.
+Specialized full undivided rank (41, 41)
+Both true next Z7 actions pass independently.
+Fixed actual h,D2 and both Z7 actions -> add D3 shallow-Z8 rank (41, 41) (42, 42)
+The literal 96-read is repaired with both actual Z7 actions retained.
+After shallow repair, D3 image and affine dimension 1 3
+D3 direction live indices [2, 3, 4, 5, 6, 7, 8]
+True D3 action coefficient rank is at most one; all augmented minors share exactly the affine coefficient pole.
+At that sole pole the actual coefficient matrix is zero and its right side is nonzero.
+True original Z7 / shallow Z8 span dimensions 7 8
+All 3047 original conditions through 11 still pass.
+Canonical repaired candidate full size-12 failure count and first exact failure: 1814 (12, ((), (), (), (((), (), (), (), (), ()),)))
+True c-cubed padded size-eight children: 67 pass, 48 fail.
+All 67 shallow size-eight children and all 336 retained size-seven reads pass.

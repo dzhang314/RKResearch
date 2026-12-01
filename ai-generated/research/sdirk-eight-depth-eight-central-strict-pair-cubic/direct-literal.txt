@@ -1,0 +1,2 @@
+literal three-slot tensors, reverse face order and full Hermite jets give both complete ordered norm identities modulo 1009
+literal three-slot tensors, reverse face order and full Hermite jets give both complete ordered norm identities modulo 1013

@@ -1,0 +1,5 @@
+complete twelve original monic divided differences by v then u: 0^3,1^2,2^1 on each axis; strict symmetric companion has degrees (17,3,3)
+both full ordered eliminants of the two bicubics equal g^14 times one irreducible C of bidegree (42,18)
+19 literal C-coefficients have gcd 1 in Q[g]; test sections u=3,4 retain exact degree 42 and primitive gcd 1
+full-degree section coprimality control 1009
+full-degree section coprimality control 1013

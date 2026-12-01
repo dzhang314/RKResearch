@@ -1,0 +1,2 @@
+Exact third scalar residual reduces to a single guarded real square.
+Guarded square root forces FR-kQ=(g/5)t(t-z); every fourth root is already used, irrespective of polar slope.

@@ -1,0 +1,6 @@
+dirk14-m6-one-one-node-local-constant-cleanless-menu 6
+dirk14-m6-one-one-node-local-constant-three-shared-five-exclusion 6
+dirk14-m6-one-one-node-local-constant-three-shared-four-four-exclusion 6
+Verified 3 direct mathematical endpoint manifests and all entries.
+202751 4000 paired fourth-root branches; 12000 same and 24000 different anomaly exclusions; max extension 80
+202987 4000 paired fourth-root branches; 12000 same and 24000 different anomaly exclusions; max extension 80

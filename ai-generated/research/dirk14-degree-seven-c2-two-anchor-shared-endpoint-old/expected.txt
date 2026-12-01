@@ -1,0 +1,4 @@
+old origin and co-site endpoint unchanged, with separate dirty and pure coordinate
+row 11 octic: unique root in [6382/100000, 6384/100000], all 9 raw pivots live
+row 12: all 10 causal hard pivots live; tap to row 11 nonzero
+square 12-feature decoder, actual old rank loss, and X*rho6=lambda*Lambda8 on all five pure sites

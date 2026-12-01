@@ -1,0 +1,1 @@
+Earliest same-clock quotient pivots and triangular section preserve causal intertwining; zero retained entries do not evade the true diagonal conflict.

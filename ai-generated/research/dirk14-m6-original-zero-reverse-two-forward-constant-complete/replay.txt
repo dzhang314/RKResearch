@@ -1,0 +1,5 @@
+dirk14-m6-corefree-two-forward-zero-pool-exclusion 5
+dirk14-m6-corefree-two-forward-constant-saturated-fifth-exclusion 5
+dirk14-m6-corefree-two-forward-constant-unsaturated-two-ghost-exclusion 6
+dirk14-m6-corefree-two-forward-constant-unsaturated-signed-duplicate-exclusion 6
+Verified 4 direct mathematical endpoint manifests and all entries.

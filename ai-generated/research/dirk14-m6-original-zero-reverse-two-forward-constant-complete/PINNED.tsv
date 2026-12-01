@@ -1,0 +1,5 @@
+packet	manifest_sha256
+dirk14-m6-corefree-two-forward-zero-pool-exclusion	6ad677ad6ac28fae0051ffc04c022d80c81daf2fa3009fa726acc11e2764c62d
+dirk14-m6-corefree-two-forward-constant-saturated-fifth-exclusion	3ce76a778fd98c8d8093d5351c6049a5a89411a66d253ea7c35a6ac524207ecb
+dirk14-m6-corefree-two-forward-constant-unsaturated-two-ghost-exclusion	583a499e12f90b9e24c7a8ac2d88afe9cad1fd74a93245bb081b445617c70176
+dirk14-m6-corefree-two-forward-constant-unsaturated-signed-duplicate-exclusion	2e4aaad93e786b6176ab415c86785b64b2c3b50589eb424139aae170f4ac04f5

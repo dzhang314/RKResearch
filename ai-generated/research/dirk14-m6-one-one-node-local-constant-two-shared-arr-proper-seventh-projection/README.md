@@ -77,7 +77,7 @@ Thus each of these two paid fits must satisfy the further scalar test
 
 with ρ_y given by §2. All these operators divide only at actual guards B(0), B(θ), coprimality of B and Λ, κ, and the earlier fixed units. In particular no unknown own ratio ρ_u is needed or discarded. The pure relation (Ip)(u)=0 alone for these two Q's can be a consequence of fixed Fubini; the additional test here is the actual **quartic** read at the other previously weighted mark with the zero at the genuine pure seventh.
 
-Separately the [universal weighted-prefix theorem](../dirk14-m6-one-one-node-local-constant-universal-weighted-prefix-gates/README.md) gives the actual sixth diagonal zero under the first six weighted reads. In a fixed chronological placement of the remaining heads, if p₅ is the anchored hull of the actual first five, both βp₅ and βx p₅ vanish through the fifth and have zero advance at that weighted sixth. Thus Ip₅/ρ and I(xp₅)/ρ at the six genuine inputs fit degree≤3 and ≤4 respectively. This is an additional original diagonal constraint if a sequence of clock choices must be checked; it is not substituted for the preceding pure-seventh equations.
+Separately, the [universal weighted-prefix theorem](../dirk14-m6-one-one-node-local-constant-universal-weighted-prefix-gates/README.md) gives a zero sixth diagonal under the first six weighted reads. The anchored hull of the five preceding clocks has degree six. No additional cubic fit or degree-seven input is used in this packet.
 
 ~~~sh
 bash replay.sh

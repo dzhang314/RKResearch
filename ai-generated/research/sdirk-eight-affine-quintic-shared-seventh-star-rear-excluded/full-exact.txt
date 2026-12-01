@@ -1,0 +1,63 @@
+original missing cubic scalar True correction 1 (3, 18, 0, 0, 2, 0)
+original missing cubic scalar True A=x 1 (3, 17, 0, 0, 2, 1)
+original missing cubic scalar True B=x 1 (3, 16, 0, 0, 2, 0)
+actual marked seventh/star-rear fourth projection True (0, 9, 2, 0, 2, 1) (3, 16, 0, 0, 2, 0) (0, 65, 0, 0, 2, 1)
+original marked seventh fourth projection cut True g 3 (0, 62, 0, 0, 2, 1)
+original marked seventh fourth projection cut True head 2 (0, 44, 0, 0, 2, 1)
+original marked seventh fourth projection cut True leading C 1 (0, 38, 0, 0, 2, 0)
+original marked seventh fourth projection cut True Gaussian 1 (0, 34, 0, 0, 2, 0)
+marked seventh true symmetric rear and missing fifth 20353 16370 17431 True [(2, 2, 0), (5, 2, 0), (27, 2, 0)]
+original missing cubic scalar False correction 1 (3, 18, 0, 0, 2, 1)
+original missing cubic scalar False A=x 1 (3, 17, 0, 0, 2, 1)
+original missing cubic scalar False B=x 1 (3, 16, 0, 0, 2, 1)
+actual marked seventh/star-rear fourth projection False (0, 9, 2, 0, 2, 1) (3, 16, 0, 0, 2, 1) (0, 65, 0, 0, 2, 1)
+original marked seventh fourth projection cut False g 3 (0, 62, 0, 0, 2, 1)
+original marked seventh fourth projection cut False head 2 (0, 44, 0, 0, 2, 1)
+original marked seventh fourth projection cut False leading C 1 (0, 38, 0, 0, 2, 1)
+marked seventh true symmetric rear and missing fifth 20353 16370 17431 False [(1, 2, 0), (2, 2, 0), (9, 2, 0), (26, 2, 0)]
+marked seventh true symmetric rear and missing fifth 20353 15085 17431 True [(34, 2, 0)]
+marked seventh true symmetric rear and missing fifth 20353 15085 17431 False [(1, 2, 0), (6, 2, 0), (31, 2, 0)]
+marked seventh true symmetric rear and missing fifth 20353 9260 17431 True [(1, 2, 0), (2, 2, 0), (5, 2, 0), (26, 2, 0)]
+marked seventh true symmetric rear and missing fifth 20353 9260 17431 False [(3, 2, 0), (5, 2, 0), (30, 2, 0)]
+marked seventh true symmetric rear and missing fifth 20353 16370 2922 True [(2, 2, 0), (5, 2, 0), (27, 2, 0)]
+marked seventh true symmetric rear and missing fifth 20353 16370 2922 False [(1, 2, 0), (1, 2, 0), (2, 2, 0), (2, 2, 0), (10, 2, 0), (22, 2, 0)]
+marked seventh true symmetric rear and missing fifth 20353 15085 2922 True [(34, 2, 0)]
+marked seventh true symmetric rear and missing fifth 20353 15085 2922 False [(1, 2, 0), (4, 2, 0), (8, 2, 0), (12, 2, 0), (13, 2, 0)]
+marked seventh true symmetric rear and missing fifth 20353 9260 2922 True [(1, 2, 0), (2, 2, 0), (5, 2, 0), (26, 2, 0)]
+marked seventh true symmetric rear and missing fifth 20353 9260 2922 False [(1, 2, 0), (2, 2, 0), (35, 2, 0)]
+marked seventh true symmetric rear and missing fifth 28921 21893 22826 True [(2, 2, 0), (4, 2, 0), (9, 2, 0), (19, 2, 0)]
+marked seventh true symmetric rear and missing fifth 28921 21893 22826 False [(2, 2, 0), (36, 2, 0)]
+marked seventh true symmetric rear and missing fifth 28921 18128 22826 True [(1, 2, 0), (1, 2, 0), (10, 2, 0), (11, 2, 0), (11, 2, 0)]
+marked seventh true symmetric rear and missing fifth 28921 18128 22826 False [(1, 2, 0), (37, 2, 0)]
+marked seventh true symmetric rear and missing fifth 28921 17830 22826 True [(34, 2, 0)]
+marked seventh true symmetric rear and missing fifth 28921 17830 22826 False [(1, 2, 0), (4, 2, 0), (5, 2, 0), (28, 2, 0)]
+marked seventh true symmetric rear and missing fifth 28921 21893 6095 True [(2, 2, 0), (4, 2, 0), (9, 2, 0), (19, 2, 0)]
+marked seventh true symmetric rear and missing fifth 28921 21893 6095 False [(2, 2, 0), (5, 2, 0), (10, 2, 0), (21, 2, 0)]
+marked seventh true symmetric rear and missing fifth 28921 18128 6095 True [(1, 2, 0), (1, 2, 0), (10, 2, 0), (11, 2, 0), (11, 2, 0)]
+marked seventh true symmetric rear and missing fifth 28921 18128 6095 False [(1, 2, 0), (4, 2, 0), (5, 2, 0), (7, 2, 0), (10, 2, 0), (11, 2, 0)]
+marked seventh true symmetric rear and missing fifth 28921 17830 6095 True [(34, 2, 0)]
+marked seventh true symmetric rear and missing fifth 28921 17830 6095 False [(1, 2, 0), (1, 2, 0), (1, 2, 0), (2, 2, 0), (2, 2, 0), (2, 2, 0), (6, 2, 0), (10, 2, 0), (13, 2, 0)]
+verified true marked seventh star-rear norm receipt arithU15085V17431At20353 0e59d6e0fe481516dd39e8067dea7050093ccee6e567b32f5ba44d6482eae1be
+verified true marked seventh star-rear norm receipt arithU15085V2922At20353 d2eced7027839f2161503658e96f25d356ade805021ebe32557777c726811239
+verified true marked seventh star-rear norm receipt arithU16370V17431At20353 e40eaa695040dd725b408e566f34b3fd4171cd9b17ec56e221ca82918024e90d
+verified true marked seventh star-rear norm receipt arithU16370V2922At20353 7331d29bc567dffa48bddbd4c025c19e181b88ffd62cbeaf73352f5db2c976ac
+verified true marked seventh star-rear norm receipt arithU17830V22826At28921 bcee086b482d2797e3aff0ed05e35c3322caeab5212bb28affc7b1613f941179
+verified true marked seventh star-rear norm receipt arithU17830V6095At28921 382c71ae29cd857a515e8490316191522c2b10fda2d95a34cdb26f6c82747c8c
+verified true marked seventh star-rear norm receipt arithU18128V22826At28921 c552d86e425fa85588f11470423ec48cdb308bae3c0fdf1a58b00118f3040061
+verified true marked seventh star-rear norm receipt arithU18128V6095At28921 5685a6b5708da305c5a8255868700e2108d2cacb9fc6cec765cb4123e2aee1a2
+verified true marked seventh star-rear norm receipt arithU21893V22826At28921 f12fbf3805c14cea3b7abc5326246813d37839f3b101a63155aac58b54aee145
+verified true marked seventh star-rear norm receipt arithU21893V6095At28921 4bb0a8f7675496e2f6b78003153430acafb7233c51546d0d9c7b8790fb06883d
+verified true marked seventh star-rear norm receipt arithU9260V17431At20353 e65126afe66922ab69ac6a171d529ecc7af7d7849d782edd14673b4c767aadab
+verified true marked seventh star-rear norm receipt arithU9260V2922At20353 72b59bd4a152d09713849dcbd864eec12489ff67a9e94af722285822eef7c379
+verified true marked seventh star-rear norm receipt starU15085V17431At20353 9e856a7c526cc9a814f45333b69ac53b5faf53c6c128ba0510fa45ceb79ae5bc
+verified true marked seventh star-rear norm receipt starU15085V2922At20353 9e856a7c526cc9a814f45333b69ac53b5faf53c6c128ba0510fa45ceb79ae5bc
+verified true marked seventh star-rear norm receipt starU16370V17431At20353 51c8d8eb2b3ab2b7981235fba18f1df0874c7cf0f5f9083fecefa946530e7351
+verified true marked seventh star-rear norm receipt starU16370V2922At20353 51c8d8eb2b3ab2b7981235fba18f1df0874c7cf0f5f9083fecefa946530e7351
+verified true marked seventh star-rear norm receipt starU17830V22826At28921 c955988d1993b0897e5d3855dde41b38d6a553d414b4c58085dd892ae6aca533
+verified true marked seventh star-rear norm receipt starU17830V6095At28921 c955988d1993b0897e5d3855dde41b38d6a553d414b4c58085dd892ae6aca533
+verified true marked seventh star-rear norm receipt starU18128V22826At28921 c30e627e307adcdae406445906668485df3289f545a7fefae082aa2218830abd
+verified true marked seventh star-rear norm receipt starU18128V6095At28921 c30e627e307adcdae406445906668485df3289f545a7fefae082aa2218830abd
+verified true marked seventh star-rear norm receipt starU21893V22826At28921 aed60bf8d44ce4cbff3d56f4bb88c086dddec3419ee78af2a7877bf4376df3ea
+verified true marked seventh star-rear norm receipt starU21893V6095At28921 aed60bf8d44ce4cbff3d56f4bb88c086dddec3419ee78af2a7877bf4376df3ea
+verified true marked seventh star-rear norm receipt starU9260V17431At20353 061e98cd6d8eb9f75a02e33072adfdc3f5f974a8db2f7cedc19a5ffe16e7af02
+verified true marked seventh star-rear norm receipt starU9260V2922At20353 061e98cd6d8eb9f75a02e33072adfdc3f5f974a8db2f7cedc19a5ffe16e7af02

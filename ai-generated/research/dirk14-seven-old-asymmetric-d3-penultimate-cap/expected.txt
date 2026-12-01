@@ -1,0 +1,5 @@
+Forced early cubic, exact signed-fourth norm of degree 15.
+Exact last-arm quotient degree 5
+Exact D3 supported constant/quadratic coefficient rank-drop gcd degree 0
+Penultimate physical cubic multiplication-resultant gcd degree 0.
+No guarded regular survivor passes the true order-twelve D3 test.

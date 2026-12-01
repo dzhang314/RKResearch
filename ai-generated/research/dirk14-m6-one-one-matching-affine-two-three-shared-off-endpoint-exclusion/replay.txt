@@ -1,0 +1,11 @@
+dirk14-m6-one-one-matching-affine-cleanless-shared-structure 6
+dirk14-m6-one-one-matching-affine-literal-class-ingress 5
+dirk14-m6-one-one-matching-affine-class-coprime-cleanless-complete 6
+dirk14-m6-matching-affine-reciprocal-propagation 6
+dirk14-m6-one-one-node-local-constant-one-clean-affine-reflected-pure-seventh-exclusion 6
+dirk14-m6-one-one-node-local-constant-one-clean-affine-reflected-weighted-seventh-exclusion 6
+dirk14-m6-one-one-node-local-constant-gram-clean-exits 6
+Verified 7 direct mathematical endpoint manifests and all entries.
+1237 20 nonzero fixed three-point determinants 1013 f0e28d91bd1e663cc133647c1f958715e132c7f6980e4ce6bcabba00662db7d4
+202751 20 nonzero fixed three-point determinants 62173 9bd53fd697ba39a3952549fbec2caf34678d4006b99b03344820f21284861541
+202987 20 nonzero fixed three-point determinants 53883 0bfe5f91752a5b1a359a7abdc7a96b7255dd7634b0490e45adc5c2de17fe46f4

@@ -1,0 +1,12 @@
+dirk14-m6-one-one-node-local-constant-cleanless-menu 6
+dirk14-m6-one-one-node-local-constant-raw-boundaries 5
+dirk14-m6-one-one-node-local-constant-two-sided-third 6
+dirk14-m6-one-one-node-local-constant-two-shared-aar-weighted-fourth 6
+dirk14-m6-one-one-node-local-constant-three-shared-two-two-exclusion 6
+dirk14-m6-one-one-node-local-constant-two-shared-aar-zero-fifth-exclusion 6
+dirk14-m6-one-one-node-local-constant-shared-formal-cardinal-regular-budget 5
+dirk14-m6-one-one-node-local-constant-gram-clean-exits 6
+Verified 8 direct mathematical endpoint manifests and all entries.
+exact standard-library Q(r)[x] clock quintic and cleared coefficients verified
+202751 30 full degree-twelve eliminants; 360 phases; 720 pure-sixth rejects; 360 full (4,5) weighted-sixth rejects
+202987 30 full degree-twelve eliminants; 360 phases; 720 pure-sixth rejects; 360 full (4,5) weighted-sixth rejects

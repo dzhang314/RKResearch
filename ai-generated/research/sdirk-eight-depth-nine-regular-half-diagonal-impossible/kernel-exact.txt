@@ -1,0 +1,1 @@
+kernel source: four complete subset-degree masks and both true ordered-root norms

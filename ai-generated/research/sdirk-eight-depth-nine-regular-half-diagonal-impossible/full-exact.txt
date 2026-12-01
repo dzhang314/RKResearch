@@ -1,0 +1,4 @@
+fixed original symmetric bidegrees (18, 18) (8, 8) entire irreducible degree 144 coefficient bits 667 Sturm variations [101, 43] 58 real roots
+four degree-preserving complete finite factor-degree patterns [[1, 1, 2, 14, 16, 26, 30, 54], [3, 19, 22, 100], [1, 2, 2, 3, 3, 4, 12, 54, 63], [6, 36, 42, 60]] exclude every proper original factor degree
+complete original-field place 1009 477 788 finite fourth norm 107
+complete original-field place 1019 260 733 finite fourth norm 745

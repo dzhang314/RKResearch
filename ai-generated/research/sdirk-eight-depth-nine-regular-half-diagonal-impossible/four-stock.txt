@@ -1,0 +1,48 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+'RKCert.Portable.SDIRK8DepthNineHalfDiagonal.onlyTrivialFactorDegrees' depends on axioms: [propext]
+'RKCert.Portable.SDIRK8DepthNineHalfDiagonal.bothTrueFourthNorms' does not depend on any axioms
+RKCert.Portable.SDIRK8DepthNineHalfDiagonal.onlyTrivialFactorDegrees :
+  RKCert.Portable.SDIRK8DepthNineHalfDiagonal.mask [1, 1, 2, 14, 16, 26, 30, 54] &&&
+          RKCert.Portable.SDIRK8DepthNineHalfDiagonal.mask [3, 19, 22, 100] &&&
+        RKCert.Portable.SDIRK8DepthNineHalfDiagonal.mask [1, 2, 2, 3, 3, 4, 12, 54, 63] &&&
+      RKCert.Portable.SDIRK8DepthNineHalfDiagonal.mask [6, 36, 42, 60] =
+    1 + 2 ^ 144
+RKCert.Portable.SDIRK8DepthNineHalfDiagonal.bothTrueFourthNorms :
+  (366 ^ 2 + 477 * 366 * 191 + 788 * 191 ^ 2) % 1009 = 107 ∧ (654 ^ 2 + 260 * 654 * 740 + 733 * 740 ^ 2) % 1019 = 745
+both midpoint degree/true-norm public checks imported
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+'RKCert.Portable.SDIRK8DepthNineHalfDiagonal.onlyTrivialFactorDegrees' depends on axioms: [propext]
+'RKCert.Portable.SDIRK8DepthNineHalfDiagonal.bothTrueFourthNorms' does not depend on any axioms
+RKCert.Portable.SDIRK8DepthNineHalfDiagonal.onlyTrivialFactorDegrees :
+  RKCert.Portable.SDIRK8DepthNineHalfDiagonal.mask [1, 1, 2, 14, 16, 26, 30, 54] &&&
+          RKCert.Portable.SDIRK8DepthNineHalfDiagonal.mask [3, 19, 22, 100] &&&
+        RKCert.Portable.SDIRK8DepthNineHalfDiagonal.mask [1, 2, 2, 3, 3, 4, 12, 54, 63] &&&
+      RKCert.Portable.SDIRK8DepthNineHalfDiagonal.mask [6, 36, 42, 60] =
+    1 + 2 ^ 144
+RKCert.Portable.SDIRK8DepthNineHalfDiagonal.bothTrueFourthNorms :
+  (366 ^ 2 + 477 * 366 * 191 + 788 * 191 ^ 2) % 1009 = 107 ∧ (654 ^ 2 + 260 * 654 * 740 + 733 * 740 ^ 2) % 1019 = 745
+both midpoint degree/true-norm public checks imported
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'RKCert.Portable.SDIRK8DepthNineHalfDiagonal.onlyTrivialFactorDegrees' depends on axioms: [propext]
+'RKCert.Portable.SDIRK8DepthNineHalfDiagonal.bothTrueFourthNorms' does not depend on any axioms
+RKCert.Portable.SDIRK8DepthNineHalfDiagonal.onlyTrivialFactorDegrees :
+  RKCert.Portable.SDIRK8DepthNineHalfDiagonal.mask [1, 1, 2, 14, 16, 26, 30, 54] &&&
+          RKCert.Portable.SDIRK8DepthNineHalfDiagonal.mask [3, 19, 22, 100] &&&
+        RKCert.Portable.SDIRK8DepthNineHalfDiagonal.mask [1, 2, 2, 3, 3, 4, 12, 54, 63] &&&
+      RKCert.Portable.SDIRK8DepthNineHalfDiagonal.mask [6, 36, 42, 60] =
+    1 + 2 ^ 144
+RKCert.Portable.SDIRK8DepthNineHalfDiagonal.bothTrueFourthNorms :
+  (366 ^ 2 + 477 * 366 * 191 + 788 * 191 ^ 2) % 1009 = 107 ∧ (654 ^ 2 + 260 * 654 * 740 + 733 * 740 ^ 2) % 1019 = 745
+both midpoint degree/true-norm public checks imported
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+'RKCert.Portable.SDIRK8DepthNineHalfDiagonal.onlyTrivialFactorDegrees' depends on axioms: [propext, Classical.choice]
+'RKCert.Portable.SDIRK8DepthNineHalfDiagonal.bothTrueFourthNorms' does not depend on any axioms
+RKCert.Portable.SDIRK8DepthNineHalfDiagonal.onlyTrivialFactorDegrees :
+  RKCert.Portable.SDIRK8DepthNineHalfDiagonal.mask [1, 1, 2, 14, 16, 26, 30, 54] &&&
+          RKCert.Portable.SDIRK8DepthNineHalfDiagonal.mask [3, 19, 22, 100] &&&
+        RKCert.Portable.SDIRK8DepthNineHalfDiagonal.mask [1, 2, 2, 3, 3, 4, 12, 54, 63] &&&
+      RKCert.Portable.SDIRK8DepthNineHalfDiagonal.mask [6, 36, 42, 60] =
+    1 + 2 ^ 144
+RKCert.Portable.SDIRK8DepthNineHalfDiagonal.bothTrueFourthNorms :
+  (366 ^ 2 + 477 * 366 * 191 + 788 * 191 ^ 2) % 1009 = 107 ∧ (654 ^ 2 + 260 * 654 * 740 + 733 * 740 ^ 2) % 1019 = 745
+both midpoint degree/true-norm public checks imported

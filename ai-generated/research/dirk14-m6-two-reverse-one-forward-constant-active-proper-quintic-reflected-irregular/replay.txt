@@ -1,0 +1,10 @@
+dirk14-m6-two-reverse-one-forward-constant-active-proper-quintic-reflected-fourth-delay 6
+dirk14-m6-two-reverse-one-forward-constant-active-proper-quintic-marked-first-three 6
+dirk14-m6-two-reverse-one-forward-constant-first-three-finite 6
+dirk14-m6-two-reverse-one-forward-constant-active-esquare-structure 5
+dirk14-m6-two-reverse-one-forward-constant-fifth-clean-exclusion 6
+Verified 5 direct mathematical endpoint manifests and all entries.
+1237 28 full ratio components; no fixed-clock repeat, isolated fourth zero and regular-amplitude tests both nonzero
+1361 24 full ratio components; no fixed-clock repeat, isolated fourth zero and regular-amplitude tests both nonzero
+202751 40 full ratio components; no fixed-clock repeat, isolated fourth zero and regular-amplitude tests both nonzero
+202987 36 full ratio components; no fixed-clock repeat, isolated fourth zero and regular-amplitude tests both nonzero

@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "baseline": "69781eeb00efa27ea520122464c4849264a2477b",
+  "relativeTo": "ai-generated/research",
+  "lean": {
+    "release": "4.36.0",
+    "commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+  },
+  "projectImportsAlreadyInBaseline": {
+    "ERK12NativeFixedCompletionJacobi": {
+      "source": "ai-generated/research/erk12-native-fixed-completion-jacobi/ERK12NativeFixedCompletionJacobi.lean",
+      "sha256": "96662794691335ae3fb50ab19148d77de22091dfc01a3850f0986918401d2954"
+    },
+    "ERK12NativeNonzeroReadSmallFlagProfile": {
+      "source": "ai-generated/research/erk12-native-nonzero-read-small-flag-profile/ERK12NativeNonzeroReadSmallFlagProfile.lean",
+      "sha256": "8db8761dd71b47087b8d36e8d4a211059d593901ac353bd1900154189de2bb22"
+    },
+    "ERK12NativeRealFullSmallFlagSwitch": {
+      "source": "ai-generated/research/erk12-native-real-full-small-flag-switch/ERK12NativeRealFullSmallFlagSwitch.lean",
+      "sha256": "2bcfdfba1c48a4e4c33d1ddbacfc4ada562e3c3ea389728c6e76b400a2103852"
+    },
+    "ERK12NativeSmallActiveCardinalExit": {
+      "source": "ai-generated/research/erk12-native-small-active-cardinal-exit/ERK12NativeSmallActiveCardinalExit.lean",
+      "sha256": "50870169e99793eb90b30de2de6eecabfba289cb0e29c0972c27733c244f5c99"
+    },
+    "ERK12NativeZeroReadSmallFlagProfile": {
+      "source": "ai-generated/research/erk12-native-zero-read-small-flag-profile/ERK12NativeZeroReadSmallFlagProfile.lean",
+      "sha256": "b11e9573c43fd3e7e8aa913c2340b49f44462814f8a42c7ef95a87ba9de14e87"
+    },
+    "ERK12WidthEighteenNonzeroQCoprimeEventBudget": {
+      "source": "ai-generated/research/erk12-eighteen-native-nonzero-q-coprime-event-budget/ERK12WidthEighteenNonzeroQCoprimeEventBudget.lean",
+      "sha256": "9416ff3b9b422327ee22198a70f7b189ef06e352f2a0c1fdb178a97f43812ea8"
+    },
+    "ERK12WidthEighteenNonzeroQCoprimePaidStep": {
+      "source": "ai-generated/research/erk12-eighteen-native-nonzero-q-coprime-paid-step/ERK12WidthEighteenNonzeroQCoprimePaidStep.lean",
+      "sha256": "d62489e49f7b97eb2fd9ac81e1aa62f0afb905f486d4b464cbdf94aa5b2546f9"
+    },
+    "ERK12WidthEighteenNonzeroQLocalRead": {
+      "source": "ai-generated/research/erk12-eighteen-native-nonzero-q-local-read/ERK12WidthEighteenNonzeroQLocalRead.lean",
+      "sha256": "b1314b55c6803230fb770ce800640a98cd9b984b13da8dc8f798bbdd2c3d6d0a"
+    },
+    "ERK12WidthEighteenQZeroRealModels": {
+      "source": "ai-generated/research/erk12-eighteen-native-qzero-five-constants/ERK12WidthEighteenQZeroRealModels.lean",
+      "sha256": "964b8a575d002aa06f88794be0439979c8f3fa9b660625ab87bc112380edf92d"
+    },
+    "ERKNativeClockBlockSelectedEvents": {
+      "source": "ai-generated/research/erk-native-clock-block-selected-events/ERKNativeClockBlockSelectedEvents.lean",
+      "sha256": "7a68de4e9edfb847294e19243a6ebaeeea76d5cf537bc0a854c62d31406948b0"
+    },
+    "ERKNativeFiniteClockFactors": {
+      "source": "ai-generated/research/erk12-native-finite-clock-factors/ERKNativeFiniteClockFactors.lean",
+      "sha256": "79759ea2c159bc85b8938cd1429aebd147039b7b5befcf1fc2b38508f1b3a206"
+    }
+  },
+  "directExternalImportsOfDelta": [],
+  "orderedSources": [
+    {
+      "module": "ERK12WidthEighteenNonzeroQOriginEvent",
+      "source": "erk12-eighteen-native-nonzero-q-origin-event/ERK12WidthEighteenNonzeroQOriginEvent.lean",
+      "sha256": "4726c24019f1e3fc9c9b9c39fc32766260ee5927cba15dc62c294dbe20fc3c28",
+      "imports": [
+        "ERK12WidthEighteenNonzeroQLocalRead"
+      ]
+    },
+    {
+      "module": "ERK12NativePaidFixedGridEvents",
+      "source": "erk12-native-paid-fixed-grid-events/ERK12NativePaidFixedGridEvents.lean",
+      "sha256": "aa2376f3d8ef36abc44c6771cf7558e19ae6cbbbe341d386c86c662fcd24f560",
+      "imports": [
+        "ERKNativeClockBlockSelectedEvents",
+        "ERK12NativeSmallActiveCardinalExit",
+        "ERKNativeFiniteClockFactors"
+      ]
+    },
+    {
+      "module": "ERK12NativePaidFixedGridTwoFlags",
+      "source": "erk12-native-paid-fixed-grid-two-flags/ERK12NativePaidFixedGridTwoFlags.lean",
+      "sha256": "124ff3abb459128fc26b94d4346754e8c4e44078d55605cef4108dbd7d162f70",
+      "imports": [
+        "ERK12NativePaidFixedGridEvents"
+      ]
+    },
+    {
+      "module": "ERK12NativeFixedSmallFlagEndpoint",
+      "source": "erk12-native-fixed-small-flag-endpoint/ERK12NativeFixedSmallFlagEndpoint.lean",
+      "sha256": "8b83fb31122432bfd1b47b98c108976e67681b340a344f7191202b149e23930a",
+      "imports": [
+        "ERK12NativeZeroReadSmallFlagProfile",
+        "ERK12NativeNonzeroReadSmallFlagProfile",
+        "ERK12NativeFixedCompletionJacobi"
+      ]
+    },
+    {
+      "module": "ERK12WidthEighteenNonzeroQCoprimeReal",
+      "source": "erk12-eighteen-native-nonzero-q-coprime-real/ERK12WidthEighteenNonzeroQCoprimeReal.lean",
+      "sha256": "4d96ab29483edfad106e2d2e624a07549a3523fdbbc1fca69822b1435ccd83c5",
+      "imports": [
+        "ERK12WidthEighteenNonzeroQCoprimePaidStep",
+        "ERK12WidthEighteenNonzeroQCoprimeEventBudget",
+        "ERK12WidthEighteenNonzeroQOriginEvent",
+        "ERK12WidthEighteenQZeroRealModels",
+        "ERK12NativePaidFixedGridTwoFlags",
+        "ERK12NativeFixedSmallFlagEndpoint",
+        "ERK12NativeRealFullSmallFlagSwitch"
+      ]
+    }
+  ]
+}

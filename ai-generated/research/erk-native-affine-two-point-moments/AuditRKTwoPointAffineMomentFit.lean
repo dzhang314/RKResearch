@@ -1,0 +1,7 @@
+module
+import RKTwoPointAffineMomentFit
+
+open RKResearch.Certified.Graded
+#print axioms affine_three_to_two_moment_certificate
+#print axioms affine_three_to_two_weighted_pairing
+#print axioms affine_moment_exceptions_disjoint

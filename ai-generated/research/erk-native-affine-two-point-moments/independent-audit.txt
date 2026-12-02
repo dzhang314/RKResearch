@@ -1,0 +1,9 @@
+'RKResearch.Certified.Graded.affine_three_to_two_moment_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.affine_three_to_two_weighted_pairing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.affine_moment_exceptions_disjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

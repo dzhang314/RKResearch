@@ -1,0 +1,48 @@
+ERK12WidthEighteenCyclicRankTwoSmallJacobiExits
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.real_rank_two_quiet_living_cubic_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.real_rank_two_active_quadratic_quotient_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.501s
+user	0m1.797s
+sys	0m0.710s
+AuditERK12WidthEighteenCyclicRankTwoSmallJacobiExits
+RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.real_rank_two_quiet_living_cubic_false
+  {A : Matrix (Fin 18) (Fin 18) ℝ} {b : Fin 18 → ℝ} (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0)
+  (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (nonaligned : RKResearch.Certified.Graded.Reverse.firstSeed A b ≠ 0)
+  (noEigen :
+    ∀ (a : ℝ),
+      (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.firstSeed A b) ≠
+        a • RKResearch.Certified.Graded.Reverse.firstSeed A b)
+  (escape :
+    ¬Submodule.map (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.back A b 1) ≤
+        RKResearch.Certified.Graded.Reverse.back A b 1)
+  {U : Submodule ℝ (Fin 18 → ℝ)} {w : Fin 18 → ℝ} (M : CyclicActualHeadFrame A b 2 U w) (living : b 0 ≠ 0)
+  (quiet : RKResearch.Certified.Graded.Reverse.firstSeed A b 0 = 0) {R H : Polynomial ℝ}
+  (T : CyclicPaidQuarticHead A b w R H) (cubic : R.natDegree = 3) : False
+RKResearch.Certified.Graded.ERK12.WidthEighteen.real_rank_two_active_quadratic_quotient_false {P : Polynomial ℝ}
+  (pd : P.natDegree = 2) (pn : P ≠ 0) (D : Finset ℝ) (three : D.card = 3) {x : ℝ}
+  (root : Polynomial.eval x P = 0 ∨ x ∈ D)
+  (forward : Polynomial.eval x (RKResearch.Certified.Graded.primitive (Polynomial.X * P)) = 0)
+  (moments :
+    ∀ (k : Fin 5),
+      Polynomial.eval 1
+          (RKResearch.Certified.Graded.primitive (Polynomial.X ^ (1 + ↑k) * (P * RKCert.Endpoint.nodalHull D))) =
+        0) :
+  False
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.real_rank_two_quiet_living_cubic_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.real_rank_two_active_quadratic_quotient_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.277s
+user	0m0.856s
+sys	0m0.417s

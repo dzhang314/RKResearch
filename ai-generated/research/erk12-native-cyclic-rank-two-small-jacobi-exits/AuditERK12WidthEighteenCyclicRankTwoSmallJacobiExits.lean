@@ -1,0 +1,7 @@
+module
+import ERK12WidthEighteenCyclicRankTwoSmallJacobiExits
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+#check CyclicActualHeadFrame.real_rank_two_quiet_living_cubic_false
+#check real_rank_two_active_quadratic_quotient_false
+#print axioms CyclicActualHeadFrame.real_rank_two_quiet_living_cubic_false
+#print axioms real_rank_two_active_quadratic_quotient_false

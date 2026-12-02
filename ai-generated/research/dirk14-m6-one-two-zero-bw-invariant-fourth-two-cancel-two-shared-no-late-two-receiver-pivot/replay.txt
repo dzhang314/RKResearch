@@ -1,0 +1,8 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-ghost-taps 9
+dirk14-m6-one-two-zero-bw-h2-seven-head-primitive-fit 6
+Verified 2 direct mathematical endpoint manifests and all entries.
+1237 30 half/double guards and 180 fixed diagonals; products 457 873 234
+1361 30 half/double guards and 180 fixed diagonals; products 1156 895 230
+202751 30 half/double guards and 180 fixed diagonals; products 72440 168270 112755
+202987 30 half/double guards and 180 fixed diagonals; products 105997 164398 170952
+literal two/three-receiver ghost taps: exact replay byte-matched

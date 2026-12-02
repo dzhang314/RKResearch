@@ -1,0 +1,5 @@
+module
+import ERK12WidthEighteenCyclicRankTwoActivePorts
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+#check CyclicActualHeadFrame.rank_two_active_origin_scalar_ports
+#print axioms CyclicActualHeadFrame.rank_two_active_origin_scalar_ports

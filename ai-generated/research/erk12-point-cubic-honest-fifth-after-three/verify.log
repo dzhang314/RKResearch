@@ -1,0 +1,3 @@
+F(0)=0: actual shifted first-four/five scalar resultants for regular, half and third cases
+Live fifth m=2: S4=xS3=0 makes b0=0 and forces S3=M2, not 0
+Honest next m=2: true quartic pure primitive forced zero; actual scalar terminal-killing integral strictly negative

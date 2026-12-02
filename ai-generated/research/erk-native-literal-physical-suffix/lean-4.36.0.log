@@ -1,0 +1,63 @@
+ERKLiteralPhysicalSuffix
+'RKResearch.Certified.Graded.Reverse.strict_transpose_at_last' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.strict_transpose_at_second_last' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.strict_transpose_at_third_last' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.reflected_row_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.Reverse.first_seed_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.Reverse.strict_crop_one_unused_zero_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.literal_fold_unused_unit_aligns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m5.708s
+user	0m1.921s
+sys	0m1.606s
+AuditERKLiteralPhysicalSuffix
+RKResearch.Certified.Graded.Reverse.strict_transpose_at_third_last.{u_1} {R : Type u_1} [CommRing R] {n : ℕ}
+  {B : Matrix (Fin (n + 3)) (Fin (n + 3)) R} (st : ∀ (i j : Fin (n + 3)), i ≤ j → B i j = 0) (v : Fin (n + 3) → R) :
+  (RKResearch.Certified.Graded.mat B.transpose) v (Fin.last n).castSucc.castSucc =
+    B (Fin.last (n + 2)) (Fin.last n).castSucc.castSucc * v (Fin.last (n + 2)) +
+      B (Fin.last (n + 1)).castSucc (Fin.last n).castSucc.castSucc * v (Fin.last (n + 1)).castSucc
+RKResearch.Certified.Graded.Reverse.strict_crop_one_unused_zero_weight.{u_1} {K : Type u_1} [Field K] {n p : ℕ}
+  {B : Matrix (Fin (n + 1)) (Fin (n + 1)) K} {w : Fin (n + 1) → K} (st : ∀ (i j : Fin (n + 1)), i ≤ j → B i j = 0)
+  (ord : RKResearch.HasOrder p B w) (i : Fin (n + 1)) (dead : ∀ (j : Fin (n + 1)), B j i = 0) (raw : w i = 0) :
+  ∃ T v, (∀ (j k : Fin n), j ≤ k → T j k = 0) ∧ RKResearch.HasOrder p T v
+RKResearch.Certified.Graded.Reverse.literal_fold_unused_unit_aligns.{u_1} {K : Type u_1} [Field K] {n p : ℕ}
+  {A : Matrix (Fin (n + 1)) (Fin (n + 1)) K} {b : Fin (n + 1) → K} (st : ∀ (i j : Fin (n + 1)), i ≤ j → A i j = 0)
+  (ord : RKResearch.HasOrder p A b) (enough : 2 ≤ p) {x : Fin n}
+  (echo : RKResearch.Certified.Graded.nodes A (Fin.last n) = RKResearch.Certified.Graded.nodes A x.castSucc)
+  (oldOff : RKResearch.Certified.Graded.reflectedClock A (Fin.last n) ≠ 0) (i : Fin n)
+  (raw : literalTerminalFold x b i ≠ 0)
+  (unit : RKResearch.Certified.Graded.reflectedClock (RKResearch.Certified.Graded.prefixMatrix A ⋯) i = 0)
+  (dead : ∀ (j : Fin n), RKResearch.Certified.Graded.prefixMatrix A ⋯ j i = 0)
+  (discrepancy : literalTerminalDiscrepancy A x i = 0) :
+  ∃ T w, (∀ (j k : Fin (n + 1)), j ≤ k → T j k = 0) ∧ RKResearch.HasOrder p T w ∧ firstSeed T w = 0
+'RKResearch.Certified.Graded.Reverse.strict_transpose_at_last' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.strict_transpose_at_second_last' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.strict_transpose_at_third_last' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.reflected_row_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.Reverse.first_seed_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.Reverse.strict_crop_one_unused_zero_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.literal_fold_unused_unit_aligns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.611s
+user	0m1.051s
+sys	0m0.579s

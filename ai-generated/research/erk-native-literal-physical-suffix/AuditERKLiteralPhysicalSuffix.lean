@@ -1,0 +1,16 @@
+module
+
+import ERKLiteralPhysicalSuffix
+
+open RKResearch.Certified.Graded.Reverse
+
+#check strict_transpose_at_third_last
+#check strict_crop_one_unused_zero_weight
+#check literal_fold_unused_unit_aligns
+#print axioms strict_transpose_at_last
+#print axioms strict_transpose_at_second_last
+#print axioms strict_transpose_at_third_last
+#print axioms reflected_row_at
+#print axioms first_seed_at
+#print axioms strict_crop_one_unused_zero_weight
+#print axioms literal_fold_unused_unit_aligns

@@ -1,0 +1,3 @@
+seven canonical predecessor manifests, generated evidence and full source entries checked
+original archive factor indices and degrees: [(10, 1), (13, 4), (9, 12), (7, 3), (8, 13), (6, 7), (3, 8), (5, 17), (4, 17)]
+three exceptional families partition nine retained factors of total degree 82

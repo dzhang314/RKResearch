@@ -1,0 +1,19 @@
+# At a third singleton, ordinary cubic rank two forces the first-pair parameter to vanish
+
+Over any characteristic-zero field, suppose a strict SDIRK tableau of ordinary order at least nine has at most thirteen stages and exact active dependency depth seven. Suppose that in the actual incoming-height profile the unique interior singleton is at height three and the ordinary cubic pure rank is two. Then **β=0**. Here β=1+2u−u², where u is either genuine height-one shift hᵢ=cᵢ/γ−1 and γ is the common nonzero diagonal. In particular the unordered first pair is exactly the two roots of X²−2X−1. No signed-rank, slack-start, individual-weight support, sign, or cross-height distinctness premise is imposed.
+
+## Why the nine exceptional factors exhaust the proof
+
+Suppose instead β≠0. The [ordinary prefix](../sdirk-nine-seven-edge-third-regular-one-parameter/README.md) puts the six actual sites through height three over the degree-eight diagonal field K and a single finite parameter w; the only new linear denominator there was paid by an original-field coprimality identity. The [fourth pencil](../sdirk-nine-seven-edge-third-regular-fourth-pencil/README.md) and [fifth transpose](../sdirk-nine-seven-edge-third-regular-fifth-transpose/README.md) record the original polynomial guard factors. The [required-pole theorem](../sdirk-nine-seven-edge-third-fifth-required-pole/README.md) excludes the entire complement: after dividing only by a physically nonzero factor, five actual fifth determinants have coprime norms. A physical w must therefore be a root of at least one of nine specific polynomials of K[w], of total degree 82. Roots need not be real, rational or simple in any unproved parameterization.
+
+| Factor indices (in the original coefficient archive) | Respective degrees | What the original boundary proof retains |
+|---|---|---|
+| 10, 13, 9 | 1, 4, 12 | [Every homogeneous fourth direction](../sdirk-nine-seven-edge-third-fifth-projective-pivots-excluded/README.md), including the direction at infinity in the original affine pencil. |
+| 7, 8 | 3, 13 | [The exact forbidden zero-clock-minor direction and its finite mate](../sdirk-nine-seven-edge-third-fifth-nonfinite-directions-excluded/README.md). The mate fails a genuine fifth test. |
+| 6, 3, 5, 4 | 7, 8, 17, 17 | [The exact duplicate fourth section and the other direction](../sdirk-nine-seven-edge-third-fifth-duplicate-sections-excluded/README.md). On the duplicate section, separate individual readings are allowed and the fifth augmentation still contradicts order. |
+
+These are indexed factors, so the two different degree-17 entries are both covered. Each boundary argument is over the original field, with full place coverage and its own required integral and unit pivots; the join does not treat a special-point failure as a characteristic-zero exclusion. The three listed index sets cover the guard, giving the contradiction. The first-pair formula now follows from the [two height-one shifts](../sdirk-nine-seven-edge-ordinary-rank-two-first-slack-excluded/README.md) having sum two and product β−1.
+
+This only eliminates the **nonzero-β** alternative under the stated three restrictions (depth, singleton location, cubic rank). It does not eliminate β=0, another singleton, another cubic rank, or a different active depth. In particular it does not settle the unrestricted real 13-versus-14 question. The link is a written mathematical corollary of the pinned source proofs. The earlier portable Lean modules certify specific finite arithmetic, not a native theorem from HasOrder for this whole statement.
+
+Run `python3 -B check.py` from this directory to check the seven public parent manifests and verify the index and degree partition directly against the compressed original transpose archive (Python standard library). The optional positional argument gives a canonical sibling research root for checking a source-only staging copy.

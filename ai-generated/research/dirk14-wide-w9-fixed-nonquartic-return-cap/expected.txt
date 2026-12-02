@@ -1,0 +1,2 @@
+Original fixed nonquartic seventh pinned by the unique bracketed quartic embedding and the two exact linear specialization gcds.
+True divided return numerator is a live multiple of Y^2(Y-w)^6 in that exact field; no separated return, including a zero affine pivot.

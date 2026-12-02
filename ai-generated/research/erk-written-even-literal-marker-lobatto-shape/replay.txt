@@ -1,0 +1,9 @@
+q=2 polynomial-degree=2 endpoint-weight=1/6 Gram-det=1/6 all 2 endpoint moments checked
+q=3 polynomial-degree=3 endpoint-weight=1/12 Gram-det=1/720 all 3 endpoint moments checked
+q=4 polynomial-degree=4 endpoint-weight=1/20 Gram-det=1/1512000 all 4 endpoint moments checked
+q=5 polynomial-degree=5 endpoint-weight=1/30 Gram-det=1/53343360000 all 5 endpoint moments checked
+q=6 polynomial-degree=6 endpoint-weight=1/42 Gram-det=1/31052236723200000 all 6 endpoint moments checked
+q=7 polynomial-degree=7 endpoint-weight=1/56 Gram-det=1/295415578275110092800000 all 7 endpoint moments checked
+q=8 polynomial-degree=8 endpoint-weight=1/72 Gram-det=1/45669605890716810734764032000000 all 8 endpoint moments checked
+q=9 polynomial-degree=9 endpoint-weight=1/90 Gram-det=1/114309087153174410876339218101043200000000 all 9 endpoint moments checked
+q=10 polynomial-degree=10 endpoint-weight=1/110 Gram-det=1/4620689394791469131629562883903627872698368000000000 all 10 endpoint moments checked

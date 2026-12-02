@@ -1,0 +1,10 @@
+q=2 discriminant=1 square-class=1
+q=3 discriminant=5 square-class=5
+q=4 discriminant=189 square-class=21
+q=5 discriminant=65856 square-class=21
+q=6 discriminant=237600000 square-class=165
+q=7 discriminant=9578670440625 square-class=2145
+q=8 discriminant=4553022419586265625 square-class=1001
+q=9 discriminant=26554656080116859743240192 square-class=17017
+q=10 discriminant=1959623367570060794715722505781248 square-class=29393
+ERK12 shifted factor and both quadratic norm obstructions checked exactly

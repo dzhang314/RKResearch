@@ -1,0 +1,4 @@
+order	packet	manifest-sha256
+1	erk-native-physical-reflected-scores	41615fda188b5cca42be5e7c7b9b876dad688eebc7ca356ec49077a83ef43420
+2	erk-native-actual-fixed-lobatto-grid	8c67df2c02a4a11d51869879126bde7d6f25d383f7aa2b164bb8342009b29a67
+3	erk-native-actual-stable-literal-fixed-split	a2df119c4e75514ed07b34c6381e551067e882614fa214ce2b82c28e3ea3d6c0

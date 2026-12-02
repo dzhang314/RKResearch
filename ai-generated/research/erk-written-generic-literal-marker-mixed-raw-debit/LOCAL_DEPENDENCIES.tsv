@@ -1,0 +1,5 @@
+order	packet	manifest-sha256
+1	erk-native-actual-lobatto-mixed-pools	1c7581127fd86d558bd2f6f0409d7c72b6d4ad07a90d952822f764aad1ccb377
+2	erk-native-signed-mixed-raw-witness	8d60de7e19aaed4d953bb1b7878910a9a7f7fb077503a487adb58090fd754555
+3	erk-native-independent-clock-block-debits	f117c29107601507f8fb2d048983c53cd0e1ec9035bdf2b05b0c365c922b8bfc
+4	erk-native-actual-stable-literal-fixed-split	a2df119c4e75514ed07b34c6381e551067e882614fa214ce2b82c28e3ea3d6c0

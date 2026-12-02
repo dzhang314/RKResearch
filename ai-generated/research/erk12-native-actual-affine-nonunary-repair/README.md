@@ -1,0 +1,7 @@
+# Actual order-eleven nonunary affine repair
+
+Over a characteristic-zero field, start with an actual strict width-eighteen ordinary order-twelve tableau at minimum pure sextic rank and with no same-width aligned tableau. The two literal last grade-nine readbacks are assumed to have the stated true affine graph, and the two earlier anchors agree through size five. Assume both measured centered moments shown in the theorem are nonzero. The first is the actual folded weight at the changed anchor, and the second is that weight plus the exact original tail quadratic correction.
+
+The literal width-sixteen prefix can then be strictly affinely conjugated, with unchanged clocks and exactly transported dual weights. The new tableau has ordinary order ten. At order eleven, *every* nonunary condition is correct, and exactly the stated unary compensator gives the original paid value at each unary root. The full signed weighted bilinear pairing for arbitrary two retained columns is preserved. The proof pays the nonunary roots using the entire product identity, not a separate enumeration of eleven-vertex tree shapes.
+
+No full ordinary order-eleven tableau is claimed: the unary defect remains, and its reflected-row contradiction still has to be joined. The moment-zero exceptional cases are also outside this statement. Both ordered sources passed the bounded Lean 4.36.0 check and independent fresh audit, with standard axioms only. Exact public import pins are included.

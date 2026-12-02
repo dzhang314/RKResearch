@@ -1,0 +1,61 @@
+ERK12WidthEighteenAffineNonunaryRepair
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_affine_nonunary_repair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.217s
+user	0m1.602s
+sys	0m0.617s
+AuditERK12WidthEighteenAffineNonunaryRepair
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_affine_nonunary_repair.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} (floor : OrdinaryElevenNoWidthSixteen K)
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (no : ¬AlignedOrdinaryTwelveWidthEighteen K) {a d : Fin 16} (ad : a < d) (θ : K) (choice : Fin 16 ⊕ K)
+  (anchors :
+    ∀ (s : RKResearch.FiniteRootedTree),
+      ↑s.order ≤ 5 →
+        RKResearch.Φ s A (RKResearch.Certified.Graded.Reverse.pairIn a) =
+          RKResearch.Φ s A (RKResearch.Certified.Graded.Reverse.pairIn d))
+  (graph :
+    ∀ v ∈ RKResearch.Certified.Graded.treeSpace A 9,
+      RKResearch.Certified.Graded.Reverse.linearTailCopy (RKResearch.Certified.Graded.Reverse.affineReadbackRow a d θ)
+          (RKResearch.Certified.Graded.Reverse.affineTailTerminalReadback a d choice)
+          ((RKResearch.Certified.Graded.prefixRestrict ⋯) v) =
+        v)
+  (mass1 :
+    RKResearch.Certified.Graded.Reverse.linearTailFold (RKResearch.Certified.Graded.Reverse.affineReadbackRow a d θ)
+        (RKResearch.Certified.Graded.Reverse.affineTailTerminalReadback a d choice) b d ≠
+      0)
+  (mass2 :
+    RKResearch.Certified.Graded.Reverse.linearTailFold (RKResearch.Certified.Graded.Reverse.affineReadbackRow a d θ)
+          (RKResearch.Certified.Graded.Reverse.affineTailTerminalReadback a d choice) b d +
+        RKResearch.Certified.Graded.Reverse.affineTailQuadraticCoefficient θ choice b ≠
+      0) :
+  ∃ μ,
+    μ ≠ 0 ∧
+      have P := RKResearch.Certified.Graded.Reverse.affineReadbackRow a d θ;
+      have T := RKResearch.Certified.Graded.Reverse.affineTailTerminalReadback a d choice;
+      have B := RKResearch.Certified.Graded.prefixMatrix A ⋯;
+      have w := RKResearch.Certified.Graded.Reverse.linearTailFold P T b;
+      have η := RKResearch.Certified.Graded.Reverse.linearTailPenultAdvance A P;
+      have B' := RKResearch.Certified.Graded.affineConjugate B a d μ;
+      have w' := RKResearch.Certified.Graded.affineConjugateWeights a d μ w;
+      have η' := RKResearch.Certified.Graded.affineConjugateWeights a d μ η;
+      (∀ (i j : Fin 16), i ≤ j → B' i j = 0) ∧
+        RKResearch.Certified.Graded.nodes B' = RKResearch.Certified.Graded.nodes B ∧
+          RKResearch.HasOrder 10 B' w' ∧
+            RKResearch.Certified.Graded.Reverse.HasOnlyUnaryDefect 11 B' w' η' (linearTailDiscrepancyCoefficient A b) ∧
+              ∀ (u v : Fin 16 → K),
+                (RKResearch.Certified.Graded.row b)
+                    (RKResearch.Certified.Graded.Reverse.linearTailCopy P T u *
+                      RKResearch.Certified.Graded.Reverse.linearTailCopy P T v) =
+                  (RKResearch.Certified.Graded.row w')
+                    ((RKResearch.Certified.Graded.affineCoordinateMix a d μ) u *
+                      (RKResearch.Certified.Graded.affineCoordinateMix a d μ) v)
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_affine_nonunary_repair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.092s
+user	0m0.811s
+sys	0m0.278s

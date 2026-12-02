@@ -1,0 +1,7 @@
+module
+public import ERK12WidthEighteenAffineNonunaryRepair
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check actual_width_eighteen_affine_nonunary_repair
+#print axioms actual_width_eighteen_affine_nonunary_repair

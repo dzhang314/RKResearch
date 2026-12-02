@@ -1,0 +1,27 @@
+RKNoUnitCubicNorm3
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.norm_tape_deflated_3' depends on axioms: [propext]
+
+real	0m11.513s
+user	0m9.936s
+sys	0m1.312s
+AuditRKNoUnitCubicNorm3
+RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.norm_tape_deflated_3 :
+  RKResearch.Certified.Arithmetic.IntegerTape.trim
+      (RKResearch.Certified.Arithmetic.Quartic.quarticNorm RKResearch.Certified.Arithmetic.Quartic.tapeOps
+        RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.monicTape
+        RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.gExact3) =
+    RKResearch.Certified.Arithmetic.IntegerTape.trim
+      (RKResearch.Certified.Arithmetic.IntegerTape.scale
+        RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.normContent3
+        (RKResearch.Certified.Arithmetic.IntegerTape.mul
+          (RKResearch.Certified.Arithmetic.IntegerTape.mul
+            RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.exceptionallyZeroX
+            (RKResearch.Certified.Arithmetic.IntegerTape.mul
+              RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.exceptionallyZeroX
+              RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.exceptionallyZeroX))
+          RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.deflatedNorm3))
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.norm_tape_deflated_3' depends on axioms: [propext]
+
+real	0m1.149s
+user	0m0.562s
+sys	0m0.347s

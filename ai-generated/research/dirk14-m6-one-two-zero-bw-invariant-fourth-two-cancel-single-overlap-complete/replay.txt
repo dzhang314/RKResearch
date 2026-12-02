@@ -1,0 +1,21 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-single-overlap-both-proper-complete 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-single-overlap-origin-head-complete 8
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-single-overlap-origin-canceled-proper-distinct-complete 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-single-overlap-origin-canceled-proper-shared-class-complete 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-single-overlap-origin-canceled-proper-shared-nonclass-no-local-core-first-mismatch 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-single-overlap-origin-canceled-proper-shared-nonclass-no-local-core-common-low 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-single-overlap-origin-canceled-proper-shared-nonclass-no-local-core-common-high 8
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-single-overlap-origin-canceled-proper-shared-nonclass-one-local-core-first-mismatch 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-single-overlap-origin-canceled-proper-shared-nonclass-one-local-core-common-low 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-single-overlap-origin-canceled-proper-shared-nonclass-one-local-core-fitted-high 8
+Verified 10 direct mathematical endpoint manifests and all entries.
+two-cancel-single-overlap-both-proper-complete exact replay byte-matched
+two-cancel-single-overlap-origin-head-complete exact replay byte-matched
+two-cancel-single-overlap-origin-canceled-proper-distinct-complete exact replay byte-matched
+two-cancel-single-overlap-origin-canceled-proper-shared-class-complete exact replay byte-matched
+two-cancel-single-overlap-origin-canceled-proper-shared-nonclass-no-local-core-first-mismatch exact replay byte-matched
+two-cancel-single-overlap-origin-canceled-proper-shared-nonclass-no-local-core-common-low exact replay byte-matched
+two-cancel-single-overlap-origin-canceled-proper-shared-nonclass-no-local-core-common-high exact replay byte-matched
+two-cancel-single-overlap-origin-canceled-proper-shared-nonclass-one-local-core-first-mismatch exact replay byte-matched
+two-cancel-single-overlap-origin-canceled-proper-shared-nonclass-one-local-core-common-low exact replay byte-matched
+two-cancel-single-overlap-origin-canceled-proper-shared-nonclass-one-local-core-fitted-high exact replay byte-matched

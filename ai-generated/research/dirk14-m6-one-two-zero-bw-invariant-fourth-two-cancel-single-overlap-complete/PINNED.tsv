@@ -1,0 +1,11 @@
+packet	manifest_sha256
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-single-overlap-both-proper-complete	ed67606ddd3286ca730e3138fa1ca68f5b1d1c55be1a0ebc17036e0e91a11ca1
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-single-overlap-origin-head-complete	84c48fabdad9ac039d0c6b1dd200b1e849d2d4c4646f0ee6c8cb0227cdf6d659
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-single-overlap-origin-canceled-proper-distinct-complete	dd6a85288ff8f7e7904dd05610e3a5c1a857436ffd524f8030a81b1c7f68a663
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-single-overlap-origin-canceled-proper-shared-class-complete	22b7be2de00386e1a81cf0d5ea76c90c90416a3838588b7ff9bbd742b2a2fb73
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-single-overlap-origin-canceled-proper-shared-nonclass-no-local-core-first-mismatch	5f58790a031e494746584d17ce1e528841bbac70700e018fa65f198554c7568a
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-single-overlap-origin-canceled-proper-shared-nonclass-no-local-core-common-low	01e6896f3c53025261a99e52c66d3113ca3b6481858d634d3270a1370143dd7f
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-single-overlap-origin-canceled-proper-shared-nonclass-no-local-core-common-high	f722c44d491e25798a11ab52e76814976dec26ae6374da622efcd6e0f08b39dd
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-single-overlap-origin-canceled-proper-shared-nonclass-one-local-core-first-mismatch	c5f8b661c7866f7f20f7b193f652f9b95172326e9d8752abe4d093beabfc2db5
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-single-overlap-origin-canceled-proper-shared-nonclass-one-local-core-common-low	9426617554a25294647e4becc182292da71b7c898b1d6517199c9ea04afb76b0
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-single-overlap-origin-canceled-proper-shared-nonclass-one-local-core-fitted-high	e6424916d7466cad7872277b90e71e2ec1e81e5d20de166cc7cf37dc80db65ab

@@ -1,0 +1,6 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-single-overlap-shared-reverse 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-single-overlap-distinct-guarded 8
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-single-overlap-nongrid-split 7
+Verified 3 direct mathematical endpoint manifests and all entries.
+shared-reverse exact replay byte-matched
+nongrid-split exact replay byte-matched

@@ -1,0 +1,26 @@
+RKLowResidualDormantIngress
+'RKResearch.Certified.Graded.Reverse.exists_nonorigin_dormant_of_low_residual_profile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m3.259s
+user	0m1.310s
+sys	0m0.842s
+AuditRKLowResidualDormantIngress
+RKResearch.Certified.Graded.Reverse.exists_nonorigin_dormant_of_low_residual_profile.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] {s p : ℕ} {A : Matrix (Fin (s + 1)) (Fin (s + 1)) K} {b : Fin (s + 1) → K}
+  (strict : ∀ (i j : Fin (s + 1)), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder p A b) (pay : 12 ≤ p)
+  {P H : Polynomial K} (pd : P.natDegree ≤ 2) (hd : H.natDegree ≤ 1) (pn : P ≠ 0)
+  (profile :
+    ∀ (i : Fin (s + 1)),
+      firstSeed A b i ≠ 0 →
+        b i * Polynomial.eval (RKResearch.Certified.Graded.nodes A i) P =
+          firstSeed A b i * Polynomial.eval (RKResearch.Certified.Graded.nodes A i) H) :
+  ∃ i, i ≠ 0 ∧ b i ≠ 0 ∧ firstSeed A b i = 0
+'RKResearch.Certified.Graded.Reverse.exists_nonorigin_dormant_of_low_residual_profile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.624s
+user	0m0.942s
+sys	0m0.503s

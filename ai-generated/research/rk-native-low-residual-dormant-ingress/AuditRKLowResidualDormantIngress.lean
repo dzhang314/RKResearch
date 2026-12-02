@@ -1,0 +1,8 @@
+module
+
+import RKLowResidualDormantIngress
+
+open RKResearch.Certified.Graded.Reverse
+
+#check exists_nonorigin_dormant_of_low_residual_profile
+#print axioms exists_nonorigin_dormant_of_low_residual_profile

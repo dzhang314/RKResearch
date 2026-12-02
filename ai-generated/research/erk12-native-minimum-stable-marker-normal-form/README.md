@@ -1,0 +1,3 @@
+# Genuine delayed marker decomposition on the original physical prefix
+
+Scale the true nonzero-mass marker to its fixed XD degree-six model, then write the original pure difference in the actual length-two head as one core vector and one quadratic multiplier. On every original physical site strictly before the retained cut, the marker term is exactly zero. Conditional on zero quadratic numerator and raw core vector, every living nonunit site lies at a model zero, no living unit occurs on that original prefix, and the original pooled unit output mass is exactly 1/42. Degree-seven and chronology claims are separate. Exact Lean 4.36.0 source/fresh 9.121s/11.396s, both endpoints standard-only.

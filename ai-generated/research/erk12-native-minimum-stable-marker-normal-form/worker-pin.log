@@ -1,0 +1,42 @@
+ERK12WidthEighteenMinimumStableMarkerNormalForm
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_stable_retained_marker_head_normal_form' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_stable_zero_marker_numerator_living_grid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m9.121s
+user	0m2.507s
+sys	0m2.469s
+AuditERK12WidthEighteenMinimumStableMarkerNormalForm
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_stable_retained_marker_head_normal_form.{u_1}
+  {K : Type u_1} [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) {Q : SharpPaidRetraction A b}
+  {cut : Fin 18} (C : SharpRetainedCut Q.kept cut) {T : Fin 18 → K} (M : MinimumStableRetainedUnitMarker A b Q cut T)
+  {U : Submodule K (Fin 18 → K)} {w : Fin 18 → K} (H : MinimumLiveHead A 2 U w) :
+  ∃ g ∈ U,
+    ∃ P,
+      P.degree < 3 ∧
+        unitSixModel A =
+            (42 * (RKResearch.Certified.Graded.row b) T)⁻¹ • T +
+              (g + (RKCert.Endpoint.weightedEval (RKResearch.Certified.Graded.nodes A) w) P) ∧
+          ∀ i < cut, unitSixModel A i = g i + Polynomial.eval (RKResearch.Certified.Graded.nodes A i) P * w i
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_stable_retained_marker_head_normal_form' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_stable_zero_marker_numerator_living_grid.{u_1}
+  {K : Type u_1} [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (ho : RKResearch.HasOrder 12 A b) {Q : SharpPaidRetraction A b} {cut : Fin 18} {T : Fin 18 → K}
+  (M : MinimumStableRetainedUnitMarker A b Q cut T) {g : Fin 18 → K} (raw : g ∈ ghostSpace b)
+  (zeroNumerator : unitSixModel A = (42 * (RKResearch.Certified.Graded.row b) T)⁻¹ • T + g) :
+  (∀ (i : Fin 18), b i ≠ 0 → RKResearch.Certified.Graded.nodes A i ≠ 1 → unitSixModel A i = 0) ∧
+    (∀ i < cut, b i ≠ 0 → RKResearch.Certified.Graded.nodes A i ≠ 1) ∧
+      (∑ i, if RKResearch.Certified.Graded.nodes A i = 1 then b i else 0) = 1 / 42
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_stable_zero_marker_numerator_living_grid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m11.396s
+user	0m1.814s
+sys	0m3.140s

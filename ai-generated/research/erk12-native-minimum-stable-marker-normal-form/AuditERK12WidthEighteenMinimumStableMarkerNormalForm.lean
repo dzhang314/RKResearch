@@ -1,0 +1,7 @@
+module
+import ERK12WidthEighteenMinimumStableMarkerNormalForm
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+#check actual_minimum_stable_retained_marker_head_normal_form
+#print axioms actual_minimum_stable_retained_marker_head_normal_form
+#check actual_minimum_stable_zero_marker_numerator_living_grid
+#print axioms actual_minimum_stable_zero_marker_numerator_living_grid

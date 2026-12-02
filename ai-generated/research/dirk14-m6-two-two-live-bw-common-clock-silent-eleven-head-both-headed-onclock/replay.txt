@@ -1,0 +1,17 @@
+dirk14-m6-two-two-live-bw-gram-formal-clean-profile 6
+dirk14-m6-two-two-live-bw-common-clock-silent-twelve-head-headed-onclock-carrier-placement 6
+dirk14-m6-two-two-live-bw-common-clock-silent-twelve-head-headed-onclock-carrier-13-14 6
+dirk14-m6-two-two-live-bw-common-clock-silent-twelve-head-headed-offclock-three-exterior 6
+dirk14-m6-two-two-live-bw-common-clock-silent-twelve-head-headed-offclock-single-return 6
+dirk14-m6-two-two-live-bw-common-clock-silent-twelve-head-complete 6
+dirk14-m6-two-two-live-bw-common-clock-silent-thirteen-head-complete 6
+dirk14-m6-two-two-live-bw-common-clock-silent-eleven-head-two-headless-exclusion 6
+dirk14-m6-two-two-live-bw-common-clock-silent-eleven-head-single-headed-offclock 6
+dirk14-m6-two-two-live-bw-common-clock-silent-eleven-head-single-headed-onclock 6
+dirk14-m6-two-two-live-bw-common-clock-silent-eleven-head-both-headed-offclock 6
+Verified 11 direct mathematical endpoint manifests and all entries.
+14759: 90 true exterior noncollisions and nonzero constant-residual determinants, norm 5641.
+14759: three exact resonant J²p values [10243, 10764, 3444], norm 13189.
+26903: 90 true exterior noncollisions and nonzero constant-residual determinants, norm 14743.
+26903: three exact resonant J²p values [25882, 4134, 1545], norm 21958.
+192 signed same-clock resonance controls, including 64 with zero second Q and no division there.

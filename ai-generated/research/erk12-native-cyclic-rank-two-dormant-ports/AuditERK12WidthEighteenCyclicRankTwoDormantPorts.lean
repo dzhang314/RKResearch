@@ -1,0 +1,5 @@
+module
+import ERK12WidthEighteenCyclicRankTwoDormantPorts
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+#check CyclicActualHeadFrame.rank_two_quiet_living_dormant_ports
+#print axioms CyclicActualHeadFrame.rank_two_quiet_living_dormant_ports

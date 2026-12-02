@@ -1,0 +1,7 @@
+module
+import ERK12WidthEighteenMinimumStableOriginFrame
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+#check actual_minimum_aligned_stable_positive_origin_frame
+#print axioms actual_minimum_aligned_stable_positive_origin_frame
+#check minimum_stable_origin_unit_amplitudes
+#print axioms minimum_stable_origin_unit_amplitudes

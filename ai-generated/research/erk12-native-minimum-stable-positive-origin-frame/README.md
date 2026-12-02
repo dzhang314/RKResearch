@@ -1,0 +1,3 @@
+# Positive raw numerical origin dimension in the high-zero aligned stable minimum chart
+
+For at least six original physical zeros and a positive raw numerical-to-pure E6 debit, earn the delayed chart and the true length-two head with original raw three-core. The fixed Legendre polynomial yields the living equation L6(c)+wQ(c)=0 and identical nonzero w amplitudes at every living unit. The actual terminal-reading weighted quintic complements the true four-dimensional h bank; the raw h mask has at most three active labels. Does not assume the six-zero mask saturates or claim a second unit is impossible. Exact Lean 4.36.0 source/fresh 2.317s/1.189s, standard only.

@@ -1,0 +1,36 @@
+ERK12WidthEighteenMinimumStableOriginFrame
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_aligned_stable_positive_origin_frame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.minimum_stable_origin_unit_amplitudes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.317s
+user	0m1.902s
+sys	0m0.408s
+AuditERK12WidthEighteenMinimumStableOriginFrame
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_aligned_stable_positive_origin_frame.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  {t : Fin 18} (last : RKResearch.Certified.Graded.Reverse.LastActive b t)
+  (first : RKResearch.Certified.Graded.Reverse.firstSeed A b = 0)
+  (same :
+    RKResearch.Certified.Graded.zeroSpace A 5 ⊓ ghostSpace b = RKResearch.Certified.Graded.zeroSpace A 6 ⊓ ghostSpace b)
+  (many : 6 ≤ (physicalZeroSites b).card)
+  (debit : WidthGhostRank A b 6 < Module.finrank K ↥(ghostSpace b ⊓ RKResearch.Certified.Graded.treeSpace A 6)) :
+  ∃ U w, MinimumStableOriginFrame A b t U w
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_aligned_stable_positive_origin_frame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.minimum_stable_origin_unit_amplitudes.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} {t i : Fin 18} {U : Submodule K (Fin 18 → K)}
+  {w : Fin 18 → K} (F : MinimumStableOriginFrame A b t U w) (last : RKResearch.Certified.Graded.Reverse.LastActive b t)
+  (bi : b i ≠ 0) (unit : RKResearch.Certified.Graded.nodes A i = 1) : w i = w t
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.minimum_stable_origin_unit_amplitudes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.189s
+user	0m0.884s
+sys	0m0.301s

@@ -1,0 +1,10 @@
+ 4 stages  diagonal 0  ranks  2-> 3  first tree order  3  contrast 2
+ 4 stages  diagonal 2  ranks  2-> 3  first tree order  3  contrast 2
+ 7 stages  diagonal 0  ranks  6-> 7  first tree order  7  contrast 8
+ 7 stages  diagonal 2  ranks  6-> 7  first tree order  7  contrast 8
+10 stages  diagonal 0  ranks  9->10  first tree order 15  contrast 128
+10 stages  diagonal 2  ranks  9->10  first tree order 15  contrast 128
+13 stages  diagonal 0  ranks 12->13  first tree order 31  contrast 32768
+13 stages  diagonal 2  ranks 12->13  first tree order 31  contrast 32768
+16 stages  diagonal 0  ranks 15->16  first tree order 63  contrast 2147483648
+16 stages  diagonal 2  ranks 15->16  first tree order 63  contrast 2147483648

@@ -1,0 +1,5 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-solitary-gap-exclusion 8
+Verified 1 direct mathematical endpoint manifests and all entries.
+202751 720 fixed fifth placements; 3600 algebraic opening/fifth contacts; fixed diagonal, G(s), zero-tap determinant norm products 27158 75740 9903
+202987 720 fixed fifth placements; 3600 algebraic opening/fifth contacts; fixed diagonal, G(s), zero-tap determinant norm products 181650 58722 184367
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-solitary-gap-exclusion exact replay byte-matched

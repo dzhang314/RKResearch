@@ -1,0 +1,28 @@
+ERK12WidthEighteenCyclicFibres
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_cyclic_no_local_annihilator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_cyclic_full_fibre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_cyclic_core_silent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m9.921s
+user	0m9.407s
+sys	0m0.485s
+AuditERK12WidthEighteenCyclicFibres
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_cyclic_no_local_annihilator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_cyclic_full_fibre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_cyclic_core_silent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.087s
+user	0m0.755s
+sys	0m0.326s

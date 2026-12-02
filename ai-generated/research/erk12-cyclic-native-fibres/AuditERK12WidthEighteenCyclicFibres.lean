@@ -1,0 +1,7 @@
+module
+
+import ERK12WidthEighteenCyclicFibres
+
+#print axioms RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_cyclic_no_local_annihilator
+#print axioms RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_cyclic_full_fibre
+#print axioms RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_cyclic_core_silent

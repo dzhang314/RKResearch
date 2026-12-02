@@ -1,0 +1,7 @@
+# Native free single-clock fibres and a silent invariant core in the cyclic chart
+
+At the actual cyclic minimum of strict ordinary ERK12 width eighteen over a characteristic-zero field, the full sixth numerical space has no nonzero clock-localized annihilator. The numerical fifth space can therefore prescribe every original coordinate simultaneously on an arbitrary single whole numerical clock fibre. This proves actual existence of a numerical column in E5, not a rule allowing distinct clocks to be assigned simultaneously. Any clock-invariant subspace of the true pure F5 vanishes at every physical coordinate where either the original b entry or the original first seed is nonzero. No shrinking, pooling of original output weights, or reverse order is asserted.
+
+The two sources compile in order ERK12WidthEighteenCyclicFibres, then its independent fresh-import audit. Native Lean 4.36.0 (611c117b) with Mathlib fc4f59e; default logical limits, -j1 -M2200, 30s per file, no restore with public dependency objects already present. Exact measured times 9.921s and 1.087s. All three exported endpoints audit only propext, Classical.choice, Quot.sound in both processes. ARTIFACT_SHA256.txt identifies the accepted scratch artifacts, which are not included.
+
+This module does not itself identify the converse core mask, establish twelve active clocks, or close the cyclic branch. Those steps remain separately written or await their own native joins.

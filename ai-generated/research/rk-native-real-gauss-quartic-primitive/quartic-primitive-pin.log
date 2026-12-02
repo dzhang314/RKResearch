@@ -1,0 +1,20 @@
+ERK12WidthEighteenRealGaussQuarticPrimitive
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.real_legendre_six_quartic_primitive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.743s
+user	0m1.246s
+sys	0m0.489s
+AuditERK12WidthEighteenRealGaussQuarticPrimitive
+RKResearch.Certified.Graded.ERK12.WidthEighteen.real_legendre_six_quartic_primitive (T : Finset ℝ) (x : ℝ)
+  (four : T.card = 4) (roots : ∀ a ∈ T, Polynomial.eval a (minimumLegendreSix ℝ) = 0)
+  (target : Polynomial.eval x (minimumLegendreSix ℝ) = 0) :
+  Polynomial.eval x (RKResearch.Certified.Graded.primitive (Polynomial.X * RKCert.Endpoint.nodalHull T)) ≠ 0
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.real_legendre_six_quartic_primitive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.339s
+user	0m0.896s
+sys	0m0.429s

@@ -1,0 +1,7 @@
+module
+
+import ERK12WidthEighteenTerminalPairProjection
+
+#print axioms RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_nonunit_terminal_projection
+#print axioms RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_cyclic_nonunit_last_two_abscissae_distinct
+#print axioms RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_one_clock_nonunit_penultimate_tap_ne_zero

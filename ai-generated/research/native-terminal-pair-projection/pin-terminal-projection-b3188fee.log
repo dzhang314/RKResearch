@@ -1,0 +1,28 @@
+ERK12WidthEighteenTerminalPairProjection
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_nonunit_terminal_projection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_cyclic_nonunit_last_two_abscissae_distinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_one_clock_nonunit_penultimate_tap_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.847s
+user	0m1.206s
+sys	0m0.533s
+AuditERK12WidthEighteenTerminalPairProjection
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_nonunit_terminal_projection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_cyclic_nonunit_last_two_abscissae_distinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_one_clock_nonunit_penultimate_tap_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m0.992s
+user	0m0.693s
+sys	0m0.296s

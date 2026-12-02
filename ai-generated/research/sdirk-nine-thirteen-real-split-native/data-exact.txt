@@ -1,0 +1,2 @@
+two literal root-bracket endpoint signs +,−; coarse-box discriminant enclosures (millionths) [('h1', [8000000, 8000000]), ('h2', [34505397, 34506401]), ('h4', [12423227, 12431757]), ('h5', [4954389, 4956419]), ('h6', [586977, 588461])]
+self-check actual archive to Lean source bytes 38661

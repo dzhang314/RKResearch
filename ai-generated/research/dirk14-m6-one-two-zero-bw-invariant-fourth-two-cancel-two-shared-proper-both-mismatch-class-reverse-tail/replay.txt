@@ -1,0 +1,3 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-proper-both-mismatch-cut 6
+Verified 1 direct mathematical endpoint manifests and all entries.
+both-mismatch original physical-cut parent: exact replay byte-matched

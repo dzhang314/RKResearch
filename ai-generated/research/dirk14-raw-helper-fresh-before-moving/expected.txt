@@ -1,0 +1,5 @@
+Symbolic determinant identity gives the quadratic primitive remainder under the actual symmetric cubic.
+r=1/2 u=1/5: exact signed seven, 42 D and 21 marked original checks plus raw r-column grade.
+r=3/7 u=1/5: exact signed seven, 42 D and 21 marked original checks plus raw r-column grade.
+r=1/2 u=3/16: exact signed seven, 42 D and 21 marked original checks plus raw r-column grade.
+The r move and u move are distinct actual controls; no signed scalar rule or next physical row is asserted.

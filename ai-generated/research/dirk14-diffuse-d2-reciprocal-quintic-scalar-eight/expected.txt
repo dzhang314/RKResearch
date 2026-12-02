@@ -1,0 +1,5 @@
+Exhaustive fixed real Jacobi root brackets; original guarded old orientation has strict IVT crossing.
+Fourteen signed live scalar sites, all scalar moments through degree thirteen, and strict size-fifteen scalar defect.
+Actual eight with 56 original scalar comparisons, 4 grade-ten and 4 full grade-nine inputs; live fourth grade-nine direction and physical eighth input pivot.
+Original moving old 72 reads, 200 profiles, rank and copy guards passed, with first-forward null and three live unused second-forward divisors.
+No ninth, complete forward restore, or full rooted order asserted.

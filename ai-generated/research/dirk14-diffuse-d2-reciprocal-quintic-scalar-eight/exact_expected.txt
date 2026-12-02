@@ -1,0 +1,2 @@
+Exact Laurent division at five contacts derives the full degree-four outputs and all four original eighth actions.
+Exact Jacobi pencil, signed scalar functional, and all seven cardinal moment identities passed.

@@ -1,0 +1,3 @@
+Exact slope and signed height-ratio equation with guarded donor pivots.
+Original scalar residual is a live rational factor times the square of the excluded helper collision.
+At least one of D4 or the original M H response births the pure z vertical already in W9.

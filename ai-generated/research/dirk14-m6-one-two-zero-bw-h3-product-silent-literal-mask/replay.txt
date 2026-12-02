@@ -1,0 +1,5 @@
+dirk14-m6-one-two-zero-bw-h3-headed-two-cut-exits 7
+dirk14-m6-one-two-zero-bw-h3-headed-nonclass-cut 6
+dirk14-m6-original-low-core-exits 8
+Verified 3 direct mathematical endpoint manifests and all entries.
+two-stage exact samples, half-clock obstructions, x repeats, mask repeats 180 10 30 28

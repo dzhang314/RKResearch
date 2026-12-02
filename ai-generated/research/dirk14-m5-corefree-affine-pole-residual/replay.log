@@ -1,0 +1,104 @@
+
+--- dirk14-m5-corefree-local-grade-nine-refund ---
+README.md: OK
+
+--- dirk14-m5-corefree-cubic-hiding ---
+README.md: OK
+replay.py: OK
+replay.log: OK
+exact rational Jacobi/Legendre identities; split roots [228, 425, 610, 752, 937, 1134]
+ordered q-zero cardinal triples: 120; product 305 modulo 1361
+root-triple / reflected pivot tests: 80; product 1272 modulo 1361
+fixed two-proper + terminal quartic six-read tests: 30; product 520 modulo 1361
+
+--- dirk14-m5-corefree-hidden-rank-branches ---
+README.md: OK
+replay.sh: OK
+replay.log: OK
+
+--- dirk14-m4-invariant-fourth-five-head ---
+README.md: OK
+replay.py: OK
+replay.log: OK
+FiveNestedScalar.lean: OK
+lean.log: OK
+nested recurrence slope, literal donor doubling and Simpson moments passed
+
+--- dirk14-m4-invariant-fourth-physical-prefix ---
+README.md: OK
+
+--- dirk14-m4-invariant-fourth-corefree-active-zero ---
+README.md: OK
+replay.py: OK
+replay.log: OK
+ActiveZeroScalar.lean: OK
+lean.log: OK
+exact Jacobi leakage, 720 root/divisor contacts (product 708 mod 1237), and active-zero slope passed
+
+--- dirk14-m4-corefree-first-five-exclusion ---
+README.md: OK
+replay.py: OK
+replay.log: OK
+FirstFiveScalar.lean: OK
+lean.log: OK
+quintic:
+determinant valuation lower bounds (p-independent): [(8, 6, 4, 3), (10, 6, 3, 3)]
+split 1237 omitted root 184 residual degrees 15 20 resultant 947
+split 1237 omitted root 435 residual degrees 15 20 resultant 652
+split 1237 omitted root 507 residual degrees 15 20 resultant 538
+split 1237 omitted root 731 residual degrees 15 20 resultant 383
+split 1237 omitted root 803 residual degrees 15 20 resultant 833
+split 1237 omitted root 1054 residual degrees 15 20 resultant 355
+products [two residual leading coefficients, coprimality resultant] 1237 [583, 1098, 47]
+split 1361 omitted root 228 residual degrees 15 20 resultant 1098
+split 1361 omitted root 425 residual degrees 15 20 resultant 633
+split 1361 omitted root 610 residual degrees 15 20 resultant 495
+split 1361 omitted root 752 residual degrees 15 20 resultant 590
+split 1361 omitted root 937 residual degrees 15 20 resultant 331
+split 1361 omitted root 1134 residual degrees 15 20 resultant 858
+products [two residual leading coefficients, coprimality resultant] 1361 [1159, 852, 143]
+quartic:
+determinant valuation lower bounds (p-independent): [(6, 2, 0, 1), (8, 2, 0, 1)]
+quartic products [two residual leading coefficients, coprimality resultant] 1237 [359, 277, 622]
+quartic products [two residual leading coefficients, coprimality resultant] 1361 [597, 183, 726]
+
+--- dirk14-m4-corefree-affine-sixth-exclusion ---
+README.md: OK
+replay.py: OK
+replay.log: OK
+SixthScalar.lean: OK
+lean.log: OK
+exact symbolic cubic, discriminant, next-debut, four primitive and cleared-row identities: OK
+characteristic-zero determinant valuation lower bounds [(4, 2, 3, 1), (4, 2, 3, 1)]
+split 1237 omitted root 184 gates [1223, 1111, 625, 141, 350]
+split 1237 omitted root 435 gates [1219, 279, 785, 28, 58]
+split 1237 omitted root 507 gates [626, 1026, 834, 455, 422]
+split 1237 omitted root 731 gates [979, 220, 765, 4, 331]
+split 1237 omitted root 803 gates [188, 1070, 856, 1236, 125]
+split 1237 omitted root 1054 gates [657, 856, 641, 157, 1117]
+affine-sixth products 1237 [1233, 187, 1039, 422, 498]
+split 1361 omitted root 228 gates [417, 447, 1215, 1142, 117]
+split 1361 omitted root 425 gates [469, 368, 687, 258, 1124]
+split 1361 omitted root 610 gates [1080, 440, 1223, 484, 46]
+split 1361 omitted root 752 gates [211, 1017, 54, 524, 1215]
+split 1361 omitted root 937 gates [1072, 1254, 639, 1169, 1108]
+split 1361 omitted root 1134 gates [288, 81, 30, 477, 1323]
+affine-sixth products 1361 [168, 1237, 496, 685, 269]
+
+--- dirk14-m4-rank-three-corefree-anchored-quartic ---
+README.md: OK
+replay.py: OK
+QuarticContact.lean: OK
+replay.log: OK
+lean.log: OK
+split 1237: all 90 quartic/clean-contact determinants nonzero; product 582
+split 1361: all 90 quartic/clean-contact determinants nonzero; product 798
+
+--- dirk14-m4-rank-three-corefree-omitted-clock ---
+README.md: OK
+replay.py: OK
+OmittedClock.lean: OK
+replay.log: OK
+lean.log: OK
+split 1237: 30 nonzero forward and reflected quartic contacts; product 1036
+split 1361: 30 nonzero forward and reflected quartic contacts; product 1195

@@ -1,0 +1,8 @@
+module
+
+import ERK12WidthEighteenCyclicRealClosure
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check actual_real_width_eighteen_minimum_cyclic_false
+#print axioms actual_real_width_eighteen_minimum_cyclic_false

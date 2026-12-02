@@ -1,0 +1,2 @@
+Original separated monomial propagation and equal-share physical pooling need no new height division.
+The scalar degree-eight moment has positive definite X^4 Gram pairing; the two original old sites are B2 zeros.

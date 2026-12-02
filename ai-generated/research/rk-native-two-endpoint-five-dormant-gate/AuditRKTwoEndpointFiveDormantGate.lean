@@ -1,0 +1,6 @@
+module
+import RKTwoEndpointFiveDormantGate
+#check RKResearch.Certified.Graded.ERK12.WidthEighteen.real_two_endpoint_jacobi_five_nodal_hull
+#print axioms RKResearch.Certified.Graded.ERK12.WidthEighteen.real_two_endpoint_jacobi_five_nodal_hull
+#check RKResearch.Certified.Graded.ERK12.WidthEighteen.real_five_dormant_two_endpoint_marks_false
+#print axioms RKResearch.Certified.Graded.ERK12.WidthEighteen.real_five_dormant_two_endpoint_marks_false

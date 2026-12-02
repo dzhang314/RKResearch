@@ -1,0 +1,48 @@
+RKTwoEndpointFiveDormantGate
+RKTwoEndpointFiveDormantGate.lean:118:51: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+RKTwoEndpointFiveDormantGate.lean:118:51: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.real_two_endpoint_jacobi_five_nodal_hull' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.real_five_dormant_two_endpoint_marks_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.824s
+user	0m2.187s
+sys	0m0.618s
+AuditRKTwoEndpointFiveDormantGate
+RKResearch.Certified.Graded.ERK12.WidthEighteen.real_two_endpoint_jacobi_five_nodal_hull :
+  ∃ S,
+    S.card = 5 ∧
+      (∀ (x : ℝ),
+          x ∈ S ↔ Polynomial.eval x (RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndpointJacobiFive ℝ) = 0) ∧
+        RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndpointJacobiFive ℝ =
+          Polynomial.C 132 * RKCert.Endpoint.nodalHull S
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.real_two_endpoint_jacobi_five_nodal_hull' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.real_five_dormant_two_endpoint_marks_false (D : Finset ℝ)
+  (fD : D.card = 5) (origin : 0 ∈ D) (one : 1 ∈ D) {P : Polynomial ℝ} (pn : P ≠ 0) (pd : P.natDegree ≤ 3)
+  (unit :
+    ∀ (k : Fin 4),
+      Polynomial.eval 1
+          (RKResearch.Certified.Graded.primitive (Polynomial.X ^ ↑k * (P * RKCert.Endpoint.nodalHull D))) =
+        0)
+  (roots :
+    ∀ z ∈ D,
+      z ≠ 0 → z ≠ 1 → Polynomial.eval z (RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndpointJacobiFive ℝ) = 0)
+  {x : ℝ} (hx : x ∈ D) (x0 : x ≠ 0)
+  (first : Polynomial.eval x (RKResearch.Certified.Graded.primitive (Polynomial.X * P)) = 0)
+  (second : Polynomial.eval x (RKResearch.Certified.Graded.primitive (Polynomial.X ^ 2 * P)) = 0) : False
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.real_five_dormant_two_endpoint_marks_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.146s
+user	0m0.802s
+sys	0m0.345s

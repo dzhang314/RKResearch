@@ -1,0 +1,26 @@
+RKTwoEndpointJacobiAtOneDet
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.two_endpoint_one_tape' depends on axioms: [propext]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.real_two_endpoint_jacobi_pair_unit_primitive_det_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.509s
+user	0m2.086s
+sys	0m0.420s
+AuditRKTwoEndpointJacobiAtOneDet
+RKResearch.Certified.Graded.ERK12.WidthEighteen.real_two_endpoint_jacobi_pair_unit_primitive_det_ne_zero {a b : ℝ}
+  (ha : Polynomial.eval a (RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndpointJacobiFive ℝ) = 0)
+  (hb : Polynomial.eval b (RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndpointJacobiFive ℝ) = 0) :
+  have V := (Polynomial.X - Polynomial.C a) * (Polynomial.X - Polynomial.C b);
+  have m₁ := Polynomial.eval 1 (RKResearch.Certified.Graded.primitive (Polynomial.X * V));
+  have m₂ := Polynomial.eval 1 (RKResearch.Certified.Graded.primitive (Polynomial.X ^ 2 * V));
+  have m₃ := Polynomial.eval 1 (RKResearch.Certified.Graded.primitive (Polynomial.X ^ 3 * V));
+  m₁ * m₃ - m₂ ^ 2 ≠ 0
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.two_endpoint_one_tape' depends on axioms: [propext]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.real_two_endpoint_jacobi_pair_unit_primitive_det_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.379s
+user	0m1.046s
+sys	0m0.329s

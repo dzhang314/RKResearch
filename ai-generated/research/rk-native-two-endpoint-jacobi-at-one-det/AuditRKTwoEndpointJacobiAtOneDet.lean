@@ -1,0 +1,5 @@
+module
+import RKTwoEndpointJacobiAtOneDet
+#check RKResearch.Certified.Graded.ERK12.WidthEighteen.real_two_endpoint_jacobi_pair_unit_primitive_det_ne_zero
+#print axioms RKResearch.Certified.Graded.ERK12.WidthEighteen.two_endpoint_one_tape
+#print axioms RKResearch.Certified.Graded.ERK12.WidthEighteen.real_two_endpoint_jacobi_pair_unit_primitive_det_ne_zero

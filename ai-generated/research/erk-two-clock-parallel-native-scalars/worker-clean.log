@@ -1,0 +1,27 @@
+RKClockEigenDrops
+'RKResearch.Certified.Graded.Reverse.clock_eigen_drops_one_rank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m3.694s
+user	0m1.480s
+sys	0m1.010s
+ERKThreeAdjointPenultimate
+'RKResearch.Certified.Graded.Reverse.three_collinear_adjoints_penultimate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.609s
+user	0m0.891s
+sys	0m0.388s
+AuditERKTwoClockParallelScalars
+'RKResearch.Certified.Graded.Reverse.clock_eigen_drops_one_rank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.three_collinear_adjoints_penultimate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.128s
+user	0m0.670s
+sys	0m0.348s

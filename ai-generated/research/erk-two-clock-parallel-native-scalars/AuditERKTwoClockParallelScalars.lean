@@ -1,0 +1,7 @@
+module
+import RKClockEigenDrops
+import ERKThreeAdjointPenultimate
+
+open RKResearch.Certified.Graded.Reverse
+#print axioms clock_eigen_drops_one_rank
+#print axioms three_collinear_adjoints_penultimate

@@ -1,0 +1,3 @@
+# Paid cubic functional on a strict final three-position tail
+
+A strict matrix enlarges a literal zero prefix by one position per application. Over any characteristic-zero field, ordinary order eleven independently evaluates the cubic reflected output functional on the genuine seventh tree space. Consequently that reflected output functional vanishes on every seventh-grade column supported in the last three physical positions. This uses ordinary order eleven on the cropped tableau, not an unearned ordinary order-twelve assumption. Bounded Lean 4.36.0 source and fresh-import audits passed with standard axioms only.

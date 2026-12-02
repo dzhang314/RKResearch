@@ -1,0 +1,38 @@
+ERKPaidCubicTail
+'RKResearch.Certified.Graded.Reverse.strict_mat_adds_one_zero_prefix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.order_eleven_cubic_tail_payment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.order_eleven_paid_cubic_last_three_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.932s
+user	0m1.445s
+sys	0m0.462s
+AuditERKPaidCubicTail
+RKResearch.Certified.Graded.Reverse.order_eleven_cubic_tail_payment.{u_1} {K : Type u_1} [Field K] {n : ℕ}
+  {A : Matrix (Fin n) (Fin n) K} {b u : Fin n → K} [CharZero K] (h : RKResearch.HasOrder 11 A b)
+  (hu : u ∈ RKResearch.Certified.Graded.treeSpace A 7) :
+  6 * (RKResearch.Certified.Graded.ERK11PaidPrefix.tap A b 3) u =
+    (RKResearch.Certified.Graded.row (RKResearch.Certified.Graded.reflectedStageWeight A b 3)) u
+RKResearch.Certified.Graded.Reverse.order_eleven_paid_cubic_last_three_zero.{u_1} {K : Type u_1} [Field K] {n : ℕ}
+  {A : Matrix (Fin n) (Fin n) K} {b u : Fin n → K} [CharZero K] (h : RKResearch.HasOrder 11 A b)
+  (st : ∀ (i j : Fin n), i ≤ j → A i j = 0) (hu : u ∈ RKResearch.Certified.Graded.treeSpace A 7) (start : ℕ)
+  (endOfTail : n ≤ start + 3) (before : ∀ (i : Fin n), ↑i < start → u i = 0) :
+  (RKResearch.Certified.Graded.row (RKResearch.Certified.Graded.reflectedStageWeight A b 3)) u = 0
+'RKResearch.Certified.Graded.Reverse.strict_mat_adds_one_zero_prefix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.order_eleven_cubic_tail_payment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.order_eleven_paid_cubic_last_three_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.041s
+user	0m0.746s
+sys	0m0.290s

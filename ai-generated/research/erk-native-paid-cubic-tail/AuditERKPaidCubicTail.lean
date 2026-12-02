@@ -1,0 +1,8 @@
+module
+public import ERKPaidCubicTail
+open RKResearch.Certified.Graded.Reverse
+#check order_eleven_cubic_tail_payment
+#check order_eleven_paid_cubic_last_three_zero
+#print axioms strict_mat_adds_one_zero_prefix
+#print axioms order_eleven_cubic_tail_payment
+#print axioms order_eleven_paid_cubic_last_three_zero

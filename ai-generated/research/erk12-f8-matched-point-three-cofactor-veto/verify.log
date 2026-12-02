@@ -1,0 +1,4 @@
+Three genuine test polynomials: exact ten-node pairing rank 3; complement contains degree-nine representative
+Original degree-up-to-fifteen discrete sums represented by the exact five-row positive Gram solve
+Specialized P2 obstruction recovers shifted Jacobi Omega term, without degree-12 exactness
+Actual two-ear second quartic cross: -x**2*(2*x - 3)**2/16

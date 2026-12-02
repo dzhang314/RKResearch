@@ -1,0 +1,1 @@
+True repeated marks imply V=W=0 in the live quadratic case; the degree-six primitive identity then cancels to Y*p'=4*p.

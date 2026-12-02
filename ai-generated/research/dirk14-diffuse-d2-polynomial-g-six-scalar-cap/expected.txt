@@ -1,0 +1,4 @@
+Real Jacobi sextic and inverse-weight congruence, all fourteen signed live scalar sites and moments, all eleven proper cofactor contacts and strict next scalar defect.
+The original old-square primitive test is strictly nonzero even though the scalar cofactor layer exists.
+The optional old Jacobi foot vanishes exactly; the separate original old 72/200, rank, copy and ten restore-divisor guards all passed.
+No actual new tableau rows, full ordinary order or width claim.

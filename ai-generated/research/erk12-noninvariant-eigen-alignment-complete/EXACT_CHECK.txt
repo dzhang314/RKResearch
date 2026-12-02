@@ -1,0 +1,3 @@
+Exact certificate: 4*nu*(lambda - 2)*(lambda - nu)**2*(nu - 1)
+At nu=0: -k*lambda*(lambda - 1)
+Only normalized denominators: 2, 3, lambda-1, lambda-2; no division by k.

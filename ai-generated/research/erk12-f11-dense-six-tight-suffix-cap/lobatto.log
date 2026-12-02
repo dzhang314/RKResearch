@@ -1,0 +1,5 @@
+Lobatto7: exact orthogonality through degree four and five disjoint simple interior roots
+F11 fibre 0 -1 : all 20 ordered interior-node ratios separated by > 1/100
+F11 fibre 0 1 : opposite-sign nonzero contacts; no real rescaling puts both in (0,1)
+F11 fibre 1 -1 : all 20 ordered interior-node ratios separated by > 1/100
+F11 fibre 1 1 : opposite-sign nonzero contacts; no real rescaling puts both in (0,1)

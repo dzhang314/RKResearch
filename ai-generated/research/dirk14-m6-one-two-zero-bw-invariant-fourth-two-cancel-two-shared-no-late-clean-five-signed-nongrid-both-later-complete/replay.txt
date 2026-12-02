@@ -1,0 +1,5 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-signed-nongrid-outside-cap 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-signed-nongrid-one-interposed 7
+Verified 2 direct mathematical endpoint manifests and all entries.
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-signed-nongrid-outside-cap exact replay byte-matched
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-signed-nongrid-one-interposed exact replay byte-matched

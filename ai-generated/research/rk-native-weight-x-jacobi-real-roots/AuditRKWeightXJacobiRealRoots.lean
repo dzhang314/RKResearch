@@ -1,0 +1,10 @@
+module
+
+import RKWeightXJacobiRealRoots
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check real_weight_x_jacobi_five_exact_boxes
+#print axioms real_weight_x_jacobi_five_exact_boxes
+#check real_weight_x_jacobi_pair_first_primitive_ne_zero
+#print axioms real_weight_x_jacobi_pair_first_primitive_ne_zero

@@ -1,0 +1,35 @@
+RKWeightXJacobiRealRoots
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.real_weight_x_jacobi_five_exact_boxes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.real_weight_x_jacobi_pair_first_primitive_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m8.472s
+user	0m3.836s
+sys	0m1.641s
+AuditRKWeightXJacobiRealRoots
+RKResearch.Certified.Graded.ERK12.WidthEighteen.real_weight_x_jacobi_five_exact_boxes :
+  ∃ z,
+    StrictMono z ∧
+      (∀ (i : Fin 5),
+          realWeightXJacobiLo i < z i ∧ z i < realWeightXJacobiHi i ∧ Polynomial.eval (z i) (weightXJacobiFive ℝ) = 0) ∧
+        ∀ (x : ℝ), Polynomial.eval x (weightXJacobiFive ℝ) = 0 ↔ ∃ i, z i = x
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.real_weight_x_jacobi_five_exact_boxes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.real_weight_x_jacobi_pair_first_primitive_ne_zero {a b x : ℝ}
+  (ha : Polynomial.eval a (weightXJacobiFive ℝ) = 0) (hb : Polynomial.eval b (weightXJacobiFive ℝ) = 0)
+  (hx : Polynomial.eval x (weightXJacobiFive ℝ) = 0) :
+  Polynomial.eval x
+      (RKResearch.Certified.Graded.primitive
+        (Polynomial.X * ((Polynomial.X - Polynomial.C a) * (Polynomial.X - Polynomial.C b)))) ≠
+    0
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.real_weight_x_jacobi_pair_first_primitive_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.289s
+user	0m0.899s
+sys	0m0.592s

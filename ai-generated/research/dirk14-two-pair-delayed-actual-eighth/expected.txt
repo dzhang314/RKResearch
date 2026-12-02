@@ -1,0 +1,4 @@
+Exact separated nonquartic fifth is paid, and all three true shifted primitives vanish at its later unequal repeat.
+Literal orientation +1, height multiple 2: all 80 original comparisons; live unequal split, zero seventh and eighth self.
+Literal orientation -1, height multiple 2: all 80 original comparisons; live unequal split, zero seventh and eighth self.
+Literal orientation +1, height multiple 3: all 80 original comparisons; live unequal split, zero seventh and eighth self.

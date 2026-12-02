@@ -1,0 +1,17 @@
+module
+public import RKAffineCoordinateRoom
+
+open RKResearch.Certified.Graded
+
+#check mem_affineColumns_iff
+#check finrank_affineColumns_le_two
+#check finrank_affineColumns_eq_two
+#check affineColumns_mul_closed_of_two_values
+#check three_values_of_affine_not_mul_closed
+#check row_zero_at_of_quadratic_moments
+#print axioms mem_affineColumns_iff
+#print axioms finrank_affineColumns_le_two
+#print axioms finrank_affineColumns_eq_two
+#print axioms affineColumns_mul_closed_of_two_values
+#print axioms three_values_of_affine_not_mul_closed
+#print axioms row_zero_at_of_quadratic_moments

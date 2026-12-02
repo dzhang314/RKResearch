@@ -1,0 +1,32 @@
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_nonaligned_ninth_quartic_multipliers.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (nonaligned : RKResearch.Certified.Graded.Reverse.firstSeed A b ≠ 0)
+  (stable :
+    Submodule.map (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.nodes A))
+        (RKResearch.Certified.Graded.Reverse.annih (RKResearch.Certified.Graded.treeSpace A 9)) ≤
+      RKResearch.Certified.Graded.Reverse.annih (RKResearch.Certified.Graded.treeSpace A 9))
+  (u : Fin 18 → K) :
+  u ∈ RKResearch.Certified.Graded.treeSpace A 4 →
+    ∀ v ∈ RKResearch.Certified.Graded.treeSpace A 9, u * v ∈ RKResearch.Certified.Graded.treeSpace A 9
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_nonaligned_ninth_eigen_products.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0)
+  (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (nonaligned : RKResearch.Certified.Graded.Reverse.firstSeed A b ≠ 0) {x : K}
+  (eigen :
+    (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.nodes A))
+        (RKResearch.Certified.Graded.Reverse.firstSeed A b) =
+      x • RKResearch.Certified.Graded.Reverse.firstSeed A b)
+  (u : Fin 18 → K) :
+  u ∈ RKResearch.Certified.Graded.treeSpace A 9 →
+    ∀ v ∈ RKResearch.Certified.Graded.treeSpace A 9, u * v ∈ RKResearch.Certified.Graded.treeSpace A 10
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_nonaligned_ninth_quartic_multipliers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_nonaligned_ninth_eigen_products' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.392s
+user	0m1.028s
+sys	0m0.361s

@@ -1,0 +1,27 @@
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_quartic_three_pure_quintic_fibre_affine.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f4 : WidthPureRank A 4 = 3)
+  (f6 : WidthPureRank A 6 = 6) :
+  ∃ w ∈ RKResearch.Certified.Graded.zeroSpace A 5,
+    ∀ (x : K),
+      ∀ v ∈ RKResearch.Certified.Graded.zeroSpace A 5,
+        ∃ u ∈ RKResearch.Certified.Graded.zeroSpace A 4,
+          ∃ a, ∀ (i : Fin 18), RKResearch.Certified.Graded.nodes A i = x → v i = u i + a * w i
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_quartic_three_quintic_fibre_affine.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0)
+  (ho : RKResearch.HasOrder 12 A b) (f4 : WidthPureRank A 4 = 3) (f6 : WidthPureRank A 6 = 6) :
+  ∃ w ∈ RKResearch.Certified.Graded.treeSpace A 5,
+    ∀ (x : K),
+      ∀ v ∈ RKResearch.Certified.Graded.treeSpace A 5,
+        ∃ u ∈ RKResearch.Certified.Graded.treeSpace A 4,
+          ∃ a, ∀ (i : Fin 18), RKResearch.Certified.Graded.nodes A i = x → v i = u i + a * w i
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_quartic_three_pure_quintic_fibre_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_quartic_three_quintic_fibre_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.208s
+user	0m0.852s
+sys	0m0.352s

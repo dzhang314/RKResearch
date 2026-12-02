@@ -1,0 +1,9 @@
+module
+public import ERK12WidthEighteenFeatureMultipliers
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check actual_nonaligned_ninth_quartic_multipliers
+#check actual_nonaligned_ninth_eigen_products
+#print axioms actual_nonaligned_ninth_quartic_multipliers
+#print axioms actual_nonaligned_ninth_eigen_products

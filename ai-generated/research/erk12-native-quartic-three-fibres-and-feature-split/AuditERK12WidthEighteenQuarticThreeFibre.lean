@@ -1,0 +1,9 @@
+module
+public import ERK12WidthEighteenQuarticThreeFibre
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check actual_quartic_three_pure_quintic_fibre_affine
+#check actual_quartic_three_quintic_fibre_affine
+#print axioms actual_quartic_three_pure_quintic_fibre_affine
+#print axioms actual_quartic_three_quintic_fibre_affine

@@ -1,0 +1,22 @@
+RKResearch.Certified.Graded.profileIndicator_mul_mem.{u_1} {K : Type u_1} [Field K] {n : ℕ}
+  {F X : Submodule K (Fin n → K)} (stable : ∀ g ∈ F, ∀ v ∈ X, g * v ∈ X) (i : Fin n) {v : Fin n → K} (hv : v ∈ X) :
+  profileIndicator F i * v ∈ X
+RKResearch.Certified.Graded.mem_profileColumns_iff.{u_1} {K : Type u_1} [Field K] {n : ℕ}
+  {F X : Submodule K (Fin n → K)} (mask : ∀ (i : Fin n), ∀ v ∈ X, profileIndicator F i * v ∈ X) {w : Fin n → K} :
+  w ∈ X ↔ ∀ (x : ProfileSite F), (profileRestrict F x) w ∈ profileColumns F X x
+RKResearch.Certified.Graded.profileColumnEquiv.{u_1} {K : Type u_1} [Field K] {n : ℕ} {F X : Submodule K (Fin n → K)}
+  (mask : ∀ (i : Fin n), ∀ v ∈ X, profileIndicator F i * v ∈ X) : ↥X ≃ₗ[K] (x : ProfileSite F) → ↥(profileColumns F X x)
+RKResearch.Certified.Graded.finrank_annih_eq_sum_profileDeficits.{u_1} {K : Type u_1} [Field K] {n : ℕ}
+  {F X : Submodule K (Fin n → K)} (mask : ∀ (i : Fin n), ∀ v ∈ X, profileIndicator F i * v ∈ X) :
+  Module.finrank K ↥(Reverse.annih X) =
+    ∑ x, (Fintype.card (ProfileFibre F x) - Module.finrank K ↥(profileColumns F X x))
+'RKResearch.Certified.Graded.profileIndicator_mul_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.mem_profileColumns_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.profileColumnEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.finrank_annih_eq_sum_profileDeficits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.076s
+user	0m0.769s
+sys	0m0.303s

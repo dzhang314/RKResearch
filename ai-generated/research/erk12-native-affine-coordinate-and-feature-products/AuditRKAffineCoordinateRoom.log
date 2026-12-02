@@ -1,0 +1,31 @@
+RKResearch.Certified.Graded.mem_affineColumns_iff.{u_1, u_2} {K : Type u_1} {ι : Type u_2} [Field K] {w v : ι → K} :
+  v ∈ affineColumns w ↔ ∃ a d, ∀ (i : ι), v i = a + d * w i
+RKResearch.Certified.Graded.finrank_affineColumns_le_two.{u_1, u_2} {K : Type u_1} {ι : Type u_2} [Field K] [Fintype ι]
+  (w : ι → K) : Module.finrank K ↥(affineColumns w) ≤ 2
+RKResearch.Certified.Graded.finrank_affineColumns_eq_two.{u_1, u_2} {K : Type u_1} {ι : Type u_2} [Field K] [Fintype ι]
+  {w : ι → K} {i j : ι} (ne : w i ≠ w j) : Module.finrank K ↥(affineColumns w) = 2
+RKResearch.Certified.Graded.affineColumns_mul_closed_of_two_values.{u_1, u_2} {K : Type u_1} {ι : Type u_2} [Field K]
+  [Fintype ι] {w : ι → K} (x y : K) (cover : ∀ (i : ι), w i = x ∨ w i = y) (u : ι → K) :
+  u ∈ affineColumns w → ∀ v ∈ affineColumns w, u * v ∈ affineColumns w
+RKResearch.Certified.Graded.three_values_of_affine_not_mul_closed.{u_1, u_2} {K : Type u_1} {ι : Type u_2} [Field K]
+  [Fintype ι] {w : ι → K} (notClosed : ¬∀ u ∈ affineColumns w, ∀ v ∈ affineColumns w, u * v ∈ affineColumns w) :
+  ∃ i j k, w i ≠ w j ∧ w i ≠ w k ∧ w j ≠ w k
+RKResearch.Certified.Graded.row_zero_at_of_quadratic_moments.{u_1, u_2} {K : Type u_1} {ι : Type u_2} [Field K]
+  [Fintype ι] {w r : ι → K} (m0 : (row r) 1 = 0) (m1 : (row r) w = 0) (m2 : (row r) (w * w) = 0) (t : ι) (x y : K)
+  (tx : w t ≠ x) (ty : w t ≠ y) (cover : ∀ (i : ι), i ≠ t → w i = x ∨ w i = y) : r t = 0
+'RKResearch.Certified.Graded.mem_affineColumns_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.finrank_affineColumns_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.finrank_affineColumns_eq_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.affineColumns_mul_closed_of_two_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.three_values_of_affine_not_mul_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.row_zero_at_of_quadratic_moments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.059s
+user	0m0.747s
+sys	0m0.307s

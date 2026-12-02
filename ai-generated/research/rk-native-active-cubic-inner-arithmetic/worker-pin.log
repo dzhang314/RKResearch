@@ -1,0 +1,50 @@
+RKActiveCubicInnerArithmetic
+RKActiveCubicInnerArithmetic.lean:40:11: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+RKActiveCubicInnerArithmetic.lean:40:11: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.ActiveCubic.inner_det_tape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.ActiveCubic.inner_det_evaluation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.ActiveCubic.inner_evaluation_is_coefficient_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.441s
+user	0m2.105s
+sys	0m0.328s
+AuditRKActiveCubicInnerArithmetic
+RKResearch.Certified.Graded.ERK12.WidthEighteen.ActiveCubic.inner_det_tape (i : Fin 5) :
+  RKResearch.Certified.Arithmetic.IntegerBivariateTape.trim
+      (RKResearch.Certified.Arithmetic.SmallTapeDeterminants.det3With
+        RKResearch.Certified.Arithmetic.IntegerBivariateTape.add
+        RKResearch.Certified.Arithmetic.IntegerBivariateTape.sub
+        RKResearch.Certified.Arithmetic.IntegerBivariateTape.mul fun j => dormantMatrix (innerRows i j)) =
+    RKResearch.Certified.Arithmetic.IntegerBivariateTape.trim (innerDets i)
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.ActiveCubic.inner_det_tape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.ActiveCubic.inner_det_evaluation.{u_1} {R : Type u_1} [CommRing R]
+  (x u : R) (i : Fin 5) :
+  (Matrix.of fun j k =>
+        RKResearch.Certified.Arithmetic.IntegerBivariateTape.evaluate x u (dormantMatrix (innerRows i j) k)).det =
+    RKResearch.Certified.Arithmetic.IntegerBivariateTape.evaluate x u (innerDets i)
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.ActiveCubic.inner_det_evaluation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.ActiveCubic.inner_evaluation_is_coefficient_sum.{u_1} {R : Type u_1}
+  [CommRing R] (x u : R) (i : Fin 5) :
+  RKResearch.Certified.Arithmetic.IntegerBivariateTape.evaluate x u (innerDets i) =
+    ∑ j, RKResearch.Certified.Arithmetic.IntegerTape.evaluate x (coefficientRows i j) * u ^ ↑j
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.ActiveCubic.inner_evaluation_is_coefficient_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.204s
+user	0m0.834s
+sys	0m0.361s

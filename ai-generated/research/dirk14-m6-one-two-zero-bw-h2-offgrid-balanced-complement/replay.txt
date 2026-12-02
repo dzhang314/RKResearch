@@ -1,0 +1,11 @@
+dirk14-m6-one-two-zero-bw-h2-canceled-origin-unheaded-offgrid 6
+dirk14-m6-original-low-core-exits 8
+Verified 2 direct mathematical endpoint manifests and all entries.
+1237 linear/pair five-site and homogeneous/affine four-site guards 186 751 569 1069
+1237 balanced late affine-rank and Mobius denominator guards 114 452
+1361 linear/pair five-site and homogeneous/affine four-site guards 1091 155 997 1162
+1361 balanced late affine-rank and Mobius denominator guards 479 1347
+202751 linear/pair five-site and homogeneous/affine four-site guards 39458 13663 26933 43932
+202751 balanced late affine-rank and Mobius denominator guards 45339 171344
+202987 linear/pair five-site and homogeneous/affine four-site guards 28187 32264 106609 55203
+202987 balanced late affine-rank and Mobius denominator guards 84808 180565

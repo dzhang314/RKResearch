@@ -1,0 +1,3 @@
+Eight exact reciprocal-cubic diffuse rows, all live and distinct, with a nonzero eighth self and an independent eighth input pivot.
+All 56 actual scalar compares, four grade-ten and four grade-nine raw incoming families passed.
+True grade-ten rank two, true grade-nine rank four; sample signed weights only, no scalar attachment or full ordinary tableau.

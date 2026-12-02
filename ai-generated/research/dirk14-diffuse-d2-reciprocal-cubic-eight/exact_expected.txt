@@ -1,0 +1,2 @@
+Three exact quotient divisions, both triangular coefficient guards and all original equal/unequal-cofactor eighth conditions passed.
+The original fourth scalar factor proves the noncoincident low ingress.

@@ -1,0 +1,74 @@
+RKTwoEndedForwardCubicShape
+RKTwoEndedForwardCubicShape.lean:29:2: warning: Try this:
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+RKTwoEndedForwardCubicShape.lean:48:8: warning: automatically included section variable(s) unused in theorem `_private.RKTwoEndedForwardCubicShape.0.RKResearch.Certified.Graded.ERK12.WidthEighteen.degree_drop`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+RKTwoEndedForwardCubicShape.lean:58:8: warning: automatically included section variable(s) unused in theorem `_private.RKTwoEndedForwardCubicShape.0.RKResearch.Certified.Graded.ERK12.WidthEighteen.quadratic_degree`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+RKTwoEndedForwardCubicShape.lean:66:8: warning: automatically included section variable(s) unused in theorem `_private.RKTwoEndedForwardCubicShape.0.RKResearch.Certified.Graded.ERK12.WidthEighteen.cubic_degree`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+RKTwoEndedForwardCubicShape.lean:75:8: warning: automatically included section variable(s) unused in theorem `_private.RKTwoEndedForwardCubicShape.0.RKResearch.Certified.Graded.ERK12.WidthEighteen.quad_top`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+RKTwoEndedForwardCubicShape.lean:79:8: warning: automatically included section variable(s) unused in theorem `_private.RKTwoEndedForwardCubicShape.0.RKResearch.Certified.Graded.ERK12.WidthEighteen.cub_top`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.two_ended_forward_nonzero_not_linear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.two_ended_forward_monic_quadratic_shape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.two_ended_forward_monic_cubic_shape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m4.729s
+user	0m3.174s
+sys	0m0.996s
+AuditRKTwoEndedForwardCubicShape
+RKResearch.Certified.Graded.ERK12.WidthEighteen.two_ended_forward_monic_quadratic_shape.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] {P : Polynomial K} (pm : P.Monic) (pd : P.natDegree = 2) {x : K} (xn : x ≠ 0)
+  (paid : ∀ (k : Fin 2), Polynomial.eval x (RKResearch.Certified.Graded.primitive (Polynomial.X ^ (1 + ↑k) * P)) = 0) :
+  P = RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedForwardQuadratic x
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.two_ended_forward_nonzero_not_linear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.two_ended_forward_monic_quadratic_shape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.two_ended_forward_monic_cubic_shape.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] {P : Polynomial K} (pm : P.Monic) (pd : P.natDegree = 3) {x : K} (xn : x ≠ 0)
+  (paid : ∀ (k : Fin 2), Polynomial.eval x (RKResearch.Certified.Graded.primitive (Polynomial.X ^ (1 + ↑k) * P)) = 0) :
+  ∃ u, P = RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedForwardCubic x u
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.two_ended_forward_monic_cubic_shape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.179s
+user	0m0.819s
+sys	0m0.622s

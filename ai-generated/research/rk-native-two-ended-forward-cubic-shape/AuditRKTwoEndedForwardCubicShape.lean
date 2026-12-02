@@ -1,0 +1,7 @@
+module
+import RKTwoEndedForwardCubicShape
+#check RKResearch.Certified.Graded.ERK12.WidthEighteen.two_ended_forward_monic_quadratic_shape
+#print axioms RKResearch.Certified.Graded.ERK12.WidthEighteen.two_ended_forward_nonzero_not_linear
+#print axioms RKResearch.Certified.Graded.ERK12.WidthEighteen.two_ended_forward_monic_quadratic_shape
+#check RKResearch.Certified.Graded.ERK12.WidthEighteen.two_ended_forward_monic_cubic_shape
+#print axioms RKResearch.Certified.Graded.ERK12.WidthEighteen.two_ended_forward_monic_cubic_shape

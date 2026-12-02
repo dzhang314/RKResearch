@@ -1,0 +1,9 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-tail-rank 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-ghost-taps 9
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-raw16-exclusion 9
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-raw15-fixed-exclusion 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-raw15-fifth-closure 7
+dirk14-m6-one-two-zero-bw-nonlocal-saturated-head-fit 6
+Verified 6 direct mathematical endpoint manifests and all entries.
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-raw16-exclusion exact replay byte-matched
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-raw15-fifth-closure exact replay byte-matched

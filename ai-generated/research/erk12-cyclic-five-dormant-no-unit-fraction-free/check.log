@@ -1,0 +1,4 @@
+Exact two-mark normalization and three cleared backward identities passed.
+Quadratic case and cubic zero slope: one linear Hankel residue, exact coprimality in each case.
+Monic degree-four norm projections: 72/72, deflations 66/66, integer Bézout digits and degrees (3137, 65, 65)
+Exceptional x: exact rational Bézout gives v+5-6x, hence zero parameter slope.

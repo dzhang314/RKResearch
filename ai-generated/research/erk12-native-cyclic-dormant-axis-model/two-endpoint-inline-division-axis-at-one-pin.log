@@ -1,0 +1,43 @@
+ERK12WidthEighteenCyclicDormantAxisModel
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.dormant_axis_paid_model' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.807s
+user	0m1.121s
+sys	0m0.424s
+AuditERK12WidthEighteenCyclicDormantAxisModel
+RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.dormant_axis_paid_model.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b)
+  (f6 : RKResearch.Certified.Graded.ERK12.WidthEighteen.WidthPureRank A 6 = 6)
+  (nonaligned : RKResearch.Certified.Graded.Reverse.firstSeed A b ≠ 0)
+  (noEigen :
+    ∀ (a : K),
+      (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.firstSeed A b) ≠
+        a • RKResearch.Certified.Graded.Reverse.firstSeed A b)
+  (escape :
+    ¬Submodule.map (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.back A b 1) ≤
+        RKResearch.Certified.Graded.Reverse.back A b 1)
+  {r : ℕ} {U : Submodule K (Fin 18 → K)} {w : Fin 18 → K}
+  (M : RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame A b r U w) {i : Fin 18}
+  (quiet : RKResearch.Certified.Graded.Reverse.firstSeed A b i = 0) :
+  ∃ P,
+    P.natDegree ≤ 6 ∧
+      (∀ (j : Fin 18),
+          b j ≠ 0 →
+            RKResearch.Certified.Graded.Reverse.firstSeed A b j = 0 →
+              Polynomial.eval (RKResearch.Certified.Graded.nodes A j) P =
+                RKResearch.Certified.Graded.Reverse.coordinate i j) ∧
+        ∀ k ≤ 5,
+          Polynomial.eval 1 (RKResearch.Certified.Graded.primitive (Polynomial.X ^ k * P)) =
+            b i * RKResearch.Certified.Graded.nodes A i ^ k
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.dormant_axis_paid_model' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.195s
+user	0m0.856s
+sys	0m0.332s

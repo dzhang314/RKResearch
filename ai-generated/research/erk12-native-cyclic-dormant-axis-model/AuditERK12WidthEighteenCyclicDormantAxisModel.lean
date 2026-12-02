@@ -1,0 +1,4 @@
+module
+import ERK12WidthEighteenCyclicDormantAxisModel
+#check RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.dormant_axis_paid_model
+#print axioms RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.dormant_axis_paid_model

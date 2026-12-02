@@ -1,0 +1,38 @@
+ERK12WidthEighteenAffineExceptionalParallel
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_affine_exceptional_parallel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m3.120s
+user	0m2.102s
+sys	0m0.722s
+AuditERK12WidthEighteenAffineExceptionalParallel
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_affine_exceptional_parallel.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} (floor : OrdinaryElevenNoWidthSixteen K)
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (no : ¬AlignedOrdinaryTwelveWidthEighteen K) {a d : Fin 16} (ad : a ≠ d) (θ : K) (choice : Fin 16 ⊕ K)
+  (same :
+    RKResearch.Certified.Graded.nodes A (RKResearch.Certified.Graded.Reverse.pairIn a) =
+      RKResearch.Certified.Graded.nodes A (RKResearch.Certified.Graded.Reverse.pairIn d))
+  (graph :
+    ∀ v ∈ RKResearch.Certified.Graded.treeSpace A 9,
+      RKResearch.Certified.Graded.Reverse.linearTailCopy (RKResearch.Certified.Graded.Reverse.affineReadbackRow a d θ)
+          (RKResearch.Certified.Graded.Reverse.affineTailTerminalReadback a d choice)
+          ((RKResearch.Certified.Graded.prefixRestrict ⋯) v) =
+        v)
+  (kernel :
+    AffineUnrepairedKernel A (RKResearch.Certified.Graded.Reverse.affineReadbackRow a d θ)
+      (RKResearch.Certified.Graded.Reverse.affineTailTerminalReadback a d choice))
+  (ingress : AffineMassIngress A b θ choice) :
+  have P := RKResearch.Certified.Graded.Reverse.affineReadbackRow a d θ;
+  have T := RKResearch.Certified.Graded.Reverse.affineTailTerminalReadback a d choice;
+  have w := RKResearch.Certified.Graded.Reverse.linearTailFold P T b;
+  w d = 0 ∨ w d + RKResearch.Certified.Graded.Reverse.affineTailQuadraticCoefficient θ choice b = 0 →
+    AffineExceptionalParallel A w (RKResearch.Certified.Graded.Reverse.linearTailPenultAdvance A P)
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_affine_exceptional_parallel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.606s
+user	0m0.999s
+sys	0m0.602s

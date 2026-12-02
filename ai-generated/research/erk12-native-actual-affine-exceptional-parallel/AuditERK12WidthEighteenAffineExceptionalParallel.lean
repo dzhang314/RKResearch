@@ -1,0 +1,5 @@
+module
+public import ERK12WidthEighteenAffineExceptionalParallel
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+#check actual_width_eighteen_affine_exceptional_parallel
+#print axioms actual_width_eighteen_affine_exceptional_parallel

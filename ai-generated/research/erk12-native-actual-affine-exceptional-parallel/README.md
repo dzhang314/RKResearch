@@ -1,0 +1,5 @@
+# The two raw last retained stages are live for either zero moment
+
+Over a characteristic-zero field, in the actual minimum-sextic width-eighteen order-twelve affine chart with no same-width alignment, assume either measured affine moment is zero. This proof uses the original, unrepaired, literal width-sixteen prefix. The three actual reflected rows on the exact raw kernel force the last two retained ordinary weights to be nonzero, their common reflected clock to be nonzero, and the physical incoming tap between them to vanish. The signed mass-balanced literal column is paid by the raw discrepancy kernel.
+
+For an anchor, original pure-quintic separation and the exact signed coordinate pairing rule out simultaneous zero discrepancy and weighted reflected clock (using the appropriate one of the two moment cases). For a non-anchor the same would force a genuine unused original stage, allowing original deletion or alignment. No full ordinary order-eleven hypothesis for this prefix is used. Both exact Lean 4.36.0 sources and fresh axiom audits passed with standard axioms only.

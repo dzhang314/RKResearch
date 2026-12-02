@@ -1,0 +1,6 @@
+direct two-fifth Gram determinant Laurent coefficient at order four; every lower coefficient literally zero 191 [11, 152, 156, 133, 6]
+literal aggregate whole-seven-site quartic equals original for 3 distinct products at each fixture 191
+literal free two-donor × three product sections; all 24 cubic and 35 quartic row entries equal, including true second and fourth collisions: 191 138 [('generic', (2, 3, 47, 1)), ('first-fourth', (2, 4, 58, 73)), ('second-fourth', (2, 4, 2, 167)), ('singleton-fourth', (2, 4, 32, 120)), ('singleton-second', (32, 46, 47, 1))]
+direct two-fifth Gram determinant Laurent coefficient at order four; every lower coefficient literally zero 233 [72, 27, 12, 192, 88]
+literal aggregate whole-seven-site quartic equals original for 3 distinct products at each fixture 233
+literal free two-donor × three product sections; all 24 cubic and 35 quartic row entries equal, including true second and fourth collisions: 233 35 [('generic', (2, 3, 47, 1)), ('first-fourth', (2, 3, 86, 221)), ('second-fourth', (2, 3, 2, 186)), ('singleton-fourth', (2, 3, 105, 43)), ('singleton-second', (105, 102, 47, 1))]

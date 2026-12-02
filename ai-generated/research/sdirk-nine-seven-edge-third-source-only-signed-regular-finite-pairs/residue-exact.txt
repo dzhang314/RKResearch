@@ -1,0 +1,6 @@
+full six base eliminants with all multiplicities 65537 [2640, 2640, 2280, 2580, 2580, 2580] [(1, 1), (1, 24), (2, 24), (3, 1), (4, 1), (11, 1), (16, 1), (18, 1), (20, 1), (21, 1), (21, 1), (349, 1)]
+full six base eliminants with all multiplicities 786433 [2640, 2640, 2280, 2580, 2580, 2580] [(1, 1), (1, 1), (2, 1), (3, 24), (8, 1), (15, 1), (24, 1), (42, 1), (56, 1), (57, 1), (258, 1)]
+sdirk-nine-seven-edge-third-simple-second-clock-fibres-excluded fibres.py a1a74537305a960cdfacee3ef1ff5e3bc680d5558825b4b027459de779e65938
+sdirk-nine-seven-edge-third-simple-second-clock-fibres-excluded direct.py f558a0a70175b9f59c5b401fdadff76a674a5ea009240e0b24b342ff6631897e
+sdirk-nine-seven-edge-third-boundary-second-clock-excluded carrier.py 9e17501000e576f555a160ce1dfc4c73c68671d12a0ab29ce7bf96e2f52589bd
+sdirk-nine-seven-edge-third-boundary-second-clock-excluded direct.py dcd8678440678e7d4b25988390586ae5cc86558bcdc099dcbc21e8e7a9778308

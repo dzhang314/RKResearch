@@ -1,0 +1,7 @@
+original K[x,y] saturated row and top proportionality: four exact incidences, 24 exact cross-products; top coordinate 6 scales at both vertical places [(47884, 12604, 1124), (85484, 607265, 489714)]
+final tau-weighted y-degrees: six cubics and six quartic rows [2, 2, 2, 2, 2, 2] [2, 2, 2, 8, 1, 2]
+full nonzero generated saturated bivariate coefficient count/hash 4749 27cf023be0cec32f4b7f15960c1e55d862ba81ca8f7ac69c58dc1b220290f777
+literal two-fourth feature determinant lambda(n1-4q n0), both residue units [14800, 512895]
+reconstructed nominal coefficient sections
+all 72 saturated signed cubic affine entries and 126 quartic entries matched (tau coefficient pairs) at (p,q,u,x=2q) 65537 3669 4081 constant six-row map for replaced cubic [0, 0, 0, 52933, 0, 0] nonzero determinant 52933
+all 72 saturated signed cubic affine entries and 126 quartic entries matched (tau coefficient pairs) at (p,q,u,x=2q) 786433 744278 156437 constant six-row map for replaced cubic [0, 0, 0, 179168, 0, 0] nonzero determinant 179168

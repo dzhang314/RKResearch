@@ -1,0 +1,12 @@
+0b530b69cbba3315404d98df35a2bc11c0d2f1b3ba004d617fd1fe91eb2ed7fb  README.md
+c913ae925c428b1f91813fbd36e5510db244694dfa7d18ff61cb8f9c45a000da  certify.py
+1a686793b950aa1f10d76f2bad9d0c8a7ecd44ec7d9dd2975c5344f020352e24  sections.py
+817fb19674c8b1d284fceb36a1a66718d43a9245638c5796c4e2f46cf8db3581  direct.py
+b67b0639d0e85df140248ae85b863d34754bedcb61c1a2c31d88ffd837bdb11e  residues.py
+176223e0ef702628eacc8dd0be32110cf405dcb2a2bbde7140d249347015d1c3  kernel.py
+34027847a186ef93cba164e4683e38d53d041ab6d9a8ccb6871188b8b659305d  stock.py
+dce5c6c0bb20a199a5239205fc2056e890131bfe6b096af7e8e78eda2d5a27f8  ../../lean/RKCert/ReviewedNative/SDIRK9ThirdSignedRegularFinitePairs.lean
+716e9742d0c4b30f0824b561a9c34677409b21c0815f29f8d7e8603203380ec5  ../sdirk-nine-seven-edge-third-source-only-signed-zero-finite-pairs/SHA256SUMS
+1319e1025ff69731df8f26a9249c683d8125f87044be78c3e57cc833c1547230  ../sdirk-nine-seven-edge-third-joint-second-clock-cover/SHA256SUMS
+23b3edecd2118c8eb43ddf360ca8402871ba0e26a86c6d727a477a7359917a1e  ../sdirk-nine-seven-edge-third-simple-second-clock-fibres-excluded/SHA256SUMS
+c2bb58fe6b35bfe5fa0bc427dd8084289094843388da5a12fd703ddf62d4a80c  ../sdirk-nine-seven-edge-third-boundary-second-clock-excluded/SHA256SUMS

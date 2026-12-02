@@ -1,0 +1,1 @@
+37 elementary weights agree through order six; first change at order seven: +1/2.

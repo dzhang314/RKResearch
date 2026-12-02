@@ -1,0 +1,4 @@
+Exact degree-64 latest-clock resultant: residue degrees 6 with multiplicity 4, 10, and 30
+Degree 6, original p gcd degree 2: all excluded by det H = 0
+Degree 10, original p gcd degree 1: excluded by B0 = 0
+Degree 30, same p linear fibre: both true penultimate quadratics coprime after only y6=y7 removal

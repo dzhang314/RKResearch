@@ -1,0 +1,10 @@
+ecfcedaf7d2cc462b98d433e2463f7f8f91ee14d215aa97dd32ed3f1e696d646  README.md
+2bb90486af9c84c1adc411dc6c6e820626cce3cdc2c3d9155cbd6f3a9c22498c  certify.py
+a48a8a6b5f9958c60da86a5b321430ca627e9e0e054fb55ced92440b1553b7d7  direct.py
+3f93cbe9fc6671f9388479f2a0c556230eef2f79288c7a43161fda71b3b42139  kernel.py
+4f9c1543424e7ceb8ee16cb1d7c1c131f62a678431efc81254921e73e9ecfa6b  stock.py
+ec57b722c8dd134d3f849231b6091f1dcc0a930fb4850174dec95b63c294ae18  ../../lean/RKCert/ReviewedNative/SDIRK9ZeroBetaFourthClosure.lean
+cb55e6efd20e65c374f01aade48aac22395a950861f011ca16fc3f38377a9cb9  ../sdirk-nine-seven-edge-zero-beta-signed-three-free-fifth-product/SHA256SUMS
+93803fee2ce8ec88c5fee8f241eadd311aa487d9a024f2b5c7295d58b09bd8c4  ../sdirk-nine-seven-edge-second-slack-regular-fifth-secant-excluded/SHA256SUMS
+7a0912d4edd8df6d81025bbdec89a7a2e76137d186c51fe737e2a392d0a94303  ../sdirk-nine-seven-edge-second-slack-third-singleton-excluded/SHA256SUMS
+70cf87bc13aa31eccf138279843f8428e8b99cc92539ce8e43c34d8b8b24ca13  ../sdirk-nine-seven-edge-zero-beta-signed-three-fifth-on-excluded/SHA256SUMS

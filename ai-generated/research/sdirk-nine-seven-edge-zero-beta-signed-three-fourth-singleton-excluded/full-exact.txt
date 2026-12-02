@@ -1,0 +1,4 @@
+complete place 1663 1430 1592 actual fifth products [167, 947, 1381] fixed sixth sum 62 12 oriented ten-row systems, 24 checked unit 14x14 pivots
+all 108 existing-site guards, 9x9 cardinal pivots and three quartics; first two Sylvester units [970, 970, 970, 970, 347, 347, 347, 347, 797, 797, 797, 797] complete SHA 301b8b66cf0adae246b9fe229da6843b560aa2d35783b6512d49ac9e47f61588
+complete place 4073 1218 2995 actual fifth products [1944, 2507, 3740] fixed sixth sum 758 12 oriented ten-row systems, 24 checked unit 14x14 pivots
+all 108 existing-site guards, 9x9 cardinal pivots and three quartics; first two Sylvester units [1481, 1481, 1481, 1481, 2221, 2221, 2221, 2221, 1200, 1200, 1200, 1200] complete SHA eb3a7f9265df1f9b5eeb6ed5d2d97af983531ce450e009270f77585f8cde4f7c

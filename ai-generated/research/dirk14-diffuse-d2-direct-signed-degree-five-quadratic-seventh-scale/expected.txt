@@ -1,0 +1,3 @@
+Symbolic exact degree-two Cramer cancellation and canceled seventh height ratio, including the undivided polar case.
+The actual exterior-eight cofactor and original scale zero replay in bidegree at most (4,2), with live scalar self derivative.
+Only a conditional seventh and scalar reconstruction; the next original physical rows remain separate.

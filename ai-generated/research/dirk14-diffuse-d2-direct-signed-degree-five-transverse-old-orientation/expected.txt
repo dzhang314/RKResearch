@@ -1,0 +1,2 @@
+Both exact real degree-five old pairs have strictly live orientation/degree-stratum Jacobians.
+The old projected orientation opens in a genuine real direction, with no division by the changing sixth coefficient.

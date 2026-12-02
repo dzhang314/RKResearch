@@ -1,0 +1,4 @@
+The old auxiliary cofactor divisor vanishes at a genuinely regular seventh with live actual quadratic λ and height.
+The positive interior scalar attachment has fourteen distinct sites in [0,1], fourteen moments and eleven cofactor identities.
+Seventy original signed reverse comparisons and all original old and restore-denominator checks pass. Strict scalar size-fifteen failure.
+No eighth or ordinary-order claim.

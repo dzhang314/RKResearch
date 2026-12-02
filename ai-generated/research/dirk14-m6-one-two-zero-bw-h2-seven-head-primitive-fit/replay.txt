@@ -1,0 +1,10 @@
+dirk14-m6-original-low-core-exits 8
+dirk14-m6-one-two-zero-bw-nonlocal-saturated-head-fit 6
+dirk14-m6-one-two-zero-bw-h2-canceled-origin-unheaded-offgrid 6
+dirk14-m6-one-two-zero-bw-h2-offgrid-balanced-complement 6
+dirk14-m6-one-two-zero-bw-h2-unheaded-canceled-core 6
+Verified 5 direct mathematical endpoint manifests and all entries.
+1237 six fixed rho, primitive-fit quotient norms at degrees 2/3/4 490 777 135
+1361 six fixed rho, primitive-fit quotient norms at degrees 2/3/4 1255 1151 626
+202751 six fixed rho, primitive-fit quotient norms at degrees 2/3/4 12494 107555 74051
+202987 six fixed rho, primitive-fit quotient norms at degrees 2/3/4 79014 92436 89745

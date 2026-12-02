@@ -1,0 +1,5 @@
+module
+import ERK12WidthEighteenLiteralPairExit
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+#print axioms actual_minimum_literal_two_copies_false

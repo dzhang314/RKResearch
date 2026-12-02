@@ -1,0 +1,22 @@
+ERKUnaryDefectParallelFloor
+'RKResearch.Certified.Graded.Reverse.strict_unary_gap_final_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.strict_unary_gap_parallel_last_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.842s
+user	0m1.296s
+sys	0m0.528s
+AuditERKUnaryDefectParallelFloor
+'RKResearch.Certified.Graded.Reverse.strict_unary_gap_final_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.strict_unary_gap_parallel_last_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m0.874s
+user	0m0.637s
+sys	0m0.236s

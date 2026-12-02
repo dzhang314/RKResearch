@@ -1,0 +1,9 @@
+module
+import ERKReplaceSilentTerminalClone
+import ERKSwapParallelTerminalRows
+
+open RKResearch.Certified.Graded.Reverse
+#print axioms terminalClone_phi
+#print axioms strict_silent_terminal_repairs_unary_defect
+#print axioms erk_permute_unary_grade
+#print axioms strict_swap_last_two

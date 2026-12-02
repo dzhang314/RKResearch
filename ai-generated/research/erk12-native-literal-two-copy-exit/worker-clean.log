@@ -1,0 +1,16 @@
+ERK12WidthEighteenLiteralPairExit
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_literal_two_copies_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m3.006s
+user	0m1.545s
+sys	0m0.723s
+AuditERK12WidthEighteenLiteralPairExit
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_literal_two_copies_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.020s
+user	0m0.707s
+sys	0m0.302s

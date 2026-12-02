@@ -1,0 +1,7 @@
+# Complete native contradiction on the literal last two copied stages
+
+The actual width-eighteen characteristic-zero ERK tableau has ordinary order twelve and minimum sextic pure rank. Assume its actual grade-nine annihilator is exactly two pair contrasts between the two literal last stages and two retained earlier representatives, and assume its actual first reflected residual is nonzero at the literal terminal. The two earlier representatives may coincide, which is the triple case. There is no nonzero penultimate residual, positivity, eigenrow, or clock-distinctness assumption.
+
+The verified native theorem derives the width-sixteen ordinary-order-ten prefix, exact unary order-eleven gap, and actual copied grade-eight kernel. The field order-eleven floor forces nonzero folded last weight and clock and then the last two retained stages to be parallel at one common clock. The measured pure product and true clock descents then give the contradiction. The only external theorem is taken as the explicit width-sixteen ordinary-order-eleven exclusion callback; the pinned public ERK11UnrestrictedStageFloor no_order_eleven_fin16 supplies that callback, outside this test's local import closure.
+
+Replay ERK12WidthEighteenLiteralPairExit, then the fresh AuditERK12WidthEighteenLiteralPairExit module. Lean 4.36.0 with bounded default settings and no restores; standard axioms only. This closes the entire literal copied branch, not the separate original class/chronology ingress or an unconditional numerical stage bound.

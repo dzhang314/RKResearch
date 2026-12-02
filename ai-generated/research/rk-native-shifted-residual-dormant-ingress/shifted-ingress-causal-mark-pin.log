@@ -1,0 +1,50 @@
+RKShiftedResidualDormantIngress
+'RKResearch.Certified.Graded.Reverse.exists_nonorigin_dormant_of_shifted_residual_profile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.659s
+user	0m1.138s
+sys	0m0.521s
+AuditRKShiftedResidualDormantIngress
+RKResearch.Certified.Graded.Reverse.exists_nonorigin_dormant_of_shifted_residual_profile.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] {s p : ℕ} {A : Matrix (Fin (s + 1)) (Fin (s + 1)) K} {b : Fin (s + 1) → K}
+  (strict : ∀ (i j : Fin (s + 1)), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder p A b) {d h : ℕ} (payB : 2 * d + 2 ≤ p)
+  (payG : d + h + 3 ≤ p) {P H : Polynomial K} (pd : P.natDegree ≤ d) (hd : H.natDegree ≤ h) (pn : P ≠ 0)
+  (profile :
+    ∀ (i : Fin (s + 1)),
+      firstSeed A b i ≠ 0 →
+        RKResearch.Certified.Graded.nodes A i ≠ 0 →
+          b i * Polynomial.eval (RKResearch.Certified.Graded.nodes A i) P =
+            firstSeed A b i * Polynomial.eval (RKResearch.Certified.Graded.nodes A i) H) :
+  ∃ i, i ≠ 0 ∧ b i ≠ 0 ∧ firstSeed A b i = 0
+'RKResearch.Certified.Graded.Reverse.exists_nonorigin_dormant_of_shifted_residual_profile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m0.977s
+user	0m0.683s
+sys	0m0.291s
+RKCausalPrimitiveMarkBlock
+'RKResearch.Certified.Graded.causal_primitive_mark_block_detect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.302s
+user	0m0.991s
+sys	0m0.304s
+AuditRKCausalPrimitiveMarkBlock
+RKResearch.Certified.Graded.causal_primitive_mark_block_detect.{u_1} {K : Type u_1} [Field K] [CharZero K]
+  {s m d t l : ℕ} {A : Matrix (Fin s) (Fin s) K} (strict : ∀ (i j : Fin s), i ≤ j → A i j = 0) {j : Fin s}
+  (nz : nodes A j ≠ 0) {v u : Fin s → K} {P : Polynomial K} (pd : P.natDegree ≤ d) (bound : t + l + 2 * d ≤ m)
+  (paid : ∀ (k : Fin (d + 1)), (diag (nodes A) ^ (l + ↑k)) (v + u) ∈ zeroSpace A m)
+  (before :
+    ∀ (k : Fin (d + 1)), ∀ i < j, (diag (nodes A) ^ (l + ↑k)) ((evalNodes A) (Polynomial.X ^ t * P) - v - u) i = 0)
+  (pure : ∀ f ∈ zeroSpace A (m + 1), f j = 0) : P = 0
+'RKResearch.Certified.Graded.causal_primitive_mark_block_detect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.006s
+user	0m0.696s
+sys	0m0.303s

@@ -1,0 +1,9 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-proper-both-mismatch-cutoff-diagonal 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-proper-both-mismatch-cut 6
+dirk14-m6-one-two-zero-bw-h2-seven-head-primitive-fit 6
+Verified 3 direct mathematical endpoint manifests and all entries.
+1237 120 ordered three-cut systems; determinant product 1104
+1361 120 ordered three-cut systems; determinant product 834
+202751 120 ordered three-cut systems; determinant product 50599
+202987 120 ordered three-cut systems; determinant product 182740
+genuine cutoff-diagonal parent: exact replay byte-matched

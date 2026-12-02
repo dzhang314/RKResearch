@@ -1,0 +1,13 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-origin-late-bank-recovery 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-first-gap-clock 8
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-outside-gap-exclusion 8
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-solitary-gap-exclusion 8
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-monic-opening 8
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-second-tap 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-origin-before-fourth-recovery 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-signed-nongrid-straddle-sixth-proper 7
+Verified 8 direct mathematical endpoint manifests and all entries.
+202751 genuine after-fifth weighted-prefix roots: 4320 padded quartic norm 176305
+202751 actual 6th weighted prefix roots: 8640 linear pivot/read norms 72983 167170
+202987 genuine after-fifth weighted-prefix roots: 4320 padded quartic norm 103047
+202987 actual 6th weighted prefix roots: 8640 linear pivot/read norms 12591 689

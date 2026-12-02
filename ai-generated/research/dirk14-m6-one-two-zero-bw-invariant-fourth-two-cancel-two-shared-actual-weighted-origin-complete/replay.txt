@@ -1,0 +1,8 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-origin-before-fourth-recovery 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-origin-late-bank-recovery 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-origin-sixth-complete 6
+Verified 3 direct mathematical endpoint manifests and all entries.
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-origin-before-fourth-recovery exact receipt match a2ec057f973ec6443712da6f661321cd81b3043737d35d93d2a7f39523765cc1
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-origin-late-bank-recovery exact receipt match 6498da793f9bca454d595267a52d7954bdd3a74bbf1bf49a917401e809638b49
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-origin-sixth-complete exact receipt match be2686d1a6ca9be017d3a380f29287ff9fd6a29208c5123a6f6643f738f476b0
+All original late weighted numeric-origin continuations are excluded.

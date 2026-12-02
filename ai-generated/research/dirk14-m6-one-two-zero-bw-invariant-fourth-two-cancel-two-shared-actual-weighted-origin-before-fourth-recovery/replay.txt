@@ -1,0 +1,11 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-proper-one-fit 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-proper-both-mismatch-cut 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-tail-rank 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-raw16-exclusion 9
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-raw15-cubic-locus 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-raw15-fifth-closure 7
+Verified 6 direct mathematical endpoint manifests and all entries.
+42 ordered pair and 210 ordered triple guards (guarded raw16 and cubic pivot)
+20 unordered all-proper triples have nonaffine exact double-primitive samples
+43 complete real first-ghost roots; two-early fourth, one-early fourth discriminant,
+first-later exterior and no-later actual fifth sign counts: 43 232 272 162 474 0 948 690 2154 0

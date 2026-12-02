@@ -1,0 +1,10 @@
+dirk14-m6-original-low-core-exits 8
+dirk14-m6-one-two-zero-bw-h3-sixth-erases-canceled-tap 6
+dirk14-m6-one-two-zero-bw-origin-and-h2-sixth-reduction 6
+dirk14-m6-one-two-zero-bw-h3-headed-two-cut-exits 7
+dirk14-m6-one-two-zero-bw-h3-product-silent-literal-mask 6
+Verified 5 direct mathematical endpoint manifests and all entries.
+1237 30 homogeneous and affine guards 569 1069
+1361 30 homogeneous and affine guards 997 1162
+202751 30 homogeneous and affine guards 26933 43932
+202987 30 homogeneous and affine guards 106609 55203

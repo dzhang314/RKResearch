@@ -1,0 +1,12 @@
+module
+
+import ERK12WidthEighteenAlignedStableSevenRawPool
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check row_weightedEval_eq_clock_pool_sum
+#print axioms row_weightedEval_eq_clock_pool_sum
+#check actual_minimum_aligned_stable_seven_raw_E6_iff_pools
+#print axioms actual_minimum_aligned_stable_seven_raw_E6_iff_pools
+#check actual_minimum_aligned_stable_seven_raw_F5_iff_pools
+#print axioms actual_minimum_aligned_stable_seven_raw_F5_iff_pools

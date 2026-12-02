@@ -1,0 +1,59 @@
+ERK12WidthEighteenAlignedStableSevenRawPool
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.row_weightedEval_eq_clock_pool_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_aligned_stable_seven_raw_E6_iff_pools' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_aligned_stable_seven_raw_F5_iff_pools' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.952s
+user	0m1.559s
+sys	0m0.369s
+AuditERK12WidthEighteenAlignedStableSevenRawPool
+RKResearch.Certified.Graded.ERK12.WidthEighteen.row_weightedEval_eq_clock_pool_sum.{u_1} {K : Type u_1} [Field K]
+  {s : ℕ} (c h v : Fin s → K) (P : Polynomial K) :
+  (RKResearch.Certified.Graded.row ((RKCert.Endpoint.weightedEval c h) P)) v =
+    ∑ a ∈ Finset.image c Finset.univ,
+      RKResearch.Certified.Graded.ERK11BudgetFive.clockCharge h c v a * Polynomial.eval a P
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.row_weightedEval_eq_clock_pool_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_aligned_stable_seven_raw_E6_iff_pools.{u_1}
+  {K : Type u_1} [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  {t : Fin 18} (last : RKResearch.Certified.Graded.Reverse.LastActive b t)
+  (first : RKResearch.Certified.Graded.Reverse.firstSeed A b = 0)
+  (same :
+    RKResearch.Certified.Graded.zeroSpace A 5 ⊓ ghostSpace b = RKResearch.Certified.Graded.zeroSpace A 6 ⊓ ghostSpace b)
+  (seven : (physicalZeroSites b).card = 7) {v : Fin 18 → K} (raw : v ∈ ghostSpace b) :
+  v ∈ RKResearch.Certified.Graded.treeSpace A 6 ↔
+    ∀ (a : K),
+      RKResearch.Certified.Graded.ERK11BudgetFive.clockCharge (RKResearch.Certified.Graded.Reverse.quadraticSeed A b)
+          (RKResearch.Certified.Graded.reflectedClock A) v a =
+        0
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_aligned_stable_seven_raw_E6_iff_pools' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_aligned_stable_seven_raw_F5_iff_pools.{u_1}
+  {K : Type u_1} [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  {t : Fin 18} (last : RKResearch.Certified.Graded.Reverse.LastActive b t)
+  (first : RKResearch.Certified.Graded.Reverse.firstSeed A b = 0)
+  (same :
+    RKResearch.Certified.Graded.zeroSpace A 5 ⊓ ghostSpace b = RKResearch.Certified.Graded.zeroSpace A 6 ⊓ ghostSpace b)
+  (seven : (physicalZeroSites b).card = 7) {v : Fin 18 → K} (raw : v ∈ ghostSpace b) (anchored : v 0 = 0) :
+  v ∈ RKResearch.Certified.Graded.zeroSpace A 5 ↔
+    ∀ (a : K),
+      RKResearch.Certified.Graded.ERK11BudgetFive.clockCharge (RKResearch.Certified.Graded.Reverse.quadraticSeed A b)
+          (RKResearch.Certified.Graded.reflectedClock A) v a =
+        0
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_aligned_stable_seven_raw_F5_iff_pools' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.385s
+user	0m1.017s
+sys	0m0.357s

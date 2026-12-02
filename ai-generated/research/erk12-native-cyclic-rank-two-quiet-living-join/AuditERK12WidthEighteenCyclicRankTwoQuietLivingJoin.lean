@@ -1,0 +1,5 @@
+module
+import ERK12WidthEighteenCyclicRankTwoQuietLivingJoin
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+#check CyclicActualHeadFrame.real_rank_two_quiet_living_origin_false
+#print axioms CyclicActualHeadFrame.real_rank_two_quiet_living_origin_false

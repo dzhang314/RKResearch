@@ -1,0 +1,9 @@
+module
+import RKQuietLivingQuarticDividedSemantics
+open RKResearch.Certified.Graded.ERK12.WidthEighteen.QuietLivingQuartic
+#check firstDivided_identity
+#check secondDivided_identity
+#print axioms firstDivided_eval
+#print axioms secondDivided_eval
+#print axioms firstDivided_identity
+#print axioms secondDivided_identity

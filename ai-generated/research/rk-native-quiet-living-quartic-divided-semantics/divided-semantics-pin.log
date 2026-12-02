@@ -1,0 +1,85 @@
+RKQuietLivingQuarticDividedSemantics
+RKQuietLivingQuarticDividedSemantics.lean:19:8: warning: automatically included section variable(s) unused in theorem `_private.RKQuietLivingQuarticDividedSemantics.0.RKResearch.Certified.Graded.ERK12.WidthEighteen.QuietLivingQuartic.eval_integer_tape_polynomial`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+RKQuietLivingQuarticDividedSemantics.lean:48:0: warning: automatically included section variable(s) unused in theorem `RKResearch.Certified.Graded.ERK12.WidthEighteen.QuietLivingQuartic.secondDivided_eval`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+RKQuietLivingQuarticDividedSemantics.lean:61:2: warning: Try this:
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+RKQuietLivingQuarticDividedSemantics.lean:66:70: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+RKQuietLivingQuarticDividedSemantics.lean:66:70: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+RKQuietLivingQuarticDividedSemantics.lean:72:2: warning: Try this:
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+RKQuietLivingQuarticDividedSemantics.lean:77:93: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+RKQuietLivingQuarticDividedSemantics.lean:77:93: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.QuietLivingQuartic.firstDivided_eval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.QuietLivingQuartic.secondDivided_eval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.QuietLivingQuartic.firstDivided_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.QuietLivingQuartic.secondDivided_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m4.314s
+user	0m3.664s
+sys	0m0.624s
+AuditRKQuietLivingQuarticDividedSemantics
+RKResearch.Certified.Graded.ERK12.WidthEighteen.QuietLivingQuartic.firstDivided_identity.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] (y : K) :
+  (Polynomial.X - Polynomial.C y) * firstDivided y =
+    Polynomial.C (Polynomial.eval y (RKResearch.Certified.Graded.ERK12.WidthEighteen.weightXJacobiFive K)) *
+        RKResearch.Certified.Graded.ERK12.WidthEighteen.weightXJacobiSix K -
+      Polynomial.C (Polynomial.eval y (RKResearch.Certified.Graded.ERK12.WidthEighteen.weightXJacobiSix K)) *
+        RKResearch.Certified.Graded.ERK12.WidthEighteen.weightXJacobiFive K
+RKResearch.Certified.Graded.ERK12.WidthEighteen.QuietLivingQuartic.secondDivided_identity.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] (x y : K) :
+  (Polynomial.X - Polynomial.C x) * secondDivided x y =
+    firstDivided y - Polynomial.C (Polynomial.eval x (firstDivided y))
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.QuietLivingQuartic.firstDivided_eval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.QuietLivingQuartic.secondDivided_eval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.QuietLivingQuartic.firstDivided_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.QuietLivingQuartic.secondDivided_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.076s
+user	0m0.728s
+sys	0m0.344s

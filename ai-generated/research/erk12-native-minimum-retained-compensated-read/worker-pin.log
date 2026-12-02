@@ -1,0 +1,28 @@
+ERK12WidthEighteenMinimumRetainedCompensatedRead
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_retained_compensated_nonunit_read_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.619s
+user	0m1.268s
+sys	0m0.334s
+AuditERK12WidthEighteenMinimumRetainedCompensatedRead
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_retained_compensated_nonunit_read_zero.{u_1}
+  {K : Type u_1} [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) {t : Fin 18}
+  (P : MinimumProtectedAligned A b t) (Q : SharpPaidRetraction A b) {cut : Fin 18} (C : SharpRetainedCut Q.kept cut)
+  {v : Fin 18 → K} (grade : v ∈ RKResearch.Certified.Graded.treeSpace A 6)
+  (support : ∀ i ∉ RKResearch.Certified.Graded.ERK12.ProtectedPools.retainedAtOrAfter Q.kept cut, v i = 0) {a : K}
+  (nz : a ≠ 0)
+  (localized :
+    ∀ (i : Fin 18),
+      v i ≠ 0 →
+        RKResearch.Certified.Graded.reflectedClock A i = 0 ∨ RKResearch.Certified.Graded.reflectedClock A i = a) :
+  RKResearch.Certified.Graded.ERK11BudgetFive.clockCharge b (RKResearch.Certified.Graded.reflectedClock A) v a = 0
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_retained_compensated_nonunit_read_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.573s
+user	0m0.934s
+sys	0m0.617s

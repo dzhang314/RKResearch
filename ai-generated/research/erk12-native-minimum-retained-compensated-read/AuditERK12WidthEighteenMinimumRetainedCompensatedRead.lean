@@ -1,0 +1,8 @@
+module
+
+import ERK12WidthEighteenMinimumRetainedCompensatedRead
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check actual_minimum_retained_compensated_nonunit_read_zero
+#print axioms actual_minimum_retained_compensated_nonunit_read_zero

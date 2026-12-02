@@ -1,0 +1,74 @@
+ERK12WidthEighteenCyclicRealFiveDormantUnit
+ERK12WidthEighteenCyclicRealFiveDormantUnit.lean:21:8: warning: automatically included section variable(s) unused in theorem `_private.ERK12WidthEighteenCyclicRealFiveDormantUnit.0.RKResearch.Certified.Graded.ERK12.WidthEighteen.physical_origin_clock_zero`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ERK12WidthEighteenCyclicRealFiveDormantUnit.lean:55:24: warning: This simp argument is unused:
+  Ne.symm i0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [coordinate, i0]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.dormant_clock_jacobi_of_quiet_living_origin_and_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.real_five_dormant_living_unit_clock_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.967s
+user	0m1.523s
+sys	0m0.413s
+AuditERK12WidthEighteenCyclicRealFiveDormantUnit
+RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.dormant_clock_jacobi_of_quiet_living_origin_and_unit.{u_1}
+  {K : Type u_1} [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b)
+  (f6 : RKResearch.Certified.Graded.ERK12.WidthEighteen.WidthPureRank A 6 = 6)
+  (nonaligned : RKResearch.Certified.Graded.Reverse.firstSeed A b ≠ 0)
+  (noEigen :
+    ∀ (a : K),
+      (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.firstSeed A b) ≠
+        a • RKResearch.Certified.Graded.Reverse.firstSeed A b)
+  (escape :
+    ¬Submodule.map (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.back A b 1) ≤
+        RKResearch.Certified.Graded.Reverse.back A b 1)
+  {r : ℕ} {U : Submodule K (Fin 18 → K)} {w : Fin 18 → K}
+  (M : RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame A b r U w) (living : b 0 ≠ 0)
+  (quiet : RKResearch.Certified.Graded.Reverse.firstSeed A b 0 = 0)
+  (one : 1 ∈ RKResearch.Certified.Graded.ERK12.WidthEighteen.originalCyclicDormantClocks A b) (z : K)
+  (hz : z ∈ RKResearch.Certified.Graded.ERK12.WidthEighteen.originalCyclicDormantClocks A b) (z0 : z ≠ 0) (z1 : z ≠ 1) :
+  Polynomial.eval z (RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndpointJacobiFive K) = 0
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.dormant_clock_jacobi_of_quiet_living_origin_and_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.real_five_dormant_living_unit_clock_false
+  {B : Matrix (Fin 18) (Fin 18) ℝ} {wB : Fin 18 → ℝ} (strict : ∀ (i j : Fin 18), i ≤ j → B i j = 0)
+  (ho : RKResearch.HasOrder 12 B wB) (f6 : RKResearch.Certified.Graded.ERK12.WidthEighteen.WidthPureRank B 6 = 6)
+  (nonaligned : RKResearch.Certified.Graded.Reverse.firstSeed B wB ≠ 0)
+  (noEigen :
+    ∀ (a : ℝ),
+      (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock B))
+          (RKResearch.Certified.Graded.Reverse.firstSeed B wB) ≠
+        a • RKResearch.Certified.Graded.Reverse.firstSeed B wB)
+  (escape :
+    ¬Submodule.map (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock B))
+          (RKResearch.Certified.Graded.Reverse.back B wB 1) ≤
+        RKResearch.Certified.Graded.Reverse.back B wB 1)
+  {r : ℕ} {U : Submodule ℝ (Fin 18 → ℝ)} {w : Fin 18 → ℝ}
+  (M : RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame B wB r U w) {v : Fin 18 → ℝ}
+  {P H : Polynomial ℝ} (T : RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicPaidCubicProfile B wB r U w v P H)
+  (five : (RKResearch.Certified.Graded.ERK12.WidthEighteen.originalCyclicDormantClocks B wB).card = 5)
+  (living : wB 0 ≠ 0) (quiet : RKResearch.Certified.Graded.Reverse.firstSeed B wB 0 = 0)
+  (one : 1 ∈ RKResearch.Certified.Graded.ERK12.WidthEighteen.originalCyclicDormantClocks B wB) : False
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.real_five_dormant_living_unit_clock_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.512s
+user	0m1.162s
+sys	0m0.347s

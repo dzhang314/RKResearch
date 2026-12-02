@@ -1,0 +1,9 @@
+0dfb8067ce177a204fd388f7cc200341f3f6f3fec309268864f3aa73943d0e8b  README.md
+96779a728014f0d1c02798443cbc3510f92b26a5baa1d808cd25c9415f87a1e5  sym.py
+2fb79e0a4ae10a1ad15c1ba1545d468efd120341dca0f13643d0db8011131c28  direct.py
+320ee102e449fb96294cb68dff37c553f7dce9a252a43f43a7409f1cfc8eba51  kernel.py
+924ea690ca6fc6357995fc43a8617cff6b8ea7b0acedaeb2a694d937c87506ca  stock.py
+74a60938224a0ab052182a6dd873518e2200a7c6b8eede842cc30f4a053eaa94  ../../lean/RKCert/ReviewedNative/SDIRK9ThirdSignedCubicVisible.lean
+11f6a5b8bc2c7a5662e2e3266881229eca063e2c29e93859bd95331ecb1687f5  ../sdirk-nine-seven-edge-third-source-only-signed-regular-finite-pairs/SHA256SUMS
+8eaed5b9ad6d26f5daa9b7e3af36e5e27ae6777a47321bf6b06815252d2439a2  ../sdirk-nine-seven-edge-third-fifth-sink-match-excluded/SHA256SUMS
+0dffd78db837a1e99a09ccb5df695c067127b1e61a22923c17b41ec628f4daef  ../sdirk-nine-seven-edge-third-signed-regular-collided-second-excluded/SHA256SUMS

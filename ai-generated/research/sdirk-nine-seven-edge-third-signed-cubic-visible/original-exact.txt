@@ -1,0 +1,3 @@
+233 simple ordered-field and marked cubic place; sum, fourth LC, fourth at sink, nonzero Gram 14 123 174 69
+65537 simple ordered-field and marked cubic place; sum, fourth LC, fourth at sink, nonzero Gram 7006 24271 52534 53314
+eleven original K(z) coordinates, triangular basis over exact degree-16 K, full rational coefficient digest 92d8d56e6d5c7ade8346d86023eaab668f9f8c3572219f5c8d13f321a5510edf

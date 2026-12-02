@@ -1,0 +1,1 @@
+13 physical quartic or global leading-unit pairs; 13 distinct normalized polynomial Bezout receipts; 58 bounded evaluation blocks (complete product degrees, each < its prime)

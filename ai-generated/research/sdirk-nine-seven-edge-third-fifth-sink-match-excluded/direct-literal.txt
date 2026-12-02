@@ -1,0 +1,4 @@
+233 literal Hermite and both second orders, all degree-four row coefficients from 15 unisolvent unordered pairs, three independent fourth quadratics and seven physical-coordinate mass solves per section
+233 independent mixed 20-row minors, signed pencil and both literal second assignments in actual splitting fields (base, absolute) [(1, 2), (2, 2), (4, 4), (4, 4), (5, 10), (10, 20), (64, 64)]
+65537 literal Hermite and both second orders, all degree-four row coefficients from 15 unisolvent unordered pairs, three independent fourth quadratics and seven physical-coordinate mass solves per section
+65537 independent mixed 20-row minors, signed pencil and both literal second assignments in actual splitting fields (base, absolute) [(3, 3), (17, 34), (17, 34), (53, 53)]

@@ -1,0 +1,7 @@
+original divided six-row tensor, [total degree, product degree] [[2, 1], [2, 1], [4, 3], [4, 2], [2, 1], [2, 1]] and all six homogeneous A4(z)+z B4(z)=0
+original 36 Hermite row entries (terms, sha256) 270 5916b06cffa52b09f2aedb982a99920e4d9fb603859162c91d23a1507397b5ae
+233 original 648 cap attained, first two full product-leading polynomials relatively prime (degrees) 12 15
+233 necessary residue resultants [648, 576, 648] joint squarefree degree 90; field degrees [1, 2, 4, 4, 5, 10, 64]
+65537 original 648 cap attained, first two full product-leading polynomials relatively prime (degrees) 12 15
+65537 necessary residue resultants [648, 576, 648] joint squarefree degree 90; field degrees [3, 17, 17, 53]
+all reduced physical rows and projection supports 5a88fdd6fa3aa1a8a499aed59ff70dd9aa16d728ae4b7911e6af41a4e5a7c459

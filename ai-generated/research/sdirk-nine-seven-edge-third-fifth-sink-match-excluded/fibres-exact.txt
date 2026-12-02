@@ -1,0 +1,3 @@
+233 complete squarefree sum degrees 90 one affine product, one finite signed direction, one monic fourth ray each, all five true old-row quartics units
+65537 complete squarefree sum degrees 90 one affine product, one finite signed direction, one monic fourth ray each, all five true old-row quartics units
+joint coordinates and base-field obstruction sha256 3da42da24a0f0154edceadad2738d2686740518796c57d91cdb340347a145a94

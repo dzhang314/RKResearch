@@ -1,0 +1,3 @@
+# Exact reflected rows under a genuine same-clock terminal-copy fold
+
+Over any field, leading strict restriction transfers the literal abscissae. All powers of the reflected clock commute with aggregation of the terminal weight to its genuine earlier same-clock representative. Evaluation of a true reflected row on an original copied column differs from its reduced evaluation only by the original reflected weight at the terminal times the single advance discrepancy, with the exact scalar factor for that reflected grade. Both bounded Lean 4.36.0 checks and fresh standard axiom audits passed. This is an identity for arbitrary columns, not a new order claim.

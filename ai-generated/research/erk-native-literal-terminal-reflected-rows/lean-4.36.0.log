@@ -1,0 +1,45 @@
+ERKLiteralTerminalReflectedRows
+'RKResearch.Certified.Graded.Reverse.literal_prefix_reflected_clock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.literalTerminalFold_reflected_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.reflected_stage_row_advance_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.literalTerminalFold_reflected_row_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.476s
+user	0m1.103s
+sys	0m0.365s
+AuditERKLiteralTerminalReflectedRows
+RKResearch.Certified.Graded.Reverse.literalTerminalFold_reflected_row_difference.{u_1} {K : Type u_1} [Field K] {n : ℕ}
+  {A : Matrix (Fin (n + 1)) (Fin (n + 1)) K} (st : ∀ (i j : Fin (n + 1)), i ≤ j → A i j = 0) (x : Fin n)
+  (b : Fin (n + 1) → K)
+  (echo : RKResearch.Certified.Graded.nodes A (Fin.last n) = RKResearch.Certified.Graded.nodes A x.castSucc) (k : ℕ)
+  (u : Fin n → K) :
+  have B := RKResearch.Certified.Graded.prefixMatrix A ⋯;
+  have w := literalTerminalFold x b;
+  (RKResearch.Certified.Graded.row (RKResearch.Certified.Graded.reflectedStageRow A b k)) (literalTerminalCopy x u) -
+      (RKResearch.Certified.Graded.row (RKResearch.Certified.Graded.reflectedStageRow B w k)) u =
+    ↑(k + 1) * RKResearch.Certified.Graded.reflectedStageWeight A b k (Fin.last n) *
+      (RKResearch.Certified.Graded.row (literalTerminalDiscrepancy A x)) u
+'RKResearch.Certified.Graded.Reverse.literal_prefix_reflected_clock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.literalTerminalFold_reflected_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.reflected_stage_row_advance_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.literalTerminalFold_reflected_row_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.023s
+user	0m0.744s
+sys	0m0.278s

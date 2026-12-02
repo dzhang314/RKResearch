@@ -1,0 +1,8 @@
+module
+public import ERKLiteralTerminalReflectedRows
+open RKResearch.Certified.Graded.Reverse
+#check literalTerminalFold_reflected_row_difference
+#print axioms literal_prefix_reflected_clock
+#print axioms literalTerminalFold_reflected_weight
+#print axioms reflected_stage_row_advance_read
+#print axioms literalTerminalFold_reflected_row_difference

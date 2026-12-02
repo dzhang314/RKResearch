@@ -1,0 +1,16 @@
+fibre 0 -1 restored row 8 leaf graft : 4 physical folds, ranks chi=2, H6=1, safe H7=2, union 3..7
+fibre 0 -1 restored row 9 leaf graft : 4 physical folds, ranks chi=2, H6=1, safe H7=2, union 3..7
+fibre 0 1 restored row 8 leaf graft : 4 physical folds, ranks chi=2, H6=1, safe H7=2, union 3..7
+fibre 0 1 restored row 9 leaf graft : 4 physical folds, ranks chi=2, H6=1, safe H7=2, union 3..7
+fibre 1 -1 restored row 8 leaf graft : 4 physical folds, ranks chi=2, H6=1, safe H7=2, union 3..7
+fibre 1 -1 restored row 9 leaf graft : 4 physical folds, ranks chi=2, H6=1, safe H7=2, union 3..7
+fibre 1 1 restored row 8 leaf graft : 4 physical folds, ranks chi=2, H6=1, safe H7=2, union 3..7
+fibre 1 1 restored row 9 leaf graft : 4 physical folds, ranks chi=2, H6=1, safe H7=2, union 3..7
+fibre 0 -1 restored row 8 root multiset : 4 physical folds, ranks chi=2, H6=1, safe H7=2, union 3..7
+fibre 0 -1 restored row 9 root multiset : 4 physical folds, ranks chi=2, H6=1, safe H7=2, union 3..7
+fibre 0 1 restored row 8 root multiset : 4 physical folds, ranks chi=2, H6=1, safe H7=2, union 3..7
+fibre 0 1 restored row 9 root multiset : 4 physical folds, ranks chi=2, H6=1, safe H7=2, union 3..7
+fibre 1 -1 restored row 8 root multiset : 4 physical folds, ranks chi=2, H6=1, safe H7=2, union 3..7
+fibre 1 -1 restored row 9 root multiset : 4 physical folds, ranks chi=2, H6=1, safe H7=2, union 3..7
+fibre 1 1 restored row 8 root multiset : 4 physical folds, ranks chi=2, H6=1, safe H7=2, union 3..7
+fibre 1 1 restored row 9 root multiset : 4 physical folds, ranks chi=2, H6=1, safe H7=2, union 3..7

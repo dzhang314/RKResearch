@@ -1,0 +1,3 @@
+main-commit	path	source-sha256
+27250f7a8c48bc38bd1357695adef7b9c542bcec	ai-generated/research/rk-native-two-endpoint-jacobi-lines/RKTwoEndpointWeightJacobi.lean	6f9afb5a28c3156c1a0add3d4ec61f94546cef3a1aec0a613e29a82f06d28894
+f087d72d4238e5926dcefe34db9c2e3225947893	ai-generated/lean/RKCert/NodalPrimitive.lean	afe70901857baba4850ab13e4eb4370f005620408525d53d037ed4cc930f9859

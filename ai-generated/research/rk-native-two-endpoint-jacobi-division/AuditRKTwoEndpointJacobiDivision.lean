@@ -1,0 +1,4 @@
+module
+import RKTwoEndpointJacobiDivision
+#check RKResearch.Certified.Graded.ERK12.WidthEighteen.degree_six_two_endpoint_moments_affine_multiple
+#print axioms RKResearch.Certified.Graded.ERK12.WidthEighteen.degree_six_two_endpoint_moments_affine_multiple

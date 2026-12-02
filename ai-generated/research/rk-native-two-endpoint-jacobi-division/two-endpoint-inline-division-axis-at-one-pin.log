@@ -1,0 +1,22 @@
+RKTwoEndpointJacobiDivision
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.degree_six_two_endpoint_moments_affine_multiple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.809s
+user	0m1.306s
+sys	0m0.494s
+AuditRKTwoEndpointJacobiDivision
+RKResearch.Certified.Graded.ERK12.WidthEighteen.degree_six_two_endpoint_moments_affine_multiple.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {V : Polynomial K} (vd : V.natDegree ≤ 6)
+  (paid : ∀ (k : Fin 4), (RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndpointMoment ↑k) V = 0) {x : K}
+  (v0 : Polynomial.eval x V = 0)
+  (j0 : Polynomial.eval x (RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndpointJacobiFive K) = 0) :
+  ∃ Q, Q.natDegree ≤ 1 ∧ V = Q * RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndpointJacobiFive K
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.degree_six_two_endpoint_moments_affine_multiple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.111s
+user	0m0.764s
+sys	0m0.331s

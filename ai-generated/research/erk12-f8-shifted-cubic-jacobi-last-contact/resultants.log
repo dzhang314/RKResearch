@@ -1,0 +1,4 @@
+canonical contact: quartic degrees in L; b degrees 3,3,6
+all cleared denominators supported at b=0,1; third content positive or a=0,a=b
+exact Sylvester degrees 24,36; 25+37 independent specialized determinants, fixed degrees
+original resultants coprime over Q[b]; exact Bezout identity

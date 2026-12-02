@@ -1,0 +1,2 @@
+complete rational norm degrees and equal-defect moment degree 21 24 6 : all three original gcds with the degree-eight diagonal are one
+25 exact independent iterated-primitive sections and full 5x5 Sylvester norms cover both original coefficient bounds

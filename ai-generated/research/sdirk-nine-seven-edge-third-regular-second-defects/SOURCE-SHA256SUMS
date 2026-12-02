@@ -1,0 +1,8 @@
+cdb6699a47f33bb5865f92b1bbe4266b5148653b88683ae2f1f522c78aa91224  README.md
+43ed0349fe76731c87fbe72b5f42525293c56dede82bb27581a78075651e5a56  certify.py
+b076409691936a1a4a6f43e87700ebefc07c3be5295839bf55c4fb2c92d392df  direct.py
+041f3c949c905b42f7b779b13c47d1a41aa0ff52de194075c5d2faa2edbfcff2  kernel.py
+2e4e3bfb05182adfbf0dc38e7ed154b17320677bd7a1486f47a03e91cede37cc  stock.py
+dda5a06aa1d39b09c6e126861a7062fb4884a63328ea30751237243486cbc453  ../../lean/RKCert/ReviewedNative/SDIRK9ThirdRegularSecondDefects.lean
+e9de4d478042eeb5724836798854b111309af9c92e6a167f5aa314e6812cc5ae  ../sdirk-nine-seven-edge-ordinary-second-slack-regular-candidates/SHA256SUMS
+d6aad719a35169648a26a1f2955f63e9a04b4e6374c7f12cbf303b854a5a2ac7  ../sdirk-nine-seven-edge-ordinary-rank-two-first-slack-excluded/SHA256SUMS

@@ -1,0 +1,1 @@
+complete rational norm degrees and equal-defect moment degree 21 24 6 : all three original gcds with the degree-eight diagonal are one

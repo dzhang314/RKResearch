@@ -1,0 +1,8 @@
+module
+
+import ERK12WidthEighteenEigenLiteralAlignment
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check actual_minimum_noninvariant_eigen_width_eighteen_aligns
+#print axioms actual_minimum_noninvariant_eigen_width_eighteen_aligns

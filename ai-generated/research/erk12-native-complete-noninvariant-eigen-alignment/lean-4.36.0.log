@@ -1,0 +1,42 @@
+ERK12WidthEighteenEigenLiteralAlignment
+ERK12WidthEighteenEigenLiteralAlignment.lean:55:6: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [s, e]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+ERK12WidthEighteenEigenLiteralAlignment.lean:103:40: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [s, wi]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_noninvariant_eigen_width_eighteen_aligns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.997s
+user	0m1.339s
+sys	0m0.638s
+AuditERK12WidthEighteenEigenLiteralAlignment
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_noninvariant_eigen_width_eighteen_aligns.{u_1}
+  {K : Type u_1} [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (floor : OrdinaryElevenNoWidthSixteen K) (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0)
+  (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (escape :
+    ¬Submodule.map (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.nodes A))
+          (RKResearch.Certified.Graded.Reverse.annih (RKResearch.Certified.Graded.treeSpace A 9)) ≤
+        RKResearch.Certified.Graded.Reverse.annih (RKResearch.Certified.Graded.treeSpace A 9))
+  {eig : K}
+  (eigen :
+    (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.nodes A))
+        (RKResearch.Certified.Graded.Reverse.firstSeed A b) =
+      eig • RKResearch.Certified.Graded.Reverse.firstSeed A b) :
+  AlignedOrdinaryTwelveWidthEighteen K
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_noninvariant_eigen_width_eighteen_aligns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.165s
+user	0m0.700s
+sys	0m0.459s

@@ -1,0 +1,7 @@
+# Same-width alignment of the noninvariant eigenrow chart
+
+Over a characteristic-zero field, let a strict eighteen-stage tableau satisfy genuine ordinary rooted order twelve, minimum pure sextic rank six, and a first reflected residual which is a clock eigenrow. If the genuine ninth annihilator is not clock invariant, an ordinary order-twelve strict tableau with the same eighteen stages and zero first reflected residual exists. The only explicit external callback excludes strict sixteen-stage ordinary order eleven over the same field. The verified chain also uses the existing field exclusion at width seventeen for ordinary order twelve; it invokes no weighted-order floor.
+
+The genuine terminal copy pays ordinary order eleven on the retained prefix. The actual second and third retained sites are examined with exact paid rank-two rows; neither a zero third weight nor a zero third discrepancy is divided out. In the only remaining live case both retained taps and the physical discrepancy of the third site vanish and its abscissa is one. The earlier copy representative is off-unit, so the original site's weight is unchanged and its entire original column is zero. The checked physical permutation and literal terminal absorption align the original width. This formalizes the guarded written reduction at 9bb6d2a1. It neither excludes an aligned tableau nor asserts any new numerical stage floor.
+
+The source and fresh import passed Lean 4.36.0 with standard axioms only. Local timings and two harmless unnecessarySimpa lints are recorded in the log.

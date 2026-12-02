@@ -1,0 +1,7 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-single-overlap-origin-canceled-proper-shared-class-mismatch 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-single-overlap-origin-canceled-proper-shared-class-clean-low 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-single-overlap-origin-canceled-proper-shared-class-fitted-high 8
+Verified 3 direct mathematical endpoint manifests and all entries.
+two-cancel-single-overlap-origin-canceled-proper-shared-class-mismatch exact replay byte-matched
+two-cancel-single-overlap-origin-canceled-proper-shared-class-clean-low exact replay byte-matched
+two-cancel-single-overlap-origin-canceled-proper-shared-class-fitted-high exact replay byte-matched

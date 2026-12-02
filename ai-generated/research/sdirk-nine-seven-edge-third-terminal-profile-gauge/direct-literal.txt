@@ -1,0 +1,4 @@
+rooted tree order counts [1, 1, 2, 4, 9, 20, 48, 115, 286, 719, 1842, 4766, 12486, 32973] total 53272 three integer calibrations
+nonidentical terminal rooted profiles and fold losses by order [(0, 0), (0, 0), (0, 0), (0, 0), (0, 0), (0, 0), (0, 0), (1, 1), (8, 8), (43, 43), (189, 189), (739, 739), (2670, 2670), (9130, 9130)]
+all original individual elementary weights common digest d11f71a41cacd0c4e00b3965ea88cd56037deeb850e9d696dbe088f612c0ab58
+explicit order-fifteen two-tall witness, grade-seven terminal difference 72 changes [0, 31104, -124416]

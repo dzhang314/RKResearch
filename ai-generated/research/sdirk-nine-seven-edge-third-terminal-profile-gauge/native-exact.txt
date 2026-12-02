@@ -1,0 +1,8 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'RKResearch.Certified.TerminalProfileGauge.mixMatrix_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.TerminalProfileGauge.mix_cancel' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.TerminalProfileGauge.mix_mul_of_agree' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.TerminalProfileGauge.change_act' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.TerminalProfileGauge.phi_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.TerminalProfileGauge.elementary_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.TerminalProfileGauge.hasOrder_change' depends on axioms: [propext, Classical.choice, Quot.sound]

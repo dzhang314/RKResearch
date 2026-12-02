@@ -1,0 +1,11 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-proper-fitted 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-single-overlap-distinct-guarded 8
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-single-overlap-nongrid-split 7
+dirk14-m6-one-two-zero-bw-h2-seven-head-primitive-fit 6
+Verified 4 direct mathematical endpoint manifests and all entries.
+1237 30 pairs: affine slope / u(a) / u(rho) / cubic leading / cubic(a) / amplitude-difference products 744 389 137 585 500 856
+1361 30 pairs: affine slope / u(a) / u(rho) / cubic leading / cubic(a) / amplitude-difference products 684 642 855 578 721 1156
+202751 30 pairs: affine slope / u(a) / u(rho) / cubic leading / cubic(a) / amplitude-difference products 139605 172634 181740 83029 34715 72757
+202987 30 pairs: affine slope / u(a) / u(rho) / cubic leading / cubic(a) / amplitude-difference products 54172 57866 69072 135395 99721 42900
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-single-overlap-nongrid-split exact replay byte-matched
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-proper-fitted exact replay byte-matched

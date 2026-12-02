@@ -1,0 +1,2 @@
+place 1823 499 q derivative 967 Laguerre and first-pair roots [[219, 298, 1377, 1764], [856, 969]] 78 S3 determinants/resultants SHA 918e1150f051420123a5c3eae7b8391118e420bc378ef5f08f3705d1c2aee84e
+place 1847 1365 q derivative 1085 Laguerre and first-pair roots [[34, 64, 217, 1544], [44, 1805]] 78 S3 determinants/resultants SHA 1d755ae31cc199293b3e2d7eeb442d52724fc422afc0fdb87784917be7a062ae

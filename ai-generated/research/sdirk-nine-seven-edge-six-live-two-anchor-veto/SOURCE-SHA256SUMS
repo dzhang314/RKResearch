@@ -1,0 +1,9 @@
+3c5b5d7824a0081340ea7470516edee060b24477ff084c5f90fcf86106573be5  README.md
+1ef5b4cc76ef06b5e5ef839de6d5fbae1e0cc850031011d379ba6dcd3962ac36  certify.py
+eb732af1055dc109542b5d045c5ec797684adc69f701af034103c50c325f7c60  direct.py
+64eb5904f0851267e4cbce6020469fc9559ad502cdda822862e804167d48bf7d  kernel.py
+5de436622c34098dccd4ca4634d5e9e0e8eb891dc58b3ae2be348612c20285e7  stock.py
+cef5caae45605924848d3bb36b0bbb3545be45ca8cf227159af0599aa2af71ab  ../../lean/RKCert/ReviewedNative/SDIRK9SixLiveTwoAnchors.lean
+60e9e12e2704a766a957f281280e7e91cf8065dcee924465e61d3ee7b7b662bd  ../sdirk-nine-seven-edge-signed-first-two-singletons-excluded/SHA256SUMS
+a6bd8563c76b838f4b80cfda45e2deabd264e67fc65bacd295c685fe046b2d2b  ../sdirk-nine-seven-edge-five-live-labels-signed-pair-excluded/SHA256SUMS
+ab2175076216a8d7b9946abc6d2f0cfee4ab11d0955aa2be2cdb3e9a271d10d0  ../sdirk-nine-seven-edge-slack-and-support/SHA256SUMS

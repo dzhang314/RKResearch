@@ -1,0 +1,1 @@
+156 degree-at-most-eleven Bezout identities; twelve distinct inputs checked in each of twelve blocks

@@ -1,0 +1,2 @@
+literal prime 1823 499 integer 12x12 Sylvesters 78 det/resultant SHA 918e1150f051420123a5c3eae7b8391118e420bc378ef5f08f3705d1c2aee84e
+literal prime 1847 1365 integer 12x12 Sylvesters 78 det/resultant SHA 1d755ae31cc199293b3e2d7eeb442d52724fc422afc0fdb87784917be7a062ae

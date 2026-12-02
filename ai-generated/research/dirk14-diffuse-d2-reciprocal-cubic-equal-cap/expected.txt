@@ -1,0 +1,5 @@
+The equal-cofactor original eighth equations give the exact physical fourth-derivative scalar functional.
+Kernel 1: five real distinct nonendpoint roots; old orientation signs: .+++- -.-+- -+.+- ---.- ++++.
+Kernel 2: five real distinct nonendpoint roots; old orientation signs: .+++- -.-+- -+.+- ---.- ++++.
+Kernel 3: five real distinct nonendpoint roots; old orientation signs: .+++- -.-+- -+.+- ---.- ++++.
+All sixty original undivided old-orientation tests fail with strict clearance.

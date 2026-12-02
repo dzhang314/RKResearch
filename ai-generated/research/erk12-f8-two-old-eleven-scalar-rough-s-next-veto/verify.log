@@ -1,0 +1,12 @@
+true rank-two r actual row; all three fifth residual enclosures <1e-75
+actual r taps -1113.067683152 321.6293827932 0.01467685256379
+true donor rank [1, 2, 3] 0e-84
+true donor rank [1, 2, 4] 0.3803959341
+true donor rank [1, 3, 4] -463.5345752
+true donor rank [2, 3, 4] -273.8608605
+actual t 0.880646408732067 physical mass magnitude minimum 0.000494907852343
+actual 6×4 recipient matrix, paid low pivot rank four; fourth |det| 80.1706864599 3
+true candidate 5 56.8307975853 -33.5743140962
+true candidate 6 3935.52669757 -8814.29208689
+true candidate 7 -12598.1525015 -22668.6370739
+true candidate 8 -121498.398983 22843.4987758

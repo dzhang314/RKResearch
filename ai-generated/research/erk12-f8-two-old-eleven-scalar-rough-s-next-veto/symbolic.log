@@ -1,0 +1,3 @@
+exact original next determinant -72*R**3*h**4*(-R + v)/((3*h + 1)**3*(4*h + 1)**2*(5*h + 1))
+exceptional eta=0 leaves only ν2; recurrence j=2 forces it zero
+exceptional eta=-1/5 leaves only ν5; recurrence j=4 forces it zero

@@ -1,0 +1,13 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-head-pair-straddles 9
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-proper-both-mismatch-cutoff-diagonal 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-origin-third-no-late 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-proper-both-mismatch-second-zero-diagonal 7
+Verified 4 direct mathematical endpoint manifests and all entries.
+lean/DIRK-ORDER-FOURTEEN.md 83e6610d2fb7c3f62fa9c44729e9d23c7c235350de5e8771b4923f2be4a053cd
+lean/RKCert/DirkOrder14Bound.lean 43ebecd0ed84171f2548a738b52209f4d990f2cd4947494c8ec19a8b3ad0bb31
+Unconditional width-19 floor statement and native theorem source pins verified; no Lean run.
+48 exact diagonal scalar and signed controls; 120 degree-five primitive signs
+1237 30 ordered first/second cuts; five-mark determinant product 513
+1361 30 ordered first/second cuts; five-mark determinant product 318
+202751 30 ordered first/second cuts; five-mark determinant product 106517
+202987 30 ordered first/second cuts; five-mark determinant product 170277

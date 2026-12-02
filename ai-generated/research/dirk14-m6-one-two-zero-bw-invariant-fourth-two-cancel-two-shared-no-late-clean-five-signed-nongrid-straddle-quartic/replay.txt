@@ -1,0 +1,7 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-signed-nongrid-both-later-pair 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-signed-nongrid-pure-propagation 7
+Verified 2 direct mathematical endpoint manifests and all entries.
+202751 2160 algebraic contacts; signed no-outside quartic guard norm products 163137 129516 166360 16646 105884 85670 81517
+202987 2160 algebraic contacts; signed no-outside quartic guard norm products 511 24146 12807 6451 41644 160622 100675
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-signed-nongrid-both-later-pair exact replay byte-matched
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-signed-nongrid-pure-propagation exact replay byte-matched

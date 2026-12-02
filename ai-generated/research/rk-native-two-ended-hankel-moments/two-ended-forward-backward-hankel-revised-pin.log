@@ -1,0 +1,59 @@
+RKTwoEndedHankelMoments
+RKTwoEndedHankelMoments.lean:28:8: warning: automatically included section variable(s) unused in theorem `_private.RKTwoEndedHankelMoments.0.RKResearch.Certified.Graded.ERK12.WidthEighteen.hankel_minor_zero_from_recurrence`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+RKTwoEndedHankelMoments.lean:37:8: warning: automatically included section variable(s) unused in theorem `_private.RKTwoEndedHankelMoments.0.RKResearch.Certified.Graded.ERK12.WidthEighteen.hull_erase`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+RKTwoEndedHankelMoments.lean:91:8: warning: automatically included section variable(s) unused in theorem `_private.RKTwoEndedHankelMoments.0.RKResearch.Certified.Graded.ERK12.WidthEighteen.moment_add`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.two_ended_five_dormant_hankel_minors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.two_ended_quadratic_hankel_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.two_ended_cubic_hankel_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.405s
+user	0m2.043s
+sys	0m0.344s
+AuditRKTwoEndedHankelMoments
+RKResearch.Certified.Graded.ERK12.WidthEighteen.two_ended_five_dormant_hankel_minors.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] (T : Finset K) (five : T.card = 5) (zero : 0 ∈ T) {x y : K} (hx : x ∈ T) (hy : y ∈ T) (x0 : x ≠ 0)
+  (y0 : y ≠ 0) (xy : x ≠ y) (P : Polynomial K)
+  (paid :
+    ∀ k ≤ 3,
+      Polynomial.eval 1 (RKResearch.Certified.Graded.primitive (Polynomial.X ^ k * (P * RKCert.Endpoint.nodalHull T))) =
+        0) :
+  RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedHankelMinor
+        (RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedHankelMoment P x y) 2 =
+      0 ∧
+    RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedHankelMinor
+        (RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedHankelMoment P x y) 3 =
+      0
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.two_ended_five_dormant_hankel_minors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.two_ended_quadratic_hankel_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.two_ended_cubic_hankel_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.006s
+user	0m0.684s
+sys	0m0.322s

@@ -1,0 +1,6 @@
+module
+import RKTwoEndedHankelMoments
+#check RKResearch.Certified.Graded.ERK12.WidthEighteen.two_ended_five_dormant_hankel_minors
+#print axioms RKResearch.Certified.Graded.ERK12.WidthEighteen.two_ended_five_dormant_hankel_minors
+#print axioms RKResearch.Certified.Graded.ERK12.WidthEighteen.two_ended_quadratic_hankel_moment
+#print axioms RKResearch.Certified.Graded.ERK12.WidthEighteen.two_ended_cubic_hankel_moment

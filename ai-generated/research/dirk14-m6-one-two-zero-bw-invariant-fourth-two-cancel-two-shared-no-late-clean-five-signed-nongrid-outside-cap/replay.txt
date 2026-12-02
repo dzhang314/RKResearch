@@ -1,0 +1,6 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-signed-nongrid-both-later-pair 7
+Verified 1 direct mathematical endpoint manifests and all entries.
+1237 30 fixed quartet/fifth choices; compensated primitive determinant product 17
+202751 30 fixed quartet/fifth choices; compensated primitive determinant product 125170
+202987 30 fixed quartet/fifth choices; compensated primitive determinant product 196572
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-signed-nongrid-both-later-pair exact replay byte-matched

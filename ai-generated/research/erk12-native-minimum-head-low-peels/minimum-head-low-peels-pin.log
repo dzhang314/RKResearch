@@ -1,0 +1,51 @@
+ERK12WidthEighteenMinimumHeadPeels
+ERK12WidthEighteenMinimumHeadPeels.lean:33:25: warning: `Module.End.one_apply` has been deprecated: Use `one_apply_eq_self` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : One F} [self : IsOneApplyEqSelf F]
+    (x : α), 1 x = x
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M] (x : M), 1 x = x
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.one_apply` to `one_apply_eq_self x`).
+ERK12WidthEighteenMinimumHeadPeels.lean:36:35: warning: `Module.End.one_apply` has been deprecated: Use `one_apply_eq_self` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : One F} [self : IsOneApplyEqSelf F]
+    (x : α), 1 x = x
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M] (x : M), 1 x = x
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.one_apply` to `one_apply_eq_self x`).
+'RKResearch.Certified.Graded.clock_chain_earlier_iterate_unpaid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_head_low_grade_peels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.032s
+user	0m1.472s
+sys	0m0.565s
+AuditERK12WidthEighteenMinimumHeadPeels
+RKResearch.Certified.Graded.clock_chain_earlier_iterate_unpaid.{u_1, u_2} {K : Type u_1} [Field K] {V : Type u_2}
+  [AddCommGroup V] [Module K V] {T : V →ₗ[K] V} {U : Submodule K V} {w : V} (stable : Submodule.map T U ≤ U) {m n : ℕ}
+  (pos : 0 < m) (mn : m ≤ n) (late : (T ^ n) w ∉ RKCert.OneEscape.chain T U w n) :
+  (T ^ m) w ∉ RKCert.OneEscape.chain T U w m
+'RKResearch.Certified.Graded.clock_chain_earlier_iterate_unpaid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_head_low_grade_peels.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0)
+  (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6) {r : ℕ} (r3 : 3 ≤ r) {U : Submodule K (Fin 18 → K)}
+  {w : Fin 18 → K} (H : MinimumLiveHead A r U w) :
+  zeroSpace A 4 ≤ RKCert.OneEscape.chain (diag (nodes A)) U w (r - 1) ∧
+    zeroSpace A 3 ≤ RKCert.OneEscape.chain (diag (nodes A)) U w (r - 2) ∧
+      zeroSpace A 2 ≤ RKCert.OneEscape.chain (diag (nodes A)) U w (r - 3)
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_head_low_grade_peels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.201s
+user	0m0.854s
+sys	0m0.340s

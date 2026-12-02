@@ -1,0 +1,10 @@
+module
+
+import ERK12WidthEighteenMinimumHeadPeels
+
+open RKResearch.Certified.Graded RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check clock_chain_earlier_iterate_unpaid
+#print axioms clock_chain_earlier_iterate_unpaid
+#check actual_minimum_head_low_grade_peels
+#print axioms actual_minimum_head_low_grade_peels

@@ -1,0 +1,7 @@
+module
+public import ERKAffinePrefixTreeImage
+open RKResearch.Certified.Graded.Reverse
+#check affine_prefix_treeSpace_image
+#check finrank_image_of_exact_readback
+#print axioms affine_prefix_treeSpace_image
+#print axioms finrank_image_of_exact_readback

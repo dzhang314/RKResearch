@@ -1,0 +1,38 @@
+ERKAffinePrefixTreeImage
+'RKResearch.Certified.Graded.Reverse.affine_prefix_treeSpace_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.finrank_image_of_exact_readback' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.158s
+user	0m0.999s
+sys	0m0.665s
+AuditERKAffinePrefixTreeImage
+RKResearch.Certified.Graded.Reverse.affine_prefix_treeSpace_image.{u_1} {K : Type u_1} [Field K] {n s : ℕ}
+  {A : Matrix (Fin s) (Fin s) K} (strict : ∀ (i j : Fin s), i ≤ j → A i j = 0) (hk : n ≤ s) {a d : Fin n} (ad : a ≠ d)
+  {μ : K} (μnz : μ ≠ 0) (q g : ℕ)
+  (anchors :
+    ∀ (t : RKResearch.FiniteRootedTree),
+      ↑t.order ≤ q → RKResearch.Φ t A (Fin.castLE hk a) = RKResearch.Φ t A (Fin.castLE hk d))
+  (budget : g + 1 ≤ 2 * q) :
+  RKResearch.Certified.Graded.treeSpace
+      (RKResearch.Certified.Graded.affineConjugate (RKResearch.Certified.Graded.prefixMatrix A hk) a d μ) g =
+    Submodule.map
+      (RKResearch.Certified.Graded.affineCoordinateMix a d μ ∘ₗ RKResearch.Certified.Graded.prefixRestrict hk)
+      (RKResearch.Certified.Graded.treeSpace A g)
+RKResearch.Certified.Graded.Reverse.finrank_image_of_exact_readback.{u_1, u_2, u_3} {K : Type u_1} [Field K]
+  {U : Type u_2} {V : Type u_3} [AddCommGroup U] [Module K U] [AddCommGroup V] [Module K V] (E : Submodule K U)
+  (L : U →ₗ[K] V) (S : V → U) (inverse : ∀ u ∈ E, S (L u) = u) :
+  Module.finrank K ↥(Submodule.map L E) = Module.finrank K ↥E
+'RKResearch.Certified.Graded.Reverse.affine_prefix_treeSpace_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.finrank_image_of_exact_readback' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m0.916s
+user	0m0.662s
+sys	0m0.250s

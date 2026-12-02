@@ -1,0 +1,92 @@
+RKTwoEndpointWeightJacobiData
+RKTwoEndpointWeightJacobiData.lean:22:0: warning: automatically included section variable(s) unused in theorem `RKResearch.Certified.Graded.ERK12.WidthEighteen.two_endpoint_jacobi_four_natDegree_le`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+RKTwoEndpointWeightJacobiData.lean:25:0: warning: automatically included section variable(s) unused in theorem `RKResearch.Certified.Graded.ERK12.WidthEighteen.two_endpoint_jacobi_five_natDegree_le`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+RKTwoEndpointWeightJacobiData.lean:28:0: warning: automatically included section variable(s) unused in theorem `RKResearch.Certified.Graded.ERK12.WidthEighteen.two_endpoint_jacobi_four_top_coeff`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+RKTwoEndpointWeightJacobiData.lean:32:0: warning: automatically included section variable(s) unused in theorem `RKResearch.Certified.Graded.ERK12.WidthEighteen.two_endpoint_jacobi_five_top_coeff`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+RKTwoEndpointWeightJacobiData.lean:36:0: warning: automatically included section variable(s) unused in theorem `RKResearch.Certified.Graded.ERK12.WidthEighteen.two_endpoint_jacobi_four_eval`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+RKTwoEndpointWeightJacobiData.lean:40:11: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+RKTwoEndpointWeightJacobiData.lean:40:11: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+RKTwoEndpointWeightJacobiData.lean:42:0: warning: automatically included section variable(s) unused in theorem `RKResearch.Certified.Graded.ERK12.WidthEighteen.two_endpoint_jacobi_five_eval`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+RKTwoEndpointWeightJacobiData.lean:46:11: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+RKTwoEndpointWeightJacobiData.lean:46:11: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+RKTwoEndpointWeightJacobiData.lean:48:0: warning: automatically included section variable(s) unused in theorem `RKResearch.Certified.Graded.ERK12.WidthEighteen.unit_primitive_ofFn`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+RKTwoEndpointWeightJacobiData.lean:60:0: warning: automatically included section variable(s) unused in theorem `RKResearch.Certified.Graded.ERK12.WidthEighteen.two_endpoint_moment_apply`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.two_endpoint_jacobi_four_moments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.two_endpoint_jacobi_five_moments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m6.751s
+user	0m5.596s
+sys	0m0.813s
+AuditRKTwoEndpointWeightJacobiData
+RKResearch.Certified.Graded.ERK12.WidthEighteen.two_endpoint_jacobi_four_moments.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] (k : Fin 4) :
+  (RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndpointMoment ↑k)
+      (RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndpointJacobiFour K) =
+    0
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.two_endpoint_jacobi_four_moments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.two_endpoint_jacobi_five_moments.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] (k : Fin 5) :
+  (RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndpointMoment ↑k)
+      (RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndpointJacobiFive K) =
+    0
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.two_endpoint_jacobi_five_moments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.465s
+user	0m1.045s
+sys	0m0.422s

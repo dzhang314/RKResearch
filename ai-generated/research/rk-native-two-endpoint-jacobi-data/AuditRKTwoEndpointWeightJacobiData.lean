@@ -1,0 +1,6 @@
+module
+import RKTwoEndpointWeightJacobiData
+#check RKResearch.Certified.Graded.ERK12.WidthEighteen.two_endpoint_jacobi_four_moments
+#print axioms RKResearch.Certified.Graded.ERK12.WidthEighteen.two_endpoint_jacobi_four_moments
+#check RKResearch.Certified.Graded.ERK12.WidthEighteen.two_endpoint_jacobi_five_moments
+#print axioms RKResearch.Certified.Graded.ERK12.WidthEighteen.two_endpoint_jacobi_five_moments

@@ -1,0 +1,1 @@
+200 rooted elementary weights agree through size eight; one change at size nine: -3.

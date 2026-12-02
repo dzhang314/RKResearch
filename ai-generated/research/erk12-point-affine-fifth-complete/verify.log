@@ -1,0 +1,4 @@
+Honest fourth: true normalized j=3,4,5 quadratic has nonzero constant -lambda*r^2
+Honest fifth: regular adjacent k=3,4,5 forces r/x=1 without any F(r) division
+Honest fifth half branch: exact positive square (r-2x)^2+2x^2
+Real terminal-excluding scalar moment is -(k-3/5)^2/12-1/300

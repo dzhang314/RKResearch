@@ -1,0 +1,29 @@
+small 1 rank 1 pivots (0,) paid attachments 0
+small 2 rank 1 pivots (0,) paid attachments 1
+small 3 rank 2 pivots (0, 1) paid attachments 2
+small 4 rank 3 pivots (0, 1, 2) paid attachments 5
+large 9 exact independent 1 rows in full span 1 primitive 0 residuals 0
+large 8 exact independent 2 rows in full span 3 primitive 9 residuals 18
+large 7 exact independent 4 rows in full span 7 primitive 12 residuals 48
+large 6 exact independent 6 rows in full span 17 primitive 10 residuals 60
+large 5 exact independent 9 rows in full span 35 primitive 10 residuals 90
+actual height index, source tag 5 20 (7, 2, 0, 3, True) nonempty original scalar gates 32 188 unique atom hex upper bytes 5443232
+native candidate source: atoms 5443232 shared denominators 90643 term occurrences across three coefficient gates 2342 quotient hex bytes avoided 1891187 max radix bits 30121
+hardest actual target actual_3 three radix/term pairs [(30121, 65), (30121, 81), (30121, 97)] out of 32 original nontrivial scalar windows
+SDIRK9DualFitPilotAtoms00 695714 a4f33de31ddb89625eec7487a98850f897d91a2b0f1decf7590d23cb991f99ca
+SDIRK9DualFitPilotAtoms01 699318 13c3edcfc54686a4481d8fced980bd216961d61dd2a9ee38491e1fcf5526be77
+SDIRK9DualFitPilotHardAxis 8516 1fd6c78f864713a5aec044c1895f505d0eed08695b5333fc9f795536baadd33e
+hardest axis g_actual_3 over 34 atoms, shards [0, 1] total atoms 188 all original field windows 32
+SDIRK9DualFitPilotAtoms02 676491 213c0fd2a4b6f790b5499bd18067eddebb4c0963b773e2b3fc7bc8487fe5ff66
+SDIRK9DualFitPilotAtoms03 679252 9cf793b5d993b8db7e641157bb515b6cad190e07c087af941484ccf575eea007
+SDIRK9DualFitPilotAtoms04 684098 3515c6eac6a9eb6857cbb752ef58340fceb4dc49559856b68458bfc7fd1794d7
+SDIRK9DualFitPilotAtoms05 674591 cf016c766f057b9d9aa63b06442c032064f99485499f2d14be76b1a6369fac74
+SDIRK9DualFitPilotAtoms06 672915 0e5eaea7edc20055f1736c687f96db92027e4671d2b40fa43b1788040b5d2f3d
+SDIRK9DualFitPilotAtoms07 666985 4d4082337afdba1688569f2fdef0c9ba30a2fd909ec2fdcb5323981627f4d44d
+SDIRK9DualFitPilotFitPage0 4788 b612e5d42eca683e943059f7558eb8994958730fa473b36cc9a32ff8ba84c41e
+SDIRK9DualFitPilotFitPage1 18418 4a937e9a9905681ed574a779ae702065244fc85d48e6275efe85c21ccb770c75
+SDIRK9DualFitPilotFitPage2 21702 a929936d3dbeb86248aca3ef5072285114593256d3413d295ca90573a824b144
+SDIRK9DualFitPilotFitPage3 23151 0ea16e0e57fceca519264fe47e8e32107e5b964ec4125fa774c3223fcd7aa32b
+SDIRK9DualFitPilotFitPage4 21462 858032439087c686f3c8f210d884cc3483270ec347bb848e6aa622ce32cfea46
+SDIRK9DualFitPilotFitPage5 10876 65cc8b64038d4b0f7819611dc7ed9297369e28dfdd69c9fb6a2d17d7d24832ce
+SDIRK9DualFitPilotFitComplete 1906 c5edfc44b67f158da953c5760dcd6c52a134f2852c28cf84b279d433a5300113

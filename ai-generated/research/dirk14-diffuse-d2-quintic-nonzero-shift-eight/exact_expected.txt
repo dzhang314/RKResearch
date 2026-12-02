@@ -1,0 +1,1 @@
+All four universal Laurent top proportionalities and the exact P6 top coefficient pivot passed.

@@ -1,0 +1,5 @@
+module
+public import ERK12WidthEighteenInvariantMinimumAlignment
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+#check actual_minimum_invariant_width_eighteen_aligns
+#print axioms actual_minimum_invariant_width_eighteen_aligns

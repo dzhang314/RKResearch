@@ -1,0 +1,14 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-disjoint-grade-five 6
+dirk14-m6-invariant-fourth-two-nonzero-core-clocks 6
+dirk14-m6-one-two-zero-bw-h2-seven-head-primitive-fit 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-affine-fifth-proper-pole-reverse-headed 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-affine-fifth-proper-pole-reverse-fixed 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-affine-fifth-proper-pole-reverse-canceled-class 9
+dirk14-m6-one-two-zero-bw-invariant-fourth-affine-fifth-proper-pole-reverse-canceled-nonclass 8
+Verified 7 direct mathematical endpoint manifests and all entries.
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-disjoint-grade-five exact replay byte-matched
+dirk14-m6-one-two-zero-bw-invariant-fourth-affine-fifth-proper-pole-reverse-headed exact replay byte-matched
+1237 six true origin-canceled pivots; two-value affine-band determinant product 334
+1361 six true origin-canceled pivots; two-value affine-band determinant product 57
+202751 six true origin-canceled pivots; two-value affine-band determinant product 112029
+202987 six true origin-canceled pivots; two-value affine-band determinant product 17248

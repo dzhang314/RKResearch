@@ -1,0 +1,20 @@
+RKWeightXJacobiSmallFactorContact
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.real_weight_x_jacobi_small_factor_contact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.730s
+user	0m1.296s
+sys	0m0.422s
+AuditRKWeightXJacobiSmallFactorContact
+RKResearch.Certified.Graded.ERK12.WidthEighteen.real_weight_x_jacobi_small_factor_contact {n : ℕ}
+  (cases : n = 2 ∨ n = 3) {P Q : Polynomial ℝ} (pd : P.natDegree ≤ n) (qd : Q.natDegree ≤ 5 - n) {a x : ℝ} (an : a ≠ 0)
+  (factor : P * Q = Polynomial.C a * weightXJacobiFive ℝ) (rootX : Polynomial.eval x (weightXJacobiFive ℝ) = 0) :
+  Polynomial.eval x (RKResearch.Certified.Graded.primitive (Polynomial.X * P)) ≠ 0
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.real_weight_x_jacobi_small_factor_contact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.365s
+user	0m0.950s
+sys	0m0.407s

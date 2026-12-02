@@ -1,0 +1,5 @@
+module
+import RKWeightXJacobiSmallFactorContact
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+#check real_weight_x_jacobi_small_factor_contact
+#print axioms real_weight_x_jacobi_small_factor_contact

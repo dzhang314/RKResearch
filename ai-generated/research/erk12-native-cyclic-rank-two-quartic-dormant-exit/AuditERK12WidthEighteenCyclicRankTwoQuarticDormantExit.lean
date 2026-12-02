@@ -1,0 +1,5 @@
+module
+import ERK12WidthEighteenCyclicRankTwoQuarticDormantExit
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+#check CyclicActualHeadFrame.rank_two_quiet_living_quartic_false
+#print axioms CyclicActualHeadFrame.rank_two_quiet_living_quartic_false

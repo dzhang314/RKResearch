@@ -1,0 +1,8 @@
+module
+
+import ERK12WidthEighteenCyclicCommonCubicPorts
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check CyclicActualHeadFrame.first_last_dormant_cubic_ports
+#print axioms CyclicActualHeadFrame.first_last_dormant_cubic_ports

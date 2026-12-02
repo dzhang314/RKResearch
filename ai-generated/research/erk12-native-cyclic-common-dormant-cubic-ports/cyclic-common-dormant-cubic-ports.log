@@ -1,0 +1,68 @@
+ERK12WidthEighteenCyclicCommonCubicPorts
+ERK12WidthEighteenCyclicCommonCubicPorts.lean:68:35: warning: `Module.End.one_apply` has been deprecated: Use `one_apply_eq_self` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : One F} [self : IsOneApplyEqSelf F]
+    (x : α), 1 x = x
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M] (x : M), 1 x = x
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.one_apply` to `one_apply_eq_self x`).
+ERK12WidthEighteenCyclicCommonCubicPorts.lean:119:23: warning: `Module.End.one_apply` has been deprecated: Use `one_apply_eq_self` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : One F} [self : IsOneApplyEqSelf F]
+    (x : α), 1 x = x
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M] (x : M), 1 x = x
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.one_apply` to `one_apply_eq_self x`).
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.first_last_dormant_cubic_ports' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.179s
+user	0m1.714s
+sys	0m0.485s
+AuditERK12WidthEighteenCyclicCommonCubicPorts
+RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.first_last_dormant_cubic_ports.{u_1}
+  {K : Type u_1} [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (nonaligned : RKResearch.Certified.Graded.Reverse.firstSeed A b ≠ 0)
+  (noEigen :
+    ∀ (a : K),
+      (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.firstSeed A b) ≠
+        a • RKResearch.Certified.Graded.Reverse.firstSeed A b)
+  (escape :
+    ¬Submodule.map (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.back A b 1) ≤
+        RKResearch.Certified.Graded.Reverse.back A b 1)
+  {r : ℕ} {U : Submodule K (Fin 18 → K)} {w : Fin 18 → K} (M : CyclicActualHeadFrame A b r U w) {v : Fin 18 → K}
+  {P H : Polynomial K} (T : CyclicPaidCubicProfile A b r U w v P H) :
+  ∃ x y,
+    x ≠ 0 ∧
+      y ≠ 0 ∧
+        (b x ≠ 0 ∧ RKResearch.Certified.Graded.Reverse.firstSeed A b x = 0) ∧
+          (b y ≠ 0 ∧ RKResearch.Certified.Graded.Reverse.firstSeed A b y = 0) ∧
+            (∀ (i : Fin 18),
+                i ≠ 0 → b i ≠ 0 → RKResearch.Certified.Graded.Reverse.firstSeed A b i = 0 → x ≤ i ∧ i ≤ y) ∧
+              RKResearch.Certified.Graded.nodes A x ≠ 0 ∧
+                RKResearch.Certified.Graded.nodes A y ≠ 0 ∧
+                  (∀ (k : ℕ),
+                      1 ≤ k →
+                        k ≤ 2 →
+                          Polynomial.eval (RKResearch.Certified.Graded.nodes A x)
+                              (RKResearch.Certified.Graded.primitive (Polynomial.X ^ k * P)) =
+                            0) ∧
+                    ∀ k ≤ 1,
+                      Polynomial.eval (RKResearch.Certified.Graded.nodes A y)
+                          (RKResearch.Certified.Graded.paidBackwardPolynomial (Polynomial.X ^ k * P)) =
+                        0
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.first_last_dormant_cubic_ports' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.088s
+user	0m0.760s
+sys	0m0.324s

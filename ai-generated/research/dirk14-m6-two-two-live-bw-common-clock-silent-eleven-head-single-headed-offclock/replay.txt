@@ -1,0 +1,10 @@
+dirk14-m6-two-two-live-bw-gram-formal-clean-profile 6
+dirk14-m6-two-two-live-bw-invariant-common-reverse-clock-d-support 6
+dirk14-m6-two-two-live-bw-common-clock-silent-four-literal-tail 6
+dirk14-m6-two-two-live-bw-common-clock-silent-twelve-head-headless-formal-complete 6
+dirk14-m6-two-two-live-bw-common-clock-silent-twelve-head-headed-offclock-three-exterior 6
+dirk14-m6-two-two-live-bw-common-clock-silent-twelve-head-headed-offclock-single-return 6
+Verified 6 direct mathematical endpoint manifests and all entries.
+Exact headless-third fibre (Sigma=6/5): ordinary J² coefficient identity, maximum degree 13.
+Positive completion: leading 5936/515, discriminant −391216/64375.
+Literal inverse-zero x excluded by c+ell(0)=7/5; no old 5Sigma−6 guard used.

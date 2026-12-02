@@ -1,0 +1,6 @@
+module
+
+import ERKActualStableLiteralFixedSplit
+
+#check RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_stable_literal_fixed_false_of_conditional_raw_blocks
+#print axioms RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_stable_literal_fixed_false_of_conditional_raw_blocks

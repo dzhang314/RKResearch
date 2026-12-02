@@ -1,0 +1,6 @@
+module
+
+import ERKActualStableLiteralFixedData
+
+#check RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_stable_literal_fixed_data
+#print axioms RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_stable_literal_fixed_data

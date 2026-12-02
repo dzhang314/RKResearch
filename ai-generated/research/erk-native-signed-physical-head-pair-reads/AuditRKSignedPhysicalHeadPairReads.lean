@@ -1,0 +1,7 @@
+module
+import RKSignedPhysicalHeadPairReads
+open RKResearch.Certified.Graded
+#check exact_living_pair_original_head_reads
+#check living_quiet_row_rules_out_exact_head_pair
+#print axioms exact_living_pair_original_head_reads
+#print axioms living_quiet_row_rules_out_exact_head_pair

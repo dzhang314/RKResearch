@@ -1,0 +1,4 @@
+# The true first three low reflected ranks
+For an actual strict characteristic-zero explicit tableau of width eighteen and rooted order twelve, aligned first adjoint and grade-seven rank at least fifteen force exact paired/primitive reverse ranks through three. The rank-three space is exactly the actual grade-seven annihilator; the rank-two reverse space is not clock invariant. The genuine quartic product puts the original vector of weighted quartic head values in that third room. No fourth reverse rank or independent reversed order is taken as known. The direct source and fresh import passed with only three standard axioms. The single unused-section-variable warning is lint only.
+
+Lean 4.36.0 and pinned Mathlib with exact dependency paths. Compile the source first and fresh audit in a new process. No changes to the source or warning suppression were used for the recorded result.

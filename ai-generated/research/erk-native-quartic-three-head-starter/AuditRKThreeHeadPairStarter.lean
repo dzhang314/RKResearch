@@ -1,0 +1,7 @@
+module
+import RKThreeHeadPairStarter
+
+open RKResearch.Certified.Graded
+
+#check some_exact_pair_of_three_head_clocks
+#print axioms some_exact_pair_of_three_head_clocks

@@ -1,0 +1,8 @@
+module
+import RKFixedLobattoDoubling
+open RKResearch.Certified.Graded.FixedLobattoDoubling
+#check no_doubled_interior_pair
+#check doubled_nonzero_fixed_score_ends_at_one
+#print axioms interiorQuintic_reflect
+#print axioms no_doubled_interior_pair
+#print axioms doubled_nonzero_fixed_score_ends_at_one

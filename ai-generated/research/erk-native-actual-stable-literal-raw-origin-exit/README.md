@@ -1,0 +1,4 @@
+# Guarded original stable literal raw origin is excluded
+For a characteristic-zero field, the exact actual strict width-eighteen order-twelve tableau is impossible under first-adjoint alignment and grade-seven room, exact twelve nonzero original weights, clock-invariant rank-three raw core and the genuine stable two-head F5/F6 flag, the actual unit-terminal literal grade-six zero-numerator marker, and raw physical origin with two distinct nonzero nonmodel localized raw vectors outside the core. The simple raw rank cap is explicitly retained. No forward model loudness, chronology of repeated clocks, or standalone new stage bound is assumed. This is the two-foreign actual raw-origin theorem, not the separately written one-foreign refinement or the living-origin branch. Both direct source and fresh import passed with standard axioms only.
+
+Use exact dependency pins and Lean 4.36.0; compile the source and start a fresh process for the audit.

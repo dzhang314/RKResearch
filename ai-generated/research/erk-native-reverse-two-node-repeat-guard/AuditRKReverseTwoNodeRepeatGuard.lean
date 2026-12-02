@@ -1,0 +1,9 @@
+module
+import RKReverseTwoNodeRepeatGuard
+
+open RKCert.ReverseTwoNode
+
+#check two_node_repeat_without_shift
+#check two_node_step_with_repeat_guard
+#print axioms two_node_repeat_without_shift
+#print axioms two_node_step_with_repeat_guard

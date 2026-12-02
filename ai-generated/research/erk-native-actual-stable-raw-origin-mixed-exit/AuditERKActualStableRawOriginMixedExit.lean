@@ -1,0 +1,6 @@
+module
+
+import ERKActualStableRawOriginMixedExit
+
+#check RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_raw_origin_contradiction_of_paid_mixed_companion
+#print axioms RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_raw_origin_contradiction_of_paid_mixed_companion

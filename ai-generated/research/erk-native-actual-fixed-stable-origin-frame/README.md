@@ -1,0 +1,4 @@
+# The physical origin supplies the strict reversed-prefix guard
+An actual fixed signed score grid, the greatest nonzero reflected living pivot, and literal zero-fibre data supply the original reversed-prefix frame. For a living origin, the unique living zero-clock coordinate and another nonzero reflected score show its pivot cannot be the origin. In the raw case, the explicitly supplied original zero-clock axes in the genuine pure core make the low adjoints individually silent before the cut. The two arms remain guarded, not numerical clock assumptions. Exact source and fresh audit passed with standard axioms only; private helpers report two section-variable lints.
+
+Rebuild on Lean 4.36.0 with the exact pinned dependency graph; compile the source first and run the audit in a separate fresh process.

@@ -1,0 +1,10 @@
+module
+import RKFixedLobattoPolynomial
+open RKResearch.Certified.Graded.FixedLobattoDoubling
+#check forward_model_eval
+#check reflected_mixed_eval
+#check forward_model_ne_zero
+#check reflected_mixed_degree_le
+#print axioms interior_polynomial_eval
+#print axioms forward_model_degree_le
+#print axioms reflected_mixed_ne_zero

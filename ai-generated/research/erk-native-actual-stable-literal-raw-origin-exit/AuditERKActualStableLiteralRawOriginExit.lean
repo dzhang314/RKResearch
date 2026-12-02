@@ -1,0 +1,6 @@
+module
+
+import ERKActualStableLiteralRawOriginExit
+
+#check RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_stable_literal_fixed_raw_origin_false
+#print axioms RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_stable_literal_fixed_raw_origin_false

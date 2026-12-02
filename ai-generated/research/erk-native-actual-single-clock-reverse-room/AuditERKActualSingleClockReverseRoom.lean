@@ -1,0 +1,6 @@
+module
+
+import ERKActualSingleClockReverseRoom
+
+#check RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_single_clock_reverse_companion_expansion
+#print axioms RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_single_clock_reverse_companion_expansion

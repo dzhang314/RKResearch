@@ -1,0 +1,6 @@
+module
+import ERKActualStableLivingZeroFibre
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+#check actual_stable_living_origin_zero_fibre
+#print axioms original_strict_origin_clock_zero
+#print axioms actual_stable_living_origin_zero_fibre

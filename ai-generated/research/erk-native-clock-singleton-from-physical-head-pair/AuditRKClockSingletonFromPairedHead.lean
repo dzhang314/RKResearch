@@ -1,0 +1,7 @@
+module
+import RKClockSingletonFromPairedHead
+
+open RKResearch.Certified.Graded
+
+#check reverse_head_at_most_one_clock_of_physical_pair
+#print axioms reverse_head_at_most_one_clock_of_physical_pair

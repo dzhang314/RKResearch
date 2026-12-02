@@ -1,0 +1,7 @@
+module
+import RKTwoHeadLivingClockFloor
+
+open RKResearch.Certified.Graded
+
+#check three_living_clocks_of_paid_quadratic_head
+#print axioms three_living_clocks_of_paid_quadratic_head

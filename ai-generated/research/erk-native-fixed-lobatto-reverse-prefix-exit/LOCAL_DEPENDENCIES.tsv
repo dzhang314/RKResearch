@@ -1,0 +1,4 @@
+order	packet	manifest-sha256
+1	erk-native-reverse-low-merge	c1acbba5f0493b4d074bc0c027cc8cc52bd80f10c90b0228134ede66c88ad281
+2	erk-native-fixed-lobatto-doubling	f93173d28a216a0706539d6367cd26a6e90748e39d83dbe927b8f1f3246200bb
+3	erk-native-finite-signed-clock-pools	a87874c6a670c0ce2f54117c912d2c5d57c7edb0dbab16de4d670252fe6f58cc

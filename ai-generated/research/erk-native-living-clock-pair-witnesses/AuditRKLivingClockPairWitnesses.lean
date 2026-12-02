@@ -1,0 +1,11 @@
+module
+import RKLivingClockPairWitnesses
+open RKResearch.Certified.Graded
+#check sum_living_clock_counts
+#check balanced_clock_head_pair
+#check balanced_head_clock_living_count
+#check balanced_exact_live_pair_second
+#print axioms sum_living_clock_counts
+#print axioms balanced_clock_head_pair
+#print axioms balanced_head_clock_living_count
+#print axioms balanced_exact_live_pair_second

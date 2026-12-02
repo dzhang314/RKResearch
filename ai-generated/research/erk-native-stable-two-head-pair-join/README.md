@@ -1,0 +1,6 @@
+# Exact original living pairs in a stable two-head chart
+The native theorem applies to an actual strict explicit tableau of rooted order at least twelve over a characteristic-zero field. A clock-invariant three-dimensional core and the true degree-five and degree-six two/three-head chains with a strict gain and raw intersection inside the core force the actual degree-four space to be the one-head chain. If there are exactly twelve physical nonzero weights on seven clock labels, all with nonzero signed pooled ordinary weight, there are exactly five original head labels with two living coordinates apiece; the other two each have one. The first weighted head sum vanishes at every clock. At each paired label the original head values differ and the second weighted head sum is nonzero. No positivity, prescribed clock grid, original-origin hypothesis, chronology, or stage-count exclusion is asserted.
+
+The fresh import checked the declaration and only standard axioms. The replay transcript ends immediately after its successful fresh import; later unrelated drafts are not part of this packet.
+
+Compile the first module, then start a fresh Lean process on the audit with the new object prefix first in LEAN_PATH. Keep the pinned Lean 4.36.0, Mathlib and upstream dependency scopes. Worker absolute paths in the receipt are evidence, not replay requirements.

@@ -1,0 +1,4 @@
+# The original living origin is excluded in the stable literal fixed chart
+Over a characteristic-zero field, the original strict width-eighteen order-twelve tableau is impossible under first-adjoint alignment and grade-seven room, exactly six original zero output weights, the stated clock-invariant stable rank-three raw/two-head F5/F6 chart and actual unit terminal zero-numerator marker, and a nonzero original physical origin weight. No forward model opening, foreign head marks, or separate raw-axis premise is used. This is a guarded native chart exclusion, not a new standalone stage bound or a claim about a raw original origin. Source and fresh import passed with only standard axioms.
+
+Rebuild on Lean 4.36.0 with the exact pinned dependency graph; compile the source first and run the audit in a separate fresh process.

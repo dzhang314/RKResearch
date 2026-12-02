@@ -1,0 +1,5 @@
+module
+import ERKQuarticPhysicalHeadPairs
+open RKResearch.Certified.Graded
+#check actual_quartic_head_physical_living_pairs
+#print axioms actual_quartic_head_physical_living_pairs

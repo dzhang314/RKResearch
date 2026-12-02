@@ -1,0 +1,6 @@
+module
+
+import RKAnchoredRawAxisDebit
+
+#check RKResearch.Certified.Graded.other_anchored_raw_axis_mem_of_two_blocks
+#print axioms RKResearch.Certified.Graded.other_anchored_raw_axis_mem_of_two_blocks

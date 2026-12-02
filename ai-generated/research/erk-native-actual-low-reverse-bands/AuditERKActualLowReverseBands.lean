@@ -1,0 +1,9 @@
+module
+import ERKActualLowReverseBands
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check actual_low_reverse_band_of_grade_seven_room
+#check weighted_quartic_mem_actual_low_third
+#print axioms actual_low_reverse_band_of_grade_seven_room
+#print axioms weighted_quartic_mem_actual_low_third

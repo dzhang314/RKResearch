@@ -1,0 +1,5 @@
+module
+import ERKActualStableQuadraticSingleton
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+#check actual_stable_quartic_paired_quadratic_singleton
+#print axioms actual_stable_quartic_paired_quadratic_singleton

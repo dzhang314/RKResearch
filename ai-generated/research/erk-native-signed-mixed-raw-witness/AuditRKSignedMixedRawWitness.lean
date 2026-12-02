@@ -1,0 +1,6 @@
+module
+
+import RKSignedMixedRawWitness
+
+#check RKResearch.Certified.Graded.raw_mixed_read_outside_weighted_head
+#print axioms RKResearch.Certified.Graded.raw_mixed_read_outside_weighted_head

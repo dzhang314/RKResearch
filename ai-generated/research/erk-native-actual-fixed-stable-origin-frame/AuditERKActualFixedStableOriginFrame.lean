@@ -1,0 +1,5 @@
+module
+import ERKActualFixedStableOriginFrame
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+#check actual_fixed_stable_origin_frame
+#print axioms actual_fixed_stable_origin_frame

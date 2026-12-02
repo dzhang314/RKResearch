@@ -1,0 +1,7 @@
+module
+import ERKQuarticHeadPairStarter
+
+open RKResearch.Certified.Graded
+
+#check actual_quartic_head_four_labels_of_three
+#print axioms actual_quartic_head_four_labels_of_three

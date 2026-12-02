@@ -1,0 +1,9 @@
+module
+import RKFiniteSignedClockPools
+open RKResearch.Certified.Graded
+#check physical_clock_pool_moment
+#check finite_clock_moments_detect_pool
+#check all_physical_clock_pools_zero_of_moments
+#print axioms physical_clock_pool_moment
+#print axioms finite_clock_moments_detect_pool
+#print axioms all_physical_clock_pools_zero_of_moments

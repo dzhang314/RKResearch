@@ -1,0 +1,4 @@
+# Common actual data in the stable literal zero-numerator chart
+On the original strict width-eighteen rooted-order-twelve tableau over a characteristic-zero field, under the declared aligned grade-seven room, exact-twelve physical living weights, stable two-head flag, and literal fixed terminal marker, the issued native structure gives the exact original signed Lobatto score grid, actual quartic and pure core, five distinct physical living head pairs with their separate nonzero second scores, zero mixed quadratic pools, exact low reverse bands, and a sitewise clock localization of the quadratic row. No chronology, original-origin status, nonmodel forward mark, or stage-count impossibility is asserted here. The direct source and fresh audit passed with the three standard axioms only.
+
+Rebuild using the exact dependencies and pinned Lean 4.36.0 standard objects. The audit is a fresh process after the source has produced a new object.

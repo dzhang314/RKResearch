@@ -1,0 +1,14 @@
+module
+import ERKActualLobattoMixedPools
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+#check actual_quadratic_reflected_first_moments
+#check actual_quartic_zero_at_literal_terminal
+#check actual_zero_numerator_lobatto_mixed_pools
+#print axioms actual_quadratic_reflected_first_moments
+#print axioms actual_quartic_zero_at_literal_terminal
+#print axioms actual_zero_numerator_lobatto_mixed_pools
+
+#check RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_quartic_mixed_moments_of_annihilator
+#print axioms RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_quartic_mixed_moments_of_annihilator
+#check RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_lobatto_mixed_annihilator_pool_is_root
+#print axioms RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_lobatto_mixed_annihilator_pool_is_root

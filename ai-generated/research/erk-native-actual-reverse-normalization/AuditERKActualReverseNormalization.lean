@@ -1,0 +1,7 @@
+module
+import ERKActualReverseNormalization
+open RKResearch.Certified.Graded.Reverse.TwoNode
+#check low_normalized_residual_apply
+#check greatest_reflected_low_pivot
+#print axioms low_normalized_residual_apply
+#print axioms greatest_reflected_low_pivot

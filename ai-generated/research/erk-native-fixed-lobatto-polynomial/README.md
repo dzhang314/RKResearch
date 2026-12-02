@@ -1,0 +1,4 @@
+# Fixed Lobatto polynomial models
+Over an arbitrary field, the finite coefficient table defines the interior quintic D. The forward model evaluates to x D(x) and the reflected mixed model evaluates to (x−1) D(x). Both polynomial models are nonzero (their nonzero coefficient does not rely on characteristic zero) and have degree at most six. This is a polynomial model, not a claim that any actual tableau is supported on these nodes. Source and fresh import passed; the source reports only two syntactic lint notices at line 30 and standard axioms.
+
+Compile the first module, then start a fresh Lean process on the audit with the new object prefix first in LEAN_PATH. Keep the pinned Lean 4.36.0, Mathlib and upstream dependency scopes. Worker absolute paths in the receipt are evidence, not replay requirements.

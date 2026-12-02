@@ -1,0 +1,7 @@
+module
+import RKPhysicalClockPairCensus
+open RKResearch.Certified.Graded
+#check exact_five_physical_head_pairs
+#check signed_head_pair_second_nonzero
+#print axioms exact_five_physical_head_pairs
+#print axioms signed_head_pair_second_nonzero

@@ -1,0 +1,7 @@
+module
+import RKEffectivePhysicalPools
+open RKResearch.Certified.Graded
+#check all_signed_physical_pools_zero_of_small_score_support
+#check all_signed_physical_pools_zero_of_nodal_hull
+#print axioms scored_physical_clock_moment
+#print axioms all_signed_physical_pools_zero_of_nodal_hull

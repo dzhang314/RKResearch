@@ -1,0 +1,5 @@
+module
+import ERKStableTwoHeadPhysicalPairs
+open RKResearch.Certified.Graded
+#check actual_stable_two_head_exact_living_pairs
+#print axioms actual_stable_two_head_exact_living_pairs

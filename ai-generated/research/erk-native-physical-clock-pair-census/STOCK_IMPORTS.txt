@@ -1,0 +1,4 @@
+Mathlib.Algebra.Order.BigOperators.Ring.Finset
+Mathlib.Algebra.Field.Defs
+Mathlib.Tactic.LinearCombination
+Lean.Elab.Tactic.Omega

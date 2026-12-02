@@ -1,0 +1,4 @@
+# The actual stable quadratic row is localized on one physical clock
+True order-twelve paid adjoint marks and the exact low reverse bands put the original weighted quartic in the measured rank-three room. An exact original signed head pair supplies unequal individual reads and the actual marked product supplies zero mixed pools. The earlier native one-clock lemma then bounds the number of physical reflected clock labels where the true quadratic seed is individually nonzero by one. It is a physical support conclusion, not just signed-pool silence, and it needs no original-origin or foreign opening assumption. The direct source and fresh import passed with standard axioms only; the private helper gives one section-variable lint.
+
+Rebuild using the exact dependencies and pinned Lean 4.36.0 standard objects. The audit is a fresh process after the source has produced a new object.

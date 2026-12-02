@@ -1,0 +1,4 @@
+order	packet	manifest-sha256
+1	erk-native-actual-lobatto-mixed-pools	1c7581127fd86d558bd2f6f0409d7c72b6d4ad07a90d952822f764aad1ccb377
+2	erk-native-clock-singleton-from-physical-head-pair	413a2e6b9e702337c8daddcdf3e0b05b6535dc304832cb72d347bdb0077ef47f
+3	erk-native-signed-physical-head-pair-reads	43b42e6e86771b4c77ac533af708b8fec643a5c68be9bbc1838e7713db5821c8

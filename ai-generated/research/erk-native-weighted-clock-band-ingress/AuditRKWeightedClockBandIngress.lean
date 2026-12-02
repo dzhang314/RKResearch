@@ -1,0 +1,11 @@
+module
+import RKWeightedClockBandIngress
+
+open RKResearch.Certified.Graded
+
+#check physical_weighted_clocks_eq_weighted_sites
+#check weighted_band_le_of_actual_marks
+#check weighted_band_eq_of_clock_marks_and_rank
+#check clock_map_invariant_of_exact_weighted_band
+#print axioms weighted_band_eq_of_clock_marks_and_rank
+#print axioms clock_map_invariant_of_exact_weighted_band

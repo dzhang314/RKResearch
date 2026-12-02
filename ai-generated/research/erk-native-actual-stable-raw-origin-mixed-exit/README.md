@@ -1,0 +1,4 @@
+# Actual original raw-origin contradiction from a paid mixed companion
+With an actual strict order-twelve tableau and raw origin, take the displayed fixed literal marker and true quartic, the paid grade-eight companion and weighted head data, and two actual localized raw vectors at distinct nonzero nonmodel original clocks. A genuinely nonzero additional mixed score forces an individual original raw axis away from origin at zero or a model clock outside both charged fibres. It cannot lie in U because the companion is nonzero there. This contradicts the anchored quotient rank. No forward model opening or site chronology is assumed. The exact source and fresh import passed with standard axioms only; two simp warnings are lint.
+
+Use exact dependency pins and Lean 4.36.0; compile the source and start a fresh process for the audit.

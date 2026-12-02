@@ -1,0 +1,7 @@
+module
+import ERKActualStableLiteralFixedPreparation
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+#check actual_stable_literal_fixed_preparation
+#check actual_stable_literal_fixed_finish
+#print axioms actual_stable_literal_fixed_preparation
+#print axioms actual_stable_literal_fixed_finish

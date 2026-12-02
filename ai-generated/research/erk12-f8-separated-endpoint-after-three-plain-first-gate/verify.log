@@ -1,0 +1,5 @@
+0 1 (68952*X**2 - 132706*X + 473)/68952
+0 2 (3033888*X**2 - 12832538*X + 1146805)/3033888
+1 2 (5198*X + 473)/5198
+GCD of the three original divided cross-polynomials: 1
+Forced candidate local clock, ratio; nonzero original first primitive residual: -473/5198 12675273619/5263759215 242882483983139/1021139791980070380

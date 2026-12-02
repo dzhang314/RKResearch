@@ -1,0 +1,29 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-raw15-fourth-contact 7
+dirk14-m6-one-two-zero-bw-nonlocal-saturated-head-fit 6
+Verified 2 direct mathematical endpoint manifests and all entries.
+0 1 2 703542 no-live determinants 18 30 first-live determinants 8 16
+0 1 3 526215 no-live determinants 6 42 first-live determinants 12 12
+0 1 4 521274 no-live determinants 0 48 first-live determinants 14 10
+0 1 5 521243 no-live determinants 6 42 first-live determinants 16 8
+0 2 3 590083 no-live determinants 6 42 first-live determinants 8 16
+0 2 4 1049966 no-live determinants 0 0 first-live determinants 0 0
+0 2 5 2084920 no-live determinants 0 0 first-live determinants 0 0
+0 3 4 745297 no-live determinants 0 24 first-live determinants 4 8
+0 3 5 911170 no-live determinants 12 12 first-live determinants 6 6
+0 4 5 884081 no-live determinants 12 36 first-live determinants 12 12
+1 2 3 361931 no-live determinants 12 36 first-live determinants 12 12
+1 2 4 371068 no-live determinants 6 42 first-live determinants 14 10
+1 2 5 374398 no-live determinants 6 42 first-live determinants 16 8
+1 3 4 761415 no-live determinants 6 42 first-live determinants 10 14
+1 3 5 986943 no-live determinants 0 24 first-live determinants 8 4
+1 4 5 887140 no-live determinants 12 36 first-live determinants 14 10
+2 3 4 524552 no-live determinants 12 36 first-live determinants 14 10
+2 3 5 532168 no-live determinants 0 48 first-live determinants 16 8
+2 4 5 700344 no-live determinants 0 48 first-live determinants 14 10
+3 4 5 704107 no-live determinants 12 60 first-live determinants 20 16
+3 4 5 834635 no-live determinants 18 54 first-live determinants 24 12
+3 4 5 876151 no-live determinants 12 60 first-live determinants 18 18
+960 no-live true fifths: nonzero padded quadratic Sylvesters (156 negative, 804 positive)
+480 first-live own-clock contacts: nonzero padded cubic Sylvesters (260 negative, 220 positive)
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-raw15-fourth-contact exact replay byte-matched
+dirk14-m6-one-two-zero-bw-nonlocal-saturated-head-fit exact replay byte-matched

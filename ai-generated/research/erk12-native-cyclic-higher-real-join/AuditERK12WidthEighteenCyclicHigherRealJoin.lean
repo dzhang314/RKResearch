@@ -1,0 +1,8 @@
+module
+import ERK12WidthEighteenCyclicHigherRealJoin
+#check RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.five_dormant_no_unit_false
+#print axioms RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.five_dormant_no_unit_false
+#check RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.real_length_ge_three_false
+#print axioms RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.real_length_ge_three_false
+#check RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_real_cyclic_head_length_two
+#print axioms RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_real_cyclic_head_length_two

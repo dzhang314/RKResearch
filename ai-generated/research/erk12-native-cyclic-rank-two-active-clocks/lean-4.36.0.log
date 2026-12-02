@@ -1,0 +1,63 @@
+ERK12WidthEighteenCyclicActiveClocks
+ERK12WidthEighteenCyclicActiveClocks.lean:89:36: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [coordinate, ji] at eq
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_cyclic_fourth_active_scalar_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_cyclic_rank_two_residual_clocks_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m19.187s
+user	0m10.717s
+sys	0m2.844s
+AuditERK12WidthEighteenCyclicActiveClocks
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_cyclic_fourth_active_scalar_trace.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (nonaligned : RKResearch.Certified.Graded.Reverse.firstSeed A b ≠ 0)
+  (noEigen :
+    ∀ (a : K),
+      (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.firstSeed A b) ≠
+        a • RKResearch.Certified.Graded.Reverse.firstSeed A b)
+  (escape :
+    ¬Submodule.map (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.back A b 1) ≤
+        RKResearch.Certified.Graded.Reverse.back A b 1)
+  {v : Fin 18 → K} (in4 : v ∈ RKResearch.Certified.Graded.treeSpace A 4) :
+  ∃ P,
+    P.natDegree ≤ 4 ∧
+      ∀ (i : Fin 18),
+        RKResearch.Certified.Graded.Reverse.firstSeed A b i ≠ 0 →
+          v i = Polynomial.eval (RKResearch.Certified.Graded.reflectedClock A i) P
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_cyclic_rank_two_residual_clocks_injective.{u_1}
+  {K : Type u_1} [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (nonaligned : RKResearch.Certified.Graded.Reverse.firstSeed A b ≠ 0)
+  (noEigen :
+    ∀ (a : K),
+      (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.firstSeed A b) ≠
+        a • RKResearch.Certified.Graded.Reverse.firstSeed A b)
+  (escape :
+    ¬Submodule.map (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.back A b 1) ≤
+        RKResearch.Certified.Graded.Reverse.back A b 1)
+  {U : Submodule K (Fin 18 → K)} {w : Fin 18 → K} (H : MinimumLiveHead A 2 U w) :
+  Set.InjOn (RKResearch.Certified.Graded.nodes A)
+    ↑(RKResearch.Certified.Graded.HeadFiber.physicalSupport (RKResearch.Certified.Graded.Reverse.firstSeed A b))
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_cyclic_fourth_active_scalar_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_cyclic_rank_two_residual_clocks_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.953s
+user	0m1.019s
+sys	0m0.494s

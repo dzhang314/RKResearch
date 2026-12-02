@@ -1,0 +1,10 @@
+module
+
+import ERK12WidthEighteenCyclicActiveClocks
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check actual_minimum_cyclic_fourth_active_scalar_trace
+#check actual_minimum_cyclic_rank_two_residual_clocks_injective
+#print axioms actual_minimum_cyclic_fourth_active_scalar_trace
+#print axioms actual_minimum_cyclic_rank_two_residual_clocks_injective

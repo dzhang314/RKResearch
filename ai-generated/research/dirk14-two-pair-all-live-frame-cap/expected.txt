@@ -1,0 +1,1 @@
+Exact D4 trapezoidal coefficient 9/5, first-two ratio, and live degree-eight pooled coefficient.

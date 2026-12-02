@@ -1,0 +1,10 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-head-pair-straddles 9
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-weighted-terminal-quotient 9
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-proper-both-mismatch-cutoff-diagonal 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-origin-third-no-late 6
+Verified 4 direct mathematical endpoint manifests and all entries.
+480 exact signed rank-one kernels, chronological quotients and truncated product controls
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-head-pair-straddles exact replay byte-matched
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-weighted-terminal-quotient exact replay byte-matched
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-proper-both-mismatch-cutoff-diagonal exact replay byte-matched
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-origin-third-no-late exact replay byte-matched

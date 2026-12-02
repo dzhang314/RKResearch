@@ -1,0 +1,2 @@
+Exact unshifted third-mark discrepancy is (Y-theta) times the original first primitive error.
+The original zero-self compatibility polynomial has degree at most two; origin and the live chosen return exhaust its roots.

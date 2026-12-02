@@ -1,0 +1,3 @@
+# Five living head clocks and short original pure support in a delayed length-two chart
+
+Original w,Cw in pure grade five pay four second moments by distributing one clock to each factor. Fewer than five living head labels would make both pools vanish; a nonunit head then requires two distinct living donors but their two pool identities force equal amplitudes, contradicting the original nonunit fibre theorem. Any true original F6 on at most five distinct physical positions has vanishing ordinary clock pools and hence at most two live labels, too few to support a nonzero degree-two head image. No positive-origin, aligned pure terminal-head, or sign premise. Exact Lean 4.36.0 source/fresh 3.662s/1.410s; four audited standard-only endpoints.

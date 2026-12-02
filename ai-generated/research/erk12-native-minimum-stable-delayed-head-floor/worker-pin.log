@@ -1,0 +1,91 @@
+ERK12WidthEighteenMinimumStableDelayedHeadFloor
+ERK12WidthEighteenMinimumStableDelayedHeadFloor.lean:36:8: warning: automatically included section variable(s) unused in theorem `_private.ERK12WidthEighteenMinimumStableDelayedHeadFloor.0.RKResearch.Certified.Graded.ERK12.WidthEighteen.stable_delayed_head_first_eight_moments`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ERK12WidthEighteenMinimumStableDelayedHeadFloor.lean:67:8: warning: automatically included section variable(s) unused in theorem `_private.ERK12WidthEighteenMinimumStableDelayedHeadFloor.0.RKResearch.Certified.Graded.ERK12.WidthEighteen.stable_delayed_active_weighted_pool_sites_le`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ERK12WidthEighteenMinimumStableDelayedHeadFloor.lean:108:0: warning: automatically included section variable(s) unused in theorem `RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_stable_delayed_head_square_moments`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ERK12WidthEighteenMinimumStableDelayedHeadFloor.lean:188:0: warning: automatically included section variable(s) unused in theorem `RKResearch.Certified.Graded.ERK12.WidthEighteen.minimum_stable_delayed_pure_two_living_labels_raw`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_stable_delayed_head_square_moments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_stable_delayed_head_clock_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.minimum_stable_delayed_pure_two_living_labels_raw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.minimum_stable_delayed_pure_five_support_raw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m3.662s
+user	0m2.540s
+sys	0m0.719s
+AuditERK12WidthEighteenMinimumStableDelayedHeadFloor
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_stable_delayed_head_square_moments.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} (ho : RKResearch.HasOrder 12 A b)
+  {U : Submodule K (Fin 18 → K)} {w : Fin 18 → K} (H : MinimumLiveHead A 2 U w) (k : ℕ) :
+  k < 4 → RKResearch.Certified.Graded.ERK11BudgetFive.clockMoment b (RKResearch.Certified.Graded.nodes A) (w * w) k = 0
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_stable_delayed_head_square_moments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_stable_delayed_head_clock_floor.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} (ho : RKResearch.HasOrder 12 A b)
+  (f6 : WidthPureRank A 6 = 6) (k6 : WidthGhostRank A b 6 = 3) {t : Fin 18} (D : MinimumAlignedDelayed A b t)
+  {U : Submodule K (Fin 18 → K)} {w : Fin 18 → K} (H : MinimumLiveHead A 2 U w) (raw : U ≤ ghostSpace b) :
+  5 ≤
+    (RKCert.Endpoint.WeightedClock.weightedSites (RKResearch.Certified.Graded.nodes A)
+        ((RKResearch.Certified.Graded.diag b) w)).card
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_stable_delayed_head_clock_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.minimum_stable_delayed_pure_two_living_labels_raw.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} {U : Submodule K (Fin 18 → K)}
+  {w : Fin 18 → K} (H : MinimumLiveHead A 2 U w) (raw : U ≤ ghostSpace b)
+  (many :
+    5 ≤
+      (RKCert.Endpoint.WeightedClock.weightedSites (RKResearch.Certified.Graded.nodes A)
+          ((RKResearch.Certified.Graded.diag b) w)).card)
+  {v : Fin 18 → K} (pure : v ∈ RKResearch.Certified.Graded.zeroSpace A 6)
+  (two :
+    (Finset.image (RKResearch.Certified.Graded.nodes A)
+          (RKResearch.Certified.Graded.ERK12.ProtectedPools.activeProduct b v)).card ≤
+      2) :
+  v ∈ ghostSpace b
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.minimum_stable_delayed_pure_two_living_labels_raw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.minimum_stable_delayed_pure_five_support_raw.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} (ho : RKResearch.HasOrder 12 A b)
+  {U : Submodule K (Fin 18 → K)} {w : Fin 18 → K} (H : MinimumLiveHead A 2 U w) (raw : U ≤ ghostSpace b)
+  (many :
+    5 ≤
+      (RKCert.Endpoint.WeightedClock.weightedSites (RKResearch.Certified.Graded.nodes A)
+          ((RKResearch.Certified.Graded.diag b) w)).card)
+  {v : Fin 18 → K} (pure : v ∈ RKResearch.Certified.Graded.zeroSpace A 6) {S : Finset (Fin 18)} (five : S.card ≤ 5)
+  (support : ∀ i ∉ S, v i = 0) : v ∈ ghostSpace b
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.minimum_stable_delayed_pure_five_support_raw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.410s
+user	0m0.972s
+sys	0m0.431s

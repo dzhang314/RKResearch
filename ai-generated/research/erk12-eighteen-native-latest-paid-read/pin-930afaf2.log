@@ -1,0 +1,11 @@
+ERK12WidthEighteenLatestPaidRead
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_latest_grade_ten_read_live' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_latest_first_seed_live' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.471s
+user	0m0.863s
+sys	0m0.506s

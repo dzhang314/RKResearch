@@ -1,0 +1,5 @@
+# The latest true grade-ten relation coefficient is an original live read
+
+Given a width-18 strict tableau satisfying actual ordinary rooted order 12 over a characteristic-zero field, the chronologically latest nonzero entry of any annihilator of the genuine size-at-most-eleven Butcher weight vectors has a nonzero physical original b entry. If that b entry vanished, the generic strict compression preserves all retained numerical profiles through size 12 and their weights unchanged; the ordinary order-12 native stage floor then contradicts width 17. In particular the same conclusion holds for the actual first reflected adjoint residual when it is nonzero. No pure-rank or order structure of the field, no pooled weights, and no clock sorting are assumed.
+
+Run Lean 4.36.0 (611c117b), Mathlib fc4f59e, default logical limits, one thread (-j1 -M2200), 30 s wall cap and private workspace TMPDIR. Use the already verified generic CompressionNext dependency from the separate exact packet. The two new theorems compiled in 1.471 s, each with just propext, Classical.choice and Quot.sound.

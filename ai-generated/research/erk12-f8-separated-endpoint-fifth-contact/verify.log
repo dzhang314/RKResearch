@@ -1,0 +1,5 @@
+Exact moving forward alias, nonzero actual eighth slope, 3 clean amplitudes
+actual F8 nonliteral row: y, theta, mu, Jtheta/Jone 3/2 2 38/5 -28
+actual 11 scalar weights, degree 11 exact, gap/abs(mu) bounded 33/1000 1020006123298698967929403/95016020251706935359168960
+Exact leading ranks and extra cofactor 9 on-mesh contacts 1 dimension 4
+Exact leading ranks and extra cofactor 10 on-mesh contacts 2 dimension 5

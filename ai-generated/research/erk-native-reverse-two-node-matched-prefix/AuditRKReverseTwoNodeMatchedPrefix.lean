@@ -1,0 +1,6 @@
+module
+
+import RKReverseTwoNodeMatchedPrefix
+
+#check RKResearch.Certified.Graded.Reverse.TwoNode.two_node_confinement_on_prefix_of_matched_repeats
+#print axioms RKResearch.Certified.Graded.Reverse.TwoNode.two_node_confinement_on_prefix_of_matched_repeats

@@ -1,0 +1,8 @@
+module
+
+import RKReverseTwoNodePaidRatio
+
+#check RKCert.ReverseTwoNode.two_node_repeat_of_paid_companion_ratio
+#check RKCert.ReverseTwoNode.two_node_step_of_paid_repeat_ratio
+#print axioms RKCert.ReverseTwoNode.two_node_repeat_of_paid_companion_ratio
+#print axioms RKCert.ReverseTwoNode.two_node_step_of_paid_repeat_ratio

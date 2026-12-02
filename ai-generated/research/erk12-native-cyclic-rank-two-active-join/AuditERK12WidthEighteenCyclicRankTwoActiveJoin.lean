@@ -1,0 +1,8 @@
+module
+
+import ERK12WidthEighteenCyclicRankTwoActiveJoin
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check CyclicActualHeadFrame.real_rank_two_active_origin_false
+#print axioms CyclicActualHeadFrame.real_rank_two_active_origin_false

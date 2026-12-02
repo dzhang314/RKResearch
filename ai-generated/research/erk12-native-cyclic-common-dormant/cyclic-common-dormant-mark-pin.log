@@ -1,0 +1,145 @@
+ERK12WidthEighteenCyclicCommonDormant
+ERK12WidthEighteenCyclicCommonDormant.lean:101:36: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [coordinate, ji] at e
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.weighted_chain_profile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.off_core_head_zero_clock_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.dormant_nonorigin_clock_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.802s
+user	0m1.418s
+sys	0m0.707s
+AuditERK12WidthEighteenCyclicCommonDormant
+RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.weighted_chain_profile.{u_1} {K : Type u_1}
+  [Field K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} {r n : ℕ} {U : Submodule K (Fin 18 → K)}
+  {w v : Fin 18 → K} (M : CyclicActualHeadFrame A b r U w)
+  (hv : v ∈ RKCert.OneEscape.chain (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.nodes A)) U w n) :
+  ∃ P,
+    P.natDegree ≤ Module.finrank K ↥U + (n - 1) ∧
+      ∀ (i : Fin 18),
+        b i * v i =
+          RKResearch.Certified.Graded.Reverse.firstSeed A b i *
+            Polynomial.eval (RKResearch.Certified.Graded.nodes A i) P
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.weighted_chain_profile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.off_core_head_zero_clock_injective.{u_1}
+  {K : Type u_1} [Field K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} [CharZero K]
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (nonaligned : RKResearch.Certified.Graded.Reverse.firstSeed A b ≠ 0)
+  (noEigen :
+    ∀ (a : K),
+      (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.firstSeed A b) ≠
+        a • RKResearch.Certified.Graded.Reverse.firstSeed A b)
+  (escape :
+    ¬Submodule.map (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.back A b 1) ≤
+        RKResearch.Certified.Graded.Reverse.back A b 1)
+  {r : ℕ} {U : Submodule K (Fin 18 → K)} {w : Fin 18 → K} (M : CyclicActualHeadFrame A b r U w) {i j : Fin 18}
+  (offI : cyclicInternalNullWeights A b i ≠ 0) (offJ : cyclicInternalNullWeights A b j ≠ 0) (wi : w i = 0)
+  (wj : w j = 0) (same : RKResearch.Certified.Graded.nodes A i = RKResearch.Certified.Graded.nodes A j) : i = j
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.off_core_head_zero_clock_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.dormant_nonorigin_clock_ne_zero.{u_1}
+  {K : Type u_1} [Field K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} [CharZero K]
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (nonaligned : RKResearch.Certified.Graded.Reverse.firstSeed A b ≠ 0)
+  (noEigen :
+    ∀ (a : K),
+      (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.firstSeed A b) ≠
+        a • RKResearch.Certified.Graded.Reverse.firstSeed A b)
+  (escape :
+    ¬Submodule.map (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.back A b 1) ≤
+        RKResearch.Certified.Graded.Reverse.back A b 1)
+  {r : ℕ} {U : Submodule K (Fin 18 → K)} {w : Fin 18 → K} (M : CyclicActualHeadFrame A b r U w) {i : Fin 18}
+  (i0 : i ≠ 0) (bi : b i ≠ 0) (gi : RKResearch.Certified.Graded.Reverse.firstSeed A b i = 0) :
+  RKResearch.Certified.Graded.nodes A i ≠ 0
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.dormant_nonorigin_clock_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.056s
+user	0m0.790s
+sys	0m0.262s
+ERK12WidthEighteenCyclicCommonMarkExit
+ERK12WidthEighteenCyclicCommonMarkExit.lean:71:35: warning: `Module.End.one_apply` has been deprecated: Use `one_apply_eq_self` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : One F} [self : IsOneApplyEqSelf F]
+    (x : α), 1 x = x
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M] (x : M), 1 x = x
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.one_apply` to `one_apply_eq_self x`).
+ERK12WidthEighteenCyclicCommonMarkExit.lean:89:25: warning: This simp argument is unused:
+  evalNodes_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [u, a0, v0, c0, tp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ERK12WidthEighteenCyclicCommonMarkExit.lean:96:23: warning: This simp argument is unused:
+  evalNodes_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [u, core, fit i residual]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.first_dormant_mark_block_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.663s
+user	0m1.301s
+sys	0m0.366s
+AuditERK12WidthEighteenCyclicCommonMarkExit
+RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.first_dormant_mark_block_false.{u_1}
+  {K : Type u_1} [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (nonaligned : RKResearch.Certified.Graded.Reverse.firstSeed A b ≠ 0)
+  (noEigen :
+    ∀ (a : K),
+      (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.firstSeed A b) ≠
+        a • RKResearch.Certified.Graded.Reverse.firstSeed A b)
+  (escape :
+    ¬Submodule.map (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.back A b 1) ≤
+        RKResearch.Certified.Graded.Reverse.back A b 1)
+  {r : ℕ} {U : Submodule K (Fin 18 → K)} {w : Fin 18 → K} (M : CyclicActualHeadFrame A b r U w) {v : Fin 18 → K}
+  (v6 : v ∈ RKResearch.Certified.Graded.zeroSpace A 6) (off : v ∉ U) {t l d h : ℕ} (originMark : 0 < t + l)
+  (bound : t + l + 2 * d ≤ 5) (coverB : 2 * (t + d) + 2 ≤ 12) (coverG : t + d + h + 3 ≤ 12) {P H : Polynomial K}
+  (pd : P.natDegree ≤ d) (hd : H.natDegree ≤ h)
+  (fit :
+    ∀ (i : Fin 18),
+      RKResearch.Certified.Graded.Reverse.firstSeed A b i ≠ 0 →
+        v i = Polynomial.eval (RKResearch.Certified.Graded.nodes A i) (Polynomial.X ^ t * P))
+  (profile :
+    ∀ (i : Fin 18),
+      b i * v i =
+        RKResearch.Certified.Graded.Reverse.firstSeed A b i * Polynomial.eval (RKResearch.Certified.Graded.nodes A i) H)
+  (paid :
+    ∀ (k : Fin (d + 1)),
+      (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.nodes A) ^ (l + ↑k)) v ∈
+        RKResearch.Certified.Graded.zeroSpace A 5) :
+  False
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.first_dormant_mark_block_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.088s
+user	0m0.784s
+sys	0m0.297s

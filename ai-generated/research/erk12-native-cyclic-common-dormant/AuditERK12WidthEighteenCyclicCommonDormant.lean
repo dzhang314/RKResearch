@@ -1,0 +1,12 @@
+module
+
+import ERK12WidthEighteenCyclicCommonDormant
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check CyclicActualHeadFrame.weighted_chain_profile
+#print axioms CyclicActualHeadFrame.weighted_chain_profile
+#check CyclicActualHeadFrame.off_core_head_zero_clock_injective
+#print axioms CyclicActualHeadFrame.off_core_head_zero_clock_injective
+#check CyclicActualHeadFrame.dormant_nonorigin_clock_ne_zero
+#print axioms CyclicActualHeadFrame.dormant_nonorigin_clock_ne_zero

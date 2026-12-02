@@ -1,0 +1,4 @@
+Exact eliminated factors: two forbidden collisions, one irreducible quadratic and one irreducible quintic.
+On both real quadratic embeddings the sole common fourth clock is the forbidden original z.
+Every quintic solution is polar: D=N=0. The unique undivided tap height fails the undivided invariant mark.
+The previously verified positive local quartic stays valid but cannot pay this raw grade-transfer tap.

@@ -1,0 +1,48 @@
+ERKLinearTailFold
+'RKResearch.Certified.Graded.Reverse.linearTailFold_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.Reverse.linearTailFold_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.Reverse.linearTailFold_error_one_direction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.linearTailFold_hasOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m2.407s
+user	0m1.405s
+sys	0m0.617s
+AuditERKLinearTailFold
+RKResearch.Certified.Graded.Reverse.linearTailFold_read.{u_1} {K : Type u_1} [Field K] {n : ℕ} (P T v : Fin n → K)
+  (b : Fin (n + 2) → K) :
+  (RKResearch.Certified.Graded.row (linearTailFold P T b)) v =
+    (RKResearch.Certified.Graded.row b) (linearTailCopy P T v)
+RKResearch.Certified.Graded.Reverse.linearTailFold_error.{u_1} {K : Type u_1} [Field K] {n : ℕ} (P T : Fin n → K)
+  (b v : Fin (n + 2) → K) :
+  have u := (RKResearch.Certified.Graded.prefixRestrict ⋯) v;
+  (RKResearch.Certified.Graded.row b) v - (RKResearch.Certified.Graded.row (linearTailFold P T b)) u =
+    b (pairPenult n) * (v (pairPenult n) - (RKResearch.Certified.Graded.row P) u) +
+      b (pairLast n) * (v (pairLast n) - (RKResearch.Certified.Graded.row T) u)
+RKResearch.Certified.Graded.Reverse.linearTailFold_error_one_direction.{u_1} {K : Type u_1} [Field K] {n : ℕ}
+  (P T : Fin n → K) (b r v : Fin (n + 2) → K) (rt : r (pairLast n) ≠ 0) (rv : (RKResearch.Certified.Graded.row r) v = 0)
+  (rc :
+    (RKResearch.Certified.Graded.row (linearTailFold P T r)) ((RKResearch.Certified.Graded.prefixRestrict ⋯) v) = 0) :
+  have u := (RKResearch.Certified.Graded.prefixRestrict ⋯) v;
+  have κ := b (pairPenult n) - b (pairLast n) * (r (pairPenult n) / r (pairLast n));
+  (RKResearch.Certified.Graded.row b) v - (RKResearch.Certified.Graded.row (linearTailFold P T b)) u =
+    κ * (v (pairPenult n) - (RKResearch.Certified.Graded.row P) u)
+RKResearch.Certified.Graded.Reverse.linearTailFold_hasOrder.{u_1} {K : Type u_1} [Field K] {n : ℕ}
+  {A : Matrix (Fin (n + 2)) (Fin (n + 2)) K} {b : Fin (n + 2) → K} {p q : ℕ} (P T : Fin n → K)
+  (strict : ∀ (i j : Fin (n + 2)), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder p A b) (le : q ≤ p)
+  (paid :
+    ∀ (t : RKResearch.FiniteRootedTree),
+      ↑t.order ≤ q →
+        linearTailCopy P T ((RKResearch.Certified.Graded.prefixRestrict ⋯) (RKResearch.Φ t A)) = RKResearch.Φ t A) :
+  RKResearch.HasOrder q (RKResearch.Certified.Graded.prefixMatrix A ⋯) (linearTailFold P T b)
+'RKResearch.Certified.Graded.Reverse.linearTailFold_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.Reverse.linearTailFold_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.Reverse.linearTailFold_error_one_direction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.linearTailFold_hasOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m1.012s
+user	0m0.722s
+sys	0m0.285s

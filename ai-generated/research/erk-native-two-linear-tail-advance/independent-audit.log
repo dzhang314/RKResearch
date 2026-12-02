@@ -1,0 +1,30 @@
+RKResearch.Certified.Graded.Reverse.linearTail_mat_prefix.{u_1} {K : Type u_1} [Field K] {n : ℕ}
+  {A : Matrix (Fin (n + 2)) (Fin (n + 2)) K} (strict : ∀ (i j : Fin (n + 2)), i ≤ j → A i j = 0) (P T u : Fin n → K) :
+  (RKResearch.Certified.Graded.prefixRestrict ⋯) ((RKResearch.Certified.Graded.mat A) (linearTailCopy P T u)) =
+    (RKResearch.Certified.Graded.mat (RKResearch.Certified.Graded.prefixMatrix A ⋯)) u
+RKResearch.Certified.Graded.Reverse.linearTail_penult_advance.{u_1} {K : Type u_1} [Field K] {n : ℕ}
+  {A : Matrix (Fin (n + 2)) (Fin (n + 2)) K} (strict : ∀ (i j : Fin (n + 2)), i ≤ j → A i j = 0) (P T u : Fin n → K) :
+  (RKResearch.Certified.Graded.mat A) (linearTailCopy P T u) (pairPenult n) -
+      (RKResearch.Certified.Graded.row P)
+        ((RKResearch.Certified.Graded.mat (RKResearch.Certified.Graded.prefixMatrix A ⋯)) u) =
+    (RKResearch.Certified.Graded.row (linearTailPenultAdvance A P)) u
+RKResearch.Certified.Graded.Reverse.linearTail_advanced_error_one_direction.{u_1} {K : Type u_1} [Field K] {n : ℕ}
+  {A : Matrix (Fin (n + 2)) (Fin (n + 2)) K} (strict : ∀ (i j : Fin (n + 2)), i ≤ j → A i j = 0) (P T : Fin n → K)
+  (b r : Fin (n + 2) → K) (rt : r (pairLast n) ≠ 0) (fold : linearTailFold P T r = 0)
+  (advanceFold : linearTailFold P T ((RKResearch.Certified.Graded.mat A.transpose) r) = 0) (u : Fin n → K) :
+  (RKResearch.Certified.Graded.row b) ((RKResearch.Certified.Graded.mat A) (linearTailCopy P T u)) -
+      (RKResearch.Certified.Graded.row (linearTailFold P T b))
+        ((RKResearch.Certified.Graded.mat (RKResearch.Certified.Graded.prefixMatrix A ⋯)) u) =
+    (b (pairPenult n) - b (pairLast n) * (r (pairPenult n) / r (pairLast n))) *
+      (RKResearch.Certified.Graded.row (linearTailPenultAdvance A P)) u
+'RKResearch.Certified.Graded.Reverse.linearTail_mat_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.Reverse.linearTail_penult_advance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.linearTail_advanced_error_one_direction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m0.949s
+user	0m0.689s
+sys	0m0.257s

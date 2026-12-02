@@ -1,0 +1,11 @@
+module
+public import ERKLinearTailAdvance
+
+open RKResearch.Certified.Graded.Reverse
+
+#check linearTail_mat_prefix
+#check linearTail_penult_advance
+#check linearTail_advanced_error_one_direction
+#print axioms linearTail_mat_prefix
+#print axioms linearTail_penult_advance
+#print axioms linearTail_advanced_error_one_direction

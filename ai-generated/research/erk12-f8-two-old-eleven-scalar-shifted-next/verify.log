@@ -1,0 +1,9 @@
+original u quadratic, r collision-saturated quadratic and Jacobi scale exact
+p,r_local,cofactor ratio 0.206581559775995 2.38833889403836 1.86084387464517
+actual four real W roots 0.14416316054590 0.45190932854659 0.72652321676076 0.91442529172758
+all eleven literal sites apart by >.021; every cardinal mass magnitude >.00847
+true 5×4 unshared matrix pivot determinant -5.02740320526444
+original unshared leftover 5 -0.0232294216295975 collision-free integral -0.000858422496091
+original unshared leftover 6 6.44207306592856 collision-free integral 0.00801937447063
+original unshared leftover 7 282.614686220333 collision-free integral -0.0316516362377
+original unshared leftover 8 2026.96985422251 collision-free integral 0.0602104436889

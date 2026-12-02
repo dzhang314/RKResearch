@@ -1,0 +1,7 @@
+module
+import ERK12WidthEighteenCyclicRankTwoFirstZero
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+#check CyclicActualHeadFrame.rank_two_off_core_head_zero_sixth
+#check CyclicActualHeadFrame.rank_two_first_head_zero
+#print axioms CyclicActualHeadFrame.rank_two_off_core_head_zero_sixth
+#print axioms CyclicActualHeadFrame.rank_two_first_head_zero

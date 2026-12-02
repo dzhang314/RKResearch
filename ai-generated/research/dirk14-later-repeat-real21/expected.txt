@@ -1,0 +1,19 @@
+Guarded common real root for all three original shifted Jacobi moments; offset [2.9868e-135 +/- 4.80e-140] derivative error [6.5747e-70 +/- 4.47e-75]
+Four separated simple real filler roots: ['[0.25125862921501 +/- 3.48e-15]', '[0.46944191283612 +/- 2.69e-15]', '[0.71764005167780 +/- 4.27e-15]', '[0.90944497641728 +/- 7.30e-17]']
+21 actual lower triangular rows, 16 live weights, and 156 exact restored reverse reads.
+Strict normalized order-fifteen bush: [-1.4841907449844751868e-5 +/- 4.25e-25]
+Literal rooted order 1 enclosures: 1
+Literal rooted order 2 enclosures: 1
+Literal rooted order 3 enclosures: 2
+Literal rooted order 4 enclosures: 4
+Literal rooted order 5 enclosures: 9
+Literal rooted order 6 enclosures: 20
+Literal rooted order 7 enclosures: 48
+Literal rooted order 8 enclosures: 115
+Literal rooted order 9 enclosures: 286
+Literal rooted order 10 enclosures: 719
+Literal rooted order 11 enclosures: 1842
+Literal rooted order 12 enclosures: 4766
+Literal rooted order 13 enclosures: 12486
+Literal rooted order 14 enclosures: 32973
+All 53,272 original weighted rooted conditions independently enclosed.

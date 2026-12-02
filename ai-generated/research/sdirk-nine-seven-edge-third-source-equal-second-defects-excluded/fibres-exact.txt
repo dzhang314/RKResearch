@@ -1,0 +1,42 @@
+absolute original degrees 7 7 7 and nonzero gcds for mu4(1), alpha and the quadratic coefficients
+exact division and both original factors, already forbidden β=1+2c−c²: residual β has degree-7 representative ['-2650336483824248620804053000905/3427033394330743805557195002147', '-6633820121901265546377114050264/3427033394330743805557195002147', '13641187573634514791390364753980/1142344464776914601852398334049', '104247618304029582931671192823480/3427033394330743805557195002147', '-21365216270223032601915365663875/201590199666514341503364411891', '224719166129465523618589589975285/2284688929553829203704796668098', '-500256531669039748167181206867641/13708133577322975222228780008588', '32246178692440292214416952464315/6854066788661487611114390004294']
+place/q/β and genuine q-derivative, β-gap, μ4(1), alpha, ell, six actual sites 103 11 5 14 100 70 98 94 [(0, 1), (11, 5), (94, 5), (16, 1), (93, 1), (33, 60)]
+first six grade-three cardinal determinant 35
+first paid rank-four rows/det (0, 1, 2, 3) 91 Klein coefficients (48, 52, 58) roots [18, 77]
+line 18 p01 82 quadratic (85, 8, 1) f4 [(27, 42), (68, 26)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 62 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 89
+line 77 p01 17 quadratic (50, 42, 1) f4 [(23, 100), (38, 52)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 15 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 74
+place/q/β and genuine q-derivative, β-gap, μ4(1), alpha, ell, six actual sites 103 11 5 14 100 70 98 94 [(0, 1), (94, 5), (11, 5), (16, 1), (93, 1), (33, 60)]
+first six grade-three cardinal determinant 68
+first paid rank-four rows/det (0, 1, 2, 3) 12 Klein coefficients (48, 52, 58) roots [18, 77]
+line 18 p01 82 quadratic (85, 8, 1) f4 [(27, 42), (68, 26)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 41 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 14
+line 77 p01 17 quadratic (50, 42, 1) f4 [(23, 100), (38, 52)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 88 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 29
+place/q/β and genuine q-derivative, β-gap, μ4(1), alpha, ell, six actual sites 103 11 5 14 100 70 98 94 [(0, 1), (11, 5), (94, 5), (93, 1), (16, 1), (33, 60)]
+first six grade-three cardinal determinant 68
+first paid rank-four rows/det (0, 1, 2, 3) 79 Klein coefficients (48, 52, 58) roots [18, 77]
+line 18 p01 82 quadratic (85, 8, 1) f4 [(27, 42), (68, 26)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 41 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 14
+line 77 p01 17 quadratic (50, 42, 1) f4 [(23, 100), (38, 52)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 88 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 29
+place/q/β and genuine q-derivative, β-gap, μ4(1), alpha, ell, six actual sites 103 11 5 14 100 70 98 94 [(0, 1), (94, 5), (11, 5), (93, 1), (16, 1), (33, 60)]
+first six grade-three cardinal determinant 35
+first paid rank-four rows/det (0, 1, 2, 3) 24 Klein coefficients (48, 52, 58) roots [18, 77]
+line 18 p01 82 quadratic (85, 8, 1) f4 [(27, 42), (68, 26)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 62 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 89
+line 77 p01 17 quadratic (50, 42, 1) f4 [(23, 100), (38, 52)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 15 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 74
+place/q/β and genuine q-derivative, β-gap, μ4(1), alpha, ell, six actual sites 331 17 30 112 211 211 299 135 [(0, 1), (37, 30), (296, 30), (10, 1), (327, 1), (51, 140)]
+first six grade-three cardinal determinant 324
+first paid rank-four rows/det (0, 1, 2, 3) 319 Klein coefficients (213, 312, 319) roots [95, 262]
+line 95 p01 80 quadratic (258, 22, 1) f4 [(32, 308), (277, 205)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 260 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 217
+line 262 p01 240 quadratic (132, 68, 1) f4 [(265, 296), (329, 258)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 10 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 306
+place/q/β and genuine q-derivative, β-gap, μ4(1), alpha, ell, six actual sites 331 17 30 112 211 211 299 135 [(0, 1), (296, 30), (37, 30), (10, 1), (327, 1), (51, 140)]
+first six grade-three cardinal determinant 7
+first paid rank-four rows/det (0, 1, 2, 3) 12 Klein coefficients (213, 312, 319) roots [95, 262]
+line 95 p01 80 quadratic (258, 22, 1) f4 [(32, 308), (277, 205)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 71 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 114
+line 262 p01 240 quadratic (132, 68, 1) f4 [(265, 296), (329, 258)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 321 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 25
+place/q/β and genuine q-derivative, β-gap, μ4(1), alpha, ell, six actual sites 331 17 30 112 211 211 299 135 [(0, 1), (37, 30), (296, 30), (327, 1), (10, 1), (51, 140)]
+first six grade-three cardinal determinant 7
+first paid rank-four rows/det (0, 1, 2, 3) 27 Klein coefficients (213, 312, 319) roots [95, 262]
+line 95 p01 80 quadratic (258, 22, 1) f4 [(32, 308), (277, 205)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 71 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 114
+line 262 p01 240 quadratic (132, 68, 1) f4 [(265, 296), (329, 258)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 321 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 25
+place/q/β and genuine q-derivative, β-gap, μ4(1), alpha, ell, six actual sites 331 17 30 112 211 211 299 135 [(0, 1), (296, 30), (37, 30), (327, 1), (10, 1), (51, 140)]
+first six grade-three cardinal determinant 324
+first paid rank-four rows/det (0, 1, 2, 3) 304 Klein coefficients (213, 312, 319) roots [95, 262]
+line 95 p01 80 quadratic (258, 22, 1) f4 [(32, 308), (277, 205)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 260 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 217
+line 262 p01 240 quadratic (132, 68, 1) f4 [(265, 296), (329, 258)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 10 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 306

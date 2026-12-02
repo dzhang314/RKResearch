@@ -1,0 +1,10 @@
+6fe88f04ab0fa696ff73f3fd4546ea2d97b501039e90e4a2af31fa31b6689d81  README.md
+3bc67898575f95421f775b6e44d6b388f09eeea7a360a591f6e5ab5c52a7444a  certify.py
+4f26efbf331566ec4c8bb5a744703f50a379329be1aebd4b19425dfdf5cd9838  fibres.py
+4e7e0821bad097b0dc43833fb77c3127934eb62b31272e07b534450adf047422  direct.py
+7b01b6987e7111a8826a5bf5f9b903c18c678c345011e1efbd3b72b5f18fa05d  kernel.py
+6aa9dd70fab2f46214f0b516984d5e540b80096265c88a68fe333be7ba382407  stock.py
+caaaf498c0bd9e561894dfb91a749b80f0315ca3422637829ff519dd2dc3e166  ../../lean/RKCert/ReviewedNative/SDIRK9ThirdSourceEqualSecond.lean
+727b52af582093ccad90be0c9bbb44031b174d54221ff68ccc87433917c98d3a  ../sdirk-nine-seven-edge-third-regular-second-defects/SHA256SUMS
+93803fee2ce8ec88c5fee8f241eadd311aa487d9a024f2b5c7295d58b09bd8c4  ../sdirk-nine-seven-edge-second-slack-regular-fifth-secant-excluded/SHA256SUMS
+d6aad719a35169648a26a1f2955f63e9a04b4e6374c7f12cbf303b854a5a2ac7  ../sdirk-nine-seven-edge-ordinary-rank-two-first-slack-excluded/SHA256SUMS

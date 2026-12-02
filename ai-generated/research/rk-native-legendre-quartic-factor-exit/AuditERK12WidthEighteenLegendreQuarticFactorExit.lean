@@ -1,0 +1,5 @@
+module
+import ERK12WidthEighteenLegendreQuarticFactorExit
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+#check real_legendre_six_quartic_factor_primitive
+#print axioms real_legendre_six_quartic_factor_primitive

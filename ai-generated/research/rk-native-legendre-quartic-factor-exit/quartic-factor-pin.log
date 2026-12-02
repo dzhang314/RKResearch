@@ -1,0 +1,20 @@
+ERK12WidthEighteenLegendreQuarticFactorExit
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.real_legendre_six_quartic_factor_primitive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.775s
+user	0m1.252s
+sys	0m0.515s
+AuditERK12WidthEighteenLegendreQuarticFactorExit
+RKResearch.Certified.Graded.ERK12.WidthEighteen.real_legendre_six_quartic_factor_primitive {R Q : Polynomial ℝ}
+  (rd : R.natDegree ≤ 4) (qd : Q.natDegree ≤ 2) (factor : minimumLegendreSix ℝ = R * Q) {x : ℝ}
+  (target : Polynomial.eval x (minimumLegendreSix ℝ) = 0) :
+  Polynomial.eval x (RKResearch.Certified.Graded.primitive (Polynomial.X * R)) ≠ 0
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.real_legendre_six_quartic_factor_primitive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.002s
+user	0m0.718s
+sys	0m0.275s

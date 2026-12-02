@@ -1,0 +1,4 @@
+direct place 263 donors 111 154 Rx^2 raw 9/9 unique y,e 120 14 individual late readings 4 231 literal paid square 170 versus 111 normalized Gram difference 215
+direct place 263 donors 154 111 Rx^2 raw 9/9 unique y,e 120 14 individual late readings 4 231 literal paid square 170 versus 111 normalized Gram difference 215
+direct place 457 donors 81 378 Rx^2 raw 9/9 unique y,e 345 199 individual late readings 178 226 literal paid square 164 versus 2 normalized Gram difference 171
+direct place 457 donors 378 81 Rx^2 raw 9/9 unique y,e 345 199 individual late readings 178 226 literal paid square 164 versus 2 normalized Gram difference 171

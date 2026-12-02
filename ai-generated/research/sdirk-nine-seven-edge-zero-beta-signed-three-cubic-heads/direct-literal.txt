@@ -1,0 +1,4 @@
+literal place 263 108 209 donors 111 154 x,Fx,Fc 261 61 201 rank of all 62 true compensated words on eight actual rows 6
+literal place 263 108 209 donors 154 111 x,Fx,Fc 261 61 201 rank of all 62 true compensated words on eight actual rows 6
+literal place 457 314 102 donors 81 378 x,Fx,Fc 59 278 216 rank of all 62 true compensated words on eight actual rows 6
+literal place 457 314 102 donors 378 81 x,Fx,Fc 59 278 216 rank of all 62 true compensated words on eight actual rows 6

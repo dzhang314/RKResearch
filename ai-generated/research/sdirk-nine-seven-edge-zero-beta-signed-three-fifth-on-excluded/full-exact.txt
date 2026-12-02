@@ -1,0 +1,8 @@
+field place 263 108 209 first donors [111, 154] omitted feature 0 8-row unit 68 slope 13 y,e 120 14 old Q gaps [102, 179, 26, 193, 260, 120, 111, 231]
+two-site ordinary moments [235, 32, 43] [107, 79] 167 Gram residual 215
+field place 263 108 209 first donors [154, 111] omitted feature 0 8-row unit 195 slope 13 y,e 120 14 old Q gaps [102, 26, 179, 193, 260, 120, 111, 231]
+two-site ordinary moments [235, 32, 43] [107, 79] 167 Gram residual 215
+field place 457 314 102 first donors [81, 378] omitted feature 0 8-row unit 219 slope 180 y,e 345 199 old Q gaps [105, 76, 423, 302, 264, 281, 281, 28]
+two-site ordinary moments [404, 360, 325] [326, 304] 410 Gram residual 171
+field place 457 314 102 first donors [378, 81] omitted feature 0 8-row unit 238 slope 180 y,e 345 199 old Q gaps [105, 423, 76, 302, 264, 281, 281, 28]
+two-site ordinary moments [404, 360, 325] [326, 304] 410 Gram residual 171

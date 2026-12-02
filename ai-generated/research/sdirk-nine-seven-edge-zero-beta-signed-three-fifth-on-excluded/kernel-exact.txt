@@ -1,0 +1,1 @@
+two exact signed-integral nonzero normalized Gram reductions, same for both first-donor orientations

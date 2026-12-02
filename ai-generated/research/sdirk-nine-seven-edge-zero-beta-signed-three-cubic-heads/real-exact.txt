@@ -1,0 +1,17 @@
+literal real z 0 diagonal index 4 left z / 2^72 -57542547378125446672427
+literal real z 1 diagonal index 5 left z / 2^72 -12356064523111866498535
+literal real z 2 diagonal index 7 left z / 2^72 -5435416398259069777409
+literal real z 3 diagonal index 2 left z / 2^72 -396204285046379114615
+literal real z 4 diagonal index 5 left z / 2^72 4105756686278558863245
+literal real z 5 diagonal index 3 left z / 2^72 4622232716511758781597
+literal real z 6 diagonal index 6 left z / 2^72 5877694463032160396452
+literal real z 7 diagonal index 4 left z / 2^72 8072270278768246806846
+literal real z 8 diagonal index 3 left z / 2^72 10587359494881990045197
+literal real z 9 diagonal index 1 left z / 2^72 11741119476716228446421
+literal real z 10 diagonal index 2 left z / 2^72 12655188672805283711593
+literal real z 11 diagonal index 0 left z / 2^72 15334044049779515291302
+literal real z 12 diagonal index 4 left z / 2^72 15933497258607063816607
+literal real z 13 diagonal index 5 left z / 2^72 25525713715094916105229
+literal real z 14 diagonal index 2 left z / 2^72 25573517429195768773785
+literal real z 15 diagonal index 3 left z / 2^72 86480587271582338743606
+integer signed primitive Sturm; absolute 16 real of degree 24, counts over increasing q [1, 1, 3, 3, 3, 3, 1, 1]

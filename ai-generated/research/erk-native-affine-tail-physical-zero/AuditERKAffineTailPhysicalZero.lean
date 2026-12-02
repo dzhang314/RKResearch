@@ -1,0 +1,7 @@
+module
+public import ERKAffineTailPhysicalZero
+open RKResearch.Certified.Graded.Reverse
+#check affine_paid_off_anchor_dead_column
+#check strict_crop_two_unused_equal_profile_weights
+#print axioms affine_paid_off_anchor_dead_column
+#print axioms strict_crop_two_unused_equal_profile_weights

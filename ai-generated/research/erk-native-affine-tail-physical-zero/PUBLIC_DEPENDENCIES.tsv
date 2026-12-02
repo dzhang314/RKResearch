@@ -1,0 +1,4 @@
+main-commit	path	source-sha256
+287f0f81	ai-generated/research/erk-native-affine-tail-signed-product/ERKAffineTailProduct.lean	4fc9d9f884de460f47cfe700b0463323201577df734bd57fef653ccbf4d8a172
+2750716e	ai-generated/research/erk-native-pointwise-linear-tail-advance/ERKLinearTailAdvancePointwise.lean	e3362f865fb47577d083ac0de9a9b83785ed16c5cd4178099f332d85c90fc8ec
+1d023417	ai-generated/research/erk-native-physical-zero-column-cut/ERKNativePhysicalZeroColumnCut.lean	e56069c2978a780ca449201f63a1988de54d1d00a51b1f02d0bd1a8337df0584

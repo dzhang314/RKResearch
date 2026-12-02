@@ -1,0 +1,30 @@
+Independent replay, pinned Lean 4.36.0, followed by fresh importer.
+'RKResearch.Certified.Graded.Reverse.affine_paid_off_anchor_dead_column' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.strict_crop_two_unused_equal_profile_weights' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.Reverse.affine_paid_off_anchor_dead_column.{u_1} {K : Type u_1} [Field K] {n : ℕ}
+  {A : Matrix (Fin (n + 2)) (Fin (n + 2)) K} (strict : ∀ (i j : Fin (n + 2)), i ≤ j → A i j = 0) {a d i : Fin n}
+  (ia : i ≠ a) (id : i ≠ d) (θ : K) (choice : Fin n ⊕ K)
+  (retained : ∀ (j : Fin n), RKResearch.Certified.Graded.prefixMatrix A ⋯ j i = 0)
+  (advance :
+    have P := affineReadbackRow a d θ;
+    have T := affineTailTerminalReadback a d choice;
+    (RKResearch.Certified.Graded.mat A) (linearTailCopy P T (coordinate i)) =
+      linearTailCopy P T
+        ((RKResearch.Certified.Graded.mat (RKResearch.Certified.Graded.prefixMatrix A ⋯)) (coordinate i)))
+  (j : Fin (n + 2)) : A j (pairIn i) = 0
+RKResearch.Certified.Graded.Reverse.strict_crop_two_unused_equal_profile_weights.{u_1} {K : Type u_1} [Field K]
+  {n p : ℕ} {A : Matrix (Fin (n + 2)) (Fin (n + 2)) K} {b : Fin (n + 2) → K}
+  (strict : ∀ (i j : Fin (n + 2)), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder p A b) {i j : Fin (n + 2)} (ij : i ≠ j)
+  (deadI : ∀ (x : Fin (n + 2)), A x i = 0) (deadJ : ∀ (x : Fin (n + 2)), A x j = 0) (weights : b i + b j = 0)
+  (echo : ∀ (t : RKResearch.FiniteRootedTree), ↑t.order ≤ p → RKResearch.Φ t A i = RKResearch.Φ t A j) :
+  ∃ B w, (∀ (i j : Fin n), i ≤ j → B i j = 0) ∧ RKResearch.HasOrder p B w
+'RKResearch.Certified.Graded.Reverse.affine_paid_off_anchor_dead_column' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.strict_crop_two_unused_equal_profile_weights' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

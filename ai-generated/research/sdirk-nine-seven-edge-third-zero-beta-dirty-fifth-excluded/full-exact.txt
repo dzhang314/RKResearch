@@ -1,0 +1,3 @@
+original K: all three first R2 residuals zero; the U=G column vanishes at all three R2 marks; the XG/X²G lower minor is a unit; eleven K coefficients digest 27094b6cc97b24bb40b6652b9e518f568ccb3eb2607ae2b699b51e80c1a9be03
+checked simple diagonal place 191 138 fourth calibration determinant 135 three full-pencil mark rows [[0, 0, 0], [0, 117, 162], [0, 120, 67]] signed 2x2 determinant 50
+checked simple diagonal place 233 35 fourth calibration determinant 66 three full-pencil mark rows [[0, 0, 0], [0, 24, 42], [0, 68, 10]] signed 2x2 determinant 180

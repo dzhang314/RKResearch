@@ -1,0 +1,13 @@
+{"stages":4,"firstFailure":5,"checkedThrough":9}
+{"stages":3,"firstFailure":5,"checkedThrough":9}
+{"stages":10,"firstFailure":9,"checkedThrough":9}
+{"stages":4,"firstFailure":2,"checkedThrough":9}
+{"stages":55,"firstFailure":21,"positiveIntegerNumerator":"2355488549879824878138502150315389777356869570261865234487024865874660757512644457445964804066085349905499443226059300993070516252721277048979456000000000000000000000000000000000000"}
+{"perturbation":"zero","exactLoss":0,"floatLoss":-1.3570211621072303e-10}
+{"perturbation":"2^-12","exactLoss":6.842438265670093,"floatLoss":6.842438265522898}
+{"perturbation":"2^-20","exactLoss":0.00010440732216903828,"floatLoss":0.00010440719748405769}
+{"perturbation":"2^-28","exactLoss":1.593129305557835e-9,"floatLoss":1.479588895847428e-9}
+{"perturbation":"2^-36","exactLoss":2.4309224022794114e-14,"floatLoss":-1.128048765508538e-10}
+{"perturbation":"2^-44","exactLoss":3.709293216368731e-19,"floatLoss":-1.4626788669147572e-10}
+{"stages":3,"order":4,"gramRank":3,"augmentedRank":3}
+{"stages":3,"order":5,"gramRank":3,"augmentedRank":4}

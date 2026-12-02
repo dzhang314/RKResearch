@@ -1,0 +1,6 @@
+Exact sextic real embedding, live early labels/heights, and two original scalar helper contacts.
+The two eventual singleton first marks and the actual helper pay the affine guard; the z output is distinct.
+Exact invariant-second-mark numerator has only the guarded new double contact v=4(r+u+z)/9.
+Six active P5+g rows (42 checks); seven physical raw transforms D0..D5 (42 checks); actual G-to-H on all seven.
+All 21 original raw h,Yh,Y^2h outputs agree; the live nonzero helper-to-v tap pays the two projected marks at v.
+No z return, other suffix rows, signed scalar rule or ordinary order-fourteen method is asserted.

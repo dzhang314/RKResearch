@@ -1,0 +1,6 @@
+dirk14-m6-one-two-zero-bw-escaping-fourth-complete 6
+dirk14-m6-one-two-live-q-gram-single-exception 6
+dirk14-m6-invariant-fourth-two-nonzero-core-clocks 6
+dirk14-m6-one-two-zero-bw-canceled-clean-reverse-debuts 6
+Verified 4 direct mathematical endpoint manifests and all entries.
+fixed marked reverse primitives: exact replay byte-matched

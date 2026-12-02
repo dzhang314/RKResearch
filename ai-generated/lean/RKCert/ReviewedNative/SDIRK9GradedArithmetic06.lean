@@ -1,0 +1,89 @@
+module
+
+public import RKCert.ReviewedNative.SDIRK9GradedPrimitiveWindows
+public import RKCert.ReviewedNative.SDIRK9GradedCanonicalTerms
+
+@[expose] public section
+
+namespace RKResearch.Certified.SDIRK9Graded
+open CubicTowerProductGate IndexedBilinearReceipts
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 0
+
+def w94 : Receipt := ⟨0x7718212c736b69a8558547ddc6d5269cc16a560318888b9ec7bbc219d258cff339a65bc0432eb0dfc4d7d03084f8dcc0f1c70d7be3dc77d6a7096d4d2822969f40157416138ad82e3e988be6512a9f85dcea349813e8497e9f6d05c6a00d0f496107a3d1dd11aed6d93a490ff965a4b5386278acb0ad0151d446d6687171d66feb8704aa11a4c67715704585a3f9076e1644000,1353,1353,1352,s94⟩
+def w95 : Receipt := ⟨0x19efa5c3ca4cb9c90e4f91359f05736b9f92698e3074e629c187c89c1da6e0168d3279b07f2663681eaa6a6565164b18e544d83ae3b0fb1d4194a91e0235cda42b022c9fc48cde9c452080975a2bcc9e44dd7eea6ca4d95cd5f521a5c7a16173d73b3c01cdf73a90f2fed79e8b79b77ce899a451bab2730ad45024452d5a81245340626054489cb64bde27bbd34f406fd8b35a54634dd20ba55f49a12b8d7dc72be953368ab55611cfc67461d54a0e34438006c05eff3ec8e94c8b9cb8f0f8c742968aca7b25c54e56415dbfab32ceaad958c23032f510066976c5ddb53d805b47c24f20ff9baef65119fb25bfe283e6987bc6e9a649aec4afd7d67c16bf13aad0a1a586a9816a9f5da9c5aa3e330e341d17589dd4bad7c77c5594ef43be990f05aa8b3c39816e4013233a5edf3101fc90ac767ec6eea00f9f3f98968b1635543e82253b698067dedd5ffe93adaf477e622c6bd4e395ae5f4b85c47bebc4ca4a4034c9139f26273ec66d72342a2c949a1e7d8c324d9c98bcd8f2a11998f905e4418692f6d916341886a52eecf4ef7f969f874cb7d3d67c94d5d8c715e4b7e7b8d9dacdad4137961adfd8ebe3f001d89e8d95c223995142f361b8d18eb90d3b29b2b0b7e9ea396f64341d27493065257a9d0b63bf24587e7bf03db53fc1244cd0d4944406800,4056,4057,4057,s95⟩
+def w96 : Receipt := ⟨0xf5e9b1eb0c52bb983bd5f8812620b8225ac18a01cb70d2239cbb94011924be7701de94c256c14fb548ae9b75859100ec0c08022e5be35fe5fc06437b575377dbaabf4849a6670f44ee3da6ca736664ad379c677f4879d407eca26e6fb0a4cb66c94e1307a0dc3e41e3833ec2cb9e7fe2b05b6b52c43d2653b71dc9ac58af731f87201687dcc36f0c4a992ce1e67da553e0b77e627e243951fa0c35606d89663108a44463f3c0d1409592885d3ba1b6157684fda4b41ec5121f478a8b9725a890b03e077fd1fdd37e7432e12c44408b11880731314b725f0d6336bc5c0bc2623210ad98ed05c41c15f77b145c70af8d48049596e03b9e2d35eb8caf43367bfcd851d6b922b8f0fc6bc3eae0611e55dc0113d3dfeb6f376634032b71286f5b008e6e9cdc4dfb4fef69014e0383868e4bb981a592eaec64be354e350f0ea201f9a380145788a5f0e2540d096dc40ff92a9b56fa8324df9e2974932d33ff402d6b0bdc0772812756c96fa53d1e6060774814179ce56b2bb9ce1aff8139d6421ca9a39cb01c1b00d285a62c0b382eff638a51c2a406cef4fb21f4f510dae28b8d52b2bc4081ad15058f37b2b36741c72df2e8cca860221f7441e72cc56419d1152778655c251ba34ffa3ad1ac1f27b7e4f19409e73ff7dd5a04971ebadc6f731f4a1ad6157b80,4041,4042,4039,s96⟩
+def w97 : Receipt := ⟨0xa02e4000,189,190,187,s97⟩
+def w98 : Receipt := ⟨0xa02e4000,190,187,2,s98⟩
+def w99 : Receipt := ⟨0x1ea8da4000,187,2,2,s99⟩
+def w100 : Receipt := ⟨0x16e72150e74af205ba1506d96aaa68aaa714000,309,306,305,s100⟩
+def w101 : Receipt := ⟨0x16e72150e74af205ba1506d96aaa68aaa714000,308,309,307,s101⟩
+def w102 : Receipt := ⟨0x10abb7c723895db8804b950b64eaa378c0ec50739fe34f4000,355,347,346,s102⟩
+def w103 : Receipt := ⟨0x3558b27d3e845f1b3425102476220b1c02f434a532d764000,352,344,341,s103⟩
+def w104 : Receipt := ⟨0x65e99b7fac18186a20415cb9cc8a63486830d3c4ae9cbe87c6222b5d9e3ac9112f15b0dfea109486d1c52c46c37e58cf85070359e0529b38df3128fd4c10cb1faa05110e3fc29e966360a55807b8fa3f2c675f92bac91e4bfc45cc06ec0107dbd28d599c832777c0060f7f5e24762b7fea3ffd0a8c9b309db88d2f4ff0e2f0e50a82314d2e3f11bf698049f4496fd5273ea9371277aa9dc4d66a9bca06b2b2d004308f52f7a7f694a9ee75456da6545a3cb03df64b76657611dbb7dd31049738eaed3cb983644b2bc6a7351bbe711e73031c9e68105697b1df079738771924de84d97ea226dfeb6694d8a9a7da091c71146b8d4000,2117,2115,2112,s104⟩
+def w105 : Receipt := ⟨0xa02e4000,189,2,2,s105⟩
+def w106 : Receipt := ⟨0xa02e4000,187,2,2,s106⟩
+def w107 : Receipt := ⟨0x55143ac8686a7c12688e9a28b2ddc5c2f7de8800,308,302,305,s107⟩
+
+theorem hit94 : w94.good=true := by
+  change (⟨0x7718212c736b69a8558547ddc6d5269cc16a560318888b9ec7bbc219d258cff339a65bc0432eb0dfc4d7d03084f8dcc0f1c70d7be3dc77d6a7096d4d2822969f40157416138ad82e3e988be6512a9f85dcea349813e8497e9f6d05c6a00d0f496107a3d1dd11aed6d93a490ff965a4b5386278acb0ad0151d446d6687171d66feb8704aa11a4c67715704585a3f9076e1644000,1353,1353,1352,[⟨1,SDIRK9DualFitPilot.a0,b244⟩,⟨-1,SDIRK9DualFitPilot.a0,b254⟩,⟨-1,SDIRK9DualFitPilot.a15,b245⟩]⟩ : SDIRK9DualFitPilot.Window).ok=true
+  decide +kernel
+
+theorem hit95 : w95.good=true := by
+  change (⟨0x19efa5c3ca4cb9c90e4f91359f05736b9f92698e3074e629c187c89c1da6e0168d3279b07f2663681eaa6a6565164b18e544d83ae3b0fb1d4194a91e0235cda42b022c9fc48cde9c452080975a2bcc9e44dd7eea6ca4d95cd5f521a5c7a16173d73b3c01cdf73a90f2fed79e8b79b77ce899a451bab2730ad45024452d5a81245340626054489cb64bde27bbd34f406fd8b35a54634dd20ba55f49a12b8d7dc72be953368ab55611cfc67461d54a0e34438006c05eff3ec8e94c8b9cb8f0f8c742968aca7b25c54e56415dbfab32ceaad958c23032f510066976c5ddb53d805b47c24f20ff9baef65119fb25bfe283e6987bc6e9a649aec4afd7d67c16bf13aad0a1a586a9816a9f5da9c5aa3e330e341d17589dd4bad7c77c5594ef43be990f05aa8b3c39816e4013233a5edf3101fc90ac767ec6eea00f9f3f98968b1635543e82253b698067dedd5ffe93adaf477e622c6bd4e395ae5f4b85c47bebc4ca4a4034c9139f26273ec66d72342a2c949a1e7d8c324d9c98bcd8f2a11998f905e4418692f6d916341886a52eecf4ef7f969f874cb7d3d67c94d5d8c715e4b7e7b8d9dacdad4137961adfd8ebe3f001d89e8d95c223995142f361b8d18eb90d3b29b2b0b7e9ea396f64341d27493065257a9d0b63bf24587e7bf03db53fc1244cd0d4944406800,4056,4057,4057,[⟨1,SDIRK9DualFitPilot.a0,b255⟩,⟨-1,SDIRK9DualFitPilot.a17,b247⟩]⟩ : SDIRK9DualFitPilot.Window).ok=true
+  decide +kernel
+
+theorem hit96 : w96.good=true := by
+  change (⟨0xf5e9b1eb0c52bb983bd5f8812620b8225ac18a01cb70d2239cbb94011924be7701de94c256c14fb548ae9b75859100ec0c08022e5be35fe5fc06437b575377dbaabf4849a6670f44ee3da6ca736664ad379c677f4879d407eca26e6fb0a4cb66c94e1307a0dc3e41e3833ec2cb9e7fe2b05b6b52c43d2653b71dc9ac58af731f87201687dcc36f0c4a992ce1e67da553e0b77e627e243951fa0c35606d89663108a44463f3c0d1409592885d3ba1b6157684fda4b41ec5121f478a8b9725a890b03e077fd1fdd37e7432e12c44408b11880731314b725f0d6336bc5c0bc2623210ad98ed05c41c15f77b145c70af8d48049596e03b9e2d35eb8caf43367bfcd851d6b922b8f0fc6bc3eae0611e55dc0113d3dfeb6f376634032b71286f5b008e6e9cdc4dfb4fef69014e0383868e4bb981a592eaec64be354e350f0ea201f9a380145788a5f0e2540d096dc40ff92a9b56fa8324df9e2974932d33ff402d6b0bdc0772812756c96fa53d1e6060774814179ce56b2bb9ce1aff8139d6421ca9a39cb01c1b00d285a62c0b382eff638a51c2a406cef4fb21f4f510dae28b8d52b2bc4081ad15058f37b2b36741c72df2e8cca860221f7441e72cc56419d1152778655c251ba34ffa3ad1ac1f27b7e4f19409e73ff7dd5a04971ebadc6f731f4a1ad6157b80,4041,4042,4039,[⟨1,SDIRK9DualFitPilot.a0,b246⟩,⟨-1,SDIRK9DualFitPilot.a0,b256⟩,⟨-1,SDIRK9DualFitPilot.a19,b247⟩]⟩ : SDIRK9DualFitPilot.Window).ok=true
+  decide +kernel
+
+theorem hit97 : w97.good=true := by
+  change (⟨0xa02e4000,189,190,187,[⟨1,SDIRK9DualFitPilot.a0,b180⟩,⟨1,SDIRK9DualFitPilot.a1,SDIRK9DualFitPilot.a1⟩,⟨1,SDIRK9DualFitPilot.a1,SDIRK9DualFitPilot.a6⟩]⟩ : SDIRK9DualFitPilot.Window).ok=true
+  decide +kernel
+
+theorem hit98 : w98.good=true := by
+  change (⟨0xa02e4000,190,187,2,[⟨1,SDIRK9DualFitPilot.a0,b181⟩,⟨1,SDIRK9DualFitPilot.a1,SDIRK9DualFitPilot.a1⟩,⟨1,SDIRK9DualFitPilot.a1,SDIRK9DualFitPilot.a8⟩]⟩ : SDIRK9DualFitPilot.Window).ok=true
+  decide +kernel
+
+theorem hit99 : w99.good=true := by
+  change (⟨0x1ea8da4000,187,2,2,[⟨1,SDIRK9DualFitPilot.a0,b182⟩,⟨1,b178,b178⟩]⟩ : SDIRK9DualFitPilot.Window).ok=true
+  decide +kernel
+
+theorem hit100 : w100.good=true := by
+  change (⟨0x16e72150e74af205ba1506d96aaa68aaa714000,309,306,305,[⟨1,SDIRK9DualFitPilot.a0,b183⟩,⟨1,SDIRK9DualFitPilot.a1,SDIRK9DualFitPilot.a1⟩,⟨1,SDIRK9DualFitPilot.a1,SDIRK9DualFitPilot.a10⟩]⟩ : SDIRK9DualFitPilot.Window).ok=true
+  decide +kernel
+
+theorem hit101 : w101.good=true := by
+  change (⟨0x16e72150e74af205ba1506d96aaa68aaa714000,308,309,307,[⟨1,SDIRK9DualFitPilot.a0,b184⟩,⟨1,SDIRK9DualFitPilot.a1,SDIRK9DualFitPilot.a1⟩,⟨1,SDIRK9DualFitPilot.a1,SDIRK9DualFitPilot.a12⟩]⟩ : SDIRK9DualFitPilot.Window).ok=true
+  decide +kernel
+
+theorem hit102 : w102.good=true := by
+  change (⟨0x10abb7c723895db8804b950b64eaa378c0ec50739fe34f4000,355,347,346,[⟨1,SDIRK9DualFitPilot.a0,b185⟩,⟨1,SDIRK9DualFitPilot.a1,SDIRK9DualFitPilot.a1⟩,⟨1,SDIRK9DualFitPilot.a1,SDIRK9DualFitPilot.a14⟩]⟩ : SDIRK9DualFitPilot.Window).ok=true
+  decide +kernel
+
+theorem hit103 : w103.good=true := by
+  change (⟨0x3558b27d3e845f1b3425102476220b1c02f434a532d764000,352,344,341,[⟨1,SDIRK9DualFitPilot.a0,b186⟩,⟨1,SDIRK9DualFitPilot.a1,SDIRK9DualFitPilot.a1⟩,⟨1,SDIRK9DualFitPilot.a1,SDIRK9DualFitPilot.a16⟩]⟩ : SDIRK9DualFitPilot.Window).ok=true
+  decide +kernel
+
+theorem hit104 : w104.good=true := by
+  change (⟨0x65e99b7fac18186a20415cb9cc8a63486830d3c4ae9cbe87c6222b5d9e3ac9112f15b0dfea109486d1c52c46c37e58cf85070359e0529b38df3128fd4c10cb1faa05110e3fc29e966360a55807b8fa3f2c675f92bac91e4bfc45cc06ec0107dbd28d599c832777c0060f7f5e24762b7fea3ffd0a8c9b309db88d2f4ff0e2f0e50a82314d2e3f11bf698049f4496fd5273ea9371277aa9dc4d66a9bca06b2b2d004308f52f7a7f694a9ee75456da6545a3cb03df64b76657611dbb7dd31049738eaed3cb983644b2bc6a7351bbe711e73031c9e68105697b1df079738771924de84d97ea226dfeb6694d8a9a7da091c71146b8d4000,2117,2115,2112,[⟨1,SDIRK9DualFitPilot.a0,b187⟩,⟨1,SDIRK9DualFitPilot.a1,SDIRK9DualFitPilot.a1⟩,⟨1,SDIRK9DualFitPilot.a1,SDIRK9DualFitPilot.a18⟩]⟩ : SDIRK9DualFitPilot.Window).ok=true
+  decide +kernel
+
+theorem hit105 : w105.good=true := by
+  change (⟨0xa02e4000,189,2,2,[⟨1,SDIRK9DualFitPilot.a0,b188⟩,⟨1,SDIRK9DualFitPilot.a1,SDIRK9DualFitPilot.a1⟩,⟨1,SDIRK9DualFitPilot.a1,SDIRK9DualFitPilot.a20⟩]⟩ : SDIRK9DualFitPilot.Window).ok=true
+  decide +kernel
+
+theorem hit106 : w106.good=true := by
+  change (⟨0xa02e4000,187,2,2,[⟨1,SDIRK9DualFitPilot.a0,b189⟩,⟨1,SDIRK9DualFitPilot.a38,SDIRK9DualFitPilot.a38⟩]⟩ : SDIRK9DualFitPilot.Window).ok=true
+  decide +kernel
+
+theorem hit107 : w107.good=true := by
+  change (⟨0x55143ac8686a7c12688e9a28b2ddc5c2f7de8800,308,302,305,[⟨4,SDIRK9DualFitPilot.a0,b201⟩,⟨-1,SDIRK9DualFitPilot.a0,b217⟩,⟨-3,SDIRK9DualFitPilot.a0,b218⟩]⟩ : SDIRK9DualFitPilot.Window).ok=true
+  decide +kernel
+
+def slice06 : List Receipt := [w94,w95,w96,w97,w98,w99,w100,w101,w102,w103,w104,w105,w106,w107]
+theorem paid06 : slice06.all Receipt.good=true := by
+  simp only [slice06,List.all_cons,List.all_nil,Bool.true_and,hit94,hit95,hit96,hit97,hit98,hit99,hit100,hit101,hit102,hit103,hit104,hit105,hit106,hit107]
+
+end RKResearch.Certified.SDIRK9Graded

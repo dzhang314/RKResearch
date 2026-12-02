@@ -1,0 +1,7 @@
+45 original ranks/Segre degrees [19, 16, 16, 17, 17, 28, 28, 20, 30, 24, 24, 30, 24, 24, 26] paid degree 6 exact quotient coefficient sha 4e8489e12c48a2a0eb754c5eb5d8636edc0b7d027e9d134952937ff2e48a3f6a
+24 original ranks/Segre degrees [20, 31, 31, 25, 33] paid degree 7 exact quotient coefficient sha 98736ed7d7a32320cb7ce9e7db4f373e06670b262873eaccbd0f3057f3a12c7c
+25 original ranks/Segre degrees [26, 40, 40, 34, 42, 26, 40, 40, 34, 42, 26, 40, 40, 34, 42] paid degree 7 exact quotient coefficient sha 71059ffea93309ae9673b095d084d6f30129e62f36186500d7bf7deaa4704d66
+233 all three full original quotient families reduce coefficient by coefficient; first degrees [13, 13, 19] Bezout selectors [1, 1, 1]
+1009 all three full original quotient families reduce coefficient by coefficient; first degrees [13, 13, 19] Bezout selectors [1, 1, 1]
+65537 all three full original quotient families reduce coefficient by coefficient; first degrees [13, 13, 19] Bezout selectors [1, 1, 1]
+786433 all three full original quotient families reduce coefficient by coefficient; first degrees [13, 13, 19] Bezout selectors [1, 1, 1]

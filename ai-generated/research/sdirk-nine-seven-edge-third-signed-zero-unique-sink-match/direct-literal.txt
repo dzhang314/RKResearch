@@ -1,0 +1,6 @@
+233 45 32 literal calibrations, full four-row and decomposable determinants, exact divided Bezout input and spare interpolation sample
+233 24 35 literal calibrations, full four-row and decomposable determinants, exact divided Bezout input and spare interpolation sample
+233 25 44 literal calibrations, full four-row and decomposable determinants, exact divided Bezout input and spare interpolation sample
+1009 45 32 literal calibrations, full four-row and decomposable determinants, exact divided Bezout input and spare interpolation sample
+1009 24 35 literal calibrations, full four-row and decomposable determinants, exact divided Bezout input and spare interpolation sample
+1009 25 44 literal calibrations, full four-row and decomposable determinants, exact divided Bezout input and spare interpolation sample

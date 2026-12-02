@@ -1,0 +1,13 @@
+All 35 original moving first-five scalar and marked reads are exact over Q(r,u).
+Newton triangular adjugate and seven top coefficients agree over Q at simple, double and triple knots, including singular q.
+Six simple physical positive scales, exhausting the original Jacobi equation: (('.0289', '.0291'), ('.1558', '.1562'), ('.3592', '.3595'), ('.5985', '.5989'), ('.8150', '.8154'), ('.9392', '.9395'))
+Live signed quartic Gram and amplitude pivots for all six scales: [(1, 1), (1, 1), (1, 1), (1, 1), (-1, 1), (-1, 1)]
+Exact-identity scalar and derivative overlap; literal 72-row replay for radicals: -1 -1 1
+Exact-identity scalar and derivative overlap; literal 72-row replay for radicals: -1 -1 -1
+Exact-identity scalar and derivative overlap; literal 72-row replay for radicals: -1 1 1
+Exact-identity scalar and derivative overlap; literal 72-row replay for radicals: -1 1 -1
+Exact-identity scalar and derivative overlap; literal 72-row replay for radicals: 1 -1 1
+Exact-identity scalar and derivative overlap; literal 72-row replay for radicals: 1 -1 -1
+Exact-identity scalar and derivative overlap; literal 72-row replay for radicals: 1 1 1
+Exact-identity scalar and derivative overlap; literal 72-row replay for radicals: 1 1 -1
+No claim of physical rows at repeated proper labels, singular heights, or a new exact scalar zero.

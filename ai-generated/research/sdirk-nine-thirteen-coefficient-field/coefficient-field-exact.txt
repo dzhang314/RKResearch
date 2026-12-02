@@ -1,0 +1,7 @@
+37 30 7 [8, 35, 17, 16, 8] 23
+43 38 25 [8, 40, 2, 20, 8] 29
+43 38 27 [8, 10, 2, 35, 3] 21
+43 38 40 [8, 4, 4, 39, 30] 25
+103 93 56 [8, 43, 40, 4, 22] 22
+Nonsquare masks have rank five.
+All 13 abscissae are distinct; the specified observable entries are nonzero.

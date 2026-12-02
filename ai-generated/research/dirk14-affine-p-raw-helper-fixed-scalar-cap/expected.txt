@@ -1,0 +1,2 @@
+The degree-15 scalar minor and degree-12 true singleton H minor have gcd 1 in the identified sextic field.
+No simultaneous scalar/H attachment in the stated fixed old-scale and fixed early-geometry chart.

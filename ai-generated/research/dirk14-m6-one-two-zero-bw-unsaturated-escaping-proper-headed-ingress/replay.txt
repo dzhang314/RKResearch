@@ -1,0 +1,8 @@
+dirk14-m6-original-low-core-exits 8
+dirk14-m6-one-two-live-q-gram-single-exception 6
+dirk14-m6-one-two-zero-bw-nonlocal-unsaturated-escaping-fit-exit 6
+dirk14-m6-one-two-zero-bw-saturated-complete 6
+dirk14-m6-one-two-zero-bw-canceled-clean-reverse-debuts 6
+Verified 5 direct mathematical endpoint manifests and all entries.
+fixed marked reverse primitive gate: exact replay byte-matched
+four raw inverse prefix supports preserve the exact zero tap, including split signed sources

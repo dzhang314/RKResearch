@@ -1,0 +1,17 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-proper-one-fit 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-proper-both-mismatch-cut 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-tail-rank 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-raw16-exclusion 9
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-raw15-cubic-locus 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-raw15-fifth-closure 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-ghost-taps 9
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-solitary-gap-exclusion 8
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-first-gap-clock 8
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-outside-gap-exclusion 8
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-monic-opening 8
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-second-tap 7
+Verified 12 direct mathematical endpoint manifests and all entries.
+Verified unconditional DIRK14 stage-floor statement and source.
+202751 four proper regular roots and nonzero G(1) norm 1080 111246
+202987 four proper regular roots and nonzero G(1) norm 1080 95718
+Late actual second ghost fixed J2(1) sign counts: 82 50

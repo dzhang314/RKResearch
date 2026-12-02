@@ -1,0 +1,1 @@
+finite norm-unit groups 8 individual residue minors 48

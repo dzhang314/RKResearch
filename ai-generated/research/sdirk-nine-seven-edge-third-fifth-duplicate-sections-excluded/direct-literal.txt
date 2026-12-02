@@ -1,0 +1,8 @@
+independent split-clock regular quotient plus exactly pooled nine readings, actual positive weighted-grade budget <=6, explicit nonzero quadrature discrepancy 65537 3669 6 all orbit degrees [1, 6]
+independent split-clock regular quotient plus exactly pooled nine readings, actual positive weighted-grade budget <=6, explicit nonzero quadrature discrepancy 65537 3669 3 all orbit degrees [1, 1, 2, 4]
+independent split-clock regular quotient plus exactly pooled nine readings, actual positive weighted-grade budget <=6, explicit nonzero quadrature discrepancy 65537 3669 5 all orbit degrees [1, 16]
+independent split-clock regular quotient plus exactly pooled nine readings, actual positive weighted-grade budget <=6, explicit nonzero quadrature discrepancy 65537 3669 4 all orbit degrees [1, 4, 12]
+independent split-clock regular quotient plus exactly pooled nine readings, actual positive weighted-grade budget <=6, explicit nonzero quadrature discrepancy 786433 744278 6 all orbit degrees [1, 1, 5]
+independent split-clock regular quotient plus exactly pooled nine readings, actual positive weighted-grade budget <=6, explicit nonzero quadrature discrepancy 786433 744278 3 all orbit degrees [1, 2, 5]
+independent split-clock regular quotient plus exactly pooled nine readings, actual positive weighted-grade budget <=6, explicit nonzero quadrature discrepancy 786433 744278 5 all orbit degrees [1, 1, 2, 13]
+independent split-clock regular quotient plus exactly pooled nine readings, actual positive weighted-grade budget <=6, explicit nonzero quadrature discrepancy 786433 744278 4 all orbit degrees [4, 5, 8]

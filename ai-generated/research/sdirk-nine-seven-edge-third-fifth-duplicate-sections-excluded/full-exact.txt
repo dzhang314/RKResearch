@@ -1,0 +1,12 @@
+original complete duplicate section 6 degree 7 equals prefix group 0 via norm and crossed entries; nonzero slopes, denominator, discriminant, and point-reconstruction units at both places
+original complete duplicate section 3 degree 8 equals prefix group 3 via norm and crossed entries; nonzero slopes, denominator, discriminant, and point-reconstruction units at both places
+original complete duplicate section 5 degree 17 equals prefix group 1 via norm and crossed entries; nonzero slopes, denominator, discriminant, and point-reconstruction units at both places
+original complete duplicate section 4 degree 17 equals prefix group 2 via norm and crossed entries; nonzero slopes, denominator, discriminant, and point-reconstruction units at both places
+degree 7 factor 6 place 65537 3669 all residue orbit degrees [1, 6] regular fifth and duplicate augmented minor norm pairs [(30365, 20889), (36714, 9467)]
+degree 8 factor 3 place 65537 3669 all residue orbit degrees [1, 1, 2, 4] regular fifth and duplicate augmented minor norm pairs [(57266, 59967), (51250, 27698), (57259, 22684), (2895, 22222)]
+degree 17 factor 5 place 65537 3669 all residue orbit degrees [1, 16] regular fifth and duplicate augmented minor norm pairs [(56608, 2286), (4417, 10117)]
+degree 17 factor 4 place 65537 3669 all residue orbit degrees [1, 4, 12] regular fifth and duplicate augmented minor norm pairs [(1179, 58031), (1236, 56131), (38301, 28348)]
+degree 7 factor 6 place 786433 744278 all residue orbit degrees [1, 1, 5] regular fifth and duplicate augmented minor norm pairs [(50020, 252915), (695533, 668198), (461130, 517423)]
+degree 8 factor 3 place 786433 744278 all residue orbit degrees [1, 2, 5] regular fifth and duplicate augmented minor norm pairs [(186309, 384546), (219654, 627784), (183580, 318005)]
+degree 17 factor 5 place 786433 744278 all residue orbit degrees [1, 1, 2, 13] regular fifth and duplicate augmented minor norm pairs [(332623, 63923), (478435, 175347), (39909, 587427), (777771, 67467)]
+degree 17 factor 4 place 786433 744278 all residue orbit degrees [4, 5, 8] regular fifth and duplicate augmented minor norm pairs [(593363, 624742), (285224, 142723), (528790, 420131)]

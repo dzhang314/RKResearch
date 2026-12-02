@@ -1,0 +1,45 @@
+RKSmallTapeDeterminants
+RKSmallTapeDeterminants.lean:56:11: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+RKSmallTapeDeterminants.lean:56:11: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'RKResearch.Certified.Arithmetic.SmallTapeDeterminants.evaluate_det3With' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Arithmetic.SmallTapeDeterminants.evaluate_det4With' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Arithmetic.SmallTapeDeterminants.selected_det_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.441s
+user	0m1.228s
+sys	0m0.837s
+AuditRKSmallTapeDeterminants
+RKResearch.Certified.Arithmetic.SmallTapeDeterminants.evaluate_det3With.{u_1, u_2} {T : Type u_1} {R : Type u_2}
+  [CommRing R] {add sub mul : T → T → T} (f : T → R) (ha : ∀ (a b : T), f (add a b) = f a + f b)
+  (hs : ∀ (a b : T), f (sub a b) = f a - f b) (hm : ∀ (a b : T), f (mul a b) = f a * f b) (A : Fin 3 → Fin 3 → T) :
+  f (det3With add sub mul A) = (Matrix.of fun i j => f (A i j)).det
+'RKResearch.Certified.Arithmetic.SmallTapeDeterminants.evaluate_det3With' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Arithmetic.SmallTapeDeterminants.evaluate_det4With.{u_1, u_2} {T : Type u_1} {R : Type u_2}
+  [CommRing R] {add sub mul : T → T → T} (f : T → R) (ha : ∀ (a b : T), f (add a b) = f a + f b)
+  (hs : ∀ (a b : T), f (sub a b) = f a - f b) (hm : ∀ (a b : T), f (mul a b) = f a * f b) (A : Fin 4 → Fin 4 → T) :
+  f (det4With add sub mul A) = (Matrix.of fun i j => f (A i j)).det
+'RKResearch.Certified.Arithmetic.SmallTapeDeterminants.evaluate_det4With' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Arithmetic.SmallTapeDeterminants.selected_det_eq_zero.{u_1} {R : Type u_1} [CommRing R]
+  [IsDomain R] {m n : ℕ} {A : Fin m → Fin n → R} {v : Fin n → R} (h : ∀ (i : Fin m), ∑ j, A i j * v j = 0) {p : Fin n}
+  (hp : v p ≠ 0) (rows : Fin n → Fin m) : (Matrix.of fun i j => A (rows i) j).det = 0
+'RKResearch.Certified.Arithmetic.SmallTapeDeterminants.selected_det_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.214s
+user	0m0.904s
+sys	0m0.300s

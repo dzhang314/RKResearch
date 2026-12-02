@@ -1,0 +1,3 @@
+Original singular determinant and generic interleaved g,h cross: s**3*t**2*u*z*(s - t)**2*(u - 1)/(24*(s*u + 2*s*z - 2*u*z - u))
+Original independent pure-old1 cubic boundary cross: -s**3*t**2*(s - t)**2/(24*(s - 1))
+Guarded real normalization and two original old1 fourth residuals: -(s - 1)*(4*s - 5)/(12*(2*s - 3)) -u*(s - 1)*(2*s - 1)/(12*(2*s - 3))

@@ -1,0 +1,47 @@
+ERK12WidthEighteenAlignedStableSevenSmallSupport
+ERK12WidthEighteenAlignedStableSevenSmallSupport.lean:34:8: warning: automatically included section variable(s) unused in theorem `_private.ERK12WidthEighteenAlignedStableSevenSmallSupport.0.RKResearch.Certified.Graded.ERK12.WidthEighteen.head_first_eight_moments`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_stable_seven_head_living_clock_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_stable_seven_small_pure_support_raw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.194s
+user	0m1.793s
+sys	0m0.375s
+AuditERK12WidthEighteenAlignedStableSevenSmallSupport
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_stable_seven_head_living_clock_floor.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  {t : Fin 18} (live : b t ≠ 0) (unit : RKResearch.Certified.Graded.nodes A t = 1)
+  (same :
+    RKResearch.Certified.Graded.zeroSpace A 5 ⊓ ghostSpace b = RKResearch.Certified.Graded.zeroSpace A 6 ⊓ ghostSpace b)
+  (seven : (physicalZeroSites b).card = 7) {U : Submodule K (Fin 18 → K)} {w : Fin 18 → K}
+  (H : MinimumLiveHead A 2 U w) :
+  9 ≤
+    (RKCert.Endpoint.WeightedClock.weightedSites (RKResearch.Certified.Graded.nodes A)
+        ((RKResearch.Certified.Graded.diag b) w)).card
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_stable_seven_head_living_clock_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_stable_seven_small_pure_support_raw.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  {t : Fin 18} (live : b t ≠ 0) (unit : RKResearch.Certified.Graded.nodes A t = 1)
+  (same :
+    RKResearch.Certified.Graded.zeroSpace A 5 ⊓ ghostSpace b = RKResearch.Certified.Graded.zeroSpace A 6 ⊓ ghostSpace b)
+  (seven : (physicalZeroSites b).card = 7) {v : Fin 18 → K} (pure : v ∈ RKResearch.Certified.Graded.zeroSpace A 6)
+  {S : Finset (Fin 18)} (size : S.card ≤ 6) (support : ∀ i ∉ S, v i = 0) : v ∈ ghostSpace b
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_stable_seven_small_pure_support_raw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.456s
+user	0m1.024s
+sys	0m0.423s

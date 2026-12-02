@@ -1,0 +1,10 @@
+module
+
+import ERK12WidthEighteenAlignedStableSevenSmallSupport
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check actual_minimum_stable_seven_head_living_clock_floor
+#print axioms actual_minimum_stable_seven_head_living_clock_floor
+#check actual_minimum_stable_seven_small_pure_support_raw
+#print axioms actual_minimum_stable_seven_small_pure_support_raw

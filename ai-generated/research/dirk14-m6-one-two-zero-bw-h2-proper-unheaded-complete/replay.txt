@@ -1,0 +1,16 @@
+dirk14-m6-original-low-core-exits 8
+dirk14-m6-one-two-zero-bw-nonlocal-saturated-head-fit 6
+dirk14-m6-one-two-zero-bw-canceled-clean-reverse-debuts 6
+dirk14-m6-one-two-zero-bw-h2-canceled-origin-unheaded-offgrid 6
+dirk14-m6-one-two-zero-bw-h2-offgrid-balanced-complement 6
+dirk14-m6-one-two-zero-bw-h2-unheaded-canceled-core 6
+dirk14-m6-one-two-zero-bw-h2-seven-head-primitive-fit 6
+Verified 7 direct mathematical endpoint manifests and all entries.
+dirk14-m6-one-two-zero-bw-canceled-clean-reverse-debuts: exact replay byte-matched
+dirk14-m6-one-two-zero-bw-h2-seven-head-primitive-fit: exact replay byte-matched
+dirk14-m6-one-two-zero-bw-h2-offgrid-balanced-complement: exact replay byte-matched
+dirk14-m6-one-two-zero-bw-h2-unheaded-canceled-core: exact replay byte-matched
+1237 60/60/30 proper-suffix augmented minors 32 393 270
+1361 60/60/30 proper-suffix augmented minors 1009 174 1304
+202751 60/60/30 proper-suffix augmented minors 33797 160382 105667
+202987 60/60/30 proper-suffix augmented minors 125521 183577 123396

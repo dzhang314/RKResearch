@@ -1,0 +1,13 @@
+dirk14-m6-one-two-live-q-gram-single-exception 6
+dirk14-m6-original-low-core-exits 8
+Verified 2 direct mathematical endpoint manifests and all entries.
+actual/shared gcd degrees; live q pools; second-moment rank 0 0 15 0
+actual/shared gcd degrees; live q pools; second-moment rank 0 1 14 0
+actual/shared gcd degrees; live q pools; second-moment rank 0 2 13 0
+actual/shared gcd degrees; live q pools; second-moment rank 0 3 12 0
+actual/shared gcd degrees; live q pools; second-moment rank 1 1 14 1
+actual/shared gcd degrees; live q pools; second-moment rank 1 2 13 1
+actual/shared gcd degrees; live q pools; second-moment rank 1 3 12 1
+actual/shared gcd degrees; live q pools; second-moment rank 2 2 13 2
+actual/shared gcd degrees; live q pools; second-moment rank 2 3 12 2
+actual/shared gcd degrees; live q pools; second-moment rank 3 3 12 3

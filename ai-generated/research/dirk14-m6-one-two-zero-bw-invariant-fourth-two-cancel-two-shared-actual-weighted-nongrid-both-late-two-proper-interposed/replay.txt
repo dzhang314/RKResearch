@@ -1,0 +1,11 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-short 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-raw15-fifth-closure 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-raw16-exclusion 9
+Verified 3 direct mathematical endpoint manifests and all entries.
+Padded (2,2) determinant 0 equals a nonzero rational unit times its guarded factors and T^2.
+Padded (2,2) determinant 1 equals a nonzero rational unit times its guarded factors and T^2.
+Padded (2,2) determinant 2 equals a nonzero rational unit times its guarded factors and T^2.
+Factored discriminant identity verified over Q[a].
+Ordered pairs (negative,positive) and real placements: 14 16 32
+96 chronological half/double and undivided comparator guards verified.
+Each real interposed exterior requires a quadratic with strictly negative discriminant.

@@ -1,0 +1,15 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-short 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-origin-late-bank-recovery 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-first-gap-clock 8
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-outside-gap-exclusion 8
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-solitary-gap-exclusion 8
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-monic-opening 8
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-second-tap 7
+Verified 7 direct mathematical endpoint manifests and all entries.
+Three exact third-row scalar/signed squares over Q(a)[X], four complete probes each.
+202751 0 third placements/guard norm 240 15142 fourth placements/signed norm 720 174277
+202751 1 third placements/guard norm 240 15142 fourth placements/signed norm 720 174277
+202751 2 third placements/guard norm 240 15142 fourth placements/signed norm 720 174277
+202987 0 third placements/guard norm 240 38845 fourth placements/signed norm 720 47636
+202987 1 third placements/guard norm 240 38845 fourth placements/signed norm 720 47636
+202987 2 third placements/guard norm 240 38845 fourth placements/signed norm 720 47636

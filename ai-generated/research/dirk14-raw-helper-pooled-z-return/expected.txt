@@ -1,0 +1,6 @@
+Separated irreducible real quartic fourth contact; live simple root and all field pivots.
+First z has two genuine individual D4,D5 deviations; the second z has a different live actual height.
+Eight literal lower-triangular raw positions, including real zero helper and both live unequal z rows.
+All 48 original raw D0..D5 entries checked, with the two exact nonzero z discrepancies canceled only on pooling.
+All 24 original marked inputs replayed; two pooled marks repaired, both outgoing helper taps and z-return self live.
+This is a local raw prefix, not a signed scalar attachment or an ordinary order-fourteen tableau.

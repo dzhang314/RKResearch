@@ -1,0 +1,2 @@
+Three exact remainder determinants and full pivot split force the unique separated earliest split shape, with first-proper pair {1,1/5}.
+The true next-row determinant has a sole separated degree-drop factor; the two original affine specializations are incompatible.

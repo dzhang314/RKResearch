@@ -1,0 +1,3 @@
+original K=Q(q): quartic anchor, quartic homogeneous two-anchor norm, quadratic one-anchor/singleton determinant; gcds of all three residuals (including Hankel) with the anchor are one; H(c) is a unit
+complete arithmetic check 191 138 M,H,two-anchor norm,one/c determinant [[147, 162, 69, 174, 1], [2, 17, 2, 28], [7, 183, 134, 71, 128], [182, 66, 54]] H(c) 51
+complete arithmetic check 233 35 M,H,two-anchor norm,one/c determinant [[185, 201, 75, 215, 1], [167, 67, 51, 38], [65, 189, 13, 224, 99], [209, 29, 86]] H(c) 74

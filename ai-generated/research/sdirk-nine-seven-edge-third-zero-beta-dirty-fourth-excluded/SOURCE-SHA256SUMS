@@ -1,0 +1,9 @@
+e1fc53262631292ff8a273c7595b1bee8bc6fb3462291b596d5b50b89d7c9b2a  README.md
+7f9420207829a88f01b21baf515c16562464c3bfc5cf8f9cfe6cdf15af6bec57  certify.py
+df692efc008751979e266192dbec833b8c806a4f6ef8b451e52eab04c3cb46c4  direct.py
+514cff28675d7ce1002d58607f0792a542aa8a6d7f390efc4e286bf0bdce9cbf  kernel.py
+2a02e4b82542c1dd0f3d5ece00ff5831de252a5f6148622d02638eae22572cc6  stock.py
+58a229aee296e10f6dfba12bb7c67df33201db3f51afec17745d9e289e8981fe  ../../lean/RKCert/ReviewedNative/SDIRK9ThirdZeroBetaDirtyFourth.lean
+f6fdd1bfe43a75db2d255e7bef1f9fd885dea2cb0f36a89cd19c90616baf797d  ../sdirk-nine-seven-edge-second-slack-third-dirty-fourth-excluded/certify.py
+a727e746bbbb06af667609d52490a225d62a90a43bf83030aa240f237640a5ab  ../sdirk-nine-seven-edge-double-second-to-third-feeds/SHA256SUMS
+78acb1cefb7c5e99eff1d2c78640bc9cddb7601537461defca8e08a9e2b7d8ec  ../sdirk-nine-seven-edge-third-singleton-opposite-rank/SHA256SUMS

@@ -1,8 +1,8 @@
 # The invariant-eighth two-head tail has three marked scores and five actual taps
 
 **Result.** Retain strictly the real width-nineteen ordinary ERK12
-protected \((r,q)=(2,3)\) nonneutral flags and nonzero linear marker
-of the [invariant-eighth tail](../erk12-nineteen-two-head-linear-invariant-eighth-tail/README.md),
+protected \((r,q)=(2,3)\) nonneutral flags and marker
+\(Q(X)=\lambda X\), \(\lambda\ne0\), of the [invariant-eighth tail](../erk12-nineteen-two-head-linear-invariant-eighth-tail/README.md),
 with actual \(E_8=\mathcal H=K^\perp\).
 Both alternatives
 \[

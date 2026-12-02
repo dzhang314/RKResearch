@@ -7,7 +7,7 @@ order-twelve ERK tableau with the protected aligned flags
  F_6=F_5+CF_5,\quad(\dim L_4,\dim L_5;r,q)=(4,5;2,3),
  \quad BF_6\not\subset K
 \]
-and actual nonzero linear marker, if its genuine
+and actual marker \(Q(X)=\lambda X\), \(\lambda\ne0\), if its genuine
 \(E_8=\mathcal H=K^\perp\).
 This excludes the whole **invariant** eighth space of rank seventeen,
 not a noninvariant rank-seventeen eighth space or another rank chart.

@@ -2,7 +2,7 @@
 
 **Result.** Keep the original protected real strict width-nineteen
 ordinary ERK12 \((r,q)=(2,3)\) nonneutral full-spread flags,
-actual nonzero linear marker, and \(\dim E_8=16\).
+actual marker \(Q(X)=\lambda X\), \(\lambda\ne0\), and \(\dim E_8=16\).
 Use the original redundant position \(j\in\{16,17\}\), apart
 from 18, and last retained detector \(m\in\{16,17\}\) from
 [the rank-sixteen tail](../erk12-nineteen-two-head-linear-sixteenth-redundancy/README.md).

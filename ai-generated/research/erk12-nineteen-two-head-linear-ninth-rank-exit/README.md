@@ -7,8 +7,8 @@ ordinary ERK12 with protected aligned full-spread flags
  F_6=F_5+CF_5,\quad (\dim L_4,\dim L_5)=(4,5),\quad
  (r,q)=(2,3),\quad BF_6\not\subset K .
 \]
-Assume its actual marker \(Q\ne0\), necessarily
-\(Q(X)=\lambda X\) for \(\lambda\ne0\).
+Assume its actual marker is \(Q(X)=\lambda X\),
+with \(\lambda\ne0\). This is a premise of the origin-marker chart.
 Then \(\dim E_9\ne17\).
 Together with the exact bounds \(17\le\dim E_9\le18\),
 this forces true ninth rank eighteen in the scoped
@@ -20,8 +20,8 @@ Use true grade (rooted size minus one),
 \(C=\operatorname{diag}(c)\), \(Y=I-C\).
 The
 [nonneutral Cauchy theorem](../erk12-nineteen-nonneutral-cauchy-fixed-roots/README.md)
-gives \(Q(0)=0\) and at least eight global effective
-head labels: in its notation
+gives at least eight global effective head labels under the
+stated origin-marker premise: in its notation
 \(N=6+r+q-g=11-g\), with \(g\le3\).
 The genuine
 [two-head lower-core theorem](../erk12-nineteen-full-spread-r2-lower-core/README.md)

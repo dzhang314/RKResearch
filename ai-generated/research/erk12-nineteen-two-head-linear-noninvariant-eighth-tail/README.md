@@ -7,7 +7,7 @@ ERK tableau with the protected aligned full-spread flags
  F_6=F_5+CF_5,\quad(\dim L_4,\dim L_5;r,q)=(4,5;2,3),
  \qquad BF_6\not\subset K
 \]
-and actual nonzero linear marker, suppose \(E_8\) has rank seventeen
+and actual marker \(Q(X)=\lambda X\), \(\lambda\ne0\), suppose \(E_8\) has rank seventeen
 but \(E_8\ne\mathcal H=K^\perp\). Then
 \[
  \operatorname{Ann}(E_8)=L_3=\langle h,g=hA\rangle,\quad

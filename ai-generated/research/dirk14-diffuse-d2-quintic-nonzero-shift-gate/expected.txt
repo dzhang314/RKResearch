@@ -1,0 +1,3 @@
+Original four-by-four bilinearity, regular pivots, zero self and the independent fifth quotient equation passed.
+Both named singular original augmented ranks and the consistent singular fifth equation passed.
+The seven genuine scalar contact moments are exactly the stated rational vector.

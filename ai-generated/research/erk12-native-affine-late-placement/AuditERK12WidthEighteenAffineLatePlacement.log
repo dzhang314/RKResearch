@@ -1,0 +1,52 @@
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_affine_early_phases_injective.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} (floor : OrdinaryElevenNoWidthSixteen K)
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (no : ¬AlignedOrdinaryTwelveWidthEighteen K) (w : Fin 18 → K) (x : QuarticFeature A)
+  (affine :
+    QuarticLocalNine A x =
+      RKResearch.Certified.Graded.affineColumns
+        ((RKResearch.Certified.Graded.profileRestrict (RKResearch.Certified.Graded.treeSpace A 4) x) w))
+  {i j : Fin 16} (ne : i ≠ j) (ix : QuarticLabel A (RKResearch.Certified.Graded.Reverse.pairIn i) = x)
+  (jx : QuarticLabel A (RKResearch.Certified.Graded.Reverse.pairIn j) = x) :
+  w (RKResearch.Certified.Graded.Reverse.pairIn i) ≠ w (RKResearch.Certified.Graded.Reverse.pairIn j)
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_affine_deficits_late_placement.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} (floor : OrdinaryElevenNoWidthSixteen K)
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (no : ¬AlignedOrdinaryTwelveWidthEighteen K) (nonaligned : RKResearch.Certified.Graded.Reverse.firstSeed A b ≠ 0)
+  (stable :
+    Submodule.map (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.nodes A))
+        (RKResearch.Certified.Graded.Reverse.annih (RKResearch.Certified.Graded.treeSpace A 9)) ≤
+      RKResearch.Certified.Graded.Reverse.annih (RKResearch.Certified.Graded.treeSpace A 9))
+  (w : Fin 18 → K)
+  (affine :
+    ∀ (x : QuarticFeature A),
+      QuarticLocalNine A x =
+        RKResearch.Certified.Graded.affineColumns
+          ((RKResearch.Certified.Graded.profileRestrict (RKResearch.Certified.Graded.treeSpace A 4) x) w))
+  (support : InvariantQuarticAffineSupport A b w) :
+  ∃ x,
+    ThreeFeaturePhases A w x ∧
+      QuarticLabel A penultimate18 = x ∧
+        ((Fintype.card (QuarticSites A x) = 4 ∧
+            QuarticLabel A (Fin.last 17) = x ∧ ∀ (z : QuarticFeature A), z ≠ x → QuarticLocalNine A z = ⊤) ∨
+          Fintype.card (QuarticSites A x) = 3 ∧
+            ∃ y,
+              y ≠ x ∧
+                QuarticLabel A (Fin.last 17) = y ∧
+                  RKResearch.Certified.Graded.profileDeficit (RKResearch.Certified.Graded.treeSpace A 4)
+                        (RKResearch.Certified.Graded.treeSpace A 9) y =
+                      1 ∧
+                    (∀ (z : QuarticFeature A), z ≠ x → z ≠ y → QuarticLocalNine A z = ⊤) ∧
+                      ∃ i,
+                        RKResearch.Certified.Graded.ProfileEq (RKResearch.Certified.Graded.treeSpace A 9) (Fin.last 17)
+                          (RKResearch.Certified.Graded.Reverse.pairIn i))
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_affine_early_phases_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_affine_deficits_late_placement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m0.991s
+user	0m0.687s
+sys	0m0.301s

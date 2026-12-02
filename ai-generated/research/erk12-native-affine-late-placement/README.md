@@ -1,0 +1,7 @@
+# Exact late physical placement of the affine features
+
+The generic field theorem is independent of Runge–Kutta order. If sample coordinates detect every true column, and the local true space on a stable feature is a pointwise algebra containing the local constant, then the value at a named site is exactly the value at a sampled site. Otherwise normalized separating columns can be multiplied on that feature, lifted, and masked to give a nonzero true column with all sampled reads zero. No assumption of distinct numerical clocks is used.
+
+The two actual endpoints use the literal first-sixteen isomorphism for the true grade-nine room. Over a characteristic-zero field, in an invariant minimum-sextic strict width-eighteen order-twelve tableau with no same-width aligned tableau, two different literal first-sixteen coordinates on one affine feature have different parameters. The actual nonalgebraic four-site feature contains both final physical positions. Alternatively the actual three-site affine feature contains the physical penultimate, and the physical terminal lies in the separate algebraic feature and has an exact earlier copy on the whole grade-nine room. This latter earlier copy is not an assumed nonzero weight, and its clock and chronology are not freely assigned.
+
+There is no affine reparametrization or weighted pairing transport at this point, and no numerical stage update is claimed. Use the ordered source and hash tables. All four source/fresh-import checks passed default Lean 4.36.0 at the fixed serial cap with no restores.

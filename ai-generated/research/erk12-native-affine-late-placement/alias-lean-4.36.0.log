@@ -1,0 +1,24 @@
+RKLocalAlgebraObservedAlias
+'RKResearch.Certified.Graded.local_algebra_profile_matches_sample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.622s
+user	0m0.945s
+sys	0m0.537s
+AuditRKLocalAlgebraObservedAlias
+RKResearch.Certified.Graded.local_algebra_profile_matches_sample.{u_1} {K : Type u_1} [Field K] {n m : ℕ}
+  {F X : Submodule K (Fin n → K)} (sample : Fin m → Fin n) (one : 1 ∈ X)
+  (observes : ∀ u ∈ X, (∀ (k : Fin m), u (sample k) = 0) → u = 0) (t : Fin n)
+  (mask : ∀ u ∈ X, profileIndicator F t * u ∈ X)
+  (closed :
+    have W := profileColumns F X (profileSiteOf F t);
+    ∀ u ∈ W, ∀ v ∈ W, u * v ∈ W) :
+  ∃ k, ProfileEq X t (sample k)
+'RKResearch.Certified.Graded.local_algebra_profile_matches_sample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.437s
+user	0m0.863s
+sys	0m0.566s

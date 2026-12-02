@@ -1,0 +1,9 @@
+module
+public import ERK12WidthEighteenAffineLatePlacement
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check actual_affine_early_phases_injective
+#check actual_affine_deficits_late_placement
+#print axioms actual_affine_early_phases_injective
+#print axioms actual_affine_deficits_late_placement

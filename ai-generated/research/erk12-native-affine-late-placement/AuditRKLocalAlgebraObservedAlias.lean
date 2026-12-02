@@ -1,0 +1,7 @@
+module
+public import RKLocalAlgebraObservedAlias
+
+open RKResearch.Certified.Graded
+
+#check local_algebra_profile_matches_sample
+#print axioms local_algebra_profile_matches_sample

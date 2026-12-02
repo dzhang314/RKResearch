@@ -1,0 +1,8 @@
+module
+
+import RKPointwiseFirstResidualUnitMoment
+
+open RKResearch.Certified.Graded.Reverse
+
+#check unit_moment_zero_of_pointwise_first_residual
+#print axioms unit_moment_zero_of_pointwise_first_residual

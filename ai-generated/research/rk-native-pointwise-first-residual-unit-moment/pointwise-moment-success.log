@@ -1,0 +1,31 @@
+RKPointwiseFirstResidualUnitMoment
+RKPointwiseFirstResidualUnitMoment.lean:19:0: warning: automatically included section variable(s) unused in theorem `RKResearch.Certified.Graded.Reverse.unit_moment_zero_of_pointwise_first_residual`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'RKResearch.Certified.Graded.Reverse.unit_moment_zero_of_pointwise_first_residual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.692s
+user	0m1.081s
+sys	0m0.599s
+AuditRKPointwiseFirstResidualUnitMoment
+RKResearch.Certified.Graded.Reverse.unit_moment_zero_of_pointwise_first_residual.{u_1, u_2} {K : Type u_1} [Field K]
+  [CharZero K] {ι : Type u_2} [Fintype ι] {A : Matrix ι ι K} {b : ι → K} {p : ℕ} (ho : RKResearch.HasOrder p A b)
+  {P H : Polynomial K} (pP : P.natDegree + 1 ≤ p) (pH : H.natDegree + 2 ≤ p)
+  (pointwise :
+    ∀ (i : ι),
+      b i * Polynomial.eval (RKResearch.Certified.Graded.nodes A i) P =
+        RKResearch.Certified.Graded.reflectedStageRow A b 0 i *
+          Polynomial.eval (RKResearch.Certified.Graded.nodes A i) H) :
+  RKResearch.Certified.Graded.formalUnitMoment P = 0
+'RKResearch.Certified.Graded.Reverse.unit_moment_zero_of_pointwise_first_residual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.168s
+user	0m0.859s
+sys	0m0.297s

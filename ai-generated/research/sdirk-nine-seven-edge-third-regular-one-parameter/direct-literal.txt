@@ -1,0 +1,2 @@
+literal R4-cardinal/squared-moment section 103 11 pairs 10609 nonzero slopes 101 counts [('nonzero-square', 9343), ('outside', 1082), ('zero-square', 90), ('zero-third-read', 94)]
+literal R4-cardinal/squared-moment section 331 17 pairs 2620 nonzero slopes 329 counts [('nonzero-square', 2198), ('outside', 95), ('zero-square', 317), ('zero-third-read', 10)]

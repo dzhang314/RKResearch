@@ -1,0 +1,1 @@
+raw (w,P) degrees 6 3 true paid factors Ψ and ξ numerator 1 2 original residual bidegrees 3 1 P numerator/denom degrees 3 2 gcd over Q(q)[w] one

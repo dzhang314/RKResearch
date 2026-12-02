@@ -1,0 +1,6 @@
+dirk14-width-nineteen-full-eleven-dispatch 8
+dirk14-m6-original-low-core-exits 8
+Verified 2 direct mathematical endpoint manifests and all entries.
+endpoint Schur 1/448; live radical dimensions 2/3 and one orthogonal defect
+head budgets 11–14 (live), 12–14 without headless q; zero-bw formula exactly eight heads and eight clean slots
+eleven signed q and seven signed qw moments, including all four possible shared-factor degrees

@@ -1,0 +1,8 @@
+dirk14-m6-original-low-core-exits 8
+dirk14-m6-one-two-live-q-gram-single-exception 6
+dirk14-m6-two-two-saturated-zero-pool-reverse-cubic-exclusion 6
+Verified 3 direct mathematical endpoint manifests and all entries.
+1237: 105 fixed bracket values; both first-two orders, no endpoint collision; product 1040
+1361: 105 fixed bracket values; both first-two orders, no endpoint collision; product 1342
+202751: 105 fixed bracket values; both first-two orders, no endpoint collision; product 127942
+202987: 105 fixed bracket values; both first-two orders, no endpoint collision; product 197010

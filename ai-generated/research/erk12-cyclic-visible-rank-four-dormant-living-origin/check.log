@@ -1,0 +1,4 @@
+n=2 y!=1: degrees [6, 24], exact rational gcd ladder [6, 0]
+n=3 y!=1: degrees [84, 90, 84], exact rational gcd ladder [84, 66, 0]
+y=1: exact X(1-X)-weighted Jacobi orthogonality, gcd 1, five disjoint roots
+y=1: target in pair 14+/6-, target outside 22+/8-, all 50 |det| > 1e-15

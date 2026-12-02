@@ -1,0 +1,14 @@
+ERK12WidthEighteenNonalignedLateRanks
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_tree_eleven_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_F6_clock_escape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_nonaligned_tree_ten' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m5.248s
+user	0m1.842s
+sys	0m1.025s

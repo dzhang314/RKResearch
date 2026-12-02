@@ -1,0 +1,2 @@
+complete directional products of eight homogeneous perturbations 65537 erasures 0 degrees [2275, 2276, 2276, 2276, 2276, 2276, 2276, 2276]
+complete directional products of eight homogeneous perturbations 786433 erasures 0 degrees [2275, 2276, 2276, 2276, 2276, 2276, 2276, 2276]

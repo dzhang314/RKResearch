@@ -1,0 +1,2 @@
+all six signed and six quartic equations, literal eight-row N, both assignments, independent actual Gram and coefficients 0 through 4 at infinity 65537 [404, 60]
+all six signed and six quartic equations, literal eight-row N, both assignments, independent actual Gram and coefficients 0 through 4 at infinity 786433 [404, 60]

@@ -1,0 +1,7 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-single-overlap-origin-canceled-proper-shared-class-mismatch 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-single-overlap-origin-canceled-proper-distinct-clean 8
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-disjoint-grade-five 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-disjoint-origin-low-cuts 7
+dirk14-m6-one-two-zero-bw-escaping-fourth-complete 6
+Verified 5 direct mathematical endpoint manifests and all entries.
+two-cancel-single-overlap-origin-canceled-proper-distinct-clean exact replay byte-matched

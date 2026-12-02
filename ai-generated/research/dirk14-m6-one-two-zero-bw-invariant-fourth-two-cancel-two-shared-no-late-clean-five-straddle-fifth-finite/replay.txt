@@ -1,0 +1,5 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-first-gap-clock 8
+Verified 1 direct mathematical endpoint manifests and all entries.
+202751 720 ordered fifth lifts; 30 unmarked primitives; primitive and fixed guard products 43408 201261 154224 78843 171797 59779
+202987 720 ordered fifth lifts; 30 unmarked primitives; primitive and fixed guard products 168914 193707 167606 163648 139784 161623
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-first-gap-clock exact replay byte-matched

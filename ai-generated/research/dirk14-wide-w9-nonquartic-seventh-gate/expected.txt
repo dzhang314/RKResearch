@@ -1,0 +1,2 @@
+The original three-mark combination is self squared times the actual degree-five coefficient, modulo the first mark.
+Regular remaining clock tests have degrees at most two and three, with no division in the polar first mark.

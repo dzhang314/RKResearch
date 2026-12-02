@@ -1,0 +1,10 @@
+dirk14-m6-one-two-zero-bw-nonlocal-saturated-head-fit 6
+dirk14-m6-one-two-zero-bw-h3-headed-nonclass-cut 6
+dirk14-m6-one-two-zero-bw-origin-and-h2-sixth-reduction 6
+dirk14-m6-one-one-nonlocal-constant-live-complete 6
+Verified 4 direct mathematical endpoint manifests and all entries.
+1237 all 30 fixed (a,theta), j=4,5,6,7,8; j4/j6/j7/j8 products [84, 44, 569, 1069] gate stream sha256 4544531b02ae4fc5b29f9c9bc6639b7a645d5ca51ffabb19e44213551c415884
+1361 all 30 fixed (a,theta), j=4,5,6,7,8; j4/j6/j7/j8 products [960, 43, 997, 1162] gate stream sha256 b70391bde8503081ff02583794231f7db0d5d594c1512913a458a92d61958d8b
+202751 all 30 fixed (a,theta), j=4,5,6,7,8; j4/j6/j7/j8 products [107653, 36398, 26933, 43932] gate stream sha256 916a392c9f15b6df80418a9df0e37da6f98d79d607fe8ef81caab3f9b7c27b58
+202987 all 30 fixed (a,theta), j=4,5,6,7,8; j4/j6/j7/j8 products [61126, 24084, 106609, 55203] gate stream sha256 7e84a421a89126909caf953efd8115450f059ab25ac3cba730d43defe6c77245
+three-live transfers, one-live transfers, zero early sums 360 64 16

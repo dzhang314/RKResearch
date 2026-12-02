@@ -1,0 +1,4 @@
+0 nonzero terms 34 integer packing bits 24090 largest packed product bit count 355000
+1 nonzero terms 43 integer packing bits 24090 largest packed product bit count 354998
+2 nonzero terms 51 integer packing bits 24089 largest packed product bit count 354982
+complete source bytes for three original z coefficient gates [604736, 644007, 667755]

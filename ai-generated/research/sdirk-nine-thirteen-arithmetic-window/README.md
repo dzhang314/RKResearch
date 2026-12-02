@@ -1,0 +1,13 @@
+# Native arithmetic window for the actual nine-node chain
+
+The [13-stage real witness](../sdirk-nine-thirteen-real-upper/README.md) is already exact by checking all 486 tree equations through order nine. This packet starts a separate, incremental kernel check of its numerical arithmetic. It checks all three coefficient identities of the last contraction of one actual order-nine tree, the tall chain. It does not yet identify the input columns with the recursive power of the physical stage matrix inside Lean, nor prove the other 485 equations in Lean.
+
+To construct the arithmetic input, compute the 13 coordinates of $v=A^8\mathbf{1}$ in the witness's singleton/quadratic monomial basis, and the output row $w$ in its trace-dual basis. The exact order condition is $9!\,wv=1$. Its coefficients belong to the degree-eight $q$ and cubic $z$ tower in the public archive. Expand each input in powers $1,z,z^2$; reduce $z^3=-4-3z+6z^2$ and $z^4=-24-22z+33z^2$. For each of the three remaining powers separately, multiply by the least common multiple of the actual positive rational product denominators, then by the denominator of the quotient by the diagonal polynomial. This produces integer-polynomial identities
+
+$$ E_j(q)=D_8(q)Q_j(q),\qquad 0\le j\le 2. $$
+
+The generator proves every integer identity, including the constant target for $j=0$, before emitting Lean.
+
+Each native file supplies the integer coefficients (in hex), an exact quotient and a radix. The underlying signed-polynomial packing theorem checks equality at the radix and a separate coefficient bound; together these imply $E_j(q)=0$ in **every commutative ring** in which $D_8(q)=0$. This integral statement does not require cancellation of any rational denominator. Its intended real interpretation uses only positive ordinary integer denominators.
+
+From this directory, with python-flint 0.9.0 use `python3 -Bu kernel.py` to validate the exact public archive, reproduce the three gates and byte-compare their generated Lean source with the tracked files. Expected output: [generated-exact.txt](generated-exact.txt). Each of the three source files remains well under one megabyte; the largest packed integer product has 355,000 bits. For a clean native replay use `bash native.sh FULL_LEAN_4_36 PRIOR_PATH EMPTY_DIR` with the project's pinned Mathlib builds on `PRIOR_PATH`. The script rebuilds the two small public polynomial replay modules, then all three coefficient modules, and checks the separate importer. Expected output: [native-exact.txt](native-exact.txt). No native decision oracle or external proof axiom is used.

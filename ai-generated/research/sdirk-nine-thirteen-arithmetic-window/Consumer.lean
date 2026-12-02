@@ -1,0 +1,9 @@
+module
+
+public import RKCert.ReviewedNative.SDIRK9ActualChainNinePack0
+public import RKCert.ReviewedNative.SDIRK9ActualChainNinePack1
+public import RKCert.ReviewedNative.SDIRK9ActualChainNinePack2
+
+#print axioms RKResearch.Certified.SDIRK9ActualChainNinePack0.chainCoefficient
+#print axioms RKResearch.Certified.SDIRK9ActualChainNinePack1.chainCoefficient
+#print axioms RKResearch.Certified.SDIRK9ActualChainNinePack2.chainCoefficient

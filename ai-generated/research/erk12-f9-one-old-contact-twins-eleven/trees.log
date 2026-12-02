@@ -1,0 +1,4 @@
+Actual 24→20, four complete row equalities, 20 distinct strict primal rows; live midpoint q<-s and nonzero merged q weight
+Two outward literal rooted checks: 3047 through 11 each; 2880 separate failures among the 4766 order-12 shapes
+First original order-12 failure: [[[[[[[[[[[[]]]]]]]]]]]]
+Elementary weight minus target: [-2.65693959375244066888003692197e-6 +/- 1.07e-36]

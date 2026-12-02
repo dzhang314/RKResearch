@@ -1,0 +1,1 @@
+9 physical finite unit occurrences; 9 distinct normalized polynomial Bezout receipts; 35 public finite checks including the bidegree arithmetic

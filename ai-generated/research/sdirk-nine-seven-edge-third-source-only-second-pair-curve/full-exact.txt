@@ -1,0 +1,6 @@
+raw exact K[x,y] tensor nonzero coefficient terms and digest 5790 78101086fb4c112b874296edc500cf228c4ed9fbfb90969d98b6b7f4014a2609
+T coefficient bidegrees [[[(3, 3), (2, 2)], [(3, 3), (2, 2)], [(7, 3), (6, 2)], [(3, 7), (2, 6)], [(3, 3), (2, 2)], [(2, 2), (1, 1)]], [[(3, 3), (2, 2)], [(3, 3), (2, 2)], [(8, 3), (7, 2)], [(3, 8), (2, 7)], [(2, 2), (1, 1)]]]
+original bidegrees [(3, 3), (3, 3), (7, 3), (3, 7), (3, 3), (2, 2)] [(3, 3), (3, 3), (8, 3), (3, 8), (2, 2)]
+exact incident scalar-normalized full tensor equality with 60-root carrier at 1009 277 554 2 all stored beta and quartic units True
+exact incident scalar-normalized full tensor equality with 60-root carrier at 233 85 170 2 all stored beta and quartic units True
+last-form common resultant block multidegrees 240 and 60; product-coordinate scaling 870; per variable cap 5310

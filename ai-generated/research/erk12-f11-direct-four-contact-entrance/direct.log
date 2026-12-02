@@ -1,0 +1,6 @@
+nested 3 root guards 0 rho, y, terminal X [0.25169242908436 +/- 4.15e-15] [0.48482231120592 +/- 2.60e-15] [0.62877738089303 +/- 1.12e-15]
+nested 3 root guards 1 rho, y, terminal X [0.25169242908436 +/- 4.15e-15] [2.4943738588103 +/- 1.71e-14] [0.62365380082954 +/- 7.12e-16]
+leaf graft branch 0 : 11 strict rows, actual dense-six auxiliary, 4 D' folds, H6 rank 1 and row source ranks 3..7
+leaf graft branch 1 : 11 strict rows, actual dense-six auxiliary, 4 D' folds, H6 rank 1 and row source ranks 3..7
+root multiset branch 0 : 11 strict rows, actual dense-six auxiliary, 4 D' folds, H6 rank 1 and row source ranks 3..7
+root multiset branch 1 : 11 strict rows, actual dense-six auxiliary, 4 D' folds, H6 rank 1 and row source ranks 3..7

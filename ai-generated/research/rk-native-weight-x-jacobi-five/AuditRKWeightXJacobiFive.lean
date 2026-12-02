@@ -1,0 +1,10 @@
+module
+
+import RKWeightXJacobiFive
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check weight_x_jacobi_five_primitive_moment
+#print axioms weight_x_jacobi_five_primitive_moment
+#check degree_five_weight_x_unit_moments_jacobi_line
+#print axioms degree_five_weight_x_unit_moments_jacobi_line

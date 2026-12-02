@@ -1,0 +1,51 @@
+RKWeightXJacobiFive
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.degree_five_weight_x_unit_moments_jacobi_line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m3.368s
+user	0m2.471s
+sys	0m0.635s
+AuditRKWeightXJacobiFive
+RKResearch.Certified.Graded.ERK12.WidthEighteen.weight_x_jacobi_five_primitive_moment.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] (k : Fin 5) :
+  Polynomial.eval 1 (RKResearch.Certified.Graded.primitive (Polynomial.X ^ (1 + ↑k) * weightXJacobiFive K)) = 0
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.weight_x_jacobi_five_primitive_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.degree_five_weight_x_unit_moments_jacobi_line.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {P : Polynomial K} (pd : P.natDegree ≤ 5)
+  (zero : ∀ (k : Fin 5), Polynomial.eval 1 (RKResearch.Certified.Graded.primitive (Polynomial.X ^ (1 + ↑k) * P)) = 0) :
+  ∃ a, P = Polynomial.C a * weightXJacobiFive K
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.degree_five_weight_x_unit_moments_jacobi_line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m0.915s
+user	0m0.594s
+sys	0m0.313s
+RKWeightXJacobiIntervalTape
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.GaussIntervals.weight_x_jacobi_rows_0' depends on axioms: [propext]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.GaussIntervals.weight_x_jacobi_rows_1' depends on axioms: [propext]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.GaussIntervals.weight_x_jacobi_rows_2' depends on axioms: [propext]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.GaussIntervals.weight_x_jacobi_rows_3' depends on axioms: [propext]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.GaussIntervals.weight_x_jacobi_rows_4' depends on axioms: [propext]
+
+real	0m1.243s
+user	0m1.162s
+sys	0m0.076s
+AuditRKWeightXJacobiIntervalTape
+RKResearch.Certified.Graded.ERK12.WidthEighteen.GaussIntervals.weight_x_jacobi_rows_0 : weightXJacobiTargetCheck 0
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.GaussIntervals.weight_x_jacobi_rows_0' depends on axioms: [propext]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.GaussIntervals.weight_x_jacobi_rows_1 : weightXJacobiTargetCheck 1
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.GaussIntervals.weight_x_jacobi_rows_1' depends on axioms: [propext]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.GaussIntervals.weight_x_jacobi_rows_2 : weightXJacobiTargetCheck 2
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.GaussIntervals.weight_x_jacobi_rows_2' depends on axioms: [propext]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.GaussIntervals.weight_x_jacobi_rows_3 : weightXJacobiTargetCheck 3
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.GaussIntervals.weight_x_jacobi_rows_3' depends on axioms: [propext]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.GaussIntervals.weight_x_jacobi_rows_4 : weightXJacobiTargetCheck 4
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.GaussIntervals.weight_x_jacobi_rows_4' depends on axioms: [propext]
+
+real	0m0.224s
+user	0m0.149s
+sys	0m0.072s

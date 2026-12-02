@@ -1,0 +1,15 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-two-proper-no-exterior 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-short 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-origin-late-bank-recovery 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-first-gap-clock 8
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-outside-gap-exclusion 8
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-solitary-gap-exclusion 8
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-monic-opening 8
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-second-tap 7
+Verified 8 direct mathematical endpoint manifests and all entries.
+202751 0 initial/third clock placements 60 240 before-third/third-pivot/after-third norms 11951 15142 173790
+202751 1 initial/third clock placements 60 240 before-third/third-pivot/after-third norms 152662 15142 4237
+202751 2 initial/third clock placements 60 240 before-third/third-pivot/after-third norms 152662 15142 4237
+202987 0 initial/third clock placements 60 240 before-third/third-pivot/after-third norms 158057 38845 139472
+202987 1 initial/third clock placements 60 240 before-third/third-pivot/after-third norms 37219 38845 11467
+202987 2 initial/third clock placements 60 240 before-third/third-pivot/after-third norms 37219 38845 11467

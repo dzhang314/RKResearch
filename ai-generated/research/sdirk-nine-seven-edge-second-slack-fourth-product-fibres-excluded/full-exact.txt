@@ -1,0 +1,45 @@
+place 191 138 donor 58 four projected degree/cumulative gcd [(3584, 3584), (3840, 189), (3583, 188), (4094, 185)] complete reduced support degree 185
+  degree 1 unit z/x pivots 0 0 square norm 80
+  degree 1 unit z/x pivots 0 0 seventh norm 172
+  degree 1 no common z after full pivot 0
+  degree 3 unit z/x pivots 0 0 seventh norm 69
+  degree 3 unit z/x pivots 0 0 square norm 109
+  degree 4 unit z/x pivots 0 0 square norm 45
+  degree 14 unit z/x pivots 0 0 square norm 45
+  degree 26 unit z/x pivots 0 0 square norm 118
+  degree 27 unit z/x pivots 0 0 square norm 176
+  degree 46 unit z/x pivots 0 0 square norm 20
+  degree 59 unit z/x pivots 0 0 square norm 96
+  residue degrees accounted: no common head, original seventh necessary minor, physical squared Gram [1, 4, 180]
+place 191 138 donor 135 four projected degree/cumulative gcd [(3584, 3584), (3840, 189), (3584, 187), (4094, 186)] complete reduced support degree 186
+  degree 1 unit z/x pivots 0 0 square norm 80
+  degree 1 no common z after full pivot 0
+  degree 1 unit z/x pivots 0 0 seventh norm 19
+  degree 1 no common z after full pivot 0
+  degree 3 unit z/x pivots 0 0 seventh norm 122
+  degree 3 unit z/x pivots 0 0 square norm 109
+  degree 4 unit z/x pivots 0 0 square norm 45
+  degree 14 unit z/x pivots 0 0 square norm 45
+  degree 26 unit z/x pivots 0 0 square norm 118
+  degree 27 unit z/x pivots 0 0 square norm 176
+  degree 46 unit z/x pivots 0 0 square norm 20
+  degree 59 unit z/x pivots 0 0 square norm 96
+  residue degrees accounted: no common head, original seventh necessary minor, physical squared Gram [2, 4, 180]
+place 233 35 donor 86 four projected degree/cumulative gcd [(3584, 3584), (3840, 189), (3584, 186), (4094, 186)] complete reduced support degree 186
+  degree 1 unit z/x pivots 0 0 seventh norm 48
+  degree 1 no common z after full pivot 0
+  degree 1 no common z after full pivot 0
+  degree 3 unit z/x pivots 0 0 seventh norm 86
+  degree 4 unit z/x pivots 0 0 square norm 191
+  degree 68 unit z/x pivots 0 0 square norm 91
+  degree 108 unit z/x pivots 0 0 square norm 140
+  residue degrees accounted: no common head, original seventh necessary minor, physical squared Gram [2, 4, 180]
+place 233 35 donor 149 four projected degree/cumulative gcd [(3584, 3584), (3840, 191), (3584, 187), (4094, 185)] complete reduced support degree 185
+  degree 1 unit z/x pivots 0 0 seventh norm 185
+  degree 1 no common z after full pivot 0
+  degree 3 unit z/x pivots 0 0 seventh norm 147
+  degree 4 unit z/x pivots 0 0 square norm 191
+  degree 68 unit z/x pivots 0 0 square norm 91
+  degree 108 unit z/x pivots 0 0 square norm 140
+  residue degrees accounted: no common head, original seventh necessary minor, physical squared Gram [1, 4, 180]
+all original simultaneous fibres exhausted; checked canonical quotient coordinates 2c5d86cd26717f33a21cb9864b54e5aa91e64546ed1b9e417d321f52e6bb52bd

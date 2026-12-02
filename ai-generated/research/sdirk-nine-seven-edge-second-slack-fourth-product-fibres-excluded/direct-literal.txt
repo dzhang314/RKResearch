@@ -1,0 +1,4 @@
+literal 191 138 donor 58 weighted gap-free components: no-z (exact eliminator), two arbitrary-split quartic controls, direct strict-prefix R2-Gram: [1, 4, 180] total 185
+literal 191 138 donor 135 weighted gap-free components: no-z (exact eliminator), two arbitrary-split quartic controls, direct strict-prefix R2-Gram: [2, 4, 180] total 186
+literal 233 35 donor 86 weighted gap-free components: no-z (exact eliminator), two arbitrary-split quartic controls, direct strict-prefix R2-Gram: [2, 4, 180] total 186
+literal 233 35 donor 149 weighted gap-free components: no-z (exact eliminator), two arbitrary-split quartic controls, direct strict-prefix R2-Gram: [1, 4, 180] total 185

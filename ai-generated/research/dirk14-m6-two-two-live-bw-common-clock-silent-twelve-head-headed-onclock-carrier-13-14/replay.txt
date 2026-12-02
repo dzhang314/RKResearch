@@ -1,0 +1,9 @@
+dirk14-m6-two-two-live-bw-common-clock-silent-twelve-head-headed-onclock-carrier-placement 6
+dirk14-m6-two-two-live-bw-common-clock-silent-twelve-head-headless-formal-complete 6
+dirk14-m6-two-two-live-bw-common-clock-silent-thirteen-head-complete 6
+dirk14-m6-two-two-live-bw-common-clock-silent-twelve-head-headed-offclock-three-exterior 6
+Verified 4 direct mathematical endpoint manifests and all entries.
+48 exact paid cap matrices with same-clock independent physical shared/carrier reads.
+Inverse-zero guards at Sigma=5/3, 1 and 6/5; actual J³phi(1)=1/12600.
+48 actual same-clock first tap and double-advance arithmetic controls.
+9 literal late suffix/pool layouts and exact affine contradiction controls.

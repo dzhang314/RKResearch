@@ -1,0 +1,7 @@
+# An actual low quadratic profile contradicts the visible cyclic chart
+
+Take an original strict eighteen-stage ordinary order-twelve tableau of exact minimum sextic pure rank in the cyclic visible-stable case. Suppose a genuine pure quadratic vector is outside the literal core, with a quadratic scalar fit on all active first-residual coordinates and an affine degree bound for its ordinary-weighted residual profile. This is impossible over any characteristic-zero field.
+
+A zero scalar fit would make the vector wholly raw, hence in the literal core by the actual visible-stable intersection. A nonzero fit earns an actual nonorigin dormant living coordinate via the shared formal low-profile ingress. At the first such original physical stage, whose clock is genuinely nonzero, subtracting the literal core and multiplying by each of the first three positive clock powers leaves no earlier nonzero physical input. Each polynomial comparison has genuine pure grade at most five and its advance has grade six; the actual dormant coordinate kills the latter. Three consecutive formal primitive moments at that nonzero clock give a contradiction by the proved shifted Cauchy kernel. No numerical ordering of clocks or active clock distinctness is used.
+
+The exact source and fresh importer passed Lean 4.36.0 in 2.030s/1.272s, standard axioms only. Compatibility alias lints are recorded. This is a conditional profile theorem, not yet the production of its affine profile at high head length or an unconditional numerical stage bound.

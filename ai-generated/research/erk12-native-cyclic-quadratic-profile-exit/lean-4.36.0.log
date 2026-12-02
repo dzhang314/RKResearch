@@ -1,0 +1,60 @@
+ERK12WidthEighteenCyclicQuadraticExit
+ERK12WidthEighteenCyclicQuadraticExit.lean:77:35: warning: `Module.End.one_apply` has been deprecated: Use `one_apply_eq_self` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : One F} [self : IsOneApplyEqSelf F]
+    (x : α), 1 x = x
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M] (x : M), 1 x = x
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.one_apply` to `one_apply_eq_self x`).
+ERK12WidthEighteenCyclicQuadraticExit.lean:83:35: warning: `Module.End.one_apply` has been deprecated: Use `one_apply_eq_self` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : One F} [self : IsOneApplyEqSelf F]
+    (x : α), 1 x = x
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M] (x : M), 1 x = x
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.one_apply` to `one_apply_eq_self x`).
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_cyclic_off_core_quadratic_profile_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.030s
+user	0m1.423s
+sys	0m0.597s
+AuditERK12WidthEighteenCyclicQuadraticExit
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_cyclic_off_core_quadratic_profile_false.{u_1}
+  {K : Type u_1} [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (nonaligned : RKResearch.Certified.Graded.Reverse.firstSeed A b ≠ 0)
+  (noEigen :
+    ∀ (a : K),
+      (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.firstSeed A b) ≠
+        a • RKResearch.Certified.Graded.Reverse.firstSeed A b)
+  (escape :
+    ¬Submodule.map (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.back A b 1) ≤
+        RKResearch.Certified.Graded.Reverse.back A b 1)
+  {r : ℕ} {U : Submodule K (Fin 18 → K)} {w : Fin 18 → K} (M : CyclicVisibleRawMask A b r U w) {v : Fin 18 → K}
+  (q : v ∈ RKResearch.Certified.Graded.zeroSpace A 2) (out : v ∉ U) {P H : Polynomial K} (pd : P.natDegree ≤ 2)
+  (hd : H.natDegree ≤ 1)
+  (fit :
+    ∀ (i : Fin 18),
+      RKResearch.Certified.Graded.Reverse.firstSeed A b i ≠ 0 →
+        v i = Polynomial.eval (RKResearch.Certified.Graded.nodes A i) P)
+  (profile :
+    ∀ (i : Fin 18),
+      b i * v i =
+        RKResearch.Certified.Graded.Reverse.firstSeed A b i *
+          Polynomial.eval (RKResearch.Certified.Graded.nodes A i) H) :
+  False
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_cyclic_off_core_quadratic_profile_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.272s
+user	0m0.855s
+sys	0m0.402s

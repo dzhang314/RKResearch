@@ -1,0 +1,8 @@
+module
+
+import ERK12WidthEighteenCyclicQuadraticExit
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check actual_minimum_cyclic_off_core_quadratic_profile_false
+#print axioms actual_minimum_cyclic_off_core_quadratic_profile_false

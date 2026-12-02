@@ -1,0 +1,8 @@
+exact 7D cube: center displacement < 1e-157, contraction <1e-40
+physical all-distinct signed mesh min gap > .058; min mass > 1.27e-7
+p,r,v,u: 0.599493750873665 0.495371722567819 0.913786016114279 1.24550171626740 true t: 1.49109565149536
+actual terminal A,B,C: 0.0716267356421981 0.303878296038212 0.657955709071931
+all original t/r roots and old shape live, terminal rank drops to one not zero
+true original nine-equation Jacobian has invertible chronological derivative: interval preconditioned error < 1e-40
+derivative of physical ξ−pu with respect to actual s is in (16.73, 16.75)
+local live exact off-B(u) manifold; no canonical coincidence or ordinary-order claim

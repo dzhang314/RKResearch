@@ -1,0 +1,7 @@
+module
+public import ERK12AffineEarlierRepresentatives
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check affine_feature_two_earlier_sites
+#print axioms affine_feature_two_earlier_sites

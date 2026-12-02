@@ -1,0 +1,57 @@
+ERK12AffineNormalizedTail
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_invariant_affine_normalized_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m6.386s
+user	0m5.587s
+sys	0m0.718s
+AuditERK12AffineNormalizedTail
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_invariant_affine_normalized_tail.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} (floor : OrdinaryElevenNoWidthSixteen K)
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (no : ¬AlignedOrdinaryTwelveWidthEighteen K) (nonaligned : RKResearch.Certified.Graded.Reverse.firstSeed A b ≠ 0)
+  (stable :
+    Submodule.map (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.nodes A))
+        (RKResearch.Certified.Graded.Reverse.annih (RKResearch.Certified.Graded.treeSpace A 9)) ≤
+      RKResearch.Certified.Graded.Reverse.annih (RKResearch.Certified.Graded.treeSpace A 9))
+  {clockEig : K}
+  (eigen :
+    (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.nodes A))
+        (RKResearch.Certified.Graded.Reverse.firstSeed A b) =
+      clockEig • RKResearch.Certified.Graded.Reverse.firstSeed A b)
+  {w : Fin 18 → K} (hw : w ∈ RKResearch.Certified.Graded.treeSpace A 5) (x : QuarticFeature A)
+  (affine :
+    QuarticLocalNine A x =
+      RKResearch.Certified.Graded.affineColumns
+        ((RKResearch.Certified.Graded.profileRestrict (RKResearch.Certified.Graded.treeSpace A 4) x) w))
+  (three : ThreeFeaturePhases A w x) (px : QuarticLabel A penultimate18 = x)
+  (size :
+    (QuarticLabel A (Fin.last 17) = x → Fintype.card (QuarticSites A x) = 4) ∧
+      (QuarticLabel A (Fin.last 17) ≠ x → Fintype.card (QuarticSites A x) = 3)) :
+  ∃ a d,
+    a < d ∧
+      QuarticLabel A (RKResearch.Certified.Graded.Reverse.pairIn a) = x ∧
+        QuarticLabel A (RKResearch.Certified.Graded.Reverse.pairIn d) = x ∧
+          ∃ θ τ,
+            θ ≠ 0 ∧
+              θ ≠ 1 ∧
+                ∀ v ∈ RKResearch.Certified.Graded.treeSpace A 9,
+                  v penultimate18 =
+                      v (RKResearch.Certified.Graded.Reverse.pairIn a) +
+                        θ *
+                          (v (RKResearch.Certified.Graded.Reverse.pairIn d) -
+                            v (RKResearch.Certified.Graded.Reverse.pairIn a)) ∧
+                    (QuarticLabel A (Fin.last 17) = x →
+                      v (Fin.last 17) =
+                        v (RKResearch.Certified.Graded.Reverse.pairIn a) +
+                          τ *
+                            (v (RKResearch.Certified.Graded.Reverse.pairIn d) -
+                              v (RKResearch.Certified.Graded.Reverse.pairIn a)))
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_invariant_affine_normalized_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.097s
+user	0m0.806s
+sys	0m0.287s

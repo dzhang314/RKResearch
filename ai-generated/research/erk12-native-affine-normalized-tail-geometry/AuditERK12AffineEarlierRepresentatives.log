@@ -1,0 +1,20 @@
+RKResearch.Certified.Graded.ERK12.WidthEighteen.affine_feature_two_earlier_sites.{u_1} {K : Type u_1} [Field K]
+  {A : Matrix (Fin 18) (Fin 18) K} {x : QuarticFeature A} (pIn : QuarticLabel A penultimate18 = x)
+  (size :
+    (QuarticLabel A (Fin.last 17) = x → Fintype.card (QuarticSites A x) = 4) ∧
+      (QuarticLabel A (Fin.last 17) ≠ x → Fintype.card (QuarticSites A x) = 3)) :
+  ∃ a d,
+    a < d ∧
+      QuarticLabel A (RKResearch.Certified.Graded.Reverse.pairIn a) = x ∧
+        QuarticLabel A (RKResearch.Certified.Graded.Reverse.pairIn d) = x ∧
+          ∀ (i : Fin 18),
+            QuarticLabel A i = x →
+              i = RKResearch.Certified.Graded.Reverse.pairIn a ∨
+                i = RKResearch.Certified.Graded.Reverse.pairIn d ∨ i = penultimate18 ∨ i = Fin.last 17
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.affine_feature_two_earlier_sites' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.034s
+user	0m0.717s
+sys	0m0.312s

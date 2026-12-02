@@ -1,0 +1,7 @@
+module
+public import ERK12AffineNormalizedTail
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check actual_invariant_affine_normalized_tail
+#print axioms actual_invariant_affine_normalized_tail

@@ -1,0 +1,9 @@
+dirk14-m6-original-low-core-exits 8
+dirk14-m6-one-two-zero-bw-h2-canceled-origin-dispatch-ledger 6
+dirk14-m6-one-two-zero-bw-h2-gap-six-seven-forward-exit 6
+dirk14-m6-one-two-zero-bw-h2-gap-five-finite 6
+Verified 4 direct mathematical endpoint manifests and all entries.
+1237 six fixed rho: degree-seven ideal ranks with quintic drop / sixth sample 60 60
+1361 six fixed rho: degree-seven ideal ranks with quintic drop / sixth sample 60 60
+202751 six fixed rho: degree-seven ideal ranks with quintic drop / sixth sample 60 60
+202987 six fixed rho: degree-seven ideal ranks with quintic drop / sixth sample 60 60

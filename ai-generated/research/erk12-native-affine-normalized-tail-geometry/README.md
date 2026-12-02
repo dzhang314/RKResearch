@@ -1,0 +1,7 @@
+# Ordered earlier affine sites and normalized true numerical readbacks
+
+The first theorem is finite physical arithmetic over any field. A three-site feature containing the literal penultimate but not the terminal, or a four-site feature containing both, contains precisely two literal earlier positions. The theorem returns them in chronological order and covers the feature by those two and the actual final slots.
+
+The second theorem applies to a characteristic-zero field, strict width eighteen, ordinary order twelve, pure sextic minimum, no same-width aligned tableau, and a nonzero first residual that is a clock eigenrow with invariant grade-nine annihilator. Starting from true affine feature data, it normalizes the two earlier anchor parameters to zero and one. Every grade-nine numerical column then has the exact corresponding affine formula at the physical penultimate, with parameter neither zero nor one. If the terminal belongs to the same feature, it too has the exact affine formula. Its parameter is allowed to repeat any other phase. The nontrivial penultimate guard at four sites comes from the actual first residual’s local quadratic moment and live physical terminal coefficient, not from four distinct phase values or a choice of numerical order on the field.
+
+This packet does not yet carry out the ordinary-order-eleven residual, its affine edit, or a numerical floor. All four ordered sources and fresh audits passed under existing bounded serial settings, Lean 4.36.0, and use standard axioms only. Replay with the exact public direct imports.

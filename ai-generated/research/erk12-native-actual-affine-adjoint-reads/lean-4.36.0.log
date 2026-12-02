@@ -1,0 +1,45 @@
+ERK12WidthEighteenAffineAdjointReads
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_affine_adjoint_reads' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.061s
+user	0m1.564s
+sys	0m0.495s
+AuditERK12WidthEighteenAffineAdjointReads
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_affine_adjoint_reads.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} (floor : OrdinaryElevenNoWidthSixteen K)
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (no : ¬AlignedOrdinaryTwelveWidthEighteen K) {a d : Fin 16} (ad : a ≠ d) (θ : K) (choice : Fin 16 ⊕ K)
+  (sameClock :
+    RKResearch.Certified.Graded.nodes A (RKResearch.Certified.Graded.Reverse.pairIn a) =
+      RKResearch.Certified.Graded.nodes A (RKResearch.Certified.Graded.Reverse.pairIn d))
+  (graph :
+    ∀ v ∈ RKResearch.Certified.Graded.treeSpace A 9,
+      RKResearch.Certified.Graded.Reverse.linearTailCopy (RKResearch.Certified.Graded.Reverse.affineReadbackRow a d θ)
+          (RKResearch.Certified.Graded.Reverse.affineTailTerminalReadback a d choice)
+          ((RKResearch.Certified.Graded.prefixRestrict ⋯) v) =
+        v)
+  {μ : K} (μnz : μ ≠ 0) :
+  have P := RKResearch.Certified.Graded.Reverse.affineReadbackRow a d θ;
+  have T := RKResearch.Certified.Graded.Reverse.affineTailTerminalReadback a d choice;
+  have B := RKResearch.Certified.Graded.prefixMatrix A ⋯;
+  have w := RKResearch.Certified.Graded.Reverse.linearTailFold P T b;
+  have η := RKResearch.Certified.Graded.Reverse.linearTailPenultAdvance A P;
+  have B' := RKResearch.Certified.Graded.affineConjugate B a d μ;
+  have w' := RKResearch.Certified.Graded.affineConjugateWeights a d μ w;
+  have η' := RKResearch.Certified.Graded.affineConjugateWeights a d μ η;
+  RKResearch.Certified.Graded.Reverse.firstSeed B' w' = -linearTailDiscrepancyCoefficient A b • η' ∧
+    ∀ k ≤ 2,
+      ∀ v ∈ RKResearch.Certified.Graded.treeSpace A 8,
+        (RKResearch.Certified.Graded.row (RKResearch.Certified.Graded.reflectedStageRow B' w' k))
+            ((RKResearch.Certified.Graded.affineCoordinateMix a d μ)
+              ((RKResearch.Certified.Graded.prefixRestrict ⋯) v)) =
+          0
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_affine_adjoint_reads' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.226s
+user	0m0.905s
+sys	0m0.306s

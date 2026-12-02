@@ -1,0 +1,4 @@
+main-commit	path	source-sha256
+54ce9914	ai-generated/research/erk-native-affine-graph-clock-intertwining/ERKAffineGraphClock.lean	52c1ad813bcd7cae115d66d10c5c3e8058a1fd89129c1bd380aed7dca4f5072e
+58889ae1	ai-generated/research/erk-native-two-linear-tail-advance/ERKLinearTailAdvance.lean	114b7282b88f16f87ebe8c9b2f23d7eea36f798bfecb1d767625e482873a34f2
+aea14547	ai-generated/research/erk12-native-actual-linear-tail-paid/ERK12WidthEighteenLinearTailPaid.lean	a95573d5e4b7b2c691d203300f66129b9a24cbdad009f06c0702be0f634bb095

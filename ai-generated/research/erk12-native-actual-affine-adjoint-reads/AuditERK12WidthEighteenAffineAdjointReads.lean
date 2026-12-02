@@ -1,0 +1,7 @@
+module
+public import ERK12WidthEighteenAffineAdjointReads
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check actual_width_eighteen_affine_adjoint_reads
+#print axioms actual_width_eighteen_affine_adjoint_reads

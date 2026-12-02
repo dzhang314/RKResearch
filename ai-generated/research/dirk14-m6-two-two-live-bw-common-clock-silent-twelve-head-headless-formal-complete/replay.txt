@@ -1,0 +1,15 @@
+dirk14-m6-two-two-live-bw-gram-formal-clean-profile 6
+dirk14-m6-two-two-live-bw-no-extra-common-roots 6
+dirk14-m6-two-two-live-bw-invariant-common-reverse-clock-d-support 6
+dirk14-m6-two-two-live-bw-common-clock-silent-four-first-five 6
+dirk14-m6-two-two-live-bw-common-clock-silent-four-literal-tail 6
+dirk14-m6-two-two-live-bw-common-clock-silent-three-exterior-complete 6
+dirk14-m6-two-two-live-bw-common-clock-silent-thirteen-head-complete 6
+dirk14-m6-two-two-live-bw-common-clock-silent-late-forward-eigenline 6
+dirk14-m6-two-two-live-bw-common-clock-silent-eigenline-quotient-exclusion 8
+Verified 9 direct mathematical endpoint manifests and all entries.
+12 characteristic-zero cubic determinant controls with genuine primitive columns.
+Exact headless third: sum 6/5, product 3/10, epsilon 1/5, both slope-drop constants nonzero.
+12 exact cap pivots with actually headless shared third; two exterior tap cuts independently checked.
+96 signed literal zero-head tap controls; no simultaneous ordinary-primitive zero.
+27 six-site signed cardinal controls in the exact headless shared-third field.

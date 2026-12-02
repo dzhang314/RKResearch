@@ -1,0 +1,41 @@
+ERK12WidthEighteenAffineSignedExit
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_affine_signed_exit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.472s
+user	0m1.887s
+sys	0m0.584s
+AuditERK12WidthEighteenAffineSignedExit
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_affine_signed_exit.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} (floor : OrdinaryElevenNoWidthSixteen K)
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (no : ¬AlignedOrdinaryTwelveWidthEighteen K) {a d : Fin 16} (ad : a < d) (θ : K) (choice : Fin 16 ⊕ K)
+  (anchors :
+    ∀ (t : RKResearch.FiniteRootedTree),
+      ↑t.order ≤ 5 →
+        RKResearch.Φ t A (RKResearch.Certified.Graded.Reverse.pairIn a) =
+          RKResearch.Φ t A (RKResearch.Certified.Graded.Reverse.pairIn d))
+  (graph :
+    ∀ v ∈ RKResearch.Certified.Graded.treeSpace A 9,
+      RKResearch.Certified.Graded.Reverse.linearTailCopy (RKResearch.Certified.Graded.Reverse.affineReadbackRow a d θ)
+          (RKResearch.Certified.Graded.Reverse.affineTailTerminalReadback a d choice)
+          ((RKResearch.Certified.Graded.prefixRestrict ⋯) v) =
+        v)
+  (mass1 :
+    RKResearch.Certified.Graded.Reverse.linearTailFold (RKResearch.Certified.Graded.Reverse.affineReadbackRow a d θ)
+        (RKResearch.Certified.Graded.Reverse.affineTailTerminalReadback a d choice) b d ≠
+      0)
+  (mass2 :
+    RKResearch.Certified.Graded.Reverse.linearTailFold (RKResearch.Certified.Graded.Reverse.affineReadbackRow a d θ)
+          (RKResearch.Certified.Graded.Reverse.affineTailTerminalReadback a d choice) b d +
+        RKResearch.Certified.Graded.Reverse.affineTailQuadraticCoefficient θ choice b ≠
+      0) :
+  False
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_affine_signed_exit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.046s
+user	0m0.748s
+sys	0m0.294s

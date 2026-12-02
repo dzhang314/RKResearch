@@ -1,0 +1,33 @@
+ERK12WidthEighteenAlignedStableSevenRetraction
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.paid_retraction_membership_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_aligned_stable_seven_saturated_retraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.395s
+user	0m1.795s
+sys	0m0.599s
+AuditERK12WidthEighteenAlignedStableSevenRetraction
+RKResearch.Certified.Graded.ERK12.WidthEighteen.paid_retraction_membership_iff.{u_1} {K : Type u_1} [Field K]
+  {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} {Q : SharpPaidRetraction A b} {E : Submodule K (Fin 18 → K)}
+  (pure : ∀ (v : Fin 18 → K), Q.project v = 0 → v ∈ E) (v : Fin 18 → K) : Q.project v ∈ E ↔ v ∈ E
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.paid_retraction_membership_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_aligned_stable_seven_saturated_retraction.{u_1}
+  {K : Type u_1} [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  {t : Fin 18} (last : RKResearch.Certified.Graded.Reverse.LastActive b t)
+  (first : RKResearch.Certified.Graded.Reverse.firstSeed A b = 0)
+  (same :
+    RKResearch.Certified.Graded.zeroSpace A 5 ⊓ ghostSpace b = RKResearch.Certified.Graded.zeroSpace A 6 ⊓ ghostSpace b)
+  (seven : (physicalZeroSites b).card = 7) : ∃ Q, StableSevenRetractionKernel Q ∧ ∃ cut, SaturatedRawTail Q cut
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_aligned_stable_seven_saturated_retraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.541s
+user	0m0.998s
+sys	0m0.528s

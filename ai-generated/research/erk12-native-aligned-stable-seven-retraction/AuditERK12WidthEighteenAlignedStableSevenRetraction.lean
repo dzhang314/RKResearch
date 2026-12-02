@@ -1,0 +1,10 @@
+module
+
+import ERK12WidthEighteenAlignedStableSevenRetraction
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check paid_retraction_membership_iff
+#print axioms paid_retraction_membership_iff
+#check actual_minimum_aligned_stable_seven_saturated_retraction
+#print axioms actual_minimum_aligned_stable_seven_saturated_retraction

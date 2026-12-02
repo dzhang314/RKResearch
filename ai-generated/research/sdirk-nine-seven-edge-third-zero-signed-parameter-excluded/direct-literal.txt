@@ -1,0 +1,2 @@
+all projective tau sections directly contracted, including tau infinity. Literal physical two-pair readings at every other component 233 [(1, 2, 'tail-gram'), (2, 2, 'tail-gram'), (13, 26, 'fixed-quartic'), (24, 48, 'fixed-quartic'), (50, 50, 'fixed-quartic')]
+all projective tau sections directly contracted, including tau infinity. Literal physical two-pair readings at every other component 1009 [(2, 4, 'fixed-quartic'), (3, 3, 'tail-gram'), (4, 8, 'fixed-quartic'), (7, 7, 'fixed-quartic'), (13, 26, 'fixed-quartic'), (61, 122, 'fixed-quartic')]

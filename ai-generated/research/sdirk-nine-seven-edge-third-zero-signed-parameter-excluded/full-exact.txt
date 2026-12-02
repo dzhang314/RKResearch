@@ -1,0 +1,3 @@
+all homogeneous eta fibres 233 rank-four projective-line no Segre, rank-five eta-infinity Gram, rank-five finite eta true quartic [45, 3, 87]
+all homogeneous eta fibres 1009 rank-four projective-line no Segre, rank-five eta-infinity Gram, rank-five finite eta true quartic [45, 3, 87]
+complete homogeneous fibre veto digest aa40498ff35c8f19066a27090ab1aa5ebbb0b7bd42bf1b67dd22cfe89a94b26e

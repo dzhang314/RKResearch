@@ -1,0 +1,5 @@
+old true divisions z-c on u,v,t and sc on c only; all six signed rows retained. Original finite eta degree 5 ray with z degree 7/8 and degree-(15,10) Segre wedges
+original matrix/wedges digest 7abb548bf1f55ea8fb78afaa16b24e9e216e835a0c80c285934d828c15ffb4cb
+three degree-preserving eta projections 233 [300, 300, 300] same z support: 90 simple + 45 quadruple; no multiplicity discarded
+three degree-preserving eta projections 1009 [300, 300, 300] same z support: 90 simple + 45 quadruple; no multiplicity discarded
+exact original tensor/projection data 78d1e4a8b2252146b8307e8f9da6ca5aeb047d38744dc6d2eb023f7d3bbe4105

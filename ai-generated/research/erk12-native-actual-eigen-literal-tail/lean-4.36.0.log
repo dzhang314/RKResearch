@@ -1,0 +1,26 @@
+ERK12WidthEighteenEigenLiteralTail
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_eigen_literal_tail_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m3.155s
+user	0m2.486s
+sys	0m0.662s
+AuditERK12WidthEighteenEigenLiteralTail
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_eigen_literal_tail_data.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} (floor : OrdinaryElevenNoWidthSixteen K)
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (no : ¬AlignedOrdinaryTwelveWidthEighteen K) {x : Fin 17} (frame : EigenLiteralFrame A b x)
+  (escape :
+    ¬Submodule.map (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.nodes A))
+          (RKResearch.Certified.Graded.Reverse.annih (RKResearch.Certified.Graded.treeSpace A 9)) ≤
+        RKResearch.Certified.Graded.Reverse.annih (RKResearch.Certified.Graded.treeSpace A 9)) :
+  EigenLiteralTailData (RKResearch.Certified.Graded.prefixMatrix A ⋯)
+    (RKResearch.Certified.Graded.Reverse.literalTerminalFold x b)
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_eigen_literal_tail_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.067s
+user	0m0.736s
+sys	0m0.327s

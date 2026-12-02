@@ -1,0 +1,14 @@
+ERK12WidthEighteenNonalignedEigenPair
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_nonaligned_tree_ten_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_nonaligned_one_clock_no_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_nonaligned_one_clock_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m9.393s
+user	0m8.825s
+sys	0m0.566s

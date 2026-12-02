@@ -1,0 +1,2 @@
+original matrix det unit; companion cubic exact coefficients SHA 1b7117501c319112a48a9ff40c43ee98cee9995e8ab03c679d6e2e9d1a4b0f9f
+three paid nodal orthogonalities, five fixed prefix units and entire quadratic-donor norm unit 850efeb83b440a70eb8bbd49ffdd2e66d78c5d230a77fb0a9f7f54815ea6cede

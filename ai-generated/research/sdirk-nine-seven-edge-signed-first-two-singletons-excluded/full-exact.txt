@@ -1,0 +1,2 @@
+two shifted cubic profiles and C applied to the seed M b vanish; C=[M,[M,H]] vanishes algebraically on polynomials
+support: reverse singleton 1 forces both next shifts 2u; singleton 2 forces both next shifts 3x/2

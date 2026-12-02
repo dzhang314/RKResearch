@@ -1,0 +1,1 @@
+independent literal signed matrices 560 including zero second starting entries 280

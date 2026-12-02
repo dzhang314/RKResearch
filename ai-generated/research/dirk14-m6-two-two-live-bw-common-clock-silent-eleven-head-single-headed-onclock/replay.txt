@@ -1,0 +1,10 @@
+dirk14-m6-two-two-live-bw-gram-formal-clean-profile 6
+dirk14-m6-two-two-live-bw-no-extra-common-roots 6
+dirk14-m6-two-two-live-bw-common-clock-silent-twelve-head-headless-formal-complete 6
+dirk14-m6-two-two-live-bw-common-clock-silent-twelve-head-headed-onclock-carrier-placement 6
+dirk14-m6-two-two-live-bw-common-clock-silent-twelve-head-headed-onclock-carrier-13-14 6
+dirk14-m6-two-two-live-bw-common-clock-silent-twelve-head-complete 6
+Verified 6 direct mathematical endpoint manifests and all entries.
+14759: six fixed proper roots and three ordinary cubic roots; 90 ordered determinants nonzero, norm 5641.
+26903: six fixed proper roots and three ordinary cubic roots; 90 ordered determinants nonzero, norm 14743.
+32 actual independent zero-head tap controls on signed physical rows.

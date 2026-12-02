@@ -1,0 +1,23 @@
+ERK12WidthEighteenNonalignedClockFibers
+ERK12WidthEighteenNonalignedClockFibers.lean:42:8: warning: automatically included section variable(s) unused in theorem `_private.ERK12WidthEighteenNonalignedClockFibers.0.RKResearch.Certified.Graded.ERK12.WidthEighteen.one_mem_tree`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_pure_six_clock_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_tree_six_fibre_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_nonaligned_grade_nine_fibre_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_nonaligned_grade_ten_fibre_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.087s
+user	0m1.416s
+sys	0m0.561s

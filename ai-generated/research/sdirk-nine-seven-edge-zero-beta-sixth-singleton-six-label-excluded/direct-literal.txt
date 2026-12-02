@@ -1,0 +1,2 @@
+literal place 383 311 fixed trio [334, 188, 262] moment det 113 companion [60, 42, 26, 1] seven occupied guards [340, 56, 348, 340, 311, 175, 167]
+literal place 1151 37 fixed trio [222, 294, 259] moment det 1076 companion [1108, 1078, 138, 1] seven occupied guards [988, 180, 526, 730, 568, 846, 408]

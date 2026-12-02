@@ -1,0 +1,3 @@
+Exact generic quotient identity for monic degree ten and arbitrary polynomial of degree at most four.
+Exact first-term leading coefficient -c times the positive Jacobi norm; all higher coefficients zero.
+Conditional quartic paired numerator only, no scalar or stage existence.

@@ -1,0 +1,6 @@
+six disjoint exact Legendre brackets, all endpoint signs opposite
+target in hull: 34 positive, 26 negative; certified absolute lower bound > 1/5000000
+  smallest enclosure bound at zero-based (0, (0, 1, 2, 3)): 134291515301653698922603198848448941573685975036026925447921279377/625000000000000000000000000000000000000000000000000000000000000000000000
+target outside hull: 18 positive, 12 negative; certified absolute lower bound > 1/100000
+  smallest enclosure bound at zero-based (0, (1, 2, 3, 4)): 36272404802668586476145684838177300464820467682944384628376891596123/2500000000000000000000000000000000000000000000000000000000000000000000000
+all 90 intervals equal existing primitive60 intervals divided by 60

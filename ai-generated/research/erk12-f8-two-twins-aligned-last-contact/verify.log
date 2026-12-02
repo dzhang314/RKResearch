@@ -1,0 +1,7 @@
+exact ten-node signed exterior quadrature, two real scales of different sign
+actual 8x8 high rank; 10 rational Gram trace and 8 lambda Q basis comparisons
+true rank-one early primitive identity and independent full-forward-rank nonzero contact
+canonical contact: quartic degrees in L; b degrees 3,3,6
+all cleared denominators supported at b=0,1; third content positive or a=0,a=b
+exact Sylvester degrees 24,36; 25+37 independent specialized determinants, fixed degrees
+original resultants coprime over Q[b]; exact Bezout identity

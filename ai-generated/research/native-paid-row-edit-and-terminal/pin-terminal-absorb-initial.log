@@ -1,0 +1,29 @@
+ERKFiniteRowEditNext
+'RKResearch.Certified.Graded.finite_rank_one_edit_next_profiles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.finite_rank_one_edit_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m2.242s
+user	0m1.069s
+sys	0m0.683s
+ERKLastUnitSeedAbsorption
+'RKResearch.Certified.Graded.Reverse.strict_literal_last_seed_absorption' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.512s
+user	0m1.174s
+sys	0m0.332s
+AuditERKLastUnitSeedAbsorption
+'RKResearch.Certified.Graded.finite_rank_one_edit_next_profiles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.finite_rank_one_edit_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.Reverse.strict_literal_last_seed_absorption' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m0.939s
+user	0m0.669s
+sys	0m0.260s

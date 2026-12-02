@@ -1,0 +1,10 @@
+dirk14-m6-two-two-live-bw-common-clock-silent-twelve-head-headed-offclock-three-exterior 6
+dirk14-m6-two-two-live-bw-common-clock-silent-thirteen-head-complete 6
+dirk14-m6-two-two-live-bw-common-clock-silent-late-forward-eigenline 6
+dirk14-m6-two-two-live-bw-common-clock-silent-eigenline-quotient-exclusion 8
+Verified 4 direct mathematical endpoint manifests and all entries.
+Cleared ordinary primitive identities and exact divisor cancellations; padded bidegrees (4,4), (5,4), (12,14).
+Universal exact padded resultants: 37 values at max degree 36, 105 values at max degree 104.
+Octic Sturm variations 4 at both infinities; no real roots.
+Exact exceptional fibers: Sigma=1, Sigma=3/4 quadratics strictly positive; x=0 gives J²p(−2)=6044/585.
+192 exact same-clock resonant tap controls, including 64 with Q_v=0 and no division there.

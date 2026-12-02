@@ -1,0 +1,16 @@
+{"order":2,"modulus":193,"stages":1,"depth":0,"paid":2,"nextChain":97}
+{"order":3,"modulus":193,"stages":9,"depth":1,"paid":4,"nextChain":6}
+{"order":4,"modulus":193,"stages":3,"depth":1,"paid":8,"nextChain":72}
+{"order":5,"modulus":193,"stages":30,"depth":2,"paid":17,"nextChain":120}
+{"order":6,"modulus":193,"stages":6,"depth":2,"paid":37,"nextChain":133}
+{"order":7,"modulus":193,"stages":70,"depth":3,"paid":85,"nextChain":22}
+{"order":8,"modulus":193,"stages":10,"depth":3,"paid":200,"nextChain":149}
+{"order":9,"modulus":193,"stages":135,"depth":4,"paid":486,"nextChain":40}
+{"order":2,"modulus":121,"stages":1,"depth":0,"paid":2,"nextChain":61}
+{"order":3,"modulus":121,"stages":9,"depth":1,"paid":4,"nextChain":6}
+{"order":4,"modulus":121,"stages":3,"depth":1,"paid":8,"nextChain":45}
+{"order":5,"modulus":121,"stages":30,"depth":2,"paid":17,"nextChain":120}
+{"order":6,"modulus":121,"stages":6,"depth":2,"paid":37,"nextChain":23}
+{"order":7,"modulus":121,"stages":70,"depth":3,"paid":85,"nextChain":79}
+{"order":8,"modulus":121,"stages":10,"depth":3,"paid":200,"nextChain":116}
+{"order":9,"modulus":121,"stages":135,"depth":4,"paid":486,"nextChain":1}

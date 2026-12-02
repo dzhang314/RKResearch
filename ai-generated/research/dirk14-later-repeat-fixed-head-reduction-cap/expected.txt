@@ -1,0 +1,2 @@
+Second-high orientation -1: degrees 5 and 6; exact normalized determinant in (6455,6456).
+Second-high orientation +1: degrees 5 and 6; exact normalized determinant in (3666484,3666485).

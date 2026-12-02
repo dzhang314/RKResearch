@@ -1,0 +1,3 @@
+The original a=2,s=1/3 old bank and live selected real root satisfy all canonical 72 reads, 200 profiles, rank and copy guards.
+The exact anchor has a null first-forward divisor and all four other unused new clocks have live second-forward restore divisors.
+This does not construct the remaining actual forward restores.

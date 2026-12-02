@@ -1,0 +1,81 @@
+ERK12WidthEighteenAffineUnrepairedPairing
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_clock_eigen_grade_eight_in_six' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_same_clock_pure_quintic_separates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_affine_kernel_pure_product_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.843s
+user	0m1.380s
+sys	0m0.424s
+AuditERK12WidthEighteenAffineUnrepairedPairing
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_clock_eigen_grade_eight_in_six.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (nonaligned : RKResearch.Certified.Graded.Reverse.firstSeed A b ≠ 0) {v : Fin 18 → K}
+  (v8 : v ∈ RKResearch.Certified.Graded.treeSpace A 8) {x : K}
+  (eigen : (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.nodes A)) v = x • v) :
+  v ∈ RKResearch.Certified.Graded.treeSpace A 6
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_same_clock_pure_quintic_separates.{u_1}
+  {K : Type u_1} [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (floor : OrdinaryElevenNoWidthSixteen K) (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0)
+  (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6) (no : ¬AlignedOrdinaryTwelveWidthEighteen K)
+  {i j : Fin 16} (ij : i ≠ j)
+  (same :
+    RKResearch.Certified.Graded.nodes A (RKResearch.Certified.Graded.Reverse.pairIn i) =
+      RKResearch.Certified.Graded.nodes A (RKResearch.Certified.Graded.Reverse.pairIn j)) :
+  ∃ f ∈ RKResearch.Certified.Graded.zeroSpace A 5,
+    f (RKResearch.Certified.Graded.Reverse.pairIn i) ≠ f (RKResearch.Certified.Graded.Reverse.pairIn j)
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_affine_kernel_pure_product_zero.{u_1}
+  {K : Type u_1} [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (nonaligned : RKResearch.Certified.Graded.Reverse.firstSeed A b ≠ 0) (a d : Fin 16) (θ : K) (choice : Fin 16 ⊕ K)
+  (sameClock :
+    RKResearch.Certified.Graded.nodes A (RKResearch.Certified.Graded.Reverse.pairIn a) =
+      RKResearch.Certified.Graded.nodes A (RKResearch.Certified.Graded.Reverse.pairIn d))
+  (graph :
+    ∀ v ∈ RKResearch.Certified.Graded.treeSpace A 9,
+      RKResearch.Certified.Graded.Reverse.linearTailCopy (RKResearch.Certified.Graded.Reverse.affineReadbackRow a d θ)
+          (RKResearch.Certified.Graded.Reverse.affineTailTerminalReadback a d choice)
+          ((RKResearch.Certified.Graded.prefixRestrict ⋯) v) =
+        v)
+  (kernel :
+    AffineUnrepairedKernel A (RKResearch.Certified.Graded.Reverse.affineReadbackRow a d θ)
+      (RKResearch.Certified.Graded.Reverse.affineTailTerminalReadback a d choice))
+  (u : Fin 16 → K)
+  (paid :
+    (RKResearch.Certified.Graded.row
+          (RKResearch.Certified.Graded.Reverse.linearTailPenultAdvance A
+            (RKResearch.Certified.Graded.Reverse.affineReadbackRow a d θ)))
+        u =
+      0)
+  (x : K)
+  (eig :
+    (RKResearch.Certified.Graded.diag fun i =>
+          RKResearch.Certified.Graded.nodes A (RKResearch.Certified.Graded.Reverse.pairIn i))
+        u =
+      x • u)
+  (f : Fin 18 → K) (hf : f ∈ RKResearch.Certified.Graded.zeroSpace A 5) :
+  have P := RKResearch.Certified.Graded.Reverse.affineReadbackRow a d θ;
+  have T := RKResearch.Certified.Graded.Reverse.affineTailTerminalReadback a d choice;
+  (RKResearch.Certified.Graded.row b)
+      (RKResearch.Certified.Graded.Reverse.linearTailCopy P T u *
+        RKResearch.Certified.Graded.Reverse.linearTailCopy P T ((RKResearch.Certified.Graded.prefixRestrict ⋯) f)) =
+    0
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_clock_eigen_grade_eight_in_six' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_same_clock_pure_quintic_separates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_affine_kernel_pure_product_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.165s
+user	0m0.721s
+sys	0m0.409s

@@ -1,0 +1,9 @@
+module
+public import ERK12WidthEighteenAffineUnrepairedPairing
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+#check actual_minimum_clock_eigen_grade_eight_in_six
+#check actual_width_eighteen_same_clock_pure_quintic_separates
+#check actual_width_eighteen_affine_kernel_pure_product_zero
+#print axioms actual_minimum_clock_eigen_grade_eight_in_six
+#print axioms actual_width_eighteen_same_clock_pure_quintic_separates
+#print axioms actual_width_eighteen_affine_kernel_pure_product_zero

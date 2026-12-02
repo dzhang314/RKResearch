@@ -1,0 +1,2 @@
+The seven literal cardinal contacts force the exact Taylor moment ratio; all four high tests give the monic Jacobi pencil.
+The exact real moment determinant is strictly negative on the whole pencil; no scalar attachment on the stated eighth branch.

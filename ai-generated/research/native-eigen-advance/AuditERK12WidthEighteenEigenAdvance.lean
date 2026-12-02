@@ -1,0 +1,8 @@
+module
+
+import ERK12WidthEighteenEigenAdvance
+
+#print axioms RKResearch.Certified.Graded.clock_local_nonunary_top_zero
+#print axioms RKResearch.Certified.Graded.clock_local_top_advance_ne_zero
+#print axioms RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_nonaligned_one_clock_advance
+#print axioms RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_nonaligned_one_clock_invariant_advance_eigen

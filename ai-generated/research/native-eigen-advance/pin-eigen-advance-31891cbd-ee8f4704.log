@@ -1,0 +1,31 @@
+ERKClockLocalAdvance
+'RKResearch.Certified.Graded.clock_local_nonunary_top_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.clock_local_top_advance_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m1.870s
+user	0m1.358s
+sys	0m0.505s
+ERK12WidthEighteenEigenAdvance
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_nonaligned_one_clock_advance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_nonaligned_one_clock_invariant_advance_eigen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.867s
+user	0m1.222s
+sys	0m0.404s
+AuditERK12WidthEighteenEigenAdvance
+'RKResearch.Certified.Graded.clock_local_nonunary_top_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.clock_local_top_advance_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_nonaligned_one_clock_advance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_nonaligned_one_clock_invariant_advance_eigen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m0.910s
+user	0m0.614s
+sys	0m0.293s

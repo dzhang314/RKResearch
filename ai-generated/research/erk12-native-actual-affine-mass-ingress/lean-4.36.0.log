@@ -1,0 +1,36 @@
+ERK12WidthEighteenAffineMassIngress
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_affine_mass_ingress' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.902s
+user	0m1.488s
+sys	0m0.801s
+AuditERK12WidthEighteenAffineMassIngress
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_affine_mass_ingress.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} (floor : OrdinaryElevenNoWidthSixteen K)
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (no : ¬AlignedOrdinaryTwelveWidthEighteen K) {a d : Fin 16} (ad : a ≠ d) (θ : K) (θ0 : θ ≠ 0) (θ1 : θ ≠ 1)
+  (choice : Fin 16 ⊕ K)
+  (sameClock :
+    RKResearch.Certified.Graded.nodes A (RKResearch.Certified.Graded.Reverse.pairIn a) =
+      RKResearch.Certified.Graded.nodes A (RKResearch.Certified.Graded.Reverse.pairIn d))
+  {eig : K}
+  (eigen :
+    (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.nodes A))
+        (RKResearch.Certified.Graded.Reverse.firstSeed A b) =
+      eig • RKResearch.Certified.Graded.Reverse.firstSeed A b)
+  (graph :
+    ∀ v ∈ RKResearch.Certified.Graded.treeSpace A 9,
+      RKResearch.Certified.Graded.Reverse.linearTailCopy (RKResearch.Certified.Graded.Reverse.affineReadbackRow a d θ)
+          (RKResearch.Certified.Graded.Reverse.affineTailTerminalReadback a d choice)
+          ((RKResearch.Certified.Graded.prefixRestrict ⋯) v) =
+        v) :
+  AffineMassIngress A b θ choice
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_affine_mass_ingress' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.258s
+user	0m0.836s
+sys	0m0.403s

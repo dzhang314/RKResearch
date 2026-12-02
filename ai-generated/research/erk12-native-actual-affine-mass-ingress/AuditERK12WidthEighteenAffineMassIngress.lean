@@ -1,0 +1,5 @@
+module
+public import ERK12WidthEighteenAffineMassIngress
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+#check actual_width_eighteen_affine_mass_ingress
+#print axioms actual_width_eighteen_affine_mass_ingress

@@ -1,0 +1,5 @@
+# A nonzero affine quadratic correction, an off-unit clock, and a paid terminal alias
+
+In the checked minimum-sextic, nonaligned width-eighteen ordinary ERK12 case, assume a true affine grade-nine graph with anchors at one abscissa, a first reflected clock eigenrow, and nontrivial penultimate affine phase. The original signed quadratic correction is the nonzero folded output discrepancy coefficient times the phase times the phase minus one. In particular the two measured moments cannot both be zero.
+
+If the actual final readback is an exact copy, its terminal representative is genuinely an original duplicate through grade ten. The affine clock is off unit for either choice of terminal graph: for the separated literal representative, a putative unit-affine clock and its paid adjoint would force equal actual incoming rows, giving a forbidden width-seventeen original order-twelve merge. These are separate physical and scalar conclusions. Both bounded Lean 4.36.0 checks passed, standard axioms only.

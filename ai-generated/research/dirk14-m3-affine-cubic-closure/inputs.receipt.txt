@@ -1,0 +1,6 @@
+ai-generated/research/dirk13-real-forward-grade-six-four-impossible/README.md OK
+ai-generated/research/dirk14-width-nineteen-full-eleven-forces-marked-c2/README.md OK
+ai-generated/research/dirk14-width-nineteen-nonfull-closure/README.md OK
+../dirk14-width-nineteen-full-eleven-dispatch/SHA256SUMS OK
+../dirk14-m3-corefree-exclusion/SHA256SUMS OK
+../dirk14-m3-reverse-core-repair/SHA256SUMS OK

@@ -1,0 +1,1 @@
+causal scalar moments, exactly affine cubic residue and degree windows OK

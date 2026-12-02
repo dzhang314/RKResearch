@@ -1,0 +1,4 @@
+prime 131 120 cardinal / 30 quartic products 75 14
+prime 1237 120 cardinal / 30 quartic products 27 650
+prime 1361 120 cardinal / 30 quartic products 420 733
+physical slot and signed grade budgets OK

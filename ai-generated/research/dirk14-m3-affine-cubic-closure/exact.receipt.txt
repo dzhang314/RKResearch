@@ -1,0 +1,1 @@
+actual nodal primitive, three moment correction, degree-four root division, and all grade caps OK

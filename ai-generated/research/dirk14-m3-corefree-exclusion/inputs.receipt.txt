@@ -1,0 +1,9 @@
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-GRADE-SIX.md OK
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-ORDER-FOURTEEN.md OK
+ai-generated/lower-bounds/paid-beta/ORDER-FOURTEEN-NORM-CERTIFICATE.md OK
+ai-generated/research/dirk14-m4-cubic-hiding/README.md OK
+ai-generated/research/dirk14-width-nineteen-original-rank-ingress/README.md OK
+ai-generated/research/dirk14-width-nineteen-full-eleven-forces-marked-c2/README.md OK
+ai-generated/research/dirk14-width-nineteen-nonfull-closure/README.md OK
+../dirk14-width-nineteen-nonfull-terminal-one-exclusion/SHA256SUMS OK
+../dirk14-m5-corefree-cubic-hiding/SHA256SUMS OK

@@ -1,0 +1,49 @@
+ERK12WidthEighteenMinimumStableOriginPool
+ERK12WidthEighteenMinimumStableOriginPool.lean:27:0: warning: automatically included section variable(s) unused in theorem `RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_stable_positive_origin_raw_E6_iff_pools`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_stable_positive_origin_raw_E6_iff_pools' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_stable_positive_origin_raw_F5_iff_pools' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m9.215s
+user	0m2.538s
+sys	0m2.507s
+AuditERK12WidthEighteenMinimumStableOriginPool
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_stable_positive_origin_raw_E6_iff_pools.{u_1}
+  {K : Type u_1} [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (ho : RKResearch.HasOrder 12 A b) {t : Fin 18} {U : Submodule K (Fin 18 → K)} {w : Fin 18 → K}
+  (F : MinimumStableOriginFrame A b t U w) {v : Fin 18 → K} (raw : v ∈ ghostSpace b) :
+  v ∈ RKResearch.Certified.Graded.treeSpace A 6 ↔
+    ∀ (a : K),
+      RKResearch.Certified.Graded.ERK11BudgetFive.clockCharge (RKResearch.Certified.Graded.Reverse.quadraticSeed A b)
+          (RKResearch.Certified.Graded.reflectedClock A) v a =
+        0
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_stable_positive_origin_raw_E6_iff_pools' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_stable_positive_origin_raw_F5_iff_pools.{u_1}
+  {K : Type u_1} [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) {t : Fin 18}
+  {U : Submodule K (Fin 18 → K)} {w : Fin 18 → K} (F : MinimumStableOriginFrame A b t U w)
+  (same :
+    RKResearch.Certified.Graded.zeroSpace A 5 ⊓ ghostSpace b = RKResearch.Certified.Graded.zeroSpace A 6 ⊓ ghostSpace b)
+  {v : Fin 18 → K} (raw : v ∈ ghostSpace b) (anchored : v 0 = 0) :
+  v ∈ RKResearch.Certified.Graded.zeroSpace A 5 ↔
+    ∀ (a : K),
+      RKResearch.Certified.Graded.ERK11BudgetFive.clockCharge (RKResearch.Certified.Graded.Reverse.quadraticSeed A b)
+          (RKResearch.Certified.Graded.reflectedClock A) v a =
+        0
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_stable_positive_origin_raw_F5_iff_pools' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m3.110s
+user	0m0.998s
+sys	0m0.979s

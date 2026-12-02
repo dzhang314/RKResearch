@@ -1,0 +1,7 @@
+module
+import ERK12WidthEighteenMinimumStableOriginPool
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+#check actual_minimum_stable_positive_origin_raw_E6_iff_pools
+#print axioms actual_minimum_stable_positive_origin_raw_E6_iff_pools
+#check actual_minimum_stable_positive_origin_raw_F5_iff_pools
+#print axioms actual_minimum_stable_positive_origin_raw_F5_iff_pools

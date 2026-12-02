@@ -1,0 +1,37 @@
+ERKAffineGraphClock
+'RKResearch.Certified.Graded.Reverse.affine_tail_copy_diag_transport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.affine_mix_diag_transport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.046s
+user	0m1.015s
+sys	0m0.632s
+AuditERKAffineGraphClock
+RKResearch.Certified.Graded.Reverse.affine_tail_copy_diag_transport.{u_1} {K : Type u_1} [Field K] {n : ℕ} (a d : Fin n)
+  (θ : K) (choice : Fin n ⊕ K) (c : Fin (n + 2) → K) (same : c (pairIn a) = c (pairIn d))
+  (mark :
+    linearTailCopy (affineReadbackRow a d θ) (affineTailTerminalReadback a d choice)
+        ((RKResearch.Certified.Graded.prefixRestrict ⋯) c) =
+      c)
+  (f : K → K) (u : Fin n → K) :
+  have P := affineReadbackRow a d θ;
+  have T := affineTailTerminalReadback a d choice;
+  linearTailCopy P T ((RKResearch.Certified.Graded.diag fun j => f (c (pairIn j))) u) =
+    (RKResearch.Certified.Graded.diag fun j => f (c j)) (linearTailCopy P T u)
+RKResearch.Certified.Graded.Reverse.affine_mix_diag_transport.{u_1} {K : Type u_1} [Field K] {n : ℕ} (a d : Fin n)
+  (μ : K) (c : Fin n → K) (same : c a = c d) (f : K → K) (u : Fin n → K) :
+  (RKResearch.Certified.Graded.affineCoordinateMix a d μ) ((RKResearch.Certified.Graded.diag fun i => f (c i)) u) =
+    (RKResearch.Certified.Graded.diag fun i => f (c i)) ((RKResearch.Certified.Graded.affineCoordinateMix a d μ) u)
+'RKResearch.Certified.Graded.Reverse.affine_tail_copy_diag_transport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.affine_mix_diag_transport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m0.927s
+user	0m0.699s
+sys	0m0.223s

@@ -1,0 +1,3 @@
+Actual eight after a true early trap return and later raw helper at sqrt(2), with fifth proper -sqrt(2)/4.
+Both independent W10 numerator directions, old distinct signed trap copies, and live raw helper height and self checked.
+All 48 original scalar and 32 direct/shifted marked outputs PASS; scalar attachment, ninth and method order remain open.

@@ -1,0 +1,9 @@
+dirk14-m6-original-low-core-exits 8
+dirk14-m6-one-two-zero-bw-nonlocal-saturated-head-fit 6
+dirk14-m6-one-two-zero-bw-canceled-clean-reverse-debuts 6
+dirk14-m6-one-two-zero-bw-h2-canceled-origin-unheaded-offgrid 6
+Verified 4 direct mathematical endpoint manifests and all entries.
+1237 linear/pair five-site and homogeneous/affine four-site guards 186 751 569 1069
+1361 linear/pair five-site and homogeneous/affine four-site guards 1091 155 997 1162
+202751 linear/pair five-site and homogeneous/affine four-site guards 39458 13663 26933 43932
+202987 linear/pair five-site and homogeneous/affine four-site guards 28187 32264 106609 55203

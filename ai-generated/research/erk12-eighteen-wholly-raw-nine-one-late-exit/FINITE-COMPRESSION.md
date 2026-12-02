@@ -1,0 +1,13 @@
+# Strict finite-order compression by a true tree column relation
+
+Let K be a field. Let A,b be a strict explicit tableau on s+1 ordered physical stages and have ordinary rooted order at least p. Suppose there is a nonzero row r such that r·Φ_t(A)=0 for every rooted tree t of size at most p. Then a strict s-stage tableau of the **same ordinary order at least p** exists over K. Neither a change of scale, an unsigned weight hypothesis, a same-clock restriction, a zero output weight, nor an existing dead column is required. Over a commutative ring the explicit deletion proof also works when its chosen pivot is a unit, but no rank-nullity assertion over rings is being made.
+
+Choose the largest physical stage k with r_k≠0. Let P delete its coordinate, preserving the order of the others, and let S restore a deleted-coordinate vector with new k entry
+  (Sv)_k = − sum_{j<k} r_j v_j / r_k,
+keeping all other entries. These maps satisfy PS=I and SP is the identity on every actual Φ_t(A) with |t|≤p. Set B=P A S and w=b S as actual matrix/row operations. For a retained physical pair i≤j the old A_ij term is zero, and the extra A_ik term can occur only if k<i while the restoring coefficient is supported on j<k, impossible. Thus B is strict in the retained exact physical order.
+
+The leaf weight vector is the constant one, hence preserved by P. For the rooted recursive product Φ_{u◂v}=Φ_u multiplied entrywise by AΦ_v, induct on tree size up to p. The two smaller genuine columns are preserved, SPΦ_v(A)=Φ_v(A), and restriction P preserves pointwise products. Hence
+  Φ_{u◂v}(B) = P(Φ_u(A) · AΦ_v(A)) = PΦ_{u◂v}(A).
+Therefore wΦ_t(B)=bSPΦ_t(A)=bΦ_t(A) through size p, preserving exactly the reviewed ordinary rooted equations in the same field. The linear section need not preserve arbitrary products; only the restriction is used for products, and the restored smaller actual tree columns are genuine ones in the kernel.
+
+The usual usage interface is: if the actual grade-(p−1) numerical span has rank less than physical width, pick any nonzero row in its annihilator and then choose its latest pivot. This yields an exact reduction by one stage. Repetition reaches the actual rank: on the paid numerical span, P is injective and surjective onto the new numerical span since it preserves every actual rooted column, so each deletion preserves that rank. In particular any uniform explicit stage floor for order p is also a lower bound on the **rank of actual numerical tree columns of sizes ≤p** for every such tableau, not just a bound on the original width. For one-step applications it suffices that the rank is deficient and the reduced width contradicts an already proved floor.

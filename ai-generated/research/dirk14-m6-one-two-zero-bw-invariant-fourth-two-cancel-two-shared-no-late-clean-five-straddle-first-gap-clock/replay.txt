@@ -1,0 +1,6 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-finite-opening 7
+Verified 1 direct mathematical endpoint manifests and all entries.
+1237 360 orderings; linear, origin, two degree-eight leading and Sylvester products 640 388 202 828 1085
+202751 360 orderings; linear, origin, two degree-eight leading and Sylvester products 50868 96067 140700 132624 45126
+202987 360 orderings; linear, origin, two degree-eight leading and Sylvester products 116398 152086 178260 40390 172601
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-finite-opening exact replay byte-matched

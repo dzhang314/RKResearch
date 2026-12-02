@@ -1,0 +1,2 @@
+Original first two affine-primitive marks force zero self and the exact scalar hull, with no division by the new height.
+Both live original remaining contact polynomials are quadratic after the origin factor; the zero B0 branch remains monomial and separate.

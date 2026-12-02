@@ -1,0 +1,27 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-raw15-cubic-locus 7
+Verified 1 direct mathematical endpoint manifests and all entries.
+0 1 2 703542 negative fourth discriminant / positive 6 12
+0 1 3 526215 negative fourth discriminant / positive 6 12
+0 1 4 521274 negative fourth discriminant / positive 6 12
+0 1 5 521243 negative fourth discriminant / positive 6 12
+0 2 3 590083 negative fourth discriminant / positive 6 12
+0 2 4 1049966 negative fourth discriminant / positive 18 0
+0 2 5 2084920 negative fourth discriminant / positive 18 0
+0 3 4 745297 negative fourth discriminant / positive 12 6
+0 3 5 911170 negative fourth discriminant / positive 12 6
+0 4 5 884081 negative fourth discriminant / positive 6 12
+1 2 3 361931 negative fourth discriminant / positive 6 12
+1 2 4 371068 negative fourth discriminant / positive 6 12
+1 2 5 374398 negative fourth discriminant / positive 6 12
+1 3 4 761415 negative fourth discriminant / positive 6 12
+1 3 5 986943 negative fourth discriminant / positive 12 6
+1 4 5 887140 negative fourth discriminant / positive 6 12
+2 3 4 524552 negative fourth discriminant / positive 6 12
+2 3 5 532168 negative fourth discriminant / positive 6 12
+2 4 5 700344 negative fourth discriminant / positive 6 12
+3 4 5 704107 negative fourth discriminant / positive 0 18
+3 4 5 834635 negative fourth discriminant / positive 0 18
+3 4 5 876151 negative fourth discriminant / positive 0 18
+132 ordered initial placements: divisor-free linear slope and all cubic pivots nonzero
+396 fourth placements: leading and constant nonzero; 156 impossible; 240 have two conditional scalar roots
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-raw15-cubic-locus exact replay byte-matched

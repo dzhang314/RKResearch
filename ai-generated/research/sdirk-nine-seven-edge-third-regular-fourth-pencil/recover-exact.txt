@@ -1,0 +1,2 @@
+eight simple roots modulo 1000723403 Newton lifted to exponent 40 modulus bits 1196 symmetric unique reconstruction radius bits 598
+every recovered coefficient byte agrees with the full original-field archive; maximum bits 456

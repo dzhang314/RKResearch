@@ -1,0 +1,2 @@
+literal w=2 place 151 24 four orderings; true singleton e 150 ; root-tagged fourth pairs ((5, ((99, 75), (114, 15))), (100, ((53, 129), (98, 18)))) ; literal four-row minors [32, 148, 119, 3]
+literal w=2 place 383 278 four orderings; true singleton e 61 ; root-tagged fourth pairs ((201, ((29, 209), (364, 226))), (284, ((27, 53), (70, 139)))) ; literal four-row minors [377, 131, 6, 252]

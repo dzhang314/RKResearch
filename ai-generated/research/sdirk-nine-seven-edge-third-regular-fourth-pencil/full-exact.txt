@@ -1,0 +1,9 @@
+original Q(q,w) six-site transpose: 24 entries verified
+original selected 4x4 inverse, all six wedge rows on both pencil columns, leading reciprocal and two Klein coefficients: verified
+t3 fractions 24 largest w numerator/denominator degrees 10 10 rational coefficient slots 2034
+pencil fractions 8 largest w numerator/denominator degrees 8 8 rational coefficient slots 968
+pinv fractions 16 largest w numerator/denominator degrees 9 9 rational coefficient slots 2136
+mod fractions 2 largest w numerator/denominator degrees 12 12 rational coefficient slots 402
+lead_inv fractions 1 largest w numerator/denominator degrees 12 12 rational coefficient slots 201
+individual K(w) fractions 51 distinct monic w denominators 12 sum degrees 80 maximum rational numerator/denominator bits 456 430
+original K[w] monic common denominator of all 51 fractions: degree 36

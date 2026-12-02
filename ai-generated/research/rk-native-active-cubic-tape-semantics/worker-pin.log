@@ -1,0 +1,51 @@
+RKActiveCubicTapeSemantics
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.ActiveCubic.head_matrix_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.ActiveCubic.dormant_matrix_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.ActiveCubic.forward_cubic_eval_at_first_clock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m19.176s
+user	0m18.386s
+sys	0m0.726s
+AuditRKActiveCubicTapeSemantics
+RKResearch.Certified.Graded.ERK12.WidthEighteen.ActiveCubic.head_matrix_moment.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] (x : K) (i : Fin 5) (j : Fin 4) :
+  RKResearch.Certified.Arithmetic.IntegerTape.evaluate x (headMatrix i j) =
+    ↑headScale *
+      Polynomial.eval 1
+        (RKResearch.Certified.Graded.primitive
+          (Polynomial.X ^ (1 + ↑i) *
+            (RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedForwardCubic x (-(2 / 7) * x) *
+              Polynomial.X ^ ↑j)))
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.ActiveCubic.head_matrix_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.ActiveCubic.dormant_matrix_moment.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] (x u : K) (i : Fin 5) (j : Fin 3) :
+  RKResearch.Certified.Arithmetic.IntegerBivariateTape.evaluate x u (dormantMatrix i j) =
+    ↑dormantScale *
+      Polynomial.eval 1
+        (RKResearch.Certified.Graded.primitive
+          (Polynomial.X ^ (1 + ↑i) *
+            (RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedForwardCubic x u *
+                (Polynomial.X - Polynomial.C x) *
+              Polynomial.X ^ ↑j)))
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.ActiveCubic.dormant_matrix_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.ActiveCubic.forward_cubic_eval_at_first_clock.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] (x u : K) :
+  Polynomial.eval x (RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedForwardCubic x u) =
+    x ^ 2 * ((7 * u + 2 * x) / 70)
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.ActiveCubic.forward_cubic_eval_at_first_clock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.042s
+user	0m0.780s
+sys	0m0.260s

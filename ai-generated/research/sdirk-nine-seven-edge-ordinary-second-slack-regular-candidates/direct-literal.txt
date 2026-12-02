@@ -1,0 +1,2 @@
+complete split place 1039 q 284 genuinely inconsistent augmented systems 2 rank-deficient consistent [] full rational-field pairs [(21, 718), (451, 901), (477, 529)]
+complete split place 1163 q 598 genuinely inconsistent augmented systems 2 rank-deficient consistent [] full rational-field pairs [(493, 603), (561, 1065), (1157, 43)]

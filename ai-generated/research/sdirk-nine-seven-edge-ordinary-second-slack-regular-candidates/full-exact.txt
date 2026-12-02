@@ -1,0 +1,24 @@
+F 4*q^2*m*z - 16*q^2*m + 20*q^2*z - 16*q^2 + 2*q*m*z^2 - 20*q*m*z + 48*q*m + 10*q*z^2 - 68*q*z + 48*q - 4*m*z^2 + 24*m*z - 16*m - 4*z^2 + 24*z - 32 gcd shape coefficient resultant / D unit
+raw original Q(q)-coefficient degrees m,z (10, 8) terms 640
+S degree (7, 0, 26) terms 200
+A removed degrees [] remaining deg 26
+m removed degrees [2, 2] remaining deg 22
+beta removed degrees [2] remaining deg 20
+Y2on removed degrees [2, 2, 1, 1] remaining deg 14
+lc removed degrees [] remaining deg 14
+z=2q removed degrees [1, 1] remaining deg 12
+z=3q removed degrees [1] remaining deg 11
+h1double removed degrees [] remaining deg 11
+Y2off removed degrees [1, 1] remaining deg 9
+all linear rows augmented 9
+omit 0 rank drop 2 square leaves 5 zero pivotal weight 0 both 0
+omit 1 rank drop 2 square leaves 5 zero pivotal weight 0 both 0
+omit 2 rank drop 2 square leaves 5 zero pivotal weight 0 both 0
+omit 3 rank drop 2 square leaves 5 zero pivotal weight 0 both 0
+omit 4 rank drop 2 square leaves 5 zero pivotal weight 0 both 0
+omit 5 rank drop 2 square leaves 5 zero pivotal weight 0 both 0
+omit 6 rank drop 2 square leaves 5 zero pivotal weight 0 both 0
+omit 7 rank drop 2 square leaves 5 zero pivotal weight 0 both 0
+excluded inconsistent singular original rank degrees 2 remaining 3
+norm of safe remainder
+norm degree 24 factor degrees [(24, 1)]

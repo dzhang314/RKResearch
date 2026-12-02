@@ -1,0 +1,7 @@
+ERKFiniteTreeRankCompression
+'RKResearch.Certified.Graded.finite_tree_relation_delete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.finite_tree_rank_delete' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m1.866s
+user	0m1.329s
+sys	0m0.532s

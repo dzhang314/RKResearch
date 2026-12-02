@@ -1,0 +1,176 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:30:104: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:31:105: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:32:104: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:33:104: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:34:104: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:35:103: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:36:103: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:37:103: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:38:103: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:39:103: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:40:103: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:41:103: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:42:104: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:43:105: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:44:105: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:45:105: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:46:104: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:47:105: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:48:105: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:49:106: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box0' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box1' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box2' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box3' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box4' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box5' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box6' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box7' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box8' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box9' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box10' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box11' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box12' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box13' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box14' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box15' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box16' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box17' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box18' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box19' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.roots1039' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.roots1163' does not depend on any axioms
+22 independent public imports
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:30:104: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:31:105: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:32:104: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:33:104: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:34:104: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:35:103: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:36:103: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:37:103: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:38:103: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:39:103: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:40:103: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:41:103: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:42:104: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:43:105: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:44:105: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:45:105: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:46:104: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:47:105: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:48:105: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:49:106: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box0' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box1' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box2' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box3' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box4' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box5' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box6' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box7' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box8' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box9' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box10' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box11' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box12' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box13' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box14' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box15' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box16' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box17' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box18' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box19' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.roots1039' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.roots1163' does not depend on any axioms
+22 independent public imports
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:30:104: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:31:105: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:32:104: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:33:104: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:34:104: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:35:103: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:36:103: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:37:103: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:38:103: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:39:103: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:40:103: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:41:103: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:42:104: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:43:105: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:44:105: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:45:105: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:46:104: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:47:105: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:48:105: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:49:106: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box0' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box1' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box2' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box3' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box4' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box5' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box6' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box7' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box8' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box9' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box10' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box11' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box12' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box13' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box14' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box15' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box16' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box17' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box18' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box19' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.roots1039' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.roots1163' does not depend on any axioms
+22 independent public imports
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:30:104: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:31:105: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:32:104: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:33:104: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:34:104: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:35:103: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:36:103: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:37:103: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:38:103: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:39:103: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:40:103: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:41:103: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:42:104: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:43:105: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:44:105: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:45:105: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:46:104: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:47:105: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:48:105: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+RKCert/ReviewedNative/SDIRK9SecondSlackRealCandidates.lean:49:106: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box0' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box1' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box2' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box3' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box4' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box5' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box6' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box7' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box8' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box9' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box10' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box11' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box12' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box13' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box14' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box15' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box16' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box17' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box18' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.box19' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.roots1039' does not depend on any axioms
+'RKCert.Portable.SDIRK9SecondSlackRealCandidates.roots1163' does not depend on any axioms
+22 independent public imports

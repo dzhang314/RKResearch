@@ -1,0 +1,22 @@
+independent exact Sturm real roots: 8 diagonal, 20 of 24 absolute-norm partner roots; other four not real
+z index 0 q index 2 q,z dyadic left numerators /2^72 645112066449031824340 -119663084428141705409384 m<1 True
+z index 1 q index 6 q,z dyadic left numerators /2^72 10287834274473210355285 -25663052462663917685171 m<1 True
+z index 2 q index 1 q,z dyadic left numerators /2^72 -414918463116649185892 -14746120602870901835818 m<1 True
+z index 3 q index 0 q,z dyadic left numerators /2^72 -1073067671572451002948 -8657662530574288497592 m<1 True
+z index 4 q index 7 q,z dyadic left numerators /2^72 15237022575174258364077 -7475097997216921105620 m<1 True
+z index 5 q index 5 q,z dyadic left numerators /2^72 6793498687375059089865 -7349907906471272866812 m<1 True
+z index 6 q index 3 q,z dyadic left numerators /2^72 2146614492964276286269 -4264838379493466435154 m<1 True
+z index 7 q index 4 q,z dyadic left numerators /2^72 4156835901210425978568 -1862187185184376340007 m<1 True
+z index 8 q index 7 q,z dyadic left numerators /2^72 15237022575174258364077 4019940690009398281332 m<1 True
+z index 9 q index 0 q,z dyadic left numerators /2^72 -1073067671572451002948 5450453377396225047537 m<1 True
+z index 10 q index 3 q,z dyadic left numerators /2^72 2146614492964276286269 7635600436822431360769 m<1 True
+z index 11 q index 4 q,z dyadic left numerators /2^72 4156835901210425978568 9996806474003405005729 m<1 True
+z index 12 q index 5 q,z dyadic left numerators /2^72 6793498687375059089865 11949745272782653517334 m<1 True
+z index 13 q index 6 q,z dyadic left numerators /2^72 10287834274473210355285 13504291012004634006663 m<1 True
+z index 14 q index 0 q,z dyadic left numerators /2^72 -1073067671572451002948 21158458621230563062134 m<1 True
+z index 15 q index 4 q,z dyadic left numerators /2^72 4156835901210425978568 26195898777315735597158 m<1 False
+z index 16 q index 3 q,z dyadic left numerators /2^72 2146614492964276286269 28750623608394981392776 m<1 True
+z index 17 q index 5 q,z dyadic left numerators /2^72 6793498687375059089865 48269804614376328566201 m<1 False
+z index 18 q index 7 q,z dyadic left numerators /2^72 15237022575174258364077 52148044631920714892614 m<1 True
+z index 19 q index 6 q,z dyadic left numerators /2^72 10287834274473210355285 597792361750000988379803 m<1 True
+ordered by increasing q, retained real pairs per diagonal [3, 1, 1, 3, 2, 2, 3, 3] total 18 excluded nonreal first donors 2

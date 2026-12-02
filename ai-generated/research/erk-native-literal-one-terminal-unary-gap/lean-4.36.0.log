@@ -1,0 +1,25 @@
+ERKLiteralOneTerminalUnaryGap
+'RKResearch.Certified.Graded.Reverse.literalTerminalFold_exact_unary_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.531s
+user	0m1.449s
+sys	0m0.799s
+AuditERKLiteralOneTerminalUnaryGap
+RKResearch.Certified.Graded.Reverse.literalTerminalFold_exact_unary_gap.{u_1} {K : Type u_1} [Field K] {n p : ℕ}
+  {A : Matrix (Fin (n + 1)) (Fin (n + 1)) K} {b : Fin (n + 1) → K} (st : ∀ (i j : Fin (n + 1)), i ≤ j → A i j = 0)
+  (enough : 2 ≤ p) (ho : RKResearch.HasOrder (p + 1) A b) (x : Fin n)
+  (echo : ∀ v ∈ RKResearch.Certified.Graded.treeSpace A (p - 1), v (Fin.last n) = v x.castSucc) :
+  have B := RKResearch.Certified.Graded.prefixMatrix A ⋯;
+  have w := literalTerminalFold x b;
+  have η := literalTerminalDiscrepancy A x;
+  RKResearch.HasOrder p B w ∧
+    HasOnlyUnaryDefect (p + 1) B w η (b (Fin.last n)) ∧ η ∈ annih (RKResearch.Certified.Graded.treeSpace B (p - 2))
+'RKResearch.Certified.Graded.Reverse.literalTerminalFold_exact_unary_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.265s
+user	0m0.824s
+sys	0m0.360s

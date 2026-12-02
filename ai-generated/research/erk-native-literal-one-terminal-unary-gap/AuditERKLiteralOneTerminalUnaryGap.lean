@@ -1,0 +1,5 @@
+module
+public import ERKLiteralOneTerminalUnaryGap
+open RKResearch.Certified.Graded.Reverse
+#check literalTerminalFold_exact_unary_gap
+#print axioms literalTerminalFold_exact_unary_gap

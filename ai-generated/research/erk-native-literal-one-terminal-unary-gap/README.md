@@ -1,0 +1,3 @@
+# A paid literal final-copy fold has only its exact next-order unary error
+
+If the actual final stage agrees with one earlier physical stage on all original tree vectors through rooted size p, then the literal strict prefix with copied weights preserves ordinary order p. At size p+1 the only possible discrepancy is the true unary difference between the terminal and representative incoming rows, weighted by the original terminal mass. That discrepancy row is zero on all retained true vectors through rooted size p−1. Both bounded Lean 4.36.0 checks passed with standard axioms only. This does not assume the two original incoming rows equal or claim ordinary order p+1.

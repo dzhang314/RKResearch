@@ -1,0 +1,18 @@
+Exact nonsingleton primal clock groups: [(2, 4), (5, 7, 8), (6, 9), (13, 20), (16, 17)]
+Actual pair 2 4 separates at size 3 [[[]]] with sign 1
+Actual pair 5 7 separates at size 4 [[[[]]]] with sign -1
+Actual pair 5 8 separates at size 4 [[[[]]]] with sign -1
+Actual pair 7 8 separates at size 4 [[[[]]]] with sign 1
+Actual pair 6 9 separates at size 4 [[[[]]]] with sign 1
+Actual pair 13 20 separates at size 7 [[[[[[[]]]]]]] with sign 1
+Actual pair 16 17 separates at size 7 [[[[[[[]]]]]]] with sign -1
+Zero-output literal stage 2 has nonzero physical path (2, 3, 4, 5, 6, 7, 8, 9)
+Zero-output literal stage 3 has nonzero physical path (3, 4, 5, 6, 7, 8, 9)
+Zero-output literal stage 4 has nonzero physical path (4, 5, 6, 7, 8, 9)
+Zero-output literal stage 5 has nonzero physical path (5, 6, 7, 8, 9)
+Zero-output literal stage 6 has nonzero physical path (6, 7, 8, 9)
+Zero-output literal stage 7 has nonzero physical path (7, 8, 9)
+Zero-output literal stage 8 has nonzero physical path (8, 9)
+True profile full rank 20 with grades of accepted pivots: [1, 2, 3, 3, 4, 4, 5, 5, 5, 6, 6, 7, 7, 7, 7, 8, 8, 9, 10, 11]
+True rooted-context row full rank 20 with lengths of accepted pivots: [0, 1, 2, 2, 3, 3, 4, 4, 5, 5, 5, 6, 6, 6, 6, 7, 8, 8, 9, 10]
+These ranks are separate flags, not a joint grade-12 Hankel lower bound.

@@ -1,0 +1,7 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-proper-nonclass-first 6
+Verified 1 direct mathematical endpoint manifests and all entries.
+lean/DIRK-ORDER-FOURTEEN.md 83e6610d2fb7c3f62fa9c44729e9d23c7c235350de5e8771b4923f2be4a053cd
+lean/RKCert/DirkOrder14Bound.lean 43ebecd0ed84171f2548a738b52209f4d990f2cd4947494c8ec19a8b3ad0bb31
+Unconditional width-19 floor statement and native theorem source pins verified; no Lean run.
+144 degree-bounded polynomial adjoints; 1384 exact rooted monomial controls
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-proper-nonclass-first exact replay byte-matched

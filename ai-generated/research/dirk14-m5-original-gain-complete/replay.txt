@@ -1,0 +1,12 @@
+dirk14-width-nineteen-full-eleven-dispatch 8
+dirk14-m5-corefree-complete 6
+dirk14-m5-one-one-original-complete 7
+dirk14-m5-one-reverse-two-forward-original-complete 8
+dirk14-m5-two-reverse-one-forward-complete 5
+dirk14-m5-two-two-original-complete 5
+PINNED.tsv 6 verified packet manifests
+dirk14-m5-reverse-three-core-exclusion 6
+dirk14-m5-clean-class-zero-forward-core 1
+dirk14-m5-two-reverse-zero-forward-exclusion 5
+SUBSIDIARY.tsv 3 verified packet manifests
+original M5: 3 three-core, 3 core-free, 2 zero-forward and 4 positive-core rank combinations covered

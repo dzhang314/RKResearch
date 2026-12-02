@@ -1,0 +1,8 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-two-receiver-pivot 7
+dirk14-m6-one-two-zero-bw-h2-seven-head-primitive-fit 6
+Verified 2 direct mathematical endpoint manifests and all entries.
+1237 120 ordered fixed triples; two guard products 919 1111
+202751 120 ordered fixed triples; two guard products 41638 51324
+202987 120 ordered fixed triples; two guard products 147963 132271
+formal undivided three-variable residual and fixed primitive factorizations verified
+original two-receiver normalization parent: exact replay byte-matched

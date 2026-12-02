@@ -1,0 +1,7 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-single-overlap-origin-canceled-proper-distinct-gap-high-contacts 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-single-overlap-origin-canceled-proper-distinct-clean 8
+Verified 2 direct mathematical endpoint manifests and all entries.
+1237 6 fixed assignments; guarded 2D planes 5 each; degree-eight rank 182 of 210 (25 plane + 3 jet)
+1361 6 fixed assignments; guarded 2D planes 5 each; degree-eight rank 182 of 210 (25 plane + 3 jet)
+202751 6 fixed assignments; guarded 2D planes 5 each; degree-eight rank 182 of 210 (25 plane + 3 jet)
+202987 6 fixed assignments; guarded 2D planes 5 each; degree-eight rank 182 of 210 (25 plane + 3 jet)

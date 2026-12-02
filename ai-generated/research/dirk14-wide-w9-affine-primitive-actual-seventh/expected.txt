@@ -1,0 +1,3 @@
+Affine adjusted V has exact slope -71/100, B0=91/100, two real hull roots and one common live separated fifth clock in a real cubic field.
+True physical orientation 1: all 70 original reads, live quadratic physical Q, exact zero seventh self and gaps >.095.
+True physical orientation -1: all 70 original reads, live quadratic physical Q, exact zero seventh self and gaps >.095.

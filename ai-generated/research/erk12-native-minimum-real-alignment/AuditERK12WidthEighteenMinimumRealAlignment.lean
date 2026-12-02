@@ -1,0 +1,8 @@
+module
+
+import ERK12WidthEighteenMinimumRealAlignment
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check actual_minimum_real_width_eighteen_aligns
+#print axioms actual_minimum_real_width_eighteen_aligns

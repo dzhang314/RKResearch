@@ -1,0 +1,20 @@
+ERK12WidthEighteenMinimumRealAlignment
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_real_width_eighteen_aligns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.796s
+user	0m1.103s
+sys	0m0.603s
+AuditERK12WidthEighteenMinimumRealAlignment
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_real_width_eighteen_aligns
+  {A : Matrix (Fin 18) (Fin 18) ℝ} {b : Fin 18 → ℝ} (floor : OrdinaryElevenNoWidthSixteen ℝ)
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6) :
+  AlignedOrdinaryTwelveWidthEighteen ℝ
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_real_width_eighteen_aligns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.090s
+user	0m0.740s
+sys	0m0.346s

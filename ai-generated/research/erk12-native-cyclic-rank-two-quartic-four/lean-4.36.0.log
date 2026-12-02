@@ -1,0 +1,67 @@
+ERK12WidthEighteenCyclicRankTwoQuartic
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_rank_two_cubic_core' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_cyclic_rank_two_quartic_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_cyclic_visible_six_zeros_quartic_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m4.050s
+user	0m1.621s
+sys	0m0.977s
+AuditERK12WidthEighteenCyclicRankTwoQuartic
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_rank_two_cubic_core.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0)
+  (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6) {U : Submodule K (Fin 18 → K)} {w : Fin 18 → K}
+  (H : MinimumLiveHead A 2 U w) : RKResearch.Certified.Graded.zeroSpace A 3 ≤ U
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_cyclic_rank_two_quartic_four.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (nonaligned : RKResearch.Certified.Graded.Reverse.firstSeed A b ≠ 0)
+  (noEigen :
+    ∀ (a : K),
+      (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.firstSeed A b) ≠
+        a • RKResearch.Certified.Graded.Reverse.firstSeed A b)
+  (escape :
+    ¬Submodule.map (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.back A b 1) ≤
+        RKResearch.Certified.Graded.Reverse.back A b 1)
+  {U : Submodule K (Fin 18 → K)} {w : Fin 18 → K} (H : MinimumLiveHead A 2 U w) :
+  RKResearch.Certified.Graded.zeroSpace A 3 ≤ U ∧
+    WidthPureRank A 3 = 2 ∧ WidthPureRank A 4 = 4 ∧ RKResearch.Certified.Graded.zeroSpace A 4 = U ⊔ K ∙ w
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_cyclic_visible_six_zeros_quartic_four.{u_1}
+  {K : Type u_1} [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (nonaligned : RKResearch.Certified.Graded.Reverse.firstSeed A b ≠ 0)
+  (noEigen :
+    ∀ (a : K),
+      (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.firstSeed A b) ≠
+        a • RKResearch.Certified.Graded.Reverse.firstSeed A b)
+  (escape :
+    ¬Submodule.map (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.back A b 1) ≤
+        RKResearch.Certified.Graded.Reverse.back A b 1)
+  {r : ℕ} {U : Submodule K (Fin 18 → K)} {w : Fin 18 → K} (M : CyclicVisibleRawMask A b r U w)
+  (six : 6 ≤ (physicalZeroSites b).card) :
+  r = 2 ∧
+    Module.finrank K ↥U = 3 ∧
+      RKResearch.Certified.Graded.zeroSpace A 3 ≤ U ∧
+        WidthPureRank A 3 = 2 ∧ WidthPureRank A 4 = 4 ∧ RKResearch.Certified.Graded.zeroSpace A 4 = U ⊔ K ∙ w
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_rank_two_cubic_core' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_cyclic_rank_two_quartic_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_cyclic_visible_six_zeros_quartic_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m0.985s
+user	0m0.678s
+sys	0m0.304s

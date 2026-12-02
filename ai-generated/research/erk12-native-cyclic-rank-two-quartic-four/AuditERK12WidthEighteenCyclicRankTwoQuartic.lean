@@ -1,0 +1,12 @@
+module
+
+import ERK12WidthEighteenCyclicRankTwoQuartic
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check actual_minimum_rank_two_cubic_core
+#check actual_minimum_cyclic_rank_two_quartic_four
+#check actual_minimum_cyclic_visible_six_zeros_quartic_four
+#print axioms actual_minimum_rank_two_cubic_core
+#print axioms actual_minimum_cyclic_rank_two_quartic_four
+#print axioms actual_minimum_cyclic_visible_six_zeros_quartic_four

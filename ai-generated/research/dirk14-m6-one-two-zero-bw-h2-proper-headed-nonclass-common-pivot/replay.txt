@@ -1,0 +1,10 @@
+dirk14-m6-original-low-core-exits 8
+dirk14-m6-one-two-zero-bw-nonlocal-saturated-head-fit 6
+dirk14-m6-one-two-zero-bw-h3-headed-nonclass-cut 6
+dirk14-m6-one-two-zero-bw-h2-proper-unheaded-complete 7
+dirk14-m6-one-two-zero-bw-h2-headed-nonproper-core 6
+dirk14-m6-one-two-zero-bw-h2-seven-head-primitive-fit 6
+Verified 6 direct mathematical endpoint manifests and all entries.
+dirk14-m6-one-two-zero-bw-h3-headed-nonclass-cut: exact replay byte-matched
+dirk14-m6-one-two-zero-bw-h2-proper-unheaded-complete: exact replay byte-matched
+dirk14-m6-one-two-zero-bw-h2-headed-nonproper-core: exact replay byte-matched

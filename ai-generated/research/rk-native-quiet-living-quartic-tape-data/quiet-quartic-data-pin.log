@@ -1,0 +1,25 @@
+RKQuietLivingQuarticTapeData
+
+real	0m3.169s
+user	0m2.539s
+sys	0m0.429s
+AuditRKQuietLivingQuarticTapeData
+RKResearch.Certified.Graded.ERK12.WidthEighteen.QuietLivingQuartic.gateF :
+  RKResearch.Certified.Arithmetic.IntegerBivariateTape.Tape
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.QuietLivingQuartic.gateF' does not depend on any axioms
+RKResearch.Certified.Graded.ERK12.WidthEighteen.QuietLivingQuartic.gateP :
+  RKResearch.Certified.Arithmetic.IntegerBivariateTape.Tape
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.QuietLivingQuartic.gateP' does not depend on any axioms
+RKResearch.Certified.Graded.ERK12.WidthEighteen.QuietLivingQuartic.gateQ :
+  RKResearch.Certified.Arithmetic.IntegerBivariateTape.Tape
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.QuietLivingQuartic.gateQ' does not depend on any axioms
+RKResearch.Certified.Graded.ERK12.WidthEighteen.QuietLivingQuartic.norm1 :
+  RKResearch.Certified.Arithmetic.IntegerTape.Tape
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.QuietLivingQuartic.norm1' does not depend on any axioms
+RKResearch.Certified.Graded.ERK12.WidthEighteen.QuietLivingQuartic.norm2 :
+  RKResearch.Certified.Arithmetic.IntegerTape.Tape
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.QuietLivingQuartic.norm2' does not depend on any axioms
+
+real	0m0.568s
+user	0m0.418s
+sys	0m0.144s

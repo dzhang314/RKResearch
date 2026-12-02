@@ -1,0 +1,93 @@
+ERK12WidthEighteenCyclicCommonHigh
+ERK12WidthEighteenCyclicCommonHigh.lean:27:33: warning: `Module.End.one_apply` has been deprecated: Use `one_apply_eq_self` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : One F} [self : IsOneApplyEqSelf F]
+    (x : α), 1 x = x
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M] (x : M), 1 x = x
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.one_apply` to `one_apply_eq_self x`).
+ERK12WidthEighteenCyclicCommonHigh.lean:22:0: warning: automatically included section variable(s) unused in theorem `RKResearch.Certified.Graded.ERK12.WidthEighteen.zeroSpace_clock_iterate`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ERK12WidthEighteenCyclicCommonHigh.lean:119:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [u, coordinate] at h
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_second_quadratic_defect_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.high_quadratic_core' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.length_five_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.length_four_has_noncore_cubic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.264s
+user	0m1.611s
+sys	0m0.632s
+AuditERK12WidthEighteenCyclicCommonHigh
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_second_quadratic_defect_ne_zero.{u_1}
+  {K : Type u_1} [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) :
+  RKResearch.monomialStageDefect A 1 1 ≠ 0
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_second_quadratic_defect_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.high_quadratic_core.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0)
+  (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (nonaligned : RKResearch.Certified.Graded.Reverse.firstSeed A b ≠ 0)
+  (noEigen :
+    ∀ (a : K),
+      (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.firstSeed A b) ≠
+        a • RKResearch.Certified.Graded.Reverse.firstSeed A b)
+  (escape :
+    ¬Submodule.map (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.back A b 1) ≤
+        RKResearch.Certified.Graded.Reverse.back A b 1)
+  {r : ℕ} (r4 : 4 ≤ r) {U : Submodule K (Fin 18 → K)} {w : Fin 18 → K} (M : CyclicActualHeadFrame A b r U w) :
+  RKResearch.Certified.Graded.zeroSpace A 2 ≤ U
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.high_quadratic_core' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.length_five_false.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0)
+  (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (nonaligned : RKResearch.Certified.Graded.Reverse.firstSeed A b ≠ 0)
+  (noEigen :
+    ∀ (a : K),
+      (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.firstSeed A b) ≠
+        a • RKResearch.Certified.Graded.Reverse.firstSeed A b)
+  (escape :
+    ¬Submodule.map (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.back A b 1) ≤
+        RKResearch.Certified.Graded.Reverse.back A b 1)
+  {U : Submodule K (Fin 18 → K)} {w : Fin 18 → K} (M : CyclicActualHeadFrame A b 5 U w) : False
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.length_five_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.length_four_has_noncore_cubic.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) {U : Submodule K (Fin 18 → K)}
+  {w : Fin 18 → K} (M : CyclicActualHeadFrame A b 4 U w) (core : RKResearch.Certified.Graded.zeroSpace A 2 ≤ U) :
+  ∃ v ∈ RKResearch.Certified.Graded.zeroSpace A 3, v ∉ U
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.length_four_has_noncore_cubic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.236s
+user	0m0.847s
+sys	0m0.382s

@@ -1,0 +1,14 @@
+module
+
+import ERK12WidthEighteenCyclicCommonHigh
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check actual_width_eighteen_second_quadratic_defect_ne_zero
+#print axioms actual_width_eighteen_second_quadratic_defect_ne_zero
+#check CyclicActualHeadFrame.high_quadratic_core
+#print axioms CyclicActualHeadFrame.high_quadratic_core
+#check CyclicActualHeadFrame.length_five_false
+#print axioms CyclicActualHeadFrame.length_five_false
+#check CyclicActualHeadFrame.length_four_has_noncore_cubic
+#print axioms CyclicActualHeadFrame.length_four_has_noncore_cubic

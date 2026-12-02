@@ -1,0 +1,4 @@
+complete original top-tau rank grid over the K-points pi+C<=6, k=0,1,2 84 [(4, 84)] ; all 21 five-row leading polynomials vanish exactly
+all original scalar matrix coefficient terms/hash 446 2ed38741e890b4824eae1f5a6fb0636da8e6771d7f1e5d24b4ffa27b9d965848
+top-E adjacent marked two-row full wedges cubics [True, True, True]
+top-E adjacent marked two-row full wedges quartic [True, True, True, True, True, True, True, True, True, True]

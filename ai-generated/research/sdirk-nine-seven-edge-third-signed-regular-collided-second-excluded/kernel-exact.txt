@@ -1,0 +1,1 @@
+7 complete simultaneous spectral-fibre Bezout units; 24 portable finite checks including rank accounting

@@ -1,0 +1,2 @@
+all 38 directions in the same field; mass numerator and denominator, both fourth readings, and the literal-order Gram determinant are units 1009 [1, 1, 1, 11, 24]
+all 38 directions in the same field; mass numerator and denominator, both fourth readings, and the literal-order Gram determinant are units 786433 [1, 37]

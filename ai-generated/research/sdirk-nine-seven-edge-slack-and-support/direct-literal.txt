@@ -1,0 +1,1 @@
+21 explicit 13-by-13 row-sum graph fixtures: all original half-path maxima and 70 nonzero full-ordinal off-block factorizations match

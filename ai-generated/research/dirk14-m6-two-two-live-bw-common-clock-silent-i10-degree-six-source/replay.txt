@@ -1,0 +1,9 @@
+dirk14-m6-two-two-live-bw-common-clock-silent-i10-first-exterior-tap 6
+dirk14-m6-two-two-live-bw-common-clock-silent-fourth-exterior-exclusion 6
+dirk14-m6-two-two-live-bw-common-clock-silent-j11-complete-exclusion 6
+dirk14-m6-two-two-live-bw-common-clock-silent-raw12-terminal-repeat-exclusion 6
+Verified 4 direct mathematical endpoint manifests and all entries.
+true normalized cubic fit and Q5/T degree-four sample, first post-shared G4: gcd 1, determinant checks [(101, 9, 12, 68), (1009, 713, 24, 201), (1237, 914, 913, 1037)]
+four rational-interval V4 roots with exact signs +,-,+,+,-,+; no root-count-only closure
+signed degree-six top tests = 6, physically split repeated terminal controls = 3
+Separate m-leading and R-leading drops preserve exact F degree six. Proper resultant restriction only.

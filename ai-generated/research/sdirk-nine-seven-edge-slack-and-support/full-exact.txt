@@ -1,0 +1,3 @@
+orthogonal pair H4/H5 [1, -20, 90, -140, 70] [-1, 30, -210, 560, -630, 252] full-degree Euclid mod 11 L/H4 [8, 4, 3, 1, 0]
+true two-end height profiles 21 only; all off-level counts form [7-kprime,k)
+literal phase/mask comparisons 5054

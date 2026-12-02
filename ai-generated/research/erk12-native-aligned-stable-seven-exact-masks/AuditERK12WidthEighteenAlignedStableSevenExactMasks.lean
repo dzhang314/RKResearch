@@ -1,0 +1,12 @@
+module
+
+import ERK12WidthEighteenAlignedStableSevenExactMasks
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check actual_minimum_stable_seven_unit_terminal_quintic
+#print axioms actual_minimum_stable_seven_unit_terminal_quintic
+#check actual_minimum_aligned_stable_seven_terminal_split
+#print axioms actual_minimum_aligned_stable_seven_terminal_split
+#check actual_minimum_aligned_stable_seven_exact_raw_marks
+#print axioms actual_minimum_aligned_stable_seven_exact_raw_marks

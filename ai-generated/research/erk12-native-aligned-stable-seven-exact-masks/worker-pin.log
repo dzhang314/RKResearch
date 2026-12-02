@@ -1,0 +1,61 @@
+ERK12WidthEighteenAlignedStableSevenExactMasks
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_stable_seven_unit_terminal_quintic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_aligned_stable_seven_terminal_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_aligned_stable_seven_exact_raw_marks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m3.725s
+user	0m2.325s
+sys	0m0.852s
+AuditERK12WidthEighteenAlignedStableSevenExactMasks
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_stable_seven_unit_terminal_quintic.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  {t : Fin 18} (live : b t ≠ 0) (unit : RKResearch.Certified.Graded.nodes A t = 1)
+  (same :
+    RKResearch.Certified.Graded.zeroSpace A 5 ⊓ ghostSpace b = RKResearch.Certified.Graded.zeroSpace A 6 ⊓ ghostSpace b)
+  (seven : (physicalZeroSites b).card = 7) : ∃ q ∈ RKResearch.Certified.Graded.zeroSpace A 5, q t ≠ 0
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_stable_seven_unit_terminal_quintic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_aligned_stable_seven_terminal_split.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  {t : Fin 18} (last : RKResearch.Certified.Graded.Reverse.LastActive b t)
+  (first : RKResearch.Certified.Graded.Reverse.firstSeed A b = 0)
+  (same :
+    RKResearch.Certified.Graded.zeroSpace A 5 ⊓ ghostSpace b = RKResearch.Certified.Graded.zeroSpace A 6 ⊓ ghostSpace b)
+  (seven : (physicalZeroSites b).card = 7) :
+  ∃ q ∈ RKResearch.Certified.Graded.zeroSpace A 5,
+    q t ≠ 0 ∧
+      RKResearch.Certified.Graded.Reverse.annih (RKResearch.Certified.Graded.treeSpace A 6) =
+        RKResearch.Certified.Graded.Reverse.back A b 4 ⊔ K ∙ (RKResearch.Certified.Graded.diag b) q
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_aligned_stable_seven_terminal_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_aligned_stable_seven_exact_raw_marks.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  {t : Fin 18} (last : RKResearch.Certified.Graded.Reverse.LastActive b t)
+  (first : RKResearch.Certified.Graded.Reverse.firstSeed A b = 0)
+  (same :
+    RKResearch.Certified.Graded.zeroSpace A 5 ⊓ ghostSpace b = RKResearch.Certified.Graded.zeroSpace A 6 ⊓ ghostSpace b)
+  (seven : (physicalZeroSites b).card = 7) :
+  (RKCert.Endpoint.WeightedClock.weightedSites (RKResearch.Certified.Graded.reflectedClock A)
+          (ghostRestrictRow b (RKResearch.Certified.Graded.Reverse.quadraticSeed A b))).card =
+      3 ∧
+    (RKCert.Endpoint.WeightedClock.weightedSites (RKResearch.Certified.Graded.reflectedClock A)
+          (minimumInternalH A b)).card =
+      3
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_aligned_stable_seven_exact_raw_marks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.313s
+user	0m0.864s
+sys	0m0.443s

@@ -1,0 +1,4 @@
+order	packet	manifest-sha256
+1	erk-native-actual-fixed-lobatto-grid	8c67df2c02a4a11d51869879126bde7d6f25d383f7aa2b164bb8342009b29a67
+2	erk-native-actual-stable-literal-fixed-split	a2df119c4e75514ed07b34c6381e551067e882614fa214ce2b82c28e3ea3d6c0
+3	erk-written-stable-literal-nonzero-numerator-full-exit	1db9eed4aa6a26bb90d2a9c1b12ca0aff9cb2615cc65bd8ea69dde969abe2d1e

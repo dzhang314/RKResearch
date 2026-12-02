@@ -1,0 +1,5 @@
+profile 0 ratio 7/60 -1/5 root 7/12
+profile 1 ratio 1/6 -1/6 root 1
+profile 2 ratio 1/2 -1/2 root 1
+D(7/12) 1811/20736
+D(1) 1

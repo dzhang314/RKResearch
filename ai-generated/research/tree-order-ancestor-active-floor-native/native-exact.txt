@@ -1,0 +1,11 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'RKResearch.Certified.TreeOrderAncestorRestriction.output' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.NonsingularActiveStageFloor.active_floor_ring' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.NonsingularActiveStageFloor.active_floor_field' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.NonsingularActiveStageFloor.all_ten_stage_order_eight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

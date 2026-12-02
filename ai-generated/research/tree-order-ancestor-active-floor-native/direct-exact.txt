@@ -1,0 +1,4 @@
+55 signed integer tableaux; 486 original unordered rooted trees each
+171 omitted stages; 47 retained individually zero weights; 292 retained chronological skip edges
+retained physical stage evaluations and complete tested output series agree
+pooled-cancellation counterexample: c1=c3=1, b1+b3=0, but b^T A c=1

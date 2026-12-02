@@ -1,0 +1,3 @@
+Exact normalized early rows, scalar quartic and both true mark calibrations.
+Exact return projection of S, D3 and D4 fixes q; its F=0 case is q=z.
+Exact original centered return residual: only the already-forbidden q=z can vanish.

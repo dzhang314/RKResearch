@@ -1,0 +1,13 @@
+All 35 original moving first-five scalar and marked reads are exact over Q(r,u).
+Exact Jacobi pairings through degree seven and symmetric cleared two-clock orientation of degree eleven.
+Exact inverse recovery of scalar hull, cofactor and all 7 moments with 6 prescribed proper sites.
+Exact inverse recovery of scalar hull, cofactor and all 8 moments with 7 prescribed proper sites.
+Six simple physical positive scales, exhausting the original Jacobi equation: (('.0289', '.0291'), ('.1558', '.1562'), ('.3592', '.3595'), ('.5985', '.5989'), ('.8150', '.8154'), ('.9392', '.9395'))
+Live signed quartic Gram and amplitude pivots for all six scales: [(1, 1), (1, 1), (1, 1), (1, 1), (-1, 1), (-1, 1)]
+Outward three-variable common scalar root at exact fixed opposite old data and eta=34/25; live eighth self.
+Thirteen separated sites, fourteen individual live masses, degree 13 exactness and nine height moments.
+Strict scalar order-15 sign: 1
+All 72 original actual fifth-delay reads; exact zero seventh self and two distinct physical 1 rows.
+Matched fixed old embedding -1 : all 200 rooted profile checks, live old ranks and both actual forward restores.
+Matched fixed old embedding 1 : all 200 rooted profile checks, live old ranks and both actual forward restores.
+Actual second scalar/eight root recovered by inverse K5, with live amplitude, distinct five roots and original old orientation.

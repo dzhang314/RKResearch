@@ -1,0 +1,17 @@
+physical old label 0 saturated a,b,r,j0,w0,B,delta degrees [1, 2, 1, 1, 0, 1, 3] original paid contents ['zc'] [['zc'], ['zc'], ['zu'], ['sc'], []] [['zv', 'zt', 'zc'], ['zv', 'zt'], [], ['zv', 'zc'], ['zt', 'zc']]
+source coefficient digest for five original pencils and global E parameters 0 b0f53c0f0060e0fdb62688e2615e5bc76c65bcb40e758d40b106db32f2d8859c
+complete original z-resultant and k,E fibres 233 0 [104, 96, 104, 104, 100, 104, 104, 100, 100, 104] degrees [1, 1, 2, 25, 31]
+complete original z-resultant and k,E fibres 1009 0 [104, 96, 104, 104, 100, 104, 104, 100, 100, 104] degrees [1, 1, 11, 47]
+physical old label 1 saturated a,b,r,j0,w0,B,delta degrees [1, 2, 1, 1, 0, 1, 3] original paid contents ['zc'] [['zc'], ['zc'], ['zv'], ['sc'], []] [['zu', 'zt', 'zc'], ['zu', 'zt'], [], ['zu', 'zc'], ['zt', 'zc']]
+source coefficient digest for five original pencils and global E parameters 1 3856c6a9027c889d15dbe49932443a61586dd26fa7ff5bab73d74a241a2efcbf
+complete original z-resultant and k,E fibres 233 1 [104, 96, 104, 104, 100, 104, 104, 100, 100, 104] degrees [3, 3, 9, 17, 28]
+complete original z-resultant and k,E fibres 1009 1 [104, 96, 104, 104, 100, 104, 104, 100, 100, 104] degrees [1, 4, 11, 44]
+physical old label 2 saturated a,b,r,j0,w0,B,delta degrees [1, 2, 1, 1, 0, 1, 3] original paid contents ['zc'] [['zc'], ['zc'], ['zt'], ['sc'], []] [['zu', 'zv', 'zc'], ['zu', 'zv'], [], ['zu', 'zc'], ['zv', 'zc']]
+source coefficient digest for five original pencils and global E parameters 2 cc75125ab1e0595991dad88ce81089b8e08b7fb6475cdec8c31f7c2bf73825f3
+complete original z-resultant and k,E fibres 233 2 [104, 96, 104, 104, 100, 104, 104, 100, 100, 104] degrees [5, 16, 39]
+complete original z-resultant and k,E fibres 1009 2 [104, 96, 104, 104, 100, 104, 104, 100, 100, 104] degrees [1, 1, 1, 2, 3, 4, 5, 14, 29]
+physical old label 3 saturated a,b,r,j0,w0,B,delta degrees [2, 5, 2, 4, 1, 4, 3] original paid contents [] [['zu', 'zc'], ['zv', 'zc'], ['zt', 'zc'], ['zc', 'sc'], []] [[], [], [], [], []]
+source coefficient digest for five original pencils and global E parameters 3 a84ffe8b5684dcdfba5ff636adfef8479c5b7f5e3759beabc43654f203dfb9c8
+complete original z-resultant and k,E fibres 233 3 [176, 176, 176, 176, 176, 176, 176, 176, 176, 176] degrees [38, 72]
+complete original z-resultant and k,E fibres 1009 3 [176, 176, 176, 176, 176, 176, 176, 176, 176, 176] degrees [1, 2, 107]
+complete original projection payload digest 68f24848051922b1e3af54dfd6b4e173b0b9213d8a630575ffefbf877b38a0e9

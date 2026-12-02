@@ -1,0 +1,43 @@
+physical ten-row 233 0 base/splitting degrees 1 1 all three split reciprocals, both orders
+physical ten-row 233 0 base/splitting degrees 1 2 all three split reciprocals, both orders
+physical ten-row 233 0 base/splitting degrees 2 2 all three split reciprocals, both orders
+physical ten-row 233 0 base/splitting degrees 25 50 all three split reciprocals, both orders
+physical ten-row 233 0 base/splitting degrees 31 62 all three split reciprocals, both orders
+complete physical coincidence 233 0 60 7585d972b08ed3a257097a35ebcaae8518f29656a0acaf39165762a9b93e4466
+physical ten-row 233 1 base/splitting degrees 3 3 all three split reciprocals, both orders
+physical ten-row 233 1 base/splitting degrees 3 3 all three split reciprocals, both orders
+physical ten-row 233 1 base/splitting degrees 9 18 all three split reciprocals, both orders
+physical ten-row 233 1 base/splitting degrees 17 17 all three split reciprocals, both orders
+physical ten-row 233 1 base/splitting degrees 28 56 all three split reciprocals, both orders
+complete physical coincidence 233 1 60 075fdeb7cc1f429e80b5f7038e1159b285905faf2a2f119094031c9238816639
+physical ten-row 233 2 base/splitting degrees 5 10 all three split reciprocals, both orders
+physical ten-row 233 2 base/splitting degrees 16 16 all three split reciprocals, both orders
+physical ten-row 233 2 base/splitting degrees 39 78 all three split reciprocals, both orders
+complete physical coincidence 233 2 60 08a6180a52605b468074c1fe6a3447085584d1132924b16d438395ac1c7d59d0
+physical ten-row 233 3 base/splitting degrees 38 38 all three split reciprocals, both orders
+physical ten-row 233 3 base/splitting degrees 72 72 all three split reciprocals, both orders
+complete physical coincidence 233 3 110 f95017c3a74911b56e316fa2fa85501420d5b4c820e2676448c4f8edcf6115ad
+physical ten-row 1009 0 base/splitting degrees 1 1 all three split reciprocals, both orders
+physical ten-row 1009 0 base/splitting degrees 1 1 all three split reciprocals, both orders
+physical ten-row 1009 0 base/splitting degrees 11 22 all three split reciprocals, both orders
+physical ten-row 1009 0 base/splitting degrees 47 47 all three split reciprocals, both orders
+complete physical coincidence 1009 0 60 efa0a14b8b572d6d466ab3ea8216dbe16f21db893b064cef8c353973ae9c3c54
+physical ten-row 1009 1 base/splitting degrees 1 2 all three split reciprocals, both orders
+physical ten-row 1009 1 base/splitting degrees 4 8 all three split reciprocals, both orders
+physical ten-row 1009 1 base/splitting degrees 11 11 all three split reciprocals, both orders
+physical ten-row 1009 1 base/splitting degrees 44 88 all three split reciprocals, both orders
+complete physical coincidence 1009 1 60 0b8076995b0903f6b5ce1f580d7f4b8a646613734c2865ac9591dbf0df662ebc
+physical ten-row 1009 2 base/splitting degrees 1 2 all three split reciprocals, both orders
+physical ten-row 1009 2 base/splitting degrees 1 2 all three split reciprocals, both orders
+physical ten-row 1009 2 base/splitting degrees 1 2 all three split reciprocals, both orders
+physical ten-row 1009 2 base/splitting degrees 2 4 all three split reciprocals, both orders
+physical ten-row 1009 2 base/splitting degrees 3 6 all three split reciprocals, both orders
+physical ten-row 1009 2 base/splitting degrees 4 4 all three split reciprocals, both orders
+physical ten-row 1009 2 base/splitting degrees 5 5 all three split reciprocals, both orders
+physical ten-row 1009 2 base/splitting degrees 14 28 all three split reciprocals, both orders
+physical ten-row 1009 2 base/splitting degrees 29 29 all three split reciprocals, both orders
+complete physical coincidence 1009 2 60 567e83dea72e788c159bd4d7adcb02137a176edfc38ad09dc6afee5a760181b8
+physical ten-row 1009 3 base/splitting degrees 1 1 all three split reciprocals, both orders
+physical ten-row 1009 3 base/splitting degrees 2 4 all three split reciprocals, both orders
+physical ten-row 1009 3 base/splitting degrees 107 107 all three split reciprocals, both orders
+complete physical coincidence 1009 3 110 584245c43473c6e7a969b14db12f6eabc96736ff5d98a9cb34529923a5b381bc

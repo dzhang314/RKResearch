@@ -1,0 +1,9 @@
+entire fourth quadratic, all poles checked and two original fifth-split slopes vetoed 233 label 0 degrees [1, 1, 2, 25, 31]
+entire fourth quadratic, all poles checked and two original fifth-split slopes vetoed 233 label 1 degrees [3, 3, 9, 17, 28]
+entire fourth quadratic, all poles checked and two original fifth-split slopes vetoed 233 label 2 degrees [5, 16, 39]
+entire fourth quadratic, all poles checked and two original fifth-split slopes vetoed 233 label 3 degrees [38, 72]
+entire fourth quadratic, all poles checked and two original fifth-split slopes vetoed 1009 label 0 degrees [1, 1, 11, 47]
+entire fourth quadratic, all poles checked and two original fifth-split slopes vetoed 1009 label 1 degrees [1, 4, 11, 44]
+entire fourth quadratic, all poles checked and two original fifth-split slopes vetoed 1009 label 2 degrees [1, 1, 1, 2, 3, 4, 5, 14, 29]
+entire fourth quadratic, all poles checked and two original fifth-split slopes vetoed 1009 label 3 degrees [1, 2, 107]
+full original rank/square after split-free reduction 60ba7efa5d44539d6f77914be3b1b352716c5e7869712489504c1a498620f137

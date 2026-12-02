@@ -1,0 +1,26 @@
+Exact live rank-five ninth at c=14/15; actual ten target reads, full feature row rank and live self.
+Exact dirty quotient eta=-14/69; its regular pure tenth contact has only the two inherited double roots.
+y=2/5: both actual old decoders pass; all 200 original trees; F4..F8=(1, 2, 4, 5, 7); nonzero lambda=-11620/2673.
+Exact rational thirteen-site quadrature through degree thirteen, all physical measured weights live.
+Actual 20-row lower triangular fold, both printed vectors, three-axis H/S flag and six raw pairings.
+Strict order-13 failure: original defect of c^2 A(c^9) in (14500,14501)/10^12.
+Guarded three-variable real contraction: displacement < radius/16 and derivative sup norm < 1/16.
+Exact scalar attachment: thirteen live sites/weights, all true sixth prints, and the nonpolar second-defect pencil.
+All eight original reverse rows paid, including the literal Xh read and the live final fifth-degree null.
+Literal real twenty-stage lower triangular tableau, actual row sums, and both original printed vectors.
+Strict original order-14 c^2 A(c^10) defect equals kappa and lies in (-1013,-1011)/10^12.
+Original rooted grade 1 cumulative 1
+Original rooted grade 2 cumulative 2
+Original rooted grade 3 cumulative 4
+Original rooted grade 4 cumulative 8
+Original rooted grade 5 cumulative 17
+Original rooted grade 6 cumulative 37
+Original rooted grade 7 cumulative 85
+Original rooted grade 8 cumulative 200
+Original rooted grade 9 cumulative 486
+Original rooted grade 10 cumulative 1205
+Original rooted grade 11 cumulative 3047
+Original rooted grade 12 cumulative 7813
+Original rooted grade 13 cumulative 20299
+All 1105 original measured stage profiles through size 7 also independently enclosed.
+All 20299 literal original order conditions through 13 outward enclosed with absolute defect < 10^-25.

@@ -1,0 +1,70 @@
+ERK12WidthEighteenCyclicPenultimateAxis
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_cyclic_seed_null_axis_grade_nine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_cyclic_penultimate_seed_null_aligns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_cyclic_physical_last_two_residual_live' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.072s
+user	0m1.310s
+sys	0m0.750s
+AuditERK12WidthEighteenCyclicPenultimateAxis
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_cyclic_seed_null_axis_grade_nine.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (noEigen :
+    ∀ (a : K),
+      (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.firstSeed A b) ≠
+        a • RKResearch.Certified.Graded.Reverse.firstSeed A b)
+  (escape :
+    ¬Submodule.map (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.back A b 1) ≤
+        RKResearch.Certified.Graded.Reverse.back A b 1)
+  {i : Fin 18} (quiet : RKResearch.Certified.Graded.Reverse.firstSeed A b i = 0) :
+  RKResearch.Certified.Graded.Reverse.coordinate i ∈ RKResearch.Certified.Graded.treeSpace A 9
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_cyclic_penultimate_seed_null_aligns.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (noEigen :
+    ∀ (a : K),
+      (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.firstSeed A b) ≠
+        a • RKResearch.Certified.Graded.Reverse.firstSeed A b)
+  (escape :
+    ¬Submodule.map (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.back A b 1) ≤
+        RKResearch.Certified.Graded.Reverse.back A b 1)
+  (quiet : RKResearch.Certified.Graded.Reverse.firstSeed A b penultimate18 = 0) : AlignedOrdinaryTwelveWidthEighteen K
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_cyclic_physical_last_two_residual_live.{u_1}
+  {K : Type u_1} [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (noEigen :
+    ∀ (a : K),
+      (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.firstSeed A b) ≠
+        a • RKResearch.Certified.Graded.Reverse.firstSeed A b)
+  (escape :
+    ¬Submodule.map (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.back A b 1) ≤
+        RKResearch.Certified.Graded.Reverse.back A b 1)
+  (no : ¬AlignedOrdinaryTwelveWidthEighteen K) :
+  RKResearch.Certified.Graded.Reverse.firstSeed A b penultimate18 ≠ 0 ∧
+    RKResearch.Certified.Graded.Reverse.firstSeed A b (Fin.last 17) ≠ 0
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_cyclic_seed_null_axis_grade_nine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_cyclic_penultimate_seed_null_aligns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_cyclic_physical_last_two_residual_live' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.339s
+user	0m0.957s
+sys	0m0.370s

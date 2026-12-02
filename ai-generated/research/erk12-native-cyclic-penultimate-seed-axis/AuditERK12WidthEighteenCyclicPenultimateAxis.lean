@@ -1,0 +1,12 @@
+module
+
+import ERK12WidthEighteenCyclicPenultimateAxis
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check actual_minimum_cyclic_seed_null_axis_grade_nine
+#check actual_minimum_cyclic_penultimate_seed_null_aligns
+#check actual_minimum_cyclic_physical_last_two_residual_live
+#print axioms actual_minimum_cyclic_seed_null_axis_grade_nine
+#print axioms actual_minimum_cyclic_penultimate_seed_null_aligns
+#print axioms actual_minimum_cyclic_physical_last_two_residual_live

@@ -1,0 +1,17 @@
+dirk14-m6-original-low-core-exits 8
+dirk14-m6-one-two-zero-bw-nonlocal-saturated-head-fit 6
+dirk14-m6-one-two-zero-bw-h2-canceled-origin-unheaded-offgrid 6
+dirk14-m6-one-two-zero-bw-h2-offgrid-balanced-complement 6
+Verified 4 direct mathematical endpoint manifests and all entries.
+1237 linear/pair five-site and homogeneous/affine four-site guards 186 751 569 1069
+1237 balanced late affine-rank and Mobius denominator guards 114 452
+1237 canceled-core specialized high guards 1208 9 1006 427 479
+1361 linear/pair five-site and homogeneous/affine four-site guards 1091 155 997 1162
+1361 balanced late affine-rank and Mobius denominator guards 479 1347
+1361 canceled-core specialized high guards 838 871 330 369 255
+202751 linear/pair five-site and homogeneous/affine four-site guards 39458 13663 26933 43932
+202751 balanced late affine-rank and Mobius denominator guards 45339 171344
+202751 canceled-core specialized high guards 59654 65444 168710 86244 88175
+202987 linear/pair five-site and homogeneous/affine four-site guards 28187 32264 106609 55203
+202987 balanced late affine-rank and Mobius denominator guards 84808 180565
+202987 canceled-core specialized high guards 85405 67307 46751 128192 81695

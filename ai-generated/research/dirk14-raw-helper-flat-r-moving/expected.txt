@@ -1,0 +1,4 @@
+Original first-three affine read identities hold for the true rational trap-locked moving shape.
+Exact dependency (1+S') B2=S^2+lambda B1 uses the original scalar and shifted-H helper compositions.
+The actual live separated quintic point has nonzero excess derivative and nonzero 1+S'.
+One actual moving head parameter is earned near the positive grade-nine-flat fixture.

@@ -1,0 +1,12 @@
+module
+
+import RKSmallClockHeadSupport
+
+open RKResearch.Certified.Graded.HeadFiber
+
+#check clock_fibre_pairing_zero_of_paid_band
+#check balanced_clock_support_two_per_fibre
+#check short_supported_clock_head_annihilator_zero
+#print axioms clock_fibre_pairing_zero_of_paid_band
+#print axioms balanced_clock_support_two_per_fibre
+#print axioms short_supported_clock_head_annihilator_zero

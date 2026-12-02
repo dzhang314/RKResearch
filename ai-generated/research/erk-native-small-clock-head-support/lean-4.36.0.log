@@ -1,0 +1,48 @@
+RKSmallClockHeadSupport
+'RKResearch.Certified.Graded.HeadFiber.clock_fibre_pairing_zero_of_paid_band' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.HeadFiber.balanced_clock_support_two_per_fibre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.HeadFiber.short_supported_clock_head_annihilator_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.040s
+user	0m1.485s
+sys	0m0.550s
+AuditRKSmallClockHeadSupport
+RKResearch.Certified.Graded.HeadFiber.clock_fibre_pairing_zero_of_paid_band.{u_1} {K : Type u_1} [Field K] {s m : ℕ}
+  {c h w : Fin s → K} (few : (RKCert.Endpoint.WeightedClock.weightedSites c h).card ≤ m)
+  (pay :
+    ∀ (P : Polynomial K),
+      P.natDegree < m → (RKResearch.Certified.Graded.row h) ((RKCert.Endpoint.weightedEval c w) P) = 0)
+  (x : K) (hx : x ∈ RKCert.Endpoint.WeightedClock.weightedSites c h) :
+  (RKResearch.Certified.Graded.row (RKCert.Endpoint.blockMask c x h)) w = 0
+RKResearch.Certified.Graded.HeadFiber.balanced_clock_support_two_per_fibre.{u_1} {K : Type u_1} [Field K] {s : ℕ}
+  {c h : Fin s → K}
+  (balanced :
+    ∀ x ∈ RKCert.Endpoint.WeightedClock.weightedSites c h,
+      (RKResearch.Certified.Graded.row (RKCert.Endpoint.blockMask c x h)) 1 = 0) :
+  2 * (RKCert.Endpoint.WeightedClock.weightedSites c h).card ≤ (physicalSupport h).card
+RKResearch.Certified.Graded.HeadFiber.short_supported_clock_head_annihilator_zero.{u_1} {K : Type u_1} [Field K] {s : ℕ}
+  {c h w : Fin s → K} {V : Submodule K (Fin s → K)} (ann : h ∈ RKResearch.Certified.Graded.Reverse.annih V)
+  (short : (physicalSupport h).card ≤ 5)
+  (scalar : ∀ (P : Polynomial K), P.natDegree < 5 → (RKCert.Endpoint.weightedEval c 1) P ∈ V)
+  (head : ∀ (P : Polynomial K), P.natDegree < 2 → (RKCert.Endpoint.weightedEval c w) P ∈ V)
+  (localTrace : ∀ (x : K), ∀ v ∈ V, ∃ a b, ∀ (i : Fin s), c i = x → h i ≠ 0 → v i = a + b * w i)
+  (fibre : ∀ (x : K) (v : Fin s → K), ∃ u ∈ V, ∀ (i : Fin s), c i = x → u i = v i) : h = 0
+'RKResearch.Certified.Graded.HeadFiber.clock_fibre_pairing_zero_of_paid_band' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.HeadFiber.balanced_clock_support_two_per_fibre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.HeadFiber.short_supported_clock_head_annihilator_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m0.968s
+user	0m0.676s
+sys	0m0.290s

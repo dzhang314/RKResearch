@@ -1,0 +1,71 @@
+ERK12WidthEighteenCyclicCommonActiveOrigin
+ERK12WidthEighteenCyclicCommonActiveOrigin.lean:122:21: warning: `Module.End.one_apply` has been deprecated: Use `one_apply_eq_self` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : One F} [self : IsOneApplyEqSelf F]
+    (x : α), 1 x = x
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M] (x : M), 1 x = x
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.one_apply` to `one_apply_eq_self x`).
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.active_origin_cubic_trace_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.active_origin_length_ge_three_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.956s
+user	0m1.451s
+sys	0m0.496s
+AuditERK12WidthEighteenCyclicCommonActiveOrigin
+RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.active_origin_cubic_trace_false.{u_1}
+  {K : Type u_1} [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (nonaligned : RKResearch.Certified.Graded.Reverse.firstSeed A b ≠ 0)
+  (noEigen :
+    ∀ (a : K),
+      (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.firstSeed A b) ≠
+        a • RKResearch.Certified.Graded.Reverse.firstSeed A b)
+  (escape :
+    ¬Submodule.map (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.back A b 1) ≤
+        RKResearch.Certified.Graded.Reverse.back A b 1)
+  {r : ℕ} (r3 : 3 ≤ r) {U : Submodule K (Fin 18 → K)} {w : Fin 18 → K} (M : CyclicActualHeadFrame A b r U w)
+  (active0 : RKResearch.Certified.Graded.Reverse.firstSeed A b 0 ≠ 0) {v : Fin 18 → K}
+  (v4 : v ∈ RKResearch.Certified.Graded.zeroSpace A 4) (off : v ∉ U) {R : Polynomial K} (rd : R.natDegree ≤ 3)
+  (fit :
+    ∀ (i : Fin 18),
+      RKResearch.Certified.Graded.Reverse.firstSeed A b i ≠ 0 →
+        v i = Polynomial.eval (RKResearch.Certified.Graded.nodes A i) R)
+  (paid :
+    ∀ (k : Fin 3),
+      (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.nodes A) ^ ↑k) v ∈
+        RKResearch.Certified.Graded.zeroSpace A 5) :
+  False
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.active_origin_cubic_trace_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.active_origin_length_ge_three_false.{u_1}
+  {K : Type u_1} [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (nonaligned : RKResearch.Certified.Graded.Reverse.firstSeed A b ≠ 0)
+  (noEigen :
+    ∀ (a : K),
+      (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.firstSeed A b) ≠
+        a • RKResearch.Certified.Graded.Reverse.firstSeed A b)
+  (escape :
+    ¬Submodule.map (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.back A b 1) ≤
+        RKResearch.Certified.Graded.Reverse.back A b 1)
+  {r : ℕ} (r3 : 3 ≤ r) {U : Submodule K (Fin 18 → K)} {w : Fin 18 → K} (M : CyclicActualHeadFrame A b r U w)
+  (active0 : RKResearch.Certified.Graded.Reverse.firstSeed A b 0 ≠ 0) : False
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.active_origin_length_ge_three_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.309s
+user	0m0.942s
+sys	0m0.362s

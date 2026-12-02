@@ -1,0 +1,7 @@
+# Active physical origin excludes cyclic head lengths three through five
+
+In either actual original raw mask, for a strict width-eighteen order-twelve tableau of minimum cyclic form over a characteristic-zero field, if the original first residual is nonzero at the physical origin, the head length is less than three.
+
+For an actual off-core cubic, its active scalar trace has degree at most three and the original origin forces its constant coefficient to vanish. Factoring out \(X\) leaves a quadratic for the three genuine forward marks of exponents zero through two. The first dormant physical row detects it by three shifted primitive moments. At length four the cubic follows from the literal single-core advance. At length three without such a cubic, the genuine quartic space pays both the head and its ordinary clock multiple. At least six distinct active clocks force the head's scalar trace to have degree at most three, and the two actual quartic inputs pay the same three pure fifth-grade marks. Length five was already excluded in both masks.
+
+The active-origin condition refers only to the original first reflected residual, not to a choice of representative or pooled weight. Length two and cases with zero first residual at the original origin are not covered by this module. Source and fresh import passed Lean 4.36.0 (1.956s/1.309s), standard axioms only for both fresh endpoints. Replay after the separately sealed CommonHigh source.

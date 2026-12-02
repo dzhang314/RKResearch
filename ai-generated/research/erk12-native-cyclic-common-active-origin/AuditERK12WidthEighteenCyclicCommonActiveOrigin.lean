@@ -1,0 +1,10 @@
+module
+
+import ERK12WidthEighteenCyclicCommonActiveOrigin
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check CyclicActualHeadFrame.active_origin_cubic_trace_false
+#print axioms CyclicActualHeadFrame.active_origin_cubic_trace_false
+#check CyclicActualHeadFrame.active_origin_length_ge_three_false
+#print axioms CyclicActualHeadFrame.active_origin_length_ge_three_false

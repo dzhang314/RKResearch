@@ -1,0 +1,7 @@
+module
+public import ERKDeadColumnAlignment
+open RKResearch.Certified.Graded.Reverse
+#check strict_move_unused_stage_last
+#check strict_unused_live_unit_aligns
+#print axioms strict_move_unused_stage_last
+#print axioms strict_unused_live_unit_aligns

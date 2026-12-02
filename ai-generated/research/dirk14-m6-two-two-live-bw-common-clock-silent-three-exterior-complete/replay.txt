@@ -1,0 +1,11 @@
+dirk14-m6-two-two-live-bw-common-clock-silent-fourth-inverse-contact 6
+dirk14-m6-two-two-live-bw-common-clock-silent-fourth-exterior-exclusion 6
+dirk14-m6-two-two-live-bw-common-clock-silent-raw13-terminal-repeat-exclusion 6
+dirk14-m6-two-two-live-bw-common-clock-silent-raw12-terminal-repeat-exclusion 6
+dirk14-m6-two-two-live-bw-common-clock-silent-eigenline-quotient-exclusion 8
+dirk14-m6-two-two-live-bw-gram-formal-clean-profile 6
+Verified 6 direct mathematical endpoint manifests and all entries.
+9 exact ordinary primitive commutations; input degrees 0 through 6
+56 exact signed controls: affine source, physical first diagonal/clock, and weighted four-point cubic
+[(81, 15), (27, 3), (81, 15)]: all-distinct, actual raw12 inverse zero, actual later raw11 inverse zero
+Each late control pays genuine prefix identities or exits at a named inconsistent read.

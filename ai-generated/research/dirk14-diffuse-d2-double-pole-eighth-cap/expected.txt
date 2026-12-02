@@ -1,0 +1,3 @@
+The literal seven has four independently generated grade-nine polynomial numerators and live quartic reciprocal interpolation.
+Hermite remainders for all four true inputs and the exact critical-point leading cancellation passed.
+The true eighth self-correction has the nonzero moment determinant away from 0 and zeta; equal cofactor then forces a seventh proper root of the degree-six error hull.

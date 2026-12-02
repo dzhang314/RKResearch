@@ -1,0 +1,38 @@
+ERK12WidthEighteenMinimumStableOriginExit
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_aligned_stable_high_zeros_positive_origin_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_aligned_stable_six_raw_origin_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.437s
+user	0m1.038s
+sys	0m0.371s
+AuditERK12WidthEighteenMinimumStableOriginExit
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_aligned_stable_high_zeros_positive_origin_false.{u_1}
+  {K : Type u_1} [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (first : RKResearch.Certified.Graded.Reverse.firstSeed A b = 0)
+  (same :
+    RKResearch.Certified.Graded.zeroSpace A 5 ⊓ ghostSpace b = RKResearch.Certified.Graded.zeroSpace A 6 ⊓ ghostSpace b)
+  (many : 6 ≤ (physicalZeroSites b).card)
+  (debit : WidthGhostRank A b 6 < Module.finrank K ↥(ghostSpace b ⊓ RKResearch.Certified.Graded.treeSpace A 6)) : False
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_aligned_stable_high_zeros_positive_origin_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_aligned_stable_six_raw_origin_free.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (first : RKResearch.Certified.Graded.Reverse.firstSeed A b = 0)
+  (same :
+    RKResearch.Certified.Graded.zeroSpace A 5 ⊓ ghostSpace b = RKResearch.Certified.Graded.zeroSpace A 6 ⊓ ghostSpace b)
+  (six : (physicalZeroSites b).card = 6) :
+  ghostSpace b ⊓ RKResearch.Certified.Graded.treeSpace A 6 = RKResearch.Certified.Graded.zeroSpace A 6 ⊓ ghostSpace b
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_aligned_stable_six_raw_origin_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.307s
+user	0m0.860s
+sys	0m0.420s

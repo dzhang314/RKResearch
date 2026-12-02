@@ -1,0 +1,7 @@
+module
+import ERK12WidthEighteenMinimumStableOriginExit
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+#check actual_minimum_aligned_stable_high_zeros_positive_origin_false
+#print axioms actual_minimum_aligned_stable_high_zeros_positive_origin_false
+#check actual_minimum_aligned_stable_six_raw_origin_free
+#print axioms actual_minimum_aligned_stable_six_raw_origin_free

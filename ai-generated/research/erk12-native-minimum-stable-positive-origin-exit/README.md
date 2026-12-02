@@ -1,0 +1,3 @@
+# A stable aligned minimum chart with six zeros is origin-free
+
+Over characteristic-zero fields, original strict width eighteen, ordinary order twelve, pure sextic rank six, first adjoint alignment, stable raw quintic/sextic kernel, and at least six original physical zero output weights are incompatible with a positive numerical-to-pure raw sextic origin debit. Equivalently in the exact-six remainder, the genuine raw numerical E6 equals the raw pure F6 (no additional origin direction). This does not exclude exact six or improve a global stage bound. The actual Newton contradiction is transferred through the paid retained suffix; unit peers are permitted and no ordered-field claim is used. Exact source/fresh 1.437s/1.307s Lean 4.36.0, both endpoint axioms standard only.

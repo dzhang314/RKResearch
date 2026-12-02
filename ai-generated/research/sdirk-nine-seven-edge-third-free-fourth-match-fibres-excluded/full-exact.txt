@@ -1,0 +1,11 @@
+two genuine split/Gram linear equations incompatible; complete place 233 match 0 all component degrees [1, 3, 19, 27] unit receipts 4
+two genuine split/Gram linear equations incompatible; complete place 233 match 1 all component degrees [1, 14, 16, 19] unit receipts 4
+two genuine split/Gram linear equations incompatible; complete place 233 match 2 all component degrees [1, 1, 1, 2, 4, 18, 23] unit receipts 7
+two genuine split/Gram linear equations incompatible; complete place 233 match 3 all component degrees [1, 69] unit receipts 2
+two genuine split/Gram linear equations incompatible; complete place 233 match 4 all component degrees [6, 24] unit receipts 2
+two genuine split/Gram linear equations incompatible; complete place 1009 match 0 all component degrees [1, 5, 44] unit receipts 3
+two genuine split/Gram linear equations incompatible; complete place 1009 match 1 all component degrees [1, 8, 12, 13, 16] unit receipts 5
+two genuine split/Gram linear equations incompatible; complete place 1009 match 2 all component degrees [2, 13, 17, 18] unit receipts 4
+two genuine split/Gram linear equations incompatible; complete place 1009 match 3 all component degrees [2, 68] unit receipts 2
+two genuine split/Gram linear equations incompatible; complete place 1009 match 4 all component degrees [30] unit receipts 1
+independent complete residue placements, 250 algebraic degrees each; exact square unit archive 36906b231ed9951d7cc2198de9e9f6e2fc985bc1202969c46300a080cbbb8caa

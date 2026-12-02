@@ -1,0 +1,10 @@
+literal head taps, separate individual R₂ cardinals and original F₃² in every marked component 233 0 50 454afdd373e07bcbffff792bfa0218b1769de89b282c5bd0429b9f938feb476d
+literal head taps, separate individual R₂ cardinals and original F₃² in every marked component 233 1 50 3ccb90312e4214fddfb8cb98398f6d2dcc30121daf97da0d0ecbd1c86904d4bf
+literal head taps, separate individual R₂ cardinals and original F₃² in every marked component 233 2 50 9c3f58f428cf313d675d67579726e801839afd6d4423e24013f110a4e9b1a1fa
+literal head taps, separate individual R₂ cardinals and original F₃² in every marked component 233 3 70 bfbc33efde7bff6c4c36cd160c2739b48ef4b43bed23ed5a4a35db36abe5cd16
+literal head taps, separate individual R₂ cardinals and original F₃² in every marked component 233 4 30 aa061cea3eaa8a95ca5187f2db204561de8af4d3faa312d0292a00fdb5e45122
+literal head taps, separate individual R₂ cardinals and original F₃² in every marked component 1009 0 50 239aed47fe9312eebef576d15fe0272960a139afba4e09fd36e76259de7721a3
+literal head taps, separate individual R₂ cardinals and original F₃² in every marked component 1009 1 50 9a205a735f165f1f4c5c94443ce983b31c03edfd549d8c0fddc9a0a12a4b39e5
+literal head taps, separate individual R₂ cardinals and original F₃² in every marked component 1009 2 50 271a0a95c706d606c774667721c1cbbe2ca05fcb79a75e2c82323853932d7cab
+literal head taps, separate individual R₂ cardinals and original F₃² in every marked component 1009 3 70 f4f5c0ab7f474c3d539752b3603300e39e7d3381da461424dc022836521c557a
+literal head taps, separate individual R₂ cardinals and original F₃² in every marked component 1009 4 30 7b19616f511829c715c3960ac32b09b63756aeac6c858866a1136e964a4b0fc6

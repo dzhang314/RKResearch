@@ -1,0 +1,1 @@
+34 physical finite unit occurrences; 34 distinct normalized polynomial Bezout receipts; 140 bounded evaluation blocks (complete product degrees, each < its prime)

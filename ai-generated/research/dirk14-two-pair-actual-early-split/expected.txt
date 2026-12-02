@@ -1,0 +1,4 @@
+Exact proper shape has live primitive rank and a genuinely free unequal-height contact at the first proper label.
+Literal orientation +1 and split-height multiple 2: all 70 exact checks, live Q2, both true cubic drops, zero seventh self and unequal raw heights.
+Literal orientation -1 and split-height multiple 2: all 70 exact checks, live Q2, both true cubic drops, zero seventh self and unequal raw heights.
+Literal orientation +1 and split-height multiple 3: all 70 exact checks, live Q2, both true cubic drops, zero seventh self and unequal raw heights.

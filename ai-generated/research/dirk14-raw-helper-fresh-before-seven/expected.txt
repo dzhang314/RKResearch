@@ -1,0 +1,5 @@
+Identified simple cubic real root; exactly separated w,z and nonzero fresh h, excess e, and K(w).
+Actual scalar helper/fresh hulls, affine first, invariant second and independent raw r-column gates all hold in the cubic field.
+Seven actual reverse rows with signed equal trap weights -2,-2; fresh proper precedes genuine zero helper.
+All 42 original D0..D5, 21 original marked inputs and the literal transported r column at each settled receiver rechecked.
+The unresolved first r discrepancies, its future return, signed scalar attachment and full order are outside the claim.

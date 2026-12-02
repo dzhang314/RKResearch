@@ -1,0 +1,8 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-solitary-gap-exclusion 8
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-signed-nongrid-raw-ingress 6
+Verified 2 direct mathematical endpoint manifests and all entries.
+1237 360 ordered quartets; 720 literal family roots; 1080 other algebraic opening roots; paired signed determinant norm 68
+202751 360 ordered quartets; 720 literal family roots; 1080 other algebraic opening roots; paired signed determinant norm 157078
+202987 360 ordered quartets; 720 literal family roots; 1080 other algebraic opening roots; paired signed determinant norm 165794
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-solitary-gap-exclusion exact replay byte-matched
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-signed-nongrid-raw-ingress exact replay byte-matched

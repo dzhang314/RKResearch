@@ -1,0 +1,3 @@
+Two outward literal rooted checks: 3047 through 11 each; 2880 separate failures among the 4766 order-12 shapes
+First original order-12 failure: [[[[[[[[[[[[]]]]]]]]]]]]
+Elementary weight minus target: [1.30830061851856449956875608531e-6 +/- 3.15e-36]

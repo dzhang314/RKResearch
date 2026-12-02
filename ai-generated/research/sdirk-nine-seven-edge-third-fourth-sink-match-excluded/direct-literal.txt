@@ -1,0 +1,4 @@
+233 all physical 48 cubic-row coefficients by 15 unisolvent unordered second pairs, each on a 2 by 2 grid of genuine fourth mates/free fifth constants using seven individual mass solves
+233 all 24-square four-row multiplier matrices singular at required product and at least one nonsingular at product+1; opposite fifth pencil and 5 true quartics under both literal second orders, (base, absolute) degrees [(1, 2), (2, 2), (3, 6), (114, 114)]
+65537 all physical 48 cubic-row coefficients by 15 unisolvent unordered second pairs, each on a 2 by 2 grid of genuine fourth mates/free fifth constants using seven individual mass solves
+65537 all 24-square four-row multiplier matrices singular at required product and at least one nonsingular at product+1; opposite fifth pencil and 5 true quartics under both literal second orders, (base, absolute) degrees [(1, 2), (2, 2), (4, 8), (5, 10), (8, 8), (22, 44), (78, 156)]

@@ -1,0 +1,8 @@
+original divided six by eight sections in (r,tau,eta) order, [total degree, product degree] at each fifth power [[[2, 1], [1, 1]], [[2, 1], [1, 1]], [[4, 3], [3, 3]], [[4, 2], [3, 2]], [[2, 1], [1, 1]], [[2, 1], [1, 1]]]
+all original fourth/third degree A(z)+zB(z) top rows vanish; 70 Dixon templates with 12 fifth-marked factors per gate; 1800 cap
+original 48 Hermite row entries (terms, sha256) 300 f1b1206129cea1dacc9db2244a86fda823e61abdff124c3499065aeb0ae95ed4
+233 original 1800 cap attained, first two full product-leading polynomials relatively prime (degrees) 12 18
+233 necessary residue resultants [1800, 1584, 1800] joint squarefree degree 120; field degrees [1, 2, 3, 114]
+65537 original 1800 cap attained, first two full product-leading polynomials relatively prime (degrees) 12 18
+65537 necessary residue resultants [1800, 1584, 1800] joint squarefree degree 120; field degrees [1, 2, 4, 5, 8, 22, 78]
+all reduced physical rows and projection supports 41d9e6457686b6992dd71ec47e9cf18000746c9d2e7851b5a91860f244891299

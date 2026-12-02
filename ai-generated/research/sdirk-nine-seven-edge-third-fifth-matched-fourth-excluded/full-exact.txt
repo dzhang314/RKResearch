@@ -1,0 +1,3 @@
+complete original rank/square veto, signed beta and split reciprocal unrestricted, full degrees 233 [2, 4, 9, 105]
+complete original rank/square veto, signed beta and split reciprocal unrestricted, full degrees 1009 [2, 4, 44, 70]
+full square/individual-mass evidence a0f09a3deee7478255b91a5a430220d4a430a33b51b9c98de82175e26e30fe06

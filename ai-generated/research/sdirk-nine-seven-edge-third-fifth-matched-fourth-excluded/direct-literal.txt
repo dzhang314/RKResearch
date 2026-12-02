@@ -1,0 +1,10 @@
+physical equal-site fourth and fifth are two actual rows 233 2 both fourth orders, full two-slope veto
+physical equal-site fourth and fifth are two actual rows 233 4 both fourth orders, full two-slope veto
+physical equal-site fourth and fifth are two actual rows 233 9 both fourth orders, full two-slope veto
+physical equal-site fourth and fifth are two actual rows 233 105 both fourth orders, full two-slope veto
+complete second literal degree 120 233 4cede80b383f77bc5df9cd4d53e899f80718ae5458998168623036c034719174
+physical equal-site fourth and fifth are two actual rows 1009 2 both fourth orders, full two-slope veto
+physical equal-site fourth and fifth are two actual rows 1009 4 both fourth orders, full two-slope veto
+physical equal-site fourth and fifth are two actual rows 1009 44 both fourth orders, full two-slope veto
+physical equal-site fourth and fifth are two actual rows 1009 70 both fourth orders, full two-slope veto
+complete second literal degree 120 1009 421d598fe1e476f68804f59761245f10ff959a1b944c552c31f54c3c16739319

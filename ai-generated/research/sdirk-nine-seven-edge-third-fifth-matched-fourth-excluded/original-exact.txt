@@ -1,0 +1,6 @@
+original coprime cubic z calibration; physical row contents [[3, ['zo4', 'r0']], [3, ['zo4', 'r1']], [3, ['zo4', 'r2']], [7, ['r3']], [3, ['sc', 'r4']], [2, []]] actual minors [['zo0', 'zo1', 'zo2'], [], [], ['zo0', 'zo1', 'zo4'], ['zo0', 'zo1', 'eta'], [], ['zo0', 'zo2', 'zo4'], ['zo0', 'zo2', 'eta'], [], ['zo0', 'zo4', 'eta'], ['zo1', 'zo2', 'zo4'], ['zo1', 'zo2', 'eta'], [], ['zo1', 'zo4', 'eta'], ['zo2', 'zo4', 'eta']]
+all five s coefficients have the same original r degrees [27, 24, 24, 27, 27, 24, 27, 27, 24, 27, 27, 27, 24, 27, 27]
+all original coefficient and calibration digest 48adf6af25aeac858e7733201f3fca15a7492354e230b77613a6b8fe60fe8a6b
+unit original/padded r-leading degree 204; all 105 same-point projections, complete cubic z and linear s 233 [2, 4, 9, 105]
+unit original/padded r-leading degree 204; all 105 same-point projections, complete cubic z and linear s 1009 [2, 4, 44, 70]
+all resultant data digest 6bbd62acc77f617ee7a34e6519aa3d57f566eb0a2ce76c3f8c8e4d7518177370

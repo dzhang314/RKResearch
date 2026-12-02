@@ -1,0 +1,3 @@
+original merged clock (at places) [188, 836] all five full cubic-row scalar terms/hash 114 f2bd18528858cef096051d6d0472beaf2a1a98c2461f2223309b3a2c0ce103b9
+both individual projective infinities have unit affine gcd; double infinity fails, affine eta degrees 233 [6, 6] each unique finite tau and monic E; every complete pooled 4x4 residual unit
+both individual projective infinities have unit affine gcd; double infinity fails, affine eta degrees 1009 [1, 5, 6] each unique finite tau and monic E; every complete pooled 4x4 residual unit

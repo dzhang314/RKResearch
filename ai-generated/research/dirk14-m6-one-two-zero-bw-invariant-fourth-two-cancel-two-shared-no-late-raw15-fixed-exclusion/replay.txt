@@ -1,0 +1,6 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-raw15-primitive 6
+dirk14-m6-one-two-zero-bw-h2-seven-head-primitive-fit 6
+Verified 2 direct mathematical endpoint manifests and all entries.
+1237 600 fixed placements; two cubic leading and Sylvester products 893 1098 380
+202987 600 fixed placements; two cubic leading and Sylvester products 6680 37301 145389
+actual three-receiver primitive parent: exact replay byte-matched

@@ -1,0 +1,6 @@
+All 35 original moving first-five scalar and marked reads are exact over Q(r,u).
+Exact C3-only drop, live R3, and 72 original rows/reads on signs -1 -1
+Exact C3-only drop, live R3, and 72 original rows/reads on signs -1 1
+Exact C3-only drop, live R3, and 72 original rows/reads on signs 1 -1
+Exact C3-only drop, live R3, and 72 original rows/reads on signs 1 1
+No affine scalar solve or higher-stage claim.

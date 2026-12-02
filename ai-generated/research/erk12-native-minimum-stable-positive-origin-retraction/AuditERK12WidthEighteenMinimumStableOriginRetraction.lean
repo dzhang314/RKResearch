@@ -1,0 +1,5 @@
+module
+import ERK12WidthEighteenMinimumStableOriginRetraction
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+#check actual_minimum_aligned_stable_positive_origin_saturated_retraction
+#print axioms actual_minimum_aligned_stable_positive_origin_saturated_retraction

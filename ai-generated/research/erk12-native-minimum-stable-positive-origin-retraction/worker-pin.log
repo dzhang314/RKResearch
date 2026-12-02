@@ -1,0 +1,25 @@
+ERK12WidthEighteenMinimumStableOriginRetraction
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_aligned_stable_positive_origin_saturated_retraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.966s
+user	0m1.543s
+sys	0m0.405s
+AuditERK12WidthEighteenMinimumStableOriginRetraction
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_aligned_stable_positive_origin_saturated_retraction.{u_1}
+  {K : Type u_1} [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (k6 : WidthGhostRank A b 6 = 3) {t : Fin 18} (last : RKResearch.Certified.Graded.Reverse.LastActive b t)
+  {U : Submodule K (Fin 18 → K)} {w : Fin 18 → K} (F : MinimumStableOriginFrame A b t U w)
+  (same :
+    RKResearch.Certified.Graded.zeroSpace A 5 ⊓ ghostSpace b =
+      RKResearch.Certified.Graded.zeroSpace A 6 ⊓ ghostSpace b) :
+  ∃ Q, StableSevenRetractionKernel Q ∧ ∃ cut, SaturatedRawTail Q cut
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_aligned_stable_positive_origin_saturated_retraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.457s
+user	0m1.054s
+sys	0m0.391s

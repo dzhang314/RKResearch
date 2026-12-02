@@ -1,0 +1,3 @@
+Exact monic Jacobi norms, moments, recurrence, six separated Lobatto roots, and all fifteen distinct possible old pole pairs.
+Signed Gram and normalized actual scalar equations agree exactly for both signs of the old orientation geometry.
+Single early zero-height limit of the cleared moment bank is a one-site moment sequence, not a live diffuse solution.

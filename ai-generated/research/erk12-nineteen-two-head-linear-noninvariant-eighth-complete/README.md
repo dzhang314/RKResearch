@@ -8,7 +8,7 @@ ERK tableau satisfies the protected flags
  (\dim L_4,\dim L_5;r,q)=(4,5;2,3),\quad
  BF_6\not\subset K
 \]
-with an actual nonzero linear marker and
+with actual marker \(Q(X)=\lambda X\), \(\lambda\ne0\), and
 \(\dim E_8=17,\ E_8\ne\mathcal H=K^\perp\).
 The proof covers **all three** possible original earlier
 redundancy positions \(j=15,16,17\); it does not require

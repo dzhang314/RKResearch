@@ -1,0 +1,12 @@
+live signed 12-node exact quadrature; original V4/V5 ranks 7 9
+all seven early actual nonorigin V4 frames are column-full
+strict late actual nonorigin V4/V5 ranks: [(8, 7, 8), (9, 7, 9), (10, 7, 9)]
+literal rank/augmented rank 7 7 7
+literal rank/augmented rank 14 13 14
+literal rank/augmented rank 21 18 19
+literal rank/augmented rank 28 22 23
+literal rank/augmented rank 35 27 28
+literal rank/augmented rank 42 33 34
+literal rank/augmented rank 70 61 62
+literal rank/augmented rank 76 66 67
+live canonical evaluations at a/w/r, rank 3

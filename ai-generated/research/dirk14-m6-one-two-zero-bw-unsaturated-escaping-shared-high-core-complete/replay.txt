@@ -1,0 +1,12 @@
+dirk14-m6-original-low-core-exits 8
+dirk14-m6-one-two-zero-bw-nonlocal-unsaturated-escaping-fit-exit 6
+dirk14-m6-one-two-zero-bw-unsaturated-escaping-proper-headed-ingress 7
+dirk14-m6-one-two-zero-bw-h3-headed-two-cut-exits 7
+dirk14-m6-one-two-zero-bw-h3-saturated-complete 7
+dirk14-m6-one-two-zero-bw-h2-seven-head-primitive-fit 6
+Verified 6 direct mathematical endpoint manifests and all entries.
+fixed low and high parent gates: exact replay byte-matched
+1237 grade-six cubic norm / quadratic third and fourth compound norms 135 170 1080
+1361 grade-six cubic norm / quadratic third and fourth compound norms 626 1209 236
+202751 grade-six cubic norm / quadratic third and fourth compound norms 74051 173533 78175
+202987 grade-six cubic norm / quadratic third and fourth compound norms 89745 165595 104906

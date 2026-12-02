@@ -1,0 +1,28 @@
+raw undivided two-cardinal residue directions first 409 2 [362, 368]
+actual moved coordinate and five merged weights 362 229 [99, 159, 390, 258, 55]
+unmerged true six R4 entries, third coordinate λ factor [99, 61, 390, 258, 55, 98] 218
+place 409 actual four clocks/defects [(7, 87), (59, 65)] quartic zero-on-prefix image [0, 378, 199, 0] independent quotient minor ((0, 1, 2), (0, 1, 3), 128)
+place 409 actual four clocks/defects [(268, 391), (393, 103)] quartic zero-on-prefix image [0, 378, 199, 0] independent quotient minor ((0, 1, 2), (0, 1, 3), 210)
+actual moved coordinate and five merged weights 368 381 [271, 374, 378, 301, 46]
+unmerged true six R4 entries, third coordinate λ factor [271, 78, 378, 301, 46, 296] 343
+place 409 actual four clocks/defects [(141, 360), (328, 340)] quartic zero-on-prefix image [0, 287, 353, 0] independent quotient minor ((0, 1, 2), (0, 1, 3), 84)
+place 409 actual four clocks/defects [(243, 262), (383, 64)] quartic zero-on-prefix image [0, 287, 353, 0] independent quotient minor ((0, 1, 2), (0, 1, 3), 87)
+raw undivided two-cardinal residue directions first 2539 2188 [304, 2489]
+actual moved coordinate and five merged weights 304 2398 [210, 895, 120, 1309, 42]
+unmerged true six R4 entries, third coordinate λ factor [210, 895, 1169, 1309, 42, 1490] 1721
+place 2539 actual four clocks/defects [(815, 969), (1796, 2456)] quartic zero-on-prefix image [0, 1882, 1091, 0] independent quotient minor ((0, 1, 2), (0, 1, 3), 1114)
+place 2539 actual four clocks/defects [(278, 1524), (286, 2069)] quartic zero-on-prefix image [0, 1882, 1091, 0] independent quotient minor ((0, 1, 2), (0, 1, 3), 38)
+actual moved coordinate and five merged weights 2489 1022 [1643, 1978, 1227, 1724, 1082]
+unmerged true six R4 entries, third coordinate λ factor [1643, 1978, 250, 1724, 1082, 977] 1476
+place 2539 actual four clocks/defects [(606, 1193), (800, 436)] quartic zero-on-prefix image [0, 282, 468, 0] independent quotient minor ((0, 1, 2), (0, 1, 3), 1940)
+place 2539 actual four clocks/defects [(1924, 2049), (2185, 124)] quartic zero-on-prefix image [0, 282, 468, 0] independent quotient minor ((0, 1, 2), (0, 1, 3), 2066)
+raw undivided two-cardinal residue directions second 107 42 [22]
+actual moved coordinate and five merged weights 22 6 [15, 91, 15, 69, 19]
+unmerged true six R4 entries, third coordinate λ factor [15, 91, 15, 45, 19, 24] 41
+place 107 actual four clocks/defects [(47, 41), (65, 48)] quartic zero-on-prefix image [0, 79, 99, 0] independent quotient minor ((0, 1, 2), (0, 1, 3), 100)
+place 107 actual four clocks/defects [(41, 61), (56, 69)] quartic zero-on-prefix image [0, 79, 99, 0] independent quotient minor ((0, 1, 2), (0, 1, 3), 74)
+raw undivided two-cardinal residue directions second 127 95 [5]
+actual moved coordinate and five merged weights 5 124 [114, 53, 29, 65, 116]
+unmerged true six R4 entries, third coordinate λ factor [114, 53, 29, 27, 116, 38] 103
+place 127 actual four clocks/defects [(61, 75), (84, 113)] quartic zero-on-prefix image [0, 63, 104, 0] independent quotient minor ((0, 1, 2), (0, 1, 3), 21)
+place 127 actual four clocks/defects [(1, 115), (42, 14)] quartic zero-on-prefix image [0, 63, 104, 0] independent quotient minor ((0, 1, 2), (0, 1, 3), 73)

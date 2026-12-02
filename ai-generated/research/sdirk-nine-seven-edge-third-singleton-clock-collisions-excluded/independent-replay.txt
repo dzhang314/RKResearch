@@ -1,0 +1,82 @@
+Independent exact certify, fibres, literal reconstruction, and kernel transcripts matched.
+All four fresh stock Lean outputs matched the frozen receipt byte for byte:
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.directions409_362' does not depend on any axioms
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.veto409_362_32' depends on axioms: [propext]
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.veto409_362_231' depends on axioms: [propext]
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.directions409_368' does not depend on any axioms
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.veto409_368_290' depends on axioms: [propext]
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.veto409_368_297' depends on axioms: [propext]
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.directions2539_304' does not depend on any axioms
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.veto2539_304_838' depends on axioms: [propext]
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.veto2539_304_1356' depends on axioms: [propext]
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.directions2539_2489' does not depend on any axioms
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.veto2539_2489_76' depends on axioms: [propext]
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.veto2539_2489_1585' depends on axioms: [propext]
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.directions107_22' does not depend on any axioms
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.veto107_22_23' depends on axioms: [propext]
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.veto107_22_42' depends on axioms: [propext]
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.directions127_5' does not depend on any axioms
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.veto127_5_79' depends on axioms: [propext]
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.veto127_5_89' depends on axioms: [propext]
+18 independent public imports
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.directions409_362' does not depend on any axioms
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.veto409_362_32' depends on axioms: [propext]
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.veto409_362_231' depends on axioms: [propext]
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.directions409_368' does not depend on any axioms
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.veto409_368_290' depends on axioms: [propext]
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.veto409_368_297' depends on axioms: [propext]
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.directions2539_304' does not depend on any axioms
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.veto2539_304_838' depends on axioms: [propext]
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.veto2539_304_1356' depends on axioms: [propext]
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.directions2539_2489' does not depend on any axioms
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.veto2539_2489_76' depends on axioms: [propext]
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.veto2539_2489_1585' depends on axioms: [propext]
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.directions107_22' does not depend on any axioms
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.veto107_22_23' depends on axioms: [propext]
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.veto107_22_42' depends on axioms: [propext]
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.directions127_5' does not depend on any axioms
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.veto127_5_79' depends on axioms: [propext]
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.veto127_5_89' depends on axioms: [propext]
+18 independent public imports
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.directions409_362' does not depend on any axioms
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.veto409_362_32' depends on axioms: [propext]
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.veto409_362_231' depends on axioms: [propext]
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.directions409_368' does not depend on any axioms
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.veto409_368_290' depends on axioms: [propext]
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.veto409_368_297' depends on axioms: [propext]
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.directions2539_304' does not depend on any axioms
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.veto2539_304_838' depends on axioms: [propext]
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.veto2539_304_1356' depends on axioms: [propext]
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.directions2539_2489' does not depend on any axioms
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.veto2539_2489_76' depends on axioms: [propext]
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.veto2539_2489_1585' depends on axioms: [propext]
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.directions107_22' does not depend on any axioms
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.veto107_22_23' depends on axioms: [propext]
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.veto107_22_42' depends on axioms: [propext]
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.directions127_5' does not depend on any axioms
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.veto127_5_79' depends on axioms: [propext]
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.veto127_5_89' depends on axioms: [propext]
+18 independent public imports
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.directions409_362' does not depend on any axioms
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.veto409_362_32' depends on axioms: [propext, Classical.choice]
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.veto409_362_231' depends on axioms: [propext, Classical.choice]
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.directions409_368' does not depend on any axioms
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.veto409_368_290' depends on axioms: [propext, Classical.choice]
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.veto409_368_297' depends on axioms: [propext, Classical.choice]
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.directions2539_304' does not depend on any axioms
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.veto2539_304_838' depends on axioms: [propext, Classical.choice]
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.veto2539_304_1356' depends on axioms: [propext, Classical.choice]
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.directions2539_2489' does not depend on any axioms
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.veto2539_2489_76' depends on axioms: [propext, Classical.choice]
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.veto2539_2489_1585' depends on axioms: [propext, Classical.choice]
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.directions107_22' does not depend on any axioms
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.veto107_22_23' depends on axioms: [propext, Classical.choice]
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.veto107_22_42' depends on axioms: [propext, Classical.choice]
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.directions127_5' does not depend on any axioms
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.veto127_5_79' depends on axioms: [propext, Classical.choice]
+'RKCert.Portable.SDIRK9ThirdSingletonClockCollisions.veto127_5_89' depends on axioms: [propext, Classical.choice]
+18 independent public imports

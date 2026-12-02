@@ -1,0 +1,102 @@
+complete head first 409 2 Dprime 157 missing w 362 first/second/third e 386 229 229 true R4 source 99 Kc,lambda 387 96 clock pairs [6, 405] [125, 337]
+complete head first 409 2 Dprime 157 missing w 368 first/second/third e 386 381 381 true R4 source 271 Kc,lambda 387 96 clock pairs [6, 405] [9, 38]
+first six grade-three cardinal determinant 185
+first paid rank-four rows/det (0, 1, 2, 3) 243 Klein coefficients (216, 315, 89) roots [32, 231]
+line 32 p01 370 quadratic (4, 343, 1) f4 [(7, 87), (59, 65)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 141 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 169
+line 231 p01 63 quadratic (211, 157, 1) f4 [(268, 391), (393, 103)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 166 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 299
+first six grade-three cardinal determinant 224
+first paid rank-four rows/det (0, 1, 2, 3) 166 Klein coefficients (216, 315, 89) roots [32, 231]
+line 32 p01 370 quadratic (4, 343, 1) f4 [(7, 87), (59, 65)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 268 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 240
+line 231 p01 63 quadratic (211, 157, 1) f4 [(268, 391), (393, 103)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 243 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 110
+first six grade-three cardinal determinant 224
+first paid rank-four rows/det (0, 1, 2, 3) 355 Klein coefficients (216, 315, 89) roots [32, 231]
+line 32 p01 370 quadratic (4, 343, 1) f4 [(7, 87), (59, 65)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 268 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 240
+line 231 p01 63 quadratic (211, 157, 1) f4 [(268, 391), (393, 103)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 243 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 110
+first six grade-three cardinal determinant 185
+first paid rank-four rows/det (0, 1, 2, 3) 54 Klein coefficients (216, 315, 89) roots [32, 231]
+line 32 p01 370 quadratic (4, 343, 1) f4 [(7, 87), (59, 65)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 141 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 169
+line 231 p01 63 quadratic (211, 157, 1) f4 [(268, 391), (393, 103)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 166 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 299
+first six grade-three cardinal determinant 297
+first paid rank-four rows/det (0, 1, 2, 3) 197 Klein coefficients (407, 131, 167) roots [290, 297]
+line 290 p01 186 quadratic (31, 349, 1) f4 [(141, 360), (328, 340)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 367 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 361
+line 297 p01 332 quadratic (226, 192, 1) f4 [(243, 262), (383, 64)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 269 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 39
+first six grade-three cardinal determinant 112
+first paid rank-four rows/det (0, 1, 2, 3) 212 Klein coefficients (407, 131, 167) roots [290, 297]
+line 290 p01 186 quadratic (31, 349, 1) f4 [(141, 360), (328, 340)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 42 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 48
+line 297 p01 332 quadratic (226, 192, 1) f4 [(243, 262), (383, 64)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 140 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 370
+first six grade-three cardinal determinant 112
+first paid rank-four rows/det (0, 1, 2, 3) 71 Klein coefficients (407, 131, 167) roots [290, 297]
+line 290 p01 186 quadratic (31, 349, 1) f4 [(141, 360), (328, 340)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 42 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 48
+line 297 p01 332 quadratic (226, 192, 1) f4 [(243, 262), (383, 64)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 140 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 370
+first six grade-three cardinal determinant 297
+first paid rank-four rows/det (0, 1, 2, 3) 338 Klein coefficients (407, 131, 167) roots [290, 297]
+line 290 p01 186 quadratic (31, 349, 1) f4 [(141, 360), (328, 340)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 367 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 361
+line 297 p01 332 quadratic (226, 192, 1) f4 [(243, 262), (383, 64)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 269 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 39
+complete head first 2539 2188 Dprime 2118 missing w 304 first/second/third e 1168 1750 2398 true R4 source 210 Kc,lambda 244 2439 clock pairs [1055, 1486] [612, 1629]
+complete head first 2539 2188 Dprime 2118 missing w 2489 first/second/third e 1168 1019 1022 true R4 source 1643 Kc,lambda 244 2439 clock pairs [1055, 1486] [1122, 1473]
+first six grade-three cardinal determinant 933
+first paid rank-four rows/det (0, 1, 2, 3) 2424 Klein coefficients (45, 1813, 1720) roots [838, 1356]
+line 838 p01 1183 quadratic (799, 1975, 1) f4 [(278, 1524), (286, 2069)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 710 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 2142
+line 1356 p01 241 quadratic (1276, 2467, 1) f4 [(815, 969), (1796, 2456)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 791 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 2401
+first six grade-three cardinal determinant 1606
+first paid rank-four rows/det (0, 1, 2, 3) 115 Klein coefficients (45, 1813, 1720) roots [838, 1356]
+line 838 p01 1183 quadratic (799, 1975, 1) f4 [(278, 1524), (286, 2069)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 1829 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 397
+line 1356 p01 241 quadratic (1276, 2467, 1) f4 [(815, 969), (1796, 2456)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 1748 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 138
+first six grade-three cardinal determinant 1606
+first paid rank-four rows/det (0, 1, 2, 3) 540 Klein coefficients (45, 1813, 1720) roots [838, 1356]
+line 838 p01 1183 quadratic (799, 1975, 1) f4 [(278, 1524), (286, 2069)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 1829 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 397
+line 1356 p01 241 quadratic (1276, 2467, 1) f4 [(815, 969), (1796, 2456)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 1748 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 138
+first six grade-three cardinal determinant 933
+first paid rank-four rows/det (0, 1, 2, 3) 1999 Klein coefficients (45, 1813, 1720) roots [838, 1356]
+line 838 p01 1183 quadratic (799, 1975, 1) f4 [(278, 1524), (286, 2069)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 710 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 2142
+line 1356 p01 241 quadratic (1276, 2467, 1) f4 [(815, 969), (1796, 2456)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 791 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 2401
+first six grade-three cardinal determinant 1911
+first paid rank-four rows/det (0, 1, 2, 3) 292 Klein coefficients (1022, 55, 269) roots [76, 1585]
+line 76 p01 1951 quadratic (2390, 1133, 1) f4 [(606, 1193), (800, 436)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 727 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 1761
+line 1585 p01 2313 quadratic (1895, 969, 1) f4 [(1924, 2049), (2185, 124)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 1735 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 361
+first six grade-three cardinal determinant 628
+first paid rank-four rows/det (0, 1, 2, 3) 2247 Klein coefficients (1022, 55, 269) roots [76, 1585]
+line 76 p01 1951 quadratic (2390, 1133, 1) f4 [(606, 1193), (800, 436)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 1812 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 778
+line 1585 p01 2313 quadratic (1895, 969, 1) f4 [(1924, 2049), (2185, 124)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 804 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 2178
+first six grade-three cardinal determinant 628
+first paid rank-four rows/det (0, 1, 2, 3) 1980 Klein coefficients (1022, 55, 269) roots [76, 1585]
+line 76 p01 1951 quadratic (2390, 1133, 1) f4 [(606, 1193), (800, 436)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 1812 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 778
+line 1585 p01 2313 quadratic (1895, 969, 1) f4 [(1924, 2049), (2185, 124)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 804 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 2178
+first six grade-three cardinal determinant 1911
+first paid rank-four rows/det (0, 1, 2, 3) 559 Klein coefficients (1022, 55, 269) roots [76, 1585]
+line 76 p01 1951 quadratic (2390, 1133, 1) f4 [(606, 1193), (800, 436)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 727 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 1761
+line 1585 p01 2313 quadratic (1895, 969, 1) f4 [(1924, 2049), (2185, 124)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 1735 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 361
+complete head second 107 42 Dprime 62 missing w 22 first/second/third e 45 35 6 true R4 source 15 Kc,lambda 2 21 clock pairs [9, 100] [19, 72]
+first six grade-three cardinal determinant 55
+first paid rank-four rows/det (0, 1, 2, 3) 43 Klein coefficients (79, 36, 62) roots [23, 42]
+line 23 p01 16 quadratic (49, 10, 1) f4 [(41, 61), (56, 69)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 15 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 37
+line 42 p01 6 quadratic (59, 102, 1) f4 [(47, 41), (65, 48)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 74 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 62
+first six grade-three cardinal determinant 52
+first paid rank-four rows/det (0, 1, 2, 3) 64 Klein coefficients (79, 36, 62) roots [23, 42]
+line 23 p01 16 quadratic (49, 10, 1) f4 [(41, 61), (56, 69)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 92 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 70
+line 42 p01 6 quadratic (59, 102, 1) f4 [(47, 41), (65, 48)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 33 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 45
+first six grade-three cardinal determinant 52
+first paid rank-four rows/det (0, 1, 2, 4) 43 Klein coefficients (79, 36, 62) roots [23, 42]
+line 23 p01 16 quadratic (49, 10, 1) f4 [(41, 61), (56, 69)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 92 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 70
+line 42 p01 6 quadratic (59, 102, 1) f4 [(47, 41), (65, 48)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 33 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 45
+first six grade-three cardinal determinant 55
+first paid rank-four rows/det (0, 1, 2, 4) 64 Klein coefficients (79, 36, 62) roots [23, 42]
+line 23 p01 16 quadratic (49, 10, 1) f4 [(41, 61), (56, 69)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 15 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 37
+line 42 p01 6 quadratic (59, 102, 1) f4 [(47, 41), (65, 48)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 74 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 62
+complete head second 127 95 Dprime 50 missing w 5 first/second/third e 16 45 124 true R4 source 114 Kc,lambda 48 104 clock pairs [43, 86] [31, 97]
+first six grade-three cardinal determinant 125
+first paid rank-four rows/det (0, 1, 2, 3) 38 Klein coefficients (109, 5, 99) roots [79, 89]
+line 79 p01 117 quadratic (44, 109, 1) f4 [(61, 75), (84, 113)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 109 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 125
+line 89 p01 22 quadratic (42, 84, 1) f4 [(1, 115), (42, 14)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 9 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 41
+first six grade-three cardinal determinant 2
+first paid rank-four rows/det (0, 1, 2, 3) 89 Klein coefficients (109, 5, 99) roots [79, 89]
+line 79 p01 117 quadratic (44, 109, 1) f4 [(61, 75), (84, 113)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 18 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 2
+line 89 p01 22 quadratic (42, 84, 1) f4 [(1, 115), (42, 14)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 118 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 86
+first six grade-three cardinal determinant 2
+first paid rank-four rows/det (0, 1, 2, 4) 38 Klein coefficients (109, 5, 99) roots [79, 89]
+line 79 p01 117 quadratic (44, 109, 1) f4 [(61, 75), (84, 113)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 18 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 2
+line 89 p01 22 quadratic (42, 84, 1) f4 [(1, 115), (42, 14)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 118 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 86
+first six grade-three cardinal determinant 125
+first paid rank-four rows/det (0, 1, 2, 4) 89 Klein coefficients (109, 5, 99) roots [79, 89]
+line 79 p01 117 quadratic (44, 109, 1) f4 [(61, 75), (84, 113)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 109 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 125
+line 89 p01 22 quadratic (42, 84, 1) f4 [(1, 115), (42, 14)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 9 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 41

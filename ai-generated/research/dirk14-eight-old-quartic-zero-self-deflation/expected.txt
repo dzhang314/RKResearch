@@ -1,0 +1,1 @@
+Exact six-label numerator factors and the two saturated degree-two tests verified on two rational specializations.

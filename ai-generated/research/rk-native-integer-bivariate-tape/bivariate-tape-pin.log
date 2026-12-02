@@ -1,0 +1,32 @@
+RKIntegerBivariateTape
+RKIntegerBivariateTape.lean:94:19: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+RKIntegerBivariateTape.lean:96:19: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+'RKResearch.Certified.Arithmetic.IntegerBivariateTape.evaluate_add' depends on axioms: [propext]
+'RKResearch.Certified.Arithmetic.IntegerBivariateTape.evaluate_mul' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Arithmetic.IntegerBivariateTape.evaluate_trim' depends on axioms: [propext]
+'RKResearch.Certified.Arithmetic.IntegerBivariateTape.evaluate_specializeYOne' depends on axioms: [propext]
+
+real	0m4.596s
+user	0m1.166s
+sys	0m1.126s
+AuditRKIntegerBivariateTape
+RKResearch.Certified.Arithmetic.IntegerBivariateTape.evaluate_mul.{u_1} {R : Type u_1} [CommRing R] (x y : R)
+  (p q : Tape) : evaluate x y (mul p q) = evaluate x y p * evaluate x y q
+RKResearch.Certified.Arithmetic.IntegerBivariateTape.evaluate_trim.{u_1} {R : Type u_1} [CommRing R] (x y : R)
+  (p : Tape) : evaluate x y (trim p) = evaluate x y p
+'RKResearch.Certified.Arithmetic.IntegerBivariateTape.evaluate_add' depends on axioms: [propext]
+'RKResearch.Certified.Arithmetic.IntegerBivariateTape.evaluate_mul' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Arithmetic.IntegerBivariateTape.evaluate_trim' depends on axioms: [propext]
+RKResearch.Certified.Arithmetic.IntegerBivariateTape.evaluate_specializeYOne.{u_1} {R : Type u_1} [CommRing R] (x : R)
+  (p : Tape) : RKResearch.Certified.Arithmetic.IntegerTape.evaluate x (specializeYOne p) = evaluate x 1 p
+'RKResearch.Certified.Arithmetic.IntegerBivariateTape.evaluate_specializeYOne' depends on axioms: [propext]
+
+real	0m0.992s
+user	0m0.654s
+sys	0m0.182s

@@ -1,0 +1,3 @@
+Exact raw two-prefix mask and surviving off-evaluation ranks, with shifted sixth test.
+Exact weighted last physical marker and distinction between zero raw input and nonzero raw pooled output.
+Exact undivided scalar second-row factor and actual nonzero two-clock effective donor tap.

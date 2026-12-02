@@ -1,0 +1,4 @@
+normalized Jacobi5 / its exact five orthogonal moments; all four terminal functionals with live a(a−1) removed
+the full true size-six KP3 span is impossible here: divided terminal components have gcd 1
+true two-contact equations bidegrees (4,3),(4,3),(4,13); only live u^9(u−1)^4 amplitude denominator
+exact resultant degrees 24/64/64; Bézout identity gives 1 in a; independent second amplitude gcd also 1

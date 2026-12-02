@@ -1,0 +1,12 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-fourth-copy-no-prior-clock-locus 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-two-exterior-first-copy-fourth 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-two-proper-complete 5
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-two-exterior-first-copy-first 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-two-exterior-ingress 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-first-gap-clock 8
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-outside-gap-exclusion 8
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-short 6
+Verified 8 direct mathematical endpoint manifests and all entries.
+Exact ghost-first factors: the fully paid pre-copy eliminated second ratio lies in a fixed linear or cubic.
+202751 120 360 complete linear/cubic places; base, linear and paid high pivot norms: 134337 60099 78885 194841 85245 126358 74708 74708 196935 87275 119320 70201 154499 153748
+202987 120 360 complete linear/cubic places; base, linear and paid high pivot norms: 184475 177972 102859 47011 168325 148013 197553 197553 15861 130143 121961 37017 173402 145755

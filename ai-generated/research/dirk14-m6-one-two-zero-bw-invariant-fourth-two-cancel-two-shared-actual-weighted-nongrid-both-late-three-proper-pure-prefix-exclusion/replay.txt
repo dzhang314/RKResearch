@@ -1,0 +1,4 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-short 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-one-exterior-early 8
+Verified 2 direct mathematical endpoint manifests and all entries.
+Pure literal samples, exterior residual 1/20, and final nonzero cubic coefficient -1/30 checked.

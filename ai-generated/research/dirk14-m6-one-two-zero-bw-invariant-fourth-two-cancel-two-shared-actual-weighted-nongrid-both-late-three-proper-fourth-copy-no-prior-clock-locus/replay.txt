@@ -1,0 +1,15 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-two-exterior-first-copy-fourth 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-two-proper-complete 5
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-two-exterior-first-copy-first 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-two-exterior-ingress 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-first-gap-clock 8
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-outside-gap-exclusion 8
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-short 6
+Verified 7 direct mathematical endpoint manifests and all entries.
+Exact moving clock resultant: guarded factors, two quadratics and one cubic, with independent determinant read.
+202751 c 240 complete quadratic-pivot places; three paid pivots, both leading and padded resultant norms: 31813 31813 139711 148989 149055 157684
+202751 b 240 complete quadratic-pivot places; three paid pivots, both leading and padded resultant norms: 31813 31813 139711 148989 86242 157684
+202751 a 240 complete quadratic-pivot places; three paid pivots, both leading and padded resultant norms: 31813 31813 1 46771 148706 137522
+202987 c 240 complete quadratic-pivot places; three paid pivots, both leading and padded resultant norms: 156600 156600 2346 29119 183169 198095
+202987 b 240 complete quadratic-pivot places; three paid pivots, both leading and padded resultant norms: 156600 156600 2346 29119 137662 198095
+202987 a 240 complete quadratic-pivot places; three paid pivots, both leading and padded resultant norms: 156600 156600 1 26160 76506 202197

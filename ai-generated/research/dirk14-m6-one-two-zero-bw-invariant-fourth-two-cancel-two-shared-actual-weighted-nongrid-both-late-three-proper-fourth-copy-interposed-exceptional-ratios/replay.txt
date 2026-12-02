@@ -1,0 +1,17 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-fourth-copy-no-prior-clock-locus 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-two-exterior-first-copy-fourth 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-two-proper-complete 5
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-two-exterior-first-copy-first 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-two-exterior-ingress 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-first-gap-clock 8
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-outside-gap-exclusion 8
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-short 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-fourth-copy-interposed-exterior-mean 7
+Verified 9 direct mathematical endpoint manifests and all entries.
+Exact three fixed second-ratio branches: two possible third ratios or one linear third, then forced linear pair clocks.
+202751 0 120 0 fixed ratio places; two pivots, U/V/Z, mean/pivot and first nonzero high norm: 184845 151886 118568 30102 109086 15964 16433 34327
+202751 1 120 0 fixed ratio places; two pivots, U/V/Z, mean/pivot and first nonzero high norm: 173894 59205 118568 2640 18044 7167 146459 185964
+202751 2 120 0 fixed ratio places; two pivots, U/V/Z, mean/pivot and first nonzero high norm: 91914 24537 118568 40721 108800 9018 75797 78955
+202987 0 120 0 fixed ratio places; two pivots, U/V/Z, mean/pivot and first nonzero high norm: 10230 37247 27136 145674 20274 147933 101755 117053
+202987 1 120 0 fixed ratio places; two pivots, U/V/Z, mean/pivot and first nonzero high norm: 14901 56742 27136 41459 46724 56373 194119 54665
+202987 2 120 0 fixed ratio places; two pivots, U/V/Z, mean/pivot and first nonzero high norm: 132989 155198 27136 131965 155953 119010 60840 143195

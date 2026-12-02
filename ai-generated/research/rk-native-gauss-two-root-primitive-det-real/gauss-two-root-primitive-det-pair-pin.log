@@ -1,0 +1,61 @@
+RKGaussTwoRootPrimitiveDetTape
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.GaussIntervals.pair_moment_rows_0' depends on axioms: [propext]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.GaussIntervals.pair_moment_rows_1' depends on axioms: [propext]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.GaussIntervals.pair_moment_rows_2' depends on axioms: [propext]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.GaussIntervals.pair_moment_rows_3' depends on axioms: [propext]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.GaussIntervals.pair_moment_rows_4' depends on axioms: [propext]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.GaussIntervals.pair_moment_rows_5' depends on axioms: [propext]
+
+real	0m4.414s
+user	0m4.243s
+sys	0m0.161s
+AuditRKGaussTwoRootPrimitiveDetTape
+RKResearch.Certified.Graded.ERK12.WidthEighteen.GaussIntervals.pair_moment_rows_0 : pairMomentTargetCheck 0
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.GaussIntervals.pair_moment_rows_0' depends on axioms: [propext]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.GaussIntervals.pair_moment_rows_1 : pairMomentTargetCheck 1
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.GaussIntervals.pair_moment_rows_1' depends on axioms: [propext]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.GaussIntervals.pair_moment_rows_2 : pairMomentTargetCheck 2
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.GaussIntervals.pair_moment_rows_2' depends on axioms: [propext]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.GaussIntervals.pair_moment_rows_3 : pairMomentTargetCheck 3
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.GaussIntervals.pair_moment_rows_3' depends on axioms: [propext]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.GaussIntervals.pair_moment_rows_4 : pairMomentTargetCheck 4
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.GaussIntervals.pair_moment_rows_4' depends on axioms: [propext]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.GaussIntervals.pair_moment_rows_5 : pairMomentTargetCheck 5
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.GaussIntervals.pair_moment_rows_5' depends on axioms: [propext]
+
+real	0m0.199s
+user	0m0.135s
+sys	0m0.060s
+RKGaussTwoRootPrimitiveDetReal
+RKGaussTwoRootPrimitiveDetReal.lean:92:47: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+RKGaussTwoRootPrimitiveDetReal.lean:92:51: warning: Unused tactic linter: `rfl` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+RKGaussTwoRootPrimitiveDetReal.lean:92:51: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.real_legendre_pair_primitive_moment_det_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.098s
+user	0m1.648s
+sys	0m0.454s
+AuditRKGaussTwoRootPrimitiveDetReal
+RKResearch.Certified.Graded.ERK12.WidthEighteen.real_legendre_pair_primitive_moment_det_ne_zero {a b x : ℝ}
+  (ha : Polynomial.eval a (minimumLegendreSix ℝ) = 0) (hb : Polynomial.eval b (minimumLegendreSix ℝ) = 0)
+  (hx : Polynomial.eval x (minimumLegendreSix ℝ) = 0) :
+  have V := (Polynomial.X - Polynomial.C a) * (Polynomial.X - Polynomial.C b);
+  have m₁ := Polynomial.eval x (RKResearch.Certified.Graded.primitive (Polynomial.X * V));
+  have m₂ := Polynomial.eval x (RKResearch.Certified.Graded.primitive (Polynomial.X ^ 2 * V));
+  have m₃ := Polynomial.eval x (RKResearch.Certified.Graded.primitive (Polynomial.X ^ 3 * V));
+  m₁ * m₃ - m₂ ^ 2 ≠ 0
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.real_legendre_pair_primitive_moment_det_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.091s
+user	0m0.746s
+sys	0m0.330s

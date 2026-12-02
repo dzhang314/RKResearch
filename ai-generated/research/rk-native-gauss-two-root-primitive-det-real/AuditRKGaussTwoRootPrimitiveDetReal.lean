@@ -1,0 +1,8 @@
+module
+
+import RKGaussTwoRootPrimitiveDetReal
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check real_legendre_pair_primitive_moment_det_ne_zero
+#print axioms real_legendre_pair_primitive_moment_det_ne_zero

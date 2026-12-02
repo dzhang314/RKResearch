@@ -1,0 +1,5 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-ghost-taps 9
+dirk14-m6-one-two-zero-bw-canceled-clean-reverse-debuts 6
+Verified 2 direct mathematical endpoint manifests and all entries.
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-ghost-taps exact replay byte-matched
+dirk14-m6-one-two-zero-bw-canceled-clean-reverse-debuts exact replay byte-matched

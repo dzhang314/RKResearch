@@ -1,0 +1,10 @@
+module
+
+import ERK12WidthEighteenCyclicLowHighHead
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check actual_minimum_cyclic_visible_high_head_quadratic_core
+#print axioms actual_minimum_cyclic_visible_high_head_quadratic_core
+#check actual_minimum_cyclic_visible_length_five_false
+#print axioms actual_minimum_cyclic_visible_length_five_false

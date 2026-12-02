@@ -1,0 +1,7 @@
+dirk14-m6-two-two-live-bw-gram-formal-clean-profile 6
+dirk14-m6-two-two-live-bw-invariant-common-reverse-clock-d-support 6
+dirk14-m6-two-two-live-bw-common-clock-silent-four-first-five 6
+dirk14-m6-two-two-live-bw-common-clock-silent-twelve-head-headless-formal-complete 6
+Verified 4 direct mathematical endpoint manifests and all entries.
+15 distinct proper pairs; 75 shared-label-disjoint cases and 30 overlaps in the fixed six-root/other control.
+Headless exterior counts: two before the fixed-cardinal interval test, one at a true shared-label overlap.

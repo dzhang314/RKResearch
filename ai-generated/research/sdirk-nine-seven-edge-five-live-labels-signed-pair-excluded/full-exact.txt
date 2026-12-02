@@ -1,0 +1,2 @@
+complete Q(q)[X] degree descent [5, 5, 4, 3, 2, 1, 0] original Bezout checked b92014f3f83bf073701da1e6715db5357a3418c5c1cd1192041f2d11ca4cb9c5
+all seven early fixed level readings units; terminal zero; no permitted reflected pair for any embedding

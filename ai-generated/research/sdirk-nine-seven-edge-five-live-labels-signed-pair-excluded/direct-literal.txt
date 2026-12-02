@@ -1,0 +1,2 @@
+independent prime 349 157 direct 10x10 Sylvester 121 original fixed levels [320, 93, 65, 343, 29, 240, 148, 0]
+independent prime 383 311 direct 10x10 Sylvester 249 original fixed levels [293, 351, 328, 375, 51, 200, 232, 0]

@@ -1,0 +1,9 @@
+original Q(q) degree 8 unary Lagrange slope 588245*x^7 + (-2991646)*x^6 + 5022892*x^5 + (-3087000)*x^4 + 305760*x^3 + 210560*x^2 + (-22976)*x + (-2048) / 20160 is unit; unique forbidden pole differs from all four fixed nodes
+source-to-on2 strict skip (-2)*x^3 + 6*x^2 + (-3/2)*x + (-1) is an original unit
+exact on3 pole (-18859134700)*x^7 + 134916108432*x^6 + (-316464986292)*x^5 + 259150359944*x^4 + (-22650524988)*x^3 + (-22232985600)*x^2 + 753387551*x + 128374128 / 34927245 marked quartic and both true path denominators are units
+ell=2 k 3 only possible additional dirty heights [4, 5] source plus max 3
+ell=2 k 4 only possible additional dirty heights [5] source plus max 2
+ell=2 k 5 only possible additional dirty heights [] source plus max 1
+ell=2 k 6 only possible additional dirty heights [] source plus max 1
+two simpler bN^6 and bN^5 nodal moments vanish modulo D (controls, not exclusions)
+possible extra dirty reverse-height-two/signed-rank-two: real interval 192/1000..193/1000 fails first-donor discriminant

@@ -1,0 +1,3 @@
+direct place 383 311 single forbidden z 201 example z 7 five readings [248, 123, 296, 138, 184] actual on2 skip/on3 tap 217 110
+direct place 1151 37 single forbidden z 93 example z 11 five readings [720, 570, 195, 476, 546] actual on2 skip/on3 tap 658 483
+all 21 actual height profiles; off-vertex isolation instances 35

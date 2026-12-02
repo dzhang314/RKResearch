@@ -1,0 +1,3 @@
+All 35 original moving first-five scalar and marked reads are exact over Q(r,u).
+Actual r,u = 501/1000 1/5 : all 72 literal reads, seven distinct labels, six live pooled heights, exact zero seventh self.
+Actual r,u = 1/2 201/1000 : all 72 literal reads, seven distinct labels, six live pooled heights, exact zero seventh self.

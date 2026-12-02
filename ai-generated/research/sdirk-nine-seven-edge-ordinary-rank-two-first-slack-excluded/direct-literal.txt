@@ -1,0 +1,6 @@
+proof place 1009 q 277 physical on2 tap 115 raw cubic roots [497, 554, 973]
+partner 497 det7 243 readings [21, 421, 687, 24, 470, 927, 48] cleared discarded square times det7^2 240 normalized 347
+partner 973 det7 754 readings [801, 956, 755, 187, 205, 655, 456] cleared discarded square times det7^2 408 normalized 129
+proof place 1021 q 499 physical on2 tap 781 raw cubic roots [420, 630, 998]
+partner 420 det7 934 readings [465, 245, 295, 459, 433, 758, 19] cleared discarded square times det7^2 665 normalized 154
+partner 630 det7 237 readings [415, 427, 207, 221, 190, 174, 450] cleared discarded square times det7^2 962 normalized 798

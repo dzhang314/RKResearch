@@ -1,0 +1,5 @@
+degrees of q factors mod 11 [2, 6]
+degrees of q factors mod 17 [1, 7]
+all original guards units; partner monic quotient rank 2 over degree 8, full columns [0, 1, 2, 3, 4, 5, 6]
+seven weighted readings SHA256 fbe6e9af87ef18f2db1da6745eaac99f43c63b7de82ee721ab218e062d3bea14 70ffe1135857c7e2ca3867799fcac674f5eef88ef9eec5981f29063eb64f9278 225429bbecb21ddbac4490a64c91be1cd001d5f5e89dfe70ba2f439093afbcca c2e778b06d118e1d3ac30fb1f66fc28712fa51b51d66e2e8588725f7ed71a815 b584352f26809da982922b82e54d3428048c3092dbf833009d2e79df12b649ce bf439af7a49658fa302fcd167ee1c37dbe4dd01e76f96c7a77fdc10bf4352744 a93e03c83a53e72e2eaacdc4810fba21f98c2039764fea191a58a3c8ebf58bdf
+undivided six-site square unit f2274b2240c6ebbbab37f5058203f0e290ad667faf59949e4028aefb2efea5e5 inverse a657c72da21f2be3d6e753aca427100b92f0a7b817a16ba55ea3014728d4ff6e degree of q norm 7 gcd with L 1

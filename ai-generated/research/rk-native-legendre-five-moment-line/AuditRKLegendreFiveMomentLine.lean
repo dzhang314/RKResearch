@@ -1,0 +1,10 @@
+module
+
+import RKLegendreFiveMomentLine
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check degree_five_unit_moments_legendre_line
+#print axioms degree_five_unit_moments_legendre_line
+#check minimum_legendre_five_ne_zero_at_six_root
+#print axioms minimum_legendre_five_ne_zero_at_six_root

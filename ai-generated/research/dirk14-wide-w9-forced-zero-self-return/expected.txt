@@ -1,0 +1,2 @@
+Exact three-mark combination is self^2 times the true height difference, modulo the first original mark.
+At zero self the true contact factor has degree at most two, with the origin as a root.

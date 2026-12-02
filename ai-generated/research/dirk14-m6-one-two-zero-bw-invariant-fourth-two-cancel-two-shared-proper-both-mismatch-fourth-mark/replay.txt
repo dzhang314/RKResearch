@@ -1,0 +1,8 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-proper-both-mismatch-cut 6
+dirk14-m6-one-two-zero-bw-h2-seven-head-primitive-fit 6
+Verified 2 direct mathematical endpoint manifests and all entries.
+1237 60 own-mark/preceding-pair cases; determinant product 150
+1361 60 own-mark/preceding-pair cases; determinant product 277
+202751 60 own-mark/preceding-pair cases; determinant product 13196
+202987 60 own-mark/preceding-pair cases; determinant product 57758
+one-fit two-cut and fixed-cofactor parent: exact replay byte-matched

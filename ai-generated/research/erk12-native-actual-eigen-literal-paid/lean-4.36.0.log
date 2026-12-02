@@ -1,0 +1,65 @@
+ERK12WidthEighteenEigenLiteralPaid
+ERK12WidthEighteenEigenLiteralPaid.lean:20:0: warning: automatically included section variable(s) unused in theorem `RKResearch.Certified.Graded.ERK12.WidthEighteen.eigen_literal_copy_grade_iff`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ERK12WidthEighteenEigenLiteralPaid.lean:32:0: warning: automatically included section variable(s) unused in theorem `RKResearch.Certified.Graded.ERK12.WidthEighteen.eigen_literal_grade_rank`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.eigen_literal_copy_grade_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.eigen_literal_grade_rank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_eigen_literal_first_and_last' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_eigen_literal_reflected_annih' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.475s
+user	0m1.120s
+sys	0m0.351s
+AuditERK12WidthEighteenEigenLiteralPaid
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_eigen_literal_first_and_last.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0)
+  (ho : RKResearch.HasOrder 12 A b) {x : Fin 17} (frame : EigenLiteralFrame A b x) :
+  have B := RKResearch.Certified.Graded.prefixMatrix A ⋯;
+  have w := RKResearch.Certified.Graded.Reverse.literalTerminalFold x b;
+  have η := RKResearch.Certified.Graded.Reverse.literalTerminalDiscrepancy A x;
+  have j := Fin.last 16;
+  RKResearch.Certified.Graded.Reverse.firstSeed B w = -b (Fin.last 17) • η ∧
+    w j ≠ 0 ∧
+      RKResearch.Certified.Graded.reflectedClock B j ≠ 0 ∧
+        η j ≠ 0 ∧ b (Fin.last 17) * η j = w j * RKResearch.Certified.Graded.reflectedClock B j
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_eigen_literal_reflected_annih.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0)
+  (ho : RKResearch.HasOrder 12 A b) {x : Fin 17} (frame : EigenLiteralFrame A b x) {g k : ℕ} (before : g ≤ 9)
+  (budget : g + k + 2 ≤ 12) :
+  RKResearch.Certified.Graded.reflectedStageRow (RKResearch.Certified.Graded.prefixMatrix A ⋯)
+      (RKResearch.Certified.Graded.Reverse.literalTerminalFold x b) k ∈
+    RKResearch.Certified.Graded.Reverse.annih
+      (RKResearch.Certified.Graded.treeSpace (RKResearch.Certified.Graded.prefixMatrix A ⋯) g)
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.eigen_literal_copy_grade_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.eigen_literal_grade_rank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_eigen_literal_first_and_last' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_eigen_literal_reflected_annih' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.057s
+user	0m0.741s
+sys	0m0.314s

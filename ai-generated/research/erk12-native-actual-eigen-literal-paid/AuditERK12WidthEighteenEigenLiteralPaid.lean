@@ -1,0 +1,9 @@
+module
+public import ERK12WidthEighteenEigenLiteralPaid
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+#check actual_eigen_literal_first_and_last
+#check actual_eigen_literal_reflected_annih
+#print axioms eigen_literal_copy_grade_iff
+#print axioms eigen_literal_grade_rank
+#print axioms actual_eigen_literal_first_and_last
+#print axioms actual_eigen_literal_reflected_annih

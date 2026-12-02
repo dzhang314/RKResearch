@@ -1,0 +1,20 @@
+module
+
+import ERK12WidthEighteenMinimumRetainedAdjoints
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check actual_minimum_retained_newton_b
+#print axioms actual_minimum_retained_newton_b
+#check actual_minimum_retained_newton_h
+#print axioms actual_minimum_retained_newton_h
+#check actual_minimum_retained_b_alignment
+#print axioms actual_minimum_retained_b_alignment
+#check actual_minimum_retained_pen_to_terminal
+#print axioms actual_minimum_retained_pen_to_terminal
+#check minimum_delayed_h_mark_mem
+#print axioms minimum_delayed_h_mark_mem
+#check actual_minimum_retained_newton_moment_payment
+#print axioms actual_minimum_retained_newton_moment_payment
+#check actual_minimum_retained_quadratic_adjoint
+#print axioms actual_minimum_retained_quadratic_adjoint

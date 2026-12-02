@@ -1,0 +1,191 @@
+ERK12WidthEighteenMinimumRetainedAdjoints
+ERK12WidthEighteenMinimumRetainedAdjoints.lean:23:8: warning: automatically included section variable(s) unused in theorem `_private.ERK12WidthEighteenMinimumRetainedAdjoints.0.RKResearch.Certified.Graded.ERK12.WidthEighteen.minimum_retained_row_left_scale`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ERK12WidthEighteenMinimumRetainedAdjoints.lean:27:8: warning: automatically included section variable(s) unused in theorem `_private.ERK12WidthEighteenMinimumRetainedAdjoints.0.RKResearch.Certified.Graded.ERK12.WidthEighteen.minimum_original_b_weight`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ERK12WidthEighteenMinimumRetainedAdjoints.lean:30:29: warning: This simp argument is unused:
+  clockWeightedRow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [reflectedStageWeight, mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ERK12WidthEighteenMinimumRetainedAdjoints.lean:32:8: warning: automatically included section variable(s) unused in theorem `_private.ERK12WidthEighteenMinimumRetainedAdjoints.0.RKResearch.Certified.Graded.ERK12.WidthEighteen.minimum_original_h_weight`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ERK12WidthEighteenMinimumRetainedAdjoints.lean:152:0: warning: automatically included section variable(s) unused in theorem `RKResearch.Certified.Graded.ERK12.WidthEighteen.minimum_delayed_h_mark_mem`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ERK12WidthEighteenMinimumRetainedAdjoints.lean:236:104: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ERK12WidthEighteenMinimumRetainedAdjoints.lean:236:104: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_retained_newton_b' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_retained_newton_h' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_retained_b_alignment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_retained_pen_to_terminal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.minimum_delayed_h_mark_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_retained_newton_moment_payment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_retained_quadratic_adjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m3.901s
+user	0m2.409s
+sys	0m0.817s
+AuditERK12WidthEighteenMinimumRetainedAdjoints
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_retained_newton_b.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0)
+  {t : Fin 18} (D : MinimumAlignedDelayed A b t) (P0 : MinimumProtectedAligned A b t) (Q : SharpPaidRetraction A b)
+  {cut : Fin 18} (C : SharpRetainedCut Q.kept cut) (j : ℕ) (positive : 1 ≤ j) (paid : j ≤ 4) :
+  have e := sharpSixEmbed C;
+  have M :=
+    RKResearch.Certified.Graded.ERK12.ProtectedPools.physicalSliceMatrix e
+      (RKResearch.Certified.Graded.ERK12.ProtectedPools.PhysicalPaidRetraction.reduced Q);
+  have Y := RKResearch.Certified.Graded.reflectedClock A;
+  have h := RKResearch.Certified.Graded.Reverse.quadraticSeed A b;
+  have y := RKResearch.Certified.Graded.ERK12.ProtectedPools.readPhysical e Y;
+  have w := RKResearch.Certified.Graded.ERK12.ProtectedPools.readPhysical e b;
+  have g := RKResearch.Certified.Graded.ERK12.ProtectedPools.readPhysical e h;
+  ∃ P,
+    P.degree < ↑j ∧
+      Polynomial.eval (Y penultimate18) P = Y penultimate18 ^ (j - 1) ∧
+        ↑(j + 1) • (RKResearch.Certified.Graded.mat A.transpose) (clockWeightedPower b Y j) =
+            clockWeightedPower b Y (j + 1) + clockWeightedPolynomial h Y P ∧
+          ↑(j + 1) • (RKResearch.Certified.Graded.mat M.transpose) (clockWeightedPower w y j) =
+            clockWeightedPower w y (j + 1) + clockWeightedPolynomial g y P
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_retained_newton_b' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_retained_newton_h.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0)
+  {t : Fin 18} (D : MinimumAlignedDelayed A b t) (P0 : MinimumProtectedAligned A b t) (Q : SharpPaidRetraction A b)
+  {cut : Fin 18} (C : SharpRetainedCut Q.kept cut) (k : ℕ) (paid : k ≤ 2) :
+  have e := sharpSixEmbed C;
+  have M :=
+    RKResearch.Certified.Graded.ERK12.ProtectedPools.physicalSliceMatrix e
+      (RKResearch.Certified.Graded.ERK12.ProtectedPools.PhysicalPaidRetraction.reduced Q);
+  have Y := RKResearch.Certified.Graded.reflectedClock A;
+  have h := RKResearch.Certified.Graded.Reverse.quadraticSeed A b;
+  have y := RKResearch.Certified.Graded.ERK12.ProtectedPools.readPhysical e Y;
+  have g := RKResearch.Certified.Graded.ERK12.ProtectedPools.readPhysical e h;
+  ∃ L,
+    L.degree < ↑(k + 2) ∧
+      Polynomial.eval (Y penultimate18) L = 0 ∧
+        (RKResearch.Certified.Graded.mat A.transpose) (clockWeightedPower h Y k) = clockWeightedPolynomial h Y L ∧
+          (RKResearch.Certified.Graded.mat M.transpose) (clockWeightedPower g y k) = clockWeightedPolynomial g y L
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_retained_newton_h' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_retained_b_alignment.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} {t : Fin 18} (prot : MinimumProtectedAligned A b t)
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (Q : SharpPaidRetraction A b) {cut : Fin 18}
+  (C : SharpRetainedCut Q.kept cut) :
+  have e := sharpSixEmbed C;
+  have M :=
+    RKResearch.Certified.Graded.ERK12.ProtectedPools.physicalSliceMatrix e
+      (RKResearch.Certified.Graded.ERK12.ProtectedPools.PhysicalPaidRetraction.reduced Q);
+  have y :=
+    RKResearch.Certified.Graded.ERK12.ProtectedPools.readPhysical e (RKResearch.Certified.Graded.reflectedClock A);
+  (RKResearch.Certified.Graded.mat M.transpose) (RKResearch.Certified.Graded.ERK12.ProtectedPools.readPhysical e b) =
+    (RKResearch.Certified.Graded.diag y) (RKResearch.Certified.Graded.ERK12.ProtectedPools.readPhysical e b)
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_retained_b_alignment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_retained_pen_to_terminal.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} {t : Fin 18} (prot : MinimumProtectedAligned A b t)
+  (Q : SharpPaidRetraction A b) {cut : Fin 18} (C : SharpRetainedCut Q.kept cut) :
+  RKResearch.Certified.Graded.ERK12.ProtectedPools.physicalSliceMatrix (sharpSixEmbed C)
+      (RKResearch.Certified.Graded.ERK12.ProtectedPools.PhysicalPaidRetraction.reduced Q) 5 4 =
+    A (Fin.last 17) penultimate18
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_retained_pen_to_terminal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.minimum_delayed_h_mark_mem.{u_1} {K : Type u_1} [Field K] [CharZero K]
+  {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} {t : Fin 18} (D : MinimumAlignedDelayed A b t) (n k : ℕ)
+  (rn : n ≤ 4) (kn : k < n) : reflectedHMark A b k ∈ RKResearch.Certified.Graded.Reverse.back A b n
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.minimum_delayed_h_mark_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_retained_newton_moment_payment.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) {t : Fin 18}
+  (D : MinimumAlignedDelayed A b t) (Q : SharpPaidRetraction A b) {cut : Fin 18} (C : SharpRetainedCut Q.kept cut)
+  {v : Fin 18 → K} (grade : v ∈ RKResearch.Certified.Graded.treeSpace A 6)
+  (support : ∀ i ∉ RKResearch.Certified.Graded.ERK12.ProtectedPools.retainedAtOrAfter Q.kept cut, v i = 0) :
+  have e := sharpSixEmbed C;
+  have M :=
+    RKResearch.Certified.Graded.ERK12.ProtectedPools.physicalSliceMatrix e
+      (RKResearch.Certified.Graded.ERK12.ProtectedPools.PhysicalPaidRetraction.reduced Q);
+  have b' := RKResearch.Certified.Graded.ERK12.ProtectedPools.readPhysical e b;
+  have h :=
+    RKResearch.Certified.Graded.ERK12.ProtectedPools.readPhysical e
+      (RKResearch.Certified.Graded.Reverse.quadraticSeed A b);
+  have y :=
+    RKResearch.Certified.Graded.ERK12.ProtectedPools.readPhysical e (RKResearch.Certified.Graded.reflectedClock A);
+  have w := RKResearch.Certified.Graded.ERK12.ProtectedPools.readPhysical e v;
+  (∀ (j k : ℕ),
+      j + k < 4 →
+        RKResearch.Certified.Graded.ERK11BudgetFive.clockMoment h y
+            (RKResearch.Certified.Graded.ERK11BudgetFive.η M w j) k =
+          0) ∧
+    ∀ (j k : ℕ),
+      j + k < 4 →
+        RKResearch.Certified.Graded.ERK11BudgetFive.clockMoment b' y
+            (RKResearch.Certified.Graded.ERK11BudgetFive.η M w j) (k + 2) =
+          ↑(k + 2) *
+            RKResearch.Certified.Graded.ERK11BudgetFive.clockMoment b' y
+              (RKResearch.Certified.Graded.ERK11BudgetFive.η M w (j + 1)) (k + 1)
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_retained_newton_moment_payment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_retained_quadratic_adjoint.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0)
+  {t : Fin 18} (D : MinimumAlignedDelayed A b t) (P0 : MinimumProtectedAligned A b t) (Q : SharpPaidRetraction A b)
+  {cut : Fin 18} (C : SharpRetainedCut Q.kept cut) :
+  have e := sharpSixEmbed C;
+  have M :=
+    RKResearch.Certified.Graded.ERK12.ProtectedPools.physicalSliceMatrix e
+      (RKResearch.Certified.Graded.ERK12.ProtectedPools.PhysicalPaidRetraction.reduced Q);
+  have y :=
+    RKResearch.Certified.Graded.ERK12.ProtectedPools.readPhysical e (RKResearch.Certified.Graded.reflectedClock A);
+  have b' := RKResearch.Certified.Graded.ERK12.ProtectedPools.readPhysical e b;
+  have h :=
+    RKResearch.Certified.Graded.ERK12.ProtectedPools.readPhysical e
+      (RKResearch.Certified.Graded.Reverse.quadraticSeed A b);
+  (2 • (RKResearch.Certified.Graded.mat M.transpose) fun i => y i * b' i) = (fun i => y i ^ 2 * b' i) + h
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_retained_quadratic_adjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.680s
+user	0m1.273s
+sys	0m0.381s

@@ -1,0 +1,3 @@
+# Actual minimum aligned adjoints on the genuinely retained six physical positions
+
+These ordinary and quadratic-residual transpose laws and vector moment payments are transferred through the paid retraction. The retained six positions need not be consecutive original sites. No Runge--Kutta order or tree-space premise is imposed on the reduced matrix; all grade-six and moment hypotheses are original. The protected last two physical sites and original paid newton adjoints recover the actual last edge and calibration of the retained slice. Lean 4.36.0 source and fresh import passed 3.901s / 1.680s; all seven endpoint axioms standard only.

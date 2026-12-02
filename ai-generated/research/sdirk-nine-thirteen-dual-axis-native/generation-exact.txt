@@ -1,0 +1,16 @@
+small 1 rank 1 pivots (0,) paid attachments 0
+small 2 rank 1 pivots (0,) paid attachments 1
+small 3 rank 2 pivots (0, 1) paid attachments 2
+small 4 rank 3 pivots (0, 1, 2) paid attachments 5
+large 9 exact independent 1 rows in full span 1 primitive 0 residuals 0
+large 8 exact independent 2 rows in full span 3 primitive 9 residuals 18
+large 7 exact independent 4 rows in full span 7 primitive 12 residuals 48
+large 6 exact independent 6 rows in full span 17 primitive 10 residuals 60
+large 5 exact independent 9 rows in full span 35 primitive 10 residuals 90
+actual height index, source tag 5 20 (7, 2, 0, 3, True) nonempty original scalar gates 32 188 unique atom hex upper bytes 5443232
+native candidate source: atoms 5443232 shared denominators 90643 term occurrences across three coefficient gates 2342 quotient hex bytes avoided 1891187 max radix bits 30121
+hardest actual target actual_3 three radix/term pairs [(30121, 65), (30121, 81), (30121, 97)] out of 32 original nontrivial scalar windows
+SDIRK9DualFitPilotAtoms00 695714 a4f33de31ddb89625eec7487a98850f897d91a2b0f1decf7590d23cb991f99ca
+SDIRK9DualFitPilotAtoms01 699318 13c3edcfc54686a4481d8fced980bd216961d61dd2a9ee38491e1fcf5526be77
+SDIRK9DualFitPilotHardAxis 8516 1fd6c78f864713a5aec044c1895f505d0eed08695b5333fc9f795536baadd33e
+hardest axis g_actual_3 over 34 atoms, shards [0, 1] total atoms 188 all original field windows 32

@@ -1,0 +1,10 @@
+module
+
+import RKPaidPhysicalPrimitiveSite
+
+open RKResearch.Certified.Graded
+
+#check paid_causal_primitive_zero
+#print axioms paid_causal_primitive_zero
+#check paid_backward_primitive_zero_of_edited_support
+#print axioms paid_backward_primitive_zero_of_edited_support

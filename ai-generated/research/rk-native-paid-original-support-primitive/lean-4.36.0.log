@@ -1,0 +1,29 @@
+RKPaidPhysicalPrimitiveSite
+'RKResearch.Certified.Graded.paid_causal_primitive_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.paid_backward_primitive_zero_of_edited_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.871s
+user	0m1.233s
+sys	0m0.573s
+AuditRKPaidPhysicalPrimitiveSite
+RKResearch.Certified.Graded.paid_causal_primitive_zero.{u_1} {K : Type u_1} [Field K] [CharZero K] {s m : ℕ}
+  {A : Matrix (Fin s) (Fin s) K} (strict : ∀ (i j : Fin s), i ≤ j → A i j = 0) {j : Fin s} {v : Fin s → K}
+  {P : Polynomial K} (pd : P.natDegree ≤ m) (model : v - (evalNodes A) P ∈ zeroSpace A m) (before : ∀ i < j, v i = 0)
+  (pure : ∀ f ∈ zeroSpace A (m + 1), f j = 0) : Polynomial.eval (nodes A j) (primitive P) = 0
+'RKResearch.Certified.Graded.paid_causal_primitive_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+RKResearch.Certified.Graded.paid_backward_primitive_zero_of_edited_support.{u_1} {K : Type u_1} [Field K] [CharZero K]
+  {s p m n : ℕ} {A : Matrix (Fin (s + 1)) (Fin (s + 1)) K} {b : Fin (s + 1) → K}
+  (strict : ∀ (i j : Fin (s + 1)), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder p A b) (pay : m + n + 2 ≤ p)
+  {u d : Fin (s + 1) → K} {P : Polynomial K} (pd : P.natDegree ≤ m) (model : u - (evalNodes A) P ∈ zeroSpace A m)
+  {j : Fin (s + 1)} (column : Reverse.coordinate j ∈ treeSpace A n) (bj : b j ≠ 0)
+  (edit : ∀ (i : Fin (s + 1)), b i * d i = 0) (support : ∀ (i : Fin (s + 1)), j < i → (u - d) i = 0) :
+  Polynomial.eval (nodes A j) (paidBackwardPolynomial P) = 0
+'RKResearch.Certified.Graded.paid_backward_primitive_zero_of_edited_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.163s
+user	0m0.845s
+sys	0m0.312s

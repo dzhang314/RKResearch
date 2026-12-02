@@ -1,0 +1,5 @@
+head-root: exact two degree-12 determinants, no x powers removed
+dormant-root: five exact cubic-u minors with degree 12 in x, no x powers removed
+coefficient-row determinants: exact x^2 times two degree-31 polynomials
+integer nonzero Bézout constants; digits 47 384
+exact coefficient tape is reproduced byte for byte

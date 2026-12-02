@@ -1,0 +1,2 @@
+Exact identities verified; excluded denominators: 2, 3, y, 1-lambda, 2-lambda.
+Scaled obstruction: lambda*(lambda - 3)/6 ; lambda=3 gives q=3.

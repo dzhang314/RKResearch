@@ -1,0 +1,8 @@
+module
+import RKTwoEndpointWeightJacobi
+#check RKResearch.Certified.Graded.ERK12.WidthEighteen.four_two_endpoint_moments_jacobi_line
+#print axioms RKResearch.Certified.Graded.ERK12.WidthEighteen.four_two_endpoint_moments_jacobi_line
+#check RKResearch.Certified.Graded.ERK12.WidthEighteen.five_two_endpoint_moments_jacobi_line
+#print axioms RKResearch.Certified.Graded.ERK12.WidthEighteen.five_two_endpoint_moments_jacobi_line
+#check RKResearch.Certified.Graded.ERK12.WidthEighteen.two_endpoint_jacobi_adjacent_no_common_root
+#print axioms RKResearch.Certified.Graded.ERK12.WidthEighteen.two_endpoint_jacobi_adjacent_no_common_root

@@ -1,0 +1,61 @@
+RKTwoEndpointWeightJacobi
+RKTwoEndpointWeightJacobi.lean:27:8: warning: automatically included section variable(s) unused in theorem `_private.RKTwoEndpointWeightJacobi.0.RKResearch.Certified.Graded.ERK12.WidthEighteen.wx_four_eval_one`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+RKTwoEndpointWeightJacobi.lean:31:8: warning: automatically included section variable(s) unused in theorem `_private.RKTwoEndpointWeightJacobi.0.RKResearch.Certified.Graded.ERK12.WidthEighteen.degree_lower_after_match`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+RKTwoEndpointWeightJacobi.lean:80:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp at z
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+RKTwoEndpointWeightJacobi.lean:98:2: warning: Unused tactic linter: `change twoEndpointMoment k.val (P - C c * J) = 0` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.four_two_endpoint_moments_jacobi_line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.five_two_endpoint_moments_jacobi_line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.two_endpoint_jacobi_adjacent_no_common_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.933s
+user	0m2.589s
+sys	0m0.328s
+AuditRKTwoEndpointWeightJacobi
+RKResearch.Certified.Graded.ERK12.WidthEighteen.four_two_endpoint_moments_jacobi_line.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] {P : Polynomial K} (pd : P.natDegree ≤ 4)
+  (unit : ∀ (k : Fin 4), (RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndpointMoment ↑k) P = 0) :
+  ∃ c, P = Polynomial.C c * RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndpointJacobiFour K
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.four_two_endpoint_moments_jacobi_line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.five_two_endpoint_moments_jacobi_line.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] {P : Polynomial K} (pd : P.natDegree ≤ 5)
+  (unit : ∀ (k : Fin 5), (RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndpointMoment ↑k) P = 0) :
+  ∃ c, P = Polynomial.C c * RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndpointJacobiFive K
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.five_two_endpoint_moments_jacobi_line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.two_endpoint_jacobi_adjacent_no_common_root.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {x : K}
+  (five : Polynomial.eval x (RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndpointJacobiFive K) = 0) :
+  Polynomial.eval x (RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndpointJacobiFour K) ≠ 0
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.two_endpoint_jacobi_adjacent_no_common_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.069s
+user	0m0.744s
+sys	0m0.324s

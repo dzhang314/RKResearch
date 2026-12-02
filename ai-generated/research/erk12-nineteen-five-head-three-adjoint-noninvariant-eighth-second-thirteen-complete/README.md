@@ -220,14 +220,18 @@ at physical 15,14,13.
 * If 12 is the first fixed failure, its normalized
   reflected clock \(x\) is the remaining fifth fixed
   interior root, distinct from \(1,w,z,y\).
-  Its true localized fixed detector has nonzero \(s\)-read
-  by the distinct later clocks. Its ratio \(\rho\) need
-  not be found or algebraically normalized. By (2),
-  \(u(x,0)+\rho ((JP(x))_{P=X,Q,B,F}\oplus0)\) is in
-  \(\langle v_w,v_z,v_y\rangle\). Consequently the
-  five-by-five determinant with these three donor
-  columns, \(u(x,0)\), and the four-component
-  primitive column extended by zero must vanish.
+  Use an actual localized fixed detector \(e\), with
+  \(\beta e\ne0\) by its fixed pool. Its \(s\)-read
+  need not be nonzero. Apply (2) without dividing
+  by \(se\): the true right side
+  \[
+     (se)u(x,0)+(\beta e)((JP(x))_{P=X,Q,B,F}\oplus0)
+  \]
+  lies in \(\langle v_w,v_z,v_y\rangle\), by strict
+  support as before. Consequently the five-by-five
+  determinant with these three donor columns, \(u(x,0)\),
+  and the primitive column extended by zero still
+  vanishes. See the [projective first-failure erratum](../erk12-nineteen-five-head-three-adjoint-first-fixed-projective-erratum/README.md).
 
 * If 12 is a head, use its localized comparison
   starting at 12 with zero \(b^*\)-pool and nonzero

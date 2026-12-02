@@ -1,0 +1,10 @@
+dirk14-m6-two-two-live-bw-common-clock-silent-four-first-five 6
+dirk14-m6-two-two-live-bw-common-clock-silent-four-shared-tail 6
+dirk14-m6-two-two-live-bw-common-clock-silent-three-exterior-complete 6
+dirk14-m6-two-two-live-bw-common-clock-silent-late-forward-eigenline 6
+dirk14-m6-two-two-live-bw-common-clock-silent-eigenline-quotient-exclusion 8
+Verified 5 direct mathematical endpoint manifests and all entries.
+32 exact weighted-cap determinants; both physical shared memberships
+[72, 72, 72, 72] exact tap controls: extra zero at x/y/v or all-distinct
+18 six-site signed cardinals; 24 exact physical inverse-zero split controls
+Single-return proofs use paid triangular advances and signed ordinary pooling, not a scale census.

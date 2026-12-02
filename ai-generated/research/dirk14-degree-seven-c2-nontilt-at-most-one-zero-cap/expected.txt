@@ -1,0 +1,2 @@
+All six immutable fixed-bank and exactly-one-zero source manifests matched.
+Exact raw first-live residual, five independent cofactor pads, and all sparse/endpoint degree budgets.

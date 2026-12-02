@@ -1,0 +1,9 @@
+Both weighted Jacobi polynomials and both scaled forward forms satisfy the exact moments.
+Adjacent Jacobi Bezout degrees: 5 4
+Quadratic constant remainder = -29106*x**5 + 89775*x**4 - 94500*x**3 + 35000*x**2 - 1250
+Quadratic Bezout degrees: 4 4
+Cubic remainder degrees (u,x): [(3, 10), (3, 9), (3, 8)]
+Cubic projection (0, 1) has degree 48 ; after exact division: 33
+Cubic projection (0, 2) has degree 45 ; after exact division: 30
+Cubic quotient Bezout degrees: 29 32
+Independent finite sanity check: degree-preserving modulo 13 quotient gcd is 1.

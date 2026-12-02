@@ -1,0 +1,52 @@
+ERK12WidthEighteenMinimumRetainedNewtonTop
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.minimum_retained_six_embed_exterior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_retained_newton_top_of_exterior_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_retained_six_has_exterior_seed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.059s
+user	0m1.733s
+sys	0m0.317s
+AuditERK12WidthEighteenMinimumRetainedNewtonTop
+RKResearch.Certified.Graded.ERK12.WidthEighteen.minimum_retained_six_embed_exterior.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} {t : Fin 18} (prot : MinimumProtectedAligned A b t)
+  (Q : SharpPaidRetraction A b) {cut : Fin 18} (C : SharpRetainedCut Q.kept cut) {i : Fin 6} (inside : ↑i < 5) :
+  (sharpSixEmbed C) i ∈ sharpRetainedExterior Q cut
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.minimum_retained_six_embed_exterior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_retained_newton_top_of_exterior_read.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) {t : Fin 18}
+  (D : MinimumAlignedDelayed A b t) (prot : MinimumProtectedAligned A b t) (Q : SharpPaidRetraction A b) {cut : Fin 18}
+  (C : SharpRetainedCut Q.kept cut)
+  (active : ∀ i ∈ sharpRetainedExterior Q cut, RKResearch.Certified.Graded.Reverse.quadraticSeed A b i ≠ 0)
+  (distinct : Set.InjOn (RKResearch.Certified.Graded.reflectedClock A) ↑(sharpRetainedExterior Q cut)) {v : Fin 18 → K}
+  (grade : v ∈ RKResearch.Certified.Graded.treeSpace A 6)
+  (support : ∀ i ∉ RKResearch.Certified.Graded.ERK12.ProtectedPools.retainedAtOrAfter Q.kept cut, v i = 0)
+  (seen : ∃ i, ↑i < 5 ∧ RKResearch.Certified.Graded.ERK12.ProtectedPools.readPhysical (sharpSixEmbed C) v i ≠ 0) :
+  (RKResearch.Certified.Graded.ERK11PaidPrefix.tap A b 5) v ≠ 0
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_retained_newton_top_of_exterior_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_retained_six_has_exterior_seed.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i k : Fin 18), i ≤ k → A i k = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  {t : Fin 18} (P : MinimumProtectedAligned A b t) (Q : SharpPaidRetraction A b) {cut : Fin 18}
+  (C : SharpRetainedCut Q.kept cut) {ρ : Fin 18 → K}
+  (dual : ρ ∈ RKResearch.Certified.Graded.Reverse.annih (RKResearch.Certified.Graded.treeSpace A 6)) (live : ρ t ≠ 0) :
+  ∃ v ∈ RKResearch.Certified.Graded.treeSpace A 6,
+    (∀ i ∉ RKResearch.Certified.Graded.ERK12.ProtectedPools.retainedAtOrAfter Q.kept cut, v i = 0) ∧
+      ∃ i, ↑i < 5 ∧ RKResearch.Certified.Graded.ERK12.ProtectedPools.readPhysical (sharpSixEmbed C) v i ≠ 0
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_retained_six_has_exterior_seed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.211s
+user	0m0.818s
+sys	0m0.378s

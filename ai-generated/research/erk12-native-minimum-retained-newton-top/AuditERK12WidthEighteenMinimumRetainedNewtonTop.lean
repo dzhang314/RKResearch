@@ -1,0 +1,12 @@
+module
+
+import ERK12WidthEighteenMinimumRetainedNewtonTop
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check minimum_retained_six_embed_exterior
+#print axioms minimum_retained_six_embed_exterior
+#check actual_minimum_retained_newton_top_of_exterior_read
+#print axioms actual_minimum_retained_newton_top_of_exterior_read
+#check actual_minimum_retained_six_has_exterior_seed
+#print axioms actual_minimum_retained_six_has_exterior_seed

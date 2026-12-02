@@ -1,0 +1,22 @@
+Independent replay, lean 4.36.0, source then fresh importer.
+ERK12WidthEighteenLinearTailPaid.lean:83:28: warning: This simp argument is unused:
+  row_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_linear_tail_paid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_linear_tail_paid.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} (floor : OrdinaryElevenNoWidthSixteen K)
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (no : ¬AlignedOrdinaryTwelveWidthEighteen K) (P T : Fin 16 → K)
+  (graph :
+    ∀ v ∈ RKResearch.Certified.Graded.treeSpace A 9,
+      RKResearch.Certified.Graded.Reverse.linearTailCopy P T ((RKResearch.Certified.Graded.prefixRestrict ⋯) v) = v) :
+  WidthEighteenLinearTailPaid A b P T
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_linear_tail_paid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

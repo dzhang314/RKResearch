@@ -1,0 +1,7 @@
+module
+public import ERK12WidthEighteenLinearTailPaid
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check actual_width_eighteen_linear_tail_paid
+#print axioms actual_width_eighteen_linear_tail_paid

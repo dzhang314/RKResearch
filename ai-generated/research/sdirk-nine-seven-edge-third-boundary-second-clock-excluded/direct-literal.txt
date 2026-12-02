@@ -1,0 +1,2 @@
+literal entrywise cubic/quartic tensor probes, tau-leading and three affine pencil determinants, all 168 simple quartic degrees and rank-58 repeated pencil with literal two-fifth square in both orientations 65537
+literal entrywise cubic/quartic tensor probes, tau-leading and three affine pencil determinants, all 168 simple quartic degrees and rank-58 repeated pencil with literal two-fifth square in both orientations 786433

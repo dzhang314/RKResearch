@@ -1,0 +1,4 @@
+Literal ninth filler 1: its two original high covectors have a strict rank-two tail-hull minor.
+Literal ninth filler 2: its two original high covectors have a strict rank-two tail-hull minor.
+Literal ninth filler 3: its two original high covectors have a strict rank-two tail-hull minor.
+No four-dimensional restored band inside B2 P4 can repair these fixed rows and scalar data.

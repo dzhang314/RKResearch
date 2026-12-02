@@ -1,0 +1,3 @@
+Exact one-local-axis primitive budgets, seven-site raw advance and two-copy effective tap identities.
+Exact double primitive contact identity and all original degree-five scalar/marked inputs.
+Exact second exceptional raw self and common earlier hidden tap; doubled-center test keeps the earlier mark.

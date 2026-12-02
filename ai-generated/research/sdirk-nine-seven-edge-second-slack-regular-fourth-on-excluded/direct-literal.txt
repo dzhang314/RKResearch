@@ -1,0 +1,6 @@
+complete place 1039 284 21 718 degree 8/6/2 leading 207 1 207 two remaining roots [223, 962]
+off clock/defect 223 567 on4 weight/undivided square 1037 878
+off clock/defect 962 874 on4 weight/undivided square 98 972
+complete place 1163 598 561 1065 degree 8/6/2 leading 701 1 701 two remaining roots [394, 554]
+off clock/defect 394 747 on4 weight/undivided square 327 1074
+off clock/defect 554 1162 on4 weight/undivided square 493 1083

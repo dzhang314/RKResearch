@@ -1,0 +1,3 @@
+original previous degree=8 times 3; linear incidence inverse pivots [0, 2, 2, 3, 4, 5, 6]
+degree-eight complete incidence, divisor degrees 8 6 2 quadratic coefficients ef0d786faff48a142e7971196fcfa3f80ae9a983988579c2d603390178c382e2
+all original quotient units and seven modified readings checked; undivided on4 square b8dd48da3c499e0770a8881cd23546b8aeeb19eb682fd6c559c4776608aa9cac inverse ce53215eb850a578bcfe1ecdbedae8fdb9a1fe7e5e2c16c160e34575d486f21a

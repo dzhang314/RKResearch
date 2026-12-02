@@ -1,0 +1,3 @@
+original previous degree=24, q-linear gcd; linear incidence inverse pivots [0, 2, 2, 3, 4, 5, 6]
+degree-eight complete incidence, divisor degrees 8 6 2 quadratic coefficients fe1313b12863c30efdee978df83d3312a036e4d70cbc8cbd7337418baeb8ec78
+all original quotient units and seven modified readings checked; undivided on4 square ca5dea5b26a13ed32a4d5d660955750271551d8ff7b1254813d7d8bf4acea534 inverse cdebb7af7e9948375a21534d614f81ce59c5647a9784f2318e3e96ea683177f9

@@ -1,0 +1,10 @@
+module
+
+import ERK12WidthEighteenMinimumRetainedWedge
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check actual_minimum_retained_four_budget_subtail_geometric
+#print axioms actual_minimum_retained_four_budget_subtail_geometric
+#check actual_minimum_retained_distinct_tail_third_fourth_zero
+#print axioms actual_minimum_retained_distinct_tail_third_fourth_zero

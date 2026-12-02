@@ -1,0 +1,60 @@
+ERK12WidthEighteenMinimumRetainedWedge
+ERK12WidthEighteenMinimumRetainedWedge.lean:187:56: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ERK12WidthEighteenMinimumRetainedWedge.lean:191:56: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ERK12WidthEighteenMinimumRetainedWedge.lean:187:56: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ERK12WidthEighteenMinimumRetainedWedge.lean:191:56: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_retained_four_budget_subtail_geometric' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_retained_distinct_tail_third_fourth_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m4.574s
+user	0m3.664s
+sys	0m0.885s
+AuditERK12WidthEighteenMinimumRetainedWedge
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_retained_four_budget_subtail_geometric.{u_1}
+  {K : Type u_1} [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) {t : Fin 18}
+  (prot : MinimumProtectedAligned A b t) (Q : SharpPaidRetraction A b) {cut : Fin 18} (C : SharpRetainedCut Q.kept cut)
+  (gap :
+    RKResearch.Certified.Graded.reflectedClock A ((sharpSixEmbed C) 1) ≠
+      RKResearch.Certified.Graded.reflectedClock A ((sharpSixEmbed C) 2))
+  {v : Fin 18 → K} (grade : v ∈ RKResearch.Certified.Graded.treeSpace A 7)
+  (support : ∀ i ∉ RKResearch.Certified.Graded.ERK12.ProtectedPools.retainedAfter Q.kept cut, v i = 0)
+  (vis : (RKResearch.Certified.Graded.ERK11PaidPrefix.tap A b 4) v ≠ 0) :
+  (RKResearch.Certified.Graded.ERK11PaidPrefix.tap A b 3) v ^ 2 =
+    (RKResearch.Certified.Graded.ERK11PaidPrefix.tap A b 2) v *
+      (RKResearch.Certified.Graded.ERK11PaidPrefix.tap A b 4) v
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_retained_four_budget_subtail_geometric' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_retained_distinct_tail_third_fourth_zero.{u_1}
+  {K : Type u_1} [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) {t : Fin 18}
+  (prot : MinimumProtectedAligned A b t) (Q : SharpPaidRetraction A b) {cut : Fin 18} (C : SharpRetainedCut Q.kept cut)
+  (ker : StableSevenRetractionKernel Q)
+  (gap :
+    RKResearch.Certified.Graded.reflectedClock A ((sharpSixEmbed C) 1) ≠
+      RKResearch.Certified.Graded.reflectedClock A ((sharpSixEmbed C) 2))
+  {v : Fin 18 → K} (grade : v ∈ RKResearch.Certified.Graded.treeSpace A 6)
+  (support : ∀ i ∉ RKResearch.Certified.Graded.ERK12.ProtectedPools.retainedAtOrAfter Q.kept cut, v i = 0)
+  (top : (RKResearch.Certified.Graded.ERK11PaidPrefix.tap A b 5) v ≠ 0) :
+  (RKResearch.Certified.Graded.ERK11PaidPrefix.tap A b 4) v = 0 ∧
+    (RKResearch.Certified.Graded.ERK11PaidPrefix.tap A b 3) v = 0
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_retained_distinct_tail_third_fourth_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.768s
+user	0m1.513s
+sys	0m1.234s

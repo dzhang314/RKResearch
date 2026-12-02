@@ -1,0 +1,5 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-single-overlap-origin-canceled-proper-distinct-gap-two-clean-first-and-fitted-cut 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-single-overlap-origin-canceled-proper-distinct-gap-four-next-raw 6
+dirk14-m6-invariant-fourth-two-nonzero-core-clocks 6
+Verified 3 direct mathematical endpoint manifests and all entries.
+5 exact cardinal systems; 360 guarded partial-fraction checks; anchored primitive invertibility sanity check

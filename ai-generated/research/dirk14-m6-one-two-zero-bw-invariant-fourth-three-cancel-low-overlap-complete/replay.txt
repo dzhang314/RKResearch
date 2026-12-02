@@ -1,0 +1,18 @@
+dirk14-m6-one-two-zero-bw-escaping-fourth-complete 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-constant-fifth-three-cancel-low-overlap 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-affine-fifth-three-cancel-nonpole 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-affine-fifth-origin-pole-exclusion 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-affine-fifth-proper-pole-reverse-headed 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-affine-fifth-proper-pole-reverse-fixed 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-affine-fifth-proper-pole-reverse-offgrid 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-affine-fifth-proper-pole-reverse-origin 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-affine-fifth-proper-pole-reverse-canceled-class 9
+dirk14-m6-one-two-zero-bw-invariant-fourth-affine-fifth-proper-pole-reverse-canceled-nonclass 8
+dirk14-m6-one-two-zero-bw-invariant-fourth-affine-fifth-proper-pole-reverse-shared 6
+Verified 11 direct mathematical endpoint manifests and all entries.
+constant-fifth-three-cancel-low-overlap exact replay byte-matched
+affine-fifth-three-cancel-nonpole exact replay byte-matched
+affine-fifth-origin-pole-exclusion exact replay byte-matched
+affine-fifth-proper-pole-reverse-origin exact replay byte-matched
+affine-fifth-proper-pole-reverse-canceled-nonclass exact replay byte-matched
+affine-fifth-proper-pole-reverse-shared exact replay byte-matched

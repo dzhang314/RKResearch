@@ -1,0 +1,8 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-single-overlap-origin-canceled-proper-distinct-gap-high-contacts 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-single-overlap-origin-canceled-proper-distinct-gap-five-complete 6
+dirk14-m6-invariant-fourth-two-nonzero-core-clocks 6
+Verified 3 direct mathematical endpoint manifests and all entries.
+1237 6 fixed assignments; squarefree quintic and adjugate guards; next-raw rank 40 of 40
+1361 6 fixed assignments; squarefree quintic and adjugate guards; next-raw rank 40 of 40
+202751 6 fixed assignments; squarefree quintic and adjugate guards; next-raw rank 40 of 40
+202987 6 fixed assignments; squarefree quintic and adjugate guards; next-raw rank 40 of 40

@@ -1,0 +1,2 @@
+Original actual YR read and affine cubic ratio verified
+Original third-scalar fourth cross before any extra division: s*w**3*(s - w)*(t - w)**2/(4*(3*s - 2*t))

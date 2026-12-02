@@ -1,0 +1,4 @@
+Actual old rooted residual indices 2,20,22,45 span the restored four-dimensional Z7 test.
+Four remaining scalar receivers give strict determinant in (.0000017313,.0000017314).
+Unique remaining W7 targets for D6, M(Y^2 H) and M V with all exact output-moment balances.
+Only the conditional projected W7 assignments are solved; future forward restore and actual ninth not claimed.

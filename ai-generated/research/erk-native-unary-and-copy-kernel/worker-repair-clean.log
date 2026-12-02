@@ -1,0 +1,8 @@
+ERKUnaryDefectRepair
+'RKResearch.Certified.Graded.Reverse.strict_late_row_repairs_unary_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.974s
+user	0m1.439s
+sys	0m0.525s

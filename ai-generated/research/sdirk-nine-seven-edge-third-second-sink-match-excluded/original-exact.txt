@@ -1,0 +1,4 @@
+original six homogeneous row y-degrees by tau power [[2, 1], [2, 1], [2, 1], [6, 5], [2, 1], [2, 1]] five fixed rows; all three original Segre wedges bi-degree (15,10), padded resultant cap 300
+all 72 original coefficients and 33 wedge coefficients, original field coefficient sha256 5dc7214d080a1d217b223d8cfc5cd2fc423e618feeadd20276d8588f96f5ddb5
+233 all reductions equal; all three resultants attain original upper bound 300, common gcd 270 = 90 simple plus 45 quadruple degrees
+1009 all reductions equal; all three resultants attain original upper bound 300, common gcd 270 = 90 simple plus 45 quadruple degrees

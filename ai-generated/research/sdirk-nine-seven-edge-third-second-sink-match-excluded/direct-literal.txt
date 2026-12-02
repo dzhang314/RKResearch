@@ -1,0 +1,4 @@
+233 all 72 original matrix sections reconstructed from seven signed individual masses at 8 mate values × 3 independent fourth quadratics × 2 fifth constants, including the unclipped matched row and whole marked sum
+233 opposite tau-pencil solve, finite five individual-mass pooled quartics and both literal fourth/fifth orders for infinite eta; base degrees [45, 3, 87] absolute Gram splitting degrees [2, 2]
+1009 all 72 original matrix sections reconstructed from seven signed individual masses at 8 mate values × 3 independent fourth quadratics × 2 fifth constants, including the unclipped matched row and whole marked sum
+1009 opposite tau-pencil solve, finite five individual-mass pooled quartics and both literal fourth/fifth orders for infinite eta; base degrees [45, 3, 87] absolute Gram splitting degrees [3]

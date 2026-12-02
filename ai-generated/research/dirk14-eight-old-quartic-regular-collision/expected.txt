@@ -1,0 +1,4 @@
+Strict outward contraction for all six unguarded regular equations.
+Separated-amplitude quotient strictly in (-.000406,-.000404); this unguarded root forces x9=eta*r.
+Degree-12 distinct hull integral strictly in (8e-10,1.1e-9); no scalar quadrature on these nodes at any weights.
+Other physical labels and both unassigned scalar roots are separated; no regular ninth claimed.

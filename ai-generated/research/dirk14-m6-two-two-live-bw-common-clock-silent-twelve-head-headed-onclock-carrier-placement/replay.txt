@@ -1,0 +1,13 @@
+dirk14-m6-two-two-live-bw-gram-formal-clean-profile 6
+dirk14-m6-two-two-live-bw-no-extra-common-roots 6
+dirk14-m6-two-two-live-bw-invariant-common-reverse-clock-d-support 6
+dirk14-m6-two-two-live-bw-common-clock-silent-four-first-five 6
+dirk14-m6-two-two-live-bw-common-clock-silent-four-literal-tail 6
+dirk14-m6-two-two-live-bw-common-clock-silent-three-exterior-complete 6
+dirk14-m6-two-two-live-bw-common-clock-silent-twelve-head-headless-formal-complete 6
+dirk14-m6-two-two-live-bw-common-clock-silent-eigenline-quotient-exclusion 8
+Verified 8 direct mathematical endpoint manifests and all entries.
+19 exact cross-multiplication controls for the guarded ordinary cubic.
+14759: D roots [1895, 3410, 4523, 10237, 11350, 12865], C roots [6038, 6605, 13930]; 18 actual fixed determinant values nonzero, norm 1213.
+26903: D roots [2551, 4139, 8606, 18298, 22765, 24353], C roots [11035, 11496, 15140]; 18 actual fixed determinant values nonzero, norm 6014.
+24 genuine four-profile plus carrier signed mass controls with zero-amplitude cases explicit.

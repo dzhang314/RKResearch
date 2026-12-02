@@ -1,0 +1,12 @@
+module
+
+import ERK12WidthEighteenAlignedStableSevenExit
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check actual_minimum_retained_distinct_active_newton_false
+#print axioms actual_minimum_retained_distinct_active_newton_false
+#check actual_minimum_aligned_stable_seven_false
+#print axioms actual_minimum_aligned_stable_seven_false
+#check actual_minimum_aligned_stable_at_most_six_zeros
+#print axioms actual_minimum_aligned_stable_at_most_six_zeros

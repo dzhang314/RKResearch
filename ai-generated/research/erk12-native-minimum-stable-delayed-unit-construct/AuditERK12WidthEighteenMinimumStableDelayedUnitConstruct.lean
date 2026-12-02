@@ -1,0 +1,7 @@
+module
+import ERK12WidthEighteenMinimumStableDelayedUnitConstruct
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+#check actual_minimum_stable_delayed_nonunit_active_ratios_different
+#print axioms actual_minimum_stable_delayed_nonunit_active_ratios_different
+#check actual_minimum_stable_delayed_unit_balance_marker
+#print axioms actual_minimum_stable_delayed_unit_balance_marker

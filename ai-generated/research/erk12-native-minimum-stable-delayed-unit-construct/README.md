@@ -1,0 +1,3 @@
+# Actual nonunit ratios and the delayed stable unit-fibre marker constructor
+
+The true weighted quintic bw or its terminal-zero reflected difference detects unequal b/h ratios at distinct original nonunit living peers; which row is used depends on the actual terminal head read. At unit, a nonzero living exterior read in a short h-balanced candidate gives a real original marker after compensation by the arbitrary terminal dual. Zero compensated ordinary mass would make it pure, and the single living clock cannot hold a nonzero degree-two head. Exact Lean 4.36.0 source/fresh 2.732s/1.418s, standard axioms only.

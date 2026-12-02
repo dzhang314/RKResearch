@@ -1,0 +1,65 @@
+ERK12WidthEighteenMinimumStableDelayedUnitConstruct
+ERK12WidthEighteenMinimumStableDelayedUnitConstruct.lean:56:18: warning: This simp argument is unused:
+  diag_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [δ, a, z]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_stable_delayed_nonunit_active_ratios_different' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_stable_delayed_unit_balance_marker' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.732s
+user	0m2.232s
+sys	0m0.468s
+AuditERK12WidthEighteenMinimumStableDelayedUnitConstruct
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_stable_delayed_nonunit_active_ratios_different.{u_1}
+  {K : Type u_1} [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (ho : RKResearch.HasOrder 12 A b) {t : Fin 18} (D : MinimumAlignedDelayed A b t) {U : Submodule K (Fin 18 → K)}
+  {w : Fin 18 → K} (H : MinimumLiveHead A 2 U w) (raw : U ≤ ghostSpace b) {i j : Fin 18} (ij : i ≠ j)
+  (off : RKResearch.Certified.Graded.reflectedClock A i ≠ 0)
+  (clock : RKResearch.Certified.Graded.reflectedClock A i = RKResearch.Certified.Graded.reflectedClock A j)
+  (bi : b i ≠ 0) (bj : b j ≠ 0) (hj : RKResearch.Certified.Graded.Reverse.quadraticSeed A b j ≠ 0) :
+  b i * RKResearch.Certified.Graded.Reverse.quadraticSeed A b j -
+      b j * RKResearch.Certified.Graded.Reverse.quadraticSeed A b i ≠
+    0
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_stable_delayed_nonunit_active_ratios_different' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_stable_delayed_unit_balance_marker.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) {t : Fin 18}
+  (D : MinimumAlignedDelayed A b t) {ρ : Fin 18 → K}
+  (split :
+    RKResearch.Certified.Graded.Reverse.annih (RKResearch.Certified.Graded.treeSpace A 6) =
+      RKResearch.Certified.Graded.Reverse.back A b 4 ⊔ K ∙ ρ)
+  (rt : ρ t ≠ 0) {U : Submodule K (Fin 18 → K)} {w : Fin 18 → K} (H : MinimumLiveHead A 2 U w)
+  (rawCore : U ≤ ghostSpace b)
+  (many :
+    5 ≤
+      (RKCert.Endpoint.WeightedClock.weightedSites (RKResearch.Certified.Graded.nodes A)
+          ((RKResearch.Certified.Graded.diag b) w)).card)
+  {Q : SharpPaidRetraction A b} {cut : Fin 18} (C : SharpRetainedCut Q.kept cut)
+  (inside : t ∈ RKResearch.Certified.Graded.ERK12.ProtectedPools.retainedAtOrAfter Q.kept cut) {v : Fin 18 → K}
+  (support : ∀ i ∉ RKResearch.Certified.Graded.ERK12.ProtectedPools.retainedAtOrAfter Q.kept cut, v i = 0)
+  (unit : ∀ (i : Fin 18), v i ≠ 0 → RKResearch.Certified.Graded.reflectedClock A i = 0)
+  (balanced :
+    ∀ (L : Polynomial K),
+      (RKResearch.Certified.Graded.row
+            ((RKCert.Endpoint.weightedEval (RKResearch.Certified.Graded.reflectedClock A)
+                (RKResearch.Certified.Graded.Reverse.quadraticSeed A b))
+              L))
+          v =
+        0)
+  {i : Fin 18} (it : i ≠ t) (bi : b i ≠ 0) (vi : v i ≠ 0) : ∃ T, MinimumStableRetainedUnitMarker A b Q cut T
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_stable_delayed_unit_balance_marker' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.418s
+user	0m1.063s
+sys	0m0.341s

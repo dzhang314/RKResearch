@@ -1,0 +1,2 @@
+233 50 literal mate samples, two displaced fifth gauges and all three exact fourth pencils; independent degree 48 interpolation with spare point, complete divided witness
+1009 50 literal mate samples, two displaced fifth gauges and all three exact fourth pencils; independent degree 48 interpolation with spare point, complete divided witness

@@ -1,0 +1,7 @@
+dirk14-m6-two-two-live-bw-common-clock-silent-i10-degree-six-source 6
+dirk14-m6-two-two-live-bw-no-extra-common-roots 6
+Verified 2 direct mathematical endpoint manifests and all entries.
+Q_gamma and true finite-scale functional exact controls = 6; top-coefficient identity controls = 24
+fixed exact sample scale primitive numerator: 42919,-214002,469800,-613800,481140,-210600,39780
+both padded Sylvester rank budgets checked, retaining lower degrees and zero first polynomial
+At most six real scales at fixed normalized pair; common-hull rank restrictions only.

@@ -1,0 +1,5 @@
+order 12 prime 43 pairs 25 product 32
+order 14 prime 1237 pairs 36 product 1127
+order 16 prime 1033 pairs 49 product 99
+order 18 prime 3529 pairs 64 product 2119
+order 20 prime 523 pairs 81 product 26

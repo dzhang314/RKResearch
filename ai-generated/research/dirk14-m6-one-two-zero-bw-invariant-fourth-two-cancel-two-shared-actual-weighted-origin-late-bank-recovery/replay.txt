@@ -1,0 +1,20 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-outside-gap-exclusion 8
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-solitary-gap-exclusion 8
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-monic-opening 8
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-second-tap 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-first-gap-clock 8
+Verified 5 direct mathematical endpoint manifests and all entries.
+202751 weighted-origin actual fourth/late-exterior/fifth counts 480 960 1440 4320 4320
+zero-first 104722 66384 31048 45545
+monic 143549 24180 68810 198883 141972 192835
+degree-two ghost (infinity, pole, finite) 52731 129954 105059
+degree-three ghost (infinity, pole, finite) 1 185170 35419
+one-late actual fifth 69303
+no-late actual fifth 11402 180837 59791 12799
+202987 weighted-origin actual fourth/late-exterior/fifth counts 480 960 1440 4320 4320
+zero-first 94120 19100 27719 137365
+monic 136955 42389 28415 171704 163244 62058
+degree-two ghost (infinity, pole, finite) 78902 57930 80865
+degree-three ghost (infinity, pole, finite) 1 168531 93554
+one-late actual fifth 71116
+no-late actual fifth 110332 4340 33218 13747

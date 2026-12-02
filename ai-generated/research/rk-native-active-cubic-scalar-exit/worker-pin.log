@@ -1,0 +1,23 @@
+RKActiveCubicScalarExit
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.ActiveCubic.active_cubic_quotient_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.441s
+user	0m1.659s
+sys	0m0.774s
+AuditRKActiveCubicScalarExit
+RKResearch.Certified.Graded.ERK12.WidthEighteen.ActiveCubic.active_cubic_quotient_false.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] {P D : Polynomial K} (pd : P.natDegree = 3) (pn : P ≠ 0) (dd : D.natDegree = 3) {x : K} (xn : x ≠ 0)
+  (root : Polynomial.eval x P = 0 ∨ Polynomial.eval x D = 0)
+  (marks : ∀ (k : Fin 2), Polynomial.eval x (RKResearch.Certified.Graded.primitive (Polynomial.X ^ (1 + ↑k) * P)) = 0)
+  (moments :
+    ∀ (k : Fin 5), Polynomial.eval 1 (RKResearch.Certified.Graded.primitive (Polynomial.X ^ (1 + ↑k) * (P * D))) = 0) :
+  False
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.ActiveCubic.active_cubic_quotient_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.093s
+user	0m0.750s
+sys	0m0.342s

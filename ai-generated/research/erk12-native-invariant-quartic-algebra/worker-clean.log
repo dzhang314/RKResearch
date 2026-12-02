@@ -1,0 +1,35 @@
+ERK12WidthEighteenInvariantQuarticAlgebra
+ERK12WidthEighteenInvariantQuarticAlgebra.lean:94:27: warning: This simp argument is unused:
+  ne
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [part, blockMask, Ne.symm ne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_quartic_four_pure_five_clock_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_quartic_four_tree_five_fibre_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_mul_closed_of_minimum_quartic_four_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.977s
+user	0m1.326s
+sys	0m0.604s
+AuditERK12WidthEighteenInvariantQuarticAlgebra
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_quartic_four_pure_five_clock_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_quartic_four_tree_five_fibre_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_mul_closed_of_minimum_quartic_four_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.342s
+user	0m0.828s
+sys	0m0.508s

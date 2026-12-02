@@ -1,0 +1,7 @@
+module
+import ERK12WidthEighteenInvariantQuarticAlgebra
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+#print axioms actual_quartic_four_pure_five_clock_step
+#print axioms actual_quartic_four_tree_five_fibre_lift
+#print axioms actual_mul_closed_of_minimum_quartic_four_invariant

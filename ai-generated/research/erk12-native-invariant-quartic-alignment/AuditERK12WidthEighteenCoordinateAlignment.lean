@@ -1,0 +1,10 @@
+module
+import ERK12WidthEighteenCoordinateAlignment
+
+open RKResearch.Certified.Graded
+open RKResearch.Certified.Graded.Reverse
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+#print axioms profileIndicator_mem
+#print axioms literal_two_aliases_fill_annihilator
+#print axioms actual_minimum_coordinate_grade_nine_aligns
+#print axioms actual_minimum_quartic_four_invariant_aligns

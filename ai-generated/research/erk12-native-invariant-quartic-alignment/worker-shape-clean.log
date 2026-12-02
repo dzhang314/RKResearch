@@ -1,0 +1,8 @@
+RKTwoLiteralAliasesShape
+'RKResearch.Certified.Graded.Reverse.literal_two_aliases_fill_annihilator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.418s
+user	0m1.275s
+sys	0m0.702s

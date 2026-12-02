@@ -1,0 +1,26 @@
+ERK12WidthEighteenCoordinateAlignment
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_coordinate_grade_nine_aligns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_quartic_four_invariant_aligns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.211s
+user	0m1.572s
+sys	0m0.638s
+AuditERK12WidthEighteenCoordinateAlignment
+'RKResearch.Certified.Graded.profileIndicator_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.Reverse.literal_two_aliases_fill_annihilator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_coordinate_grade_nine_aligns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_quartic_four_invariant_aligns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.493s
+user	0m0.917s
+sys	0m0.575s

@@ -1,0 +1,8 @@
+module
+
+import ERK12WidthEighteenEigenLiteralThirdRows
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check eigen_literal_third_scaled_rows
+#print axioms eigen_literal_third_scaled_rows

@@ -1,0 +1,26 @@
+ERK12WidthEighteenEigenLiteralThirdRows
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.eigen_literal_third_scaled_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.452s
+user	0m1.970s
+sys	0m0.474s
+AuditERK12WidthEighteenEigenLiteralThirdRows
+RKResearch.Certified.Graded.ERK12.WidthEighteen.eigen_literal_third_scaled_rows.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] {B : Matrix (Fin 17) (Fin 17) K} {w : Fin 17 → K} (st : ∀ (i j : Fin 17), i ≤ j → B i j = 0)
+  (data : EigenLiteralTailData B w) (s : K) (sn : s ≠ 0) :
+  have j := eigenRetainedLast;
+  have p := eigenRetainedSecond;
+  have i := eigenRetainedThird;
+  have y := RKResearch.Certified.Graded.reflectedClock B j;
+  RKResearch.Certified.Graded.Reverse.FoldedEigenThirdRows (eigenRetainedRatio B)
+    (RKResearch.Certified.Graded.reflectedClock B i / y) (w i / s)
+    (RKResearch.Certified.Graded.Reverse.firstSeed B w i / (s * y)) (B j i * w j / (s * y)) (B p i * w p / (s * y))
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.eigen_literal_third_scaled_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.136s
+user	0m0.822s
+sys	0m0.314s

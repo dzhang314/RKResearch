@@ -1,0 +1,3 @@
+# The four exact scalar equations at the third retained position
+
+Over a characteristic-zero field, the genuine reflected rows and the actual advance of the first folded residual give the four checked scalar equations at the third-last retained stage. Strictness reduces each transpose there to the two possible later physical receivers. The conversion divides only by a chosen nonzero normalization and the last reflected clock, not by the third residual or its stage weight. Thus both the zero and nonzero third weight are covered by the same interface. Bounded source and fresh-import audit passed with standard axioms on Lean 4.36.0.

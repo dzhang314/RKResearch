@@ -1,0 +1,59 @@
+ERK12WidthEighteenEigenLiteralRank
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.eigen_literal_ninth_clock_escape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_eigen_literal_reverse_shape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_eigen_literal_ninth_clock_drops_six' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m3.402s
+user	0m1.730s
+sys	0m0.885s
+AuditERK12WidthEighteenEigenLiteralRank
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_eigen_literal_reverse_shape.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0)
+  (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (nonaligned : RKResearch.Certified.Graded.Reverse.firstSeed A b ≠ 0) {x : Fin 17} (frame : EigenLiteralFrame A b x)
+  (escape :
+    ¬Submodule.map (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.nodes A))
+          (RKResearch.Certified.Graded.Reverse.annih (RKResearch.Certified.Graded.treeSpace A 9)) ≤
+        RKResearch.Certified.Graded.Reverse.annih (RKResearch.Certified.Graded.treeSpace A 9)) :
+  have B := RKResearch.Certified.Graded.prefixMatrix A ⋯;
+  have w := RKResearch.Certified.Graded.Reverse.literalTerminalFold x b;
+  have d := RKResearch.Certified.Graded.Reverse.firstSeed B w;
+  RKResearch.Certified.Graded.Reverse.annih (RKResearch.Certified.Graded.treeSpace B 9) = K ∙ d ∧
+    RKResearch.Certified.Graded.Reverse.annih (RKResearch.Certified.Graded.treeSpace B 8) =
+        K ∙ d ⊔ K ∙ (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock B)) d ∧
+      ∀ (v : Fin 17 → K), (RKResearch.Certified.Graded.row d) v = 0 ↔ v ∈ RKResearch.Certified.Graded.treeSpace B 9
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_eigen_literal_ninth_clock_drops_six.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (nonaligned : RKResearch.Certified.Graded.Reverse.firstSeed A b ≠ 0) {x : Fin 17} (frame : EigenLiteralFrame A b x)
+  (escape :
+    ¬Submodule.map (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.nodes A))
+          (RKResearch.Certified.Graded.Reverse.annih (RKResearch.Certified.Graded.treeSpace A 9)) ≤
+        RKResearch.Certified.Graded.Reverse.annih (RKResearch.Certified.Graded.treeSpace A 9))
+  {u : Fin 17 → K} (u9 : u ∈ RKResearch.Certified.Graded.treeSpace (RKResearch.Certified.Graded.prefixMatrix A ⋯) 9)
+  {a : K}
+  (eu :
+    (RKResearch.Certified.Graded.diag
+          (RKResearch.Certified.Graded.nodes (RKResearch.Certified.Graded.prefixMatrix A ⋯)))
+        u =
+      a • u) :
+  u ∈ RKResearch.Certified.Graded.treeSpace (RKResearch.Certified.Graded.prefixMatrix A ⋯) 6
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.eigen_literal_ninth_clock_escape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_eigen_literal_reverse_shape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_eigen_literal_ninth_clock_drops_six' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.253s
+user	0m0.817s
+sys	0m0.427s

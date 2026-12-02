@@ -1,0 +1,8 @@
+module
+public import ERK12WidthEighteenEigenLiteralRank
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+#check actual_eigen_literal_reverse_shape
+#check actual_eigen_literal_ninth_clock_drops_six
+#print axioms eigen_literal_ninth_clock_escape
+#print axioms actual_eigen_literal_reverse_shape
+#print axioms actual_eigen_literal_ninth_clock_drops_six

@@ -1,0 +1,32 @@
+ERKAffineStrictConjugation
+'RKResearch.Certified.Graded.affineConjugate_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.affineConjugate_intertwines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.affineConjugate_clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.affineConjugate_tree_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m2.196s
+user	0m1.179s
+sys	0m0.590s
+AuditERKAffineStrictConjugation
+RKResearch.Certified.Graded.affineConjugate_strict.{u_1} {K : Type u_1} [Field K] {n : ℕ} {A : Matrix (Fin n) (Fin n) K}
+  {a d : Fin n} (ad : a ≤ d) (μ : K) (strict : ∀ (i j : Fin n), i ≤ j → A i j = 0) (i j : Fin n) :
+  i ≤ j → affineConjugate A a d μ i j = 0
+RKResearch.Certified.Graded.affineConjugate_intertwines.{u_1} {K : Type u_1} [Field K] {n : ℕ}
+  {A : Matrix (Fin n) (Fin n) K} {a d : Fin n} (ad : a ≠ d) {μ : K} (nz : μ ≠ 0) (v : Fin n → K) :
+  (mat (affineConjugate A a d μ)) ((affineCoordinateMix a d μ) v) = (affineCoordinateMix a d μ) ((mat A) v)
+RKResearch.Certified.Graded.affineConjugate_clock.{u_1} {K : Type u_1} [Field K] {n : ℕ} {A : Matrix (Fin n) (Fin n) K}
+  {a d : Fin n} (ad : a ≠ d) {μ : K} (nz : μ ≠ 0) (same : nodes A a = nodes A d) :
+  nodes (affineConjugate A a d μ) = nodes A
+RKResearch.Certified.Graded.affineConjugate_tree_transport.{u_1} {K : Type u_1} [Field K] {n : ℕ}
+  {A : Matrix (Fin n) (Fin n) K} {a d : Fin n} (ad : a ≠ d) {μ : K} (nz : μ ≠ 0) (q : ℕ)
+  (matched : ∀ (t : RKResearch.FiniteRootedTree), ↑t.order ≤ q → RKResearch.Φ t A a = RKResearch.Φ t A d)
+  (t : RKResearch.FiniteRootedTree) (ht : ↑t.order ≤ 2 * q) :
+  RKResearch.Φ t (affineConjugate A a d μ) = (affineCoordinateMix a d μ) (RKResearch.Φ t A)
+'RKResearch.Certified.Graded.affineConjugate_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.affineConjugate_intertwines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.affineConjugate_clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.affineConjugate_tree_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m0.998s
+user	0m0.674s
+sys	0m0.322s

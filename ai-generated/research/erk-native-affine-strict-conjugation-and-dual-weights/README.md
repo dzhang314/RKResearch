@@ -1,0 +1,7 @@
+# Strict affine conjugation and exact elementary-weight transport
+
+The first module constructs the actual matrix obtained by conjugating by one affine coordinate mix and its reciprocal. When the source coordinate precedes the changed coordinate, this matrix is strictly explicit on the original physical order. If the anchor clocks agree and the mixing factor is nonzero, every clock stays unchanged. The included theorem gives exact genuine rooted columns through twice the anchor matching tree size.
+
+The second module constructs the corresponding output weights by the explicit dual formula. The transformed row applied to any transformed vector has exactly the old pairing. Thus all elementary weights through the doubled matched size are unchanged. For the next genuine root split, the elementary weight difference is exactly (μ−1)b_d times the product of the two original anchor differences. This is a signed or unsigned field identity independent of any normalization, with no assumed actual order. It is the matrix-and-row transport needed to use the separately checked finite affine moment fit; it does not yet construct a width-sixteen tableau from a width-eighteen original or claim a new RK stage floor.
+
+Replay SOURCE_ORDER.tsv against the public dependency pin. All four exact checks passed Lean 4.36.0 at the existing 30-second serial default cap and no restores; only two unused section lints were observed in the signed row file, and all audited endpoints have standard axioms only.

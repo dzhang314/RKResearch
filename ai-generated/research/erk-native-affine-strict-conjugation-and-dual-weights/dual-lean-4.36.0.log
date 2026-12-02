@@ -1,0 +1,58 @@
+ERKAffineConjugateWeights
+ERKAffineConjugateWeights.lean:21:8: warning: automatically included section variable(s) unused in theorem `_private.ERKAffineConjugateWeights.0.RKResearch.Certified.Graded.mix_eq_add_coordinate`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ERKAffineConjugateWeights.lean:35:0: warning: automatically included section variable(s) unused in theorem `RKResearch.Certified.Graded.affineConjugateWeights_at_second`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'RKResearch.Certified.Graded.affineConjugateWeights_at_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.affineConjugateWeights_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.affineConjugate_elementary_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.affineConjugate_next_elementary_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.621s
+user	0m1.185s
+sys	0m0.429s
+AuditERKAffineConjugateWeights
+RKResearch.Certified.Graded.affineConjugateWeights_dual.{u_1, u_2} {K : Type u_1} {ι : Type u_2} [Field K] [Fintype ι]
+  {a d : ι} (ad : a ≠ d) {μ : K} (nz : μ ≠ 0) (b u : ι → K) :
+  (row (affineConjugateWeights a d μ b)) ((affineCoordinateMix a d μ) u) = (row b) u
+RKResearch.Certified.Graded.affineConjugate_elementary_weight.{u_1} {K : Type u_1} [Field K] {n : ℕ}
+  {A : Matrix (Fin n) (Fin n) K} {a d : Fin n} {μ : K} (ad : a ≠ d) (nz : μ ≠ 0) (b : Fin n → K) (q : ℕ)
+  (matched : ∀ (t : RKResearch.FiniteRootedTree), ↑t.order ≤ q → RKResearch.Φ t A a = RKResearch.Φ t A d)
+  (t : RKResearch.FiniteRootedTree) (ht : ↑t.order ≤ 2 * q) :
+  (row (affineConjugateWeights a d μ b)) (RKResearch.Φ t (affineConjugate A a d μ)) = (row b) (RKResearch.Φ t A)
+RKResearch.Certified.Graded.affineConjugate_next_elementary_defect.{u_1} {K : Type u_1} [Field K] {n : ℕ}
+  {A : Matrix (Fin n) (Fin n) K} {a d : Fin n} {μ : K} (ad : a ≠ d) (nz : μ ≠ 0) (b : Fin n → K) (q : ℕ)
+  (matched : ∀ (t : RKResearch.FiniteRootedTree), ↑t.order ≤ q → RKResearch.Φ t A a = RKResearch.Φ t A d)
+  (left right : RKResearch.FiniteRootedTree) (ht : ↑(left.butcherProduct right).order ≤ 2 * q + 1) :
+  (row (affineConjugateWeights a d μ b)) (RKResearch.Φ (left.butcherProduct right) (affineConjugate A a d μ)) -
+      (row b) (RKResearch.Φ (left.butcherProduct right) A) =
+    (μ - 1) * b d * (RKResearch.Φ left A d - RKResearch.Φ left A a) *
+      ((mat A) (RKResearch.Φ right A) d - (mat A) (RKResearch.Φ right A) a)
+'RKResearch.Certified.Graded.affineConjugateWeights_at_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.affineConjugateWeights_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.affineConjugate_elementary_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.affineConjugate_next_elementary_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m0.934s
+user	0m0.666s
+sys	0m0.267s

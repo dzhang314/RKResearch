@@ -1,0 +1,12 @@
+module
+public import ERKAffineConjugateWeights
+
+open RKResearch.Certified.Graded
+
+#check affineConjugateWeights_dual
+#check affineConjugate_elementary_weight
+#check affineConjugate_next_elementary_defect
+#print axioms affineConjugateWeights_at_second
+#print axioms affineConjugateWeights_dual
+#print axioms affineConjugate_elementary_weight
+#print axioms affineConjugate_next_elementary_defect

@@ -1,0 +1,12 @@
+module
+
+import ERK12WidthEighteenEigenLiteralPairs
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check actual_eigen_literal_paid_pair_false
+#check actual_eigen_literal_equal_clock_tail_ratio
+#check actual_eigen_literal_live_tail_clock_ne
+#print axioms actual_eigen_literal_paid_pair_false
+#print axioms actual_eigen_literal_equal_clock_tail_ratio
+#print axioms actual_eigen_literal_live_tail_clock_ne

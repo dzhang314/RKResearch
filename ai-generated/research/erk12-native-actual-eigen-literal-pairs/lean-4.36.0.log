@@ -1,0 +1,78 @@
+ERK12WidthEighteenEigenLiteralPairs
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_eigen_literal_paid_pair_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_eigen_literal_equal_clock_tail_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_eigen_literal_live_tail_clock_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.758s
+user	0m2.138s
+sys	0m0.616s
+AuditERK12WidthEighteenEigenLiteralPairs
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_eigen_literal_paid_pair_false.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0)
+  (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (nonaligned : RKResearch.Certified.Graded.Reverse.firstSeed A b ≠ 0) {x i j : Fin 17}
+  (frame : EigenLiteralFrame A b x)
+  (escape :
+    ¬Submodule.map (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.nodes A))
+          (RKResearch.Certified.Graded.Reverse.annih (RKResearch.Certified.Graded.treeSpace A 9)) ≤
+        RKResearch.Certified.Graded.Reverse.annih (RKResearch.Certified.Graded.treeSpace A 9))
+  (ij : i ≠ j) :
+  have B := RKResearch.Certified.Graded.prefixMatrix A ⋯;
+  have w := RKResearch.Certified.Graded.Reverse.literalTerminalFold x b;
+  RKResearch.Certified.Graded.nodes B i = RKResearch.Certified.Graded.nodes B j →
+    w i ≠ 0 →
+      w j ≠ 0 →
+        w j • RKResearch.Certified.Graded.Reverse.coordinate i -
+              w i • RKResearch.Certified.Graded.Reverse.coordinate j ∈
+            RKResearch.Certified.Graded.treeSpace B 9 →
+          False
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_eigen_literal_equal_clock_tail_ratio.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (nonaligned : RKResearch.Certified.Graded.Reverse.firstSeed A b ≠ 0) {x i j : Fin 17}
+  (frame : EigenLiteralFrame A b x)
+  (escape :
+    ¬Submodule.map (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.nodes A))
+          (RKResearch.Certified.Graded.Reverse.annih (RKResearch.Certified.Graded.treeSpace A 9)) ≤
+        RKResearch.Certified.Graded.Reverse.annih (RKResearch.Certified.Graded.treeSpace A 9))
+  (hi : 14 ≤ ↑i) (hj : 14 ≤ ↑j) :
+  have B := RKResearch.Certified.Graded.prefixMatrix A ⋯;
+  have w := RKResearch.Certified.Graded.Reverse.literalTerminalFold x b;
+  have d := RKResearch.Certified.Graded.Reverse.firstSeed B w;
+  RKResearch.Certified.Graded.reflectedClock B i = RKResearch.Certified.Graded.reflectedClock B j →
+    RKResearch.Certified.Graded.reflectedClock B i ≠ 0 → w i * d j = w j * d i
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_eigen_literal_live_tail_clock_ne.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0)
+  (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (nonaligned : RKResearch.Certified.Graded.Reverse.firstSeed A b ≠ 0) {x i j : Fin 17}
+  (frame : EigenLiteralFrame A b x)
+  (escape :
+    ¬Submodule.map (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.nodes A))
+          (RKResearch.Certified.Graded.Reverse.annih (RKResearch.Certified.Graded.treeSpace A 9)) ≤
+        RKResearch.Certified.Graded.Reverse.annih (RKResearch.Certified.Graded.treeSpace A 9))
+  (ij : i ≠ j) (hi : 14 ≤ ↑i) (hj : 14 ≤ ↑j) :
+  have B := RKResearch.Certified.Graded.prefixMatrix A ⋯;
+  have w := RKResearch.Certified.Graded.Reverse.literalTerminalFold x b;
+  w i ≠ 0 →
+    w j ≠ 0 →
+      RKResearch.Certified.Graded.reflectedClock B i ≠ 0 →
+        RKResearch.Certified.Graded.reflectedClock B i ≠ RKResearch.Certified.Graded.reflectedClock B j
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_eigen_literal_paid_pair_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_eigen_literal_equal_clock_tail_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_eigen_literal_live_tail_clock_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.132s
+user	0m0.652s
+sys	0m0.473s

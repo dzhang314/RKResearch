@@ -1,3 +1,5 @@
+> **Withdrawn as an exclusion of original tableaux.** The proof uses an unproved elimination of the exterior clock. See the [correction](CORRECTION.md). The historical argument below is preserved for audit.
+
 # Real DIRK14 M6 (1,2): the first nongrid signed copy cannot open fourth
 
 **Scope.** Original real ordinary width-19 order-14 DIRK,

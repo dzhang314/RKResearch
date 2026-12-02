@@ -1,3 +1,5 @@
+> **Withdrawn as an exclusion of original tableaux.** The proof uses an unproved elimination of the exterior clock. See the [correction](../dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-fourth-copy-complete/CORRECTION.md). The historical argument below is preserved for audit.
+
 # Real DIRK14 M6 (1,2): at most 264 remaining local possibilities with a between-copy exterior
 
 **Scope.** Original real ordinary order-14 DIRK on 19 stages,

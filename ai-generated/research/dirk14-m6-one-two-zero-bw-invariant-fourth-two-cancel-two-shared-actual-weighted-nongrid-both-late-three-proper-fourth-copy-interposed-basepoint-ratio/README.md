@@ -1,3 +1,5 @@
+> **Withdrawn as an exclusion of original tableaux.** The proof uses an unproved elimination of the exterior clock. See the [correction](../dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-fourth-copy-complete/CORRECTION.md). The historical argument below is preserved for audit.
+
 # Real DIRK14 M6 (1,2): the singular-mean cubic is an exact excluded second-ratio boundary
 
 **Scope.** Use the original real ordinary order-14 width-19

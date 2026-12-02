@@ -1,0 +1,8 @@
+dirk14-m6-one-two-eleven-head-rational-pool-profile 6
+dirk14-m6-one-two-live-q-gram-single-exception 6
+dirk14-m6-two-two-live-bw-gram-formal-clean-profile 6
+Verified 3 direct mathematical endpoint manifests and all entries.
+1237 fixed proper cross-cardinal numerators 30 1036
+202751 fixed proper cross-cardinal numerators 30 106886
+signed two-class moment checks 320 nonzero anomalies 160
+weighted two/three-site Vandermondes 120

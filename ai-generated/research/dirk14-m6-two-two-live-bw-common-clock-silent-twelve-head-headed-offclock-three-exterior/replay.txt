@@ -1,0 +1,12 @@
+dirk14-m6-two-two-live-bw-gram-formal-clean-profile 6
+dirk14-m6-two-two-live-bw-no-extra-common-roots 6
+dirk14-m6-two-two-live-bw-common-clock-silent-four-literal-tail 6
+dirk14-m6-two-two-live-bw-common-clock-silent-three-exterior-complete 6
+dirk14-m6-two-two-live-bw-common-clock-silent-twelve-head-headless-formal-complete 6
+dirk14-m6-two-two-live-bw-common-clock-silent-late-forward-eigenline 6
+dirk14-m6-two-two-live-bw-common-clock-silent-eigenline-quotient-exclusion 8
+Verified 7 direct mathematical endpoint manifests and all entries.
+6 physical repeated-third triple primitive checks: J³φ(1)=1/12600, nonzero head multiplier.
+192 undivided separated-amplitude two-row controls, including zero second f.
+64 exact literal commutators on separated physical rows at the same extra inverse clock.
+12 signed single-repeat splits (proper distinct amplitudes or literal terminal zero).

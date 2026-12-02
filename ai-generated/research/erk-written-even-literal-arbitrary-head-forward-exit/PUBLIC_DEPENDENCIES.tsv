@@ -1,0 +1,4 @@
+order	commit	source	sha256
+1	3a8f55eecec1cf16ba4852d7c4c7437ee2560004	ai-generated/research/erk-written-even-literal-length-two-forward/SHA256SUMS	3ea4c918a513846da600206a9aedf9a2d83a6ff40ec5c96ef1c6a71be95ca59e
+2	a54bedf0090ecd623a16d3893fdbe982047a3566	ai-generated/research/erk-written-even-literal-arbitrary-head-numerator/SHA256SUMS	9386d66f17f98779e4dc2a55e29731815c77c4244349cdc0056b92223dad92e6
+3	5c380fa62b098030700ddc7f7139076d8009e767	ai-generated/research/erk-written-even-literal-marker-lobatto-shape/SHA256SUMS	18975f44922269fe7e1b1e52a03588c8ea77683de0c462d939085b5d1c08b3ad

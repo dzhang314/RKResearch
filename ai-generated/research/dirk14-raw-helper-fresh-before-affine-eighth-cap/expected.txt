@@ -1,0 +1,3 @@
+Exact symbolic discriminant and both normalized primitive quotient identities.
+The true polar would have d=S=0, contrary to the live Y(Y−w) identity.
+For a regular fresh or repeated eighth, the original invariant has the strict nonzero squared-factor residual.

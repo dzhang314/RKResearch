@@ -1,0 +1,63 @@
+ERK12WidthEighteenCyclicRankTwoDormantMoments
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.rank_two_dormant_sites_eq_quiet_off_core' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.rank_two_dormant_clocks_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicPaidQuarticHead.dormant_hull_moments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicPaidQuarticHead.dormant_degree_at_least_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.206s
+user	0m1.460s
+sys	0m0.639s
+AuditERK12WidthEighteenCyclicRankTwoDormantMoments
+RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.rank_two_dormant_clocks_three.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (nonaligned : RKResearch.Certified.Graded.Reverse.firstSeed A b ≠ 0)
+  (noEigen :
+    ∀ (a : K),
+      (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.firstSeed A b) ≠
+        a • RKResearch.Certified.Graded.Reverse.firstSeed A b)
+  (escape :
+    ¬Submodule.map (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.back A b 1) ≤
+        RKResearch.Certified.Graded.Reverse.back A b 1)
+  {U : Submodule K (Fin 18 → K)} {w : Fin 18 → K} (M : CyclicActualHeadFrame A b 2 U w)
+  (origin : b 0 ≠ 0 ∨ RKResearch.Certified.Graded.Reverse.firstSeed A b 0 ≠ 0) :
+  (originalCyclicDormantClocks A b).card = 3
+RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicPaidQuarticHead.dormant_hull_moments.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} (ho : RKResearch.HasOrder 12 A b)
+  {w : Fin 18 → K} {R H : Polynomial K} (T : CyclicPaidQuarticHead A b w R H) (k : ℕ)
+  (pay : k + (originalCyclicDormantClocks A b).card ≤ 7) :
+  Polynomial.eval 1
+      (RKResearch.Certified.Graded.primitive
+        (Polynomial.X ^ k * (R * RKCert.Endpoint.nodalHull (originalCyclicDormantClocks A b)))) =
+    0
+RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicPaidQuarticHead.dormant_degree_at_least_three.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} (ho : RKResearch.HasOrder 12 A b)
+  {w : Fin 18 → K} {R H : Polynomial K} (T : CyclicPaidQuarticHead A b w R H)
+  (three : (originalCyclicDormantClocks A b).card = 3)
+  (originFactor : Polynomial.X ∣ R * RKCert.Endpoint.nodalHull (originalCyclicDormantClocks A b)) : 3 ≤ R.natDegree
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.rank_two_dormant_sites_eq_quiet_off_core' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.rank_two_dormant_clocks_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicPaidQuarticHead.dormant_hull_moments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicPaidQuarticHead.dormant_degree_at_least_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.551s
+user	0m0.968s
+sys	0m0.579s

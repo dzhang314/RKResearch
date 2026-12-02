@@ -1,0 +1,10 @@
+module
+import ERK12WidthEighteenCyclicRankTwoDormantMoments
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+#check CyclicActualHeadFrame.rank_two_dormant_clocks_three
+#check CyclicPaidQuarticHead.dormant_hull_moments
+#check CyclicPaidQuarticHead.dormant_degree_at_least_three
+#print axioms rank_two_dormant_sites_eq_quiet_off_core
+#print axioms CyclicActualHeadFrame.rank_two_dormant_clocks_three
+#print axioms CyclicPaidQuarticHead.dormant_hull_moments
+#print axioms CyclicPaidQuarticHead.dormant_degree_at_least_three

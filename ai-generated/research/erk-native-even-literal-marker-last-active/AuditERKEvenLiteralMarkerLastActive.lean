@@ -1,0 +1,10 @@
+module
+
+import ERKEvenLiteralMarkerLastActive
+
+open RKResearch.Certified.Graded.Reverse
+
+#check even_weighted_head_mem_paid_reverse
+#check even_literal_marker_is_last_active
+#print axioms even_weighted_head_mem_paid_reverse
+#print axioms even_literal_marker_is_last_active

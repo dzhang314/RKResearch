@@ -1,0 +1,8 @@
+module
+
+import RKMeasuredLocalizedLowReverseRows
+
+open RKResearch.Certified.Graded.Reverse.TwoNode
+
+#check localized_low_reverse_rows_of_three_paid_ranks
+#print axioms localized_low_reverse_rows_of_three_paid_ranks

@@ -1,0 +1,8 @@
+module
+
+import RKEvenMeasuredThreePaidRanks
+
+open RKResearch.Certified.Graded.Reverse.TwoNode
+
+#check even_measured_three_paid_reverse_ranks
+#print axioms even_measured_three_paid_reverse_ranks

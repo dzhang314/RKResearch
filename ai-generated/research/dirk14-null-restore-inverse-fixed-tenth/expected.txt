@@ -1,0 +1,10 @@
+All 35 original moving first-five scalar and marked reads are exact over Q(r,u).
+Six-equation outward common real root, with two assigned old K4 roots and both live old Jacobi feet.
+Exact scalar degree 13, constant cofactor, separated old/early/late roles and all individual weights live; scalar order-15 sign: 1
+Live original receiver, unprojected final slot and remaining projected input coefficient.
+Actual P6+g+h square live; low nine rank eight. All 84 original reads, including all three ninth high outputs.
+Actual old embedding -1 : all 200 rooted low profiles, live ranks and both literal forward restores.
+Actual old embedding 1 : all 200 rooted low profiles, live ranks and both literal forward restores.
+Actual tenth receiver 1 : two strict high differences, live self and P6+g+h+Yh pivot: (('1.897', '1.899'), ('9.94', '9.96'), ('.3751', '.3755'), ('1.6e-16', '1.8e-16'))
+Actual tenth receiver 2 : two strict high differences, live self and P6+g+h+Yh pivot: (('-.000733', '-.000730'), ('-.00384', '-.00383'), ('.2727', '.2730'), ('2.4e-19', '2.7e-19'))
+No tenth at either unused receiver of this exact fixed joined ninth.

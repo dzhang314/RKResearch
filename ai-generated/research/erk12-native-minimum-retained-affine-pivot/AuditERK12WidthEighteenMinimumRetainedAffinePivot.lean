@@ -1,0 +1,8 @@
+module
+
+import ERK12WidthEighteenMinimumRetainedAffinePivot
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check actual_minimum_retained_affine_pivot
+#print axioms actual_minimum_retained_affine_pivot

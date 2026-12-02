@@ -1,0 +1,43 @@
+ERK12WidthEighteenMinimumRetainedAffinePivot
+ERK12WidthEighteenMinimumRetainedAffinePivot.lean:17:8: warning: automatically included section variable(s) unused in theorem `_private.ERK12WidthEighteenMinimumRetainedAffinePivot.0.RKResearch.Certified.Graded.ERK12.WidthEighteen.minimum_retained_quadratic_correction_degree`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_retained_affine_pivot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.320s
+user	0m1.645s
+sys	0m0.575s
+AuditERK12WidthEighteenMinimumRetainedAffinePivot
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_retained_affine_pivot.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} (strict : ∀ (i k : Fin 18), i ≤ k → A i k = 0)
+  (ho : RKResearch.HasOrder 12 A b) {t : Fin 18} (D : MinimumAlignedDelayed A b t) (P : MinimumProtectedAligned A b t)
+  (Q : SharpPaidRetraction A b) {cut : Fin 18} (C : SharpRetainedCut Q.kept cut)
+  (other : RKResearch.Certified.Graded.Reverse.quadraticSeed A b ((sharpSixEmbed C) 3) ≠ 0)
+  (diff :
+    RKResearch.Certified.Graded.reflectedClock A ((sharpSixEmbed C) 3) ≠
+      RKResearch.Certified.Graded.reflectedClock A ((sharpSixEmbed C) 4)) :
+  have e := sharpSixEmbed C;
+  have M :=
+    RKResearch.Certified.Graded.ERK12.ProtectedPools.physicalSliceMatrix e
+      (RKResearch.Certified.Graded.ERK12.ProtectedPools.PhysicalPaidRetraction.reduced Q);
+  have y :=
+    RKResearch.Certified.Graded.ERK12.ProtectedPools.readPhysical e (RKResearch.Certified.Graded.reflectedClock A);
+  have h :=
+    RKResearch.Certified.Graded.ERK12.ProtectedPools.readPhysical e
+      (RKResearch.Certified.Graded.Reverse.quadraticSeed A b);
+  ∃ L,
+    L.degree < 2 ∧
+      L ≠ 0 ∧
+        (RKResearch.Certified.Graded.mat M.transpose) h = clockWeightedPolynomial h y L ∧ Polynomial.eval (y 4) L = 0
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_retained_affine_pivot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.508s
+user	0m1.122s
+sys	0m0.378s

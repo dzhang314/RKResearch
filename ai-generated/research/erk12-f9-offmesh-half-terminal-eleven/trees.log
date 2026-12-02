@@ -1,0 +1,3 @@
+Two independent exact literal rooted recursions: 3047 through 11 each; 2880 failures among 4766 size-12 trees
+First original order-12 failing tree: [[[[[[[[[[[[]]]]]]]]]]]]
+Exact elementary weight minus target: 1412790781673/509105279434752000

@@ -1,0 +1,22 @@
+ERK12WidthEighteenCyclicFlag
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_nonaligned_cyclic_flags' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_cyclic_seed_null_axis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.162s
+user	0m1.612s
+sys	0m0.555s
+AuditERK12WidthEighteenCyclicFlag
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_nonaligned_cyclic_flags' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_cyclic_seed_null_axis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.011s
+user	0m0.722s
+sys	0m0.284s

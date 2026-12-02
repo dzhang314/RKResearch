@@ -1,0 +1,7 @@
+# Native measured cyclic adjoint flag at the ERK12 width-eighteen minimum
+
+The original strict ordinary order-twelve tableau over a characteristic-zero field is assumed at minimum pure sextic rank six. Its first reflected seed is nonzero and not an eigenvector of the reflected clock, and its actual rank-two adjoint room escapes that clock. Then each actual backward flag back(n), 0≤n≤4, is exactly the weighted polynomial band of the true first seed through degree n. The weighted band uses reflected clocks, which are in affine bijection with the abscissae. Since the actual full E6 annihilator cannot be clock invariant, there are at least six distinct actual active clocks. Each physically zero first-seed coefficient gives its literal standard coordinate axis in the original E6 numerical space.
+
+This is native ingress to the separate written twelve-clock census and literal-core/stable-mask proofs. It does not claim those downstream results or a numerical stage bound from this file alone.
+
+Compile the two included sources in order, native Lean 4.36.0 (611c117b) and Mathlib fc4f59e, default logical limits, -j1 -M2200, 30 s per module. No restore is needed when the pinned public dependencies are already compiled. The actual source ran in 2.162s. Its distinct fresh importer ran in 1.011s, independently confirming both endpoints use only propext, Classical.choice, and Quot.sound. ARTIFACT_SHA256.txt records the precise successful scratch objects for verification; native compiler objects are not bundled.

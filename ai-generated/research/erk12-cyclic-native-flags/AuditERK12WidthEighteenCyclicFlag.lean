@@ -1,0 +1,6 @@
+module
+
+import ERK12WidthEighteenCyclicFlag
+
+#print axioms RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_nonaligned_cyclic_flags
+#print axioms RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_cyclic_seed_null_axis

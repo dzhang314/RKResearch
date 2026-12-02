@@ -1,0 +1,4 @@
+place 263 q 108 D derivative 113 L3 roots [107, 200, 225] six heads [111, 154, 216, 61, 169, 14] sink L4 106
+18 original sextic determinant/resultants dd7d1c095c61890d2b69904408e83bb5e33d20ddf74d1b46e7c2ecafeb4bbad2 6 original quintic guards/resultants 3fbf238636103171c46a0699bd5b45219fc89818c22bf6357349a50fb681ad0d
+place 457 q 314 D derivative 342 L3 roots [173, 321, 426] six heads [81, 378, 171, 28, 342, 199] sink L4 80
+18 original sextic determinant/resultants 5f404c959d7d68e6ba0c4482bf10dc0e861bd99790c814db1107c49f0edc5032 6 original quintic guards/resultants ea0ec49ffac36e950dbcab18563fec025dba9853a17cdc3f55bba28a36be8b0d

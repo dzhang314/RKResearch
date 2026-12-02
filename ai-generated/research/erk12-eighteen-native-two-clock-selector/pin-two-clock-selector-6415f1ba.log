@@ -1,0 +1,16 @@
+ERK12WidthEighteenTwoClockSelector
+ERK12WidthEighteenTwoClockSelector.lean:93:88: warning: This simp argument is unused:
+  zero_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [s₀, s₁, m, Pi.add_apply, Pi.smul_apply, smul_eq_mul, Pi.sub_apply, Pi.one_apply, mul_one,
+    diag_apply, hi, sub_self, mul_zero, blockMask, ite_eq_right diff.symm, add_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_grade_five_select_two_clocks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.224s
+user	0m1.489s
+sys	0m0.504s

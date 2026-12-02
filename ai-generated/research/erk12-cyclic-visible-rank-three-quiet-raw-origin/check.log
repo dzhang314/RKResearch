@@ -1,0 +1,4 @@
+six disjoint exact shifted-Legendre brackets verified
+target in hull: 22 positive, 38 negative
+target outside hull: 27 positive, 33 negative
+all 120 certified absolute values > 1/10000000, smallest at (0, (0, 1, 2))

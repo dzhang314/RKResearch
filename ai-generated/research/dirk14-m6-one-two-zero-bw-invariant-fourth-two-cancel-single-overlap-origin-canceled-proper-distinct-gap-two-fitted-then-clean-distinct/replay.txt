@@ -1,0 +1,7 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-single-overlap-origin-canceled-proper-distinct-gap-two-clean-first-and-fitted-cut 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-single-overlap-origin-canceled-proper-distinct-gap-three-next-clean-distinct 6
+Verified 2 direct mathematical endpoint manifests and all entries.
+1237 30 fixed a,s; affine-line determinant; cubic coprimality rank 6; degree-five padded rank 10
+1361 30 fixed a,s; affine-line determinant; cubic coprimality rank 6; degree-five padded rank 10
+202751 30 fixed a,s; affine-line determinant; cubic coprimality rank 6; degree-five padded rank 10
+202987 30 fixed a,s; affine-line determinant; cubic coprimality rank 6; degree-five padded rank 10

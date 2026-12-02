@@ -1,0 +1,1 @@
+two original full-degree 45+45 projection Bezout sums; 18 blocks cover 90 points per field, nominal polynomial degree at most 89

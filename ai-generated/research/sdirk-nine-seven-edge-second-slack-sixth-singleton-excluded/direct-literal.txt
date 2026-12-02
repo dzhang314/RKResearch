@@ -1,0 +1,4 @@
+literal place 191 138 donor 58 240 unrelated lower-triangular reconstructions; 96 padded size-6 Sylvesters, degree-45 leads and size-90 Sylvester 53 41 152
+literal place 191 138 donor 135 240 unrelated lower-triangular reconstructions; 96 padded size-6 Sylvesters, degree-45 leads and size-90 Sylvester 53 150 39
+literal place 233 35 donor 86 240 unrelated lower-triangular reconstructions; 96 padded size-6 Sylvesters, degree-45 leads and size-90 Sylvester 48 65 75
+literal place 233 35 donor 149 240 unrelated lower-triangular reconstructions; 96 padded size-6 Sylvesters, degree-45 leads and size-90 Sylvester 48 168 158

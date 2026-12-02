@@ -1,0 +1,6 @@
+module
+import RKWeightXCubicDivisorGate
+#check RKResearch.Certified.Graded.ERK12.WeightXCubic.weight_x_monic_cubic_divisor_false
+#print axioms RKResearch.Certified.Graded.ERK12.WeightXCubic.weight_x_monic_cubic_divisor_false
+#check RKResearch.Certified.Graded.ERK12.WeightXCubic.weight_x_four_dormant_cubic_false
+#print axioms RKResearch.Certified.Graded.ERK12.WeightXCubic.weight_x_four_dormant_cubic_false

@@ -1,0 +1,55 @@
+RKWeightXCubicDivisorGate
+RKWeightXCubicDivisorGate.lean:34:2: warning: Try this:
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+RKWeightXCubicDivisorGate.lean:70:54: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+RKWeightXCubicDivisorGate.lean:88:8: warning: automatically included section variable(s) unused in theorem `_private.RKWeightXCubicDivisorGate.0.RKResearch.Certified.Graded.ERK12.WeightXCubic.nodal_split`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'RKResearch.Certified.Graded.ERK12.WeightXCubic.weight_x_monic_cubic_divisor_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WeightXCubic.weight_x_four_dormant_cubic_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m4.325s
+user	0m2.632s
+sys	0m0.850s
+AuditRKWeightXCubicDivisorGate
+RKResearch.Certified.Graded.ERK12.WeightXCubic.weight_x_monic_cubic_divisor_false.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] {P Q : Polynomial K} {x : K} (pm : P.Monic) (pd : P.natDegree = 3) (qm : Q.Monic) (qd : Q.natDegree = 6)
+  (xn : x ≠ 0) (div : (Polynomial.X - Polynomial.C x) * P ∣ Q)
+  (paid : ∀ k ≤ 4, Polynomial.eval 1 (RKResearch.Certified.Graded.primitive (Polynomial.X ^ (k + 1) * Q)) = 0)
+  (one : Polynomial.eval x (RKResearch.Certified.Graded.primitive (Polynomial.X * P)) = 0)
+  (two : Polynomial.eval x (RKResearch.Certified.Graded.primitive (Polynomial.X ^ 2 * P)) = 0) : False
+'RKResearch.Certified.Graded.ERK12.WeightXCubic.weight_x_monic_cubic_divisor_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WeightXCubic.weight_x_four_dormant_cubic_false.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] (T : Finset K) (four : T.card = 4) (origin : 0 ∈ T) {P : Polynomial K} (degree : P.natDegree = 3)
+  (paid :
+    ∀ k ≤ 4,
+      Polynomial.eval 1 (RKResearch.Certified.Graded.primitive (Polynomial.X ^ k * (P * RKCert.Endpoint.nodalHull T))) =
+        0)
+  {x : K} (hx : x ∈ T) (xn : x ≠ 0)
+  (one : Polynomial.eval x (RKResearch.Certified.Graded.primitive (Polynomial.X * P)) = 0)
+  (two : Polynomial.eval x (RKResearch.Certified.Graded.primitive (Polynomial.X ^ 2 * P)) = 0) : False
+'RKResearch.Certified.Graded.ERK12.WeightXCubic.weight_x_four_dormant_cubic_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.242s
+user	0m0.797s
+sys	0m0.445s

@@ -1,0 +1,9 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-solitary-gap-exclusion 8
+dirk14-m6-invariant-fourth-two-nonzero-core-clocks 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-proper-both-mismatch-cutoff-diagonal 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-origin-third-no-late 6
+Verified 4 direct mathematical endpoint manifests and all entries.
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-solitary-gap-exclusion exact replay byte-matched
+dirk14-m6-invariant-fourth-two-nonzero-core-clocks exact replay byte-matched
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-proper-both-mismatch-cutoff-diagonal exact replay byte-matched
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-origin-third-no-late exact replay byte-matched

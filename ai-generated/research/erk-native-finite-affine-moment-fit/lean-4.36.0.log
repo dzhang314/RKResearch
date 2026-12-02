@@ -1,0 +1,47 @@
+RKFiniteAffineMomentFit
+'RKResearch.Certified.Graded.finite_affine_weighted_pairing_expansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.affine_moments_two_nodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.finite_affine_weighted_pairing_two_nodes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.affine_shift_center_second_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m1.471s
+user	0m1.030s
+sys	0m0.431s
+AuditRKFiniteAffineMomentFit
+RKResearch.Certified.Graded.finite_affine_weighted_pairing_expansion.{u_1, u_2} {K : Type u_1} {ι : Type u_2} [Field K]
+  [Fintype ι] (b z : ι → K) (f₀ f₁ g₀ g₁ : K) :
+  ∑ i, b i * (f₀ + z i * f₁) * (g₀ + z i * g₁) =
+    (∑ i, b i) * (f₀ * g₀) + (∑ i, b i * z i) * (f₁ * g₀ + f₀ * g₁) + (∑ i, b i * z i ^ 2) * (f₁ * g₁)
+RKResearch.Certified.Graded.affine_moments_two_nodes.{u_1} {K : Type u_1} [Field K] (m₀ m₁ m₂ : K) (h₁ : m₁ ≠ 0)
+  (h₂ : m₂ ≠ 0) :
+  have μ := m₂ / m₁;
+  have q₁ := m₁ / μ;
+  have q₀ := m₀ - q₁;
+  μ ≠ 0 ∧ q₁ ≠ 0 ∧ q₀ + q₁ = m₀ ∧ q₁ * μ = m₁ ∧ q₁ * μ ^ 2 = m₂
+RKResearch.Certified.Graded.finite_affine_weighted_pairing_two_nodes.{u_1, u_2} {K : Type u_1} {ι : Type u_2} [Field K]
+  [Fintype ι] (b z : ι → K) (h₁ : ∑ i, b i * z i ≠ 0) (h₂ : ∑ i, b i * z i ^ 2 ≠ 0) (f₀ f₁ g₀ g₁ : K) :
+  have m₀ := ∑ i, b i;
+  have m₁ := ∑ i, b i * z i;
+  have m₂ := ∑ i, b i * z i ^ 2;
+  have μ := m₂ / m₁;
+  have q₁ := m₁ / μ;
+  have q₀ := m₀ - q₁;
+  ∑ i, b i * (f₀ + z i * f₁) * (g₀ + z i * g₁) = q₀ * f₀ * g₀ + q₁ * (f₀ + μ * f₁) * (g₀ + μ * g₁)
+RKResearch.Certified.Graded.affine_shift_center_second_zero.{u_1} {K : Type u_1} [Field K] (m₀ m₁ : K) (h₁ : m₁ ≠ 0)
+  (two : 2 ≠ 0) (three : 3 ≠ 0) : ∃ ν, m₁ - ν * m₀ ≠ 0 ∧ -(2 * ν * m₁) + ν ^ 2 * m₀ ≠ 0
+'RKResearch.Certified.Graded.finite_affine_weighted_pairing_expansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.affine_moments_two_nodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.finite_affine_weighted_pairing_two_nodes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.affine_shift_center_second_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m0.799s
+user	0m0.555s
+sys	0m0.239s

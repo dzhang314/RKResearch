@@ -1,0 +1,13 @@
+module
+public import RKFiniteAffineMomentFit
+
+open RKResearch.Certified.Graded
+
+#check finite_affine_weighted_pairing_expansion
+#check affine_moments_two_nodes
+#check finite_affine_weighted_pairing_two_nodes
+#check affine_shift_center_second_zero
+#print axioms finite_affine_weighted_pairing_expansion
+#print axioms affine_moments_two_nodes
+#print axioms finite_affine_weighted_pairing_two_nodes
+#print axioms affine_shift_center_second_zero

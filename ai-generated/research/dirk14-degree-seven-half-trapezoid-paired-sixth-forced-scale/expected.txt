@@ -1,0 +1,7 @@
+Exact live rank-five ninth at c=14/15; actual ten target reads, full feature row rank and live self.
+Exact dirty quotient eta=-14/69; its regular pure tenth contact has only the two inherited double roots.
+y=2/5: both actual old decoders pass; all 200 original trees; F4..F8=(1, 2, 4, 5, 7); nonzero lambda=-11620/2673.
+y=6/7: both actual old decoders pass; all 200 original trees; F4..F8=(1, 2, 4, 5, 7); nonzero lambda=-860/127.
+All three actual measured-zero decoder pads are independent; endpoint sixth prints zero, pure repeat sixth print live.
+Exact forced Jacobi moments and six simple scale choices; J6(1/5)=-917/15625 excludes scale 4/5.
+The actual fixed eleventh-print contacts for both embeddings are coprime to J6; no scale can pay them.

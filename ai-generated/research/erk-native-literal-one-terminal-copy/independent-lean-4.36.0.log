@@ -1,0 +1,41 @@
+Independent replay, pinned Lean 4.36.0, followed by fresh importer.
+'RKResearch.Certified.Graded.Reverse.literalTerminalFold_hasOrder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.literalTerminalCopy_advance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.literalTerminalCopy_advance_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.strict_prefix_treeSpace_eq_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.Reverse.literalTerminalFold_hasOrder.{u_1} {K : Type u_1} [Field K] {n p : ℕ}
+  {A : Matrix (Fin (n + 1)) (Fin (n + 1)) K} (st : ∀ (i j : Fin (n + 1)), i ≤ j → A i j = 0) {b : Fin (n + 1) → K}
+  (ho : RKResearch.HasOrder p A b) (x : Fin n)
+  (echo :
+    ∀ (t : RKResearch.FiniteRootedTree), ↑t.order ≤ p → RKResearch.Φ t A (Fin.last n) = RKResearch.Φ t A x.castSucc) :
+  RKResearch.HasOrder p (RKResearch.Certified.Graded.prefixMatrix A ⋯) (literalTerminalFold x b)
+RKResearch.Certified.Graded.Reverse.literalTerminalCopy_advance.{u_1} {K : Type u_1} [Field K] {n : ℕ}
+  {A : Matrix (Fin (n + 1)) (Fin (n + 1)) K} (st : ∀ (i j : Fin (n + 1)), i ≤ j → A i j = 0) (x : Fin n)
+  (u : Fin n → K) :
+  (RKResearch.Certified.Graded.mat A) (literalTerminalCopy x u) =
+    literalTerminalCopy x ((RKResearch.Certified.Graded.mat (RKResearch.Certified.Graded.prefixMatrix A ⋯)) u) +
+      (RKResearch.Certified.Graded.row (literalTerminalDiscrepancy A x)) u • coordinate (Fin.last n)
+RKResearch.Certified.Graded.Reverse.literalTerminalCopy_advance_read.{u_1} {K : Type u_1} [Field K] {n : ℕ}
+  {A : Matrix (Fin (n + 1)) (Fin (n + 1)) K} (st : ∀ (i j : Fin (n + 1)), i ≤ j → A i j = 0) (x : Fin n) (u : Fin n → K)
+  (z : Fin (n + 1) → K) :
+  (RKResearch.Certified.Graded.row z) ((RKResearch.Certified.Graded.mat A) (literalTerminalCopy x u)) -
+      (RKResearch.Certified.Graded.row (literalTerminalFold x z))
+        ((RKResearch.Certified.Graded.mat (RKResearch.Certified.Graded.prefixMatrix A ⋯)) u) =
+    z (Fin.last n) * (RKResearch.Certified.Graded.row (literalTerminalDiscrepancy A x)) u
+'RKResearch.Certified.Graded.Reverse.literalTerminalFold_hasOrder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.literalTerminalCopy_advance_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.strict_prefix_treeSpace_eq_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

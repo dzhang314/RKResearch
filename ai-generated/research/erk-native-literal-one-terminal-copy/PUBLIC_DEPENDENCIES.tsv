@@ -1,0 +1,4 @@
+main-commit	path	source-sha256
+e9ab355a	ai-generated/research/erk-native-unary-and-copy-kernel/ERKUnaryDefectRepair.lean	fde53012e0cc3b73940658049a63a0d19d5c71c236c1f87b88c30ad35e4d3878
+07966987	ai-generated/research/erk-last-two-pair-native-fold/ERKLastTwoPairFold.lean	26568b4f58e305e9b747135caa099b9f25e292e0367d4ed16f4b799eb790034b
+72d94615	ai-generated/research/erk-native-affine-prefix-tree-image/ERKAffinePrefixTreeImage.lean	6f29b0f2ff467ea75ce9b29d37892494c21b10d82813cd9395513114bf82e975

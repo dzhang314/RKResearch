@@ -1,0 +1,9 @@
+module
+public import ERKLiteralOneTerminalCopy
+open RKResearch.Certified.Graded.Reverse
+#check literalTerminalFold_hasOrder
+#check literalTerminalCopy_advance
+#check literalTerminalCopy_advance_read
+#print axioms literalTerminalFold_hasOrder
+#print axioms literalTerminalCopy_advance_read
+#print axioms strict_prefix_treeSpace_eq_image

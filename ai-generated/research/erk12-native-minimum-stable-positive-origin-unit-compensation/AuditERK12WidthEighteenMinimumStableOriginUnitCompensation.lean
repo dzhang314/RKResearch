@@ -1,0 +1,7 @@
+module
+import ERK12WidthEighteenMinimumStableOriginUnitCompensation
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+#check minimum_origin_balanced_compensate_E6
+#print axioms minimum_origin_balanced_compensate_E6
+#check actual_minimum_positive_origin_balanced_unit_short_no_living
+#print axioms actual_minimum_positive_origin_balanced_unit_short_no_living

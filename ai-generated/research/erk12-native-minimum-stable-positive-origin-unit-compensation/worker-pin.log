@@ -1,0 +1,61 @@
+ERK12WidthEighteenMinimumStableOriginUnitCompensation
+ERK12WidthEighteenMinimumStableOriginUnitCompensation.lean:22:8: warning: automatically included section variable(s) unused in theorem `_private.ERK12WidthEighteenMinimumStableOriginUnitCompensation.0.RKResearch.Certified.Graded.ERK12.WidthEighteen.minimum_origin_balanced_banks_mem_E6`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.minimum_origin_balanced_compensate_E6' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_positive_origin_balanced_unit_short_no_living' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.960s
+user	0m2.124s
+sys	0m0.719s
+AuditERK12WidthEighteenMinimumStableOriginUnitCompensation
+RKResearch.Certified.Graded.ERK12.WidthEighteen.minimum_origin_balanced_compensate_E6.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} {t : Fin 18} (D : MinimumAlignedDelayed A b t)
+  {ρ v : Fin 18 → K}
+  (split :
+    RKResearch.Certified.Graded.Reverse.annih (RKResearch.Certified.Graded.treeSpace A 6) =
+      RKResearch.Certified.Graded.Reverse.back A b 4 ⊔ K ∙ ρ)
+  (live : ρ t ≠ 0)
+  (hbank :
+    ∀ (P : Polynomial K),
+      (RKResearch.Certified.Graded.row
+            ((RKCert.Endpoint.weightedEval (RKResearch.Certified.Graded.reflectedClock A)
+                (RKResearch.Certified.Graded.Reverse.quadraticSeed A b))
+              P))
+          v =
+        0) :
+  v - ((RKResearch.Certified.Graded.row ρ) v / ρ t) • RKResearch.Certified.Graded.Reverse.coordinate t ∈
+    RKResearch.Certified.Graded.treeSpace A 6
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.minimum_origin_balanced_compensate_E6' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_positive_origin_balanced_unit_short_no_living.{u_1}
+  {K : Type u_1} [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (k6 : WidthGhostRank A b 6 = 3) {t : Fin 18} (last : RKResearch.Certified.Graded.Reverse.LastActive b t)
+  {U : Submodule K (Fin 18 → K)} {w : Fin 18 → K} (F : MinimumStableOriginFrame A b t U w) {S : Finset (Fin 18)}
+  (s6 : S.card ≤ 6) (st : t ∈ S) (s0 : 0 ∉ S) {v : Fin 18 → K} (support : ∀ i ∉ S, v i = 0)
+  (unit : ∀ (i : Fin 18), v i ≠ 0 → RKResearch.Certified.Graded.reflectedClock A i = 0)
+  (balance :
+    ∀ (P : Polynomial K),
+      (RKResearch.Certified.Graded.row
+            ((RKCert.Endpoint.weightedEval (RKResearch.Certified.Graded.reflectedClock A)
+                (RKResearch.Certified.Graded.Reverse.quadraticSeed A b))
+              P))
+          v =
+        0)
+  (i : Fin 18) : i ≠ t → b i ≠ 0 → v i = 0
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_positive_origin_balanced_unit_short_no_living' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.566s
+user	0m1.086s
+sys	0m0.465s

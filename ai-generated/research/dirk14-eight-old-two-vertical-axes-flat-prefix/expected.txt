@@ -1,0 +1,3 @@
+Actual signed six-row flat history: [0, 1, 1, 2, 2, 3] with two live vertical axes.
+Actual signed six-row flat history: [0, 1, 2, 1, 2, 3] with two live vertical axes.
+Actual signed six-row flat history: [0, 1, 2, 2, 1, 3] with two live vertical axes.

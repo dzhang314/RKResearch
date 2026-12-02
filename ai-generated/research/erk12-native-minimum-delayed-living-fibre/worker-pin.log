@@ -1,0 +1,68 @@
+ERK12WidthEighteenMinimumDelayedLivingFibre
+ERK12WidthEighteenMinimumDelayedLivingFibre.lean:25:0: warning: automatically included section variable(s) unused in theorem `RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_delayed_living_fibre_affine`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ERK12WidthEighteenMinimumDelayedLivingFibre.lean:43:0: warning: automatically included section variable(s) unused in theorem `RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_delayed_nonunit_localized_dual_zero`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_delayed_living_fibre_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_delayed_nonunit_localized_dual_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_delayed_nonunit_living_amplitude_inj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_delayed_nonunit_living_two_exhaust' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m3.992s
+user	0m1.814s
+sys	0m0.913s
+AuditERK12WidthEighteenMinimumDelayedLivingFibre
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_delayed_living_fibre_affine.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} (ho : RKResearch.HasOrder 12 A b)
+  {U : Submodule K (Fin 18 → K)} {w : Fin 18 → K} (H : MinimumLiveHead A 2 U w) (raw : U ≤ ghostSpace b) (a : K)
+  {v : Fin 18 → K} (grade : v ∈ RKResearch.Certified.Graded.treeSpace A 6) :
+  ∃ d e, ∀ (i : Fin 18), b i ≠ 0 → RKResearch.Certified.Graded.nodes A i = a → v i = d + e * w i
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_delayed_living_fibre_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_delayed_nonunit_localized_dual_zero.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} {t : Fin 18}
+  (D : MinimumAlignedDelayed A b t) {a : K} (a1 : a ≠ 1) {z : Fin 18 → K}
+  (dual : z ∈ RKResearch.Certified.Graded.Reverse.annih (RKResearch.Certified.Graded.treeSpace A 6))
+  (support : ∀ (i : Fin 18), RKResearch.Certified.Graded.nodes A i ≠ a → z i = 0) : z = 0
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_delayed_nonunit_localized_dual_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_delayed_nonunit_living_amplitude_inj.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} (ho : RKResearch.HasOrder 12 A b)
+  {t : Fin 18} (D : MinimumAlignedDelayed A b t) {U : Submodule K (Fin 18 → K)} {w : Fin 18 → K}
+  (H : MinimumLiveHead A 2 U w) (raw : U ≤ ghostSpace b) {a : K} (a1 : a ≠ 1) {i j : Fin 18} (bi : b i ≠ 0)
+  (bj : b j ≠ 0) (ci : RKResearch.Certified.Graded.nodes A i = a) (cj : RKResearch.Certified.Graded.nodes A j = a)
+  (same : w i = w j) : i = j
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_delayed_nonunit_living_amplitude_inj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_delayed_nonunit_living_two_exhaust.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} (ho : RKResearch.HasOrder 12 A b)
+  {t : Fin 18} (D : MinimumAlignedDelayed A b t) {U : Submodule K (Fin 18 → K)} {w : Fin 18 → K}
+  (H : MinimumLiveHead A 2 U w) (raw : U ≤ ghostSpace b) {a : K} (a1 : a ≠ 1) {i j : Fin 18} (ij : i ≠ j) (bi : b i ≠ 0)
+  (bj : b j ≠ 0) (ci : RKResearch.Certified.Graded.nodes A i = a) (cj : RKResearch.Certified.Graded.nodes A j = a)
+  (k : Fin 18) : b k ≠ 0 → RKResearch.Certified.Graded.nodes A k = a → k = i ∨ k = j
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_delayed_nonunit_living_two_exhaust' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.218s
+user	0m0.846s
+sys	0m0.365s

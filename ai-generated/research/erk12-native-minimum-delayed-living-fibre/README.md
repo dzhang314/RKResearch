@@ -1,0 +1,3 @@
+# Original physical nonunit living fibres in a delayed length-two chart
+
+On any fixed living clock, genuine numerical E6 reads are affine in the actual head amplitude. A single-clock dual at an off-unit clock vanishes at the protected terminal and lies in the four-column h band with at least five active labels, so must be zero. This rules out equal head amplitudes at distinct living sites and caps each off-unit living fibre by two physical sites. No raw origin, count, positivity or distinctness of other fibres asserted. Lean 4.36.0 source/fresh 3.992s/1.218s, all four endpoint axioms standard.

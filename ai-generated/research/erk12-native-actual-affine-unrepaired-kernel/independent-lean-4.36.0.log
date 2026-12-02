@@ -1,0 +1,22 @@
+Independent replay, pinned Lean 4.36.0, followed by fresh importer.
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_affine_unrepaired_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_affine_unrepaired_kernel.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} (floor : OrdinaryElevenNoWidthSixteen K)
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (no : ¬AlignedOrdinaryTwelveWidthEighteen K) (a d : Fin 16) (θ : K) (choice : Fin 16 ⊕ K)
+  (sameClock :
+    RKResearch.Certified.Graded.nodes A (RKResearch.Certified.Graded.Reverse.pairIn a) =
+      RKResearch.Certified.Graded.nodes A (RKResearch.Certified.Graded.Reverse.pairIn d))
+  (graph :
+    ∀ v ∈ RKResearch.Certified.Graded.treeSpace A 9,
+      RKResearch.Certified.Graded.Reverse.linearTailCopy (RKResearch.Certified.Graded.Reverse.affineReadbackRow a d θ)
+          (RKResearch.Certified.Graded.Reverse.affineTailTerminalReadback a d choice)
+          ((RKResearch.Certified.Graded.prefixRestrict ⋯) v) =
+        v) :
+  AffineUnrepairedKernel A (RKResearch.Certified.Graded.Reverse.affineReadbackRow a d θ)
+    (RKResearch.Certified.Graded.Reverse.affineTailTerminalReadback a d choice)
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_affine_unrepaired_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

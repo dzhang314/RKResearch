@@ -1,0 +1,19 @@
+RKNoUnitCubicMomentTapeData
+
+real	0m2.236s
+user	0m1.276s
+sys	0m0.813s
+AuditRKNoUnitCubicMomentTapeData
+RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.monicTape :
+  RKResearch.Certified.Arithmetic.Quartic.V RKResearch.Certified.Arithmetic.IntegerTape.Tape
+RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.gComputed2 :
+  RKResearch.Certified.Arithmetic.Quartic.V RKResearch.Certified.Arithmetic.IntegerTape.Tape
+RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.gComputed3 :
+  RKResearch.Certified.Arithmetic.Quartic.V RKResearch.Certified.Arithmetic.IntegerTape.Tape
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.monicTape' depends on axioms: [propext]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.gComputed2' depends on axioms: [propext]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.gComputed3' depends on axioms: [propext]
+
+real	0m0.704s
+user	0m0.454s
+sys	0m0.241s

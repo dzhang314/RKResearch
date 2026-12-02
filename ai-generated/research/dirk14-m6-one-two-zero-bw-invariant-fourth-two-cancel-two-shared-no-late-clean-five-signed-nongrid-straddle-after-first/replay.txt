@@ -1,0 +1,8 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-signed-nongrid-both-later-pair 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-signed-nongrid-pure-propagation 7
+Verified 2 direct mathematical endpoint manifests and all entries.
+1237 720 fixed fifth placements, 2160 algebraic contacts; padded (9,16) after-first straddle norm 733
+202751 720 fixed fifth placements, 2160 algebraic contacts; padded (9,16) after-first straddle norm 155648
+202987 720 fixed fifth placements, 2160 algebraic contacts; padded (9,16) after-first straddle norm 45947
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-signed-nongrid-both-later-pair exact replay byte-matched
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-signed-nongrid-pure-propagation exact replay byte-matched

@@ -1,0 +1,7 @@
+module
+import RKQuietLivingQuarticPrimitiveSemantics
+open RKResearch.Certified.Graded.ERK12.WidthEighteen.QuietLivingQuartic
+#check normalized_forward_primitive
+#check normalized_backward_primitive
+#print axioms normalized_forward_primitive
+#print axioms normalized_backward_primitive

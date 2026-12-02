@@ -1,0 +1,3 @@
+Exact scale quartic recovered before the eighth, with exactly one positive and one negative simple root on the fixed head.
+Negative scale: fourteen scalar and eleven live height identities, strict scalar defect, 70 original chronological checks, and original old guards.
+All seven alternate literal eighth choices have a strictly nonzero original mark determinant. The fixed head has only the previously paid eighth.

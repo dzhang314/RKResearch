@@ -1,0 +1,5 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-single-overlap-distinct-guarded 8
+dirk14-m6-one-two-zero-bw-invariant-fourth-affine-fifth-proper-pole-reverse-origin 7
+Verified 2 direct mathematical endpoint manifests and all entries.
+guarded distinct two-cut and fixed two-direction high parents: exact replay byte-matched
+64 exact Legendre orthogonality reads, shifted CD coefficient 3, derivative and recurrence, formal bracket and fixed-root reduction checked.

@@ -1,0 +1,10 @@
+module
+
+import ERK12WidthEighteenCyclicLatestCoreOrder
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check actual_minimum_cyclic_rank_two_latest_core_before_second
+#check actual_minimum_cyclic_rank_two_latest_core_count
+#print axioms actual_minimum_cyclic_rank_two_latest_core_before_second
+#print axioms actual_minimum_cyclic_rank_two_latest_core_count

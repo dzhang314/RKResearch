@@ -1,0 +1,6 @@
+Exact quartic-height primitive identity, with the actual polynomial degree cancellation.
+Both original ingress equations have an exact live (h_z,h_v) Jacobian on the real degree-nine root.
+Exact degree-nine shape; all true seventh primitive marks. Zero-self return gcd is Y(Y-theta).
+Moved genuine scale in (1.6007,1.6009), live unequal repeat height, and all actual label gaps >.033.
+All 80 original physical scalar and marked reads in the degree-nine field; exact zero eighth self and live seventh self.
+Different exact physical shape ratio z/r = 701/500; no imported scalar attachment.

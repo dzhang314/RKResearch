@@ -1,0 +1,7 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-signed-nongrid-both-later-pair 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-signed-nongrid-pure-propagation 7
+Verified 2 direct mathematical endpoint manifests and all entries.
+202751 1080 nonfamily openings; first outside denominator and second outside padded (27,12) norms 22300 118148
+202987 1080 nonfamily openings; first outside denominator and second outside padded (27,12) norms 56270 172920
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-signed-nongrid-both-later-pair exact replay byte-matched
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-signed-nongrid-pure-propagation exact replay byte-matched

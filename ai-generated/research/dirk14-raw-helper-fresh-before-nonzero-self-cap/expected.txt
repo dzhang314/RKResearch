@@ -1,0 +1,3 @@
+Integration by parts on the actual degree-five composition and its original zero origin checked.
+The two evaluation rows are independent exactly at nonzero affine residue S(w)=Mww/eta.
+Derivative heights then force S(w)=0, incompatible with the actual nonzero helper self.

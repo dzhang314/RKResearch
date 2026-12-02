@@ -1,0 +1,35 @@
+RKNoUnitCubicProjectionExit
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.nonzero_slope_cubic_hankel_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m6.579s
+user	0m1.575s
+sys	0m1.658s
+AuditRKNoUnitCubicProjectionExit
+RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.nonzero_slope_cubic_hankel_false.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {x y u : K} (slope : RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedBackSlope x y ≠ 0)
+  (fit :
+    RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedBackSlope x y * u =
+      RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedBackNumerator x y)
+  (qroot : RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedBackQuartic x y = 0)
+  (h2 :
+    RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedHankelMinor
+        (RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedHankelMoment
+          (RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedForwardCubic x u) x y)
+        2 =
+      0)
+  (h3 :
+    RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedHankelMinor
+        (RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedHankelMoment
+          (RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedForwardCubic x u) x y)
+        3 =
+      0) :
+  False
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.nonzero_slope_cubic_hankel_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.712s
+user	0m0.914s
+sys	0m0.431s

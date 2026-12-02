@@ -1,0 +1,4 @@
+module
+import RKNoUnitCubicProjectionExit
+#check RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.nonzero_slope_cubic_hankel_false
+#print axioms RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.nonzero_slope_cubic_hankel_false

@@ -1,0 +1,3 @@
+original invariant means/contrasts all 486 original tree densities exact; 10 times ninth abscissa moment differs from 1
+literal F_233^2 all 486 original tree densities exact; 10 times ninth abscissa moment differs from 1
+literal F_65537^2 all 486 original tree densities exact; 10 times ninth abscissa moment differs from 1

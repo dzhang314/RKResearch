@@ -1,0 +1,13 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-single-overlap-origin-canceled-proper-shared-class-clean-low 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-affine-fifth-proper-pole-reverse-headed 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-affine-fifth-proper-pole-reverse-offgrid 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-affine-fifth-proper-pole-reverse-canceled-class 9
+dirk14-m6-original-low-core-exits 8
+dirk14-m6-invariant-fourth-two-nonzero-core-clocks 6
+Verified 6 direct mathematical endpoint manifests and all entries.
+lean/DIRK-ORDER-FOURTEEN.md 83e6610d2fb7c3f62fa9c44729e9d23c7c235350de5e8771b4923f2be4a053cd
+lean/RKCert/DirkOrder14Bound.lean 43ebecd0ed84171f2548a738b52209f4d990f2cd4947494c8ec19a8b3ad0bb31
+Unconditional width-19 floor statement and native theorem source pins verified; no Lean run.
+affine-fifth-proper-pole-reverse-headed exact replay byte-matched
+affine-fifth-proper-pole-reverse-offgrid exact replay byte-matched
+affine-fifth-proper-pole-reverse-canceled-class exact replay byte-matched

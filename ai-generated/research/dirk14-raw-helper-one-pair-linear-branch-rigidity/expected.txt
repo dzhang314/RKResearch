@@ -1,0 +1,2 @@
+Three true direct shadow variations and the independent shifted quartic variation verified.
+The exact shape rank factor is a positive polynomial square sum for any separated real proper sites.

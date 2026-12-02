@@ -1,0 +1,11 @@
+ERKLastTwoPairFold
+'RKResearch.Certified.Graded.Reverse.terminalPairFold_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.Reverse.terminalPairFold_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.Reverse.terminalPairFold_hasOrder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.terminalPairFold_clocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m1.855s
+user	0m1.363s
+sys	0m0.488s

@@ -1,0 +1,13 @@
+module
+import ERKLastTwoPairPaid
+
+open RKResearch.Certified.Graded.Reverse
+#print axioms terminalPairFold_read
+#print axioms terminalPairFold_error
+#print axioms terminalPairFold_hasOrder
+#print axioms terminalPairFold_clocks
+#print axioms terminalPairFold_transpose
+#print axioms terminalPairFold_reflectedStageRow
+#print axioms terminalPairAdvance_penult
+#print axioms terminalPairFold_paid_order_and_reverse
+#print axioms terminalPairFold_paid_next_error

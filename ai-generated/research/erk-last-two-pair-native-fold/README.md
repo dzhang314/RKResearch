@@ -1,0 +1,10 @@
+# Exact paired terminal reduction of a strict ERK tableau
+
+A reusable native theorem over an arbitrary field; it assumes the original ordinary order and two exact original physical contrasts, not positivity or any assumption about pooled weights.
+
+* `ERKLastTwoPairFold` pairs the copy map with the sum of the two omitted weights at their literal earlier representatives, preserves the leading numerical tree profiles, and exposes the exact discrepancy on any original vector.
+* `ERKLastTwoPairFoldAdjoint` tracks arbitrary weighted reverse inputs. In particular, the later pair's advanced row includes the original terminal-to-penultimate tap folded into its earlier representative. The penultimate advanced row is the literal restriction of an incoming row difference.
+* `ERKLastTwoPairPaid` assumes that the actual annihilator of the grade-(p−3) numerical span is exactly the span of the two physical pair contrasts, and that the original literal terminal first residual is nonzero. Then the copied leading width-n tableau has ordinary order p−2. Its first and second reflected adjoints are explicit scalar multiples of the single advanced penultimate contrast. The entire order-(p−1) output defect is the stated mass coefficient times the genuine original penultimate contrast. Taking p=12,n=16 gives the claimed width-sixteen ordinary-order-ten prefix for the invariant distinct-clock width-eighteen chart once physical pair chronology has been established.
+* The fresh `AuditERKLastTwoPairPaid` checked all nine endpoints. Replay order is the file order above. Lean 4.36.0, bounded defaults and no restored dependencies during the runs. Audit prints only standard axioms (propext, Classical.choice, Quot.sound). The two logs contain the accepted first-module run and the subsequent accepted dependency/consumer/audit run. No ordinary-order-eleven floor, rank requirement, or another band's contradiction is imported into this transfer.
+
+The chronology specifying the two omitted physical stages is a separate argument. Neither full width-eighteen exclusion nor an unrestricted stage bound is asserted here.

@@ -1,0 +1,51 @@
+ERKLastTwoPairFoldAdjoint
+'RKResearch.Certified.Graded.Reverse.terminalPairFold_transpose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.terminalPairFold_reflectedStageRow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.terminalPairAdvance_penult' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m3.753s
+user	0m1.754s
+sys	0m0.750s
+ERKLastTwoPairPaid
+'RKResearch.Certified.Graded.Reverse.terminalPairFold_paid_order_and_reverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.terminalPairFold_paid_next_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.058s
+user	0m1.722s
+sys	0m0.323s
+AuditERKLastTwoPairPaid
+'RKResearch.Certified.Graded.Reverse.terminalPairFold_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.Reverse.terminalPairFold_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.Reverse.terminalPairFold_hasOrder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.terminalPairFold_clocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.Reverse.terminalPairFold_transpose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.terminalPairFold_reflectedStageRow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.terminalPairAdvance_penult' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.terminalPairFold_paid_order_and_reverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.terminalPairFold_paid_next_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.061s
+user	0m0.747s
+sys	0m0.305s

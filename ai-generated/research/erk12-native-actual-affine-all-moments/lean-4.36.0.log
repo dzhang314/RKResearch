@@ -1,0 +1,64 @@
+ERK12WidthEighteenAffineExceptionalExit
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_affine_exceptional_exit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_affine_chart_aligns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.347s
+user	0m1.734s
+sys	0m0.595s
+AuditERK12WidthEighteenAffineExceptionalExit
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_affine_exceptional_exit.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} (floor : OrdinaryElevenNoWidthSixteen K)
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (no : ¬AlignedOrdinaryTwelveWidthEighteen K) {a d : Fin 16} (ad : a < d) (θ : K) (choice : Fin 16 ⊕ K)
+  (same :
+    RKResearch.Certified.Graded.nodes A (RKResearch.Certified.Graded.Reverse.pairIn a) =
+      RKResearch.Certified.Graded.nodes A (RKResearch.Certified.Graded.Reverse.pairIn d))
+  (graph :
+    ∀ v ∈ RKResearch.Certified.Graded.treeSpace A 9,
+      RKResearch.Certified.Graded.Reverse.linearTailCopy (RKResearch.Certified.Graded.Reverse.affineReadbackRow a d θ)
+          (RKResearch.Certified.Graded.Reverse.affineTailTerminalReadback a d choice)
+          ((RKResearch.Certified.Graded.prefixRestrict ⋯) v) =
+        v)
+  (kernel :
+    AffineUnrepairedKernel A (RKResearch.Certified.Graded.Reverse.affineReadbackRow a d θ)
+      (RKResearch.Certified.Graded.Reverse.affineTailTerminalReadback a d choice))
+  (ingress : AffineMassIngress A b θ choice) :
+  have w :=
+    RKResearch.Certified.Graded.Reverse.linearTailFold (RKResearch.Certified.Graded.Reverse.affineReadbackRow a d θ)
+      (RKResearch.Certified.Graded.Reverse.affineTailTerminalReadback a d choice) b;
+  w d = 0 ∨ w d + RKResearch.Certified.Graded.Reverse.affineTailQuadraticCoefficient θ choice b = 0 → False
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_affine_chart_aligns.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} (floor : OrdinaryElevenNoWidthSixteen K)
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  {a d : Fin 16} (ad : a < d) (θ : K) (θ0 : θ ≠ 0) (θ1 : θ ≠ 1) (choice : Fin 16 ⊕ K)
+  (anchors :
+    ∀ (t : RKResearch.FiniteRootedTree),
+      ↑t.order ≤ 5 →
+        RKResearch.Φ t A (RKResearch.Certified.Graded.Reverse.pairIn a) =
+          RKResearch.Φ t A (RKResearch.Certified.Graded.Reverse.pairIn d))
+  {x : K}
+  (eigen :
+    (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.nodes A))
+        (RKResearch.Certified.Graded.Reverse.firstSeed A b) =
+      x • RKResearch.Certified.Graded.Reverse.firstSeed A b)
+  (graph :
+    ∀ v ∈ RKResearch.Certified.Graded.treeSpace A 9,
+      RKResearch.Certified.Graded.Reverse.linearTailCopy (RKResearch.Certified.Graded.Reverse.affineReadbackRow a d θ)
+          (RKResearch.Certified.Graded.Reverse.affineTailTerminalReadback a d choice)
+          ((RKResearch.Certified.Graded.prefixRestrict ⋯) v) =
+        v) :
+  AlignedOrdinaryTwelveWidthEighteen K
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_affine_exceptional_exit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_affine_chart_aligns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.243s
+user	0m0.878s
+sys	0m0.358s

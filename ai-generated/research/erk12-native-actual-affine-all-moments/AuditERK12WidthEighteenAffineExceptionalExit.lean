@@ -1,0 +1,7 @@
+module
+public import ERK12WidthEighteenAffineExceptionalExit
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+#check actual_width_eighteen_affine_exceptional_exit
+#check actual_width_eighteen_affine_chart_aligns
+#print axioms actual_width_eighteen_affine_exceptional_exit
+#print axioms actual_width_eighteen_affine_chart_aligns

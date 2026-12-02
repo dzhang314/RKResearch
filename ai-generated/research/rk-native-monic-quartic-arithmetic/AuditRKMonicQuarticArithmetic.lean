@@ -1,0 +1,6 @@
+module
+import RKMonicQuarticArithmetic
+#check RKResearch.Certified.Arithmetic.Quartic.quartic_norm_zero_of_common_root
+#print axioms RKResearch.Certified.Arithmetic.Quartic.map_quartic_norm
+#print axioms RKResearch.Certified.Arithmetic.Quartic.value_quotient_preserves
+#print axioms RKResearch.Certified.Arithmetic.Quartic.quartic_norm_zero_of_common_root

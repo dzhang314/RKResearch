@@ -1,0 +1,27 @@
+RKMonicQuarticArithmetic
+RKMonicQuarticArithmetic.lean:131:68: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+RKMonicQuarticArithmetic.lean:131:68: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'RKResearch.Certified.Arithmetic.Quartic.map_quartic_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Arithmetic.Quartic.value_quotient_preserves' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Arithmetic.Quartic.quartic_norm_zero_of_common_root' depends on axioms: [propext, Quot.sound]
+
+real	0m2.382s
+user	0m1.898s
+sys	0m0.468s
+AuditRKMonicQuarticArithmetic
+RKResearch.Certified.Arithmetic.Quartic.quartic_norm_zero_of_common_root.{u_1} {R : Type u_1} [CommRing R] {v : R}
+  {f g : RKResearch.Certified.Arithmetic.Quartic.V R}
+  (root : RKResearch.Certified.Arithmetic.Quartic.monicValue v f = 0)
+  (zero : RKResearch.Certified.Arithmetic.Quartic.value v g = 0) :
+  RKResearch.Certified.Arithmetic.Quartic.quarticNorm (RKResearch.Certified.Arithmetic.Quartic.ringOps R) f g = 0
+'RKResearch.Certified.Arithmetic.Quartic.map_quartic_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Arithmetic.Quartic.value_quotient_preserves' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Arithmetic.Quartic.quartic_norm_zero_of_common_root' depends on axioms: [propext, Quot.sound]
+
+real	0m0.673s
+user	0m0.460s
+sys	0m0.194s

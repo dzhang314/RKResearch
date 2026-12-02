@@ -1,0 +1,2 @@
+Exact nonzero-pool physical lift and separate zero-pool marker lift.
+Exact true two-off return ratio forces the forbidden polar 2s=r.

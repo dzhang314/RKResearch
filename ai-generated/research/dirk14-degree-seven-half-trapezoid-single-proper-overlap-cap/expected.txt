@@ -1,0 +1,2 @@
+Exact third scalar and marked factor; both real third-polar embeddings give the same live formula.
+The regular centered fourth mark has only collisions; all four remaining original scalar-polar gcds collide.

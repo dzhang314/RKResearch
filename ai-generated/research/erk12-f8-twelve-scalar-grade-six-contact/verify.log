@@ -1,0 +1,11 @@
+all 20 original rational size-six sources lie in the exact two-contact kernel, rank exactly 3
+7 original exact equations: rational contraction, inverse Jacobian verified, bounds <1e-260 and <1e-70
+exact real cubic: prescribed first receiver plus two disjoint IVT roots; all 12 physical scalar gaps >.005
+all 12 actual scalar weights live, .001<|mass|<7; all nonendpoints interior
+alternative first cubic-tail label 8 literal unpaid fifth [-0.1467720621158829490100 +/- 1.34e-23]
+alternative first cubic-tail label 9 literal unpaid fifth [0.3985329801970025006950 +/- 4.44e-23]
+actual first-eight choice 0 three projective minors [1069553.393128494691335 +/- 3.57e-16] [-1248953.533740854739937 +/- 2.25e-16] [-3385854.219637366979200 +/- 2.66e-16]
+fixed-horizon chronological original 3+2+1 gates [8.016424758353120 +/- 3.10e-16] [104.5285613932934 +/- 2.94e-14] [-96.68415920036529 +/- 1.54e-15] [-2.114555263696510 +/- 3.79e-16] [1.852906972336632 +/- 2.01e-16] [-15.29217767036191 +/- 2.68e-15]
+actual first-eight choice 1 three projective minors [-14978653.15118856970588 +/- 2.14e-15] [13744511.46607233681879 +/- 4.04e-15] [-3260685.277388611989437 +/- 1.52e-16]
+fixed-horizon chronological original 3+2+1 gates [-0.05191313058096632 +/- 4.99e-18] [-2.040129817269846 +/- 1.29e-16] [1.883337557895951 +/- 6.27e-17] [92.89717260437708 +/- 3.35e-15] [-84.59004993236487 +/- 2.37e-15] [-15.29217767036191 +/- 2.68e-15]
+all six physical tail orders blocked at the fixed anchor, independent of guarded forward horizon

@@ -1,0 +1,3 @@
+main-commit	path	source-sha256
+58889ae1	ai-generated/research/erk-native-two-linear-tail-fold/ERKLinearTailFold.lean	c8093da929770004aa883cbf3f77953a45c84481eefdc5405ba12a587d870a5a
+58889ae1	ai-generated/research/erk-native-affine-strict-conjugation-and-dual-weights/ERKAffineConjugateWeights.lean	bbf29c02d922c4cc7037f0cb779a0e63983a0656aeb9f99cc0630c7b4c8166cd

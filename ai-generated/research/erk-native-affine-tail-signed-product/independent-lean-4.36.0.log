@@ -1,0 +1,50 @@
+Independent replay, lean 4.36.0, source then fresh importer.
+'RKResearch.Certified.Graded.Reverse.affineReadbackRow_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.Reverse.affine_tail_weighted_product_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.affine_conjugated_product_row_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.affine_tail_conjugate_product_pairing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.Reverse.affineReadbackRow_at.{u_1} {K : Type u_1} [Field K] {n : ℕ} (a d : Fin n) (α : K)
+  (u : Fin n → K) : (RKResearch.Certified.Graded.row (affineReadbackRow a d α)) u = u a + α * (u d - u a)
+RKResearch.Certified.Graded.Reverse.affine_tail_weighted_product_defect.{u_1} {K : Type u_1} [Field K] {n : ℕ}
+  (a d : Fin n) (θ : K) (choice : Fin n ⊕ K) (b : Fin (n + 2) → K) (u v : Fin n → K) :
+  have P := affineReadbackRow a d θ;
+  have T := affineTailTerminalReadback a d choice;
+  (RKResearch.Certified.Graded.row b) (linearTailCopy P T u * linearTailCopy P T v) -
+      (RKResearch.Certified.Graded.row (linearTailFold P T b)) (u * v) =
+    affineTailQuadraticCoefficient θ choice b * (u d - u a) * (v d - v a)
+RKResearch.Certified.Graded.Reverse.affine_conjugated_product_row_defect.{u_1} {K : Type u_1} [Field K] {n : ℕ}
+  {a d : Fin n} (ad : a ≠ d) {μ : K} (nz : μ ≠ 0) (w u v : Fin n → K) :
+  (RKResearch.Certified.Graded.row (RKResearch.Certified.Graded.affineConjugateWeights a d μ w))
+        ((RKResearch.Certified.Graded.affineCoordinateMix a d μ) u *
+          (RKResearch.Certified.Graded.affineCoordinateMix a d μ) v) -
+      (RKResearch.Certified.Graded.row w) (u * v) =
+    (μ - 1) * w d * (u d - u a) * (v d - v a)
+RKResearch.Certified.Graded.Reverse.affine_tail_conjugate_product_pairing.{u_1} {K : Type u_1} [Field K] {n : ℕ}
+  {a d : Fin n} (ad : a ≠ d) {μ : K} (nz : μ ≠ 0) (θ : K) (choice : Fin n ⊕ K) (b : Fin (n + 2) → K)
+  (pay :
+    (μ - 1) * linearTailFold (affineReadbackRow a d θ) (affineTailTerminalReadback a d choice) b d =
+      affineTailQuadraticCoefficient θ choice b)
+  (u v : Fin n → K) :
+  have P := affineReadbackRow a d θ;
+  have T := affineTailTerminalReadback a d choice;
+  have w := linearTailFold P T b;
+  (RKResearch.Certified.Graded.row b) (linearTailCopy P T u * linearTailCopy P T v) =
+    (RKResearch.Certified.Graded.row (RKResearch.Certified.Graded.affineConjugateWeights a d μ w))
+      ((RKResearch.Certified.Graded.affineCoordinateMix a d μ) u *
+        (RKResearch.Certified.Graded.affineCoordinateMix a d μ) v)
+'RKResearch.Certified.Graded.Reverse.affineReadbackRow_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.Reverse.affine_tail_weighted_product_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.affine_conjugated_product_row_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.affine_tail_conjugate_product_pairing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

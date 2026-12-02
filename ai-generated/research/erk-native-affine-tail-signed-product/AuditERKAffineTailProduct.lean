@@ -1,0 +1,13 @@
+module
+public import ERKAffineTailProduct
+
+open RKResearch.Certified.Graded.Reverse
+
+#check affineReadbackRow_at
+#check affine_tail_weighted_product_defect
+#check affine_conjugated_product_row_defect
+#check affine_tail_conjugate_product_pairing
+#print axioms affineReadbackRow_at
+#print axioms affine_tail_weighted_product_defect
+#print axioms affine_conjugated_product_row_defect
+#print axioms affine_tail_conjugate_product_pairing

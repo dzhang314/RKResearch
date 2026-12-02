@@ -1,0 +1,5 @@
+dirk14-m4-cubic-hiding 5
+dirk14-m4-forward-core-at-most-two 5
+Verified 2 direct mathematical endpoint manifests and all entries.
+seven physical rows, three removed axes, four retained rows; exact nontrivial commutator correction OK
+primitive input/output grades 5→6 and 6→7; commutator 5→7; signed scalar hull square 10≤13

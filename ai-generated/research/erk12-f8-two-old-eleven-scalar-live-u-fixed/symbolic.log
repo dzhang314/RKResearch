@@ -1,0 +1,4 @@
+u= 2/3 quadratic constant/linear -(36*p + 19)/(12*p) (92*p + 57)/(24*p)
+actual Jq(u) -4/1215 16/1215 11/4860
+u= 6/5 quadratic constant/linear 3*(36*p + 55)/(100*p) -(84*p + 55)/(40*p)
+actual Jq(u) 36/15625 -144/15625 -99/2500

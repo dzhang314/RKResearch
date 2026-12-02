@@ -1,0 +1,4 @@
+literal place 191 138 donor 58 450 strict heads and filtered zero-product R2 cardinals, three signed trials; 150 padded 8x8 Sylvesters; full leads and 144x144 Sylvester 175 21 31
+literal place 191 138 donor 135 450 strict heads and filtered zero-product R2 cardinals, three signed trials; 150 padded 8x8 Sylvesters; full leads and 144x144 Sylvester 175 21 31
+literal place 233 35 donor 86 450 strict heads and filtered zero-product R2 cardinals, three signed trials; 150 padded 8x8 Sylvesters; full leads and 144x144 Sylvester 15 37 32
+literal place 233 35 donor 149 450 strict heads and filtered zero-product R2 cardinals, three signed trials; 150 padded 8x8 Sylvesters; full leads and 144x144 Sylvester 15 37 32

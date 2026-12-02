@@ -1,0 +1,8 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-proper-both-mismatch-cut 6
+dirk14-m6-one-two-zero-bw-h2-seven-head-primitive-fit 6
+Verified 2 direct mathematical endpoint manifests and all entries.
+1237 120 ordered proper-pair/marked-triple choices; determinant product 272
+1361 120 ordered proper-pair/marked-triple choices; determinant product 1113
+202751 120 ordered proper-pair/marked-triple choices; determinant product 161784
+202987 120 ordered proper-pair/marked-triple choices; determinant product 163336
+both-mismatch original physical-cut parent: exact replay byte-matched

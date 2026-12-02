@@ -1,0 +1,9 @@
+True first-six 60 reads with live quadratic P,Q and cubic new S: 33/50 1/50 -1
+True first-six 60 reads with live quadratic P,Q and cubic new S: 33/50 1/50 1
+True first-six 60 reads with live quadratic P,Q and cubic new S: 16/25 1/50 -1
+True first-six 60 reads with live quadratic P,Q and cubic new S: 16/25 1/50 1
+True first-six 60 reads with live quadratic P,Q and cubic new S: 33/50 1/40 -1
+True first-six 60 reads with live quadratic P,Q and cubic new S: 33/50 1/40 1
+All three deflated seventh comparisons equal the original physical errors divided by M.
+The two actual shifted return marks hold after the linear height solve; the remaining exact h quadratic is independent at the tested off-shell fixtures.
+No seventh/eighth compatibility root, scalar rule, or full order assertion.

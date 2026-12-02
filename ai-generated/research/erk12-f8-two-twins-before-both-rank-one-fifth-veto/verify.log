@@ -1,0 +1,6 @@
+original donors: live 4x4 and 6x6 minors; u fourth and p pivot exceptional guards
+dark p: original pure and g primitives exclude both quadratic specializations
+live p: first two saturated augmented minors force 1/2, 3/4 or the stated cubic
+cubic pure s is exactly 0/0; undivided g/h augmented minor is a unit
+s=1/2 and 3/4 force u=1 and 0 respectively
+pure h: three exact augmented minors have only collisions or strict real quadratics

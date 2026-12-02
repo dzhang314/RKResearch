@@ -1,0 +1,6 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-monic-opening 8
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-first-gap-clock 8
+Verified 2 direct mathematical endpoint manifests and all entries.
+202751 360 ordered quads; 1800 residue roots and 3600 fifth contacts; outside-first and outside-second norm products 179318 87930
+202987 360 ordered quads; 1800 residue roots and 3600 fifth contacts; outside-first and outside-second norm products 74135 132652
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-monic-opening exact replay byte-matched

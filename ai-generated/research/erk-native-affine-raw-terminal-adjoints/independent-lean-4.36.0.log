@@ -1,0 +1,57 @@
+Independent replay, pinned Lean 4.36.0, followed by fresh importer.
+'RKResearch.Certified.Graded.Reverse.affineConjugate_factor_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.affineConjugateWeights_factor_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.strict_reflected_row_at_last' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.strict_three_raw_terminal_tests' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_affine_raw_adjoint_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.Reverse.strict_three_raw_terminal_tests.{u_1} {K : Type u_1} [Field K] {n : ℕ}
+  {B : Matrix (Fin (n + 2)) (Fin (n + 2)) K} {w η : Fin (n + 2) → K} {κ : K}
+  (strict : ∀ (i j : Fin (n + 2)), i ≤ j → B i j = 0) (kn : κ ≠ 0) (first : firstSeed B w = -κ • η)
+  (paid :
+    ∀ k ≤ 2,
+      ∀ (u : Fin (n + 2) → K),
+        (RKResearch.Certified.Graded.row η) u = 0 →
+          (RKResearch.Certified.Graded.row (RKResearch.Certified.Graded.reflectedStageRow B w k)) u = 0) :
+  have j := pairLast n;
+  have i := pairPenult n;
+  have y := RKResearch.Certified.Graded.reflectedClock B j;
+  have z := RKResearch.Certified.Graded.reflectedClock B i;
+  κ * η j = w j * y ∧
+    (w j ≠ 0 → y ≠ 0 → B j i = 0 ∧ (w i * z = 0 ∨ z = y) ∧ (w i * z = 0 → η i = 0) ∧ κ * η i = w i * z)
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_affine_raw_adjoint_rows.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} (floor : OrdinaryElevenNoWidthSixteen K)
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (no : ¬AlignedOrdinaryTwelveWidthEighteen K) {a d : Fin 16} (ad : a ≠ d) (θ : K) (choice : Fin 16 ⊕ K)
+  (same : RKResearch.Certified.Graded.nodes A (pairIn a) = RKResearch.Certified.Graded.nodes A (pairIn d))
+  (graph :
+    ∀ v ∈ RKResearch.Certified.Graded.treeSpace A 9,
+      linearTailCopy (affineReadbackRow a d θ) (affineTailTerminalReadback a d choice)
+          ((RKResearch.Certified.Graded.prefixRestrict ⋯) v) =
+        v)
+  (kernel : AffineUnrepairedKernel A (affineReadbackRow a d θ) (affineTailTerminalReadback a d choice)) :
+  have P := affineReadbackRow a d θ;
+  have T := affineTailTerminalReadback a d choice;
+  have B := RKResearch.Certified.Graded.prefixMatrix A ⋯;
+  have w := linearTailFold P T b;
+  have η := linearTailPenultAdvance A P;
+  firstSeed B w = -linearTailDiscrepancyCoefficient A b • η ∧
+    ∀ k ≤ 2,
+      ∀ (u : Fin 16 → K),
+        (RKResearch.Certified.Graded.row η) u = 0 →
+          (RKResearch.Certified.Graded.row (RKResearch.Certified.Graded.reflectedStageRow B w k)) u = 0
+'RKResearch.Certified.Graded.Reverse.strict_three_raw_terminal_tests' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_affine_raw_adjoint_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

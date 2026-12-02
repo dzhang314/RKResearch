@@ -1,0 +1,7 @@
+module
+public import ERKAffineRawAdjointTerminal
+open RKResearch.Certified.Graded.Reverse RKResearch.Certified.Graded.ERK12.WidthEighteen
+#check strict_three_raw_terminal_tests
+#check actual_width_eighteen_affine_raw_adjoint_rows
+#print axioms strict_three_raw_terminal_tests
+#print axioms actual_width_eighteen_affine_raw_adjoint_rows

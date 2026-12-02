@@ -1,0 +1,16 @@
+Independent pinned Lean 4.36.0 replay, then seven fresh imports.
+RKCert/ReviewedNative/LaggedZeroScoreShear.lean:29:8: warning: automatically included section variable(s) unused in theorem `_private.RKCert.ReviewedNative.LaggedZeroScoreShear.0.RKResearch.Certified.LaggedZeroScoreShear.eq_add_single_of_agree`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'RKResearch.Certified.LaggedZeroScoreShear.phi_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.LaggedZeroScoreShear.phi_one_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.LaggedZeroScoreShear.phi_one_advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.LaggedZeroScoreShear.elementaryWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.LaggedZeroScoreShear.hasOrder_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.LaggedZeroScoreShear.rowEdit_edit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.LaggedZeroScoreShear.edited_hasOrder_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

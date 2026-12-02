@@ -1,0 +1,8 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-fifth-finite 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-first-gap-clock 8
+Verified 2 direct mathematical endpoint manifests and all entries.
+formal rational-function diagonal contacts vanish modulo (X-b^3/6)^3
+1237 360 degree-nine projector and fixed unit-guard products 496 580 327 1034 778 111 214
+202751 360 degree-nine projector and fixed unit-guard products 142202 148817 69044 88085 34063 119581 113379
+202987 360 degree-nine projector and fixed unit-guard products 118750 192423 119737 173970 86645 127496 145133
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-fifth-finite exact replay byte-matched

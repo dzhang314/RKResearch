@@ -1,0 +1,7 @@
+module
+public import ERKLinearTailAdvancePointwise
+open RKResearch.Certified.Graded.Reverse
+#check prefix_restrict_linearTailCopy
+#check linearTail_advance_exact_iff
+#print axioms prefix_restrict_linearTailCopy
+#print axioms linearTail_advance_exact_iff

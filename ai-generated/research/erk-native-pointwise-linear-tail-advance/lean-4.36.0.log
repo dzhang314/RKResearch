@@ -1,0 +1,31 @@
+ERKLinearTailAdvancePointwise
+'RKResearch.Certified.Graded.Reverse.prefix_restrict_linearTailCopy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.linearTail_advance_exact_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.267s
+user	0m0.949s
+sys	0m0.647s
+AuditERKLinearTailAdvancePointwise
+RKResearch.Certified.Graded.Reverse.prefix_restrict_linearTailCopy.{u_1} {K : Type u_1} [Field K] {n : ℕ}
+  (P T v : Fin n → K) : (RKResearch.Certified.Graded.prefixRestrict ⋯) (linearTailCopy P T v) = v
+RKResearch.Certified.Graded.Reverse.linearTail_advance_exact_iff.{u_1} {K : Type u_1} [Field K] {n : ℕ}
+  {A : Matrix (Fin (n + 2)) (Fin (n + 2)) K} (strict : ∀ (i j : Fin (n + 2)), i ≤ j → A i j = 0) (P T : Fin n → K)
+  (r : Fin (n + 2) → K) (rt : r (pairLast n) ≠ 0) (fold : linearTailFold P T r = 0)
+  (advanceFold : linearTailFold P T ((RKResearch.Certified.Graded.mat A.transpose) r) = 0) (u : Fin n → K) :
+  (RKResearch.Certified.Graded.mat A) (linearTailCopy P T u) =
+      linearTailCopy P T ((RKResearch.Certified.Graded.mat (RKResearch.Certified.Graded.prefixMatrix A ⋯)) u) ↔
+    (RKResearch.Certified.Graded.row (linearTailPenultAdvance A P)) u = 0
+'RKResearch.Certified.Graded.Reverse.prefix_restrict_linearTailCopy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.linearTail_advance_exact_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.044s
+user	0m0.727s
+sys	0m0.313s

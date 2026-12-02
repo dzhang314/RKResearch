@@ -1,0 +1,5 @@
+original fourth-coordinate relations for both quadratic components: four checked, no root/discriminant inversion
+two six-site cardinal coordinates, 12 original interpolation entries; two-site Schur determinant times its inverse is exactly 1 in the monic quadratic algebra
+eight-site 8x4 transpose: all 32 entries verified in original quadratic algebra; fourth component zero even at zero individual masses
+degrees of original pole products: full 107; omit paid six-site head poles 97; omit proven holomorphic T3 denominators 82
+retained factor degrees [1, 3, 4, 7, 8, 12, 13, 17, 17]

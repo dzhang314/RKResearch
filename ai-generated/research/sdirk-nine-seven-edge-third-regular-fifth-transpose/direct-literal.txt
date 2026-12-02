@@ -1,0 +1,2 @@
+literal w=2 151 24 two directions [(5, 119), (100, 50)] nonzero 8x8 determinants; all 8 within-height orderings x 8 cardinals x 4 modes per direction
+literal w=2 383 278 two directions [(201, 88), (284, 243)] nonzero 8x8 determinants; all 8 within-height orderings x 8 cardinals x 4 modes per direction

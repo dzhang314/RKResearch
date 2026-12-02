@@ -1,0 +1,40 @@
+RKTwoEndpointJacobiFiveReal
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.real_two_endpoint_jacobi_five_exact_boxes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.real_two_endpoint_jacobi_pair_primitive_det_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m12.452s
+user	0m4.888s
+sys	0m2.776s
+AuditRKTwoEndpointJacobiFiveReal
+RKResearch.Certified.Graded.ERK12.WidthEighteen.real_two_endpoint_jacobi_five_exact_boxes :
+  ∃ z,
+    StrictMono z ∧
+      (∀ (i : Fin 5),
+          RKResearch.Certified.Graded.ERK12.WidthEighteen.realTwoEndpointJacobiLo i < z i ∧
+            z i < RKResearch.Certified.Graded.ERK12.WidthEighteen.realTwoEndpointJacobiHi i ∧
+              Polynomial.eval (z i) (RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndpointJacobiFive ℝ) = 0) ∧
+        ∀ (x : ℝ),
+          Polynomial.eval x (RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndpointJacobiFive ℝ) = 0 ↔ ∃ i, z i = x
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.real_two_endpoint_jacobi_five_exact_boxes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.real_two_endpoint_jacobi_pair_primitive_det_ne_zero {a b x : ℝ}
+  (ha : Polynomial.eval a (RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndpointJacobiFive ℝ) = 0)
+  (hb : Polynomial.eval b (RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndpointJacobiFive ℝ) = 0)
+  (hx : Polynomial.eval x (RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndpointJacobiFive ℝ) = 0) :
+  have V := (Polynomial.X - Polynomial.C a) * (Polynomial.X - Polynomial.C b);
+  have m₁ := Polynomial.eval x (RKResearch.Certified.Graded.primitive (Polynomial.X * V));
+  have m₂ := Polynomial.eval x (RKResearch.Certified.Graded.primitive (Polynomial.X ^ 2 * V));
+  have m₃ := Polynomial.eval x (RKResearch.Certified.Graded.primitive (Polynomial.X ^ 3 * V));
+  m₁ * m₃ - m₂ ^ 2 ≠ 0
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.real_two_endpoint_jacobi_pair_primitive_det_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.432s
+user	0m0.943s
+sys	0m0.706s

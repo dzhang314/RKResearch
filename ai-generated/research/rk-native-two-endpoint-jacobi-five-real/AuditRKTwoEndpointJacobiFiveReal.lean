@@ -1,0 +1,6 @@
+module
+import RKTwoEndpointJacobiFiveReal
+#check RKResearch.Certified.Graded.ERK12.WidthEighteen.real_two_endpoint_jacobi_five_exact_boxes
+#print axioms RKResearch.Certified.Graded.ERK12.WidthEighteen.real_two_endpoint_jacobi_five_exact_boxes
+#check RKResearch.Certified.Graded.ERK12.WidthEighteen.real_two_endpoint_jacobi_pair_primitive_det_ne_zero
+#print axioms RKResearch.Certified.Graded.ERK12.WidthEighteen.real_two_endpoint_jacobi_pair_primitive_det_ne_zero

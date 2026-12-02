@@ -1,0 +1,1 @@
+fully reconstructed 15 unrestricted scaled-fifth pencil minors over original Q[q,u]; maximum combined z+tau degrees per row set [(10, 4, 4), (8, 4, 4), (8, 4, 4), (10, 4, 4), (10, 4, 4), (8, 4, 4), (10, 4, 4), (10, 4, 4), (8, 4, 4), (10, 4, 4), (10, 4, 4), (10, 4, 4), (8, 4, 4), (10, 4, 4), (10, 4, 4)] 83f8e884f33de743e7b6255dae99466cc15ffad2333362fde3e1d724f2087b98

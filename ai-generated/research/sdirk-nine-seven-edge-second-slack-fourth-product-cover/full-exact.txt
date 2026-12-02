@@ -1,0 +1,8 @@
+original reductions 191 138 donor 58 all 15 coefficient digest a260f0e5340258e79fa07a112189452d38e30aa637c492e4cfb62c33ccba4682
+D root 78 top z-leading/exact residual-at-root pairs [(12, 170), (12, 102)] principal full degree 3584 constant 31 leading 22 coefficient digest 6988472e3535a07572163ef7416a19d46a1dee2e0462da99279bf687b10ce613
+original reductions 191 138 donor 135 all 15 coefficient digest 2de19acc9482b4f97c76eb67b5d8836de3cb65f356c9745ebb9e7f709c5d83ce
+D root 78 top z-leading/exact residual-at-root pairs [(12, 170), (12, 102)] principal full degree 3584 constant 31 leading 22 coefficient digest 6988472e3535a07572163ef7416a19d46a1dee2e0462da99279bf687b10ce613
+original reductions 233 35 donor 86 all 15 coefficient digest 88a580c86883157a7df6b3792e87f85933a08a6ad48f3a20a842f2553c65739c
+D root 223 top z-leading/exact residual-at-root pairs [(160, 208), (97, 70)] principal full degree 3584 constant 32 leading 94 coefficient digest cbe42d9129bc71fb61bf678fbcf9ca16ca87900fb708a10081ed735d990b4bf7
+original reductions 233 35 donor 149 all 15 coefficient digest b9499aa94a19919debde34d4c6222d75c7e7ef70a850cbd4ae35e0733f1b8ad1
+D root 223 top z-leading/exact residual-at-root pairs [(160, 208), (97, 70)] principal full degree 3584 constant 32 leading 94 coefficient digest cbe42d9129bc71fb61bf678fbcf9ca16ca87900fb708a10081ed735d990b4bf7

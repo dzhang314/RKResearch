@@ -1,0 +1,4 @@
+literal 191 138 first donor 58 432 checked original strict-prefix/modified-R2/signed-rank grid points; complete 15 normalized (z,x,pi) coefficient digest a260f0e5340258e79fa07a112189452d38e30aa637c492e4cfb62c33ccba4682
+literal 191 138 first donor 135 432 checked original strict-prefix/modified-R2/signed-rank grid points; complete 15 normalized (z,x,pi) coefficient digest 2de19acc9482b4f97c76eb67b5d8836de3cb65f356c9745ebb9e7f709c5d83ce
+literal 233 35 first donor 86 432 checked original strict-prefix/modified-R2/signed-rank grid points; complete 15 normalized (z,x,pi) coefficient digest 88a580c86883157a7df6b3792e87f85933a08a6ad48f3a20a842f2553c65739c
+literal 233 35 first donor 149 432 checked original strict-prefix/modified-R2/signed-rank grid points; complete 15 normalized (z,x,pi) coefficient digest b9499aa94a19919debde34d4c6222d75c7e7ef70a850cbd4ae35e0733f1b8ad1

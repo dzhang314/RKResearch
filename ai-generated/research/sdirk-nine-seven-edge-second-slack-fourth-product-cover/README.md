@@ -1,0 +1,39 @@
+# Fourth singleton: a degree-exact 3,584 cover of the unrestricted fifth product
+
+Assume a characteristic-zero strict ordinary order-nine tableau of width ≤13, exact active depth seven, ordinary cubic pure rank two, the second slack start ℓ=2, β=0 and the fourth forward singleton. The *actual* product π of the two height-five shifts is a zero of one explicit determinantal polynomial of degree **exactly 3,584** over the diagonal field ℚ(q). It is integral at both indicated coefficient-field places, including every prolongation to an algebraic extension or ramified field. Thus there are at most 3,584 original products per diagonal, not 3,584 tableaux or confirmed real candidates. No original individual b or signed scale β′ is divided. The [zero-product result](../sdirk-nine-seven-edge-second-slack-fourth-zero-fifth-excluded/README.md) already excludes π=0, including the possible dirty fifth. This packet proves the full-degree projection and the valuation transfer, not an exclusion of all nonzero products.
+
+## All original trivariate input equations
+
+The [head transfer](../sdirk-nine-seven-edge-second-slack-fourth-head-collisions-excluded/README.md) gives seven distinct nonsource early sites (u,v,2q,z,3q,x,4q). Here u,v=1±√2. Set D=μ₂(Xk_z), Y=μ₂(X²k_z). The actual fifth sum is Y/D and D is nonzero. For the *arbitrary* fifth product π set τ=Dπ. Its new annihilating polynomial S(X)=DX²−YX+τ must be used throughout. The four-column rank test and original row clearings in that predecessor are valid for every fifth product. We use only its first six rows in the order u,v,2q,z,3q,4q, with the seventh x row still included in the calculation of the physical masses. The [extra signed relation](../sdirk-nine-seven-edge-second-slack-sixth-singleton-excluded/transport.md) uses the actual signed columns d′,Md′, valid also at β′=0. In particular no rank loss or individually silent stage is discarded.
+
+All fifteen original 4×4 minors in lexicographic row-subset order are computed over ℚ[q,u]/(D₈(q),u²−2u−1)[z,x,τ]. Divide, **in this ring**, by exactly the paid z-gap factors in the [zero-product packet](../sdirk-nine-seven-edge-second-slack-fourth-zero-fifth-excluded/README.md), with no other division. They are paid at every actual fifth product, not only at π=0. The script multiplies back after each factor. The resulting Mᵢ have degree ≤4 in x,τ and combined degree deg(z)+deg(τ) ≤10 for sets containing the fourth row z, ≤8 otherwise. Every bound is checked on the actual original coefficients, not inferred from reduction. Substitution τ=D(z)π makes the degree in z ≤10 or 8 and the degree in π ≤4. Since D is affine, any coefficient of πʲ is divisible as an original polynomial by D(z)ʲ. The copied row implementation is checked byte-for-byte against the pinned predecessor after making precisely its τ substitution.
+
+The two principal quartic-padded x projections are
+```
+R(z,π) = Res_x(M₀,M₁),       L(z,π) = Res_x(M₈+M₁₂,M₁₃+M₉).
+```
+The referenced subsets are (0123),(0124),(0245),(1245),(1345),(0345); the label 0 is the first donor. The original z and π degrees are at most 72 and 32 by the two quartic determinants. Each of these projections still has coefficient of πʲ divisible by D(z)ʲ, since all earlier operations were polynomial in τ. Swapping the first donors simply negates both M₀ and M₁ (leaving their resultant unchanged) and exchanges the two terms in each displayed symmetric sum. Thus R,L and their outer resultant descend to ℚ(q). In any actual solution all six input minors vanish, so R(z,π)=L(z,π)=0. This use of the padded resultant requires no leading x coefficient at a physical solution. The necessary outer polynomial is P(π)=Res_z(R,L), padded (72,72). Its nonzero constant term is also independently confirmed by the preceding zero-product proof.
+
+## Why the original degree is 3,584 instead of 4,608
+
+Write z₀ for the unique root of the nonconstant linear D. Use t=1/π over the *original* characteristic-zero field K=ℚ(q,u) and any extension of its t-adic valuation to an algebraic closure (v(t)=1). For F=R+L and L, the leading z coefficient of t³²F(z,1/t), respectively t³²L(z,1/t), is a t-adic unit. Their constant terms **in t** are degree-72 polynomials in z having z₀ of multiplicity precisely 32. Existence of these original nonzero coefficients, and the exact power, follow from the original Dʲ divisibility and either complete reduction below: the leading coefficient and the value after removing (z−z₀)³² are both nonzero. These are tests on original coefficients, not restrictions on physical z. The combination R+L has the same outer resultant against L as R (both original z degrees are 72).
+
+Each of the two t-scaled polynomials has 72 integral roots, counted with multiplicities, since its leading coefficient is a unit. Reducing their rooted factorizations shows that **32** roots from each reduce to z₀. Each such root α in fact satisfies v(α−z₀)≥1. If 0<v(α−z₀)<1, then in the expansion
+```
+t³²F(α,1/t) = Σ_{j=0,…,32} t^(32−j) D(α)^j a_j(α)
+```
+the j=32 term has strictly lowest valuation: a₃₂(z₀) is nonzero, v(D(α))=v(α−z₀), and all aⱼ(α) are integral. The same holds for L. A root equal to z₀ has infinite difference valuation and is already included. Every one of the 32² cross-differences has valuation ≥1; all other cross-differences are integral. The leading coefficients are units. Thus the true resultant of the t-scaled pair is divisible by t¹⁰²⁴. Its value is t⁴⁶⁰⁸P(1/t), from scaling both degree-72 polynomials by t³². Therefore deg_π P≤4608−1024=3584. This argument does not confuse a missing modular leading coefficient with an original drop, assume that all roots are distinct, or normalize a physical z−z₀.
+
+The irreducible D₈ admits the original coefficient-field places 191:q138 and 233:q35. At each simple specialization the two monic donor roots split distinctly, and both are evaluated. The exact rational coefficients are reduced with denominator guards. The tabulated pairs are the leading z coefficient and the value at z₀ after removal of (z−z₀)³² in the π³² coefficient of each projection:
+```
+p    q    z₀     R+L         L         P(0)    [π³⁵⁸⁴] P
+191  138   78   (12,170)   (12,102)       31          22
+233   35  223   (160,208)  (97,70)        32          94
+```
+At either place the full original degree bound is attained, proving equality and a unit leading coefficient. Consequently every potential actual π is algebraic and integral over **that same** valuation ring. This is the required transfer to finite π-residues, not a claim that all those residues, or any of the 3,584 original roots, lift to an RK tableau.
+
+## Checks
+
+* `python3 -Bu original.py` (python-flint 0.9) reconstructs and hashes all original normalized coefficients in the τ variable, auditing every paid divisor and combined original degree. `python3 -Bu product.py` computes the original trivariate data, both x-projections and the actual full z-resultant at four complete orientations. Typical cold time together is about two minutes; no precomputed resultant or workspace cache is required.
+* `python3 -Bu direct.py` (stdlib) works from literal eight-row strict matrices and filtered R₂ observations rather than the symbolic rank-row formulas. Per orientation 12 z × six x × six arbitrary fifth products reconstruct all **15 trivariate coefficient tables** by nested interpolation, reserving a fresh point at every level. All four coefficient digests match the independently reduced original polynomials (digit strings are in ascending z,x,π exponent order). No grid point is assumed to represent a physical solution.
+* `python3 -Bu kernel.py` and `python3 -Bu stock.py LEAN EMPTY_DIR` verify the [portable arithmetic gates](../../lean/RKCert/ReviewedNative/SDIRK9FourthProductCover.lean): the linear D-root, nonzero end coefficients, and the degree/multiplicity arithmetic, not the original RK or valued-field proof.

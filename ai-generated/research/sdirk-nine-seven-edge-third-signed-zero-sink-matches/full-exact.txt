@@ -1,0 +1,6 @@
+exact D,Y,B(I) with S(I)=0 are affine in x+y; all three slopes nonzero
+K=Q(q,u), exact six gate values sha256 7a8b63347fd2dfe1c303a3cabcc2a8c506722b0384eb5ff959797d15be8bf267 residual nonzero True
+233 intercept slope mate numerator denominator true-second delta 162 125 118 95 108 167
+1009 intercept slope mate numerator denominator true-second delta 282 463 566 174 684 965
+65537 intercept slope mate numerator denominator true-second delta 36796 48024 15027 21944 34839 24858
+786433 intercept slope mate numerator denominator true-second delta 347674 601496 38159 223168 679732 755593

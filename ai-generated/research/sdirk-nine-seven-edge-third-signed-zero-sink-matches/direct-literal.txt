@@ -1,0 +1,5 @@
+original K literal independent five-coordinate system in both true orderings: uniquely nonzero at second sink match
+233 reconstructed second mate and true second delta in both orderings 118 167
+1009 reconstructed second mate and true second delta in both orderings 566 965
+65537 reconstructed second mate and true second delta in both orderings 15027 24858
+786433 reconstructed second mate and true second delta in both orderings 38159 755593

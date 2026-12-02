@@ -1,0 +1,4 @@
+role	main-commit	path	manifest-sha256
+rk-native-two-ended-forward-cubic-shape	89db789cc134d075c44d020341656c1d1308cc9c	ai-generated/research/rk-native-two-ended-forward-cubic-shape/SHA256SUMS	84e01c36bec7f7e424c095b4f351f60e6bcf1cad77e1232647eac90ed2235a7b
+rk-native-two-ended-backward-projection	c8ae8a1f51c0f0a9cc9c35a517f5d2b6c2c52b75	ai-generated/research/rk-native-two-ended-backward-projection/SHA256SUMS	0274216f731379513e012bd849c7ccc40333e795abefdc53c186fb18b9e683a6
+rk-native-two-ended-hankel-moments	ab92d634c89cf9af4432352f3bb45c26d69af564	ai-generated/research/rk-native-two-ended-hankel-moments/SHA256SUMS	2ef526d5f034e0b67c20425a6a0816d139ed648f97df1310d86eef477fa42563

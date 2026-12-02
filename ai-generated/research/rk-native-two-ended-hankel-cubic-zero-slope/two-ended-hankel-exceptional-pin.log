@@ -1,0 +1,42 @@
+RKTwoEndedHankelCubicZeroSlope
+RKTwoEndedHankelCubicZeroSlope.lean:51:8: warning: automatically included section variable(s) unused in theorem `_private.RKTwoEndedHankelCubicZeroSlope.0.RKResearch.Certified.Graded.ERK12.WidthEighteen.scale_hankel`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.two_ended_zero_slope_hankel_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m6.572s
+user	0m5.946s
+sys	0m0.602s
+AuditRKTwoEndedHankelCubicZeroSlope
+RKResearch.Certified.Graded.ERK12.WidthEighteen.two_ended_zero_slope_hankel_false.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] {x y u : K} (y1 : y ≠ 1)
+  (zero :
+    Polynomial.eval y
+        (RKResearch.Certified.Graded.paidBackwardPolynomial
+          (RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedForwardCubic x u)) =
+      0)
+  (one :
+    Polynomial.eval y
+        (RKResearch.Certified.Graded.paidBackwardPolynomial
+          (Polynomial.X * RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedForwardCubic x u)) =
+      0)
+  (slope : RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedBackSlope x y = 0)
+  (h :
+    RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedHankelMinor
+        (RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedHankelMoment
+          (RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedForwardCubic x u) x y)
+        2 =
+      0) :
+  False
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.two_ended_zero_slope_hankel_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.166s
+user	0m0.741s
+sys	0m0.408s

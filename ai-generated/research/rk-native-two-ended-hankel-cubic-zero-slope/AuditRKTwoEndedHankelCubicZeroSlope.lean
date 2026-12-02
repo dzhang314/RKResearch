@@ -1,0 +1,4 @@
+module
+import RKTwoEndedHankelCubicZeroSlope
+#check RKResearch.Certified.Graded.ERK12.WidthEighteen.two_ended_zero_slope_hankel_false
+#print axioms RKResearch.Certified.Graded.ERK12.WidthEighteen.two_ended_zero_slope_hankel_false

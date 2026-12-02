@@ -1,0 +1,61 @@
+RKNoUnitCubicMomentTapeSemantics1
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.moment_tape_value_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.moment_tape_value_4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.moment_tape_value_5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m4.294s
+user	0m3.870s
+sys	0m0.372s
+AuditRKNoUnitCubicMomentTapeSemantics1
+RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.moment_tape_value_3.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] {x y u : K}
+  (fit :
+    RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedBackSlope x y * u =
+      RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedBackNumerator x y) :
+  RKResearch.Certified.Arithmetic.Quartic.value (5 * y)
+      (RKResearch.Certified.Arithmetic.IntegerTape.evaluate x ∘
+        RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.momentTape3) =
+    4950000 * RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedBackSlope x y *
+      RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedHankelMoment
+        (RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedForwardCubic x u) x y 3
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.moment_tape_value_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.moment_tape_value_4.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] {x y u : K}
+  (fit :
+    RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedBackSlope x y * u =
+      RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedBackNumerator x y) :
+  RKResearch.Certified.Arithmetic.Quartic.value (5 * y)
+      (RKResearch.Certified.Arithmetic.IntegerTape.evaluate x ∘
+        RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.momentTape4) =
+    4950000 * RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedBackSlope x y *
+      RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedHankelMoment
+        (RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedForwardCubic x u) x y 4
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.moment_tape_value_4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.moment_tape_value_5.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] {x y u : K}
+  (fit :
+    RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedBackSlope x y * u =
+      RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedBackNumerator x y) :
+  RKResearch.Certified.Arithmetic.Quartic.value (5 * y)
+      (RKResearch.Certified.Arithmetic.IntegerTape.evaluate x ∘
+        RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.momentTape5) =
+    4950000 * RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedBackSlope x y *
+      RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedHankelMoment
+        (RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedForwardCubic x u) x y 5
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.moment_tape_value_5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.456s
+user	0m1.071s
+sys	0m0.377s

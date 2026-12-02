@@ -1,0 +1,4 @@
+Opposite actual two-root old bank: both embeddings satisfy all 200 exact rooted reads and identical required ranks.
+Six simple physical positive scales, exhausting the original Jacobi equation: (('.0289', '.0291'), ('.1558', '.1562'), ('.3592', '.3595'), ('.5985', '.5989'), ('.8150', '.8154'), ('.9392', '.9395'))
+Live signed quartic Gram and amplitude pivots for all six scales: [(1, 1), (1, 1), (1, 1), (1, 1), (-1, 1), (-1, 1)]
+All six scales use the actual opposite double-null clock, not a dirty-site or scalar-only reparameterization.

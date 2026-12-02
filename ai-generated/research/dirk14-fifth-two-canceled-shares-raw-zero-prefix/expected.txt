@@ -1,0 +1,2 @@
+Exact regular raw-helper cubic compatibility and its unsquared quadratic shape.
+Actual five-row reverse prefix: zero physical weight, nonzero raw H, nonzero tap, exact scalar and marked reads.

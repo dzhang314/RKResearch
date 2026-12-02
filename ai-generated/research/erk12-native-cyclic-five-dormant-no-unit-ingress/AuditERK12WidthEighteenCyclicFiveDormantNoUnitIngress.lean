@@ -1,0 +1,4 @@
+module
+import ERK12WidthEighteenCyclicFiveDormantNoUnitIngress
+#check RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.five_dormant_no_unit_cubic_ingress
+#print axioms RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.five_dormant_no_unit_cubic_ingress

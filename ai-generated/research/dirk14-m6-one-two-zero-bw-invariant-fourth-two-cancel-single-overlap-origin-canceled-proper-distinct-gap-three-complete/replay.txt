@@ -1,0 +1,7 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-single-overlap-origin-canceled-proper-distinct-gap-three-next-clean-distinct 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-single-overlap-origin-canceled-proper-distinct-gap-three-next-clean-same 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-single-overlap-origin-canceled-proper-distinct-gap-three-next-fitted 6
+Verified 3 direct mathematical endpoint manifests and all entries.
+three-next-clean-distinct exact replay byte-matched
+three-next-clean-same exact replay byte-matched
+three-next-fitted exact replay byte-matched

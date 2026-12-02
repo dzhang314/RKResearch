@@ -1,0 +1,8 @@
+dirk14-width-nineteen-full-eleven-dispatch 8
+dirk14-m6-original-zero-numerical-pools-complete 5
+dirk14-m6-one-two-zero-bw-local-d-exclusion 6
+dirk14-m6-one-two-zero-bw-saturated-complete 6
+dirk14-m6-one-two-zero-bw-unsaturated-escaping-shared-high-core-complete 7
+dirk14-m6-one-two-zero-bw-unsaturated-escaping-distinct-high-core-shadow-exclusion 8
+Verified 6 direct mathematical endpoint manifests and all entries.
+direct shadow endpoint, including equal-clock arithmetic: exact replay byte-matched

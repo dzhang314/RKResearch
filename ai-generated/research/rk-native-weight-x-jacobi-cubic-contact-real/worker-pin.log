@@ -1,0 +1,30 @@
+RKWeightXJacobiCubicContactReal
+RKWeightXJacobiCubicContactReal.lean:66:69: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+RKWeightXJacobiCubicContactReal.lean:66:69: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.real_weight_x_jacobi_cubic_first_primitive_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.975s
+user	0m1.676s
+sys	0m0.770s
+AuditRKWeightXJacobiCubicContactReal
+RKResearch.Certified.Graded.ERK12.WidthEighteen.real_weight_x_jacobi_cubic_first_primitive_ne_zero {a b c x : ℝ}
+  (ha : Polynomial.eval a (weightXJacobiFive ℝ) = 0) (hb : Polynomial.eval b (weightXJacobiFive ℝ) = 0)
+  (hc : Polynomial.eval c (weightXJacobiFive ℝ) = 0) (hx : Polynomial.eval x (weightXJacobiFive ℝ) = 0) :
+  Polynomial.eval x
+      (RKResearch.Certified.Graded.primitive
+        (Polynomial.X *
+          ((Polynomial.X - Polynomial.C a) * (Polynomial.X - Polynomial.C b) * (Polynomial.X - Polynomial.C c)))) ≠
+    0
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.real_weight_x_jacobi_cubic_first_primitive_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.171s
+user	0m0.857s
+sys	0m0.304s

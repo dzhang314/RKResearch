@@ -1,0 +1,5 @@
+module
+import RKWeightXJacobiCubicContactReal
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+#check real_weight_x_jacobi_cubic_first_primitive_ne_zero
+#print axioms real_weight_x_jacobi_cubic_first_primitive_ne_zero

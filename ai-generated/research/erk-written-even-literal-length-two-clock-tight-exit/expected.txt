@@ -1,0 +1,5 @@
+order 12 marked root 7/12 cubic lead -1/4 free alias coefficient 175/6336
+order 14 marked root 4/7 cubic lead -1/5 free alias coefficient 72/3185
+order 16 marked root 9/16 cubic lead -1/6 free alias coefficient 49/2560
+order 18 marked root 5/9 cubic lead -1/7 free alias coefficient 160/9639
+order 20 marked root 11/20 cubic lead -1/8 free alias coefficient 891/60800

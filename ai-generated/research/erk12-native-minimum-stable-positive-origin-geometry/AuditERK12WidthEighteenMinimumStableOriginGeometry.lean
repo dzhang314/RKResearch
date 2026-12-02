@@ -1,0 +1,5 @@
+module
+import ERK12WidthEighteenMinimumStableOriginGeometry
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+#check actual_minimum_aligned_stable_positive_origin_active_distinct_retained
+#print axioms actual_minimum_aligned_stable_positive_origin_active_distinct_retained

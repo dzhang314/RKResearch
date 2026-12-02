@@ -1,0 +1,38 @@
+ERK12WidthEighteenMinimumStableOriginGeometry
+ERK12WidthEighteenMinimumStableOriginGeometry.lean:155:46: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+ERK12WidthEighteenMinimumStableOriginGeometry.lean:173:8: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [v, coordinate] at zero
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+ERK12WidthEighteenMinimumStableOriginGeometry.lean:176:25: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_aligned_stable_positive_origin_active_distinct_retained' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.180s
+user	0m1.793s
+sys	0m0.385s
+AuditERK12WidthEighteenMinimumStableOriginGeometry
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_aligned_stable_positive_origin_active_distinct_retained.{u_1}
+  {K : Type u_1} [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (k6 : WidthGhostRank A b 6 = 3) {t : Fin 18} (last : RKResearch.Certified.Graded.Reverse.LastActive b t)
+  {U : Submodule K (Fin 18 → K)} {w : Fin 18 → K} (F : MinimumStableOriginFrame A b t U w) (Q : SharpPaidRetraction A b)
+  {cut : Fin 18} (sat : SaturatedRawTail Q cut) :
+  (∀ i ∈ sharpRetainedExterior Q cut, RKResearch.Certified.Graded.Reverse.quadraticSeed A b i ≠ 0) ∧
+    Set.InjOn (RKResearch.Certified.Graded.reflectedClock A) ↑(sharpRetainedExterior Q cut)
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_aligned_stable_positive_origin_active_distinct_retained' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.442s
+user	0m1.044s
+sys	0m0.395s

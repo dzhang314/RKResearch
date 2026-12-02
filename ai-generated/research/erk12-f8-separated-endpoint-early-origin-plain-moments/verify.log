@@ -1,0 +1,7 @@
+Regular first-two minor: -2*l**2/((2*l - 1)**2*(3*l - 1))
+Regular original h-eliminant: 48*l**5*z*(2*l - 1)*(z - 1)
+Exceptional l=1/2 [0, 1, 3, 6, 10] actual h-eliminant 4*z*(z - 1)
+Exceptional l=1/3 [0, 0, 1, 4, 10] actual h-eliminant z*(z - 1)
+Exceptional l=1/4 [0, 0, 0, 1, 5] actual h-eliminant 0
+Exceptional l=1/5 makes the four independent moments on live nodes zero
+Actual degree-two scalar quadrature for a propagated equal ratio would integrate T(T-1) as 0, not -1/6

@@ -1,0 +1,11 @@
+dirk14-m6-original-low-core-exits 8
+dirk14-m6-one-reverse-two-forward-zero-pool-complete 5
+dirk14-m6-one-two-live-q-gram-single-exception 6
+dirk14-m6-one-two-zero-bw-nonlocal-saturated-head-fit 6
+dirk14-m6-one-two-zero-bw-h3-saturated-complete 7
+dirk14-m6-one-two-zero-bw-local-d-exclusion 6
+dirk14-m6-one-two-zero-bw-nonlocal-unsaturated-escaping-fit-exit 6
+Verified 7 direct mathematical endpoint manifests and all entries.
+two exact eight-site supports: three moments cut precisely to numerator degree four
+actual pooled square agrees with literal split and unheaded signed models
+all four degree ledgers force the final common divisor to degree three

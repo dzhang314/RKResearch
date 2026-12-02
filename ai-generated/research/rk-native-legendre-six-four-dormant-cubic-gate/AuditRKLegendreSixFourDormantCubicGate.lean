@@ -1,0 +1,10 @@
+module
+
+import RKLegendreSixFourDormantCubicGate
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check real_legendre_six_nodal_hull
+#print axioms real_legendre_six_nodal_hull
+#check real_four_dormant_cubic_marks_false
+#print axioms real_four_dormant_cubic_marks_false

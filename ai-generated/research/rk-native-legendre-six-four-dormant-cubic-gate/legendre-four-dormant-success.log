@@ -1,0 +1,43 @@
+RKLegendreSixFourDormantCubicGate
+RKLegendreSixFourDormantCubicGate.lean:89:51: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+RKLegendreSixFourDormantCubicGate.lean:89:51: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.real_legendre_six_nodal_hull' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.real_four_dormant_cubic_marks_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.978s
+user	0m1.444s
+sys	0m0.516s
+AuditRKLegendreSixFourDormantCubicGate
+RKResearch.Certified.Graded.ERK12.WidthEighteen.real_legendre_six_nodal_hull :
+  ∃ S,
+    S.card = 6 ∧
+      (∀ (x : ℝ), x ∈ S ↔ Polynomial.eval x (minimumLegendreSix ℝ) = 0) ∧
+        minimumLegendreSix ℝ = Polynomial.C 924 * RKCert.Endpoint.nodalHull S
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.real_legendre_six_nodal_hull' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.real_four_dormant_cubic_marks_false (T : Finset ℝ) (four : T.card = 4)
+  {P : Polynomial ℝ} (pn : P ≠ 0) (pd : P.natDegree ≤ 3)
+  (unit :
+    ∀ (k : Fin 5),
+      Polynomial.eval 1
+          (RKResearch.Certified.Graded.primitive (Polynomial.X ^ ↑k * (P * RKCert.Endpoint.nodalHull T))) =
+        0)
+  (roots : ∀ x ∈ T, Polynomial.eval x (minimumLegendreSix ℝ) = 0) {x : ℝ} (hx : x ∈ T)
+  (first : Polynomial.eval x (RKResearch.Certified.Graded.primitive (Polynomial.X * P)) = 0)
+  (second : Polynomial.eval x (RKResearch.Certified.Graded.primitive (Polynomial.X ^ 2 * P)) = 0) : False
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.real_four_dormant_cubic_marks_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m0.973s
+user	0m0.681s
+sys	0m0.290s

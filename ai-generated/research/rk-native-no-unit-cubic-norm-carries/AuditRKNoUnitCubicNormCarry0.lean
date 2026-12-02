@@ -1,0 +1,6 @@
+module
+import RKNoUnitCubicNormCarry0
+#check RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.BezoutCarries.bezout_unit_ne_zero
+#print axioms RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.BezoutCarries.bezout_unit_ne_zero
+#check RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.BezoutCarries.carry_transition_0
+#print axioms RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.BezoutCarries.carry_transition_0

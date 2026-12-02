@@ -1,0 +1,4 @@
+module
+import RKNoUnitCubicNormCarryExit
+#check RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.BezoutCarries.no_common_evaluation
+#print axioms RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.BezoutCarries.no_common_evaluation

@@ -1,0 +1,113 @@
+RKNoUnitCubicNormCarry8
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.BezoutCarries.carry_transition_8' depends on axioms: [propext]
+
+real	0m2.028s
+user	0m0.946s
+sys	0m0.521s
+AuditRKNoUnitCubicNormCarry8
+RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.BezoutCarries.carry_transition_8 :
+  RKResearch.Certified.Arithmetic.IntegerTape.trim
+      (RKResearch.Certified.Arithmetic.IntegerTape.add
+        RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.BezoutCarries.carry8
+        (RKResearch.Certified.Arithmetic.IntegerTape.add
+          (RKResearch.Certified.Arithmetic.IntegerTape.mul
+            RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.BezoutCarries.leftBlock8
+            RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.deflatedNorm2)
+          (RKResearch.Certified.Arithmetic.IntegerTape.mul
+            RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.BezoutCarries.rightBlock8
+            RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.deflatedNorm3))) =
+    RKResearch.Certified.Arithmetic.IntegerTape.trim
+      (List.replicate 8 0 ++ RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.BezoutCarries.carry9)
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.BezoutCarries.carry_transition_8' depends on axioms: [propext]
+
+real	0m0.666s
+user	0m0.415s
+sys	0m0.247s
+RKNoUnitCubicNormCarryExit
+RKNoUnitCubicNormCarryExit.lean:26:89: warning: This simp argument is unused:
+  zero_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [evaluate_trim, evaluate_add, evaluate_mul, evaluate_zero_prefix, q2, q3, mul_zero, add_zero] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+RKNoUnitCubicNormCarryExit.lean:33:89: warning: This simp argument is unused:
+  zero_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [evaluate_trim, evaluate_add, evaluate_mul, evaluate_zero_prefix, q2, q3, mul_zero, add_zero] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+RKNoUnitCubicNormCarryExit.lean:40:89: warning: This simp argument is unused:
+  zero_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [evaluate_trim, evaluate_add, evaluate_mul, evaluate_zero_prefix, q2, q3, mul_zero, add_zero] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+RKNoUnitCubicNormCarryExit.lean:47:89: warning: This simp argument is unused:
+  zero_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [evaluate_trim, evaluate_add, evaluate_mul, evaluate_zero_prefix, q2, q3, mul_zero, add_zero] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+RKNoUnitCubicNormCarryExit.lean:54:89: warning: This simp argument is unused:
+  zero_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [evaluate_trim, evaluate_add, evaluate_mul, evaluate_zero_prefix, q2, q3, mul_zero, add_zero] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+RKNoUnitCubicNormCarryExit.lean:61:89: warning: This simp argument is unused:
+  zero_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [evaluate_trim, evaluate_add, evaluate_mul, evaluate_zero_prefix, q2, q3, mul_zero, add_zero] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+RKNoUnitCubicNormCarryExit.lean:68:89: warning: This simp argument is unused:
+  zero_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [evaluate_trim, evaluate_add, evaluate_mul, evaluate_zero_prefix, q2, q3, mul_zero, add_zero] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+RKNoUnitCubicNormCarryExit.lean:75:89: warning: This simp argument is unused:
+  zero_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [evaluate_trim, evaluate_add, evaluate_mul, evaluate_zero_prefix, q2, q3, mul_zero, add_zero] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+RKNoUnitCubicNormCarryExit.lean:82:89: warning: This simp argument is unused:
+  zero_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [evaluate_trim, evaluate_add, evaluate_mul, evaluate_zero_prefix, q2, q3, mul_zero, add_zero] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.BezoutCarries.no_common_evaluation' depends on axioms: [propext,
+ Quot.sound]
+
+real	0m1.037s
+user	0m0.718s
+sys	0m0.281s
+AuditRKNoUnitCubicNormCarryExit
+RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.BezoutCarries.no_common_evaluation.{u_1} {K : Type u_1}
+  [CommRing K] [CharZero K] {x : K}
+  (q2 :
+    RKResearch.Certified.Arithmetic.IntegerTape.evaluate x
+        RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.deflatedNorm2 =
+      0)
+  (q3 :
+    RKResearch.Certified.Arithmetic.IntegerTape.evaluate x
+        RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.deflatedNorm3 =
+      0) :
+  False
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.BezoutCarries.no_common_evaluation' depends on axioms: [propext,
+ Quot.sound]
+
+real	0m0.765s
+user	0m0.563s
+sys	0m0.202s

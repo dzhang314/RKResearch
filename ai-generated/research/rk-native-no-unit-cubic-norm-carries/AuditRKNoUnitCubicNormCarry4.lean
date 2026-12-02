@@ -1,0 +1,4 @@
+module
+import RKNoUnitCubicNormCarry4
+#check RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.BezoutCarries.carry_transition_4
+#print axioms RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.BezoutCarries.carry_transition_4

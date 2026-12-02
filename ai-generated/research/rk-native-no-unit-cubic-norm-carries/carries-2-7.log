@@ -1,0 +1,150 @@
+RKNoUnitCubicNormCarry2
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.BezoutCarries.carry_transition_2' does not depend on any axioms
+
+real	0m2.230s
+user	0m1.796s
+sys	0m0.420s
+AuditRKNoUnitCubicNormCarry2
+RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.BezoutCarries.carry_transition_2 :
+  RKResearch.Certified.Arithmetic.IntegerTape.trim
+      (RKResearch.Certified.Arithmetic.IntegerTape.add
+        RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.BezoutCarries.carry2
+        (RKResearch.Certified.Arithmetic.IntegerTape.add
+          (RKResearch.Certified.Arithmetic.IntegerTape.mul
+            RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.BezoutCarries.leftBlock2
+            RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.deflatedNorm2)
+          (RKResearch.Certified.Arithmetic.IntegerTape.mul
+            RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.BezoutCarries.rightBlock2
+            RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.deflatedNorm3))) =
+    RKResearch.Certified.Arithmetic.IntegerTape.trim
+      (List.replicate 8 0 ++ RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.BezoutCarries.carry3)
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.BezoutCarries.carry_transition_2' does not depend on any axioms
+
+real	0m0.682s
+user	0m0.495s
+sys	0m0.185s
+RKNoUnitCubicNormCarry3
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.BezoutCarries.carry_transition_3' does not depend on any axioms
+
+real	0m1.928s
+user	0m1.680s
+sys	0m0.235s
+AuditRKNoUnitCubicNormCarry3
+RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.BezoutCarries.carry_transition_3 :
+  RKResearch.Certified.Arithmetic.IntegerTape.trim
+      (RKResearch.Certified.Arithmetic.IntegerTape.add
+        RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.BezoutCarries.carry3
+        (RKResearch.Certified.Arithmetic.IntegerTape.add
+          (RKResearch.Certified.Arithmetic.IntegerTape.mul
+            RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.BezoutCarries.leftBlock3
+            RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.deflatedNorm2)
+          (RKResearch.Certified.Arithmetic.IntegerTape.mul
+            RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.BezoutCarries.rightBlock3
+            RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.deflatedNorm3))) =
+    RKResearch.Certified.Arithmetic.IntegerTape.trim
+      (List.replicate 8 0 ++ RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.BezoutCarries.carry4)
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.BezoutCarries.carry_transition_3' does not depend on any axioms
+
+real	0m0.666s
+user	0m0.458s
+sys	0m0.208s
+RKNoUnitCubicNormCarry4
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.BezoutCarries.carry_transition_4' does not depend on any axioms
+
+real	0m2.139s
+user	0m1.836s
+sys	0m0.278s
+AuditRKNoUnitCubicNormCarry4
+RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.BezoutCarries.carry_transition_4 :
+  RKResearch.Certified.Arithmetic.IntegerTape.trim
+      (RKResearch.Certified.Arithmetic.IntegerTape.add
+        RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.BezoutCarries.carry4
+        (RKResearch.Certified.Arithmetic.IntegerTape.add
+          (RKResearch.Certified.Arithmetic.IntegerTape.mul
+            RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.BezoutCarries.leftBlock4
+            RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.deflatedNorm2)
+          (RKResearch.Certified.Arithmetic.IntegerTape.mul
+            RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.BezoutCarries.rightBlock4
+            RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.deflatedNorm3))) =
+    RKResearch.Certified.Arithmetic.IntegerTape.trim
+      (List.replicate 8 0 ++ RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.BezoutCarries.carry5)
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.BezoutCarries.carry_transition_4' does not depend on any axioms
+
+real	0m0.875s
+user	0m0.632s
+sys	0m0.232s
+RKNoUnitCubicNormCarry5
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.BezoutCarries.carry_transition_5' does not depend on any axioms
+
+real	0m1.736s
+user	0m1.516s
+sys	0m0.212s
+AuditRKNoUnitCubicNormCarry5
+RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.BezoutCarries.carry_transition_5 :
+  RKResearch.Certified.Arithmetic.IntegerTape.trim
+      (RKResearch.Certified.Arithmetic.IntegerTape.add
+        RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.BezoutCarries.carry5
+        (RKResearch.Certified.Arithmetic.IntegerTape.add
+          (RKResearch.Certified.Arithmetic.IntegerTape.mul
+            RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.BezoutCarries.leftBlock5
+            RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.deflatedNorm2)
+          (RKResearch.Certified.Arithmetic.IntegerTape.mul
+            RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.BezoutCarries.rightBlock5
+            RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.deflatedNorm3))) =
+    RKResearch.Certified.Arithmetic.IntegerTape.trim
+      (List.replicate 8 0 ++ RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.BezoutCarries.carry6)
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.BezoutCarries.carry_transition_5' does not depend on any axioms
+
+real	0m0.907s
+user	0m0.648s
+sys	0m0.251s
+RKNoUnitCubicNormCarry6
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.BezoutCarries.carry_transition_6' does not depend on any axioms
+
+real	0m2.125s
+user	0m1.846s
+sys	0m0.266s
+AuditRKNoUnitCubicNormCarry6
+RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.BezoutCarries.carry_transition_6 :
+  RKResearch.Certified.Arithmetic.IntegerTape.trim
+      (RKResearch.Certified.Arithmetic.IntegerTape.add
+        RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.BezoutCarries.carry6
+        (RKResearch.Certified.Arithmetic.IntegerTape.add
+          (RKResearch.Certified.Arithmetic.IntegerTape.mul
+            RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.BezoutCarries.leftBlock6
+            RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.deflatedNorm2)
+          (RKResearch.Certified.Arithmetic.IntegerTape.mul
+            RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.BezoutCarries.rightBlock6
+            RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.deflatedNorm3))) =
+    RKResearch.Certified.Arithmetic.IntegerTape.trim
+      (List.replicate 8 0 ++ RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.BezoutCarries.carry7)
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.BezoutCarries.carry_transition_6' does not depend on any axioms
+
+real	0m0.667s
+user	0m0.465s
+sys	0m0.198s
+RKNoUnitCubicNormCarry7
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.BezoutCarries.carry_transition_7' does not depend on any axioms
+
+real	0m1.854s
+user	0m1.609s
+sys	0m0.236s
+AuditRKNoUnitCubicNormCarry7
+RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.BezoutCarries.carry_transition_7 :
+  RKResearch.Certified.Arithmetic.IntegerTape.trim
+      (RKResearch.Certified.Arithmetic.IntegerTape.add
+        RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.BezoutCarries.carry7
+        (RKResearch.Certified.Arithmetic.IntegerTape.add
+          (RKResearch.Certified.Arithmetic.IntegerTape.mul
+            RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.BezoutCarries.leftBlock7
+            RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.deflatedNorm2)
+          (RKResearch.Certified.Arithmetic.IntegerTape.mul
+            RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.BezoutCarries.rightBlock7
+            RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.deflatedNorm3))) =
+    RKResearch.Certified.Arithmetic.IntegerTape.trim
+      (List.replicate 8 0 ++ RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.BezoutCarries.carry8)
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.BezoutCarries.carry_transition_7' does not depend on any axioms
+
+real	0m0.685s
+user	0m0.469s
+sys	0m0.214s

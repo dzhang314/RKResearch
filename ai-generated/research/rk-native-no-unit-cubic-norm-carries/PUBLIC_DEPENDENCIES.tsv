@@ -1,0 +1,4 @@
+main-commit	path	source-sha256
+cda4dbc7a75b5f04d15163626b7d944690fb62c8	ai-generated/research/rk-native-no-unit-cubic-norm-2/RKNoUnitCubicNorm2.lean	a7e725f7bd504b95cb14e8aab37600a4432aeb3e3e64c1194170d357e4035c1f
+4d82128f2f1a1d2806347b0d8908d1a333046602	ai-generated/research/rk-native-no-unit-cubic-norm-3/RKNoUnitCubicNorm3.lean	b46c678941ccdbff58020a41d09777e0b01608ac3f6bc7a092497d2ffb301bf4
+95b785d8954c3ede8dae4e7beacf7cae6ad9b6b5	ai-generated/research/rk-native-integer-horner-tape/RKIntegerHornerTape.lean	54a4d4a8d97da67e0eab573a08af61121d1d7b787cc4cb5f9790b714737c1c5b

@@ -1,0 +1,8 @@
+module
+
+import ERK12WidthEighteenCyclicCommonMarkExit
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check CyclicActualHeadFrame.first_dormant_mark_block_false
+#print axioms CyclicActualHeadFrame.first_dormant_mark_block_false

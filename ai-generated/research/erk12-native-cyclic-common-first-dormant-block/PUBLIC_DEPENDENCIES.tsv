@@ -1,0 +1,3 @@
+main-commit	path	source-sha256
+1380b1fb0206553439de02b6aed8bc642eee04e8	ai-generated/research/rk-native-shifted-residual-dormant-ingress/RKShiftedResidualDormantIngress.lean	1edb6f8e168e9318accab9dd89146e6b9ada0bb3405dc7ecc74539e6b4b312a4
+e8926ce42f7840036e170d76f380651cd37ad8bd	ai-generated/research/rk-native-causal-primitive-mark-block/RKCausalPrimitiveMarkBlock.lean	88eeda287a21ce72c42129ae9d695130ea99d940f2c98b45536bde5a28e6b7e1

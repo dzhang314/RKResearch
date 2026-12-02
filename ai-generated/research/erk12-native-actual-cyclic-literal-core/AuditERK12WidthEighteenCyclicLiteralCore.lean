@@ -1,0 +1,12 @@
+module
+
+import ERK12WidthEighteenCyclicLiteralCore
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check cyclic_internal_null_weights_zero
+#check actual_minimum_cyclic_internal_null_axis
+#check actual_minimum_cyclic_literal_core
+#print axioms cyclic_internal_null_weights_zero
+#print axioms actual_minimum_cyclic_internal_null_axis
+#print axioms actual_minimum_cyclic_literal_core

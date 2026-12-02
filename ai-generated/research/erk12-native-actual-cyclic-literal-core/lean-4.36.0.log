@@ -1,0 +1,63 @@
+ERK12WidthEighteenCyclicLiteralCore
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.cyclic_internal_null_weights_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_cyclic_internal_null_axis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_cyclic_literal_core' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.937s
+user	0m1.185s
+sys	0m0.575s
+AuditERK12WidthEighteenCyclicLiteralCore
+RKResearch.Certified.Graded.ERK12.WidthEighteen.cyclic_internal_null_weights_zero.{u_1} {K : Type u_1} [Field K]
+  {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} (i : Fin 18) :
+  cyclicInternalNullWeights A b i = 0 ↔ i ≠ 0 ∧ b i = 0 ∧ RKResearch.Certified.Graded.Reverse.firstSeed A b i = 0
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_cyclic_internal_null_axis.{u_1} {K : Type u_1} [Field K]
+  {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} [CharZero K] (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0)
+  (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (nonaligned : RKResearch.Certified.Graded.Reverse.firstSeed A b ≠ 0)
+  (noEigen :
+    ∀ (a : K),
+      (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.firstSeed A b) ≠
+        a • RKResearch.Certified.Graded.Reverse.firstSeed A b)
+  (escape :
+    ¬Submodule.map (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.back A b 1) ≤
+        RKResearch.Certified.Graded.Reverse.back A b 1)
+  {r : ℕ} {U : Submodule K (Fin 18 → K)} {w : Fin 18 → K} (H : MinimumLiveHead A r U w) {i : Fin 18} (origin : i ≠ 0)
+  (raw : b i = 0) (quiet : RKResearch.Certified.Graded.Reverse.firstSeed A b i = 0) :
+  RKResearch.Certified.Graded.Reverse.coordinate i ∈ U
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_cyclic_literal_core.{u_1} {K : Type u_1} [Field K]
+  {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} [CharZero K] (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0)
+  (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (nonaligned : RKResearch.Certified.Graded.Reverse.firstSeed A b ≠ 0)
+  (noEigen :
+    ∀ (a : K),
+      (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.firstSeed A b) ≠
+        a • RKResearch.Certified.Graded.Reverse.firstSeed A b)
+  (escape :
+    ¬Submodule.map (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.back A b 1) ≤
+        RKResearch.Certified.Graded.Reverse.back A b 1)
+  {r : ℕ} {U : Submodule K (Fin 18 → K)} {w : Fin 18 → K} (H : MinimumLiveHead A r U w) :
+  U = ghostSpace (cyclicInternalNullWeights A b) ∧
+    Module.finrank K ↥U = (physicalZeroSites (cyclicInternalNullWeights A b)).card
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.cyclic_internal_null_weights_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_cyclic_internal_null_axis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_cyclic_literal_core' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.044s
+user	0m0.748s
+sys	0m0.292s

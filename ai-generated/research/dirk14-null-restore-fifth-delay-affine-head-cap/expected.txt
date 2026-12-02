@@ -1,0 +1,3 @@
+Exact fourth linear polynomial, both singular-pivot resultants, and real e=0 guard.
+Exact W3 resultant: every live fourth common root is either the origin or the earlier z.
+Affine cofactor: degree-seven weight tests vanish, and the degree-eight test returns its true slope.

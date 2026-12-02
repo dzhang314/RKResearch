@@ -1,0 +1,2 @@
+Original first two hull corrections are live; the true three-clock unequal repeat would force two earlier zero heights.
+The true marked Vandermonde forces the first four distinct proper heights live, in the stated literal read frame.

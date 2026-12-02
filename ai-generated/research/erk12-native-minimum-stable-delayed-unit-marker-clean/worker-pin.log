@@ -1,0 +1,72 @@
+ERK12WidthEighteenMinimumStableDelayedUnitMarker
+ERK12WidthEighteenMinimumStableDelayedUnitMarker.lean:96:46: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+ERK12WidthEighteenMinimumStableDelayedUnitMarker.lean:117:25: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_stable_delayed_saturated_unit_marker' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_stable_delayed_has_retained_unit_marker' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_aligned_stable_six_delayed_unit_marker' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.937s
+user	0m2.204s
+sys	0m0.729s
+AuditERK12WidthEighteenMinimumStableDelayedUnitMarker
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_stable_delayed_saturated_unit_marker.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (k6 : WidthGhostRank A b 6 = 3) {t : Fin 18} (last : RKResearch.Certified.Graded.Reverse.LastActive b t)
+  (D : MinimumAlignedDelayed A b t) {U : Submodule K (Fin 18 → K)} {w : Fin 18 → K} (H : MinimumLiveHead A 2 U w)
+  (raw : U ≤ ghostSpace b) {ρ : Fin 18 → K}
+  (ρW : ρ ∈ RKResearch.Certified.Graded.Reverse.annih (RKResearch.Certified.Graded.treeSpace A 6)) (ρt : ρ t ≠ 0)
+  (split :
+    RKResearch.Certified.Graded.Reverse.annih (RKResearch.Certified.Graded.treeSpace A 6) =
+      RKResearch.Certified.Graded.Reverse.back A b 4 ⊔ K ∙ ρ)
+  (Q : SharpPaidRetraction A b) (ker : StableSevenRetractionKernel Q) {cut : Fin 18} (sat : SaturatedRawTail Q cut) :
+  ∃ T, MinimumStableRetainedUnitMarker A b Q cut T
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_stable_delayed_saturated_unit_marker' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_stable_delayed_has_retained_unit_marker.{u_1}
+  {K : Type u_1} [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (k6 : WidthGhostRank A b 6 = 3) {t : Fin 18} (last : RKResearch.Certified.Graded.Reverse.LastActive b t)
+  (D : MinimumAlignedDelayed A b t) {U : Submodule K (Fin 18 → K)} {w : Fin 18 → K} (H : MinimumLiveHead A 2 U w)
+  (raw : U ≤ ghostSpace b)
+  (same :
+    RKResearch.Certified.Graded.zeroSpace A 5 ⊓ ghostSpace b =
+      RKResearch.Certified.Graded.zeroSpace A 6 ⊓ ghostSpace b) :
+  ∃ Q,
+    StableSevenRetractionKernel Q ∧
+      ∃ cut, SharpRetainedCut Q.kept cut ∧ ∃ T, MinimumStableRetainedUnitMarker A b Q cut T
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_stable_delayed_has_retained_unit_marker' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_aligned_stable_six_delayed_unit_marker.{u_1}
+  {K : Type u_1} [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  {t : Fin 18} (last : RKResearch.Certified.Graded.Reverse.LastActive b t)
+  (first : RKResearch.Certified.Graded.Reverse.firstSeed A b = 0)
+  (absent : RKResearch.Certified.Graded.Reverse.coordinate t ∉ RKResearch.Certified.Graded.treeSpace A 6)
+  (same :
+    RKResearch.Certified.Graded.zeroSpace A 5 ⊓ ghostSpace b = RKResearch.Certified.Graded.zeroSpace A 6 ⊓ ghostSpace b)
+  (six : (physicalZeroSites b).card = 6) :
+  ∃ Q,
+    StableSevenRetractionKernel Q ∧
+      ∃ cut, SharpRetainedCut Q.kept cut ∧ ∃ T, MinimumStableRetainedUnitMarker A b Q cut T
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_aligned_stable_six_delayed_unit_marker' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.530s
+user	0m1.078s
+sys	0m0.443s

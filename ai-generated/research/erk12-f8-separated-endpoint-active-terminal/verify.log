@@ -1,0 +1,4 @@
+Exact five positive-Jacobi orthogonality moments and endpoint/reflection normalization
+exact original source terminal probe 1 r*(85536*r**5 - 214752*r**4 + 196965*r**3 - 80230*r**2 + 13815*r - 648)/24192
+exact original source terminal probe 2 r*(41248*r**5 - 102816*r**4 + 93495*r**3 - 37740*r**2 + 6480*r - 324)/48384
+gcd r; guarded r!=0 impossible. Both true terminal reads also separated at literal r=2/3

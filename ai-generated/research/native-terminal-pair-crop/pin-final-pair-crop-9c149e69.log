@@ -1,0 +1,33 @@
+ERKTerminalPairCrop
+'RKResearch.Certified.Graded.Reverse.paid_nonunit_terminal_pair_order_crop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m3.059s
+user	0m1.957s
+sys	0m0.710s
+ERK12WidthEighteenTerminalPairCrop
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_paid_terminal_pair_crops' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_paid_terminal_pair_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.512s
+user	0m1.017s
+sys	0m0.409s
+AuditERK12WidthEighteenTerminalPairCrop
+'RKResearch.Certified.Graded.Reverse.paid_nonunit_terminal_pair_order_crop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_paid_terminal_pair_crops' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_paid_terminal_pair_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.139s
+user	0m0.775s
+sys	0m0.340s

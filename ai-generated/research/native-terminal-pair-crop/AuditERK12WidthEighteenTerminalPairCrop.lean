@@ -1,0 +1,7 @@
+module
+
+import ERK12WidthEighteenTerminalPairCrop
+
+#print axioms RKResearch.Certified.Graded.Reverse.paid_nonunit_terminal_pair_order_crop
+#print axioms RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_paid_terminal_pair_crops
+#print axioms RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_paid_terminal_pair_false

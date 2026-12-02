@@ -1,0 +1,8 @@
+marked field 263 108 209 sigma5,sigma6,original slopes 134 195 13 196 seven collision residues [164, 2, 85, 115, 207, 239, 240]
+zero product clean Gram/dirty pooled mass 143 66 same exact cubic coefficients [53, 230, 239, 111] factor degrees [(3, 1)]
+marked field 457 314 102 sigma5,sigma6,original slopes 87 281 180 5 seven collision residues [453, 295, 360, 129, 199, 267, 125]
+zero product clean Gram/dirty pooled mass 87 368 same exact cubic coefficients [369, 240, 310, 317] factor degrees [(1, 1), (2, 1)]
+marked field 1663 1430 1592 sigma5,sigma6,original slopes 506 62 1436 984 seven collision residues [390, 1250, 111, 1000, 119, 1136, 983]
+zero product clean Gram/dirty pooled mass 371 1082 same exact cubic coefficients [932, 563, 12, 1639] factor degrees [(1, 1), (1, 1), (1, 1)]
+marked field 4073 1218 2995 sigma5,sigma6,original slopes 1219 758 443 3137 seven collision residues [3984, 2713, 3083, 3801, 3360, 1985, 1439]
+zero product clean Gram/dirty pooled mass 3232 3158 same exact cubic coefficients [4062, 2123, 2803, 2291] factor degrees [(1, 1), (1, 1), (1, 1)]

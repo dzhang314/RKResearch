@@ -1,0 +1,7 @@
+module
+public import ERKFoldedEigenThirdScalar
+open RKResearch.Certified.Graded.Reverse
+#check folded_eigen_third_raw_forces_repeat
+#check folded_eigen_third_live_forces_unused_unit
+#print axioms folded_eigen_third_raw_forces_repeat
+#print axioms folded_eigen_third_live_forces_unused_unit

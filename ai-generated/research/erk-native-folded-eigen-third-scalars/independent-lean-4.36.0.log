@@ -1,0 +1,18 @@
+Independent replay, pinned Lean 4.36.0, followed by fresh importer.
+'RKResearch.Certified.Graded.Reverse.folded_eigen_third_raw_forces_repeat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.folded_eigen_third_live_forces_unused_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.Reverse.folded_eigen_third_raw_forces_repeat.{u_1} {K : Type u_1} [Field K] [CharZero K]
+  {l ν k α β : K} (l0 : l ≠ 0) (l2 : l ≠ 2) (kn : k ≠ 0) (p : FoldedEigenThirdRows l ν 0 k α β) : l = 3 ∧ ν = 3
+RKResearch.Certified.Graded.Reverse.folded_eigen_third_live_forces_unused_unit.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] {l ν k α β : K} (l0 : l ≠ 0) (l1 : l ≠ 1) (l2 : l ≠ 2) (n1 : ν ≠ 1) (nl : ν ≠ l)
+  (p : FoldedEigenThirdRows l ν 1 k α β) : ν = 0 ∧ k = 0 ∧ α = 0 ∧ β = 0
+'RKResearch.Certified.Graded.Reverse.folded_eigen_third_raw_forces_repeat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.folded_eigen_third_live_forces_unused_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

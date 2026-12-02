@@ -1,0 +1,5 @@
+# Exact third-retained-slot scalar certificates for the noninvariant eigenrow fold
+
+The four exact normalized scalar equations (from the three measured reflected rows and the measured defect advance) eliminate the two physical taps by linear combinations. At a weight-zero third position with nonzero defect they force the second and third normalized reflected clocks both to be three. For a live third position whose reflected clock differs from the first two, the undivided elimination certificate forces its reflected clock, its defect, and both measured taps to be zero. There is no division by the possibly vanishing third defect in the live branch.
+
+These are only characteristic-zero field scalar lemmas, not restrictions on Runge–Kutta tableaux without the separately earned physical hypotheses. The bounded Lean 4.36.0 source and fresh import audit passed, standard axioms only. The exact polynomial certificate is also visible in the previously checked written noninvariant eigen chart, at 9bb6d2a1.

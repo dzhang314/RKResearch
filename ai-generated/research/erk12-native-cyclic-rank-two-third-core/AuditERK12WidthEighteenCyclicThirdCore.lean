@@ -1,0 +1,8 @@
+module
+
+import ERK12WidthEighteenCyclicThirdCore
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check actual_minimum_cyclic_rank_two_third_core_four_or_five
+#print axioms actual_minimum_cyclic_rank_two_third_core_four_or_five

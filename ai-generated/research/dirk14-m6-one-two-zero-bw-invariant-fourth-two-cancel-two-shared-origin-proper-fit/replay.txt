@@ -1,0 +1,10 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-single-overlap-origin-head-complete 8
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-proper-one-fit-complete 6
+dirk14-m6-one-two-zero-bw-h2-seven-head-primitive-fit 6
+Verified 3 direct mathematical endpoint manifests and all entries.
+1237 six fixed own pivots; two-literal-root determinant product 334
+1361 six fixed own pivots; two-literal-root determinant product 57
+202751 six fixed own pivots; two-literal-root determinant product 112029
+202987 six fixed own pivots; two-literal-root determinant product 17248
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-single-overlap-origin-head-complete exact replay byte-matched
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-proper-one-fit-complete exact replay byte-matched

@@ -1,0 +1,1 @@
+original cap, counted support, two proved modular leading units, full finite cubic versus simplified residual resultant: 14 portable arithmetic checks

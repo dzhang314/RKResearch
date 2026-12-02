@@ -1,0 +1,2 @@
+literal strict prefix/F4, all seven quartic rows, both fourth assignments, six complete Poisson products on all 60 tau degrees 65537
+literal strict prefix/F4, all seven quartic rows, both fourth assignments, six complete Poisson products on all 60 tau degrees 786433

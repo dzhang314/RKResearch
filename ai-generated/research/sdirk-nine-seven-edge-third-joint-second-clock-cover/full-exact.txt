@@ -1,0 +1,6 @@
+four original paid clock-gap null supports [(1, 0, 0, 1, 0, 0), (1, 1, 0, 1, 0, 0), (1, 1, 1, 1, 0, 0), (1, 1, 1, 1, 1, 0)] unimodular-infinity cancellation 3,5; final six degrees and six quartic-row degrees [2, 2, 2, 2, 2, 2] [2, 2, 2, 8, 1, 2]
+all original coefficient tokens and both split field maps 77ed6c27bab50ce2149376741dad4347c2fd0d57c36fc3c86d0b8c217901cc12 ((65537, 3669, 4081), (786433, 744278, 156437))
+complete raw Poisson sections 65537 4096 erasures []
+original degree caps, certified residue degrees and full common support 65537 [2640, 2700, 2280, 2640, 2640, 2640] [2640, 2640, 2280, 2580, 2580, 2580] [(1, 1), (1, 24), (2, 24), (3, 1), (4, 1), (11, 1), (16, 1), (18, 1), (20, 1), (21, 1), (21, 1), (349, 1)]
+complete raw Poisson sections 786433 4096 erasures []
+original degree caps, certified residue degrees and full common support 786433 [2640, 2700, 2280, 2640, 2640, 2640] [2640, 2640, 2280, 2580, 2580, 2580] [(1, 1), (1, 1), (2, 1), (3, 24), (8, 1), (15, 1), (24, 1), (42, 1), (56, 1), (57, 1), (258, 1)]

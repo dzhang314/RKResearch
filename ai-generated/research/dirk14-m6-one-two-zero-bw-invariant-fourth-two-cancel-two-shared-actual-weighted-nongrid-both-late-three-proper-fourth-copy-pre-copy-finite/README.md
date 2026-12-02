@@ -1,3 +1,5 @@
+> **Exclusion withdrawn.** The second equation in §3 drops a surviving local term. The initial finite reduction and the first signed equation remain valid. See the [correction](../dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-fourth-copy-complete/CORRECTION.md). The historical argument below is preserved for audit.
+
 # Real DIRK14 M6 (1,2): the sole exterior cannot precede the fourth signed copy
 
 **Scope.** Original real ordinary order-14 DIRK on 19 physical

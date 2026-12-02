@@ -1,0 +1,14 @@
+module
+
+import RKPaidBackwardModelPairing
+
+open RKResearch.Certified.Graded
+
+#check formal_unit_moment_by_parts
+#print axioms formal_unit_moment_by_parts
+#check paid_model_unit_moment
+#print axioms paid_model_unit_moment
+#check paid_backward_model_pairing
+#print axioms paid_backward_model_pairing
+#check paid_backward_coordinate_pairing
+#print axioms paid_backward_coordinate_pairing

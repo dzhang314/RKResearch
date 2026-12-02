@@ -1,0 +1,38 @@
+RKPaidBackwardModelPairing
+'RKResearch.Certified.Graded.formal_unit_moment_by_parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.paid_model_unit_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.paid_backward_model_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.paid_backward_coordinate_pairing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m6.385s
+user	0m2.297s
+sys	0m1.565s
+AuditRKPaidBackwardModelPairing
+RKResearch.Certified.Graded.formal_unit_moment_by_parts.{u_1} {K : Type u_1} [Field K] [CharZero K]
+  (P Q : Polynomial K) : formalUnitMoment (P * primitive Q) = formalUnitMoment (paidBackwardPolynomial P * Q)
+'RKResearch.Certified.Graded.formal_unit_moment_by_parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+RKResearch.Certified.Graded.paid_model_unit_moment.{u_1, u_2} {K : Type u_1} [Field K] {ι : Type u_2} [Fintype ι]
+  {A : Matrix ι ι K} {b : ι → K} {p : ℕ} (ho : RKResearch.HasOrder p A b) {n : ℕ} (pay : n + 1 ≤ p) {v : ι → K}
+  {P : Polynomial K} (d : P.natDegree ≤ n) (shape : v - (evalNodes A) P ∈ zeroSpace A n) :
+  (row b) v = formalUnitMoment P
+'RKResearch.Certified.Graded.paid_model_unit_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+RKResearch.Certified.Graded.paid_backward_model_pairing.{u_1, u_2} {K : Type u_1} [Field K] [CharZero K] {ι : Type u_2}
+  [Fintype ι] {A : Matrix ι ι K} {b : ι → K} {p : ℕ} (ho : RKResearch.HasOrder p A b) {m n : ℕ} (pay : m + n + 2 ≤ p)
+  {u v : ι → K} {P Q : Polynomial K} (pd : P.natDegree ≤ m) (qd : Q.natDegree ≤ n)
+  (hU : u - (evalNodes A) P ∈ zeroSpace A m) (hV : v - (evalNodes A) Q ∈ zeroSpace A n) :
+  (row b) (u * (mat A) v) = (row b) ((evalNodes A) (paidBackwardPolynomial P) * v)
+'RKResearch.Certified.Graded.paid_backward_model_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+RKResearch.Certified.Graded.paid_backward_coordinate_pairing.{u_1} {K : Type u_1} [Field K] [CharZero K] {p s : ℕ}
+  {T : Matrix (Fin (s + 1)) (Fin (s + 1)) K} {b : Fin (s + 1) → K} (ho : RKResearch.HasOrder p T b) {m n : ℕ}
+  (pay : m + n + 2 ≤ p) {u : Fin (s + 1) → K} {P : Polynomial K} (pd : P.natDegree ≤ m)
+  (hU : u - (evalNodes T) P ∈ zeroSpace T m) {i : Fin (s + 1)} (hI : Reverse.coordinate i ∈ treeSpace T n) :
+  (row b) (u * (mat T) (Reverse.coordinate i)) = b i * Polynomial.eval (nodes T i) (paidBackwardPolynomial P)
+'RKResearch.Certified.Graded.paid_backward_coordinate_pairing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m3.464s
+user	0m1.316s
+sys	0m0.756s

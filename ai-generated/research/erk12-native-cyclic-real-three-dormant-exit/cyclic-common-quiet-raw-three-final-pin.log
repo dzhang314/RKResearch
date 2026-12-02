@@ -1,0 +1,128 @@
+ERK12WidthEighteenCyclicDormantCubicHull
+ERK12WidthEighteenCyclicDormantCubicHull.lean:20:8: warning: automatically included section variable(s) unused in theorem `RKResearch.Certified.Graded.ERK12.WidthEighteen.mem_originalCyclicDormantSites`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicPaidCubicProfile.dormant_hull_moments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.dormant_clocks_card_eq_sites' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.dormant_cubic_site_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.058s
+user	0m1.558s
+sys	0m0.507s
+AuditERK12WidthEighteenCyclicDormantCubicHull
+RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicPaidCubicProfile.dormant_hull_moments.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} (ho : RKResearch.HasOrder 12 A b) {r : ℕ}
+  {U : Submodule K (Fin 18 → K)} {w v : Fin 18 → K} {P H : Polynomial K} (T : CyclicPaidCubicProfile A b r U w v P H)
+  (k : ℕ) (pay : k + (originalCyclicDormantClocks A b).card ≤ 8) :
+  Polynomial.eval 1
+      (RKResearch.Certified.Graded.primitive
+        (Polynomial.X ^ k * (P * RKCert.Endpoint.nodalHull (originalCyclicDormantClocks A b)))) =
+    0
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicPaidCubicProfile.dormant_hull_moments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.dormant_clocks_card_eq_sites.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (nonaligned : RKResearch.Certified.Graded.Reverse.firstSeed A b ≠ 0)
+  (noEigen :
+    ∀ (a : K),
+      (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.firstSeed A b) ≠
+        a • RKResearch.Certified.Graded.Reverse.firstSeed A b)
+  (escape :
+    ¬Submodule.map (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.back A b 1) ≤
+        RKResearch.Certified.Graded.Reverse.back A b 1)
+  {r : ℕ} {U : Submodule K (Fin 18 → K)} {w : Fin 18 → K} (M : CyclicActualHeadFrame A b r U w) :
+  (originalCyclicDormantClocks A b).card = (originalCyclicDormantSites A b).card
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.dormant_clocks_card_eq_sites' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.dormant_cubic_site_bounds.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (nonaligned : RKResearch.Certified.Graded.Reverse.firstSeed A b ≠ 0)
+  (noEigen :
+    ∀ (a : K),
+      (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.firstSeed A b) ≠
+        a • RKResearch.Certified.Graded.Reverse.firstSeed A b)
+  (escape :
+    ¬Submodule.map (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.back A b 1) ≤
+        RKResearch.Certified.Graded.Reverse.back A b 1)
+  {r : ℕ} (r4 : r ≤ 4) {U : Submodule K (Fin 18 → K)} {w : Fin 18 → K} (M : CyclicActualHeadFrame A b r U w)
+  {v : Fin 18 → K} {P H : Polynomial K} (T : CyclicPaidCubicProfile A b r U w v P H) :
+  3 ≤ (originalCyclicDormantClocks A b).card ∧
+    (originalCyclicDormantClocks A b).card ≤ r + 1 ∧
+      (b 0 = 0 → RKResearch.Certified.Graded.Reverse.firstSeed A b 0 = 0 → (originalCyclicDormantClocks A b).card ≤ r)
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.dormant_cubic_site_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.005s
+user	0m0.691s
+sys	0m0.309s
+ERK12WidthEighteenCyclicQuietRawThreeDormant
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.real_three_dormant_cubic_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.real_length_three_quiet_raw_origin_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.301s
+user	0m0.895s
+sys	0m0.401s
+AuditERK12WidthEighteenCyclicQuietRawThreeDormant
+RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.real_three_dormant_cubic_false
+  {A : Matrix (Fin 18) (Fin 18) ℝ} {b : Fin 18 → ℝ} (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0)
+  (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (nonaligned : RKResearch.Certified.Graded.Reverse.firstSeed A b ≠ 0)
+  (noEigen :
+    ∀ (a : ℝ),
+      (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.firstSeed A b) ≠
+        a • RKResearch.Certified.Graded.Reverse.firstSeed A b)
+  (escape :
+    ¬Submodule.map (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.back A b 1) ≤
+        RKResearch.Certified.Graded.Reverse.back A b 1)
+  {r : ℕ} {U : Submodule ℝ (Fin 18 → ℝ)} {w : Fin 18 → ℝ} (M : CyclicActualHeadFrame A b r U w) {v : Fin 18 → ℝ}
+  {P H : Polynomial ℝ} (T : CyclicPaidCubicProfile A b r U w v P H)
+  (three : (originalCyclicDormantClocks A b).card = 3) : False
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.real_three_dormant_cubic_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.real_length_three_quiet_raw_origin_false
+  {A : Matrix (Fin 18) (Fin 18) ℝ} {b : Fin 18 → ℝ} (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0)
+  (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (nonaligned : RKResearch.Certified.Graded.Reverse.firstSeed A b ≠ 0)
+  (noEigen :
+    ∀ (a : ℝ),
+      (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.firstSeed A b) ≠
+        a • RKResearch.Certified.Graded.Reverse.firstSeed A b)
+  (escape :
+    ¬Submodule.map (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.back A b 1) ≤
+        RKResearch.Certified.Graded.Reverse.back A b 1)
+  {U : Submodule ℝ (Fin 18 → ℝ)} {w : Fin 18 → ℝ} (M : CyclicActualHeadFrame A b 3 U w) (raw : b 0 = 0)
+  (quiet : RKResearch.Certified.Graded.Reverse.firstSeed A b 0 = 0) : False
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.real_length_three_quiet_raw_origin_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.010s
+user	0m0.688s
+sys	0m0.316s

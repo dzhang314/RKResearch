@@ -1,0 +1,10 @@
+module
+
+import ERK12WidthEighteenCyclicQuietRawThreeDormant
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check CyclicActualHeadFrame.real_three_dormant_cubic_false
+#print axioms CyclicActualHeadFrame.real_three_dormant_cubic_false
+#check CyclicActualHeadFrame.real_length_three_quiet_raw_origin_false
+#print axioms CyclicActualHeadFrame.real_length_three_quiet_raw_origin_false

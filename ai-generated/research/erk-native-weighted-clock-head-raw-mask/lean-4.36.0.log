@@ -1,0 +1,36 @@
+RKWeightedClockHeadRawMask
+'RKResearch.Certified.Graded.HeadFiber.weighted_clock_head_profile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.HeadFiber.weighted_clock_head_raw_dichotomy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.921s
+user	0m1.458s
+sys	0m0.464s
+AuditRKWeightedClockHeadRawMask
+RKResearch.Certified.Graded.HeadFiber.weighted_clock_head_profile.{u_1} {K : Type u_1} [Field K] {s m r : ℕ}
+  {c b w ell : Fin s → K} (rp : 0 < r) (many : m < (RKCert.Endpoint.WeightedClock.weightedSites c ell).card)
+  (paid :
+    ∀ a < r, b * (RKResearch.Certified.Graded.diag c ^ a) w ∈ RKCert.Endpoint.WeightedClock.weightedBand c ell m) :
+  ∃ P, (RKCert.Endpoint.weightedEval c ell) P = b * w ∧ (P = 0 ∨ P.natDegree + r ≤ m)
+RKResearch.Certified.Graded.HeadFiber.weighted_clock_head_raw_dichotomy.{u_1} {K : Type u_1} [Field K] {s m r : ℕ}
+  {c b w ell : Fin s → K} {U : Submodule K (Fin s → K)} (rp : 0 < r)
+  (many : m < (RKCert.Endpoint.WeightedClock.weightedSites c ell).card)
+  (core : U ≤ (RKResearch.Certified.Graded.diag b).ker)
+  (paid :
+    ∀ a < r, b * (RKResearch.Certified.Graded.diag c ^ a) w ∈ RKCert.Endpoint.WeightedClock.weightedBand c ell m) :
+  RKCert.OneEscape.chain (RKResearch.Certified.Graded.diag c) U w (r + 1) ≤ (RKResearch.Certified.Graded.diag b).ker ∨
+    RKCert.OneEscape.chain (RKResearch.Certified.Graded.diag c) U w (r + 1) ⊓ (RKResearch.Certified.Graded.diag b).ker =
+      U
+'RKResearch.Certified.Graded.HeadFiber.weighted_clock_head_profile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.HeadFiber.weighted_clock_head_raw_dichotomy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.019s
+user	0m0.712s
+sys	0m0.306s

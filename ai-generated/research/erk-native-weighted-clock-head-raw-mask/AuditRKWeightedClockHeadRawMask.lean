@@ -1,0 +1,10 @@
+module
+
+import RKWeightedClockHeadRawMask
+
+open RKResearch.Certified.Graded.HeadFiber
+
+#check weighted_clock_head_profile
+#check weighted_clock_head_raw_dichotomy
+#print axioms weighted_clock_head_profile
+#print axioms weighted_clock_head_raw_dichotomy

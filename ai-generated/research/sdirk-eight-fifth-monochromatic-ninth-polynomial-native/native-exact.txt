@@ -1,0 +1,12 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'RKResearch.Certified.Graded.ShiftedWords.five_rows_at_marked' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.PackedCuts.incompatible_groups' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.PackedCuts.all_tickets' depends on axioms: [propext]
+'RKResearch.Certified.Graded.IntegralWord.PackedCuts.true_ticket' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.PackedCuts.marked_forces_ninth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

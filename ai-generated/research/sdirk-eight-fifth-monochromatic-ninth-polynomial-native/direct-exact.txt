@@ -1,0 +1,8 @@
+AB complete ordinary Z[X] Bezout identity, multiplier degrees 80 80 nonzero constant bits 2280
+AC complete ordinary Z[X] Bezout identity, multiplier degrees 56 80 nonzero constant bits 1587
+AD complete ordinary Z[X] Bezout identity, multiplier degrees 56 80 nonzero constant bits 1571
+BC complete ordinary Z[X] Bezout identity, multiplier degrees 56 80 nonzero constant bits 1672
+BD complete ordinary Z[X] Bezout identity, multiplier degrees 56 80 nonzero constant bits 1625
+CD complete ordinary Z[X] Bezout identity, multiplier degrees 56 56 nonzero constant bits 1325
+30 ordered missing / extra positions, 60 explicit legal quartets, no extra mark used as a rank cut
+every eligible-quartet common intersection is exactly {g,L,d9}, and both removed roots have independent physical guards

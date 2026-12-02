@@ -1,0 +1,5 @@
+module
+import RKQuietLivingQuarticArithmeticExit
+open RKResearch.Certified.Graded.ERK12.WidthEighteen.QuietLivingQuartic
+#check nonunit_clock_common_evaluation_false
+#print axioms nonunit_clock_common_evaluation_false

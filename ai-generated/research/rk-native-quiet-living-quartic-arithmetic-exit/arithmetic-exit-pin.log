@@ -1,0 +1,19 @@
+RKQuietLivingQuarticArithmeticExit
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.QuietLivingQuartic.nonunit_clock_common_evaluation_false' depends on axioms: [propext,
+ Quot.sound]
+
+real	0m0.699s
+user	0m0.485s
+sys	0m0.208s
+AuditRKQuietLivingQuarticArithmeticExit
+RKResearch.Certified.Graded.ERK12.WidthEighteen.QuietLivingQuartic.nonunit_clock_common_evaluation_false.{u_1}
+  {R : Type u_1} [CommRing R] [CharZero R] {x y : R}
+  (f : RKResearch.Certified.Arithmetic.IntegerBivariateTape.evaluate x y gateF = 0)
+  (p : RKResearch.Certified.Arithmetic.IntegerBivariateTape.evaluate x y gateP = 0)
+  (q : RKResearch.Certified.Arithmetic.IntegerBivariateTape.evaluate x y gateQ = 0) : False
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.QuietLivingQuartic.nonunit_clock_common_evaluation_false' depends on axioms: [propext,
+ Quot.sound]
+
+real	0m0.642s
+user	0m0.428s
+sys	0m0.209s

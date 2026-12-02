@@ -13,7 +13,7 @@
 | 9 | 13 | 10 | [**13**](../research/sdirk-nine-thirteen-real-upper/README.md) |
 | 10 | 15 | 12 | 17 |
 | 11 | **17** | 14 | 20 |
-| 12 | [21](../research/erk12-twenty-one-real/README.md) | **15** | 23 |
+| 12 | [20](../research/erk12-f9-offmesh-interleaved-repeat-twelve/README.md) | **15** | 23 |
 | 13 | 23 | **18** | 26 |
 | 14 | 26 | 21 | 30 |
 | 15 | 31 | 24 | 34 |

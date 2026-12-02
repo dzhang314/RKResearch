@@ -1,0 +1,3 @@
+Two independent outward literal rooted recursions each checked: 7813 orders 1 through 12; every error bound < 1e-27
+Explicit size-13 chaining tree: [[[[[[[[[[[[[]]]]]]]]]]]]]
+True real order-13 chain defect: 6.077089478649372151072e-9

@@ -1,0 +1,5 @@
+Exact rational preconditioner, all six original root equations: contraction in radius 1e-66
+Centre correction < 1e-72, derivative infinity norm < 1e-34
+Actual physical clock gap > .0069, off-mesh a clearance > .07, all eleven masses > .0028 in magnitude
+Original seventh-input minor > 2.8e-6 in magnitude, last-column guard > .93, ratio gap > .015
+Signed scalar rule: 3 negative and 8 positive weights

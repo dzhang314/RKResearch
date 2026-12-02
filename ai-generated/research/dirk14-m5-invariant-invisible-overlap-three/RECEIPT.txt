@@ -1,0 +1,35 @@
+202751: six single and thirty ordered double contacts; products [155223, 181144, 126892, 189941, 96638]
+202987: six single and thirty ordered double contacts; products [56164, 147641, 119667, 165471, 76246]
+README.md: OK
+replay.py: OK
+replay.log: OK
+FirstFiveScalar.lean: OK
+lean.log: OK
+quintic:
+determinant valuation lower bounds (p-independent): [(8, 6, 4, 3), (10, 6, 3, 3)]
+split 1237 omitted root 184 residual degrees 15 20 resultant 947
+split 1237 omitted root 435 residual degrees 15 20 resultant 652
+split 1237 omitted root 507 residual degrees 15 20 resultant 538
+split 1237 omitted root 731 residual degrees 15 20 resultant 383
+split 1237 omitted root 803 residual degrees 15 20 resultant 833
+split 1237 omitted root 1054 residual degrees 15 20 resultant 355
+products [two residual leading coefficients, coprimality resultant] 1237 [583, 1098, 47]
+split 1361 omitted root 228 residual degrees 15 20 resultant 1098
+split 1361 omitted root 425 residual degrees 15 20 resultant 633
+split 1361 omitted root 610 residual degrees 15 20 resultant 495
+split 1361 omitted root 752 residual degrees 15 20 resultant 590
+split 1361 omitted root 937 residual degrees 15 20 resultant 331
+split 1361 omitted root 1134 residual degrees 15 20 resultant 858
+products [two residual leading coefficients, coprimality resultant] 1361 [1159, 852, 143]
+quartic:
+determinant valuation lower bounds (p-independent): [(6, 2, 0, 1), (8, 2, 0, 1)]
+quartic products [two residual leading coefficients, coprimality resultant] 1237 [359, 277, 622]
+quartic products [two residual leading coefficients, coprimality resultant] 1361 [597, 183, 726]
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+'RKResearch.DIRK14.M5.ThreeOverlap.liftFit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+'RKResearch.DIRK14.M5.ThreeOverlap.liftFit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'RKResearch.DIRK14.M5.ThreeOverlap.liftFit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+'RKResearch.DIRK14.M5.ThreeOverlap.liftFit' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,309 @@
+dirk14-width-nineteen-full-eleven-dispatch 8
+dirk14-width-nineteen-nonfull-closure 8
+dirk14-m5-reverse-core-zero-pools 1
+dirk14-m5-invariant-zero-pool-exclusion 5
+dirk14-m4-chronological-class-fold-two-paid-reads 1
+dirk14-m5-zero-forward-nine-head-residual 1
+dirk14-m5-saturated-fifth-head-gates 1
+dirk14-m5-one-reverse-two-forward-visible-escaping 1
+dirk14-m5-one-reverse-two-forward-invisible-pole 1
+dirk14-m5-one-reverse-invariant-visible-exclusion 6
+dirk14-local-reverse-cubic-second-debut 1
+dirk14-m5-invisible-class-reflected-contacts 5
+dirk14-m5-invisible-early-pole-exclusion 5
+dirk14-m5-invisible-middle-pole-cubic-list 5
+dirk14-m5-invisible-middle-pole-exclusion 5
+dirk14-m5-invisible-later-pole-first-diagonal 5
+dirk14-m5-invisible-later-pole-exclusion 5
+dirk14-m5-invisible-very-late-first-five 5
+dirk14-m5-invisible-between-four-diagonal 4
+dirk14-m5-escaping-zero-pool-class-bridge 3
+dirk14-m5-invisible-between-two-three 4
+dirk14-m5-invisible-between-one-exclusion 4
+dirk14-m5-invisible-through-sixth-no-head 4
+dirk14-m5-escaping-zero-pool-exclusion 4
+dirk14-m5-two-reverse-zero-forward-exclusion 5
+dirk14-m5-two-reverse-one-forward-zero-pool-exclusion 4
+dirk14-m5-invariant-invisible-class-geometry 4
+dirk14-m5-invariant-invisible-disjoint-exclusion 4
+dirk14-m5-invariant-invisible-common-root-cost 3
+dirk14-m5-invariant-invisible-overlap-fourth 4
+dirk14-m5-invariant-invisible-overlap-common-origin 4
+dirk14-m5-invariant-invisible-overlap-outside-two 5
+dirk14-m5-invariant-invisible-overlap-inside-two 4
+dirk14-m5-invariant-invisible-overlap-three 5
+dirk14-m5-invariant-invisible-overlap-two-head-exclusion 8
+dirk14-m5-unsaturated-zero-pool-exclusion 4
+dirk14-m5-invariant-invisible-zero-B-overlap-exclusion 5
+dirk14-m5-unsaturated-nonzero-pool-eight-heads 4
+dirk14-m5-unsaturated-invisible-grade-eight 5
+dirk14-m5-four-head-fixed-slope-repair 5
+dirk14-m5-four-head-generic-matched-repair 5
+dirk14-m5-unsaturated-invisible-five-clean-exclusion 5
+dirk14-m5-four-head-origin-collision 4
+dirk14-m5-four-head-chronological-hull 4
+dirk14-m5-unsaturated-four-label-exclusion 10
+dirk14-m5-unsaturated-no-head-through-sixth-exclusion 7
+Verified 46 direct mathematical endpoint manifests and all entries.
+
+== dirk14-m5-invariant-zero-pool-exclusion / replay.py (standard) ==
+202751: 20 collinearity and 60+60+60 primitive contacts, products (151411, 166167, 73438, 186293)
+202987: 20 collinearity and 60+60+60 primitive contacts, products (15831, 167497, 78163, 70379)
+
+== dirk14-m5-one-reverse-invariant-visible-exclusion / replay.py (standard) ==
+Exact rational Jacobi shifts and both signed physical pole contacts passed.
+
+== dirk14-m5-invisible-class-reflected-contacts / replay.py (standard) ==
+202751 42 no-doubling; 2520 leading; 17640 fixed evaluations: 95333 194410 19999
+202987 42 no-doubling; 2520 leading; 17640 fixed evaluations: 166088 66834 149393
+
+== dirk14-m5-invisible-early-pole-exclusion / replay.py (standard) ==
+202751 720 real chronology tuples; six exact products: 134949 78753 70437 5415 173286 151528
+202987 720 real chronology tuples; six exact products: 40831 42437 126591 103200 79522 10900
+
+== dirk14-m5-invisible-middle-pole-cubic-list / replay.py (standard) ==
+202751 720 no-head degree-drop and leading products: 25265 13603 181813 90333 95026 64027 38199
+202751 720 early-head infinity / saturated cubic / squarefree products: 84869 32204 94512
+202987 720 no-head degree-drop and leading products: 115799 91447 149391 29367 28481 102051 105992
+202987 720 early-head infinity / saturated cubic / squarefree products: 5214 73444 165667
+
+== dirk14-m5-invisible-middle-pole-exclusion / replay.py (standard) ==
+202751 720 linear lead, quadratic resultant, cubic resultant, evaluation: 54321 199594 120483 101653
+202987 720 linear lead, quadratic resultant, cubic resultant, evaluation: 14759 21550 56030 125090
+
+== dirk14-m5-invisible-later-pole-first-diagonal / replay.py (standard) ==
+202751 720 pencil rank and three cubic minors: 58225 70296 8629 167977
+202987 720 pencil rank and three cubic minors: 106155 28795 139231 182267
+
+== dirk14-m5-invisible-later-pole-exclusion / replay.py (standard) ==
+202751 720 zero-head products [8481, 152097, 48349, 26934, 169466, 44512, 129832]
+202751 720 one-head products [182716, 175841, 101577, 120986, 120986]
+202751 720 two/three-head products [867, 176006, 27536, 99169]
+202987 720 zero-head products [63714, 107775, 148691, 119723, 147135, 1225, 60235]
+202987 720 one-head products [202054, 42317, 39616, 140293, 140293]
+202987 720 two/three-head products [65024, 166900, 168514, 119540]
+
+== dirk14-m5-invisible-very-late-first-five / replay.py (standard) ==
+202751 720 ordered two/three-head products: 43423 867 94146 94146 175632
+202751 30 single-head reciprocal lines, extra point, rank pivots: 38209 196467 186541
+202987 720 ordered two/three-head products: 156085 65024 150549 150549 133420
+202987 30 single-head reciprocal lines, extra point, rank pivots: 140121 87483 149838
+
+== dirk14-m5-invisible-between-four-diagonal / replay.py (standard) ==
+202751: six five-node sets and Jacobi guards; rank-minor product 84629
+202987: six five-node sets and Jacobi guards; rank-minor product 42738
+
+== dirk14-m5-invisible-between-two-three / replay.py (standard) ==
+202751: 6 clean sets; two-head rank 26; three-head binary resultant; products = [153973, 136784, 195848, 168363, 197796]
+202987: 6 clean sets; two-head rank 26; three-head binary resultant; products = [198795, 2897, 126927, 8024, 134992]
+
+== dirk14-m5-invisible-between-one-exclusion / replay.py (standard) ==
+202751: 6 five-node sets; four monomial guards, collision guards = [200005, 162380, 11545, 57840, 143458, 17327, 102287]
+202987: 6 five-node sets; four monomial guards, collision guards = [138122, 54497, 45045, 156840, 136186, 29844, 14679]
+
+== dirk14-m5-invisible-through-sixth-no-head / replay.py (standard) ==
+202751: 90 monomial and 180 spectral guards; products [192571, 32358, 83481, 170185, 101027, 84751]
+202987: 90 monomial and 180 spectral guards; products [97451, 14003, 167988, 125980, 1400, 74415]
+
+== dirk14-m5-escaping-zero-pool-exclusion / replay.py (standard) ==
+202751: 720 orders; middle matrices at z and 1 [148621, 150068]; later rank/residue/Hankel [81182, 149353, 93025]
+202987: 720 orders; middle matrices at z and 1 [147173, 165612]; later rank/residue/Hankel [18404, 80744, 93160]
+
+== dirk14-m5-invariant-invisible-class-geometry / replay.py (standard) ==
+202751: six exact clean cardinal pivots; product 186362
+202987: six exact clean cardinal pivots; product 55135
+
+== dirk14-m5-invariant-invisible-disjoint-exclusion / replay.sh (standard) ==
+== dirk14-m4-dormant-fifth-gaussian-exclusion ==
+README.md: OK
+replay.py: OK
+replay.log: OK
+GaussianSixthScalar.lean: OK
+lean.log: OK
+split 1237 all six terminal residuals [474, 1022, 1157, 1177, 111, 49] product 974
+split 1361 all six terminal residuals [102, 661, 622, 238, 859, 906] product 782
+rational cubic Gaussian, two primitive quotients, forced sixth and exact gcd: OK
+== dirk14-m4-all-active-seventh-exclusion ==
+README.md: OK
+replay.py: OK
+replay.log: OK
+residual38.json: OK
+ActiveSeventhScalar.lean: OK
+lean.log: OK
+exact normalized head inverse, active sixth profiles and two terminal coefficient rows: OK
+characteristic-zero degree-66 Sylvester identity at 67 exact integer evaluations: OK
+exceptional sixth split 1237 [787, 1034, 843, 852, 16, 1109] 846b139f995cb52b647f1ec285df7f7fe29f58cac18702e98272170350125d70
+exceptional sixth split 1361 [390, 276, 1006, 1030, 649, 8] d19092dd944f56876cd0f9c09bae1d52ed1a37a7ae56cafdde78ee150b0df6bd
+degree-38 residue field 197 unique Y, prior clocks/leak paid, seventh determinant [107, 131, 27, 176, 109, 195, 186, 106, 194, 193, 25, 96, 104, 66, 97, 4, 61, 190, 32, 17, 87, 164, 4, 92, 169, 192, 60, 141, 40, 162, 60, 134, 146, 130, 88, 150, 32, 39]
+degree-38 residue field 251 unique Y, prior clocks/leak paid, seventh determinant [72, 118, 225, 154, 134, 175, 8, 140, 140, 245, 111, 45, 214, 177, 125, 63, 120, 20, 1, 236, 214, 112, 14, 45, 213, 41, 196, 92, 137, 26, 148, 114, 45, 113, 64, 133, 123, 98]
+degree-38 residue field 271 unique Y, prior clocks/leak paid, seventh determinant [244, 35, 262, 112, 14, 241, 70, 15, 45, 45, 29, 60, 224, 83, 115, 216, 151, 225, 7, 29, 42, 117, 245, 141, 200, 159, 29, 176, 259, 173, 210, 105, 47, 178, 158, 6, 6, 110]
+== dirk14-m4-repeated-fifth-seventh-exclusion ==
+README.md: OK
+replay.py: OK
+replay.log: OK
+RepeatedSeventhScalar.lean: OK
+lean.log: OK
+septic exact degree <=7 with leading coefficient -6594932344*t^6/25
+split 1237 fixed contact 184 unit resultant coefficients [176, 1115, 660, 302, 371, 615, 272]
+split 1237 fixed contact 435 unit resultant coefficients [718, 566, 1082, 147, 501, 32, 740]
+split 1237 fixed contact 507 unit resultant coefficients [16, 952, 358, 107, 1166, 622, 1154]
+split 1237 fixed contact 731 unit resultant coefficients [526, 942, 293, 578, 276, 167, 842]
+split 1237 fixed contact 803 unit resultant coefficients [759, 1023, 789, 516, 130, 997, 1213]
+split 1237 fixed contact 1054 unit resultant coefficients [726, 968, 220, 18, 728, 1022, 108]
+split 1361 fixed contact 228 unit resultant coefficients [646, 482, 26, 1307, 1153, 1070, 312]
+split 1361 fixed contact 425 unit resultant coefficients [529, 721, 694, 190, 253, 586, 491]
+split 1361 fixed contact 610 unit resultant coefficients [134, 543, 363, 310, 424, 415, 1295]
+split 1361 fixed contact 752 unit resultant coefficients [1036, 968, 636, 355, 462, 554, 411]
+split 1361 fixed contact 937 unit resultant coefficients [970, 1097, 519, 496, 485, 1162, 314]
+split 1361 fixed contact 1134 unit resultant coefficients [344, 356, 754, 403, 542, 871, 1321]
+
+== dirk14-m5-invariant-invisible-overlap-fourth / replay.py (standard) ==
+three exact Gaussian moments; affine trace scalar replay PASS
+
+== dirk14-m5-invariant-invisible-overlap-common-origin / replay.sh (standard) ==
+README.md: OK
+replay.py: OK
+replay.log: OK
+residual38.json: OK
+ActiveSeventhScalar.lean: OK
+lean.log: OK
+exact normalized head inverse, active sixth profiles and two terminal coefficient rows: OK
+characteristic-zero degree-66 Sylvester identity at 67 exact integer evaluations: OK
+exceptional sixth split 1237 [787, 1034, 843, 852, 16, 1109] 846b139f995cb52b647f1ec285df7f7fe29f58cac18702e98272170350125d70
+exceptional sixth split 1361 [390, 276, 1006, 1030, 649, 8] d19092dd944f56876cd0f9c09bae1d52ed1a37a7ae56cafdde78ee150b0df6bd
+degree-38 residue field 197 unique Y, prior clocks/leak paid, seventh determinant [107, 131, 27, 176, 109, 195, 186, 106, 194, 193, 25, 96, 104, 66, 97, 4, 61, 190, 32, 17, 87, 164, 4, 92, 169, 192, 60, 141, 40, 162, 60, 134, 146, 130, 88, 150, 32, 39]
+degree-38 residue field 251 unique Y, prior clocks/leak paid, seventh determinant [72, 118, 225, 154, 134, 175, 8, 140, 140, 245, 111, 45, 214, 177, 125, 63, 120, 20, 1, 236, 214, 112, 14, 45, 213, 41, 196, 92, 137, 26, 148, 114, 45, 113, 64, 133, 123, 98]
+degree-38 residue field 271 unique Y, prior clocks/leak paid, seventh determinant [244, 35, 262, 112, 14, 241, 70, 15, 45, 45, 29, 60, 224, 83, 115, 216, 151, 225, 7, 29, 42, 117, 245, 141, 200, 159, 29, 176, 259, 173, 210, 105, 47, 178, 158, 6, 6, 110]
+
+== dirk14-m5-invariant-invisible-overlap-outside-two / replay.py (standard) ==
+exact repeated-prefix silent-sixth resultant identity: PASS
+202751: six fixed proper contacts; products [7061, 159199, 55337, 106759, 164370, 123663, 147751, 131912]
+202987: six fixed proper contacts; products [20874, 99245, 114385, 39960, 69713, 120524, 160151, 31295]
+
+== dirk14-m5-invariant-invisible-overlap-inside-two / replay.py (standard) ==
+202751: six contacts, nonzero Gaussian quadratic/constant products [106759, 140754]
+202987: six contacts, nonzero Gaussian quadratic/constant products [39960, 51269]
+
+== dirk14-m5-invariant-invisible-overlap-three / replay.py (standard) ==
+202751: six single and thirty ordered double contacts; products [155223, 181144, 126892, 189941, 96638]
+202987: six single and thirty ordered double contacts; products [56164, 147641, 119667, 165471, 76246]
+
+== dirk14-m5-invariant-invisible-overlap-two-head-exclusion / replay.py (standard) ==
+degree-six field ingress: D irreducible modulo 31 (Rabin)
+202751: six fixed proper places, degree 45/45 and coprime; leading products [93732, 66038]
+202987: six fixed proper places, degree 45/45 and coprime; leading products [51822, 74359]
+
+== dirk14-m5-unsaturated-zero-pool-exclusion / replay.py (standard) ==
+split 1361: 105 fixed third-gate triples; product 1342
+split 1237: 105 fixed third-gate triples; product 1040
+dirk14-m4-rank-three-fifth-ingress: a7c482a359bf90d4b6b5319e69182263b02a69549e36042981e8ad58235e23e3
+exact rank-three fifth entry, third clock determinant and singular Gauss case passed
+dirk14-m4-zero-pool-clean-chronology: c60f65400bea8d4de79df026319b8d6894ff123cb2a75f21307a18a26332cc6f
+1361 ([228, 425, 610, 752, 937, 1134], 650, [1111, 732, 732, 729, 80], 944, [724, 625, 714, 831, 258], 1157, 1237)
+1237 ([184, 435, 507, 731, 803, 1054], 289, [344, 1093, 1093, 267, 591], 866, [609, 578, 749, 294, 370], 328, 1016)
+dirk14-m4-rank-three-zero-pool-fifth-exclusion: 70274622ea28e102926d2557ab7af5d95f7d64b08805864f542d8b376ce396d6
+split 202751: counts [600, 600, 600, 1800]; exact norm products [103796, 5603, 120788, 66226]
+split 202987: counts [600, 600, 600, 1800]; exact norm products [94418, 133554, 14116, 193487]
+
+== dirk14-m5-invariant-invisible-zero-B-overlap-exclusion / replay.py (standard) ==
+exact two-silent transfer guards: Gaussian, active sixth, repeated-fifth sixth PASS
+
+== dirk14-m5-unsaturated-nonzero-pool-eight-heads / replay.py (standard) ==
+split 202751: 42 reflected no-doubling guards, product 95333
+split 202987: 42 reflected no-doubling guards, product 166088
+dirk14-m4-rank-three-corefree-anchored-quartic: d3f7c483b73ba41bd71e8f0c77d386519c7b6cf033e654513b110ab36e87b2a2
+split 1237: all 90 quartic/clean-contact determinants nonzero; product 582
+split 1361: all 90 quartic/clean-contact determinants nonzero; product 798
+dirk14-m4-rank-three-corefree-omitted-clock: 95f3ce9c12e44666c346f849ccfd7d34bcdeed9a4c880a4af91dd6f32273f8cc
+split 1237: 30 nonzero forward and reflected quartic contacts; product 1036
+split 1361: 30 nonzero forward and reflected quartic contacts; product 1195
+dirk14-m4-rank-three-corefree-exactly-five-heads: 5fb8d97d6fe665173cc5ec89ac0d8ed43ef2233939ad04a5da766cf872a0cba7
+split 1237: [108, 1182, 115, 871, 571, 490], product 1182
+split 1361: [2, 123, 215, 1180, 592, 975], product 526
+dirk14-m4-rank-three-corefree-two-core-exclusion: c94bab2a10045165b2fe8e9ccdee052eaa2cd7e617013bd038cadb85a634d9da
+1237 (748, 43, 1087)
+1361 (954, 661, 1335)
+dirk14-m4-rank-three-corefree-active-pole-exclusion: 2f031580e4693d1d93a9f5c000d5011a35ceaa6b9f37bdfafe88cc5b551e9639
+split 1237: 30 exact linear resultants, product 77
+split 1361: 30 exact linear resultants, product 1331
+
+== dirk14-m5-unsaturated-invisible-grade-eight / replay.py (standard) ==
+202751: six rank-five matrices [149266, 2685, 138613, 107842, 102429, 193017]; product 61235
+202987: six rank-five matrices [30054, 161367, 72292, 138633, 142176, 117349]; product 197821
+dirk14-m5-invisible-between-four-diagonal: 423ec405e4165c250037a4f5c2b385864c27d128f63857d8fc59cbaf0bcec204
+202751: six five-node sets and Jacobi guards; rank-minor product 84629
+202987: six five-node sets and Jacobi guards; rank-minor product 42738
+dirk14-m5-invisible-very-late-first-five: 3e0bde59929d618688c8da883cc857f1ae3bb26713b91b279b58b0ceb6020d0d
+202751 720 ordered two/three-head products: 43423 867 94146 94146 175632
+202751 30 single-head reciprocal lines, extra point, rank pivots: 38209 196467 186541
+202987 720 ordered two/three-head products: 156085 65024 150549 150549 133420
+202987 30 single-head reciprocal lines, extra point, rank pivots: 140121 87483 149838
+dirk14-m5-invisible-between-one-exclusion: ab54094b1a9595c8974ef69a33fb80fa3eadecb6e2197905f347a94dc460240b
+202751: 6 five-node sets; four monomial guards, collision guards = [200005, 162380, 11545, 57840, 143458, 17327, 102287]
+202987: 6 five-node sets; four monomial guards, collision guards = [138122, 54497, 45045, 156840, 136186, 29844, 14679]
+dirk14-m5-invisible-between-two-three: 2a217a3c13c4342af105dce2941a454f0bca1d57c14f8d41b064b0506c491386
+202751: 6 clean sets; two-head rank 26; three-head binary resultant; products = [153973, 136784, 195848, 168363, 197796]
+202987: 6 clean sets; two-head rank 26; three-head binary resultant; products = [198795, 2897, 126927, 8024, 134992]
+dirk14-m5-invisible-through-sixth-no-head: 27e1546cca67063a24befec3e55857ae6976d9d1f0f5a841d20d8a625cfd7d44
+202751: 90 monomial and 180 spectral guards; products [192571, 32358, 83481, 170185, 101027, 84751]
+202987: 90 monomial and 180 spectral guards; products [97451, 14003, 167988, 125980, 1400, 74415]
+202751: 720 later zero-head pencils; products [8481, 152097, 48349, 26934, 169466, 44512, 129832]
+202987: 720 later zero-head pencils; products [63714, 107775, 148691, 119723, 147135, 1225, 60235]
+
+== dirk14-m5-four-head-fixed-slope-repair / replay.py (standard) ==
+202751 cofactor and pole counts [36, 720, 600] products [89577, 182851, 49672, 58482] selected cofactor rows [0]
+202987 cofactor and pole counts [36, 720, 600] products [79647, 191630, 156620, 112712] selected cofactor rows [0]
+
+== dirk14-m5-four-head-generic-matched-repair / replay.py (standard) ==
+202751 8122 end 10 430 10
+202751 39185 end 20 860 20
+202751 86172 end 30 1290 30
+202751 116580 end 40 1720 40
+202751 163567 end 50 2150 50
+202751 194630 end 60 2580 60
+202751 ordered-anchor-independent pairs / residue roots / dynamic leaves [60, 2580, 60] degree-43 leading product 54751
+202987 9318 end 10 430 10
+202987 19286 end 20 860 20
+202987 22445 end 30 1290 30
+202987 180543 end 40 1720 40
+202987 183702 end 50 2150 50
+202987 193670 end 60 2580 60
+202987 ordered-anchor-independent pairs / residue roots / dynamic leaves [60, 2580, 60] degree-43 leading product 129625
+
+== dirk14-m5-unsaturated-invisible-five-clean-exclusion / replay.py (standard) ==
+202751 generic/fixed-A≠0/fixed-A=0 [180, 720, 900] lead T/H/D; H,D resultant; fixed constant-L norm/value products: [191698, 71245, 193242, 6666, 33154, 99084]
+202751 T,H residual gcd counts (diagnostic, not an exclusion) {19: 180}
+202987 generic/fixed-A≠0/fixed-A=0 [180, 720, 900] lead T/H/D; H,D resultant; fixed constant-L norm/value products: [198794, 169703, 53595, 35202, 170518, 2011]
+202987 T,H residual gcd counts (diagnostic, not an exclusion) {19: 180}
+
+== dirk14-m5-four-head-origin-collision / replay.py (standard) ==
+three exact x-Jacobi moments; third-law remainder 192/245−6c/7; P(32/35)=4/6125
+
+== dirk14-m5-four-head-chronological-hull / replay.py (standard) ==
+three fixed moment-kernel basis rows; four exact roots; twelve nonzero chronological choices
+-499129281184274744587681792/698474856919871534764854452487773607
+
+== dirk14-m5-unsaturated-four-label-exclusion / universal.py (standard) ==
+independent exact integer norm 101 25ba4783b3583f5248128f3f803edc2cad26332a24d3f46f6e2b066302b74ace
+
+== dirk14-m5-unsaturated-four-label-exclusion / replay_stdl.py (standard) ==
+202751 through 8122 30 generic {'poleRows': 480, 'poleDegree': 2400, 'quintic': 480, 'rejected': 30} fixed {'poleRows': 90, 'poleDegree': 450, 'quintic': 90, 'rejected': 360}
+202751 through 39185 60 generic {'poleRows': 960, 'poleDegree': 4800, 'quintic': 960, 'rejected': 60} fixed {'poleRows': 180, 'poleDegree': 900, 'quintic': 180, 'rejected': 720}
+202751 through 86172 90 generic {'poleRows': 1440, 'poleDegree': 7200, 'quintic': 1440, 'rejected': 90} fixed {'poleRows': 270, 'poleDegree': 1350, 'quintic': 270, 'rejected': 1080}
+202751 through 116580 120 generic {'poleRows': 1920, 'poleDegree': 9600, 'quintic': 1920, 'rejected': 120} fixed {'poleRows': 360, 'poleDegree': 1800, 'quintic': 360, 'rejected': 1440}
+202751 through 163567 150 generic {'poleRows': 2400, 'poleDegree': 12000, 'quintic': 2400, 'rejected': 150} fixed {'poleRows': 450, 'poleDegree': 2250, 'quintic': 450, 'rejected': 1800}
+202751 through 194630 180 generic {'poleRows': 2880, 'poleDegree': 14400, 'quintic': 2880, 'rejected': 180} fixed {'poleRows': 540, 'poleDegree': 2700, 'quintic': 540, 'rejected': 2160}
+202751 verified final census plus Q/R gcd and third norm
+202987 through 9318 30 generic {'poleRows': 480, 'poleDegree': 2400, 'quintic': 480, 'rejected': 30} fixed {'poleRows': 90, 'poleDegree': 450, 'quintic': 90, 'rejected': 360}
+202987 through 19286 60 generic {'poleRows': 960, 'poleDegree': 4800, 'quintic': 960, 'rejected': 60} fixed {'poleRows': 180, 'poleDegree': 900, 'quintic': 180, 'rejected': 720}
+202987 through 22445 90 generic {'poleRows': 1440, 'poleDegree': 7200, 'quintic': 1440, 'rejected': 90} fixed {'poleRows': 270, 'poleDegree': 1350, 'quintic': 270, 'rejected': 1080}
+202987 through 180543 120 generic {'poleRows': 1920, 'poleDegree': 9600, 'quintic': 1920, 'rejected': 120} fixed {'poleRows': 360, 'poleDegree': 1800, 'quintic': 360, 'rejected': 1440}
+202987 through 183702 150 generic {'poleRows': 2400, 'poleDegree': 12000, 'quintic': 2400, 'rejected': 150} fixed {'poleRows': 450, 'poleDegree': 2250, 'quintic': 450, 'rejected': 1800}
+202987 through 193670 180 generic {'poleRows': 2880, 'poleDegree': 14400, 'quintic': 2880, 'rejected': 180} fixed {'poleRows': 540, 'poleDegree': 2700, 'quintic': 540, 'rejected': 2160}
+202987 verified final census plus Q/R gcd and third norm
+
+== dirk14-m5-unsaturated-no-head-through-sixth-exclusion / replay.py (standard) ==
+202751 fixed z fibers [5, 5, 5, 5, 5, 5] | all 30 ratio rows live, both degree-five gates, affine gcd 1 and no infinity
+202987 fixed z fibers [5, 5, 5, 5, 5, 5] | all 30 ratio rows live, both degree-five gates, affine gcd 1 and no infinity
+
+Original M5 (1,2) restored exact replay: standard OK

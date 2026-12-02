@@ -1,0 +1,59 @@
+$ bash replay.sh
+== dirk14-m4-dormant-fifth-gaussian-exclusion ==
+README.md: OK
+replay.py: OK
+replay.log: OK
+GaussianSixthScalar.lean: OK
+lean.log: OK
+split 1237 all six terminal residuals [474, 1022, 1157, 1177, 111, 49] product 974
+split 1361 all six terminal residuals [102, 661, 622, 238, 859, 906] product 782
+rational cubic Gaussian, two primitive quotients, forced sixth and exact gcd: OK
+== dirk14-m4-all-active-seventh-exclusion ==
+README.md: OK
+replay.py: OK
+replay.log: OK
+residual38.json: OK
+ActiveSeventhScalar.lean: OK
+lean.log: OK
+exact normalized head inverse, active sixth profiles and two terminal coefficient rows: OK
+characteristic-zero degree-66 Sylvester identity at 67 exact integer evaluations: OK
+exceptional sixth split 1237 [787, 1034, 843, 852, 16, 1109] 846b139f995cb52b647f1ec285df7f7fe29f58cac18702e98272170350125d70
+exceptional sixth split 1361 [390, 276, 1006, 1030, 649, 8] d19092dd944f56876cd0f9c09bae1d52ed1a37a7ae56cafdde78ee150b0df6bd
+degree-38 residue field 197 unique Y, prior clocks/leak paid, seventh determinant [107, 131, 27, 176, 109, 195, 186, 106, 194, 193, 25, 96, 104, 66, 97, 4, 61, 190, 32, 17, 87, 164, 4, 92, 169, 192, 60, 141, 40, 162, 60, 134, 146, 130, 88, 150, 32, 39]
+degree-38 residue field 251 unique Y, prior clocks/leak paid, seventh determinant [72, 118, 225, 154, 134, 175, 8, 140, 140, 245, 111, 45, 214, 177, 125, 63, 120, 20, 1, 236, 214, 112, 14, 45, 213, 41, 196, 92, 137, 26, 148, 114, 45, 113, 64, 133, 123, 98]
+degree-38 residue field 271 unique Y, prior clocks/leak paid, seventh determinant [244, 35, 262, 112, 14, 241, 70, 15, 45, 45, 29, 60, 224, 83, 115, 216, 151, 225, 7, 29, 42, 117, 245, 141, 200, 159, 29, 176, 259, 173, 210, 105, 47, 178, 158, 6, 6, 110]
+== dirk14-m4-repeated-fifth-seventh-exclusion ==
+README.md: OK
+replay.py: OK
+replay.log: OK
+RepeatedSeventhScalar.lean: OK
+lean.log: OK
+septic exact degree <=7 with leading coefficient -6594932344*t^6/25
+split 1237 fixed contact 184 unit resultant coefficients [176, 1115, 660, 302, 371, 615, 272]
+split 1237 fixed contact 435 unit resultant coefficients [718, 566, 1082, 147, 501, 32, 740]
+split 1237 fixed contact 507 unit resultant coefficients [16, 952, 358, 107, 1166, 622, 1154]
+split 1237 fixed contact 731 unit resultant coefficients [526, 942, 293, 578, 276, 167, 842]
+split 1237 fixed contact 803 unit resultant coefficients [759, 1023, 789, 516, 130, 997, 1213]
+split 1237 fixed contact 1054 unit resultant coefficients [726, 968, 220, 18, 728, 1022, 108]
+split 1361 fixed contact 228 unit resultant coefficients [646, 482, 26, 1307, 1153, 1070, 312]
+split 1361 fixed contact 425 unit resultant coefficients [529, 721, 694, 190, 253, 586, 491]
+split 1361 fixed contact 610 unit resultant coefficients [134, 543, 363, 310, 424, 415, 1295]
+split 1361 fixed contact 752 unit resultant coefficients [1036, 968, 636, 355, 462, 554, 411]
+split 1361 fixed contact 937 unit resultant coefficients [970, 1097, 519, 496, 485, 1162, 314]
+split 1361 fixed contact 1134 unit resultant coefficients [344, 356, 754, 403, 542, 871, 1321]
+$ lean 4.34.1 -j1 DisjointInvisible.lean
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+'RKResearch.DIRK14.M5.DisjointInvisible.twoAmplitudes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.DisjointInvisible.firstPivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+$ lean 4.35.0 -j1 DisjointInvisible.lean
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+'RKResearch.DIRK14.M5.DisjointInvisible.twoAmplitudes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.DisjointInvisible.firstPivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+$ lean 4.36.0 -j1 DisjointInvisible.lean
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'RKResearch.DIRK14.M5.DisjointInvisible.twoAmplitudes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.DisjointInvisible.firstPivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+$ lean 4.37.0-rc1 -j1 DisjointInvisible.lean
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+'RKResearch.DIRK14.M5.DisjointInvisible.twoAmplitudes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.DisjointInvisible.firstPivot' depends on axioms: [propext, Classical.choice, Quot.sound]

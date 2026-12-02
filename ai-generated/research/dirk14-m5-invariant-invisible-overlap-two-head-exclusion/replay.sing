@@ -1,0 +1,65 @@
+// All operations below are characteristic-zero polynomial arithmetic.
+// The replay separately proves irreducibility of D modulo 31.
+
+ring R=(0,r),(v,l),dp;
+minpoly=429r6-1287r5+1485r4-825r3+225r2-27r+1;
+number p5=429;
+number p4=-1287+r*p5;
+number p3=1485+r*p4;
+number p2=-825+r*p3;
+number p1=225+r*p2;
+number p0=-27+r*p1;
+if (r*p0+1 != 0) { ERROR("incorrect synthetic division of D"); }
+poly j=l+1; poly k=3*l+5; poly m=4*l+5;
+poly a=5*j*k*m; poly b=-12*k*m; poly c=36*k; poly d=-24;
+poly cv=a*v^3+b*v^2+c*v+d;
+poly h1=a*v+b; poly h0=a*v^2+b*v+c;
+list pp=p0*v^5,p1*r*v^4,p2*r^2*v^3,p3*r^3*v^2,p4*r^4*v,p5*r^5;
+list qq=0,d/2,c/3,b/4,a/5,0;
+list yq=0,0,d/2,c/3,b/4,a/5;
+poly a1=(5-3*l)/30;
+poly k0=-l/30;
+// Q1 = A1(u) Q + k0*Y*(lY-1)*C
+list q1=0,a1*d/2-k0*d,a1*c/3+k0*(l*d-c),a1*b/4+k0*(l*c-b),a1*a/5+k0*(l*b-a),k0*l*a;
+proc evh(list f,poly n,poly w,int dg) {
+ poly ans=0;
+ for (int i=1; i<=size(f); i++) {
+  if (i <= dg+1) {ans=ans+poly(f[i])*n^(i-1)*w^(dg+1-i);}
+ }
+ return(ans);
+}
+poly n=35-l; poly w=5*l*(l+5);
+poly qf=evh(qq,1,l,4); poly qs=evh(q1,n,w,5);
+poly pf=evh(pp,1,l,5); poly ps=a1*evh(pp,n,w,5);
+poly s=n*l-w;
+poly Da=l*qf*qs*s;
+poly E=(ps*l*qf-pf*qs)*l*w;
+poly F=pf*qs*n*l-ps*l*qf*w;
+// (E Y+F)/(Da) is the common affine fit from fifth and sixth.
+list ra=1,0; list rb=0,a;
+for (int i=2; i<=5; i++) {
+ ra[i+1]=-h0*poly(rb[i]); rb[i+1]=a*poly(ra[i])-h1*poly(rb[i]);
+}
+poly f1=0; poly f2=0; poly g;
+for (i=1; i<=6; i++) {
+ g=(Da*poly(pp[i])-F*poly(qq[i])-E*poly(yq[i]))*a^(6-i);
+ f1=f1+g*poly(ra[i]); f2=f2+g*poly(rb[i]);
+}
+proc check(int h,string msg) {
+ if (!h) { ERROR(msg); }
+}
+poly g0=l^3*(l+1)*(3*l+5)^5*(4*l+5)^3*(l-5)*(3*l-5);
+poly num1=f1/g0; poly num2=f2/g0;
+check(num1*g0==f1 && num2*g0==f2,"wrong initial division");
+check(deg(num1)==31 && deg(num2)==30,"wrong stripped degree");
+check(deg(num1,intvec(1,0))==10 && deg(num2,intvec(1,0))==9,"wrong v degrees");
+poly res1=resultant(cv,num1,v);
+poly res2=resultant(cv,num2,v);
+check(deg(res1)==62 && deg(res2)==62,"wrong norm degree");
+poly g1=(l+1)^8*(3*l+5)^3*(4*l+5)^6;
+poly u1=res1/g1; poly u2=res2/g1;
+check(res1==u1*g1 && res2==u2*g1,"wrong norm division");
+check(deg(u1)==45 && deg(u2)==45,"wrong stripped norm degree");
+check(deg(gcd(u1,u2))==0,"not coprime");
+"exact characteristic-zero gcd PASS";
+quit;

@@ -1,0 +1,57 @@
+202751: six rank-five matrices [149266, 2685, 138613, 107842, 102429, 193017]; product 61235
+202987: six rank-five matrices [30054, 161367, 72292, 138633, 142176, 117349]; product 197821
+dirk14-m5-invisible-between-four-diagonal: 423ec405e4165c250037a4f5c2b385864c27d128f63857d8fc59cbaf0bcec204
+202751: six five-node sets and Jacobi guards; rank-minor product 84629
+202987: six five-node sets and Jacobi guards; rank-minor product 42738
+dirk14-m5-invisible-very-late-first-five: 3e0bde59929d618688c8da883cc857f1ae3bb26713b91b279b58b0ceb6020d0d
+202751 720 ordered two/three-head products: 43423 867 94146 94146 175632
+202751 30 single-head reciprocal lines, extra point, rank pivots: 38209 196467 186541
+202987 720 ordered two/three-head products: 156085 65024 150549 150549 133420
+202987 30 single-head reciprocal lines, extra point, rank pivots: 140121 87483 149838
+dirk14-m5-invisible-between-one-exclusion: ab54094b1a9595c8974ef69a33fb80fa3eadecb6e2197905f347a94dc460240b
+202751: 6 five-node sets; four monomial guards, collision guards = [200005, 162380, 11545, 57840, 143458, 17327, 102287]
+202987: 6 five-node sets; four monomial guards, collision guards = [138122, 54497, 45045, 156840, 136186, 29844, 14679]
+dirk14-m5-invisible-between-two-three: 2a217a3c13c4342af105dce2941a454f0bca1d57c14f8d41b064b0506c491386
+202751: 6 clean sets; two-head rank 26; three-head binary resultant; products = [153973, 136784, 195848, 168363, 197796]
+202987: 6 clean sets; two-head rank 26; three-head binary resultant; products = [198795, 2897, 126927, 8024, 134992]
+dirk14-m5-invisible-through-sixth-no-head: 27e1546cca67063a24befec3e55857ae6976d9d1f0f5a841d20d8a625cfd7d44
+202751: 90 monomial and 180 spectral guards; products [192571, 32358, 83481, 170185, 101027, 84751]
+202987: 90 monomial and 180 spectral guards; products [97451, 14003, 167988, 125980, 1400, 74415]
+202751: 720 later zero-head pencils; products [8481, 152097, 48349, 26934, 169466, 44512, 129832]
+202987: 720 later zero-head pencils; products [63714, 107775, 148691, 119723, 147135, 1225, 60235]
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+'RKResearch.DIRK14.M5.UnsaturatedGradeEight.complementSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.UnsaturatedGradeEight.twoPoleRefund' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.UnsaturatedGradeEight.onePoleDebit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.UnsaturatedGradeEight.squareWithDebit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.UnsaturatedGradeEight.lonePoleAffine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.UnsaturatedGradeEight.affineMarkerRelation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+'RKResearch.DIRK14.M5.UnsaturatedGradeEight.complementSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.UnsaturatedGradeEight.twoPoleRefund' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.UnsaturatedGradeEight.onePoleDebit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.UnsaturatedGradeEight.squareWithDebit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.UnsaturatedGradeEight.lonePoleAffine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.UnsaturatedGradeEight.affineMarkerRelation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'RKResearch.DIRK14.M5.UnsaturatedGradeEight.complementSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.UnsaturatedGradeEight.twoPoleRefund' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.UnsaturatedGradeEight.onePoleDebit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.UnsaturatedGradeEight.squareWithDebit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.UnsaturatedGradeEight.lonePoleAffine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.UnsaturatedGradeEight.affineMarkerRelation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+'RKResearch.DIRK14.M5.UnsaturatedGradeEight.complementSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.UnsaturatedGradeEight.twoPoleRefund' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.UnsaturatedGradeEight.onePoleDebit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.UnsaturatedGradeEight.squareWithDebit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.UnsaturatedGradeEight.lonePoleAffine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.UnsaturatedGradeEight.affineMarkerRelation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

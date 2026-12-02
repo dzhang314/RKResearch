@@ -1,0 +1,40 @@
+202751 8122 end 10 430 10
+202751 39185 end 20 860 20
+202751 86172 end 30 1290 30
+202751 116580 end 40 1720 40
+202751 163567 end 50 2150 50
+202751 194630 end 60 2580 60
+202751 ordered-anchor-independent pairs / residue roots / dynamic leaves [60, 2580, 60] degree-43 leading product 54751
+202987 9318 end 10 430 10
+202987 19286 end 20 860 20
+202987 22445 end 30 1290 30
+202987 180543 end 40 1720 40
+202987 183702 end 50 2150 50
+202987 193670 end 60 2580 60
+202987 ordered-anchor-independent pairs / residue roots / dynamic leaves [60, 2580, 60] degree-43 leading product 129625
+202751 factor-by-factor independent FLINT roots 2580 leading product 54751
+202987 factor-by-factor independent FLINT roots 2580 leading product 129625
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+'RKResearch.DIRK14.M5.GenericMatched.anchoredCleanAdvance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.GenericMatched.anchoredTwoLeaks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.GenericMatched.firstActiveZeroDiag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.GenericMatched.pairedPoleClearing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.GenericMatched.swapFirstTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+'RKResearch.DIRK14.M5.GenericMatched.anchoredCleanAdvance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.GenericMatched.anchoredTwoLeaks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.GenericMatched.firstActiveZeroDiag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.GenericMatched.pairedPoleClearing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.GenericMatched.swapFirstTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'RKResearch.DIRK14.M5.GenericMatched.anchoredCleanAdvance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.GenericMatched.anchoredTwoLeaks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.GenericMatched.firstActiveZeroDiag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.GenericMatched.pairedPoleClearing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.GenericMatched.swapFirstTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+'RKResearch.DIRK14.M5.GenericMatched.anchoredCleanAdvance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.GenericMatched.anchoredTwoLeaks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.GenericMatched.firstActiveZeroDiag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.GenericMatched.pairedPoleClearing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.GenericMatched.swapFirstTwo' depends on axioms: [propext, Classical.choice, Quot.sound]

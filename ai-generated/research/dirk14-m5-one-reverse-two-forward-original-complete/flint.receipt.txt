@@ -1,0 +1,88 @@
+dirk14-width-nineteen-full-eleven-dispatch 8
+dirk14-width-nineteen-nonfull-closure 8
+dirk14-m5-reverse-core-zero-pools 1
+dirk14-m5-invariant-zero-pool-exclusion 5
+dirk14-m4-chronological-class-fold-two-paid-reads 1
+dirk14-m5-zero-forward-nine-head-residual 1
+dirk14-m5-saturated-fifth-head-gates 1
+dirk14-m5-one-reverse-two-forward-visible-escaping 1
+dirk14-m5-one-reverse-two-forward-invisible-pole 1
+dirk14-m5-one-reverse-invariant-visible-exclusion 6
+dirk14-local-reverse-cubic-second-debut 1
+dirk14-m5-invisible-class-reflected-contacts 5
+dirk14-m5-invisible-early-pole-exclusion 5
+dirk14-m5-invisible-middle-pole-cubic-list 5
+dirk14-m5-invisible-middle-pole-exclusion 5
+dirk14-m5-invisible-later-pole-first-diagonal 5
+dirk14-m5-invisible-later-pole-exclusion 5
+dirk14-m5-invisible-very-late-first-five 5
+dirk14-m5-invisible-between-four-diagonal 4
+dirk14-m5-escaping-zero-pool-class-bridge 3
+dirk14-m5-invisible-between-two-three 4
+dirk14-m5-invisible-between-one-exclusion 4
+dirk14-m5-invisible-through-sixth-no-head 4
+dirk14-m5-escaping-zero-pool-exclusion 4
+dirk14-m5-two-reverse-zero-forward-exclusion 5
+dirk14-m5-two-reverse-one-forward-zero-pool-exclusion 4
+dirk14-m5-invariant-invisible-class-geometry 4
+dirk14-m5-invariant-invisible-disjoint-exclusion 4
+dirk14-m5-invariant-invisible-common-root-cost 3
+dirk14-m5-invariant-invisible-overlap-fourth 4
+dirk14-m5-invariant-invisible-overlap-common-origin 4
+dirk14-m5-invariant-invisible-overlap-outside-two 5
+dirk14-m5-invariant-invisible-overlap-inside-two 4
+dirk14-m5-invariant-invisible-overlap-three 5
+dirk14-m5-invariant-invisible-overlap-two-head-exclusion 8
+dirk14-m5-unsaturated-zero-pool-exclusion 4
+dirk14-m5-invariant-invisible-zero-B-overlap-exclusion 5
+dirk14-m5-unsaturated-nonzero-pool-eight-heads 4
+dirk14-m5-unsaturated-invisible-grade-eight 5
+dirk14-m5-four-head-fixed-slope-repair 5
+dirk14-m5-four-head-generic-matched-repair 5
+dirk14-m5-unsaturated-invisible-five-clean-exclusion 5
+dirk14-m5-four-head-origin-collision 4
+dirk14-m5-four-head-chronological-hull 4
+dirk14-m5-unsaturated-four-label-exclusion 10
+dirk14-m5-unsaturated-no-head-through-sixth-exclusion 7
+Verified 46 direct mathematical endpoint manifests and all entries.
+
+== dirk14-m5-invariant-invisible-overlap-two-head-exclusion / replay_charzero.py (flint) ==
+characteristic zero: exact initial divisors, cubic resultants of degrees 62/62, exact final divisors, residual degrees 45/45
+degree-six field ingress: D irreducible modulo 31
+202751: six specializations of exact residuals, coprime degree 45/45, leading products (93732, 66038)
+202987: six specializations of exact residuals, coprime degree 45/45, leading products (51822, 74359)
+
+== dirk14-m5-four-head-generic-matched-repair / replay_flint.py (flint) ==
+202751 factor-by-factor independent FLINT roots 2580 leading product 54751
+202987 factor-by-factor independent FLINT roots 2580 leading product 129625
+
+== dirk14-m5-unsaturated-invisible-five-clean-exclusion / replay_flint.py (flint) ==
+202751 independent multivariate FLINT [180, 720, 900] [191698, 71245, 193242, 6666, 33154, 99084]
+202987 independent multivariate FLINT [180, 720, 900] [198794, 169703, 53595, 35202, 170518, 2011]
+
+== dirk14-m5-unsaturated-four-label-exclusion / flint_census.py (flint) ==
+202751 z= 8122 residues {'commonA1_sbig': 90, 'passedHT': 261, 'multiplicityPoleDegrees': 2400, 'multiplicityPassingHT': 480, 'poleFinite': 1305, 'Qdegree5': 261, 'commonA1_s1': 111, 'commonA5_s1': 30, 'projectiveHOrTRejected': 30, 'commonA2_s1': 30, 'chronologies': 30} exact resonances {'multiplicityPoleDegrees': 450, 'multiplicityPassingHT': 90, 'poleFinite': 450, 'Qdegree5': 90, 'projectiveHOrTRejected': 150, 'projectiveHOrTRejectedA0': 90, 'passedHT': 30}
+202751 z= 39185 residues {'commonA1_sbig': 78, 'passedHT': 255, 'multiplicityPoleDegrees': 2400, 'multiplicityPassingHT': 480, 'poleFinite': 1275, 'Qdegree5': 255, 'commonA5_s1': 30, 'projectiveHOrTRejected': 30, 'commonA1_s1': 117, 'commonA2_s1': 30, 'chronologies': 30} exact resonances {'multiplicityPoleDegrees': 450, 'multiplicityPassingHT': 90, 'poleFinite': 450, 'Qdegree5': 90, 'projectiveHOrTRejected': 150, 'projectiveHOrTRejectedA0': 90, 'passedHT': 30}
+202751 z= 86172 residues {'commonA1_sbig': 84, 'passedHT': 240, 'multiplicityPoleDegrees': 2400, 'multiplicityPassingHT': 480, 'poleFinite': 1200, 'Qdegree5': 240, 'commonA5_s1': 30, 'projectiveHOrTRejected': 30, 'commonA1_s1': 96, 'commonA2_s1': 30, 'chronologies': 30} exact resonances {'multiplicityPoleDegrees': 450, 'multiplicityPassingHT': 90, 'poleFinite': 450, 'Qdegree5': 90, 'projectiveHOrTRejected': 150, 'projectiveHOrTRejectedA0': 90, 'passedHT': 30}
+202751 z= 116580 residues {'commonA1_sbig': 75, 'passedHT': 255, 'multiplicityPoleDegrees': 2400, 'multiplicityPassingHT': 480, 'poleFinite': 1275, 'Qdegree5': 255, 'commonA1_s1': 120, 'commonA5_s1': 30, 'projectiveHOrTRejected': 30, 'commonA2_s1': 30, 'chronologies': 30} exact resonances {'multiplicityPoleDegrees': 450, 'multiplicityPassingHT': 90, 'poleFinite': 450, 'Qdegree5': 90, 'projectiveHOrTRejected': 150, 'projectiveHOrTRejectedA0': 90, 'passedHT': 30}
+202751 z= 163567 residues {'commonA1_sbig': 93, 'passedHT': 240, 'multiplicityPoleDegrees': 2400, 'multiplicityPassingHT': 480, 'poleFinite': 1200, 'Qdegree5': 240, 'commonA5_s1': 30, 'projectiveHOrTRejected': 30, 'commonA2_s1': 30, 'commonA1_s1': 87, 'chronologies': 30} exact resonances {'multiplicityPoleDegrees': 450, 'multiplicityPassingHT': 90, 'poleFinite': 450, 'Qdegree5': 90, 'projectiveHOrTRejected': 180, 'projectiveHOrTRejectedA0': 90, 'passedHT': 30}
+202751 z= 194630 residues {'commonA5_s1': 30, 'passedHT': 231, 'multiplicityPoleDegrees': 2400, 'multiplicityPassingHT': 480, 'poleFinite': 1155, 'Qdegree5': 231, 'projectiveHOrTRejected': 30, 'commonA1_sbig': 78, 'commonA2_s1': 30, 'commonA1_s1': 93, 'chronologies': 30} exact resonances {'multiplicityPoleDegrees': 450, 'multiplicityPassingHT': 90, 'poleFinite': 450, 'Qdegree5': 90, 'projectiveHOrTRejected': 180, 'projectiveHOrTRejectedA0': 90, 'passedHT': 30}
+TOTAL 202751 {'commonA1_sbig': 498, 'passedHT': 1482, 'multiplicityPoleDegrees': 14400, 'multiplicityPassingHT': 2880, 'poleFinite': 7410, 'Qdegree5': 1482, 'commonA1_s1': 624, 'commonA5_s1': 180, 'projectiveHOrTRejected': 180, 'commonA2_s1': 180, 'chronologies': 180} FIXED {'multiplicityPoleDegrees': 2700, 'multiplicityPassingHT': 540, 'poleFinite': 2700, 'Qdegree5': 540, 'projectiveHOrTRejected': 960, 'projectiveHOrTRejectedA0': 540, 'passedHT': 180} MISSED []
+202987 z= 9318 residues {'commonA1_sbig': 93, 'passedHT': 234, 'multiplicityPoleDegrees': 2400, 'multiplicityPassingHT': 480, 'poleFinite': 1170, 'Qdegree5': 234, 'commonA1_s1': 81, 'commonA5_s1': 30, 'projectiveHOrTRejected': 30, 'commonA2_s1': 30, 'chronologies': 30} exact resonances {'multiplicityPoleDegrees': 450, 'multiplicityPassingHT': 90, 'poleFinite': 450, 'Qdegree5': 90, 'projectiveHOrTRejected': 150, 'projectiveHOrTRejectedA0': 90, 'passedHT': 30}
+202987 z= 19286 residues {'commonA1_sbig': 102, 'passedHT': 237, 'multiplicityPoleDegrees': 2400, 'multiplicityPassingHT': 480, 'poleFinite': 1185, 'Qdegree5': 237, 'commonA1_s1': 75, 'commonA5_s1': 30, 'projectiveHOrTRejected': 30, 'commonA2_s1': 30, 'chronologies': 30} exact resonances {'multiplicityPoleDegrees': 450, 'multiplicityPassingHT': 90, 'poleFinite': 450, 'Qdegree5': 90, 'projectiveHOrTRejected': 210, 'projectiveHOrTRejectedA0': 90, 'passedHT': 30}
+202987 z= 22445 residues {'commonA1_sbig': 87, 'passedHT': 240, 'multiplicityPoleDegrees': 2400, 'multiplicityPassingHT': 480, 'poleFinite': 1200, 'Qdegree5': 240, 'commonA5_s1': 30, 'projectiveHOrTRejected': 30, 'commonA1_s1': 93, 'commonA2_s1': 30, 'chronologies': 30} exact resonances {'multiplicityPoleDegrees': 450, 'multiplicityPassingHT': 90, 'poleFinite': 450, 'Qdegree5': 90, 'projectiveHOrTRejected': 150, 'projectiveHOrTRejectedA0': 90, 'passedHT': 30}
+202987 z= 180543 residues {'commonA1_sbig': 93, 'passedHT': 234, 'multiplicityPoleDegrees': 2400, 'multiplicityPassingHT': 480, 'poleFinite': 1170, 'Qdegree5': 234, 'commonA5_s1': 30, 'projectiveHOrTRejected': 30, 'commonA1_s1': 81, 'commonA2_s1': 30, 'chronologies': 30} exact resonances {'multiplicityPoleDegrees': 450, 'multiplicityPassingHT': 90, 'poleFinite': 450, 'Qdegree5': 90, 'projectiveHOrTRejected': 180, 'projectiveHOrTRejectedA0': 90, 'passedHT': 30}
+202987 z= 183702 residues {'commonA1_sbig': 78, 'passedHT': 237, 'multiplicityPoleDegrees': 2400, 'multiplicityPassingHT': 480, 'poleFinite': 1185, 'Qdegree5': 237, 'commonA5_s1': 30, 'projectiveHOrTRejected': 30, 'commonA1_s1': 99, 'commonA2_s1': 30, 'chronologies': 30} exact resonances {'multiplicityPoleDegrees': 450, 'multiplicityPassingHT': 90, 'poleFinite': 450, 'Qdegree5': 90, 'projectiveHOrTRejected': 210, 'projectiveHOrTRejectedA0': 90, 'passedHT': 30}
+202987 z= 193670 residues {'commonA1_sbig': 78, 'passedHT': 225, 'multiplicityPoleDegrees': 2400, 'multiplicityPassingHT': 480, 'poleFinite': 1125, 'Qdegree5': 225, 'commonA5_s1': 30, 'projectiveHOrTRejected': 30, 'commonA2_s1': 30, 'commonA1_s1': 87, 'chronologies': 30} exact resonances {'multiplicityPoleDegrees': 450, 'multiplicityPassingHT': 90, 'poleFinite': 450, 'Qdegree5': 90, 'projectiveHOrTRejected': 240, 'projectiveHOrTRejectedA0': 90, 'passedHT': 30}
+TOTAL 202987 {'commonA1_sbig': 531, 'passedHT': 1407, 'multiplicityPoleDegrees': 14400, 'multiplicityPassingHT': 2880, 'poleFinite': 7035, 'Qdegree5': 1407, 'commonA1_s1': 516, 'commonA5_s1': 180, 'projectiveHOrTRejected': 180, 'commonA2_s1': 180, 'chronologies': 180} FIXED {'multiplicityPoleDegrees': 2700, 'multiplicityPassingHT': 540, 'poleFinite': 2700, 'Qdegree5': 540, 'projectiveHOrTRejected': 1140, 'projectiveHOrTRejectedA0': 540, 'passedHT': 180} MISSED []
+
+== dirk14-m5-unsaturated-four-label-exclusion / make_norm.py (flint) ==
+inner terms 39 (5, 4, 3, 0, 0, 9)
+outer terms 101 (8, 7, 12, 9, 0, 0)
+101 terms, total degree 15 SHA-256 25ba4783b3583f5248128f3f803edc2cad26332a24d3f46f6e2b066302b74ace
+
+== dirk14-m5-unsaturated-no-head-through-sixth-exclusion / flint_census.py (flint) ==
+202751 FLINT independently verified 30 spectral rows, degree-five coprime dirty pair
+202987 FLINT independently verified 30 spectral rows, degree-five coprime dirty pair
+
+Original M5 (1,2) restored exact replay: flint OK

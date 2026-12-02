@@ -1,0 +1,87 @@
+$ bash replay.sh
+202751: 720 orders; middle matrices at z and 1 [148621, 150068]; later rank/residue/Hankel [81182, 149353, 93025]
+202987: 720 orders; middle matrices at z and 1 [147173, 165612]; later rank/residue/Hankel [18404, 80744, 93160]
+== dirk14-m5-invisible-class-reflected-contacts ==
+README.md: OK
+ReflectedContact.lean: OK
+replay.py: OK
+replay.log: OK
+lean.log: OK
+202751 42 no-doubling; 2520 leading; 17640 fixed evaluations: 95333 194410 19999
+202987 42 no-doubling; 2520 leading; 17640 fixed evaluations: 166088 66834 149393
+== dirk14-m5-invisible-early-pole-exclusion ==
+README.md: OK
+replay.py: OK
+AnchoredLeak.lean: OK
+replay.log: OK
+lean.log: OK
+202751 720 real chronology tuples; six exact products: 134949 78753 70437 5415 173286 151528
+202987 720 real chronology tuples; six exact products: 40831 42437 126591 103200 79522 10900
+== dirk14-m5-invisible-middle-pole-cubic-list ==
+README.md: OK
+replay.py: OK
+PhysicalPivot.lean: OK
+replay.log: OK
+lean.log: OK
+202751 720 no-head degree-drop and leading products: 25265 13603 181813 90333 95026 64027 38199
+202751 720 early-head infinity / saturated cubic / squarefree products: 84869 32204 94512
+202987 720 no-head degree-drop and leading products: 115799 91447 149391 29367 28481 102051 105992
+202987 720 early-head infinity / saturated cubic / squarefree products: 5214 73444 165667
+== dirk14-m5-invisible-later-pole-first-diagonal ==
+README.md: OK
+replay.py: OK
+SquareContact.lean: OK
+replay.log: OK
+lean.log: OK
+202751 720 pencil rank and three cubic minors: 58225 70296 8629 167977
+202987 720 pencil rank and three cubic minors: 106155 28795 139231 182267
+== dirk14-m5-invisible-later-pole-exclusion ==
+README.md: OK
+replay.py: OK
+LaterPlacement.lean: OK
+replay.log: OK
+lean.log: OK
+202751 720 zero-head products [8481, 152097, 48349, 26934, 169466, 44512, 129832]
+202751 720 one-head products [182716, 175841, 101577, 120986, 120986]
+202751 720 two/three-head products [867, 176006, 27536, 99169]
+202987 720 zero-head products [63714, 107775, 148691, 119723, 147135, 1225, 60235]
+202987 720 one-head products [202054, 42317, 39616, 140293, 140293]
+202987 720 two/three-head products [65024, 166900, 168514, 119540]
+== dirk14-m5-invisible-very-late-first-five ==
+README.md: OK
+replay.py: OK
+PrefixRatios.lean: OK
+replay.log: OK
+lean.log: OK
+202751 720 ordered two/three-head products: 43423 867 94146 94146 175632
+202751 30 single-head reciprocal lines, extra point, rank pivots: 38209 196467 186541
+202987 720 ordered two/three-head products: 156085 65024 150549 150549 133420
+202987 30 single-head reciprocal lines, extra point, rank pivots: 140121 87483 149838
+== dirk14-m5-invisible-between-two-three ==
+README.md: OK
+replay.py: OK
+HeadBetween.lean: OK
+RECEIPT.txt: OK
+202751: 6 clean sets; two-head rank 26; three-head binary resultant; products = [153973, 136784, 195848, 168363, 197796]
+202987: 6 clean sets; two-head rank 26; three-head binary resultant; products = [198795, 2897, 126927, 8024, 134992]
+== dirk14-m5-invisible-between-one-exclusion ==
+README.md: OK
+replay.py: OK
+LoneHead.lean: OK
+RECEIPT.txt: OK
+202751: 6 five-node sets; four monomial guards, collision guards = [200005, 162380, 11545, 57840, 143458, 17327, 102287]
+202987: 6 five-node sets; four monomial guards, collision guards = [138122, 54497, 45045, 156840, 136186, 29844, 14679]
+== dirk14-m5-invisible-through-sixth-no-head ==
+README.md: OK
+replay.py: OK
+NestedContact.lean: OK
+RECEIPT.txt: OK
+202751: 90 monomial and 180 spectral guards; products [192571, 32358, 83481, 170185, 101027, 84751]
+202987: 90 monomial and 180 spectral guards; products [97451, 14003, 167988, 125980, 1400, 74415]
+== dirk14-m5-invisible-between-four-diagonal ==
+README.md: OK
+replay.py: OK
+FourHeadSquare.lean: OK
+RECEIPT.txt: OK
+202751: six five-node sets and Jacobi guards; rank-minor product 84629
+202987: six five-node sets and Jacobi guards; rank-minor product 42738

@@ -1,0 +1,86 @@
+Exact rational Jacobi shifts and both signed physical pole contacts passed.
+
+--- dirk14-m5-corefree-cubic-hiding ---
+README.md: OK
+replay.py: OK
+replay.log: OK
+exact rational Jacobi/Legendre identities; split roots [228, 425, 610, 752, 937, 1134]
+ordered q-zero cardinal triples: 120; product 305 modulo 1361
+root-triple / reflected pivot tests: 80; product 1272 modulo 1361
+fixed two-proper + terminal quartic six-read tests: 30; product 520 modulo 1361
+
+--- dirk14-m4-invariant-fourth-corefree-active-zero ---
+README.md: OK
+replay.py: OK
+replay.log: OK
+ActiveZeroScalar.lean: OK
+lean.log: OK
+exact Jacobi leakage, 720 root/divisor contacts (product 708 mod 1237), and active-zero slope passed
+
+--- dirk14-m5-corefree-complete ---
+README.md: OK
+HullScalar.lean: OK
+replay.py: OK
+replay.sh: OK
+replay.log: OK
+lean.log: OK
+split 1237: 30 exact all-five-contact linear resultants, product 1015
+split 1361: 30 exact all-five-contact linear resultants, product 626
+
+--- dirk14-m5-corefree-cubic-hiding ---
+README.md: OK
+replay.py: OK
+replay.log: OK
+exact rational Jacobi/Legendre identities; split roots [228, 425, 610, 752, 937, 1134]
+ordered q-zero cardinal triples: 120; product 305 modulo 1361
+root-triple / reflected pivot tests: 80; product 1272 modulo 1361
+fixed two-proper + terminal quartic six-read tests: 30; product 520 modulo 1361
+
+--- dirk14-m5-corefree-hidden-rank-branches ---
+README.md: OK
+replay.sh: OK
+replay.log: OK
+
+--- dirk14-m5-corefree-affine-pole-residual ---
+README.md: OK
+PolePair.lean: OK
+replay.sh: OK
+replay.log: OK
+lean.log: OK
+
+--- dirk14-m4-rank-three-corefree-rational-head ---
+README.md: OK
+replay.py: OK
+replay.log: OK
+PoleSquareScalar.lean: OK
+lean.log: OK
+split 1237 diagonal numerator product 742 denominator product 1161 all clean contact products 535
+split 1361 diagonal numerator product 1277 denominator product 1040 all clean contact products 334
+exact synthetic quintic divisors and two rational gcd guards: OK
+
+--- dirk14-m4-rank-three-corefree-active-pole-exclusion ---
+README.md: OK
+replay.py: OK
+ActivePoleScalar.lean: OK
+replay.log: OK
+lean.log: OK
+split 1237: 30 exact linear resultants, product 77
+split 1361: 30 exact linear resultants, product 1331
+
+--- dirk14-m4-rank-three-corefree-exactly-five-heads ---
+README.md: OK
+replay.py: OK
+ContactRatio.lean: OK
+replay.log: OK
+lean.log: OK
+split 1237: [108, 1182, 115, 871, 571, 490], product 1182
+split 1361: [2, 123, 215, 1180, 592, 975], product 526
+
+--- dirk14-m4-rank-three-corefree-two-core-exclusion ---
+README.md: OK
+replay.py: OK
+QuarticFactor.lean: OK
+replay.log: OK
+lean.log: OK
+1237 (748, 43, 1087)
+1361 (954, 661, 1335)

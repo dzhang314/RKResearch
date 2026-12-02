@@ -1,0 +1,38 @@
+# Standalone exact real DIRK14 receipt
+Scope: unsaturated invisible nonzero-pool constant L; bounded affine residual, not a full width exclusion.
+$ python3 -B replay.py
+202751 generic/fixed-A≠0/fixed-A=0 [180, 720, 900] lead T/H/D; H,D resultant; fixed constant-L norm/value products: [191698, 71245, 193242, 6666, 33154, 99084]
+202751 T,H residual gcd counts (diagnostic, not an exclusion) {19: 180}
+202987 generic/fixed-A≠0/fixed-A=0 [180, 720, 900] lead T/H/D; H,D resultant; fixed constant-L norm/value products: [198794, 169703, 53595, 35202, 170518, 2011]
+202987 T,H residual gcd counts (diagnostic, not an exclusion) {19: 180}
+$ python3 -B replay_flint.py  # python-flint 0.9.0, independent multivariate arithmetic
+202751 independent multivariate FLINT [180, 720, 900] [191698, 71245, 193242, 6666, 33154, 99084]
+202987 independent multivariate FLINT [180, 720, 900] [198794, 169703, 53595, 35202, 170518, 2011]
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+$ lean -j1 FifthClean.lean
+'RKResearch.DIRK14.M5.FifthClean.physicalFifthDiagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.FifthClean.firstActiveSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.FifthClean.diagonalTimesRead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.FifthClean.cancelPairedSlots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.FifthClean.numeratorOfHeadConstraint' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+$ lean -j1 FifthClean.lean
+'RKResearch.DIRK14.M5.FifthClean.physicalFifthDiagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.FifthClean.firstActiveSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.FifthClean.diagonalTimesRead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.FifthClean.cancelPairedSlots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.FifthClean.numeratorOfHeadConstraint' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+$ lean -j1 FifthClean.lean
+'RKResearch.DIRK14.M5.FifthClean.physicalFifthDiagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.FifthClean.firstActiveSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.FifthClean.diagonalTimesRead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.FifthClean.cancelPairedSlots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.FifthClean.numeratorOfHeadConstraint' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+$ lean -j1 FifthClean.lean
+'RKResearch.DIRK14.M5.FifthClean.physicalFifthDiagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.FifthClean.firstActiveSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.FifthClean.diagonalTimesRead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.FifthClean.cancelPairedSlots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.FifthClean.numeratorOfHeadConstraint' depends on axioms: [propext, Classical.choice, Quot.sound]

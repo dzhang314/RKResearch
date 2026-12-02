@@ -1,0 +1,8 @@
+$ python3 -B universal.py
+independent exact integer norm 101 25ba4783b3583f5248128f3f803edc2cad26332a24d3f46f6e2b066302b74ace
+$ python3 -B replay_stdl.py
+Selected final lines of the completed ordinary-Python run (exit 0):
+202751 through 194630 180 generic {'poleRows': 2880, 'poleDegree': 14400, 'quintic': 2880, 'rejected': 180} fixed {'poleRows': 540, 'poleDegree': 2700, 'quintic': 540, 'rejected': 2160}
+202751 verified final census plus Q/R gcd and third norm
+202987 through 193670 180 generic {'poleRows': 2880, 'poleDegree': 14400, 'quintic': 2880, 'rejected': 180} fixed {'poleRows': 540, 'poleDegree': 2700, 'quintic': 540, 'rejected': 2160}
+202987 verified final census plus Q/R gcd and third norm

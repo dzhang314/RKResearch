@@ -1,0 +1,54 @@
+exact repeated-prefix silent-sixth resultant identity: PASS
+202751: six fixed proper contacts; products [7061, 159199, 55337, 106759, 164370, 123663, 147751, 131912]
+202987: six fixed proper contacts; products [20874, 99245, 114385, 39960, 69713, 120524, 160151, 31295]
+README.md: OK
+replay.py: OK
+replay.log: OK
+SixthScalar.lean: OK
+lean.log: OK
+exact symbolic cubic, discriminant, next-debut, four primitive and cleared-row identities: OK
+characteristic-zero determinant valuation lower bounds [(4, 2, 3, 1), (4, 2, 3, 1)]
+split 1237 omitted root 184 gates [1223, 1111, 625, 141, 350]
+split 1237 omitted root 435 gates [1219, 279, 785, 28, 58]
+split 1237 omitted root 507 gates [626, 1026, 834, 455, 422]
+split 1237 omitted root 731 gates [979, 220, 765, 4, 331]
+split 1237 omitted root 803 gates [188, 1070, 856, 1236, 125]
+split 1237 omitted root 1054 gates [657, 856, 641, 157, 1117]
+affine-sixth products 1237 [1233, 187, 1039, 422, 498]
+split 1361 omitted root 228 gates [417, 447, 1215, 1142, 117]
+split 1361 omitted root 425 gates [469, 368, 687, 258, 1124]
+split 1361 omitted root 610 gates [1080, 440, 1223, 484, 46]
+split 1361 omitted root 752 gates [211, 1017, 54, 524, 1215]
+split 1361 omitted root 937 gates [1072, 1254, 639, 1169, 1108]
+split 1361 omitted root 1134 gates [288, 81, 30, 477, 1323]
+affine-sixth products 1361 [168, 1237, 496, 685, 269]
+README.md: OK
+replay.py: OK
+replay.log: OK
+RepeatedSeventhScalar.lean: OK
+lean.log: OK
+septic exact degree <=7 with leading coefficient -6594932344*t^6/25
+split 1237 fixed contact 184 unit resultant coefficients [176, 1115, 660, 302, 371, 615, 272]
+split 1237 fixed contact 435 unit resultant coefficients [718, 566, 1082, 147, 501, 32, 740]
+split 1237 fixed contact 507 unit resultant coefficients [16, 952, 358, 107, 1166, 622, 1154]
+split 1237 fixed contact 731 unit resultant coefficients [526, 942, 293, 578, 276, 167, 842]
+split 1237 fixed contact 803 unit resultant coefficients [759, 1023, 789, 516, 130, 997, 1213]
+split 1237 fixed contact 1054 unit resultant coefficients [726, 968, 220, 18, 728, 1022, 108]
+split 1361 fixed contact 228 unit resultant coefficients [646, 482, 26, 1307, 1153, 1070, 312]
+split 1361 fixed contact 425 unit resultant coefficients [529, 721, 694, 190, 253, 586, 491]
+split 1361 fixed contact 610 unit resultant coefficients [134, 543, 363, 310, 424, 415, 1295]
+split 1361 fixed contact 752 unit resultant coefficients [1036, 968, 636, 355, 462, 554, 411]
+split 1361 fixed contact 937 unit resultant coefficients [970, 1097, 519, 496, 485, 1162, 314]
+split 1361 fixed contact 1134 unit resultant coefficients [344, 356, 754, 403, 542, 871, 1321]
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+'RKResearch.DIRK14.M5.OutsideOverlap.leadingHull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.OutsideOverlap.leadingPrimitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+'RKResearch.DIRK14.M5.OutsideOverlap.leadingHull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.OutsideOverlap.leadingPrimitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'RKResearch.DIRK14.M5.OutsideOverlap.leadingHull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.OutsideOverlap.leadingPrimitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+'RKResearch.DIRK14.M5.OutsideOverlap.leadingHull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.OutsideOverlap.leadingPrimitive' depends on axioms: [propext, Classical.choice, Quot.sound]

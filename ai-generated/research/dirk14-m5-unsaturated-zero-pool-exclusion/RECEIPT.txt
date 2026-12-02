@@ -1,0 +1,46 @@
+split 1361: 105 fixed third-gate triples; product 1342
+split 1237: 105 fixed third-gate triples; product 1040
+dirk14-m4-rank-three-fifth-ingress: a7c482a359bf90d4b6b5319e69182263b02a69549e36042981e8ad58235e23e3
+exact rank-three fifth entry, third clock determinant and singular Gauss case passed
+dirk14-m4-zero-pool-clean-chronology: c60f65400bea8d4de79df026319b8d6894ff123cb2a75f21307a18a26332cc6f
+1361 ([228, 425, 610, 752, 937, 1134], 650, [1111, 732, 732, 729, 80], 944, [724, 625, 714, 831, 258], 1157, 1237)
+1237 ([184, 435, 507, 731, 803, 1054], 289, [344, 1093, 1093, 267, 591], 866, [609, 578, 749, 294, 370], 328, 1016)
+dirk14-m4-rank-three-zero-pool-fifth-exclusion: 70274622ea28e102926d2557ab7af5d95f7d64b08805864f542d8b376ce396d6
+split 202751: counts [600, 600, 600, 1800]; exact norm products [103796, 5603, 120788, 66226]
+split 202987: counts [600, 600, 600, 1800]; exact norm products [94418, 133554, 14116, 193487]
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+'RKResearch.DIRK14.M5.UnsaturatedZeroPool.mixedRefund' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.UnsaturatedZeroPool.quadraticAtMostTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.UnsaturatedZeroPool.affineDetected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.UnsaturatedZeroPool.forceInvisible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.UnsaturatedZeroPool.classCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.UnsaturatedZeroPool.thirdLawHomogeneous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+'RKResearch.DIRK14.M5.UnsaturatedZeroPool.mixedRefund' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.UnsaturatedZeroPool.quadraticAtMostTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.UnsaturatedZeroPool.affineDetected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.UnsaturatedZeroPool.forceInvisible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.UnsaturatedZeroPool.classCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.UnsaturatedZeroPool.thirdLawHomogeneous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'RKResearch.DIRK14.M5.UnsaturatedZeroPool.mixedRefund' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.UnsaturatedZeroPool.quadraticAtMostTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.UnsaturatedZeroPool.affineDetected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.UnsaturatedZeroPool.forceInvisible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.UnsaturatedZeroPool.classCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.UnsaturatedZeroPool.thirdLawHomogeneous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+'RKResearch.DIRK14.M5.UnsaturatedZeroPool.mixedRefund' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.UnsaturatedZeroPool.quadraticAtMostTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.UnsaturatedZeroPool.affineDetected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.UnsaturatedZeroPool.forceInvisible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.UnsaturatedZeroPool.classCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.UnsaturatedZeroPool.thirdLawHomogeneous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

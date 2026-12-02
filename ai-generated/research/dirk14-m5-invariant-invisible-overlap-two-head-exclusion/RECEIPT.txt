@@ -1,0 +1,26 @@
+$ bash replay.sh
+Singular for x86_64-Linux version 4.4.1 (44100, 64 bit) Jan 2025
+degree-six field ingress: D irreducible modulo 31 (Rabin)
+202751: six fixed proper places, degree 45/45 and coprime; leading products [93732, 66038]
+202987: six fixed proper places, degree 45/45 and coprime; leading products [51822, 74359]
+exact characteristic-zero gcd PASS
+$ lean 4.34.1 -j1 TwoHeadOverlap.lean
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+'RKResearch.DIRK14.M5.TwoHeadOverlap.syntheticCubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.TwoHeadOverlap.endpointAffine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.TwoHeadOverlap.powerRemainderStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+$ lean 4.35.0 -j1 TwoHeadOverlap.lean
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+'RKResearch.DIRK14.M5.TwoHeadOverlap.syntheticCubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.TwoHeadOverlap.endpointAffine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.TwoHeadOverlap.powerRemainderStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+$ lean 4.36.0 -j1 TwoHeadOverlap.lean
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'RKResearch.DIRK14.M5.TwoHeadOverlap.syntheticCubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.TwoHeadOverlap.endpointAffine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.TwoHeadOverlap.powerRemainderStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+$ lean 4.37.0-rc1 -j1 TwoHeadOverlap.lean
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+'RKResearch.DIRK14.M5.TwoHeadOverlap.syntheticCubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.TwoHeadOverlap.endpointAffine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.TwoHeadOverlap.powerRemainderStep' depends on axioms: [propext, Classical.choice, Quot.sound]

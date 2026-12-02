@@ -1,0 +1,4 @@
+characteristic zero: exact initial divisors, cubic resultants of degrees 62/62, exact final divisors, residual degrees 45/45
+degree-six field ingress: D irreducible modulo 31
+202751: six specializations of exact residuals, coprime degree 45/45, leading products (93732, 66038)
+202987: six specializations of exact residuals, coprime degree 45/45, leading products (51822, 74359)

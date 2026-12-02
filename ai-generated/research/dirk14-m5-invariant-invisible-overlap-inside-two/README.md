@@ -1,0 +1,57 @@
+# Real DIRK14 width 19: the degree-two invariant overlap cannot be at the common proper clock
+
+Use the [saturated invariant invisible overlap](../dirk14-m5-invariant-invisible-common-root-cost/README.md) of real width-19 terminal-one C(2), full-\(E_{11}\) \(M_5\) with \(k=1,z=2,F_4=U_f,f_5=4,0\ne d\in U_r\), nonzero pooled \(q\) and nonzero ordinary multiplier \(B\). Here assume \(J=\gcd(G,S)=x(x-r)\) with the actual overlap clock **\(\tau=r\)**, one of the six proper roots of \(D=L'_7/56\). This packet excludes this entire inside-overlap \(j=2\) face, not the degree-two outside overlap, degree three, or an unrestricted stage bound.
+
+The saturation gives \(m=13,\ B\propto x-r,\ G_0=D/(x-r),\ \deg S_0\le1\) with \(S_0=S/J\). At \(r\) there are **exactly two masked unequal amplitudes and one clean class, no unmasked head**. There is no other proper clean class, and at zero the actual clean origin and at most one active zero. At all nonterminal unmasked proper heads \(x\ne r\) one has the literal terminal equation
+\[
+                P_r(x)=\gamma S_0(x)w(x),\qquad
+                P_r=D/(429(x-r)),\quad \gamma\ne0.                \tag{1}
+\]
+Here \(S_0\) is a nonzero polynomial of degree at most one, and it is **not** assumed to vanish at \(r\). The regular proper unmasked head clocks are distinct (the actual terminal is not in the tested first seven). At the proper clean class \(r\), no head amplitude \(w\) is assigned to it. If the marked mask row at \(r\) is earlier, these are two literal classes at the same numeric clock but **different scalar evaluations** in the compensated bank.
+
+We use the genuine compensated forward bank of [the common-origin proof](../dirk14-m5-invariant-invisible-overlap-common-origin/README.md), §1, including its actual grade-eight scalar leak. It retains the later marked amplitude at \(r\), with effective \(w'=w-w_{\rm early}H\ne0\) there, and removes the earlier amplitude and the other mask only for tested linear quantities. The marked scalar evaluation is always zero; the actual unmasked clean evaluation is the usual scalar value. At any actual active zero, all anchored scalar evaluations, and \(H_8=L_6+L_7\), vanish. The first part of the same proof shows that if first five are distinct and active they have exactly one silent fourth \(\xi_0\in\{0,r\}\) and the genuine zero fifth diagonal, using scalar degree six in the five-site derivative cut. The [outside-overlap four-site cut](../dirk14-m5-invariant-invisible-overlap-outside-two/README.md), §1, also transfers: when fourth is ordinary, none of the first four may be silent. None of those two small scalar-functional assertions used a terminal fit or visibility.
+
+## 1. The actual clean class cannot be among the first five
+
+If the actual clean class is at one of the first four, there are at most three earlier active distinct numeric labels. The true \(N(w'x^j)\) reads for \(j=0,1,2\) at its zero \(w\) kill every earlier tap by Vandermonde. This applies even if one earlier donor is marked at the **same** clock \(r\): the earlier donor labels are distinct from each other, and the clean's diagonal entry multiplies a zero head input. The remaining scalar reads give incompatible diagonals \(r/2,r/3\), so this is impossible.
+
+If the actual clean class is fifth, choose the anchored scalar \(x\) times the hull of the earlier **ordinary proper** clocks. Its actual input is zero at the older silent rows, and its value at the clean fifth is nonzero (no earlier ordinary head at \(r\)); the degree at most five pure commutator vanishes after four older distinct active observations. Thus its true original earliest diagonal is zero. If fourth is ordinary, the stronger four-site cut forces all four old sites ordinary, so the old nested dormant-fifth contact would give \(r=x_4\), which is false. If fourth is silent and another earlier site is silent, the fifth anchored \(x\,dx\) scalar quadrature sees only two ordinary proper donors, contrary to positivity on the square of their degree-two hull (actual scalar grade at most six). Thus fourth is the only silent site and there are exactly three ordinary proper donors before the clean.
+
+The true row on \(x\,dx\) through degree five gives the fixed Gaussian hull
+\[
+            T=x^3-\frac{12}{7}r x^2+\frac67 r^2x-\frac4{35}r^3 .
+\]
+As in the [outside-overlap clean fifth calculation](../dirk14-m5-invariant-invisible-overlap-outside-two/README.md), §3, the head-scaled incoming row on all four active sites is a nonzero multiple of their highest divided difference. Thus at any of the three ordinary Gaussian nodes \(x_i\),
+\[
+                w(x_i)\propto \frac{x_i}{(x_i-\xi_0) R(x_i)},\qquad
+                R(x)=\int_0^r u\,\frac{T(u)-T(x)}{u-x}\,du .
+\]
+Each indicated denominator is nonzero: the row coefficient at the active head is nonzero, the ordinary scalar \(x_i\ne0\), and the ordinary labels are distinct from the silent donor. This remains true if the marked donor's clock equals the **receiving** clean clock, since it is still a distinct donor from each of the Gaussian nodes and carries zero scalar input.
+
+If \(\xi_0=0\), equation (1) forces \(P_r R\) to have remainder of degree at most one modulo the fixed \(T\). But its quadratic coefficient is nonzero at all six \(r\). If \(\xi_0=r\) (marked fourth), multiply (1) by \(x-r\) to see that \(D R\bmod T\) is proportional to \(x S_0(x)\), a quadratic with zero constant term. Its fixed remainder has nonzero constant term at all six \(r\). The two guards are checked independently over both split primes in the replay. This proves there is no clean class in the first five.
+
+## 2. Through sixth if fourth is an actual active zero
+
+The first five are distinct and active, with exactly one silent fourth \(\xi_0\). The old [first-five scalar contacts](../dirk14-m4-corefree-first-five-exclusion/README.md), §1, therefore hold with proper fifth \(t\ne0\) and normalized ordinary \(X=x/t\): the first three ordinary roots are \(C_3\), \(C_4=(X-1)C_3\), and \(\widehat w\propto (x-\xi_0)w/x\) reads \(Q=J[X C_3]/X\) on all four ordinary points. All proved real guards for \(L\), distinct ordinary labels, and simultaneous sixth factors \(A_1,A_2\) carry over as in the common-origin proof. The head polynomials in the two sixth anchors have the factor \(x-\xi_0\), since both the input and scalar ideal vanish at first silent. If a second silent is sixth, both inputs and scalar ideals vanish there too, so \(A_1=A_2=0\) at its dimensionless clock, impossible because their only guarded real common root is \(X=1\) for \(L=5/3\), not a separate silent clock.
+
+When \(\xi_0=0\), the effective head on ordinary points is a common scaling of \(w\). Thus (1) gives the **affine quintic** scalar fit \(P_r(tX)/t^5=(e X+f)\widehat w(X)\) on all four ordinary first-five nodes. The fitted affine can have zero slope, which the actual coefficient comparisons and resultant in the [old affine sixth](../dirk14-m4-corefree-affine-sixth-exclusion/README.md), §§2–4, handle (they solve for the two fit coefficients without requiring \(e\ne0\)). A regular fresh sixth obeys the same fit and is excluded by its \(E,F,G\) scalar certificate. A clean sixth at \(r\) has zero diagonal from the true grade-five hull commutator, its scalar input proper and nonzero at this fresh label. It is the old dormant case \(D_5(L)=0\) and is excluded by the old first-five \(E,F\) coprimality with \(D_5\). The marked amplitude at \(r\), if first occurring in the retained bank at sixth, was instead the second silent and has already been excluded. These exhaust the \(\xi_0=0\) case.
+
+## 3. Through seventh if fourth is the marked overlap
+
+When \(\xi_0=r\), formula (1) on ordinary proper nodes instead becomes exactly the degree-six derivative fit
+\[
+                 D(t X)=\Sigma(X)\widehat w(X),\qquad
+                         \Sigma(X)\propto tX\,S_0(tX),\
+                         \deg\Sigma\le2 .
+\]
+This is the [old all-active seventh scalar certificate](../dirk14-m4-all-active-seventh-exclusion/README.md), with \(\Sigma(0)=0\) and with the effective head value used only at the ordinary proper nodes. A second silent sixth (actual active zero) is excluded by the \(A_1,A_2\) gate above.
+
+If sixth is the proper clean \(r\), its numeric clock equals the **old marked** clock, not one of the four old ordinary proper clocks. The scalar anchor \(x C_4(x/t)\) has actual value zero at the marked donor by compensation, but nonzero at the ordinary clean receiver at \(r\). It genuinely refunds its diagonal using the five distinct older active labels, exactly as at an ordinary fresh node. Its no-head-value case gives the same \(D_5(L)=0\) as the old dormant sixth, and \(D(r)=0\) is fixed. The old all-active-seventh dormant-sixth certificate uses just that fixed \(D\)-root, the prior four true \(\Sigma\widehat w\) fits, and the paid scalar shape. It rejects this sixth without a fit assumption at an unmasked head at \(r\) (there is none).
+
+If sixth is regular proper (the only remaining possibility), its anchor pays the same fresh active fit \(u(L)\) and the old two terminal equations \(E,F\), as in the [common-origin seventh proof](../dirk14-m5-invariant-invisible-overlap-common-origin/README.md), §3. The old characteristic-zero leakage guard and nonzero formal seventh Sylvester determinant apply to that scalar data. At an ordinary seventh, whether it is fresh regular or the clean \(r\) still sharing the **marked** clock, the degree-six anchor \(x C_5(x/t)\) is zero on the whole actual prior prefix (the mask is scalar-silent) and nonzero at that ordinary seventh. The pure commutator at the marked older row removes the true head factor \(x-r\) because the cleared \(H_8\) scalar line is zero there; the other five older rows have the fixed nonzero ordinary scalar leakage minor. Thus the actual diagonal is zero exactly as in the common-origin proof. Both primitive outputs vanish through seventh. Applied at the clean \(r\), the numerical pure head itself is zero, as required; the regular value of \(\Sigma\widehat w\) does not have to be inferred from a division by \(x-r\). In the two scalar eliminants \(D(r)=0\) and the actual primitive and corrected primitive are zero there, so they vanish there also. At a regular seventh they vanish by the true scalar and terminal fit; at a second silent seventh (active zero), they vanish because both residual head multipliers and \(\Sigma(0)\) are zero, as already proved in the common-origin argument. In each case this seventh clock is distinct from the roots of the stripped **ordinary** hull \(C_5\), even if it equals the earlier marked clock. Thus the nonzero fixed Sylvester guard excludes every seventh.
+
+This exhausts the inside \(j=2\) chart. The proof did not assume the proper clean was distinct numerically from both actual mask amplitudes; it used the original physical distinction and the genuine cleared scalar input to pay its pivot.
+
+## Replay
+
+Run `python3 -B replay.py`, `lean -j1 InsideOverlap.lean`, and `sha256sum -c SHA256SUMS`. The fixed degree-two and constant coefficient products in the distinct splitting reductions are \((106759,140754)\) modulo \(202751\), and \((39960,51269)\) modulo \(202987\). The linked affine-sixth and all-active-seventh scalar certificates and their replays are separate. The new stock Lean file checks the denominator-free terminal cancellation, not the full rooted chronology.

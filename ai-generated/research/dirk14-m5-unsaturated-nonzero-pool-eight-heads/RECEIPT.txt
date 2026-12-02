@@ -1,0 +1,57 @@
+split 202751: 42 reflected no-doubling guards, product 95333
+split 202987: 42 reflected no-doubling guards, product 166088
+dirk14-m4-rank-three-corefree-anchored-quartic: d3f7c483b73ba41bd71e8f0c77d386519c7b6cf033e654513b110ab36e87b2a2
+split 1237: all 90 quartic/clean-contact determinants nonzero; product 582
+split 1361: all 90 quartic/clean-contact determinants nonzero; product 798
+dirk14-m4-rank-three-corefree-omitted-clock: 95f3ce9c12e44666c346f849ccfd7d34bcdeed9a4c880a4af91dd6f32273f8cc
+split 1237: 30 nonzero forward and reflected quartic contacts; product 1036
+split 1361: 30 nonzero forward and reflected quartic contacts; product 1195
+dirk14-m4-rank-three-corefree-exactly-five-heads: 5fb8d97d6fe665173cc5ec89ac0d8ed43ef2233939ad04a5da766cf872a0cba7
+split 1237: [108, 1182, 115, 871, 571, 490], product 1182
+split 1361: [2, 123, 215, 1180, 592, 975], product 526
+dirk14-m4-rank-three-corefree-two-core-exclusion: c94bab2a10045165b2fe8e9ccdee052eaa2cd7e617013bd038cadb85a634d9da
+1237 (748, 43, 1087)
+1361 (954, 661, 1335)
+dirk14-m4-rank-three-corefree-active-pole-exclusion: 2f031580e4693d1d93a9f5c000d5011a35ceaa6b9f37bdfafe88cc5b551e9639
+split 1237: 30 exact linear resultants, product 77
+split 1361: 30 exact linear resultants, product 1331
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+'RKResearch.DIRK14.M5.UnsaturatedNonzeroPool.constantClash' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.UnsaturatedNonzeroPool.overlapCollapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.UnsaturatedNonzeroPool.signedAffineRead' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK14.M5.UnsaturatedNonzeroPool.residueNumerator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK14.M5.UnsaturatedNonzeroPool.firstTwoContact' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+'RKResearch.DIRK14.M5.UnsaturatedNonzeroPool.constantClash' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.UnsaturatedNonzeroPool.overlapCollapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.UnsaturatedNonzeroPool.signedAffineRead' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK14.M5.UnsaturatedNonzeroPool.residueNumerator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK14.M5.UnsaturatedNonzeroPool.firstTwoContact' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'RKResearch.DIRK14.M5.UnsaturatedNonzeroPool.constantClash' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.UnsaturatedNonzeroPool.overlapCollapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.UnsaturatedNonzeroPool.signedAffineRead' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK14.M5.UnsaturatedNonzeroPool.residueNumerator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK14.M5.UnsaturatedNonzeroPool.firstTwoContact' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+'RKResearch.DIRK14.M5.UnsaturatedNonzeroPool.constantClash' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.UnsaturatedNonzeroPool.overlapCollapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.DIRK14.M5.UnsaturatedNonzeroPool.signedAffineRead' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK14.M5.UnsaturatedNonzeroPool.residueNumerator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK14.M5.UnsaturatedNonzeroPool.firstTwoContact' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,12 @@
+module
+
+import ERK12WidthEighteenCyclicDormantCubicHull
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check CyclicPaidCubicProfile.dormant_hull_moments
+#print axioms CyclicPaidCubicProfile.dormant_hull_moments
+#check CyclicActualHeadFrame.dormant_clocks_card_eq_sites
+#print axioms CyclicActualHeadFrame.dormant_clocks_card_eq_sites
+#check CyclicActualHeadFrame.dormant_cubic_site_bounds
+#print axioms CyclicActualHeadFrame.dormant_cubic_site_bounds

@@ -1,0 +1,5 @@
+# Residual-null living sites are distinct original dormant coordinates
+
+In the actual visible cyclic width-eighteen minimum-sextic case, each original nonzero-weight coordinate with first-residual coefficient zero has zero genuine head and is outside the literal invariant core. Consequently every actual sextic pure vector vanishes there. More generally two different off-core, head-zero original coordinates cannot share one abscissa: they would agree on the scalar polynomial vectors and the whole actual pure fifth space, violating the genuine onto restriction to their entire physical clock fibre. Comparing with the original origin proves that every nonorigin dormant living site has nonzero ordinary clock.
+
+The three endpoints and fresh importer passed on Lean 4.36.0 with standard axioms only, 2.051s/1.168s. Harmless unused-variable and compatibility alias lints are recorded without changing the verified bytes. The real property is proved over any characteristic-zero field here. This packet imposes neither an exact zero-count nor an assumption that active clocks are globally distinct.

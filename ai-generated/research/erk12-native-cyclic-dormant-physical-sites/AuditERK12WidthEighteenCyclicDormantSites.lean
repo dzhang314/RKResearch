@@ -1,0 +1,12 @@
+module
+
+import ERK12WidthEighteenCyclicDormantSites
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check actual_cyclic_dormant_pure_sixth
+#print axioms actual_cyclic_dormant_pure_sixth
+#check actual_cyclic_off_core_head_zero_clock_injective
+#print axioms actual_cyclic_off_core_head_zero_clock_injective
+#check actual_cyclic_dormant_nonorigin_clock_ne_zero
+#print axioms actual_cyclic_dormant_nonorigin_clock_ne_zero

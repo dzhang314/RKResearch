@@ -1,0 +1,7 @@
+actual F8 nonliteral row: y, theta, mu, Jtheta/Jone 3/2 2 38/5 -28
+true rooted sources: 17 low, eligible counts [20, 28, 47, 83, 142] cumulative ranks [3, 5, 7, 8, 9]
+actual 11 scalar weights, degree 11 exact, gap/abs(mu) bounded 33/1000 1020006123298698967929403/95016020251706935359168960
+actual 31 reverse words through four including constant; quadratic honest, real five-feature solve
+23 raw -> 20 strict distinct physical rows; 3 literal folds and genuinely separate primal 1
+two literal exact through-10 original tree counts [1205, 1205] next first original failure [[][][][][[][][][][]]]
+next exact rational residual -12305065545339049749082116525134304512659/10203737725103281690661813464405401263489280000

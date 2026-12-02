@@ -1,0 +1,8 @@
+module
+
+import ERK12WidthEighteenCyclicGradedTrace
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check actual_minimum_cyclic_graded_active_scalar_trace
+#print axioms actual_minimum_cyclic_graded_active_scalar_trace

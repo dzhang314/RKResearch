@@ -1,0 +1,4 @@
+exact shifted Legendre L5/L6 orthogonality and gcd 1; six brackets
+target in pair: 25 positive, 5 negative
+target outside pair: 46 positive, 14 negative
+all 90 determinant absolute lower bounds exceed 1e-17 exactly

@@ -1,0 +1,47 @@
+# A clock-invariant width-eighteen chart at quartic rank four always aligns
+
+**Statement.** Let \((A,\mathbf b)\) be a strict ordinary order-twelve ERK tableau of width eighteen over a characteristic-zero field. Suppose its original pure ranks are \(\dim F_4=4\), \(\dim F_6=6\), and its actual \(\operatorname{Ann}(E_9)\) is invariant under multiplication by the original clock. Then it can be changed into a strict tableau of the same width and ordinary order whose first reflected residual is zero, while preserving the paid profiles up to a permutation. The claim is independent of whether the original first residual is a clock eigenrow. It is a written alignment theorem for this chart, not an unconditional stage bound or full Lean dispatcher.
+
+## 1. Use the clock-invariant numerical space to identify its exact equalities
+
+If the first reflected residual is already zero, nothing needs changing. Otherwise the native minimum nonaligned frame gives \(\dim E_9=16\), the measured forward clock steps from \(E_6\) through \(E_9\), and the established fibre lift from \(E_9\) to \(E_5\). The measured pure quintic rank is five. If \(F_4\) were invariant under clock multiplication, the native outgoing gain with \(j=4\) and the paid separation would give \(\dim F_5\ge4+\lfloor5/2\rfloor=6\). Thus \(F_4\) is not invariant, so the one-dimensional increase gives
+
+$$
+F_5=F_4+C_AF_4.
+$$
+
+On any clock fibre, \(C_A\) acts by its single scalar value. The exact clock-polynomial-plus-pure decomposition of \(E_5\) therefore lets every true \(E_5\) function on that fibre be matched by a true \(E_4\) column: match the scalar polynomial by its constant value there and replace the \(C_A F_4\) part by that scalar times its \(F_4\) source. Combining with the native lift, every true \(E_9\) column also has such an \(E_4\) match on any single clock fibre.
+
+By double annihilation and symmetry of the diagonal, invariance of \(\operatorname{Ann}(E_9)\) makes \(E_9\) itself invariant. The stage projection onto any one clock is a Lagrange polynomial in \(C_A\), so each such projection preserves \(E_9\). For any two \(E_9\) columns and any one fibre, choose the two \(E_4\) lifts just described. Their pointwise product is a true \(E_8\) column by the graded rooted-sum product rule. Project that product onto the fibre and sum these projections over the distinct clocks. The resulting true \(E_9\) column is precisely the product of the original two columns. Thus \(E_9\subset K^{18}\) is a unital coordinate subalgebra.
+
+For completeness, in a finite coordinate algebra over any field, identify two physical stages when every algebra element has equal entries there. For each class and each other class, some algebra element separates the two values. Translate and divide its nonzero difference to make a factor that is 1 on the chosen class and 0 on that other class. The product of these factors belongs to the algebra and is the exact chosen class indicator. Therefore the algebra is all functions constant on those classes. Its rank is their number. Here there are sixteen classes among eighteen stages, so either there are two disjoint classes of size two or there is one class of size three; all other classes are singletons. Each class is at one actual clock because the original clock column itself lies in \(E_9\). In the two-pair case the two clocks may agree.
+
+## 2. Classify the literal final two physical stages
+
+The final weight is nonzero by the native ordinary order-twelve width floor and zero-suffix cropping. If its clock is one, align by the native literal last row edit. More explicitly, for first residual \(\boldsymbol\ell^{\mathsf T}=\mathbf b^{\mathsf T}A-\mathbf b^{\mathsf T}(I-C_A)\), the literal final coordinate satisfies \(\ell_{18}=-b_{18}(1-c_{18})\). A live unit terminal thus has \(\ell_{18}=0\). Subtracting \(\boldsymbol\ell^{\mathsf T}/b_{18}\) from its incoming row is strict. The row is paid through \(E_{10}\), so this preserves every order-twelve numerical profile and the clocks. In the transpose output the actual correction is \(-\boldsymbol\ell^{\mathsf T}\), precisely canceling the whole first residual.
+
+Otherwise \(\ell_{18}\ne0\). Both \(\boldsymbol\ell^{\mathsf T}\) and \(\boldsymbol\ell^{\mathsf T}A\) are in \(\operatorname{Ann}(E_9)\), so stage 18 is in a nonsingleton class. If 17 is a singleton, the two annihilator rows are zero there; the latter coefficient is literally \(\ell_{18}A_{18,17}\), so \(A_{18,17}=0\). If \(b_{17}=0\), this is a dead stage, forbidden by the known field width floor. Otherwise its first residual coordinate gives \(c_{17}=1\), and the inert stage can be moved to the end and aligned by the same edit. These are the only branches in the proof where the original first residual is removed by a same-width row cancellation.
+
+* **Two disjoint pairs.** If 17 belongs to the same pair as 18, \(\mathbf e_{17}+\mathbf e_{18}\) is its true \(E_9\) indicator. The native paid terminal-pair crop would give impossible ordinary order eleven at width sixteen. Otherwise stage 17 is in the other pair and is its later member, since no later alternate mate is available. The two earlier representatives lie in the first sixteen. No argument used distinct numerical clocks for these two pairs.
+* **One triple.** Both 18 and 17 must belong to the triple by the singleton argument. Its unique remaining member \(i\) is in the first sixteen. The full \(E_9\) column space is exactly the image of copying the one retained stage \(i\) into both stages 17 and 18. In particular the vector \(\mathbf e_{17}+\mathbf e_{18}\) alone is **not** in \(E_9\) on this branch, and the terminal-pair crop is not applied to it. The annihilator is generated by \(D_x=\mathbf e_{18}^{\mathsf T}-\mathbf e_i^{\mathsf T}\) and \(D_z=\mathbf e_{17}^{\mathsf T}-\mathbf e_i^{\mathsf T}\), exactly the common-representative case of the native fold.
+
+## 3. The paid fold, including a common representative, rules out the nonunit remainder
+
+For either remaining arrangement, let \(S\) be the actual copy map from the first sixteen and \(B\) their strict prefix, with folded weights \(\mathbf w^{\mathsf T}=\mathbf b^{\mathsf T}S\). The two original contrasts can share the earlier coordinate, and both vanish on the copy image. Define
+
+$$
+\alpha\coloneqq\ell_{18},\qquad
+\beta\coloneqq\ell_{17},\qquad
+\kappa\coloneqq b_{17}-(b_{18}/\alpha)\beta,\qquad
+\boldsymbol{\eta}^{\mathsf T}\coloneqq D_z A S. \tag{1}
+$$
+
+As \(\alpha\ne0\), these are defined even if \(\beta=0\). The equality
+\(\boldsymbol\ell^{\mathsf T}=\alpha D_x+\beta D_z\) continues to hold with a common earlier mate: its coefficient there is \(-\alpha-\beta\). The copy image is exactly \(E_9\), proving ordinary order ten on the prefix. Original-minus-folded size-eleven weights equal \(\kappa D_z\boldsymbol{\Phi}_t(A)\) using the original paid first residual. For nonunary roots this is zero by the paid size-ten copying of each nontrivial factor; for unary roots it is precisely \(\kappa\boldsymbol{\eta}^{\mathsf T}\boldsymbol{\Phi}_u(B)\) on the size-ten child. The contrast underlying \(\boldsymbol{\eta}\) annihilates all true prefix sizes through nine. If \(\kappa=0\) from cancellation of folded masses, or if \(\boldsymbol{\eta}=0\), the prefix itself would satisfy ordinary order eleven, contrary to the known field floor. Neither cancellation implies that the original first residual vanishes.
+
+The formula
+\(\mathbf w^{\mathsf T}B-\mathbf w^{\mathsf T}(I-C_B)=-\kappa\boldsymbol{\eta}^{\mathsf T}\) follows because both original first residual and its advance kill the copy image, just as in the native pair fold. Hence at the literal retained terminal, if the weight were zero the defect coordinate would also be zero; truncate that row and append a strict paid clone with transferred earlier weight. If the weight were live but its clock one, again the defect coordinate would be zero and the retained terminal itself is a strict paid receiver. In either case the rank-one edit at that receiver restores the missing unary outputs at size eleven while keeping all numerical profiles through size ten. This contradicts the known order-eleven width-sixteen exclusion. Therefore \(w_{16}\), \(1-c_{16}\), and \(\eta_{16}\) are all nonzero.
+
+Now the exact hypotheses of the paid parallel argument are earned on either branch: the copy image \(E_9\), the rank-fifteen copied \(E_8\) whose inverse image is \(\ker\boldsymbol{\eta}^{\mathsf T}\), the exact size-eleven unary error, and the three measured numerical forward steps. Its three reflected rows and the paid penultimate repairs yield two live parallel retained stages of the same off-unit clock. The balanced column descends to original \(E_6\) by the two clock descents; the \(E_6F_5\) product forces those stages to agree on \(F_5\). The numerical fibre lift then makes them agree on \(E_9\), impossible for two different retained coordinates in the exact copy image. That proof does not require distinct pair clocks, distinct earlier representatives, or a nonzero sum of the final two folded weights.
+
+Consequently all remaining nonunit arrangements are impossible, leaving exactly the same-width alignment from step 2 (or the already-zero first residual). This covers all original invariant minimum-rank charts at \(F_4\) rank four. It says nothing about the potentially nonalgebraic invariant chart at \(F_4\) rank three.

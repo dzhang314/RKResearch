@@ -1,0 +1,5 @@
+{"stages":13,"p":9,"firstFailure":null,"processed":88,"basis":21}
+{"stages":13,"p":10,"firstFailure":10,"residual":155,"processed":89,"basis":22}
+{"stages":55,"p":20,"firstFailure":null,"processed":1134,"basis":74}
+{"stages":55,"p":21,"firstFailure":21,"residual":168,"processed":1135,"basis":75}
+Exact census, failing-tree re-evaluations, and independent exhaustive cross-checks passed.

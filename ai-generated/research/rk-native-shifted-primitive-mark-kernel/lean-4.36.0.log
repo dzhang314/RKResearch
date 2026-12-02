@@ -1,0 +1,21 @@
+RKFormalPrimitiveMarkKernel
+'RKResearch.Certified.Graded.NativeMoments.primitive_shifted_marks_detect_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.668s
+user	0m1.063s
+sys	0m0.537s
+AuditRKFormalPrimitiveMarkKernel
+RKResearch.Certified.Graded.NativeMoments.primitive_shifted_marks_detect_at.{u_1} {K : Type u_1} [Field K] [CharZero K]
+  {P : Polynomial K} {d : ℕ} (degree : P.natDegree ≤ d) {z : K} (nz : z ≠ 0) (m : ℕ)
+  (test :
+    ∀ (i : Fin (d + 1)), Polynomial.eval z (RKResearch.Certified.Graded.primitive (Polynomial.X ^ (m + ↑i) * P)) = 0) :
+  P = 0
+'RKResearch.Certified.Graded.NativeMoments.primitive_shifted_marks_detect_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.261s
+user	0m0.748s
+sys	0m0.505s

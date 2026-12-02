@@ -1,0 +1,8 @@
+module
+
+import RKFormalPrimitiveMarkKernel
+
+open RKResearch.Certified.Graded.NativeMoments
+
+#check primitive_shifted_marks_detect_at
+#print axioms primitive_shifted_marks_detect_at

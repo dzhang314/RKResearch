@@ -1,0 +1,3 @@
+original two-marker determinant, affine D and Y and their determinant exact Q(q) digest f95794be0344ef7e718769b953063825664a7e5476d91c9315f45a6aee1a9d12
+complete place 191 138 two-fourth block determinant 135 affine D,Y [149, 74] [181, 71] nonzero homogeneous slope determinant 50
+complete place 233 35 two-fourth block determinant 66 affine D,Y [226, 209] [143, 165] nonzero homogeneous slope determinant 180

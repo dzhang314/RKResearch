@@ -1,0 +1,2 @@
+all 15384 rational scalar coordinates, 2399 raw-to-shared rows and 553 nonempty identities verified
+exact integer quotient identities 1659 under one degree-eight modulus; integer product terms 30154

@@ -1,0 +1,4 @@
+641 raw coefficients, 384 projective rational representatives, 172 pilot representatives; zero index 172
+2399 roles, 676 identically zero, 1723 nontrivial; 553 canonical equations, 3029 field products, 30154 integer products
+largest common equation denominator exponent 29931 largest coefficient radix 30127
+uncompressed 1509063 6a4ac16b21a3ba229e08bdddfe7a35adbb997ca4c0db96fef3d51c85cc1e77d9

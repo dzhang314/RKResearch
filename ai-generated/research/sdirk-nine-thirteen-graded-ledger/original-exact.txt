@@ -1,0 +1,13 @@
+small 1 rank 1 pivots (0,) paid attachments 0
+small 2 rank 1 pivots (0,) paid attachments 1
+small 3 rank 2 pivots (0, 1) paid attachments 2
+small 4 rank 3 pivots (0, 1, 2) paid attachments 5
+large 9 exact independent 1 rows in full span 1 primitive 0 residuals 0
+large 8 exact independent 2 rows in full span 3 primitive 9 residuals 18
+large 7 exact independent 4 rows in full span 7 primitive 12 residuals 48
+large 6 exact independent 6 rows in full span 17 primitive 10 residuals 60
+large 5 exact independent 9 rows in full span 35 primitive 10 residuals 90
+actual height index, source tag 5 20 (7, 2, 0, 3, True) nonempty original scalar gates 32 188 unique atom hex upper bytes 5443232
+complete characteristic-zero ledger: symbolic source rows 2399 nontrivial normalized field gates 1816 distinct atoms 641 pilot atoms reused 188
+symbolic raw product entries 19844 normalized K products 8851 all integer-coefficient products 85501 largest radix exponent 30121 largest one scalar product count 243
+uncompressed canonical JSON bytes 19563738 SHA256 1c5d2dec7e8eb5fe287a42032b6314cb8b5a84e56a204bc546eb79959d05349e archive bytes 8297277

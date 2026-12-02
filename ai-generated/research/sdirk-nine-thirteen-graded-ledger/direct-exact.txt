@@ -1,0 +1,5 @@
+dense original row formulas reconstructed, including zero coordinates: 2399
+nontrivial sums over original atoms: 1816 actual multiplication readouts 81720
+15 integer abscissae per cubic coefficient; all eight seventh differences of the degree-at-most-six quotient vanish
+zero on all roots of D8 and C3; no residue specialization or rank assumption
+expanded source SHA256 1c5d2dec7e8eb5fe287a42032b6314cb8b5a84e56a204bc546eb79959d05349e

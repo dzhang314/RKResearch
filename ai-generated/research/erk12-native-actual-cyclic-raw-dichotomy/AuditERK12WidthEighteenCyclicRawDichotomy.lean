@@ -1,0 +1,10 @@
+module
+
+import ERK12WidthEighteenCyclicRawDichotomy
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check clock_head_reflect
+#check actual_minimum_cyclic_raw_mask_dichotomy
+#print axioms clock_head_reflect
+#print axioms actual_minimum_cyclic_raw_mask_dichotomy

@@ -1,0 +1,3 @@
+Exact normalized quartic polynomial identity, actual return and regular clock, and both unit/height pole factorizations.
+All original cardinal sums match the normalized four-atom coefficients in the true real degree-nine eighth field.
+The appended regular target was only a test of the scalar functions, not an actual ninth.

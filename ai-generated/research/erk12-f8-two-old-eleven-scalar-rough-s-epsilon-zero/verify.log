@@ -1,0 +1,11 @@
+true rank-two r actual row; all three fifth residual enclosures <1e-75
+actual r taps -1113.067683152 321.6293827932 0.01467685256379
+true donor rank [1, 2, 3] 0e-84
+true donor rank [1, 2, 4] 0.3803959341
+true donor rank [1, 3, 4] -463.5345752
+true donor rank [2, 3, 4] -273.8608605
+actual t 0.880646408732067 physical mass magnitude minimum 0.000494907852343
+original eight strict chronological rows, literal rough cubic defect with actual pooled p←s=0
+all 6 lower, 8 cubic, 16 fourth and 32 fifth actual word conditions verified on first five scalar labels
+true cubic frame rank six at t and seven at r, checked with literal row determinants
+actual L(Yd) at p is a/12 nonzero; Lω p write is exactly zero

@@ -1,0 +1,19 @@
+RKActiveCubicTapeData
+
+real	0m1.426s
+user	0m1.014s
+sys	0m0.402s
+AuditRKActiveCubicTapeData
+RKResearch.Certified.Graded.ERK12.WidthEighteen.ActiveCubic.headMatrix :
+  Fin 5 → Fin 4 → RKResearch.Certified.Arithmetic.IntegerTape.Tape
+RKResearch.Certified.Graded.ERK12.WidthEighteen.ActiveCubic.dormantMatrix :
+  Fin 5 → Fin 3 → RKResearch.Certified.Arithmetic.IntegerBivariateTape.Tape
+RKResearch.Certified.Graded.ERK12.WidthEighteen.ActiveCubic.coefficientRows (i : Fin 5) (j : Fin 4) :
+  RKResearch.Certified.Arithmetic.IntegerTape.Tape
+RKResearch.Certified.Graded.ERK12.WidthEighteen.ActiveCubic.outerReduced :
+  Fin 2 → RKResearch.Certified.Arithmetic.IntegerTape.Tape
+RKResearch.Certified.Graded.ERK12.WidthEighteen.ActiveCubic.outerBezoutConstant : ℤ
+
+real	0m0.634s
+user	0m0.441s
+sys	0m0.191s

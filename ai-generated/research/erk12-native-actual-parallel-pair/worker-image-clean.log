@@ -1,0 +1,7 @@
+ERKLastTwoPairImage
+'RKResearch.Certified.Graded.Reverse.terminalPairShape_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.Reverse.terminalPairCopy_clock_eigen' depends on axioms: [propext, Quot.sound]
+
+real	0m1.728s
+user	0m1.200s
+sys	0m0.512s

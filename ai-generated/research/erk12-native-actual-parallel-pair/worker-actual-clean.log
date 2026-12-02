@@ -1,0 +1,22 @@
+ERK12WidthEighteenParallelPair
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_paid_parallel_pair_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m4.000s
+user	0m1.668s
+sys	0m0.998s
+AuditERKLastTwoPairParallel
+'RKResearch.Certified.Graded.Reverse.terminalPairShape_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.Reverse.terminalPairCopy_clock_eigen' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.Reverse.exact_row_on_one_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.Reverse.terminalPairFold_three_reflected_lines' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_paid_parallel_pair_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.137s
+user	0m0.632s
+sys	0m0.499s

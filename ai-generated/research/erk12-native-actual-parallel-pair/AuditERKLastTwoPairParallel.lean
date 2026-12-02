@@ -1,0 +1,11 @@
+module
+import ERKLastTwoPairTripleAdjoint
+import ERK12WidthEighteenParallelPair
+
+open RKResearch.Certified.Graded.Reverse
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+#print axioms terminalPairShape_iff
+#print axioms terminalPairCopy_clock_eigen
+#print axioms exact_row_on_one_kernel
+#print axioms terminalPairFold_three_reflected_lines
+#print axioms actual_minimum_paid_parallel_pair_false

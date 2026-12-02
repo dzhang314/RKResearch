@@ -1,0 +1,9 @@
+ERKLastTwoPairTripleAdjoint
+'RKResearch.Certified.Graded.Reverse.exact_row_on_one_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.Reverse.terminalPairFold_three_reflected_lines' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.818s
+user	0m1.245s
+sys	0m0.516s

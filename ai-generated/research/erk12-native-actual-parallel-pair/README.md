@@ -1,0 +1,10 @@
+# Native final contradiction for two truly paid same-clock retained rows
+
+The modules retain the actual strict leading subset and the genuine original grade-eight paid vector.
+
+* ERKLastTwoPairImage: the checked original two-contrast annihilator is exactly the numerical condition of two original pair equalities. The statement allows a common earlier representative, so the same fold also represents a triple. Also, a folded diagonal eigenvector remains an eigenvector at every original copied coordinate.
+* ERKLastTwoPairTripleAdjoint: if actual prefixes copy through the appropriate grade and the copied lower grade contains the kernel of a paid row, all three reduced reflected adjoints are explicitly calibrated on that single row. This is an arbitrary-field statement and does not assume that the prefix has ordinary order p−1.
+* ERK12WidthEighteenParallelPair: in the actual characteristic-zero width-eighteen minimum-rank chart, an exact paired copy with two nonzero folded weights at the same clock cannot have its balanced column paid in grade eight. Two exact backward clock descents put the column in the actual original grade six. The genuine grade-twelve pure product forces the two rows to agree on all grade-five readouts, and the already reviewed fibre lift then makes the independently copied retained coordinates coincide at grade nine. The original first residual need not be an eigenrow; the two earlier representatives need not be distinct.
+* AuditERKLastTwoPairParallel: freshly imports and prints only standard axioms for all five public endpoints.
+
+Replay in this order. Lean 4.36.0 with unchanged default settings and no restored dependencies during the worker checks. The separate published written alignment argument earns the nonzero folded weights and actual balanced paid column through strict order-eleven repairs. This packet does not claim that the full chronology or those repairs are yet joined into a single native theorem, and does not assert a new numerical stage bound.

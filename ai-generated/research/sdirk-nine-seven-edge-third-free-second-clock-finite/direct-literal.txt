@@ -1,0 +1,2 @@
+literal degree-three probe tensor, 65 fresh 60x60 scalar determinants, and both fourth orientations against every full homogeneous quartic veto 233 [(2, 2), (6, 12), (8, 16), (16, 16), (28, 28)]
+literal degree-three probe tensor, 65 fresh 60x60 scalar determinants, and both fourth orientations against every full homogeneous quartic veto 1009 [(1, 2), (1, 2), (9, 18), (49, 49)]

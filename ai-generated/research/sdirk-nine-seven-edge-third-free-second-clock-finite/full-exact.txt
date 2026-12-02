@@ -1,0 +1,5 @@
+original trilinear and quartic-row degrees (T0,T1) [[2, 1], [2, 1], [2, 1], [7, 6], [2, 1], [2, 1]] [[2, 1], [2, 1], [2, 1], [8, 7], [1, 0]] Jacobian-free elimination cap 3690
+all original polynomial coefficients digest 0faf5b0d33a860c5c8cabf2f9aab8f352ef79e850a35c87c15782e0ce78ec353
+z=2, full 60-degree leading unit, simple eigenvalues, lambda2 E0^4 unit and original homogeneous quartic nonzero on all splitting degrees 233 [2, 6, 8, 16, 28]
+z=2, full 60-degree leading unit, simple eigenvalues, lambda2 E0^4 unit and original homogeneous quartic nonzero on all splitting degrees 1009 [1, 1, 9, 49]
+complete projective specialization data 2b73cbef18aaf240d19d1f22d7a4fba7d19ed905ea8fc28c134e9c92566f3549

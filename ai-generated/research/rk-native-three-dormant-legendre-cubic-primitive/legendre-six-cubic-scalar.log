@@ -1,0 +1,40 @@
+RKLegendreSixCubicPrimitiveGate
+RKLegendreSixCubicPrimitiveGate.lean:123:54: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+RKLegendreSixCubicPrimitiveGate.lean:123:54: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.degree_six_unit_moments_legendre_line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.real_three_dormant_cubic_primitive_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m7.567s
+user	0m2.704s
+sys	0m1.869s
+AuditRKLegendreSixCubicPrimitiveGate
+RKResearch.Certified.Graded.ERK12.WidthEighteen.degree_six_unit_moments_legendre_line.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] {P : Polynomial K} (pd : P.natDegree ≤ 6)
+  (zero : ∀ (k : Fin 6), Polynomial.eval 1 (RKResearch.Certified.Graded.primitive (Polynomial.X ^ ↑k * P)) = 0) :
+  ∃ a, P = Polynomial.C a * minimumLegendreSix K
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.degree_six_unit_moments_legendre_line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.real_three_dormant_cubic_primitive_ne_zero (T : Finset ℝ)
+  (three : T.card = 3) {P : Polynomial ℝ} (pn : P ≠ 0) (pd : P.natDegree ≤ 3)
+  (zero :
+    ∀ (k : Fin 6),
+      Polynomial.eval 1
+          (RKResearch.Certified.Graded.primitive (Polynomial.X ^ ↑k * (P * RKCert.Endpoint.nodalHull T))) =
+        0)
+  {x : ℝ} (hx : x ∈ T) : Polynomial.eval x (RKResearch.Certified.Graded.primitive (Polynomial.X * P)) ≠ 0
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.real_three_dormant_cubic_primitive_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.742s
+user	0m0.831s
+sys	0m0.719s

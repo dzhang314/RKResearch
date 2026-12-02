@@ -1,0 +1,10 @@
+module
+
+import RKLegendreSixCubicPrimitiveGate
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check degree_six_unit_moments_legendre_line
+#print axioms degree_six_unit_moments_legendre_line
+#check real_three_dormant_cubic_primitive_ne_zero
+#print axioms real_three_dormant_cubic_primitive_ne_zero

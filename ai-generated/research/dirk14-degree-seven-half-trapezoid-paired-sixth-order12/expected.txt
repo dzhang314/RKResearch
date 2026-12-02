@@ -1,0 +1,21 @@
+Exact live rank-five ninth at c=14/15; actual ten target reads, full feature row rank and live self.
+Exact dirty quotient eta=-14/69; its regular pure tenth contact has only the two inherited double roots.
+y=2/5: both actual old decoders pass; all 200 original trees; F4..F8=(1, 2, 4, 5, 7); nonzero lambda=-11620/2673.
+Exact rational thirteen-site quadrature through degree thirteen, all physical measured weights live.
+Actual 20-row lower triangular fold, both printed vectors, three-axis H/S flag and six raw pairings.
+Strict order-13 failure: original defect of c^2 A(c^9) in (14500,14501)/10^12.
+ordinary degree 1 cumulative 1
+ordinary degree 2 cumulative 2
+ordinary degree 3 cumulative 4
+ordinary degree 4 cumulative 8
+ordinary degree 5 cumulative 17
+ordinary degree 6 cumulative 37
+ordinary degree 7 cumulative 85
+ordinary degree 8 cumulative 200
+ordinary degree 9 cumulative 486
+ordinary degree 10 cumulative 1205
+ordinary degree 11 cumulative 3047
+ordinary degree 12 cumulative 7813
+All 7813 literal rooted conditions through order 12 are exactly satisfied.
+Degree 13: exact literal replay of 1301 trees with maximum root child size at most 6.
+Degree 14: exact literal replay of 1983 trees with maximum root child size at most 6.

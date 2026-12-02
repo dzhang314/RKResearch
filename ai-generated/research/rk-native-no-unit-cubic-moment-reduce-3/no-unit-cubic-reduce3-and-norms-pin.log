@@ -1,0 +1,21 @@
+RKNoUnitCubicMomentTapeReduce3
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.g_exact_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m6.050s
+user	0m5.461s
+sys	0m0.536s
+AuditRKNoUnitCubicMomentTapeReduce3
+RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.g_exact_3 :
+  (fun i =>
+      RKResearch.Certified.Arithmetic.IntegerTape.trim
+        (RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.gComputed3 i)) =
+    RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.gExact3
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.g_exact_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m0.926s
+user	0m0.540s
+sys	0m0.378s

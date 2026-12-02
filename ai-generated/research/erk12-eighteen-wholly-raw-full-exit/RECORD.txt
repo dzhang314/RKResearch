@@ -1,0 +1,1 @@
+exact duals for nonzero two clocks, zero second clock, and zero latest clock

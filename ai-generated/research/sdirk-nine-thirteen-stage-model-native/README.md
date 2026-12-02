@@ -1,0 +1,9 @@
+# A finite compressed-stage bank proves ordinary RKResearch order
+
+The [public module](../../lean/RKCert/ReviewedNative/StageAlgebraOrder.lean) starts the native proof of the [13-stage method](../sdirk-nine-thirteen-real-upper/README.md) with a general, reusable semantic lemma. It depends on the reviewed order predicate alone, not on the earlier order-nine necessity analysis or the size of the coefficient archive.
+
+For a model monoid, give a stage update, a unital multiplicative evaluation on physical stage coordinates, and an output functional. If evaluation intertwines the stage update with the actual RK matrix and the output with the actual ordinary weight vector, structural induction identifies its evaluation of every tree with the reviewed Butcher weight vector. A bounded bank consists of a leaf label and, when the combined order is in range, an attachment label with the correct order, forest factorial, and stage value. A second structural induction shows that every reviewed ordered tree in range is represented; no injectivity or enumeration of unordered isomorphism classes is assumed. Testing each label's elementary weight then gives precisely the native predicate <code>RKResearch.HasOrder</code>.
+
+The current module does not provide the concrete degree-24 arithmetic, real splitting, attachment table, or order-nine bank hypotheses for the 13-stage method. Those are separate and listed in the [native plan](../sdirk-nine-thirteen-real-upper-independent/NATIVE-PLAN.md).
+
+Replay with the project's full pinned Lean 4.36.0, its reviewed <code>RKResearch.OrderConditions</code> object and Mathlib dependencies on <code>PRIOR_PATH</code>: <code>bash native.sh FULL_LEAN PRIOR_PATH EMPTY_DIR</code>. The script runs the source and its fresh public consumer serially with a thirty-second cap apiece. No historical assumption or axiom is generated from the Python witness verifier.

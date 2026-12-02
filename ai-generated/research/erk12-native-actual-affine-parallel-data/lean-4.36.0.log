@@ -1,0 +1,44 @@
+ERK12WidthEighteenAffineParallelData
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_affine_parallel_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.218s
+user	0m1.593s
+sys	0m0.625s
+AuditERK12WidthEighteenAffineParallelData
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_affine_parallel_data.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} (floor : OrdinaryElevenNoWidthSixteen K)
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (no : ¬AlignedOrdinaryTwelveWidthEighteen K) {a d : Fin 16} (ad : a ≠ d) (θ : K) (choice : Fin 16 ⊕ K)
+  (anchors :
+    ∀ (t : RKResearch.FiniteRootedTree),
+      ↑t.order ≤ 5 →
+        RKResearch.Φ t A (RKResearch.Certified.Graded.Reverse.pairIn a) =
+          RKResearch.Φ t A (RKResearch.Certified.Graded.Reverse.pairIn d))
+  (graph :
+    ∀ v ∈ RKResearch.Certified.Graded.treeSpace A 9,
+      RKResearch.Certified.Graded.Reverse.linearTailCopy (RKResearch.Certified.Graded.Reverse.affineReadbackRow a d θ)
+          (RKResearch.Certified.Graded.Reverse.affineTailTerminalReadback a d choice)
+          ((RKResearch.Certified.Graded.prefixRestrict ⋯) v) =
+        v)
+  {μ : K} (μnz : μ ≠ 0) :
+  have P := RKResearch.Certified.Graded.Reverse.affineReadbackRow a d θ;
+  have T := RKResearch.Certified.Graded.Reverse.affineTailTerminalReadback a d choice;
+  have B := RKResearch.Certified.Graded.affineConjugate (RKResearch.Certified.Graded.prefixMatrix A ⋯) a d μ;
+  have w :=
+    RKResearch.Certified.Graded.affineConjugateWeights a d μ (RKResearch.Certified.Graded.Reverse.linearTailFold P T b);
+  have η :=
+    RKResearch.Certified.Graded.affineConjugateWeights a d μ
+      (RKResearch.Certified.Graded.Reverse.linearTailPenultAdvance A P);
+  (∀ (i j : Fin 16), i ≤ j → B i j = 0) →
+    RKResearch.HasOrder 10 B w →
+      RKResearch.Certified.Graded.Reverse.HasOnlyUnaryDefect 11 B w η (linearTailDiscrepancyCoefficient A b) →
+        AffineParallelData B w η
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_affine_parallel_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.423s
+user	0m0.843s
+sys	0m0.559s

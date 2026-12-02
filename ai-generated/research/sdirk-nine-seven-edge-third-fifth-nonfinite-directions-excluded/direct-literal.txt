@@ -1,0 +1,4 @@
+literal chart p01=1; exactly one finite fourth, fifth four-column rank 3, its unique omitted homogeneous fourth has p01=0 65537 3669 7 complete residue orbit degrees [1, 2]
+literal chart p01=1; exactly one finite fourth, fifth four-column rank 3, its unique omitted homogeneous fourth has p01=0 65537 3669 8 complete residue orbit degrees [5, 8]
+literal chart p01=1; exactly one finite fourth, fifth four-column rank 3, its unique omitted homogeneous fourth has p01=0 786433 744278 7 complete residue orbit degrees [1, 1, 1]
+literal chart p01=1; exactly one finite fourth, fifth four-column rank 3, its unique omitted homogeneous fourth has p01=0 786433 744278 8 complete residue orbit degrees [1, 1, 5, 6]

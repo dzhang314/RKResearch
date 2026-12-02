@@ -1,0 +1,6 @@
+original degree 3 factor divides complete Norm(z01) numerator; original slope and discriminant units at both full places
+original degree 13 factor divides complete Norm(z01) numerator; original slope and discriminant units at both full places
+complete forbidden and finite fourth sections 65537 3669 degree 3 residue orbit degrees [1, 2] finite rank-six unit norms [51495, 48808]
+complete forbidden and finite fourth sections 65537 3669 degree 13 residue orbit degrees [5, 8] finite rank-six unit norms [61495, 33171]
+complete forbidden and finite fourth sections 786433 744278 degree 3 residue orbit degrees [1, 1, 1] finite rank-six unit norms [285653, 771022, 677680]
+complete forbidden and finite fourth sections 786433 744278 degree 13 residue orbit degrees [1, 1, 5, 6] finite rank-six unit norms [401288, 711377, 438940, 267610]

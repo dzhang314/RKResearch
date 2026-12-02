@@ -1,0 +1,2 @@
+literal orientation ordinary six-prefix determinant and nonzero fourth contrast [[11088, 429], [-11088, 429]]
+literal orientation signed six-prefix determinant and nonzero fourth contrast [[-776160, 429], [776160, 429]]

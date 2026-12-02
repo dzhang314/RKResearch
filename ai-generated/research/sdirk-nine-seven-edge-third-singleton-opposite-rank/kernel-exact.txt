@@ -1,0 +1,2 @@
+7*marked−j*(T−2)*lambda7 as multiples of original lambda8 [(2, 3), (3, 1), (4, -1), (5, -3)] and formal four-hop commutator annihilates the scalar model
+four complete degree-eight coefficient list identities and elementary complementary-rank count

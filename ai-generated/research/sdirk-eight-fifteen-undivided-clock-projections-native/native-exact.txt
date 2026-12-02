@@ -1,0 +1,10 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'RKResearch.Certified.SmallProjectiveCubicCut.bezout_det_of_common_root' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.flow_pays' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.projection_zero' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.projection_at_legal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.true_finite_projection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

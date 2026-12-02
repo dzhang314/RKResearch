@@ -1,0 +1,9 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-two-proper-complete 5
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-short 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-raw15-fifth-closure 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-raw16-exclusion 9
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-proper-one-fit 7
+Verified 5 direct mathematical endpoint manifests and all entries.
+202751 120 complete ordered triples; leading, W, resultant, simplicity and exclusion guards: 79817 92783 111111 41638 136597 30547 153182 125923 74726 58317 73425
+202987 120 complete ordered triples; leading, W, resultant, simplicity and exclusion guards: 10739 98588 79522 147963 82650 188856 118821 193182 58779 72344 190287
+20 unordered fixed-clock triples: 3 cubics with one real root and 17 with three; 54 simple real candidates.

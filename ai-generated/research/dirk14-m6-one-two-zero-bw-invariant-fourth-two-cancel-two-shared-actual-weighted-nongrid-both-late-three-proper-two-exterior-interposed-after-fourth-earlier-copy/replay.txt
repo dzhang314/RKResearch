@@ -1,0 +1,16 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-two-exterior-interposed-after-fourth-last-copy 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-two-exterior-fourth-pivot-and-pure 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-two-exterior-first-copy-fourth 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-two-exterior-first-copy-middle 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-two-exterior-first-copy-first 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-two-exterior-ingress 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-first-gap-clock 8
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-outside-gap-exclusion 8
+Verified 8 direct mathematical endpoint manifests and all entries.
+Fixed characteristic-zero support bounds checked before valuation refunds.
+202751 0 360 complete cubic places; valuation, exceptional, leading and final padded norms: 112945 197276 161387 197276 195545 187616 104098 70268 39003
+202751 1 360 complete cubic places; valuation, exceptional, leading and final padded norms: 125218 44859 62464 86915 50762 581 41293 22229 91208
+202751 2 360 complete cubic places; valuation, exceptional, leading and final padded norms: 135464 78206 119383 21961 61233 25417 162876 198828 52004
+202987 0 360 complete cubic places; valuation, exceptional, leading and final padded norms: 107253 108148 25477 108148 55354 174104 9139 66652 83507
+202987 1 360 complete cubic places; valuation, exceptional, leading and final padded norms: 174120 155881 72435 116523 57589 111224 42569 15818 182144
+202987 2 360 complete cubic places; valuation, exceptional, leading and final padded norms: 100604 7698 47102 169365 131624 134959 177724 49280 141566

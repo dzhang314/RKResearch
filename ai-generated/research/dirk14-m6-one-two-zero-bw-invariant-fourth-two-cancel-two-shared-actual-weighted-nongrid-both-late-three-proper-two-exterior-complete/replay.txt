@@ -1,0 +1,9 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-two-proper-complete 5
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-two-exterior-remaining-placements 5
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-two-exterior-interposed-before-fourth-last-copy 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-two-exterior-interposed-before-fourth-earlier-copy 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-two-exterior-interposed-after-fourth-last-copy 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-two-exterior-interposed-after-fourth-earlier-copy 6
+Verified 6 direct mathematical endpoint manifests and all entries.
+Exact eta=2 dispatcher: 3 proper predecessors; before fourth and after fourth crossed with all positions of the first copy.
+In this guarded both-late nongrid chart eta=0 or 1, and i3=12 or 13; no unrestricted stage bound.

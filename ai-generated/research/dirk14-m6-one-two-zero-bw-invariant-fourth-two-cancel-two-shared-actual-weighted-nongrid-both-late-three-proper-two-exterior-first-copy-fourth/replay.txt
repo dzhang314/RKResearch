@@ -1,0 +1,7 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-two-exterior-first-copy-first 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-two-exterior-ingress 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-first-gap-clock 8
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-outside-gap-exclusion 8
+Verified 4 direct mathematical endpoint manifests and all entries.
+202751 360 complete cubic placements; pure pivot, two cubic leading and padded resultant norms: 4136 39814 89805 65935
+202987 360 complete cubic placements; pure pivot, two cubic leading and padded resultant norms: 73170 149621 5760 135896

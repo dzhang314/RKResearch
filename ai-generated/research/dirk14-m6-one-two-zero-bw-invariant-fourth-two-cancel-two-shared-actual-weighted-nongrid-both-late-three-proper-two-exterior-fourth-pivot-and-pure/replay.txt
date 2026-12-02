@@ -1,0 +1,17 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-two-exterior-first-copy-fourth 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-two-exterior-first-copy-middle 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-two-exterior-first-copy-first 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-two-exterior-ingress 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-first-gap-clock 8
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-outside-gap-exclusion 8
+Verified 6 direct mathematical endpoint manifests and all entries.
+202751 120 pure first exterior guard: two cubic leading coefficients and resultant norms: 79817 67282 111299
+202751 0 360 fourth-contact pivot: pure tap, cubic leading and resultant norms: 177130 178768 62024 76137
+202751 1 360 fourth-contact pivot: pure tap, cubic leading and resultant norms: 177130 172437 38685 102685
+202751 2 360 fourth-contact pivot: pure tap, cubic leading and resultant norms: 11798 23529 44776 140140
+202751 3 360 fourth-contact pivot: pure tap, cubic leading and resultant norms: 4136 39814 89805 65935
+202987 120 pure first exterior guard: two cubic leading coefficients and resultant norms: 10739 66968 195301
+202987 0 360 fourth-contact pivot: pure tap, cubic leading and resultant norms: 100818 143145 27038 5822
+202987 1 360 fourth-contact pivot: pure tap, cubic leading and resultant norms: 100818 107754 56769 47911
+202987 2 360 fourth-contact pivot: pure tap, cubic leading and resultant norms: 76054 93344 138386 75012
+202987 3 360 fourth-contact pivot: pure tap, cubic leading and resultant norms: 73170 149621 5760 135896

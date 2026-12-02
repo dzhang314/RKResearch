@@ -1,0 +1,20 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-two-exterior-interposed-before-fourth-last-copy 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-two-exterior-interposed-after-fourth-last-copy 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-two-exterior-fourth-pivot-and-pure 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-two-exterior-first-copy-fourth 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-two-exterior-first-copy-middle 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-two-exterior-first-copy-first 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-two-exterior-ingress 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-first-gap-clock 8
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-outside-gap-exclusion 8
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-two-exterior-both-early 6
+Verified 10 direct mathematical endpoint manifests and all entries.
+0 exact rational collision division: degree 24 -> 6.
+1 exact rational collision division: degree 24 -> 6.
+2 exact rational collision division: degree 24 -> 6.
+202751 0 360 complete places; primitives, sextic leading, quotient pivot and signed determinant norms: 16109 180796 97389 83963
+202751 1 360 complete places; primitives, sextic leading, quotient pivot and signed determinant norms: 16109 52708 88985 50719
+202751 2 360 complete places; primitives, sextic leading, quotient pivot and signed determinant norms: 161358 147928 17377 148858
+202987 0 360 complete places; primitives, sextic leading, quotient pivot and signed determinant norms: 58953 70793 165286 88038
+202987 1 360 complete places; primitives, sextic leading, quotient pivot and signed determinant norms: 58953 10747 144360 96833
+202987 2 360 complete places; primitives, sextic leading, quotient pivot and signed determinant norms: 23490 149709 119664 172431

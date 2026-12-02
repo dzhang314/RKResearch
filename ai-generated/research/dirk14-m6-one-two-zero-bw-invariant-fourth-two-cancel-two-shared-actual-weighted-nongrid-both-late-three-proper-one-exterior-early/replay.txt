@@ -1,0 +1,15 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-two-exterior-first-copy-fourth 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-raw16-exclusion 9
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-two-proper-complete 5
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-two-exterior-first-copy-first 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-two-exterior-ingress 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-first-gap-clock 8
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-outside-gap-exclusion 8
+Verified 7 direct mathematical endpoint manifests and all entries.
+Three original signed residuals exactly (X−P) times fixed rational cofactors.
+202751 0 240 complete fixed places; half/double, two true primitives and cofactor norms: 195516 191607 185328 154956 195251 76378
+202751 1 240 complete fixed places; half/double, two true primitives and cofactor norms: 12738 161644 55496 195724 72668 145302
+202751 2 120 complete fixed places; half/double, two true primitives and cofactor norms: 113847 164616 139192 90709 146359 34301
+202987 0 240 complete fixed places; half/double, two true primitives and cofactor norms: 88545 14054 51957 178899 59391 20752
+202987 1 240 complete fixed places; half/double, two true primitives and cofactor norms: 109829 68089 186790 100676 105767 49792
+202987 2 120 complete fixed places; half/double, two true primitives and cofactor norms: 161559 94868 177394 66704 184232 192025

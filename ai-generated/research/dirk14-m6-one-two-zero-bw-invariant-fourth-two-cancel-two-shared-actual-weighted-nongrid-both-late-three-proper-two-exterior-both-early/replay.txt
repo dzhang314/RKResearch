@@ -1,0 +1,5 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-two-exterior-ingress 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-proper-one-fit 7
+Verified 2 direct mathematical endpoint manifests and all entries.
+202751 120 ordered triples; cubic leading coefficients and resultant guard products: 79817 80926 99050 162113
+202987 120 ordered triples; cubic leading coefficients and resultant guard products: 10739 192849 101628 175441

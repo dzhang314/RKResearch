@@ -1,0 +1,10 @@
+Exact resultant: forbidden v numerator^4 times one square-free degree-56 factor
+Two real degree-56 roots; exact common primitive root by monic quadratic remainder
+Theta/x/y/sigma 0 -1 [1.84811159327827 +/- 6.80e-16] [2.53499160551742 +/- 2.89e-15] [1.90661619831283 +/- 3.36e-15] [2.15392778952180 +/- 4.56e-15]
+  live guards, 11 distinct strict rows, 3 original evaluation/primitive identities
+Theta/x/y/sigma 0 1 [1.84811159327827 +/- 6.80e-16] [2.53499160551742 +/- 2.89e-15] [-1.46341038001835 +/- 1.44e-15] [2.15392778952180 +/- 4.56e-15]
+  live guards, 11 distinct strict rows, 3 original evaluation/primitive identities
+Theta/x/y/sigma 1 -1 [2.07537159665480 +/- 2.72e-15] [1.18441437208474 +/- 2.08e-15] [0.886125324123334 +/- 4.52e-16] [0.423423897882639 +/- 8.14e-17]
+  live guards, 11 distinct strict rows, 3 original evaluation/primitive identities
+Theta/x/y/sigma 1 1 [2.07537159665480 +/- 2.72e-15] [1.18441437208474 +/- 2.08e-15] [-14.7336616534223 +/- 2.80e-14] [0.423423897882639 +/- 8.14e-17]
+  live guards, 11 distinct strict rows, 3 original evaluation/primitive identities

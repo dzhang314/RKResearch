@@ -1,0 +1,14 @@
+exact regular 3D cube: center displacement < 1e-150, contraction < 1e-49
+true 11-node mesh: min gap > .042, mixed live masses > 5.5e-9
+r, p, sixth: 0.474268726762842 0.582427864867937 0.904048753892207
+distinct W roots: 0.0735951610918969 0.333362548338988 0.656570795471854 0.904048753892207
+both mixed highest coefficients, actual r←t and sixth cross are strictly nonzero
+literal nine strict reverse rows 0,a,p1,s,p2,u,t,r,v; true rank six and all old/r/highest binds
+both actual v←s,u taps live; all 14 lower and 16 original fourth v continuations
+actual sixth s,u coefficients: 0.733180751349398 0.835339325613057
+actual v innovation on previous common kernel is nonzero: 0.00471243787835484
+full original reverse word replay: lower values through 3; true degree-4 RP2 and degree-5 RP3
+exact true forward dense C≤5, size-6 and prime-7 contacts, literal unary parent integral
+both old normalized folds and both literal endpoint rows give 20 separate strict primal rows
+independent original leaf-graft: 3047 audited through order 11; nonzero size-12 enclosures 1900
+first certified failed size-12 shape [[][][][][][[][][][][]]] defect -0.000282047128116953

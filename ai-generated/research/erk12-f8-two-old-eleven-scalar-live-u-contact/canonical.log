@@ -1,0 +1,12 @@
+exact 7D cube: center displacement < 1e-157, contraction <1e-40
+physical all-distinct signed mesh min gap > .058; min mass > 1.27e-7
+p,r,v,u: 0.599493750873665 0.495371722567819 0.913786016114279 1.24550171626740 true t: 1.49109565149536
+actual terminal A,B,C: 0.0716267356421981 0.303878296038212 0.657955709071931
+all original t/r roots and old shape live, terminal rank drops to one not zero
+rank-one causal order 5 6 7 original contact degrees 8,9; resultant 3.96032321826e-96
+rank-one causal order 5 7 6 original contact degrees 8,9; resultant 7.78017358266e-83
+rotated causal order 6 5 7 contact-free nonzero 7.64384713483e-11
+rotated causal order 6 7 5 contact-free nonzero -7.64384713483e-11
+rotated causal order 7 5 6 contact-free nonzero 1.65433711445e-10
+rotated causal order 7 6 5 contact-free nonzero -1.65433711445e-10
+all six fixed-mesh orders excluded for the actual canonical F8 contact; variable fibre not excluded

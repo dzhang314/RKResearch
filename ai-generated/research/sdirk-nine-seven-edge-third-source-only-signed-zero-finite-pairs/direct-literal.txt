@@ -1,0 +1,4 @@
+literal repeated-antiderivative sections, 72 signed coefficients at nominal match and all selected degrees at nonnominal x 233 [(170, 14), (2, 14), (7, 14)]
+literal repeated-antiderivative sections, 72 signed coefficients at nominal match and all selected degrees at nonnominal x 1009 [(554, 14), (2, 14), (7, 14)]
+all true projective lines, two fifth orientations and signed minors 9c058b5916de307c61d8548cd3168cd43d3d0f6707da0fd8471ad996be09be20
+nonnominal strict prefix, ten literal four-site collision fixtures 4802d6fca872b0146f2933ffe22228be49ba532e9cecf1fd5b684ba590adee02

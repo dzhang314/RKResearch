@@ -1,0 +1,1 @@
+exact collision determinant and diagonal gcd in Q[X] 1 two simple diagonal and ordered donor places, nonzero hull, three degree caps; 7 finite formal receipts

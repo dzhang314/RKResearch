@@ -1,0 +1,5 @@
+c collision: coefficient of other shift mu4((X-u)(X-v)(X-c)) is a field unit; two reductions [817, 152]
+original two-variable normalized six signed-zero rows (terms, sha256) 882 a7ee4d9c17d7f2730dd8101515eb6326a674fe726c999696a8603de24daa1c3d
+selected individual row y-degree caps at tau^0 / tau^1 [[2, 1], [2, 1], [2, 1], [2, 1], [2, 1]] cofactor caps 7,8; wedge 15; padded eta resultant 300
+complete 72 matrix entries at residue (ordered donor,generic x -> 2q) 1009 277 440 old equality with all individual polynomial coefficients, gcd 270 simple/quadruple base degrees 90 45
+complete 72 matrix entries at residue (ordered donor,generic x -> 2q) 233 85 86 old equality with all individual polynomial coefficients, gcd 270 simple/quadruple base degrees 90 45

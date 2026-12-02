@@ -1,0 +1,6 @@
+module
+import ERK12WidthEighteenCyclicRealQuietLivingFourExit
+#check RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.real_four_dormant_living_false
+#print axioms RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.real_four_dormant_living_false
+#check RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.real_length_three_quiet_living_false
+#print axioms RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.real_length_three_quiet_living_false

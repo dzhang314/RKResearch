@@ -1,0 +1,16 @@
+module
+
+public import RKCert.ReviewedNative.SDIRK9GradedActualChecks
+
+@[expose] public section
+
+namespace RKResearch.Certified.SDIRK9Graded
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 0
+
+def literalBack71Part04 : List Role := [.adjoint 7 1 0 1 7, .adjoint 7 1 0 1 8, .adjoint 7 1 0 1 9, .adjoint 7 1 0 1 10, .adjoint 7 1 0 1 11, .adjoint 7 1 0 1 12, .dualJoin 7 1 0 1 false 0, .dualJoin 7 1 0 1 false 1, .dualJoin 7 1 0 1 false 2, .dualJoin 7 1 0 1 false 3, .dualJoin 7 1 0 1 false 4, .dualJoin 7 1 0 1 false 5]
+
+theorem checkedBack71Part04 : literalBack71Part04.all casePaid=true := by decide +kernel
+
+end RKResearch.Certified.SDIRK9Graded

@@ -1,0 +1,4 @@
+ordinary archive ↔ bank: all 641 scalar labels and (7q+2)γ=1 match exactly
+all 169 graded-base entries give (7q+2)A=I+N in the primitive basis
+all 13 original trace-weight coordinates, 5 quadratic products/sums and the physical seed match
+all 13 row sums reconstruct the shifted coordinates; evaluation within each pair gives c=γ(1+h)

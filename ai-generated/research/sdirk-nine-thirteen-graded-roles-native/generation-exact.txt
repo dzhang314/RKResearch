@@ -1,0 +1,6 @@
+SDIRK9GradedActualSymbols 11934 6350ddda50524fe0821b6c45d01ba3ff8a8c47a8ce2b478679a3fb586db2542e
+SDIRK9GradedActualShares 9246 41e6744e8674cc51856da2d6d57a770a80f2636a343863ba36f8b56dd780f84d
+SDIRK9GradedActualPayment 52537 6b8d56fd25090fda2c8dcbd727bcd9b3619b19f0d7ff7aa251ff73db9a979772
+2399 distinct genuine coordinate roles recovered from dense matrices; universal scaling denominator 40320 per factor
+original dense roles 2399 by type {'Low': 238, 'Mid': 902, 'Src': 70, 'Back': 1189} heavy family pages 177 families 45
+verified original symbol, share, payment, and 224 scope/page/collector modules

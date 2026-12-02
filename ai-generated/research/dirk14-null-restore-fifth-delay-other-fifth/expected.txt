@@ -1,0 +1,4 @@
+All 35 original moving first-five scalar and marked reads are exact over Q(r,u).
+Actual separated fifth in ('.488', '.490') : all 72 original reads; zero seventh self, live eighth self and both distinct physical 1 rows.
+Actual separated fifth in ('.617', '.618') : all 72 original reads; zero seventh self, live eighth self and both distinct physical 1 rows.
+Two distinct simple roots of the same unsquared fifth-contact quadratic, with no scalar attachment inferred.

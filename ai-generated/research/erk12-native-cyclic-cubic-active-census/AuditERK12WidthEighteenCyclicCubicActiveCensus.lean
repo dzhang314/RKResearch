@@ -1,0 +1,8 @@
+module
+
+import ERK12WidthEighteenCyclicCubicActiveCensus
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check CyclicActualHeadFrame.paid_cubic_twelve_active_clocks
+#print axioms CyclicActualHeadFrame.paid_cubic_twelve_active_clocks

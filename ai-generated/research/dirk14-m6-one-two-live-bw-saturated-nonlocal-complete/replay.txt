@@ -1,0 +1,10 @@
+dirk14-m6-original-low-core-exits 8
+dirk14-m6-one-two-live-bw-saturated-nonlocal-support 6
+dirk14-m6-one-two-zero-bw-h3-headed-nonclass-cut 6
+dirk14-m6-one-two-zero-bw-h3-headed-two-cut-exits 7
+dirk14-m6-one-two-zero-bw-h3-saturated-complete 7
+dirk14-m6-two-two-live-bw-gram-formal-clean-profile 6
+Verified 6 direct mathematical endpoint manifests and all entries.
+dirk14-m6-one-two-live-bw-saturated-nonlocal-support: exact replay byte-matched
+dirk14-m6-one-two-zero-bw-h3-saturated-complete: exact replay byte-matched
+seven exact signed-cut amplitude models and two headless ordinary cancellations

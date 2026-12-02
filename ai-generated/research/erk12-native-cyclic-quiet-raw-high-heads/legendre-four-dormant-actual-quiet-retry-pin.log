@@ -1,0 +1,60 @@
+ERK12WidthEighteenCyclicQuietRawHighHeads
+ERK12WidthEighteenCyclicQuietRawHighHeads.lean:36:24: warning: This simp argument is unused:
+  Ne.symm i0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [coordinate, i0]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.dormant_clock_legendre_of_quiet_raw_origin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.real_quiet_raw_origin_length_ge_three_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.860s
+user	0m1.297s
+sys	0m0.558s
+AuditERK12WidthEighteenCyclicQuietRawHighHeads
+RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.dormant_clock_legendre_of_quiet_raw_origin.{u_1}
+  {K : Type u_1} [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (nonaligned : RKResearch.Certified.Graded.Reverse.firstSeed A b ≠ 0)
+  (noEigen :
+    ∀ (a : K),
+      (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.firstSeed A b) ≠
+        a • RKResearch.Certified.Graded.Reverse.firstSeed A b)
+  (escape :
+    ¬Submodule.map (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.back A b 1) ≤
+        RKResearch.Certified.Graded.Reverse.back A b 1)
+  {r : ℕ} {U : Submodule K (Fin 18 → K)} {w : Fin 18 → K} (M : CyclicActualHeadFrame A b r U w) (raw : b 0 = 0)
+  (quiet : RKResearch.Certified.Graded.Reverse.firstSeed A b 0 = 0) (x : K) (hx : x ∈ originalCyclicDormantClocks A b) :
+  Polynomial.eval x (minimumLegendreSix K) = 0
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.dormant_clock_legendre_of_quiet_raw_origin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.real_quiet_raw_origin_length_ge_three_false
+  {Aᵣ : Matrix (Fin 18) (Fin 18) ℝ} {bᵣ : Fin 18 → ℝ} (strict : ∀ (i j : Fin 18), i ≤ j → Aᵣ i j = 0)
+  (ho : RKResearch.HasOrder 12 Aᵣ bᵣ) (f6 : WidthPureRank Aᵣ 6 = 6)
+  (nonaligned : RKResearch.Certified.Graded.Reverse.firstSeed Aᵣ bᵣ ≠ 0)
+  (noEigen :
+    ∀ (a : ℝ),
+      (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock Aᵣ))
+          (RKResearch.Certified.Graded.Reverse.firstSeed Aᵣ bᵣ) ≠
+        a • RKResearch.Certified.Graded.Reverse.firstSeed Aᵣ bᵣ)
+  (escape :
+    ¬Submodule.map (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock Aᵣ))
+          (RKResearch.Certified.Graded.Reverse.back Aᵣ bᵣ 1) ≤
+        RKResearch.Certified.Graded.Reverse.back Aᵣ bᵣ 1)
+  {r : ℕ} (r3 : 3 ≤ r) {U : Submodule ℝ (Fin 18 → ℝ)} {w : Fin 18 → ℝ} (M : CyclicActualHeadFrame Aᵣ bᵣ r U w)
+  (raw : bᵣ 0 = 0) (quiet : RKResearch.Certified.Graded.Reverse.firstSeed Aᵣ bᵣ 0 = 0) : False
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.real_quiet_raw_origin_length_ge_three_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.598s
+user	0m0.958s
+sys	0m0.605s

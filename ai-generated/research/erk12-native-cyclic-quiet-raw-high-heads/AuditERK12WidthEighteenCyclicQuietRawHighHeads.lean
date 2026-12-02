@@ -1,0 +1,10 @@
+module
+
+import ERK12WidthEighteenCyclicQuietRawHighHeads
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check CyclicActualHeadFrame.dormant_clock_legendre_of_quiet_raw_origin
+#print axioms CyclicActualHeadFrame.dormant_clock_legendre_of_quiet_raw_origin
+#check CyclicActualHeadFrame.real_quiet_raw_origin_length_ge_three_false
+#print axioms CyclicActualHeadFrame.real_quiet_raw_origin_length_ge_three_false

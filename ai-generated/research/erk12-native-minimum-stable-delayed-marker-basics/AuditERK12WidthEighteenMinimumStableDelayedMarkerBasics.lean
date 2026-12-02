@@ -1,0 +1,9 @@
+module
+import ERK12WidthEighteenMinimumStableDelayedMarkerBasics
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+#check minimum_stable_delayed_exists_terminal_dual
+#print axioms minimum_stable_delayed_exists_terminal_dual
+#check minimum_stable_delayed_raw_pure_h_pools
+#print axioms minimum_stable_delayed_raw_pure_h_pools
+#check actual_living_unit_clock_marker_model
+#print axioms actual_living_unit_clock_marker_model

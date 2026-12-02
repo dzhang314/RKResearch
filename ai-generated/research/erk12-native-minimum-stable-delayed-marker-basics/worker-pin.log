@@ -1,0 +1,66 @@
+ERK12WidthEighteenMinimumStableDelayedMarkerBasics
+ERK12WidthEighteenMinimumStableDelayedMarkerBasics.lean:28:0: warning: automatically included section variable(s) unused in theorem `RKResearch.Certified.Graded.ERK12.WidthEighteen.minimum_stable_delayed_exists_terminal_dual`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ERK12WidthEighteenMinimumStableDelayedMarkerBasics.lean:73:0: warning: automatically included section variable(s) unused in theorem `RKResearch.Certified.Graded.ERK12.WidthEighteen.minimum_stable_delayed_raw_pure_h_pools`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ERK12WidthEighteenMinimumStableDelayedMarkerBasics.lean:153:15: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ERK12WidthEighteenMinimumStableDelayedMarkerBasics.lean:153:15: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.minimum_stable_delayed_exists_terminal_dual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.minimum_stable_delayed_raw_pure_h_pools' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_living_unit_clock_marker_model' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m13.135s
+user	0m2.951s
+sys	0m3.438s
+AuditERK12WidthEighteenMinimumStableDelayedMarkerBasics
+RKResearch.Certified.Graded.ERK12.WidthEighteen.minimum_stable_delayed_exists_terminal_dual.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} {t : Fin 18}
+  (D : MinimumAlignedDelayed A b t) :
+  ∃ ρ ∈ RKResearch.Certified.Graded.Reverse.annih (RKResearch.Certified.Graded.treeSpace A 6),
+    ρ t ≠ 0 ∧
+      RKResearch.Certified.Graded.Reverse.annih (RKResearch.Certified.Graded.treeSpace A 6) =
+        RKResearch.Certified.Graded.Reverse.back A b 4 ⊔ K ∙ ρ
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.minimum_stable_delayed_exists_terminal_dual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.minimum_stable_delayed_raw_pure_h_pools.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} (ho : RKResearch.HasOrder 12 A b)
+  (same :
+    RKResearch.Certified.Graded.zeroSpace A 5 ⊓ ghostSpace b = RKResearch.Certified.Graded.zeroSpace A 6 ⊓ ghostSpace b)
+  {v : Fin 18 → K} (mem : v ∈ RKResearch.Certified.Graded.zeroSpace A 5 ⊓ ghostSpace b) (a : K) :
+  RKResearch.Certified.Graded.ERK11BudgetFive.clockCharge (RKResearch.Certified.Graded.Reverse.quadraticSeed A b)
+      (RKResearch.Certified.Graded.reflectedClock A) v a =
+    0
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.minimum_stable_delayed_raw_pure_h_pools' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_living_unit_clock_marker_model.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0)
+  (ho : RKResearch.HasOrder 12 A b) {v : Fin 18 → K} (grade : v ∈ RKResearch.Certified.Graded.treeSpace A 6)
+  (anchor : v 0 = 0) (only : ∀ (i : Fin 18), b i ≠ 0 → RKResearch.Certified.Graded.nodes A i ≠ 1 → v i = 0) :
+  v - (42 * (RKResearch.Certified.Graded.row b) v) • unitSixModel A ∈ RKResearch.Certified.Graded.zeroSpace A 6
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_living_unit_clock_marker_model' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.894s
+user	0m0.914s
+sys	0m0.813s

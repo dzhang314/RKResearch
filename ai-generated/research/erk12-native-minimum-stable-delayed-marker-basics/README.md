@@ -1,0 +1,3 @@
+# Arbitrary terminal dual, stable raw pools, and a living unit marker model
+
+Delayed minimum rank earns a true terminal-reading complement to the four-dimensional original h bank, even when no weighted quintic has terminal read. Actual raw F5/F6 stability gives unlimited clock multiplication within the stable core, so every individual original h pool of such a true pure raw column vanishes, without a count of raw clock labels. An anchored true E6 vector whose ordinary living part is supported at unit has the same normalized XD model as a literal unit column; its raw part need not be supported at unit. Exact Lean 4.36.0 source/fresh 13.135s/2.894s; three standard-only endpoints.

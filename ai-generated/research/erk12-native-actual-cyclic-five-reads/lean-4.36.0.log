@@ -1,0 +1,53 @@
+ERK12WidthEighteenCyclicSmallPhysicalReads
+ERK12WidthEighteenCyclicSmallPhysicalReads.lean:110:4: warning: `push Not` made no progress at `h✝`
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_cyclic_short_fifth_annihilator_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_cyclic_five_physical_reads_onto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.902s
+user	0m2.086s
+sys	0m0.785s
+AuditERK12WidthEighteenCyclicSmallPhysicalReads
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_cyclic_short_fifth_annihilator_zero.{u_1} {K : Type u_1}
+  [Field K] {A : Matrix (Fin 18) (Fin 18) K} {b h : Fin 18 → K} [CharZero K]
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (nonaligned : RKResearch.Certified.Graded.Reverse.firstSeed A b ≠ 0)
+  (noEigen :
+    ∀ (a : K),
+      (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.firstSeed A b) ≠
+        a • RKResearch.Certified.Graded.Reverse.firstSeed A b)
+  (escape :
+    ¬Submodule.map (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.back A b 1) ≤
+        RKResearch.Certified.Graded.Reverse.back A b 1)
+  (ann : h ∈ RKResearch.Certified.Graded.Reverse.annih (RKResearch.Certified.Graded.treeSpace A 5))
+  (short : (RKResearch.Certified.Graded.HeadFiber.physicalSupport h).card ≤ 5) : h = 0
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_cyclic_five_physical_reads_onto.{u_1} {K : Type u_1}
+  [Field K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} [CharZero K]
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (nonaligned : RKResearch.Certified.Graded.Reverse.firstSeed A b ≠ 0)
+  (noEigen :
+    ∀ (a : K),
+      (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.firstSeed A b) ≠
+        a • RKResearch.Certified.Graded.Reverse.firstSeed A b)
+  (escape :
+    ¬Submodule.map (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.back A b 1) ≤
+        RKResearch.Certified.Graded.Reverse.back A b 1)
+  (S : Finset (Fin 18)) (small : S.card ≤ 5) (v : Fin 18 → K) :
+  ∃ u ∈ RKResearch.Certified.Graded.treeSpace A 5, ∀ i ∈ S, u i = v i
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_cyclic_short_fifth_annihilator_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_cyclic_five_physical_reads_onto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.329s
+user	0m0.909s
+sys	0m0.416s

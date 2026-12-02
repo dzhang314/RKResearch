@@ -1,0 +1,10 @@
+module
+
+import ERK12WidthEighteenCyclicSmallPhysicalReads
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check actual_minimum_cyclic_short_fifth_annihilator_zero
+#check actual_minimum_cyclic_five_physical_reads_onto
+#print axioms actual_minimum_cyclic_short_fifth_annihilator_zero
+#print axioms actual_minimum_cyclic_five_physical_reads_onto

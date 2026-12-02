@@ -1,0 +1,6 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'RKResearch.Certified.SDIRK9Graded.exists_archived_real_order_nine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.strictSDIRK_order_nine_exact_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.strictSDIRK_order_nine_isLeast_real' depends on axioms: [propext, Classical.choice, Quot.sound]

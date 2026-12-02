@@ -1,0 +1,4 @@
+module
+import RKNoUnitCubicSpecialX
+#check RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.exceptional_x_common_root_has_zero_slope
+#print axioms RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.exceptional_x_common_root_has_zero_slope

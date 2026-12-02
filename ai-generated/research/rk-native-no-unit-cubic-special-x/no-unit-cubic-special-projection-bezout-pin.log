@@ -1,0 +1,33 @@
+RKNoUnitCubicSpecialX
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.exceptional_x_common_root_has_zero_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m4.089s
+user	0m3.646s
+sys	0m0.428s
+AuditRKNoUnitCubicSpecialX
+RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.exceptional_x_common_root_has_zero_slope.{u_1}
+  {K : Type u_1} [Field K] [CharZero K] {x v : K}
+  (exception :
+    RKResearch.Certified.Arithmetic.IntegerTape.evaluate x
+        RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.exceptionallyZeroX =
+      0)
+  (f :
+    RKResearch.Certified.Arithmetic.Quartic.monicValue v
+        (RKResearch.Certified.Arithmetic.IntegerTape.evaluate x ∘
+          RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.monicTape) =
+      0)
+  (g :
+    RKResearch.Certified.Arithmetic.Quartic.value v
+        (RKResearch.Certified.Arithmetic.IntegerTape.evaluate x ∘
+          RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.gExact2) =
+      0) :
+  v + 5 - 6 * x = 0
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.exceptional_x_common_root_has_zero_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.119s
+user	0m0.646s
+sys	0m0.461s

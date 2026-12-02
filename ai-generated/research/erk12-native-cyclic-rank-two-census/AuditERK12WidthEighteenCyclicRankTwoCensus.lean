@@ -1,0 +1,9 @@
+module
+import ERK12WidthEighteenCyclicRankTwoCensus
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+#check actual_minimum_cyclic_residual_null_space
+#check CyclicActualHeadFrame.rank_two_sixth_weighted_band
+#check CyclicActualHeadFrame.rank_two_exact_physical_census
+#print axioms actual_minimum_cyclic_residual_null_space
+#print axioms CyclicActualHeadFrame.rank_two_sixth_weighted_band
+#print axioms CyclicActualHeadFrame.rank_two_exact_physical_census

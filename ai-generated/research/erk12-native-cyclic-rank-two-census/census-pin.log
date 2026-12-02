@@ -1,0 +1,73 @@
+ERK12WidthEighteenCyclicRankTwoCensus
+ERK12WidthEighteenCyclicRankTwoCensus.lean:88:8: warning: automatically included section variable(s) unused in theorem `RKResearch.Certified.Graded.ERK12.WidthEighteen.mem_originalCyclicQuietOffCoreSites`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_cyclic_residual_null_space' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.rank_two_sixth_weighted_band' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.rank_two_exact_physical_census' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.480s
+user	0m1.853s
+sys	0m0.631s
+AuditERK12WidthEighteenCyclicRankTwoCensus
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_cyclic_residual_null_space.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0)
+  (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (nonaligned : RKResearch.Certified.Graded.Reverse.firstSeed A b ≠ 0)
+  (noEigen :
+    ∀ (a : K),
+      (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.firstSeed A b) ≠
+        a • RKResearch.Certified.Graded.Reverse.firstSeed A b)
+  (escape :
+    ¬Submodule.map (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.back A b 1) ≤
+        RKResearch.Certified.Graded.Reverse.back A b 1) :
+  ghostSpace (RKResearch.Certified.Graded.Reverse.firstSeed A b) ≤ RKResearch.Certified.Graded.treeSpace A 6
+RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.rank_two_sixth_weighted_band.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} (ho : RKResearch.HasOrder 12 A b)
+  {U : Submodule K (Fin 18 → K)} {w : Fin 18 → K} (M : CyclicActualHeadFrame A b 2 U w) {R H : Polynomial K}
+  (T : CyclicPaidQuarticHead A b w R H) :
+  Submodule.map (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.Reverse.firstSeed A b))
+      (RKResearch.Certified.Graded.treeSpace A 6) =
+    RKCert.Endpoint.WeightedClock.weightedBand (RKResearch.Certified.Graded.nodes A)
+      (RKResearch.Certified.Graded.Reverse.firstSeed A b) 7
+RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.rank_two_exact_physical_census.{u_1}
+  {K : Type u_1} [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (nonaligned : RKResearch.Certified.Graded.Reverse.firstSeed A b ≠ 0)
+  (noEigen :
+    ∀ (a : K),
+      (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.firstSeed A b) ≠
+        a • RKResearch.Certified.Graded.Reverse.firstSeed A b)
+  (escape :
+    ¬Submodule.map (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.back A b 1) ≤
+        RKResearch.Certified.Graded.Reverse.back A b 1)
+  {U : Submodule K (Fin 18 → K)} {w : Fin 18 → K} (M : CyclicActualHeadFrame A b 2 U w) :
+  {i | RKResearch.Certified.Graded.Reverse.firstSeed A b i ≠ 0}.card = 12 ∧
+    (physicalZeroSites (RKResearch.Certified.Graded.Reverse.firstSeed A b)).card = 6 ∧
+      (originalCyclicQuietOffCoreSites A b).card = 3
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_cyclic_residual_null_space' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.rank_two_sixth_weighted_band' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.rank_two_exact_physical_census' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.787s
+user	0m1.277s
+sys	0m0.484s

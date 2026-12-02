@@ -1,0 +1,12 @@
+module
+
+import ERKActualLiteralMarkerLastActive
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check actual_quartic_silent_on_last_living_tail
+#check actual_literal_marker_eq_last_living
+#check actual_literal_marker_is_last_active
+#print axioms actual_quartic_silent_on_last_living_tail
+#print axioms actual_literal_marker_eq_last_living
+#print axioms actual_literal_marker_is_last_active

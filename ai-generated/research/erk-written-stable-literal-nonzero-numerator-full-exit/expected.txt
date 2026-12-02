@@ -1,0 +1,10 @@
+prime 181 roots 52 81 91 101 130
+inverse yes
+omitted 52 129 118
+omitted 81 160 133
+omitted 91 146 145
+omitted 101 128 34
+omitted 130 51 114
+integral 25 149
+switch 35 42
+consecutive normal 28 131

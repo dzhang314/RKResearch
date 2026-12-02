@@ -1,0 +1,4 @@
+Exact separated quintic branch; original scalar and invariant helper quadratics agree, literal helper self earned zero.
+Seven original signed rows; D0..D4 and the first raw mark are individually exact at r.
+Actual first-r D5 and shifted-second discrepancies are both live; literal transported r values have strict cubic degree.
+No additional weights, signed scalar attachment or physical eighth row is claimed.

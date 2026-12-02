@@ -1,0 +1,8 @@
+module
+import RKWeightXJacobiCubicContactTape
+open RKResearch.Certified.Graded.ERK12.WidthEighteen.GaussIntervals
+#print axioms weight_x_cubic_contact_0
+#print axioms weight_x_cubic_contact_1
+#print axioms weight_x_cubic_contact_2
+#print axioms weight_x_cubic_contact_3
+#print axioms weight_x_cubic_contact_4

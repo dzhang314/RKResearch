@@ -1,0 +1,20 @@
+RKWeightXJacobiCubicContactTape
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.GaussIntervals.weight_x_cubic_contact_0' depends on axioms: [propext]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.GaussIntervals.weight_x_cubic_contact_1' depends on axioms: [propext]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.GaussIntervals.weight_x_cubic_contact_2' depends on axioms: [propext]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.GaussIntervals.weight_x_cubic_contact_3' depends on axioms: [propext]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.GaussIntervals.weight_x_cubic_contact_4' depends on axioms: [propext]
+
+real	0m3.640s
+user	0m3.361s
+sys	0m0.265s
+AuditRKWeightXJacobiCubicContactTape
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.GaussIntervals.weight_x_cubic_contact_0' depends on axioms: [propext]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.GaussIntervals.weight_x_cubic_contact_1' depends on axioms: [propext]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.GaussIntervals.weight_x_cubic_contact_2' depends on axioms: [propext]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.GaussIntervals.weight_x_cubic_contact_3' depends on axioms: [propext]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.GaussIntervals.weight_x_cubic_contact_4' depends on axioms: [propext]
+
+real	0m0.226s
+user	0m0.119s
+sys	0m0.106s

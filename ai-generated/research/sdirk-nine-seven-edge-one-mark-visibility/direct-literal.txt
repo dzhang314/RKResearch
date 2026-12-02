@@ -1,0 +1,1 @@
+56 direct complementary-word restrictions full rank; dimensions [2, 4, 6, 8, 10, 12] inherited deeper one-mark fixtures [1, 2, 3, 4, 5, 6]

@@ -1,0 +1,1 @@
+56 original profile/height sweeps; 196 distinct-pair / single-hidden-site budget checks; 27 exact strict-word scalar interpolation identities

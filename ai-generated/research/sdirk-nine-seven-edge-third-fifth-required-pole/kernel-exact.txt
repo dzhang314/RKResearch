@@ -1,0 +1,1 @@
+two degree-121 polynomial Bezout identities, each with 122 evaluations in 16 public finite windows

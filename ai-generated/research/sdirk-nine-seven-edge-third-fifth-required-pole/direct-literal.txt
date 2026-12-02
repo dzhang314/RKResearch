@@ -1,0 +1,2 @@
+independent Fp(w) pivots in both feature gauges 65537 3669 five norm ratios B^10; numerator gcd degrees 32 40 primitive cross-gcd 1; divided degrees [55, 67, 55, 65, 63]
+independent Fp(w) pivots in both feature gauges 786433 744278 five norm ratios B^10; numerator gcd degrees 32 40 primitive cross-gcd 1; divided degrees [55, 67, 55, 65, 63]

@@ -1,0 +1,7 @@
+true determinant 0 norm numerator and denominator degrees 87 85 original quotient degree 55
+true determinant 1 norm numerator and denominator degrees 99 93 original quotient degree 67
+true determinant 2 norm numerator and denominator degrees 87 85 original quotient degree 55
+true determinant 3 norm numerator and denominator degrees 97 93 original quotient degree 65
+true determinant 4 norm numerator and denominator degrees 95 93 original quotient degree 63
+degree-preserving original five-polynomial gcd 65537 3669 full five leading coefficients nonzero; gcd 1
+degree-preserving original five-polynomial gcd 786433 744278 full five leading coefficients nonzero; gcd 1

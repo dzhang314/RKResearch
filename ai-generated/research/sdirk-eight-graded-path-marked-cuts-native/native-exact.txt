@@ -1,0 +1,16 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'RKResearch.Certified.GradedPathHeight.of_no_longer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.GradedPathHeight.Profile.two_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.GradedPathHeight.Words.outer_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.GradedPathHeight.Profile.two_of_seven_levels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.GradedPathHeight.Profile.four_of_eight_levels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.GradedPathHeight.Words.no_four_singletons' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.GradedPathHeight.Words.eight_steps_of_marked' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

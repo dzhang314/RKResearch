@@ -1,0 +1,3 @@
+height-six literal profiles, one-mark and two-mark zeros: 120 420 560
+signed controls: skipped levels, individually silent rows: 3300 168
+height-seven middle: two live seven-edge path weights -1, +1; four literal outer words zero

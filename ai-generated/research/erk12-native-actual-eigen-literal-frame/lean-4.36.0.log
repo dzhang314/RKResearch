@@ -1,0 +1,30 @@
+ERK12WidthEighteenEigenLiteralFrame
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_noninvariant_eigen_literal_frame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.008s
+user	0m1.233s
+sys	0m0.580s
+AuditERK12WidthEighteenEigenLiteralFrame
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_noninvariant_eigen_literal_frame.{u_1}
+  {K : Type u_1} [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (no : ¬AlignedOrdinaryTwelveWidthEighteen K)
+  (escape :
+    ¬Submodule.map (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.nodes A))
+          (RKResearch.Certified.Graded.Reverse.annih (RKResearch.Certified.Graded.treeSpace A 9)) ≤
+        RKResearch.Certified.Graded.Reverse.annih (RKResearch.Certified.Graded.treeSpace A 9))
+  {eig : K}
+  (eigen :
+    (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.nodes A))
+        (RKResearch.Certified.Graded.Reverse.firstSeed A b) =
+      eig • RKResearch.Certified.Graded.Reverse.firstSeed A b) :
+  ∃ x, EigenLiteralFrame A b x
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_noninvariant_eigen_literal_frame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.177s
+user	0m0.837s
+sys	0m0.328s

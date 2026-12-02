@@ -1,0 +1,5 @@
+module
+public import ERK12WidthEighteenEigenLiteralFrame
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+#check actual_width_eighteen_noninvariant_eigen_literal_frame
+#print axioms actual_width_eighteen_noninvariant_eigen_literal_frame

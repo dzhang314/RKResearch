@@ -1,0 +1,1 @@
+commutator check on 18 exact monomials; two complete homogeneous Cramer identities and one full literal 2x2 determinant expansion; nonzero collected monomial counts: [2, 2, 4]

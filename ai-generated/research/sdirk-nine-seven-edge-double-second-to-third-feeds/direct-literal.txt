@@ -1,0 +1,2 @@
+literal ordinary two active third feeds and true adjacent minor; original/swapped donor clocks ['275/189', '-275/189']
+literal signed two active third feeds and true adjacent minor; original/swapped donor clocks ['275/189', '-275/189']

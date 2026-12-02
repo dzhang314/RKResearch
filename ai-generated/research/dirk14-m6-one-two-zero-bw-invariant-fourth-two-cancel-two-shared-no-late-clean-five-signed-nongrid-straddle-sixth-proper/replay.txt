@@ -1,0 +1,5 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-signed-nongrid-straddle-quartic 7
+Verified 1 direct mathematical endpoint manifests and all entries.
+202751 2160 actual sixth proper placements; original (4,3) determinant norm 48714
+202987 2160 actual sixth proper placements; original (4,3) determinant norm 150798
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-signed-nongrid-straddle-quartic exact replay byte-matched

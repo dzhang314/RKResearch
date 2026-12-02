@@ -1,0 +1,26 @@
+RKQuietLivingQuarticNorm2
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.QuietLivingQuartic.norm2_identity' depends on axioms: [propext]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.QuietLivingQuartic.norm2_evaluation_zero' depends on axioms: [propext,
+ Quot.sound]
+
+real	0m5.218s
+user	0m4.854s
+sys	0m0.354s
+AuditRKQuietLivingQuarticNorm2
+RKResearch.Certified.Graded.ERK12.WidthEighteen.QuietLivingQuartic.norm2_identity :
+  RKResearch.Certified.Arithmetic.IntegerBivariateTape.trim
+      (RKResearch.Certified.Arithmetic.IntegerBivariateTape.add
+        (RKResearch.Certified.Arithmetic.IntegerBivariateTape.mul fWeight2 gateF)
+        (RKResearch.Certified.Arithmetic.IntegerBivariateTape.mul qWeight2 gateQ)) =
+    RKResearch.Certified.Arithmetic.IntegerBivariateTape.trim [norm2]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.QuietLivingQuartic.norm2_identity' depends on axioms: [propext]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.QuietLivingQuartic.norm2_evaluation_zero.{u_1} {R : Type u_1}
+  [CommRing R] {x y : R} (f : RKResearch.Certified.Arithmetic.IntegerBivariateTape.evaluate x y gateF = 0)
+  (other : RKResearch.Certified.Arithmetic.IntegerBivariateTape.evaluate x y gateQ = 0) :
+  RKResearch.Certified.Arithmetic.IntegerTape.evaluate x norm2 = 0
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.QuietLivingQuartic.norm2_evaluation_zero' depends on axioms: [propext,
+ Quot.sound]
+
+real	0m0.847s
+user	0m0.571s
+sys	0m0.271s

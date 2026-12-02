@@ -1,0 +1,5 @@
+Exact live rank-five ninth at c=14/15; actual ten target reads, full feature row rank and live self.
+Exact dirty quotient eta=-14/69; its regular pure tenth contact has only the two inherited double roots.
+Exact old paired reads, singular row-11 exclusion and both dirty Jacobi coprimalities.
+y=2/5, prime 103: old-11 factor degrees (1, 1, 3, 3); both degree-five determinants coprime in every factor.
+y=6/7, prime 103: old-11 factor degrees (1, 1, 1, 2, 3); both degree-five determinants coprime in every factor.

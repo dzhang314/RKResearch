@@ -1,0 +1,3 @@
+Original regular scalar and affine constraints give nonzero lambda and B supported exactly at the old origin/trap.
+Both genuine golden polar embeddings have live C1, nonzero lambda and the same collision root.
+The actual scalar/self and paired first/shifted shadow outputs force the undivided impossible square.

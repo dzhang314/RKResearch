@@ -1,0 +1,3 @@
+Exact pure Simpson comparison: no first unequal return before an exterior.
+The two true quartic-cardinal equations forbid an unequal return between the first two exteriors.
+Exact undivided second-exterior residual: the two proper H groups cannot stay flat.

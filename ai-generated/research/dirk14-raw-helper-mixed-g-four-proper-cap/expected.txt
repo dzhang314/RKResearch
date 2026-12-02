@@ -1,0 +1,4 @@
+The exact nonmonomial primitive recurrence and origin order three have no remaining coefficient poles.
+The exact original deletion coefficients and sparse resultant force the sole guarded rho=2.
+The sole guarded primitive puts the actual helper on a proper donor root.
+Thus no mixed-D2 two-pair completion in the tested four-proper-donor timing.

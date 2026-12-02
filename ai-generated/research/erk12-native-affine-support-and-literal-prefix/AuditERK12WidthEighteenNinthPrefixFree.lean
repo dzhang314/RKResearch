@@ -1,0 +1,7 @@
+module
+public import ERK12WidthEighteenNinthPrefixFree
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check actual_width_eighteen_ninth_prefix_free
+#print axioms actual_width_eighteen_ninth_prefix_free

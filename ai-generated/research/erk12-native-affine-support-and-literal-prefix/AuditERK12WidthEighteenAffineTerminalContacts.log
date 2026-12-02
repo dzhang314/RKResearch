@@ -1,0 +1,22 @@
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_penultimate_axis_aligns.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b)
+  (axis : RKResearch.Certified.Graded.Reverse.coordinate penultimate18 ∈ RKResearch.Certified.Graded.treeSpace A 9) :
+  AlignedOrdinaryTwelveWidthEighteen K
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_nonalignable_terminal_contacts.{u_1}
+  {K : Type u_1} [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b)
+  (no : ¬AlignedOrdinaryTwelveWidthEighteen K) :
+  RKResearch.Certified.Graded.reflectedClock A (Fin.last 17) ≠ 0 ∧
+    RKResearch.Certified.Graded.Reverse.firstSeed A b (Fin.last 17) ≠ 0 ∧
+      ∃ r ∈ RKResearch.Certified.Graded.Reverse.annih (RKResearch.Certified.Graded.treeSpace A 9), r penultimate18 ≠ 0
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_penultimate_axis_aligns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_nonalignable_terminal_contacts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.313s
+user	0m0.850s
+sys	0m0.450s

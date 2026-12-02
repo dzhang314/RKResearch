@@ -1,0 +1,87 @@
+ERK12WidthEighteenInvariantAffineSupport
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_invariant_rank_three_aligns_or_affine_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.934s
+user	0m1.240s
+sys	0m0.578s
+AuditERK12WidthEighteenInvariantAffineSupport
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_invariant_rank_three_aligns_or_affine_support.{u_1}
+  {K : Type u_1} [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (floor :
+    ∀ (T : Matrix (Fin 16) (Fin 16) K) (w : Fin 16 → K),
+      (∀ (i j : Fin 16), i ≤ j → T i j = 0) → RKResearch.HasOrder 11 T w → False)
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f4 : WidthPureRank A 4 = 3)
+  (f6 : WidthPureRank A 6 = 6) (nonaligned : RKResearch.Certified.Graded.Reverse.firstSeed A b ≠ 0)
+  (stable :
+    Submodule.map (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.nodes A))
+        (RKResearch.Certified.Graded.Reverse.annih (RKResearch.Certified.Graded.treeSpace A 9)) ≤
+      RKResearch.Certified.Graded.Reverse.annih (RKResearch.Certified.Graded.treeSpace A 9))
+  {a : K}
+  (eigen :
+    (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.nodes A))
+        (RKResearch.Certified.Graded.Reverse.firstSeed A b) =
+      a • RKResearch.Certified.Graded.Reverse.firstSeed A b) :
+  (∃ T v,
+      (∀ (i j : Fin 18), i ≤ j → T i j = 0) ∧
+        RKResearch.HasOrder 12 T v ∧ RKResearch.Certified.Graded.Reverse.firstSeed T v = 0) ∨
+    ∃ w ∈ RKResearch.Certified.Graded.treeSpace A 5,
+      (∀ (x : QuarticFeature A),
+          QuarticLocalNine A x =
+            RKResearch.Certified.Graded.affineColumns
+              ((RKResearch.Certified.Graded.profileRestrict (RKResearch.Certified.Graded.treeSpace A 4) x) w)) ∧
+        InvariantQuarticAffineSupport A b w
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_invariant_rank_three_aligns_or_affine_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.307s
+user	0m0.901s
+sys	0m0.404s
+ERK12WidthEighteenAffineTerminalContacts
+ERK12WidthEighteenAffineTerminalContacts.lean:24:8: warning: automatically included section variable(s) unused in theorem `_private.ERK12WidthEighteenAffineTerminalContacts.0.RKResearch.Certified.Graded.ERK12.WidthEighteen.original_first_residual_at`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ERK12WidthEighteenAffineTerminalContacts.lean:33:8: warning: automatically included section variable(s) unused in theorem `_private.ERK12WidthEighteenAffineTerminalContacts.0.RKResearch.Certified.Graded.ERK12.WidthEighteen.exact_last_unit_alignment`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_penultimate_axis_aligns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_nonalignable_terminal_contacts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.452s
+user	0m1.175s
+sys	0m0.276s
+AuditERK12WidthEighteenAffineTerminalContacts
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_penultimate_axis_aligns.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b)
+  (axis : RKResearch.Certified.Graded.Reverse.coordinate penultimate18 ∈ RKResearch.Certified.Graded.treeSpace A 9) :
+  AlignedOrdinaryTwelveWidthEighteen K
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_nonalignable_terminal_contacts.{u_1}
+  {K : Type u_1} [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b)
+  (no : ¬AlignedOrdinaryTwelveWidthEighteen K) :
+  RKResearch.Certified.Graded.reflectedClock A (Fin.last 17) ≠ 0 ∧
+    RKResearch.Certified.Graded.Reverse.firstSeed A b (Fin.last 17) ≠ 0 ∧
+      ∃ r ∈ RKResearch.Certified.Graded.Reverse.annih (RKResearch.Certified.Graded.treeSpace A 9), r penultimate18 ≠ 0
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_penultimate_axis_aligns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_nonalignable_terminal_contacts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.258s
+user	0m0.832s
+sys	0m0.418s

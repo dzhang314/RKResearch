@@ -1,0 +1,9 @@
+module
+public import ERK12WidthEighteenAffineTerminalContacts
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check actual_width_eighteen_penultimate_axis_aligns
+#check actual_width_eighteen_nonalignable_terminal_contacts
+#print axioms actual_width_eighteen_penultimate_axis_aligns
+#print axioms actual_width_eighteen_nonalignable_terminal_contacts

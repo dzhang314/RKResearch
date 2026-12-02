@@ -1,0 +1,7 @@
+module
+public import ERK12WidthEighteenInvariantAffineSupport
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check actual_invariant_rank_three_aligns_or_affine_support
+#print axioms actual_invariant_rank_three_aligns_or_affine_support

@@ -1,0 +1,12 @@
+original 3D moment contraction <1e-65, displacement <1e-178; outward guards
+local u,t,r and physical p 1.22361438199435 1.15473259788602 0.155450204716939 0.559324270148115
+three independent real cubic roots; gap>.029 and |mass|>.020; actual r-alias>100
+actual final old a, d_p, d_s, s1←p1, s2←p2 1.6276906568169 -0.42108030432279 -0.11654360078234 0.14003614329277 -0.0048279659189813
+true cubic contrast rank 2, fourth rank 3; genuine quartic ratio χ=1/30
+actual t reads u: -0.34776859892090
+actual final old indicator is projected silent by the true degree-five profile
+strict original affine/quad feature pivots [(6, '0.014807072536446'), (7, '-0.00092269661518951'), (8, '0.0087465129258702'), (9, '-0.00041938398018098'), (9, '-0.00041938398018098'), (9, '-0.00041938398018098')]
+all 62 actual original L/Y words through fifth; true scalar fifth rank 3 from LLLLL LLLYL LLYYL
+literal signed transpose, endpoint folds and negative a→final L fold: 24→20 strict rows
+all 17 exact forward size≤5 inputs; 3047 literal ordinary rooted checks through order eleven
+size-twelve separated 1900 of 4766 first [[][][][][][[][][][][]]] 0.00018823535985373

@@ -1,0 +1,28 @@
+RKIntegerHornerTape
+RKIntegerHornerTape.lean:88:15: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+RKIntegerHornerTape.lean:90:15: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+'RKResearch.Certified.Arithmetic.IntegerTape.evaluate_add' depends on axioms: [propext]
+'RKResearch.Certified.Arithmetic.IntegerTape.evaluate_mul' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Arithmetic.IntegerTape.evaluate_trim' depends on axioms: [propext]
+
+real	0m1.283s
+user	0m0.903s
+sys	0m0.379s
+AuditRKIntegerHornerTape
+RKResearch.Certified.Arithmetic.IntegerTape.evaluate_mul.{u_1} {R : Type u_1} [CommRing R] (x : R)
+  (f g : RKResearch.Certified.Arithmetic.IntegerTape.Tape) :
+  RKResearch.Certified.Arithmetic.IntegerTape.evaluate x (RKResearch.Certified.Arithmetic.IntegerTape.mul f g) =
+    RKResearch.Certified.Arithmetic.IntegerTape.evaluate x f * RKResearch.Certified.Arithmetic.IntegerTape.evaluate x g
+'RKResearch.Certified.Arithmetic.IntegerTape.evaluate_add' depends on axioms: [propext]
+'RKResearch.Certified.Arithmetic.IntegerTape.evaluate_mul' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Arithmetic.IntegerTape.evaluate_trim' depends on axioms: [propext]
+
+real	0m0.872s
+user	0m0.675s
+sys	0m0.194s

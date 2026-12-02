@@ -1,0 +1,11 @@
+module
+
+import ERK12WidthEighteenCyclicRawCensus
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check actual_minimum_cyclic_active_raw_clock_injective
+#check actual_minimum_cyclic_visible_raw_count
+#print axioms mem_cyclic_active_internal_raw_sites
+#print axioms actual_minimum_cyclic_active_raw_clock_injective
+#print axioms actual_minimum_cyclic_visible_raw_count

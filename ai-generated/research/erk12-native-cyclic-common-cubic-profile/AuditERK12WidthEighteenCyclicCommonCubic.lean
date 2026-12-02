@@ -1,0 +1,8 @@
+module
+
+import ERK12WidthEighteenCyclicCommonCubic
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check CyclicActualHeadFrame.exists_paid_cubic_profile
+#print axioms CyclicActualHeadFrame.exists_paid_cubic_profile

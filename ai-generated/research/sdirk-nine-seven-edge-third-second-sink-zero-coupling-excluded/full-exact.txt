@@ -1,0 +1,6 @@
+original K raw/paid/residual degrees 27 9 18 complete coefficient sha256 7776be15bb9cab0a548ac7cca5f093dd37f93dbe16773fb24f9dd80848b1ba81
+original K raw/paid/residual degrees 39 9 30 complete coefficient sha256 c870a3b7551a284ad9c4445c13adb9aa83a581ca7466486e8372c84146de8c20
+233 all original quotient coefficients and leading units, Bezout degrees 18 30 29 17
+1009 all original quotient coefficients and leading units, Bezout degrees 18 30 29 17
+65537 all original quotient coefficients and leading units, Bezout degrees 18 30 29 17
+786433 all original quotient coefficients and leading units, Bezout degrees 18 30 29 17

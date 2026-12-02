@@ -1,0 +1,1 @@
+F_193 literal CSV: 13 stages, diagonal 127, 486 exact conditions, order-ten chain residual 172.

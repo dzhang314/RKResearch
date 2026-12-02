@@ -1,0 +1,2 @@
+All 430 rows: actual strict tableau, all 486 order equations, nonzero order-ten chain.
+29 prime fields; 401 additional quadratic extensions.

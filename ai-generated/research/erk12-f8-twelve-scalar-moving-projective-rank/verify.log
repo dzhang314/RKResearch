@@ -1,0 +1,6 @@
+7 original exact equations: rational contraction, inverse Jacobian verified, bounds <1e-260 and <1e-70
+exact real cubic: prescribed first receiver plus two disjoint IVT roots; all 12 physical scalar gaps >.005
+tail order 0 original 11×11 Jacobian det [0.4029642812545688749204 +/- 3.56e-23]
+actual high ratio differences [0.11093380595371187435 +/- 4.90e-21] [0.14728432606469572071 +/- 4.00e-21]
+tail order 1 original 11×11 Jacobian det [2395.606054174165932956 +/- 1.59e-19]
+actual high ratio differences [-4.4173768509106951213 +/- 1.76e-20] [-4.4144242971081355149 +/- 2.32e-20]

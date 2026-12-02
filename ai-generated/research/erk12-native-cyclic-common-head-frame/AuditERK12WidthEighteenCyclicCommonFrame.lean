@@ -1,0 +1,12 @@
+module
+
+import ERK12WidthEighteenCyclicCommonFrame
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check CyclicActualHeadFrame.dormant_pure_sixth
+#print axioms CyclicActualHeadFrame.dormant_pure_sixth
+#check CyclicActualHeadFrame.pure_noncore_has_active_value
+#print axioms CyclicActualHeadFrame.pure_noncore_has_active_value
+#check actual_minimum_cyclic_common_head_frame
+#print axioms actual_minimum_cyclic_common_head_frame

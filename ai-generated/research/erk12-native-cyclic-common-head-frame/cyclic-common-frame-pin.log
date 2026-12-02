@@ -1,0 +1,70 @@
+ERK12WidthEighteenCyclicCommonFrame
+ERK12WidthEighteenCyclicCommonFrame.lean:38:23: warning: `Module.End.one_apply` has been deprecated: Use `one_apply_eq_self` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : One F} [self : IsOneApplyEqSelf F]
+    (x : α), 1 x = x
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M] (x : M), 1 x = x
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.one_apply` to `one_apply_eq_self x`).
+ERK12WidthEighteenCyclicCommonFrame.lean:106:27: warning: `Module.End.one_apply` has been deprecated: Use `one_apply_eq_self` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : One F} [self : IsOneApplyEqSelf F]
+    (x : α), 1 x = x
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M] (x : M), 1 x = x
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.one_apply` to `one_apply_eq_self x`).
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.dormant_pure_sixth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.pure_noncore_has_active_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_cyclic_common_head_frame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.726s
+user	0m1.216s
+sys	0m0.515s
+AuditERK12WidthEighteenCyclicCommonFrame
+RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.dormant_pure_sixth.{u_1} {K : Type u_1} [Field K]
+  {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} {r : ℕ} {U : Submodule K (Fin 18 → K)} {w : Fin 18 → K}
+  (M : CyclicActualHeadFrame A b r U w) {i : Fin 18} (bi : b i ≠ 0)
+  (gi : RKResearch.Certified.Graded.Reverse.firstSeed A b i = 0) {v : Fin 18 → K}
+  (v6 : v ∈ RKResearch.Certified.Graded.zeroSpace A 6) : v i = 0
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.dormant_pure_sixth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.pure_noncore_has_active_value.{u_1} {K : Type u_1}
+  [Field K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) {r : ℕ}
+  {U : Submodule K (Fin 18 → K)} {w : Fin 18 → K} (M : CyclicActualHeadFrame A b r U w) {v : Fin 18 → K}
+  (v6 : v ∈ RKResearch.Certified.Graded.zeroSpace A 6) (outside : v ∉ U) :
+  ∃ i, RKResearch.Certified.Graded.Reverse.firstSeed A b i ≠ 0 ∧ v i ≠ 0
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.CyclicActualHeadFrame.pure_noncore_has_active_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_cyclic_common_head_frame.{u_1} {K : Type u_1} [Field K]
+  {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} [CharZero K] (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0)
+  (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (nonaligned : RKResearch.Certified.Graded.Reverse.firstSeed A b ≠ 0)
+  (noEigen :
+    ∀ (a : K),
+      (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.firstSeed A b) ≠
+        a • RKResearch.Certified.Graded.Reverse.firstSeed A b)
+  (escape :
+    ¬Submodule.map (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.back A b 1) ≤
+        RKResearch.Certified.Graded.Reverse.back A b 1) :
+  ∃ r U w, CyclicActualHeadFrame A b r U w
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_cyclic_common_head_frame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.017s
+user	0m0.687s
+sys	0m0.327s

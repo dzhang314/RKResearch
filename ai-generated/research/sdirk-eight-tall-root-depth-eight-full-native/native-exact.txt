@@ -1,0 +1,11 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'RKResearch.Certified.Graded.ShiftedWords.reading_normTree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.ShiftedWords.true_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.ShiftedWords.mod_two_cal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.ShiftedWords.eight_at_tall_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.ShiftedWords.HasOrder.eight_strict_edges_at_tall_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ShiftedWords.HasOrder.seven_strict_edges_always' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

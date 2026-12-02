@@ -1,0 +1,15 @@
+module
+import RKQuietLivingQuarticNormBezout
+open RKResearch.Certified.Graded.ERK12.WidthEighteen.QuietLivingQuartic
+#check norm_bezout_identity
+#print axioms norm_bezout_identity
+#check norm_common_evaluation_false
+#print axioms norm_common_evaluation_false
+#check unit_clock_tape_f
+#print axioms unit_clock_tape_f
+#check unit_clock_tape_p
+#print axioms unit_clock_tape_p
+#check endpoint_bezout_identity
+#print axioms endpoint_bezout_identity
+#check unit_clock_common_evaluation_false
+#print axioms unit_clock_common_evaluation_false

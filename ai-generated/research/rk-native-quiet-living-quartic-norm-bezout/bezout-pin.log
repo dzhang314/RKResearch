@@ -1,0 +1,52 @@
+RKQuietLivingQuarticNormBezout
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.QuietLivingQuartic.norm_bezout_identity' does not depend on any axioms
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.QuietLivingQuartic.norm_common_evaluation_false' depends on axioms: [propext,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.QuietLivingQuartic.unit_clock_tape_f' does not depend on any axioms
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.QuietLivingQuartic.unit_clock_tape_p' does not depend on any axioms
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.QuietLivingQuartic.endpoint_bezout_identity' does not depend on any axioms
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.QuietLivingQuartic.unit_clock_common_evaluation_false' depends on axioms: [propext,
+ Quot.sound]
+
+real	0m2.214s
+user	0m1.407s
+sys	0m0.612s
+AuditRKQuietLivingQuarticNormBezout
+RKResearch.Certified.Graded.ERK12.WidthEighteen.QuietLivingQuartic.norm_bezout_identity :
+  RKResearch.Certified.Arithmetic.IntegerTape.trim
+      (RKResearch.Certified.Arithmetic.IntegerTape.add (RKResearch.Certified.Arithmetic.IntegerTape.mul bezoutL norm1)
+        (RKResearch.Certified.Arithmetic.IntegerTape.mul bezoutR norm2)) =
+    RKResearch.Certified.Arithmetic.IntegerTape.trim [bezoutUnit]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.QuietLivingQuartic.norm_bezout_identity' does not depend on any axioms
+RKResearch.Certified.Graded.ERK12.WidthEighteen.QuietLivingQuartic.norm_common_evaluation_false.{u_1} {R : Type u_1}
+  [CommRing R] [CharZero R] {x : R} (f : RKResearch.Certified.Arithmetic.IntegerTape.evaluate x norm1 = 0)
+  (g : RKResearch.Certified.Arithmetic.IntegerTape.evaluate x norm2 = 0) : False
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.QuietLivingQuartic.norm_common_evaluation_false' depends on axioms: [propext,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.QuietLivingQuartic.unit_clock_tape_f :
+  RKResearch.Certified.Arithmetic.IntegerTape.trim
+      (RKResearch.Certified.Arithmetic.IntegerBivariateTape.specializeYOne gateF) =
+    RKResearch.Certified.Arithmetic.IntegerTape.trim endpointF
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.QuietLivingQuartic.unit_clock_tape_f' does not depend on any axioms
+RKResearch.Certified.Graded.ERK12.WidthEighteen.QuietLivingQuartic.unit_clock_tape_p :
+  RKResearch.Certified.Arithmetic.IntegerTape.trim
+      (RKResearch.Certified.Arithmetic.IntegerBivariateTape.specializeYOne gateP) =
+    RKResearch.Certified.Arithmetic.IntegerTape.trim endpointP
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.QuietLivingQuartic.unit_clock_tape_p' does not depend on any axioms
+RKResearch.Certified.Graded.ERK12.WidthEighteen.QuietLivingQuartic.endpoint_bezout_identity :
+  RKResearch.Certified.Arithmetic.IntegerTape.trim
+      (RKResearch.Certified.Arithmetic.IntegerTape.add
+        (RKResearch.Certified.Arithmetic.IntegerTape.mul endpointL endpointF)
+        (RKResearch.Certified.Arithmetic.IntegerTape.mul endpointR endpointP)) =
+    RKResearch.Certified.Arithmetic.IntegerTape.trim [endpointUnit]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.QuietLivingQuartic.endpoint_bezout_identity' does not depend on any axioms
+RKResearch.Certified.Graded.ERK12.WidthEighteen.QuietLivingQuartic.unit_clock_common_evaluation_false.{u_1}
+  {R : Type u_1} [CommRing R] [CharZero R] {x : R}
+  (f : RKResearch.Certified.Arithmetic.IntegerBivariateTape.evaluate x 1 gateF = 0)
+  (g : RKResearch.Certified.Arithmetic.IntegerBivariateTape.evaluate x 1 gateP = 0) : False
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.QuietLivingQuartic.unit_clock_common_evaluation_false' depends on axioms: [propext,
+ Quot.sound]
+
+real	0m1.134s
+user	0m0.793s
+sys	0m0.318s

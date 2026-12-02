@@ -1,0 +1,13 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-tail-rank 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-ghost-taps 9
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-raw16-exclusion 9
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-raw15-fixed-exclusion 7
+dirk14-m6-one-two-zero-bw-nonlocal-saturated-head-fit 6
+Verified 5 direct mathematical endpoint manifests and all entries.
+lean/DIRK-ORDER-FOURTEEN.md 83e6610d2fb7c3f62fa9c44729e9d23c7c235350de5e8771b4923f2be4a053cd
+lean/RKCert/DirkOrder14Bound.lean 43ebecd0ed84171f2548a738b52209f4d990f2cd4947494c8ec19a8b3ad0bb31
+Unconditional width-19 floor statement and native theorem source pins verified; no Lean run.
+12 rational compensated quotient controls; 60 truncated-product controls
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-raw16-exclusion exact replay byte-matched
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-raw15-fixed-exclusion exact replay byte-matched
+dirk14-m6-one-two-zero-bw-nonlocal-saturated-head-fit exact replay byte-matched

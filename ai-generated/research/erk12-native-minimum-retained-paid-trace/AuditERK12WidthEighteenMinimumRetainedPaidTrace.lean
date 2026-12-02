@@ -1,0 +1,10 @@
+module
+
+import ERK12WidthEighteenMinimumRetainedPaidTrace
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check minimum_retained_six_embed_protected
+#print axioms minimum_retained_six_embed_protected
+#check actual_minimum_retained_six_paid_trace
+#print axioms actual_minimum_retained_six_paid_trace

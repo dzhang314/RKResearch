@@ -1,0 +1,46 @@
+ERK12WidthEighteenMinimumRetainedPaidTrace
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.minimum_retained_six_embed_protected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_retained_six_paid_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.614s
+user	0m1.734s
+sys	0m0.559s
+AuditERK12WidthEighteenMinimumRetainedPaidTrace
+RKResearch.Certified.Graded.ERK12.WidthEighteen.minimum_retained_six_embed_protected.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} {Q : SharpPaidRetraction A b} {cut t : Fin 18}
+  (prot : MinimumProtectedAligned A b t) (C : SharpRetainedCut Q.kept cut) :
+  (sharpSixEmbed C) 4 = penultimate18 ∧ (sharpSixEmbed C) 5 = Fin.last 17
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.minimum_retained_six_embed_protected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_retained_six_paid_trace.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0)
+  (ho : RKResearch.HasOrder 12 A b) {t : Fin 18} (prot : MinimumProtectedAligned A b t) (Q : SharpPaidRetraction A b)
+  {cut : Fin 18} (C : SharpRetainedCut Q.kept cut) {v : Fin 18 → K}
+  (grade : v ∈ RKResearch.Certified.Graded.treeSpace A 6)
+  (support : ∀ i ∉ RKResearch.Certified.Graded.ERK12.ProtectedPools.retainedAtOrAfter Q.kept cut, v i = 0) :
+  have e := sharpSixEmbed C;
+  have M :=
+    RKResearch.Certified.Graded.ERK12.ProtectedPools.physicalSliceMatrix e
+      (RKResearch.Certified.Graded.ERK12.ProtectedPools.PhysicalPaidRetraction.reduced Q);
+  ProtectedSixPaidTrace M (RKResearch.Certified.Graded.ERK12.ProtectedPools.readPhysical e b)
+      (RKResearch.Certified.Graded.ERK12.ProtectedPools.readPhysical e (RKResearch.Certified.Graded.reflectedClock A))
+      (RKResearch.Certified.Graded.ERK12.ProtectedPools.readPhysical e
+        (RKResearch.Certified.Graded.Reverse.quadraticSeed A b))
+      (RKResearch.Certified.Graded.ERK12.ProtectedPools.readPhysical e v) ∧
+    ∀ (k : ℕ),
+      (RKResearch.Certified.Graded.ERK11PaidPrefix.tap M
+            (RKResearch.Certified.Graded.ERK12.ProtectedPools.readPhysical e b) k)
+          (RKResearch.Certified.Graded.ERK12.ProtectedPools.readPhysical e v) =
+        (RKResearch.Certified.Graded.ERK11PaidPrefix.tap A b k) v
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_retained_six_paid_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.210s
+user	0m0.790s
+sys	0m0.397s

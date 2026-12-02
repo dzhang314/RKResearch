@@ -1,0 +1,9 @@
+{"order":2,"modulus":11,"diagonal":6,"depth":0,"stages":1,"paid":2,"det":1,"failures":[],"nextFailures":2}
+{"order":3,"modulus":11,"diagonal":5,"depth":1,"stages":3,"paid":4,"det":2,"failures":[],"nextFailures":2}
+{"order":4,"modulus":17,"diagonal":5,"depth":2,"stages":7,"paid":8,"det":7,"failures":[],"nextFailures":9}
+{"order":5,"modulus":11,"diagonal":7,"depth":3,"stages":16,"paid":17,"det":10,"failures":[],"nextFailures":18}
+{"order":6,"modulus":11,"diagonal":3,"depth":4,"stages":36,"paid":37,"det":3,"failures":[],"nextFailures":44}
+{"order":7,"modulus":11,"diagonal":5,"depth":5,"stages":84,"paid":85,"det":1,"failures":[],"nextFailures":103}
+{"order":5,"modulus":121,"diagonal":11,"depth":4,"stages":18,"paid":17,"det":1,"failures":[],"nextFailures":20}
+{"order":5,"modulus":121,"diagonal":40,"depth":3,"stages":16,"paid":17,"det":120,"failures":[],"nextFailures":19}
+{"order":5,"modulus":11,"diagonal":1,"depth":3,"stages":16,"paid":17,"det":10,"failures":[[5,4,8]],"nextFailures":19}

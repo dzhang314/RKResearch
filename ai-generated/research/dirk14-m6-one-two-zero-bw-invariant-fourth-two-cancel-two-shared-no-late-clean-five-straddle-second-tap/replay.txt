@@ -1,0 +1,6 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-diagonal-opening 9
+Verified 1 direct mathematical endpoint manifests and all entries.
+1237 360 ordered pure quads; exceptional cubic, two leading and resultant products 819 950 427 902
+202751 360 ordered pure quads; exceptional cubic, two leading and resultant products 69975 194227 158693 125722
+202987 360 ordered pure quads; exceptional cubic, two leading and resultant products 10404 110419 25244 74974
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-diagonal-opening exact replay byte-matched

@@ -1,0 +1,54 @@
+RKNoUnitCubicProjectionSemantics
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.g_exact_2_value_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.g_exact_3_value_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m3.753s
+user	0m1.901s
+sys	0m0.685s
+AuditRKNoUnitCubicProjectionSemantics
+RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.g_exact_2_value_zero.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] {x y u : K}
+  (fit :
+    RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedBackSlope x y * u =
+      RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedBackNumerator x y)
+  (qroot : RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedBackQuartic x y = 0)
+  (h :
+    RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedHankelMinor
+        (RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedHankelMoment
+          (RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedForwardCubic x u) x y)
+        2 =
+      0) :
+  RKResearch.Certified.Arithmetic.Quartic.value (5 * y)
+      (RKResearch.Certified.Arithmetic.IntegerTape.evaluate x ∘
+        RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.gExact2) =
+    0
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.g_exact_2_value_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.g_exact_3_value_zero.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] {x y u : K}
+  (fit :
+    RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedBackSlope x y * u =
+      RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedBackNumerator x y)
+  (qroot : RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedBackQuartic x y = 0)
+  (h :
+    RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedHankelMinor
+        (RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedHankelMoment
+          (RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedForwardCubic x u) x y)
+        3 =
+      0) :
+  RKResearch.Certified.Arithmetic.Quartic.value (5 * y)
+      (RKResearch.Certified.Arithmetic.IntegerTape.evaluate x ∘
+        RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.gExact3) =
+    0
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.g_exact_3_value_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.007s
+user	0m0.678s
+sys	0m0.332s

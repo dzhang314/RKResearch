@@ -1,0 +1,6 @@
+module
+import RKNoUnitCubicProjectionSemantics
+#check RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.g_exact_2_value_zero
+#print axioms RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.g_exact_2_value_zero
+#check RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.g_exact_3_value_zero
+#print axioms RKResearch.Certified.Graded.ERK12.WidthEighteen.NoUnitCubic.g_exact_3_value_zero

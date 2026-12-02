@@ -1,0 +1,2 @@
+exact terminal recurrence, M/N moments and fixed gcds, both unit exits
+zero-clock rank three and surviving coefficient row

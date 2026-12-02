@@ -1,0 +1,4 @@
+main-commit	path	source-sha256
+d535484a	ai-generated/research/erk12-native-actual-affine-mass-ingress/ERK12WidthEighteenAffineMassIngress.lean	5d61ab03604e0a07fd080173dd536abea3a4de8b75f5ad1ca1063cbade1787a2
+1a684de7	ai-generated/research/erk-native-affine-tail-physical-zero/ERKAffineTailPhysicalZero.lean	7d9e499ad33c4163e487f88077391241f264b9b346e84001ff0cedda673e540f
+1c3d8ce3	ai-generated/research/erk-native-unused-live-unit-alignment/ERKDeadColumnAlignment.lean	269b5925d96c2d0a2022c4a752ec51cf3c4edd2c9536955c46060d366b57981c

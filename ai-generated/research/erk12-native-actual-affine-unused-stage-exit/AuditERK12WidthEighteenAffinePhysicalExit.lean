@@ -1,0 +1,5 @@
+module
+public import ERK12WidthEighteenAffinePhysicalExit
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+#check actual_width_eighteen_affine_unused_off_anchor_false
+#print axioms actual_width_eighteen_affine_unused_off_anchor_false

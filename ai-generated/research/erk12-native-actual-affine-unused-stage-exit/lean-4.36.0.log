@@ -1,0 +1,36 @@
+ERK12WidthEighteenAffinePhysicalExit
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_affine_unused_off_anchor_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.055s
+user	0m1.204s
+sys	0m0.621s
+AuditERK12WidthEighteenAffinePhysicalExit
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_affine_unused_off_anchor_false.{u_1}
+  {K : Type u_1} [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (floor : OrdinaryElevenNoWidthSixteen K) (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0)
+  (ho : RKResearch.HasOrder 12 A b) (no : ¬AlignedOrdinaryTwelveWidthEighteen K) {a d i : Fin 16} (ia : i ≠ a)
+  (id : i ≠ d) (θ : K) (choice : Fin 16 ⊕ K)
+  (kernel :
+    AffineUnrepairedKernel A (RKResearch.Certified.Graded.Reverse.affineReadbackRow a d θ)
+      (RKResearch.Certified.Graded.Reverse.affineTailTerminalReadback a d choice))
+  (ingress : AffineMassIngress A b θ choice)
+  (dead : ∀ (j : Fin 16), RKResearch.Certified.Graded.prefixMatrix A ⋯ j i = 0)
+  (etaZero :
+    RKResearch.Certified.Graded.Reverse.linearTailPenultAdvance A
+        (RKResearch.Certified.Graded.Reverse.affineReadbackRow a d θ) i =
+      0)
+  (silent :
+    RKResearch.Certified.Graded.Reverse.linearTailFold (RKResearch.Certified.Graded.Reverse.affineReadbackRow a d θ)
+          (RKResearch.Certified.Graded.Reverse.affineTailTerminalReadback a d choice) b i *
+        RKResearch.Certified.Graded.reflectedClock (RKResearch.Certified.Graded.prefixMatrix A ⋯) i =
+      0) :
+  False
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_width_eighteen_affine_unused_off_anchor_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.223s
+user	0m0.897s
+sys	0m0.296s

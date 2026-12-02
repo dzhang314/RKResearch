@@ -1,0 +1,46 @@
+ERK12WidthEighteenAlignedStableSevenRetainedGeometry
+ERK12WidthEighteenAlignedStableSevenRetainedGeometry.lean:32:8: warning: automatically included section variable(s) unused in theorem `_private.ERK12WidthEighteenAlignedStableSevenRetainedGeometry.0.RKResearch.Certified.Graded.ERK12.WidthEighteen.balanced_banks_mem_E6`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ERK12WidthEighteenAlignedStableSevenRetainedGeometry.lean:73:5: warning: Variable name `hi` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hi
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ERK12WidthEighteenAlignedStableSevenRetainedGeometry.lean:223:46: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+ERK12WidthEighteenAlignedStableSevenRetainedGeometry.lean:240:83: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_aligned_stable_seven_active_distinct_retained' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m3.169s
+user	0m2.686s
+sys	0m0.478s
+AuditERK12WidthEighteenAlignedStableSevenRetainedGeometry
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_aligned_stable_seven_active_distinct_retained.{u_1}
+  {K : Type u_1} [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  {t : Fin 18} (last : RKResearch.Certified.Graded.Reverse.LastActive b t)
+  (first : RKResearch.Certified.Graded.Reverse.firstSeed A b = 0)
+  (same :
+    RKResearch.Certified.Graded.zeroSpace A 5 ⊓ ghostSpace b = RKResearch.Certified.Graded.zeroSpace A 6 ⊓ ghostSpace b)
+  (seven : (physicalZeroSites b).card = 7) (Q : SharpPaidRetraction A b) {cut : Fin 18} (sat : SaturatedRawTail Q cut) :
+  (∀ i ∈ sharpRetainedExterior Q cut, RKResearch.Certified.Graded.Reverse.quadraticSeed A b i ≠ 0) ∧
+    Set.InjOn (RKResearch.Certified.Graded.reflectedClock A) ↑(sharpRetainedExterior Q cut)
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_aligned_stable_seven_active_distinct_retained' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.097s
+user	0m0.740s
+sys	0m0.345s

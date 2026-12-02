@@ -1,0 +1,8 @@
+module
+
+import ERK12WidthEighteenAlignedStableSevenRetainedGeometry
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check actual_minimum_aligned_stable_seven_active_distinct_retained
+#print axioms actual_minimum_aligned_stable_seven_active_distinct_retained

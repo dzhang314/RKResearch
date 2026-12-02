@@ -1,0 +1,3 @@
+# Five genuinely retained exterior h-sites are active and distinct
+
+Use the true terminal-reading weighted pure quintic to correct any h-balanced short-support vector into original E6. A silent living exterior or an h-balanced same-clock pair with nonzero ordinary mass violates the compensated single-clock test. A living pair with zero ordinary mass would force equal head amplitudes by the original fourth quadratic weighted row, yielding a nonzero pure short-support vector on two living rows, which is impossible. Pure raw coincidences are absent by the saturated retraction itself. Source/fresh import 3.169s/1.097s, Lean 4.36.0, standard-only.

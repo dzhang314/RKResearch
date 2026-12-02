@@ -1,0 +1,3 @@
+Exact original aggregate tap, vertical pair action, and actual first trapezoid height.
+Exact second separated P3/P4 hull obstruction, including the original r=1/2 polar.
+Exact early P4/shared-column determinant, and both undivided pure-shared Simpson gates.

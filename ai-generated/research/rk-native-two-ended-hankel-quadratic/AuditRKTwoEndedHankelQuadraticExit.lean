@@ -1,0 +1,4 @@
+module
+import RKTwoEndedHankelQuadraticExit
+#check RKResearch.Certified.Graded.ERK12.WidthEighteen.two_ended_quadratic_hankel_false
+#print axioms RKResearch.Certified.Graded.ERK12.WidthEighteen.two_ended_quadratic_hankel_false

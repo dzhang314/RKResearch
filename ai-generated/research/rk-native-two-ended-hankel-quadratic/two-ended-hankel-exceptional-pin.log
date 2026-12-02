@@ -1,0 +1,35 @@
+RKTwoEndedHankelQuadraticExit
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.two_ended_quadratic_hankel_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m4.474s
+user	0m3.956s
+sys	0m0.491s
+AuditRKTwoEndedHankelQuadraticExit
+RKResearch.Certified.Graded.ERK12.WidthEighteen.two_ended_quadratic_hankel_false.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] {x y : K} (y1 : y ≠ 1)
+  (zero :
+    Polynomial.eval y
+        (RKResearch.Certified.Graded.paidBackwardPolynomial
+          (RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedForwardQuadratic x)) =
+      0)
+  (one :
+    Polynomial.eval y
+        (RKResearch.Certified.Graded.paidBackwardPolynomial
+          (Polynomial.X * RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedForwardQuadratic x)) =
+      0)
+  (h :
+    RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedHankelMinor
+        (RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedHankelMoment
+          (RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedForwardQuadratic x) x y)
+        2 =
+      0) :
+  False
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.two_ended_quadratic_hankel_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.057s
+user	0m0.744s
+sys	0m0.308s

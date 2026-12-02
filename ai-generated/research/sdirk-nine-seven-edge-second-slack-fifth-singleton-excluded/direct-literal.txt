@@ -1,0 +1,4 @@
+literal place 191 138 donor 58 450 strict heads and ordinary nine-cardinal free products; 150 padded 8x8 Sylvesters; full leads and 144x144 Sylvester 112 53 152
+literal place 191 138 donor 135 450 strict heads and ordinary nine-cardinal free products; 150 padded 8x8 Sylvesters; full leads and 144x144 Sylvester 112 53 152
+literal place 233 35 donor 86 450 strict heads and ordinary nine-cardinal free products; 150 padded 8x8 Sylvesters; full leads and 144x144 Sylvester 68 139 59
+literal place 233 35 donor 149 450 strict heads and ordinary nine-cardinal free products; 150 padded 8x8 Sylvesters; full leads and 144x144 Sylvester 68 139 59

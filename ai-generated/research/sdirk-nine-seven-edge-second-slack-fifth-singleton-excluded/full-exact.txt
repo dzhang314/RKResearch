@@ -1,0 +1,6 @@
+original exact Q[q,u]/(D,u²−2u−1): 15 sets of monic divisors reconstructed; z,x degrees [(10, 4), (8, 4), (8, 4), (10, 4), (10, 4), (8, 4), (10, 4), (10, 4), (8, 4), (10, 4), (10, 4), (10, 4), (8, 4), (10, 4), (10, 4)]
+whole original normalized minors SHA256 6df9ef39f823c37bf3a12bfa0d9ba87b5319a19ba5ae1fea9573d8ec351b7497
+place 191 138 donor 58 Moebius determinant 50 full leading degrees 72/72 units [112, 53] raw 144x144 resultant 152
+place 191 138 donor 135 Moebius determinant 50 full leading degrees 72/72 units [112, 53] raw 144x144 resultant 152
+place 233 35 donor 86 Moebius determinant 180 full leading degrees 72/72 units [68, 139] raw 144x144 resultant 59
+place 233 35 donor 149 Moebius determinant 180 full leading degrees 72/72 units [68, 139] raw 144x144 resultant 59

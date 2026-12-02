@@ -1,0 +1,2 @@
+True monomial fifth-proper divided third mark is Y^2(sY+t)/(6t) in exact rational functions.
+All 80 literal original comparisons pass as exact rationals; actual return self is 1/2.

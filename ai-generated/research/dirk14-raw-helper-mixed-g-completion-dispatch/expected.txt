@@ -1,0 +1,13 @@
+dirk14-raw-helper-mixed-g-four-proper-cap exact replay passed.
+dirk14-raw-helper-mixed-g-fifth-square exact replay passed.
+dirk14-raw-helper-mixed-g-three-zero-event exact replay passed.
+dirk14-raw-helper-mixed-g-early-helper-cap exact replay passed.
+double-zero raw P2: 1
+early helper: 3
+fifth square: 24
+four live helper ODE: 1
+three live helper: 1
+three live signed zero: 10
+two distinct zero roots: 58
+two live primitive determinant: 31
+All 129 completed-prefix patterns dispatched; only the stated restored mixed-D2 fold is excluded.

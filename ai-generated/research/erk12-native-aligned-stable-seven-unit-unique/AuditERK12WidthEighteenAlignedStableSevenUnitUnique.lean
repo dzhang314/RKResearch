@@ -1,0 +1,10 @@
+module
+
+import ERK12WidthEighteenAlignedStableSevenUnitUnique
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check actual_minimum_stable_seven_living_unit_unique
+#print axioms actual_minimum_stable_seven_living_unit_unique
+#check actual_minimum_stable_seven_unit_marker_raw
+#print axioms actual_minimum_stable_seven_unit_marker_raw

@@ -1,0 +1,37 @@
+ERK12WidthEighteenAlignedStableSevenUnitUnique
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_stable_seven_living_unit_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_stable_seven_unit_marker_raw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m3.729s
+user	0m2.528s
+sys	0m0.818s
+AuditERK12WidthEighteenAlignedStableSevenUnitUnique
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_stable_seven_living_unit_unique.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  {t : Fin 18} (live : b t ≠ 0) (unit : RKResearch.Certified.Graded.nodes A t = 1)
+  (same :
+    RKResearch.Certified.Graded.zeroSpace A 5 ⊓ ghostSpace b = RKResearch.Certified.Graded.zeroSpace A 6 ⊓ ghostSpace b)
+  (seven : (physicalZeroSites b).card = 7) (i : Fin 18) : b i ≠ 0 → RKResearch.Certified.Graded.nodes A i = 1 → i = t
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_stable_seven_living_unit_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_stable_seven_unit_marker_raw.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  {t : Fin 18} (live : b t ≠ 0) (unit : RKResearch.Certified.Graded.nodes A t = 1)
+  (same :
+    RKResearch.Certified.Graded.zeroSpace A 5 ⊓ ghostSpace b = RKResearch.Certified.Graded.zeroSpace A 6 ⊓ ghostSpace b)
+  (seven : (physicalZeroSites b).card = 7) {v : Fin 18 → K} (v6 : v ∈ RKResearch.Certified.Graded.treeSpace A 6)
+  (only : ∀ (i : Fin 18), b i ≠ 0 → RKResearch.Certified.Graded.nodes A i ≠ 1 → v i = 0) : v ∈ ghostSpace b
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_stable_seven_unit_marker_raw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.233s
+user	0m0.883s
+sys	0m0.321s

@@ -1,0 +1,2 @@
+r=x: exact outer gcd degree 40; only the live quadratic remains, and it forces y=0
+r=y: exact outer gcd degree 39; both live residue fields of degrees 5 and 20 force J5(y)=0

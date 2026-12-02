@@ -1,0 +1,2 @@
+original degree 8 times 3; six E3 evaluation coordinates, pivots [0, 2, 2, 3, 4, 5]
+complete original determinant 2469b2c4a7d93b7dd78f94decadaa69062cb88fcdde3b00bac404e3b973a2441 inverse d2e0df3e2059a79acb92bb20ed3f2fa40b0b48838622be9d633f1e798e61c00d matrix product identity 6

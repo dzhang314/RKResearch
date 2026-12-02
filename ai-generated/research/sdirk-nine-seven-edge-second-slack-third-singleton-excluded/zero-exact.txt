@@ -1,0 +1,2 @@
+exact quartic times bN^4 functional, numerator/denominator [-3968, 91648, 742144, 281344, -6911744, -6464864, 26660704, -17075912, 2941225] 60480 degree 8 gcd D=1
+universal interpolation residual = (3/2)S*Y_t; S and Y_t physical nonzero

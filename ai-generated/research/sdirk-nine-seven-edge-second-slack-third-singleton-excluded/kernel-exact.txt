@@ -1,0 +1,1 @@
+six by six original split inverse; two full-degree mod-11 inputs and polynomial Bezout; two actual nonzero feeds

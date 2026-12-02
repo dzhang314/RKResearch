@@ -1,0 +1,22 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'RKResearch.Certified.IntegerPolyRootReplay.Packing.eq_of_packed' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.PackedCuts.factored1234' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.PackedCuts.factored3456' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.PackedCuts.retained_of_shallow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.PackedCuts.candidate_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.PackedCuts.field_candidate_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.PackedCuts.steps_iff_chronological' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.PackedCuts.finite_or_eight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.PackedCuts.negative_diagonal_eight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

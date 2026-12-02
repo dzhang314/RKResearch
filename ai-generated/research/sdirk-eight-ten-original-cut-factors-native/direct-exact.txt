@@ -1,0 +1,17 @@
+1234 28 original marked slots; 295 raw determinant values; factored degree 204
+1235 28 original marked slots; 295 raw determinant values; factored degree 204
+1236 28 original marked slots; 295 raw determinant values; factored degree 204
+1245 28 original marked slots; 295 raw determinant values; factored degree 204
+1246 28 original marked slots; 295 raw determinant values; factored degree 204
+1256 28 original marked slots; 295 raw determinant values; factored degree 204
+1345 28 original marked slots; 295 raw determinant values; factored degree 204
+1346 28 original marked slots; 295 raw determinant values; factored degree 204
+1356 28 original marked slots; 295 raw determinant values; factored degree 204
+1456 28 original marked slots; 295 raw determinant values; factored degree 204
+2345 28 original marked slots; 295 raw determinant values; factored degree 204
+2346 28 original marked slots; 295 raw determinant values; factored degree 204
+2356 28 original marked slots; 295 raw determinant values; factored degree 204
+2456 28 original marked slots; 295 raw determinant values; factored degree 204
+3456 28 original marked slots; 295 raw determinant values; factored degree 204
+76 shared original polynomial arrays, 420 occurrences, all 4425 determinant values checked
+nonzero factors: ten positive-degree integer polynomials with total degree 285; no claim of a tableau at a root

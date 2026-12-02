@@ -1,0 +1,32 @@
+RKFormalMomentMatrixKernel
+RKFormalMomentMatrixKernel.lean:21:0: warning: automatically included section variable(s) unused in theorem `RKResearch.Certified.Graded.NativeMoments.formal_moment_matrix_kernel`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'RKResearch.Certified.Graded.NativeMoments.formal_moment_matrix_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.987s
+user	0m1.054s
+sys	0m0.456s
+AuditRKFormalMomentMatrixKernel
+RKResearch.Certified.Graded.NativeMoments.formal_moment_matrix_kernel.{u_1} {K : Type u_1} [Field K] [CharZero K]
+  {m n : ℕ} (A : Fin m → Fin n → K) (power : Fin m → ℕ) (scale : K) {Q D : Polynomial K} (degree : D.natDegree < n)
+  (entries :
+    ∀ (i : Fin m) (j : Fin n),
+      A i j =
+        scale *
+          Polynomial.eval 1 (RKResearch.Certified.Graded.primitive (Polynomial.X ^ power i * (Q * Polynomial.X ^ ↑j))))
+  (moments :
+    ∀ (i : Fin m), Polynomial.eval 1 (RKResearch.Certified.Graded.primitive (Polynomial.X ^ power i * (Q * D))) = 0)
+  (i : Fin m) : ∑ j, A i j * D.coeff ↑j = 0
+'RKResearch.Certified.Graded.NativeMoments.formal_moment_matrix_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m0.995s
+user	0m0.641s
+sys	0m0.349s

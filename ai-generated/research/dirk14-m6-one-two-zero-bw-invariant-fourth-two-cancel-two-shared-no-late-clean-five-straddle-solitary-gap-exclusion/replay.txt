@@ -1,0 +1,6 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-outside-gap-exclusion 8
+Verified 1 direct mathematical endpoint manifests and all entries.
+formal fixed cubic families pay all three opening equations; quadratic family pays the exact first jet
+202751 360 ordered quartets; 720 literal family roots, 1080 other algebraic residue roots, 2160 solitary-fifth contacts; non-family determinant norm 75041
+202987 360 ordered quartets; 720 literal family roots, 1080 other algebraic residue roots, 2160 solitary-fifth contacts; non-family determinant norm 104393
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-outside-gap-exclusion exact replay byte-matched

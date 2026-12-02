@@ -1,0 +1,7 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-proper-both-mismatch-second-mark 7
+dirk14-m6-one-two-zero-bw-h2-seven-head-primitive-fit 6
+Verified 2 direct mathematical endpoint manifests and all entries.
+1237 120 ordered first/second/third cuts; determinant product 258
+202751 120 ordered first/second/third cuts; determinant product 79817
+202987 120 ordered first/second/third cuts; determinant product 10739
+second-mark original degree-five parent: exact replay byte-matched

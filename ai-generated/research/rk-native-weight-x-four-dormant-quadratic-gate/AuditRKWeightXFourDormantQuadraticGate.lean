@@ -1,0 +1,10 @@
+module
+
+import RKWeightXFourDormantQuadraticGate
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check real_weight_x_jacobi_five_nodal_hull
+#print axioms real_weight_x_jacobi_five_nodal_hull
+#check real_weight_x_four_dormant_quadratic_first_primitive_ne_zero
+#print axioms real_weight_x_four_dormant_quadratic_first_primitive_ne_zero

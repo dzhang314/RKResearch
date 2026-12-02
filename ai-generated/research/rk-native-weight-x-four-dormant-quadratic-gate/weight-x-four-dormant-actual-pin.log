@@ -1,0 +1,41 @@
+RKWeightXFourDormantQuadraticGate
+RKWeightXFourDormantQuadraticGate.lean:110:52: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+RKWeightXFourDormantQuadraticGate.lean:110:52: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.real_weight_x_jacobi_five_nodal_hull' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.real_weight_x_four_dormant_quadratic_first_primitive_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.872s
+user	0m1.582s
+sys	0m0.793s
+AuditRKWeightXFourDormantQuadraticGate
+RKResearch.Certified.Graded.ERK12.WidthEighteen.real_weight_x_jacobi_five_nodal_hull :
+  ∃ S,
+    S.card = 5 ∧
+      (∀ (x : ℝ), x ∈ S ↔ Polynomial.eval x (weightXJacobiFive ℝ) = 0) ∧
+        weightXJacobiFive ℝ = Polynomial.C 462 * RKCert.Endpoint.nodalHull S
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.real_weight_x_jacobi_five_nodal_hull' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.real_weight_x_four_dormant_quadratic_first_primitive_ne_zero
+  (T : Finset ℝ) (four : T.card = 4) (origin : 0 ∈ T) {P : Polynomial ℝ} (pn : P ≠ 0) (pd : P.natDegree ≤ 2)
+  (unit :
+    ∀ (k : Fin 5),
+      Polynomial.eval 1
+          (RKResearch.Certified.Graded.primitive (Polynomial.X ^ ↑k * (P * RKCert.Endpoint.nodalHull T))) =
+        0)
+  {x : ℝ} (hx : x ∈ T) (xn : x ≠ 0) : Polynomial.eval x (RKResearch.Certified.Graded.primitive (Polynomial.X * P)) ≠ 0
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.real_weight_x_four_dormant_quadratic_first_primitive_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.144s
+user	0m0.767s
+sys	0m0.375s

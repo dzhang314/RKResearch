@@ -2,11 +2,11 @@
 
 ## Active real stage-count gaps (December 2, 2026)
 
-The current intervals are **ERK order 12: 19–21**, **DIRK order 14: 19–21**, and **strict SDIRK order 9: 13–14**. None of the following partial results changes these intervals.
+The remaining intervals tracked here are **ERK order 12: 19–21** and **DIRK order 14: 19–21**. **Strict SDIRK order 9 is now sharp at 13 stages over the reals.**
 
 - **ERK12:** The [written 18-stage exclusion](research/erk12-eighteen-real-coverage-join/PROOF.md) gives the lower bound of 19 over the reals. The [Lean terminal-pair reduction](research/native-terminal-pair-projection/README.md) formalizes part of the proof, not the entire exclusion. At 19 stages, within the protected complementary case, [the quiet case is excluded](research/erk12-nineteen-quiet-complementary-complete/README.md) and [the nonquiet case is now excluded too](research/erk12-nineteen-nonquiet-complementary-complete/README.md). Other 19-stage cases are still open.
 - **DIRK14:** The [original M5 gain placement](research/dirk14-m5-original-gain-complete/README.md) is fully excluded at 19 stages. The [M6 one-reverse/two-forward reduction](research/dirk14-m6-one-two-live-q-gram-single-exception/README.md) treats a different gain placement and does not rule it out. On the constructive side, the [20-stage exact order-13 tableau](research/dirk14-degree-seven-half-trapezoid-local-origin-order13/README.md) fails an order-14 condition.
-- **Strict SDIRK9:** In the [exact-depth-seven second-slack case](research/sdirk-nine-seven-edge-zero-beta-signed-three-fourth-singleton-excluded/README.md), the signed cubic rank must be two. For ordinary cubic rank two in that case, [the fourth](research/sdirk-nine-seven-edge-second-slack-fourth-product-fibres-excluded/README.md), [fifth](research/sdirk-nine-seven-edge-second-slack-fifth-singleton-excluded/README.md), and [sixth](research/sdirk-nine-seven-edge-second-slack-sixth-singleton-excluded/README.md) singleton placements are excluded. The third remains open, as does the overall 13-stage exclusion. The finite arithmetic lemmas were checked on four Lean releases.
+- **Strict SDIRK9:** The [13-stage real-algebraic tableau](research/sdirk-nine-thirteen-real-upper/README.md) satisfies all 486 rooted-tree conditions through order nine, with a nonzero order-ten chain residual. It attains the [Lean-checked lower bound of 13](lean/RKCert/SDIRKStageFloor.lean). The upper witness is verified by exact arithmetic with rigorous real-root isolation, not yet by an end-to-end Lean proof.
 
 **Strict SDIRK order eight: exactly 11 stages over the reals.** The [last valuation exclusion](research/sdirk-eight-width-ten-no-positive-diagonal-valuation-at-786433/README.md) completes the lower bound at the same prime, 786433: the common nonzero diagonal can have neither negative, zero, nor positive valuation. Thus 11 stages are necessary over every characteristic-zero field and, by rational localization and passage to a residue field, every characteristic-zero nonzero commutative ring with a unit common diagonal. The [native Lean real tableau](lean/evidence/reviewed-native-sdirk118-witness-20261125/README.md) attains 11. The lower bound uses written mathematics and exact reproducible arithmetic; its arithmetic receipts are checked in Lean, but the lower proof is not formalized end to end. The earlier 10–11 intervals below are historical for the reals; the uniform lower bound for arbitrary characteristic stays 10.
 
@@ -55,7 +55,7 @@ The current intervals are **ERK order 12: 19–21**, **DIRK order 14: 19–21**,
 
 **Strict real SDIRK8, coprime mixed quartic with a reflected rear.** The [whole reflected star-gap chart](research/sdirk-eight-quadratic-coprime-mixed-quartic-star-gap-reflected-reconstruction/README.md) is excluded for every possible position of its extra zero ordinary weight **with that ordinary reflected rear**, including actual shape-rank loss and a zero fourth or fifth response. The proof combines original-field eliminants, exact finite replays, and portable Lean checks on the terminal polynomial Bézout identities. The arithmetic rear and other charts remain separate; the unrestricted interval is still **10–11**.
 
-**Strict SDIRK9: the two fourth-height stages are clean in the remaining third-singleton chart.** The [dirty-fourth exclusion](research/sdirk-nine-seven-edge-second-slack-third-dirty-fourth-excluded/README.md) establishes nonsingularity of the three adjacent two-stage blocks and excludes a nonzero quadratic defect on a fourth-height stage in the specified depth-seven, cubic-rank-two, second-slack case. The geometric argument is written; ten finite arithmetic certificates were independently audited on Lean 4.34.1 through 4.37.0-rc1. This does not exclude the clean-fourth case or change the 13–14 bound.
+**Strict SDIRK9: the two fourth-height stages are clean in the remaining third-singleton chart.** The [dirty-fourth exclusion](research/sdirk-nine-seven-edge-second-slack-third-dirty-fourth-excluded/README.md) establishes nonsingularity of the three adjacent two-stage blocks and excludes a nonzero quadratic defect on a fourth-height stage in the specified depth-seven, cubic-rank-two, second-slack case. The geometric argument is written; ten finite arithmetic certificates were independently audited on Lean 4.34.1 through 4.37.0-rc1. This scoped result does not exclude the clean-fourth case. It predates the 13-stage real construction above.
 
 The [third-singleton source-only reduction](research/sdirk-nine-seven-edge-second-slack-third-source-only-fifth-sum/README.md) also excludes a fifth-height defect and proves a collision-safe formula for the two fifth abscissae. The geometric argument is written and six finite arithmetic lemmas were audited independently on all four Lean versions. The surviving source-only case is not excluded.
 
@@ -117,7 +117,7 @@ In the corresponding canceled-origin chart, the [off-grid unheaded reverse-clock
 | 6 | 7 | 5 | 7 |
 | 7 | 9 | 7 | **9** |
 | 8 | 11 | 8 | 10–11 |
-| 9 | 13 | 10 | 13–14 |
+| 9 | 13 | 10 | **13** |
 | 10 | **15** | **11** | 15–17 |
 | 11 | **17** | **13** | 18–20 |
 | 12 | 19–21 | **15** | 21–23 |

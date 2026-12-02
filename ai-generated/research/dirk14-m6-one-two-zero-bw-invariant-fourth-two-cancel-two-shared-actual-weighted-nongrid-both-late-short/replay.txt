@@ -1,0 +1,9 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-proper-one-fit 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-proper-both-mismatch-cut 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-tail-rank 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-weighted-tail 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-raw15-fifth-closure 7
+Verified 5 direct mathematical endpoint manifests and all entries.
+Four exact anchored primitive formulas; all 15 golden-ratio pair guards nonzero.
+Ordered-by-value proper pairs with negative/positive discriminant: 7 8
+Complete real two-proper nongrid clock candidates below/above reflected 1: 12 4

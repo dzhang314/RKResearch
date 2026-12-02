@@ -1,0 +1,6 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-second-tap 7
+Verified 1 direct mathematical endpoint manifests and all entries.
+1237 120 quadratic-fibre guards; 360 both-fourth-zero guards and nonidentity probes; probe histogram [(1, 360)] products 95 214 470
+202751 120 quadratic-fibre guards; 360 both-fourth-zero guards and nonidentity probes; probe histogram [(1, 360)] products 118531 113379 198769
+202987 120 quadratic-fibre guards; 360 both-fourth-zero guards and nonidentity probes; probe histogram [(1, 360)] products 59654 145133 76787
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-second-tap exact replay byte-matched

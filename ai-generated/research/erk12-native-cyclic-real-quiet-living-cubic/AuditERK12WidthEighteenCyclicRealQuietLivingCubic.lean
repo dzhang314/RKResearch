@@ -1,0 +1,10 @@
+module
+
+import ERK12WidthEighteenCyclicRealQuietLivingCubic
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check CyclicActualHeadFrame.real_four_dormant_living_trace_degree
+#print axioms CyclicActualHeadFrame.real_four_dormant_living_trace_degree
+#check CyclicActualHeadFrame.real_quiet_living_length_three_cubic_profile
+#print axioms CyclicActualHeadFrame.real_quiet_living_length_three_cubic_profile

@@ -1,0 +1,4 @@
+Receiver 1: two live simple real quadratic roots, all true coefficient pivots, and strict inconsistency at the only singular determinant.
+Receiver 2: two live simple real quadratic roots, all true coefficient pivots, and strict inconsistency at the only singular determinant.
+Receiver 3: two live simple real quadratic roots, all true coefficient pivots, and strict inconsistency at the only singular determinant.
+Six exact gate candidates only; the actual cardinal affine hull and both literal low conditions remain to be paid.

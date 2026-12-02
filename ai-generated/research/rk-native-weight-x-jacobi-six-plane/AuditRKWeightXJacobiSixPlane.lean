@@ -1,0 +1,9 @@
+module
+import RKWeightXJacobiSixPlane
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+#check weight_x_jacobi_six_primitive_moment
+#check degree_six_weight_x_unit_moments_jacobi_plane
+#check weight_x_jacobi_five_six_no_common_root
+#print axioms weight_x_jacobi_six_primitive_moment
+#print axioms degree_six_weight_x_unit_moments_jacobi_plane
+#print axioms weight_x_jacobi_five_six_no_common_root

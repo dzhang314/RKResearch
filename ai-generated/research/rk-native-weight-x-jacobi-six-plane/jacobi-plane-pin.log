@@ -1,0 +1,38 @@
+RKWeightXJacobiSixPlane
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.weight_x_jacobi_six_primitive_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.degree_six_weight_x_unit_moments_jacobi_plane' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.weight_x_jacobi_five_six_no_common_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m3.478s
+user	0m3.136s
+sys	0m0.332s
+AuditRKWeightXJacobiSixPlane
+RKResearch.Certified.Graded.ERK12.WidthEighteen.weight_x_jacobi_six_primitive_moment.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] (k : Fin 5) :
+  Polynomial.eval 1 (RKResearch.Certified.Graded.primitive (Polynomial.X ^ (1 + ↑k) * weightXJacobiSix K)) = 0
+RKResearch.Certified.Graded.ERK12.WidthEighteen.degree_six_weight_x_unit_moments_jacobi_plane.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {P : Polynomial K} (pd : P.natDegree ≤ 6)
+  (zero : ∀ (k : Fin 5), Polynomial.eval 1 (RKResearch.Certified.Graded.primitive (Polynomial.X ^ (1 + ↑k) * P)) = 0) :
+  ∃ a b, P = Polynomial.C a * weightXJacobiSix K + Polynomial.C b * weightXJacobiFive K
+RKResearch.Certified.Graded.ERK12.WidthEighteen.weight_x_jacobi_five_six_no_common_root.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] {x : K} (five : Polynomial.eval x (weightXJacobiFive K) = 0)
+  (six : Polynomial.eval x (weightXJacobiSix K) = 0) : False
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.weight_x_jacobi_six_primitive_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.degree_six_weight_x_unit_moments_jacobi_plane' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.weight_x_jacobi_five_six_no_common_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.192s
+user	0m0.897s
+sys	0m0.287s

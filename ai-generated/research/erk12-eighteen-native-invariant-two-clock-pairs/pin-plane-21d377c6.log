@@ -1,0 +1,7 @@
+RKClockInvariantTwoSupport
+'RKResearch.Certified.Graded.invariant_plane_clock_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.non_eigen_has_two_active_clocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m1.375s
+user	0m0.938s
+sys	0m0.421s

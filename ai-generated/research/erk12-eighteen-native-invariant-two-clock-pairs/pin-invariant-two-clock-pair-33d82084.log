@@ -1,0 +1,8 @@
+ERK12WidthEighteenInvariantTwoClockPair
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_nonaligned_invariant_two_clock_pairs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m11.469s
+user	0m9.861s
+sys	0m0.745s

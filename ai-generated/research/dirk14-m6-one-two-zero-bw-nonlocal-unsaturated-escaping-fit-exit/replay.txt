@@ -1,0 +1,11 @@
+dirk14-m6-one-two-live-q-gram-single-exception 6
+dirk14-m6-one-two-zero-bw-nonlocal-high-common-root-exits 6
+Verified 2 direct mathematical endpoint manifests and all entries.
+1237 4 90 primitive/determinant products 225 582
+1237 5 36 primitive/determinant products 66 964
+1361 4 90 primitive/determinant products 1302 798
+1361 5 36 primitive/determinant products 1137 917
+202751 4 90 primitive/determinant products 65211 74660
+202751 5 36 primitive/determinant products 58671 149463
+202987 4 90 primitive/determinant products 63018 87956
+202987 5 36 primitive/determinant products 5235 63835

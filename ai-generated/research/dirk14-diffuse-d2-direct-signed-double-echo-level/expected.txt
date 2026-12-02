@@ -1,0 +1,2 @@
+Exact degree-two level, coprime coefficients, original quadratic primitive decomposition and live reduced primitive-root guards.
+The scoped generic no-third or singular-ninth result is the written undivided argument, not a stage bound.

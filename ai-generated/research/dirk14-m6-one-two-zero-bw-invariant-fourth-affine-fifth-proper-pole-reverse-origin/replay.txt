@@ -1,0 +1,9 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-affine-fifth-proper-pole-reverse-offgrid 7
+dirk14-m6-invariant-fourth-two-nonzero-core-clocks 6
+dirk14-m6-one-two-zero-bw-h2-seven-head-primitive-fit 6
+Verified 3 direct mathematical endpoint manifests and all entries.
+existing low gates and compensated high arithmetic: exact replay byte-matched
+1237 six fixed pivots; unanchored two-Legendre origin determinant product 427
+1361 six fixed pivots; unanchored two-Legendre origin determinant product 369
+202751 six fixed pivots; unanchored two-Legendre origin determinant product 86244
+202987 six fixed pivots; unanchored two-Legendre origin determinant product 128192

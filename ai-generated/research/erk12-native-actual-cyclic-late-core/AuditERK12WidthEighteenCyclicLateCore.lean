@@ -1,0 +1,8 @@
+module
+
+import ERK12WidthEighteenCyclicLateCore
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check actual_minimum_cyclic_visible_no_late_null_raw
+#print axioms actual_minimum_cyclic_visible_no_late_null_raw

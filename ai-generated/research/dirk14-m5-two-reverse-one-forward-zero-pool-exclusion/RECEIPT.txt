@@ -1,0 +1,32 @@
+$ bash replay.sh
+README.md: OK
+AffineTap.lean: OK
+replay.py: OK
+replay.log: OK
+lean.log: OK
+202751: roots [8122, 39185, 86172, 116580, 163567, 194630]; 3600 exact donor-free cofactor tests, product 29895
+202987: roots [9318, 19286, 22445, 180543, 183702, 193670]; 3600 exact donor-free cofactor tests, product 178144
+$ lean 4.34.1 -j1 ZeroPoolOneForward.lean
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+'RKResearch.DIRK14.M5.TwoReverseOneForwardZeroPool.cleanResidue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK14.M5.TwoReverseOneForwardZeroPool.rightmostCausal' does not depend on any axioms
+$ lean 4.35.0 -j1 ZeroPoolOneForward.lean
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+'RKResearch.DIRK14.M5.TwoReverseOneForwardZeroPool.cleanResidue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK14.M5.TwoReverseOneForwardZeroPool.rightmostCausal' does not depend on any axioms
+$ lean 4.36.0 -j1 ZeroPoolOneForward.lean
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'RKResearch.DIRK14.M5.TwoReverseOneForwardZeroPool.cleanResidue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK14.M5.TwoReverseOneForwardZeroPool.rightmostCausal' does not depend on any axioms
+$ lean 4.37.0-rc1 -j1 ZeroPoolOneForward.lean
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+'RKResearch.DIRK14.M5.TwoReverseOneForwardZeroPool.cleanResidue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.DIRK14.M5.TwoReverseOneForwardZeroPool.rightmostCausal' does not depend on any axioms

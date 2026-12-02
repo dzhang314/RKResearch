@@ -1,0 +1,25 @@
+../dirk14-m5-disjoint-local-short-complete/SHA256SUMS: OK
+README.md: OK
+verify_inputs.py: OK
+PINNED.tsv: OK
+inputs.receipt.txt: OK
+dirk14-m5-one-forward-local-fourth-reduction 4
+dirk14-m5-disjoint-local-short-fourth 5
+dirk14-m5-disjoint-identity-quintic 5
+dirk14-m5-disjoint-quartic-escape-budget 3
+dirk14-m5-disjoint-quartic-reverse-fourth 5
+dirk14-m5-disjoint-ordinary-head-exclusion 3
+dirk14-m5-disjoint-invariant-quintic-identity 5
+dirk14-m5-disjoint-invariant-quintic-anchored 5
+dirk14-m5-disjoint-invariant-quintic-constant-remainder 5
+dirk14-m5-disjoint-invariant-quintic-clean-reduction 5
+dirk14-m5-disjoint-simple-origin-pole 5
+dirk14-m5-disjoint-simple-active-identity 5
+dirk14-m5-disjoint-affine-inactive-nondivisible 6
+dirk14-m5-disjoint-simple-active-nonidentity-paid-splits 6
+dirk14-m5-disjoint-simple-active-one-missing-ratio 5
+dirk14-m5-disjoint-simple-active-virtual-first 5
+dirk14-m5-disjoint-simple-active-causal-conjugation 5
+dirk14-m5-disjoint-simple-active-causal-shadow 5
+dirk14-m5-disjoint-unerased-two-quadratics 6
+Verified 19 frozen direct packet manifests and all entries.

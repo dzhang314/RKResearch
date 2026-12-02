@@ -1,0 +1,9 @@
+module
+import ERK12WidthEighteenCyclicRankTwoHeadFit
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+#check CyclicActualHeadFrame.rank_two_paid_quartic
+#check CyclicActualHeadFrame.rank_two_sixth_model
+#check CyclicActualHeadFrame.rank_two_active_offsets_ge_twelve
+#print axioms CyclicActualHeadFrame.rank_two_paid_quartic
+#print axioms CyclicActualHeadFrame.rank_two_sixth_model
+#print axioms CyclicActualHeadFrame.rank_two_active_offsets_ge_twelve

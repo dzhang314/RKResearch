@@ -1,0 +1,7 @@
+module
+import ERK12WidthEighteenMinimumStableOriginHeadFloor
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+#check actual_minimum_stable_positive_origin_head_clock_floor
+#print axioms actual_minimum_stable_positive_origin_head_clock_floor
+#check actual_minimum_stable_positive_origin_small_pure_support_raw
+#print axioms actual_minimum_stable_positive_origin_small_pure_support_raw

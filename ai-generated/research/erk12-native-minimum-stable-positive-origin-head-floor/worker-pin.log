@@ -1,0 +1,54 @@
+ERK12WidthEighteenMinimumStableOriginHeadFloor
+ERK12WidthEighteenMinimumStableOriginHeadFloor.lean:37:8: warning: automatically included section variable(s) unused in theorem `_private.ERK12WidthEighteenMinimumStableOriginHeadFloor.0.RKResearch.Certified.Graded.ERK12.WidthEighteen.stable_origin_head_first_eight_moments`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ERK12WidthEighteenMinimumStableOriginHeadFloor.lean:68:8: warning: automatically included section variable(s) unused in theorem `_private.ERK12WidthEighteenMinimumStableOriginHeadFloor.0.RKResearch.Certified.Graded.ERK12.WidthEighteen.stable_origin_second_two_moments`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ERK12WidthEighteenMinimumStableOriginHeadFloor.lean:97:8: warning: automatically included section variable(s) unused in theorem `_private.ERK12WidthEighteenMinimumStableOriginHeadFloor.0.RKResearch.Certified.Graded.ERK12.WidthEighteen.active_weighted_pool_sites_le`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_stable_positive_origin_head_clock_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_stable_positive_origin_small_pure_support_raw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m9.781s
+user	0m2.859s
+sys	0m2.402s
+AuditERK12WidthEighteenMinimumStableOriginHeadFloor
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_stable_positive_origin_head_clock_floor.{u_1}
+  {K : Type u_1} [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6) (k6 : WidthGhostRank A b 6 = 3) {t : Fin 18}
+  (last : RKResearch.Certified.Graded.Reverse.LastActive b t) {U : Submodule K (Fin 18 → K)} {w : Fin 18 → K}
+  (F : MinimumStableOriginFrame A b t U w) :
+  9 ≤
+    (RKCert.Endpoint.WeightedClock.weightedSites (RKResearch.Certified.Graded.nodes A)
+        ((RKResearch.Certified.Graded.diag b) w)).card
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_stable_positive_origin_head_clock_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_stable_positive_origin_small_pure_support_raw.{u_1}
+  {K : Type u_1} [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6) (k6 : WidthGhostRank A b 6 = 3) {t : Fin 18}
+  (last : RKResearch.Certified.Graded.Reverse.LastActive b t) {U : Submodule K (Fin 18 → K)} {w : Fin 18 → K}
+  (F : MinimumStableOriginFrame A b t U w) {v : Fin 18 → K} (pure : v ∈ RKResearch.Certified.Graded.zeroSpace A 6)
+  {S : Finset (Fin 18)} (size : S.card ≤ 6) (support : ∀ i ∉ S, v i = 0) : v ∈ ghostSpace b
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_stable_positive_origin_small_pure_support_raw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.397s
+user	0m0.779s
+sys	0m0.396s

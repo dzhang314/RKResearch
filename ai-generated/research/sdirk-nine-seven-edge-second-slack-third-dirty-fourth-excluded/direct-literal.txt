@@ -1,0 +1,2 @@
+literal 191 138 27 two-tap transports, integrated anchor 120 head/Hankel [126, 34] [2, 17, 2, 28] two cubic gcds and unit values 118 51 72
+literal 233 35 27 two-tap transports, integrated anchor 43 head/Hankel [64, 64] [167, 67, 51, 38] two cubic gcds and unit values 133 74 118

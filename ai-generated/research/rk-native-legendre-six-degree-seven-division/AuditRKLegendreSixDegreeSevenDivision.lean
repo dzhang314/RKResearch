@@ -1,0 +1,8 @@
+module
+
+import RKLegendreSixDegreeSevenDivision
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check degree_seven_unit_moments_legendre_affine
+#print axioms degree_seven_unit_moments_legendre_affine

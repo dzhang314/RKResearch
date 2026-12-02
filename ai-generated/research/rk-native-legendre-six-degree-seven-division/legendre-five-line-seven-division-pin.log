@@ -1,0 +1,68 @@
+RKLegendreFiveMomentLine
+RKLegendreFiveMomentLine.lean:22:0: warning: automatically included section variable(s) unused in theorem `RKResearch.Certified.Graded.ERK12.WidthEighteen.minimum_legendre_five_natDegree_le`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+RKLegendreFiveMomentLine.lean:26:0: warning: automatically included section variable(s) unused in theorem `RKResearch.Certified.Graded.ERK12.WidthEighteen.minimum_legendre_five_top_coeff`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+RKLegendreFiveMomentLine.lean:31:0: warning: automatically included section variable(s) unused in theorem `RKResearch.Certified.Graded.ERK12.WidthEighteen.minimum_legendre_five_eval`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.degree_five_unit_moments_legendre_line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.minimum_legendre_five_ne_zero_at_six_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m6.799s
+user	0m3.859s
+sys	0m1.210s
+AuditRKLegendreFiveMomentLine
+RKResearch.Certified.Graded.ERK12.WidthEighteen.degree_five_unit_moments_legendre_line.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] {P : Polynomial K} (pd : P.natDegree ≤ 5)
+  (zero : ∀ (k : Fin 5), Polynomial.eval 1 (RKResearch.Certified.Graded.primitive (Polynomial.X ^ ↑k * P)) = 0) :
+  ∃ a, P = Polynomial.C a * minimumLegendreFive K
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.degree_five_unit_moments_legendre_line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.minimum_legendre_five_ne_zero_at_six_root.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] {x : K} (h6 : Polynomial.eval x (minimumLegendreSix K) = 0) :
+  Polynomial.eval x (minimumLegendreFive K) ≠ 0
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.minimum_legendre_five_ne_zero_at_six_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.059s
+user	0m0.714s
+sys	0m0.335s
+RKLegendreSixDegreeSevenDivision
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.degree_seven_unit_moments_legendre_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.909s
+user	0m1.612s
+sys	0m0.290s
+AuditRKLegendreSixDegreeSevenDivision
+RKResearch.Certified.Graded.ERK12.WidthEighteen.degree_seven_unit_moments_legendre_affine.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] {F : Polynomial K} (degree : F.natDegree ≤ 7)
+  (moments : ∀ (k : Fin 5), Polynomial.eval 1 (RKResearch.Certified.Graded.primitive (Polynomial.X ^ ↑k * F)) = 0)
+  {x : K} (froot : Polynomial.eval x F = 0) (lroot : Polynomial.eval x (minimumLegendreSix K) = 0) :
+  ∃ Q, Q.natDegree ≤ 1 ∧ F = Q * minimumLegendreSix K
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.degree_seven_unit_moments_legendre_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.208s
+user	0m0.871s
+sys	0m0.327s

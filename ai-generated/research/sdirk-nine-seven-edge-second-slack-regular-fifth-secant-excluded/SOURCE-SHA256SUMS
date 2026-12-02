@@ -1,0 +1,9 @@
+d609f9b5265892fcd7d681048f71608fad5f7fe467e3e35f45b82e34f098b25d  README.md
+9d478ab5f9413aa0f565e106162883b64ac464b7f46cfd8637e4bd7c1219a3e8  certify.py
+4a56ee6cb4d9a176d6a606b2a23f13e99741106e93955ba005b4e1859f261130  direct.py
+da5928942f10cbcbfa7718ebe0c42cd3c601201fc1fc76085bc347e9a0948e7e  kernel.py
+6b9f0e8aab794fd6ad3a51005d09b90510a68d9672e75b4da164720ecb1d525e  stock.py
+2dc6ef7a521c2544ef3d3566554b047060b1e9765b423c272df616158eb6667e  ../../lean/RKCert/ReviewedNative/SDIRK9SecondSlackFifthSecant.lean
+7a0912d4edd8df6d81025bbdec89a7a2e76137d186c51fe737e2a392d0a94303  ../sdirk-nine-seven-edge-second-slack-third-singleton-excluded/SHA256SUMS
+7594093ce770288e96b3a5c5fef638e028038e3023f119f9958a37f6f37d1f17  ../sdirk-nine-seven-edge-second-slack-regular-fourth-on-excluded/SHA256SUMS
+e9de4d478042eeb5724836798854b111309af9c92e6a167f5aa314e6812cc5ae  ../sdirk-nine-seven-edge-ordinary-second-slack-regular-candidates/SHA256SUMS

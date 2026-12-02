@@ -1,0 +1,20 @@
+source 349 157 14 156 donors 234 117 Dlc,Dprime,Clc,Cprime,A,L,donor gap,read det,w3 [252, 325, 1, 186, 261, 19, 117, 346, 3]
+first six grade-three cardinal determinant 166
+first paid rank-four rows/det (0, 1, 2, 3) 46 Klein coefficients (274, 68, 78) roots [6, 190]
+line 6 p01 205 quadratic (186, 316, 1) f4 [(55, 219), (327, 276)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 35 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 313
+line 190 p01 16 quadratic (198, 78, 1) f4 [(285, 221), (335, 294)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 261 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 303
+source 349 157 14 156 donors 117 234 Dlc,Dprime,Clc,Cprime,A,L,donor gap,read det,w3 [252, 325, 1, 186, 261, 19, 232, 3, 3]
+first six grade-three cardinal determinant 183
+first paid rank-four rows/det (0, 1, 2, 3) 303 Klein coefficients (274, 68, 78) roots [6, 190]
+line 6 p01 205 quadratic (186, 316, 1) f4 [(55, 219), (327, 276)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 314 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 36
+line 190 p01 16 quadratic (198, 78, 1) f4 [(285, 221), (335, 294)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 88 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 46
+source 383 311 319 335 donors 377 8 Dlc,Dprime,Clc,Cprime,A,L,donor gap,read det,w3 [93, 140, 1, 361, 353, 252, 369, 134, 169]
+first six grade-three cardinal determinant 270
+first paid rank-four rows/det (0, 1, 2, 3) 276 Klein coefficients (287, 326, 219) roots [162, 237]
+line 162 p01 356 quadratic (378, 332, 1) f4 [(9, 378), (42, 210)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 363 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 33
+line 237 p01 246 quadratic (345, 195, 1) f4 [(205, 97), (366, 263)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 236 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 248
+source 383 311 319 335 donors 8 377 Dlc,Dprime,Clc,Cprime,A,L,donor gap,read det,w3 [93, 140, 1, 361, 353, 252, 14, 249, 169]
+first six grade-three cardinal determinant 113
+first paid rank-four rows/det (0, 1, 2, 3) 107 Klein coefficients (287, 326, 219) roots [162, 237]
+line 162 p01 356 quadratic (378, 332, 1) f4 [(9, 378), (42, 210)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 20 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 350
+line 237 p01 246 quadratic (345, 195, 1) f4 [(205, 97), (366, 263)] E8 rows/det (0, 1, 2, 3, 4, 5, 6, 7) 147 line-rank before kernel 5 final rows/det (0, 1, 2, 3, 4, 8) 135

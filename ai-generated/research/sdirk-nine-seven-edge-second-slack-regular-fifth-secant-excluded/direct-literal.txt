@@ -1,0 +1,4 @@
+place 349 actual four clocks/defects [(55, 219), (327, 276)] quartic zero-on-prefix image [0, 61, 67, 0] independent quotient minor ((0, 1, 2), (0, 1, 3), 233)
+place 349 actual four clocks/defects [(285, 221), (335, 294)] quartic zero-on-prefix image [0, 61, 67, 0] independent quotient minor ((0, 1, 2), (0, 1, 3), 113)
+place 383 actual four clocks/defects [(9, 378), (42, 210)] quartic zero-on-prefix image [0, 378, 122, 0] independent quotient minor ((0, 1, 2), (0, 1, 3), 170)
+place 383 actual four clocks/defects [(205, 97), (366, 263)] quartic zero-on-prefix image [0, 378, 122, 0] independent quotient minor ((0, 1, 2), (0, 1, 3), 18)

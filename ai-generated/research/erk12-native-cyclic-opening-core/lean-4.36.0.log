@@ -1,0 +1,46 @@
+ERK12WidthEighteenCyclicOpeningCore
+ERK12WidthEighteenCyclicOpeningCore.lean:46:22: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ERK12WidthEighteenCyclicOpeningCore.lean:46:22: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ERK12WidthEighteenCyclicOpeningCore.lean:81:40: warning: This simp argument is unused:
+  mat_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [q, monomialStageDefect, pow_one, c]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_cyclic_rank_two_opening_core' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.199s
+user	0m1.346s
+sys	0m0.631s
+AuditERK12WidthEighteenCyclicOpeningCore
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_cyclic_rank_two_opening_core.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (nonaligned : RKResearch.Certified.Graded.Reverse.firstSeed A b ≠ 0)
+  (noEigen :
+    ∀ (a : K),
+      (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.firstSeed A b) ≠
+        a • RKResearch.Certified.Graded.Reverse.firstSeed A b)
+  (escape :
+    ¬Submodule.map (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+          (RKResearch.Certified.Graded.Reverse.back A b 1) ≤
+        RKResearch.Certified.Graded.Reverse.back A b 1)
+  {U : Submodule K (Fin 18 → K)} {w : Fin 18 → K} (H : MinimumLiveHead A 2 U w) :
+  b 1 = 0 ∧
+    RKResearch.Certified.Graded.Reverse.firstSeed A b 1 = 0 ∧
+      b 2 = 0 ∧ RKResearch.Certified.Graded.Reverse.firstSeed A b 2 = 0
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_cyclic_rank_two_opening_core' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m0.967s
+user	0m0.653s
+sys	0m0.310s

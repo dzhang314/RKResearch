@@ -1,0 +1,2 @@
+Four original compatibility gates: rational contraction on 1e-113 box; correction <1e-125 and derivative norm <1e-80
+Guards on entire box: all scalar gaps >.043, raw masses .021<abs<2, actual pure-old quartic read |Z|>.3

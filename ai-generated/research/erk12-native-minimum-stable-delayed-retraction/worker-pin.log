@@ -1,0 +1,50 @@
+ERK12WidthEighteenMinimumStableDelayedRetraction
+ERK12WidthEighteenMinimumStableDelayedRetraction.lean:69:8: warning: automatically included section variable(s) unused in theorem `_private.ERK12WidthEighteenMinimumStableDelayedRetraction.0.RKResearch.Certified.Graded.ERK12.WidthEighteen.stable_delayed_local_kernel_data`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_stable_retained_unit_marker_model' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_stable_delayed_retraction_or_unit_marker' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m3.128s
+user	0m2.463s
+sys	0m0.633s
+AuditERK12WidthEighteenMinimumStableDelayedRetraction
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_stable_retained_unit_marker_model.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) {Q : SharpPaidRetraction A b}
+  {cut : Fin 18} (C : SharpRetainedCut Q.kept cut) {T : Fin 18 → K} (M : MinimumStableRetainedUnitMarker A b Q cut T) :
+  T - (42 * (RKResearch.Certified.Graded.row b) T) • unitSixModel A ∈ RKResearch.Certified.Graded.zeroSpace A 6
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_stable_retained_unit_marker_model' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_stable_delayed_retraction_or_unit_marker.{u_1}
+  {K : Type u_1} [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (k6 : WidthGhostRank A b 6 = 3) {t : Fin 18} (last : RKResearch.Certified.Graded.Reverse.LastActive b t)
+  (D : MinimumAlignedDelayed A b t) {U : Submodule K (Fin 18 → K)} {w : Fin 18 → K} (H : MinimumLiveHead A 2 U w)
+  (rawCore : U ≤ ghostSpace b)
+  (same :
+    RKResearch.Certified.Graded.zeroSpace A 5 ⊓ ghostSpace b = RKResearch.Certified.Graded.zeroSpace A 6 ⊓ ghostSpace b)
+  {ρ : Fin 18 → K}
+  (split :
+    RKResearch.Certified.Graded.Reverse.annih (RKResearch.Certified.Graded.treeSpace A 6) =
+      RKResearch.Certified.Graded.Reverse.back A b 4 ⊔ K ∙ ρ)
+  (ρt : ρ t ≠ 0) :
+  (∃ Q,
+      StableSevenRetractionKernel Q ∧
+        ∃ cut, SharpRetainedCut Q.kept cut ∧ ∃ T, MinimumStableRetainedUnitMarker A b Q cut T) ∨
+    ∃ Q, StableSevenRetractionKernel Q ∧ ∃ cut, SaturatedRawTail Q cut
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_stable_delayed_retraction_or_unit_marker' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.790s
+user	0m1.327s
+sys	0m0.440s

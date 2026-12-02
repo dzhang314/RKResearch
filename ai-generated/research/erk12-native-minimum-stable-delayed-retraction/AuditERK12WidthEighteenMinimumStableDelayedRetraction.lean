@@ -1,0 +1,7 @@
+module
+import ERK12WidthEighteenMinimumStableDelayedRetraction
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+#check actual_minimum_stable_retained_unit_marker_model
+#print axioms actual_minimum_stable_retained_unit_marker_model
+#check actual_minimum_stable_delayed_retraction_or_unit_marker
+#print axioms actual_minimum_stable_delayed_retraction_or_unit_marker

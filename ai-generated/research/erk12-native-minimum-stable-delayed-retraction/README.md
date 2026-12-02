@@ -1,0 +1,3 @@
+# Actual delayed stable retraction or separately certified late living-unit marker
+
+Choose a least retained original set with genuine raw quintic kernel. If the arbitrary original terminal-reading dual sees a local balanced raw direction, compensate it at the living unit terminal for a true late E6 vector of nonzero original ordinary mass. Otherwise the local kernel is anchored pure F5. Its genuine advance is original pure F6 and supported on at most five chronological successors, hence raw; stable core clock invariance earns all h-pool vanishing. Strict paid linear fold then saturates. The optional marker raw support need not be at unit. Exact Lean 4.36.0 source/fresh 3.128s/1.790s; both audited standard-only endpoints.

@@ -1,0 +1,12 @@
+literal two-match scalar+F3 linear rank pairs 233 [(7, 8), (7, 8), (7, 8), (7, 8), (7, 8), (7, 8), (7, 8), (7, 8), (7, 8), (7, 8)]
+literal complete quartic projective checks 233 matched index 0 five distinct genuine minors on 20 independent eight-row prefixes
+literal complete quartic projective checks 233 matched index 1 five distinct genuine minors on 20 independent eight-row prefixes
+literal complete quartic projective checks 233 matched index 2 five distinct genuine minors on 20 independent eight-row prefixes
+literal complete quartic projective checks 233 matched index 3 five distinct genuine minors on 20 independent eight-row prefixes
+literal complete quartic projective checks 233 matched index 4 five distinct genuine minors on 20 independent eight-row prefixes
+literal two-match scalar+F3 linear rank pairs 1009 [(7, 8), (7, 8), (7, 8), (7, 8), (7, 8), (7, 8), (7, 8), (7, 8), (7, 8), (7, 8)]
+literal complete quartic projective checks 1009 matched index 0 five distinct genuine minors on 20 independent eight-row prefixes
+literal complete quartic projective checks 1009 matched index 1 five distinct genuine minors on 20 independent eight-row prefixes
+literal complete quartic projective checks 1009 matched index 2 five distinct genuine minors on 20 independent eight-row prefixes
+literal complete quartic projective checks 1009 matched index 3 five distinct genuine minors on 20 independent eight-row prefixes
+literal complete quartic projective checks 1009 matched index 4 five distinct genuine minors on 20 independent eight-row prefixes

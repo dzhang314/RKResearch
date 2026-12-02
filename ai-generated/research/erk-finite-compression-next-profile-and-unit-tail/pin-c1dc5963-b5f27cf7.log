@@ -1,0 +1,25 @@
+ERKFiniteTreeRankCompressionNext
+'RKResearch.Certified.Graded.finite_tree_relation_next_profiles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.finite_tree_relation_raw_next_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.085s
+user	0m1.266s
+sys	0m0.666s
+ERK12WidthEighteenNonalignedUnitTail
+'RKResearch.Certified.Graded.Reverse.LastActive.seed_tail_of_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.LastActive.back_tail_of_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_nonaligned_unit_axis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.495s
+user	0m1.051s
+sys	0m0.365s

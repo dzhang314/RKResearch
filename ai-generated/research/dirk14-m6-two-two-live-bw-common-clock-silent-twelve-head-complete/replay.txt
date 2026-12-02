@@ -1,0 +1,10 @@
+dirk14-m6-two-two-live-bw-common-clock-silent-twelve-head-headed-onclock-carrier-placement 6
+dirk14-m6-two-two-live-bw-common-clock-silent-twelve-head-headed-onclock-carrier-13-14 6
+dirk14-m6-two-two-live-bw-common-clock-silent-twelve-head-headless-formal-complete 6
+dirk14-m6-two-two-live-bw-common-clock-silent-twelve-head-headed-offclock-single-return 6
+dirk14-m6-two-two-live-bw-common-clock-silent-thirteen-head-complete 6
+Verified 5 direct mathematical endpoint manifests and all entries.
+16 exact weighted-cap ranks, including actual zero shared head and separate inverse-zero exterior.
+64 literal raw12 tap controls at a new shared clock; 16 through both paid G commutators.
+48 literal x=0 repeat controls, including 16 paid cases with a nonzero carrier diagonal.
+6 exact late original support layouts; guarded inverse-zero and triple primitive factors.

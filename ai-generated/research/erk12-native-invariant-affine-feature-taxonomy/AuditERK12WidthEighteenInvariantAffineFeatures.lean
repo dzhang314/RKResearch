@@ -1,0 +1,13 @@
+module
+public import ERK12WidthEighteenInvariantAffineFeatures
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check actual_quartic_feature_same_clock
+#check actual_quartic_three_feature_affine
+#check actual_invariant_quartic_feature_deficits
+#check actual_invariant_feature_algebras_join
+#print axioms actual_quartic_feature_same_clock
+#print axioms actual_quartic_three_feature_affine
+#print axioms actual_invariant_quartic_feature_deficits
+#print axioms actual_invariant_feature_algebras_join

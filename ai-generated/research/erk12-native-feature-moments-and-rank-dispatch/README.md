@@ -1,0 +1,9 @@
+# Actual feature moments and the invariant rank dispatcher
+
+This packet contains three modules and separate fresh audits.
+
+1. For an arbitrary field, restricting the original row and column to the same physical feature gives exactly the original pairing with the literal indicator of that feature. If a feature has full physical column space in a stable feature decomposition, every row in the global annihilator vanishes at each of its coordinates. Three distinct parameter values on three physical sites and vanishing constant, linear, and square moments force the entire restricted row to vanish.
+2. For a characteristic-zero field, strict width eighteen and ordinary order twelve at minimum sextic rank, the original nonzero eigen first residual annihilates every pairwise product restricted to any true quartic feature when the actual grade-nine annihilator is clock invariant. In particular it is zero on an entire three-site feature with three distinct actual phases. This is a statement about the reflected residual, not about the signs or values of the original output weights.
+3. In the invariant minimum original tableau, a non-eigen first residual gives a grade-nine coordinate algebra via the checked original two exact pair contrasts. Combined with the checked rank-four coordinate alignment, rank bounds leave only the nonaligned rank-three eigen branch. This dispatch uses the existing characteristic-zero ordinary order-eleven width-sixteen floor as an explicit proof callback, not as a weighted or real-only floor.
+
+The native endpoint does not yet execute the affine-moment alignment, exclude the remaining rank-three branch, or change a numerical stage bound. Use SOURCE_ORDER.tsv and PUBLIC_DEPENDENCIES.tsv. All six exact sources and fresh checks passed Lean 4.36.0 with bounded defaults and no dependency restores; only cosmetic lint warnings occurred.

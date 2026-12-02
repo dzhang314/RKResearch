@@ -1,0 +1,178 @@
+RKFeatureMomentRestriction
+RKFeatureMomentRestriction.lean:58:65: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [profileRestrict, LinearMap.funLeft_apply, coordinate, ne, Ne.symm ne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+RKFeatureMomentRestriction.lean:58:84: warning: This simp argument is unused:
+  Ne.symm ne
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [profileRestrict, LinearMap.funLeft_apply, coordinate, Pi.single_apply, ne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'RKResearch.Certified.Graded.row_profileIndicator_mul_restrict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ann_zero_at_full_feature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.three_physical_quadratic_row_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.500s
+user	0m1.009s
+sys	0m0.482s
+AuditRKFeatureMomentRestriction
+RKResearch.Certified.Graded.row_profileIndicator_mul_restrict.{u_1} {K : Type u_1} [Field K] {n : ℕ}
+  (F : Submodule K (Fin n → K)) (i : Fin n) (r v : Fin n → K) :
+  (row r) (profileIndicator F i * v) =
+    (row ((profileRestrict F (profileSiteOf F i)) r)) ((profileRestrict F (profileSiteOf F i)) v)
+RKResearch.Certified.Graded.ann_zero_at_full_feature.{u_1} {K : Type u_1} [Field K] {n : ℕ}
+  {F X : Submodule K (Fin n → K)} (mask : ∀ (i : Fin n), ∀ v ∈ X, profileIndicator F i * v ∈ X) {i : Fin n}
+  (full : profileColumns F X (profileSiteOf F i) = ⊤) {r : Fin n → K} (hr : r ∈ Reverse.annih X) : r i = 0
+RKResearch.Certified.Graded.three_physical_quadratic_row_zero.{u_1, u_2} {K : Type u_1} [Field K] {ι : Type u_2}
+  [Fintype ι] {w r : ι → K} (size : Fintype.card ι = 3) {i j k : ι} (ij : w i ≠ w j) (ik : w i ≠ w k) (jk : w j ≠ w k)
+  (m0 : (row r) 1 = 0) (m1 : (row r) w = 0) (m2 : (row r) (w * w) = 0) : r = 0
+'RKResearch.Certified.Graded.row_profileIndicator_mul_restrict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ann_zero_at_full_feature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.three_physical_quadratic_row_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.281s
+user	0m0.882s
+sys	0m0.391s
+ERK12WidthEighteenInvariantAffineMoments
+ERK12WidthEighteenInvariantAffineMoments.lean:17:8: warning: automatically included section variable(s) unused in theorem `_private.ERK12WidthEighteenInvariantAffineMoments.0.RKResearch.Certified.Graded.ERK12.WidthEighteen.feature_root_one`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_invariant_eigen_feature_pairing_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_invariant_eigen_three_feature_first_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.453s
+user	0m1.121s
+sys	0m0.322s
+AuditERK12WidthEighteenInvariantAffineMoments
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_invariant_eigen_feature_pairing_zero.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (nonaligned : RKResearch.Certified.Graded.Reverse.firstSeed A b ≠ 0)
+  (stable :
+    Submodule.map (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.nodes A))
+        (RKResearch.Certified.Graded.Reverse.annih (RKResearch.Certified.Graded.treeSpace A 9)) ≤
+      RKResearch.Certified.Graded.Reverse.annih (RKResearch.Certified.Graded.treeSpace A 9))
+  {x : K}
+  (eigen :
+    (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.nodes A))
+        (RKResearch.Certified.Graded.Reverse.firstSeed A b) =
+      x • RKResearch.Certified.Graded.Reverse.firstSeed A b)
+  (j : Fin 18) {u v : Fin 18 → K} (hu : u ∈ RKResearch.Certified.Graded.treeSpace A 9)
+  (hv : v ∈ RKResearch.Certified.Graded.treeSpace A 9) :
+  have F := RKResearch.Certified.Graded.treeSpace A 4;
+  have R := RKResearch.Certified.Graded.profileRestrict F (RKResearch.Certified.Graded.profileSiteOf F j);
+  (RKResearch.Certified.Graded.row (R (RKResearch.Certified.Graded.Reverse.firstSeed A b))) (R u * R v) = 0
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_invariant_eigen_three_feature_first_zero.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (nonaligned : RKResearch.Certified.Graded.Reverse.firstSeed A b ≠ 0)
+  (stable :
+    Submodule.map (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.nodes A))
+        (RKResearch.Certified.Graded.Reverse.annih (RKResearch.Certified.Graded.treeSpace A 9)) ≤
+      RKResearch.Certified.Graded.Reverse.annih (RKResearch.Certified.Graded.treeSpace A 9))
+  {x : K}
+  (eigen :
+    (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.nodes A))
+        (RKResearch.Certified.Graded.Reverse.firstSeed A b) =
+      x • RKResearch.Certified.Graded.Reverse.firstSeed A b)
+  {w : Fin 18 → K} (hw : w ∈ RKResearch.Certified.Graded.treeSpace A 9)
+  (z : RKResearch.Certified.Graded.ProfileSite (RKResearch.Certified.Graded.treeSpace A 4))
+  (size : Fintype.card (RKResearch.Certified.Graded.ProfileFibre (RKResearch.Certified.Graded.treeSpace A 4) z) = 3)
+  {i j k : RKResearch.Certified.Graded.ProfileFibre (RKResearch.Certified.Graded.treeSpace A 4) z} (ij : w ↑i ≠ w ↑j)
+  (ik : w ↑i ≠ w ↑k) (jk : w ↑j ≠ w ↑k) :
+  (RKResearch.Certified.Graded.profileRestrict (RKResearch.Certified.Graded.treeSpace A 4) z)
+      (RKResearch.Certified.Graded.Reverse.firstSeed A b) =
+    0
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_invariant_eigen_feature_pairing_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_invariant_eigen_three_feature_first_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.117s
+user	0m0.789s
+sys	0m0.322s
+ERK12WidthEighteenInvariantRankDispatch
+ERK12WidthEighteenInvariantRankDispatch.lean:18:8: warning: automatically included section variable(s) unused in theorem `_private.ERK12WidthEighteenInvariantRankDispatch.0.RKResearch.Certified.Graded.ERK12.WidthEighteen.grade_nine_pair_row_mul_zero`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_invariant_noneigen_ninth_algebra' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_invariant_aligns_or_rank_three_eigen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.452s
+user	0m1.128s
+sys	0m0.291s
+AuditERK12WidthEighteenInvariantRankDispatch
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_invariant_noneigen_ninth_algebra.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (nonaligned : RKResearch.Certified.Graded.Reverse.firstSeed A b ≠ 0)
+  (none :
+    ∀ (x : K),
+      (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.nodes A))
+          (RKResearch.Certified.Graded.Reverse.firstSeed A b) ≠
+        x • RKResearch.Certified.Graded.Reverse.firstSeed A b)
+  (stable :
+    Submodule.map (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.nodes A))
+        (RKResearch.Certified.Graded.Reverse.annih (RKResearch.Certified.Graded.treeSpace A 9)) ≤
+      RKResearch.Certified.Graded.Reverse.annih (RKResearch.Certified.Graded.treeSpace A 9))
+  (u : Fin 18 → K) :
+  u ∈ RKResearch.Certified.Graded.treeSpace A 9 →
+    ∀ v ∈ RKResearch.Certified.Graded.treeSpace A 9, u * v ∈ RKResearch.Certified.Graded.treeSpace A 9
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_invariant_aligns_or_rank_three_eigen.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (floor :
+    ∀ (T : Matrix (Fin 16) (Fin 16) K) (w : Fin 16 → K),
+      (∀ (i j : Fin 16), i ≤ j → T i j = 0) → RKResearch.HasOrder 11 T w → False)
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (stable :
+    Submodule.map (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.nodes A))
+        (RKResearch.Certified.Graded.Reverse.annih (RKResearch.Certified.Graded.treeSpace A 9)) ≤
+      RKResearch.Certified.Graded.Reverse.annih (RKResearch.Certified.Graded.treeSpace A 9)) :
+  (∃ T w,
+      (∀ (i j : Fin 18), i ≤ j → T i j = 0) ∧
+        RKResearch.HasOrder 12 T w ∧ RKResearch.Certified.Graded.Reverse.firstSeed T w = 0) ∨
+    WidthPureRank A 4 = 3 ∧
+      RKResearch.Certified.Graded.Reverse.firstSeed A b ≠ 0 ∧
+        ∃ x,
+          (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.nodes A))
+              (RKResearch.Certified.Graded.Reverse.firstSeed A b) =
+            x • RKResearch.Certified.Graded.Reverse.firstSeed A b
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_invariant_noneigen_ninth_algebra' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_invariant_aligns_or_rank_three_eigen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m0.979s
+user	0m0.682s
+sys	0m0.287s

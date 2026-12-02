@@ -1,0 +1,9 @@
+module
+public import ERK12WidthEighteenInvariantAffineMoments
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check actual_invariant_eigen_feature_pairing_zero
+#check actual_invariant_eigen_three_feature_first_zero
+#print axioms actual_invariant_eigen_feature_pairing_zero
+#print axioms actual_invariant_eigen_three_feature_first_zero

@@ -1,0 +1,5 @@
+main-commit	path	source-sha256
+aec43980	ai-generated/research/erk12-native-affine-coordinate-and-feature-products/ERK12WidthEighteenFeatureMultipliers.lean	3293775eb0e56dca88d9af2f40c936d237198f45c5607af6eec55c092fb905cd
+aec43980	ai-generated/research/erk12-native-affine-coordinate-and-feature-products/RKAffineCoordinateRoom.lean	61fa1dd1c62dbc607c7237d96438c0e2f04e0c8415f48bf71757de332d0c7469
+aec43980	ai-generated/research/erk12-native-quartic-three-fibres-and-feature-split/ERK12WidthEighteenQuarticThreeFibre.lean	635b32112b78047250b713328efb7ac4dee5d39ac39c50a6cfdb82f95e78f4ed
+aec43980	ai-generated/research/erk12-native-quartic-three-fibres-and-feature-split/RKProfileMultiplierSplit.lean	cd2b482e76120e7a1a8479fb16dd9169f803762d0480599e9f1b781371ae377a

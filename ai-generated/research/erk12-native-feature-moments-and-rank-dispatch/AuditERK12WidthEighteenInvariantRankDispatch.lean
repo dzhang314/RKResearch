@@ -1,0 +1,9 @@
+module
+public import ERK12WidthEighteenInvariantRankDispatch
+
+open RKResearch.Certified.Graded.ERK12.WidthEighteen
+
+#check actual_minimum_invariant_noneigen_ninth_algebra
+#check actual_minimum_invariant_aligns_or_rank_three_eigen
+#print axioms actual_minimum_invariant_noneigen_ninth_algebra
+#print axioms actual_minimum_invariant_aligns_or_rank_three_eigen

@@ -1,0 +1,45 @@
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_invariant_noneigen_ninth_algebra.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (nonaligned : RKResearch.Certified.Graded.Reverse.firstSeed A b ≠ 0)
+  (none :
+    ∀ (x : K),
+      (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.nodes A))
+          (RKResearch.Certified.Graded.Reverse.firstSeed A b) ≠
+        x • RKResearch.Certified.Graded.Reverse.firstSeed A b)
+  (stable :
+    Submodule.map (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.nodes A))
+        (RKResearch.Certified.Graded.Reverse.annih (RKResearch.Certified.Graded.treeSpace A 9)) ≤
+      RKResearch.Certified.Graded.Reverse.annih (RKResearch.Certified.Graded.treeSpace A 9))
+  (u : Fin 18 → K) :
+  u ∈ RKResearch.Certified.Graded.treeSpace A 9 →
+    ∀ v ∈ RKResearch.Certified.Graded.treeSpace A 9, u * v ∈ RKResearch.Certified.Graded.treeSpace A 9
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_invariant_aligns_or_rank_three_eigen.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (floor :
+    ∀ (T : Matrix (Fin 16) (Fin 16) K) (w : Fin 16 → K),
+      (∀ (i j : Fin 16), i ≤ j → T i j = 0) → RKResearch.HasOrder 11 T w → False)
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (stable :
+    Submodule.map (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.nodes A))
+        (RKResearch.Certified.Graded.Reverse.annih (RKResearch.Certified.Graded.treeSpace A 9)) ≤
+      RKResearch.Certified.Graded.Reverse.annih (RKResearch.Certified.Graded.treeSpace A 9)) :
+  (∃ T w,
+      (∀ (i j : Fin 18), i ≤ j → T i j = 0) ∧
+        RKResearch.HasOrder 12 T w ∧ RKResearch.Certified.Graded.Reverse.firstSeed T w = 0) ∨
+    WidthPureRank A 4 = 3 ∧
+      RKResearch.Certified.Graded.Reverse.firstSeed A b ≠ 0 ∧
+        ∃ x,
+          (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.nodes A))
+              (RKResearch.Certified.Graded.Reverse.firstSeed A b) =
+            x • RKResearch.Certified.Graded.Reverse.firstSeed A b
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_invariant_noneigen_ninth_algebra' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_minimum_invariant_aligns_or_rank_three_eigen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.251s
+user	0m0.881s
+sys	0m0.365s

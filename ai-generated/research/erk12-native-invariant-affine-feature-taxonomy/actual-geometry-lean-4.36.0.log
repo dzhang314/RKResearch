@@ -1,0 +1,91 @@
+ERK12WidthEighteenInvariantAffineFeatures
+ERK12WidthEighteenInvariantAffineFeatures.lean:19:8: warning: automatically included section variable(s) unused in theorem `_private.ERK12WidthEighteenInvariantAffineFeatures.0.RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_tree_space_one`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ERK12WidthEighteenInvariantAffineFeatures.lean:25:0: warning: automatically included section variable(s) unused in theorem `RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_quartic_feature_same_clock`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_quartic_feature_same_clock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_quartic_three_feature_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_invariant_quartic_feature_deficits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_invariant_feature_algebras_join' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m3.574s
+user	0m1.378s
+sys	0m0.871s
+AuditERK12WidthEighteenInvariantAffineFeatures
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_quartic_feature_same_clock.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {i j : Fin 18}
+  (same : RKResearch.Certified.Graded.ProfileEq (RKResearch.Certified.Graded.treeSpace A 4) i j) :
+  RKResearch.Certified.Graded.nodes A i = RKResearch.Certified.Graded.nodes A j
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_quartic_three_feature_affine.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0)
+  (ho : RKResearch.HasOrder 12 A b) (f4 : WidthPureRank A 4 = 3) (f6 : WidthPureRank A 6 = 6)
+  (nonaligned : RKResearch.Certified.Graded.Reverse.firstSeed A b ≠ 0) :
+  ∃ w ∈ RKResearch.Certified.Graded.treeSpace A 5,
+    ∀ (x : RKResearch.Certified.Graded.ProfileSite (RKResearch.Certified.Graded.treeSpace A 4)),
+      RKResearch.Certified.Graded.profileColumns (RKResearch.Certified.Graded.treeSpace A 4)
+          (RKResearch.Certified.Graded.treeSpace A 9) x =
+        RKResearch.Certified.Graded.affineColumns
+          ((RKResearch.Certified.Graded.profileRestrict (RKResearch.Certified.Graded.treeSpace A 4) x) w)
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_invariant_quartic_feature_deficits.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0)
+  (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (nonaligned : RKResearch.Certified.Graded.Reverse.firstSeed A b ≠ 0)
+  (stable :
+    Submodule.map (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.nodes A))
+        (RKResearch.Certified.Graded.Reverse.annih (RKResearch.Certified.Graded.treeSpace A 9)) ≤
+      RKResearch.Certified.Graded.Reverse.annih (RKResearch.Certified.Graded.treeSpace A 9)) :
+  ∑ x,
+      (Fintype.card (RKResearch.Certified.Graded.ProfileFibre (RKResearch.Certified.Graded.treeSpace A 4) x) -
+        Module.finrank K
+          ↥(RKResearch.Certified.Graded.profileColumns (RKResearch.Certified.Graded.treeSpace A 4)
+              (RKResearch.Certified.Graded.treeSpace A 9) x)) =
+    2
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_invariant_feature_algebras_join.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K} (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0)
+  (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (nonaligned : RKResearch.Certified.Graded.Reverse.firstSeed A b ≠ 0)
+  (stable :
+    Submodule.map (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.nodes A))
+        (RKResearch.Certified.Graded.Reverse.annih (RKResearch.Certified.Graded.treeSpace A 9)) ≤
+      RKResearch.Certified.Graded.Reverse.annih (RKResearch.Certified.Graded.treeSpace A 9))
+  (locally :
+    ∀ (x : RKResearch.Certified.Graded.ProfileSite (RKResearch.Certified.Graded.treeSpace A 4)),
+      have L :=
+        RKResearch.Certified.Graded.profileColumns (RKResearch.Certified.Graded.treeSpace A 4)
+          (RKResearch.Certified.Graded.treeSpace A 9) x;
+      ∀ u ∈ L, ∀ v ∈ L, u * v ∈ L)
+  (u : Fin 18 → K) :
+  u ∈ RKResearch.Certified.Graded.treeSpace A 9 →
+    ∀ v ∈ RKResearch.Certified.Graded.treeSpace A 9, u * v ∈ RKResearch.Certified.Graded.treeSpace A 9
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_quartic_feature_same_clock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_quartic_three_feature_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_invariant_quartic_feature_deficits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_invariant_feature_algebras_join' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.015s
+user	0m0.734s
+sys	0m0.279s

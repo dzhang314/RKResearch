@@ -1,0 +1,21 @@
+RKResearch.Certified.Graded.row_profileIndicator_mul_restrict.{u_1} {K : Type u_1} [Field K] {n : ℕ}
+  (F : Submodule K (Fin n → K)) (i : Fin n) (r v : Fin n → K) :
+  (row r) (profileIndicator F i * v) =
+    (row ((profileRestrict F (profileSiteOf F i)) r)) ((profileRestrict F (profileSiteOf F i)) v)
+RKResearch.Certified.Graded.ann_zero_at_full_feature.{u_1} {K : Type u_1} [Field K] {n : ℕ}
+  {F X : Submodule K (Fin n → K)} (mask : ∀ (i : Fin n), ∀ v ∈ X, profileIndicator F i * v ∈ X) {i : Fin n}
+  (full : profileColumns F X (profileSiteOf F i) = ⊤) {r : Fin n → K} (hr : r ∈ Reverse.annih X) : r i = 0
+RKResearch.Certified.Graded.three_physical_quadratic_row_zero.{u_1, u_2} {K : Type u_1} [Field K] {ι : Type u_2}
+  [Fintype ι] {w r : ι → K} (size : Fintype.card ι = 3) {i j k : ι} (ij : w i ≠ w j) (ik : w i ≠ w k) (jk : w j ≠ w k)
+  (m0 : (row r) 1 = 0) (m1 : (row r) w = 0) (m2 : (row r) (w * w) = 0) : r = 0
+'RKResearch.Certified.Graded.row_profileIndicator_mul_restrict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ann_zero_at_full_feature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.three_physical_quadratic_row_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m0.941s
+user	0m0.640s
+sys	0m0.298s

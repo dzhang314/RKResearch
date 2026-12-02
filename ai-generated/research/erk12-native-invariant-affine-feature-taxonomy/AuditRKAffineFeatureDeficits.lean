@@ -1,0 +1,11 @@
+module
+public import RKAffineFeatureDeficits
+
+open RKResearch.Certified.Graded
+
+#check profileColumns_top_of_deficit_zero
+#check sum_eq_two_at_positive
+#check affine_profile_codim_two_classification
+#print axioms profileColumns_top_of_deficit_zero
+#print axioms sum_eq_two_at_positive
+#print axioms affine_profile_codim_two_classification

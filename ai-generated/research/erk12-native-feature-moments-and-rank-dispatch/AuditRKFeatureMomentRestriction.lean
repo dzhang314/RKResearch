@@ -1,0 +1,11 @@
+module
+public import RKFeatureMomentRestriction
+
+open RKResearch.Certified.Graded
+
+#check row_profileIndicator_mul_restrict
+#check ann_zero_at_full_feature
+#check three_physical_quadratic_row_zero
+#print axioms row_profileIndicator_mul_restrict
+#print axioms ann_zero_at_full_feature
+#print axioms three_physical_quadratic_row_zero

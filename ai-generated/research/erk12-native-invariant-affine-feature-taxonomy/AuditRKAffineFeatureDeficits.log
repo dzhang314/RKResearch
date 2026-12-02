@@ -1,0 +1,29 @@
+RKResearch.Certified.Graded.profileColumns_top_of_deficit_zero.{u_1} {K : Type u_1} [Field K] {n : ℕ}
+  {F X : Submodule K (Fin n → K)} {x : ProfileSite F} (zero : profileDeficit F X x = 0) : profileColumns F X x = ⊤
+RKResearch.Certified.Graded.sum_eq_two_at_positive.{u_2} {ι : Type u_2} [Fintype ι] (d : ι → ℕ) (total : ∑ i, d i = 2)
+  (x : ι) (positive : 0 < d x) :
+  (d x = 2 ∧ ∀ (y : ι), y ≠ x → d y = 0) ∨ d x = 1 ∧ ∃ y, y ≠ x ∧ d y = 1 ∧ ∀ (z : ι), z ≠ x → z ≠ y → d z = 0
+RKResearch.Certified.Graded.affine_profile_codim_two_classification.{u_1} {K : Type u_1} [Field K] {n : ℕ}
+  {F X : Submodule K (Fin n → K)} {w : Fin n → K}
+  (affine : ∀ (x : ProfileSite F), profileColumns F X x = affineColumns ((profileRestrict F x) w))
+  (two : ∑ x, profileDeficit F X x = 2) :
+  (∀ (x : ProfileSite F), ∀ u ∈ profileColumns F X x, ∀ v ∈ profileColumns F X x, u * v ∈ profileColumns F X x) ∨
+    ∃ x,
+      (∃ i j k,
+          (profileRestrict F x) w i ≠ (profileRestrict F x) w j ∧
+            (profileRestrict F x) w i ≠ (profileRestrict F x) w k ∧
+              (profileRestrict F x) w j ≠ (profileRestrict F x) w k) ∧
+        ((Fintype.card (ProfileFibre F x) = 4 ∧ ∀ (y : ProfileSite F), y ≠ x → profileColumns F X y = ⊤) ∨
+          Fintype.card (ProfileFibre F x) = 3 ∧
+            ∃ y, y ≠ x ∧ profileDeficit F X y = 1 ∧ ∀ (z : ProfileSite F), z ≠ x → z ≠ y → profileColumns F X z = ⊤)
+'RKResearch.Certified.Graded.profileColumns_top_of_deficit_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.sum_eq_two_at_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.affine_profile_codim_two_classification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.024s
+user	0m0.725s
+sys	0m0.296s

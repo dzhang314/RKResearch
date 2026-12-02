@@ -1,0 +1,49 @@
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_invariant_eigen_feature_pairing_zero.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (nonaligned : RKResearch.Certified.Graded.Reverse.firstSeed A b ≠ 0)
+  (stable :
+    Submodule.map (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.nodes A))
+        (RKResearch.Certified.Graded.Reverse.annih (RKResearch.Certified.Graded.treeSpace A 9)) ≤
+      RKResearch.Certified.Graded.Reverse.annih (RKResearch.Certified.Graded.treeSpace A 9))
+  {x : K}
+  (eigen :
+    (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.nodes A))
+        (RKResearch.Certified.Graded.Reverse.firstSeed A b) =
+      x • RKResearch.Certified.Graded.Reverse.firstSeed A b)
+  (j : Fin 18) {u v : Fin 18 → K} (hu : u ∈ RKResearch.Certified.Graded.treeSpace A 9)
+  (hv : v ∈ RKResearch.Certified.Graded.treeSpace A 9) :
+  have F := RKResearch.Certified.Graded.treeSpace A 4;
+  have R := RKResearch.Certified.Graded.profileRestrict F (RKResearch.Certified.Graded.profileSiteOf F j);
+  (RKResearch.Certified.Graded.row (R (RKResearch.Certified.Graded.Reverse.firstSeed A b))) (R u * R v) = 0
+RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_invariant_eigen_three_feature_first_zero.{u_1} {K : Type u_1}
+  [Field K] [CharZero K] {A : Matrix (Fin 18) (Fin 18) K} {b : Fin 18 → K}
+  (strict : ∀ (i j : Fin 18), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder 12 A b) (f6 : WidthPureRank A 6 = 6)
+  (nonaligned : RKResearch.Certified.Graded.Reverse.firstSeed A b ≠ 0)
+  (stable :
+    Submodule.map (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.nodes A))
+        (RKResearch.Certified.Graded.Reverse.annih (RKResearch.Certified.Graded.treeSpace A 9)) ≤
+      RKResearch.Certified.Graded.Reverse.annih (RKResearch.Certified.Graded.treeSpace A 9))
+  {x : K}
+  (eigen :
+    (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.nodes A))
+        (RKResearch.Certified.Graded.Reverse.firstSeed A b) =
+      x • RKResearch.Certified.Graded.Reverse.firstSeed A b)
+  {w : Fin 18 → K} (hw : w ∈ RKResearch.Certified.Graded.treeSpace A 9)
+  (z : RKResearch.Certified.Graded.ProfileSite (RKResearch.Certified.Graded.treeSpace A 4))
+  (size : Fintype.card (RKResearch.Certified.Graded.ProfileFibre (RKResearch.Certified.Graded.treeSpace A 4) z) = 3)
+  {i j k : RKResearch.Certified.Graded.ProfileFibre (RKResearch.Certified.Graded.treeSpace A 4) z} (ij : w ↑i ≠ w ↑j)
+  (ik : w ↑i ≠ w ↑k) (jk : w ↑j ≠ w ↑k) :
+  (RKResearch.Certified.Graded.profileRestrict (RKResearch.Certified.Graded.treeSpace A 4) z)
+      (RKResearch.Certified.Graded.Reverse.firstSeed A b) =
+    0
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_invariant_eigen_feature_pairing_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.actual_invariant_eigen_three_feature_first_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.012s
+user	0m0.733s
+sys	0m0.270s

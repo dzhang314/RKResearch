@@ -1,0 +1,2 @@
+Both original monomial-head leading coefficients factor, giving the moved physical quartic and fifth label.
+Equal H-cardinals and two scalar hull moments yield the exact affine Q5 pencil after the required old root 1.

@@ -1,0 +1,10 @@
+233 fourth second 26 mass calibrations; spare point and swapped orientation; independently recovered leading and Bezout pair
+233 fourth singleton 26 mass calibrations; spare point and swapped orientation; independently recovered leading and Bezout pair
+233 fifth second 26 mass calibrations; spare point and swapped orientation; independently recovered leading and Bezout pair
+233 fifth singleton 26 mass calibrations; spare point and swapped orientation; independently recovered leading and Bezout pair
+233 unanchored: all three cubic roots, both late mates and opposite individual-row orders; same unnormalized units
+65537 fourth second 26 mass calibrations; spare point and swapped orientation; independently recovered leading and Bezout pair
+65537 fourth singleton 26 mass calibrations; spare point and swapped orientation; independently recovered leading and Bezout pair
+65537 fifth second 26 mass calibrations; spare point and swapped orientation; independently recovered leading and Bezout pair
+65537 fifth singleton 26 mass calibrations; spare point and swapped orientation; independently recovered leading and Bezout pair
+65537 unanchored: all three cubic roots, both late mates and opposite individual-row orders; same unnormalized units

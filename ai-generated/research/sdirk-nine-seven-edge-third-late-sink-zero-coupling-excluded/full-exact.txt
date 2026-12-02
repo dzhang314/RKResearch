@@ -1,0 +1,8 @@
+four cubic-field second anchor: paid old collision exponent 3 residual maximum degrees [9, 16, 16, 10, 18] ba6eb7716ae7f6d63dfadd22a259eee05d0f10233715705395dfb5035d09c4fb
+four symmetric singleton anchor: paid linear cubical head factor exponent 4 residual degrees [5, 9, 9, 9, 11] 5c4f3902afcb9aaef91f27bbfe6b01f13831a5e9eefda920c77ad42113e06b4a
+five cubic-field second anchor: paid old collision exponent 2 residual maximum degrees [9, 9, 6, 10] cc252aa326ca57f38331dc7abe31c98b3d8ef2668bf4ecb4bf133418cb22f22f
+five symmetric singleton anchor: paid linear cubical head factor exponent 3 residual degrees [5, 5, 5, 6] 4868ce4694615708b235517c40995c789e018a497947fc7d80efa9b67ae76c63
+four unanchored late cubic: sum slope, D and singleton obstruction all units in entire original quotient ccedf54194ccb05929d8edac7ba85d9f92eae745a5ac3dba4b532cb87448ac86
+five unanchored late cubic: sum slope, D and singleton obstruction all units in entire original quotient b09dd1610059b4ee4242bfbe0caf4bfc670c598bb5e8a0963da12c79e30adcb1
+233 four full reduced anchored systems with Bezout units; nonanchored cubic all roots and two unnormalized [sum slope,sum,unit,D] lifts [[90, [[198, 206, 164, 114], [182, 160, 125, 229]]], [133, [[207, 54, 103, 28], [173, 225, 137, 183]]], [139, [[192, 24, 185, 103], [188, 154, 92, 11]]]]
+65537 four full reduced anchored systems with Bezout units; nonanchored cubic all roots and two unnormalized [sum slope,sum,unit,D] lifts [[32175, [[45707, 17404, 42632, 62682], [31100, 30729, 49438, 49340]]], [35117, [[32295, 62157, 56384, 35937], [44512, 51458, 59390, 56688]]], [59085, [[39223, 30693, 46409, 61667], [37584, 1147, 11108, 9552]]]]

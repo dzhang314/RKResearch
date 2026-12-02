@@ -1,0 +1,1 @@
+22 finite evaluation windows for eight full-degree Bezout polynomial identities

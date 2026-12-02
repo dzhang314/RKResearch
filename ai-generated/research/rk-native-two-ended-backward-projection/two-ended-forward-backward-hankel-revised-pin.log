@@ -1,0 +1,93 @@
+RKTwoEndedBackwardProjection
+RKTwoEndedBackwardProjection.lean:46:31: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+RKTwoEndedBackwardProjection.lean:46:31: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+RKTwoEndedBackwardProjection.lean:53:31: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+RKTwoEndedBackwardProjection.lean:53:31: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+RKTwoEndedBackwardProjection.lean:60:48: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+RKTwoEndedBackwardProjection.lean:60:48: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+RKTwoEndedBackwardProjection.lean:67:48: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+RKTwoEndedBackwardProjection.lean:67:48: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.two_ended_quadratic_backward_restrict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.two_ended_cubic_backward_project' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.two_ended_cubic_backward_zero_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m4.913s
+user	0m4.491s
+sys	0m0.394s
+AuditRKTwoEndedBackwardProjection
+RKResearch.Certified.Graded.ERK12.WidthEighteen.two_ended_quadratic_backward_restrict.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] {x y : K} (y1 : y ≠ 1)
+  (zero :
+    Polynomial.eval y
+        (RKResearch.Certified.Graded.paidBackwardPolynomial
+          (RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedForwardQuadratic x)) =
+      0)
+  (one :
+    Polynomial.eval y
+        (RKResearch.Certified.Graded.paidBackwardPolynomial
+          (Polynomial.X * RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedForwardQuadratic x)) =
+      0) :
+  x = 5 / 6 * (y + 1) ∧ y ^ 2 - 6 * y + 1 = 0
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.two_ended_quadratic_backward_restrict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.two_ended_cubic_backward_project.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] {x y u : K} (y1 : y ≠ 1)
+  (zero :
+    Polynomial.eval y
+        (RKResearch.Certified.Graded.paidBackwardPolynomial
+          (RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedForwardCubic x u)) =
+      0)
+  (one :
+    Polynomial.eval y
+        (RKResearch.Certified.Graded.paidBackwardPolynomial
+          (Polynomial.X * RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedForwardCubic x u)) =
+      0) :
+  RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedBackSlope x y * u =
+      RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedBackNumerator x y ∧
+    RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedBackQuartic x y = 0 ∧
+      14 * RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedBackQuad0 x y * u +
+          RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedBackCub0 x y =
+        0
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.two_ended_cubic_backward_project' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.two_ended_cubic_backward_zero_slope.{u_1} {K : Type u_1} [Field K]
+  [CharZero K] {x y u : K} (slope : RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedBackSlope x y = 0)
+  (project :
+    RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedBackSlope x y * u =
+      RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedBackNumerator x y)
+  (row :
+    14 * RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedBackQuad0 x y * u +
+        RKResearch.Certified.Graded.ERK12.WidthEighteen.twoEndedBackCub0 x y =
+      0) :
+  x = 5 / 6 * (y + 1) ∧ y ^ 2 - 7 * y + 1 = 0 ∧ 35 / 2 * y * u + (80 * y - 10) = 0
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.two_ended_cubic_backward_zero_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.622s
+user	0m1.184s
+sys	0m0.433s

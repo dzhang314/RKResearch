@@ -1,0 +1,8 @@
+module
+import RKTwoEndedBackwardProjection
+#check RKResearch.Certified.Graded.ERK12.WidthEighteen.two_ended_quadratic_backward_restrict
+#print axioms RKResearch.Certified.Graded.ERK12.WidthEighteen.two_ended_quadratic_backward_restrict
+#check RKResearch.Certified.Graded.ERK12.WidthEighteen.two_ended_cubic_backward_project
+#print axioms RKResearch.Certified.Graded.ERK12.WidthEighteen.two_ended_cubic_backward_project
+#check RKResearch.Certified.Graded.ERK12.WidthEighteen.two_ended_cubic_backward_zero_slope
+#print axioms RKResearch.Certified.Graded.ERK12.WidthEighteen.two_ended_cubic_backward_zero_slope

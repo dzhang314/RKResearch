@@ -1,0 +1,3 @@
+Each of the three genuine ninths has a live 3×3 mark square and passes all ten original next-row comparisons.
+Independent projected D6 fails strictly on those three physical options: signs [-1, 1, 1].
+Fixed old b and final anchor only; no ninth under this projection and no overall order result.

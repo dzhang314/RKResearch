@@ -1,0 +1,3 @@
+regular D, B(c), marked coordinate, both true fourth R3, nonmatched S and fifth mass units; split/square norm veto in all degrees 271 [1, 3, 6, 9, 31]
+regular D, B(c), marked coordinate, both true fourth R3, nonmatched S and fifth mass units; split/square norm veto in all degrees 1009 [1, 2, 4, 43]
+full original rank/square after split-free reduction f4f3c18e5da1408174c6edfaa3988e647ec287046a7db643833bcb9ef412cf0f

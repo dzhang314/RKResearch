@@ -1,0 +1,15 @@
+module
+public import ERKAffineSimilarityProfiles
+
+open RKResearch.Certified.Graded
+
+#check affineCoordinateMix_mul_defect
+#check affineCoordinateMix_mul_of_match
+#check affineCoordinateEquiv
+#check affine_similarity_tree_transport
+#check affine_similarity_next_tree_defect
+#print axioms affineCoordinateMix_mul_defect
+#print axioms affineCoordinateMix_mul_of_match
+#print axioms affineCoordinateEquiv
+#print axioms affine_similarity_tree_transport
+#print axioms affine_similarity_next_tree_defect

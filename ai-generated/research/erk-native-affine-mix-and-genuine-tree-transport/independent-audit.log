@@ -1,0 +1,40 @@
+RKResearch.Certified.Graded.affineCoordinateMix_mul_defect.{u_1, u_2} {K : Type u_1} {ι : Type u_2} [Field K] (a d : ι)
+  (μ : K) (u v : ι → K) :
+  (affineCoordinateMix a d μ) u * (affineCoordinateMix a d μ) v - (affineCoordinateMix a d μ) (u * v) =
+    (μ * (μ - 1) * (u d - u a) * (v d - v a)) • Reverse.coordinate d
+RKResearch.Certified.Graded.affineCoordinateMix_mul_of_match.{u_1, u_2} {K : Type u_1} {ι : Type u_2} [Field K]
+  (a d : ι) (μ : K) {u v : ι → K} (agree : u a = u d ∨ v a = v d) :
+  (affineCoordinateMix a d μ) u * (affineCoordinateMix a d μ) v = (affineCoordinateMix a d μ) (u * v)
+RKResearch.Certified.Graded.affineCoordinateEquiv.{u_1, u_2} {K : Type u_1} {ι : Type u_2} [Field K] (a d : ι)
+  (ad : a ≠ d) (μ : K) (nz : μ ≠ 0) : (ι → K) ≃ₗ[K] ι → K
+RKResearch.Certified.Graded.affine_similarity_tree_transport.{u_1, u_2} {K : Type u_1} {ι : Type u_2} [Field K]
+  [Fintype ι] {A B : Matrix ι ι K} {a d : ι} {μ : K}
+  (intertwines : ∀ (v : ι → K), (mat B) ((affineCoordinateMix a d μ) v) = (affineCoordinateMix a d μ) ((mat A) v))
+  (q : ℕ) (matched : ∀ (t : RKResearch.FiniteRootedTree), ↑t.order ≤ q → RKResearch.Φ t A a = RKResearch.Φ t A d)
+  (t : RKResearch.FiniteRootedTree) (ht : ↑t.order ≤ 2 * q) :
+  RKResearch.Φ t B = (affineCoordinateMix a d μ) (RKResearch.Φ t A)
+RKResearch.Certified.Graded.affine_similarity_next_tree_defect.{u_1, u_2} {K : Type u_1} {ι : Type u_2} [Field K]
+  [Fintype ι] {A B : Matrix ι ι K} {a d : ι} {μ : K}
+  (intertwines : ∀ (v : ι → K), (mat B) ((affineCoordinateMix a d μ) v) = (affineCoordinateMix a d μ) ((mat A) v))
+  (q : ℕ) (matched : ∀ (t : RKResearch.FiniteRootedTree), ↑t.order ≤ q → RKResearch.Φ t A a = RKResearch.Φ t A d)
+  (left right : RKResearch.FiniteRootedTree) (ht : ↑(left.butcherProduct right).order ≤ 2 * q + 1) :
+  RKResearch.Φ (left.butcherProduct right) B -
+      (affineCoordinateMix a d μ) (RKResearch.Φ (left.butcherProduct right) A) =
+    (μ * (μ - 1) * (RKResearch.Φ left A d - RKResearch.Φ left A a) *
+        ((mat A) (RKResearch.Φ right A) d - (mat A) (RKResearch.Φ right A) a)) •
+      Reverse.coordinate d
+'RKResearch.Certified.Graded.affineCoordinateMix_mul_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.affineCoordinateMix_mul_of_match' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.affineCoordinateEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.affine_similarity_tree_transport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.affine_similarity_next_tree_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.149s
+user	0m0.844s
+sys	0m0.283s

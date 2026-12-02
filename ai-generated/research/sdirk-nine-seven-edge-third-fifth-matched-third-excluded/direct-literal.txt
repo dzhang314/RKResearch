@@ -1,0 +1,11 @@
+literal ten-row proof 271 base/split degrees 1 1 both fourth assignments; no raw split reduction
+literal ten-row proof 271 base/split degrees 3 6 both fourth assignments; no raw split reduction
+literal ten-row proof 271 base/split degrees 6 6 both fourth assignments; no raw split reduction
+literal ten-row proof 271 base/split degrees 9 18 both fourth assignments; no raw split reduction
+literal ten-row proof 271 base/split degrees 31 62 both fourth assignments; no raw split reduction
+complete literal marked third five-split degree 271 50 22b924995f4350fd19b5594eb0eec60b10bdf223943a3748b453ba477c62f5fc
+literal ten-row proof 1009 base/split degrees 1 2 both fourth assignments; no raw split reduction
+literal ten-row proof 1009 base/split degrees 2 2 both fourth assignments; no raw split reduction
+literal ten-row proof 1009 base/split degrees 4 4 both fourth assignments; no raw split reduction
+literal ten-row proof 1009 base/split degrees 43 86 both fourth assignments; no raw split reduction
+complete literal marked third five-split degree 1009 50 99805360809499a880a8813211b0da59dc14ff28c65f7ed73b227a70a20c39da

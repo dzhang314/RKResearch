@@ -1,0 +1,9 @@
+dirk14-m6-original-low-core-exits 8
+dirk14-m6-one-two-zero-bw-nonlocal-saturated-head-fit 6
+dirk14-m6-one-two-zero-bw-h2-proper-headed-nonclass-common-pivot 6
+dirk14-m6-one-two-zero-bw-h2-canceled-origin-dispatch-ledger 6
+Verified 4 direct mathematical endpoint manifests and all entries.
+1237 all six fixed choices: degree-seven ideal-image ranks j=6/j=7 26 8
+1361 all six fixed choices: degree-seven ideal-image ranks j=6/j=7 26 8
+202751 all six fixed choices: degree-seven ideal-image ranks j=6/j=7 26 8
+202987 all six fixed choices: degree-seven ideal-image ranks j=6/j=7 26 8

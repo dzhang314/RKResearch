@@ -1,0 +1,5 @@
+module
+import RKQuietLivingQuarticScalarExit
+open RKResearch.Certified.Graded.ERK12.WidthEighteen.QuietLivingQuartic
+#check quiet_living_quartic_scalar_false
+#print axioms quiet_living_quartic_scalar_false

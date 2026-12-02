@@ -1,0 +1,40 @@
+RKQuietLivingQuarticScalarExit
+RKQuietLivingQuarticScalarExit.lean:19:8: warning: automatically included section variable(s) unused in theorem `_private.RKQuietLivingQuarticScalarExit.0.RKResearch.Certified.Graded.ERK12.WidthEighteen.QuietLivingQuartic.scale_backward_eval`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+RKQuietLivingQuarticScalarExit.lean:59:4: warning: Try this:
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.QuietLivingQuartic.quiet_living_quartic_scalar_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.630s
+user	0m1.601s
+sys	0m0.683s
+AuditRKQuietLivingQuarticScalarExit
+RKResearch.Certified.Graded.ERK12.WidthEighteen.QuietLivingQuartic.quiet_living_quartic_scalar_false.{u_1}
+  {K : Type u_1} [Field K] [CharZero K] (x y : K) (nx : x ≠ 0) {R : Polynomial K} (rd : R.natDegree = 4)
+  (moments :
+    ∀ (k : Fin 5),
+      Polynomial.eval 1
+          (RKResearch.Certified.Graded.primitive
+            (Polynomial.X ^ (1 + ↑k) * (R * (Polynomial.X - Polynomial.C x) * (Polynomial.X - Polynomial.C y)))) =
+        0)
+  (forward : Polynomial.eval x (RKResearch.Certified.Graded.primitive (Polynomial.X * R)) = 0)
+  (backward : Polynomial.eval y (RKResearch.Certified.Graded.paidBackwardPolynomial R) = 0) : False
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.QuietLivingQuartic.quiet_living_quartic_scalar_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m0.933s
+user	0m0.634s
+sys	0m0.295s

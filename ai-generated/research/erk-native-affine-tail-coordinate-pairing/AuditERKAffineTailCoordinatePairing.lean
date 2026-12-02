@@ -1,0 +1,11 @@
+module
+public import ERKAffineTailCoordinatePairing
+open RKResearch.Certified.Graded.Reverse
+#check affine_tail_coordinate_bilinear_read
+#check affine_tail_first_anchor_bilinear_read
+#check affine_tail_second_anchor_bilinear_read
+#check affine_tail_other_bilinear_read
+#print axioms affine_tail_coordinate_bilinear_read
+#print axioms affine_tail_first_anchor_bilinear_read
+#print axioms affine_tail_second_anchor_bilinear_read
+#print axioms affine_tail_other_bilinear_read

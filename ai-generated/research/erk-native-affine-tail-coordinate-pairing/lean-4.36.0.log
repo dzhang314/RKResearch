@@ -1,0 +1,61 @@
+ERKAffineTailCoordinatePairing
+'RKResearch.Certified.Graded.Reverse.affine_tail_coordinate_bilinear_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.affine_tail_first_anchor_bilinear_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.affine_tail_second_anchor_bilinear_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.affine_tail_other_bilinear_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.529s
+user	0m0.989s
+sys	0m0.536s
+AuditERKAffineTailCoordinatePairing
+RKResearch.Certified.Graded.Reverse.affine_tail_coordinate_bilinear_read.{u_1} {K : Type u_1} [Field K] {n : ℕ}
+  (a d : Fin n) (θ : K) (choice : Fin n ⊕ K) (b : Fin (n + 2) → K) (u : Fin n → K) (j : Fin n) :
+  have P := affineReadbackRow a d θ;
+  have T := affineTailTerminalReadback a d choice;
+  have w := linearTailFold P T b;
+  (RKResearch.Certified.Graded.row b) (linearTailCopy P T (coordinate j) * linearTailCopy P T u) =
+    w j * u j + affineTailQuadraticCoefficient θ choice b * (coordinate j d - coordinate j a) * (u d - u a)
+RKResearch.Certified.Graded.Reverse.affine_tail_first_anchor_bilinear_read.{u_1} {K : Type u_1} [Field K] {n : ℕ}
+  {a d : Fin n} (ad : a ≠ d) (θ : K) (choice : Fin n ⊕ K) (b : Fin (n + 2) → K) (u : Fin n → K) :
+  have P := affineReadbackRow a d θ;
+  have T := affineTailTerminalReadback a d choice;
+  have w := linearTailFold P T b;
+  (RKResearch.Certified.Graded.row b) (linearTailCopy P T (coordinate a) * linearTailCopy P T u) =
+    w a * u a - affineTailQuadraticCoefficient θ choice b * (u d - u a)
+RKResearch.Certified.Graded.Reverse.affine_tail_second_anchor_bilinear_read.{u_1} {K : Type u_1} [Field K] {n : ℕ}
+  {a d : Fin n} (ad : a ≠ d) (θ : K) (choice : Fin n ⊕ K) (b : Fin (n + 2) → K) (u : Fin n → K) :
+  have P := affineReadbackRow a d θ;
+  have T := affineTailTerminalReadback a d choice;
+  have w := linearTailFold P T b;
+  (RKResearch.Certified.Graded.row b) (linearTailCopy P T (coordinate d) * linearTailCopy P T u) =
+    w d * u a + (w d + affineTailQuadraticCoefficient θ choice b) * (u d - u a)
+RKResearch.Certified.Graded.Reverse.affine_tail_other_bilinear_read.{u_1} {K : Type u_1} [Field K] {n : ℕ}
+  {a d j : Fin n} (ja : j ≠ a) (jd : j ≠ d) (θ : K) (choice : Fin n ⊕ K) (b : Fin (n + 2) → K) (u : Fin n → K) :
+  have P := affineReadbackRow a d θ;
+  have T := affineTailTerminalReadback a d choice;
+  have w := linearTailFold P T b;
+  (RKResearch.Certified.Graded.row b) (linearTailCopy P T (coordinate j) * linearTailCopy P T u) = w j * u j
+'RKResearch.Certified.Graded.Reverse.affine_tail_coordinate_bilinear_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.affine_tail_first_anchor_bilinear_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.affine_tail_second_anchor_bilinear_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.affine_tail_other_bilinear_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.012s
+user	0m0.693s
+sys	0m0.295s

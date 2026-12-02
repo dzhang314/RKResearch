@@ -1,0 +1,5 @@
+module
+import RKTwoHeadExactCubicQuartic
+open RKResearch.Certified.Graded
+#check actual_two_head_exact_cubic_quartic
+#print axioms actual_two_head_exact_cubic_quartic

@@ -1,0 +1,5 @@
+degree 2, y=1: exact degrees [6, 6], QQ gcd degree ladder [6, 0]
+degree 2, y!=1: exact degrees [6, 16], QQ gcd degree ladder [6, 0]
+degree 3, y=1: exact degrees [24, 24, 24], QQ gcd degree ladder [24, 6, 0]
+degree 3, y!=1: exact degrees [56, 60, 56], QQ gcd degree ladder [56, 44, 0]
+all four degree and endpoint cases excluded exactly, with no moment division

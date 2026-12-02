@@ -1,0 +1,8 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-single-overlap-origin-canceled-proper-distinct-clean 8
+dirk14-m6-one-two-zero-bw-h2-gap-six-seven-forward-exit 6
+dirk14-m6-one-two-zero-bw-escaping-fourth-complete 6
+Verified 3 direct mathematical endpoint manifests and all entries.
+1237 all six fixed choices: grade-six-only full ideal-image ranks (j=6/D=8; j=7/D=7) 35 8
+1361 all six fixed choices: grade-six-only full ideal-image ranks (j=6/D=8; j=7/D=7) 35 8
+202751 all six fixed choices: grade-six-only full ideal-image ranks (j=6/D=8; j=7/D=7) 35 8
+202987 all six fixed choices: grade-six-only full ideal-image ranks (j=6/D=8; j=7/D=7) 35 8

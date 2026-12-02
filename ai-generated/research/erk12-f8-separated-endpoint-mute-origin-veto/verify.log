@@ -1,0 +1,3 @@
+Original first-two taps, cardinal ratio, and true affine fourth reads checked
+Actual unnormalized augmented third determinant: s**2*t*w**2*(s - t)*(s - w)*(t - w)**2/(8*(3*s - 2*t))
+Distinct from donor determinant; no division by donor pivot

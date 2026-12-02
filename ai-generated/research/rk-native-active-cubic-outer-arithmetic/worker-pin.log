@@ -1,0 +1,52 @@
+RKActiveCubicOuterArithmetic
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.ActiveCubic.outer_det_tape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.ActiveCubic.outer_bezout_tape' depends on axioms: [propext]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.ActiveCubic.outer_minors_cannot_both_vanish' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m5.027s
+user	0m4.556s
+sys	0m0.423s
+AuditRKActiveCubicOuterArithmetic
+RKResearch.Certified.Graded.ERK12.WidthEighteen.ActiveCubic.outer_det_tape (i : Fin 2) :
+  RKResearch.Certified.Arithmetic.IntegerTape.trim
+      (RKResearch.Certified.Arithmetic.SmallTapeDeterminants.det4With RKResearch.Certified.Arithmetic.IntegerTape.add
+        RKResearch.Certified.Arithmetic.IntegerTape.sub RKResearch.Certified.Arithmetic.IntegerTape.mul fun j =>
+        coefficientRows (headRows i j)) =
+    RKResearch.Certified.Arithmetic.IntegerTape.trim
+      (RKResearch.Certified.Arithmetic.IntegerTape.mul [0, 0, 1] (outerReduced i))
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.ActiveCubic.outer_det_tape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.ActiveCubic.outer_bezout_tape :
+  RKResearch.Certified.Arithmetic.IntegerTape.trim
+      (RKResearch.Certified.Arithmetic.IntegerTape.add
+        (RKResearch.Certified.Arithmetic.IntegerTape.mul outerBezoutA (outerReduced 0))
+        (RKResearch.Certified.Arithmetic.IntegerTape.mul outerBezoutB (outerReduced 1))) =
+    RKResearch.Certified.Arithmetic.IntegerTape.trim [outerBezoutConstant]
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.ActiveCubic.outer_bezout_tape' depends on axioms: [propext]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.ActiveCubic.outer_det_evaluation.{u_1} {R : Type u_1} [CommRing R]
+  (x : R) (i : Fin 2) :
+  (Matrix.of fun j k => RKResearch.Certified.Arithmetic.IntegerTape.evaluate x (coefficientRows (headRows i j) k)).det =
+    x ^ 2 * RKResearch.Certified.Arithmetic.IntegerTape.evaluate x (outerReduced i)
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.ActiveCubic.outer_det_evaluation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RKResearch.Certified.Graded.ERK12.WidthEighteen.ActiveCubic.outer_minors_cannot_both_vanish.{u_1} {R : Type u_1}
+  [CommRing R] [IsDomain R] [CharZero R] {x : R} (xn : x ≠ 0)
+  (hz :
+    ∀ (i : Fin 2),
+      (Matrix.of fun j k =>
+            RKResearch.Certified.Arithmetic.IntegerTape.evaluate x (coefficientRows (headRows i j) k)).det =
+        0) :
+  False
+'RKResearch.Certified.Graded.ERK12.WidthEighteen.ActiveCubic.outer_minors_cannot_both_vanish' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m1.593s
+user	0m1.231s
+sys	0m0.342s

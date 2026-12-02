@@ -1,5 +1,7 @@
 # A genuine late grade-six relay with three twin pools: exact high clock contacts
 
+**Follow-up.** The [strict low-order obstruction](../erk12-f8-three-twins-coincident-fifth-no-ingress/README.md) rules out the low-order assumptions of this two-contrast construction when the two late copies agree through size five. The conditional high-order calculation and its exact clock contacts below remain valid; the clock contacts alone do not yield a tableau.
+
 This is a **conditional continuation and a real clock-contact
 certificate**, not a low-order tableau or a new real order-twelve
 upper bound. The full genuine early low-word conditions in this

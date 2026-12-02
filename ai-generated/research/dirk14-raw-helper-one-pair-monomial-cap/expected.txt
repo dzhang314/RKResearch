@@ -1,0 +1,4 @@
+Monomial degree 1: primitive self mismatch 1/6 times y^2; strict endpoint test at 6 proper groups.
+Monomial degree 2: primitive self mismatch 1/12 times y^2; strict endpoint test at 6 proper groups.
+Monomial degree 3: primitive self mismatch 1/20 times y^2; strict endpoint test at 7 proper groups.
+Monomial degree 4: primitive self mismatch 1/30 times y^2; strict endpoint test at 7 proper groups.

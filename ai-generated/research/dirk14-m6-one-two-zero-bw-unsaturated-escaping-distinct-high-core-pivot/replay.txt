@@ -1,0 +1,11 @@
+dirk14-m6-original-low-core-exits 8
+dirk14-m6-one-two-zero-bw-unsaturated-escaping-proper-headed-ingress 7
+dirk14-m6-one-two-zero-bw-unsaturated-escaping-shared-high-core-complete 7
+dirk14-m6-one-two-zero-bw-h3-saturated-complete 7
+dirk14-m6-one-two-zero-bw-h2-seven-head-primitive-fit 6
+Verified 5 direct mathematical endpoint manifests and all entries.
+fixed low, grade-six and high parent gates: exact replay byte-matched
+1237 30 fixed pairs; cubic leading / pivot / determinant slope products 223 1142 639
+1361 30 fixed pairs; cubic leading / pivot / determinant slope products 784 951 1289
+202751 30 fixed pairs; cubic leading / pivot / determinant slope products 157548 56703 201374
+202987 30 fixed pairs; cubic leading / pivot / determinant slope products 59528 127344 196899

@@ -1,0 +1,2 @@
+105 zero-blind geometries: last-three port span rank three and first clock intersection a line
+105 exact squared-clock marks of the line generator outside that port span

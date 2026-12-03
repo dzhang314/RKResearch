@@ -1,0 +1,4 @@
+original determinant and polynomial Bezout coefficients 23 checked; maximum (9131, 12, 'cross21')
+SDIRK8FourQ7LPaySpecialized 51 representatives, 45 original checks, max (4140, 12, 'mix321')
+SDIRK8FourQ7LInterpCase 112 representatives, 142 checks, max (2819, 12, 'fFront3')
+original d7, signed live: 63 native sources, 1044881 bytes; source-list SHA256 1598c3fa32cf85a10eb15de9f6a039129b255f70829268eda11b007931588409

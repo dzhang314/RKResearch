@@ -1,0 +1,7 @@
+dirk14-m6-two-two-live-bw-twelve-head-formal-pole-first-three-mark-loci 7
+dirk14-m6-two-two-live-bw-twelve-head-formal-pole-fourth-amplitude-corrected 11
+dirk14-m6-two-two-live-bw-twelve-head-formal-pole-nonzero-marks-and-split-mask 7
+Verified 3 direct mathematical endpoint manifests and all entries.
+Exact early-mark primitive, zero-window and both-primitive determinant factorizations verified.
+p=1237: all eighteen marker-specific split reductions preserve degree and the three protected gcds are one.
+p=1361: all eighteen marker-specific split reductions preserve degree and the three protected gcds are one.

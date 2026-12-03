@@ -1,0 +1,1 @@
+Original same-clock scalar/marked determinant is the live separated cube.

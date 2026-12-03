@@ -1,0 +1,18 @@
+dirk14-m6-one-two-live-bw-local-saturated-nonzero-square-origin-and-amplitude-product 6
+dirk14-m6-one-two-live-bw-all-head-count-profiles 6
+dirk14-m6-one-two-live-bw-local-cubic-support-fibres 6
+dirk14-m6-one-two-live-bw-local-cubic-ordinary-supported-reverse-charge 6
+dirk14-m6-one-two-live-bw-local-cubic-last-support 8
+dirk14-m6-one-two-live-bw-affine-h2-actual-sixth-diagonal-and-moments 6
+dirk14-m6-one-one-node-local-constant-universal-one-early-pure-seven-exclusion 6
+dirk14-m6-one-two-live-bw-affine-h2-regular-seventh-exclusion 6
+dirk14-m6-one-one-node-local-constant-one-clean-affine-reflected-early-pure-exclusion 6
+dirk-compensated-reverse-weighted-third-zero-diagonal 4
+dirk-compensated-reverse-weighted-fourth-cardinal-exclusion 6
+dirk14-m6-one-one-matching-affine-class-coprime-cleanless-complete 6
+dirk14-m6-matching-affine-reciprocal-propagation 6
+dirk14-m6-one-two-live-bw-affine-h2-charged-zero-seventh-exclusion 6
+Verified 14 direct mathematical endpoint manifests and all entries.
+True inverse second divided differences: 336 ordered real signed rational triples.
+Early charged zero and pure sixth: exact 4-site Cauchy coefficients and two-reciprocal discriminant.
+Early pure through weighted seventh: exact four-old-site six-weight representation, both direct taps retained.

@@ -1,0 +1,4 @@
+Exact rational determinant quotient: rank 49/84 with all 35 monomials of degree at most four as reduction basis.
+The actual old constant coefficient has an irreducible degree-35 eliminant; the constant vector is cyclic for exact reconstruction.
+Good reduction of the exact old coefficient field at 101: (a,b,c)=(34,36,6).
+The two original quartic primitive determinants are degree-preserved and coprime modulo 101.

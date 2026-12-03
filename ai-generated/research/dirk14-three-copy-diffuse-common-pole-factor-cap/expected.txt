@@ -1,0 +1,4 @@
+Original third quadratic, generic irreducibility from rational nonsquare specialization.
+The divided original fourth eliminant is an exact degree-two square.
+At the actual common seventh-degree pole, either nonzero comparison pair forces the signed discriminant to vanish.
+Both original comparison pairs zero: the two exact resultant branches force both signed-discriminant coefficients to vanish.

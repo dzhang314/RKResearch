@@ -1,0 +1,5 @@
+d7 product7 value degree 6 literal denominator 479676 integer witness denominator bits 40
+d7 shift7 value degree 6 literal denominator 239838 integer witness denominator bits 39
+d7: exact rank two; discriminant unit in the full original quotient
+d28 clock28 value degree 27 literal denominator 2157084984150 integer witness denominator bits 108
+d28 sum28 value degree 0 literal denominator 1 integer witness denominator bits 127

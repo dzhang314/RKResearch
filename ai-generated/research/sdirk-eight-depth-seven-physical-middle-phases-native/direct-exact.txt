@@ -1,0 +1,4 @@
+d7: all 8 coefficient identities exact; conversely both basis coefficients vanish for every original row
+quadratic discriminant is a unit, positive on all three inherited real isolators; 2 distinct reflected scalar phases at each
+d28: all 8 coefficient identities exact; one reflected scalar phase x+y=1 satisfies all three original rows
+22 exact Volterra slices recover all three polynomial rows (degree bound 21); 16 real (g,x,y) scalar phases, not tableau witnesses

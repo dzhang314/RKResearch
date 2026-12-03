@@ -1,0 +1,8 @@
+dirk14-m6-one-two-live-bw-affine-h2-clean-sixth-virtual-pole 6
+dirk14-m6-one-two-live-bw-affine-h2-no-headed-pole 6
+dirk14-m6-one-two-live-bw-local-saturated-h2-affine-charged-third 6
+dirk14-m6-one-two-live-bw-affine-h2-shared-pole-clean-sixth 6
+Verified 4 direct mathematical endpoint manifests and all entries.
+Exact unpadded coefficient data and padded bounds: orders r=(22,24,24), r+1=(3,3,9); degrees=(84,93,135).
+2591: 6 complete t assignments, divided determinant degrees 59/68/110, gcd 1; e884dd33f6de984da06a4240ac8c040ab1eebcb9cc57e61df1daa777845f0cea.
+202751: 6 complete t assignments, divided determinant degrees 59/68/110, gcd 1; f6e30dbc190d6401ed91fd66470362ce4988a4ece37eeaa9bdae5498c7b7057c.

@@ -1,0 +1,8 @@
+dirk14-m6-one-two-live-bw-local-saturated-h3-no-unit-fourth-to-fifth 6
+dirk14-m6-one-two-live-bw-local-saturated-h3-pole-cardinal-opening 5
+dirk14-m6-one-two-live-bw-local-saturated-constant-fifth-cardinal-exclusion 6
+dirk14-m6-one-two-live-bw-local-cubic-ordinary-supported-reverse-charge 6
+dirk14-m6-one-two-live-bw-local-h2-affine-no-early-unit-through-fourth 6
+Verified 5 direct mathematical endpoint manifests and all entries.
+2591: h3 actual neutral fifth, 30 ordered pairs, 480 earlier degrees / 1440 full fourth degrees; original restriction unit d0cee3d13c1a12d2a1cbf7c7f160e46d6b4020379dd47f3476af85c53001733b.
+202751: h3 actual neutral fifth, 30 ordered pairs, 480 earlier degrees / 1440 full fourth degrees; original restriction unit 527f5565a75991f65f8d68860432754913daef64d439efd6c5ecababce88c3d1.

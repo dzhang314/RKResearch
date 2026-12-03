@@ -1,0 +1,8 @@
+dirk14-m6-two-two-live-bw-twelve-head-formal-pole-two-sided-early-mark 6
+dirk14-m6-two-two-live-bw-twelve-head-nonformal-shared-inverse-tail 7
+dirk14-m6-two-two-live-bw-twelve-head-nonformal-shared-four-inverse-poles 8
+Verified 3 direct mathematical endpoint manifests and all entries.
+Integer clock coefficient SHA256 2eaff8a957a5f1e94e8543d2789b785895ce998eec26106495bf2d607985405d
+Full degrees 10,10,12 with leading coefficients -20*429*a^5,-2*f_0,4*429*a^5.
+Exact resultant of third mark and 5*X^2-14*X+5 is the stated square; all six gcds with D are one.
+Six characteristic-zero resultant SHA256 0edcc2a96728c06110886bbf6599772f87177aca66d4947f8649f4195d86bdc1

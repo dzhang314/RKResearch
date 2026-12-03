@@ -1,0 +1,2 @@
+The entire allowed clock commutator vanishes at all six original measured sites.
+Four distinct-clock projectors and the full-height Vandermonde pass; a three-axis plane stays local.

@@ -1,0 +1,8 @@
+dirk14-m6-original-low-core-exits 8
+dirk14-m6-two-two-live-bw-gram-formal-clean-profile 6
+dirk14-m6-two-two-live-bw-no-extra-common-roots 6
+dirk14-m6-two-two-live-bw-escaping-true-cube-unsaturated-transfer 6
+dirk14-m6-two-two-live-bw-unsaturated-escaping-first-two-calibration 6
+Verified 5 direct mathematical endpoint manifests and all entries.
+Exact proper self-primitive: 112 L^2 J=(1-L^2)G' modulo the squarefree fixed D.
+48 exact signed three-carrier/actual middle-diagonal controls; nonzero pole factors kept.

@@ -1,0 +1,4 @@
+four original real equations, exact rational preconditioner, radius 1e-58
+outward displacement < 1e-150, contraction < 1e-44, explicit nonzero guards > 1e-6
+sigma rho x y h e [1.5881992920080255858113 +/- 3.77e-23] [0.43759581939125396296131 +/- 3.09e-24] [0.70274006950249258165236 +/- 6.8e-27] [0.17416860688290122765191 +/- 3.12e-24] 0.50000000000000000000000 [0.73442439673535710690189 +/- 4.06e-24]
+actual later x-contrast tap [-0.00829520945370361790 +/- 4.88e-21] and two independent old affine-mode means

@@ -1,0 +1,4 @@
+The twelve actual old rows and both reconstructed old prints pass all 200 original low profile checks.
+The literal scalar rule exact through thirteen has one genuinely erased new share and a live old share there.
+Four literal reverse rows pass the original affine reads; the erased helper has nonzero raw quadratic and self.
+Both prescribed true print residuals pay all seven original moments and all four physical H pads.

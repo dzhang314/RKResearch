@@ -1,0 +1,1 @@
+exact beta recurrences 4/65, 21/340, 20/323; homogeneous split gate

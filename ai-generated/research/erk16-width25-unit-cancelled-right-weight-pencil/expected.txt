@@ -1,0 +1,10 @@
+generic T degrees 6 5 4
+bidegrees [(482, 270), (448, 252)]
+projection degrees [5264, 4900] gcd 1750 [(3, 184), (4, 1), (4, 184), (5, 1), (5, 1), (6, 1), (12, 1), (13, 1), (29, 1), (145, 1), (243, 1)]
+pivot 0 linear-b fibres [4, 5, 5, 6, 12, 13, 29, 145, 243] projective gcd gate passed
+generic T degrees 6 5 4
+bidegrees [(488, 276), (460, 264)]
+projection degrees [5348, 5068] gcd 1876 [(3, 1), (3, 196), (4, 196), (5, 1), (5, 1), (14, 1), (15, 1), (81, 1), (103, 1), (278, 1)]
+pivot 1 linear-b fibres [3, 5, 5, 14, 15, 81, 103, 278] projective gcd gate passed
+B splitting degree 12 and three geometric infinity tests [420, 420, 140]
+scaled latest-infinity 2 x 2 moment determinant is a unit

@@ -1,0 +1,3 @@
+prime 103 split degree 4; absent origin: 105
+prime 103 split degree 4; present origin: 42
+all quintic one-right primitives explicitly nonzero: 147

@@ -1,0 +1,2 @@
+All 90 degree-four literal donor hulls have nonzero primitive.
+All 720 local heads have three live fourth taps and fail the original third MH read.

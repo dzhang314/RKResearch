@@ -1,0 +1,4 @@
+The exact next marked residual is a square, independent of the unequal second height and any scalar-adjusting print amplitude.
+All 120 ordered Lobatto triples have live ratio guards, actual quartic hulls and nonzero square numerator.
+Seed 1: original D4 fixes each candidate amplitude, and both actual MG reads fail strictly.
+Seed 2: original D4 fixes each candidate amplitude, and both actual MG reads fail strictly.

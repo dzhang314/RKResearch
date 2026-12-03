@@ -1,0 +1,11 @@
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-fifth-zero-y-sixth-carrier-second-zero-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-fifth-zero-y-sixth-pair-brackets-zero-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-fifth-zero-y-sixth-primitive-differences 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-fifth-zero-y-sixth-leading-x-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-fifth-zero-y-sixth-linear-factor-exclusion 6
+Verified 5 direct mathematical endpoint manifests and all entries.
+Exact single carrier projection: x-degree 2256, full nominal outer determinant checked.
+All eight remaining primitive rational x fields are irreducible by finite degree intersections.
+Degrees 6,14,4: exact original w roots and forbidden v=x, v=1, u=y; no other carrier roots.
+Degrees 48,51,59,60,233: full F; unique integral w residue; degree-four original J_P and divided cross give empty z fibre.
+No genuine sixth has a zero carrier bracket in the guarded real fifth-zero chart.

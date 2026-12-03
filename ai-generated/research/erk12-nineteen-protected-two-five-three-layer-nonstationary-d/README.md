@@ -16,7 +16,7 @@ Use original grade equal to rooted size minus one.
 Let \(D_d\) be the actual dirty quadratic on \(d\)-support,
 with \(D_d(0)\ne0\), and write
 \(R_j=Ac^j-c^{j+1}/(j+1)\).
-In this chart the genuine \(R_3\) belongs to \(F_3=dP_1\)
+In this chart the genuine \(R_2\) belongs to \(F_3=dP_1\)
 and \(A(Cd)\) to \(F_4=dP_2\).
 Suppose \(Ad=0\). The first clean nonzero row is 5
 or 6 by the early-clean theorem, so physical \(2,3,4\)
@@ -31,11 +31,11 @@ are nonzero.
 ## 1. Actual raw4 is zero-clock, and clean5 fails
 
 At original 2 and 3, \(Ac^2=0\). Thus the
-two actual distinct \(R_3/d\)-reads are
-\(2\theta/3,2\eta/3\). Since \(R_3\in dP_1\),
+two actual distinct \(R_2/d\)-reads are
+\(2\theta/3,2\eta/3\). Since \(R_2\in dP_1\),
 this determines the full original vector
 \[
-                         R_3=\tfrac23 Cd .
+                         R_2=\tfrac23 Cd .
 \]
 At original 4, \(Ad=0\) and the two earlier
 raw amplitudes \(d_i=-c_i^2/2\) again give
@@ -96,7 +96,7 @@ The same donor identities hold before raw5
 (the added raw4 is zero-clock).
 At that dirty receiver \(Ac=R(\sigma)\)
 and \(Ac^2=(2/3)\sigma R(\sigma)\), the
-latter by the actual full \(R_3\) computed
+latter by the actual full \(R_2\) computed
 above. Hence its \(A(Cd)\)-read is
 \[
               R(\sigma)\left(\frac P2-\frac{S\sigma}{3}\right)

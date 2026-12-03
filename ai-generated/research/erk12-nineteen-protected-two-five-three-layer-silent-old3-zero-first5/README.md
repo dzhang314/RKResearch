@@ -118,9 +118,9 @@ Thus physical7 is actual clean \(q_0=3/4\),
 sharing the raw6 clock but a distinct row.
 The replay verifies its separate tap
 to physical5 and the actual silent \(Z=0\).
-The first-three-clean cutoff puts the last
-dirty axis before the third clean, hence at
-physical 8, at a new dirty clock \(s\).
+The actual [first-three-clean cutoff](../erk12-nineteen-full-spread-r2-last-core-reveal/README.md#2-three-actual-clean-cuts-separate-the-whole-rank-three-quotient)
+puts the last dirty axis before the third clean,
+hence at physical 8, at a new dirty clock \(s\).
 There is no further dirty axis; physical 9
 and 10 are clean.
 

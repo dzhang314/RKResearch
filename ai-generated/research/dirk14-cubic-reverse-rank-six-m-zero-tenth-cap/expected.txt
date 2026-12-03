@@ -1,0 +1,3 @@
+Undivided first paired primitive, same-clock exclusion and the guarded regular nonzero-P tenth obstruction.
+On a true zero of P(t), the nonvanishing U read excludes the entire branch by exact quotient gcd.
+Original BQ pole tested without dropping a cleared relation; it would require e=14/15 and the incompatible t=7/9.

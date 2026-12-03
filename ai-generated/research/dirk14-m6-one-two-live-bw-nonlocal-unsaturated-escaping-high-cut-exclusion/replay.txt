@@ -1,0 +1,8 @@
+dirk14-m6-one-two-live-bw-nonlocal-unsaturated-escaping-clean-two-cut 7
+dirk14-m6-original-low-core-exits 8
+dirk14-m6-one-one-nonlocal-constant-live-complete 6
+Verified 3 direct mathematical endpoint manifests and all entries.
+1237: 30 ordered proper pairs; homogeneous-six and affine-seven products 569, 1069
+1361: 30 ordered proper pairs; homogeneous-six and affine-seven products 997, 1162
+202751: 30 ordered proper pairs; homogeneous-six and affine-seven products 26933, 43932
+202987: 30 ordered proper pairs; homogeneous-six and affine-seven products 106609, 55203

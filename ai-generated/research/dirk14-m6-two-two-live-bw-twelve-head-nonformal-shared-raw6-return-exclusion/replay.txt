@@ -1,0 +1,10 @@
+dirk14-m6-two-two-live-bw-twelve-head-nonformal-shared-raw6-return-finite 7
+dirk14-m6-two-two-live-bw-twelve-head-nonformal-shared-four-inverse-poles 8
+Verified 2 direct mathematical endpoint manifests and all entries.
+Embedding 1: 16 forward and 30 inverse real pole candidates; every pair separated by >1/1000.
+Embedding 2: 12 forward and 26 inverse real pole candidates; every pair separated by >1/1000.
+Embedding 3: 12 forward and 22 inverse real pole candidates; every pair separated by >1/1000.
+Embedding 4: 8 forward and 30 inverse real pole candidates; every pair separated by >1/1000.
+Embedding 5: 8 forward and 26 inverse real pole candidates; every pair separated by >1/1000.
+Embedding 6: 8 forward and 26 inverse real pole candidates; every pair separated by >1/1000.
+All six original fixed roots covered; no common absolute forward theta and reflected inverse pole.

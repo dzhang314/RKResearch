@@ -1,0 +1,4 @@
+hull degree 5, known root one True, matrix 7x3, degree-18 minors, stripped gcd 1
+hull degree 6, known root one True, matrix 6x4, degree-24 minors, stripped gcd 1
+hull degree 5, known root one False, matrix 7x4, degree-24 minors, stripped gcd 1
+direct Sylvester checks at both split places passed

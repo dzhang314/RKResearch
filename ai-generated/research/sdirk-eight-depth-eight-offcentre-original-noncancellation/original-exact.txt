@@ -1,0 +1,4 @@
+original long words NNN,NN,CNN,NCN ; four full primitive cofactor bidegrees [(9, 9), (9, 9), (9, 9), (9, 9)] ; removed g-powers [2, 2, 3, 2]
+short-ratio resultant T bidegree in (g,v) (31, 18) ; original padded v-resultant g-degrees [126, 126, 126, 369]
+gcd of first three after integer contents: degree 80 ; gcd of all four: g^17
+single positive integer Bezout scale bits 7466 ; multiplier degrees [396, 396, -1, 62] ; all coefficients re-expanded.

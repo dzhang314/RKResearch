@@ -1,0 +1,3 @@
+Checked all four complete literal long-orientation minors on 140 exact sections, including g=0, v=0,1,2.
+Padded Sylvester matrices: 489 exact 18x18, 760 exact 6x6, and 442 exact 27x27 determinants; degree bounds 162, (39,18), 441.
+Full original univariate integer Bezout convolution checked coefficient by coefficient; sole target a positive integer times g^17. No leading-coefficient hypothesis.

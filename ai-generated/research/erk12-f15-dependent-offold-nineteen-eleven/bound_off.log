@@ -1,0 +1,4 @@
+7 original equations, radius 1e-95, move <1e-120, contraction <1e-47
+literal a=u+1/100, lambda_a=1/10, twelve labels separated >.0093 and all checked pivots >1e-10
+effective mark gamma and signed off-old K9(a) [0.2483884901809161621 +/- 1.74e-20] [2.121757510397946995e-7 +/- 3.06e-26]
+separate higher residuals [-2.198319934994309725e-5 +/- 2.95e-24] [0.001882707875514433052 +/- 1.13e-22] [-0.003470372628002645456 +/- 2.53e-23]

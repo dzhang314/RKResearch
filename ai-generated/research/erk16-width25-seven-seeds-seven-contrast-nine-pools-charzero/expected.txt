@@ -1,0 +1,7 @@
+independent outer fibres: 105 missing-root pairs, no quartic fit
+both outer Jacobi roots: missing/contrast extra-node checks 2520 2520
+compact integral pencil: eight pairs at nonzero nu; extra endpoint 15 ranks
+one outer escape: quadratic-remainder degrees 12/11 and gcd one
+one nonouter escape: projected gcds A6^8, 1, 1, 1 (A6(u) cannot vanish)
+two outer escapes: exact second-order residues -6/5 and -7/6 differ
+two escapes with at most one outer: A6 splitting degree 6 and 14400 ranks

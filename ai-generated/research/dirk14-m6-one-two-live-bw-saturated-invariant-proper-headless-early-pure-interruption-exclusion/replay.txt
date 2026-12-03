@@ -1,0 +1,12 @@
+dirk14-m6-one-two-live-bw-saturated-invariant-no-headed-pole-exclusion 6
+dirk14-m6-one-two-live-bw-saturated-invariant-proper-headless-ordinary-live-pole-exclusion 6
+dirk14-m6-one-two-live-bw-local-saturated-nonzero-square-first-repeat-through-sixth-exclusion 6
+dirk14-m6-one-two-live-bw-local-saturated-nonzero-square-first-repeat-seventh-exclusion 6
+Verified 4 direct mathematical endpoint manifests and all entries.
+Both e=0 and e=1: six signed physical tap fixtures with an actual differing repeated amplitude.
+Fresh next event: degree-four shift cross-products, including zero and nonzero actual next diagonals.
+Repeated or inverse-zero next event: exact finite differences and forbidden constant, without sign assumptions.
+Both e=0 and e=1: six exact next-tap fixtures with both differing repeated amplitudes retained.
+Fresh eighth event: exact degree-four shift cross-products with the added quadratic debit.
+Repeated or inverse-zero eighth: exact third differences and padded forbidden constant.
+Both e=0,1: reduced hull fit and separate nonzero repeated-amplitude correction verified.

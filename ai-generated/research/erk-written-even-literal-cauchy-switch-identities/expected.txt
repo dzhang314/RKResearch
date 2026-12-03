@@ -1,0 +1,5 @@
+q 6 prime 43 top residues 24 19 8 column slots 5 ordered off-diagonal checks 20
+q 7 prime 1237 top residues 3 1234 570 column slots 6 ordered off-diagonal checks 30
+q 8 prime 1033 top residues 520 513 877 column slots 7 ordered off-diagonal checks 42
+q 9 prime 3529 top residues 4 3525 414 column slots 8 ordered off-diagonal checks 56
+q 10 prime 523 top residues 266 257 446 column slots 9 ordered off-diagonal checks 72

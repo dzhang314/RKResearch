@@ -1,0 +1,5 @@
+q 6 prime 43 unscaled interior moments 22 3 39 3 22 product 34
+q 7 prime 1237 unscaled interior moments 539 507 466 466 507 539 product 598
+q 8 prime 1033 unscaled interior moments 300 94 949 288 949 94 300 product 496
+q 9 prime 3529 unscaled interior moments 1473 2093 2356 1567 1567 2356 2093 1473 product 2016
+q 10 prime 523 unscaled interior moments 41 110 111 228 440 228 111 110 41 product 375

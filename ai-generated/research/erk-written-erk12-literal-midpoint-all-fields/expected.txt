@@ -1,0 +1,8 @@
+stripped matrix 52355677442668558183073 terminal 1 mass 1
+bad prime 283 valuation 2 source target diagonal 2 2 2
+bad prime 293 valuation 2 source target diagonal 2 2 0
+bad prime 11369 valuation 2 source target diagonal 2 2 0
+bad prime 58913 valuation 1 source target diagonal 1 1 0
+283 affine pole determinant 106 150
+283 affine pole determinant 178 86
+283 zeros [(106, 106), (178, 178)]

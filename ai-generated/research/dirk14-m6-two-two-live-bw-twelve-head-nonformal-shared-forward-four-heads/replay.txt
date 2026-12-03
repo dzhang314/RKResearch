@@ -1,0 +1,7 @@
+dirk14-m6-two-two-live-bw-escaping-twelve-head-headless-remaining-placements 6
+dirk14-m6-two-two-live-bw-escaping-isolated-three-raw-carrier 6
+dirk14-m6-two-two-live-bw-twelve-head-nonformal-shared-first-three-heads 7
+dirk14-m6-two-two-live-bw-twelve-head-nonformal-shared-five-inverse-heads 7
+dirk14-m6-two-two-live-bw-twelve-head-nonformal-shared-four-inverse-poles 8
+Verified 5 direct mathematical endpoint manifests and all entries.
+Four exact physical interleaving controls: causal original diagonals, both mates, and all seven polynomial compensation identities.

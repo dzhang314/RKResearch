@@ -1,0 +1,1 @@
+35 cubic determinant coefficients span all 20 homogeneous cubics over F_101.

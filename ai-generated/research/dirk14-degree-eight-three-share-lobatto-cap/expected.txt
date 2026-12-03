@@ -1,0 +1,2 @@
+All six J6 roots isolated; all 120 original distinct two-source cases strictly fail.
+All 360 original ordered three-share head comparisons strictly fail after the exact amplitude cancellation.

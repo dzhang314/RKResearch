@@ -1,0 +1,4 @@
+Jacobi Wronskian: degree 14, zero real roots.
+row raw degree 112 physical node/parameter degrees 84/84, each has 24 real roots; excludes -1 and 8/9
+col raw degree 154 physical node/parameter degrees 84/84, each has 24 real roots; excludes -1 and 8/9
+The two diagonal parameter sets are disjoint from each other and from both older off-diagonal double-collision sets (204, 210).

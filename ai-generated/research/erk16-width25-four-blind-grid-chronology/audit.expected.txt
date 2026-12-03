@@ -1,0 +1,2 @@
+row direct seven-dimensional determinant equality at 165 nonpole arguments modulo 1033 constant 940 digest 3
+col direct seven-dimensional determinant equality at 165 nonpole arguments modulo 1033 constant 186 digest 946

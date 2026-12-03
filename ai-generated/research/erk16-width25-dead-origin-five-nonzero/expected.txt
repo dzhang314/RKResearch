@@ -1,0 +1,11 @@
+combination 2 bidegree 28 28 scale 228448586286475881280246132947025920000000000000000 content 1
+combination 3 bidegree 28 28 scale 228448586286475881280246132947025920000000000000000 content 1
+combination 5 bidegree 28 28 scale 228448586286475881280246132947025920000000000000000 content 1
+projection u 1 1120/944 lc mod103 54 quotient 7e1e4f2564860820b3855b79a5ff59dbffdd084d4ac1312d0f0cda2f4a54ae05
+projection u 2 1120/944 lc mod103 29 quotient 72c3e8f58f4a3e4682fc7f8676ffd19518a24159784b6e8e9dbe58d1d515bff8
+projection u reduced quotient gcd 1
+projection v 1 1120/944 lc mod103 36 quotient 17b2b5c1f0cb4b157120875678c81513709ba7ad6c32569a06799ccf4c1706b6
+projection v 2 1120/944 lc mod103 53 quotient 988a12c836c358c9cbcdc04a46ed1b7f494f72745044b4130561affbf40ee2a8
+projection v reduced quotient gcd 1
+split place [19, 32, 36, 59, 64, 65, 68] kernel dimensions [(1, 42), (2, 7)] collapsed pairs [(36, 68, 54), (68, 36, 89)]
+actual shared outer [20, 20] resultant numerator bcd393348f0991b6cba32900e5e3729552ae223979d098cb46c566103b575543 residue 40

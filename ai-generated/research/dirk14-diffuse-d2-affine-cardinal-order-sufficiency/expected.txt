@@ -1,0 +1,4 @@
+All affine flag pads and transpose budgets, and all 15 nontrivial primitive targets, are covered.
+All seven scalar dual restores and the HP4 restore degree budget pass exactly.
+The original padded rooted primitive identities replay through total order fourteen.
+Conditional ordinary-order sufficiency only; no new stage-count or existence claim.

@@ -1,0 +1,3 @@
+The two original quiet scalar reads have their exact nonzero primitive determinant.
+The lower triangular first-live formula has the +wX^3/6 sign at all seven physical rows.
+Scalar hull-square degrees and all seven six-slot signed Vandermonde guards pass.

@@ -1,0 +1,5 @@
+Seed 1: 200 original old rooted profiles, 14 scalar plus 14 print moments at the exact moved negative print amplitude.
+Seed 1: literal origin, p1, first shared q, second shared s, with all original D0..D5 and marked traces.
+Seed 2: 200 original old rooted profiles, 14 scalar plus 14 print moments at the exact moved negative print amplitude.
+Seed 2: literal origin, p1, first shared q, second shared s, with all original D0..D5 and marked traces.
+Both genuine moved old ratios lie in (-.952755,-.952754), without a physical weight sign change.

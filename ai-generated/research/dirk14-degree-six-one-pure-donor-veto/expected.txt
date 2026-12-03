@@ -1,0 +1,1 @@
+Degree-six integral-plus-three-site primitive gate: generic resultant, same-clock primitive, half-site pair and endpoint repeats all exact.

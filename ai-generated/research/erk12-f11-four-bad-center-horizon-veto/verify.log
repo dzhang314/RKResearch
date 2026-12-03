@@ -1,0 +1,4 @@
+characteristic-zero irreducible numerator factors 2^6,4^3,28^3,114; first three violate sigma!=1 or U_z(rho*sigma)!=0
+degree114 primitive coefficient sha256 82a773c5ed8660f2a4ce7a5796843afa3894b9309d3330fb3c53996a896c491e
+F101 at theta=33: original and both Euclidean quotient coefficients integral, leading pivots live
+forced x=37, true Radau linear coefficient 22, forced y=97, actual two-mode y cut 10

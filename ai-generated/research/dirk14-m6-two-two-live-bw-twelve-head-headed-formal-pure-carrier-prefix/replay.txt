@@ -1,0 +1,6 @@
+dirk14-m6-two-two-live-bw-twelve-head-headed-formal-jacobi-prefix 6
+dirk14-m6-two-two-live-bw-escaping-true-cube-unsaturated-transfer 6
+dirk14-m6-two-two-live-bw-gram-formal-clean-profile 6
+dirk14-m6-two-two-live-bw-unsaturated-escaping-first-two-calibration 6
+Verified 4 direct mathematical endpoint manifests and all entries.
+72 exact signed single-carrier subtraction controls; degree-five input and affine loss both preserved.

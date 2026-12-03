@@ -1,0 +1,4 @@
+j=0: the original K5*N6 moment removes the correction; coefficients recover 2 and 3
+j=1: the original K5*N6 moment removes the correction; coefficients recover 1 and 2
+both original dead products and full zero-mark read pass, including either or both vanished products
+inactive-site original polynomial evaluation and degree-five uniqueness pass

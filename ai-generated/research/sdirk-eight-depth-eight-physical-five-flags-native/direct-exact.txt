@@ -1,0 +1,2 @@
+5760 literal five-slot determinant masks; 2880 signed chronological cases, 4480 zero unmarked reads and 976 nonzero skipping taps.
+288 exact rational polynomial signed reversals, all 32 masks at each of nine head parameters, including zero.

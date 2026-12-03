@@ -1,0 +1,8 @@
+module
+
+import RKZeroReadPolynomialEigenline
+
+#check RKCert.Forward.ZeroReadEigenline.zero_read_eigen_shift_zero
+#check RKCert.Forward.ZeroReadEigenline.zero_read_eigen_monomial
+#print axioms RKCert.Forward.ZeroReadEigenline.zero_read_eigen_shift_zero
+#print axioms RKCert.Forward.ZeroReadEigenline.zero_read_eigen_monomial

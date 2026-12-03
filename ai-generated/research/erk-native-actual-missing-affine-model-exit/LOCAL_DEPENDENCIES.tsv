@@ -1,0 +1,4 @@
+order	layer	manifest-sha256
+1	erk-native-affine-missing-model-eigenline	536f8795461257ef49833735a2ee3afb8b4fd58cacf3e0ac3504b94f8f59a2ed
+2	erk-native-anchored-model-primitive-inverse	b7f15d3da0930e7350365078334031bb066a84b1cf885f71c2826e98e26ef521
+3	erk-native-model-zero-read-eigen-profile	0514fd970c9e31be9e557824c6fe80bb33e8cfe74f22c6e7903f3bb321eecc55

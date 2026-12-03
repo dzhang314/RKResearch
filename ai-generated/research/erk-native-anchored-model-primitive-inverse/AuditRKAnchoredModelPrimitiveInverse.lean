@@ -1,0 +1,10 @@
+module
+
+import RKAnchoredModelPrimitiveInverse
+
+#check RKCert.Forward.ModelPrimitive.eq_of_anchored_sample_equal
+#check RKCert.Forward.ModelPrimitive.integrate_differentiate_model
+#check RKCert.Forward.ModelPrimitive.differentiateModel_injective
+#print axioms RKCert.Forward.ModelPrimitive.eq_of_anchored_sample_equal
+#print axioms RKCert.Forward.ModelPrimitive.integrate_differentiate_model
+#print axioms RKCert.Forward.ModelPrimitive.differentiateModel_injective

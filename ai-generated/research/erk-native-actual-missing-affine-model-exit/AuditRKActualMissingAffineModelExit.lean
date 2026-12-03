@@ -1,0 +1,6 @@
+module
+
+import RKActualMissingAffineModelExit
+
+#check RKCert.Forward.ModelPrimitive.actual_missing_affine_model_false
+#print axioms RKCert.Forward.ModelPrimitive.actual_missing_affine_model_false

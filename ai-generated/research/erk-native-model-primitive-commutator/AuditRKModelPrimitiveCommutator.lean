@@ -1,0 +1,8 @@
+module
+
+import RKModelPrimitiveCommutator
+
+#check RKCert.Forward.ModelPrimitive.modelInterpolant_mark
+#check RKCert.Forward.ModelPrimitive.differentiateModel_commutator
+#print axioms RKCert.Forward.ModelPrimitive.modelInterpolant_mark
+#print axioms RKCert.Forward.ModelPrimitive.differentiateModel_commutator

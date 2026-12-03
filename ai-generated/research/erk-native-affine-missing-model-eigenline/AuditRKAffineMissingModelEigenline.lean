@@ -1,0 +1,8 @@
+module
+
+import RKAffineMissingModelEigenline
+
+#check RKCert.Forward.AffineMissingModel.missing_model_read_and_affine_slope
+#check RKCert.Forward.AffineMissingModel.missing_affine_model_forces_eigenline
+#print axioms RKCert.Forward.AffineMissingModel.missing_model_read_and_affine_slope
+#print axioms RKCert.Forward.AffineMissingModel.missing_affine_model_forces_eigenline

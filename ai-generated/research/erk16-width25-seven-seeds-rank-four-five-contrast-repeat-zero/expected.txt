@@ -1,0 +1,2 @@
+prime 103 split degree 4 endpoint latest/previous [140, 140] full ranks
+prime 1033 split degree 1 endpoint latest/previous [140, 140] full ranks

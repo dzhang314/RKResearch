@@ -1,0 +1,3 @@
+Live exterior six-variable implicit square under the actual old orientation and literal h-only ninth.
+Physical scalar-six derivative in (-193692,-193691); moving paired degree-six coefficient derivative in (1117,1119).
+Strict scalar-six failure at the reference. Local continuation and tangent only; no common high root.

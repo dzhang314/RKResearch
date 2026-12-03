@@ -1,0 +1,3 @@
+Actual moved-old scalar-first ninth: original 14 scalar, 11 cofactor, 90 chronological, and old restoration guards pass.
+The independent scalar-six target is exactly met; the projected h comparison is strictly below -781300.
+The fifth cofactor is fixed positive; no polar continuation or order/stage bound is claimed.

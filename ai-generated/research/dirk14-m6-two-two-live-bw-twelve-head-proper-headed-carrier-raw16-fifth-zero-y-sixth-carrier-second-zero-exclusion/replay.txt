@@ -1,0 +1,9 @@
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-fifth-zero-y-zero-sixth-leading-degeneracy-exclusion 8
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-fifth-zero-y-sixth-primitive-differences 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-fifth-zero-y-sixth-linear-factor-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-fifth-zero-y-sixth-leading-x-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-fifth-zero-y-sixth-pair-brackets-zero-exclusion 6
+Verified 5 direct mathematical endpoint manifests and all entries.
+Actual two-control quartic, one outer norm of degree 678; residual x fields degrees 6 and 221.
+Degree-221 irreducibility and a full F leading coefficient at a tame coprime place checked.
+Degree-six exact original omega root violates v=x; no finite common bracket zero remains.

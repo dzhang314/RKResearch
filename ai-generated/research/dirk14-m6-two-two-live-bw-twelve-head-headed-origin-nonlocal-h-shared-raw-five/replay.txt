@@ -1,0 +1,7 @@
+dirk14-m6-two-two-live-bw-twelve-head-headed-origin-nonlocal-h-early-zero-rank 6
+dirk14-m6-two-two-live-bw-twelve-head-headed-origin-nonlocal-h-next-clock 6
+dirk14-m6-two-two-live-bw-escaping-twelve-head-headed-formal-leakage-anomaly 6
+dirk14-m6-two-two-live-bw-twelve-head-headed-origin-nonlocal-h-raw-four 6
+dirk14-m6-two-two-live-bw-gram-formal-clean-profile 6
+Verified 5 direct mathematical endpoint manifests and all entries.
+Three exact signed local shape controls; repeated affine classes preserve literal opposite weight cancellation.

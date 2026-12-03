@@ -1,0 +1,1 @@
+Seventy original polynomial degree/derivative checks; six exact leading-slack polynomial rows and first reverse proper reads.

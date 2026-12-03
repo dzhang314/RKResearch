@@ -1,0 +1,33 @@
+RKResearch.Certified.Graded.Reverse.Thin.paid_quadratic_seed_scalar_mass.{u_1} {K : Type u_1} [Field K] {s p : ℕ}
+  {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K} (ho : RKResearch.HasOrder p A b) (P : Polynomial K)
+  (pay : P.natDegree + 3 ≤ p) :
+  ∑ i,
+      (RKCert.Endpoint.weightedEval (RKResearch.Certified.Graded.reflectedClock A)
+          (RKResearch.Certified.Graded.Reverse.quadraticSeed A b))
+        P i =
+    0
+RKResearch.Certified.Graded.Reverse.Thin.paid_reverse_contrast_moment.{u_1} {K : Type u_1} [Field K] {s p : ℕ}
+  {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K} (ho : RKResearch.HasOrder p A b) (Q P R : Polynomial K)
+  (qpay : Q.natDegree + R.natDegree + 2 ≤ p) (ppay : P.natDegree + R.natDegree + 3 ≤ p) :
+  ∑ i, (RKCert.Endpoint.weightedEval (RKResearch.Certified.Graded.reflectedClock A) (paidReverseContrast A b Q P)) R i =
+    Polynomial.eval 1 (RKResearch.Certified.Graded.primitive (R * (Polynomial.X * Q)))
+RKResearch.Certified.Graded.Reverse.Thin.paid_reverse_contrast_escapes.{u_1} {K : Type u_1} [Field K] {s p : ℕ}
+  {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K} (ho : RKResearch.HasOrder p A b) (Q P : Polynomial K) (qn : Q ≠ 0)
+  (S : Finset K) (qpay : 2 * (Q.natDegree + S.card) + 2 ≤ p) (ppay : Q.natDegree + P.natDegree + 2 * S.card + 3 ≤ p) :
+  ∃ i, paidReverseContrast A b Q P i ≠ 0 ∧ RKResearch.Certified.Graded.reflectedClock A i ∉ S
+RKResearch.Certified.Graded.Reverse.Thin.paid_reverse_contrast_many.{u_1} {K : Type u_1} [Field K] {s p : ℕ}
+  {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K} (ho : RKResearch.HasOrder p A b) (Q P : Polynomial K) (qn : Q ≠ 0)
+  (qpay : 2 * Q.natDegree + 4 ≤ p) (ppay : Q.natDegree + P.natDegree + 5 ≤ p) (a : K) :
+  ∃ i, paidReverseContrast A b Q P i ≠ 0 ∧ RKResearch.Certified.Graded.reflectedClock A i ≠ a
+'RKResearch.Certified.Graded.Reverse.Thin.paid_quadratic_seed_scalar_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.Thin.paid_reverse_contrast_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.Thin.paid_reverse_contrast_escapes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.Thin.paid_reverse_contrast_many' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

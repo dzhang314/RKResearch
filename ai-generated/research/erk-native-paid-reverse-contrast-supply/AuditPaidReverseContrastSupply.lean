@@ -1,0 +1,14 @@
+module
+
+import RKPaidReverseContrastSupply
+
+open RKResearch.Certified.Graded.Reverse.Thin
+
+#check paid_quadratic_seed_scalar_mass
+#check paid_reverse_contrast_moment
+#check paid_reverse_contrast_escapes
+#check paid_reverse_contrast_many
+#print axioms paid_quadratic_seed_scalar_mass
+#print axioms paid_reverse_contrast_moment
+#print axioms paid_reverse_contrast_escapes
+#print axioms paid_reverse_contrast_many

@@ -1,0 +1,3 @@
+module	exit	elapsed-ms	check
+RKPaidPrimitiveMomentDetection	0	2146	warning-clean source
+AuditPaidPrimitiveMomentDetection	0	903	fresh import standard axioms

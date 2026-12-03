@@ -1,0 +1,25 @@
+RKResearch.Certified.Graded.LabelMismatch.first_unmatched_label_block.{u_1, u_2} {K : Type u_1} {α : Type u_2} [Field K]
+  {s : ℕ} (c : Fin s → α) (z : Fin s → K) (U : Submodule K (Fin s → K)) (hU : LabelMaskInvariant c U) (hout : z ∉ U) :
+  ∃ k, ∃ w ∈ U, (∀ i < k, w i = z i) ∧ ¬labelBlockMatch c z U (c k) (↑k + 1)
+RKResearch.Certified.Graded.LabelMismatch.joint_label_mask_eq.{u_1} {K : Type u_1} [Field K] {s : ℕ} (c v : Fin s → K)
+  (a b : K) (w : Fin s → K) :
+  labelMask (fun i => (c i, v i)) (a, b) w = RKCert.Endpoint.blockMask v b (RKCert.Endpoint.blockMask c a w)
+RKResearch.Certified.Graded.LabelMismatch.joint_label_mask_invariant.{u_1} {K : Type u_1} [Field K] {s : ℕ}
+  {c v : Fin s → K} {U : Submodule K (Fin s → K)} (hC : RKCert.Endpoint.MaskInvariant c U)
+  (hV : RKCert.Endpoint.MaskInvariant v U) : LabelMaskInvariant (fun i => (c i, v i)) U
+RKResearch.Certified.Graded.LabelMismatch.first_unmatched_joint_label.{u_1} {K : Type u_1} [Field K] {s : ℕ}
+  (c v z : Fin s → K) (U : Submodule K (Fin s → K)) (hC : RKCert.Endpoint.MaskInvariant c U)
+  (hV : RKCert.Endpoint.MaskInvariant v U) (hout : z ∉ U) :
+  ∃ k, ∃ w ∈ U, (∀ i < k, w i = z i) ∧ ¬labelBlockMatch (fun i => (c i, v i)) z U (c k, v k) (↑k + 1)
+'RKResearch.Certified.Graded.LabelMismatch.first_unmatched_label_block' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.LabelMismatch.joint_label_mask_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.LabelMismatch.joint_label_mask_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.LabelMismatch.first_unmatched_joint_label' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

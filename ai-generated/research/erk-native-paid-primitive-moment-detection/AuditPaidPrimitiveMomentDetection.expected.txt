@@ -1,0 +1,10 @@
+RKResearch.Certified.Graded.NativeMoments.x_moments_detect_paid.{u_1} {K : Type u_1} [Field K] {s p : ℕ}
+  {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K} (ho : RKResearch.HasOrder p A b) {P : Polynomial K} {n : ℕ}
+  (d : P.natDegree ≤ n) (pay : 2 * n + 2 ≤ p)
+  (test :
+    ∀ (i : Fin (n + 1)),
+      Polynomial.eval 1 (RKResearch.Certified.Graded.primitive (Polynomial.X ^ ↑i * (Polynomial.X * P))) = 0) :
+  P = 0
+'RKResearch.Certified.Graded.NativeMoments.x_moments_detect_paid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

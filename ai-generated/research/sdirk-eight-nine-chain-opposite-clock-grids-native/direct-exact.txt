@@ -1,0 +1,3 @@
+64 literal ten-row triangular configurations, both delay orientations, three individual clock insertions and reflected complements; unrelated zeros and collisions allowed.
+90 literal Volterra polynomial identities, including full head normalization, uncentred anchor and zero-shift controls.
+Physical noncancellation comes from the true ordered taps, not from these test configurations.

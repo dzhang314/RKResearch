@@ -1,0 +1,4 @@
+Seed 1: all seven real row-11 clocks isolated; unrestricted row-12 sextic-resultant signs --++---, each absolute value > 1e-65.
+Seed 2: all seven real row-11 clocks isolated; unrestricted row-12 sextic-resultant signs --++---, each absolute value > 1e-65.
+The seven intervals of width .001 for physical c11 have lower numerators -163, 65, 128, 277, 502, 782, 952 over 1000.
+Both actual size-nine rooted trees (factorials 216 and 72) were replayed; no old continuation in the stated chart, no unrestricted DIRK bound.

@@ -1,0 +1,4 @@
+four original real equations, exact rational preconditioner, radius 1e-55
+outward displacement < 1e-99, contraction < 1e-28, explicit guarded denominators > 1e-7
+x y and first two raw clocks [0.62853360977598060906009 +/- 3.35e-24] [0.63663075878864305141272 +/- 5.23e-25] [0.18933070914201700909003 +/- 1.35e-24] [0.064228773739744418117477 +/- 1.46e-25]
+fifth offsite clock, actual source and two late pivots [0.9122367609663433290 +/- 1.57e-20] [6.3024972157e-6 +/- 1.96e-17] [0.73296262046 +/- 5.60e-14] [-0.88508116099 +/- 4.93e-12]

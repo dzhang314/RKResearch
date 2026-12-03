@@ -1,0 +1,2 @@
+42 distinct fixed-grid ratios: both zero- and one-provider gates nonzero
+294 two-provider geometric triples: unit Gram and nonzero tap consistency determinant

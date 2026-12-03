@@ -1,0 +1,6 @@
+nine uneliminated original equations; radius 1e-155 inverse displacement [4.1518266e-211 +/- 7.40e-220] derivative bound [2.0602112e-140 +/- 1.19e-148]
+true moved old sites [0.12335711463749226 +/- 2.42e-19] [0.64812115406911910 +/- 2.56e-18] [0.32866674774677053 +/- 8.74e-20] [0.52225966692353686 +/- 6.28e-19] [0.42197296303347017 +/- 2.70e-18] theta [0.2208364696847394192 +/- 4.56e-20]
+true source-to-x/y-response pivot [-0.22296927033338127848 +/- 2.76e-21]
+actual uneliminated slope -1 reverse relation and both old physical late contact roots
+literal clock and full primitive row checks, y and h actual taps [-0.0822772928137841324 +/- 1.42e-21] [-0.332601584938804239 +/- 4.70e-19] [-0.00530355498861167326 +/- 4.03e-21]
+original F9 contact pivots [47.411794320763761 +/- 1.38e-16] [-2653.0736619811590 +/- 3.24e-14] actual Q4 roots [0.0514358618794691 +/- 4.72e-17] [0.592666555028672 +/- 2.27e-16] [0.878092758732678 +/- 2.17e-16] [0.953174266606349 +/- 2.70e-16]

@@ -1,0 +1,10 @@
+dirk14-m6-two-two-live-bw-twelve-head-headed-formal-early-headed-carrier 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-raw13-pure-curve 8
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-raw13-pure-fifth-fibre 9
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-unit-fourth-finite 6
+Verified 4 direct mathematical endpoint manifests and all entries.
+Prime 101: exact full degree 25 and 6 input polynomials; inverse-clock places of degrees 8 and 17.
+All four distinct nonzero labels and their actual/effective amplitudes are units in both places.
+No earlier formal mark: the degree-five padded line resultant is a unit at every formal-root place.
+Each of the three earlier formal-mark placements has nonzero actual fixed-scale line comparison.
+All 150 geometric pairs of inverse-clock and formal-root reductions are covered; the delayed pure chart is excluded.

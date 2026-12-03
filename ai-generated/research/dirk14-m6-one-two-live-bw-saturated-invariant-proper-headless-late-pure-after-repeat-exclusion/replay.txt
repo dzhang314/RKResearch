@@ -1,0 +1,10 @@
+dirk14-m6-one-two-live-bw-saturated-invariant-no-headed-pole-exclusion 6
+dirk14-m6-one-two-live-bw-saturated-invariant-proper-headless-ordinary-live-pole-exclusion 6
+dirk14-m6-one-two-live-bw-local-saturated-nonzero-square-first-repeat-through-sixth-exclusion 6
+dirk14-m6-one-two-live-bw-local-saturated-nonzero-square-first-repeat-seventh-exclusion 6
+Verified 4 direct mathematical endpoint manifests and all entries.
+Repeat 6, earlier unit 0: 5 original weighted cardinals and nonzero separate pure tap.
+Repeat 6, earlier unit 1: 4 original weighted cardinals and nonzero separate pure tap.
+Repeat 7, earlier unit 0: 6 original weighted cardinals and nonzero separate pure tap.
+Repeat 7, earlier unit 1: 5 original weighted cardinals and nonzero separate pure tap.
+Padded degree-four shift, quotient by X, and both actual pure-diagonal regimes verified.

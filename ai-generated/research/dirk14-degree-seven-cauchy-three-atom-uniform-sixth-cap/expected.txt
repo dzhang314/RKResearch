@@ -1,0 +1,2 @@
+Exact quartic remainders for M(XG) and D5 share the stated obstruction.
+All 20 real missing Jacobi triples have a strict nonzero common numerator.

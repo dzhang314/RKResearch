@@ -1,0 +1,9 @@
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-fifth-zero-y-sixth-zero-carrier-exclusion 10
+dirk14-exterior-polynomial-continuation-rank 3
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-fifth-zero-y-sixth-primitive-differences 6
+Verified 3 direct mathematical endpoint manifests and all entries.
+Quartic continuation: single primitive discriminant, exact outer x-degree 459.
+Both remaining primitive rational x fields are irreducible by finite degree intersections.
+Degree-six field: unique exact root forces forbidden v=x.
+Degree-102 field: full fifth equation, unique integral w, and three true quadratics have no common sixth.
+The original sixth exterior ratio differs from the earlier anchored quartic.

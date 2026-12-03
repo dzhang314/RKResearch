@@ -1,0 +1,21 @@
+q 6 diag factors {283: 2} diagonal/off common 1 source and target concentration candidates [1, 1]
+  283 bad-diagonal degree 2 reduced fixed minor -54*y - 21
+q 7 diag factors {17: 2, 308491: 2} diagonal/off common 1 source and target concentration candidates [1, 1]
+  17 bad-diagonal degree 2 reduced fixed minor 7*y + 3
+  308491 bad-diagonal degree 2 reduced fixed minor -22721*y - 98681
+q 8 diag factors {17: 2, 31: 1, 163: 1, 953: 2, 1327: 2} diagonal/off common 1 source and target concentration candidates [67, 1]
+  17 bad-diagonal degree 2 reduced fixed minor 4 - 6*y
+  31 bad-diagonal degree 1 reduced fixed minor 13
+  163 bad-diagonal degree 1 reduced fixed minor -3
+  953 bad-diagonal degree 2 reduced fixed minor -451*y - 308
+  1327 bad-diagonal degree 2 reduced fixed minor 531*y - 172
+q 9 diag factors {1471: 2, 10781: 2, 23789: 2} diagonal/off common 1 source and target concentration candidates [1, 1]
+  1471 bad-diagonal degree 2 reduced fixed minor 486*y + 257
+  10781 bad-diagonal degree 2 reduced fixed minor -2993*y - 4414
+  23789 bad-diagonal degree 2 reduced fixed minor 4060 - 9623*y
+q 10 diag factors {29: 1, 139: 2, 193: 1, 3767: 2, 1181444617: 2} diagonal/off common 1 source and target concentration candidates [1, 1]
+  29 bad-diagonal degree 1 reduced fixed minor 13
+  139 bad-diagonal degree 2 reduced fixed minor 36*y + 41
+  193 bad-diagonal degree 1 reduced fixed minor -40
+  3767 bad-diagonal degree 2 reduced fixed minor 1084 - 9*y
+  1181444617 bad-diagonal degree 2 reduced fixed minor -147251004*y - 158636965

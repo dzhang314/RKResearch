@@ -1,0 +1,3 @@
+vertical phase 1 : original affine gates, primitive common-point sextics [(16, 6), (17, 6), (16, 6)] ; minor degrees [123, 123] orders [17, 16] ; primitive gcd g^16
+vertical phase 2 : original affine gates, primitive common-point sextics [(14, 6), (15, 6), (14, 6)] ; minor degrees [106, 106] orders [13, 12] ; primitive gcd g^12
+original sextics and four division-checked minor coefficient lists 34224 bytes SHA256 338f4802109382a26fba7493131be6edabbea21311dd87d96c43a56e018143cc

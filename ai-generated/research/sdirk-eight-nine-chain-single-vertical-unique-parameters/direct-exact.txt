@@ -1,0 +1,8 @@
+phase 1 : all three common-point polynomials agree coefficientwise with full actual signed/ordinary words
+phase 1 9x9 minor degree 123 checked at 147 integer arguments (full degree bound) g-order 17
+phase 1 9x9 minor degree 123 checked at 149 integer arguments (full degree bound) g-order 16
+phase 1 : full-degree reductions mod 101 and 1009 are coprime after separate diagonal powers; shared power 16
+phase 2 : all three common-point polynomials agree coefficientwise with full actual signed/ordinary words
+phase 2 9x9 minor degree 106 checked at 131 integer arguments (full degree bound) g-order 13
+phase 2 9x9 minor degree 106 checked at 129 integer arguments (full degree bound) g-order 12
+phase 2 : full-degree reductions mod 101 and 1009 are coprime after separate diagonal powers; shared power 12

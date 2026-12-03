@@ -1,0 +1,2 @@
+The actual rank-exception first clocks are exactly 2/5 and 6/7.
+Both genuine original matching equations at those repeats are coprime to the shifted Jacobi polynomial.

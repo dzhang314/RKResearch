@@ -1,0 +1,3 @@
+Eight pooled sites are required by the scalar square and endpoint-modified square budgets.
+The six true padded moments resolve the six proper pooled values, without a weight sign assumption.
+Localized three axes and a full-support rank-three flag have the asserted distinct next ranks.

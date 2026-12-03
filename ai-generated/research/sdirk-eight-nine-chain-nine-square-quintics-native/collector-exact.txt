@@ -1,0 +1,4 @@
+phase 1 degree 3 both unselected physical square polynomials and normalized original cofactor identity specialize unconditionally on the full carrier.
+phase 1 degree 12 both unselected physical square polynomials and normalized original cofactor identity specialize unconditionally on the full carrier.
+phase 2 degree 3 both unselected physical square polynomials and normalized original cofactor identity specialize unconditionally on the full carrier.
+phase 2 degree 12 both unselected physical square polynomials and normalized original cofactor identity specialize unconditionally on the full carrier.

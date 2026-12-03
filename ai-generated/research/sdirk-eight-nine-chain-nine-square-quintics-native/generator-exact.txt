@@ -1,0 +1,4 @@
+phase 1 degree 3 : 18 literal multipliers, 14 complete six-factor sum samples and 10 uncompressed Bezout samples; normalized 10-term convolution = 1; native source bytes 77732 max packed bits, quotient slots 2794 24
+phase 1 degree 12 : 18 literal multipliers, 14 complete six-factor sum samples and 10 uncompressed Bezout samples; normalized 10-term convolution = 1; native source bytes 209497 max packed bits, quotient slots 4823 66
+phase 2 degree 3 : 18 literal multipliers, 14 complete six-factor sum samples and 10 uncompressed Bezout samples; normalized 10-term convolution = 1; native source bytes 68986 max packed bits, quotient slots 2416 24
+phase 2 degree 12 : 18 literal multipliers, 14 complete six-factor sum samples and 10 uncompressed Bezout samples; normalized 10-term convolution = 1; native source bytes 164982 max packed bits, quotient slots 3747 66

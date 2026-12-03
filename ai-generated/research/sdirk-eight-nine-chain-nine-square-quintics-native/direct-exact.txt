@@ -1,0 +1,5 @@
+phase 1 degree 3 : all 7 uncompressed coefficients of each six-factor physical square; sixth coefficient zero, both literal quintics; 10 Bezout coefficients sum to 1; native normalization checked against all 22 archived original constants.
+phase 1 degree 12 : all 7 uncompressed coefficients of each six-factor physical square; sixth coefficient zero, both literal quintics; 10 Bezout coefficients sum to 1; native normalization checked against all 22 archived original constants.
+phase 2 degree 3 : all 7 uncompressed coefficients of each six-factor physical square; sixth coefficient zero, both literal quintics; 10 Bezout coefficients sum to 1; native normalization checked against all 22 archived original constants.
+phase 2 degree 12 : all 7 uncompressed coefficients of each six-factor physical square; sixth coefficient zero, both literal quintics; 10 Bezout coefficients sum to 1; native normalization checked against all 22 archived original constants.
+The only rescaling is the product of the five late clock denominators; there is no mass denominator or chosen real root.

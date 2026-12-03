@@ -1,0 +1,6 @@
+literal integral commutator: reflected degrees 0,1 and three exact Fubini polynomials
+regular Hankel determinant: 2*r0^2*l^2*(e-1)^4*(l+1)/((2*l+1)^2*(3*l+1)^2*(4*l+1))
+three recurrence-pole fibres checked before division; Hankel minors -r1^2*(e-1)^2, -r2^2, 0
+l=-1 original first two common-z rows; l=0 paired first reflected moment
+l=-1/4: true common-z third row and both reflected moments force a=z
+signed physical Vandermonde and adjusted old e,z cardinals

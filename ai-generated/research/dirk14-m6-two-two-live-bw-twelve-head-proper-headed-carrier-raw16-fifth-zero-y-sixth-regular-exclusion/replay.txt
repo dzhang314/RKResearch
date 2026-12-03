@@ -1,0 +1,14 @@
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-fifth-zero-y-consecutive-sixth-ingress 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-fifth-zero-y-sixth-zero-carrier-exclusion 10
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-fifth-zero-y-sixth-quartic-deviation 9
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-fifth-zero-y-sixth-primitive-differences 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-fifth-zero-y-sixth-leading-x-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-fifth-zero-y-sixth-linear-factor-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-fifth-zero-y-sixth-early-carrier-coprimality 7
+Verified 7 direct mathematical endpoint manifests and all entries.
+Both original quartics have the exact guarded projection of bidegree (131,73).
+Exact whole outer resultant: x-degree 2022, explicit complete primitive factor coverage.
+All seven retained x fields are irreducible by exact finite degree intersections.
+Four exact earlier common roots: forbidden u=y, N=0, v=x; or a nonzero quartic specialization proportional to (Z-v)^2.
+Degrees 39 and 40: original three crosses plus the true Q=1 equation exclude the common sixth; degree 156: third cross suffices.
+No genuine sixth can occur in the stated real width-19 proper-headed raw16 chart with both original fifth zeros.

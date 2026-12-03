@@ -1,0 +1,4 @@
+Orientation 1: both original self coefficients live; exact cross residual in (-2.289e-13,-2.287e-13).
+Orientation 2: both original self coefficients live; exact cross residual in (-6.645e-12,-6.643e-12).
+Orientation 3: both original self coefficients live; exact cross residual in (-3.919e-11,-3.916e-11).
+Orientation 4: both original self coefficients live; exact cross residual in (-7.369e-11,-7.366e-11).

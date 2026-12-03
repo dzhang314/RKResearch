@@ -1,0 +1,1 @@
+prime 103 split degree 4; explicitly nonzero endpoint-1 stops: 21

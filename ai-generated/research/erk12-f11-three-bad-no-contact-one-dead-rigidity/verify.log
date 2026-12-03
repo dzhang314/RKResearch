@@ -1,0 +1,3 @@
+Weighted third-slot determinant uses the finite ratio lambda_w*w^2/eta_w = ell(w)/P(w); no dead weight division
+Dead second-slot determinant and nonzero third response checked exactly
+Generic cardinal rank, live six/seven-node top-degree exclusions and positive quartic-square Gram checked

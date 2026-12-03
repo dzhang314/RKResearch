@@ -1,0 +1,9 @@
+dirk14-m6-one-two-live-bw-local-saturated-affine-interposed-unit-fifth-clean-exclusion 6
+dirk14-m6-one-two-live-bw-local-saturated-h2-affine-charged-third 6
+dirk14-m6-one-two-live-bw-local-saturated-constant-fifth-cardinal-exclusion 6
+dirk-compensated-reverse-weighted-fourth-cardinal-exclusion 6
+dirk14-m6-one-two-live-bw-nonlocal-unsaturated-escaping-four-earlier-exclusion 7
+Verified 5 direct mathematical endpoint manifests and all entries.
+Exact Z[r] contents and degree bound: 16 6 70
+2591: 6 fixed fibres, all 288 residue degrees pass linear scale and genuine fourth; lead 2136; coefficients 765f9ad714651a0683cd72d8481381978e6847d2260c26ffdecaebb97088232b.
+202751: 6 fixed fibres, all 288 residue degrees pass linear scale and genuine fourth; lead 27378; coefficients e0882e75c74526e8d9cb86f460c2325f19158784ca74bd79340b894781afb79d.

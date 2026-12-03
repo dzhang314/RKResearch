@@ -1,0 +1,5 @@
+Exact divided moments force the linear Cauchy pole from the actual whole new hull.
+3 numerical new labels: 60+80 configurations, all original pole/pilot guards live.
+4 numerical new labels: 300+400 configurations, all original pole/pilot guards live.
+5 numerical new labels: 600+800 configurations, all original pole/pilot guards live.
+All 2240 exact split factors have an invertible forced pole and a nonzero homogenized pilot combination.

@@ -1,0 +1,3 @@
+2 phases; 2 original orientations; 3 matrices with 4 entries; affine fourth mark retained.
+All 48 signed/ordinary native reads and all 6 projection identities regenerated.
+Generated module count: 36 ; source set SHA256: 9ca81d2aae10a3ceba5cb891477a86f5dfec8dd65d919ff3c8fafa627b6a01f9

@@ -1,0 +1,27 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'RKResearch.Certified.IntegerPolyRootReplay.Packing.GridCircuit.vanishes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.twoPoint_original_zero' depends on axioms: [propext,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.onePair0' depends on axioms: [propext]
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.onePair1' depends on axioms: [propext]
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.onePair2' depends on axioms: [propext]
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.twoPair0' depends on axioms: [propext]
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.twoPair1' depends on axioms: [propext]
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.twoPair2' depends on axioms: [propext]
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.tableOneFront' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.tableOneRear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.tableTwoFront' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.tableTwoRear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.actual_single_vertical_spectrum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

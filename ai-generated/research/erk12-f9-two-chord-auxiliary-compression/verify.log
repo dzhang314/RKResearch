@@ -1,0 +1,14 @@
+leaf graft / original, pair 4/5, size 7: 28 true eligible; ranks (7, 7, 7)
+leaf graft / original, pair 4/5, size 8: 47 true eligible; ranks (7, 8, 8); pure quadratic isolator on 7 trees
+leaf graft / original, pair 4/5, size 10: 142 true eligible; ranks (7, 8, 9); pure cubic isolator on 8 trees
+leaf graft / original, pair 6/7, size 7: 28 true eligible; ranks (7, 7, 7)
+leaf graft / original, pair 6/7, size 8: 47 true eligible; ranks (7, 8, 8); pure quadratic isolator on 7 trees
+leaf graft / original, pair 6/7, size 10: 142 true eligible; ranks (7, 8, 9); pure cubic isolator on 8 trees
+leaf graft / original: strict old origins, original dense-five and horizon primitive checked
+root multiset / independently normalized, pair 4/5, size 7: 28 true eligible; ranks (7, 7, 7)
+root multiset / independently normalized, pair 4/5, size 8: 47 true eligible; ranks (7, 8, 8); pure quadratic isolator on 7 trees
+root multiset / independently normalized, pair 4/5, size 10: 142 true eligible; ranks (7, 8, 9); pure cubic isolator on 8 trees
+root multiset / independently normalized, pair 6/7, size 7: 28 true eligible; ranks (7, 7, 7)
+root multiset / independently normalized, pair 6/7, size 8: 47 true eligible; ranks (7, 8, 8); pure quadratic isolator on 7 trees
+root multiset / independently normalized, pair 6/7, size 10: 142 true eligible; ranks (7, 8, 9); pure cubic isolator on 8 trees
+root multiset / independently normalized: strict old origins, original dense-five and horizon primitive checked

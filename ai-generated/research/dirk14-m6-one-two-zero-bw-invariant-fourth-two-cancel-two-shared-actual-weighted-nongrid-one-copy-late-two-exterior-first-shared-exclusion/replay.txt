@@ -1,0 +1,9 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-one-copy-late-no-exterior-through-sixth 5
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-one-copy-late-shared-first-while-single-exclusion 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-one-copy-late-ingress 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-proper-both-mismatch-class-reverse-tail 6
+Verified 4 direct mathematical endpoint manifests and all entries.
+202751 six fixed first shared clocks; primitive-row/column guard product 95298
+202751 complete bidegree ranks [702, 702, 702, 702, 702, 702] of 735; exact boundary dimension 33
+202987 six fixed first shared clocks; primitive-row/column guard product 194928
+202987 complete bidegree ranks [702, 702, 702, 702, 702, 702] of 735; exact boundary dimension 33

@@ -1,0 +1,8 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-one-copy-late-no-exterior-through-sixth 5
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-one-copy-late-two-exterior-first-shared-exclusion 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-short 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-proper-both-mismatch-class-reverse-tail 6
+dirk14-m6-one-two-live-q-gram-single-exception 6
+dirk14-m6-invariant-fourth-two-nonzero-core-clocks 6
+Verified 6 direct mathematical endpoint manifests and all entries.
+Literal mask-and-head ledger: i1=12, i2=13, i3=14, 6<=p<=11, at most five signed-only predecessors of p in reverse.

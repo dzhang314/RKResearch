@@ -1,0 +1,14 @@
+dirk14-m6-one-two-live-bw-local-cubic-last-support 8
+dirk14-m6-one-two-live-bw-local-cubic-support-fibres 6
+dirk14-m6-one-two-live-bw-all-head-count-profiles 6
+dirk14-m6-one-two-live-q-gram-single-exception 6
+dirk14-m6-two-two-live-bw-gram-formal-clean-profile 6
+Fixed Gram and genuine terminal 49 1/56 1/56 1/448
+Formal proper clocks, head count, sharp one-pole-less span 0 13 12
+Formal proper clocks, head count, sharp one-pole-less span 1 12 11
+Formal proper clocks, head count, sharp one-pole-less span 2 11 10
+1237 proper fixed cross-cardinal guards 30 1036
+1361 proper fixed cross-cardinal guards 30 1195
+202751 proper fixed cross-cardinal guards 30 106886
+202987 proper fixed cross-cardinal guards 30 19420
+Actual local signed square: paid two-slot clean obstruction, conditional on zero second terminal quotient.

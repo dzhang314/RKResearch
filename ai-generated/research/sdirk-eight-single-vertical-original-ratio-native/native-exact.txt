@@ -1,0 +1,18 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'RKResearch.Certified.IntegerPolyRootReplay.Packing.Bivariate.linear_zero' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.IntegerPolyRootReplay.Packing.DenseUnit.nonzero_at_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.VerticalSexticProjection.One.ratioCertificate' depends on axioms: [propext]
+'RKResearch.Certified.Graded.VerticalSexticProjection.One.inverseCertificate' depends on axioms: [propext]
+'RKResearch.Certified.Graded.VerticalSexticProjection.One.ratio_at_common_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.VerticalSexticProjection.Two.ratioCertificate' depends on axioms: [propext]
+'RKResearch.Certified.Graded.VerticalSexticProjection.Two.inverseCertificate' depends on axioms: [propext]
+'RKResearch.Certified.Graded.VerticalSexticProjection.Two.ratio_at_common_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.actual_single_vertical_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,13 @@
+module
+import RKCert.ReviewedNative.SDIRK8SingleVerticalOriginalRatio
+namespace RKResearch.Certified
+#print axioms IntegerPolyRootReplay.Packing.Bivariate.linear_zero
+#print axioms IntegerPolyRootReplay.Packing.DenseUnit.nonzero_at_root
+#print axioms Graded.VerticalSexticProjection.One.ratioCertificate
+#print axioms Graded.VerticalSexticProjection.One.inverseCertificate
+#print axioms Graded.VerticalSexticProjection.One.ratio_at_common_root
+#print axioms Graded.VerticalSexticProjection.Two.ratioCertificate
+#print axioms Graded.VerticalSexticProjection.Two.inverseCertificate
+#print axioms Graded.VerticalSexticProjection.Two.ratio_at_common_root
+#print axioms Graded.DepthNine.Hybrid.PaidSextic.actual_single_vertical_ratio
+end RKResearch.Certified

@@ -1,0 +1,6 @@
+1009 1 96 coefficients of the original opposite ratio agree
+1009 2 84 coefficients of the original opposite ratio agree
+1013 1 96 coefficients of the original opposite ratio agree
+1013 2 84 coefficients of the original opposite ratio agree
+1033 1 96 coefficients of the original opposite ratio agree
+1033 2 84 coefficients of the original opposite ratio agree

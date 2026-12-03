@@ -1,0 +1,3 @@
+phase 1; strict row IDs [0, 1, 3, 5, 7, 8, 9, 10, 11]; degrees (intercept,slope)=(114,114); prime 11, leading mod p 4; exact slope hash 77f54f04f45a66, residue correction hash 5bfff12137c84d
+phase 2; strict row IDs [1, 3, 4, 5, 6, 7, 8, 9, 11]; degrees (intercept,slope)=(100,100); prime 17, leading mod p 6; exact slope hash cff848c1cf9da8, residue correction hash b1872f94bd0099
+All four generated Lean sources reproduce byte for byte.

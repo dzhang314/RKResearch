@@ -1,0 +1,4 @@
+Split prime: 1033 proper reflected roots: [207, 235, 353, 517, 681, 799, 827]
+two missing: 840 nonsingular matrices; product 117
+one missing: 210 nonsingular matrices; product 726
+early unit: 7 nonsingular matrices; product 921

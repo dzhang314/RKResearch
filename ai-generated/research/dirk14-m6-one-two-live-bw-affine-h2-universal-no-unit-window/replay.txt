@@ -1,0 +1,8 @@
+dirk14-m6-one-two-live-bw-local-saturated-h2-affine-charged-third 6
+dirk14-m6-one-two-live-bw-local-h2-affine-no-early-unit-through-fourth 6
+dirk14-m6-one-two-live-bw-affine-h2-no-headed-pole 6
+dirk14-m6-one-two-live-bw-local-saturated-affine-noninterposed-fifth-clean-exclusion 6
+dirk14-m6-one-two-live-bw-local-cubic-ordinary-supported-reverse-charge 6
+Verified 5 direct mathematical endpoint manifests and all entries.
+Exact universal 2-by-2 charged-zero fit factors as fourth charge times a guarded quadratic.
+Padded quadratic resultant is 36 r^2 (r+1)^2 H^4 (r^2-r+1)^2 (H w-v)^2.

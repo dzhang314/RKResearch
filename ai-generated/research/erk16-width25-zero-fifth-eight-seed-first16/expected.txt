@@ -1,0 +1,2 @@
+17640 exact five-provider grids: every nine-coordinate comparison matrix has rank five
+75600 nonzero actual B vectors; the 12600 zero B vectors are exactly shared output clocks

@@ -1,0 +1,10 @@
+const fs = require("node:fs");
+const vm = require("node:vm");
+const base = fs.readFileSync(process.argv[2], "utf8");
+function between(start, end) {
+  const i = base.indexOf(start), j = base.indexOf(end, i);
+  if (i < 0 || j < 0) throw Error("missing source marker " + start);
+  return base.slice(i,j);
+}
+const code=base.slice(0,base.indexOf("const results=[];"))+"\nfunction lift(rk,delta,q){\n const {A,b,g}=rk;\n const v=[];\n A.forEach((row,i)=>{v.push(div(sub(ONE,dot(row.slice(0,i),v)),row[i]));});\n const Rinf=sub(ONE,dot(b,v)),w=div(mul(Rinf,pow(g,2)),dot(delta,v));\n const base=[...A[10].slice(0,10),ZERO];\n const Anew=[...A.map(row=>[...row,ZERO,ZERO,ZERO]),[...plus(base,delta),g,ZERO,ZERO],\n   [...base.slice(0,10),I(-1),ONE,g,ZERO],\n   [...base.slice(0,10),I(-1),ZERO,ONE,g]];\n const u=mul(sub(ONE,q),w),v3=neg(mul(g,q,w));\n const bnew=[...b.slice(0,10),sub(sub(b[10],u),v3),ZERO,u,v3];\n return {A:Anew,b:bnew,g,w,u,v3};\n}\nfunction signedJoin(rk) {\n  const {A,b}=rk;\n  const v=apply(A,apply(A,b.map(()=>ONE)).map(u=>pow(u,4)));\n  const lambda=div(sub(v[10],v[6]),sub(v[2],v[9]));\n  const delta=[ZERO,ZERO,neg(lambda),ZERO,ZERO,ZERO,I(-1),ZERO,ZERO,lambda,ONE];\n  return {lambda,delta};\n}\nfunction tested(rk,c) {\n  const {lambda,delta}=signedJoin(rk),candidate=lift(rk,delta,frac(3,5)), exam=stability(candidate);\n  if(!exam.coefficients.every(positive))throw Error(\"imaginary-axis certificate failed\");\n  if(exam.atInfinity[0]>0n||exam.atInfinity[1]<0n)throw Error(\"L limit mismatch\");\n  const clocks=apply(candidate.A,candidate.b.map(()=>ONE));\n  const defect=sub(mul(I(9),dot(candidate.b,clocks.map(v=>pow(v,8)))),ONE);\n  if(!negative(defect))throw Error(\"next-order bush did not fail\");\n  return {c:bounds(c),lambda:bounds(lambda),weight12:bounds(candidate.u),weight13:bounds(candidate.v3),\n    defect:bounds(defect,1000000000n),stabilityPolynomial:exam.coefficients.map(x=>bounds(x))};\n}\nconst s=cubicRoot(I(2),I(3)),[t]=quadratic(neg(add(s,I(3))),s),info=setup(s,t);\nfor(const c of quadratic(info.b1,info.b0))console.log(JSON.stringify(tested(tableau(s,t,c,info),c)));\n";
+vm.runInNewContext(code,{console});

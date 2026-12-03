@@ -1,0 +1,1 @@
+Actual two-repeat pooled return primitives and the literal two-singleton determinant verified.

@@ -1,0 +1,9 @@
+dirk14-m6-one-two-live-bw-local-saturated-escaping-signed-square 5
+dirk14-m6-one-two-live-bw-local-saturated-escaping-origin-square 5
+dirk14-m6-one-two-live-bw-local-cubic-support-fibres 6
+dirk14-m6-one-two-live-bw-all-head-count-profiles 6
+dirk14-m6-one-two-live-q-gram-single-exception 6
+dirk14-proper-clean-cardinal-positive-diagonal 6
+Verified 6 direct mathematical endpoint manifests and all entries.
+Shifted Legendre derivative/ODE and actual two-dimensional scalar moment normalization.
+Exact simple-hull origin residue and signed two-amplitude Gram cancellation: 42 routes.

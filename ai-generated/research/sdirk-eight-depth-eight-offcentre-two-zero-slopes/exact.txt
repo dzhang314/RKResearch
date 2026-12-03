@@ -1,0 +1,5 @@
+degree 54 complete monic short divisor degree 2 ; independent full-degree residue gcds [(37, 20, [33, 18, 1]), (71, 64, [56, 37, 1])]
+degree 54 the M,J common-root linear coefficient is a unit; M,J,L and original two-hop D have exact zero remainder on the whole short algebra.
+degree 72 complete monic short divisor degree 1 ; independent full-degree residue gcds [(41, 2, [35, 1]), (43, 40, [31, 1])]
+degree 72 the M,J common-root linear coefficient is a unit; M,J,L and original two-hop D have exact zero remainder on the whole short algebra.
+No originally nonzero D on either complete number field. No integrality or modular nonvanishing of the physical D was assumed.

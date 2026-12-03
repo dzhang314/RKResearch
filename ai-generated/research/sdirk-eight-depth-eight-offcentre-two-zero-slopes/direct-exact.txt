@@ -1,0 +1,3 @@
+degree 54 two independent complete places and all short-root residue embeddings: no second common M,J root; checked original P,S,M,J,L and two-hop beta integral in the complete quotient.
+degree 72 two independent complete places and all short-root residue embeddings: no second common M,J root; checked original P,S,M,J,L and two-hop beta integral in the complete quotient.
+The degree-54 and degree-72 diagonal phases are impossible for nonzero physical D; no numerical embedding or selected quadratic short root.

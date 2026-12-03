@@ -1,0 +1,2 @@
+degree 54 recovered full archived short coordinates after 64 CRT primes and a new checking prime; original divisions are checked by certify.py.
+degree 72 recovered full archived short coordinates after 96 CRT primes and a new checking prime; original divisions are checked by certify.py.

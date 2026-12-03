@@ -1,0 +1,3 @@
+No erased third proper repeat, nor an immediate return at row five: the original Gaussian self read is nonzero.
+The only sixth-row repeated-label survivor is the literal polar return at v, r^2-3r+1=0.
+Seventh row: every live regular, live polar, or erased new receiver is excluded by its original reads.

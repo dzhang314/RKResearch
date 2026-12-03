@@ -1,0 +1,2 @@
+Original cleared pilot has exactly the generic cubic quotient after the two guarded endpoint factors.
+All 120 split ordered triples: live leading L,A0 and gcd=1 for C modulo L and both rank numerators modulo A0.

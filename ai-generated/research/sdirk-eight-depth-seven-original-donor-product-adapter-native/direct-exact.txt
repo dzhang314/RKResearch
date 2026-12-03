@@ -1,0 +1,2 @@
+exact donor evaluations / fixed collisions / silent evaluated donor / coincident donors: 792 288 132 144
+all three unsaturated actual cardinal quantities and both donor products matched

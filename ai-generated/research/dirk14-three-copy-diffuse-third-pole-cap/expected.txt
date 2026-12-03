@@ -1,0 +1,4 @@
+Original third pole: unique live height from its linear mark; all coefficient zeros excluded.
+Divided fourth eliminant: live leading coefficient once the three earlier monomial matches are excluded.
+All actual fourth polar intersections: collisions or the same decic with nonzero original constant and zero linear/quadratic terms.
+At a live or erased fourth contact the exact raw sixth determinant excludes every separated next row.

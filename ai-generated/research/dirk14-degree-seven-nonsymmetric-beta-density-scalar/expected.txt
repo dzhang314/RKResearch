@@ -1,0 +1,4 @@
+Exact rational two-moment contraction gives the real Beta-shape parameters, with positive t,n and strict derivative/offset bounds.
+Four simple separated real interior density clocks, all strictly above the penultimate clock.
+Original moment pivot is live; both primitive bands and the penultimate double root follow from the exact finite Beta recurrence.
+All twelve distinct numerical weights are live; the exact two hull moments give the attached degree-13 scalar rule.

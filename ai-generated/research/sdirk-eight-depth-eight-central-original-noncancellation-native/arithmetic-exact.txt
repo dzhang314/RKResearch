@@ -1,0 +1,8 @@
+sec reduced degrees 23 22 positive integer scale bits 103
+diag reduced degrees 30 36 positive integer scale bits 197
+bLead reduced degrees 7 7 positive integer scale bits 2
+offLead reduced degrees 7 23 positive integer scale bits 20
+diagLead reduced degrees 7 81 positive integer scale bits 78
+regular secant and diagonal exact determinants have primitive gcd g^2*c^2 and g^2*c^7 respectively
+leading-zero cubic charts: exact coprimality for finite quadratic secant and finite quadratic repeated-root specialization
+complete original Z[g] row and Euclid archive: eca287c69955a97166d777f7f0f83d1d851f66074203ab0a327048287605f63c

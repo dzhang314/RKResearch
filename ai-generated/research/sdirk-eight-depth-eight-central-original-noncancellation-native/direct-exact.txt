@@ -1,0 +1,4 @@
+literal 3 nested full resultants: inner (g,x) (34, 6) outer degree 138 primitive SHA256 40bec6d425033bb79bdc4f9e5429dc3147c40dde97a15a2cb32cae41fb7efa16
+literal 2 nested full resultants: inner (g,x) (31, 9) outer degree 150 primitive SHA256 590674984250b6ef29eacbdf6235262f2ae85429f77c5c67f9740f0685447cde
+whole original primitive gcd of the two independently nested resultants is exactly g^24; no specialized physical value
+original normalized L and both literal symmetric native forms checked coefficientwise; distinct-third-root and diagonal quotient controls in all 28 signed rational charts

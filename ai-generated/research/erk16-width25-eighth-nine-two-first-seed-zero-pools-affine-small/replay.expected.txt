@@ -1,0 +1,4 @@
+Gaussian 103^6: 56 pair checks
+Gaussian 1033^4: 56 pair checks
+Lobatto 103^4: 210 triple checks
+Lobatto 1033^1: 210 triple checks

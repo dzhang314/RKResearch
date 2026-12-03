@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
 """Exact fixed-grid veto for three early internal silent providers."""
 
-from collections import Counter
 from itertools import permutations
 
 from flint import fmpq_poly, fq_default_ctx, fq_default_poly_ctx, nmod_poly
@@ -24,7 +23,7 @@ def main():
         int(a.numerator) * pow(int(a.denominator), -1, P) % P
         for a in jac
     ], P)
-    assert mod_jac(0) and mod_jac(1)
+    assert mod_jac(0) != 0 and mod_jac(1) != 0
     assert mod_jac.gcd(mod_jac.derivative()).is_one()
 
     F = fq_default_ctx(P, 4, "w")
@@ -42,19 +41,19 @@ def main():
             return matrix[0][0]
         return sum((
             (-1)**j * a * determinant([row[:j] + row[j + 1:] for row in matrix[1:]])
-            for j, a in enumerate(matrix[0]) if a
+            for j, a in enumerate(matrix[0]) if a != 0
         ), zero)
 
     def solve(matrix, rhs):
         d = determinant(matrix)
-        assert d
+        assert d != 0
         return [
             determinant([row[:j] + [b] + row[j + 1:] for row, b in zip(matrix, rhs)]) / d
             for j in range(len(matrix))
         ]
 
     cases = 0
-    tap_checks = Counter()
+    tap_checks = 0
     for u in roots:
         for clocks in permutations(roots, 3):
             r = [a / u for a in clocks]
@@ -86,7 +85,7 @@ def main():
                 matrix.append(row)
                 rhs.append(-(aR*b - bR*a))
             z = solve(matrix, rhs)
-            assert all(z)
+            assert all(c != 0 for c in z)
             polys = [p0 + coeff*V for p0, coeff in zip(P0, z)]
             assert all(f.degree() == 2 for f in polys)
             assert all(polys[i].gcd(polys[j]).is_one()
@@ -94,24 +93,22 @@ def main():
             # A(F6) is one seed line, whereas A(F7 intersection H) has at
             # most the two seed lines w and Cw. The linearly weighted
             # coefficient divided by the top coefficient must be affine.
-            assert determinant([[z[j], r[j]*z[j], polys[j][1]] for j in range(3)])
+            assert determinant([[z[j], r[j]*z[j], polys[j][1]] for j in range(3)]) != 0
             for i in range(3):
                 f = tests[i]
                 ports = [polys[j](r[i])*f(r[i]) for j in range(i + 1)]
                 residuals = [integral(polys[j] * f) - integral(f, r[j])
                              for j in range(i + 1)]
-                assert all(a*d == b*c for a, b in zip(ports, residuals)
-                           for c, d in zip(ports, residuals))
-                if not any(ports):
-                    tap_checks["unresolved"] += 1
-                elif not any(residuals):
-                    tap_checks["zero"] += 1
-                else:
-                    tap_checks["nonzero"] += 1
+                usable = next((j for j, a in enumerate(ports) if a != 0), None)
+                assert usable is not None
+                tap = residuals[usable] / ports[usable]
+                assert tap != 0
+                assert all(b == tap*a for a, b in zip(ports, residuals))
+                tap_checks += 1
             cases += 1
     assert cases == 1470
     print("1470 geometric quadruples: unit moment and consistency matrices, three genuine quadratics, pairwise coprime")
-    assert tap_checks == {"nonzero": 4410}
+    assert tap_checks == 4410
     print("4410 actual first-output internal provider taps recovered and nonzero")
     print("1470 actual first-advance affine-coefficient determinants nonzero")
 

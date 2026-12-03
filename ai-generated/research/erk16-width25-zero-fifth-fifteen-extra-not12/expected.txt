@@ -1,0 +1,2 @@
+fraction-free pair gates, exact resultant degrees 2+4+10 and paid specialization
+140 nonzero top-coefficient Jacobi gates: 98 unshared, 28 s=1, 14 r=1

@@ -1,0 +1,7 @@
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-fifth-zero-y-consecutive-sixth-ingress 6
+dirk14-m6-two-two-live-bw-twelve-head-headed-five-exterior-reads 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-repeat-formal-exclusion 6
+Verified 3 direct mathematical endpoint manifests and all entries.
+128 signed literal triangular control prefixes; true diagonal factor retained.
+384 exact divisions: two paid primitive differences give quartic/quintic/quartic, no bracket division.
+Original characteristic-zero coefficient argument permits a finite restriction only with the stated guards.

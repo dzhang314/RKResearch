@@ -1,0 +1,5 @@
+dirk14-m6-one-two-live-bw-affine-h2-actual-sixth-diagonal-and-moments 6
+dirk14-proper-clean-cardinal-positive-diagonal 6
+Verified 2 direct mathematical endpoint manifests and all entries.
+Two independent physical six-node P3 annihilator rows: three exact signed fixtures.
+Proper seventh: five exact padded cubic checks, collisions at lambda and at the sixth, and nonzero lambda-sigma coefficient.

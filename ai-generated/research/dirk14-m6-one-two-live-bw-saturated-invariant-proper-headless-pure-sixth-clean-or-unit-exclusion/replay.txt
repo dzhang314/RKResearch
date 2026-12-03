@@ -1,0 +1,9 @@
+dirk14-m6-one-two-live-bw-saturated-invariant-proper-headless-ordinary-live-pole-exclusion 6
+dirk14-m6-one-two-live-bw-saturated-invariant-no-headed-pole-exclusion 6
+dirk14-m6-one-two-live-bw-affine-h2-actual-sixth-diagonal-and-moments 6
+dirk14-m6-matching-affine-reciprocal-propagation 6
+dirk14-m6-one-two-live-bw-local-saturated-nonzero-square-h0-complete 6
+Verified 5 direct mathematical endpoint manifests and all entries.
+Actual proper sixth: exact evaluation at its pure clock and the old weighted Cauchy hull in both e cases.
+Surviving-looking quadratic seed: exact degree-three remainder coefficient 3 h2 / 28 in four rational controls.
+Charged inverse zero: exact monic quadratic moment bracket, including kappa zero.

@@ -1,0 +1,7 @@
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-fifth-zero-y-consecutive-sixth-ingress 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-fifth-zero-y-raw12-unit-exclusion 8
+Verified 2 direct mathematical endpoint manifests and all entries.
+Degenerate sixth quadratic: exact common linear omega factor and separate calibrated leading cases.
+Off the linear factor, the actual quadratic and cubic x quotients both have constant omega gcd.
+On the linear factor, degree-20 x quotient has degree-five z gcd, all forbidden; allowed degree 0.
+An actual zero-diagonal sixth would require a2 nonzero and the literal distinct z=−a1/a2−v.

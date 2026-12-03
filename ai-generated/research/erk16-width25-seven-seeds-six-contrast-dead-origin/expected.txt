@@ -1,0 +1,2 @@
+rational-to-103 input shapes match; Hankel determinant bidegree 35/35
+Jacobi gate 7/7; inner resultant 104/108; projected degrees 490/1484; gcd 1

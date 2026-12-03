@@ -1,0 +1,3 @@
+Changed real origin weight 7/80: actual third-proper primitive and marked gate has a guarded root.
+Changed all-live cubic seed: exact seven old rows and both original forward/adjoint low banks.
+Literal ninth pure through seven, actual ranks F6/F7=4/6 and P5+F6=9; two strictly nonaligned original size-eight marks.

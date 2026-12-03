@@ -1,0 +1,51 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+RKCert/ReviewedNative/GradedProducts.lean:21:37: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+'RKResearch.Certified.TwoSiteSquare.two_site_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.TwoSiteSquare.gate_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.TwoSiteSquare.gate_polarization' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.Delayed.delayed_banks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.Delayed.bank_pay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.Delayed.Square.early_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.Delayed.Square.late_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.Delayed.Square.ordinary_five_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.Delayed.Square.signed_representative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.Delayed.Square.signed_donors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.Delayed.Square.signed_five_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.Delayed.Square.early_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.Delayed.Square.late_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.Delayed.Square.paid_front_gate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.Delayed.Square.paid_reverse_gate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.Delayed.Square.physical_donor_gates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,16 @@
+eq [[12, 1, 1], [12, 1, 1], [12, 1, 1], [12, 1, 2], [12, 2, 1]]
+all raw projected gcd factors: g^24 L^3 d5 d7^2 d17^2 d28
+degree 7 pivots [0]
+reduced linear matrix [['1', 'K6', 'K6', 'K6'], ['0', '0', '0', '0'], ['0', '0', '0', '0']]
+rank1 defect 6
+actual finite first-clock degree 2
+original field degree 7 both true donor quadratics factor as beta times a unit-slope linear; both nonzero roots are units in entire clock algebra
+d7 ordinary two live coefficients, zero constant; nonzero root B/g^2 agrees on whole original clock algebra ae310394a9a1f96a 6b79a0c3e1094b2f
+d7 signed two live coefficients, zero constant; nonzero root B/g^2 agrees on whole original clock algebra cc009324f7939696 448842fd38cbd090
+degree 28 pivots [0]
+reduced linear matrix [['1', 'K27', 'K27', 'K27'], ['0', '0', '0', '0'], ['0', '0', '0', '0']]
+rank1 defect 27
+actual finite first-clock degree 1
+original field degree 28 both true donor quadratics factor as beta times a unit-slope linear; both nonzero roots are units in entire clock algebra
+d28 ordinary two live coefficients, zero constant; nonzero root B/g^2 agrees on whole original clock algebra f506e19e9cbbfd2f 4f53cda18c2baa0c
+d28 signed two live coefficients, zero constant; nonzero root B/g^2 agrees on whole original clock algebra f506e19e9cbbfd2f 4f53cda18c2baa0c

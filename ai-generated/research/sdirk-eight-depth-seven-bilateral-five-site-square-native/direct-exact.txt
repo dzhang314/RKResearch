@@ -1,0 +1,2 @@
+120 literal ten-row matrices; 1680 separate moment reads; nonzero banks by side 44 34
+4346 exact two-site controls in F_101; collided singleton clocks / zero starting coordinates / zero contact moments 1664 4327 4308

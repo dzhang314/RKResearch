@@ -1,0 +1,2 @@
+Original P2/P3 return and two-off determinants pass in both pooled and unreturned timings.
+Origin weighted class pivot and the distinct dead-first s,r,y scalar inlet pass.

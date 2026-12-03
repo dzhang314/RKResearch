@@ -1,0 +1,24 @@
+RKResearch.Certified.Graded.Reverse.Thin.paid_reverse_earn_two_ports.{u_1} {K : Type u_1} [Field K] {s p m : ℕ}
+  {A : Matrix (Fin s) (Fin s) K} {b f : Fin s → K} (ha : ∀ (i j : Fin s), i ≤ j → A i j = 0)
+  (ho : RKResearch.HasOrder p A b) {t : Fin s} (y0 : RKResearch.Certified.Graded.reflectedClock A t = 0)
+  (col : ∀ (k : Fin s), A k t = 0)
+  (cover :
+    ∀ w ∈ RKResearch.Certified.Graded.Reverse.annih (RKResearch.Certified.Graded.treeSpace A m),
+      w t = 0 → ∀ (i : Fin s), RKResearch.Certified.Graded.Reverse.quadraticSeed A b i = 0 → w i = 0)
+  (Q P : Polynomial K) (qn : Q ≠ 0) (d₀ d₁ : ℕ) (mQ : 2 * Q.natDegree + 4 ≤ p) (mP : Q.natDegree + P.natDegree + 5 ≤ p)
+  (q₀ : m + Q.natDegree + d₀ + 3 ≤ p) (p₀ : m + P.natDegree + d₀ + 4 ≤ p) (q₁ : m + Q.natDegree + d₁ + 4 ≤ p)
+  (p₁ : m + P.natDegree + d₁ + 5 ≤ p)
+  (qfit :
+    ∀ (i : Fin s),
+      RKResearch.Certified.Graded.Reverse.quadraticSeed A b i * f i =
+        Polynomial.eval (RKResearch.Certified.Graded.reflectedClock A i) Q *
+          RKResearch.Certified.Graded.Reverse.quadraticSeed A b i)
+  (pfit :
+    ∀ (i : Fin s),
+      RKResearch.Certified.Graded.reflectedClock A i * b i * f i =
+        Polynomial.eval (RKResearch.Certified.Graded.reflectedClock A i) P *
+          RKResearch.Certified.Graded.Reverse.quadraticSeed A b i) :
+  Nonempty (PaidEarnedTwoPorts A b Q P d₀ d₁)
+'RKResearch.Certified.Graded.Reverse.Thin.paid_reverse_earn_two_ports' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

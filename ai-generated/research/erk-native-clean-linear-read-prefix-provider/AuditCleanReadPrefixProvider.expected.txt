@@ -1,0 +1,10 @@
+RKResearch.Certified.Graded.transpose_read_zero_after_cut.{u_1} {K : Type u_1} [Field K] {s k : ℕ}
+  {A : Matrix (Fin s) (Fin s) K} (ha : ∀ (i j : Fin s), i ≤ j → A i j = 0) (w : Fin s → K)
+  (prior : ∀ (i : Fin s), k < ↑i → w i = 0) (j : Fin s) : k ≤ ↑j → (mat A.transpose) w j = 0
+RKResearch.Certified.Graded.exact_clean_read_prefix_order.{u_1} {K : Type u_1} [Field K] {s k q : ℕ}
+  {A : Matrix (Fin s) (Fin s) K} (ha : ∀ (i j : Fin s), i ≤ j → A i j = 0) (hk : k ≤ s) (w : Fin s → K)
+  (prior : ∀ (i : Fin s), k < ↑i → w i = 0) (x : K) (xn : x ≠ 0) (scalar : ∀ n ≤ q, (row w) (nodes A ^ n) = x ^ n)
+  (pure : ∀ v ∈ zeroSpace A q, (row w) v = 0) :
+  RKResearch.HasOrder q (x⁻¹ • prefixMatrix A hk) fun j => x⁻¹ * (mat A.transpose) w (Fin.castLE hk j)
+'RKResearch.Certified.Graded.transpose_read_zero_after_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.exact_clean_read_prefix_order' depends on axioms: [propext, Classical.choice, Quot.sound]

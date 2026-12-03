@@ -1,0 +1,12 @@
+dirk14-m6-two-two-live-bw-twelve-head-formal-pole-fourth-amplitude-corrected 11
+dirk14-m6-two-two-live-bw-twelve-head-formal-pole-fourth-mark-finite 8
+dirk14-m6-two-two-live-bw-twelve-head-formal-pole-nonzero-marks-and-split-mask 7
+dirk14-m6-two-two-live-bw-twelve-head-formal-pole-two-sided-early-mark 6
+Verified 4 direct mathematical endpoint manifests and all entries.
+Embedding 1: 32 necessary clock–amplitude intervals pass nonzero primitive, zero-window, and forced-fifth denominator checks; actual residual separated from zero by >1e-20.
+Embedding 2: 16 necessary clock–amplitude intervals pass nonzero primitive, zero-window, and forced-fifth denominator checks; actual residual separated from zero by >1e-20.
+Embedding 3: 24 necessary clock–amplitude intervals pass nonzero primitive, zero-window, and forced-fifth denominator checks; actual residual separated from zero by >1e-20.
+Embedding 4: 16 necessary clock–amplitude intervals pass nonzero primitive, zero-window, and forced-fifth denominator checks; actual residual separated from zero by >1e-20.
+Embedding 5: 20 necessary clock–amplitude intervals pass nonzero primitive, zero-window, and forced-fifth denominator checks; actual residual separated from zero by >1e-20.
+Embedding 6: 24 necessary clock–amplitude intervals pass nonzero primitive, zero-window, and forced-fifth denominator checks; actual residual separated from zero by >1e-20.
+All 132 real intervals checked. The true fifth exterior eliminant is nonzero after the old double factors; prospective degree at most six, and the early changed repeat fails.

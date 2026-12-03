@@ -1,0 +1,4 @@
+Exact old decoder pin: three literal copies, full size-seven BP3.
+Primitive from 1 modulo the four-site hull: full rank; det = Vandermonde^2 / 5040.
+Pre-anchor pair uses depths 13 and 13; positive X(1-X) moment form on P5.
+Original necessity and sufficiency grades checked; both true extra outputs lie in lambda P3.

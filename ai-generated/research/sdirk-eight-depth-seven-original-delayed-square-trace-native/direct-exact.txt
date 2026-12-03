@@ -1,0 +1,3 @@
+degree 7 original whole clock algebra: both shifted product traces equal both archived polynomial squares
+degree 28 original whole clock algebra: both shifted product traces equal both archived polynomial squares
+40 exact rational controls including repeated clocks and negative diagonals

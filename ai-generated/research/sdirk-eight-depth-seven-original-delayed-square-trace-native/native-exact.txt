@@ -1,0 +1,18 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+RKCert/ReviewedNative/GradedProducts.lean:21:37: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+'RKResearch.Certified.Graded.ShiftedProbes.probe_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.ShiftedProbes.product_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.ShiftedProbes.run_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.ShiftedProbes.square_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.Delayed.BlindProducts.rcol_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.Delayed.BlindProducts.weighted_rear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.Delayed.BlindProducts.physical_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,6 @@
+exact outer form 2 bidegree 28 28 scale 228448586286475881280246132947025920000000000000000 content 1
+exact outer form 3 bidegree 28 28 scale 228448586286475881280246132947025920000000000000000 content 1
+outer exact degree 1120/1056 lc,0,1 mod103 (39, 44, 29) quotient 8b8812305b705a3edccce98fd0f24fc75632f5b0c737aeb13ecd188a91e6fc8e
+mod103 axis v outer/inner degrees 766 176
+mod103 axis u outer/inner degrees 766 176
+original projective fibres [(1, 42), (2, 7)] collapsed [(36, 68, 22), (68, 36, 22)]

@@ -1,0 +1,4 @@
+literal five-row stencils: 630 including 66 impossible zero-feed gates
+single-tap stencils: 252 zero middle shifts: 24 inactive receiver tap: 188
+nonzero-tap true mean: 188 remaining nonzero residuals: 188
+four ordinary Volterra pivots and complete physical/strict quartic columns: exact

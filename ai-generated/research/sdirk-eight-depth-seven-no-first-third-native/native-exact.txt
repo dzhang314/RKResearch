@@ -1,0 +1,17 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+RKCert/ReviewedNative/GradedProducts.lean:21:37: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+'RKResearch.Certified.Graded.quartic_image_of_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.FrontRead.fourth_commutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.FrontRead.fourth_paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.FrontRead.detect_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.FrontRead.twin_reads' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.FrontRead.global_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.FrontRead.next_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.GradedPathHeight.Profile.front_pair_feeds' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.FrontRead.third_clock_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.FiveFortyTwo.first_split_other_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,21 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'RKResearch.Certified.IntegerPolyRootReplay.Packing.Bivariate.numerator_read' depends on axioms: [propext]
+'RKResearch.Certified.IntegerPolyRootReplay.Packing.ReducedNumerator.physical_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.StrictOne.crosswalk_receipt' depends on axioms: [propext]
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.StrictOne.exact_residue_link' depends on axioms: [propext]
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.StrictOne.strict_slope_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.StrictTwo.crosswalk_receipt' depends on axioms: [propext]
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.StrictTwo.exact_residue_link' depends on axioms: [propext]
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.StrictTwo.strict_slope_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.from_original_strict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.actual_single_vertical_fourth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

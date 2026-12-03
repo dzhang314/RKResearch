@@ -1,0 +1,2 @@
+phase 1 : front and signed strict determinants agree; -8 times the native polynomial is g^9 times the normalized polynomial; denominator exponents 168 per endpoint, 336 in the slope.
+phase 2 : front and signed strict determinants agree; -8 times the native polynomial is g^9 times the normalized polynomial; denominator exponents 168 per endpoint, 336 in the slope.

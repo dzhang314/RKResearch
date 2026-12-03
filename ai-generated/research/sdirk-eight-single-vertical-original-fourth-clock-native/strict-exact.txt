@@ -1,0 +1,2 @@
+1 strict degree 6 clear power 7 packet-7 denominator exponent 336 modular relator degree 95 correction degree 913 bytes 41137 orientation sign/scale and exact whole-fibre residue equality checked
+2 strict degree 6 clear power 7 packet-7 denominator exponent 336 modular relator degree 83 correction degree 803 bytes 37007 orientation sign/scale and exact whole-fibre residue equality checked

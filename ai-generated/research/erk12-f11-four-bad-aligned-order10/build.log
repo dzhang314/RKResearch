@@ -1,0 +1,5 @@
+live raw ordinary weights lower bound [0.027813744 +/- 3.38e-12]
+exact simple quintic scale [0.4276021451851853121506 +/- 4.97e-23] literal tap [0.0106083922286523084 +/- 1.09e-20]
+second cofactor root and live scalar mesh [0.230985948802285822 +/- 3.25e-19] extra mass [3.87593185383847434e-7 +/- 2.97e-25]
+positive modal guards, 12 scalar and original coupled reads; true eligible ranks 7...10 [4, 5, 6, 7]
+true cost-three degree-three cofactor rows paid on all eight chronological donors

@@ -1,0 +1,8 @@
+80 pairs of dimensional trial shifts: both sandwich clock slides and one-ended cubic slide by direct rational integration.
+Three original normalized tall cubics from direct integration: padded resultant degrees 25/28/31; exact primitive gcd g^4.
+attained 3 matrices, retimed extra, silent individual output, D nonzero, collided recovered clocks: [160, 80, 119, 152, 58]
+oriented constructed controls: D=0 but one-hop live; both vanish and strict head confined to three levels; third tall still live: [160, 160, 150]
+attained 4 matrices, retimed extra, silent individual output, D nonzero, collided recovered clocks: [160, 80, 111, 149, 7]
+attained 5 matrices, retimed extra, silent individual output, D nonzero, collided recovered clocks: [160, 80, 113, 154, 64]
+oriented constructed controls: D=0 but one-hop live; both vanish and strict head confined to three levels; third tall still live: [160, 160, 150]
+No fixture is asserted to satisfy order eight; the scalar slide is not an identity of arbitrary physical matrices.

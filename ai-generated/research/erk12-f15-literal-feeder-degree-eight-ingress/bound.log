@@ -1,0 +1,6 @@
+five actual degree-eight ingress equations; radius 1e-140, move < 1e-220, contraction < 1e-101
+rho,u/rho,x/rho,y/rho,a [0.08486697949108771652 +/- 1.40e-21] [2.236733943798921433 +/- 3.41e-19] [4.653106954110519543 +/- 3.17e-19] [4.914724838367430524 +/- 1.10e-19] [0.3705898147514624172 +/- 1.71e-20]
+old h,e,z,w [0.580393209834308278 +/- 1.45e-19] [0.895853621770418849 +/- 2.13e-19] [0.274546086313749737 +/- 4.06e-19] 0.500000000000000000
+actual visible amplitude and degree-seven coefficient [-1.360948356357677859e-5 +/- 2.97e-24] [-3.07136991740615259 +/- 3.52e-18]
+actual scalar offsets in degrees 12 and 13 [3.88217309904151448e-7 +/- 7.44e-26] [2.48296089696824043e-6 +/- 6.69e-25]
+next independent high moment recurrence (unpaid) [-6.178407011626635455028e-7 +/- 4.76e-29]

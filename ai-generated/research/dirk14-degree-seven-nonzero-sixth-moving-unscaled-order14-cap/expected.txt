@@ -1,0 +1,3 @@
+Original nine rows have both zero eighth endpoints and independent measured-kernel padded directions.
+The true first clean row has a live low-feature pivot at every admissible real nonendpoint clock.
+Its original A(c^3 h) print is nonzero at every regular real proper clock.

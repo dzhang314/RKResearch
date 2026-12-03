@@ -1,0 +1,3 @@
+two central sites: det(strict) and both mixed determinants vanish as integer polynomial identities
+both vertical differential laws and the reflected original nodal sign certified symbolically; no division
+96 original entry controls via full words and reflected divided powers; signs and both unscaled heads agree

@@ -1,0 +1,3 @@
+The actual degree-at-most-four null input has the stated primitive degrees and origin factors.
+The two true weighted clock projectors isolate canceled groups without dividing by physical weights.
+The eight-site scalar support and six proper padded degree counts pass.

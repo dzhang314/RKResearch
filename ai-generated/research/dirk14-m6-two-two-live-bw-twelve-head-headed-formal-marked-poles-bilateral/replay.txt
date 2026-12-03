@@ -1,0 +1,18 @@
+dirk14-m6-two-two-live-bw-twelve-head-headed-formal-pure-carrier-four-heads 6
+dirk14-m6-two-two-live-bw-twelve-head-nonformal-shared-four-inverse-poles 8
+dirk14-m6-two-two-live-bw-twelve-head-nonformal-shared-four-poles-bilateral-exclusion 10
+Verified 3 direct mathematical endpoint manifests and all entries.
+Degrees [17,17,18,18], all rational denominator/GCD guards checked; exact field SHA256 34e90341c8c5dcd603143fcaf60e87544adfa4735ad4f73cbfb3fa6f543dfbbe.
+Embedding 1: confirmed real placement counts [26, 9, 9, 10, 18]; every first two unmarked value difference is nonzero.
+Embedding 2: confirmed real placement counts [26, 9, 9, 8, 14]; every first two unmarked value difference is nonzero.
+Embedding 3: confirmed real placement counts [30, 9, 9, 14, 14]; every first two unmarked value difference is nonzero.
+Embedding 4: confirmed real placement counts [22, 7, 7, 4, 10]; every first two unmarked value difference is nonzero.
+Embedding 5: confirmed real placement counts [26, 7, 7, 10, 10]; every first two unmarked value difference is nonzero.
+Embedding 6: confirmed real placement counts [30, 3, 3, 4, 4]; every first two unmarked value difference is nonzero.
+Embedding 1: 72 by 44 real necessary pole intervals; reflected distance >1/3000.
+Embedding 2: 66 by 60 real necessary pole intervals; reflected distance >1/3000.
+Embedding 3: 76 by 50 real necessary pole intervals; reflected distance >1/3000.
+Embedding 4: 50 by 76 real necessary pole intervals; reflected distance >1/3000.
+Embedding 5: 60 by 66 real necessary pole intervals; reflected distance >1/3000.
+Embedding 6: 44 by 72 real necessary pole intervals; reflected distance >1/3000.
+All 21856 reflected interval comparisons separated. No constant or finite common affine head denominator.

@@ -1,0 +1,2 @@
+Embedding 1: strict common scalar/restore/fourth raw bracket, 13 live scalar masses, 30 literal reverse comparisons and 22 forward scalar restores.
+Embedding 2: strict common scalar/restore/fourth raw bracket, 13 live scalar masses, 30 literal reverse comparisons and 22 forward scalar restores.

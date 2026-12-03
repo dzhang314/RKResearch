@@ -1,0 +1,4 @@
+dirk-compensated-reverse-weighted-third-zero-diagonal 4
+dirk-compensated-reverse-weighted-fourth-cardinal-exclusion 6
+Verified 2 direct mathematical endpoint manifests and all entries.
+Exact neutral intercept, charged ratio and second primitive fixtures: 21

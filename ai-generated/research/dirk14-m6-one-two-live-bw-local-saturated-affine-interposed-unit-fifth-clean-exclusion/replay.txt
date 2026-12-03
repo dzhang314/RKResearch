@@ -1,0 +1,8 @@
+dirk14-m6-one-two-live-bw-local-saturated-h2-affine-charged-third 6
+dirk14-m6-one-two-live-bw-local-saturated-constant-fifth-cardinal-exclusion 6
+dirk-compensated-reverse-weighted-fourth-cardinal-exclusion 6
+dirk14-m6-one-two-live-bw-nonlocal-unsaturated-escaping-four-earlier-exclusion 7
+dirk-compensated-reverse-charged-zero-fourth-opening 6
+Verified 5 direct mathematical endpoint manifests and all entries.
+2591: all 12 fixed fibres; degree 5/6 leads (1704, 2087), determinant product 2293.
+202751: all 12 fixed fibres; degree 5/6 leads (151131, 163450), determinant product 118738.

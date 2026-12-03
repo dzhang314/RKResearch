@@ -1,0 +1,4 @@
+literal two-contact raw list 1/10 1/5 3/10 4/5 2773/2230 1/2 1
+exact degree-11 scalar rule; true nodal moment zero; all seven individual raw weights nonzero
+exact 6+6+6 pure moments; raw honest h has no old actuator; actual six-offsite triple source minor nonzero
+19 distinct strict rows, canonical first and exclusively penultimate honest second deviation; true two cost-three source reads

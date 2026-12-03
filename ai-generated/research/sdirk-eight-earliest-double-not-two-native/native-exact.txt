@@ -1,0 +1,12 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'RKResearch.Certified.GradedPathHeight.Profile.arrival_level' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.GradedPathHeight.Profile.previous_tap' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.GradedPathHeight.Profile.next_site_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.GradedPathHeight.Profile.next_clock_is_twice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.CubicReads.recenter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.CubicReads.second_clock_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.CubicReads.no_earliest_two' depends on axioms: [propext, Classical.choice, Quot.sound]

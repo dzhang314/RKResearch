@@ -1,0 +1,21 @@
+Negative ray, 0, 16, and positive ray beyond 16: no roots of any original factor.
+pencilTwelve1: (27/512, 7/128)
+pencilTwelve2: (15/256, 31/512)
+pencilThree1: (9/128, 37/512)
+pencilThree2: (5/64, 41/512)
+pencilTwelve1: (55/512, 7/64)
+pencilTwelve1: (63/512, 1/8)
+pencilTwelve2: (1/8, 65/512)
+pencilTwelve2: (37/256, 75/512)
+pencilThree1: (365/2048, 183/1024)
+pencilThree2: (111/512, 7/32)
+pencilTwelve1: (17/64, 137/512)
+pencilTwelve1: (21/64, 169/512)
+pencilTwelve2: (87/256, 175/512)
+pencilTwelve2: (7/16, 225/512)
+pencilThree1: (3/4, 385/512)
+pencilThree2: (615/512, 77/64)
+pencilTwelve1: (839/512, 105/64)
+pencilTwelve2: (1817/512, 909/256)
+Whole interval partition: 132 terminal subintervals; per-factor distinct positive-root counts: [3, 6, 3, 6]
+Total: 18 disjoint real roots in the necessary cover, not a count of tableaux or realized losses.

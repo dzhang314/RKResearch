@@ -1,0 +1,5 @@
+dirk14-m6-two-two-live-bw-twelve-head-formal-pole-shared-four-four-bilateral 10
+dirk14-m6-two-two-live-bw-twelve-head-formal-pole-two-sided-early-mark 6
+dirk14-m6-two-two-live-bw-twelve-head-formal-pole-nonzero-marks-and-split-mask 7
+Verified 3 direct mathematical endpoint manifests and all entries.
+Six exact live signed pairs: earlier copy, corrected ratio and numerical moment pool all agree.

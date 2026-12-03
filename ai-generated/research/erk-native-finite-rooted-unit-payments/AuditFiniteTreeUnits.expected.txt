@@ -1,0 +1,13 @@
+RKResearch.Certified.Graded.naturalUnits_of_factorial.{u_1} {R : Type u_1} [CommRing R] {p : ℕ}
+  (h : IsUnit ↑p.factorial) : NaturalUnits R p
+RKResearch.Certified.Graded.naturalUnits_of_order.{u_1, u_2} {R : Type u_1} [CommRing R] {p : ℕ} {ι : Type u_2}
+  [Fintype ι] {A : Matrix ι ι R} {b : ι → R} (ho : RKResearch.HasOrder p A b) : NaturalUnits R p
+RKResearch.Certified.Graded.forestFactorial_isUnit_of_naturalUnits.{u_1} {R : Type u_1} [CommRing R] {p : ℕ}
+  (unit : NaturalUnits R p) (t : RKResearch.FiniteRootedTree) (ht : ↑t.order ≤ p) : IsUnit ↑↑t.forestFactorial
+RKResearch.Certified.Graded.mat_zeroSpace_of_naturalUnits.{u_1, u_2} {R : Type u_1} [CommRing R] {p : ℕ} {ι : Type u_2}
+  [Fintype ι] (A : Matrix ι ι R) (unit : NaturalUnits R p) (j : ℕ) (pay : j + 1 ≤ p) :
+  zeroSpace A j ≤ Submodule.comap (mat A) (zeroSpace A (j + 1))
+'RKResearch.Certified.Graded.naturalUnits_of_factorial' depends on axioms: [propext]
+'RKResearch.Certified.Graded.naturalUnits_of_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.forestFactorial_isUnit_of_naturalUnits' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.mat_zeroSpace_of_naturalUnits' depends on axioms: [propext, Classical.choice, Quot.sound]

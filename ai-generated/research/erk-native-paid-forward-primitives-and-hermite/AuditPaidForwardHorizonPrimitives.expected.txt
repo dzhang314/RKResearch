@@ -1,0 +1,52 @@
+RKResearch.Certified.Graded.ForwardPaid.forward_primitive_defect_paid.{u_1, u_2} {K : Type u_1} {ι : Type u_2} [Field K]
+  [Fintype ι] {A : Matrix ι ι K} {p : ℕ} (units : RKResearch.Certified.Graded.NaturalUnits K p) (P : Polynomial K)
+  {q : ℕ} (hp : P.natDegree ≤ q) (pay : q + 1 ≤ p) :
+  (RKResearch.Certified.Graded.mat A) ((RKResearch.Certified.Graded.evalNodes A) P) -
+      (RKResearch.Certified.Graded.evalNodes A) (RKResearch.Certified.Graded.primitive P) ∈
+    RKResearch.Certified.Graded.zeroSpace A (q + 1)
+RKResearch.Certified.Graded.ForwardPaid.normalized_forward_defect_apply_paid.{u_1} {K : Type u_1} [Field K] {s p : ℕ}
+  {A : Matrix (Fin s) (Fin s) K} (units : RKResearch.Certified.Graded.NaturalUnits K p) (j : ℕ) (pay : j + 1 ≤ p)
+  (i : Fin s) :
+  normalizedForwardDefect A j i =
+    (RKResearch.Certified.Graded.mat A) (RKResearch.Certified.Graded.nodes A ^ j) i -
+      RKResearch.Certified.Graded.nodes A i ^ (j + 1) / ↑(j + 1)
+RKResearch.Certified.Graded.ForwardPaid.zeroSpace_strict_of_paid_separation.{u_1} {K : Type u_1} [Field K] {s p : ℕ}
+  {A : Matrix (Fin s) (Fin s) K} (ha : ∀ (i j : Fin s), i ≤ j → A i j = 0)
+  (units : RKResearch.Certified.Graded.NaturalUnits K p) {q j : ℕ}
+  (sep :
+    ∀ (a : Fin (q + 1) → K),
+      (RKResearch.Certified.Graded.coeffEval A q) a ∈ RKResearch.Certified.Graded.zeroSpace A q → a = 0)
+  (jpos : 1 ≤ j) (jq : j + 1 ≤ q) (pay : j + 1 ≤ p) :
+  RKResearch.Certified.Graded.zeroSpace A j < RKResearch.Certified.Graded.zeroSpace A (j + 1)
+RKResearch.Certified.Graded.ForwardPaid.clock_invariant_outgoing_of_paid_order.{u_1} {K : Type u_1} [Field K] {s p : ℕ}
+  {A : Matrix (Fin s) (Fin s) K} (ha : ∀ (i k : Fin s), i ≤ k → A i k = 0)
+  (units : RKResearch.Certified.Graded.NaturalUnits K p) {j : ℕ} (pay : j + 1 ≤ p)
+  (sep : RKResearch.Certified.Graded.PolySeparated A j) {U : Submodule K (Fin s → K)}
+  (sub : U ≤ RKResearch.Certified.Graded.zeroSpace A j)
+  (stable : Submodule.map (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.nodes A)) U ≤ U) :
+  Module.finrank K ↥U + (j + 1) / 2 ≤ Module.finrank K ↥(RKResearch.Certified.Graded.zeroSpace A (j + 1))
+RKResearch.Certified.Graded.ForwardPaid.clock_invariant_incoming_of_paid_order.{u_1} {K : Type u_1} [Field K] {s p : ℕ}
+  {A : Matrix (Fin s) (Fin s) K} (ha : ∀ (i k : Fin s), i ≤ k → A i k = 0)
+  (units : RKResearch.Certified.Graded.NaturalUnits K p) {j : ℕ} (pay : j + 1 ≤ p)
+  (sep : RKResearch.Certified.Graded.PolySeparated A (j + 1))
+  (stable :
+    Submodule.map (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.nodes A))
+        (RKResearch.Certified.Graded.zeroSpace A (j + 1)) ≤
+      RKResearch.Certified.Graded.zeroSpace A (j + 1)) :
+  Module.finrank K ↥(RKResearch.Certified.Graded.zeroSpace A j) + (j + 1) / 2 ≤
+    Module.finrank K ↥(RKResearch.Certified.Graded.zeroSpace A (j + 1))
+'RKResearch.Certified.Graded.ForwardPaid.forward_primitive_defect_paid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ForwardPaid.normalized_forward_defect_apply_paid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ForwardPaid.zeroSpace_strict_of_paid_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ForwardPaid.clock_invariant_outgoing_of_paid_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ForwardPaid.clock_invariant_incoming_of_paid_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,14 @@
+module
+
+import RKFiniteTreeUnits
+
+open RKResearch.Certified.Graded
+
+#check naturalUnits_of_factorial
+#check naturalUnits_of_order
+#check forestFactorial_isUnit_of_naturalUnits
+#check mat_zeroSpace_of_naturalUnits
+#print axioms naturalUnits_of_factorial
+#print axioms naturalUnits_of_order
+#print axioms forestFactorial_isUnit_of_naturalUnits
+#print axioms mat_zeroSpace_of_naturalUnits

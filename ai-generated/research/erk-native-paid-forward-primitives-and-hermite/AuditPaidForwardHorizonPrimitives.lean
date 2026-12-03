@@ -1,0 +1,16 @@
+module
+
+import RKPaidForwardHorizonPrimitives
+
+open RKResearch.Certified.Graded.ForwardPaid
+
+#check forward_primitive_defect_paid
+#check normalized_forward_defect_apply_paid
+#check zeroSpace_strict_of_paid_separation
+#check clock_invariant_outgoing_of_paid_order
+#check clock_invariant_incoming_of_paid_order
+#print axioms forward_primitive_defect_paid
+#print axioms normalized_forward_defect_apply_paid
+#print axioms zeroSpace_strict_of_paid_separation
+#print axioms clock_invariant_outgoing_of_paid_order
+#print axioms clock_invariant_incoming_of_paid_order

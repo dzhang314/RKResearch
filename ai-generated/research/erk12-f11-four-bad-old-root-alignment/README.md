@@ -1,5 +1,7 @@
 # The only remaining bad-old cofactor event: actual two-mode alignment
 
+> **Correction:** The Radau-weight condition and its consequences in Section 2 are withdrawn. An old-site cardinal weight was evaluated using a formula that holds only at a raw site. See the [correction](../erk12-f11-four-bad-old-root-erratum/README.md).
+
 This is a **necessary condition**, not a construction, in the
 four-bad two-mode F11 continuation of the
 [order-ten control](../erk12-f11-four-bad-aligned-order10).

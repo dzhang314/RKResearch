@@ -1,5 +1,7 @@
 # The physical old sigma-center fibre is closed
 
+> **Withdrawn as a Runge–Kutta exclusion:** This computation uses a historical projected equation that is not a necessary order condition. See the [correction](../erk12-f11-four-bad-old-root-erratum/README.md).
+
 In the
 [necessary old-site rank-drop event](../erk12-f11-four-bad-old-root-alignment)
 for the guarded movable four-bad F11 attachment with eight

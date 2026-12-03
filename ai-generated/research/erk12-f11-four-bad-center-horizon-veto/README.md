@@ -1,5 +1,7 @@
 # The physical old-horizon 1/2 fibre of the four-bad F11 chart is closed
 
+> **Withdrawn as a Runge–Kutta exclusion:** This computation uses a historical projected equation that is not a necessary order condition. See the [correction](../erk12-f11-four-bad-old-root-erratum/README.md).
+
 This is a specific real exclusion in the
 [four-bad old-site rank-drop problem](../erk12-f11-four-bad-old-root-alignment).
 It concerns the guarded movable projected \(D_9\)

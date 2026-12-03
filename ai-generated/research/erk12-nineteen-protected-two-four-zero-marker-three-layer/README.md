@@ -1,5 +1,7 @@
 # Actual fixed-failure detectors exclude the protected two/four three-layer zero marker
 
+> **Scope correction.** The fixed-failure determinant is unchanged, but an assertion in §2 needs a local qualification: on a fibre where the folded relation mixes a clean group with a varying dirty group, the first failure can occur at the later dirty peer. Do not use the claimed four-clean-head count in that mixed case. The corresponding count and the three-layer conclusion are being checked with this correction.
+
 **Result.** Retain the real strict width-nineteen ordinary
 rooted ERK12 original flags
 \[

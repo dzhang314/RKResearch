@@ -1,5 +1,7 @@
 # The protected two/four zero-marker two-layer chart cannot have silent AU
 
+> **Scope correction.** The exclusion below is not established when the folded relation mixes a clean group with a varying dirty group at a fixed positive clock. In that case the fixed-failure step used in §1 does not yet imply the clean-head count needed for normalization. Keep that mixed case open; this note does not change the overall stage bound.
+
 **Result.** Retain real strict nineteen-stage ordinary rooted
 order-twelve ERK12 with original flags
 \[

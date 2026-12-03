@@ -1,0 +1,3 @@
+phase 1 tested both original placement rows, three stamp products and all 12 undivided cofactors; packing bits 225 1380
+phase 2 tested both original placement rows, three stamp products and all 12 undivided cofactors; packing bits 218 1199
+Compared 22 native files, in the exact original-witness order.

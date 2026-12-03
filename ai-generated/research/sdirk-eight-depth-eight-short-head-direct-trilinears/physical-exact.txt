@@ -1,0 +1,2 @@
+360 two-orientation physical cut fixtures; 190 vanishing common slopes, 76 equal doubled clocks, 322 with a silent output.
+Singleton homogeneous pair (A,D)=D times (clock,1), all four a|cd entries, and reflected original clock complement verified without division.

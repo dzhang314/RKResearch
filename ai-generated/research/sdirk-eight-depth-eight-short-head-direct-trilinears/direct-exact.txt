@@ -1,0 +1,3 @@
+short 1 : 106 literal diagonal sections including g=0, 10 literal opposite-ratio nodes apiece; two original padded determinants verified, with [1, 1] leading-drop sections.
+short 2 : 118 literal diagonal sections including g=0, 10 literal opposite-ratio nodes apiece; two original padded determinants verified, with [1, 1] leading-drop sections.
+All coefficient arrays checked independently using normalized rooted extensions and marks; both original three-input identities multiply out literally.

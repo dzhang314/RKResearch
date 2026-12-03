@@ -1,0 +1,12 @@
+dirk-compensated-reverse-weighted-third-zero-diagonal 4
+dirk14-m6-one-two-live-bw-local-two-carrier-charged-third-h3 6
+dirk14-m6-one-two-live-bw-local-cubic-ordinary-supported-reverse-charge 6
+dirk14-m6-one-two-live-bw-nonlocal-unsaturated-escaping-four-earlier-exclusion 7
+dirk14-m6-one-two-live-bw-local-two-carrier-charged-third-h2-constant 6
+Verified 5 direct mathematical endpoint manifests and all entries.
+2591: two complete ratio roots (953, 2504); literal clock/primitive guards product 651.
+  h=2: 42 degree-5 scale pairs, 882 fixed placements; determinant products 570, 1295.
+  h=3: 70 degree-4 scale pairs, 1470 fixed placements; determinant products 1713, 1374.
+202751: two complete ratio roots (81902, 188435); literal clock/primitive guards product 129096.
+  h=2: 42 degree-5 scale pairs, 882 fixed placements; determinant products 120810, 22195.
+  h=3: 70 degree-4 scale pairs, 1470 fixed placements; determinant products 134292, 75763.

@@ -1,0 +1,3 @@
+Original cubic pivot polar excluded; live normalized resultant forces the missing-tap double root.
+Other pure fifth and return of the first label have nonzero true two-moment determinants.
+Returning either of the other two labels violates the pooled scalar hull; both exact resultants = -50.

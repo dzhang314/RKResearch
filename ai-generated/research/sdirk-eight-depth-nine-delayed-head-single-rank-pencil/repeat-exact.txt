@@ -1,0 +1,7 @@
+lost ratio 1 single original S(g,u) degree 30 origin order 12 other factors 3^2 and 12^1
+p 65537 u 1 diagonal degree 3 opposite monic degree 2 full free rank 6 ; D, 15 clock differences, six triangular pivots, six endpoint weights, two square and two nodal separators all units.
+p 65537 u 1 diagonal degree 12 opposite monic degree 1 full free rank 12 ; D, 15 clock differences, six triangular pivots, six endpoint weights, two square and two nodal separators all units.
+lost ratio 2 single original S(g,u) degree 42 origin order 24 other factors 3^2 and 12^1
+p 65537 u 2 diagonal degree 3 opposite monic degree 2 full free rank 6 ; D, 15 clock differences, six triangular pivots, six endpoint weights, two square and two nodal separators all units.
+p 65537 u 2 diagonal degree 12 opposite monic degree 1 full free rank 12 ; D, 15 clock differences, six triangular pivots, six endpoint weights, two square and two nodal separators all units.
+All four complete diagonal-field reductions pass without choosing a split residue place or a root of the opposite quadratic.

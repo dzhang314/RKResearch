@@ -1,0 +1,7 @@
+lost ratio 1 49 independent original integer padded 6x6 evaluations reproduce entire short section, including all factor multiplicities.
+p,g 89 20 whole original common M,L opposite fibre: [2] ; literal six-site row recovery, both square and both nodal checks passed.
+p,g 89 59 whole original common M,L opposite fibre: [1] ; literal six-site row recovery, both square and both nodal checks passed.
+lost ratio 2 49 independent original integer padded 6x6 evaluations reproduce entire short section, including all factor multiplicities.
+p,g 83 12 whole original common M,L opposite fibre: [1, 1] ; literal six-site row recovery, both square and both nodal checks passed.
+p,g 83 35 whole original common M,L opposite fibre: [1] ; literal six-site row recovery, both square and both nodal checks passed.
+No degree-162/204 or 72/90 auxiliary resultant, other-head visibility assumption, or positive weight premise.

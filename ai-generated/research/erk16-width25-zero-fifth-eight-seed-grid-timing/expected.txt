@@ -1,0 +1,2 @@
+168 nonzero weighted reflected hull integrals at fixed Lobatto labels
+56 nonzero first-eight-node cardinal numerators at internal outputs

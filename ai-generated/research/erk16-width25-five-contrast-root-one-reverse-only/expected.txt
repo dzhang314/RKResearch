@@ -1,0 +1,5 @@
+exact axis a resultants [864, 864, 864] gcd ladder [864, 504, 288]
+exact axis r resultants [880, 880, 880] gcd ladder [880, 520, 304]
+modular axis a gcd degree 288
+modular axis r gcd degree 304
+F_103^4 ordered pairs 48; local kernel dimensions 1/2: 42/6; all full Hankel rank

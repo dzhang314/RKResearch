@@ -1,0 +1,6 @@
+phase 1 all 12 exact rows annihilate the primitive kernel; W0,W1 degrees 86 86 ; two Hankel minors have primitive gcd g^4 D
+phase 1 all inverse divisors coprime, all eight first-row Hankel minors and all three cleared sextics divisible by D; strict slope numerator degree 527 ; other two original affine gates vanish exactly
+phase 1 degree 96 squarefree; Sturm variations 66 64 30 at -infinity, 0, +infinity; Descartes negative/positive counts 2 34 with splits 79 88
+phase 2 all 12 exact rows annihilate the primitive kernel; W0,W1 degrees 76 76 ; two Hankel minors have primitive gcd g^4 D
+phase 2 all inverse divisors coprime, all eight first-row Hankel minors and all three cleared sextics divisible by D; strict slope numerator degree 467 ; other two original affine gates vanish exactly
+phase 2 degree 84 squarefree; Sturm variations 62 62 22 at -infinity, 0, +infinity; Descartes negative/positive counts 0 40 with splits 0 112

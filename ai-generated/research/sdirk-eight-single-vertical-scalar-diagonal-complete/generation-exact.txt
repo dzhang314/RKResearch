@@ -1,0 +1,2 @@
+phase 1 integer multipliers for two 11-row pencils, V-degree 4, origin factors (8, 8) remaining degrees (34, 32) cofactor Bezout constant digits 238
+phase 2 integer multipliers for two 11-row pencils, V-degree 4, origin factors (7, 7) remaining degrees (30, 28) cofactor Bezout constant digits 180

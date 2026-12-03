@@ -1,0 +1,3 @@
+Seed 1: six Jacobi dilations; Sturm counts 3,5,7,7,5,5; resultant signs -+-, +---+, --++---, ++-+-+-, -+-++, ++---.
+Seed 2: six Jacobi dilations; Sturm counts 3,5,7,7,5,5; resultant signs -+-, +---+, --++---, ++-+-+-, -+-++, ++---.
+All 64 real candidate row-11 clocks excluded at row 12, including the c11<-582 branch; absolute resultant > 1e-185 in every case.

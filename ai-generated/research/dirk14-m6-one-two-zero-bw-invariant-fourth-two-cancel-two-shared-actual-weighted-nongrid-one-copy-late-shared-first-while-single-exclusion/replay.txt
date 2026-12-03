@@ -1,0 +1,6 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-one-copy-late-no-exterior-through-sixth 5
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-one-copy-late-shared-only-before-repeat-exclusion 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-proper-both-mismatch-class-reverse-tail 6
+Verified 3 direct mathematical endpoint manifests and all entries.
+202751 six proper shared-first choices; three-linear pivot product 153241 ; complete rank 45/45 in both variable groups
+202987 six proper shared-first choices; three-linear pivot product 9302 ; complete rank 45/45 in both variable groups

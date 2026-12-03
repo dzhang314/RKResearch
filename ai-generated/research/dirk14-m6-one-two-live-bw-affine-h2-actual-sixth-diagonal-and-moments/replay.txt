@@ -1,0 +1,13 @@
+dirk14-m6-one-two-live-bw-local-cubic-ordinary-supported-reverse-charge 6
+dirk14-m6-one-two-live-bw-affine-h2-no-headed-pole 6
+dirk14-m6-one-two-live-bw-affine-h2-compressed-fifth-sixth-strips 6
+dirk14-m6-one-two-live-bw-affine-h2-universal-no-unit-window 6
+dirk14-m6-one-two-live-bw-local-saturated-escaping-signed-square 5
+dirk14-m6-one-two-live-bw-local-saturated-h2-affine-charged-third 6
+dirk14-proper-clean-cardinal-positive-diagonal 6
+dirk14-m6-one-one-node-local-constant-one-clean-affine-reflected-sixth-gates 6
+Verified 8 direct mathematical endpoint manifests and all entries.
+Exact guarded first-pair normalization: 224 ordered pairs; four monomial differences.
+Unit and regular leading rows: 3 signed-clock interpolation fixtures, including every scalar monomial through six.
+Pure zero: all four live-order cancellations retain the exact monic quintic coefficient.
+Weighted sixth: top two coefficients and exact five-root Cauchy deficit pass.

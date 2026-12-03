@@ -1,0 +1,87 @@
+origin (0, 1, -1, 2) orbit 24 minor count 2 gcd 1; exact norm list sha256 16620cc17b19e6be76cf8556c9c586ac722e0ad56299c873a7059fe2f587632e
+origin (0, 1, 2, -1) orbit 24 minor count 2 gcd 1; exact norm list sha256 c5ed7205b2ec249633e9af25cf9b26ed326ed933116566e9b55f12605e672998
+origin (0, 1, 2, -2) orbit 24 minor count 2 gcd 1; exact norm list sha256 49025ed3240ba8c4c6f6b4fb8e8b4ce89310e5f80397f8c901d8dd8784280afd
+origin (0, 1, 2, 3) orbit 48 minor count 2 gcd 1; exact norm list sha256 e0eb633835f6ec3839f9303e5677e76e697e9738b4574a507fdb104e8ee89bb0
+origin (1, 0, -1, 2) orbit 24 minor count 2 gcd 1; exact norm list sha256 3a20c120419c53572f6c531b07cfaae8089424e91d3ea5bea4d26f17faa63cf1
+origin (1, 0, 2, -1) orbit 24 minor count 2 gcd 1; exact norm list sha256 b2b1856d561a89fab0f6317f6625c4a86fe21c7e6a5b3b8b2234fb5da4802152
+origin (1, 0, 2, -2) orbit 24 minor count 2 gcd 1; exact norm list sha256 df413547dbe2f48d5a701603c8401cc537d2d4aa30b6e01791170c9ec9ab0f06
+origin (1, 0, 2, 3) orbit 48 minor count 2 gcd 1; exact norm list sha256 699b5a2dd223a0a226a74d1f837d34cf814af64c6bdcfe5a2208e900394994bc
+origin (1, -1, 0, 2) orbit 24 minor count 2 gcd 1; exact norm list sha256 ab64972bbf4e319480f07e71b1e075306b275e1fe6903798891a34685b3c26c0
+origin (1, -1, 2, 0) orbit 24 minor count 2 gcd 1; exact norm list sha256 8aef92fb647efd823b4a4a74059111544ad35c7e3041169605a40413cf75ed49
+origin (1, -1, 2, -2) orbit 24 minor count 2 gcd 1; exact norm list sha256 e8ffa9932ba598d7925f5f3b8e08e3dc2905a1ff5b4028d36c9d278d313f1eb0
+origin (1, -1, 2, 3) orbit 48 minor count 2 gcd 1; exact norm list sha256 888b904c3df28ca017e185de8fa9dc71a30d661425950281fd13c639b8032eb8
+origin (1, 2, 0, -1) orbit 24 minor count 2 gcd 1; exact norm list sha256 0b2a8303a2f063e75379296233ba0928f29418e385631e8f9a7b789de4edc70d
+origin (1, 2, 0, -2) orbit 24 minor count 2 gcd 1; exact norm list sha256 a33b021d2a6378ef09b37d3427dab68ffced012dc0f9b9335beb49fa9c9a744d
+origin (1, 2, 0, 3) orbit 48 minor count 2 gcd 1; exact norm list sha256 efb3b19d9e5dd8affdd3697ffc1c43a53b1f00908d35536dbcecb0adc58b10f8
+origin (1, 2, -1, 0) orbit 24 minor count 2 gcd 1; exact norm list sha256 708552a74f4778696df801e21a697ce13ddf77c381da112931c4e35aa1877882
+origin (1, 2, -1, -2) orbit 24 minor count 2 gcd 1; exact norm list sha256 50bbfde8e88ecb65a9df16992a3dc5ff37e5d3a31f69c967930b57529dccca7b
+origin (1, 2, -1, 3) orbit 48 minor count 2 gcd 1; exact norm list sha256 e1fd8b5846fa19d255979197f73d06067c4713473442836c49deaf1bd5f5d80e
+origin (1, 2, -2, 0) orbit 24 minor count 2 gcd 1; exact norm list sha256 4fcc710f0d20b8be35a252b30fd714c02a1e00eab2e1787915180b78e451a3ad
+origin (1, 2, -2, -1) orbit 24 minor count 2 gcd 1; exact norm list sha256 ef70f2003b641f870f661f52ee356fc1d090e0d1f867a94176a920ce78e342ce
+origin (1, 2, -2, 3) orbit 48 minor count 2 gcd 1; exact norm list sha256 30fcc8b9db31214ae0b6411379e854cebf6e1e8cb1085bc5e56693ddfb23eb16
+origin (1, 2, 3, 0) orbit 48 minor count 2 gcd 1; exact norm list sha256 e4a26d34c4e80ad1ca11f3d477be2f11077d6583a009cd52c08051f4a9702366
+origin (1, 2, 3, -1) orbit 48 minor count 2 gcd 1; exact norm list sha256 8f876679af2dcd712e09f314d16a04a2ce901e170a9472fe5f629e41052559f3
+origin (1, 2, 3, -2) orbit 48 minor count 2 gcd 1; exact norm list sha256 3b00e717025a418e28cb33e2a3556bcd4ff77539c35646cd75df2295109a0f1f
+origin (1, 2, 3, -3) orbit 48 minor count 2 gcd 1; exact norm list sha256 6a8ae0cb55a8bc1b77789a23ca0c66c849b79193af3ce62afb42a23eb2739b2c
+origin covered 840 orbits 25 norm counts [(2, 25)] matrix determinant check PASS
+exterior (0, 1, -1, 2, -2) orbit 24 minor count 2 gcd 1; exact norm list sha256 e49381e0f3efe0e80a71cca3a8a222541371861f43efd982a07069360da70e51
+exterior (0, 1, -1, 2, 3) orbit 48 minor count 2 gcd 1; exact norm list sha256 66b5110366071d0bd051b15f48a66714f9a031181e4d2d4830011848075dc1f8
+exterior (0, 1, 2, -1, -2) orbit 24 minor count 2 gcd 1; exact norm list sha256 5c2fd9ee83facfc35f0ce3008a09a9571459bdfedd6e81d5f051ab912b0a2dc8
+exterior (0, 1, 2, -1, 3) orbit 48 minor count 2 gcd 1; exact norm list sha256 e139aadb14994370dac0bc899356d9401ea7baba4d48cfc852007c63ae2c9f48
+exterior (0, 1, 2, -2, -1) orbit 24 minor count 2 gcd 1; exact norm list sha256 5c2fd9ee83facfc35f0ce3008a09a9571459bdfedd6e81d5f051ab912b0a2dc8
+exterior (0, 1, 2, -2, 3) orbit 48 minor count 2 gcd 1; exact norm list sha256 e139aadb14994370dac0bc899356d9401ea7baba4d48cfc852007c63ae2c9f48
+exterior (0, 1, 2, 3, -1) orbit 48 minor count 2 gcd 1; exact norm list sha256 c529bd8d707f3ab9ff4364c0f13b3d18e33d2b78d74328777b32772adeec7842
+exterior (0, 1, 2, 3, -2) orbit 48 minor count 2 gcd 1; exact norm list sha256 c529bd8d707f3ab9ff4364c0f13b3d18e33d2b78d74328777b32772adeec7842
+exterior (0, 1, 2, 3, -3) orbit 48 minor count 2 gcd 1; exact norm list sha256 020904c64bce4673e3c62b98e8993e8450970e2501f5dbac14f461769a859e57
+exterior (1, 0, -1, 2, -2) orbit 24 minor count 3 gcd 1; exact norm list sha256 d80670df419e209f52cfa0b11f396ad96ea133c4de453723c68b9ef9f56120cf
+exterior (1, 0, -1, 2, 3) orbit 48 minor count 2 gcd 1; exact norm list sha256 cc370db10da8a1b5bbfea5825b8993f5b62af22a657ca85a6ea92f7cae1e23b8
+exterior (1, 0, 2, -1, -2) orbit 24 minor count 3 gcd 1; exact norm list sha256 944f4e5fe96b9ddfed71a983918e1e6cb9e5357c14f7fed123e976a1bd4b36bf
+exterior (1, 0, 2, -1, 3) orbit 48 minor count 2 gcd 1; exact norm list sha256 c32188fc55ebf9d18cd33fa9a5b0585002b7fbd982808b59785342620df4c1ce
+exterior (1, 0, 2, -2, -1) orbit 24 minor count 2 gcd 1; exact norm list sha256 3af2103427603a8f171338ff57420c00e8b27f194a993804cbde5786bed7ec2b
+exterior (1, 0, 2, -2, 3) orbit 48 minor count 2 gcd 1; exact norm list sha256 d9c79d27386273b7e554ba7ee86907ddc3131c670eebee2585a5eb2bf2eacc2e
+exterior (1, 0, 2, 3, -1) orbit 48 minor count 2 gcd 1; exact norm list sha256 17e25571b520254bec2e940aeed7f3ba6a59bc8240d5d27b746f956a63016ebe
+exterior (1, 0, 2, 3, -2) orbit 48 minor count 2 gcd 1; exact norm list sha256 9eb79df55e59bfe86d5d60409fd169943fe4774ab088ece007fdf66ac2b6c999
+exterior (1, 0, 2, 3, -3) orbit 48 minor count 2 gcd 1; exact norm list sha256 bc70a212bfc2e0719961ce4643f43d64a35dc521d6e58a8dfc8266d627eacfcb
+exterior (1, -1, 0, 2, -2) orbit 24 minor count 3 gcd 1; exact norm list sha256 d80670df419e209f52cfa0b11f396ad96ea133c4de453723c68b9ef9f56120cf
+exterior (1, -1, 0, 2, 3) orbit 48 minor count 2 gcd 1; exact norm list sha256 cc370db10da8a1b5bbfea5825b8993f5b62af22a657ca85a6ea92f7cae1e23b8
+exterior (1, -1, 2, 0, -2) orbit 24 minor count 2 gcd 1; exact norm list sha256 2c48994253958695e382cdb257b6af02eca6de9247ae140378bd111a99d4c35e
+exterior (1, -1, 2, 0, 3) orbit 48 minor count 2 gcd 1; exact norm list sha256 9b4b233c67f9d19e1188d8aa75225d0000b7741f36f4c056812bfdd74e358f4d
+exterior (1, -1, 2, -2, 0) orbit 24 minor count 2 gcd 1; exact norm list sha256 71bf2a936cf92b3835147c7163676271c689dfd5e72794f714e80b6c5848730e
+exterior (1, -1, 2, -2, 3) orbit 48 minor count 2 gcd 1; exact norm list sha256 dd32d3b53c4b4bf7f9eb2b30195ef772471fba9132a8edd21c560f6e9f93b664
+exterior (1, -1, 2, 3, 0) orbit 48 minor count 2 gcd 1; exact norm list sha256 30e7c9935badaee1479156707877e58d6a6ddc77d062dd5b98d2f79fb721bce3
+exterior (1, -1, 2, 3, -2) orbit 48 minor count 2 gcd 1; exact norm list sha256 b126fc648f10450840e121126454b34f685ff956bd3f09d2a077f501ab61cfd3
+exterior (1, -1, 2, 3, -3) orbit 48 minor count 2 gcd 1; exact norm list sha256 58285ba895ab71d1b18352af1bc46e1aae2eda88ba262a3c33499c223fc46a0b
+exterior (1, 2, 0, -1, -2) orbit 24 minor count 3 gcd 1; exact norm list sha256 944f4e5fe96b9ddfed71a983918e1e6cb9e5357c14f7fed123e976a1bd4b36bf
+exterior (1, 2, 0, -1, 3) orbit 48 minor count 2 gcd 1; exact norm list sha256 c32188fc55ebf9d18cd33fa9a5b0585002b7fbd982808b59785342620df4c1ce
+exterior (1, 2, 0, -2, -1) orbit 24 minor count 2 gcd 1; exact norm list sha256 3af2103427603a8f171338ff57420c00e8b27f194a993804cbde5786bed7ec2b
+exterior (1, 2, 0, -2, 3) orbit 48 minor count 2 gcd 1; exact norm list sha256 d9c79d27386273b7e554ba7ee86907ddc3131c670eebee2585a5eb2bf2eacc2e
+exterior (1, 2, 0, 3, -1) orbit 48 minor count 2 gcd 1; exact norm list sha256 17e25571b520254bec2e940aeed7f3ba6a59bc8240d5d27b746f956a63016ebe
+exterior (1, 2, 0, 3, -2) orbit 48 minor count 2 gcd 1; exact norm list sha256 9eb79df55e59bfe86d5d60409fd169943fe4774ab088ece007fdf66ac2b6c999
+exterior (1, 2, 0, 3, -3) orbit 48 minor count 2 gcd 1; exact norm list sha256 bc70a212bfc2e0719961ce4643f43d64a35dc521d6e58a8dfc8266d627eacfcb
+exterior (1, 2, -1, 0, -2) orbit 24 minor count 2 gcd 1; exact norm list sha256 2c48994253958695e382cdb257b6af02eca6de9247ae140378bd111a99d4c35e
+exterior (1, 2, -1, 0, 3) orbit 48 minor count 2 gcd 1; exact norm list sha256 9b4b233c67f9d19e1188d8aa75225d0000b7741f36f4c056812bfdd74e358f4d
+exterior (1, 2, -1, -2, 0) orbit 24 minor count 2 gcd 1; exact norm list sha256 71bf2a936cf92b3835147c7163676271c689dfd5e72794f714e80b6c5848730e
+exterior (1, 2, -1, -2, 3) orbit 48 minor count 2 gcd 1; exact norm list sha256 dd32d3b53c4b4bf7f9eb2b30195ef772471fba9132a8edd21c560f6e9f93b664
+exterior (1, 2, -1, 3, 0) orbit 48 minor count 2 gcd 1; exact norm list sha256 30e7c9935badaee1479156707877e58d6a6ddc77d062dd5b98d2f79fb721bce3
+exterior (1, 2, -1, 3, -2) orbit 48 minor count 2 gcd 1; exact norm list sha256 b126fc648f10450840e121126454b34f685ff956bd3f09d2a077f501ab61cfd3
+exterior (1, 2, -1, 3, -3) orbit 48 minor count 2 gcd 1; exact norm list sha256 58285ba895ab71d1b18352af1bc46e1aae2eda88ba262a3c33499c223fc46a0b
+exterior (1, 2, -2, 0, -1) orbit 24 minor count 2 gcd 1; exact norm list sha256 798f8d09b5eece63d33aad9d1194c961a09c28084f571b334a89a14c56b63c08
+exterior (1, 2, -2, 0, 3) orbit 48 minor count 2 gcd 1; exact norm list sha256 a241e32d0a9bde50da38c7cd09853ff64baae9dedcef6d0625c3471915886e8f
+exterior (1, 2, -2, -1, 0) orbit 24 minor count 2 gcd 1; exact norm list sha256 71bf2a936cf92b3835147c7163676271c689dfd5e72794f714e80b6c5848730e
+exterior (1, 2, -2, -1, 3) orbit 48 minor count 2 gcd 1; exact norm list sha256 dd32d3b53c4b4bf7f9eb2b30195ef772471fba9132a8edd21c560f6e9f93b664
+exterior (1, 2, -2, 3, 0) orbit 48 minor count 2 gcd 1; exact norm list sha256 5f157fe638ddf91b1f4e8274d3328b5025a1c8818c87a78f7f4944a88081c37a
+exterior (1, 2, -2, 3, -1) orbit 48 minor count 2 gcd 1; exact norm list sha256 a8cc6d5d227d92b06eca39edac9efb94aecdc32a207ce25758728af4c73e9c7d
+exterior (1, 2, -2, 3, -3) orbit 48 minor count 2 gcd 1; exact norm list sha256 ad4dfbe53b399baa03e71f3c0b5f5fbc7aa69c7038abb384d4243d1bb4237778
+exterior (1, 2, 3, 0, -1) orbit 48 minor count 2 gcd 1; exact norm list sha256 eccf445561801bda3cdeee8eb2718b113acae4030dd9afc5c2d9f538147d66a3
+exterior (1, 2, 3, 0, -2) orbit 48 minor count 2 gcd 1; exact norm list sha256 3296e5b1cca10d36ab010692b7d98929e6e6452d386b0222572ab36642942941
+exterior (1, 2, 3, 0, -3) orbit 48 minor count 2 gcd 1; exact norm list sha256 3296e5b1cca10d36ab010692b7d98929e6e6452d386b0222572ab36642942941
+exterior (1, 2, 3, -1, 0) orbit 48 minor count 2 gcd 1; exact norm list sha256 a8bdde15dc4e664a79524f7352a03c81080fc3699f78389d80d25fb47f86bb3d
+exterior (1, 2, 3, -1, -2) orbit 48 minor count 2 gcd 1; exact norm list sha256 fb27cddf68f853b9a9703d577cddd007de3006f2677fd59595e46e89ff357e09
+exterior (1, 2, 3, -1, -3) orbit 48 minor count 2 gcd 1; exact norm list sha256 fb27cddf68f853b9a9703d577cddd007de3006f2677fd59595e46e89ff357e09
+exterior (1, 2, 3, -2, 0) orbit 48 minor count 2 gcd 1; exact norm list sha256 4ffb229209ba6aa7be952fb6241289e1667485f7102940756e33cde13b118070
+exterior (1, 2, 3, -2, -1) orbit 48 minor count 2 gcd 1; exact norm list sha256 7cd22ee02684d82e76848d89caf944638597f869915f04b6cc2d1b8ac03150a6
+exterior (1, 2, 3, -2, -3) orbit 48 minor count 2 gcd 1; exact norm list sha256 913bc974e35f4dc2d40cf7844a510658f8e7c7cec1a5113918bcfdc588cb45f8
+exterior (1, 2, 3, -3, 0) orbit 48 minor count 2 gcd 1; exact norm list sha256 4ffb229209ba6aa7be952fb6241289e1667485f7102940756e33cde13b118070
+exterior (1, 2, 3, -3, -1) orbit 48 minor count 2 gcd 1; exact norm list sha256 7cd22ee02684d82e76848d89caf944638597f869915f04b6cc2d1b8ac03150a6
+exterior (1, 2, 3, -3, -2) orbit 48 minor count 2 gcd 1; exact norm list sha256 913bc974e35f4dc2d40cf7844a510658f8e7c7cec1a5113918bcfdc588cb45f8
+exterior covered 2520 orbits 60 norm counts [(2, 56), (3, 4)] matrix determinant check PASS

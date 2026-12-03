@@ -1,0 +1,10 @@
+fixed global moments 7 and 6, unit leading coefficients
+weak-four cubic resultant degrees: 65 60 55
+weak-four raw norm 1 digits 415 SHA256 38b9c392cdb7c545a6be56d60c5ebb0733025d2e1d159764cf141fd67b4daede
+weak-four raw norm 2 digits 402 SHA256 8868ad59ba6f9955f4ce3eaabeaaf787ea885e32fd1cf006089afdd19b838ea5
+weak-four raw norm 3 digits 413 SHA256 0dd957ad74f2af155dce8a8b19873c292e03022537dfd3e02bf3d40d6adcfc3b
+weak-four gcd 2^179 3^118 5^44 11^60 13^50
+weak-five raw norm 1 digits 38 SHA256 4e1ff6e851b888d015f23ef2cff231fdc4ea4c43ab9555acc82ed1a20607247d
+weak-five raw norm 2 digits 36 SHA256 9baa2505cd2f74ecbd6ae40221e754f538e4e93881670fec5162473bda386c9d
+weak-five gcd 3^6 11^4 13^2
+OK: two low-degree scalar packets excluded over every 16!-paid field

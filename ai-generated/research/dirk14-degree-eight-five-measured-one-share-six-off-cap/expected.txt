@@ -1,0 +1,1 @@
+One shared physical column: exact at-origin Vandermonde and original two-off ratio.

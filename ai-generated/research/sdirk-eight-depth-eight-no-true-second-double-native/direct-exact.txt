@@ -1,0 +1,2 @@
+symbolic original four-stage matrices: both clock equations, both physical tap residuals, exact pole and separation verified
+exact rational tap reconstructions, including both signs and zero-adjacent-tap boundary: 720

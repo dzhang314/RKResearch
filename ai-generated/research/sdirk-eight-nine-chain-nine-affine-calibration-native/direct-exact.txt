@@ -1,0 +1,5 @@
+phase 1 degree 3 : nine direct cardinal moment integrals, all 36 affine coordinates, 72 transitions, 30 finite moments and six weighted opening tests verified; a vanishing late weight preserves all checks.
+phase 1 degree 12 : nine direct cardinal moment integrals, all 36 affine coordinates, 72 transitions, 30 finite moments and six weighted opening tests verified; a vanishing late weight preserves all checks.
+phase 2 degree 3 : nine direct cardinal moment integrals, all 36 affine coordinates, 72 transitions, 30 finite moments and six weighted opening tests verified; a vanishing late weight preserves all checks.
+phase 2 degree 12 : nine direct cardinal moment integrals, all 36 affine coordinates, 72 transitions, 30 finite moments and six weighted opening tests verified; a vanishing late weight preserves all checks.
+All four scalar algebras checked in original coefficient arithmetic; the eighth discrepancy is free, not set to zero.

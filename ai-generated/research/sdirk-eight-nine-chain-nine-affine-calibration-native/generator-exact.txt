@@ -1,0 +1,4 @@
+phase 1 degree 3 : 36 affine representatives, 63 nontrivial stored powers, 72 transition, 30 moment and 6 original weighted-opening checks; bytes 31318 max bits/slots 323 4
+phase 1 degree 12 : 36 affine representatives, 63 nontrivial stored powers, 72 transition, 30 moment and 6 original weighted-opening checks; bytes 49833 max bits/slots 436 11
+phase 2 degree 3 : 36 affine representatives, 63 nontrivial stored powers, 72 transition, 30 moment and 6 original weighted-opening checks; bytes 28378 max bits/slots 206 4
+phase 2 degree 12 : 36 affine representatives, 63 nontrivial stored powers, 72 transition, 30 moment and 6 original weighted-opening checks; bytes 41606 max bits/slots 294 11

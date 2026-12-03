@@ -1,0 +1,3 @@
+separate actual paired marks 0 and 1 give the stated signed old and terminal spikes
+actual old-node derivative p'(z)P(z) uses the exact divided kernel, without dividing by old mass
+positive X Radau, exact degree-ten division at center, weight 64/525

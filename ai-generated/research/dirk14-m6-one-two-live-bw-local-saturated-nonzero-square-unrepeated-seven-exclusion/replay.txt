@@ -1,0 +1,10 @@
+dirk14-m6-one-two-live-bw-local-saturated-nonzero-square-first-repeat-through-sixth-exclusion 6
+dirk14-m6-matching-affine-reciprocal-propagation 6
+dirk14-m6-one-two-live-bw-local-saturated-nonzero-square-h0-complete 6
+dirk14-m6-one-two-live-bw-affine-h2-charged-zero-seventh-exclusion 6
+dirk14-m6-one-two-live-bw-affine-h2-regular-seventh-exclusion 6
+Verified 5 direct mathematical endpoint manifests and all entries.
+dirk14-m6-one-two-live-bw-local-saturated-nonzero-square-h0-complete 0e6131806d2dd994c55ffb62616197e87c03d319216d3e010f8b88df1d080329
+dirk14-m6-one-two-live-bw-affine-h2-charged-zero-seventh-exclusion 92da5ea46101c5f4abdf05d958e5e3b1f8d7155369a57ba2288d8f24cd924239
+dirk14-m6-one-two-live-bw-affine-h2-regular-seventh-exclusion 85aa4c04d0f49e1377e86fe0d8159525619ec81cd326d4c0955b9b606152a77e
+Original marked nonzero-square chart cannot have an unrepeated seven-event prefix.

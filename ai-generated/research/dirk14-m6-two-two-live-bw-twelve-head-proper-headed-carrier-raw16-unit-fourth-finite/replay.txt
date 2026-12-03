@@ -1,0 +1,8 @@
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-third-contact 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-retained-root-tail 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-shared-four-amplitudes 6
+dirk14-m6-two-two-live-bw-twelve-head-headed-formal-early-headed-carrier 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-retained-root-raw15-fourth-window 6
+Verified 5 direct mathematical endpoint manifests and all entries.
+Actual unit ψ interpolation, two fourth-clock roots per embedding, exact guarded quadratic determinant.
+Common affine scale: nonzero exterior-amplitude and collinearity constant norms; at most 32 tuples per a*.

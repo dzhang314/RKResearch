@@ -1,0 +1,3 @@
+phase 1 : three original spacing minors, 2 moments, complete 12 padded rows. Packed bound bits 258 2058
+phase 2 : three original spacing minors, 2 moments, complete 12 padded rows. Packed bound bits 237 1887
+Compared 20 native sources to the original-certificate plan.

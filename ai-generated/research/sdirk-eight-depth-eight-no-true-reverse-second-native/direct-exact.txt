@@ -1,0 +1,3 @@
+literal signed four-row matrix: D1, both true clocks, both residuals, weight and two tap minors verified
+original irreducible cubic E=0: both receiving-coordinate weights zero, both feeds nonzero; R is a unit
+neither end doubled first: attainable central cover [(3, 3), (3, 4), (4, 3), (4, 4)] ; remaining tight pairs [(3, 5), (5, 3)]

@@ -1,0 +1,1 @@
+prime 103 split degree 4, full cofactor degree and unit own-stop gcds: 840

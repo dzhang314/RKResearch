@@ -1,0 +1,1 @@
+True defects, primitive determinant and 420 literal earlier-input masks replay exactly.

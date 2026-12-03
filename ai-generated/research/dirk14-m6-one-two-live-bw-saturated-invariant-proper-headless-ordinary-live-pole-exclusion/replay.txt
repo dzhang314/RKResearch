@@ -1,0 +1,7 @@
+dirk14-m6-one-two-live-bw-all-head-count-profiles 6
+dirk14-m6-one-two-live-bw-saturated-invariant-no-headed-pole-exclusion 6
+dirk14-m6-one-two-live-bw-local-cubic-support-fibres 6
+dirk-compensated-reverse-weighted-third-zero-diagonal 4
+Verified 4 direct mathematical endpoint manifests and all entries.
+dirk14-m6-one-two-live-bw-saturated-invariant-no-headed-pole-exclusion 7f3a708e718d518ad9b33d187b9b8f7d62f25d917e4510c18d6267f0d890fbbb
+Low-silent third: exact factor at 45 signed evaluation places, with both primitives zero in the normalized exception.

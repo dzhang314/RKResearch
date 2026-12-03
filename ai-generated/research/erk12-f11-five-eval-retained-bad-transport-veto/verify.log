@@ -1,0 +1,9 @@
+head 0,-1 retained bad 7: K/marked resultant -; double-root resultant +
+head 0,-1 retained bad 8: K/marked resultant -; double-root resultant +
+head 0,1 retained bad 7: K/marked resultant -; double-root resultant +
+head 0,1 retained bad 8: K/marked resultant +; double-root resultant +
+head 1,-1 retained bad 7: K/marked resultant +; double-root resultant +
+head 1,-1 retained bad 8: K/marked resultant -; double-root resultant +
+head 1,1 retained bad 7: K/marked resultant +; double-root resultant +
+head 1,1 retained bad 8: K/marked resultant -; double-root resultant +
+direct retained pure and paired reads force zero; exact Bezout gives the opposite guarded residual

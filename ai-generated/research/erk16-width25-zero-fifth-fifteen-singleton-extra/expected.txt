@@ -1,0 +1,2 @@
+monic beta degree seven: exact differential identity and paid nonzero endpoints
+paid four-row ordinary Gram and weight-X cubic Gram; cubic X^3-12X^2/7+6X/7-4/35

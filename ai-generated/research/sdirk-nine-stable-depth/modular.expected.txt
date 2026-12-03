@@ -1,0 +1,2 @@
+{"modulus":1009,"stages":488,"orderConditions":486,"orderTenChainDefect":140,"stabilityNumerator":[1,300,94,897,856,691,342,250,839,342,3,0]}
+{"modulus":1013,"stages":488,"orderConditions":486,"orderTenChainDefect":906,"stabilityNumerator":[1,909,844,496,8,759,263,758,831,657,3,0]}

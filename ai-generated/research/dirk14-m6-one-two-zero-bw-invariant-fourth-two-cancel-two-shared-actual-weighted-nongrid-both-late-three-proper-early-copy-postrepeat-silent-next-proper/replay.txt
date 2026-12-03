@@ -1,0 +1,10 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-early-copy-no-through-p-nonzero-brackets 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-early-copy-no-exterior-silent-next-proper 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-fourth-copy-no-prior-clock-locus 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-two-exterior-ingress 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-short 6
+Verified 5 direct mathematical endpoint manifests and all entries.
+202751 360 ordered proper quadruples, 720 complete exterior degrees; unit guard products: 101414 32765 173881 106261 105667 69696 43606
+202751 three earlier slots, products of all three unit padded contact norms: [[160008, 27787, 38961], [124813, 70585, 41944], [144292, 146312, 70376]]
+202987 360 ordered proper quadruples, 720 complete exterior degrees; unit guard products: 164734 30009 11149 201626 155056 26199 28749
+202987 three earlier slots, products of all three unit padded contact norms: [[44962, 95681, 202414], [179465, 162430, 14416], [182770, 129459, 131188]]

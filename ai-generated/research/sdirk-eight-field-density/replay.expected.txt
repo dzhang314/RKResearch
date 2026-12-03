@@ -1,0 +1,14 @@
+{"p":31,"root":[11,17,4],"correction":[15,15,29],"lifted":[476,482,903],"diagonal":[28,20,27],"first":{"checks":200,"chainDefect":25},"second":{"checks":200,"chainDefect":397}}
+{"p":43,"root":[26,11,31],"correction":[28,27,37],"lifted":[1230,1172,1622],"diagonal":[30,36,31],"first":{"checks":200,"chainDefect":37},"second":{"checks":200,"chainDefect":1241}}
+{"p":83,"root":[45,69,3],"correction":[2,5,66],"lifted":[211,484,5481],"diagonal":[54,7,57],"first":{"checks":200,"chainDefect":8},"second":{"checks":200,"chainDefect":1668}}
+{"p":103,"root":[57,15,70],"correction":[18,12,1],"lifted":[1911,1251,173],"diagonal":[87,73,62],"first":{"checks":200,"chainDefect":14},"second":{"checks":200,"chainDefect":5061}}
+{"p":113,"root":[13,35,32],"correction":[19,83,6],"lifted":[2160,9414,710],"diagonal":[65,54,93],"first":{"checks":200,"chainDefect":111},"second":{"checks":200,"chainDefect":9942}}
+{"p":127,"root":[57,39,25],"correction":[115,102,17],"lifted":[14662,12993,2184],"diagonal":[103,18,26],"first":{"checks":200,"chainDefect":5},"second":{"checks":200,"chainDefect":8133}}
+{"p":137,"root":[10,24,13],"correction":[135,73,108],"lifted":[18505,10025,14809],"diagonal":[1,35,70],"first":{"checks":200,"chainDefect":47},"second":{"checks":200,"chainDefect":1554}}
+{"p":139,"root":[26,132,24],"correction":[72,48,39],"lifted":[10034,6804,5445],"diagonal":[49,96,112],"first":{"checks":200,"chainDefect":47},"second":{"checks":200,"chainDefect":17839}}
+{"p":149,"root":[63,103,81],"correction":[48,88,77],"lifted":[7215,13215,11554],"diagonal":[63,140,142],"first":{"checks":200,"chainDefect":41},"second":{"checks":200,"chainDefect":7938}}
+{"p":193,"root":[88,140,97],"correction":[114,4,185],"lifted":[22090,912,35802],"diagonal":[50,189,87],"first":{"checks":200,"chainDefect":64},"second":{"checks":200,"chainDefect":35769}}
+{"p":199,"root":[168,11,86],"correction":[33,158,141],"lifted":[6735,31453,28145],"diagonal":[76,50,175],"first":{"checks":200,"chainDefect":12},"second":{"checks":200,"chainDefect":9166}}
+{"p":211,"root":[126,187,0],"correction":[166,75,174],"lifted":[35152,16012,36714],"diagonal":[13,34,158],"first":{"checks":200,"chainDefect":33},"second":{"checks":200,"chainDefect":2354}}
+{"p":233,"root":[190,187,80],"correction":[163,89,39],"lifted":[38169,20924,9167],"diagonal":[48,181,192],"first":{"checks":200,"chainDefect":179},"second":{"checks":200,"chainDefect":49808}}
+{"p":257,"root":[22,112,11],"correction":[100,84,190],"lifted":[25722,21700,48841],"diagonal":[46,199,244],"first":{"checks":200,"chainDefect":174},"second":{"checks":200,"chainDefect":37953}}

@@ -1,0 +1,1 @@
+Identical literal column gate: 720 live original fourth-row pivots and failures.

@@ -1,0 +1,12 @@
+dirk14-m6-one-two-original-three-carrier-necessity 6
+dirk14-m6-one-two-original-three-carrier-retained-data 6
+dirk14-m6-one-two-original-three-carrier-off-pole-charged-exclusion 6
+dirk14-m6-one-two-original-three-carrier-off-pole-clean-exclusion 6
+dirk14-m6-one-two-original-three-carrier-common-pole-exclusion 6
+Verified 5 direct mathematical endpoint manifests and all entries.
+Canonical exact receipt: dirk14-m6-one-two-original-three-carrier-necessity
+Canonical exact receipt: dirk14-m6-one-two-original-three-carrier-retained-data
+Canonical exact receipt: dirk14-m6-one-two-original-three-carrier-off-pole-charged-exclusion
+Canonical exact receipt: dirk14-m6-one-two-original-three-carrier-off-pole-clean-exclusion
+Canonical exact receipt: dirk14-m6-one-two-original-three-carrier-common-pole-exclusion
+Original real DIRK14 M6 (1,2) width 19 exhausted; no unrestricted floor claim.

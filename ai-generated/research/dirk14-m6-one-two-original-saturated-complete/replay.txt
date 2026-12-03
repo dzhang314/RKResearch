@@ -1,0 +1,19 @@
+dirk14-m6-one-two-original-nonlocal-complete 5
+dirk14-m6-one-two-live-bw-local-saturated-escaping-complete 6
+dirk14-m6-one-two-live-bw-saturated-invariant-no-headed-pole-exclusion 6
+dirk14-m6-one-two-live-bw-saturated-invariant-proper-headless-complete 6
+dirk14-m6-one-two-live-bw-saturated-invariant-nonformal-headed-pole-exclusion 6
+dirk14-m6-one-two-live-bw-saturated-invariant-headed-origin-pole-exclusion 6
+dirk14-m6-one-two-live-bw-saturated-invariant-headed-unit-pole-exclusion 6
+dirk14-m6-one-two-live-bw-saturated-invariant-headed-proper-pole-pure-first-or-silent-exclusion 6
+dirk14-m6-one-two-live-bw-saturated-invariant-headed-proper-pole-ordinary-first-exclusion 6
+dirk14-m6-one-two-live-bw-local-invariant-fourth-complete 5
+Verified 10 direct mathematical endpoint manifests and all entries.
+Canonical exact invariant receipt: dirk14-m6-one-two-live-bw-saturated-invariant-no-headed-pole-exclusion
+Canonical exact invariant receipt: dirk14-m6-one-two-live-bw-saturated-invariant-proper-headless-complete
+Canonical exact invariant receipt: dirk14-m6-one-two-live-bw-saturated-invariant-nonformal-headed-pole-exclusion
+Canonical exact invariant receipt: dirk14-m6-one-two-live-bw-saturated-invariant-headed-origin-pole-exclusion
+Canonical exact invariant receipt: dirk14-m6-one-two-live-bw-saturated-invariant-headed-unit-pole-exclusion
+Canonical exact invariant receipt: dirk14-m6-one-two-live-bw-saturated-invariant-headed-proper-pole-pure-first-or-silent-exclusion
+Canonical exact invariant receipt: dirk14-m6-one-two-live-bw-saturated-invariant-headed-proper-pole-ordinary-first-exclusion
+Original M6 (1,2) f5=4 exhausted; f5=3 escaping remains separate.

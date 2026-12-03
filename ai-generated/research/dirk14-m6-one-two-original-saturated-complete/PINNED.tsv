@@ -1,0 +1,11 @@
+packet	manifest_sha256
+dirk14-m6-one-two-original-nonlocal-complete	87ba8ae16e7d69ffeb34ed04571b43ec30661eb636e346336939e197c306aaa5
+dirk14-m6-one-two-live-bw-local-saturated-escaping-complete	cbba0b0c3b52cfcdea9b938d6f29e860c628d57340ea601d51f5fd8035f0e85a
+dirk14-m6-one-two-live-bw-saturated-invariant-no-headed-pole-exclusion	291752dfafd80c2fc4a66f1401b9cb50ff83d506858b9fbb836a04c30c123a36
+dirk14-m6-one-two-live-bw-saturated-invariant-proper-headless-complete	8433d38567e838543a0902d2122f804b0736fd40b713a132f4f29b5671861f97
+dirk14-m6-one-two-live-bw-saturated-invariant-nonformal-headed-pole-exclusion	ad76e83ce42840ad7c2b08602ed323333a711ed604ae89b04c9ba067eaf92e81
+dirk14-m6-one-two-live-bw-saturated-invariant-headed-origin-pole-exclusion	0bdfee70c0622ece2164939f81b08c57c9e495fc7bde4131bef7750256a1517e
+dirk14-m6-one-two-live-bw-saturated-invariant-headed-unit-pole-exclusion	b6bf67829c1c3e303cda5b83b00c128d4dfb64af738a9c03be51fa426beb0892
+dirk14-m6-one-two-live-bw-saturated-invariant-headed-proper-pole-pure-first-or-silent-exclusion	5d976f634f54ea8e686d466c6f0866dac9f79c0278f0d1658e15e0793584800f
+dirk14-m6-one-two-live-bw-saturated-invariant-headed-proper-pole-ordinary-first-exclusion	532b3365486bc948452304195db33176f4df6c57352da4fb689fe77a9b49699e
+dirk14-m6-one-two-live-bw-local-invariant-fourth-complete	25bd0fec8c313aba1e1ea07788b8ddcf02bbbb90715df1d50eac2cfd46b55e5c

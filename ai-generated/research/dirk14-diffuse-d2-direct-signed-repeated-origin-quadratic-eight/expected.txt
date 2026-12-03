@@ -1,0 +1,5 @@
+Exact eighth quartic root in (.28893,.28894) and scale sextic root in (.59908,.59909).
+13 scalar labels in [0,1], gaps > .04; both physical origin shares and all individual weights > .0004 in magnitude.
+Original 14 scalar moments and 10 B2-mark moments; scalar order-15 defect sign: 1
+All 80 original signed raw comparisons pass, including degree-six scalar on the eighth.
+No projected high closure, old orientation, forward restoration, or upper bound.

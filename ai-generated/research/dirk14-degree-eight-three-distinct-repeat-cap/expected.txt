@@ -1,0 +1,3 @@
+The actual null scalar quartic has a degree-five primitive with its live proper double-zero test.
+All three multiplicity patterns have exactly the three masked vertical directions.
+The six proper padded reads and the eight-pool/old-matching degree counts pass.

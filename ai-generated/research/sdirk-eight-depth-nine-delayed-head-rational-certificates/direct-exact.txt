@@ -1,0 +1,5 @@
+u 1 d 3 : 37 independent integer polynomial Bezout identities; 21 binomial moment equations, 15 strict taps, two augmented 5x5 determinants, two nodal integrals and 33 inverse products exact. All 16 linear fourth-word residuals vanish.
+u 1 d 12 : 37 independent integer polynomial Bezout identities; 21 binomial moment equations, 15 strict taps, two augmented 5x5 determinants, two nodal integrals and 33 inverse products exact. All 16 linear fourth-word residuals vanish.
+u 2 d 3 : 34 independent integer polynomial Bezout identities; 21 binomial moment equations, 15 strict taps, two augmented 5x5 determinants, two nodal integrals and 33 inverse products exact. All 16 linear fourth-word residuals vanish.
+u 2 d 12 : 34 independent integer polynomial Bezout identities; 21 binomial moment equations, 15 strict taps, two augmented 5x5 determinants, two nodal integrals and 33 inverse products exact. All 16 linear fourth-word residuals vanish.
+Four entire original fibre algebras; independent audit computed no new inverse or GCD, linear solve, primes or selected roots.

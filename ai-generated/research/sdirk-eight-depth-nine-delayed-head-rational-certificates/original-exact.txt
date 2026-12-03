@@ -1,0 +1,7 @@
+lost ratio 1 single original S(g,u) degree 30 origin order 12 other factors 3^2 and 12^1
+u 1 deg f 3 deg opposite 2 full rank 6 : both original cubics zero; 33 explicit units; 37 original polynomial Bezout identities.
+u 1 deg f 12 deg opposite 1 full rank 12 : both original cubics zero; 33 explicit units; 37 original polynomial Bezout identities.
+lost ratio 2 single original S(g,u) degree 42 origin order 24 other factors 3^2 and 12^1
+u 2 deg f 3 deg opposite 2 full rank 6 : both original cubics zero; 33 explicit units; 34 original polynomial Bezout identities.
+u 2 deg f 12 deg opposite 1 full rank 12 : both original cubics zero; 33 explicit units; 34 original polynomial Bezout identities.
+Original characteristic-zero witnesses matched exactly for the whole four algebras; no residue choices.

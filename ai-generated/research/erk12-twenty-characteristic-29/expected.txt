@@ -1,0 +1,3 @@
+mod 29: 20 strict stages, 7813 exact rooted conditions, order-13 chain defect 15
+mod 841: 20 strict stages, 7813 exact rooted conditions, order-13 chain defect 421
+Both reconstructed literal tableaux match their CSVs.

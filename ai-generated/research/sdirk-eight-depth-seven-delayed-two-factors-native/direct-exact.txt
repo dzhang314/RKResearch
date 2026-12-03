@@ -1,0 +1,5 @@
+direct polynomial integration: 117 original rational diagonal slices, 8 delayed corners per slice, all agree with literal Lean data
+all 117 full affine minor identities hold; determinant degree at most 116 before cancellation, right side degree 82
+Sturm d7: variations (-infinity,0,+infinity) (5, 5, 2) negative/positive distinct roots (0, 3)
+Sturm d28: variations (-infinity,0,+infinity) (19, 19, 9) negative/positive distinct roots (0, 10)
+disjoint, squarefree degree-7 and degree-28 roots: exactly 13 real diagonal candidates, all positive; no existence claim

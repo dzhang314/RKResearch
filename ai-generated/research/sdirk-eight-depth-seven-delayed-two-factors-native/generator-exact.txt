@@ -1,0 +1,2 @@
+literal root-factorial corner polynomials 8; bilateral rows diagonal degrees [[10, 11, 11, 12], [16, 17, 17, 18], [16, 17, 17, 18]]
+original signed minors: degrees 43 42 42 41; exact degree-82 identity −5800621768704 g^12 L^4 d7^2 d28

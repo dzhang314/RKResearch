@@ -1,0 +1,31 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+RKCert/ReviewedNative/GradedProducts.lean:21:37: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+'RKResearch.Certified.GradedPathHeight.Wedges.column_pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.GradedPathHeight.Wedges.row_pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.GradedPathHeight.Wedges.skew_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.Delayed.physical_delayed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.Delayed.two_original_delays' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.Delayed.true_corners' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.Delayed.Bank.row_identity' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.Delayed.Bank.row_clock' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.SmallProjectiveCubicCut.Segre.affine_minors' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.Delayed.Bank.exact82' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.Delayed.Bank.two_factors_at_fixed_sites' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.Delayed.Bank.depth_seven_two_factors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

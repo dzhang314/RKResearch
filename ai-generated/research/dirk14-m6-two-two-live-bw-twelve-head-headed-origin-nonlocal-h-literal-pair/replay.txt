@@ -1,0 +1,7 @@
+dirk14-m6-two-two-live-bw-twelve-head-headed-origin-nonlocal-h-shared-raw-five 6
+dirk14-m6-two-two-live-bw-twelve-head-headed-origin-nonlocal-h-next-clock 6
+dirk14-m6-two-two-live-bw-twelve-head-headed-origin-nonlocal-h-raw-four 6
+dirk14-m6-two-two-live-bw-twelve-head-headed-formal-jacobi-prefix 6
+dirk14-m6-two-two-live-bw-gram-formal-clean-profile 6
+Verified 5 direct mathematical endpoint manifests and all entries.
+16 exact signed nondegenerate cubic-moment controls and opposite raw pair normalization.

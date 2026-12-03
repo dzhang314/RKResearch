@@ -1,0 +1,6 @@
+leaf-graft original old-six low rank [[][][][][]] [[[[]]][][]] [-4.678456256754639295e-7 +/- 4.29e-26]
+leaf-graft actual size-seven rank ('[[][][][][][]]', '[[[][][][][]]]', 0, 1) [-4.190490725359691477e-11 +/- 4.60e-30]
+leaf-graft 1205 through ten; size eleven 1842 separated failures 758 [[[[[[[[[[[]]]]]]]]]]] [2.305023328859136242811e-5 +/- 4.47e-27]
+multisets original old-six low rank [[][][][][]] [[[[]]][][]] [-4.678456256754639295e-7 +/- 4.29e-26]
+multisets actual size-seven rank ('[[][][][][][]]', '[[[][][][][]]]', 0, 1) [-4.190490725359691477e-11 +/- 4.60e-30]
+multisets 1205 through ten; size eleven 1842 separated failures 758 [[[[[[[[[[[]]]]]]]]]]] [2.305023328859136242811e-5 +/- 4.47e-27]

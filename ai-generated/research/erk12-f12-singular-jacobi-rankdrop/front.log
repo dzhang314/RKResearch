@@ -1,0 +1,32 @@
+signed scalar isolations h, rho/u/x, theta, with exact R4 factor and two primitive contacts
+h, t, theta, rho, u, x [0.0848880518607165351 +/- 3.61e-20] [-2.21138287488367236 +/- 3.81e-18] [2.22105365720788365 +/- 1.67e-18] [0.0545021364435116536 +/- 1.30e-20] [0.434839449970297169 +/- 2.36e-19] [0.806929340330580068 +/- 4.37e-19]
+actual donor determinant [-1.2692238888097927 +/- 4.36e-17] F9 two pivots [-170.40957523612558 +/- 3.17e-15] [26827.156956634106 +/- 3.06e-13]
+both contact pulls and literal Lstar=K6-X J5 low image
+Lh true high blind contrast [-1.6993248307821971 +/- 1.60e-18] old moment epsilon [1.0511374147737784e-7 +/- 1.02e-24]
+six actual scalar old labels 0 [0.0545021364435117 +/- 4.65e-17] [0.434839449970297 +/- 1.70e-16] [0.806929340330580 +/- 6.85e-17] [0.915111948139283 +/- 4.65e-16] [0.0848880518607165 +/- 3.51e-17]
+0 leaf-graft 37 original rooted inputs, source minor [[][][][][]] [[[[]]][][]] [1.59078225913612092e-6 +/- 4.17e-25]
+0 multisets 37 original rooted inputs, source minor [[][][][][]] [[[[]]][][]] [1.59078225913612092e-6 +/- 4.17e-25]
+signed scalar isolations h, rho/u/x, theta, with exact R4 factor and two primitive contacts
+h, t, theta, rho, u, x [0.265575603264642893 +/- 9.82e-20] [-1.96346104701156590 +/- 1.84e-18] [2.38303768610232841 +/- 3.26e-18] [0.419180874007502538 +/- 3.21e-21] [0.145050456263670435 +/- 3.46e-19] [0.664805320005035822 +/- 4.20e-19]
+actual donor determinant [-0.010384997656206150 +/- 1.98e-19] F9 two pivots [-0.099501372634610458 +/- 1.89e-19] [-0.010921202690135386 +/- 1.15e-19]
+both contact pulls and literal Lstar=K6-X J5 low image
+Lh true high blind contrast [0.050500106549037284 +/- 1.73e-19] old moment epsilon [1.0511374147737784e-7 +/- 1.02e-24]
+six actual scalar old labels 0 [0.419180874007503 +/- 4.63e-16] [0.145050456263670 +/- 4.36e-16] [0.664805320005036 +/- 1.79e-16] [0.734424396735357 +/- 1.07e-16] [0.265575603264643 +/- 1.07e-16]
+1 leaf-graft 37 original rooted inputs, source minor [[][][][][]] [[[[]]][][]] [-1.79770976851313316e-7 +/- 4.79e-25]
+1 multisets 37 original rooted inputs, source minor [[][][][][]] [[[[]]][][]] [-1.79770976851313316e-7 +/- 4.79e-25]
+signed scalar isolations h, rho/u/x, theta, with exact R4 factor and two primitive contacts
+h, t, theta, rho, u, x [0.734424396735357107 +/- 9.82e-20] [-1.21651318969730225 +/- 3.94e-18] [0.794650136734649128 +/- 2.68e-19] [0.220838540176111027 +/- 1.16e-19] [0.0892295540650283742 +/- 4.01e-20] [0.640869492191519959 +/- 4.85e-19]
+actual donor determinant [0.039238263662780181 +/- 1.22e-19] F9 two pivots [5.5583218742592744 +/- 3.94e-17] [-0.14620470731968350 +/- 2.46e-18]
+both contact pulls and literal Lstar=K6-X J5 low image
+Lh true high blind contrast [0.011530770335790551 +/- 3.96e-19] old moment epsilon [1.0511374147737784e-7 +/- 1.02e-24]
+six actual scalar old labels 0 [0.220838540176111 +/- 2.72e-17] [0.0892295540650284 +/- 2.58e-17] [0.640869492191520 +/- 4.06e-17] [0.265575603264643 +/- 1.07e-16] [0.734424396735357 +/- 1.07e-16]
+2 leaf-graft 37 original rooted inputs, source minor [[][][][][]] [[[[]]][][]] [-4.67845625675463930e-7 +/- 4.58e-25]
+2 multisets 37 original rooted inputs, source minor [[][][][][]] [[[[]]][][]] [-4.67845625675463930e-7 +/- 4.58e-25]
+signed scalar isolations h, rho/u/x, theta, with exact R4 factor and two primitive contacts
+h, t, theta, rho, u, x [0.915111948139283465 +/- 6.41e-20] [-0.956863933070593477 +/- 4.39e-19] [0.220346213285594267 +/- 1.18e-19] [0.0715029720227944021 +/- 1.47e-20] [0.0297662281999210389 +/- 1.88e-20] [0.770706680987161501 +/- 3.71e-19]
+actual donor determinant [1.7263798323315838 +/- 1.91e-17] F9 two pivots [87.532675540277219 +/- 2.48e-16] [-0.61269886350924155 +/- 2.71e-19]
+both contact pulls and literal Lstar=K6-X J5 low image
+Lh true high blind contrast [0.00062041486278920810 +/- 3.58e-21] old moment epsilon [1.0511374147737784e-7 +/- 1.02e-24]
+six actual scalar old labels 0 [0.0715029720227944 +/- 2.10e-18] [0.0297662281999210 +/- 3.90e-17] [0.770706680987162 +/- 4.99e-16] [0.0848880518607165 +/- 3.51e-17] [0.915111948139283 +/- 4.65e-16]
+3 leaf-graft 37 original rooted inputs, source minor [[][][][][]] [[[[]]][][]] [-3.01455466833216668e-8 +/- 3.99e-26]
+3 multisets 37 original rooted inputs, source minor [[][][][][]] [[[[]]][][]] [-3.01455466833216668e-8 +/- 3.99e-26]

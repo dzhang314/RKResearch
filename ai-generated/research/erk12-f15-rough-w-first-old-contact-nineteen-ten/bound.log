@@ -1,0 +1,5 @@
+three original exact low gates; radius 1e-97, outward move < 1e-141, Lipschitz < 1e-63
+eleven distinct scalar labels, separation >.006, literal a=u; all required physical pivots >1e-11
+actual paired independence delta / rho K9 [0.0334801876832751907 +/- 4.71e-21] [-3.54363973553342971e-8 +/- 3.70e-26]
+actual extra nodal and safe-affine guards [-1.61821624080298503e-6 +/- 2.96e-24] [-3.42054410144073985e-10 +/- 4.83e-28]
+actual old-head x/y pivot [-0.000439942149567185541 +/- 2.07e-22] ; z and release [0.841048079169728822 +/- 4.08e-19] [-0.0403283077125971833 +/- 2.26e-20]

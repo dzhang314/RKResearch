@@ -1,0 +1,3 @@
+Exact marked square after two distinct shared proper rows and the first unequal triple return.
+Exact marked square for the third distinct shared proper row before an unequal triple return.
+Every applicable ordered Lobatto triple, quadruple, and short pure hull is strictly guarded by the exact split test.

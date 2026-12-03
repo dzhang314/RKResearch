@@ -1,0 +1,12 @@
+dirk14-m6-one-two-live-bw-local-saturated-escaping-signed-square 5
+dirk14-m6-one-two-live-bw-local-two-carrier-charged-third-h3 6
+dirk14-m6-one-two-live-bw-local-cubic-support-fibres 6
+dirk14-m6-one-two-live-bw-local-cubic-ordinary-supported-reverse-charge 6
+dirk14-m6-one-two-live-bw-nonlocal-unsaturated-escaping-four-earlier-exclusion 7
+dirk14-m6-one-two-live-bw-local-two-carrier-charged-third-h2-constant 6
+dirk-compensated-reverse-weighted-fourth-cardinal-exclusion 6
+Verified 7 direct mathematical endpoint manifests and all entries.
+2591: h=2 all 6 fixed ordered choices, degrees (55, 44, 72), lead products (2540, 1153, 1693), low checks (2183, 2210, 1021); triple gcd 1.
+2591: h=3 all 30 fixed ordered choices, degrees (30, 32, 50), lead products (679, 27, 1182), low checks (575, 872, 406); triple gcd 1.
+202751: h=2 all 6 fixed ordered choices, degrees (55, 44, 72), lead products (200586, 37174, 134173), low checks (91587, 76929, 4108); triple gcd 1.
+202751: h=3 all 30 fixed ordered choices, degrees (30, 32, 50), lead products (105721, 29435, 159959), low checks (77101, 67289, 62693); triple gcd 1.

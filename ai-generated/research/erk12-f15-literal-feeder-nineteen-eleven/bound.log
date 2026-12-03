@@ -1,0 +1,6 @@
+outward raw upper bounds [4.345467209e-226 +/- 3.83e-236] [4.787737056e-112 +/- 8.02e-123]
+six original lower+high and nodal exactness equations; exact radius 1e-140, move < 1e-215, contraction < 1e-105
+rho,e,w,a,u/rho,y/rho [0.07089213007290763255 +/- 4.99e-21] [0.8121981780831998679 +/- 3.41e-21] [0.4676861617133094326 +/- 2.31e-20] [0.8083371838210336999 +/- 1.31e-20] [3.851766609490922774 +/- 4.30e-19] [8.299779909150956886 +/- 1.08e-19]
+derived rough z, raw b, original y tap, lower amplitude [0.00699389266054641091 +/- 4.74e-21] [0.872224789214022467 +/- 3.92e-19] [0.954115791685233524 +/- 3.56e-19] [-3.36366507730364459e-5 +/- 1.90e-23]
+three original high taps [-0.02612422270158752 +/- 8.05e-19] [-0.001253866330368163 +/- 3.09e-19] [0.002359272269338070 +/- 8.89e-20]
+all 11 distinct scalar sites interior except endpoints, gap > .0038, gates > 1.77e-6

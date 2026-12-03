@@ -1,0 +1,4 @@
+Original monic Jacobi moments, norms and the second-kind Wronskian verified exactly.
+The original cross-product primitive integral equals the short anchor formula identically, without a sixth-degree division.
+Both polar quotient identities verified modulo the actual J6(u); real positivity gives the nonzero orientation pairing.
+Scoped projected old-frame obstruction only, not a DIRK14 stage-count result.

@@ -1,0 +1,4 @@
+dirk14-m6-two-two-live-bw-grade-eight-detector-identity 6
+dirk14-m6-two-two-live-bw-headless-proper-first-visibility 6
+Verified 2 direct mathematical endpoint manifests and all entries.
+24 exact actual-clock cubic compensation assignments; true leading multiplier nonzero.

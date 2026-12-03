@@ -1,0 +1,7 @@
+dirk14-m6-two-two-live-bw-gram-formal-clean-profile 6
+dirk14-m6-two-two-live-bw-no-extra-common-roots 6
+dirk14-m6-two-two-live-bw-escaping-true-cube-unsaturated-transfer 6
+dirk14-width-nineteen-exact-pure-scalar-leakage 6
+Verified 4 direct mathematical endpoint manifests and all entries.
+24 exact raw four-value controls for independent literal scalar/square detector terms.
+24 exact cubic reverse/literal terminal leading reads, with all polynomial degree drops.

@@ -1,0 +1,3 @@
+Exact ordinary-integration input cube: 2112 checks of the raw M and both genuine rank determinants, including vanishing diagonal and opening faces.
+Rebuilt 2744 full padded 6x6 shared-root Sylvester determinants on exact integer grids; maxima (48,18) and (48,36), including original top-degree losses.
+Independently computed both x=0,1 section gcds. All coefficient tables and integer prefactors matched.

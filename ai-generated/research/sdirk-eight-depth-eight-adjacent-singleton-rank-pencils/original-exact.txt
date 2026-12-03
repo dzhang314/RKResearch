@@ -1,0 +1,3 @@
+original M, J, L tridegrees [(7, 3, 3), (9, 3, 3), (9, 9, 3)] ; raw g-powers [0, 6, 5] ; M and J exactly symmetric in the opening ratios.
+padded shared-y resultants: g^2 times primitive (42,18) and (42,36), respectively, without omitting any x factor or assuming coefficient rank three.
+both pairs of x=0,1 sections coprime over Q[g]; bivariate primitive projection gcd 1. At most 18 distinct ordered ratio pairs per nonzero diagonal across the off-centre orientations.

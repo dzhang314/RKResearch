@@ -1,0 +1,2 @@
+Physical two-site controls: fixtures, signed starts, nonzero pivots, equal singleton clocks, silent individual weights: [400, 200, 154, 163, 359]
+Both original 3x3 contractions restricted literally to labels 4 and 5; determinant -D^2 of the marked-clock carrier, including D=0 controls.

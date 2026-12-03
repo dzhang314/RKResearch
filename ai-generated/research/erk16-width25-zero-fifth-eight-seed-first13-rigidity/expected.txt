@@ -1,0 +1,2 @@
+1470 geometric quadruples: unit moment and consistency matrices, three genuine quadratics, pairwise coprime
+4410 actual first-output internal provider taps recovered and nonzero

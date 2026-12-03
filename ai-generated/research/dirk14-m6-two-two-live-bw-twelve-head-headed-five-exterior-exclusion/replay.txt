@@ -1,0 +1,11 @@
+dirk14-m6-two-two-live-bw-twelve-head-headed-five-exterior-reads 6
+dirk14-m6-two-two-live-bw-twelve-head-headed-formal-marked-poles-bilateral 8
+dirk14-m6-two-two-live-bw-twelve-head-nonformal-shared-fifth-inverse-cubic 7
+Verified 3 direct mathematical endpoint manifests and all entries.
+Embedding 1: 72 full cubic boxes, 26 fixed-marked fifth tests, 188 real ordinary fifth-amplitude tests; none survives.
+Embedding 2: 66 full cubic boxes, 26 fixed-marked fifth tests, 166 real ordinary fifth-amplitude tests; none survives.
+Embedding 3: 76 full cubic boxes, 30 fixed-marked fifth tests, 176 real ordinary fifth-amplitude tests; none survives.
+Embedding 4: 50 full cubic boxes, 22 fixed-marked fifth tests, 130 real ordinary fifth-amplitude tests; none survives.
+Embedding 5: 60 full cubic boxes, 26 fixed-marked fifth tests, 156 real ordinary fifth-amplitude tests; none survives.
+Embedding 6: 44 full cubic boxes, 30 fixed-marked fifth tests, 108 real ordinary fifth-amplitude tests; none survives.
+All 368 cubic root sets covered, all 160 marked and 924 regular fifth gates excluded.

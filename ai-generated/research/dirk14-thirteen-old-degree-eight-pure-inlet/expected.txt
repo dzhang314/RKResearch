@@ -1,0 +1,2 @@
+Seed 1: 13 old, strict 8-detector rank and degree-eight decoder, 200 true size≤8 profiles and a live size-nine deviation.
+Seed 2: 13 old, strict 8-detector rank and degree-eight decoder, 200 true size≤8 profiles and a live size-nine deviation.

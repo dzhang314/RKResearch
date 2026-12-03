@@ -1,0 +1,8 @@
+dirk14-m6-one-two-live-bw-affine-h2-actual-sixth-diagonal-and-moments 6
+dirk14-m6-one-two-live-bw-affine-h2-no-headed-pole 6
+dirk14-m6-one-two-live-bw-local-cubic-support-fibres 6
+dirk14-m6-one-one-node-local-constant-one-clean-affine-reflected-weighted-seventh-exclusion 6
+Verified 4 direct mathematical endpoint manifests and all entries.
+Physical seven-site scalar representation: three exact signed fixtures, both original last taps retained.
+Division-free rational-shift cross-product: three exact fixtures, including rank-drop indices.
+Live indices 3 and 4: six actual square contradictions and five nonzero signed two-line determinants.

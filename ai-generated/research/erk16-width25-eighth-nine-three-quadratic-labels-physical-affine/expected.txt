@@ -1,0 +1,1 @@
+Two-finisher elimination, zero-second-clock gate, and both homogeneous-recurrence coefficients: exact.

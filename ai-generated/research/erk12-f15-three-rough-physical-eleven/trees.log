@@ -1,0 +1,4 @@
+graft+stage all original through eleven 3047 ; outward radii max < 1e-93; size-twelve failures 3491
+graft+stage exact separation: size-twelve chain [-4.370110300317039859399e-8 +/- 3.94e-30] ; another witness [[[][][][][]][][][][][]] [-3.5640976052484888060e-6 +/- 1.17e-26]
+multisets+vectors all original through eleven 3047 ; outward radii max < 1e-93; size-twelve failures 3491
+multisets+vectors exact separation: size-twelve chain [-4.370110300317039859399e-8 +/- 3.94e-30] ; another witness [[[][][][][]][][][][][]] [-3.5640976052484888060e-6 +/- 1.17e-26]

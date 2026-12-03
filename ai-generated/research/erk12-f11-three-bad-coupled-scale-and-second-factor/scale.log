@@ -1,0 +1,5 @@
+positive Jacobi J4,J5,J6 orthogonal over exact rationals; J6 recurrence checked
+coupled scale signs (1, -1) derivative sign -1 refined width < 1e-155
+regular scale [0.21102687793001010534259 +/- 3.98e-24] all three dual entries live, both response modes present
+second cofactor root [0.09059867719927223917 +/- 3.41e-21] distinct from all old sites and endpoint 1
+J5 at the literal truthful nonzero site [0.000993331212602665 +/- 3.28e-19] separated from zero

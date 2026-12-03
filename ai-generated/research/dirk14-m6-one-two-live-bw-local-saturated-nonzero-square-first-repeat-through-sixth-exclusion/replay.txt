@@ -1,0 +1,7 @@
+dirk14-m6-one-two-live-bw-local-saturated-nonzero-square-origin-and-amplitude-product 6
+dirk14-m6-one-two-live-bw-local-cubic-support-fibres 6
+dirk14-m6-one-two-live-bw-local-saturated-nonzero-square-h0-complete 6
+Verified 3 direct mathematical endpoint manifests and all entries.
+Both e=0 and e=1: six signed physical tap fixtures with an actual differing repeated amplitude.
+Fresh next event: degree-four shift cross-products, including zero and nonzero actual next diagonals.
+Repeated or inverse-zero next event: exact finite differences and forbidden constant, without sign assumptions.

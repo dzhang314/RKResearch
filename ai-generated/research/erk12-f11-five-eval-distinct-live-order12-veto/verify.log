@@ -1,0 +1,5 @@
+head 0,-1: old literal ranks 11/2/2; degree-12 first resultants ('+', '-'); marked +
+head 0,1: old literal ranks 11/2/2; degree-12 first resultants ('+', '-'); marked +
+head 1,-1: old literal ranks 11/2/2; degree-12 first resultants ('+', '+'); marked -
+head 1,1: old literal ranks 11/2/2; degree-12 first resultants ('-', '+'); marked +
+all eight first-primitive and four two-contact marked resultants exclude zero

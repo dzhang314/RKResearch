@@ -1,0 +1,4 @@
+Both exact embeddings: every literal antecedent scalar and marked row passes; the G pair is independently live with zero G pool.
+Both exterior H entries and the additional return U are nonzero; the physical four-column rank is exact.
+The separated live unmarked exterior fails the actual AH gate; the independent D5 comparison is replayed as well.
+The moving delayed-return original marked contact factors as the exact quadratic square.

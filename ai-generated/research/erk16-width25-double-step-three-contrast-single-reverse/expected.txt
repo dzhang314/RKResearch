@@ -1,0 +1,3 @@
+paid Jacobi Gram 7 and seven exact moments PASS
+103 factor degrees [1, 1, 1, 4] split degree 4 two/three-root nonzero primitives [42, 210]
+1033 factor degrees [1, 1, 1, 1, 1, 1, 1] split degree 1 two/three-root nonzero primitives [42, 210]

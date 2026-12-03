@@ -1,0 +1,2 @@
+Exact two-row cancellation and nonzero pointwise ordinary weight.
+Exact one-clock scalar Hankel obstruction: 1/12.

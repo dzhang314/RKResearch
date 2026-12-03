@@ -1,0 +1,6 @@
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-nonzero-fifth-moment-finite 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-consecutive-zero-fifth-diagonal-exclusion 9
+Verified 2 direct mathematical endpoint manifests and all entries.
+The fifth initial-zero alternative gives the real Cauchy obstruction by the two top interpolants.
+The two-zero-or-more difference patterns and active edge counts separate the exceptional and regular banks.
+Exact synthetic controls reproduce the regular rank-4 and zero-diagonal rank-3 systems and the divided normalization.

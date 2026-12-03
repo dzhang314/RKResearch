@@ -1,0 +1,3 @@
+Exact degree-thirteen scalar attachment on thirteen active sites, with one erased proper donor and a live repeated pair.
+All 54 literal raw low reads pass in the quadratic field, with distinct chronological v rows and differing true g heights.
+Both high raw targets are BP3-annihilating, the preanchor features are independent, and the restore pivot is live.

@@ -1,0 +1,6 @@
+'RKResearch.Certified.LinearSlice.kernel_line_of_rank_two_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.LinearSlice.sub_smul_mem_of_rank_two_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

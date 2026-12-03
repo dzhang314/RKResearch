@@ -1,0 +1,4 @@
+Free split drops out; exact fifth marked square and scalar-polar resultant checked.
+The potential zero fifth height fails the original Yh read.
+Regular sixth: separated original H and YH resultant has only guarded-away ratios.
+Regular fifth: complete original sixth scalar-polar resultant checked.

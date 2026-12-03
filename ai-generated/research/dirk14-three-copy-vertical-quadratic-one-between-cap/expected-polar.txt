@@ -1,0 +1,4 @@
+Quadratic u-polar field: actual 45-read fifth, but no separated sixth by original gcds.
+Regular-u scalar pole field 1: only the original collision u.
+Regular-u scalar pole field 2: only the original collision r.
+Regular-u scalar pole field 3: only the original collision 1.

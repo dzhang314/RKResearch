@@ -1,0 +1,2 @@
+All 840 literal erased-third heads have both live scalar pivots and both live solved heights.
+The independent fourth U-zG read is nonzero on all 840 factors.

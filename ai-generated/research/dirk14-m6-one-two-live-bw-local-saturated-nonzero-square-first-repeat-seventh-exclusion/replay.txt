@@ -1,0 +1,9 @@
+dirk14-m6-one-two-live-bw-local-saturated-nonzero-square-first-repeat-through-sixth-exclusion 6
+dirk14-m6-matching-affine-reciprocal-propagation 6
+dirk14-m6-one-two-live-bw-local-saturated-nonzero-square-h0-complete 6
+dirk14-m6-one-two-live-bw-affine-h2-proper-seventh-exclusion 6
+dirk14-m6-one-two-live-bw-affine-h2-regular-seventh-exclusion 6
+Verified 5 direct mathematical endpoint manifests and all entries.
+Both e=0 and e=1: six exact next-tap fixtures with both differing repeated amplitudes retained.
+Fresh eighth event: exact degree-four shift cross-products with the added quadratic debit.
+Repeated or inverse-zero eighth: exact third differences and padded forbidden constant.

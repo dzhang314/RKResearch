@@ -1,0 +1,10 @@
+Exact three literal F9 folds on all inputs, all eight original live pivots, two actual spectral conjugates
+Root multiset: true dense-five 17, profile ranks 8/9, H6 rank2 with exactly one primitive mean; eligible ranks 4..8
+Leaf graft: true dense-five 17, profile ranks 8/9, H6 rank2 with exactly one primitive mean; eligible ranks 4..8
+Exact mean determinant factorization; all other factors guarded out; two disjoint sextic real brackets and both mean/clock signs
+leaf graft / literal: 486 exact through nine; 494 distinct size-ten failures
+leaf graft / literal: first size-ten defect in (.0000051586,.0000051588)
+leaf graft / literal: 260 true changes at size ten; first in (-.0000007803,-.0000007801)
+root multiset / normalized: 486 exact through nine; 494 distinct size-ten failures
+root multiset / normalized: first size-ten defect in (.0000051586,.0000051588)
+root multiset / normalized: 260 true changes at size ten; first in (-.0000007803,-.0000007801)

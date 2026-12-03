@@ -1,0 +1,3 @@
+eight-height occupied physical row budgets: 45 interior clock-status variants: 114
+unexcluded pairs of interior heights: 15 all and only the ordered-by-height pairs in 1..6
+literal five-stage DAG and individual-support cases: 31744 with noncomplementary heights at some live row: 12038

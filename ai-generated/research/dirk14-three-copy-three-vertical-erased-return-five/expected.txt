@@ -1,0 +1,2 @@
+Both real embeddings: true four-donor return has 45 graded original reads and a live opposite G pool.
+The first physical copy has weight zero; the second has weight one; their physical T pool is nonzero and the four directions are independent.

@@ -1,0 +1,4 @@
+Exact coefficient convolution: three canceled axes; surviving axis 2 u^3 (u-2)(u-1)^2.
+Literal strict matrices: 360; original seed enforced; zero intermediate entries at 2/3: 75/120.
+All four unlocalized residual identities and the separate ordinary/signed commutator coefficient match.
+Both local ratios genuinely solve the four-site rows in 18 ordinary and signed weighted-prefix controls; none is claimed to extend to a tableau.

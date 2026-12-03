@@ -1,0 +1,3 @@
+literal nine-stage diagonal/tap/weight controls: 4032
+nonzero, zero seven-hop signed totals: 2592 1440 satisfied true second row cubic: 160
+finite arithmetic boundary checks only: {'beta zero': 80, 'coefficient zero': 17, 'regular': 681}

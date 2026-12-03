@@ -1,0 +1,11 @@
+dirk14-m6-two-two-live-bw-twelve-head-headed-five-exterior-exclusion 7
+dirk14-m6-two-two-live-bw-twelve-head-headed-formal-early-headed-carrier 6
+dirk14-m6-two-two-live-bw-escaping-twelve-head-headed-formal-leakage-anomaly 6
+dirk14-m6-two-two-live-bw-escaping-twelve-head-headed-formal-zero-eigen-exclusion 6
+dirk14-m6-two-two-live-bw-unsaturated-escaping-first-two-calibration 6
+dirk14-m6-two-two-live-bw-gram-formal-clean-profile 6
+dirk14-m6-two-two-live-bw-twelve-head-headed-formal-jacobi-prefix 6
+dirk14-m6-two-two-live-bw-escaping-true-cube-unsaturated-transfer 6
+Verified 8 direct mathematical endpoint manifests and all entries.
+24 ordered first-detection positions; at least 2 common-live proper labels between.
+35 signed four-amplitude kernels and 20 nonzero-power Vandermonde checks.

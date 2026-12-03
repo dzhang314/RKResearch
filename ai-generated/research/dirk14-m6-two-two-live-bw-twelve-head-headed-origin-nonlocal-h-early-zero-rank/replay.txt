@@ -1,0 +1,5 @@
+dirk14-m6-two-two-live-bw-twelve-head-headed-origin-nonlocal-h-next-clock 6
+dirk14-m6-two-two-live-bw-twelve-head-headed-origin-nonlocal-h-raw-four 6
+dirk14-m6-two-two-live-bw-twelve-head-headed-origin-local-cubic 6
+Verified 3 direct mathematical endpoint manifests and all entries.
+20 exact signed anchored-primitive two-read determinants, all nonzero without dividing a primitive.

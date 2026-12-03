@@ -1,0 +1,5 @@
+Seed 1: same three suffix rows on the new coordinates; seven canonical detector columns and both physical adjoint laws replayed.
+All 85+115 lower profiles matched; all 286 size-nine profiles checked. Two canonical high residuals vanish, two do not; 48 original failures certified.
+Seed 2: same three suffix rows on the new coordinates; seven canonical detector columns and both physical adjoint laws replayed.
+All 85+115 lower profiles matched; all 286 size-nine profiles checked. Two canonical high residuals vanish, two do not; 48 original failures certified.
+The two seeds have distinct seventh scalar moments; the normalized seven-column data, two order-eight amplitudes and four order-nine residuals match.

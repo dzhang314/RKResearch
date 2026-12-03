@@ -1,0 +1,3 @@
+weak-four quartic characteristic 103 degree 280 resultant 40 coefficient SHA256 6c0c9b1aa99681a985b4c3244b11ba27f6b59aee21753e585e57137556d06713 a6632b426be46dbbef3decfa8ad46ff2cb552fde38cdd606e8ae7326e920bb0b
+weak-five cubic characteristic 103 degree 120 resultant 54 coefficient SHA256 5a871a2827df0d0e83807f9438ee5b06a6f2117444c0d761b5a1589d7d59b422 343e80f6f4563257b06c502f2731d37ada46789fccf5034830bc93f3712dd9d3
+OK: both scalar companion gates pass at the fully split prime

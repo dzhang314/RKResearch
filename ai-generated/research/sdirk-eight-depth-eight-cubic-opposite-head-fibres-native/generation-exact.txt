@@ -1,0 +1,4 @@
+four exact seven-letter polynomials; six symmetric beta-integral entries; delta/polar degrees 9 22
+primitive contents 56 2107392 ; original integer Bezout cofactor degrees 21 8 ; nonzero constant digits 8
+7 byte-reconstructible Lean sources
+coefficient digest: e2a4260cc16a7e0a2f0f8badedce45dc05d5f3a0bed5b9a6d585179eecfd9caa

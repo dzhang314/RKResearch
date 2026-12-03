@@ -1,0 +1,3 @@
+nine moment-kernel entries via four full-degree original-word interpolation sites; 224 exact cubic comparisons on a degree-complete grid
+univariate determinant/polar degrees 9/22; primitive contents 56/2107392; two original Bezout multipliers have degrees 21/8 and exact constant 22664691
+coefficient digest: e2a4260cc16a7e0a2f0f8badedce45dc05d5f3a0bed5b9a6d585179eecfd9caa

@@ -1,0 +1,9 @@
+dirk14-m6-two-two-live-bw-twelve-head-headed-origin-local-forward-core 6
+dirk14-m6-two-two-live-bw-twelve-head-headed-five-exterior-exclusion 7
+dirk14-m6-two-two-live-bw-twelve-head-headed-five-exterior-reads 6
+dirk14-m6-two-two-live-bw-escaping-twelve-head-headed-formal-leakage-anomaly 6
+dirk14-m6-two-two-live-bw-escaping-twelve-head-headed-formal-zero-eigen-exclusion 6
+dirk14-m6-two-two-live-bw-no-extra-common-roots 6
+dirk14-m6-two-two-live-bw-twelve-head-headed-formal-jacobi-prefix 6
+Verified 7 direct mathematical endpoint manifests and all entries.
+54 exact signed constant-v support projections, allowing retained zero mass and larger d support.

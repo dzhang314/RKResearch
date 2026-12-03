@@ -1,0 +1,9 @@
+dirk14-m6-two-two-live-bw-twelve-head-headed-five-exterior-reads 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-consecutive-fifth 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-consecutive-fifth-equations 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-retained-root-tail 6
+Verified 4 direct mathematical endpoint manifests and all entries.
+Literal zero-y-tap and zero fifth diagonal: the next actual unit obeys both local commutators and the p6 zero primitive.
+Exact clock guards strip u=0 and v=0 before projection; padded omega norms degrees 207/444/437.
+Only unguarded projected x factors have degrees 2 and 3; both original characteristic-zero omega gcds are constant.
+The actual additional raw12 unit is excluded in this guarded consecutive-fifth branch only.

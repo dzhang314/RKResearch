@@ -1,0 +1,2 @@
+B splitting degree 12 and three geometric infinity tests [420, 420, 140]
+scaled latest-infinity 2 x 2 moment determinant is a unit

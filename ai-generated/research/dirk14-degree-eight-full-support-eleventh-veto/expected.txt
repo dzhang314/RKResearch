@@ -1,0 +1,2 @@
+Matched-input primitive double-zero determinant is exactly the square of the common degree-six factor.
+Actual marked tenth gives the exact rank-two eleventh obstruction in Q(sqrt(94)), independently of physical scale.

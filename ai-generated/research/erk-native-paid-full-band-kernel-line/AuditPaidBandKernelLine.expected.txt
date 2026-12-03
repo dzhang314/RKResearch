@@ -1,0 +1,6 @@
+'RKResearch.Certified.Graded.Reverse.Thin.actual_band_kernel_line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.Thin.actual_band_terminal_zero_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

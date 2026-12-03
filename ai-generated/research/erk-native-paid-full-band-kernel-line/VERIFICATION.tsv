@@ -1,0 +1,3 @@
+order	module	expected
+1	RKPaidBandKernelLine	RKPaidBandKernelLine.expected.txt
+2	AuditPaidBandKernelLine	AuditPaidBandKernelLine.expected.txt

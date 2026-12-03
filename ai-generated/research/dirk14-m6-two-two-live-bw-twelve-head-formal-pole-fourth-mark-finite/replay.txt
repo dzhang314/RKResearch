@@ -1,0 +1,9 @@
+dirk14-m6-two-two-live-bw-twelve-head-formal-pole-two-sided-early-mark 6
+dirk14-m6-two-two-live-bw-twelve-head-formal-pole-nonzero-marks-and-split-mask 7
+dirk14-m6-two-two-live-bw-twelve-head-nonformal-shared-five-inverse-heads 7
+dirk14-m6-two-two-live-bw-twelve-head-nonformal-shared-four-inverse-poles 8
+dirk14-m6-two-two-live-bw-twelve-head-formal-pole-first-three-mark-loci 7
+Verified 5 direct mathematical endpoint manifests and all entries.
+Original degree 78, exact removed degree 40, residual degree 38, coefficient SHA256 0600e4eaf1fcc8551cc0735cf9cda6704cb83ed52f9d03e76e1909b39f8fd826
+p=1237: all six split embeddings preserve degree 38 and the four gcds are one; leading residues [687, 378, 955, 897, 616, 811].
+p=1361: all six split embeddings preserve degree 38 and the four gcds are one; leading residues [778, 169, 134, 522, 982, 500].

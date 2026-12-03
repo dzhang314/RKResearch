@@ -1,0 +1,4 @@
+doubled level 3: 210 literal matrices, 87 zero and 123 nonzero two-hop contractions, 129 coincident double clocks
+doubled level 4: 210 literal matrices, 83 zero and 127 nonzero two-hop contractions, 128 coincident double clocks
+doubled level 5: 210 literal matrices, 94 zero and 116 nonzero two-hop contractions, 122 coincident double clocks
+Regression matrices test filtration on original signed row and column; they need not satisfy order eight.

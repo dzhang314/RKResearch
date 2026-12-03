@@ -1,0 +1,8 @@
+All eleven complete native bicubics match independent ordinary divided-power integration coefficient by coefficient.
+double 3: cubic/cleared-pair grades (7,3,3)/(17,9,9), projection (90,54), sections at 3/4 both 90, primitive gcd g^18; original SHA256 83e6b90714129d706bf66cd1d58fddfa28f2dc4f0e85eb26081a3184571d286b
+oriented section hashes db573b09fe715b20c46d1ecc82f79773cb29c3d81d1b11d30381e8847e206638 41f70e2a8e3b1e832c0467aae8e190ed0be532cc382eaa099bfa27824b941510
+double 4: cubic/cleared-pair grades (7,3,3)/(17,9,9), projection (90,54), sections at 3/4 both 90, primitive gcd g^18; original SHA256 fb1409410a1550bfa8fa070c67049d90234db8ab54df8712012e990bc913e52f
+oriented section hashes 696f170784baae997684cf532bb58160079dbe65efae3d31b11e28bf1172499c ecd9ea17a58e469d3b3137514037b91225ab761a5b708c9698d6ff11187a2d70
+double 5: cubic/cleared-pair grades (7,3,3)/(17,9,9), projection (90,54), sections at 3/4 both 90, primitive gcd g^18; original SHA256 144e802886b8eb680503987a8997f499821eedea5ca2ba1fd05e23e7d5219c79
+oriented section hashes 2a6bc8763f27ccbf5d8ba9f54d98c11775212c6d4fe50ef0734f5f72b0c17158 fe3db18befd80882e44ca3debed2b92d45015e9602287582744ad4f3af577c55
+At each nonzero diagonal the padded determinant is nonzero. Distinct opposing ratios in one fibre give distinct Vandermonde null rows; total at most 54 ordered pairs per attained placement.

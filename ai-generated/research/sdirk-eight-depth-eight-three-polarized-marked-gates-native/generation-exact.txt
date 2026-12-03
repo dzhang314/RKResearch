@@ -1,0 +1,2 @@
+11 normalized bidegree-(3,3) cells from four original shifted-word models; every coefficient integral and diagonal degree at most seven
+31 generated Lean sources; two previously certified pure-hop bodies reused

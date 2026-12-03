@@ -1,0 +1,90 @@
+PASS 01234 CRIY ranks 3 4
+PASS 01234 CRYI degrees 3 3 gcd 1
+PASS 01234 CYRI degrees 3 2 gcd 1
+PASS 01234 RCIY ranks 3 4
+PASS 01234 RCYI degrees 4 4 gcd 1
+PASS 01234 RICY two later reads inconsistent
+PASS 01243 CRIY ranks 3 4
+PASS 01243 CRYI degrees 3 3 gcd 1
+PASS 01243 CYRI degrees 3 2 gcd 1
+PASS 01243 RCIY ranks 3 4
+PASS 01243 RCYI degrees 4 4 gcd 1
+PASS 01243 RICY two later reads inconsistent
+PASS 01423 CRIY ranks 3 4
+PASS 01423 CRYI degrees 3 3 gcd 1
+PASS 01423 CYRI degrees 3 2 gcd 1
+PASS 01423 RCIY ranks 3 4
+PASS 01423 RCYI degrees 4 4 gcd 1
+PASS 01423 RICY two later reads inconsistent
+PASS 02134 CRIY ranks 3 4
+PASS 02134 CRYI degrees 3 3 gcd 1
+PASS 02134 CYRI degrees 3 2 gcd 1
+PASS 02134 RCIY ranks 3 4
+PASS 02134 RCYI degrees 4 4 gcd 1
+PASS 02134 RICY two later reads inconsistent
+PASS 02143 CRIY ranks 3 4
+PASS 02143 CRYI degrees 3 3 gcd 1
+PASS 02143 CYRI degrees 3 2 gcd 1
+PASS 02143 RCIY ranks 3 4
+PASS 02143 RCYI degrees 4 4 gcd 1
+PASS 02143 RICY two later reads inconsistent
+PASS 02314 CRIY ranks 3 4
+PASS 02314 CRYI degrees 3 3 gcd 1
+PASS 02314 CYRI degrees 3 2 gcd 1
+PASS 02314 RCIY ranks 3 4
+PASS 02314 RCYI degrees 4 4 gcd 1
+PASS 02314 RICY two later reads inconsistent
+PASS 02341 CRIY ranks 3 4
+PASS 02341 CRYI degrees 3 3 gcd 1
+PASS 02341 CYRI degrees 3 2 gcd 1
+PASS 02341 RCIY ranks 3 4
+PASS 02341 RCYI degrees 4 4 gcd 1
+PASS 02341 RICY two later reads inconsistent
+PASS 02413 CRIY ranks 3 4
+PASS 02413 CRYI degrees 3 3 gcd 1
+PASS 02413 CYRI degrees 3 2 gcd 1
+PASS 02413 RCIY ranks 3 4
+PASS 02413 RCYI degrees 4 4 gcd 1
+PASS 02413 RICY two later reads inconsistent
+PASS 02431 CRIY ranks 3 4
+PASS 02431 CRYI degrees 3 3 gcd 1
+PASS 02431 CYRI degrees 3 2 gcd 1
+PASS 02431 RCIY ranks 3 4
+PASS 02431 RCYI degrees 4 4 gcd 1
+PASS 02431 RICY two later reads inconsistent
+PASS 04123 CRIY ranks 3 4
+PASS 04123 CRYI degrees 3 3 gcd 1
+PASS 04123 CYRI degrees 3 2 gcd 1
+PASS 04123 RCIY ranks 3 4
+PASS 04123 RCYI degrees 4 4 gcd 1
+PASS 04123 RICY two later reads inconsistent
+PASS 04213 CRIY ranks 3 4
+PASS 04213 CRYI degrees 3 3 gcd 1
+PASS 04213 CYRI degrees 3 2 gcd 1
+PASS 04213 RCIY ranks 3 4
+PASS 04213 RCYI degrees 4 4 gcd 1
+PASS 04213 RICY two later reads inconsistent
+PASS 04231 CRIY ranks 3 4
+PASS 04231 CRYI degrees 3 3 gcd 1
+PASS 04231 CYRI degrees 3 2 gcd 1
+PASS 04231 RCIY ranks 3 4
+PASS 04231 RCYI degrees 4 4 gcd 1
+PASS 04231 RICY two later reads inconsistent
+PASS 40123 CRIY ranks 3 4
+PASS 40123 CRYI degrees 3 3 gcd 1
+PASS 40123 CYRI degrees 3 2 gcd 1
+PASS 40123 RCIY ranks 3 4
+PASS 40123 RCYI degrees 4 4 gcd 1
+PASS 40123 RICY two later reads inconsistent
+PASS 40213 CRIY ranks 3 4
+PASS 40213 CRYI degrees 3 3 gcd 1
+PASS 40213 CYRI degrees 3 2 gcd 1
+PASS 40213 RCIY ranks 3 4
+PASS 40213 RCYI degrees 4 4 gcd 1
+PASS 40213 RICY two later reads inconsistent
+PASS 40231 CRIY ranks 3 4
+PASS 40231 CRYI degrees 3 3 gcd 1
+PASS 40231 CYRI degrees 3 2 gcd 1
+PASS 40231 RCIY ranks 3 4
+PASS 40231 RCYI degrees 4 4 gcd 1
+PASS 40231 RICY two later reads inconsistent

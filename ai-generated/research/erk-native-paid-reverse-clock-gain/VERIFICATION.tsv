@@ -1,0 +1,5 @@
+module	exit	elapsed-ms	check
+RKCert.ReviewedNative.ERK8PaidNodalGain	0	2322	warning-clean pinned public prerequisite
+RKPaidOrderedNodalGain	0	1239	warning-clean source
+RKPaidReverseClockGain	0	1232	warning-clean source
+AuditPaidReverseClockGain	0	925	fresh import standard axioms

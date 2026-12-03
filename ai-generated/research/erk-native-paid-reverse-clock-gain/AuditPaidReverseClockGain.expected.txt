@@ -1,0 +1,24 @@
+RKResearch.Certified.Graded.ordered_hermite_outgoing_paid.{u_1} {K : Type u_1} [Field K] {s : ℕ} (ord : Fin s ≃ Fin s)
+  (N : Module.End K (Fin s → K)) (hc : RKResearch.Certified.Graded.Causal ord N) (c v : Fin s → K)
+  (U Z : Submodule K (Fin s → K)) (hmask : RKCert.Endpoint.MaskInvariant c U) (sub : U ≤ Z) (moves : ∀ x ∈ U, N x ∈ Z)
+  (r : ℕ) (units : ∀ (n : ℕ), 0 < n → n ≤ 2 * r → ↑n ≠ 0) (count : r ≤ (RKCert.Endpoint.failedNodes c v U s).card)
+  (paid :
+    ∀ (P : Polynomial K),
+      P.natDegree + 1 ≤ 2 * r →
+        N ((RKCert.Endpoint.weightedEval c v) P) -
+            (RKCert.Endpoint.weightedEval c v) (RKResearch.Certified.Graded.primitive P) ∈
+          Z) :
+  Module.finrank K ↥U + r ≤ Module.finrank K ↥Z
+RKResearch.Certified.Graded.Reverse.reverse_clock_invariant_gain_paid.{u_1} {K : Type u_1} [Field K] {s p : ℕ}
+  {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K} (ha : ∀ (i j : Fin s), i ≤ j → A i j = 0)
+  (ho : RKResearch.HasOrder p A b) (n : ℕ) (pay : n + 2 ≤ p)
+  (inv :
+    Submodule.map (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.reflectedClock A))
+        (RKResearch.Certified.Graded.Reverse.primitiveBack A b n) ≤
+      RKResearch.Certified.Graded.Reverse.primitiveBack A b n) :
+  Module.finrank K ↥(RKResearch.Certified.Graded.Reverse.primitiveBack A b n) + (n + 2) / 2 ≤
+    Module.finrank K ↥(RKResearch.Certified.Graded.Reverse.primitiveBack A b (n + 1))
+'RKResearch.Certified.Graded.ordered_hermite_outgoing_paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.Reverse.reverse_clock_invariant_gain_paid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

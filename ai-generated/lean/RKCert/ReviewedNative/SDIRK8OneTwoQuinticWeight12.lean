@@ -1,0 +1,24 @@
+module
+
+public import RKCert.ReviewedNative.SDIRK8OneTwoQuinticData
+
+@[expose] public section
+namespace RKResearch.Certified.Graded.IntegralWord.FiveFortyTwo.Squared
+open IntegerPolyRootReplay IntegerPolyRootReplay.Packing IntegerPolyRootReplay.RationalCircuit
+open RKCert.Portable.SDIRK8DepthSevenRealDiagonals
+
+private def tweightSquare12 : Term := .plus 1654895894400631498090916144405802260934500646036618898556435579783666140917457097184392446800488076154428168663189383148746586462993361108102621680704158795168673845744777987110481249160414914845812885157049554472159336958652713303366217197536651642797620678197450093143689545885116000000000000000000000000000000000000000000 (.coeff (36) (.times (.plus 2551163426717591699921978307979891127696801780000999027327322856508400000000000000000000000000000000000000 (.atom (oneSmall)) (.coeff (-1) (.atom (yAtom 2)))) (.times (.atom (nuAtom 2)) (.atom (nuAtom 2))))) (.coeff (-1) (.atom (wSquare1 2)))
+
+set_option maxRecDepth 8192 in
+set_option maxHeartbeats 4000000 in
+private theorem chkweightSquare12 : ok tweightSquare12=true ∧ decodedCheck 662541634993166396320116729520520036158252276661065806737813697662259386029379848226678111794203064106195472495869537945763871914972126175707355390513134153478780166486209869038026119743959412560402315277980027009031259954950484240840152439309628516310856377024156604916302519464827886400785737915219322289384328305749823322398401334019733849257199225250865836296919289964477341483083586481490206197052602475727227975754976397998240219719885725480142929547115727622749814784 82 (num tweightSquare12) d42=true := by decide
+
+theorem weightSquare12 {K : Type*} [Field K] [CharZero K] (g : K) (root : eval d42 g=0) :
+    36*(x g 2)^1*(nu g 2)^2=(wSquare1 2).value g := by
+  have e:=zero_of_check tweightSquare12 g root chkweightSquare12.1 chkweightSquare12.2
+  change (((36:Int):K)*((((oneSmall).value g+((-1:Int):K)*((yAtom 2).value g))*((nuAtom 2).value g*(nuAtom 2).value g)))+((-1:Int):K)*((wSquare1 2).value g))=0 at e
+  simp at e
+  dsimp only [x,y,nu]
+  linear_combination e
+
+end RKResearch.Certified.Graded.IntegralWord.FiveFortyTwo.Squared

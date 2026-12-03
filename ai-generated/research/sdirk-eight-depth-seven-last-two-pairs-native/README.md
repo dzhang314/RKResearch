@@ -1,0 +1,22 @@
+# Only the pairs {1,5} and {1,6} remain at active depth seven
+
+Let a lower triangular ordinary Runge–Kutta tableau over a characteristic-zero field have order at least eight, at most ten stages, and a common nonzero diagonal \(g\). If no eight-edge path of nonzero strict taps ends at an individually nonzero output weight, then the true incoming profile has two doubled heights only: \(1,5\) or \(1,6\). The physical abscissae within each pair differ. The new step excludes the formerly remaining case \(\{1,2\}\); it does not exclude either surviving layout or any greater depth. This is a native formalization of a previously source-replayed result, not a new stage bound.
+
+**Physical step.** In the \(\{1,2\}\) case write \(s,t\) for the true height-two clocks, \(B=st\), and \(a_*=s+t\) for the previously determined element of the diagonal algebra. The two height-one clocks are roots of \(P(X)=X^2-4gX+2g^2\). On the five singleton suffix sites put \(x_i=c_i\), \(V_i=((A-gI)^3\mathbf1)_i\), \(\nu_i=40320b_iV_i\), \(U_i=P(x_i)(x_i^2-a_*x_i+B)\), and \(m_i=b_iU_i\). The [mass pencil](../sdirk-eight-double-one-two-mass-pencil-native/README.md) gives each \(m_i\) as a specified affine polynomial in \(B\). With \(L(X)=6g^3-18g^2X+9gX^2-X^3\), the [two original square moments](../sdirk-eight-double-one-two-source-squares-native/README.md), ordinary scalar quadrature, and the genuine five-site triple read yield
+\[
+ C_k+36\sum_i x_i^k b_i(40320V_i)^2=0,\qquad
+ C_k=40320^2\int_0^1 t^kL(t)^2\,dt
+       +12\cdot40320\sum_i \nu_i x_i^k L(x_i),\qquad k=0,1.
+\]
+Multiplication by \(\prod_i m_i\) gives the two necessary polynomial equations
+\[
+ F_k(B)=C_k\prod_i m_i+
+ 36\sum_i x_i^k\nu_i^2 U_i\prod_{j\ne i}m_j=0.
+\]
+No \(m_i\), \(U_i\), variable clock difference, or original output weight is divided out. An early clock matching a suffix clock and zero individual masses are both covered.
+
+**Polynomial step.** Each term has five affine factors in \(B\); hence its degree is at most five even after specialization. Kernel-checked evaluation at six distinct rational integers identifies both whole polynomials over every characteristic-zero target. In the rational diagonal algebra modulo \(d_{42}\), two explicit polynomials \(H_0,H_1\) of degree at most four satisfy \(H_0F_0+H_1F_1=1\). Ten kernel-checked coefficient identities prove this directly. Thus the physical equations cannot both hold at any \(B\), for any characteristic-zero embedding with \(d_{42}(g)=0\). No irreducibility, finite-field transfer, sign, or extension of a place is needed by the Lean proof. The five suffix singletons produce the diagonal relation from the original order. The [three-pair dispatcher](../sdirk-eight-depth-seven-three-pairs-native/README.md) now supplies the stated two-pair conclusion.
+
+The fresh endpoints are `RKResearch.Certified.Graded.IntegralWord.FiveFortyTwo.Squared.no_double_one_two` and `last_two_doubled_pairs`. The independent literal arithmetic comparator reconstructs the earlier reverse-tap system under its different product parameter \(B/g^2-a_*/g+1\). It compares both constant parts, the ten variable-factor coordinates, all twelve full quintic coefficients, and the original unit after reading the ten cofactors from the actual Lean sources. The generator uses a signed \(9\times10\) maximal-minor direction, verifies its constant is coprime to the whole degree-42 modulus (also independently modulo 109), then normalizes in the original rational polynomial algebra.
+
+**Replay.** With python-flint 0.9, run `python3 -B direct.py --repo REPO` and `python3 -B generate.py EMPTY` in this directory. Compare stdout to `direct-exact.txt` and `generator-exact.txt`, and each of the 50 generated files to its counterpart in `ai-generated/lean/RKCert/ReviewedNative`. The generator rebuilds the full degree-42 cofactor solution; it does not require a precomputed inverse archive. For Lean 4.36.0 on the pinned Mathlib, `python3 -B replay.py plan --repo REPO` prints the 389-source closure; `python3 -B replay.py run --repo REPO --build EMPTY --lean LEAN --mathlib-path MATHLIB` builds serially with a 30-second limit per source and yields `native-exact.txt`. All nine fresh checks use standard axioms only. The one inherited warning in `GradedProducts` is individually hashed. The physical square source also emits a harmless tactic information message; no new source emits a warning.

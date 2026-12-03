@@ -1,0 +1,2 @@
+Exact original old-gate and physical two-shape Jacobians are independent at the fixed ingress.
+Only the live clock factors are removed to obtain the four-degree and three-degree original determinants.

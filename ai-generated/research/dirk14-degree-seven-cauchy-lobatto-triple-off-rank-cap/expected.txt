@@ -1,0 +1,4 @@
+Seed 1: live original two-test minors on every pair of off labels, and full off difference rank three.
+Seed 2: live original two-test minors on every pair of off labels, and full off difference rank three.
+Both fixed literal degree-five pooled hull primitives are strictly nonzero.
+All 60 ordered-receiver Lobatto four-proper new hulls have a nonzero primitive by exact split-place transfer.

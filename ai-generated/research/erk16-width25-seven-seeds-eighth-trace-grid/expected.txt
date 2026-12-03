@@ -1,0 +1,2 @@
+prime 103 split degree 4 v6 origin/exterior [420, 210] v7 triples 840 first minor failures 0 all ranks full
+prime 1033 split degree 1 v6 origin/exterior [420, 210] v7 triples 840 first minor failures 1 all ranks full

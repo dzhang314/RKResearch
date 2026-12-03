@@ -1,0 +1,2 @@
+Four distinct literal value-derivative sites have the exact degree-seven Hermite determinant.
+For every old defect rank at least five, seven-coordinate matching leaves a nonzero four-site kernel.

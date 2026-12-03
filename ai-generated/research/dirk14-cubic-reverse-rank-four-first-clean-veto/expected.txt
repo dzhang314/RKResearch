@@ -1,0 +1,1 @@
+Two literal scalar-null inputs; exact no-third-distinct-clock primitive determinant.

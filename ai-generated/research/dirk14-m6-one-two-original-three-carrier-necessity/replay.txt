@@ -1,0 +1,14 @@
+dirk14-m6-one-two-original-nonlocal-complete 5
+dirk14-m6-one-two-original-saturated-complete 6
+dirk14-m6-one-two-live-bw-local-invariant-fourth-complete 5
+dirk14-m6-one-two-live-bw-local-cubic-support-fibres 6
+dirk14-m6-one-two-live-bw-local-cubic-last-support 8
+dirk14-m6-one-two-live-q-gram-single-exception 6
+dirk14-m6-one-two-live-bw-all-head-count-profiles 6
+dirk14-m6-one-two-live-bw-formal-canceled-cardinal-lifts 5
+dirk14-m6-one-two-live-bw-saturated-invariant-no-headed-pole-exclusion 6
+dirk14-m6-one-two-live-bw-local-cubic-ordinary-supported-reverse-charge 6
+Verified 10 direct mathematical endpoint manifests and all entries.
+Three opposite-pair fixtures: original diagonals, pointwise head multiplier, and exact projected advance verified.
+The full original saturated parent and its seven reverse endpoint receipts byte-match.
+Remaining original (1,2) geometry: f5=3 escaping with exactly three physical local cubic carriers.

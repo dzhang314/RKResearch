@@ -1,0 +1,2 @@
+d7 signed-zero literal integral contacts, 24 independent factor tests, 4 paid residual rows, coefficientwise Bezout 1
+verified original unselected quadratic, d7 signed-zero record 326681 e1c9cfb981c5091f4578604b568448de165fd5db6b39cc9b9ccf38d245d85578

@@ -1,0 +1,5 @@
+dirk14-m6-one-two-live-bw-local-saturated-h3-no-unit-fourth-to-fifth 6
+dirk14-m6-one-two-live-bw-local-saturated-h3-neutral-pole-fifth 6
+Verified 2 direct mathematical endpoint manifests and all entries.
+2591: h3 actual regular fifth, 30 ordered pairs, 480 earlier degrees / 1440 full fourth degrees; original restriction unit cee23c2207bf6bde4698f926dcc4d4172c7915c8279697dda9d37be2be677149.
+202751: h3 actual regular fifth, 30 ordered pairs, 480 earlier degrees / 1440 full fourth degrees; original restriction unit 6d76cedd845f384373aa98f81e4bf592d2798c4991a18e991438768e1637d321.

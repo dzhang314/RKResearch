@@ -1,0 +1,12 @@
+dirk14-m6-two-two-live-bw-twelve-head-formal-pole-fourth-mark-finite 8
+dirk14-m6-two-two-live-bw-twelve-head-formal-pole-first-three-mark-loci 7
+dirk14-m6-two-two-live-bw-twelve-head-formal-pole-nonzero-marks-and-split-mask 7
+Verified 3 direct mathematical endpoint manifests and all entries.
+Exact second diagonal and pivot-independent marked quadratic coefficient verified.
+Embedding 1: 20 necessary real clock pairs, 18 positive and 2 negative quadratic discriminants; zero diagonal excluded throughout.
+Embedding 2: 20 necessary real clock pairs, 10 positive and 10 negative quadratic discriminants; zero diagonal excluded throughout.
+Embedding 3: 26 necessary real clock pairs, 14 positive and 12 negative quadratic discriminants; zero diagonal excluded throughout.
+Embedding 4: 14 necessary real clock pairs, 8 positive and 6 negative quadratic discriminants; zero diagonal excluded throughout.
+Embedding 5: 16 necessary real clock pairs, 10 positive and 6 negative quadratic discriminants; zero diagonal excluded throughout.
+Embedding 6: 16 necessary real clock pairs, 12 positive and 4 negative quadratic discriminants; zero diagonal excluded throughout.
+All six fixed roots checked: 40 necessary clock intervals rejected at the actual fourth amplitude; at most 144 clock–amplitude tuples across the six.

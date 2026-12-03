@@ -1,0 +1,2 @@
+Two fixed short ratios, four oriented charts, 24 literal one-head reads, eight measured clock components, two no-mark reads; forty degree-preserving interpolation checks, twenty-four original coefficient identities.
+46 generated Lean sources; module content census 430c82d4173d3788c9347dd83a31bd4c17ebeba63a6f786ea3feaa403bc1671f.

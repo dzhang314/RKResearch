@@ -1,0 +1,3 @@
+short 1 : six literal original integer banks match, all three products contract to scale bits 709 and gamma exponent 30
+short 2 : six literal original integer banks match, all three products contract to scale bits 400 and gamma exponent 45
+2880 literal five-slot or two-head comparisons on an integer rectangle, including both orientations, origin, negative and both short ratios.

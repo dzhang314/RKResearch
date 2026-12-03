@@ -1,0 +1,3 @@
+80 exact two-ended scalar integration checks and 45 individual monomial operator checks passed.
+360 literal matrix fixtures; 11520 one-sided five-slot masks; 177 nonzero two-hop singleton products.
+95 both-delayed graph-only fixtures: 93 violate the scalar commutator, 2 miss at least one five-site window. No order assumed of fixtures.

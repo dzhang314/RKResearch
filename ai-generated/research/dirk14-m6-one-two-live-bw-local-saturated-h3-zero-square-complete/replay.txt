@@ -1,0 +1,12 @@
+dirk14-m6-one-two-live-bw-local-saturated-escaping-signed-square 5
+dirk14-m6-one-two-live-bw-local-saturated-h3-pole-cardinal-opening 5
+dirk14-m6-one-two-live-bw-local-saturated-constant-fifth-cardinal-exclusion 6
+dirk14-m6-one-two-live-bw-local-saturated-h3-neutral-pole-fourth 6
+dirk14-m6-one-two-live-bw-local-saturated-h3-no-unit-fourth-to-fifth 6
+dirk14-m6-one-two-live-bw-local-saturated-h3-neutral-pole-fifth 6
+dirk14-m6-one-two-live-bw-local-saturated-h3-regular-fifth-exclusion 6
+Verified 7 direct mathematical endpoint manifests and all entries.
+dirk14-m6-one-two-live-bw-local-saturated-h3-no-unit-fourth-to-fifth 13427325f152eb742ee53c32d2f980781fa15eea1154d10561e95103b4ffaf47
+dirk14-m6-one-two-live-bw-local-saturated-h3-neutral-pole-fifth 5575a1042df774ad61f890c6f4a47a76c896bb6ca2505762138855d65c254937
+dirk14-m6-one-two-live-bw-local-saturated-h3-regular-fifth-exclusion fa97eaf0debb4dddf15e133307ecdd35c956764ec65b5178167e1105cdd62da0
+Both actual fifth cases excluded under the original saturated local h=3 zero-square hypotheses.

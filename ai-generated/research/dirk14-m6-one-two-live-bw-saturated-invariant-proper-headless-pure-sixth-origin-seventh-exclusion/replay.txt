@@ -1,0 +1,13 @@
+dirk14-m6-one-two-live-bw-saturated-invariant-proper-headless-pure-sixth-fixed-root-gate 6
+dirk14-m6-one-two-live-bw-saturated-invariant-proper-headless-pure-sixth-weighted-alignment 6
+dirk14-m6-one-two-live-bw-all-head-count-profiles 6
+dirk14-m6-one-two-live-bw-saturated-invariant-no-headed-pole-exclusion 6
+dirk14-m6-one-two-live-bw-saturated-invariant-proper-headless-ordinary-live-pole-exclusion 6
+Verified 5 direct mathematical endpoint manifests and all entries.
+m=2: through-eight normalized moments and degree-six proper-event determinant verified
+m=3: through-eight normalized moments and degree-six proper-event determinant verified
+m=4: through-eight normalized moments and degree-six proper-event determinant verified
+m=5: through-eight normalized moments and degree-six proper-event determinant verified
+m=6: through-eight normalized moments and degree-six proper-event determinant verified
+Fresh weighted: exact shifted factor, degree <= 5 and automatic zero at X=0.
+Charged zero: exact padded quartic has the uniform nonzero constant.

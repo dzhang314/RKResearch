@@ -1,0 +1,3 @@
+Fifth primitive: exact nondegenerate factor k*p^2-2*k*p+2*p-1.
+Earned third-clock, both denominator guards, and normalized primitive parameters: exact.
+Actual first fourth-clock determinant is a guarded nonzero multiple of x-v.

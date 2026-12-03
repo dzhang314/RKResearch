@@ -1,0 +1,2 @@
+Erased first p copy: 8640 fixed scalar failures and 43200 true third marked failures.
+Erased shared singleton: 17280 fixed scalar failures and 51840 true third marked failures.

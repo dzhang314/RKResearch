@@ -1,0 +1,3 @@
+Seven actual triangular rows: separated abscissae, live raw cubic reversed term and all exact forward/adjoint checks.
+All 37 original exact order-six equations, strict seventh corolla failure, exact F6 rank four, and a literal eighth emitter with a live sixth print.
+Actual F7 already has rank six from F6+CF6; the zero-mass physical row has live self and no output-emitter tap.

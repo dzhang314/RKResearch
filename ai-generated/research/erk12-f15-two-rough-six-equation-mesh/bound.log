@@ -1,0 +1,4 @@
+six exact scalar equations; certified radius 1e-110, move < 1e-215, contraction < 1e-88
+physical h,e,cubic,beta,z,w [0.28430668525372522128 +/- 4.34e-21] [0.96439077978117526941 +/- 2.62e-21] [-1.9101774532738120430 +/- 4.96e-20] [0.27660400738991004628 +/- 8.62e-22] [0.89982950703175886154 +/- 3.24e-21] [0.18441468528687013377 +/- 4.37e-21]
+offsites a,b [0.78126038545857913387 +/- 2.88e-21] [0.85417359030571942258 +/- 1.92e-21] live signed high e-tap [-19.011549186674377 +/- 1.31e-16]
+clock separation > .034; all scalar guards > 8.7e-9; four distinct real rough roots

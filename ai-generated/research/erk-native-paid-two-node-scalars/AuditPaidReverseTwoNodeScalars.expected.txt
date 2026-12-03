@@ -1,0 +1,5 @@
+'RKCert.ReverseTwoNode.Paid.gain_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.ReverseTwoNode.Paid.head_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.ReverseTwoNode.Paid.previous_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.ReverseTwoNode.Paid.head_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.ReverseTwoNode.Paid.two_node_step' depends on axioms: [propext, Classical.choice, Quot.sound]

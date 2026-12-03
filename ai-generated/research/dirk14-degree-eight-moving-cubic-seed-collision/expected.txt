@@ -1,0 +1,2 @@
+173 overlapping uniform seed-root tubes; M1 stays strictly negative along the selected primitive branch.
+Exact locally transverse z=w on that branch, with nonzero original seed moment numerator -M1.

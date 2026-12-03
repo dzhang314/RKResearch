@@ -1,0 +1,10 @@
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-consecutive-zero-diagonals-exclusion 8
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-consecutive-fifth-equations 6
+dirk14-m6-two-two-live-bw-twelve-head-headed-five-exterior-reads 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-repeat-formal-exclusion 6
+Verified 4 direct mathematical endpoint manifests and all entries.
+Original causal determinant removes only guarded factors and leaves a quintic; its exact fifth projection consists of the two small curves.
+The linear-in-omega curve forces an earlier forbidden fifth clock or earlier guard.
+On the quadratic-in-omega curve all ten linear-ratio identities hold before specialization outside the finite exceptions.
+All exceptional original fields exhausted: the sole remaining square-free fifth root obeys the same linear-ratio identities with all five moments nonzero.
+The shift in the forced affine factor contradicts a nonzero consecutive sixth diagonal when the fifth diagonal is zero. The fifth tap is unrestricted.

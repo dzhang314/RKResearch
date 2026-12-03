@@ -1,0 +1,8 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-one-exterior-four-proper-rank 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-proper-both-mismatch-cut 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-proper-fitted 6
+dirk14-m6-one-two-live-q-gram-single-exception 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-short 6
+Verified 5 direct mathematical endpoint manifests and all entries.
+202751 six proper five-subsets; primitive and pivot products 106886 58704 ; bidegree-(2,2) ranks [90, 90, 90, 90, 90, 90]
+202987 six proper five-subsets; primitive and pivot products 19420 189232 ; bidegree-(2,2) ranks [90, 90, 90, 90, 90, 90]

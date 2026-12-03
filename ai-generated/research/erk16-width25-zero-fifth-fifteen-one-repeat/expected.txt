@@ -1,0 +1,1 @@
+paid beta Jacobi ODE, orthogonality, nonzero endpoints and both 1/72 endpoint masses

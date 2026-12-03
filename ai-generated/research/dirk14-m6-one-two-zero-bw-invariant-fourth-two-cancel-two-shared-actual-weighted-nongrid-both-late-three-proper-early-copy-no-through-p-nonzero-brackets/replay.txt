@@ -1,0 +1,23 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-two-exterior-first-copy-fourth 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-two-proper-complete 5
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-two-exterior-first-copy-first 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-two-exterior-ingress 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-first-gap-clock 8
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-outside-gap-exclusion 8
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-short 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-fourth-copy-no-prior-clock-locus 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-early-copy-actual-last-tap 6
+Verified 9 direct mathematical endpoint manifests and all entries.
+Exact paired polynomial pivot lemma and degree-seven padded support verified.
+202751 0 0 240 complete clock degrees; clock, pivot, rate leaders and true padded norm: 186064 60924 75372 73959 78804 24102
+202751 0 1 240 complete clock degrees; clock, pivot, rate leaders and true padded norm: 186064 60924 177264 57864 78804 24102
+202751 0 2 240 complete clock degrees; clock, pivot, rate leaders and true padded norm: 186064 60924 156698 147084 190298 24102
+202751 1 0 240 complete clock degrees; clock, pivot, rate leaders and true padded norm: 186064 60924 62713 93533 74521 24102
+202751 1 1 240 complete clock degrees; clock, pivot, rate leaders and true padded norm: 186064 60924 185001 167252 35660 24102
+202751 1 2 240 complete clock degrees; clock, pivot, rate leaders and true padded norm: 186064 60924 175261 167420 15132 24102
+202987 0 0 240 complete clock degrees; clock, pivot, rate leaders and true padded norm: 137275 81458 127887 54856 56455 41401
+202987 0 1 240 complete clock degrees; clock, pivot, rate leaders and true padded norm: 137275 81458 110779 123865 56455 41401
+202987 0 2 240 complete clock degrees; clock, pivot, rate leaders and true padded norm: 137275 81458 114503 180163 35662 41401
+202987 1 0 240 complete clock degrees; clock, pivot, rate leaders and true padded norm: 137275 81458 29551 167639 139298 41401
+202987 1 1 240 complete clock degrees; clock, pivot, rate leaders and true padded norm: 137275 81458 198183 114689 18120 41401
+202987 1 2 240 complete clock degrees; clock, pivot, rate leaders and true padded norm: 137275 81458 153923 157298 187155 41401

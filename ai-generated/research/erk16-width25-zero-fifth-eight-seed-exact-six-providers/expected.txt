@@ -1,0 +1,2 @@
+35280 six-provider chronologies: quotient tap minors span all six quadratic monomials
+5040 unshared and 30240 shared first-output clocks; all unshared W ports are nonzero

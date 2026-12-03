@@ -1,0 +1,3 @@
+120 literal padded polynomial matrices (5, 7 or 12 rows); 8 identically singular, 85 simultaneous leading drops.
+141 exact and 83 strict distinct-root debits on nonzero determinants, including 106 multivalue fibres.
+Original integer Newton reconstructions and independent finite checks: 656c2f1058282f8f0022f8bf5700bbd0c6bb25d8436284df98476a00884151b4

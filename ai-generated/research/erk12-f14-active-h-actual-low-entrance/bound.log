@@ -1,0 +1,4 @@
+nine original real equations, exact rational preconditioner, radius 1e-58
+outward move < 1e-150, contraction < 1e-36, all individual guards > 1e-20
+relative e, physical h, opening theta, relative z, actual a [0.457782459284204722010409 +/- 3.08e-25] [0.621865939845378685267315 +/- 3.15e-25] [1.20589990827591120220435 +/- 3.50e-25] [0.298312904443216167342984 +/- 3.23e-25] [0.507061823298084221450356 +/- 1.76e-25]
+both actual h taps and original y tap [-0.05595993360203297 +/- 1.40e-18] [-0.2442707637498351 +/- 2.40e-17] [-0.009405962523862449 +/- 1.81e-19]

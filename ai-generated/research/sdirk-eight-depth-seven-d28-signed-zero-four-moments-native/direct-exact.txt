@@ -1,0 +1,2 @@
+d28 signed-zero literal integral contacts, 24 independent factor tests, 4 paid residual rows, coefficientwise Bezout 1
+verified original degree-28 signed-zero record 1003218 ad74d2e365ef822d24164c655499a7fab813b4f3653687764be77719ae52119d

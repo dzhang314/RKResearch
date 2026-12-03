@@ -1,0 +1,8 @@
+Eight Lobatto sites; exact genuine first-rank pole function and original pilot, no second-zero chart.
+Two IVT roots in the same literal held-r chronology; old signed seed weights and clocks are uniformly guarded.
+Seed 1: 200 original old rooted profiles; actual F6/F7/F8 ranks 4/5/7, mixed zeros and no extra off rank.
+Seed 2: 200 original old rooted profiles; actual F6/F7/F8 ranks 4/5/7, mixed zeros and no extra off rank.
+Seed 1: five distinct actual old copies; both literal sixth marks are zero at 0, 1 and a, live at s and z, and match the Jacobi ratio.
+Seed 2: five distinct actual old copies; both literal sixth marks are zero at 0, 1 and a, live at s and z, and match the Jacobi ratio.
+Seed 1: original seventh print at a is strictly negative, forced orthogonal value strictly positive.
+Seed 2: original seventh print at a is strictly negative, forced orthogonal value strictly positive.

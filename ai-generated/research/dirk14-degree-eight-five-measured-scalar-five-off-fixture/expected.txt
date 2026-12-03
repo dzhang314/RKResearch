@@ -1,0 +1,2 @@
+Five separated real off roots of the exact eta=-5093/2000 pencil, with 200 outward bisections.
+Ten distinct live scalar masses, two old negatives; all individual absolute masses >0.005.

@@ -1,0 +1,8 @@
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-fifth-zero-y-zero-sixth-leading-degeneracy-exclusion 8
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-fifth-zero-y-sixth-primitive-differences 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-fifth-zero-y-sixth-linear-factor-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-fifth-zero-y-sixth-leading-x-exclusion 6
+Verified 4 direct mathematical endpoint manifests and all entries.
+Two exact padded projections, norm degrees 2256 and 1538; exact common gcd degree 1319.
+Remaining original x fibres of degrees 6,14,4 have only forbidden v=x, v=1, u=y respectively.
+No genuine simultaneous zero of the carrier bracket and first primitive bracket in the stated chart.

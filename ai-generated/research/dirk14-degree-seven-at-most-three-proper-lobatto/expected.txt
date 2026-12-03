@@ -1,0 +1,1 @@
+Actual marked support, exact degree budgets and strictly interior Jacobi-Lobatto scalar geometry checked.

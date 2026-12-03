@@ -1,0 +1,4 @@
+prime 103 sextic roots [19, 32, 36, 59, 64, 68] rational candidate 65
+49 ordered pairs; kernel dimensions one and two: 42 7
+all finite pencils gcd 1; nonzero infinite minors; witness record SHA256 ee798db105e4cd603a31d7fcddb8ff9a880d3bc7d75568bed21de90aa25cb06a
+OK: no projective fibre over the algebraic closure of the residue field

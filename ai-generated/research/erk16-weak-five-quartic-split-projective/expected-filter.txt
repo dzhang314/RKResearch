@@ -1,0 +1,7 @@
+filter construction: 20 minors; separate degree <=21; normalization unit at 103 True
+exact degrees 630,531; filter/quotient SHA256 46bef8835332afe11e07c76ba35c2417ccbd15fcdd0bd875f0952148cae284f4 7b9a3589e60b5af7af90f7a4f8e1069ffb1acd42105209786718e20874bb28e4
+exact degrees 630,531; filter/quotient SHA256 663fa9fc59ddfaef67a425c90efe7ef540c96e405c51f6b92b8d361a3abe001a 098b801a8631373bbc7ca06fb3c70649521e34aca9ffce22863d09eabac83be7
+coprime quotients modulo 2003 degree preserved
+coprime quotients modulo 2011 degree preserved
+mod 103 quotient gcd degree 0 and value 1
+OK: the two exact integer resultants have gcd equal to the stated filter over QQ

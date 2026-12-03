@@ -1,0 +1,3 @@
+order	module	expected
+1	RKPaidGradeFiveSurplus	RKPaidGradeFiveSurplus.expected.txt
+2	AuditPaidGradeFiveSurplus	AuditPaidGradeFiveSurplus.expected.txt

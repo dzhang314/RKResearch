@@ -1,0 +1,10 @@
+module
+
+import RKPaidGradeFiveSurplus
+
+open RKResearch.Certified.Graded.ForwardPaid
+
+#check separated_grade_five_surplus_paid
+#check original_grade_five_surplus_paid
+#print axioms separated_grade_five_surplus_paid
+#print axioms original_grade_five_surplus_paid

@@ -1,0 +1,6 @@
+opposite weak-four cubic split degree 12; nonzero local pairs: 140
+opposite weak-four prime 1009 degree 280 leading 374 672 resultant 204
+opposite weak-four prime 1013 degree 280 leading 428 580 resultant 211
+opposite weak-four prime 103 degree 280 leading 57 58 resultant 69
+one-sided weak-five cubic prime 1009 degree 120 leading 729 945 resultant 666
+one-sided weak-five cubic prime 103 degree 120 leading 1 82 resultant 54

@@ -1,0 +1,2 @@
+prime 100003 split [1065, 36075, 50002, 63929, 98939] orders {'orders': 1440} guards {} gcd {0: 1440} sample []
+prime 100019 split [7371, 31471, 50010, 68549, 92649] orders {'orders': 1440} guards {} gcd {0: 1440} sample []

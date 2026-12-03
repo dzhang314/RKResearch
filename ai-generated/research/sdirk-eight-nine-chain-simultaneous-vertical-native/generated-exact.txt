@@ -1,0 +1,9 @@
+original ratios 1 1 gate degrees [18, 17, 17] exact monic gcd g^ 8 ; 12 original entries match reflected divided-power input; first two gates alone give the full Bezout identity.
+11: 8 original mass/hop cells + the unlocalized Bezout exit; source digest ba91c52ccbd3b7cd0c2864d34bc62d284e164092bb087457db1484897a0cf050
+original ratios 1 2 gate degrees [18, 17, 17] exact monic gcd g^ 9 ; 12 original entries match reflected divided-power input; first two gates alone give the full Bezout identity.
+12: 8 original mass/hop cells + the unlocalized Bezout exit; source digest 40647a9efcc0a593a515b37a2cd454316c9ff8e983e1832866c9227ab307f8fe
+original ratios 2 1 gate degrees [18, 17, 17] exact monic gcd g^ 9 ; 12 original entries match reflected divided-power input; first two gates alone give the full Bezout identity.
+21: 8 original mass/hop cells + the unlocalized Bezout exit; source digest 4a63927d706bce4f26da42b6314f79cf3fddc74bced8b9e49de03ad410db4c66
+original ratios 2 2 gate degrees [18, 17, 17] exact monic gcd g^ 10 ; 12 original entries match reflected divided-power input; first two gates alone give the full Bezout identity.
+22: 8 original mass/hop cells + the unlocalized Bezout exit; source digest c118708565a6ac62e233bdcd60a20c64d289f0169892616b301ca2c28bcf381d
+full three-matrix archive 6524 bytes SHA256 7964d52cafc8d9ecebcb9bec6b34b8a0693359dd93d7334d3844077f51cbb141

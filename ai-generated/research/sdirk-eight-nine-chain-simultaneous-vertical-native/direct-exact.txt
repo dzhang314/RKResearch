@@ -1,0 +1,4 @@
+(1,1): 12 original 8!-scaled cells and all three gates matched; coefficientwise A det(T)+B polar(M,T) = 12360016498189435401840987456 g^8; full gcd g^8
+(1,2): 12 original 8!-scaled cells and all three gates matched; coefficientwise A det(T)+B polar(M,T) = 766888922497278162377472768 g^9; full gcd g^9
+(2,1): 12 original 8!-scaled cells and all three gates matched; coefficientwise A det(T)+B polar(M,T) = 766888922497278162377472768 g^9; full gcd g^9
+(2,2): 12 original 8!-scaled cells and all three gates matched; coefficientwise A det(T)+B polar(M,T) = 3380482173656022349824 g^10; full gcd g^10

@@ -1,0 +1,4 @@
+original ratios 1 1 gate degrees [18, 17, 17] exact monic gcd g^ 8 ; 12 original entries match reflected divided-power input; first two gates alone give the full Bezout identity.
+original ratios 1 2 gate degrees [18, 17, 17] exact monic gcd g^ 9 ; 12 original entries match reflected divided-power input; first two gates alone give the full Bezout identity.
+original ratios 2 1 gate degrees [18, 17, 17] exact monic gcd g^ 9 ; 12 original entries match reflected divided-power input; first two gates alone give the full Bezout identity.
+original ratios 2 2 gate degrees [18, 17, 17] exact monic gcd g^ 10 ; 12 original entries match reflected divided-power input; first two gates alone give the full Bezout identity.

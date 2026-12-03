@@ -1,0 +1,10 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-short 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-tail-rank 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-proper-both-mismatch-cut 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-one-exterior-four-proper-rank 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-five-proper-one-exterior-rank 6
+dirk14-m6-invariant-fourth-two-nonzero-core-clocks 6
+dirk14-m6-one-two-live-q-gram-single-exception 6
+Verified 7 direct mathematical endpoint manifests and all entries.
+202751 15 proper quadruple sets; fixed four-read determinant product 111939
+202987 15 proper quadruple sets; fixed four-read determinant product 77714

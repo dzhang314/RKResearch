@@ -1,0 +1,3 @@
+360 original nine-edge chain controls, counts for no loss, only ordinary, only signed, both: [86, 93, 89, 92]
+silent-weight fixtures 272 repeated middle clocks 134 ; exact three-hop product and delayed two-site pencils passed.
+Local algebra/graph checks; full order-eight equations are not asserted for these fixtures.

@@ -1,0 +1,7 @@
+packet	manifest_sha256
+dirk14-m6-original-zero-numerical-pools-complete	a3b918e86c3647d4cea4b7b55463d746d39a2d78bb69acc62447dab99750c891
+dirk14-m6-one-two-zero-bw-complete	ad36018a121c20d234a838785036cbf4ed23bf256704aedcf0d323c63a054696
+dirk14-m6-one-two-zero-bw-escaping-fourth-complete	5d6ca0a3328fb2edd1796304d1ac8c5e6bd95bff0ecabbd6d2dde48e9358a246
+dirk14-m6-one-two-live-bw-saturated-nonlocal-complete	f294b8f6d4cb6a1182acf8214378ab895acf8f6aca18921e1af490e44cfb83e3
+dirk14-m6-one-two-live-bw-nonlocal-unsaturated-escaping-complete	00e64a5b99706fa8e4717af4c2c6735acb979b3caabbcd12d897bda962c53b6f
+dirk14-m6-one-two-live-bw-nonlocal-invariant-fourth-exclusion	209ae85314132e2b4193e540df9363238ee7f661468fce2e6c290dcbc2785e3a

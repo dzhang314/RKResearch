@@ -1,0 +1,8 @@
+dirk14-m6-original-zero-numerical-pools-complete 5
+dirk14-m6-one-two-zero-bw-complete 5
+dirk14-m6-one-two-zero-bw-escaping-fourth-complete 6
+dirk14-m6-one-two-live-bw-saturated-nonlocal-complete 7
+dirk14-m6-one-two-live-bw-nonlocal-unsaturated-escaping-complete 5
+dirk14-m6-one-two-live-bw-nonlocal-invariant-fourth-exclusion 6
+Verified 6 direct mathematical endpoint manifests and all entries.
+Original real M6 (1,2) forces actual local d and two live numerical head pools.

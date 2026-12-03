@@ -1,0 +1,8 @@
+dirk14-width-nineteen-full-eleven-dispatch 8
+dirk14-m6-one-two-live-q-gram-single-exception 6
+dirk14-m6-one-two-live-bw-all-head-count-profiles 6
+dirk14-m6-invariant-fourth-two-nonzero-core-clocks 6
+dirk-two-indicator-mask-one-fifth-direction-obstruction 4
+dirk-one-indicator-one-local-mask-fifth-rank-obstruction 6
+Verified 6 direct mathematical endpoint manifests and all entries.
+Exact formal-head Gram identity verified in 36 zero, nonzero and signed cases.

@@ -1,0 +1,90 @@
+PASS 01234 CHI forward degrees [3, 4] gcd 1
+PASS 01234 CIH nonzero degrees [3, 3, 3, 4, 5, 4] gcd 1
+PASS 01234 HCI forward degrees [3, 4] gcd 1
+PASS 01234 HIC nonzero degrees [3, 3, 3, 5, 6, 5] gcd 1
+PASS 01234 ICH nonzero degrees [5, 4, 4, 5] gcd 1
+PASS 01234 IHC nonzero degrees [5, 5, 4, 5] gcd 1
+PASS 01243 CHI forward degrees [3, 4] gcd 1
+PASS 01243 CIH nonzero degrees [3, 3, 3, 4, 5, 4] gcd 1
+PASS 01243 HCI forward degrees [3, 4] gcd 1
+PASS 01243 HIC nonzero degrees [3, 3, 3, 5, 6, 5] gcd 1
+PASS 01243 ICH nonzero degrees [5, 4, 4, 5] gcd 1
+PASS 01243 IHC nonzero degrees [5, 5, 4, 5] gcd 1
+PASS 01423 CHI forward degrees [3, 4] gcd 1
+PASS 01423 CIH nonzero degrees [3, 3, 3, 4, 5, 4] gcd 1
+PASS 01423 HCI forward degrees [3, 4] gcd 1
+PASS 01423 HIC nonzero degrees [3, 3, 3, 5, 6, 5] gcd 1
+PASS 01423 ICH nonzero degrees [5, 4, 4, 5] gcd 1
+PASS 01423 IHC nonzero degrees [5, 5, 4, 5] gcd 1
+PASS 02134 CHI forward degrees [3, 4] gcd 1
+PASS 02134 CIH nonzero degrees [3, 3, 3, 4, 5, 4] gcd 1
+PASS 02134 HCI forward degrees [3, 4] gcd 1
+PASS 02134 HIC nonzero degrees [3, 3, 3, 5, 6, 5] gcd 1
+PASS 02134 ICH nonzero degrees [5, 4, 4, 5] gcd 1
+PASS 02134 IHC nonzero degrees [5, 5, 4, 5] gcd 1
+PASS 02143 CHI forward degrees [3, 4] gcd 1
+PASS 02143 CIH nonzero degrees [3, 3, 3, 4, 5, 4] gcd 1
+PASS 02143 HCI forward degrees [3, 4] gcd 1
+PASS 02143 HIC nonzero degrees [3, 3, 3, 5, 6, 5] gcd 1
+PASS 02143 ICH nonzero degrees [5, 4, 4, 5] gcd 1
+PASS 02143 IHC nonzero degrees [5, 5, 4, 5] gcd 1
+PASS 02314 CHI forward degrees [3, 4] gcd 1
+PASS 02314 CIH nonzero degrees [3, 3, 3, 4, 5, 4] gcd 1
+PASS 02314 HCI forward degrees [3, 4] gcd 1
+PASS 02314 HIC nonzero degrees [3, 3, 3, 5, 6, 5] gcd 1
+PASS 02314 ICH nonzero degrees [5, 4, 4, 5] gcd 1
+PASS 02314 IHC nonzero degrees [5, 5, 4, 5] gcd 1
+PASS 02341 CHI forward degrees [3, 4] gcd 1
+PASS 02341 CIH nonzero degrees [3, 3, 3, 4, 5, 4] gcd 1
+PASS 02341 HCI forward degrees [3, 4] gcd 1
+PASS 02341 HIC nonzero degrees [3, 3, 3, 5, 6, 5] gcd 1
+PASS 02341 ICH nonzero degrees [5, 4, 4, 5] gcd 1
+PASS 02341 IHC nonzero degrees [5, 5, 4, 5] gcd 1
+PASS 02413 CHI forward degrees [3, 4] gcd 1
+PASS 02413 CIH nonzero degrees [3, 3, 3, 4, 5, 4] gcd 1
+PASS 02413 HCI forward degrees [3, 4] gcd 1
+PASS 02413 HIC nonzero degrees [3, 3, 3, 5, 6, 5] gcd 1
+PASS 02413 ICH nonzero degrees [5, 4, 4, 5] gcd 1
+PASS 02413 IHC nonzero degrees [5, 5, 4, 5] gcd 1
+PASS 02431 CHI forward degrees [3, 4] gcd 1
+PASS 02431 CIH nonzero degrees [3, 3, 3, 4, 5, 4] gcd 1
+PASS 02431 HCI forward degrees [3, 4] gcd 1
+PASS 02431 HIC nonzero degrees [3, 3, 3, 5, 6, 5] gcd 1
+PASS 02431 ICH nonzero degrees [5, 4, 4, 5] gcd 1
+PASS 02431 IHC nonzero degrees [5, 5, 4, 5] gcd 1
+PASS 04123 CHI forward degrees [3, 4] gcd 1
+PASS 04123 CIH nonzero degrees [3, 3, 3, 4, 5, 4] gcd 1
+PASS 04123 HCI forward degrees [3, 4] gcd 1
+PASS 04123 HIC nonzero degrees [3, 3, 3, 5, 6, 5] gcd 1
+PASS 04123 ICH nonzero degrees [5, 4, 4, 5] gcd 1
+PASS 04123 IHC nonzero degrees [5, 5, 4, 5] gcd 1
+PASS 04213 CHI forward degrees [3, 4] gcd 1
+PASS 04213 CIH nonzero degrees [3, 3, 3, 4, 5, 4] gcd 1
+PASS 04213 HCI forward degrees [3, 4] gcd 1
+PASS 04213 HIC nonzero degrees [3, 3, 3, 5, 6, 5] gcd 1
+PASS 04213 ICH nonzero degrees [5, 4, 4, 5] gcd 1
+PASS 04213 IHC nonzero degrees [5, 5, 4, 5] gcd 1
+PASS 04231 CHI forward degrees [3, 4] gcd 1
+PASS 04231 CIH nonzero degrees [3, 3, 3, 4, 5, 4] gcd 1
+PASS 04231 HCI forward degrees [3, 4] gcd 1
+PASS 04231 HIC nonzero degrees [3, 3, 3, 5, 6, 5] gcd 1
+PASS 04231 ICH nonzero degrees [5, 4, 4, 5] gcd 1
+PASS 04231 IHC nonzero degrees [5, 5, 4, 5] gcd 1
+PASS 40123 CHI forward degrees [3, 4] gcd 1
+PASS 40123 CIH nonzero degrees [3, 3, 3, 4, 5, 4] gcd 1
+PASS 40123 HCI forward degrees [3, 4] gcd 1
+PASS 40123 HIC nonzero degrees [3, 3, 3, 5, 6, 5] gcd 1
+PASS 40123 ICH nonzero degrees [5, 4, 4, 5] gcd 1
+PASS 40123 IHC nonzero degrees [5, 5, 4, 5] gcd 1
+PASS 40213 CHI forward degrees [3, 4] gcd 1
+PASS 40213 CIH nonzero degrees [3, 3, 3, 4, 5, 4] gcd 1
+PASS 40213 HCI forward degrees [3, 4] gcd 1
+PASS 40213 HIC nonzero degrees [3, 3, 3, 5, 6, 5] gcd 1
+PASS 40213 ICH nonzero degrees [5, 4, 4, 5] gcd 1
+PASS 40213 IHC nonzero degrees [5, 5, 4, 5] gcd 1
+PASS 40231 CHI forward degrees [3, 4] gcd 1
+PASS 40231 CIH nonzero degrees [3, 3, 3, 4, 5, 4] gcd 1
+PASS 40231 HCI forward degrees [3, 4] gcd 1
+PASS 40231 HIC nonzero degrees [3, 3, 3, 5, 6, 5] gcd 1
+PASS 40231 ICH nonzero degrees [5, 4, 4, 5] gcd 1
+PASS 40231 IHC nonzero degrees [5, 5, 4, 5] gcd 1

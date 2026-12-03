@@ -1,0 +1,11 @@
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-shared-four-amplitudes 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-inverse-no-pure-before-entry 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-no-eigenline 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-third-contact 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-fourth-visibility 6
+dirk14-m6-two-two-live-bw-twelve-head-headed-formal-jacobi-prefix 6
+dirk14-m6-two-two-live-bw-unsaturated-escaping-first-two-calibration 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-gap-mask 6
+Verified 8 direct mathematical endpoint manifests and all entries.
+Paid Jacobi moments and nonzero missing-root identity: 40 exact arithmetic checks.
+Literal first forward θ 3..6; literal retained inverse root 16/15/14; two explicit pivots.

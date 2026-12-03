@@ -1,0 +1,4 @@
+phase 1 front : three affine gates; all three original scaled cross-products match the published sextics
+phase 1 rear : three affine gates; all three original scaled cross-products match the published sextics
+phase 2 front : three affine gates; all three original scaled cross-products match the published sextics
+phase 2 rear : three affine gates; all three original scaled cross-products match the published sextics

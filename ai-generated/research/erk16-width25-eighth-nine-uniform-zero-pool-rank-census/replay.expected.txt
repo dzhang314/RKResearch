@@ -1,0 +1,2 @@
+Only pure ranks (3,5,7,8,9) and fibre-kernel ranks (3,4,5,5,5).
+Nine numerical h labels; physical (h sites, blind axes): [(18, 4), (18, 5), (19, 4)]

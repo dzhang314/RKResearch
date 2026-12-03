@@ -1,0 +1,9 @@
+dirk14-m6-one-two-original-three-carrier-retained-data 6
+dirk14-m6-one-two-original-three-carrier-necessity 6
+dirk14-m6-one-two-live-q-gram-single-exception 6
+dirk14-m6-one-two-live-bw-all-head-count-profiles 6
+dirk14-m6-one-two-original-saturated-complete 6
+Verified 5 direct mathematical endpoint manifests and all entries.
+Exact zero summed causal tap, with both original strict taps nonzero and matched interpositions retained.
+Two distinct actual ratios at one clock preserve an independent direct S(v) debit.
+All seven canonical reverse endpoints byte-match; off-pole charged three-carrier group excluded.

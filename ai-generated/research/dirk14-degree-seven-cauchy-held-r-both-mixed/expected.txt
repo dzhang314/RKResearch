@@ -1,0 +1,9 @@
+First actual quartic and second actual cubic have strict separated live-clock roots.
+Inverse Jacobi attachment gives seven distinct proper sites and both live density controls.
+Two IVT roots in the same literal held-r chronology; old signed seed weights and clocks are uniformly guarded.
+Both original clean-row print pairs zero; first print live in the literal old chronology.
+Root 1: 200 literal old profiles, 14 scalar moments, 14 print moments, both mixed zeros.
+Root 1: actual F6/F7/F8 ranks 4/5/7; signed P7+F6 decoder rank 12; off ranks 2/3.
+Both original clean-row print pairs zero; first print live in the literal old chronology.
+Root 2: 200 literal old profiles, 14 scalar moments, 14 print moments, both mixed zeros.
+Root 2: actual F6/F7/F8 ranks 4/5/7; signed P7+F6 decoder rank 12; off ranks 2/3.

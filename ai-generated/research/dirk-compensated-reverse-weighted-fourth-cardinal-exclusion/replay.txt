@@ -1,0 +1,8 @@
+dirk-compensated-reverse-weighted-third-zero-diagonal 4
+dirk14-width-nineteen-full-eleven-dispatch 8
+dirk14-m6-one-two-live-bw-local-cubic-ordinary-supported-reverse-charge 6
+dirk14-m6-one-two-live-bw-local-saturated-escaping-signed-square 5
+dirk-compensated-reverse-weighted-third-cardinal-neutral-exclusion 6
+Verified 5 direct mathematical endpoint manifests and all entries.
+Exact normalized weighted cubic Gram 1/43200
+Charged-third residual root 32/35 fails the cubic by 4/175

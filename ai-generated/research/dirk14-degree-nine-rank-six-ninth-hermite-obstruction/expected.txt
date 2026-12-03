@@ -1,0 +1,4 @@
+Exact Hermite determinant on cubics: B(u) B(v) (v-u)^4, independently of both B derivatives.
+Seed 1: actual cubic/F6 decomposition, four independent polynomial primitives, and all 200 size-through-eight anchor trees verified.
+Seed 2: actual cubic/F6 decomposition, four independent polynomial primitives, and all 200 size-through-eight anchor trees verified.
+If the extra seventh-order defect were present, the two subsequent measured residual rows would have rank at most one, not two.

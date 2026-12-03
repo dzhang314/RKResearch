@@ -1,0 +1,13 @@
+exact Q root at 1, leading-degree reduction verified by scalar moments
+quartic isolate 721/5000 7211/50000
+quartic isolate 16353/50000 8177/25000
+quartic isolate 10341/25000 20683/50000
+quartic isolate 289/625 23121/50000
+actual old primitive responses rank two; true safe size-seven rank two at all five sites
+(0, 1) regular moment rank, actual fourth-from-last residual positive
+(0, 2) regular moment rank, actual fourth-from-last residual positive
+(0, 3) regular moment rank, actual fourth-from-last residual positive
+(1, 2) regular moment rank, actual fourth-from-last residual positive
+(1, 3) regular moment rank, actual fourth-from-last residual positive
+(2, 3) regular moment rank, actual fourth-from-last residual negative
+all six guarded real corrected-mark branches; exact fixed-mesh chronology veto

@@ -1,0 +1,14 @@
+dirk14-m6-two-two-live-bw-escaping-twelve-head-headless-remaining-placements 6
+dirk14-m6-two-two-live-bw-escaping-isolated-three-raw-carrier 6
+dirk14-m6-two-two-live-bw-twelve-head-nonformal-shared-inverse-tail 7
+dirk14-m6-two-two-live-bw-twelve-head-nonformal-shared-five-inverse-heads 7
+dirk14-m6-two-two-live-bw-twelve-head-nonformal-shared-four-inverse-poles 8
+dirk14-m6-two-two-live-bw-twelve-head-nonformal-shared-four-poles-bilateral-exclusion 10
+Verified 6 direct mathematical endpoint manifests and all entries.
+Embedding 1: 26 certified necessary pole intervals, each at distance >2/25 from 1.
+Embedding 2: 26 certified necessary pole intervals, each at distance >2/25 from 1.
+Embedding 3: 30 certified necessary pole intervals, each at distance >2/25 from 1.
+Embedding 4: 22 certified necessary pole intervals, each at distance >2/25 from 1.
+Embedding 5: 26 certified necessary pole intervals, each at distance >2/25 from 1.
+Embedding 6: 30 certified necessary pole intervals, each at distance >2/25 from 1.
+All six original fixed roots covered; the actual shared reverse numeric-zero clock requires the excluded absolute inverse pole 1.

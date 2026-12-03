@@ -1,0 +1,6 @@
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-third-contact 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-shared-four-amplitudes 6
+dirk14-m6-two-two-live-bw-twelve-head-headed-formal-jacobi-prefix 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-retained-root-tail 6
+Verified 4 direct mathematical endpoint manifests and all entries.
+192 exact signed D₂/D₃, second diagonal, physical Nd tap and terminal D₁ controls.

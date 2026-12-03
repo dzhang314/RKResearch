@@ -1,0 +1,43 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+RKCert/ReviewedNative/GradedProducts.lean:21:37: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+'RKResearch.Certified.GradedPathHeight.Profile.central_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.GradedPathHeight.Profile.central_long_full' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.GradedPathHeight.Profile.singleton_row_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthEight.CentralPower.cancelled_words' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthEight.CentralPower.two_live_iff_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthEight.CentralPower.outer_live' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthEight.CentralPower.true_mass_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthEight.CentralPower.two_model' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthEight.CentralPower.symmetric2' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.DepthEight.CentralPower.symmetric3' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.DepthEight.CentralPower.specialize_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthEight.CentralPower.central_scalar_system' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

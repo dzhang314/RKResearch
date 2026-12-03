@@ -1,0 +1,3 @@
+middle 2 literal full coefficient-degree grid: 112 exact rooted reads vs frozen symmetric native coefficients
+middle 3 literal full coefficient-degree grid: 128 exact rooted reads vs frozen symmetric native coefficients
+625 physical covers, 129 cancelled, 48 with both path products live; 369 with an individual central tap zero; original b has silent weights

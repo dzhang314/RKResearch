@@ -1,0 +1,2 @@
+both integral moment matrices from the original beta coefficients; symmetry checked as exact polynomial identities in g,x,y
+four full-length source words for the two-hop sandwich; generated 10 native modules

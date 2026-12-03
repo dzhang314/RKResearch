@@ -1,0 +1,2 @@
+prime 103 split degree 4 right | left/right | two-left 147 630 245 all nonzero
+prime 1033 split degree 1 right | left/right | two-left 147 630 245 all nonzero

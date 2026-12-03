@@ -1,0 +1,1 @@
+four degree-18 normalized beta grid minors at 103, unit endpoints and gcd one

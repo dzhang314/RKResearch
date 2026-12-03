@@ -1,0 +1,10 @@
+dirk14-m6-one-two-live-bw-saturated-invariant-proper-headless-pure-sixth-weighted-alignment 6
+dirk14-m6-one-two-live-bw-all-head-count-profiles 6
+dirk14-m6-one-two-live-bw-saturated-invariant-no-headed-pole-exclusion 6
+dirk14-m6-one-one-matching-affine-one-shared-polar-fixed-moment-exclusion 6
+Verified 4 direct mathematical endpoint manifests and all entries.
+Fixed sextic: exact six differential coefficient identities; nonzero top, only repeated points 0/1 allowed.
+202751 5 complete marked/regular determinants 6 6 proper leads 15 10 be60406851d7caa77fdd39851bdcfe1a05c4c6946a9a4b05e269077827c40887
+202751 4 complete marked/regular determinants 30 15 proper leads 10 6 d80ebbbedcee770407feb5e1964e62a05bab5c2b193f56c089607fbfc5382bf9
+202987 5 complete marked/regular determinants 6 6 proper leads 15 10 c5dacaee4b4ae7e49b354ab493fc622465691077245e82a9de891b2430a75bad
+202987 4 complete marked/regular determinants 30 15 proper leads 10 6 62c3438ec40d05fc8003892953b1b496dbc194aa2872eb844a773ceebf344fd8

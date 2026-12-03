@@ -1,0 +1,4 @@
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-gap-mask 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-fourth-visibility 6
+Verified 2 direct mathematical endpoint manifests and all entries.
+Exact shared four-amplitude controls: constant 60, no root 60, pivot root 50, retained root 150.

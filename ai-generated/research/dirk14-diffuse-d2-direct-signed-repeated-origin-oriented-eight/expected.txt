@@ -1,0 +1,6 @@
+All 14 physical scalar shares live with magnitude > .000035; 13 numerical sites in [0,1] with gaps > .009.
+All 14 original scalar and 10 marked cardinal moments; scalar order-15 defect sign: 1
+All 80 literal signed raw row comparisons replay on the certified moved old orientation.
+True projected old orientation; both literal weighted input squares and the three-site allocation pivot are live.
+Actual old eight: live dirty-root choice, 72 component and 200 rooted checks, and nonzero a priori restoration divisors.
+No projected ninth, forward restorations, or ordinary order-fourteen claim.

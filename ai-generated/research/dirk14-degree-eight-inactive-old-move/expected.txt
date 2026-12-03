@@ -1,0 +1,5 @@
+Exact moved v: nonpolar outward bracket for the actual sixth-print ratio to (X-1)J6.
+Seed 1: q in its disjoint outward bracket, 13 literal old rows, exact old ranks 4/5/7, degree-eight decoder and six genuine BP2 evaluations.
+Seed 1: all 200 old profiles; both original size-eight prints match (X-1)J6, actual size-nine seventh print matches its three-mode Jacobi target.
+Seed 2: q in its disjoint outward bracket, 13 literal old rows, exact old ranks 4/5/7, degree-eight decoder and six genuine BP2 evaluations.
+Seed 2: all 200 old profiles; both original size-eight prints match (X-1)J6, actual size-nine seventh print matches its three-mode Jacobi target.

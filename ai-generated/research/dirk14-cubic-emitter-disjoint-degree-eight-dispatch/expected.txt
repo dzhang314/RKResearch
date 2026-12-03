@@ -1,0 +1,7 @@
+dirk14-order-six-cubic-reverse-rank-four-old: pinned bytes and exact replay.
+dirk14-degree-eight-inactive-fixed-mark-cap: pinned bytes and exact replay.
+dirk14-cubic-reverse-rank-four-first-clean-veto: pinned bytes and exact replay.
+dirk14-cubic-reverse-rank-seven-tenth-cap: pinned bytes and exact replay.
+dirk14-cubic-reverse-rank-six-m-scalar-tenth-cap: pinned bytes and exact replay.
+dirk14-cubic-reverse-rank-six-m-zero-tenth-cap: pinned bytes and exact replay.
+All first-clean and ninth-rank branches accounted for in the fixed disjoint cubic-emitter fold.

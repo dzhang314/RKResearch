@@ -1,0 +1,2 @@
+T2 binary count 4 pivot factor a^9 T^9 bidegree (90, 45) resultant degrees (6723, 6723) gcd a^1377
+T3 binary count 4 pivot factor a^9 T^9 bidegree (90, 45) resultant degrees (6723, 6723) gcd a^1377

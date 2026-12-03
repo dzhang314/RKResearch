@@ -1,0 +1,7 @@
+Strict implicit scale direction: d nu/d eta in (8.7,9.5); both actual old anchors move.
+Genuinely quadratic cofactor: fixed physical scale 11/20, extra coefficient in (-.207,-.206); high complement live.
+Original degree-13 signed scalar exactness and ten cardinal marked moments; 13 sites in [0,1], gaps > .018.
+All 14 assigned physical weights have magnitude > .000035; scalar order-15 defect sign: 1
+All 80 original raw comparisons pass, with distinct live origin shares and genuine repeated-origin donor taps.
+Lower projected targets kill U'; the uncorrected degree-six numerator has strictly nonzero F pairing.
+The moved old eight and its non-anchor restoration divisors replay; no later row or ordinary-order claim.

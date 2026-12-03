@@ -1,0 +1,10 @@
+dirk14-m6-one-two-live-bw-local-saturated-escaping-signed-square 5
+dirk14-m6-one-two-live-bw-local-saturated-h2-constant-zero-square-complete 6
+dirk14-m6-one-two-live-bw-affine-h2-zero-square-complete 6
+dirk14-m6-one-two-live-bw-local-saturated-h3-zero-square-complete 6
+dirk14-m6-one-two-original-nonlocal-complete 5
+dirk14-m6-one-two-live-bw-local-invariant-fourth-complete 5
+dirk14-m6-one-two-live-bw-local-saturated-nonzero-square-origin-and-amplitude-product 6
+Verified 7 direct mathematical endpoint manifests and all entries.
+dirk14-m6-one-two-live-bw-affine-h2-zero-square-complete 65136a0662502ec9871aefcfdf15ab2a109fe8a46f9b2ee0c5c26fb2a0861c96
+All three classified original zero-square saturated escaping local M6 (1,2) cases excluded.

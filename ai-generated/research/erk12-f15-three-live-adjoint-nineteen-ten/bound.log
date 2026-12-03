@@ -1,0 +1,4 @@
+four original equations at a true real root; radius 1e-99, move <1e-135, Lipschitz <1e-56
+all twelve labels distinct, separation >.026; physical/alpha/beta/weight pivots >1e-10
+actual alpha,beta and visibly nonzero response up through all three earlier sources [18.0729780046442528 +/- 4.71e-17] [-19.6874326978145617 +/- 3.00e-17] [-5.51666618123260340e-6 +/- 2.24e-24] [-4.23397005392242321e-7 +/- 9.27e-27] [-2.42975896129628759e-6 +/- 2.41e-24]
+remaining actual second high and d3 [-2.19701849774286882e-8 +/- 1.12e-27] [5.73509693812194162e-8 +/- 1.49e-28]

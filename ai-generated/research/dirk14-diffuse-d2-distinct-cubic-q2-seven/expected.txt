@@ -1,0 +1,6 @@
+Normalized first and second proper departures at 2/5 and 4/5; the released degree-five mark is nonzero.
+Exact nonzero correction coefficient: 1493241851646675/549286636451717
+14 distinct sites in [0,1], gaps > .031; all physical scalar masses > .00027 in magnitude.
+All 14 scalar and 10 marked cardinal moments; strict scalar order-15 defect sign: 1
+All 70 physical signed raw comparisons survive the scalar attachment with no repeated clock.
+No old orientation, eighth, forward restoration, or ordinary order-fourteen claim.

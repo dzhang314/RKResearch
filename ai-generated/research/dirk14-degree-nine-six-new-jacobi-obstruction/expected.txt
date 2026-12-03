@@ -1,0 +1,4 @@
+Degree-six polynomial: all six original X(1-X) moments vanish exactly.
+Twelve-site cofactor filtration: unit triangular quotient blocks verified for sizes 1 through 11.
+Embedding 1: original rows 10 and 11 give ratio in (0.221,0.223); required Jacobi ratio in (2.626,2.628).
+Embedding 2: original rows 10 and 11 give ratio in (0.221,0.223); required Jacobi ratio in (2.626,2.628).

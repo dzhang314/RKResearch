@@ -1,0 +1,19 @@
+dirk14-m6-two-two-live-bw-twelve-head-formal-pole-shared-four-four-bilateral 10
+dirk14-m6-two-two-live-bw-twelve-head-formal-pole-distinct-d-four-four 6
+dirk14-m6-two-two-live-bw-twelve-head-formal-pole-early-mark-fourth-contact 7
+dirk14-m6-two-two-live-bw-twelve-head-formal-pole-first-three-mark-loci 7
+dirk14-m6-two-two-live-bw-twelve-head-formal-pole-fourth-amplitude-corrected 11
+Verified 5 direct mathematical endpoint manifests and all entries.
+Embedding 1: complete 10/26/60 new fourth/fifth/sixth covers; prospective tuples (18, 18, 24, 92) by marker.
+Embedding 2: complete 12/36/108 new fourth/fifth/sixth covers; prospective tuples (24, 24, 60, 64) by marker.
+Embedding 3: complete 18/50/176 new fourth/fifth/sixth covers; prospective tuples (60, 60, 56, 104) by marker.
+Embedding 4: complete 14/42/144 new fourth/fifth/sixth covers; prospective tuples (70, 70, 4, 60) by marker.
+Embedding 5: complete 12/40/132 new fourth/fifth/sixth covers; prospective tuples (40, 40, 52, 72) by marker.
+Embedding 6: complete 14/38/104 new fourth/fifth/sixth covers; prospective tuples (38, 38, 28, 84) by marker.
+Original embedding 1: all 20848 opposite pairs outside 4+4 ruled out by the paid actual sixth contact and fixed missing quartic.
+Original embedding 2: all 30480 opposite pairs outside 4+4 ruled out by the paid actual sixth contact and fixed missing quartic.
+Original embedding 3: all 50880 opposite pairs outside 4+4 ruled out by the paid actual sixth contact and fixed missing quartic.
+Original embedding 4: all 50880 opposite pairs outside 4+4 ruled out by the paid actual sixth contact and fixed missing quartic.
+Original embedding 5: all 30480 opposite pairs outside 4+4 ruled out by the paid actual sixth contact and fixed missing quartic.
+Original embedding 6: all 20848 opposite pairs outside 4+4 ruled out by the paid actual sixth contact and fixed missing quartic.
+All 204416 genuine necessary opposite prefix pairs excluded in this mixed-marker dispatch; no wider bound asserted.

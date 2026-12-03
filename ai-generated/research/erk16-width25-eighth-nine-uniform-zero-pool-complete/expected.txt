@@ -1,0 +1,3 @@
+Exact terminal primitive factors and stop values passed.
+Exact first and quadratic repair integrals passed.
+Exact two-site determinant and fifth-weight identities passed.

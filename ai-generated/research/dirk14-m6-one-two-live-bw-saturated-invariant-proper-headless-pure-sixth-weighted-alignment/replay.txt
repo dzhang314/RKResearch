@@ -1,0 +1,7 @@
+dirk14-m6-one-two-live-bw-saturated-invariant-proper-headless-pure-sixth-clean-or-unit-exclusion 6
+dirk14-m6-one-two-live-bw-affine-h2-actual-sixth-diagonal-and-moments 6
+dirk14-m6-one-two-live-bw-affine-h2-regular-seventh-exclusion 6
+Verified 3 direct mathematical endpoint manifests and all entries.
+Six signed pure/fresh fixtures, both actual zero histories, and the exact old-to-new weighted hull relation.
+Three exact padded cubic adjacent-shift checks, with lambda at a sampled index and w=u retained.
+Fifteen exact anchored derivative recurrences, supporting the consecutive-real-derivative obstruction.

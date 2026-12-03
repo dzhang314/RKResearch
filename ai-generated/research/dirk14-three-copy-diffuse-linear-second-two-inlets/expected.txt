@@ -1,0 +1,4 @@
+Scalar attachment: 15 live distinct physical sites, exact degree thirteen and strict scalar next defect.
+Actual five reverse rows: (3, 3/2) erased v: False 45 raw identities, high targets, rank 11 and restore pivot.
+Scalar attachment: 14 live distinct physical sites, exact degree thirteen and strict scalar next defect.
+Actual five reverse rows: (-1/3, 1/4) erased v: True 45 raw identities, high targets, rank 11 and restore pivot.

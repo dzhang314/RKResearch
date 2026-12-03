@@ -1,0 +1,4 @@
+eight original exact gates; radius 1e-100, outward move < 1e-154, Lipschitz < 1e-67
+all 12 labels interior except 0,1 and separated > .009; all original guarded pivots > 1e-12
+actual h,b, tau,signed outgoing a/b taps at w [0.50044028494635033817 +/- 4.20e-21] [0.51041633783022873501 +/- 2.60e-21] [-0.0010223449643163068109 +/- 2.35e-23] [-0.010055211462238290085 +/- 4.76e-22] [0.89842664923078205834 +/- 1.32e-21]
+first unpaid actual C4 and two distinct higher unary-affine tests [2.9564845950501511111e-8 +/- 3.17e-28] [4.5614378238752752733e-6 +/- 4.81e-26] [1.8808275163745386072e-6 +/- 1.51e-26]

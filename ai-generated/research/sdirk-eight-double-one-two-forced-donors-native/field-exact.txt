@@ -1,0 +1,4 @@
+raw [(167, 2375), (167, 2375), (167, 2372)]
+reduced [(41, 278), (41, 278), (41, 276)]
+norm, inverse [(123, 828), (41, 2217)]
+scale 1631 1 unit bits 2416 ; normalized degree 41 928ef01ea704b62aa836c9ead98bfcfb3844e497c54e5d1dd7618e1d481bae2d

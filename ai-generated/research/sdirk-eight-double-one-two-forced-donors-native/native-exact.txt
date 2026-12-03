@@ -1,0 +1,23 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+RKCert/ReviewedNative/GradedProducts.lean:21:37: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+'RKResearch.Certified.ScaledNodalQuadrature.read_quadrature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.ScaledNodalQuadrature.quadratic_nodal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.OmittedCubicNorm.third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.OmittedCubicNorm.norm_zero' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.FiveFortyTwo.Seven.suffix_sites' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.FiveFortyTwo.Seven.support_seven' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.FiveFortyTwo.Seven.reduced_norm_ne' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.FiveFortyTwo.Seven.seven_nodal_impossible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.FiveFortyTwo.first_two_zero_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.FiveFortyTwo.first_two_donor_quadratic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

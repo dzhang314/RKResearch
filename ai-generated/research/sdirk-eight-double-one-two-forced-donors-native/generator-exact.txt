@@ -1,0 +1,4 @@
+q0check degree 167 quotient slots 126 radix bits 2379
+q1check degree 167 quotient slots 126 radix bits 2379
+q2check degree 167 quotient slots 126 radix bits 2379
+invCheck degree 164 quotient slots 123 radix bits 3060

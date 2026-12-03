@@ -1,0 +1,4 @@
+32 literal nodal subset terms; three degree-167 polynomial differences divisible over Z, quotient slots 126 126 126
+literal companion determinant of degree 123 and its inverse: 123 exact integer quotient slots, nonzero constant bits 2416
+finite controls 101 17 unscaled nodal coefficients and determinant 79 10 17 1
+finite controls 103 3 unscaled nodal coefficients and determinant 26 13 19 41

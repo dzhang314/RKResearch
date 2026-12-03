@@ -1,0 +1,8 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'RKResearch.Certified.Graded.cubic_rank_two_of_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.zero_from_two_reads' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.const_predecessor_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.departure_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.CubicReads.first_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.CubicReads.first_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.CubicReads.physical_identities' depends on axioms: [propext, Classical.choice, Quot.sound]

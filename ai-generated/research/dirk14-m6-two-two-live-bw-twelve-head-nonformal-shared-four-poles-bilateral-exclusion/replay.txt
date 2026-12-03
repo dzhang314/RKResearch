@@ -1,0 +1,10 @@
+dirk14-m6-two-two-live-bw-twelve-head-nonformal-shared-forward-four-heads 6
+dirk14-m6-two-two-live-bw-twelve-head-nonformal-shared-four-inverse-poles 8
+Verified 2 direct mathematical endpoint manifests and all entries.
+Embedding 1: 26 forward and 30 reflected inverse necessary real pole intervals; every pair separated by >1/2000.
+Embedding 2: 26 forward and 26 reflected inverse necessary real pole intervals; every pair separated by >1/2000.
+Embedding 3: 30 forward and 22 reflected inverse necessary real pole intervals; every pair separated by >1/2000.
+Embedding 4: 22 forward and 30 reflected inverse necessary real pole intervals; every pair separated by >1/2000.
+Embedding 5: 26 forward and 26 reflected inverse necessary real pole intervals; every pair separated by >1/2000.
+Embedding 6: 30 forward and 26 reflected inverse necessary real pole intervals; every pair separated by >1/2000.
+All six original fixed roots covered in both orientation families; the actual shared proper nonformal clock is impossible.

@@ -1,0 +1,1 @@
+Original raw first-live scalar difference and the forced single-shared tap, with no weight division.

@@ -1,0 +1,4 @@
+Old share 1: actual four-row degree-13 scalar system has three independent homogeneous columns.
+Old share 2: actual four-row degree-13 scalar system has three independent homogeneous columns.
+Old share 3: actual four-row degree-13 scalar system has three independent homogeneous columns.
+Old share 4: actual four-row degree-13 scalar system has three independent homogeneous columns.

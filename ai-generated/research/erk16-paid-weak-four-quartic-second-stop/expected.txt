@@ -1,0 +1,17 @@
+weak-four quartic integer norm degrees 280 bound bit lengths [1008, 995, 1037, 936]
+CRT prime count 10 product bits 299
+CRT prime count 20 product bits 598
+CRT prime count 30 product bits 897
+certified reconstruction prime count 35 product bits 1047
+integer resultant 0 1 digits 63259 unpaid gcd digits 33098 SHA256 190ba4deb09bd7f3f262d3a3f5438e31a547af04a6797b56e396902a17ac0eb7
+integer resultant 0 2 digits 66869 unpaid gcd digits 706 SHA256 98079064a30488915e980ee027d7dc87ace49fc4902c4fbac06f0cd722662483
+modulus 8 digits; original first-stop polynomial monic linear; a digest 34a58a679d6f978fb3efe22cd94aca5f0e8b35bc84f0fa281456a42b8822869b
+simultaneous physical first-port kernel dimension 1
+second distinct physical stop masked polynomial gcd degree 0 Q / remaining gcd SHA256 de398e221f4e63847d3f8eed2b919528877a60c1bf5ad430ec81d81e592d621c 6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b
+modulus 12 digits; original first-stop polynomial monic linear; a digest 2cb7e919c71d379df21517e04ec532ab1f2df09ccc87e4208a91f68a4bdba1a4
+simultaneous physical first-port kernel dimension 1
+second distinct physical stop masked polynomial gcd degree 0 Q / remaining gcd SHA256 e5ef6196583630b702dc9872328832282f7c377f02d89c9cbfdc34ad6b0b445d 6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b
+modulus 687 digits; original first-stop polynomial monic linear; a digest 24ac5712ccc15ac75b2ccbcaf191324ae4ebf9a7881a85f24a177461571ff2da
+simultaneous physical first-port kernel dimension 1
+second distinct physical stop masked polynomial gcd degree 0 Q / remaining gcd SHA256 347d873a09399ebcfbc1fba3972f683b71e1626493a6ffff646d0fd2d0ba6084 6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b
+OK: no weak-four quartic with the actual second distinct stop in a 16!-paid field

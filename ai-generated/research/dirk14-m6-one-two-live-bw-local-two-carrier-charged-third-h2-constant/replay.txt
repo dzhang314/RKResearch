@@ -1,0 +1,8 @@
+dirk-compensated-reverse-weighted-third-zero-diagonal 4
+dirk14-m6-one-two-live-bw-local-two-carrier-charged-third-h3 6
+dirk14-m6-one-two-live-bw-local-cubic-ordinary-supported-reverse-charge 6
+dirk14-m6-one-two-live-bw-nonlocal-unsaturated-escaping-four-earlier-exclusion 7
+Verified 4 direct mathematical endpoint manifests and all entries.
+1361: seven inverse labels and 147 quadratic root assignments; grid/primitive ratio norm products 822, 981.
+202751: seven inverse labels and 147 quadratic root assignments; grid/primitive ratio norm products 1108, 42137.
+202987: seven inverse labels and 147 quadratic root assignments; grid/primitive ratio norm products 187556, 115668.

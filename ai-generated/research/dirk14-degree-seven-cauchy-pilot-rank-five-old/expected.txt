@@ -1,0 +1,4 @@
+Pilot -1: literal F6/F7 ranks 4/5, decoder rank 12, and all 200 original old checks.
+Pilot +1: literal F6/F7 ranks 4/5, decoder rank 12, and all 200 original old checks.
+Pilot -1: actual cubic d and BP2 pads, both earlier print pivots, and final two-tap determinant live.
+Pilot +1: actual cubic d and BP2 pads, both earlier print pivots, and final two-tap determinant live.

@@ -1,0 +1,6 @@
+dirk14-m6-one-two-live-bw-local-saturated-escaping-signed-square 5
+dirk14-m6-one-two-live-bw-local-saturated-escaping-origin-square 5
+dirk14-m6-one-two-live-bw-local-cubic-support-fibres 6
+dirk14-m6-one-two-live-bw-formal-canceled-cardinal-lifts 5
+Independent cardinal lift and origin-square prerequisites matched.
+Exact raw orders, passing required taps: 42 7

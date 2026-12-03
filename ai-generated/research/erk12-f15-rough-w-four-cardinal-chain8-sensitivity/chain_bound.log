@@ -1,0 +1,3 @@
+four independent equations at a real exact root; radius 1e-98, move < 1e-139, Lipschitz <1e-58
+other paid constraint from exact quadratic; discriminant [6.67818894330567084e-22 +/- 2.07e-40] ; causal/physical guards >8e-11, separation >.0058
+actual p8(chain7) nonzero [0.224871344450163624 +/- 4.72e-19] ; three remaining gates [-0.0007807599548383869203 +/- 1.90e-23] [-0.001315029998316380197 +/- 1.81e-22] [4.109022909785191264e-8 +/- 2.38e-27]

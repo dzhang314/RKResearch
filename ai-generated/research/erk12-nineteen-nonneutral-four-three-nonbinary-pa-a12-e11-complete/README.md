@@ -128,7 +128,7 @@ The actual grade-five linked generator
 \(\mathfrak u=W-VL_W(x)\in F_5\cap U\) has nonzero
 accessory component, by the literal 4/5 read. Its actual
 nondirty \(a\)-values are \(-V(V-\varpi)/(3V_5)\), as
-in the [actual first-five fit](../erk12-nineteen-nonneutral-four-three-nonbinary-pa-nonbinary-first-five-a-timing/README.md).
+in the [actual first-five fit](../erk12-nineteen-nonneutral-four-three-nonbinary-first-five-a-timing/README.md).
 On the unique unmatched spare stage let \(v_b,u_b\)
 be its actual \(V,\mathfrak u\) reads, with
 \(v_b-\mathcal P(b)\ne0\).

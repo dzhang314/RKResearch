@@ -1,0 +1,2 @@
+Jacobi7: 105 nonzero marked first primitives in degree 12
+quintic: degrees (210,210), leads (79,30), gcd 1; 211 degree-2 interpolation points and 8 independent checks

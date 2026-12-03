@@ -1,0 +1,53 @@
+three-origin (0, 1) orbit 6 digits 125 123 gcd 1; exact pair sha256 13e55b7db626ce99dd610dff508c0f0e310e219ae537d3608d33bee8857f18e9
+three-origin (1, 0) orbit 6 digits 111 157 gcd 1; exact pair sha256 ffc6dcc0983f28ef6d0490f1987909802d2a31374edacd2bdacd433f413a1d08
+three-origin (1, -1) orbit 6 digits 110 108 gcd 1; exact pair sha256 68ad4040bcaa1f0b8eb769451632b7ce69781e9bf44a4c2eb23c2a4e8051c577
+three-origin (1, 2) orbit 24 digits 135 117 gcd 1; exact pair sha256 f88433fef3dd0167e97b82de3b58b5ccb44d6bd6b2f7abce2fc011aeab2e8d96
+three-origin orbits 4 covered 42 matrix norm cross-check PASS
+three-exterior (0, 1, -1) orbit 6 digits 121 132 gcd 1; exact pair sha256 d7956949995601c9cb9f84af7194b42bc769a92055ad18e855d23e1ad0d54dcd
+three-exterior (0, 1, 2) orbit 24 digits 131 129 gcd 1; exact pair sha256 d255e46aac9af54fecc272369b96b35938e63ae028301bbc6bd57171a422b615
+three-exterior (1, 0, -1) orbit 6 digits 121 132 gcd 1; exact pair sha256 d7956949995601c9cb9f84af7194b42bc769a92055ad18e855d23e1ad0d54dcd
+three-exterior (1, 0, 2) orbit 24 digits 131 129 gcd 1; exact pair sha256 d255e46aac9af54fecc272369b96b35938e63ae028301bbc6bd57171a422b615
+three-exterior (1, -1, 0) orbit 6 digits 49 140 gcd 1; exact pair sha256 50fb2bb8c74e9916b73efb4169637b883d0b2dc824bf21ddb9e8dd20007911a3
+three-exterior (1, -1, 2) orbit 24 digits 113 114 gcd 1; exact pair sha256 254627ab11f840123c0ae1e4b027721940c494ccacc17ac9c0921b987e3c08c3
+three-exterior (1, 2, 0) orbit 24 digits 104 155 gcd 1; exact pair sha256 177192b617e0ededd6bfb45367d8bf7bc1dd5d69ca2dc93acbf9bb85b7cff95f
+three-exterior (1, 2, -1) orbit 24 digits 117 117 gcd 1; exact pair sha256 d8124db168415fdbd79de6812f104095fd8a83c8009b9c77d0acf825c8bc5ae6
+three-exterior (1, 2, -2) orbit 24 digits 117 117 gcd 1; exact pair sha256 d8124db168415fdbd79de6812f104095fd8a83c8009b9c77d0acf825c8bc5ae6
+three-exterior (1, 2, 3) orbit 48 digits 120 125 gcd 1; exact pair sha256 8bcdf45d260b58828ec269ccbb96306fe1bbb5e08d27815c01ed085a2a1a37d7
+three-exterior orbits 10 covered 210 matrix norm cross-check PASS
+four-origin (0, 1, -1) orbit 6 digits 179 276 gcd 1; exact pair sha256 c673e4c8f9195668cc55cbebd31583822331b3930b4d650c9e14ab5559e352c4
+four-origin (0, 1, 2) orbit 24 digits 196 270 gcd 1; exact pair sha256 be44c06f6ba7d8e6dd55807b87f9135eefa2adec53fd35aece4643e50407898c
+four-origin (1, 0, -1) orbit 6 digits 179 295 gcd 1; exact pair sha256 af2f0510eee4bdd36988aa6106ab56354f59c3c6348b56bdd32b8c09cde71927
+four-origin (1, 0, 2) orbit 24 digits 196 302 gcd 1; exact pair sha256 baf3df98aba81fa053bbb2e276848f10c7a968dddc32bbbe65ca08462c89e48d
+four-origin (1, -1, 0) orbit 6 digits 186 253 gcd 1; exact pair sha256 df3ff99eb6e8184e0ad35bd5723c5765085efd40b8d2543a68e3159d89c6da80
+four-origin (1, -1, 2) orbit 24 digits 184 253 gcd 1; exact pair sha256 c86eba9f1d2504dd64f985a43286175482ade4ac0c4a49742ab33754e5a7207c
+four-origin (1, 2, 0) orbit 24 digits 211 251 gcd 1; exact pair sha256 6f12ed76f0906b50001bf712d64aceae82973217c1180c81794a70ec57c3687b
+four-origin (1, 2, -1) orbit 24 digits 177 246 gcd 1; exact pair sha256 53518f0c1ddbea03040f84f091b4d9153e2732103a8ac1e41425ca337f296a91
+four-origin (1, 2, -2) orbit 24 digits 177 265 gcd 1; exact pair sha256 7eac32b359d71cfcd7c4102bcc771bbc225af522b496439bb52bdde812303f54
+four-origin (1, 2, 3) orbit 48 digits 186 267 gcd 1; exact pair sha256 4c2e5cb464241a1e7367c268951dcadf164dd4034f7452423d4298c9245e1b77
+four-origin orbits 10 covered 210 matrix norm cross-check PASS
+four-exterior (0, 1, -1, 2) orbit 24 digits 214 270 gcd 1; exact pair sha256 0dcb08a2755408ae99f18bb229bbfa302ad3e359ceab33861b4fb2cf08723940
+four-exterior (0, 1, 2, -1) orbit 24 digits 187 270 gcd 1; exact pair sha256 842841c9e897ded950d8249e70796e6686b34eef6bf33c996ca8dd9e8669baca
+four-exterior (0, 1, 2, -2) orbit 24 digits 187 278 gcd 1; exact pair sha256 7fcaec1e9cc596519658388c0c5795d9605c63a5183d7c0db7e7bf08797b8707
+four-exterior (0, 1, 2, 3) orbit 48 digits 218 279 gcd 1; exact pair sha256 88c737dd7cfe0f62507ece28eb489507e7342a8197edef9fdf29eb43ed7a8f9c
+four-exterior (1, 0, -1, 2) orbit 24 digits 214 270 gcd 1; exact pair sha256 0dcb08a2755408ae99f18bb229bbfa302ad3e359ceab33861b4fb2cf08723940
+four-exterior (1, 0, 2, -1) orbit 24 digits 187 270 gcd 1; exact pair sha256 842841c9e897ded950d8249e70796e6686b34eef6bf33c996ca8dd9e8669baca
+four-exterior (1, 0, 2, -2) orbit 24 digits 187 278 gcd 1; exact pair sha256 7fcaec1e9cc596519658388c0c5795d9605c63a5183d7c0db7e7bf08797b8707
+four-exterior (1, 0, 2, 3) orbit 48 digits 218 279 gcd 1; exact pair sha256 88c737dd7cfe0f62507ece28eb489507e7342a8197edef9fdf29eb43ed7a8f9c
+four-exterior (1, -1, 0, 2) orbit 24 digits 214 293 gcd 1; exact pair sha256 be0b7f212c3cfa14e17dacb457c9e29b1337de082d09eb396d7493a83e31a390
+four-exterior (1, -1, 2, 0) orbit 24 digits 229 237 gcd 1; exact pair sha256 ddda708517699e7341c69a36de968d928ae4eefaead669c59bf05fffb0bd1405
+four-exterior (1, -1, 2, -2) orbit 24 digits 201 256 gcd 1; exact pair sha256 15af6cb468e016061cd3c58c3ba1412d2921464ffc7035c9f5827d65d1cd9f76
+four-exterior (1, -1, 2, 3) orbit 48 digits 198 248 gcd 1; exact pair sha256 f7cfce1c263ec885764480d2cad75c5f6be13bfc091cadbc9ee9875e09f63d25
+four-exterior (1, 2, 0, -1) orbit 24 digits 187 291 gcd 1; exact pair sha256 1940e20a6c34c92669f77702bb78c8dc35153e82124e8a5251a25950c4d0ab48
+four-exterior (1, 2, 0, -2) orbit 24 digits 187 291 gcd 1; exact pair sha256 1940e20a6c34c92669f77702bb78c8dc35153e82124e8a5251a25950c4d0ab48
+four-exterior (1, 2, 0, 3) orbit 48 digits 218 299 gcd 1; exact pair sha256 c5ec89fad410884be3524d531746e4b31146774bc2daf7fbeb0fd0b5471f64cb
+four-exterior (1, 2, -1, 0) orbit 24 digits 229 239 gcd 1; exact pair sha256 fd7ca1de86812cb2895cbc363dde3b83b09ae75ffde6dd41b64ebd9ba0e15c5f
+four-exterior (1, 2, -1, -2) orbit 24 digits 201 240 gcd 1; exact pair sha256 cd39c0cc8e2e929d51abc5628e0c85d29696b0106b9fe9a5e86e5b5ec086edbc
+four-exterior (1, 2, -1, 3) orbit 48 digits 198 262 gcd 1; exact pair sha256 e34cf57a744219042b5a715a04d17da8e1323da700ae943ae857499ff5b7bd11
+four-exterior (1, 2, -2, 0) orbit 24 digits 229 239 gcd 1; exact pair sha256 fd7ca1de86812cb2895cbc363dde3b83b09ae75ffde6dd41b64ebd9ba0e15c5f
+four-exterior (1, 2, -2, -1) orbit 24 digits 201 240 gcd 1; exact pair sha256 cd39c0cc8e2e929d51abc5628e0c85d29696b0106b9fe9a5e86e5b5ec086edbc
+four-exterior (1, 2, -2, 3) orbit 48 digits 198 262 gcd 1; exact pair sha256 e34cf57a744219042b5a715a04d17da8e1323da700ae943ae857499ff5b7bd11
+four-exterior (1, 2, 3, 0) orbit 48 digits 222 256 gcd 1; exact pair sha256 2eacf40d322211dbb9b994d8c5e687da66e7df5219fafb6759bd032bbd0419fb
+four-exterior (1, 2, 3, -1) orbit 48 digits 197 260 gcd 1; exact pair sha256 5e630d225b60df5367390e4b89b8cd77886083d08d5236f8b27ee3eb176fdb36
+four-exterior (1, 2, 3, -2) orbit 48 digits 197 260 gcd 1; exact pair sha256 5e630d225b60df5367390e4b89b8cd77886083d08d5236f8b27ee3eb176fdb36
+four-exterior (1, 2, 3, -3) orbit 48 digits 197 269 gcd 1; exact pair sha256 770b2de34e84a4dc3491fcca5e571d26ee05be141bd7de478c158ee9879d16d7
+four-exterior orbits 25 covered 840 matrix norm cross-check PASS

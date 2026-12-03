@@ -1,0 +1,15 @@
+dirk14-m6-one-two-original-three-carrier-retained-data 6
+dirk14-m6-one-two-live-q-gram-single-exception 6
+dirk14-m6-one-two-live-bw-all-head-count-profiles 6
+dirk14-m6-one-two-live-bw-local-cubic-ordinary-supported-reverse-charge 6
+dirk14-m6-one-two-original-three-carrier-off-pole-clean-exclusion 6
+dirk14-m6-one-two-original-three-carrier-off-pole-charged-exclusion 6
+dirk14-m6-one-two-live-bw-saturated-invariant-proper-headless-complete 6
+dirk14-m6-one-two-live-bw-saturated-invariant-proper-headless-pure-sixth-fixed-root-gate 6
+dirk14-m6-one-two-live-bw-saturated-invariant-proper-headless-pure-sixth-origin-seventh-exclusion 6
+dirk14-m6-one-two-live-bw-saturated-invariant-headed-proper-pole-ordinary-first-exclusion 6
+Verified 10 direct mathematical endpoint manifests and all entries.
+Actual same-clock high comparison with finite, zero and pure ratios; every retained theta tap matches its literal sum.
+Coincident weak clean and prior pure: exact x−π zero read and uniform Cauchy specialization with actual pure diagonal zero.
+Canonical supporting exact receipt: dirk14-m6-one-two-original-three-carrier-off-pole-clean-exclusion
+Canonical supporting exact receipt: dirk14-m6-one-two-live-bw-saturated-invariant-headed-proper-pole-ordinary-first-exclusion

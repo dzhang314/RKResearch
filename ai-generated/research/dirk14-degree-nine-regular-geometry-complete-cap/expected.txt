@@ -1,0 +1,7 @@
+All 30 distinct Jacobi-anchor/first-three collisions have nonzero 3-by-3 determinants; the sextic scale polynomial is irreducible mod 31.
+Tower remainder exactly zero for every ordered triple of distinct remaining Jacobi roots.
+p=541, s=391: cubic nodal determinant degree 105; exact boundary factor degree 30; remaining factor degrees [5, 5, 5, 9, 17, 17, 17].
+p=571, s=324: cubic nodal determinant degree 105; exact boundary factor degree 30; remaining factor degrees [1, 2, 9, 11, 11, 11, 12, 18].
+p=577, s=549: cubic nodal determinant degree 105; exact boundary factor degree 30; remaining factor degrees [1, 2, 72].
+Only factor degrees 0 and 75 survive all three good reductions. The one regular cubic orbit consists of 25 unordered complex triples.
+Transport of the certified nonzero fourth-clock resultant excludes every fourth distinct site for the full polynomial-residual requirement.

@@ -1,0 +1,6 @@
+outer determinant divided by uv: bidegree 4 6 denominator 9072000 content 1
+cofactors (0, 1, 2) minor (0, 1, 2, 3) degrees 20 20 clear 21720739795279042606792704000000000000 1 res-content-mod-103 81 res-degree 156 sha256 9ae4ec67e33389ea0d87d0c2a4d47ea0bb81bbe435b9fa7be39ebf779de0d07c
+cofactors (0, 1, 2) minor (0, 1, 2, 4) degrees 20 20 clear 21720739795279042606792704000000000000 1 res-content-mod-103 87 res-degree 156 sha256 c709d354324bedaf1c2f73a972028c7ed842f81b426730f45466ba8ab645116a
+cofactors (0, 1, 3) minor (0, 1, 2, 3) degrees 20 20 clear 521514962484649812989092823040000000000000000 1 res-content-mod-103 2 res-degree 168 sha256 e7d3c8f6dcc9a139509898640573401af8fd18a9ffc72afc486765f11e056fef
+exact common resultant gcd over QQ: 1
+exact common resultant gcd modulo 103: 1

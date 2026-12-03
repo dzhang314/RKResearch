@@ -1,0 +1,4 @@
+independent physical entries 29 clock representatives 31 local rules 120 bilinear splits 9 forced linear 67 nonzero endings 44
+original rooted-factorial homogeneous checks 214 pivot-unit checks 120 maximum degrees 33 8 distinct polynomial inverses 23
+covered ordered original layouts 30 distinct branch trees 22 literal eligible physical source cuts 228
+separate affine-coordinate proof-tree replay 36 five-mark variants 462 actual calls; no remaining clock tuple

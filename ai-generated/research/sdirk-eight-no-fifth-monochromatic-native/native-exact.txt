@@ -1,0 +1,18 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'RKResearch.Certified.Graded.IntegralWord.LocalRead.Rule.sound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.LocalRead.actual_inputs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.LocalRead.checkedr7' depends on axioms: [propext]
+'RKResearch.Certified.Graded.IntegralWord.LocalRead.bridgee1p45' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.LocalRead.chamber0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.LocalRead.all_layouts_rejected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.LocalRead.not_five_marked' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

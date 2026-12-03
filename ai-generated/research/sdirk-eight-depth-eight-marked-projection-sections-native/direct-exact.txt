@@ -1,0 +1,4 @@
+E both 3/9 section degrees, two original degree-90 determinants, both full coefficientwise two-variable identities and original guarded gcd g^18 exact; scalar multiplier bits 11768
+C both 3/9 section degrees, two original degree-90 determinants, both full coefficientwise two-variable identities and original guarded gcd g^18 exact; scalar multiplier bits 8603
+L both 3/9 section degrees, two original degree-90 determinants, both full coefficientwise two-variable identities and original guarded gcd g^18 exact; scalar multiplier bits 10243
+Six native witness tuples and three original-field guard triples read from their actual sources, never from the generator.

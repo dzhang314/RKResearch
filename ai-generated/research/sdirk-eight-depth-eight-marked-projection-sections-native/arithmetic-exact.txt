@@ -1,0 +1,3 @@
+E sections 3 and 4: original padded resultant degree 90 in g, full cubic leading-coefficient guard gcd g^18; Bézout-term primitive identity bits 11768 joint archive 0c7a918afd664bd8980135a704e59490621d799dc6dba3a84ee03625f02dbba3
+C sections 3 and 4: original padded resultant degree 90 in g, full cubic leading-coefficient guard gcd g^18; Bézout-term primitive identity bits 8603 joint archive b995bf13a356d4d40e81c62d18b27df7e5fbf6b061fcc7616bb289b3a7999765
+L sections 3 and 4: original padded resultant degree 90 in g, full cubic leading-coefficient guard gcd g^18; Bézout-term primitive identity bits 10243 joint archive 91526161a542548cc7844360449952ba6c3b08023473c8a0b0c75fe0fc94a3fa

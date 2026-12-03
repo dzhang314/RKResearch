@@ -1,0 +1,3 @@
+Fixed interior Cauchy r and actual next u miss every degree-four and degree-six Jacobi clock ratio.
+Zero-weight return normalization: exact causal shear retains all six raw scalars and three marks.
+Actual BP5 monomial test kills both origin entries and stays within scalar degree thirteen.

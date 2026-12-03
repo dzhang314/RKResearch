@@ -1,0 +1,10 @@
+fixed beta Gram and all degree/endpoint/discriminant guards paid
+half digits [58, 44, 14] sha ['e3c899339c051f684eef89ed289d3db07c89c27a6eaa9d7dc85ea1216cd64bb7', 'e3b3912fa970a3991bd5064a2a07acefa7758de3e9f1cf5b2920f02552c26e49', 'bec990e6851c2c8c7868b5258d6e7010eacc9d2ef2dec7041c613eddfe2c76c8']
+origin-contrast norm 58247781181631
+six digits [453, 284, 97] sha ['824ca97e5759d856c5e0fa8a335ec680a63fe7aed03e6d49a215eead632477c0', '472675d2cb02991b7856ab166449475ebc0950768eedb3a7296082d3741b5c6c', 'd62bf98afd30e9b7de9ff66c45d55cb4458372aa8e71c5f510e624bbff411d70']
+origin-contrast norm 1550362059246331038268686151852215465329373476143109679829853651374166259482218550827303640656577
+origin seed reverse/forward gcds
+half six 1
+six half 1
+six six 4489
+char 67: 210 ordered gates, 4 reverse zeros, 2 forward zeros, no joint zero

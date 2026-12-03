@@ -1,0 +1,8 @@
+Original third quadratic, generic irreducibility from rational nonsquare specialization.
+The divided original fourth eliminant is an exact degree-two square.
+The true joint-pole orientations reduce to the two linear-height relations and one quadratic-height relation.
+A secondary parametric root can satisfy both original comparisons only at a collision or at zero signed discriminant.
+A: finite auxiliary factors give two original guards, one different-root defect, and one true collision.
+A secondary parametric root can satisfy both original comparisons only at a collision or at zero signed discriminant.
+B: finite auxiliary factors give two original guards, one different-root defect, and one true collision.
+Quadratic-height case: the other quotient-resultant roots are guarded or nonreal, and the actual live third root forces v=u.

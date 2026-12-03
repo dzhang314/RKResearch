@@ -1,0 +1,79 @@
+RKResearch.Certified.Graded.Reverse.Thin.paid_reverse_contrast_true_support.{u_1} {K : Type u_1} [Field K] {s : ℕ}
+  {A : Matrix (Fin s) (Fin s) K} {b f : Fin s → K} {Q P : Polynomial K}
+  (qfit :
+    ∀ (i : Fin s),
+      RKResearch.Certified.Graded.Reverse.quadraticSeed A b i * f i =
+        Polynomial.eval (RKResearch.Certified.Graded.reflectedClock A i) Q *
+          RKResearch.Certified.Graded.Reverse.quadraticSeed A b i)
+  (pfit :
+    ∀ (i : Fin s),
+      RKResearch.Certified.Graded.reflectedClock A i * b i * f i =
+        Polynomial.eval (RKResearch.Certified.Graded.reflectedClock A i) P *
+          RKResearch.Certified.Graded.Reverse.quadraticSeed A b i)
+  {i : Fin s} (act : RKResearch.Certified.Graded.Reverse.Thin.paidReverseContrast A b Q P i ≠ 0) :
+  RKResearch.Certified.Graded.Reverse.quadraticSeed A b i = 0 ∧
+    RKResearch.Certified.Graded.reflectedClock A i ≠ 0 ∧
+      b i ≠ 0 ∧ Polynomial.eval (RKResearch.Certified.Graded.reflectedClock A i) Q ≠ 0 ∧ f i = 0
+RKResearch.Certified.Graded.Reverse.Thin.exists_paid_reverse_two_stop_data.{u_1} {K : Type u_1} [Field K] {s : ℕ}
+  {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K} (Q P : Polynomial K)
+  (two :
+    ∀ (a : K),
+      ∃ i,
+        RKResearch.Certified.Graded.Reverse.Thin.paidReverseContrast A b Q P i ≠ 0 ∧
+          RKResearch.Certified.Graded.reflectedClock A i ≠ a) :
+  Nonempty (RKResearch.Certified.Graded.Reverse.Thin.PaidReverseTwoStopData A b Q P)
+RKResearch.Certified.Graded.Reverse.Thin.PaidReverseTwoStopData.first_primitive_paid.{u_1} {K : Type u_1} [Field K]
+  {s p m : ℕ} {A : Matrix (Fin s) (Fin s) K} {b f : Fin s → K} {Q P : Polynomial K}
+  (D : RKResearch.Certified.Graded.Reverse.Thin.PaidReverseTwoStopData A b Q P)
+  (ha : ∀ (i j : Fin s), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder p A b) {t : Fin s}
+  (y0 : RKResearch.Certified.Graded.reflectedClock A t = 0) (col : ∀ (k : Fin s), A k t = 0)
+  (cover :
+    ∀ w ∈ RKResearch.Certified.Graded.Reverse.annih (RKResearch.Certified.Graded.treeSpace A m),
+      w t = 0 → ∀ (i : Fin s), RKResearch.Certified.Graded.Reverse.quadraticSeed A b i = 0 → w i = 0)
+  (qfit :
+    ∀ (i : Fin s),
+      RKResearch.Certified.Graded.Reverse.quadraticSeed A b i * f i =
+        Polynomial.eval (RKResearch.Certified.Graded.reflectedClock A i) Q *
+          RKResearch.Certified.Graded.Reverse.quadraticSeed A b i)
+  (pfit :
+    ∀ (i : Fin s),
+      RKResearch.Certified.Graded.reflectedClock A i * b i * f i =
+        Polynomial.eval (RKResearch.Certified.Graded.reflectedClock A i) P *
+          RKResearch.Certified.Graded.Reverse.quadraticSeed A b i)
+  (R : Polynomial K) (qb : m + Q.natDegree + R.natDegree + 3 ≤ p) (pb : m + P.natDegree + R.natDegree + 4 ≤ p) :
+  Polynomial.eval (RKResearch.Certified.Graded.reflectedClock A D.first)
+      (RKResearch.Certified.Graded.primitive (R * (Polynomial.X * Q))) =
+    0
+RKResearch.Certified.Graded.Reverse.Thin.PaidReverseTwoStopData.second_primitive_paid.{u_1} {K : Type u_1} [Field K]
+  {s p m : ℕ} {A : Matrix (Fin s) (Fin s) K} {b f : Fin s → K} {Q P : Polynomial K}
+  (D : RKResearch.Certified.Graded.Reverse.Thin.PaidReverseTwoStopData A b Q P)
+  (ha : ∀ (i j : Fin s), i ≤ j → A i j = 0) (ho : RKResearch.HasOrder p A b) {t : Fin s}
+  (y0 : RKResearch.Certified.Graded.reflectedClock A t = 0) (col : ∀ (k : Fin s), A k t = 0)
+  (cover :
+    ∀ w ∈ RKResearch.Certified.Graded.Reverse.annih (RKResearch.Certified.Graded.treeSpace A m),
+      w t = 0 → ∀ (i : Fin s), RKResearch.Certified.Graded.Reverse.quadraticSeed A b i = 0 → w i = 0)
+  (qfit :
+    ∀ (i : Fin s),
+      RKResearch.Certified.Graded.Reverse.quadraticSeed A b i * f i =
+        Polynomial.eval (RKResearch.Certified.Graded.reflectedClock A i) Q *
+          RKResearch.Certified.Graded.Reverse.quadraticSeed A b i)
+  (pfit :
+    ∀ (i : Fin s),
+      RKResearch.Certified.Graded.reflectedClock A i * b i * f i =
+        Polynomial.eval (RKResearch.Certified.Graded.reflectedClock A i) P *
+          RKResearch.Certified.Graded.Reverse.quadraticSeed A b i)
+  (R : Polynomial K) (qb : m + Q.natDegree + R.natDegree + 4 ≤ p) (pb : m + P.natDegree + R.natDegree + 5 ≤ p) :
+  Polynomial.eval (RKResearch.Certified.Graded.reflectedClock A D.second)
+      (RKResearch.Certified.Graded.primitive
+        (R * (Polynomial.X - Polynomial.C (RKResearch.Certified.Graded.reflectedClock A D.first)) *
+          (Polynomial.X * Q))) =
+    0
+'RKResearch.Certified.Graded.Reverse.Thin.exists_paid_reverse_two_stop_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.Thin.PaidReverseTwoStopData.first_primitive_paid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.Thin.PaidReverseTwoStopData.second_primitive_paid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

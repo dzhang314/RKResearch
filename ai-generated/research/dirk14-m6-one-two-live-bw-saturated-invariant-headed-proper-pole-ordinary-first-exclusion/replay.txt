@@ -1,0 +1,11 @@
+dirk14-m6-one-two-live-bw-all-head-count-profiles 6
+dirk14-m6-one-two-live-bw-local-cubic-support-fibres 6
+dirk14-m6-one-two-live-bw-saturated-invariant-no-headed-pole-exclusion 6
+dirk14-m6-one-two-live-bw-saturated-invariant-proper-headless-ordinary-live-pole-exclusion 6
+dirk14-m6-one-two-live-bw-local-saturated-nonzero-square-first-repeat-through-sixth-exclusion 6
+dirk14-m6-one-two-live-bw-local-saturated-nonzero-square-first-repeat-seventh-exclusion 6
+dirk14-m6-one-two-live-bw-local-saturated-nonzero-square-unrepeated-seven-exclusion 6
+Verified 7 direct mathematical endpoint manifests and all entries.
+Fresh successor: exact degree-four cross-product and nonzero uniform moments, including all six simple moment-zero fibers.
+Different proper receiver: exact second differences. Charged zero: exact degree-three forbidden constant.
+Original weighted and pure high coefficients: guarded literal same-clock comparison with three actual intervening taps.

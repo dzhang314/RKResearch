@@ -1,0 +1,7 @@
+103 projected degrees 2400/2194/4800; gcd degree 645
+exact pair 0 2 degree 2400 gcd 2400
+exact pair 1 2 degree 2194 gcd 1485
+exact removed degrees 445/50/150; residual degree 840 and lead 58 mod103; third gcd 1
+six independent fibres; split degrees [12, 12, 20, 20, 20, 20] ; 90 root-pair tests
+both-outer-Jacobi-root checks 103 210
+both-outer-Jacobi-root checks 1033 210

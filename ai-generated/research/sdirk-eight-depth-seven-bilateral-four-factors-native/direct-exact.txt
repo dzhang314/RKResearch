@@ -1,0 +1,4 @@
+literal rooted bilinear: all four corners and the whole d9 pivot inverse match
+literal rooted First line: both quadratic coefficients vanish, transverse affine determinant inverse matches
+literal rooted Second line: both quadratic coefficients vanish, transverse affine determinant inverse matches
+all reductions are in Q[g]/d9; the shared intersection of the two lines is included

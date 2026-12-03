@@ -1,0 +1,6 @@
+eq [[12, 1, 1], [12, 1, 1], [12, 1, 1], [12, 1, 2], [12, 2, 1]]
+all raw projected gcd factors: g^24 L^3 d5 d7^2 d17^2 d28
+original tensor coefficients: 24 ; mean-substituted degree in diagonal at most 12
+d9 split: primitive degree 9 clock denominator 6 sum H+K=1; pivot unit
+each fixed line: both y^2 or x^2 coefficients vanish; both branch determinant units; all residues exact
+decoded finite checks 10

@@ -1,0 +1,2 @@
+complete chronological DAGs, 2..5 vertices: graphs+outputs / full walks / placements / slack / not all outputs: 4085 5436 9610 2734 4971
+ten-row rail, every extra position and incident edge subset: graphs+outputs / full walks / placements / slack / not all outputs: 10752 14976 28806 6528 9984

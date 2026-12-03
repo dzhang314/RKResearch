@@ -1,0 +1,33 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+RKCert/ReviewedNative/GradedProducts.lean:21:37: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+'RKResearch.Certified.GradedPathHeight.true_height_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.GradedPathHeight.on_full_walk_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.GradedPathHeight.full_spine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.GradedPathHeight.FullSpine.unique_extra' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.GradedPathHeight.FullSpine.Extra.exact_levels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.strict_rows_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.DepthEight.physical_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.DepthEight.Frame.fibres' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.DepthEight.Frame.possible_placements' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthEight.Frame.all_rows_on_full_walk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthEight.Frame.interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.DepthEight.Frame.interior_layout' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

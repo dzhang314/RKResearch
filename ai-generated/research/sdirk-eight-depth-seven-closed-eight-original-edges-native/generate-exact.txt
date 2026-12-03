@@ -1,0 +1,4 @@
+28 original full Bezout coefficients, 26 elements, 12 signed checks, (7676, 27, 'bez6') maximal window; SDIRK8BlindBez28NoCommon
+28 41 original moment elements, 41 signed checks, (447, 54, 'mask4') SDIRK8BlindReads28Semantics
+28 149 data; exact checked gates 162 (2196, 108, 'nH6') SDIRK8BlindFile28Closed
+original d 28 : 79 generated modules, 1481187 bytes, source bank SHA256 3bb9a58f96def5c1e821c14e6f7b42ad509e387d19139ec32ca1cb22f10b8780

@@ -1,0 +1,5 @@
+row value bidegrees (91, 7) discriminant degrees/multiplicities [(1, 12), (84, 1), (204, 2)]
+row endpoint factors [(1, 1), (3, 2)] simple parameter degree 204 sha256 69410cf31f934e9e8a4705cee57296d3d6594013d74003db25f57b121935fe9c
+col value bidegrees (98, 7) discriminant degrees/multiplicities [(1, 84), (7, 30), (84, 1), (210, 2)]
+col endpoint factors [(1, 7)] simple parameter degree 210 sha256 3d54626a7ed65c43b65bfbd553ea1eb177cc5b1bb8f48bbcaf811b68522edc51
+Disjoint exceptional grid parameter sets; both exclude -1 and 8/9.

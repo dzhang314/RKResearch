@@ -1,0 +1,2 @@
+row 115 arguments x 8 values checked; leading product 1
+col 115 arguments x 8 values checked; leading product 904

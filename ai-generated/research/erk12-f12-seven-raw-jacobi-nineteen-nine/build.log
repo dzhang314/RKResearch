@@ -1,0 +1,6 @@
+fixed rational preconditioner; radius 1e-99, center move [3.87902e-150 +/- 3.27e-156] contraction [2.97280e-96 +/- 4.61e-102]
+strict 19 distinct literal rows and 13 nonzero assigned scalar masses
+chronological first six old scalar labels 0 [0.791168450519238 +/- 1.49e-17] [1.37481916797350 +/- 3.80e-15] 0.500000000000000 [0.915111948139283 +/- 4.65e-16] [0.265575603264643 +/- 1.07e-16]
+live actual F11 lower donor determinant [0.01934347353086367 +/- 4.68e-18]
+actual raw eta polynomial and all four K masks; inherited scalar error [1.051137414773778e-7 +/- 4.11e-23]
+min scalar separation [0.0100000000 +/- 3e-15]

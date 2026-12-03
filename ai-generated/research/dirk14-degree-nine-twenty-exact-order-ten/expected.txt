@@ -1,0 +1,2 @@
+Embedding 1: 20 lower triangular rows, 13 live weights, all 1205 literal through-ten conditions and strict tree-616 failure at eleven.
+Embedding 2: 20 lower triangular rows, 13 live weights, all 1205 literal through-ten conditions and strict tree-616 failure at eleven.

@@ -1,0 +1,3 @@
+attained 3 original fixtures, retimed extra, a silent individual weight, equal overlap clocks, skipping edges: [180, 90, 127, 72, 180]
+attained 5 original fixtures, retimed extra, a silent individual weight, equal overlap clocks, skipping edges: [180, 90, 129, 69, 180]
+Each full 3-by-3 original J and oriented L read equals its literal two-site restriction. Graph/word tests only, not candidate tableaux.

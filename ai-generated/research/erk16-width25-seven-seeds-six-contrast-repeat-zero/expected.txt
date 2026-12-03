@@ -1,0 +1,2 @@
+field QQ outer gcd u(u-1)^2; determinant degree 25; five cofactor pairs; two-inner gcd 1
+field 103 outer gcd u(u-1)^2; determinant degree 25; five cofactor pairs; two-inner gcd 1

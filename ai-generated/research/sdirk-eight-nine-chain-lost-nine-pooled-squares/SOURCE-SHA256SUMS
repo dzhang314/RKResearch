@@ -1,0 +1,10 @@
+9f24daeca0c14d359767ce55a0af703c9000c9416d1dc15f62d54795ab8483a2  certify.py
+b3cde0751b148874b6bd8ca9864ee5c300d1d788b8c22e9d297e2d7edfa6ef03  direct.py
+874e30f15dc0d3db06d5728e42ac836bfac4f895dbbc04dc909ac76d2f38cc50  witness.json.xz
+a06234d024ca7db989af3b47d94f124a7e70e253f770d2fd2bd7c9254a8439cc  ../../lean/RKCert/ReviewedNative/SDIRK8SignedQuadraticTransfer.lean
+4e26938ad03acae885d8e53456edf760535b4312b9094324f85987127d120b62  ../../lean/RKCert/ReviewedNative/GradedProducts.lean
+9c6f5c7d405bbc58079af913b1290dc80d8502035c0a1486626d8df91a722049  ../sdirk-eight-depth-nine-delayed-head-rational-certificates/SHA256SUMS
+fedfcadb2e4ac875f6b369948ba13e6aecb79c59b79cd50818a3c5d61218127c  ../sdirk-eight-depth-eight-adjacent-singleton-rank-pencils/SHA256SUMS
+0075f3018ac3d8d0b9027b2520f5927fd9e9f8f773ada222852342e4e32f72b5  ../sdirk-eight-nine-chain-missing-defect-support-native/SHA256SUMS
+cd53e3e3627acf87aed524bdd5b1288fb3682d3cc0f073c89ec081cb159c1250  ../sdirk-eight-nine-chain-opposite-clock-grids-native/SHA256SUMS
+63d5761d84a5006c4b392b3d46930ba0cc1146e91f3f03712e0e9abfc9869629  ../sdirk-eight-nine-chain-short-diagonal-cover-native/SHA256SUMS

@@ -1,0 +1,6 @@
+shift 1 deg 3 opposite 2 : all nine labels separated; two quintics, cofactor degrees 4 4 ; true squared sum Bezout 1; opposite beta and two-weight offset units.
+shift 1 deg 12 opposite 1 : all nine labels separated; two quintics, cofactor degrees 4 4 ; true squared sum Bezout 1; opposite beta and two-weight offset units.
+shift 2 deg 3 opposite 2 : all nine labels separated; two quintics, cofactor degrees 4 4 ; true squared sum Bezout 1; opposite beta and two-weight offset units.
+shift 2 deg 12 opposite 1 : all nine labels separated; two quintics, cofactor degrees 4 4 ; true squared sum Bezout 1; opposite beta and two-weight offset units.
+Four full quotient algebras, ranks 6,12,6,12; no field embedding, finite prime, individual weight inverse, or reconstructed suffix matrix.
+Decompressed SHA256: 285e573b121777db38484c2127f5103b2695d70edb89f4069d1f195241a9107b

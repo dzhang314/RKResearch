@@ -1,0 +1,10 @@
+shift 1 deg 3 : original cubics and three undivided reflected-head clock reads; 36 clock differences, 9 nodal masses, 6 cardinal defect rows, 2 original square quintics and all 10 Bezout coefficients checked.
+Both opposite singleton guards independently checked; comparisons used no calculated algebra inverse, root selection or positive-weight hypothesis.
+shift 1 deg 12 : original cubics and three undivided reflected-head clock reads; 36 clock differences, 9 nodal masses, 6 cardinal defect rows, 2 original square quintics and all 10 Bezout coefficients checked.
+Both opposite singleton guards independently checked; comparisons used no calculated algebra inverse, root selection or positive-weight hypothesis.
+shift 2 deg 3 : original cubics and three undivided reflected-head clock reads; 36 clock differences, 9 nodal masses, 6 cardinal defect rows, 2 original square quintics and all 10 Bezout coefficients checked.
+Both opposite singleton guards independently checked; comparisons used no calculated algebra inverse, root selection or positive-weight hypothesis.
+shift 2 deg 12 : original cubics and three undivided reflected-head clock reads; 36 clock differences, 9 nodal masses, 6 cardinal defect rows, 2 original square quintics and all 10 Bezout coefficients checked.
+Both opposite singleton guards independently checked; comparisons used no calculated algebra inverse, root selection or positive-weight hypothesis.
+All characteristic-zero cases passed by independent products; all nine labels and both original orientations are accounted for.
+Decompressed SHA256: 285e573b121777db38484c2127f5103b2695d70edb89f4069d1f195241a9107b

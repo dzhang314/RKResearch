@@ -1,0 +1,4 @@
+dirk-compensated-reverse-weighted-third-zero-diagonal 4
+dirk14-m6-two-two-live-bw-gram-formal-clean-profile 6
+Verified 2 direct mathematical endpoint manifests and all entries.
+Four-support weighted cardinal quadrature identity checked: 20

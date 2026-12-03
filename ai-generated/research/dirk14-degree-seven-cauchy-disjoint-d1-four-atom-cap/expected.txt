@@ -1,0 +1,1 @@
+All 60 proper primitive tests of four-root Jacobi subhulls are strictly live.

@@ -1,0 +1,9 @@
+all fixed beta and Jacobi degree/discriminant guards paid
+half
+root degree 1 digit sizes [14, 20]
+norm hashes ['bec990e6851c2c8c7868b5258d6e7010eacc9d2ef2dec7041c613eddfe2c76c8', '9672e447cd349b7d15c7aa537cfad1275f40254285ce192ee7ab7f26dd9f4e3e']
+stripped gcd 1
+six
+root degree 6 digit sizes [97, 88]
+norm hashes ['d62bf98afd30e9b7de9ff66c45d55cb4458372aa8e71c5f510e624bbff411d70', '78d2d2ed0665e1c4532badc4ac97b06a6be7659782f7ca13bafe720351cc6eb3']
+stripped gcd 1

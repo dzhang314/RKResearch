@@ -1,0 +1,9 @@
+dirk14-m6-one-two-live-bw-local-saturated-escaping-signed-square 5
+dirk14-m6-one-two-live-bw-local-two-carrier-charged-third-h3 6
+dirk14-m6-one-two-live-bw-local-cubic-support-fibres 6
+dirk14-m6-one-two-live-bw-nonlocal-unsaturated-escaping-four-earlier-exclusion 7
+dirk-compensated-reverse-weighted-third-cardinal-neutral-exclusion 6
+dirk14-m6-one-two-live-bw-local-two-carrier-charged-third-h2-constant 6
+Verified 6 direct mathematical endpoint manifests and all entries.
+1361: 6 proper shared-pole assignments; grid/undivided affine norm products 488, 1032.
+202751: 6 proper shared-pole assignments; grid/undivided affine norm products 126600, 201847.

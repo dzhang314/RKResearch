@@ -1,0 +1,5 @@
+monic degree-five XT Jacobi and both complementary symmetric-pair factorizations
+original four x-coefficient rows: live determinant (66p-4) P2(h)/2212987392000
+regular solution P2(X)*(X^2-(2/3)X+p/3) checked in all four original equations
+singular quartic has four simple real roots, all degree-three rank minor coprime
+singular affine R4=R0+t R1; R4(1-h)=0 and R4(h)=h(2h-1)^2(5+3t)/15

@@ -1,0 +1,27 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+RKCert/ReviewedNative/GradedProducts.lean:21:37: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+'RKResearch.Certified.Graded.ShiftedWords.Mirror.beta_hop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.ShiftedWords.Mirror.beta_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.ShiftedWords.Mirror.model_reverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ShiftedWords.Mirror.cuts2356' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.ShiftedWords.Mirror.cuts3456' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.RearRead.signed_feed_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.RearRead.signed_feed_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.RearRead.signed_feed_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.RearRead.signed_first_feed_model' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.FiveFortyTwo.no_reflected_1245' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.FiveFortyTwo.reflected_1234_fit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.FiveFortyTwo.three_doubled_pairs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

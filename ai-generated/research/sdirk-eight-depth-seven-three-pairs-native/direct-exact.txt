@@ -1,0 +1,2 @@
+literal polynomial words, lengths 0..7: 6560 2ee69bf8d3c5d896f7d89307c86dee29652136cf5e40e784320816de99c41c50
+literal 8-row stencils (not order-eight tableaux): 192 silent carrier 48 nonzero sink skip 144 constructed zero residual 40 48ec830edaa0c6a8b83af666a533ee368049e9ae30912283e91c38db0c3ff6f3

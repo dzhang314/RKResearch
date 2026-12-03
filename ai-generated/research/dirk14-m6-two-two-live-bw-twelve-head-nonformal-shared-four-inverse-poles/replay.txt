@@ -1,0 +1,8 @@
+dirk14-m6-two-two-live-bw-escaping-twelve-head-headless-grade-nine-exit 6
+dirk14-m6-two-two-live-bw-twelve-head-nonformal-shared-inverse-tail 7
+dirk14-m6-two-two-live-bw-twelve-head-nonformal-shared-five-inverse-heads 7
+Verified 3 direct mathematical endpoint manifests and all entries.
+Exact degree 105 in the original degree-six field; removed fixed degree 45; residual coefficient SHA256 8f386093dc967440557b41bce7239b3671880a396d078f1f47b6623cd45a09c2
+D is irreducible by the exact degree-six Frobenius test at 31.
+Complete split prime 1237: six degree-60 squarefree residuals, values at x=3 [936, 185, 151, 38, 1138, 733].
+Complete split prime 1361: six degree-60 squarefree residuals, values at x=3 [1356, 143, 1156, 11, 772, 881].

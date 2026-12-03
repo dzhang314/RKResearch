@@ -1,0 +1,4 @@
+seven original equations, radius 1e-95, outward move <1e-121, Lipschitz <1e-49
+eleven scalar labels separated >.0185; min literal checked physical pivot >5e-7
+real cubic scalar determinant [1.704420871046269025e-16 +/- 2.61e-35] ; roots [0.306523632562540558 +/- 1.88e-19] [0.747806454044563110 +/- 2.45e-20] [0.892342708159633338 +/- 3.42e-19]
+remaining higher and quartic diagnostics [-2.07973526037231051e-5 +/- 2.36e-23] [0.00159495121828858859 +/- 1.17e-21] [-0.00298180306344757367 +/- 2.65e-21] [-2.72309912496354624e-9 +/- 3.38e-27] [-8.08974292550347122e-7 +/- 1.99e-25]

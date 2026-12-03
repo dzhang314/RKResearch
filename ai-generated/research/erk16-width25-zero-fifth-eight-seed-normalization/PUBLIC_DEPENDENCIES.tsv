@@ -1,0 +1,4 @@
+order	commit	source	sha256
+1	07cafe5ff2a31605e187a6daca07ac0f32ee5c46	ai-generated/research/erk16-width25-single-step-zero-fit-seven-seeds/SHA256SUMS	7ecb2bc265c9ef2d985a073e38cbe802f18d2189455d08b3f15bc5fd374960d5
+2	701abce951b14dc2893d82ceec4f522f1a2028cf	ai-generated/research/erk16-width25-full-eighth-lower-middle-census/SHA256SUMS	68dcfafa086d0cf00fb147ae1f6aeeef6041569ba7a908fb70a3af871d0c631a
+3	a4a203b2c1ed75c58d752401f186feb056958437	ai-generated/research/erk16-width25-maximal-middle-band-ingress/SHA256SUMS	15dd9dae00823943898f609ccbd5091002d68e9df58744afd1f901c8235993d0

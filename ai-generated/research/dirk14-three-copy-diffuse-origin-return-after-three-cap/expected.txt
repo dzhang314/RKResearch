@@ -1,0 +1,4 @@
+The original origin YG guard leaves three monomial matches or the exact nonmatched F13 polynomial.
+Departing matched profiles fail the origin mark or remain matched to a second monomial.
+Nonmatched F13 forces either a collision or r+u+1=0, which is the linear match.
+Third leading zero: direct two-contact resultant rules out the remaining positive-r candidate.

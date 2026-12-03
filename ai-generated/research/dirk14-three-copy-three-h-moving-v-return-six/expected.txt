@@ -1,0 +1,3 @@
+Both real embeddings: the actual weighted lower six rows pay all 60 original scalar and marked component comparisons.
+The first v row solves the undivided AG pole and exact nonzero height square; the second v row has live previous-copy tap and zero self.
+The two individually live v weights have total 3/4 and nonzero actual H pool h_v/2; the actual G and both measurement minors are live.

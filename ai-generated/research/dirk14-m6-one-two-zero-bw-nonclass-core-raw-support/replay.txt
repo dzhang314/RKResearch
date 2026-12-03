@@ -1,0 +1,6 @@
+dirk14-m6-one-two-zero-bw-actual-core-class-exclusion 5
+dirk-two-indicator-mask-one-fifth-direction-obstruction 4
+dirk14-m6-one-two-live-q-gram-single-exception 6
+dirk14-m6-invariant-fourth-two-nonzero-core-clocks 6
+Verified 4 direct mathematical endpoint manifests and all entries.
+Original nonclass core support: raw bw zero, three/four actual raws, simple fixed clean ordinary support.

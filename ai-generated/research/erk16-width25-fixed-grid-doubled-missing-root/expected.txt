@@ -1,0 +1,3 @@
+prime 103 split degree 4, eight fixed pools
+four missing: nonzero right reads 980
+three missing: nonzero left/right determinants 2520

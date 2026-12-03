@@ -1,0 +1,9 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-one-copy-late-ingress 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-zero-exterior-projective-complete 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-one-exterior-four-proper-rank 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-five-proper-one-exterior-rank 6
+Verified 4 direct mathematical endpoint manifests and all entries.
+202751 six fixed last proper choices; primitive product 106886
+202751 base rank 665; compressed added rank 15; exact ranks [680, 680, 680, 680, 680, 680] of 700, boundary dimension 20
+202987 six fixed last proper choices; primitive product 19420
+202987 base rank 665; compressed added rank 15; exact ranks [680, 680, 680, 680, 680, 680] of 700, boundary dimension 20

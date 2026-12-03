@@ -1,0 +1,2 @@
+Seed 1: actual first 12 untouched, 200 rooted comparisons, pure-through-six dirty thirteenth; F6/F7 4/6 and BP3 four-column decode.
+Seed 2: actual first 12 untouched, 200 rooted comparisons, pure-through-six dirty thirteenth; F6/F7 4/6 and BP3 four-column decode.

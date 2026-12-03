@@ -1,0 +1,3 @@
+Original Jacobi fifth/sixth moments and their nonzero constant final Euclidean remainder verified.
+Embedding 1: original row 8 sixth zero, seventh strictly nonzero; row 10 sixth live; both appended rows have both zeros.
+Embedding 2: original row 8 sixth zero, seventh strictly nonzero; row 10 sixth live; both appended rows have both zeros.

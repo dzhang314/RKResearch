@@ -1,0 +1,7 @@
+dirk14-m6-original-low-core-exits 8
+dirk14-m6-two-two-live-bw-gram-formal-clean-profile 6
+dirk14-m6-two-two-live-bw-no-extra-common-roots 6
+dirk14-m6-two-two-live-bw-escaping-true-cube-unsaturated-transfer 6
+Verified 4 direct mathematical endpoint manifests and all entries.
+135 signed two-eigenvalue exact controls, including eigenvalue zero and negative masses.
+720 raw interleavings of two nonliteral groups: exact first mismatch and triangular prior match in both orientations.

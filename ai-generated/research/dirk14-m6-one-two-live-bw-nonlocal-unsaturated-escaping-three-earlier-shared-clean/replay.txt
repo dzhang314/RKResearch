@@ -1,0 +1,7 @@
+dirk14-m6-one-two-live-bw-nonlocal-unsaturated-escaping-actual-low-prefix 6
+dirk14-m6-one-two-live-bw-nonlocal-unsaturated-escaping-four-earlier-exclusion 7
+Verified 2 direct mathematical endpoint manifests and all entries.
+1237: 30 fixed proper pairs, leading/origin/calibration/chronological products [223, 1142, 1033, 1030, 455, 639].
+1361: 30 fixed proper pairs, leading/origin/calibration/chronological products [784, 951, 1200, 1258, 400, 1289].
+202751: 30 fixed proper pairs, leading/origin/calibration/chronological products [157548, 56703, 140689, 134696, 69686, 201374].
+202987: 30 fixed proper pairs, leading/origin/calibration/chronological products [59528, 127344, 86542, 133472, 102827, 196899].

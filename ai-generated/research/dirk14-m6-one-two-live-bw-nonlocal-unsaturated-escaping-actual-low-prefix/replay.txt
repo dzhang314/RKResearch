@@ -1,0 +1,4 @@
+dirk14-m6-one-two-live-bw-nonlocal-unsaturated-escaping-clean-two-cut 7
+dirk14-width-nineteen-full-eleven-dispatch 8
+Verified 2 direct mathematical endpoint manifests and all entries.
+True rank-one theta calibration and causal single-carrier kernel compensation verified.

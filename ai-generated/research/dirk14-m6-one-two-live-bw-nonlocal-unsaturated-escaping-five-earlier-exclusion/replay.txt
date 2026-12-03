@@ -1,0 +1,7 @@
+dirk14-m6-one-two-live-bw-nonlocal-unsaturated-escaping-actual-low-prefix 6
+dirk14-m6-one-two-live-bw-nonlocal-unsaturated-escaping-four-earlier-exclusion 7
+Verified 2 direct mathematical endpoint manifests and all entries.
+1237: 30 proper ordered pairs; three padded cubic-pair products [139, 292, 935].
+1361: 30 proper ordered pairs; three padded cubic-pair products [676, 592, 974].
+202751: 30 proper ordered pairs; three padded cubic-pair products [185055, 196547, 188986].
+202987: 30 proper ordered pairs; three padded cubic-pair products [122154, 80464, 173161].

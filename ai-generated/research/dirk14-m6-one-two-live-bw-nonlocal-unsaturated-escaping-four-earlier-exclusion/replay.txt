@@ -1,0 +1,7 @@
+dirk14-m6-one-two-live-bw-nonlocal-unsaturated-escaping-actual-low-prefix 6
+dirk14-m6-one-one-nonlocal-constant-live-complete 6
+Verified 2 direct mathematical endpoint manifests and all entries.
+1237: six fixed clean-clock assignments, all thirty ordered proper pairs; three minor ideal is the unit ideal.
+1361: six fixed clean-clock assignments, all thirty ordered proper pairs; three minor ideal is the unit ideal.
+202751: six fixed clean-clock assignments, all thirty ordered proper pairs; three minor ideal is the unit ideal.
+202987: six fixed clean-clock assignments, all thirty ordered proper pairs; three minor ideal is the unit ideal.

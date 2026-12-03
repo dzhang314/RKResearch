@@ -1,0 +1,12 @@
+dirk14-m6-two-two-live-bw-twelve-head-headed-formal-early-headed-carrier 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-consecutive-fourth 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-raw13-active-gap 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-third-contact 6
+Verified 4 direct mathematical endpoint manifests and all entries.
+Exact characteristic-zero projection: two degree-5 u polynomials, x degree 12 each; resultant degree 118.
+x factor degree  1: u gcd/squarefree/unguarded degrees 1/1/0.
+x factor degree  2: u gcd/squarefree/unguarded degrees 2/1/0.
+x factor degree  4: u gcd/squarefree/unguarded degrees 1/1/0.
+x factor degree 11: u gcd/squarefree/unguarded degrees 2/1/1.
+Singular degree-11 fibre: original fourth scalar row vanishes identically; genuine omega quadratics are coprime.
+The delayed original raw13 unit is excluded without a fifth destination or a regular fit at the retained root.

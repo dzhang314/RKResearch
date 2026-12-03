@@ -1,0 +1,8 @@
+Original third quadratic, generic irreducibility from rational nonsquare specialization.
+The divided original fourth eliminant is an exact degree-two square.
+The signed discriminant root is finite on the original guards; both projective height charts are exact.
+On the stated open coefficient chart an original double pole forces the zero discriminant.
+The two original raw sixth equations have exact determinant alpha*rho*z^3(z-1)(z-r)(z-u)(z-v)^3/30.
+The leading coefficient uses only live physical guards: A*g_u = rho*theta with finite theta.
+The normalized original fourth self, earlier taps, and two high targets have a finite chart at zero scalar weight.
+The exact first-row renormalization transfers the full determinant and its live physical coefficient without dividing at erasure.

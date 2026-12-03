@@ -1,0 +1,28 @@
+prime 181; explicit irreducible field modulus x^6+177x^3+163x^2+169x+2
+all five distinct nonendpoint Gauss residues 52 81 91 101 130
+regular pair 52 81 primitive pivot 69 constant fourth gate 107
+regular pair 52 91 primitive pivot 142 constant fourth gate 163
+regular pair 52 101 primitive pivot 50 constant fourth gate 95
+regular pair 81 91 primitive pivot 72 constant fourth gate 156
+regular pair 81 130 primitive pivot 80 constant fourth gate 164
+regular pair 91 101 primitive pivot 47 constant fourth gate 7
+regular pair 91 130 primitive pivot 92 constant fourth gate 170
+regular pair 101 130 primitive pivot 9 constant fourth gate 30
+singular pair 52 81 primitive/bush pivot 109 last gate 178 18 earlier orders degree 9/9, gcd 1
+singular pair 52 91 primitive/bush pivot 97 last gate 1 18 earlier orders degree 9/9, gcd 1
+singular pair 52 101 primitive/bush pivot 89 last gate 121 18 earlier orders degree 9/9, gcd 1
+singular pair 81 52 primitive/bush pivot 70 last gate 175 18 earlier orders degree 9/9, gcd 1
+singular pair 81 91 primitive/bush pivot 51 last gate 136 18 earlier orders degree 9/9, gcd 1
+singular pair 81 130 primitive/bush pivot 144 last gate 52 18 earlier orders degree 9/9, gcd 1
+singular pair 91 52 primitive/bush pivot 169 last gate 92 18 earlier orders degree 9/9, gcd 1
+singular pair 91 81 primitive/bush pivot 135 last gate 138 18 earlier orders degree 9/9, gcd 1
+singular pair 91 101 primitive/bush pivot 143 last gate 13 18 earlier orders degree 9/9, gcd 1
+singular pair 91 130 primitive/bush pivot 154 last gate 135 18 earlier orders degree 9/9, gcd 1
+singular pair 101 52 primitive/bush pivot 79 last gate 49 18 earlier orders degree 9/9, gcd 1
+singular pair 101 91 primitive/bush pivot 57 last gate 124 18 earlier orders degree 9/9, gcd 1
+singular pair 101 130 primitive/bush pivot 180 last gate 175 18 earlier orders degree 9/9, gcd 1
+singular pair 130 81 primitive/bush pivot 130 last gate 104 18 earlier orders degree 9/9, gcd 1
+singular pair 130 91 primitive/bush pivot 82 last gate 3 18 earlier orders degree 9/9, gcd 1
+singular pair 130 101 primitive/bush pivot 50 last gate 90 18 earlier orders degree 9/9, gcd 1
+all cubic roots in prescribed degree-six field; root tuple SHA256 14898bfeb4238f9b85d6912a5abffc65ec809b8c1fca2cb72260128fe8787c06
+8 regular choices, 16 last-contact closures, and all 288 earlier-contact chronologies

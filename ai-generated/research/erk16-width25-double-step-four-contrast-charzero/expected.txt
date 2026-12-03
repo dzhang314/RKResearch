@@ -1,0 +1,8 @@
+exact degree-eight raw input supports, top-two guards and six moments PASS
+exact two outer middle-eliminants (60,30)/(30,60) and unit denominators
+exact degree-seven two projections 240/240, reduction preserves degree, gcd 1
+Jacobi basis, moments and invertible Gram PASS
+z outer projection leading degree 4500 gcd exactly J7^150
+u outer projection leading degree 4500 gcd exactly J7^150
+J6 split degree 6 triples 120 pairs 0 PASS
+J7 split degree 4 triples 210 pairs 42 PASS

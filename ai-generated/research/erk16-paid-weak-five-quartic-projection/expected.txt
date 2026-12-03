@@ -1,0 +1,11 @@
+all 20 minor scales and contents are 16!-paid
+exact degree 630 / 531 quotient 1 SHA256 7b9a3589e60b5af7af90f7a4f8e1069ffb1acd42105209786718e20874bb28e4
+exact degree 630 / 531 quotient 2 SHA256 098b801a8631373bbc7ca06fb3c70649521e34aca9ffce22863d09eabac83be7
+exact degree 630 / 531 quotient 3 SHA256 43516605f6b37a8c573cda5f9d55f598cb7b7913bc1c5ec4308bf8b80c8b8b6a
+quotient 0 paid content removed bits 153
+quotient 1 paid content removed bits 153
+quotient 2 paid content removed bits 153
+exact quotient resultant pair 0 1 unpaid gcd digits 496102 SHA256 fb0bb265997d52d5f0177583e9f5a4d1f17e13ed8f971e61adc53210c95b6e28
+exact quotient resultant pair 0 2 unpaid gcd digits 46 SHA256 f6f379766c63fd9a2f2563bba76a470dadf68f7cd9e22f570524cbcd91d7d93c
+exact unpaid gcd and certified prime factors 8547937152865080711406780497457202589933370319 151969 90388477266463 622290605501492615306086577
+OK: outside these three paid characteristics both parameters must lie on the degree-seven hull

@@ -1,0 +1,10 @@
+dirk14-m6-two-two-live-bw-twelve-head-headed-formal-marked-poles-bilateral 8
+dirk14-m6-two-two-live-bw-twelve-head-headed-formal-early-headed-carrier 6
+Verified 2 direct mathematical endpoint manifests and all entries.
+Embedding 1: 72 necessary intervals, all more than 1/1000 from zero, unit and its fixed proper a.
+Embedding 2: 66 necessary intervals, all more than 1/1000 from zero, unit and its fixed proper a.
+Embedding 3: 76 necessary intervals, all more than 1/1000 from zero, unit and its fixed proper a.
+Embedding 4: 50 necessary intervals, all more than 1/1000 from zero, unit and its fixed proper a.
+Embedding 5: 60 necessary intervals, all more than 1/1000 from zero, unit and its fixed proper a.
+Embedding 6: 44 necessary intervals, all more than 1/1000 from zero, unit and its fixed proper a.
+All 368 necessary intervals checked against the three forbidden real poles.

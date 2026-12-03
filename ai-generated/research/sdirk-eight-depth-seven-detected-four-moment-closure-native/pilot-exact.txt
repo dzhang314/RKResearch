@@ -1,0 +1,3 @@
+SDIRK8FourQ28LPilotData 233850 f9e6df8a2eae3a6aed3eb56b0515cf965d1ed4d9fb4c785a3236dbc99fb8b24b
+SDIRK8FourQ28LPilotPage000 1025 12c3d14cf0f243cb66fe43804e623d1be8dd8ee668b89d581191ad59fd968bcc
+signed-live degree-28 top A3*U2+B3*V2=0: 13534 radix bits, 27 quotient slots

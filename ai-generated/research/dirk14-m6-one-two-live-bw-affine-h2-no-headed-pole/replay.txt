@@ -1,0 +1,8 @@
+dirk14-m6-one-two-live-bw-local-saturated-escaping-signed-square 5
+dirk14-m6-one-two-live-bw-all-head-count-profiles 6
+dirk14-m6-one-two-live-bw-local-cubic-support-fibres 6
+dirk14-m6-one-two-live-bw-local-cubic-ordinary-supported-reverse-charge 6
+dirk14-m6-original-low-core-exits 8
+Verified 5 direct mathematical endpoint manifests and all entries.
+True square model degree 10 versus 12 nonpole heads; signed two-class Gram cases: 4
+Virtual-pole Cauchy identities with exact nonzero denominator: 12

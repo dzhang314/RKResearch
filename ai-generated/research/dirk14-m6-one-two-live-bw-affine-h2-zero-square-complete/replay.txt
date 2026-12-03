@@ -1,0 +1,12 @@
+dirk14-m6-one-two-live-bw-local-saturated-escaping-signed-square 5
+dirk14-m6-one-two-live-bw-affine-h2-no-headed-pole 6
+dirk14-m6-one-two-live-bw-affine-h2-actual-sixth-diagonal-and-moments 6
+dirk14-m6-one-two-live-bw-affine-h2-proper-seventh-exclusion 6
+dirk14-m6-one-two-live-bw-affine-h2-charged-zero-seventh-exclusion 6
+dirk14-m6-one-two-live-bw-affine-h2-regular-seventh-exclusion 6
+Verified 6 direct mathematical endpoint manifests and all entries.
+dirk14-m6-one-two-live-bw-affine-h2-actual-sixth-diagonal-and-moments 3c2f647af2d87aefb5a89992dddee33868ab0168ec53e93a709d674f24fa3f44
+dirk14-m6-one-two-live-bw-affine-h2-proper-seventh-exclusion 30f8363c4ce41e4184b5c18b68cbf1d11ed14fc89d1ae79ec92f6691ca6d620a
+dirk14-m6-one-two-live-bw-affine-h2-charged-zero-seventh-exclusion 92da5ea46101c5f4abdf05d958e5e3b1f8d7155369a57ba2288d8f24cd924239
+dirk14-m6-one-two-live-bw-affine-h2-regular-seventh-exclusion 85aa4c04d0f49e1377e86fe0d8159525619ec81cd326d4c0955b9b606152a77e
+All three original seventh events excluded in the saturated escaping affine h=2 zero-square chart.

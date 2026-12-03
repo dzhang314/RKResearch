@@ -1,0 +1,2 @@
+Nonmatched fourth: the cleared constant, leading coefficient and common-root cross have no simultaneous zero.
+Matched fourth: each genuinely departing monomial branch has a nonzero actual constant term or stays matched to another monomial.

@@ -1,0 +1,4 @@
+true old/eight-gate implicit branch, exact center m_b=1/11; J determinant [-5.8468193171570071851e-38 +/- 3.99e-58]
+d actual C4 / d m_b [7.7228300244860080976e-10 +/- 4.40e-30] ; d tau / d m_b [-0.010918135871488902747 +/- 4.11e-22]
+true physical gap derivative d(b-h)/d m_b [-0.0018592593970649990827 +/- 2.34e-23]
+not a C4 root or an interval-wide no-root claim

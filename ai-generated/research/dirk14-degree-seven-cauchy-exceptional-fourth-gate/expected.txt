@@ -1,0 +1,4 @@
+The true degree-three and degree-four short hull cannot both integrate to zero.
+The fourth return and the sole possible fourth missing tap have the stated exact quadratics.
+Two distinct fifth/fourth pure receivers contradict the literal scalar moment determinant.
+A fifth returning pair contradicts the undivided literal pooled/marked determinant.

@@ -1,0 +1,5 @@
+Seed 1: independent 3-axis contraction, radius 1e-38 and Lipschitz < 2e-27; all grade-eight measured traces aligned.
+All 286 original grade-nine trees replayed. rho7 and A(Cd) align; A(rho6) and A^2d fail; 48 original failures separated from zero.
+Seed 2: independent 3-axis contraction, radius 1e-38 and Lipschitz < 2e-27; all grade-eight measured traces aligned.
+All 286 original grade-nine trees replayed. rho7 and A(Cd) align; A(rho6) and A^2d fail; 48 original failures separated from zero.
+Both genuine size-eight span minors > 6e-35 in absolute value; four named size-nine profiles suffice on these measured coordinates, not an ordinary method.

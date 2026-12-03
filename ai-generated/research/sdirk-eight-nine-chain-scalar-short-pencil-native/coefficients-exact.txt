@@ -1,0 +1,4 @@
+Full exact rational polynomial comparison, no substitutions or modular reduction.
+8! rawM(g,gx,gy) = -g^6 M(g,x,y); all 104 original nonzero coefficients.
+(8!)^3 shortL(g,gx,gy) = 896 g^14 L(g,x,y); all 298 original nonzero coefficients.
+Complete chronological/reversed M equality. Original integer table SHA256: 8be52ca4f6434f4cdb80ac61f1f55f0aeafcda6362f60f361049a55eef65813f

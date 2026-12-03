@@ -1,0 +1,2 @@
+270 literal two-sided matrix entries and determinant transposes with signed, zero and repeated-weight coordinates; no physical order claimed.
+243 exact paid scalar entries and 27 symmetric couplings independently recomputed by direct ordinary polynomial integration against reflected monomials.

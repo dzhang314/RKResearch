@@ -1,0 +1,12 @@
+exact T2 form 0 edge contacts ['3/4', '5/6'] order >= 9 weighted supports PASS
+exact T2 form 1 edge contacts ['3/4', '5/6'] order >= 9 weighted supports PASS
+exact T2 form 2 edge contacts ['3/4', '5/6'] order >= 9 weighted supports PASS
+mod103 T2 projection 1 normalized degree 5346 constant 102 leading 66
+mod103 T2 projection 2 normalized degree 5346 constant 49 leading 102
+mod103 T2 normalized gcd 1
+exact T3 form 0 edge contacts ['3/4', '5/6'] order >= 9 weighted supports PASS
+exact T3 form 1 edge contacts ['3/4', '5/6'] order >= 9 weighted supports PASS
+exact T3 form 2 edge contacts ['3/4', '5/6'] order >= 9 weighted supports PASS
+mod103 T3 projection 1 normalized degree 5346 constant 102 leading 66
+mod103 T3 projection 2 normalized degree 5346 constant 49 leading 102
+mod103 T3 normalized gcd 1

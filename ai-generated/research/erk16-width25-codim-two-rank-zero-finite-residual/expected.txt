@@ -1,0 +1,8 @@
+orbit 0 paid-stripped gcd 5053 ^ 48 = (31, 163) to that power exact norm pair sha256 26db63abcc081cf5e26a7d36dc1836db32c807bc96a07aefcc8198f70158ecda
+orbit 1 paid-stripped gcd 21498727 ^ 16 = (17, 953, 1327) to that power exact norm pair sha256 06c0ba77957eaf8f1eb2a01cbf2c3c1296e4f99bb855af00a55e08927cbe5080
+rational endpoint weights 1/72 1/72
+17 joint geometric polynomial x^2 + 16*x + 2 factors [(x^2 + 16*x + 2, 1)]
+31 joint geometric polynomial x + 15 factors [(x + 15, 1)]
+163 joint geometric polynomial x + 81 factors [(x + 81, 1)]
+953 joint geometric polynomial x^2 + 952*x + 138 factors [(x^2 + 952*x + 138, 1)]
+1327 joint geometric polynomial x^2 + 1326*x + 307 factors [(x + 668, 1), (x + 658, 1)]

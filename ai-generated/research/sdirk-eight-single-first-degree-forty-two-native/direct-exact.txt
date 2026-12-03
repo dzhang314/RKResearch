@@ -1,0 +1,17 @@
+1234 d39 literal two-polynomial common finite first clock: none
+1234 d42 literal two-polynomial common finite first clock: 4153b66e10dd2e061a56df03f066b4bb581a5d9ab08fdab0ca34336ad62a2b09
+1234 d9 literal two-polynomial common finite first clock: none
+1235 d39 literal two-polynomial common finite first clock: none
+1235 d42 literal two-polynomial common finite first clock: 4153b66e10dd2e061a56df03f066b4bb581a5d9ab08fdab0ca34336ad62a2b09
+1235 d9 literal two-polynomial common finite first clock: none
+1236 d39 literal two-polynomial common finite first clock: none
+1236 d42 literal two-polynomial common finite first clock: 4153b66e10dd2e061a56df03f066b4bb581a5d9ab08fdab0ca34336ad62a2b09
+1236 d9 literal two-polynomial common finite first clock: none
+1245 d81 literal two-polynomial common finite first clock: none
+1245 d9 literal two-polynomial common finite first clock: none
+1246 d81 literal two-polynomial common finite first clock: none
+1246 d9 literal two-polynomial common finite first clock: none
+1256 d24 literal two-polynomial common finite first clock: none
+1256 d33 literal two-polynomial common finite first clock: none
+1256 d9 literal two-polynomial common finite first clock: none
+13 constant gcds and 3 identical linear d42-field gcds; no second projected cubic used

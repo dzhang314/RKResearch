@@ -1,0 +1,19 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'RKResearch.Certified.Graded.IntegralWord.right_cubic_vanishes' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.FirstFeedCircuit.cross_spec' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.FirstFeedCircuit.jPoly_spec' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.FirstFeedCircuit.disjointA' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.FirstFeedCircuit.disjointB' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.FirstFeedCircuit.disjointC' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.FirstFeedCircuit.heightGate1234' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.FirstFeedCircuit.heightGate1245' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.FirstFeedCircuit.heightGate1256' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.FirstFeedCircuit.single_first_degree42' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,10 @@
+1234 unit -1949008914284544 actual determinant degree 111 normalized degree 72 2d9f8b61686b35c770c1739121dd4775058491507be3680e7ccaecd846e68703
+1235 unit -577484122750976 actual determinant degree 111 normalized degree 72 2d9f8b61686b35c770c1739121dd4775058491507be3680e7ccaecd846e68703
+1236 unit -72185515343872 actual determinant degree 111 normalized degree 72 2d9f8b61686b35c770c1739121dd4775058491507be3680e7ccaecd846e68703
+1245 unit -577484122750976 actual determinant degree 111 normalized degree 72 b1656e818a3582d8cf6fb0246b776ed2acc4ad0772b4202b46103ad7e45c6ec4
+1246 unit -72185515343872 actual determinant degree 111 normalized degree 72 b1656e818a3582d8cf6fb0246b776ed2acc4ad0772b4202b46103ad7e45c6ec4
+1256 unit -72185515343872 actual determinant degree 111 normalized degree 72 02ad07573324f3e811882139c0df98b105c1ddc658d1a11f2dbea3165a0db6ba
+excluded d39 d9 degree 48 exact positive Bezout constant bits 1034
+excluded d81 d9 degree 90 exact positive Bezout constant bits 2310
+excluded d24 d33 d9 degree 66 exact positive Bezout constant bits 1608
+all six layouts reconstructed over the integers

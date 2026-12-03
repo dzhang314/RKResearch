@@ -1,0 +1,3 @@
+literal signed-terminal matrices: 576 silent tested receivers: 192
+off-law third-row controls: 432 signed-cubic zeros: 144
+unnormalized D1, both signed quadratic pivots and the two-height cubic residual: verified

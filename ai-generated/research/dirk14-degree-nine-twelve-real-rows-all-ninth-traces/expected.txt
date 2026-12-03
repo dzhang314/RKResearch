@@ -1,0 +1,4 @@
+Intrinsic cubic: outward three-variable contraction. New physical clocks in (.06352,.06353), (.20238,.20239), (.39271,.39273).
+Compatible real Cauchy pole in (-.390185,-.390183); actual 7-stage donor, clean eighth row, and rank-preserving ninth row reconstructed.
+All 85 original profiles pure on five measured rows; all 115 size-eight profiles have the Jacobi trace. All 286 size-nine profiles lie in the required three-dimensional space.
+Eight actual defect columns independent; this is a 12-row inlet, not a complete order-14 method.

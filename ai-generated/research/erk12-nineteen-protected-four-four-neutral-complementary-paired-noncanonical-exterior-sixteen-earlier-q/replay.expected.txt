@@ -1,0 +1,90 @@
+PASS 01234 RCH reflected [3, 6, 8, 5, 9, 6, 8] gcd 1
+PASS 01234 RHC forward [3, 3] gcd 1
+PASS 01234 CRH reflected [3, 7] gcd 1
+PASS 01234 CHR forward [3, 2] gcd 1
+PASS 01234 HRC forward [3, 3] gcd 1
+PASS 01234 HCR forward [3, 3] gcd 1
+PASS 01243 RCH reflected [3, 6, 8, 5, 9, 6, 8] gcd 1
+PASS 01243 RHC forward [3, 3] gcd 1
+PASS 01243 CRH reflected [3, 7] gcd 1
+PASS 01243 CHR forward [3, 2] gcd 1
+PASS 01243 HRC forward [3, 3] gcd 1
+PASS 01243 HCR forward [3, 3] gcd 1
+PASS 01423 RCH reflected [3, 6, 8, 5, 9, 6, 8] gcd 1
+PASS 01423 RHC forward [3, 3] gcd 1
+PASS 01423 CRH reflected [3, 7] gcd 1
+PASS 01423 CHR forward [3, 2] gcd 1
+PASS 01423 HRC forward [3, 3] gcd 1
+PASS 01423 HCR forward [3, 3] gcd 1
+PASS 02134 RCH reflected [3, 6, 8, 5, 9, 6, 8] gcd 1
+PASS 02134 RHC forward [3, 3] gcd 1
+PASS 02134 CRH reflected [3, 7] gcd 1
+PASS 02134 CHR forward [3, 2] gcd 1
+PASS 02134 HRC forward [3, 3] gcd 1
+PASS 02134 HCR forward [3, 3] gcd 1
+PASS 02143 RCH reflected [3, 6, 8, 5, 9, 6, 8] gcd 1
+PASS 02143 RHC forward [3, 3] gcd 1
+PASS 02143 CRH reflected [3, 7] gcd 1
+PASS 02143 CHR forward [3, 2] gcd 1
+PASS 02143 HRC forward [3, 3] gcd 1
+PASS 02143 HCR forward [3, 3] gcd 1
+PASS 02314 RCH reflected [3, 6, 8, 5, 9, 6, 8] gcd 1
+PASS 02314 RHC forward [3, 3] gcd 1
+PASS 02314 CRH reflected [3, 7] gcd 1
+PASS 02314 CHR forward [3, 2] gcd 1
+PASS 02314 HRC forward [3, 3] gcd 1
+PASS 02314 HCR forward [3, 3] gcd 1
+PASS 02341 RCH reflected [3, 6, 8, 5, 9, 6, 8] gcd 1
+PASS 02341 RHC forward [3, 3] gcd 1
+PASS 02341 CRH reflected [3, 7] gcd 1
+PASS 02341 CHR forward [3, 2] gcd 1
+PASS 02341 HRC forward [3, 3] gcd 1
+PASS 02341 HCR forward [3, 3] gcd 1
+PASS 02413 RCH reflected [3, 6, 8, 5, 9, 6, 8] gcd 1
+PASS 02413 RHC forward [3, 3] gcd 1
+PASS 02413 CRH reflected [3, 7] gcd 1
+PASS 02413 CHR forward [3, 2] gcd 1
+PASS 02413 HRC forward [3, 3] gcd 1
+PASS 02413 HCR forward [3, 3] gcd 1
+PASS 02431 RCH reflected [3, 6, 8, 5, 9, 6, 8] gcd 1
+PASS 02431 RHC forward [3, 3] gcd 1
+PASS 02431 CRH reflected [3, 7] gcd 1
+PASS 02431 CHR forward [3, 2] gcd 1
+PASS 02431 HRC forward [3, 3] gcd 1
+PASS 02431 HCR forward [3, 3] gcd 1
+PASS 04123 RCH reflected [3, 6, 8, 5, 9, 6, 8] gcd 1
+PASS 04123 RHC forward [3, 3] gcd 1
+PASS 04123 CRH reflected [3, 7] gcd 1
+PASS 04123 CHR forward [3, 2] gcd 1
+PASS 04123 HRC forward [3, 3] gcd 1
+PASS 04123 HCR forward [3, 3] gcd 1
+PASS 04213 RCH reflected [3, 6, 8, 5, 9, 6, 8] gcd 1
+PASS 04213 RHC forward [3, 3] gcd 1
+PASS 04213 CRH reflected [3, 7] gcd 1
+PASS 04213 CHR forward [3, 2] gcd 1
+PASS 04213 HRC forward [3, 3] gcd 1
+PASS 04213 HCR forward [3, 3] gcd 1
+PASS 04231 RCH reflected [3, 6, 8, 5, 9, 6, 8] gcd 1
+PASS 04231 RHC forward [3, 3] gcd 1
+PASS 04231 CRH reflected [3, 7] gcd 1
+PASS 04231 CHR forward [3, 2] gcd 1
+PASS 04231 HRC forward [3, 3] gcd 1
+PASS 04231 HCR forward [3, 3] gcd 1
+PASS 40123 RCH reflected [3, 6, 8, 5, 9, 6, 8] gcd 1
+PASS 40123 RHC forward [3, 3] gcd 1
+PASS 40123 CRH reflected [3, 7] gcd 1
+PASS 40123 CHR forward [3, 2] gcd 1
+PASS 40123 HRC forward [3, 3] gcd 1
+PASS 40123 HCR forward [3, 3] gcd 1
+PASS 40213 RCH reflected [3, 6, 8, 5, 9, 6, 8] gcd 1
+PASS 40213 RHC forward [3, 3] gcd 1
+PASS 40213 CRH reflected [3, 7] gcd 1
+PASS 40213 CHR forward [3, 2] gcd 1
+PASS 40213 HRC forward [3, 3] gcd 1
+PASS 40213 HCR forward [3, 3] gcd 1
+PASS 40231 RCH reflected [3, 6, 8, 5, 9, 6, 8] gcd 1
+PASS 40231 RHC forward [3, 3] gcd 1
+PASS 40231 CRH reflected [3, 7] gcd 1
+PASS 40231 CHR forward [3, 2] gcd 1
+PASS 40231 HRC forward [3, 3] gcd 1
+PASS 40231 HCR forward [3, 3] gcd 1

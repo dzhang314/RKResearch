@@ -1,0 +1,2 @@
+literal ten-row strict matrices with both first-donor orders, repeated source clock and genuine later skips: 200
+raw marked and unmarked square comparisons: 400 ; nonzero sparse triples paying both actual source-tap squares: 16728

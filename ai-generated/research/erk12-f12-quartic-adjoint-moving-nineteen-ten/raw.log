@@ -1,0 +1,6 @@
+actual 19 strict distinct rows, 13 individually nonzero masses and six live off-old adjoint entries
+min scalar gap [0.02785038065 +/- 4.69e-12]
+min nonzero mass, min nonzero eta [2.610060405e-15 +/- 2.27e-25] [5.751743394e-17 +/- 8.17e-28]
+fourth high mark [7.2374480140861565407e-11 +/- 2.12e-31] and exact four lower and bush marks
+low raw donor minor and actual later column pivot [0.1683469477052527208 +/- 2.85e-20] [0.0002940979922933847367 +/- 1.82e-24]
+raw clocks [0.112737611654 +/- 2.46e-13] [0.318237295372 +/- 6.68e-14] [0.404963038809 +/- 3.12e-13] [0.617909235330 +/- 4.34e-13] [0.848585190161 +/- 3.90e-13] [1.20993723346 +/- 1.82e-12] 1.00000000000

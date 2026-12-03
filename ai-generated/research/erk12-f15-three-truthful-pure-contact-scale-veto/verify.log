@@ -1,0 +1,4 @@
+primitive degree-12 w norm 10295132553216*t**12 - 70264786292736*t**11 + 210471660639744*t**10 - 365156951474448*t**9 + 408174872080556*t**8 - 309583434341902*t**7 + 163444217387493*t**6 - 60581776999324*t**5 + 15667486426271*t**4 - 2761543423134*t**3 + 315495299475*t**2 - 21022581384*t + 619357725
+degree-preserving irreducibility at 101: [12]
+simple guard-safe place 103 5 94 actual horizon cardinal denominators live
+three saturated minors: degrees [12, 12, 12] leading coefficients [37, 37, 28] constant coefficients [37, 4, 67] gcd 1

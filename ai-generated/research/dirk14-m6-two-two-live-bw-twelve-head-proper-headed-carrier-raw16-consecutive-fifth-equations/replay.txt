@@ -1,0 +1,7 @@
+dirk14-m6-two-two-live-bw-twelve-head-headed-five-exterior-reads 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-consecutive-fifth 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-consecutive-fourth 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-third-contact 6
+Verified 4 direct mathematical endpoint manifests and all entries.
+240 exact signed controls of the actual third/fourth/fifth commutators and the nondegenerate fifth row.
+Consecutive fifth only: neither a zero diagonal nor a full exclusion is inferred.

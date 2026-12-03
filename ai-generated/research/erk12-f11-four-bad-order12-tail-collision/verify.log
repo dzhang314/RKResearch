@@ -1,0 +1,5 @@
+full rational cross = C*T^2*(T-1)*(T-a)*(T-b)^2
+C numerator is (a+2u)*(a^2+2u)^3; guarded denominator is 8*a*(a-1)*F*D
+first paid affine denominator at its only nonzero numerator root factors by (root-a)*(root-1)
+clean receiving-polynomial explanation of the extra factor checked independently
+linear and quadratic exceptional normalized ratio recurrences checked from the original two receivers

@@ -1,0 +1,6 @@
+dirk14-width-nineteen-full-eleven-dispatch 8
+dirk14-m6-original-low-core-exits 8
+dirk14-m6-two-two-live-bw-escaping-true-cube-unsaturated-transfer 6
+Verified 3 direct mathematical endpoint manifests and all entries.
+Unavoidable T: degree 7, literal T(0)=0 and T(1)=1/56; coprime proper fixed residues.
+Six pure scalar leakage bases, all 56 paid exact moments and independent reduced columns.

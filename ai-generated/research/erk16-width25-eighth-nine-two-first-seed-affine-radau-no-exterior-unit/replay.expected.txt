@@ -1,0 +1,2 @@
+103: 28 actual quadratic-parameter and Radau-root gcd checks
+107: 28 actual quadratic-parameter and Radau-root gcd checks

@@ -1,6 +1,6 @@
 # Characteristic-zero lower bounds
 
-These arguments need no ordering of the unknown coefficients. The strict SDIRK lower column is characteristic-zero throughout. For unrestricted DIRK, direct proofs match the current table at orders 12–16 and 18–20. For ERK, the order-12 floor is 18; independently audited floors at orders 16–20 are 24, 26, 27, 29, 30, which need not match the stronger real table. These highlights are not an exhaustive field classification of every historical proof.
+These arguments need no ordering of the unknown coefficients. The strict SDIRK lower column is characteristic-zero throughout. For unrestricted DIRK, direct proofs match the current table at orders 12–16 and 18–20. For ERK, the order-12 floor is 18; the currently documented floors at orders 16–20 are 25, 27, 28, 30, 31, which need not match the stronger real table. These highlights are not an exhaustive field classification of every historical proof.
 
 - [central_commutator_and_odd_dirk_20261122.md](central_commutator_and_odd_dirk_20261122.md)
 - [dirk_order14_joint_invisible_grade_four_and_grid_determinant_replay_20261123.md](dirk_order14_joint_invisible_grade_four_and_grid_determinant_replay_20261123.md)
@@ -25,6 +25,8 @@ These arguments need no ordering of the unknown coefficients. The strict SDIRK l
 ## New characteristic-zero proof sources
 
 The project’s current numerical column is in [the lower-bound table](../README.md).
+
+- [Order-sixteen ERK needs 25 stages without an order on the coefficient field](../../research/erk16-unordered-characteristic-zero-floor25/README.md).
 
 - [Coefficient fields: algebraic cut lemmas, the order-twelve transfer, and where reality really enters](dirk_field_audit_refunded_cuts_and_order12_over_characteristic_zero_20261123.md)
 - [Standalone exact replay: unrestricted order-13 divided Jacobi pencil](dirk_order13_weighted_reverse_compound_pencil_exact_replay_20261123.md)

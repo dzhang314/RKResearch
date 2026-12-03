@@ -1,0 +1,4 @@
+Seven literal rational normalized rows; all shared-clock D0-D4/MH/M(XH) pools zero, live height pair split.
+The actual projected M(X^2 H) is nonzero only at the live proper clock: normalized coefficient -5/144.
+Live return gate and first opposite proper marked read verified symbolically, with nonzero lambda-1 guard.
+All real Lobatto supports, seven nonzero individual new masses (two opposite pairs), 14 scalar moments and all 56 raw row reads passed outward.

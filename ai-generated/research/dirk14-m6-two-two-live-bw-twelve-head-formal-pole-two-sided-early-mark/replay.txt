@@ -1,0 +1,15 @@
+dirk14-m6-two-two-live-bw-escaping-twelve-head-headless-remaining-placements 6
+dirk14-m6-two-two-live-bw-unsaturated-escaping-first-two-calibration 6
+dirk14-m6-two-two-live-bw-twelve-head-nonformal-shared-inverse-tail 7
+dirk14-m6-two-two-live-bw-twelve-head-nonformal-shared-five-inverse-heads 7
+dirk14-m6-two-two-live-bw-twelve-head-nonformal-shared-forward-four-heads 6
+dirk14-m6-two-two-live-bw-twelve-head-nonformal-shared-four-inverse-poles 8
+dirk14-m6-two-two-live-bw-twelve-head-nonformal-shared-four-poles-bilateral-exclusion 10
+Verified 7 direct mathematical endpoint manifests and all entries.
+Embedding 1: 26 certified necessary pole intervals, each at distance >1/200 from its own fixed proper root.
+Embedding 2: 26 certified necessary pole intervals, each at distance >1/200 from its own fixed proper root.
+Embedding 3: 30 certified necessary pole intervals, each at distance >1/200 from its own fixed proper root.
+Embedding 4: 22 certified necessary pole intervals, each at distance >1/200 from its own fixed proper root.
+Embedding 5: 26 certified necessary pole intervals, each at distance >1/200 from its own fixed proper root.
+Embedding 6: 30 certified necessary pole intervals, each at distance >1/200 from its own fixed proper root.
+All six original fixed roots covered; an unheaded formal pole genuinely read in both early banks cannot be deferred past the fourth detection in either.

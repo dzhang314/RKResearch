@@ -1,0 +1,9 @@
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-fifth-zero-y-sixth-zero-carrier-exclusion 10
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-fifth-zero-y-sixth-quartic-deviation 9
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-fifth-zero-y-sixth-primitive-differences 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-fifth-zero-y-consecutive-sixth-ingress 6
+Verified 4 direct mathematical endpoint manifests and all entries.
+Five original exceptional towers: degree-preserving F, unique integral omega residue, full quartic sixth test.
+Four quartic/quintic residue pairs are coprime; the degree-233 residue pair is killed by the third paid cross.
+The entire earlier carrier resultant vanishing is excluded, independent of its root or the actual sixth.
+Guarded diagonal comparison: exact forced origin factor and residual of degree at most seven.

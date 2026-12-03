@@ -1,0 +1,2 @@
+mod 31: 20 strict stages, 7813 exact rooted conditions, order-13 chain defect 27
+mod 961: 20 strict stages, 7813 exact rooted conditions, order-13 chain defect 802

@@ -1,0 +1,4 @@
+adjacent/live first: exact square obstruction and live x=2t exception excluded by MD
+one intervening/live first: actual signed cross and live y=2t, 2y=x guards
+silent first repeat copy: both adjacent and single-intervener original read squares
+at least two intervening: exact one-donor resultant -Y*(Y-1)^2/6

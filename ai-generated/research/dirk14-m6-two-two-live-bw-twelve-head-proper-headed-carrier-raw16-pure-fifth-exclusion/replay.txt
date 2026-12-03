@@ -1,0 +1,11 @@
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-pure-fifth-cubic 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-pure-fourth-finite 6
+dirk14-m6-two-two-live-bw-twelve-head-nonformal-shared-four-poles-bilateral-exclusion 10
+Verified 3 direct mathematical endpoint manifests and all entries.
+Embedding 1: 12 unmarked pairs, marked cases [1, 3, 7]; excluded 12 marked and 53 regular fifth reads.
+Embedding 2: 10 unmarked pairs, marked cases [1, 1, 7]; excluded 10 marked and 47 regular fifth reads.
+Embedding 3: 10 unmarked pairs, marked cases [1, 3, 7]; excluded 10 marked and 53 regular fifth reads.
+Embedding 4: 8 unmarked pairs, marked cases [1, 1, 7]; excluded 8 marked and 43 regular fifth reads.
+Embedding 5: 8 unmarked pairs, marked cases [1, 3, 7]; excluded 8 marked and 49 regular fifth reads.
+Embedding 6: 10 unmarked pairs, marked cases [1, 3, 7]; excluded 10 marked and 53 regular fifth reads.
+All true pure-interposition fifth cases excluded: 58 marked and 298 regular exact comparisons.

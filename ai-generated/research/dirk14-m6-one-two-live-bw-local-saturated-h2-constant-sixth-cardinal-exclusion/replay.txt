@@ -1,0 +1,11 @@
+dirk14-m6-one-two-live-bw-local-h2-constant-clean-higher-lobatto-moments 6
+dirk14-proper-clean-cardinal-positive-diagonal 6
+dirk14-m6-one-two-live-bw-local-saturated-constant-fifth-cardinal-exclusion 6
+dirk14-m6-one-two-live-bw-local-cubic-ordinary-supported-reverse-charge 6
+dirk14-m6-one-two-live-bw-nonlocal-unsaturated-escaping-four-earlier-exclusion 7
+Verified 5 direct mathematical endpoint manifests and all entries.
+Exact determinant factor bounds and degree maxima: (15, 18, 18) (70, 84, 126)
+2591: repeat all six t, residual degrees (55, 66, 108), leads (2540, 23, 1704); triple gcd 1; 87ffcc44cbadd3cdd12d770481f9a2884740b9f2714b7450c0bae860f974b0b4.
+2591: new all six t, residual degrees (55, 66, 108), leads (2540, 1548, 51); triple gcd 1; 90abeeaa0162f05a34396608b2b09cdbcea498c33b0bc74f926d3cce94982b9a.
+202751: repeat all six t, residual degrees (55, 66, 108), leads (200586, 21672, 42232); triple gcd 1; f559366ccf705283091239229a98fd8835fc35d971cc7d81ee247d059af68d47.
+202751: new all six t, residual degrees (55, 66, 108), leads (200586, 167556, 145523); triple gcd 1; 71ad3be8390831573d8ef2f710ae617b7dc332a8e91edfc728a1aa2990f26f1a.

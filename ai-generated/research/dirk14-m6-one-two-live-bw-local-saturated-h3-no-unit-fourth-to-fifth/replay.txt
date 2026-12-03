@@ -1,0 +1,10 @@
+dirk14-m6-one-two-live-bw-local-h2-affine-no-early-unit-through-fourth 6
+dirk14-m6-one-two-live-bw-local-saturated-escaping-signed-square 5
+dirk14-m6-one-two-live-bw-local-saturated-h3-neutral-pole-fourth 6
+dirk14-m6-one-two-live-bw-local-two-carrier-constant-no-early-inverse-zero 6
+dirk14-m6-one-two-live-bw-local-saturated-constant-fifth-cardinal-exclusion 6
+dirk14-m6-one-two-live-bw-local-cubic-ordinary-supported-reverse-charge 6
+Verified 6 direct mathematical endpoint manifests and all entries.
+Exact degree-44 atlas removes r^12 (r+1)^2 (r-1)^6 (r-2)^4 (2r-1)^4.
+2591: 30 ordered pairs, degree-16 atlas and 480 accumulated degrees, true fourth cubic and charged-zero quartic coprime; 67dbddc98a27cb857671f586b3c0f14f07c32e048c1ca84ba007d4b9343eccb6.
+202751: 30 ordered pairs, degree-16 atlas and 480 accumulated degrees, true fourth cubic and charged-zero quartic coprime; 41b6f21b13701991952393416c434e71cf147ef04d4d089c92e9b5fb75028d0d.

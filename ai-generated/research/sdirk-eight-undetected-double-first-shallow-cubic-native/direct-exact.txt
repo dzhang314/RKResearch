@@ -1,0 +1,2 @@
+46 original integer Bezout coefficients; nonzero constant bits 245 ; four Hilbert probes exactly zero
+literal true two-donor stencils: 180 over 8 prime fields; all nonzero-scale cuts verified

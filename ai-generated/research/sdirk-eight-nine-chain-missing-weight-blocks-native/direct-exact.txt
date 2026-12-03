@@ -1,0 +1,3 @@
+400 exact strict-window residual systems; 104 true local blocks; 144 arbitrary windows with zero interior seed.
+72 literal ten-stage lower triangular controls: ordinary row sums and signed reflected suffix clocks, complete consecutive chain, six silent unrelated original b rows.
+Both orientations and all six original tap identities verified; fixtures claim local equations, not HasOrder 8.

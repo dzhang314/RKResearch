@@ -1,0 +1,7 @@
+RKResearch.Certified.Graded.primitive_X_mul_no_nonzero_root_paid.{u_1} {K : Type u_1} [Field K] {p : ℕ}
+  (units : NaturalUnits K p) {g h : Polynomial K} (hg : g ≠ 0) (pay : g.natDegree + 2 ≤ p) (hh : h.natDegree ≤ 2)
+  (he : primitive (Polynomial.X * g) = g * h) {u : K} (hu : u ≠ 0) :
+  Polynomial.eval u (primitive (Polynomial.X * g)) ≠ 0
+'RKResearch.Certified.Graded.primitive_X_mul_no_nonzero_root_paid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

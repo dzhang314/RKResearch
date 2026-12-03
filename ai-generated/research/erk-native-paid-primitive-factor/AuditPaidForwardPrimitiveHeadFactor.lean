@@ -1,0 +1,8 @@
+module
+
+import RKPaidForwardPrimitiveHeadFactor
+
+open RKResearch.Certified.Graded
+
+#check primitive_X_mul_no_nonzero_root_paid
+#print axioms primitive_X_mul_no_nonzero_root_paid

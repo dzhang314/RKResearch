@@ -1,0 +1,3 @@
+module	exit	elapsed-ms	check
+RKPaidForwardPrimitiveHeadFactor	0	2899	warning-clean source
+AuditPaidForwardPrimitiveHeadFactor	0	926	fresh import standard axioms

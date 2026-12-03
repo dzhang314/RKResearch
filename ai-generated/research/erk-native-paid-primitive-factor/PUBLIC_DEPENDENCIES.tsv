@@ -1,0 +1,3 @@
+order	commit	source	sha256
+1	49565a36e1f24c1903f485a00fe27c12c90c9082	ai-generated/research/erk-native-finite-rooted-unit-payments/SHA256SUMS	8473c57b12bbaddbf0020a22fecd71ea289f09763bf7527c8e56863d59db52cc
+2	e53b88cfdea8a6fdf5892bc601b319a5a4d4b254	ai-generated/lean/RKCert/ReviewedNative/GradedPrimitives.lean	ec9b1be8cd34423d887fe1a12353d4380c88d12f27b5ef38531b663e7c636cb7

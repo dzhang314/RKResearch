@@ -1,0 +1,4 @@
+Seed 1: 7-by-7 free-pilot pivot; degree-10/14 nonzero compatibility polynomials; at most 24 rank-five physical clocks.
+Exceptional clock: exactly two real pilots, each 85 original shapes checked. Diagonals (-.05194,-.05193) and (.20882,.20883); both full degree-four decoders.
+Seed 2: 7-by-7 free-pilot pivot; degree-10/14 nonzero compatibility polynomials; at most 24 rank-five physical clocks.
+Exceptional clock: exactly two real pilots, each 85 original shapes checked. Diagonals (-.05194,-.05193) and (.20882,.20883); both full degree-four decoders.

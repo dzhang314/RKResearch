@@ -1,0 +1,1 @@
+Two degree-six scalar minors have live leading coefficients and a strictly nonzero shifted Sylvester square.

@@ -1,0 +1,8 @@
+dirk14-m6-one-two-live-bw-affine-h2-no-headed-pole 6
+dirk14-m6-one-two-live-bw-local-saturated-escaping-signed-square 5
+dirk14-m6-one-two-live-bw-local-saturated-affine-noninterposed-fifth-clean-exclusion 6
+dirk14-proper-clean-cardinal-positive-diagonal 6
+dirk14-m6-one-two-live-bw-local-cubic-ordinary-supported-reverse-charge 6
+dirk14-m6-one-two-live-bw-local-saturated-constant-fifth-cardinal-exclusion 6
+Verified 6 direct mathematical endpoint manifests and all entries.
+Exact true-repeat/virtual-pole and three-coefficient determinant identities: 4 cases.

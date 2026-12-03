@@ -1,0 +1,18 @@
+dirk14-width-nineteen-full-eleven-dispatch 8
+dirk14-m6-one-two-live-bw-all-head-count-profiles 6
+dirk14-m6-one-two-live-bw-local-cubic-support-fibres 6
+dirk14-m6-one-two-live-bw-saturated-invariant-no-headed-pole-exclusion 6
+dirk14-m6-one-two-live-bw-local-saturated-nonzero-square-h0-complete 6
+dirk14-m6-one-two-live-bw-affine-h2-charged-zero-seventh-exclusion 6
+dirk14-m6-one-two-live-bw-local-saturated-nonzero-square-first-repeat-through-sixth-exclusion 6
+dirk14-m6-one-two-live-bw-local-saturated-nonzero-square-first-repeat-seventh-exclusion 6
+dirk14-m6-one-two-live-bw-saturated-invariant-proper-headless-pure-sixth-repeat-seventh-exclusion 6
+dirk14-m6-one-two-live-bw-saturated-invariant-proper-headless-pure-sixth-weighted-alignment 6
+dirk14-m6-one-two-live-bw-saturated-invariant-proper-headless-pure-sixth-fixed-root-gate 6
+dirk14-m6-one-two-live-bw-saturated-invariant-proper-headless-pure-sixth-origin-seventh-exclusion 6
+Verified 12 direct mathematical endpoint manifests and all entries.
+Actual inverse zero: exact five-node Cauchy read with zero and signed nonzero pure diagonal.
+Canonical exact successor scalar endpoint: dirk14-m6-one-two-live-bw-saturated-invariant-proper-headless-pure-sixth-repeat-seventh-exclusion
+Canonical exact successor scalar endpoint: dirk14-m6-one-two-live-bw-saturated-invariant-proper-headless-pure-sixth-weighted-alignment
+Canonical exact successor scalar endpoint: dirk14-m6-one-two-live-bw-saturated-invariant-proper-headless-pure-sixth-fixed-root-gate
+Canonical exact successor scalar endpoint: dirk14-m6-one-two-live-bw-saturated-invariant-proper-headless-pure-sixth-origin-seventh-exclusion

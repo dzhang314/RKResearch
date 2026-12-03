@@ -1,0 +1,3 @@
+prime 103 split degree 4 origin contrast unit gcds 840 determinant degree drops 0
+prime 103 split degree 4 origin seed unit gcds 210 determinant degree drops 5
+prime 1033 split degree 1 origin seed unit gcds 210 determinant degree drops 0

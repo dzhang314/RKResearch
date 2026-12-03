@@ -1,0 +1,6 @@
+graft + scalar size 11 disjoint failures 260 first [[[[[[[[[[[]]]]]]]]]]] [-4.2174185897034402932e-7 +/- 9.73e-28]
+graft + scalar size 12 disjoint failures 1940 first [[[[[[[[[[[[]]]]]]]]]]]] [3.6314912476210248196e-7 +/- 2.15e-27]
+graft + scalar 1205 size<=10 enclosing zero; exact proof is the marked-root induction
+multisets + vectors size 11 disjoint failures 260 first [[[[[[[[[[[]]]]]]]]]]] [-4.2174185897034402932e-7 +/- 9.73e-28]
+multisets + vectors size 12 disjoint failures 1940 first [[[[[[[[[[[[]]]]]]]]]]]] [3.6314912476210248196e-7 +/- 2.15e-27]
+multisets + vectors 1205 size<=10 enclosing zero; exact proof is the marked-root induction

@@ -1,0 +1,5 @@
+Original third quadratic, generic irreducibility from rational nonsquare specialization.
+The divided original fourth eliminant is an exact degree-two square.
+Matched degree 1: common polar factors give the original zero discriminant; both residual hits are literal collisions.
+Matched degree 2: common polar factors give the original zero discriminant; both residual hits are literal collisions.
+Matched degree 3: common polar factors give the original zero discriminant; both residual hits are literal collisions.

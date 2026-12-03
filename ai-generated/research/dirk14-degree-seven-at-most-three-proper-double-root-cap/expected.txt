@@ -1,0 +1,1 @@
+The original reverse donor hull has degree at most four; its primitive cannot have three double roots.

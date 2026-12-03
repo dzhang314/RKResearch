@@ -1,0 +1,9 @@
+dirk14-m6-one-two-original-three-carrier-necessity 6
+dirk14-m6-one-two-live-bw-local-cubic-last-support 8
+dirk14-m6-one-two-live-bw-local-cubic-support-fibres 6
+dirk14-m6-one-two-live-bw-local-cubic-ordinary-supported-reverse-charge 6
+dirk14-m6-one-two-live-q-gram-single-exception 6
+Verified 5 direct mathematical endpoint manifests and all entries.
+Canonical ordered-field nineteen-stage floor source pinned.
+Both retained ordinary weights are nonzero, with exact local mass and signed g-square (including original g3=0).
+The three literal raw17 column coefficients agree by exact original D1/D2/D3 (zero diagonals or terminal tap included).

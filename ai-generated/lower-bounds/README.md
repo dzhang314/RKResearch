@@ -20,8 +20,8 @@ The table lists ERK / DIRK / strict SDIRK for each order. Rings are nonzero comm
 | 14 | 21 / 19 / 28 | 21 / 19 / 28 | 21 / 19 / 28 |
 | 15 | 23 / 20 / 32 | 23 / 21 / 32 | 23 / 21 / 32 |
 | 16 | 24 / 21 / 36 | 24 / 22 / 36 | 25 / 22 / 36 |
-| 17 | 26 / 23 / 41 | 27 / 24 / 41 | 27 / 24 / 41 |
-| 18 | 27 / 25 / 45 | 28 / 25 / 45 | 29 / 25 / 45 |
+| 17 | 27 / 23 / 41 | 27 / 24 / 41 | 27 / 24 / 41 |
+| 18 | 28 / 25 / 45 | 28 / 25 / 45 | 29 / 25 / 45 |
 | 19 | 30 / 27 / 50 | 30 / 27 / 50 | 30 / 27 / 50 |
 | 20 | 31 / 28 / 55 | 31 / 29 / 55 | 32 / 29 / 55 |
 
@@ -32,11 +32,12 @@ Every real statement in the last column transfers by real-closed-field theory: f
 - [Strict SDIRK order seven over the prime field of order 19](../research/strict-sdirk7-eight-stage-face/README.md): at least nine stages there and over rings admitting a unital map to it. This does not change the universal eight-stage floor.
 - [Order-ten ERK over ordered fields](../research/erk10-real-minimum-dispatch/README.md): at least fifteen stages. The real proof is a complete case split with exact arithmetic certificates; the whole lower bound is not yet a single Lean theorem. The 15-stage real witness is certified in Lean.
 - [Order-eight ERK over arbitrary nonzero rings](../research/erk-eight-char11/README.md): eleven stages are necessary. The [paid-field proof outside characteristic 11](../research/erk-eight-finite/README.md) and the characteristic-11 proof exhaust all residue fields. Passing to a maximal quotient preserves the order equations and triangular shape. The [complete lower theorem](../research/erk8-universal-native-floor/README.md) is checked end to end in Lean/Mathlib 4.36.0, including the maximal-quotient transfer.
-- [Transfer from separated stage residuals](paid-beta/separated-pure/README.md): the ERK lower bounds at orders 17–20 in characteristic zero are 27, 28, 30, and 31. The last two also hold over every nonzero commutative ring. This does not change the ordered-field bounds and is not yet formalized in Lean.
+- [ERK orders 17 and 18 over arbitrary nonzero rings](../research/erk-written-orders-seventeen-eighteen-paid-floors/README.md): at least 27 and 28 stages, respectively. The universal Lean ERK8 lower bound now excludes the short provider in the separated grade-eight proof. The new higher-order bounds use this theorem but are not yet formalized end to end.
+- [Transfer from separated stage residuals](paid-beta/separated-pure/README.md): the ERK lower bounds at orders 17–20 in characteristic zero are 27, 28, 30, and 31. These four floors now also hold over every nonzero commutative ring, by the preceding extension at orders 17 and 18. This does not change the ordered-field bounds.
 - [Weighted explicit stage bound](paid-beta/07-WEIGHTED-DETECTOR-STAGE-BOUND.md) and [order-eleven refinement](paid-beta/08-ORDER-ELEVEN-THRESHOLD.md): effective order \(r\ge11\) requires at least \(\lceil3r/2\rceil\) stages through the last contributing coefficient. For ordinary explicit methods this raises order 11 to 17 in all columns and the arbitrary-ring order-16 floor to 24. The [unrestricted characteristic-zero order-11 floor](../lean/evidence/erk11-native-unrestricted-floor/README.md) now has an end-to-end Lean/Mathlib 4.36.0 certificate. The arbitrary-ring transfer and order-16 sharpening are stated here as mathematical proofs.
 - [Odd explicit orders from 13 onward](paid-beta/06-ODD-EXPLICIT-STAGE-BOUND.md): order \(2d+1\) requires at least \(3d+2\) stages for \(d\ge6\) over all nonzero commutative unital rings. This raises the arbitrary-ring bounds at 13, 15, and 17, and the characteristic-zero bounds at 13 and 15. The new proof is not yet formalized in Lean.
 - [All-ring ERK lower bound: fifth-degree surplus](paid-beta/01-PAID-GRADE-FIVE-SURPLUS.md) and [doubling surplus](paid-beta/02-PAID-DOUBLING-SURPLUS.md): the stronger entries at orders 10–20 are proved algebraically and have not yet been formalized in Lean.
-- [Finite paid-field ERK argument at orders 18 and 19](paid-beta/03-PAID-ORDER-EIGHTEEN-NINETEEN.md): the arbitrary-ring floors equal the characteristic-zero values 27 and 29.
+- [Finite paid-field ERK argument at orders 18 and 19](paid-beta/03-PAID-ORDER-EIGHTEEN-NINETEEN.md): the original proof gives 27 and 29 stages, respectively; both are superseded by the stronger entries above.
 - [Paid order-14 ERK argument](paid-beta/04-PAID-ORDER-FOURTEEN.md): the arbitrary-ring floor matches the characteristic-zero value of 21. The proof uses two chronological root tests and an exact integer norm certificate.
 - [Order-twelve ERK over ordered fields](../research/erk12-eighteen-last-minimum-complete/README.md): at least nineteen stages. The written case analysis is supported by exact finite replays and Lean checks of components, not a single native lower theorem. The unordered characteristic-zero and uniform arbitrary-ring floors remain eighteen.
 - [Paid order-12 ERK proof](paid-beta/05-PAID-ORDER-TWELVE.md): ranks, physical stage order and the exact exceptional-prime calculation give the characteristic-zero floor of 18 over every nonzero commutative unital ring.

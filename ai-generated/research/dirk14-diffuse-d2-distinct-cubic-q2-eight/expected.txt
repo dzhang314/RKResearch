@@ -1,0 +1,5 @@
+Actual degree-seven eighth root in (1.34363,1.34365); true scalar sextic scale in (.69663,.69666).
+14 sites in [0,1], gaps > .034, all individual scalar weights > .008 in magnitude.
+All 14 scalar and 10 marked cardinal moments; strict scalar order-15 defect sign: 1
+All 80 literal signed raw comparisons, including true scalar-six, on eight distinct reverse rows.
+No old orientation, ninth, forward restoration, or ordinary order-fourteen claim.

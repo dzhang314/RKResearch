@@ -1,0 +1,4 @@
+four original equations (invisible x read, rank loss on x/y, Jacobi root)
+exact rational preconditioner, radius 1e-65, move < 1e-148, contraction < 1e-47
+all lower/primitive/separation guards > 3e-7
+sigma rho x y h e [1.63714794704633455306194 +/- 3.22e-24] [0.473074029375680549457104 +/- 2.13e-25] [0.690981895043478147114799 +/- 1.72e-25] [0.254701684969577214496956 +/- 4.91e-25] 0.500000000000000000000000 [0.265575603264642893098114 +/- 5.91e-26]

@@ -1,0 +1,3 @@
+projected gcd degree 768; 19 irreducible factors; seven admissible outer pairs
+independent outer fibres: 105 missing-root pairs, no quartic fit
+both outer Jacobi roots: missing/contrast extra-node checks 2520 2520

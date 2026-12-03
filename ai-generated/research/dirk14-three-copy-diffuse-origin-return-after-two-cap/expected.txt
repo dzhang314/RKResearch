@@ -1,0 +1,1 @@
+Exact u=0 specialization of the true third-return taps, separated fourth shape, and full raw next determinant.

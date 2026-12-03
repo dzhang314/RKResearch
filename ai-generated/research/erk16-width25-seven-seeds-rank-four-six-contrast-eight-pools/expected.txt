@@ -1,0 +1,2 @@
+QQ projection degrees [637, 567, 455] gcd ladder [637, 91, 84] primitive gcd a^84
+F103 projection degrees [637, 567, 455]; monic gcd a^84

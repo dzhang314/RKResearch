@@ -1,0 +1,2 @@
+Literal latest-representative scalar splitting checked for both pair pools and a triple.
+The original normalized second scalar row fails at the cubic polar and everywhere else by its quartic read.

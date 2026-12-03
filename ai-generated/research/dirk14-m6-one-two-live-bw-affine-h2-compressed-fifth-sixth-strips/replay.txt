@@ -1,0 +1,7 @@
+dirk14-m6-one-two-live-bw-affine-h2-universal-no-unit-window 6
+dirk14-m6-one-two-live-bw-local-saturated-affine-noninterposed-fifth-clean-exclusion 6
+dirk14-m6-one-two-live-bw-affine-h2-no-headed-pole 6
+dirk14-m6-one-two-live-bw-local-cubic-ordinary-supported-reverse-charge 6
+dirk14-m6-one-two-live-bw-affine-h2-clean-sixth-virtual-pole 6
+Verified 5 direct mathematical endpoint manifests and all entries.
+Three independent rational interpolation fixtures: true cubic fifth model, post-fifth intercepts, and degree-six quintic/quartic/quartic bounds.

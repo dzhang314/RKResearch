@@ -1,0 +1,5 @@
+literal normalized two-prefix ordinary tree words recover all three original primitive bivariate polynomials
+S all 12 literal coefficient identities and 103 exact fixed-size Sylvester evaluations; full degree 75 and exact g-adic order 12
+R all 12 literal coefficient identities and 109 exact fixed-size Sylvester evaluations; full degree 84 and exact g-adic order 12
+the final original univariate convolution gives only a nonzero integer times g^12, constant bit length 1728
+independently parsed frozen integer arrays SHA256: d3b1669aa30a689aaaf3a0545e6e29e587af023aaa996174f7694fe90ffe0274

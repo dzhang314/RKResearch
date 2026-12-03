@@ -1,0 +1,7 @@
+original primitive bidegrees (7, 3) (13, 9) (15, 9)
+full original variable-x resultants in g 75 84 ; primitive gcd g^12
+S integer combination; length of x coefficient lists 9 3 ; max g degree 79 ; full resultant degree 75
+R integer combination; length of x coefficient lists 9 3 ; max g degree 87 ; full resultant degree 84
+last exact integer combination multiplier degrees 71 62 ; positive constant bit length 1728
+complete original cofactor archive SHA256: 6834cf3f820a65022f5572ace2feb11e2e94cda1cc3235681f292af541db0fa0
+generated 21 native sources; two complete integer bivariate combinations, final integer identity, and five physical tall calibrations

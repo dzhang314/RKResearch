@@ -1,0 +1,28 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-fourth-copy-no-prior-clock-locus 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-two-exterior-first-copy-fourth 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-two-proper-complete 5
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-two-exterior-first-copy-first 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-two-exterior-ingress 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-first-gap-clock 8
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-outside-gap-exclusion 8
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-short 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-pure-prefix-exclusion 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-fourth-copy-first-two-pure-interposed 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-earlier-copy-mean-reduction 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-earlier-copy-matching-low-power 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-fourth-copy-interposed-exceptional-local-debit-repair 8
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-earlier-copy-pure-ratio-exclusion 7
+Verified 14 direct mathematical endpoint manifests and all entries.
+Exact unmatched rate guards and zero-sum/low-power factor removals verified.
+202751 1 0 0 120 complete unmatched fixed-ratio places; paid pivot, true ratios, and both later placement norms: 19063 19334 80886 187998 198190 150158 165314 57025
+202751 1 1 0 120 complete unmatched fixed-ratio places; paid pivot, true ratios, and both later placement norms: 161470 115733 143436 86157 42626 8436 197439 89974
+202751 1 2 0 120 complete unmatched fixed-ratio places; paid pivot, true ratios, and both later placement norms: 46583 118568 43301 184107 98049 134261 120152 28022
+202751 2 0 0 120 complete unmatched fixed-ratio places; paid pivot, true ratios, and both later placement norms: 134455 73199 57511 42737 172195 42837 108527 168338
+202751 2 1 0 120 complete unmatched fixed-ratio places; paid pivot, true ratios, and both later placement norms: 169753 1737 12332 145020 115456 145991 32544 200377
+202751 2 2 0 240 complete unmatched fixed-ratio places; paid pivot, true ratios, and both later placement norms: 42664 21786 72789 150338 201490 51580 161815 134726
+202987 1 0 0 120 complete unmatched fixed-ratio places; paid pivot, true ratios, and both later placement norms: 127640 122919 176633 188222 16049 161449 50461 124834
+202987 1 1 0 120 complete unmatched fixed-ratio places; paid pivot, true ratios, and both later placement norms: 65654 45979 135488 6296 200012 40459 170169 173432
+202987 1 2 0 120 complete unmatched fixed-ratio places; paid pivot, true ratios, and both later placement norms: 33235 27136 161281 95899 170235 82930 89699 42519
+202987 2 0 0 120 complete unmatched fixed-ratio places; paid pivot, true ratios, and both later placement norms: 31468 78959 39998 99621 105936 113492 129983 132256
+202987 2 1 0 120 complete unmatched fixed-ratio places; paid pivot, true ratios, and both later placement norms: 154401 177345 202563 188726 4023 172835 127916 83132
+202987 2 2 0 240 complete unmatched fixed-ratio places; paid pivot, true ratios, and both later placement norms: 85894 128647 50049 125107 89036 158541 44316 202467

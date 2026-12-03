@@ -1,0 +1,23 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-fourth-copy-no-prior-clock-locus 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-two-exterior-first-copy-fourth 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-two-proper-complete 5
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-two-exterior-first-copy-first 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-two-exterior-ingress 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-first-gap-clock 8
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-outside-gap-exclusion 8
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-short 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-pure-prefix-exclusion 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-fourth-copy-first-two-pure-interposed 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-earlier-copy-mean-reduction 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-earlier-copy-matching-low-power 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-fourth-copy-interposed-exceptional-local-debit-repair 8
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-earlier-copy-pure-ratio-exclusion 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-earlier-copy-unmatched-low-powers 7
+Verified 15 direct mathematical endpoint manifests and all entries.
+Exact exceptional factor removals and all three characteristic-zero homogeneous degree budgets verified.
+202751 0 4 480 complete leading-unit clock roots with guard and two true timing norms: 191694 44468 43241 184759 61879 43675 142026 38181 202148 171899 185297 161221 105815
+202751 1 4 480 complete leading-unit clock roots with guard and two true timing norms: 191694 44468 36465 198666 112886 164790 118765 79000 70310 32372 86997 106722 105815
+202751 2 5 600 complete leading-unit clock roots with guard and two true timing norms: 46066 57828 57189 100285 2475 106211 64757 172377 54250 92539 52221 114231 20276
+202987 0 4 480 complete leading-unit clock roots with guard and two true timing norms: 38410 132633 126997 1765 133861 113236 189441 164082 97463 155828 85042 58590 25237
+202987 1 4 480 complete leading-unit clock roots with guard and two true timing norms: 38410 132633 49191 27333 134744 58037 21044 142608 40727 98864 105792 188690 25237
+202987 2 5 600 complete leading-unit clock roots with guard and two true timing norms: 32104 107742 36136 15414 139409 19430 118105 192671 179205 44886 27699 179553 31867

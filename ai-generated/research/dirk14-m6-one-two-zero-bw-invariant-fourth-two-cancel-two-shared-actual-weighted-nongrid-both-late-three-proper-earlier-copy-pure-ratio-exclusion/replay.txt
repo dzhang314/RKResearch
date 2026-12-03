@@ -1,0 +1,33 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-fourth-copy-no-prior-clock-locus 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-two-exterior-first-copy-fourth 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-two-proper-complete 5
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-two-exterior-first-copy-first 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-two-exterior-ingress 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-first-gap-clock 8
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-outside-gap-exclusion 8
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-short 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-pure-prefix-exclusion 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-fourth-copy-first-two-pure-interposed 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-fourth-copy-third-pure-interposed 7
+Verified 11 direct mathematical endpoint manifests and all entries.
+Actual source factors in both pure-ratio cases, including homogeneous singular-pivot and negative-clock factors.
+202751 0 0 120 proper triples with compensated fourth pivot and both original placements excluded: 202645 45500 161244 70776 16228 58631 22820 127788 179881 9976 69959 5153
+202751 0 0 120 negative-clock fibres with both original placements excluded: 202645 45500 1 66480 161478 58631 58631 153342 58631 7209 163119 16544
+202751 0 1 120 proper triples with compensated fourth pivot and both original placements excluded: 202645 45500 161244 70776 16228 32802 22820 127788 179881 9976 69959 5153
+202751 0 1 120 negative-clock fibres with both original placements excluded: 202645 45500 1 66480 161478 58631 58631 153342 58631 7209 163119 16544
+202751 0 2 120 proper triples with compensated fourth pivot and both original placements excluded: 45732 96645 169295 152208 179820 58631 21383 68386 1381 131552 64087 127322
+202751 1 0 120 proper triples with compensated fourth pivot and both original placements excluded: 202645 45500 161244 70776 193574 22820 58631 127788 179881 9976 69959 5153
+202751 1 0 120 negative-clock fibres with both original placements excluded: 202645 45500 1 66480 109308 58631 58631 153342 58631 7209 163119 16544
+202751 1 1 120 proper triples with compensated fourth pivot and both original placements excluded: 45732 96645 169295 152208 63357 21383 58631 68386 1381 131552 64087 127322
+202751 1 2 120 proper triples with compensated fourth pivot and both original placements excluded: 202645 45500 161244 70776 193574 22820 32802 127788 179881 9976 69959 5153
+202751 1 2 120 negative-clock fibres with both original placements excluded: 202645 45500 1 66480 109308 58631 58631 153342 58631 7209 163119 16544
+202987 0 0 120 proper triples with compensated fourth pivot and both original placements excluded: 69313 160256 122304 107894 125877 159133 143941 194583 59828 179883 196451 90278
+202987 0 0 120 negative-clock fibres with both original placements excluded: 69313 160256 1 3748 189024 159133 159133 127478 159133 44755 28197 154168
+202987 0 1 120 proper triples with compensated fourth pivot and both original placements excluded: 69313 160256 122304 107894 125877 69897 143941 194583 59828 179883 196451 90278
+202987 0 1 120 negative-clock fibres with both original placements excluded: 69313 160256 1 3748 189024 159133 159133 127478 159133 44755 28197 154168
+202987 0 2 120 proper triples with compensated fourth pivot and both original placements excluded: 11438 190203 36153 136971 36448 159133 19974 56612 146169 167924 166832 117379
+202987 1 0 120 proper triples with compensated fourth pivot and both original placements excluded: 69313 160256 122304 107894 185334 143941 159133 194583 59828 179883 196451 90278
+202987 1 0 120 negative-clock fibres with both original placements excluded: 69313 160256 1 3748 189260 159133 159133 127478 159133 44755 28197 154168
+202987 1 1 120 proper triples with compensated fourth pivot and both original placements excluded: 11438 190203 36153 136971 77039 19974 159133 56612 146169 167924 166832 117379
+202987 1 2 120 proper triples with compensated fourth pivot and both original placements excluded: 69313 160256 122304 107894 185334 143941 69897 194583 59828 179883 196451 90278
+202987 1 2 120 negative-clock fibres with both original placements excluded: 69313 160256 1 3748 189260 159133 159133 127478 159133 44755 28197 154168

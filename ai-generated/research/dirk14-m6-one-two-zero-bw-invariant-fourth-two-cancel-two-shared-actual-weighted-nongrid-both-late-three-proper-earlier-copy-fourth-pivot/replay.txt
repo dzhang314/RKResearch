@@ -1,0 +1,17 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-fourth-copy-no-prior-clock-locus 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-two-exterior-first-copy-fourth 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-two-proper-complete 5
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-two-exterior-first-copy-first 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-two-exterior-ingress 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-first-gap-clock 8
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-outside-gap-exclusion 8
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-short 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-two-proper-exterior-after-p 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-two-exterior-fourth-pivot-and-pure 6
+Verified 10 direct mathematical endpoint manifests and all entries.
+202751 0 120 singular fourth places; two pure-pivot and both original fourth/exterior exclusion norms: 116015 182753 151554 43005 120968 116015 182753 191235 56530 78667 51324 154911 66631 101904 101904 108448 173240 6046 196438
+202751 1 120 singular fourth places; two pure-pivot and both original fourth/exterior exclusion norms: 116015 182753 30260 172046 98348 116015 182753 104613 158566 186806 51324 92337 7422 70305 118568 108448 149457 202188 124457
+202751 2 120 singular fourth places; two pure-pivot and both original fourth/exterior exclusion norms: 116015 182753 127399 127164 194814 116015 182753 137120 149844 100106 51324 37994 23457 118568 70305 108448 149457 202188 124457
+202987 0 120 singular fourth places; two pure-pivot and both original fourth/exterior exclusion norms: 60948 123493 55251 159422 20727 60948 123493 93380 79537 56364 132271 84039 8530 95982 95982 202849 7426 134928 109295
+202987 1 120 singular fourth places; two pure-pivot and both original fourth/exterior exclusion norms: 60948 123493 51131 104182 156108 60948 123493 29376 31150 152621 132271 53907 160070 102423 27136 202849 50043 20290 8762
+202987 2 120 singular fourth places; two pure-pivot and both original fourth/exterior exclusion norms: 60948 123493 89535 177903 201918 60948 123493 147014 97059 77299 132271 97650 90240 27136 102423 202849 50043 20290 8762

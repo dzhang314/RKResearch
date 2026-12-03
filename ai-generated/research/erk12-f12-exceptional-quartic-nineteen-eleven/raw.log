@@ -1,0 +1,4 @@
+19 strict distinct actual rows; 13 live scalar masses; six live first-adjoint entries
+min gaps, masses, eta; actual original row pivot [0.02395759066601 +/- 4.70e-15] [0.007775178511022 +/- 5.00e-16] [5.885361046938e-5 +/- 7.61e-19] [-0.023138064971902996962 +/- 2.64e-22]
+original d0,d1,d2 affine, eta N affine, true eta CN F7 and d3 F7 all paid
+actual fourth high mark is not required and is live [-0.00011362206998677548424 +/- 1.44e-24]

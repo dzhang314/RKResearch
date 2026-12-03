@@ -1,0 +1,4 @@
+True sixth scalar polar field 0 gives the original collision 1.
+True sixth scalar polar field 1 gives the original collision 1.
+True sixth scalar polar field 2 gives the original collision u.
+True sixth scalar polar field 3 gives the original collision r.

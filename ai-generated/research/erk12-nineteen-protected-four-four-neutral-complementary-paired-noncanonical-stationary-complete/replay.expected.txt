@@ -1,0 +1,15 @@
+PASS 01234 nonzero first advances, nonzero C defect, nonzero weighted second residual
+PASS 01243 nonzero first advances, nonzero C defect, nonzero weighted second residual
+PASS 01423 nonzero first advances, nonzero C defect, nonzero weighted second residual
+PASS 02134 nonzero first advances, nonzero C defect, nonzero weighted second residual
+PASS 02143 nonzero first advances, nonzero C defect, nonzero weighted second residual
+PASS 02314 nonzero first advances, nonzero C defect, nonzero weighted second residual
+PASS 02341 nonzero first advances, nonzero C defect, nonzero weighted second residual
+PASS 02413 nonzero first advances, nonzero C defect, nonzero weighted second residual
+PASS 02431 nonzero first advances, nonzero C defect, nonzero weighted second residual
+PASS 04123 nonzero first advances, nonzero C defect, nonzero weighted second residual
+PASS 04213 nonzero first advances, nonzero C defect, nonzero weighted second residual
+PASS 04231 nonzero first advances, nonzero C defect, nonzero weighted second residual
+PASS 40123 nonzero first advances, nonzero C defect, nonzero weighted second residual
+PASS 40213 nonzero first advances, nonzero C defect, nonzero weighted second residual
+PASS 40231 nonzero first advances, nonzero C defect, nonzero weighted second residual

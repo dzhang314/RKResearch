@@ -1,0 +1,9 @@
+Attained twelve-row donor: generic determinant in (-.0288,-.0287); necessary fourth-clock quartic and quintic have resultant in (4.47e-8,4.48e-8).
+Extra cubic 1: isolated real geometric prefix; nonzero quartic-quintic resultant, absolute value greater than 3e-15.
+Extra cubic 2: isolated real geometric prefix; nonzero quartic-quintic resultant, absolute value greater than 3e-15.
+Extra cubic 3: isolated real geometric prefix; nonzero quartic-quintic resultant, absolute value greater than 3e-15.
+Extra cubic 4: isolated real geometric prefix; nonzero quartic-quintic resultant, absolute value greater than 3e-15.
+Extra cubic 5: isolated real geometric prefix; nonzero quartic-quintic resultant, absolute value greater than 3e-15.
+Extra cubic 6: isolated real geometric prefix; nonzero quartic-quintic resultant, absolute value greater than 3e-15.
+Extra cubic 7: isolated real geometric prefix; nonzero quartic-quintic resultant, absolute value greater than 3e-15.
+Extra cubic 8: isolated real geometric prefix; nonzero quartic-quintic resultant, absolute value greater than 3e-15.

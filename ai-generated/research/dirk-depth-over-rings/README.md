@@ -28,6 +28,8 @@ The tableau lies in $\mathbb Z[1/(2m)!]$: interpolation differences factor as $(
 
 ## Odd order: scaling and interpolation
 
+The [embedded midpoint construction](../dirk-depth-path-and-odd-embedded/README.md) gives a smaller exact odd-order witness with the same minimum depth and \(m(m+3)/2\) stages.
+
 Let $p=2m-1\ge3$. Since $2m=2\cdot m$, inverting $p!$ also inverts $(2m)!$. Use the even-order construction above as a base. For each $\alpha\in\{2,\ldots,p+1\}$ take an independent copy with both $A$ and $\mathbf b$ multiplied by $\alpha$. Let $\ell_\alpha$ be the Lagrange cardinal polynomial at that node and multiply the copy's output weights by $\ell_\alpha(1)/\alpha$. All these factors are defined over the same ring.
 
 A tree of size $k$ scales by $\alpha^k$. Through $p$, the combined elementary weights are therefore exact by interpolation of $X^{k-1}$ at one. At size $p+1$, the interpolating polynomial for $X^p$ differs from it by minus the monic nodal polynomial; the normalized residual is

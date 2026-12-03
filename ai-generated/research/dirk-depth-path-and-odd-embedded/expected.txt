@@ -1,0 +1,5 @@
+{"order":3,"modulus":25,"stages":5,"layers":2,"conditions":4,"nextOrderNonzeroDefects":4,"evenPathMoments":4}
+{"order":5,"modulus":49,"stages":9,"layers":3,"conditions":17,"nextOrderNonzeroDefects":20,"evenPathMoments":6}
+{"order":7,"modulus":121,"stages":14,"layers":4,"conditions":85,"nextOrderNonzeroDefects":115,"evenPathMoments":8}
+{"order":9,"modulus":121,"stages":20,"layers":5,"conditions":486,"nextOrderNonzeroDefects":719,"evenPathMoments":10}
+{"order":11,"modulus":169,"stages":27,"layers":6,"conditions":3047,"nextOrderNonzeroDefects":4766,"evenPathMoments":12}

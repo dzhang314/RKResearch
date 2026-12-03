@@ -34,8 +34,7 @@ undivided Bézout identity instead gives
 The direct derivative of the same divided integral has that term
 and an additional \(-\int_0^1 X(1-X)L_3(X)S(X)\,dX\).
 The corrected restriction is therefore the vanishing of this latter
-integral; it is not the earlier Radau condition. A separate proof
-will check its consequences for the full stated two-mode chart.
+integral; it is not the earlier Radau condition. The [corrected two-mode argument](../erk12-f11-four-bad-old-cardinal-correction/README.md) now proves the guarded attachment impossible, without the Radau condition.
 
 ## Affected material
 

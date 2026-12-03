@@ -1,0 +1,27 @@
+dirk14-m6-one-two-live-bw-saturated-invariant-proper-headless-ordinary-live-pole-exclusion 6
+dirk14-m6-one-two-live-bw-saturated-invariant-no-headed-pole-exclusion 6
+dirk14-m6-one-two-live-bw-local-saturated-nonzero-square-first-repeat-through-sixth-exclusion 6
+dirk14-m6-one-two-live-bw-saturated-invariant-proper-headless-early-pure-interruption-exclusion 6
+dirk14-m6-one-two-live-bw-saturated-invariant-proper-headless-early-pure-clean-sixth-or-unit-exclusion 6
+dirk14-m6-one-two-live-bw-saturated-invariant-proper-headless-early-pure-fresh-seventh-exclusion 6
+dirk14-m6-one-two-live-bw-saturated-invariant-proper-headless-pure-sixth-clean-or-unit-exclusion 6
+dirk14-m6-one-two-live-bw-saturated-invariant-proper-headless-pure-sixth-repeat-seventh-exclusion 6
+dirk14-m6-one-two-live-bw-saturated-invariant-proper-headless-pure-sixth-fixed-root-gate 6
+dirk14-m6-one-two-live-bw-saturated-invariant-proper-headless-pure-sixth-origin-seventh-exclusion 6
+dirk14-m6-one-two-live-bw-saturated-invariant-proper-headless-pure-seventh-exclusion 6
+dirk14-m6-one-two-live-bw-local-saturated-nonzero-square-h0-complete 6
+dirk14-m6-one-two-live-bw-saturated-invariant-proper-headless-late-pure-after-repeat-exclusion 6
+dirk14-m6-one-two-live-bw-local-saturated-nonzero-square-first-repeat-seventh-exclusion 6
+dirk14-m6-one-two-live-bw-local-saturated-nonzero-square-unrepeated-seven-exclusion 6
+Verified 15 direct mathematical endpoint manifests and all entries.
+Verified canonical endpoint receipt: dirk14-m6-one-two-live-bw-saturated-invariant-proper-headless-ordinary-live-pole-exclusion
+Verified canonical endpoint receipt: dirk14-m6-one-two-live-bw-saturated-invariant-proper-headless-early-pure-interruption-exclusion
+Verified canonical endpoint receipt: dirk14-m6-one-two-live-bw-saturated-invariant-proper-headless-early-pure-clean-sixth-or-unit-exclusion
+Verified canonical endpoint receipt: dirk14-m6-one-two-live-bw-saturated-invariant-proper-headless-early-pure-fresh-seventh-exclusion
+Verified canonical endpoint receipt: dirk14-m6-one-two-live-bw-saturated-invariant-proper-headless-pure-sixth-clean-or-unit-exclusion
+Verified canonical endpoint receipt: dirk14-m6-one-two-live-bw-saturated-invariant-proper-headless-pure-sixth-repeat-seventh-exclusion
+Verified canonical endpoint receipt: dirk14-m6-one-two-live-bw-saturated-invariant-proper-headless-pure-sixth-fixed-root-gate
+Verified canonical endpoint receipt: dirk14-m6-one-two-live-bw-saturated-invariant-proper-headless-pure-sixth-origin-seventh-exclusion
+Verified canonical endpoint receipt: dirk14-m6-one-two-live-bw-saturated-invariant-proper-headless-pure-seventh-exclusion
+Verified canonical endpoint receipt: dirk14-m6-one-two-live-bw-saturated-invariant-proper-headless-late-pure-after-repeat-exclusion
+Exact join: proper headless a exhausted; headed affine pole not included.

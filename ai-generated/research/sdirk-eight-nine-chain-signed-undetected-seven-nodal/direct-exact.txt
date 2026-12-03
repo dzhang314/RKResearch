@@ -1,0 +1,6 @@
+phase 1 : literal balanced heads, D, M and three marked clocks; both canonical integer clock rows reproduced.
+True seven monic/homogeneous factors directly multiplied and integrated; all original mixed coefficients and positive Bezout scalar checked.
+phase 2 : literal balanced heads, D, M and three marked clocks; both canonical integer clock rows reproduced.
+True seven monic/homogeneous factors directly multiplied and integrated; all original mixed coefficients and positive Bezout scalar checked.
+Two exact unlocalized exits. No univariate elimination routine or finite-field step.
+Decompressed SHA256: 33c60867a27e8f6f519c476ec84f35543936a00ab8b7e57c98e052ad95b5bf30

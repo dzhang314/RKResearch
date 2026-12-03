@@ -1,0 +1,21 @@
+# A seven-site test excludes a lost signed head when the ordinary defect is pointwise undetected
+
+**Theorem.** Let a lower triangular Runge–Kutta tableau over a characteristic-zero field have order at least eight, width at most ten, and common diagonal \(g\ne0\). Suppose a nine-edge strict path ends at an individually nonzero output weight. If \(b_i(2Ac-c^2)_i=0\) at every original stage, the signed accelerated head on the fourth stage from the terminal end is nonzero. This is an alternative exact written proof for the signed *undetected* part of [the pooled square result](../sdirk-eight-nine-chain-lost-nine-pooled-squares/README.md). It does not assume positive weights, pairwise distinct abscissae or a signed multiplication rule. It does not exclude a nine-edge path. This packet is not an end-to-end Lean theorem.
+
+**Goal 1: get a true low-degree quadrature test.** Assume the signed head is lost. Use the original signed ordering and clock \(z=1-c\). The [two true opening phases](../sdirk-eight-nine-chain-short-diagonal-cover-native/README.md) give \(x=1\) or \(2\) for the lost signed shift divided by \(g\); let \(Y\) be the actual ordinary shift divided by \(g\). The first four reflected abscissae are \((1+jx)g\), \(j=0,1,2,3\). The next is \(a=(3-x)g\), which repeats one of those four. If the following abscissa is \(b_*\), the [three original marked reads](../sdirk-eight-nine-chain-opposite-clock-grids-native/README.md) place the next at \(2b_*-a\), and \(b_*D=S\). Here \(D,S\) are the original integer-scaled two-hop contraction and its middle clock insertion: \(g^6D=161280D_{\rm raw}\), \(g^6S=161280S_{\rm raw}\). The last three reflected abscissae are \(1-g-2gY,1-g-gY,1-g\). No trial opposite shift replaces \(Y\).
+
+The first two *ordinary* defects are \(g^2\) and \(g^2\beta\), where \(\beta=1+2Y-Y^2\). If \(\beta\ne0\), pointwise undetection kills those two individual weights at the last two reflected positions. Consequently every nonzero mass lies at a root of the following polynomial of degree at most seven:
+\[
+ Q(X)=\prod_{j=0}^{3}(X-(1+jx)g)\,(X-(1-g-2gY))\,
+       (DX-S)(DX-(2S-aD)).
+\]
+The ordinary order-eight quadrature remains exact through degree seven in the reflected clock. Hence \(\int_0^1Q=0\) when \(\beta\ne0\), and the *undivided* identity \(Z=840\beta\int_0^1Q=0\) holds in both cases, including \(\beta=0\). Repeated sources or sinks, additional zero masses, cancellation at a pooled label, and degree loss cause no difficulty. No division by \(D\), \(\beta\), a clock difference, or any individual weight enters the test.
+
+**Goal 2: eliminate over the original integer polynomial ring.** In the lost phase the original three-hop polynomial \(m\) also vanishes, and \(f_3(g)f_{12}(g)=0\) by the four-factor cover. For each \(x\), remove only the positive integer content \(c_x\) of the coefficients of \(Z\) and call the result \(Z_0\). The padded degrees of \(m,Z_0\) in \(Y\) are 3 and 9. Fraction-free integer determinants give the full resultants of degrees 89 and 104 in \(g\). A polynomial common divisor of the **cofactor row** is removed in the integral coefficient ring *before* any original substitution. Direct multiplication validates the resulting identities
+\[
+ U(g,Y)m(g,Y)+V(g,Y)Z_0(g,Y)=T(g),\qquad
+ A(g)T(g)+B(g)f_3(g)f_{12}(g)=n_x>0
+\]
+with \(\deg T=72,74\) respectively. Evaluating these two final identities contradicts the original zero inputs in any characteristic-zero field. No nonzero guard on the cofactor divisor, determinant leading coefficients, or a specialized subresultant is required.
+
+**Replays:** `python3 -B certify.py | cmp - original-exact.txt` (python-flint 0.9.0); `python3 -B direct.py | cmp - direct-exact.txt` (Python standard library). The first reconstructs the exact certificate from the original head contractions. The independent route expands both physical balanced heads and all three marked integrals directly, compares with the two actual integer clock rows already in Lean, multiplies the seven factors before integrating, and checks both complete integer identities without computing any resultant. See the previous [ordinary-undetected native proof](../sdirk-eight-nine-chain-ordinary-undetected-impossible-native/README.md) for the distinct, forward six-site endpoint.

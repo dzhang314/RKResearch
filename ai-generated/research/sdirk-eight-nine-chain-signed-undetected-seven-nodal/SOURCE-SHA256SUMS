@@ -1,0 +1,12 @@
+733d26d64b8aa2ffcdaa62a2598b7b7b5c7fbab2b772b6a6ce93b854680df7bd  certify.py
+c5ec5869d67a406df46323103e21dbdfd5709ad8ea57b5a8064dc7a1e9200694  direct.py
+744957487e2a29a60a6c816440d5f9568bca61edc1ec8d04b8f1f82444c40286  witness.json.xz
+8be52ca4f6434f4cdb80ac61f1f55f0aeafcda6362f60f361049a55eef65813f  ../sdirk-eight-depth-eight-adjacent-singleton-rank-pencils/original.json
+cd53e3e3627acf87aed524bdd5b1288fb3682d3cc0f073c89ec081cb159c1250  ../sdirk-eight-nine-chain-opposite-clock-grids-native/SHA256SUMS
+63d5761d84a5006c4b392b3d46930ba0cc1146e91f3f03712e0e9abfc9869629  ../sdirk-eight-nine-chain-short-diagonal-cover-native/SHA256SUMS
+d04d0f742bbe37ed4b0e5a6bd78130c2b8d3387dd37231a350973175896d4496  ../sdirk-eight-nine-chain-lost-nine-pooled-squares/SHA256SUMS
+fec72f4d6710f27d9f231b13752e900cde4fa35181a12b225ac4d528e7b8d5fd  ../sdirk-eight-nine-chain-pooled-ordinary-signed-moments-native/SHA256SUMS
+69fa25c660fbcaf64143e2782e31063aabd42076d485c91d797f319d4ceb1763  ../../lean/RKCert/ReviewedNative/SDIRK8ShortFaceData1.lean
+d07dcaa72db969e8634d6f3612373a1456b8e301b2853da2950a6442b6067f2e  ../../lean/RKCert/ReviewedNative/SDIRK8ShortFaceData2.lean
+1b76155618fd7371bc964295a16023980b6b68848d244b35f5e2d46a30c0a217  ../../lean/RKCert/ReviewedNative/SDIRK8ShortPencilData1.lean
+2606bf0f3a49d810a41663dde319c09c496848988cdf6ec3672215e2ebd96054  ../../lean/RKCert/ReviewedNative/SDIRK8ShortPencilData2.lean

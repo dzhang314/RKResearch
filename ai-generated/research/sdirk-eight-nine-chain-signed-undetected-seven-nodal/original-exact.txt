@@ -1,0 +1,7 @@
+shift 1 raw D,S,seven-site bidegrees (5, 3) (5, 3) (16, 9) ; primitive content 7168
+Full padded determinant degree 89 ; 12 original cofactor rows; cofactor-gcd degree 17 ; reduced original target degree 72
+Original integer target and degree-3 x degree-12 factor product give a positive Bezout scalar of 1072 bits.
+shift 2 raw D,S,seven-site bidegrees (6, 3) (6, 3) (17, 9) ; primitive content 3211264
+Full padded determinant degree 104 ; 12 original cofactor rows; cofactor-gcd degree 30 ; reduced original target degree 74
+Original integer target and degree-3 x degree-12 factor product give a positive Bezout scalar of 910 bits.
+No discarded branch at beta=0, zero mass, colliding labels, a pivot loss, or a drop in resultant degree. Original witness SHA256: 33c60867a27e8f6f519c476ec84f35543936a00ab8b7e57c98e052ad95b5bf30

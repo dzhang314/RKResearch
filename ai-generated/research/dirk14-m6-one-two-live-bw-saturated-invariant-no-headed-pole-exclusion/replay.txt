@@ -1,0 +1,19 @@
+dirk14-m6-one-two-original-nonlocal-complete 5
+dirk14-m6-one-two-live-bw-local-cubic-support-fibres 6
+dirk14-m6-one-two-live-bw-local-cubic-last-support 8
+dirk14-m6-one-two-live-bw-all-head-count-profiles 6
+dirk14-m6-one-two-live-bw-local-cubic-ordinary-supported-reverse-charge 6
+dirk14-m6-one-two-live-bw-local-saturated-nonzero-square-h0-complete 6
+dirk14-m6-one-two-live-bw-formal-canceled-cardinal-lifts 5
+dirk14-proper-clean-cardinal-positive-diagonal 6
+dirk14-m6-matching-affine-reciprocal-propagation 6
+dirk14-m6-one-two-live-bw-local-saturated-nonzero-square-first-repeat-through-sixth-exclusion 6
+dirk14-m6-one-two-live-bw-affine-h2-actual-sixth-diagonal-and-moments 6
+dirk14-m6-one-two-live-bw-local-saturated-nonzero-square-first-repeat-seventh-exclusion 6
+dirk14-m6-one-two-live-bw-local-saturated-nonzero-square-unrepeated-seven-exclusion 6
+Verified 13 direct mathematical endpoint manifests and all entries.
+dirk14-m6-one-two-live-bw-local-saturated-nonzero-square-first-repeat-through-sixth-exclusion e706a195ddf446cafeedfbd088258a2ca99e40da3537150335b3f91bfbd4bc23
+dirk14-m6-one-two-live-bw-local-saturated-nonzero-square-first-repeat-seventh-exclusion 21fbab4fb12413c7e9ddb5e730371e0778fa6260130e94b08f347102cb2f38f0
+dirk14-m6-one-two-live-bw-local-saturated-nonzero-square-unrepeated-seven-exclusion 725cdb3e7cf643879847892d5e29ce31e205e28949d220eec7cc41111f415068
+Proper neutral class: original signed two-point moments recover its exact fixed ordinary mass.
+Actual clean and graph comparisons: three different primitive-forced diagonals at every nonzero clock.

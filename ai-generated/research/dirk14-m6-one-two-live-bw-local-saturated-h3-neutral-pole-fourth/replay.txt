@@ -1,0 +1,10 @@
+dirk14-m6-one-two-live-bw-local-saturated-escaping-signed-square 5
+dirk14-m6-one-two-live-bw-local-saturated-h3-pole-cardinal-opening 5
+dirk14-m6-one-two-live-bw-local-two-carrier-charged-third-h3 6
+dirk-compensated-reverse-weighted-fourth-cardinal-exclusion 6
+dirk14-m6-one-two-live-bw-local-two-carrier-constant-no-early-inverse-zero 6
+dirk14-m6-one-two-live-bw-local-cubic-ordinary-supported-reverse-charge 6
+Verified 6 direct mathematical endpoint manifests and all entries.
+Exact characteristic-zero padded valuation bounds r, r+1, degree: [(10, 2, 30), (10, 4, 44)]
+2591: 30 ordered (t,alpha) assignments, divided resultant degrees 18/32, gcd 1 in all fibres; e7713a3f392fcd52d2f241a571cbc8fef97f7a613b84fff42a979247171ee71b.
+202751: 30 ordered (t,alpha) assignments, divided resultant degrees 18/32, gcd 1 in all fibres; 3b9784a5ed183fca4d223a6fb8be45d3a09eac68d50d592ece4f1e8b28501fae.

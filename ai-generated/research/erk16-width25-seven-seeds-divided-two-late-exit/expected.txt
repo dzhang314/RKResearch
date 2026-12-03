@@ -1,0 +1,2 @@
+three normalized degree-18 axes; 16 residue fibres representing 54 points
+unit monic-pencil pivot, squarefree hull and reverse prior homogeneous gcd 1 in every fibre

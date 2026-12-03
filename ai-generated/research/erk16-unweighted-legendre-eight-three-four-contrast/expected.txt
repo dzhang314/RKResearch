@@ -1,0 +1,2 @@
+103 degree 6: eight nonzero cardinal weights; 168 three-contrast pairs and 280 four-contrast determinants passed
+127 degree 2: eight nonzero cardinal weights; 168 three-contrast pairs and 280 four-contrast determinants passed

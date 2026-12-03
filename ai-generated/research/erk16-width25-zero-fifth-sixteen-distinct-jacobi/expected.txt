@@ -1,0 +1,2 @@
+degree-7 beta Jacobi endpoints and terminal mass: -1/1430, 1/1430, 1/72
+weighted moment Gram determinants and all used denominators use only primes <=16

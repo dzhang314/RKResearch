@@ -1,0 +1,11 @@
+RKResearch.Certified.Graded.ForwardPaid.paid_localized_fifth_frame.{u_1} {K : Type u_1} [Field K] {s p : ℕ}
+  {A : Matrix (Fin s) (Fin s) K} (ha : ∀ (i j : Fin s), i ≤ j → A i j = 0)
+  (units : RKResearch.Certified.Graded.NaturalUnits K p) (pay : 5 ≤ p)
+  (sep : RKResearch.Certified.Graded.PolySeparated A 5) (H : PaidMinimumFifthFrame A)
+  (dep :
+    (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.nodes A)) (normalizedForwardDefect A 1) ∈
+      K ∙ normalizedForwardDefect A 1) :
+  ∃ i, LocalizedForwardFive A i
+'RKResearch.Certified.Graded.ForwardPaid.paid_localized_fifth_frame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

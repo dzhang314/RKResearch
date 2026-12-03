@@ -1,0 +1,8 @@
+module
+
+import RKPaidGradeFiveIndependent
+
+open RKResearch.Certified.Graded.ForwardPaid
+
+#check paid_grade_five_surplus_of_independent_quadratic
+#print axioms paid_grade_five_surplus_of_independent_quadratic

@@ -1,0 +1,11 @@
+RKResearch.Certified.Graded.ForwardPaid.paid_grade_five_surplus_of_independent_quadratic.{u_1} {K : Type u_1} [Field K]
+  {s p : ℕ} {A : Matrix (Fin s) (Fin s) K} (ha : ∀ (i j : Fin s), i ≤ j → A i j = 0)
+  (units : RKResearch.Certified.Graded.NaturalUnits K p) (pay : 5 ≤ p)
+  (sep : RKResearch.Certified.Graded.PolySeparated A 5)
+  (ind :
+    (RKResearch.Certified.Graded.diag (RKResearch.Certified.Graded.nodes A)) (normalizedForwardDefect A 1) ∉
+      K ∙ normalizedForwardDefect A 1) :
+  5 ≤ Module.finrank K ↥(RKResearch.Certified.Graded.zeroSpace A 5)
+'RKResearch.Certified.Graded.ForwardPaid.paid_grade_five_surplus_of_independent_quadratic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

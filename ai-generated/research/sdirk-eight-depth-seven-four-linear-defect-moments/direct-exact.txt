@@ -1,0 +1,5 @@
+d7 signed-zero literal integral contacts, 24 independent factor tests, 4 paid residual rows, coefficientwise Bezout 1
+d7 signed-live literal integral contacts, 24 independent factor tests, 4 paid residual rows, coefficientwise Bezout 1
+d28 signed-zero literal integral contacts, 24 independent factor tests, 4 paid residual rows, coefficientwise Bezout 1
+d28 signed-live literal integral contacts, 24 independent factor tests, 4 paid residual rows, coefficientwise Bezout 1
+verified all four complete original-algebra witnesses 0130aec322a249501f99c2e336114471674fe8afe6e586b517317a7adf6eb758

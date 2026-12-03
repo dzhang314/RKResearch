@@ -1,0 +1,16 @@
+b3b56b0e46c4df2876cd2d34fc0a44b5d0c32628b32f8d5aa94f7bdd2daff19b  README.md
+92d7f687353b082f936ba1266e948c79b60832f26c52865f002693af1bc9cf85  generate.py
+fe98c6fca8b8f966d0c4d2a38ce214202d4d9716ba0aa6fef12a79f1ff4bce41  direct.py
+8bb06cca78e85bfd70723b1b208fec3f1a0e65d4c51203647964b1a96b127ca4  original-witness.json.gz
+08da1e2f37df4e550a2c35c1b148d565e8539651186a680fb62da194894f6de7  ../sdirk-eight-depth-seven-calibrated-donor-roots-native/SHA256SUMS
+3cae72e8ad67f9a3c5a0b654abc183fd0fa312676d3282b79c2279110701a9a7  ../sdirk-eight-depth-seven-bilateral-five-site-square-native/original.py
+9c8194b2bfd7a0a2295dcf054b15106ac92c2a5a2c7157c77e079a5a0d2d1e8f  ../sdirk-eight-ten-stage-depth-seven-finite-real-diagonals/candidates.json
+233283eb84a3f660614ad9283e7c219c8f22ac0b3b380c3ac8e753f998ffd636  ../../lean/RKCert/ReviewedNative/SDIRK8PhysicalDonorFits.lean
+a06234d024ca7db989af3b47d94f124a7e70e253f770d2fd2bd7c9254a8439cc  ../../lean/RKCert/ReviewedNative/SDIRK8SignedQuadraticTransfer.lean
+911a42e91d83cfdfa0e5ffba3665298b8cb93abc872c5fa0065003f754c6ff2e  ../../lean/RKCert/ReviewedNative/BushyMoments.lean
+6f1c9f303f1f1e0100f362981f152f24f710476a412938dfbac921263374472a  ../../lean/RKCert/ReviewedNative/SDIRK8DelayedPhaseData7.lean
+5e3420dc47f651a86c6e861cb01cabe75b7bbe28def1b9c7c653466786dbf386  ../../lean/RKCert/ReviewedNative/SDIRK8DelayedPhaseData28.lean
+539f224edfe432ac0c8bcefc534f9dc06ec07f71c286876a22cc8372095178cd  ../../lean/RKCert/ReviewedNative/SDIRK8DonorFitD7FData.lean
+0689df91afdec952c4ce74c393661c0b557b9ab75442a31a412573ebe675a24d  ../../lean/RKCert/ReviewedNative/SDIRK8DonorFitD7RData.lean
+adc02a37856c053930679e7baf173d8aca948edf6be8e720ef9a92f40b1b7c53  ../../lean/RKCert/ReviewedNative/SDIRK8DonorFitD28FData.lean
+c26029e6e9879083269c398c24a072583f4b17808557388015b54acb1bbd4a94  ../../lean/RKCert/ReviewedNative/SDIRK8DonorFitD28RData.lean

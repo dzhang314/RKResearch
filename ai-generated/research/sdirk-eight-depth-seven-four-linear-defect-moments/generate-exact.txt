@@ -1,0 +1,5 @@
+d 7 signed-zero degrees [1, 1] Bezout degrees 0 0 max interpolation/moments/dets/Bezout coefficient bits 2052 2061 2116 3355
+d 7 signed-live degrees [3, 3] Bezout degrees 2 2 max interpolation/moments/dets/Bezout coefficient bits 1807 1818 1883 6539
+d 28 signed-zero degrees [1, 1] Bezout degrees 0 0 max interpolation/moments/dets/Bezout coefficient bits 3220 3228 3497 4676
+d 28 signed-live degrees [3, 3] Bezout degrees 2 2 max interpolation/moments/dets/Bezout coefficient bits 2490 2493 4390 9745
+full original witness bytes 3760806 SHA256 0130aec322a249501f99c2e336114471674fe8afe6e586b517317a7adf6eb758

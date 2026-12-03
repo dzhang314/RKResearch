@@ -1,0 +1,6 @@
+Embedding 1: contracted true two-gate root at a=7/20; physical denominators and 13 individual weights live.
+Embedding 1: 30 original reverse reads, 22 scalar restorations, D2 Gamma6 and D2 Z(A d) pass.
+Embedding 1: all 3047 original through-eleven conditions pass; density-252 tree fails strictly at order twelve.
+Embedding 2: contracted true two-gate root at a=7/20; physical denominators and 13 individual weights live.
+Embedding 2: 30 original reverse reads, 22 scalar restorations, D2 Gamma6 and D2 Z(A d) pass.
+Embedding 2: all 3047 original through-eleven conditions pass; density-252 tree fails strictly at order twelve.

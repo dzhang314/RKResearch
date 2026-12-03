@@ -1,0 +1,1 @@
+exact normalized three-provider Radau cubic and origin mass 1/16

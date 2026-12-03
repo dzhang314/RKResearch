@@ -1,0 +1,4 @@
+dirk14-m6-one-two-live-bw-local-cubic-last-support 8
+dirk14-m6-one-two-live-bw-local-cubic-support-fibres 6
+Verified 2 direct mathematical endpoint manifests and all entries.
+Exact retained ordinary-amplitude charge in two and three physical-carrier examples verified.

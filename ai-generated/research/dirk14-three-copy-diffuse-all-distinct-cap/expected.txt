@@ -1,0 +1,12 @@
+forced-rank-four-flags: exact match
+diffuse-erased-third-sixth-cap: exact match
+diffuse-third-pole-cap: exact match
+diffuse-fourth-leading-cap: exact match
+diffuse-generic-regular-sixth-cap: exact match
+diffuse-regular-erased-fourth-cap: exact match
+diffuse-projective-double-pole-cap: exact match
+diffuse-matched-double-pole-cap: exact match
+diffuse-fourth-v7-polar-cap: exact match
+diffuse-common-pole-factor-cap: exact match
+diffuse-intersected-pole-factors-cap: exact match
+All distinct clocks: the structural, live, erased, and double-pole branches are covered.

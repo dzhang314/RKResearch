@@ -1,0 +1,4 @@
+Both real embeddings: six lower triangular physical rows, all 60 original scalar and marked component checks.
+Both repeated pairs have live individual scalar weights and scalar pool 1/2; G pool at 1 and S pool at x+1 vanish.
+The actual degree-three scalar-plus-two-mark measurement determinant and four-column dual determinant are nonzero.
+The first exterior x+1 has a vanishing original quartic primitive and pivot; its original AS comparison fixes its height by a nonzero square.

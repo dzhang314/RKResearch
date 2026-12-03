@@ -1,0 +1,2 @@
+735 seven-provider grids: last-three column rank three, affine-intersection dimension one
+735 independent constant and quadratic-mark quotient pairs

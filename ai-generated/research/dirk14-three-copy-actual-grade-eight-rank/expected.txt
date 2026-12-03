@@ -1,0 +1,3 @@
+Degree p-1 scalar transfer and strict (1-X) Gram checked without an origin guard.
+Literal reverse-order N restore: diagonal rank 7, two causal taps give rank 8 and live commutator.
+Signed scalar quadrature through degree 14; the actual D0(B) test strictly fails.

@@ -1,0 +1,3 @@
+d7: all seven original-field guard units verified by 88 true evaluations and exact integer division; cubic resultant degree 21
+d28: all seven original-field guard units verified by 88 true evaluations and exact integer division; cubic resultant degree 84
+degree bound 3*27+2*3=87 for the original clock resultant; no residue specialization or tableau coefficient reduction

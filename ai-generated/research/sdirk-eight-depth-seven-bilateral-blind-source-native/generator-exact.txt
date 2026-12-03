@@ -1,0 +1,14 @@
+d7 gauss exact degree 4 inverse scalar bits 41 integral quotient degree 3
+d7 half exact degree 1 inverse scalar bits 8 integral quotient degree 0
+d7 donor exact degree 2 inverse scalar bits 24 integral quotient degree 1
+d7 source exact degree 7 inverse scalar bits 32 integral quotient degree 6
+d7 sink exact degree 7 inverse scalar bits 51 integral quotient degree 6
+d7 next exact degree 7 inverse scalar bits 55 integral quotient degree 6
+d7 cubic exact degree 21 inverse scalar bits 188 integral quotient degree 20
+d28 gauss exact degree 4 inverse scalar bits 166 integral quotient degree 3
+d28 half exact degree 1 inverse scalar bits 29 integral quotient degree 0
+d28 donor exact degree 2 inverse scalar bits 98 integral quotient degree 1
+d28 source exact degree 28 inverse scalar bits 101 integral quotient degree 27
+d28 sink exact degree 28 inverse scalar bits 194 integral quotient degree 27
+d28 next exact degree 28 inverse scalar bits 216 integral quotient degree 27
+d28 cubic exact degree 84 inverse scalar bits 408 integral quotient degree 83

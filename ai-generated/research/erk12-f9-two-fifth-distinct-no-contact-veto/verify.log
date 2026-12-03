@@ -1,0 +1,16 @@
+leaf graft / original: exact old ranks 6/8; all 17 original dense-five profiles
+leaf graft / original: size 6 has 11 true safe roots, cumulative exact source rank 2
+leaf graft / original: size 7 has 19 true safe roots, cumulative exact source rank 4
+leaf graft / original: size 8 has 29 true safe roots, cumulative exact source rank 5
+leaf graft / original: size 9 has 47 true safe roots, cumulative exact source rank 6
+leaf graft / original: size 10 has 61 true safe roots, cumulative exact source rank 7
+leaf graft / original: size 11 has 91 true safe roots, cumulative exact source rank 8
+leaf graft / original: exact original contact integration, evaluation and all safe vanishing
+root multiset / independently normalized: exact old ranks 6/8; all 17 original dense-five profiles
+root multiset / independently normalized: size 6 has 11 true safe roots, cumulative exact source rank 2
+root multiset / independently normalized: size 7 has 19 true safe roots, cumulative exact source rank 4
+root multiset / independently normalized: size 8 has 29 true safe roots, cumulative exact source rank 5
+root multiset / independently normalized: size 9 has 47 true safe roots, cumulative exact source rank 6
+root multiset / independently normalized: size 10 has 61 true safe roots, cumulative exact source rank 7
+root multiset / independently normalized: size 11 has 91 true safe roots, cumulative exact source rank 8
+root multiset / independently normalized: exact original contact integration, evaluation and all safe vanishing

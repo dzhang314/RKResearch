@@ -1,0 +1,7 @@
+dirk14-m6-two-two-live-bw-twelve-head-headed-origin-local-cubic 6
+dirk14-m6-two-two-live-bw-twelve-head-headed-origin-unsaturated-first-three-clocks 6
+dirk14-m6-two-two-live-bw-twelve-head-headed-five-exterior-exclusion 7
+dirk14-m6-two-two-live-bw-twelve-head-headed-five-exterior-reads 6
+dirk14-m6-two-two-live-bw-twelve-head-headed-formal-early-headed-carrier 6
+Verified 5 direct mathematical endpoint manifests and all entries.
+Eight exact affine origin-debut controls; a second distinct weighted read cannot precede Z support.

@@ -1,0 +1,4 @@
+dirk-one-indicator-one-local-mask-fifth-rank-obstruction 6
+dirk-two-indicator-mask-one-fifth-direction-obstruction 4
+Actual principal-prefix indicator determinant replay matched.
+Exact multi-row mask aggregation verified, including the colliding nonmask clock.

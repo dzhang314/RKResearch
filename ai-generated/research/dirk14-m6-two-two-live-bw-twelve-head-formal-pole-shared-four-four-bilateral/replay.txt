@@ -1,0 +1,19 @@
+dirk14-m6-two-two-live-bw-twelve-head-formal-pole-fourth-amplitude-corrected 11
+dirk14-m6-two-two-live-bw-twelve-head-formal-pole-fifth-contact-corrected 6
+dirk14-m6-two-two-live-bw-twelve-head-formal-pole-two-sided-early-mark 6
+dirk14-m6-two-two-live-bw-gram-formal-clean-profile 6
+dirk14-m6-two-two-live-bw-no-extra-common-roots 6
+Verified 5 direct mathematical endpoint manifests and all entries.
+Embedding 1: all 32 fifth and 92 sixth sextics covered in full, with actual denominator and silent-zero guards.
+Embedding 2: all 16 fifth and 64 sixth sextics covered in full, with actual denominator and silent-zero guards.
+Embedding 3: all 24 fifth and 104 sixth sextics covered in full, with actual denominator and silent-zero guards.
+Embedding 4: all 16 fifth and 60 sixth sextics covered in full, with actual denominator and silent-zero guards.
+Embedding 5: all 20 fifth and 72 sixth sextics covered in full, with actual denominator and silent-zero guards.
+Embedding 6: all 24 fifth and 84 sixth sextics covered in full, with actual denominator and silent-zero guards.
+Original embedding 1: all 7728 opposite prefix pairs excluded by an actual sixth contact with the residual quartic.
+Original embedding 2: all 4608 opposite prefix pairs excluded by an actual sixth contact with the residual quartic.
+Original embedding 3: all 6240 opposite prefix pairs excluded by an actual sixth contact with the residual quartic.
+Original embedding 4: all 6240 opposite prefix pairs excluded by an actual sixth contact with the residual quartic.
+Original embedding 5: all 4608 opposite prefix pairs excluded by an actual sixth contact with the residual quartic.
+Original embedding 6: all 7728 opposite prefix pairs excluded by an actual sixth contact with the residual quartic.
+Exhausted the shared proper formal 4+4 mark placement, not the other mark timings or any unrestricted width.

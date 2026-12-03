@@ -1,0 +1,11 @@
+dirk14-m6-one-two-live-bw-local-h2-constant-clean-clock-head-first-four-exclusion 6
+dirk14-m6-one-two-live-bw-local-h2-constant-new-seventh-no-later-unit-exclusion 7
+dirk14-m6-one-two-live-bw-local-h2-constant-no-unit-between-fourth-fifth 6
+dirk14-m6-one-two-live-bw-local-h2-constant-clean-higher-lobatto-moments 6
+dirk14-m6-one-two-live-bw-local-saturated-h2-constant-sixth-cardinal-exclusion 6
+dirk14-m6-one-one-node-local-constant-three-shared-four-one-exclusion 6
+dirk14-m6-one-two-live-bw-nonlocal-unsaturated-escaping-four-earlier-exclusion 7
+Verified 7 direct mathematical endpoint manifests and all entries.
+Exact Z[r] valuation factors (0,1,2,1/2): (15,7,5,5); degree maximum 70.
+5581: 6 fixed fibres, 228 earlier degrees; full quintic and quadratic towers, all six-equation fits and true E5 units. Lead 2280, coefficients 6d0df62e189b7b0e3881873d2e163cebca3766229158461ab4042da18559e2df.
+202751: 6 fixed fibres, 228 earlier degrees; full quintic and quadratic towers, all six-equation fits and true E5 units. Lead 200586, coefficients 2bbdbd493ddd5466b723eabcb79cde0ebfc107879433756be10140b378ad67ba.

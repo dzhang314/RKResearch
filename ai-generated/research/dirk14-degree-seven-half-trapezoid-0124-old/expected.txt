@@ -1,0 +1,2 @@
+Literal 12 old rows, two distinct dirty states at 2/3, full degree-seven decoder.
+All 200 original rooted profiles checked; F6/F7/F8 ranks 4/6/10 and inherited prints zero.

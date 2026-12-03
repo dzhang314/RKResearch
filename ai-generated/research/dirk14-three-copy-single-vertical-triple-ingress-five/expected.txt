@@ -1,0 +1,2 @@
+Actual signed five-row tableau: all six scalar and four marked identities pass; S gives independent exterior and return reads.
+Second exterior is actually realized at 6; original scalar pole and the blind immediate triple-return guard are exact.

@@ -1,0 +1,29 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-fourth-copy-no-prior-clock-locus 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-two-exterior-first-copy-fourth 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-two-proper-complete 5
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-two-exterior-first-copy-first 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-two-exterior-ingress 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-first-gap-clock 8
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-no-late-clean-five-straddle-outside-gap-exclusion 8
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-short 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-fourth-copy-no-prior-late-tests 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-fourth-copy-zero-cubic-interposed 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-early-copy-actual-last-tap 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-fourth-copy-first-two-pure-interposed 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-fourth-local-norm-with-debit 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-fourth-copy-interposed-exceptional-local-debit-repair 8
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-fourth-copy-interposed-basepoint-local-debit-repair 8
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-fourth-copy-interposed-paid-quartic-finite-locus 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-fourth-copy-interposed-two-artificial-contact-rates 7
+Verified 17 direct mathematical endpoint manifests and all entries.
+Characteristic-zero leading, double-root and all three proper-clock rate equations verified.
+202751 L 360 complete rate degrees, two V degrees per place; lead, pivot and paid (2,3) norms: 39166 29321 197368 158487 48601 14373 88041 148215 129849 39404
+202751 1 240 complete rate degrees, two V degrees per place; lead, pivot and paid (2,3) norms: 35080 6852 102922 163052 9168 116603 59346 189595 3089 151477
+202751 b 240 complete rate degrees, two V degrees per place; lead, pivot and paid (2,3) norms: 194841 23759 68038 172773 81958 116603 59346 89565 3089 50700
+202751 c 240 complete rate degrees, two V degrees per place; lead, pivot and paid (2,3) norms: 81974 55319 172373 192456 15771 43492 84574 124975 84915 169917
+202751 D 720 complete rate degrees, two V degrees per place; lead, pivot and paid (2,3) norms: 52910 13473 79772 118783 69312 71285 158899 41690 184569 183547
+202987 L 360 complete rate degrees, two V degrees per place; lead, pivot and paid (2,3) norms: 127164 56245 128710 95241 175419 68567 119709 121188 53238 94937
+202987 1 240 complete rate degrees, two V degrees per place; lead, pivot and paid (2,3) norms: 61351 20538 198382 53865 107819 89951 72280 2917 14552 180967
+202987 b 240 complete rate degrees, two V degrees per place; lead, pivot and paid (2,3) norms: 47011 181574 137761 25248 172430 89951 72280 96588 14552 159798
+202987 c 240 complete rate degrees, two V degrees per place; lead, pivot and paid (2,3) norms: 153046 162052 48029 114525 198113 195481 52749 190231 92987 157771
+202987 D 720 complete rate degrees, two V degrees per place; lead, pivot and paid (2,3) norms: 94351 69887 92861 170999 141896 92173 87802 115683 63170 63559

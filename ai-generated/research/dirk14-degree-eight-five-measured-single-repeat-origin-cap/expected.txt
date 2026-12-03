@@ -1,0 +1,2 @@
+The actual singleton-origin primitive kills both numerical taps; opposite shares turn the mark into the same zero.
+Both actual pre-origin repeat timings force zero pool with their nonzero primitive.

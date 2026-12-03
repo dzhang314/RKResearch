@@ -1,0 +1,3 @@
+Original D5 necessary sixth-row difference is strictly nonzero.
+Original M(XG) necessary sixth-row difference is strictly nonzero.
+All putative filler choices share the same unique separated sixth clock.

@@ -1,0 +1,2 @@
+exact one-provider quartic and twenty-eight fixed Jacobi/opening pairs
+all deflated stage-12 gate pairs have degree five, unit leading coefficients, and gcd one

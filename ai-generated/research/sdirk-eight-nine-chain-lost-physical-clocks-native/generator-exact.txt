@@ -1,0 +1,4 @@
+shift 1 degree 3 bytes [1830, 900, 663, 1768] middle/9 coordinates/9 unit Vandermonde prefixes (bits,slots) (98, 10) (22, 1) (248, 20)
+shift 1 degree 12 bytes [5014, 906, 668, 1774] middle/9 coordinates/9 unit Vandermonde prefixes (bits,slots) (271, 38) (69, 1) (632, 77)
+shift 2 degree 3 bytes [1525, 900, 663, 1768] middle/9 coordinates/9 unit Vandermonde prefixes (bits,slots) (66, 11) (15, 1) (159, 20)
+shift 2 degree 12 bytes [3754, 906, 667, 1774] middle/9 coordinates/9 unit Vandermonde prefixes (bits,slots) (204, 39) (50, 1) (456, 77)

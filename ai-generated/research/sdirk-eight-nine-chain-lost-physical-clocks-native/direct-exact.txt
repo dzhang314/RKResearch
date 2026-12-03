@@ -1,0 +1,5 @@
+phase 1 base degree 3 opposite degree 2 : three physical middle stamps by beta integrals, exact dupe 1 , nine ordered site representatives, nine prefix units and one full 36-gap unit all verified.
+phase 1 base degree 12 opposite degree 1 : three physical middle stamps by beta integrals, exact dupe 1 , nine ordered site representatives, nine prefix units and one full 36-gap unit all verified.
+phase 2 base degree 3 opposite degree 2 : three physical middle stamps by beta integrals, exact dupe 0 , nine ordered site representatives, nine prefix units and one full 36-gap unit all verified.
+phase 2 base degree 12 opposite degree 1 : three physical middle stamps by beta integrals, exact dupe 0 , nine ordered site representatives, nine prefix units and one full 36-gap unit all verified.
+Every specialization retains the 36 gaps; no scalar root chosen and no output mass inverted.

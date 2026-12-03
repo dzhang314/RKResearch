@@ -1,0 +1,2 @@
+5880 exact four-provider grids: every nine-coordinate comparison matrix has rank seven
+20160 nonzero actual B vectors; the 3360 zero B vectors are exactly shared output clocks

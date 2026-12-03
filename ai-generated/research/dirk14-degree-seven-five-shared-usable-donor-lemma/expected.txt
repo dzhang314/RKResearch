@@ -1,0 +1,2 @@
+All 120 literal first-off donor hulls have nonzero degree-five primitive.
+The actual erased-third affine cubic condition has the checked undivided form.

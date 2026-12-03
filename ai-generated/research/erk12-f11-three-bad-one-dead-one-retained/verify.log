@@ -1,0 +1,2 @@
+Four exact first-adjoint degree signatures (truthful, dead retained, live offsite, Q, P*, moment index): [(False, True, 7, 4, 3, 2), (False, False, 6, 4, 2, 2), (True, True, 7, 5, 4, 1), (True, False, 6, 5, 3, 1)]
+Dead nodal cancellation and signed five/six-point degree tests checked exactly

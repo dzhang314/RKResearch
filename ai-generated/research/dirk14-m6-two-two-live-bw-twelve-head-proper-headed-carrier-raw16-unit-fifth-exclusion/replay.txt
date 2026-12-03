@@ -1,0 +1,10 @@
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-unit-fourth-finite 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-retained-root-raw15-fourth-window 6
+dirk14-m6-two-two-live-bw-twelve-head-headed-five-exterior-reads 6
+dirk14-m6-two-two-live-bw-twelve-head-nonformal-shared-four-poles-bilateral-exclusion 10
+Verified 4 direct mathematical endpoint manifests and all entries.
+Quadratic case 1: 1 real fifth roots; 30 unmarked and 18 marked scales; 30 marked-fifth and 48 ordinary-fifth tests excluded.
+Quadratic case 2: 3 real fifth roots; 30 unmarked and 18 marked scales; 30 marked-fifth and 144 ordinary-fifth tests excluded.
+Quadratic case 3: 3 real fifth roots; 30 unmarked and 18 marked scales; 30 marked-fifth and 144 ordinary-fifth tests excluded.
+Quadratic case 4: 3 real fifth roots; 30 unmarked and 18 marked scales; 30 marked-fifth and 144 ordinary-fifth tests excluded.
+All 4 quadratic cases, 120 unmarked and 72 marked scales covered; 120 marked and 480 regular fifth tests all fail.

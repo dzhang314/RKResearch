@@ -1,6 +1,6 @@
-# The protected two/four zero-marker two-layer chart cannot have silent AU
+# The unpolluted protected two/four zero-marker two-layer chart cannot have silent AU
 
-> **Scope correction.** The exclusion below is not established when the folded relation mixes a clean group with a varying dirty group at a fixed positive clock. In that case the fixed-failure step used in §1 does not yet imply the clean-head count needed for normalization. Keep that mixed case open; this note does not change the overall stage bound.
+> **Scope correction.** This proof assumes the retained ordinary weights vanish on each dirty coordinate. A mixed folded relation can instead transfer a nonzero clean score onto a dirty contrast. That case is not excluded here.
 
 **Result.** Retain real strict nineteen-stage ordinary rooted
 order-twelve ERK12 with original flags
@@ -14,6 +14,10 @@ modulo the actual invariant \(U,K\).
 Take the two-layer lower core, with \(v=Ad\) and
 \(U=\mathbb Rd+vP_3(C)\), and \(Q=0\) in the actual
 marker \(F(c)=e_{19}+u_0+wQ(c)\), \(F=XD_5\).
+Assume the strict rank-one comparison's actual ordinary row
+\(\bar b=b\iota\) vanishes individually on each retained
+coordinate in a dirty \(U\)-block. This is a condition on
+retained weights, not just vanishing of their grouped sums.
 Define the original linear functional \(\mu:U\to\mathbb R\)
 to be the coefficient of the pure \(G(c)=(JF)(c)\) in
 \(AU\subset F_7=U+wP_2(C)+\mathbb R G(c)\).
@@ -63,11 +67,13 @@ The last display gives \(p_a(x)\) on testing \(\bar A z_a\).
 Every \(p_a(x)\ne0\) on the 25 ordered fixed choices by
 the [fixed cardinal primitive replay](../erk12-nineteen-protected-two-five-zero-marker-cardinal-closure/README.md#4-exact-fixed-clock-replay).
 Thus every positive clean group has a read strictly
-before this first failure. It cannot be an ineffective
-clean group, since a uniform nonzero clean head would
-match the constant on the whole fixed fibre, and a
-uniform zero clean head would fail at the first clean.
-Hence **all five positive interiors have clean heads**.
+before this first failure. If a positive clean group were
+a singleton, it would have its full nonzero pooled weight,
+and its head would vanish by the localized ordinary
+\(w\)-moment and the individual zero dirty weights. Its
+first clean read would then itself be the fibre's first
+failure, a contradiction. Hence **all five positive
+interiors have clean heads**.
 
 There are now two possibilities. If all six heads are
 clean, the sixth is the zero label and all dirty groups
@@ -81,8 +87,9 @@ case the clean origin is singleton, with \(w=0\).
 At \(\eta\) there is no nonterminal clean except possibly
 the literal honest origin; at numerical unit the
 literal terminal is separate and also pure-zero.
-Therefore in either case the retained \(\bar b\) is
-zero on each dirty coordinate individually. For a
+In these two resulting configurations one can also
+directly check that the retained \(\bar b\) is zero on
+each dirty coordinate individually. For a
 singleton this follows from zero indicator pool.
 For the sole possible dirty pair use its zero
 indicator pool and the zero \(b w^\eta\) pool:
@@ -90,8 +97,8 @@ all other groups on that fibre are singleton dirty
 with weight zero or pure-zero endpoint cleans.
 The two actual \(w\) values differ, so the two
 dirty coefficients are independently zero.
-This argument retains the possibility that the omitted
-original relation mixed clean and dirty entries.
+This verification uses the five-head conclusion, not
+an inference of individual zeros from the initial pools.
 
 ## 2. An exact finite-grade normalization of the clean pairs
 

@@ -1,6 +1,6 @@
 # Actual fixed-failure detectors exclude the protected two/four three-layer zero marker
 
-> **Scope correction.** The fixed-failure determinant is unchanged, but an assertion in §2 needs a local qualification: on a fibre where the folded relation mixes a clean group with a varying dirty group, the first failure can occur at the later dirty peer. Do not use the claimed four-clean-head count in that mixed case. The corresponding count and the three-layer conclusion are being checked with this correction.
+> **Scope correction.** The fixed-failure argument below now keeps a possible mixed original relation at one clock. There are at least three positive clean heads in general and at least four when all retained dirty weights vanish individually. The three-layer exclusion still holds, using all three already paid moments.
 
 **Result.** Retain the real strict width-nineteen ordinary
 rooted ERK12 original flags
@@ -13,8 +13,9 @@ grade is rooted size minus one, and \(r,q\) are the lengths
 modulo the genuine invariant \(U,K\).
 When \(Q=0\) in the actual marker \(F(c)=e_{19}+u_0+wQ(c)\),
 \(F=XD_5\), the strict four-adjoint comparison has exactly
-six effective head labels and at least four of those labels
-are clean heads. In the **three-layer** lower core
+six effective head labels and at least three positive clean
+heads (at least four when every individual retained dirty
+weight is zero). In the **three-layer** lower core
 \(U=dP_4(C)\), \(d=Ac-c^2/2\), the tableau is impossible.
 The zero-marker two-layer case and other width-nineteen
 flags remain separate.
@@ -99,7 +100,7 @@ zero origin value. Their difference is \(XP_0\) with
 using original order, not an order assumption at
 degree eleven on \(\bar b,\bar A\).
 
-## 2. Two true first-failure tests give four clean heads in either core
+## 2. Two true first-failure tests limit the missing clean heads
 
 At each interior fixed label \(a\), call its first
 failure the first retained read at which the constant
@@ -111,10 +112,10 @@ By true finite-dimensional separation, choose a real
 row \(\lambda_a\) supported on that fibre through its
 failure, which kills \(\mathcal G^a\) and reads the
 constant as one. This is a linear test, not a modified
-tableau weight. At a failure a new \(U\)-dirty group
-cannot by itself obstruct a constant fit: its own
-indicator is available, and the other group restrictions
-are unchanged. Thus a failure is on a clean row.
+tableau weight. A new dirty group can be fitted using
+its own indicator, but the second peer of an existing
+dirty group may force a previously fitted head coefficient
+to vanish. The detector is not assumed to end on a clean row.
 
 On genuine retained cleans, the true grade-seven
 advance of \(z_c\), for an interior \(c\), has the form
@@ -142,19 +143,28 @@ including the genuine \(c=y\) cases.
 The genuine detector scales are one on their constants,
 so these are exactly the same determinants.
 
-Thus all four interior groups other than \(x\)
-already have a clean read strictly before their failure
-(or before the second failure, if they fail later).
-A singleton clean group cannot do this:
-if its head is zero, it is already a constant failure
-at that clean read; if its head is nonzero and uniform,
-the constant is matchable on the whole fibre by
-adjusting the genuine dirty indicators, contrary to its
-positive fixed pool and vanishing ordinary pure pools.
-They are therefore four genuine **clean** heads.
-This proves the assertion for either lower core, and
-in particular at most two effective labels can have
-a varying dirty group.
+Every interior group other than \(x\) thus has a clean read
+strictly before the second failure. If its clean group is
+a singleton of zero head, its first clean row itself causes
+the failure: no earlier row could cause failure without a
+clean read, and the pure features vanish at that singleton.
+Such a singleton other than \(x\) would fail strictly before
+the second failure, which is impossible.
+
+Write \(\kappa\) for the one numerical clock of \(K\).
+Outside \(\kappa\) the original dirty coefficients are
+individually zero: for each dirty indicator \(u\in U\),
+its score row \(bu\) lies in \(K\). The lift changes weights
+only at \(\kappa\). Thus on every other fixed fibre a
+retained singleton clean group has positive weight
+\(\omega_a\) and zero head, since the localized ordinary
+\(w\)-read is zero. We obtain at least three positive clean
+heads, with \(x\) and \(\kappa\) the only possible exceptions.
+If the retained weights vanish individually on the dirty
+coordinates, the same zero-head argument applies at
+\(\kappa\), giving at least four positive clean heads.
+In particular no more than three of the six effective
+labels can carry a varying dirty group in either core.
 
 ## 3. No dirty varying group and no early clean repeat in three layers
 
@@ -165,8 +175,9 @@ amplitude \(D(a)\) times the nonzero head pool,
 and it is zero at every other label (a clean head
 has zero \(d\)). The actual original \(s,sC,sC^2\)
 kill this product by \(L_4\); applying \(\iota\)
-to the projected product is exact at its true grade.
-Vandermonde on the at most two dirty labels
+to the projected product is exact at its true grade
+seven. All three moments are paid, so Vandermonde
+on the at most three dirty labels
 contradicts any nonzero such pool. Thus all six heads
 are clean, including the clean origin and all five
 positive interior labels (there are no nonterminal
@@ -237,9 +248,9 @@ homogeneous zero is a unit at every allowed place,
 a contradiction.
 
 This excludes the entire three-layer zero-marker
-chart at these original flags, plus the stated
-four-clean-head restriction in the two-layer
-case. All arithmetic used here is the
+chart at these original flags. The two-layer case
+has the qualified three- or four-clean-head count
+proved in §2, not an exclusion. All arithmetic used here is the
 independently replayable fixed cardinal and
 through-ten arithmetic in the cited packets;
 this adds no new script or Lean claim. The

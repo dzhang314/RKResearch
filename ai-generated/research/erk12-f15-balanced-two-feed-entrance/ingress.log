@@ -1,0 +1,6 @@
+actual x/y, h/e/z/w cardinal, and two affine-Jacobi coefficient pivots nonzero; affine minor [-3331849.5019331 +/- 1.92e-8]
+15+4 literal strict distinct rows; raw clocks [0.8785468133835146717 +/- 9.23e-21] [0.9341773361845524439 +/- 2.97e-20] 0.5000000000000000000 1.000000000000000000
+all 13 assigned weights live, |weight| > .02; four raw masses positive [0.0908960567860543 +/- 1.17e-17] [0.0726281134577835 +/- 2.00e-17] [0.142857142857143 +/- 1.43e-16] [0.0221008873363709 +/- 3.13e-17]
+both actual opposite-feeding raw w taps [-0.006479004978116192723 +/- 9.35e-23] [0.002202691680179897316 +/- 3.74e-22]
+old lower primitive span exactly X*J5*P1, both true reflected amplitudes zero
+actual scalar degree 12 offset [1.0511374147737784101e-7 +/- 4.21e-27] ; exact balanced K9 feed and d2 read

@@ -1,0 +1,4 @@
+graft + scalar safe 28, rank-two coefficient minor [[[[[[]]]]][]] [[[[[][]]]][]] [0.0001932884295510113 +/- 4.21e-20]
+graft + scalar full grade-seven third mode at true unary [[[[[[[]]]]]]] [0.9292803297241127 +/- 3.22e-17]
+multisets + vectors safe 28, rank-two coefficient minor [[[[[[]]]]][]] [[[[[][]]]][]] [0.0001932884295510113 +/- 4.21e-20]
+multisets + vectors full grade-seven third mode at true unary [[[[[[[]]]]]]] [0.9292803297241127 +/- 3.22e-17]

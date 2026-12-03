@@ -1,0 +1,9 @@
+dirk14-m6-one-two-live-bw-local-saturated-escaping-signed-square 5
+dirk14-m6-one-two-live-bw-local-saturated-h2-affine-charged-third 6
+dirk14-m6-one-two-live-bw-local-cubic-ordinary-supported-reverse-charge 6
+dirk-compensated-reverse-charged-zero-fourth-opening 6
+dirk14-m6-one-two-live-bw-local-saturated-affine-interposed-unit-fifth-clean-exclusion 6
+dirk-compensated-reverse-weighted-fourth-cardinal-exclusion 6
+Verified 6 direct mathematical endpoint manifests and all entries.
+2591: 12 complete fixed fibres, full scale/fourth degrees 5/4, shared pole and independent fourth contact both units; f6f1d1234b1e71c121c6e1bfe0986f0f6b1f56ef0925ad29748f8055f1474b3a.
+202751: 12 complete fixed fibres, full scale/fourth degrees 5/4, shared pole and independent fourth contact both units; 5eeb0b70e804b386c4c0833cecdc4b67e140a37bf0b96cfc05da383a5ffcd46e.

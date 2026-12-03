@@ -1,0 +1,9 @@
+dirk14-m6-one-two-live-bw-local-cubic-ordinary-supported-reverse-charge 6
+dirk14-m6-one-two-live-bw-all-head-count-profiles 6
+dirk14-m6-one-two-live-bw-local-cubic-support-fibres 6
+dirk14-m6-one-two-live-bw-nonlocal-unsaturated-escaping-four-earlier-exclusion 7
+Verified 4 direct mathematical endpoint manifests and all entries.
+1237: seven inverse labels and 245 cubic root assignments; grid/primitive ratio norm products 734, 281.
+1361: seven inverse labels and 245 cubic root assignments; grid/primitive ratio norm products 822, 613.
+202751: seven inverse labels and 245 cubic root assignments; grid/primitive ratio norm products 1108, 32216.
+202987: seven inverse labels and 245 cubic root assignments; grid/primitive ratio norm products 187556, 154249.

@@ -1,0 +1,38 @@
+two-exterior (0, 1) orbit 6 case 0 all-paid gcd 1 norm list sha256 8b5b9db4bc88a365be8a3b20c3387dd587f751d9dfd8eb83783d2bdaca8d9591
+two-exterior (1, 0) orbit 6 case 0 all-paid gcd 1 norm list sha256 9580c94712444fc3454ee0b40458aad75ef1ee0b788c3b2bcfc67a3dcbcf05a7
+two-exterior (1, -1) orbit 6 case 0 all-paid gcd 1 norm list sha256 974cc637e17f604df485efed950abe27908832335f1625326389912c09c15751
+two-exterior (1, 2) orbit 24 case 0 all-paid gcd 1 norm list sha256 1cf7f5e6432f8836a2f60e323337a4b4b9294bc9bb66af492b47a33cb9ca423f
+two-exterior orbits 4 covered 42 matrix check PASS
+two-exterior-repeat (0, 1) orbit 6 case 0 all-paid gcd 1 norm list sha256 3b4d383d4530cd57de554937a0c722cac63882ac9e7b8a95a92b3d69c008c672
+two-exterior-repeat (1, 0) orbit 6 case 0 all-paid gcd 1 norm list sha256 8bd6410d0820c51bf2899005ca5cda26ceb5835102c42b902c1573722c165ff3
+two-exterior-repeat (1, -1) orbit 6 case 0 all-paid gcd 1 norm list sha256 974cc637e17f604df485efed950abe27908832335f1625326389912c09c15751
+two-exterior-repeat (1, 2) orbit 24 case 0 all-paid gcd 1 norm list sha256 1cf7f5e6432f8836a2f60e323337a4b4b9294bc9bb66af492b47a33cb9ca423f
+two-exterior-repeat orbits 4 covered 42 matrix check PASS
+three-exterior (0, 1, -1) orbit 6 case 0 all-paid gcd 1 norm list sha256 32d12f7da10b5c910d417b7c030621f5502eddecce13b42e540e85a8acbd0a14
+three-exterior (0, 1, 2) orbit 24 case 0 all-paid gcd 1 norm list sha256 de90cccaf00828abb199587fe7d0f9df6b820b21cd086f19233ecdfc71535755
+three-exterior (1, 0, -1) orbit 6 case 0 all-paid gcd 1 norm list sha256 a3ed4a83ed787cc77a288baf34ee400417a63ff1d310d323b4e8eded9463b15d
+three-exterior (1, 0, 2) orbit 24 case 0 all-paid gcd 1 norm list sha256 17515b8853638caed398a45e4e57b44f6df7ae1e2100c0eb4bc31ca6e350546d
+three-exterior (1, -1, 0) orbit 6 case 0 all-paid gcd 1 norm list sha256 9240a54f78995e3ec2f523a9f7be2092b61939eb11bd14a19fc8919a60c9ee63
+three-exterior (1, -1, 2) orbit 24 case 0 all-paid gcd 1 norm list sha256 84603743fc90173a26e95fa520fcb1d0df73381afa5f42d47177c5d09eb4050b
+three-exterior (1, 2, 0) orbit 24 case 0 all-paid gcd 1 norm list sha256 be139372001086c175c959ca0fc4fa4281220ab25b079d3f373c1a9fdbe67a90
+three-exterior (1, 2, -1) orbit 24 case 0 all-paid gcd 1 norm list sha256 cc26c920cf18da5e7bcc9e8ae5fd7f82766babd74fcf2309f631300ce1aec3c4
+three-exterior (1, 2, -2) orbit 24 case 0 all-paid gcd 1 norm list sha256 472464971f4039b389b24d0dfa6a48fcc34822390c9f582dbffe50212846f026
+three-exterior (1, 2, 3) orbit 48 case 0 all-paid gcd 1 norm list sha256 b1f1c781c6a4a8e3ba4f3ff1d7e4f168cd16e58208587a56517d040d3909d7a8
+three-exterior orbits 10 covered 210 matrix check PASS
+three-origin (0, 1) orbit 6 case 0 all-paid gcd 1 norm list sha256 07972226463996f97979e3feb69a63d4044903ff6bd44124e18b2a17f00012b0
+three-origin (1, 0) orbit 6 case 0 all-paid gcd 1 norm list sha256 af6da7864e9ef31950a70ec1c511a572f154dd83c5d2059c0794a34c627b4013
+three-origin (1, -1) orbit 6 case 0 all-paid gcd 1 norm list sha256 c8cf6d619a0f73874520b092ff051311fffbfce1ad9927b253fd9b3e8cfad670
+three-origin (1, 2) orbit 24 case 0 all-paid gcd 1 norm list sha256 e01cc1648dacacc0a9f5dbe22dc58843cedccfe8d96c3c921aa637c31545c90d
+three-origin orbits 4 covered 42 matrix check PASS
+two-origin-extra (0, 1) orbit 6 case 0 all-paid gcd 1 norm list sha256 5e7147e10805e975dfbaacee51eb5d4780586cc9d2d06b1da896d49f67a06f9b
+two-origin-extra (0, 1) orbit 6 case 1 all-paid gcd 1 norm list sha256 84f903b194b6ad3aca90c01100703b33800a40300f770fcda0433b3a6d0891f3
+two-origin-extra (1, 0) orbit 6 case 0 all-paid gcd 1 norm list sha256 8b88bd7da66ecdb19b70513c63a12a7501ec33853355d79f9bd877a137d3f001
+two-origin-extra (1, 0) orbit 6 case 1 all-paid gcd 1 norm list sha256 6edc7bd2d47cbda35640a23980f4034a0996a0a670fcae44964232b46a417af8
+two-origin-extra (1, -1) orbit 6 case 0 all-paid gcd 1 norm list sha256 9eed7c877d45f5e971a34ab1d7e50e42327884b60902ccacbc0a5294a0b6d06e
+two-origin-extra (1, -1) orbit 6 case 1 all-paid gcd 1 norm list sha256 9eed7c877d45f5e971a34ab1d7e50e42327884b60902ccacbc0a5294a0b6d06e
+two-origin-extra (1, 2) orbit 24 case 0 all-paid gcd 1 norm list sha256 dfa071420c981cfac0f08fb931404d9a06331fd75561dcea61fb184e2856a2a6
+two-origin-extra (1, 2) orbit 24 case 1 all-paid gcd 1 norm list sha256 dfa071420c981cfac0f08fb931404d9a06331fd75561dcea61fb184e2856a2a6
+two-origin-extra orbits 4 covered 42 matrix check PASS
+two-origin-exact (0,) orbit 1 case 0 char-zero nonzero norm list sha256 26db63abcc081cf5e26a7d36dc1836db32c807bc96a07aefcc8198f70158ecda
+two-origin-exact (1,) orbit 6 case 0 char-zero nonzero norm list sha256 06c0ba77957eaf8f1eb2a01cbf2c3c1296e4f99bb855af00a55e08927cbe5080
+two-origin-exact orbits 2 covered 7 matrix check PASS

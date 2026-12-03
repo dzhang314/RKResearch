@@ -1,0 +1,2 @@
+shift 1 Bézout: [18, 19, 19, 16, 17, 17] ; integer target 14450688 g^7 times degrees 3 and 12; six original coefficient rows exact.
+shift 2 Bézout: [17, 17, 17, 16, 16, 16] ; integer target 22759833600 g^7 times degrees 3 and 12; six original coefficient rows exact.

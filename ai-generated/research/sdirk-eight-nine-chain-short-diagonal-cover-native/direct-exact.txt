@@ -1,0 +1,8 @@
+ratio 1 : six undivided integer coefficient rows and exact g^7 f3 f12 factorization, no division by a specialization.
+ratio 1 degree 3 Sturm variations at -infinity, zero, +infinity: [3, 3, 0]
+ratio 1 degree 12 Sturm variations at -infinity, zero, +infinity: [9, 9, 3]
+ratio 2 : six undivided integer coefficient rows and exact g^7 f3 f12 factorization, no division by a specialization.
+ratio 2 degree 3 Sturm variations at -infinity, zero, +infinity: [3, 3, 0]
+ratio 2 degree 12 Sturm variations at -infinity, zero, +infinity: [9, 9, 3]
+1080 literal original mono-head elementary integrals agree with all specialized integer tables.
+All six pairwise GCDs constant; eighteen distinct positive real roots in the conditional union, no negative or zero roots. No existence asserted.

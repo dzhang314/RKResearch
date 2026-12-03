@@ -1,0 +1,4 @@
+Embedding 1: 14 causal old rows, ranks 4/5/7 and 14-column decoder; 595+400 measured/appended profiles and strict size-nine failure.
+Embedding 1: three true grade-seven/eight/nine marks span B7 P2; original degree-nine coefficient live.
+Embedding 2: 14 causal old rows, ranks 4/5/7 and 14-column decoder; 595+400 measured/appended profiles and strict size-nine failure.
+Embedding 2: three true grade-seven/eight/nine marks span B7 P2; original degree-nine coefficient live.

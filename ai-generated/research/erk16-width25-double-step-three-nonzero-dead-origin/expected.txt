@@ -1,0 +1,4 @@
+exact unit-weight Legendre, seven weighted moments and degree-seven pencil PASS
+exact middle eliminants (65,30)/(35,30), denominator units PASS
+mod103 last-axis projection 665/455 gcd H^5 PASS
+mod103 degree-seven factors [3, 4] split degree 12 ordered geometric triples 210 PASS

@@ -1,0 +1,17 @@
+dirk-one-indicator-one-local-mask-fifth-rank-obstruction 6
+dirk-two-indicator-mask-one-fifth-direction-obstruction 4
+dirk14-width-nineteen-full-eleven-dispatch 8
+dirk14-m6-one-two-zero-bw-escaping-fourth-complete 6
+dirk14-m6-invariant-fourth-two-nonzero-core-clocks 6
+dirk14-m6-one-two-live-q-gram-single-exception 6
+dirk14-m6-one-two-zero-bw-actual-core-class-exclusion 5
+dirk14-m6-original-zero-numerical-pools-complete 5
+dirk14-m6-one-two-live-bw-saturated-nonlocal-complete 7
+dirk14-m6-one-two-eleven-head-rational-pool-profile 6
+dirk14-m6-one-two-eleven-head-low-anomaly-exits 6
+Verified 11 direct mathematical endpoint manifests and all entries.
+The exact cubic/quartic primitive determinant is a^3 b^3 (a-b)^3 / 120.
+dirk-two-indicator-mask-one-fifth-direction-obstruction 4
+Verified 1 direct mathematical endpoint manifests and all entries.
+True first-row primitives, scaled distinct-clock minor, and repeated-clock minor verified.
+Original real M6 (1,2): zero numerical ordinary head pools excluded.

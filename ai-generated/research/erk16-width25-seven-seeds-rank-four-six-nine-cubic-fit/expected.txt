@@ -1,0 +1,2 @@
+exact QQ fixed projections (degree, gcd degree) [(400, 400), (400, 200), (400, 80)] primitive gcd a^80
+103 fixed projection degrees 400/400/400 and gcd a^80

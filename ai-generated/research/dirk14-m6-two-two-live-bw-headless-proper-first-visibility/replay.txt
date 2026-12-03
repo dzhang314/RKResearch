@@ -1,0 +1,5 @@
+dirk14-m6-original-low-core-exits 8
+dirk14-m6-two-two-live-bw-gram-formal-clean-profile 6
+Verified 2 direct mathematical endpoint manifests and all entries.
+154 exact nonmonotone head sets for the actual at-most-quadratic matching multiplier.
+24 exact literal signed group interleavings: there is an actual prior supported match, not a physical fold.

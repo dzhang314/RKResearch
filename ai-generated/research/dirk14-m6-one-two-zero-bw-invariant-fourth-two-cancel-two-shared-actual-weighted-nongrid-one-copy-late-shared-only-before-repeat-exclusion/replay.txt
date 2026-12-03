@@ -1,0 +1,10 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-one-copy-late-ingress 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-one-copy-late-repeat-before-sixth-exclusion 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-proper-both-mismatch-class-reverse-tail 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-one-exterior-four-proper-rank 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-five-proper-one-exterior-rank 6
+Verified 5 direct mathematical endpoint manifests and all entries.
+202751 1 actual shared-only raws; 6 proper subsets; fixed linear-pivot product 124798 ; complete bidegree rank 90
+202751 2 actual shared-only raws; 15 proper subsets; fixed linear-pivot product 142168 ; complete bidegree rank 30
+202987 1 actual shared-only raws; 6 proper subsets; fixed linear-pivot product 139083 ; complete bidegree rank 90
+202987 2 actual shared-only raws; 15 proper subsets; fixed linear-pivot product 95297 ; complete bidegree rank 30

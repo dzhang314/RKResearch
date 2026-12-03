@@ -1,0 +1,8 @@
+Old rank-three lower moment pivot: [2.21344468073e-14 +/- 3.80e-26]
+Required denominator pole and coprime lower numerator at the pole: [0.880444211327 +/- 2.78e-13] [121.965655429 +/- 1.17e-11]
+Three-moment Hankel pivot: [1.81480981097e-16 +/- 4.74e-28]
+L0 and L1 constant/linear/quadratic coefficients:
+['[0.298073695083 +/- 2.39e-13]', '[1.65364037368 +/- 1.99e-13]', '[-2.60886301873 +/- 3.58e-12]']
+['[0.218233051531 +/- 3.17e-13]', '[0.945371487582 +/- 3.41e-13]', '[-1.54440693662 +/- 1.56e-12]']
+Nonzero Sylvester determinant: [0.00495536106476 +/- 3.52e-16]
+No common first raw reflected clock, irrespective of the remaining actual nodes or either mass split.

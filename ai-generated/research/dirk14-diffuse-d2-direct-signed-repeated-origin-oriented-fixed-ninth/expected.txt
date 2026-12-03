@@ -1,0 +1,7 @@
+All 14 physical scalar shares live with magnitude > .000035; 13 numerical sites in [0,1] with gaps > .009.
+All 14 original scalar and 10 marked cardinal moments; scalar order-15 defect sign: 1
+All 80 literal signed raw row comparisons replay on the certified moved old orientation.
+True projected old orientation; both literal weighted input squares and the three-site allocation pivot are live.
+Every one of the three literal ninth low squares is live and passes its nine original raw reads.
+All three independent scalar-six residuals are strictly positive; all projective H residuals are strictly negative.
+The exact paired high relation is re-enclosed; this excludes a projected ninth only at the fixed oriented eight.

@@ -1,0 +1,2 @@
+Original second-row compatibility: exact resultant and both full quotient gcds, including the leading-degree-drop branch.
+Original third-row marked remainder: exactly 4(15x-4)(z-1)^2(z-x)(z-y)/(3z).

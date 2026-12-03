@@ -1,0 +1,15 @@
+PASS 01234 two first advances, reversed-order discrepancy, zero intercepts and nonzero 2x2 determinant
+PASS 01243 two first advances, reversed-order discrepancy, zero intercepts and nonzero 2x2 determinant
+PASS 01423 two first advances, reversed-order discrepancy, zero intercepts and nonzero 2x2 determinant
+PASS 02134 two first advances, reversed-order discrepancy, zero intercepts and nonzero 2x2 determinant
+PASS 02143 two first advances, reversed-order discrepancy, zero intercepts and nonzero 2x2 determinant
+PASS 02314 two first advances, reversed-order discrepancy, zero intercepts and nonzero 2x2 determinant
+PASS 02341 two first advances, reversed-order discrepancy, zero intercepts and nonzero 2x2 determinant
+PASS 02413 two first advances, reversed-order discrepancy, zero intercepts and nonzero 2x2 determinant
+PASS 02431 two first advances, reversed-order discrepancy, zero intercepts and nonzero 2x2 determinant
+PASS 04123 two first advances, reversed-order discrepancy, zero intercepts and nonzero 2x2 determinant
+PASS 04213 two first advances, reversed-order discrepancy, zero intercepts and nonzero 2x2 determinant
+PASS 04231 two first advances, reversed-order discrepancy, zero intercepts and nonzero 2x2 determinant
+PASS 40123 two first advances, reversed-order discrepancy, zero intercepts and nonzero 2x2 determinant
+PASS 40213 two first advances, reversed-order discrepancy, zero intercepts and nonzero 2x2 determinant
+PASS 40231 two first advances, reversed-order discrepancy, zero intercepts and nonzero 2x2 determinant

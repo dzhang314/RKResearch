@@ -1,0 +1,8 @@
+all pure tests with at most five live rows; original dead-product ranks: (3,0),(3,1),(4,0)
+signed exterior support controls: square through degree ten and both anchored degree-eleven tests
+unique monic degree-five Lobatto nodal polynomial from the actual endpoint moments
+Lobatto7: exact orthogonality through degree four and five disjoint simple interior roots
+F11 fibre 0 -1 : all 20 ordered interior-node ratios separated by > 1/100
+F11 fibre 0 1 : opposite-sign nonzero contacts; no real rescaling puts both in (0,1)
+F11 fibre 1 -1 : all 20 ordered interior-node ratios separated by > 1/100
+F11 fibre 1 1 : opposite-sign nonzero contacts; no real rescaling puts both in (0,1)

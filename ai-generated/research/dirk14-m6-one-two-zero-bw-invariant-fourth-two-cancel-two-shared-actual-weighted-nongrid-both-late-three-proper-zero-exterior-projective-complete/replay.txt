@@ -1,0 +1,10 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-five-proper-one-exterior-rank 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-one-exterior-four-proper-rank 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-two-proper-complete 5
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-two-exterior-ingress 7
+dirk14-m6-one-two-live-q-gram-single-exception 6
+Verified 5 direct mathematical endpoint manifests and all entries.
+202751 60 five-subset/three-subset placements; primitive and quadratic guard products 106886 4034
+202751 base rank 119; compressed added rank 301; exact 1848 lower rank of 1950, boundary dimension 102
+202987 60 five-subset/three-subset placements; primitive and quadratic guard products 19420 180833
+202987 base rank 119; compressed added rank 301; exact 1848 lower rank of 1950, boundary dimension 102

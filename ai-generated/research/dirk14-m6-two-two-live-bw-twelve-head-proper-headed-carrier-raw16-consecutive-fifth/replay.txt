@@ -1,0 +1,9 @@
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-consecutive-fourth 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-raw13-active-gap 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-raw13-pure-scale-exclusion 8
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-raw13-repeat-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-raw13-unit-exclusion 8
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-retained-root-tail 6
+Verified 6 direct mathematical endpoint manifests and all entries.
+Original inverse pivot18, literal terminal19 retained; first five actual detections are 17,16,15,14,13.
+No pure, unit, or formal repeat at raw13 in this q=2 chart. No fifth-diagonal conclusion.

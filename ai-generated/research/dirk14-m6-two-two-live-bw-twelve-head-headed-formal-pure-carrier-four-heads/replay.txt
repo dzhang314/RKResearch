@@ -1,0 +1,7 @@
+dirk14-m6-two-two-live-bw-twelve-head-headed-formal-pure-carrier-prefix 6
+dirk14-m6-two-two-live-bw-escaping-twelve-head-headed-formal-leakage-anomaly 6
+dirk14-m6-two-two-live-bw-twelve-head-nonformal-shared-forward-four-heads 6
+dirk14-m6-two-two-live-bw-twelve-head-nonformal-shared-five-inverse-heads 7
+dirk14-m6-two-two-live-bw-twelve-head-nonformal-shared-four-inverse-poles 8
+Verified 5 direct mathematical endpoint manifests and all entries.
+Five actual placements in each orientation, and all six early rank-two returns require fewer than five nonzero labels.

@@ -1,0 +1,4 @@
+Every already-used clock is excluded for a seventh row by the literal blind quartic or by an already-full same-clock feature space.
+An erased-weight fresh receiver has S=0 by the same undivided quartic and violates preanchor feature independence.
+The only separated physical scalar pole is z=(x+1)/2, where its actual quintic primitive is nonzero in both embeddings.
+After the unique numeric and marked tap solve, the original A(XS) residual is 5 z^3 (z-1)(z-x)(z-y)^3 / (288 (z-y/2)^2).

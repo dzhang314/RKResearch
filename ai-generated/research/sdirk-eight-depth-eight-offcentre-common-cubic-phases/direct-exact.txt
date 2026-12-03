@@ -1,0 +1,3 @@
+Original 3x4 cofactors and three residual Hankel identities confirmed with fixed nonzero rational prefactors at 416 full integer sections.
+Ten original x-resultants independently reconstructed from padded integer Sylvester determinants via exact falling-factorial interpolation.
+The four complete original diagonal gcds and the retained 3x=2 section agree coefficient by coefficient; no modular zero used.

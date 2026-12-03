@@ -1,0 +1,6 @@
+All original 3x4 coefficient cofactors: common primitive g^2 (3x-2) H_{7,3} chi_{4,4}.
+Residual rank-drop x-resultant g-degrees [94, 88, 88] ; exact common g^22, so no strict rank loss off the retained multiplier.
+On coefficient rank three: Hankel x-resultant degrees [328, 316, 310] ; exact common g^76 G54^2 G72.
+Vanishing one-head H: x-resultant degrees [222, 324] ; common g^24 G72. Vanishing quartic chi: degrees [204, 249] ; common g^18 G150.
+Retained line 3x=2 has diagonal cover G42; the independently paid second-singleton feed excludes that line. G42,G54,G72,G150 primitive irreducible over Q.
+Every physical point is covered by G54,G72 or G150 after the feed guard, without deriving a universally vanishing Legendre quartic.

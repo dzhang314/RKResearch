@@ -1,0 +1,5 @@
+degree 42 negative and positive distinct real roots: 0 16
+degree 54 negative and positive distinct real roots: 0 8
+degree 72 negative and positive distinct real roots: 0 14
+degree 150 negative and positive distinct real roots: 1 41
+After the physical 3x != 2 guard: 64 surviving necessary real diagonal values, one negative and 63 positive; no feasibility assertion.

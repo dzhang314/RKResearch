@@ -1,0 +1,4 @@
+7 exact beta moments; 6 disjoint sign boxes + midpoint = all 7 Jacobi roots
+fixed endpoint 1 distinct; exactly 8 candidate reflected clocks
+168 exact stopped tests: 78 positive and 90 negative
+every modulus strictly exceeds 9/10000000 for monic Q

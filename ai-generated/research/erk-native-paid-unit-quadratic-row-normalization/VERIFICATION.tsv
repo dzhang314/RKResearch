@@ -1,0 +1,3 @@
+order	module	command	expected
+1	RKPaidReverseUnitQuadraticRows	lean -j1 -M2200 -o RKPaidReverseUnitQuadraticRows.olean RKPaidReverseUnitQuadraticRows.lean	RKPaidReverseUnitQuadraticRows.expected.txt
+2	AuditPaidReverseUnitQuadraticRows	lean -j1 -M2200 AuditPaidReverseUnitQuadraticRows.lean	AuditPaidReverseUnitQuadraticRows.expected.txt

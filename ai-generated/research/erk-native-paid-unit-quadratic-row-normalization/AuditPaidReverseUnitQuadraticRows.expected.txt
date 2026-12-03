@@ -1,0 +1,3 @@
+'RKResearch.Certified.Graded.Reverse.UnitQuadratic.Paid.reduce_reverse_rows_paid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

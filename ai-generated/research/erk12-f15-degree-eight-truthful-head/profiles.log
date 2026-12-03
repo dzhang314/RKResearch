@@ -1,0 +1,6 @@
+graft physical ranks [8, 11, 15] safe delay ranks [2, 3, 4] all grade-seven delay rank 4
+graft safe discrepancy zero through 9; safe size-10 exact cardinal support count 142 , rank 1
+graft true h first safe high response at grade 7 ; true eligible discrepancy ranks [2, 4]
+multisets physical ranks [8, 11, 15] safe delay ranks [2, 3, 4] all grade-seven delay rank 4
+multisets safe discrepancy zero through 9; safe size-10 exact cardinal support count 142 , rank 1
+multisets true h first safe high response at grade 7 ; true eligible discrepancy ranks [2, 4]

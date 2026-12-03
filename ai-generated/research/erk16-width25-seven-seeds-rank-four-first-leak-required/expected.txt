@@ -1,0 +1,5 @@
+independent outer fibres: 105 missing-root pairs, no quartic fit
+full pencil projection degree 788, eight pairs, 120 pair-rank tests
+dependent full pencil, missing-factor allocations [420, 1260]
+one nonouter escape projected gcds A6^10, 1, 1
+double escape with at most one outer: 14400 exact A6-grid ranks

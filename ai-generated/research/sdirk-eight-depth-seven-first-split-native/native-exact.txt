@@ -1,0 +1,29 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+RKCert/ReviewedNative/GradedProducts.lean:21:37: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+'RKResearch.Certified.Graded.zero_from_coordinate_pivots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.RearRead.clean_volterra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.RearRead.detect_signed_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.RearRead.TwinWindow.active_pivot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.RearRead.TwinWindow.global_fourth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.RearRead.TwinWindow.next_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.RearRead.fifth_feed_clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.RearRead.fourth_feed_clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.FiveFortyTwo.no_four_six_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.FiveFortyTwo.no_four_five_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.FiveFortyTwo.no_singleton_first' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.FiveFortyTwo.first_height_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

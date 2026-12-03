@@ -1,0 +1,3 @@
+literal signed twin windows: 1567 zero-sum incompatible pairs: 62 silent carrier/receiver: 730
+one absent donor tap: 562 zero carrier shift: 43 off-law quartic witnesses: 775
+original seven-height graphs retained all edges under both retimings: 800

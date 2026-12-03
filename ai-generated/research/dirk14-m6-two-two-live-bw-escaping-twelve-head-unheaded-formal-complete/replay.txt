@@ -1,0 +1,11 @@
+dirk14-m6-two-two-live-bw-escaping-twelve-head-headless-grade-nine-exit 6
+dirk14-m6-two-two-live-bw-escaping-twelve-head-headless-remaining-placements 6
+dirk14-m6-two-two-live-bw-twelve-head-unheaded-shared-origin-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-nonformal-shared-four-poles-bilateral-exclusion 10
+dirk14-m6-two-two-live-bw-twelve-head-formal-pole-two-sided-early-mark 6
+dirk14-m6-two-two-live-bw-twelve-head-formal-pole-shared-four-four-bilateral 10
+dirk14-m6-two-two-live-bw-twelve-head-formal-pole-distinct-d-four-four 6
+dirk14-m6-two-two-live-bw-twelve-head-formal-pole-mixed-marker-bilateral 10
+Verified 8 direct mathematical endpoint manifests and all entries.
+Physical split: terminal, origin, proper nonformal, proper formal.
+Proper formal: (4,4) shared/different d, plus all fifteen other ordered marker pairs. No original headless proper formal clean remains in the escaping twelve-head scope.

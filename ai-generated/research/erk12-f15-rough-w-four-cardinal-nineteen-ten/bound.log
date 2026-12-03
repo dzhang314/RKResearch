@@ -1,0 +1,4 @@
+three original exact low gates; radius 1e-94, outward move < 1e-141, Lipschitz < 1e-61
+twelve distinct real labels, separation >.009; all required physical pivots >1e-11
+actual paired independence delta / rho K9 [-1.02292341606572554e-8 +/- 1.67e-26] [2.07990160810342048e-11 +/- 4.54e-29]
+true visible higher raw w amplitude [2.94527174718834308e-14 +/- 5.00e-32] ; first incompatible extra safe read C(L2) [8.98715686785109968e-9 +/- 4.08e-27]

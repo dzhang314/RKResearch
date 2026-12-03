@@ -1,0 +1,11 @@
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-consecutive-fifth-equations 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-consecutive-zero-diagonals-exclusion 8
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-consecutive-zero-fifth-diagonal-exclusion 9
+dirk14-m6-two-two-live-bw-twelve-head-headed-five-exterior-reads 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-fifth-diagonal-nonzero 6
+Verified 5 direct mathematical endpoint manifests and all entries.
+Universal exact fifth clock: the cleared elimination is K2 squared; nonzero epsilon forces M=Q=0.
+The three full projections have joint primitive gcd (x^2-3x+1)*J; J bidegree (23,9) has unit coefficient content in omega.
+The golden quadratic is excluded: after the forbidden omega=0 or v=y, its original-field moment determinant is nonzero.
+Relative norm witness x=3 modulo 101: full degree nine, all denominators are units, and the original 5-by-5 determinant is a unit.
+Finitely many actual prior scalar histories; no existence, global branch exclusion, or width improvement claimed.

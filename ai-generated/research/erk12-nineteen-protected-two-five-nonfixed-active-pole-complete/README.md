@@ -34,7 +34,11 @@ a sign of individual signed scores.
 The [literal ninth-position ingress](../erk12-nineteen-protected-two-five-nonfixed-active-pole-ninth/README.md)
 says the first fourth-dirty \(u\) and second clean
 \(q\) occupy rows 7 and 8 in either order, before
-\(j\). Its last ninth-position possibility is ruled
+\(j\). In q-first the [varying-dirty zero-initializer guard](../erk12-nineteen-two-layer-fourth-dirty-zero-dirty-peer/README.md)
+is needed before treating the fourth \(v\)-clock as nonzero;
+it includes the actual early \(j=9,10,11\) possibilities
+without assuming two or three new clean rows in their place.
+Its last ninth-position possibility is ruled
 out by the
 [actual clean10 test](../erk12-nineteen-protected-two-five-nonfixed-active-pole-third-clean/README.md).
 Thus the whole remaining chronology is the following

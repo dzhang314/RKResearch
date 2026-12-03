@@ -195,8 +195,16 @@ in \(f\), without dividing by it.
 
 ## 4. Physical \(q7,u8,j9\): only the fourth-block pole can survive
 
-Now \(a=z\) by the actual row-7 inlet. As the
-\(p\) and \(s_{\rm clock}=q\) fibres have a clean
+Now \(a=z\) by the actual row-7 inlet. Before the
+four-nonzero-donor formulas, use the
+[varying-dirty zero-initializer proof](../erk12-nineteen-two-layer-fourth-dirty-zero-dirty-peer/README.md)
+to rule out \(r=0\). At this point §1 already places
+\(u,q\) at 7/8 before the unique extra peer; the proof
+uses precisely that placement, the varying dirty pair
+from the original census, and the grade-seven forward
+flag. It does not assume a clean10/11 that could be the
+extra peer, or use any of the following formulas.
+As the \(p\) and \(s_{\rm clock}=q\) fibres have a clean
 nonterminal, the pole can be only \(e=1\) or \(e=r\).
 The \(u\)-initializer now has the earlier actual
 \(q\)-mate at \(z\) so its \(v\)-amplitude \(V=v_u/v_3\)

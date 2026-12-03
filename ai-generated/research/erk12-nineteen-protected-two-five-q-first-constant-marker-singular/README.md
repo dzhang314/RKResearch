@@ -22,8 +22,14 @@ blocks are the actual singleton axes of the two-layer core.
 There is no additional later dirty peer.
 With \(t=c_3\ne0\), normalize by \(t\) and by the usual \(v_3\ne0\)
 as in the [literal q-first calibrations](../erk12-nineteen-protected-two-five-nonfixed-active-pole-ninth/README.md).
-Here \(z=c_6/t\) and \(r=c_8/t\) are distinct and neither is
-\(0,1,2\). The first actual nonzero clean is physical5 at 2,
+Here \(z=c_6/t\notin\{0,1,2\}\) and \(r=c_8/t\) is
+distinct from \(1,2,z\) by the actual \(v\)-block labels.
+The [fourth-dirty zero-rank proof](../erk12-nineteen-two-layer-fourth-dirty-zero-rank-exit/README.md)
+rules out \(r=0\) **before** the four-nonzero-donor
+calculation: actual 9,10,11 are distinct new nonzero
+clean labels by the singleton census, and its homogeneous
+marker test allows a constant or affine marker.
+The first actual nonzero clean is physical5 at 2,
 and the next is physical7 at \(z\). Indeed the stated physical7
 scalar donor set \(0,1,2,z\) is the same in this singleton chart,
 and the literal residual in that proof is a nonzero constant

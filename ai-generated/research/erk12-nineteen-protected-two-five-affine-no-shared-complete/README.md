@@ -53,7 +53,13 @@ does not impose positivity of any ordinary weight.
 
 ## 2. Complete nonconstant q-first dispatch
 
-The original q-first calibration uses the real physical donors,
+Before the original q-first repeat calculation, the
+[fourth-dirty zero-rank proof](../erk12-nineteen-two-layer-fourth-dirty-zero-rank-exit/README.md)
+rules out \(r=c_8/c_3=0\) using the **distinct** actual
+nonzero clean labels of physical 9, 10, 11 from the
+singleton census. No same-clock dirty/clean repeat is
+assumed in this preliminary guard.
+The original q-first calibration then uses the real physical donors,
 with clean9 at the clock \(r\) of dirty8, not an identification
 of the two stage vectors. The remaining signed early
 specializations are exactly as follows.

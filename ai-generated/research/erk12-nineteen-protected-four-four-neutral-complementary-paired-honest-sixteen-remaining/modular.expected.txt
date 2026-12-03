@@ -1,0 +1,1 @@
+479 coprime ordered tuples 120 120 120 120 products over nonzero resultants 90 388 230 446

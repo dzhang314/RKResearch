@@ -1,0 +1,6 @@
+shift 1 : original balanced integral M; three true marked stamps and both clock identities exact in Q[g,Y].
+Two original six-root integrals and all 24 signed determinant permutations, 11 polynomial rows, and integer nonzero target checked.
+shift 2 : original balanced integral M; three true marked stamps and both clock identities exact in Q[g,Y].
+Two original six-root integrals and all 24 signed determinant permutations, 11 polynomial rows, and integer nonzero target checked.
+Both loss shifts impossible for an ordinary lost head accompanied by pointwise b D2=0. No assertion of general head nonloss.
+Decompressed certificate SHA256: 0967cd4361d4291d278ecd3013651f61d31dc7238195fd7479ddfcc4de8e5765

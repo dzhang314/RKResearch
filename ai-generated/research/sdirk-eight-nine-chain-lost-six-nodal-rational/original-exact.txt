@@ -1,0 +1,7 @@
+phase 1 quadratic spacing elimination bidegree (18, 8) positive integral content 112
+11 original integer coefficient rows; multiplier maximum degree/bits 88 230 ; target degree/bits 94 242
+original target coprime to product of degree-3 and degree-12 factors; integer Bézout scalar bits 1710
+phase 2 quadratic spacing elimination bidegree (18, 8) positive integral content 112
+11 original integer coefficient rows; multiplier maximum degree/bits 87 206 ; target degree/bits 94 222
+original target coprime to product of degree-3 and degree-12 factors; integer Bézout scalar bits 1558
+Both exact original witnesses checked without a degree-drop restriction. Decompressed SHA256: 0967cd4361d4291d278ecd3013651f61d31dc7238195fd7479ddfcc4de8e5765

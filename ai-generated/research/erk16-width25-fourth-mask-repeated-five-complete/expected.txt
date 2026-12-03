@@ -1,0 +1,5 @@
+both 10
+forward only 2
+last zero 1
+reverse only 1
+shared outer 1

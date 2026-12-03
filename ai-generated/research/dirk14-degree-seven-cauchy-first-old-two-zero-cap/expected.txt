@@ -1,0 +1,3 @@
+Original normalized print minors yield the exact guarded pole relation; the same-clock case is incompatible.
+Undivided original-pilot homogenization reduces to a square with only the quadratic exceptional factor.
+Both exceptional real embeddings pay the dropped leading coefficient but fail the exact original pilot 9/400.

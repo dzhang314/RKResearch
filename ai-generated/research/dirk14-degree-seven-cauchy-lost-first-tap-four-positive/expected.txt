@@ -1,0 +1,2 @@
+Embedding -1: five literal causal rows including origin; zero first tap, two live later taps, all scalar and both raw marked actions.
+Embedding +1: five literal causal rows including origin; zero first tap, two live later taps, all scalar and both raw marked actions.

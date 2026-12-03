@@ -1,0 +1,3 @@
+five true moment weights and signed defects [43, 44, 5, 42, 83] [61, 91, 47, 20, 79] ; actual pair sum 32
+original weighted cubic/monic quartic, normalized moments and affine masses: 23 finite identities
+pair sum f980eb208ab50fdabf89aa169aad495eefd481c6fd57af02cb963835d1d2c09a ; five biases c87b7ed67ab71617 b9ec6c1d251c421f 817feb8fb948ecb8 69112d5d1f7265c3 35fde1ad3376f024 ; five slopes 1c5dc88f1130b514 304a828d3205dfe0 24fda52e467876ed 7bb9dfa7b765ad27 7a26fc462e1671d9

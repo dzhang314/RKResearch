@@ -1,0 +1,9 @@
+dirk14-m6-one-two-live-bw-saturated-invariant-no-headed-pole-exclusion 6
+dirk14-m6-one-two-live-bw-saturated-invariant-proper-headless-ordinary-live-pole-exclusion 6
+dirk-compensated-reverse-weighted-third-zero-diagonal 4
+dirk-compensated-reverse-weighted-fourth-cardinal-exclusion 6
+dirk14-m6-one-two-live-bw-affine-h2-charged-zero-seventh-exclusion 6
+Verified 5 direct mathematical endpoint manifests and all entries.
+The exact four-node cardinal coefficients and the anchored degree debit agree.
+Low reciprocal moments: exact degree-two pair sum 3UV-(U+V)^2, strictly negative.
+Later charged-zero actual diagonal pair -v/6 and -6v/35 differs by nonzero v/210.

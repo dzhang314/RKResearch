@@ -1,0 +1,14 @@
+dirk14-m6-one-two-original-three-carrier-retained-data 6
+dirk14-m6-one-two-original-three-carrier-off-pole-charged-exclusion 6
+dirk14-m6-one-two-live-bw-all-head-count-profiles 6
+dirk14-m6-one-two-original-saturated-complete 6
+dirk14-m6-one-two-live-bw-saturated-invariant-proper-headless-pure-sixth-repeat-seventh-exclusion 6
+dirk14-m6-one-two-live-bw-saturated-invariant-proper-headless-late-pure-after-repeat-exclusion 6
+dirk14-m6-one-two-live-bw-saturated-invariant-headed-proper-pole-ordinary-first-exclusion 6
+dirk14-m6-one-two-live-bw-saturated-invariant-proper-headless-pure-sixth-clean-or-unit-exclusion 6
+dirk14-m6-one-two-live-bw-saturated-invariant-headed-unit-pole-exclusion 6
+dirk14-m6-one-two-live-bw-local-saturated-nonzero-square-first-repeat-seventh-exclusion 6
+Verified 10 direct mathematical endpoint manifests and all entries.
+All six paid dimensions: the literal S(zeta) term survives fresh weighted and pure Cauchy fits, even at w=zeta.
+Canonical previous exact fit/shift receipt: dirk14-m6-one-two-original-three-carrier-off-pole-charged-exclusion
+Canonical previous exact fit/shift receipt: dirk14-m6-one-two-live-bw-saturated-invariant-proper-headless-late-pure-after-repeat-exclusion

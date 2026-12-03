@@ -1,0 +1,1 @@
+B splitting degree 4 all three reducible-pencil gates [420, 140, 140]

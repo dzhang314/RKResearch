@@ -1,0 +1,26 @@
+RKCert.ReverseTwoNode.Paid.head_second.{u_1} {K : Type u_1} [Field K] (pay : RKCert.ReverseTwoNode.Paid.Units K)
+  {t u h g q l k e : K} (ht : t ≠ 0) (hu : u ≠ 0) (htu : u ≠ t) (hh : h ≠ 0)
+  (hg : g = RKCert.ReverseTwoNode.Paid.gain t u * h) (hc : q + l * t = t ^ 2) (hz : k + e * t = 0)
+  (h3 : t ^ 2 * (u * h / 2 + 2 * g) = u ^ 3 * h / 4 + (q + l * u) * g)
+  (h4 : RKCert.ReverseTwoNode.Paid.gain t t * (u * h / 2 + 2 * g) = (k + e * u) * g) :
+  3 * t - 2 * u ≠ 0 ∧
+    g ≠ 0 ∧ e = RKCert.ReverseTwoNode.Paid.slope t u ∧ l = RKCert.ReverseTwoNode.Paid.slope t u * (u - t)
+RKCert.ReverseTwoNode.Paid.two_node_step.{u_1} {K : Type u_1} [Field K] (pay : RKCert.ReverseTwoNode.Paid.Units K)
+  {t u x h g T S : K} (ht : t ≠ 0) (hu : u ≠ 0) (htu : u ≠ t) (hd : 3 * t - 2 * u ≠ 0) (h1 : T + S = x * h / 2 + 2 * g)
+  (h2 : t * T + u * S = x ^ 2 * h / 3 + 4 * t / 3 * g)
+  (h3 : t ^ 2 * T + u ^ 2 * S = x ^ 3 * h / 4 + (t ^ 2 + RKCert.ReverseTwoNode.Paid.slope t u * (u - t) * (x - t)) * g)
+  (h4 :
+    RKCert.ReverseTwoNode.Paid.gain t t * T + RKCert.ReverseTwoNode.Paid.gain t u * S =
+      RKCert.ReverseTwoNode.Paid.slope t u * (x - t) * g)
+  (h5 : x = u → (u - t) * RKCert.ReverseTwoNode.Paid.gain t u * S = 0) :
+  g = RKCert.ReverseTwoNode.Paid.gain t x * h ∧ x * (x - t) * (x - u) * h = 0
+RKResearch.Certified.Graded.Reverse.TwoNode.two_node_confinement_paid.{u_1} {K : Type u_1} [Field K] {s : ℕ}
+  (pay : RKCert.ReverseTwoNode.Paid.Units K) (ord : Fin s ≃ Fin s) (N : (Fin s → K) →ₗ[K] Fin s → K)
+  (hN : RKResearch.Certified.Graded.Causal ord N) (y h g : Fin s → K)
+  (r : RKResearch.Certified.Graded.Reverse.TwoNode.TwoNodeRows N y h g) (hz : ∀ (i : Fin s), y i = 0 → h i = 0)
+  (hmany : ∀ (t u : K), ∃ i, h i ≠ 0 ∧ y i ≠ t ∧ y i ≠ u) : False
+'RKCert.ReverseTwoNode.Paid.head_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.ReverseTwoNode.Paid.two_node_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.Reverse.TwoNode.two_node_confinement_paid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

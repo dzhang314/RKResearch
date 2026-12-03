@@ -1,0 +1,9 @@
+dirk14-m6-one-two-live-bw-local-cubic-last-support 8
+dirk14-m6-one-two-live-bw-local-cubic-support-fibres 6
+dirk14-m6-one-two-live-bw-all-head-count-profiles 6
+dirk14-m6-one-two-live-q-gram-single-exception 6
+dirk14-m6-invariant-fourth-two-nonzero-core-clocks 6
+dirk-one-indicator-one-local-mask-fifth-rank-obstruction 6
+dirk-one-aggregate-indicator-one-local-line-fifth-rank-obstruction 6
+Exact multi-row indicator replay matched.
+Original real M6 (1,2) local invariant fourth excluded at fifth rank three.

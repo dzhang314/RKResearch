@@ -1,0 +1,9 @@
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-consecutive-fifth 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-retained-root-tail 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-fifth-zero-y-consecutive-sixth-ingress 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-consecutive-zero-fifth-diagonal-exclusion 9
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-zero-fifth-raw12-unit-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-raw12-formal-repeat-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-zero-fifth-raw12-pure-exclusion 6
+Verified 7 direct mathematical endpoint manifests and all entries.
+Under a zero fifth diagonal each of the four actual raw12 alternatives has its own pinned exclusion.

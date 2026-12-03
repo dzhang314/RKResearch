@@ -1,0 +1,1 @@
+prime 103 split degree 4, two-right / missing-left / missing-right 245 2100 2520 all nonzero

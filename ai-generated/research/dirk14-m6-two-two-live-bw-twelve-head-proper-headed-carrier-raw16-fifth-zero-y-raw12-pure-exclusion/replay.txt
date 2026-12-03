@@ -1,0 +1,9 @@
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-consecutive-fifth-equations 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-raw13-pure-scale-exclusion 8
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-retained-root-tail 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-shared-four-amplitudes 6
+Verified 4 direct mathematical endpoint manifests and all entries.
+Actual pure fourth/diagonal charge rows: affine determinant numerator bidegree 23/10.
+Its exact divisor identity uses only guarded x, omega, u−x, u−y, v−x factors.
+Zero measured p5 read gives an actual causal adjacent swap; nonzero read is impossible by the true charge.
+Original literal pure raw12 excluded only with the zero fifth diagonal and zero y-tap guards.

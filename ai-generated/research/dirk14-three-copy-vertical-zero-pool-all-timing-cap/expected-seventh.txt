@@ -1,0 +1,1 @@
+Two original undivided seventh equations give the exact collision factor, uniformly in r,u.

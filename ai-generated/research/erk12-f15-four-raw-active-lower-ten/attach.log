@@ -1,0 +1,5 @@
+19 strict distinct rows: physical 15+4, separate true e contact, no fold
+raw clocks [0.640467280017041846 +/- 2.26e-19] [0.760311520011361231 +/- 4.84e-19] [0.400000000000000000 +/- 3e-23] 1.00000000000000000
+all raw ordinary masses live [-18.6234735467938769 +/- 4.55e-17] [3.61310061615826355 +/- 4.07e-18] [0.142857142857142857 +/- 1.43e-19] [0.0304016131710229964 +/- 2.55e-20]
+actual e adjoint defect [-0.0257142857142857143 +/- 1.43e-20] ; true e tap from the second receiver [1.210852303578441 +/- 4.62e-16]
+12 scalar moments; all original pure marks (4 low, 3 high per mode); two exact cost-three lower adjoints

@@ -1,0 +1,3 @@
+All fourth contacts: original undivided square, exact live polar, and distinct erased divisor guards.
+Live fourth: same raw two-by-two sixth determinant excludes every separated receiver irrespective of its weight.
+Erased fourth: original raw sixth determinant modulo C=0 uses only previously guarded physical factors.

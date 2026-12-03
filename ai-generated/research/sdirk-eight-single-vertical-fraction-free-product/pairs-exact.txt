@@ -1,0 +1,12 @@
+1 1009 degree 96 square numerator 7fbac243b70432cb14 nodal numerator c52f162f13c8afef6e seven-controls-and-both f9eecd38d9c754473f all-21 product unit f406c6339f5b89c62b inverse c7d90f66e2e9869115
+  four normalized original clocks and both final residuals match every coefficient of the earlier independent calculation.
+2 1009 degree 84 square numerator 34f9828b9137cd4948 nodal numerator 257a3fc599f0f5bc50 seven-controls-and-both 0170b9b9d58b014558 all-21 product unit c4e70cad06bec7f90d inverse 80dee2c17de0c8487b
+  four normalized original clocks and both final residuals match every coefficient of the earlier independent calculation.
+1 1013 degree 96 square numerator 95212bd05a3c48ef52 nodal numerator 0ddc3ff99570f94128 seven-controls-and-both 67bfa0bd52588ae74e all-21 product unit 1b77e2e40ac79ffc48 inverse ef97271980343870cf
+  four normalized original clocks and both final residuals match every coefficient of the earlier independent calculation.
+2 1013 degree 84 square numerator ec9116e23e9a215c19 nodal numerator e1f57bd6db0a3eba6a seven-controls-and-both 6be1554e5b01af3928 all-21 product unit 64660bcd3fd0de6c44 inverse 1ff0ebb8ab655926d3
+  four normalized original clocks and both final residuals match every coefficient of the earlier independent calculation.
+1 1033 degree 96 square numerator 5d0b7adf4255cba4ba nodal numerator 300a137e554835a28e seven-controls-and-both 3c58f4ce5f77ca5243 all-21 product unit 40d1714ff8a0b5bab4 inverse 277417c02abca7a039
+  four normalized original clocks and both final residuals match every coefficient of the earlier independent calculation.
+2 1033 degree 84 square numerator 109ae1311889efaada nodal numerator e28289d3fdda0b7537 seven-controls-and-both de4d8f7405ecd553f1 all-21 product unit e09d31fe6a72c802b2 inverse 21424efc57eac09630
+  four normalized original clocks and both final residuals match every coefficient of the earlier independent calculation.

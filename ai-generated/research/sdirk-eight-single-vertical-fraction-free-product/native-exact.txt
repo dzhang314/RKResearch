@@ -1,0 +1,16 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'RKResearch.Certified.Graded.ScalarFibreReduction.Projective.linear_solve' depends on axioms: [propext]
+'RKResearch.Certified.Graded.ScalarFibreReduction.Projective.ne_zero_on_fibre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.IntegerPolyRootReplay.Packing.ProductUnit.on_entire_fibre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.VerticalSexticProjection.One.projectiveProductCertificate' depends on axioms: [propext]
+'RKResearch.Certified.Graded.VerticalSexticProjection.One.entire_projective_product_isUnit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.VerticalSexticProjection.Two.projectiveProductCertificate' depends on axioms: [propext]
+'RKResearch.Certified.Graded.VerticalSexticProjection.Two.entire_projective_product_isUnit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

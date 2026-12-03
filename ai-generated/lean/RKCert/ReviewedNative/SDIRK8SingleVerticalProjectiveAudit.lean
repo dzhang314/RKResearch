@@ -1,0 +1,14 @@
+module
+
+import RKCert.ReviewedNative.SDIRK8ProjectiveOneNumerators
+import RKCert.ReviewedNative.SDIRK8ProjectiveTwoNumerators
+
+namespace RKResearch.Certified
+#print axioms Graded.ScalarFibreReduction.Projective.linear_solve
+#print axioms Graded.ScalarFibreReduction.Projective.ne_zero_on_fibre
+#print axioms IntegerPolyRootReplay.Packing.ProductUnit.on_entire_fibre
+#print axioms Graded.VerticalSexticProjection.One.projectiveProductCertificate
+#print axioms Graded.VerticalSexticProjection.One.entire_projective_product_isUnit
+#print axioms Graded.VerticalSexticProjection.Two.projectiveProductCertificate
+#print axioms Graded.VerticalSexticProjection.Two.entire_projective_product_isUnit
+end RKResearch.Certified

@@ -1,0 +1,2 @@
+720 distinct literal heads: both tap pivots and all three G entries live.
+The original fourth affine MG/G residual fails at all 720 heads.

@@ -1,0 +1,8 @@
+eq [[12, 1, 1], [12, 1, 1], [12, 1, 1], [12, 1, 2], [12, 2, 1]]
+all raw projected gcd factors: g^24 L^3 d5 d7^2 d17^2 d28
+d7 F: normalized independent fit and both original inverses exact; two distinct roots
+d7 R: normalized independent fit and both original inverses exact; two distinct roots
+d7: forward/signed roots interchanged by actual clock reflection; identical representatives: False
+d28 F: normalized independent fit and both original inverses exact; two distinct roots
+d28 R: normalized independent fit and both original inverses exact; two distinct roots
+d28: forward/signed roots interchanged by actual clock reflection; identical representatives: True

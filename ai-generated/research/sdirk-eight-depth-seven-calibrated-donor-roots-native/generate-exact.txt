@@ -1,0 +1,4 @@
+D7F outputs 36 binary checks 33 max radix bits / decoded slots 821 24 nonzero calibrated donor 61f73de9ab56b366 5e543f598b50a6b2
+D7R outputs 36 binary checks 33 max radix bits / decoded slots 708 24 nonzero calibrated donor ef5534e33a9132d3 6712bc24362d95d1
+D28F outputs 36 binary checks 33 max radix bits / decoded slots 924 81 nonzero calibrated donor 850754e4e9ef0179 4f53cda18c2baa0c
+D28R outputs 36 binary checks 33 max radix bits / decoded slots 924 81 nonzero calibrated donor 850754e4e9ef0179 4f53cda18c2baa0c

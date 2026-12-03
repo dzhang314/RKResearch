@@ -1,5 +1,7 @@
 # Real DIRK14 formal pole: paid fifth exterior gate and the next repeated-a window
 
+> **Withdrawn (2026-12-03).** This packet depends on the [withdrawn fourth-amplitude calibration](../dirk14-m6-two-two-live-bw-twelve-head-formal-pole-fourth-amplitude-quadric/README.md), whose cubic misses the third exterior head. The subsequent exterior-clock count and exclusion of a changed mark before the sixth detection are not established by this packet. The original text and arithmetic are retained for provenance.
+
 **Scope.** Original real width-19 ordinary lower triangular order-14 RK with full \(E_{11}\), actual \(M_6\), \(k=z=2\), nonzero numerical pools of \(q,bw\), twelve heads, an escaping fourth and sole proper formal clean \(a=\theta\) unheaded. Work in either actual causal orientation of the [two-bank theorem](../dirk14-m6-two-two-live-bw-twelve-head-formal-pole-two-sided-early-mark/README.md) when its first weighted \(a\) is the **fourth distinct nonzero weighted detection**. We prove:
 
 * Its fifth distinct nonzero weighted detection, necessarily an exterior head, has at most **12** normalized values per necessary real early clock–amplitude tuple.

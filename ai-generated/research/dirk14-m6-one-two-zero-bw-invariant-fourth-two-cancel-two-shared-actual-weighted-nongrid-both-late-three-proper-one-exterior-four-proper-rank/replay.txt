@@ -1,0 +1,7 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-short 6
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-two-proper-complete 5
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-two-exterior-ingress 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-proper-one-fit 7
+Verified 4 direct mathematical endpoint manifests and all entries.
+202751 360 ordered proper quadruples; primitive, pivot, two leaders and resultant products: 192590 100398 101404 172381 128520
+202987 360 ordered proper quadruples; primitive, pivot, two leaders and resultant products: 51912 154736 138445 122647 88261

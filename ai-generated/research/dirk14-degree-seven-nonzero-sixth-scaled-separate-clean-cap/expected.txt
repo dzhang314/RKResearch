@@ -1,0 +1,2 @@
+Actual two old print ratios and their undivided differences verified at the six Jacobi scales.
+Both exact triple-fibre coefficients have guarded C V^7 factor and no common remaining root in characteristic zero.

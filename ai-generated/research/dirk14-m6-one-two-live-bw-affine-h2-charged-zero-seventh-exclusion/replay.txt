@@ -1,0 +1,5 @@
+dirk14-m6-one-two-live-bw-affine-h2-actual-sixth-diagonal-and-moments 6
+dirk14-m6-one-one-node-local-constant-one-clean-affine-reflected-pure-seventh-exclusion 6
+Verified 2 direct mathematical endpoint manifests and all entries.
+Three exact cubic coefficient fixtures; five adjacent-index tests each, including U=k without dividing there.
+Live index four: two original diagonal values differ by the nonzero v/210.

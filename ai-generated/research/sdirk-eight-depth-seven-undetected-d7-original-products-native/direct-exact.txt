@@ -1,0 +1,3 @@
+original independent agreement at d 7 : 13 donor coordinates (including all fixed sites); original and reflected raw products and Bezout value 1 at each
+all 12 original coefficient identities, both original squares, nine fixed ratios/inverse denominators, four Y/C charges and both unsaturated sextic coefficient banks matched
+independent original rooted-integral/witness replay stdout SHA256 f02eba416d8b70cef89a011046fdf1e6fba89aa7b58e2abaf190124f3919c9f4

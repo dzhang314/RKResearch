@@ -1,0 +1,5 @@
+8 model pages from exact rational polynomial integration
+7 original full Bezout coefficients, 26 elements, 12 signed checks, (5481, 12, 'bez3') maximal window; SDIRK8BlindBez7NoCommon
+7 41 original moment elements, 41 signed checks, (243, 6, 'M24') SDIRK8BlindReads7Semantics
+7 149 data; exact checked gates 162 (1452, 48, 'nH6') SDIRK8BlindFile7Closed
+original d 7 : 83 generated modules, 751230 bytes, source bank SHA256 217e0a0bca7fabc7544eff363c77a2ef8f0d0651706d75e1b0537e32e80de0a5

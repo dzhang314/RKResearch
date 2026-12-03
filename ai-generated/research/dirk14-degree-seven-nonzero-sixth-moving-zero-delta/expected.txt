@@ -1,0 +1,3 @@
+Two isolated real roots of a common irreducible sextic, with live old square, low and moment pivots.
+Both embeddings have twelve actual causal old rows, 200 checked profiles, and independent original printed columns.
+The exact two-print old compatibility determinant is zero; no late scalar or reverse attachment is asserted.

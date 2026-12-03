@@ -1,0 +1,4 @@
+Seed 1: clean Wronskian quadratic has negative discriminant; six distinct doubled roots and the exceptional factor divide the degree-14 determinant.
+Third nonaliased row: clock (.56433963,.56433964), diagonal (-.0403100,-.0403099), nonzero cubic defect, full degree-four decoder; 85 actual profiles through size seven.
+Seed 2: clean Wronskian quadratic has negative discriminant; six distinct doubled roots and the exceptional factor divide the degree-14 determinant.
+Third nonaliased row: clock (.56433963,.56433964), diagonal (-.0403100,-.0403099), nonzero cubic defect, full degree-four decoder; 85 actual profiles through size seven.

@@ -1,0 +1,2 @@
+All 120 original second-old triple determinants are units together with their actual old square pivots.
+All 60 actual full-decoder and two-off size-seven minors are units.

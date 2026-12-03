@@ -1,0 +1,8 @@
+dirk14-m6-one-two-live-bw-local-h2-constant-clean-clock-head-first-four-exclusion 6
+dirk14-m6-one-two-live-bw-local-two-carrier-constant-no-early-inverse-zero 6
+dirk14-m6-one-two-live-bw-local-cubic-ordinary-supported-reverse-charge 6
+dirk14-m6-one-two-live-bw-nonlocal-unsaturated-escaping-four-earlier-exclusion 7
+Verified 4 direct mathematical endpoint manifests and all entries.
+Exact Z[r] valuation factors (0,1,2,1/2): (15,7,5,5); degree maximum 70.
+5581: all 6 fixed fibres, all 228 regular ratio residue degrees pass degree-5/5 pure and E4 gcd; lead 2280; coefficients 6d0df62e189b7b0e3881873d2e163cebca3766229158461ab4042da18559e2df.
+202751: all 6 fixed fibres, all 228 regular ratio residue degrees pass degree-5/5 pure and E4 gcd; lead 200586; coefficients 2bbdbd493ddd5466b723eabcb79cde0ebfc107879433756be10140b378ad67ba.

@@ -1,0 +1,5 @@
+dirk14-m6-two-two-live-bw-twelve-head-nonformal-shared-inverse-tail 7
+dirk14-m6-two-two-live-bw-twelve-head-nonformal-shared-five-inverse-heads 7
+Verified 2 direct mathematical endpoint manifests and all entries.
+Four exact original signed reads for the cubic multiplier; the fourth divisor is the actual guarded primitive.
+Exact reciprocal fifth-clock cubic; the only real leading degeneration is quadratic, with no identically-zero fibre.

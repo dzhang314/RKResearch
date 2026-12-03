@@ -1,0 +1,11 @@
+dirk14-m6-two-two-live-bw-twelve-head-headed-formal-marked-poles-bilateral 8
+dirk14-m6-two-two-live-bw-twelve-head-nonformal-shared-four-inverse-poles 8
+dirk14-m6-two-two-live-bw-twelve-head-headed-formal-early-headed-carrier 6
+dirk14-m6-two-two-live-bw-twelve-head-headed-unit-zero-third 6
+dirk14-m6-two-two-live-bw-twelve-head-headed-unit-physical-tail 6
+Verified 5 direct mathematical endpoint manifests and all entries.
+Checked root 1, initial unit position 1: all six absolute forward poles separated by >1/25000.
+Checked root 2, initial unit position 2: all six absolute forward poles separated by >1/25000.
+Checked root 3, initial unit position 3: all six absolute forward poles separated by >1/25000.
+Checked root 4, initial unit position 3: all six absolute forward poles separated by >1/25000.
+Exact three normalized prefactors, all four real fibres and all 1472 reflected comparisons covered.

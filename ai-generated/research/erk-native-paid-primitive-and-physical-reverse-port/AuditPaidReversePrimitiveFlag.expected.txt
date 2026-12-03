@@ -1,0 +1,11 @@
+RKResearch.Certified.Graded.Reverse.reverse_primitive_flag_paid.{u_1} {K : Type u_1} [Field K] {s p : ℕ}
+  {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K} (ho : RKResearch.HasOrder p A b) (n : ℕ) (pay : n + 1 ≤ p)
+  (P : Polynomial K) (degree : P.natDegree ≤ n) :
+  (RKResearch.Certified.Graded.mat A.transpose)
+        ((RKCert.Endpoint.weightedEval (RKResearch.Certified.Graded.reflectedClock A) b) P) -
+      (RKCert.Endpoint.weightedEval (RKResearch.Certified.Graded.reflectedClock A) b)
+        (RKResearch.Certified.Graded.primitive P) ∈
+    RKResearch.Certified.Graded.Reverse.primitiveBack A b n
+'RKResearch.Certified.Graded.Reverse.reverse_primitive_flag_paid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

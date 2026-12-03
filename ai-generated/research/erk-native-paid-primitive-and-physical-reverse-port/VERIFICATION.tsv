@@ -1,0 +1,5 @@
+module	exit	elapsed-ms	check
+RKPaidReversePrimitiveFlag	0	2138	warning-clean source
+AuditPaidReversePrimitiveFlag	0	1093	fresh import standard axioms
+RKPaidReversePhysicalPort	0	1602	warning-clean source
+AuditPaidReversePhysicalPort	0	925	fresh import standard axioms

@@ -1,0 +1,46 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+RKCert/ReviewedNative/GradedProducts.lean:21:37: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+'RKResearch.Certified.MarkedQuadrature.Paid.reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.pure_mark_paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.detected_signed_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.MarkedQuadrature.Paid.merge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.MarkedQuadrature.singleton_square' depends on axioms: [propext]
+'RKResearch.Certified.Graded.DepthNine.Frame.exact_front_factors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Frame.exact_rear_factors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Frame.two_zero_weights_of_undetected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.MarkedQuadrature.Merged.mark_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.MarkedQuadrature.Merged.center_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.MarkedQuadrature.read_top_displacement' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.MarkedQuadrature.Merged.nine_mass_offsets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Frame.front_repeat_site' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Frame.rear_repeat_site' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Frame.front_pooled_marks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Frame.rear_pooled_marks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Frame.original_pooled_marks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

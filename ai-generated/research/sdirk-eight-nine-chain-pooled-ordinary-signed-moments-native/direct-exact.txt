@@ -1,0 +1,4 @@
+48 exact nine-site mass pencils; 36 have a nonzero actual eighth-moment shift.
+12 opposite-weight zero pools; no singleton square assumed at the repeated label.
+1,728 direct original vs pooled ordinary, marked and squared moment comparisons over the rationals.
+Six first-mark moments and both clock orientations checked, allowing zero singleton weights.

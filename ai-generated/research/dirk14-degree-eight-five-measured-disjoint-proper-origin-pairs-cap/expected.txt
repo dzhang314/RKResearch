@@ -1,0 +1,1 @@
+Proper/zero pairs: exact primitive determinants and 210 six-position column comparisons.

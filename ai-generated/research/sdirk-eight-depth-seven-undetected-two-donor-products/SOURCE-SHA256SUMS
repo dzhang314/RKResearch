@@ -1,0 +1,17 @@
+210fc0abdff1f7843996a44cbd1bec01545cf013622c175ceafa5f291dee04c3  direct.py
+201bbe75b66166ac505d6092278e35255523afb3a045e92ddbb932fa7308573b  generate.py
+b74246390ff9c0bb54924464a8d3e652615e67f934e6c94f5717db9b23c16ff7  ../sdirk-eight-depth-seven-source-only-impossible/clockring.py
+38366bb88128d6f155292957464e5b288b0886260abc29ca38ad9092dbd694ac  ../sdirk-eight-depth-seven-source-only-impossible/SHA256SUMS
+e7d69dcf684b84d1e1b15ef87a9d4933ef832ec449ad0bb29dd4e194d99ac0e7  ../sdirk-eight-depth-seven-detected-four-moment-closure-native/SHA256SUMS
+1415bf6edfb28d5b0918badb8618135a2bc13979e7f340087f083e29d2d6ede0  ../sdirk-eight-depth-seven-bilateral-blind-source-native/SHA256SUMS
+2f406cd1d53cdba43902b3130e64b3552ad4e7e0d7500c369cbf836ca15a2183  ../sdirk-eight-depth-seven-bilateral-thirteen-diagonals/SHA256SUMS
+92a66ee2fa2f7edf1a3f069643026c7e12af06924d21e93c6e428389038203d4  ../sdirk-eight-depth-seven-bilateral-thirteen-diagonals/shape.py
+9c8194b2bfd7a0a2295dcf054b15106ac92c2a5a2c7157c77e079a5a0d2d1e8f  ../sdirk-eight-ten-stage-depth-seven-finite-real-diagonals/candidates.json
+0689df91afdec952c4ce74c393661c0b557b9ab75442a31a412573ebe675a24d  ../../lean/RKCert/ReviewedNative/SDIRK8DonorFitD7RData.lean
+c26029e6e9879083269c398c24a072583f4b17808557388015b54acb1bbd4a94  ../../lean/RKCert/ReviewedNative/SDIRK8DonorFitD28RData.lean
+6f1c9f303f1f1e0100f362981f152f24f710476a412938dfbac921263374472a  ../../lean/RKCert/ReviewedNative/SDIRK8DelayedPhaseData7.lean
+5e3420dc47f651a86c6e861cb01cabe75b7bbe28def1b9c7c653466786dbf386  ../../lean/RKCert/ReviewedNative/SDIRK8DelayedPhaseData28.lean
+87ac699c54ad5087903037e4ea7121c21ac4e32eb9a67195a0b07ce7ba837186  ../../lean/RKCert/ReviewedNative/SDIRK8TerminalNeighbors.lean
+aa43cff80dc57f5ae89560238e294a13bd7911c4b2612fdc77a596515fff1b8e  ../../lean/RKCert/ReviewedNative/SDIRK8DelayedSignedOpening.lean
+3f52a6c3a2f2dab867305cdb20134cfcb246b8ece30fb50495598e519fb730f1  ../../lean/RKCert/ReviewedNative/SDIRK8SignedCubicProgram.lean
+2688de466aa1a73ca7f9e71825c3bfd738e640d91bea66d17a6a626b94e908a2  ../../lean/RKCert/ReviewedNative/SDIRK8SignedSingleResidual.lean

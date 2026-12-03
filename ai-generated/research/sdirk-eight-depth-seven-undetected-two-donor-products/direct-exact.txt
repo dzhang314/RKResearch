@@ -1,0 +1,3 @@
+d 7 literal primitive counts, 2 signed marks, 3 fixed site relations; both raw sextics at 7 rational points and 4 collision values; 12 original Bezout coefficients
+d 28 literal primitive counts, 2 signed marks, 3 fixed site relations; both raw sextics at 7 rational points and 4 collision values; 12 original Bezout coefficients
+verified whole archive 1223524 8745c7d48ab83519d7322b6ded4b46fd78424220feb8eb25a7d611df3832ae94

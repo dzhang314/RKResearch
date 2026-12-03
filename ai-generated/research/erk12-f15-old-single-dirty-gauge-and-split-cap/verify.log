@@ -1,0 +1,4 @@
+original F6 determinant -alpha**6*g*k*m**3*(m - 2)**3*(m - 1)**2*(m - n)/40
+zero unequal-clock tap: original clean (C−2)Ad equals alpha·X²(X−2)²/4
+matched pair exact defect gauges with repeated-row transform det g·k
+original order-five quadrature forces the same m(Theta) on the guarded matched pair

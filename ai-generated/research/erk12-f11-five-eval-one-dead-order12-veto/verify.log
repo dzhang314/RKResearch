@@ -1,0 +1,4 @@
+j=0: actual degree 3 integrated Bezout coefficient restores moment 3
+j=1: actual degree 4 integrated Bezout coefficient restores moment 2
+original zero-mark and difference reads recover the undivided dead-coordinate transport
+inactive old-site polynomial evaluation independently recovers the missing determinant

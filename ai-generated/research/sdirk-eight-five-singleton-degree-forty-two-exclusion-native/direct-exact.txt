@@ -1,0 +1,5 @@
+101 17 nodes [17, 25, 33, 76, 53] r [56, 28, 92, 55, 20] d [87, 93, 91, 92, 5] sq 57
+103 3 nodes [3, 32, 61, 41, 56] r [37, 1, 48, 81, 87] d [9, 63, 1, 77, 12] sq 35
+univariate degree 41 square numerator height 1058 square denominator height 904
+denominator-free cardinal-square numerator 41 826 609 bits
+original unscaled cardinal square coefficient digest cb833dd152037cd0d036fbcd47e3e492cb4be77f8c2881bd881d0bc4fba97124

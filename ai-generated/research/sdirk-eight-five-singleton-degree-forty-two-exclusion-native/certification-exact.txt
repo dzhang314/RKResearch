@@ -1,0 +1,9 @@
+monic coordinates through 420g and common scaling 351 42 267
+clock 1 pivot degrees 75 74 units 560 decoded (74, 727) (74, 1003)
+clock 3 pivot degrees 52 51 units 491 decoded (51, 1054) (51, 860)
+clock 4 pivot degrees 52 51 units 491 decoded (51, 1053) (51, 860)
+cardinal scalar bits [1238, 1] residual heights 326 gates [(123, 2029), (123, 2029), (123, 2031), (123, 2030), (123, 2029)]
+moment scalar bits [1313, 1] residual heights 270 gates [(126, 2072), (86, 1921), (86, 1920), (86, 1920), (86, 1920)]
+line scalar bits [1008, 1] residual heights 315 gates [(43, 1491), (123, 1794), (123, 1795), (123, 1795), (123, 1795)]
+weight scalar bits [92, 1] residual heights 353 gates [(41, 601), (41, 600), (41, 600), (41, 611), (41, 609)]
+final nonzero 41 828 4672 gates (205, 2053) (41, 5152)

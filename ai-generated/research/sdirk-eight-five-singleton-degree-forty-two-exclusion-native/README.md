@@ -1,0 +1,25 @@
+# A singleton first height forces a split fourth height
+
+Consider a strict SDIRK tableau over a characteristic-zero field, with ordinary order at least eight and at most ten physical stages. Assume no eight-edge path ends at an individually nonzero output. Use the true forward height on all ancestors of nonzero outputs. If height one is a singleton, **the two doubled heights are either $\{4,5\}$ or $\{4,6\}$**, both with distinct clocks, and the common diagonal $\gamma$ satisfies the previously identified polynomial $d_{42}$. Neither remaining layout is claimed feasible. This theorem does not constrain the double-first cases or establish the full native stage floor.
+
+The new step is to rule out $\{5,6\}$ without reconstructing the late taps. Its first five stages in height order, $c_0,\ldots,c_4$, form a singleton prefix. The [physical square theorem](../sdirk-eight-five-prefix-square-native/) supplies a division-free expression in these clocks, the two actual initial defects and five scalar moments which must be zero. The native calculation here shows it is not zero at any root of $d_{42}$ satisfying the true opening conditions.
+
+1. **Read the clocks in the original field.** In the original first clock $x=c_1$, the first projective cubic and the physical first-feed cubic both vanish. The last two rows of their cubic Bézout matrix annihilate $(1,x,x^2)$. Eliminating $x^2$ gives a linear equation without assuming either cubic has full degree. An explicit integer-polynomial inverse witness for its slope modulo $d_{42}$ gives $D x=C_1(\gamma)$, where $D$ is a positive integer. The original $1|3$ and $1|4$ bilinear equations have independent slope witnesses and recover $D c_3,D c_4$. The source clock is $\gamma$ and the original second clock is $2x-\gamma$. This proves the clock fit at every algebraic or transcendental field extension satisfying the hypotheses, without asserting simplicity of a reduction or noncancellation of individual masses.
+2. **Evaluate the signed square before dividing by any physical data.** For compact integer receipts the carrier uses scaled nodes $D c_i$, defects $D^2d_i$ and moments $420^3D^k M_k$. The generic scaling identity multiplies the obstruction by a single known scalar. Five cardinal, five scalar-moment, five line-interpolation and five product checks are exact integer polynomial divisibilities. A final rational content is multiplied clear, never inverted at a residue place. The degree-41 final numerator has an explicit integer inverse certificate modulo $d_{42}$ with a nonzero 4,672-bit right-hand side. Thus the output cannot vanish at an original field root. No test-prime calculation is a premise of the native proof.
+3. **Discharge the physical assumptions.** The original order-eight equations give the five true cut incidences, the second-height and first-feed laws, and the signed square. The earlier tall-root obstruction supplies the nonvanishing tall read; the true first gate then supplies $d_{42}(\gamma)=0$. This excludes any five initial singleton true heights. The final dispatcher combines this with the [existing exact singleton-first census](../sdirk-eight-single-first-degree-forty-two-native/) to force the split at height four. Its reusable intermediate statement accepts an arbitrary legitimate height cover, provided the first-feed and second-clock relations are paid there.
+
+**Public native endpoints.** The final theorem is **Graded.IntegralWord.FiveFortyTwo.singleton_first_fourth_split** in the RKResearch.Certified namespace. **no_five_forward** is the new original forward layout exclusion; **cover_obstruction** does not equate assigned cover labels with true reverse heights. Original weights of either sign, zero individual weights and skipping taps are retained.
+
+## Independent replay
+
+From the canonical packet directory, with python-flint 0.9.0 and a project-free pinned Lean 4.36.0 Mathlib package path:
+
+    sha256sum -c SOURCE-SHA256SUMS
+    sha256sum -c SHA256SUMS
+    python3 -Bu certify.py | diff -u certification-exact.txt -
+    python3 -Bu generate.py | diff -u generated-exact.txt -
+    python3 -Bu direct.py | diff -u direct-exact.txt -
+    python3 -B replay.py plan | diff -u closure.txt -
+    python3 -B replay.py run --lean "$LEAN" --mathlib-path "$MATHLIB_ONLY" --build "$EMPTY" | diff -u native-exact.txt -
+
+The first script computes directly in the original polynomial ring and its rational degree-42 quotient. The generator uses a temporary directory and checks the exact source bytes of the generated integer-certificate modules. The separate original-field control recovers the first clock with the three-cubic Euclidean algorithm, solves the five ordinary masses and three signed reads by Lagrange cardinal interpolation, and compares the resulting square against the denominator-free invariant. The two displayed small-prime evaluations are diagnostics only. The cold Lean runner builds the full graph from source and compares all eight fresh public theorem audits. It preserves the sole exact legacy deprecation warning already explained with the physical square theorem.

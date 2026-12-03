@@ -1,0 +1,10 @@
+dirk14-m6-two-two-live-bw-twelve-head-headed-formal-early-headed-carrier 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-consecutive-fourth 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-raw13-active-gap 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-shared-four-amplitudes 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-third-contact 6
+Verified 5 direct mathematical endpoint manifests and all entries.
+Padded fourth norm has only the guarded linear u factor, with multiplicity two.
+The u coefficient and intercept are coprime; both specialized omega factors retained.
+The alternate omega resultant leaves only the quintic where both roots coincide exactly.
+Exact normalized fourth diagonal, measured exterior ratio, and charged carrier ratio replayed.

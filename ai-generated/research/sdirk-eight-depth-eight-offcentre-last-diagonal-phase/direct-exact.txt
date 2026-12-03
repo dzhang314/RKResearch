@@ -1,0 +1,3 @@
+p 73 rebuilt original 18/36-degree short sections and the three long cubics from literal words; checked five genuine row/column pivots and square 34 all 73 third-row residuals; complete nine-dimensional clean-pair multiplication determinant 18
+p 83 rebuilt original 18/36-degree short sections and the three long cubics from literal words; checked five genuine row/column pivots and square 47 all 83 third-row residuals; complete nine-dimensional clean-pair multiplication determinant 16
+Both independent full algebra checks allow all short third-clock repetitions, any zero individual masses, and either physical placement.

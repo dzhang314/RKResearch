@@ -1,0 +1,5 @@
+p,g,x,y 73 64 35 6 complete P,S and M,J,L gcds linear, degrees 18,36 and 3,3,3; unscaled D 12 long clocks [64, 10, 29, 72, 11] pivots [44, 10, 69, 30, 3] true square 34
+p 73 short first three defects [37, 7, 37] beta,feed,unit determinant [14, 68, 56] all clean-root cubic [20, 56, 54, 36] late moments [42, 7, 68] nested resultant 71
+p,g,x,y 83 45 53 16 complete P,S and M,J,L gcds linear, degrees 18,36 and 3,3,3; unscaled D 46 long clocks [45, 18, 74, 41, 37] pivots [6, 9, 61, 5, 41] true square 47
+p 83 short first three defects [42, 60, 80] beta,feed,unit determinant [37, 64, 23] all clean-root cubic [32, 54, 52, 41] late moments [27, 26, 32] nested resultant 21
+Both complete places contradict the long physical square or, in the undetected ordinary short direction, seven-node quadrature for every clean-root pair, including repetitions.

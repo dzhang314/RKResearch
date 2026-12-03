@@ -1,0 +1,1 @@
+literal degrees 165 41 206 ; nonzero unit bits 2115 ; radix and quotient slots 2888 165

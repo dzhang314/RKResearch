@@ -1,0 +1,2 @@
+five literal reflected ordinary shifts: degrees 165, 41, 206; 165 integral quotient slots; nonzero unit 2115 bits
+literal repeated-source-clock tests: pure source only 320 ; dirty repeated receiver rejected by physical rank four 320

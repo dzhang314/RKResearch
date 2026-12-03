@@ -1,0 +1,5 @@
+Monomial degree 1: fifth clock 29/48, separated sixth self -29/48; 42 normalized and 42 weighted local reads.
+The affine cofactor is -48/29 and vanishes exactly at the zero-weight fifth.
+Seven literal chronological rows pay all seventy actual weighted scalar/marked comparisons with an independent raw fifth h.
+The next two rows have genuine nonzero taps to that raw h; the later origin has its own live marked height and zero self.
+Local raw profile only, not a signed scalar quadrature, full forward restoration, or DIRK14 order.

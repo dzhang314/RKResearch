@@ -1,0 +1,3 @@
+First-four primitive and actual marked transfer are exact and the primitive coefficient is live.
+The zero-self scalar compatibility polynomial is exactly a nonzero constant times Y times the actual five-clock hull.
+All 35 literal first-five reads pass, with actual fifth self zero. The portable guarded zero-fifth obstruction is proved in the note.

@@ -1,0 +1,3 @@
+Monomial degree 1: fifth clock 29/48, separated sixth self 31/240; 42 normalized and 42 weighted local reads.
+For degrees two and three, the reduced zero-self scalar quotient has only its root at the origin.
+These are local calibrated rows with a zero fifth weight, not signed scalar quadratures or ordinary-order tableaux.

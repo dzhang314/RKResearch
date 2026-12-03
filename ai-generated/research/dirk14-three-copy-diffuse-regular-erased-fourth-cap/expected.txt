@@ -1,0 +1,2 @@
+The normalized original fourth self, earlier taps, and two high targets have a finite chart at zero scalar weight.
+The exact first-row renormalization transfers the full determinant and its live physical coefficient without dividing at erasure.

@@ -1,0 +1,11 @@
+dirk14-m6-one-two-live-bw-local-saturated-nonzero-square-origin-and-amplitude-product 6
+dirk14-m6-one-two-live-bw-local-saturated-nonzero-square-h0-complete 6
+dirk14-m6-one-two-live-bw-local-saturated-nonzero-square-first-repeat-through-sixth-exclusion 6
+dirk14-m6-one-two-live-bw-local-saturated-nonzero-square-first-repeat-seventh-exclusion 6
+dirk14-m6-one-two-live-bw-local-saturated-nonzero-square-unrepeated-seven-exclusion 6
+Verified 5 direct mathematical endpoint manifests and all entries.
+dirk14-m6-one-two-live-bw-local-saturated-nonzero-square-h0-complete 0e6131806d2dd994c55ffb62616197e87c03d319216d3e010f8b88df1d080329
+dirk14-m6-one-two-live-bw-local-saturated-nonzero-square-first-repeat-through-sixth-exclusion e706a195ddf446cafeedfbd088258a2ca99e40da3537150335b3f91bfbd4bc23
+dirk14-m6-one-two-live-bw-local-saturated-nonzero-square-first-repeat-seventh-exclusion 21fbab4fb12413c7e9ddb5e730371e0778fa6260130e94b08f347102cb2f38f0
+dirk14-m6-one-two-live-bw-local-saturated-nonzero-square-unrepeated-seven-exclusion 725cdb3e7cf643879847892d5e29ce31e205e28949d220eec7cc41111f415068
+All original saturated escaping local live nonzero-square branches excluded.

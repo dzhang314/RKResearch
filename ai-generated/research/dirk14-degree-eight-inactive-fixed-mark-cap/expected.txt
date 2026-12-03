@@ -1,0 +1,2 @@
+Seed 1: strict independent original A(cd) and A(rho6) mismatches at q; append mismatches also checked separately.
+Seed 2: strict independent original A(cd) and A(rho6) mismatches at q; append mismatches also checked separately.

@@ -1,0 +1,14 @@
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-early-copy-no-through-p-nonzero-brackets 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-early-copy-no-exterior-silent-next-proper 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-fourth-copy-no-prior-clock-locus 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-two-exterior-ingress 7
+dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-short 6
+Verified 5 direct mathematical endpoint manifests and all entries.
+F exact quotient degrees (7, 3, 5, 2) coefficients 154
+G exact quotient degrees (8, 3, 7, 3) coefficients 276
+P exact quotient degrees (7, 7, 15, 0) coefficients 440
+Exact pure and signed primitive coefficients and padded projection identity verified.
+202751 1800 complete clock degrees; leader and five unit-guard products: 118315 120568 136237 198365 1 1
+202751 all three earlier slots, products of the three unit padded contact norms: [[173514, 84684, 63361], [274, 116348, 48699], [18432, 42284, 192614]]
+202987 1800 complete clock degrees; leader and five unit-guard products: 53051 131828 148158 153162 1 1
+202987 all three earlier slots, products of the three unit padded contact norms: [[62863, 191785, 47418], [40822, 6688, 170328], [35961, 112104, 193846]]

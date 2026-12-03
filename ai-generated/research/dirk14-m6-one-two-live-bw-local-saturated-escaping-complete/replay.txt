@@ -1,0 +1,9 @@
+dirk14-m6-one-two-original-nonlocal-complete 5
+dirk14-m6-one-two-live-bw-local-saturated-escaping-signed-square 5
+dirk14-m6-one-two-live-bw-local-saturated-escaping-zero-square-complete 6
+dirk14-m6-one-two-live-bw-local-saturated-nonzero-square-complete 6
+dirk14-m6-one-two-live-bw-local-invariant-fourth-complete 5
+Verified 5 direct mathematical endpoint manifests and all entries.
+dirk14-m6-one-two-live-bw-local-saturated-escaping-zero-square-complete 097f1fc7b431d7201c11dfed4d3569bc2b0ad1cee55f2cee779f632d3bc72b69
+dirk14-m6-one-two-live-bw-local-saturated-nonzero-square-complete 353e63b28f45452fe497ba790a40c52c3410de2879c38cecb0b8437e09ceecb9
+Both actual square quotients fail: original M6 (1,2) saturation requires F4=Uf.

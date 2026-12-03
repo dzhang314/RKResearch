@@ -1,0 +1,6 @@
+packet	manifest_sha256
+dirk14-m6-one-two-original-nonlocal-complete	87ba8ae16e7d69ffeb34ed04571b43ec30661eb636e346336939e197c306aaa5
+dirk14-m6-one-two-live-bw-local-saturated-escaping-signed-square	700f16acfdc4385a64087eeb9b8f93d30e2301bcc815f7226f2a4174ed8f6e2e
+dirk14-m6-one-two-live-bw-local-saturated-escaping-zero-square-complete	91784820b1c960a8663978f9a0fc24dfab1b01a2d2c36217c7e5368d7ca79028
+dirk14-m6-one-two-live-bw-local-saturated-nonzero-square-complete	6873b818c3b5b445cbcfdf9c61986b1c1ab8f04400049922d99912b54391190e
+dirk14-m6-one-two-live-bw-local-invariant-fourth-complete	25bd0fec8c313aba1e1ea07788b8ddcf02bbbb90715df1d50eac2cfd46b55e5c

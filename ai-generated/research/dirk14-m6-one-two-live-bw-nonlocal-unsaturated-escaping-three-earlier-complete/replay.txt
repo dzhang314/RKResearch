@@ -1,0 +1,10 @@
+dirk14-m6-one-two-live-bw-nonlocal-unsaturated-escaping-three-earlier-shared-clean 6
+dirk14-m6-one-two-live-bw-nonlocal-unsaturated-escaping-four-earlier-exclusion 7
+Verified 2 direct mathematical endpoint manifests and all entries.
+lean/DIRK-ORDER-FOURTEEN.md 83e6610d2fb7c3f62fa9c44729e9d23c7c235350de5e8771b4923f2be4a053cd
+lean/RKCert/DirkOrder14Bound.lean 43ebecd0ed84171f2548a738b52209f4d990f2cd4947494c8ec19a8b3ad0bb31
+Unconditional width-19 floor statement and native theorem source pins verified; no Lean run.
+1237: 30 fixed proper pairs; all-exterior and omitted-root cardinal products [67, 326].
+1361: 30 fixed proper pairs; all-exterior and omitted-root cardinal products [699, 199].
+202751: 30 fixed proper pairs; all-exterior and omitted-root cardinal products [105861, 102788].
+202987: 30 fixed proper pairs; all-exterior and omitted-root cardinal products [132359, 171223].

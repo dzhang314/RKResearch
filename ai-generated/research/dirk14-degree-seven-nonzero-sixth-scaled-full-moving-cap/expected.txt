@@ -1,0 +1,3 @@
+Literal self-free contact factors, original rank exception and six Jacobi-root denominator guards checked.
+Prime 131 at a=128: all 21 degree-five minor leaders are independent.
+Actual ordered-root contact matrix has rank 150 on the 210-dimensional reduction.

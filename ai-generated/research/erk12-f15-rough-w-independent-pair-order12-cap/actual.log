@@ -1,0 +1,4 @@
+graft + scalar actual safe rank four; 4x4 source minor [-3.383597002175219120e-20 +/- 4.96e-39]
+graft + scalar actual safe bush9 unary mismatch at raw w [2.9801727652172665942e-6 +/- 1.98e-28] ; original size12 marked obstruction [-1.5586410633309778127e-9 +/- 1.62e-30]
+multisets + vectors actual safe rank four; 4x4 source minor [-3.383597002175219120e-20 +/- 4.96e-39]
+multisets + vectors actual safe bush9 unary mismatch at raw w [2.9801727652172665942e-6 +/- 1.98e-28] ; original size12 marked obstruction [-1.5586410633309778127e-9 +/- 1.62e-30]

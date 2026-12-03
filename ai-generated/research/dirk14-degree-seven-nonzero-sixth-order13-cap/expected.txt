@@ -1,0 +1,3 @@
+Actual reflected P7+F6 decoder, five measured copies, and BP2 rank cleared.
+Actual printed moment matrix is invertible and the constant-marker compatibility determinant is nonzero.
+The undivided affine-marker combination has the same strict nonzero defect, with no excluded real slope.

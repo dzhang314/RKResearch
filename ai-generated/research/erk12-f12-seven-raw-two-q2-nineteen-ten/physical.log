@@ -1,0 +1,5 @@
+strict 19 distinct actual rows; 13 distinct live scalar weights; first two raw clocks at the Q2 roots
+true Q2 donor rank, actual eta allocation pivot [-0.003772260692308171979 +/- 4.24e-22] [-7.84307493902242402e-6 +/- 4.91e-24]
+actual Q2-column and remaining raw pivots [7.94764386731787328e-5 +/- 3.79e-23] [-0.00195439107717990722 +/- 7.70e-23] min clock gap [0.055111948 +/- 1.40e-10]
+original eta K, eta CK, eta Vh, rho K, eta NK and two literal Q2 column payments
+actual affine multiplier slope of T Q2 [0.230375149823552968 +/- 1.25e-19]

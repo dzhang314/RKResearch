@@ -1,0 +1,2 @@
+Fixed physical old hull: two strict signed Hankel determinants, including 5-square nonvanishing.
+Four paid scalar moments yield the exact monic five-off pencil U+eta V.

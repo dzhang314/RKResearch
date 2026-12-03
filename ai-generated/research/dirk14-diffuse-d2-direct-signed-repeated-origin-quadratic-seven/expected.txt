@@ -1,0 +1,6 @@
+Scalar rule: 13 numerical sites, both origin weights and all proper weights live; gaps > .029.
+Exact degree-13 signed scalar rule and ten B2-mark cardinal moments.
+Scalar order-15 defect sign: 1
+Literal seventh: separated 5/9, nonmonomial height 348095/11212506, repeat tap -35525/1210950648, self 5/72.
+Both origin copies have distinct physical rows; all 70 independently signed raw reads pass.
+No old orientation, eighth row, forward restoration, or DIRK14 upper bound.

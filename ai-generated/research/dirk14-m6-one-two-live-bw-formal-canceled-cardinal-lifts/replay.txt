@@ -1,0 +1,5 @@
+dirk14-m6-one-two-live-q-gram-single-exception 6
+dirk14-m6-one-two-live-bw-all-head-count-profiles 6
+dirk14-m6-two-two-live-bw-gram-formal-clean-profile 6
+Independent fixed ordered cross-cardinal prerequisite matched.
+Exact signed local lifts checked: 3

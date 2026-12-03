@@ -1,0 +1,12 @@
+dirk14-m6-one-two-live-bw-local-h2-affine-no-early-unit-through-fourth 6
+dirk14-m6-one-two-live-bw-affine-h2-no-headed-pole 6
+dirk14-m6-one-two-live-bw-local-saturated-escaping-signed-square 5
+dirk-compensated-reverse-weighted-fourth-cardinal-exclusion 6
+dirk14-m6-one-two-live-bw-local-cubic-ordinary-supported-reverse-charge 6
+dirk14-m6-one-two-live-bw-affine-h2-shared-pole-clean-sixth 6
+Verified 6 direct mathematical endpoint manifests and all entries.
+Exact degree-84 cover factors r^22 (r+1)^3 (r-1)^8 (r-2)^7 (2r-1)^6.
+2591: shared, window, six proper t assignments, 228 base / 1140 full fourth degrees; actual incompatibility unit b4c03f5176af06a466a21459fbcdf7ccaa67c49870700673518eef74adb61570.
+2591: origin, window, six proper t assignments, 228 base / 1140 full fourth degrees; actual incompatibility unit ad517a1c721ec646a80f9135e550ead1b72eb8e6081ff9246148d89fd1fe3169.
+202751: shared, window, six proper t assignments, 228 base / 1140 full fourth degrees; actual incompatibility unit e0338537aa2972ee8ef6a895bdce87e43198f099535fc43b23538a0e5085f156.
+202751: origin, window, six proper t assignments, 228 base / 1140 full fourth degrees; actual incompatibility unit 2efb0c5d2431af5e5cd9e4803e633e1784cdd8a586675f86a608729069fdf0da.

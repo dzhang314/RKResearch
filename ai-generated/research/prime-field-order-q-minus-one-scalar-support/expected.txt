@@ -1,0 +1,2 @@
+F_13: minimum support 9; omitting the half site forces 12
+F_17: minimum support 13; omitting the half site forces 14

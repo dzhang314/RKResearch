@@ -1,0 +1,5 @@
+first-pure-self-cap: manifest and original exact replay PASS
+exceptional-fourth-gate: manifest and original exact replay PASS
+lost-first-tap-fifth-cap: manifest and original exact replay PASS
+fourth-return-cap: manifest and original exact replay PASS
+All fourth-row cases are covered in the stated all-live two-off-pair topology.

@@ -1,0 +1,3 @@
+Quadratic and linear amplitudes both place the third dirty at the first clean clock.
+The true grade-five interpolation gives J_* proportional to X^2(X-1)^2(X-r).
+Both original clean primitive amplitudes at r have ratio r^3(6r^2-15r+10) to their values at 1.

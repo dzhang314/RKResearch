@@ -1,0 +1,2 @@
+silent-origin first-left norm: exact degree 840, cleared D^90, degree 210
+silent-origin left/right: degree-210 residue left, degree-749 projected right, constant gcd

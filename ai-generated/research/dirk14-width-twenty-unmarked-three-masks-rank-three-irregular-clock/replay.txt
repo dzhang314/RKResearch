@@ -1,0 +1,8 @@
+dirk14-width-twenty-unmarked-three-masks-live-pole-uniform-ranks 7
+dirk14-width-twenty-unmarked-three-masks-rank-two-compensated-fold 7
+dirk14-width-twenty-unmarked-three-masks-rank-two-completed-second-fold 7
+Verified 3 direct mathematical endpoint manifests and all entries.
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-GRADE-SIX.md 1
+ai-generated/lower-bounds/proof-dependencies/dirk_multigrade_confluent_cut_rank_and_weighted_reflection_20261123.md 1
+three-value four-row core is a literal repeat; four-value core has unavoidable cubic read
+grade-four preservation tests and actual grade-nine fold budgets exact

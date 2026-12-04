@@ -1,0 +1,5 @@
+quintic scalar pole [0.78772533812523 +/- 2.37e-15] five virtual roots [0.1605996373 +/- 1.81e-11] [0.3152626090 +/- 1.76e-11] [0.6488459126 +/- 2.34e-11] [0.8572592680 +/- 3.39e-11] [0.9544796522 +/- 2.57e-11]
+four compensators [0.256134667761 +/- 1.76e-13] [0.648745049910 +/- 4.68e-13] [0.857256721012 +/- 4.89e-14] [0.954477903125 +/- 1.78e-13]
+physical mixed moment [-4.21230216436e-12 +/- 2.87e-24] full determinant [3.42654612e-65 +/- 3.48e-74] four basis vectors determinant [3.48913413e-6 +/- 3.81e-15] new line at the early measured site [-425609.432273 +/- 2.09e-7]
+complete forward / adjoint identities 9 7 all original trees through eleven 3047 largest outward error [3.71096988e-171 +/- 4.66e-180]
+separated size-twelve residuals 461 first tree ((), (), (), ((((), ((), (), ())),),)) first residual [2.856074380939e-8 +/- 4.77e-21]

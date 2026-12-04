@@ -6,7 +6,7 @@
 
 ## December 4 research update
 
-- **Strict SDIRK8, Lean certificate.** The [constant-column factorization](research/sdirk-eight-clean-opening-archive-constant-columns-native/README.md) gives a common polynomial factor for all four archived cofactors, assuming the explicit rear-slot identities. Discharging that assumption and connecting the factorization to the published stage bound are separate steps.
+- **Strict SDIRK8, Lean formalization.** The [rear-slot closure](research/sdirk-eight-clean-opening-archive-rear-closure-native/README.md) discharges the remaining premise of the common polynomial factor for all four archived cofactors over any commutative ring. Connecting this identity to the stage-count lower bound remains separate.
 
 - **ERK12 remains 19–20 stages over the reals.** The [exterior rank-one F5 exclusion](research/erk12-terminal-jacobi-no-adjoint-ansatz/README.md) uses literal forward identities but no prescribed adjoint ansatz. In a separate nineteen-stage chart, the [shared-half/double restriction](research/erk12-late-surplus-two-three-no-new-clean-shared-half-or-double/README.md) requires the clean representative by stage ten. Neither addresses all nineteen-stage methods.
 - **DIRK14 remains 20–21.** The [cleared three-mask nonzero-moving case](research/dirk14-width-twenty-unmarked-three-masks-nonzero-moving-complete/README.md) is closed. The [two-hidden construction](research/dirk14-two-hidden-simple-pole-real-order-twelve/README.md) has exactly order twelve; it is separate from the exact order-thirteen [one-hidden construction](research/dirk14-isotropic-delayed-quintic-real-order-thirteen/README.md).

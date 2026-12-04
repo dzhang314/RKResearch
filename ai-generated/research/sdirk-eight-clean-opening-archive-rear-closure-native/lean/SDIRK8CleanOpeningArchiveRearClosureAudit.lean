@@ -1,0 +1,10 @@
+module
+
+public import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveRearClosure
+
+open RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.ArchiveQ0
+open RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.ArchiveQ0.ExteriorPencil.ConstantColumns
+
+#print axioms rear_slot_read
+#print axioms archive_rear_slots
+#print axioms archive_polynomial_cofactor_factor_unconditional

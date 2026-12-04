@@ -1,0 +1,18 @@
+--- a/ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveQ0Factor.lean
++++ b/ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveQ0Factor.lean
+@@ -183,6 +183,15 @@
+   · change archiveRawCells g u v w 2 j=_
+     exact r2
+ 
++/-- The signed archive's three reflected rear reads, with their
++literal row order and short word budget. -/
++theorem rear_slot_read (g u v : R) (w : List (Option R)) (budget : w.length≤1)
++    (j : Fin 3) :
++    archiveCells g u v w 0 j=dotFour (rearHop g v) (slotRead g u w j) ∧
++    archiveCells g u v w 1 j=dotFour (rearClock g v) (slotRead g u w j) ∧
++    archiveCells g u v w 2 j=dotFour (rearHead g v) (slotRead g u w j) :=
++  ordered_cells g u v w budget j
++
+ def wedge (a b : Fin 4→R) (i j : Fin 4) := a i*b j-a j*b i
+ 
+ def wedgeQuot (g v : R) (a b : Fin 4→R) :=

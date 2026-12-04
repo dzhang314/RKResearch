@@ -1,0 +1,4 @@
+fifteen distinct weighted marks and four measured sites; fourteen positive weights and five negative, one zero; rough separation >0.00809
+exact scalar degrees 0..13, marked powers one/two/three through 11/7/3; all seven scalar and four marked primitive requirements on the three missing size-seven inputs
+two-variable forward and four-variable terminal real contractions; size-seven rank twelve, size-eight rank sixteen; five complete adjoints and their two size-eight restrictions
+ordinary real twenty-stage order thirteen: all 20299 original residuals enclose zero with absolute bound 6.82e-29; b C^5 A c^7 - 1/112 lies in (3.35591,3.35592)e-9

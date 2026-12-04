@@ -1,0 +1,5 @@
+E branch: exceptional denominator coprime; only forbidden label or a named pivot drop
+H branch, D nonzero: exact ideal identity and all six coefficient-drop fibres
+H branch, D zero: direct C_y determinant and all eight b fibres
+mu zero: checked b=1/2, six complete real root intervals, unique y, and exact coprime rough gate
+All regular first-three rank-two F5 cases excluded; no restriction on the sign of the scores.

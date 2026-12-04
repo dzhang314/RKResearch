@@ -1,0 +1,9 @@
+dirk14-width-twenty-unmarked-three-masks-no-pole-rank-exclusion 7
+dirk14-width-twenty-unmarked-forward-core-weighted-coupling 7
+dirk14-width-twenty-terminal-one-unmarked-e12-full 7
+Verified 3 direct mathematical endpoint manifests and all entries.
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-GRADE-SIX.md 1
+ai-generated/lower-bounds/proof-dependencies/dirk_multigrade_confluent_cut_rank_and_weighted_reflection_20261123.md 1
+varying and multiple poles: exact cancelled trace, leading-moment, and bad-pole budgets
+simple two-row variance and true multiple-root coefficient identities exact
+D3 is clock-local; k=0 excluded, and the stated k=1 line subcases excluded

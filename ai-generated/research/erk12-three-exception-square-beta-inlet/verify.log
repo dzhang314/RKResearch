@@ -1,0 +1,5 @@
+exact joint scalar x [1.05479259112373 +/- 2.01e-15] old d release [-0.000491963639099211 +/- 3.25e-19] x release [0.0682893187760116 +/- 3.28e-17] lambda [-0.0133095678903797 +/- 1.67e-17]
+new three-exception widths 14 refs q2..q5 through7, width15 q4/q3 through8; r2_15 maximal 179 [-1.494004800405143e-5 +/- 1.63e-22] nonzero 48
+lambda2 [-0.177511069133803 +/- 5.22e-17] alpha lambda-beta [-104.621533878184 +/- 5.26e-15]
+unscaled rooted replays: original weighted base 85 two Beta rows at width15 200 third Beta at nonunit width16 486
+outstanding Beta2 width15 unary defect (normalized) [-1.49400480040514e-5 +/- 3.02e-20]

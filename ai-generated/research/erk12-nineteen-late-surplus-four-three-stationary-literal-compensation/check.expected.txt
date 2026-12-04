@@ -1,0 +1,4 @@
+all 19 original physical roles accounted for; only 2 and 18 can be dirty
+stationary defect: one earlier peer, with equal E9 reads
+all off-double compensated scores kill U; indispensable donor has zero compensated score
+honest compensated weight equals its positive Lobatto mass; split ordinary mass only on (e,18)

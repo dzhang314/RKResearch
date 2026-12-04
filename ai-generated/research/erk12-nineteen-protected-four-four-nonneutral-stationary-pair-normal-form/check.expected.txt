@@ -1,0 +1,7 @@
+quadratic-cardinal, affine rows, nonzero-diagonal factors, weight transfer, phase-zero boundary: exact
+transformed invariant difference, kernel moments, product defects and disappearing ordinary read: exact
+order 11, 5+5: 45 possible top-grade shapes
+order 12, 1+5+5: 45 possible top-grade shapes
+order 12, 5+6: 180 possible top-grade shapes
+order 12, unary propagate: 45 possible top-grade shapes
+all 7813 unlabelled rooted trees through order 12 covered; all other shapes have no defect

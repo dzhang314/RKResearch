@@ -40,7 +40,7 @@ the nonunary trees of order seven. It differs on the unary extension
 of the order-six bush. Stage seven itself differs from the weighted
 average of stages four and five at order seven on the tree with
 two three-vertex chains attached to its root. Those are distinct
-directions for the next step. No eighth-order Beta condition is
+directions for the next step. No eighth-order Beta condition on eleven stages is
 asserted.
 
 ## Replay
@@ -49,3 +49,17 @@ Run with Python 3 and python-flint 0.9.0.
 
     sha256sum -c MANIFEST.sha256
     python -B verify.py | cmp - verify.log
+
+## Unit twelfth-stage extension
+
+There is also a third-Beta row on twelve strict stages through
+order eight. On the old stages take the fourth-Beta components
+multiplied by \(4/(1-c_i)\); none of the old abscissae equals 1.
+Use the remaining constant moment to fix the new component, and
+solve the new strict row so that \(\mathbf q^T A\) equals the
+previous fourth-Beta row padded by zero. The new abscissa is 1 and
+its component is nonzero. The independent recursions each check
+all 200 rooted trees through order eight. This does not establish
+ordinary order eight or order twelve for an output tableau.
+
+    python -B extend.py | cmp - extend.log

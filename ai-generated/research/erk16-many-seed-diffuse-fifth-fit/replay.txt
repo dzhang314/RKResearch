@@ -1,0 +1,1 @@
+Prime 103: 245 internal and 35 endpoint fixed-grid right stops are all nonzero.

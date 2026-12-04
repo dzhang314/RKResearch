@@ -1,0 +1,12 @@
+dirk14-width-twenty-marked-delta-one-zero-pool-mesh 7
+dirk14-width-twenty-terminal-one-cubic-normalization 7
+Verified 2 direct mathematical endpoint manifests and all entries.
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-GRADE-SIX.md 1
+Exact Legendre identities and the two common endpoint jets verified.
+121 exact rational quotient-determinant checks; residual degree 120.
+Certified residue 1009 degree 120, squarefree and guard-coprime, leading coefficient 320
+Certified residue 1013 degree 120, squarefree and guard-coprime, leading coefficient 477
+Certified residue 1019 degree 120, squarefree and guard-coprime, leading coefficient 269
+Exact real root count 18
+Real root intervals: (-7415/19798, -8918/23811); (-3248/12591, -3329/12905); (-3074/14805, -2753/13259); (-2173/11170, -2116/10877); (-5788/57429, -5711/56665); (-961/23613, -968/23785); (-313/10382, -437/14495); (125/8614, 16284/1122163); (279/16576, 148/8793); (67/3954, 671/39599); (44/989, 8601/193327); (653/7600, 4286/49883); (3473/11981, 4289/14796); (1859/6341, 6543/22318); (9293/13227, 12645/17998); (9191/12994, 7347/10387); (11468/16173, 8197/11560); (8893/12529, 9683/13642)
+Moving mesh four-clean exclusion and finite three-clean necessary set PASS.

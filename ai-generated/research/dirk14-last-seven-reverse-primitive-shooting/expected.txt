@@ -1,0 +1,10 @@
+13-variable polynomial contraction: radius 1e-82, displacement <2.2e-96, Lipschitz <4e-66; determinant in (-4.301,-4.300)e-40
+first two new rough clocks in (.85155337596,.85155337598) and (.80198704045,.80198704047)
+26-variable real contraction: radius 1e-75, center displacement <1.5e-96, Lipschitz <4e-59; determinant in (-5.963,-5.962)e-21
+terminal-compatible moving orthogonality parameter in (.0051297414865,.0051297414866)
+all 60 distinct suffix orderings: five-selector and three-residual matrices invertible; 180 independently computed forbidden entries agree
+last-five selector determinant magnitude >4.225e-27 and terminal residual determinant magnitude >1.310e-15 in the stated row normalization
+pure rough last-five graph degrees (N,D,H)=(6,2,5); two input lines, two output quadratics; input-line determinant in (2.368,2.369)e14
+three distinct real reverse sites y in (.01000970,.01000972), (.10371815,.10371818), (.48505140,.48505144); all miss both old marked equations
+all three seven-site extensions pass both genuine reverse conditions at y7=.36; no twenty-stage tableau inferred
+all-seven divided hull exact; order-independent normalized remainder coefficients in (.5578,.5580), (-2.960,-2.959) on the old geometry

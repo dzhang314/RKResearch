@@ -1,0 +1,1 @@
+Two supported products have true grades 7,8; clean counts 11/10; prefix lower counts 4/5/6.

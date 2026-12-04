@@ -1,0 +1,2 @@
+phase 1 : both determinant pairs have identical affine signed/ordinary polynomials and scale -g^9/8; resultant degree 12; plain mass denominator W^168 D_a^21.
+phase 2 : both determinant pairs have identical affine signed/ordinary polynomials and scale -g^9/8; resultant degree 12; plain mass denominator W^168 D_a^21.

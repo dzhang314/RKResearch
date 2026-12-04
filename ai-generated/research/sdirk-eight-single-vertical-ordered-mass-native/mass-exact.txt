@@ -1,0 +1,2 @@
+1 affine strict/plain-mass resultant degree 12 clear power 13 packet-7 ratio/fourth denominator exponents 168 21 modular relator degree 95 correction degree 1614 bytes 113129 orientation sign/scale and exact whole-fibre residue equality checked
+2 affine strict/plain-mass resultant degree 12 clear power 13 packet-7 ratio/fourth denominator exponents 168 21 modular relator degree 83 correction degree 1420 bytes 99765 orientation sign/scale and exact whole-fibre residue equality checked

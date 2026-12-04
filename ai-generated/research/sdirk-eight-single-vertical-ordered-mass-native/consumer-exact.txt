@@ -1,0 +1,18 @@
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.mass_live_at_strict' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.unscaled_mass_live' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.MassOne.crosswalk_receipt' depends on axioms: [propext]
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.MassOne.exact_residue_link' depends on axioms: [propext]
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.MassOne.model_mass_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.MassTwo.crosswalk_receipt' depends on axioms: [propext]
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.MassTwo.exact_residue_link' depends on axioms: [propext]
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.MassTwo.model_mass_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.Calibrated.with_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.actual_single_vertical_middle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,10 @@
+9359f346ee7118ead64d3056419074a562d10a774550d98a9fa499dfa22dce3f  ../sdirk-eight-single-vertical-original-spectrum-native/cells.py
+f1fbc06c0938a6689fbba637d288d5d5ab2418e6c6248801403a2bd43647e6ca  ../sdirk-eight-nine-chain-one-sided-clock-eliminants-native/crosswalk.py
+1d4d3c85d903f1ece16ff9b575e18428614b874269ba3b27adf784cef7e7cfc7  ../sdirk-eight-nine-chain-single-vertical-unique-parameters/direct.py
+338f4802109382a26fba7493131be6edabbea21311dd87d96c43a56e018143cc  ../sdirk-eight-nine-chain-single-vertical-unique-parameters/minors.json
+3d451c1ea3e0c156b0bd76afa383e65923b0d1c2ac1aec658c42ebb747f8f037  ../sdirk-eight-depth-nine-no-vertical-ends/controls.json
+49c3231088c64a01313c336fb9a3dceb7d704fc2e262130e95e488ab9f72a4c0  ../scalar-fibre-complete-reduction/independent.py
+e0a15682ddb6696c8f16eec10ddd019c1b1d415663ee95c7c720efefec5193f5  ../../lean/RKCert/ReviewedNative/SDIRK8SingleRatioOneRelation.lean
+c251c71d0936088a4f723dcecbe6d4e38dd07dc3f96e733b1c99e19a2d94ecc7  ../../lean/RKCert/ReviewedNative/SDIRK8SingleRatioTwoRelation.lean
+9439bfe3e1fa7a9a4cd1f88aa67fba82547cee881cc3499900ffbf61c3875a44  ../../lean/RKCert/ReviewedNative/SDIRK8ProjectiveOneNumerators.lean
+0748d5e7292a13b3ffc08c375efb31a7db2f6280f13038ac2cb6a9691f244740  ../../lean/RKCert/ReviewedNative/SDIRK8ProjectiveTwoNumerators.lean

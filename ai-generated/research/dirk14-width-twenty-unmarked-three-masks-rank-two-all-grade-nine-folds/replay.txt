@@ -1,0 +1,9 @@
+dirk14-width-twenty-unmarked-three-masks-rank-two-compensated-fold 7
+dirk14-width-twenty-unmarked-three-masks-rank-two-fold-suffix 7
+dirk14-width-twenty-unmarked-three-masks-live-pole-uniform-ranks 7
+dirk14-width-twenty-unmarked-three-masks-rank-two-repeat-grade-nine 7
+Verified 4 direct mathematical endpoint manifests and all entries.
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-GRADE-SIX.md 1
+ai-generated/lower-bounds/proof-dependencies/dirk_multigrade_confluent_cut_rank_and_weighted_reflection_20261123.md 1
+both actual numerator degrees yield a nonzero unchanged grade-ten product
+preserved-stage row and weight budgets: two possible modes, at most one weight direction

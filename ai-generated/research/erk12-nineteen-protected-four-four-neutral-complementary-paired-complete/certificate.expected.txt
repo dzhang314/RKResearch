@@ -1,0 +1,45 @@
+PROJECT 01234 [19, 17, 19, 17] 3 True
+FIBRE 01234 1/5 raw-reflection=0 18
+FIBRE 01234 1/2 raw-reflection=0 18
+PROJECT 01243 [19, 17, 19, 17] 3 True
+FIBRE 01243 1/5 raw-reflection=0 18
+FIBRE 01243 1/2 raw-reflection=0 18
+PROJECT 01423 [19, 17, 19, 17] 3 True
+FIBRE 01423 1/5 raw-reflection=0 18
+FIBRE 01423 1/2 raw-reflection=0 18
+PROJECT 02134 [19, 17, 19, 17] 3 True
+FIBRE 02134 1/5 raw-reflection=0 18
+FIBRE 02134 1/2 raw-reflection=0 18
+PROJECT 02143 [19, 17, 19, 17] 3 True
+FIBRE 02143 1/5 raw-reflection=0 18
+FIBRE 02143 1/2 raw-reflection=0 18
+PROJECT 02314 [19, 17, 19, 17] 3 True
+FIBRE 02314 1/5 raw-reflection=0 18
+FIBRE 02314 1/2 raw-reflection=0 18
+PROJECT 02341 [19, 17, 19, 17] 3 True
+FIBRE 02341 1/5 raw-reflection=0 18
+FIBRE 02341 1/2 raw-reflection=0 18
+PROJECT 02413 [19, 17, 19, 17] 3 True
+FIBRE 02413 1/5 raw-reflection=0 18
+FIBRE 02413 1/2 raw-reflection=0 18
+PROJECT 02431 [19, 17, 19, 17] 3 True
+FIBRE 02431 1/5 raw-reflection=0 18
+FIBRE 02431 1/2 raw-reflection=0 18
+PROJECT 04123 [19, 17, 19, 17] 3 True
+FIBRE 04123 1/5 raw-reflection=0 18
+FIBRE 04123 1/2 raw-reflection=0 18
+PROJECT 04213 [19, 17, 19, 17] 3 True
+FIBRE 04213 1/5 raw-reflection=0 18
+FIBRE 04213 1/2 raw-reflection=0 18
+PROJECT 04231 [19, 17, 19, 17] 3 True
+FIBRE 04231 1/5 raw-reflection=0 18
+FIBRE 04231 1/2 raw-reflection=0 18
+PROJECT 40123 [19, 17, 19, 17] 3 True
+FIBRE 40123 1/5 raw-reflection=0 18
+FIBRE 40123 1/2 raw-reflection=0 18
+PROJECT 40213 [19, 17, 19, 17] 3 True
+FIBRE 40213 1/5 raw-reflection=0 18
+FIBRE 40213 1/2 raw-reflection=0 18
+PROJECT 40231 [19, 17, 19, 17] 3 True
+FIBRE 40231 1/5 raw-reflection=0 18
+FIBRE 40231 1/2 raw-reflection=0 18

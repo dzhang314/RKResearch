@@ -1,0 +1,5 @@
+Guarded early x,y real root 0.6923767147816733788264 -0.1946295997910153624987
+All five prescribed augmented-polynomial early transfer tests passed.
+Genuine rank-two low core; quadratic cofactor shape, λ_w=1/42, L_w=U_w=0, live mirror tap.
+Literal early b,x,y: 0.19999999999999998 0.6923767147816733 -0.19462959979101535
+All 37 original weights through six also replay; no claim on high adjoints.

@@ -1,0 +1,2 @@
+1033 210 640 nonzero quartic left/right minors
+100483 210 37632 nonzero quartic left/right minors

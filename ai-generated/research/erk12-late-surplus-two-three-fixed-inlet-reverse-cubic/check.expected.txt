@@ -1,0 +1,3 @@
+all-rank echelon extraction: 125 pivot/free-coordinate checks, ranks 0..3 counts 1,28,72,24
+generic signed maximal minors annihilate all three columns; cubic monomial determinant = 480 times Vandermonde
+all 28 beta moments for the five-label interpolant/hull are exact; at most three reverse pairs per fixed inlet

@@ -1,0 +1,1 @@
+H284 mod 1009: z,r,t,x=220,756,629,125; both fifth clean determinants 224,666; all 20 reverse grids excluded

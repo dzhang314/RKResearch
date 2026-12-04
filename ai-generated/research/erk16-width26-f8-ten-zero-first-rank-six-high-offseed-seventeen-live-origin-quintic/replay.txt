@@ -1,0 +1,8 @@
+generic pivot: 15 bidegree-(20,20) minors; exact projection degrees 650, 651; gcd verified
+exceptional pivot (0, 1): six exact projection resultants; gcd verified
+exceptional pivot (0, 2): six exact projection resultants; gcd verified
+consistent reflected rank drop: exact projection gcd verified
+rational fibre: unique b; actual parameter-pencil gcd 1
+Q6 fibre: unique b; actual parameter-pencil gcd 1
+P6 fibre: unique b=1 (inadmissible)
+live-origin no-earlier-unit v=2 moving chart excluded

@@ -1,0 +1,8 @@
+dirk14-width-twenty-marked-extra-seventh-two-clean-mesh 7
+dirk14-width-twenty-marked-live-nonc2-final-mesh 7
+dirk14-width-twenty-marked-zero-pool-four-clean-exclusion 8
+Verified 3 direct mathematical endpoint manifests and all entries.
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-GRADE-SIX.md 1
+Three-coordinate grade-five, six, and seven supported basis ranks 1,2,3 (preceding grade4 rank 0).
+Dirty prefix bounds: earlier clean at most degree(P)+1, later clean at most 7.
+Full physical two-clean grade-six intersection and chronology tests PASS.

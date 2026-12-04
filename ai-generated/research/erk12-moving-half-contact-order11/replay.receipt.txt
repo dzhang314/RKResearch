@@ -1,0 +1,7 @@
+two exact rational state-moment identities; five + 6x4 coefficient-degree grids
+center correction and contraction [1.1026652090e-78 +/- 2.02e-89] [+/- 2.19e-28]
+state uniqueness and third-mark minors [4.95915215824404e-17 +/- 7.59e-33] [5.28690317682094e-18 +/- 4.46e-33] [9.71342421684858e-6 +/- 1.15e-21]
+exact real four-gate root radius [1.0000000000e-61 +/- 3e-76] live gap, masses, late contact
+two independent original tree recursions: exactly 3047 equalities through size eleven; max radius/abs [3.71199883740516e-29 +/- 1.06e-44]
+strict nonzero original order-twelve residual ((), (), (), (), (((), (), (), (), ()),)) [2.299773230475886e-8 +/- 3.80e-24]
+live late half-contact first unequal original profile 10 (((), (), ((), (), (), (), ())),) [0.00030955165201903 +/- 5.46e-19]

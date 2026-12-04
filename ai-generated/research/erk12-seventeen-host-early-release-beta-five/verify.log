@@ -1,0 +1,7 @@
+contraction margin bits: scaled offset 520 Jacobian defect 172
+unchanged prefix 14 plus 5 arbitrary rows: nominal target minor [-5.31928498514e-20 +/- 2.80e-32]
+unchanged prefix 15 plus 4 arbitrary rows: nominal target minor [-1.01701590764e-15 +/- 1.56e-27]
+unchanged prefix 16 plus 3 arbitrary rows: nominal target minor [-9.79783464397e-12 +/- 4.25e-24]
+unchanged prefix 17 plus 2 arbitrary rows: nominal target minor [3.24714069840e-9 +/- 3.87e-21]
+strict released row 14 at 2/5, fifth-Beta weight [1.32062894105768e-5 +/- 2.71e-21] old split mass at u [2.99488848565268e-5 +/- 4.19e-20]
+all 37 original size-at-most-six sixth-Beta reads on thirteen and all 85 fifth-Beta reads on fourteen checked

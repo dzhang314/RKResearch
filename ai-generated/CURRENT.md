@@ -12,6 +12,7 @@ The remaining intervals tracked here are **ERK order 12: 19–20** and **DIRK or
   - The [characteristic-37 witness](research/erk12-twenty-characteristic-37/README.md) adds 37 to the supported primes 29, 31 and 41, including all prime powers and their Chinese remainder combinations. Both literal initial levels passed all 7,813 rooted-tree checks in two independent enumerations.
   - A [different 19-stage real tableau](research/erk12-f9-transmitting-terminal-one-eleven/README.md) has exact order eleven. A certified real root and a replay of all 3,047 rooted-tree conditions establish order eleven; an order-twelve condition fails. The order-twelve interval stays 19–20.
   - The [new firstness argument](research/erk12-nineteen-protected-three-head-complete/README.md) is an alternative proof of the [earlier protected three-head exclusion](research/erk12-nineteen-full-spread-r3-exit/README.md). Both require the stated alignment and full spread and leave other 19-stage cases open.
+  - **First-clean correction:** The earlier three-layer argument did not justify its claimed clock coincidence at physical stage six. The [replacement proof](research/erk12-three-layer-first-nonzero-clean-is-fifth/README.md) instead proves that the first nonzero clean stage is physical stage five in the stated original width-19 chart. The [late-surplus four/three exclusion](research/erk12-nineteen-late-surplus-four-three-complete/README.md) is separately complete under its alignment and full-spread hypotheses. The unrestricted real ERK12 interval stays 19–20.
   - **Four-bad construction correction:** The [old-site Radau condition](research/erk12-f11-four-bad-old-root-erratum/README.md) and the two center exclusions that used it are withdrawn. The [corrected cardinal argument](research/erk12-f11-four-bad-old-cardinal-correction/README.md) rules out the guarded four-bad F11+8 attachment with all raw weights nonzero and raw abscissae distinct and off the old evaluation sites. The verified 19–20 interval is unchanged.
 - **DIRK14:** The [complete original-tableau exclusion](research/dirk14-width-nineteen-original-complete-audit/README.md) rules out all real 19-stage lower-triangular tableaux of order 14, including signed or zero weights, zero diagonal entries, and repeated abscissae. Padding rules out smaller widths. This is a written proof with independently replayable exact arithmetic, not an end-to-end Lean theorem. The [21-stage real-algebraic tableau](research/dirk14-twenty-one-restored/README.md) still gives the upper bound. The [coefficient-domain transfer](research/dirk14-coefficient-domains/README.md) gives the same interval over every real closed field and the lower bound over all ordered fields. An order-14 real method with 20 stages is the remaining question; the [20-stage order-13 tableau](research/dirk14-degree-seven-half-trapezoid-local-origin-order13/README.md) fails an order-14 condition.
   **Fourth-placement correction:** The [original proof is withdrawn](research/dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-fourth-copy-complete/CORRECTION.md). A [repaired proof](research/dirk14-m6-one-two-zero-bw-invariant-fourth-two-cancel-two-shared-actual-weighted-nongrid-both-late-three-proper-fourth-copy-complete-with-local-debit/README.md) re-establishes its guarded conclusion while retaining the local term. The full-width join uses the corrected route.
@@ -143,11 +144,11 @@ In the corresponding canceled-origin chart, the [off-grid unheaded reverse-clock
 | 5 | 6 | 4 | 5 |
 | 6 | 7 | 5 | 7 |
 | 7 | 9 | 7 | **9** |
-| 8 | 11 | 8 | 10–11 |
+| 8 | 11 | 8 | **11** |
 | 9 | 13 | 10 | **13** |
 | 10 | **15** | **11** | 15–17 |
 | 11 | **17** | **13** | 18–20 |
-| 12 | 19–21 | **15** | 21–23 |
+| 12 | 19–20 | **15** | 21–23 |
 | 13 | 20–23 | **18** | 25–26 |
 | 14 | 21–26 | 20–21 | 28–30 |
 | 15 | 23–31 | 21–24 | 32–34 |

@@ -1,0 +1,13 @@
+zero half true z=2 multiplicities 6,12; saturated z degrees 180,147; at 109 three degrees 1152 1299 970 gcd 1
+zero double true z=2 multiplicities 6,12; saturated z degrees 180,147; at 109 three degrees 1152 1299 970 gcd 1
+half full marker V degree 984 and valuation 45 retained; top and first nonzero residues 36 37
+shared c9 xi residue 55 half unsaturated padded projections at 109 have common gcd T^37
+shared c10 xi residue 55 half unsaturated padded projections at 109 have common gcd T^72
+shared c9 xi residue 55 double unsaturated padded projections at 109 have common gcd T^37
+shared c10 xi residue 55 double unsaturated padded projections at 109 have common gcd T^72
+quartic full marker V degree 984 and valuation 45 retained; top and first nonzero residues 32 15
+shared c9 xi residue 71 half unsaturated padded projections at 109 have common gcd T^37
+shared c10 xi residue 71 half unsaturated padded projections at 109 have common gcd T^72
+shared c9 xi residue 71 double unsaturated padded projections at 109 have common gcd T^37
+shared c10 xi residue 71 double unsaturated padded projections at 109 have common gcd T^72
+all active shared measured half/double possibilities excluded on the specified (2,3) chart only

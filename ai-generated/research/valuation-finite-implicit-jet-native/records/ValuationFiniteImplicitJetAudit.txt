@@ -1,0 +1,5 @@
+'RKResearch.Certified.ValuationFiniteJet.divided_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.ValuationFiniteJet.implicit_root_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.ValuationFiniteJet.implicit_jet_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,8 @@
+Exact compatibility, nonzero third contrast coefficient at every off-seed pole, rational pole and branch, and degree-ten first-site equation.
+Jacobi scale 1: complete real decic count 4 by Sturm, with 4 disjoint rational sign brackets.
+Jacobi scale 2: complete real decic count 6 by Sturm, with 6 disjoint rational sign brackets.
+Jacobi scale 3: complete real decic count 4 by Sturm, with 4 disjoint rational sign brackets.
+Jacobi scale 4: complete real decic count 4 by Sturm, with 4 disjoint rational sign brackets.
+Jacobi scale 5: complete real decic count 4 by Sturm, with 4 disjoint rational sign brackets.
+Jacobi scale 6: complete real decic count 6 by Sturm, with 6 disjoint rational sign brackets.
+Thus at most 28 real scale/first-site pairs across all six scales; no existence asserted for an attached tableau at every candidate.

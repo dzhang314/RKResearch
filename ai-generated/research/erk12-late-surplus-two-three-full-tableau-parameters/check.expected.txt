@@ -1,0 +1,5 @@
+all nine late coefficient formulas from separate ordinary and genuine backward sums; two-root primary primitive has nonzero divided difference
+finite status layouts with a matched 18 (before clock checks): [('clean 15', 96), ('dirty 15', 80)] ; maximum residual parameter count 3
+distinct defect and half normalizations: all 17 forward coefficients in row 18 and 18 in row 19 checked over Q
+131-place, -2/3 inlet, normalized 11/12 = 14 77 : 14 actual candidate rows reconstructed; 204/486 weighted tree tests fail, A c^6 : 123 != 67
+131-place, -2/3 inlet, normalized 11/12 = 77 14 : 14 actual candidate rows reconstructed; 204/486 weighted tree tests fail, A c^6 : 123 != 67

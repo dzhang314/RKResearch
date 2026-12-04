@@ -1,0 +1,4 @@
+Certified contraction: radius 10^-42, residual < 2.0874e-57 Jacobian error < 3.33225e-21
+Certified noncollision gap > 0.0099770538 and min nonzero score > 0.00056180249
+Certified strict order 11: original order-12 residual in (-0.0000506589300, -0.0000506589298)
+Two original recursions each cover all 3047 trees through 11; every enclosure contains zero, with norm < 1.384e-18

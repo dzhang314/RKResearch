@@ -1,0 +1,8 @@
+pin dirk14-width-twenty-unmarked-forward-core-weighted-coupling 457489504517f2d5572979e991c4ee3bddf6a7ea7ff3498710c94b919789311a
+pin dirk14-width-twenty-forward-invariant-fourth-exclusion 77a262df7901dea9866b7e11044c292ec5af10ede4e9fb73b2b12df016d6cfea
+pin dirk14-width-twenty-rank-nineteen-reverse-core-four-exclusion 26b465e467fa65843da734566f485aad8ce58dc9cf92af297861d7dfbb013280
+pin dirk14-width-twenty-rank-nineteen-fourth-pure-rank-rank-seventeen-exclusion d01f1305ef1de1944326c0a822a04145647ac23b7229e32d4f60ca9b98de6094
+forward quotient retains original signed scalar moments under b^T E
+anchored cubic: the two nonzero proper primitive conditions are incompatible
+same-clock calibration: zero coupling removes origin; nonzero coupling preserves head/weight ratio
+true forward and reflected origins independently force both affine endpoint values to vanish

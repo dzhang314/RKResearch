@@ -1,0 +1,4 @@
+half/double support fixed; backward primitive = Y^2(Y-2d)^2/4; three independent moment rows for d!=0; cubic Hermite functional
+every simple shared root, including zero: 4 fixed moments nonzero; quadratic at lambda=0 nonzero, and both half/double linear constants nonzero
+new-clock interpolation identity; 3 twisted-cubic minors; rank-one geometric exception; Vandermonde and positive 5x5 Gram verified
+seven-label or six-label-with-one-extra-read first-12 dimension: 12 numeric, 7 pure, 2 scalar aliases; F has 4 zero moments

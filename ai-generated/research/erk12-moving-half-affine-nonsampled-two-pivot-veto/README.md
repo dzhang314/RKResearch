@@ -1,0 +1,16 @@
+# Both open pivot charts of the nonsampled affine half row
+
+This is the simultaneous, exact two-pivot version of the first-pivot open-chart proof. It uses the fixed half front, literal adjoints, distinct first eight off-contact clocks, and a nonconstant affine half row with its zero off those first eight. It covers a candidate when either of the two actual \(H_7\) pivots is available (its cubic leader, the raw pseudoremainder content and the remaining linear divisor are nonzero; also the common \(R\) lead is nonzero). It is not a replacement for the separate leading-vanishing/content boundary proofs.
+
+The two true \(H_7\) cubics and the actual third-receiver \(BV\) condition yield common raw polynomials \(R,D_0,D_1\) as in the first-pivot proof. For each pivot individually remove the verified independent factors of the original equations only under their stated nonzero determinant hypothesis; remove the raw pseudoremainder content only under that pivot's nonzero content assumption. Either available pivot yields the same degree-twelve symmetric curve \(H(u,v)=0\). The replay checks exact cross identities for both rational formulas modulo \(H\):
+\[
+ W_{n,0}W_{d,1}=W_{n,1}W_{d,0},\qquad
+ R_{n,0}R_{d,1}=R_{n,1}R_{d,0},
+\]
+where the \(W\)-ratio is the physical third clock \(w\) and the \(R\)-ratio is the physical pole \(\rho\). In particular any valid second-pivot point satisfies the *first* companion norm equation \(N(u,v)=0\) when written homogeneously in \((R_{n,0},R_{d,0})\), even if both of those components are zero. Thus no new projection factors are missed by using the same exact degree-1344 resultant for the union.
+
+In each exact number field of that resultant, reconstruct and exactly verify the gcd of \(H,N\) as before. A root is removed only if it makes **both** pivot denominator products zero, by exact repeated gcd with their common bad part. The degree-one half-sum factor is handled by its separately verified exact packet. In contrast to the first-pivot-only saturation, the degree-38 factor now has a valid alternative chart and must not be discarded. The only two remaining factors have degrees 20 and 38; in each the exact surviving \(v\)-gcd is linear.
+
+Reduce these two exact factors and their linear \(v\)-formulas at 97. The retained leading coefficients, unit rational denominators and at least one unit pivot at each residue give the required \(u,v,w,\rho\) integrality. For every one of the 20 residue degrees the original fourth-receiver \(BV\) quadratic is coprime to the actual \(H_7\) top quadratic, with the latter's degree-two leader retained. For every one of the 38 residue degrees the **actual** size-six companion norm, now evaluated using the valid pivot rather than its vanished first chart, is nonzero. These two distinct checks exclude all the remaining cases. Raw finite-field elements are compared explicitly with zero.
+
+To cover the full nonsampled affine shape, combine this open-chart result with the exact packets for a Gaussian third clock or two vanishing leaders, loss of the common quadratic lead, the half-sum subcase, and the unavailable-content or linear-leader boundaries. No arbitrary real 19-stage exclusion or Lean verification is asserted.

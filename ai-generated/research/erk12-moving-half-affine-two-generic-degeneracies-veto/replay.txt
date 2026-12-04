@@ -1,0 +1,5 @@
+W(w) special pole equation lead gcd 1
+W(w) exact H6 norm gcd with Gaussian quartic 1
+both lead input degrees [4, 4, 16]
+both lead base True [(3, 5), (3, 4), (3, 5), (3, 6)]
+both lead remainder det 0

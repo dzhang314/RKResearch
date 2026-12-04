@@ -1,0 +1,18 @@
+H7 quadratic factorization [(4, 1, 0), (6, 1, 2)]
+Bv reduced numerator factorization [(4, 2, 0), (10, 1, 5)]
+Bv quotient reduced factors [(4, 2, 0), (13, 1, 1)]
+symmetric H7+Bv projection 28 [(4, 4, 4, 4), (12, 1, 12, 12)]
+alt D factors [(4, 2, 0), (11, 1, 5)]
+alt D pure MV [(4, 4)]
+alt DR factors [(4, 2, 0), (13, 1, 1)]
+alt projection factors [(4, 4, 0), (12, 1, 12)]
+content boundary exact saturated 0 1 1 2 0
+content boundary exact saturated 0 1 4 1 0
+content boundary exact saturated 0 1 10 1 0
+content boundary exact saturated 1 0 1 2 0
+content boundary exact saturated 1 0 4 1 0
+content boundary exact saturated 1 0 10 1 0
+content boundary exact saturated 1 1 1 2 0
+content boundary exact saturated 1 1 4 1 0
+content boundary exact saturated 1 1 10 1 0
+content boundary survivors []

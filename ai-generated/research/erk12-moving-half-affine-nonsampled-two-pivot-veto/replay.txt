@@ -1,0 +1,43 @@
+H7 quadratic factorization [(4, 1, 0), (6, 1, 2)]
+Bv reduced numerator factorization [(4, 2, 0), (10, 1, 5)]
+Bv quotient reduced factors [(4, 2, 0), (13, 1, 1)]
+symmetric H7+Bv projection 28 [(4, 4, 4, 4), (12, 1, 12, 12)]
+lc degree 4
+proj factor 4 4 gcd MV LC 0 4
+proj factor 12 1 gcd MV LC 0 0
+R discarded 4 1 4
+DR lc degree 12
+using W and pole closed numerators; reduced degrees (11, 112)
+exact interpolation samples 0
+exact interpolation samples 192
+exact interpolation samples 384
+exact interpolation samples 576
+exact interpolation samples 768
+exact interpolation samples 960
+exact interpolation samples 1152
+exact interpolation samples 1344
+outer exact reconstructed degree 1344
+outer squarefree sequence [(20, 1), (90, 2), (63, 16), (4, 34)]
+outer exact (degree,multiplicity) factors [(20, 1)]
+outer exact (degree,multiplicity) factors [(48, 2), (4, 2), (38, 2)]
+outer exact (degree,multiplicity) factors [(1, 16), (52, 16), (10, 16)]
+outer exact (degree,multiplicity) factors [(4, 34)]
+outer low factors [('14971860684*x^4 + (-15798937968)*x^3 + (-2081679324)*x^2 + 6282828708*x + (-1575300601)', 2), ('2*x + (-1)', 16), ('2064843*x^4 + (-4949208)*x^3 + 4469094*x^2 + (-1888530)*x + 358832', 34)]
+reconstructed and exactly divided projection gcd 20 1 2
+two pivot exact saturated field degrees 20 1 1 1
+reconstructed and exactly divided projection gcd 48 1 4
+two pivot exact saturated field degrees 48 2 1 0
+reconstructed and exactly divided projection gcd 4 1 1
+two pivot exact saturated field degrees 4 2 1 0
+reconstructed and exactly divided projection gcd 38 1 4
+two pivot exact saturated field degrees 38 2 1 1
+separate actual half-sum factor 16
+reconstructed and exactly divided projection gcd 52 2 6
+two pivot exact saturated field degrees 52 16 2 0
+reconstructed and exactly divided projection gcd 10 1 1
+two pivot exact saturated field degrees 10 16 1 0
+reconstructed and exactly divided projection gcd 4 1 1
+two pivot exact saturated field degrees 4 34 1 0
+two-pivot good field factors [(20, 1), (38, 1)]
+explicit finite-field zero and nonzero controls passed
+two-pivot terminal exact check 97 [((20, 'next_Bv'), 20), ((38, 'companion'), 38)]

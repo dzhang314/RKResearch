@@ -1,0 +1,11 @@
+H7 quadratic factorization [(4, 1, 0), (6, 1, 2)]
+Bv reduced numerator factorization [(4, 2, 0), (10, 1, 5)]
+Bv quotient reduced factors [(4, 2, 0), (13, 1, 1)]
+symmetric H7+Bv projection 28 [(4, 4, 4, 4), (12, 1, 12, 12)]
+alt D factors [(4, 2, 0), (11, 1, 5)]
+alt D pure MV [(4, 4)]
+degenerate quadratic projections (0, 96) (0, 96)
+degenerate common u degrees (0, 84) [((0, 34), 1), ((0, 10), 5)]
+degree-10 part of linear R has zero linear coefficient in its number field
+explicit finite-field zero and nonzero controls passed
+degree-34 part of linear R excluded by actual H6 companion 97 [((34, 'comp'), 34)]

@@ -1,0 +1,6 @@
+# git rev-parse HEAD during independent local read: 269c2441bcd0e10e4a2fb82e47a54496ed53c558
+# For each line replay the original bytes with git show <commit>:<path> | sha256sum.
+4d8195d2f4a3426dbaf67ee45bb3dd79999b6e90  41d576dcf6664cf4e773f1b79b97d11885686bc85fb8d4b71984484088e1c061  ai-generated/lean/RKCert/ReviewedNative/ReverseFlag.lean
+4d8195d2f4a3426dbaf67ee45bb3dd79999b6e90  05200e24d01bff7b41f8cbb797f4f3c08d5f82e75bb54f88514d2c84e31385fd  ai-generated/research/erk16-width26-f8-ten-zero-first-rank-six-clean/README.md
+4d8195d2f4a3426dbaf67ee45bb3dd79999b6e90  410f72d8a4ec7e85f8312f98850b628b7e0252e0daa877009e60454362ce6a20  ai-generated/research/erk16-paid-physical-weak-ingress/README.md
+ccf491285733365559aef926437b7f5174924755  2b48f7d35220f431678a61589ce12be325a4cf82937440eed98a1a28da84bf4a  ai-generated/research/erk16-width26-f8-ten-zero-first-rank-six-high-offseed-sixteen-zero-fifth-flag/README.md

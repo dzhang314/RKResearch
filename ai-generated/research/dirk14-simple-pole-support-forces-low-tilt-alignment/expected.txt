@@ -1,0 +1,3 @@
+13 aligned: eleven original scalar moments and both marked moments equal zero
+13 unaligned: exact separated square residual 19081216/8263656658544625
+14 unaligned: eleven scalar moments and both marked moments equal zero (moment subsystem only)

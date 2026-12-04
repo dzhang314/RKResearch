@@ -1,0 +1,11 @@
+Quintic projection y degree 1
+Third-row generic resultants: quintic projection fails original columns 8 and 9.
+Third-row singular x=15/43 forces y=127/491; fourth original row has rank 2/3.
+Four literal nonzero nu/score ratios and genuine quadratic D3.
+Endpoint-pinned d -19*t*(171330749137436*t**3 - 383704302235380*t**2 + 280740999717661*t - 67096166481825)/5237417959499880
+Independent x,y: unmatched case 0 coefficient degree 0 gcd 0
+Independent x,y: unmatched case 1 coefficient degree 1 gcd 0
+Independent x,y: unmatched case 2 coefficient degree 1 gcd 0
+Independent x,y: unmatched case 3 coefficient degree 2 gcd 0
+Independent x,y: one matched noncentral root, all three quotients excluded.
+Independent x,y: all four noncentral values are distinct; two-match excluded.

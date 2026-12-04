@@ -1,0 +1,5 @@
+both primitive identities zero in Q[w,k,b]; degrees of P, pi 4 4
+quartic leading coefficient (2*b - 1)*(3*b - 1)*(4*b - 1)*(5*b - 1)/120 constant -k
+all four recurrence identities and strict real-variance obstruction checked
+recovered b,k,T [-0.590363970348 +/- 8.38e-14] [-0.142932764364 +/- 1.54e-13] [-0.477654581410 +/- 4.20e-13] leading coefficient [0.6689531864 +/- 5.04e-12]
+all four virtual roots survive scaling; quartic coefficients and nonzero virtual data checked

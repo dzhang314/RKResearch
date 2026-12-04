@@ -1,0 +1,9 @@
+dirk14-width-twenty-terminal-one-cubic-normalization 7
+dirk14-width-twenty-original-terminal-rank-ingress 7
+Verified 2 direct mathematical endpoint manifests and all entries.
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-GRADE-SIX.md 1
+Causal same-clock cancellation with a triple and a leading retained zero: exact projection identities PASS.
+2 proper-clock primitive determinant control: 243/5000000
+3 proper-clock primitive determinant control: 72772425/3670016
+Dirty labels, largest number of nondirty retained rows, smallest weighted overlap: [(8, 3, 4), (9, 1, 6)]
+Compact marked rank-six zero-pool proof: all zero-pool branches excluded.

@@ -1,0 +1,7 @@
+base 33x33 Jacobian in (-1.681,-1.680)e-26; activated slopes in (.08351,.08353) and (-.05202,-.05200)
+finite geometry: radius 1e-49, displacement <6e-51, Lipschitz constant <5e-37
+14 physical marked sites: min |bf| >8.82e-13; separation >.00309
+16 independent true columns; first-sixteen minor in (-1.994,-1.993)e-38
+four terminal patterns: determinant in (-.000217,-.000216)
+3047 original tree weights through 11; all admissible ordinary and once-marked moments on 200 originals through 8
+literal original size-12 discrepancy in (1.89874,1.89875)e-6

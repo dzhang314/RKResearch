@@ -1,0 +1,6 @@
+fixed Lobatto two forward rows: [1092, 1050]
+fixed Lobatto right primitive: [147, 105]
+fixed Radau normalized left: [42, 105, 140, 105] [2496, 3309, 2207, 1368]
+moving Radau q=3: rational remainder degrees [15, 14, 13], gcd 1
+moving Radau d=4: 3 full degrees 280, gcd 1
+moving Radau d=5: 2 full degrees 210, gcd 1

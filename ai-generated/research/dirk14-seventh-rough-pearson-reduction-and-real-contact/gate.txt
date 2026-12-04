@@ -1,0 +1,4 @@
+actual new seven-tail projected solution: a,b [0.000711332477125273 +/- 8.37e-20] [0.0632356360981626 +/- 2.31e-17] y7 and physical c7 [1.107251871179 +/- 3.75e-13] [0.3643726711088 +/- 3.91e-14]
+regular eighteen-variable contraction: radius 1e-140, center, derivative, determinant [8.105901e-285 +/- 3.36e-292] [3.236443e-119 +/- 3.24e-126] [-4.211377e-25 +/- 8.66e-33]
+two Pearson coefficients: S(r)/T(r) and leading coefficient [0.582286964322 +/- 1.41e-13] [0.247453092621 +/- 4.24e-13] effective slope and measured amplitude [0.1983666512869 +/- 4.36e-14] [-1.709779419978 +/- 2.17e-13]
+first three projected rows independent [0.000271304117 +/- 2.71e-13] all 5 scalar identities checked with zero new diagonal

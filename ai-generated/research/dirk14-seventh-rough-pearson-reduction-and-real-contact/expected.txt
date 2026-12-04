@@ -1,0 +1,17 @@
+actual new seven-tail projected solution: a,b [0.000711332477125273 +/- 8.37e-20] [0.0632356360981626 +/- 2.31e-17] y7 and physical c7 [1.107251871179 +/- 3.75e-13] [0.3643726711088 +/- 3.91e-14]
+regular eighteen-variable contraction: radius 1e-140, center, derivative, determinant [8.105901e-285 +/- 3.36e-292] [3.236443e-119 +/- 3.24e-126] [-4.211377e-25 +/- 8.66e-33]
+two Pearson coefficients: S(r)/T(r) and leading coefficient [0.582286964322 +/- 1.41e-13] [0.247453092621 +/- 4.24e-13] effective slope and measured amplitude [0.1983666512869 +/- 4.36e-14] [-1.709779419978 +/- 2.17e-13]
+first three projected rows independent [0.000271304117 +/- 2.71e-13] all 5 scalar identities checked with zero new diagonal
+regular rank-three determinant forcing zero diagonal squared [-0.00412605539831 +/- 1.36e-15]
+cofactor resultant (only seventh clock for these terminal data) [3.771082331e-58 +/- 3.90e-68]
+sixth physical rough clock [0.113170806768 +/- 3.80e-13] 8- and 9-row determinants [-4.43248691e-6 +/- 6.32e-16] [-5.28495364e-7 +/- 1.93e-16] clean physical diagonal [-0.02219853817 +/- 4.72e-12] all original trees on 10 rows 85
+matched cubic sixth root, two paid fresh rows [0.1131708067684 +/- 2.02e-14] [0.2427373958080 +/- 4.56e-14] [0.7938664704006 +/- 5.06e-15]
+genuine scalar family d(b,s,n,m)/da [-0.01088694418 +/- 4.21e-12] [0.07217381401 +/- 2.54e-12] [0.002155297859 +/- 3.29e-13] [0.01630673587 +/- 3.47e-12]
+reverse-six moment solution [0.95965317444 +/- 9.35e-13] [0.57405848248 +/- 7.07e-13] [1.9068361663 +/- 3.95e-11] [1.1846229541 +/- 1.85e-13] [0.444985875074 +/- 1.98e-13]
+joint 17-variable contraction [1.9812808e-135 +/- 2.53e-143] [3.2993878e-82 +/- 3.90e-90] [3.8110227e-26 +/- 4.32e-34]
+physical eta/zeta [0.396468929623 +/- 3.65e-13] [0.744552083830 +/- 4.13e-13]
+actual 20-stage correction minors [-5.284954e-7 +/- 3.62e-14] [-2.807414e-41 +/- 4.82e-48]
+new physical site is not a compensating root: monic cubic value [-0.01312318644 +/- 1.17e-12] distance to either free site exceeds .12
+all original rooted trees [1, 1, 2, 4, 9, 20, 48, 115, 286, 719, 1842, 4766, 12486] 20299 maximum outward error [6.112584590e-99 +/- 1.68e-109]
+order-14 b^T C^6 A c^6 minus 1/98 [1.30291633267e-7 +/- 3.27e-19]
+rough triple mark [7.229256238e-7 +/- 3.33e-18] physical weights sign +,-,0 14 5 1

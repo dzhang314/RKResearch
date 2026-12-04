@@ -1,0 +1,8 @@
+dirk14-m6-two-two-live-bw-twelve-head-invariant-fourth-zero-formal-third-fourth-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-third-contact 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-raw13-pure-curve 8
+Verified 3 direct mathematical endpoint manifests and all entries.
+Fourth carrier: two signed moment equations leave only the forbidden old label 7/6.
+Third carrier: the exterior ratio removes the residual quadratic, and both remaining fibres are forbidden.
+First-two carrier: all pairwise eliminants have only the forbidden zero-clock gcd.
+Delayed independent return: the two anchored moments exclude a second independent return, even with an extra unit.

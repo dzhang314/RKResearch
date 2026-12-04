@@ -1,0 +1,15 @@
+chronological genuine clocks 0 [0.220000000000 +/- 3e-17] [0.0849045092154 +/- 1.24e-15] [0.400176475044 +/- 4.84e-13] [0.661281877765 +/- 1.14e-13] old raw e [0.343313432629 +/- 3.32e-13]
+the physically distinct rough pair has the exact pooled scalar profiles through order five
+exact physical width9: both beta4 and beta5 through6, all original checks twice
+exact physical width10 beta4 through7, width11 beta3 through8, both original replays [1.32772695910e-5 +/- 2.92e-17]
+no ordinary order or stage-count claim
+rational sign bracket for third appended nonunit -65019083/500000000 -32509541/250000000 [7.60471850373e-18 +/- 9.9e-32] [-2.15507910759e-17 +/- 4.76e-29]
+nonunit endpoints and both unit weights [0.420000000 +/- 3e-14] [-0.0700000000 +/- 3e-14] [-0.130038165 +/- 4.79e-10] [0.899177384 +/- 2.43e-10] [-0.000177731633 +/- 3.21e-13] [8.50340136e-5 +/- 5.46e-15]
+width 12 beta 6 original and normalized profile enclosures 37 maximum radius bound 5.28e-86
+width 13 beta 5 original and normalized profile enclosures 85 maximum radius bound 2.05e-84
+width 14 beta 4 original and normalized profile enclosures 200 maximum radius bound 6.42e-41
+width 15 beta 3 original and normalized profile enclosures 486 maximum radius bound 2.84e-39
+width 16 beta 2 original and normalized profile enclosures 1205 maximum radius bound 9.14e-35
+mixed original order-ten child sizes [1, 4, 4] checked 10 in both recursions, maximum bound 2.26e-37
+mixed original order-ten child sizes [4, 5] checked 36 in both recursions, maximum bound 3.78e-38
+rank-two size-five defect closure plus real sign gate, no ordinary ERK order claim

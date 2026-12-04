@@ -1,0 +1,10 @@
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-third-contact 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-retained-root-tail 6
+dirk14-m6-two-two-live-bw-twelve-head-headed-five-exterior-reads 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-consecutive-zero-fifth-diagonal-exclusion 9
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-nonzero-fifth-pure-unit-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-retained-raw15-consecutive-fifth-zero-diagonal 7
+Verified 6 direct mathematical endpoint manifests and all entries.
+Four original exterior nodes 1,x,u,v: the 5-by-5 determinant and K* project exactly to the third power of x^2-3x+1.
+Golden field: guarded v=y factors 1 and 3; the remaining true omega norm of degree 9 has no admissible root.
+A formal repeat gives exactly the same earlier determinant, using two actual equal-clock rows, not fictitious distinct samples.

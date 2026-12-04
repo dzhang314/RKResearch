@@ -1,0 +1,21 @@
+dirk14-m6-two-two-live-bw-twelve-head-invariant-fourth-regular-e-clock-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-invariant-fourth-regular-e-zero-formal-ingress 6
+dirk14-m6-two-two-live-bw-twelve-head-invariant-fourth-zero-formal-third-fourth-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-invariant-fourth-zero-formal-fifth-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-invariant-fourth-zero-formal-sixth-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-headed-five-exterior-exclusion 7
+dirk14-m6-two-two-live-bw-twelve-head-headed-origin-complete-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-all-weighted-complete-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-isolated-d-complete-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-all-weighted-zero-g-early-gaps 8
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-inverse-no-pure-before-entry 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-inverse-fifth-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-unit-fifth-exclusion 9
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-pure-fifth-exclusion 9
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-raw13-pure-scale-exclusion 8
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-retained-raw15-raw14-unit-exclusion 6
+dirk14-m6-two-two-live-bw-gram-formal-clean-profile 6
+dirk14-m6-invariant-fourth-two-nonzero-core-clocks 6
+Verified 18 direct mathematical endpoint manifests and all entries.
+The actual rank-one/two origin correction needs at most two nonliteral coordinates.
+The remaining nonliteral origin is silent or is precisely the pure-R return, including G=0.

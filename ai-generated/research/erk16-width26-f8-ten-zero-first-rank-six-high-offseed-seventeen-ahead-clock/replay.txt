@@ -1,0 +1,2 @@
+masked top quartic: Radau right norms of degree 210; residue gcd 1
+fixed pure nonunit: 630 exact masked two-port determinants nonzero

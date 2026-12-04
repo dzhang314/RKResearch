@@ -1,0 +1,3 @@
+normalized nested moment transformation, resonance cancellation and the four-node measured beta transform verified symbolically
+zero-moment ledger covers all interior sparse cases, including removal of a zero clock; exact monomial fixtures show why they must be treated separately
+the final-row diagonal conflict excludes each of powers one, two, three

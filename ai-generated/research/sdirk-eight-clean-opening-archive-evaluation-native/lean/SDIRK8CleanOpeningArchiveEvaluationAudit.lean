@@ -1,0 +1,9 @@
+module
+
+public import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveEvaluation
+
+open RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.ArchiveQ0.ExteriorPencil.ConstantColumns
+
+#print axioms archive_raw_cofactor_map
+#print axioms archive_eval_cofactor_factor
+#print axioms archive_primitive_eq_eval

@@ -1,0 +1,4 @@
+Prime 103, degree-four extension: seven simple interior-grid roots, distinct from both endpoints.
+cubic times (X-1), interior: 140/140 nonzero stopped integrals.
+quartic, endpoint: 35/35 nonzero stopped integrals.
+quartic, interior: 105/105 nonzero stopped integrals.

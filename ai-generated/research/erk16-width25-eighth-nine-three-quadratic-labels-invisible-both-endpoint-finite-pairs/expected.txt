@@ -1,0 +1,3 @@
+Rational minor divisions and individual/joint degree bounds verified.
+Prime 103: preserved eliminated degrees 6, 5, 6; total resultant degrees 162 and 258.
+The degree-162 resultant and degree-174 saturated resultant are coprime.

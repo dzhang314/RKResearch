@@ -1,0 +1,4 @@
+prime 1033: roots 207 235 353 517 681 799 827
+prime 1033: 42 integrals, product 972
+prime 100483: roots 20663 31794 41307 50242 59177 68690 79821
+prime 100483: 42 integrals, product 53876

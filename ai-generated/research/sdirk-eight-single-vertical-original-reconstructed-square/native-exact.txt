@@ -1,0 +1,33 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'RKResearch.Certified.Graded.CausalFour.Chain.fifth_sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.CausalFour.Chain.fourth_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.DelayedRatio.FifthTaps.four_taps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DelayedRatio.FifthTaps.normalized_fifth_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DelayedRatio.FifthTaps.normalized_cramers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DelayedRatio.FifthTaps.computed_fifth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DelayedRatio.FifthTaps.matrix_from_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Frame.unique_original_frame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.Fifth.physical_matrix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.Fifth.front_matrix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.Fifth.rear_matrix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.Fifth.original_reconstructed_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,6 @@
+phase 1 prime 1009 entire fibre degree 96 all 25 strict entries, all 25 square-matrix entries, determinant = 4 × protected projective factor 19 / its denominator
+phase 2 prime 1009 entire fibre degree 84 all 25 strict entries, all 25 square-matrix entries, determinant = 4 × protected projective factor 19 / its denominator
+phase 1 prime 1013 entire fibre degree 96 all 25 strict entries, all 25 square-matrix entries, determinant = 4 × protected projective factor 19 / its denominator
+phase 2 prime 1013 entire fibre degree 84 all 25 strict entries, all 25 square-matrix entries, determinant = 4 × protected projective factor 19 / its denominator
+phase 1 prime 1033 entire fibre degree 96 all 25 strict entries, all 25 square-matrix entries, determinant = 4 × protected projective factor 19 / its denominator
+phase 2 prime 1033 entire fibre degree 84 all 25 strict entries, all 25 square-matrix entries, determinant = 4 × protected projective factor 19 / its denominator

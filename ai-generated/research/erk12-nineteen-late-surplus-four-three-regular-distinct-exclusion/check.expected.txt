@@ -1,0 +1,3 @@
+all 20 labeled fixed choices: the scored forward 3,4 amplitude identity fails
+all 60 labeled critical half choices: forward 3 cannot equal the double at 2c3=1-alpha
+a regular double now forces coincidence of the two backward invariant clocks

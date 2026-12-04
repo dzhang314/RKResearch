@@ -1,0 +1,4 @@
+sixteen-site cardinal factorization: degrees L<=4, F<=7, H<=11, so F^2=L H, with reduced deg Q<=2 and deg P<=5
+unmarked measured endpoints 0,s,1: scalar exactness and degree imply M P is the eight-node shifted Lobatto polynomial; the six scales and prescribed early marks determine six quadratic denominators
+all six denominators have exact degree two and avoid all five numerator roots; only the fifth increasing scale has no real denominator poles
+the previous regular order-thirteen datum has third marked cubic moment in (-3.32429e-14,-3.32428e-14), whereas the forced full adjoint at order fourteen would make it zero

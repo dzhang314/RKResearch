@@ -1,0 +1,7 @@
+exact scalar/physical residue transfer and both cross-term cancellations with two rough-measured collisions: passed
+shifted Hilbert rational LDL pivots 1/2 1/36 1/600 1/9800 1/158760 1/2561328 1/41225184
+regulated five-site reverse geometry [0.60959862101034 +/- 2.24e-15] [0.07414221856080 +/- 1.35e-15] [0.5897061136449 +/- 2.61e-14] [1.786230639267 +/- 1.25e-13] 1.000000000000 [0.05880683076619 +/- 4.37e-16]
+physical 20 measured in slot 7 [0.314528385172 +/- 4.87e-13] true fourth vector [-4100.52589618 +/- 8.43e-10] new eighth physical [0.623040948719 +/- 3.18e-13] candidate self tap [-0.1266009419 +/- 2.14e-11] available donor ranks [-1.5935159e-10 +/- 8.16e-19] [-2.0292088e-14 +/- 3.45e-22] adjoints 7 [1.8388033e-30 +/- 2.47e-38] forward zero-model moments checked
+two projected identities and signed square [1.7671059696e-13 +/- 7.12e-25] [-3.1366748464e-37 +/- 2.60e-48] [+/- 5.60e-118]
+clock degree 0 canonical physical square [+/- 1.35e-116] nine-node square [+/- 4.74e-155] physical subtracted square [+/- 5.60e-118]
+clock degree 1 canonical physical square [1861963989.346 +/- 4.21e-4] nine-node square [1861963989.346 +/- 4.21e-4] physical subtracted square [4571865.752989 +/- 2.92e-7]

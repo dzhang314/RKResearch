@@ -1,0 +1,2 @@
+all ten scaled quintics: the remaining cubic roots have real part less than one (exact cubic Hurwitz certificates)
+reciprocal law is polynomial in the omitted root; six scalar nodes pin the rational ordinary row; the final head ratio is injective

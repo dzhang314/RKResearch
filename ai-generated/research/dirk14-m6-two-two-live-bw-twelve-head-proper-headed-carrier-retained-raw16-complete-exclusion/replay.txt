@@ -1,0 +1,9 @@
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-fifth-diagonal-nonzero 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-raw12-formal-repeat-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-consecutive-fifth 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-retained-root-tail 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-nonzero-fifth-direct-exclusion 7
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-nonzero-fifth-pure-unit-exclusion 6
+Verified 6 direct mathematical endpoint manifests and all entries.
+The forced nonzero fifth diagonal and the four exhaustive literal raw12 placements have their exact pinned exclusions.
+The retained raw16 root is excluded in the stated real chart. Raw15 and raw14 are not covered.

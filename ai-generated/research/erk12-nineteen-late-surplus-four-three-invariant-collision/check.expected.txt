@@ -1,0 +1,3 @@
+equal 6/7: all 16 position ledgers leave at most 11 of the required 12 scored rows
+distinct 6/7: pinned actual-tenth-primitive proof
+a doubled/defect coincidence or a proper failure on an invariant clock is necessary

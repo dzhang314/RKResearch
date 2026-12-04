@@ -1,0 +1,10 @@
+dirk14-width-nineteen-original-complete-audit 8
+dirk14-width-twenty-unmarked-forward-core-weighted-coupling 7
+dirk14-width-twenty-unmarked-full-eleven-quadratic-masks 7
+dirk14-width-twenty-unmarked-three-masks-clearance-without-coupling 7
+dirk14-width-twenty-unmarked-zero-moving-terminal-compensation 7
+dirk14-width-twenty-unmarked-three-masks-live-pole-cubic-locality 7
+dirk14-width-twenty-terminal-one-unmarked-e12-full 7
+Verified 7 direct mathematical endpoint manifests and all entries.
+all 42 ordered Gaussian cardinal primitives nonzero in a complete simple split reduction
+effective pole count, cubic degree and root budgets, and actual shifted-square identity checked

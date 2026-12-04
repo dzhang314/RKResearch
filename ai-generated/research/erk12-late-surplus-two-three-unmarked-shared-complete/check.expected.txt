@@ -1,0 +1,10 @@
+A exact z=2 multiplicity 12 upper-degree loss 12 saturated z degree 360
+Z exact z=2 multiplicity 24 upper-degree loss 18 saturated z degree 294
+zero shared root: projected degrees 2304,2598,970 and gcd 1; degree-970 original guard retained
+midpoint off both anchors: 1824,2010,765 and gcd t^36; original t and inverse integral
+midpoint xi=2t saturated three-way gcd 1; old z guard degree 149
+midpoint xi=zt saturated three-way gcd 1; old z guard degree 210
+quartic off both anchors: 1824,2010,765 and gcd t^36; original t and inverse integral
+quartic xi=2t saturated three-way gcd 1; old z guard degree 149
+quartic xi=zt saturated three-way gcd 1; old z guard degree 210
+active unmarked sharing excluded; exactly seven distinct early cleans on the specified (2,3) chart

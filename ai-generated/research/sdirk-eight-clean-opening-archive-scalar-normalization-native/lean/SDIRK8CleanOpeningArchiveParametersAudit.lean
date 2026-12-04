@@ -1,0 +1,11 @@
+module
+
+public import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveParameters
+
+open RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening
+
+#print axioms archive_parameter_interior_word
+#print axioms archive_parameter_nodal_E
+#print axioms archive_parameter_nodal_O
+#print axioms archive_parameter_row_matches
+#print axioms actual_archive_parameter_minors

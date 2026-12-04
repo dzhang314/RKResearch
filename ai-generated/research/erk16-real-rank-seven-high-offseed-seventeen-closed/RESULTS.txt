@@ -1,0 +1,2 @@
+1033 counts and nonzero masked-left products: [(210, 81), (420, 415), (420, 512), (210, 970), (42, 972)]
+100483 counts and nonzero masked-left products: [(42, 74100), (210, 39039), (420, 21550), (420, 66181), (210, 44280), (42, 53876)]

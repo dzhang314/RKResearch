@@ -1,0 +1,4 @@
+single common scalar branch, confirming signs [7.9573012e-36 +/- 2.34e-44] [-9.5737148e-36 +/- 2.97e-44] positive rule at [0.049524489181559 +/- 3.89e-16] derivative [-4.382753987e-26 +/- 4.08e-36]
+measured [0.0621966966740 +/- 2.81e-14] [0.196635114478 +/- 2.65e-13] [0.370487357190 +/- 4.73e-14] virtual 0.500000000000 [0.629512642810 +/- 4.73e-14] [0.803364885522 +/- 2.65e-13] [0.937803303326 +/- 2.81e-14] smallest mass [0.0173529431793 +/- 3.55e-14]
+four nonzero prescribed early-hull multipliers [-98899847.84 +/- 1.92e-3] [-103807714.9 +/- 0.0476] [-253022563.6 +/- 9.08e-3] [-508089343.4 +/- 0.0314]
+independent scalar companion rows, two-by-two minor [-8.05621526350e-18 +/- 1.18e-30]

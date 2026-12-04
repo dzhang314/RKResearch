@@ -1,0 +1,9 @@
+dirk14-width-twenty-unmarked-three-masks-rank-two-completed-second-fold 7
+dirk14-width-twenty-unmarked-three-masks-rank-two-grade-four-fold-obstruction 7
+dirk14-width-twenty-unmarked-three-masks-rank-two-repeat-grade-nine 7
+dirk14-width-twenty-unmarked-three-masks-regular-pole-weight-coupling 7
+Verified 4 direct mathematical endpoint manifests and all entries.
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-GRADE-SIX.md 1
+ai-generated/lower-bounds/proof-dependencies/dirk_multigrade_confluent_cut_rank_and_weighted_reflection_20261123.md 1
+true two-older-clock degree-three probes and nonzero reflected quadratic
+early second-pole singleton pays first-clock exclusion; two different heads cannot share the completed coefficient

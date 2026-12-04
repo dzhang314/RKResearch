@@ -1,0 +1,9 @@
+dirk14-width-twenty-unmarked-three-masks-live-pole-cubic-locality 7
+dirk14-width-twenty-unmarked-three-masks-no-pole-rank-exclusion 7
+dirk14-width-twenty-terminal-one-unmarked-e12-full 7
+Verified 3 direct mathematical endpoint manifests and all entries.
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-GRADE-SIX.md 1
+ai-generated/lower-bounds/proof-dependencies/dirk_multigrade_confluent_cut_rank_and_weighted_reflection_20261123.md 1
+two repeated head classes: exact affine square and single silent exception
+rank-one pole kernel: zero without a silent pole, one after forced W=0
+remaining k=1 actual core requires three physical rows at an irregular pole

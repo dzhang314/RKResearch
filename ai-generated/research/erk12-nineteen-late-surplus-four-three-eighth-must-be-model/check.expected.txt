@@ -1,0 +1,10 @@
+orbit 0 finite unused root: reduced projection degrees 9 9 3 15 7 7 ; common degree 0
+orbit 0 saturated finite projections 44 64 ; gcd 1
+orbit 1 finite unused root: reduced projection degrees 9 9 3 15 7 7 ; common degree 0
+orbit 1 saturated finite projections 44 64 ; gcd 1
+orbit 2 finite unused root: reduced projection degrees 9 9 3 15 7 7 ; common degree 0
+orbit 2 saturated finite projections 44 64 ; gcd 1
+orbit 3 finite unused root: reduced projection degrees 9 9 3 15 7 7 ; common degree 0
+orbit 3 saturated finite projections 44 64 ; gcd 1
+first peer at 3: 20 fixed cubic-leading-drop components; first peer at 6/7: 60 + 60 + 60 exceptional sheet checks.
+In the entire remaining chart stage 8 is model, not the second early doubled peer.

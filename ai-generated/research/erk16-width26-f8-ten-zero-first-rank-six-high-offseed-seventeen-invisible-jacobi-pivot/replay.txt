@@ -1,0 +1,1 @@
+P7 split-prime exact checks: [42, 42, 105, 105, 210, 140]

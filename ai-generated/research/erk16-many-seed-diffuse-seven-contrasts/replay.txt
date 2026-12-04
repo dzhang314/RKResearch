@@ -1,0 +1,5 @@
+Seed origin: [18, 442, 520] projected gcd degree 5
+Contrast origin: [130, 398, 406, 414, 422, 430] projected gcd degree 25
+Seed origin: [17, 407, 485] projected gcd degree 4
+Contrast origin: [125, 365, 373, 381, 389, 397] projected gcd degree 20
+All zero-leading-coefficient edge gcds are 1.

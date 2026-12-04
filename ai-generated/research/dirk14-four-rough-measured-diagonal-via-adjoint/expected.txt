@@ -1,0 +1,2 @@
+nonzero roughs: exact quartic-shape resultant; both golden branches force a zero first mark
+zero fourth rough: exact scalar factor 3y²−7y+3; measured-row gcd e³ at both real roots

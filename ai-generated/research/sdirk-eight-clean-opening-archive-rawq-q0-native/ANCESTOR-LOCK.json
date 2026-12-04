@@ -1,0 +1,8 @@
+{
+  "ancestor_object_files": 10505,
+  "ancestor_object_sha256": "c5bec4bd14e07ca16eedf6519b53a3ded1488fbdcaf00b0c50b2fde5b28ee616",
+  "lean_executable_sha256": "db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97afa546e20c00",
+  "pinned_ancestor_sources": 2101,
+  "public_parent": "bf4707eaf062bffd38ecba3dece92d94aee19417",
+  "repo_source_and_lock_sha256": "2fe5188de3ae79f6bd37fc953d38a36fa31f6856db855f366eb421fad99c59ae"
+}

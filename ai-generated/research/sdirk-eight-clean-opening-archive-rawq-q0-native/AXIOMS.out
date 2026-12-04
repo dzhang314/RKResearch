@@ -1,0 +1,4 @@
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.G1RawFit.raw_q0_check' depends on axioms: [propext]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.G1RawFit.archive_raw_Q0_g1_fit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

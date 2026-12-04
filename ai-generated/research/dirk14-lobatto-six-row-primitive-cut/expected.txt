@@ -1,0 +1,3 @@
+size-seven formal input: physical coordinates 1-6 vanish on every one of the six possible Lobatto scales; exact primitive at s equals -s^3/6
+six scalar discrepancies, independently integrated and evaluated by the one surviving Lobatto weight: signs - + - + - +, magnitudes >0.00089190
+the causal contradiction requires no later clock, row formula, chronological case split, or restriction of a stage-seven/eight construction

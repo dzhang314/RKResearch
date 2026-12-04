@@ -1,0 +1,6 @@
+dirk14-width-twenty-unmarked-full-eleven-cleared-masks-grade-four-three-stop 7
+Verified 1 direct mathematical endpoint manifests and all entries.
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-GRADE-SIX.md 1
+ai-generated/lower-bounds/proof-dependencies/dirk_multigrade_confluent_cut_rank_and_weighted_reflection_20261123.md 1
+Zero second exterior head requires simultaneously y=2z and 3y=5z.
+Restricted grade-three four-knot fourth determinant: x^2(x-1)^3(5x^2-5x+1)/300.

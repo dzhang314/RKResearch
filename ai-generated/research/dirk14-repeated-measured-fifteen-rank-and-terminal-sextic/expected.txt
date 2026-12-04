@@ -1,0 +1,7 @@
+s, n and beta scale [0.6046496090 +/- 4.88e-11] [0.2041499093 +/- 1.66e-11] [1.034743795 +/- 1.84e-10]
+five distinct reverse rough sites [0.274909102 +/- 3.25e-11] [0.456534845 +/- 1.78e-10] [0.706779253 +/- 1.01e-10] 1.00000000 [2.37727333 +/- 3.86e-9]
+late measured v and suffix determinant [0.38207563363 +/- 3.27e-13] [-1.84013967e-7 +/- 8.98e-17]
+admissible physical separation [0.034743795 +/- 1.84e-10]
+degree-three clock polynomial [-9.5235655e-12 +/- 2.55e-20] [2.7889181e-10 +/- 1.65e-18] [-2.0817642e-9 +/- 3.23e-17] [8.2705406e-10 +/- 2.67e-19]
+sextic-in-v constraint at this candidate [-2.2589446e-10 +/- 8.12e-19]
+padded 3-by-9 Sylvester resultant [7.2437020e-127 +/- 2.50e-135] (separated from zero)

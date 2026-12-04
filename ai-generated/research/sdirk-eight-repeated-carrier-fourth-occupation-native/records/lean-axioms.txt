@@ -1,0 +1,60 @@
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.Primitive.Occupied.clockC_value' depends on axioms: [propext,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.Primitive.Occupied.transpose_read' depends on axioms: [propext,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.Primitive.Occupied.carrier_degree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.Primitive.Occupied.shared_raw_reverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.Primitive.Occupied.inverse_at_root' depends on axioms: [propext,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.Primitive.Occupied.local_clock_coprime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.Primitive.Occupied.split_of_coefficients' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.Primitive.Occupied.exclude_of_split_pole' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.Primitive.Occupied.reject_site_of_sections' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.Primitive.Occupied.section2706_checked' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.Primitive.Occupied.section9090_checked' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.Primitive.Occupied.section1068_checked' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.Primitive.Occupied.section3445_checked' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.Primitive.Occupied.section3691_checked' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.Primitive.Occupied.section4689_checked' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.Primitive.Occupied.section5990_checked' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.Primitive.Occupied.section3823_checked' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.Primitive.Occupied.section6273_checked' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.Primitive.Occupied.section8782_checked' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.Primitive.Occupied.shared_raw_unoccupied' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.Primitive.Occupied.actual_fourths_unoccupied' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

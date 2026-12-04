@@ -1,0 +1,10 @@
+orbit 0 : degree-2 residual; both original ninth-row alternatives have coprime projections.
+orbit 0 : degree-128 eighth condition -> degree-32 residual; both raw ninth alternatives have coprime projections.
+orbit 1 : degree-2 residual; both original ninth-row alternatives have coprime projections.
+orbit 1 : degree-128 eighth condition -> degree-32 residual; both raw ninth alternatives have coprime projections.
+orbit 2 : degree-2 residual; both original ninth-row alternatives have coprime projections.
+orbit 2 : degree-128 eighth condition -> degree-32 residual; both raw ninth alternatives have coprime projections.
+orbit 3 : degree-2 residual; both original ninth-row alternatives have coprime projections.
+orbit 3 : degree-128 eighth condition -> degree-32 residual; both raw ninth alternatives have coprime projections.
+first peer at 3: 20 fixed cubic-leading-drop components; first peer at 6/7: 60 + 60 + 60 exceptional sheet checks.
+The aligned late-surplus full-spread one-clock-escape (4,3) chart is empty.

@@ -1,0 +1,3 @@
+stationary nondirty group sizes for d on T/model/dirty: 3+1, 2+2, 2+1
+nonstationary support: exactly two literal pairs; both orientations retained
+equal 6/7 excluded; early nonmodel peer at 3, 6, 7, 8, or 9

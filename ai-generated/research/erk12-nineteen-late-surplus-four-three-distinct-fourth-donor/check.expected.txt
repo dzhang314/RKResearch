@@ -1,0 +1,5 @@
+split prime 653 prefix dimensions 60 120 model-eighth dimensions 120 240
+three universal gate norms 241 319 184
+split prime 709 prefix dimensions 60 120 model-eighth dimensions 120 240
+three universal gate norms 275 41 52
+all ninth-row roles excluded for a scored fourth row with distinct sixth/seventh clocks

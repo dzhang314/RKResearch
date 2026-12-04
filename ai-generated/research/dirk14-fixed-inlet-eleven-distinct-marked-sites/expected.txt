@@ -1,0 +1,4 @@
+Original active indices 3,5,7,8,9 have h=0 and f nonzero; at the repeated index pair 2,4 the opposite h entries and both f entries are nonzero.
+The five-data quartic has leading coefficient in (2.68,2.69) and is nonzero at both measured anchors 0,s.
+Hankel determinant in (-5.4046e-21,-5.4045e-21); the unique monic quartic has discriminant in (-0.00031265,-0.00031263), so it cannot be the product of four real linear factors.
+The actual sixth-stage size-eight primitive discrepancy is s^7/2100, in (0.00027313,0.00027315). No choice of the remaining eleven rows or any real signed weights completes this eleven-distinct-physical-support case to order fourteen.

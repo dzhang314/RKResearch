@@ -1,0 +1,21 @@
+dirk14-m6-two-two-live-bw-eleven-head-invariant-fourth-complete 6
+dirk14-m6-two-two-live-bw-eleven-head-invariant-fourth-four-free-reads-exclusion 6
+dirk14-m6-two-two-live-bw-eleven-head-invariant-fourth-early-gaps 6
+dirk14-m6-two-two-live-bw-eleven-head-escaping-fourth-free-gaps 6
+dirk14-m6-two-two-live-bw-gram-formal-clean-profile 6
+dirk14-m6-two-two-live-bw-no-extra-common-roots 6
+dirk14-m6-two-two-live-bw-escaping-true-cube-unsaturated-transfer 6
+dirk14-m6-two-two-live-bw-twelve-head-invariant-fourth-regular-e-clock-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-invariant-fourth-origin-reverse-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-invariant-fourth-saturated-complete 6
+dirk14-m6-two-two-live-bw-twelve-head-invariant-fourth-formal-dependent-gap-moments 6
+dirk14-m6-two-two-live-bw-twelve-head-invariant-fourth-zero-formal-third-fourth-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-invariant-fourth-zero-formal-fifth-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-invariant-fourth-zero-formal-sixth-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-all-weighted-complete-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-raw13-pure-fifth-fibre 9
+dirk14-m6-two-two-live-bw-twelve-head-complete 6
+Verified 17 direct mathematical endpoint manifests and all entries.
+24 exact signed origin controls: genuine radical allowed; dual projection preserves the charged nonliteral law.
+144 literal carrier order controls: keep one weighted entry, causal pure rank one or two, dependent zero coefficient cases retained.
+111 local phase interfaces: only three charged nonformal free-scale leaves require the new arithmetic.

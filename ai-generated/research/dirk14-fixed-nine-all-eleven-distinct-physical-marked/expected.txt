@@ -1,0 +1,4 @@
+Every one of the five four-anchor quartic pencils has coprime shifted Hankel determinants; all five zero-origin specializations and the extra zero-s specialization have nonsingular five-node moment obstructions.
+The fixed signed 6-by-6 Hankel determinant is in (-1.4520e-24,-1.4518e-24); all six roots of its monic orthogonal sextic are real and separated.
+All 150 quartic-divisor, 200 origin-cubic-divisor and 200 s-cubic-divisor pair minors are separated from zero, by 6.50e-8, 5.03e-9, and 1.13e-7 respectively.
+The two simultaneous marked supports and the one- or two-collision rank argument then exclude every completion with exactly eleven physical nonzero b_i f_i entries at eleven distinct clocks, without prescribing any old active subset.

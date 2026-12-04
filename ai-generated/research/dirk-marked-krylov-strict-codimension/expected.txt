@@ -1,0 +1,4 @@
+All 3047 original rooted trees through SIZE eleven: the j=1 and j=2 adjoint identities have identical exact rational elementary weights on both sides; greatest sizes 13 and 14.
+All 200 original trees through SIZE eight: both terms of the concrete grade-five discrepancy cancel with zero, one, and two clock leaves; greatest size 14.
+A twenty-stage order-fourteen DIRK with at least four distinct nonzero-coordinate abscissae for b times a size-five zero-model discrepancy must have through-size-eight rank at most sixteen.
+The general strict codimension argument is field-linear, allows repeated stages and signed or vanishing pooled weights, and does not exclude the remaining rank-sixteen branch.

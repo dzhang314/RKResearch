@@ -1,0 +1,20 @@
+0 1 repeat candidate 3 honest/canonical remainder (0, 0)
+0 1 double candidate 5 honest/canonical remainder (0, 0)
+0 1 first candidate 1 honest/canonical remainder (0, 0)
+0 1 infty already excluded
+0 1 distinct: honest and mixed canonical resultant units on both harmonic sheets after cutting the forbidden spare at zero
+0 2 repeat candidate 3 honest/canonical remainder (0, 0)
+0 2 double candidate 5 honest/canonical remainder (0, 0)
+0 2 first candidate 1 honest/canonical remainder (0, 0)
+0 2 infty already excluded
+0 2 distinct: honest and mixed canonical resultant units on both harmonic sheets after cutting the forbidden spare at zero
+0 4 repeat candidate 3 honest/canonical remainder (0, 0)
+0 4 double candidate 5 honest/canonical remainder (0, 0)
+0 4 first candidate 1 honest/canonical remainder (0, 0)
+0 4 infty already excluded
+0 4 distinct: honest and mixed canonical resultant units on both harmonic sheets after cutting the forbidden spare at zero
+4 0 repeat candidate 3 honest/canonical remainder (0, 0)
+4 0 double candidate 5 honest/canonical remainder (0, 0)
+4 0 first candidate 1 honest/canonical remainder (0, 0)
+4 0 infty already excluded
+4 0 distinct: honest and mixed canonical resultant units on both harmonic sheets after cutting the forbidden spare at zero

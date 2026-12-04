@@ -1,0 +1,9 @@
+orbit 0 placement double-6/7 | exact finite/infinity multiplicities verified | modular projection degrees 662 616 | common degree 240
+orbit 0 placement double-4/5 | exact finite/infinity multiplicities verified | modular projection degrees 228 240 | common degree 24
+orbit 1 placement double-6/7 | exact finite/infinity multiplicities verified | modular projection degrees 662 616 | common degree 240
+orbit 1 placement double-4/5 | exact finite/infinity multiplicities verified | modular projection degrees 228 240 | common degree 24
+orbit 2 placement double-6/7 | exact finite/infinity multiplicities verified | modular projection degrees 662 616 | common degree 240
+orbit 2 placement double-4/5 | exact finite/infinity multiplicities verified | modular projection degrees 228 240 | common degree 24
+orbit 3 placement double-6/7 | exact finite/infinity multiplicities verified | modular projection degrees 662 616 | common degree 240
+orbit 3 placement double-4/5 | exact finite/infinity multiplicities verified | modular projection degrees 228 240 | common degree 24
+All 20 ordered failure pairs, both placements: no admissible paired sixth/seventh clock.

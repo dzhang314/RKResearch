@@ -1,0 +1,38 @@
+'RKResearch.Certified.Graded.DepthNine.Legendre.Opening.cubic_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Opening.fourth_path' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Opening.fourth_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.original_fourth_reverse_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Pencil.middle_scale' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Pencil.middle_relation_scaled' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Pencil.middle_relation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Uncancelled.eliminate_coefficient' depends on axioms: [propext,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Uncancelled.eliminate_stage' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Uncancelled.physical_quartic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.eliminate' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.interpolated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.from_head' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.original_front' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.original_rear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.original_rear_unweighted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

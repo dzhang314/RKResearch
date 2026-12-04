@@ -1,0 +1,11 @@
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-pure-fourth-finite 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-raw13-pure-curve 8
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-raw13-active-gap 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-consecutive-fourth 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-third-contact 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-all-weighted-causal-shear 6
+Verified 6 direct mathematical endpoint manifests and all entries.
+p=131: D keeps degree six; actual a residues 4,12,27,105,120,128.
+raw14: three cubic residues, all six quadratic residues, 36 unmarked and 108 marked complete place checks.
+raw13: irreducible degrees 1,1,2,2,2,4; 72 unmarked and 216 marked complete place checks.
+Unit guards and padded (5,5) determinants hold; both early G=0 carrier returns excluded.

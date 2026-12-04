@@ -1,0 +1,6 @@
+dirk14-width-twenty-marked-c2-fourteen-live-one-clean-rank-four-exclusion 7
+dirk14-width-twenty-marked-c2-fourteen-live-zero-clean-rank-four-exclusion 7
+dirk14-width-twenty-marked-c2-fourteen-live-two-clean-five-before 7
+Verified 3 direct mathematical endpoint manifests and all entries.
+Exact remaining physical slot census and both five-row primitive-rank gaps verified.
+Fifth rank three forced with at most one clean; two-clean maximal singleton rank excluded.

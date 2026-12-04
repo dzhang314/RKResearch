@@ -1,0 +1,3 @@
+extra ninth-size annihilator active: the three independently necessary quintic coefficients lie in (-109573,-109572), (-82675,-82674), (-62689,-62688)
+extra annihilator unused: 72 zero-penultimate marks and 72 zero-antepenultimate marks excluded; remaining 576 terminal determinants have modulus >6.796e-11
+all 720 ordered last-four configurations excluded on this fixed geometry and low trace; no unrestricted stage-count conclusion

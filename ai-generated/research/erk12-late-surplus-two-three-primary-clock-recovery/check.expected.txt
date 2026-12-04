@@ -1,0 +1,4 @@
+four-node recurrences: exact sum and product formulas; 4*d*mu1=1 forces a measured-node collision
+four independent rows m2..m5 on the four nonzero distinct reflected clocks
+three rational four-node families, including mixed signs: all masses, second-to-fifth moments and both recovered roots agree
+new nonshared clean has a nonzero hull/cardinal factor; primary m2 cannot vanish, unlike terminal F

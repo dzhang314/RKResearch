@@ -1,0 +1,9 @@
+dirk14-m6-two-two-live-bw-thirteen-head-fourth-charged-ingress 6
+dirk14-m6-two-two-live-bw-thirteen-head-unit-carrier-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-third-contact 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-unit-fourth-finite 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-unit-fifth-exclusion 9
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-retained-raw15-raw14-unit-exclusion 6
+Verified 6 direct mathematical endpoint manifests and all entries.
+Both exact characteristic-zero KH factors give the same quadratic for the real fourth and fifth.
+At prime 1361, all eight geometric earlier-clock places have a nonzero genuine fifth determinant at the other unit-quadratic root.

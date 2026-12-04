@@ -1,0 +1,23 @@
+module
+
+public import RKCert.ReviewedNative.SDIRK8GuardedTwoLateData
+
+@[expose] public section
+namespace RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.FibreTwo.LateRows
+open IntegerPolyRootReplay IntegerPolyRootReplay.Packing Graded.VerticalSexticProjection.Two
+open ScalarFibreReduction ScalarFibreReduction.Guarded
+open ScalarFibreReduction.Guarded.LateRows
+local notation "val" => IntegerPolyRootReplay.eval
+
+def cuArgs : Fin 3→ZP:=![yRes,RegularRows.betaRes,([0,1] : ZP)]
+def cuW : Witness:=⟨[1,671,345,132,304,528,91,167,933,514,158,844,895,786,192,134,130,136,95,529,105,181,286,689,971,738,148,436,327,221,747,849,430,777,182,345,258,708,100,297,719,280,924,357,573,241,575,772,90,862,233,990,659,810,725,531,664,539,437,539,953,718,752,86,498,799,362,437,773,787,332,306,877,147,67,971,333,407,374,359,169,422,697],[356,890,2199,3169,4490,5210,6728,6914,8050,9466,10432,11145,11768,11395,10679,10865,12171,12661,14365,15880,17345,17737,18413,20158,20447,20490,20423,19978,23098,20496,22891,24260,25048,25197,28363,29217,27680,28027,31023,28225,32455,31425,33648,33184,33767,33323,34332,35520,35425,37461,36157,39218,41014,40258,41592,41772,43217,44254,47008,46409,47656,46695,47921,49349,49600,49434,51535,51637,55846,52263,57920,56504,58102,56870,56568,58420,61342,61033,62404,62883,63707,64123,66601,64378,65520,66297,62076,67451,65172,62711,60436,60422,59304,55733,56080,55260,54270,55170,55257,56400,51538,54072,52163,52289,49658,49210,49135,50351,47687,47845,48671,47069,45765,46776,43113,42777,39788,44232,39268,40466,37279,39959,42042,37500,37693,31675,33924,34513,32969,32524,31454,34927,33139,30155,29863,29042,28527,26306,25297,24623,23579,23882,23691,21674,20461,18004,18395,17194,15500,14879,15239,13461,13733,11212,9273,8482,9021,8196,6592,6894,6252,6851,5469,3516,3515,2113,1135],17179869184⟩
+set_option maxRecDepth 24576 in
+set_option maxHeartbeats 4000000 in
+theorem cuCheck : cuW.check 1009 diagonal cuRes (cuN.substitute cuArgs)=true:=by decide
+theorem cuValue {A K Q : Type*} [CommRing A] [Field K] [CommRing Q] {f : A→+*K} {q : A→+*Q}
+    (B : Context 1009 diagonal f q) (y : Fin 3→K)
+    (hy : ∀i,Presented f q (y i) (val (cuArgs i) B.residue)) :
+    Presented f q (cuN.value y) (val cuRes B.residue):=
+  polynomial_gate B.residue B.characteristic B.vanishes y cuArgs hy cuN cuW cuCheck
+
+end RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.FibreTwo.LateRows

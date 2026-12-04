@@ -1,0 +1,5 @@
+phase 1, full degree 96 algebra mod 1009: 19 denominators/integer-expression outputs verified
+phase 2, full degree 84 algebra mod 1009: 19 denominators/integer-expression outputs verified
+phase 1 all 25 strict-matrix coordinates agree on the entire degree 96 fibre
+phase 2 all 25 strict-matrix coordinates agree on the entire degree 84 fibre
+all 44 generated Lean sources match byte for byte

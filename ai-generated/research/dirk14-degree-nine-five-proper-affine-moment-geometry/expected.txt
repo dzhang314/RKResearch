@@ -1,0 +1,4 @@
+Affine moment branch: seven-equation 7-dimensional contraction, radius 1e-68, L < 1e-51.
+Six positive separated physical clocks. Old scale non-Jacobi. First three V evaluations invertible.
+Nested moduli: 3+2+1 primitives; T reconstructed for two independent early-row presets and all six anchored monomials.
+Last diagonal exactly zero by the moment identity. Geometry only; no physical RK tableau asserted.

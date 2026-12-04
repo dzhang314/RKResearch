@@ -1,0 +1,2 @@
+Prime 103, degree-four splitting field: seven simple interior-grid roots.
+Endpoint factor 1 and four interior factors, complementary interior receiver: 105/105 nonzero stops.

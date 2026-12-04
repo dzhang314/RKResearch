@@ -1,0 +1,26 @@
+# The reverse rank surplus is already present by grade four
+
+For a real strictly explicit order-16 tableau at the original width-26, pure-grade-eight rank-ten midpoint, suppose the first reverse seed is zero. Then \(L_6=E_8^\perp\) has rank seven by the [minimal reverse-rank exclusion](../erk16-real-minimal-reverse-rank-six-excluded/README.md). Define the first surplus grade \(\tau\) by \(\dim L_\tau=\tau+1\); paid strict rank growth means the excess is zero before \(\tau\) and one thereafter. Then \(\tau\le4\), for every original quadratic seed count and with no restrictions on forward trace or terminal fit.
+
+## 1. The earlier obstruction only needs four actual bands
+
+Use \(Y,N,\mathbf d,D_j\) as in the [signed reverse support argument](../erk16-real-minimal-reverse-flag-nonunit-offseed/README.md). The impossibility in the minimal reverse-rank theorem in fact requires only
+\[
+ ND_j\subseteq D_{j+1}\quad(1\le j\le3),\qquad
+ N(Y^{m+1}\mathbf b)-Y^{m+2}\mathbf b/(m+2)\in D_{m+1}
+                                              \quad(0\le m\le2),
+\tag{1}
+\]
+and the same ordinary and signed first moments. The reason is that the degree-five positive-integral comparison for duplicate clocks, previously used to establish equality of the normalized \(w\)-values, can be replaced by a direct causal interpolation.
+
+As before, work either in the whole original seed order when \(Y\mathbf b\) is seed-supported, or in the seed suffix strictly later than the latest actual \(d_j=0,y_jb_j\ne0\). Before the first occurrence of the fourth distinct seed clock in that segment (or in the whole segment if it has at most three), suppose there is a first reverse physical seed \(i\) at which \(w_i=y_ib_i/d_i\) differs from a preceding copy at the same clock \(x\). A unit clock \(x=0\) needs no proof since \(w=0\) on every copy there. For \(x\ne0\), by the choice of \(i\), on **all physical predecessors of \(i\)** in this reverse segment, \(w\) is uniform at each numerical clock. There are at most three such clocks, so these data are the evaluation of a polynomial \(Q\) of degree at most two. The same \(Q\) represents \(w\) on all predecessors of the older copy too. The actual normalized map \(T\) on seed obeys \(TQ\in\mathbb R[X]_{\le3}(\mathbf y)\) by \(ND_3\subseteq D_4\). Therefore its two actual \(Tw\) reads coincide at \(x\). The two values of the paid constant partner \(R_0=Tw-Xw/2\) coincide as well, giving \(x(w_i-w_{\rm older})/2=0\). This contradicts the selected difference without appealing to a polynomial primitive of degree above one.
+
+With this duplicate replacement, the local four-clock Newton calculation of the prior proof uses only \(0\le m\le j\le2\); the polynomial identities and induction use only \(R_1\) or \(R_2\). The original latest offseed stop at at most three suffix clocks just evaluates \(ND_3\), and the stop with four or more evaluates \(ND_2\) and \(R_1\) or \(R_2\). Nothing in these steps used higher degree partners. The whole supported-input case still earns four distinct clocks, if needed, by the ordinary reflected positive test \(X\) times the square of a hull of degree at most three. The final ordinary second or third moment and the signed first moment give the same contradiction. Thus (1) is sufficient. In particular, if \(L_j=D_j\) through \(j=4\), all assumptions of (1) are already earned by the actual original recursion and monomial credits.
+
+## 2. Apply to all original seed counts
+
+Write \(n\) for the number of distinct physical quadratic seed clocks. If \(n\ge4\) and \(\tau\ge5\), the true mark spaces \(D_j\subseteq L_j\) have dimension \(j\) through four; by the ranks they equal \(L_j\). Therefore (1) excludes this possibility.
+
+For \(n\le3\), use the low flag argument in [the earlier width-25 analysis](../erk16-width25-eighth-nine-rank-seven-low-seeds-cyclic/README.md#1-where-the-sole-reverse-excess-can-start), but only its initial rank claims, re-earned as follows. If \(n=2,3\) and \(\tau\ge5\), \(L_n=D_n\) is the actual invariant space spanned by all signed fibre rows, and the original next target \(L_{n+1}\) contains its true \(N\)-image and every reflected primitive residual through degree three. This \(L_n\) annihilates the constant by the paid grade; the reflected clock-block detector supplies two failed nonzero blocks, and the outgoing Hermite gain of two exceeds the assumed one-dimensional step. If \(n=1\) and \(\tau\ge5\), the true two-seed and monomial flags have the identical four minimal ranks by native lower growth and their inclusion. The same Hermite test ensures the two clock escapes \(L_2+Y L_2\ne L_2\) and \(L_3+Y L_3\ne L_3\), since invariance of either would cost two dimensions at its next step. These are exactly the genuine low hypotheses of the [paid physical one-label proof](../erk16-paid-physical-weak-ingress/README.md#2-a-fully-paid-exclusion-of-one-quadratic-seed-site). Its only remaining inputs are actual strict reverse chronology and scalar moments through order eight, both available here. No width-25 pure rank conclusion is used.
+
+Hence \(\tau\) is \(2,3\), or \(4\). This does not exclude any surviving early-surplus case, change the unrestricted lower bound, or claim a Lean-native theorem.

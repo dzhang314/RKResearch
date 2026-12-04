@@ -1,0 +1,3 @@
+Exact degree-18 Gröbner projection: six coefficient pairs, one pair with nonzero endpoint values.
+The surviving Jacobi quartic has three zero first-receiver stops.
+The exact second-receiver polynomial gcd is s^2*(s-1)^2; no admissible s survives.

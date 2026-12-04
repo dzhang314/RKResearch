@@ -1,0 +1,8 @@
+z=3: (r-4)^35 and one irreducible degree-50 factor; r=4 gives D(r)=0
+good place mod 997: r=445, t=103, x=285; full (5,10) and (2,3) pairs with linear gcds
+coprime marker e=679; charge roots 281,918; charge numerators 506,118; fifth minors 406,898
+y,k 281 918 pure-prefix ranks [1, 2, 3, 5, 7, 10, 11] ; twelve-equation minor 886 at zero-based rows [0, 1, 2, 3, 6, 8, 10, 12, 23, 21, 32, 41]
+three divided grade-eight residuals in basis 1,X,X^2: [[644, 789, 286], [419, 497, 257], [285, 161, 541]] ; determinant 116
+y,k 918 281 pure-prefix ranks [1, 2, 3, 5, 7, 10, 11] ; twelve-equation minor 111 at zero-based rows [0, 1, 2, 3, 6, 8, 10, 12, 23, 21, 32, 41]
+three divided grade-eight residuals in basis 1,X,X^2: [[644, 789, 286], [419, 497, 257], [285, 161, 541]] ; determinant 116
+first 12 plus new distinct clean rows 13,14: pure grade 8 rank >= 11+2=13 > 12

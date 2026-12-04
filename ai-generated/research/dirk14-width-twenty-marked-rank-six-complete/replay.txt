@@ -1,0 +1,17 @@
+dirk14-width-twenty-terminal-one-cubic-normalization 7
+dirk14-width-twenty-marked-rank-six-zero-pool-projection 7
+dirk14-width-twenty-marked-live-nonc2-complete 7
+dirk14-width-twenty-marked-two-clean-complete 7
+dirk14-width-twenty-marked-live-q-label-cap 7
+dirk14-width-twenty-marked-proper-clean-complete 7
+dirk14-width-twenty-marked-c2-affine-D-sixth-direct-exclusion 7
+dirk14-width-twenty-marked-c2-quadratic-sixth-direct-exclusion 7
+Verified 8 direct mathematical endpoint manifests and all entries.
+zero pools: 10 ledger cases
+non-C2: 5 ledger cases
+multiple cleans: 1 ledger cases
+proper clean: 1 ledger cases
+literal clean origin: 1 ledger cases
+no clean with repeated zero: 1 ledger cases
+no clean without repeated zero: 1 ledger cases
+The original marked rank-six flag is exhausted; no claim about other rank tuples.

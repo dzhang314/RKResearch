@@ -1,0 +1,15 @@
+PASS 01234 first two raw; honest cubics 3->0; raw finite rank 24; det mod 479 100
+PASS 01243 first two raw; honest cubics 3->0; raw finite rank 24; det mod 479 14
+PASS 01423 first two raw; honest cubics 3->0; raw finite rank 24; det mod 479 445
+PASS 02134 first two raw; honest cubics 3->0; raw finite rank 24; det mod 479 226
+PASS 02143 first two raw; honest cubics 3->0; raw finite rank 24; det mod 479 243
+PASS 02314 first two raw; honest cubics 3->0; raw finite rank 24; det mod 479 29
+PASS 02341 first two raw; honest cubics 3->0; raw finite rank 24; det mod 479 337
+PASS 02413 first two raw; honest cubics 3->0; raw finite rank 24; det mod 479 393
+PASS 02431 first two raw; honest cubics 3->0; raw finite rank 24; det mod 479 236
+PASS 04123 first two raw; honest cubics 3->0; raw finite rank 24; det mod 479 306
+PASS 04213 first two raw; honest cubics 3->0; raw finite rank 24; det mod 479 54
+PASS 04231 first two raw; honest cubics 3->0; raw finite rank 24; det mod 479 277
+PASS 40123 first two raw; honest cubics 3->0; raw finite rank 24; det mod 479 138
+PASS 40213 first two raw; honest cubics 3->0; raw finite rank 24; det mod 479 410
+PASS 40231 first two raw; honest cubics 3->0; raw finite rank 24; det mod 479 245

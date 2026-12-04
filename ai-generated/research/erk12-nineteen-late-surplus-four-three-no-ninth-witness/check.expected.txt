@@ -1,0 +1,4 @@
+split prime 1021 full parameter dimensions 40 80 stage-ten resultant norms 865 653
+split prime 2237 full parameter dimensions 40 80 stage-ten resultant norms 1139 1910
+both repeated-pair placements: all 120 parameter multiplicities covered; no excluded denominators
+ninth-stage honest witness impossible; genuine other failure is always physical 10 or 11

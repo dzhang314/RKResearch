@@ -1,0 +1,12 @@
+dirk14-width-twenty-marked-live-q-label-cap 7
+dirk14-width-twenty-marked-nonc2-zero-pools-complete 7
+dirk14-width-twenty-marked-zero-pool-four-clean-exclusion 8
+dirk14-width-twenty-tight-quadratic-five-ghost-reduction 7
+dirk14-width-twenty-marked-c2-zero-pool-triple 7
+Verified 5 direct mathematical endpoint manifests and all entries.
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-GRADE-SIX.md 1
+ai-generated/lower-bounds/proof-dependencies/dirk_grade_five_single_head_refunded_fifth_debut_through_seven_20261123.md 1
+79 exact resultant values verify const·K·(L7′)^2·Z60, with degree bound 78.
+Fixed right-kernel split place 40849 roots [10540, 20031, 30959, 32165, 32431, 40415] ordered primitive product 6475
+Six simple exact real residual intervals: (-8/273, -127/4334); (-245/9178, -13/487); (-174/8839, -5/254); (60/2209, 49/1804); (241/766, 454/1443); (960/1301, 701/950)
+Marked non-C2 unit-seventh chart reduces to 13 singleton, four ghost and two clean rows.

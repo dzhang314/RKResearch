@@ -1,0 +1,12 @@
+dirk14-width-twenty-marked-live-nonc2-unit-thirteen 8
+dirk14-width-twenty-marked-live-q-label-cap 7
+dirk14-width-twenty-marked-zero-pool-four-clean-exclusion 8
+dirk14-width-twenty-marked-delta-one-zero-pool-complete 7
+dirk14-width-twenty-terminal-one-cubic-normalization 7
+Verified 5 direct mathematical endpoint manifests and all entries.
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-GRADE-SIX.md 1
+1009 complete factor degrees [4, 6, 6, 11, 12, 22, 59] resultant certificate 6a5dfb58647ce9990f2b10baed0594226da798ab8036d6eaf26c9181eb6de0d0
+1013 complete factor degrees [1, 1, 1, 2, 7, 16, 33, 59] resultant certificate ef341ea96db64628bd02794e2bfc330945ec332f467de945b8ec71045098579a
+1019 complete factor degrees [57, 63] resultant certificate 886800b7267669faea03c4629a207ed5ed29e2dd5ab4fe376ba25520e40c2b5a
+Fixed K6 ratios on 60 ordered latest/earlier-pair placements: product 18627 modulo 40849.
+Every three-clean extra-seventh candidate fails the paid grade-four contrast cut.

@@ -1,0 +1,10 @@
+sixth physical rough clock [0.113381360387 +/- 1.22e-13] 8- and 9-row determinants [-4.54701181e-6 +/- 3.12e-15] [-5.59745097e-7 +/- 4.04e-16] clean physical diagonal [-0.01700511487 +/- 1.36e-12] all original trees on 10 rows 85
+matched cubic sixth root, two paid fresh rows [0.1133813603871 +/- 2.11e-14] [0.2436901523161 +/- 3.44e-14] [0.7942769456240 +/- 7.65e-15]
+genuine scalar family d(b,s,n,m)/da [-0.03122810573 +/- 4.41e-12] [0.1197126356 +/- 4.79e-11] [0.005079872508 +/- 1.53e-13] [-0.03874113013 +/- 2.29e-12]
+reverse-six moment solution [0.97825197990 +/- 2.84e-12] [0.58042263879 +/- 3.76e-13] [1.8743004946 +/- 2.30e-12] [1.1825552249 +/- 6.58e-12] [0.415161517931 +/- 8.33e-14]
+joint 17-variable contraction [1.6684182e-290 +/- 1.74e-298] [1.4385624e-80 +/- 4.37e-88] [3.6506684e-26 +/- 2.44e-34]
+physical eta/zeta [0.398081982763 +/- 2.79e-13] [0.759030856238 +/- 3.20e-13]
+actual 20-stage correction minors [-5.597451e-7 +/- 2.60e-15] [-6.437590e-40 +/- 3.73e-47]
+all original rooted trees [1, 1, 2, 4, 9, 20, 48, 115, 286, 719, 1842, 4766, 12486] 20299 maximum outward error [1.447297313e-56 +/- 4.18e-66]
+order-14 b^T C^6 A c^6 minus 1/98 [-1.41782040144e-7 +/- 4.74e-19]
+rough triple mark [8.016829210e-7 +/- 3.00e-19] physical weights sign +,-,0 13 6 1

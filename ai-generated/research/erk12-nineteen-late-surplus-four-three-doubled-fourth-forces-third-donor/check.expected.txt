@@ -1,0 +1,2 @@
+p = 1021 : 20 ordered fixed pairs x 2 other harmonic model clocks
+all 40 pairs of projections lose the forced P(y)^2; degrees 9 and 14, gcd 1

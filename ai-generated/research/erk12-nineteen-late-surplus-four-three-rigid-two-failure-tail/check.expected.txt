@@ -1,0 +1,3 @@
+all 114 ordered candidates: nonfixed off-double measured clocks; lambda != 1
+regular double: 2 nonmodel plus 1 model nondirty peers
+distinct-6/7 with both failures off invariant clocks: fixed sites 10,11; fifth score 12

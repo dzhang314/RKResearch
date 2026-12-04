@@ -1,0 +1,8 @@
+changed scalar parameters and original two-equation Jacobian [-0.0053572323620233 +/- 1.42e-17] [0.040112422265252 +/- 1.04e-16] [-8.7460793508e-26 +/- 2.90e-37] min scalar mass [0.016881886639 +/- 2.79e-13]
+first measured, auxiliary cubic root, fourth rough [0.6452690088612 +/- 2.28e-14] [1.321391699298 +/- 1.45e-13] [0.6161106981303 +/- 3.55e-14] distinct with nonzero separating difference [0.7052810012 +/- 3.25e-11]
+physical first four roughs [0.4527762206190 +/- 3.78e-14] [-1.597174226117 +/- 4.06e-14] [0.1829058356153 +/- 2.87e-14] [0.6161106981303 +/- 3.55e-14] two later mandated clocks [0.146203671175 +/- 2.14e-13] [0.563381196951 +/- 2.76e-13] pole [0.446980429011 +/- 3.70e-13]
+original physical rows and input-image equalities 8 80 measured coefficients on four roughs [0.2385717788 +/- 2.55e-11] [-8.877158303e-7 +/- 4.13e-17] [0.2658126030 +/- 4.51e-11] [0.08366406328 +/- 3.55e-12] diagonal exactly 0
+allowed ninth clock [0.14620367118 +/- 4.79e-12] original ten-by-ten determinant [2.2685926488e-17 +/- 2.43e-28]
+allowed ninth clock [0.56338119695 +/- 1.28e-12] original ten-by-ten determinant [1.2862590223e-19 +/- 3.12e-30]
+allowed ninth clock [0.060512449677 +/- 4.51e-13] original ten-by-ten determinant [3.3267187711e-20 +/- 3.89e-32]
+allowed ninth clock [0.35694019148 +/- 9.85e-13] original ten-by-ten determinant [3.7171808543e-19 +/- 2.73e-30]

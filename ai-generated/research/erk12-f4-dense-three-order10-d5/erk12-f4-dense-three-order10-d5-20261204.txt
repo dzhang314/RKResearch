@@ -1,0 +1,12 @@
+Exact D3-lift update has three pivot rows; all four late cofactor pins are unchanged.
+All 115 projected original linear equations hold identically in the guarded lift.
+Exact rational lift passes the third independent D5 mark; no extra physical stage.
+All nine original five-leaf single-child conditions at order eleven passed.
+Actual S5 rank 5; old endpoint discrepancy and original rough-mask combination verified.
+Literal nu, D3, D4, D5 annihilate full compensated profile spaces through 7, 6, 5, 5.
+All 1205 original weights through ten; exact ordered stream SHA256: 0ab014be4718707b23215d2211a171081ddd334669c1e7a31587a396974f1146
+First strict order-eleven failure tree: ((), (), (), (), ((), (), (), (), ()))
+First strict order-eleven normalized residual: 292667483260536420531361812093404079237066514204724017476046897825451797893980287985083940835013929415838258473337986269176211961719712129086761587421071045121469850540720459345622778324821457934837/2595279386712085193404929324087709974059999878824638421326751838068809868309817572114652533054732539100174138459566754173648981492066613754934691981095260802757982614489434093384513865573548762988000
+Original size-five plus size-five conditions failing: 45 of 45
+First such normalized residual: -519574.8627723874
+Nonzero grade-nine mirror difference and blocked size-ten unary checked.

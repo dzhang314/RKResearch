@@ -1,0 +1,13 @@
+mid anchor 2 number-field degree 3 place degree 1 : no r
+mid anchor 2 number-field degree 26 place degree 6 : no r
+mid anchor 2 number-field degree 81 place degree 1 : chow
+mid anchor z number-field degree 6 place degree 1 : no r
+mid anchor z number-field degree 30 place degree 1 : no r
+mid anchor z number-field degree 120 place degree 3 : chow
+quart anchor 2 number-field degree 12 place degree 1 : no r
+quart anchor 2 number-field degree 104 place degree 1 : no r
+quart anchor 2 number-field degree 324 place degree 1 : chow
+quart anchor z number-field degree 24 place degree 1 : no r
+quart anchor z number-field degree 120 place degree 1 : no r
+quart anchor z number-field degree 480 place degree 1 : chow
+both original calibration anchors excluded for all five nonzero shared roots on the specified (2,3) chart

@@ -1,0 +1,5 @@
+rational operator pencil, five moment equations, two cubic constraints, and genuine eighth-row determinant; the quadratic norm numerator is proportional to a square of a square-free degree-18 polynomial
+normalized seventh clock isolated near .8664314982824, conjugate chronological determinant has magnitude >10; three original adjusted primitive interpolants all have degree at most four
+16 distinct real marked clocks, gap >.03075; minimum individual |bf|>1.447e-16; fourteen positive and five negative weights; kappa in (9.36090,9.36091)e-9
+actual through-six and through-seven ranks 9 and 12, first-marked moments through degree ten, genuine lower-triangular tableau
+all 7813 original trees through order 12 have absolute residual enclosures <1.06e-219; size-13 residual in (-.000000283193,-.000000283192)

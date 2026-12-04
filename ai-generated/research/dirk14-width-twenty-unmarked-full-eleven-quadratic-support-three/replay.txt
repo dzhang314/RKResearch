@@ -1,0 +1,5 @@
+dirk14-width-twenty-unmarked-forward-core-weighted-coupling 7
+Verified 1 direct mathematical endpoint manifests and all entries.
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-GRADE-SIX.md 1
+Fixed degree-three orthogonal polynomial for x dx: 35*x^3 - 60*x^2 + 30*x - 4.
+Two refunded proper-pivot primitives have common roots only 0 and 1.

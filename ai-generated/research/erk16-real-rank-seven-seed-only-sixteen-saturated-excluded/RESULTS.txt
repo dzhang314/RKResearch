@@ -1,0 +1,5 @@
+fixed K7 3 140 2058
+fixed K7 4 105 2231
+moving reflected cubic: degrees 15 14 13, gcd 1
+moving reflected quartic: degrees 280 280 280, gcd 1
+moving quintic: degrees 210 588, gcd 1

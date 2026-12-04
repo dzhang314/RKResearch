@@ -1,0 +1,3 @@
+fixed Radau degree 7: normalized norm residues 2058 and 2272
+moving Radau degree 8: both norm degrees 280; residue gcd 1
+six distinct living offseed clocks excluded

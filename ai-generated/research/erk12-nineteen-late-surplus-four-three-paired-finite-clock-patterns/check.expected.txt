@@ -1,0 +1,9 @@
+orbit 0 placement 0 saturated norm degrees 216 376 gcd 0; real guard checks 34
+orbit 0 placement 1 saturated norm degrees 120 120 gcd 0; real guard checks 37
+orbit 1 placement 0 saturated norm degrees 216 376 gcd 0; real guard checks 34
+orbit 1 placement 1 saturated norm degrees 120 120 gcd 0; real guard checks 37
+orbit 2 placement 0 saturated norm degrees 216 376 gcd 0; real guard checks 34
+orbit 2 placement 1 saturated norm degrees 120 120 gcd 0; real guard checks 37
+orbit 3 placement 0 saturated norm degrees 216 376 gcd 0; real guard checks 34
+orbit 3 placement 1 saturated norm degrees 120 120 gcd 0; real guard checks 37
+finite clocks and normalized amplitudes on 3--11; at most 17496000 labelled patterns

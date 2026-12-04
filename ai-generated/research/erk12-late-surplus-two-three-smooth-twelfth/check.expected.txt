@@ -1,0 +1,2 @@
+strict commutator minor: two nonzero successive clock differences force the 11,10 tap to vanish
+two roots, one common finite scale: padded resultant and both first derivatives vanish, even with a leading-degree drop

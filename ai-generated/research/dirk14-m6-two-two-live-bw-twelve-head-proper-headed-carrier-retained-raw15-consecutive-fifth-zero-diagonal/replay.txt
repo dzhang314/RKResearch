@@ -1,0 +1,21 @@
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-third-contact 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-retained-root-tail 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-consecutive-fourth 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-consecutive-fifth-equations 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-consecutive-zero-fifth-diagonal-exclusion 9
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-nonzero-fifth-direct-exclusion 7
+Verified 6 direct mathematical endpoint manifests and all entries.
+Universal raw15 fifth clock: exact square K*^2, without assuming a nonzero carrier ratio at raw15.
+The lone nonzero-diagonal projection has bidegree (18,9); either nonzero affine recovery slope forces E divisible by it.
+The actual chi=D=0 case is impossible by its unit primitive gcd.
+Knonzero: full projected gcd degree 14.
+  x field degree 2: omega 0 -> 0.
+Klinear: full projected gcd degree 58.
+  x field degree 20: one omega; E vanishes on the entire degree-1 actual fifth gcd.
+  x field degree 2: omega 0 -> 0.
+dropslopes: full projected gcd degree 88.
+  x field degree 2: omega 1 -> 0.
+  x field degree 2: omega 1 -> 0.
+  x field degree 6: one omega; E vanishes on the entire degree-2 actual fifth gcd.
+  x field degree 2: omega 0 -> 0.
+The actual fifth diagonal is zero whenever these proper fourth and fifth rows are consecutive; no other placement is claimed.

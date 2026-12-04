@@ -1,0 +1,2 @@
+Exact causal homogeneous section, colliding head, zero scalar mass and strict compressed advance checked.
+Exact two Hermite ratios agree with the written zero-scalar-mass contradiction.

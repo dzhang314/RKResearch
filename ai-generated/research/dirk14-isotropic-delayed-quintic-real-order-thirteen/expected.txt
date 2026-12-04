@@ -1,0 +1,7 @@
+regulated five-site reverse geometry [0.60959862101034 +/- 2.24e-15] [0.07414221856080 +/- 1.35e-15] [0.5897061136449 +/- 2.61e-14] [1.786230639267 +/- 1.25e-13] 1.000000000000 [0.05880683076619 +/- 4.37e-16]
+physical 20 measured in slot 7 [0.314528385172 +/- 4.87e-13] true fourth vector [-4100.52589618 +/- 8.43e-10] new eighth physical [0.623040948719 +/- 3.18e-13] candidate self tap [-0.1266009419 +/- 2.14e-11] available donor ranks [-1.5935159e-10 +/- 8.16e-19] [-2.0292088e-14 +/- 3.45e-22] adjoints 7 [1.8388033e-30 +/- 2.47e-38] forward zero-model moments checked
+two projected identities and signed square [1.7671059696e-13 +/- 7.12e-25] [-3.1366748464e-37 +/- 2.60e-48] [+/- 5.60e-118]
+Jacobian for three genuine gates [1183.113926481 +/- 2.32e-10] origin weight [0.015396931565832 +/- 3.71e-16] scalar degree-14 residual [-3.3644863769767e-10 +/- 9.66e-25]
+actual clocked square [4571865.7529887 +/- 8.27e-9] transferred canonical clocked square [1861963989.3456 +/- 2.10e-5]
+original trees through order thirteen 20299 max outward [2.551771615e-108 +/- 3.55e-118]
+separated size-fourteen failures 19361 first tree ((), (), (), (), (), (), ((), (), (), (), (), ())) first residual [-1.0231091946104e-7 +/- 4.80e-21]

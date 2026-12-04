@@ -1,0 +1,15 @@
+Affine moment branch: seven-equation 7-dimensional contraction, radius 1e-68, L < 1e-51.
+Six positive separated physical clocks. Old scale non-Jacobi. First three V evaluations invertible.
+Nested moduli: 3+2+1 primitives; T reconstructed for two independent early-row presets and all six anchored monomials.
+Last diagonal exactly zero by the moment identity. Geometry only; no physical RK tableau asserted.
+Genuine nine-row repeated-Lobatto seed plus three pilots, with F6/F7 ranks 3/5 and invertible P5 decoder. Third pilot uses the earlier rows.
+Five actual appended DIRK rows. Seven distinct measured sites; non-Jacobi scale in (.923,.924), hidden-pair k in (.00603,.00606), coupled third pilot in (.453,.456).
+All 85 profiles through size seven pure. All 115 original eighth profiles fit their required one-dimensional shape (48 genuinely nonzero).
+All 286 original size-nine profiles fit their required three-dimensional shape on all seven measured sites (163 genuinely nonzero).
+All 719 original size-ten profiles fit the required five-dimensional shape on the same seven sites.
+Fourteen-row P10+F6 decoder full; on nine rows the compensated-through-eight columns have full seven-dimensional anchor-zero span.
+No output weights, six terminal rows, order-fourteen method, or improved stage bound are claimed.
+The true eighth Jacobi discrepancy has mass 1/56 and zero first through sixth (1-x)-moments.
+The augmented seven-rough-plus-eighth-mass original-profile minor has determinant in (2.1248e-26,2.1249e-26), up to the stated nonzero mass normalization.
+The eleven-site cubic moment matrix has determinant in (1.6797e-20,1.6798e-20); the unique monic cubic has discriminant in (-1.2571e-5,-1.2570e-5).
+No real six-row completion with six new pairwise distinct abscissae off all old abscissae, independently of the twenty output weights. A changed inlet or a genuine abscissa collision is not excluded.

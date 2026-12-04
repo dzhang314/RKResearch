@@ -1,0 +1,19 @@
+refined the same certified six-variable real root to radius < 1e-180
+exact forward defect 5 rank 4 pivot trees ['[[[]]]', '[[[[]]]]', '[[[[[]]]]]', '[[[[][]]]]']
+exact forward defect 6 rank 5 pivot trees ['[[[]]]', '[[[[]]]]', '[[[[[]]]]]', '[[[[][]]]]', '[[[[[[]]]]]]']
+exact short big-child discrepancy rank cumulative 6..11: [2, 4, 5, 6, 7, 8]
+first-level fold 13 20 zero mate False shape 32 x 45 ranks 32 32
+first-level determinant enclosure [-6.41995220524e-128 +/- 2.65e-140] min pivot [4.34001957564e-9 +/- 2.32e-21]
+certified nonseparated first-level solution; free tap rank 13 max |particular shift| [18419.03765 +/- 4.29e-6]
+outer unary exact projection coordinate 6 baseline [-0.31980866 +/- 2.23e-9] free y 12
+quiet later mate False original augmented horizontal minor [9.99468936899711e-27 +/- 3.73e-42]
+zero-based rows of original outer-unary cohort [459, 0, 135, 451, 306, 334, 530, 5, 48, 183, 20, 68]
+zero-based columns (A0, A1, y1, y0) [24, 25, 19, 18, 3, 20, 0, 16, 1, 21, 22, 2]
+first-level fold 13 20 zero mate True shape 32 x 38 ranks 32 32
+first-level determinant enclosure [3.01671191637e-133 +/- 4.55e-145] min pivot [3.60796074434e-9 +/- 2.38e-21]
+certified nonseparated first-level solution; free tap rank 6 max |particular shift| [18419.03765 +/- 4.29e-6]
+outer unary exact projection coordinate 6 baseline [-0.31980866 +/- 2.23e-9] free y 12
+quiet later mate True original augmented horizontal minor [2.12919582124148e-21 +/- 2.57e-36]
+zero-based rows of original outer-unary cohort [459, 0, 135, 451, 306, 334, 5, 530, 48, 183, 20, 68]
+zero-based columns (A0, A1, y1, y0) [24, 25, 20, 19, 3, 23, 17, 0, 1, 21, 22, 2]
+the 20-to-13 fold with literal profiles through size six admits no exact real order-12 repair

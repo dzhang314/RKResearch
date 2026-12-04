@@ -1,0 +1,5 @@
+dirk14-width-twenty-marked-extra-seventh-clean-prefix-ranks 7
+dirk14-width-twenty-marked-extra-seventh-two-clean-mesh 7
+dirk14-width-twenty-marked-live-nonc2-final-mesh 7
+Verified 3 direct mathematical endpoint manifests and all entries.
+Exact primitive matrix has rank three off zero and rank at least two with a live origin.

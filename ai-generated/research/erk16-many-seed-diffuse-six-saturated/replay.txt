@@ -1,0 +1,2 @@
+Seed origin: 71 69 67 65 gcd (s-3/4)^5.
+Contrast origin: 344 334 326 260 248 236 gcd (s-3/4)^16.

@@ -1,0 +1,5 @@
+Independent valuation input reconstructed from its own fourth-clock code; all signed integer coefficients coincide.
+The integral clock cofactor equals 10070523904*h^3*S(g,u+v,uv) in Z[g,u,v], verified coefficientwise.
+The original guard h equals g^4*pi^3*(pi-sigma+1)^2*(pi-2*sigma+4) after symmetric substitution.
+Valuation algorithm input S: 6610 nonzero integer terms; degrees (g,sigma,pi) (42, 18, 18) ; total sigma/pi degree 18; SHA256 35789363515af471cb659fc00596baaa2c3bf914711937938f5c98f8d11bef42
+Content one; exact 168955354770571264/4^12 scale; no factor treated as a residue unit. The guard is cancelled only in the original characteristic-zero field.

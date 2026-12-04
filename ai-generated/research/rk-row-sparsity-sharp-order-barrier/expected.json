@@ -1,0 +1,36 @@
+{
+  "interpolationRanks": [
+    2,
+    4,
+    7,
+    12,
+    19,
+    30,
+    45,
+    67
+  ],
+  "nonzeroTerms": [
+    1,
+    2,
+    3,
+    7,
+    14,
+    24,
+    41,
+    64
+  ],
+  "counts": [
+    1,
+    1,
+    2,
+    4,
+    9,
+    20,
+    48,
+    115,
+    286
+  ],
+  "total": 486,
+  "memo": 831,
+  "determinantRequiredAtOrder10": "1/21600"
+}

@@ -1,0 +1,9 @@
+dirk14-width-twenty-marked-c2-affine-D-fifth-quartics 7
+dirk14-width-twenty-marked-c2-dead-fourth-direct-exclusion 7
+dirk14-width-twenty-marked-c2-live-explicit-fourth-direct-stop 7
+Verified 3 direct mathematical endpoint manifests and all entries.
+sigma -7: no extra zero and no possible sixth proper clock
+sigma -6: no extra zero and no possible sixth proper clock
+sigma -5: no extra zero and no possible sixth proper clock
+sigma -4: no extra zero and no possible sixth proper clock
+sigma -3: no extra zero and no possible sixth proper clock

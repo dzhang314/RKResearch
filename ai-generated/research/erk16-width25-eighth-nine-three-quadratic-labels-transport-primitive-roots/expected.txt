@@ -1,0 +1,1 @@
+One-label discriminant, two-label discriminant, and both double-root seed coincidences: exact.

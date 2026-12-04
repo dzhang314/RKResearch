@@ -1,0 +1,18 @@
+penultimate contact direction -71054947347147640/62326072000808239 live first tap 2.991415357334992 two free taps
+second marked adjoint exactly the incoming-row difference plus the half-contact contrast
+grade 1 all actual order failures 0 first None
+grade 2 all actual order failures 0 first None
+grade 3 all actual order failures 0 first None
+grade 4 all actual order failures 0 first None
+grade 5 all actual order failures 0 first None
+grade 6 all actual order failures 0 first None
+grade 7 all actual order failures 0 first None
+grade 8 all actual order failures 0 first None
+grade 9 all actual order failures 0 first None
+grade 10 all actual order failures 0 first None
+grade 11 all actual order failures 500 first ((), (), (), (((), (), (), (), ()),))
+grade 12 all actual order failures 1899 first ((), (), (), (), (((), (), (), (), ()),))
+actual ordered contact inlet; all targeted short, first and one-mark/unary trees 4865 through 12
+physical late half contact first differs from old forward half at [(9, (((), ((), (), (), (), ())),))]
+all 1205 true rooted conditions through size ten; exact size-eleven failure
+fixed-clock fixed-ray next-contact impossibility: actual coefficient rank 2 and augmented rank 3

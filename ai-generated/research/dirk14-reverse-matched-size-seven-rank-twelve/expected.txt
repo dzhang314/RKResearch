@@ -1,0 +1,4 @@
+seven-variable physical contraction: radius 1e-150, displacement <1.52e-224, Lipschitz <3.75e-110; constrained gain derivative in (-.003942,-.003941)
+fourteen distinct real marked roots, gap >.00265; four unmarked weighted sites; all 32 scalar/marked moments through the order-14 budget
+true ranks 9 through size six and 12 through size seven; actual first six seed rows and all seven reverse template conditions verified
+all 7813 original elementary weights through size twelve: max absolute enclosure <6.37e-99; a size-thirteen residual in (-1.390,-1.389)e-7

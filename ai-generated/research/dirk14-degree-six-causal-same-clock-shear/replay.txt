@@ -1,0 +1,8 @@
+dirk14-width-twenty-original-terminal-rank-ingress 7
+dirk14-width-twenty-tight-quadratic-five-ghost-reduction 7
+dirk14-width-twenty-tight-quadratic-five-ghost-mesh 7
+Verified 3 direct mathematical endpoint manifests and all entries.
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-GRADE-SIX.md 1
+Causal pair control: λ=11/13, later pivot 2/13; d moves to (0,13/144), exact moments retained.
+Product discrepancy and its single A-advance killed by the ordinary weights.
+Five-ghost shear application retains original rank e6 and order; exact local identities PASS.

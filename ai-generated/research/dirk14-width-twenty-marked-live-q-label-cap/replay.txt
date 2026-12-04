@@ -1,0 +1,15 @@
+dirk14-width-twenty-terminal-one-cubic-normalization 7
+dirk14-width-twenty-marked-rank-six-zero-pool-projection 7
+dirk14-width-twenty-marked-c2-zero-pool-triple 7
+Verified 3 direct mathematical endpoint manifests and all entries.
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-GRADE-SIX.md 1
+Reference proper clean mesh S=x L7 prime (not an assumption on other raw clocks).
+Proper Lobatto split place 1237 roots [184, 435, 507, 731, 803, 1054] 30-factor product 578
+Proper Lobatto split place 1361 roots [228, 425, 610, 752, 937, 1134] 30-factor product 1033
+Non-C2 terminal contrast at dirty-label count 15 [(2, 5, 1), (3, 4, 2), (4, 3, 3), (5, 2, 4)]
+Non-C2 terminal contrast at dirty-label count 16 [(2, 4, 1), (3, 3, 2), (4, 2, 3), (5, 1, 4)]
+Non-C2 terminal contrast at dirty-label count 17 [(2, 3, 1), (3, 2, 2), (4, 1, 3)]
+Non-C2 terminal contrast at dirty-label count 18 [(2, 2, 1), (3, 1, 2)]
+Non-C2 terminal contrast at dirty-label count 19 [(2, 1, 1)]
+C2 n=15: only zero weighted clean rows and four joint ghosts remain.
+Marked live label cap and physical singleton reduction PASS.

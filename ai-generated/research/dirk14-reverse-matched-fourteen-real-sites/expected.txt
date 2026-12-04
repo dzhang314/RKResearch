@@ -1,0 +1,4 @@
+standalone 4-variable real contraction: radius 1e-155, displacement <1.47e-232, Lipschitz <2.06e-123, determinant in (3.281,3.282)e21
+fourteen distinct real marked roots, gap >.00356; four unmarked weighted sites; all 32 scalar/marked moments through the order-14 budget
+true ranks 9 through size six and 13 through size seven; actual first six seed rows and all seven reverse template conditions verified
+all 7813 original elementary weights through size twelve: max absolute enclosure <1.32e-99; a size-thirteen residual in (-5.715,-5.714)e-8

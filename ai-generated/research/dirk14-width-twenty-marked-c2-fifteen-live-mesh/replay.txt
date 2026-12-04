@@ -1,0 +1,10 @@
+dirk14-width-twenty-marked-live-q-label-cap 7
+dirk14-width-nineteen-original-complete-audit 8
+dirk14-width-twenty-terminal-one-cubic-normalization 7
+dirk14-width-twenty-tight-quadratic-five-ghost-mesh 7
+Verified 4 direct mathematical endpoint manifests and all entries.
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-GRADE-SIX.md 1
+Lobatto numerator x L7 prime and exact terminal weight 1/56.
+Distinct-label barycentric degree controls: q 2, q w 7, weighted b S 8.
+The intact dirty-label mesh requires all four ghost axes before proper debut three (debut two if F5=K).
+Marked C2 fifteen-live-label mesh: exact arithmetic checks PASS.

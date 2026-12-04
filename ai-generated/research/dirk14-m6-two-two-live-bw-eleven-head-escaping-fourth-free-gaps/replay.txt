@@ -1,0 +1,12 @@
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-unit-fourth-finite 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-retained-raw15-raw14-unit-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-all-weighted-zero-g-early-gaps 8
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-pure-fifth-exclusion 9
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-raw13-pure-scale-exclusion 8
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-raw13-pure-fifth-fibre 9
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-pure-fourth-finite 6
+dirk14-m6-two-two-live-bw-eleven-head-invariant-fourth-early-gaps 6
+Verified 8 direct mathematical endpoint manifests and all entries.
+Prime 1361: both early extra-unit ordinals; 120 geometric places each with zero, one, or two genuine exterior marks.
+Prime 1361: nonzero-G delayed independent return; 750 geometric places including all exterior mark placements.
+Prime 14759: 90 geometric early independent pure places; all zero-, one-, and two-mark placements excluded.

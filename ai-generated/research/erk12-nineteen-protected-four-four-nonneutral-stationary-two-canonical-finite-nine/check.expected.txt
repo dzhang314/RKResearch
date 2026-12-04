@@ -1,0 +1,21 @@
+earlier=0, later=1: four degree-(6,8) unit-gcd samples, zero vertical fibres, infinity case passed.
+earlier=0, later=2: four degree-(6,8) unit-gcd samples, zero vertical fibres, infinity case passed.
+earlier=0, later=3: four degree-(6,8) unit-gcd samples, zero vertical fibres, infinity case passed.
+earlier=0, later=4: four degree-(6,8) unit-gcd samples, zero vertical fibres, infinity case passed.
+earlier=1, later=0: four degree-(6,8) unit-gcd samples, zero vertical fibres, infinity case passed.
+earlier=1, later=2: four degree-(6,8) unit-gcd samples, zero vertical fibres, infinity case passed.
+earlier=1, later=3: four degree-(6,8) unit-gcd samples, zero vertical fibres, infinity case passed.
+earlier=1, later=4: four degree-(6,8) unit-gcd samples, zero vertical fibres, infinity case passed.
+earlier=2, later=0: four degree-(6,8) unit-gcd samples, zero vertical fibres, infinity case passed.
+earlier=2, later=1: four degree-(6,8) unit-gcd samples, zero vertical fibres, infinity case passed.
+earlier=2, later=3: four degree-(6,8) unit-gcd samples, zero vertical fibres, infinity case passed.
+earlier=2, later=4: four degree-(6,8) unit-gcd samples, zero vertical fibres, infinity case passed.
+earlier=3, later=0: four degree-(6,8) unit-gcd samples, zero vertical fibres, infinity case passed.
+earlier=3, later=1: four degree-(6,8) unit-gcd samples, zero vertical fibres, infinity case passed.
+earlier=3, later=2: four degree-(6,8) unit-gcd samples, zero vertical fibres, infinity case passed.
+earlier=3, later=4: four degree-(6,8) unit-gcd samples, zero vertical fibres, infinity case passed.
+earlier=4, later=0: four degree-(6,8) unit-gcd samples, zero vertical fibres, infinity case passed.
+earlier=4, later=1: four degree-(6,8) unit-gcd samples, zero vertical fibres, infinity case passed.
+earlier=4, later=2: four degree-(6,8) unit-gcd samples, zero vertical fibres, infinity case passed.
+earlier=4, later=3: four degree-(6,8) unit-gcd samples, zero vertical fibres, infinity case passed.
+PASS: every two-canonical-by-seven case has finitely many real clocks through physical nine, apart from c2.

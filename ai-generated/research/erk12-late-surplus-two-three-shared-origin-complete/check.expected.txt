@@ -1,0 +1,6 @@
+characteristic-zero factors: at bidegrees (26,10), (81,85), (3,5) the nonzero scale-field degrees are 4/145, 4/512, 25
+degree 4: z=2 deflated in characteristic zero; degree-three remaining marker and original N have gcd 1
+degree 25: original r-degrees 3,16,85; unit M135 leader and three-way gcd 1
+degree 145: original r-degrees 4,18,85; unit M135 leader and three-way gcd 1
+degree 512: (z,r,t,x)=(30,10,61,99); stage-11 quadratic [40,91,46], degree-six determinant [70,43,27,60,27,30,105], gcd 1
+shared origin impossible, whether active or inactive, on the specified (2,3) chart

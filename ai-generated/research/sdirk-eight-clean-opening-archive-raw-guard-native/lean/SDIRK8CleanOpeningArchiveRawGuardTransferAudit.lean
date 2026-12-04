@@ -1,0 +1,8 @@
+module
+
+public import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveRawGuardTransfer
+
+open RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening
+
+#print axioms archive_clean_polynomial_minor_scale
+#print axioms actual_archive_clean_polynomial_minors

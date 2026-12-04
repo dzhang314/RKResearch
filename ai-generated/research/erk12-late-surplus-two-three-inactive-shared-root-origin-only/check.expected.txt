@@ -1,0 +1,5 @@
+midpoint old r and x zero-read tests: padded gcd T^11 and T^38
+midpoint new inactive clean, both orders: raw determinant degrees 1872,2106,765; padded gcd t^36
+quartic old r and x zero-read tests: padded gcd T^11 and T^38
+quartic new inactive clean, both orders: raw determinant degrees 1872,2106,765; padded gcd t^36
+all nonzero inactive shared roots excluded on the specified (2,3) chart; the origin remains

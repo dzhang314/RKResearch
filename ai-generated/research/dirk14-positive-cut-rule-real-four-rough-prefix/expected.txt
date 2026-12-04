@@ -1,0 +1,6 @@
+three genuine chronological equations: scale, third rough, fourth rough [0.698375310218242 +/- 4.49e-16] [1.07704838653077 +/- 2.66e-15] [0.629089773155124 +/- 1.47e-16] Jacobian [-3.529381716e-7 +/- 1.80e-18]
+normalized simple pole and remaining two genuine real *abscissae* [1.1658910789679 +/- 2.37e-14] [1.1845742338657 +/- 1.36e-15] [1.4347844704761 +/- 2.46e-14] normalized cubic leading coefficient [1.10221516e+12 +/- 4.32e+3]
+seven causal physical rows, checked 70 input-image entries; four equal nonzero hull ratios [9.0726387404e-13 +/- 1.62e-24]
+candidate next rough [1.184574234 +/- 1.35e-10] two original compatibility failures [-0.006596069529 +/- 4.77e-14] [-0.003574822941 +/- 1.66e-13]
+candidate next rough [1.434784470 +/- 4.77e-10] two original compatibility failures [0.04684352828 +/- 6.10e-13] [0.02706311340 +/- 3.04e-12]
+necessary affine interpolation fails: quadratic and cubic coefficients [2.5822533556213e-9 +/- 9.11e-24] [-1.1707918705455e-9 +/- 2.40e-23]

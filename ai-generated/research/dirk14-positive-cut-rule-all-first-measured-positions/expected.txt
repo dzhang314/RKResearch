@@ -1,0 +1,5 @@
+unmeasured fifth-rough gate forces sixth physical rough clock [0.66511943292850 +/- 7.60e-16]
+first measured [0.06219669667 +/- 3.98e-12] three-rough coefficient [-5.1243663825e-5 +/- 3.46e-16] four-rough homogeneous residual [1.9494791127e-15 +/- 3.20e-26] five-rough determinant [-6409631.6910 +/- 3.52e-5]
+first measured [0.1966351145 +/- 2.18e-11] three-rough coefficient [-0.0035981920720 +/- 3.11e-14] four-rough homogeneous residual [1.5924535119e-10 +/- 4.00e-22] five-rough determinant [-205673289.47 +/- 2.81e-4]
+first measured [0.3704873572 +/- 1.01e-11] three-rough coefficient [-0.13361512517 +/- 3.83e-12] four-rough homogeneous residual [2.7300601634e-6 +/- 2.13e-17] five-rough determinant [-1903684382.5 +/- 1.64e-3]
+first measured 1.000000000 three-rough coefficient [-11.523855809 +/- 4.43e-11] four-rough homogeneous residual [0.26693828872 +/- 4.99e-12] five-rough determinant [-6717915009.4 +/- 0.0335]

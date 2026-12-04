@@ -1,0 +1,4 @@
+row 0: exact projection degrees [200, 201]; (a-1) multiplicity 24
+row 1: exact projection degrees [215, 216]; (a-1) multiplicity 30
+joint projection gcd is associated to (a-1)^24
+literal seed-origin no-earlier-unit v=2 moving chart excluded

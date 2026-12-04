@@ -1,0 +1,4 @@
+actual order-thirteen seed: four constrained forward residuals contain zero, absolute bound 1e-118; raw rank minors in (-0.779176,-0.779175), (-0.306937,-0.306936)
+dependent coordinates (m,c8/s,c9,c10) forward Jacobian determinant in (1.03211,1.03213)e-11
+on the exact two-parameter forward solution surface the rank-minor derivative in (s,c7/s) is [[20.5850,4.4924],[6.7039,1.0832]] to four decimals, determinant in (-7.81938,-7.81936)
+independent first variations, not existence of a simultaneous zero and not an order-14 tableau

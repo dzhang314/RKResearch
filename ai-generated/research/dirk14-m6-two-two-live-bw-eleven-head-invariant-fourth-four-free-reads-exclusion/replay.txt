@@ -1,0 +1,10 @@
+dirk14-m6-two-two-live-bw-gram-formal-clean-profile 6
+dirk14-m6-two-two-live-bw-twelve-head-invariant-fourth-regular-e-clock-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-invariant-fourth-origin-reverse-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-invariant-fourth-zero-formal-third-fourth-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-headed-formal-pure-carrier-four-heads 6
+dirk14-m6-two-two-live-bw-twelve-head-nonformal-shared-four-inverse-poles 8
+Verified 6 direct mathematical endpoint manifests and all entries.
+No early marks: 15 fixed pairs, full resultant degrees 52/92/104, and only the three universally forbidden common factors.
+One early mark: all 120 ordered-root/position places excluded by the two actual quartic-ratio equalities.
+Two early marks: all 180 ordered-root/position places excluded, with every physical denominator a unit.

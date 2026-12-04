@@ -1,0 +1,4 @@
+v=2, h=5: rank 2 in all 280 fixed Lobatto choices
+v=3, h=6: rank 2 in all 280 fixed Lobatto choices
+v=2, h=6: rank 3 in all 980 fixed Lobatto choices
+v=3, h=7: rank 3 in all 168 fixed Lobatto choices

@@ -1,0 +1,11 @@
+six original physical rows and all normalized forward targets: exact over Q(sqrt(5))
+original six residuals Jacobian [2.164504603e+12 +/- 2.27e+2] contraction row norm [2.9931e-142 +/- 1.75e-148]
+a,b,s and three projective values [0.896888366705 +/- 2.85e-13] [-0.158257678964 +/- 2.00e-13] [0.568326681918 +/- 2.77e-13] [1.25653077995 +/- 3.55e-12] [3.17210147970 +/- 2.89e-12] [1.20810798618 +/- 4.31e-12]
+original seventh/eighth-row compatibility root [-0.101026086992 +/- 3.93e-13] unnormalized derivative [-0.0006028236252 +/- 4.14e-14]
+all 8 actual cut pairings; maximum outward scalar residual [2.7155035e-137 +/- 2.07e-145]
+seventh early rough and cubic slope [0.0413130976449 +/- 1.59e-14] [1.03057979 +/- 2.08e-9] three interposed roughs [0.0334803026 +/- 1.25e-11] [0.957331650 +/- 1.29e-10] [0.601585919 +/- 2.47e-10]
+ten scalar weights, only the one at measured s is negative; all twenty physical clocks in [0,1]; one measured/rough and one hidden/rough coincidence; thirteen distinct rough clocks
+literal nine forward inputs on every stage; 7,8,9 physical pivots [-2.802878e-9 +/- 4.46e-16] [-7.107564e-9 +/- 1.33e-16] [7.055752e-11 +/- 4.10e-18] two order-six pole coefficients [8.47597673 +/- 4.19e-10] [18.0831658 +/- 1.12e-8]
+seven complete physical adjoints and projected bgy²; mark coefficient [-32.27292765 +/- 2.50e-9] two actual projection pivots [1.8875561e-16 +/- 2.83e-25] [-2.3540300e-25 +/- 3.30e-33]
+stage-14 obstruction independent of the entire six-rough suffix; first quintic and next 3 padded resultants [-2.761320848e-145 +/- 1.70e-155] [-6.225634480e-148 +/- 1.94e-158] [-6.645285040e-153 +/- 2.32e-163]
+actual original trees 12 7813 [1.52110330e-95 +/- 2.68e-104] next separated 6034 ((), (), (), (), (), ((), (), (), (), (), ())) [1.28511928538e-6 +/- 4.51e-18]

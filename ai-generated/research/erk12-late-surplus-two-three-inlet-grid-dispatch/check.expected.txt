@@ -1,0 +1,3 @@
+strict three-stage commutator on both genuine input supports; Vieta including multiplicity; three moment directions independent
+original 1009-place: stage-11 roots 258,555; explicit primitive moments [364, 396, 847, 490] Hermite residuals [690, 518, 806]
+original same-donor tenth equations have gcd X-230; the zero-tap alternative also fails at this place

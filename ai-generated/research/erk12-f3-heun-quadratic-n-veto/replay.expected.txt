@@ -1,0 +1,14 @@
+physical late ratio 6/7 90/133 guard 19/35
+physical late ratio 11/14 605/912 guard 228/1715
+physical late ratio 5/7 4625/(57*(3*h + 125)) guard -11*(3*h + 125)/67228
+physical late ratio 9/14 1573425*(25*h - 93)/(304*(14535*h**2 + 144281*h - 759420)) guard 165*(14535*h**2 + 144281*h - 759420)/(6825524384*(3*h + 125))
+literal center d(1/2)=0 projection -183724917750*h**2 + 2022102408343*h - 4632744523725
+real roots [((336352/103435, 9827/3022), 1), ((307296/39629, 27365/3529), 1)]
+fixed factor type 0 nonzero cubic coefficient True
+fixed factor type 1 nonzero cubic coefficient True
+fixed factor type 2 nonzero cubic coefficient True
+fixed factor type 3 nonzero cubic coefficient True
+moving factor type 0 coprime True
+moving factor type 1 coprime True
+moving factor type 2 coprime True
+All quadratic N/nu branches with the independent isotropic rank close at the literal center and polynomial cofactor.

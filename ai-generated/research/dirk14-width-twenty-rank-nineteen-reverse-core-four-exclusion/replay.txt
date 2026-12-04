@@ -1,0 +1,6 @@
+dirk14-width-twenty-unmarked-forward-core-weighted-coupling 7
+dirk14-width-twenty-unmarked-rank-nineteen-adjoint-support-cap 7
+dirk14-width-twenty-unmarked-gaussian-core-clock-filter 7
+Verified 3 direct mathematical endpoint manifests and all entries.
+The original anchored and unanchored two-pivot determinants are exact and nonzero.
+Causal same-clock removal preserves signed scalar sums; the incoming kernel leaves at most one projected error.

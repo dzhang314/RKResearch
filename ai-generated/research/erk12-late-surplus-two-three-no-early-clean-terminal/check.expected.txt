@@ -1,0 +1,18 @@
+rational specializations force z=3 or z=0; degree-10 Sturm variations at -infinity,+infinity: 5,5
+degree-208 simple place 101: (t,z,r,x,xi)=(56,33,50,92,63); gcd([1,52,37],[11,40,59,38,16,69,17])=1
+half 3 field degree 3 simple residue degree 1 no r
+zrecip 3 field degree 6 simple residue degree 1 no r
+half 26 field degree 26 simple residue degree 2 no r
+zrecip 26 field degree 30 simple residue degree 30 no r
+half 81 field degree 81 simple residue degree 2 Y0
+zrecip 81 field degree 120 simple residue degree 2 Y0
+rrecip 0 field degree 7 simple residue degree 2 no z
+rrecip 0 field degree 52 simple residue degree 1 no z
+rrecip 0 field degree 162 simple residue degree 7 Y0
+xrecip 3 field degree 24 simple residue degree 24 no r
+xrecip 3 field degree 150 simple residue degree 4 no z
+xrecip 16 field degree 20 simple residue degree 1 no z
+xrecip 16 field degree 35 simple residue degree 1 no r
+xrecip 16 field degree 208 simple residue degree 1 Y0
+xrecip 16 field degree 708 simple residue degree 1 no z
+no nonterminal clean endpoint at physical 5, 7, 9 or 10 on the stated aligned (2,3) ERK12 chart

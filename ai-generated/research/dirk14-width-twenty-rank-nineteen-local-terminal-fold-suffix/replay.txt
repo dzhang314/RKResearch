@@ -1,0 +1,8 @@
+dirk14-width-twenty-terminal-clock-local-annihilator-trim 7
+dirk14-width-twenty-unmarked-rank-nineteen-adjoint-support-cap 7
+dirk14-width-twenty-unmarked-rank-nineteen-terminal-mark-stop 7
+dirk14-width-twenty-unmarked-forward-core-weighted-coupling 7
+Verified 4 direct mathematical endpoint manifests and all entries.
+A local rank-r core supports at most 2r or 2r+1 physical missing-line entries, according to f5.
+A failed terminal fold has one literal shifted suffix weight and the exact diagonal equation.
+At that row the third and fourth original defects cannot both vanish; the zero-third fourth ratio is 1/36.

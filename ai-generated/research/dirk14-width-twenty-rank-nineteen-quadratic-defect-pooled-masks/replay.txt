@@ -1,0 +1,11 @@
+dirk14-width-twenty-unmarked-rank-nineteen-adjoint-support-cap 7
+dirk14-width-twenty-unmarked-rank-nineteen-terminal-mark-stop 7
+dirk14-width-twenty-unmarked-full-eleven-quadratic-support-three 7
+dirk14-width-twenty-unmarked-full-eleven-quadratic-masks 7
+dirk14-width-twenty-unmarked-single-defect-clock-many-values-exclusion 4
+dirk14-width-twenty-unmarked-forward-core-weighted-coupling 7
+dirk14-width-twenty-unmarked-gaussian-core-clock-filter 7
+Verified 7 direct mathematical endpoint manifests and all entries.
+Pooled defect cancellation yields enough actual clean Gaussian labels; it does not force individual weights to vanish.
+The degree-three weighted orthogonal polynomial gives two primitives with common roots only zero and one.
+The original local-power ranks produce at most three defect classes and actual grade-four indicators.

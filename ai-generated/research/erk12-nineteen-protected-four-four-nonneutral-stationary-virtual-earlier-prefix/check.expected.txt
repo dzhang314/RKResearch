@@ -1,0 +1,21 @@
+PASS earlier=2, later=1: fixed collision/square gates, discriminant positive, 2 normalized prefixes.
+PASS earlier=3, later=1: fixed collision/square gates, discriminant positive, 2 normalized prefixes.
+PASS earlier=4, later=1: fixed collision/square gates, discriminant positive, 2 normalized prefixes.
+PASS earlier=5, later=1: fixed collision/square gates, discriminant positive, 2 normalized prefixes.
+PASS earlier=1, later=2: fixed collision/square gates, discriminant positive, 2 normalized prefixes.
+PASS earlier=3, later=2: fixed collision/square gates, discriminant negative, 0 normalized prefixes.
+PASS earlier=4, later=2: fixed collision/square gates, discriminant negative, 0 normalized prefixes.
+PASS earlier=5, later=2: fixed collision/square gates, discriminant negative, 0 normalized prefixes.
+PASS earlier=1, later=3: fixed collision/square gates, discriminant positive, 2 normalized prefixes.
+PASS earlier=2, later=3: fixed collision/square gates, discriminant positive, 2 normalized prefixes.
+PASS earlier=4, later=3: fixed collision/square gates, discriminant positive, 2 normalized prefixes.
+PASS earlier=5, later=3: fixed collision/square gates, discriminant positive, 2 normalized prefixes.
+PASS earlier=1, later=4: fixed collision/square gates, discriminant positive, 2 normalized prefixes.
+PASS earlier=2, later=4: fixed collision/square gates, discriminant positive, 2 normalized prefixes.
+PASS earlier=3, later=4: fixed collision/square gates, discriminant positive, 2 normalized prefixes.
+PASS earlier=5, later=4: fixed collision/square gates, discriminant positive, 2 normalized prefixes.
+PASS earlier=1, later=5: fixed collision/square gates, discriminant positive, 2 normalized prefixes.
+PASS earlier=2, later=5: fixed collision/square gates, discriminant positive, 2 normalized prefixes.
+PASS earlier=3, later=5: fixed collision/square gates, discriminant positive, 2 normalized prefixes.
+PASS earlier=4, later=5: fixed collision/square gates, discriminant positive, 2 normalized prefixes.
+PASS all 20 fixed pairs, 34 ordered real prefix candidates; the only continuous prefix parameter is the nonzero c2.

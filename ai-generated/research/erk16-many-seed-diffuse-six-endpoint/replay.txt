@@ -1,0 +1,2 @@
+Exact unit endpoint a maximal-minor gcd: (s-3/4)^7.
+Exact unit endpoint b maximal-minor gcd: s^6(s-3/4)^7.

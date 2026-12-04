@@ -1,0 +1,12 @@
+dirk14-width-twenty-unmarked-three-masks-repeated-terminal-third-cut 7
+dirk14-width-twenty-unmarked-three-masks-repeated-terminal-mixed-direction 7
+dirk14-width-twenty-unmarked-three-masks-repeated-terminal-rank-two-exclusion 7
+dirk14-width-twenty-unmarked-three-masks-live-pole-uniform-ranks 7
+dirk14-width-twenty-unmarked-three-masks-two-local-direction-principle 7
+dirk14-width-twenty-unmarked-three-masks-singleton-rank-three-refunded 7
+Verified 6 direct mathematical endpoint manifests and all entries.
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-GRADE-SIX.md 1
+ai-generated/lower-bounds/proof-dependencies/dirk_multigrade_confluent_cut_rank_and_weighted_reflection_20261123.md 1
+ai-generated/lower-bounds/proof-dependencies/dirk_grade_five_single_head_refunded_fifth_debut_through_seven_20261123.md 1
+two actual clock-local lines, possibly on more than two rows, give the same shifted weights and causal projection
+rank equality and actual mismatch/retained-label count checked

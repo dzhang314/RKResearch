@@ -1,0 +1,9 @@
+dirk14-width-twenty-unmarked-forward-core-weighted-coupling 7
+dirk14-width-twenty-unmarked-full-eleven-quadratic-masks 7
+dirk14-width-twenty-unmarked-full-eleven-cleared-masks-grade-four-four-ingress 7
+Verified 3 direct mathematical endpoint manifests and all entries.
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-GRADE-SIX.md 1
+ai-generated/lower-bounds/proof-dependencies/dirk_multigrade_confluent_cut_rank_and_weighted_reflection_20261123.md 1
+all no-pole ranks and denominator degrees 0–3: exact square interpolation and cube budgets
+moving adjoint dimensions 0, 1, 2; k=2 ranks 16, 17, 19 in their stated scopes
+literal reflected terminal pivot: k=0 and k=1 excluded

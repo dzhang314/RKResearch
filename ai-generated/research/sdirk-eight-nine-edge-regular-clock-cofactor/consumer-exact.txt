@@ -1,0 +1,25 @@
+'RKResearch.Certified.Graded.DepthNine.RegularClock.reflect_shifted' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.strictForm_eval' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.mixedForm_eval' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.cofactor_zero' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.trace_mark' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.shifted_words' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.reflected_words' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.paid_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.original_gate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.ratioGuard_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.original_normalized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

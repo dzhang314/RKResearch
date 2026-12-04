@@ -1,0 +1,8 @@
+dirk14-m6-two-two-live-bw-twelve-head-invariant-fourth-regular-e-clock-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-invariant-fourth-regular-e-zero-formal-ingress 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-third-contact 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-consecutive-fifth-equations 6
+Verified 4 direct mathematical endpoint manifests and all entries.
+p=131: six full-degree fixed roots A; degree-seven fourth and all 42 geometric residues covered.
+All actual denominator units and both delayed scalar guards: E(A) and chi(0) nonzero.
+The two exact fifth residuals have degrees 6,7 and a nonzero padded determinant at every place.

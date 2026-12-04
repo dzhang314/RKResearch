@@ -1,0 +1,4 @@
+zero fourth dirty: exact 95/75 resultants, gcd z^15(z-2)^5 P^5
+G30 has 12 real roots. z=183 at 1021 gives the complete scale, two early roots and the two twelfth-stage alternatives.
+The marker is coprime to F; Am on either fifth clean is nonzero, and the genuinely seventh-grade extra measurement is nonzero.
+All 20 reflected doubling grids split; in each the nine eligible ratios are nonzero and pairwise different.

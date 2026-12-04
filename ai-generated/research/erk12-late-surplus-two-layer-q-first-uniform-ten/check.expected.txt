@@ -1,0 +1,3 @@
+General tenth contrast: exact bidegree (4,6) raw moment obstruction.
+Fixed-node norms: exact characteristic-zero projection degrees 72/93 and 288/372.
+Both final gcds have only z=0, z=2 and 3z^2-15z+20 factors.

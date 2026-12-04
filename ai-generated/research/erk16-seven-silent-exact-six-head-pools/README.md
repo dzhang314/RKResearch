@@ -1,5 +1,7 @@
 # The first clean row has exactly six nonzero head pools
 
+> **Scope correction:** The grade-three cyclic generator used below must be assumed or proved separately. The historical form of this argument does not handle the tilted grade-three line. See the [erratum](../erk16-seven-silent-grade-three-generator-erratum/README.md).
+
 Stay in the [seven-silent, one-axis real ERK16 chart](../erk16-three-label-seven-silent-one-axis-chronology/README.md). Let \(i\) be the first clean read with \(\lambda_i x_i\ne0\) in its causal quotient, and \(P\) the actual quartic with \(g_j=P(x_j)\) on all retained heads. The earlier proof gave at most six distinct head clocks before this read. In fact there are exactly six, and every clock's pooled coefficient in this row is nonzero.
 
 **Grade provenance.** The actual original space \(F_5\) is \(V+\mathbf w\mathbb R[X]_{\le3}(\mathbf c)\) because \(V\) has rank one. Thus \(C^\ell\mathbf w\in F_5\) for \(0\le\ell\le3\), and the actual clock mark puts \(C^4\mathbf w\) in \(F_6\). Their unary advances are in \(F_6\) for the first four and \(F_7\) for the fifth. The correction from the causal section comes from \(AV\subseteq F_3\), since \(V\) is the literal quadratic-defect axis in \(F_2\). All these corrections and advances vanish after evaluation on the chosen clean row in the quotient. Hence

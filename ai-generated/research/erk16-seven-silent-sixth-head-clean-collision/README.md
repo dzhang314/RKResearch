@@ -1,5 +1,7 @@
 # The sixth head shares the first nonzero clean clock
 
+> **Scope correction:** The grade-three cyclic generator used below must be assumed or proved separately. The historical form of this argument does not handle the tilted grade-three line. See the [erratum](../erk16-seven-silent-grade-three-generator-erratum/README.md).
+
 In the [seven-silent real ERK16 residue](../erk16-seven-silent-exact-six-head-pools/README.md), let \(a\) be the clock of the first nonzero clean read, and \(x_1,\ldots,x_6\) the six preceding distinct head clocks in physical order. Then
 \[
                                 a=x_6 .

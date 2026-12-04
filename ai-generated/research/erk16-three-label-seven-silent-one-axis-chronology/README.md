@@ -1,5 +1,7 @@
 # The seven-silent three-label chart has one literal quadratic axis and a short chronology
 
+> **Scope correction:** The grade-three cyclic generator used below must be assumed or proved separately. The historical form of this argument does not handle the tilted grade-three line. See the [erratum](../erk16-seven-silent-grade-three-generator-erratum/README.md).
+
 **Theorem.** Consider an original real strictly explicit 25-stage order-sixteen tableau with \(f_8=9\), zero first reverse seed, \(\dim L_6=7\), and three numerical labels on its physical quadratic reverse seed. Suppose \(\mathbf b\odot\mathbf q=0\) for \(\mathbf q=2A\mathbf c-\mathbf c^{\odot2}\), and exactly seven original nonorigin sites are silent. Then the maximal clock-invariant part \(V\) of \(F_5\) has dimension one and is the literal axis of the unique physical \(\mathbf q\)-site. A cyclic generator can be chosen in the actual \(F_3\). In the causal reduction below its head values are a degree-four polynomial of their clocks, and the first nonzero clean read has exactly five or six distinct preceding heads. This restricts but does not exclude the seven-silent case.
 
 ## 1. The original invariant coordinate space meets \(F_8\) in \(W_8\)

@@ -1,5 +1,7 @@
 # Real ERK16 at 25 stages: closed gates and remaining original cases
 
+> The [grade-three-generator erratum](../erk16-seven-silent-grade-three-generator-erratum/README.md) limits the separate exactly-seven-zero-weight exclusion. The three-label zero-weighted-quadratic branch is still open.
+
 Consider a hypothetically strictly explicit 25-stage tableau of ordinary rooted order sixteen over \(\mathbb R\). The original full and pure spaces in grade \(j\) are \(E_j,F_j\), with \(f_j=\dim F_j\). Grade is tree size minus one. Put \(\mathbf c=A\mathbf1\), \(\mathbf y=\mathbf1-\mathbf c\), \(Y=\operatorname{diag}(\mathbf y)\), \(N=A^{\mathsf T}\). Use the original monomial reflected flag \(L_j\), the first seed \(\mathbf s=N\mathbf b-Y\mathbf b\), and the quadratic seed \(\mathbf d=2N(Y\mathbf b)-Y^2\mathbf b\). Put \(J=\{i:d_i=0,\ y_i b_i\ne0\}\). In the many-label case, write \(L_6=\mathbf d\,\mathbb R[X]_{\le5}(\mathbf y)+\mathbb R\boldsymbol\ell\). Let \(n\) count distinct numerical labels on the actual physical nonzero \(\mathbf d\)-sites and \(m\) count those physical sites. This is a scope ledger, not an exclusion of all 25 stages.
 
 ## 1. Original rank and seed census

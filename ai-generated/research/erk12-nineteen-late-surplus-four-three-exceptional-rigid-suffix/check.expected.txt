@@ -1,0 +1,5 @@
+Res(D, integral divided difference) = 172369708203/12500 (nonzero at all five interior roots)
+honest other failure: one unique extra original nonmodel donor and its exact tap
+nonhonest other failure: three distinct accessory amplitudes; both nonterminal sites scored
+all exceptional branches: 11 earlier sites, eight exact roles in original spots 12 through 19
+equal forward clocks 6,7 imply exactly one of the two repeated early clocks is the double

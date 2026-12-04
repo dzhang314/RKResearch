@@ -1,0 +1,8 @@
+dirk14-width-twenty-marked-c2-core-coupling-lobatto 7
+dirk14-width-twenty-marked-c2-lobatto-clean-axis-support 7
+Verified 2 direct mathematical endpoint manifests and all entries.
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-GRADE-SIX.md 1
+marked terminal/cardinal polynomial: degree 6; six Jacobi moments and endpoints exact
+conditional two-axis zero-clock stop: normalized determinant 1/72
+literal primitive caps, affine comparison, invariant-core overflow: exact
+cyclic reverse cases: 15 simple or 13 simple plus one double; barycentric moments exact

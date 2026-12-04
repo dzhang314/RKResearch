@@ -1,0 +1,3 @@
+pivots [0, 4, 2, 5, 1, 3] [0, 1, 2, 4, 5, 6] roots [((-1148/47615321, -1411/58523709), 1), ((10953/59207845, 6532/35309563), 1)] exact feasible
+Exact cubic cofactor relation; only NB on the three original testers remains.
+The four literal tail columns pin the whole cubic N cofactor, so NB is linear in the last affine entry.

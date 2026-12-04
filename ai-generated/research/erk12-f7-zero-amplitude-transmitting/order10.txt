@@ -1,0 +1,1 @@
+All 1205 original weights through 10 ; first failed chain residual (approx.) 451351285725.868

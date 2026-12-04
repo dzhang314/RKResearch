@@ -1,0 +1,12 @@
+dirk14-width-twenty-terminal-one-cubic-normalization 7
+dirk14-width-twenty-marked-nonc2-zero-pools-complete 7
+dirk14-width-twenty-marked-delta-one-zero-pool-mesh 7
+dirk14-width-twenty-tight-quadratic-nonzero-pools 7
+Verified 4 direct mathematical endpoint manifests and all entries.
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-GRADE-SIX.md 1
+Fixed Lobatto mesh S=x L7 prime, terminal weight 1/56.
+Proper Lobatto split place 1237 roots [184, 435, 507, 731, 803, 1054] 30-factor product 578
+Proper Lobatto split place 1361 roots [228, 425, 610, 752, 937, 1134] 30-factor product 1033
+Surviving physical counts dirty, joint-zero, weighted clean: [(15, 4, 0)]
+Proper three-debut rank forces two-amplitude triple active before, carrier after.
+Width-20 marked C(2) zero-pool proper triple reduction PASS.

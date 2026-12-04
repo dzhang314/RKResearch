@@ -1,0 +1,10 @@
+dirk14-width-twenty-marked-delta-one-zero-pool-mesh 7
+dirk14-width-twenty-marked-zero-pool-four-clean-exclusion 8
+dirk14-width-twenty-marked-delta-one-zero-pool-complete 7
+dirk14-width-twenty-terminal-one-cubic-normalization 7
+Verified 4 direct mathematical endpoint manifests and all entries.
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-GRADE-SIX.md 1
+1009 complete factor degrees [4, 6, 6, 11, 12, 22, 59] primitive Bézout 4b8ba5b5afec08b79925570d3526a060185cca38d9aa05ebcd8efd1900b38e67
+1013 complete factor degrees [1, 1, 1, 2, 7, 16, 33, 59] primitive Bézout 96245b09f37b17bc1541a169d518f2f07293d496a684180f2e973c59326e865d
+1019 complete factor degrees [57, 63] primitive Bézout 9513a5cdda17b36c1f20d3f46b9225e0603c01efbeb6d8fb81bcbc7416932627
+Both grade-seven alternatives covered for the marked f6=6 non-C(2) zero-pool case.

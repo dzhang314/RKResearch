@@ -1,0 +1,3 @@
+Prime 103: both endpoint values nonzero and seven simple interior roots.
+Unknown linear times fixed quartic: 105 + 140 exact nonzero two-moment determinants.
+Fixed first/last, 3 forward + 2 reverse: 56/56 exact nonzero 5-by-5 determinants.

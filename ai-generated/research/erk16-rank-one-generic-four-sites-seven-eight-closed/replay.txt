@@ -1,0 +1,3 @@
+degree-eight double-left: exact 420 degrees, cleared 120, constant gcd
+degree-eight left/right: degree-120 residue left, degree-444 projected right, constant gcd
+degree-seven fixed first primitives: 60

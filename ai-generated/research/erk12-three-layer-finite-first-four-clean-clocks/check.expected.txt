@@ -1,0 +1,2 @@
+The repeated-profile exception has degree eleven; its two scale quintics have gcd one over the exact number field.
+Full mod-109 specialization r=6: the two s branches give four quintic resultants 10, 97, 73, 106, all nonzero.

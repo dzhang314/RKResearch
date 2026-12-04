@@ -1,0 +1,7 @@
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-third-contact 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-retained-root-tail 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-consecutive-zero-fifth-diagonal-exclusion 9
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-retained-raw14-proper-formal-raw13-exclusion 6
+Verified 4 direct mathematical endpoint manifests and all entries.
+Pure raw13: exact determinant is a nonzero constant times the original fourth-clock guard product after clearing denominators.
+Literal unit raw13: exact x support is (3x^2-7x+3)(x^2-x+1)^2; the sole original real field forces omega=-5/3 and zero fourth slope.

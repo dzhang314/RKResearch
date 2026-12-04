@@ -1,0 +1,6 @@
+dirk14-width-twenty-unmarked-full-eleven-quadratic-support-three 7
+dirk14-width-twenty-unmarked-forward-core-weighted-coupling 7
+Verified 2 direct mathematical endpoint manifests and all entries.
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-GRADE-SIX.md 1
+Nonzero two/three-value pure powers give genuine local class indicators.
+Every nonzero weighted moving coupling pays at least five off-mask head labels: [5, 5, 5, 5]

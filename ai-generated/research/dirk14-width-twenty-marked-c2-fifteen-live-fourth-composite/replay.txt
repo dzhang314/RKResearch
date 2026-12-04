@@ -1,0 +1,8 @@
+dirk14-width-twenty-marked-c2-fifteen-invariant-two-early-reads 7
+dirk14-width-twenty-marked-c2-fifteen-weighted-fourth-exclusion 7
+dirk14-width-twenty-marked-c2-fifteen-clean-cardinal-rigidity 7
+Verified 3 direct mathematical endpoint manifests and all entries.
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-GRADE-SIX.md 1
+earlier clean root and literal third primitive: derivatives 1090, 416
+nonzero full-degree independent live fourth at 1237: scalar [1207, 916, 1034, 967, 1176]; composite [439, 374, 360, 934, 289, 828]; gcd 1
+all-prefix quadratic budgets: reduced degree 8, or 7 when an exterior origin precedes the fourth

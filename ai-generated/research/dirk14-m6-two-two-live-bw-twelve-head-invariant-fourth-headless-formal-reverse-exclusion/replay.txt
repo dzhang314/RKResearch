@@ -1,0 +1,14 @@
+dirk14-m6-two-two-live-bw-twelve-head-invariant-fourth-regular-e-clock-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-invariant-fourth-zero-formal-third-fourth-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-invariant-fourth-zero-formal-fifth-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-invariant-fourth-zero-formal-sixth-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-headed-five-exterior-exclusion 7
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-retained-raw15-raw14-unit-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-retained-raw15-raw14-interposition 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-retained-raw14-pure-unit-raw13-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-retained-raw15-consecutive-fourth-fifth-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-retained-raw14-proper-formal-raw13-exclusion 6
+dirk14-m6-two-two-live-bw-gram-formal-clean-profile 6
+Verified 11 direct mathematical endpoint manifests and all entries.
+Both headless-third pure-return primitive tests have the nonzero Jacobi moment 1/600.
+A same-clock pure-U return transfers exactly the clean-sixth scalar recurrence.

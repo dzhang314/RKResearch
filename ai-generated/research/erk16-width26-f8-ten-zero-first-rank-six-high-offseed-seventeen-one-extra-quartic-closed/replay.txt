@@ -1,0 +1,2 @@
+unanchored: three degree-144 projections; exact gcd (b-1)^16
+anchored: verified pivot guard; six degree-35 minors have gcd 1

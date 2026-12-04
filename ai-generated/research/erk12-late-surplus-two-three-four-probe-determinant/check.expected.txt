@@ -1,0 +1,1 @@
+H459 mod 1019: z,r,t,x=651,94,1009,277; both fifth clean determinants 747,485; all 20 reverse grids excluded

@@ -1,0 +1,23 @@
+anchored P8 dimension 8; five terminal aliases independent; moment kernel rank 5; all five physical-prefix counts 14
+z=-4    irreducible r degree=85  p=97  r,t,x=35,63,82  charge/fifth minors=[44, 49, 43, 45]  nodal determinant=26
+z=-3    irreducible r degree=85  p=97  r,t,x=68,82,17  charge/fifth minors=[51, 83, 86, 22]  nodal determinant=58
+z=-2    irreducible r degree=85  p=97  r,t,x=1,10,9  charge/fifth minors=[51, 79, 65, 24]  nodal determinant=41
+z=-3/2  irreducible r degree=85  p=127  r,t,x=97,27,38  charge/fifth minors=[47, 113, 1, 75]  nodal determinant=35
+z=-4/3  irreducible r degree=85  p=101  r,t,x=91,21,99  charge/fifth minors=[87, 8, 83, 72]  nodal determinant=43
+z=-1    irreducible r degree=85  p=131  r,t,x=97,1,3  charge/fifth minors=[128, 11, 56, 3]  nodal determinant=92
+z=-3/4  irreducible r degree=85  p=101  r,t,x=51,4,24  charge/fifth minors=[76, 88, 92, 40]  nodal determinant=82
+z=-2/3  irreducible r degree=85  p=131  r,t,x=122,116,39  charge/fifth minors=[124, 27, 20, 44]  nodal determinant=18
+z=-1/2  irreducible r degree=85  p=107  r,t,x=43,36,36  charge/fifth minors=[104, 40, 59, 30]  nodal determinant=81
+z=-1/3  irreducible r degree=85  p=101  r,t,x=68,21,18  charge/fifth minors=[85, 42, 78, 75]  nodal determinant=37
+z=-1/4  irreducible r degree=85  p=113  r,t,x=76,32,23  charge/fifth minors=[1, 37, 70, 46]  nodal determinant=61
+z=1/4   irreducible r degree=85  p=113  r,t,x=28,102,22  charge/fifth minors=[31, 111, 24, 73]  nodal determinant=51
+z=1/3   irreducible r degree=85  p=157  r,t,x=57,81,147  charge/fifth minors=[26, 118, 51, 139]  nodal determinant=47
+z=1/2   irreducible r degree=85  p=107  r,t,x=55,42,10  charge/fifth minors=[14, 96, 3, 17]  nodal determinant=57
+z=2/3   irreducible r degree=85  p=101  r,t,x=12,64,92  charge/fifth minors=[93, 33, 62, 52]  nodal determinant=55
+z=3/4   irreducible r degree=85  p=107  r,t,x=79,89,78  charge/fifth minors=[104, 68, 96, 85]  nodal determinant=44
+z=4/3   irreducible r degree=85  p=97  r,t,x=75,26,12  charge/fifth minors=[66, 36, 90, 8]  nodal determinant=48
+z=3/2   irreducible r degree=85  p=97  r,t,x=61,87,24  charge/fifth minors=[76, 28, 27, 79]  nodal determinant=1
+z=5/3   irreducible r degree=65  p=107  r,t,x=88,53,89  charge/fifth minors=[9, 53, 92, 31]  nodal determinant=86
+z=3     irreducible r degree=50  p=997  r,t,x=445,103,285  charge/fifth minors=[506, 118, 406, 898]  nodal determinant=381
+z=4     irreducible r degree=72  p=113  r,t,x=67,41,5  charge/fifth minors=[48, 109, 53, 38]  nodal determinant=35
+all 20 eligible rational normalized ratios of height <=4 excluded, plus 5/3; 4,8 scale gcd=1 in Q[t]

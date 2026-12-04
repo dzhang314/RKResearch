@@ -1,0 +1,5 @@
+Three required scalar integration identities conflict: proper Cauchy resultant is a nonzero multiple of r^6(r-1)^6, confluent anchors and real zero-seed term checked separately.
+Independently pinned generic measured-prefix Hermite rank theorem replayed.
+Explicit six-stage rational seed: all 37 ordinary conditions through order six; appended seventh row pure on 85 through size seven, but has 48 nonzero eighth discrepancies.
+Two distinct genuine eighth/ninth rows over Q(sqrt(6199)) at r=-5/58: prefix (rank F6,rank F7) = (4,5),(4,6),(4,6); P4+F6 on nine rows has rank nine. All 200 original profiles enumerated.
+Two spare donor rows cannot supply two distinct proper measured sites after this or any covered saturated six-stage core. This is conditional on the old decoder and the one-dimensional eighth-order shape, not a width-20 DIRK barrier.

@@ -1,0 +1,3 @@
+Hermite cubic determinant is minus (v-u)^4 with all values before all derivatives; one-site determinant is one.
+Symbolic right inverse for arbitrary dense tap matrices and arbitrary nonzero anchor products, checked for one, two, three and four new sites.
+For tree size eight, two distinct old anchors and one eighth-order direction: rank F7 <= r-3 ahead of one and <= r-4 ahead of two consecutive proper sites.

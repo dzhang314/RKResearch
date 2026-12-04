@@ -1,0 +1,5 @@
+Prime 103, degree-four extension: all seven fixed roots simple, away from both endpoints.
+Fixed degree 3: 175/175 exact nonzero stopped integrals.
+Fixed degree 4: 140/140 exact nonzero stopped integrals.
+Fixed degree 5: 63/63 exact nonzero stopped integrals.
+Unknown linear factor on fixed cubic: 175/175 exact nonzero two-moment determinants.

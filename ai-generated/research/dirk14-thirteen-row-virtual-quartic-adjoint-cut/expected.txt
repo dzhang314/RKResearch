@@ -1,0 +1,4 @@
+four nonzero virtual values of adjoint primitive D [-0.0001009250889 +/- 2.76e-14] [0.0004946628204 +/- 2.95e-14] [0.0001026896096 +/- 4.90e-14] [0.0001740915792 +/- 1.98e-14]
+constant U: the (0,1,3) minor [-1.9803536134e-22 +/- 1.04e-33]
+finite root: common-zero 10 by 10 Sylvester determinant [1.5190770483e-234 +/- 4.86e-245]
+both polynomials bounded by degree five; no truncation of the degree-five coefficients [+/- 3.45e-124] [-1.9803536e-22 +/- 1.35e-30]

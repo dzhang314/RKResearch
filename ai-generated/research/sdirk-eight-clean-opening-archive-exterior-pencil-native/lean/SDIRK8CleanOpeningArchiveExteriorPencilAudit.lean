@@ -1,0 +1,7 @@
+module
+
+public import RKCert.ReviewedNative.PolynomialFourColumnGuard
+public import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveExteriorPencil
+
+#print axioms RKResearch.Certified.PolynomialFourColumnGuard.four_cofactor_factor
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.ArchiveQ0.ExteriorPencil.archived_values_Y

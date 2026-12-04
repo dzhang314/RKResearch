@@ -1,0 +1,5 @@
+v=2, e=0: both exact degrees 210, residue gcd 1
+v=2, e=1: both exact degrees 315, residue gcd 1
+v=3, e=0: both exact degrees 280, residue gcd 1
+v=3, e=1: both exact degrees 245, residue gcd 1
+purely offseed repeated-unit full-kernel degree-eight chart excluded

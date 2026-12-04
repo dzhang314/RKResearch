@@ -1,0 +1,3 @@
+Weight-X Jacobi degree 3: all three exact orthogonality moments pass.
+Lobatto ratio resultant degree 49: characteristic-zero gcd = 1.
+Mod 101: original degrees preserved, exact remainder and Bezout identity verified.

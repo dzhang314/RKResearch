@@ -1,0 +1,2 @@
+The two integrated polynomials have monic gcd A^2(A-1)^2.
+The Jacobi cubic at its mean 4/7 is 4/49, hence has no reflection symmetry.

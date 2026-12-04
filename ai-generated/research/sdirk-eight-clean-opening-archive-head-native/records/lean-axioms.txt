@@ -1,0 +1,7 @@
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.homogeneous_clock_prefix' depends on axioms: [propext,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.signed_archive_head_basis' depends on axioms: [propext,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.signed_archive_flow_pays' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,3 @@
+Cold independent transcripts, normalized for archived final LF only:
+high-offseed-eighteen: [343, 882, 1225, 980] verified 3430
+high-eighteen-seed-only-localized-closed: Localized upper Lobatto two-left determinant checks: 105

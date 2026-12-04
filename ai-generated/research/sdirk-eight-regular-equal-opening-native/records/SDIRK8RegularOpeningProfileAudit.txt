@@ -1,0 +1,22 @@
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.anti_integer_check' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.anti_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.actual_guard_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.actual_fourths_reflect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.disc_integer_check' depends on axioms: [propext]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.regular_discriminant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.actual_regular_discriminant_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.actual_regular_negative_profile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

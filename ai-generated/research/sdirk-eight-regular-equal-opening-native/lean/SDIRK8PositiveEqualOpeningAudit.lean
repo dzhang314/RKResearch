@@ -1,0 +1,6 @@
+module
+
+import RKCert.ReviewedNative.SDIRK8PositiveEqualOpeningExclusion
+
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.Donor.Accelerator.actual_positive_regular_excluded
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.Donor.Accelerator.actual_positive_equal_opening_excluded

@@ -1,0 +1,1 @@
+formal fixtures (shared root,active,pool b,pool g) [(0, 0, 985, 0), (0, 1, 65, 920), (505, 0, 400, 0), (505, 1, 452, 65)]

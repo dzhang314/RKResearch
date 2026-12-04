@@ -1,5 +1,7 @@
 # Current state of knowledge
 
+**DIRK14 correction (December 4):** The [single-clock fourth-rank-three exclusion](research/dirk14-width-twenty-single-clock-two-values-fourth-three-exclusion/README.md) is withdrawn: a missing factor of two removed the claimed contradiction. The resulting complete single-clock two-value claim is also withdrawn pending a separately scoped fourth-rank-four proof. The real stage interval remains **20–21**.
+
 ## December 4 research update
 
 - **ERK12 remains 19–20 stages over the reals.** The [exterior rank-one F5 exclusion](research/erk12-terminal-jacobi-no-adjoint-ansatz/README.md) uses literal forward identities but no prescribed adjoint ansatz. In a separate nineteen-stage chart, the [shared-half/double restriction](research/erk12-late-surplus-two-three-no-new-clean-shared-half-or-double/README.md) requires the clean representative by stage ten. Neither addresses all nineteen-stage methods.

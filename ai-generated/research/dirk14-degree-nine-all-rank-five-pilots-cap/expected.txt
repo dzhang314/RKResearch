@@ -1,0 +1,5 @@
+Zero beta commutator: scaled Wronskian [7(2x-1)^2+1]/12 is positive. Proper-pole quartic divided-difference determinant is r(r-1)/120.
+Anchor r=0: derivative coefficient 1/30, diagonal 1/6, primitive-Jacobi coupling 7/6; no off-root scale or first double-equality site.
+Anchor r=1: derivative coefficient 1/30, diagonal -1/6, primitive-Jacobi coupling -7/6; no off-root scale or first double-equality site.
+Original dirty-pilot check: nonzero cubic stage defect; all 85 physical profiles, both commutators on every coordinate, the contrast on scalar powers through seven, and the nonzero quartic decoder gate.
+Cap applies to arbitrary ninth row over the specified endpoint core and measured chronology; no general 20-stage DIRK exclusion.

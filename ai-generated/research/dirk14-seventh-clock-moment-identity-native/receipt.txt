@@ -1,0 +1,5 @@
+Lean version: 4.36.0, Linux x86_64, matching Mathlib objects.
+Source compilation: exit 0, no stdout or stderr, 1.21 s, maximum monitored RSS 961 MiB.
+Fresh-process audit: exit 0, complete report in expected.txt.
+Both processes together: 5.07 s, maximum monitored RSS 1688 MiB.
+No custom heartbeat, one worker, external shared 30 s and per-process resident 3 GiB guards. No other sources compiled in this check.

@@ -1,0 +1,10 @@
+'RKResearch.Certified.ValuationPrimeResidue.exists_prime_residue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.ValuationPrimeResidue.monic_splits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.ValuationPrimeResidue.lift_residue_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.ValuationPrimeResidue.lift_simple_residue_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

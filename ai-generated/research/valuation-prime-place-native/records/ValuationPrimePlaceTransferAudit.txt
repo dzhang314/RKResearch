@@ -1,0 +1,6 @@
+'RKResearch.Certified.ValuationPrimeResidue.residue_isAlgClosed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.ValuationPrimeResidue.no_solution_of_prime_place' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

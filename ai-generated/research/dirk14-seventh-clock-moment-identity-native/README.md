@@ -1,0 +1,10 @@
+# The regular seventh-clock identity over an arbitrary field
+
+**SeventhClockMomentIdentity.lean** formalizes the scalar step of the [seventh-site Pearson argument](../dirk14-seventh-rough-pearson-reduction-and-real-contact/README.md). For a family of tests indexed by any type, suppose the three derivative evaluations $v_0,v_1,v_2$ are linearly independent as scalar-valued functions. The old Pearson identity, the proposed seventh-site identity, and the product-rule shift give the vanishing of a linear combination of the three. Its first coefficient is $l^2$, the squared value of the candidate affine multiplier at the new site. Over any field, with $k\ne0$, the coefficients force $l=0$, $\beta=k/(1+k)$ and $t=t_0$. In particular $1+k\ne0$ is proved, not assumed. There are no positivity, real-number, characteristic-zero, or specific tableau hypotheses; the three abstract identities and independence are assumptions. The result does not prove that a concrete site has the required rank or a 20-stage order-14 method exists.
+
+Local check in Lean 4.36.0, with matching Mathlib objects on **LEAN_PATH** and the current directory prefixed, default heartbeat, one worker, 3 GiB Lean and externally monitored resident-memory ceilings, and a shared 30-second wall-clock limit. Copy the canonical source from `../../lean/RKCert/ReviewedNative/SeventhClockMomentIdentity.lean` into a fresh target directory along with `audit.stdin`. From that directory, the exact two Lean invocations were:
+
+    lean -j1 -M 3072 --root=. -o SeventhClockMomentIdentity.olean SeventhClockMomentIdentity.lean
+    lean -j1 -M 3072 --root=. --stdin < audit.stdin
+
+The second command is a fresh process importing the produced object; **audit.stdin** is the verbatim command input, not an additional source module. **expected.txt** records its complete report and **receipt.txt** the measured compiler replay. The namespace of the declaration is RKCert.ReviewedNative. Source SHA-256: f809c0916dcae4012e52c37b437105c96c27573b0deb31b28c4f37465b4e9a54. This packet does not claim an actual multi-version replay.

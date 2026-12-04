@@ -1,0 +1,4 @@
+integer elimination: bidegrees (10,5) and (51,61); primitive m-resultant factors s^5 J6^45 V40^5 U360; degree-drop resultant J6^5 V40
+degree 40: five disjoint sign-changing real m intervals at one algebraic scale; four exclude G and p5, the remaining root has exact p5=0 by the companion resultant
+six exceptional scales reject every non-Jacobi m; all 30 distinct Jacobi pairs have |linear coefficient|>0.709 and |terminal determinant|>2.78e-14
+degree 360: certified real (s,m) in (0.96778518,0.96778520) x (0.36974836,0.36974839); four distinct normalized sites; next causal pair has degrees 6,7 and resultant in (2.92,2.94)e-31

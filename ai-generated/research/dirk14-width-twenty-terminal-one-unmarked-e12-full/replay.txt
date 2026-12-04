@@ -1,0 +1,8 @@
+dirk14-width-twenty-terminal-one-cubic-normalization 7
+dirk14-width-nineteen-nonfull-terminal-one-exclusion 8
+dirk14-width-twenty-terminal-clock-local-annihilator-trim 7
+Verified 3 direct mathematical endpoint manifests and all entries.
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-GRADE-SIX.md 1
+643 [69, 101, 265, 322, 379, 543, 575] 42 fixed ordered off-diagonal primitive product 326
+673 [122, 129, 309, 337, 365, 545, 552] 42 fixed ordered off-diagonal primitive product 125
+1321 [86, 267, 486, 661, 836, 1055, 1236] 42 fixed ordered off-diagonal primitive product 72

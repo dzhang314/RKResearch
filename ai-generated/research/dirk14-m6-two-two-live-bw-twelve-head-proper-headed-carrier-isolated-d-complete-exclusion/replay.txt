@@ -1,0 +1,15 @@
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-gap-mask 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-fourth-visibility 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-no-eigenline 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-third-contact 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-all-weighted-causal-shear 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-all-weighted-zero-g-early-gaps 8
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-all-weighted-complete-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-shared-paired-complete-exclusion 6
+dirk14-m6-two-two-live-bw-unsaturated-escaping-first-two-calibration 6
+dirk14-m6-two-two-live-bw-twelve-head-headed-formal-early-headed-carrier 6
+dirk14-m6-two-two-live-bw-twelve-head-headed-formal-jacobi-prefix 6
+Verified 11 direct mathematical endpoint manifests and all entries.
+First-two relabel without row permutation: anchored primitive values and third compatibility, 18 exact controls.
+Actual signed exterior pair: class mass, normalized profile and silent cancellation checks.
+Literal inverse debuts raw17/16 exchange only role names; raw15/14 use their original dispatcher.

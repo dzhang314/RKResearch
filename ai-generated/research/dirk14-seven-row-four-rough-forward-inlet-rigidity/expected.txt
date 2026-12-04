@@ -1,0 +1,6 @@
+x,e,s,n,m,physical P(first rough) [0.362177474205 +/- 4.05e-13] [1.51480129264 +/- 4.79e-12] [1.72820192983 +/- 1.34e-12] [0.0763453132227 +/- 6.6e-16] [0.242189130080 +/- 2.68e-13] [-0.0302794627736 +/- 3.55e-14]
+radius=1e-130 center residual, Lipschitz bound, determinant [5.51839482e-284 +/- 2.12e-293] [1.43420150e-106 +/- 4.27e-115] [-1.81736721e-19 +/- 4.77e-28]
+four virtual roots [1.5661594651 +/- 3.65e-12] [0.90013268961 +/- 8.85e-13] [0.70280876643 +/- 2.95e-12] [0.46576949735 +/- 5.07e-13]
+quadrature through powers 0..13, minimum weight modulus [7.82979021e-8 +/- 1.14e-17]
+signed quadrature output weights 1 negative
+original prefix tree counts [1, 1, 2, 4, 9, 20, 48]

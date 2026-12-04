@@ -1,0 +1,6 @@
+'RKResearch.Certified.Graded.Reverse.MarkedStrict.marked_strict_codimension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.Reverse.MarkedStrict.dirk14_size_eight_rank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

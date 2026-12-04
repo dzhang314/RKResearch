@@ -1,0 +1,9 @@
+dirk14-m6-two-two-live-bw-twelve-head-invariant-fourth-regular-e-clock-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-third-contact 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-consecutive-fourth 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-all-weighted-complete-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-headed-five-exterior-exclusion 7
+dirk14-m6-two-two-live-bw-gram-formal-clean-profile 6
+Verified 6 direct mathematical endpoint manifests and all entries.
+Explicit zero-head third normalization and affine denominator (13 exact coefficient-bound interpolation controls).
+All five fixed gcds are units; consecutive exterior fourth has a nonzero constant and degree seven.

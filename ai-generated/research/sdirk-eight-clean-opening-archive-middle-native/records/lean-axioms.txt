@@ -1,0 +1,17 @@
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_homogeneous_shift' depends on axioms: [propext,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.original_regular_shifted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_cells_trace_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.original_regular_coordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.actual_archive_clock_table_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.actual_archive_middle_clock_pairs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

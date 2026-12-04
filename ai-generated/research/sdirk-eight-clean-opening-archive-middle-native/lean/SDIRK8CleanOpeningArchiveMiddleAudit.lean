@@ -1,0 +1,12 @@
+module
+
+public import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveMiddle
+
+open RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening
+
+#print axioms archive_homogeneous_shift
+#print axioms original_regular_shifted
+#print axioms archive_cells_trace_scale
+#print axioms original_regular_coordinates
+#print axioms actual_archive_clock_table_entry
+#print axioms actual_archive_middle_clock_pairs

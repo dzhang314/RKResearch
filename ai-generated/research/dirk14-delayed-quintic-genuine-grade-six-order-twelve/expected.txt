@@ -1,0 +1,8 @@
+physical 20 measured in slot 7 [0.321669067928 +/- 2.06e-13] true fourth vector [-3919.16460320 +/- 2.12e-9] new eighth physical [0.631510176853 +/- 3.78e-13] candidate self tap [-0.1321562857 +/- 1.79e-11] available donor ranks [-1.7012303e-10 +/- 1.92e-18] [-1.7077969e-12 +/- 1.44e-20] adjoints 7 [-6.3723180e-31 +/- 1.23e-39] time-14 annihilator checks
+rank-one repair pivots [6.185028009e-39 +/- 4.37e-50] [3.948830016e-9 +/- 3.31e-19] three genuine initial residuals [-5.974430848e-8 +/- 4.49e-18] [1.285914311e-7 +/- 5.27e-19] [-0.6412254986 +/- 3.48e-11]
+cleared square, normalized fourth mark, first measured clock [-0.0262418974792874 +/- 3.29e-17] [0.428892090570392 +/- 1.25e-16]
+normalized fourth/first-measured nonzero ratios [-4.415391211478 +/- 8.63e-14] [-4.415391211478 +/- 8.63e-14] [-4.415391211478 +/- 8.63e-14]
+two-dimensional root displacement, derivative bound, Jacobian [1.61779897e-201 +/- 3.14e-210] [6.13734970e-153 +/- 3.84e-162] [-417.566642 +/- 1.42e-7]
+actual new signed square [57563978.74047 +/- 6.93e-7] canonical scalar normalization [18589805979.31 +/- 1.72e-3]
+all original conditions through order 12 7813 worst outward [3.097973332e-89 +/- 1.03e-99]
+strictly nonzero original size-13 residuals 6244 first tree ((), (), (), (), (), ((), (), (), (), (), ())) first residual [-6.5136188152876e-8 +/- 2.94e-22]

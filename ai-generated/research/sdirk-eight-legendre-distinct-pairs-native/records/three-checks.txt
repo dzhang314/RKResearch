@@ -1,0 +1,4 @@
+Lean 4.36.0; worker clean builds (definitions imported through equivalent local module names).
+PolynomialFibreBudget e83a2ca8: 6.684 s, 1195324 KiB, exit 0, empty diagnostic log.
+SDIRK8LegendreDistinctPairs a039c9ee: 2.660 s, 1474568 KiB, exit 0, empty diagnostic log.
+PairBridgeAudit 60d00a57 before canonical import path qualification: 0.947 s, 1410576 KiB, exit 0. Four standard-only reports. The original per-line parser did not recognize multiline reports; the preserved output was separately verified with a multiline parse, and the replay below uses the complete raw bytes.

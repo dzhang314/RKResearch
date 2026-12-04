@@ -1,0 +1,8 @@
+'RKResearch.Certified.card_le_degree_of_fibre_multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.mem_of_card_cap_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.clock_defect_pairs_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.cubic_trace_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

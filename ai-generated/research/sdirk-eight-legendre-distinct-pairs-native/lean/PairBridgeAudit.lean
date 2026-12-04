@@ -1,0 +1,9 @@
+module
+
+import RKCert.ReviewedNative.PolynomialFibreBudget
+import RKCert.ReviewedNative.SDIRK8LegendreDistinctPairs
+
+#print axioms RKResearch.Certified.card_le_degree_of_fibre_multiplicity
+#print axioms RKResearch.Certified.mem_of_card_cap_attained
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.clock_defect_pairs_injective
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.cubic_trace_factor

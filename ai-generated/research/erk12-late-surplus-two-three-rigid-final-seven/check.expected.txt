@@ -1,0 +1,4 @@
+four shared-root/multiplicity cases: reverse marks forced at 17,16,15,14,13
+active doubled clock: signed weighted residual equals -w*omega without a dirty weighted-Z assumption
+original 2x2 tap block nonsingular: normalized determinant 3*(b-a)/4; three subdiagonal taps nonzero
+no active shared root: the four remaining clean labels are exactly u, 2u-1, a, b; zero known/unknown orientations

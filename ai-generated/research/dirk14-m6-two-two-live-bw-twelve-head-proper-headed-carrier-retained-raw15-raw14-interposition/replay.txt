@@ -1,0 +1,11 @@
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-third-contact 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-retained-root-tail 6
+dirk14-m6-two-two-live-bw-twelve-head-headed-five-exterior-reads 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-consecutive-zero-fifth-diagonal-exclusion 9
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-retained-raw15-consecutive-fifth-zero-diagonal 7
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-retained-raw15-consecutive-fourth-fifth-exclusion 6
+Verified 6 direct mathematical endpoint manifests and all entries.
+Delayed pure raw13: the two affine equations have determinant supported wholly on actual nonzero guards, with no B_y division.
+Delayed unit raw13: the three padded projections have joint support (x^2-3*x+1)^3*(x^2-x+1)^6.
+The original golden field has constant omega gcd, and the other quadratic has no real root.
+Formal early repeats are excluded by the strict-sign degree-at-most-six primitive; only pure or literal unit can interpose at raw14.

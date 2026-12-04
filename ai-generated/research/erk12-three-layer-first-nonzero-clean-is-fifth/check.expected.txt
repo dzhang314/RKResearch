@@ -1,0 +1,3 @@
+Checked the unspecialized quadratic-remainder determinant and its resultant factor.
+Checked the exact third- and fourth-clock numerators and denominators on the admissible relation.
+The double-root boundary is precisely 2u^2-9v=0; otherwise the two putative clocks agree.

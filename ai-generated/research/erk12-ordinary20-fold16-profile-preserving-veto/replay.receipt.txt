@@ -1,0 +1,14 @@
+refined the same certified six-variable real root to radius < 1e-180
+exact forward defect 5 rank 4 pivot trees ['[[[]]]', '[[[[]]]]', '[[[[[]]]]]', '[[[[][]]]]']
+exact forward defect 6 rank 5 pivot trees ['[[[]]]', '[[[[]]]]', '[[[[[]]]]]', '[[[[][]]]]', '[[[[[[]]]]]]']
+exact short big-child discrepancy rank cumulative 6..11: [2, 4, 5, 6, 7, 8]
+first-level fold 16 17 zero mate False shape 32 x 45 ranks 32 32
+first-level determinant enclosure [-7.70919846795e-120 +/- 8.26e-133] min pivot [1.25643552612e-8 +/- 4.37e-20]
+certified nonseparated first-level solution; free tap rank 13 max |particular shift| [16.98259606 +/- 5.57e-10]
+outer unary exact projection coordinate 8 baseline [-0.045144648 +/- 2.55e-10] free y 12
+forced exact D1 via outer unary pencil rank 12 [7.0849613000464868e-29 +/- 3.42e-46]
+grade-seven, first three donor values zero; five moments leave one mode
+original quadratic comparator coefficients ['[1.110728116549488e-5 +/- 1.01e-21]', '[0.0001562211403327501 +/- 4.58e-20]', '[0.0005490834684105119 +/- 1.26e-20]']
+original quadratic comparator coefficients ['[1.038430099530336e-5 +/- 2.11e-21]', '[0.0001460700288558869 +/- 3.72e-20]', '[0.0005134702621853529 +/- 4.07e-20]']
+exact quadratics have no common root; resultant [1.714178609288883e-27 +/- 4.29e-43]
+the 17-to-16 fold with literal profiles through size six admits no exact real order-12 repair

@@ -1,0 +1,5 @@
+two original tenth roots and equal charge: exact determinant factors (3,2)^2,(8,2),(8,4),(11,7); complete degree-1725 factorization; nontrivial fields 2,3,7,533
+field 7 simple 101 place z= 11 forces r= 54 ; all three original scale equations retain degree five, gcd one
+field 533 simple 101 place z= 75 forces r= 15 ; all three original scale equations retain degree five, gcd one
+full quadratic number field: squarefree r-algebra dimension three; exact original scale gcd t^2 on every component; t=0 forbidden
+full cubic number field: exact r-gcd (r-1)^2 is a forbidden old abscissa

@@ -1,0 +1,11 @@
+Original numeric audit 1 1 1.02840608e-42
+Original numeric audit 2 1 1.54998147e-44
+Original numeric audit 3 2 2.80493511e-43
+Original numeric audit 4 4 3.2326445e-43
+Original numeric audit 5 9 2.74594083e-43
+Original numeric audit 6 20 2.01259576e-43
+Original numeric audit 7 48 4.23591955e-41
+Original numeric audit 8 115 1.16974399e-40
+Original numeric audit 9 286 2.74233304e-40
+Original numeric audit 10 719 9.72195467e-40
+Original numeric audit 11 1842 495300.654

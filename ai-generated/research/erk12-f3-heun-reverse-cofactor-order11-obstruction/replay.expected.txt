@@ -1,0 +1,2 @@
+Literal size-six columns (0, 7, 11) verified with exact affine q kernels.
+No common clock: prime/y/fifth and two coefficient lists: 167 70 117 [56, -59, 71, 36] [63, -38, 69] resultant 71

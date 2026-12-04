@@ -1,0 +1,7 @@
+dirk14-width-twenty-terminal-one-unmarked-e12-full 7
+dirk14-width-twenty-deficient-twelfth-forces-c2 7
+dirk14-weighted-fifth-debut-invariant-core 7
+Verified 3 direct mathematical endpoint manifests and all entries.
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-GRADE-SIX.md 1
+No-live-pole allocations (f5, E5 trace rank, active rows): ((4, 6, 15), (4, 7, 15), (4, 7, 16), (5, 7, 15))
+Live-pole allocations (f5, off-pole live rows, invariant pure kernel): ((4, 13, 4), (4, 14, 3), (4, 14, 4), (5, 13, 4))

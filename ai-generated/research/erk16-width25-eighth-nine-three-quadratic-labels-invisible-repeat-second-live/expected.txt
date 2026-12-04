@@ -1,0 +1,2 @@
+Distinct ordered first/second proper Lobatto receivers: 42/42 nonsingular five-moment determinants.
+Both repeats earlier: 42/42 coprime stripped minors of degrees four and five at prime 103.

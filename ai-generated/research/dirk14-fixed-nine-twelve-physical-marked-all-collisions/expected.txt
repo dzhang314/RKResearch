@@ -1,0 +1,3 @@
+The two old repeated-coordinate f-values are distinct, as are their h-values.
+All four exceptional anchored distributions require one scalar-ineffective group. Across all cases there are 94 distinct finite Hankel tests; every determinant has absolute value greater than 3.70e-29.
+Together with the distinct-site interpolation, double variance, and the five- and six-label marked moment arguments, this excludes exactly twelve individually nonzero b_i f_i with arbitrarily repeated clocks after the fixed nine rows.

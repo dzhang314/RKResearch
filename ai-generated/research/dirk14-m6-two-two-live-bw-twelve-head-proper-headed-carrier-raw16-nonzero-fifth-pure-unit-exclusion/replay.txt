@@ -1,0 +1,8 @@
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-nonzero-fifth-direct-exclusion 7
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-nonzero-fifth-moment-finite 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-zero-fifth-raw12-pure-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-zero-fifth-raw12-unit-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-headed-five-exterior-reads 6
+Verified 5 direct mathematical endpoint manifests and all entries.
+Pure carrier: applying the true triangular matrix keeps both carrier rows and adds the literal fifth-diagonal term.
+Literal unit: the arbitrary fifth diagonal changes only the earlier tap coefficient; the zero-clock moment determinant is unchanged.

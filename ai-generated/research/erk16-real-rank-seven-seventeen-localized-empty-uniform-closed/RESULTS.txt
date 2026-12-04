@@ -1,0 +1,8 @@
+Fresh exact replay of the pinned rank-four replay.py and the pinned older saturation replay_modular.py:
+fixed K6, first-live normalized left test: [60, 60] [3841, 193]
+Lobatto-pencil quartic, seed origin: [120, 120, 140] gcd 1
+Lobatto-pencil quartic, live origin: [120, 120] gcd 1
+fixed Radau normalized left: [42, 105, 140, 105] [2496, 3309, 2207, 1368]
+moving Radau q=3: rational remainder degrees [15, 14, 13], gcd 1
+moving Radau d=4: 3 full degrees 280, gcd 1
+moving Radau d=5: 2 full degrees 210, gcd 1

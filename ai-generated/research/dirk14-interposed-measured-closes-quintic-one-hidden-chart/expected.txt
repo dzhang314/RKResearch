@@ -1,0 +1,4 @@
+first measured stage: original scalar moments and both mark equations force x^2-3x+1=0, e=y=x+1
+interposed measured donor split kept: new rough resultant has only origin and the three original rough abscissae
+second measured stage: separate scalar masses retained, original minor proportional to m^3(m-y)^3
+no real next physical stage with distinct required marks or distinct measured clocks

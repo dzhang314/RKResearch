@@ -1,0 +1,6 @@
+dirk14-m6-two-two-live-bw-thirteen-head-first-two-independent-gap-reduction 6
+dirk14-m6-two-two-live-bw-thirteen-head-early-independent-other-root 7
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-pure-fifth-cubic 6
+Verified 3 direct mathematical endpoint manifests and all entries.
+Characteristic-zero cubic field: cleared Vieta comparison has exact u-degree five, with its degree-six coefficient zero.
+Prime 131: 15 geometric u-places, unit Vieta denominators, and two full coprime sextics for the free scale.

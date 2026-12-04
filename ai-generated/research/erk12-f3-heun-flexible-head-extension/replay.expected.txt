@@ -1,0 +1,3 @@
+Literal low-tree decoder sources and the genuine quadratic span through degree nine.
+Head-independent generic prefix: invariant originals 4 and 9 reject the quintic fibre.
+Head-independent singular prefix: invariant originals 1,4,9 give the fourth-row rank 2/3.

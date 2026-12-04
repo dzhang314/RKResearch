@@ -1,0 +1,10 @@
+dirk14-width-twenty-marked-c2-live-fifth-rank-dispatch 7
+dirk14-width-twenty-marked-c2-dead-fourth-direct-exclusion 7
+dirk14-width-twenty-marked-c2-uninterrupted-fifth-live-clock-flag 7
+dirk14-width-twenty-marked-c2-affine-D-sixth-direct-exclusion 7
+Verified 4 direct mathematical endpoint manifests and all entries.
+sigma -7: no interposed proper repeat and no sixth-clock root for any admissible pencil
+sigma -6: no interposed proper repeat and no sixth-clock root for any admissible pencil
+sigma -5: no interposed proper repeat and no sixth-clock root for any admissible pencil
+sigma -4: no interposed proper repeat and no sixth-clock root for any admissible pencil
+sigma -3: no interposed proper repeat and no sixth-clock root for any admissible pencil

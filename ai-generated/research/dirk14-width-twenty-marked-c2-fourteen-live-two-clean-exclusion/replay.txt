@@ -1,0 +1,5 @@
+dirk14-width-twenty-marked-c2-fourteen-live-two-clean-five-before 7
+Verified 1 direct mathematical endpoint manifests and all entries.
+Exact primitive differential and endpoint multiplicities verified in all affine T cases.
+Degrees of the six-label identity and final endpoint contradiction verified.
+Marked C2 fourteen-label two-clean branch excluded.

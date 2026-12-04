@@ -22,7 +22,9 @@ A14,r3,q4,q5,c,e,F,P,Z,O=(getattr(M,name)for name in ('A14','r3','q4','q5','c','
 assert all(P.dot(A14[12],F(t)[:12])==P.dot(A14[13],F(t)[:13])
            for S in P.layers[:6]for t in S)
 oldidx=[0,6,7,9,10,12]
-oldweights=P.rule([c[j]for j in oldidx]+[e],3)[:-1]
+weights=P.rule([c[j]for j in oldidx]+[e],3)
+assert weights[-1]!=0
+oldweights=weights[:-1]
 baseweights=P.lift(14,oldidx,oldweights)
 ticks=P.layers[5]
 def roof_error(y,t0):

@@ -1,0 +1,14 @@
+dirk14-width-twenty-terminal-one-cubic-normalization 7
+dirk14-width-nineteen-full-eleven-forces-marked-c2 6
+dirk13-real-seventeen-forces-c2 1
+dirk13-real-forward-grade-six-four-impossible 1
+dirk14-width-nineteen-original-complete-audit 8
+dirk14-width-twenty-deficient-twelfth-plateau 7
+dirk14-width-twenty-terminal-one-unmarked-e12-full 7
+Verified 7 direct mathematical endpoint manifests and all entries.
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-GRADE-SIX.md 1
+ai-generated/lower-bounds/proof-dependencies/dirk_multigrade_confluent_cut_rank_and_weighted_reflection_20261123.md 1
+Causal local compact control: 7 corrected exact adjoint identities and a full unary row identity.
+Nonplateau deficient ranks (e6,e7,e11,e12): (12,14,18,19), (13,14,18,19).
+Single-exit invariant tests: M2 cubic, M3 four-knot, M4-M6 two detectors.
+Outstanding (13,14,18,19): local adjoint trim or nonlocal 14-live/6-clean Gauss-Hermite exclusion.

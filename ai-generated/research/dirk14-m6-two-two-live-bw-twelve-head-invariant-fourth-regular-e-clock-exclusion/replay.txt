@@ -1,0 +1,19 @@
+dirk14-m6-original-low-core-exits 8
+dirk14-m6-invariant-fourth-two-nonzero-core-clocks 6
+dirk14-m6-two-two-live-bw-gram-formal-clean-profile 6
+dirk14-m6-two-two-live-bw-no-extra-common-roots 6
+dirk14-m6-two-two-live-bw-invariant-common-reverse-clock-d-support 6
+dirk14-m6-two-two-live-bw-invariant-fourth-first-head 6
+dirk14-m6-two-two-live-bw-twelve-head-headed-origin-inverse-first-five 6
+dirk14-m6-two-two-live-bw-twelve-head-headed-five-exterior-reads 6
+dirk14-m6-two-two-live-bw-twelve-head-headed-five-exterior-exclusion 7
+dirk14-m6-two-two-live-bw-twelve-head-headed-formal-jacobi-prefix 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-third-contact 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-all-weighted-causal-shear 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-no-eigenline 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-all-weighted-complete-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-isolated-d-complete-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-consecutive-fifth-equations 6
+Verified 16 direct mathematical endpoint manifests and all entries.
+Pure U two-source and three-source tap matrices: 216 exact signed controls, including vanishing-coefficient borders.
+Pure U fourth-commutator value at the literal next tested return is zero after the causal tap cuts.

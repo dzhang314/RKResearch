@@ -1,0 +1,13 @@
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.actual_opposite_accelerator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.opposite_step_uncancelled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.opposite_two_reads' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.affine_incidence' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.actual_incidence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

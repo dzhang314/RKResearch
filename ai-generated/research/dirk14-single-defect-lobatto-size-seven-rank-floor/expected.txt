@@ -1,0 +1,4 @@
+interpolation at all unhidden inlet sites and all three old output quadratics: embedding 1
+interpolation at all unhidden inlet sites and all three old output quadratics: embedding -1
+exact elimination: -(1/10)*x^4*(x-1)^4*(x^2-x+1/5)^2; midpoint obstruction nonzero
+four-clock scalar contradiction: integral of the squared nodal polynomial is 1/15750

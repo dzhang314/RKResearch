@@ -1,0 +1,3 @@
+both Lobatto embeddings: all 37 original order-six conditions for the whole regular split family
+the physical six-by-six shear intertwines the two tableaux symbolically in the split parameter
+unknown endpoint weight d: d*f5=-1/2160, a55=(d-1/12)/(12d), beta^T A f=(d-1/12)^2/(2160d)

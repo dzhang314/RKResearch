@@ -1,0 +1,5 @@
+dirk14-width-twenty-marked-c2-fifteen-live-rank-three-sparse-refinement 7
+Verified 1 direct mathematical endpoint manifests and all entries.
+Rational fixture pays third-row head −81/89; scalar fourth quartic has two new real roots.
+Degree-preserving reduced scalar quartic is coprime to each actual marked polynomial.
+All four regular gates admit a nonpolar finite-field witness modulo 19; no real lift claimed.

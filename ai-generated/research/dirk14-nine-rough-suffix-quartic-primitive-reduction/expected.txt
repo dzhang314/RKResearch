@@ -1,0 +1,4 @@
+intrinsic real scale in (.8843790964710773133,.8843790964710773134); seven-variable contraction radius 1e-140, displacement <7.7e-441, Lipschitz <1.83e-116
+both anchored primitive conditions certified by the scalar equation and the integration identity; both nonzero cardinal coefficients checked
+first measured clock .5448076...: one quadratic has discriminant in (-1.354,-1.353)e9; two-minor resultant in (8.590,8.591)e11
+first measured clock .0557440...: two-minor resultant in (-7.352,-7.351)e19; neither ordering permits the three required moments

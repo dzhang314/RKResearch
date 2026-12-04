@@ -1,0 +1,15 @@
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.normalized_seed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.normalized_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.normalized_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.normalized_accelerator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.quadratic_hop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

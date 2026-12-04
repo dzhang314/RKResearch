@@ -1,0 +1,39 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'RKResearch.Certified.QuadraticClockNorm.pair_value' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.QuadraticClockNorm.coordinate_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.QuadraticClockNorm.norm_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.QuadraticClockNorm.map_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.paid_integral_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.geometric_minors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.necessary' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.original' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.FullFourth.cofactor_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.FullFourth.raw_map' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.FullFourth.raw_eval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.FullFourth.raw_degree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.FullFourth.original_sextic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.FullFourth.original_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.map_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.map_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

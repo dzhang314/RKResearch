@@ -1,0 +1,3 @@
+Three-layer clean moments: exact resultant z^6 P(z)/14400.
+P(z) is strictly positive: the verified three-square identity has no common zero.
+The unique double first-clock case has J(XD) = X^2 (X-1)^2 / 2.

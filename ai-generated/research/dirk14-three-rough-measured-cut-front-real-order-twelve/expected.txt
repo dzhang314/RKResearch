@@ -1,0 +1,6 @@
+Jacobi parameters, joint original scalar Jacobian and minimum positive scalar mass [0.142436051302 +/- 4.44e-13] [0.0390141346773 +/- 1.45e-14] [-1.42695115e-23 +/- 2.35e-32] [0.01632479428 +/- 4.42e-12]
+first measured, free fourth rough, second measured, last two roughs and pole [0.444874908367 +/- 1.71e-13] [0.0944150418225 +/- 1.08e-14] [0.176822502209 +/- 4.46e-13] [0.756221036133 +/- 4.09e-13] [0.868844072385 +/- 1.81e-14] [0.0346899086626 +/- 1.88e-14]
+genuine front 12 rows, 120 input-image entries, ninth quadratic slope [-0.0011002205 +/- 2.68e-11] grade-six nonpolynomial mark [-7.19009409e-6 +/- 3.28e-15] tenth physical determinant [1.75853901e-21 +/- 4.74e-30]
+all twenty physical clocks in [0,1]; rough support 13 seven completed adjoints, and extra projection; authentic reverse mark coefficient [-0.91972540090 +/- 1.55e-12]
+order-14 cut scalars realized; proportionality coefficient and companion coefficients [1.0083433e-9 +/- 3.65e-17] [1.4006492e-9 +/- 3.97e-17] [-1.7333685e-9 +/- 3.52e-17]
+actual original trees 12 7813 [1.86227436e-66 +/- 1.37e-75] next separated 6034 ((), (), (), (), (), ((), (), (), (), (), ())) [2.62004380161e-7 +/- 3.69e-20]

@@ -1,0 +1,13 @@
+mid scale degree 16 place 107 residue degree 1 : no r
+mid scale degree 36 place 109 residue degree 2 : no r
+mid scale degree 84 place 109 residue degree 1 : no r
+mid scale degree 113 place 109 residue degree 2 : old only x
+mid scale degree 121 place 109 residue degree 2 : old only r
+mid scale degree 183 place 109 residue degree 4 : both new stage orders
+quart scale degree 64 place 109 residue degree 1 : no r
+quart scale degree 144 place 109 residue degree 1 : no r
+quart scale degree 336 place 109 residue degree 1 : no r
+quart scale degree 452 place 109 residue degree 1 : old only x
+quart scale degree 484 place 109 residue degree 1 : old only r
+quart scale degree 732 place 109 residue degree 1 : both new stage orders
+the calibrated affine marker is coprime to F on the entire stated real late-surplus (2,3) chart

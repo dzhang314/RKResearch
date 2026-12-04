@@ -1,0 +1,5 @@
+two original independent remainders (20,11,5),(20,10,5); regular scale projections (71,55),(73,60); inactive fixed-root factors (4,5),(3,4),(12,16)
+leading r-coefficient H=0 handled separately: degrees 680,660; all three specialized projected gcds matched
+origin and midpoint regular branches: exact univariate degrees 575/605 and 449/472; gcds have only the claimed small factors
+quartic: degrees 1796/1888 attained at 1009, gcd degree 440; exact Newton bounds (384,12,20,12),(392,12,20,12) pay every common factor
+all 12 full characteristic-zero small fibres: 5/5/4/5, 4/4/3/3, 16/16/12/12 scale dimensions; no allowed r survives

@@ -1,0 +1,3 @@
+All 12 signed, ordinary/locally reflected bilinear coefficients from 8! times the true chronological word agree with the independent divided-power integral; 16 times each integer row coefficient equals g^12 times its archive coefficient.
+Primitive clock polynomial: 12559 nonzero integer coefficients, tridegree (42, 18, 18) source SHA256 69ed8189984eb5531cf536fd1cf481c97518d9ecedc5fd0005133a94428ffdd6
+As an exact integer polynomial: 4^12 times the cofactor gate of the 8!-scaled physical cells = g^72 * 168955354770571264 * guard^3 * S. No rank, unequal-ratio or quadratic-defect assumption.

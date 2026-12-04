@@ -1,0 +1,2 @@
+Prime 103: positive quadrature's seven interior Lobatto labels reduce simply.
+Degrees zero through five: 7, 49, 147, 245, 245, 147 exact nonzero fixed stops.

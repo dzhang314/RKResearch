@@ -1,0 +1,2 @@
+five-node interpolation: P2 = X*P - p4*J; common factor only for the fixed cubic plus its moving coupling root
+coprime orientation degrees 3,4,5,6; fixed-cubic moving root: at most five fixed proper nodes or three doubled cubic roots

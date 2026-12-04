@@ -1,0 +1,4 @@
+fixed Legendre degree 8: quintic right norms 1275 and 2480
+mixed Radau d_left=5, d_right=5: exact degrees 210, 210, residue gcd 1
+mixed Radau d_left=5, d_right=6: exact degrees 210, 84, residue gcd 1
+fixed Lobatto masked quintic: 168 endpoint primitives nonzero

@@ -1,0 +1,6 @@
+dirk14-width-twenty-marked-c2-fourteen-live-one-proper-clean-early-exclusion 7
+dirk14-width-twenty-marked-c2-fourteen-live-one-proper-clean-complete 7
+dirk14-width-twenty-marked-c2-live-fourth-no-interposed-dirty 7
+dirk14-width-twenty-marked-c2-uninterrupted-fifth-live-clock-flag 7
+Verified 4 direct mathematical endpoint manifests and all entries.
+Cross-eliminated fifth-head primitive is t^3 V(t) (t-1)^2 / [42 (sigma-2)(sigma-1)].

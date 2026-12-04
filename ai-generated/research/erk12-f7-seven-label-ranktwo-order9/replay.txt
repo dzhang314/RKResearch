@@ -1,0 +1,3 @@
+A unique local rank-two mesh. Reflected clocks: 0.23 0.393981481481481 0.929317873509879 0.0757012529353919 0.801580449049177 0.683484934317618 0.530695320879079
+All grouped order-twelve one-layer marks, six rough moments and genuine rank-two third-primitive transfers.
+All 486 original rooted weights through order nine enclosed. Strict tenth-chain residual between 1.929 and 1.930.

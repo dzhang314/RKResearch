@@ -1,0 +1,5 @@
+chronological genuine clocks 0 [0.220000000000 +/- 3e-17] [0.0849045092154 +/- 1.24e-15] [0.400176475044 +/- 4.84e-13] [0.661281877765 +/- 1.14e-13] old raw e [0.343313432629 +/- 3.32e-13]
+the physically distinct rough pair has the exact pooled scalar profiles through order five
+exact physical width9: both beta4 and beta5 through6, all original checks twice
+exact physical width10 beta4 through7, width11 beta3 through8, both original replays [1.32772695910e-5 +/- 2.92e-17]
+no ordinary order or stage-count claim

@@ -1,0 +1,5 @@
+anchored sextics: high-moment kernel dimensions 2 and 1; F spans the smaller one
+monic degree-five kernel direction independent of F: first reflected moment 1/13860
+one remaining atom: n0*n2=n1^2; normalized-pencil quadratic coefficient is -4*rho^2*d^4*m1(H)^2
+per-inlet string caps: coprime 12; inactive shared 18, unmarked active 8, scored active 16; shared total at most 42
+a single extension of degree at most 8 contains c3 through c17; no bound for c2, c18 or all coefficients asserted

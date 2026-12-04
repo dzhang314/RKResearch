@@ -1,0 +1,10 @@
+dirk14-m6-two-two-live-bw-thirteen-head-first-two-independent-gap-reduction 6
+dirk14-m6-two-two-live-bw-thirteen-head-fourth-charged-ingress 6
+dirk14-m6-two-two-live-bw-thirteen-head-early-independent-other-root 7
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-all-weighted-zero-g-early-gaps 8
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-raw13-pure-fifth-fibre 9
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-raw13-pure-scale-exclusion 8
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-pure-fourth-finite 6
+Verified 7 direct mathematical endpoint manifests and all entries.
+Prime 131: 25 delayed nonzero-coupling and 12 delayed zero-coupling places fail the fixed-origin quadratic fit.
+Prime 131: the early degree-six polynomial keeps full degree, and all nine quotient-cubic places fail the other-root fifth determinant.

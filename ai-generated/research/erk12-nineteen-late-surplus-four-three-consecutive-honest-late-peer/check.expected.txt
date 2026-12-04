@@ -1,0 +1,2 @@
+unrestricted early amplitude 8 two-honest determinant signs: 56 66
+unrestricted early amplitude 9 two-honest determinant signs: 47 75

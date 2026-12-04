@@ -1,0 +1,26 @@
+Affine moment branch: seven-equation 7-dimensional contraction, radius 1e-68, L < 1e-51.
+Six positive separated physical clocks. Old scale non-Jacobi. First three V evaluations invertible.
+Nested moduli: 3+2+1 primitives; T reconstructed for two independent early-row presets and all six anchored monomials.
+Last diagonal exactly zero by the moment identity. Geometry only; no physical RK tableau asserted.
+Genuine nine-row repeated-Lobatto seed plus three pilots, with F6/F7 ranks 3/5 and invertible P5 decoder. Third pilot uses the earlier rows.
+Five actual appended DIRK rows. Seven distinct measured sites; non-Jacobi scale in (.923,.924), hidden-pair k in (.00603,.00606), coupled third pilot in (.453,.456).
+All 85 profiles through size seven pure. All 115 original eighth profiles fit their required one-dimensional shape (48 genuinely nonzero).
+All 286 original size-nine profiles fit their required three-dimensional shape on all seven measured sites (163 genuinely nonzero).
+All 719 original size-ten profiles fit the required five-dimensional shape on the same seven sites.
+Fourteen-row P10+F6 decoder full; on nine rows the compensated-through-eight columns have full seven-dimensional anchor-zero span.
+No output weights, six terminal rows, order-fourteen method, or improved stage bound are claimed.
+order 1 original trees 1
+order 2 original trees 1
+order 3 original trees 2
+order 4 original trees 4
+order 5 original trees 9
+order 6 original trees 20
+order 7 original trees 48
+order 8 original trees 115
+order 9 original trees 286
+order 10 original trees 719
+order 11 original trees 1842
+order 12 original trees 4766
+order 13 original trees 12486
+All 20,299 original order conditions through thirteen enclosed zero; exact equalities are proved by the restored residual identities.
+Order fourteen fails: b^T C^3 A c^9 - 1/140 in (-9.81e-10,-9.77e-10).

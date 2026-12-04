@@ -1,0 +1,13 @@
+module
+
+import RKCert.ReviewedNative.SDIRK8EqualScaleMidpointStages
+
+#print axioms RKResearch.Certified.affine_pair_projection_ne_zero
+#print axioms RKResearch.Certified.quadratic_pair_projection_ne_zero
+#print axioms RKResearch.Certified.pair_clock_multiset_le_roots
+#print axioms RKResearch.Certified.affine_clock_pairs_card_le_nine
+#print axioms RKResearch.Certified.reflected_defect_constant_coefficients_zero
+#print axioms RKResearch.Certified.two_midpoint_pairs_from_six_reflected
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.actual_midpoint_count_of_reflected_six
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.reflected_opening_sites_of_unit_scale
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.actual_midpoints_equal_shift_scale_one

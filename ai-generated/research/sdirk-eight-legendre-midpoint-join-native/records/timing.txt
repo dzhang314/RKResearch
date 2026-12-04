@@ -1,0 +1,9 @@
+Worker Lean 4.36.0, serial with -j1, default heartbeat budget; max 30 seconds/3 GiB per source.
+8460883d QuadraticPairProjection: 2.230 s, 1,320,536 KiB, no diagnostics.
+7f4ce291 CenteredLegendreTraces: 2.258 s, 1,470,424 KiB, no diagnostics.
+00e43cbe PairFibreCounting: 1.524 s, 1,267,764 KiB, no diagnostics.
+b1209a92 ClockDefectPairCounting: 2.667 s, 1,326,836 KiB, no diagnostics.
+cbbc36f9 ClockPairReflectionGeometry: 2.460 s, 1,343,164 KiB, no diagnostics.
+3976c71c SDIRK8LegendreActualMidpoints: 2.727 s, 1,490,548 KiB, no diagnostics.
+b44e4236 SDIRK8EqualScaleMidpointStages: 3.198 s, 1,591,280 KiB, no diagnostics.
+fc7d775a SDIRK8LegendreMidpointJoinAudit: 1.115 s, 1,590,872 KiB, nine public declarations only propext, Classical.choice, Quot.sound.

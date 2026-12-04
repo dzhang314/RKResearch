@@ -1,0 +1,8 @@
+8460883d4aace08dc523ad160d99300ef1a7206f6aedb21479134414ff116238  ../../lean/RKCert/ReviewedNative/QuadraticPairProjection.lean
+7f4ce2915c5f4d39a0e792af790b595cb2dac6e160ef85fe532162a0fb22fa0d  ../../lean/RKCert/ReviewedNative/CenteredLegendreTraces.lean
+00e43cbe851f40eee3261b085e1d831a5cda40a1943801f76e9596038dc5b9b5  ../../lean/RKCert/ReviewedNative/PairFibreCounting.lean
+b1209a92e77d6831684d2ef2cf36c8eb98bb3b3492b2077abd597407c46bb3d3  ../../lean/RKCert/ReviewedNative/ClockDefectPairCounting.lean
+cbbc36f9445543116e566a296bf245c1c7ed5c82cdcc69ddd60e9bbbe9e0a8be  ../../lean/RKCert/ReviewedNative/ClockPairReflectionGeometry.lean
+3976c71c5fbc2fc0982d8ed0491d51b0bc24ad30472e8cf9cf647297031f4f56  ../../lean/RKCert/ReviewedNative/SDIRK8LegendreActualMidpoints.lean
+b44e423617bc3ad6de039f5147e678b2e97ae1d1286c2381a10d293ed1cb8839  ../../lean/RKCert/ReviewedNative/SDIRK8EqualScaleMidpointStages.lean
+fc7d775aae6e230404fd12b2929c1fa8cbb20cf6b9f04c160a85a93879692e40  lean/SDIRK8LegendreMidpointJoinAudit.lean

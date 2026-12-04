@@ -1,0 +1,4 @@
+16 distinct real marked abscissae, gap >.0295, min individual |b_i*f_i| >7.61e-13; 13 positive and 6 negative weights
+one supported h, previously hidden fourth stage weighted; exact through-six rank 9 and through-seven rank 12 with new c^3*f
+scalar powers through 13; f powers of the clock through 10, f^2 through 7, f^3 through 2; three complete scalar adjoints and the stated two marked-polynomial full rows
+all 7813 original trees through twelve, max absolute enclosure <1.8e-205; size-thirteen residual in (-.008562,-.008561)

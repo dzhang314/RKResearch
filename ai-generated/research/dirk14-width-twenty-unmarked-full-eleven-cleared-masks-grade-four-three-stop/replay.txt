@@ -1,0 +1,5 @@
+dirk14-width-twenty-unmarked-full-eleven-quadratic-masks 7
+Verified 1 direct mathematical endpoint manifests and all entries.
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-GRADE-SIX.md 1
+Distinct mask clocks: exact second-pivot normalized determinant t^2(t-1)^4/72.
+Split clock: JP(a)=a^2(3b-a)/6, incompatible with the required Legendre product.

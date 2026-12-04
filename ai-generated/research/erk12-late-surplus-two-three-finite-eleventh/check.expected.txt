@@ -1,0 +1,2 @@
+shared clean residual = gamma*w*omega; one-line commutator minor = -A11,10*(x-y)*E(x)*A12,11*g11*(y-z)
+five early clean roots leave degree at most two; the shared root adds at most one separate clock

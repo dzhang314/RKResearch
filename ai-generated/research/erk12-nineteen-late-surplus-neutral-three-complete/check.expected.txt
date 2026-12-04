@@ -1,0 +1,4 @@
+quartic primitive: b**2*(a - b)*(b - 1)*(2*a*b - 5*a - 5*b + 12)/(15*(a - 2)**2)
+181 [52, 81, 91, 101, 130] 60 nonzero fixed triples; product 133
+479 [64, 163, 240, 317, 416] 60 nonzero fixed triples; product 44
+491 [45, 232, 246, 260, 447] 60 nonzero fixed triples; product 125

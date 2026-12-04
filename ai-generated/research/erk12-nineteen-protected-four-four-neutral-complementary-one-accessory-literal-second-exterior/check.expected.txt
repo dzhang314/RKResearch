@@ -1,0 +1,15 @@
+PASS 01234 fixed exterior, nonzero two taps; all six (3,4) ranks
+PASS 01243 fixed exterior, nonzero two taps; all six (3,4) ranks
+PASS 01423 fixed exterior, nonzero two taps; all six (3,4) ranks
+PASS 02134 fixed exterior, nonzero two taps; all six (3,4) ranks
+PASS 02143 fixed exterior, nonzero two taps; all six (3,4) ranks
+PASS 02314 fixed exterior, nonzero two taps; all six (3,4) ranks
+PASS 02341 fixed exterior, nonzero two taps; all six (3,4) ranks
+PASS 02413 fixed exterior, nonzero two taps; all six (3,4) ranks
+PASS 02431 fixed exterior, nonzero two taps; all six (3,4) ranks
+PASS 04123 fixed exterior, nonzero two taps; all six (3,4) ranks
+PASS 04213 fixed exterior, nonzero two taps; all six (3,4) ranks
+PASS 04231 fixed exterior, nonzero two taps; all six (3,4) ranks
+PASS 40123 fixed exterior, nonzero two taps; all six (3,4) ranks
+PASS 40213 fixed exterior, nonzero two taps; all six (3,4) ranks
+PASS 40231 fixed exterior, nonzero two taps; all six (3,4) ranks

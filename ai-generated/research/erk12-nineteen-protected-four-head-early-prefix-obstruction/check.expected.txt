@@ -1,0 +1,12 @@
+four-canonical-prefix-exclusion: 20 exact transcript lines
+earlier-honest: 20 exact transcript lines
+nonpair-finite-inlet: 21 exact transcript lines
+binary-exclusion: 21 exact transcript lines
+two-canonical-finite-nine: 21 exact transcript lines
+finite-ten-clocks: 41 exact transcript lines
+third-raw-exclusion: 33 exact transcript lines
+three-canonical-exclusion: 16 exact transcript lines
+ninth-commutator: 20 exact transcript lines
+nonzero-ninth-tap: 20 exact transcript lines
+complete: 28 exact transcript lines
+Both square regimes and all early branch shapes dispatched; all arithmetic belongs to the same fixed five-root field and its algebraic extensions or certified good reductions.

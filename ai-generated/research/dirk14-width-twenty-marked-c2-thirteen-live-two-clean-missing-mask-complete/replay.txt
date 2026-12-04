@@ -1,0 +1,4 @@
+dirk14-width-twenty-marked-c2-thirteen-live-two-clean-missing-mask-single-cut 7
+dirk14-width-twenty-marked-c2-fourteen-live-two-clean-five-before 7
+Verified 2 direct mathematical endpoint manifests and all entries.
+Exact fixed-root Jacobi obstruction excludes the explicit fourth dirty pivot.

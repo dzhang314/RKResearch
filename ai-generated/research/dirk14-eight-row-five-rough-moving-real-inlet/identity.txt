@@ -1,0 +1,7 @@
+old-four affine identity proved
+mark polynomial parameter 0 both coefficient identities (True, True)
+mark polynomial parameter 1 both coefficient identities (True, True)
+mark polynomial parameter 2 both coefficient identities (True, True)
+mark polynomial parameter 3 both coefficient identities (True, True)
+mark polynomial parameter 4 both coefficient identities (True, True)
+mark polynomial parameter 5 both coefficient identities (True, True)

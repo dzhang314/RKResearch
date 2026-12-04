@@ -1,0 +1,8 @@
+dirk14-width-twenty-unmarked-three-masks-repeated-terminal-third-cut 7
+dirk14-width-twenty-unmarked-three-masks-live-pole-uniform-ranks 7
+dirk14-width-twenty-unmarked-three-masks-rank-two-two-reflected-repeats 7
+Verified 3 direct mathematical endpoint manifests and all entries.
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-GRADE-SIX.md 1
+ai-generated/lower-bounds/proof-dependencies/dirk_multigrade_confluent_cut_rank_and_weighted_reflection_20261123.md 1
+ai-generated/lower-bounds/proof-dependencies/dirk_grade_five_single_head_refunded_fifth_debut_through_seven_20261123.md 1
+both exact mixed-direction slopes, all exceptional divisions, and the positive square ratio checked

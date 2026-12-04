@@ -1,0 +1,2 @@
+Quadratic model: degrees 7 and 132; exact characteristic-zero gcd 1.
+Cubic model: exact outer degrees 1002 and 1050; gcd is the degree-306 nuisance factor.

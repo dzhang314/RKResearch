@@ -1,0 +1,5 @@
+dirk14-width-twenty-marked-c2-live-fifth-rank-dispatch 7
+dirk14-width-twenty-marked-c2-thirteen-live-two-clean-missing-mask-single-cut 7
+dirk14-width-twenty-marked-c2-thirteen-live-two-clean-missing-mask-complete 7
+Verified 3 direct mathematical endpoint manifests and all entries.
+Both Jacobi quartics and both Laguerre quartics excluded by fixed-root exact resultants.

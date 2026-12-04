@@ -1,0 +1,9 @@
+module
+
+import RKCert.ReviewedNative.ValuationProjectiveTangentIngress
+
+open RKResearch.Certified.ValuationProjectiveTangent
+
+#print axioms homogeneous_initial_vanishes
+#print axioms maximal_coordinate_normalization
+#print axioms common_residue_direction

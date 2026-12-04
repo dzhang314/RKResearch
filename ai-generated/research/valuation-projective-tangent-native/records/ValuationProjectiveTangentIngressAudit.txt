@@ -1,0 +1,9 @@
+'RKResearch.Certified.ValuationProjectiveTangent.homogeneous_initial_vanishes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.ValuationProjectiveTangent.maximal_coordinate_normalization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.ValuationProjectiveTangent.common_residue_direction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

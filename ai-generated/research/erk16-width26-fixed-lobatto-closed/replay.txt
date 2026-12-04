@@ -1,0 +1,2 @@
+head guards, opening patterns, six-open live closes, dead-close resultants, final resultants: [2100, 420, 2100, 420, 420]
+failures: 0

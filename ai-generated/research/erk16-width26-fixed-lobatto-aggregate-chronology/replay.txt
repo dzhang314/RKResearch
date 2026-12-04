@@ -1,0 +1,2 @@
+case counts [441, 294, 105, 210] failures 0
+slope cases 126 failures 0

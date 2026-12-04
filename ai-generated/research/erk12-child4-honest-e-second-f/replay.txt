@@ -1,0 +1,5 @@
+genuine contact at e, stage 6 nonzero D4 but zero output and real later causal taps
+real exact β4 and β5 through6 on width10, original pairs replayed
+true second f contact gives beta4/7 width11, beta3/8 width12; all live output sites truly through child4
+unit mass [1.70068027211e-5 +/- 1.16e-17] carrier index 6 is still silent for q3 but causally used
+no ordinary bound asserted

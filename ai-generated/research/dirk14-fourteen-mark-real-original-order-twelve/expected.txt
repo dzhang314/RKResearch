@@ -1,0 +1,10 @@
+base 33x33 Jacobian in (-1.681,-1.680)e-26; activated slopes in (.08351,.08353) and (-.05202,-.05200)
+finite geometry: radius 1e-49, displacement <6e-51, Lipschitz constant <5e-37
+14 physical marked sites: min |bf| >8.82e-13; separation >.00309
+16 independent true columns; first-sixteen minor in (-1.994,-1.993)e-38
+four terminal patterns: determinant in (-.000217,-.000216)
+five terminal patterns: determinant in (7.5520,7.5521)e-13
+lower triangular; two full adjoints unchanged; D2=prescribed row; D3 and D2 A vanish on 16 actual columns; 200 previous profiles and all size<=9 D2 evaluations checked
+7813 original tree weights through twelve; literal size-13 discrepancy in (2.5811,2.5813)e-6
+fixed low products have ranks at least 18,19,20 through sizes 9,10,11; size-ten annihilator is exactly span(b times f)
+strengthening: ranks 19/20 from c,h,h^2,f,f^2 alone; quartic interpolation on new 10-15 fails with determinant in (-4.825,-4.824)e-7

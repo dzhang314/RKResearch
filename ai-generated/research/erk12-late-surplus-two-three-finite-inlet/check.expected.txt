@@ -1,0 +1,4 @@
+primitive regular projection: irreducible (8,2) and (135,85); first component has nonzero physical z-projection of degree 1015
+simple curve point p=1009: z=6,r=187; derivative 719 and other-factor value 717
+forced t,x,e=1004,230,113; two roots=258,555; charge numerators=834,687; clean determinants=163,118
+seven known roots, no doubled known pair; all 20 finite integral grids contradict measured backward ratios

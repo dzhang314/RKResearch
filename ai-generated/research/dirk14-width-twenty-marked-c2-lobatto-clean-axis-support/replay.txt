@@ -1,0 +1,5 @@
+dirk14-width-twenty-marked-c2-core-coupling-lobatto 7
+Verified 1 direct mathematical endpoint manifests and all entries.
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-GRADE-SIX.md 1
+p=1237: 30 ordered proper Lobatto cardinals have nonzero primitive product 263.
+p=1493: 30 ordered proper Lobatto cardinals have nonzero primitive product 969.

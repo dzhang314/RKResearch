@@ -1,0 +1,6 @@
+extra-dirty shared double: xi!=0, z!=2, 2t!=xi; fixed nonzero root = midpoint or irreducible quartic
+midpoint characteristic zero: U has degree 222 and valuation 25 at zero
+half prime 107 xi 54 actual z degrees 4,24,195; U,V degrees 222,1069; gcd=t^25; saturated gcd 1
+quartic characteristic zero: 169 ordinary integer evaluations bound t degree by 222; t^0..t^23 exactly zero modulo D4, t^24 nonzero
+quartic prime 109 xi 71 actual z degrees 4,24,195; U,V degrees 222,1069; gcd=t^24; saturated gcd 1
+all five nonzero fixed roots and both possible early dirty/clean orders excluded; active shared double must have an earlier clean

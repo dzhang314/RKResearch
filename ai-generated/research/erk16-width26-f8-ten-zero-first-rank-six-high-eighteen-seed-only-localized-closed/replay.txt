@@ -1,0 +1,1 @@
+Localized upper Lobatto two-left determinant checks: 105

@@ -1,0 +1,15 @@
+original short-child cumulative span through 6 dimension 2
+original short-child cumulative span through 7 dimension 4
+original short-child cumulative span through 8 dimension 5
+original short-child cumulative span through 9 dimension 6
+original short-child cumulative span through 10 dimension 7
+Gaussian functional, nonzero quartic state, forced scalar error, and t exclusion
+sampled z degree and det [(8, 115), (8, 115)] 6
+shared early spike E degree 4 2 Wr factors 0
+j, companion G0/G1 degrees: 0 [(4, 3), (4, 3)]
+j, projections, gcd, removed, final: 0 [20, 20] 18 2 2 12
+j, companion G0/G1 degrees: 1 [(6, 3), (6, 3)]
+j, projections, gcd, removed, final: 1 [24, 24] 22 2 2 16
+explicit finite-field zero and nonzero controls passed
+sampled first-position scopes both terminal shapes excluded 0 239 40 4 [(61, [2, 3, 5]), (99, [10]), (141, [3, 7]), (179, [2, 8])]
+sampled first-position scopes both terminal shapes excluded 1 239 56 4 [(61, [1, 2, 2, 2, 7]), (99, [1, 1, 5, 7]), (141, [2, 12]), (179, [1, 5, 8])]

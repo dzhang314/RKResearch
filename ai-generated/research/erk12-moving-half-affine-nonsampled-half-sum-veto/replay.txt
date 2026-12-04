@@ -1,0 +1,6 @@
+half-sum exceptional lead gcd degree 0 factors []
+frac pole E degrees [(2, 8), (3, 8)] v degree 40
+projection factors [(4, 5, 4, 4, 0), (8, 1, 0, 0, 0), (12, 1, 0, 12, 0)]
+rest degree 8
+explicit finite-field zero and nonzero controls passed
+half-sum nonsampled affine veto mod 97 [0, 8]

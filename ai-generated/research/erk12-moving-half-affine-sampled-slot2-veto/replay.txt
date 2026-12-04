@@ -1,0 +1,11 @@
+original short-child cumulative span through 6 dimension 2
+original short-child cumulative span through 7 dimension 4
+original short-child cumulative span through 8 dimension 5
+original short-child cumulative span through 9 dimension 6
+original short-child cumulative span through 10 dimension 7
+Gaussian functional, nonzero quartic state, forced scalar error, and t exclusion
+sampled z degree and det [(8, 115), (8, 115)] 6
+sampled j2 E, G bidegrees [(4, 4), (4, 2)]
+sampled j2 projection degree 24 bar power 2 remaining 18
+explicit finite-field zero and nonzero controls passed
+sampled slot-2 both terminal shapes excluded 131 72 [(21, [1, 5, 12]), (41, [3, 5, 10]), (91, [2, 3, 4, 9]), (111, [18])]

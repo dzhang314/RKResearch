@@ -1,0 +1,6 @@
+original short-child cumulative span through 6 dimension 2
+original short-child cumulative span through 7 dimension 4
+original short-child cumulative span through 8 dimension 5
+original short-child cumulative span through 9 dimension 6
+Gaussian functional, nonzero quartic state, forced scalar error, and t exclusion
+sampled unit at first: H6 cubic 4*(872*y**3 - 1512*y**2 + 707*y - 52)/21 H7 degrees [7, 7] resultant degree 24 gcd 1

@@ -1,0 +1,11 @@
+original short-child cumulative span through 6 dimension 2
+original short-child cumulative span through 7 dimension 4
+original short-child cumulative span through 8 dimension 5
+original short-child cumulative span through 9 dimension 6
+original short-child cumulative span through 10 dimension 7
+Gaussian functional, nonzero quartic state, forced scalar error, and t exclusion
+compensated u,v resultant degree 24 [(4, 3), (12, 1)]
+compensated t projection degree 96 quartic factors 6 remaining 72
+prototype V moments adjoint (9900*X**3 - 17010*X**2 + 8001*X - 572)/175
+explicit finite-field zero and nonzero controls passed
+compensated first-adjoint prototype obstruction modulo 101 distinct degree 72 [1, 8, 22, 41]

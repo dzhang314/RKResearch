@@ -1,0 +1,16 @@
+# The unmarked suffix adjoint is forced in the fixed half chart
+
+Keep the fixed rational nine-stage half front and its decoder, with forward output only at the origin and quarter. The ten suffix clocks are first eight distinct and off the three forward contacts, followed by the half and a final unit. The first eight may contain the unit or not. No literal adjoint identity and no nonzero intermediate weights are assumed. Assume there is a real order-twelve tableau of this architecture.
+
+The cumulative original short-child discrepancy span through size eleven is \(H_{11}=KP_7\). The replay checks this from the original rooted profiles. The original order moments for one extension give \(b^\top Bh(c)=\int J_Xh\) for \(h\in H_{11}\). Scalar quadrature is exact through degree eleven, so the reference row \(b^\top(I-C)\) has that same value on every such input. These input polynomials vanish at the half, and the last coordinate of the row difference is zero (it is the terminal unit). Evaluations of \(KP_7\) on the first eight form an invertible weighted Vandermonde system, so the first eight row differences vanish individually.
+
+The only possible defect in \(q_0=b^\top B\) is therefore at the physical half. If it were nonzero, the full actual identity \(b^\top A_{\rm RK}v=b^\top(I-C)v\) for every rooted profile \(v\) through size eleven would force equality of the late and forward half profiles through size eleven. The decoded polynomial part cancels by the scalar rule and the literal decoder integration rows. This is one grade more than the half equality in the literal two-adjoint case.
+
+That stronger half equality first implies \(B_8H_{10}=0\), by actual single extension, so \(B_8\) on the first eight is a constant multiple of \(\eta_i=1/[K(c_i)N_8'(c_i)]\). It cannot be zero: then the late half row would be literally equal to the old forward half row, so one can redirect the later tap, merge their output weights and delete the copy, violating the established real lower bound of 19. Two actual extensions and up to three additional leaves give \(B_8 C^r Bh=0\), \(0\le r\le3\), for the two size-six discrepancies. The intervening decoder corrections are at most degree eight and divisible by \(K\), with quotient at most degree five, so the half row also kills them. Thus each size-six \(Bh/K\) on the first eight is sampled from a cubic. The half state is zero by \(B_8H_{10}=0\); the unit contribution disappears in consecutive moment differences. For both size-six cubics, those four true consecutive moments are exact ordinary scalar quadrature (degree at most ten for \(r\le3\)) and determine the same two explicit coprime cubics as in the earlier half arguments:
+\[
+ -(264X^3-462X^2+217X-16)/14,\quad
+ -(152X^3-378X^2+203X-16)/42 .
+\]
+Both would have to vanish at the first causal clock. This is impossible. Hence the sole half defect was zero as well, proving the entire literal row \(q_0=b^\top(I-C)\) in the fixed architecture.
+
+In particular \(b_8\ne0\). The terminal weight must be nonzero or one could delete the terminal stage; if \(b_8=0\), then the only later tap into stage 8 is zero by \(q_{0,8}=b_8(1-c_8)\), so it too could be deleted. This is a statement about the fixed rational front and the stated clock chronology, not an unrestricted RK adjoint identity.

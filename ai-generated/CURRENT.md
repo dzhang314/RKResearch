@@ -25,7 +25,9 @@ The remaining intervals tracked here are **ERK order 12: 19–20** and **DIRK or
 
 **L-stable strict SDIRK8: 11–14 stages over the reals.** [Two exact-order-eight 14-stage constructions](research/sdirk-eight-l-stable/README.md) append three stages to the corresponding A-stable methods and preserve ordinary order eight while forcing the stiff limit to zero. Both stability checks use exact outward intervals, not Lean. The two-stage version of this particular extension fails; other 11–13-stage constructions remain open.
 
-**ERK order 16: at least 25 stages over every nonzero commutative unital ring.** The [written proof](research/erk16-arbitrary-ring-floor25/README.md) raises the arbitrary-ring floor from 24 to 25, matching the real and characteristic-zero lower bounds. The final arithmetic uses an integer unit-ideal certificate on a fixed parameter hull and exact checks of three exceptional characteristics. No upper bound changes, and the proof is not yet formalized end to end in Lean.
+**ERK order 16: at least 26 stages over every ordered field.** The [written proof](research/erk16-real-stage-floor26/README.md) excludes all 25-stage real tableaux and transfers to every ordered field by real closure. The real interval is **26–34**. The existing Lean certificate proves the floor of 25; the new floor is not yet formalized end to end.
+
+**ERK order 16: at least 25 stages over every nonzero commutative unital ring.** The [written proof](research/erk16-arbitrary-ring-floor25/README.md) raises the arbitrary-ring floor from 24 to 25, matching the lower bound over unordered characteristic-zero fields. The final arithmetic uses an integer unit-ideal certificate on a fixed parameter hull and exact checks of three exceptional characteristics. No upper bound changes, and the proof is not yet formalized end to end in Lean.
 
 **ERK16 scope correction:** The [origin-guard erratum](research/erk16-width25-origin-guard-erratum/README.md) narrows certain five-label lower-middle-rank arguments at 25 stages. It does not change the unconditional lower bound. The [full-eighth-rank coverage summary](research/erk16-width25-full-eighth-coverage-join/README.md) records which 25-stage cases are now excluded and which remain open. A [subsequent reverse-only proof](research/erk16-width25-five-contrast-reverse-only-103/README.md) also closes its single-advance blind-rank-four case in characteristic 103; an [exact coprimality argument](research/erk16-width25-five-contrast-reverse-only-charzero/README.md) now closes the same case in characteristic zero. The [updated coverage](research/erk16-width25-full-eighth-positive-single-advance-join/README.md) lists the remaining full-eighth-rank cases.
 
@@ -149,7 +151,7 @@ In the corresponding canceled-origin chart, the [off-grid unheaded reverse-clock
 | 13 | 20–23 | **18** | 25–26 |
 | 14 | 21–26 | 20–21 | 28–30 |
 | 15 | 23–31 | 21–24 | 32–34 |
-| 16 | 25–34 | 22–27 | 36–38 |
+| 16 | 26–34 | 22–27 | 36–38 |
 | 17 | 27–38 | 24–30 | 41–43 |
 | 18 | 29–42 | 25–34 | 45–48 |
 | 19 | 30–46 | 27–38 | 50–54 |

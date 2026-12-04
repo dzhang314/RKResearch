@@ -19,7 +19,7 @@ The table lists ERK / DIRK / strict SDIRK for each order. Rings are nonzero comm
 | 13 | 20 / 17 / 25 | 20 / **18** / 25 | 20 / **18** / 25 |
 | 14 | 21 / 19 / 28 | 21 / 19 / 28 | 21 / **20** / 28 |
 | 15 | 23 / 20 / 32 | 23 / 21 / 32 | 23 / 21 / 32 |
-| 16 | **25** / 21 / 36 | 25 / 22 / 36 | 25 / 22 / 36 |
+| 16 | **25** / 21 / 36 | 25 / 22 / 36 | **26** / 22 / 36 |
 | 17 | 27 / 23 / 41 | 27 / 24 / 41 | 27 / 24 / 41 |
 | 18 | 28 / 25 / 45 | 28 / 25 / 45 | 29 / 25 / 45 |
 | 19 | 30 / 27 / 50 | 30 / 27 / 50 | 30 / 27 / 50 |
@@ -32,6 +32,7 @@ Every real statement in the last column transfers by real-closed-field theory: f
 - [Strict SDIRK order seven over the prime field of order 19](../research/strict-sdirk7-eight-stage-face/README.md): at least nine stages there and over rings admitting a unital map to it. This does not change the universal eight-stage floor.
 - [Order-ten ERK over ordered fields](../research/erk10-real-minimum-dispatch/README.md): at least fifteen stages. The real proof is a complete case split with exact arithmetic certificates; the whole lower bound is not yet a single Lean theorem. The 15-stage real witness is certified in Lean.
 - [Order-eight ERK over arbitrary nonzero rings](../research/erk-eight-char11/README.md): eleven stages are necessary. The [paid-field proof outside characteristic 11](../research/erk-eight-finite/README.md) and the characteristic-11 proof exhaust all residue fields. Passing to a maximal quotient preserves the order equations and triangular shape. The [complete lower theorem](../research/erk8-universal-native-floor/README.md) is checked end to end in Lean/Mathlib 4.36.0, including the maximal-quotient transfer.
+- [Order-sixteen ERK over every ordered field](../research/erk16-real-stage-floor26/README.md): at least 26 stages, by written real exclusion with exact polynomial checks and transfer via real closure.
 - [Order-sixteen ERK over arbitrary nonzero commutative rings](../research/erk16-arbitrary-ring-floor25/README.md): at least 25 stages. The factorial-cleared tall-tree equation makes every required small denominator a unit; the proof excludes 24 stages in every possible residue characteristic. This strengthens the earlier [characteristic-zero proof](../research/erk16-unordered-characteristic-zero-floor25/README.md) and [162-prime verification](../research/erk16-order16-characteristics-below-1000-floor25/README.md), and is not yet formalized end to end in Lean.
 - [ERK orders 17 and 18 over arbitrary nonzero rings](../research/erk-written-orders-seventeen-eighteen-paid-floors/README.md): at least 27 and 28 stages, respectively. The universal Lean ERK8 lower bound now excludes the short provider in the separated grade-eight proof. The new higher-order bounds use this theorem but are not yet formalized end to end.
 - [Transfer from separated stage residuals](paid-beta/separated-pure/README.md): the ERK lower bounds at orders 17–20 in characteristic zero are 27, 28, 30, and 31. These four floors now also hold over every nonzero commutative ring, by the preceding extension at orders 17 and 18. This does not change the ordered-field bounds.

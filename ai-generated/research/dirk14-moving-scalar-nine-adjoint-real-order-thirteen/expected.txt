@@ -1,0 +1,16 @@
+normalized seven shape coordinates [0.3738411019776 +/- 3.86e-14] [1.524431158456 +/- 3.73e-13] [1.487204149835 +/- 3.78e-13] [1.695146592626 +/- 1.01e-13] [0.07588640442549 +/- 2.62e-15] [0.2408276496295 +/- 2.71e-14] [0.4006191298881 +/- 1.24e-14]
+six-variable radius=1e-145, center offset, contraction bound, determinant [3.84816847e-291 +/- 8.33e-301] [1.23952315e-131 +/- 2.73e-140] [661.190978 +/- 4.13e-7]
+derivatives with respect to physical s [-0.0845994030 +/- 3.14e-11] [0.589889864 +/- 1.29e-10] [0.796221735 +/- 4.04e-10] 1.00000000 [0.00572249847 +/- 8.08e-13] [0.0169524326 +/- 2.21e-11] [-0.272336079 +/- 6.05e-11]
+normalized mark pole [0.39811485562295 +/- 1.95e-15]
+four virtual roots [1.474487291774 +/- 2.72e-13] [0.8986302658656 +/- 1.75e-14] [0.7002730362287 +/- 1.37e-14] [0.4634943736418 +/- 4.62e-14]
+nine nonzero scalar weights degree 13, smallest modulus [7.281926851e-8 +/- 2.89e-18]
+explicit fifth rough; first measured diagonal [0.037347756794 +/- 4.21e-13]
+true first-nine donor determinant [-1.30863967e-11 +/- 2.56e-21]
+all original profiles on the full ten-row extension 1 1 2 4 9 20 48
+reverse-six moment solution [0.48183744785 +/- 3.49e-12] [0.57228687343 +/- 2.00e-12] [-0.85516441758 +/- 1.86e-12] [0.23712602897 +/- 2.08e-12] [0.830373409928 +/- 2.57e-13]
+four variable contraction [1.9082393e-131 +/- 4.06e-139] [6.0206669e-101 +/- 1.84e-109] [-1.0239388e-16 +/- 4.60e-24]
+physical eta/zeta [0.674863040983 +/- 9.1e-16] [0.524788197454 +/- 4.03e-13]
+actual 20-stage correction minors [6.372723e-13 +/- 2.60e-20] [-2.049158e-30 +/- 2.71e-37]
+all original rooted trees [1, 1, 2, 4, 9, 20, 48, 115, 286, 719, 1842, 4766, 12486] 20299 maximum outward error [8.573051507e-74 +/- 2.77e-84]
+order-14 b^T C^6 A c^6 minus 1/98 [-4.65705126602e-6 +/- 3.54e-18]
+rough triple mark [-2.155707850e-5 +/- 4.45e-15] physical weights sign +,-,0 13 6 1

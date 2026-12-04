@@ -1,0 +1,3 @@
+degree-four cross product: five distinct fixed-node equations force the zero polynomial
+shared-clock residual free factor divides T*: at most 1, 6, or 15 fixed-node root sets, at most 30 ordered pairs per half
+whole chart: finitely many full original clock vectors at fixed c2,c12; no coefficient-tableau dimension claim

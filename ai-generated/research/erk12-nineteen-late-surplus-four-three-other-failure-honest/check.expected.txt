@@ -1,0 +1,5 @@
+prime 653 five distinct roots [66, 178, 327, 476, 588] 20 ordered pairs; resultant norms 344 258
+prime 709 five distinct roots [46, 112, 355, 598, 664] 20 ordered pairs; resultant norms 473 253
+model eighth and model ninth after silent eighth excluded (projective cubic resultants)
+two silent eighth/ninth coordinates excluded by the strict real causal integral
+other proper fixed failure always has an actual pure-six-zero, compensated-scored witness

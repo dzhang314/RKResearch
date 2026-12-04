@@ -1,0 +1,5 @@
+validated fourteen-variable real root, displacement <1.03e-242 and derivative norm <2.019e-154 on the radius-1e-185 box
+three unmarked measured sites 0,s,1, with the unmarked terminal at 1; sixteen individually nonzero marked weights; fourteen positive weights, five negative and one zero
+all three physical primitive stages through size eight; dim V6=9, dim V7=12, dim V8=14
+five complete terminal adjoints d0=d1=0, d2=gamma times ell, and d3 and ell A in span(ell,ell Y); d4 and ell Y A kill V8; d5 and ell Y^2 A kill V7
+all 20299 original rooted trees through size thirteen have absolute defect below 1.037e-137; the size-fourteen defect b C^6 A c^6 - 1/98 lies in (-3.23478e-8,-3.23477e-8)

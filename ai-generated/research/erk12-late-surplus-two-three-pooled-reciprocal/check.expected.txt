@@ -1,0 +1,2 @@
+two true doubled reads and the optional first-defect row cover every clean at the double; admissible count patterns: [72, 716]
+all 18 nonzero oriented choices: normalized pooled numerator, g normalization and doubled lambda well-defined; no candidate reciprocal pair

@@ -1,0 +1,10 @@
+fixed Lobatto right primitives, including zero: [56, 168, 280, 280, 168, 56]
+fixed Radau right primitives: [42, 105, 140, 105, 42] [1435, 509, 2058, 2231, 2809]
+moving Radau 6 left full degrees (84, 84) gcd 1
+moving Radau 5 left full degrees (210, 210) gcd 1
+moving Radau 4 two-left full degrees (280, 280, 280) gcd 1
+moving Radau 5 left-mask full degrees (231, 210) gcd 1
+moving Radau 4 left-mask full degrees (315, 280) gcd 1
+moving Radau 3 left-mask full degrees (245, 210) gcd 1
+moving Radau 6 unit-left full degrees (21, 84) gcd 1
+moving Radau 6 zero-pool full degrees (49, 84) gcd 1

@@ -1,0 +1,25 @@
+# The original rank window (13,14,20) is empty over the reals
+
+**Theorem.** No real ordinary Runge–Kutta tableau with exactly 20 physical stages, lower triangular \(A\), order at least fourteen, and actual numerical ranks
+\[
+                           (e_6,e_7,e_{11})=(13,14,20)
+\]
+exists. Here \(e_j\) is the dimension of the actual numerical stage-weight space for rooted grades at most \(j\), where grade is tree size minus one. Zero diagonal entries, repeated abscissae, and signed or zero ordinary weights are allowed. This is an index to the proofs resolving this exact original rank window, not a new unrestricted stage floor.
+
+The [original quadratic-defect support theorem](../dirk14-width-twenty-unmarked-full-eleven-quadratic-support-three/README.md) establishes that the actual \(g=Ac-c^{\odot2}/2\) is nonzero, supported at no more than three numerical clocks, and that \(b\odot g=0\); the physical terminal and the actual \(L_7(c)\) are paid there. The [actual forward rank and pure growth theorem](../dirk14-width-twenty-unmarked-forward-core-weighted-coupling/README.md) supplies the genuine pure ranks \(f_3=2,f_6=6,f_7=7\), the intervening strict gains (so \(f_4=3\text{ or }4\)), and \(z_f=\dim U_f\le3\). All the following leaves refer to those same original physical spaces, not to ranks after any projection.
+
+| Original alternative | Exact exclusion |
+| --- | --- |
+| Quadratic defect at three numerical clocks | The [literal class classification](../dirk14-width-twenty-unmarked-full-eleven-quadratic-masks/README.md) gives one nonzero value at each clock. The [three-class exclusion](../dirk14-width-twenty-unmarked-three-defect-classes-complete/README.md) covers both couplings and both fourth pure ranks. |
+| Quadratic defect at two numerical clocks, with two values on one of those clocks | The same class classification allows at most that one split, and only two nonzero values there. The resulting three classes at two clocks are included in the same [three-class exclusion](../dirk14-width-twenty-unmarked-three-defect-classes-complete/README.md). |
+| Exactly two classes at two numerical clocks | The [two-distinct-class complete join](../dirk14-width-twenty-two-distinct-defect-classes-complete/README.md) exhausts both forward ranks, both couplings, and its actual projected terminal placements. |
+| One numerical defect clock with at least three nonzero values | The independent [single-clock value cap](../dirk14-width-twenty-unmarked-single-defect-clock-many-values-exclusion/README.md). |
+| One numerical defect clock with exactly two nonzero values | The [independent third-pivot proof](../dirk14-width-twenty-single-clock-two-values-fourth-three-third-pivot-exclusion/README.md) excludes \(f_4=3\); the [independent fourth-rank-four proof](../dirk14-width-twenty-single-clock-two-values-fourth-four-exclusion/README.md) excludes \(f_4=4\). The withdrawn two-pivot cubic argument is not a dependency. |
+| One actual nonzero defect value; \(Ag\in U_f\) | The [invariant cubic rank argument](../dirk14-width-twenty-single-value-invariant-cubic-fourth-three-exclusion/README.md) forces \(f_4=4\). The first exterior \(Ag\)-entry is nonzero, so \(z_f=1\) is impossible: \(g\) on the original mask and an invariant localized exterior line are independent. At \(z_f=2\) use the [pooled-indicator rank-two exclusion](../dirk14-width-twenty-single-value-invariant-cubic-forward-two-exclusion/README.md). At \(z_f=3\) there are one or two numerical exterior support clocks by the invariant dimension cap; the [two-clock proof with the earned multiplier guard](../dirk14-width-twenty-single-value-two-exterior-pure-clocks-exclusion/README.md) covers two, and the [pooled-mask rank-three exclusion](../dirk14-width-twenty-single-value-invariant-cubic-forward-three-exclusion/README.md) covers one. Both allow an originally weighted auxiliary. |
+| One actual nonzero defect value; \(Ag\notin U_f\) | The [genuine cubic-square signature](../dirk14-width-twenty-single-value-moving-cubic-square-signature/README.md) leaves exactly the two zero-moving, fourth-rank-three terminal residuals at \(z_f=1,2\). The [Gaussian terminal-contrast proof](../dirk14-width-twenty-moving-cubic-gaussian-terminal-contrast/README.md) excludes both. |
+
+For the last two rows, the sole value is necessarily \(a^2/2\) at \(a=c_1\ne0\) by the original first physical row. There is no zero-defect alternative in these ranks. There are no residual sign, coupling, diagonal, or clock-position hypotheses within this exact window. The other original rank windows, including \(e_{11}\ne20\) or another pair \((e_6,e_7)\), are outside this theorem; the unrestricted real stage interval remains 20–21.
+
+## Replay
+
+The replay pins the proof inputs and checks each original mathematical endpoint, including the corrected two-value branches and both residual Gaussian computations. It does not duplicate their proofs. The arithmetic checks run in both independent exact modes; this index is not a new Lean-native endpoint.

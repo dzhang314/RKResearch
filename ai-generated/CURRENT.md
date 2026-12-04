@@ -2,6 +2,8 @@
 
 **DIRK14 correction (December 4):** The [original fourth-rank-three proof](research/dirk14-width-twenty-single-clock-two-values-fourth-three-exclusion/README.md) remains withdrawn because of a missing factor of two. An [independent third-pivot proof](research/dirk14-width-twenty-single-clock-two-values-fourth-three-third-pivot-exclusion/README.md) now excludes fourth pure rank three. Together with the [separate fourth-rank-four proof](research/dirk14-width-twenty-single-clock-two-values-fourth-four-exclusion/README.md), it excludes two nonzero defect values at one numerical clock in the stated width-20 rank configuration. The real stage interval remains **20–21**.
 
+**Separate DIRK14 scope correction:** The [single-value, two-clock argument](research/dirk14-width-twenty-single-value-two-exterior-pure-clocks-exclusion/README.md) requires a nonzero exterior calibration polynomial. The zero-calibration case is not ruled out by that proof. The two-value result above is independent.
+
 ## December 4 research update
 
 - **Strict SDIRK8, Lean certificate.** The [constant-column factorization](research/sdirk-eight-clean-opening-archive-constant-columns-native/README.md) gives a common polynomial factor for all four archived cofactors, assuming the explicit rear-slot identities. Discharging that assumption and connecting the factorization to the published stage bound are separate steps.

@@ -1,0 +1,6 @@
+# Original dependencies pinned to exact commit bytes; local proof packet precedes this one.
+4d8195d2f4a3426dbaf67ee45bb3dd79999b6e90  41d576dcf6664cf4e773f1b79b97d11885686bc85fb8d4b71984484088e1c061  ai-generated/lean/RKCert/ReviewedNative/ReverseFlag.lean
+4d8195d2f4a3426dbaf67ee45bb3dd79999b6e90  05200e24d01bff7b41f8cbb797f4f3c08d5f82e75bb54f88514d2c84e31385fd  ai-generated/research/erk16-width26-f8-ten-zero-first-rank-six-clean/README.md
+4d8195d2f4a3426dbaf67ee45bb3dd79999b6e90  410f72d8a4ec7e85f8312f98850b628b7e0252e0daa877009e60454362ce6a20  ai-generated/research/erk16-paid-physical-weak-ingress/README.md
+LOCAL  578b82dc4d74b465314d18c2a2472c1aeee4d2c0a534e8622c0f20426230b1e6  ai-generated/research/erk16-real-minimal-reverse-flag-nonunit-offseed/README.md
+LOCAL  e5612b2bfa47ad7c5769458e5af8987e4967ea9b5ecfc4b913053a0b502683eb  ai-generated/research/erk16-real-minimal-reverse-flag-nonunit-offseed/replay.py

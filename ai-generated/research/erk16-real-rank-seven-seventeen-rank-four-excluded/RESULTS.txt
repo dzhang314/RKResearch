@@ -1,0 +1,3 @@
+fixed K6, first-live normalized left test: [60, 60] [3841, 193]
+Lobatto-pencil quartic, seed origin: [120, 120, 140] gcd 1
+Lobatto-pencil quartic, live origin: [120, 120] gcd 1

@@ -1,0 +1,5 @@
+third rough linear and marked resultant: scalar shape squared; Lobatto singular original marked quadratic has one double root
+nonzero scalar coefficient: fourth mark elimination leaves only 0, 1, -1, 2, 1/2, x^2-4x+1
+zero scalar coefficient: real quadratic resultant gives one fourth clock; residual x^2-3x+1 forces z=y
+original degree-three to degree-five constraints exclude third/fourth rough equal to measured origin
+hidden abscissa need not differ from the later rough clocks; only r=0,1 is excluded

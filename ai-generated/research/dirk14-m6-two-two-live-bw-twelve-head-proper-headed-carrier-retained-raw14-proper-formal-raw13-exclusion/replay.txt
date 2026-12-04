@@ -1,0 +1,11 @@
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-third-contact 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-retained-root-tail 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-consecutive-fifth-equations 6
+dirk14-m6-two-two-live-bw-twelve-head-headed-five-exterior-reads 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-consecutive-zero-fifth-diagonal-exclusion 9
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-retained-raw15-consecutive-fourth-fifth-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-retained-raw15-raw14-interposition 6
+Verified 7 direct mathematical endpoint manifests and all entries.
+Exact eliminated fifth clock: the guarded residual is the square of the linear root v=u+delta.
+Nonzero epsilon would force a guarded nonzero residual to vanish, so the actual fifth diagonal is zero.
+The exact earlier moment determinant is nonzero on all physical guards, irrespective of the next raw12 type.

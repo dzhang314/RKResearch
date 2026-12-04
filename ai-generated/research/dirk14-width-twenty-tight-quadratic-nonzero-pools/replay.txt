@@ -1,0 +1,10 @@
+dirk14-width-twenty-original-terminal-rank-ingress 7
+dirk14-width-nineteen-nonfull-low-quadratic-support 8
+dirk14-width-nineteen-nonfull-terminal-one-exclusion 8
+Verified 3 direct mathematical endpoint manifests and all entries.
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-GRADE-SIX.md 1
+Zero-pool head label, distinct dirty label and clean row budgets: [(2, 8, 4), (2, 9, 2), (2, 10, 0), (3, 9, 2), (3, 10, 0), (4, 10, 0)]
+Lower b-mass overlap by dirty label count: [(8, 3), (9, 5), (10, 7)]
+Eight-label refund after F4: 3 ghosts leave at most 1 b-live clean row; F5 fits exactly 4 axes.
+Exact detector determinant: -a^3 t^3 (t-a)^3/120.
+Width-20 tight nonterminal quadratic zero-pool exclusion: exact checks PASS.

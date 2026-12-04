@@ -1,0 +1,20 @@
+dirk14-width-nineteen-original-complete-audit 8
+dirk14-width-nineteen-original-rank-ingress 5
+dirk14-width-nineteen-nonfull-quadratic-adjoint 6
+dirk13-real-seventeen-quadratic-adjoint-flag 1
+dirk13-real-seventeen-forces-c2 1
+dirk13-real-forward-grade-six-four-impossible 1
+dirk14-m6-two-two-live-bw-twelve-head-complete 6
+Verified 7 direct mathematical endpoint manifests and all entries.
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-GRADE-SIX.md 1
+Ordinary stairs by incoming e7: [15, 5, 1]
+C(2) pure pairs: [(5, 6), (5, 7), (5, 8), (6, 7), (6, 8), (7, 8)]
+Non-C(2) pure triples: [(6, 7, 0), (6, 7, 1), (6, 8, 0), (6, 8, 1), (6, 9, 1), (7, 8, 0), (7, 8, 1), (7, 9, 1)]
+zero-quadratic integer cells 69 certified-mark cells 9
+terminal-one-nonzero-quadratic integer cells 14 certified-mark cells 4
+nonterminal integer cells 16 certified-mark cells 0
+Tight nonterminal: (14, 15, 16, 17, 18, 19) pure (7, 8, 1)
+Two-detector exact control 2 3 -9/5
+Two-detector exact control -2 3 225
+Two-detector exact control 1/2 -7/3 -1685159/5598720
+Width-20 terminal and staircase ingress: exact integer and arithmetic checks PASS.

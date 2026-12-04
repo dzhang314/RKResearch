@@ -1,0 +1,15 @@
+dirk14-width-twenty-original-terminal-rank-ingress 7
+dirk14-width-twenty-tight-quadratic-five-ghost-mesh 7
+dirk13-real-seventeen-terminal-must-miss-one 3
+dirk14-width-nineteen-full-eleven-forces-marked-c2 6
+dirk14-width-nineteen-nonfull-terminal-one-exclusion 8
+dirk13-real-seventeen-quadratic-adjoint-flag 1
+dirk13-real-seventeen-forces-c2 1
+Verified 7 direct mathematical endpoint manifests and all entries.
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-GRADE-SIX.md 1
+Exact second correction control: -4/3 -18/7
+Exact second correction control: -8/7 -104/63
+Ordinary necessary integer staircases after rank-sixteen exclusion: 20
+Marked nonfull rank-fifteen staircase: (15, 16, 17, 18, 19)
+Marked nonfull F6,F7,delta,terminal-zero M7 ranks: [(5, 7, 0, 7), (6, 7, 0, 6), (6, 8, 1, 6)]
+Width-20 terminal-one normalization and true rank window checks PASS.

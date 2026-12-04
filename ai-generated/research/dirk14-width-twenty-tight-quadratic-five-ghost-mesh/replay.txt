@@ -1,0 +1,9 @@
+dirk14-width-twenty-tight-quadratic-five-ghost-reduction 7
+dirk14-width-twenty-tight-quadratic-nonzero-pools 7
+Verified 2 direct mathematical endpoint manifests and all entries.
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-GRADE-SIX.md 1
+Shifted Legendre recurrence verified through consecutive degrees six and seven.
+Shared roots, clean singletons, double blocks, actual d-active labels: [(0, 0, 0, 15), (1, 0, 1, 14), (1, 1, 0, 14), (2, 0, 2, 13), (2, 1, 1, 13)]
+Exact barycentric checks: annihilators through 11 and 6 respectively; next moments preserve the leading coefficients.
+Original forward quadratic clock counts after invariant/mask cuts: [1, 2, 5]
+Width-20 tight five-ghost ordinary mesh and signed pool checks PASS.

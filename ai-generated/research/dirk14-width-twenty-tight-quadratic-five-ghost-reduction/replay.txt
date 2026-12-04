@@ -1,0 +1,9 @@
+dirk14-width-twenty-original-terminal-rank-ingress 7
+dirk14-width-twenty-tight-quadratic-nonzero-pools 7
+Verified 2 direct mathematical endpoint manifests and all entries.
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-GRADE-SIX.md 1
+Split Gauss place 643 roots [69, 101, 265, 322, 379, 543, 575] off-diagonal product 326 simple-root product 68
+Split Gauss place 673 roots [122, 129, 309, 337, 365, 545, 552] off-diagonal product 125 simple-root product 199
+Fifth, literal coordinate, invariant ranks: [(4, 4, 4), (4, 4, 5), (4, 5, 5), (5, 5, 5)]
+Tight survivor: F4=3, F5=4, K=U=5; d-active physical counts 14 or 15.
+Width-20 joint fifth and actual mask rank reduction: exact checks PASS.

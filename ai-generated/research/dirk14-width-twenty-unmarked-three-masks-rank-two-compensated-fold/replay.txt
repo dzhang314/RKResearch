@@ -1,0 +1,9 @@
+dirk14-width-twenty-unmarked-three-masks-rank-two-repeat-grade-nine 7
+dirk14-width-twenty-unmarked-three-masks-regular-pole-weight-coupling 7
+dirk14-width-twenty-unmarked-three-masks-rank-two-two-reflected-repeats 7
+Verified 3 direct mathematical endpoint manifests and all entries.
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-GRADE-SIX.md 1
+ai-generated/lower-bounds/proof-dependencies/dirk_multigrade_confluent_cut_rank_and_weighted_reflection_20261123.md 1
+all weighted remaining rooted contexts through grade three reduce to scalar moments and D3
+literal equal-clock projection: singleton-target causal correction matches all four moments
+uncompensated merge fails at order 11 or 12; missing first clock obstructs this correction family

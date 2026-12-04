@@ -1,0 +1,2 @@
+pure unit quintic, d=5, e=0: degrees 210, 210; residue gcd 1
+pure unit quintic, d=4, e=1: degrees 280, 315; residue gcd 1

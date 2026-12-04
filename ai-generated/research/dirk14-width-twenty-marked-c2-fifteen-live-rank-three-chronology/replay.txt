@@ -1,0 +1,5 @@
+dirk14-width-twenty-marked-c2-fifteen-live-rank-three-ingress 7
+Verified 1 direct mathematical endpoint manifests and all entries.
+Exact Jacobi two-clean residual equals 3 a b^4 (b-a)^4 / 400.
+Single pooled feed and all-early two-feed reductions verified.
+The sole interposed two-feed clock is 7a/8 with literal diagonal -a/8; the next dirty clock cannot be either ghost root.

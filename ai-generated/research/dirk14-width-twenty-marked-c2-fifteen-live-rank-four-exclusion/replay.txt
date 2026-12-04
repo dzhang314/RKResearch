@@ -1,0 +1,7 @@
+dirk14-width-twenty-marked-c2-fifteen-live-mesh 7
+dirk14-width-twenty-marked-c2-fifteen-live-first-five 7
+Verified 2 direct mathematical endpoint manifests and all entries.
+Exact padded (2,3) resultant forces the first-three affine slope to vanish.
+Specialized affine-constant chart forces the guarded fourth clock t/(12t-3).
+Exact fifth primitive/actual-head cross identity forces fifth clock = fourth.
+Marked C2 fifteen-label fifth-rank-four branch: exact arithmetic PASS.

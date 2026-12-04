@@ -1,0 +1,11 @@
+dirk14-m6-two-two-live-bw-gram-formal-clean-profile 6
+dirk14-m6-two-two-live-bw-thirteen-head-fourth-charged-ingress 6
+dirk14-m6-two-two-live-bw-thirteen-head-unit-carrier-exclusion 6
+dirk14-m6-two-two-live-bw-thirteen-head-early-extra-unit-exclusion 6
+dirk14-m6-two-two-live-bw-thirteen-head-first-two-independent-gap-reduction 6
+dirk14-m6-two-two-live-bw-thirteen-head-early-independent-other-root 7
+dirk14-m6-two-two-live-bw-thirteen-head-corrected-origin-complete 6
+dirk14-m6-two-two-live-bw-thirteen-head-proper-delayed-independent-complete 6
+dirk14-m6-two-two-live-bw-thirteen-head-proper-early-independent-nonzero-complete 6
+Verified 9 direct mathematical endpoint manifests and all entries.
+36 original fourth/clock/gap/coupling ledger entries: endpoint, prior reduction, origin, and all three proper gap leaves cover every entry.

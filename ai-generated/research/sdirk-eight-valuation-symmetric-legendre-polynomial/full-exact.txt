@@ -1,0 +1,5 @@
+All twelve cleared coefficient rows, two end masses and raw cofactor agree with the original interpolation. No rank or minor division.
+H = 1024 g^6 (u-v) D(u)D(v) G(g,u+v,uv), verified in Z[g,u,v]. D(x)=x^8 beta(x)^6 k(x)^2 j(x)^2.
+Independent original-clock Lagrange method agrees on all 4199 unshifted coefficients; primitive degrees (16, 15, 15)
+Historical second valuation input matches on all 2219 symmetric coefficients; degrees (16, 15, 14) ; total sigma/pi degree 15; sha256 c5127a9ec6b5962064176d43267d8e0b680096b2a3fc657a6e9fcdd7c3bc1f5e
+This is an integral polynomial identity only. No specialization at u=v, beta=0, k=0 or j=0 has been cancelled.

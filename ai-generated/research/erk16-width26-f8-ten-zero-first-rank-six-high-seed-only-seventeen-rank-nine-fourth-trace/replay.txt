@@ -1,0 +1,1 @@
+Exact rank-nine quartic-trace determinants: [49, 147, 245, 245] 140

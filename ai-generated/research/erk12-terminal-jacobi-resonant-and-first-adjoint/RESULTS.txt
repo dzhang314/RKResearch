@@ -1,0 +1,4 @@
+m=1: exact symbolic oriented determinant agrees.
+m=2: exact symbolic oriented determinant agrees.
+m=3: exact symbolic oriented determinant agrees.
+m=4: exact symbolic oriented determinant agrees.

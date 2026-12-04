@@ -1,0 +1,13 @@
+honest-e row shifted along a genuine order-four null; old rough e part retained at low order, later zero
+real exact β4 and β5 through6 on width10, original pairs replayed
+actual independent size5 differences at repeated f and g: 2
+genuine size-five jump minor, sorted child indices (0, 3) det [-3.08619097736e-7 +/- 1.55e-19]
+full early fifth-child deviation rank three
+true second f contact gives beta4/7 width11, beta3/8 width12; all live output sites truly through child4
+unit mass [1.70068027211e-5 +/- 1.16e-17] carrier index 6 is still silent for q3 but causally used
+no ordinary bound asserted
+old rough e masses twice and once at beta6, exactly zero thereafter [1.106915399e-5 +/- 2.14e-15] [5.534576996e-6 +/- 6.58e-17]
+contact continuation exact β3/9 width16 and β2/10 width17; original checks twice all active child4 true
+free unit split total [-0.000142606174860 +/- 2.61e-16] and nonunit clocks [0.4200000000 +/- 3e-15] [-0.07000000000 +/- 3e-15] [-0.1300000000 +/- 3e-15] [0.8991739785 +/- 2.28e-12]
+exact duplicate-constant cubic H5 mode, resulting scalar discrepancy [0.013671765910034 +/- 3.26e-16]
+the rank gain in the two jumps was matched by the growth of the full H5 span

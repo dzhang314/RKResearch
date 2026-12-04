@@ -1,0 +1,42 @@
+'RKResearch.Certified.reflected_quadratic_pairs_of_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.actual_pair_reflection_from_six' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.Accelerator.fixed_clock_determinant' depends on axioms: [propext,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.Accelerator.physical_readings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.Accelerator.actual_accelerator_reads' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.Accelerator.actual_action_zero_and_progress' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.Accelerator.opposite_fifth_cross' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.Accelerator.front_same_side_words' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.Accelerator.rear_same_side_words' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.Accelerator.first_monomial_check' depends on axioms: [propext]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.Accelerator.second_monomial_check' depends on axioms: [propext]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.Accelerator.positive_identity_check' depends on axioms: [propext]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.Accelerator.positive_primitive_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.Accelerator.no_centered_pair_on_repeated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.Accelerator.midpoint_choices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.Accelerator.actual_midpoint_deck' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.Accelerator.actual_positive_repeated_excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

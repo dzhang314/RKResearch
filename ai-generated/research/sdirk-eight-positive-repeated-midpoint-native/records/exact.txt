@@ -1,0 +1,4 @@
+Native carrier and seven literal integer cells read; two primitive rows of bidegree (5,6).
+Two original projections of degree 54 have gcd g^12; degree and gcd reproduced at four primes.
+A D + B (XNN/2) + C ((XXN+XNX)/4) = nonzero integer times g^4.
+total degree 22 signed L1 bits 171 stride 13 witness 65855f20f2cf735d88be544ae8bfab6b87756a7f9a10740510d818577167a963

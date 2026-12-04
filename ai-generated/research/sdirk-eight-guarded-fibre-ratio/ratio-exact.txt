@@ -1,0 +1,3 @@
+phase 1 prime 1009 degree 96 ratio 1a4ee2e6cecf whole-slope inverse 5c73e9eedeea checked both exact integer lifts
+phase 2 prime 1009 degree 84 ratio aeaf95f10fa8 whole-slope inverse 07a22aef1527 checked both exact integer lifts
+both generated Lean sources match byte for byte

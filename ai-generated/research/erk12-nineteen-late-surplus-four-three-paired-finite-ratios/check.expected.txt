@@ -1,0 +1,3 @@
+doubled 6/7: regular degree 3180 collision degree 448 sum 3628
+doubled 4/5: regular degree 1680 collision degree 192 sum 1872
+20 ordered failures: at most 110000 labelled initial ratio candidates, not methods

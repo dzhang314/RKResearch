@@ -1,0 +1,9 @@
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.actual_archive_fifth_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.actual_archive_clock_deck_fits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.actual_clock_archived_four_minors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

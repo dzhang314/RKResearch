@@ -1,0 +1,6 @@
+Decic irreducible over Q(s): simple scale lift and irreducible degree 10 at p=577, s=549.
+Septic irreducible over Q(s,u): simple tower lift and irreducible degree 7 at p=541, s=391, u=116.
+p=541 (s,u,v)=(391,352,414): nonsingular value matrix, phi(B)=173; third-site degrees 6,7; resultant determinant 320.
+p=571 (s,u,v)=(324,328,292): nonsingular value matrix, phi(B)=30; third-site degrees 6,7; resultant determinant 330.
+p=577 (s,u,v)=(29,41,552): nonsingular value matrix, phi(B)=411; third-site degrees 6,7; resultant determinant 22.
+No third distinct proper site on the double-amplitude-equality branch. Combined with the full-trace obstruction: at most three in the covered endpoint-pilot chart.

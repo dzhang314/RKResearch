@@ -1,0 +1,8 @@
+original donor determinants, rows 2-9: 1; theta; theta**2/2; -3*theta**2; -4*theta**2; -4*theta**2*z*(z - 2)*(z - 1); -4*theta**2*z**3*(z - 2)**3*(z - 1); -4*r*theta**2*z**3*(-r + z)*(r - 2)*(r - 1)*(z - 2)**3*(z - 1)
+pure calibration 2 : -theta**2/2
+pure calibration 3 : 2*theta**2
+pure calibration 5 : -8*theta**2*z**2*(z - 2)**2*(z - 1)/3
+F squarefree; F prime at 0 = -1; m1(F), m2(F), m2(XF prime) = 0,0,0
+independent moment columns JP,J(XP): normalized first minor = d^2/6
+997-place check: original first 12 rows recovered independently on 2 orders x 5 second clocks, including four dirty-clock collisions
+All original (X-1)V head values verified, including the stage-8 raw head; fixture is not a full method.

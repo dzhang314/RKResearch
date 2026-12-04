@@ -1,0 +1,8 @@
+original local coefficient gcd = -32 u^6 beta^3 j^2
+signed native/proper local common factor: +2*g^2*u^2*beta(u)^2
+primitive native coefficients (g,u degrees, term count)
+[((6, 20), 84), ((6, 20), 89), ((6, 20), 88), ((6, 20), 88)]
+[((2, 20), 14), ((2, 20), 15), ((2, 20), 16), ((2, 20), 16)]
+canonical K0-coefficient digests: 4557350f670326d1b7bdc59dec7fbc10e1b428b05c10b51a4ebca24929d30231 7a41caee8cd2ba54ca10e9b81eaee8225dee3d08c0a14da56477ee794351d15a b497e72cee4651ab0a9383f920616d79c23ef30ba5c2d36834454f8ef6ba1de3 9aea0a802cc5f0000651ca8afe508fb9306ff9b0be92faa31fa21f37e948034c
+canonical K1-coefficient digests: 093bf5c3c6f37a446537a9181310b9f0c63d97a508575a05d14d89dd92f03029 e6e6859b8dd5a648565ba2b224fc51df3d1bb64962a7be212f917a6d8d137afc 4d8112ef10d755ffb30f7e6eb8e1cb1be48647fdc423b58105a72656c343d93b 7aba7251ff9acfdfaba9446a53be104019f3d4a61a1583dd68ffe87fa256a451
+all eight coefficients equal both the archived integration and independent three-tap determinant constructions; no rank, fourth slope or collision guard divided

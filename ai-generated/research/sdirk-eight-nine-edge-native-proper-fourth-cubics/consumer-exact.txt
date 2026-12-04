@@ -1,0 +1,49 @@
+'RKResearch.Certified.PolynomialSimpleQuotient.derivative_times_quotient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.PolynomialSimpleQuotient.at_all_sites' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.PolynomialSimpleQuotient.three_times_strip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.Primitive.scalar_identity' depends on axioms: [propext,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.Primitive.at_clocks' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.Primitive.scale_U' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.Primitive.scale_V' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.Primitive.nodal_multiple' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.Primitive.extra_impossible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.Primitive.original_front' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.Primitive.original_rear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.Primitive.both_vanish_at_donor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.Primitive.deflated_at_physical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.divisions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.degrees' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.proper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.has_fit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.proper_front' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.proper_rear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.original_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

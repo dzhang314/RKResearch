@@ -1,0 +1,39 @@
+# Ten through fourteen quadratic labels cannot give seed-only support at the rank-ten midpoint
+
+Consider an original real strictly explicit 26-stage tableau of ordinary rooted order sixteen with \(f_8=10\), zero first reverse seed, and original monomial rank \(\dim L_6=6\). Use rooted grade size minus one, and write \(E_j,F_j\) for the actual full and pure spaces. If the original quadratic reverse seed \(\mathbf d\) has \(10\le n\le14\) numerical labels, then \(P=E_8^\perp\) cannot be entirely supported on its physical nonzero sites.
+
+Suppose to the contrary that \(P\) is seed-supported. Use the [rank-six bounds](../erk16-width26-f8-ten-zero-first-rank-six-clean/README.md): \(L_6=D_6\subset P\) with ranks six and seven, and the actual terminal is live at clock \(1\) with \(d_t=0\). Here \(D_j=\mathbf d\mathbb R[X]_{\le j-1}(\mathbf c)\), \(\mathbf c=A\mathbf1\), and \(C=\operatorname{diag}(\mathbf c)\). Let \(\mathbf h\) be an extra row so that \(P=D_6+\mathbb R\mathbf h\). The numerical \(\mathbf d\)-pools vanish by the actual scalar powers through degree thirteen, so if \(m\) is the number of seed sites then \(m\ge2n\). With \(k=26-m=z+h\), let \(z,h\) count individually silent and living offseed sites, and let \(r\) count seed fibres with nonzero ordinary pooled mass. The [coarse source bound](../erk16-width26-f8-ten-zero-first-rank-six-clean/README.md#2-the-clean-terminal-zero-fits) gives \(h+r\ge9\) by the squared hull and live terminal endpoint tests.
+
+Take the invariant space \(G\) of original silent offseed axes other than the anchor, together with uniform indicators of ordinary pooled-dead seed fibres not containing the anchor. It kills ordinary weight separately on each numerical block, and
+\[
+                     \dim G\le z+n-r\le k+n-9\le17-n\le7 .
+\]
+No assertion is made that \(G\subset F_8\) when the extra row has nonzero numerical pools.
+
+We will use two simple rank consequences. First, suppose all pure \(F_6\) vectors with separately uniform seed trace lie in \(G\). Then \(f_6\le7\). Otherwise strict pure growth to \(f_8=10\) forces \(f_6=8,f_7=9\). The original terminal-zero part of \(E_7^\perp\) then has rank eight by separation and the [paid live endpoint theorem](../../lean/RKCert/ReviewedNative/EndpointCauchy.lean). Restrict to actual seed coordinates and divide by nonzero \(d_i\). This contains both the seven-dimensional uniform degree-six trace from \(D_7\) and the original \(F_6\) seed trace by \(3+6+7=16\). Thus at most one \(F_6\) direction is nonuniform, and its uniform kernel has rank at least seven. It must equal the invariant \(G\) of rank seven, whose true outgoing gain three into \(F_7\) would force \(f_7\ge10\).
+
+Second, with \(f_6\le7,f_7\le9,f_8=10\), no invariant blockwise-zero-ordinary carrier \(G'\supset F_5\) can have rank at most seven. If \(F_5\) were invariant its paid outgoing gain three would give \(f_6\ge8\). Hence \(W_6=F_5+C F_5\subseteq G'\cap F_6\) has rank at least six. Rank seven fills \(G'\subset F_6\), giving \(f_7\ge10\) by gain three. At rank six, \(f_5=5\) and \(W_6\) cannot be invariant: its true target \(W_6+AW_6+\delta_{\le5}\) has rank at most \(f_6+1\le8\) since \(AF_5,\delta_{\le5}\subset F_6\), rather than the required nine. The next true mark fills \(G'\subset F_7\) of rank seven, whose invariant gain four would force \(f_8\ge11\). These [forward gains](../erk-native-paid-reverse-clock-gain/RKPaidOrderedNodalGain.lean) have at least the required failed nonzero blocks because all the input invariant spaces considered kill the ordinary weight separately on each clock block, whereas scalar quadrature has at least seven distinct nonzero clocks with nonzero ordinary mass. The [paid primitive law](../erk-native-paid-forward-primitives-and-hermite/RKPaidForwardHorizonPrimitives.lean) puts \(\delta_{\le d}\) in \(F_{d+1}\).
+
+## 1. A separately zero extra pool
+
+If the numerical pools of \(\mathbf h\) vanish, every row of \(P\) has separately zero pools. An actual uniform-seed \(F_6\) vector belongs to \(G\): its ordinary weighted row is in \(P\), so its uniform seed values vanish on ordinary pooled-living fibres and its pointwise values vanish on live offseed sites. The first rank consequence gives \(f_6\le7\).
+
+The true \(\mathbf d\odot F_5\) rows lie in \(P\) by \(3+5+8=16\), so on the seed their nonuniform trace can have rank at most one modulo the uniform \(D_6/\mathbf d\). If nonuniform, choose a realizing \(\mathbf w\in F_5\) and let \(e\) count the numerical fibres where it varies; otherwise \(e=0\). All \(F_5\) signed seed means are separately zero. Thus any varying fibre has at least three physical members, so \(e\le m-2n\). Enlarge \(G\) on each such fibre to include the local span of the constant and the \(\mathbf w\) trace subject to zero ordinary mass and the actual anchor if present. This adds at most one dimension per varying fibre, since in a pooled-living fibre its ordinary constraint removes the constant dimension, and in the fibre containing the origin the anchor does the same. The actual ordinary weighted \(F_5\) rows in \(P\) have the required separate zero pools, so the resulting invariant \(G'\) contains \(F_5\). Its rank is at most \(k+n-9+(m-2n)=17-n\le7\). The second consequence excludes it.
+
+## 2. A nonzero extra pool
+
+Suppose the vector \(\boldsymbol\mu\) of numerical pools of \(\mathbf h\) is nonzero. It annihilates the scalar powers through eight, because \(\mathbf h\in E_8^\perp\), so it has at least ten nonzero entries. In particular \(\boldsymbol\mu,C_{\rm num}\boldsymbol\mu\) are independent, where \(C_{\rm num}\) multiplies each numerical entry by its clock. Every \(P\) row has numerical pools proportional to \(\boldsymbol\mu\), and a \(P\) row has zero numerical pools if and only if it belongs to \(D_6\).
+
+For any actual \(v\in F_6\), both \(\mathbf b\odot v\) and \(\mathbf b\odot C v\) lie in \(P\), by \(1+7+8=16\) and the true mark. Their numerical pools are related by \(C_{\rm num}\), so independence forces both coefficients of \(\boldsymbol\mu\) to vanish. Hence \(\mathbf b\odot F_6\subset D_6\). Similarly, for \(v\in F_4\), both \(\mathbf d\odot v\) and \(\mathbf d\odot Cv\) are in \(P\) by \(3+5+8=16\), so
+\[
+                          \mathbf d\odot(F_4+C F_4)\subset D_6 .
+\]
+In particular \(F_4+C F_4\) is uniform on the actual seed fibres. Every uniform-seed \(F_6\) vector belongs to \(G\) by its ordinary fit in \(D_6\), so again \(f_6\le7\).
+
+If \(F_5\) is uniform on the seed, it already lies in \(G\) and the second rank consequence applies. Otherwise let \(K\subset F_5\) be the uniform-seed subspace, of codimension one: the nonuniform trace has rank at most one by \(P/D_6\), and is nonzero here. We have \(F_4+C F_4\subset K\) and \(K\subset G\).
+* If \(F_4\) is invariant, its true outgoing gain two (using \(\delta_{\le3}\subset F_4\)) gives \(f_5\ge f_4+2\ge6\), so \(\dim K\ge5\).
+* Otherwise its first actual clock mark gives \(\dim K\ge f_4+1\ge5\).
+
+The invariant case for \(K\) is impossible by outgoing gain three into \(F_6\), since \(f_6\le7\). Therefore \(K+C K\subset F_6\) supplies at least six uniform dimensions. Now select a nonuniform \(w\in F_5\). Its actual \(\mathbf d\)-weighted fit has a nonzero extra coefficient in \(P/D_6\), so its \(\mathbf d\)-weighted numerical pools are a nonzero multiple of \(\boldsymbol\mu\). The corresponding numerical pools of its true next mark \(Cw\in F_6\) are the same multiple of \(C_{\rm num}\boldsymbol\mu\). Both vectors \(w,Cw\) belong to \(F_6\), and these two pool vectors are independent. Uniform seed traces have zero \(\mathbf d\)-weighted pools, so \(w,Cw\) add two independent dimensions to the six uniform ones. This contradicts \(f_6\le7\) and completes the proof.
+
+The exclusions are on the actual moderate-label seed-supported chart. No high-label, offseed-extra, or reverse-rank-seven exclusion is inferred here.

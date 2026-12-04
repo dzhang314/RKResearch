@@ -1,0 +1,3 @@
+G20 has 10 real roots. The full y=363 place over 1097 fixes t,e; both fifth/sixth-clean choices give a nonzero charge.
+The six clean rows and terminal separate all seven eighth-grade directions modulo U (six-by-six determinant 370).
+All 20 doubled-clock grids were split completely; all nine eligible ratios on each are nonzero and pairwise distinct.

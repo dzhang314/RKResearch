@@ -1,0 +1,8 @@
+27 original matrix-entry identities over Z[g,u,v]: B,T fixed; clock goes to B-K on simultaneous transpose and opening swap
+equal-opening anti-clock factor: 112  primitive bidegree  (7, 6, 0)  terms  46  coefficient max bits  21
+first and last primitive terms in lex order: ((7, 6, 0), -161280) ((0, 0, 0), 12)
+native equal-opening leading factor is exactly -112 g^2 u^3 (u-1)^2 (u-2) D. The old rows are 16 times the native rows; D is the same positive-leading repeated (7,6) carrier.
+full subtraction-free coefficient magnitude 42112408027392 bits 46 maximum diagonal circuit degree 11
+free seven-variable identity: all four Segre minors carry the alternating coefficient once; gate = -Delta^2 times the fixed (2,2) Sylvester determinant
+bidegree, nonzero terms, content, height bits: S ((42, 36), 1291, 1, 138) D ((7, 6), 46, 1, 21) E ((28, 24), 589, 1, 92) raw resultant ((36, 48), 937, 802816, 126)
+E is coprime to D; D has multiplicity exactly two in S. Native raw quadratic resultant = -802816 m^4 E, and 112^2*802816 = 10070523904.

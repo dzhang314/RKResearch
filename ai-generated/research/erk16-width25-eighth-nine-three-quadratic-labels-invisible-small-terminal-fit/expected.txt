@@ -1,0 +1,5 @@
+Prime 103: 7 simple interior Lobatto roots, neither endpoint.
+Degree 4, zero included=False: 105/105 exact nonzero forward stops.
+Degree 4, zero included=True: 140/140 exact nonzero forward stops.
+Degree 5, zero included=False: 42/42 exact nonzero forward stops.
+Degree 5, zero included=True: 105/105 exact nonzero forward stops.

@@ -1,0 +1,7 @@
+phase 1 degree 96 actual 5x5 square has a polynomial inverse, MW=WM=I, 50 exact dot products
+phase 2 degree 84 actual 5x5 square has a polynomial inverse, MW=WM=I, 50 exact dot products
+phase 1 degree 96 actual 5x5 square has a polynomial inverse, MW=WM=I, 50 exact dot products
+phase 1 all 25 inverted entries equal the independent original-square entries; determinant times archived unit denominator equals four times protected ordinal 19
+phase 2 degree 84 actual 5x5 square has a polynomial inverse, MW=WM=I, 50 exact dot products
+phase 2 all 25 inverted entries equal the independent original-square entries; determinant times archived unit denominator equals four times protected ordinal 19
+all 124 generated Lean sources and both independent inverse matrices match byte for byte

@@ -1,0 +1,15 @@
+chronological genuine clocks 0 [0.220000000000 +/- 3e-17] [0.0849045092154 +/- 1.24e-15] [0.400176475044 +/- 4.84e-13] [0.661281877765 +/- 1.14e-13] old raw e [0.343313432629 +/- 3.32e-13]
+the physically distinct rough pair has the exact pooled scalar profiles through order five
+exact physical width9: both beta4 and beta5 through6, all original checks twice
+exact physical width10 beta4 through7, width11 beta3 through8, both original replays [1.32772695910e-5 +/- 2.92e-17]
+no ordinary order or stage-count claim
+0 ((), (), (), ()) D, CD coefficients [1.924152688 +/- 2.34e-10] [-5.491151409 +/- 4.32e-11]
+1 ((), (), ((),)) D, CD coefficients [1.924152688 +/- 2.34e-10] [-5.491151409 +/- 4.32e-11]
+2 ((), ((), ())) D, CD coefficients [1.924152688 +/- 2.34e-10] [-5.491151409 +/- 4.32e-11]
+3 ((), (((),),)) D, CD coefficients [8.262548767 +/- 4.51e-10] [-38.63221283 +/- 3.55e-9]
+4 (((),), ((),)) D, CD coefficients [1.924152688 +/- 2.34e-10] [-5.491151409 +/- 4.32e-11]
+5 (((), (), ()),) D, CD coefficients [-0.3449144714 +/- 2.18e-11] [9.152960385 +/- 2.00e-11]
+6 (((), ((),)),) D, CD coefficients [-0.3449144714 +/- 2.18e-11] [9.152960385 +/- 2.00e-11]
+7 ((((), ()),),) D, CD coefficients [-0.3449144714 +/- 2.18e-11] [9.152960385 +/- 2.00e-11]
+8 (((((),),),),) D, CD coefficients [-25.69849878 +/- 4.65e-9] [141.7172061 +/- 1.71e-8]
+all nine original size-five child defects lie in span(D,CD), exactly rank two

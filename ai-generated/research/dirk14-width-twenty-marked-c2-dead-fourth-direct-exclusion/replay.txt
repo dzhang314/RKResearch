@@ -1,0 +1,7 @@
+dirk14-width-twenty-marked-c2-live-fifth-rank-dispatch 7
+dirk14-width-twenty-marked-c2-live-rank-three-chronology-transfer 7
+dirk14-width-twenty-marked-c2-live-fourth-no-interposed-dirty 7
+dirk14-width-twenty-marked-c2-live-explicit-fourth-direct-stop 7
+dirk14-width-twenty-marked-c2-uninterrupted-fifth-live-clock-flag 7
+Verified 5 direct mathematical endpoint manifests and all entries.
+Dead donor fourth: all interposed endpoints excluded, and uninterrupted cross = t^3 V(t) (t-1)^2 / 84.

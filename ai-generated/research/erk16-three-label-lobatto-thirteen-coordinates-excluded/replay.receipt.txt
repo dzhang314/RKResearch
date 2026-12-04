@@ -1,0 +1,1 @@
+Exact quartic moment determinant and negative discriminant passed.

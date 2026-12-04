@@ -1,0 +1,8 @@
+dirk14-width-twenty-marked-live-q-label-cap 7
+dirk14-width-twenty-marked-c2-zero-pool-triple 7
+dirk14-width-twenty-marked-c2-fifteen-live-prefix-compression 7
+Verified 3 direct mathematical endpoint manifests and all entries.
+Exact normalized four-node Radau cubic and origin evaluation 1/16.
+1237 diagonal product 22 ordered Radau product 439
+1361 diagonal product 1006 ordered Radau product 43
+Both fixed-grid obstruction guards and the diagonal normalization are nonzero.

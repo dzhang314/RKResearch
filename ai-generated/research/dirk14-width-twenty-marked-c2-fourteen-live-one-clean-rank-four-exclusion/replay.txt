@@ -1,0 +1,8 @@
+dirk14-width-twenty-marked-live-q-label-cap 7
+dirk14-width-twenty-marked-c2-fifteen-live-rank-four-exclusion 7
+dirk14-width-twenty-marked-c2-fourteen-live-two-clean-five-before 7
+Verified 3 direct mathematical endpoint manifests and all entries.
+Exact contact polynomials and the real three-clock discriminant verified.
+1237 affine-cardinal exclusions 6 24
+1361 affine-cardinal exclusions 6 24
+Both one-clean placements excluded at fifth pure rank four.

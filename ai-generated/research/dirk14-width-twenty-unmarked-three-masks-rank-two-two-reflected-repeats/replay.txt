@@ -1,0 +1,8 @@
+dirk14-width-twenty-unmarked-three-masks-live-pole-uniform-ranks 7
+dirk14-width-twenty-unmarked-three-masks-no-pole-rank-exclusion 7
+dirk14-width-twenty-unmarked-three-masks-rank-one-complete 7
+Verified 3 direct mathematical endpoint manifests and all entries.
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-GRADE-SIX.md 1
+ai-generated/lower-bounds/proof-dependencies/dirk_multigrade_confluent_cut_rank_and_weighted_reflection_20261123.md 1
+second actual proper row: exact D2/D3 elimination and nonzero ND3
+same-head charges: two weighted proper repeat classes, or a terminal pair and one proper repeat

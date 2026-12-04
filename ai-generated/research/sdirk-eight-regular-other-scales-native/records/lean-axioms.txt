@@ -1,0 +1,42 @@
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.even_odd_of_other_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.actual_regular_other_profile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.odd_columns_checked' depends on axioms: [propext]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.odd_projection_checked' depends on axioms: [propext]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.regular_axis_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.odd_scale_modulus_check' does not depend on any axioms
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.odd_scale_leading_check' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.odd_scale_carrier_check' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.odd_scale_G_inverse_check' depends on axioms: [propext]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.odd_scale_axis_leading' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.actual_odd_modulus_root' depends on axioms: [propext,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.actual_odd_carrier_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.odd_residue_G_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.regular_other_no_common_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.actual_regular_other_scale_excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.actual_equal_opening_only_regular_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.actual_equal_opening_remaining_profile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

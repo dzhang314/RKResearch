@@ -1,0 +1,21 @@
+module
+
+import RKCert.ReviewedNative.SDIRK8EqualOpeningOnlyRegularNegative
+
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.even_odd_of_other_scale
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.actual_regular_other_profile
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.odd_columns_checked
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.odd_projection_checked
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.regular_axis_zero
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.odd_scale_modulus_check
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.odd_scale_leading_check
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.odd_scale_carrier_check
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.odd_scale_G_inverse_check
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.odd_scale_axis_leading
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.actual_odd_modulus_root
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.actual_odd_carrier_root
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.odd_residue_G_nonzero
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.regular_other_no_common_root
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.actual_regular_other_scale_excluded
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.actual_equal_opening_only_regular_negative
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.actual_equal_opening_remaining_profile

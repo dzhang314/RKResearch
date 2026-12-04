@@ -1,0 +1,7 @@
+13-variable polynomial contraction: radius 1e-82, displacement <2.2e-96, Lipschitz <4e-66; determinant in (-4.301,-4.300)e-40
+first two new rough clocks in (.85155337596,.85155337598) and (.80198704045,.80198704047)
+actual 15-dimensional through-eight span: first-fifteen minor in (9.462,9.463)e-40
+56 terminal cubic interpolation determinants have absolute value >3.57e-25
+32 scalar/marked moments; 14 genuine physical marks at separation >.00594, minimum nonzero |bf| >1.319e-7
+all 7813 originals through order 12; certified root/stage residual checks; literal size-13 discrepancy in (1.0125,1.0126)e-5
+fixed true-product ranks through 9/10/11 are at least 17/18/20; terminal annihilator span checked

@@ -1,0 +1,10 @@
+13-variable polynomial contraction: radius 1e-82, displacement <2.2e-96, Lipschitz <4e-66; determinant in (-4.301,-4.300)e-40
+first two new rough clocks in (.85155337596,.85155337598) and (.80198704045,.80198704047)
+26-variable real contraction: radius 1e-75, center displacement <1.5e-96, Lipschitz <4e-59; determinant in (-5.963,-5.962)e-21
+terminal-compatible moving orthogonality parameter in (.0051297414865,.0051297414866)
+actual rank-15 tableau; fourth-from-last compatibility holds, five complete adjoint rows
+three remaining obstructions in (-.05844,-.05842), (6.3183,6.3185), (-44.416,-44.414)
+29x29 constrained geometry determinant in (-3.828,-3.827)e-21; implicit 3x3 true-control determinant in (-9.552,-9.551)e10
+independent true-column counts 17, 18, 20; fourteen separated marked abscissae and eighteen nonzero individual weights
+three distinct true old pilot perturbations: all 85 original profiles and physical interpolation pivots checked
+7813 original order-12 weights, all original paid eighth moments, separated order-13 tree in (-3.633,-3.632)e-6; degree-13 scalar moment fails in (1.6258,1.6259)e-10

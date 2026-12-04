@@ -1,0 +1,1 @@
+Prime 103 exact two-right affine determinants, cubic cofactors and one-blind masked pairs: 147 49 252 all nonzero.

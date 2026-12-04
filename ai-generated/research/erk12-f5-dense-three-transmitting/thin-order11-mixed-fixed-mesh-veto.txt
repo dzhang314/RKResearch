@@ -1,0 +1,4 @@
+Actual late N cofactor pins 12313422192889/34594560000000000000 5
+d5 extra 71 71 miss [('N', 6), ('D3', 7), ('pure', 8, 1), ('H5_0', 5), ('H5_0', 6), ('H5_0', 7), ('H5_0', 8), ('H5_0', 9), ('H5_0', 10)]
+left after D5 1
+Old/terminal split obstruction: exact coprime elimination and no zero-terminal-tap exception.

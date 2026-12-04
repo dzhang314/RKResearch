@@ -1,0 +1,6 @@
+Actual late N cofactor pins -284293699539885250157/5645774062500000000000000 23/26
+chain -83325918571743.06
+size-five mixed root -119337986.0553294
+first size-eleven -0.2934504289627146
+All 1205 original rooted weights through ten; scalar degree twelve exact.
+First original mirror difference at grade nine: 95491.3985510171 blocked unary 214855.646739788

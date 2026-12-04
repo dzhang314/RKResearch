@@ -1,0 +1,3 @@
+All 486 original weights through nine; degree-12 scalar quadrature exact.
+First original mirror difference at grade eight: -6170.39347138022 blocked unary -12340.7869427604
+Original non-scalar size-ten residual 0.678825320072722

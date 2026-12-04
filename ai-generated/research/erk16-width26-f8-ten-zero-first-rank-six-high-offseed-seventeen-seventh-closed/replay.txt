@@ -1,0 +1,10 @@
+fixed degree 6, d=2, e=0: norm residues [157, 1026]
+fixed degree 6, d=1, e=1: norm residues [3690, 2601]
+moving degree 7, d=3, e=0: exact norm degrees 120, residue gcd 1
+moving degree 7, d=2, e=1: exact norm degrees 75, residue gcd 1
+scaled cubic plus proper root: two degree-20 minors, gcd 1
+consistent zero-pivot projection: degrees 12 and 16; exact gcd verified
+nonzero-pivot projection: four degree-630 resultants; exact gcd verified
+degree-1 fibre: only zero-pivot clock; actual affine pencil gcd 1
+degree-6 fibre: only zero-pivot clock; actual affine pencil gcd 1
+degree-eight seven-clock chart with Q(0) nonzero excluded

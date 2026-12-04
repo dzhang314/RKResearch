@@ -1,0 +1,2 @@
+fixed first primitives, l=3,...,8: [168, 280, 280, 168, 56, 8]
+fixed two-stage causal determinants: 1120

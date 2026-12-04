@@ -1,0 +1,8 @@
+exact forward defect 5 rank 4 pivot trees ['[[[]]]', '[[[[]]]]', '[[[[[]]]]]', '[[[[][]]]]']
+exact forward defect 6 rank 5 pivot trees ['[[[]]]', '[[[[]]]]', '[[[[[]]]]]', '[[[[][]]]]', '[[[[[[]]]]]]']
+pair removed 13 20 original short-child rank 18; determinant [-4.95671785960e-40 +/- 4.76e-52]
+minor original-tree row numbers [205, 352, 0, 4, 8, 1, 37, 2, 3, 22, 629, 6, 17, 65, 11, 140, 47, 440]
+minor physical columns [7, 13, 6, 5, 12, 1, 14, 2, 9, 3, 16, 11, 4, 10, 18, 8, 15, 19]
+pair removed 16 17 original short-child rank 18; determinant [-4.95671785960e-40 +/- 4.76e-52]
+minor original-tree row numbers [205, 352, 0, 4, 8, 1, 37, 2, 3, 22, 629, 6, 17, 65, 11, 140, 47, 440]
+minor physical columns [7, 13, 6, 5, 12, 1, 14, 2, 9, 3, 16, 11, 4, 10, 17, 8, 15, 18]

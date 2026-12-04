@@ -1,0 +1,4 @@
+pair4 945 420 0 passed
+pair5 1330 560 0 passed
+triple6 3780 1120 0 passed
+quadruple-last 2310 1120 140 passed

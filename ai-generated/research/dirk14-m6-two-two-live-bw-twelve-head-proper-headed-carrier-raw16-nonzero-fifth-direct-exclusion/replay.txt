@@ -1,0 +1,15 @@
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-consecutive-zero-fifth-diagonal-exclusion 9
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-consecutive-zero-diagonals-exclusion 8
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-nonzero-fifth-moment-finite 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-consecutive-fifth-equations 6
+Verified 4 direct mathematical endpoint manifests and all entries.
+When either literal fifth remainder has nonzero slope, the direct epsilon numerator is exactly divisible by J.
+On chi=D=0 the recovered Ip5 numerator is divisible by the complete necessary gcd, so epsilon is zero.
+linear-K: full projected gcd degree 63.
+  x field degree 22: one omega; E vanishes on the entire degree-1 actual fifth gcd.
+  x field degree 3: omega 0 -> 0.
+double-zero-remainders: full projected gcd degree 101.
+  x field degree 3: omega 1 -> 0.
+  x field degree 6: one omega; E vanishes on the entire degree-2 actual fifth gcd.
+  x field degree 3: omega 0 -> 0.
+All J degree-drop fibres exhausted. No genuine nonzero fifth remains on J.

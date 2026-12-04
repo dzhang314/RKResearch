@@ -1,0 +1,105 @@
+PRE 01234 unprojected gcd unit; half-slope numerator nonzero; degrees 3 3
+PASS 01234 RHI univariate degrees 6 6 unit gcd at 44 mod 479
+PASS 01234 RIH univariate degrees 12 13 15 unit gcd at 44 mod 479
+PASS 01234 HRI univariate degrees 6 6 unit gcd at 44 mod 479
+PASS 01234 HIR univariate degrees 6 11 unit gcd at 44 mod 479
+PASS 01234 IRH univariate degrees 14 14 15 unit gcd at 44 mod 479
+PASS 01234 IHR univariate degrees 7 9 unit gcd at 44 mod 479
+PRE 01243 unprojected gcd unit; half-slope numerator nonzero; degrees 3 3
+PASS 01243 RHI univariate degrees 6 6 unit gcd at 44 mod 479
+PASS 01243 RIH univariate degrees 12 13 15 unit gcd at 44 mod 479
+PASS 01243 HRI univariate degrees 6 6 unit gcd at 44 mod 479
+PASS 01243 HIR univariate degrees 6 11 unit gcd at 44 mod 479
+PASS 01243 IRH univariate degrees 14 14 15 unit gcd at 44 mod 479
+PASS 01243 IHR univariate degrees 7 9 unit gcd at 44 mod 479
+PRE 01423 unprojected gcd unit; half-slope numerator nonzero; degrees 3 3
+PASS 01423 RHI univariate degrees 6 6 unit gcd at 44 mod 479
+PASS 01423 RIH univariate degrees 12 13 15 unit gcd at 44 mod 479
+PASS 01423 HRI univariate degrees 6 6 unit gcd at 44 mod 479
+PASS 01423 HIR univariate degrees 6 11 unit gcd at 44 mod 479
+PASS 01423 IRH univariate degrees 14 14 15 unit gcd at 71 mod 479
+PASS 01423 IHR univariate degrees 7 9 unit gcd at 44 mod 479
+PRE 02134 unprojected gcd unit; half-slope numerator nonzero; degrees 3 3
+PASS 02134 RHI univariate degrees 6 6 unit gcd at 44 mod 479
+PASS 02134 RIH univariate degrees 12 13 15 unit gcd at 44 mod 479
+PASS 02134 HRI univariate degrees 6 6 unit gcd at 44 mod 479
+PASS 02134 HIR univariate degrees 6 11 unit gcd at 44 mod 479
+PASS 02134 IRH univariate degrees 14 14 15 unit gcd at 44 mod 479
+PASS 02134 IHR univariate degrees 7 9 unit gcd at 44 mod 479
+PRE 02143 unprojected gcd unit; half-slope numerator nonzero; degrees 3 3
+PASS 02143 RHI univariate degrees 6 6 unit gcd at 44 mod 479
+PASS 02143 RIH univariate degrees 12 13 15 unit gcd at 44 mod 479
+PASS 02143 HRI univariate degrees 6 6 unit gcd at 44 mod 479
+PASS 02143 HIR univariate degrees 6 11 unit gcd at 44 mod 479
+PASS 02143 IRH univariate degrees 14 14 15 unit gcd at 44 mod 479
+PASS 02143 IHR univariate degrees 7 9 unit gcd at 44 mod 479
+PRE 02314 unprojected gcd unit; half-slope numerator nonzero; degrees 3 3
+PASS 02314 RHI univariate degrees 6 6 unit gcd at 44 mod 479
+PASS 02314 RIH univariate degrees 12 13 15 unit gcd at 44 mod 479
+PASS 02314 HRI univariate degrees 6 6 unit gcd at 44 mod 479
+PASS 02314 HIR univariate degrees 6 11 unit gcd at 44 mod 479
+PASS 02314 IRH univariate degrees 14 14 15 unit gcd at 44 mod 479
+PASS 02314 IHR univariate degrees 7 9 unit gcd at 44 mod 479
+PRE 02341 unprojected gcd unit; half-slope numerator nonzero; degrees 3 3
+PASS 02341 RHI univariate degrees 6 6 unit gcd at 44 mod 479
+PASS 02341 RIH univariate degrees 12 13 15 unit gcd at 44 mod 479
+PASS 02341 HRI univariate degrees 6 6 unit gcd at 44 mod 479
+PASS 02341 HIR univariate degrees 6 11 unit gcd at 44 mod 479
+PASS 02341 IRH univariate degrees 14 14 15 unit gcd at 44 mod 479
+PASS 02341 IHR univariate degrees 7 9 unit gcd at 44 mod 479
+PRE 02413 unprojected gcd unit; half-slope numerator nonzero; degrees 3 3
+PASS 02413 RHI univariate degrees 6 6 unit gcd at 44 mod 479
+PASS 02413 RIH univariate degrees 12 13 15 unit gcd at 44 mod 479
+PASS 02413 HRI univariate degrees 6 6 unit gcd at 44 mod 479
+PASS 02413 HIR univariate degrees 6 11 unit gcd at 44 mod 479
+PASS 02413 IRH univariate degrees 14 14 15 unit gcd at 44 mod 479
+PASS 02413 IHR univariate degrees 7 9 unit gcd at 44 mod 479
+PRE 02431 unprojected gcd unit; half-slope numerator nonzero; degrees 3 3
+PASS 02431 RHI univariate degrees 6 6 unit gcd at 44 mod 479
+PASS 02431 RIH univariate degrees 12 13 15 unit gcd at 44 mod 479
+PASS 02431 HRI univariate degrees 6 6 unit gcd at 44 mod 479
+PASS 02431 HIR univariate degrees 6 11 unit gcd at 44 mod 479
+PASS 02431 IRH univariate degrees 14 14 15 unit gcd at 44 mod 479
+PASS 02431 IHR univariate degrees 7 9 unit gcd at 44 mod 479
+PRE 04123 unprojected gcd unit; half-slope numerator nonzero; degrees 3 3
+PASS 04123 RHI univariate degrees 6 6 unit gcd at 44 mod 479
+PASS 04123 RIH univariate degrees 12 13 15 unit gcd at 44 mod 479
+PASS 04123 HRI univariate degrees 6 6 unit gcd at 44 mod 479
+PASS 04123 HIR univariate degrees 6 11 unit gcd at 44 mod 479
+PASS 04123 IRH univariate degrees 14 14 15 unit gcd at 44 mod 479
+PASS 04123 IHR univariate degrees 7 9 unit gcd at 44 mod 479
+PRE 04213 unprojected gcd unit; half-slope numerator nonzero; degrees 3 3
+PASS 04213 RHI univariate degrees 6 6 unit gcd at 44 mod 479
+PASS 04213 RIH univariate degrees 12 13 15 unit gcd at 44 mod 479
+PASS 04213 HRI univariate degrees 6 6 unit gcd at 44 mod 479
+PASS 04213 HIR univariate degrees 6 11 unit gcd at 44 mod 479
+PASS 04213 IRH univariate degrees 14 14 15 unit gcd at 44 mod 479
+PASS 04213 IHR univariate degrees 7 9 unit gcd at 44 mod 479
+PRE 04231 unprojected gcd unit; half-slope numerator nonzero; degrees 3 3
+PASS 04231 RHI univariate degrees 6 6 unit gcd at 44 mod 479
+PASS 04231 RIH univariate degrees 12 13 15 unit gcd at 44 mod 479
+PASS 04231 HRI univariate degrees 6 6 unit gcd at 44 mod 479
+PASS 04231 HIR univariate degrees 6 11 unit gcd at 44 mod 479
+PASS 04231 IRH univariate degrees 14 14 15 unit gcd at 44 mod 479
+PASS 04231 IHR univariate degrees 7 9 unit gcd at 44 mod 479
+PRE 40123 unprojected gcd unit; half-slope numerator nonzero; degrees 3 3
+PASS 40123 RHI univariate degrees 6 6 unit gcd at 44 mod 479
+PASS 40123 RIH univariate degrees 12 13 15 unit gcd at 44 mod 479
+PASS 40123 HRI univariate degrees 6 6 unit gcd at 44 mod 479
+PASS 40123 HIR univariate degrees 6 11 unit gcd at 44 mod 479
+PASS 40123 IRH univariate degrees 14 14 15 unit gcd at 44 mod 479
+PASS 40123 IHR univariate degrees 7 9 unit gcd at 44 mod 479
+PRE 40213 unprojected gcd unit; half-slope numerator nonzero; degrees 3 3
+PASS 40213 RHI univariate degrees 6 6 unit gcd at 44 mod 479
+PASS 40213 RIH univariate degrees 12 13 15 unit gcd at 44 mod 479
+PASS 40213 HRI univariate degrees 6 6 unit gcd at 44 mod 479
+PASS 40213 HIR univariate degrees 6 11 unit gcd at 44 mod 479
+PASS 40213 IRH univariate degrees 14 14 15 unit gcd at 44 mod 479
+PASS 40213 IHR univariate degrees 7 9 unit gcd at 44 mod 479
+PRE 40231 unprojected gcd unit; half-slope numerator nonzero; degrees 3 3
+PASS 40231 RHI univariate degrees 6 6 unit gcd at 44 mod 479
+PASS 40231 RIH univariate degrees 12 13 15 unit gcd at 44 mod 479
+PASS 40231 HRI univariate degrees 6 6 unit gcd at 44 mod 479
+PASS 40231 HIR univariate degrees 6 11 unit gcd at 44 mod 479
+PASS 40231 IRH univariate degrees 14 14 15 unit gcd at 44 mod 479
+PASS 40231 IHR univariate degrees 7 9 unit gcd at 44 mod 479

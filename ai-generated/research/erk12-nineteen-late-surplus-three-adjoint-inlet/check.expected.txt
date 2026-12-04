@@ -1,0 +1,2 @@
+local calibration change: b**2*lam*(a - b)*(b - 2)*(b - 1)/(15*(a - 2))
+all residual clock denominators are powers of a-2 or b-2

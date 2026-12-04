@@ -1,0 +1,6 @@
+dirk14-m6-two-two-live-bw-twelve-head-invariant-fourth-regular-e-clock-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-invariant-fourth-regular-e-zero-formal-ingress 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-third-contact 6
+Verified 3 direct mathematical endpoint manifests and all entries.
+True zero-head third/fourth commutator caps and six-degree quadrature budget verified.
+Fourth weighted-label hull and third contact imply u/A=32/35 but Q(u)/A^3=4/6125.

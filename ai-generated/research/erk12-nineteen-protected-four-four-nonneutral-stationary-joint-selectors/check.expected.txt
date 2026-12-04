@@ -1,0 +1,22 @@
+PASS formal two-interval moment determinant = u^3 v^3 (u-v)^3 / 120.
+PASS later=0 earlier=1: nonzero endpoint mass and rank three on quadratics.
+PASS later=0 earlier=2: nonzero endpoint mass and rank three on quadratics.
+PASS later=0 earlier=3: nonzero endpoint mass and rank three on quadratics.
+PASS later=0 earlier=4: nonzero endpoint mass and rank three on quadratics.
+PASS later=1 earlier=0: nonzero endpoint mass and rank three on quadratics.
+PASS later=1 earlier=2: nonzero endpoint mass and rank three on quadratics.
+PASS later=1 earlier=3: nonzero endpoint mass and rank three on quadratics.
+PASS later=1 earlier=4: nonzero endpoint mass and rank three on quadratics.
+PASS later=2 earlier=0: nonzero endpoint mass and rank three on quadratics.
+PASS later=2 earlier=1: nonzero endpoint mass and rank three on quadratics.
+PASS later=2 earlier=3: nonzero endpoint mass and rank three on quadratics.
+PASS later=2 earlier=4: nonzero endpoint mass and rank three on quadratics.
+PASS later=3 earlier=0: nonzero endpoint mass and rank three on quadratics.
+PASS later=3 earlier=1: nonzero endpoint mass and rank three on quadratics.
+PASS later=3 earlier=2: nonzero endpoint mass and rank three on quadratics.
+PASS later=3 earlier=4: nonzero endpoint mass and rank three on quadratics.
+PASS later=4 earlier=0: nonzero endpoint mass and rank three on quadratics.
+PASS later=4 earlier=1: nonzero endpoint mass and rank three on quadratics.
+PASS later=4 earlier=2: nonzero endpoint mass and rank three on quadratics.
+PASS later=4 earlier=3: nonzero endpoint mass and rank three on quadratics.
+PASS all 20 ordered fixed pairs; j0=13, j=14 excluded.

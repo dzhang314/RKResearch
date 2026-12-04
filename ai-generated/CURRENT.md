@@ -1,6 +1,6 @@
 # Current state of knowledge
 
-**DIRK14 correction (December 4):** The [single-clock fourth-rank-three exclusion](research/dirk14-width-twenty-single-clock-two-values-fourth-three-exclusion/README.md) is withdrawn: a missing factor of two removed the claimed contradiction. The resulting complete single-clock two-value claim is withdrawn. The [separate fourth-rank-four proof](research/dirk14-width-twenty-single-clock-two-values-fourth-four-exclusion/README.md) does not use the invalid case. The real stage interval remains **20–21**.
+**DIRK14 correction (December 4):** The [original fourth-rank-three proof](research/dirk14-width-twenty-single-clock-two-values-fourth-three-exclusion/README.md) remains withdrawn because of a missing factor of two. An [independent third-pivot proof](research/dirk14-width-twenty-single-clock-two-values-fourth-three-third-pivot-exclusion/README.md) now excludes fourth pure rank three. Together with the [separate fourth-rank-four proof](research/dirk14-width-twenty-single-clock-two-values-fourth-four-exclusion/README.md), it excludes two nonzero defect values at one numerical clock in the stated width-20 rank configuration. The real stage interval remains **20–21**.
 
 ## December 4 research update
 

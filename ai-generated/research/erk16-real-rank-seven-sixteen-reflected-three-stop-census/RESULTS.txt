@@ -1,0 +1,1 @@
+4001 280 1549 nonzero fixed Gaussian right product

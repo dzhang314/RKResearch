@@ -1,0 +1,9 @@
+p=1009, G=3; native equal-opening full (uncancelled) modular section
+degrees S, L0,L1,L2, K0..K6, norm: 36 24 24 24 58 58 58 58 58 57 56 404
+coeff(S,U^36)= 174
+S= [756, 838, 830, 701, 973, 306, 908, 958, 865, 280, 222, 1001, 75, 905, 88, 398, 125, 127, 749, 175, 763, 833, 887, 173, 899, 46, 847, 324, 778, 447, 116, 766, 868, 243, 337, 680, 174]
+norm mod S= [626, 828, 354, 239, 815, 652, 767, 657, 426, 884, 495, 393, 24, 492, 540, 448, 602, 600, 68, 103, 244, 209, 335, 24, 382, 644, 749, 354, 469, 370, 255, 102, 982, 417, 255, 124]
+A= [509, 535, 302, 302, 135, 787, 954, 289, 398, 953, 601, 749, 354, 360, 142, 958, 784, 824, 393, 343, 415, 455, 891, 233, 395, 926, 346, 107, 98, 1001, 464, 238, 145, 295, 697]
+B= [599, 630, 889, 791, 951, 405, 555, 908, 639, 786, 12, 358, 370, 486, 714, 292, 694, 995, 953, 666, 641, 183, 673, 190, 937, 676, 953, 639, 165, 990, 720, 284, 347, 792, 666, 568]
+A S+B (norm mod S)=1; no nonzero U/G/clock factor was removed at this section.
+All 37 S coefficients come from the published native tensor; the separate five-row determinant after exact three-donor division reproduce the entire raw norm, including all leading factors.

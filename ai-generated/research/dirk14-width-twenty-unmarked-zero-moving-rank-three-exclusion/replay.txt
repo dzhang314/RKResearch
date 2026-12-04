@@ -1,0 +1,11 @@
+dirk14-width-twenty-unmarked-full-eleven-quadratic-masks 7
+dirk14-width-twenty-unmarked-forward-core-weighted-coupling 7
+dirk14-width-nineteen-original-complete-audit 8
+dirk14-width-twenty-unmarked-full-eleven-quadratic-support-three 7
+dirk14-weighted-fifth-debut-invariant-core 7
+dirk14-width-twenty-unmarked-three-masks-rank-two-two-reflected-repeats 7
+dirk14-width-twenty-unmarked-zero-moving-rank-four-exclusion 7
+dirk14-width-twenty-unmarked-zero-moving-terminal-compensation 7
+Verified 8 direct mathematical endpoint manifests and all entries.
+exact complete split Gaussian reduction: 140 paired determinants and 42 single primitives are nonzero
+literal charged-kernel dimensions and exact last degree-six derivative checked

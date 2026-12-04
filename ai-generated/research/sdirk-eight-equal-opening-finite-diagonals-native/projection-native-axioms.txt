@@ -1,0 +1,65 @@
+'RKResearch.Certified.IntegerPolyRootReplay.Chunked.correct' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.IntegerPolyRootReplay.Chunked.equality' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.clock_degree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.clock_map' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.Section3.bezout_check' depends on axioms: [propext]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.Section3.bezout_value' depends on axioms: [propext,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.Section3.tensor_certificate' depends on axioms: [propext]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.Section3.original_clock_poly' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.Section3.sextic_check' depends on axioms: [propext]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.Section3.original_sextic_coeff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.Section3.pencil_check' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.Section3.original_clock_coefficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.Section3.native_norm_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.Section3.norm_check' depends on axioms: [propext]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.Section3.original_norm_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.normPoly_map' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.clockPoly_eval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.normPoly_eval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.projection_zero_of_joint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.section_leading' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.section_bezout' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.equalOpeningProjection_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.original_projection_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.root_mem_and_algebraic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.original_finite_diagonals' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.equal_clock_pair_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

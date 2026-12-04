@@ -1,0 +1,2 @@
+Degree-7 Jacobi grid: prime 103, split degree 4, 140/140 nonzero stopped integrals.
+Degree-6 Jacobi grid: prime 103, split degree 6, 75/75 nonzero stopped integrals.

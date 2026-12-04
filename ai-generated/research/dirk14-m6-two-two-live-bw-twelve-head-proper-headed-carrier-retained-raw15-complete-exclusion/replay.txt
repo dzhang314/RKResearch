@@ -1,0 +1,6 @@
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-retained-raw15-raw14-interposition 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-retained-raw15-raw14-pure-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-retained-raw15-raw14-unit-exclusion 6
+Verified 3 direct mathematical endpoint manifests and all entries.
+Every retained raw15 case requires an actual pure or unit raw14; both alternatives are excluded by their pinned exact proofs.
+No claim about an actual retained weighted raw14 carrier, other pool/rank charts, or a new overall stage bound.

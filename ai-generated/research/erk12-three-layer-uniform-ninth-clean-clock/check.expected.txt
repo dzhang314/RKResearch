@@ -1,0 +1,2 @@
+The exceptional half-scale is a square primitive; otherwise the two affine evaluations are independent.
+Verified the three exact ninth-row polynomials, their quadratic clock relation, and the nonzero derivative resultant.

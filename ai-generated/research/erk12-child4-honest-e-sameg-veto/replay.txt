@@ -1,0 +1,12 @@
+genuine contact at e, stage 6 nonzero D4 but zero output and real later causal taps
+real exact β4 and β5 through6 on width10, original pairs replayed
+((), ((), (), (), ())) [-5.449402491e-7 +/- 1.34e-17]
+((), ((), (), ((),))) [-5.449402491e-7 +/- 1.34e-17]
+((), ((), ((), ()))) [-5.449402491e-7 +/- 1.34e-17]
+((), ((), (((),),))) [-2.379356790e-6 +/- 1.59e-16]
+((), (((),), ((),))) [-5.449402491e-7 +/- 1.34e-17]
+((), (((), (), ()),)) [8.776156096e-7 +/- 2.73e-17]
+((), (((), ((),)),)) [8.776156096e-7 +/- 2.73e-17]
+((), ((((), ()),),)) [8.776156096e-7 +/- 2.73e-17]
+((), (((((),),),),)) [8.215281773e-6 +/- 3.54e-16]
+fixed same-g shadow preserves all order-six identities but exactly nine original order-seven failures remain

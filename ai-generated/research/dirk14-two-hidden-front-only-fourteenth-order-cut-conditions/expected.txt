@@ -1,0 +1,5 @@
+four-variable causal contraction [0.1024761409437 +/- 1.26e-14] [0.4124151701935 +/- 1.50e-14] [0.6483022266670 +/- 3.37e-14] [1.342717458422 +/- 4.48e-13] [-3.62215647e-16 +/- 2.95e-26]
+order 13 original cut (internal-node expression) [+/- 3.78e-157]
+order 14 left-mark and right-mark cuts [5.1930880700856e-7 +/- 8.12e-22] [-5.0938163185460e-6 +/- 3.99e-20]
+front-only functional minor and three-by-three test [0.01058879317552 +/- 3.75e-16] [-0.02818134762623 +/- 3.07e-15]
+normalized by quartic leading coefficient [7.128527393814e-8 +/- 3.21e-21] [-6.992257530732e-7 +/- 1.95e-22]

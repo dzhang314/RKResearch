@@ -1,0 +1,1 @@
+H175 mod 1049: z,r,t 740,472,254; four contrast det 139; both E-read pivots 320,887; both F7 determinants 773,775; all 20 reverse grids excluded

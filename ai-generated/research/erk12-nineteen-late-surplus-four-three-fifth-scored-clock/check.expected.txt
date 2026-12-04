@@ -1,0 +1,4 @@
+calibrating cubic coefficient: -4/[3*(2-a)*(2-b)]
+real nonzero-receiver guard quadratic discriminant: -15
+third new clock: two separate nonzero incoming fibres; at most 4 choices
+ordered extended inlet cap: 4960

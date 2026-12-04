@@ -1,0 +1,2 @@
+l=3: right M, right XM, and two-port determinants [42, 42, 42]
+l=4: right M, right XM, and two-port determinants [105, 105, 210]

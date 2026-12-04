@@ -1,0 +1,21 @@
+PASS later=1 earlier=2: first-pair orders 2; canonical-8 roots 2; both physical-10 gcds 1.
+PASS later=1 earlier=3: first-pair orders 2; canonical-8 roots 2; both physical-10 gcds 1.
+PASS later=1 earlier=4: first-pair orders 2; canonical-8 roots 2; both physical-10 gcds 1.
+PASS later=1 earlier=5: first-pair orders 2; canonical-8 roots 2; both physical-10 gcds 1.
+PASS later=2 earlier=1: first-pair orders 2; canonical-8 roots 2; both physical-10 gcds 1.
+PASS later=2 earlier=3: first-pair orders 0; canonical-8 roots 2; both physical-10 gcds 1.
+PASS later=2 earlier=4: first-pair orders 0; canonical-8 roots 2; both physical-10 gcds 1.
+PASS later=2 earlier=5: first-pair orders 0; canonical-8 roots 2; both physical-10 gcds 1.
+PASS later=3 earlier=1: first-pair orders 2; canonical-8 roots 2; both physical-10 gcds 1.
+PASS later=3 earlier=2: first-pair orders 2; canonical-8 roots 2; both physical-10 gcds 1.
+PASS later=3 earlier=4: first-pair orders 2; canonical-8 roots 2; both physical-10 gcds 1.
+PASS later=3 earlier=5: first-pair orders 2; canonical-8 roots 2; both physical-10 gcds 1.
+PASS later=4 earlier=1: first-pair orders 2; canonical-8 roots 2; both physical-10 gcds 1.
+PASS later=4 earlier=2: first-pair orders 2; canonical-8 roots 2; both physical-10 gcds 1.
+PASS later=4 earlier=3: first-pair orders 2; canonical-8 roots 2; both physical-10 gcds 1.
+PASS later=4 earlier=5: first-pair orders 2; canonical-8 roots 2; both physical-10 gcds 1.
+PASS later=5 earlier=1: first-pair orders 2; canonical-8 roots 0; both physical-10 gcds 1.
+PASS later=5 earlier=2: first-pair orders 2; canonical-8 roots 2; both physical-10 gcds 1.
+PASS later=5 earlier=3: first-pair orders 2; canonical-8 roots 2; both physical-10 gcds 1.
+PASS later=5 earlier=4: first-pair orders 2; canonical-8 roots 2; both physical-10 gcds 1.
+PASS 20 ordered fixed pairs, both placements excluded; 64 conditional canonical-8 extensions of the 34 real prefix candidates.

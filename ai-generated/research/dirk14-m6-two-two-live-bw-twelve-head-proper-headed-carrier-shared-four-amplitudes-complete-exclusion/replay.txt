@@ -1,0 +1,5 @@
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-shared-four-amplitudes 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-retained-root-complete-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-all-weighted-complete-exclusion 6
+Verified 3 direct mathematical endpoint manifests and all entries.
+Actual shared four-amplitude split: ordinary no-root, removed root, retained root, zero slope. Both leaf exclusions pinned.

@@ -1,0 +1,6 @@
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.marked_archive_flow_pays' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archived_nodal_common_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

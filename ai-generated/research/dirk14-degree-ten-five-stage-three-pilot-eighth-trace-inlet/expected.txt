@@ -1,0 +1,5 @@
+Original five-stage repeated-Lobatto seed passes all 37 scalar weights through order six. The nonzero first measured endpoint is not pure through eight.
+Three real pilots, the third coupled to the second; nine-row F6/F7 ranks 3/5 and genuine degree-five decoder. Both hidden poles and third coupling use the actual rows.
+Seven distinct measured sites: normalized proper clocks in (1.110,1.113), (.129,.133), 3/10, 16/25, 22/25; non-Jacobi scale in (.481,.484).
+All 85 original profiles through size seven are pure, all 115 eighth profiles have the required common shape (48 nonzero at the endpoint). P10 plus F6 has full rank 14; compensated F8 has full anchor-zero rank seven on nine rows.
+Checked all 286 original ninth profiles: 115 fail the Jacobi shape. No order-fourteen completion or unrestricted width change claimed.

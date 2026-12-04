@@ -1,0 +1,2 @@
+two right Radau degree 4: exact degrees 280, 280; residue gcd 1
+two right Radau degree 5: exact degrees 210, 210; residue gcd 1

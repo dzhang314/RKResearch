@@ -1,0 +1,4 @@
+regular free, two-failure, and one-failure degrees at most 3, 5, 15
+one-failure reconstructed ratio at t=0: 3/2; unit-free constant: -pi(0)/8
+exceptional half-clock: third-root logarithmic difference p'(2)/p(2)+2
+at most 420 algebraic half clocks and 1240 ordered inlet tuples

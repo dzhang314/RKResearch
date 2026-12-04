@@ -1,0 +1,8 @@
+dirk14-width-twenty-marked-c2-fifteen-invariant-two-early-reads 7
+dirk14-width-twenty-marked-c2-fifteen-clean-physical-chronology 7
+dirk14-width-twenty-marked-c2-fifteen-clean-cardinal-rigidity 7
+Verified 3 direct mathematical endpoint manifests and all entries.
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-GRADE-SIX.md 1
+exact clean fourth: Jacobi degree three and the literal diagonal fixed
+1237: all six denominators units; determinants [603, 992, 700, 650, 211, 611]; product 656
+1493: all six denominators units; determinants [1091, 141, 237, 242, 750, 1412]; product 106

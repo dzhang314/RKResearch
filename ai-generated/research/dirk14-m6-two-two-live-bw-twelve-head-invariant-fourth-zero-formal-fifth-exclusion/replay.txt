@@ -1,0 +1,9 @@
+dirk14-m6-two-two-live-bw-twelve-head-invariant-fourth-regular-e-clock-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-invariant-fourth-zero-formal-third-fourth-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-third-contact 6
+dirk14-m6-two-two-live-bw-twelve-head-headed-five-exterior-reads 6
+dirk14-m6-two-two-live-bw-twelve-head-headed-five-exterior-exclusion 7
+Verified 5 direct mathematical endpoint manifests and all entries.
+Three true fifth quadrature equations: both exact padded resultant products and their gcd verified.
+The degree-eight residual is positive on (-infinity,1/4].
+Both exceptional fifth fibres retain only the existing third label.

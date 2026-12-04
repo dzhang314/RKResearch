@@ -1,0 +1,2 @@
+All 19 coefficient blocks, the single-block pilot, the tensor list, 36 generated integer gates, and their universal collector match exactly.
+58 regenerated source files, ordered name-and-content fingerprint 27394081ec2ef709254244e13e23ce5e5dc860dcf8dd8d39bd5a655a0f399eb8

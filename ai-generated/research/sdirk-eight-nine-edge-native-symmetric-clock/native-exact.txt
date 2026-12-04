@@ -1,0 +1,30 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'RKResearch.Certified.Graded.DepthNine.RegularClock.SymmetricSource.q0Bound' does not depend on any axioms
+'RKResearch.Certified.Graded.DepthNine.RegularClock.SymmetricSource.q0Correct' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.KroneckerSource.four_minor' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.KroneckerSource.four_polar' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.KroneckerSource.original_value' depends on axioms: [propext,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.KroneckerSource.scaledC_value' depends on axioms: [propext,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.SymmetricSource.degrees36' depends on axioms: [propext]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.SymmetricSource.magnitude36' depends on axioms: [propext]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.SymmetricSource.row36' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.KroneckerSource.integral_fits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.KroneckerSource.coefficients_triangle' does not depend on any axioms
+'RKResearch.Certified.Graded.DepthNine.RegularClock.KroneckerSource.scaled_fits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.SymmetricSource.slice_certificates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.SymmetricSource.full_clock_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.original_valuation_clock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

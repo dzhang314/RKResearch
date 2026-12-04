@@ -1,0 +1,2 @@
+early 3: 50 endpoint choices; 23 real model pairs; 44 eighth roots; second-honest determinant signs 21 / 23
+early 6 or 7: 50 octics; 334 real half roots; 624 eighth roots; second-honest determinant signs 288 / 336

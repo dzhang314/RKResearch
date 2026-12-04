@@ -1,0 +1,8 @@
+dirk14-width-twenty-marked-rank-six-zero-pool-projection 7
+dirk14-width-twenty-original-terminal-rank-ingress 7
+dirk14-width-twenty-terminal-one-cubic-normalization 7
+Verified 3 direct mathematical endpoint manifests and all entries.
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-GRADE-SIX.md 1
+Dirty labels, nondirty physical capacity, weighted overlap: [(8, 4, 3), (9, 2, 5), (10, 0, 7)]
+Successive pure grade, prior clean cap, dirty weighted labels, new ghost floor: [(2, 4, 3, 1), (3, 3, 4, 2), (4, 2, 5, 3), (5, 1, 6, 4)]
+Tight nonterminal all-zero-pool cases excluded by the causal projection plus raw count.

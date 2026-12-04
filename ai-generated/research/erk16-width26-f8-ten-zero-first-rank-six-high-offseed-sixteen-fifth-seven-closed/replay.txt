@@ -1,0 +1,1 @@
+Unmasked and masked exact Lobatto checks by degrees 0..5: [(7, 56), (49, 343), (147, 882), (245, 1225), (245, 980), (147, 441)]

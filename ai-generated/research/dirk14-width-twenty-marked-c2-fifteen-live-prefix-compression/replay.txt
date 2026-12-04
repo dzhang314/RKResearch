@@ -1,0 +1,9 @@
+dirk14-width-twenty-marked-c2-fifteen-live-mesh 7
+dirk14-width-nineteen-original-complete-audit 8
+dirk14-degree-six-causal-same-clock-shear 7
+Verified 3 direct mathematical endpoint manifests and all entries.
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-GRADE-SIX.md 1
+First two proper ghost rows: h,Ch or h,Ah give rank two on exact controls.
+Initial two-clock block equality controls: true constant and C(2) sums verified.
+Three or four preceding ghost rows at first proper dirty; no later compression forced.
+Causal graded deletion and original C2 prefix census checks PASS.

@@ -1,0 +1,2 @@
+One p 1009 deg(D) 96 deg(h) 456 W*h equivalent protected[10]; exact quotient/correction; source de2165759c165e225b20088f1cfe5cfe0aa2566f7ed05085cc419b124e584c7a
+Two p 1009 deg(D) 84 deg(h) 400 W*h equivalent protected[10]; exact quotient/correction; source 6e156485643286216e51efc5ac0c31b9c491998a7f60b8983002302f5cee8641

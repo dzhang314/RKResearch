@@ -1,0 +1,8 @@
+Lobatto positive nine-node quadrature through degree 15; determinant of map from scalar parameters to (s,n) [-0.07892208085 +/- 3.53e-12]
+first measured s and others n,m 0.5000000000000 [0.05012100229427 +/- 7.89e-17] [0.9498789977057 +/- 3.01e-14]
+four virtual roots [0.161406860245 +/- 3.69e-13] [0.318441268087 +/- 8.91e-14] [0.681558731913 +/- 8.91e-14] [0.838593139755 +/- 3.69e-13]
+x, physical-scale, fourth and fifth normalized rough clocks [0.466326905194 +/- 4.15e-13] [0.256043764112 +/- 4.92e-13] [-0.266437443301 +/- 3.46e-13] [0.786734055695 +/- 2.25e-13]
+four-variable radius=1e-112 center, norm, Jacobian det [3.59602924e-182 +/- 2.71e-191] [1.06197056e-104 +/- 2.36e-113] [-1118241.13 +/- 4.06e-3]
+physical pole, sixth quadratic discriminant [0.179125667 +/- 4.41e-10] [0.8511787479 +/- 2.03e-11] two fresh physical roots [0.733510737598 +/- 3.91e-13] [0.821735311273 +/- 2.38e-14]
+sixth physical rough clock [0.733510737598 +/- 3.91e-13] 8- and 9-row determinants [-0.000799864460 +/- 3.58e-13] [-0.000149356355 +/- 4.05e-13] clean physical diagonal [0.1187720910 +/- 2.27e-11] all original trees on 10 rows 85
+sixth physical rough clock [0.821735311273 +/- 2.38e-14] 8- and 9-row determinants [-0.00166965755 +/- 3.59e-12] [-0.000311770279 +/- 4.27e-13] clean physical diagonal [0.1187720910 +/- 2.27e-11] all original trees on 10 rows 85

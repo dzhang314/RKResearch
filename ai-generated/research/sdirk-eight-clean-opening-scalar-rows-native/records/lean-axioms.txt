@@ -1,0 +1,9 @@
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.scalar_columns_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.scalar_row_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.actual_scalar_four_minors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

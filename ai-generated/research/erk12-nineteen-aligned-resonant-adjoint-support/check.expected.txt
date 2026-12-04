@@ -1,0 +1,3 @@
+compensated primitive: -X**2*(-X + 2*t)**2*(-X + z)/4
+physical doubled-label gcd: 2*X - 1
+coprime residual resultant: 267234686677728

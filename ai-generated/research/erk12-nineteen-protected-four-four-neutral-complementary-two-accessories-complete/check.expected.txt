@@ -1,0 +1,22 @@
+Three compulsory positive P sites: 20/20 nonzero determinants.
+PASS earlier Q 0 defective Q 1 both physical 4/5 roles, both stage-eleven alternatives
+PASS earlier Q 0 defective Q 2 both physical 4/5 roles, both stage-eleven alternatives
+PASS earlier Q 0 defective Q 3 both physical 4/5 roles, both stage-eleven alternatives
+PASS earlier Q 0 defective Q 4 both physical 4/5 roles, both stage-eleven alternatives
+PASS earlier Q 1 defective Q 0 both physical 4/5 roles, both stage-eleven alternatives
+PASS earlier Q 1 defective Q 2 both physical 4/5 roles, both stage-eleven alternatives
+PASS earlier Q 1 defective Q 3 both physical 4/5 roles, both stage-eleven alternatives
+PASS earlier Q 1 defective Q 4 both physical 4/5 roles, both stage-eleven alternatives
+PASS earlier Q 2 defective Q 0 both physical 4/5 roles, both stage-eleven alternatives
+PASS earlier Q 2 defective Q 1 both physical 4/5 roles, both stage-eleven alternatives
+PASS earlier Q 2 defective Q 3 both physical 4/5 roles, both stage-eleven alternatives
+PASS earlier Q 2 defective Q 4 both physical 4/5 roles, both stage-eleven alternatives
+PASS earlier Q 3 defective Q 0 both physical 4/5 roles, both stage-eleven alternatives
+PASS earlier Q 3 defective Q 1 both physical 4/5 roles, both stage-eleven alternatives
+PASS earlier Q 3 defective Q 2 both physical 4/5 roles, both stage-eleven alternatives
+PASS earlier Q 3 defective Q 4 both physical 4/5 roles, both stage-eleven alternatives
+PASS earlier Q 4 defective Q 0 both physical 4/5 roles, both stage-eleven alternatives
+PASS earlier Q 4 defective Q 1 both physical 4/5 roles, both stage-eleven alternatives
+PASS earlier Q 4 defective Q 2 both physical 4/5 roles, both stage-eleven alternatives
+PASS earlier Q 4 defective Q 3 both physical 4/5 roles, both stage-eleven alternatives
+Stage eleven honest: 40/40; stage eleven raw: 40/40.

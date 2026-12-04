@@ -1,0 +1,8 @@
+module
+
+public import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveConstantColumns
+
+open RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.ArchiveQ0.ExteriorPencil.ConstantColumns
+
+#print axioms constant_normalized
+#print axioms archive_polynomial_cofactor_factor

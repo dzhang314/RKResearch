@@ -1,0 +1,3 @@
+generic maximal minors 15 bidegree (22, 12)
+generic projected minors 14 degree 424 gcd a^104*(a-1)^8
+singular cleared minors 15 degree 40 gcd z^4*(3z-2)^4*(4z-3)^2 up to unit

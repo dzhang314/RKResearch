@@ -1,0 +1,7 @@
+Unmasked and masked exact Lobatto checks by degrees 0..5: [(7, 56), (49, 343), (147, 882), (245, 1225), (245, 980), (147, 441)]
+Live-origin sextic unmasked: 7
+Reflected fixed Lobatto checks by degrees 0..6: [8, 56, 168, 280, 280, 168, 56]
+v=1, e=0: fixed-grid left/right each 42 nonzero
+v=1, e=0: exact degree bounds (84, 84), residue gcd 1
+v=1, e=1: fixed-grid left/right each 105 nonzero
+v=1, e=1: exact degree bounds (210, 231), residue gcd 1

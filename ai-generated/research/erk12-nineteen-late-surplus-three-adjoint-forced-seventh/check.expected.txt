@@ -1,0 +1,3 @@
+doubled-local interpolation slopes: -(2+lambda^2)/3 and (1-lambda^2)/3
+constant obstruction: -1, including lambda=1
+surviving numerical ranks E6..E10: [14, 16, 17, 18, 19]

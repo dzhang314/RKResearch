@@ -1,0 +1,5 @@
+All fourteen scalar moments; five shifted measured sites and six new rough sites, with all eleven rough weights nonzero and eighteen live physical stages.
+A sign-isolated extra inlet parameter pays the full eighth-profile chronology. All 200 original profiles through eight satisfy every ordinary and once-marked moment allowed through order fourteen.
+Seventeen actual through-eighth vectors on the first seventeen rows have determinant in (1.0514e-43,1.0516e-43).
+A real four-row correction preserves the eighth profiles and proves order eleven. All 3047 original elementary weights through order eleven independently cross-check.
+An original order-twelve elementary-weight defect has magnitude in (5.2589e-7,5.2592e-7); this is not an improved upper bound.

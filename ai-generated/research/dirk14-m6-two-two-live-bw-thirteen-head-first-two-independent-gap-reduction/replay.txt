@@ -1,0 +1,17 @@
+dirk14-m6-two-two-live-bw-thirteen-head-fourth-charged-ingress 6
+dirk14-m6-two-two-live-bw-thirteen-head-unit-carrier-exclusion 6
+dirk14-m6-two-two-live-bw-thirteen-head-early-extra-unit-exclusion 6
+dirk14-m6-two-two-live-bw-eleven-head-invariant-fourth-complete 6
+dirk14-m6-two-two-live-bw-eleven-head-complete 6
+dirk14-m6-two-two-live-bw-twelve-head-invariant-fourth-regular-e-clock-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-invariant-fourth-headless-formal-reverse-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-invariant-fourth-saturated-complete 6
+dirk14-m6-two-two-live-bw-twelve-head-invariant-fourth-formal-dependent-gap-moments 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-inverse-no-pure-before-entry 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-retained-raw15-raw14-pure-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-retained-raw15-raw14-interposition 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-retained-raw14-pure-unit-raw13-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-all-weighted-complete-exclusion 6
+Verified 14 direct mathematical endpoint manifests and all entries.
+96 exact sign-flexible pair controls, with 24 independent zero-G pairs and all dependent cancellations.
+Two surviving first-two independent gap geometries; homogeneous, zero-head carrier, and consecutive-five branches covered.

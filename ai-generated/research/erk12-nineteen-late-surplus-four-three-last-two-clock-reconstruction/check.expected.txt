@@ -1,0 +1,3 @@
+interior cardinal weight: 42 r(1-r) D'(r) K(r) = 1 modulo D
+rho-complement cancellations leave (r-c12) M5(r) proportional to r^2 (r-eps)^2 rho'(r)
+three distinct nonzero interpolation data scalars; monic unordered-pair reconstruction

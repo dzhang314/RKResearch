@@ -1,0 +1,7 @@
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-retained-root-tail 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-retained-raw16-complete-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-retained-raw15-complete-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-retained-raw14-complete-exclusion 6
+Verified 4 direct mathematical endpoint manifests and all entries.
+The actual inverse retained-root ordinals 2, 3, 4 are exhausted by the real raw16, raw15, raw14 endpoints.
+No claim about a root at the eliminated pivot, all-three-retained-live case, or an unrestricted stage bound.

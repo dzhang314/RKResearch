@@ -1,0 +1,6 @@
+Exact scalar late cofactor -22004973477929060715463/14513939152965684621000000000 earlier phi 0
+Independent H5 primitive directions; exact old/late rough agreement through the paid grades.
+All 1205 original weights through ten; strict next bush defect 6.3672053688861857e-7
+First two mirror differences at grades 8 9 : -0.323143904818 -1.21290151466e-5
+Blocking only this transmitter changes the unary size 9 weight by -0.775545371563
+Blocking only this transmitter changes the unary size 10 weight by -6.54966817917e-5

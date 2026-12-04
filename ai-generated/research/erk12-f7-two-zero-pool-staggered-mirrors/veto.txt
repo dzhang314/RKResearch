@@ -1,0 +1,1 @@
+Exact short-source ranks, independent primitive masks, cross-tap guards, and both final residuals.

@@ -1,0 +1,1 @@
+fixed-data rank-three determinant [1.139087808e-27 +/- 4.22e-38] complement [6, 8, 11]

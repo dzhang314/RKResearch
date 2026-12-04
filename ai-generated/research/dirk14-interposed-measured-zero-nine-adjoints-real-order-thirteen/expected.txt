@@ -1,0 +1,12 @@
+exact polynomial term counts for discriminant and its quotient, clean minor quotient: (568, 257, 2)
+fifth and four distinct sixth-site options [0.0577318902 +/- 4.56e-11] ['[0.109103301 +/- 4.86e-10]', '[0.202775566 +/- 4.06e-10]', '[0.838443051 +/- 3.44e-11]', '[0.991952027 +/- 4.70e-10]']
+fifth and four distinct sixth-site options [0.841084620 +/- 2.52e-10] ['[0.0583143943 +/- 4.07e-11]', '[0.0601767183 +/- 1.61e-11]', '[0.373983246 +/- 4.38e-10]', '[0.941233941 +/- 3.01e-10]']
+theta,d,contraction displacement and norm [0.950364635 +/- 7.83e-11] [1.02273152 +/- 2.88e-9] [3.63063998e-270 +/- 4.28e-279] [2.02776115e-167 +/- 1.67e-176]
+fifth and sixth reverse rough sites [0.0577318902 +/- 4.56e-11] [0.838443051 +/- 3.44e-11]
+split mass [0.00892857143 +/- 1.44e-12] df,dl [-2.277282631e-5 +/- 4.23e-15] [-5.893305298e-7 +/- 4.26e-17]
+suffix determinant and maximum forbidden coefficient [-2.210816e-25 +/- 4.83e-32] [1.140697e-128 +/- 1.46e-135]
+all original trees through order thirteen 20299 worst outward residual [5.8906873e-128 +/- 2.11e-136]
+size-fourteen residual b^T C^6 A c^6 - 1/98 [-1.307880369e-7 +/- 4.76e-17]
+original V8 rank witness 17 minor [5.9389543e-46 +/- 1.95e-54]
+physical nonzero weights 14 positive, 5 negative
+original V7 dimension 12 minor [3.1061712e-26 +/- 1.06e-34]

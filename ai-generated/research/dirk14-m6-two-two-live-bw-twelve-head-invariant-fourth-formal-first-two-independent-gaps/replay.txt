@@ -1,0 +1,8 @@
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-all-weighted-zero-g-early-gaps 8
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-pure-fifth-exclusion 9
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-raw13-pure-scale-exclusion 8
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-raw13-pure-fifth-fibre 9
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-raw13-pure-curve 8
+Verified 5 direct mathematical endpoint manifests and all entries.
+Marked carrier scale: 36 early G-zero, 72 delayed G-zero and 150 delayed nonzero-G places excluded.
+Marked early nonzero-G scale: all 54 fourth places exclude the undivided fifth read.

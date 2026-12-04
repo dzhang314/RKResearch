@@ -1,0 +1,5 @@
+32 exceptional real entries: exact guards for both measured alternatives
+symbolic Vandermonde and cardinal identities: 4- and 5-node signs verified
+local occupancy: exactly five nonzero d at distinct phases; four nonzero Z
+two early physical peers; break amplitude pinned in both modes; g count one or four
+at each of four nonterminal phases: p B_i - T g_i = omega p times its cardinal cubic at 0

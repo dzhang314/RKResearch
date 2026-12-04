@@ -1,0 +1,3 @@
+constant marker: G566 mod 1051 has z,r,t,x=675,674,347,261; charge 1006,599; genuine rank determinants 619,1010
+constant Q=1 Cauchy pencil: both zero half/double alternatives violate physical count
+remaining 18: the quartic and octic have gcd degree 0 on every choice, whereas a tableau requires degree at least 2

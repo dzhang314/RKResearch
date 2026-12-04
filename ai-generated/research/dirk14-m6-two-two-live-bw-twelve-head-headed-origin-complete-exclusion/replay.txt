@@ -1,0 +1,21 @@
+dirk14-m6-two-two-live-bw-twelve-head-headed-origin-inverse-first-five 6
+dirk14-m6-two-two-live-bw-twelve-head-headed-origin-local-forward-core 6
+dirk14-m6-two-two-live-bw-twelve-head-headed-origin-local-cubic 6
+dirk14-m6-two-two-live-bw-twelve-head-headed-origin-nonlocal-h-literal-pair 6
+dirk14-m6-two-two-live-bw-twelve-head-headed-origin-nonlocal-h-raw-four 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-no-eigenline 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-third-contact 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-inverse-fifth-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-inverse-no-pure-before-entry 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-all-weighted-causal-shear 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-all-weighted-zero-g-early-gaps 8
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-all-weighted-complete-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-isolated-d-complete-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-headed-five-exterior-exclusion 7
+dirk14-m6-two-two-live-bw-escaping-twelve-head-headed-formal-leakage-anomaly 6
+dirk14-m6-two-two-live-bw-escaping-twelve-head-headed-formal-zero-eigen-exclusion 6
+dirk14-m6-two-two-live-bw-gram-formal-clean-profile 6
+dirk14-m6-two-two-live-bw-twelve-head-headed-formal-jacobi-prefix 6
+Verified 18 direct mathematical endpoint manifests and all entries.
+The corrected origin covector has nonzero square charge, the last-only correction, and either silent origin mask.
+Same-clock exterior shear and omission of silent test coordinates preserve the exact triangular commutators.

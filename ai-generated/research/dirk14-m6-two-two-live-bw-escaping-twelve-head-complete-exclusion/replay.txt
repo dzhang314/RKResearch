@@ -1,0 +1,10 @@
+dirk14-m6-two-two-live-bw-escaping-twelve-head-unheaded-formal-complete 5
+dirk14-m6-two-two-live-bw-escaping-true-cube-unsaturated-transfer 6
+dirk14-m6-two-two-live-bw-twelve-head-headed-formal-unheaded-nonzero-carrier-complete 5
+dirk14-m6-two-two-live-bw-twelve-head-headed-formal-unheaded-origin-carrier 6
+dirk14-m6-two-two-live-bw-twelve-head-headed-five-exterior-exclusion 7
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-shared-paired-complete-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-isolated-d-complete-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-headed-origin-complete-exclusion 6
+Verified 8 direct mathematical endpoint manifests and all entries.
+Eight exhaustive scope endpoints: real width19, live M6(2,2), twelve heads, escaping fourth only.

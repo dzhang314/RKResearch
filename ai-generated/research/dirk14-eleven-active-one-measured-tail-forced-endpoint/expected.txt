@@ -1,0 +1,4 @@
+The isolated measured coordinate forces exactly two nonzero real clock distances from the endpoint: (.26072,.26074) or (1.19452,1.19454).
+Each distance determines a unique three-site Gaussian cubic. The independent four-rough-stage mode yields two reduced quartics with nonzero monic resultants, in (-2.557e8,-2.555e8) and (-1.225e-9,-1.223e-9), respectively.
+Exactly one live measured stage among the final five of this rank-seventeen eleven-rough-support chart forces c=1 and an identically zero column; it may be moved to the final physical position.
+No global width, distinct-node endpoint existence, or complete rank-sixteen analysis is asserted.

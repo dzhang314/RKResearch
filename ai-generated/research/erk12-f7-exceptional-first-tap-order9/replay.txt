@@ -1,0 +1,12 @@
+Exact number-field weighted row solve 48 of 52 on 64 equations.
+Original rooted order 1 1
+Original rooted order 2 1
+Original rooted order 3 2
+Original rooted order 4 4
+Original rooted order 5 9
+Original rooted order 6 20
+Original rooted order 7 48
+Original rooted order 8 115
+Original rooted order 9 286
+All 486 rooted conditions through nine exactly in QQ[a]; the neutral rows differ on size nine.
+Original tenth chain defect (display only): -741.332283057

@@ -1,0 +1,5 @@
+QUADRATIC H success 0.2 1.5 0.25 0.6 0.078015480245 0.8025650339361896 0.8025650339361896 0.08250360557678904 rank 5
+cubic interpolation kills the actual D H mixed term; size-five second difference is nonzero
+this fixed phase only cancels both raw output directions at the two clocks e,1
+two-clock echo chain-six coefficient for (1-y): 4534787903200864565111/620587756789029955724400000*x + (-1174862564745568774988639/286711543636531839544672800000)
+only the unavailable unit duplicate kills every size-nine two-leaf unary-child mark

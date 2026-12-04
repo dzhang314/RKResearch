@@ -1,0 +1,8 @@
+dirk14-width-twenty-unmarked-three-masks-rank-two-compensated-fold 7
+dirk14-width-twenty-unmarked-three-masks-rank-two-repeat-grade-nine 7
+dirk14-width-twenty-unmarked-three-masks-regular-pole-weight-coupling 7
+Verified 3 direct mathematical endpoint manifests and all entries.
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-GRADE-SIX.md 1
+ai-generated/lower-bounds/proof-dependencies/dirk_multigrade_confluent_cut_rank_and_weighted_reflection_20261123.md 1
+completed repeat pairs: calibrated 2/3 and exact third/fourth proper primitive ratios
+nonzero third and fourth equations reduce to degree 7, with live-pole heads retained

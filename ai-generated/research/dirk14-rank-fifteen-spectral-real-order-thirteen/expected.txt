@@ -1,0 +1,5 @@
+regular simple spectral inlet and genuine tenth-stage rank-one proportionality; eight-variable center displacement <1e-330, derivative norm <1e-90 on radius 1e-150
+fresh eleventh stage >0.34568; terminal cubic and last-five compatibility: four-variable displacement <1e-100, derivative norm <1e-69 on radius 1e-82
+fifteen distinct individual marks, fourteen positive weights and five negative weights; rough-clock separation >0.00231 and smallest marked mass >1.838e-6
+actual rank V8=15; a known size-nine minor of rank seventeen; all seven scalar and four marked primitive conditions are exact
+ordinary real twenty-stage order thirteen: all 20,299 original tree residuals enclose zero with absolute bound <7.29e-38; size-fourteen defect lies in (3.40780,3.40781)e-10

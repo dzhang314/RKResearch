@@ -1,0 +1,7 @@
+EXACT: 30 quadratic, 102 fixed-factor and 125 mixed-moment gates; products 76, 52, 71 modulo 181
+EXACT: cubic-moment determinant numerator has the stated integer SOS and positive residual 37
+EXACT: 480 homogeneous factor/clock gates, nonzero product 326 modulo 479
+EXACT: N1*L2 - N2*L1 = -9*(r-1)*(r-s)^2, every coefficient
+EXACT: same-clock fifth-grade taps, both coefficients
+EXACT: 120 anchored quadratic-room tests, cleared product 76 modulo 181
+4 large-head fits; both true localized grade budgets verified

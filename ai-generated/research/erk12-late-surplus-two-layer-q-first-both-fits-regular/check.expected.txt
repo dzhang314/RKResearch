@@ -1,0 +1,2 @@
+ninth fit: 1013 t,z,r,x 963 3 4 457 charge 169 268 rank determinants 488 524 20 incompatible reverse grids
+tenth fit: 1009 t,z,r,x 205 384 344 6 charge 731 102 rank determinants 723 383 20 incompatible reverse grids

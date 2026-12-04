@@ -1,0 +1,5 @@
+split prime 653 candidate prefix dimensions 60 40 old-clock quadratic components 120 80
+all degree-18 projections reduce by P^2 Q; full remaining degree 10 has no common root
+split prime 1021 candidate prefix dimensions 60 40 old-clock quadratic components 120 80
+all degree-18 projections reduce by P^2 Q; full remaining degree 10 has no common root
+second distinct model row impossible in both first-model orientations; earlier peer is the donor

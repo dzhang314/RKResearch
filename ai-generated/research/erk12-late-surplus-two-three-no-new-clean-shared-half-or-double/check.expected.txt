@@ -1,0 +1,7 @@
+midpoint prime 107 shared residue 54 six exact factors: V degree 984, valuation 45; both endpoints survive
+  half padded 4-by-128 and 4-by-112 projected degrees 816 936 triple gcd=t^40
+  double padded 4-by-128 and 4-by-112 projected degrees 816 936 triple gcd=t^40
+quartic prime 109 shared residue 71 six exact factors: V degree 984, valuation 45; both endpoints survive
+  half padded 4-by-128 and 4-by-112 projected degrees 815 935 triple gcd=t^40
+  double padded 4-by-128 and 4-by-112 projected degrees 816 936 triple gcd=t^40
+first shared clean at 11 or 12 excluded for the active measured half and double; no unrestricted floor change

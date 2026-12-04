@@ -1,0 +1,12 @@
+dirk14-width-twenty-unmarked-three-masks-rank-two-two-reflected-repeats 7
+dirk14-width-twenty-unmarked-three-masks-live-pole-uniform-ranks 7
+dirk14-width-twenty-unmarked-three-masks-regular-pole-weight-coupling 7
+dirk14-width-twenty-unmarked-three-masks-d5-third-clock-gate 7
+dirk14-width-twenty-unmarked-three-masks-singleton-rank-three-refunded 7
+dirk14-width-twenty-unmarked-forward-core-weighted-coupling 7
+Verified 6 direct mathematical endpoint manifests and all entries.
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-GRADE-SIX.md 1
+ai-generated/lower-bounds/proof-dependencies/dirk_multigrade_confluent_cut_rank_and_weighted_reflection_20261123.md 1
+ai-generated/lower-bounds/proof-dependencies/dirk_grade_five_single_head_refunded_fifth_debut_through_seven_20261123.md 1
+literal terminal scalar calibration and anchored fourth-pivot determinant checked
+signed terminal powers, charged-prefix dimensions, and early split gap checked

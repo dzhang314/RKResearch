@@ -1,0 +1,26 @@
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.quadratic_reflection_parity' depends on axioms: [propext,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.equal_opening_fit_parity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.parity_integer_check' depends on axioms: [propext]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.primitive_parity_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.even_scale_check' depends on axioms: [propext]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.odd_scale_check' depends on axioms: [propext]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.even_parity_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.odd_parity_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.exclude_other_scales' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.actual_front_opening_guards' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.actual_repeated_scale_sign' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

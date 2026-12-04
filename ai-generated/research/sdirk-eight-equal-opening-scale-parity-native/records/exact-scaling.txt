@@ -1,0 +1,5 @@
+primitive rows {'degrees': (7, 6), 'terms': 46, 'L1_bits': 24} {'degrees': (5, 8), 'terms': 49, 'L1_bits': 18} {'degrees': (5, 6), 'terms': 35, 'L1_bits': 16}
+full centered rows {'degrees': (6, 24), 'terms': 122, 'L1_bits': 33} {'degrees': (5, 23), 'terms': 113, 'L1_bits': 31}
+two exact full-to-primitive scales verified
+multipliers {'degrees': (7, 10), 'terms': 66, 'L1_bits': 449} {'degrees': (9, 8), 'terms': 68, 'L1_bits': 455} {'degrees': (9, 10), 'terms': 87, 'L1_bits': 457}
+Lean data SHA256 6196e7b9ee96cd8b37c947eae7fdd9c69b969ed61e9286fbf541e7559dfacf68

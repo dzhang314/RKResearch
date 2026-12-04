@@ -1,0 +1,3 @@
+moment 0: exact norm degree 420, cleared D^50, degree 120
+moment 1: exact norm degree 420, cleared D^50, degree 120
+characteristic-zero remainder gcd is a nonzero constant

@@ -1,0 +1,6 @@
+five-variable interval contraction for the tenth and eleventh stages, terminal positive quadratic branch and seven remaining simple marked roots
+physical stage ten in (.29158293,.29158295), stage eleven in (-.44004517,-.44004515); two independent prefix input triples at stages ten and eleven
+sixteen distinct marked sites; twelve positive and seven negative weights, gap >.02116, minimum individual |bf|>2.599e-14
+all three prescribed anchored primitives globally realized; ranks 9, 12, 14 at sizes six, seven, eight; the extra scalar-annihilating row kills the full size-eight space
+all 7813 original trees through twelve have absolute defect below 6.24e-198; a size-thirteen defect lies in (.00000262234,.00000262235)
+three noncausal entries in the next particular nine-row size-eight adjoint correction are all separated from zero

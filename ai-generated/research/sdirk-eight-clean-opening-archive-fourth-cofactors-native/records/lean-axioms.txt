@@ -1,0 +1,18 @@
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archived_deleted_columns_signed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archived_deleted_columns_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_bilinear_rows_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_clock_cofactor_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.actual_scaled_archive_cofactors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.actual_archive_primitive_fourths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

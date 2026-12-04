@@ -1,0 +1,3 @@
+Lean 4.36.0 serial, default settings
+a992c1ca 3.461s 1796608 KiB exit 0 clean
+a84f65ba 1.911s 1748948 KiB exit 0 six standard-only axiom records

@@ -1,0 +1,12 @@
+module
+
+public import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveFourthCofactors
+
+open RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening
+
+#print axioms archived_deleted_columns_signed
+#print axioms archived_deleted_columns_scale
+#print axioms archive_bilinear_rows_scale
+#print axioms archive_clock_cofactor_scale
+#print axioms actual_scaled_archive_cofactors
+#print axioms actual_archive_primitive_fourths

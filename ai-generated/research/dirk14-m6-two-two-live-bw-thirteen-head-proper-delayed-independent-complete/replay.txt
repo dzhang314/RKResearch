@@ -1,0 +1,10 @@
+dirk14-m6-two-two-live-bw-thirteen-head-first-two-independent-gap-reduction 6
+dirk14-m6-two-two-live-bw-thirteen-head-early-independent-other-root 7
+dirk14-m6-two-two-live-bw-thirteen-head-corrected-origin-complete 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-raw13-pure-fifth-fibre 9
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-raw13-pure-scale-exclusion 8
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-raw13-active-gap 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-all-weighted-zero-g-early-gaps 8
+Verified 7 direct mathematical endpoint manifests and all entries.
+Prime 131: all 12 P12 places have two coprime genuine fifth residual cubics, without any scale equation.
+Prime 131: all 25 F25 places give a genuine linear fifth fibre and two coprime full sextic scale comparisons.

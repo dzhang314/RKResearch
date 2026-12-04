@@ -1,0 +1,2 @@
+Exact normalized stop identities and three rational contrast-hull determinants passed.
+The five- and six-clock exact right-only maximal-minor gcds are both 1.

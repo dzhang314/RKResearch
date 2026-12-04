@@ -1,0 +1,9 @@
+exception z=3/4: determinant degree 27, common gcd a^9
+generic determinant after removing a^9(4z-3)^3: bidegree (18,15)
+projection 1: degree 914, running gcd degree 914
+projection 2: degree 920, running gcd degree 524
+projection 3: degree 926, running gcd degree 524
+projection 4: degree 914, running gcd degree 124
+projection 5: degree 920, running gcd degree 124
+projection 6: degree 926, running gcd degree 124
+generic common projection gcd a^124

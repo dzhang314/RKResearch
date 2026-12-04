@@ -1,0 +1,8 @@
+dirk14-width-twenty-terminal-one-cubic-normalization 7
+dirk14-width-twenty-terminal-one-unmarked-e12-full 7
+dirk14-width-twenty-deficient-twelfth-forces-c2 7
+Verified 3 direct mathematical endpoint manifests and all entries.
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-GRADE-SIX.md 1
+Projected genuine grade-seven through eleven ranks: ((7, 14), (8, 15), (9, 16), (10, 17), (11, 18))
+Only live-count allocation before the pure trace stop: ((4, 14, 8, 4),)
+Two exact clean-lift equations: nonzero endpoint displacement requires a weighted clock-one row.

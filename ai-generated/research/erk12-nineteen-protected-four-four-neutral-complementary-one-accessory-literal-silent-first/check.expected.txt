@@ -1,0 +1,16 @@
+PASS all 20 directed first-score taps
+PASS 01234 exterior signed moment
+PASS 01243 exterior signed moment
+PASS 01423 exterior signed moment
+PASS 02134 exterior signed moment
+PASS 02143 exterior signed moment
+PASS 02314 exterior signed moment
+PASS 02341 exterior signed moment
+PASS 02413 exterior signed moment
+PASS 02431 exterior signed moment
+PASS 04123 exterior signed moment
+PASS 04213 exterior signed moment
+PASS 04231 exterior signed moment
+PASS 40123 exterior signed moment
+PASS 40213 exterior signed moment
+PASS 40231 exterior signed moment

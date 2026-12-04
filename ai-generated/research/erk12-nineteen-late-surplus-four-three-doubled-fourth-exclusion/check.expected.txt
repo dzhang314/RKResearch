@@ -1,0 +1,6 @@
+orbit 0 finite harmonic parameter: projection degrees 44 97 ; forced common degree 24
+orbit 1 finite harmonic parameter: projection degrees 44 97 ; forced common degree 24
+orbit 2 finite harmonic parameter: projection degrees 44 97 ; forced common degree 24
+orbit 3 finite harmonic parameter: projection degrees 44 97 ; forced common degree 24
+quadratic leading-drop: all 20 fixed pairs have full degree 9/14 coprime projections
+Doubled abscissa at 4,5 excluded in both stationary classes.

@@ -1,0 +1,2 @@
+smooth M135 place: 20 ordered half/double choices; zero half and zero double excluded by physical multiplicities
+remaining 18: the quartic and octic have gcd degree 0 on every choice, whereas a tableau requires degree at least 2

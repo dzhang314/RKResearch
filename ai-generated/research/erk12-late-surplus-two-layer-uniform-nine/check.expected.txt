@@ -1,0 +1,3 @@
+Two chronology inlets: local obstruction and full-rank split interpolation verified.
+U-first: ninth-contrast eliminant and positive real factors verified.
+Clean-first: four-site cardinal moments, marked read, double-zero hull and leading term verified.

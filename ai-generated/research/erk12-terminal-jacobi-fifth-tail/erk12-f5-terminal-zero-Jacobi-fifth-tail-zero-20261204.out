@@ -1,0 +1,8 @@
+Quartic continuation root 0.727569870102036219749512899535308727 0.0847451930891865372266094878560248301 0.269376842703293994507302660723147523 0.764381561846110431365250515949228054 0.784482826821814842934422306140738289 -1.2328073525544797658986414693398176
+Six-variable fixed-derivative contraction certified.
+Other first mark D3 B H remains nonzero in (1.07905e-6,1.07907e-6).
+Exact fifth tail gate and actual D5(V)=0. After D5(H) repair the (independent) D5(EJK) lies in (-2.42459e-5,-2.42458e-5).
+Full literal D0…D4 and N; all three 5+6 mixed directions paid.
+All 99 full original 5+no-size-five-grandchild-6 order-twelve roots verified, including the actual single-error marks.
+Actual 1205 original weights through ten; first failure size eleven (95, ((), (), (), (((), (), (), (), ()),))) [0.00004532043257394958007723041666
+All 180 literal size-five by size-six primitive-error products are zero.

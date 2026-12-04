@@ -1,0 +1,15 @@
+'RKResearch.Certified.IntegerPolyRootReplay.Kronecker.value_substitute' depends on axioms: [propext]
+'RKResearch.Certified.IntegerPolyRootReplay.Kronecker.bound_substitute' depends on axioms: [propext]
+'RKResearch.Certified.IntegerPolyRootReplay.Kronecker.map_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.IntegerPolyRootReplay.Kronecker.second_congr' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.IntegerPolyRootReplay.Kronecker.horner_degree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.IntegerPolyRootReplay.Kronecker.value_degree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.IntegerPolyRootReplay.Kronecker.of_check' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

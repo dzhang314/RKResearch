@@ -1,0 +1,12 @@
+Lean 4.36.0 worker proof receipt. New sources checked in bounded serial leases.
+All 51 numeric blocks passed with default heartbeat and scoped maximum recursion depth 4096.
+Parts 000–003: 48.771 seconds total.
+Parts 004–010: 124.298 seconds total, maximum source time 22.625 seconds.
+Parts 011–020: 155.355 seconds total.
+Parts 021–032: 132.369 seconds total, maximum peak 2,068,692 KiB.
+Parts 033–044: 148.727 seconds total.
+Parts 045–050 and payment, actual endpoint, and audit: 90.907 seconds total.
+All numerical batches and final sources together: 700.427 seconds, excluding earlier structural builds.
+Read-only re-generation reproduced all deterministic Lean data and gate sources byte-for-byte.
+Independent root cold replay is a separate step.
+Audit: 22 declarations, including one axiom-free; all others only allowed standard axioms.

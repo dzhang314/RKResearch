@@ -1,0 +1,2 @@
+Each of 210 ordered distinct proper triples: third-live determinant has exact degree two mod 103.
+Thus at most 420 algebraic repeated-clock candidates across the triples.

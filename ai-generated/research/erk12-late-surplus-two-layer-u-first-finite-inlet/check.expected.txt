@@ -1,0 +1,3 @@
+Independent tenth peer: the dirty-hull-free linear eliminant gives the original quartic.
+Fourth dirty / clean contrast at stage ten supplies the next independent input.
+Quadratic clock branch: physical relay slope -2/3, constant quartic, gcd 1 at a potential origin pair.

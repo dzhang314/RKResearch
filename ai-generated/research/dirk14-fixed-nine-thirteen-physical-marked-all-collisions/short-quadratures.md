@@ -1,0 +1,21 @@
+# The short rules needed for thirteen distinct marked sites
+
+Here U, $\sigma$, and M are as in (2)–(3) of the [main proof](README.md). The possible sites of M are old $0,s$ and $r-2$ new sites. By an effective new site we mean a nonzero $b_iU(c_i)$. A padded node polynomial can always include the two old sites as potential sites even when one weight is zero.
+
+**Two or three retained old T-rows.** With $r=2$, (3) at $q=x(x-s)^2U$ has positive integral of $x(x-s)^2U^2$ and zero quadrature. If $r=3$ the potential rule uses $0,s$ and a third point t. It follows that $(x-t)U$ is orthogonal to all powers through degree five for the weight $x(x-s)$. The [fixed sextic certificate](../dirk14-fixed-nine-all-eleven-distinct-physical-marked/README.md) shows this nonzero polynomial is a multiple of the unique monic signed orthogonal sextic J, with six distinct real roots. Hence U is a multiple of one of the six degree-five divisors of J. At any three retained old sites the columns $f_i,c_if_i,U(c_i)$ would be dependent because $\sigma$ is linear or constant. All sixty minors are nonzero. This also rules out three potential sites including both anchors when more than three old interpolation values are available.
+
+If $r=4$ and $U(0)=0$, omit the ineffective origin from (3) and write $U=xP$. The other possible sites are s and two new sites with monic hull Q. Then $PQ$ is a multiple of the same J by six moments. For $U(s)=0$ use $U=(x-s)P$ and keep 0 instead. Thus U is x or $x-s$ times one of the fifteen quartic divisors of J, up to scale. All $150+150$ corresponding three-point minors are nonzero.
+
+**Five interpolation values with four sites including both anchors.** This covers either $r=5$ with an ineffective new site or a coincidence among the five M-sites, or $r=4$ if the omitted old value also fits (2). Write Q for the monic quadratic hull of the non-anchor sites, after padding if needed. With $F=UQ$, relation (3) gives the three-dimensional space
+$$
+ E\coloneqq\left\{F:\deg F\le7,\quad
+ \int_0^1x(x-s)F(x)x^j\,dx=0\ (0\le j\le4)\right\}.
+ \tag{5}
+$$
+The original five-by-five moment matrix on degrees zero through four is nonsingular. An explicit basis of E is formed by subtracting a polynomial of degree at most four from each of $x^5,x^6,x^7$ to impose its five moments.
+
+For $F\in E$, interpolate a quartic S at all five original T-abscissae to the data $F(c_i)/f_i$. If there were a solution, $S=\sigma Q$ has degree at most three, so the leading coefficient of the interpolant vanishes. This cuts E to a two-dimensional space, as a checked pivot shows. On this pencil one has $\sigma F=US$. Equating coefficients through degree eight gives a nine-by-eight homogeneous linear system with columns $F,xF,-S,-xS,\ldots,-x^5S$. Its nonzero unknown comprises the coefficients of $\sigma$ and U. Therefore all nine maximal minors must vanish at one nonzero point of the pencil. But they are nine homogeneous forms of degree eight in two variables and span that entire space: their nine-by-nine evaluation matrix has determinant in $(-2.785,-2.784)\times10^{-42}$. A projective common zero is impossible, including the point at infinity or a drop in the degrees of U or $\sigma$.
+
+**Five old values with an ineffective origin.** If $r=5$ then $U(s)\ne0$ because stage 5 at s belongs to R. If instead $U(0)=0$, write $U=xP$. Relation (3) uses only s and three new sites with monic cubic hull Q. Now $F=PQ$ is still in E. The quartic S interpolated to $c_iF(c_i)/f_i$ must be $\sigma Q$. The identity $\sigma F=PS$ gives nine equations with seven unknowns, represented by the columns $F,xF,-S,-xS,\ldots,-x^4S$. Its 36 maximal minors would vanish at one common nonzero point of E. They span all 36 homogeneous forms of degree seven in three variables: their 36-by-36 evaluation determinant lies in $(1.643,1.645)\times10^{34}$. This is again a projective exclusion, not a numerical fit.
+
+Both evaluation matrices also pass independent midpoint-inverse interval residual bounds below $10^{-70}$. These conclusions use only the five physical old f-values, not any late row. Together these checks prove all r new/anchored coordinate claims used in the last rank argument of the [main proof](README.md).

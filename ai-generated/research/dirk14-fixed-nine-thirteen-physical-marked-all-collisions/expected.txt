@@ -1,0 +1,4 @@
+All 60 quintic and 150+150 anchored quartic-divisor interpolation minors exclude a fit by a linear denominator at any three specified old sites.
+Five original values: nine binary degree-eight maximal minors are independent, determinant in (-2.785e-42,-2.784e-42); thirty-six ternary degree-seven maximal minors are independent, determinant in (1.643e34,1.645e34). Both inverse residuals are below 1e-70.
+All 95 small-label scalar Hankel determinants have magnitude greater than 4.32e-23; all 60 three-productive-triple configurations were included before deduplication.
+No order-fourteen completion of the nine fixed rows has exactly thirteen individually nonzero b_i f_i, with or without coincident clocks. This is not an unrestricted stage bound.

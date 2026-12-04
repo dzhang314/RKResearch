@@ -1,0 +1,4 @@
+off-double live square: w=pi at every nonzero g
+half-clock cubic leading coefficient: 20
+half clocks, four-score tuples, five-score tuples: 50 100 200
+latest possible original off-double fixed zero-g witness: 11

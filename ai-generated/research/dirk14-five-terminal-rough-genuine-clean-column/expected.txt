@@ -1,0 +1,5 @@
+quartic is irreducible; two real embeddings
+w h v [1.08152921982 +/- 3.85e-12] [-1.86351154398 +/- 5.58e-14] [1.13861127395 +/- 3.90e-12]
+w h v [1.17141793590 +/- 3.91e-12] [-0.908376711437 +/- 2.17e-13] [0.984310163832 +/- 1.30e-13]
+rational four rough sites 1/10 1/2 1267100/1322207 1
+all 49 physical column tests and both additional clean tests exact in the quotient field

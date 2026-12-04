@@ -1,0 +1,9 @@
+dirk14-width-twenty-marked-c2-fifteen-live-mesh 7
+dirk14-width-twenty-marked-c2-fifteen-live-prefix-compression 7
+Verified 2 direct mathematical endpoint manifests and all entries.
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-GRADE-SIX.md 1
+Exact four-clock determinant and symmetric residual of degree ≤2 verified.
+Only normalized distinct exceptional triple: 1/2 and (5±√5)/20.
+Fourth and fifth explicit; at most three fifth-clock roots conditional on the first four.
+Fifth-rank-three one-cut read: at least one of fourth and fifth dirty diagonals vanishes.
+Marked C2 n=15 finite proper-prefix checks PASS.

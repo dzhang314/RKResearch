@@ -1,0 +1,7 @@
+sym normalized degrees [3, 3, 3, 3, 5, 3]
+norm degree 16 terms 405
+genuine H6 state pair cannot both have degree below the highest mode
+exact rational chronological H7 sieve: first three original donors are roots of
+66*t**4 - 132*t**3 + 84*t**2 - 18*t + 1
+the exact primary H6 fit is then singular and incompatible (contradictory Cramer minor)
+no ordinary real order12 in the specified moving honest-half state-lift architecture

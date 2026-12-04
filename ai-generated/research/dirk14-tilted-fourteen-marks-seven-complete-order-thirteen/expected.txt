@@ -1,0 +1,4 @@
+orders 20299 [2.1363523e-100 +/- 1.35e-109] size 14 [3.9972109e-9 +/- 1.60e-18]
+actual rank V8=16, physical 16-by-16 minor [-2.5515604e-42 +/- 4.37e-51] terminal seven-row minor [1.8031903e-22 +/- 3.32e-30]
+fourteen distinct nonzero rough marks; five genuinely measured unmarked sites; thirteen positive, six negative, one zero output weight
+all eleven primitive constraints and seven complete physical adjoints; two real contractions; no stage upper/lower bound changed

@@ -1,0 +1,3 @@
+original two moment rows, determinant and coefficient cross-ratio checked symbolically
+stage-12/13/14 commutator identities checked before/after the proved zero coefficient
+all eight strict three-stage zero patterns checked: 1 antichain, 2 chains, 4 reorderable separate-receiver patterns, 1 two-predecessor pattern

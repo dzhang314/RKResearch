@@ -1,0 +1,5 @@
+pin dirk14-width-twenty-rank-nineteen-reverse-core-four-exclusion 26b465e467fa65843da734566f485aad8ce58dc9cf92af297861d7dfbb013280
+pin dirk14-width-twenty-unmarked-forward-core-weighted-coupling 457489504517f2d5572979e991c4ee3bddf6a7ea7ff3498710c94b919789311a
+two-primitive determinants: 24 and 120
+affine common-root refund: rank at most one
+causal same-clock weighted origin: nonzero retained head

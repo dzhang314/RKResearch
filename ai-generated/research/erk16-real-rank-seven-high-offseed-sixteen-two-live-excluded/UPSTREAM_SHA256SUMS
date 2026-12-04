@@ -1,3 +1,5 @@
+d7b2b4a3d7623157218d8f07d7f469ba2b26782bae44d845bef0f6c16ff48e2d  ai-generated/research/erk16-real-rank-seven-high-offseed-saturated-support-excluded/README.md
+fbeb5234b78af5fdaf908b19ee6b234d353364cec29b0484623e99acaa80c49a  ai-generated/research/erk16-real-rank-seven-high-offseed-saturated-support-excluded/SHA256SUMS
 9ec573753b67cc9f6498b045a6da5b63e5c73ca71f893d4d2e21487dac2b19d8  ai-generated/research/erk16-real-rank-seven-high-offseed-sixteen-two-live-invisible-seventh-excluded/README.md
 9fc9d30633acd56c67a531cd5b0687e01f3e1728c6fe00e266ef3762b0b46184  ai-generated/research/erk16-real-rank-seven-high-offseed-sixteen-two-live-invisible-seventh-excluded/RESULTS.txt
 b93653fb22bd4a0d16a3c86458758d3545f6b056b88cfb7e29820191d0293221  ai-generated/research/erk16-real-rank-seven-high-offseed-sixteen-two-live-invisible-seventh-excluded/SHA256SUMS
@@ -19,8 +21,20 @@ c4334f1d94823bb77e1ae2253a929189c7d1aac2bda8a56b4772fb3271940088  ai-generated/r
 16aa9920520cf3c2a0e31b3e2de07e6f2f5f9ddaf6bf4b326f838e8df8ea189b  ai-generated/research/erk16-width26-f8-ten-zero-first-rank-six-high-eighteen-seed-only-quartic/SHA256SUMS
 b4b732ae902d7d60c21f22820314ce4fe7bfb4ffada5704648a3c59bc7927689  ai-generated/research/erk16-width26-f8-ten-zero-first-rank-six-high-eighteen-seed-only-quartic/replay.py
 3511c716dea31d7b814d92854375076559854a0fb682d09c054352d057ecb8b6  ai-generated/research/erk16-width26-f8-ten-zero-first-rank-six-high-eighteen-seed-only-quartic/replay.txt
+410a4553f5e94c36860b5ee24780337455b144850fccc7a35c991f934096d352  ai-generated/research/erk16-width26-f8-ten-zero-first-rank-six-high-eighteen-seed-only-quintic-endpoints/README.md
+1591d75bd48e8fa7b10f0ee1acc6634b21ffa59e3d8f3a4622f36edde31dc42e  ai-generated/research/erk16-width26-f8-ten-zero-first-rank-six-high-eighteen-seed-only-quintic-endpoints/SHA256SUMS
+23ab12f2acfa563af8ae0324929545423f79cef0980548cbc1a9efc409c234a2  ai-generated/research/erk16-width26-f8-ten-zero-first-rank-six-high-eighteen-seed-only-quintic-endpoints/replay.py
+a9be248948d712832b1325a65f0cb367dba2bff85b446b1b1a9854b5b861f14c  ai-generated/research/erk16-width26-f8-ten-zero-first-rank-six-high-eighteen-seed-only-quintic-endpoints/replay.txt
 6d25f7b65fe05a0e6bab5c9c3ab4d8b23baaab1b77ad998b0805fa69df4ff700  ai-generated/research/erk16-width26-f8-ten-zero-first-rank-six-high-eighteen-seed-only-saturation/README.md
 3cc31f6b6943baea305b663e5a5a13c583e1e5b80b4634e289a7cce40a491314  ai-generated/research/erk16-width26-f8-ten-zero-first-rank-six-high-eighteen-seed-only-saturation/SHA256SUMS
 ed4d53c4193739dff643ef08bbae3dc5b19057a614c5507003b4e47430d740ef  ai-generated/research/erk16-width26-f8-ten-zero-first-rank-six-high-eighteen-seed-only-saturation/replay.txt
 644e561b7f34dfaddd08dd442926c3018856c382b2dab82e104cb22e37992706  ai-generated/research/erk16-width26-f8-ten-zero-first-rank-six-high-eighteen-seed-only-saturation/replay_fixed.py
 c5d0be069efc9f4427ef11bb86355eaf1a28960b7678ae41f11c55ad0a77cb20  ai-generated/research/erk16-width26-f8-ten-zero-first-rank-six-high-eighteen-seed-only-saturation/replay_modular.py
+66d193b9536375f1b306c174fc624fb54f55b718b11574f6889224cd33fa3d65  ai-generated/research/erk16-width26-f8-ten-zero-first-rank-six-high-offseed-seventeen-invisible-jacobi-pivot/README.md
+fdc81c9f2eb08c204e229ef85f150526c4d54fba444c33d55fea0d7f149b9e47  ai-generated/research/erk16-width26-f8-ten-zero-first-rank-six-high-offseed-seventeen-invisible-jacobi-pivot/SHA256SUMS
+fa127a0cdbb1c7af287d03f20b4ae51c4ae90d42d43d94239e2d7adbd6912e74  ai-generated/research/erk16-width26-f8-ten-zero-first-rank-six-high-offseed-seventeen-invisible-jacobi-pivot/replay.py
+aa3225289bb4438c4c022aa20f2cfb9f3039dab3599234a1a8fd11ee0e1a9b9e  ai-generated/research/erk16-width26-f8-ten-zero-first-rank-six-high-offseed-seventeen-invisible-jacobi-pivot/replay.txt
+08b56106675c076ce3e9dbef336888a495d89c2bf2b52df937f0e08efac4bedf  ai-generated/research/erk16-width26-f8-ten-zero-first-rank-six-high-offseed-seventeen-quintic-closed/README.md
+4499c68300a400f6e0c4313d028fe07fe3a97b02f0fb240d5fc2301baa6a1d8d  ai-generated/research/erk16-width26-f8-ten-zero-first-rank-six-high-offseed-seventeen-quintic-closed/SHA256SUMS
+3f81e5f26897b56df84468d9953fbd5159f3d00759d4e12d4eed82da9f8a3b59  ai-generated/research/erk16-width26-f8-ten-zero-first-rank-six-high-offseed-seventeen-quintic-closed/replay.py
+e892be2d87aae16750889260c9914eb47aac057a800a9acfd8963fd88c8e3be8  ai-generated/research/erk16-width26-f8-ten-zero-first-rank-six-high-offseed-seventeen-quintic-closed/replay.txt

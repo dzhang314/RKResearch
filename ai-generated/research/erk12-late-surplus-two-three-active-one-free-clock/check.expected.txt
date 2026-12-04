@@ -1,0 +1,3 @@
+six quartic degrees: fixed reciprocal partner has scaled value zero; the other partner has real part less than one
+shared weighted residue gives nu*kappa as a linear functional of T(xi) and H-prime(xi), with the fixed Lobatto correction
+fixed-half cubic: reciprocal determines the omitted root rationally; two nonzero measured head pools fix a loose root

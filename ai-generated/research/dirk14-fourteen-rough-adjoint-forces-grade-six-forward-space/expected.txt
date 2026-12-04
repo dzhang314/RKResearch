@@ -1,0 +1,4 @@
+case 0 genuine degree-three row coefficient [0.026565496791161 +/- 4.87e-16] genuine inverse-pole coefficient at cost six [-0.0026526074452247 +/- 1.36e-17]
+weighted restriction determinant [-1.943695030658e-44 +/- 2.66e-57] four cubic mark columns determinant [4.826038004215e-10 +/- 4.42e-24] weighted nonorigin coordinates 18 test rank 14 nullity 4
+case 1 genuine degree-three row coefficient [0.031391153670200 +/- 5.04e-17] genuine inverse-pole coefficient at cost six [0.0024261821765019 +/- 8.64e-18]
+weighted restriction determinant [-6.666441136400e-45 +/- 4.00e-58] four cubic mark columns determinant [2.864300525289e-8 +/- 2.21e-21] weighted nonorigin coordinates 18 test rank 14 nullity 4

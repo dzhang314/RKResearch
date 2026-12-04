@@ -17,7 +17,7 @@ The table lists ERK / DIRK / strict SDIRK for each order. Rings are nonzero comm
 | 11 | 17 / 13 / 18 | 17 / 13 / 18 | 17 / 13 / 18 |
 | 12 | 18 / 15 / 21 | 18 / 15 / 21 | **19** / 15 / 21 |
 | 13 | 20 / 17 / 25 | 20 / **18** / 25 | 20 / **18** / 25 |
-| 14 | 21 / 19 / 28 | 21 / 19 / 28 | 21 / 19 / 28 |
+| 14 | 21 / 19 / 28 | 21 / 19 / 28 | 21 / **20** / 28 |
 | 15 | 23 / 20 / 32 | 23 / 21 / 32 | 23 / 21 / 32 |
 | 16 | **25** / 21 / 36 | 25 / 22 / 36 | 25 / 22 / 36 |
 | 17 | 27 / 23 / 41 | 27 / 24 / 41 | 27 / 24 / 41 |
@@ -45,6 +45,7 @@ Every real statement in the last column transfers by real-closed-field theory: f
 - [Rational DIRK order ten](../research/causal-profile-reduction/dirk-order10-rational-lower-twelve.md): at least 12 stages over the rationals and every commutative coefficient ring embedded in them. The real minimum is exactly 11, so neither of the two field columns changes. The full rational lower-bound proof includes mathematical steps that are not yet formalized in Lean.
 - [Unrestricted DIRK order thirteen](../research/dirk13-real-eighteen-lower/README.md): at least 18 stages over the reals and every ordered field, by exact signed chronology. The [all-tests audit](../research/dirk13-characteristic-zero-eighteen-lower/README.md) extends this to every characteristic-zero field and nonzero commutative ring of characteristic zero. The all-characteristics arbitrary-ring floor remains 17.
 - [Paid DIRK grade-six argument](paid-beta/DIRK-PAID-GRADE-SIX.md): raises the arbitrary-ring lower bound by one for every order from 12 onward, matching the characteristic-zero entries at 12 and 13.
+- [Order-fourteen DIRK over ordered fields](../research/dirk14-coefficient-domains/README.md): at least 20 stages by transfer of the real written proof. The lower bound over unordered characteristic-zero fields and arbitrary commutative rings remains 19.
 - [Paid DIRK order-fourteen proof](paid-beta/DIRK-PAID-ORDER-FOURTEEN.md): 19 stages over every nonzero commutative unital ring. The proof uses physical stage order and the two previously checked ERK norms.
 - [Paid DIRK proof at orders 18 and 19](paid-beta/DIRK-PAID-ORDERS-EIGHTEEN-NINETEEN.md): 25 and 27 stages over every nonzero commutative unital ring, matching the characteristic-zero floors.
 - [Paid DIRK order-twenty proof](paid-beta/DIRK-PAID-ORDER-TWENTY.md): 28 stages over every nonzero commutative unital ring. The proof combines the flat-band theorem with chronological separation on the first two off-support receivers.

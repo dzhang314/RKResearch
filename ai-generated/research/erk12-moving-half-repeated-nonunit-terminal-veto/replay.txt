@@ -1,0 +1,10 @@
+original short-child cumulative span through 6 dimension 2
+original short-child cumulative span through 7 dimension 4
+original short-child cumulative span through 8 dimension 5
+original short-child cumulative span through 9 dimension 6
+original short-child cumulative span through 10 dimension 7
+original short-child cumulative span through 11 dimension 8
+Gaussian functional, nonzero quartic state, forced scalar error, and t exclusion
+H11 span and coprime consequences for a faster half contact
+exact repeated-terminal zeroth residuals and first-clock cubic 1/294 1/882 X*(2*X - 1)*(4*X - 1)/882
+exact front graph rank through size five 9

@@ -1,0 +1,6 @@
+dirk14-width-twenty-marked-c2-live-fifth-rank-dispatch 7
+dirk14-width-twenty-marked-c2-thirteen-live-two-clean-missing-mask-single-cut 7
+dirk14-width-twenty-marked-c2-thirteen-live-two-clean-missing-mask-complete 7
+dirk14-width-twenty-marked-c2-fourteen-live-two-clean-five-before 7
+Verified 4 direct mathematical endpoint manifests and all entries.
+Fixed three-donor affine-primitive and four-donor constant-primitive cases excluded.

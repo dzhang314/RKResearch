@@ -1,0 +1,7 @@
+dirk14-width-nineteen-full-eleven-dispatch 8
+dirk14-m6-two-two-live-bw-escaping-twelve-head-complete-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-invariant-fourth-saturated-complete 6
+dirk14-m5-one-reverse-invariant-visible-exclusion 6
+Verified 4 direct mathematical endpoint manifests and all entries.
+The true outgoing rank is two at grade four: nonzero signed two-label primitive determinant.
+The exhaustive original fourth split has only escaping or saturated invariant branches; both pinned.

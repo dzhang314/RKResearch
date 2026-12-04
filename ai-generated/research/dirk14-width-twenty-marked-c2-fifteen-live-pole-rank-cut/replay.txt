@@ -1,0 +1,10 @@
+dirk14-width-twenty-marked-c2-fifteen-square-pairing 7
+dirk14-width-twenty-marked-c2-fifteen-clean-physical-chronology 7
+dirk14-width-twenty-marked-c2-lobatto-clean-axis-support 7
+dirk14-width-twenty-marked-c2-core-coupling-lobatto 7
+Verified 4 direct mathematical endpoint manifests and all entries.
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-GRADE-SIX.md 1
+all invariant ranks: literal varying-pole count and perfect pooled budget exact
+three local values: nonzero quadratic class on the invariant annihilator
+two nonsilent local values: exact nonzero quadratic class on the pooled head
+rank cut with paid reflected nonplateau gives 16, 17, 18

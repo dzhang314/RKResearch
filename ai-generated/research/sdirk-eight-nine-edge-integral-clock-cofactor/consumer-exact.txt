@@ -1,0 +1,19 @@
+'RKResearch.Certified.Graded.DepthEight.MarkedCell.cellEmpty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.DepthEight.MarkedCell.cellC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.DepthEight.MarkedCell.cellCC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.DepthEight.MarkedCell.cellCCC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.nativeMass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.nativeClock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.nativeStrict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.reflected_mul' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.shifted_mul' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.scaled_gates' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.original_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

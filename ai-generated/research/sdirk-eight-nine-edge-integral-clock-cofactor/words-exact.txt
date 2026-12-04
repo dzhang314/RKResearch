@@ -1,0 +1,1 @@
+Four previously absent literal cells: empty, C, CC, CCC. Sixteen word models and four bicubics; twelve generated proof sources.

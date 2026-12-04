@@ -1,0 +1,2 @@
+All 15 complete normalized word polynomials, including empty, C, CC, CCC, match independent divided-power coefficients after the common factor 4.
+All 27 mass/clock/strict stencil entries and the three signed reflected rows agree, without using an actual-tableau scalar denominator.

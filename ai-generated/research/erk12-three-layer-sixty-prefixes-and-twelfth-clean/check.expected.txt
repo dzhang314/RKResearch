@@ -1,0 +1,3 @@
+Exact primitive degree-228 factor matched; it has 60 distinct real roots.
+Every small algebraic/rational fibre fails. At the degree-228 place (101,29) only (s,x,t)=(72,35,16) survives.
+The marker is nonconstant and coprime to F. Both eleventh-clock residues give full F7 evaluations, with determinants 55 and 81.

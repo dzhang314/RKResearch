@@ -1,0 +1,5 @@
+11-component true zero: displacement <7.33e-241, contraction <8.71e-69 on radius 1e-110, center Jacobian determinant in (1.94,1.95)e-16
+kappa in (.00187180,.00187182), leading L in (5024.46,5024.47), 16 distinct nonzero marks, gap >.024, individual |bf|>7.76e-16; weights 13 positive, 6 negative
+actual V6,V7,V8 ranks 9,12,16; ten forward moment requirements on three extensions, d3 and marked first adjoint are quadratic marked rows; terminal four-site gate exact
+all 7813 original conditions through 12: absolute enclosures <2.41e-53; explicit size-13 residual in (.0000283101,.0000283102)
+six nonzero forbidden entries remain in the advertised eight-row fresh-column correction; not an order-13 or order-14 tableau

@@ -1,0 +1,9 @@
+dirk14-width-twenty-unmarked-three-masks-rank-two-all-grade-nine-folds 7
+dirk14-width-twenty-unmarked-three-masks-rank-two-fold-suffix 7
+dirk14-width-twenty-unmarked-three-masks-live-pole-uniform-ranks 7
+dirk14-width-twenty-unmarked-three-masks-regular-pole-weight-coupling 7
+Verified 4 direct mathematical endpoint manifests and all entries.
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-GRADE-SIX.md 1
+ai-generated/lower-bounds/proof-dependencies/dirk_multigrade_confluent_cut_rank_and_weighted_reflection_20261123.md 1
+actual retained weight test and the cubic correction numerator leading moment exact
+causal degree-four rows have at most five weighted labels; unchanged products separate the correction modes

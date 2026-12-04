@@ -1,0 +1,8 @@
+cleared fifth-stage discriminant, exact tower: 61 distinct rational inputs; polynomial degree <=46
+geometry [0.33333333333333 +/- 3.34e-15] [0.66666666666667 +/- 3.34e-15] [1.1481611727427 +/- 3.12e-14] [-0.00019770156311264 +/- 4.81e-18] [0.42254838816275 +/- 1.63e-16] [0.64130307868333 +/- 1.16e-15] [1.5234577654332 +/- 2.28e-14] real contraction [1.550616114e-11 +/- 2.08e-21]
+four real virtual and three new measured clocks [0.0658815103053 +/- 2.43e-14] [0.211226255729 +/- 3.59e-13] [0.507663233822 +/- 4.07e-13] [0.559793213764 +/- 9.26e-14] [0.435240779865 +/- 8.26e-14] [0.788655311575 +/- 1.33e-13] [0.934099267462 +/- 1.74e-13]
+true ninth, marked self, tenth forward determinant [0.4332336074258 +/- 1.77e-15] [0.08797374952 +/- 2.15e-12] [-2.127783717e-16 +/- 3.08e-26]
+13 rough + 5 measured + 2 hidden, complete seven actual adjoints, g coefficient [-4.744596 +/- 2.21e-7]
+extra projection, donor and reverse determinants [8.070093156e-21 +/- 3.25e-31] [-8.903724233e-31 +/- 3.25e-42]
+genuine nonmultiple of f in the size-seven space, normalized residue numerator at the pole [-0.429207194500 +/- 6.27e-14]
+actual original trees 12 7813 [7.61731728e-74 +/- 1.41e-83] next separated 5900 ((), (), (), (), (), ((), (), (), (), (), ())) [5.48379177151e-7 +/- 4.39e-19]

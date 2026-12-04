@@ -1,0 +1,10 @@
+Full degrees: 210 210 ; left/right gcd degree: 0
+Squarefree right irreducible factor degrees: [1, 1, 1, 5, 5, 197]
+Factor degree, moving root partition, factors of U, remainder degree:
+1 (1, 1, 1, 5) 2 1
+1 (1, 2, 2, 3) 1 1
+1 (1, 2, 5) 1 1
+5 (1, 1, 1, 1, 4) 2 1
+5 (1, 2, 2, 3) 1 1
+197 (1, 1, 1, 1, 1, 1, 2) 2 1
+Exactly one normalized right stop per parameter; gcd(U, forward remainder)=1 in all six fields.

@@ -1,0 +1,11 @@
+module
+
+import RKCert.ReviewedNative.IntegralWordPolynomialDegree
+import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveI3SamplePilot
+
+#print axioms RKResearch.Certified.Graded.IntegralWord.wordDegree_append
+#print axioms RKResearch.Certified.Graded.IntegralWord.flow_natDegree_le
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.G1Samples.archive_i3_scalar_exact
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.G1Samples.receipt_i3_scalar_exact
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.G1Samples.incidence_eval_eq_of_chunk
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.G1Samples.incidence_first_eight

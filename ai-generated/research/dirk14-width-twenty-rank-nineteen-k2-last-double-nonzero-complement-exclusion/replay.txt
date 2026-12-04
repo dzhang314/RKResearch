@@ -1,0 +1,6 @@
+pin dirk14-width-twenty-rank-nineteen-k2-rank-three-clock-dispatch 14bb3ba1dfdcb8b8e704eecbd76f367218ca75470c031f301078942bdf221890
+pin dirk14-width-twenty-rank-nineteen-k2-complement-first-three 99865ff3dea97077b64590f222ffa8e439db67683e8e956d31ae37f17aedb2cb
+pin dirk14-width-twenty-rank-nineteen-local-terminal-singleton-split 5bf07448635c4da5f4f4a130d37ed7d94a5b1d691b10f118c36c9d4aebc045fa
+unanchored Gaussian primitive matrix: all 105 ordered roles nonzero
+retained weighted origin and later-repeat firstness controls checked
+fourth comparison units: 105 linear and 210 entire quadratic-algebra roles pass

@@ -1,0 +1,4 @@
+Actual size-five cofactor minors on (0,2,5) and (0,2,7): coprime affine, so rank three for every q.
+Actual size-six bush: five-site cofactor quartic is independent of q and nonzero in the prefix field.
+Constant q_2: the literal sixth-row numerators for size-six columns 0 and 7 are q-free quartics.
+Exact residue (167,70,117): quartics [-20,63,-6,-63,39] and [20,40,-22,-42,63]; resultant 128.

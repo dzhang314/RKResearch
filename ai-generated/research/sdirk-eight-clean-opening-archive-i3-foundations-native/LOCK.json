@@ -1,0 +1,87 @@
+{
+  "audit_with_proof_objects": [
+    10555,
+    "45ae2fd25462193bed03aa800f0424296098aff4e11d5259a8b7bd6bcc18b6cc"
+  ],
+  "degree_stock_objects": {
+    "Mathlib/Algebra/Polynomial/Degree/Defs": "340ad47fa0f96a4a120837eeb68990e7dd216b6e16950d86b71910791007d9be",
+    "Mathlib/Tactic/FinCases": "1271d87647c93114aae7c6ba99e16248dd0b29a69cc90d0a5d541e183cbe513f"
+  },
+  "direct_public_objects": {
+    "degree": {
+      "GradedIntegralWord": "61301ac0f9e5dea6f3c1368142724047e409c5427980d8a513f6c751df748589",
+      "SDIRK8CleanOpeningArchiveCells": "759d1564f32852e047f6812797c8f01d0d10746f061c21d0909610abc68fe991"
+    },
+    "points": {
+      "SDIRK8CleanOpeningArchiveG1Cofactors": "856fbcce16a35a16c34a74bcb3c6e8d46df9d9e4a25833cb3def537ede863aae",
+      "SDIRK8CleanOpeningArchiveSectionBezout": "9dee1437331f1029280fd0fb9fcc4d4aff3f00e5aafc0deeae6d4c12914574db"
+    }
+  },
+  "lanes": {
+    "audit": {
+      "build": [
+        "SDIRK8CleanOpeningArchiveI3PilotAudit"
+      ],
+      "import": [
+        "IntegralWordPolynomialDegree",
+        "SDIRK8CleanOpeningArchiveI3SamplePilot"
+      ],
+      "lock": {
+        "ancestor_object_files": 10545,
+        "ancestor_object_sha256": "328cf3fddee482ac0fef175e84749947890fc73aad3121685bc21bb13c0dba14",
+        "pinned_ancestor_sources": 2109,
+        "public_parent": "59ed25813175ca62ed01f1b63141294afcf20f7e",
+        "repo_source_and_lock_sha256": "e7e9079e67f4939d68776d892e70117e05879eed297f8d829b7792a8ddfac34f"
+      }
+    },
+    "degree": {
+      "build": [
+        "IntegralWordPolynomialDegree",
+        "SDIRK8CleanOpeningArchiveHeadDegree"
+      ],
+      "lock": {
+        "ancestor_object_files": 9870,
+        "ancestor_object_sha256": "d4462004808178be7c43c23d9ee6781e88eb53d98e2a19354cb0410b5a49e09a",
+        "pinned_ancestor_sources": 1974,
+        "public_parent": "59ed25813175ca62ed01f1b63141294afcf20f7e",
+        "repo_source_and_lock_sha256": "ab5de8f6d180c14cef27c48978c08351d8da5fccccde0ba9aabedb8b3318716f"
+      }
+    },
+    "points": {
+      "build": [
+        "SDIRK8CleanOpeningArchiveI3SamplePilot"
+      ],
+      "lock": {
+        "ancestor_object_files": 10545,
+        "ancestor_object_sha256": "328cf3fddee482ac0fef175e84749947890fc73aad3121685bc21bb13c0dba14",
+        "pinned_ancestor_sources": 2109,
+        "public_parent": "59ed25813175ca62ed01f1b63141294afcf20f7e",
+        "repo_source_and_lock_sha256": "e7e9079e67f4939d68776d892e70117e05879eed297f8d829b7792a8ddfac34f"
+      }
+    }
+  },
+  "lean_executable_sha256": "db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97afa546e20c00",
+  "proof_sources": {
+    "IntegralWordPolynomialDegree": [
+      "../../lean/RKCert/ReviewedNative/IntegralWordPolynomialDegree.lean",
+      "7f81edd395a32cd003e2a10c49140386455abe3fa2d6c24c6f97c36e91ee70c6",
+      "5e0ffc104c5bfc30312ebb161499b578cc61685dd69036bd20c1ebc99195df5e"
+    ],
+    "SDIRK8CleanOpeningArchiveHeadDegree": [
+      "../../lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveHeadDegree.lean",
+      "777a99995e400af3b3a997d2bb8956807b7c3c466836db0e00e6b949bf676aea",
+      "e3d9990a51a0e77867d7cfc57eb2351e349cd49c0bb021f6294e5a993f63a25e"
+    ],
+    "SDIRK8CleanOpeningArchiveI3PilotAudit": [
+      "lean/SDIRK8CleanOpeningArchiveI3PilotAudit.lean",
+      "b986e498c92b395497504b576c3d7809c1175c705176b6c4eab1650553158fa6",
+      "1e290805fa586dd02a3e691dc4bd3c3e8d895afdd8aef1b3677742b7f56c8596"
+    ],
+    "SDIRK8CleanOpeningArchiveI3SamplePilot": [
+      "../../lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveI3SamplePilot.lean",
+      "e20309e1e13090c9f352ccaecddad757b00c676b428f6608c92d35ffdd1f76a9",
+      "69ed009fb21c16d91a98a2e17701820c0f01215d8a6e6ddc5baf3f3c16fe846b"
+    ]
+  },
+  "public_parent": "59ed25813175ca62ed01f1b63141294afcf20f7e"
+}

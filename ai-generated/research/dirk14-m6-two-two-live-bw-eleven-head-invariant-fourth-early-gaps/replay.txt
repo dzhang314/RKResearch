@@ -1,0 +1,10 @@
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-unit-fourth-finite 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-retained-raw15-raw14-unit-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-all-weighted-zero-g-early-gaps 8
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-pure-fifth-exclusion 9
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-raw13-pure-scale-exclusion 8
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-raw13-pure-fifth-fibre 9
+Verified 6 direct mathematical endpoint manifests and all entries.
+Early literal units: both ordinal families, each with 120 geometric places under each of three scale laws, excluded.
+Independent pure before fourth: 90 geometric origin places and 90 formal places excluded.
+Independent delayed pure: 360 zero-G formal places and 750 nonzero-G places for each fixed scale excluded.

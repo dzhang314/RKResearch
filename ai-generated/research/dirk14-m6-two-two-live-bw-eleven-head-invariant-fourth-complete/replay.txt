@@ -1,0 +1,16 @@
+dirk14-m6-two-two-live-bw-eleven-head-invariant-fourth-four-free-reads-exclusion 6
+dirk14-m6-two-two-live-bw-eleven-head-invariant-fourth-early-gaps 6
+dirk14-m6-two-two-live-bw-twelve-head-invariant-fourth-saturated-complete 6
+dirk14-m6-two-two-live-bw-twelve-head-invariant-fourth-origin-reverse-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-invariant-fourth-headless-formal-reverse-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-invariant-fourth-formal-dependent-gap-moments 6
+dirk14-m6-two-two-live-bw-twelve-head-invariant-fourth-zero-formal-fifth-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-invariant-fourth-zero-formal-sixth-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-all-weighted-complete-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-isolated-d-complete-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-raw13-repeat-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-raw13-pure-fifth-fibre 9
+dirk14-m6-two-two-live-bw-twelve-head-complete 6
+Verified 13 direct mathematical endpoint manifests and all entries.
+All three carrier types, up to two marks and both real pure-pair ranks use the pinned first-four and early-gap tests.
+The other formal mark enters the later test only as its own exact independent pair or its own clean coordinate.

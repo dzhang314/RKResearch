@@ -1,0 +1,36 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'RKResearch.Certified.Graded.ScalarFibreReduction.Guarded.Context.named_outer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ScalarFibreReduction.Guarded.Context.realizes_solution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.FibreClock.fourth_eq' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.FibreClock.fifth_eq' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.FibreOne.pencil_paired' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.FibreTwo.pencil_paired' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.FibreOne.fourth_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.FibreOne.fifth_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.FibreTwo.fourth_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.FibreTwo.fifth_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.FibreClock.rootOne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.FibreClock.rootTwo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.FibreClock.original_guarded_clocks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

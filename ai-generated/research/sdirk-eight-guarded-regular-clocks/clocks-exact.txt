@@ -1,0 +1,5 @@
+phase 1 prime 1009 degree 96 eight distinct exact bivariates cover ten required pencil coefficients
+phase 2 prime 1009 degree 84 eight distinct exact bivariates cover ten required pencil coefficients
+phase 1 two concrete clock inverses and two cross-products checked over the complete degree 96 quotient
+phase 2 two concrete clock inverses and two cross-products checked over the complete degree 84 quotient
+all 23 generated pencil, regular-clock and original-tableau sources match byte for byte

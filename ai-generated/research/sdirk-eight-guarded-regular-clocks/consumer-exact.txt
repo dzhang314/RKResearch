@@ -1,0 +1,35 @@
+'RKResearch.Certified.Graded.ScalarFibreReduction.Guarded.Context.named_outer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ScalarFibreReduction.Guarded.Context.realizes_solution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.FibreClock.fourth_eq' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.FibreClock.fifth_eq' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.FibreOne.pencil_paired' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.FibreTwo.pencil_paired' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.FibreOne.fourth_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.FibreOne.fifth_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.FibreTwo.fourth_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.FibreTwo.fifth_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.FibreClock.rootOne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.FibreClock.rootTwo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.FibreClock.original_guarded_clocks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

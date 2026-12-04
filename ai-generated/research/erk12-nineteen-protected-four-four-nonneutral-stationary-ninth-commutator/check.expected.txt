@@ -1,0 +1,20 @@
+0 1 repeat raw degree 6 after guards 3
+0 1 double raw degree 11 after guards 5
+0 1 first raw degree 15 after guards 1
+0 1 infty raw degree 0 after guards 0
+0 1 distinct-spare determinant degree 2 on both harmonic sheets
+0 2 repeat raw degree 6 after guards 3
+0 2 double raw degree 11 after guards 5
+0 2 first raw degree 15 after guards 1
+0 2 infty raw degree 0 after guards 0
+0 2 distinct-spare determinant degree 2 on both harmonic sheets
+0 4 repeat raw degree 6 after guards 3
+0 4 double raw degree 11 after guards 5
+0 4 first raw degree 15 after guards 1
+0 4 infty raw degree 0 after guards 0
+0 4 distinct-spare determinant degree 2 on both harmonic sheets
+4 0 repeat raw degree 6 after guards 3
+4 0 double raw degree 11 after guards 5
+4 0 first raw degree 15 after guards 1
+4 0 infty raw degree 0 after guards 0
+4 0 distinct-spare determinant degree 2 on both harmonic sheets

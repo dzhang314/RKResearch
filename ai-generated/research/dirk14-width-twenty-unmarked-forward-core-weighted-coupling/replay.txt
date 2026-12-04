@@ -1,0 +1,10 @@
+dirk14-width-nineteen-full-eleven-dispatch 8
+dirk14-width-twenty-unmarked-rank-nineteen-adjoint-support-cap 7
+dirk14-width-twenty-deficient-twelfth-forces-c2 7
+dirk14-width-twenty-terminal-one-unmarked-e12-full 7
+dirk14-weighted-fifth-debut-invariant-core 7
+Verified 5 direct mathematical endpoint manifests and all entries.
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-GRADE-SIX.md 1
+Possible nonzero moving couplings (z, k, maximum polynomial degree): ((0, 0, 0), (1, 0, 1), (1, 1, 0), (2, 0, 2), (2, 1, 1), (2, 2, 0), (3, 0, 3), (3, 1, 2), (3, 2, 1), (3, 3, 0))
+Forced-Gaussian adjoint core dimension: (4,)
+Core-four rank-nineteen surviving (adjoint double arrival, e8): ((6, 16),)

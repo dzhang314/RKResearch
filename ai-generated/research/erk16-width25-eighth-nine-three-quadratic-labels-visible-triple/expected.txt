@@ -1,0 +1,3 @@
+Ordinary fixed-grid degree-seven Jacobi polynomial: exact beta moments.
+Prime 103, degree-four extension: all 7 roots simple and away from 0 and 1.
+Nonzero integrals of X times a four-root factor at a complementary root: 105/105.

@@ -1,0 +1,7 @@
+dirk14-width-nineteen-full-eleven-dispatch 8
+dirk14-width-nineteen-nonfull-terminal-one-exclusion 8
+dirk14-weighted-fifth-debut-invariant-core 7
+Verified 3 direct mathematical endpoint manifests and all entries.
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-GRADE-SIX.md 1
+Allowed nonzero moving degrees (z, k, degree cap): ((0, 0, 1), (0, 1, 0), (1, 0, 2), (1, 1, 1), (1, 2, 0), (2, 0, 3), (2, 1, 2), (2, 2, 1), (2, 3, 0))
+At k=4, surviving actual higher ranks (e8, e9, e10): ((16, 17, 18), (16, 17, 19), (16, 18, 19), (17, 18, 19))

@@ -1,0 +1,16 @@
+ordered fixed roots 0 1
+CC initial norm degree 48 regular 32 nonempty exceptional conjugate fibres checked 0
+R8 initial norm degree 127 regular 26 nonempty exceptional conjugate fibres checked 1
+R9 initial norm degree 70 regular 40 nonempty exceptional conjugate fibres checked 1
+ordered fixed roots 0 2
+CC initial norm degree 48 regular 32 nonempty exceptional conjugate fibres checked 0
+R8 initial norm degree 127 regular 26 nonempty exceptional conjugate fibres checked 1
+R9 initial norm degree 70 regular 40 nonempty exceptional conjugate fibres checked 1
+ordered fixed roots 0 4
+CC initial norm degree 48 regular 32 nonempty exceptional conjugate fibres checked 0
+R8 initial norm degree 127 regular 26 nonempty exceptional conjugate fibres checked 1
+R9 initial norm degree 70 regular 40 nonempty exceptional conjugate fibres checked 1
+ordered fixed roots 4 0
+CC initial norm degree 48 regular 32 nonempty exceptional conjugate fibres checked 0
+R8 initial norm degree 127 regular 26 nonempty exceptional conjugate fibres checked 1
+R9 initial norm degree 70 regular 40 nonempty exceptional conjugate fibres checked 1

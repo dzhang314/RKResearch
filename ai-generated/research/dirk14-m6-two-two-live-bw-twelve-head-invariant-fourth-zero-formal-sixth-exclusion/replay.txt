@@ -1,0 +1,20 @@
+dirk14-m6-two-two-live-bw-twelve-head-invariant-fourth-regular-e-clock-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-invariant-fourth-regular-e-zero-formal-ingress 6
+dirk14-m6-two-two-live-bw-twelve-head-invariant-fourth-zero-formal-fifth-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-headed-five-exterior-exclusion 7
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-isolated-d-complete-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-unit-fifth-exclusion 9
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-retained-raw15-raw14-unit-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-raw13-unit-exclusion 8
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-retained-raw15-raw14-interposition 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-retained-raw14-pure-unit-raw13-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-zero-fifth-raw12-unit-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-nonzero-fifth-pure-unit-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-retained-raw15-consecutive-fourth-fifth-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-retained-raw14-proper-formal-raw13-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-nonzero-fifth-direct-exclusion 7
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-consecutive-zero-fifth-diagonal-exclusion 9
+Verified 16 direct mathematical endpoint manifests and all entries.
+Four earlier exterior reads give the clean-sixth divided difference.
+Every undivided clean-sixth recurrence row has the earlier determinant form.
+Zero fifth forces a nonzero sixth diagonal; its shifted root cannot match the earlier recurrence.

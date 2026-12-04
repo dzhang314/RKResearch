@@ -1,0 +1,8 @@
+s, n, m [0.6154491441 +/- 4.24e-11] [0.2348045339 +/- 9.32e-12] [0.04886196595 +/- 2.89e-12]
+three-variable contraction displacement, derivative norm, derivative determinant [6.056693e-317 +/- 8.18e-325] [1.096726e-235 +/- 3.35e-242] [1.239932e-9 +/- 1.02e-16]
+physical terminal rough clocks (nearest first) [1.02591097 +/- 4.20e-10] [0.777543679 +/- 4.52e-10] [0.420690904 +/- 4.37e-10] [0.164650785 +/- 1.51e-10] [0.0965454151 +/- 3.63e-11]
+weighted 7-suffix, weighted 9-suffix, forward first-12 determinants [1.3393235e-20 +/- 1.26e-28] [-1.6510922e-30 +/- 1.31e-38] [-1.4917487e-29 +/- 4.20e-37]
+all original trees through order thirteen 20299 worst outward residual [9.2998625e-200 +/- 4.51e-208]
+size-fourteen residual b^T C^5 A c^7 - 1/112 [-1.310318846e-8 +/- 2.01e-18]
+original V8 rank witness 17 minor [1.1792881e-43 +/- 4.58e-52]
+physical nonzero weights 14 positive, 5 negative

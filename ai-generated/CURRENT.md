@@ -1,6 +1,6 @@
 # Current state of knowledge
 
-**DIRK14 correction (December 4):** The [single-clock fourth-rank-three exclusion](research/dirk14-width-twenty-single-clock-two-values-fourth-three-exclusion/README.md) is withdrawn: a missing factor of two removed the claimed contradiction. The resulting complete single-clock two-value claim is also withdrawn pending a separately scoped fourth-rank-four proof. The real stage interval remains **20–21**.
+**DIRK14 correction (December 4):** The [single-clock fourth-rank-three exclusion](research/dirk14-width-twenty-single-clock-two-values-fourth-three-exclusion/README.md) is withdrawn: a missing factor of two removed the claimed contradiction. The resulting complete single-clock two-value claim is withdrawn. The [separate fourth-rank-four proof](research/dirk14-width-twenty-single-clock-two-values-fourth-four-exclusion/README.md) does not use the invalid case. The real stage interval remains **20–21**.
 
 ## December 4 research update
 
@@ -9,6 +9,8 @@
 - **ERK16 remains 26–34.** The [high seed-supported rank-seven case](research/erk16-real-rank-seven-high-seed-supported-closed/README.md) is closed, and the [two-site offseed case](research/erk16-real-rank-seven-high-offseed-two-site-localized-excluded/README.md) and further scoped mixed supports are excluded. Other width-26 cases remain open.
 - **Strict SDIRK8 has real minimum 11.** The upper bound is Lean-checked; the full lower bound remains a written proof with exact arithmetic. The [formal incidence transport](research/sdirk-eight-clean-opening-archive-incidence-native/README.md) proves all four minors under explicit opening and clock-fit premises, not the full exclusion.
 - **Sparse rows:** With at most r nonzeros per row and unrestricted output weights, the [sharp order cap](research/rk-row-sparsity-sharp-order-barrier/README.md) is (r + 1)² over the rationals and reals. Two predecessors attain order nine and forbid order ten. The proof treats algebraic order over commutative rings as well; it is not a low-storage or optimal-stage theorem.
+
+**Nonnegative weights with two predecessors per row.** [The sharp order is eight](research/rk-two-predecessor-nonnegative-output-sharp-orders/README.md). Reaching eight requires a negative abscissa at a positive-weight stage; with nonnegative contributing abscissae the sharp order is seven. The exact rational witnesses allow arbitrarily separated predecessors, not necessarily bandwidth two.
 
 ## Active real stage-count gaps (December 4, 2026)
 

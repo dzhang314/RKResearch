@@ -1,0 +1,11 @@
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-shared-four-amplitudes 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-gap-mask 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-third-contact 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-no-eigenline 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-inverse-fifth-exclusion 6
+dirk14-m6-two-two-live-bw-unsaturated-escaping-first-two-calibration 6
+dirk14-m6-two-two-live-bw-twelve-head-headed-formal-jacobi-prefix 6
+dirk14-m6-two-two-live-bw-twelve-head-headed-five-exterior-reads 6
+Verified 8 direct mathematical endpoint manifests and all entries.
+Three signed ratio cases: regular, removed-pivot root, G=0. Shear, caps and literal later taps checked.
+Actual third-contact and pre-carrier Jacobi ledger: 17/16/15, earliest θ at 16/15/14.

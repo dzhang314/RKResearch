@@ -1,0 +1,33 @@
+eight exact root permutations; four ordered-pair orbits exhaust all twenty
+fixed roots 0 1 quadratic harmonic
+CC admissible common-factor degree 0
+R8 admissible common-factor degree 0
+R9 admissible common-factor degree 0
+fixed roots 0 1 cubic harmonic
+CC admissible common-factor degree 0
+R8 admissible common-factor degree 0
+R9 admissible common-factor degree 0
+fixed roots 0 2 quadratic harmonic
+CC admissible common-factor degree 0
+R8 admissible common-factor degree 0
+R9 admissible common-factor degree 0
+fixed roots 0 2 cubic harmonic
+CC admissible common-factor degree 0
+R8 admissible common-factor degree 0
+R9 admissible common-factor degree 0
+fixed roots 0 4 quadratic harmonic
+CC admissible common-factor degree 0
+R8 admissible common-factor degree 0
+R9 admissible common-factor degree 0
+fixed roots 0 4 cubic harmonic
+CC admissible common-factor degree 0
+R8 admissible common-factor degree 0
+R9 admissible common-factor degree 0
+fixed roots 4 0 quadratic harmonic
+CC admissible common-factor degree 0
+R8 admissible common-factor degree 0
+R9 admissible common-factor degree 0
+fixed roots 4 0 cubic harmonic
+CC admissible common-factor degree 0
+R8 admissible common-factor degree 0
+R9 admissible common-factor degree 0

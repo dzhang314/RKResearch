@@ -1,0 +1,1 @@
+Both exact coefficient charts and all three zero-leading-coefficient edge tests exclude six contrasts.

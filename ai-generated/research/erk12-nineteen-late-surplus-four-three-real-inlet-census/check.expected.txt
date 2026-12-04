@@ -1,0 +1,15 @@
+12 1 1 1 2 2
+13 1 1 1 2 2
+14 1 1 1 2 2
+15 1 1 1 2 0
+23 1 1 1 0 2
+24 1 0 1 0 2
+25 1 0 1 0 2
+34 1 0 1 2 2
+35 1 0 1 2 2
+45 1 0 1 2 2
+half choices passing the first cubic: 42
+labeled half choices passing both: 41
+distinct physical half clocks in those choices: 30
+ordered inlets passing the fifth-clock test: 82
+ordered tuples including the fifth score: 114

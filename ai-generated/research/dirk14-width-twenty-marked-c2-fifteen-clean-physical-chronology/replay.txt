@@ -1,0 +1,7 @@
+dirk14-width-twenty-marked-c2-fifteen-clean-cardinal-rigidity 7
+dirk14-width-twenty-marked-c2-lobatto-clean-axis-support 7
+Verified 2 direct mathematical endpoint manifests and all entries.
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-GRADE-SIX.md 1
+first proper live one-column case: z=2v and all four Simpson moments exact
+zero-axis normalized primitive determinant: 1/72
+weighted clean chronology: 3 preceding different proper clocks, at most 8 live clocks

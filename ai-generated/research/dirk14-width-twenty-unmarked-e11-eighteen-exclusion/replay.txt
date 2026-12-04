@@ -1,0 +1,10 @@
+dirk14-width-twenty-terminal-one-cubic-normalization 7
+dirk14-width-nineteen-original-complete-audit 8
+dirk14-width-twenty-deficient-twelfth-forces-c2 7
+dirk14-width-twenty-terminal-one-unmarked-e12-full 7
+Verified 4 direct mathematical endpoint manifests and all entries.
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-GRADE-SIX.md 1
+ai-generated/lower-bounds/proof-dependencies/dirk_grade_five_single_head_refunded_fifth_debut_through_seven_20261123.md 1
+Actual (active rows, clean pure rank, E6 trace, F6 trace): ((15, 4, 8, 2), (16, 3, 9, 3), (16, 4, 9, 2))
+An at-most-one extra direction after E5 and its clock enlargement leaves: (('cyclic', 6, 15), ('cyclic', 7, 15), ('cyclic', 7, 16), ('local', 6, 15), ('local', 7, 15), ('local', 7, 16))
+Fifth pure rank five allows only 15 active rows and the grade-five single-head obstruction.

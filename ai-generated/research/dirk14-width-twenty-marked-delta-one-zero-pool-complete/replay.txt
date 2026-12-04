@@ -1,0 +1,9 @@
+dirk14-width-twenty-marked-delta-one-zero-pool-mesh 7
+dirk14-width-twenty-marked-zero-pool-four-clean-exclusion 8
+dirk14-width-twenty-terminal-one-cubic-normalization 7
+Verified 3 direct mathematical endpoint manifests and all entries.
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-GRADE-SIX.md 1
+1009 complete factor degrees [4, 6, 6, 11, 12, 22, 59] resultant certificate 509cad881f1ac9707801e916beecf70979e0596c0fb298791f5bd1049045d611
+1013 complete factor degrees [1, 1, 1, 2, 7, 16, 33, 59] resultant certificate 1a67e6e78a24edd9ec5afda83fa045be2e34235685d725ac7fc1c7c68d4f08f2
+1019 complete factor degrees [57, 63] resultant certificate bcce6010c4ac34dd8599da6c3c907f873f120672d402353c228151fd8c727d79
+Zero-clean outside-origin split, earlier four/five-clean norm, and three-clean cross-column unit: all four original zero-pool masks excluded.

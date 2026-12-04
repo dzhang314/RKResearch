@@ -1,0 +1,26 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'RKResearch.Certified.Graded.DelayedRatio.FourthTaps.divisor_gate' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.DelayedRatio.FourthTaps.cofactor_solve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DelayedRatio.FourthTaps.read_fourth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.gate_at_fourth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.TapGateOne.fourth_resultant_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.TapGateTwo.fourth_resultant_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.front_fourth_taps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.rear_fourth_taps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Hybrid.PaidSextic.actual_single_vertical_fourth_taps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

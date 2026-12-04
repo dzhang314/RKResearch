@@ -1,0 +1,6 @@
+phase 1 prime 1009 protected fourth-row determinant numerator 33425123ef136d5817 agrees with affine clock-gate on full fibre.
+phase 2 prime 1009 protected fourth-row determinant numerator 2aa06d6cc333287794 agrees with affine clock-gate on full fibre.
+phase 1 prime 1013 protected fourth-row determinant numerator 193e518a392de35915 agrees with affine clock-gate on full fibre.
+phase 2 prime 1013 protected fourth-row determinant numerator 11b1cb00910a02f64e agrees with affine clock-gate on full fibre.
+phase 1 prime 1033 protected fourth-row determinant numerator d98dbdfe926074a651 agrees with affine clock-gate on full fibre.
+phase 2 prime 1033 protected fourth-row determinant numerator c0cd85f6736c73291f agrees with affine clock-gate on full fibre.

@@ -1,0 +1,2 @@
+1 affine strict/fourth-tap gate resultant degree 11 clear power 12 protected numerator 14 modular relator degree 95 correction degree 1484 bytes 98756 orientation sign/scale and exact whole-fibre residue equality checked
+2 affine strict/fourth-tap gate resultant degree 11 clear power 12 protected numerator 14 modular relator degree 83 correction degree 1304 bytes 85029 orientation sign/scale and exact whole-fibre residue equality checked

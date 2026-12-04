@@ -1,0 +1,6 @@
+phase 1 prime 1009 seven-site nodal resultant bidegrees 87 26 gcd 1 on whole diagonal algebra
+phase 1 prime 1013 seven-site nodal resultant bidegrees 87 26 gcd 1 on whole diagonal algebra
+phase 1 prime 1033 seven-site nodal resultant bidegrees 87 26 gcd 1 on whole diagonal algebra
+phase 2 prime 1009 seven-site nodal resultant bidegrees 88 26 gcd 1 on whole diagonal algebra
+phase 2 prime 1013 seven-site nodal resultant bidegrees 88 26 gcd 1 on whole diagonal algebra
+phase 2 prime 1033 seven-site nodal resultant bidegrees 88 26 gcd 1 on whole diagonal algebra

@@ -1,0 +1,6 @@
+phase 1 prime 1009 ordinal-20 exact projective numerator, physical U=840*strictSlope^2*rowMass*columnMass*seven-node integral, units on all 96 dimensions
+phase 2 prime 1009 ordinal-20 exact projective numerator, physical U=840*strictSlope^2*rowMass*columnMass*seven-node integral, units on all 84 dimensions
+phase 1 prime 1013 ordinal-20 exact projective numerator, physical U=840*strictSlope^2*rowMass*columnMass*seven-node integral, units on all 96 dimensions
+phase 2 prime 1013 ordinal-20 exact projective numerator, physical U=840*strictSlope^2*rowMass*columnMass*seven-node integral, units on all 84 dimensions
+phase 1 prime 1033 ordinal-20 exact projective numerator, physical U=840*strictSlope^2*rowMass*columnMass*seven-node integral, units on all 96 dimensions
+phase 2 prime 1033 ordinal-20 exact projective numerator, physical U=840*strictSlope^2*rowMass*columnMass*seven-node integral, units on all 84 dimensions

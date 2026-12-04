@@ -1,0 +1,15 @@
+degree 3: simultaneous zero coefficients impossible
+degree 3: first projection degrees 104 field 5 ; the sole projected c is a zero denominator
+degree 3: second projection degrees 100 field 4 ; the sole projected c is a zero denominator
+degree 2: fixed 4-by-4 moment determinant 153479/92318805869202128240640000
+endpoint primary resultant: (a-1)^4 D3 D5; exact field receiver gcds
+paid last-stop factors 2 3
+six-dimensional receiver algebra: actual (0,1,2) minor norm is a unit
+moment minors bidegree (28,28); paid second-stop resultant (114,93)
+exact first projection degree 1120
+residue projection gcd (a-1)^64 ((8a-5)F6)^16
+local a=c=1: multiplicity 8 and exact order bounds
+local field degree 1 : multiplicity 4; all projected c roots are forbidden
+actual singular field degree 1 : pencil minor gcd 1
+local field degree 6 : multiplicity 4; all projected c roots are forbidden
+actual singular field degree 6 : pencil minor gcd 1

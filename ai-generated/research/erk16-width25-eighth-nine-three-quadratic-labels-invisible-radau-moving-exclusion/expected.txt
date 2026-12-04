@@ -1,0 +1,3 @@
+Exact rational minor factors and two-variable degree bounds verified.
+Prime 103: nested resultant degrees 1295 and 1974, both sharp.
+The monic modular gcd is exactly monic(J7^29 * L8prime^30), degree 413.

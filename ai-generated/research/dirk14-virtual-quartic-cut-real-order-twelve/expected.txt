@@ -1,0 +1,8 @@
+parameters, affine root and Jacobian [0.0394588163901 +/- 4.27e-14] [0.0256841363286 +/- 1.47e-14] [0.949073018722 +/- 3.61e-13] [8.023628401e-22 +/- 4.18e-32] positive scalar minimum [0.015840919115 +/- 6.73e-14]
+Jacobi parameters, joint original scalar Jacobian and minimum positive scalar mass [0.0394588163901 +/- 4.27e-14] [0.0256841363286 +/- 1.47e-14] [0.949073018722 +/- 3.61e-13] [8.02362840e-22 +/- 5.83e-32] [0.01584091912 +/- 4.94e-12]
+first measured, free fourth rough, second measured, two hull roughs and pole [0.817093899984 +/- 2.99e-13] [0.696655246632 +/- 1.23e-13] [0.486365475149 +/- 4.09e-13] [0.476809413098 +/- 4.38e-13] [0.579635898260 +/- 2.81e-14] [0.641254732546 +/- 4.62e-13]
+genuine front 13 rows, 130 input-image entries, ninth quadratic slope [-0.15651627 +/- 3.54e-9] grade-six nonpolynomial mark [0.00175905010 +/- 6.32e-13] tenth physical determinant [1.52183764e-18 +/- 3.57e-27]
+all twenty physical clocks in [0,1]; rough support 13 seven completed adjoints, and extra projection; authentic reverse mark coefficient [-0.025451133385 +/- 3.28e-13]
+physical stage-12 primary and both mixed stage-13 cut equalities, genuine multipliers [-4.32733250e-10 +/- 2.74e-19] [4.32733250e-10 +/- 2.74e-19] [-0.522091481 +/- 3.85e-10] [0.590363970 +/- 3.48e-10]
+independent secondary stage-12 order-fourteen determinant unresolved by this tableau [2.037887942e-23 +/- 4.02e-34]
+actual original trees 12 7813 [6.19153234e-89 +/- 8.32e-99] next separated 6034 ((), (), (), (), (), ((), (), (), (), (), ())) [-4.78546835528e-8 +/- 5.57e-22]

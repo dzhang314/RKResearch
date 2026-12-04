@@ -1,0 +1,33 @@
+F3 true S4: boundary-coupled graph, and no pure rough direction.
+Affine N and quadratic D3 earned by the literal tail, nu_z 56.10543569 nu_fourthlast -163.5893112
+F3+16 linear core equations/pivots/entries 110 80 105 bad 0
+Genuine remaining signed Gram rank-one residual -258225617.8844
+Direct original replay: through eight 200 order nine excluding 4+4 276 of total 286 rank-one mixed roots 10
+honest size-four primitive affine direction rank 4 of 25
+Gram negative definite True null linear nonzero False
+Exact stationary signed square sign/value 1 0.0054442516973849
+First Gram mark at stationary center 0.001325195132873371
+Exact sampled signs of first marked quadratic on the true G0-zero ellipsoid {-1: ((1, 0, 0, 0), -1, -0.0027218141241783), 0: None, 1: ((1, 0, 0, 0), 1, 0.0097737485304382)}
+Genuine linear trace marks D5 and T3 nu, ranks 2 2
+Heun weights 2 0 0 trace variation negative definite True marked affine-plane square stationary sign 1 0.00187387932435331
+First marked Gram signs on constrained diameter 0 1 -1
+First marked Gram signs on constrained diameter 1 -1 1
+Constrained marked Gram projected degree 4 real root intervals [((-7656/15391, -4361/8767), 1), ((23368/44305, 24137/45763), 1)]
+At guarded double-Gram field, affine continuation rows / kernel dimension 90 21
+Frozen failing actual affine rows []
+Modular chosen exact pivot rows: 12
+Actual affine projection nonzero rows 0 []
+Exact affine solve with the entire order-ten mixed block succeeds; raw replay next.
+Independent quartic field replay denominator bit length 19477
+Exact original grade reached 1 cumulative 1
+Exact original grade reached 2 cumulative 2
+Exact original grade reached 3 cumulative 4
+Exact original grade reached 4 cumulative 8
+Exact original grade reached 5 cumulative 17
+Exact original grade reached 6 cumulative 37
+Exact original grade reached 7 cumulative 85
+Exact original grade reached 8 cumulative 200
+Exact original grade reached 9 cumulative 486
+Exact original grade reached 10 cumulative 1205
+All 1,205 original Heun-head weights through order ten. Exact stream digest 0ab014be4718707b23215d2211a171081ddd334669c1e7a31587a396974f1146
+Strict order-eleven failure tree ((), (), (), (), (), (), (((), ()),))

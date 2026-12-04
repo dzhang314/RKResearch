@@ -1,0 +1,8 @@
+module
+
+public import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveNormalizedColumns
+
+open RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.ArchiveQ0.ExteriorPencil.NormalizedColumns
+
+#print axioms shifted_exterior
+#print axioms archive_normalized_columns

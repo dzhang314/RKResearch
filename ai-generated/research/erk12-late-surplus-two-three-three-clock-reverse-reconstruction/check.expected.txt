@@ -1,0 +1,4 @@
+quintic representative: five-moment determinant 1/31052236723200000 and terminal alias checked
+universal pole quadratic in X is cubic in eta with leader -4*d^2*(X+d-1)*(X+2*d-1)
+d=1/4, eta=7/8, xi=5/6: seven simple real early roots, four disjoint simple real late roots, and full nonzero Cauchy congruence
+three nondouble Hermite cardinals give the same backward ratio whenever division by F is allowed

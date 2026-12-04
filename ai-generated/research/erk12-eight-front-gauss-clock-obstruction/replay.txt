@@ -1,0 +1,7 @@
+size-5 exact anchored coefficients [(((), (), (), ()), -1/8), (((), (), ((),)), -1/8), (((), ((), ())), -1/8), (((), (((),),)), -7/20), ((((),), ((),)), -1/8), ((((), (), ()),), 1/10), ((((), ((),)),), 1/10), (((((), ()),),), 1/10), ((((((),),),),), 1)]
+exact size-6 anchored polynomial quotient dimension 3 plus B K
+shifted monic Gauss degree-six norm 1/11099088
+old defect selectors and Gaussian moments exact
+exact collision dispatcher 14 1
+exact collision dispatcher 13 64
+exact collision dispatcher 12 1573

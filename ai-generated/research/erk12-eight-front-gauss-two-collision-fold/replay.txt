@@ -1,0 +1,1 @@
+exact support and causal counts [180, 120, 24, 10]

@@ -1,0 +1,7 @@
+prime: 100483
+proper roots: 20663 31794 41307 50242 59177 68690 79821
+degree 0: 42 determinants, product 71413
+degree 1: 252 determinants, product 7810
+degree 2: 630 determinants, product 2153
+degree 3: 840 determinants, product 52829
+degree 4: 630 determinants, product 44016

@@ -1,0 +1,8 @@
+pin dirk14-width-twenty-rank-nineteen-invariant-fourth-exclusion c7c6cf34e8312bb5ad24ee048022b8c6d15a0781b6d0dd6fde9065336c309ed9
+pin dirk14-width-twenty-rank-nineteen-local-terminal-fold-suffix 3314e01fdd21b8acd7bac55901e80d9f94b6072f097d5523083523846dd3d4fc
+pin dirk14-width-twenty-unmarked-forward-core-weighted-coupling 457489504517f2d5572979e991c4ee3bddf6a7ea7ff3498710c94b919789311a
+pin dirk14-width-twenty-unmarked-zero-moving-rank-three-exclusion 8d4889cee7319e11e126da2629451ee6874126dd7a33bd7211c4aa6d2a82be60
+exact complete split Gaussian reduction: 140 paired determinants and 42 single primitives are nonzero
+literal charged-kernel dimensions and exact last degree-six derivative checked
+shifted local defect ratio and strict second-clock tap: exact
+causal projection commutator correction: exact

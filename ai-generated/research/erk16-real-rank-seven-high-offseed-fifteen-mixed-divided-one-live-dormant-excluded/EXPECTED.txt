@@ -1,0 +1,12 @@
+prime: 100483
+proper roots: 20663 31794 41307 50242 59177 68690 79821
+anchor, degree 1: 7 integrals, product 30522
+anchor, degree 2: 84 integrals, product 82735
+anchor, degree 3: 315 integrals, product 71512
+anchor, degree 4: 560 integrals, product 40254
+anchor, degree 5: 525 integrals, product 2860
+Xmask, degree 1: 42 integrals, product 34348
+Xmask, degree 2: 210 integrals, product 25080
+Xmask, degree 3: 420 integrals, product 89242
+Xmask, degree 4: 420 integrals, product 47211
+Xmask, degree 5: 210 integrals, product 82678

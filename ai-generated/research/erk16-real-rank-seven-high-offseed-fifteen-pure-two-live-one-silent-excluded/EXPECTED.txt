@@ -1,0 +1,7 @@
+prime: 100483
+proper roots: 20663 31794 41307 50242 59177 68690 79821
+degree 0: 56 integrals, product 55680
+degree 1: 343 integrals, product 83888
+degree 2: 882 integrals, product 83814
+degree 3: 1225 integrals, product 81970
+degree 4: 980 integrals, product 39513

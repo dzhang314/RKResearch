@@ -1,0 +1,3 @@
+L'=42 D and (x(1-x)D)'=-L; Gamma is the exact primitive of x D
+interior obstruction gcd(D,Gamma)=1; terminal Gamma(1)=1/42
+localized upper ranks and marked scalar lower ranks agree: 0, 1, 2, 3

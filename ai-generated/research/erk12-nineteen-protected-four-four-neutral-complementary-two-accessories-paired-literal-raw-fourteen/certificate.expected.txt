@@ -1,0 +1,30 @@
+cof (0, 1, 2, 3, 4) [0, 0, 0, 0]
+PASS 01234 cubic pencil; affine exterior equation forces the second fixed reflected clock
+cof (0, 1, 2, 4, 3) [0, 0, 0, 0]
+PASS 01243 cubic pencil; affine exterior equation forces the second fixed reflected clock
+cof (0, 1, 4, 2, 3) [0, 0, 0, 0]
+PASS 01423 cubic pencil; affine exterior equation forces the second fixed reflected clock
+cof (0, 2, 1, 3, 4) [0, 0, 0, 0]
+PASS 02134 cubic pencil; affine exterior equation forces the second fixed reflected clock
+cof (0, 2, 1, 4, 3) [0, 0, 0, 0]
+PASS 02143 cubic pencil; affine exterior equation forces the second fixed reflected clock
+cof (0, 2, 3, 1, 4) [0, 0, 0, 0]
+PASS 02314 cubic pencil; affine exterior equation forces the second fixed reflected clock
+cof (0, 2, 3, 4, 1) [0, 0, 0, 0]
+PASS 02341 cubic pencil; affine exterior equation forces the second fixed reflected clock
+cof (0, 2, 4, 1, 3) [0, 0, 0, 0]
+PASS 02413 cubic pencil; affine exterior equation forces the second fixed reflected clock
+cof (0, 2, 4, 3, 1) [0, 0, 0, 0]
+PASS 02431 cubic pencil; affine exterior equation forces the second fixed reflected clock
+cof (0, 4, 1, 2, 3) [0, 0, 0, 0]
+PASS 04123 cubic pencil; affine exterior equation forces the second fixed reflected clock
+cof (0, 4, 2, 1, 3) [0, 0, 0, 0]
+PASS 04213 cubic pencil; affine exterior equation forces the second fixed reflected clock
+cof (0, 4, 2, 3, 1) [0, 0, 0, 0]
+PASS 04231 cubic pencil; affine exterior equation forces the second fixed reflected clock
+cof (4, 0, 1, 2, 3) [0, 0, 0, 0]
+PASS 40123 cubic pencil; affine exterior equation forces the second fixed reflected clock
+cof (4, 0, 2, 1, 3) [0, 0, 0, 0]
+PASS 40213 cubic pencil; affine exterior equation forces the second fixed reflected clock
+cof (4, 0, 2, 3, 1) [0, 0, 0, 0]
+PASS 40231 cubic pencil; affine exterior equation forces the second fixed reflected clock

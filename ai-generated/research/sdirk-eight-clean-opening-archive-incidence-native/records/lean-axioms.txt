@@ -1,0 +1,11 @@
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.actual_archive_tap_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.actual_archive_incidence_row_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.incidenceDet_row_scale' depends on axioms: [propext,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.actual_archive_four_minors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

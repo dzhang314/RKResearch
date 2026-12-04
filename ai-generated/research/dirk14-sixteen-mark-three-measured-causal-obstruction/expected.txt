@@ -1,0 +1,2 @@
+all candidate cardinal degrees give exactly three cases: aligned third site; numerator degree at most five; sextic with aligned origin and constant R
+exact rational fixtures in each case: all cardinal moment counts 11, 8 and 4 verified; prefix-null input and nonzero single measured contribution verified

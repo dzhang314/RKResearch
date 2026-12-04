@@ -1,0 +1,8 @@
+dirk14-width-twenty-marked-c2-core-coupling-lobatto 7
+dirk14-width-twenty-marked-c2-lobatto-clean-axis-support 7
+dirk14-width-twenty-marked-c2-fifteen-clean-cardinal-rigidity 7
+dirk14-width-twenty-marked-c2-fifteen-clean-physical-chronology 7
+Verified 4 direct mathematical endpoint manifests and all entries.
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-GRADE-SIX.md 1
+all five no-pole ranks: exact barycentric residues and one lost signed/coupling degree
+live-pole cyclic split: exact nonzero quadratic residual and genuine product budgets

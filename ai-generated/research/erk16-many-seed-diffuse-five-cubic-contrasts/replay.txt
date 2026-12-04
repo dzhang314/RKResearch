@@ -1,0 +1,2 @@
+Six exact rational resultants: 234 230 221 161 152 140
+Their monic gcd is (s-3/4)^16, supported only at the forbidden cubic normalization.

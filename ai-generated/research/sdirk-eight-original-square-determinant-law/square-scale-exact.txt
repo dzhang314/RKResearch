@@ -1,0 +1,6 @@
+phase 1 prime 1009 all twenty literal commutator coordinates, normalized squared D2 and factor-4 ordinal-19 determinant agree in the unit-weight and nonconstant signed normalizations
+phase 2 prime 1009 all twenty literal commutator coordinates, normalized squared D2 and factor-4 ordinal-19 determinant agree in the unit-weight and nonconstant signed normalizations
+phase 1 prime 1013 all twenty literal commutator coordinates, normalized squared D2 and factor-4 ordinal-19 determinant agree in the unit-weight and nonconstant signed normalizations
+phase 2 prime 1013 all twenty literal commutator coordinates, normalized squared D2 and factor-4 ordinal-19 determinant agree in the unit-weight and nonconstant signed normalizations
+phase 1 prime 1033 all twenty literal commutator coordinates, normalized squared D2 and factor-4 ordinal-19 determinant agree in the unit-weight and nonconstant signed normalizations
+phase 2 prime 1033 all twenty literal commutator coordinates, normalized squared D2 and factor-4 ordinal-19 determinant agree in the unit-weight and nonconstant signed normalizations

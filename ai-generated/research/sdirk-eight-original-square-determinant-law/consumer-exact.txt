@@ -1,0 +1,11 @@
+'RKResearch.Certified.Graded.FiveCoordinate.det_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.FiveCoordinate.det_zero_augmented' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.FiveCoordinate.ordinary_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.FiveCoordinate.detected_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.FiveCoordinate.forward_paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.FiveCoordinate.reverse_paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.FiveCoordinate.actual_square_laws' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

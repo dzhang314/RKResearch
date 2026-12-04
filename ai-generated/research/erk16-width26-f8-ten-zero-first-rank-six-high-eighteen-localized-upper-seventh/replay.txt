@@ -1,0 +1,1 @@
+fixed Lobatto denominators, clock separation, and each grid avoidance: [210, 210, 210, 1890, 1890]

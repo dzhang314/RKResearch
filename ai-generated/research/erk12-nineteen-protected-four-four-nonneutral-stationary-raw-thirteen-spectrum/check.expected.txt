@@ -1,0 +1,21 @@
+fixed ranks later=1 earlier=2: squarefree 4; Sturm (-inf,+inf)=(4,0); 4 real candidates.
+fixed ranks later=1 earlier=3: squarefree 4; Sturm (-inf,+inf)=(3,1); 2 real candidates.
+fixed ranks later=1 earlier=4: squarefree 4; Sturm (-inf,+inf)=(3,1); 2 real candidates.
+fixed ranks later=1 earlier=5: squarefree 4; Sturm (-inf,+inf)=(4,0); 4 real candidates.
+fixed ranks later=2 earlier=1: squarefree 4; Sturm (-inf,+inf)=(3,1); 2 real candidates.
+fixed ranks later=2 earlier=3: squarefree 4; Sturm (-inf,+inf)=(3,1); 2 real candidates.
+fixed ranks later=2 earlier=4: squarefree 4; Sturm (-inf,+inf)=(3,1); 2 real candidates.
+fixed ranks later=2 earlier=5: squarefree 4; Sturm (-inf,+inf)=(3,1); 2 real candidates.
+fixed ranks later=3 earlier=1: squarefree 4; Sturm (-inf,+inf)=(2,2); 0 real candidates.
+fixed ranks later=3 earlier=2: squarefree 4; Sturm (-inf,+inf)=(2,2); 0 real candidates.
+fixed ranks later=3 earlier=4: squarefree 4; Sturm (-inf,+inf)=(3,1); 2 real candidates.
+fixed ranks later=3 earlier=5: squarefree 4; Sturm (-inf,+inf)=(3,1); 2 real candidates.
+fixed ranks later=4 earlier=1: squarefree 4; Sturm (-inf,+inf)=(3,1); 2 real candidates.
+fixed ranks later=4 earlier=2: squarefree 4; Sturm (-inf,+inf)=(3,1); 2 real candidates.
+fixed ranks later=4 earlier=3: squarefree 4; Sturm (-inf,+inf)=(2,2); 0 real candidates.
+fixed ranks later=4 earlier=5: squarefree 4; Sturm (-inf,+inf)=(3,1); 2 real candidates.
+fixed ranks later=5 earlier=1: squarefree 4; Sturm (-inf,+inf)=(3,1); 2 real candidates.
+fixed ranks later=5 earlier=2: squarefree 4; Sturm (-inf,+inf)=(3,1); 2 real candidates.
+fixed ranks later=5 earlier=3: squarefree 4; Sturm (-inf,+inf)=(3,1); 2 real candidates.
+fixed ranks later=5 earlier=4: squarefree 4; Sturm (-inf,+inf)=(3,1); 2 real candidates.
+PASS 20 orientations; 38 real ordered triples in the necessary spectrum, not methods.

@@ -1,0 +1,13 @@
+module
+
+import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveG1I3Degree
+
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_middle_X_degree_le
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_deck_X_degree_le
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_nodal_X_degree_le
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_rear_scalar_X_degrees
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_rear_X_degree_le
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_bracket_X_degree_le
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_ordinary_row_X_degree_le
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_primitive_I3_X_degree_le
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_opposite_I3_g1_natDegree_le

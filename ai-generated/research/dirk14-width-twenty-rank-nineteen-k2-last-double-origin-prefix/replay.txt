@@ -1,0 +1,7 @@
+pin dirk14-width-twenty-rank-nineteen-k2-last-double-nonzero-complement-exclusion 79d7c9a34e4de94fcc82089a70987adce1eec56fbade33396695088703c6fa94
+pin dirk14-width-twenty-rank-nineteen-k2-rank-three-clock-dispatch 14bb3ba1dfdcb8b8e704eecbd76f367218ca75470c031f301078942bdf221890
+pin dirk14-width-twenty-rank-nineteen-k2-third-contains-core-gaussian-exclusion 0236aad2c3a214769b0cd08cd2cc01f3ccbe98f99853cdaf7ec8c740ff8528fa
+pin dirk14-width-twenty-unmarked-rank-nineteen-terminal-mark-stop d188c5f3f863feb8746007e77e469d3de8ae339c36a36f837d4e7a990cf51c15
+anchored Gauss: 105 third-pivot, 105 inner-root, 140 fourth and 420 fifth primitive guards
+anchored Gauss: all 420 actual five-witness reciprocal matrices have rank five
+principal projection and exact early-prefix weighted source isolation checked

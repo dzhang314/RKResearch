@@ -1,0 +1,3 @@
+matched : all 7813 elementary weights equal; grade 10/11 vector mismatch counts [0, 0] nonzero propagated grade-11 terms 0
+mixed : all 7813 elementary weights equal; grade 10/11 vector mismatch counts [1, 11] nonzero propagated grade-11 terms 1
+exceptional raw-15/clean-16-and-18: beta removed, sigma and epsilon survive unchanged, h15 = b16 = 0

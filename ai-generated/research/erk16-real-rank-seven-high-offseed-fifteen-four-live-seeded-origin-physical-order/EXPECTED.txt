@@ -1,0 +1,4 @@
+prime 1033: roots 207 235 353 517 681 799 827
+prime 1033: 210 nonzero collinearity tests, product 961
+prime 100483: roots 20663 31794 41307 50242 59177 68690 79821
+prime 100483: 210 nonzero collinearity tests, product 76779

@@ -1,0 +1,9 @@
+fixed right-Radau: seven rational orthogonality identities
+Lobatto numerical-zero, prime 1033: roots 207 235 353 517 681 799 827
+Lobatto numerical-zero, prime 1033: 42 nonzero tests, product 762
+Lobatto numerical-zero, prime 100483: roots 20663 31794 41307 50242 59177 68690 79821
+Lobatto numerical-zero, prime 100483: 42 nonzero tests, product 72252
+fixed right-Radau, prime 77569: roots 18857 35574 42768 62625 71956 74510 76387
+fixed right-Radau, prime 77569: 210 nonzero tests, product 67274
+fixed right-Radau, prime 118571: roots 12524 22474 75555 77812 89014 97239 107574
+fixed right-Radau, prime 118571: 210 nonzero tests, product 62424

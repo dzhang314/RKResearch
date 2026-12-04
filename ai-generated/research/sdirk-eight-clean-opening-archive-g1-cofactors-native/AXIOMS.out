@@ -1,0 +1,24 @@
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.G1RawFit.archive_raw_Q_g1_fit_of_check' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.G1RawFit.archive_raw_Q1_g1_fit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.G1RawFit.archive_raw_Q2_g1_fit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.G1RawFit.archive_raw_Q3_g1_fit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.G1RawFit.archive_g1_q_degree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.G1RawFit.archive_g1_raw_Q_fit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.G1RawFit.archive_g1_guard_live' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.G1RawFit.archive_g1_primitive_q' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

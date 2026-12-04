@@ -2,6 +2,8 @@
 
 An order-nine strict SDIRK method over the reals needs at least **eleven sequential layers** if it is A-stable. There is an L-stable rational method with exact order nine and eleven layers (488 physical stages). Consequently eleven is the minimum for either stability requirement, without a bound on the total stage count. The lower bound even counts only dependency paths ending at a stage with nonzero output weight. Here a path of length \(d\) has \(d+1\) layers.
 
+The [compact follow-up](../sdirk-nine-stable-depth-compact/README.md) gives **37-stage real-algebraic** and **47-stage rational** witnesses for the same L-stable function, still at the optimal eleven layers. The 488-stage realization below is retained as the initial construction.
+
 For comparison, without a stability requirement the [minimum is eight layers](../strict-sdirk-depth-over-rings/README.md#order-nine), attained by the 13-stage order-nine method. This result does not determine the stable minimum **stage count**. It is a written proof with exact arithmetic replays, not a Lean formalization.
 
 ## Lower bound: rule out every rational function from ten or fewer layers

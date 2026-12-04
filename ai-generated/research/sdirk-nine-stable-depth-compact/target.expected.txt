@@ -1,0 +1,1 @@
+Both exact numerators reproduce the previously certified L-stable function.

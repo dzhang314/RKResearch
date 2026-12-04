@@ -1,0 +1,2 @@
+{"p":211,"nodes":[55,82,106,130,157],"stages":37,"count":486,"orderTenChainDefect":60,"numerator":[1,145,168,59,62,49,35,85,194,207,3,0]}
+{"p":269,"nodes":[46,74,135,196,224],"stages":37,"count":486,"orderTenChainDefect":124,"numerator":[1,78,212,201,93,207,139,189,260,197,3,0]}

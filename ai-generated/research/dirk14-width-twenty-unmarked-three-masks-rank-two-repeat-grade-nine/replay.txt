@@ -1,0 +1,8 @@
+dirk14-width-twenty-unmarked-three-masks-rank-two-two-reflected-repeats 7
+dirk14-width-twenty-unmarked-three-masks-live-pole-uniform-ranks 7
+Verified 2 direct mathematical endpoint manifests and all entries.
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-GRADE-SIX.md 1
+ai-generated/lower-bounds/proof-dependencies/dirk_multigrade_confluent_cut_rank_and_weighted_reflection_20261123.md 1
+actual reflected recurrence: local D3/D4 yields exact clock doubling
+1237: Gaussian clock polynomial and its doubled translate are coprime
+1493: Gaussian clock polynomial and its doubled translate are coprime

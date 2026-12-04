@@ -1,0 +1,14 @@
+Affine N and quadratic D3 earned by the literal tail, nu_z 6.854600464 nu_fourthlast -14.38509200
+D5 reduced numerator/denominator degrees: 3,3; only zero-score factors canceled.
+Bordered numerator degree 15; degree 11 after the four forbidden score factors.
+Degree-32 resultant: four linear factors plus irreducible degree 28; beta-leading drop is not a projected root.
+Exactly one infinity point: [1:197197/6470:0].
+Zero-score fibre: 11965926062695*alpha + 389087106478002
+Zero-score fibre: 131625186689645*alpha + 8918994337257376
+Zero-score fibre: 131625186689645*alpha + 13091945257454989
+Zero-score fibre: 552825784096509*alpha + 26104404408834919
+Fourteen real roots in the off-axis factor; all simple.
+Individual score axis alpha : 1 cubic real roots; no bordered zero there.
+Individual score axis beta : 3 cubic real roots; no bordered zero there.
+Exact finite witness (prime, alpha, beta, nonzero linear pivot, frozen signed square) (1009, 137, 556, 211, 381)
+All admissible affine-plane intersections excluded by zero score or the actual frozen primitive square.

@@ -1,0 +1,7 @@
+module
+
+public import RKCert.ReviewedNative.PolynomialRankOneConstantColumns
+public import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveFrontExterior
+
+#print axioms RKResearch.Certified.PolynomialRankOneConstantColumns.det_X_sq_of_common_constant
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.ArchiveQ0.FrontSlot.front_slot_read

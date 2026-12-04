@@ -1,0 +1,8 @@
+Affine N and quadratic D3 earned by the literal tail, nu_z 6.854600464 nu_fourthlast -14.38509200
+Affine score axis 0 with 1 real unobstructed cubic roots
+Causal elimination leaves residual equations and controls 18 21
+Exact small affine pivotal rank 17
+All actual necessary affine components passed exactly.
+Fraction-free core denominator bits 2901 249
+All 1,205 original conditions through order ten passed on axis 0
+Original order-eleven full list axis 0 pass 1482 of 1842 and 5+5 mixed fail 45 of 45

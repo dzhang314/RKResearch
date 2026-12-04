@@ -1,0 +1,3 @@
+two-atom Hankel determinant and both vanished leading coefficients checked symbolically
+real interpolation fixture: seven simple real prefix roots and four distinct real late roots, disjoint; Hermite holds and monic pole residual is 147/32
+generic inlet: both original stage-11 candidates fail the parameter-free Hermite determinant (883, 349 modulo 1009)

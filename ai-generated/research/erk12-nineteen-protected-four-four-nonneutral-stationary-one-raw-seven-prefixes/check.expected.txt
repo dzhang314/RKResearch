@@ -1,0 +1,21 @@
+e=1 a=2: octic real=8, derivative-cubic positive discriminants=3, first a-raw at 3 positive discriminant=0; 22 normalized ordered prefixes.
+e=1 a=3: octic real=6, derivative-cubic positive discriminants=3, first a-raw at 3 positive discriminant=0; 18 normalized ordered prefixes.
+e=1 a=4: octic real=8, derivative-cubic positive discriminants=3, first a-raw at 3 positive discriminant=0; 22 normalized ordered prefixes.
+e=1 a=5: octic real=8, derivative-cubic positive discriminants=3, first a-raw at 3 positive discriminant=0; 22 normalized ordered prefixes.
+e=2 a=1: octic real=8, derivative-cubic positive discriminants=3, first a-raw at 3 positive discriminant=1; 24 normalized ordered prefixes.
+e=2 a=3: octic real=6, derivative-cubic positive discriminants=3, first a-raw at 3 positive discriminant=1; 20 normalized ordered prefixes.
+e=2 a=4: octic real=6, derivative-cubic positive discriminants=2, first a-raw at 3 positive discriminant=0; 16 normalized ordered prefixes.
+e=2 a=5: octic real=6, derivative-cubic positive discriminants=2, first a-raw at 3 positive discriminant=0; 16 normalized ordered prefixes.
+e=3 a=1: octic real=6, derivative-cubic positive discriminants=3, first a-raw at 3 positive discriminant=1; 20 normalized ordered prefixes.
+e=3 a=2: octic real=6, derivative-cubic positive discriminants=3, first a-raw at 3 positive discriminant=1; 20 normalized ordered prefixes.
+e=3 a=4: octic real=6, derivative-cubic positive discriminants=2, first a-raw at 3 positive discriminant=0; 16 normalized ordered prefixes.
+e=3 a=5: octic real=6, derivative-cubic positive discriminants=2, first a-raw at 3 positive discriminant=0; 16 normalized ordered prefixes.
+e=4 a=1: octic real=6, derivative-cubic positive discriminants=3, first a-raw at 3 positive discriminant=1; 20 normalized ordered prefixes.
+e=4 a=2: octic real=6, derivative-cubic positive discriminants=2, first a-raw at 3 positive discriminant=1; 18 normalized ordered prefixes.
+e=4 a=3: octic real=6, derivative-cubic positive discriminants=2, first a-raw at 3 positive discriminant=1; 18 normalized ordered prefixes.
+e=4 a=5: octic real=4, derivative-cubic positive discriminants=2, first a-raw at 3 positive discriminant=0; 12 normalized ordered prefixes.
+e=5 a=1: octic real=6, derivative-cubic positive discriminants=3, first a-raw at 3 positive discriminant=1; 20 normalized ordered prefixes.
+e=5 a=2: octic real=6, derivative-cubic positive discriminants=2, first a-raw at 3 positive discriminant=1; 18 normalized ordered prefixes.
+e=5 a=3: octic real=6, derivative-cubic positive discriminants=2, first a-raw at 3 positive discriminant=1; 18 normalized ordered prefixes.
+e=5 a=4: octic real=6, derivative-cubic positive discriminants=2, first a-raw at 3 positive discriminant=0; 16 normalized ordered prefixes.
+All 20 root orders. Prefix counts 252 + 100 + 20 = 372; not tableaux.

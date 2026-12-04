@@ -1,0 +1,21 @@
+fixed-field root IDs e=0 a=1: required direct primitive nonzero; single-canonical-amplitude raw ratio off all seven Lobatto nodes
+fixed-field root IDs e=0 a=2: required direct primitive nonzero; single-canonical-amplitude raw ratio off all seven Lobatto nodes
+fixed-field root IDs e=0 a=3: required direct primitive nonzero; single-canonical-amplitude raw ratio off all seven Lobatto nodes
+fixed-field root IDs e=0 a=4: required direct primitive nonzero; single-canonical-amplitude raw ratio off all seven Lobatto nodes
+fixed-field root IDs e=1 a=0: required direct primitive nonzero; single-canonical-amplitude raw ratio off all seven Lobatto nodes
+fixed-field root IDs e=1 a=2: required direct primitive nonzero; single-canonical-amplitude raw ratio off all seven Lobatto nodes
+fixed-field root IDs e=1 a=3: required direct primitive nonzero; single-canonical-amplitude raw ratio off all seven Lobatto nodes
+fixed-field root IDs e=1 a=4: required direct primitive nonzero; single-canonical-amplitude raw ratio off all seven Lobatto nodes
+fixed-field root IDs e=2 a=0: required direct primitive nonzero; single-canonical-amplitude raw ratio off all seven Lobatto nodes
+fixed-field root IDs e=2 a=1: required direct primitive nonzero; single-canonical-amplitude raw ratio off all seven Lobatto nodes
+fixed-field root IDs e=2 a=3: required direct primitive nonzero; single-canonical-amplitude raw ratio off all seven Lobatto nodes
+fixed-field root IDs e=2 a=4: required direct primitive nonzero; single-canonical-amplitude raw ratio off all seven Lobatto nodes
+fixed-field root IDs e=3 a=0: required direct primitive nonzero; single-canonical-amplitude raw ratio off all seven Lobatto nodes
+fixed-field root IDs e=3 a=1: required direct primitive nonzero; single-canonical-amplitude raw ratio off all seven Lobatto nodes
+fixed-field root IDs e=3 a=2: required direct primitive nonzero; single-canonical-amplitude raw ratio off all seven Lobatto nodes
+fixed-field root IDs e=3 a=4: required direct primitive nonzero; single-canonical-amplitude raw ratio off all seven Lobatto nodes
+fixed-field root IDs e=4 a=0: required direct primitive nonzero; single-canonical-amplitude raw ratio off all seven Lobatto nodes
+fixed-field root IDs e=4 a=1: required direct primitive nonzero; single-canonical-amplitude raw ratio off all seven Lobatto nodes
+fixed-field root IDs e=4 a=2: required direct primitive nonzero; single-canonical-amplitude raw ratio off all seven Lobatto nodes
+fixed-field root IDs e=4 a=3: required direct primitive nonzero; single-canonical-amplitude raw ratio off all seven Lobatto nodes
+20/20 chronological root orders pass in the exact degree-eight splitting field

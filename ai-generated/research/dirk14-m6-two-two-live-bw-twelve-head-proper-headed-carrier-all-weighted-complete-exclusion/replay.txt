@@ -1,0 +1,27 @@
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-all-weighted-causal-shear 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-all-weighted-zero-g-early-gaps 8
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-fourth-visibility 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-retained-root-raw15-fourth-window 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-repeat-formal-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-pure-fifth-exclusion 9
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-unit-fifth-exclusion 9
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-consecutive-fourth 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-raw13-pure-scale-exclusion 8
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-raw13-unit-exclusion 8
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-raw13-repeat-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-consecutive-fifth-equations 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-raw12-formal-repeat-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-consecutive-zero-fifth-diagonal-exclusion 9
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-zero-fifth-raw12-pure-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-zero-fifth-raw12-unit-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-nonzero-fifth-direct-exclusion 7
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-raw16-nonzero-fifth-pure-unit-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-retained-raw15-raw14-interposition 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-retained-raw15-raw14-pure-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-retained-raw15-raw14-unit-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-retained-raw15-consecutive-fourth-fifth-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-retained-raw14-proper-formal-raw13-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-retained-raw14-pure-unit-raw13-exclusion 6
+Verified 24 direct mathematical endpoint manifests and all entries.
+Zero and nonzero reciprocal transfer, exact prefix matching and undivided recurrence checked.
+Literal debuts raw16, raw15, raw14; two early zero-G subcases and all late physical destinations.

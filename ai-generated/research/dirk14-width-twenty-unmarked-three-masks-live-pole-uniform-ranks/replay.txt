@@ -1,0 +1,9 @@
+dirk14-width-twenty-unmarked-three-masks-rank-one-complete 7
+dirk14-width-twenty-unmarked-three-masks-pole-interleaving 7
+dirk14-width-twenty-unmarked-three-masks-live-pole-cubic-locality 7
+Verified 3 direct mathematical endpoint manifests and all entries.
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-GRADE-SIX.md 1
+ai-generated/lower-bounds/proof-dependencies/dirk_multigrade_confluent_cut_rank_and_weighted_reflection_20261123.md 1
+literal local square moments: 3 for M3 and 2 for the borderline M4
+silent forces borderline t=k−1; terminal moving line excludes it
+uniform rank cut t≤k−2; exact moving dimensions 0, 1, 2

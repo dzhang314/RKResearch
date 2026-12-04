@@ -1,0 +1,47 @@
+# The cleared three-mask branch has no silent poles and only a small quadratic local core
+
+**Uniform rank and physical restrictions.** Consider the actual real ordinary order-14 20-stage non-\(C(2)\) cell with \((e_6,e_7,e_{11})=(13,14,20)\), the three literal cleared masks, \(f_4=4\), and nonzero ordinary moving coupling. All rank-zero and rank-one invariant reverse cores were already excluded; let \(k=2\) or \(3\) be its actual invariant rank. The exterior scalar relation is \(L_7(c)=wS(c)\). Every actual live root of \(S\) is varying; in fact no pole is silent in the precise previously defined sense. If \(t\) is the number of pole fibres with at least three distinct numerical values of \(w\), then \(t\le k-2\). Thus at \(k=2\) every live pole has exactly two head values, and at \(k=3\) at most one can have more.
+
+Moreover \(M_3\) lies in the local quadratic annihilator \(K\) defined below, and the moving parts of \(M_4,M_5\) are contained in the genuine line of \(bw\) and plane of \(bw,Cbw\), respectively. This gives
+\[
+             e_8\ge18-k,\qquad e_9\ge19-k,\qquad e_{10}\ge20-k+t.
+\]
+If the actual terminal exterior group is a singleton, the last bound improves to \(e_{10}\ge21-k+t\). Every exterior row belongs to the union of supports of \(M_7\), so there are at least seventeen physical rows in that union. At \(k=2\) the first reflected weighted proper row has a strictly earlier physical exterior partner with the same clock and the same head. The real width interval is unchanged.
+
+## 1. A genuinely local quadratic filter
+
+We use the actual [live-pole locality](../dirk14-width-twenty-unmarked-three-masks-live-pole-cubic-locality/README.md), the [crossed-pole relation](../dirk14-width-twenty-unmarked-three-masks-pole-interleaving/README.md) and the [complete rank-one cut](../dirk14-width-twenty-unmarked-three-masks-rank-one-complete/README.md). The genuine head \(w\) is in \(F_4\) and zero on each mask. The true invariant signed core \(U_r\) is the direct sum of the clock-local pieces, with separate mask classes. On an exterior fibre its local piece is exactly the annihilator of \(1,w\). At a nonpole, \(w\) is a function of the clock; at a pole with at most two distinct head values, \(w^2\) is still affine in \(w\) on that entire fibre. Only a fibre with three or more distinct head values can carry an extra quadratic functional.
+
+Let \(K\subset U_r\) consist of the vectors with zero pairing with the restriction of \(w^{\odot2}\) on each individual exterior fibre. This is clock invariant. At a fibre with at least three distinct heads the additional condition is independent, since the square is not affine in the head on three distinct values; all other fibres already satisfy it. Thus \(\dim K=k-t\). We call those \(t\) fibres irregular. For the actual \(D_3\in U_r\), the genuine pairings with \(w^{\odot2}c^{\odot m}\), \(m=0,1,2\), vanish (their grades are at most ten). They enforce the local square condition separately at all irregular pole clocks, by Vandermonde on at most three distinct numerical roots. Thus \(D_3\in K\), and it is nonzero from its actual reflected first proper row. Therefore \(t\le k-1\).
+
+## 2. How the moving line is forced before excluding equality
+
+Write \(\delta\) for the number of live pole clocks, which are exactly the roots of \(\gcd(S,L_7)\) by trace rank, and use cancelled numerator \(P_*\) and denominator \(S_*\). For the actual moving data of \(M_4\) and of \(bw\), the genuine square and cube equations give
+\[
+       S_*Z-P_*^2Q=V_{\rm off}W,\qquad \deg W\le0 .
+\]
+In its kernel \(W=0\), \(Q=S_*Q_1\) with \(\deg Q_1\le\delta-k\). Any simple varying pole with two distinct nonformal values forces \(Q_1\) to vanish there: the true square residual uses its nonzero variance and the local core annihilates the square, even if the values repeat. Any multiple varying pole with exactly two values also forces this root, since \(Q(\rho)=0\) in the kernel, leaving only the local core, which kills the square as well. These are exactly the regular (non-silent, nonirregular) poles.
+
+There is at most one silent pole by the true Gaussian crossed primitives. If there is a silent pole, then \(W=0\) identically for the allowed moving data, by the repeated two-value silent square identity, or by the stricter degree cap of a constant pole. The regular roots number \(\delta-1-t\). The moving numerator of \(bw\) is nonzero, so \(\delta-1-t\le\delta-k\) and \(t\ge k-1\). Hence \(t=k-1\), and those roots admit at most one moving dimension. Its line is the actual \(bw\) quotient.
+
+If there is no silent pole, the regular roots number \(\delta-t\ge\delta-k+1\), so the kernel \(W=0\) is zero. The residual \(W\) is at most constant. Again the moving part of \(M_4\) lies in the genuine line of \(bw\).
+
+## 3. The actual terminal rules out \(t=k-1\) and therefore all silent poles
+
+Suppose \(t=k-1\), so \(K=\mathbb R D_3\). The physical terminal row has \(c_s=1\), \(b_s\ne0\), zero reversed operator row, and nonzero relative head \(w_s\) because \(L_7(1)=1\). If its exterior numerical group had a repeat, that would spend the one invariant direction not already forced by the \(t\) irregular groups. Each irregular group would spend exactly one, all killed in \(K\), and \(K\) would be the one-dimensional sum-zero space of the two-row terminal group. But \((D_3)_s=0\) by the actual terminal equations, contradicting \(D_3\ne0\). Thus the terminal exterior group is a singleton; all core vectors have zero terminal entry.
+
+Since \(ND_3\in M_4\) and its terminal entry is zero, it cannot have a moving component on the line of \(bw\), whose terminal entry is nonzero. Consequently \(ND_3\in U_r\). Its genuine pairings with \(w^{\odot2}\) and \(c w^{\odot2}\) vanish (because \(M_4=\operatorname{Ann}E_9\)). At most two irregular groups exist here, since \(t=k-1\le2\). These two equations again force the square condition separately on each, so \(ND_3\in K\). The true \(K=\mathbb R D_3\) is now simultaneously \(N\)- and clock-invariant. The causal quotient would erase the original \(D_3\), keep \(D_2=0\), and preserve the nonzero reflected scalar \(Yb\) because the removed core kills summation. This makes the first proper quotient diagonal both \(y/2\) and \(y/3\) at \(y\ne0\), a contradiction. Hence \(t\le k-2\), which also excludes all silent poles by §2.
+
+## 4. Uniform ranks and physical duplicate support
+
+Now every actual pole is varying, and at least \(\delta-k+2\) are regular. For \(M_3\), the square residual always has \(W=0\), \(\deg Q_1\le\delta-k-1\); the regular roots force every \(Q=0\). The same local pairing then gives \(M_3\subset K\), not just the original \(D_3\). For \(M_5\), the genuine single square pairing gives \(\deg W\le1\), and in its kernel \(\deg Q_1\le\delta-k+1\); the regular roots force that kernel to be zero. Both actual numerators \(T,xT\) of \(bw,Cbw\) satisfy the same single square equation by the two genuine cube moments, and are independent. This proves the stated moving plane and rank counts. The no-pole case has the same statements using the already pinned no-pole theorem and \(K=U_r\).
+
+If the exterior terminal group is a singleton and \(M_3=K\), then \(N M_3\subset M_4\) has terminal entry zero and thus lies in \(U_r\) by the moving line. The two square pairings at grade at most nine then place it inside \(K\), since now \(t\le1\). The same forbidden quotient rules out \(M_3=K\), proving the stronger terminal-singleton rank.
+
+For the union of supports, an exterior coordinate outside the support of \(M_7\) would be a literal axis in \(E_6\). Off poles the effective barycentric head is constant and nonzero on each exterior group, so no off-pole exterior axis is clean. At the poles the off-pole trace has rank \(10-\delta\): it is exactly \(\mathcal P_{9-\delta}/S_*\) there, since the formal numerator span has that dimension, and the \(17-k-\delta-t_{\rm var}\) off-pole labels, with \(t_{\rm var}=\delta\) now, number at least \(10-\delta\). The exterior trace kernel on those labels is therefore exactly the \(\delta\)-dimensional space of genuine localized pole profiles. At a single pole the only candidate axis is a multiple of its local \(\epsilon\). If this nonzero profile is supported on a singleton exterior row, then either the whole fibre is constant or the other heads all equal the formal value and the singleton is its only nonformal value. Either is silent, impossible. Hence there is no clean exterior axis. On the masks a missing row can occur only in a singleton mask, because each local repeated mask group has its full sum-zero invariant directions. Thus at most three physical rows are absent from the support union.
+
+Finally at \(k=2\) there are no irregular poles, and \(D_3\) is local. On a varying pole fibre with two distinct head values it has zero sum on each separate head value, because it annihilates \(1,w\) there. The same is true trivially on an off-pole single-head group. At the first reflected weighted proper row its original \(D_3\) entry is nonzero, and all earlier reversed entries are zero. Therefore its head class has a partner strictly later in reverse, at the same clock and same head, hence earlier in physical order.
+
+## Replay
+
+Both exact modes verify the square-moment budgets, the local dimension accounting, and the strictly distinct moment comparisons. The real rooted-data, physical quotient and pole interleaving are the pinned mathematical proof, not a whole-tableau Lean theorem.

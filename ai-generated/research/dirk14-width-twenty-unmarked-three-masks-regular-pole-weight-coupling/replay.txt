@@ -1,0 +1,8 @@
+dirk14-width-twenty-unmarked-three-masks-rank-two-repeat-grade-nine 7
+dirk14-width-twenty-unmarked-three-masks-rank-two-two-reflected-repeats 7
+dirk14-width-twenty-unmarked-three-masks-live-pole-uniform-ranks 7
+Verified 3 direct mathematical endpoint manifests and all entries.
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-GRADE-SIX.md 1
+ai-generated/lower-bounds/proof-dependencies/dirk_multigrade_confluent_cut_rank_and_weighted_reflection_20261123.md 1
+regular simple and multiple poles: both actual class eta pools nonzero
+rank two: 15 exterior head classes; 14 necessarily have physical nonzero ordinary weights

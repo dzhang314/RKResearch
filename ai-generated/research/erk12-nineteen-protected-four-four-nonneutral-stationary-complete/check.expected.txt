@@ -1,0 +1,28 @@
+0 1 canonical full harmonic cubic: fixed quadratic/cubic gcd 1
+raw resultant 17
+after cubic joins 8
+candidate 0 1 repeat 8 quadratic leading coefficient a unit; honest/canonical both excluded
+raw resultant 33
+after cubic joins 13
+candidate 0 1 double 13 quadratic leading coefficient a unit; honest/canonical both excluded
+0 2 canonical full harmonic cubic: fixed quadratic/cubic gcd 1
+raw resultant 17
+after cubic joins 8
+candidate 0 2 repeat 8 quadratic leading coefficient a unit; honest/canonical both excluded
+raw resultant 33
+after cubic joins 13
+candidate 0 2 double 13 quadratic leading coefficient a unit; honest/canonical both excluded
+0 4 canonical full harmonic cubic: fixed quadratic/cubic gcd 1
+raw resultant 17
+after cubic joins 8
+candidate 0 4 repeat 8 quadratic leading coefficient a unit; honest/canonical both excluded
+raw resultant 33
+after cubic joins 13
+candidate 0 4 double 13 quadratic leading coefficient a unit; honest/canonical both excluded
+4 0 canonical full harmonic cubic: fixed quadratic/cubic gcd 1
+raw resultant 17
+after cubic joins 8
+candidate 4 0 repeat 8 quadratic leading coefficient a unit; honest/canonical both excluded
+raw resultant 33
+after cubic joins 13
+candidate 4 0 double 13 quadratic leading coefficient a unit; honest/canonical both excluded

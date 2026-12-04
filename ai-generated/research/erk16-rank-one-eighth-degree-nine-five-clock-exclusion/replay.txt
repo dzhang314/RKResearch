@@ -1,0 +1,6 @@
+row 5, columns 0,2: degree 914 preserved, order at r=0 at least 124, cleared degree 790 at 65521
+row 5, columns 0,4: degree 920 preserved, order at r=0 at least 130, cleared degree 790 at 65521
+row 5, columns 2,4: degree 926 preserved, order at r=0 at least 136, cleared degree 790 at 65521
+row 0, columns 0,2: degree 914 preserved, order at r=0 at least 124, cleared degree 790 at 65521
+generic characteristic-zero exclusion by leading-unit transfer
+r=3/4: exact degrees 18 and 36, characteristic-zero gcd constant

@@ -1,0 +1,4 @@
+paired primitive: X**2*(-X + 2*t)**2/4
+new feature coefficient: t*(-X + 2*t)
+two-model difference: -X**3*(3*X**2 - 15*X*t + 20*t**2)/(12*t**2)
+quadratic discriminant: -15*t**2

@@ -1,0 +1,5 @@
+exact rational-function identity of the seventh to eighth chronological branch at fixed beta; three-dimensional validated extra-stage zero
+physical tenth clock in (.28844236,.28844237), mark in (-.000476809,-.000476807); all three original anchored primitive values realized in its actual physical row
+sixteen distinct marked clocks with gap >.03314, min individual |bf|>5.031e-13, fourteen positive and five negative weights
+all 7813 original trees through twelve, max absolute enclosure <2.42e-185; a size-thirteen residual is in (.00000196854,.00000196856)
+none of the nine remaining preterminal sites can be placed at stage eleven for all three anchored primitives on this fixed scalar completion

@@ -1,0 +1,3 @@
+reflection projections [22,16,12]: gcd endpoint^4 times linear times irreducible sextic
+degree-1 candidate field: linear reflected scale, nonzero first 3-by-3 moment minor
+degree-6 candidate field: linear reflected scale, nonzero first 3-by-3 moment minor

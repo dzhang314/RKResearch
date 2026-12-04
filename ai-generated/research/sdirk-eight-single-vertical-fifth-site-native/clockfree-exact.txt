@@ -1,0 +1,6 @@
+phase 1 prime 1009 S and gate affine in a, x numerator and denominator independent of a; eliminated gate degrees 53 20 root-gcd 1
+phase 1 prime 1013 S and gate affine in a, x numerator and denominator independent of a; eliminated gate degrees 53 20 root-gcd 1
+phase 1 prime 1033 S and gate affine in a, x numerator and denominator independent of a; eliminated gate degrees 53 20 root-gcd 1
+phase 2 prime 1009 S and gate affine in a, x numerator and denominator independent of a; eliminated gate degrees 54 20 root-gcd 1
+phase 2 prime 1013 S and gate affine in a, x numerator and denominator independent of a; eliminated gate degrees 54 20 root-gcd 1
+phase 2 prime 1033 S and gate affine in a, x numerator and denominator independent of a; eliminated gate degrees 54 20 root-gcd 1

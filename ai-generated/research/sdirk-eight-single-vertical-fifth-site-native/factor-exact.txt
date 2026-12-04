@@ -1,0 +1,6 @@
+1 1009 exact whole-fibre 2*k*det5=t^3*H3*(rr*Q(x)+6*beta*k*T00*(x-a)); degree 96
+2 1009 exact whole-fibre 2*k*det5=t^3*H3*(rr*Q(x)+6*beta*k*T00*(x-a)); degree 84
+1 1013 exact whole-fibre 2*k*det5=t^3*H3*(rr*Q(x)+6*beta*k*T00*(x-a)); degree 96
+2 1013 exact whole-fibre 2*k*det5=t^3*H3*(rr*Q(x)+6*beta*k*T00*(x-a)); degree 84
+1 1033 exact whole-fibre 2*k*det5=t^3*H3*(rr*Q(x)+6*beta*k*T00*(x-a)); degree 96
+2 1033 exact whole-fibre 2*k*det5=t^3*H3*(rr*Q(x)+6*beta*k*T00*(x-a)); degree 84

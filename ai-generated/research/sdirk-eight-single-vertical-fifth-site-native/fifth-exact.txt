@@ -1,0 +1,10 @@
+1 affine strict/fifth-tap gate resultant degree 20 clear power 21 protected numerator 17 modular relator degree 95 correction degree 2542 bytes 270120 orientation sign/scale and exact whole-fibre residue equality checked
+2 affine strict/fifth-tap gate resultant degree 20 clear power 21 protected numerator 17 modular relator degree 83 correction degree 2237 bytes 238581 orientation sign/scale and exact whole-fibre residue equality checked
+Data One ffd7f7ce 267126
+Grid One c685ecd3 554
+Arithmetic One 2c7de299 1417
+Resultant One 8a214412 2351
+Data Two 717c1dc8 235600
+Grid Two 9e3358e6 554
+Arithmetic Two 30a12b3c 1416
+Resultant Two 5e0f81cb 2339

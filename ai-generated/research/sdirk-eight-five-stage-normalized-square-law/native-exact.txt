@@ -1,0 +1,20 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'RKResearch.Certified.Graded.CausalFour.Chain.firstFive_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.CausalFour.Chain.normalized_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DelayedRatio.FifthTaps.newton_four_actions' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.DelayedRatio.FifthTaps.moment_cofactors' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.DelayedRatio.FifthTaps.operator_moments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.FiveCoordinate.Local.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.FiveCoordinate.Local.ordinary_binding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.FiveCoordinate.Local.signed_binding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.FiveCoordinate.Local.original_local_laws' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

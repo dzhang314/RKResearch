@@ -1,0 +1,6 @@
+phase 1 prime 1009 full-fibre Newton basis {1,h,h(h-t),H}, Cramer moments and all four archived row entries agree
+phase 2 prime 1009 full-fibre Newton basis {1,h,h(h-t),H}, Cramer moments and all four archived row entries agree
+phase 1 prime 1013 full-fibre Newton basis {1,h,h(h-t),H}, Cramer moments and all four archived row entries agree
+phase 2 prime 1013 full-fibre Newton basis {1,h,h(h-t),H}, Cramer moments and all four archived row entries agree
+phase 1 prime 1033 full-fibre Newton basis {1,h,h(h-t),H}, Cramer moments and all four archived row entries agree
+phase 2 prime 1033 full-fibre Newton basis {1,h,h(h-t),H}, Cramer moments and all four archived row entries agree

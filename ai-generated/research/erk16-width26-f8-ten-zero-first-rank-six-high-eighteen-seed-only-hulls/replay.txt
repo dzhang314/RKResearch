@@ -1,0 +1,6 @@
+Lobatto nine earlier-unit primitives: [28, 56, 70, 56]
+Lobatto eight proper primitives: [6, 36, 90, 120]
+scaled cubic plus proper root: two degree-20 minors, gcd 1
+one-parameter cubic: resultant degrees 120,115; gcd a^25 K6^5
+one-parameter quartic (offseed origin): 2 full degrees 120, gcd 1
+one-parameter quartic (seed origin): 3 full degrees 120, gcd 1

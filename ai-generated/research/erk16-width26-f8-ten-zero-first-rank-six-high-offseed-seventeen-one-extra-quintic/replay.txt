@@ -1,0 +1,6 @@
+fixed left Radau, d=4, e=0: residues [1368, 231]
+fixed left Radau, d=3, e=1: residues [2942, 1150]
+fixed Lobatto masked, d=4, e=0: residues [2691, 3743]
+fixed Lobatto masked, d=3, e=1: residues [2008, 2017]
+mixed moving Lobatto, d=4, e=1: degrees 120, 135, residue gcd 1
+mixed moving Lobatto, d=5, e=0: degrees 120, 60, residue gcd 1

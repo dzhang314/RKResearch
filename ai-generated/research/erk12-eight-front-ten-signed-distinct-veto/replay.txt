@@ -1,0 +1,6 @@
+size-5 exact anchored coefficients [(((), (), (), ()), -1/8), (((), (), ((),)), -1/8), (((), ((), ())), -1/8), (((), (((),),)), -7/20), ((((),), ((),)), -1/8), ((((), (), ()),), 1/10), ((((), ((),)),), 1/10), (((((), ()),),), 1/10), ((((((),),),),), 1)]
+exact size-6 anchored polynomial quotient dimension 3 plus B K
+shifted monic Gauss degree-six norm 1/11099088
+four lifted grade-six directions and selected minor (0, 3, 5, 11) 27/2560
+exact polynomial identities, endpoint defect and evaluation kernel pass
+both exact ten-output ratios X**3*(X - 1)**2/4 X**3*(X - 1)**2*(2*X + 1)/12

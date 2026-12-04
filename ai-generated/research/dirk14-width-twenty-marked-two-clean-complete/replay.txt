@@ -1,0 +1,12 @@
+dirk14-width-twenty-terminal-one-cubic-normalization 7
+dirk14-width-twenty-marked-rank-six-zero-pool-projection 7
+dirk14-width-twenty-marked-live-nonc2-complete 7
+dirk14-width-twenty-marked-live-q-label-cap 7
+dirk14-width-twenty-marked-c2-live-fifth-rank-dispatch 7
+dirk14-width-twenty-marked-c2-thirteen-live-two-clean-silent-early-clean-exclusion 7
+dirk14-width-twenty-marked-c2-thirteen-live-two-clean-silent-late-exclusion 7
+dirk14-width-twenty-marked-c2-thirteen-live-two-clean-missing-mask-complete 7
+dirk14-width-twenty-marked-c2-thirteen-live-two-clean-pair-reduction 7
+dirk14-width-twenty-marked-c2-fourteen-live-two-clean-exclusion 7
+Verified 10 direct mathematical endpoint manifests and all entries.
+All three physical two-clean placements are covered by their exact proof endpoints.

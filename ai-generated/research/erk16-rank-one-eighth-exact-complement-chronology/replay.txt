@@ -1,0 +1,2 @@
+normalized cubic second-stage pair: exactly the roots 0 and 1 in common
+fixed degree-seven hull: 60 nonzero first-stage primitives at p=131

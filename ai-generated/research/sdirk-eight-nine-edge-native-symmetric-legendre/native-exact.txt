@@ -1,0 +1,36 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'RKResearch.Certified.IntegerPolyRootReplay.DiagonalGrid.at_integer' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.IntegerPolyRootReplay.DiagonalGrid.fits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.IntegerPolyRootReplay.DiagonalGrid.all_of_slices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Expressions.physical_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Expressions.target_value' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Expressions.physical_degree' depends on axioms: [propext]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Expressions.target_degree' does not depend on any axioms
+'RKResearch.Certified.Graded.DepthNine.Legendre.identity_of_grid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.primitive_of_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Packed.strides22' depends on axioms: [propext]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Packed.magnitude22' depends on axioms: [propext]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Packed.integer22' depends on axioms: [propext]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Packed.gate22' depends on axioms: [propext]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Packed.all_gates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Packed.full_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.original_valuation_legendre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.two_primitive_inputs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

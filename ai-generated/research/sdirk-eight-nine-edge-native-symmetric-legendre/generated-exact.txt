@@ -1,0 +1,3 @@
+All 4,199 unsymmetrized and 2,219 symmetric coefficients match the independent historical valuation calculation.
+Generated source blocks and finite-grid files: 39 ; SHA256 8152c78f022ac938c1629f9cf92c70a8052940844f2a438759add4b67789a615
+The g=22 bound and integer gate, full cofactor semantics and original-field guards are independently checked in Lean.

@@ -1,0 +1,2 @@
+Fixed replay, first three counts repeated at 1033 and 100483: 210 (q1 seed-origin), 42 (q1 live-origin), 210 (q2 live-origin), all nonzero with earned denominators.
+Silent-origin exact 4001 calculation: 1135 distinct samples, degrees 210 and 588, gcd 1.

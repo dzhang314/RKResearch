@@ -1,0 +1,3 @@
+QUADRATIC H success 0.2 1.5 0.25 0.6 0.078015480245 0.8025650339361896 0.8025650339361896 0.08250360557678904 rank 5
+cubic interpolation kills the actual D H mixed term; size-five second difference is nonzero
+this fixed phase only cancels both raw output directions at the two clocks e,1

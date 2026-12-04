@@ -1,0 +1,4 @@
+zero v coefficient: only cubic field (a != 0,1), b=3a/5, true pencil gcd 1
+nonzero v coefficient: projection degrees 1298,1315, gcd degree 144
+degree-5 a field: exact double b root, true pencil gcd 1
+degree-3 a field: exact common b factor (b-1)^2, killed

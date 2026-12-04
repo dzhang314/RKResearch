@@ -1,0 +1,6 @@
+regular nineteen-variable contraction for the three true forward order-fourteen moment conditions, one complete terminal condition and the extra causal size-eight condition
+sixteen distinct nonzero physical marked weights on the unmarked-terminal support, min |bf|>8.262e-12 and pairwise gap >.00732; thirteen positive and six negative weights
+all three size-seven primitives fit seven scalar and four marked moments; eleven-by-eleven determinant >8.720e-21, exact physical action on every stage
+actual V8 has dimension 16 and contains the last coordinate; its projection on the earlier coordinates has dimension 15; the previously forbidden entry of the seven-row correction vanishes
+all 20299 original rooted trees through size thirteen have absolute defect below 3.051e-110; the previous b C^6 A c^6 - 1/98 defect now vanishes
+the size-fourteen residual b C^5 A c^7 - 1/112 lies in (-2.92830e-7,-2.92829e-7)

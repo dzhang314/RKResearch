@@ -1,0 +1,42 @@
+# An order-thirteen tableau with the full seven-scalar/four-marked primitive constraints
+
+On the [unmarked-terminal support](../dirk14-unmarked-terminal-real-twenty-stage-order-thirteen/README.md), the last example failed the order-fourteen condition \(\mathbf b^\top C^6 A\mathbf c^{\odot6}=1/98\) already in its low stage data. We correct this failure for **all inputs through size seven**, not just this one moment. There is an actual twenty-stage real DIRK tableau of ordinary order thirteen with this corrected action. It still fails order fourteen. There is no new unrestricted stage-count bound.
+
+## What order fourteen requires of the three primitive images
+
+The six early weighted marks, the hidden singleton, and unmarked measured sites \(0,s,1\) are as in the linked paper; keep the largest interior Gauss–Lobatto scale \(s=.935870074254\ldots\). Release the spectral formula and the assumption that primitive images have a low-degree polynomial-plus-mark representation. The free physical parameters are the seventh clock and mark, the eighth and ninth clocks, the quadratic scale \(\kappa\), and the cubic and quartic coefficients of \(L\). The eighth mark satisfies its actual chronological determinant, and the ninth mark satisfies its actual scalar quadratic. The weight-free backward terminal condition remains the cubic compatibility in the linked paper. Scalar quadrature through degree thirteen and the individual marked moments through degrees \(10,7,2\) remain guaranteed by the simple-root residue construction.
+
+Let \(E_j,\ j=0,1,2\), be the three independent known inputs of size at most seven which vanish on all first nine physical stages. They span the kernel on those stages of \(V_7=P_6+fP_3+\langle h\rangle\). In detail, their scalar polynomials are \(P_j=X(X-s)V_j\); interpolate \(V_j(r)=-f(r)r^{j-1}\) at the five early marks other than \(s\), use marked polynomial \((X-s)X^j\), and correct coordinate two with \(h\). The required values of \(W_j=AE_j\) at stages 10–20 are specified by
+\[
+ \mathbf b^\top C^k W_j=\int_0^1 x^k(JP_j)(x)\,dx\quad(0\le k\le6),
+ \qquad
+ \ell C^k W_j=0\quad(0\le k\le3),                                    \tag{1}
+\]
+where \(\ell=\mathbf b^\top\operatorname{diag}(\mathbf f)\), and \(J\) denotes integration from zero. The scalar part follows directly from the original order-fourteen equations. The four marked conditions follow on the branch with \(d_2=\gamma\ell,\gamma\ne0\), since it requires \(\ell V_{11}=0\) and \(C^k W_j\in V_{8+k}\). Here \(d_j=\mathbf b^\top (I-C)^j A-\mathbf b^\top(I-C)^{j+1}/(j+1)\). These necessary low conditions alone are not sufficient for order fourteen.
+
+Use \(b_i(W_j)_i\) as the eleven unknowns. The eleven-by-eleven coefficient matrix on the remaining sites has rows \(c^k\ (0\le k\le6)\) and \(fc^k\ (0\le k\le3)\); its determinant is \(>8.720\cdot10^{-21}\). Thus (1) gives a unique target triple at each site, without guessing a polynomial trace. Write \(E_i=((E_j)_i)_j,\ W_i=((W_j)_i)_j\) only in the next sentence. The first two physical extension conditions, \(W_{10}\in\langle E_{10}\rangle\) and \(W_{11}\in\langle E_{10},E_{11}\rangle\), give three scalar equations; the requisite ranks are checked, and from twelve onward all three inputs are available.
+
+## Why only one further early condition is needed to keep order thirteen
+
+The fourteen known size-eight columns \(P_7+fP_4+\langle h\rangle\) and two of the new \(W_j\) give sixteen independent actual columns, as witnessed on physical coordinates 1–15 and 20. All size-eight products of smaller columns lie in the first fourteen; the four independent marked rows in (1) annihilate these and all three new images by the scalar data. Therefore
+\[
+               V_8=\bigcap_{j=0}^3\ker(\ell C^j),\qquad \dim V_8=16.   \tag{2}
+\]
+Since \(f_{20}=0\), \(\mathbf e_{20}\in V_8\), so the projection onto coordinates 1–19 has dimension fifteen. This is a real saving in the next adjoint solve: \(\mathbf e_{20}\) requires no correction, because the terminal abscissa is one, \(a_{20,20}=0\), and both target rows vanish in this coordinate. On the other fifteen coordinates take \(P_7+fP_4+\langle h,W_0\rangle\), which is invertible on the first fifteen physical rows.
+
+To impose \(d_4|_{V_8}=\ell (I-C)A|_{V_8}=0\) while retaining the five complete adjoints, take the three new effective inputs \(c^7,fc^4,W_0\) and remove their first twelve entries with the twelve \(V_7\) columns. Their remaining extensions have seven specified evaluations, namely the five scalar adjoint moments through degree four and the two marked moments through degree one. Temporarily set the triple at stage thirteen to zero; the required outputs on stages fourteen through twenty are then unique. To see that the seven-by-seven solve is legitimate, use inputs \(1,y,\ldots,y^4,f,fy\), with \(y=1-c\); its inverse is separately checked. At fourteen the output triple must lie in the span of the three-input evaluations at thirteen and fourteen. Those latter two triples are independent, so this is a single determinant equation. From fifteen onward the three inputs are unrestricted. This equation is exactly what makes the only potential upper-triangular correction, at row 14 column 15, zero. Imposing zero at thirteen is a constructive choice, not a general statement about tableaux.
+
+## Exhibit and certify an actual real solution
+
+In addition to the three forward equations from (1) and the fifth condition just described, impose the terminal four-site condition \(JB(y_i)/f_i\) affine in \(y_i\), with \(B\) the terminal cubic from the linked paper. Two of the seven physical scalar controls are pinned to explicit rationals. The replay uses nineteen unknowns (including the ten fresh marked roots and the eighth/ninth marks), with two early scalar/causal equations, ten root equations, three forward minors, one terminal equation, one restricted forward determinant, and two rational pins. The nineteen-dimensional contraction on radius \(10^{-165}\) has center displacement \(<9.744\cdot10^{-227}\), derivative norm \(<9.266\cdot10^{-106}\), and center Jacobian determinant in \((-8.200,-8.199)\cdot10^{-119}\). The actual root is therefore real and regular. Thirteen output weights are positive, six negative and one zero. All sixteen marked masses are individually nonzero, of magnitude \(>8.262\cdot10^{-12}\), with clock separation \(>.00732\).
+
+Reconstruct the physical rows on \(V_6\) and then \(V_7\), using the genuine first-two chronological fits and (1). Complete the five adjoints exactly as before: \(d_0=d_1=0,\ d_2=\gamma\ell,\ d_3,\ell A\in\langle\ell,\ell(I-C)\rangle\). The scalar and marked target moments on the complete low action are already attained, so the terminal corrections preserve \(A|_{V_7}\). On the last seven rows apply the fifteen-column repair above, preserving all five full adjoints. It respects strict chronological zeros by the fifth gate and the checked actual rank at 13–14, and it keeps \(A|_{V_7}\) unchanged. Thus \(d_4,\ell(I-C)A\) kill \(V_8\); \(d_5,\ell(I-C)^2A\) kill \(V_7\) by (1). These are all the hypotheses of the [ordinary order-thirteen product and extension proof](../dirk14-unmarked-terminal-real-twenty-stage-order-thirteen/README.md). That proof needs only the scalar model through size seven, together with the displayed actual adjoints, not a polynomial representation for the new \(W_j\). It proves exact order conditions, independently of the numerical check.
+
+All 20,299 original rooted tree residuals through thirteen enclose zero with absolute bound \(3.051\cdot10^{-110}\). The old size-fourteen defect \(\mathbf b^\top C^6 A\mathbf c^{\odot6}-1/98\) now vanishes by (1), together with the older \(V_6\) action. At the next level the size-fourteen tree with five leaf children and one seven-leaf-star child has
+\[
+        \mathbf b^\top C^5 A\mathbf c^{\odot7}-1/112
+               \in(-2.92830,-2.92829)\cdot10^{-7}.                    \tag{3}
+\]
+The completed method thus has exactly order thirteen. This does not establish that the coefficient geometry can be completed to fourteen.
+
+Run `python -B replay.py` alongside the hash-pinned predecessor and its dependencies, or set `RK_RESEARCH_DIR` to their common parent. `qtab.tableau()` returns \(\mathbf c,\mathbf b,\mathbf f,\mathbf h,A\) first. This proof is mathematical with exact real isolation and machine replay, not Lean native.

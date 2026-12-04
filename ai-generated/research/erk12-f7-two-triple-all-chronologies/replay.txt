@@ -1,0 +1,4 @@
+Exact original short-source ranks through H9, rough mask rank two, the signed Jacobi fallback, and the terminal pure moment exclusion.
+The stronger late-rough determinant requires only the final singleton after both carriers.
+The one-active late-rough branch forces the two rough abscissae to coincide.
+The same three-moment contradiction applies to the physically normalized signed-rough terminal.

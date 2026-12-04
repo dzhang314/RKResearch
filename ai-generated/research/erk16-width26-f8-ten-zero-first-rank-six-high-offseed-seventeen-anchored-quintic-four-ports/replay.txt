@@ -1,0 +1,4 @@
+consistent zero pivot: degree 33/39 projections, exact degree-23 residual
+nonzero pivot: exact projection degree927, stripped degree684 and residue gcd1
+degree-23 field: only zero-pivot b; actual affine parameter gcd1
+anchored quintic with two true left and two true right ports excluded

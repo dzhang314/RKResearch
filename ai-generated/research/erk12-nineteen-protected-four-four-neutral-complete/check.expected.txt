@@ -1,0 +1,31 @@
+HONEST 01234 q 0 1 2 3 anchor 17 -> residual 11 + two rational slopes + singular cubic
+RAW 01234 q 0 1 2 3 anchor 96 -> residual 55 + two rational slopes + four singular cubics
+HONEST 01243 q 0 1 2 3 anchor 17 -> residual 11 + two rational slopes + singular cubic
+RAW 01243 q 0 1 2 3 anchor 96 -> residual 55 + two rational slopes + four singular cubics
+HONEST 01423 q 0 1 2 3 anchor 17 -> residual 11 + two rational slopes + singular cubic
+RAW 01423 q 0 1 2 3 anchor 96 -> residual 55 + two rational slopes + four singular cubics
+HONEST 02134 q 0 1 2 3 anchor 17 -> residual 11 + two rational slopes + singular cubic
+RAW 02134 q 0 1 2 3 anchor 96 -> residual 55 + two rational slopes + four singular cubics
+HONEST 02143 q 0 1 2 3 anchor 17 -> residual 11 + two rational slopes + singular cubic
+RAW 02143 q 0 1 2 3 anchor 96 -> residual 55 + two rational slopes + four singular cubics
+HONEST 02314 q 0 1 2 3 anchor 17 -> residual 11 + two rational slopes + singular cubic
+RAW 02314 q 0 1 2 3 anchor 96 -> residual 55 + two rational slopes + four singular cubics
+HONEST 02341 q 0 1 2 3 anchor 17 -> residual 11 + two rational slopes + singular cubic
+RAW 02341 q 0 1 2 3 anchor 96 -> residual 55 + two rational slopes + four singular cubics
+HONEST 02413 q 0 1 2 3 anchor 17 -> residual 11 + two rational slopes + singular cubic
+RAW 02413 q 0 1 2 3 anchor 96 -> residual 55 + two rational slopes + four singular cubics
+HONEST 02431 q 0 1 2 3 anchor 17 -> residual 11 + two rational slopes + singular cubic
+RAW 02431 q 0 1 2 3 anchor 96 -> residual 55 + two rational slopes + four singular cubics
+HONEST 04123 q 0 1 2 3 anchor 17 -> residual 11 + two rational slopes + singular cubic
+RAW 04123 q 0 1 2 3 anchor 96 -> residual 55 + two rational slopes + four singular cubics
+HONEST 04213 q 0 1 2 3 anchor 17 -> residual 11 + two rational slopes + singular cubic
+RAW 04213 q 0 1 2 3 anchor 96 -> residual 55 + two rational slopes + four singular cubics
+HONEST 04231 q 0 1 2 3 anchor 17 -> residual 11 + two rational slopes + singular cubic
+RAW 04231 q 0 1 2 3 anchor 96 -> residual 55 + two rational slopes + four singular cubics
+HONEST 40123 q 0 1 2 3 anchor 17 -> residual 11 + two rational slopes + singular cubic
+RAW 40123 q 0 1 2 3 anchor 96 -> residual 55 + two rational slopes + four singular cubics
+HONEST 40213 q 0 1 2 3 anchor 17 -> residual 11 + two rational slopes + singular cubic
+RAW 40213 q 0 1 2 3 anchor 96 -> residual 55 + two rational slopes + four singular cubics
+HONEST 40231 q 0 1 2 3 anchor 17 -> residual 11 + two rational slopes + singular cubic
+RAW 40231 q 0 1 2 3 anchor 96 -> residual 55 + two rational slopes + four singular cubics
+PASS paired honest/raw outputs for 15 fixed orbits x 4 defective roles x both stage-14 alternatives.

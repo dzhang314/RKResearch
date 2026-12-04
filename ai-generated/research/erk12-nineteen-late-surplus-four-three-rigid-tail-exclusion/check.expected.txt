@@ -1,0 +1,9 @@
+regular reverse half choices: 25
+earlier placement 3 forward clock choices: 18
+earlier placement 6 or 7 forward clock choices: 40
+earlier placement 8 or 9 forward clock choices: 61
+earlier placement 3 signed nonzero primitives: 28 8 total 36
+earlier placement 6 or 7 signed nonzero primitives: 44 36 total 80
+earlier placement 8 signed nonzero primitives: 74 48 total 122
+earlier placement 9 signed nonzero primitives: 63 59 total 122
+all literal earlier placements excluded in the stated rigid two-failure chart

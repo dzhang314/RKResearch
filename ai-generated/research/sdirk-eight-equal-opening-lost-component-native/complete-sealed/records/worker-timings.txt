@@ -1,0 +1,44 @@
+Worker Lean 4.36.0 clean verification results for the compact continuation. Parent independently reproduced the separate core (12 proofs + byte-identical 16-declaration audit). These continuation rows have not yet been independently cold-rebuilt.
+
+SHA prefix  source                              seconds  peak KiB
+93033d57    Fibre                                 3.17   1826424
+9c780fa6    FibreLift                             1.90   1828060
+cd17949b    DiagonalSplit                         2.03   1827448
+3c56447c    FibreData                             1.94   1820036
+8b8854f1    DegreeFivePilot (not a dependency)    4.38   2020060
+13319171    R331Low                               9.66   2010360
+9fef5e48    R331High                             12.12   2010024
+53cd10ff    R331Quad                             14.43   2149792
+442a9317    R253Low                               9.74   2009844
+52e3a1b7    R253High                             14.80   2009908
+364e1b73    R253Quad                             14.18   2149704
+e293f31f    R309Low                               9.31   2008472
+72b07439    R309High                             11.77   2009688
+ebcdfaa8    R309Quad                             14.13   2151780
+
+da383cfc    R152Low                               8.92   2009712
+726c2ed3    R152High                             12.52   2009888
+67fe0ec9    R152Quad                             13.65   2151744
+29959e25    R247Low                              10.20   2009520
+bcc8acc1    R247High                             12.53   2009812
+d4e64685    R247Quad                             14.05   2151744
+
+d63be712    R275Low                               9.46   2008840
+48a2280b    R275High                             11.30   2009976
+44230474    R275Quad                             16.55   2151700
+e020c29f    R7Low                                 9.90   2009724
+181e0467    R7High                               13.50   2009852
+52c4430a    R7Quad                               13.85   2151704
+d225b8dc    R4Low                                10.00   2009584
+b4d3a00b    R4High                               11.92   2009800
+80e4a7b8    R4Quad                               14.43   2151628
+a411d754    R165Low                              11.54   2008380
+25942126    R165High                             13.72   2009828
+03deba96    R165Quad                             15.67   2151680
+
+06896bd3    AllSections                           2.42   1841368
+d273573c    AllFactors                            2.06   1832864
+b6a4c3fc    Original                              1.69   1819708
+7f812e33    CompletionAudit                       1.29   1790832
+
+All continuation sources accepted without diagnostics on Lean 4.36.0. A fresh consumer issued 27 standard-only axiom reports. The independently rebuilt core is separate. This packet still awaits the root's independent full continuation replay.

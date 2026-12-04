@@ -1,0 +1,11 @@
+253 homogeneous (75, 5, 40) seven samples (87, 106, 133) remainder [11, 212, 257, 138, 44]
+281 homogeneous (75, 5, 40) seven samples (87, 106, 133) remainder [25, 210, 312]
+309 homogeneous (75, 5, 40) seven samples (87, 108, 134) remainder [224, 113, 307, 230, 271]
+152 homogeneous (75, 5, 40) seven samples (87, 108, 134) remainder [309, 54, 281, 285, 169]
+247 homogeneous (75, 5, 40) seven samples (87, 108, 134) remainder [236, 265, 225, 77, 109]
+275 homogeneous (75, 5, 40) seven samples (87, 108, 134) remainder [209, 147, 21, 131, 272]
+7 homogeneous (75, 5, 40) seven samples (87, 108, 134) remainder [230, 217, 257, 299, 310]
+331 homogeneous (75, 5, 40) seven samples (87, 108, 134) remainder [246, 258, 252, 275, 236]
+4 homogeneous (75, 5, 40) seven samples (87, 108, 134) remainder [179, 301, 158, 97, 231]
+165 homogeneous (75, 5, 40) seven samples (87, 108, 134) remainder [218, 173, 64, 261, 157]
+All ten pairs, norms, and explicit inverses agree. Optional modular c-unit check passes; the direct proof does not need it.

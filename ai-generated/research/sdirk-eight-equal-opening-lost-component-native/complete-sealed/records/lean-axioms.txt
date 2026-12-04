@@ -1,0 +1,81 @@
+'RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.Split337.FibreData.inverse_at_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.Split337.FibreData.coprime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.Split337.opening_specializes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.Split337.opening_scaled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.Split337.full_degree_and_coprime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.Split337.diagonal_leading' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.Split337.modular_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.Split337.source_factor_excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.Split337.f253_section' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.Split337.f281_section' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.Split337.f309_section' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.Split337.f152_section' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.Split337.f247_section' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.Split337.f275_section' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.Split337.f7_section' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.Split337.f331_section' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.Split337.f4_section' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.Split337.f165_section' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.Split337.Factor0.factor0_excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.Split337.Factor1.factor1_excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.Split337.Factor2.factor2_excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.Split337.Factor3.factor3_excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.Split337.Factor4.factor4_excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.Split337.Factor5.factor5_excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.Split337.split_candidate_excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.Split337.original_split_candidate_excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.Split337.ten_stage_split_candidate_excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

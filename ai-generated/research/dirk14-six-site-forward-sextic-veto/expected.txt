@@ -1,0 +1,2 @@
+all six potential measured positions have a nonzero original two-by-two minor of absolute value >3.96e-10
+marked branch: only two real roots of the necessary sextic, each gives a unique nonzero proposed mark; neither satisfies its required original quadratic relation

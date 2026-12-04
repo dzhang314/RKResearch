@@ -1,0 +1,13 @@
+dirk14-width-twenty-unmarked-three-masks-live-pole-uniform-ranks 7
+dirk14-width-twenty-unmarked-three-masks-regular-pole-weight-coupling 7
+dirk14-width-twenty-unmarked-forward-core-weighted-coupling 7
+dirk14-weighted-fifth-debut-invariant-core 7
+dirk14-width-twenty-unmarked-three-masks-early-projected-origin-exclusion 7
+dirk14-width-twenty-unmarked-three-masks-rank-sixteen-origin-uniform-cut 7
+dirk14-width-twenty-unmarked-three-masks-final-weighted-mixed-reduction 7
+dirk14-width-twenty-unmarked-three-masks-rank-seventeen-fifth-kernel 7
+dirk14-width-twenty-unmarked-three-masks-rank-seventeen-paired-root-pencil 7
+Verified 9 direct mathematical endpoint manifests and all entries.
+ai-generated/lower-bounds/proof-dependencies/dirk_grade_five_single_head_refunded_fifth_debut_through_seven_20261123.md 1
+compensated mixed fourth and paired fifth differential eliminations checked
+literal terminal amplitude from the combined strict prefix Hankel moments checked

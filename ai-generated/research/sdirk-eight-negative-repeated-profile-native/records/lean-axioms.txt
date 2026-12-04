@@ -1,0 +1,30 @@
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.negative_even_and_p2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.negative_projection_check' depends on axioms: [propext]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.negative_projection_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.negative_projection_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.paired_cubic_trace' depends on axioms: [propext]
+'RKResearch.Certified.paired_clock_moments' depends on axioms: [propext, Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.Primitive.Occupied.shared_clock_moments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.Primitive.Occupied.actual_shared_clock_moments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.actual_shared_deflated_cubics' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.negative_cubic_degree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.negative_physical_trace_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.actual_negative_repeated_profile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

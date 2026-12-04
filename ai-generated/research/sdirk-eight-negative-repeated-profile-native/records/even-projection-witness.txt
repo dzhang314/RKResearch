@@ -1,0 +1,2 @@
+exact integer identity Q_D·D+Q_E·E*=163840 g^6 R_70; interpolation points 82 multiplier bidegrees (73, 7) (75, 5)
+coefficient L1 bit bound 234 witness sha256 988731f83e0949fc6bba75b4ef83c8fbd55e20f78cf1690262cc6d62895be89f

@@ -1,0 +1,13 @@
+module
+
+import RKCert.ReviewedNative.SDIRK8RegularOpeningAxisTransport
+
+#print axioms RKResearch.Certified.Graded.NativePencilProjection.read_productColumn
+#print axioms RKResearch.Certified.Graded.NativePencilProjection.sum_product_identity_of_column_checks
+#print axioms RKResearch.Certified.Graded.NativePencilProjection.sparse_sum_product_check
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.regular_sparse_same
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.regular_sparse_24
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.regular_all_columns
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.regular_deflation_checked
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.regular_deflated_root
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.regular_raw_axis_root

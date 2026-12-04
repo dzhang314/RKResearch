@@ -1,0 +1,20 @@
+dirk14-m6-two-two-live-bw-twelve-head-invariant-fourth-regular-e-clock-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-invariant-fourth-zero-formal-third-fourth-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-invariant-fourth-zero-formal-fifth-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-invariant-fourth-zero-formal-sixth-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-invariant-fourth-headless-formal-reverse-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-invariant-fourth-origin-reverse-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-invariant-fourth-formal-first-two-independent-gaps 6
+dirk14-m6-two-two-live-bw-twelve-head-invariant-fourth-formal-dependent-gap-moments 6
+dirk14-m6-two-two-live-bw-twelve-head-headed-five-exterior-exclusion 7
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-all-weighted-complete-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-isolated-d-complete-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-inverse-no-pure-before-entry 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-inverse-fifth-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-retained-raw15-raw14-pure-exclusion 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-retained-raw15-raw14-interposition 6
+dirk14-m6-two-two-live-bw-twelve-head-proper-headed-carrier-retained-raw14-pure-unit-raw13-exclusion 6
+Verified 16 direct mathematical endpoint manifests and all entries.
+The carrier has at most four retained coordinates and rank three; its actual clean two-row read transfers without a head denominator.
+The earlier charged pure read cancels the same extra coefficient ratio in both marked-fifth primitives.
+All genuine carrier ordinals, early gaps, and post-fifth pair types are covered by the pinned endpoints.

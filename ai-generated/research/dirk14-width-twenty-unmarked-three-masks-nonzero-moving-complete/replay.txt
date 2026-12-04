@@ -1,0 +1,20 @@
+dirk14-width-nineteen-original-complete-audit 8
+dirk14-width-twenty-unmarked-full-eleven-quadratic-support-three 7
+dirk14-width-twenty-unmarked-full-eleven-quadratic-masks 7
+dirk14-width-twenty-unmarked-forward-core-weighted-coupling 7
+dirk14-width-twenty-unmarked-three-masks-rank-one-complete 7
+dirk14-width-twenty-unmarked-three-masks-live-pole-uniform-ranks 7
+dirk14-width-twenty-unmarked-three-masks-regular-pole-weight-coupling 7
+dirk14-width-twenty-unmarked-three-masks-singleton-two-charge-exclusion 7
+dirk14-width-twenty-unmarked-three-masks-repeated-terminal-rank-two-exclusion 7
+dirk14-width-twenty-unmarked-three-masks-two-local-repeat-transfer 7
+dirk14-width-twenty-unmarked-three-masks-singleton-rank-three-refunded 7
+dirk14-width-twenty-unmarked-three-masks-triple-terminal-causal-cut 7
+dirk14-width-twenty-unmarked-three-masks-rank-sixteen-origin-mixed-cut 7
+dirk14-width-twenty-unmarked-three-masks-rank-seventeen-terminal-pair-before-fifth 7
+dirk14-width-twenty-unmarked-three-masks-rank-seventeen-terminal-pair-after-fifth 7
+dirk14-width-twenty-unmarked-three-masks-rank-two-two-reflected-repeats 7
+Verified 16 direct mathematical endpoint manifests and all entries.
+ai-generated/lower-bounds/proof-dependencies/dirk_grade_five_single_head_refunded_fifth_debut_through_seven_20261123.md 1
+all nine original named exits checked: low/core/pole ranks, singleton and terminal pair/triple
+actual residue e8=15 and e9 in {16,17}; terminal multiplicity at most three

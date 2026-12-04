@@ -1,0 +1,62 @@
+'RKResearch.Certified.Graded.NativePencilProjection.read_ideal_by_columns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.traceColumnJ_checked' depends on axioms: [propext]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.traceColumnS_checked' depends on axioms: [propext]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.traceColumnQ0_checked' depends on axioms: [propext]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.traceColumnQ1_checked' depends on axioms: [propext]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.traceColumnQ2_checked' depends on axioms: [propext]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.traceColumnQ3_checked' depends on axioms: [propext]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.compact_literal_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.reduced_trace_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.reduced_trace_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.columnReadJ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.columnReadS' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.smallReadQ0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.smallReadQ1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.smallReadQ2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.smallReadQ3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.checked_reduced_inverse_small_whole' depends on axioms: [propext]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.regular_negative_residue_inverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.regular_neg_modulus_check' depends on axioms: [propext]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.regular_neg_leading_check' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.regular_neg_carrier_check' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.regular_neg_axis_leading' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.regular_neg_residue_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.regular_negative_no_common_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.actual_equal_opening_excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.Donor.LocalCubic.RegularOpening.actual_openings_distinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

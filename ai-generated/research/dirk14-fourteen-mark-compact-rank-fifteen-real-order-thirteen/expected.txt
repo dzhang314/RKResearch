@@ -1,0 +1,5 @@
+orders 20299 [6.9808272e-121 +/- 3.71e-129] size 14 [2.3251118e-6 +/- 4.33e-14]
+actual V8 minor [-2.690588349e-38 +/- 1.48e-48]
+seven full adjoint repair determinant [3.04827830e-24 +/- 4.93e-33] marked gamma [-7.56796509 +/- 3.73e-9] forbidden entries [2.9206e-127 +/- 2.20e-132]
+physical weights 13 positive, 6 negative; 14 distinct rough clocks; beta [2.10000266 +/- 7.92e-10] theta [0.928149095 +/- 4.97e-10]
+sixteen-variable contraction displacement, derivative bound, unscaled determinant [2.10073e-406 +/- 1.28e-412] [2.16318e-152 +/- 1.39e-158] [4.65911e+21 +/- 4.96e+15]

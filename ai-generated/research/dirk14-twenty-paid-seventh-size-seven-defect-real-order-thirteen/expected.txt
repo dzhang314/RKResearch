@@ -1,0 +1,12 @@
+sixth physical rough clock [0.0465761643126 +/- 1.34e-14] 8- and 9-row determinants [-5.67628870e-10 +/- 7.96e-20] [-3.85276909e-10 +/- 2.81e-19] clean physical diagonal [0.06286526571 +/- 2.09e-12] all original trees on 10 rows 85
+sign-changing square; normalized fifth rough coordinate [0.07293568579087707 +/- 4.1e-20] bracket radius [8.8053e-144 +/- 4.55e-149] separated signs -, +
+grade-six span pivot [-0.0401825270977 +/- 4.85e-14] fourteen-coordinate determinant [-1.943695031e-44 +/- 3.42e-54] extra coordinate guards 10 4
+new physical 20-stage tableau; seventh on its paid root [0.517897731055 +/- 4.39e-13] eta [0.53427876424 +/- 1.27e-12] new size-seven defect at two old sites [3.793367837e-5 +/- 3.55e-15] [0.001952960647 +/- 3.14e-13] rho [-1.214197819 +/- 2.16e-10]
+true original vector weights through order13 20299 worst outward [3.9491063e-100 +/- 3.08e-108]
+13/14 separation [-2.0232173857387e-9 +/- 3.44e-23]
+sixth physical rough clock [0.0966978563929 +/- 3.45e-14] 8- and 9-row determinants [-6.64227675e-6 +/- 4.31e-15] [-6.30687143e-6 +/- 4.17e-15] clean physical diagonal [0.05803306883 +/- 4.68e-12] all original trees on 10 rows 85
+sign-changing square; normalized fifth rough coordinate [0.05783973500895279 +/- 2.61e-18] bracket radius [5.5033e-145 +/- 1.59e-150] separated signs -, +
+grade-six span pivot [-0.00264088708129 +/- 1.52e-15] fourteen-coordinate determinant [-6.666441136e-45 +/- 4.01e-55] extra coordinate guards 10 4
+new physical 20-stage tableau; seventh on its paid root [0.384767577578 +/- 1.43e-13] eta [0.43654410754 +/- 3.97e-12] new size-seven defect at two old sites [0.001751697703 +/- 3.16e-13] [-0.001813712170 +/- 3.22e-13] rho [-0.3943673153 +/- 3.35e-11]
+true original vector weights through order13 20299 worst outward [6.9203498e-101 +/- 1.17e-110]
+13/14 separation [-1.8222688253293e-8 +/- 2.79e-22]

@@ -1,0 +1,2 @@
+d5 and d6 coefficient sizes 121 706 1246 1499 4022
+primitive fifth factor and exact discriminant quotient: 105 880

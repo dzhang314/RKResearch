@@ -1,0 +1,10 @@
+s, n, m and the true elementary-mark scale [0.61968148223 +/- 3.82e-12] [0.93694105953 +/- 1.04e-13] [0.37962082288 +/- 3.96e-12] [0.15943201426 +/- 3.90e-12]
+scalar and terminal contractions [['[3.3061375e-421 +/- 1.68e-429]', '[1.5703568e-236 +/- 1.42e-244]'], ['[1.6764946e-225 +/- 1.46e-233]', '[1.9394332e-173 +/- 2.04e-181]']]
+distinct rough and model-annihilator poles [-0.40000000 +/- 1e-13] [0.82649551 +/- 4.69e-9]
+rough triple moment, wrong-pole mark pairing [-4.002495449e-14 +/- 4.50e-24] [-1.337492217e-13 +/- 4.08e-23]
+physical suffix determinant and forbidden upper maximum [2.158281e-30 +/- 6.97e-38] [2.112494e-152 +/- 1.40e-159]
+all original trees through thirteen 20299 [7.05570837e-152 +/- 4.61e-161]
+actual order-14 residual bTC^6Ac^6 minus 1/98 [9.083399164e-9 +/- 1.63e-19]
+original V8 rank witness 17 minor [6.7426439e-42 +/- 7.86e-51]
+physical nonzero weights 14 positive, 5 negative
+original V7 dimension 12 minor [-7.4690715e-24 +/- 4.46e-33]

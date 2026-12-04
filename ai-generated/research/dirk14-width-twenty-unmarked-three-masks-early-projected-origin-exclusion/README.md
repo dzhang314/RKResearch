@@ -1,0 +1,38 @@
+# A weighted projected origin cannot precede the third proper witness
+
+**Exclusion.** Consider an actual real ordinary width-20 order-14 lower-triangular tableau in the nonzero-moving, non-\(C(2)\), cleared three-mask \(f_4=4\) cell, with \((e_6,e_7,e_8,e_{11})=(13,14,15,20)\), invariant adjoint rank three, no irregular poles, and a repeated exterior terminal. This result applies to **both \(e_9=16\) and \(e_9=17\)**. Causally project the full actual clock-invariant adjoint core by retaining the last row in each literal reflected same-head class. The last reflected exterior terminal-clock row cannot occur before the first retained weighted witness at the third distinct proper numerical clock. The projection is a scalar linear tool, not a width-reducing tableau. The result does not exclude the later-origin branches.
+
+## 1. Exact scalar and marked bands after the causal projection
+
+Write \(Y=I-C\) in reflected physical order, \(N\) for the reflected transpose, \(U\) for the actual invariant adjoint core, and \(\alpha=bw\) with the genuine cleared grade-four head \(w\). Here \(M_j=\operatorname{Ann}E_{13-j}\). The [uniform moving bounds](../dirk14-width-twenty-unmarked-three-masks-live-pole-uniform-ranks/README.md) and [actual quotient bands](../dirk14-width-twenty-unmarked-forward-core-weighted-coupling/README.md) give
+\[
+ \alpha\in M_4,\quad M_5=U+\alpha\mathcal P_1(Y),\quad
+ M_6=U+\alpha\mathcal P_2(Y),\quad M_7=U+\alpha\mathcal P_3(Y).
+\]
+The moving numerator is constant nonzero at \(k=3\); equality at \(M_5\) uses \(e_8=15\). Only \(U\subset M_5\) is needed here, not \(U\subset M_4\); in particular the smaller \(M_4\) at \(e_9=17\) poses no problem.
+
+With no irregular poles, \(U\) is the direct sum of individual sum-zero spaces on the three mask classes and each actual equal-clock/equal-head exterior class. Project each class to its last reflected coordinate by summing its entries. Let \(E\) insert zeros in removed positions, \(Q=I-E\pi\) and \(B=\pi NE\). The diagonal \(X\) on retained clocks commutes with projection in the sense \(X\pi=\pi Y\), \(QY=YQ\), and \(B\) is literally lower triangular because the accumulation is only from earlier to later coordinates. Write \(v=\pi b\) and \(h=\pi\alpha\). The summation functional gives the actual scalar moments because \(U\) kills sums. Mask classes have both \(v_i=h_i=0\). Every retained exterior class has nonzero \(v_i,h_i\) by the [genuine constant-numerator weight and head guard](../dirk14-width-twenty-unmarked-three-masks-regular-pole-weight-coupling/README.md). In particular the unique retained exterior origin \(o\) has \(X_o=0\) and \(v_o h_o\ne0\), and is the last actual reflected row of the terminal class. Clock-zero masks, if any, are still unweighted and headless.
+
+For a polynomial \(P\), let \(JP(x)=\int_0^xP(t)\,dt\). The genuine reflected primitive defect of \(bP(Y)\) has grade at most \(m+1\) for \(\deg P\le m\); for a mark \(\alpha q(Y)\), \(\deg q\le m-4\), its image under \(N\) is in the same \(M_{m+1}\). Replacing \(\pi N\) by \(B\pi\) costs \(-\pi NQ\) with \(NU\subset M_6\). Thus for \(m=5,6\)
+\[
+ B(vP(X)-h q(X))-v(JP)(X)\in h\mathcal P_{m-3}(X)
+                   \qquad(\deg P\le m,\ \deg q\le m-4).
+ \tag{1}
+\]
+The true scalar commutator \(K_N=YN-NY-N^2\) on \(\deg P\le5\) has grade at most seven, by \(xJP-J(xP)-J^2P=0\). The exact correction to \(K_B=XB-BX-B^2\) lies in \(\pi(NU+YNU+N^2 U)\subset\pi M_7\). Indeed the correction is the sum of
+\(\pi NQYz-X\pi NQz+\pi N^2Qz+\pi NQNz-\pi NQNQz\)
+for an original input \(z\). Consequently \(K_B(vP(X))\in h\mathcal P_3(X)\) for \(\deg P\le5\). None of these formulas changes the original elementary weights.
+
+## 2. The single extra polynomial degree is removed on each required prefix
+
+The moments through nine force five distinct nonzero \(v\)-weighted clocks: otherwise the degree-at-most-nine polynomial \(x\prod(x-z)^2\) over their at-most-four nonzero clocks has a strictly positive integral on \([0,1]\) yet evaluates to zero on every weighted row. In actual retained chronology let \(z_1,\ldots,z_5\) be their first five distinct witnesses, \(V_t(x)=\prod_{j\le t}(x-z_j)\). Suppose \(o\) precedes the \(z_3\) witness. In the three needed types of cut use the prefix **through** \(z_3\), **through** \(z_4\), and **strictly before** \(z_5\), respectively. All contain \(o\). Use \(P(0)=0\) and in (1) choose \(q=xq_*\), so the allowable degree of \(q_*\) is \(m-5\). Writing \(h_*=Xh\), the marked input is exactly \(vP-h_*q_*\). Its origin entry is zero. Whenever the complete indicated input prefix is zero, the primitive output is zero there by triangularity. At \(o\), \(JP(0)=0\) and \(h_o\ne0\); hence the discrepancy multiplier in (1) has a genuine root at zero. Factor it as \(x R_*\). The relevant output therefore lies in \(h_*\mathcal P_{m-4}(X)\), with no condition on later origin chronology because there is no other retained weighted origin.
+
+There is also a genuinely explicit fifth witness. \(v X V_4(X)\) is zero on the entire strict prefix (all weighted labels there are stated and all zero-base rows contribute zero). Its commutator is zero on that prefix. The multiplier in \(h\mathcal P_3\) vanishes at the first four distinct proper witnesses, all with \(h_i\ne0\), so it is identically zero. At the fifth row the commutator is minus the square of the physical projected diagonal times the nonzero pivot input. Thus that diagonal is zero. In the third type of cut above this gives zero output through the fifth witness without imposing a fifth marked-input constraint. This uses the actual triangular \(B\), including all interposed repeats or mask rows.
+
+These cuts meet exactly the rank/higher primitive arguments in the [weighted refunded fifth-debut proof](../dirk14-weighted-fifth-debut-invariant-core/README.md#2-the-weighted-fifth-debut-proof), with \(h_*\) in place of its head. In more detail: \(m=5,6,6\), the number \(t\) of required weighted nonzero input labels is \(3,4,4\), and the degrees of \(q_*,R_*\) are \(m-5,m-4\). At any actual already-seen proper clock with two distinct head-to-base ratios impose \(q_*=0\); the zero output forces \(R_*=0\) there as well. There are no head-only mask rows, and no origin charge is left because \(h_*(0)=0\). Thus the cited marked input / primitive rank subtraction is unchanged. It yields the two singular Hankel relations and \(h_{*,i}/v_i\) proportional to \(z_i^2V_4'(z_i)\) at the first four witnesses. All proper amplitudes here are already nonzero by the true head guard.
+
+Finally \(v X V_4(X)\) and \(v X^2 V_4(X)\) are zero on all strict earlier rows and the fifth diagonal is zero. Their numerical outputs vanish **through** the fifth witness and at the earlier origin in particular. In (1) they have \(q=0\), and degrees five and six; the same literal origin read forces the output multipliers to have a factor \(x\). Their remaining multipliers therefore have degrees one and two, exactly the two final primitive comparisons in the [original polynomial skeleton](../../lower-bounds/proof-dependencies/dirk_grade_five_single_head_refunded_fifth_debut_through_seven_20261123.md). Its nonzero residual determinant \((x-1)^2/252\) at the distinct fifth clock (normalizing the fourth to one) gives the contradiction. No global primitive head reduction was assumed: the degree refund is obtained on every prefix on which the old proof actually uses it.
+
+## Replay
+
+The two exact modes check the causal projection identities, the root-at-zero factor, the rank margins after that factor, and the explicit fifth-pivot diagonal rule. The original five-knot polynomial skeleton and the coefficient-domain/pole hypotheses are pinned separately.

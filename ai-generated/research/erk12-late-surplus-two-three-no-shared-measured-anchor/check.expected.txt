@@ -1,0 +1,9 @@
+2t 107 54 half three univariate degrees 226 219 149 gcd 1
+2t 107 54 double three univariate degrees 226 219 149 gcd 1
+2t 109 71 half three univariate degrees 226 219 149 gcd 1
+2t 109 71 double three univariate degrees 226 219 149 gcd 1
+zt 107 54 half three univariate degrees 368 444 210 gcd 1
+zt 107 54 double three univariate degrees 368 444 210 gcd 1
+zt 109 71 half three univariate degrees 368 444 210 gcd 1
+zt 109 71 double three univariate degrees 368 444 210 gcd 1
+both distinct nonzero early calibration anchors excluded for the active shared half and double

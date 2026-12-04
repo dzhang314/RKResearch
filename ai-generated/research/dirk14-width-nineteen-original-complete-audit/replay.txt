@@ -1,0 +1,24 @@
+dirk14-width-nineteen-original-rank-ingress 5
+dirk14-width-nineteen-nonc2-fifth-head-closure 8
+dirk14-width-nineteen-nonfull-closure 8
+dirk14-width-nineteen-full-eleven-forces-marked-c2 6
+dirk14-width-nineteen-full-eleven-dispatch 8
+dirk14-m3-affine-cubic-closure 8
+dirk14-m4-original-gain-complete 10
+dirk14-m5-original-gain-complete 6
+dirk14-m6-original-low-core-exits 8
+dirk14-m6-original-zero-numerical-pools-complete 5
+dirk14-m6-original-zero-reverse-one-forward-complete 5
+dirk14-m6-original-zero-reverse-two-forward-complete 5
+dirk14-m6-original-one-one-complete 5
+dirk14-m6-one-two-original-complete 6
+dirk14-m6-original-two-reverse-one-forward-complete 5
+dirk14-m6-two-two-original-zero-bw-complete 6
+dirk14-m6-two-two-live-bw-gram-formal-clean-profile 6
+dirk14-m6-two-two-live-bw-eleven-head-complete 6
+dirk14-m6-two-two-live-bw-twelve-head-complete 6
+dirk14-m6-two-two-live-bw-thirteen-head-complete 6
+Verified 20 direct mathematical endpoint manifests and all entries.
+Paid real/ring width-19 ingress floor and strict grade-growth source hashes match.
+Four exact original rank staircases; non-C(2), non-full, M3, M4 and M5 have direct original-scope exits.
+M6 actual rank, q/bw-pool, then 11/12/13-head partitions are disjoint and exhaustive.

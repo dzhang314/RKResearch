@@ -1,0 +1,11 @@
+dirk14-weighted-fifth-debut-invariant-core 7
+dirk14-width-twenty-unmarked-forward-core-weighted-coupling 7
+dirk14-width-twenty-unmarked-three-masks-live-pole-uniform-ranks 7
+dirk14-width-twenty-unmarked-three-masks-two-local-direction-principle 7
+dirk14-width-twenty-unmarked-three-masks-singleton-two-charge-exclusion 7
+Verified 5 direct mathematical endpoint manifests and all entries.
+ai-generated/lower-bounds/paid-beta/DIRK-PAID-GRADE-SIX.md 1
+ai-generated/lower-bounds/proof-dependencies/dirk_multigrade_confluent_cut_rank_and_weighted_reflection_20261123.md 1
+ai-generated/lower-bounds/proof-dependencies/dirk_grade_five_single_head_refunded_fifth_debut_through_seven_20261123.md 1
+causal same-clock projection and exact commutator correction checked
+scalar primitive cancellation and terminal-zero one-head bands checked

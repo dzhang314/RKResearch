@@ -1,0 +1,26 @@
+{
+ "5": {
+  "distinct_rooted_tree_checks": 85,
+  "explicit_stages": 7,
+  "first_impossible_grade_any_RK": 8,
+  "forced_moment_degree1_mod_prime": 4,
+  "forced_moment_degree_q_mod_prime": 0,
+  "last_feasible_grade": 7
+ },
+ "7": {
+  "distinct_rooted_tree_checks": 486,
+  "explicit_stages": 9,
+  "first_impossible_grade_any_RK": 10,
+  "forced_moment_degree1_mod_prime": 5,
+  "forced_moment_degree_q_mod_prime": 0,
+  "last_feasible_grade": 9
+ },
+ "11": {
+  "distinct_rooted_tree_checks": 20299,
+  "explicit_stages": 13,
+  "first_impossible_grade_any_RK": 14,
+  "forced_moment_degree1_mod_prime": 6,
+  "forced_moment_degree_q_mod_prime": 0,
+  "last_feasible_grade": 13
+ }
+}

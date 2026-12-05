@@ -1,0 +1,164 @@
+{
+ "exact_weight_construction_checks": {
+  "4": {
+   "first_distinguishing_grade": 5,
+   "stage_count": 4,
+   "weight_checks": 8,
+   "witness_bracket": "[[[[][]]]]",
+   "witness_difference": "1/24"
+  },
+  "5": {
+   "first_distinguishing_grade": 6,
+   "stage_count": 5,
+   "weight_checks": 17,
+   "witness_bracket": "[[[[][][]]]]",
+   "witness_difference": "-1/48"
+  },
+  "6": {
+   "first_distinguishing_grade": 7,
+   "stage_count": 6,
+   "weight_checks": 37,
+   "witness_bracket": "[[[[][][][]]]]",
+   "witness_difference": "1/108"
+  },
+  "7": {
+   "first_distinguishing_grade": 8,
+   "stage_count": 7,
+   "weight_checks": 85,
+   "witness_bracket": "[[[[][][][][]]]]",
+   "witness_difference": "-1/256"
+  },
+  "8": {
+   "first_distinguishing_grade": 9,
+   "stage_count": 8,
+   "weight_checks": 200,
+   "witness_bracket": "[[[[][][][][][]]]]",
+   "witness_difference": "1/625"
+  },
+  "9": {
+   "first_distinguishing_grade": 10,
+   "stage_count": 9,
+   "weight_checks": 486,
+   "witness_bracket": "[[[[][][][][][][]]]]",
+   "witness_difference": "-5/7776"
+  },
+  "10": {
+   "first_distinguishing_grade": 11,
+   "stage_count": 10,
+   "weight_checks": 1205,
+   "witness_bracket": "[[[[][][][][][][][]]]]",
+   "witness_difference": "30/117649"
+  },
+  "11": {
+   "first_distinguishing_grade": 12,
+   "stage_count": 11,
+   "weight_checks": 3047,
+   "witness_bracket": "[[[[][][][][][][][][]]]]",
+   "witness_difference": "-105/1048576"
+  },
+  "12": {
+   "first_distinguishing_grade": 13,
+   "stage_count": 12,
+   "weight_checks": 7813,
+   "witness_bracket": "[[[[][][][][][][][][][]]]]",
+   "witness_difference": "560/14348907"
+  }
+ },
+ "grade5_witness": "A^2*(c entrywise squared); required by an ordinary order-5 tableau: 1/60; target 0",
+ "limiting_classical_order": 4,
+ "limiting_fifth_grade": [
+  {
+   "exact_flow": "1/5",
+   "symmetry": 24,
+   "tree": "[[][][][]]",
+   "weight": "5/24"
+  },
+  {
+   "exact_flow": "1/10",
+   "symmetry": 2,
+   "tree": "[[][][[]]]",
+   "weight": "5/48"
+  },
+  {
+   "exact_flow": "1/15",
+   "symmetry": 2,
+   "tree": "[[][[][]]]",
+   "weight": "1/12"
+  },
+  {
+   "exact_flow": "1/30",
+   "symmetry": 1,
+   "tree": "[[][[[]]]]",
+   "weight": "1/24"
+  },
+  {
+   "exact_flow": "1/20",
+   "symmetry": 2,
+   "tree": "[[[]][[]]]",
+   "weight": "5/96"
+  },
+  {
+   "exact_flow": "1/20",
+   "symmetry": 6,
+   "tree": "[[[][][]]]",
+   "weight": "1/24"
+  },
+  {
+   "exact_flow": "1/40",
+   "symmetry": 1,
+   "tree": "[[[][[]]]]",
+   "weight": "1/48"
+  },
+  {
+   "exact_flow": "1/60",
+   "symmetry": 2,
+   "tree": "[[[[][]]]]",
+   "weight": "0"
+  },
+  {
+   "exact_flow": "1/120",
+   "symmetry": 1,
+   "tree": "[[[[[]]]]]",
+   "weight": "0"
+  }
+ ],
+ "ordinary_principal_tree_L2": 0.017395798680382428,
+ "polynomials_Qt_to_degree_9": {
+  "1": [
+   1,
+   0
+  ],
+  "2": [
+   1,
+   0
+  ],
+  "3": [
+   2,
+   0
+  ],
+  "4": [
+   4,
+   0
+  ],
+  "5": [
+   9,
+   1
+  ],
+  "6": [
+   20,
+   2
+  ],
+  "7": [
+   48,
+   3
+  ],
+  "8": [
+   115,
+   4
+  ],
+  "9": [
+   286,
+   5
+  ]
+ }
+}

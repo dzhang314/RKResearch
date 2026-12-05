@@ -1,0 +1,19 @@
+\documentclass[border=3pt]{standalone}
+\usepackage{amsmath,forest}
+\forestset{rk tree/.style={for tree={
+  grow'=90,l=10pt,l sep=0pt,s sep=1pt,inner sep=0pt,
+  parent anchor=center,child anchor=center,edge={line width=.75pt}}}}
+\newcommand{\V}{\makebox[10pt]{\(\bullet\)}}
+\newcommand{\treepic}[1]{\vcenter{\hbox{\begin{forest}rk tree #1\end{forest}}}}
+\begin{document}
+\begin{tabular}{@{}l@{\hskip 12pt}ccc@{}}
+ & $k=1$ & $k=2$ & $k=3$ \\[2pt]
+Tree & $\treepic{[\V[\V[\V[\V]]]]}$&
+ $\treepic{[\V[\V[\V[\V][\V]]]]}$&
+ $\treepic{[\V[\V[\V[\V][\V][\V]]]]}$ \\[3pt]
+Elementary weight & $\mathbf b^\top\! A^2\mathbf c$ &
+ $\mathbf b^\top\! A^2\mathbf c^{\odot2}$&
+ $\mathbf b^\top\! A^2\mathbf c^{\odot3}$ \\[2pt]
+Limiting value & $1/24$ & $0$ & $0$
+\end{tabular}
+\end{document}

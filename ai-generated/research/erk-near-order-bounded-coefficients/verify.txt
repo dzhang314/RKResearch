@@ -1,0 +1,12 @@
+All weighted moment target formulas, determinant, row identities and uniform p>=5 polynomial inequalities pass.
+p5 specialized explicit constant: delta*M^4 >= 1/40000000; final upper multiplier 1119591/8
+p 5 general reciprocal lower constant 451250000
+p 6 general reciprocal lower constant 14932512000
+p 7 general reciprocal lower constant 1234310882000
+p 8 general reciprocal lower constant 169774948352000
+p 9 general reciprocal lower constant 31251111668802000
+p 10 general reciprocal lower constant 7257745152020000000
+p 20 general reciprocal lower constant 25510826561258284647957057285233049600320000000
+Coalescing exact-order4: grade5 residual distance 5t/2, M=1/(2t), delta*M=5/4, delta*kappa2,A -> 5/3.
+Toy two-stage nonclosed target: weights 1, 1/M, 1, 0 through grade3, bounded absolute path sums.
+Improved clustered-tail construction: all symbolic Hermite moment and cancellation identities independently pass.

@@ -1,0 +1,35 @@
+{
+ "all_coefficients_identical_to_certified_rounding": {
+  "conventional-L1": {
+   "11": true,
+   "24": true,
+   "53": true
+  },
+  "conventional-L2": {
+   "11": true,
+   "24": true,
+   "53": true
+  },
+  "conventional-lex": {
+   "11": true,
+   "24": true,
+   "53": true
+  },
+  "relative-L1": {
+   "11": true,
+   "24": true,
+   "53": true
+  },
+  "relative-L2": {
+   "11": true,
+   "24": true,
+   "53": true
+  },
+  "relative-lex": {
+   "11": true,
+   "24": true,
+   "53": true
+  }
+ },
+ "certified_source_sha256": "f604e536a7dd82b7ba57cb0d7d9fd550efe2b4d47d57db915197c2ea07d59abe"
+}

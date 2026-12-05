@@ -1,0 +1,12 @@
+module
+
+import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveSqrt2I3Degree
+
+#print axioms RKResearch.Certified.IntegerPolyRootReplay.eval_X_coeff
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_raw_clock_cofactors_X_degree_le
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_section_guard_X_degree
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_section_cofactors_X_degree_le
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_opposite_I3_X_degree_le
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.actual_I3_g1_degree_leading
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Sqrt2Section.symbolic_I3_degree
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Sqrt2Section.diagonalEliminant_fixed_size

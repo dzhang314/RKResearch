@@ -1,0 +1,39 @@
+Heun
+Midpoint
+RK2 a=2/3
+RK2 a=0.01
+RK4
+RK4 3/8
+RK4 a32=1/3
+ERK5 u=0.3
+ERK5 u=10
+ERK5 u=3/10,alpha=1/1500
+RK3 a=1/2,b=1
+RK3 a=1/3,b=2/3
+Bogacki-Shampine 3
+Bogacki-Shampine 2
+Fehlberg 4
+Fehlberg 5
+Cash-Karp 5
+Cash-Karp 4
+Dormand-Prince 5
+Dormand-Prince 4
+SSPRK33
+SSPRK43
+Heun equal 2 substeps
+RK4 equal 2 substeps
+Heun equal 3 substeps
+RK4 equal 3 substeps
+Heun unequal two substeps
+RK4 unequal two substeps
+Euler extrapolation p=2
+Euler extrapolation p=3
+Euler extrapolation p=4
+Euler extrapolation p=5
+Euler extrapolation p=6
+Euler extrapolation p=7
+Euler extrapolation p=8
+Euler geometric p=3
+Euler geometric p=4
+Euler geometric p=5
+Euler geometric p=6

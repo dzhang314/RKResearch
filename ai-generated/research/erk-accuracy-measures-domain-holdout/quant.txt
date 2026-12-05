@@ -1,0 +1,1 @@
+exact quantization measures 39 of 39 max periods 16380

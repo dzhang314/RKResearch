@@ -1,0 +1,32 @@
+Methods 39 PCA methods 35 order counts Counter({np.int64(4): 11, np.int64(2): 9, np.int64(5): 8, np.int64(3): 7}) systems 20 domains Counter({'circuits and control': 3, 'thermal': 3, 'mechanics': 3, 'chemical kinetics': 2, 'linear dynamics': 2, 'PDE diffusion': 2, 'PDE transport': 2, 'oscillations': 1, 'population dynamics': 1, 'PDE waves': 1}) rows 6240 failures 0
+Block columns Counter({'local truncation': 20, 'global truncation': 20, 'arithmetic increment': 20, 'coefficient quantization': 20, 'trajectory roundoff': 20})
+Domain-balanced variance [0.3995 0.2968 0.1028 0.039  0.0331 0.0178 0.0151] top 3 0.7991236339277454
+block local truncation [0.082 0.992 0.023]
+block global truncation [0.101 0.992 0.005]
+block arithmetic increment [0.945 0.    0.274]
+block coefficient quantization [0.354 0.001 0.931]
+block trajectory roundoff [0.809 0.319 0.318]
+proxy treeL1 [-0.098  0.769  0.038]
+proxy treeLinf [-0.107  0.86  -0.04 ]
+proxy treeL2 [-0.118  0.83   0.04 ]
+proxy relativeTreeLinf [-0.002  0.912  0.017]
+proxy sumB [ 0.802  0.201 -0.039]
+proxy absolutePathMajorant [ 0.692 -0.01   0.047]
+proxy firstPathMoment [0.524 0.121 0.045]
+proxy orderCond [ 0.533  0.196 -0.05 ]
+proxy quantConsistencyRMSsample [ 0.352 -0.108  0.683]
+proxy quantConsistencyRMS [ 0.352 -0.108  0.683]
+null 95th percentile [0.1075 0.0922 0.082  0.073  0.0659 0.0601 0.0553]
+domain split median top3 cosines [0.995 0.983 0.941]
+Truncation final per-order (median of domain medians)
+2 {'treeL1': np.float64(0.917), 'treeLinf': np.float64(0.975), 'treeL2': np.float64(0.917), 'relativeTreeLinf': np.float64(0.975)}
+3 {'treeL1': np.float64(0.445), 'treeLinf': np.float64(0.917), 'treeL2': np.float64(0.757), 'relativeTreeLinf': np.float64(0.917)}
+4 {'treeL1': np.float64(0.968), 'treeLinf': np.float64(0.99), 'treeL2': np.float64(0.97), 'relativeTreeLinf': np.float64(0.99)}
+5 {'treeL1': np.float64(0.221), 'treeLinf': np.float64(0.094), 'treeL2': np.float64(0.221), 'relativeTreeLinf': np.float64(0.382)}
+Arithmetic and quantization per domain (all methods within original orders 2..5; report within-order median by domain)
+sumB {'PDE diffusion': np.float64(0.788), 'PDE transport': np.float64(0.778), 'PDE waves': np.float64(0.79), 'chemical kinetics': np.float64(0.506), 'circuits and control': np.float64(0.715), 'linear dynamics': np.float64(0.624), 'mechanics': np.float64(0.663), 'oscillations': np.float64(0.687), 'population dynamics': np.float64(0.324), 'thermal': np.float64(0.714)} balanced 0.7
+absolutePathMajorant {'PDE diffusion': np.float64(0.625), 'PDE transport': np.float64(0.63), 'PDE waves': np.float64(0.676), 'chemical kinetics': np.float64(0.502), 'circuits and control': np.float64(0.487), 'linear dynamics': np.float64(0.587), 'mechanics': np.float64(0.535), 'oscillations': np.float64(0.542), 'population dynamics': np.float64(0.413), 'thermal': np.float64(0.608)} balanced 0.565
+firstPathMoment {'PDE diffusion': np.float64(0.611), 'PDE transport': np.float64(0.56), 'PDE waves': np.float64(0.661), 'chemical kinetics': np.float64(0.524), 'circuits and control': np.float64(0.488), 'linear dynamics': np.float64(0.537), 'mechanics': np.float64(0.495), 'oscillations': np.float64(0.533), 'population dynamics': np.float64(0.261), 'thermal': np.float64(0.561)} balanced 0.535
+orderCond {'PDE diffusion': np.float64(0.472), 'PDE transport': np.float64(0.496), 'PDE waves': np.float64(0.503), 'chemical kinetics': np.float64(0.398), 'circuits and control': np.float64(0.387), 'linear dynamics': np.float64(0.438), 'mechanics': np.float64(0.35), 'oscillations': np.float64(0.358), 'population dynamics': np.float64(0.188), 'thermal': np.float64(0.421)} balanced 0.41
+quantConsistencyRMSsample {'PDE diffusion': np.float64(0.639), 'PDE transport': np.float64(0.647), 'PDE waves': np.float64(0.652), 'chemical kinetics': np.float64(0.628), 'circuits and control': np.float64(0.627), 'linear dynamics': np.float64(0.643), 'mechanics': np.float64(0.66), 'oscillations': np.float64(0.64), 'population dynamics': np.float64(0.65), 'thermal': np.float64(0.634)} balanced 0.641
+quantConsistencyRMS {'PDE diffusion': np.float64(0.639), 'PDE transport': np.float64(0.647), 'PDE waves': np.float64(0.652), 'chemical kinetics': np.float64(0.628), 'circuits and control': np.float64(0.627), 'linear dynamics': np.float64(0.643), 'mechanics': np.float64(0.66), 'oscillations': np.float64(0.64), 'population dynamics': np.float64(0.65), 'thermal': np.float64(0.634)} balanced 0.641

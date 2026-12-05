@@ -1,0 +1,4 @@
+Max exact flow derivative at zero residual, including decimal matrix exponential: 1.6783575438753548e-41
+Max discrepancy in 70 versus 100 digit matrix exponential: 4.977844274134107e-68
+All 12 old method score controls agree with original implementation.
+192 vs 256 bit same-tableau trajectories: maximum normalized disagreement 3.714183194983173e-55

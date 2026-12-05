@@ -1,0 +1,27 @@
+Bogacki-Shampine 3 3 4
+Bogacki-Shampine 2 2 4
+Fehlberg 4 4 6
+Fehlberg 5 5 6
+Cash-Karp 5 5 6
+Cash-Karp 4 4 6
+Dormand-Prince 5 5 7
+Dormand-Prince 4 4 7
+SSPRK33 3 3
+SSPRK43 3 4
+Heun equal 2 substeps 2 4
+RK4 equal 2 substeps 4 8
+Heun equal 3 substeps 2 6
+RK4 equal 3 substeps 4 12
+Heun unequal two substeps 2 4
+RK4 unequal two substeps 4 8
+Euler extrapolation p=2 2 3
+Euler extrapolation p=3 3 6
+Euler extrapolation p=4 4 10
+Euler extrapolation p=5 5 15
+Euler extrapolation p=6 6 21
+Euler extrapolation p=7 7 28
+Euler extrapolation p=8 8 36
+Euler geometric p=3 3 7
+Euler geometric p=4 4 15
+Euler geometric p=5 5 31
+Euler geometric p=6 6 63

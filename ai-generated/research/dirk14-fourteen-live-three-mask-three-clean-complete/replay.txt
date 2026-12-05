@@ -1,0 +1,6 @@
+dirk14-width-twenty-nonterminal-c2-fifteen-live-census 5
+dirk14-fourteen-live-low-mask-invariant-reduction 4
+dirk14-fourteen-live-three-mask-zero-clean-complete 5
+Verified 3 direct mathematical endpoint manifests and all entries.
+Split prime 643: 105 complementary-quartic weighted primitive factors, product 189.
+Split prime 673: 105 complementary-quartic weighted primitive factors, product 312.

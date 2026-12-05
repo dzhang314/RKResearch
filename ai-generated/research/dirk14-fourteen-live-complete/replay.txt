@@ -1,0 +1,10 @@
+dirk14-width-twenty-nonterminal-rank-thirteen-cyclic-ingress 5
+dirk14-width-twenty-nonterminal-c2-fifteen-live-census 5
+dirk14-width-twenty-nonterminal-live-four-clean-complete 5
+dirk14-fourteen-live-high-mask-complete 5
+dirk14-fourteen-live-four-mask-nonorigin-complete 4
+dirk14-fourteen-live-four-mask-first-ghost-complete 5
+dirk14-fourteen-live-low-mask-invariant-reduction 4
+dirk14-fourteen-live-three-mask-zero-clean-complete 5
+dirk14-fourteen-live-three-mask-three-clean-complete 5
+Verified 9 direct mathematical endpoint manifests and all entries.

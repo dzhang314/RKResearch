@@ -1,0 +1,4 @@
+Four-stage single-path identity, target factorization and exact beta targets p5..30.
+All p7..30 exact classifications: 5 at p7, 2 at every even p, 6 at every odd p≥9.
+General even Gauss incompatibility and all exact isolated moment limits verified.
+Symbolic shifted input-mask support and all isolated expansions h2..8.

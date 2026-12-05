@@ -1,0 +1,6 @@
+dirk14-fifteen-live-first-ghost-fixed-legendre-prefix 5
+Verified 1 direct mathematical endpoint manifests and all entries.
+Exact generic donor mark W, all fifth primitive zeros and affine R_W degree guard verified.
+All seven split-prime 643 roots, all denominator guards and full quotient degrees (6,4) verified.
+R_f(0) residues: [227, 463, 227, 441, 496, 528, 104]
+Fixed-degree Sylvester resultants: [92, 294, 230, 446, 65, 496, 361]

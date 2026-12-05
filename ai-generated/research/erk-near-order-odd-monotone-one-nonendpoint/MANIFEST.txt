@@ -1,0 +1,5 @@
+README.md
+verify.py
+verify.txt
+INPUTS.sha256
+MANIFEST.txt

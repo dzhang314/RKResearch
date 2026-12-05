@@ -1,0 +1,4 @@
+All asymmetric Hankel/moment grade budgets and odd cap exponents: exact.
+Beta means, nonzero asymmetric moment, and all balanced critical target values h2..20: exact.
+Pure-tail support and shifted head-mask identities h2..8: exact.
+Tail Hankel anti-triangular rank and augmented determinant: exact.

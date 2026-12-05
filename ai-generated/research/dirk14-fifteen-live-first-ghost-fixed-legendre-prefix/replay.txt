@@ -1,0 +1,12 @@
+dirk14-width-twenty-nonterminal-c2-fifteen-live-census 5
+dirk14-four-mask-one-cut-dead-fourth-exclusion 5
+dirk14-width-twenty-marked-c2-live-fourth-no-interposed-dirty 7
+dirk14-width-twenty-marked-c2-live-explicit-fourth-direct-stop 7
+dirk14-width-twenty-marked-c2-fifth-head-hypergeometric-stop 7
+dirk14-width-twenty-marked-c2-fourteen-live-one-proper-clean-complete 7
+dirk14-width-twenty-marked-c2-thirteen-live-two-clean-silent-late-exclusion 7
+Verified 7 direct mathematical endpoint manifests and all entries.
+Dead fifth: monic Jacobi quartic, donor numerator, cubic denominator coefficient and unique a=−15/8+1/(2P(r)) exact.
+Prime 643: all seven guarded quadratic coefficients nonzero: [263, 288, 357, 80, 578, 248, 92]
+Prime 673: all seven guarded quadratic coefficients nonzero: [261, 354, 557, 158, 613, 202, 132]
+Live fifth: nondegenerate four-node Gram, exact negative moment, linear quartic coefficient and all guards verified.

@@ -1,0 +1,7 @@
+pin dirk14-width-twenty-rank-nineteen-k2-rank-three-clock-dispatch 14bb3ba1dfdcb8b8e704eecbd76f367218ca75470c031f301078942bdf221890
+pin dirk14-width-twenty-rank-nineteen-k2-zero-last-double-complete 9c91695600a51aff8d247e967af247b1b51e55aeb37854adb990ff0c4ed3f9db
+pin dirk14-width-twenty-rank-nineteen-k2-middle-double-zero-complete 60352d04dd26f4603ad1ff67b5dee199043ac7ef6958d361e30e45bfbbfc7d95
+pin dirk14-width-twenty-unmarked-forward-core-weighted-coupling 457489504517f2d5572979e991c4ee3bddf6a7ea7ff3498710c94b919789311a
+pin dirk14-width-twenty-rank-nineteen-k2-nonzero-complement-forward-core-two 0e37089f34091654c51c6187582ac08d4d12b58b3fc9eabcc1bb426062cd32ec
+small forward core: 49 new exact factor choices per complement role at 1000291 and 1000381
+all 21609 unmarked and 129654 terminal-Gauss roles, including entire quadratic quotients

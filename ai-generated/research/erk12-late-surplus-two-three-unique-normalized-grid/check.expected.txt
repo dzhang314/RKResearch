@@ -1,0 +1,8 @@
+exact r-gcd degree 0
+squarefree 0
+no finite eligible r
+exact r-gcd degree 6
+squarefree 3
+guarded r degree 3
+remaining r degree 3 nonzero t gcd degree 0
+last small field: full r-gcd degree ten and its only geometric root is the excluded literal r=1; no second-tenth or discriminant guard

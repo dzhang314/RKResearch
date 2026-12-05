@@ -1,0 +1,7 @@
+module
+
+import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveSqrt2Physical
+
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Sqrt2Section.actual_archive_symbolic_section_zeros
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Sqrt2Section.actual_archive_diagonal_eliminant_eval_zero
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Sqrt2Section.actual_archive_nonzero_eliminant_root

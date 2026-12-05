@@ -1,0 +1,5 @@
+pin dirk14-width-twenty-rank-nineteen-k2-rank-three-clock-dispatch 14bb3ba1dfdcb8b8e704eecbd76f367218ca75470c031f301078942bdf221890
+pin dirk14-width-twenty-rank-nineteen-k2-zero-last-double-complete 9c91695600a51aff8d247e967af247b1b51e55aeb37854adb990ff0c4ed3f9db
+pin dirk14-width-twenty-unmarked-forward-core-weighted-coupling 457489504517f2d5572979e991c4ee3bddf6a7ea7ff3498710c94b919789311a
+two-dimensional forward core: exact complement integral units at 1000291 and 1000381
+all 15435 unmarked and 92610 terminal-Gauss roles, including the whole quadratic quotients

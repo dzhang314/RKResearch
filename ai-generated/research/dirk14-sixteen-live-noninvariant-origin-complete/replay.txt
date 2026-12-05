@@ -1,0 +1,7 @@
+dirk14-sixteen-live-noninvariant-proper-repeat-complete 5
+dirk14-width-twenty-nonterminal-c2-sixteen-live-invariant-pair 5
+dirk14-four-mask-generic-fifth-repeat-gate 5
+dirk14-width-twenty-nonterminal-c2-sixteen-live-noninvariant-pair-profile 5
+dirk14-three-head-generic-uninterrupted-six-stop 5
+dirk14-width-twenty-marked-c2-fifteen-live-rank-four-exclusion 7
+Verified 6 direct mathematical endpoint manifests and all entries.

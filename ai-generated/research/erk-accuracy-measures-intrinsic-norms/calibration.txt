@@ -1,0 +1,2 @@
+Recursive-tree probability normalization orders 1..9 and independent increasing-label enumeration orders 1..7 checked.
+Two 85-stage order-four ERK tableaux, identical A and stability P5, every unsigned principal tree defect identical. Exact opposite cancellation on two output combinations at each of 1..3 steps, zero and nonzero initial states; arbitrary third Gram direction verified.

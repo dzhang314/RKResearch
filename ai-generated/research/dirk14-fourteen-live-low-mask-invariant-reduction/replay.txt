@@ -1,0 +1,6 @@
+dirk14-width-twenty-nonterminal-c2-fifteen-live-census 5
+dirk14-fifteen-live-three-mask-invariant-and-triple-complete 4
+dirk14-fourteen-live-four-mask-nonorigin-complete 4
+dirk14-degree-six-causal-same-clock-shear 7
+dirk14-fifteen-live-noninvariant-two-pair-complete 5
+Verified 5 direct mathematical endpoint manifests and all entries.

@@ -1,0 +1,5 @@
+pin dirk14-width-twenty-unmarked-forward-core-weighted-coupling 457489504517f2d5572979e991c4ee3bddf6a7ea7ff3498710c94b919789311a
+pin dirk14-width-twenty-rank-nineteen-k1-zero-moving-early-units 91d9e0a3b6066cfdb3a38cf3af421541a6ee5804bac306dd2b83fc2f7e92e49c
+pin dirk14-width-twenty-rank-nineteen-k2-rank-four-three-forward-core-complete 5fe2b91e0639447821e2ad425468b7dc551576a833ef891d3a470f6dc88a199e
+rank-one reverse core: 10 pole-count cases and true scalar/marked degree caps
+392 unskipped quintic/quartic and 1470 skipped quartic Gauss primitive roles at two split primes

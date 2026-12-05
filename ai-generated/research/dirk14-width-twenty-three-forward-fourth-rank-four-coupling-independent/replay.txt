@@ -1,0 +1,5 @@
+pin dirk14-width-twenty-unmarked-forward-core-weighted-coupling 457489504517f2d5572979e991c4ee3bddf6a7ea7ff3498710c94b919789311a
+pin dirk14-width-twenty-rank-nineteen-k2-rank-four-three-forward-core-complete 5fe2b91e0639447821e2ad425468b7dc551576a833ef891d3a470f6dc88a199e
+pin dirk14-width-twenty-rank-nineteen-k1-three-forward-core-zero-moving-exclusion d49fd81838fb35ac7084d33a80afc3bdd4f99cc99bf1395764bba987d8f44cdc
+20 pole-count cases and coupling-independent ordinary/exceptional receiver rank inequalities
+pinned exact quintic/quartic Gauss primitives; true affine-numerator and local group scope

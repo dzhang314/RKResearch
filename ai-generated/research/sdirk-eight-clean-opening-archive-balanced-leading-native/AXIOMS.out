@@ -1,0 +1,13 @@
+'RKResearch.Certified.PolynomialCapRead.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.PolynomialCapRead.widen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.PolynomialCapRead.pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.PolynomialCapRead.map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.balanced_archive_flow_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_cells_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_calibration_cells_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

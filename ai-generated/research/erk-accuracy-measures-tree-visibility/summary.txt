@@ -1,0 +1,40 @@
+p= 2 final, medians of domain medians: all, affine, nonlinear
+principalL1 0.916698 0.916698 0.894958
+relativeMax 0.974591 1.0 0.902948
+gaussianG2 0.916698 0.916698 0.894958
+linear 0.974591 1.0 0.902948
+branched 0.579962 0.579962 0.658234
+quadraticMonomial 0.911369 0.911369 0.964144
+affineSplit 0.974591 1.0 0.902948
+degreeSplit 0.974591 1.0 0.902948
+scalarMonomial 0.998947 1.0 0.964144
+p= 3 final, medians of domain medians: all, affine, nonlinear
+principalL1 0.445435 0.445435 0.196429
+relativeMax 0.917038 1.0 0.668153
+gaussianG2 0.75724 0.75724 0.410714
+linear 0.917038 1.0 0.668153
+branched -0.09245 -0.09245 -0.14825
+quadraticMonomial 0.471405 0.471405 0.543324
+affineSplit 0.917038 1.0 0.668153
+degreeSplit 0.917038 1.0 0.668153
+scalarMonomial 1.0 1.0 0.534594
+p= 4 final, medians of domain medians: all, affine, nonlinear
+principalL1 0.965377 0.967704 0.922727
+relativeMax 0.988428 1.0 0.914201
+gaussianG2 0.969159 0.977008 0.927273
+linear 0.988428 1.0 0.914201
+branched 0.982679 0.986013 0.906001
+quadraticMonomial 0.897917 0.897917 0.869834
+affineSplit 0.988428 1.0 0.914201
+degreeSplit 0.988428 1.0 0.914201
+scalarMonomial 0.996537 1.0 0.809091
+p= 5 final, medians of domain medians: all, affine, nonlinear
+principalL1 0.232572 0.09581 0.723214
+relativeMax 0.390953 0.239525 0.839286
+gaussianG2 0.232572 0.09581 0.723214
+linear 0.814372 1.0 0.194614
+branched 0.199566 0.035929 0.681548
+quadraticMonomial 0.268072 0.047905 0.747024
+affineSplit 0.97619 1.0 0.839286
+degreeSplit 0.97619 1.0 0.839286
+scalarMonomial 0.982143 1.0 0.818452

@@ -1,0 +1,10 @@
+{
+  "ancestor_object_files": 9885,
+  "ancestor_object_sha256": "8f463844e676530c1b3f79e8a63df0f5a2bf06f3f20a126cbee3dd143b5aa3e1",
+  "lean_executable_sha256": "db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97afa546e20c00",
+  "pinned_ancestor_sources": 1975,
+  "public_parent": "4e1a5574ac4d949d55181b82f044b10ba327a894",
+  "published_fixed_cap_packet_sha256": "9740d2c4e7bc373fea13d29e301459e25f847da642d36fe07ade880ab55d0763",
+  "published_signed_packet_sha256": "ff8a8b5829127185388a9051597ca7c2fc8636a398d2a71d21988e379e6ddd03",
+  "repo_source_and_lock_sha256": "5d58342f2aef3aab2ea79dc9c8f3ec6b12a0516a434defb69b45c2dce22b2704"
+}

@@ -1,0 +1,4 @@
+Triangular support identities, reversed Newton masks, and N5−N6: exact.
+All target moments, polynomial comparison, beta means, and resultant −119: exact.
+Parity enumeration: 12 endpoint-only, 17 one-exception, 6 two-exception geometries; all regularity flags exact.
+Tail Hankel limit adjugates symbolically exact; 48 exact rational full identities include repeated nodes, signed and zero weights.

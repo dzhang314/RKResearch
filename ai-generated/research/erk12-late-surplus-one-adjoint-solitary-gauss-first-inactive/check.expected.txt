@@ -1,0 +1,2 @@
+72 complete reconstructions on fixed donor/node/first-fixed-clock choices, all denominators nonzero.
+In every case the original fixed-row moment on the fifth-grade defect is nonzero: first inactive must be one of the other Gauss sites.

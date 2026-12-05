@@ -1,0 +1,5 @@
+pin dirk14-width-twenty-unmarked-forward-core-weighted-coupling 457489504517f2d5572979e991c4ee3bddf6a7ea7ff3498710c94b919789311a
+pin dirk14-width-twenty-forward-invariant-fourth-exclusion 77a262df7901dea9866b7e11044c292ec5af10ede4e9fb73b2b12df016d6cfea
+pin dirk14-width-twenty-rank-nineteen-k2-third-contains-core-gaussian-exclusion 0236aad2c3a214769b0cd08cd2cc01f3ccbe98f99853cdaf7ec8c740ff8528fa
+quartic factor receiver: 245 integral roles at 643, 673, 1000291 and 1000381
+all ten normal/exceptional pole degree cases and S=0 eight-label budget

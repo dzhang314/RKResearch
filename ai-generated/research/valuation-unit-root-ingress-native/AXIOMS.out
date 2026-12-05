@@ -1,0 +1,15 @@
+'RKResearch.Certified.ValuationUnitRoots.unit_leading_root_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.ValuationUnitRoots.unit_end_root_mem_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.ValuationUnitRoots.leading_unit_of_section' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.ValuationUnitRoots.trailing_unit_of_section' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.ValuationUnitRoots.unit_ends_of_section_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

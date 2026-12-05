@@ -1,0 +1,13 @@
+Conic norm degree, leading residue, factor degrees: 84 3335 [1, 1, 2, 4, 4, 5, 5, 6, 27, 29]
+Field degree, splitting extension, Radau tests, cubic hull determinants, second-receiver masks:
+1 4 5 20 20
+1 4 5 20 20
+2 3 5 20 20
+4 4 5 20 20
+4 10 5 20 20
+5 4 5 20 20
+5 4 5 20 20
+6 6 5 20 20
+27 3 5 20 20
+29 4 5 20 20
+All 50 Radau tests, 200 cubic hull determinant tests and 200 second-receiver masks are nonzero.

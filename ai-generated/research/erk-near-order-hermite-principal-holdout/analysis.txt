@@ -1,0 +1,113 @@
+COUNTS {"affineHighGroups": 108, "affineMaxLog2MagnitudeDifferences": "0.0", "affineModels": 3, "casesByDomain": {"atmospheric processes": 1, "celestial mechanics": 1, "circuits and electromechanics": 2, "computational mathematics": 8, "ecology": 2, "ecosystem biogeochemistry": 5, "fluid and material evolution": 3, "land and groundwater hydrology": 3, "mathematical economics": 1, "ocean, ice and climate": 4, "particles and population balance": 1, "solid Earth and landscape": 3, "structural mechanics": 2, "transport and network dynamics": 1}, "casesBySuite": {"earth": 16, "gap": 21}, "models": 37, "nonControlModels": 34, "predictions": 444, "refs": 222, "rows": 6660, "states": 74}
+REFERENCE {"audits": 37, "refinements": {"2": 181, "4": 21, "8": 16, "16": 2, "32": 2}, "smallestHighActualMargin": 259.1893812290783, "smallestPredictionMargin": 431.3636168955146, "worstFinalAgreementLog2": -421.6965880185081, "worstIndependentLog2": -172.7798620305233}
+q576 div2 vector median 0.0317056 max 6.40634 within 1pct 257 / 1224
+  pairs taylor->original: +5.9781 bits 396/408 wins taylor->centered: +7.0476 bits 403/408 wins original->centered: +0.3442 bits 252/408 wins
+  rank {"actualTie": 0, "groups": 408, "scores": {"chain": {"correct": 0, "tie": 1224, "wrong": 0}, "conventional L1": {"correct": 1051, "tie": 0, "wrong": 173}, "conventional L2": {"correct": 1085, "tie": 0, "wrong": 139}, "conventional Linf": {"correct": 999, "tie": 136, "wrong": 89}, "relative L1": {"correct": 997, "tie": 0, "wrong": 227}, "relative L2": {"correct": 935, "tie": 0, "wrong": 289}, "relative Linf": {"correct": 176, "tie": 680, "wrong": 368}, "signed": {"correct": 1196, "tie": 0, "wrong": 28}}}
+q576 div2 p6 vector median 0.0222415 max 1.55929 within 1pct 63 / 204
+  pairs taylor->original: +1.5371 bits 61/68 wins taylor->centered: +5.1985 bits 66/68 wins original->centered: +2.9219 bits 54/68 wins
+q576 div2 p7 vector median 0.0270316 max 1.75806 within 1pct 49 / 204
+  pairs taylor->original: +5.0892 bits 66/68 wins taylor->centered: +5.5210 bits 66/68 wins original->centered: +0.2347 bits 51/68 wins
+q576 div2 p8 vector median 0.0320389 max 0.802116 within 1pct 47 / 204
+  pairs taylor->original: +4.4394 bits 65/68 wins taylor->centered: +7.0031 bits 67/68 wins original->centered: +2.6905 bits 54/68 wins
+q576 div2 p9 vector median 0.0533484 max 6.09047 within 1pct 36 / 204
+  pairs taylor->original: +7.9530 bits 68/68 wins taylor->centered: +7.3156 bits 68/68 wins original->centered: +0.0364 bits 35/68 wins
+q576 div2 p12 vector median 0.0320048 max 1.05929 within 1pct 31 / 204
+  pairs taylor->original: +7.5457 bits 68/68 wins taylor->centered: +9.1082 bits 68/68 wins original->centered: +0.8476 bits 41/68 wins
+q576 div2 p16 vector median 0.0369762 max 6.40634 within 1pct 31 / 204
+  pairs taylor->original: +9.0927 bits 68/68 wins taylor->centered: +8.5902 bits 68/68 wins original->centered: -0.5625 bits 17/68 wins
+q576 div32 vector median 0.00198998 max 66.3982 within 1pct 1043 / 1224
+  pairs taylor->original: +5.9970 bits 396/408 wins taylor->centered: +7.2426 bits 403/408 wins original->centered: +0.3519 bits 275/408 wins
+  rank {"actualTie": 0, "groups": 408, "scores": {"chain": {"correct": 0, "tie": 1224, "wrong": 0}, "conventional L1": {"correct": 1074, "tie": 0, "wrong": 150}, "conventional L2": {"correct": 1104, "tie": 0, "wrong": 120}, "conventional Linf": {"correct": 999, "tie": 136, "wrong": 89}, "relative L1": {"correct": 1020, "tie": 0, "wrong": 204}, "relative L2": {"correct": 958, "tie": 0, "wrong": 266}, "relative Linf": {"correct": 180, "tie": 680, "wrong": 364}, "signed": {"correct": 1215, "tie": 0, "wrong": 9}}}
+q576 div32 p6 vector median 0.00142893 max 0.0452072 within 1pct 188 / 204
+  pairs taylor->original: +1.5462 bits 61/68 wins taylor->centered: +5.2214 bits 66/68 wins original->centered: +2.9629 bits 55/68 wins
+q576 div32 p7 vector median 0.00171878 max 0.185766 within 1pct 186 / 204
+  pairs taylor->original: +5.0977 bits 66/68 wins taylor->centered: +5.5307 bits 66/68 wins original->centered: +0.2280 bits 52/68 wins
+q576 div32 p8 vector median 0.00200899 max 0.0528785 within 1pct 189 / 204
+  pairs taylor->original: +4.3437 bits 65/68 wins taylor->centered: +6.9061 bits 67/68 wins original->centered: +2.7451 bits 55/68 wins
+q576 div32 p9 vector median 0.00331925 max 66.3982 within 1pct 134 / 204
+  pairs taylor->original: +7.9837 bits 68/68 wins taylor->centered: +8.2394 bits 68/68 wins original->centered: +0.2967 bits 53/68 wins
+q576 div32 p12 vector median 0.00200101 max 0.154164 within 1pct 179 / 204
+  pairs taylor->original: +7.5180 bits 68/68 wins taylor->centered: +9.2029 bits 68/68 wins original->centered: +0.9102 bits 41/68 wins
+q576 div32 p16 vector median 0.0023123 max 0.131272 within 1pct 167 / 204
+  pairs taylor->original: +9.0156 bits 68/68 wins taylor->centered: +8.5660 bits 68/68 wins original->centered: -0.5578 bits 19/68 wins
+q576 div512 vector median 0.000124465 max 0.149716 within 1pct 1204 / 1224
+  pairs taylor->original: +6.0003 bits 396/408 wins taylor->centered: +7.2670 bits 403/408 wins original->centered: +0.3432 bits 276/408 wins
+  rank {"actualTie": 0, "groups": 408, "scores": {"chain": {"correct": 0, "tie": 1224, "wrong": 0}, "conventional L1": {"correct": 1075, "tie": 0, "wrong": 149}, "conventional L2": {"correct": 1105, "tie": 0, "wrong": 119}, "conventional Linf": {"correct": 999, "tie": 136, "wrong": 89}, "relative L1": {"correct": 1021, "tie": 0, "wrong": 203}, "relative L2": {"correct": 959, "tie": 0, "wrong": 265}, "relative Linf": {"correct": 180, "tie": 680, "wrong": 364}, "signed": {"correct": 1224, "tie": 0, "wrong": 0}}}
+q576 div512 p6 vector median 8.94664e-05 max 0.00291656 within 1pct 204 / 204
+  pairs taylor->original: +1.5468 bits 61/68 wins taylor->centered: +5.2226 bits 66/68 wins original->centered: +2.9655 bits 55/68 wins
+q576 div512 p7 vector median 0.000108244 max 0.0099524 within 1pct 204 / 204
+  pairs taylor->original: +5.0982 bits 66/68 wins taylor->centered: +5.5263 bits 66/68 wins original->centered: +0.2164 bits 53/68 wins
+q576 div512 p8 vector median 0.000125541 max 0.00337908 within 1pct 204 / 204
+  pairs taylor->original: +4.3432 bits 65/68 wins taylor->centered: +6.9001 bits 67/68 wins original->centered: +2.7480 bits 55/68 wins
+q576 div512 p9 vector median 0.000207552 max 0.149716 within 1pct 185 / 204
+  pairs taylor->original: +7.9832 bits 68/68 wins taylor->centered: +8.2634 bits 68/68 wins original->centered: +0.2484 bits 53/68 wins
+q576 div512 p12 vector median 0.000125064 max 0.0113155 within 1pct 203 / 204
+  pairs taylor->original: +7.5163 bits 68/68 wins taylor->centered: +9.2116 bits 68/68 wins original->centered: +0.9115 bits 41/68 wins
+q576 div512 p16 vector median 0.00014466 max 0.00700869 within 1pct 204 / 204
+  pairs taylor->original: +9.0144 bits 68/68 wins taylor->centered: +8.5605 bits 68/68 wins original->centered: -0.5575 bits 19/68 wins
+q53 div2 vector median 0.999848 max 12.6242 within 1pct 60 / 1224
+  pairs taylor->original: +0.8048 bits 267/408 wins taylor->centered: +1.4225 bits 294/408 wins original->centered: +0.4162 bits 260/408 wins
+  rank {"actualTie": 35, "groups": 408, "scores": {"chain": {"correct": 0, "tie": 1189, "wrong": 0}, "conventional L1": {"correct": 821, "tie": 0, "wrong": 368}, "conventional L2": {"correct": 841, "tie": 0, "wrong": 348}, "conventional Linf": {"correct": 738, "tie": 133, "wrong": 318}, "relative L1": {"correct": 771, "tie": 0, "wrong": 418}, "relative L2": {"correct": 733, "tie": 0, "wrong": 456}, "relative Linf": {"correct": 244, "tie": 661, "wrong": 284}, "signed": {"correct": 853, "tie": 0, "wrong": 336}}}
+q53 div2 p6 vector median 0.0316989 max 1.55989 within 1pct 47 / 204
+  pairs taylor->original: +1.6575 bits 59/68 wins taylor->centered: +4.6706 bits 66/68 wins original->centered: +2.4916 bits 53/68 wins
+q53 div2 p7 vector median 0.0966144 max 3.52873 within 1pct 9 / 204
+  pairs taylor->original: +4.0684 bits 58/68 wins taylor->centered: +4.5683 bits 61/68 wins original->centered: +0.3290 bits 52/68 wins
+q53 div2 p8 vector median 0.84013 max 12.6242 within 1pct 4 / 204
+  pairs taylor->original: +1.9455 bits 52/68 wins taylor->centered: +2.6944 bits 58/68 wins original->centered: +0.6974 bits 45/68 wins
+q53 div2 p9 vector median 0.999993 max 3.86624 within 1pct 0 / 204
+  pairs taylor->original: -0.3436 bits 30/68 wins taylor->centered: +0.9331 bits 46/68 wins original->centered: +1.0467 bits 51/68 wins
+q53 div2 p12 vector median 1 max 1.08471 within 1pct 0 / 204
+  pairs taylor->original: +0.1352 bits 39/68 wins taylor->centered: +0.1380 bits 39/68 wins original->centered: +0.1791 bits 37/68 wins
+q53 div2 p16 vector median 1 max 1.34659 within 1pct 0 / 204
+  pairs taylor->original: -0.0727 bits 29/68 wins taylor->centered: -0.3433 bits 24/68 wins original->centered: -0.4955 bits 22/68 wins
+q113 div2 vector median 0.0369371 max 6.40634 within 1pct 225 / 1224
+  pairs taylor->original: +5.5342 bits 395/408 wins taylor->centered: +6.9132 bits 397/408 wins original->centered: +0.3474 bits 254/408 wins
+  rank {"actualTie": 1, "groups": 408, "scores": {"chain": {"correct": 0, "tie": 1223, "wrong": 0}, "conventional L1": {"correct": 1046, "tie": 0, "wrong": 177}, "conventional L2": {"correct": 1072, "tie": 0, "wrong": 151}, "conventional Linf": {"correct": 986, "tie": 136, "wrong": 101}, "relative L1": {"correct": 992, "tie": 0, "wrong": 231}, "relative L2": {"correct": 930, "tie": 0, "wrong": 293}, "relative Linf": {"correct": 179, "tie": 679, "wrong": 365}, "signed": {"correct": 1175, "tie": 0, "wrong": 48}}}
+q113 div2 p6 vector median 0.0222415 max 1.55929 within 1pct 63 / 204
+  pairs taylor->original: +1.5371 bits 61/68 wins taylor->centered: +5.1985 bits 66/68 wins original->centered: +2.9219 bits 54/68 wins
+q113 div2 p7 vector median 0.0270316 max 1.75806 within 1pct 49 / 204
+  pairs taylor->original: +5.0892 bits 66/68 wins taylor->centered: +5.5210 bits 66/68 wins original->centered: +0.2347 bits 51/68 wins
+q113 div2 p8 vector median 0.0320389 max 0.802116 within 1pct 47 / 204
+  pairs taylor->original: +4.4394 bits 65/68 wins taylor->centered: +7.0031 bits 67/68 wins original->centered: +2.6905 bits 54/68 wins
+q113 div2 p9 vector median 0.0533484 max 6.09047 within 1pct 36 / 204
+  pairs taylor->original: +7.9530 bits 68/68 wins taylor->centered: +7.3156 bits 68/68 wins original->centered: +0.0364 bits 35/68 wins
+q113 div2 p12 vector median 0.0402503 max 1.86713 within 1pct 23 / 204
+  pairs taylor->original: +7.4274 bits 68/68 wins taylor->centered: +8.5871 bits 68/68 wins original->centered: +0.7439 bits 39/68 wins
+q113 div2 p16 vector median 0.233239 max 6.40634 within 1pct 7 / 204
+  pairs taylor->original: +7.6732 bits 67/68 wins taylor->centered: +7.1240 bits 62/68 wins original->centered: -0.4397 bits 21/68 wins
+WORST FINE [{"id": "projected-rank-one-matrix", "state": 1, "p": 9, "mode": "centered", "div": 512, "error": -120.21943276386062, "predicted": -120.1114259404248, "vectorDiscrepancy": 0.1497163450093314, "cosine": 0.9924045797969566}, {"id": "projected-rank-one-matrix", "state": 0, "p": 9, "mode": "centered", "div": 512, "error": -119.25543255175711, "predicted": -119.46320951501919, "vectorDiscrepancy": 0.13813959993053038, "cosine": 0.9993695339113479}, {"id": "thin-film-mobility", "state": 0, "p": 9, "mode": "centered", "div": 512, "error": -124.98687605509575, "predicted": -124.90504625635616, "vectorDiscrepancy": 0.10547264230879597, "cosine": 0.9963534869026038}]
+MODEL COMPARISONS high fine:
+stommel-thermohaline -0.123 [6/12] relative old; +6.725 [12/12] relative Taylor
+eisenman-arctic-ice +1.207 [11/12] relative old; +10.235 [12/12] relative Taylor
+daisyworld +0.370 [8/12] relative old; +6.800 [12/12] relative Taylor
+green-ampt-ponded +1.588 [11/12] relative old; +12.017 [12/12] relative Taylor
+richards-vertical-column +0.011 [6/12] relative old; +8.658 [12/12] relative Taylor
+superflex-m4 +0.298 [9/12] relative old; +6.213 [12/12] relative Taylor
+shallow-lake-phosphorus +1.509 [10/12] relative old; +8.710 [12/12] relative Taylor
+rate-state-fault +3.206 [9/12] relative old; +6.525 [12/12] relative Taylor
+chapman-ozone +0.161 [8/12] relative old; +0.446 [7/12] relative Taylor
+klausmeier-water-vegetation -0.010 [4/12] relative old; +0.562 [12/12] relative Taylor
+pelagic-npzd +1.447 [9/12] relative old; +8.287 [12/12] relative Taylor
+roering-hillslope -0.583 [4/12] relative old; +6.645 [12/12] relative Taylor
+stream-power-incision +0.132 [7/12] relative old; +6.969 [12/12] relative Taylor
+projected-rank-one-matrix +0.331 [8/12] relative old; +8.809 [12/12] relative Taylor
+matrix-factor-learning +0.809 [7/12] relative old; +7.558 [12/12] relative Taylor
+arclength-fold +3.836 [12/12] relative old; +11.277 [12/12] relative Taylor
+noncommuting-matrix-square-root -0.603 [4/12] relative old; +11.327 [12/12] relative Taylor
+fisher-rao-kl +1.239 [8/12] relative old; +7.248 [12/12] relative Taylor
+noncommuting-linear-time +0.123 [12/12] relative old; +2.285 [12/12] relative Taylor
+logistic-second-sensitivity +0.087 [7/12] relative old; +6.961 [12/12] relative Taylor
+chaplygin-sleigh +0.779 [8/12] relative old; +7.799 [12/12] relative Taylor
+lugre-friction-memory +1.455 [10/12] relative old; +6.550 [12/12] relative Taylor
+piezoelectric-double-well +1.900 [11/12] relative old; +5.356 [12/12] relative Taylor
+flux-memory-rlc +2.462 [10/12] relative old; +7.209 [12/12] relative Taylor
+capillary-bubble +4.501 [10/12] relative old; +9.912 [12/12] relative Taylor
+stefan-moving-front -0.496 [4/12] relative old; +2.577 [12/12] relative Taylor
+thin-film-mobility -0.268 [5/12] relative old; +7.834 [12/12] relative Taylor
+polygon-curvature-flow +3.847 [12/12] relative old; +8.705 [12/12] relative Taylor
+becker-doering-closed -0.616 [4/12] relative old; +5.465 [12/12] relative Taylor
+optimal-velocity-ring +2.690 [12/12] relative old; +7.100 [12/12] relative Taylor
+patch-occupancy +0.036 [7/12] relative old; +3.489 [12/12] relative Taylor
+saturating-mutualism -0.081 [4/12] relative old; +7.095 [12/12] relative Taylor
+kaldor-investment-capital +2.495 [9/12] relative old; +8.858 [12/12] relative Taylor
+planar-two-primary-gravity +3.201 [10/12] relative old; +6.006 [12/12] relative Taylor

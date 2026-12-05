@@ -1,0 +1,84 @@
+{
+ "canonicalBinaryIdentity": {
+  "classicalLeadingGrade": 1,
+  "classicalMagnitude": "1/2",
+  "exactChecks": 224,
+  "precisionRange": [
+   2,
+   113
+  ],
+  "threeEighthsEvenMagnitude": "1/48",
+  "threeEighthsLeadingGrade": 3,
+  "threeEighthsOddMagnitude": "1/48 + 2^(-q)/96"
+ },
+ "exactLeakageChecks": 120,
+ "roundedGradeCounts": [
+  {
+   "leadingGrade": 1,
+   "precision": 11,
+   "tableaux": 34
+  },
+  {
+   "leadingGrade": 2,
+   "precision": 11,
+   "tableaux": 5
+  },
+  {
+   "leadingGrade": 3,
+   "precision": 11,
+   "tableaux": 1
+  },
+  {
+   "leadingGrade": 1,
+   "precision": 24,
+   "tableaux": 34
+  },
+  {
+   "leadingGrade": 2,
+   "precision": 24,
+   "tableaux": 5
+  },
+  {
+   "leadingGrade": 3,
+   "precision": 24,
+   "tableaux": 1
+  },
+  {
+   "leadingGrade": 1,
+   "precision": 53,
+   "tableaux": 34
+  },
+  {
+   "leadingGrade": 2,
+   "precision": 53,
+   "tableaux": 5
+  },
+  {
+   "leadingGrade": 3,
+   "precision": 53,
+   "tableaux": 1
+  }
+ ],
+ "treeCounts": {
+  "4": {
+   "principal": 9,
+   "throughPrincipal": 17
+  },
+  "5": {
+   "principal": 20,
+   "throughPrincipal": 37
+  },
+  "6": {
+   "principal": 48,
+   "throughPrincipal": 85
+  },
+  "7": {
+   "principal": 115,
+   "throughPrincipal": 200
+  },
+  "8": {
+   "principal": 286,
+   "throughPrincipal": 486
+  }
+ }
+}

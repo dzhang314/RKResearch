@@ -1,0 +1,8 @@
+{
+ "erk-accuracy-derivative-minimax-envelope/panels.json.gz": "7e802efc4ec30c9274589af15de012c36b3bbf69b7a3e3d75eed5ccd3c51819c",
+ "erk-accuracy-measures-high-order-trajectory/published-tableaux.json": "a1b0c2ffb4475e49367bdb3ad6acae66217b1556aab14d5f0ed6be3ece188c3b",
+ "erk-accuracy-measures-high-order-trajectory/tables.py": "9ccb813b5a504348faaff4a4bac5ce9df0b9d71381494de252feb35d8b2ff5db",
+ "erk-eight-dispersed/tableau.json": "ff33b3c8c3bb50928ca2a27733b094a27360bd4b3f3725da1c52894fe9038dc0",
+ "erk-eight-rank3-four/tableau.json": "1642f3bd8bc4d17e6649e3edb43d7aac9bae1610561e3712d96c4a27a3bb2126",
+ "erk-seven-factorial/check.py": "2163943d2be5b3966d0b4f2d2a7bd073f8aad1da58e6d9b2baddfa7d1a0f1be6"
+}

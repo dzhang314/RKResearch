@@ -1,0 +1,72 @@
+{
+ "FehlbergTableVIII": {
+  "order6FailsByGrade": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   18
+  ],
+  "order7FailsByGrade": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   105
+  ],
+  "source": "https://ntrs.nasa.gov/api/citations/19680027281/downloads/19680027281.pdf",
+  "sourcePage": "NASA TR R-287 p.49"
+ },
+ "HutaPenjakPrinted": {
+  "RKSeriesThrough6": [
+   "0",
+   "1",
+   "0",
+   "1/6",
+   "1/24",
+   "1/30",
+   "4280489/205286400"
+  ],
+  "bTC2Ac2": "2854889/51321600",
+  "doi": "10.21136/AM.1984.104115",
+  "failsByGrade": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   6,
+   27,
+   107
+  ],
+  "relativeResidual": "3689/2851200",
+  "scalarIVP": "y'=1+y\u00b2/2+y\u00b3/6, y(0)=0",
+  "scope": "Literal printed coefficients fail even autonomous scalar order6. No claim that authors intended an incorrect formula rather than a printing error.",
+  "signedDifferenceThrough6": [
+   "0",
+   "0",
+   "0",
+   "0",
+   "0",
+   "0",
+   "3689/205286400"
+  ],
+  "sourcePDFSHA256": "fa952d0566abf6c17b7b6816bddf2ab139ef07dc6d7ec938a8bb5d782d21856f",
+  "sourcePage": "Equation (14), p.421",
+  "target": "1/18",
+  "trueSeriesThrough6": [
+   "0",
+   "1",
+   "0",
+   "1/6",
+   "1/24",
+   "1/30",
+   "1/48"
+  ]
+ }
+}

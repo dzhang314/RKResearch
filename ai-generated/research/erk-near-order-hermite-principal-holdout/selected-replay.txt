@@ -1,0 +1,3 @@
+2 eisenman-arctic-ice 180 exactly reproduced with all prediction vectors, reference endpoints and diagnostics
+20 fisher-rao-kl 180 exactly reproduced with all prediction vectors, reference endpoints and diagnostics
+30 polygon-curvature-flow 180 exactly reproduced with all prediction vectors, reference endpoints and diagnostics

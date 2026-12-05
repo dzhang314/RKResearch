@@ -1,0 +1,71 @@
+{
+ "newConservativeTotal": 254,
+ "newSignatureCount": 5,
+ "priorConservativeCount": 249,
+ "rows": [
+  {
+   "coordinateReplay": true,
+   "degree": 3,
+   "dimension": 8,
+   "id": "continuous-qr-nonnormal",
+   "kind": "polynomial",
+   "oldCollisions": [],
+   "rule": "label-invariant degree multiset",
+   "signature": "fa27c4e77dadeff8739ac800",
+   "why": "Thin continuous QR with nonnormal linear generator, orthogonalized frame; neither matrix Riccati nor double-bracket diagonalization."
+  },
+  {
+   "coordinateReplay": true,
+   "degree": 3,
+   "dimension": 6,
+   "id": "spd-affine-geodesic",
+   "kind": "rational",
+   "oldCollisions": [],
+   "rule": "canonical permutation",
+   "signature": "f6aae5e9f485d1b93efd7ff9",
+   "why": "Second-order affine-invariant SPD geodesic rational matrix flow; not matrix square-root or direct linear Lyapunov; exact local invariant makes its flow effectively linear for RK (separate error-geometry caveat)."
+  },
+  {
+   "coordinateReplay": true,
+   "degree": 3,
+   "dimension": 5,
+   "id": "lp-logarithmic-central-path",
+   "kind": "rational",
+   "oldCollisions": [],
+   "rule": "canonical permutation",
+   "signature": "9fbebaec8a9d432f4631226e",
+   "why": "Path-following log barrier complementarity and varying barrier; distinct from square Newton, generic primal-dual saddle and Fisher-Rao KL."
+  },
+  {
+   "coordinateReplay": true,
+   "degree": 2,
+   "dimension": 16,
+   "id": "smooth-shallow-water-primitive",
+   "kind": "polynomial",
+   "oldCollisions": [],
+   "rule": "label-invariant degree multiset",
+   "signature": "45109cdd18fd29aff480e526",
+   "why": "Smooth height and velocity two-wave conservation system; distinct from scalar Burgers, dispersive KdV or thermal wave-diffusion."
+  },
+  {
+   "coordinateReplay": true,
+   "degree": 2,
+   "dimension": 30,
+   "id": "stellar-vlasov-poisson-phase-grid",
+   "kind": "polynomial",
+   "oldCollisions": [],
+   "rule": "label-invariant degree multiset",
+   "signature": "1f41d95c4e0848a832a20e16",
+   "why": "Collisionless gravitational self-consistent phase-space field; distinct from imposed-drift Kramers or local Broadwell scattering."
+  }
+ ],
+ "scope": "Known source lineages and frozen coordinate/support ledger only; no arbitrary conjugacy or statistically independent scientific population count.",
+ "sourceHashes": {
+  "erk-accuracy-analytic-structural-census/analytic-census.json.gz": "e2b713b5818dcb3a8b2f640a82bfc42dec2362f081f26d3b637e31c5dcf7c30e",
+  "erk-accuracy-high-dimensional-holdout/structural-audit.json": "d2ab60f648e09ace05f336da6008df9c764a91f0f3be818e296f73816f1a0732",
+  "erk-accuracy-measures-gap-holdout/census-increment.json.gz": "2c22258eb55fe7072c98d6c5f81f6a9e6736e7cfe8f9495fbd44877ae49e1b68",
+  "erk-accuracy-measures-structure-census/census-results.json.gz": "be014e2566a8ce331d2236e8d3d601ee924a994db5d0ddee5ba0c5270118d7fa",
+  "erk-accuracy-measures-structure-census/census.py": "93fe6a47048635b202524d9619bfde08bb4e7129fc605d86ceeb52b4e7311411",
+  "erk4-independent-signed-residual-holdout/structural-audit.json": "56d4734c81bf4535d66c40026ac9f1b51ea118c31c4ec6ce03b56db0d3f8e747"
+ }
+}

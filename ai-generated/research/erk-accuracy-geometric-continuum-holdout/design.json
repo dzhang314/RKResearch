@@ -1,0 +1,81 @@
+{
+ "byOrder": {
+  "4": 8,
+  "5": 13,
+  "6": 7,
+  "7": 6,
+  "8": 6
+ },
+ "comparisons": "No-fit paired same-order, equal mechanism (with domain nesting), equal independent broad pedigree, same-step/state/format. Published-only primary; p4 family and research/extrapolation/source-audit controls separate. Exact coefficient grade\u22643. Signed principal and next-grade contraction computed per state.",
+ "fixedOutcomes": [
+  "truncation exact intended",
+  "coefficient leakage",
+  "input rounding",
+  "full RNE increment arithmetic",
+  "oracle RHS RNE increment arithmetic",
+  "total increment error"
+ ],
+ "formats": [
+  11,
+  24,
+  53
+ ],
+ "groups": {
+  "extrapolation": 8,
+  "p4-optima": 8,
+  "published": 20,
+  "research": 3,
+  "source-audit control": 1
+ },
+ "mechanisms": 5,
+ "methods": [
+  "Butcher 5",
+  "Higham-Hall 5",
+  "Higham-Hall S 5",
+  "Bogacki-Shampine 5",
+  "Cash-Karp 5",
+  "Dormand-Prince 5",
+  "Fehlberg 5",
+  "Dormand-Prince 65 (5)",
+  "Dormand-Prince 65 (6)",
+  "Verner 65 (5)",
+  "Verner 65 (6)",
+  "DVERK 65 (5)",
+  "DVERK 65 (6)",
+  "Butcher 6",
+  "Fehlberg 7",
+  "Verner 7",
+  "Fehlberg 8",
+  "Verner 8",
+  "RK4 step-doubling 5",
+  "midpoint extrap 6",
+  "midpoint extrap 8",
+  "Butcher 6 doubled 7",
+  "Euler extrap 5",
+  "Euler extrap 6",
+  "Euler extrap 7",
+  "Euler extrap 8",
+  "classical",
+  "conventional-L1",
+  "conventional-L2",
+  "conventional-lex",
+  "relative-L1",
+  "relative-L2",
+  "relative-lex",
+  "three-eighths",
+  "Fehlberg 6(7) primary",
+  "Fehlberg 6(7) high",
+  "Huta-Penjak printed order5 audit",
+  "RKResearch minimal-seven",
+  "RKResearch minimal-eight dispersed",
+  "RKResearch minimal-eight rank3"
+ ],
+ "scope": "Five new independent formulation mechanisms, six exact initial states per mechanism (not separate ODE counts), fixed rational states, dyadic step size. Autonomous one-step errors only; no long-time/invariant winner claim.",
+ "statesPerMechanism": 6,
+ "stepDivisors": [
+  1,
+  4,
+  16
+ ],
+ "tableaux": 40
+}

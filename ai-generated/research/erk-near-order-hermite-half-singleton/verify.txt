@@ -1,0 +1,9 @@
+Exact terminal ratio, corner minimax and beta guard identities verified.
+p=6: all 48 principal trees verified; flexible 38, max 1/8.
+p=8: all 286 principal trees verified; flexible 234, max 1/10.
+p=10: all 1842 principal trees verified; flexible 1527, max 1/12.
+p=12: exact five terminals, zero-weight defect support and guards verified.
+p=14: exact five terminals, zero-weight defect support and guards verified.
+p=16: exact five terminals, zero-weight defect support and guards verified.
+p=18: exact five terminals, zero-weight defect support and guards verified.
+p=20: exact five terminals, zero-weight defect support and guards verified.

@@ -1,0 +1,799 @@
+{
+ "mediansByOrder": {
+  "4": {
+   "medianConventionalBytes": 2695.0,
+   "medianMicroseconds": {
+    "conventionalL2SquaredFromRelativeProfile": 26.508499999999998,
+    "directBinaryLeakageOnePrecisionIncludingRounding": 18.583,
+    "exactWeightProfileThroughPrincipal": 630.23,
+    "linearPolynomial": 34.811,
+    "relativeMaximumFromProfile": 0.6555,
+    "staticArithmeticFromRoundedTableau": 13.42
+   },
+   "medianRelativeBytes": 2677.5,
+   "methods": 8,
+   "principalTrees": 9
+  },
+  "5": {
+   "medianConventionalBytes": 139,
+   "medianMicroseconds": {
+    "conventionalL2SquaredFromRelativeProfile": 6.179,
+    "directBinaryLeakageOnePrecisionIncludingRounding": 40.761,
+    "exactWeightProfileThroughPrincipal": 217.601,
+    "linearPolynomial": 62.021,
+    "relativeMaximumFromProfile": 0.931,
+    "staticArithmeticFromRoundedTableau": 25.518
+   },
+   "medianRelativeBytes": 93,
+   "methods": 13,
+   "principalTrees": 20
+  },
+  "6": {
+   "medianConventionalBytes": 394,
+   "medianMicroseconds": {
+    "conventionalL2SquaredFromRelativeProfile": 14.492,
+    "directBinaryLeakageOnePrecisionIncludingRounding": 45.016,
+    "exactWeightProfileThroughPrincipal": 511.434,
+    "linearPolynomial": 64.105,
+    "relativeMaximumFromProfile": 1.903,
+    "staticArithmeticFromRoundedTableau": 27.521
+   },
+   "medianRelativeBytes": 264,
+   "methods": 7,
+   "principalTrees": 48
+  },
+  "7": {
+   "medianConventionalBytes": 986.5,
+   "medianMicroseconds": {
+    "conventionalL2SquaredFromRelativeProfile": 34.5405,
+    "directBinaryLeakageOnePrecisionIncludingRounding": 87.8195,
+    "exactWeightProfileThroughPrincipal": 1716.7930000000001,
+    "linearPolynomial": 211.8725,
+    "relativeMaximumFromProfile": 3.926,
+    "staticArithmeticFromRoundedTableau": 45.5925
+   },
+   "medianRelativeBytes": 659.5,
+   "methods": 6,
+   "principalTrees": 115
+  },
+  "8": {
+   "medianConventionalBytes": 3170.5,
+   "medianMicroseconds": {
+    "conventionalL2SquaredFromRelativeProfile": 93.423,
+    "directBinaryLeakageOnePrecisionIncludingRounding": 89.177,
+    "exactWeightProfileThroughPrincipal": 5029.6515,
+    "linearPolynomial": 223.124,
+    "relativeMaximumFromProfile": 9.7045,
+    "staticArithmeticFromRoundedTableau": 46.168
+   },
+   "medianRelativeBytes": 2143.5,
+   "methods": 6,
+   "principalTrees": 286
+  }
+ },
+ "methods": {
+  "Bogacki-Shampine 5": {
+   "conventionalTextBytes": 227,
+   "group": "published",
+   "microseconds": {
+    "conventionalL2SquaredFromRelativeProfile": 6.509,
+    "directBinaryLeakageOnePrecisionIncludingRounding": 41.791,
+    "exactWeightProfileThroughPrincipal": 217.601,
+    "linearPolynomial": 62.021,
+    "relativeMaximumFromProfile": 0.981,
+    "staticArithmeticFromRoundedTableau": 26.409
+   },
+   "nonzeroA": 27,
+   "p": 5,
+   "principalTrees": 20,
+   "relativeTextBytes": 181,
+   "stages": 8,
+   "treesComputed": 37
+  },
+  "Butcher 5": {
+   "conventionalTextBytes": 102,
+   "group": "published",
+   "microseconds": {
+    "conventionalL2SquaredFromRelativeProfile": 5.689,
+    "directBinaryLeakageOnePrecisionIncludingRounding": 29.394,
+    "exactWeightProfileThroughPrincipal": 151.824,
+    "linearPolynomial": 30.385,
+    "relativeMaximumFromProfile": 0.851,
+    "staticArithmeticFromRoundedTableau": 18.096
+   },
+   "nonzeroA": 13,
+   "p": 5,
+   "principalTrees": 20,
+   "relativeTextBytes": 68,
+   "stages": 6,
+   "treesComputed": 37
+  },
+  "Butcher 6": {
+   "conventionalTextBytes": 361,
+   "group": "published",
+   "microseconds": {
+    "conventionalL2SquaredFromRelativeProfile": 14.481,
+    "directBinaryLeakageOnePrecisionIncludingRounding": 34.17,
+    "exactWeightProfileThroughPrincipal": 418.938,
+    "linearPolynomial": 44.456,
+    "relativeMaximumFromProfile": 1.903,
+    "staticArithmeticFromRoundedTableau": 22.904
+   },
+   "nonzeroA": 18,
+   "p": 6,
+   "principalTrees": 48,
+   "relativeTextBytes": 234,
+   "stages": 7,
+   "treesComputed": 85
+  },
+  "Butcher 6 doubled 7": {
+   "conventionalTextBytes": 944,
+   "group": "extrapolation",
+   "microseconds": {
+    "conventionalL2SquaredFromRelativeProfile": 31.997,
+    "directBinaryLeakageOnePrecisionIncludingRounding": 189.399,
+    "exactWeightProfileThroughPrincipal": 2575.661,
+    "linearPolynomial": 682.698,
+    "relativeMaximumFromProfile": 3.906,
+    "staticArithmeticFromRoundedTableau": 92.336
+   },
+   "nonzeroA": 96,
+   "p": 7,
+   "principalTrees": 115,
+   "relativeTextBytes": 645,
+   "stages": 21,
+   "treesComputed": 200
+  },
+  "Cash-Karp 5": {
+   "conventionalTextBytes": 141,
+   "group": "published",
+   "microseconds": {
+    "conventionalL2SquaredFromRelativeProfile": 6.179,
+    "directBinaryLeakageOnePrecisionIncludingRounding": 28.882,
+    "exactWeightProfileThroughPrincipal": 159.636,
+    "linearPolynomial": 31.436,
+    "relativeMaximumFromProfile": 0.962,
+    "staticArithmeticFromRoundedTableau": 18.458
+   },
+   "nonzeroA": 15,
+   "p": 5,
+   "principalTrees": 20,
+   "relativeTextBytes": 101,
+   "stages": 6,
+   "treesComputed": 37
+  },
+  "DVERK 65 (5)": {
+   "conventionalTextBytes": 120,
+   "group": "published",
+   "microseconds": {
+    "conventionalL2SquaredFromRelativeProfile": 5.749,
+    "directBinaryLeakageOnePrecisionIncludingRounding": 40.761,
+    "exactWeightProfileThroughPrincipal": 239.163,
+    "linearPolynomial": 62.462,
+    "relativeMaximumFromProfile": 0.802,
+    "staticArithmeticFromRoundedTableau": 25.518
+   },
+   "nonzeroA": 26,
+   "p": 5,
+   "principalTrees": 20,
+   "relativeTextBytes": 84,
+   "stages": 8,
+   "treesComputed": 37
+  },
+  "DVERK 65 (6)": {
+   "conventionalTextBytes": 458,
+   "group": "published",
+   "microseconds": {
+    "conventionalL2SquaredFromRelativeProfile": 14.912,
+    "directBinaryLeakageOnePrecisionIncludingRounding": 40.68,
+    "exactWeightProfileThroughPrincipal": 511.434,
+    "linearPolynomial": 61.571,
+    "relativeMaximumFromProfile": 1.763,
+    "staticArithmeticFromRoundedTableau": 26.819
+   },
+   "nonzeroA": 26,
+   "p": 6,
+   "principalTrees": 48,
+   "relativeTextBytes": 340,
+   "stages": 8,
+   "treesComputed": 85
+  },
+  "Dormand-Prince 5": {
+   "conventionalTextBytes": 92,
+   "group": "published",
+   "microseconds": {
+    "conventionalL2SquaredFromRelativeProfile": 5.388,
+    "directBinaryLeakageOnePrecisionIncludingRounding": 34.901,
+    "exactWeightProfileThroughPrincipal": 183.341,
+    "linearPolynomial": 45.236,
+    "relativeMaximumFromProfile": 0.782,
+    "staticArithmeticFromRoundedTableau": 22.363
+   },
+   "nonzeroA": 20,
+   "p": 5,
+   "principalTrees": 20,
+   "relativeTextBytes": 67,
+   "stages": 7,
+   "treesComputed": 37
+  },
+  "Dormand-Prince 65 (5)": {
+   "conventionalTextBytes": 194,
+   "group": "published",
+   "microseconds": {
+    "conventionalL2SquaredFromRelativeProfile": 6.389,
+    "directBinaryLeakageOnePrecisionIncludingRounding": 42.072,
+    "exactWeightProfileThroughPrincipal": 206.765,
+    "linearPolynomial": 63.995,
+    "relativeMaximumFromProfile": 0.951,
+    "staticArithmeticFromRoundedTableau": 26.82
+   },
+   "nonzeroA": 27,
+   "p": 5,
+   "principalTrees": 20,
+   "relativeTextBytes": 163,
+   "stages": 8,
+   "treesComputed": 37
+  },
+  "Dormand-Prince 65 (6)": {
+   "conventionalTextBytes": 417,
+   "group": "published",
+   "microseconds": {
+    "conventionalL2SquaredFromRelativeProfile": 14.742,
+    "directBinaryLeakageOnePrecisionIncludingRounding": 45.016,
+    "exactWeightProfileThroughPrincipal": 485.076,
+    "linearPolynomial": 62.533,
+    "relativeMaximumFromProfile": 2.003,
+    "staticArithmeticFromRoundedTableau": 27.521
+   },
+   "nonzeroA": 27,
+   "p": 6,
+   "principalTrees": 48,
+   "relativeTextBytes": 303,
+   "stages": 8,
+   "treesComputed": 85
+  },
+  "Euler extrap 5": {
+   "conventionalTextBytes": 117,
+   "group": "extrapolation",
+   "microseconds": {
+    "conventionalL2SquaredFromRelativeProfile": 5.749,
+    "directBinaryLeakageOnePrecisionIncludingRounding": 94.229,
+    "exactWeightProfileThroughPrincipal": 307.845,
+    "linearPolynomial": 257.039,
+    "relativeMaximumFromProfile": 0.921,
+    "staticArithmeticFromRoundedTableau": 51.435
+   },
+   "nonzeroA": 20,
+   "p": 5,
+   "principalTrees": 20,
+   "relativeTextBytes": 81,
+   "stages": 15,
+   "treesComputed": 37
+  },
+  "Euler extrap 6": {
+   "conventionalTextBytes": 399,
+   "group": "extrapolation",
+   "microseconds": {
+    "conventionalL2SquaredFromRelativeProfile": 14.492,
+    "directBinaryLeakageOnePrecisionIncludingRounding": 168.399,
+    "exactWeightProfileThroughPrincipal": 918.746,
+    "linearPolynomial": 670.87,
+    "relativeMaximumFromProfile": 1.893,
+    "staticArithmeticFromRoundedTableau": 80.96
+   },
+   "nonzeroA": 35,
+   "p": 6,
+   "principalTrees": 48,
+   "relativeTextBytes": 264,
+   "stages": 21,
+   "treesComputed": 85
+  },
+  "Euler extrap 7": {
+   "conventionalTextBytes": 959,
+   "group": "extrapolation",
+   "microseconds": {
+    "conventionalL2SquaredFromRelativeProfile": 34.35,
+    "directBinaryLeakageOnePrecisionIncludingRounding": 296.097,
+    "exactWeightProfileThroughPrincipal": 2864.857,
+    "linearPolynomial": 1418.023,
+    "relativeMaximumFromProfile": 3.905,
+    "staticArithmeticFromRoundedTableau": 131.494
+   },
+   "nonzeroA": 56,
+   "p": 7,
+   "principalTrees": 115,
+   "relativeTextBytes": 634,
+   "stages": 28,
+   "treesComputed": 200
+  },
+  "Euler extrap 8": {
+   "conventionalTextBytes": 2781,
+   "group": "extrapolation",
+   "microseconds": {
+    "conventionalL2SquaredFromRelativeProfile": 90.083,
+    "directBinaryLeakageOnePrecisionIncludingRounding": 467.72,
+    "exactWeightProfileThroughPrincipal": 8549.235,
+    "linearPolynomial": 2874.251,
+    "relativeMaximumFromProfile": 9.454,
+    "staticArithmeticFromRoundedTableau": 202.679
+   },
+   "nonzeroA": 84,
+   "p": 8,
+   "principalTrees": 286,
+   "relativeTextBytes": 1787,
+   "stages": 36,
+   "treesComputed": 486
+  },
+  "Fehlberg 5": {
+   "conventionalTextBytes": 168,
+   "group": "published",
+   "microseconds": {
+    "conventionalL2SquaredFromRelativeProfile": 6.259,
+    "directBinaryLeakageOnePrecisionIncludingRounding": 28.361,
+    "exactWeightProfileThroughPrincipal": 170.502,
+    "linearPolynomial": 32.738,
+    "relativeMaximumFromProfile": 0.971,
+    "staticArithmeticFromRoundedTableau": 18.547
+   },
+   "nonzeroA": 15,
+   "p": 5,
+   "principalTrees": 20,
+   "relativeTextBytes": 124,
+   "stages": 6,
+   "treesComputed": 37
+  },
+  "Fehlberg 6(7) high": {
+   "conventionalTextBytes": 1170,
+   "group": "published",
+   "microseconds": {
+    "conventionalL2SquaredFromRelativeProfile": 35.041,
+    "directBinaryLeakageOnePrecisionIncludingRounding": 56.694,
+    "exactWeightProfileThroughPrincipal": 1359.646,
+    "linearPolynomial": 114.99,
+    "relativeMaximumFromProfile": 3.946,
+    "staticArithmeticFromRoundedTableau": 34.541
+   },
+   "nonzeroA": 34,
+   "p": 7,
+   "principalTrees": 115,
+   "relativeTextBytes": 866,
+   "stages": 10,
+   "treesComputed": 200
+  },
+  "Fehlberg 6(7) primary": {
+   "conventionalTextBytes": 189,
+   "group": "published",
+   "microseconds": {
+    "conventionalL2SquaredFromRelativeProfile": 11.597,
+    "directBinaryLeakageOnePrecisionIncludingRounding": 55.422,
+    "exactWeightProfileThroughPrincipal": 529.442,
+    "linearPolynomial": 108.33,
+    "relativeMaximumFromProfile": 1.582,
+    "staticArithmeticFromRoundedTableau": 33.259
+   },
+   "nonzeroA": 34,
+   "p": 6,
+   "principalTrees": 48,
+   "relativeTextBytes": 157,
+   "stages": 10,
+   "treesComputed": 85
+  },
+  "Fehlberg 7": {
+   "conventionalTextBytes": 473,
+   "group": "published",
+   "microseconds": {
+    "conventionalL2SquaredFromRelativeProfile": 26.559,
+    "directBinaryLeakageOnePrecisionIncludingRounding": 90.063,
+    "exactWeightProfileThroughPrincipal": 1734.109,
+    "linearPolynomial": 206.365,
+    "relativeMaximumFromProfile": 3.505,
+    "staticArithmeticFromRoundedTableau": 44.516
+   },
+   "nonzeroA": 55,
+   "p": 7,
+   "principalTrees": 115,
+   "relativeTextBytes": 341,
+   "stages": 13,
+   "treesComputed": 200
+  },
+  "Fehlberg 8": {
+   "conventionalTextBytes": 3068,
+   "group": "published",
+   "microseconds": {
+    "conventionalL2SquaredFromRelativeProfile": 89.513,
+    "directBinaryLeakageOnePrecisionIncludingRounding": 89.543,
+    "exactWeightProfileThroughPrincipal": 3955.367,
+    "linearPolynomial": 221.827,
+    "relativeMaximumFromProfile": 10.435,
+    "staticArithmeticFromRoundedTableau": 45.817
+   },
+   "nonzeroA": 55,
+   "p": 8,
+   "principalTrees": 286,
+   "relativeTextBytes": 2046,
+   "stages": 13,
+   "treesComputed": 486
+  },
+  "Higham-Hall 5": {
+   "conventionalTextBytes": 139,
+   "group": "published",
+   "microseconds": {
+    "conventionalL2SquaredFromRelativeProfile": 6.189,
+    "directBinaryLeakageOnePrecisionIncludingRounding": 35.152,
+    "exactWeightProfileThroughPrincipal": 226.294,
+    "linearPolynomial": 44.496,
+    "relativeMaximumFromProfile": 0.931,
+    "staticArithmeticFromRoundedTableau": 20.811
+   },
+   "nonzeroA": 19,
+   "p": 5,
+   "principalTrees": 20,
+   "relativeTextBytes": 93,
+   "stages": 7,
+   "treesComputed": 37
+  },
+  "Higham-Hall S 5": {
+   "conventionalTextBytes": 217,
+   "group": "published",
+   "microseconds": {
+    "conventionalL2SquaredFromRelativeProfile": 6.319,
+    "directBinaryLeakageOnePrecisionIncludingRounding": 34.511,
+    "exactWeightProfileThroughPrincipal": 184.071,
+    "linearPolynomial": 46.559,
+    "relativeMaximumFromProfile": 0.961,
+    "staticArithmeticFromRoundedTableau": 22.343
+   },
+   "nonzeroA": 20,
+   "p": 5,
+   "principalTrees": 20,
+   "relativeTextBytes": 172,
+   "stages": 7,
+   "treesComputed": 37
+  },
+  "Huta-Penjak printed order5 audit": {
+   "conventionalTextBytes": 89,
+   "group": "source-audit control",
+   "microseconds": {
+    "conventionalL2SquaredFromRelativeProfile": 4.938,
+    "directBinaryLeakageOnePrecisionIncludingRounding": 70.644,
+    "exactWeightProfileThroughPrincipal": 302.566,
+    "linearPolynomial": 154.879,
+    "relativeMaximumFromProfile": 0.751,
+    "staticArithmeticFromRoundedTableau": 40.35
+   },
+   "nonzeroA": 55,
+   "p": 5,
+   "principalTrees": 20,
+   "relativeTextBytes": 76,
+   "stages": 11,
+   "treesComputed": 37
+  },
+  "RK4 step-doubling 5": {
+   "conventionalTextBytes": 79,
+   "group": "extrapolation",
+   "microseconds": {
+    "conventionalL2SquaredFromRelativeProfile": 5.408,
+    "directBinaryLeakageOnePrecisionIncludingRounding": 68.712,
+    "exactWeightProfileThroughPrincipal": 286.763,
+    "linearPolynomial": 154.147,
+    "relativeMaximumFromProfile": 0.811,
+    "staticArithmeticFromRoundedTableau": 38.767
+   },
+   "nonzeroA": 25,
+   "p": 5,
+   "principalTrees": 20,
+   "relativeTextBytes": 58,
+   "stages": 12,
+   "treesComputed": 37
+  },
+  "RKResearch minimal-eight dispersed": {
+   "conventionalTextBytes": 3273,
+   "group": "research",
+   "microseconds": {
+    "conventionalL2SquaredFromRelativeProfile": 96.763,
+    "directBinaryLeakageOnePrecisionIncludingRounding": 67.73,
+    "exactWeightProfileThroughPrincipal": 3596.136,
+    "linearPolynomial": 144.123,
+    "relativeMaximumFromProfile": 9.674,
+    "staticArithmeticFromRoundedTableau": 37.355
+   },
+   "nonzeroA": 46,
+   "p": 8,
+   "principalTrees": 286,
+   "relativeTextBytes": 2241,
+   "stages": 11,
+   "treesComputed": 486
+  },
+  "RKResearch minimal-eight rank3": {
+   "conventionalTextBytes": 10018,
+   "group": "research",
+   "microseconds": {
+    "conventionalL2SquaredFromRelativeProfile": 182.91,
+    "directBinaryLeakageOnePrecisionIncludingRounding": 68.981,
+    "exactWeightProfileThroughPrincipal": 9595.628,
+    "linearPolynomial": 200.375,
+    "relativeMaximumFromProfile": 9.945,
+    "staticArithmeticFromRoundedTableau": 40.57
+   },
+   "nonzeroA": 48,
+   "p": 8,
+   "principalTrees": 286,
+   "relativeTextBytes": 8990,
+   "stages": 11,
+   "treesComputed": 486
+  },
+  "RKResearch minimal-seven": {
+   "conventionalTextBytes": 1014,
+   "group": "research",
+   "microseconds": {
+    "conventionalL2SquaredFromRelativeProfile": 34.731,
+    "directBinaryLeakageOnePrecisionIncludingRounding": 50.024,
+    "exactWeightProfileThroughPrincipal": 1342.711,
+    "linearPolynomial": 81.91,
+    "relativeMaximumFromProfile": 3.986,
+    "staticArithmeticFromRoundedTableau": 30.154
+   },
+   "nonzeroA": 29,
+   "p": 7,
+   "principalTrees": 115,
+   "relativeTextBytes": 674,
+   "stages": 9,
+   "treesComputed": 200
+  },
+  "Verner 65 (5)": {
+   "conventionalTextBytes": 162,
+   "group": "published",
+   "microseconds": {
+    "conventionalL2SquaredFromRelativeProfile": 6.469,
+    "directBinaryLeakageOnePrecisionIncludingRounding": 42.452,
+    "exactWeightProfileThroughPrincipal": 222.418,
+    "linearPolynomial": 63.814,
+    "relativeMaximumFromProfile": 0.961,
+    "staticArithmeticFromRoundedTableau": 26.659
+   },
+   "nonzeroA": 27,
+   "p": 5,
+   "principalTrees": 20,
+   "relativeTextBytes": 132,
+   "stages": 8,
+   "treesComputed": 37
+  },
+  "Verner 65 (6)": {
+   "conventionalTextBytes": 368,
+   "group": "published",
+   "microseconds": {
+    "conventionalL2SquaredFromRelativeProfile": 14.441,
+    "directBinaryLeakageOnePrecisionIncludingRounding": 41.631,
+    "exactWeightProfileThroughPrincipal": 470.054,
+    "linearPolynomial": 64.105,
+    "relativeMaximumFromProfile": 1.993,
+    "staticArithmeticFromRoundedTableau": 26.609
+   },
+   "nonzeroA": 27,
+   "p": 6,
+   "principalTrees": 48,
+   "relativeTextBytes": 246,
+   "stages": 8,
+   "treesComputed": 85
+  },
+  "Verner 7": {
+   "conventionalTextBytes": 1322,
+   "group": "published",
+   "microseconds": {
+    "conventionalL2SquaredFromRelativeProfile": 36.995,
+    "directBinaryLeakageOnePrecisionIncludingRounding": 85.576,
+    "exactWeightProfileThroughPrincipal": 1699.477,
+    "linearPolynomial": 217.38,
+    "relativeMaximumFromProfile": 4.467,
+    "staticArithmeticFromRoundedTableau": 46.669
+   },
+   "nonzeroA": 57,
+   "p": 7,
+   "principalTrees": 115,
+   "relativeTextBytes": 974,
+   "stages": 13,
+   "treesComputed": 200
+  },
+  "Verner 8": {
+   "conventionalTextBytes": 3761,
+   "group": "published",
+   "microseconds": {
+    "conventionalL2SquaredFromRelativeProfile": 98.465,
+    "directBinaryLeakageOnePrecisionIncludingRounding": 88.811,
+    "exactWeightProfileThroughPrincipal": 4058.849,
+    "linearPolynomial": 224.421,
+    "relativeMaximumFromProfile": 9.735,
+    "staticArithmeticFromRoundedTableau": 46.519
+   },
+   "nonzeroA": 57,
+   "p": 8,
+   "principalTrees": 286,
+   "relativeTextBytes": 2767,
+   "stages": 13,
+   "treesComputed": 486
+  },
+  "classical": {
+   "conventionalTextBytes": 50,
+   "group": "p4-optima",
+   "microseconds": {
+    "conventionalL2SquaredFromRelativeProfile": 2.984,
+    "directBinaryLeakageOnePrecisionIncludingRounding": 16.405,
+    "exactWeightProfileThroughPrincipal": 58.115,
+    "linearPolynomial": 12.328,
+    "relativeMaximumFromProfile": 0.531,
+    "staticArithmeticFromRoundedTableau": 13.27
+   },
+   "nonzeroA": 3,
+   "p": 4,
+   "principalTrees": 9,
+   "relativeTextBytes": 32,
+   "stages": 4,
+   "treesComputed": 17
+  },
+  "conventional-L1": {
+   "conventionalTextBytes": 1843,
+   "group": "p4-optima",
+   "microseconds": {
+    "conventionalL2SquaredFromRelativeProfile": 8.633,
+    "directBinaryLeakageOnePrecisionIncludingRounding": 18.638,
+    "exactWeightProfileThroughPrincipal": 439.118,
+    "linearPolynomial": 23.775,
+    "relativeMaximumFromProfile": 0.59,
+    "staticArithmeticFromRoundedTableau": 13.771
+   },
+   "nonzeroA": 6,
+   "p": 4,
+   "principalTrees": 9,
+   "relativeTextBytes": 1829,
+   "stages": 4,
+   "treesComputed": 17
+  },
+  "conventional-L2": {
+   "conventionalTextBytes": 3543,
+   "group": "p4-optima",
+   "microseconds": {
+    "conventionalL2SquaredFromRelativeProfile": 44.306,
+    "directBinaryLeakageOnePrecisionIncludingRounding": 18.778,
+    "exactWeightProfileThroughPrincipal": 821.342,
+    "linearPolynomial": 45.637,
+    "relativeMaximumFromProfile": 0.721,
+    "staticArithmeticFromRoundedTableau": 13.41
+   },
+   "nonzeroA": 6,
+   "p": 4,
+   "principalTrees": 9,
+   "relativeTextBytes": 3525,
+   "stages": 4,
+   "treesComputed": 17
+  },
+  "conventional-lex": {
+   "conventionalTextBytes": 5465,
+   "group": "p4-optima",
+   "microseconds": {
+    "conventionalL2SquaredFromRelativeProfile": 66.578,
+    "directBinaryLeakageOnePrecisionIncludingRounding": 18.808,
+    "exactWeightProfileThroughPrincipal": 1901.676,
+    "linearPolynomial": 75.131,
+    "relativeMaximumFromProfile": 0.791,
+    "staticArithmeticFromRoundedTableau": 13.58
+   },
+   "nonzeroA": 6,
+   "p": 4,
+   "principalTrees": 9,
+   "relativeTextBytes": 5446,
+   "stages": 4,
+   "treesComputed": 17
+  },
+  "midpoint extrap 6": {
+   "conventionalTextBytes": 394,
+   "group": "extrapolation",
+   "microseconds": {
+    "conventionalL2SquaredFromRelativeProfile": 25.208,
+    "directBinaryLeakageOnePrecisionIncludingRounding": 173.346,
+    "exactWeightProfileThroughPrincipal": 829.954,
+    "linearPolynomial": 499.227,
+    "relativeMaximumFromProfile": 3.225,
+    "staticArithmeticFromRoundedTableau": 95.551
+   },
+   "nonzeroA": 20,
+   "p": 6,
+   "principalTrees": 48,
+   "relativeTextBytes": 269,
+   "stages": 15,
+   "treesComputed": 85
+  },
+  "midpoint extrap 8": {
+   "conventionalTextBytes": 2675,
+   "group": "extrapolation",
+   "microseconds": {
+    "conventionalL2SquaredFromRelativeProfile": 82.652,
+    "directBinaryLeakageOnePrecisionIncludingRounding": 209.258,
+    "exactWeightProfileThroughPrincipal": 6000.454,
+    "linearPolynomial": 906.568,
+    "relativeMaximumFromProfile": 9.584,
+    "staticArithmeticFromRoundedTableau": 98.556
+   },
+   "nonzeroA": 40,
+   "p": 8,
+   "principalTrees": 286,
+   "relativeTextBytes": 1719,
+   "stages": 24,
+   "treesComputed": 486
+  },
+  "relative-L1": {
+   "conventionalTextBytes": 1847,
+   "group": "p4-optima",
+   "microseconds": {
+    "conventionalL2SquaredFromRelativeProfile": 8.732,
+    "directBinaryLeakageOnePrecisionIncludingRounding": 18.888,
+    "exactWeightProfileThroughPrincipal": 401.222,
+    "linearPolynomial": 23.985,
+    "relativeMaximumFromProfile": 0.51,
+    "staticArithmeticFromRoundedTableau": 13.59
+   },
+   "nonzeroA": 6,
+   "p": 4,
+   "principalTrees": 9,
+   "relativeTextBytes": 1830,
+   "stages": 4,
+   "treesComputed": 17
+  },
+  "relative-L2": {
+   "conventionalTextBytes": 3563,
+   "group": "p4-optima",
+   "microseconds": {
+    "conventionalL2SquaredFromRelativeProfile": 44.285,
+    "directBinaryLeakageOnePrecisionIncludingRounding": 18.267,
+    "exactWeightProfileThroughPrincipal": 837.886,
+    "linearPolynomial": 46.268,
+    "relativeMaximumFromProfile": 0.721,
+    "staticArithmeticFromRoundedTableau": 13.43
+   },
+   "nonzeroA": 6,
+   "p": 4,
+   "principalTrees": 9,
+   "relativeTextBytes": 3549,
+   "stages": 4,
+   "treesComputed": 17
+  },
+  "relative-lex": {
+   "conventionalTextBytes": 5450,
+   "group": "p4-optima",
+   "microseconds": {
+    "conventionalL2SquaredFromRelativeProfile": 66.288,
+    "directBinaryLeakageOnePrecisionIncludingRounding": 18.528,
+    "exactWeightProfileThroughPrincipal": 1890.118,
+    "linearPolynomial": 74.69,
+    "relativeMaximumFromProfile": 1.241,
+    "staticArithmeticFromRoundedTableau": 13.389
+   },
+   "nonzeroA": 6,
+   "p": 4,
+   "principalTrees": 9,
+   "relativeTextBytes": 5435,
+   "stages": 4,
+   "treesComputed": 17
+  },
+  "three-eighths": {
+   "conventionalTextBytes": 51,
+   "group": "p4-optima",
+   "microseconds": {
+    "conventionalL2SquaredFromRelativeProfile": 3.005,
+    "directBinaryLeakageOnePrecisionIncludingRounding": 17.045,
+    "exactWeightProfileThroughPrincipal": 55.261,
+    "linearPolynomial": 12.078,
+    "relativeMaximumFromProfile": 0.541,
+    "staticArithmeticFromRoundedTableau": 11.497
+   },
+   "nonzeroA": 6,
+   "p": 4,
+   "principalTrees": 9,
+   "relativeTextBytes": 33,
+   "stages": 4,
+   "treesComputed": 17
+  }
+ },
+ "note": "Illustrative process wall-clock microseconds, warmed rooted-tree cache, no compilation or platform performance claim; timings need not replay byte-identically.",
+ "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+ "python": "3.12.16"
+}

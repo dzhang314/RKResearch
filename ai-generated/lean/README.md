@@ -234,3 +234,18 @@ The named targets are `RKCert.ExplicitOrderThirteen` and `RKCert.DirkOrder17Full
 Named Lean targets: `RKCert.ERKOrderNineCompactPrime`, `RKCert.ERKOrderNineOneOffStructure`, `RKCert.ERKOrderNineOneOffCleanClocks`, `RKCert.ERKOrderNineOneOffSixth`, and `RKCert.ERKOrderNineOneOffTerminalShape`. The default umbrella is unchanged.
 
 The [complete order-nine proof](ERK-ORDER-NINE-ORDERED.md) now closes the physical tail of the one-off case. It certifies 13 stages for ordered fields, but not unordered characteristic-zero fields.
+
+## Consolidated characteristic-zero order-20 DIRK floor
+
+The older 28-stage characteristic-zero endpoint declarations in
+`RKCert.DirkOrder20Bound` retain their names and signatures but now follow
+from `RKCert.DirkOrder20TwentyNine`. Reproduce the current proof with
+`lake build RKCert.DirkOrder20Bound` and
+`lake env lean AuditQuinticEndpoints.lean` from this directory.
+The separate arbitrary-ring 28-stage result and shared quintic machinery
+are unchanged. For the historical independent quintic grid certificate,
+including the retired `DirkQ10Table` and `DirkQ10Check0`–`DirkQ10Check10`
+modules, use the original revision
+[3cd010d69279552e0b4a4fac423adda8073d67a2](https://github.com/dzhang314/RKResearch/tree/3cd010d69279552e0b4a4fac423adda8073d67a2).
+Existing release snapshots and historical source-hash records refer to
+their original revisions and are not regenerated.

@@ -1,0 +1,2101 @@
+[
+ {
+  "id": "cart-pole",
+  "domain": "structural mechanics",
+  "subtype": "configuration-dependent inertia",
+  "source": "https://underactuated.mit.edu/acrobot.html",
+  "why": "Cart translation and link rotation coupled through a nonconstant mass matrix; unit masses and lengths, no controls.",
+  "variables": [
+   "x",
+   "q",
+   "v",
+   "w"
+  ],
+  "x0": [
+   "0",
+   "1/2",
+   "1/4",
+   "-1/2"
+  ],
+  "equations": [
+   "v",
+   "w",
+   "a",
+   "-sin(q)-cos(q)*a"
+  ],
+  "aux": [
+   [
+    "a",
+    "sin(q)*(w*w+cos(q))/(2-cos(q)**2)"
+   ]
+  ],
+  "tags": [
+   "autonomous",
+   "conservative",
+   "rational-trigonometric"
+  ],
+  "h": "1/16",
+  "regime": "smooth local IVP",
+  "duplicate_group": "cart-pole",
+  "broad_domain": "structural mechanics"
+ },
+ {
+  "id": "spherical-pendulum-extrinsic",
+  "domain": "structural mechanics",
+  "subtype": "holonomic constrained dynamics",
+  "source": "https://underactuated.mit.edu/multibody.html",
+  "why": "Gravity projected onto the sphere plus curvature acceleration. Start exactly tangent; this is the constrained flow only on q\u00b7q=1, q\u00b7v=0.",
+  "variables": [
+   "x",
+   "y",
+   "z",
+   "u",
+   "v",
+   "w"
+  ],
+  "x0": [
+   "1",
+   "0",
+   "0",
+   "0",
+   "1/2",
+   "3/4"
+  ],
+  "equations": [
+   "u",
+   "v",
+   "w",
+   "-k*x",
+   "-k*y",
+   "-1-k*z"
+  ],
+  "aux": [
+   [
+    "k",
+    "u*u+v*v+w*w-z"
+   ]
+  ],
+  "tags": [
+   "autonomous",
+   "constrained",
+   "conservative"
+  ],
+  "h": "1/16",
+  "regime": "smooth local IVP",
+  "duplicate_group": "spherical-pendulum-extrinsic",
+  "broad_domain": "structural mechanics"
+ },
+ {
+  "id": "coupled-modal-beam",
+  "domain": "structural mechanics",
+  "subtype": "geometric nonlinear elasticity",
+  "source": "https://www.sciencedirect.com/science/article/abs/pii/S0022460X85702660",
+  "why": "Two bending modes with quartic cross-stiffness; mode-energy transfer not present in scalar Duffing. Normalized illustrative quartic truncation.",
+  "variables": [
+   "x",
+   "y",
+   "v",
+   "w"
+  ],
+  "x0": [
+   "1/2",
+   "-1/4",
+   "1/4",
+   "3/4"
+  ],
+  "equations": [
+   "v",
+   "w",
+   "-x-x*(x*x+2*y*y)",
+   "-4*y-y*(y*y+2*x*x)"
+  ],
+  "aux": [],
+  "tags": [
+   "autonomous",
+   "polynomial3",
+   "conservative"
+  ],
+  "h": "1/16",
+  "regime": "smooth local IVP",
+  "duplicate_group": "coupled-modal-beam",
+  "broad_domain": "structural mechanics"
+ },
+ {
+  "id": "mathieu-parametric",
+  "domain": "structural mechanics",
+  "subtype": "parametric vibration",
+  "source": "https://dlmf.nist.gov/28.2",
+  "why": "Time-dependent stiffness; instantaneously linear, but coefficient matrices at distinct times do not commute.",
+  "variables": [
+   "x",
+   "v"
+  ],
+  "x0": [
+   "1/2",
+   "3/4"
+  ],
+  "equations": [
+   "v",
+   "-(2+cos(2*t))*x"
+  ],
+  "aux": [],
+  "tags": [
+   "nonautonomous",
+   "state-affine"
+  ],
+  "h": "1/16",
+  "regime": "smooth local IVP",
+  "duplicate_group": "mathieu-parametric",
+  "broad_domain": "structural mechanics"
+ },
+ {
+  "id": "toda-open-four",
+  "domain": "structural mechanics",
+  "subtype": "integrable lattice",
+  "source": "https://doi.org/10.1103/PhysRevB.9.1924",
+  "why": "Open Toda lattice in Flaschka variables; quadratic Lax flow and isospectral invariants. Four sites once; dimension changes do not add models.",
+  "variables": [
+   "a",
+   "b",
+   "c",
+   "u",
+   "v",
+   "w",
+   "z"
+  ],
+  "x0": [
+   "1/2",
+   "3/4",
+   "1/4",
+   "0",
+   "1/2",
+   "-1/4",
+   "1/4"
+  ],
+  "equations": [
+   "a*(v-u)",
+   "b*(w-v)",
+   "c*(z-w)",
+   "2*a*a",
+   "2*(b*b-a*a)",
+   "2*(c*c-b*b)",
+   "-2*c*c"
+  ],
+  "aux": [],
+  "tags": [
+   "autonomous",
+   "polynomial2",
+   "isospectral",
+   "conservative"
+  ],
+  "h": "1/16",
+  "regime": "smooth local IVP",
+  "duplicate_group": "toda-open-four",
+  "broad_domain": "structural mechanics"
+ },
+ {
+  "id": "thermal-nos\u00e9-hoover",
+  "domain": "molecular dynamics",
+  "subtype": "deterministic thermostat",
+  "source": "https://cmst.eu/wp-content/uploads/files/10.12921_cmst.2019.0000031_HOOVER.pdf",
+  "why": "Extended-state feedback couples temperature error back to friction; not just damped harmonic motion.",
+  "variables": [
+   "x",
+   "p",
+   "z"
+  ],
+  "x0": [
+   "1",
+   "1/2",
+   "-1/4"
+  ],
+  "equations": [
+   "p",
+   "-x-z*p",
+   "p*p-1"
+  ],
+  "aux": [],
+  "tags": [
+   "autonomous",
+   "polynomial2",
+   "reversible"
+  ],
+  "h": "1/16",
+  "regime": "smooth local IVP",
+  "duplicate_group": "thermal-nos\u00e9-hoover",
+  "broad_domain": "materials and molecular dynamics"
+ },
+ {
+  "id": "point-vortex-plane",
+  "domain": "fluid dynamics",
+  "subtype": "nonlocal singular Hamiltonian",
+  "source": "https://doi.org/10.1088/1751-8121/ac89bc",
+  "why": "Three planar vortices, mutually perpendicular interaction; dimensionless circulations 1,2,-1. Far from collisions, first-order rather than Newtonian orbital dynamics.",
+  "variables": [
+   "x",
+   "y",
+   "u",
+   "v",
+   "a",
+   "b"
+  ],
+  "x0": [
+   "0",
+   "0",
+   "1",
+   "0",
+   "1/2",
+   "1"
+  ],
+  "equations": [
+   "2*(v-y)/d12-(b-y)/d13",
+   "2*(x-u)/d12-(x-a)/d13",
+   "(y-v)/d12-(b-v)/d23",
+   "(u-x)/d12-(u-a)/d23",
+   "(y-b)/d13+2*(v-b)/d23",
+   "(a-x)/d13+2*(a-u)/d23"
+  ],
+  "aux": [
+   [
+    "d12",
+    "(x-u)**2+(y-v)**2"
+   ],
+   [
+    "d13",
+    "(x-a)**2+(y-b)**2"
+   ],
+   [
+    "d23",
+    "(u-a)**2+(v-b)**2"
+   ]
+  ],
+  "tags": [
+   "autonomous",
+   "rational",
+   "conservative",
+   "nonlocal"
+  ],
+  "h": "1/16",
+  "regime": "smooth local IVP",
+  "duplicate_group": "point-vortex-plane",
+  "broad_domain": "fluids and dispersive waves"
+ },
+ {
+  "id": "fene-p-homogeneous-shear",
+  "domain": "materials",
+  "subtype": "viscoelastic tensor dynamics",
+  "source": "https://doi.org/10.1016/j.jnnfm.2022.104944",
+  "why": "Conformation tensor relaxation with finite-extension barrier. Under homogeneous shear C22=C33 is invariant, leaving three tensor components.",
+  "variables": [
+   "a",
+   "b",
+   "c"
+  ],
+  "x0": [
+   "5/4",
+   "1",
+   "1/8"
+  ],
+  "equations": [
+   "2*c-ff*a+1",
+   "-ff*b+1",
+   "b-ff*c"
+  ],
+  "aux": [
+   [
+    "ff",
+    "(12-3)/(12-a-2*b)"
+   ]
+  ],
+  "tags": [
+   "autonomous",
+   "rational",
+   "positive-cone"
+  ],
+  "h": "1/16",
+  "regime": "smooth local IVP",
+  "duplicate_group": "fene-p-homogeneous-shear",
+  "broad_domain": "materials and molecular dynamics"
+ },
+ {
+  "id": "landau-lifshitz-single-spin",
+  "domain": "materials",
+  "subtype": "spin precession and Gilbert damping",
+  "source": "https://doi.org/10.1103/PhysRevLett.53.2497",
+  "why": "Cross product and double cross-product preserve unit length; anisotropy makes the field state dependent.",
+  "variables": [
+   "x",
+   "y",
+   "z"
+  ],
+  "x0": [
+   "0",
+   "1",
+   "0"
+  ],
+  "equations": [
+   "-cx-(y*cz-z*cy)/8",
+   "-cy-(z*cx-x*cz)/8",
+   "-cz-(x*cy-y*cx)/8"
+  ],
+  "aux": [
+   [
+    "hx",
+    "1/2"
+   ],
+   [
+    "hy",
+    "0"
+   ],
+   [
+    "hz",
+    "1+z/2"
+   ],
+   [
+    "cx",
+    "y*hz-z*hy"
+   ],
+   [
+    "cy",
+    "z*hx-x*hz"
+   ],
+   [
+    "cz",
+    "x*hy-y*hx"
+   ]
+  ],
+  "tags": [
+   "autonomous",
+   "polynomial3",
+   "manifold",
+   "dissipative"
+  ],
+  "h": "1/16",
+  "regime": "smooth local IVP",
+  "duplicate_group": "landau-lifshitz-single-spin",
+  "broad_domain": "materials and molecular dynamics"
+ },
+ {
+  "id": "arrhenius-stirred-tank",
+  "domain": "chemical and thermal process engineering",
+  "subtype": "exothermic concentration-temperature feedback",
+  "source": "https://apm.byu.edu/prism/index.php/Projects/NonlinearModelLibrary",
+  "why": "Generic tank heat balance plus temperature-dependent abstract reaction; dimensionless temperatures, no material specifications.",
+  "variables": [
+   "s",
+   "T"
+  ],
+  "x0": [
+   "3/4",
+   "5/4"
+  ],
+  "equations": [
+   "1-s-rate",
+   "1-T+2*rate"
+  ],
+  "aux": [
+   [
+    "rate",
+    "s*exp(-2/T)"
+   ]
+  ],
+  "tags": [
+   "autonomous",
+   "transcendental",
+   "dissipative"
+  ],
+  "h": "1/16",
+  "regime": "smooth local IVP",
+  "duplicate_group": "arrhenius-stirred-tank",
+  "broad_domain": "chemistry and process engineering"
+ },
+ {
+  "id": "binary-tray-transport",
+  "domain": "chemical and thermal process engineering",
+  "subtype": "nonlinear phase-equilibrium transport",
+  "source": "https://apm.byu.edu/prism/index.php/Projects/NonlinearModelLibrary",
+  "why": "Three internal trays with fixed liquid/vapor boundary compositions; eliminate algebraic vapor fractions using relative-volatility equilibrium, no attempt to solve a DAE.",
+  "variables": [
+   "a",
+   "b",
+   "c"
+  ],
+  "x0": [
+   "1/4",
+   "1/2",
+   "3/4"
+  ],
+  "equations": [
+   "1-a+vb-va",
+   "a-b+vc-vb",
+   "b-c-vc"
+  ],
+  "aux": [
+   [
+    "va",
+    "2*a/(1+a)"
+   ],
+   [
+    "vb",
+    "2*b/(1+b)"
+   ],
+   [
+    "vc",
+    "2*c/(1+c)"
+   ]
+  ],
+  "tags": [
+   "autonomous",
+   "rational",
+   "nearest-neighbor"
+  ],
+  "h": "1/16",
+  "regime": "smooth local IVP",
+  "duplicate_group": "binary-tray-transport",
+  "broad_domain": "chemistry and process engineering"
+ },
+ {
+  "id": "coupled-radiative-thermal-sensors",
+  "domain": "chemical and thermal process engineering",
+  "subtype": "thermal radiation and sensor lag",
+  "source": "https://apmonitor.com/pdc/index.php/Main/TCLabLinearize",
+  "why": "Two communicating heated surfaces exchange fourth-power radiation; two separate thermal sensor lags. This is a normalized mechanism, not a fitted TCLab calibration.",
+  "variables": [
+   "u",
+   "v",
+   "a",
+   "b"
+  ],
+  "x0": [
+   "9/8",
+   "7/8",
+   "1",
+   "1"
+  ],
+  "equations": [
+   "1-u+(1-u**4)/16+(v-u)/2+(v**4-u**4)/32+1/4",
+   "1-v+(1-v**4)/16+(u-v)/2+(u**4-v**4)/32",
+   "(u-a)/2",
+   "(v-b)/2"
+  ],
+  "aux": [],
+  "tags": [
+   "autonomous",
+   "polynomial4",
+   "dissipative"
+  ],
+  "h": "1/16",
+  "regime": "smooth local IVP",
+  "duplicate_group": "coupled-radiative-thermal-sensors",
+  "broad_domain": "chemistry and process engineering"
+ },
+ {
+  "id": "two-interacting-gravity-tanks",
+  "domain": "chemical and thermal process engineering",
+  "subtype": "hydraulic head-driven exchange",
+  "source": "https://apmonitor.com/do/index.php/Main/LevelControl",
+  "why": "Two levels coupled by square-root head difference; smooth positive-head window, not a trajectory across a dry/flow reversal event.",
+  "variables": [
+   "a",
+   "b"
+  ],
+  "x0": [
+   "3/2",
+   "1/2"
+  ],
+  "equations": [
+   "1/2-g",
+   "g-sqrt(b)/2"
+  ],
+  "aux": [
+   [
+    "g",
+    "sqrt(a-b)"
+   ]
+  ],
+  "tags": [
+   "autonomous",
+   "fractional-power"
+  ],
+  "h": "1/16",
+  "regime": "smooth local IVP",
+  "duplicate_group": "two-interacting-gravity-tanks",
+  "broad_domain": "chemistry and process engineering"
+ },
+ {
+  "id": "separate-field-dc-machine",
+  "domain": "circuits and electromechanics",
+  "subtype": "electromechanical energy conversion",
+  "source": "https://doc.modelica.org/Modelica%204.0.0/Resources/helpDymola/Modelica_Electrical_Machines_BasicMachines_DCMachines.html",
+  "why": "Independent electrical field and armature dynamics; torque field\u00d7armature and speed-dependent back EMF. Normalized reduced explicit circuit.",
+  "variables": [
+   "i",
+   "j",
+   "w"
+  ],
+  "x0": [
+   "3/4",
+   "1/2",
+   "1/4"
+  ],
+  "equations": [
+   "1-i-j*w",
+   "1-j",
+   "i*j-w/4"
+  ],
+  "aux": [],
+  "tags": [
+   "autonomous",
+   "polynomial2",
+   "dissipative"
+  ],
+  "h": "1/16",
+  "regime": "smooth local IVP",
+  "duplicate_group": "separate-field-dc-machine",
+  "broad_domain": "circuits and electromechanics"
+ },
+ {
+  "id": "shockley-rlc-branch",
+  "domain": "circuits and electromechanics",
+  "subtype": "exponential junction and reactive storage",
+  "source": "https://doc.modelica.org/om/Modelica.Electrical.Analog.Semiconductors.Diode.html",
+  "why": "Simple exponential diode and capacitor in parallel coupled to a series inductor/resistor; not scalar diode decay.",
+  "variables": [
+   "v",
+   "i"
+  ],
+  "x0": [
+   "1/4",
+   "1/2"
+  ],
+  "equations": [
+   "i-(exp(v)-1)",
+   "1-v-i/4"
+  ],
+  "aux": [],
+  "tags": [
+   "autonomous",
+   "transcendental",
+   "dissipative"
+  ],
+  "h": "1/16",
+  "regime": "smooth local IVP",
+  "duplicate_group": "shockley-rlc-branch",
+  "broad_domain": "circuits and electromechanics"
+ },
+ {
+  "id": "rosenbrock-gradient",
+  "domain": "computational mathematics",
+  "subtype": "gradient-flow optimization",
+  "source": "https://doi.org/10.1093/comjnl/3.3.175",
+  "why": "Continuous Euclidean gradient descent in a curved Rosenbrock valley; coefficient chosen for resolved local tests.",
+  "variables": [
+   "x",
+   "y"
+  ],
+  "x0": [
+   "-1/2",
+   "1/2"
+  ],
+  "equations": [
+   "2*(1-x)+16*x*(y-x*x)",
+   "-8*(y-x*x)"
+  ],
+  "aux": [],
+  "tags": [
+   "autonomous",
+   "polynomial3",
+   "dissipative"
+  ],
+  "h": "1/16",
+  "regime": "smooth local IVP",
+  "duplicate_group": "rosenbrock-gradient",
+  "broad_domain": "computational mathematics"
+ },
+ {
+  "id": "su-boyd-candes",
+  "domain": "computational mathematics",
+  "subtype": "accelerated optimization",
+  "source": "https://jmlr.csail.mit.edu/papers/v17/15-084.html",
+  "why": "Time-dependent inertial gradient dynamics on quartic objective. Set physical clock = 1+t, not a claim to integrate the singular t=0 initial point.",
+  "variables": [
+   "x",
+   "v"
+  ],
+  "x0": [
+   "3/4",
+   "1/4"
+  ],
+  "equations": [
+   "v",
+   "-3*v/(1+t)-x-x**3"
+  ],
+  "aux": [],
+  "tags": [
+   "nonautonomous",
+   "polynomial-state",
+   "dissipative"
+  ],
+  "h": "1/16",
+  "regime": "smooth local IVP",
+  "duplicate_group": "su-boyd-candes",
+  "broad_domain": "computational mathematics"
+ },
+ {
+  "id": "continuous-newton",
+  "domain": "computational mathematics",
+  "subtype": "root finding and inverse-Jacobian flow",
+  "source": "https://link.springer.com/article/10.1007/s12190-020-01393-w",
+  "why": "Solve -DF\u207b\u00b9F for F=(x\u00b2+y\u22122,x+y\u00b2\u22122). The vector residual is exactly exponential, whereas the state error need not be.",
+  "variables": [
+   "x",
+   "y"
+  ],
+  "x0": [
+   "3/2",
+   "5/4"
+  ],
+  "equations": [
+   "(-2*y*f+g)/q",
+   "(f-2*x*g)/q"
+  ],
+  "aux": [
+   [
+    "f",
+    "x*x+y-2"
+   ],
+   [
+    "g",
+    "x+y*y-2"
+   ],
+   [
+    "q",
+    "4*x*y-1"
+   ]
+  ],
+  "tags": [
+   "autonomous",
+   "rational"
+  ],
+  "h": "1/16",
+  "regime": "smooth local IVP",
+  "duplicate_group": "continuous-newton",
+  "broad_domain": "computational mathematics"
+ },
+ {
+  "id": "brockett-double-bracket",
+  "domain": "computational mathematics",
+  "subtype": "symmetric eigenvalue flow",
+  "source": "https://www.sciencedirect.com/science/article/pii/002437959190021N",
+  "why": "3\u00d73 symmetric X, distinct diagonal N, X\u2032=[X,[X,N]]; all six upper triangle components stored.",
+  "variables": [
+   "a",
+   "b",
+   "c",
+   "d",
+   "e",
+   "f"
+  ],
+  "x0": [
+   "1",
+   "1/4",
+   "-1/2",
+   "2",
+   "1/4",
+   "3"
+  ],
+  "equations": [
+   "-2*b*b-4*c*c",
+   "(a-d)*b-3*c*e",
+   "2*(a-f)*c",
+   "2*b*b-2*e*e",
+   "3*b*c+(d-f)*e",
+   "4*c*c+2*e*e"
+  ],
+  "aux": [],
+  "tags": [
+   "autonomous",
+   "polynomial2",
+   "isospectral"
+  ],
+  "h": "1/16",
+  "regime": "smooth local IVP",
+  "duplicate_group": "brockett-double-bracket",
+  "broad_domain": "computational mathematics"
+ },
+ {
+  "id": "matrix-riccati",
+  "domain": "computational mathematics",
+  "subtype": "feedback value/covariance matrix",
+  "source": "https://www.sciencedirect.com/science/article/pii/S0096300321004902",
+  "why": "Riccati X\u2032=A\u1d40X+XA\u2212XBB\u1d40X+I, with A=[0,1;\u22121,\u22121], B=[0;1], symmetric X. Bilinear matrix coupling distinct from scalar Riccati.",
+  "variables": [
+   "a",
+   "b",
+   "d"
+  ],
+  "x0": [
+   "1",
+   "1/4",
+   "3/4"
+  ],
+  "equations": [
+   "-2*b-b*b+1",
+   "a-b-d-b*d",
+   "2*b-2*d-d*d+1"
+  ],
+  "aux": [],
+  "tags": [
+   "autonomous",
+   "polynomial2",
+   "symmetric"
+  ],
+  "h": "1/16",
+  "regime": "smooth local IVP",
+  "duplicate_group": "matrix-riccati",
+  "broad_domain": "computational mathematics"
+ },
+ {
+  "id": "rayleigh-gradient-sphere",
+  "domain": "computational mathematics",
+  "subtype": "optimization on a manifold",
+  "source": "https://sites.uclouvain.be/absil/2003.901",
+  "why": "Rayleigh gradient X\u2032=MX\u2212(X\u1d40MX)X on unit sphere; exact normalized matrix exponential. Symmetric tridiagonal M with offdiagonal coupling.",
+  "variables": [
+   "x",
+   "y",
+   "z"
+  ],
+  "x0": [
+   "1",
+   "0",
+   "0"
+  ],
+  "equations": [
+   "a-w*x",
+   "b-w*y",
+   "c-w*z"
+  ],
+  "aux": [
+   [
+    "a",
+    "2*x+y"
+   ],
+   [
+    "b",
+    "x+2*y+z"
+   ],
+   [
+    "c",
+    "y+z"
+   ],
+   [
+    "w",
+    "x*a+y*b+z*c"
+   ]
+  ],
+  "tags": [
+   "autonomous",
+   "polynomial3",
+   "constrained"
+  ],
+  "h": "1/16",
+  "regime": "smooth local IVP",
+  "duplicate_group": "rayleigh-gradient-sphere",
+  "broad_domain": "computational mathematics"
+ },
+ {
+  "id": "oscillator-parameter-sensitivity",
+  "domain": "computational mathematics",
+  "subtype": "variational equation",
+  "source": "https://epubs.siam.org/doi/10.1137/130912335",
+  "why": "Coupled tangent dynamics for parameter derivative of x\u2033=\u2212x\u00b3\u2212\u03b8x\u2032, \u03b8=1/4; tags family separately from base oscillator.",
+  "variables": [
+   "x",
+   "v",
+   "u",
+   "w"
+  ],
+  "x0": [
+   "3/4",
+   "1/2",
+   "0",
+   "0"
+  ],
+  "equations": [
+   "v",
+   "-x**3-v/4",
+   "w",
+   "-3*x*x*u-w/4-v"
+  ],
+  "aux": [],
+  "tags": [
+   "autonomous",
+   "polynomial3",
+   "tangent"
+  ],
+  "h": "1/16",
+  "regime": "smooth local IVP",
+  "duplicate_group": "oscillator-parameter-sensitivity",
+  "broad_domain": "computational mathematics"
+ },
+ {
+  "id": "ou-second-moment",
+  "domain": "computational mathematics",
+  "subtype": "deterministic stochastic-model moments",
+  "source": "https://users.aalto.fi/~asolin/sde-book/sde-book.pdf",
+  "why": "Exact mean and second raw moments of linear noisy oscillator by moment equations; deterministic coupled 5-ODE, not a stochastic path.",
+  "variables": [
+   "x",
+   "y",
+   "a",
+   "b",
+   "d"
+  ],
+  "x0": [
+   "1/2",
+   "0",
+   "1",
+   "1/4",
+   "3/4"
+  ],
+  "equations": [
+   "y",
+   "-x-y/2",
+   "2*b",
+   "d-a-b/2",
+   "-2*b-d+1"
+  ],
+  "aux": [],
+  "tags": [
+   "autonomous",
+   "affine",
+   "moments"
+  ],
+  "h": "1/16",
+  "regime": "smooth local IVP",
+  "duplicate_group": "ou-second-moment",
+  "broad_domain": "computational mathematics"
+ },
+ {
+  "id": "lane-emden3-mass",
+  "domain": "stellar structure",
+  "subtype": "regular branch of spherical equilibrium",
+  "source": "https://academic.oup.com/mnras/article/465/4/4265/2568839",
+  "why": "n=3 polytrope, density potential with mass derivative m\u2032=r\u00b2u\u00b3, u\u2032=\u2212m/r\u00b2. Start away from singular origin at r=1+t; IVP probes local ODE, not a calibrated star.",
+  "variables": [
+   "u",
+   "m"
+  ],
+  "x0": [
+   "3/4",
+   "1/4"
+  ],
+  "equations": [
+   "-m/(1+t)**2",
+   "(1+t)**2*u**3"
+  ],
+  "aux": [],
+  "tags": [
+   "nonautonomous",
+   "polynomial-state",
+   "radial"
+  ],
+  "h": "1/16",
+  "regime": "smooth local IVP",
+  "duplicate_group": "lane-emden3-mass",
+  "broad_domain": "stellar structure"
+ },
+ {
+  "id": "rosenzweig-macarthur",
+  "domain": "ecology",
+  "subtype": "resource-consumer saturation",
+  "source": "https://doi.org/10.1086/282272",
+  "why": "Holling-II saturation and prey carrying capacity, unlike bilinear Lotka\u2013Volterra.",
+  "variables": [
+   "x",
+   "y"
+  ],
+  "x0": [
+   "3/4",
+   "1/2"
+  ],
+  "equations": [
+   "x*(1-x/2)-g",
+   "g/2-y/4"
+  ],
+  "aux": [
+   [
+    "g",
+    "2*x*y/(1+x)"
+   ]
+  ],
+  "tags": [
+   "autonomous",
+   "rational"
+  ],
+  "h": "1/16",
+  "regime": "smooth local IVP",
+  "duplicate_group": "rosenzweig-macarthur",
+  "broad_domain": "ecology and compartment mathematics"
+ },
+ {
+  "id": "hastings-powell",
+  "domain": "ecology",
+  "subtype": "three-trophic-level feedback",
+  "source": "https://sites.ifi.unicamp.br/aguiar/files/2014/10/HP.pdf",
+  "why": "Two separate saturating links and top-level transmission of intermediate fluctuations, not an IC change of two-species food web.",
+  "variables": [
+   "x",
+   "y",
+   "z"
+  ],
+  "x0": [
+   "3/4",
+   "1/2",
+   "1/4"
+  ],
+  "equations": [
+   "x*(1-x)-a*y",
+   "a*y-b*z-y/4",
+   "b*z-z/8"
+  ],
+  "aux": [
+   [
+    "a",
+    "3*x/(1+2*x)"
+   ],
+   [
+    "b",
+    "y/(1+y)"
+   ]
+  ],
+  "tags": [
+   "autonomous",
+   "rational"
+  ],
+  "h": "1/16",
+  "regime": "smooth local IVP",
+  "duplicate_group": "hastings-powell",
+  "broad_domain": "ecology and compartment mathematics"
+ },
+ {
+  "id": "droop-quota",
+  "domain": "ecology",
+  "subtype": "intracellular resource quota",
+  "source": "https://www.sciencedirect.com/science/article/pii/S0304380096019199",
+  "why": "Resource uptake and internal quota decouple instantaneous uptake from biomass growth; normalized single-limiting-resource case.",
+  "variables": [
+   "s",
+   "q",
+   "x"
+  ],
+  "x0": [
+   "1",
+   "3/2",
+   "1/2"
+  ],
+  "equations": [
+   "(2-s)/4-r*x",
+   "r-m*q",
+   "(m-1/4)*x"
+  ],
+  "aux": [
+   [
+    "r",
+    "s/(1+s)"
+   ],
+   [
+    "m",
+    "1-1/q"
+   ]
+  ],
+  "tags": [
+   "autonomous",
+   "rational"
+  ],
+  "h": "1/16",
+  "regime": "smooth local IVP",
+  "duplicate_group": "droop-quota",
+  "broad_domain": "ecology and compartment mathematics"
+ },
+ {
+  "id": "capacity-competition",
+  "domain": "ecology",
+  "subtype": "density-dependent interspecies competition",
+  "source": "https://doi.org/10.1086/283553",
+  "why": "Two logistic populations with asymmetric interspecific resource limitation. Reciprocal competition rather than predator consumption or one-species logistic.",
+  "variables": [
+   "x",
+   "y"
+  ],
+  "x0": [
+   "1/2",
+   "3/4"
+  ],
+  "equations": [
+   "x*(1-x-y/2)",
+   "y*(1-y-3*x/4)"
+  ],
+  "aux": [],
+  "tags": [
+   "autonomous",
+   "polynomial2"
+  ],
+  "h": "1/16",
+  "regime": "smooth local IVP",
+  "duplicate_group": "capacity-competition",
+  "broad_domain": "ecology and compartment mathematics"
+ },
+ {
+  "id": "juvenile-adult-recruitment",
+  "domain": "ecology",
+  "subtype": "stage-structured recruitment",
+  "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6405019/",
+  "why": "Maturation transfer and saturating density-dependent recruitment from adults to juveniles; normalized illustration rather than reproducing source parameters.",
+  "variables": [
+   "j",
+   "a"
+  ],
+  "x0": [
+   "1/4",
+   "3/4"
+  ],
+  "equations": [
+   "2*a/(1+a*a)-j",
+   "j/2-a/4"
+  ],
+  "aux": [],
+  "tags": [
+   "autonomous",
+   "rational"
+  ],
+  "h": "1/16",
+  "regime": "smooth local IVP",
+  "duplicate_group": "juvenile-adult-recruitment",
+  "broad_domain": "ecology and compartment mathematics"
+ },
+ {
+  "id": "allee-bistability",
+  "domain": "ecology",
+  "subtype": "strong Allee threshold",
+  "source": "https://doi.org/10.1007/s11538-020-00756-5",
+  "why": "Cubic density threshold separates two basins; distinguish from perturbing growth rate of logistic case.",
+  "variables": [
+   "x"
+  ],
+  "x0": [
+   "3/8"
+  ],
+  "equations": [
+   "x*(1-x)*(4*x-1)"
+  ],
+  "aux": [],
+  "tags": [
+   "autonomous",
+   "polynomial3"
+  ],
+  "h": "1/16",
+  "regime": "smooth local IVP",
+  "duplicate_group": "allee-bistability",
+  "broad_domain": "ecology and compartment mathematics"
+ },
+ {
+  "id": "transit-saturating-recirculation",
+  "domain": "abstract compartment mathematics",
+  "subtype": "closed transit with saturation and return",
+  "source": "https://epubs.siam.org/doi/10.1137/1035003",
+  "why": "Neutral conserved mass exchange model: saturating bidimensional uptake, staged internal transit and explicit return. No application-specific rates or pathogen interpretation.",
+  "variables": [
+   "a",
+   "b",
+   "c",
+   "d"
+  ],
+  "x0": [
+   "1/2",
+   "1/4",
+   "1/8",
+   "1/8"
+  ],
+  "equations": [
+   "-j+d/8",
+   "j-b",
+   "b-c/2",
+   "c/2-d/8"
+  ],
+  "aux": [
+   [
+    "j",
+    "a*c/(1+c)"
+   ]
+  ],
+  "tags": [
+   "autonomous",
+   "rational",
+   "conservative"
+  ],
+  "h": "1/16",
+  "regime": "smooth local IVP",
+  "duplicate_group": "transit-saturating-recirculation",
+  "broad_domain": "ecology and compartment mathematics"
+ },
+ {
+  "id": "kerr-driven-cavity",
+  "domain": "optics and quantum dynamics",
+  "subtype": "nonlinear dissipative optical mode",
+  "source": "https://doi.org/10.1103/PhysRevLett.58.2209",
+  "why": "Spatially uniform driven Kerr cavity in real quadratures, intensity-dependent detuning. Uniform-mode restriction explicitly removes diffraction.",
+  "variables": [
+   "u",
+   "v"
+  ],
+  "x0": [
+   "1/2",
+   "-1/4"
+  ],
+  "equations": [
+   "-u+w*v+1",
+   "-v-w*u"
+  ],
+  "aux": [
+   [
+    "w",
+    "2-u*u-v*v"
+   ]
+  ],
+  "tags": [
+   "autonomous",
+   "polynomial3",
+   "dissipative"
+  ],
+  "h": "1/16",
+  "regime": "smooth local IVP",
+  "duplicate_group": "kerr-driven-cavity",
+  "broad_domain": "optics and quantum dynamics"
+ },
+ {
+  "id": "resonant-three-wave-envelope",
+  "domain": "optics and quantum dynamics",
+  "subtype": "quadratic wave mixing",
+  "source": "https://doi.org/10.1103/PhysRev.127.1918",
+  "why": "Six real components of complex resonant three-wave envelopes with conjugate products; initial phases not confined to a common real subspace. Independent propagation coordinate is scaled distance.",
+  "variables": [
+   "u",
+   "v",
+   "x",
+   "y",
+   "a",
+   "b"
+  ],
+  "x0": [
+   "3/4",
+   "1/4",
+   "1/2",
+   "-1/2",
+   "1/8",
+   "3/4"
+  ],
+  "equations": [
+   "x*a+y*b",
+   "x*b-y*a",
+   "u*a+v*b",
+   "u*b-v*a",
+   "-u*x+v*y",
+   "-u*y-v*x"
+  ],
+  "aux": [],
+  "tags": [
+   "autonomous",
+   "polynomial2",
+   "conservative"
+  ],
+  "h": "1/16",
+  "regime": "smooth local IVP",
+  "duplicate_group": "resonant-three-wave-envelope",
+  "broad_domain": "optics and quantum dynamics"
+ },
+ {
+  "id": "driven-optical-bloch",
+  "domain": "optics and quantum dynamics",
+  "subtype": "open two-level dynamics",
+  "source": "https://ocw.mit.edu/courses/6-974-fundamentals-of-photonics-quantum-electronics-spring-2006/2641db6431ea70989c29e8512d5d91a7_chapter6.pdf",
+  "why": "Real Bloch components under smoothly modulated Rabi drive, relaxation and detuning. Noncommuting time-dependent affine dynamics rather than rotating fixed eigenmodes.",
+  "variables": [
+   "u",
+   "v",
+   "w"
+  ],
+  "x0": [
+   "1/2",
+   "-1/4",
+   "1/2"
+  ],
+  "equations": [
+   "-u/4+v",
+   "-u-v/4-o*w",
+   "o*v-(w+1)/2"
+  ],
+  "aux": [
+   [
+    "o",
+    "1+sin(t)/2"
+   ]
+  ],
+  "tags": [
+   "nonautonomous",
+   "state-affine",
+   "dissipative"
+  ],
+  "h": "1/16",
+  "regime": "smooth local IVP",
+  "duplicate_group": "driven-optical-bloch",
+  "broad_domain": "optics and quantum dynamics"
+ },
+ {
+  "id": "ramsey-optimal-growth",
+  "domain": "mathematical economics",
+  "subtype": "capital and consumption co-state",
+  "source": "https://www.sciencedirect.com/science/article/pii/S0264999310000532",
+  "why": "Normalized constant-population Ramsey co-state model with fractional-power production. Local positive-capital IVP, not an inferred optimal trajectory satisfying a terminal condition.",
+  "variables": [
+   "k",
+   "c"
+  ],
+  "x0": [
+   "1",
+   "3/4"
+  ],
+  "equations": [
+   "sqrt(k)-k/8-c",
+   "c*(1/(2*sqrt(k))-1/8-1/4)"
+  ],
+  "aux": [],
+  "tags": [
+   "autonomous",
+   "fractional-power",
+   "saddle"
+  ],
+  "h": "1/16",
+  "regime": "smooth local IVP",
+  "duplicate_group": "ramsey-optimal-growth",
+  "broad_domain": "mathematical economics"
+ },
+ {
+  "id": "goodwin-wage-employment",
+  "domain": "mathematical economics",
+  "subtype": "growth cycle / duplicate mathematical role",
+  "source": "https://www.sciencedirect.com/science/article/pii/S0954349X18303904",
+  "why": "Normalized linear Phillips curve reduces the Goodwin cycle to classical bilinear predator\u2013prey; included only as a cross-domain equivalence check.",
+  "variables": [
+   "u",
+   "v"
+  ],
+  "x0": [
+   "1/2",
+   "3/4"
+  ],
+  "equations": [
+   "u*(v-1/2)",
+   "v*(3/4-u)"
+  ],
+  "aux": [],
+  "tags": [
+   "autonomous",
+   "polynomial2"
+  ],
+  "h": "1/16",
+  "regime": "smooth local IVP",
+  "duplicate_group": "lotka-volterra-predator-prey",
+  "broad_domain": "mathematical economics"
+ },
+ {
+  "id": "phase-coupled-ring",
+  "domain": "network dynamics",
+  "subtype": "phase synchronization",
+  "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5115605/",
+  "why": "Four phase oscillators on a cycle; sinusoid of phase differences, global shift symmetry, frequencies detuned. Node count does not give a new family.",
+  "variables": [
+   "a",
+   "b",
+   "c",
+   "d"
+  ],
+  "x0": [
+   "0",
+   "1/2",
+   "-1/4",
+   "3/4"
+  ],
+  "equations": [
+   "1+sin(b-a)+sin(d-a)",
+   "1/2+sin(c-b)+sin(a-b)",
+   "-1/4+sin(d-c)+sin(b-c)",
+   "sin(a-d)+sin(c-d)"
+  ],
+  "aux": [],
+  "tags": [
+   "autonomous",
+   "trigonometric",
+   "network"
+  ],
+  "h": "1/16",
+  "regime": "smooth local IVP",
+  "duplicate_group": "phase-coupled-ring",
+  "broad_domain": "network dynamics"
+ },
+ {
+  "id": "allen-cahn-periodic",
+  "domain": "phase-field materials",
+  "subtype": "nonconserved order parameter",
+  "source": "https://www.math.purdue.edu/~shen7/pub/ac_ch.pdf",
+  "why": "Periodic centered semi-discretization in one spatial dimension, pointwise cubic double-well relaxation plus diffusion; constants chosen in grid units.",
+  "variables": [
+   "u0",
+   "u1",
+   "u2",
+   "u3",
+   "u4",
+   "u5",
+   "u6",
+   "u7",
+   "u8",
+   "u9"
+  ],
+  "x0": [
+   "-1/4",
+   "5/8",
+   "-1/8",
+   "3/4",
+   "0",
+   "7/8",
+   "1/8",
+   "-5/8",
+   "1/4",
+   "-1/2"
+  ],
+  "equations": [
+   "(u9-2*u0+u1)/2+u0-u0**3",
+   "(u0-2*u1+u2)/2+u1-u1**3",
+   "(u1-2*u2+u3)/2+u2-u2**3",
+   "(u2-2*u3+u4)/2+u3-u3**3",
+   "(u3-2*u4+u5)/2+u4-u4**3",
+   "(u4-2*u5+u6)/2+u5-u5**3",
+   "(u5-2*u6+u7)/2+u6-u6**3",
+   "(u6-2*u7+u8)/2+u7-u7**3",
+   "(u7-2*u8+u9)/2+u8-u8**3",
+   "(u8-2*u9+u0)/2+u9-u9**3"
+  ],
+  "aux": [],
+  "tags": [
+   "autonomous",
+   "nearest-neighbor",
+   "polynomial3",
+   "dissipative"
+  ],
+  "h": "1/32",
+  "regime": "smooth local IVP",
+  "duplicate_group": "allen-cahn-periodic",
+  "broad_domain": "materials and molecular dynamics"
+ },
+ {
+  "id": "cahn-hilliard-periodic",
+  "domain": "phase-field materials",
+  "subtype": "conserved phase segregation",
+  "source": "https://www.math.purdue.edu/~shen7/pub/ac_ch.pdf",
+  "why": "Double-well chemical potential acted on by a second spatial Laplacian: conserved mass and fourth-order stiff operator, unlike Allen\u2013Cahn.",
+  "variables": [
+   "u0",
+   "u1",
+   "u2",
+   "u3",
+   "u4",
+   "u5",
+   "u6",
+   "u7",
+   "u8",
+   "u9"
+  ],
+  "x0": [
+   "-1/4",
+   "5/8",
+   "-1/8",
+   "3/4",
+   "0",
+   "7/8",
+   "1/8",
+   "-5/8",
+   "1/4",
+   "-1/2"
+  ],
+  "equations": [
+   "(a9-2*a0+a1)",
+   "(a0-2*a1+a2)",
+   "(a1-2*a2+a3)",
+   "(a2-2*a3+a4)",
+   "(a3-2*a4+a5)",
+   "(a4-2*a5+a6)",
+   "(a5-2*a6+a7)",
+   "(a6-2*a7+a8)",
+   "(a7-2*a8+a9)",
+   "(a8-2*a9+a0)"
+  ],
+  "aux": [
+   [
+    "a0",
+    "u0**3-u0-(u9-2*u0+u1)/2"
+   ],
+   [
+    "a1",
+    "u1**3-u1-(u0-2*u1+u2)/2"
+   ],
+   [
+    "a2",
+    "u2**3-u2-(u1-2*u2+u3)/2"
+   ],
+   [
+    "a3",
+    "u3**3-u3-(u2-2*u3+u4)/2"
+   ],
+   [
+    "a4",
+    "u4**3-u4-(u3-2*u4+u5)/2"
+   ],
+   [
+    "a5",
+    "u5**3-u5-(u4-2*u5+u6)/2"
+   ],
+   [
+    "a6",
+    "u6**3-u6-(u5-2*u6+u7)/2"
+   ],
+   [
+    "a7",
+    "u7**3-u7-(u6-2*u7+u8)/2"
+   ],
+   [
+    "a8",
+    "u8**3-u8-(u7-2*u8+u9)/2"
+   ],
+   [
+    "a9",
+    "u9**3-u9-(u8-2*u9+u0)/2"
+   ]
+  ],
+  "tags": [
+   "autonomous",
+   "nearest-neighbor",
+   "polynomial3",
+   "conservative",
+   "dissipative"
+  ],
+  "h": "1/32",
+  "regime": "smooth local IVP",
+  "duplicate_group": "cahn-hilliard-periodic",
+  "broad_domain": "materials and molecular dynamics"
+ },
+ {
+  "id": "cubic-nls-periodic",
+  "domain": "dispersive waves",
+  "subtype": "Schr\u00f6dinger norm and nonlinear phase",
+  "source": "https://doi.org/10.1016/0898-1221%2896%2900136-8",
+  "why": "Centered semi-discretization of cubic nonlinear Schr\u00f6dinger: real/imaginary splitting, neighbor coupling and spatially varying intensity. Not a single plane wave.",
+  "variables": [
+   "u0",
+   "u1",
+   "u2",
+   "u3",
+   "u4",
+   "u5",
+   "u6",
+   "u7",
+   "u8",
+   "u9",
+   "v0",
+   "v1",
+   "v2",
+   "v3",
+   "v4",
+   "v5",
+   "v6",
+   "v7",
+   "v8",
+   "v9"
+  ],
+  "x0": [
+   "-1/4",
+   "5/8",
+   "-1/8",
+   "3/4",
+   "0",
+   "7/8",
+   "1/8",
+   "-5/8",
+   "1/4",
+   "-1/2",
+   "-1/8",
+   "3/4",
+   "0",
+   "7/8",
+   "1/8",
+   "-5/8",
+   "1/4",
+   "-1/2",
+   "-1/4",
+   "5/8"
+  ],
+  "equations": [
+   "-(v9-2*v0+v1)-(u0**2+v0**2)*v0",
+   "-(v0-2*v1+v2)-(u1**2+v1**2)*v1",
+   "-(v1-2*v2+v3)-(u2**2+v2**2)*v2",
+   "-(v2-2*v3+v4)-(u3**2+v3**2)*v3",
+   "-(v3-2*v4+v5)-(u4**2+v4**2)*v4",
+   "-(v4-2*v5+v6)-(u5**2+v5**2)*v5",
+   "-(v5-2*v6+v7)-(u6**2+v6**2)*v6",
+   "-(v6-2*v7+v8)-(u7**2+v7**2)*v7",
+   "-(v7-2*v8+v9)-(u8**2+v8**2)*v8",
+   "-(v8-2*v9+v0)-(u9**2+v9**2)*v9",
+   "(u9-2*u0+u1)+(u0**2+v0**2)*u0",
+   "(u0-2*u1+u2)+(u1**2+v1**2)*u1",
+   "(u1-2*u2+u3)+(u2**2+v2**2)*u2",
+   "(u2-2*u3+u4)+(u3**2+v3**2)*u3",
+   "(u3-2*u4+u5)+(u4**2+v4**2)*u4",
+   "(u4-2*u5+u6)+(u5**2+v5**2)*u5",
+   "(u5-2*u6+u7)+(u6**2+v6**2)*u6",
+   "(u6-2*u7+u8)+(u7**2+v7**2)*u7",
+   "(u7-2*u8+u9)+(u8**2+v8**2)*u8",
+   "(u8-2*u9+u0)+(u9**2+v9**2)*u9"
+  ],
+  "aux": [],
+  "tags": [
+   "autonomous",
+   "nearest-neighbor",
+   "polynomial3",
+   "Hamiltonian"
+  ],
+  "h": "1/32",
+  "regime": "smooth local IVP",
+  "duplicate_group": "cubic-nls-periodic",
+  "broad_domain": "fluids and dispersive waves"
+ },
+ {
+  "id": "gray-scott-periodic",
+  "domain": "reaction diffusion",
+  "subtype": "two-field nonlinear autocatalytic pattern",
+  "source": "https://www.sciencedirect.com/science/article/pii/S1468121803000208",
+  "why": "Two diffusing fields with unequal diffusivity, local u v\u00b2 exchange, smooth feed/drain. Finite-dimensional ODE, not evidence about spatial convergence.",
+  "variables": [
+   "u0",
+   "u1",
+   "u2",
+   "u3",
+   "u4",
+   "u5",
+   "u6",
+   "u7",
+   "u8",
+   "u9",
+   "v0",
+   "v1",
+   "v2",
+   "v3",
+   "v4",
+   "v5",
+   "v6",
+   "v7",
+   "v8",
+   "v9"
+  ],
+  "x0": [
+   "3/4",
+   "13/16",
+   "7/8",
+   "15/16",
+   "3/4",
+   "13/16",
+   "7/8",
+   "15/16",
+   "3/4",
+   "13/16",
+   "1/16",
+   "1/4",
+   "1/8",
+   "5/16",
+   "3/16",
+   "1/16",
+   "1/4",
+   "1/8",
+   "5/16",
+   "3/16"
+  ],
+  "equations": [
+   "(u9-2*u0+u1)-u0*v0**2+(1-u0)/8",
+   "(u0-2*u1+u2)-u1*v1**2+(1-u1)/8",
+   "(u1-2*u2+u3)-u2*v2**2+(1-u2)/8",
+   "(u2-2*u3+u4)-u3*v3**2+(1-u3)/8",
+   "(u3-2*u4+u5)-u4*v4**2+(1-u4)/8",
+   "(u4-2*u5+u6)-u5*v5**2+(1-u5)/8",
+   "(u5-2*u6+u7)-u6*v6**2+(1-u6)/8",
+   "(u6-2*u7+u8)-u7*v7**2+(1-u7)/8",
+   "(u7-2*u8+u9)-u8*v8**2+(1-u8)/8",
+   "(u8-2*u9+u0)-u9*v9**2+(1-u9)/8",
+   "(v9-2*v0+v1)/2+u0*v0**2-v0/4",
+   "(v0-2*v1+v2)/2+u1*v1**2-v1/4",
+   "(v1-2*v2+v3)/2+u2*v2**2-v2/4",
+   "(v2-2*v3+v4)/2+u3*v3**2-v3/4",
+   "(v3-2*v4+v5)/2+u4*v4**2-v4/4",
+   "(v4-2*v5+v6)/2+u5*v5**2-v5/4",
+   "(v5-2*v6+v7)/2+u6*v6**2-v6/4",
+   "(v6-2*v7+v8)/2+u7*v7**2-v7/4",
+   "(v7-2*v8+v9)/2+u8*v8**2-v8/4",
+   "(v8-2*v9+v0)/2+u9*v9**2-v9/4"
+  ],
+  "aux": [],
+  "tags": [
+   "autonomous",
+   "nearest-neighbor",
+   "polynomial3",
+   "dissipative"
+  ],
+  "h": "1/32",
+  "regime": "smooth local IVP",
+  "duplicate_group": "gray-scott-periodic",
+  "broad_domain": "chemistry and process engineering"
+ },
+ {
+  "id": "sine-gordon-periodic",
+  "domain": "elastic waves",
+  "subtype": "wave plus onsite nonlinear restoring force",
+  "source": "https://arxiv.org/abs/1506.02405",
+  "why": "Periodic discrete Klein\u2013Gordon wave with a sine onsite potential. Elastic nearest-neighbor linear part and local nonlinear pendula; no solitary-wave exactness assumed.",
+  "variables": [
+   "u0",
+   "u1",
+   "u2",
+   "u3",
+   "u4",
+   "u5",
+   "u6",
+   "u7",
+   "u8",
+   "u9",
+   "v0",
+   "v1",
+   "v2",
+   "v3",
+   "v4",
+   "v5",
+   "v6",
+   "v7",
+   "v8",
+   "v9"
+  ],
+  "x0": [
+   "-1/4",
+   "5/8",
+   "-1/8",
+   "3/4",
+   "0",
+   "7/8",
+   "1/8",
+   "-5/8",
+   "1/4",
+   "-1/2",
+   "5/8",
+   "-1/8",
+   "3/4",
+   "0",
+   "7/8",
+   "1/8",
+   "-5/8",
+   "1/4",
+   "-1/2",
+   "-1/4"
+  ],
+  "equations": [
+   "v0",
+   "v1",
+   "v2",
+   "v3",
+   "v4",
+   "v5",
+   "v6",
+   "v7",
+   "v8",
+   "v9",
+   "(u9-2*u0+u1)-sin(u0)",
+   "(u0-2*u1+u2)-sin(u1)",
+   "(u1-2*u2+u3)-sin(u2)",
+   "(u2-2*u3+u4)-sin(u3)",
+   "(u3-2*u4+u5)-sin(u4)",
+   "(u4-2*u5+u6)-sin(u5)",
+   "(u5-2*u6+u7)-sin(u6)",
+   "(u6-2*u7+u8)-sin(u7)",
+   "(u7-2*u8+u9)-sin(u8)",
+   "(u8-2*u9+u0)-sin(u9)"
+  ],
+  "aux": [],
+  "tags": [
+   "autonomous",
+   "nearest-neighbor",
+   "transcendental",
+   "Hamiltonian"
+  ],
+  "h": "1/32",
+  "regime": "smooth local IVP",
+  "duplicate_group": "sine-gordon-periodic",
+  "broad_domain": "structural mechanics"
+ },
+ {
+  "id": "kdv-periodic",
+  "domain": "dispersive waves",
+  "subtype": "quadratic transport and third derivative",
+  "source": "https://doi.org/10.1103/PhysRevLett.15.240",
+  "why": "Centered derivative on quadratic flux and centered third derivative on periodic grid. Mean conserving; dispersive real scalar rather than complex Schr\u00f6dinger.",
+  "variables": [
+   "u0",
+   "u1",
+   "u2",
+   "u3",
+   "u4",
+   "u5",
+   "u6",
+   "u7",
+   "u8",
+   "u9"
+  ],
+  "x0": [
+   "-1/4",
+   "5/8",
+   "-1/8",
+   "3/4",
+   "0",
+   "7/8",
+   "1/8",
+   "-5/8",
+   "1/4",
+   "-1/2"
+  ],
+  "equations": [
+   "-(u1**2-u9**2)/2-(u2-2*u1+2*u9-u8)/2",
+   "-(u2**2-u0**2)/2-(u3-2*u2+2*u0-u9)/2",
+   "-(u3**2-u1**2)/2-(u4-2*u3+2*u1-u0)/2",
+   "-(u4**2-u2**2)/2-(u5-2*u4+2*u2-u1)/2",
+   "-(u5**2-u3**2)/2-(u6-2*u5+2*u3-u2)/2",
+   "-(u6**2-u4**2)/2-(u7-2*u6+2*u4-u3)/2",
+   "-(u7**2-u5**2)/2-(u8-2*u7+2*u5-u4)/2",
+   "-(u8**2-u6**2)/2-(u9-2*u8+2*u6-u5)/2",
+   "-(u9**2-u7**2)/2-(u0-2*u9+2*u7-u6)/2",
+   "-(u0**2-u8**2)/2-(u1-2*u0+2*u8-u7)/2"
+  ],
+  "aux": [],
+  "tags": [
+   "autonomous",
+   "nearest-neighbor",
+   "polynomial2",
+   "conservative"
+  ],
+  "h": "1/32",
+  "regime": "smooth local IVP",
+  "duplicate_group": "kdv-periodic",
+  "broad_domain": "fluids and dispersive waves"
+ },
+ {
+  "id": "fput-beta-fixed",
+  "domain": "structural mechanics",
+  "subtype": "nonlinear nearest-neighbor elasticity",
+  "source": "https://www.osti.gov/biblio/4376203",
+  "why": "Fixed-end anharmonic Fermi\u2013Pasta\u2013Ulam chain. In contrast to on-site cubic reaction, the cubic spring law acts on neighboring *differences*.",
+  "variables": [
+   "u0",
+   "u1",
+   "u2",
+   "u3",
+   "u4",
+   "u5",
+   "u6",
+   "u7",
+   "u8",
+   "u9",
+   "v0",
+   "v1",
+   "v2",
+   "v3",
+   "v4",
+   "v5",
+   "v6",
+   "v7",
+   "v8",
+   "v9"
+  ],
+  "x0": [
+   "-1/4",
+   "5/8",
+   "-1/8",
+   "3/4",
+   "0",
+   "7/8",
+   "1/8",
+   "-5/8",
+   "1/4",
+   "-1/2",
+   "-1/8",
+   "3/4",
+   "0",
+   "7/8",
+   "1/8",
+   "-5/8",
+   "1/4",
+   "-1/2",
+   "-1/4",
+   "5/8"
+  ],
+  "equations": [
+   "v0",
+   "v1",
+   "v2",
+   "v3",
+   "v4",
+   "v5",
+   "v6",
+   "v7",
+   "v8",
+   "v9",
+   "(u1-u0)+(u1-u0)**3-(u0-0)-(u0-0)**3",
+   "(u2-u1)+(u2-u1)**3-(u1-u0)-(u1-u0)**3",
+   "(u3-u2)+(u3-u2)**3-(u2-u1)-(u2-u1)**3",
+   "(u4-u3)+(u4-u3)**3-(u3-u2)-(u3-u2)**3",
+   "(u5-u4)+(u5-u4)**3-(u4-u3)-(u4-u3)**3",
+   "(u6-u5)+(u6-u5)**3-(u5-u4)-(u5-u4)**3",
+   "(u7-u6)+(u7-u6)**3-(u6-u5)-(u6-u5)**3",
+   "(u8-u7)+(u8-u7)**3-(u7-u6)-(u7-u6)**3",
+   "(u9-u8)+(u9-u8)**3-(u8-u7)-(u8-u7)**3",
+   "(0-u9)+(0-u9)**3-(u9-u8)-(u9-u8)**3"
+  ],
+  "aux": [],
+  "tags": [
+   "autonomous",
+   "nearest-neighbor",
+   "polynomial3",
+   "Hamiltonian"
+  ],
+  "h": "1/32",
+  "regime": "smooth local IVP",
+  "duplicate_group": "fput-beta-fixed",
+  "broad_domain": "structural mechanics"
+ },
+ {
+  "id": "morris-lecar",
+  "domain": "electrical physiology",
+  "subtype": "voltage-dependent two-current membrane",
+  "source": "https://doi.org/10.1016/S0006-3495(81)84782-0",
+  "why": "Reduced voltage\u2013gate model with instantaneous voltage activation and a dynamic gate rather than scalar cubic approximation. Dimensionless constants for solver testing only.",
+  "variables": [
+   "v",
+   "w"
+  ],
+  "x0": [
+   "-1/4",
+   "1/2"
+  ],
+  "equations": [
+   "1/4-(v+1/2)/2-mi*(v-1)-w*(v+1)",
+   "(wi-w)*co/2"
+  ],
+  "aux": [
+   [
+    "mi",
+    "(1+tanh(2*v))/2"
+   ],
+   [
+    "wi",
+    "(1+tanh(v))/2"
+   ],
+   [
+    "co",
+    "cosh(v/2)"
+   ]
+  ],
+  "tags": [
+   "autonomous",
+   "transcendental"
+  ],
+  "h": "1/16",
+  "regime": "smooth local IVP",
+  "duplicate_group": "morris-lecar",
+  "broad_domain": "biology and physiology"
+ },
+ {
+  "id": "fitzhugh-nagumo",
+  "domain": "electrical physiology",
+  "subtype": "fast cubic activator with recovery",
+  "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1366333/",
+  "why": "Singularly perturbed cubic nullcline/slow recovery. Includes short smooth local data, no biological target. Compare against the actual voltage\u2013gate mechanism.",
+  "variables": [
+   "v",
+   "w"
+  ],
+  "x0": [
+   "-1/2",
+   "1/4"
+  ],
+  "equations": [
+   "v-v**3/3-w+1/2",
+   "(v+3/4-w/2)/8"
+  ],
+  "aux": [],
+  "tags": [
+   "autonomous",
+   "polynomial3",
+   "multiscale"
+  ],
+  "h": "1/16",
+  "regime": "smooth local IVP",
+  "duplicate_group": "fitzhugh-nagumo",
+  "broad_domain": "biology and physiology"
+ },
+ {
+  "id": "enzyme-substrate-complex",
+  "domain": "biochemical kinetics",
+  "subtype": "transient enzymatic complex",
+  "source": "https://doi.org/10.1042/bj0190338",
+  "why": "Normalized enzyme\u2013substrate transient with dynamic complex. Substrate quasi-steady reduction is not taken; enzyme conservation is eliminated.",
+  "variables": [
+   "s",
+   "c"
+  ],
+  "x0": [
+   "1",
+   "1/4"
+  ],
+  "equations": [
+   "-s*(1-c)+c/4",
+   "s*(1-c)-3*c/4"
+  ],
+  "aux": [],
+  "tags": [
+   "autonomous",
+   "polynomial2"
+  ],
+  "h": "1/16",
+  "regime": "smooth local IVP",
+  "duplicate_group": "enzyme-substrate-complex",
+  "broad_domain": "biology and physiology"
+ },
+ {
+  "id": "goldbeter-circadian",
+  "domain": "biological clocks",
+  "subtype": "feedback with phosphorylation and nuclear shuttling",
+  "source": "https://models.cellml.org/e/4d/goldbeter_1995.cellml/cellml_math",
+  "why": "Five-variable negative transcriptional feedback, saturable degradation, two phosphorylation states and nuclear transfer; normalized rates, no calibration or sequence design.",
+  "variables": [
+   "m",
+   "a",
+   "b",
+   "c",
+   "p"
+  ],
+  "x0": [
+   "3/4",
+   "1/2",
+   "1/4",
+   "1/2",
+   "1/4"
+  ],
+  "equations": [
+   "1/(1+p**4)-m/(1+m)",
+   "m-aa+bb",
+   "aa-bb-cc+dd",
+   "cc-dd-c/(1+c)-c/2+p/4",
+   "c/2-p/4"
+  ],
+  "aux": [
+   [
+    "aa",
+    "a/(1+a)"
+   ],
+   [
+    "bb",
+    "b/(1+b)/2"
+   ],
+   [
+    "cc",
+    "b/(1+b)"
+   ],
+   [
+    "dd",
+    "c/(1+c)/2"
+   ]
+  ],
+  "tags": [
+   "autonomous",
+   "rational"
+  ],
+  "h": "1/16",
+  "regime": "smooth local IVP",
+  "duplicate_group": "goldbeter-circadian",
+  "broad_domain": "biology and physiology"
+ },
+ {
+  "id": "brusselator",
+  "domain": "chemical dynamics",
+  "subtype": "autocatalytic homogeneous kinetics",
+  "source": "https://doi.org/10.1063/1.1668896",
+  "why": "Homogeneous nonequilibrium cubic oscillator; distinct from spatial two-field Gray\u2013Scott with different local stoichiometric flow.",
+  "variables": [
+   "u",
+   "v"
+  ],
+  "x0": [
+   "3/4",
+   "3/2"
+  ],
+  "equations": [
+   "1-3*u+u*u*v",
+   "2*u-u*u*v"
+  ],
+  "aux": [],
+  "tags": [
+   "autonomous",
+   "polynomial3"
+  ],
+  "h": "1/16",
+  "regime": "smooth local IVP",
+  "duplicate_group": "brusselator",
+  "broad_domain": "chemistry and process engineering"
+ },
+ {
+  "id": "ramanless-lossy-dimer",
+  "domain": "photonics",
+  "subtype": "coupled optical guides with Kerr nonlinearity",
+  "source": "https://opg.optica.org/josa/abstract.cfm?uri=josa-72-7-835",
+  "why": "Discrete nonlinear Schr\u00f6dinger two-guide dimer in real/imaginary coordinates; finite truncation of cubic-NLSE lattice class, tracked as application alias, not an extra structure.",
+  "variables": [
+   "a",
+   "b",
+   "c",
+   "d"
+  ],
+  "x0": [
+   "3/4",
+   "1/8",
+   "-1/4",
+   "1/2"
+  ],
+  "equations": [
+   "-d-(a*a+b*b)*b",
+   "c+(a*a+b*b)*a",
+   "-b-(c*c+d*d)*d",
+   "a+(c*c+d*d)*c"
+  ],
+  "aux": [],
+  "tags": [
+   "autonomous",
+   "polynomial3"
+  ],
+  "h": "1/16",
+  "regime": "smooth local IVP",
+  "duplicate_group": "cubic-nls-periodic",
+  "broad_domain": "optics and quantum dynamics"
+ }
+]

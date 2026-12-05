@@ -1,0 +1,53 @@
+completed/attempted 6300 6552
+fails by condition {'Kaps k=96': 120, 'HIRES early transient': 126, 'viscous Burgers N=32': 1, 'viscous Burgers N=64': 3, 'forced Riccati': 2}
+RHS models, domains, designs 11 11 21
+SIR dimensionless unit-control equal 312 comparisons
+fraction arithmetic > truncation (descriptive; balanced domain, fine longest grids) {11: 0.9982174688057041, 24: 0.7779720279720279, 53: 0.008741258741258742}
+5/all/all/trunc_final {'treeL1': 0.769, 'treeL2': 0.785, 'treeLinf': 0.818, 'relativeTreeLinf': 0.845, 'chainError': 0.845, 'branchedL2': 0.746}
+5/all/all/trunc_first {'treeL2': 0.811, 'relativeTreeLinf': 0.875, 'chainError': 0.875}
+5/all/all/inc_coeff {'sumB': 0.476, 'roundedConsistency{q}': 0.686, 'roundedOrder2{q}': 0.547}
+5/all/all/inc_arithmetic {'sumB': 0.548, 'absolutePathMajorant': 0.51}
+5/all/affine_autonomous/trunc_final {'treeL1': 0.902, 'treeL2': 0.923, 'treeLinf': 0.955, 'relativeTreeLinf': 0.997, 'chainError': 0.997, 'branchedL2': 0.871}
+5/all/affine_autonomous/trunc_first {'treeL2': 0.86, 'relativeTreeLinf': 0.965, 'chainError': 0.965}
+5/all/affine_autonomous/inc_coeff {'sumB': 0.44, 'roundedConsistency{q}': 0.545, 'roundedOrder2{q}': 0.535}
+5/all/affine_autonomous/inc_arithmetic {'sumB': 0.638, 'absolutePathMajorant': 0.668}
+5/all/nonlinear_autonomous/trunc_final {'treeL1': 0.817, 'treeL2': 0.831, 'treeLinf': 0.871, 'relativeTreeLinf': 0.905, 'chainError': 0.905, 'branchedL2': 0.792}
+5/all/nonlinear_autonomous/trunc_first {'treeL2': 0.892, 'relativeTreeLinf': 0.941, 'chainError': 0.941}
+5/all/nonlinear_autonomous/inc_coeff {'sumB': 0.455, 'roundedConsistency{q}': 0.811, 'roundedOrder2{q}': 0.47}
+5/all/nonlinear_autonomous/inc_arithmetic {'sumB': 0.581, 'absolutePathMajorant': 0.541}
+5/all/nonautonomous/trunc_final {'treeL1': 0.613, 'treeL2': 0.631, 'treeLinf': 0.65, 'relativeTreeLinf': 0.654, 'chainError': 0.654, 'branchedL2': 0.598}
+5/all/nonautonomous/trunc_first {'treeL2': 0.607, 'relativeTreeLinf': 0.691, 'chainError': 0.691}
+5/all/nonautonomous/inc_coeff {'sumB': 0.539, 'roundedConsistency{q}': 0.442, 'roundedOrder2{q}': 0.731}
+5/all/nonautonomous/inc_arithmetic {'sumB': 0.442, 'absolutePathMajorant': 0.383}
+5/published/all/trunc_final {'treeL1': 0.783, 'treeL2': 0.783, 'treeLinf': 0.807, 'relativeTreeLinf': 0.831, 'chainError': 0.831, 'branchedL2': 0.783}
+5/published/all/trunc_first {'treeL2': 0.818, 'relativeTreeLinf': 0.858, 'chainError': 0.858}
+5/published/all/inc_coeff {'sumB': 0.284, 'roundedConsistency{q}': 0.588, 'roundedOrder2{q}': 0.444}
+5/published/all/inc_arithmetic {'sumB': 0.456, 'absolutePathMajorant': 0.387}
+5/published/affine_autonomous/trunc_final {'treeL1': 0.952, 'treeL2': 0.952, 'treeLinf': 0.982, 'relativeTreeLinf': 0.994, 'chainError': 0.994, 'branchedL2': 0.952}
+5/published/affine_autonomous/trunc_first {'treeL2': 0.861, 'relativeTreeLinf': 0.939, 'chainError': 0.939}
+5/published/affine_autonomous/inc_coeff {'sumB': 0.249, 'roundedConsistency{q}': 0.356, 'roundedOrder2{q}': 0.473}
+5/published/affine_autonomous/inc_arithmetic {'sumB': 0.55, 'absolutePathMajorant': 0.661}
+5/published/nonlinear_autonomous/trunc_final {'treeL1': 0.84, 'treeL2': 0.84, 'treeLinf': 0.871, 'relativeTreeLinf': 0.906, 'chainError': 0.906, 'branchedL2': 0.84}
+5/published/nonlinear_autonomous/trunc_first {'treeL2': 0.902, 'relativeTreeLinf': 0.935, 'chainError': 0.935}
+5/published/nonlinear_autonomous/inc_coeff {'sumB': 0.229, 'roundedConsistency{q}': 0.739, 'roundedOrder2{q}': 0.349}
+5/published/nonlinear_autonomous/inc_arithmetic {'sumB': 0.513, 'absolutePathMajorant': 0.416}
+5/published/nonautonomous/trunc_final {'treeL1': 0.596, 'treeL2': 0.596, 'treeLinf': 0.598, 'relativeTreeLinf': 0.602, 'chainError': 0.602, 'branchedL2': 0.596}
+5/published/nonautonomous/trunc_first {'treeL2': 0.606, 'relativeTreeLinf': 0.651, 'chainError': 0.651}
+5/published/nonautonomous/inc_coeff {'sumB': 0.424, 'roundedConsistency{q}': 0.313, 'roundedOrder2{q}': 0.657}
+5/published/nonautonomous/inc_arithmetic {'sumB': 0.292, 'absolutePathMajorant': 0.228}
+6/all/all/trunc_final {'treeL1': 0.239, 'treeL2': 0.408, 'treeLinf': 0.417, 'relativeTreeLinf': 0.655, 'chainError': 0.62, 'branchedL2': 0.293}
+6/all/all/trunc_first {'treeL2': 0.384, 'relativeTreeLinf': 0.74, 'chainError': 0.74}
+6/all/all/inc_coeff {'sumB': 0.829, 'roundedConsistency{q}': 0.958, 'roundedOrder2{q}': 0.881}
+6/all/all/inc_arithmetic {'sumB': 0.632, 'absolutePathMajorant': 0.387}
+6/published/all/trunc_final {'treeL1': 0.576, 'treeL2': 0.383, 'treeLinf': 0.427, 'relativeTreeLinf': 0.616, 'chainError': 0.616, 'branchedL2': 0.383}
+6/published/all/trunc_first {'treeL2': 0.417, 'relativeTreeLinf': 0.749, 'chainError': 0.749}
+6/published/all/inc_coeff {'sumB': 0.431, 'roundedConsistency{q}': 0.9, 'roundedOrder2{q}': 0.827}
+6/published/all/inc_arithmetic {'sumB': 0.383, 'absolutePathMajorant': 0.018}
+7/all/all/trunc_final {'treeL1': 0.573, 'treeL2': 0.727, 'treeLinf': 0.727, 'relativeTreeLinf': 0.636, 'chainError': 0.636, 'branchedL2': 0.573}
+7/all/all/trunc_first {'treeL2': 0.709, 'relativeTreeLinf': 0.709, 'chainError': 0.709}
+7/all/all/inc_coeff {'sumB': 0.632, 'roundedConsistency{q}': 0.855, 'roundedOrder2{q}': 0.4}
+7/all/all/inc_arithmetic {'sumB': 0.791, 'absolutePathMajorant': 0.455}
+8/all/all/trunc_final {'treeL1': -0.018, 'treeL2': -0.018, 'treeLinf': 0.3, 'relativeTreeLinf': 0.327, 'chainError': 0.164, 'branchedL2': -0.018}
+8/all/all/trunc_first {'treeL2': -0.255, 'relativeTreeLinf': 0.482, 'chainError': 0.473}
+8/all/all/inc_coeff {'sumB': 0.848, 'roundedConsistency{q}': 0.873, 'roundedOrder2{q}': 0.545}
+8/all/all/inc_arithmetic {'sumB': 0.92, 'absolutePathMajorant': 0.373}

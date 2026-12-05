@@ -1,0 +1,4 @@
+full finite-characteristic inlet resultants verified; no vertical clock factor
+all 85 coefficients of both projective image polynomials certified on 12997 regular fibres; z degrees [3406, 3429] common denominators 1776 and 1806
+zero-section intersection degree 1890; precisely 251 distinct geometric residues, 20 finite fields including degree 218
+all original guarded fibres empty, including the three anomalous quintic-scale fields covering seven z residues; no endpoint-unit assumption

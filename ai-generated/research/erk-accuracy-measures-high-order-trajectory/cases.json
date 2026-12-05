@@ -1,0 +1,633 @@
+[
+ {
+  "key": "Kepler v=3/4",
+  "model": "kepler",
+  "domain": "celestial mechanics",
+  "y0": [
+   "1",
+   "0",
+   "0",
+   "3/4"
+  ],
+  "base_h": "1/8",
+  "times": [
+   2,
+   12
+  ],
+  "dim": 4,
+  "state_degree": null,
+  "autonomous": true,
+  "augmented_affine": false,
+  "dynamics": "conservative regular",
+  "stiffness": "nonstiff",
+  "structure": "Hamiltonian, phase and invariants",
+  "source": "DETEST D-family equations; dyadic initial orbits",
+  "v": "3/4"
+ },
+ {
+  "key": "Kepler v=5/4",
+  "model": "kepler",
+  "domain": "celestial mechanics",
+  "y0": [
+   "1",
+   "0",
+   "0",
+   "5/4"
+  ],
+  "base_h": "1/8",
+  "times": [
+   2,
+   12
+  ],
+  "dim": 4,
+  "state_degree": null,
+  "autonomous": true,
+  "augmented_affine": false,
+  "dynamics": "conservative regular",
+  "stiffness": "nonstiff",
+  "structure": "Hamiltonian, phase and invariants",
+  "source": "DETEST D-family equations; dyadic initial orbits",
+  "v": "5/4"
+ },
+ {
+  "key": "Euler top m=1/4",
+  "model": "top",
+  "domain": "rigid-body mechanics",
+  "y0": [
+   "0",
+   "1",
+   "1"
+  ],
+  "base_h": "1/4",
+  "times": [
+   2,
+   8
+  ],
+  "dim": 3,
+  "state_degree": 2,
+  "autonomous": true,
+  "augmented_affine": false,
+  "dynamics": "conservative regular",
+  "stiffness": "nonstiff",
+  "structure": "two quadratic invariants; variable proximity to separatrix",
+  "source": "Jacobi normalized Euler equations",
+  "m": "1/4"
+ },
+ {
+  "key": "Euler top m=15/16",
+  "model": "top",
+  "domain": "rigid-body mechanics",
+  "y0": [
+   "0",
+   "1",
+   "1"
+  ],
+  "base_h": "1/4",
+  "times": [
+   2,
+   8
+  ],
+  "dim": 3,
+  "state_degree": 2,
+  "autonomous": true,
+  "augmented_affine": false,
+  "dynamics": "conservative regular",
+  "stiffness": "nonstiff",
+  "structure": "two quadratic invariants; variable proximity to separatrix",
+  "source": "Jacobi normalized Euler equations",
+  "m": "15/16"
+ },
+ {
+  "key": "Kaps k=4",
+  "model": "kaps",
+  "domain": "stiff relaxation",
+  "y0": [
+   "1",
+   "1"
+  ],
+  "base_h": "1/16",
+  "times": [
+   1,
+   4
+  ],
+  "dim": 2,
+  "state_degree": 2,
+  "autonomous": true,
+  "augmented_affine": false,
+  "dynamics": "dissipative regular",
+  "stiffness": "mild",
+  "structure": "nonlinear invariant slow manifold; fast transverse mode",
+  "source": "Kaps-family manufactured stiff problem",
+  "rate": 4,
+  "stress": false
+ },
+ {
+  "key": "Kaps k=32",
+  "model": "kaps",
+  "domain": "stiff relaxation",
+  "y0": [
+   "1",
+   "1"
+  ],
+  "base_h": "1/16",
+  "times": [
+   1,
+   4
+  ],
+  "dim": 2,
+  "state_degree": 2,
+  "autonomous": true,
+  "augmented_affine": false,
+  "dynamics": "dissipative regular",
+  "stiffness": "stiff",
+  "structure": "nonlinear invariant slow manifold; fast transverse mode",
+  "source": "Kaps-family manufactured stiff problem",
+  "rate": 32,
+  "stress": false
+ },
+ {
+  "key": "Kaps k=96",
+  "model": "kaps",
+  "domain": "stiff relaxation",
+  "y0": [
+   "1",
+   "1"
+  ],
+  "base_h": "1/16",
+  "times": [
+   1,
+   4
+  ],
+  "dim": 2,
+  "state_degree": 2,
+  "autonomous": true,
+  "augmented_affine": false,
+  "dynamics": "dissipative regular",
+  "stiffness": "stiff",
+  "structure": "nonlinear invariant slow manifold; fast transverse mode",
+  "source": "Kaps-family manufactured stiff problem",
+  "rate": 96,
+  "stress": true
+ },
+ {
+  "key": "Lorenz (1, 1, 1)",
+  "model": "lorenz",
+  "domain": "atmospheric dynamics",
+  "y0": [
+   "1",
+   "1",
+   "1"
+  ],
+  "base_h": "1/32",
+  "times": [
+   1,
+   4
+  ],
+  "dim": 3,
+  "state_degree": 2,
+  "autonomous": true,
+  "augmented_affine": false,
+  "dynamics": "dissipative chaotic-parameter regime",
+  "stiffness": "nonstiff",
+  "structure": "sensitive trajectories; finite horizons",
+  "source": "Lorenz 1963; classical parameters"
+ },
+ {
+  "key": "Lorenz (-8, 8, 27)",
+  "model": "lorenz",
+  "domain": "atmospheric dynamics",
+  "y0": [
+   "-8",
+   "8",
+   "27"
+  ],
+  "base_h": "1/32",
+  "times": [
+   1,
+   4
+  ],
+  "dim": 3,
+  "state_degree": 2,
+  "autonomous": true,
+  "augmented_affine": false,
+  "dynamics": "dissipative chaotic-parameter regime",
+  "stiffness": "nonstiff",
+  "structure": "sensitive trajectories; finite horizons",
+  "source": "Lorenz 1963; classical parameters"
+ },
+ {
+  "key": "SIR physical",
+  "model": "sir",
+  "domain": "population dynamics",
+  "y0": [
+   "31/32",
+   "1/32",
+   "0"
+  ],
+  "base_h": "1/4",
+  "times": [
+   1,
+   6
+  ],
+  "dim": 3,
+  "state_degree": 2,
+  "autonomous": true,
+  "augmented_affine": false,
+  "dynamics": "conserved population, irreversible",
+  "stiffness": "nonstiff",
+  "structure": "positive simplex; binary component-unit change",
+  "source": "closed SIR; control transformations",
+  "scale": [
+   "1",
+   "1",
+   "1"
+  ]
+ },
+ {
+  "key": "SIR unit-scaled",
+  "model": "sir",
+  "domain": "population dynamics",
+  "y0": [
+   "992",
+   "1/32768",
+   "0"
+  ],
+  "base_h": "1/4",
+  "times": [
+   1,
+   6
+  ],
+  "dim": 3,
+  "state_degree": 2,
+  "autonomous": true,
+  "augmented_affine": false,
+  "dynamics": "conserved population, irreversible",
+  "stiffness": "nonstiff",
+  "structure": "positive simplex; binary component-unit change",
+  "source": "closed SIR; control transformations",
+  "scale": [
+   "1024",
+   "1/1024",
+   "1"
+  ]
+ },
+ {
+  "key": "HIRES early transient",
+  "model": "hires",
+  "domain": "plant physiology",
+  "y0": [
+   "1",
+   "0",
+   "0",
+   "0",
+   "0",
+   "0",
+   "0",
+   "57/10000"
+  ],
+  "base_h": "1/16",
+  "times": [
+   1,
+   4
+  ],
+  "dim": 8,
+  "state_degree": 2,
+  "autonomous": true,
+  "augmented_affine": false,
+  "dynamics": "driven dissipative",
+  "stiffness": "stiff model; early window",
+  "structure": "eight-species nonlinear reaction; mixed scales",
+  "source": "CWI/Bari test set HIRES; canonical initial data, truncated interval"
+ },
+ {
+  "key": "viscous Burgers N=32",
+  "model": "burgers",
+  "domain": "fluid transport",
+  "y0": [
+   "1/4",
+   "11/32",
+   "7/16",
+   "17/32",
+   "5/8",
+   "23/32",
+   "13/16",
+   "29/32",
+   "1",
+   "33/32",
+   "17/16",
+   "35/32",
+   "9/8",
+   "37/32",
+   "19/16",
+   "39/32",
+   "5/4",
+   "39/32",
+   "19/16",
+   "37/32",
+   "9/8",
+   "35/32",
+   "17/16",
+   "33/32",
+   "1",
+   "29/32",
+   "13/16",
+   "23/32",
+   "5/8",
+   "17/32",
+   "7/16",
+   "11/32"
+  ],
+  "base_h": "1/16",
+  "times": [
+   0.25,
+   1
+  ],
+  "dim": 32,
+  "state_degree": 2,
+  "autonomous": true,
+  "augmented_affine": false,
+  "dynamics": "conserved mass; viscous smoothing",
+  "stiffness": "diffusive grid-dependent",
+  "structure": "periodic nonlinear flux; spatial coupling",
+  "source": "method of lines, unit interval, viscosity 1/512",
+  "n": 32
+ },
+ {
+  "key": "viscous Burgers N=64",
+  "model": "burgers",
+  "domain": "fluid transport",
+  "y0": [
+   "1/4",
+   "19/64",
+   "11/32",
+   "25/64",
+   "7/16",
+   "31/64",
+   "17/32",
+   "37/64",
+   "5/8",
+   "43/64",
+   "23/32",
+   "49/64",
+   "13/16",
+   "55/64",
+   "29/32",
+   "61/64",
+   "1",
+   "65/64",
+   "33/32",
+   "67/64",
+   "17/16",
+   "69/64",
+   "35/32",
+   "71/64",
+   "9/8",
+   "73/64",
+   "37/32",
+   "75/64",
+   "19/16",
+   "77/64",
+   "39/32",
+   "79/64",
+   "5/4",
+   "79/64",
+   "39/32",
+   "77/64",
+   "19/16",
+   "75/64",
+   "37/32",
+   "73/64",
+   "9/8",
+   "71/64",
+   "35/32",
+   "69/64",
+   "17/16",
+   "67/64",
+   "33/32",
+   "65/64",
+   "1",
+   "61/64",
+   "29/32",
+   "55/64",
+   "13/16",
+   "49/64",
+   "23/32",
+   "43/64",
+   "5/8",
+   "37/64",
+   "17/32",
+   "31/64",
+   "7/16",
+   "25/64",
+   "11/32",
+   "19/64"
+  ],
+  "base_h": "1/32",
+  "times": [
+   0.25,
+   1
+  ],
+  "dim": 64,
+  "state_degree": 2,
+  "autonomous": true,
+  "augmented_affine": false,
+  "dynamics": "conserved mass; viscous smoothing",
+  "stiffness": "diffusive grid-dependent",
+  "structure": "periodic nonlinear flux; spatial coupling",
+  "source": "method of lines, unit interval, viscosity 1/512",
+  "n": 64
+ },
+ {
+  "key": "compartment cascade N=12",
+  "model": "cascade",
+  "domain": "compartment transport",
+  "y0": [
+   "1",
+   "0",
+   "0",
+   "0",
+   "0",
+   "0",
+   "0",
+   "0",
+   "0",
+   "0",
+   "0",
+   "0"
+  ],
+  "base_h": "1/4",
+  "times": [
+   1,
+   6
+  ],
+  "dim": 12,
+  "state_degree": 1,
+  "autonomous": true,
+  "augmented_affine": true,
+  "dynamics": "conserved mass; transient",
+  "stiffness": "nonstiff",
+  "structure": "nonnormal defective Jordan chain; absorbing final compartment",
+  "source": "Poisson compartment chain",
+  "n": 12
+ },
+ {
+  "key": "compartment cascade N=24",
+  "model": "cascade",
+  "domain": "compartment transport",
+  "y0": [
+   "1",
+   "0",
+   "0",
+   "0",
+   "0",
+   "0",
+   "0",
+   "0",
+   "0",
+   "0",
+   "0",
+   "0",
+   "0",
+   "0",
+   "0",
+   "0",
+   "0",
+   "0",
+   "0",
+   "0",
+   "0",
+   "0",
+   "0",
+   "0"
+  ],
+  "base_h": "1/4",
+  "times": [
+   1,
+   6
+  ],
+  "dim": 24,
+  "state_degree": 1,
+  "autonomous": true,
+  "augmented_affine": true,
+  "dynamics": "conserved mass; transient",
+  "stiffness": "nonstiff",
+  "structure": "nonnormal defective Jordan chain; absorbing final compartment",
+  "source": "Poisson compartment chain",
+  "n": 24
+ },
+ {
+  "key": "DETEST A3 phase=0",
+  "model": "a3",
+  "domain": "periodic modulation",
+  "y0": [
+   "1"
+  ],
+  "base_h": "1/4",
+  "times": [
+   2,
+   12
+  ],
+  "dim": 1,
+  "state_degree": 1,
+  "autonomous": false,
+  "augmented_affine": false,
+  "dynamics": "regular time-dependent growth/decay",
+  "stiffness": "nonstiff",
+  "structure": "linear in state but nonlinear after clock augmentation",
+  "source": "Enright\u2013Pryce DETEST A3 (phase zero canonical, horizons modified)",
+  "phase": "0"
+ },
+ {
+  "key": "DETEST A3 phase=1/2",
+  "model": "a3",
+  "domain": "periodic modulation",
+  "y0": [
+   "1"
+  ],
+  "base_h": "1/4",
+  "times": [
+   2,
+   12
+  ],
+  "dim": 1,
+  "state_degree": 1,
+  "autonomous": false,
+  "augmented_affine": false,
+  "dynamics": "regular time-dependent growth/decay",
+  "stiffness": "nonstiff",
+  "structure": "linear in state but nonlinear after clock augmentation",
+  "source": "Enright\u2013Pryce DETEST A3 (phase zero canonical, horizons modified)",
+  "phase": "1/2"
+ },
+ {
+  "key": "forced Riccati",
+  "model": "riccati",
+  "domain": "forced regulation",
+  "y0": [
+   "1"
+  ],
+  "base_h": "1/4",
+  "times": [
+   1,
+   6
+  ],
+  "dim": 1,
+  "state_degree": 2,
+  "autonomous": false,
+  "augmented_affine": false,
+  "dynamics": "forced regular",
+  "stiffness": "nonstiff",
+  "structure": "time-dependent nonlinear control; analytic manufactured reference",
+  "source": "manufactured progress from equilibrium"
+ },
+ {
+  "key": "Prothero-Robinson k=32",
+  "model": "pr",
+  "domain": "stiff tracking",
+  "y0": [
+   "1"
+  ],
+  "base_h": "1/16",
+  "times": [
+   1,
+   4
+  ],
+  "dim": 1,
+  "state_degree": 1,
+  "autonomous": false,
+  "augmented_affine": false,
+  "dynamics": "forced dissipative",
+  "stiffness": "stiff",
+  "structure": "exact oscillatory solution with fast transverse decay",
+  "source": "Prothero\u2013Robinson; chosen cos(t)",
+  "rate": 32
+ },
+ {
+  "key": "HIRES resolved repeat",
+  "model": "hires",
+  "domain": "plant physiology",
+  "y0": [
+   "1",
+   "0",
+   "0",
+   "0",
+   "0",
+   "0",
+   "0",
+   "57/10000"
+  ],
+  "base_h": "1/64",
+  "times": [
+   1,
+   4
+  ],
+  "dim": 8,
+  "state_degree": 2,
+  "autonomous": true,
+  "augmented_affine": false,
+  "dynamics": "driven dissipative",
+  "stiffness": "stiff model; early window",
+  "structure": "eight-species nonlinear reaction; mixed scales",
+  "source": "CWI/Bari test set HIRES; canonical initial data, truncated interval"
+ }
+]

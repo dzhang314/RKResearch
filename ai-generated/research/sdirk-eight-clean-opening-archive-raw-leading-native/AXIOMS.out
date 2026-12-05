@@ -1,0 +1,16 @@
+'RKResearch.Certified.PolynomialCapRead.shifted_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.PolynomialCapRead.detTwo_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.PolynomialCapRead.polar_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.PolynomialCapRead.corners_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.PolynomialCapRead.strictForm_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.PolynomialCapRead.mixedForm_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.PolynomialCapRead.segre_det_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_bilinear_rows_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_deleted_columns_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_raw_cofactors_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

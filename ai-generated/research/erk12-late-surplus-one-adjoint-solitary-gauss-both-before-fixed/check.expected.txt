@@ -1,0 +1,2 @@
+All 144 assignments checked at every irreducible factor of the genuine pole quadratic (288 roots with degree counted).
+Every two-row, transfer, clock, and interpolation denominator is a unit in every retained residue field; every original fifth-defect moment is nonzero.

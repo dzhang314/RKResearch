@@ -1,0 +1,2 @@
+(3, 0) fresh exact reference and 180 trajectory rows reproduced
+(47, 1) fresh exact reference and 144 trajectory rows reproduced

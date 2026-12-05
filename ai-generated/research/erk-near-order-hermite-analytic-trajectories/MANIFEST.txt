@@ -1,0 +1,13 @@
+README.md
+trajectory.py
+analyze.py
+replay_selected.py
+reproduce.sh
+environment.txt
+INPUTS.sha256
+reference-trajectories.json.gz
+trajectory-cells.json.gz
+summary.json.gz
+analysis.txt
+selected-replay.txt
+MANIFEST.txt

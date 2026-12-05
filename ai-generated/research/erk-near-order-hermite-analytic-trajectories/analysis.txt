@@ -1,0 +1,141 @@
+COUNTS {"basePairs": 2816, "domains": {"abstract compartment mathematics": 1, "biological clocks": 1, "chemical and thermal process engineering": 3, "circuits and electromechanics": 1, "computational mathematics": 2, "ecology": 4, "elastic waves": 1, "electrical physiology": 1, "fluid dynamics": 1, "materials": 1, "mathematical economics": 1, "network dynamics": 1, "optics and quantum dynamics": 1, "stellar structure": 1, "structural mechanics": 2}, "finePairs": 352, "longPairs": 144, "models": 22, "pairs": 3312, "rationalOnlyModels": 12, "references": 44, "requestedCheckpoints": 2176, "resolvedPairs": 3312, "rows": 6624, "states": 44, "statuses": {"ok": 6624}, "validCheckpoints": 2176}
+REFERENCE {"incomplete": [], "multirefinements": [{"attempts": [{"coarseCompleted": 128, "coarseGuard": null, "coarseSub": 2, "fineCompleted": 128, "fineGuard": null, "fineSub": 4, "valid": 10}, {"coarseCompleted": 128, "coarseGuard": null, "coarseSub": 4, "fineCompleted": 128, "fineGuard": null, "fineSub": 8, "valid": 14}, {"coarseCompleted": 128, "coarseGuard": null, "coarseSub": 8, "fineCompleted": 128, "fineGuard": null, "fineSub": 16, "valid": 98}, {"coarseCompleted": 128, "coarseGuard": null, "coarseSub": 16, "fineCompleted": 128, "fineGuard": null, "fineSub": 32, "valid": 128}], "model": 6, "state": 0}, {"attempts": [{"coarseCompleted": 32, "coarseGuard": null, "coarseSub": 2, "fineCompleted": 32, "fineGuard": null, "fineSub": 4, "valid": 8}, {"coarseCompleted": 32, "coarseGuard": null, "coarseSub": 4, "fineCompleted": 32, "fineGuard": null, "fineSub": 8, "valid": 12}, {"coarseCompleted": 32, "coarseGuard": null, "coarseSub": 8, "fineCompleted": 32, "fineGuard": null, "fineSub": 16, "valid": 32}], "model": 6, "state": 1}], "normalizedFloor": {"maximum": -216.4966483902724, "median": -351.2584550145137, "minimum": -399.3840510981476, "n": 2176}, "smallestResolutionMargin": 137.22604295244616, "substepCounts": {"4": 42, "16": 1, "32": 1}}
+8H q24 0.000 bits (88/352 wins), peak 0.000 (82/352), scalar 0.822, primitive 4.0
+8H q24 p8 0.000 bits (25/88 wins), peak 0.000 (22/88), scalar 0.803, primitive 4.0
+8H q24 p9 0.000 bits (22/88 wins), peak -0.086 (23/88), scalar 0.872, primitive 3.0
+8H q24 p12 0.000 bits (20/88 wins), peak 0.000 (16/88), scalar 0.815, primitive 4.0
+8H q24 p16 0.000 bits (21/88 wins), peak 0.000 (21/88), scalar 0.817, primitive 4.0
+8H q53 0.006 bits (177/352 wins), peak 0.000 (173/352), scalar 0.822, primitive 4.0
+8H q53 p8 1.326 bits (62/88 wins), peak 1.385 (60/88), scalar 0.803, primitive 4.0
+8H q53 p9 0.769 bits (55/88 wins), peak 0.686 (56/88), scalar 0.872, primitive 3.0
+8H q53 p12 0.000 bits (32/88 wins), peak 0.000 (31/88), scalar 0.815, primitive 4.0
+8H q53 p16 0.000 bits (28/88 wins), peak 0.000 (26/88), scalar 0.817, primitive 4.0
+8H q113 5.833 bits (336/352 wins), peak 5.966 (335/352), scalar 0.822, primitive 4.0
+8H q113 p8 2.584 bits (84/88 wins), peak 2.672 (84/88), scalar 0.803, primitive 4.0
+8H q113 p9 6.335 bits (88/88 wins), peak 6.460 (88/88), scalar 0.872, primitive 3.0
+8H q113 p12 6.546 bits (88/88 wins), peak 6.674 (88/88), scalar 0.815, primitive 4.0
+8H q113 p16 8.753 bits (76/88 wins), peak 9.004 (75/88), scalar 0.817, primitive 4.0
+8H q320 6.460 bits (348/352 wins), peak 6.478 (348/352), scalar 0.822, primitive 4.0
+8H q320 p8 2.584 bits (84/88 wins), peak 2.672 (84/88), scalar 0.803, primitive 4.0
+8H q320 p9 6.335 bits (88/88 wins), peak 6.460 (88/88), scalar 0.872, primitive 3.0
+8H q320 p12 6.546 bits (88/88 wins), peak 6.674 (88/88), scalar 0.815, primitive 4.0
+8H q320 p16 9.649 bits (88/88 wins), peak 9.779 (88/88), scalar 0.817, primitive 4.0
+32H q24 0.000 bits (110/352 wins), peak 0.000 (98/352), scalar 0.822, primitive 4.0
+32H q24 p8 0.000 bits (26/88 wins), peak 0.000 (24/88), scalar 0.803, primitive 4.0
+32H q24 p9 -0.084 bits (28/88 wins), peak -0.134 (25/88), scalar 0.872, primitive 3.0
+32H q24 p12 0.000 bits (25/88 wins), peak 0.000 (23/88), scalar 0.815, primitive 4.0
+32H q24 p16 0.000 bits (31/88 wins), peak 0.000 (26/88), scalar 0.817, primitive 4.0
+32H q53 0.012 bits (177/352 wins), peak 0.150 (200/352), scalar 0.822, primitive 4.0
+32H q53 p8 1.334 bits (61/88 wins), peak 1.062 (64/88), scalar 0.803, primitive 4.0
+32H q53 p9 0.375 bits (57/88 wins), peak 0.589 (67/88), scalar 0.872, primitive 3.0
+32H q53 p12 0.000 bits (30/88 wins), peak 0.000 (34/88), scalar 0.815, primitive 4.0
+32H q53 p16 0.000 bits (29/88 wins), peak 0.000 (35/88), scalar 0.817, primitive 4.0
+32H q113 5.049 bits (336/352 wins), peak 6.138 (340/352), scalar 0.822, primitive 4.0
+32H q113 p8 2.338 bits (84/88 wins), peak 2.458 (84/88), scalar 0.803, primitive 4.0
+32H q113 p9 5.008 bits (85/88 wins), peak 6.438 (88/88), scalar 0.872, primitive 3.0
+32H q113 p12 6.227 bits (86/88 wins), peak 6.763 (88/88), scalar 0.815, primitive 4.0
+32H q113 p16 7.802 bits (81/88 wins), peak 8.404 (80/88), scalar 0.817, primitive 4.0
+32H q320 5.224 bits (343/352 wins), peak 6.391 (348/352), scalar 0.822, primitive 4.0
+32H q320 p8 2.338 bits (84/88 wins), peak 2.458 (84/88), scalar 0.803, primitive 4.0
+32H q320 p9 5.008 bits (85/88 wins), peak 6.438 (88/88), scalar 0.872, primitive 3.0
+32H q320 p12 6.227 bits (86/88 wins), peak 6.763 (88/88), scalar 0.815, primitive 4.0
+32H q320 p16 9.176 bits (88/88 wins), peak 9.578 (88/88), scalar 0.817, primitive 4.0
+128H q53 0.000 bits (19/48 wins), peak 0.027 (25/48), scalar 0.706, primitive 4.0
+128H q53 p8 0.597 bits (9/16 wins), peak 1.061 (11/16), scalar 0.698, primitive 4.0
+128H q53 p12 -0.080 bits (6/16 wins), peak 0.000 (7/16), scalar 0.710, primitive 4.0
+128H q53 p16 -0.227 bits (4/16 wins), peak -0.110 (7/16), scalar 0.715, primitive 4.0
+128H q113 3.721 bits (38/48 wins), peak 4.978 (45/48), scalar 0.706, primitive 4.0
+128H q113 p8 0.713 bits (11/16 wins), peak 1.458 (15/16), scalar 0.698, primitive 4.0
+128H q113 p12 4.239 bits (14/16 wins), peak 5.318 (16/16), scalar 0.710, primitive 4.0
+128H q113 p16 5.685 bits (13/16 wins), peak 7.118 (14/16), scalar 0.715, primitive 4.0
+128H q320 4.238 bits (39/48 wins), peak 5.486 (47/48), scalar 0.706, primitive 4.0
+128H q320 p8 0.713 bits (11/16 wins), peak 1.458 (15/16), scalar 0.698, primitive 4.0
+128H q320 p12 4.238 bits (14/16 wins), peak 5.318 (16/16), scalar 0.710, primitive 4.0
+128H q320 p16 6.956 bits (14/16 wins), peak 8.200 (16/16), scalar 0.715, primitive 4.0
+HIGH PRECISION STEP REFINEMENT, endpoint/peak observed order (median; endpoint within one of p)
+8H q320 p8 div1->2 H 8.008/8.008 44 44
+8H q320 p8 div1->2 T 8.064/8.052 44 44
+8H q320 p8 div2->4 H 8.005/8.005 44 44
+8H q320 p8 div2->4 T 8.027/8.027 44 44
+8H q320 p9 div1->2 H 9.030/9.030 44 44
+8H q320 p9 div1->2 T 9.046/9.065 44 44
+8H q320 p12 div1->2 H 12.004/12.004 44 44
+8H q320 p12 div1->2 T 12.097/12.091 44 44
+8H q320 p12 div2->4 H 12.000/12.001 44 44
+8H q320 p12 div2->4 T 12.049/12.046 44 44
+8H q320 p16 div1->2 H 15.992/16.003 44 44
+8H q320 p16 div1->2 T 16.096/16.086 42 44
+32H q320 p8 div1->2 H 8.015/8.026 42 44
+32H q320 p8 div1->2 T 8.043/8.051 42 44
+32H q320 p8 div2->4 H 8.008/8.010 42 44
+32H q320 p8 div2->4 T 8.020/8.028 44 44
+32H q320 p9 div1->2 H 9.022/9.031 42 44
+32H q320 p9 div1->2 T 9.080/9.063 42 44
+32H q320 p12 div1->2 H 12.008/12.008 42 44
+32H q320 p12 div1->2 T 12.089/12.092 42 44
+32H q320 p12 div2->4 H 12.003/12.006 42 44
+32H q320 p12 div2->4 T 12.047/12.042 44 44
+32H q320 p16 div1->2 H 16.009/16.009 42 44
+32H q320 p16 div1->2 T 16.160/16.104 42 44
+128H q320 p8 div1->2 H 8.024/8.015 8 8
+128H q320 p8 div1->2 T 8.013/8.005 7 8
+128H q320 p12 div1->2 H 12.011/12.013 8 8
+128H q320 p12 div1->2 T 12.033/12.042 7 8
+128H q320 p16 div1->2 H 16.032/16.033 7 8
+128H q320 p16 div1->2 T 16.044/16.047 8 8
+PER MODEL q320
+cart-pole 8H q320: 7.418 (16/16); 32H q320: 4.131 (16/16)
+mathieu-parametric 8H q320: 4.758 (16/16); 32H q320: 4.200 (16/16); 128H q320: 3.721 (6/6)
+point-vortex-plane 8H q320: 4.048 (12/16); 32H q320: -0.006 (7/16); 128H q320: 6.773 (5/6)
+fene-p-homogeneous-shear 8H q320: 8.598 (16/16); 32H q320: 7.422 (16/16)
+arrhenius-stirred-tank 8H q320: 5.585 (16/16); 32H q320: 4.796 (16/16)
+binary-tray-transport 8H q320: 10.097 (16/16); 32H q320: 10.431 (16/16)
+two-interacting-gravity-tanks 8H q320: 8.414 (16/16); 32H q320: 8.220 (16/16)
+shockley-rlc-branch 8H q320: 3.600 (16/16); 32H q320: 3.860 (16/16); 128H q320: 4.282 (6/6)
+su-boyd-candes 8H q320: 9.304 (16/16); 32H q320: 9.853 (16/16)
+continuous-newton 8H q320: 6.657 (16/16); 32H q320: 4.117 (16/16); 128H q320: 4.189 (4/6)
+lane-emden3-mass 8H q320: 8.437 (16/16); 32H q320: 8.805 (16/16)
+rosenzweig-macarthur 8H q320: 5.292 (16/16); 32H q320: 7.861 (16/16); 128H q320: -2.183 (0/6)
+hastings-powell 8H q320: 6.917 (16/16); 32H q320: 5.494 (16/16)
+droop-quota 8H q320: 1.073 (16/16); 32H q320: 2.057 (16/16)
+juvenile-adult-recruitment 8H q320: 7.382 (16/16); 32H q320: 6.666 (16/16)
+transit-saturating-recirculation 8H q320: 5.807 (16/16); 32H q320: 6.062 (16/16)
+driven-optical-bloch 8H q320: 4.495 (16/16); 32H q320: 2.778 (16/16); 128H q320: 3.230 (6/6)
+ramsey-optimal-growth 8H q320: 4.157 (16/16); 32H q320: 5.795 (16/16)
+phase-coupled-ring 8H q320: 9.357 (16/16); 32H q320: 9.914 (16/16); 128H q320: 9.921 (6/6)
+sine-gordon-periodic 8H q320: 4.709 (16/16); 32H q320: 3.625 (16/16); 128H q320: 4.707 (6/6)
+morris-lecar 8H q320: 6.507 (16/16); 32H q320: 5.907 (16/16)
+goldbeter-circadian 8H q320: 7.409 (16/16); 32H q320: 6.000 (16/16)
+FINITE PRECISION VS q320
+8H q24 p8 H 25.952, T 23.908, 17 2 of 88
+8H q24 p9 H 36.304, T 29.566, 41 0 of 88
+8H q24 p12 H 51.780, T 46.299, 28 0 of 88
+8H q24 p16 H 77.380, T 68.407, 31 0 of 88
+8H q53 p8 H 0.047, T 0.000, 7 0 of 88
+8H q53 p9 H 7.177, T 0.897, 14 0 of 88
+8H q53 p12 H 22.507, T 17.471, 21 0 of 88
+8H q53 p16 H 48.132, T 39.227, 19 0 of 88
+8H q113 p8 H 0.000, T 0.000, 0 0 of 88
+8H q113 p9 H 0.000, T 0.000, 0 0 of 88
+8H q113 p12 H 0.000, T 0.000, 0 0 of 88
+8H q113 p16 H 0.000, T 0.000, 1 0 of 88
+32H q24 p8 H 26.526, T 24.026, 32 2 of 88
+32H q24 p9 H 36.060, T 30.131, 44 0 of 88
+32H q24 p12 H 52.730, T 47.706, 35 2 of 88
+32H q24 p16 H 78.759, T 69.625, 32 0 of 88
+32H q53 p8 H 0.069, T 0.032, 15 0 of 88
+32H q53 p9 H 6.464, T 1.536, 18 0 of 88
+32H q53 p12 H 23.485, T 18.433, 30 0 of 88
+32H q53 p16 H 50.087, T 40.210, 36 0 of 88
+32H q113 p8 H 0.000, T 0.000, 0 0 of 88
+32H q113 p9 H 0.000, T 0.000, 0 0 of 88
+32H q113 p12 H 0.000, T 0.000, 0 0 of 88
+32H q113 p16 H 0.000, T 0.000, 3 0 of 88
+128H q53 p8 H 3.049, T 1.624, 1 1 of 16
+128H q53 p12 H 28.486, T 25.110, 7 1 of 16
+128H q53 p16 H 52.579, T 46.391, 9 1 of 16
+128H q113 p8 H 0.000, T 0.000, 0 0 of 16
+128H q113 p12 H -0.000, T 0.000, 0 0 of 16
+128H q113 p16 H 0.000, T 0.000, 0 0 of 16
+FINITE WORK GRID PARETO {"128H q113": {"groups": 8, "hermiteDominatedByOther": 3, "hermiteOnFront": 8, "hermiteTotal": 48, "taylorDominatedByOther": 12, "taylorOnFront": 8, "taylorTotal": 48}, "128H q320": {"groups": 8, "hermiteDominatedByOther": 3, "hermiteOnFront": 8, "hermiteTotal": 48, "taylorDominatedByOther": 12, "taylorOnFront": 8, "taylorTotal": 48}, "128H q53": {"groups": 8, "hermiteDominatedByOther": 29, "hermiteOnFront": 8, "hermiteTotal": 48, "taylorDominatedByOther": 17, "taylorOnFront": 6, "taylorTotal": 48}, "32H q113": {"groups": 44, "hermiteDominatedByOther": 65, "hermiteOnFront": 44, "hermiteTotal": 440, "taylorDominatedByOther": 260, "taylorOnFront": 26, "taylorTotal": 440}, "32H q24": {"groups": 44, "hermiteDominatedByOther": 221, "hermiteOnFront": 42, "hermiteTotal": 352, "taylorDominatedByOther": 174, "taylorOnFront": 27, "taylorTotal": 352}, "32H q320": {"groups": 44, "hermiteDominatedByOther": 65, "hermiteOnFront": 44, "hermiteTotal": 440, "taylorDominatedByOther": 262, "taylorOnFront": 24, "taylorTotal": 440}, "32H q53": {"groups": 44, "hermiteDominatedByOther": 160, "hermiteOnFront": 44, "hermiteTotal": 352, "taylorDominatedByOther": 167, "taylorOnFront": 32, "taylorTotal": 352}, "8H q113": {"groups": 44, "hermiteDominatedByOther": 60, "hermiteOnFront": 44, "hermiteTotal": 440, "taylorDominatedByOther": 266, "taylorOnFront": 23, "taylorTotal": 440}, "8H q24": {"groups": 44, "hermiteDominatedByOther": 243, "hermiteOnFront": 42, "hermiteTotal": 352, "taylorDominatedByOther": 165, "taylorOnFront": 27, "taylorTotal": 352}, "8H q320": {"groups": 44, "hermiteDominatedByOther": 58, "hermiteOnFront": 44, "hermiteTotal": 440, "taylorDominatedByOther": 267, "taylorOnFront": 22, "taylorTotal": 440}, "8H q53": {"groups": 44, "hermiteDominatedByOther": 149, "hermiteOnFront": 44, "hermiteTotal": 352, "taylorDominatedByOther": 179, "taylorOnFront": 29, "taylorTotal": 352}}
+DONE

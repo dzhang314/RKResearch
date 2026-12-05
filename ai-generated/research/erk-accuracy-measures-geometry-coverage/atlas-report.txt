@@ -1,0 +1,61 @@
+input atlas cases 50 hash 1b7c1d6c4ea9da486ea019ee68e485fc0dcdb665e7b495c3132a8f7ff17c1fc4
+Projection, capacity, duplicate, convex-mixture, and cone-normalization controls passed.
+jet cart-pole 1.4623381768050658e-16
+jet spherical-pendulum-extrinsic 4.49824738364631e-17
+jet coupled-modal-beam 4.891964286418508e-17
+jet mathieu-parametric 2.695183734531998e-16
+jet toda-open-four 1.0591779856079137e-16
+jet thermal-nosé-hoover 5.2199139634991813e-17
+jet point-vortex-plane 8.8045754880557e-17
+jet fene-p-homogeneous-shear 2.445128547063664e-16
+jet landau-lifshitz-single-spin 9.00055435017177e-17
+jet arrhenius-stirred-tank 6.731800054905812e-16
+jet binary-tray-transport 2.2511591566048774e-16
+jet coupled-radiative-thermal-sensors 5.508062535259587e-16
+jet two-interacting-gravity-tanks 2.496283488180106e-17
+jet separate-field-dc-machine 6.1104719325856e-17
+jet shockley-rlc-branch 1.783424831120076e-16
+jet rosenbrock-gradient 2.988681889649289e-16
+jet su-boyd-candes 5.39945189201769e-16
+jet continuous-newton 1.0938958464390827e-14
+jet brockett-double-bracket 2.3112015323258684e-16
+jet matrix-riccati 3.460820600165205e-16
+jet rayleigh-gradient-sphere 7.466090054893701e-17
+jet oscillator-parameter-sensitivity 2.1064690881071312e-16
+jet ou-second-moment 6.623225458762426e-17
+jet lane-emden3-mass 2.968281748151936e-16
+jet rosenzweig-macarthur 8.951175763229559e-17
+jet hastings-powell 4.6041226217607035e-16
+jet droop-quota 8.955473228097769e-15
+jet capacity-competition 6.656201088027789e-17
+jet juvenile-adult-recruitment 3.456906026248476e-16
+jet allee-bistability 7.077276880150524e-17
+jet transit-saturating-recirculation 2.6533513266091523e-16
+jet kerr-driven-cavity 1.3312568317263218e-16
+jet resonant-three-wave-envelope 5.252357927729723e-17
+jet driven-optical-bloch 8.382632264482659e-17
+jet ramsey-optimal-growth 3.6562498400108827e-16
+jet goodwin-wage-employment 3.460998500608188e-16
+jet phase-coupled-ring 1.8433958267521706e-16
+jet allen-cahn-periodic 6.548053627726857e-16
+jet cahn-hilliard-periodic 3.152202559761131e-16
+jet cubic-nls-periodic 9.448446304061226e-17
+jet gray-scott-periodic 3.097882701596502e-16
+jet sine-gordon-periodic 1.191734352922407e-16
+jet kdv-periodic 7.532690772407872e-17
+jet fput-beta-fixed 1.414703841992024e-16
+jet morris-lecar 2.786903656533462e-16
+jet fitzhugh-nagumo 1.8083279377023696e-16
+jet enzyme-substrate-complex 9.679593711549521e-17
+jet goldbeter-circadian 3.1462712152666e-17
+jet brusselator 3.5510295346781183e-16
+jet ramanless-lossy-dimer 2.5434247496976266e-17
+max relative Taylor coefficient replay discrepancy 1.0938958464390827e-14
+order 5 visible forms 100 Cvis/Cshape (11.925955141462076, 9.15968205100746) dual gaps (4.996003610813204e-16, 1.4432899320127035e-14)
+order 5 initial ((11.341006845157944, 8.55778688739022), (4.440892098500626e-16, 1.3322676295501878e-15)) union old+atlas ((12.159567352651344, 9.412370472777585), (4.996003610813204e-16, 7.216449660063518e-16))
+order 5 second state ((11.381828924298524, 8.719697495955815), (2.7755575615628914e-16, 5.551115123125783e-16)) initial-second cosine range 0.1524105372750448 0.9881075881755481 1.0
+old initial hull top new family distances [('allee-bistability/1', 'allee-bistability', 1.1238081442437169, 0.0), ('point-vortex-plane', 'point-vortex-plane', 1.1189174916745503, 4.440892098500626e-16), ('point-vortex-plane/1', 'point-vortex-plane', 1.1141565804118665, 2.220446049250313e-16), ('allee-bistability', 'allee-bistability', 1.1123751403550814, 8.881784197001252e-16), ('two-interacting-gravity-tanks/1', 'two-interacting-gravity-tanks', 1.103493350195601, 6.661338147750939e-16), ('two-interacting-gravity-tanks', 'two-interacting-gravity-tanks', 1.057814133627828, 2.220446049250313e-16), ('cart-pole/1', 'cart-pole', 1.053126176507912, 2.220446049250313e-16), ('brusselator', 'brusselator', 1.0480054423310585, 4.440892098500626e-16), ('phase-coupled-ring/1', 'phase-coupled-ring', 1.0454369094409026, 2.220446049250313e-16), ('cubic-nls-periodic', 'cubic-nls-periodic', 1.0399345449420592, 0.0), ('mathieu-parametric', 'mathieu-parametric', 1.031247421154858, 6.661338147750939e-16), ('brusselator/1', 'brusselator', 1.0312449223729048, 4.440892098500626e-16)]
+greedy family priority first 12 [('allee-bistability', 'allee-bistability/1', 1.1238081442437169, 0.0), ('point-vortex-plane', 'point-vortex-plane', 1.093915080624026, 8.881784197001252e-16), ('cart-pole', 'cart-pole/1', 1.0036627263898157, 2.220446049250313e-16), ('shockley-rlc-branch', 'shockley-rlc-branch/1', 0.9147289934579083, 3.3306690738754696e-16), ('phase-coupled-ring', 'phase-coupled-ring', 0.9082996326651155, 8.881784197001252e-16), ('rosenbrock-gradient', 'rosenbrock-gradient/1', 0.9033563532117054, 2.3314683517128287e-15), ('su-boyd-candes', 'su-boyd-candes/1', 0.8845363983447119, 6.328271240363392e-15), ('cubic-nls-periodic', 'cubic-nls-periodic', 0.8348249666255204, 4.440892098500626e-16), ('two-interacting-gravity-tanks', 'two-interacting-gravity-tanks/1', 0.828801389032486, 3.4416913763379853e-15), ('rosenzweig-macarthur', 'rosenzweig-macarthur/1', 0.8104344415883232, 1.2212453270876722e-15), ('ramsey-optimal-growth', 'ramsey-optimal-growth', 0.7938006909150391, 4.6629367034256575e-15), ('lotka-volterra-predator-prey', 'goodwin-wage-employment', 0.7869735304261134, 1.5543122344752192e-15)]
+order 8 visible forms 100 Cvis/Cshape (33.15103031590238, 23.688912854283856) dual gaps (1.7208456881689926e-15, 2.248201624865942e-15)
+order 8 initial ((31.63343418389524, 22.48525274953784), (1.5265566588595902e-15, 1.3877787807814457e-15)) union old+atlas ((34.17153998081339, 24.385815947017022), (1.1657341758564144e-15, 1.1657341758564144e-15))
+order 8 second state ((30.840836328480375, 21.74591402948893), (5.551115123125783e-16, 1.8041124150158794e-15)) initial-second cosine range 0.16316717605428743 0.9766113773518434 1.0

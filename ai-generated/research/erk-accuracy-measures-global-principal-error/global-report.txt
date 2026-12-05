@@ -1,0 +1,24 @@
+Euler top m=1/4 max relative operator disagreement 6.177092692097718e-11
+Euler top m=15/16 max relative operator disagreement 1.4894145326106023e-10
+Kaps k=4 max relative operator disagreement 1.8839665212647278e-08
+Kaps k=32 max relative operator disagreement 4.618981644633475e-07
+Kaps k=96 max relative operator disagreement 2.898158014560304e-06
+Lorenz (1, 1, 1) max relative operator disagreement 5.781295780110747e-10
+Lorenz (-8, 8, 27) max relative operator disagreement 1.117161463675426e-09
+SIR physical max relative operator disagreement 1.3473834331417423e-09
+SIR unit-scaled max relative operator disagreement 5.563493149159324e-10
+HIRES early transient max relative operator disagreement 0.00022346911983711792
+viscous Burgers N=32 max relative operator disagreement 2.2266190310157973e-06
+viscous Burgers N=64 max relative operator disagreement 1.2551119033470425e-06
+compartment cascade N=12 max relative operator disagreement 9.97513903434031e-10
+compartment cascade N=24 max relative operator disagreement 1.4044384993547064e-09
+HIRES resolved repeat max relative operator disagreement 1.2004477123326915e-08
+global capacities
+5 short ((3.6892577267336106, 3.276048208068892), (1.2656542480726785e-14, 8.548717289613705e-15))
+5 long ((4.110333759126634, 3.5124290633861865), (4.1022740759899534e-13, 4.756417482099096e-12))
+6 short ((5.776136864976509, 4.44820508899044), (5.329070518200751e-15, 3.3306690738754696e-15))
+6 long ((6.325323939552744, 4.72802015689758), (6.641465155610149e-12, 5.044792361630357e-11))
+7 short ((4.9487651080061665, 4.223770739135256), (4.9960036108132044e-15, 2.275957200481571e-15))
+7 long ((6.291815824683535, 4.5213331888127355), (2.4151347588485805e-11, 3.198546982829953e-11))
+8 short ((6.8500656199403105, 4.83345166902164), (2.4980018054066022e-15, 2.1094237467877974e-15))
+8 long ((7.181062748081176, 6.005963633550622), (2.2770840768515654e-11, 2.5150825866404602e-11))

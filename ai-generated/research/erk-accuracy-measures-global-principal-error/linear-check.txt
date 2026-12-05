@@ -1,0 +1,1 @@
+Closed-form affine global operator verified; max relative magnitude discrepancy 7.971372722498448e-12

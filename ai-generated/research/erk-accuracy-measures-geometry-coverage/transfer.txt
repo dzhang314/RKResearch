@@ -1,0 +1,4 @@
+5 family {'count': 6500, 'correct': 6138, 'projection_certificate': 897, 'unanimous_certificate': 0, 'observed_ties': 0, 'max_delta': 0.9293857871642954, 'max_dual_gap': 4.538036613155327e-15}
+5 domain {'count': 6500, 'correct': 6136, 'projection_certificate': 897, 'unanimous_certificate': 0, 'observed_ties': 0, 'max_delta': 0.9293857871642954, 'max_dual_gap': 4.551914400963142e-15}
+8 family {'count': 600, 'correct': 482, 'projection_certificate': 30, 'unanimous_certificate': 0, 'observed_ties': 0, 'max_delta': 0.9988549192389835, 'max_dual_gap': 1.0658141036401503e-14}
+8 domain {'count': 600, 'correct': 482, 'projection_certificate': 30, 'unanimous_certificate': 0, 'observed_ties': 0, 'max_delta': 0.9988549192389835, 'max_dual_gap': 1.201816424156732e-14}

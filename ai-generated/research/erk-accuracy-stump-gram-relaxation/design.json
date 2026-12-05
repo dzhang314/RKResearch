@@ -1,0 +1,193 @@
+{
+ "geometry": [
+  {
+   "LMIsByCost": {
+    "1": 1
+   },
+   "contextLMICount": 1,
+   "diagConstraints": 2,
+   "dimensionByGrade": {
+    "1": 1,
+    "2": 1
+   },
+   "grade": 2,
+   "maxContextDimension": 1,
+   "rootContextCount": 1,
+   "variables": 2
+  },
+  {
+   "LMIsByCost": {
+    "1": 2,
+    "2": 1
+   },
+   "contextLMICount": 3,
+   "diagConstraints": 4,
+   "dimensionByGrade": {
+    "1": 1,
+    "2": 1,
+    "3": 2
+   },
+   "grade": 3,
+   "maxContextDimension": 1,
+   "rootContextCount": 2,
+   "variables": 5
+  },
+  {
+   "LMIsByCost": {
+    "1": 3,
+    "2": 2,
+    "3": 2
+   },
+   "contextLMICount": 7,
+   "diagConstraints": 8,
+   "dimensionByGrade": {
+    "1": 1,
+    "2": 1,
+    "3": 2,
+    "4": 4
+   },
+   "grade": 4,
+   "maxContextDimension": 2,
+   "rootContextCount": 4,
+   "variables": 15
+  },
+  {
+   "LMIsByCost": {
+    "1": 4,
+    "2": 3,
+    "3": 4,
+    "4": 4
+   },
+   "contextLMICount": 15,
+   "diagConstraints": 17,
+   "dimensionByGrade": {
+    "1": 1,
+    "2": 1,
+    "3": 2,
+    "4": 4,
+    "5": 9
+   },
+   "grade": 5,
+   "maxContextDimension": 4,
+   "rootContextCount": 8,
+   "variables": 60
+  },
+  {
+   "LMIsByCost": {
+    "1": 5,
+    "2": 4,
+    "3": 6,
+    "4": 8,
+    "5": 9
+   },
+   "contextLMICount": 32,
+   "diagConstraints": 37,
+   "dimensionByGrade": {
+    "1": 1,
+    "2": 1,
+    "3": 2,
+    "4": 4,
+    "5": 9,
+    "6": 20
+   },
+   "grade": 6,
+   "maxContextDimension": 9,
+   "rootContextCount": 17,
+   "variables": 270
+  },
+  {
+   "LMIsByCost": {
+    "1": 6,
+    "2": 5,
+    "3": 8,
+    "4": 12,
+    "5": 18,
+    "6": 20
+   },
+   "contextLMICount": 69,
+   "diagConstraints": 85,
+   "dimensionByGrade": {
+    "1": 1,
+    "2": 1,
+    "3": 2,
+    "4": 4,
+    "5": 9,
+    "6": 20,
+    "7": 48
+   },
+   "grade": 7,
+   "maxContextDimension": 20,
+   "rootContextCount": 37,
+   "variables": 1446
+  },
+  {
+   "LMIsByCost": {
+    "1": 7,
+    "2": 6,
+    "3": 10,
+    "4": 16,
+    "5": 27,
+    "6": 40,
+    "7": 48
+   },
+   "contextLMICount": 154,
+   "diagConstraints": 200,
+   "dimensionByGrade": {
+    "1": 1,
+    "2": 1,
+    "3": 2,
+    "4": 4,
+    "5": 9,
+    "6": 20,
+    "7": 48,
+    "8": 115
+   },
+   "grade": 8,
+   "maxContextDimension": 48,
+   "rootContextCount": 85,
+   "variables": 8116
+  },
+  {
+   "LMIsByCost": {
+    "1": 8,
+    "2": 7,
+    "3": 12,
+    "4": 20,
+    "5": 36,
+    "6": 60,
+    "7": 96,
+    "8": 115
+   },
+   "contextLMICount": 354,
+   "diagConstraints": 486,
+   "dimensionByGrade": {
+    "1": 1,
+    "2": 1,
+    "3": 2,
+    "4": 4,
+    "5": 9,
+    "6": 20,
+    "7": 48,
+    "8": 115,
+    "9": 286
+   },
+   "grade": 9,
+   "maxContextDimension": 115,
+   "rootContextCount": 200,
+   "variables": 49157
+  }
+ ],
+ "grades": {
+  "2": 1,
+  "3": 1,
+  "4": 1,
+  "5": 13,
+  "6": 8,
+  "7": 5,
+  "8": 8,
+  "9": 4
+ },
+ "methodRecords": 45,
+ "sourceSHA256": "7e802efc4ec30c9274589af15de012c36b3bbf69b7a3e3d75eed5ccd3c51819c",
+ "uniqueProfiles": 41
+}

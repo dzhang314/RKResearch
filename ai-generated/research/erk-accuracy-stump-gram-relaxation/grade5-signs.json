@@ -1,0 +1,343 @@
+{
+ "attainingSignPatterns": 128,
+ "exact2DJetChecks": 128,
+ "fullSupportSignPatterns": 512,
+ "normalizedFrozenProfiles": {
+  "088f79c214a2c88778ac": {
+   "classification": "strictly-below-L1",
+   "extendibleToSaturatingPattern": false,
+   "fullSupport": true,
+   "signs": [
+    -1,
+    -1,
+    -1,
+    -1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "21406ac68714022f2ccd": {
+   "classification": "strictly-below-L1",
+   "extendibleToSaturatingPattern": false,
+   "fullSupport": true,
+   "signs": [
+    -1,
+    -1,
+    -1,
+    -1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "24cf01762968be567bd3": {
+   "classification": "strictly-below-L1",
+   "extendibleToSaturatingPattern": false,
+   "fullSupport": true,
+   "signs": [
+    -1,
+    -1,
+    1,
+    -1,
+    1,
+    1,
+    1,
+    -1,
+    1
+   ]
+  },
+  "308fe9af3d063e15ac2d": {
+   "classification": "partial-necessity-unresolved",
+   "extendibleToSaturatingPattern": false,
+   "fullSupport": false,
+   "signs": [
+    -1,
+    -1,
+    0,
+    -1,
+    1,
+    1,
+    1,
+    0,
+    1
+   ]
+  },
+  "80b89a193643982350c7": {
+   "classification": "strictly-below-L1",
+   "extendibleToSaturatingPattern": false,
+   "fullSupport": true,
+   "signs": [
+    -1,
+    -1,
+    1,
+    -1,
+    1,
+    1,
+    1,
+    -1,
+    1
+   ]
+  },
+  "95090a10acd0fbd61cd0": {
+   "classification": "partial-necessity-unresolved",
+   "extendibleToSaturatingPattern": false,
+   "fullSupport": false,
+   "signs": [
+    -1,
+    -1,
+    0,
+    -1,
+    1,
+    1,
+    1,
+    0,
+    1
+   ]
+  },
+  "9faf475f5cfc768a9d6d": {
+   "classification": "strictly-below-L1",
+   "extendibleToSaturatingPattern": false,
+   "fullSupport": true,
+   "signs": [
+    -1,
+    -1,
+    -1,
+    -1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "a8cd4c17d799b814c47f": {
+   "classification": "strictly-below-L1",
+   "extendibleToSaturatingPattern": false,
+   "fullSupport": true,
+   "signs": [
+    -1,
+    -1,
+    -1,
+    -1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "aecf47de2c75cade833a": {
+   "classification": "partial-necessity-unresolved",
+   "extendibleToSaturatingPattern": false,
+   "fullSupport": false,
+   "signs": [
+    -1,
+    -1,
+    0,
+    0,
+    -1,
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  "b6d96b09a41044401ff4": {
+   "classification": "exact-saturating",
+   "extendibleToSaturatingPattern": true,
+   "fullSupport": true,
+   "signs": [
+    -1,
+    1,
+    -1,
+    -1,
+    1,
+    -1,
+    1,
+    1,
+    1
+   ]
+  },
+  "ce82bdff9ee8cf816567": {
+   "classification": "strictly-below-L1",
+   "extendibleToSaturatingPattern": false,
+   "fullSupport": true,
+   "signs": [
+    -1,
+    -1,
+    -1,
+    -1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "d7599ae1b5e2f760cb42": {
+   "classification": "exact-saturating",
+   "extendibleToSaturatingPattern": true,
+   "fullSupport": true,
+   "signs": [
+    1,
+    -1,
+    -1,
+    -1,
+    -1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "fc032f2b9e47ec06056e": {
+   "classification": "exact-saturating",
+   "extendibleToSaturatingPattern": true,
+   "fullSupport": false,
+   "signs": [
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "standardTableaux": {
+  "classical": {
+   "L1": "101/2880",
+   "classification": "exact-saturating",
+   "conventionalCoefficients": [
+    "-1/120",
+    "1/480",
+    "-1/240",
+    "-1/720",
+    "1/120",
+    "-1/480",
+    "1/160",
+    "1/480",
+    "1/2880"
+   ],
+   "extendibleToSaturatingPattern": true,
+   "fullSupport": true,
+   "signs": [
+    -1,
+    1,
+    -1,
+    -1,
+    1,
+    -1,
+    1,
+    1,
+    1
+   ]
+  },
+  "three-eighths": {
+   "L1": "11/405",
+   "classification": "strictly-below-L1",
+   "conventionalCoefficients": [
+    "-1/120",
+    "-1/720",
+    "1/360",
+    "-1/1620",
+    "1/120",
+    "1/720",
+    "1/360",
+    "-1/720",
+    "1/6480"
+   ],
+   "extendibleToSaturatingPattern": false,
+   "fullSupport": true,
+   "signs": [
+    -1,
+    -1,
+    1,
+    -1,
+    1,
+    1,
+    1,
+    -1,
+    1
+   ]
+  }
+ },
+ "treeOrder": [
+  [
+   [
+    [
+     [
+      []
+     ]
+    ]
+   ]
+  ],
+  [
+   [
+    [
+     [],
+     []
+    ]
+   ]
+  ],
+  [
+   [
+    [],
+    [
+     []
+    ]
+   ]
+  ],
+  [
+   [
+    [],
+    [],
+    []
+   ]
+  ],
+  [
+   [],
+   [
+    [
+     []
+    ]
+   ]
+  ],
+  [
+   [],
+   [
+    [],
+    []
+   ]
+  ],
+  [
+   [
+    []
+   ],
+   [
+    []
+   ]
+  ],
+  [
+   [],
+   [],
+   [
+    []
+   ]
+  ],
+  [
+   [],
+   [],
+   [],
+   []
+  ]
+ ]
+}

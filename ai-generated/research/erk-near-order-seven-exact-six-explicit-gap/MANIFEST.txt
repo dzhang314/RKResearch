@@ -1,0 +1,7 @@
+Concrete p7 near-order gap for all exact-order-six seven-stage real ERK tableaux.
+README.md: exact rank-based clock formulas, simpler linear moment contradiction, rational interval proof delta>1/1000
+verify.py: pure Python Fraction outward-exact interval enclosure
+verify_algebra.py: deterministic SymPy check of all new algebra
+verify.txt: exact replay stdout
+INPUTS.sha256: independently reviewed companion global-gap proof
+Scope: independently reviewed proof and interval certificate; real coefficients, all 37 lower conditions exact, no coefficient cap, repeated/zero weights allowed; not a sharp numerical constant; not Lean-native.

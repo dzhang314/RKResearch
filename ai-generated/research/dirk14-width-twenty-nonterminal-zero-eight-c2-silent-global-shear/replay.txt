@@ -1,0 +1,9 @@
+dirk14-width-twenty-nonterminal-rank-thirteen-cyclic-ingress 5
+dirk14-width-twenty-nonterminal-zero-eight-c2-exact-pairs 6
+dirk14-width-twenty-nonterminal-c2-high-live-and-pair-prefix 5
+dirk14-degree-six-causal-same-clock-shear 7
+Verified 4 direct mathematical endpoint manifests and all entries.
+Exact simultaneous-pair transform: concentrated ordinary weight, opposite nonzero d-pair, global square/product coefficient.
+First error degrees 12 and 13: head-multiplier degrees at most 2 and 3, including unary/clock advance.
+Barycentric band sizes: M7 extra on head-zero rows, scalar integration defect at most one parameter.
+Forward triple/double primitive and reverse suffix deg k+1 detector budgets: exact.

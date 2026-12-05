@@ -1,0 +1,16 @@
+{
+ "allPositiveSquaredPrincipalNorm": "16",
+ "complexMultiplicationProjectionExact": true,
+ "grade": 5,
+ "hilbertDimensionMixedSign": 6,
+ "mixedSignPrincipalVector": [
+  "0 + 0 sqrt(2)",
+  "0 + 0 sqrt(2)",
+  "0 + 0 sqrt(2)",
+  "0 + 0 sqrt(2)",
+  "0 + 0 sqrt(2)",
+  "0 + 2 sqrt(2)"
+ ],
+ "mixedSignSquaredPrincipalNorm": "8",
+ "partialIsometryRows": 4
+}

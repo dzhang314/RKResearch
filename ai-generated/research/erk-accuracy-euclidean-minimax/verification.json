@@ -1,0 +1,9 @@
+{
+ "conditionsEach": 17,
+ "grade": 5,
+ "ordinaryOrder": 4,
+ "sameAbsoluteConventionalResiduals": true,
+ "sameFullR": true,
+ "stageCount": 17,
+ "weightVectorsAndNilpotenceExact": true
+}

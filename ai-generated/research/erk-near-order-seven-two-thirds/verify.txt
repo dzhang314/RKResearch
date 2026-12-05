@@ -1,0 +1,9 @@
+Symbolic Newton product and physical clock equality pass.
+All 85 constant and first-order residual coefficients zero.
+Largest quadratic coefficients by grade: [0, 1457/3360, 22801/5600, 523993/30000, 36173197/630000, 653731/5250, 1919473/11250]
+Exact Laurent residue: M h^3 -> 13/15.
+h=1/1000; delta/h²=171.311207944; M h³=0.869967379753
+h=1/10000; delta/h²=170.688962933; M h³=0.86699787374
+h=1/100000; delta/h²=170.626736314; M h³=0.866699798737
+h=1/1000000; delta/h²=170.620513632; M h³=0.866669979987
+Direct ordinary rational tableau replay: 340 weights passed.

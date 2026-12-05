@@ -1,0 +1,53 @@
+eleven unnormalized equations, true Jacobian, strict contraction [6.5996939155677e+18 +/- 4.93e+4] [1.81335642e-108 +/- 3.74e-117]
+four virtual sites and first measured clock [0.05963480964528 +/- 3.80e-15] [0.1807090740838 +/- 3.58e-14] [0.4486721166638 +/- 3.61e-14] [0.6090478351348 +/- 1.34e-15] [0.4988567150152 +/- 2.00e-14]
+true first five rough sites [0.413185068853 +/- 1.81e-13] [0.161499393330 +/- 3.20e-13] [0.546951626282 +/- 3.36e-14] [0.609744026326 +/- 3.71e-13] [0.0624851770406 +/- 2.22e-14]
+terminal theta,d,w [-0.123513316052 +/- 3.42e-13] [0.943478648722 +/- 7.14e-14] [0.851128313972 +/- 6.71e-14]
+actual terminal beta scale and fifth normalized clock [0.94347864872207 +/- 1.35e-15] [0.85112831397207 +/- 2.96e-15]
+five physical terminal rough clocks [0.607639752572 +/- 1.53e-13] [0.401360564931 +/- 3.67e-13] [0.214428939579 +/- 2.09e-14] [0.0565213512779 +/- 2.87e-14] [0.196978608445 +/- 4.61e-13]
+three actual compensators (two early, one late) [0.122587808517 +/- 2.18e-13] [0.605822444779 +/- 2.68e-13] [0.448432529929 +/- 5.86e-14]
+12x12 forward and 9x9 weighted reverse repair minors [-3.627245652e-10 +/- 7.07e-21] [-5.047461816e-24 +/- 4.42e-34]
+physical marked row coefficient [-0.3475360949 +/- 2.14e-11]
+actual ratio cut 10 0 [+/- 1.81e-101]
+actual ratio cut 10 1 [+/- 1.23e-100]
+actual ratio cut 11 2 [+/- 2.67e-99]
+actual ratio cut 11 3 [+/- 1.63e-99]
+actual ratio cut 12 4 [-11139.14061 +/- 5.08e-7]
+actual ratio cut 12 5 [+/- 1.42e-89]
+actual ratio cut 13 6 [1.441902463e+11 +/- 37.9]
+actual ratio cut 13 7 [698430781.9 +/- 0.0471]
+actual ratio cut 14 8 [+/- 2.01e-105]
+actual ratio cut 14 9 [+/- 3.26e-106]
+actual ratio cut 15 10 [+/- 8.04e-107]
+actual ratio cut 15 11 [+/- 3.18e-106]
+actual ratio cut 16 12 [+/- 2.33e-108]
+actual ratio cut 16 13 [+/- 2.17e-113]
+actual weighted ratio for virtual centers [0.1139243664 +/- 3.27e-11] [0.05361027965 +/- 3.71e-12] [0.004450839752 +/- 2.50e-13]
+first 9/12 and last 7/9/11 determinants [3.032139463e-8 +/- 7.83e-19] [-3.627245652e-10 +/- 7.07e-21] [2.110025628e-17 +/- 2.49e-28] [-5.047461816e-24 +/- 4.42e-34] [-4.660927170e-34 +/- 2.66e-44]
+independent physical cut pivots [-0.0010690971410 +/- 3.79e-14] [1.9155451192e+12 +/- 1.58] [0.041204089924 +/- 3.75e-14] [-9289170.1113 +/- 2.72e-5]
+rectangular upper enclosures [+/- 5.85e-85] [+/- 8.18e-87] [+/- 2.62e-86]
+residuals of the two cost-five rows on c^7, g c^4, A c^6, A(c^2 f), A g
+   [+/- 6.45e-82] [1.856829482e-9 +/- 4.14e-19] [-5.913070407e-7 +/- 4.10e-17] [6.621377048e-7 +/- 1.77e-17] [-7.028295628e-5 +/- 1.63e-15]
+   [-1.038561585e-8 +/- 2.18e-18] [-2.432191673e-9 +/- 2.36e-19] [-1.037443654e-6 +/- 1.01e-16] [6.981169712e-7 +/- 4.68e-18] [-7.475277730e-5 +/- 1.28e-15]
+remaining one-parameter direction, five transverse obstructions [0.000677976903 +/- 1.28e-13] [0.000323140153 +/- 2.55e-13] [-7.04120767e-12 +/- 2.53e-21] [-2.24898594e-12 +/- 1.63e-21] [-5.12287788e-10 +/- 9.93e-20] [2.59343903e-10 +/- 2.59e-19] [-2.79694112e-8 +/- 9.80e-18]
+four independent marked annihilators and actual rank 16 at V8, 16x16 minor [9.85159769519e-21 +/- 1.60e-33]
+last global correction parameter [0.035384358020 +/- 1.48e-13]
+thirteen original one-star-child residuals, maximum outward radius [6.256394e-80 +/- 3.90e-87]
+explicit original two-star defect b((A c^4)(A c^7)) - 1/560 [4.561052078631e-10 +/- 2.17e-23]
+old-four affine identity proved
+exact square identity: all six bounded-degree specializations; distinct rational denominators checked at physical box 15
+original order-thirteen trees, total and maximum outward error 20299 [7.733223351e-79 +/- 4.05e-89]
+size-fourteen census, largest child: strictly nonzero / total
+   1 0 1
+   2 0 6
+   3 0 41
+   4 0 182
+   5 0 603
+   6 0 1150
+   7 0 2304
+   8 2209 2300
+   9 1035 2574
+   10 920 2876
+   11 1150 3684
+   12 1443 4766
+   13 3908 12486
+size-fourteen total separated, total trees 10665 32973

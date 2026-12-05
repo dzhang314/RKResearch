@@ -1,0 +1,4 @@
+quadratic charge coefficient: exact x-norm has four guarded factors and two remaining curves
+1001 and 2186 exact padded integral samples: complete z resultants degree 895 and 2000; simple factors 205; 320 and 387
+two cubic-field branches force r=1; septic forces x=0; octic admits no nonzero original scale
+all 5+13 residue fields with full unit leaders violate the original scale-free shape

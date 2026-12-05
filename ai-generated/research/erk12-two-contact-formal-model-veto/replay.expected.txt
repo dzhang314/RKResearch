@@ -1,0 +1,4 @@
+Generic 3 by 3 signed Hankel determinant verified exactly.
+All d=-2,-3,-4 exceptional full-rank minors verified exactly.
+Contact elimination coefficients and the d=-5 moment identity verified exactly.
+The existing distinct-old-clock example has actual formal rank 13 before the fifth designated row, in both real embeddings.

@@ -1,0 +1,9 @@
+pin dirk14-width-twenty-rank-nineteen-k2-rank-four-nongauss-complement-finite 931ed57033a0c6cc5a4a4aafd1a68e566c835baa563654249878dbcad629df5d
+pin dirk14-width-twenty-unmarked-forward-core-weighted-coupling 457489504517f2d5572979e991c4ee3bddf6a7ea7ff3498710c94b919789311a
+pin dirk14-width-twenty-forward-invariant-fourth-exclusion 77a262df7901dea9866b7e11044c292ec5af10ede4e9fb73b2b12df016d6cfea
+pin dirk14-width-twenty-unmarked-zero-moving-cubic-locality-low-rank 4ee7f6405ecab032f836612945c4ecb0a553240d7acb9b4bb9cddb338052715b
+pin dirk14-width-twenty-rank-nineteen-k2-third-contains-core-gaussian-exclusion 0236aad2c3a214769b0cd08cd2cc01f3ccbe98f99853cdaf7ec8c740ff8528fa
+pin dirk14-width-twenty-rank-nineteen-k2-rank-four-nongauss-two-receivers-exclusion c6094808642830e8d2318ef2d031275e8c6d277439cdcd9d75389648ded8b86a
+pin dirk14-width-twenty-rank-nineteen-k2-zero-moving-invariant-forward-cubic-exclusion 186381179c024fda6f6fa6e12628323b15d37708b47a739515b30e0908601376
+weighted clean-axis guards: 42 ordered cardinal primitives at 643 and 673
+three indicators: all 10 pole-count/degree cases and off-pole charge leave a good pole

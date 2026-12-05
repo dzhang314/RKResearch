@@ -1,0 +1,4 @@
+top numerator norm exactly the excluded formal D-root and one (26,16) curve
+4371 exact padded integer evaluations; resultant degree 3955; all small factors and irreducible simple factors 595,835 checked
+quadratic: no nonzero true scale; cubic: literal r=1; septic: literal x=0
+all fourteen full residue fields (total degree 1430) have unit leaders and fail the original scale-free shape identity

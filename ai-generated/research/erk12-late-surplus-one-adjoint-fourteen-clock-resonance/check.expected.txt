@@ -1,0 +1,2 @@
+Replayed 48 + 96 distinct-fixed-stage gates and all 24 final Gauss-order gates.
+Shared first clean fixed/minimal donor: 12 determinants nonzero and 24 pole gcds equal one.

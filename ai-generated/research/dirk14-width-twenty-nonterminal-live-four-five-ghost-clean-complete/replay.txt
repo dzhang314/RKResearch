@@ -1,0 +1,8 @@
+dirk14-width-twenty-nonterminal-rank-thirteen-cyclic-ingress 5
+dirk14-width-twenty-nonterminal-extreme-four-ghost-closure 6
+dirk14-width-twenty-nonterminal-live-ghost-rank-restrictions 5
+dirk14-width-twenty-nonterminal-live-three-clean-exclusion 5
+dirk14-width-twenty-nonterminal-live-six-ghost-closure 5
+Verified 5 direct mathematical endpoint manifests and all entries.
+four-ghost third-clean one-exit cap; five-ghost complementary quintic and invariant mask ranks
+projected rank-two origin, affine/quadratic laws and invariant-fourth proper rank-one contradiction

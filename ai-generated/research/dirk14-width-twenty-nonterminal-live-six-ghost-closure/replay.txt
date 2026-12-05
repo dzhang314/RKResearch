@@ -1,0 +1,12 @@
+dirk14-width-twenty-nonterminal-rank-thirteen-cyclic-ingress 5
+dirk14-width-twenty-nonterminal-live-ghost-rank-restrictions 5
+dirk14-width-twenty-nonterminal-live-four-clean-complete 5
+dirk14-width-twenty-nonterminal-live-three-clean-exclusion 5
+dirk14-width-twenty-tight-five-distinct-quadratic-ghosts-exclusion 5
+dirk14-width-twenty-tight-one-clock-moving-cubic-singleton 5
+dirk14-width-twenty-tight-third-moving-cubic-ghost-exterior-reduction 5
+dirk14-width-twenty-tight-fourth-moving-cubic-radau-reduction 5
+dirk14-width-twenty-tight-nonterminal-complete-exclusion 5
+Verified 9 direct mathematical endpoint manifests and all entries.
+six-ghost delta/refunded origin rank budgets and actual grade-seven product partitions
+singleton local prefix transfer; repeated-clock E7 equality persists through five exact clock advances

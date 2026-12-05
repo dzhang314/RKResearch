@@ -1,0 +1,3 @@
+One early Gauss: all 48 fixed-stage determinants nonzero.
+Two early Gauss: all 96 fixed-stage determinant/pole gcds equal one.
+All three Gauss first: all 24 six-by-six determinant/pole gcds equal one.

@@ -1,0 +1,8 @@
+dirk14-fifteen-live-first-ghost-fixed-legendre-prefix 5
+dirk14-fifteen-live-first-ghost-dead-fifth-exclusion 5
+dirk14-width-twenty-marked-c2-fourteen-live-one-proper-clean-complete 7
+dirk14-width-twenty-marked-c2-thirteen-live-two-clean-silent-late-exclusion 7
+Verified 4 direct mathematical endpoint manifests and all entries.
+Generic first-five head: exact guarded degree-four reciprocal identity; l−20 is the only extra inverse factor.
+All needed degree-six primitive multipliers are quadratic-at-most; exact R_XW(0) nonzero guard verified.
+Generic undivided sixth cross polynomial exact: nonzero guarded constant times X^4(X−1)^4 U^2.

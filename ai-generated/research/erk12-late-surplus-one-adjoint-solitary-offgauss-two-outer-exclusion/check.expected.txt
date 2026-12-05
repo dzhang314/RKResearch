@@ -1,0 +1,3 @@
+All five algebraic donors: exact denominator/numerator common collision removed; residual degrees 2 and 5 remain coprime at the good place.
+For both original sixth-grade extensions, a degree-12 collision product divides the degree-17 equation exactly in characteristic zero.
+The remaining two quintics retain full degree and are coprime modulo 10000019 for each donor. All two-outer prefixes are excluded.

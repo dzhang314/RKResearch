@@ -1,0 +1,2 @@
+Early Simpson row, exact nonzero fifth-grade complementary defect, and Gaussian midpoint exclusion verified.
+Physical scaling, the cubic recurrence at e=2s, nonzero clean quadrature polynomial and four-site barycentric null vector checked exactly.

@@ -1,0 +1,2 @@
+Two-class affine Simpson values and the common first-four quartic identities verified without assuming either cubic value is zero.
+Both Gaussian extremes aligned: middle v=25/256, H=-25/128; the required clean-prefix fifth value differs by -1875/4096.

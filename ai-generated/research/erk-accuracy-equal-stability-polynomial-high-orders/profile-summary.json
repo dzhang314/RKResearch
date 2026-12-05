@@ -1,0 +1,1814 @@
+[
+ {
+  "allCompared": 486,
+  "base": {
+   "H": 1.0,
+   "M": 15.644444444444444,
+   "integerProfileSHA256": [
+    "9ce504a9f45d518c2c28d3003a003d3ec166ba7c57dd0f00040edd3f60af1efe",
+    "d5aeb2103b721def59c3d177a7dac89d1295aea447af5fde58493b805ca4afe0",
+    "6ecf73d981362f5b8750b8dd736bfd8694f345ce3db4e526379b5b904f0c435b",
+    "325183b42650cf5a9ef9ae03019b1ec6d2fefc21c04c5d34b19f47ffdfd62bf3",
+    "193a73c9fe3482edabf573b71d3f27e4745010faa2d3424fea77934b5387cd7b",
+    "5897aabc046f096ea68e84a2f00801e79979fe2ed3f1985fd384d7f80e4d3441",
+    "42f77eb1bfbbe48facbc6e6212e02f3ce4221715bfb036392a21eec2bb341d2a",
+    "9bb70bde877e0b23be37b11ea750024b14b24450a52c59bc3c69b78af4aea87a",
+    "59358bc96bf626e9d84d82e4605bf1625dc1830c5424de7a5f8475e1e63c4150"
+   ],
+   "next": {
+    "branchedL2": 4.722950873193673e-05,
+    "chainRelative": "-731/5184",
+    "conventionalL1": 0.0004072597677361107,
+    "conventionalL2": 4.723110728820928e-05,
+    "conventionalLinf": 1.685972099745248e-05,
+    "nonzero": 286,
+    "nonzeroBranched": 285,
+    "relativeL2": 0.931425696764124,
+    "relativeMax": 0.2756987311385459
+   },
+   "principal": {
+    "branchedL2": 1.0884213874217947e-05,
+    "chainRelative": "-19/288",
+    "conventionalL1": 5.413312158425327e-05,
+    "conventionalL2": 1.1006512340361973e-05,
+    "conventionalLinf": 4.592886537330982e-06,
+    "nonzero": 40,
+    "nonzeroBranched": 39,
+    "relativeL2": 0.10513510939192788,
+    "relativeMax": 0.06597222222222222
+   },
+   "sumAbsB": 1.0
+  },
+  "baseDenominator": "3099600",
+  "changedByGrade": {
+   "1": 0,
+   "2": 0,
+   "3": 0,
+   "4": 0,
+   "5": 0,
+   "6": 0,
+   "7": 0,
+   "8": 1,
+   "9": 8
+  },
+  "lowerConditionsEach": 85,
+  "matched": {
+   "H": 1.0,
+   "M": 15.644444444444444,
+   "integerProfileSHA256": [
+    "b3b07c86cbff83f60741f7a89227749f5534a114147a10a929bfe4abc588008b",
+    "86f90d8a68116e853e0a1a1ad7239a176bd5ece9037b5a051a0ffbbe365269a5",
+    "bd568810a80023b84746a865b7f3ae82f3d0f43b36b9397dc43062a87df8eb63",
+    "70c0bede7619eca797707ea40ca1ddfd82804506656955e94c5bfb52ea31bfd7",
+    "dc0988f9f10f42cd5a9507f2090f8419e84795a52f4e77badcb2c479fdc3a14e",
+    "22df9744446ce7b09e20cc95d9ffa4f069560804d22e66b318d64953f5e84750",
+    "47c1133736a28f71fad25b026b12427c61b784742c0ee6c665f28c0931e057d9",
+    "73bb2b1858acad0b34030a50c6b3f7090ee50fea36dd7f9d7993a1dc8e1e5bb1",
+    "7b87fd84e30c684e8172b2f1559ef93996dea52bc9cc3d2180ceb5e7f497e50c"
+   ],
+   "next": {
+    "branchedL2": 4.704042750018743e-05,
+    "chainRelative": "-1",
+    "conventionalL1": 0.00040164340463089306,
+    "conventionalL2": 4.7121076789781834e-05,
+    "conventionalLinf": 1.685972099745248e-05,
+    "nonzero": 286,
+    "nonzeroBranched": 285,
+    "relativeL2": 1.2885002786832411,
+    "relativeMax": 1.0
+   },
+   "principal": {
+    "branchedL2": 1.0884213874217947e-05,
+    "chainRelative": "0",
+    "conventionalL1": 5.249690575532911e-05,
+    "conventionalL2": 1.0884213874217947e-05,
+    "conventionalLinf": 4.592886537330982e-06,
+    "nonzero": 39,
+    "nonzeroBranched": 39,
+    "relativeL2": 0.08185998486387823,
+    "relativeMax": 0.030864197530864196
+   },
+   "sumAbsB": 1.0000080931019777
+  },
+  "matchedDenominator": "1542559334400",
+  "name": "Fehlberg 7",
+  "order": 7
+ },
+ {
+  "allCompared": 486,
+  "base": {
+   "H": 1.0,
+   "M": 5.9788070175438595,
+   "integerProfileSHA256": [
+    "e5e5d0adb6cdd27ca152058b3817ac5a89cd68aacc852fe6b9e856fbb8267bb6",
+    "8aa6f943bdd68b7b2389b8d3e338b4e82801cdf3c70dee8425294aeed3ba2ca9",
+    "2df12a28e65b5cfc45adcdce736d526f2d3420ee6a5ef39ef5cd7eb22bd4c066",
+    "533420fdb9ff94dfe1d2e5c45bde7bee23b47504a31fb7504245cdace562bc51",
+    "25d05ef134b2e22acb6a714638b38b4665d4861736911ccaaa47c2a785d77ac9",
+    "76568b7bee694410a56d252c01f261adc0ddac57abd620a7d77f0769b0753ce3",
+    "7942e95b0222c6127b625a73ab0c3e5261b46f0592276963d234a1d763fe4440",
+    "fbd2555f9e1cf3c307a0e9c321de1d1e70444d346f2428ff213728ed0ae53698",
+    "bd4a1801bc4010d0dbfdbec995f7533a7664d0aedacb186331386f70630fac30"
+   ],
+   "next": {
+    "branchedL2": 8.739622541754807e-05,
+    "chainRelative": "-213869/470400",
+    "conventionalL1": 0.0009182717012456601,
+    "conventionalL2": 8.740520570010825e-05,
+    "conventionalLinf": 1.9809504406921497e-05,
+    "nonzero": 286,
+    "nonzeroBranched": 285,
+    "relativeL2": 2.69556338009618,
+    "relativeMax": 1.6195976828231293
+   },
+   "principal": {
+    "branchedL2": 3.8152190099785214e-05,
+    "chainRelative": "-10279/100800",
+    "conventionalL1": 0.0002234643083528868,
+    "conventionalL2": 3.823592640983073e-05,
+    "conventionalLinf": 1.4519557823129252e-05,
+    "nonzero": 115,
+    "nonzeroBranched": 114,
+    "relativeL2": 0.27470092692987047,
+    "relativeMax": 0.10197420634920636
+   },
+   "sumAbsB": 1.0
+  },
+  "baseDenominator": "362892210912000",
+  "changedByGrade": {
+   "1": 0,
+   "2": 0,
+   "3": 0,
+   "4": 0,
+   "5": 0,
+   "6": 0,
+   "7": 0,
+   "8": 1,
+   "9": 8
+  },
+  "lowerConditionsEach": 85,
+  "matched": {
+   "H": 1.0,
+   "M": 5.9788070175438595,
+   "integerProfileSHA256": [
+    "da6726faad6b862cad783611c4b6c1d3d7a37d16e8b4ddd484c9c99915e5a3c1",
+    "11025ac78edd1053b8b2824b1552363e31a4d785b4cdd56e574a9959bb52f227",
+    "c10ec608f532d9c3b15ef4c0d550534ab346f86aa0c73d8bcded58a6b3202d7b",
+    "e3cf4dba63c68e5d71b958feba371aed7f2da57ce34952418bf79709f71536c7",
+    "66df254af050a0716d3915e3e247393057043e5f2796a48a0c13e94014c31522",
+    "c7c698fbb9145ce4f134865b632cd77bfccca919da90d1c2d8ec8d63c4f8328c",
+    "93e0d38e3206bb72b55852f832829847751f646f901dd13d5c1f4dea83685857",
+    "03d142bb0df63d5153beecb6ed4f2e655212e23f2b7b922b4e061e4fc1e991f4",
+    "60b40baf042ca065bebdc533ab87be393394fd447a99c36e0c32098ef2355633"
+   ],
+   "next": {
+    "branchedL2": 8.7044738611528e-05,
+    "chainRelative": "-1",
+    "conventionalL1": 0.0009106726767372676,
+    "conventionalL2": 8.708834926887384e-05,
+    "conventionalLinf": 1.9809504406921497e-05,
+    "nonzero": 286,
+    "nonzeroBranched": 285,
+    "relativeL2": 2.5012973498302467,
+    "relativeMax": 1.1953337585034014
+   },
+   "principal": {
+    "branchedL2": 3.8152190099785214e-05,
+    "chainRelative": "0",
+    "conventionalL1": 0.00022093518617160687,
+    "conventionalL2": 3.8152190099785214e-05,
+    "conventionalLinf": 1.4519557823129252e-05,
+    "nonzero": 114,
+    "nonzeroBranched": 114,
+    "relativeL2": 0.25507226524179283,
+    "relativeMax": 0.09757142857142857
+   },
+   "sumAbsB": 1.0000083356672695
+  },
+  "matchedDenominator": "23225101498368000",
+  "name": "Verner 7",
+  "order": 7
+ },
+ {
+  "allCompared": 486,
+  "base": {
+   "H": 65.10416666666667,
+   "M": 65.10416666666667,
+   "integerProfileSHA256": [
+    "68bc5ec90a2d9464eba42cbe67ccf5a442629e039a2e7d21942c0ea7420b4576",
+    "9543d8bc7a8a0af57b96104d9cc103f76d4f55f042df42962c924c8a16c772fe",
+    "8d180932fe8951926ac2afe5e451fb83849f889944e311100c3c202b3eb84988",
+    "92d4163476e046c1d720f1991f4060034f6cfb54961966e7cca13b685edafad0",
+    "02dc318d01247416a3ca46ba3cb0e53f1f04380741755f215c57cbc9aa9dc707",
+    "baaf659fa3768b9bf5ceadb8ea850152db8ab0b3377f527ab7ce78ae9a07dd7a",
+    "b47fbca780e23def8e1a6d02a296d05bdf381180e8c64c008c26afea1fba9908",
+    "48d8e567ff4e3c2a33bf8a2baa74e0fc8d8e4a910f91165df4ae22b2fe8e8cb1",
+    "926d0b998374c64906b4b416b4d0fab5bc2e8746147511b47e7bc45a0394031b"
+   ],
+   "next": {
+    "branchedL2": 9.766489831022584e-05,
+    "chainRelative": "-1",
+    "conventionalL1": 0.0009834067808533245,
+    "conventionalL2": 9.770376871121645e-05,
+    "conventionalLinf": 2.2045855379188714e-05,
+    "nonzero": 285,
+    "nonzeroBranched": 284,
+    "relativeL2": 3.6059657701959686,
+    "relativeMax": 1.0
+   },
+   "principal": {
+    "branchedL2": 3.1943663500472896e-05,
+    "chainRelative": "-1",
+    "conventionalL1": 0.0001744312694213488,
+    "conventionalL2": 4.044151790560909e-05,
+    "conventionalLinf": 2.48015873015873e-05,
+    "nonzero": 103,
+    "nonzeroBranched": 102,
+    "relativeL2": 1.135005389930469,
+    "relativeMax": 1.0
+   },
+   "sumAbsB": 1007.2222222222222
+  },
+  "baseDenominator": "5040",
+  "changedByGrade": {
+   "1": 0,
+   "2": 0,
+   "3": 0,
+   "4": 0,
+   "5": 0,
+   "6": 0,
+   "7": 0,
+   "8": 1,
+   "9": 7
+  },
+  "lowerConditionsEach": 85,
+  "matched": {
+   "H": 65.10416666666667,
+   "M": 65.10416666666667,
+   "integerProfileSHA256": [
+    "9d8aa099e798b1bbabc95dfdfffc09525c2693f344ce326baeeca1cf2604b093",
+    "d2cc508f290bb72b1e538765eec6a3e26d24271bad79ceb864365087b0e17a89",
+    "cc2f678001b0bee47224274805b2446de3166b886f887ab81c2a0e22d33e188e",
+    "d80703c684014efcb47ae8e3bcd8907b4c4fa9486931f132ab9130094008d393",
+    "7b1ffc1b07a26f244f1bea467bd7212eb88a216f79dce1c49a45607eda5e8559",
+    "b378375ed5992cb0a6d366425ed69589ec469b0a36c9fe7a5d20ce2b8a357639",
+    "213f4cee395dc3882daf1fc76b96e2a4b620b74c3e13ae4bd15cfd1bb5847e82",
+    "6cca6a518fd72ff046b1656e89f1f7ba37ae462a870a6aee6942b0c24e9c7077",
+    "60271e2e3b3a3665dc7c5cc82d0ae19d80ea93a48c9bfc4347e1ee313a5e2f34"
+   ],
+   "next": {
+    "branchedL2": 9.382807260636607e-05,
+    "chainRelative": "-1",
+    "conventionalL1": 0.000957227327590538,
+    "conventionalL2": 9.38685318275173e-05,
+    "conventionalLinf": 1.7546701220170608e-05,
+    "nonzero": 285,
+    "nonzeroBranched": 284,
+    "relativeL2": 4.9802356158003445,
+    "relativeMax": 3.5
+   },
+   "principal": {
+    "branchedL2": 3.1943663500472896e-05,
+    "chainRelative": "0",
+    "conventionalL1": 0.00014962968211976147,
+    "conventionalL2": 3.1943663500472896e-05,
+    "conventionalLinf": 1.7715419501133787e-05,
+    "nonzero": 102,
+    "nonzeroBranched": 102,
+    "relativeL2": 0.5368772999217013,
+    "relativeMax": 0.42857142857142855
+   },
+   "sumAbsB": 1007.2222718253968
+  },
+  "matchedDenominator": "40320",
+  "name": "Euler extrap 7",
+  "order": 7
+ },
+ {
+  "allCompared": 486,
+  "base": {
+   "H": 1.0,
+   "M": 1.6363636363636365,
+   "integerProfileSHA256": [
+    "8dd8e2e625f60e7eef56fd2624fddc5bbb69d8d9dff05494d2ae022a92ba19de",
+    "05283589d2585a74a45e105b30932e4b001b56609a62fd93052f4d0b2e87b6c7",
+    "53216414d09fa26892a2d2d6d3963b7d5023b9907df4be573d405120402ec8f9",
+    "8d714cf382d2916783b46701221ad0a624a074b76d54d02183d5b3f040a4473a",
+    "8b64fc2dfeb1b1a4eef7d1343ad4fc821f09b5a1220d8dac724426dc57494441",
+    "408c4c2d6bd0373ae7db44d4bf6d23f394c69d11c42f7abc33f26bf6cb5469b3",
+    "aa3394cdc90386116b34335a04465c39420b5836cc044573724f93672e19aecd",
+    "1cee6bc78b702734e3a44736b7f64285450a3726e80bc39f5e82eeb8ea6da855",
+    "9eea1bf4ddf6ae9c42f1481b22f1cc0fc9f12300fd0bd9dd9e58c7203643b99b"
+   ],
+   "next": {
+    "branchedL2": 2.1078260319091533e-05,
+    "chainRelative": "-1/2",
+    "conventionalL1": 0.00023780166836526146,
+    "conventionalL2": 2.1123247209802292e-05,
+    "conventionalLinf": 4.742503295744037e-06,
+    "nonzero": 284,
+    "nonzeroBranched": 283,
+    "relativeL2": 0.9806916101904568,
+    "relativeMax": 0.5
+   },
+   "principal": {
+    "branchedL2": 1.1019314619897164e-05,
+    "chainRelative": "-11/54",
+    "conventionalL1": 6.509836756750336e-05,
+    "conventionalL2": 1.2122283978421011e-05,
+    "conventionalLinf": 5.469710330821442e-06,
+    "nonzero": 93,
+    "nonzeroBranched": 92,
+    "relativeL2": 0.23388347816541805,
+    "relativeMax": 0.2037037037037037
+   },
+   "sumAbsB": 2.132275132275132
+  },
+  "baseDenominator": "332640",
+  "changedByGrade": {
+   "1": 0,
+   "2": 0,
+   "3": 0,
+   "4": 0,
+   "5": 0,
+   "6": 0,
+   "7": 0,
+   "8": 1,
+   "9": 8
+  },
+  "lowerConditionsEach": 85,
+  "matched": {
+   "H": 1.0,
+   "M": 1.6363636363636365,
+   "integerProfileSHA256": [
+    "74d08bdf9f67bd2c6b1f6dc986ed128fcfda226507ec0310d0dc3d017099ec88",
+    "3b4faabcefe38a9716809457c77645120987036fbe0289851841a2a40dd0fb67",
+    "6c465889adc36999bed6a77d106d35c0d9ab217efb5ec4c9d3a58e3e99c04deb",
+    "68a46ab3601a8330a8d3f5fab1a1975466001065b1c433fc666b7e30df3eb113",
+    "09f997473938f99a70df23b160aba881837dfe09499d064ddb08830cf3392d83",
+    "951cab30dfd2a0c9e9a9a404f755460196995f2ab6a927341eb6829434ccd414",
+    "431df7c624c79fecbaacdb560de5d664786a0fa546ecbfda0589ecf28f946d2e",
+    "13cea8b33e22ddf1f237b228487448f28fd4881b6fbaf1bf4266678cab3c3e03",
+    "b98cddf7f176f21e805dfca792d412d55307c689657fe2fbd4faa5ef6450cbaa"
+   ],
+   "next": {
+    "branchedL2": 2.0581612294242995e-05,
+    "chainRelative": "-1",
+    "conventionalL1": 0.00023527558076972944,
+    "conventionalL2": 2.0765279267533607e-05,
+    "conventionalLinf": 4.742503295744037e-06,
+    "nonzero": 284,
+    "nonzeroBranched": 283,
+    "relativeL2": 1.3061617357024335,
+    "relativeMax": 1.0
+   },
+   "principal": {
+    "branchedL2": 1.1019314619897164e-05,
+    "chainRelative": "0",
+    "conventionalL1": 6.004619237643929e-05,
+    "conventionalL2": 1.1019314619897164e-05,
+    "conventionalLinf": 5.469710330821442e-06,
+    "nonzero": 92,
+    "nonzeroBranched": 92,
+    "relativeL2": 0.11491859055934892,
+    "relativeMax": 0.10493827160493827
+   },
+   "sumAbsB": 2.1322880076936377
+  },
+  "matchedDenominator": "827714764800",
+  "name": "Butcher 6 doubled 7",
+  "order": 7
+ },
+ {
+  "allCompared": 1205,
+  "base": {
+   "H": 1.0,
+   "M": 15.644444444444444,
+   "integerProfileSHA256": [
+    "9ce504a9f45d518c2c28d3003a003d3ec166ba7c57dd0f00040edd3f60af1efe",
+    "d5aeb2103b721def59c3d177a7dac89d1295aea447af5fde58493b805ca4afe0",
+    "6ecf73d981362f5b8750b8dd736bfd8694f345ce3db4e526379b5b904f0c435b",
+    "325183b42650cf5a9ef9ae03019b1ec6d2fefc21c04c5d34b19f47ffdfd62bf3",
+    "193a73c9fe3482edabf573b71d3f27e4745010faa2d3424fea77934b5387cd7b",
+    "5897aabc046f096ea68e84a2f00801e79979fe2ed3f1985fd384d7f80e4d3441",
+    "42f77eb1bfbbe48facbc6e6212e02f3ce4221715bfb036392a21eec2bb341d2a",
+    "966cbce30809f141f1f5348b107e2a2f26d0f70f2b12b856d0ee4ae5987bf79c",
+    "fd1473749d0df61c768f2309db28717b4b3c0e0b7f90b4b56161280dc4a8b3c7",
+    "0ebcf416bb43de32feac3247716a393b2d02c166d4fd77f9784ee28640cc1ce7"
+   ],
+   "next": {
+    "branchedL2": 3.1643552098900866e-05,
+    "chainRelative": "-1111/7776",
+    "conventionalL1": 0.0005523716020224431,
+    "conventionalL2": 3.164357659371543e-05,
+    "conventionalLinf": 7.039874420275655e-06,
+    "nonzero": 719,
+    "nonzeroBranched": 718,
+    "relativeL2": 2.472429604908623,
+    "relativeMax": 0.7105874199817102
+   },
+   "principal": {
+    "branchedL2": 1.0898267987976331e-05,
+    "chainRelative": "-85/576",
+    "conventionalL1": 0.00013634068739521414,
+    "conventionalL2": 1.090585251049976e-05,
+    "conventionalLinf": 2.2363742664990095e-06,
+    "nonzero": 286,
+    "nonzeroBranched": 285,
+    "relativeL2": 0.35890419122734973,
+    "relativeMax": 0.14756944444444445
+   },
+   "sumAbsB": 1.0
+  },
+  "baseDenominator": "3099600",
+  "changedByGrade": {
+   "1": 0,
+   "10": 9,
+   "2": 0,
+   "3": 0,
+   "4": 0,
+   "5": 0,
+   "6": 0,
+   "7": 0,
+   "8": 0,
+   "9": 1
+  },
+  "lowerConditionsEach": 200,
+  "matched": {
+   "H": 1.0,
+   "M": 15.644444444444444,
+   "integerProfileSHA256": [
+    "a44b918ab253ff5412effd625e9b6cf521b2894626351e25117490928bbf0c12",
+    "689ed5b1248da2e9b2ce935e72466590d8ad621ec31fce64221a58f5f4a38399",
+    "961f6bfca89c1d280e4a69521e22ce1fb9c2b58f499028f6081070ac4f1bfd74",
+    "5341bfb8656b85e1aec63a69457486f4f12a72183b4dc8f6040b4ecb80ec44a5",
+    "24204e8df58164a27c9badbb3c77fbe96803f5aa30621572edddd7f18b2ac277",
+    "9ae15ff527e25d6fcb1c390384b37bcd04a0ee1441bffa272dfeefc4d41adb37",
+    "8791c22a2026a4f98dae799f9d460d160a999a9d188d33025ef0209aba1fa9e1",
+    "d71f00f4ef7433b8eaa0a2dc128aee085574649ef486459350fa6e61b3019466",
+    "9de1218694c1110b20f4ea379d626759f0305cd8dbc94d1eacd356eff73b09a4",
+    "14bab5a7584dc415a1ee1855fceedda98b60f56d1590919bed2a79cfd894f8dd"
+   ],
+   "next": {
+    "branchedL2": 3.162278140674797e-05,
+    "chainRelative": "-1",
+    "conventionalL1": 0.0005502525424581104,
+    "conventionalL2": 3.1623982109836305e-05,
+    "conventionalLinf": 7.039874420275655e-06,
+    "nonzero": 719,
+    "nonzeroBranched": 718,
+    "relativeL2": 2.47433182027454,
+    "relativeMax": 1.0
+   },
+   "principal": {
+    "branchedL2": 1.0898267987976331e-05,
+    "chainRelative": "0",
+    "conventionalL1": 0.00013593402556638797,
+    "conventionalL2": 1.0898267987976331e-05,
+    "conventionalLinf": 2.2363742664990095e-06,
+    "nonzero": 285,
+    "nonzeroBranched": 285,
+    "relativeL2": 0.32716276919435083,
+    "relativeMax": 0.1358667695473251
+   },
+   "sumAbsB": 1.0000013375541676
+  },
+  "matchedDenominator": "4627678003200",
+  "name": "Fehlberg 8",
+  "order": 8
+ },
+ {
+  "allCompared": 1205,
+  "base": {
+   "H": 1.0,
+   "M": 5.9788070175438595,
+   "integerProfileSHA256": [
+    "72cbaf6103d70fa6e02b7f6ecdf725a14c432cdb71a0c834c1e4c2b0ca1b98d2",
+    "d0b553df796aeea63cd4d02dba73fb904e04a44e9bc34df174d117cf63f88790",
+    "a2891ea04a71e987c022c1f93b812737015ed9f6209729cc9af2abb94d6732bd",
+    "96091d9db5f8f512481772011b4a07c317e8fec556e11e80e9edafb7669d00a7",
+    "deb13f9625e454578b8745d8fd9f09503605a96535d6dad3ff6e5d6303d0ca4a",
+    "3db0d4833adca2eed70f8fd7743b47e624039060a293964f30055df377b69845",
+    "b48954077b32c35d9090f7d935b1b56325e8f1b411e7fba01c10f74edcde4ecb",
+    "bb46a75d58ee005fde14de7e954ac46b8fe61475c92828981beb94750f9d3fba",
+    "cba3012cd309df5e97c54cb3a1875214d81f9a633f2a23d9fbf1a7941446319e",
+    "89b0055243719ccb43a2a8901daebf20718059738c860ce750e1f7d75b7ffef4"
+   ],
+   "next": {
+    "branchedL2": 3.8308941345100996e-05,
+    "chainRelative": "-16369/17640",
+    "conventionalL1": 0.0006545659428255822,
+    "conventionalL2": 3.8309794810828964e-05,
+    "conventionalLinf": 8.898625607492934e-06,
+    "nonzero": 719,
+    "nonzeroBranched": 718,
+    "relativeL2": 6.865426137551884,
+    "relativeMax": 4.094649057539683
+   },
+   "principal": {
+    "branchedL2": 1.7412012382297423e-05,
+    "chainRelative": "-96269/470400",
+    "conventionalL1": 0.00019670985411290295,
+    "conventionalL2": 1.7421143404675828e-05,
+    "conventionalLinf": 3.9356069808875935e-06,
+    "nonzero": 286,
+    "nonzeroBranched": 285,
+    "relativeL2": 0.8456308799325046,
+    "relativeMax": 0.5348852040816326
+   },
+   "sumAbsB": 1.0
+  },
+  "baseDenominator": "181446105456000",
+  "changedByGrade": {
+   "1": 0,
+   "10": 9,
+   "2": 0,
+   "3": 0,
+   "4": 0,
+   "5": 0,
+   "6": 0,
+   "7": 0,
+   "8": 0,
+   "9": 1
+  },
+  "lowerConditionsEach": 200,
+  "matched": {
+   "H": 1.0,
+   "M": 5.9788070175438595,
+   "integerProfileSHA256": [
+    "da6726faad6b862cad783611c4b6c1d3d7a37d16e8b4ddd484c9c99915e5a3c1",
+    "11025ac78edd1053b8b2824b1552363e31a4d785b4cdd56e574a9959bb52f227",
+    "c10ec608f532d9c3b15ef4c0d550534ab346f86aa0c73d8bcded58a6b3202d7b",
+    "e3cf4dba63c68e5d71b958feba371aed7f2da57ce34952418bf79709f71536c7",
+    "66df254af050a0716d3915e3e247393057043e5f2796a48a0c13e94014c31522",
+    "c7c698fbb9145ce4f134865b632cd77bfccca919da90d1c2d8ec8d63c4f8328c",
+    "93e0d38e3206bb72b55852f832829847751f646f901dd13d5c1f4dea83685857",
+    "a8656a726dd2b97381c9ad42054dba38b675d496a6320a6caa6e6dc0d9c1dc91",
+    "ae47a36946e11c2e10466eb097e164f9d169847ce8fe1f9166790c2ad811a5bd",
+    "6361bb4c003e8ddb11d769c625599cd8550fd8653ab8dbebfb57fbf9a220ebf7"
+   ],
+   "next": {
+    "branchedL2": 3.826080977174217e-05,
+    "chainRelative": "-1",
+    "conventionalL1": 0.0006519929640734893,
+    "conventionalL2": 3.826180216578569e-05,
+    "conventionalLinf": 8.898625607492934e-06,
+    "nonzero": 719,
+    "nonzeroBranched": 718,
+    "relativeL2": 6.089998844761373,
+    "relativeMax": 3.271876012309686
+   },
+   "principal": {
+    "branchedL2": 1.7412012382297423e-05,
+    "chainRelative": "0",
+    "conventionalL1": 0.00019614588396741532,
+    "conventionalL2": 1.7412012382297423e-05,
+    "conventionalLinf": 3.9356069808875935e-06,
+    "nonzero": 285,
+    "nonzeroBranched": 285,
+    "relativeL2": 0.820492861396109,
+    "relativeMax": 0.5348852040816326
+   },
+   "sumAbsB": 1.000001307554961
+  },
+  "matchedDenominator": "23225101498368000",
+  "name": "Verner 8",
+  "order": 8
+ },
+ {
+  "allCompared": 1205,
+  "base": {
+   "H": 194.4,
+   "M": 194.4,
+   "integerProfileSHA256": [
+    "68bc5ec90a2d9464eba42cbe67ccf5a442629e039a2e7d21942c0ea7420b4576",
+    "9543d8bc7a8a0af57b96104d9cc103f76d4f55f042df42962c924c8a16c772fe",
+    "8d180932fe8951926ac2afe5e451fb83849f889944e311100c3c202b3eb84988",
+    "92d4163476e046c1d720f1991f4060034f6cfb54961966e7cca13b685edafad0",
+    "02dc318d01247416a3ca46ba3cb0e53f1f04380741755f215c57cbc9aa9dc707",
+    "baaf659fa3768b9bf5ceadb8ea850152db8ab0b3377f527ab7ce78ae9a07dd7a",
+    "b47fbca780e23def8e1a6d02a296d05bdf381180e8c64c008c26afea1fba9908",
+    "10ef311161098d2cd5c9e44b64cc01d5c8b0f4ba48ca82ef29118e36daf771ea",
+    "2eb555e246fb91a3721d9a3138bb54762ece4034716e928c766e4e2250db37f8",
+    "e1bb0aa705475038c0fff942f47e4ed3edb51c8bc645cc568024f432fde62708"
+   ],
+   "next": {
+    "branchedL2": 1.3617345867989554e-05,
+    "chainRelative": "-1",
+    "conventionalL1": 0.00019808760699082322,
+    "conventionalL2": 1.3620133959426885e-05,
+    "conventionalLinf": 2.48015873015873e-06,
+    "nonzero": 718,
+    "nonzeroBranched": 717,
+    "relativeL2": 3.891690963259873,
+    "relativeMax": 1.0
+   },
+   "principal": {
+    "branchedL2": 4.1691654546035195e-06,
+    "chainRelative": "-1",
+    "conventionalL1": 3.0299375006561268e-05,
+    "conventionalL2": 4.997599325274685e-06,
+    "conventionalLinf": 2.7557319223985893e-06,
+    "nonzero": 262,
+    "nonzeroBranched": 261,
+    "relativeL2": 1.1477719352157132,
+    "relativeMax": 1.0
+   },
+   "sumAbsB": 3391.9142857142856
+  },
+  "baseDenominator": "5040",
+  "changedByGrade": {
+   "1": 0,
+   "10": 8,
+   "2": 0,
+   "3": 0,
+   "4": 0,
+   "5": 0,
+   "6": 0,
+   "7": 0,
+   "8": 0,
+   "9": 1
+  },
+  "lowerConditionsEach": 200,
+  "matched": {
+   "H": 194.4,
+   "M": 194.4,
+   "integerProfileSHA256": [
+    "f233032bb043772436c0f961f4396914ad5a12ea076ab73a843f93ea9a3f0e71",
+    "de8c17d33422d6e48976a2f87c1e7b588538e7ca8e8bcd0bc18d21b3afe032e5",
+    "8bd32809ac665bea2b6a89c125f28630573c1da6eced3bb9c5dd2f7be71d9619",
+    "817a98369c2511a126216284093ba0980aaf19cb8091571bfa0b66b5ff857598",
+    "ac1083666dd39b551b5c5e2601a9d92263d1b327cd484c227758e434856658df",
+    "c5b9dddf39c2955d9dcd2574f4f418b34efef0319936bb8e7e68098a2d4df1a5",
+    "5d75ffdcb0d2e9b2e16429674b9aecbbf0e5c4a279a59a1de96fe6a0cc4db94b",
+    "2592e68a92ceae7e879771e37e00ee9a8c29967d07bbd6c9fec60f9f5636fd56",
+    "8422e63b727a480196f0ff98fdca44ffdd3b513cf885b314c1ecbcb2b8df886d",
+    "6914774947fe5491bc39a4a8b9c96420cbc6daf78af1e3e7346c1951569ebc06"
+   ],
+   "next": {
+    "branchedL2": 1.3264220122317555e-05,
+    "chainRelative": "-1",
+    "conventionalL1": 0.00019505630187618479,
+    "conventionalL2": 1.3267082423712275e-05,
+    "conventionalLinf": 2.0151289682539685e-06,
+    "nonzero": 718,
+    "nonzeroBranched": 717,
+    "relativeL2": 5.704618005686932,
+    "relativeMax": 4.0
+   },
+   "principal": {
+    "branchedL2": 4.1691654546035195e-06,
+    "chainRelative": "0",
+    "conventionalL1": 2.7543643084162677e-05,
+    "conventionalL2": 4.1691654546035195e-06,
+    "conventionalLinf": 2.066798941798942e-06,
+    "nonzero": 261,
+    "nonzeroBranched": 261,
+    "relativeL2": 0.5633652591958644,
+    "relativeMax": 0.4375
+   },
+   "sumAbsB": 3391.9142912257494
+  },
+  "matchedDenominator": "362880",
+  "name": "Euler extrap 8",
+  "order": 8
+ },
+ {
+  "allCompared": 1205,
+  "base": {
+   "H": 1.0,
+   "M": 1.0,
+   "integerProfileSHA256": [
+    "2ab4e55c7fdf332c78e4f36966a981f452ffb6758026085a4ad9df565a1df82d",
+    "0033af990f6e6cd1d6761244b432a86ceb5d34400e965dacaa6fde35e3b679b1",
+    "6d50ba441b8709143dc8121304461e6b50e4cf91b0012567dfa769c169978b60",
+    "1c45808d4dacbc55b30e13f1b980d354974a86ededbfe8488c86172a7e7c7ddc",
+    "483291e5ab43b9442c1ebaa1b85e878a577733ee381724586b0772bb8565612a",
+    "ab008e7809e3b3ad7319d0605b09b2d726d3610b00a3d002f675666980554ebb",
+    "aac74d60c1a14aaddb1bdcb8bd53e05dfa322a464ed5c4ea1bd3a155e72e32c9",
+    "258072c33edc6f6111d6def8c6af404fd57bbef18098c1f0ee237b9a29558a03",
+    "a27d2a67354c323a1c471ee086adfbe83eb972d3ca08d5188b55c73f1834d8e6",
+    "8ef109d4847e9f3f8487efc34590c1918e9fff62dd21ff425f3145b687615804"
+   ],
+   "next": {
+    "branchedL2": 1.521225041004162e-05,
+    "chainRelative": "-1",
+    "conventionalL1": 0.0002795240539395293,
+    "conventionalL2": 1.521474623916195e-05,
+    "conventionalLinf": 3.3154899691358025e-06,
+    "nonzero": 718,
+    "nonzeroBranched": 717,
+    "relativeL2": 1.9571329264703525,
+    "relativeMax": 1.0
+   },
+   "principal": {
+    "branchedL2": 7.2046874221941655e-06,
+    "chainRelative": "-7/16",
+    "conventionalL1": 8.437873194457362e-05,
+    "conventionalL2": 7.3048662614404805e-06,
+    "conventionalLinf": 1.5500992063492063e-06,
+    "nonzero": 263,
+    "nonzeroBranched": 262,
+    "relativeL2": 0.5030324872263026,
+    "relativeMax": 0.4375
+   },
+   "sumAbsB": 6.212698412698413
+  },
+  "baseDenominator": "10080",
+  "changedByGrade": {
+   "1": 0,
+   "10": 8,
+   "2": 0,
+   "3": 0,
+   "4": 0,
+   "5": 0,
+   "6": 0,
+   "7": 0,
+   "8": 0,
+   "9": 1
+  },
+  "lowerConditionsEach": 200,
+  "matched": {
+   "H": 1.0,
+   "M": 1.0,
+   "integerProfileSHA256": [
+    "7ca4c8d7e5a06d44466d96c24106ca8318bb75995acd8f08722002659f35f531",
+    "307f5b3c0d75a6baec32536962c304e7159d76993957fbbb8dc01a612ea9543b",
+    "0f4ef6cca1257a11287c7947bcf4331f0f73768d0ea0ffb6c9bbdae8486754c5",
+    "ed0e6f3c5c0b0ff18e6d1048fc7cbc31127cf7670ba0a43e13f35fb4fcf62d15",
+    "bcadd5f968dde46eae7a00d14ae6a5a8022ece69d98d7fa3251eb9af4161e379",
+    "f795e0c15566e3d7b19f12ce645bb9d74d15ad855c7af3316e36486594e92101",
+    "807ff1509c98dce441811f17d736dc5ca576f1d65efe8272035d73affd9f8ade",
+    "3c29ebe73e4e4a53dff0a97e723dda398a2df7f8b0e991b07da3c1e8fc3ec8d9",
+    "18fc7dc902c3381eb4c537aeb295db11466bb07ef75f25458ba9033f10e07d61",
+    "1b5b234da559030212f1513865a2bbadbe1369974ac5199bccda4fc75cf7dee8"
+   ],
+   "next": {
+    "branchedL2": 1.5171672302490039e-05,
+    "chainRelative": "-1",
+    "conventionalL1": 0.000278624135233621,
+    "conventionalL2": 1.5174174805847752e-05,
+    "conventionalLinf": 3.3154899691358025e-06,
+    "nonzero": 718,
+    "nonzeroBranched": 717,
+    "relativeL2": 2.467791234680844,
+    "relativeMax": 1.5390625
+   },
+   "principal": {
+    "branchedL2": 7.2046874221941655e-06,
+    "chainRelative": "0",
+    "conventionalL1": 8.317309922852424e-05,
+    "conventionalL2": 7.2046874221941655e-06,
+    "conventionalLinf": 1.5500992063492063e-06,
+    "nonzero": 262,
+    "nonzeroBranched": 262,
+    "relativeL2": 0.24826484488360465,
+    "relativeMax": 0.15625
+   },
+   "sumAbsB": 6.212700823963845
+  },
+  "matchedDenominator": "5806080",
+  "name": "midpoint extrap 8",
+  "order": 8
+ },
+ {
+  "allCompared": 3047,
+  "base": {
+   "H": 2.0,
+   "M": 1567.624060150376,
+   "integerProfileSHA256": [
+    "130a9e940b8d4b8c97ff7a64f964f5c4ca66a6b8288b2deb83c562887d23c3b5",
+    "ab404b31ecba41a62bec606f4a8de7786f27824356ed34fbe1106a2b5b40b6d4",
+    "5eb288bc036f74a58a4084bef27f6b2bfdbdbf7f7773cf41fe133d8f7b77f099",
+    "5a20f2beb5f4728c3594ba66e7f22c119219db42f0c8478e08d528c94f4bd41d",
+    "b1214300ead65e93d324f8fa517863669dc01db2140c22a3cdb86d53d14b2331",
+    "7653bdfef45830dc85ccd057e33e07ce9a0f3c9c6a0644261aff452357f05040",
+    "b93fe7b88aed3d924dbe3b1dfb753346fe41473ab088711d73ccd05e18bcb577",
+    "b2e3dd6b89d7db0d9939623ef9baec2248c94b79db8bca5acaedefb96d98d8b1",
+    "c9c4215ad0cf8f8e00ac8f77cabdc6a914afc468a896844a8044a51f6d200a7e",
+    "bc6666b4a0f0fa4b0859651c907abf63c4bfa246e4edfc980ad62703f714e5f7",
+    "dc974e444d5f7f480ed4e833910a61029bb035c2ccee8e3ad49d3924e1f55c9a"
+   ],
+   "next": {
+    "branchedL2": 9.410414059170805e-05,
+    "chainRelative": "-1505503/113750",
+    "conventionalL1": 0.0025359721944246166,
+    "conventionalL2": 9.410472472092245e-05,
+    "conventionalLinf": 1.7781673380631713e-05,
+    "nonzero": 1842,
+    "nonzeroBranched": 1841,
+    "relativeL2": 47.381637062295994,
+    "relativeMax": 13.235191208791209
+   },
+   "principal": {
+    "branchedL2": 3.200717142674694e-05,
+    "chainRelative": "-7167/32500",
+    "conventionalL1": 0.0004866728278833579,
+    "conventionalL2": 3.200722911725163e-05,
+    "conventionalLinf": 8.783895502645502e-06,
+    "nonzero": 719,
+    "nonzeroBranched": 718,
+    "relativeL2": 6.6830157710671925,
+    "relativeMax": 2.780013186813187
+   },
+   "sumAbsB": 1.8678601491101492
+  },
+  "baseDenominator": "3941167085856000",
+  "changedByGrade": {
+   "1": 0,
+   "10": 1,
+   "11": 10,
+   "2": 0,
+   "3": 0,
+   "4": 0,
+   "5": 0,
+   "6": 0,
+   "7": 0,
+   "8": 0,
+   "9": 0
+  },
+  "lowerConditionsEach": 486,
+  "matched": {
+   "H": 2.0,
+   "M": 1567.624060150376,
+   "integerProfileSHA256": [
+    "b361644ac4f414c109579d5f95da1cc36c1617b978359cdffad0241be36925d3",
+    "37b23a3e0fc9309e1b0e7c513616d6a69333a6e30cf13fa3df29605691ddba80",
+    "59ca7af22feeac63763773b1bdca39f05c6f721b0ce384a61e4ca8bc90789858",
+    "428530b3f9f8a1e0c356046c1f963d1edb07f9535e0f896c72c0417628ed626b",
+    "2c8daa8dbd9267ed43298dfaadce08ee92ec8e8d4f978ccfa8e648d12843b55a",
+    "663230ec13c09992eda1fe77c29529ff1e7278c3f2ff2c5e6ec44cc262a563c5",
+    "7a9806efa3cd610b6f808a1bde31420b4bf8a78ce55a6c3404c08b4185e0afb9",
+    "868c618026c3aa81ea441152912004f0c0f78009d5f618cff1c03ee71b2e01e9",
+    "844c9320bede98bd97a04f93ae5bcb2e6103689f4439a3683f1ab9411a6872d8",
+    "48e84541fd92cfa29804d8d551a592ae01b55d86b53ad148ab2bb242f5dc36b8",
+    "52e2f75c6f878b889fe5fe22562876cefdb73d9aa3979a2ffab4cda53090caa4"
+   ],
+   "next": {
+    "branchedL2": 9.410402912383697e-05,
+    "chainRelative": "-1",
+    "conventionalL1": 0.0025357365299751625,
+    "conventionalL2": 9.410403245848762e-05,
+    "conventionalLinf": 1.7781673380631713e-05,
+    "nonzero": 1842,
+    "nonzeroBranched": 1841,
+    "relativeL2": 45.665080384620715,
+    "relativeMax": 10.04087380952381
+   },
+   "principal": {
+    "branchedL2": 3.200717142674694e-05,
+    "chainRelative": "0",
+    "conventionalL1": 0.00048661205763508766,
+    "conventionalL2": 3.200717142674694e-05,
+    "conventionalLinf": 8.783895502645502e-06,
+    "nonzero": 718,
+    "nonzeroBranched": 718,
+    "relativeL2": 6.679376420660629,
+    "relativeMax": 2.780013186813187
+   },
+   "sumAbsB": 1.8678610427643345
+  },
+  "matchedDenominator": "7882334171712000000",
+  "name": "ERK9-rational-triple",
+  "order": 9
+ },
+ {
+  "allCompared": 3047,
+  "base": {
+   "H": 3.8129298880928695,
+   "M": 54.0,
+   "integerProfileSHA256": [
+    "06e4a1fcc6a02c5d04c0ca4819b79e47881396d92fa43b7fdba2e8bd9936220e",
+    "543c9c3b44d05876c5bc0c656a43f81abc84447c451c80641f5545c79d2de237",
+    "834b01e119fbd2b527af8e48570a67a2dde9d677b6786aac1dfe0c84ee99f94d",
+    "2af1753637c8e401fa2c073bab3d15d0b9fd25a7465d5ba441c36ec4cb5b7a2d",
+    "090216be01746dcdf65ca3427abd1500bdb94855ac73cb89c474984f41dd58a8",
+    "8c454b5d76f82bd5fa957dec2ef96cbfc8409cf5b21da029f838ea8ea32c7409",
+    "fd0e0b08076de0be4acaab8bc70ea72b55ce45f3616f6948ee9e2be956e1da71",
+    "c675d006729f5b2e98ecf771c85d705277ccec9fcee468bb5d7359f8b027f8d1",
+    "3d6bac880b540920a7b73a7fcf2cbf7b6c784c673dcdfe5855ede4dcc9f85b33",
+    "493ecc2cac982f47aca8feb68f8c205f1c1f2be300a7a1e58588a9b5c8293e4d",
+    "0324400249aad7df29a0a5ee0477513190d3f419645291cd304fb125730e8590"
+   ],
+   "next": {
+    "branchedL2": 0.008715272475928395,
+    "chainRelative": "66607/15552",
+    "conventionalL1": 0.05853977328140067,
+    "conventionalL2": 0.008715272476588853,
+    "conventionalLinf": 0.003313526238308507,
+    "nonzero": 1842,
+    "nonzeroBranched": 1841,
+    "relativeL2": 2107.276850692869,
+    "relativeMax": 1046.4912984811115
+   },
+   "principal": {
+    "branchedL2": 0.005269748290162271,
+    "chainRelative": "-29627/5184",
+    "conventionalL1": 0.01637266152101245,
+    "conventionalL2": 0.005269748525504264,
+    "conventionalLinf": 0.002622750589035215,
+    "nonzero": 719,
+    "nonzeroBranched": 718,
+    "relativeL2": 924.6341187030721,
+    "relativeMax": 881.6214855415251
+   },
+   "sumAbsB": 10.61674496896567
+  },
+  "baseDenominator": "167647010724053278598487250944000",
+  "changedByGrade": {
+   "1": 0,
+   "10": 1,
+   "11": 10,
+   "2": 0,
+   "3": 0,
+   "4": 0,
+   "5": 0,
+   "6": 0,
+   "7": 0,
+   "8": 0,
+   "9": 0
+  },
+  "lowerConditionsEach": 486,
+  "matched": {
+   "H": 3.8129298880928695,
+   "M": 54.0,
+   "integerProfileSHA256": [
+    "3eb144ff2f1c3eebb7a6c575df190388cdffb914c3476bfb1b92a15c91eeb725",
+    "848d8f7f7b0d92d3b5108a2d867cfcdfa093fc19b69a1d98be71a952992dfa31",
+    "5748fc51dd24281126f4543143747059400433f1fd4ff07e99c03db744c1db9e",
+    "8e8c94ad4ef922a282c0ffb1ded74dd6c1db5433b83716432060c6c013ec041c",
+    "e241f1a5400c95626ee37dee0a454fe2dd1f63304ca78d23278e111e11951646",
+    "a911b03dd8e86318a40e9319692aa3ad88131306b417aa5aab40c8b516e80e57",
+    "65d66d353c82203905172d340aaf0f18ae85f32ef9e06fa17b6aade49df98b05",
+    "28269293b2428194ff2a0de552eb4d3d39c9fcb477403c16e33aa45e2b553bba",
+    "21e2c8f654518032390d634346a067d4e4bb02fbe4bb884e3344daa2642aecdc",
+    "e99b5052d2d31da43178ecd5263afbb86980e6977a2a6adf5606056264df052e",
+    "9d19164eedbdaad15dcd9ef22cc36ed3cf059a58092d3931354b141433ea1c28"
+   ],
+   "next": {
+    "branchedL2": 0.008715271933982834,
+    "chainRelative": "-1",
+    "conventionalL1": 0.058536940685609856,
+    "conventionalL2": 0.00871527193401884,
+    "conventionalLinf": 0.003313526238308507,
+    "nonzero": 1842,
+    "nonzeroBranched": 1841,
+    "relativeL2": 2107.400216152706,
+    "relativeMax": 1046.4912984811115
+   },
+   "principal": {
+    "branchedL2": 0.005269748290162271,
+    "chainRelative": "0",
+    "conventionalL1": 0.016371086596829097,
+    "conventionalL2": 0.005269748290162271,
+    "conventionalLinf": 0.002622750589035215,
+    "nonzero": 718,
+    "nonzeroBranched": 718,
+    "relativeL2": 924.6164563075117,
+    "relativeMax": 881.6214855415251
+   },
+   "sumAbsB": 10.61674839339625
+  },
+  "matchedDenominator": "122214670817834840098297205938176000",
+  "name": "ERK9-moment-splice15",
+  "order": 9
+ },
+ {
+  "allCompared": 3047,
+  "base": {
+   "H": 8.04314236111111,
+   "M": 5704.0,
+   "integerProfileSHA256": [
+    "b65b760d961256e0cd91d1115e5860fe5b876787dabc3725a2b3d61bffc8a1d2",
+    "e96cbc22dd874521e5921b2e5758b8b6d730b1824437ba143e91a4ec00c8de23",
+    "6cf0bfb7ebebbcd748852569270ea9532f0d329fa527ff79e683149e631d2ab4",
+    "d6863c10ce99a7df62efa849d217572d4e127308fa63b64d549f0e0209eae32d",
+    "988bc0fc2963de3a865d68254dfb3e547e95ec727102db0bc54a0071becc2129",
+    "a12b8efaa7df7626838ecd2d4165e3b78e967c861eabc24c25739d0e12a3564d",
+    "b2e4b37ab17ec82f657e974495285fc8c75b102c7fd3d574997f1f84f43f178c",
+    "4ace491a3390137eeadd25a540a9ae10e583ad52c26666760ed0e03216c7656d",
+    "fa4f66fe8b6a767b94ae945c01c0dfcbe2bdfbb7e3ee42b313662d43b4e75619",
+    "0743265453e84b082e8799887b562fb7fd6a35c3f3cf82414f93034df01bf83b",
+    "de5668d6d41d8cb2b90a00cc48c2243e355ea25ffb9bb50b8444e02d10ccf0ef"
+   ],
+   "next": {
+    "branchedL2": 0.023152563840794994,
+    "chainRelative": "1391/6",
+    "conventionalL1": 0.15685013684283416,
+    "conventionalL2": 0.023152564569264258,
+    "conventionalLinf": 0.009922049445187259,
+    "nonzero": 1842,
+    "nonzeroBranched": 1841,
+    "relativeL2": 6924.084998908789,
+    "relativeMax": 4950.705791170635
+   },
+   "principal": {
+    "branchedL2": 0.0024156953251158893,
+    "chainRelative": "-143/2",
+    "conventionalL1": 0.01677271969744688,
+    "conventionalL2": 0.00241577567895671,
+    "conventionalLinf": 0.0010981198034769463,
+    "nonzero": 400,
+    "nonzeroBranched": 399,
+    "relativeL2": 282.0618750436526,
+    "relativeMax": 189.48639455782313
+   },
+   "sumAbsB": 5.788920634920635
+  },
+  "baseDenominator": "35271936000",
+  "changedByGrade": {
+   "1": 0,
+   "10": 1,
+   "11": 10,
+   "2": 0,
+   "3": 0,
+   "4": 0,
+   "5": 0,
+   "6": 0,
+   "7": 0,
+   "8": 0,
+   "9": 0
+  },
+  "lowerConditionsEach": 486,
+  "matched": {
+   "H": 8.04314236111111,
+   "M": 5704.0,
+   "integerProfileSHA256": [
+    "b65b760d961256e0cd91d1115e5860fe5b876787dabc3725a2b3d61bffc8a1d2",
+    "e96cbc22dd874521e5921b2e5758b8b6d730b1824437ba143e91a4ec00c8de23",
+    "6cf0bfb7ebebbcd748852569270ea9532f0d329fa527ff79e683149e631d2ab4",
+    "d6863c10ce99a7df62efa849d217572d4e127308fa63b64d549f0e0209eae32d",
+    "988bc0fc2963de3a865d68254dfb3e547e95ec727102db0bc54a0071becc2129",
+    "a12b8efaa7df7626838ecd2d4165e3b78e967c861eabc24c25739d0e12a3564d",
+    "b2e4b37ab17ec82f657e974495285fc8c75b102c7fd3d574997f1f84f43f178c",
+    "4ace491a3390137eeadd25a540a9ae10e583ad52c26666760ed0e03216c7656d",
+    "fa4f66fe8b6a767b94ae945c01c0dfcbe2bdfbb7e3ee42b313662d43b4e75619",
+    "9edef5771ab50c02215a0c42208c6d112833e06c781d339c0956d656768d8a8e",
+    "eeb3a7e28e1fec678153e7faa2b559dc96da8f052c7d1895472742054bee6468"
+   ],
+   "next": {
+    "branchedL2": 0.023152425495154137,
+    "chainRelative": "-1",
+    "conventionalL1": 0.1568002852348228,
+    "conventionalL2": 0.023152425495167692,
+    "conventionalLinf": 0.009922049445187259,
+    "nonzero": 1842,
+    "nonzeroBranched": 1841,
+    "relativeL2": 6912.46388666407,
+    "relativeMax": 4950.705791170635
+   },
+   "principal": {
+    "branchedL2": 0.0024156953251158893,
+    "chainRelative": "0",
+    "conventionalL1": 0.016753016214201732,
+    "conventionalL2": 0.0024156953251158893,
+    "conventionalLinf": 0.0010981198034769463,
+    "nonzero": 399,
+    "nonzeroBranched": 399,
+    "relativeL2": 272.849136617914,
+    "relativeMax": 189.48639455782313
+   },
+   "sumAbsB": 5.788973300019596
+  },
+  "matchedDenominator": "35271936000",
+  "name": "ERK9-moment-splice16",
+  "order": 9
+ },
+ {
+  "allCompared": 7813,
+  "base": {
+   "H": 7.51484819906105,
+   "M": 14.272828607646199,
+   "integerProfileSHA256": [
+    "d5297591dd316641b4642f33eb741b7937739f920335b12da4e8ac6d3f2572a6",
+    "2e11beb65f67120132a2b3861b9d5bb57be1c9f8316fb78b68b2e2eeb93a0bfc",
+    "e5a1ed24658334c46408d91538ee0ecf1dfe6680b4ea30d5df0db0ce062f4f37",
+    "e22ea8e351cb4b66ffe078e694b9679949def49025beedb3a804b6c3adc919a6",
+    "3c951caca4422c0b5bd17df7cfaacd61983b597718eb4ab0302c1f660fac1437",
+    "ea825b3797167a1e51704c223faf37b020131381c017aa563385c6fc821e3796",
+    "9401759df59f3cdba40b233ae1ab029c6a489f7ed1f8bd89705073760aeb4e1f",
+    "8a4a1c2e1267139dbc22cc4259ed426dbdfddef60ddbdf94df338dd5f2dc1fc0",
+    "c5586ae8d69494caa358086ce6de4dcb59536c6103a2d164820ecf87e19a0c86",
+    "9bd0037d012ce91b7280187c3642ba6132c991b11950b8423a024ef6c5806603",
+    "a80e728e7ba61142905bcbb17be7ed24f8ef696f044d9010cf735c919229e4d7",
+    "b32e36c50b5c52d07c0b13e6dc97bb85d268a2414cacfddf16d7966a150eca01"
+   ],
+   "next": {
+    "branchedL2": 0.00023735082579662175,
+    "chainRelative": "-182116846914164975627/269262219516856875",
+    "conventionalL1": 0.008085165631920714,
+    "conventionalL2": 0.00023735502581208158,
+    "conventionalLinf": 3.3915184543559345e-05,
+    "nonzero": 4766,
+    "nonzeroBranched": 4765,
+    "relativeL2": 1560.7856786878483,
+    "relativeMax": 676.3549941798045
+   },
+   "principal": {
+    "branchedL2": 0.00010740136111110606,
+    "chainRelative": "-11367479178938393777/143606517075657000",
+    "conventionalL1": 0.0019132217444366598,
+    "conventionalL2": 0.00010741966704161339,
+    "conventionalLinf": 2.5118190406390276e-05,
+    "nonzero": 1842,
+    "nonzeroBranched": 1841,
+    "relativeL2": 206.5001887923895,
+    "relativeMax": 116.39939676507818
+   },
+   "sumAbsB": 31.060631265008702
+  },
+  "baseDenominator": "1353980995532875019859622074612347006881991195414951057609378650925859190318740101845428799345122682869247400371158194076656253000000000000",
+  "changedByGrade": {
+   "1": 0,
+   "10": 0,
+   "11": 1,
+   "12": 11,
+   "2": 0,
+   "3": 0,
+   "4": 0,
+   "5": 0,
+   "6": 0,
+   "7": 0,
+   "8": 0,
+   "9": 0
+  },
+  "lowerConditionsEach": 1205,
+  "matched": {
+   "H": 7.51484819906105,
+   "M": 14.272828607646199,
+   "integerProfileSHA256": [
+    "bf216043ae92763e56a2aa2fe2006f2f9c9cc4d5cd958843fc0fc00254681dee",
+    "adf84bbbcaf88a8fee726c3d60aa7d1548e0468effaf871d4d175173d4107006",
+    "8afcfa5f8183683b48599f64a74401e4750692489cc9c7ef3790e2435cdba5f4",
+    "693deb5bee5652ac6252e6741d7fb0facebb1357a0f382fa84f2e6d277b1fb5e",
+    "b2ff2dafa33087f281aa4c86482fe6b9251f95d94479422ce8d958f4f2e75900",
+    "bd6c6a526caaa699033ed0751a24c4d9ce7a70e3a246ee2411311d5f4d6b9b50",
+    "5b3f2d6f62e6b79faec1223283bf3f5697bef71cde0092ae26bf6d316d33be1c",
+    "3be6d094b9eab5163e9a619e5997161a04079b4d836ceaecab8689420ff58bf5",
+    "2968100b96ee6f99a964a691add041abc45dbcfffad1a516227e94801be7b5d6",
+    "6ef35ae618a8d7e690c38595bfb69aed43b9ad475022bef799b59e7549278dc9",
+    "92cf14ae555f857c9a372db2a2003b6f11b79521087522684df17102b870198c",
+    "005c56b62310c3e52d79642b3b10fbb1e146e2edb30b85442495b6bc5abfa37a"
+   ],
+   "next": {
+    "branchedL2": 0.00023723191658465203,
+    "chainRelative": "-1",
+    "conventionalL1": 0.008079488430108913,
+    "conventionalL2": 0.00023723191659383796,
+    "conventionalLinf": 3.3915184543559345e-05,
+    "nonzero": 4766,
+    "nonzeroBranched": 4765,
+    "relativeL2": 1208.165535933989,
+    "relativeMax": 413.48864790571673
+   },
+   "principal": {
+    "branchedL2": 0.00010740136111110606,
+    "chainRelative": "0",
+    "conventionalL1": 0.0019112386915344714,
+    "conventionalL2": 0.00010740136111110606,
+    "conventionalLinf": 2.5118190406390276e-05,
+    "nonzero": 1841,
+    "nonzeroBranched": 1841,
+    "relativeL2": 190.72618425661264,
+    "relativeMax": 116.39939676507818
+   },
+   "sumAbsB": 31.060636203493893
+  },
+  "matchedDenominator": "8883469311691193005298980431531608712152744233117493888975133328724562147681253808207858352503349922305132193835168911336941675933000000000000",
+  "name": "ERK10-mirror-original",
+  "order": 10
+ },
+ {
+  "allCompared": 7813,
+  "base": {
+   "H": 2.661686862244898,
+   "M": 10.191758241758242,
+   "integerProfileSHA256": [
+    "40a682119bb526293d3561ad88813450b308de0cf315b42548e37b1529c4917c",
+    "562c5daaed62f849254dc8351788e80e4e19fb1d4b4f6cd348577e888ea94f23",
+    "e1300ccbc5b936583cd61d9178911f11f7f29a87aeaa75f7a9fc9c7254710549",
+    "5d72fce85f81f038ef64819022c3f9dd3b7241f3ea58267660c71de2b907f577",
+    "e3ea4195c6680650c110776f6f7fb91c57b50a21a72f3a90ebf9bdf431a8977d",
+    "a07ce4f21d548837f9dd9ca89dab3c8b2652567153378b797741786d8be5f11a",
+    "03d41d7472b38887012ce1b4cf5f0a86ecb58732c222b3ba4de4fc14f071150f",
+    "5523722c371e43bae216e1c9fdcb3daf32458a3141f58ea96e2c3c907c0ee243",
+    "92310520b204c1957cadc0fc08208b0934c22945e21ee31bbba098c0ec91e855",
+    "ba5927ca857513d50d34c52d31feffdd2d67233b2e5b2e6b7c3bd5720e7efe13",
+    "62439e0e81b055e346392666f5b39f681d41b38b9f0b169098bc740ba4b87b48",
+    "8cb2321248030d3e65050da32fdabed2cf483798676512d3a810ba0b683973a9"
+   ],
+   "next": {
+    "branchedL2": 3.6532982001433845e-05,
+    "chainRelative": "21862103/425250",
+    "conventionalL1": 0.0010995579308335699,
+    "conventionalL2": 3.653313965552447e-05,
+    "conventionalLinf": 5.774962611872273e-06,
+    "nonzero": 4766,
+    "nonzeroBranched": 4765,
+    "relativeL2": 244.51637131363958,
+    "relativeMax": 115.49030217519106
+   },
+   "principal": {
+    "branchedL2": 1.9384559895930637e-05,
+    "chainRelative": "-716008/14175",
+    "conventionalL1": 0.00028325518765374703,
+    "conventionalL2": 1.9425819996712422e-05,
+    "conventionalLinf": 4.651771805284445e-06,
+    "nonzero": 1842,
+    "nonzeroBranched": 1841,
+    "relativeL2": 62.94458980154165,
+    "relativeMax": 50.51202821869489
+   },
+   "sumAbsB": 13.306527410346854
+  },
+  "baseDenominator": "1320541052251127574067200000",
+  "changedByGrade": {
+   "1": 0,
+   "10": 0,
+   "11": 1,
+   "12": 11,
+   "2": 0,
+   "3": 0,
+   "4": 0,
+   "5": 0,
+   "6": 0,
+   "7": 0,
+   "8": 0,
+   "9": 0
+  },
+  "lowerConditionsEach": 1205,
+  "matched": {
+   "H": 2.661686862244898,
+   "M": 10.191758241758242,
+   "integerProfileSHA256": [
+    "40a682119bb526293d3561ad88813450b308de0cf315b42548e37b1529c4917c",
+    "562c5daaed62f849254dc8351788e80e4e19fb1d4b4f6cd348577e888ea94f23",
+    "e1300ccbc5b936583cd61d9178911f11f7f29a87aeaa75f7a9fc9c7254710549",
+    "5d72fce85f81f038ef64819022c3f9dd3b7241f3ea58267660c71de2b907f577",
+    "e3ea4195c6680650c110776f6f7fb91c57b50a21a72f3a90ebf9bdf431a8977d",
+    "a07ce4f21d548837f9dd9ca89dab3c8b2652567153378b797741786d8be5f11a",
+    "03d41d7472b38887012ce1b4cf5f0a86ecb58732c222b3ba4de4fc14f071150f",
+    "5523722c371e43bae216e1c9fdcb3daf32458a3141f58ea96e2c3c907c0ee243",
+    "92310520b204c1957cadc0fc08208b0934c22945e21ee31bbba098c0ec91e855",
+    "ba5927ca857513d50d34c52d31feffdd2d67233b2e5b2e6b7c3bd5720e7efe13",
+    "434880f13c20b20ff183141ee0c1efd84290f7d894acb8af98403b394cd96e29",
+    "fc733aa2dc15a40b8098021e71594f298d946a5c8cf119b354957bf66433237d"
+   ],
+   "next": {
+    "branchedL2": 3.65259373431619e-05,
+    "chainRelative": "-1",
+    "conventionalL1": 0.001099452023744171,
+    "conventionalL2": 3.6525937402823476e-05,
+    "conventionalLinf": 5.774962611872273e-06,
+    "nonzero": 4766,
+    "nonzeroBranched": 4765,
+    "relativeL2": 346.83707248706105,
+    "relativeMax": 243.21530158730158
+   },
+   "principal": {
+    "branchedL2": 1.9384559895930637e-05,
+    "chainRelative": "0",
+    "conventionalL1": 0.0002819897548480438,
+    "conventionalL2": 1.9384559895930637e-05,
+    "conventionalLinf": 4.651771805284445e-06,
+    "nonzero": 1841,
+    "nonzeroBranched": 1841,
+    "relativeL2": 37.55737464890368,
+    "relativeMax": 26.526263542454018
+   },
+   "sumAbsB": 13.306530162230663
+  },
+  "matchedDenominator": "1320541052251127574067200000",
+  "name": "ERK10-mirror-compact",
+  "order": 10
+ },
+ {
+  "allCompared": 7813,
+  "base": {
+   "H": 6.76343289180384,
+   "M": 2984.6859375,
+   "integerProfileSHA256": [
+    "7a0ffdb12bba134321abc2e7447de7381520c1e71d3cace43ea6f457ada52348",
+    "d21e4e79a8cee3b7799ad006da568179b6ca1a2610fc2f24f6f0f665568ef684",
+    "a47eaebbfbe4736c32ffeb327074339fd6c4b73ab9c9422dd5efc36706b8607f",
+    "46ad921fce3cf4a41ca82fba3b776e0bebb2382a92db00f55bd2a1c13e6033ee",
+    "285bf4759f9dd80bdeec22a2c97269df5edf8ba3bfe24b185c9a070da5f3e6cb",
+    "1ac530e83ca175f9231086710d150e69ac7a585e799de9ec8124d458b813a0a8",
+    "0b1cde58ba50a8485ce803609579e290a2557f294e54212dcd0f0c4e6034efc9",
+    "9b413fab86aedb84322bde1d1595c26d447442ac4d04be29d8e2c6a4e8175eda",
+    "6ee4481f30505fd75f6f3c0a662dceeeb93c4c0daa8f7f4b992008f9b36470e6",
+    "c629e5d2e414f6468de8e55912074afae345ee01c752aa14d72eac60fa4b46c4",
+    "5567645b1134c9f851a9e36436777b4810588cdddf240bd923f78151d466ce25",
+    "e73b493e1cfdda5cb0fa2140bece95b1b588e4599d62a5cd1aa034763c9fd943"
+   ],
+   "next": {
+    "branchedL2": 0.06222642097217137,
+    "chainRelative": "-1224209/162",
+    "conventionalL1": 0.593779743918486,
+    "conventionalL2": 0.062226422972044074,
+    "conventionalLinf": 0.020254645600300995,
+    "nonzero": 4766,
+    "nonzeroBranched": 4765,
+    "relativeL2": 114112.56258147449,
+    "relativeMax": 89492.7977366255
+   },
+   "principal": {
+    "branchedL2": 0.034065658300707534,
+    "chainRelative": "504433/324",
+    "conventionalL1": 0.15655835616706434,
+    "conventionalL2": 0.03406568062915878,
+    "conventionalLinf": 0.014925402318532652,
+    "nonzero": 1842,
+    "nonzeroBranched": 1841,
+    "relativeL2": 18679.735603233003,
+    "relativeMax": 17203.56841563786
+   },
+   "sumAbsB": 1.5923809523809525
+  },
+  "baseDenominator": "800150400",
+  "changedByGrade": {
+   "1": 0,
+   "10": 0,
+   "11": 1,
+   "12": 11,
+   "2": 0,
+   "3": 0,
+   "4": 0,
+   "5": 0,
+   "6": 0,
+   "7": 0,
+   "8": 0,
+   "9": 0
+  },
+  "lowerConditionsEach": 1205,
+  "matched": {
+   "H": 6.76343289180384,
+   "M": 2984.6859375,
+   "integerProfileSHA256": [
+    "ebe2f8b1abbf6de7b16ae0a74d2edf0f8d9562abc1aecf94ae3185281dc7bbb6",
+    "2af7b0e91813b1cabb44a157e508f10c42332b5d201bf3b6f4d49a4af81982a0",
+    "0ee0a85b264997a22a58c6da51ed6f6cd1932a4f3e9338b2e414d5e41f95117d",
+    "0ed61608a1c948240a32c713a87fe793c9310cc90ce1f64deacd1e0662caa9ba",
+    "0b53b42f88adf052d376ae2ea1ead59ef9d1ee060116a7f943f858880a9ab0cb",
+    "2016b21568397d3c1d06b4ea035298ace2dc2a4af3913b39d2cc5f8ffc2c702e",
+    "2b41cc2b5625869189eb5e9965df9effcf158f8c967c531518475126fce0f291",
+    "01138d5a99f7efb593e597b8aa15abe5cdc9e99c8903e1e36cbbd04e688042b3",
+    "432ac16c91b182a18df39ffdf3437fe53df9ca68ef1418c97d8d425f7ac2691c",
+    "8bd579a08d62a47b270ad5baccac008c789fc9db647b5649b7f989259c102629",
+    "1472e51bd168ce585bd96f9a64a02934c844f37f83a6b35d28484488ba3d7db4",
+    "c3891f1caaeade9973c9e46132ac8da49051b38a520660b473387364b26275f5"
+   ],
+   "next": {
+    "branchedL2": 0.062226363439071085,
+    "chainRelative": "-1",
+    "conventionalL1": 0.5936706837800738,
+    "conventionalL2": 0.06222636343907112,
+    "conventionalLinf": 0.020254645600300995,
+    "nonzero": 4766,
+    "nonzeroBranched": 4765,
+    "relativeL2": 113903.094523914,
+    "relativeMax": 89492.7977366255
+   },
+   "principal": {
+    "branchedL2": 0.034065658300707534,
+    "chainRelative": "0",
+    "conventionalL1": 0.15651935274055448,
+    "conventionalL2": 0.034065658300707534,
+    "conventionalLinf": 0.014925402318532652,
+    "nonzero": 1841,
+    "nonzeroBranched": 1841,
+    "relativeL2": 18614.741727563942,
+    "relativeMax": 17203.56841563786
+   },
+   "sumAbsB": 1.5924958106119187
+  },
+  "matchedDenominator": "68441664614400",
+  "name": "ERK10-half-port17",
+  "order": 10
+ },
+ {
+  "allCompared": 7813,
+  "base": {
+   "H": 5.833333333333333,
+   "M": 1006.3703703703703,
+   "integerProfileSHA256": [
+    "7a0ffdb12bba134321abc2e7447de7381520c1e71d3cace43ea6f457ada52348",
+    "d21e4e79a8cee3b7799ad006da568179b6ca1a2610fc2f24f6f0f665568ef684",
+    "a47eaebbfbe4736c32ffeb327074339fd6c4b73ab9c9422dd5efc36706b8607f",
+    "46ad921fce3cf4a41ca82fba3b776e0bebb2382a92db00f55bd2a1c13e6033ee",
+    "285bf4759f9dd80bdeec22a2c97269df5edf8ba3bfe24b185c9a070da5f3e6cb",
+    "1ac530e83ca175f9231086710d150e69ac7a585e799de9ec8124d458b813a0a8",
+    "0b1cde58ba50a8485ce803609579e290a2557f294e54212dcd0f0c4e6034efc9",
+    "9b413fab86aedb84322bde1d1595c26d447442ac4d04be29d8e2c6a4e8175eda",
+    "6ee4481f30505fd75f6f3c0a662dceeeb93c4c0daa8f7f4b992008f9b36470e6",
+    "c629e5d2e414f6468de8e55912074afae345ee01c752aa14d72eac60fa4b46c4",
+    "d91cc669b0fc32bb2ec38c3bb29b841200c81755474f78413891b9e18c06360f",
+    "4a13107bfa15a58bb59a519f81f53bbc6687098f9a48936a01343c2e0b57caef"
+   ],
+   "next": {
+    "branchedL2": 0.016597985134055304,
+    "chainRelative": "505",
+    "conventionalL1": 0.15016017049459218,
+    "conventionalL2": 0.016597985167538236,
+    "conventionalLinf": 0.0041236971782480395,
+    "nonzero": 4766,
+    "nonzeroBranched": 4765,
+    "relativeL2": 11151.571694886672,
+    "relativeMax": 6544.716666666666
+   },
+   "principal": {
+    "branchedL2": 0.008462874720993687,
+    "chainRelative": "-787/6",
+    "conventionalL1": 0.034426314398558054,
+    "conventionalL2": 0.008462875358945101,
+    "conventionalLinf": 0.004106505265520183,
+    "nonzero": 1842,
+    "nonzeroBranched": 1841,
+    "relativeL2": 1042.165333799152,
+    "relativeMax": 664.4120370370371
+   },
+   "sumAbsB": 1.5923809523809525
+  },
+  "baseDenominator": "800150400",
+  "changedByGrade": {
+   "1": 0,
+   "10": 0,
+   "11": 1,
+   "12": 11,
+   "2": 0,
+   "3": 0,
+   "4": 0,
+   "5": 0,
+   "6": 0,
+   "7": 0,
+   "8": 0,
+   "9": 0
+  },
+  "lowerConditionsEach": 1205,
+  "matched": {
+   "H": 5.833333333333333,
+   "M": 1006.3703703703703,
+   "integerProfileSHA256": [
+    "d5dc7ab155def10695b1bce99dc13ecf11a38b6a6f5774da6307f39613425027",
+    "6062f9b5fd21e6bc3d9dc23abf1f4d93a5544b4018a5398755314afcd5a445d4",
+    "fc661260115bc9263f2f474d7a47089f5a6651840131504a5b45fb0b583cd1b1",
+    "d302a7a6b07b14fdc273887e8a096e5b45047e465e8120f42e2ba74e0db68a28",
+    "437bb076fb64e2a615f0b3b0542a3b3bfc8220a4fb08e237b3a9b99693b06c3c",
+    "636585c869a56965f7018a024ccd090a1dc74b7bd99fa0b37accac618df90dcd",
+    "6a980161cdcbdd32d2b2ac0f6544db954d13eff97c422a5c86fd87e04e708aff",
+    "92e902d3f293c1ed03bd70e75f2536ad0e82ea2588e51074aa496f6b473f0e8a",
+    "3aa086757635f006817cbb8969cdd43cf5f68a52f0f4c732572fcbb2cf45765f",
+    "652a5aa0b6994a8140d40ff6e07b14563b3158fc434102f4b4f6de4217b34231",
+    "500f61495d79f26dab84e4c6e1c4ec470255ddad3dab574541d64b5c0a0f139f",
+    "bb0df17fe85da59303874c75714db683f296005d6d019643ae6aeff8cf4805ec"
+   ],
+   "next": {
+    "branchedL2": 0.016597986065540173,
+    "chainRelative": "-1",
+    "conventionalL1": 0.15015596800341052,
+    "conventionalL2": 0.016597986065540304,
+    "conventionalLinf": 0.0041236971782480395,
+    "nonzero": 4766,
+    "nonzeroBranched": 4765,
+    "relativeL2": 11152.34547369027,
+    "relativeMax": 6544.716666666666
+   },
+   "principal": {
+    "branchedL2": 0.008462874720993687,
+    "chainRelative": "0",
+    "conventionalL1": 0.034423028397008164,
+    "conventionalL2": 0.008462874720993687,
+    "conventionalLinf": 0.004106505265520183,
+    "nonzero": 1841,
+    "nonzeroBranched": 1841,
+    "relativeL2": 1033.8780820426814,
+    "relativeMax": 664.4120370370371
+   },
+   "sumAbsB": 1.5923899433042952
+  },
+  "matchedDenominator": "70413235200",
+  "name": "ERK10-ten-clock18",
+  "order": 10
+ },
+ {
+  "allCompared": 20299,
+  "base": {
+   "H": 9.6995670995671,
+   "M": 81.0,
+   "integerProfileSHA256": [
+    "1535630865470c628c9d31cf6271ca6c4b9a6860a361ea26802c8a897cda6f23",
+    "21669c4fab7ba7e4cae5bfa93c99a41eba849dad8351d45a66fd62af4354509d",
+    "b9f9d87094cbb6a4d8b0e4d42056c254a23a27e6558bac7a60c6d724ab85dd78",
+    "ae18c49e4410e3572009b382bbb3648d58882840d7a7f37fca793dbe3ebfd8e1",
+    "0bf82c9b8d8d7d0889026e2527b5be92a4a0f79990d1a2549f8677b16916d922",
+    "5c6992082849dc3ddef31d8b9c41b214a0388dd72ae961ae760c79bf0653b1aa",
+    "7b6a7d84cbee416ca91ceb2fa06d05a24eb1694adcd363c4d418a3c54491bcf3",
+    "bece4d2f618923d955790a25146e6ccc3aa070f9705808084e3ecc9cbb391b7b",
+    "2f029a453178d8c0251ed782b261e50f2f7d5c090d85e412337f65cfb628babe",
+    "938a7e96a9ca6477cee6de125799cc00315b0d4934689b0a975703887db2d191",
+    "b49adebc3ed5dd835f1ad581afd43265174711570dcdf6e760e1f0d69efad010",
+    "2916e51a88999bbe64895cc39b7c4259fe271cc66a659910ef459d819c56bec9",
+    "c93ed919837030aa0010c8a0950f5ff802404c935c4094eb177dd8aba3e75ef6"
+   ],
+   "next": {
+    "branchedL2": 0.0003965834533598008,
+    "chainRelative": "8319",
+    "conventionalL1": 0.005665136726229705,
+    "conventionalL2": 0.0003965857035322239,
+    "conventionalLinf": 0.00011187034612478286,
+    "nonzero": 12486,
+    "nonzeroBranched": 12485,
+    "relativeL2": 74693.89441556756,
+    "relativeMax": 69661.89722222222
+   },
+   "principal": {
+    "branchedL2": 2.8328290799392677e-05,
+    "chainRelative": "-3646/3",
+    "conventionalL1": 0.00044835758377425043,
+    "conventionalL2": 2.8441686912204886e-05,
+    "conventionalLinf": 7.610273813977518e-06,
+    "nonzero": 1900,
+    "nonzeroBranched": 1899,
+    "relativeL2": 1636.083236470965,
+    "relativeMax": 1215.3333333333333
+   },
+   "sumAbsB": 56.017575757575756
+  },
+  "baseDenominator": "4790016000",
+  "changedByGrade": {
+   "1": 0,
+   "10": 0,
+   "11": 0,
+   "12": 1,
+   "13": 12,
+   "2": 0,
+   "3": 0,
+   "4": 0,
+   "5": 0,
+   "6": 0,
+   "7": 0,
+   "8": 0,
+   "9": 0
+  },
+  "lowerConditionsEach": 3047,
+  "matched": {
+   "H": 9.6995670995671,
+   "M": 81.0,
+   "integerProfileSHA256": [
+    "337f308fa712f46241cd123bc18aba5f97292129949de374982461a22f9f22c3",
+    "6748afc3723dc99db4de6e0a5e8b012f980f003795622ac42c3812d74166f5e6",
+    "1a076c2288b8115de25c5cba9351c00f09e342921332e2f7b31acb0ec6c7c7b7",
+    "42b4b895ee9cdba6f922243414ba757109e28345322491574cfcb4f2795ef0e5",
+    "cedcc3d80490e137f4d7a600da87566c78864bee995a71b2df89f759adefa805",
+    "c2aa910abc68617118a115c5bb8f4d92786fda005b82320dd5136c34ef1f72c4",
+    "401247594b64be85033676103597be39650a93f626ad0befe4deea48ee176bc2",
+    "503a7beb00465adf8b1c7d1444c545ce91614af969ee7b9ea3baf6c33657402c",
+    "9dff8e73a7d4374b9f278ed84819f284c3fa244633d36602590f6e23eb2dab09",
+    "1f51fa8b00c64f6537ec2b3ac341f54596a203857efe77f33ba4939188b2859b",
+    "10549d7cc8ffd669fd6136ef8621e699e5364e8e46b95d84e77909458cdffab1",
+    "5897299e1853603f59413fe255354d3081630292d80827841c42c0ca2330b811",
+    "a203bf8ca6feeeda0c0e0fe2ca5e992d76724a9e734b61c15c9cb717776dcc85"
+   ],
+   "next": {
+    "branchedL2": 0.00039652981024907547,
+    "chainRelative": "-1",
+    "conventionalL1": 0.005655080220646097,
+    "conventionalL2": 0.00039652981024910794,
+    "conventionalLinf": 0.00011187034612478286,
+    "nonzero": 12486,
+    "nonzeroBranched": 12485,
+    "relativeL2": 74277.95220076016,
+    "relativeMax": 69661.89722222222
+   },
+   "principal": {
+    "branchedL2": 2.8328290799392677e-05,
+    "chainRelative": "0",
+    "conventionalL1": 0.00044582036190832485,
+    "conventionalL2": 2.8328290799392677e-05,
+    "conventionalLinf": 7.610273813977518e-06,
+    "nonzero": 1899,
+    "nonzeroBranched": 1899,
+    "relativeL2": 1095.3233520518936,
+    "relativeMax": 911.3333333333334
+   },
+   "sumAbsB": 56.01758422611625
+  },
+  "matchedDenominator": "258660864000",
+  "name": "ERK11-signed25",
+  "order": 11
+ },
+ {
+  "allCompared": 20299,
+  "base": {
+   "H": 30.375,
+   "M": 121472.27466496598,
+   "integerProfileSHA256": [
+    "7bca145d79c6d71751aace09dec5fa8767abe05121db4fa97ab1f17652398b08",
+    "ae034c1ce35aabc4d52617ec45a2f0fbfed1f45c4d2f01bf7f56ffd9ce25bcb6",
+    "38d70475cb661f6265a0d751c1345f610b3de20f04f2f629725e88547fb42043",
+    "1ca0cee9e184080ea62006d71b96d633cf709710483f453332d47896340ce3bc",
+    "1b8709931196d5c4721850b3888c5bd6587e1ebf59b8c5717985dce5d55450ff",
+    "3707e741984d84747e9cf862d0da5b9f68a5dcb93420cccae2a31193c96be57d",
+    "38c28259d94e36de015eeb3eaceedb4f15ef0ba2372f4277c07b92857eb77ab9",
+    "df5cbad136e42aa0f9b7b3e539460801aeb779b9fd8bd91bb51e1aa266e98996",
+    "c246c6ff6dd1e793e5d38f2a8b9434550ab1f8fbce7edbbb4c030c320ee498e7",
+    "82beeec6c50148165f5cb0b4f0bbf368d162c94b48b6a394859665c0a05b6f0b",
+    "7c187692dbddcf36624f9bb37ccb2860272f11404b2a4278f2a6ebe086abcf25",
+    "38371bb0b1e84d55fe74fd2c9ce287c397dae034cda1e0fcbdf5d9c657e479e9",
+    "acbf3f451250983c4a4a91ad9c163595b5250895de287dc4f68ece39b9a1ad1d"
+   ],
+   "next": {
+    "branchedL2": 471.8180091130007,
+    "chainRelative": "8319",
+    "conventionalL1": 7270.82671633162,
+    "conventionalL2": 471.8180091130007,
+    "conventionalLinf": 119.09119386121607,
+    "nonzero": 12486,
+    "nonzeroBranched": 12485,
+    "relativeL2": 4961583732.158864,
+    "relativeMax": 3224270079.1328764
+   },
+   "principal": {
+    "branchedL2": 208.89342860279402,
+    "chainRelative": "-3646/3",
+    "conventionalL1": 1443.5142097457951,
+    "conventionalL2": 208.89342860279402,
+    "conventionalLinf": 90.61284723234165,
+    "nonzero": 2880,
+    "nonzeroBranched": 2879,
+    "relativeL2": 456400318.9046571,
+    "relativeMax": 361697488.84537035
+   },
+   "sumAbsB": 54.017575757575756
+  },
+  "baseDenominator": "5867769600000",
+  "changedByGrade": {
+   "1": 0,
+   "10": 0,
+   "11": 0,
+   "12": 1,
+   "13": 12,
+   "2": 0,
+   "3": 0,
+   "4": 0,
+   "5": 0,
+   "6": 0,
+   "7": 0,
+   "8": 0,
+   "9": 0
+  },
+  "lowerConditionsEach": 3047,
+  "matched": {
+   "H": 30.375,
+   "M": 121472.27466496598,
+   "integerProfileSHA256": [
+    "b819229daf4bde05c4112f8e7ce3042e690201eade5d483047020b1be6b5c9b3",
+    "8ad3e581e952373d8f2ecd1c93202b9e9e40a5914122a8714b83e64cd8014be7",
+    "6fcad940f24525f6b5e62bebc35f4009b0d66218c40e7af73ec79098ff79364b",
+    "bcf1f571081376cbb25cd58e3b871ef2703982ce1f1cafc904f0ed04939dc9ea",
+    "86409e08179868bfcc4bcb29d04df174d7cdcdc22c042efed5e5bd89536d3924",
+    "c1645e21c103e4a29cbd7f5169d819781230193e41cc5ffb2122b28969f98697",
+    "74401af196fd7feef36e7f0f9803dbf0499bd76de8fa3ec2ddc444d0fd40da7d",
+    "756c805e51157062b7da5528fc228de6388614cabf4d4a78c269f5f953747295",
+    "cd2e61c8b66ad04784106db79e528c3ffb109b8788a56f940b32d8e8e68a59ae",
+    "9956ab37782356917ab40cce646d19c93c0c4ccd2b6524777b0fe4118924f3c0",
+    "1ae264b6e55ea54e44f26b1970a4724c070c3ce818ecc5444da3c74991aea334",
+    "1ae2c0572aabb8bd85249f1284c82475f7b818f2756abdf89c69110944814396",
+    "0db02393b143be6a112edcd77cc5bc646a40b054a64e018c169195b9821d68d6"
+   ],
+   "next": {
+    "branchedL2": 471.818009112969,
+    "chainRelative": "-1",
+    "conventionalL1": 7270.826710786644,
+    "conventionalL2": 471.818009112969,
+    "conventionalLinf": 119.09119386121607,
+    "nonzero": 12486,
+    "nonzeroBranched": 12485,
+    "relativeL2": 4961583726.886795,
+    "relativeMax": 3224270079.1328764
+   },
+   "principal": {
+    "branchedL2": 208.89342860279402,
+    "chainRelative": "0",
+    "conventionalL1": 1443.5142072085732,
+    "conventionalL2": 208.89342860279402,
+    "conventionalLinf": 90.61284723234165,
+    "nonzero": 2879,
+    "nonzeroBranched": 2879,
+    "relativeL2": 456400318.903039,
+    "relativeMax": 361697488.84537035
+   },
+   "sumAbsB": 54.01758422611625
+  },
+  "matchedDenominator": "316859558400000",
+  "name": "ERK11-weighted23",
+  "order": 11
+ },
+ {
+  "allCompared": 20299,
+  "base": {
+   "H": 13.82716049382716,
+   "M": 108.0,
+   "integerProfileSHA256": [
+    "b3f14bede49c496bd354725bc5aff553287310f1ea982436c0d6ce7bfca696cd",
+    "13f10e4a20abb2820ee165141e9de2160f76987888684fa7b138aacc2cc794fc",
+    "a050ccfb0609b1a596b4d677d62405db58d3e50852fb6ea341b200eaa7a6f341",
+    "020f6ceebff87c09c73d2d0ab1b8052e74b94276df4dec239058ab4986746115",
+    "b8e303e731c7b5c58ec6fcc7427b2f3dcd437eac228c844d0739ff3760f33a1b",
+    "a874e96333fd3e58351979020bec25e945914128639f8657c52e234e5a1c4b2a",
+    "bc340f632e9d7a078565a52e1e371f520e55a724e9a578087e692a68b5b3542b",
+    "d33b228082eb1787ba97c366a70a9852764699161504e5929a10a73d319aa656",
+    "6450a08731fe7ba54e890b4199fb4abe21f355a78cf8806ca56071a3f01f7e0b",
+    "a7e81382e3a3f52c34536cbce79f91ea03803f65e53353143985339ec8563d77",
+    "1b6a68cada0cbfc6329d5ee6352da3921b910223f9d3a7a65d3c8694695a9a81",
+    "3a9d61ac959d2bf57d7d88ac831d00bf954be01d47291e2a9725695f1060eddd",
+    "1c56b21d0557ceaae137ff643aa026bee7d334a958b88cf3396523f9268bcca1"
+   ],
+   "next": {
+    "branchedL2": 0.15701471368129014,
+    "chainRelative": "-40202083686437/2207450880",
+    "conventionalL1": 0.8045495765046693,
+    "conventionalL2": 0.15701471370852868,
+    "conventionalLinf": 0.09883873217420612,
+    "nonzero": 12486,
+    "nonzeroBranched": 12485,
+    "relativeL2": 253140.15408824268,
+    "relativeMax": 148030.4619563077
+   },
+   "principal": {
+    "branchedL2": 0.00019807675051830966,
+    "chainRelative": "1412790781673/1062846720",
+    "conventionalL1": 0.0030196505231091506,
+    "conventionalL2": 0.00019809618870263583,
+    "conventionalLinf": 8.66225213212377e-05,
+    "nonzero": 2880,
+    "nonzeroBranched": 2879,
+    "relativeL2": 2290.7479184689064,
+    "relativeMax": 1329.251673913055
+   },
+   "sumAbsB": 20.957234773496335
+  },
+  "baseDenominator": "1144862010643940951527503899465467513957460213760000000000",
+  "changedByGrade": {
+   "1": 0,
+   "10": 0,
+   "11": 0,
+   "12": 1,
+   "13": 12,
+   "2": 0,
+   "3": 0,
+   "4": 0,
+   "5": 0,
+   "6": 0,
+   "7": 0,
+   "8": 0,
+   "9": 0
+  },
+  "lowerConditionsEach": 3047,
+  "matched": {
+   "H": 13.82716049382716,
+   "M": 108.0,
+   "integerProfileSHA256": [
+    "54b55f65d62703587365bbfa9b7257abceeca5ab6b14cb89997d0e64d509f0ec",
+    "e73ebbc3a5eb8ff3d0ebc7da7368583a0dd379ca665cb4ec853fec86de9f56d2",
+    "ec8dddbd3231fd8bcec4927124f456ec5ab996f78217e6267d80f475ba1f9558",
+    "aa5b88ebd6505bbb8e610af5b074dd3b0f3712044027102cb3b71bbcd196ad3f",
+    "4dc5ea0f8516720972b52c7d89cbfc17561ecc90ba89e1217846d938ef05d97d",
+    "d806ff1a0d648382f5f7463c5c66cfb4dc2609d9d3fd8a45e3cfe7a34a7ebf35",
+    "1eb5020649e866e9da85ce06f6a3eebafc04d38a85a2998c471aaea9a51e11c4",
+    "4c268143835cfd9b0c72f63a3e54ca9dd9830f16191d7ecfcbc4549d63f3f3b8",
+    "a3553cb1a59399af2b6a19d4ef395db9ad1cd2aab6ba1bbc3489f3be37778155",
+    "cf4cba16917ff9b47c0b38762c74c6275a5d8bc86fe5acca3b17d79d4dc4c65e",
+    "d2772d8a89f1ddc580dcec5076c0e748ab0993e765f7ed3720fb5b6aefe4db1e",
+    "ab8abef6a35d9febdd6a6927e1f81b6ebeafab8b04f92a8b9b3af85513fdcb4c",
+    "89373375d3d27341332b1d101d1e93301735c58d0ce184b1820074144812719a"
+   ],
+   "next": {
+    "branchedL2": 0.15701471349107254,
+    "chainRelative": "-1",
+    "conventionalL1": 0.8045331614752644,
+    "conventionalL2": 0.15701471349107254,
+    "conventionalLinf": 0.09883873217420612,
+    "nonzero": 12486,
+    "nonzeroBranched": 12485,
+    "relativeL2": 252402.68606098354,
+    "relativeMax": 148030.4619563077
+   },
+   "principal": {
+    "branchedL2": 0.00019807675051830966,
+    "chainRelative": "0",
+    "conventionalL1": 0.0030168754766919507,
+    "conventionalL2": 0.00019807675051830966,
+    "conventionalLinf": 8.66225213212377e-05,
+    "nonzero": 2879,
+    "nonzeroBranched": 2879,
+    "relativeL2": 1865.6409122253324,
+    "relativeMax": 992.3176550428018
+   },
+   "sumAbsB": 20.95724908629527
+  },
+  "matchedDenominator": "92733822862159217073727815856702868630554277314560000000000",
+  "name": "ERK11-offmesh20",
+  "order": 11
+ }
+]

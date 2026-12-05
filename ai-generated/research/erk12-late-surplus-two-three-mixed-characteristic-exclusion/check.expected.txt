@@ -1,0 +1,36 @@
+primitive projection bidegrees in z and r,t,x: (135,85), (81,85), (175,85); alternate nonvertical factors excluded at the simple 1009 place
+primitive twisted-cubic Chow section: no tenth clock, degrees (21,15,18); 5,044 terms, irreducible over Q; probe 442 mod 1009
+minor content apart from the numerical scale: [('r - 2', 2), ('t', 1), ('z - 2', 2), ('z - r', 2)]
+scale-marker pencil: primitive degrees (30,21,48); 21037 terms; generic probe 576 mod 1009
+allowed r modulo [65536, 1] in x^3 + 65534*x^2 + 32770*x + 32769
+allowed r modulo [65535, 1] in x + 65535
+allowed r modulo [6308, 1] in x + 65536
+allowed r modulo [15236, 1] in x + 65536
+allowed r modulo [22143, 1] in x + 65536
+allowed r modulo [24772, 1] in x + 24772
+allowed r modulo [40760, 1] in x + 40760
+allowed r modulo [13136, 1] in x^3 + 39334*x^2 + 8709*x + 39314
+allowed r modulo [52399, 1] in x^3 + 26197*x^2 + 34983*x + 48072
+allowed r modulo [2004, 41326, 1] in x
+allowed r modulo [5998, 57699, 1] in x
+centre 1 1 place [0, 1] exact-r-centre w power 4 nonempty slope pairs []
+centre 1 x place [32768, 65535, 1] exact-r-centre w power 4 nonempty slope pairs []
+centre 2 2 place [0, 1] exact-r-centre w power 32 nonempty slope pairs []
+centre x 1 place [6308, 1] exact-r-centre w power 15 nonempty slope pairs []
+centre x 1 place [15236, 1] exact-r-centre w power 15 nonempty slope pairs []
+centre x 1 place [22143, 1] exact-r-centre w power 15 nonempty slope pairs []
+centre x x place [24772, 1] exact-r-centre w power 15 nonempty slope pairs []
+centre x x place [40760, 1] exact-r-centre w power 15 nonempty slope pairs []
+centre -x + 2 x place [52399, 1] exact-r-centre w power 4 nonempty slope pairs []
+centre -x + 2 x place [13136, 1] exact-r-centre w power 4 nonempty slope pairs []
+centre -4/5*x^3 + 12/5*x^2 + 17/15*x - 26/15 x place [10017, 1] exact-r-centre w power 4 nonempty slope pairs []
+centre -4/5*x^3 + 12/5*x^2 + 17/15*x - 26/15 x place [42455, 1] exact-r-centre w power 4 nonempty slope pairs []
+centre -4/5*x^3 + 12/5*x^2 + 17/15*x - 26/15 x place [23080, 1] exact-r-centre w power 4 nonempty slope pairs []
+centre -4/5*x^3 + 12/5*x^2 + 17/15*x - 26/15 x place [55518, 1] exact-r-centre w power 4 nonempty slope pairs []
+centre 4 0 place [0, 1] exact-r-centre w power 10 nonempty slope pairs [('0', '-1/2'), ('0', '-1')]
+centre 4 8 place [0, 1] exact-r-centre w power 5 nonempty slope pairs [('1', '-1')]
+centre 4 5*z + 8 place [0, 1] exact-r-centre w power 8 nonempty slope pairs [('2', '-1')]
+centre 4 9/8*z^2 + 5*z + 8 place [0, 1] exact-r-centre w power 10 nonempty slope pairs []
+centre x 0 place [2004, 41326, 1] exact-r-centre w power 5 nonempty slope pairs []
+centre x 0 place [5998, 57699, 1] exact-r-centre w power 5 nonempty slope pairs []
+All fourteen projective residue neighborhoods over 65537 excluded; no real order-twelve nineteen-stage tableau in this named aligned (2,3) chart.

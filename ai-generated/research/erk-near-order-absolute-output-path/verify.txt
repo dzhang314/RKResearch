@@ -1,0 +1,6 @@
+Spine tree factorials and all top-grade endpoint beta targets verified, p=5..30
+All contiguous geometry indices, exact support pairs and slow-pair exponent budgets verified, p=5..30
+Head and reversed tail two-term rational correction identity verified
+Normalized degree-two/three chronology identities verified
+Even/odd Newton-block absolute path pole budgets verified, block lengths 2..30
+Quantitative rational constants/margins verified, p=5..30

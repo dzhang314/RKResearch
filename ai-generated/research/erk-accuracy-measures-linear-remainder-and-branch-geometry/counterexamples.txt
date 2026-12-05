@@ -1,0 +1,2 @@
+Linear rank reversal within common stability, and all-principal-weight tie with differing linear orders checked exactly.
+Constructed ERK of classical order 4, linear order 5 with 85 stages and all principal defects zero except one two-branch tree. Relative branch profile ['0', '0', '1']

@@ -1,0 +1,120 @@
+p 5 N 12 linear order gain 0 distinct stability polynomials 12
+  all-tree=chain 9 branchmax=one branch 12 branch 2+ on weak-nonlinearity envelope 0
+   chainCorrectionL1 reversed strict principal ranks 1 nonidentical principal ties resolved 0 / 65 between-family unequal stability pairs
+   chainCorrectionH2square reversed strict principal ranks 0 nonidentical principal ties resolved 0 / 65 between-family unequal stability pairs
+   chainCorrectionFock2 reversed strict principal ranks 1 nonidentical principal ties resolved 0 / 65 between-family unequal stability pairs
+  Butcher 5 lin 5 D0 0.4375 D1 0.25 D>=2 0.05 U1/H2/Fock 0.516302 0.455882 0.551982 active [0]
+  Higham-Hall 5 lin 5 D0 0.5 D1 0.16666666666666666 D>=2 0.03333333333333333 U1/H2/Fock 0.570047 0.515007 0.595877 active [0]
+  Higham-Hall S 5 lin 5 D0 0.5089285714285714 D1 0.30089285714285713 D>=2 0.05863095238095238 U1/H2/Fock 0.577724 0.523505 0.602342 active [0]
+  Bogacki-Shampine 5 lin 5 D0 0.0024930426716141003 D1 0.0037395640074211504 D>=2 0.0007479128014842301 U1/H2/Fock 0.021537 0.018124 0.131499 active [0, 1]
+  Cash-Karp 5 lin 5 D0 0.1 D1 0.1 D>=2 0.05 U1/H2/Fock 0.226084 0.173513 0.385606 active [0]
+  Dormand-Prince 5 lin 5 D0 0.2 D1 0.04 D>=2 0.005555555555555556 U1/H2/Fock 0.312074 0.243921 0.417719 active [0]
+  Fehlberg 5 lin 5 D0 0.6538461538461539 D1 0.3269230769230769 D>=2 0.0673076923076923 U1/H2/Fock 0.70234 0.662678 0.712542 active [0]
+  Dormand-Prince 65 (5) lin 5 D0 0.02025974025974026 D1 0.024761904761904763 D>=2 0.004952380952380952 U1/H2/Fock 0.052092 0.033474 0.141679 active [0, 1]
+  Verner 65 (5) lin 5 D0 0.01753246753246753 D1 0.02142857142857143 D>=2 0.004285714285714286 U1/H2/Fock 0.047402 0.030308 0.139154 active [0, 1]
+  DVERK 65 (5) lin 5 D0 0.3333333333333333 D1 0.06666666666666667 D>=2 0.0044444444444444444 U1/H2/Fock 0.426729 0.359395 0.485426 active [0]
+  RK4 step-doubling 5 lin 5 D0 0.16666666666666666 D1 0.041666666666666664 D>=2 0.010416666666666666 U1/H2/Fock 0.207273 0.175629 0.234118 active [0]
+  Euler extrap 5 lin 5 D0 1.0 D1 0.4 D>=2 0.025 U1/H2/Fock 1.0 1.0 1.0 active [0]
+p 6 N 6 linear order gain 2 distinct stability polynomials 5
+  all-tree=chain 3 branchmax=one branch 6 branch 2+ on weak-nonlinearity envelope 0
+   chainCorrectionL1 reversed strict principal ranks 0 nonidentical principal ties resolved 0 / 14 between-family unequal stability pairs
+   chainCorrectionH2square reversed strict principal ranks 0 nonidentical principal ties resolved 0 / 14 between-family unequal stability pairs
+   chainCorrectionFock2 reversed strict principal ranks 0 nonidentical principal ties resolved 0 / 14 between-family unequal stability pairs
+  Dormand-Prince 65 (6) lin 7 D0 0.0 D1 0.14814814814814814 D>=2 0.025 U1/H2/Fock 0.123127 0.124794 0.350894 active [1]
+  Verner 65 (6) lin 7 D0 0.0 D1 0.14814814814814814 D>=2 0.024691358024691357 U1/H2/Fock 0.123127 0.124794 0.350894 active [1]
+  DVERK 65 (6) lin 6 D0 0.06666666666666667 D1 0.9729931093884582 D>=2 0.07568475452196383 U1/H2/Fock 0.181585 0.14124 0.356404 active [0, 1]
+  Butcher 6 lin 6 D0 3.3333333333333335 D1 1.0 D>=2 0.16666666666666666 U1/H2/Fock 3.046038 3.309629 3.141045 active [0]
+  midpoint extrap 6 lin 6 D0 0.4166666666666667 D1 0.125 D>=2 0.020833333333333332 U1/H2/Fock 0.48849 0.431834 0.524749 active [0]
+  Euler extrap 6 lin 6 D0 1.0 D1 0.4166666666666667 D>=2 0.0375 U1/H2/Fock 1.0 1.0 1.0 active [0]
+p 7 N 4 linear order gain 0 distinct stability polynomials 4
+  all-tree=chain 4 branchmax=one branch 4 branch 2+ on weak-nonlinearity envelope 0
+   chainCorrectionL1 reversed strict principal ranks 0 nonidentical principal ties resolved 0 / 6 between-family unequal stability pairs
+   chainCorrectionH2square reversed strict principal ranks 0 nonidentical principal ties resolved 0 / 6 between-family unequal stability pairs
+   chainCorrectionFock2 reversed strict principal ranks 0 nonidentical principal ties resolved 0 / 6 between-family unequal stability pairs
+  Fehlberg 7 lin 7 D0 0.06597222222222222 D1 0.030864197530864196 D>=2 0.030864197530864196 U1/H2/Fock 0.083239 0.068037 0.138259 active [0]
+  Verner 7 lin 7 D0 0.10197420634920636 D1 0.09757142857142857 D>=2 0.09757142857142857 U1/H2/Fock 0.152384 0.114311 0.235321 active [0]
+  Butcher 6 doubled 7 lin 7 D0 0.2037037037037037 D1 0.10493827160493827 D>=2 0.014991181657848324 U1/H2/Fock 0.240901 0.210073 0.266931 active [0]
+  Euler extrap 7 lin 7 D0 1.0 D1 0.42857142857142855 D>=2 0.047619047619047616 U1/H2/Fock 1.0 1.0 1.0 active [0]
+p 8 N 4 linear order gain 0 distinct stability polynomials 4
+  all-tree=chain 3 branchmax=one branch 4 branch 2+ on weak-nonlinearity envelope 0
+   chainCorrectionL1 reversed strict principal ranks 0 nonidentical principal ties resolved 0 / 6 between-family unequal stability pairs
+   chainCorrectionH2square reversed strict principal ranks 0 nonidentical principal ties resolved 0 / 6 between-family unequal stability pairs
+   chainCorrectionFock2 reversed strict principal ranks 0 nonidentical principal ties resolved 0 / 6 between-family unequal stability pairs
+  Fehlberg 8 lin 8 D0 0.14756944444444445 D1 0.1358667695473251 D>=2 0.08564814814814815 U1/H2/Fock 0.167938 0.14878 0.313008 active [0]
+  Verner 8 lin 8 D0 0.20465348639455783 D1 0.5348852040816326 D>=2 0.23802551020408164 U1/H2/Fock 0.30248 0.226231 0.499801 active [0, 1]
+  midpoint extrap 8 lin 8 D0 0.4375 D1 0.15625 D>=2 0.0390625 U1/H2/Fock 0.493203 0.44663 0.521036 active [0]
+  Euler extrap 8 lin 8 D0 1.0 D1 0.4375 D>=2 0.05580357142857143 U1/H2/Fock 1.0 1.0 1.0 active [0]
+p 2 N 9 linear order gain 0 distinct stability polynomials 5
+  all-tree=chain 9 branchmax=one branch 9 branch 2+ on weak-nonlinearity envelope 0
+   chainCorrectionL1 reversed strict principal ranks 0 nonidentical principal ties resolved 0 / 26 between-family unequal stability pairs
+   chainCorrectionH2square reversed strict principal ranks 0 nonidentical principal ties resolved 0 / 26 between-family unequal stability pairs
+   chainCorrectionFock2 reversed strict principal ranks 0 nonidentical principal ties resolved 0 / 26 between-family unequal stability pairs
+  Heun lin 2 D0 1.0 D1 0.5 D>=2 0.0 U1/H2/Fock 1.0 1.0 1.0 active [0]
+  Midpoint lin 2 D0 1.0 D1 0.25 D>=2 0.0 U1/H2/Fock 1.0 1.0 1.0 active [0]
+  RK2 a=2/3 lin 2 D0 1.0 D1 0.0 D>=2 0.0 U1/H2/Fock 1.0 1.0 1.0 active [0]
+  RK2 a=0.01 lin 2 D0 1.0 D1 0.985 D>=2 0.0 U1/H2/Fock 1.0 1.0 1.0 active [0]
+  Bogacki-Shampine 2 lin 2 D0 0.125 D1 0.125 D>=2 0.0 U1/H2/Fock 0.236461 0.178198 0.324388 active [0]
+  Heun equal 2 substeps lin 2 D0 0.25 D1 0.125 D>=2 0.0 U1/H2/Fock 0.355764 0.289858 0.40971 active [0]
+  Heun equal 3 substeps lin 2 D0 0.1111111111111111 D1 0.05555555555555555 D>=2 0.0 U1/H2/Fock 0.179117 0.138179 0.227367 active [0]
+  Heun unequal two substeps lin 2 D0 0.4375 D1 0.21875 D>=2 0.0 U1/H2/Fock 0.530245 0.467613 0.557289 active [0]
+  Euler extrapolation p=2 lin 2 D0 1.0 D1 0.25 D>=2 0.0 U1/H2/Fock 1.0 1.0 1.0 active [0]
+p 3 N 7 linear order gain 0 distinct stability polynomials 3
+  all-tree=chain 7 branchmax=one branch 7 branch 2+ on weak-nonlinearity envelope 0
+   chainCorrectionL1 reversed strict principal ranks 0 nonidentical principal ties resolved 0 / 11 between-family unequal stability pairs
+   chainCorrectionH2square reversed strict principal ranks 0 nonidentical principal ties resolved 0 / 11 between-family unequal stability pairs
+   chainCorrectionFock2 reversed strict principal ranks 0 nonidentical principal ties resolved 0 / 11 between-family unequal stability pairs
+  RK3 a=1/2,b=1 lin 3 D0 1.0 D1 0.3333333333333333 D>=2 0.0 U1/H2/Fock 1.0 1.0 1.0 active [0]
+  RK3 a=1/3,b=2/3 lin 3 D0 1.0 D1 0.3333333333333333 D>=2 0.0 U1/H2/Fock 1.0 1.0 1.0 active [0]
+  Bogacki-Shampine 3 lin 3 D0 1.0 D1 0.08333333333333333 D>=2 0.0 U1/H2/Fock 1.0 1.0 1.0 active [0]
+  SSPRK33 lin 3 D0 1.0 D1 1.0 D>=2 0.0 U1/H2/Fock 1.0 1.0 1.0 active [0]
+  SSPRK43 lin 3 D0 0.5 D1 0.5 D>=2 0.0 U1/H2/Fock 0.596372 0.528802 0.628138 active [0]
+  Euler extrapolation p=3 lin 3 D0 1.0 D1 0.3333333333333333 D>=2 0.0 U1/H2/Fock 1.0 1.0 1.0 active [0]
+  Euler geometric p=3 lin 3 D0 0.75 D1 0.25 D>=2 0.0 U1/H2/Fock 0.798186 0.761436 0.804255 active [0]
+p 4 N 11 linear order gain 0 distinct stability polynomials 8
+  all-tree=chain 11 branchmax=one branch 11 branch 2+ on weak-nonlinearity envelope 0
+   chainCorrectionL1 reversed strict principal ranks 0 nonidentical principal ties resolved 0 / 49 between-family unequal stability pairs
+   chainCorrectionH2square reversed strict principal ranks 0 nonidentical principal ties resolved 0 / 49 between-family unequal stability pairs
+   chainCorrectionFock2 reversed strict principal ranks 3 nonidentical principal ties resolved 0 / 49 between-family unequal stability pairs
+  RK4 lin 4 D0 1.0 D1 0.25 D>=2 0.0625 U1/H2/Fock 1.0 1.0 1.0 active [0]
+  RK4 3/8 lin 4 D0 1.0 D1 0.25 D>=2 0.041666666666666664 U1/H2/Fock 1.0 1.0 1.0 active [0]
+  RK4 a32=1/3 lin 4 D0 1.0 D1 0.25 D>=2 0.0625 U1/H2/Fock 1.0 1.0 1.0 active [0]
+  Fehlberg 4 lin 4 D0 0.15384615384615385 D1 0.038461538461538464 D>=2 0.002403846153846154 U1/H2/Fock 0.291221 0.224918 0.426824 active [0]
+  Cash-Karp 4 lin 4 D0 0.02705078125 D1 0.013525390625 D>=2 0.00338134765625 U1/H2/Fock 0.076359 0.050986 0.173842 active [0]
+  Dormand-Prince 4 lin 4 D0 0.097 D1 0.023666666666666666 D>=2 0.0013148148148148149 U1/H2/Fock 0.104555 0.09764 0.152612 active [0]
+  RK4 equal 2 substeps lin 4 D0 0.0625 D1 0.015625 D>=2 0.00390625 U1/H2/Fock 0.094048 0.072173 0.125184 active [0]
+  RK4 equal 3 substeps lin 4 D0 0.012345679012345678 D1 0.0030864197530864196 D>=2 0.0007716049382716049 U1/H2/Fock 0.021316 0.015372 0.033669 active [0]
+  RK4 unequal two substeps lin 4 D0 0.23828125 D1 0.0595703125 D>=2 0.014892578125 U1/H2/Fock 0.292712 0.251756 0.319759 active [0]
+  Euler extrapolation p=4 lin 4 D0 1.0 D1 0.375 D>=2 0.010416666666666666 U1/H2/Fock 1.0 1.0 1.0 active [0]
+  Euler geometric p=4 lin 4 D0 0.375 D1 0.140625 D>=2 0.00390625 U1/H2/Fock 0.442563 0.391253 0.469115 active [0]
+p 5 N 8 linear order gain 2 distinct stability polynomials 7
+  all-tree=chain 6 branchmax=one branch 8 branch 2+ on weak-nonlinearity envelope 0
+   chainCorrectionL1 reversed strict principal ranks 1 nonidentical principal ties resolved 0 / 25 between-family unequal stability pairs
+   chainCorrectionH2square reversed strict principal ranks 3 nonidentical principal ties resolved 0 / 25 between-family unequal stability pairs
+   chainCorrectionFock2 reversed strict principal ranks 3 nonidentical principal ties resolved 0 / 25 between-family unequal stability pairs
+  ERK5 u=0.3 lin 6 D0 0.0 D1 0.25 D>=2 0.013333333333333334 U1/H2/Fock 0.140093 0.142513 0.37429 active [1]
+  ERK5 u=10 lin 6 D0 0.0 D1 19.333333333333332 D>=2 3.8666666666666667 U1/H2/Fock 0.140093 0.142513 0.37429 active [1]
+  ERK5 u=3/10,alpha=1/1500 lin 5 D0 0.52 D1 0.24 D>=2 0.095 U1/H2/Fock 0.587245 0.534058 0.610419 active [0]
+  Fehlberg 5 lin 5 D0 0.6538461538461539 D1 0.3269230769230769 D>=2 0.0673076923076923 U1/H2/Fock 0.70234 0.662678 0.712542 active [0]
+  Cash-Karp 5 lin 5 D0 0.1 D1 0.1 D>=2 0.05 U1/H2/Fock 0.226084 0.173513 0.385606 active [0]
+  Dormand-Prince 5 lin 5 D0 0.2 D1 0.04 D>=2 0.005555555555555556 U1/H2/Fock 0.312074 0.243921 0.417719 active [0]
+  Euler extrapolation p=5 lin 5 D0 1.0 D1 0.4 D>=2 0.025 U1/H2/Fock 1.0 1.0 1.0 active [0]
+  Euler geometric p=5 lin 5 D0 0.1171875 D1 0.046875 D>=2 0.0029296875 U1/H2/Fock 0.156018 0.127164 0.186603 active [0]
+p 6 N 2 linear order gain 0 distinct stability polynomials 2
+  all-tree=chain 2 branchmax=one branch 2 branch 2+ on weak-nonlinearity envelope 0
+   chainCorrectionL1 reversed strict principal ranks 0 nonidentical principal ties resolved 0 / 1 between-family unequal stability pairs
+   chainCorrectionH2square reversed strict principal ranks 0 nonidentical principal ties resolved 0 / 1 between-family unequal stability pairs
+   chainCorrectionFock2 reversed strict principal ranks 0 nonidentical principal ties resolved 0 / 1 between-family unequal stability pairs
+  Euler extrapolation p=6 lin 6 D0 1.0 D1 0.4166666666666667 D>=2 0.0375 U1/H2/Fock 1.0 1.0 1.0 active [0]
+  Euler geometric p=6 lin 6 D0 0.02197265625 D1 0.0091552734375 D>=2 0.000823974609375 U1/H2/Fock 0.033078 0.025039 0.047704 active [0]
+p 7 N 1 linear order gain 0 distinct stability polynomials 1
+  all-tree=chain 1 branchmax=one branch 1 branch 2+ on weak-nonlinearity envelope 0
+   chainCorrectionL1 reversed strict principal ranks 0 nonidentical principal ties resolved 0 / 0 between-family unequal stability pairs
+   chainCorrectionH2square reversed strict principal ranks 0 nonidentical principal ties resolved 0 / 0 between-family unequal stability pairs
+   chainCorrectionFock2 reversed strict principal ranks 0 nonidentical principal ties resolved 0 / 0 between-family unequal stability pairs
+  Euler extrapolation p=7 lin 7 D0 1.0 D1 0.42857142857142855 D>=2 0.047619047619047616 U1/H2/Fock 1.0 1.0 1.0 active [0]
+p 8 N 1 linear order gain 0 distinct stability polynomials 1
+  all-tree=chain 1 branchmax=one branch 1 branch 2+ on weak-nonlinearity envelope 0
+   chainCorrectionL1 reversed strict principal ranks 0 nonidentical principal ties resolved 0 / 0 between-family unequal stability pairs
+   chainCorrectionH2square reversed strict principal ranks 0 nonidentical principal ties resolved 0 / 0 between-family unequal stability pairs
+   chainCorrectionFock2 reversed strict principal ranks 0 nonidentical principal ties resolved 0 / 0 between-family unequal stability pairs
+  Euler extrapolation p=8 lin 8 D0 1.0 D1 0.4375 D>=2 0.05580357142857143 U1/H2/Fock 1.0 1.0 1.0 active [0]

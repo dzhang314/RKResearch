@@ -1,0 +1,6 @@
+651b44eab73642fc5a0d01c757953a93a1708c6fc51b09cb9bbcf494f7ae159c  higher-order-benchmark/tables.py
+7d215274f8c0dad350eb6ee626d4ad97ba82df8cf887f4a555d9ac07bc4400fb  higher-order-benchmark/problems.py
+a1b0c2ffb4475e49367bdb3ad6acae66217b1556aab14d5f0ed6be3ece188c3b  higher-order-benchmark/published-tableaux.json
+5ba3966b178789760d73e9f5aed29e296972abd83818176a9c159df38b5e6a9e  ai-generated/research/erk-accuracy-measures-domain-holdout/broad_study.py
+080cb3092d1a94e7ffc29acd6b0c971a0c3929e30e6eb321c36f71f5917113d6  ai-generated/research/erk-accuracy-measures-domain-holdout/methods.py
+be914301dc8e59bca30f8d7915e14e2628b4a6837e4314e4ea41026e273ce3ca  ai-generated/research/erk-accuracy-measures-domain-holdout/systems.py

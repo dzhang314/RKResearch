@@ -1,0 +1,5 @@
+pin dirk14-width-twenty-tight-quadratic-five-ghost-reduction 9b246bdba63170a57202745007fa13ff164a0b7515b39d2bde38385bf9114bae
+pin dirk14-width-twenty-tight-quadratic-five-ghost-mesh 3e78ef2b45d732d0c5034fff8b20921b01dbaaf81a778c860d71f7573b6c9f74
+pin dirk14-width-twenty-forward-invariant-fourth-exclusion 77a262df7901dea9866b7e11044c292ec5af10ede4e9fb73b2b12df016d6cfea
+tight moving cubic: singleton quadratic support, four distinct ghost slots and first exterior budget
+150 exact signed clock controls for the first two cubic ghost tap identities

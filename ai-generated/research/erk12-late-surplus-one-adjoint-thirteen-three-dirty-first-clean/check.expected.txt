@@ -1,0 +1,4 @@
+Known half first: all 1,500 exact projected inlets are coprime after genuine mixed-clock collision divisions.
+Mixed clock first: 48 of 60 dirty orders excluded; the third dirty clock must equal the first nonzero clean clock.
+Six orders leave degree at most 6 and six at most 12; at most 108 normalized first-clean clocks, 216 ordered pairs.
+Four dirty clocks before first clean: all 120 mixed-first plus 3,000 half-first original four-point matrices exclude.

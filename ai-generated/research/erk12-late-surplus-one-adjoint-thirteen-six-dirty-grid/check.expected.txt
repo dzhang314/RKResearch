@@ -1,0 +1,3 @@
+Half dirty-only or half mixed: 41,000 first-clean and 123,000 fourth-dirty gcds; no case.
+1,700 clean-order gcds; 25 origin/minimal cases reach the one quadratic parameter.
+1,200 all-known first-three inlets excluded; 1,300 remaining inlets nonzero in the sixth clock.

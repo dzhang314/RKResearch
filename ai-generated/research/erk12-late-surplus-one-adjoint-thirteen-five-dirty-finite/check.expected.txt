@@ -1,0 +1,3 @@
+60 ordered first-three choices; 312 exact collision factor divisions, 120 coprime plane-curve pairs.
+Affine Bezout caps on normalized ordered mixed-clock pairs: 12,916 (first clean), 9,300 (fourth dirty).
+Known half mixed: all 1,500 first-clean and 3,000 fourth-dirty one-variable gcds are one.

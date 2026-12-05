@@ -1,0 +1,3 @@
+Pure-dirty half: 6,000 coprime pairs; maximum Bezout sum per fixed (t,u): 45300.
+Mixed half: 6,000 coprime pairs; maximum Bezout sum per fixed (t,u): 14392.
+Exact symbolic collision divisions: 864 ; exceptional leading slots checked exactly: 0

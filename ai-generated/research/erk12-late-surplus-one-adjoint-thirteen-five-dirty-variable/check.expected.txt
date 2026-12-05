@@ -1,0 +1,3 @@
+Degree-eight fixed splitting field, exact first-three determinant, and admissible denominators checked.
+2,040 characteristic-zero deflated first-three inlets preserve their degree at the good place.
+2,040 first-clean and 4,080 fourth-dirty univariate gcds rule out every chronology.

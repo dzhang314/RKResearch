@@ -1,0 +1,3 @@
+All 12 original first-three orders: integer leading guards for both unknown clocks and a unique reduced second mixed clock.
+All 24 next-dirty determinants, 12 other-mixed clean gate tests, and 300 half-clean gate tests are coprime.
+No possible next physical clock/status cell. Five dirty labels are excluded on this chart.

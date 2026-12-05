@@ -1,0 +1,4 @@
+25 quadratic pencils; all 37 reduced residue factors accounted for and squarefree.
+1,300 original inlets; 3,500 linear collision divisions exact in characteristic zero.
+Degrees at all places: 2 when sixth dirty clock is first/second, 1 when third.
+Every one of 1,924 first-clean and 5,772 fourth-dirty gcds is one.

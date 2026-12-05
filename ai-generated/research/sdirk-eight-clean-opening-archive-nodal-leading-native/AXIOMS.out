@@ -1,0 +1,23 @@
+'RKResearch.Certified.PolynomialCapRead.pair_markDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.PolynomialCapRead.pair_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_cofactor_table_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_middle_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_deck_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_raw_deck_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_cap_pair_word_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_nodal_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_raw_nodal_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

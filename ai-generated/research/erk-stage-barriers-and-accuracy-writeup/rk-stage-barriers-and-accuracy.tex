@@ -1,0 +1,906 @@
+\documentclass[11pt]{article}
+\usepackage[paperwidth=4.45in,paperheight=7.65in,hmargin=.35in,vmargin=.37in]{geometry}
+\usepackage{mathtools,amssymb}
+\usepackage{forest}
+\usepackage{xcolor}
+\setlength{\footskip}{16pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.6em}
+\setlength{\abovedisplayskip}{.6em}
+\setlength{\belowdisplayskip}{.6em}
+\setlength{\abovedisplayshortskip}{.45em}
+\setlength{\belowdisplayshortskip}{.45em}
+\ifdefined\RKDark
+  \definecolor{RKPaper}{HTML}{15181C}
+  \definecolor{RKText}{HTML}{F1F0EC}
+  \definecolor{RKAccent}{HTML}{B9D5EC}
+  \pagecolor{RKPaper}\color{RKText}
+\else
+  \definecolor{RKAccent}{HTML}{254D70}
+\fi
+\newcommand{\Count}[1]{{\sffamily\scriptsize\bfseries #1}}
+\newcommand{\RK}[1]{\makebox[10pt]{\(\bullet\)\rlap{\kern1pt\Count{#1}}}}
+\newcommand{\RKL}[1]{\makebox[10pt]{\llap{\Count{#1}\kern1pt}\(\bullet\)}}
+\newcommand{\RKA}[1]{\makebox[10pt]{%
+  \raisebox{6pt}[0pt][0pt]{\makebox[0pt]{\Count{#1}}}%
+  \makebox[0pt]{\(\bullet\)}}}
+\forestset{
+  rk tree/.style={for tree={
+    grow'=90,
+    l=10pt, l sep=0pt, s sep=1pt,
+    inner sep=0pt,
+    parent anchor=center, child anchor=center,
+    edge={line width=.75pt}
+  }}
+}
+\newcommand{\FormulaTree}[1]{\vcenter{\hbox{\kern1pt\begin{forest}rk tree #1\end{forest}\kern1pt}}}
+\newcommand{\ChainFour}{\FormulaTree{[\RK{4}[\RK{3}[\RK{2}[\RK{1}]]]]}}
+\newcommand{\TallMixedFork}{\FormulaTree{[\RK{5}[\RK{4}[\RKL{2}[\RKA{1}]][\RK{1}]]]}}
+\newcommand{\ChainThree}{\FormulaTree{[\RK{3}[\RK{2}[\RK{1}]]]}}
+\newcommand{\TallForkTwo}{\FormulaTree{[\RK{4}[\RK{3}[\RKA{1}][\RKA{1}]]]}}
+\newcommand{\TallForkThree}{\FormulaTree{[\RK{5}[\RK{4}[\RKA{1}][\RKA{1}][\RKA{1}]]]}}
+\newcommand{\Subtitle}[1]{\par\smallskip{\large\bfseries #1}\par}
+
+\renewcommand{\labelitemi}{$\bullet$}
+\newcommand{\N}{\makebox[10pt]{\(\bullet\)}}
+\newcommand{\T}[1]{\FormulaTree{#1}}
+\newcommand{\StumpZero}{\vcenter{\hbox{\begin{tikzpicture}[line width=.75pt, x=1pt,y=1pt]
+\draw (0,10)--(-12,35)--(12,35)--cycle;\draw (0,0)--(0,10);
+\fill (0,0) circle (1.4pt);\fill (0,10) circle (1.4pt);\node at (0,26) {$\mathbf v$};\end{tikzpicture}}}}
+\newcommand{\StumpOne}{\vcenter{\hbox{\begin{tikzpicture}[line width=.75pt,x=1pt,y=1pt]
+\draw (0,10)--(-12,35)--(12,35)--cycle;\draw (0,0)--(0,10);\draw (0,10)--(17,20);
+\fill (0,0) circle (1.4pt);\fill (0,10) circle (1.4pt);\fill (17,20) circle (1.4pt);\node at (0,26) {$\mathbf v$};\end{tikzpicture}}}}
+
+\begin{document}
+{\small\sffamily\bfseries\color{RKAccent} RUNGE--KUTTA RESEARCH}\par
+{\LARGE\bfseries Weight vectors, stage barriers, and principal errors}\par
+\medskip
+The nonlinear rooted-tree equations specify pairings between vectors and linear functionals. These pairings force dimensions and identities in the stage space.
+
+\Subtitle{Stage lower bounds}
+\begin{itemize}\setlength{\itemsep}{.2em}
+\item The five-stage obstruction for order five, stated as a direct conditional result with a rational witness.
+\item Extension to $p+1$ stages for every $p\ge5$ over any nonzero commutative ring with identity.
+\item The nine-stage lower bound for order seven.
+\end{itemize}
+\Subtitle{Accuracy on the four-stage order-four variety}
+\begin{itemize}\setlength{\itemsep}{.2em}
+\item An unavoidable last abscissa and two fixed principal errors.
+\item Unique optimizers of six objective functions, including successive minimax.
+\item Exact algebraic degrees and solvability by radicals.
+\end{itemize}
+The proofs precede their motivation wherever possible. The discussion assumes familiarity with the rooted-tree formulation of the order conditions, and uses $t!$ for the tree factorial, $[t]$ for extension, and $t\#u$ for the rooted sum. Vectors are upright bold; powers denoted by $\odot$ are coordinatewise. We use the factorial-cleared order conditions over rings, so no division is assumed until a unit has been established.
+
+\newpage
+{\small\sffamily\bfseries\color{RKAccent} PART I \enspace / \enspace STAGE LOWER BOUNDS}\par
+{\LARGE\bfseries Order five}\par
+\textbf{Theorem.} Every explicit Runge--Kutta method of order five over a nonzero commutative ring with identity requires at least six stages.
+
+The proof isolates a smaller set of order conditions which is consistent for five explicit stages. Together they force $c_4=1$ and $1-c_5$ to be a unit. Two further order-five conditions are then incompatible with that conclusion.
+
+\Subtitle{What holds for an arbitrary tableau}
+For any Runge--Kutta tableau let $\mathbf c=A\mathbf1$ and let $C$ be diagonal with entries $c_i$. An order-five tableau satisfies the following twelve identities. We will retain just these, without the other five order-five identities.
+\begin{center}\small\setlength{\tabcolsep}{5pt}
+\begin{tabular}{c l r}
+Tree & Elementary weight & Value\\\hline\noalign{\vskip4pt}
+$\T{[\N]}$ &$\mathbf b^\top\mathbf1$ &$1$\\[8pt]
+$\T{[\N[\N]]}$ &$\mathbf b^\top\mathbf c$ &$1/2$\\[8pt]
+$\T{[\N[\N][\N]]}$ &$\mathbf b^\top\mathbf c^{\odot2}$ &$1/3$\\[8pt]
+$\T{[\N[\N[\N]]]}$ &$\mathbf b^\top\! A\mathbf c$ &$1/6$\\[8pt]
+$\T{[\N[\N][\N][\N]]}$ &$\mathbf b^\top\mathbf c^{\odot3}$ &$1/4$\\
+\end{tabular}
+\end{center}
+These equations include the ordinary moment conditions of degrees zero through three. The chain identity at size five, included on the next page, implies that $120$ is a unit. Hence all denominators displayed here make sense even in a ring with zero divisors.
+
+\newpage
+{\small\sffamily\bfseries\color{RKAccent} ORDER FIVE \enspace / \enspace RETAINED CONDITIONS}\par
+\begin{center}\small\setlength{\tabcolsep}{5pt}
+\begin{tabular}{c l r}
+Tree & Elementary weight & Value\\\hline\noalign{\vskip4pt}
+$\T{[\N[\N][\N[\N]]]}$ &$\mathbf b^\top\! CA\mathbf c$ &$1/8$\\[10pt]
+$\T{[\N[\N[\N][\N]]]}$ &$\mathbf b^\top\! A\mathbf c^{\odot2}$ &$1/12$\\[10pt]
+$\T{[\N[\N[\N[\N]]]]}$ &$\mathbf b^\top\! A^2\mathbf c$ &$1/24$\\[10pt]
+$\T{[\N[\N[\N][\N][\N]]]}$ &$\mathbf b^\top\! A\mathbf c^{\odot3}$ &$1/20$\\[10pt]
+$\T{[\N[\N[\N][\N[\N]]]]}$ &$\mathbf b^\top\! ACA\mathbf c$ &$1/40$\\[10pt]
+$\T{[\N[\N[\N[\N][\N]]]]}$ &$\mathbf b^\top\! A^2\mathbf c^{\odot2}$ &$1/60$\\[10pt]
+$\T{[\N[\N[\N[\N[\N]]]]]}$ &$\mathbf b^\top\! A^3\mathbf c$ &$1/120$\\
+\end{tabular}
+\end{center}
+Thus we retain all eight conditions of orders at most four, and the four order-five conditions for trees whose root has exactly one child. Call this set of conditions $\mathcal H$. The next argument uses only $\mathcal H$, not the full order-five hypothesis.
+
+\newpage
+{\small\sffamily\bfseries\color{RKAccent} ORDER FIVE \enspace / \enspace LINEAR STRUCTURE}\par
+\Subtitle{First separate two scalar profiles}
+The objective is to obtain a basis of stage vectors after ignoring the first and last coordinates. The defect and the two linear functionals used for this purpose are
+\begin{equation}\label{eq:rows}
+\begin{aligned}
+\mathbf q&\coloneqq 2A\mathbf c-\mathbf c^{\odot2},\\
+L_0(\mathbf v)&\coloneqq\mathbf b^\top\! A\mathbf v,\\
+L_1(\mathbf v)&\coloneqq\mathbf b^\top\! AC\mathbf v.
+\end{aligned}
+\end{equation}
+The defect is the weight vector of the formal linear combination
+\[
+2\T{[\N[\N[\N]]]}-\T{[\N[\N][\N]]}.
+\]
+The two functionals correspond to tree templates with a single vector slot:
+\[
+\begin{array}{c@{\qquad}c}
+\StumpZero&\StumpOne\\[-1pt]
+L_0(\mathbf v)&L_1(\mathbf v)
+\end{array}
+\]
+Evaluating the functionals using $\mathcal H$ gives
+\begin{align*}
+L_0(\mathbf c)&=\left[\ChainThree!\right]^{-1}=\tfrac16,\\
+L_0(\mathbf c^{\odot2})&=\left[\TallForkTwo!\right]^{-1}=\tfrac1{12},\\
+L_1(\mathbf c)&=\left[\TallForkTwo!\right]^{-1}=\tfrac1{12},\\
+L_1(\mathbf c^{\odot2})&=\left[\TallForkThree!\right]^{-1}=\tfrac1{20},\\
+L_0(\mathbf q)&=2(\tfrac1{24})-\tfrac1{12}=0,\\
+L_1(\mathbf q)&=2(\tfrac1{40})-\tfrac1{20}=0.
+\end{align*}
+The matrix of evaluations on $\mathbf c,\mathbf c^{\odot2}$ has inverse $\left(\begin{smallmatrix}36&-60\\-60&120\end{smallmatrix}\right)$.
+
+
+
+\newpage
+{\small\sffamily\bfseries\color{RKAccent} ORDER FIVE \enspace / \enspace THE BASIS}\par
+\Subtitle{What explicitness adds}
+If $A$ is strictly lower triangular, the vectors $\mathbf c,\mathbf c^{\odot2},\mathbf q$ have first coordinate zero; also $L_0,L_1$ ignore the last coordinate. If $a_{21}$ is a unit, the second-coordinate functional detects $q_2=-a_{21}^2$ after the other two coefficients have been recovered. Thus the three projected vectors, after discarding the last coordinate, admit a left inverse.
+
+\Subtitle{What exactly five stages add}
+The five-vertex chain requires
+\[
+120\,b_5a_{54}a_{43}a_{32}a_{21}=1.
+\]
+Every factor is a unit. Let
+\begin{equation}\label{eq:U-H}
+\begin{aligned}
+\mathcal V&\coloneqq\operatorname{span}_R\{\mathbf c,\mathbf c^{\odot2},\mathbf q\},\\
+\mathcal H_0&\coloneqq\{\mathbf v:v_1=0\}.
+\end{aligned}
+\end{equation}
+The projections onto coordinates 2,3,4 have a left inverse by the preceding calculation and are now a square matrix. Over a commutative ring, a square matrix admitting a left inverse is invertible. Hence $\mathcal V$ is a direct summand:
+\begin{equation}\label{eq:split}
+\mathcal H_0=\mathcal V\oplus R\mathbf e_5.
+\end{equation}
+We may replace $\mathbf q$ by $A\mathbf c$ in the spanning set, since $2$ is a unit.
+
+The importance of \eqref{eq:split} is that any row vanishing on $\mathcal V$ is determined on $\mathcal H_0$ by its fifth coordinate. In particular, if it also ignores the fifth coordinate, it must vanish on the fourth coordinate. We will use this to establish a structural restriction on a genuine five-stage tableau satisfying only $\mathcal H$.
+
+\newpage
+{\small\sffamily\bfseries\color{RKAccent} ORDER FIVE \enspace / \enspace TWO LINEAR IDENTITIES}\par
+\Subtitle{Force the fourth abscissa to equal one}
+Define the row
+\begin{equation}\label{eq:g}
+\mathbf g^\top\coloneqq\mathbf b^\top\! A(I-C)-2\mathbf b^\top\! A^2.
+\end{equation}
+For arbitrary tableaux satisfying $\mathcal H$,
+\begin{align*}
+\mathbf g^\top\mathbf c&=\tfrac16-\tfrac1{12}-2(\tfrac1{24})=0,\\
+\mathbf g^\top\mathbf c^{\odot2}&=\tfrac1{12}-\tfrac1{20}-2(\tfrac1{60})=0,\\
+\mathbf g^\top\! A\mathbf c&=\tfrac1{24}-\tfrac1{40}-2(\tfrac1{120})=0.
+\end{align*}
+Thus $\mathbf g^\top$ vanishes on $\mathcal V$. Explicitness gives $A\mathbf e_5=0$; hence $\mathbf g^\top\mathbf e_5=0$. By \eqref{eq:split}, evaluating on $\mathbf e_4$ yields
+\[
+0=g_4=b_5a_{54}(1-c_4).
+\]
+Since $b_5a_{54}$ is a unit, $c_4=1$.
+
+\Subtitle{Show that the fifth abscissa differs from one}
+Define the row
+\begin{equation}\label{eq:r}
+\mathbf r^\top\coloneqq\mathbf b^\top\! A-\mathbf b^\top(I-C).
+\end{equation}
+The order-four identities already imply
+\begin{align*}
+\mathbf r^\top\mathbf c&=\tfrac16-\tfrac12+\tfrac13=0,\\
+\mathbf r^\top\mathbf c^{\odot2}&=\tfrac1{12}-\tfrac13+\tfrac14=0,\\
+\mathbf r^\top\! A\mathbf c&=\tfrac1{24}-\tfrac16+\tfrac18=0.
+\end{align*}
+Because $c_4=1$, its fourth coordinate is the unit $r_4=b_5a_{54}$. Write the unique expansion from \eqref{eq:split} as
+\begin{equation}\label{eq:e4}
+\mathbf e_4=\alpha\mathbf c+\beta\mathbf c^{\odot2}+\gamma A\mathbf c+\delta\mathbf e_5.
+\end{equation}
+Applying $\mathbf r^\top$ gives $b_5a_{54}=-\delta b_5(1-c_5)$. Hence $1-c_5$ is a unit. This conclusion holds without assuming the omitted order-five conditions.
+
+\newpage
+{\small\sffamily\bfseries\color{RKAccent} ORDER FIVE \enspace / \enspace THE OBSTRUCTION}\par
+\Subtitle{Identify the two incompatible residuals}
+Apply the row $\mathbf r^\top(C-c_5 I)$ to \eqref{eq:e4}. The terms involving $\mathbf c$ and $\mathbf e_5$ vanish because $C\mathbf c=\mathbf c^{\odot2}$ and $(C-c_5 I)\mathbf e_5=0$. Since $\mathbf r^\top$ annihilates $\mathcal V$,
+\begin{equation}\label{eq:residual-identity}
+\begin{aligned}
+b_5a_{54}(1-c_5)={}&\beta\bigl(\mathbf b^\top\mathbf c^{\odot4}-\tfrac15\bigr)\\
+ &+\gamma\bigl(\mathbf b^\top\! C^2 A\mathbf c-\tfrac1{10}\bigr).
+\end{aligned}
+\end{equation}
+Here the retained conditions give
+\begin{align*}
+\mathbf r^\top\mathbf c^{\odot3}&=\mathbf b^\top\mathbf c^{\odot4}+\tfrac1{20}-\tfrac14,\\
+\mathbf r^\top\! CA\mathbf c&=\mathbf b^\top\! C^2A\mathbf c+\tfrac1{40}-\tfrac18.
+\end{align*}
+The two residuals correspond to these two rooted trees:
+\[
+\begin{array}{c@{\qquad}c}
+\T{[\N[\N][\N][\N][\N]]}&\T{[\N[\N][\N][\N[\N]]]}\\
+\mathbf b^\top\mathbf c^{\odot4}-1/5&\mathbf b^\top\! C^2A\mathbf c-1/10
+\end{array}
+\]
+The left side of \eqref{eq:residual-identity} is a unit. Therefore at least one of these two residuals must be nonzero. An order-five tableau satisfies both omitted conditions, so five stages are impossible. Fewer stages are ruled out directly by the five-vertex chain, which requires a strict path of length four.
+
+\Subtitle{Scope of the conclusion}
+All the deductions before the final incompatibility concern tableaux satisfying $\mathcal H$. In particular, $c_4=1$ and $1-c_5$ being a unit are nonvacuous necessary conditions, not consequences of an inconsistent full order-five hypothesis.
+
+\newpage
+{\small\sffamily\bfseries\color{RKAccent} ORDER FIVE \enspace / \enspace NONVACUITY}\par
+\Subtitle{A rational five-stage example}
+The following exact rational tableau satisfies every condition in $\mathcal H$:
+\[
+\begin{array}{r|rrrrr}
+0\\[2pt]
+1/4&1/4\\[2pt]
+3/4&-5/4&2\\[2pt]
+1&-11&27/2&-3/2\\[2pt]
+1/2&-4/11&59/66&-1/22&1/66\\\hline
+&-1/15&14/15&14/15&-1/15&-11/15
+\end{array}
+\]
+Direct evaluation gives all twelve values in the tables above. The last two abscissae are $1,1/2$, as required. Expansion \eqref{eq:e4} has coefficients
+\[
+(\alpha,\beta,\gamma,\delta)=\left(\frac4{15},-\frac{16}{15},\frac45,-\frac1{33}\right).
+\]
+The two omitted residuals are $-13/960$ and $-1/40$. Substituting in \eqref{eq:residual-identity} gives
+\[
+-\frac1{180}=-\frac{16}{15}\left(-\frac{13}{960}\right)+\frac45\left(-\frac1{40}\right).
+\]
+Thus the nonzero residual identity is a statement about actual five-stage tableaux. The inconsistent pair of conditions is imposed only at the end of the lower-bound proof.
+
+The example is not an order-five method. It is a fifth-order obstruction witness satisfying the retained conditions, as intended.
+
+\newpage
+{\small\sffamily\bfseries\color{RKAccent} STAGE LOWER BOUNDS \enspace / \enspace GENERAL ORDER}\par
+{\LARGE\bfseries Extension to $p\ge5$}\par
+\textbf{Theorem.} Every explicit method of order $p\ge5$ over a nonzero commutative ring with identity requires at least $p+1$ stages.
+
+First, the $p$-vertex chain requires at least $p$ stages. To exclude exactly $p$ stages, write
+\begin{equation}\label{eq:weightedL}
+k\coloneqq p-5,\quad L(\mathbf v)\coloneqq\mathbf b^\top\! A^k\mathbf v.
+\end{equation}
+For exactly $p$ explicit stages, the last $k$ columns of $A^k$ vanish. Hence $L$ depends only on the first five stages. Moreover, the full chain equation makes
+\[
+p!\,b_pa_{p,p-1}\cdots a_{21}=1.
+\]
+Every factor is a unit. In particular $L(\mathbf e_5)$ and the first four subdiagonal coefficients are units; $p!$ is invertible.
+
+Extending $t$ exactly $k$ times changes its elementary weight to $L(\boldsymbol\Phi_t(A))$, and multiplies its factorial by $\prod_{j=1}^k(|t|+j)$. Thus extending the same twelve trees gives weighted analogues of the retained conditions.
+
+For example define the weighted functionals on the original stage space by
+\begin{equation}\label{eq:weightedrows}
+L_0(\mathbf v)\coloneqq L(A\mathbf v),\qquad
+L_1(\mathbf v)\coloneqq L(AC\mathbf v).
+\end{equation}
+Their weighted matrix on the scalar profiles is
+\[
+\begin{pmatrix}
+1/(p-2)!&2/(p-1)!\\
+2/(p-1)!&6/p!
+\end{pmatrix}.
+\]
+Both annihilate $\mathbf q=2A\mathbf c-\mathbf c^{\odot2}$, since the corresponding extended elementary weights have the same ratio as before. The determinant of this matrix is $2(p-3)/((p-1)!p!)$, a unit.
+
+\newpage
+{\small\sffamily\bfseries\color{RKAccent} GENERAL ORDER \enspace / \enspace THE WEIGHTED ARGUMENT}\par
+Restrict to the first five coordinates. The left inverse argument of order five applies, with $\mathbf q_2=-a_{21}^2$ a unit. Thus the projections of $\mathbf c,\mathbf c^{\odot2},A\mathbf c$ span a summand $\mathcal V$ complementary to $R\mathbf e_5$ in the first-coordinate-zero subspace of $R^5$.
+
+By strict triangularity, multiplying by $A$ and restricting to the first five stages uses only those five input coordinates. All the following functionals therefore descend to that five-dimensional space. Use the weighted analogues of \eqref{eq:g} and \eqref{eq:r}:
+\begin{equation}\label{eq:weighted-gr}
+\begin{aligned}
+\mathbf g^\top&\coloneqq L\bigl(A(I-C)\,\cdot\,\bigr)-(k+2)L(A^2\,\cdot\,),\\
+\mathbf r^\top&\coloneqq(k+1)L(A\,\cdot\,)-L\bigl((I-C)\,\cdot\,\bigr).
+\end{aligned}
+\end{equation}
+They annihilate $\mathcal V$. This follows by evaluating the same trees as in order five with their extended factorials. For instance,
+\begin{align*}
+\mathbf g^\top\mathbf c&=\frac{1}{(k+3)!}-\frac{2}{(k+4)!}-\frac{k+2}{(k+4)!}=0,\\
+\mathbf r^\top\mathbf c&=\frac{k+1}{(k+3)!}-\frac{1}{(k+2)!}+\frac{2}{(k+3)!}=0.
+\end{align*}
+The other four evaluations are identical factorial identities.
+
+As before $\mathbf g^\top\mathbf e_5=0$ on the first five coordinates, so $\mathbf g^\top\mathbf e_4=L(\mathbf e_5)a_{54}(1-c_4)=0$. Consequently $c_4=1$. In the expansion \eqref{eq:e4} on the first five coordinates, applying the weighted $\mathbf r^\top$ gives
+\[
+(k+1)L(\mathbf e_5)a_{54}=-\delta L(\mathbf e_5)(1-c_5).
+\]
+Thus $1-c_5$ is a unit. The same deduction holds before using the two remaining extended conditions.
+
+\newpage
+{\small\sffamily\bfseries\color{RKAccent} GENERAL ORDER \enspace / \enspace THE TWO RESIDUALS}\par
+Apply $\mathbf r^\top(C-c_5 I)$ to the projected expansion \eqref{eq:e4}. The two contributions on the right are the weighted residuals:
+\begin{equation}\label{eq:weighted-residuals}
+\begin{aligned}
+&(k+1)L(\mathbf e_5)a_{54}(1-c_5)\\
+&\quad=\beta\left(L(\mathbf c^{\odot4})-\frac{24}{p!}\right)\\
+&\qquad+\gamma\left(L(C^2 A\mathbf c)-\frac{12}{p!}\right).
+\end{aligned}
+\end{equation}
+Indeed $\mathbf r^\top\mathbf c^{\odot3}$ is
+\[
+(k+1)L(A\mathbf c^{\odot3})-L(\mathbf c^{\odot3})+L(\mathbf c^{\odot4}),
+\]
+and its first two terms equal $-24/p!$ by the retained identities. Similarly, $\mathbf r^\top CA\mathbf c$ has constant term $-12/p!$.
+
+The left side of \eqref{eq:weighted-residuals} is a unit. The order-$p$ conditions, however, set both residuals to zero, because the two omitted order-five trees have been extended $k$ times. This is impossible. Hence $p$ stages cannot suffice.
+
+The mechanism is the same as that of order five: keeping the last $k$ extensions in the functional leaves a five-coordinate problem. No new case distinction is required, and no order or field property of the coefficient ring is used.
+
+\Subtitle{The basic chain bound}
+For completeness, if $p$ exceeds the number $s$ of explicit stages, then $A^{p-1}=0$. The chain equation $p!\,\mathbf b^\top A^{p-1}\mathbf1=1$ is then impossible in a nonzero ring. This gives $s\ge p$ for every order, and together with the proof above yields $s\ge p+1$ for $p\ge5$. It gives in particular seven stages for order six.
+
+\newpage
+{\small\sffamily\bfseries\color{RKAccent} STAGE LOWER BOUNDS \enspace / \enspace ORDER SEVEN}\par
+{\LARGE\bfseries Nine stages are necessary}\par
+\textbf{Theorem.} Every explicit Runge--Kutta method of order seven over a nonzero commutative ring with identity has at least nine stages.
+
+The proof has three parts. The order conditions determine a subspace of weight vectors and linear functionals annihilating it. Strict triangularity forces additional dimensions on both sides. Finally, if the resulting count is only eight, the last stage with nonzero output weight contributes a ninth independent direction.
+
+We may work over a field without weakening the theorem. Quotient the original ring by any maximal ideal; the factorial-cleared equations and the strictly lower triangular matrix survive. Since the seven-vertex chain makes $7!$ a unit, the residue field has $1,\ldots,7$ nonzero. A lower bound over every such field therefore holds over the original ring.
+
+\Subtitle{What holds for any order-seven method}
+For $|t|=n$, normalize the weight vector by
+\begin{equation}\label{eq:normalized-tree}
+\boldsymbol\Psi_t\coloneqq\frac{t!}{n}\boldsymbol\Phi_t(A).
+\end{equation}
+The normalizing factor is the product of the factorials of the root's children. Thus the normalized vector for the bush of $j+1$ vertices is $\mathbf c^{\odot j}$. The order conditions and the two tree operations give
+\begin{align}
+\boldsymbol\Psi_{[t]}&=nA\boldsymbol\Psi_t,\label{eq:extend-normalized}\\
+\mathbf b^\top\! C^j\boldsymbol\Psi_t&=\frac{1}{n+j}\quad(n+j\le7).\label{eq:normalized-moments}
+\end{align}
+The latter identity attaches $j$ new leaves to the root of $t$. These are identities for the actual weight vectors, not assumptions about quadrature or a polynomial model.
+
+\newpage
+{\small\sffamily\bfseries\color{RKAccent} ORDER SEVEN \enspace / \enspace WEIGHT-VECTOR SPACE}\par
+\Subtitle{Four scalar directions and their defects}
+Define the subspaces
+\begin{equation}\label{eq:tree-spaces}
+\begin{aligned}
+V_m&\coloneqq\operatorname{span}\{\boldsymbol\Psi_t:|t|\le m\},\\
+\mathcal D&\coloneqq\operatorname{span}\{\boldsymbol\Psi_t-\boldsymbol\Psi_u:\\
+ &\hspace{5.2em}|t|=|u|\le4\}.
+\end{aligned}
+\end{equation}
+Compare every weight vector through order four with the bush of the same order. This gives
+\begin{equation}\label{eq:V-defect}
+V_4=\operatorname{span}\{\mathbf1,\mathbf c,\mathbf c^{\odot2},\mathbf c^{\odot3}\}+\mathcal D.
+\end{equation}
+The four functionals $\mathbf b^\top\! C^i$ for $i=0,1,2,3$ annihilate $\mathcal D$ by \eqref{eq:normalized-moments}. Their pairing with the four displayed scalar vectors has matrix
+\[
+\begin{pmatrix}
+1&1/2&1/3&1/4\\
+1/2&1/3&1/4&1/5\\
+1/3&1/4&1/5&1/6\\
+1/4&1/5&1/6&1/7
+\end{pmatrix}.
+\]
+This Cauchy matrix is nonsingular. Indeed, if a linear combination of its columns vanishes, multiply the associated rational function $\sum_{j=0}^3 a_j/(x+j+1)$ by the common denominator. The numerator has degree at most three and vanishes at $0,1,2,3$, so it is zero. Evaluating at $-j-1$ gives $a_j=0$. Every required difference and denominator is nonzero in the coefficient field.
+
+Consequently \eqref{eq:V-defect} is a direct sum and
+\begin{equation}\label{eq:V-dimension}
+\dim V_4=4+\dim\mathcal D.
+\end{equation}
+So far no property of explicit tableaux has been used. Our next goal is to show that strict triangularity forces at least two nonzero defect directions.
+
+\newpage
+{\small\sffamily\bfseries\color{RKAccent} ORDER SEVEN \enspace / \enspace TRIANGULARITY}\par
+\Subtitle{A triangular invariant-subspace lemma}
+Let $N$ be strictly lower triangular, $H$ diagonal, and $U$ a subspace invariant under both $N$ and $H$. Suppose
+\[
+2NH\mathbf v-H^2\mathbf v\in U.
+\]
+Then $H\mathbf v\in U$.
+
+To prove it, restrict to the coordinate subspace $Z$ supported where $H_{ii}\ne0$. The operator $H(2N-H)$ maps $Z$ into itself, with triangular nonzero diagonal entries $-H_{ii}^2$ on these coordinates. Thus it is invertible on $Z$ and on the invariant subspace $U\cap Z$. But $H\mathbf v\in Z$ and its image under this operator belongs to $U\cap Z$. Invertibility gives the assertion. Reversing the coordinate order proves the same lemma for a strictly upper triangular matrix.
+
+\Subtitle{Force the two forward defect directions}
+Use the quadratic defect from \eqref{eq:rows}. It is the difference of the normalized chain and bush at order three:
+\[
+\mathbf q=2A\mathbf c-\mathbf c^{\odot2}.
+\]
+Both $A\mathbf q$ and $C\mathbf q$ belong to $\mathcal D$, by extending the size-three trees or adding a leaf to their roots, according to \eqref{eq:extend-normalized} and \eqref{eq:normalized-moments}. Consider the nested spaces
+\[
+0\subseteq \operatorname{span}\{\mathbf q\}\subseteq
+\operatorname{span}\{\mathbf q,A\mathbf q,C\mathbf q\}\subseteq\mathcal D.
+\]
+If either of the first two inclusions were equality, the smaller space would be invariant under $A,C$ and contain $2AC\mathbf1-C^2\mathbf1$. The lemma places $\mathbf c$ in that space, hence in $\mathcal D$. This is impossible because $\mathbf b^\top\mathbf c=1/2$ and $\mathbf b^\top\mathcal D=0$. Therefore both inclusions are strict, and \eqref{eq:V-dimension} gives
+\begin{equation}\label{eq:six-vector}
+\boxed{\dim V_4\ge6.}
+\end{equation}
+
+\newpage
+{\small\sffamily\bfseries\color{RKAccent} ORDER SEVEN \enspace / \enspace ANNIHILATING FUNCTIONALS}\par
+\Subtitle{Find complementary linear functionals}
+We first establish the following identities for arbitrary order-seven methods. Define
+\begin{equation}\label{eq:reverse-rows}
+\begin{aligned}
+\mathbf r_1^\top&\coloneqq \mathbf b^\top\! A-\mathbf b^\top(I-C),\\
+\mathbf r_2^\top&\coloneqq 2\mathbf b^\top(I-C)A-\mathbf b^\top(I-C)^2.
+\end{aligned}
+\end{equation}
+For a normalized weight vector of size $n$, we have
+\[
+\begin{aligned}
+\mathbf b^\top\! A\boldsymbol\Psi_t&=\tfrac1{n(n+1)},\\
+\mathbf b^\top(I-C)\boldsymbol\Psi_t&=\tfrac1n-\tfrac1{n+1}.
+\end{aligned}
+\]
+Thus $\mathbf r_1^\top$ annihilates $V_6$. Similarly,
+\[
+2\mathbf b^\top(I-C)A\boldsymbol\Psi_t=\frac2n\left(\frac1{n+1}-\frac1{n+2}\right)
+\]
+equals $\mathbf b^\top(I-C)^2\boldsymbol\Psi_t$, by the scalar identity $1/n-2/(n+1)+1/(n+2)$. Thus $\mathbf r_2^\top$ annihilates $V_5$.
+
+Multiplication by either $A$ or $I-C$ sends $V_m$ into $V_{m+1}$. Accordingly introduce row spaces
+\begin{equation}\label{eq:W-spaces}
+\begin{aligned}
+W_0&\coloneqq\operatorname{span}\{\mathbf r_1^\top\},\\
+W_{i+1}&\coloneqq W_i+W_iA+W_i(I-C)+\operatorname{span}\{\mathbf r_2^\top\},\\[-2pt]
+&\hspace{16em}i=0,1.
+\end{aligned}
+\end{equation}
+The annihilation identities give $W_0\subseteq V_6^\perp$, $W_1\subseteq V_5^\perp$, and $W_2\subseteq V_4^\perp$. Here the superscript $\perp$ denotes the annihilator of a vector subspace, not an inner-product orthogonal complement.
+
+If either consecutive inclusion of row spaces were equality, the smaller space would be invariant under $A$ and $I-C$ and contain $\mathbf r_2^\top$. Apply the triangular lemma to the transposed rows with $N=A^\top$, $H=I-C$ and $\mathbf v=\mathbf b$. It would place $\mathbf b^\top(I-C)$ in $V_4^\perp$, although its value on $\mathbf1$ is $1/2$. Hence both inclusions are strict:
+\begin{equation}\label{eq:reverse-dimension}
+\dim W_2\ge\dim W_0+2.
+\end{equation}
+
+\newpage
+{\small\sffamily\bfseries\color{RKAccent} ORDER SEVEN \enspace / \enspace THE NINTH DIMENSION}\par
+\Subtitle{The dimension count}
+If $\mathbf r_1^\top\ne0$, then $\dim W_2\ge3$. Since $W_2$ annihilates $V_4$, the number of stages satisfies
+\[
+s\ge\dim V_4+\dim W_2\ge6+3=9.
+\]
+It remains to consider $\mathbf r_1^\top=0$, when the previous dimension count gives only eight. We need an additional vector outside $V_4$ that is annihilated by $W_2$.
+
+Let $i$ be the last stage with $b_i\ne0$. Strict triangularity implies $(\mathbf b^\top\! A)_i=0$, and $\mathbf r_1^\top=0$ implies $b_i(1-c_i)=0$. Thus $c_i=1$. Also $\mathbf r_2^\top$ has all coordinates from $i$ onwards zero: later weights vanish, and the clock factor at $i$ vanishes. Right multiplication by $A$ or $I-C$ preserves this zero tail. Hence every row of $W_2$ annihilates $\mathbf e_i$.
+
+Suppose $\mathbf e_i\in V_4$. By \eqref{eq:V-defect},
+\[
+\mathbf e_i=a_0\mathbf1+a_1\mathbf c+a_2\mathbf c^{\odot2}+a_3\mathbf c^{\odot3}+\mathbf d,\quad\mathbf d\in\mathcal D.
+\]
+The first row of $A$ is zero; $c_1=0$ and every nonleaf weight vector vanishes there, so $a_0=0$ ($i\ne1$). Pairing with $\mathbf b^\top C^k$, $k=0,1,2,3$, yields
+\[
+\sum_{j=1}^3\frac{a_j}{k+j+1}=b_i.
+\]
+Subtract the equation for $k=3$ from the other three, and divide by $3-k$, obtaining
+\[
+\sum_{j=1}^3\frac{a_j/(j+4)}{k+j+1}=0,\quad k=0,1,2.
+\]
+The same Cauchy matrix argument gives $a_1=a_2=a_3=0$, forcing $b_i=0$, a contradiction. Hence $V_4+\operatorname{span}\{\mathbf e_i\}$ has dimension at least seven and is annihilated by $W_2$, of dimension at least two. Again $s\ge7+2=9$.
+
+\newpage
+{\small\sffamily\bfseries\color{RKAccent} ORDER SEVEN \enspace / \enspace CONCLUSION}\par
+\Subtitle{What the proof actually establishes}
+The entire argument about $V_4$ and the three annihilator spaces uses the order conditions for arbitrary tableaux. Strict triangularity is used only to prove the rank gains and the endpoint property. No assumption on distinct abscissae, nonnegative weights, or the number of active output weights occurs. The final dimension argument works for any stage count and proves the lower bound directly.
+
+The proof is over all fields in which $7!$ is a unit. Maximal-ideal reduction transfers it to every nonzero commutative ring with identity under the factorial-cleared order equations. This is not a claim that a vector space or a dimension over an arbitrary ring has the same structure as over a field: the quotient step is explicit.
+
+The uniform rank bound has a Lean proof. The nine-stage factorial-admissible witness in the research repository attains it over every nonzero ring with $7!$ a unit.
+
+\Subtitle{How this relates to the order-five proof}
+At order five, a small set of scalar pairings and a coordinate functional gives a basis for a projected stage space. We used the fact that two rows vanish on that basis to force particular coordinates of the abscissae. At order seven, the same structural idea is organized as two nested collections of vector spaces: a graded collection of weight vectors and a reversed collection of annihilating rows. Their complementary dimensions give a stage lower bound directly.
+
+Neither proof uses positivity or a polynomial model.
+
+\newpage
+{\small\sffamily\bfseries\color{RKAccent} MOTIVATION \enspace / \enspace AFTER THE PROOFS}\par
+{\LARGE\bfseries How to discover the arguments}\par
+\Subtitle{A scalar model of the rooted-tree operations}
+The proof above did not use a polynomial model. It is useful, however, for finding relations among weight vectors and rows. Represent the leaf by $1$, extension by the formal integration operator
+\begin{equation}\label{eq:J}
+(Jf)(x)\coloneqq\int_0^x f(t)\,dt,
+\end{equation}
+and rooted sum by polynomial multiplication. By induction, the polynomial corresponding to a tree of size $n$ is $(n/t!)x^{n-1}$. The full elementary weight is modelled by integration against $1$ on $[0,1]$. The associated normalized vector $\boldsymbol\Psi_t$ corresponds simply to $x^{n-1}$.
+
+Differences of weight vectors with the same scalar profile have scalar model zero; for instance
+\[
+2Jx-x^2=0
+\]
+motivates $\mathbf q=2A\mathbf c-\mathbf c^{\odot2}$. It is not the claim that $2A\mathbf c=\mathbf c^{\odot2}$ on a numerical tableau.
+
+The order conditions prescribe the elementary weights. Polynomial identities suggest rows whose evaluations are known.
+
+At higher order this produces two distinct spaces: the scalar polynomial directions and the defects, which are formal differences of trees with the same scalar profile. The order conditions make suitably chosen linear functionals annihilate defects while separating scalar profiles. The resulting rank argument concerns the tableau itself, not a scalar approximation of it.
+
+\newpage
+{\small\sffamily\bfseries\color{RKAccent} MOTIVATION \enspace / \enspace INTEGRATION}\par
+\Subtitle{The two ways of integrating}
+The row $\mathbf b^\top\! A$ models the integral
+\[
+\int_0^1\int_0^x f(t)\,dt\,dx.
+\]
+Both orders of integration cover the same triangular domain:
+\begin{center}
+\begin{tikzpicture}[scale=2.1,>=stealth]
+\draw[->] (0,0)--(1.15,0) node[right]{$t$};
+\draw[->] (0,0)--(0,1.15) node[above]{$x$};
+\fill[RKAccent,opacity=.18] (0,0)--(0,1)--(1,1)--cycle;
+\draw (0,0)--(1,1)--(0,1)--cycle;
+\draw[very thick,RKAccent,->] (.05,.65)--(.62,.65);
+\draw[very thick,RKAccent,->] (.35,.38)--(.35,.96);
+\node[below left] at (0,0) {$0$};\node[left] at (0,1) {$1$};\node[below] at (1,0) {$1$};
+\node at (.67,.88) {$t\le x$};
+\end{tikzpicture}
+\end{center}
+Integrate horizontally first, or vertically first. Exchanging the order gives
+\[
+\int_0^1 f(t)\left(\int_t^1 dx\right)dt=\int_0^1(1-t)f(t)\,dt.
+\]
+This explains the row $\mathbf r^\top$ in \eqref{eq:r}: it compares $\mathbf b^\top\! A$ with $\mathbf b^\top(I-C)$.
+
+The two functionals $L_0,L_1$ correspond to the two polynomial factors $1-x$ and $x(1-x)$. They provide two independent pairings with $x,x^2$, and both ignore the last coordinate of an explicit method. Their role is to distinguish the scalar profiles without requiring information about the last stage.
+
+\newpage
+{\small\sffamily\bfseries\color{RKAccent} MOTIVATION \enspace / \enspace THE EXTRA FACTOR}\par
+\Subtitle{Why the factor two in $\mathbf g^\top$?}
+The model of $\mathbf b^\top\! A(I-C)$ uses the product $(1-x)^2$. The model of $\mathbf b^\top\! A^2$ is the integral of $1-t$ from $x$ to $1$, i.e. $(1-x)^2/2$:
+\begin{center}
+\begin{tikzpicture}[scale=2.0]
+\draw[->] (0,0)--(1.12,0);\draw[->] (0,0)--(0,1.1);
+\fill[RKAccent,opacity=.16] (.32,0)--(1,0)--(1,.68)--(.32,.68)--cycle;
+\fill[RKAccent,opacity=.45] (.32,0)--(.32,.68)--(1,0)--cycle;
+\draw (.32,0) rectangle (1,.68);\draw (.32,.68)--(1,0);
+\node[below] at (.32,0) {$x$};\node[below] at (1,0) {$1$};\node[left] at (.32,.54) {$1-x$};
+\node[font=\footnotesize] at (.52,.22) {$\frac12(1-x)^2$};
+\end{tikzpicture}
+\end{center}
+The square has twice the shaded triangular area. Comparing the two actual rows therefore requires the factor $2$ in
+\[
+\mathbf g^\top=\mathbf b^\top\! A(I-C)-2\mathbf b^\top\! A^2.
+\]
+This is how the row is discovered, not an assertion that it is identically zero on the numerical stage space.
+
+Integrating $(1-x)^k/k!$ from $x$ to one gives $(1-x)^{k+1}/(k+1)!$. The model of $L$ in \eqref{eq:weightedL} is
+\[
+\int_0^1\frac{(1-x)^k}{k!}f(x)\,dx.
+\]
+The factor $k+1$ in the weighted $\mathbf r^\top$ and the factor $k+2$ in the weighted $\mathbf g^\top$ follow from successive integrations.
+
+\Subtitle{Why the factor $C-c_5 I$?}
+The row $\mathbf r^\top$ vanishes on $\mathcal V$, but need not vanish on $\mathbf e_5$. Right multiplication by $C-c_5 I$ kills $\mathbf e_5$. This leaves exactly the identity on the two remaining tree errors in the direct proof.
+
+\newpage
+{\small\sffamily\bfseries\color{RKAccent} RUNGE--KUTTA \enspace / \enspace ORDER FOUR}\par
+{\LARGE\bfseries A second application}\par
+\textbf{Goal.} Determine the tableaux minimizing the largest principal error at order five, over all real four-stage fourth-order explicit tableaux. Once a tree error is forced, keep its optimal value and remove that tree from the maximum. Repeat until the minimizer is unique.
+
+\Subtitle{An identity for every order-four tableau}
+Let $C=\operatorname{diag}(\mathbf c)$ and use the same defect $\mathbf q$ as in \eqref{eq:rows}. The order conditions through order four imply
+\begin{equation}
+\begin{pmatrix}\mathbf b^\top\mathbf c&\mathbf b^\top\mathbf c^{\odot2}\\
+\mathbf b^\top\! C\mathbf c&\mathbf b^\top\! C\mathbf c^{\odot2}\end{pmatrix}
+=\begin{pmatrix}1/2&1/3\\1/3&1/4\end{pmatrix}.
+\end{equation}
+Both rows annihilate $\mathbf q$:
+\begin{align*}
+\mathbf b^\top\mathbf q&=2\cdot\tfrac16-\tfrac13=0,\\
+\mathbf b^\top\! C\mathbf q&=2\cdot\tfrac18-\tfrac14=0.
+\end{align*}
+The functional $\mathbf b^\top\! A-\mathbf b^\top(I-C)$ annihilates $\mathbf1,\mathbf c,\mathbf c^{\odot2},\mathbf q$. For the first three this follows from the scalar moment conditions; for the fourth, use $\mathbf b^\top\! A\mathbf q=2\cdot\tfrac1{24}-\tfrac1{12}=0$.
+
+\Subtitle{What four explicit stages add}
+The four-vertex chain condition gives
+\[
+b_4a_{43}a_{32}a_{21}=\mathbf b^\top\! A^3\mathbf1=\tfrac1{24}.
+\]
+Since $q_2=-a_{21}^2\ne0$, the nonsingular matrix above implies independence of $\mathbf c,\mathbf c^{\odot2},\mathbf q$. Their first entries vanish, so adjoining $\mathbf1$ gives a basis. The functional annihilating this basis is zero:
+\begin{equation}\label{eq:order-four-d1}
+\boxed{\mathbf b^\top\! A=\mathbf b^\top(I-C)}.
+\end{equation}
+The last column of $A$ is zero, and $b_4\ne0$. Therefore $c_4=1$.
+
+\newpage
+{\small\sffamily\bfseries\color{RKAccent} ORDER FOUR \enspace / \enspace TWO FORCED ERRORS}\par
+\Subtitle{Conventional and unscaled coefficients}
+For $|t|=5$ define the two errors by
+\begin{equation}\label{eq:errors}
+\begin{aligned}
+\varepsilon_t&\coloneqq\frac{\mathbf b^\top\boldsymbol\Phi_t(A)-1/t!}{\sigma(t)},\\
+r_t&\coloneqq t!\,\mathbf b^\top\boldsymbol\Phi_t(A)-1.
+\end{aligned}
+\end{equation}
+Here $\sigma(t)$ is the symmetry factor. We call the latter the \emph{unscaled} error, so $r_t=t!\sigma(t)\varepsilon_t$.
+
+For the five-vertex chain and the rooted sum of the four-vertex chain and the two-vertex chain, respectively,
+\begin{align*}
+\FormulaTree{[\RK{5}[\RK{4}[\RK{3}[\RK{2}[\RK{1}]]]]]}\quad&\mathbf b^\top\! A^4\mathbf1=0,\\[2pt]
+\FormulaTree{[\RK{5}[\RKL{3}[\RKL{2}[\RKA{1}]]][\RK{1}]]}\quad&\mathbf b^\top\! CA^3\mathbf1=\tfrac1{24}.
+\end{align*}
+The first equality of values is due to strict lower triangularity. For the second, $A^3\mathbf1$ is supported at the last stage, where $c_4=1$. The corresponding tree factorials are $120$ and $30$, and both symmetry factors are one. Hence their signed errors are fixed on the entire variety:
+\[
+\begin{array}{c|cc}
+ &\varepsilon_t&r_t\\\hline
+\text{chain}&-1/120&-1\\
+\text{rooted sum}&1/120&1/4
+\end{array}
+\]
+All other principal errors in classical RK4 and the $3/8$ rule lie within these respective bounds, with or without the chain. Thus the first two minimax optima are fixed by these two trees. Finding a unique optimum requires removing both.
+
+\newpage
+{\small\sffamily\bfseries\color{RKAccent} ORDER FOUR \enspace / \enspace REMAINING TREES}\par
+\Subtitle{Reduction to two abscissae}
+\begin{equation}\label{eq:clock-rescale}
+\begin{aligned}
+u&\coloneqq c_2,\quad v\coloneqq c_3,\\
+x&\coloneqq 5u-2,\quad y\coloneqq 5v-3,\\
+P&\coloneqq (2xy+x-y+2)/5.
+\end{aligned}
+\end{equation}
+The rescaling centers the three pairs of related errors near their zeros. In the table, each expression is the elementary weight of the tree on its left; the last two columns give its signed errors. The five-vertex chain and the fixed rooted sum are omitted.
+\begin{center}\small
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.03}
+\begin{tabular}{c l r r}
+Tree & Weight & $120\varepsilon_t$ & $r_t$\\\hline\noalign{\vskip4pt}
+$\T{[\N[\N][\N][\N][\N]]}$ &$\mathbf b^\top\mathbf c^{\odot4}$ &$P/12$ &$P/12$\\[6pt]
+$\T{[\N[\N][\N][\N[\N]]]}$ &$\mathbf b^\top\! C^2A\mathbf c$ &$-y/2$ &$-y/12$\\[6pt]
+$\T{[\N[\N][\N[\N][\N]]]}$ &$\mathbf b^\top\! CA\mathbf c^{\odot2}$ &$-x/2$ &$-x/8$\\[6pt]
+$\T{[\N[\N[\N]][\N[\N]]]}$ &$\mathbf b^\top(A\mathbf c)^{\odot2}$ &$3R$ &$R$\\[6pt]
+$\T{[\N[\N[\N][\N][\N]]]}$ &$\mathbf b^\top\! A\mathbf c^{\odot3}$ &$-P/3$ &$-P/3$\\[6pt]
+$\T{[\N[\N[\N][\N[\N]]]]}$ &$\mathbf b^\top\! ACA\mathbf c$ &$y$ &$y/3$\\[6pt]
+$\T{[\N[\N[\N[\N][\N]]]]}$ &$\mathbf b^\top\! A^2\mathbf c^{\odot2}$ &$x/2$ &$x/2$
+\end{tabular}
+\end{center}
+Here $R$ is the unscaled error for the rooted sum of two three-vertex chains. The other entries follow from \eqref{eq:order-four-d1}, the chain condition, and the scalar moments. In particular, $A^2\mathbf c^{\odot2}=u A^3\mathbf1$ and $ACA\mathbf c=v A^3\mathbf1$.
+
+\newpage
+{\small\sffamily\bfseries\color{RKAccent} ORDER FOUR \enspace / \enspace EXACT OPTIMIZATION}\par
+\Subtitle{The three active constraints}
+After deleting the two fixed trees, the unscaled objective is
+\begin{equation}\label{eq:max-unscaled}
+\max\{|x|/2,|y|/3,|P|/3,|R|\},
+\end{equation}
+and $120$ times the conventional objective is
+\begin{equation}\label{eq:max-conventional}
+\max\{|x|/2,|y|,|P|/3,3|R|\}.
+\end{equation}
+In either case an admissible tableau with objective below $1/8$ is constructed below. Restrict attention to tableaux attaining at most that bound. Then $|x|\le1/4$, and the inequality $P\le3/8$ implies $y\ge-1/8$; also $y\le3/8$. Thus the abscissae are distinct, $u\ne1/2$, and the potentially exceptional families are excluded. The four moment equations determine $\mathbf b$ uniquely. Put $d=(A\mathbf c)_3$. The four-vertex chain and \eqref{eq:order-four-d1} give
+\[
+d=\frac1{24b_3(1-v)},\qquad (A\mathbf c)_4=\frac{1/6-b_3d}{b_4}.
+\]
+Consequently the fourth row of the table is
+\begin{equation}\label{eq:R}
+\begin{aligned}
+R={}&\frac{14x^2y+12x^2-30xy^2+86xy}{12(1-2x)(6xy-2x-8y+11)}\\[-1pt]
+&\quad+\frac{33x+40y^2+41y+18}{12(1-2x)(6xy-2x-8y+11)}.
+\end{aligned}
+\end{equation}
+On the rectangle just obtained, $R$ is strictly increasing in both $x$ and $y$ (the exact derivative check is below). If the objective is at most $s\le1/8$, then
+\begin{equation}\label{eq:corner}
+x\ge -2s,\qquad y\ge\frac{2-17s}{1+4s}.
+\end{equation}
+Indeed $P\le3s$ gives $y\ge(x+2-15s)/(1-2x)$, an increasing function of $x$ because $s<1/6$. The corner in \eqref{eq:corner} makes both $|x|/2$ and $P/3$ equal to $s$, and minimizes $R$. At the optimum it also makes $R=s$ (unscaled) or $3R=s$ (conventional).
+
+\newpage
+{\small\sffamily\bfseries\color{RKAccent} ORDER FOUR \enspace / \enspace EXACT MINIMA}\par
+\Subtitle{Two unique minimizers}
+Substitution of \eqref{eq:corner} with equality into \eqref{eq:R} yields the following quintics for $s$. For the unscaled objective,
+\begin{equation}\label{eq:uquintic}
+\begin{aligned}
+8448s^5+10976s^4-2164s^3&\\{}-944s^2+611s-52&=0,
+\end{aligned}
+\end{equation}
+with root in $(.10328,.10329)$. For the conventional objective scaled by $120$,
+\begin{equation}\label{eq:cquintic}
+\begin{aligned}
+2816s^5+4064s^4-4436s^3&\\{}-1136s^2+619s-52&=0,
+\end{aligned}
+\end{equation}
+with root in $(.12476,.12477)$. The endpoint signs are opposite in each interval. At these roots the corners satisfy the remaining inequalities.
+
+Any tableau with objective at most the root must satisfy \eqref{eq:corner}. Strict increase of $R$ then forces equality in both coordinates: the candidate already achieves its bound on $R$. Thus the third minimax step gives a unique tableau.
+
+\newpage
+{\small\sffamily\bfseries\color{RKAccent} ORDER FOUR \enspace / \enspace RECONSTRUCTION}\par
+\Subtitle{Reconstructing the tableau}
+The two abscissae determine the weights:
+\begin{equation}\label{eq:weights}
+\begin{aligned}
+b_1&=\frac{6uv-2u-2v+1}{12uv},\\
+b_2&=\frac{2v-1}{12u(u-1)(u-v)},\\
+b_3&=\frac{1-2u}{12v(u-v)(v-1)},\\
+b_4&=\frac{6uv-4u-4v+3}{12(u-1)(v-1)}.
+\end{aligned}
+\end{equation}
+The remaining entries are
+\begin{align*}
+a_{21}&=u, &a_{32}&=\frac{1}{24b_3(1-v)u},\\
+a_{43}&=\frac{b_3(1-v)}{b_4}, &a_{42}&=\frac{b_2(1-u)-b_3a_{32}}{b_4}.
+\end{align*}
+The row sums determine $a_{31},a_{41}$. Direct substitution verifies all order-four conditions.
+
+\newpage
+{\small\sffamily\bfseries\color{RKAccent} ORDER FOUR \enspace / \enspace DERIVATIVES}\par
+\Subtitle{Derivative check for the global argument}
+On the rectangle, $D=6xy-2x-8y+11>0$. Differentiating \eqref{eq:R} gives
+\begin{align*}\partial_xR&=-\frac{5(2y+1)S_x}{12(2x-1)^2D^2},\\\partial_yR&=\frac{5S_y}{12(2x-1)D^2},\end{align*}
+where
+\begin{align*}
+S_x={}&36x^2y^2-164x^2y+84x^2-96xy^2\\
+ &+4xy-24x+64y^2+64y-159,\\
+S_y={}&20x^3+36x^2y^2-24x^2y+24x^2\\
+ &-96xy^2+(164x-176)y-204x+64y^2-119.
+\end{align*}
+The rectangle gives
+\[S_x\le-27351/256,\quad S_y\le-6607/256.\]
+For the second estimate use $(164x-176)y\le217/8$. Both derivatives are strictly positive.
+\newpage
+{\small\sffamily\bfseries\color{RKAccent} ORDER FOUR \enspace / \enspace FINITE NORMS}\par
+\Subtitle{The other four optimization problems}
+For $L^1$ and $L^2$ the two forced errors contribute constant terms, so deleting them leaves the same optimizers. Use the three paired unscaled errors
+\begin{equation}\label{eq:UVW}
+U\coloneqq x/2,\quad V\coloneqq y/3,\quad W\coloneqq-P/3.
+\end{equation}
+The pairs are $(U,-U/4),(V,-V/4),(W,-W/4)$. With $R$ from \eqref{eq:R}, the unscaled objectives after removal of constants are
+\begin{align}
+G_u&\coloneqq\tfrac54(|U|+|V|+|W|)+|R|,\label{eq:Gu}\\
+H_u&\coloneqq\tfrac{17}{16}(U^2+V^2+W^2)+R^2.\label{eq:Hu}
+\end{align}
+Here $H_u$ is the squared $L^2$ norm minus $17/16$.
+
+For the conventional objectives it is convenient to work in
+\begin{equation}\label{eq:da}
+d\coloneqq 1-2u,\qquad a\coloneqq 2v-1.
+\end{equation}
+This rescales $240\varepsilon_t$ to small integer coefficients. Let
+\begin{align}
+J&\coloneqq 1+d-a(1+3d),\\
+S&\coloneqq 6R\\
+ &=\frac{(5+15d)a^2+(7d^2-26d+5)a+d^2+d}{4dJ}.
+\end{align}
+The remaining $240$ times conventional $L^1$ is
+\begin{align}\label{eq:Gc}
+G_c\coloneqq{}&|1-5d|+\tfrac32|5a-1|\\\nonumber
+ &+\tfrac5{12}|1-5da|+|S|.
+\end{align}
+The remaining squared scaled $L^2$ norm is
+\begin{align}\label{eq:Hc}
+H_c\coloneqq{}&\tfrac12(1-5d)^2+\tfrac54(5a-1)^2\\\nonumber
+ &+\tfrac{17}{144}(1-5da)^2+S^2.
+\end{align}
+The constant contributions are $5/4$ to unscaled $L^1$, $17/16$ to unscaled squared $L^2$, and $4,8$ respectively to the scaled conventional objectives.
+
+\newpage
+{\small\sffamily\bfseries\color{RKAccent} ORDER FOUR \enspace / \enspace EXACT $L^1$ MINIMA}\par
+\Subtitle{Unscaled}
+A witness $(U,V)=(0,0)$ gives $G_u=10/33$. Let $t=|U|+|V|$; any point attaining at most this value has $t\le8/33$. In this range $W<0$ and $G_u\ge1/6+t-t^2/4$, so $t<3/20$. These bounds exclude coincident abscissae. Exact Bernstein coefficient tests (described below) exclude the complement of $[-1/100,1/100]^2$. Inside that box $R>0$ and the derivative in $V$ of the smooth part of $G_u$ has magnitude less than $5/4$. The cusp therefore forces $V=0$.
+
+On that line, $R=(U+1)(8U+3)/(2(4U-11)(4U-1))$. It is strictly convex in the box. For $U\ge0$ the objective increases, while for $U<0$ its stationary equation is $\partial_U R=13/12$. Equivalently,
+\begin{equation}\label{eq:ul1}
+3328U^4-19968U^3+37888U^2-14208U-17=0.
+\end{equation}
+The unique root in $(-.001193,-.001192)$ gives the optimal tableau, with $V=0$.
+
+\Subtitle{Conventional}
+The analogous cusp is $a=1/5$. The bound $G_c\le17/16$ (at $d=1/4,a=1/5$) confines the minimizer to $1/5\le d<9/25$. In this range $S>0$; the derivatives of the smooth terms with respect to $a$ are dominated by the cusp slopes $\pm15/2$, so the minimum has $a=1/5$. There
+\[
+G_c=\frac{55d-7}{12}+\frac{3(d-1)(2d-1)}{4d(d+2)}.
+\]
+Its second derivative is positive on the interval; its unique stationary root satisfies
+\begin{equation}\label{eq:cl1}
+55d^4+220d^3+283d^2-18d-18=0.
+\end{equation}
+The root is in $(.25676,.25678)$. Both $L^1$ minimizers therefore have $c_3=3/5$, but different $c_2$.
+
+\newpage
+{\small\sffamily\bfseries\color{RKAccent} ORDER FOUR \enspace / \enspace EXACT $L^2$ MINIMA}\par
+\Subtitle{Unscaled}
+The rational witness
+\[(U,V)=(-29/500,-3/200)\]
+gives $H_u<27314/10^6$. Hence $|U|,|V|<1/6$ at any minimizer. Exact polynomial positivity excludes the complement of the rectangle
+\begin{equation}\label{eq:ul2box}
+U\in[-.070,-.045],\qquad V\in[-.025,-.004].
+\end{equation}
+On this rectangle the Hessian of $H_u$ minus the identity is positive definite, by two exact Bernstein tests. Hence $H_u$ is strictly convex and its unique minimum is the root of
+\begin{equation}\label{eq:ul2}
+\partial_U H_u=\partial_V H_u=0
+\end{equation}
+in \eqref{eq:ul2box}. The denominators are nonzero throughout the rectangle.
+
+\Subtitle{Conventional}
+The witness $d=2/7,a=11/60$ gives $H_c<17/64$. The squared terms imply $1/20<d<7/20$ and $1/10<a<3/10$. For $d\le1/5$, $S>0$ and $\partial_d S<0$, so $\partial_dH_c<0$. It remains to minimize on
+\begin{equation}\label{eq:cl2box}
+d\in[1/5,7/20],\qquad a\in[1/10,3/10].
+\end{equation}
+The polynomials
+\[72d^4J^4\partial_{dd}H_c,\quad 5184d^6J^7\det\nabla^2H_c\]
+have strictly positive Bernstein coefficients on this rectangle, as certified in the accompanying replay. Thus $H_c$ is strictly convex there. Its unique stationary point
+\begin{equation}\label{eq:cl2}
+\partial_d H_c=\partial_a H_c=0
+\end{equation}
+in \eqref{eq:cl2box} gives the global minimum. In both $L^2$ cases compactness and the strict witness-bound exclusions ensure an interior minimizer.
+
+\newpage
+{\small\sffamily\bfseries\color{RKAccent} ORDER FOUR \enspace / \enspace GLOBAL CERTIFICATES}\par
+\Subtitle{Why the Bernstein tests prove global claims}
+For a polynomial on a rational rectangle, first rescale the rectangle affinely to $[0,1]^2$. If its power coefficients are $p_{ij}$ and bidegree is $(m,n)$, its Bernstein coefficients are
+\[
+B_{kl}=\sum_{i\le k,\,j\le l}p_{ij}\,
+\frac{\binom{k}{i}\binom{l}{j}}{\binom{m}{i}\binom{n}{j}}.
+\]
+The tensor-product Bernstein basis is nonnegative and sums to one. Positive coefficients therefore prove positivity on the entire closed rectangle. These checks are performed in rational arithmetic, not a sampled grid.
+
+For unscaled $L^1$, after the bound $|U|+|V|<3/20$, partition the enclosing square at $-1/100,0,1/100$ on each axis. On the twelve rectangles outside the central square, the sign choices for $U,V$ are fixed. Multiply the lower bound obtained by replacing $|R|$ with $R$ by the positive denominator of $R$, and subtract the correspondingly scaled witness value $10/33$. All resulting Bernstein coefficients are positive. The central derivative tests likewise use positive denominators and exact coefficients.
+
+For unscaled $L^2$, split the enclosing square at the four boundaries in \eqref{eq:ul2box}. The eight exterior rectangles (one bisected once) have positive Bernstein certificates after clearing the squared denominator in $H_u-27314/10^6$. On the retained rectangle, the leading diagonal and determinant of $\nabla^2 H_u-I$ similarly have positive certificates. No finer subdivision is needed. The accompanying scripts reproduce all certificates and exact root brackets.
+
+\newpage
+{\small\sffamily\bfseries\color{RKAccent} ORDER FOUR \enspace / \enspace ALGEBRAIC DEGREES}\par
+\Subtitle{Are the optimal coefficients expressible by radicals?}
+All six coefficient fields are generated over $\mathbb Q$ by $u=c_2$. Their degrees are
+\[
+\begin{array}{c|cc}
+&\text{Conventional}&\text{Unscaled}\\\hline
+L^1&4&4\\L^2&28&28\\
+\text{Successive }L^\infty&5&5
+\end{array}
+\]
+The irreducible quartics have Galois group $S_4$ (solvable); the irreducible quintics have group $S_5$ (not solvable).
+
+For each $L^2$ problem, use coordinates $x,y$ of \eqref{eq:clock-rescale}, form the polynomial numerators of the two partial derivatives, and eliminate $y$. The resultant has an irreducible degree-$28$ factor, apart from powers of $x-3$, $2x-1$, $3x-4$ and $x+2$, which cannot vanish in the minimizing rectangles. The linear subresultant has leading coefficient nonzero modulo the degree-$28$ factor. Thus $y$ is a rational function of $x$, and the reconstruction formulas show that no extension beyond $\mathbb Q(u)$ is required.
+
+The irreducible unscaled degree-$28$ factor splits modulo $47$ into factors of degrees $2,3,23$; the conventional one modulo $37$ has degrees $5,23$. Both reductions are squarefree. In either Galois group, a suitable power of the Frobenius permutation is a $23$-cycle. A transitive degree-$28$ group containing such a cycle admits no nontrivial block system; by Jordan's theorem it contains $A_{28}$. It is not solvable, so neither $L^2$ tableau is expressible by radicals over $\mathbb Q$.
+
+The coefficient fields have no proper intermediate fields, since all six Galois actions are primitive.
+\newpage
+{\small\sffamily\bfseries\color{RKAccent} ORDER FOUR \enspace / \enspace SIX TABLEAUX}\par
+\Subtitle{Conventional normalization}
+\textbf{$L^1$} \enspace minimum $0.0210894992105$
+\[
+\begin{array}{r|rrrr}
+0\\.371615&.371615\\.600000&-.118044&.718044\\1&.517387&-.560890&1.043503\\\hline
+&.147473&.312509&.390377&.149641
+\end{array}
+\]
+\textbf{$L^2$} \enspace minimum $0.0119774505373$
+\[
+\begin{array}{r|rrrr}
+0\\.357739&.357739\\.591490&-.087695&.679184\\1&.542251&-.684508&1.142257\\\hline
+&.146163&.283916&.419789&.150131
+\end{array}
+\]
+\textbf{Successive $L^\infty$} \enspace third minimum $0.0010396673609$
+\[
+\begin{array}{r|rrrr}
+0\\.350096&.350096\\.583867&-.066328&.650195\\1&.551287&-.762132&1.210845\\\hline
+&.146165&.262792&.439871&.151171
+\end{array}
+\]
+The displayed coefficients are rounded. The exact values are given by \eqref{eq:weights} and the respective algebraic conditions \eqref{eq:cl1}, \eqref{eq:cl2}, \eqref{eq:cquintic}.
+
+\newpage
+{\small\sffamily\bfseries\color{RKAccent} ORDER FOUR \enspace / \enspace SIX TABLEAUX}\par
+\Subtitle{Unscaled coefficients}
+\textbf{$L^1$} \enspace minimum $1.5530233376833$
+\[
+\begin{array}{r|rrrr}
+0\\.399523&.399523\\.600000&-.149113&.749113\\1&.433106&-.344690&.911584\\\hline
+&.152695&.346534&.348049&.152723
+\end{array}
+\]
+\textbf{$L^2$} \enspace minimum $1.0439412596990$
+\[
+\begin{array}{r|rrrr}
+0\\.376927&.376927\\.591148&-.091312&.682460\\1&.475349&-.541075&1.065726\\\hline
+&.149885&.301951&.396176&.151988
+\end{array}
+\]
+\textbf{Successive $L^\infty$} \enspace third minimum $0.1032830454943$
+\[
+\begin{array}{r|rrrr}
+0\\.358687&.358687\\.634560&-.228863&.863423\\1&.689837&-.653438&.963602\\\hline
+&.138819&.353402&.368157&.139621
+\end{array}
+\]
+The first two minima of $L^\infty$ are unchanged: $1,1/4$ in unscaled units and $1/120,1/120$ conventionally. All six tableaux are distinct.
+
+\end{document}

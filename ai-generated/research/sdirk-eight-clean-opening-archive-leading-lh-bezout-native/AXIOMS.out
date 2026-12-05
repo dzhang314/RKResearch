@@ -1,0 +1,5 @@
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LeadingLHSection.lh_bezout_check' depends on axioms: [propext]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LeadingLHSection.receipt_lh_bezout' depends on axioms: [propext,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LeadingLHSection.receipt_lh_no_common_root' depends on axioms: [propext,
+ Quot.sound]

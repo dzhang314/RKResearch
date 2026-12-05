@@ -1,0 +1,9 @@
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LeadingLHSection.leading_h_eval_in_extension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LeadingLHSection.archive_raw_opposite_I3_top_1031' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LeadingLHSection.actual_leading_lh_no_common_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,7 @@
+module
+
+import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveLeadingLHBezout
+
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LeadingLHSection.lh_bezout_check
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LeadingLHSection.receipt_lh_bezout
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LeadingLHSection.receipt_lh_no_common_root

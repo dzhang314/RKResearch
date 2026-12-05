@@ -1,0 +1,9 @@
+module
+
+import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveLeadingHMatch
+
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LeadingLHSection.h_grid_injective
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LeadingLHSection.receipt_h_degree
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LeadingLHSection.leading_h_eq_receipt_of_grid
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LeadingLHSection.h_full_grid
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LeadingLHSection.leading_h_eq_receipt

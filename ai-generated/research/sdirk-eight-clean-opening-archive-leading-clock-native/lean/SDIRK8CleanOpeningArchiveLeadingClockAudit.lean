@@ -1,0 +1,12 @@
+module
+
+import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveLeadingClockMatch
+
+#print axioms RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.nested_monic_linear_read
+#print axioms RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.tensor_opposite_top
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_opposite_S_top
+#print axioms RKResearch.Certified.IntegerPolyRootReplay.eval_map_emod
+#print axioms RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.tensor_opposite_coeffs_eval
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LeadingLHSection.leading_clock_coeffs_check
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LeadingLHSection.leading_clock_eq_receipt
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LeadingLHSection.archive_opposite_S_top_1031

@@ -1,0 +1,2 @@
+All 25 fixed interior/donor pairs verified, including exact role of the 5 own-donor pairs. An early changed exceptional chi would require w=-4.
+The last Gaussian fifth-grade value is unrestricted: two cubic minors retain degree and are coprime on 10 cases, two quadratic minors on 120 cases.

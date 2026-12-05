@@ -1,0 +1,8 @@
+dirk14-width-twenty-nonterminal-rank-thirteen-cyclic-ingress 5
+dirk14-width-twenty-nonterminal-c2-fifteen-live-census 5
+dirk14-width-twenty-marked-c2-fourteen-live-two-clean-five-before 7
+dirk14-width-twenty-marked-c2-fourteen-live-two-clean-exclusion 7
+Verified 4 direct mathematical endpoint manifests and all entries.
+split prime 643: 42 complementary-quintic X-primitive norm 428, 210 fourth-Radau norm 136
+split prime 673: 42 complementary-quintic X-primitive norm 537, 210 fourth-Radau norm 421
+Exact normalized monic Radau cubic and primitive ratio 1/16 checked.

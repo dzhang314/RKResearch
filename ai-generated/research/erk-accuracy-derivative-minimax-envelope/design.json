@@ -1,0 +1,30 @@
+{
+ "bounds": "actual induced l1 derivative norm upper envelope; absolute derivative tensor recursion; actual individual tree vector triangle bound; exact signed principal",
+ "exactScores": [
+  "conventional = (w-1/t!)/sym",
+  "raw = w-1/t!",
+  "relative = t!w-1",
+  "L1,L2,Linf each"
+ ],
+ "panels": {
+  "embedded": {
+   "methodCount": 16,
+   "modelCount": 12,
+   "observations": 1536,
+   "scope": "published embedded outputs; no repeated ODE solves"
+  },
+  "matched-high": {
+   "methodCount": 36,
+   "modelCount": 12,
+   "observations": 5184,
+   "scope": "matched and original high order, separate mode"
+  },
+  "p4-optima": {
+   "methodCount": 8,
+   "modelCount": 12,
+   "observations": 0,
+   "scope": "exact-principal-only comparison; rational reconstructions of certified algebraic optima"
+  }
+ },
+ "statistics": "same-order log-ratio no-fit skill, independent pedigrees unless p4 special optimizer panel; equal domain, model, state, pair; affine excluded except explicit exact-zero counts; no new ODE solves or census count"
+}

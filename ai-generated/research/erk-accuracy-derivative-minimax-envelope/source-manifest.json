@@ -1,0 +1,39 @@
+{
+ "embedded": {
+  "design.json": "86fb8d23c650026f4b108c72a3e5ff7f9a67b506b991fafe36cfac1d117c8876",
+  "local-00.json.gz": "a0ebf4ae5d4e6cfdc270cb9e0381f5bb7f03fffe48adb70311a80b7c716a5da0",
+  "local-01.json.gz": "c43e08d91d0d52a02887dc3eb74fca2d814ad825e0431ee49bdd6b0be35aa414",
+  "local-02.json.gz": "4c5765ca62b4e7c8f6971acf1bab6e4cbcf7ddfc5a2ce24bc42de867936d9d83",
+  "local-03.json.gz": "a55e1645a8aef4645e3fbe93d6ab45a986d782249c842a997817b6d2fd45cfdf",
+  "local-04.json.gz": "69358b3eba2567088fc10fe7538e4e61c50d1057d02b94b982b741375e116556",
+  "local-05.json.gz": "4207160dac60f890e853be5cfc3acc6158fa5b456b8d479924e3e9e6dedee14c",
+  "local-06.json.gz": "9ee20994ce0ce729eac5fb486e8068bc2fc3c2a6f5a3826b70a5fb4ac362d840",
+  "local-07.json.gz": "69eafc05f2403c7b0be25d49924176f748463d344eb407af9fedc2cd2513e114",
+  "local-08.json.gz": "cfc6e94a29cf6ce435333c53baf8b92154b4f418bb70f00188a19d5db87b9b9d",
+  "local-09.json.gz": "6df09580c715368cec9420be6a7240454bc7ce61bfce309a2f712b55a95df331",
+  "local-10.json.gz": "08b1a15235dc0da9a8b33a7e387ea0e398e5524a664d2829cbe6c50841b8f605",
+  "local-11.json.gz": "b907e7222374b373eebc28d09a9fb90490eb698e1bb4c25e61148127cd8b0f4e",
+  "models.json": "feb171edf2699424b31997e1a931ad6cb7e87bf7471440f06e2edb9948537d17",
+  "tableaux.json": "abf81cc51afcaa4fa3826b128c012832d6150606749c8e6fa0bcb352aa1de3d8"
+ },
+ "matched-high": {
+  "design.json": "bb8b628ad6567c65febafa953ab69c01fbc49db584fff2e30f7992e8c7fab3dd",
+  "models.json": "ffd5e531f42cde5ed36fd1e1ed513d0962cdf867cd8fcba1bcd637e21de293d5",
+  "obs-00.json.gz": "38115b783ec723b3276dda7842efd5d4f77f6c4488261a00fb3f11c2df9e8ace",
+  "obs-01.json.gz": "a456cc193075114a8c504a8bedd89b228158c2bb8fd14887033686c9150ed78e",
+  "obs-02.json.gz": "28c4045691b9d4a47e3063532e76674b11d1ef31ff61f417046b74a4d903a98a",
+  "obs-03.json.gz": "fd63e1c8b2eea163f280312af0a321f58d981640000ab3facb2606f889d59299",
+  "obs-04.json.gz": "64fb97d70934fe6980f8dfad2332625e982c860be1c4d1a60f0e29b71dd43c94",
+  "obs-05.json.gz": "8389efb1cfc919e07b09c25364d48841adda1daee6a88a7984d5909902248fc8",
+  "obs-06.json.gz": "d73a7268c69cbe8f9ed73607e953e7d62fa2be0542e6b63b70fbc57b819c7b2b",
+  "obs-07.json.gz": "78ae87a029545b1f828a61699ed4aa12a518be2c9190c72dcf6336e0c257a474",
+  "obs-08.json.gz": "bb2c44f736f00655ed2dc223459e89c423b74e903b27dd2cce3425025614417b",
+  "obs-09.json.gz": "1e063d7bfffc601c36b6afefdde51949f87e7d1f5cdd52c145cdfe05a8f40947",
+  "obs-10.json.gz": "d8967409b8b86406b2b8c4bfabfddd5c4d7c6946672804039a92eeb8f36bfbee",
+  "obs-11.json.gz": "0cd20b7cfb467a0fee6ba5785c5ebfec4a0461abafccd8cba8845c4d7e03c6f0",
+  "tableaux.json.gz": "627d3635a2421e66b6e534aad9ccb4d7663b2b8b3506f274603b7fafeee1f603"
+ },
+ "p4-optima": {
+  "erk4-principal-minimizers-empirical/tables.json": "f604e536a7dd82b7ba57cb0d7d9fd550efe2b4d47d57db915197c2ea07d59abe"
+ }
+}

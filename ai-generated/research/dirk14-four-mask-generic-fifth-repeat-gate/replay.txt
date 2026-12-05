@@ -1,0 +1,16 @@
+dirk14-generic-live-explicit-fifth-sixth-stop 5
+dirk14-fifteen-live-first-ghost-dead-fifth-exclusion 5
+dirk14-width-twenty-marked-c2-live-fourth-no-interposed-dirty 7
+dirk14-four-mask-one-cut-dead-fourth-exclusion 5
+dirk14-width-twenty-marked-c2-live-explicit-fourth-direct-stop 7
+dirk14-width-twenty-nonterminal-c2-high-live-and-pair-prefix 5
+dirk14-width-twenty-nonterminal-c2-sixteen-live-invariant-pair 5
+dirk14-width-twenty-nonterminal-c2-fifteen-live-census 5
+dirk14-width-twenty-nonterminal-zero-eight-c2-exact-pairs 6
+dirk14-width-twenty-marked-c2-fifth-head-hypergeometric-stop 7
+Verified 10 direct mathematical endpoint manifests and all entries.
+Generic dead fifth: donor moments, guarded reciprocal, quadratic reads, sixth factor, and all repeat roots checked.
+A proper copy after fourth: endpoint hull, compensated scalar and mark, nonzero sixth-physical cross factor.
+Live fifth: exact proper-repeat resultant and endpoint guards; only the fifth clock at sigma=-2 survives.
+After that copy, no second label can repeat before sixth; explicit copied row and nonzero direct tap.
+Nonorigin local degree-seven kernel: exact J^2 factor, strictly positive degree-ten polynomial by Sturm, endpoint mass one.

@@ -1,0 +1,13 @@
+Euler reference successes 272 of 272 p4 failure among referenced 0
+Heun reference successes 272 of 272 p4 failure among referenced 0
+Midpoint reference successes 272 of 272 p4 failure among referenced 0
+RK2 a=0.1 reference successes 272 of 272 p4 failure among referenced 0
+RK2 a=0.01 reference successes 272 of 272 p4 failure among referenced 0
+RK2 a=0.001 reference successes 272 of 272 p4 failure among referenced 0
+RK2 a=0.000001 reference successes 272 of 272 p4 failure among referenced 0
+RK2 a=100 reference successes 272 of 272 p4 failure among referenced 0
+RK4 reference successes 272 of 272 p4 failure among referenced 0
+RK4 3/8 reference successes 272 of 272 p4 failure among referenced 0
+ERK5 u=0.3 reference successes 272 of 272 p4 failure among referenced 0
+ERK5 u=10 reference successes 272 of 272 p4 failure among referenced 0
+ERK5 u=100 reference successes 272 of 272 p4 failure among referenced 0

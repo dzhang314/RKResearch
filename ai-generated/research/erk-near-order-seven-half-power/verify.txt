@@ -1,0 +1,8 @@
+Transported polynomial multiplication and limiting stage-order identity pass.
+All 85 exact limiting weights pass; grade-wise largest linear coefficients: [0, 0, 3/112, 5/28, 23/56, 117/112, 4]
+Laurent leading coefficient cap 13/12 and all physical clocks pass.
+eps=1/100; delta/eps 4.04291667; M*eps^2 1.22493958; delta^2*M 20.0218521
+eps=1/1000; delta/eps 4.00429167; M*eps^2 1.0982494; delta^2*M 17.6097171
+eps=1/10000; delta/eps 4.00042917; M*eps^2 1.08483249; delta^2*M 17.3610447
+eps=1/100000; delta/eps 4.00004292; M*eps^2 1.08348332; delta^2*M 17.3361052
+Direct exact-rational ordinary tableau replay: 340 tree weights pass.

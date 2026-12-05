@@ -1,0 +1,12 @@
+dirk14-width-twenty-nonterminal-rank-thirteen-cyclic-ingress 5
+dirk14-width-twenty-nonterminal-live-four-clean-complete 5
+dirk14-width-twenty-nonterminal-c2-high-live-and-pair-prefix 5
+dirk14-width-twenty-nonterminal-c2-sixteen-live-invariant-pair 5
+dirk14-width-twenty-nonterminal-c2-sixteen-live-noninvariant-pair-profile 5
+dirk14-width-twenty-nonterminal-zero-eight-c2-exact-pairs 6
+dirk14-width-nineteen-nonfull-closure 8
+dirk14-width-nineteen-nonfull-moving-mesh-norm 8
+Verified 8 direct mathematical endpoint manifests and all entries.
+Physical fifteen-live residual census: 3/0/17, 4/0/16, 4/1/15, 5/0/15 (last first-ghost only).
+Anchored quartic/reflected norm budgets, complementary quintic endpoint, invariant rank-five cut verified.
+Fifteen-label barycentric leading degree14; exceptional raw ranks j+4 vs pooled j+3; moving hull degree<=14.

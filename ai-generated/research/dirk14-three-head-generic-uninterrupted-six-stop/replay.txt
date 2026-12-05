@@ -1,0 +1,7 @@
+dirk14-width-twenty-nonterminal-c2-high-live-and-pair-prefix 5
+dirk14-width-twenty-nonterminal-c2-sixteen-live-noninvariant-pair-profile 5
+dirk14-width-twenty-nonterminal-c2-fifteen-live-census 5
+Verified 3 direct mathematical endpoint manifests and all entries.
+Dead fifth: exact reciprocal guard and undivided primitive/commutator factors; surviving sixth would violate a positive quadratic.
+Live fifth: guarded hypergeometric donor quartic, five-node reciprocal, and all specialization denominators checked.
+Live fifth: primitive/commutator factors and guarded homogeneous elimination force the sixth clock into the donor hull.

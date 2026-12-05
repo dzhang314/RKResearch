@@ -1,0 +1,6 @@
+pin dirk14-width-twenty-rank-nineteen-k2-rank-three-clock-dispatch 14bb3ba1dfdcb8b8e704eecbd76f367218ca75470c031f301078942bdf221890
+pin dirk14-width-twenty-rank-nineteen-k2-last-double-origin-prefix ed33337493996d90cdcee2e10f151f6dba70e442de2eee7ac7834f6c72cd37dc
+pin dirk14-width-twenty-rank-nineteen-k2-last-double-origin-third-exclusion f82b1abad25d6b9e5806322d3d08e4f8e60c4aa97973dea43cdb4ce2dd33a953
+pin dirk14-width-twenty-rank-nineteen-k2-zero-last-double-complete 9c91695600a51aff8d247e967af247b1b51e55aeb37854adb990ff0c4ed3f9db
+pin dirk14-width-twenty-terminal-clock-local-annihilator-trim 49ec5313d7f8b5ce1ca2cf5301c5586ac68e6e38778935b0adbe078421d76ccf
+first-two weighted intercept: 42 ordered Gauss roles and all denominators at 643, 1321 and 2819

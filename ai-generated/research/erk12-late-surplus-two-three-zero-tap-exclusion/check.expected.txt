@@ -1,0 +1,18 @@
+all ten monomial pivot pairs have a nonzero characteristic-zero moment-line determinant, also nonzero modulo 1009
+characteristic zero: 8276 exact integer resultants, degree cap 8275; divisor degree 1845, all order-6346 finite differences zero
+exact r-gcd degree 0
+squarefree 0
+no finite eligible r
+exact r-gcd degree 6
+squarefree 3
+guarded r degree 3
+remaining r degree 3 nonzero t gcd degree 0
+exact r-gcd degree 10
+squarefree 1
+no finite eligible r
+boundary 8 r degree 1
+boundary t/rev(t) literal gcd 1 ['0', '1']
+boundary 16 r degree 1
+boundary t/rev(t) literal gcd 1 ['0', '1']
+1009: original degree 8190; deflated degree 6345; projected gcd squarefree 514; all 14 full finite fields have unit r,t pivots and nonzero Hermite determinant
+boundary fields: every displayed 1009-place has a unit r-leader and a single common r, bounding the characteristic-zero r-gcd

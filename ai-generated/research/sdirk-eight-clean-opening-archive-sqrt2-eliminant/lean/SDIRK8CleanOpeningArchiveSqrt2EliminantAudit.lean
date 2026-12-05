@@ -1,0 +1,13 @@
+module
+
+import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveSqrt2Eliminant
+
+#print axioms RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.tensor_degree_cap
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_opposite_S_natDegree_le
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.G1Receipt.receipt_S_g1_degree_leading
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.G1Receipt.actual_S_g1_degree_leading
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Sqrt2Section.residue_firstOpening
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Sqrt2Section.sqrt2_g1_section
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Sqrt2Section.symbolic_S_degree
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Sqrt2Section.sqrt2_mod_padded_resultant_ne_zero
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Sqrt2Section.symbolic_diagonal_eliminant_ne_zero

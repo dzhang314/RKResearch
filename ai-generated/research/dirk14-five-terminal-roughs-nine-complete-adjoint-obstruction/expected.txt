@@ -1,0 +1,4 @@
+Division-free identities and all three quadratic coefficients: exact
+5^4 interpolation grid; each checked coefficient degree at most 3 in a,b,w,h
+Five-site cardinal deletion (five orders), cubic cancellation, and rank 3: exact
+All 5-site moments and all beta poles retained in the elimination

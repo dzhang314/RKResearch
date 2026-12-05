@@ -1,0 +1,4 @@
+pin dirk14-width-twenty-rank-nineteen-k2-middle-double-zero-complement ef5c444179b33dcbe445ba6d0e9bb92e101ca83eb684ed7335d070b3ae24f693
+pin dirk14-width-twenty-rank-nineteen-k2-zero-last-double-complete 9c91695600a51aff8d247e967af247b1b51e55aeb37854adb990ff0c4ed3f9db
+pin dirk14-width-twenty-unmarked-forward-core-weighted-coupling 457489504517f2d5572979e991c4ee3bddf6a7ea7ff3498710c94b919789311a
+first forward weighted Gauss primitive: all 35 triples x 7 targets at 673, 1321, 2819 and 3877

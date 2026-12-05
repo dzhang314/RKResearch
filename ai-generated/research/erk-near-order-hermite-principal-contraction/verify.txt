@@ -1,0 +1,7 @@
+Independent rooted-tree and direct polynomial Taylor coefficients agree through grade 11.
+p=5: all 6 padded grades agree exactly; 20 principal trees.
+p=6: all 7 padded grades agree exactly; 48 principal trees.
+p=7: all 8 padded grades agree exactly; 115 principal trees.
+p=8: all 9 padded grades agree exactly; 286 principal trees.
+p=9: all 10 padded grades agree exactly; 719 principal trees.
+p=10: all 11 padded grades agree exactly; 1842 principal trees.

@@ -1,0 +1,4 @@
+Universal post-pair cubic, clean primitive and fourth-dirty equation checked exactly.
+All regular twelve-clock strings: 240,495 signed-moment tests coprime after characteristic-zero guard checks.
+Zero second dirty: every one of 12,775 possible signed-moment configurations excludes.
+Any multi-dirty twelve-clock tableau must have four distinct dirty predecessors of its first nonzero clean stage.

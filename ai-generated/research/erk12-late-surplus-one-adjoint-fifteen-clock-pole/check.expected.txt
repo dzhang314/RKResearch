@@ -1,0 +1,3 @@
+Quadratic marker projection: exact. Leading coefficient is coprime to the fixed quintic.
+Midpoint polynomial 314*r^2-121*r+15: discriminant -4199; no real candidate.
+Four other interior donor nodes: Sturm-isolated, two distinct real pole candidates each.

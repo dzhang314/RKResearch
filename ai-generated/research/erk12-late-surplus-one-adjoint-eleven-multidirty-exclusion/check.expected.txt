@@ -1,0 +1,5 @@
+Universal first-clean identity and both zero-dirty exceptions checked as polynomial identities.
+225,000 four-dirty-before-clean tests, with exact candidate-specific characteristic-zero guard division where needed.
+17,200 genuine nonzero predecessor pairs: 154,800 next-clean and 137,600 next-dirty gates; 800 other pairs impossible by exact zero amplitude.
+Only 50 half/origin/whole initial chronologies remain. Every one of 1,975 possible signed-moment configurations excludes.
+Eleven known clocks, minimal interior donor: no multi-dirty forward defect.

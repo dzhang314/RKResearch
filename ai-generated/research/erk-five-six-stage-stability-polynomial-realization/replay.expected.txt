@@ -1,0 +1,33 @@
+b5 numerator (canonical formula): 10*u*v - 5*u - 5*v + 3
+b6 numerator (canonical formula): (10*u*v - 10*u - 10*v + 9)/2
+actual denominator factors:
+(2*u - 1)*(2*v - 1)*(10*u*v - 10*u - 10*v + 9)
+1
+15*(2*u - 1)*(2*v - 1)
+16*u**2*(u - v)*(10*u*v - 5*u - 5*v + 3)
+16*v*(u - v)*(10*u*v - 5*u - 5*v + 3)
+3
+32*u**2*(10*u*v - 5*u - 5*v + 3)
+32*u**2*v*(10*u*v - 5*u - 5*v + 3)
+4
+4*u**2
+4*u**2*(10*u*v - 10*u - 10*v + 9)
+4*u**2*v*(10*u*v - 10*u - 10*v + 9)
+60*(u - 1)*(v - 1)
+60*u*(u - 1)*(u - v)*(2*u - 1)
+60*u*v
+60*v*(u - v)*(v - 1)*(2*v - 1)
+u**2
+u**2*(u - v)*(2*u - 1)*(10*u*v - 10*u - 10*v + 9)
+v*(u - v)*(2*v - 1)*(10*u*v - 10*u - 10*v + 9)
+order 1: 1 exact identities
+order 2: 1 exact identities
+order 3: 2 exact identities
+order 4: 4 exact identities
+order 5: 9 exact identities
+alpha = -v*(5*u - 2)/240
+star order-six residual: -(u + v - 1)/120
+alpha=0 tableau:
+Matrix([[0, 0, 0, 0, 0, 0], [4/15, 0, 0, 0, 0, 0], [1/10, 3/10, 0, 0, 0, 0], [3/20, 0, 9/20, 0, 0, 0], [7/64, 15/64, 5/32, 0, 0, 0], [-13/28, 15/14, 195/28, 50/7, -96/7, 0]])
+Matrix([[7/72, 0, 125/72, 125/72, -8/3, 7/72]])
+alpha=0: 0

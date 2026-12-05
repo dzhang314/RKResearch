@@ -1,0 +1,7 @@
+Exact general D(1) matrix, determinant, discriminant, and threshold <1 pass.
+Exact projected determinant, D(2) and annihilator pairings pass.
+R=2: k=4/7, head=1/240, b4=16807/34560, q4/u=44/147, ell4=-343/25920, sigma/u=-11, total square limit=37/1620>0.
+R=3: k=3/7, head=0, b4=16807/34560, q4/u=6/49, ell4=-3773/103680, sigma/u=-18/11, total square limit=1/240>0.
+Exact D(1), D(2), and square-row annihilation targets pass on all trees through order four.
+Nonseparated within-cluster Hermite remainder at the limiting triple passes.
+Independent exact leading-five support identities pass.

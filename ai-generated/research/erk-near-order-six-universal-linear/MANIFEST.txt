@@ -1,0 +1,4 @@
+README.md
+verify.py
+verify.txt
+INPUTS.sha256

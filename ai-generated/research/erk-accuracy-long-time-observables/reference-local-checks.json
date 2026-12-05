@@ -1,0 +1,58 @@
+[
+ {
+  "exactDegree16vs24": 7.022707925483266e-28,
+  "h": "1/128",
+  "longDoublePolynomialError": 3.5258677160675693e-19,
+  "model": "Lorenz",
+  "seed": 0
+ },
+ {
+  "exactDegree16vs24": 2.871487980021643e-28,
+  "h": "1/128",
+  "longDoublePolynomialError": 2.022952695392133e-19,
+  "model": "Lorenz",
+  "seed": 1
+ },
+ {
+  "exactDegree16vs24": 5.405233256640829e-33,
+  "h": "1/256",
+  "longDoublePolynomialError": 6.923389867592242e-19,
+  "model": "Lorenz",
+  "seed": 0
+ },
+ {
+  "exactDegree16vs24": 2.223475913066218e-33,
+  "h": "1/256",
+  "longDoublePolynomialError": 6.907878355190106e-19,
+  "model": "Lorenz",
+  "seed": 1
+ },
+ {
+  "exactDegree16vs24": 1.1122691086147918e-30,
+  "h": "1/64",
+  "longDoublePolynomialError": 1.51826119328467e-20,
+  "model": "Rossler",
+  "seed": 0
+ },
+ {
+  "exactDegree16vs24": 2.854371556663837e-29,
+  "h": "1/64",
+  "longDoublePolynomialError": 9.210408192198348e-21,
+  "model": "Rossler",
+  "seed": 1
+ },
+ {
+  "exactDegree16vs24": 8.568100625829736e-36,
+  "h": "1/128",
+  "longDoublePolynomialError": 9.323438698079787e-21,
+  "model": "Rossler",
+  "seed": 0
+ },
+ {
+  "exactDegree16vs24": 2.1854006184852383e-34,
+  "h": "1/128",
+  "longDoublePolynomialError": 4.327531515379773e-21,
+  "model": "Rossler",
+  "seed": 1
+ }
+]

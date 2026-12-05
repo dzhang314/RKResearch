@@ -1,0 +1,246 @@
+{
+ "chaotic": [
+  {
+   "block": 128,
+   "burn": 64,
+   "code": 3,
+   "equation": "x'=10(y-x), y'=28x-y-xz, z'=xy-8z/3",
+   "hs": [
+    "1/16",
+    "1/32",
+    "1/64"
+   ],
+   "id": "Lorenz",
+   "observationInterval": "1/4",
+   "referenceHs": [
+    "1/128",
+    "1/256"
+   ],
+   "referenceTaylorDegree": 16,
+   "sampleTime": 1024,
+   "seeds": [
+    [
+     "5/4",
+     "15/16",
+     "41/2"
+    ],
+    [
+     "5/8",
+     "11/8",
+     "163/8"
+    ],
+    [
+     "3/2",
+     "17/16",
+     "79/4"
+    ],
+    [
+     "13/16",
+     "1",
+     "20"
+    ],
+    [
+     "3/2",
+     "9/8",
+     "321/16"
+    ],
+    [
+     "1",
+     "19/16",
+     "39/2"
+    ],
+    [
+     "7/8",
+     "9/16",
+     "319/16"
+    ],
+    [
+     "7/8",
+     "13/16",
+     "315/16"
+    ]
+   ],
+   "source": "https://doi.org/10.1175/1520-0469%281963%29020%3C0130%3ADNF%3E2.0.CO%3B2"
+  },
+  {
+   "block": 256,
+   "burn": 128,
+   "code": 4,
+   "equation": "x'=-y-z,y'=x+y/5,z'=1/5+z(x-57/10)",
+   "hs": [
+    "1/8",
+    "1/16",
+    "1/32"
+   ],
+   "id": "Rossler",
+   "observationInterval": "1/2",
+   "referenceHs": [
+    "1/64",
+    "1/128"
+   ],
+   "referenceTaylorDegree": 16,
+   "sampleTime": 2048,
+   "seeds": [
+    [
+     "15/16",
+     "5/16",
+     "5/8"
+    ],
+    [
+     "9/16",
+     "7/16",
+     "9/8"
+    ],
+    [
+     "19/16",
+     "-3/8",
+     "23/16"
+    ],
+    [
+     "9/8",
+     "0",
+     "11/8"
+    ],
+    [
+     "5/4",
+     "-5/16",
+     "19/16"
+    ],
+    [
+     "11/8",
+     "7/16",
+     "19/16"
+    ],
+    [
+     "9/8",
+     "7/16",
+     "7/8"
+    ],
+    [
+     "11/16",
+     "-3/8",
+     "5/8"
+    ]
+   ],
+   "source": "https://doi.org/10.1016/0375-9601(76)90101-8"
+  }
+ ],
+ "chaoticArithmetic": "direct long-double ERK; independent degree16 Taylor at two finer steps; no population-measure guarantee",
+ "chaoticPrimary": "means of x,y,z,x\u00b2,y\u00b2,z\u00b2,xy at common physical observation times; quadratic balance defects; whole-seed uncertainty; NEVER pointwise chaotic error after burn",
+ "chaoticTableaux": "published p5-p8 and two traditional p4 only",
+ "errorFloor": 1e-15,
+ "methods": [
+  "Butcher 5",
+  "Higham-Hall 5",
+  "Higham-Hall S 5",
+  "Bogacki-Shampine 5",
+  "Cash-Karp 5",
+  "Dormand-Prince 5",
+  "Fehlberg 5",
+  "Dormand-Prince 65 (5)",
+  "Dormand-Prince 65 (6)",
+  "Verner 65 (5)",
+  "Verner 65 (6)",
+  "DVERK 65 (5)",
+  "DVERK 65 (6)",
+  "Butcher 6",
+  "Fehlberg 7",
+  "Verner 7",
+  "Fehlberg 8",
+  "Verner 8",
+  "Classical RK4",
+  "Three-eighths RK4",
+  "rational-conventional-lex",
+  "rational-conventional-L1",
+  "rational-conventional-L2",
+  "rational-relative-lex",
+  "rational-relative-L1",
+  "rational-relative-L2"
+ ],
+ "periodic": [
+  {
+   "code": 0,
+   "cycleCheckpoints": [
+    1,
+    8,
+    32,
+    128,
+    256
+   ],
+   "description": "f=(1+I/2)Jy, I=y1^2+y2^2, y0=(1,0). Exact angular frequency 3/2.",
+   "exactDyadicSteps": {
+    "128": "9658692610769497123/295147905179352825856",
+    "32": "9658692610769497123/73786976294838206464",
+    "64": "9658692610769497123/147573952589676412928"
+   },
+   "id": "radial-Hamiltonian",
+   "period": "4.18879020478639098461685784437267051226289253250014109463325945641042187504827866483737976712282275730953",
+   "sources": [
+    "Mathematical radial Hamiltonian calibration, H=I/2+I^2/8 with a choice of orientation"
+   ],
+   "stepsPerPeriod": [
+    32,
+    64,
+    128
+   ]
+  },
+  {
+   "code": 1,
+   "cycleCheckpoints": [
+    1,
+    8,
+    32,
+    128,
+    256
+   ],
+   "description": "q'=v,v'=-sin(q); q0=0,v0=1. Energy 1/2; exact period 4K(1/4).",
+   "exactDyadicSteps": {
+    "128": "1943537835462064373/36893488147419103232",
+    "32": "1943537835462064373/9223372036854775808",
+    "64": "1943537835462064373/18446744073709551616"
+   },
+   "id": "nonlinear-pendulum",
+   "period": "6.74300141925038417148481463119630795800320357656435617647979319157373481152938704162580389574645028133916",
+   "sources": [
+    "https://doi.org/10.1093/qjmam/hbac013",
+    "https://doi.org/10.1088/0143-0807/32/2/019"
+   ],
+   "stepsPerPeriod": [
+    32,
+    64,
+    128
+   ]
+  },
+  {
+   "code": 2,
+   "cycleCheckpoints": [
+    1,
+    8,
+    32,
+    128,
+    256
+   ],
+   "description": "f=(1-I)y+(2-I)Jy, y0=(1,0). Stable radius-one cycle; exact isochron phase theta-ln r with frequency 1.",
+   "exactDyadicSteps": {
+    "128": "14488038916154245685/295147905179352825856",
+    "32": "14488038916154245685/73786976294838206464",
+    "64": "14488038916154245685/147573952589676412928"
+   },
+   "id": "Stuart-Landau",
+   "period": "6.2831853071795864769252867665590057683943387987502116419498891846156328125724179972560696506842341359643",
+   "sources": [
+    "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/abs/on-the-nonlinear-mechanics-of-wave-disturbances-in-stable-and-unstable-parallel-flows-part-1-the-basic-behaviour-in-plane-poiseuille-flow/B5A91F2ABD8B114DD10C94A9A8138CCC",
+    "https://doi.org/10.1007/s00332-024-10053-3"
+   ],
+   "stepsPerPeriod": [
+    32,
+    64,
+    128
+   ]
+  }
+ ],
+ "periodicArithmetic": "long double binary64 significand, selected binary128 significand replay; no FMA",
+ "periodicHorizon": "up to 256 nominal periods; actual dyadic step times used in reference",
+ "primaryMethodPanel": "18 published p5-p8; traditional p4 and short-rational near-optima are within-order controls",
+ "smallDriftDiagnostic": "predeclared first-order perturbative check: abs(predicted action error)<=0.01 and abs(predicted phase error)<=0.1"
+}

@@ -1,0 +1,6 @@
+Automatic D(1) for near-order-p exact-(p-1) p-stage methods and the global seven-stage exact-order-six residual gap.
+Scope: real explicit tableaux; two independently reviewed mathematical proofs; exact algebraic replay, not Lean-native.
+README.md: full dimension-growth, D(2)-projection, and clustered-moment proof
+verify.py: deterministic exact SymPy replay (no search, random samples or floating-point checks)
+verify.txt: replay stdout
+INPUTS.sha256: source packet manifest fingerprints

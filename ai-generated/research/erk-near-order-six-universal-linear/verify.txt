@@ -1,0 +1,4 @@
+All three arbitrary triangular support product identities pass.
+Exact target polynomial differences (10), (14), (16) pass.
+Early-node masks, smooth clock ratio and last-node recovery pass.
+Exact divided-difference cancellation (29)–(30) passes.

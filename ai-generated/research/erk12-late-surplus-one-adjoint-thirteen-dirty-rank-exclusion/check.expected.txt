@@ -1,0 +1,2 @@
+The five clean rows give the unique polynomial pair Q=2,D=1; the exact evaluation determinant is 1903125*sqrt(15)/68719476736.
+At the first new dirty fifth-grade value, the original slope is instead 23/20; the required simultaneous equality fails.

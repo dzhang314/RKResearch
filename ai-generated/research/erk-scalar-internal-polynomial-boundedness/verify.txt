@@ -1,0 +1,4 @@
+Symbolic AU=UJ, VA=JV, VU=T, diagonal and top shift identities pass for s=2..5.
+Fixed arbitrary full-degree R sharp quadratic family passes for s=3..8.
+Unbounded R example: H=n², M=n⁵, top coefficient 1, exact polynomials pass.
+Degenerate-degree counterexample: constant joint polynomials despite coefficient divergence.

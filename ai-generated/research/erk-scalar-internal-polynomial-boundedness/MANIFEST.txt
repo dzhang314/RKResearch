@@ -1,0 +1,6 @@
+Scalar internal-polynomial boundedness and sharp quadratic tableau conditioning at fixed full-degree stability polynomial.
+README.md: elementary algebraic reconstruction, Toeplitz factorization, uniform sharp bound, counterexamples, near-order consequence
+verify.py: deterministic exact SymPy checks of identities and sharp families, including arbitrary symbolic R at s=3
+verify.txt: exact replay stdout
+INPUTS.sha256: earlier near-order proof manifest fingerprints (only for rate corollaries)
+Scope: proof over the reals; reconstruction over commutative rings with top-degree coefficient unit; fixed direct Butcher convention, no universal nonlinear roundoff claim; not Lean-native.

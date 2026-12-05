@@ -1,0 +1,3 @@
+First-clock Gaussian: nonzero three-by-three original-weight determinant at all six orientations.
+Later early Gaussian: all three clock minors have exact degrees 45,45,43; the degree-35 nonvanishing guard divides all in characteristic zero.
+For every orientation the degree-10 and degree-8 residual minors retain full degree and are coprime above 10000019. No scale or free numerical clock survives.

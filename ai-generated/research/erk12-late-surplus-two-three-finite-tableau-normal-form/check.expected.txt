@@ -1,0 +1,3 @@
+paired and singleton pullbacks; both invariant eigenlines; grade-ten product and grade-eleven output; protected penultimate: exact
+simple point (6,187) mod 1009; geometric t,x unique with unit-leading original equations; both charge roots 258,555 with nonzero original readings
+generic inlet: both original stage-11 candidates fail the parameter-free Hermite determinant (883, 349 modulo 1009)

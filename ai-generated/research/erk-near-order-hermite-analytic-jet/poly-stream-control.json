@@ -1,0 +1,46 @@
+{
+ "comparisons": 240,
+ "exactRationalChecks": 7,
+ "rows": [
+  {
+   "adjustedStreamOverRaw": 1.222854798174078,
+   "highDifferenceMax": -509.72557176594154,
+   "n": 48,
+   "p": 7,
+   "streamOverOld": 0.7416341235717197,
+   "streamOverRaw": 1.25451657010499
+  },
+  {
+   "adjustedStreamOverRaw": 1.1653344264535082,
+   "highDifferenceMax": -509.64346133327984,
+   "n": 48,
+   "p": 8,
+   "streamOverOld": 0.7654866452117312,
+   "streamOverRaw": 1.1930311291243476
+  },
+  {
+   "adjustedStreamOverRaw": 1.289226028209079,
+   "highDifferenceMax": -509.3733121552564,
+   "n": 48,
+   "p": 9,
+   "streamOverOld": 0.6724281104678751,
+   "streamOverRaw": 1.318594033397961
+  },
+  {
+   "adjustedStreamOverRaw": 1.2957024824639354,
+   "highDifferenceMax": -509.7854142330846,
+   "n": 48,
+   "p": 12,
+   "streamOverOld": 0.637301648667921,
+   "streamOverRaw": 1.320405055279761
+  },
+  {
+   "adjustedStreamOverRaw": 1.3720108991825612,
+   "highDifferenceMax": -509.9476069613254,
+   "n": 48,
+   "p": 16,
+   "streamOverOld": 0.542720681648857,
+   "streamOverRaw": 1.3936542537087497
+  }
+ ]
+}

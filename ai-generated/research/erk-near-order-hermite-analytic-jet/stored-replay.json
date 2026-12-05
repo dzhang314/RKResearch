@@ -1,0 +1,11 @@
+{
+ "finite": {
+  "guard": 362,
+  "ok": 4918
+ },
+ "finiteMaxScaledLog2": -682.3175305779372,
+ "limit": {
+  "ok": 1760
+ },
+ "limitMaxScaledLog2": -634.4524342430092
+}

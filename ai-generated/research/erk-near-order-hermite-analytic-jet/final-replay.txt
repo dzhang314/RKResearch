@@ -1,0 +1,51 @@
+analytic limit 7 rows 1760 guards 0
+analytic limit 8 rows 1760 guards 0
+analytic limit 9 rows 1760 guards 0
+analytic limit 12 rows 1760 guards 0
+analytic limit 16 rows 1760 guards 0
+{'limit': {'ok': 1760}, 'finite': {'ok': 4918, 'guard': 362}, 'limitMaxScaledLog2': -634.4524342430092, 'finiteMaxScaledLog2': -682.3175305779372}
+{'exactRationalChecks': 7, 'comparisons': 240, 'rows': [{'p': 7, 'n': 48, 'streamOverOld': 0.7416341235717197, 'streamOverRaw': 1.25451657010499, 'adjustedStreamOverRaw': 1.222854798174078, 'highDifferenceMax': -509.72557176594154}, {'p': 8, 'n': 48, 'streamOverOld': 0.7654866452117312, 'streamOverRaw': 1.1930311291243476, 'adjustedStreamOverRaw': 1.1653344264535082, 'highDifferenceMax': -509.64346133327984}, {'p': 9, 'n': 48, 'streamOverOld': 0.6724281104678751, 'streamOverRaw': 1.318594033397961, 'adjustedStreamOverRaw': 1.289226028209079, 'highDifferenceMax': -509.3733121552564}, {'p': 12, 'n': 48, 'streamOverOld': 0.637301648667921, 'streamOverRaw': 1.320405055279761, 'adjustedStreamOverRaw': 1.2957024824639354, 'highDifferenceMax': -509.7854142330846}, {'p': 16, 'n': 48, 'streamOverOld': 0.542720681648857, 'streamOverRaw': 1.3936542537087497, 'adjustedStreamOverRaw': 1.3720108991825612, 'highDifferenceMax': -509.9476069613254}]}
+Taylor control 7 rows 352 guards 0
+Taylor control 8 rows 704 guards 0
+Taylor control 9 rows 1056 guards 0
+Taylor control 12 rows 1408 guards 0
+Taylor control 16 rows 1760 guards 0
+{'p': 7, 'q': 53, 'n': 88, 'completed': 88, 'taylorMedian': -52.82617887965783, 'hermiteMedian': -56.76422835420159, 'hermiteOverTaylorIdealLog2Median': -3.79911392225625, 'hermiteIdealBetter': 88, 'taylorActualMedian': -51.32752687369596, 'hermiteActualMedian': -50.990682812575486, 'hermiteOverTaylorTotalLog2Median': -0.41100347028136497, 'scalarCostHermiteOverTaylor': 0.8783895502645502, 'transCostHermiteOverTaylor': 3.0}
+{'p': 7, 'q': 113, 'n': 88, 'completed': 88, 'taylorMedian': -52.82617887965783, 'hermiteMedian': -56.76422835420159, 'hermiteOverTaylorIdealLog2Median': -3.79911392225625, 'hermiteIdealBetter': 88, 'taylorActualMedian': -52.82617887965783, 'hermiteActualMedian': -56.76422835420159, 'hermiteOverTaylorTotalLog2Median': -3.79911392225625, 'scalarCostHermiteOverTaylor': 0.8783895502645502, 'transCostHermiteOverTaylor': 3.0}
+{'p': 8, 'q': 53, 'n': 88, 'completed': 88, 'taylorMedian': -60.41160093319134, 'hermiteMedian': -63.71072234008487, 'hermiteOverTaylorIdealLog2Median': -3.053507592722106, 'hermiteIdealBetter': 82, 'taylorActualMedian': -52.20069513422154, 'hermiteActualMedian': -52.11985850276076, 'hermiteOverTaylorTotalLog2Median': -0.11609147313555468, 'scalarCostHermiteOverTaylor': 0.8023820634651282, 'transCostHermiteOverTaylor': 4.0}
+{'p': 8, 'q': 113, 'n': 88, 'completed': 88, 'taylorMedian': -60.41160093319134, 'hermiteMedian': -63.71072234008487, 'hermiteOverTaylorIdealLog2Median': -3.053507592722106, 'hermiteIdealBetter': 82, 'taylorActualMedian': -60.41160093319134, 'hermiteActualMedian': -63.71072234008487, 'hermiteOverTaylorTotalLog2Median': -3.053507592722106, 'scalarCostHermiteOverTaylor': 0.8023820634651282, 'transCostHermiteOverTaylor': 4.0}
+{'p': 9, 'q': 53, 'n': 88, 'completed': 88, 'taylorMedian': -68.84351997617591, 'hermiteMedian': -74.7581083477202, 'hermiteOverTaylorIdealLog2Median': -6.44275447271707, 'hermiteIdealBetter': 88, 'taylorActualMedian': -52.37895120124458, 'hermiteActualMedian': -51.932627668586626, 'hermiteOverTaylorTotalLog2Median': 0.39489123482529465, 'scalarCostHermiteOverTaylor': 0.8712374581939799, 'transCostHermiteOverTaylor': 3.0}
+{'p': 9, 'q': 113, 'n': 88, 'completed': 88, 'taylorMedian': -68.84351997617591, 'hermiteMedian': -74.7581083477202, 'hermiteOverTaylorIdealLog2Median': -6.44275447271707, 'hermiteIdealBetter': 88, 'taylorActualMedian': -68.84351997617597, 'hermiteActualMedian': -74.75810834771272, 'hermiteOverTaylorTotalLog2Median': -6.444033380225683, 'scalarCostHermiteOverTaylor': 0.8712374581939799, 'transCostHermiteOverTaylor': 3.0}
+{'p': 12, 'q': 53, 'n': 88, 'completed': 88, 'taylorMedian': -91.9034384924025, 'hermiteMedian': -98.2440215519378, 'hermiteOverTaylorIdealLog2Median': -7.120205713008097, 'hermiteIdealBetter': 88, 'taylorActualMedian': -52.616903938034255, 'hermiteActualMedian': -52.51188365864046, 'hermiteOverTaylorTotalLog2Median': 0.18647247374798326, 'scalarCostHermiteOverTaylor': 0.8148254251195428, 'transCostHermiteOverTaylor': 4.0}
+{'p': 12, 'q': 113, 'n': 88, 'completed': 88, 'taylorMedian': -91.9034384924025, 'hermiteMedian': -98.2440215519378, 'hermiteOverTaylorIdealLog2Median': -7.120205713008097, 'hermiteIdealBetter': 88, 'taylorActualMedian': -91.90343787483266, 'hermiteActualMedian': -98.24404036468883, 'hermiteOverTaylorTotalLog2Median': -6.038109869687865, 'scalarCostHermiteOverTaylor': 0.8148254251195428, 'transCostHermiteOverTaylor': 4.0}
+{'p': 16, 'q': 53, 'n': 88, 'completed': 88, 'taylorMedian': -122.30924311744705, 'hermiteMedian': -129.63673060817518, 'hermiteOverTaylorIdealLog2Median': -9.667958600017187, 'hermiteIdealBetter': 88, 'taylorActualMedian': -52.622301073528845, 'hermiteActualMedian': -52.494898110614386, 'hermiteOverTaylorTotalLog2Median': 0.002673083670583054, 'scalarCostHermiteOverTaylor': 0.8165560706121413, 'transCostHermiteOverTaylor': 4.0}
+{'p': 16, 'q': 113, 'n': 88, 'completed': 88, 'taylorMedian': -122.30924311744705, 'hermiteMedian': -129.63673060817518, 'hermiteOverTaylorIdealLog2Median': -9.667958600017187, 'hermiteIdealBetter': 88, 'taylorActualMedian': -111.22542430175835, 'hermiteActualMedian': -111.84793571788924, 'hermiteOverTaylorTotalLog2Median': -0.7799792637742229, 'scalarCostHermiteOverTaylor': 0.8165560706121413, 'transCostHermiteOverTaylor': 4.0}
+7 115 0 115 {'L1': 0.16260869565217392, 'L2': 0.27222504912949896, 'Linf': 1.0} {'L1': 0.05605442176870748, 'L2': 0.04716305218362691, 'Linf': 0.02857142857142857}
+8 286 0 226 {'L1': 0.8151063287837502, 'L2': 1.6869111870397981, 'Linf': 8.0} {'L1': 0.27279516687343597, 'L2': 0.27350472908643225, 'Linf': 0.19047619047619047}
+9 719 0 719 {'L1': 0.08924708038059916, 'L2': 0.182788997921521, 'Linf': 1.0} {'L1': 0.018030360292265055, 'L2': 0.013981887037509412, 'Linf': 0.012698412698412698}
+12 12486 0 11732 {'L1': 0.2750053489756266, 'L2': 0.8436345191834566, 'Linf': 8.285714285714286} {'L1': 0.033773985160374345, 'L2': 0.029163330677220285, 'Linf': 0.020923520923520924}
+counts {'limit': 1760, 'finite': 10560, 'intended': 2640, 'taylor': 1760, 'workloads': 88} refs {'coarseFineMaxLog2': -254.1877531349489, 'fineFinerMaxLog2': -434.5727018316048, 'priorIndependentMaxLog2': -183.27500469217102, 'substepCounts': {'[1, 2, 4]': 88}} map equality {'ok': 2640, 'rawSampleEqualityMaxLog2': -682.9218207710646} unresolved {'limitIdeal': 0, 'limitActual': 0, 'taylorIdeal': 0, 'taylorActual': 0, 'finiteCompletedTotal': 0}
+limit medians [('11', -10.6, 440), ('24', -23.44, 440), ('53', -52.35, 440), ('113', -112.34, 440)]
+finite statuses [('raw', 4296, 5280, {'ok': 4296, 'zero denominator': 2, 'sqrt not strictly positive': 289, 'nonfinite or magnitude guard': 693}), ('sample', 4965, 5280, {'ok': 4965, 'sqrt not strictly positive': 92, 'nonfinite or magnitude guard': 223})]
+
+Order summaries (log2 errors):
+7 ideal -56.76 finite-to-limit {'8': -25.7, '24': -57.7, '48': -105.76} scalar cost 1.26 trans 0.429 limit q113 total -56.76 finest q53 [('raw', 74, 0, 174.24), ('sample', 85, 54, -8.99)]
+8 ideal -63.71 finite-to-limit {'8': -33.25, '24': -49.25, '48': -73.25} scalar cost 1.197 trans 0.5 limit q113 total -63.71 finest q53 [('raw', 74, 0, 124.39), ('sample', 83, 46, -13.69)]
+9 ideal -74.76 finite-to-limit {'8': -26.4, '24': -58.4, '48': -106.4} scalar cost 1.342 trans 0.333 limit q113 total -74.76 finest q53 [('raw', 52, 0, 310.82), ('sample', 81, 53, -9.11)]
+12 ideal -98.24 finite-to-limit {'8': -33.46, '24': -49.46, '48': -73.46} scalar cost 1.352 trans 0.333 limit q113 total -98.24 finest q53 [('raw', 52, 0, 307.64), ('sample', 72, 33, 126.26)]
+16 ideal -129.64 finite-to-limit {'8': -33.57, '24': -49.57, '48': -73.57} scalar cost 1.443 trans 0.25 limit q113 total -111.85 finest q53 [('raw', 52, 0, 488.63), ('sample', 65, 22, 268.55)]
+
+Stored-map replays {'finite': {'guard': 362, 'ok': 4918}, 'finiteMaxScaledLog2': -682.3175305779372, 'limit': {'ok': 1760}, 'limitMaxScaledLog2': -634.4524342430092}
+
+Taylor q113 paired comparisons:
+7 88 / 88 ideal log2 ratio -3.799 total log2 ratio -3.799 scalar ops ratio 0.878 trans ratio 3.0
+8 82 / 88 ideal log2 ratio -3.054 total log2 ratio -3.054 scalar ops ratio 0.802 trans ratio 4.0
+9 88 / 88 ideal log2 ratio -6.443 total log2 ratio -6.444 scalar ops ratio 0.871 trans ratio 3.0
+12 88 / 88 ideal log2 ratio -7.12 total log2 ratio -6.038 scalar ops ratio 0.815 trans ratio 4.0
+16 88 / 88 ideal log2 ratio -9.668 total log2 ratio -0.78 scalar ops ratio 0.817 trans ratio 4.0
+
+Principal norm ratios vs Taylor:
+7 115 {'L1': 0.16260869565217392, 'L2': 0.27222504912949896, 'Linf': 1.0} {'L1': 0.05605442176870748, 'L2': 0.04716305218362691, 'Linf': 0.02857142857142857}
+8 286 {'L1': 0.8151063287837502, 'L2': 1.6869111870397981, 'Linf': 8.0} {'L1': 0.27279516687343597, 'L2': 0.27350472908643225, 'Linf': 0.19047619047619047}
+9 719 {'L1': 0.08924708038059916, 'L2': 0.182788997921521, 'Linf': 1.0} {'L1': 0.018030360292265055, 'L2': 0.013981887037509412, 'Linf': 0.012698412698412698}
+12 12486 {'L1': 0.2750053489756266, 'L2': 0.8436345191834566, 'Linf': 8.285714285714286} {'L1': 0.033773985160374345, 'L2': 0.029163330677220285, 'Linf': 0.020923520923520924}

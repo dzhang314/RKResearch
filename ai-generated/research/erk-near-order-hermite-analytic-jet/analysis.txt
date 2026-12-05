@@ -1,0 +1,25 @@
+counts {'limit': 1760, 'finite': 10560, 'intended': 2640, 'taylor': 1760, 'workloads': 88} refs {'coarseFineMaxLog2': -254.1877531349489, 'fineFinerMaxLog2': -434.5727018316048, 'priorIndependentMaxLog2': -183.27500469217102, 'substepCounts': {'[1, 2, 4]': 88}} map equality {'ok': 2640, 'rawSampleEqualityMaxLog2': -682.9218207710646} unresolved {'limitIdeal': 0, 'limitActual': 0, 'taylorIdeal': 0, 'taylorActual': 0, 'finiteCompletedTotal': 0}
+limit medians [('11', -10.6, 440), ('24', -23.44, 440), ('53', -52.35, 440), ('113', -112.34, 440)]
+finite statuses [('raw', 4296, 5280, {'ok': 4296, 'zero denominator': 2, 'sqrt not strictly positive': 289, 'nonfinite or magnitude guard': 693}), ('sample', 4965, 5280, {'ok': 4965, 'sqrt not strictly positive': 92, 'nonfinite or magnitude guard': 223})]
+
+Order summaries (log2 errors):
+7 ideal -56.76 finite-to-limit {'8': -25.7, '24': -57.7, '48': -105.76} scalar cost 1.26 trans 0.429 limit q113 total -56.76 finest q53 [('raw', 74, 0, 174.24), ('sample', 85, 54, -8.99)]
+8 ideal -63.71 finite-to-limit {'8': -33.25, '24': -49.25, '48': -73.25} scalar cost 1.197 trans 0.5 limit q113 total -63.71 finest q53 [('raw', 74, 0, 124.39), ('sample', 83, 46, -13.69)]
+9 ideal -74.76 finite-to-limit {'8': -26.4, '24': -58.4, '48': -106.4} scalar cost 1.342 trans 0.333 limit q113 total -74.76 finest q53 [('raw', 52, 0, 310.82), ('sample', 81, 53, -9.11)]
+12 ideal -98.24 finite-to-limit {'8': -33.46, '24': -49.46, '48': -73.46} scalar cost 1.352 trans 0.333 limit q113 total -98.24 finest q53 [('raw', 52, 0, 307.64), ('sample', 72, 33, 126.26)]
+16 ideal -129.64 finite-to-limit {'8': -33.57, '24': -49.57, '48': -73.57} scalar cost 1.443 trans 0.25 limit q113 total -111.85 finest q53 [('raw', 52, 0, 488.63), ('sample', 65, 22, 268.55)]
+
+Stored-map replays {'finite': {'guard': 362, 'ok': 4918}, 'finiteMaxScaledLog2': -682.3175305779372, 'limit': {'ok': 1760}, 'limitMaxScaledLog2': -634.4524342430092}
+
+Taylor q113 paired comparisons:
+7 88 / 88 ideal log2 ratio -3.799 total log2 ratio -3.799 scalar ops ratio 0.878 trans ratio 3.0
+8 82 / 88 ideal log2 ratio -3.054 total log2 ratio -3.054 scalar ops ratio 0.802 trans ratio 4.0
+9 88 / 88 ideal log2 ratio -6.443 total log2 ratio -6.444 scalar ops ratio 0.871 trans ratio 3.0
+12 88 / 88 ideal log2 ratio -7.12 total log2 ratio -6.038 scalar ops ratio 0.815 trans ratio 4.0
+16 88 / 88 ideal log2 ratio -9.668 total log2 ratio -0.78 scalar ops ratio 0.817 trans ratio 4.0
+
+Principal norm ratios vs Taylor:
+7 115 {'L1': 0.16260869565217392, 'L2': 0.27222504912949896, 'Linf': 1.0} {'L1': 0.05605442176870748, 'L2': 0.04716305218362691, 'Linf': 0.02857142857142857}
+8 286 {'L1': 0.8151063287837502, 'L2': 1.6869111870397981, 'Linf': 8.0} {'L1': 0.27279516687343597, 'L2': 0.27350472908643225, 'Linf': 0.19047619047619047}
+9 719 {'L1': 0.08924708038059916, 'L2': 0.182788997921521, 'Linf': 1.0} {'L1': 0.018030360292265055, 'L2': 0.013981887037509412, 'Linf': 0.012698412698412698}
+12 12486 {'L1': 0.2750053489756266, 'L2': 0.8436345191834566, 'Linf': 8.285714285714286} {'L1': 0.033773985160374345, 'L2': 0.029163330677220285, 'Linf': 0.020923520923520924}

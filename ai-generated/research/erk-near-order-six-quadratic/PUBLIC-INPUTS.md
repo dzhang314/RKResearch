@@ -1,0 +1,1 @@
+The original INPUTS.sha256 preserves the worker-directory pin names. The corresponding public sibling manifests are recorded in PUBLIC-INPUTS.sha256. Some README trailing blank lines were normalized during publication; the mathematical text and symbolic replay scripts are unchanged.

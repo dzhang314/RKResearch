@@ -1,0 +1,4 @@
+1120 exact tail-clock moment targets and all nonzero/zero induction integrals pass.
+128 exact alternative-row moment target checks pass.
+All full-vector support and alternative-row identities pass on p=5..20 rational tableaux.
+Two-tail recurrence, limiting nodes, tall root-leaf factorials and final contradiction pass.

@@ -1,0 +1,5 @@
+All 16 symbolic scaled targets and extension factorials pass for p=5..20.
+Support and exact maximal path-count cap pass for p=5..20.
+Exact rational effective-row evaluations equal unary-extended weights for p=5..20.
+All p-dependent uniform estimate coefficients and moment identities pass.
+All limiting constants and nonzero obstructions pass symbolically.

@@ -1,0 +1,17 @@
+p 8 gamma 59/21 m,L,a 5 3 3 rates4..m 19/21 1/3 tests 1 19/7 5/7
+p 9 gamma 23/7 m,L,a 5 4 2 rates4..m 8/7 1/2 tests 1 16/7 10/7
+p 10 gamma 559/141 m,L,a 6 4 3 rates4..m 209/141 119/141 1/3 tests 1 119/47 68/47
+p 11 gamma 211/47 m,L,a 6 5 2 rates4..m 82/47 99/94 1/2 tests 1 99/47 105/47
+p 12 gamma 577/111 m,L,a 7 5 3 rates4..m 233/111 49/37 29/37 1/3 tests 1 87/37 85/37
+p 13 gamma 157/27 m,L,a 7 6 2 rates4..m 65/27 14/9 1 29/54 tests 29/27 2 29/9
+p 14 gamma 6155/957 m,L,a 8 6 3 rates4..m 2599/957 570/319 388/319 709/957 1/3 tests 1 709/319 1004/319
+All exact rational rate inequalities, projected bush targets and order budgets pass.
+p 8 Hankel det 1/2116800 recovery z**2 - 3*z/2 + 15/28
+p 9 Hankel det 1/10668672000 recovery z**3 - 2*z**2 + 5*z/4 - 5/21
+p 10 Hankel det 1/149361408000 recovery z**3 - 21*z**2/10 + 7*z/5 - 7/24
+p 11 Hankel det 1/5175372787200000 recovery z**4 - 28*z**3/11 + 126*z**2/55 - 28*z/33 + 7/66
+p 12 Hankel det 1/195185487974400000 recovery z**4 - 8*z**3/3 + 28*z**2/11 - 56*z/55 + 14/99
+p 13 Hankel det 1/42202225467872870400000 recovery z**5 - 40*z**4/13 + 140*z**3/39 - 280*z**2/143 + 70*z/143 - 56/1287
+p 14 Hankel det 1/4526188681429365350400000 recovery z**5 - 45*z**4/14 + 360*z**3/91 - 30*z**2/13 + 90*z/143 - 9/143
+All target moment matrices and recovery polynomial root counts pass.
+Exact rational full-tableau row/terminal/chain/Ac^a identities pass for every listed p.

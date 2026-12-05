@@ -1,0 +1,15 @@
+grade5 tree ((), (), (), ()) leading residual -1/432
+grade5 tree ((), (), ((),)) leading residual 1/864
+grade5 tree ((), ((), ())) leading residual -1/144
+grade5 tree ((), (((),),)) leading residual -1/288
+grade5 tree (((),), ((),)) leading residual 1/216
+grade5 tree (((), (), ()),) leading residual 1/144
+grade5 tree (((), ((),)),) leading residual -1/144
+grade5 tree ((((), ()),),) leading residual 1/144
+grade5 tree (((((),),),),) leading residual -1/144
+All eight lower-order conditions hold as exact rational identities.
+Scaled coefficients A,b ((), (0,), (-2/25, 2/25), (1, -1, 0), (1, -1, 0, 0)) (0, 0, 0, -1, 1) so tM→1 and δM²→1/144.
+1/t 100 tM 1.004453070290608 delta/t² 0.007118045910493827 deltaM² 0.007181581377712255
+1/t 1000 tM 1.0004445301530933 delta/t² 0.006961805459104939 deltaM² 0.0069679962996999105
+1/t 10000 tM 1.0000444453009865 delta/t² 0.006946180554591049 deltaM² 0.006946798018483338
+1/t 1000000 tM 1.00000044444453 delta/t² 0.006944461805555459 deltaM² 0.0069444679784129585

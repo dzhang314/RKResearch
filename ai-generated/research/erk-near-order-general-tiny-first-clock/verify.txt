@@ -1,0 +1,11 @@
+All general and improved exponent inequalities pass symbolically.
+All chain-power and square-moment tree factorials pass.
+Hankel L,a 3 2 leading minors 1/3 1/240 1/378000
+  monic recovery polynomial (56*z**3 - 105*z**2 + 60*z - 10)/56
+Hankel L,a 4 2 leading minors 1/3 1/240 1/378000 1/10668672000
+Hankel L,a 3 3 leading minors 1/4 1/600 1/2116800
+  monic recovery polynomial (84*z**3 - 168*z**2 + 105*z - 20)/84
+Hankel L,a 2 4 leading minors 1/5 1/1260
+  monic recovery polynomial (28*z**2 - 42*z + 15)/28
+Signed node Hankel, recurrence and cubic isolation identities pass.
+All full-vector chain and square-moment support identities pass.

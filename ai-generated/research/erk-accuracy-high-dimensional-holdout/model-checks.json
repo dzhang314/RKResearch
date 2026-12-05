@@ -1,0 +1,50 @@
+[
+ {
+  "dimension": 48,
+  "exactPhysicalCheck": true,
+  "explicitTime": false,
+  "id": "fractional-nonlinear-porous-ring",
+  "mass": true,
+  "quadraticDissipation": true,
+  "terms": 2304,
+  "uniqueMonomials": 48
+ },
+ {
+  "dimension": 96,
+  "exactPhysicalCheck": true,
+  "explicitTime": true,
+  "id": "forced-nonlinear-thermoelastic",
+  "terms": 412,
+  "totalEnergy": true,
+  "uniqueMonomials": 162
+ },
+ {
+  "dimension": 192,
+  "exactPhysicalCheck": true,
+  "explicitTime": false,
+  "id": "planar-four-velocity-broadwell",
+  "mass": true,
+  "momentum": true,
+  "terms": 768,
+  "uniqueMonomials": 288
+ },
+ {
+  "dimension": 72,
+  "exactPhysicalCheck": true,
+  "explicitTime": true,
+  "generatorPositive": true,
+  "id": "driven-kinetic-fokker-planck",
+  "mass": true,
+  "terms": 390,
+  "uniqueMonomials": 135
+ },
+ {
+  "dimension": 48,
+  "exactPhysicalCheck": true,
+  "explicitTime": true,
+  "id": "forced-vorticity-fourier-galerkin",
+  "nonlinearConservesEnergyAndEnstrophy": true,
+  "terms": 1107,
+  "uniqueMonomials": 899
+ }
+]

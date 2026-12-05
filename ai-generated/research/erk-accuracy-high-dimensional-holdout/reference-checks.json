@@ -1,0 +1,1802 @@
+{
+ "driven-kinetic-fokker-planck": {
+  "certificates": [
+   {
+    "certifiedOrdinaryRadius": 7.839550331162714e-70,
+    "certifiedOrdinaryRadiusUpper": "817635638418605260683963/1042962419883256876169444192465601618458351817556959360325703910069443225478828393565899456512",
+    "certifiedWeightedRadius": 7.839550331162714e-70,
+    "endpointBeforeRounding": 7.839550329284194e-70,
+    "endpointRounding": 1.8785205457955804e-79,
+    "growthExponent": 1,
+    "initialRadius": 1.4550757834790458e-79,
+    "positiveBranchLowerBound": 0.0021825295737854127,
+    "residualBound": 3.9197751631870215e-70,
+    "weightedLipschitz": 0.4378662109375
+   },
+   {
+    "certifiedOrdinaryRadius": 2.0985492661582458e-69,
+    "certifiedOrdinaryRadiusUpper": "1094354010438318516925193/521481209941628438084722096232800809229175908778479680162851955034721612739414196782949728256",
+    "certifiedWeightedRadius": 2.0985492661582458e-69,
+    "endpointBeforeRounding": 2.0985492660251266e-69,
+    "endpointRounding": 1.3311936978798923e-79,
+    "growthExponent": 1,
+    "initialRadius": 7.839550331162714e-70,
+    "positiveBranchLowerBound": 0.002238787192533632,
+    "residualBound": 2.653195998962918e-70,
+    "weightedLipschitz": 0.438232421875
+   },
+   {
+    "certifiedOrdinaryRadius": 4.5567821908853703e-69,
+    "certifiedOrdinaryRadiusUpper": "1188138145171683714773303/260740604970814219042361048116400404614587954389239840081425977517360806369707098391474864128",
+    "certifiedWeightedRadius": 4.5567821908853703e-69,
+    "endpointBeforeRounding": 4.5567821906504723e-69,
+    "endpointRounding": 2.3489833598174714e-79,
+    "growthExponent": 1,
+    "initialRadius": 2.0985492661582458e-69,
+    "positiveBranchLowerBound": 0.0022314540018152328,
+    "residualBound": 1.7984182916699015e-70,
+    "weightedLipschitz": 0.4385986328125
+   },
+   {
+    "certifiedOrdinaryRadius": 9.35734898770095e-69,
+    "certifiedOrdinaryRadiusUpper": "609960208994045489189153/65185151242703554760590262029100101153646988597309960020356494379340201592426774597868716032",
+    "certifiedWeightedRadius": 9.35734898770095e-69,
+    "endpointBeforeRounding": 9.357348987451736e-69,
+    "endpointRounding": 2.4921554755017496e-79,
+    "growthExponent": 1,
+    "initialRadius": 4.5567821908853703e-69,
+    "positiveBranchLowerBound": 0.0022184456064722247,
+    "residualBound": 1.2189230284049728e-70,
+    "weightedLipschitz": 0.43896484375
+   },
+   {
+    "certifiedOrdinaryRadius": 1.88799127490317e-68,
+    "certifiedOrdinaryRadiusUpper": "615344983997339209866261/32592575621351777380295131014550050576823494298654980010178247189670100796213387298934358016",
+    "certifiedWeightedRadius": 1.88799127490317e-68,
+    "endpointBeforeRounding": 1.8879912748775442e-68,
+    "endpointRounding": 2.562562694015922e-79,
+    "growthExponent": 1,
+    "initialRadius": 9.35734898770095e-69,
+    "positiveBranchLowerBound": 0.002208299667890122,
+    "residualBound": 8.260738668677107e-71,
+    "weightedLipschitz": 0.4393310546875
+   },
+   {
+    "certifiedOrdinaryRadius": 3.787177988746198e-68,
+    "certifiedOrdinaryRadiusUpper": "617169424948646919392049/16296287810675888690147565507275025288411747149327490005089123594835050398106693649467179008",
+    "certifiedWeightedRadius": 3.787177988746198e-68,
+    "endpointBeforeRounding": 3.787177988722668e-68,
+    "endpointRounding": 2.3530323973264118e-79,
+    "growthExponent": 1,
+    "initialRadius": 1.88799127490317e-68,
+    "positiveBranchLowerBound": 0.002200377268095928,
+    "residualBound": 5.597719458163741e-71,
+    "weightedLipschitz": 0.439697265625
+   },
+   {
+    "certifiedOrdinaryRadius": 7.581941324257077e-68,
+    "certifiedOrdinaryRadiusUpper": "617787489918752037707443/8148143905337944345073782753637512644205873574663745002544561797417525199053346824733589504",
+    "certifiedWeightedRadius": 7.581941324257077e-68,
+    "endpointBeforeRounding": 7.581941324237633e-68,
+    "endpointRounding": 1.9443207642110958e-79,
+    "growthExponent": 1,
+    "initialRadius": 3.787177988746198e-68,
+    "positiveBranchLowerBound": 0.0021941968878740376,
+    "residualBound": 3.792673372618985e-71,
+    "weightedLipschitz": 0.4400634765625
+   },
+   {
+    "certifiedOrdinaryRadius": 1.5169021239944577e-67,
+    "certifiedOrdinaryRadiusUpper": "308998419915490561527015/2037035976334486086268445688409378161051468393665936250636140449354381299763336706183397376",
+    "certifiedWeightedRadius": 1.5169021239944577e-67,
+    "endpointBeforeRounding": 1.5169021239931083e-67,
+    "endpointRounding": 1.3493499694583838e-79,
+    "growthExponent": 1,
+    "initialRadius": 7.581941324257077e-68,
+    "positiveBranchLowerBound": 0.0021894061096091326,
+    "residualBound": 2.569295708464389e-71,
+    "weightedLipschitz": 0.4404296875
+   },
+   {
+    "certifiedOrdinaryRadius": 3.034152296051936e-67,
+    "certifiedOrdinaryRadiusUpper": "618067738473567817227855/2037035976334486086268445688409378161051468393665936250636140449354381299763336706183397376",
+    "certifiedWeightedRadius": 3.034152296051936e-67,
+    "endpointBeforeRounding": 3.0341522960505916e-67,
+    "endpointRounding": 1.3442363937514846e-79,
+    "growthExponent": 1,
+    "initialRadius": 1.5169021239944577e-67,
+    "positiveBranchLowerBound": 0.002185753181557382,
+    "residualBound": 1.7402403083829153e-71,
+    "weightedLipschitz": 0.4407958984375
+   },
+   {
+    "certifiedOrdinaryRadius": 6.068540288480626e-67,
+    "certifiedOrdinaryRadiusUpper": "77261468071689352141897/127314748520905380391777855525586135065716774604121015664758778084648831235208544136462336",
+    "certifiedWeightedRadius": 6.068540288480626e-67,
+    "endpointBeforeRounding": 6.068540288479292e-67,
+    "endpointRounding": 1.3337118951138509e-79,
+    "growthExponent": 1,
+    "initialRadius": 3.034152296051936e-67,
+    "positiveBranchLowerBound": 0.002183063605027403,
+    "residualBound": 1.1784818771024539e-71,
+    "weightedLipschitz": 0.441162109375
+   },
+   {
+    "certifiedOrdinaryRadius": 1.21372401564882e-66,
+    "certifiedOrdinaryRadiusUpper": "309049935652225934515775/254629497041810760783555711051172270131433549208242031329517556169297662470417088272924672",
+    "certifiedWeightedRadius": 1.21372401564882e-66,
+    "endpointBeforeRounding": 1.2137240156486854e-66,
+    "endpointRounding": 1.3480729680154787e-79,
+    "growthExponent": 1,
+    "initialRadius": 6.068540288480626e-67,
+    "positiveBranchLowerBound": 0.002181221060459261,
+    "residualBound": 7.978976280059218e-72,
+    "weightedLipschitz": 0.4415283203125
+   },
+   {
+    "certifiedOrdinaryRadius": 2.4274588332947585e-66,
+    "certifiedOrdinaryRadiusUpper": "19315706931610784249233/7957171782556586274486115970349133441607298412757563479047423630290551952200534008528896",
+    "certifiedWeightedRadius": 2.4274588332947585e-66,
+    "endpointBeforeRounding": 2.42745883329464e-66,
+    "endpointRounding": 1.1854932669636311e-79,
+    "growthExponent": 1,
+    "initialRadius": 1.21372401564882e-66,
+    "positiveBranchLowerBound": 0.0021801520336197956,
+    "residualBound": 5.400998499771511e-72,
+    "weightedLipschitz": 0.44189453125
+   },
+   {
+    "certifiedOrdinaryRadius": 4.854924987796154e-66,
+    "certifiedOrdinaryRadiusUpper": "309051776954563484846737/63657374260452690195888927762793067532858387302060507832379389042324415617604272068231168",
+    "certifiedWeightedRadius": 4.854924987796154e-66,
+    "endpointBeforeRounding": 4.854924987796025e-66,
+    "endpointRounding": 1.2957737321716391e-79,
+    "growthExponent": 1,
+    "initialRadius": 2.4274588332947585e-66,
+    "positiveBranchLowerBound": 0.0021798135631747612,
+    "residualBound": 3.660603253768179e-72,
+    "weightedLipschitz": 0.4422607421875
+   },
+   {
+    "certifiedOrdinaryRadius": 9.709854939323206e-66,
+    "certifiedOrdinaryRadiusUpper": "77262983735900299182899/7957171782556586274486115970349133441607298412757563479047423630290551952200534008528896",
+    "certifiedWeightedRadius": 9.709854939323206e-66,
+    "endpointBeforeRounding": 9.70985493932307e-66,
+    "endpointRounding": 1.3488237906389638e-79,
+    "growthExponent": 1,
+    "initialRadius": 4.854924987796154e-66,
+    "positiveBranchLowerBound": 0.0021801835963677937,
+    "residualBound": 2.4818653809430985e-72,
+    "weightedLipschitz": 0.442626953125
+   },
+   {
+    "certifiedOrdinaryRadius": 1.941971324362804e-65,
+    "certifiedOrdinaryRadiusUpper": "618103976990149824428565/31828687130226345097944463881396533766429193651030253916189694521162207808802136034115584",
+    "certifiedWeightedRadius": 1.941971324362804e-65,
+    "endpointBeforeRounding": 1.9419713243627904e-65,
+    "endpointRounding": 1.3318724162896303e-79,
+    "growthExponent": 1,
+    "initialRadius": 9.709854939323206e-66,
+    "positiveBranchLowerBound": 0.0021798587422909967,
+    "residualBound": 1.682490747318309e-72,
+    "weightedLipschitz": 0.4429931640625
+   },
+   {
+    "certifiedOrdinaryRadius": 3.883942876810314e-65,
+    "certifiedOrdinaryRadiusUpper": "77263001661041717726393/1989292945639146568621528992587283360401824603189390869761855907572637988050133502132224",
+    "certifiedWeightedRadius": 3.883942876810314e-65,
+    "endpointBeforeRounding": 3.8839428768103025e-65,
+    "endpointRounding": 1.2248191414992057e-79,
+    "growthExponent": 1,
+    "initialRadius": 1.941971324362804e-65,
+    "positiveBranchLowerBound": 0.002180205914173322,
+    "residualBound": 1.1404234745734293e-72,
+    "weightedLipschitz": 0.443359375
+   }
+  ],
+  "dimension": 72,
+  "id": "driven-kinetic-fokker-planck",
+  "local": {
+   "0/1": {
+    "certifiedRadius": 2.0985492661582458e-69,
+    "steps": [
+     {
+      "certifiedOrdinaryRadius": 7.839550331162714e-70,
+      "certifiedOrdinaryRadiusUpper": "817635638418605260683963/1042962419883256876169444192465601618458351817556959360325703910069443225478828393565899456512",
+      "certifiedWeightedRadius": 7.839550331162714e-70,
+      "endpointBeforeRounding": 7.839550329284194e-70,
+      "endpointRounding": 1.8785205457955804e-79,
+      "growthExponent": 1,
+      "initialRadius": 1.4550757834790458e-79,
+      "positiveBranchLowerBound": 0.0021825295737854127,
+      "residualBound": 3.9197751631870215e-70,
+      "weightedLipschitz": 0.4378662109375
+     },
+     {
+      "certifiedOrdinaryRadius": 2.0985492661582458e-69,
+      "certifiedOrdinaryRadiusUpper": "1094354010438318516925193/521481209941628438084722096232800809229175908778479680162851955034721612739414196782949728256",
+      "certifiedWeightedRadius": 2.0985492661582458e-69,
+      "endpointBeforeRounding": 2.0985492660251266e-69,
+      "endpointRounding": 1.3311936978798923e-79,
+      "growthExponent": 1,
+      "initialRadius": 7.839550331162714e-70,
+      "positiveBranchLowerBound": 0.002238787192533632,
+      "residualBound": 2.653195998962918e-70,
+      "weightedLipschitz": 0.438232421875
+     }
+    ],
+    "time": "0"
+   },
+   "0/2": {
+    "certifiedRadius": 1.3233628188036056e-78,
+    "steps": [
+     {
+      "certifiedOrdinaryRadius": 5.407460644957117e-79,
+      "certifiedOrdinaryRadiusUpper": "302783288701902498362463/559936185544451052639360570142111069530411374308662383724997275240947967795040236345219373317901778944",
+      "certifiedWeightedRadius": 5.407460644957117e-79,
+      "endpointBeforeRounding": 3.417960144375159e-79,
+      "endpointRounding": 1.9895005005819576e-79,
+      "growthExponent": 1,
+      "initialRadius": 1.4550757834790458e-79,
+      "positiveBranchLowerBound": 0.0022336742799008253,
+      "residualBound": 2.539042887085337e-80,
+      "weightedLipschitz": 0.218841552734375
+     },
+     {
+      "certifiedOrdinaryRadius": 1.3233628188036056e-78,
+      "certifiedOrdinaryRadiusUpper": "370499364426121765390031/279968092772225526319680285071055534765205687154331191862498637620473983897520118172609686658950889472",
+      "certifiedWeightedRadius": 1.3233628188036056e-78,
+      "endpointBeforeRounding": 1.1318977761816965e-78,
+      "endpointRounding": 1.9146504262190924e-79,
+      "growthExponent": 1,
+      "initialRadius": 5.407460644957117e-79,
+      "positiveBranchLowerBound": 0.0022582370990008897,
+      "residualBound": 2.5202823595136585e-80,
+      "weightedLipschitz": 0.21893310546875
+     }
+    ],
+    "time": "0"
+   },
+   "1/1": {
+    "certifiedRadius": 9.317925027958416e-71,
+    "steps": [
+     {
+      "certifiedOrdinaryRadius": 3.4804806302081947e-71,
+      "certifiedOrdinaryRadiusUpper": "1161603360140397343954873/33374797436264220037422214158899251790667258161822699530422525122222183215322508594108782608384",
+      "certifiedWeightedRadius": 3.4804806302081947e-71,
+      "endpointBeforeRounding": 3.4804806167658306e-71,
+      "endpointRounding": 1.3442363937514846e-79,
+      "growthExponent": 1,
+      "initialRadius": 0.0,
+      "positiveBranchLowerBound": 0.002185753181557382,
+      "residualBound": 1.7402403083829153e-71,
+      "weightedLipschitz": 0.4407958984375
+     },
+     {
+      "certifiedOrdinaryRadius": 9.317925027958416e-71,
+      "certifiedOrdinaryRadiusUpper": "777459650836021912748997/8343699359066055009355553539724812947666814540455674882605631280555545803830627148527195652096",
+      "certifiedWeightedRadius": 9.317925027958416e-71,
+      "endpointBeforeRounding": 9.317925014621297e-71,
+      "endpointRounding": 1.3337118951138509e-79,
+      "growthExponent": 1,
+      "initialRadius": 3.4804806302081947e-71,
+      "positiveBranchLowerBound": 0.002183063605027403,
+      "residualBound": 1.1784818771024539e-71,
+      "weightedLipschitz": 0.441162109375
+     }
+    ],
+    "time": "1/2"
+   },
+   "1/2": {
+    "certifiedRadius": 5.092251626382324e-79,
+    "steps": [
+     {
+      "certifiedOrdinaryRadius": 1.6635160222764768e-79,
+      "certifiedOrdinaryRadiusUpper": "181926331270618853571/1093625362391505962186251113558810682676584715446606218212885303204976499599687961611756588511526912",
+      "certifiedWeightedRadius": 1.6635160222764768e-79,
+      "endpointBeforeRounding": 3.5610409708753746e-80,
+      "endpointRounding": 1.3074119251889395e-79,
+      "growthExponent": 1,
+      "initialRadius": 0.0,
+      "positiveBranchLowerBound": 0.0021885128639777002,
+      "residualBound": 1.7805204854376873e-80,
+      "weightedLipschitz": 0.220306396484375
+     },
+     {
+      "certifiedOrdinaryRadius": 5.092251626382324e-79,
+      "certifiedOrdinaryRadiusUpper": "1140534380603618310551893/2239744742177804210557442280568444278121645497234649534899989100963791871180160945380877493271607115776",
+      "certifiedWeightedRadius": 5.092251626382324e-79,
+      "endpointBeforeRounding": 3.768668735371367e-79,
+      "endpointRounding": 1.3235828910109575e-79,
+      "growthExponent": 1,
+      "initialRadius": 1.6635160222764768e-79,
+      "positiveBranchLowerBound": 0.002186714370003891,
+      "residualBound": 2.2081834540920655e-80,
+      "weightedLipschitz": 0.22039794921875
+     }
+    ],
+    "time": "1/2"
+   }
+  },
+  "maxAlternateTaylorRMS": 7.752831544586757e-53,
+  "maxDOP853RMS": 5.702832910181902e-16,
+  "radii": [
+   0.0,
+   7.839550331162714e-70,
+   2.0985492661582458e-69,
+   4.5567821908853703e-69,
+   9.35734898770095e-69,
+   1.88799127490317e-68,
+   3.787177988746198e-68,
+   7.581941324257077e-68,
+   1.5169021239944577e-67,
+   3.034152296051936e-67,
+   6.068540288480626e-67,
+   1.21372401564882e-66,
+   2.4274588332947585e-66,
+   4.854924987796154e-66,
+   9.709854939323206e-66,
+   1.941971324362804e-65,
+   3.883942876810314e-65
+  ],
+  "times": [
+   "0",
+   "1/16",
+   "1/8",
+   "3/16",
+   "1/4",
+   "5/16",
+   "3/8",
+   "7/16",
+   "1/2",
+   "9/16",
+   "5/8",
+   "11/16",
+   "3/4",
+   "13/16",
+   "7/8",
+   "15/16",
+   "1"
+  ]
+ },
+ "forced-nonlinear-thermoelastic": {
+  "certificates": [
+   {
+    "certifiedOrdinaryRadius": 2.1657972711745635e-61,
+    "certifiedOrdinaryRadiusUpper": "420742698557819597573809/1942668892225729070919461906823518906642406839052139521251812409738904285205208498176",
+    "certifiedWeightedRadius": 2.1657972711745635e-61,
+    "endpointBeforeRounding": 2.165797271174563e-61,
+    "endpointRounding": 7.898416671308679e-78,
+    "growthExponent": 1,
+    "initialRadius": 8.636168555094445e-79,
+    "positiveBranchLowerBound": 0.8481369734059279,
+    "residualBound": 1.0828986355872816e-61,
+    "weightedLipschitz": 0.3125
+   },
+   {
+    "certifiedOrdinaryRadius": 5.163147557569537e-61,
+    "certifiedOrdinaryRadiusUpper": "1003028614606159088580843/1942668892225729070919461906823518906642406839052139521251812409738904285205208498176",
+    "certifiedWeightedRadius": 5.163147557569537e-61,
+    "endpointBeforeRounding": 5.163147557569537e-61,
+    "endpointRounding": 8.562729838759156e-78,
+    "growthExponent": 1,
+    "initialRadius": 2.1657972711745635e-61,
+    "positiveBranchLowerBound": 0.8454622336221548,
+    "residualBound": 4.1577650761020506e-62,
+    "weightedLipschitz": 0.3125
+   },
+   {
+    "certifiedOrdinaryRadius": 1.3452366376721236e-60,
+    "certifiedOrdinaryRadiusUpper": "653337342171992136514263/485667223056432267729865476705879726660601709763034880312953102434726071301302124544",
+    "certifiedWeightedRadius": 1.3452366376721236e-60,
+    "endpointBeforeRounding": 1.3452366376721233e-60,
+    "endpointRounding": 7.918345171923787e-78,
+    "growthExponent": 1,
+    "initialRadius": 5.163147557569537e-61,
+    "positiveBranchLowerBound": 0.8433497156122308,
+    "residualBound": 1.5630356307910805e-61,
+    "weightedLipschitz": 0.3125
+   },
+   {
+    "certifiedOrdinaryRadius": 2.9517688782608275e-60,
+    "certifiedOrdinaryRadiusUpper": "358394348552334013495089/121416805764108066932466369176469931665150427440758720078238275608681517825325531136",
+    "certifiedWeightedRadius": 2.9517688782608275e-60,
+    "endpointBeforeRounding": 2.9517688782608275e-60,
+    "endpointRounding": 8.361162309932323e-78,
+    "growthExponent": 1,
+    "initialRadius": 1.3452366376721236e-60,
+    "positiveBranchLowerBound": 0.8418262533469261,
+    "residualBound": 1.3064780145829017e-61,
+    "weightedLipschitz": 0.3125
+   },
+   {
+    "certifiedOrdinaryRadius": 6.14696818230776e-60,
+    "certifiedOrdinaryRadiusUpper": "746345241829413753417491/121416805764108066932466369176469931665150427440758720078238275608681517825325531136",
+    "certifiedWeightedRadius": 6.14696818230776e-60,
+    "endpointBeforeRounding": 6.14696818230776e-60,
+    "endpointRounding": 7.289258157065424e-78,
+    "growthExponent": 1,
+    "initialRadius": 2.9517688782608275e-60,
+    "positiveBranchLowerBound": 0.8405319509328387,
+    "residualBound": 1.2171521289305288e-61,
+    "weightedLipschitz": 0.3125
+   },
+   {
+    "certifiedOrdinaryRadius": 1.2723054375894286e-59,
+    "certifiedOrdinaryRadiusUpper": "772396310942070830837573/60708402882054033466233184588234965832575213720379360039119137804340758912662765568",
+    "certifiedWeightedRadius": 1.2723054375894286e-59,
+    "endpointBeforeRounding": 1.2723054375894286e-59,
+    "endpointRounding": 8.201880572232052e-78,
+    "growthExponent": 1,
+    "initialRadius": 6.14696818230776e-60,
+    "positiveBranchLowerBound": 0.8395907872649645,
+    "residualBound": 2.1455900563938254e-61,
+    "weightedLipschitz": 0.3125
+   },
+   {
+    "certifiedOrdinaryRadius": 2.5598861214822783e-59,
+    "certifiedOrdinaryRadiusUpper": "388516494987812143238281/15177100720513508366558296147058741458143803430094840009779784451085189728165691392",
+    "certifiedWeightedRadius": 2.5598861214822783e-59,
+    "endpointBeforeRounding": 2.5598861214822783e-59,
+    "endpointRounding": 7.745771652794636e-78,
+    "growthExponent": 1,
+    "initialRadius": 1.2723054375894286e-59,
+    "positiveBranchLowerBound": 0.839673663193743,
+    "residualBound": 7.63762315171052e-62,
+    "weightedLipschitz": 0.3125
+   },
+   {
+    "certifiedOrdinaryRadius": 5.155598811936914e-59,
+    "certifiedOrdinaryRadiusUpper": "782470424433263356069241/15177100720513508366558296147058741458143803430094840009779784451085189728165691392",
+    "certifiedWeightedRadius": 5.155598811936914e-59,
+    "endpointBeforeRounding": 5.155598811936914e-59,
+    "endpointRounding": 7.785247175171512e-78,
+    "growthExponent": 1,
+    "initialRadius": 2.5598861214822783e-59,
+    "positiveBranchLowerBound": 0.8395829101444274,
+    "residualBound": 1.7913284486179178e-61,
+    "weightedLipschitz": 0.3125
+   },
+   {
+    "certifiedOrdinaryRadius": 1.0348931998978218e-58,
+    "certifiedOrdinaryRadiusUpper": "785333916491188106742359/7588550360256754183279148073529370729071901715047420004889892225542594864082845696",
+    "certifiedWeightedRadius": 1.0348931998978218e-58,
+    "endpointBeforeRounding": 1.0348931998978218e-58,
+    "endpointRounding": 8.604250219880645e-78,
+    "growthExponent": 1,
+    "initialRadius": 5.155598811936914e-59,
+    "positiveBranchLowerBound": 0.8396836181334668,
+    "residualBound": 1.8867187552194527e-61,
+    "weightedLipschitz": 0.3125
+   },
+   {
+    "certifiedOrdinaryRadius": 2.0710507982549896e-58,
+    "certifiedOrdinaryRadiusUpper": "785813664060396994155727/3794275180128377091639574036764685364535950857523710002444946112771297432041422848",
+    "certifiedWeightedRadius": 2.0710507982549896e-58,
+    "endpointBeforeRounding": 2.0710507982549896e-58,
+    "endpointRounding": 8.063597254191619e-78,
+    "growthExponent": 1,
+    "initialRadius": 1.0348931998978218e-58,
+    "positiveBranchLowerBound": 0.8408069475323166,
+    "residualBound": 6.32199229672972e-62,
+    "weightedLipschitz": 0.3125
+   },
+   {
+    "certifiedOrdinaryRadius": 4.145537697618472e-58,
+    "certifiedOrdinaryRadiusUpper": "786465539718015248728867/1897137590064188545819787018382342682267975428761855001222473056385648716020711424",
+    "certifiedWeightedRadius": 4.145537697618472e-58,
+    "endpointBeforeRounding": 4.145537697618472e-58,
+    "endpointRounding": 7.13604051642906e-78,
+    "growthExponent": 1,
+    "initialRadius": 2.0710507982549896e-58,
+    "positiveBranchLowerBound": 0.8429384288471171,
+    "residualBound": 1.718050554246302e-61,
+    "weightedLipschitz": 0.3125
+   },
+   {
+    "certifiedOrdinaryRadius": 8.293084783251902e-58,
+    "certifiedOrdinaryRadiusUpper": "786656143994825414804169/948568795032094272909893509191171341133987714380927500611236528192824358010355712",
+    "certifiedWeightedRadius": 8.293084783251902e-58,
+    "endpointBeforeRounding": 8.293084783251902e-58,
+    "endpointRounding": 8.238539820681635e-78,
+    "growthExponent": 1,
+    "initialRadius": 4.145537697618472e-58,
+    "positiveBranchLowerBound": 0.8460165187354971,
+    "residualBound": 1.004694007479537e-61,
+    "weightedLipschitz": 0.3125
+   },
+   {
+    "certifiedOrdinaryRadius": 1.658775072826771e-57,
+    "certifiedOrdinaryRadiusUpper": "786731136030282288921141/474284397516047136454946754595585670566993857190463750305618264096412179005177856",
+    "certifiedWeightedRadius": 1.658775072826771e-57,
+    "endpointBeforeRounding": 1.658775072826771e-57,
+    "endpointRounding": 8.455895493556424e-78,
+    "growthExponent": 1,
+    "initialRadius": 8.293084783251902e-58,
+    "positiveBranchLowerBound": 0.8490013560397893,
+    "residualBound": 7.905808819521288e-62,
+    "weightedLipschitz": 0.3125
+   },
+   {
+    "certifiedOrdinaryRadius": 3.317769172008927e-57,
+    "certifiedOrdinaryRadiusUpper": "393391538210892099024381/118571099379011784113736688648896417641748464297615937576404566024103044751294464",
+    "certifiedWeightedRadius": 3.317769172008927e-57,
+    "endpointBeforeRounding": 3.317769172008927e-57,
+    "endpointRounding": 8.136374657616556e-78,
+    "growthExponent": 1,
+    "initialRadius": 1.658775072826771e-57,
+    "positiveBranchLowerBound": 0.8526242555187509,
+    "residualBound": 1.095131776924029e-61,
+    "weightedLipschitz": 0.3125
+   },
+   {
+    "certifiedOrdinaryRadius": 6.635600614916492e-57,
+    "certifiedOrdinaryRadiusUpper": "786790459950695111044235/118571099379011784113736688648896417641748464297615937576404566024103044751294464",
+    "certifiedWeightedRadius": 6.635600614916492e-57,
+    "endpointBeforeRounding": 6.635600614916492e-57,
+    "endpointRounding": 8.304952218283084e-78,
+    "growthExponent": 1,
+    "initialRadius": 3.317769172008927e-57,
+    "positiveBranchLowerBound": 0.8568662241007248,
+    "residualBound": 3.113544931936403e-62,
+    "weightedLipschitz": 0.3125
+   },
+   {
+    "certifiedOrdinaryRadius": 1.3271304171300986e-56,
+    "certifiedOrdinaryRadiusUpper": "393398281446105689898285/29642774844752946028434172162224104410437116074403984394101141506025761187823616",
+    "certifiedWeightedRadius": 1.3271304171300986e-56,
+    "endpointBeforeRounding": 1.3271304171300986e-56,
+    "endpointRounding": 8.483663543181389e-78,
+    "growthExponent": 1,
+    "initialRadius": 6.635600614916492e-57,
+    "positiveBranchLowerBound": 0.8617011381000736,
+    "residualBound": 5.1470734000371685e-62,
+    "weightedLipschitz": 0.3125
+   }
+  ],
+  "dimension": 96,
+  "id": "forced-nonlinear-thermoelastic",
+  "local": {
+   "0/1": {
+    "certifiedRadius": 5.163147557569537e-61,
+    "steps": [
+     {
+      "certifiedOrdinaryRadius": 2.1657972711745635e-61,
+      "certifiedOrdinaryRadiusUpper": "420742698557819597573809/1942668892225729070919461906823518906642406839052139521251812409738904285205208498176",
+      "certifiedWeightedRadius": 2.1657972711745635e-61,
+      "endpointBeforeRounding": 2.165797271174563e-61,
+      "endpointRounding": 7.898416671308679e-78,
+      "growthExponent": 1,
+      "initialRadius": 8.636168555094445e-79,
+      "positiveBranchLowerBound": 0.8481369734059279,
+      "residualBound": 1.0828986355872816e-61,
+      "weightedLipschitz": 0.3125
+     },
+     {
+      "certifiedOrdinaryRadius": 5.163147557569537e-61,
+      "certifiedOrdinaryRadiusUpper": "1003028614606159088580843/1942668892225729070919461906823518906642406839052139521251812409738904285205208498176",
+      "certifiedWeightedRadius": 5.163147557569537e-61,
+      "endpointBeforeRounding": 5.163147557569537e-61,
+      "endpointRounding": 8.562729838759156e-78,
+      "growthExponent": 1,
+      "initialRadius": 2.1657972711745635e-61,
+      "positiveBranchLowerBound": 0.8454622336221548,
+      "residualBound": 4.1577650761020506e-62,
+      "weightedLipschitz": 0.3125
+     }
+    ],
+    "time": "0"
+   },
+   "0/2": {
+    "certifiedRadius": 2.5963076062651962e-73,
+    "steps": [
+     {
+      "certifiedOrdinaryRadius": 9.808853299048832e-74,
+      "certifiedOrdinaryRadiusUpper": "52378958710045886710445/533996758980227520598755426542388028650676130589163192486760401955554931445160137505740521734144",
+      "certifiedWeightedRadius": 9.808853299048832e-74,
+      "endpointBeforeRounding": 9.808011808963836e-74,
+      "endpointRounding": 8.414900849962934e-78,
+      "growthExponent": 1,
+      "initialRadius": 8.636168555094445e-79,
+      "positiveBranchLowerBound": 0.8500356060673994,
+      "residualBound": 4.9039195427963666e-74,
+      "weightedLipschitz": 0.15625
+     },
+     {
+      "certifiedOrdinaryRadius": 2.5963076062651962e-73,
+      "certifiedOrdinaryRadiusUpper": "554567938824530989402241/2135987035920910082395021706169552114602704522356652769947041607822219725780640550022962086936576",
+      "certifiedWeightedRadius": 2.5963076062651962e-73,
+      "endpointBeforeRounding": 2.596223199455887e-73,
+      "endpointRounding": 8.440680930900685e-78,
+      "growthExponent": 1,
+      "initialRadius": 9.808853299048832e-74,
+      "positiveBranchLowerBound": 0.8485114788655657,
+      "residualBound": 3.1722626982306044e-74,
+      "weightedLipschitz": 0.15625
+     }
+    ],
+    "time": "0"
+   },
+   "1/1": {
+    "certifiedRadius": 8.811273480223755e-61,
+    "steps": [
+     {
+      "certifiedOrdinaryRadius": 3.7734375104389054e-61,
+      "certifiedOrdinaryRadiusUpper": "733053966828736172318457/1942668892225729070919461906823518906642406839052139521251812409738904285205208498176",
+      "certifiedWeightedRadius": 3.7734375104389054e-61,
+      "endpointBeforeRounding": 3.7734375104389054e-61,
+      "endpointRounding": 8.604250219880645e-78,
+      "growthExponent": 1,
+      "initialRadius": 0.0,
+      "positiveBranchLowerBound": 0.8396836181334668,
+      "residualBound": 1.8867187552194527e-61,
+      "weightedLipschitz": 0.3125
+     },
+     {
+      "certifiedOrdinaryRadius": 8.811273480223755e-61,
+      "certifiedOrdinaryRadiusUpper": "855869344546211350140639/971334446112864535459730953411759453321203419526069760625906204869452142602604249088",
+      "certifiedWeightedRadius": 8.811273480223755e-61,
+      "endpointBeforeRounding": 8.811273480223755e-61,
+      "endpointRounding": 8.063597254191619e-78,
+      "growthExponent": 1,
+      "initialRadius": 3.7734375104389054e-61,
+      "positiveBranchLowerBound": 0.8408069475323166,
+      "residualBound": 6.32199229672972e-62,
+      "weightedLipschitz": 0.3125
+     }
+    ],
+    "time": "1/4"
+   },
+   "1/2": {
+    "certifiedRadius": 4.2953160679298284e-73,
+    "steps": [
+     {
+      "certifiedOrdinaryRadius": 1.702046317085838e-73,
+      "certifiedOrdinaryRadiusUpper": "363554886783228034052979/2135987035920910082395021706169552114602704522356652769947041607822219725780640550022962086936576",
+      "certifiedWeightedRadius": 1.702046317085838e-73,
+      "endpointBeforeRounding": 1.701965929811801e-73,
+      "endpointRounding": 8.038727403677766e-78,
+      "growthExponent": 1,
+      "initialRadius": 0.0,
+      "positiveBranchLowerBound": 0.8408618736714175,
+      "residualBound": 8.509829649059006e-74,
+      "weightedLipschitz": 0.15625
+     },
+     {
+      "certifiedOrdinaryRadius": 4.2953160679298284e-73,
+      "certifiedOrdinaryRadiusUpper": "229368485907022321485819/533996758980227520598755426542388028650676130589163192486760401955554931445160137505740521734144",
+      "certifiedWeightedRadius": 4.2953160679298284e-73,
+      "endpointBeforeRounding": 4.295248473251001e-73,
+      "endpointRounding": 6.759467882740521e-78,
+      "growthExponent": 1,
+      "initialRadius": 1.702046317085838e-73,
+      "positiveBranchLowerBound": 0.8415405601247452,
+      "residualBound": 4.455779195396626e-74,
+      "weightedLipschitz": 0.15625
+     }
+    ],
+    "time": "1/4"
+   }
+  },
+  "maxAlternateTaylorRMS": 1.0706559287428768e-46,
+  "maxDOP853RMS": 5.1820716008215875e-15,
+  "radii": [
+   0.0,
+   2.1657972711745635e-61,
+   5.163147557569537e-61,
+   1.3452366376721236e-60,
+   2.9517688782608275e-60,
+   6.14696818230776e-60,
+   1.2723054375894286e-59,
+   2.5598861214822783e-59,
+   5.155598811936914e-59,
+   1.0348931998978218e-58,
+   2.0710507982549896e-58,
+   4.145537697618472e-58,
+   8.293084783251902e-58,
+   1.658775072826771e-57,
+   3.317769172008927e-57,
+   6.635600614916492e-57,
+   1.3271304171300986e-56
+  ],
+  "times": [
+   "0",
+   "1/32",
+   "1/16",
+   "3/32",
+   "1/8",
+   "5/32",
+   "3/16",
+   "7/32",
+   "1/4",
+   "9/32",
+   "5/16",
+   "11/32",
+   "3/8",
+   "13/32",
+   "7/16",
+   "15/32",
+   "1/2"
+  ]
+ },
+ "forced-vorticity-fourier-galerkin": {
+  "certificates": [
+   {
+    "certifiedOrdinaryRadius": 5.7696622644256074e-61,
+    "certifiedOrdinaryRadiusUpper": "1120854339974828615670729/1942668892225729070919461906823518906642406839052139521251812409738904285205208498176",
+    "certifiedWeightedRadius": 5.7696622644256074e-61,
+    "endpointBeforeRounding": 5.7696622644256074e-61,
+    "endpointRounding": 1.5114063307433319e-78,
+    "growthExponent": 2,
+    "initialRadius": 4.3180842775472226e-79,
+    "positiveBranchLowerBound": null,
+    "residualBound": 1.4424155661064018e-61,
+    "weightedLipschitz": 0.5576277197238978
+   },
+   {
+    "certifiedOrdinaryRadius": 2.762229908559944e-60,
+    "certifiedOrdinaryRadiusUpper": "670762264566865455766195/242833611528216133864932738352939863330300854881517440156476551217363035650651062272",
+    "certifiedWeightedRadius": 2.762229908559944e-60,
+    "endpointBeforeRounding": 2.762229908559944e-60,
+    "endpointRounding": 6.810075421748829e-79,
+    "growthExponent": 2,
+    "initialRadius": 5.7696622644256074e-61,
+    "positiveBranchLowerBound": null,
+    "residualBound": 1.135912506974253e-61,
+    "weightedLipschitz": 0.5512537873084877
+   },
+   {
+    "certifiedOrdinaryRadius": 1.121894653585314e-59,
+    "certifiedOrdinaryRadiusUpper": "681084326210796823102407/60708402882054033466233184588234965832575213720379360039119137804340758912662765568",
+    "certifiedWeightedRadius": 1.121894653585314e-59,
+    "endpointBeforeRounding": 1.121894653585314e-59,
+    "endpointRounding": 1.7128713405960403e-78,
+    "growthExponent": 2,
+    "initialRadius": 2.762229908559944e-60,
+    "positiveBranchLowerBound": null,
+    "residualBound": 4.25067254033406e-62,
+    "weightedLipschitz": 0.5447627506718564
+   },
+   {
+    "certifiedOrdinaryRadius": 4.496947670792564e-59,
+    "certifiedOrdinaryRadiusUpper": "85313284668121706791663/1897137590064188545819787018382342682267975428761855001222473056385648716020711424",
+    "certifiedWeightedRadius": 4.496947670792564e-59,
+    "endpointBeforeRounding": 4.496947670792564e-59,
+    "endpointRounding": 2.0962462415164782e-78,
+    "growthExponent": 2,
+    "initialRadius": 1.121894653585314e-59,
+    "positiveBranchLowerBound": null,
+    "residualBound": 2.342264112827078e-62,
+    "weightedLipschitz": 0.5391502806834156
+   },
+   {
+    "certifiedOrdinaryRadius": 1.7990912114692914e-58,
+    "certifiedOrdinaryRadiusUpper": "85328089130812826364919/474284397516047136454946754595585670566993857190463750305618264096412179005177856",
+    "certifiedWeightedRadius": 1.7990912114692914e-58,
+    "endpointBeforeRounding": 1.7990912114692914e-58,
+    "endpointRounding": 1.239894552512046e-78,
+    "growthExponent": 2,
+    "initialRadius": 4.496947670792564e-59,
+    "positiveBranchLowerBound": null,
+    "residualBound": 7.803578806647689e-63,
+    "weightedLipschitz": 0.5334684445375684
+   },
+   {
+    "certifiedOrdinaryRadius": 7.196605743669613e-58,
+    "certifiedOrdinaryRadiusUpper": "682647563859373344115463/948568795032094272909893509191171341133987714380927500611236528192824358010355712",
+    "certifiedWeightedRadius": 7.196605743669613e-58,
+    "endpointBeforeRounding": 7.196605743669613e-58,
+    "endpointRounding": 2.0995133052993935e-78,
+    "growthExponent": 2,
+    "initialRadius": 1.7990912114692914e-58,
+    "positiveBranchLowerBound": null,
+    "residualBound": 6.022444811174726e-63,
+    "weightedLipschitz": 0.5277921792936755
+   },
+   {
+    "certifiedOrdinaryRadius": 2.87865534124296e-57,
+    "certifiedOrdinaryRadiusUpper": "341325328544442067429633/118571099379011784113736688648896417641748464297615937576404566024103044751294464",
+    "certifiedWeightedRadius": 2.87865534124296e-57,
+    "endpointBeforeRounding": 2.87865534124296e-57,
+    "endpointRounding": 1.5383071325932437e-78,
+    "growthExponent": 2,
+    "initialRadius": 7.196605743669613e-58,
+    "positiveBranchLowerBound": null,
+    "residualBound": 3.2609437786598134e-63,
+    "weightedLipschitz": 0.5221748342674064
+   },
+   {
+    "certifiedOrdinaryRadius": 1.151462683837589e-56,
+    "certifiedOrdinaryRadiusUpper": "341325490791325964919293/29642774844752946028434172162224104410437116074403984394101141506025761187823616",
+    "certifiedWeightedRadius": 1.151462683837589e-56,
+    "endpointBeforeRounding": 1.151462683837589e-56,
+    "endpointRounding": 1.6703916654090799e-78,
+    "growthExponent": 2,
+    "initialRadius": 2.87865534124296e-57,
+    "positiveBranchLowerBound": null,
+    "residualBound": 1.368351012575741e-63,
+    "weightedLipschitz": 0.5167983629702858
+   },
+   {
+    "certifiedOrdinaryRadius": 4.605850927692459e-56,
+    "certifiedOrdinaryRadiusUpper": "682651010090420137727773/14821387422376473014217086081112052205218558037201992197050570753012880593911808",
+    "certifiedWeightedRadius": 4.605850927692459e-56,
+    "endpointBeforeRounding": 4.605850927692459e-56,
+    "endpointRounding": 2.1458421011040911e-78,
+    "growthExponent": 2,
+    "initialRadius": 1.151462683837589e-56,
+    "positiveBranchLowerBound": null,
+    "residualBound": 4.808552565876825e-64,
+    "weightedLipschitz": 0.5114330228492705
+   },
+   {
+    "certifiedOrdinaryRadius": 1.8423403834179503e-55,
+    "certifiedOrdinaryRadiusUpper": "682651014663176489913429/3705346855594118253554271520278013051304639509300498049262642688253220148477952",
+    "certifiedWeightedRadius": 1.8423403834179503e-55,
+    "endpointBeforeRounding": 1.8423403834179503e-55,
+    "endpointRounding": 1.3787460334013704e-78,
+    "growthExponent": 2,
+    "initialRadius": 4.605850927692459e-56,
+    "positiveBranchLowerBound": null,
+    "residualBound": 3.085241767097976e-64,
+    "weightedLipschitz": 0.5060481829880941
+   },
+   {
+    "certifiedOrdinaryRadius": 7.369361539965004e-55,
+    "certifiedOrdinaryRadiusUpper": "170662753811534718547783/231584178474632390847141970017375815706539969331281128078915168015826259279872",
+    "certifiedWeightedRadius": 7.369361539965004e-55,
+    "endpointBeforeRounding": 7.369361539965004e-55,
+    "endpointRounding": 1.8885205963257986e-78,
+    "growthExponent": 2,
+    "initialRadius": 1.8423403834179503e-55,
+    "positiveBranchLowerBound": null,
+    "residualBound": 1.5733004412193652e-64,
+    "weightedLipschitz": 0.5007345571155876
+   },
+   {
+    "certifiedOrdinaryRadius": 1.4738723081246527e-54,
+    "certifiedOrdinaryRadiusUpper": "682651015307115895078161/463168356949264781694283940034751631413079938662562256157830336031652518559744",
+    "certifiedWeightedRadius": 1.4738723081246527e-54,
+    "endpointBeforeRounding": 1.4738723081246527e-54,
+    "endpointRounding": 9.827421878991152e-79,
+    "growthExponent": 1,
+    "initialRadius": 7.369361539965004e-55,
+    "positiveBranchLowerBound": null,
+    "residualBound": 6.582597879598643e-65,
+    "weightedLipschitz": 0.49554306600894776
+   },
+   {
+    "certifiedOrdinaryRadius": 2.947744616307729e-54,
+    "certifiedOrdinaryRadiusUpper": "85331376915080732431393/28948022309329048855892746252171976963317496166410141009864396001978282409984",
+    "certifiedWeightedRadius": 2.947744616307729e-54,
+    "endpointBeforeRounding": 2.947744616307729e-54,
+    "endpointRounding": 2.158952548004364e-78,
+    "growthExponent": 1,
+    "initialRadius": 1.4738723081246527e-54,
+    "positiveBranchLowerBound": null,
+    "residualBound": 2.9211763217375315e-65,
+    "weightedLipschitz": 0.4906052166986378
+   },
+   {
+    "certifiedOrdinaryRadius": 5.895489232640028e-54,
+    "certifiedOrdinaryRadiusUpper": "341325507661745407636577/57896044618658097711785492504343953926634992332820282019728792003956564819968",
+    "certifiedWeightedRadius": 5.895489232640028e-54,
+    "endpointBeforeRounding": 5.895489232640028e-54,
+    "endpointRounding": 1.1003416076246602e-78,
+    "growthExponent": 1,
+    "initialRadius": 2.947744616307729e-54,
+    "positiveBranchLowerBound": null,
+    "residualBound": 1.228475900533392e-65,
+    "weightedLipschitz": 0.48628975751613973
+   },
+   {
+    "certifiedOrdinaryRadius": 1.1790978465293256e-53,
+    "certifiedOrdinaryRadiusUpper": "170662753831063776991843/14474011154664524427946373126085988481658748083205070504932198000989141204992",
+    "certifiedWeightedRadius": 1.1790978465293256e-53,
+    "endpointBeforeRounding": 1.1790978465293256e-53,
+    "endpointRounding": 1.0373911032601816e-78,
+    "growthExponent": 1,
+    "initialRadius": 5.895489232640028e-54,
+    "positiveBranchLowerBound": null,
+    "residualBound": 6.600560532693633e-66,
+    "weightedLipschitz": 0.4821079504758692
+   },
+   {
+    "certifiedOrdinaryRadius": 2.3581956930592455e-53,
+    "certifiedOrdinaryRadiusUpper": "682651015324427124467887/28948022309329048855892746252171976963317496166410141009864396001978282409984",
+    "certifiedWeightedRadius": 2.3581956930592455e-53,
+    "endpointBeforeRounding": 2.3581956930592455e-53,
+    "endpointRounding": 2.0377867212923502e-78,
+    "growthExponent": 1,
+    "initialRadius": 1.1790978465293256e-53,
+    "positiveBranchLowerBound": null,
+    "residualBound": 2.971126985413788e-66,
+    "weightedLipschitz": 0.47806579905947966
+   }
+  ],
+  "dimension": 48,
+  "id": "forced-vorticity-fourier-galerkin",
+  "local": {
+   "0/1": {
+    "certifiedRadius": 2.762229908559944e-60,
+    "steps": [
+     {
+      "certifiedOrdinaryRadius": 5.7696622644256074e-61,
+      "certifiedOrdinaryRadiusUpper": "1120854339974828615670729/1942668892225729070919461906823518906642406839052139521251812409738904285205208498176",
+      "certifiedWeightedRadius": 5.7696622644256074e-61,
+      "endpointBeforeRounding": 5.7696622644256074e-61,
+      "endpointRounding": 1.5114063307433319e-78,
+      "growthExponent": 2,
+      "initialRadius": 4.3180842775472226e-79,
+      "positiveBranchLowerBound": null,
+      "residualBound": 1.4424155661064018e-61,
+      "weightedLipschitz": 0.5576277197238978
+     },
+     {
+      "certifiedOrdinaryRadius": 2.762229908559944e-60,
+      "certifiedOrdinaryRadiusUpper": "670762264566865455766195/242833611528216133864932738352939863330300854881517440156476551217363035650651062272",
+      "certifiedWeightedRadius": 2.762229908559944e-60,
+      "endpointBeforeRounding": 2.762229908559944e-60,
+      "endpointRounding": 6.810075421748829e-79,
+      "growthExponent": 2,
+      "initialRadius": 5.7696622644256074e-61,
+      "positiveBranchLowerBound": null,
+      "residualBound": 1.135912506974253e-61,
+      "weightedLipschitz": 0.5512537873084877
+     }
+    ],
+    "time": "0"
+   },
+   "0/2": {
+    "certifiedRadius": 3.714191421040675e-73,
+    "steps": [
+     {
+      "certifiedOrdinaryRadius": 1.2884522772189409e-73,
+      "certifiedOrdinaryRadiusUpper": "137605868027121612645199/1067993517960455041197510853084776057301352261178326384973520803911109862890320275011481043468288",
+      "certifiedWeightedRadius": 1.2884522772189409e-73,
+      "endpointBeforeRounding": 1.2884320087316822e-73,
+      "endpointRounding": 2.026848725868311e-78,
+      "growthExponent": 1,
+      "initialRadius": 4.3180842775472226e-79,
+      "positiveBranchLowerBound": null,
+      "residualBound": 6.442116862815635e-74,
+      "weightedLipschitz": 0.27663026899716303
+     },
+     {
+      "certifiedOrdinaryRadius": 3.714191421040675e-73,
+      "certifiedOrdinaryRadiusUpper": "396673236213577254975853/1067993517960455041197510853084776057301352261178326384973520803911109862890320275011481043468288",
+      "certifiedWeightedRadius": 3.714191421040675e-73,
+      "endpointBeforeRounding": 3.7141777474592247e-73,
+      "endpointRounding": 1.3673581450571387e-78,
+      "growthExponent": 1,
+      "initialRadius": 1.2884522772189409e-73,
+      "positiveBranchLowerBound": null,
+      "residualBound": 5.6863659651067155e-74,
+      "weightedLipschitz": 0.2751228932854218
+     }
+    ],
+    "time": "0"
+   },
+   "1/1": {
+    "certifiedRadius": 8.92778081224212e-63,
+    "steps": [
+     {
+      "certifiedOrdinaryRadius": 1.9234210263507321e-63,
+      "certifiedOrdinaryRadiusUpper": "478280984901689797274253/248661618204893321077691124073410420050228075398673858720231988446579748506266687766528",
+      "certifiedWeightedRadius": 1.9234210263507321e-63,
+      "endpointBeforeRounding": 1.92342102635073e-63,
+      "endpointRounding": 2.1458421011040911e-78,
+      "growthExponent": 2,
+      "initialRadius": 0.0,
+      "positiveBranchLowerBound": null,
+      "residualBound": 4.808552565876825e-64,
+      "weightedLipschitz": 0.5114330228492705
+     },
+     {
+      "certifiedOrdinaryRadius": 8.92778081224212e-63,
+      "certifiedOrdinaryRadiusUpper": "277499552968840308873229/31082702275611665134711390509176302506278509424834232340028998555822468563283335970816",
+      "certifiedWeightedRadius": 8.92778081224212e-63,
+      "endpointBeforeRounding": 8.927780812242118e-63,
+      "endpointRounding": 1.3787460334013704e-78,
+      "growthExponent": 2,
+      "initialRadius": 1.9234210263507321e-63,
+      "positiveBranchLowerBound": null,
+      "residualBound": 3.085241767097976e-64,
+      "weightedLipschitz": 0.5060481829880941
+     }
+    ],
+    "time": "1/2"
+   },
+   "1/2": {
+    "certifiedRadius": 1.2291909645306982e-75,
+    "steps": [
+     {
+      "certifiedOrdinaryRadius": 4.3542263281594085e-76,
+      "certifiedOrdinaryRadiusUpper": "119047308651699242564211/273406340597876490546562778389702670669146178861651554553221325801244124899921990402939147127881728",
+      "certifiedWeightedRadius": 4.3542263281594085e-76,
+      "endpointBeforeRounding": 4.338839295478158e-76,
+      "endpointRounding": 1.538703268125074e-78,
+      "growthExponent": 1,
+      "initialRadius": 0.0,
+      "positiveBranchLowerBound": null,
+      "residualBound": 2.169419647739079e-76,
+      "weightedLipschitz": 0.2542274752197305
+     },
+     {
+      "certifiedOrdinaryRadius": 1.2291909645306982e-75,
+      "certifiedOrdinaryRadiusUpper": "168034301754156190384609/136703170298938245273281389194851335334573089430825777276610662900622062449960995201469573563940864",
+      "certifiedWeightedRadius": 1.2291909645306982e-75,
+      "endpointBeforeRounding": 1.2273185608984917e-75,
+      "endpointRounding": 1.8724036322064025e-78,
+      "growthExponent": 1,
+      "initialRadius": 4.3542263281594085e-76,
+      "positiveBranchLowerBound": null,
+      "residualBound": 1.78236647633305e-76,
+      "weightedLipschitz": 0.2529049022072032
+     }
+    ],
+    "time": "1/2"
+   }
+  },
+  "maxAlternateTaylorRMS": 3.2584966044593533e-46,
+  "maxDOP853RMS": 5.747791253100705e-16,
+  "radii": [
+   0.0,
+   5.7696622644256074e-61,
+   2.762229908559944e-60,
+   1.121894653585314e-59,
+   4.496947670792564e-59,
+   1.7990912114692914e-58,
+   7.196605743669613e-58,
+   2.87865534124296e-57,
+   1.151462683837589e-56,
+   4.605850927692459e-56,
+   1.8423403834179503e-55,
+   7.369361539965004e-55,
+   1.4738723081246527e-54,
+   2.947744616307729e-54,
+   5.895489232640028e-54,
+   1.1790978465293256e-53,
+   2.3581956930592455e-53
+  ],
+  "times": [
+   "0",
+   "1/16",
+   "1/8",
+   "3/16",
+   "1/4",
+   "5/16",
+   "3/8",
+   "7/16",
+   "1/2",
+   "9/16",
+   "5/8",
+   "11/16",
+   "3/4",
+   "13/16",
+   "7/8",
+   "15/16",
+   "1"
+  ]
+ },
+ "fractional-nonlinear-porous-ring": {
+  "certificates": [
+   {
+    "certifiedOrdinaryRadius": 2.178131868021541e-55,
+    "certifiedOrdinaryRadiusUpper": "807073406824296029987041/3705346855594118253554271520278013051304639509300498049262642688253220148477952",
+    "certifiedWeightedRadius": 2.178131868021541e-55,
+    "endpointBeforeRounding": 2.178131868021541e-55,
+    "endpointRounding": 8.594949227498124e-78,
+    "growthExponent": 1,
+    "initialRadius": 7.402430190080952e-78,
+    "positiveBranchLowerBound": 0.6955841518376992,
+    "residualBound": 1.0890659340107705e-55,
+    "weightedLipschitz": 0.31564572867500257
+   },
+   {
+    "certifiedOrdinaryRadius": 4.7435459935226e-55,
+    "certifiedOrdinaryRadiusUpper": "439412080786626102748761/926336713898529563388567880069503262826159877325124512315660672063305037119488",
+    "certifiedWeightedRadius": 4.7435459935226e-55,
+    "endpointBeforeRounding": 4.7435459935226e-55,
+    "endpointRounding": 8.402485718688782e-78,
+    "growthExponent": 1,
+    "initialRadius": 2.178131868021541e-55,
+    "positiveBranchLowerBound": 0.7010672422880253,
+    "residualBound": 1.9364112873975898e-56,
+    "weightedLipschitz": 0.31442146680077504
+   },
+   {
+    "certifiedOrdinaryRadius": 9.560890049605446e-55,
+    "certifiedOrdinaryRadiusUpper": "442830173524832940253025/463168356949264781694283940034751631413079938662562256157830336031652518559744",
+    "certifiedWeightedRadius": 9.560890049605446e-55,
+    "endpointBeforeRounding": 9.560890049605446e-55,
+    "endpointRounding": 7.927571427170429e-78,
+    "growthExponent": 1,
+    "initialRadius": 4.7435459935226e-55,
+    "positiveBranchLowerBound": 0.706341639563022,
+    "residualBound": 3.6899031280123197e-57,
+    "weightedLipschitz": 0.31323705534258156
+   },
+   {
+    "certifiedOrdinaryRadius": 1.9136754162292132e-54,
+    "certifiedOrdinaryRadiusUpper": "55397118641817821672133/28948022309329048855892746252171976963317496166410141009864396001978282409984",
+    "certifiedWeightedRadius": 1.9136754162292132e-54,
+    "endpointBeforeRounding": 1.9136754162292132e-54,
+    "endpointRounding": 8.558083501863931e-78,
+    "growthExponent": 1,
+    "initialRadius": 9.560890049605446e-55,
+    "positiveBranchLowerBound": 0.7114163756777651,
+    "residualBound": 7.487031540620094e-58,
+    "weightedLipschitz": 0.31209076462150515
+   },
+   {
+    "certifiedOrdinaryRadius": 3.827672422298437e-54,
+    "certifiedOrdinaryRadiusUpper": "886428373387989664406471/231584178474632390847141970017375815706539969331281128078915168015826259279872",
+    "certifiedWeightedRadius": 3.827672422298437e-54,
+    "endpointBeforeRounding": 3.827672422298437e-54,
+    "endpointRounding": 8.563562830161975e-78,
+    "growthExponent": 1,
+    "initialRadius": 1.9136754162292132e-54,
+    "positiveBranchLowerBound": 0.7163004175938549,
+    "residualBound": 1.607949200050288e-58,
+    "weightedLipschitz": 0.3109840630008586
+   },
+   {
+    "certifiedOrdinaryRadius": 7.655417570004283e-54,
+    "certifiedOrdinaryRadiusUpper": "443218397207427082823125/57896044618658097711785492504343953926634992332820282019728792003956564819968",
+    "certifiedWeightedRadius": 7.655417570004283e-54,
+    "endpointBeforeRounding": 7.655417570004283e-54,
+    "endpointRounding": 8.146249451095046e-78,
+    "growthExponent": 1,
+    "initialRadius": 3.827672422298437e-54,
+    "positiveBranchLowerBound": 0.7210026117131328,
+    "residualBound": 3.6362703704405587e-59,
+    "weightedLipschitz": 0.30992265929529317
+   },
+   {
+    "certifiedOrdinaryRadius": 1.5310852387089742e-53,
+    "certifiedOrdinaryRadiusUpper": "443218896476317794571727/28948022309329048855892746252171976963317496166410141009864396001978282409984",
+    "certifiedWeightedRadius": 1.5310852387089742e-53,
+    "endpointBeforeRounding": 1.5310852387089742e-53,
+    "endpointRounding": 8.134152308664113e-78,
+    "growthExponent": 1,
+    "initialRadius": 7.655417570004283e-54,
+    "positiveBranchLowerBound": 0.7255316364247534,
+    "residualBound": 8.623540589003376e-60,
+    "weightedLipschitz": 0.3089007425661417
+   },
+   {
+    "certifiedOrdinaryRadius": 3.062170905080973e-53,
+    "certifiedOrdinaryRadiusUpper": "443218958376311635397741/14474011154664524427946373126085988481658748083205070504932198000989141204992",
+    "certifiedWeightedRadius": 3.062170905080973e-53,
+    "endpointBeforeRounding": 3.062170905080973e-53,
+    "endpointRounding": 8.191219808543606e-78,
+    "growthExponent": 1,
+    "initialRadius": 1.5310852387089742e-53,
+    "positiveBranchLowerBound": 0.7298959624543584,
+    "residualBound": 2.1383151214747257e-60,
+    "weightedLipschitz": 0.3079164860277323
+   },
+   {
+    "certifiedOrdinaryRadius": 6.124341920818482e-53,
+    "certifiedOrdinaryRadiusUpper": "886437932769062579965077/14474011154664524427946373126085988481658748083205070504932198000989141204992",
+    "certifiedWeightedRadius": 6.124341920818482e-53,
+    "endpointBeforeRounding": 6.124341920818482e-53,
+    "endpointRounding": 8.311843834474991e-78,
+    "growthExponent": 1,
+    "initialRadius": 3.062170905080973e-53,
+    "positiveBranchLowerBound": 0.7341038205511615,
+    "residualBound": 5.532826781057162e-61,
+    "weightedLipschitz": 0.30696883762390165
+   },
+   {
+    "certifiedOrdinaryRadius": 1.224868387147555e-52,
+    "certifiedOrdinaryRadiusUpper": "886437934928482865565565/7237005577332262213973186563042994240829374041602535252466099000494570602496",
+    "certifiedWeightedRadius": 1.224868387147555e-52,
+    "endpointBeforeRounding": 1.224868387147555e-52,
+    "endpointRounding": 8.238569894005886e-78,
+    "growthExponent": 1,
+    "initialRadius": 6.124341920818482e-53,
+    "positiveBranchLowerBound": 0.7381631759235621,
+    "residualBound": 1.4919294054188796e-61,
+    "weightedLipschitz": 0.30605656320753416
+   },
+   {
+    "certifiedOrdinaryRadius": 2.4497367751328416e-52,
+    "certifiedOrdinaryRadiusUpper": "886437935231616284757061/3618502788666131106986593281521497120414687020801267626233049500247285301248",
+    "certifiedWeightedRadius": 2.4497367751328416e-52,
+    "endpointBeforeRounding": 2.4497367751328416e-52,
+    "endpointRounding": 8.298882387410801e-78,
+    "growthExponent": 1,
+    "initialRadius": 1.224868387147555e-52,
+    "positiveBranchLowerBound": 0.7420817087706258,
+    "residualBound": 4.188658084511772e-62,
+    "weightedLipschitz": 0.305178190203045
+   },
+   {
+    "certifiedOrdinaryRadius": 4.899473550510354e-52,
+    "certifiedOrdinaryRadiusUpper": "13850592738685677788925/28269553036454149273332760011886696253239742350009903329945699220681916416",
+    "certifiedWeightedRadius": 4.899473550510354e-52,
+    "endpointBeforeRounding": 4.899473550510354e-52,
+    "endpointRounding": 8.504506338273419e-78,
+    "growthExponent": 1,
+    "initialRadius": 2.4497367751328416e-52,
+    "positiveBranchLowerBound": 0.7458668002359276,
+    "residualBound": 1.223353865383025e-62,
+    "weightedLipschitz": 0.30433104716047177
+   },
+   {
+    "certifiedOrdinaryRadius": 9.798947101094967e-52,
+    "certifiedOrdinaryRadiusUpper": "443218967641300520126615/452312848583266388373324160190187140051835877600158453279131187530910662656",
+    "certifiedWeightedRadius": 9.798947101094967e-52,
+    "endpointBeforeRounding": 9.798947101094967e-52,
+    "endpointRounding": 7.842535545663136e-78,
+    "growthExponent": 1,
+    "initialRadius": 4.899473550510354e-52,
+    "positiveBranchLowerBound": 0.7495255230766011,
+    "residualBound": 3.7129509934722697e-63,
+    "weightedLipschitz": 0.3035135460729955
+   },
+   {
+    "certifiedOrdinaryRadius": 1.9597894202213323e-51,
+    "certifiedOrdinaryRadiusUpper": "443218967641829452908645/226156424291633194186662080095093570025917938800079226639565593765455331328",
+    "certifiedWeightedRadius": 1.9597894202213323e-51,
+    "endpointBeforeRounding": 1.9597894202213323e-51,
+    "endpointRounding": 8.317406671629323e-78,
+    "growthExponent": 1,
+    "initialRadius": 9.798947101094967e-52,
+    "positiveBranchLowerBound": 0.75306463663907,
+    "residualBound": 1.1693958809403244e-63,
+    "weightedLipschitz": 0.30272399205941986
+   },
+   {
+    "certifiedOrdinaryRadius": 3.919578840443428e-51,
+    "certifiedOrdinaryRadiusUpper": "55402370955239466368549/14134776518227074636666380005943348126619871175004951664972849610340958208",
+    "certifiedWeightedRadius": 3.919578840443428e-51,
+    "endpointBeforeRounding": 3.919578840443428e-51,
+    "endpointRounding": 8.25298657048842e-78,
+    "growthExponent": 1,
+    "initialRadius": 1.9597894202213323e-51,
+    "positiveBranchLowerBound": 0.7564905850692353,
+    "residualBound": 3.814971872569625e-64,
+    "weightedLipschitz": 0.3019607463713435
+   },
+   {
+    "certifiedOrdinaryRadius": 7.839157680887112e-51,
+    "certifiedOrdinaryRadiusUpper": "221609483820965138606489/28269553036454149273332760011886696253239742350009903329945699220681916416",
+    "certifiedWeightedRadius": 7.839157680887112e-51,
+    "endpointBeforeRounding": 7.839157680887112e-51,
+    "endpointRounding": 8.10601043004738e-78,
+    "growthExponent": 1,
+    "initialRadius": 3.919578840443428e-51,
+    "positiveBranchLowerBound": 0.7598094987039816,
+    "residualBound": 1.286389686366109e-64,
+    "weightedLipschitz": 0.3012222223958482
+   }
+  ],
+  "dimension": 48,
+  "id": "fractional-nonlinear-porous-ring",
+  "local": {
+   "0/1": {
+    "certifiedRadius": 4.7435459935226e-55,
+    "steps": [
+     {
+      "certifiedOrdinaryRadius": 2.178131868021541e-55,
+      "certifiedOrdinaryRadiusUpper": "807073406824296029987041/3705346855594118253554271520278013051304639509300498049262642688253220148477952",
+      "certifiedWeightedRadius": 2.178131868021541e-55,
+      "endpointBeforeRounding": 2.178131868021541e-55,
+      "endpointRounding": 8.594949227498124e-78,
+      "growthExponent": 1,
+      "initialRadius": 7.402430190080952e-78,
+      "positiveBranchLowerBound": 0.6955841518376992,
+      "residualBound": 1.0890659340107705e-55,
+      "weightedLipschitz": 0.31564572867500257
+     },
+     {
+      "certifiedOrdinaryRadius": 4.7435459935226e-55,
+      "certifiedOrdinaryRadiusUpper": "439412080786626102748761/926336713898529563388567880069503262826159877325124512315660672063305037119488",
+      "certifiedWeightedRadius": 4.7435459935226e-55,
+      "endpointBeforeRounding": 4.7435459935226e-55,
+      "endpointRounding": 8.402485718688782e-78,
+      "growthExponent": 1,
+      "initialRadius": 2.178131868021541e-55,
+      "positiveBranchLowerBound": 0.7010672422880253,
+      "residualBound": 1.9364112873975898e-56,
+      "weightedLipschitz": 0.31442146680077504
+     }
+    ],
+    "time": "0"
+   },
+   "0/2": {
+    "certifiedRadius": 2.3479561211596437e-67,
+    "steps": [
+     {
+      "certifiedOrdinaryRadius": 9.710071033242509e-68,
+      "certifiedOrdinaryRadiusUpper": "791190561099134570203005/8148143905337944345073782753637512644205873574663745002544561797417525199053346824733589504",
+      "certifiedWeightedRadius": 9.710071033242509e-68,
+      "endpointBeforeRounding": 9.710071032388727e-68,
+      "endpointRounding": 8.537805640829883e-78,
+      "growthExponent": 1,
+      "initialRadius": 7.402430190080952e-78,
+      "positiveBranchLowerBound": 0.69835235011525,
+      "residualBound": 4.855035515454121e-68,
+      "weightedLipschitz": 0.15748036514484048
+     },
+     {
+      "certifiedOrdinaryRadius": 2.3479561211596437e-67,
+      "certifiedOrdinaryRadiusUpper": "478287108965696753223381/2037035976334486086268445688409378161051468393665936250636140449354381299763336706183397376",
+      "certifiedWeightedRadius": 2.3479561211596437e-67,
+      "endpointBeforeRounding": 2.347956121075021e-67,
+      "endpointRounding": 8.462236051632147e-78,
+      "growthExponent": 1,
+      "initialRadius": 9.710071033242509e-68,
+      "positiveBranchLowerBound": 0.7010672432701112,
+      "residualBound": 2.0297095721325985e-68,
+      "weightedLipschitz": 0.1571814805257972
+     }
+    ],
+    "time": "0"
+   },
+   "1/1": {
+    "certifiedRadius": 2.511516593506641e-60,
+    "steps": [
+     {
+      "certifiedOrdinaryRadius": 1.1065653562114324e-60,
+      "certifiedOrdinaryRadiusUpper": "268711261840829078755145/242833611528216133864932738352939863330300854881517440156476551217363035650651062272",
+      "certifiedWeightedRadius": 1.1065653562114324e-60,
+      "endpointBeforeRounding": 1.1065653562114324e-60,
+      "endpointRounding": 8.311843834474991e-78,
+      "growthExponent": 1,
+      "initialRadius": 0.0,
+      "positiveBranchLowerBound": 0.7341038205511615,
+      "residualBound": 5.532826781057162e-61,
+      "weightedLipschitz": 0.30696883762390165
+     },
+     {
+      "certifiedOrdinaryRadius": 2.511516593506641e-60,
+      "certifiedOrdinaryRadiusUpper": "609880644814260296882443/242833611528216133864932738352939863330300854881517440156476551217363035650651062272",
+      "certifiedWeightedRadius": 2.511516593506641e-60,
+      "endpointBeforeRounding": 2.511516593506641e-60,
+      "endpointRounding": 8.238569894005886e-78,
+      "growthExponent": 1,
+      "initialRadius": 1.1065653562114324e-60,
+      "positiveBranchLowerBound": 0.7381631759235621,
+      "residualBound": 1.4919294054188796e-61,
+      "weightedLipschitz": 0.30605656320753416
+     }
+    ],
+    "time": "1/2"
+   },
+   "1/2": {
+    "certifiedRadius": 1.2483704379012327e-72,
+    "steps": [
+     {
+      "certifiedOrdinaryRadius": 4.960195999300085e-73,
+      "certifiedOrdinaryRadiusUpper": "132436429376646808271087/266998379490113760299377713271194014325338065294581596243380200977777465722580068752870260867072",
+      "certifiedWeightedRadius": 4.960195999300085e-73,
+      "endpointBeforeRounding": 4.960109887081906e-73,
+      "endpointRounding": 8.611221817821598e-78,
+      "growthExponent": 1,
+      "initialRadius": 0.0,
+      "positiveBranchLowerBound": 0.736151574355083,
+      "residualBound": 2.480054943540953e-73,
+      "weightedLipschitz": 0.15325055930919396
+     },
+     {
+      "certifiedOrdinaryRadius": 1.2483704379012327e-72,
+      "certifiedOrdinaryRadiusUpper": "666625767845985705358447/533996758980227520598755426542388028650676130589163192486760401955554931445160137505740521734144",
+      "certifiedWeightedRadius": 1.2483704379012327e-72,
+      "endpointBeforeRounding": 1.248362096398121e-72,
+      "endpointRounding": 8.341503111870477e-78,
+      "growthExponent": 1,
+      "initialRadius": 4.960195999300085e-73,
+      "positiveBranchLowerBound": 0.7381631760472703,
+      "residualBound": 1.2816144826905199e-73,
+      "weightedLipschitz": 0.15302483622337476
+     }
+    ],
+    "time": "1/2"
+   }
+  },
+  "maxAlternateTaylorRMS": 1.6494739518202441e-41,
+  "maxDOP853RMS": 4.535789014954345e-14,
+  "radii": [
+   0.0,
+   2.178131868021541e-55,
+   4.7435459935226e-55,
+   9.560890049605446e-55,
+   1.9136754162292132e-54,
+   3.827672422298437e-54,
+   7.655417570004283e-54,
+   1.5310852387089742e-53,
+   3.062170905080973e-53,
+   6.124341920818482e-53,
+   1.224868387147555e-52,
+   2.4497367751328416e-52,
+   4.899473550510354e-52,
+   9.798947101094967e-52,
+   1.9597894202213323e-51,
+   3.919578840443428e-51,
+   7.839157680887112e-51
+  ],
+  "times": [
+   "0",
+   "1/16",
+   "1/8",
+   "3/16",
+   "1/4",
+   "5/16",
+   "3/8",
+   "7/16",
+   "1/2",
+   "9/16",
+   "5/8",
+   "11/16",
+   "3/4",
+   "13/16",
+   "7/8",
+   "15/16",
+   "1"
+  ]
+ },
+ "planar-four-velocity-broadwell": {
+  "certificates": [
+   {
+    "certifiedOrdinaryRadius": 1.0150574636927982e-69,
+    "certifiedOrdinaryRadiusUpper": "1058666788653601942162375/1042962419883256876169444192465601618458351817556959360325703910069443225478828393565899456512",
+    "certifiedWeightedRadius": 1.0150574636927982e-69,
+    "endpointBeforeRounding": 1.0150574593793258e-69,
+    "endpointRounding": 4.313472386711645e-78,
+    "growthExponent": 1,
+    "initialRadius": 4.11246121671164e-78,
+    "positiveBranchLowerBound": 0.4425612540471196,
+    "residualBound": 5.0752872557720165e-70,
+    "weightedLipschitz": 0.17389858191809662
+   },
+   {
+    "certifiedOrdinaryRadius": 2.521256399497289e-69,
+    "certifiedOrdinaryRadiusUpper": "657393918891460042237823/260740604970814219042361048116400404614587954389239840081425977517360806369707098391474864128",
+    "certifiedWeightedRadius": 2.521256399497289e-69,
+    "endpointBeforeRounding": 2.5212563951923904e-69,
+    "endpointRounding": 4.304899065810071e-78,
+    "growthExponent": 1,
+    "initialRadius": 1.0150574636927982e-69,
+    "positiveBranchLowerBound": 0.4464285714285714,
+    "residualBound": 2.4557073390339688e-70,
+    "weightedLipschitz": 0.17378726847462758
+   },
+   {
+    "certifiedOrdinaryRadius": 5.282578720829125e-69,
+    "certifiedOrdinaryRadiusUpper": "688691385737468014693585/130370302485407109521180524058200202307293977194619920040712988758680403184853549195737432064",
+    "certifiedWeightedRadius": 5.282578720829125e-69,
+    "endpointBeforeRounding": 5.282578716514407e-69,
+    "endpointRounding": 4.314718637594398e-78,
+    "growthExponent": 1,
+    "initialRadius": 2.521256399497289e-69,
+    "positiveBranchLowerBound": 0.4501820190880565,
+    "residualBound": 1.2003295875991411e-70,
+    "weightedLipschitz": 0.173673593470896
+   },
+   {
+    "certifiedOrdinaryRadius": 1.0683817099760728e-68,
+    "certifiedOrdinaryRadiusUpper": "174106558374321377766513/16296287810675888690147565507275025288411747149327490005089123594835050398106693649467179008",
+    "certifiedWeightedRadius": 1.0683817099760728e-68,
+    "endpointBeforeRounding": 1.0683817095562146e-68,
+    "endpointRounding": 4.1985831808435434e-78,
+    "growthExponent": 1,
+    "initialRadius": 5.282578720829125e-69,
+    "positiveBranchLowerBound": 0.4538394787090035,
+    "residualBound": 5.932982695194721e-71,
+    "weightedLipschitz": 0.17355711458139866
+   },
+   {
+    "certifiedOrdinaryRadius": 2.142709339588618e-68,
+    "certifiedOrdinaryRadiusUpper": "698364161851187611592233/32592575621351777380295131014550050576823494298654980010178247189670100796213387298934358016",
+    "certifiedWeightedRadius": 2.142709339588618e-68,
+    "endpointBeforeRounding": 2.1427093391572988e-68,
+    "endpointRounding": 4.3131933265538045e-78,
+    "growthExponent": 1,
+    "initialRadius": 1.0683817099760728e-68,
+    "positiveBranchLowerBound": 0.45741571187904384,
+    "residualBound": 2.972959602576578e-71,
+    "weightedLipschitz": 0.17343818656131768
+   },
+   {
+    "certifiedOrdinaryRadius": 4.288426678032192e-68,
+    "certifiedOrdinaryRadiusUpper": "698854354001933033306897/16296287810675888690147565507275025288411747149327490005089123594835050398106693649467179008",
+    "certifiedWeightedRadius": 4.288426678032192e-68,
+    "endpointBeforeRounding": 4.288426677600516e-68,
+    "endpointRounding": 4.316762170141862e-78,
+    "growthExponent": 1,
+    "initialRadius": 2.142709339588618e-68,
+    "positiveBranchLowerBound": 0.46092277503781715,
+    "residualBound": 1.5039992116397588e-71,
+    "weightedLipschitz": 0.17331715245829613
+   },
+   {
+    "certifiedOrdinaryRadius": 8.578388737253713e-68,
+    "certifiedOrdinaryRadiusUpper": "698979459070735054710317/8148143905337944345073782753637512644205873574663745002544561797417525199053346824733589504",
+    "certifiedWeightedRadius": 8.578388737253713e-68,
+    "endpointBeforeRounding": 8.578388736823747e-68,
+    "endpointRounding": 4.2996674601751544e-78,
+    "growthExponent": 1,
+    "initialRadius": 4.288426678032192e-68,
+    "positiveBranchLowerBound": 0.46437038687199284,
+    "residualBound": 7.676903796811592e-72,
+    "weightedLipschitz": 0.1731943782608314
+   },
+   {
+    "certifiedOrdinaryRadius": 1.715756777385319e-67,
+    "certifiedOrdinaryRadiusUpper": "349505828217361458356361/2037035976334486086268445688409378161051468393665936250636140449354381299763336706183397376",
+    "certifiedWeightedRadius": 1.715756777385319e-67,
+    "endpointBeforeRounding": 1.715756777342322e-67,
+    "endpointRounding": 4.2997032442067676e-78,
+    "growthExponent": 1,
+    "initialRadius": 8.578388737253713e-68,
+    "positiveBranchLowerBound": 0.4677662531477894,
+    "residualBound": 3.9514945789640207e-72,
+    "weightedLipschitz": 0.1730702027448573
+   },
+   {
+    "certifiedOrdinaryRadius": 3.43155455441113e-67,
+    "certifiedOrdinaryRadiusUpper": "87377501026124102168153/254629497041810760783555711051172270131433549208242031329517556169297662470417088272924672",
+    "certifiedWeightedRadius": 3.43155455441113e-67,
+    "endpointBeforeRounding": 3.431554554368001e-67,
+    "endpointRounding": 4.3128969555686973e-78,
+    "growthExponent": 1,
+    "initialRadius": 1.715756777385319e-67,
+    "positiveBranchLowerBound": 0.4711163534991557,
+    "residualBound": 2.0499798681520664e-72,
+    "weightedLipschitz": 0.17294493950501894
+   },
+   {
+    "certifiedOrdinaryRadius": 6.86313053657179e-67,
+    "certifiedOrdinaryRadiusUpper": "349511095331913529719677/509258994083621521567111422102344540262867098416484062659035112338595324940834176545849344",
+    "certifiedWeightedRadius": 6.86313053657179e-67,
+    "endpointBeforeRounding": 6.863130536528749e-67,
+    "endpointRounding": 4.304033568672656e-78,
+    "growthExponent": 1,
+    "initialRadius": 3.43155455441113e-67,
+    "positiveBranchLowerBound": 0.4744251942513508,
+    "residualBound": 1.0713853244917454e-72,
+    "weightedLipschitz": 0.1728188788368968
+   },
+   {
+    "certifiedOrdinaryRadius": 1.372627235019356e-66,
+    "certifiedOrdinaryRadiusUpper": "699022764957739958346475/509258994083621521567111422102344540262867098416484062659035112338595324940834176545849344",
+    "certifiedWeightedRadius": 1.372627235019356e-66,
+    "endpointBeforeRounding": 1.3726272350150426e-66,
+    "endpointRounding": 4.313309444978544e-78,
+    "growthExponent": 1,
+    "initialRadius": 6.86313053657179e-67,
+    "positiveBranchLowerBound": 0.4776960309555522,
+    "residualBound": 5.6385034233973487e-73,
+    "weightedLipschitz": 0.1726922914759781
+   },
+   {
+    "certifiedOrdinaryRadius": 2.745255067448532e-66,
+    "certifiedOrdinaryRadiusUpper": "349511458537950969866899/127314748520905380391777855525586135065716774604121015664758778084648831235208544136462336",
+    "certifiedWeightedRadius": 2.745255067448532e-66,
+    "endpointBeforeRounding": 2.7452550674442606e-66,
+    "endpointRounding": 4.271236321595518e-78,
+    "growthExponent": 1,
+    "initialRadius": 1.372627235019356e-66,
+    "positiveBranchLowerBound": 0.4809310639398391,
+    "residualBound": 2.9870277435621103e-73,
+    "weightedLipschitz": 0.17256542524785948
+   },
+   {
+    "certifiedOrdinaryRadius": 5.490510453365675e-66,
+    "certifiedOrdinaryRadiusUpper": "699022957621653083285543/127314748520905380391777855525586135065716774604121015664758778084648831235208544136462336",
+    "certifiedWeightedRadius": 5.490510453365675e-66,
+    "endpointBeforeRounding": 5.490510453361373e-66,
+    "endpointRounding": 4.301796015793691e-78,
+    "growthExponent": 1,
+    "initialRadius": 2.745255067448532e-66,
+    "positiveBranchLowerBound": 0.48198093639800765,
+    "residualBound": 1.5923215468951027e-73,
+    "weightedLipschitz": 0.17243857892128867
+   },
+   {
+    "certifiedOrdinaryRadius": 1.09810210793094e-65,
+    "certifiedOrdinaryRadiusUpper": "21844467768984955514539/1989292945639146568621528992587283360401824603189390869761855907572637988050133502132224",
+    "certifiedWeightedRadius": 1.09810210793094e-65,
+    "endpointBeforeRounding": 1.098102107930513e-65,
+    "endpointRounding": 4.2700427957409493e-78,
+    "growthExponent": 1,
+    "initialRadius": 5.490510453365675e-66,
+    "positiveBranchLowerBound": 0.48297176577271617,
+    "residualBound": 8.628688978373537e-74,
+    "weightedLipschitz": 0.17231191009832036
+   },
+   {
+    "certifiedOrdinaryRadius": 2.1962042253224866e-65,
+    "certifiedOrdinaryRadiusUpper": "699022971618705492635799/31828687130226345097944463881396533766429193651030253916189694521162207808802136034115584",
+    "certifiedWeightedRadius": 2.1962042253224866e-65,
+    "endpointBeforeRounding": 2.196204225322057e-65,
+    "endpointRounding": 4.298026912305548e-78,
+    "growthExponent": 1,
+    "initialRadius": 1.09810210793094e-65,
+    "positiveBranchLowerBound": 0.4840768639675017,
+    "residualBound": 4.730088462802502e-74,
+    "weightedLipschitz": 0.17218558984034008
+   },
+   {
+    "certifiedOrdinaryRadius": 4.39240845586703e-65,
+    "certifiedOrdinaryRadiusUpper": "349511486224880770823979/7957171782556586274486115970349133441607298412757563479047423630290551952200534008528896",
+    "certifiedWeightedRadius": 4.39240845586703e-65,
+    "endpointBeforeRounding": 4.3924084558666e-65,
+    "endpointRounding": 4.304477656571173e-78,
+    "growthExponent": 1,
+    "initialRadius": 2.1962042253224866e-65,
+    "positiveBranchLowerBound": 0.4852865690673941,
+    "residualBound": 2.610813140598284e-74,
+    "weightedLipschitz": 0.172059801859736
+   }
+  ],
+  "dimension": 192,
+  "id": "planar-four-velocity-broadwell",
+  "local": {
+   "0/1": {
+    "certifiedRadius": 2.521256399497289e-69,
+    "steps": [
+     {
+      "certifiedOrdinaryRadius": 1.0150574636927982e-69,
+      "certifiedOrdinaryRadiusUpper": "1058666788653601942162375/1042962419883256876169444192465601618458351817556959360325703910069443225478828393565899456512",
+      "certifiedWeightedRadius": 1.0150574636927982e-69,
+      "endpointBeforeRounding": 1.0150574593793258e-69,
+      "endpointRounding": 4.313472386711645e-78,
+      "growthExponent": 1,
+      "initialRadius": 4.11246121671164e-78,
+      "positiveBranchLowerBound": 0.4425612540471196,
+      "residualBound": 5.0752872557720165e-70,
+      "weightedLipschitz": 0.17389858191809662
+     },
+     {
+      "certifiedOrdinaryRadius": 2.521256399497289e-69,
+      "certifiedOrdinaryRadiusUpper": "657393918891460042237823/260740604970814219042361048116400404614587954389239840081425977517360806369707098391474864128",
+      "certifiedWeightedRadius": 2.521256399497289e-69,
+      "endpointBeforeRounding": 2.5212563951923904e-69,
+      "endpointRounding": 4.304899065810071e-78,
+      "growthExponent": 1,
+      "initialRadius": 1.0150574636927982e-69,
+      "positiveBranchLowerBound": 0.4464285714285714,
+      "residualBound": 2.4557073390339688e-70,
+      "weightedLipschitz": 0.17378726847462758
+     }
+    ],
+    "time": "0"
+   },
+   "0/2": {
+    "certifiedRadius": 3.053378876596926e-77,
+    "steps": [
+     {
+      "certifiedOrdinaryRadius": 1.2901903763713711e-77,
+      "certifiedOrdinaryRadiusUpper": "903030347464431458957851/69992023193056381579920071267763883691301421788582797965624659405118495974380029543152421664737722368",
+      "certifiedWeightedRadius": 1.2901903763713711e-77,
+      "endpointBeforeRounding": 8.613405837455596e-78,
+      "endpointRounding": 4.2884979262581145e-78,
+      "growthExponent": 1,
+      "initialRadius": 4.11246121671164e-78,
+      "positiveBranchLowerBound": 0.4445103983454205,
+      "residualBound": 1.942417020161578e-79,
+      "weightedLipschitz": 0.08691945836161637
+     },
+     {
+      "certifiedOrdinaryRadius": 3.053378876596926e-77,
+      "certifiedOrdinaryRadiusUpper": "33392525804368825815369/1093625362391505962186251113558810682676584715446606218212885303204976499599687961611756588511526912",
+      "certifiedWeightedRadius": 3.053378876596926e-77,
+      "endpointBeforeRounding": 2.6253248700671557e-77,
+      "endpointRounding": 4.280540065297704e-78,
+      "growthExponent": 1,
+      "initialRadius": 1.2901903763713711e-77,
+      "positiveBranchLowerBound": 0.44642857142857145,
+      "residualBound": 2.2472058662206735e-79,
+      "weightedLipschitz": 0.08689154839144782
+     }
+    ],
+    "time": "0"
+   },
+   "1/1": {
+    "certifiedRadius": 1.0342703051419237e-71,
+    "steps": [
+     {
+      "certifiedOrdinaryRadius": 4.0999640492010884e-72,
+      "certifiedOrdinaryRadiusUpper": "273670939276103925837781/66749594872528440074844428317798503581334516323645399060845050244444366430645017188217565216768",
+      "certifiedWeightedRadius": 4.0999640492010884e-72,
+      "endpointBeforeRounding": 4.099959736304133e-72,
+      "endpointRounding": 4.3128969555686973e-78,
+      "growthExponent": 1,
+      "initialRadius": 0.0,
+      "positiveBranchLowerBound": 0.4711163534991557,
+      "residualBound": 2.0499798681520664e-72,
+      "weightedLipschitz": 0.17294493950501894
+     },
+     {
+      "certifiedOrdinaryRadius": 1.0342703051419237e-71,
+      "certifiedOrdinaryRadiusUpper": "345185619284548866293393/33374797436264220037422214158899251790667258161822699530422525122222183215322508594108782608384",
+      "certifiedWeightedRadius": 1.0342703051419237e-71,
+      "endpointBeforeRounding": 1.0342698747385669e-71,
+      "endpointRounding": 4.304033568672656e-78,
+      "growthExponent": 1,
+      "initialRadius": 4.0999640492010884e-72,
+      "positiveBranchLowerBound": 0.4744251942513508,
+      "residualBound": 1.0713853244917454e-72,
+      "weightedLipschitz": 0.1728188788368968
+     }
+    ],
+    "time": "1/4"
+   },
+   "1/2": {
+    "certifiedRadius": 1.3866039322088369e-77,
+    "steps": [
+     {
+      "certifiedOrdinaryRadius": 4.635508531794466e-78,
+      "certifiedOrdinaryRadiusUpper": "648897241337937871410987/139984046386112763159840142535527767382602843577165595931249318810236991948760059086304843329475444736",
+      "certifiedWeightedRadius": 4.635508531794466e-78,
+      "endpointBeforeRounding": 3.249757837298988e-79,
+      "endpointRounding": 4.3105327480645665e-78,
+      "growthExponent": 1,
+      "initialRadius": 0.0,
+      "positiveBranchLowerBound": 0.4727757009539636,
+      "residualBound": 1.624878918649494e-79,
+      "weightedLipschitz": 0.08644018177351447
+     },
+     {
+      "certifiedOrdinaryRadius": 1.3866039322088369e-77,
+      "certifiedOrdinaryRadiusUpper": "970512145827440971929447/69992023193056381579920071267763883691301421788582797965624659405118495974380029543152421664737722368",
+      "certifiedWeightedRadius": 1.3866039322088369e-77,
+      "endpointBeforeRounding": 9.582666370524656e-78,
+      "endpointRounding": 4.2833729515637125e-78,
+      "growthExponent": 1,
+      "initialRadius": 4.635508531794466e-78,
+      "positiveBranchLowerBound": 0.4744251942513508,
+      "residualBound": 1.5582465346786358e-79,
+      "weightedLipschitz": 0.08640868489980288
+     }
+    ],
+    "time": "1/4"
+   }
+  },
+  "maxAlternateTaylorRMS": 3.931826233908742e-54,
+  "maxDOP853RMS": 2.1593970496992396e-14,
+  "radii": [
+   0.0,
+   1.0150574636927982e-69,
+   2.521256399497289e-69,
+   5.282578720829125e-69,
+   1.0683817099760728e-68,
+   2.142709339588618e-68,
+   4.288426678032192e-68,
+   8.578388737253713e-68,
+   1.715756777385319e-67,
+   3.43155455441113e-67,
+   6.86313053657179e-67,
+   1.372627235019356e-66,
+   2.745255067448532e-66,
+   5.490510453365675e-66,
+   1.09810210793094e-65,
+   2.1962042253224866e-65,
+   4.39240845586703e-65
+  ],
+  "times": [
+   "0",
+   "1/32",
+   "1/16",
+   "3/32",
+   "1/8",
+   "5/32",
+   "3/16",
+   "7/32",
+   "1/4",
+   "9/32",
+   "5/16",
+   "11/32",
+   "3/8",
+   "13/32",
+   "7/16",
+   "15/32",
+   "1/2"
+  ]
+ }
+}

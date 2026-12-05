@@ -1,0 +1,7 @@
+{
+ "driven-kinetic-fokker-planck-truth.json.gz": "b929764271ca0da50b34737de0afd5f90f5b579ed5fc506410391c29e17b679b",
+ "forced-nonlinear-thermoelastic-truth.json.gz": "b1b19dd5ea021902fc955e05d5701219d3b6a6919ce27c48e5a183e6ce05f41d",
+ "forced-vorticity-fourier-galerkin-truth.json.gz": "434b115a4824009f63b7afe50ffdb95fd1a49aa7bcf8655fc82a754772439b19",
+ "fractional-nonlinear-porous-ring-truth.json.gz": "7d72daca6654d3dce10bffa46f75cb5ba19f1cb0941b4a06c37aea1df52de0b3",
+ "planar-four-velocity-broadwell-truth.json.gz": "b59853ef00fc90cc745ed2780257fdec956948928a0f48f6358f794238f12c44"
+}

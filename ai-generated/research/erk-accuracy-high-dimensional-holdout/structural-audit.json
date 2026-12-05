@@ -1,0 +1,68 @@
+{
+ "fullOldPolynomialReplay": {
+  "id": "allen-cahn-periodic",
+  "signature": "3c873d1da7b91756d459a1eb"
+ },
+ "inputs": {
+  "analytic-census.json.gz": "e2b713b5818dcb3a8b2f640a82bfc42dec2362f081f26d3b637e31c5dcf7c30e",
+  "census-increment.json": "38df22a6401337bd662fa2d656fed405a8951761092c64d6779f012f35099e61",
+  "census-results.json.gz": "be014e2566a8ce331d2236e8d3d601ee924a994db5d0ddee5ba0c5270118d7fa",
+  "structural-audit.json": "56d4734c81bf4535d66c40026ac9f1b51ea118c31c4ec6ce03b56db0d3f8e747"
+ },
+ "newCount": 249,
+ "newSignatureCount": 5,
+ "priorConservativeCount": 244,
+ "rows": [
+  {
+   "coordinateReplay": true,
+   "degree": 2,
+   "dimension": 48,
+   "id": "fractional-nonlinear-porous-ring",
+   "kind": "polynomial",
+   "oldCollisions": [],
+   "scientificDistinction": "Dense distance-weighted difference of squared states; not the previous local porous/Richards, graph logarithmic-mean, or linear heat kernels.",
+   "signature": "8fda412833fb5fa76e528110"
+  },
+  {
+   "coordinateReplay": true,
+   "degree": 2,
+   "dimension": 96,
+   "id": "forced-nonlinear-thermoelastic",
+   "kind": "polynomial",
+   "oldCollisions": [],
+   "scientificDistinction": "Nonlinear mechanical work exchanged with the thermal variable and wave/diffusion dynamics together; not Cattaneo heat flux or a reduced single-mode oscillator.",
+   "signature": "5f71658f66a7ba20d2d7b8b9"
+  },
+  {
+   "coordinateReplay": true,
+   "degree": 2,
+   "dimension": 192,
+   "id": "planar-four-velocity-broadwell",
+   "kind": "polynomial",
+   "oldCollisions": [],
+   "scientificDistinction": "Two-dimensional discrete velocity streaming and reversible opposite-pair collisions; not one reaction network or a compartment cascade.",
+   "signature": "65e963b9a156fef0eeed5382"
+  },
+  {
+   "coordinateReplay": true,
+   "degree": 2,
+   "dimension": 72,
+   "id": "driven-kinetic-fokker-planck",
+   "kind": "polynomial",
+   "oldCollisions": [],
+   "scientificDistinction": "Phase-space x/velocity transport with velocity diffusion and explicitly driven drift; not OU moment closure or different dimension of the four-velocity collision law.",
+   "signature": "ee1d2018218407182b0d2165"
+  },
+  {
+   "coordinateReplay": true,
+   "degree": 2,
+   "dimension": 48,
+   "id": "forced-vorticity-fourier-galerkin",
+   "kind": "polynomial",
+   "oldCollisions": [],
+   "scientificDistinction": "Nonlocal inverse-Laplacian velocity and dealiased quadratic Fourier convolution; not Burgers, KdV or point-vortex particle dynamics.",
+   "signature": "3fa9ebd27b4dd6b3a769fa78"
+  }
+ ],
+ "scope": "Coordinate support, known lineages, frozen ledger; no inequivalence under arbitrary nonlinear conjugacy."
+}

@@ -1,0 +1,8 @@
+{
+ "generic_nonterminal_chain_residual": "-(25*v**2 - 14*v + 2)/(2*(5*v**2 - 4*v + 1))",
+ "linear_rate_obstruction": "delta6*M >= K > 0",
+ "nonterminal_clock": "c6=1 eventually on any near6 sequence in C2 class",
+ "quadrature_limit": "1/180",
+ "scope": "exact5, b2=0, C2 except stage2; no D1 or node distinctness needed",
+ "support_checks": "passed"
+}

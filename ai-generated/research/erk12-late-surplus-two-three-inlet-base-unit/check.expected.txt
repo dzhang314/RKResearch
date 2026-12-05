@@ -1,0 +1,17 @@
+primitive projection bidegrees in z and r,t,x: (135,85), (81,85), (175,85); alternate nonvertical factors excluded at the simple 1009 place
+primitive twisted-cubic Chow section: no tenth clock, degrees (21,15,18); 5,044 terms, irreducible over Q; probe 442 mod 1009
+minor content apart from the numerical scale: [('r - 2', 2), ('t', 1), ('z - 2', 2), ('z - r', 2)]
+scale-marker pencil: primitive degrees (30,21,48); 21037 terms; generic probe 576 mod 1009
+sign -1 centre 0 surviving (v(r-centre),v(t),leading r residue,t degree) [('-1', '1', 32770, 5)]
+exact centre test: nonzero univariate extremal power 170 unit residue 26875
+sign -1 centre 3/2*z surviving (v(r-centre),v(t),leading r residue,t degree) [('0', '1', 32768, 5)]
+exact centre test: nonzero univariate extremal power 165 unit residue 33970
+sign -1 centre 3/2*z - 1/2 surviving (v(r-centre),v(t),leading r residue,t degree) []
+sign 1 centre 0 surviving (v(r-centre),v(t),leading r residue,t degree) [('0', '-3/5', 32771, 25), ('0', '-1/2', 32771, 12), ('1', '-1', 2, 6)]
+exact centre test: nonzero univariate extremal power 35 unit residue 6090
+sign 1 centre 5/2 surviving (v(r-centre),v(t),leading r residue,t degree) [('1', '-1/2', 59392, 4)]
+exact centre test: nonzero univariate extremal power 43 unit residue 64491
+sign 1 centre -29/32*z + 5/2 surviving (v(r-centre),v(t),leading r residue,t degree) []
+exact centre test: nonzero univariate extremal power 50 unit residue 50207
+sign 1 centre 2*z surviving (v(r-centre),v(t),leading r residue,t degree) []
+neither valuation sign survives; z and its reciprocal are integral at every place above 65537; fourteen possible nonzero finite base residues

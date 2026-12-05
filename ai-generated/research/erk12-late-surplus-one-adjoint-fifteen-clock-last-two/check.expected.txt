@@ -1,0 +1,3 @@
+4 distinct nonmidpoint minimal-donor residues; all 4 pole equations retain degree 2.
+48 ordered choices of the last two nonminimal donors: all independent determinant/pole gcds equal 1.
+Interpolation uses the proved maximum degree two in the pole, including determinant degree drops.

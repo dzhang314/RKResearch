@@ -1,0 +1,472 @@
+\documentclass[11pt]{article}
+\usepackage[paperwidth=4.45in,paperheight=7.65in,hmargin=.35in,vmargin=.37in]{geometry}
+\usepackage{mathtools,amssymb}
+\usepackage{forest}
+\usepackage{xcolor}
+\setlength{\footskip}{16pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.6em}
+\setlength{\abovedisplayskip}{.6em}
+\setlength{\belowdisplayskip}{.6em}
+\setlength{\abovedisplayshortskip}{.45em}
+\setlength{\belowdisplayshortskip}{.45em}
+\ifdefined\RKDark
+  \definecolor{RKPaper}{HTML}{15181C}
+  \definecolor{RKText}{HTML}{F1F0EC}
+  \definecolor{RKAccent}{HTML}{B9D5EC}
+  \pagecolor{RKPaper}\color{RKText}
+\else
+  \definecolor{RKAccent}{HTML}{254D70}
+\fi
+\newcommand{\Count}[1]{{\sffamily\scriptsize\bfseries #1}}
+\newcommand{\RK}[1]{\makebox[10pt]{\(\bullet\)\rlap{\kern1pt\Count{#1}}}}
+\newcommand{\RKL}[1]{\makebox[10pt]{\llap{\Count{#1}\kern1pt}\(\bullet\)}}
+\newcommand{\RKA}[1]{\makebox[10pt]{%
+  \raisebox{6pt}[0pt][0pt]{\makebox[0pt]{\Count{#1}}}%
+  \makebox[0pt]{\(\bullet\)}}}
+\forestset{
+  rk tree/.style={for tree={
+    grow'=90,
+    l=10pt, l sep=0pt, s sep=1pt,
+    inner sep=0pt,
+    parent anchor=center, child anchor=center,
+    edge={line width=.75pt}
+  }}
+}
+\newcommand{\FormulaTree}[1]{\vcenter{\hbox{\kern1pt\begin{forest}rk tree #1\end{forest}\kern1pt}}}
+\newcommand{\ChainFour}{\FormulaTree{[\RK{4}[\RK{3}[\RK{2}[\RK{1}]]]]}}
+\newcommand{\TallMixedFork}{\FormulaTree{[\RK{5}[\RK{4}[\RKL{2}[\RKA{1}]][\RK{1}]]]}}
+\newcommand{\ChainThree}{\FormulaTree{[\RK{3}[\RK{2}[\RK{1}]]]}}
+\newcommand{\TallForkTwo}{\FormulaTree{[\RK{4}[\RK{3}[\RKA{1}][\RKA{1}]]]}}
+\newcommand{\TallForkThree}{\FormulaTree{[\RK{5}[\RK{4}[\RKA{1}][\RKA{1}][\RKA{1}]]]}}
+\newcommand{\Subtitle}[1]{\par\smallskip{\large\bfseries #1}\par}
+\begin{document}
+{\small\sffamily\bfseries\color{RKAccent} RUNGE--KUTTA \enspace / \enspace ORDER FIVE}\par
+{\LARGE\bfseries Why these two functionals?}\par
+To rule out five explicit stages, first separate
+\(\mathbf c\) and \(\mathbf c^{\odot2}\) in the presence of
+\(\mathbf q\) without using the last coordinate. Work over
+any nonzero commutative ring, and let \(C\) be the diagonal
+matrix of abscissae.
+
+\Subtitle{What holds for every order-five tableau}
+\begin{equation}\label{eq:rows}
+\begin{aligned}
+L_0(\mathbf v)&\coloneqq \mathbf b^\top\! A\mathbf v,\\
+L_1(\mathbf v)&\coloneqq \mathbf b^\top\! AC\mathbf v,\\
+\mathbf q&\coloneqq 2A\mathbf c-\mathbf c^{\odot2}.
+\end{aligned}
+\end{equation}
+The cleared order conditions make \(120\) a unit and give
+\begin{align*}
+L_0(\mathbf c)&=\left[\ChainThree!\right]^{-1}=\tfrac16,
+&
+L_0(\mathbf c^{\odot2})&=\left[\TallForkTwo!\right]^{-1}=\tfrac1{12},\\[2pt]
+L_1(\mathbf c)&=\left[\TallForkTwo!\right]^{-1}=\tfrac1{12},
+&
+L_1(\mathbf c^{\odot2})&=\left[\TallForkThree!\right]^{-1}=\tfrac1{20}.
+\end{align*}
+The evaluation matrix has inverse
+\(\bigl(\begin{smallmatrix}36&-60\\-60&120\end{smallmatrix}\bigr)\).
+On the defect, the order conditions give
+\begin{align*}
+L_0(\mathbf q)
+  &=2\left[\ChainFour!\right]^{-1}
+    -\left[\TallForkTwo!\right]^{-1}
+    =2\bigl(\tfrac1{24}\bigr)-\tfrac1{12}=0,\\[2pt]
+L_1(\mathbf q)
+  &=2\left[\TallMixedFork!\right]^{-1}
+    -\left[\TallForkThree!\right]^{-1}
+    =2\bigl(\tfrac1{40}\bigr)-\tfrac1{20}=0.
+\end{align*}
+
+\Subtitle{What explicitness adds}
+The last column of \(A\) is zero, so both rows in
+\eqref{eq:rows} ignore the last coordinate. They recover the
+coefficients of \(\mathbf c\) and \(\mathbf c^{\odot2}\)
+even after discarding that coordinate. With exactly five
+stages the chain condition makes \(a_{21}\) a unit, so
+\(q_2=-a_{21}^2\) detects the remaining coefficient.
+
+\newpage
+{\small\sffamily\bfseries\color{RKAccent} MOTIVATION \enspace / \enspace AFTER THE PROOF}\par
+\Subtitle{How to find the rows}
+The larger input tree, for \(\mathbf c^{\odot2}\), has three
+vertices. Order five leaves room for at most two more. To
+ignore the last coordinate for structural reasons, put at
+least one \(A\) on the path from the input to the root. This
+leaves the rows \(\mathbf b^\top\! A\), \(\mathbf b^\top\! AC\),
+\(\mathbf b^\top\! CA\), and \(\mathbf b^\top\! A^2\).
+
+In the scalar model, start with the test polynomial \(1\)
+and move the operations from the input onto this polynomial.
+Multiplication by \(C\) contributes \(x\). By exchanging the
+order of integration, \(A\) sends \(f\) to
+\(\int_x^1 f(t)\,dt\), which is divisible by \(1-x\). Thus
+\begin{align*}
+\mathbf b^\top\! A    &:\quad 1-x,
+&
+\mathbf b^\top\! AC   &:\quad x(1-x),\\
+\mathbf b^\top\! CA   &:\quad \tfrac12(1-x^2),
+&
+\mathbf b^\top\! A^2  &:\quad \tfrac12(1-x)^2.
+\end{align*}
+The first two already span the entire space of multiples of
+\(1-x\) of degree at most two. The other two are their half-sum
+and half-difference \emph{in the scalar model}, not identities
+between the actual rows.
+
+\Subtitle{Why the extra factor in the proof}
+The same comparison explains the factor \(2\) in
+\[
+\mathbf b^\top\! A(I-C)-2\mathbf b^\top\! A^2.
+\]
+The first row multiplies the test polynomial \(1-x\) by
+another factor \(1-x\). The second row integrates \(1-x\)
+from \(x\) to \(1\), giving \((1-x)^2/2\). Thus \(2\) makes
+two representations of the \emph{same} polynomial agree.
+The analogous comparison at every level pairs
+\(\mathbf b^\top\! A^j(I-C)\) with
+\((j+1)\mathbf b^\top\! A^{j+1}\): integrating
+\((1-x)^j/j!\) adds a factor \(1-x\) and divides by \(j+1\).
+These scalar equalities explain which combinations of actual
+rows are forced to vanish on eligible weight vectors. They
+need not vanish on all stage vectors.
+\newpage
+{\small\sffamily\bfseries\color{RKAccent} RUNGE--KUTTA \enspace / \enspace ORDER FOUR}\par
+{\LARGE\bfseries A second application}\par
+\textbf{Goal.} Determine the tableaux minimizing the largest principal error at order five, over all real four-stage fourth-order explicit tableaux. Once a tree error is forced, keep its optimal value and remove that tree from the maximum. Repeat until the minimizer is unique.
+
+\Subtitle{An identity for every order-four tableau}
+Let $C=\operatorname{diag}(\mathbf c)$ and use the same defect $\mathbf q$ as in \eqref{eq:rows}. The order conditions through order four imply
+\begin{equation}
+\begin{pmatrix}\mathbf b^\top\mathbf c&\mathbf b^\top\mathbf c^{\odot2}\\
+\mathbf b^\top\! C\mathbf c&\mathbf b^\top\! C\mathbf c^{\odot2}\end{pmatrix}
+=\begin{pmatrix}1/2&1/3\\1/3&1/4\end{pmatrix}.
+\end{equation}
+Both rows annihilate $\mathbf q$:
+\begin{align*}
+\mathbf b^\top\mathbf q&=2\cdot\tfrac16-\tfrac13=0,\\
+\mathbf b^\top\! C\mathbf q&=2\cdot\tfrac18-\tfrac14=0.
+\end{align*}
+The functional $\mathbf b^\top\! A-\mathbf b^\top(I-C)$ annihilates $\mathbf1,\mathbf c,\mathbf c^{\odot2},\mathbf q$. For the first three this follows from the scalar moment conditions; for the fourth, use $\mathbf b^\top\! A\mathbf q=2\cdot\tfrac1{24}-\tfrac1{12}=0$.
+
+\Subtitle{What four explicit stages add}
+The four-vertex chain condition gives
+\[
+b_4a_{43}a_{32}a_{21}=\mathbf b^\top\! A^3\mathbf1=\tfrac1{24}.
+\]
+Since $q_2=-a_{21}^2\ne0$, the nonsingular matrix above implies independence of $\mathbf c,\mathbf c^{\odot2},\mathbf q$. Their first entries vanish, so adjoining $\mathbf1$ gives a basis. The functional annihilating this basis is zero:
+\begin{equation}\label{eq:order-four-d1}
+\boxed{\mathbf b^\top\! A=\mathbf b^\top(I-C)}.
+\end{equation}
+The last column of $A$ is zero, and $b_4\ne0$. Therefore $c_4=1$.
+
+\newpage
+{\small\sffamily\bfseries\color{RKAccent} ORDER FOUR \enspace / \enspace TWO FORCED ERRORS}\par
+\Subtitle{Conventional and unscaled coefficients}
+For $|t|=5$ define the two errors by
+\begin{equation}\label{eq:errors}
+\begin{aligned}
+\varepsilon_t&\coloneqq\frac{\mathbf b^\top\boldsymbol\Phi_t(A)-1/t!}{\sigma(t)},\\
+r_t&\coloneqq t!\,\mathbf b^\top\boldsymbol\Phi_t(A)-1.
+\end{aligned}
+\end{equation}
+Here $\sigma(t)$ is the symmetry factor. We call the latter the \emph{unscaled} error, so $r_t=t!\sigma(t)\varepsilon_t$.
+
+For the five-vertex chain and the rooted sum of the four-vertex chain and the two-vertex chain, respectively,
+\begin{align*}
+\FormulaTree{[\RK{5}[\RK{4}[\RK{3}[\RK{2}[\RK{1}]]]]]}\quad&\mathbf b^\top\! A^4\mathbf1=0,\\[2pt]
+\FormulaTree{[\RK{5}[\RKL{3}[\RKL{2}[\RKA{1}]]][\RK{1}]]}\quad&\mathbf b^\top\! CA^3\mathbf1=\tfrac1{24}.
+\end{align*}
+The first equality of values is due to strict lower triangularity. For the second, $A^3\mathbf1$ is supported at the last stage, where $c_4=1$. The corresponding tree factorials are $120$ and $30$, and both symmetry factors are one. Hence their signed errors are fixed on the entire variety:
+\[
+\begin{array}{c|cc}
+ &\varepsilon_t&r_t\\\hline
+\text{chain}&-1/120&-1\\
+\text{rooted sum}&1/120&1/4
+\end{array}
+\]
+All other principal errors in classical RK4 and the $3/8$ rule lie within these respective bounds, with or without the chain. Thus the first two minimax optima are fixed by these two trees. Finding a unique optimum requires removing both.
+
+\newpage
+{\small\sffamily\bfseries\color{RKAccent} ORDER FOUR \enspace / \enspace REMAINING TREES}\par
+\Subtitle{Reduction to two abscissae}
+\begin{equation}\label{eq:clock-rescale}
+\begin{aligned}
+u&\coloneqq c_2,\quad v\coloneqq c_3,\\
+x&\coloneqq 5u-2,\quad y\coloneqq 5v-3,\\
+P&\coloneqq (2xy+x-y+2)/5.
+\end{aligned}
+\end{equation}
+The rescaling centers the three pairs of related errors near their zeros. In the table, each expression is the elementary weight of the tree on its left; the last two columns give its signed errors. The five-vertex chain and the fixed rooted sum are omitted.
+\newcommand{\N}{\makebox[10pt]{\(\bullet\)}}
+\newcommand{\T}[1]{\FormulaTree{#1}}
+\begin{center}\small
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.03}
+\begin{tabular}{c l r r}
+Tree & Weight & $120\varepsilon_t$ & $r_t$\\\hline\noalign{\vskip4pt}
+$\T{[\N[\N][\N][\N][\N]]}$ &$\mathbf b^\top\mathbf c^{\odot4}$ &$P/12$ &$P/12$\\[6pt]
+$\T{[\N[\N][\N][\N[\N]]]}$ &$\mathbf b^\top\! C^2A\mathbf c$ &$-y/2$ &$-y/12$\\[6pt]
+$\T{[\N[\N][\N[\N][\N]]]}$ &$\mathbf b^\top\! CA\mathbf c^{\odot2}$ &$-x/2$ &$-x/8$\\[6pt]
+$\T{[\N[\N[\N]][\N[\N]]]}$ &$\mathbf b^\top(A\mathbf c)^{\odot2}$ &$3R$ &$R$\\[6pt]
+$\T{[\N[\N[\N][\N][\N]]]}$ &$\mathbf b^\top\! A\mathbf c^{\odot3}$ &$-P/3$ &$-P/3$\\[6pt]
+$\T{[\N[\N[\N][\N[\N]]]]}$ &$\mathbf b^\top\! ACA\mathbf c$ &$y$ &$y/3$\\[6pt]
+$\T{[\N[\N[\N[\N][\N]]]]}$ &$\mathbf b^\top\! A^2\mathbf c^{\odot2}$ &$x/2$ &$x/2$
+\end{tabular}
+\end{center}
+Here $R$ is the unscaled error for the rooted sum of two three-vertex chains. The other entries follow from \eqref{eq:order-four-d1}, the chain condition, and the scalar moments. In particular, $A^2\mathbf c^{\odot2}=u A^3\mathbf1$ and $ACA\mathbf c=v A^3\mathbf1$.
+
+\newpage
+{\small\sffamily\bfseries\color{RKAccent} ORDER FOUR \enspace / \enspace EXACT OPTIMIZATION}\par
+\Subtitle{The three active constraints}
+After deleting the two fixed trees, the unscaled objective is
+\begin{equation}\label{eq:max-unscaled}
+\max\{|x|/2,|y|/3,|P|/3,|R|\},
+\end{equation}
+and $120$ times the conventional objective is
+\begin{equation}\label{eq:max-conventional}
+\max\{|x|/2,|y|,|P|/3,3|R|\}.
+\end{equation}
+In either case an admissible tableau with objective below $1/8$ is constructed below. Restrict attention to tableaux attaining at most that bound. Then $|x|\le1/4$, and the inequality $P\le3/8$ implies $y\ge-1/8$; also $y\le3/8$. Thus the abscissae are distinct, $u\ne1/2$, and the potentially exceptional families are excluded. The four moment equations determine $\mathbf b$ uniquely. Put $d=(A\mathbf c)_3$. The four-vertex chain and \eqref{eq:order-four-d1} give
+\[
+d=\frac1{24b_3(1-v)},\qquad (A\mathbf c)_4=\frac{1/6-b_3d}{b_4}.
+\]
+Consequently the fourth row of the table is
+\begin{equation}\label{eq:R}
+\begin{aligned}
+R={}&\frac{14x^2y+12x^2-30xy^2+86xy}{12(1-2x)(6xy-2x-8y+11)}\\[-1pt]
+&\quad+\frac{33x+40y^2+41y+18}{12(1-2x)(6xy-2x-8y+11)}.
+\end{aligned}
+\end{equation}
+On the rectangle just obtained, $R$ is strictly increasing in both $x$ and $y$ (the exact derivative check is below). If the objective is at most $s\le1/8$, then
+\begin{equation}\label{eq:corner}
+x\ge -2s,\qquad y\ge\frac{2-17s}{1+4s}.
+\end{equation}
+Indeed $P\le3s$ gives $y\ge(x+2-15s)/(1-2x)$, an increasing function of $x$ because $s<1/6$. The corner in \eqref{eq:corner} makes both $|x|/2$ and $P/3$ equal to $s$, and minimizes $R$. At the optimum it also makes $R=s$ (unscaled) or $3R=s$ (conventional).
+
+\newpage
+{\small\sffamily\bfseries\color{RKAccent} ORDER FOUR \enspace / \enspace EXACT MINIMA}\par
+\Subtitle{Two unique minimizers}
+Substitution of \eqref{eq:corner} with equality into \eqref{eq:R} yields the following quintics for $s$. For the unscaled objective,
+\begin{equation}\label{eq:uquintic}
+\begin{aligned}
+8448s^5+10976s^4-2164s^3&\\{}-944s^2+611s-52&=0,
+\end{aligned}
+\end{equation}
+with root in $(.10328,.10329)$. For the conventional objective scaled by $120$,
+\begin{equation}\label{eq:cquintic}
+\begin{aligned}
+2816s^5+4064s^4-4436s^3&\\{}-1136s^2+619s-52&=0,
+\end{aligned}
+\end{equation}
+with root in $(.12476,.12477)$. The endpoint signs are opposite in each interval. At these roots the corners satisfy the remaining inequalities.
+
+Any tableau with objective at most the root must satisfy \eqref{eq:corner}. Strict increase of $R$ then forces equality in both coordinates: the candidate already achieves its bound on $R$. Thus the third minimax step gives a unique tableau.
+
+\newpage
+{\small\sffamily\bfseries\color{RKAccent} ORDER FOUR \enspace / \enspace RECONSTRUCTION}\par
+\Subtitle{Reconstructing the tableau}
+The two abscissae determine the weights:
+\begin{equation}\label{eq:weights}
+\begin{aligned}
+b_1&=\frac{6uv-2u-2v+1}{12uv},\\
+b_2&=\frac{2v-1}{12u(u-1)(u-v)},\\
+b_3&=\frac{1-2u}{12v(u-v)(v-1)},\\
+b_4&=\frac{6uv-4u-4v+3}{12(u-1)(v-1)}.
+\end{aligned}
+\end{equation}
+The remaining entries are
+\begin{align*}
+a_{21}&=u, &a_{32}&=\frac{1}{24b_3(1-v)u},\\
+a_{43}&=\frac{b_3(1-v)}{b_4}, &a_{42}&=\frac{b_2(1-u)-b_3a_{32}}{b_4}.
+\end{align*}
+The row sums determine $a_{31},a_{41}$. Direct substitution verifies all order-four conditions.
+
+\newpage
+{\small\sffamily\bfseries\color{RKAccent} ORDER FOUR \enspace / \enspace DERIVATIVES}\par
+\Subtitle{Derivative check for the global argument}
+On the rectangle, $D=6xy-2x-8y+11>0$. Differentiating \eqref{eq:R} gives
+\begin{align*}\partial_xR&=-\frac{5(2y+1)S_x}{12(2x-1)^2D^2},\\\partial_yR&=\frac{5S_y}{12(2x-1)D^2},\end{align*}
+where
+\begin{align*}
+S_x={}&36x^2y^2-164x^2y+84x^2-96xy^2\\
+ &+4xy-24x+64y^2+64y-159,\\
+S_y={}&20x^3+36x^2y^2-24x^2y+24x^2\\
+ &-96xy^2+(164x-176)y-204x+64y^2-119.
+\end{align*}
+The rectangle gives
+\[S_x\le-27351/256,\quad S_y\le-6607/256.\]
+For the second estimate use $(164x-176)y\le217/8$. Both derivatives are strictly positive.
+\newpage
+{\small\sffamily\bfseries\color{RKAccent} ORDER FOUR \enspace / \enspace FINITE NORMS}\par
+\Subtitle{The other four optimization problems}
+For $L^1$ and $L^2$ the two forced errors contribute constant terms, so deleting them leaves the same optimizers. Use the three paired unscaled errors
+\begin{equation}\label{eq:UVW}
+U\coloneqq x/2,\quad V\coloneqq y/3,\quad W\coloneqq-P/3.
+\end{equation}
+The pairs are $(U,-U/4),(V,-V/4),(W,-W/4)$. With $R$ from \eqref{eq:R}, the unscaled objectives after removal of constants are
+\begin{align}
+G_u&\coloneqq\tfrac54(|U|+|V|+|W|)+|R|,\label{eq:Gu}\\
+H_u&\coloneqq\tfrac{17}{16}(U^2+V^2+W^2)+R^2.\label{eq:Hu}
+\end{align}
+Here $H_u$ is the squared $L^2$ norm minus $17/16$.
+
+For the conventional objectives it is convenient to work in
+\begin{equation}\label{eq:da}
+d\coloneqq 1-2u,\qquad a\coloneqq 2v-1.
+\end{equation}
+This rescales $240\varepsilon_t$ to small integer coefficients. Let
+\begin{align}
+J&\coloneqq 1+d-a(1+3d),\\
+S&\coloneqq 6R\\
+ &=\frac{(5+15d)a^2+(7d^2-26d+5)a+d^2+d}{4dJ}.
+\end{align}
+The remaining $240$ times conventional $L^1$ is
+\begin{align}\label{eq:Gc}
+G_c\coloneqq{}&|1-5d|+\tfrac32|5a-1|\\\nonumber
+ &+\tfrac5{12}|1-5da|+|S|.
+\end{align}
+The remaining squared scaled $L^2$ norm is
+\begin{align}\label{eq:Hc}
+H_c\coloneqq{}&\tfrac12(1-5d)^2+\tfrac54(5a-1)^2\\\nonumber
+ &+\tfrac{17}{144}(1-5da)^2+S^2.
+\end{align}
+The constant contributions are $5/4$ to unscaled $L^1$, $17/16$ to unscaled squared $L^2$, and $4,8$ respectively to the scaled conventional objectives.
+
+\newpage
+{\small\sffamily\bfseries\color{RKAccent} ORDER FOUR \enspace / \enspace EXACT $L^1$ MINIMA}\par
+\Subtitle{Unscaled}
+A witness $(U,V)=(0,0)$ gives $G_u=10/33$. Let $t=|U|+|V|$; any point attaining at most this value has $t\le8/33$. In this range $W<0$ and $G_u\ge1/6+t-t^2/4$, so $t<3/20$. These bounds exclude coincident abscissae. Exact Bernstein coefficient tests (described below) exclude the complement of $[-1/100,1/100]^2$. Inside that box $R>0$ and the derivative in $V$ of the smooth part of $G_u$ has magnitude less than $5/4$. The cusp therefore forces $V=0$.
+
+On that line, $R=(U+1)(8U+3)/(2(4U-11)(4U-1))$. It is strictly convex in the box. For $U\ge0$ the objective increases, while for $U<0$ its stationary equation is $\partial_U R=13/12$. Equivalently,
+\begin{equation}\label{eq:ul1}
+3328U^4-19968U^3+37888U^2-14208U-17=0.
+\end{equation}
+The unique root in $(-.001193,-.001192)$ gives the optimal tableau, with $V=0$.
+
+\Subtitle{Conventional}
+The analogous cusp is $a=1/5$. The bound $G_c\le17/16$ (at $d=1/4,a=1/5$) confines the minimizer to $1/5\le d<9/25$. In this range $S>0$; the derivatives of the smooth terms with respect to $a$ are dominated by the cusp slopes $\pm15/2$, so the minimum has $a=1/5$. There
+\[
+G_c=\frac{55d-7}{12}+\frac{3(d-1)(2d-1)}{4d(d+2)}.
+\]
+Its second derivative is positive on the interval; its unique stationary root satisfies
+\begin{equation}\label{eq:cl1}
+55d^4+220d^3+283d^2-18d-18=0.
+\end{equation}
+The root is in $(.25676,.25678)$. Both $L^1$ minimizers therefore have $c_3=3/5$, but different $c_2$.
+
+\newpage
+{\small\sffamily\bfseries\color{RKAccent} ORDER FOUR \enspace / \enspace EXACT $L^2$ MINIMA}\par
+\Subtitle{Unscaled}
+The rational witness
+\[(U,V)=(-29/500,-3/200)\]
+gives $H_u<27314/10^6$. Hence $|U|,|V|<1/6$ at any minimizer. Exact polynomial positivity excludes the complement of the rectangle
+\begin{equation}\label{eq:ul2box}
+U\in[-.070,-.045],\qquad V\in[-.025,-.004].
+\end{equation}
+On this rectangle the Hessian of $H_u$ minus the identity is positive definite, by two exact Bernstein tests. Hence $H_u$ is strictly convex and its unique minimum is the root of
+\begin{equation}\label{eq:ul2}
+\partial_U H_u=\partial_V H_u=0
+\end{equation}
+in \eqref{eq:ul2box}. The denominators are nonzero throughout the rectangle.
+
+\Subtitle{Conventional}
+The witness $d=2/7,a=11/60$ gives $H_c<17/64$. The squared terms imply $1/20<d<7/20$ and $1/10<a<3/10$. For $d\le1/5$, $S>0$ and $\partial_d S<0$, so $\partial_dH_c<0$. It remains to minimize on
+\begin{equation}\label{eq:cl2box}
+d\in[1/5,7/20],\qquad a\in[1/10,3/10].
+\end{equation}
+The polynomials
+\[72d^4J^4\partial_{dd}H_c,\quad 5184d^6J^7\det\nabla^2H_c\]
+have strictly positive Bernstein coefficients on this rectangle, as certified in the accompanying replay. Thus $H_c$ is strictly convex there. Its unique stationary point
+\begin{equation}\label{eq:cl2}
+\partial_d H_c=\partial_a H_c=0
+\end{equation}
+in \eqref{eq:cl2box} gives the global minimum. In both $L^2$ cases compactness and the strict witness-bound exclusions ensure an interior minimizer.
+
+\newpage
+{\small\sffamily\bfseries\color{RKAccent} ORDER FOUR \enspace / \enspace GLOBAL CERTIFICATES}\par
+\Subtitle{Why the Bernstein tests prove global claims}
+For a polynomial on a rational rectangle, first rescale the rectangle affinely to $[0,1]^2$. If its power coefficients are $p_{ij}$ and bidegree is $(m,n)$, its Bernstein coefficients are
+\[
+B_{kl}=\sum_{i\le k,\,j\le l}p_{ij}\,
+\frac{\binom{k}{i}\binom{l}{j}}{\binom{m}{i}\binom{n}{j}}.
+\]
+The tensor-product Bernstein basis is nonnegative and sums to one. Positive coefficients therefore prove positivity on the entire closed rectangle. These checks are performed in rational arithmetic, not a sampled grid.
+
+For unscaled $L^1$, after the bound $|U|+|V|<3/20$, partition the enclosing square at $-1/100,0,1/100$ on each axis. On the twelve rectangles outside the central square, the sign choices for $U,V$ are fixed. Multiply the lower bound obtained by replacing $|R|$ with $R$ by the positive denominator of $R$, and subtract the correspondingly scaled witness value $10/33$. All resulting Bernstein coefficients are positive. The central derivative tests likewise use positive denominators and exact coefficients.
+
+For unscaled $L^2$, split the enclosing square at the four boundaries in \eqref{eq:ul2box}. The eight exterior rectangles (one bisected once) have positive Bernstein certificates after clearing the squared denominator in $H_u-27314/10^6$. On the retained rectangle, the leading diagonal and determinant of $\nabla^2 H_u-I$ similarly have positive certificates. No finer subdivision is needed. The accompanying scripts reproduce all certificates and exact root brackets.
+
+\newpage
+{\small\sffamily\bfseries\color{RKAccent} ORDER FOUR \enspace / \enspace ALGEBRAIC DEGREES}\par
+\Subtitle{Are the optimal coefficients expressible by radicals?}
+All six coefficient fields are generated over $\mathbb Q$ by $u=c_2$. Their degrees are
+\[
+\begin{array}{c|cc}
+&\text{Conventional}&\text{Unscaled}\\\hline
+L^1&4&4\\L^2&28&28\\
+\text{Successive }L^\infty&5&5
+\end{array}
+\]
+The irreducible quartics have Galois group $S_4$ (solvable); the irreducible quintics have group $S_5$ (not solvable).
+
+For each $L^2$ problem, use coordinates $x,y$ of \eqref{eq:clock-rescale}, form the polynomial numerators of the two partial derivatives, and eliminate $y$. The resultant has an irreducible degree-$28$ factor, apart from powers of $x-3$, $2x-1$, $3x-4$ and $x+2$, which cannot vanish in the minimizing rectangles. The linear subresultant has leading coefficient nonzero modulo the degree-$28$ factor. Thus $y$ is a rational function of $x$, and the reconstruction formulas show that no extension beyond $\mathbb Q(u)$ is required.
+
+The irreducible unscaled degree-$28$ factor splits modulo $47$ into factors of degrees $2,3,23$; the conventional one modulo $37$ has degrees $5,23$. Both reductions are squarefree. In either Galois group, a suitable power of the Frobenius permutation is a $23$-cycle. A transitive degree-$28$ group containing such a cycle admits no nontrivial block system; by Jordan's theorem it contains $A_{28}$. It is not solvable, so neither $L^2$ tableau is expressible by radicals over $\mathbb Q$.
+
+The coefficient fields have no proper intermediate fields, since all six Galois actions are primitive.
+\newpage
+{\small\sffamily\bfseries\color{RKAccent} ORDER FOUR \enspace / \enspace SIX TABLEAUX}\par
+\Subtitle{Conventional normalization}
+\textbf{$L^1$} \enspace minimum $0.0210894992105$
+\[
+\begin{array}{r|rrrr}
+0\\.371615&.371615\\.600000&-.118044&.718044\\1&.517387&-.560890&1.043503\\\hline
+&.147473&.312509&.390377&.149641
+\end{array}
+\]
+\textbf{$L^2$} \enspace minimum $0.0119774505373$
+\[
+\begin{array}{r|rrrr}
+0\\.357739&.357739\\.591490&-.087695&.679184\\1&.542251&-.684508&1.142257\\\hline
+&.146163&.283916&.419789&.150131
+\end{array}
+\]
+\textbf{Successive $L^\infty$} \enspace third minimum $0.0010396673609$
+\[
+\begin{array}{r|rrrr}
+0\\.350096&.350096\\.583867&-.066328&.650195\\1&.551287&-.762132&1.210845\\\hline
+&.146165&.262792&.439871&.151171
+\end{array}
+\]
+The displayed coefficients are rounded. The exact values are given by \eqref{eq:weights} and the respective algebraic conditions \eqref{eq:cl1}, \eqref{eq:cl2}, \eqref{eq:cquintic}.
+
+\newpage
+{\small\sffamily\bfseries\color{RKAccent} ORDER FOUR \enspace / \enspace SIX TABLEAUX}\par
+\Subtitle{Unscaled coefficients}
+\textbf{$L^1$} \enspace minimum $1.5530233376833$
+\[
+\begin{array}{r|rrrr}
+0\\.399523&.399523\\.600000&-.149113&.749113\\1&.433106&-.344690&.911584\\\hline
+&.152695&.346534&.348049&.152723
+\end{array}
+\]
+\textbf{$L^2$} \enspace minimum $1.0439412596990$
+\[
+\begin{array}{r|rrrr}
+0\\.376927&.376927\\.591148&-.091312&.682460\\1&.475349&-.541075&1.065726\\\hline
+&.149885&.301951&.396176&.151988
+\end{array}
+\]
+\textbf{Successive $L^\infty$} \enspace third minimum $0.1032830454943$
+\[
+\begin{array}{r|rrrr}
+0\\.358687&.358687\\.634560&-.228863&.863423\\1&.689837&-.653438&.963602\\\hline
+&.138819&.353402&.368157&.139621
+\end{array}
+\]
+The first two minima of $L^\infty$ are unchanged: $1,1/4$ in unscaled units and $1/120,1/120$ conventionally. All six tableaux are distinct.
+
+\end{document}

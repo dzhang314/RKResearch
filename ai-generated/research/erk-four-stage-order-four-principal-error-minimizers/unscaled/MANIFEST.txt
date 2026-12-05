@@ -1,0 +1,7 @@
+README.md
+exact_lex.py
+exact_norms.py
+tables_report.py
+exact-lex.txt
+exact-norms.txt
+tableaux.txt

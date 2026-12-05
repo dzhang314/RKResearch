@@ -1,0 +1,232 @@
+{
+  "Euler": {
+    "periodUpper": 1,
+    "meanSquare": "0",
+    "rms": 0.0
+  },
+  "Heun": {
+    "periodUpper": 1,
+    "meanSquare": "0",
+    "rms": 0.0
+  },
+  "Midpoint": {
+    "periodUpper": 1,
+    "meanSquare": "0",
+    "rms": 0.0
+  },
+  "RK2 a=0.1": {
+    "periodUpper": 1,
+    "meanSquare": "0",
+    "rms": 0.0
+  },
+  "RK2 a=0.01": {
+    "periodUpper": 1,
+    "meanSquare": "0",
+    "rms": 0.0
+  },
+  "RK2 a=0.001": {
+    "periodUpper": 1,
+    "meanSquare": "0",
+    "rms": 0.0
+  },
+  "RK2 a=0.000001": {
+    "periodUpper": 1,
+    "meanSquare": "0",
+    "rms": 0.0
+  },
+  "RK2 a=100": {
+    "periodUpper": 20,
+    "meanSquare": "13661/163840",
+    "rms": 0.28875617214723737
+  },
+  "RK4": {
+    "periodUpper": 2,
+    "meanSquare": "1/4",
+    "rms": 0.5
+  },
+  "RK4 3/8": {
+    "periodUpper": 1,
+    "meanSquare": "0",
+    "rms": 0.0
+  },
+  "ERK5 u=0.3": {
+    "periodUpper": 30,
+    "meanSquare": "61/240",
+    "rms": 0.5041494487418058
+  },
+  "ERK5 u=10": {
+    "periodUpper": 16380,
+    "meanSquare": "7479420397511/64321430224896",
+    "rms": 0.3410013716259008
+  },
+  "ERK5 u=100": {
+    "periodUpper": 17602200,
+    "meanSquare": "2325162027409049884261621/20293954908390641840947200",
+    "rms": 0.33848799110344163
+  },
+  "RK2 a=-1": {
+    "periodUpper": 1,
+    "meanSquare": "0",
+    "rms": 0.0
+  },
+  "RK2 a=2/3": {
+    "periodUpper": 1,
+    "meanSquare": "0",
+    "rms": 0.0
+  },
+  "RK2 a=3/4": {
+    "periodUpper": 2,
+    "meanSquare": "1/4",
+    "rms": 0.5
+  },
+  "RK2 a=3/2": {
+    "periodUpper": 2,
+    "meanSquare": "1/4",
+    "rms": 0.5
+  },
+  "RK2 a=2": {
+    "periodUpper": 1,
+    "meanSquare": "0",
+    "rms": 0.0
+  },
+  "RK2 a=10": {
+    "periodUpper": 4,
+    "meanSquare": "45/512",
+    "rms": 0.29646353064078557
+  },
+  "RK4 a32=1/6": {
+    "periodUpper": 2,
+    "meanSquare": "0",
+    "rms": 0.0
+  },
+  "RK4 a32=1/4": {
+    "periodUpper": 2,
+    "meanSquare": "1/4",
+    "rms": 0.5
+  },
+  "RK4 a32=1/3": {
+    "periodUpper": 2,
+    "meanSquare": "1/16",
+    "rms": 0.25
+  },
+  "RK4 a32=2/3": {
+    "periodUpper": 2,
+    "meanSquare": "0",
+    "rms": 0.0
+  },
+  "RK4 a32=1": {
+    "periodUpper": 2,
+    "meanSquare": "1/16",
+    "rms": 0.25
+  },
+  "RK4 a32=2": {
+    "periodUpper": 2,
+    "meanSquare": "1/64",
+    "rms": 0.125
+  },
+  "RK4 a32=10": {
+    "periodUpper": 4,
+    "meanSquare": "259/2048",
+    "rms": 0.35561895864815757
+  },
+  "RK4 a32=1/100": {
+    "periodUpper": 2,
+    "meanSquare": "441/4",
+    "rms": 10.5
+  },
+  "ERK5 u=1/4,alpha=1/1000": {
+    "periodUpper": 72,
+    "meanSquare": "6475/2304",
+    "rms": 1.6764038478574044
+  },
+  "ERK5 u=1/3,alpha=1/1000": {
+    "periodUpper": 420,
+    "meanSquare": "127/1120",
+    "rms": 0.3367385590378048
+  },
+  "ERK5 u=3/5,alpha=1/1000": {
+    "periodUpper": 180,
+    "meanSquare": "703/11520",
+    "rms": 0.2470309809630273
+  },
+  "ERK5 u=3/4,alpha=1/720": {
+    "periodUpper": 27300,
+    "meanSquare": "10327/291200",
+    "rms": 0.1883178135522471
+  },
+  "ERK5 u=4/5,alpha=1/900": {
+    "periodUpper": 72,
+    "meanSquare": "5/256",
+    "rms": 0.13975424859373686
+  },
+  "ERK5 u=2,alpha=1/1000": {
+    "periodUpper": 18564,
+    "meanSquare": "38755229/304152576",
+    "rms": 0.35695987773957866
+  },
+  "ERK5 u=1/5,alpha=1/720": {
+    "periodUpper": 2,
+    "meanSquare": "121/64",
+    "rms": 1.375
+  },
+  "ERK5 u=3/10,alpha=1/1500": {
+    "periodUpper": 72,
+    "meanSquare": "7071367/147456",
+    "rms": 6.9250109486162446
+  },
+  "RK3 a=1/2,b=1": {
+    "periodUpper": 2,
+    "meanSquare": "1/4",
+    "rms": 0.5
+  },
+  "RK3 a=1/3,b=2/3": {
+    "periodUpper": 1,
+    "meanSquare": "0",
+    "rms": 0.0
+  },
+  "RK3 a=1,b=1/2": {
+    "periodUpper": 2,
+    "meanSquare": "1/4",
+    "rms": 0.5
+  },
+  "RK3 a=1/2,b=3/4": {
+    "periodUpper": 6,
+    "meanSquare": "5/48",
+    "rms": 0.3227486121839514
+  },
+  "RK3 a=1/4,b=3/4": {
+    "periodUpper": 6,
+    "meanSquare": "29/192",
+    "rms": 0.3886407938787006
+  },
+  "RK3 a=1/10,b=1": {
+    "periodUpper": 18,
+    "meanSquare": "29/36",
+    "rms": 0.8975274678557507
+  },
+  "RK3 a=2,b=1": {
+    "periodUpper": 2,
+    "meanSquare": "1/64",
+    "rms": 0.125
+  },
+  "RK3 a=-1,b=1": {
+    "periodUpper": 2,
+    "meanSquare": "1/64",
+    "rms": 0.125
+  },
+  "RK3 a=1/5,b=2/5": {
+    "periodUpper": 2,
+    "meanSquare": "4",
+    "rms": 2.0
+  },
+  "RK3 a=3/4,b=1": {
+    "periodUpper": 6,
+    "meanSquare": "1/16",
+    "rms": 0.25
+  },
+  "RK3 a=1/4,b=1": {
+    "periodUpper": 6,
+    "meanSquare": "1/16",
+    "rms": 0.25
+  }
+}

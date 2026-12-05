@@ -1,0 +1,1 @@
+Exact modular defect equals MPFR-rounded consistency defect: 230 comparisons

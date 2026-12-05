@@ -1,0 +1,9 @@
+dirk14-width-twenty-nonterminal-rank-thirteen-cyclic-ingress 5
+dirk14-width-twenty-nonterminal-live-ghost-rank-restrictions 5
+dirk14-width-twenty-nonterminal-zero-eight-c2-exact-pairs 6
+dirk14-width-twenty-nonterminal-zero-eight-c2-triple-shear 5
+Verified 4 direct mathematical endpoint manifests and all entries.
+Barycentric null moments through 15, degree-16 leading coefficient: exact
+Six anchored numerator/denominator degree shapes; full rational filtration ranks 12..16
+H^2 R-D G hull degree <=17; zero-multiple and constant-small-denominator guards checked
+Actual prefix rank, pair-combined row, primitive and commutator thresholds: exact

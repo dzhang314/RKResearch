@@ -1,0 +1,11 @@
+Actual size-three and four source identities verified on all five raw donors.
+Irreducible quadratic rough clock: two real roots, in (0.998,1) and (6,6.1).
+All rough clocks, original lower pivots, trace denominators and live helper tap are nonzero in both embeddings.
+Rank five on the first six raw donors; both the helper and prior honest tap into the fifth row are nonzero.
+Quadratic cofactor coprime to Jacobi polynomial; its five original ratios are proportional to X.
+All 17 lower primitive traces and 20 size-six cubic cofactor traces verified by both original profile recursions.
+Actual compensated ranks at widths 5,6,7: through size 5 [5,5,5], through size 6 [5,6,7].
+Each vector of the selected lower null basis at raw width 6 changes every actual size-six read.
+Each vector of the selected lower null basis at raw width 7 changes every actual size-six read.
+All twenty original size-six cofactor cubics have nonzero leading coefficient; no ordinary order is asserted.
+Fixed sixth-row veto: the independent low/nonunary rank is six and the complete compatibility gcd is H5(T)*(T-1).

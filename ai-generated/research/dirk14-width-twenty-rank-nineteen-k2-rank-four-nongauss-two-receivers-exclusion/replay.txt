@@ -1,0 +1,3 @@
+pin dirk14-width-twenty-rank-nineteen-k2-rank-four-nongauss-complement-finite 931ed57033a0c6cc5a4a4aafd1a68e566c835baa563654249878dbcad629df5d
+pin dirk14-width-twenty-unmarked-forward-core-weighted-coupling 457489504517f2d5572979e991c4ee3bddf6a7ea7ff3498710c94b919789311a
+two physical zero-head receivers: 2352 affine and 1176 quadratic resultant roles at both 1000291 and 1000381

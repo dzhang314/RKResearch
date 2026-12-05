@@ -1,0 +1,8 @@
+module
+
+import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveSqrt2OrientedPlace
+
+#print axioms RKResearch.Certified.ValuationChosenResidue.exists_domination
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Sqrt2Section.residue_surjective
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Sqrt2Section.sqrt2_prescribed_place
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Sqrt2Section.actual_archive_oriented_place

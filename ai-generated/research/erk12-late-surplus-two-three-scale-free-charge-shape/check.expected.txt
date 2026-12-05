@@ -1,0 +1,5 @@
+all five literal normalized numerator coefficients have integer multidegree (9,5,2)
+irreducible degree-18 form: 213 homogeneous monomials, maximum 97 bits; spurious common h2,h3 and endpoint loci removed by dense incidence proof
+normalized x 230 all scale roots excluded, full octic gcd one, primitive shape value nonzero
+normalized x 664 all scale roots excluded, full octic gcd one, primitive shape value nonzero
+nonzero normalized two-curve projection: bidegree at most (612,324); univariate z-degree at most 95760

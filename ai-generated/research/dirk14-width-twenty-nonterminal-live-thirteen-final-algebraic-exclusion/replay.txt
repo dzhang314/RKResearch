@@ -1,0 +1,27 @@
+dirk14-width-twenty-nonterminal-rank-thirteen-cyclic-ingress 5
+dirk14-width-twenty-nonterminal-zero-seven-nonc2-complete 5
+dirk14-width-twenty-nonterminal-extreme-four-ghost-closure 6
+dirk14-width-twenty-nonterminal-live-ghost-rank-restrictions 5
+dirk14-width-twenty-nonterminal-live-four-clean-complete 5
+dirk14-width-twenty-nonterminal-live-three-clean-exclusion 5
+dirk14-width-twenty-nonterminal-live-six-ghost-closure 5
+dirk14-width-twenty-nonterminal-live-four-five-ghost-clean-complete 5
+dirk14-width-twenty-nonterminal-live-thirteen-four-clean-reductions 5
+dirk14-width-twenty-nonterminal-live-thirteen-five-clean-exclusion 5
+dirk14-width-twenty-nonterminal-live-thirteen-final-clean-matrix 5
+dirk14-width-nineteen-nonfull-closure 8
+dirk14-width-nineteen-nonfull-moving-mesh-norm 8
+Verified 13 direct mathematical endpoint manifests and all entries.
+Integer signed endpoint cofactors: 5, divide exactly by 300*a*s, degree <= 8
+Hankel minors: 20 nonzero primitive integer polynomials of degree 30
+Four distinct finite quadratic points: all cofactors vanish exactly
+At (1,1): p in (xy,x^4,y^4); opposite infinity: p in (xy^2,x^4,y^6)
+Other two infinity points: homogeneous moments vanish to order >= 3
+Eight projective jet conditions: lengths (6,6,6,6,45,45,45,78), total 237; protective degrees sum 60
+Homogeneous Macaulay degree 60: 9920 rows, 1891 columns, rank mod 101 = 1654, cokernel 237
+Sturm quotient of 256*(P_7(t)^2-1) by (t^2-1): variations 6,6; no real roots
+Quadratic family 0, prime 21839, a=2627: six distinct residual roots, 15 primitive values, product=14918
+Quadratic family 0, prime 21839, a=19212: six distinct residual roots, 15 primitive values, product=1912
+Quadratic family 1, prime 5519, a=3872: six distinct residual roots, 15 primitive values, product=4139
+Quadratic family 1, prime 5519, a=4409: six distinct residual roots, 15 primitive values, product=895
+All exact algebraic endpoint certificates passed.

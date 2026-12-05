@@ -1,0 +1,23 @@
+R const coefficient compatibility index 10 num degree 2 den factors [(1, 1), (1, 1)]
+R const coefficient compatibility index 11 num degree 2 den factors [(1, 1), (1, 1)]
+Genuine generic quadratic cofactor field and exact rank guards.
+Actual sixth-source pivots (0, 1, 2, 3, 5, 10) all later original size-five identities.
+Actual moving-r1 nonunary elimination norm factor degrees/real counts [(2, 1, 2), (8, 1, 8), (18, 1, 14)]
+Actual moving-r1 denominator factor degrees [(3,4)].
+First five/source six pivot norms degrees [[0, 0], [3, 3]]
+Validated conic and actual fifth-clock fiber 2 gcd degree 1
+Forced inadmissible fifth clock 2 (True, True, False)
+Validated conic and actual fifth-clock fiber 8 gcd degree 1
+Forced inadmissible fifth clock 8 (True, True, False)
+Degree-18 exact unary 11/13 residue: p,r1,r0,s,tap determinant 101 96 88 14 55 row pairs [(67, 95), (15, 4)]
+Raw five-source pivot constant; all physical six-source rank drops lie on the dispatched cubic.
+At both guarded zero-U-slope branches all nine size-five cofactor leads are live.
+At r1=-1 both real conic roots give nonzero actual helper tap, a literal fifth row, and all nine original size-five targets.
+Both guarded anchor roots fail the two original nonunary size-six fourth differences.
+Exact rank-norm cubic real roots 3 and two distinct r0 branches.
+Rank-cubic branch 0 actual original source rank 5
+Rank-five actual next-row target gcd / raw shared high gcd 7 4
+After excluding actual forbidden fifth clocks, degree 0.
+Rank-cubic branch 1 actual original source rank 6
+Regular conjugate raw shared high gcd 4
+After excluding actual forbidden fifth clocks, degree 0.

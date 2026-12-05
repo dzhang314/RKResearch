@@ -1,0 +1,7 @@
+dirk14-width-twenty-nonterminal-rank-thirteen-cyclic-ingress 5
+dirk14-width-twenty-nonterminal-c2-high-live-and-pair-prefix 5
+dirk14-width-twenty-nonterminal-c2-sixteen-live-invariant-pair 5
+Verified 3 direct mathematical endpoint manifests and all entries.
+Sixteen pooled labels: degree 15 barycentric leading rule; raw ranks j+5 versus pooled polynomial ranks j+4.
+Physical pair variance identity holds identically, including a+b=0; no division by pooled defect.
+Weighted scalar profile kernel: exact 7-by-7 Gram reproduces every degree <=6 monomial.

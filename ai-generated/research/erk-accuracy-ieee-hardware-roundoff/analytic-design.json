@@ -1,0 +1,20 @@
+{
+ "exactSolution": "Y(t0+tau)=((x0-t0*y0) exp(-tau)+(t0+tau)y0 exp(2tau), y0 exp(2tau))",
+ "globalChannels": [
+  "truncationExactGrid",
+  "externalClockGrid",
+  "tableauStorage",
+  "arithmetic",
+  "total"
+ ],
+ "grid": "Global fixed target 1/4. Ideal reference with exact grid t0+n*h, second reference with t_n rounded once as in native solver.",
+ "localChannels": [
+  "truncation",
+  "tableauStorage",
+  "arithmetic",
+  "total"
+ ],
+ "model": "noncommuting-linear-time",
+ "normalization": "u times Euclidean norm of exact-flow increment or final state; signed vectors summed before computing RMS. 320-bit reference, dual precision exact-flow calculation.",
+ "scope": "Reuse frozen analytic application, all local states/methods/formats/steps/policies and all existing trajectory states for this model."
+}

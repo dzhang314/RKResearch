@@ -1,0 +1,16 @@
+{
+ "MPFR": "MPFR 4.2.2",
+ "directedIntervals": 0,
+ "dyadicEqualityChecks": 288,
+ "format": 32,
+ "global": true,
+ "gmpy2": "2.3.2",
+ "independentRationalSteps": 0,
+ "independentRationalZeroDifferences": 0,
+ "maxDirectedIntervalWidth": 0.0,
+ "maxHPReferenceDifference": 4.082614706529696e-57,
+ "maxHPRelativeDifference": 1.3967876337807116e-56,
+ "nativeCoordinatesReplayed": 4032,
+ "records": 576,
+ "signedZeroDifferences": 0
+}

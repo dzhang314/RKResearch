@@ -1,0 +1,87 @@
+{
+ "allFMAInstructionCount": 6,
+ "binarySHA256": "d873257aca2a843339623d9a53a3560a1dd2b8a8bfb231b889e3bdf6bee5d4fa",
+ "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+ "cpu": "processor\t: 0\nvendor_id\t: AuthenticAMD\ncpu family\t: 25\nmodel\t\t: 17\nmodel name\t: AMD EPYC 9V74 80-Core Processor\nstepping\t: 1\nmicrocode\t: 0x1000065\ncpu MHz\t\t: 2596.150\ncache size\t: 1024 KB\nphysical id\t: 0\nsiblings\t: 9\ncore id\t\t: 0\ncpu cores\t: 9\napicid\t\t: 0\ninitial apicid\t: 0\nfpu\t\t: yes\nfpu_exception\t: yes\ncpuid level\t: 28\nwp\t\t: yes\nflags\t\t: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology nonstop_tsc cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext cpuid_fault vmmcall fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves avx512_bf16 clzero xsaveerptr arat npt nrip_save tsc_scale vmcb_clean flushbyasid pausefilter pfthreshold v_vmsave_vmload avx512vbmi umip avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid fsrm arch_capabilities\nbugs\t\t: sysret_ss_attrs null_seg spectre_v1 spectre_v2 spec_store_bypass srso spectre_v2_user tsa\nbogomips\t: 5192.30\nTLB size\t: 3584 4K pages\nclflush size\t: 64\ncache_alignment\t: 64\naddress sizes\t: 46 bits physical, 48 bits virtual\npower management:",
+ "flags": [
+  "-std=c++20",
+  "-O3",
+  "-fno-fast-math",
+  "-ffp-contract=off",
+  "-frounding-math",
+  "-fno-tree-vectorize",
+  "-mavx",
+  "-mfma"
+ ],
+ "ldVersion": "ldd (Debian GLIBC 2.41-12+deb13u5) 2.41",
+ "machine": "x86_64",
+ "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+ "rhsSHA256": "150519eee7c9dbb419e6c70971eb1cc390a128045be4f0df8b6c357049a65059",
+ "runs": {
+  "global32": {
+   "caseInputsSHA256": "de9d1b9e7402be134bfb20982dec87f911cf0ddf6fe7f0d979840db7a6420a07",
+   "compressedSHA256": "0d6a9f440e0070f4f99ede13d2dacb0edfd4cc1ae752c30e9d5c4b28af60d856",
+   "rawTextSHA256": "522a6e7604a9c36ae5650ca34435893992f4e8e5ed81b71d4b3cd931e91dd8b0",
+   "records": 576,
+   "report": "digits=24 sizeof=4 emin_at_normal=-126 emax=127 FLT_EVAL_METHOD=0 fegetround=0 MXCSR=0x1f80\nrecords=576 nonfinite=0 flags=0",
+   "tableInputsSHA256": "62a543e8ef0c44376f83eb45e333178e99026aa6c31ae6d979efc5886614b8be"
+  },
+  "global64": {
+   "caseInputsSHA256": "e634f3fd6915717a2271bc70e32705b1c6b42015f157ce41a4ae119ac88ea86e",
+   "compressedSHA256": "6d5813b1ebe8cea48a08f66f1e02b031ba67c4c84e6cc51f10c2c1c20174af0c",
+   "rawTextSHA256": "de5bd658b563506a8618d27a30ae062bbe3ab34745e31709ea052879746fd962",
+   "records": 576,
+   "report": "digits=53 sizeof=8 emin_at_normal=-1022 emax=1023 FLT_EVAL_METHOD=0 fegetround=0 MXCSR=0x1f80\nrecords=576 nonfinite=0 flags=0",
+   "tableInputsSHA256": "f1382e71012cfee55ccb7a765d0774ba7c54e01092ddd87530dfc5a72b695f41"
+  },
+  "local32": {
+   "caseInputsSHA256": "acffc1e7d2b3841abb3812999415f04d2f1ebc3c278cee3ee855c361f3a2b32a",
+   "compressedSHA256": "e5588812e661115ada61821cc973befd039125f8d1d58ccf2b6f72958b1c8633",
+   "rawTextSHA256": "7a59b117b0f3e1d8d7906d96be900bc980ca5217ae5261a210c8045895dc1d1e",
+   "records": 112640,
+   "report": "digits=24 sizeof=4 emin_at_normal=-126 emax=127 FLT_EVAL_METHOD=0 fegetround=0 MXCSR=0x1f80\nrecords=112640 nonfinite=0 flags=0",
+   "tableInputsSHA256": "62a543e8ef0c44376f83eb45e333178e99026aa6c31ae6d979efc5886614b8be"
+  },
+  "local64": {
+   "caseInputsSHA256": "d195fe75657cf05fddaca506e88f100095dee9c338c948f92c691285c2909977",
+   "compressedSHA256": "a0c94e717ef241d560e5883c8d2afa753517941a928320b182e082d6c575d0e4",
+   "rawTextSHA256": "c6c316f711a761a1e178453c7beaa14de760ca121d6133d64bb1d3f012a1f8ef",
+   "records": 112640,
+   "report": "digits=53 sizeof=8 emin_at_normal=-1022 emax=1023 FLT_EVAL_METHOD=0 fegetround=0 MXCSR=0x1f80\nrecords=112640 nonfinite=0 flags=0",
+   "tableInputsSHA256": "f1382e71012cfee55ccb7a765d0774ba7c54e01092ddd87530dfc5a72b695f41"
+  },
+  "probe/32/0": "digits=24 sizeof=4 emin_at_normal=-126 emax=127 FLT_EVAL_METHOD=0 fegetround=0 MXCSR=0x1f80",
+  "probe/32/1": "digits=24 sizeof=4 emin_at_normal=-126 emax=127 FLT_EVAL_METHOD=0 fegetround=0 MXCSR=0x9fc0",
+  "probe/64/0": "digits=53 sizeof=8 emin_at_normal=-1022 emax=1023 FLT_EVAL_METHOD=0 fegetround=0 MXCSR=0x1f80",
+  "probe/64/1": "digits=53 sizeof=8 emin_at_normal=-1022 emax=1023 FLT_EVAL_METHOD=0 fegetround=0 MXCSR=0x9fc0"
+ },
+ "sourceSHA256": "293d831cdb905cce30f2397f124e24cc2a9764d6328abc332c5529dbddda9952",
+ "wrappers": {
+  "double fused<double>": {
+   "header": "00000000000034b0 <double fused<double>(double, double, double)>:",
+   "instructions": [
+    "34b0:\tc4 e2 e9 99 c1       \tvfmadd132sd %xmm1,%xmm2,%xmm0"
+   ]
+  },
+  "double separate<double>": {
+   "header": "00000000000034a0 <double separate<double>(double, double, double)>:",
+   "instructions": [
+    "34a0:\tc5 fb 59 c1          \tvmulsd %xmm1,%xmm0,%xmm0",
+    "34a4:\tc5 fb 58 c2          \tvaddsd %xmm2,%xmm0,%xmm0"
+   ]
+  },
+  "float fused<float>": {
+   "header": "0000000000002ac0 <float fused<float>(float, float, float)>:",
+   "instructions": [
+    "2ac0:\tc4 e2 69 99 c1       \tvfmadd132ss %xmm1,%xmm2,%xmm0"
+   ]
+  },
+  "float separate<float>": {
+   "header": "0000000000002ab0 <float separate<float>(float, float, float)>:",
+   "instructions": [
+    "2ab0:\tc5 fa 59 c1          \tvmulss %xmm1,%xmm0,%xmm0",
+    "2ab4:\tc5 fa 58 c2          \tvaddss %xmm2,%xmm0,%xmm0"
+   ]
+  }
+ }
+}

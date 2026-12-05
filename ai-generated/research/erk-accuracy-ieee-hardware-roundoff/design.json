@@ -1,0 +1,96 @@
+{
+ "arithmeticMetrics": "Increment error vs same stored tableau increment; final stored-state error vs same exact stored-tableau map; coefficient error storage-only vs ideal tableau. Norms normalize by u times exact stored increment norm (or exact stored state norm); two disjoint state halves and whole model/pedigree weights. Separate exact-zero controls.",
+ "formatBits": [
+  32,
+  64
+ ],
+ "frozenBeforeNativeRun": true,
+ "globalDesign": {
+  "clock": "Uniform exact dyadic h=T/N; prescribe rounded t_n=RN(t0+n*h) in all implementations and references, not cumulatively updated.",
+  "methods": [
+   "Explicit midpoint",
+   "Classical RK4",
+   "Three-eighths RK4",
+   "Cash-Karp 5",
+   "Dormand-Prince 5",
+   "Verner 65 (6)"
+  ],
+  "modelIDs": [
+   "thermal-nos\u00e9-hoover",
+   "separate-field-dc-machine",
+   "noncommuting-linear-time",
+   "cattaneo-thermal-flux-memory"
+  ],
+  "stateIDs": [
+   0,
+   16
+  ],
+  "steps": [
+   16,
+   64,
+   256
+  ],
+  "target": "1/4"
+ },
+ "hLabels": [
+  "base-dyadic",
+  "base-nondyadic",
+  "small-dyadic",
+  "small-nondyadic"
+ ],
+ "modelIDs": [
+  "thermal-nos\u00e9-hoover",
+  "separate-field-dc-machine",
+  "rosenbrock-gradient",
+  "capacity-competition",
+  "resonant-three-wave-envelope",
+  "ou-second-moment",
+  "coupled-modal-beam",
+  "allen-cahn-periodic",
+  "noncommuting-linear-time",
+  "cattaneo-thermal-flux-memory"
+ ],
+ "policies": [
+  "separate",
+  "fused-sums",
+  "fused-updates",
+  "fused-both"
+ ],
+ "policyDetails": "bit0: FMA coefficient-times-slope plus accumulator for each nonzero row/output weight; bit1: FMA h*sum+y for stage/final state and c*h+t clock. All RHS operations strict separate; h*output-sum recorded separately for increment channel under all policies.",
+ "primaryMethods": [
+  "Butcher 5",
+  "Higham-Hall 5",
+  "Higham-Hall S 5",
+  "Bogacki-Shampine 5",
+  "Cash-Karp 5",
+  "Dormand-Prince 5",
+  "Fehlberg 5",
+  "Dormand-Prince 65 (5)",
+  "Dormand-Prince 65 (6)",
+  "Verner 65 (5)",
+  "Verner 65 (6)",
+  "DVERK 65 (5)",
+  "DVERK 65 (6)",
+  "Butcher 6",
+  "Fehlberg 7",
+  "Verner 7",
+  "Fehlberg 8",
+  "Verner 8",
+  "Classical RK4",
+  "Three-eighths RK4",
+  "Explicit midpoint",
+  "Heun RK2"
+ ],
+ "q": [
+  24,
+  53
+ ],
+ "reference": "Exact intended-table and stored-table mathematical increments approximated at 192-bit precision, independently replayed at 320 bits. Exact binary MPFR operation replay with IEEE exponent limits and gradual underflow. Selected outward interval reference and exact rational integer tie-even operations as independent check.",
+ "scope": "Fixed-step direct Butcher native IEEE binary32/64. No new smooth ODE census count.",
+ "scoreCandidates": [
+  "static K0 with FMA accumulation mask",
+  "conditional finite-step first-order independent relative and absolute binade perturbation energies; full RHS operation tape, no learned coefficients"
+ ],
+ "stateDrawsPerModel": 32,
+ "storage": "Exact rational A,b,c independently RN-even once to each format. c_i=sum of original A-row. State, starting clock, h independently rounded from exact rational states and h. Same stored ODE inputs and dyadic RHS constants in all arithmetic/quantization references. All stages including terminal zero-weight stage; skip exact zero RK coefficients."
+}

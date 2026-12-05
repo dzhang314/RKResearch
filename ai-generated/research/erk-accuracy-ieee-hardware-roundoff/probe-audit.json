@@ -1,0 +1,750 @@
+{
+ "32": {
+  "FTZNonIEEEExpected": {
+   "cancelling-weights-worse": [
+    1065353217,
+    1065353218
+   ],
+   "compensated-stagnation": [
+    1065353472,
+    0
+   ],
+   "half-min-normal": [
+    0,
+    0
+   ],
+   "overflow-cancellation": [
+    2139095040,
+    2139095039
+   ],
+   "reordered-weights-better": [
+    1065353218,
+    1065353217
+   ],
+   "stagnation": [
+    1065353216,
+    1065353216
+   ],
+   "subnormal-tie": [
+    0,
+    0
+   ],
+   "tiny-euler": [
+    0,
+    0
+   ]
+  },
+  "conversionsReplayed": 4784,
+  "exactPrediction": {
+   "cancelling-weights-worse": [
+    1065353217,
+    1065353218
+   ],
+   "compensated-stagnation": [
+    1065353472,
+    0
+   ],
+   "half-min-normal": [
+    4194304,
+    4194304
+   ],
+   "overflow-cancellation": [
+    2139095040,
+    2139095039
+   ],
+   "reordered-weights-better": [
+    1065353218,
+    1065353217
+   ],
+   "stagnation": [
+    1065353216,
+    1065353216
+   ],
+   "subnormal-tie": [
+    1,
+    2
+   ],
+   "tiny-euler": [
+    2,
+    2
+   ]
+  },
+  "overflowCases": 42,
+  "roundedTableauDiagnostics": {
+   "Bogacki-Shampine 5": {
+    "clockSumMismatchOverU": [
+     "0",
+     "0",
+     "0",
+     "1/4",
+     "1",
+     "-1/16",
+     "3/2",
+     "1/16"
+    ],
+    "consistencyLeakageOverU": "-1/16",
+    "numberNonzeroClockMismatches": 5
+   },
+   "Butcher 5": {
+    "clockSumMismatchOverU": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "-3/2"
+    ],
+    "consistencyLeakageOverU": "1/2",
+    "numberNonzeroClockMismatches": 1
+   },
+   "Butcher 6": {
+    "clockSumMismatchOverU": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "7/4"
+    ],
+    "consistencyLeakageOverU": "0",
+    "numberNonzeroClockMismatches": 1
+   },
+   "Cash-Karp 5": {
+    "clockSumMismatchOverU": [
+     "0",
+     "0",
+     "1/4",
+     "-1",
+     "-1",
+     "-1/32"
+    ],
+    "consistencyLeakageOverU": "-1/4",
+    "numberNonzeroClockMismatches": 4
+   },
+   "Classical RK4": {
+    "clockSumMismatchOverU": [
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "consistencyLeakageOverU": "1/2",
+    "numberNonzeroClockMismatches": 0
+   },
+   "DVERK 65 (5)": {
+    "clockSumMismatchOverU": [
+     "0",
+     "0",
+     "1/8",
+     "2",
+     "-6",
+     "-5",
+     "3/8",
+     "-3/2"
+    ],
+    "consistencyLeakageOverU": "1/8",
+    "numberNonzeroClockMismatches": 6
+   },
+   "DVERK 65 (6)": {
+    "clockSumMismatchOverU": [
+     "0",
+     "0",
+     "1/8",
+     "2",
+     "-6",
+     "-5",
+     "3/8",
+     "-3/2"
+    ],
+    "consistencyLeakageOverU": "7/64",
+    "numberNonzeroClockMismatches": 6
+   },
+   "Dormand-Prince 5": {
+    "clockSumMismatchOverU": [
+     "0",
+     "0",
+     "1/4",
+     "0",
+     "4",
+     "9/2",
+     "-3/8"
+    ],
+    "consistencyLeakageOverU": "3/8",
+    "numberNonzeroClockMismatches": 4
+   },
+   "Dormand-Prince 65 (5)": {
+    "clockSumMismatchOverU": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "1/2",
+     "15/8",
+     "0",
+     "0"
+    ],
+    "consistencyLeakageOverU": "3/16",
+    "numberNonzeroClockMismatches": 2
+   },
+   "Dormand-Prince 65 (6)": {
+    "clockSumMismatchOverU": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "1/2",
+     "15/8",
+     "0",
+     "0"
+    ],
+    "consistencyLeakageOverU": "1/16",
+    "numberNonzeroClockMismatches": 2
+   },
+   "Explicit midpoint": {
+    "clockSumMismatchOverU": [
+     "0",
+     "0"
+    ],
+    "consistencyLeakageOverU": "0",
+    "numberNonzeroClockMismatches": 0
+   },
+   "Fehlberg 5": {
+    "clockSumMismatchOverU": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "5/4",
+     "1/2"
+    ],
+    "consistencyLeakageOverU": "-11/16",
+    "numberNonzeroClockMismatches": 2
+   },
+   "Fehlberg 7": {
+    "clockSumMismatchOverU": [
+     "0",
+     "0",
+     "-1/32",
+     "1/16",
+     "0",
+     "-1/16",
+     "7/4",
+     "5/16",
+     "2",
+     "1/8",
+     "-3/2",
+     "0",
+     "-15/4"
+    ],
+    "consistencyLeakageOverU": "3/4",
+    "numberNonzeroClockMismatches": 9
+   },
+   "Fehlberg 8": {
+    "clockSumMismatchOverU": [
+     "0",
+     "0",
+     "-1/32",
+     "1/16",
+     "0",
+     "-1/16",
+     "7/4",
+     "5/16",
+     "2",
+     "1/8",
+     "-3/2",
+     "0",
+     "-15/4"
+    ],
+    "consistencyLeakageOverU": "3/4",
+    "numberNonzeroClockMismatches": 9
+   },
+   "Heun RK2": {
+    "clockSumMismatchOverU": [
+     "0",
+     "0"
+    ],
+    "consistencyLeakageOverU": "0",
+    "numberNonzeroClockMismatches": 0
+   },
+   "Higham-Hall 5": {
+    "clockSumMismatchOverU": [
+     "0",
+     "0",
+     "1/8",
+     "0",
+     "3/8",
+     "-5",
+     "0"
+    ],
+    "consistencyLeakageOverU": "0",
+    "numberNonzeroClockMismatches": 3
+   },
+   "Higham-Hall S 5": {
+    "clockSumMismatchOverU": [
+     "0",
+     "0",
+     "0",
+     "3",
+     "11/16",
+     "-23/4",
+     "3/8"
+    ],
+    "consistencyLeakageOverU": "-3/8",
+    "numberNonzeroClockMismatches": 4
+   },
+   "Three-eighths RK4": {
+    "clockSumMismatchOverU": [
+     "0",
+     "0",
+     "1/2",
+     "0"
+    ],
+    "consistencyLeakageOverU": "0",
+    "numberNonzeroClockMismatches": 1
+   },
+   "Verner 65 (5)": {
+    "clockSumMismatchOverU": [
+     "0",
+     "0",
+     "0",
+     "-1/4",
+     "1",
+     "1/16",
+     "-2",
+     "5/4"
+    ],
+    "consistencyLeakageOverU": "3/8",
+    "numberNonzeroClockMismatches": 5
+   },
+   "Verner 65 (6)": {
+    "clockSumMismatchOverU": [
+     "0",
+     "0",
+     "0",
+     "-1/4",
+     "1",
+     "1/16",
+     "-2",
+     "5/4"
+    ],
+    "consistencyLeakageOverU": "1/32",
+    "numberNonzeroClockMismatches": 5
+   },
+   "Verner 7": {
+    "clockSumMismatchOverU": [
+     "0",
+     "0",
+     "-1/64",
+     "0",
+     "-1/2",
+     "-3/32",
+     "2",
+     "5/16",
+     "2",
+     "3/16",
+     "-1/2",
+     "-1/2",
+     "-2"
+    ],
+    "consistencyLeakageOverU": "-1/16",
+    "numberNonzeroClockMismatches": 10
+   },
+   "Verner 8": {
+    "clockSumMismatchOverU": [
+     "0",
+     "0",
+     "-1/64",
+     "0",
+     "-1/2",
+     "-3/32",
+     "2",
+     "5/16",
+     "2",
+     "3/16",
+     "-1/2",
+     "-1/2",
+     "-2"
+    ],
+    "consistencyLeakageOverU": "1/4",
+    "numberNonzeroClockMismatches": 10
+   }
+  },
+  "subnormalCases": 182,
+  "zeroCases": 215
+ },
+ "64": {
+  "FTZNonIEEEExpected": {
+   "cancelling-weights-worse": [
+    4607182418800017409,
+    4607182418800017410
+   ],
+   "compensated-stagnation": [
+    4607182418800017664,
+    0
+   ],
+   "half-min-normal": [
+    0,
+    0
+   ],
+   "overflow-cancellation": [
+    9218868437227405312,
+    9218868437227405311
+   ],
+   "reordered-weights-better": [
+    4607182418800017410,
+    4607182418800017409
+   ],
+   "stagnation": [
+    4607182418800017408,
+    4607182418800017408
+   ],
+   "subnormal-tie": [
+    0,
+    0
+   ],
+   "tiny-euler": [
+    0,
+    0
+   ]
+  },
+  "conversionsReplayed": 4784,
+  "exactPrediction": {
+   "cancelling-weights-worse": [
+    4607182418800017409,
+    4607182418800017410
+   ],
+   "compensated-stagnation": [
+    4607182418800017664,
+    0
+   ],
+   "half-min-normal": [
+    2251799813685248,
+    2251799813685248
+   ],
+   "overflow-cancellation": [
+    9218868437227405312,
+    9218868437227405311
+   ],
+   "reordered-weights-better": [
+    4607182418800017410,
+    4607182418800017409
+   ],
+   "stagnation": [
+    4607182418800017408,
+    4607182418800017408
+   ],
+   "subnormal-tie": [
+    1,
+    2
+   ],
+   "tiny-euler": [
+    2,
+    2
+   ]
+  },
+  "overflowCases": 6,
+  "roundedTableauDiagnostics": {
+   "Bogacki-Shampine 5": {
+    "clockSumMismatchOverU": [
+     "0",
+     "0",
+     "0",
+     "-1/2",
+     "0",
+     "5/32",
+     "-3/2",
+     "5/64"
+    ],
+    "consistencyLeakageOverU": "-5/64",
+    "numberNonzeroClockMismatches": 4
+   },
+   "Butcher 5": {
+    "clockSumMismatchOverU": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "1/2"
+    ],
+    "consistencyLeakageOverU": "1/4",
+    "numberNonzeroClockMismatches": 1
+   },
+   "Butcher 6": {
+    "clockSumMismatchOverU": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "-3/4"
+    ],
+    "consistencyLeakageOverU": "3/4",
+    "numberNonzeroClockMismatches": 1
+   },
+   "Cash-Karp 5": {
+    "clockSumMismatchOverU": [
+     "0",
+     "0",
+     "-1/8",
+     "1/2",
+     "-1/4",
+     "1/16"
+    ],
+    "consistencyLeakageOverU": "0",
+    "numberNonzeroClockMismatches": 4
+   },
+   "Classical RK4": {
+    "clockSumMismatchOverU": [
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "consistencyLeakageOverU": "-1/2",
+    "numberNonzeroClockMismatches": 0
+   },
+   "DVERK 65 (5)": {
+    "clockSumMismatchOverU": [
+     "0",
+     "0",
+     "-3/16",
+     "-2",
+     "6",
+     "3",
+     "-5/8",
+     "-4"
+    ],
+    "consistencyLeakageOverU": "1/8",
+    "numberNonzeroClockMismatches": 6
+   },
+   "DVERK 65 (6)": {
+    "clockSumMismatchOverU": [
+     "0",
+     "0",
+     "-3/16",
+     "-2",
+     "6",
+     "3",
+     "-5/8",
+     "-4"
+    ],
+    "consistencyLeakageOverU": "0",
+    "numberNonzeroClockMismatches": 6
+   },
+   "Dormand-Prince 5": {
+    "clockSumMismatchOverU": [
+     "0",
+     "0",
+     "-1/8",
+     "3",
+     "-11/2",
+     "-1",
+     "1/8"
+    ],
+    "consistencyLeakageOverU": "-1/8",
+    "numberNonzeroClockMismatches": 5
+   },
+   "Dormand-Prince 65 (5)": {
+    "clockSumMismatchOverU": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "-1/2",
+     "1/4",
+     "-2",
+     "0"
+    ],
+    "consistencyLeakageOverU": "1/8",
+    "numberNonzeroClockMismatches": 3
+   },
+   "Dormand-Prince 65 (6)": {
+    "clockSumMismatchOverU": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "-1/2",
+     "1/4",
+     "-2",
+     "0"
+    ],
+    "consistencyLeakageOverU": "5/16",
+    "numberNonzeroClockMismatches": 3
+   },
+   "Explicit midpoint": {
+    "clockSumMismatchOverU": [
+     "0",
+     "0"
+    ],
+    "consistencyLeakageOverU": "0",
+    "numberNonzeroClockMismatches": 0
+   },
+   "Fehlberg 5": {
+    "clockSumMismatchOverU": [
+     "0",
+     "0",
+     "0",
+     "2",
+     "13/4",
+     "1"
+    ],
+    "consistencyLeakageOverU": "-1/8",
+    "numberNonzeroClockMismatches": 3
+   },
+   "Fehlberg 7": {
+    "clockSumMismatchOverU": [
+     "0",
+     "0",
+     "0",
+     "-1/16",
+     "0",
+     "-1/8",
+     "-1/4",
+     "-13/32",
+     "13",
+     "-51/8",
+     "-7/2",
+     "0",
+     "-9/2"
+    ],
+    "consistencyLeakageOverU": "-3/8",
+    "numberNonzeroClockMismatches": 8
+   },
+   "Fehlberg 8": {
+    "clockSumMismatchOverU": [
+     "0",
+     "0",
+     "0",
+     "-1/16",
+     "0",
+     "-1/8",
+     "-1/4",
+     "-13/32",
+     "13",
+     "-51/8",
+     "-7/2",
+     "0",
+     "-9/2"
+    ],
+    "consistencyLeakageOverU": "-3/8",
+    "numberNonzeroClockMismatches": 8
+   },
+   "Heun RK2": {
+    "clockSumMismatchOverU": [
+     "0",
+     "0"
+    ],
+    "consistencyLeakageOverU": "0",
+    "numberNonzeroClockMismatches": 0
+   },
+   "Higham-Hall 5": {
+    "clockSumMismatchOverU": [
+     "0",
+     "0",
+     "-1/8",
+     "0",
+     "0",
+     "2",
+     "0"
+    ],
+    "consistencyLeakageOverU": "0",
+    "numberNonzeroClockMismatches": 2
+   },
+   "Higham-Hall S 5": {
+    "clockSumMismatchOverU": [
+     "0",
+     "0",
+     "-3/8",
+     "-1",
+     "-9/4",
+     "7/4",
+     "-3/8"
+    ],
+    "consistencyLeakageOverU": "3/8",
+    "numberNonzeroClockMismatches": 5
+   },
+   "Three-eighths RK4": {
+    "clockSumMismatchOverU": [
+     "0",
+     "0",
+     "-1/2",
+     "0"
+    ],
+    "consistencyLeakageOverU": "0",
+    "numberNonzeroClockMismatches": 1
+   },
+   "Verner 65 (5)": {
+    "clockSumMismatchOverU": [
+     "0",
+     "0",
+     "0",
+     "-1",
+     "0",
+     "-5/32",
+     "2",
+     "5/4"
+    ],
+    "consistencyLeakageOverU": "-1/8",
+    "numberNonzeroClockMismatches": 4
+   },
+   "Verner 65 (6)": {
+    "clockSumMismatchOverU": [
+     "0",
+     "0",
+     "0",
+     "-1",
+     "0",
+     "-5/32",
+     "2",
+     "5/4"
+    ],
+    "consistencyLeakageOverU": "-13/64",
+    "numberNonzeroClockMismatches": 4
+   },
+   "Verner 7": {
+    "clockSumMismatchOverU": [
+     "0",
+     "0",
+     "-1/16",
+     "0",
+     "0",
+     "-5/32",
+     "1",
+     "-3/64",
+     "2",
+     "-5/8",
+     "-1/2",
+     "-11/16",
+     "5"
+    ],
+    "consistencyLeakageOverU": "-1/8",
+    "numberNonzeroClockMismatches": 9
+   },
+   "Verner 8": {
+    "clockSumMismatchOverU": [
+     "0",
+     "0",
+     "-1/16",
+     "0",
+     "0",
+     "-5/32",
+     "1",
+     "-3/64",
+     "2",
+     "-5/8",
+     "-1/2",
+     "-11/16",
+     "5"
+    ],
+    "consistencyLeakageOverU": "0",
+    "numberNonzeroClockMismatches": 9
+   }
+  },
+  "subnormalCases": 59,
+  "zeroCases": 190
+ }
+}

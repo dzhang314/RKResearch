@@ -1,0 +1,14 @@
+Oriented determinant norm degree and leading residue at 4001: 2184 801
+Squarefree parameter factor degrees: [4, 5, 12, 14, 28, 44, 383, 415, 578, 701]
+Parameter degree, moving root partition, one oriented candidate, grade-nine rank:
+4 (1, 1, 1, 1, 1, 1, 2) 1 9
+5 (1, 1, 1, 5) 1 9
+12 (1, 1, 1, 1, 4) 1 9
+14 (1, 1, 1, 1, 4) 1 9
+28 (1, 1, 1, 5) 1 9
+44 (1, 1, 1, 1, 1, 3) 1 9
+383 (1, 1, 1, 1, 4) 1 9
+415 (1, 1, 1, 1, 2, 2) 1 9
+578 (1, 1, 1, 1, 4) 1 9
+701 (1, 1, 1, 1, 1, 3) 1 9
+All ten residue fields satisfy the exact independence test.

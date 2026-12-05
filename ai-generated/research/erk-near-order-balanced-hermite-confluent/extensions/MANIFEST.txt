@@ -1,0 +1,8 @@
+Universal constructive near-order exponent 2/(p−4), addendum to balanced Hermite construction.
+README.md: exact modified simplifying theorem, even two-singleton construction, reflected weighted adjoint and odd combined first-order lift, physical coefficient/residual scales
+verify.py: deterministic exact rational construction and derivative replay; imports base verify.py
+verify.txt: exact replay stdout (scale ratios printed after exact residual computation)
+INPUTS.sha256: base packet manifest fingerprint
+Scope: p-stage real explicit near-order p, rational families, all lower residuals allowed; no exact stage-minimum claim, not Lean-native.
+
+Independent mathematical review and root exact replay passed.

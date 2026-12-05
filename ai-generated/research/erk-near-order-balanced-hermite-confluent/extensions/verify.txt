@@ -1,0 +1,24 @@
+even p=6: exact C(r), D(s−1), extra pairing and cardinal weights; pole 1; 37 exact limit weights
+even p=8: exact C(r), D(s−1), extra pairing and cardinal weights; pole 2; 200 exact limit weights
+even p=10: exact C(r), D(s−1), extra pairing and cardinal weights; pole 3; 1205 exact limit weights
+even p=12: exact C(r), D(s−1), extra pairing and cardinal weights; pole 4
+even p=14: exact C(r), D(s−1), extra pairing and cardinal weights; pole 5
+even p=16: exact C(r), D(s−1), extra pairing and cardinal weights; pole 6
+even p=18: exact C(r), D(s−1), extra pairing and cardinal weights; pole 7
+even p=20: exact C(r), D(s−1), extra pairing and cardinal weights; pole 8
+odd p=5: exact tail identities, reflected base/strict lower, combined clock; pole 1; 17 exact constant+linear weights
+odd p=7: exact tail identities, reflected base/strict lower, combined clock; pole 3; 85 exact constant+linear weights
+odd p=9: exact tail identities, reflected base/strict lower, combined clock; pole 5; 486 exact constant+linear weights
+odd p=11: exact tail identities, reflected base/strict lower, combined clock; pole 7; 3047 exact constant+linear weights
+odd p=13: exact tail identities, reflected base/strict lower, combined clock; pole 9
+odd p=15: exact tail identities, reflected base/strict lower, combined clock; pole 11
+odd p=17: exact tail identities, reflected base/strict lower, combined clock; pole 13
+odd p=19: exact tail identities, reflected base/strict lower, combined clock; pole 15
+p=8, h=1/1000: 200 raw weights, delta/h^1=15.5206821, M h^2=4.66666667
+p=8, h=1/100000: 200 raw weights, delta/h^1=15.5002067, M h^2=4.66666667
+p=9, h=1/1000: 486 raw weights, delta/h^2=218.859063, M h^5=0.846482763
+p=9, h=1/100000: 486 raw weights, delta/h^2=217.664763, M h^5=0.840964726
+p=10, h=1/1000: 1205 raw weights, delta/h^1=30.0500496, M h^3=3.60053853
+p=10, h=1/100000: 1205 raw weights, delta/h^1=30.0005, M h^3=3.60000533
+p=11, h=1/1000: 3047 raw weights, delta/h^2=437.891453, M h^7=0.364245686
+p=11, h=1/100000: 3047 raw weights, delta/h^2=436.909591, M h^7=0.361565478

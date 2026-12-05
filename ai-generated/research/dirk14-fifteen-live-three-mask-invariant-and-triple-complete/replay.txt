@@ -1,0 +1,7 @@
+dirk14-width-twenty-nonterminal-c2-fifteen-live-census 5
+dirk14-fifteen-live-clock-one-dirty-pair-complete 5
+dirk14-degree-six-causal-same-clock-shear 7
+dirk14-width-twenty-nonterminal-c2-sixteen-live-invariant-pair 5
+dirk14-width-twenty-marked-c2-fifteen-live-rank-four-exclusion 7
+dirk14-width-twenty-nonterminal-c2-high-live-and-pair-prefix 5
+Verified 6 direct mathematical endpoint manifests and all entries.

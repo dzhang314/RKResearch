@@ -1,0 +1,77 @@
+{
+ "inputSHA256": "abf81cc51afcaa4fa3826b128c012832d6150606749c8e6fa0bcb352aa1de3d8",
+ "ranks": {
+  "Cash-Karp 54": {
+   "augmentedRankThroughPplus1": 7,
+   "gradePplus1Conditions": 20,
+   "lowerConditions": 17,
+   "p": 5,
+   "rankThroughP": 6,
+   "rankThroughPplus1": 6,
+   "stages": 6
+  },
+  "DVERK 65": {
+   "augmentedRankThroughPplus1": 9,
+   "gradePplus1Conditions": 48,
+   "lowerConditions": 37,
+   "p": 6,
+   "rankThroughP": 8,
+   "rankThroughPplus1": 8,
+   "stages": 8
+  },
+  "Dormand-Prince 54": {
+   "augmentedRankThroughPplus1": 8,
+   "gradePplus1Conditions": 20,
+   "lowerConditions": 17,
+   "p": 5,
+   "rankThroughP": 7,
+   "rankThroughPplus1": 7,
+   "stages": 7
+  },
+  "Dormand-Prince 65": {
+   "augmentedRankThroughPplus1": 9,
+   "gradePplus1Conditions": 48,
+   "lowerConditions": 37,
+   "p": 6,
+   "rankThroughP": 8,
+   "rankThroughPplus1": 8,
+   "stages": 8
+  },
+  "Fehlberg 54": {
+   "augmentedRankThroughPplus1": 7,
+   "gradePplus1Conditions": 20,
+   "lowerConditions": 17,
+   "p": 5,
+   "rankThroughP": 6,
+   "rankThroughPplus1": 6,
+   "stages": 6
+  },
+  "Fehlberg 87": {
+   "augmentedRankThroughPplus1": 14,
+   "gradePplus1Conditions": 286,
+   "lowerConditions": 200,
+   "p": 8,
+   "rankThroughP": 13,
+   "rankThroughPplus1": 13,
+   "stages": 13
+  },
+  "Verner 65": {
+   "augmentedRankThroughPplus1": 9,
+   "gradePplus1Conditions": 48,
+   "lowerConditions": 37,
+   "p": 6,
+   "rankThroughP": 8,
+   "rankThroughPplus1": 8,
+   "stages": 8
+  },
+  "Verner 87": {
+   "augmentedRankThroughPplus1": 14,
+   "gradePplus1Conditions": 286,
+   "lowerConditions": 200,
+   "p": 8,
+   "rankThroughP": 13,
+   "rankThroughPplus1": 13,
+   "stages": 13
+  }
+ }
+}

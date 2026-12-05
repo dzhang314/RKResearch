@@ -1,0 +1,4 @@
+All 25 fixed pairs and both first-clean choices; degree 4 or 2 at all inputs, all 90 residue factors squarefree.
+5,400 scalar inlets nonzero when the purely dirty unknown is absent; all other exact inlets preserve degree 1 or 2 in that clock.
+32,400 fourth-dirty and 10,080 three-dirty alternatives excluded; 720 paired roots remain and fail every next cell.
+720 next-clean and 2,160 next-dirty coprime tests. In the thirteen-clock minimal-donor chart, there is at most one dirty label.

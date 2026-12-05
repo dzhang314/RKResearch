@@ -1,0 +1,3 @@
+All 25 actual half ratios: 9,000 original fourth-dirty cases and 2,500 wrong third-label cases excluded.
+Remaining 500 projected systems have both clock integrality guards; 500 next-clean and 1,500 next-dirty gcds are one.
+The known half cannot be the extra purely dirty label in the six-dirty chart.

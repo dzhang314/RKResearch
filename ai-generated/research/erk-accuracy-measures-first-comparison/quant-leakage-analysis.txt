@@ -1,0 +1,14 @@
+zero first-order subgroup 15 ['Heun', 'Midpoint', 'RK2 a=0.1', 'RK2 a=0.01', 'RK2 a=0.001', 'RK2 a=0.000001', 'RK4 3/8', 'RK2 a=-1', 'RK2 a=2/3', 'RK2 a=2', 'RK4 a32=1/6', 'RK4 a32=2/3', 'RK3 a=1/3,b=2/3', 'paired dyadic', 'paired nondyadic']
+order2 exact nonzero [('Heun', 0.0), ('Midpoint', 0.0), ('RK2 a=0.1', 0.19764235), ('RK2 a=0.01', 0.22642776), ('RK2 a=0.001', 0.28195441), ('RK2 a=0.000001', 0.27530206), ('RK4 3/8', 0.0), ('RK2 a=-1', 0.0), ('RK2 a=2/3', 0.25), ('RK2 a=2', 0.0), ('RK4 a32=1/6', 0.25), ('RK4 a32=2/3', 0.0625), ('RK3 a=1/3,b=2/3', 0.25), ('paired dyadic', 0.0), ('paired nondyadic', 0.0625)]
+all 1 raw order1 (np.float64(0.8154484596036102), 52) raw order2 (np.float64(0.6795951146746495), 52) residual order2 (np.float64(0.7970635394099974), 52)
+all 8 raw order1 (np.float64(0.8379106771103074), 52) raw order2 (np.float64(0.6689904721591164), 52) residual order2 (np.float64(0.7943298375965593), 52)
+all 64 raw order1 (np.float64(0.8512147194930996), 52) raw order2 (np.float64(0.634002761678181), 52) residual order2 (np.float64(0.7955394869583255), 52)
+zero-first-order 1 raw order1 (None, 0) raw order2 (np.float64(0.8613295536445494), 52) residual order2 (np.float64(0.8613295536445494), 52)
+zero-first-order 8 raw order1 (None, 0) raw order2 (np.float64(0.8643048027303749), 52) residual order2 (np.float64(0.8643048027303749), 52)
+zero-first-order 64 raw order1 (None, 0) raw order2 (np.float64(0.8643048027303749), 52) residual order2 (np.float64(0.8643048027303749), 52)
+relative deviation from asymptotic order2 1 [3.74858378e-02 4.99999993e-01 8.57524113e+02]
+relative deviation from asymptotic order2 8 [4.63309399e-03 8.16902216e-02 1.03603886e+02]
+relative deviation from asymptotic order2 64 [5.76663807e-04 9.79790293e-03 1.25402266e+01]
+rows 29664
+paired dyadic linear decay at smallest scale [(24, 0.0, 0.0), (53, 0.0, 0.0)]
+paired nondyadic linear decay at smallest scale [(24, 0.0611572265625, 0.0625), (53, 0.0611572265625, 0.0625)]

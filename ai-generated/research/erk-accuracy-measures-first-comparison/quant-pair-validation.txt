@@ -1,0 +1,1 @@
+Controlled pair matches all rooted-tree weights through order 3, shortlisted scores, stability polynomial; exact rounding differences verified at 127 precisions.

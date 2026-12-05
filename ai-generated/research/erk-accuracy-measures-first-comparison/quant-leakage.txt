@@ -1,0 +1,48 @@
+Euler {'order1MeanSquare': '0', 'order2MeanSquare': '0', 'order1RMS': 0.0, 'order2RMS': 0.0}
+Heun {'order1MeanSquare': '0', 'order2MeanSquare': '0', 'order1RMS': 0.0, 'order2RMS': 0.0}
+Midpoint {'order1MeanSquare': '0', 'order2MeanSquare': '0', 'order1RMS': 0.0, 'order2RMS': 0.0}
+RK2 a=0.1 {'order1MeanSquare': '0', 'order2MeanSquare': '5/128', 'order1RMS': 0.0, 'order2RMS': 0.19764235376052372}
+RK2 a=0.01 {'order1MeanSquare': '0', 'order2MeanSquare': '105/2048', 'order1RMS': 0.0, 'order2RMS': 0.22642776165920997}
+RK2 a=0.001 {'order1MeanSquare': '0', 'order2MeanSquare': '2605/32768', 'order1RMS': 0.0, 'order2RMS': 0.28195441300966545}
+RK2 a=0.000001 {'order1MeanSquare': '0', 'order2MeanSquare': '40690105/536870912', 'order1RMS': 0.0, 'order2RMS': 0.2753020644672835}
+RK2 a=100 {'order1MeanSquare': '13661/163840', 'order2MeanSquare': '105/2048', 'order1RMS': 0.28875617214723737, 'order2RMS': 0.22642776165920997}
+RK4 {'order1MeanSquare': '1/4', 'order2MeanSquare': '1/16', 'order1RMS': 0.5, 'order2RMS': 0.25}
+RK4 3/8 {'order1MeanSquare': '0', 'order2MeanSquare': '0', 'order1RMS': 0.0, 'order2RMS': 0.0}
+ERK5 u=0.3 {'order1MeanSquare': '61/240', 'order2MeanSquare': '47512631/121968000', 'order1RMS': 0.5041494487418058, 'order2RMS': 0.6241393851727639}
+ERK5 u=10 {'order1MeanSquare': '7479420397511/64321430224896', 'order2MeanSquare': '3042583267284704377643823606630054341987887/20033471591988688095504573272791449600000', 'order1RMS': 0.3410013716259008, 'order2RMS': 12.323757076551276}
+ERK5 u=100 {'order1MeanSquare': '2325162027409049884261621/20293954908390641840947200', 'order2MeanSquare': None, 'order1RMS': 0.33848799110344163, 'order2RMS': None}
+RK2 a=-1 {'order1MeanSquare': '0', 'order2MeanSquare': '0', 'order1RMS': 0.0, 'order2RMS': 0.0}
+RK2 a=2/3 {'order1MeanSquare': '0', 'order2MeanSquare': '1/16', 'order1RMS': 0.0, 'order2RMS': 0.25}
+RK2 a=3/4 {'order1MeanSquare': '1/4', 'order2MeanSquare': '1/16', 'order1RMS': 0.5, 'order2RMS': 0.25}
+RK2 a=3/2 {'order1MeanSquare': '1/4', 'order2MeanSquare': '1/16', 'order1RMS': 0.5, 'order2RMS': 0.25}
+RK2 a=2 {'order1MeanSquare': '0', 'order2MeanSquare': '0', 'order1RMS': 0.0, 'order2RMS': 0.0}
+RK2 a=10 {'order1MeanSquare': '45/512', 'order2MeanSquare': '5/128', 'order1RMS': 0.29646353064078557, 'order2RMS': 0.19764235376052372}
+RK4 a32=1/6 {'order1MeanSquare': '0', 'order2MeanSquare': '1/16', 'order1RMS': 0.0, 'order2RMS': 0.25}
+RK4 a32=1/4 {'order1MeanSquare': '1/4', 'order2MeanSquare': '1/16', 'order1RMS': 0.5, 'order2RMS': 0.25}
+RK4 a32=1/3 {'order1MeanSquare': '1/16', 'order2MeanSquare': '1/16', 'order1RMS': 0.25, 'order2RMS': 0.25}
+RK4 a32=2/3 {'order1MeanSquare': '0', 'order2MeanSquare': '1/256', 'order1RMS': 0.0, 'order2RMS': 0.0625}
+RK4 a32=1 {'order1MeanSquare': '1/16', 'order2MeanSquare': '1/64', 'order1RMS': 0.25, 'order2RMS': 0.125}
+RK4 a32=2 {'order1MeanSquare': '1/64', 'order2MeanSquare': '1/256', 'order1RMS': 0.125, 'order2RMS': 0.0625}
+RK4 a32=10 {'order1MeanSquare': '259/2048', 'order2MeanSquare': '277/8192', 'order1RMS': 0.35561895864815757, 'order2RMS': 0.18388441087405968}
+RK4 a32=1/100 {'order1MeanSquare': '441/4', 'order2MeanSquare': '205219/6144', 'order1RMS': 10.5, 'order2RMS': 5.7794056742814535}
+ERK5 u=1/4,alpha=1/1000 {'order1MeanSquare': '6475/2304', 'order2MeanSquare': '976594901630347/237850421760000', 'order1RMS': 1.6764038478574044, 'order2RMS': 2.026307087209862}
+ERK5 u=1/3,alpha=1/1000 {'order1MeanSquare': '127/1120', 'order2MeanSquare': '185972166365591/804188689920000', 'order1RMS': 0.3367385590378048, 'order2RMS': 0.48088916787781916}
+ERK5 u=3/5,alpha=1/1000 {'order1MeanSquare': '703/11520', 'order2MeanSquare': '12511511295203099/300767162169600000', 'order1RMS': 0.2470309809630273, 'order2RMS': 0.2039574986443955}
+ERK5 u=3/4,alpha=1/720 {'order1MeanSquare': '10327/291200', 'order2MeanSquare': '1599688058629504703429/28187993778444864000000', 'order1RMS': 0.1883178135522471, 'order2RMS': 0.2382240303820103}
+ERK5 u=4/5,alpha=1/900 {'order1MeanSquare': '5/256', 'order2MeanSquare': '321429826095199/1809150994022400', 'order1RMS': 0.13975424859373686, 'order2RMS': 0.42150786157189934}
+ERK5 u=2,alpha=1/1000 {'order1MeanSquare': '38755229/304152576', 'order2MeanSquare': '812684834886384676660663/333163356686147531980800', 'order1RMS': 0.35695987773957866, 'order2RMS': 1.5618253346445103}
+ERK5 u=1/5,alpha=1/720 {'order1MeanSquare': '121/64', 'order2MeanSquare': '105657757/117964800', 'order1RMS': 1.375, 'order2RMS': 0.9463994420022431}
+ERK5 u=3/10,alpha=1/1500 {'order1MeanSquare': '7071367/147456', 'order2MeanSquare': '916677084227936519/25934505246720000', 'order1RMS': 6.9250109486162446, 'order2RMS': 5.945237434062474}
+RK3 a=1/2,b=1 {'order1MeanSquare': '1/4', 'order2MeanSquare': '1/16', 'order1RMS': 0.5, 'order2RMS': 0.25}
+RK3 a=1/3,b=2/3 {'order1MeanSquare': '0', 'order2MeanSquare': '1/16', 'order1RMS': 0.0, 'order2RMS': 0.25}
+RK3 a=1,b=1/2 {'order1MeanSquare': '1/4', 'order2MeanSquare': '1/16', 'order1RMS': 0.5, 'order2RMS': 0.25}
+RK3 a=1/2,b=3/4 {'order1MeanSquare': '5/48', 'order2MeanSquare': '5/192', 'order1RMS': 0.3227486121839514, 'order2RMS': 0.1613743060919757}
+RK3 a=1/4,b=3/4 {'order1MeanSquare': '29/192', 'order2MeanSquare': '1297/5184', 'order1RMS': 0.3886407938787006, 'order2RMS': 0.5001928640380308}
+RK3 a=1/10,b=1 {'order1MeanSquare': '29/36', 'order2MeanSquare': '21917/583200', 'order1RMS': 0.8975274678557507, 'order2RMS': 0.19385713773061947}
+RK3 a=2,b=1 {'order1MeanSquare': '1/64', 'order2MeanSquare': '1/16', 'order1RMS': 0.125, 'order2RMS': 0.25}
+RK3 a=-1,b=1 {'order1MeanSquare': '1/64', 'order2MeanSquare': '143/1152', 'order1RMS': 0.125, 'order2RMS': 0.3523236359434951}
+RK3 a=1/5,b=2/5 {'order1MeanSquare': '4', 'order2MeanSquare': '1413511/1382400', 'order1RMS': 2.0, 'order2RMS': 1.0111899246221787}
+RK3 a=3/4,b=1 {'order1MeanSquare': '1/16', 'order2MeanSquare': '11/72', 'order1RMS': 0.25, 'order2RMS': 0.39086797998528583}
+RK3 a=1/4,b=1 {'order1MeanSquare': '1/16', 'order2MeanSquare': '227/1296', 'order1RMS': 0.25, 'order2RMS': 0.4185144214810934}
+paired dyadic {'order1MeanSquare': '0', 'order2MeanSquare': '0', 'order1RMS': 0.0, 'order2RMS': 0.0}
+paired nondyadic {'order1MeanSquare': '0', 'order2MeanSquare': '1/256', 'order1RMS': 0.0, 'order2RMS': 0.0625}

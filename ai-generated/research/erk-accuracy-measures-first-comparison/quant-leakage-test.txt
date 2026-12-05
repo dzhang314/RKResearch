@@ -1,0 +1,48 @@
+Euler
+Heun
+Midpoint
+RK2 a=0.1
+RK2 a=0.01
+RK2 a=0.001
+RK2 a=0.000001
+RK2 a=100
+RK4
+RK4 3/8
+ERK5 u=0.3
+ERK5 u=10
+ERK5 u=100
+RK2 a=-1
+RK2 a=2/3
+RK2 a=3/4
+RK2 a=3/2
+RK2 a=2
+RK2 a=10
+RK4 a32=1/6
+RK4 a32=1/4
+RK4 a32=1/3
+RK4 a32=2/3
+RK4 a32=1
+RK4 a32=2
+RK4 a32=10
+RK4 a32=1/100
+ERK5 u=1/4,alpha=1/1000
+ERK5 u=1/3,alpha=1/1000
+ERK5 u=3/5,alpha=1/1000
+ERK5 u=3/4,alpha=1/720
+ERK5 u=4/5,alpha=1/900
+ERK5 u=2,alpha=1/1000
+ERK5 u=1/5,alpha=1/720
+ERK5 u=3/10,alpha=1/1500
+RK3 a=1/2,b=1
+RK3 a=1/3,b=2/3
+RK3 a=1,b=1/2
+RK3 a=1/2,b=3/4
+RK3 a=1/4,b=3/4
+RK3 a=1/10,b=1
+RK3 a=2,b=1
+RK3 a=-1,b=1
+RK3 a=1/5,b=2/5
+RK3 a=3/4,b=1
+RK3 a=1/4,b=1
+paired dyadic
+paired nondyadic

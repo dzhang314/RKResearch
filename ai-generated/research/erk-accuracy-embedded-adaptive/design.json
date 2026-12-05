@@ -1,0 +1,86 @@
+{
+ "adaptiveStarts": 1,
+ "additionalLocalEstimators": [
+  "separateIncrement",
+  "separateState"
+ ],
+ "background": "All ODE formulations already catalogued; no new structural census count. No tuning to holdout. Scope local+finite horizon adaptive trials, not a universal adaptive-method ranking.",
+ "controller": "RMS physical absolute errors in frozen dimensionless coordinates. I controller exponent 1/p, safety 0.9, factors [1/5,5], dyadic integer-grid quantization (T/2^20); no dense output; reject if estimate > tolerance, includes RHS evaluations for rejected steps. Reuse first derivative on rejected same-state attempts; FSAL only when exact rounded row/output identity.",
+ "discovery": [
+  "ou-second-moment",
+  "coupled-modal-beam",
+  "separate-field-dc-machine",
+  "capacity-competition",
+  "resonant-three-wave-envelope",
+  "rosenbrock-gradient"
+ ],
+ "estimatorConvention": "difference weights d=b-low stored independently; centered=sum_{j>1}d_j(f_j-f_1), mathematically exact identity because sum d=0.",
+ "estimatorVariants": [
+  "direct",
+  "centered"
+ ],
+ "holdout": [
+  "noncommuting-linear-time",
+  "cattaneo-thermal-flux-memory",
+  "becker-doering-closed",
+  "cahn-hilliard-periodic",
+  "toda-open-four",
+  "brockett-double-bracket"
+ ],
+ "localPrecisions": [
+  11,
+  24,
+  53,
+  113
+ ],
+ "maxRHS": 4096,
+ "methods": [
+  "Cash-Karp 54",
+  "Dormand-Prince 54",
+  "Fehlberg 54",
+  "Dormand-Prince 65",
+  "Verner 65",
+  "DVERK 65",
+  "Fehlberg 87",
+  "Verner 87"
+ ],
+ "models": [
+  "ou-second-moment",
+  "coupled-modal-beam",
+  "separate-field-dc-machine",
+  "capacity-competition",
+  "resonant-three-wave-envelope",
+  "rosenbrock-gradient",
+  "noncommuting-linear-time",
+  "cattaneo-thermal-flux-memory",
+  "becker-doering-closed",
+  "cahn-hilliard-periodic",
+  "toda-open-four",
+  "brockett-double-bracket"
+ ],
+ "precisionToleranceExponents": {
+  "113": [
+   12,
+   20,
+   28,
+   36,
+   44,
+   52
+  ],
+  "24": [
+   12,
+   20,
+   28,
+   36
+  ],
+  "53": [
+   12,
+   20,
+   28,
+   36,
+   44,
+   52
+  ]
+ },
+ "stepExperiments": "four local h, two exact dyadic starting nodes and independent certified Taylor references"
+}

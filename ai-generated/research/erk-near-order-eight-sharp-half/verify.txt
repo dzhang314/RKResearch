@@ -1,0 +1,9 @@
+000a1111 [1, 2] [6, 7, 8] [3, 5]
+00a01011 [1, 2, 4] [5, 7] [6, 8]
+00a0101b [1, 2, 4, 6] [5, 7] []
+00a01111 [1, 2] [5, 7, 8] [4, 6]
+00a01b11 [1, 2, 4] [5, 7, 8] []
+00ab1111 [1, 2] [5, 6, 7, 8] []
+49 parity geometries: 16 endpoint, 19 regular-excess, 7 prefix-Newton, 1 incompatible means, 6 explicitly excluded.
+Exact moment targets and general one-slow comparison coefficient p6..50; critical means and two-node orthogonality verified.
+Symbolic support identities, all p8 prefix Newton replacements, and N5−N6: exact.

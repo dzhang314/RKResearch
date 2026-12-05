@@ -1,0 +1,3 @@
+Forward rank identities, division guard, determinant and all three repeated-clock values: exact.
+Prime 10000019 six-coordinate normalizations all units; 50 grids each preserve all 14 distinct labels.
+6,600 ordered pairs: 50 fixed/fixed and 100 Gauss midpoint/own-donor doublings, no others.

@@ -1,0 +1,17 @@
+primitive projection bidegrees in z and r,t,x: (135,85), (81,85), (175,85); alternate nonvertical factors excluded at the simple 1009 place
+primitive twisted-cubic Chow section: no tenth clock, degrees (21,15,18); 5,044 terms, irreducible over Q; probe 442 mod 1009
+finite-affine z residue orbit degrees kept/rejected: [(1, False), (1, False), (1, True), (1, True), (1, True), (1, True), (1, True), (1, True), (1, True), (1, True), (1, True), (1, True), (1, True), (1, True), (2, True), (3, False), (3, False), (3, False), (8, False), (218, False)]
+pole test 1 1 0
+pole test 1 1 0
+pole test 2 1 85
+pole test 2 1 0
+pole test 2 1 2
+pole test 2 1 0
+pole test 2 1 2
+pole test 2 1 4
+pole test 2 2 2
+pole test 2 2 2
+pole test 2 2 2
+pole test 2 6 0
+all 218-, 8- and 3-degree original affine residues excluded; 14 finite affine z residues, 10 t-pole z residues, overlap only 0
+23 finite z candidates over F_65537^2, or 24 projectively; no r-pole or x-pole over finite z

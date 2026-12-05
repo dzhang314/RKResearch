@@ -1,0 +1,2 @@
+five mapped Gauss triples: cubic orthogonality, ten pairwise gcds one, all disjoint from seven fixed nodes and five possible half clocks
+all 105 degree-five fixed hull integrals nonzero at split prime 1321; product 732

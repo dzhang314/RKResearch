@@ -1,0 +1,5 @@
+cubic-defect coefficients at 1,2,a: [0, 0, a - 1]
+first compensated a read requires a same-clock incoming g read: a**3*(a - 2)**2/(16*(a - 1))
+third nonzero compensated clock: two original incoming-sum ratios -y**2*(y - 2)*(-5*a*y + 6*a + 4*y**2 - 4*y)/(16*(a - 2)) y**2*(-a + y)*(y - 2)**2/(a**2*(a - 2)**2)
+five distinct interior-node roots mod 113: [7, 21, 57, 93, 107] ; all 60 ordered-triple factors nonzero; product 82
+split prime 1321: 400 independent donor triples, 1200 nonzero two-donor/receiving-clock determinants; products 983 809

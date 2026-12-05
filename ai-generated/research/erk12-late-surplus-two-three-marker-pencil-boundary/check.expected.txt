@@ -1,0 +1,7 @@
+primitive projection bidegrees in z and r,t,x: (135,85), (81,85), (175,85); alternate nonvertical factors excluded at the simple 1009 place
+minor content apart from the numerical scale: [('r - 2', 2), ('t', 1), ('z - 2', 2), ('z - r', 2)]
+scale-marker pencil: primitive degrees (30,21,48); 21037 terms; generic probe 576 mod 1009
+primitive twisted-cubic Chow section: no tenth clock, degrees (21,15,18); 5,044 terms, irreducible over Q; probe 442 mod 1009
+integral test: 251 geometric base values to ten prime-field values; z factors [0, 6308, 13136, 15236, 22143, 24772, 40760, 52399, 65535, 65536]
+scale-pole orbits (ascending coefficients): [[0, 1], [2004, 41326, 1], [5998, 57699, 1], [65533, 1]]
+ten integral base values, six scale-pole base values, intersection 0; fifteen finite or sixteen projective reductions

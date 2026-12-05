@@ -1,0 +1,8 @@
+primitive projection bidegrees in z and r,t,x: (135,85), (81,85), (175,85); alternate nonvertical factors excluded at the simple 1009 place
+four true multidegrees (8,4,0,2), (4,4,5,0), (5,3,5,3), (18,10,6,4); generic residue 141 (mod 1009); multihomogeneous bound 7528
+z = infinity: 35 units of ramification carry at least four zeros each; forced degree at least 140
+z = 0 : 30 exact support inequalities; forced degree at least 476
+z = 2 : 18 exact support inequalities; forced degree at least 168
+z = 3 : 2 exact support inequalities; forced degree at least 140
+z = 5/3 : 2 exact support inequalities; forced degree at least 40
+total section degree 4066; 964 forced nonphysical zeros; at most 3102 physical inlet quadruples in characteristic zero

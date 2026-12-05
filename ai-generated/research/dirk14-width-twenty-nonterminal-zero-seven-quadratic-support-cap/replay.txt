@@ -1,0 +1,4 @@
+pin dirk14-width-twenty-nonterminal-zero-pool-rank-seven d948f4426b3fc7b8208fd9be0af9519a0ae318a209672b1efa156c9c0c6ebeb9
+pin dirk14-width-twenty-tight-five-distinct-quadratic-ghosts-exclusion 39ceb85ad2419c31a273196ad631166f39518860a8c791b0014b0d99f29793c8
+seven paired labels and six ghosts: F7 local kernel rank6, F6 rank-one exterior
+support census: sole nonsingleton high case six live ghosts at five labels; monomial degree and mark guards

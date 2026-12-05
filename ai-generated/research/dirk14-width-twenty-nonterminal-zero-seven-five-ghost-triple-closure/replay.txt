@@ -1,0 +1,4 @@
+pin dirk14-width-twenty-nonterminal-zero-pool-rank-seven d948f4426b3fc7b8208fd9be0af9519a0ae318a209672b1efa156c9c0c6ebeb9
+split prime 1321: 140 third-hull critical values 183; 420 padded resultant squares 30; leading drops 0
+split prime 1657: 140 third-hull critical values 824; 420 padded resultant squares 1002; leading drops 7
+triple dispatch: K grade6 impossible, exact invariant grade5 hyperplane impossible

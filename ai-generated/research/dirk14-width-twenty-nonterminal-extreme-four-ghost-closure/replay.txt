@@ -1,0 +1,5 @@
+pin dirk14-width-twenty-nonterminal-rank-thirteen-cyclic-ingress af0254cf1a1c964874860aadd5fdafa65704784515815e09e43f2934259313bc
+pin proof dirk_grade_five_single_head_refunded_fifth_debut_through_seven_20261123.md cc2315ff46a4b672b05bf85bca71b975e9db8e27f9153c439d46e5ce4f62b4fb
+unanchored primitive rank3 versus trace rank2; anchored rank2 spans full trace
+origin cardinals degree<=2; actual A kills E6 and all F7 pure values at origin vanish
+L7(0)=-1; four-ghost extreme allocations delta=0,1 excluded

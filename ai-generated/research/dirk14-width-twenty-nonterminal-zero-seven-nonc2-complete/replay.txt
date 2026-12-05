@@ -1,0 +1,7 @@
+pin dirk14-width-twenty-nonterminal-zero-seven-sparse-clean-complete a566e9cf4dcc6a99cbda55a620c602421e3e65a80fadcfc6ccfeadf4746054aa
+pin dirk14-width-twenty-nonterminal-rank-thirteen-cyclic-ingress af0254cf1a1c964874860aadd5fdafa65704784515815e09e43f2934259313bc
+split prime 643: 140 first-clean quartic dirty-root determinants 38
+split prime 673: 140 first-clean quartic dirty-root determinants 404
+four-clean physical dispatch: seven live ordinary Gauss nodes excluded; eight nodes force rank5 mask, impossible first mixed clean
+non-C(2) seven zero-pooled labels completely excluded in original nonterminal (13,15,19)
+C(2) literal zero first row excludes required Legendre evaluation; entire seven-zero-pool branch excluded

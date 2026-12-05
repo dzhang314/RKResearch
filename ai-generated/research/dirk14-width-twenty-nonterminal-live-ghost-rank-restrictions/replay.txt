@@ -1,0 +1,6 @@
+dirk14-width-twenty-nonterminal-rank-thirteen-cyclic-ingress 5
+dirk14-width-twenty-nonterminal-extreme-four-ghost-closure 6
+dirk14-width-twenty-tight-five-ghost-invariant-cubic-exclusion 5
+Verified 3 direct mathematical endpoint manifests and all entries.
+four/five/seven-ghost exterior rank caps and anchored scalar degree budgets
+live15 case empty; live14 census (2,4), (3,3), (6,0)

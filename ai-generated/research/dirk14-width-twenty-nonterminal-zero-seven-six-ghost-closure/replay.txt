@@ -1,0 +1,9 @@
+pin dirk14-width-twenty-nonterminal-zero-seven-quadratic-support-cap e59f3591462333c1eade1ae4e1748813cf080440a30ee03d939f13a9d63fba1c
+pin dirk14-width-twenty-nonterminal-zero-pool-rank-seven d948f4426b3fc7b8208fd9be0af9519a0ae318a209672b1efa156c9c0c6ebeb9
+pin dirk14-width-twenty-tight-one-clock-moving-cubic-singleton 6b42a6eb2d5dd1f0d212de0e382645cbde263bfe4d171a07c3649671cfaf9af2
+pin dirk14-width-twenty-tight-third-moving-cubic-ghost-exterior-reduction 13614e9acad1b4a79f04a2dccbcbb74e6728ecc33f138d01313b296ffa61a6f5
+pin dirk14-width-twenty-tight-fourth-moving-cubic-radau-reduction eceb1ffba8410eec80043affd4d36cb0333eb067314e670d9687a5074e9afd8c
+pin dirk14-width-twenty-tight-nonterminal-complete-exclusion 52ce592e269d47ca8b9609b2b124f7b8d6c28a7ef06d8b7dd51162ef207e2f84
+split prime 643: 140 squared quotient norms 64; 420 homogeneous degree-five ranks 21/21
+split prime 673: 140 squared quotient norms 293; 420 homogeneous degree-five ranks 21/21
+six-ghost dispatch: noninvariant L, pooled support>=3, raw support5, singleton quadratic and genuine cubic flags

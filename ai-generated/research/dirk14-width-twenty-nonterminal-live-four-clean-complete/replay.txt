@@ -1,0 +1,9 @@
+dirk14-width-twenty-nonterminal-rank-thirteen-cyclic-ingress 5
+dirk14-width-twenty-nonterminal-live-ghost-rank-restrictions 5
+dirk14-width-nineteen-nonc2-joint-quartic-silent 5
+dirk14-width-nineteen-nonfull-localized-pure-core 8
+dirk14-width-nineteen-nonfull-closure 8
+dirk14-width-nineteen-nonfull-moving-mesh-norm 8
+Verified 6 direct mathematical endpoint manifests and all entries.
+rank-one cubic prefix earns anchor; two-exit case Gauss 3+2 contradiction; single-exit scalar loss E8=16
+complement degree 3 or 4; fixed 140 Radau, degree260 moving, 90 Lobatto norm endpoints reused

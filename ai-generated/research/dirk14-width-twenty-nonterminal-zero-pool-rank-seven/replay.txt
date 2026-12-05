@@ -1,0 +1,4 @@
+pin dirk14-width-twenty-nonterminal-rank-thirteen-cyclic-ingress af0254cf1a1c964874860aadd5fdafa65704784515815e09e43f2934259313bc
+seven zero pools: actual rank-five W-perp kernel, f7=8 and f5<=4
+non-C(2) literal census: (K,clean,dirty)=(2,4,14),(5,0,15),(5,1,14),(6,0,14)
+eight zero pools at f7=7: W intersection rank six and maximal invariant forward rank four

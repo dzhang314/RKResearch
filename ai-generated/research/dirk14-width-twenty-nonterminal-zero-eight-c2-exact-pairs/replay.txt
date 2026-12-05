@@ -1,0 +1,7 @@
+pin dirk14-width-twenty-nonterminal-zero-pool-rank-seven d948f4426b3fc7b8208fd9be0af9519a0ae318a209672b1efa156c9c0c6ebeb9
+pin dirk14-width-twenty-nonterminal-rank-thirteen-cyclic-ingress af0254cf1a1c964874860aadd5fdafa65704784515815e09e43f2934259313bc
+pin dirk14-width-twenty-marked-c2-fifteen-live-rank-four-exclusion 8182a9ea8cb41e7e708624ae55d8602ed54a427b7d968dd5b75ddcf984158dee
+pin proof dirk_grade_five_single_head_refunded_fifth_debut_through_seven_20261123.md cc2315ff46a4b672b05bf85bca71b975e9db8e27f9153c439d46e5ce4f62b4fb
+late origin guard: exact affine multiplier zero forces negative cubic discriminant
+fifth proper paired-prefix rank: nonzero derivative kernel forbids all completed proper pairs
+C2 exact-pair reduction: K4/m0, F5=K and full K+w excluded; f4=2, f5=3 or 4

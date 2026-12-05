@@ -1,0 +1,1 @@
+Original worker-directory manifest paths remain in INPUTS.sha256. Public sibling paths and manifest digests are in PUBLIC-INPUTS.sha256. README whitespace normalized; mathematical text and exact replay unchanged.

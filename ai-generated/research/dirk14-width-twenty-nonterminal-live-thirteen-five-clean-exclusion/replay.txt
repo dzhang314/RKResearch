@@ -1,0 +1,7 @@
+dirk14-width-twenty-nonterminal-rank-thirteen-cyclic-ingress 5
+dirk14-width-twenty-nonterminal-live-three-clean-exclusion 5
+dirk14-width-twenty-nonterminal-live-four-clean-complete 5
+dirk14-width-twenty-nonterminal-live-thirteen-four-clean-reductions 5
+Verified 4 direct mathematical endpoint manifests and all entries.
+five-clean quotient cap, cubic reduction, all-five effective support impossible
+four effective labels with independent fifth root; anchored complementary cubic/quartic norm transfer

@@ -1,0 +1,1 @@
+Swapped shifted mask, nonzero rescaled moments and augmented Hankel determinants verified

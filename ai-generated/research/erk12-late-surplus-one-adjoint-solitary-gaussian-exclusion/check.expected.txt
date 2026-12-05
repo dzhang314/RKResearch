@@ -1,0 +1,2 @@
+Positive-degree moment determinants, true third-clock fifth defect, and clean quartic interpolant checked over Q.
+Fourth active equation factors as (x-y)(y-2)(y^3-2y^2-4v)/5, contradicting the earlier required nonzero discrepancy.

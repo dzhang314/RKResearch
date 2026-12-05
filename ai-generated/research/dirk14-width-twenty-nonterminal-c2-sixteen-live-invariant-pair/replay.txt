@@ -1,0 +1,10 @@
+dirk14-width-twenty-nonterminal-rank-thirteen-cyclic-ingress 5
+dirk14-width-twenty-nonterminal-live-ghost-rank-restrictions 5
+dirk14-width-twenty-nonterminal-live-three-clean-exclusion 5
+dirk14-width-twenty-nonterminal-c2-high-live-and-pair-prefix 5
+dirk14-width-twenty-marked-c2-fifteen-live-rank-four-exclusion 7
+dirk14-degree-six-causal-same-clock-shear 7
+Verified 6 direct mathematical endpoint manifests and all entries.
+Exact zero-base residual: P2(sigma) = -t^2(7t-2)^2/[135(3t-1)(4t-1)^2(10t-3)]
+Inherited guards cover all denominators; t=2/7 forces residual and fourth clock both 2/3.
+Singleton rational ranks, degree-15 barycentric moment and moving-hull budgets: exact.

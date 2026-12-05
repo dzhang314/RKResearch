@@ -1,0 +1,3 @@
+Arbitrary triangular support + fifth-stage identity pass.
+Effective and original-weight polynomial masks pass.
+Moment targets, positive determinant, node/weight recovery and exponent arithmetic pass.

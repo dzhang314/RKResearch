@@ -1,0 +1,8 @@
+dirk14-width-twenty-nonterminal-c2-high-live-and-pair-prefix 5
+dirk14-width-twenty-nonterminal-zero-eight-c2-exact-pairs 6
+dirk14-width-twenty-nonterminal-c2-sixteen-live-invariant-pair 5
+dirk14-width-twenty-nonterminal-c2-fifteen-live-census 5
+Verified 4 direct mathematical endpoint manifests and all entries.
+Dead explicit fourth: exact x-weight Gauss cubic, donor numerator and head interpolant.
+No interposed repeat before fifth: donor primitive multiplier has sole root 14/15, not any earlier label.
+Fifth cross identity exact: x^3(x-1)^3 U/84, nonzero at the new proper label. Mixed rank guards checked.

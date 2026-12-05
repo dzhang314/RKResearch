@@ -1,0 +1,20 @@
+'RKResearch.Certified.AffineCoefficientList.polynomial_affine_horner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.scale_triangle_value' depends on axioms: [propext,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.tensor_diagonal_coeff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.scale_reverse_tensor_diagonal_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_infinity_mixed_coeff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_infinity_center_eval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_infinity_mixed_coeff_map' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

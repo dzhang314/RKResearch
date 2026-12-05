@@ -1,0 +1,15 @@
+{
+  "ancestor_object_files": 10825,
+  "ancestor_object_sha256": "a73a465e69a6abf18770999bae933aaffd0e280201e7f4e23e46ef314db9e990",
+  "centers_packet_sha256": "118b8013dfa73f27c8e28fc3225508c77685baf7117df0f64a17e8136811f16e",
+  "lean_executable_sha256": "db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97afa546e20c00",
+  "public_parent": "829520b596858d8c833821510a765a829fb55c59",
+  "result_object_files": 10845,
+  "result_object_sha256": "a763b3a310e4822c0b35f3ead0da39c8bfe1735b6e21ffe15f43f0f70b8423f8",
+  "stock": {
+    "Algebra/Polynomial/Coeff.olean": "b5d8d7b8cdcbdc4b51e0b34b5270204f536fe159b9f457763a28bc9a2dba4514",
+    "Algebra/Polynomial/Eval/Coeff.olean": "677a40ae269b6862d51a14fe9ad555e9f2942521c10258c4fe81661c58b2d7f0",
+    "Data/List/GetD.olean": "a06912cf5a0177a58af0e9bba164cccfef0bc66a1ea76d7afe743fa3f09a2d60",
+    "Tactic/Ring.olean": "a8692039dfd1a85e1a1f422f0f9d6ec69ccc4ba24e829b034f94c2e435e815f4"
+  }
+}

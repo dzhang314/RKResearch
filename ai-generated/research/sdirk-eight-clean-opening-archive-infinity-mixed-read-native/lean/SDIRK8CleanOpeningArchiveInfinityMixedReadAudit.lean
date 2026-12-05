@@ -1,0 +1,11 @@
+module
+
+import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveInfinityMixedRead
+
+#print axioms RKResearch.Certified.AffineCoefficientList.polynomial_affine_horner
+#print axioms RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.scale_triangle_value
+#print axioms RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.tensor_diagonal_coeff
+#print axioms RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.scale_reverse_tensor_diagonal_read
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_infinity_mixed_coeff
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_infinity_center_eval
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_infinity_mixed_coeff_map

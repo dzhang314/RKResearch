@@ -1,0 +1,16 @@
+Literal four-donor rank and residual degrees (3, 4, 7, 8) [(5, 3, 4), (5, 5, 4), (5, 6, 4), (5, 7, 4), (5, 8, 4)]
+Generic gcd 1
+Resultant gcd rank compatibility factors [(1, 1, 1), (1, 8, 1), (2, 2, 2), (7, 1, 7)]
+Actual guarded truthful helper through all 17 original primitive profiles; all seven real embeddings.
+Actual rank5 next honest lower compatibility residuals [(5, 5, 7), (5, 6, 7), (5, 7, 7), (5, 8, 7)]
+All fourth honest residual gcd degree 7
+After removing four prior actual honest-like clocks, gcd degree 3 real rank guards
+Remaining cubic is coprime to both R and J5.
+Remaining fourth-row factor is irreducible cubic over the degree-seven field.
+Fourth-clock norm irreducible degree 21 with nineteen distinct real roots.
+All original lower traces on the real cubic fourth-row branch verified.
+Both actual recursions agree on all 37 profiles through size six.
+Actual full raw donor rank through 5 6 [3, 4, 7, 8, 11, 13] [0, 1, 2, 3, 4, 5]
+Actual full raw donor rank through 6 6 [3, 4, 7, 8, 11, 13] [0, 1, 2, 3, 4, 5]
+Good reduction 101 19 7 literal low pivot [3, 4, 7, 8, 11, 13] formal model rank 12
+Original fifth residual quartics 0 11 [-28, -20, 6, 0, -49] [-45, -46, 18, -18, 6]

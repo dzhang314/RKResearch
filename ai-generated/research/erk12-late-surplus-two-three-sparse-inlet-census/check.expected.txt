@@ -1,0 +1,3 @@
+four true multidegrees (8,4,0,2), (4,4,5,0), (5,3,5,3), (18,10,6,4); generic residue 141 (mod 1009); multihomogeneous bound 7528
+normalized Minkowski volumes [0, 0, 15150, 1966, 38028, 22424, 148300, 78004, 243780, 236268, 643226, 425570, 992592, 909764, 1935960]
+certified support vertices 16,12,23,58; exact mixed volume 5972

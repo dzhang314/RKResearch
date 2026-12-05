@@ -1,0 +1,7 @@
+'RKResearch.Certified.Graded.IntegralWord.CapLead.capSum_append' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.CapLead.paid_append' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.IntegralWord.CapLead.flow_top' depends on axioms: [propext, Classical.choice, Quot.sound]

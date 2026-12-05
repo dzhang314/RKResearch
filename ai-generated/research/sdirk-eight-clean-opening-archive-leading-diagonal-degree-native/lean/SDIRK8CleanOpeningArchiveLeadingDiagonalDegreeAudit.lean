@@ -1,0 +1,14 @@
+module
+
+import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveLeadingDiagonalI3Degree
+
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.leading_signed_diagonal_degree
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.leading_balanced_diagonal_degree
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.leading_calibration_diagonal_degree
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.leading_raw_cofactors_diagonal_degree
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.leading_deck_diagonal_degree
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.leading_nodal_diagonal_degree
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.leading_rear_diagonal_degree
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.leading_ordinary_row_diagonal_degree
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.leading_I3_diagonal_degree_of_q
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.leading_raw_I3_diagonal_degree

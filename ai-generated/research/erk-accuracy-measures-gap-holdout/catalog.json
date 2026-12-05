@@ -1,0 +1,1014 @@
+[
+ {
+  "id": "projected-rank-one-matrix",
+  "broad_domain": "computational mathematics",
+  "domain": "computational mathematics",
+  "subtype": "dynamical low-rank matrix approximation",
+  "source": "https://doi.org/10.1137/050639703",
+  "why": "Koch–Lubich tangent projection Y=suvᵀ for a forced 2×2 matrix. Unit u,v, positive non-small s; near-loss of rank is a regime, not an additional equation. F(t) is an analyst-specified smooth matrix.",
+  "variables": [
+   "s",
+   "u",
+   "v",
+   "a",
+   "b"
+  ],
+  "x0": [
+   "3/4",
+   "3/5",
+   "4/5",
+   "1",
+   "0"
+  ],
+  "equations": [
+   "d",
+   "(fa-d*u)/s",
+   "(fb-d*v)/s",
+   "(ga-d*a)/s",
+   "(gb-d*b)/s"
+  ],
+  "aux": [
+   [
+    "fa",
+    "cos(t)*a+b/4"
+   ],
+   [
+    "fb",
+    "-a/2+(1+sin(t)/2)*b"
+   ],
+   [
+    "ga",
+    "cos(t)*u-v/2"
+   ],
+   [
+    "gb",
+    "u/4+(1+sin(t)/2)*v"
+   ],
+   [
+    "d",
+    "u*fa+v*fb"
+   ]
+  ],
+  "h": "1/16",
+  "tags": [
+   "nonautonomous",
+   "orthogonality",
+   "rank-constrained"
+  ],
+  "duplicate_group": "projected-rank-one-matrix",
+  "regime": "smooth local IVP"
+ },
+ {
+  "id": "matrix-factor-learning",
+  "broad_domain": "computational mathematics",
+  "domain": "computational mathematics",
+  "subtype": "deep linear learning and balance conservation",
+  "source": "https://arxiv.org/abs/1312.6120",
+  "why": "Gradient flow of half the squared whitened prediction error ||M−uvᵀ||², two layers of width one. M is a fixed full-rank 2×2 target; factors are unconstrained and their squared-length difference is invariant. Not the orthogonal fixed-rank projection above.",
+  "variables": [
+   "u",
+   "v",
+   "a",
+   "b"
+  ],
+  "x0": [
+   "3/4",
+   "-1/4",
+   "1/2",
+   "3/4"
+  ],
+  "equations": [
+   "a+2*b-d*u",
+   "3*a/4-b-d*v",
+   "u+3*v/4-q*a",
+   "2*u-v-q*b"
+  ],
+  "aux": [
+   [
+    "q",
+    "u*u+v*v"
+   ],
+   [
+    "t0",
+    "a*a+b*b"
+   ],
+   [
+    "d",
+    "t0"
+   ]
+  ],
+  "h": "1/16",
+  "tags": [
+   "autonomous",
+   "polynomial3",
+   "gradient",
+   "matrix-factors"
+  ],
+  "duplicate_group": "matrix-factor-learning",
+  "regime": "smooth local IVP"
+ },
+ {
+  "id": "arclength-fold",
+  "broad_domain": "computational mathematics",
+  "domain": "computational mathematics",
+  "subtype": "continuation through a fold",
+  "source": "https://doi.org/10.1137/0723068",
+  "why": "Arclength continuation of the illustrative cubic root locus x³−x+l=0. Tangent is normalized; the l-coordinate stalls at a fold without a singular arclength ODE. The cubic is our example, not the cited paper’s eigenproblem.",
+  "variables": [
+   "x",
+   "l"
+  ],
+  "x0": [
+   "1/2",
+   "3/8"
+  ],
+  "equations": [
+   "1/r",
+   "k/r"
+  ],
+  "aux": [
+   [
+    "k",
+    "1-3*x*x"
+   ],
+   [
+    "r",
+    "sqrt(1+k*k)"
+   ]
+  ],
+  "h": "1/16",
+  "tags": [
+   "autonomous",
+   "normalized-tangent",
+   "algebraic-constraint"
+  ],
+  "duplicate_group": "arclength-fold",
+  "regime": "smooth local IVP"
+ },
+ {
+  "id": "noncommuting-matrix-square-root",
+  "broad_domain": "computational mathematics",
+  "domain": "computational mathematics",
+  "subtype": "continuous Newton on noncommuting matrices",
+  "source": "https://eprints.maths.manchester.ac.uk/368/",
+  "why": "For X=[[a,b],[b,d]], XX′+X′X=M−X². X and M are positive definite and initially do not commute. Solve the Sylvester equation without freezing eigenvectors. Independent SPD 2×2 analytic principal square-root reference. Matrix structure and positive cone matter; a variant of continuous Newton in the mathematical-lineage ledger.",
+  "variables": [
+   "a",
+   "b",
+   "d"
+  ],
+  "x0": [
+   "3/2",
+   "1/4",
+   "3/4"
+  ],
+  "equations": [
+   "(p-2*b*k)/(2*a)",
+   "k",
+   "(r-2*b*k)/(2*d)"
+  ],
+  "aux": [
+   [
+    "p",
+    "2-a*a-b*b"
+   ],
+   [
+    "q",
+    "1/4-b*(a+d)"
+   ],
+   [
+    "r",
+    "1-d*d-b*b"
+   ],
+   [
+    "k",
+    "(q-b*p/(2*a)-b*r/(2*d))/(a+d-b*b*(1/a+1/d))"
+   ]
+  ],
+  "h": "1/16",
+  "tags": [
+   "autonomous",
+   "rational",
+   "matrix-Newton",
+   "analytic"
+  ],
+  "duplicate_group": "continuous-newton",
+  "regime": "smooth local IVP"
+ },
+ {
+  "id": "fisher-rao-kl",
+  "broad_domain": "computational mathematics",
+  "domain": "computational mathematics",
+  "subtype": "natural-gradient entropy flow",
+  "source": "https://arxiv.org/abs/2302.12229",
+  "why": "Finite probability simplex specialization of Fisher–Rao gradient flow of KL(p|π). Densities remain positive; explicit normalized powers of density ratios give independent truth. Logarithm genuinely changes the nonlinear geometry.",
+  "variables": [
+   "a",
+   "b",
+   "c",
+   "d"
+  ],
+  "x0": [
+   "1/8",
+   "1/4",
+   "3/8",
+   "1/4"
+  ],
+  "equations": [
+   "-a*(la-m)",
+   "-b*(lb-m)",
+   "-c*(lc-m)",
+   "-d*(ld-m)"
+  ],
+  "aux": [
+   [
+    "la",
+    "log(a/(1/4))"
+   ],
+   [
+    "lb",
+    "log(b/(3/8))"
+   ],
+   [
+    "lc",
+    "log(c/(1/4))"
+   ],
+   [
+    "ld",
+    "log(d/(1/8))"
+   ],
+   [
+    "m",
+    "a*la+b*lb+c*lc+d*ld"
+   ]
+  ],
+  "h": "1/16",
+  "tags": [
+   "autonomous",
+   "logarithmic",
+   "positive-simplex",
+   "analytic"
+  ],
+  "duplicate_group": "fisher-rao-kl",
+  "regime": "smooth local IVP"
+ },
+ {
+  "id": "noncommuting-linear-time",
+  "broad_domain": "computational mathematics",
+  "domain": "computational mathematics",
+  "subtype": "matrix-valued noncommuting time dependence",
+  "source": "https://www2.mathematik.uni-halle.de/anode2023/verner.pdf#page=21",
+  "why": "Manufactured upper triangular nonautonomous check: M(t₁)M(t₂) differs from its reverse. Explicit solution e^(−t)+t exp(2t)/2, exp(2t)/2. Time is the ODE clock, not an extra counted coordinate. Compare against previous Mathieu and A3 subtypes, not simply y′=λy.",
+  "variables": [
+   "x",
+   "y"
+  ],
+  "x0": [
+   "1",
+   "1/2"
+  ],
+  "equations": [
+   "-x+(1+3*t)*y",
+   "2*y"
+  ],
+  "aux": [],
+  "h": "1/16",
+  "tags": [
+   "nonautonomous",
+   "state-linear",
+   "analytic",
+   "manufactured"
+  ],
+  "duplicate_group": "noncommuting-linear-time",
+  "regime": "smooth local IVP"
+ },
+ {
+  "id": "logistic-second-sensitivity",
+  "broad_domain": "computational mathematics",
+  "domain": "computational mathematics",
+  "subtype": "coupled second variations",
+  "source": "https://doi.org/10.1137/24M1669062",
+  "why": "Differentiate autonomous logistic flow in the initial state twice. Quadratic forcing in first variation enters second variation; exact derivative of analytic logistic solutions. Count as a controlled augmentation of logistic, not new underlying population law.",
+  "variables": [
+   "x",
+   "j",
+   "k"
+  ],
+  "x0": [
+   "1/4",
+   "1",
+   "0"
+  ],
+  "equations": [
+   "x*(1-x)",
+   "(1-2*x)*j",
+   "(1-2*x)*k-2*j*j"
+  ],
+  "aux": [],
+  "h": "1/16",
+  "tags": [
+   "autonomous",
+   "quadratic",
+   "variational",
+   "analytic"
+  ],
+  "duplicate_group": "logistic",
+  "regime": "smooth local IVP"
+ },
+ {
+  "id": "chaplygin-sleigh",
+  "broad_domain": "structural mechanics",
+  "domain": "structural mechanics",
+  "subtype": "nonholonomic velocity constraint",
+  "source": "https://www.sciencedirect.com/science/article/pii/S0021892809000653",
+  "why": "Unforced Chaplygin sleigh with blade-coordinate translational speed, angular velocity and pose. Nondimensional mass=offset=central moment=1; no transverse contact velocity. Kinetic energy is conserved, body dynamics approach straight motion.",
+  "variables": [
+   "u",
+   "w",
+   "q",
+   "x",
+   "y"
+  ],
+  "x0": [
+   "1/2",
+   "3/4",
+   "1/4",
+   "0",
+   "0"
+  ],
+  "equations": [
+   "w*w",
+   "-u*w/2",
+   "w",
+   "u*cos(q)",
+   "u*sin(q)"
+  ],
+  "aux": [],
+  "h": "1/16",
+  "tags": [
+   "autonomous",
+   "nonholonomic",
+   "conservative"
+  ],
+  "duplicate_group": "chaplygin-sleigh",
+  "regime": "smooth local IVP"
+ },
+ {
+  "id": "lugre-friction-memory",
+  "broad_domain": "structural mechanics",
+  "domain": "structural mechanics",
+  "subtype": "dynamic bristle friction",
+  "source": "https://doi.org/10.1109/9.376053",
+  "why": "Damped spring and friction memory with velocity-dependent steady deflection g(v). We test the positive-velocity branch; no claims for a stick–slip or drive reversal event. Dimensionless, not material identification.",
+  "variables": [
+   "x",
+   "v",
+   "z"
+  ],
+  "x0": [
+   "1/4",
+   "3/4",
+   "1/8"
+  ],
+  "equations": [
+   "v",
+   "1/2-x-z-zz/4-v/8",
+   "zz"
+  ],
+  "aux": [
+   [
+    "g",
+    "1/2+exp(-v*v)/2"
+   ],
+   [
+    "zz",
+    "v-v*z/g"
+   ]
+  ],
+  "h": "1/16",
+  "tags": [
+   "autonomous",
+   "transcendental",
+   "memory",
+   "guarded-sign"
+  ],
+  "duplicate_group": "lugre-friction-memory",
+  "regime": "v>0 throughout tested flow interval"
+ },
+ {
+  "id": "piezoelectric-double-well",
+  "broad_domain": "circuits and electromechanics",
+  "domain": "circuits and electromechanics",
+  "subtype": "elastic-electrical energy exchange",
+  "source": "https://doi.org/10.1063/1.3159815",
+  "why": "Dimensionless magnetoelastic/piezoelectric one-mode harvester of Erturk–Hoffmann–Inman type: double-well restoring force and coupled circuit voltage; generic low drive. Not a Duffing-only trajectory, since voltage feeds the mechanical force back.",
+  "variables": [
+   "x",
+   "v",
+   "e"
+  ],
+  "x0": [
+   "3/4",
+   "1/4",
+   "1/8"
+  ],
+  "equations": [
+   "v",
+   "-v/8+(x-x*x*x)/2+e/4+cos(t)/4",
+   "-e/2-v/4"
+  ],
+  "aux": [],
+  "h": "1/16",
+  "tags": [
+   "nonautonomous",
+   "electromechanical",
+   "polynomial-state"
+  ],
+  "duplicate_group": "piezoelectric-double-well",
+  "regime": "smooth local IVP"
+ },
+ {
+  "id": "flux-memory-rlc",
+  "broad_domain": "circuits and electromechanics",
+  "domain": "circuits and electromechanics",
+  "subtype": "flux-controlled conductance",
+  "source": "https://doi.org/10.1142/S0218127408022354",
+  "why": "Illustrative passive flux-memory branch: i_mem=(1/4+φ²)V with φ′=V; KCL and KVL on a driven dimensionless series L and shunt C. Circuit chosen here, not a reimplementation of a particular chaotic parameter set.",
+  "variables": [
+   "phi",
+   "v",
+   "i"
+  ],
+  "x0": [
+   "1/2",
+   "1/4",
+   "3/4"
+  ],
+  "equations": [
+   "v",
+   "i-(1/4+phi*phi)*v",
+   "cos(t)-v-i/4"
+  ],
+  "aux": [],
+  "h": "1/16",
+  "tags": [
+   "nonautonomous",
+   "memory",
+   "polynomial-state"
+  ],
+  "duplicate_group": "flux-memory-rlc",
+  "regime": "smooth local IVP"
+ },
+ {
+  "id": "capillary-bubble",
+  "broad_domain": "fluid and material evolution",
+  "domain": "fluid and material evolution",
+  "subtype": "spherical free-boundary inertia",
+  "source": "https://authors.library.caltech.edu/records/d1ygw-wmq60",
+  "why": "Rayleigh–Plesset-type incompressible radial bubble, positive radius, isothermal gas law, viscous and capillary damping and gentle smooth forcing. Only regular reference intervals; no near-collapse dynamics.",
+  "variables": [
+   "r",
+   "v"
+  ],
+  "x0": [
+   "5/4",
+   "1/8"
+  ],
+  "equations": [
+   "v",
+   "((5/4)/r**3-(1+cos(t)/16)-v/(4*r)-1/(4*r)-3*v*v/2)/r"
+  ],
+  "aux": [],
+  "h": "1/16",
+  "tags": [
+   "nonautonomous",
+   "positive-radius",
+   "rational-state"
+  ],
+  "duplicate_group": "capillary-bubble",
+  "regime": "r>0, smooth oscillation"
+ },
+ {
+  "id": "stefan-moving-front",
+  "broad_domain": "fluid and material evolution",
+  "domain": "fluid and material evolution",
+  "subtype": "interface tracking and transformed heat equation",
+  "source": "https://doi.org/10.1137/0907017",
+  "why": "Normalized classical one-phase Stefan problem. On x/s(t)=ξ use centered derivatives on three interior nodes, boundary values 1 and 0, one-sided second-order interface flux s′=−uξ(1)/s. Fixed computational grid, moving physical domain; no claim of exact spatial solution.",
+  "variables": [
+   "s",
+   "u1",
+   "u2",
+   "u3"
+  ],
+  "x0": [
+   "1",
+   "3/4",
+   "1/2",
+   "1/4"
+  ],
+  "equations": [
+   "speed",
+   "16*(1-2*u1+u2)/s**2+(1/4)*speed*2*(u2-1)/s",
+   "16*(u1-2*u2+u3)/s**2+(2/4)*speed*2*(u3-u1)/s",
+   "16*(u2-2*u3+0)/s**2+(3/4)*speed*2*(0-u2)/s"
+  ],
+  "aux": [
+   [
+    "speed",
+    "(8*u3-2*u2)/s"
+   ]
+  ],
+  "h": "1/128",
+  "tags": [
+   "autonomous",
+   "rational",
+   "moving-mesh",
+   "semidiscrete"
+  ],
+  "duplicate_group": "stefan-moving-front",
+  "regime": "smooth local IVP"
+ },
+ {
+  "id": "thin-film-mobility",
+  "broad_domain": "fluid and material evolution",
+  "domain": "fluid and material evolution",
+  "subtype": "degenerate capillary fourth-order flow",
+  "source": "https://ohiostate.elsevierpure.com/en/publications/higher-order-nonlinear-degenerate-parabolic-equations/",
+  "why": "Periodic conservative finite-volume form of h_t=−(h³h_xxx)_x with unit grid length; cubed interface mobility rather than constant Cahn–Hilliard mobility. Positive film separated from dry contact.",
+  "variables": [
+   "x0",
+   "x1",
+   "x2",
+   "x3",
+   "x4",
+   "x5"
+  ],
+  "x0": [
+   "3/4",
+   "5/4",
+   "1",
+   "9/8",
+   "7/8",
+   "3/2"
+  ],
+  "equations": [
+   "f5-f0",
+   "f0-f1",
+   "f1-f2",
+   "f2-f3",
+   "f3-f4",
+   "f4-f5"
+  ],
+  "aux": [
+   [
+    "k0",
+    "x5-2*x0+x1"
+   ],
+   [
+    "k1",
+    "x0-2*x1+x2"
+   ],
+   [
+    "k2",
+    "x1-2*x2+x3"
+   ],
+   [
+    "k3",
+    "x2-2*x3+x4"
+   ],
+   [
+    "k4",
+    "x3-2*x4+x5"
+   ],
+   [
+    "k5",
+    "x4-2*x5+x0"
+   ],
+   [
+    "f0",
+    "((x0+x1)/2)**3*(k1-k0)"
+   ],
+   [
+    "f1",
+    "((x1+x2)/2)**3*(k2-k1)"
+   ],
+   [
+    "f2",
+    "((x2+x3)/2)**3*(k3-k2)"
+   ],
+   [
+    "f3",
+    "((x3+x4)/2)**3*(k4-k3)"
+   ],
+   [
+    "f4",
+    "((x4+x5)/2)**3*(k5-k4)"
+   ],
+   [
+    "f5",
+    "((x5+x0)/2)**3*(k0-k5)"
+   ]
+  ],
+  "h": "1/128",
+  "tags": [
+   "autonomous",
+   "polynomial4",
+   "mass-conserving",
+   "semidiscrete"
+  ],
+  "duplicate_group": "thin-film-mobility",
+  "regime": "smooth local IVP"
+ },
+ {
+  "id": "polygon-curvature-flow",
+  "broad_domain": "computational mathematics",
+  "domain": "computational mathematics",
+  "subtype": "evolving geometry and curvature smoothing",
+  "source": "https://www.cs.jhu.edu/~misha/Fall09/Dziuk91.pdf#page=1",
+  "why": "Mass-lumped polygon approximation to planar curvature flow, edge lengths as state-dependent metric. Nonregular initial polygon, away from collapse. A regular polygon admits an exact r²=r₀²−2t control independent of vertex count.",
+  "variables": [
+   "x0",
+   "x1",
+   "x2",
+   "x3",
+   "x4",
+   "x5",
+   "y0",
+   "y1",
+   "y2",
+   "y3",
+   "y4",
+   "y5"
+  ],
+  "x0": [
+   "1",
+   "1/2",
+   "-1/2",
+   "-1",
+   "-3/8",
+   "1/2",
+   "0",
+   "3/4",
+   "1",
+   "0",
+   "-3/4",
+   "-1"
+  ],
+  "equations": [
+   "2*(a0/l0-a5/l5)/(l0+l5)",
+   "2*(a1/l1-a0/l0)/(l1+l0)",
+   "2*(a2/l2-a1/l1)/(l2+l1)",
+   "2*(a3/l3-a2/l2)/(l3+l2)",
+   "2*(a4/l4-a3/l3)/(l4+l3)",
+   "2*(a5/l5-a4/l4)/(l5+l4)",
+   "2*(b0/l0-b5/l5)/(l0+l5)",
+   "2*(b1/l1-b0/l0)/(l1+l0)",
+   "2*(b2/l2-b1/l1)/(l2+l1)",
+   "2*(b3/l3-b2/l2)/(l3+l2)",
+   "2*(b4/l4-b3/l3)/(l4+l3)",
+   "2*(b5/l5-b4/l4)/(l5+l4)"
+  ],
+  "aux": [
+   [
+    "a0",
+    "x1-x0"
+   ],
+   [
+    "b0",
+    "y1-y0"
+   ],
+   [
+    "l0",
+    "sqrt(a0**2+b0**2)"
+   ],
+   [
+    "a1",
+    "x2-x1"
+   ],
+   [
+    "b1",
+    "y2-y1"
+   ],
+   [
+    "l1",
+    "sqrt(a1**2+b1**2)"
+   ],
+   [
+    "a2",
+    "x3-x2"
+   ],
+   [
+    "b2",
+    "y3-y2"
+   ],
+   [
+    "l2",
+    "sqrt(a2**2+b2**2)"
+   ],
+   [
+    "a3",
+    "x4-x3"
+   ],
+   [
+    "b3",
+    "y4-y3"
+   ],
+   [
+    "l3",
+    "sqrt(a3**2+b3**2)"
+   ],
+   [
+    "a4",
+    "x5-x4"
+   ],
+   [
+    "b4",
+    "y5-y4"
+   ],
+   [
+    "l4",
+    "sqrt(a4**2+b4**2)"
+   ],
+   [
+    "a5",
+    "x0-x5"
+   ],
+   [
+    "b5",
+    "y0-y5"
+   ],
+   [
+    "l5",
+    "sqrt(a5**2+b5**2)"
+   ]
+  ],
+  "h": "1/32",
+  "tags": [
+   "autonomous",
+   "algebraic",
+   "moving-mesh",
+   "geometric"
+  ],
+  "duplicate_group": "polygon-curvature-flow",
+  "regime": "smooth local IVP"
+ },
+ {
+  "id": "becker-doering-closed",
+  "broad_domain": "particles and population balance",
+  "domain": "particles and population balance",
+  "subtype": "monomer-only reversible clusters",
+  "source": "https://people.maths.ox.ac.uk/~ball/Papers/Ball-Carr-Penrose_CMP_86.pdf#page=1",
+  "why": "Finite closed cluster distribution: monomer attachment, one-monomer detachment, zero outgoing mass flux at largest bin. Unit-scaled rates a_i=i,b_{i+1}=(i+1)/2. In contrast, the separately registered Smoluchowski model permits all-pair aggregation.",
+  "variables": [
+   "c1",
+   "c2",
+   "c3",
+   "c4",
+   "c5",
+   "c6"
+  ],
+  "x0": [
+   "3/4",
+   "1/4",
+   "1/8",
+   "1/16",
+   "1/32",
+   "1/64"
+  ],
+  "equations": [
+   "-2*j1-j2-j3-j4-j5",
+   "j1-j2",
+   "j2-j3",
+   "j3-j4",
+   "j4-j5",
+   "j5"
+  ],
+  "aux": [
+   [
+    "j1",
+    "1*c1*c1-(2/2)*c2"
+   ],
+   [
+    "j2",
+    "2*c1*c2-(3/2)*c3"
+   ],
+   [
+    "j3",
+    "3*c1*c3-(4/2)*c4"
+   ],
+   [
+    "j4",
+    "4*c1*c4-(5/2)*c5"
+   ],
+   [
+    "j5",
+    "5*c1*c5-(6/2)*c6"
+   ]
+  ],
+  "h": "1/32",
+  "tags": [
+   "autonomous",
+   "quadratic",
+   "reversible",
+   "mass-conserving"
+  ],
+  "duplicate_group": "becker-doering-closed",
+  "regime": "smooth local IVP"
+ },
+ {
+  "id": "optimal-velocity-ring",
+  "broad_domain": "transport and network dynamics",
+  "domain": "transport and network dynamics",
+  "subtype": "car-following with velocity adaptation",
+  "source": "https://doi.org/10.1103/PhysRevE.51.1035",
+  "why": "Bando et al. dimensionless optimal velocity V(h)=tanh(h−1)+tanh(1); headways couple asymmetrically, speeds relax to desired speeds. One closed road with nonuniform headways, not four independent scalar relaxations.",
+  "variables": [
+   "h0",
+   "h1",
+   "h2",
+   "h3",
+   "v0",
+   "v1",
+   "v2",
+   "v3"
+  ],
+  "x0": [
+   "5/4",
+   "1",
+   "3/2",
+   "3/4",
+   "1/2",
+   "3/4",
+   "1/4",
+   "1/2"
+  ],
+  "equations": [
+   "v1-v0",
+   "v2-v1",
+   "v3-v2",
+   "v0-v3",
+   "2*(tanh(h0-1)+tanh(1)-v0)",
+   "2*(tanh(h1-1)+tanh(1)-v1)",
+   "2*(tanh(h2-1)+tanh(1)-v2)",
+   "2*(tanh(h3-1)+tanh(1)-v3)"
+  ],
+  "aux": [],
+  "h": "1/16",
+  "tags": [
+   "autonomous",
+   "network",
+   "relaxation"
+  ],
+  "duplicate_group": "optimal-velocity-ring",
+  "regime": "smooth local IVP"
+ },
+ {
+  "id": "patch-occupancy",
+  "broad_domain": "ecology",
+  "domain": "ecology",
+  "subtype": "heterogeneous habitat occupancy and colonization",
+  "source": "https://www.nature.com/articles/35008063",
+  "why": "Abstract occupancy on three habitat patches. Empty-site factor times weighted colonization from other patches plus local extinction. This is a mathematical ecological occupancy model, not parameter estimation or a field prediction.",
+  "variables": [
+   "a",
+   "b",
+   "c"
+  ],
+  "x0": [
+   "1/4",
+   "3/8",
+   "1/2"
+  ],
+  "equations": [
+   "(1-a)*(b+c/4)-a/4",
+   "(1-b)*(a/2+c)-b/3",
+   "(1-c)*(a/4+b/2)-c/5"
+  ],
+  "aux": [],
+  "h": "1/16",
+  "tags": [
+   "autonomous",
+   "polynomial2",
+   "positive",
+   "network"
+  ],
+  "duplicate_group": "patch-occupancy",
+  "regime": "smooth local IVP"
+ },
+ {
+  "id": "saturating-mutualism",
+  "broad_domain": "ecology",
+  "domain": "ecology",
+  "subtype": "reciprocal benefits with bounded gains",
+  "source": "https://doi.org/10.1086/338510",
+  "why": "Two density-limited species with bounded positive partner benefits. Simplified focal mechanism, distinct from predator–prey conversion or resource competition. Normalized rates test solver behavior only.",
+  "variables": [
+   "a",
+   "b"
+  ],
+  "x0": [
+   "1/4",
+   "3/4"
+  ],
+  "equations": [
+   "a*(1/2-a+2*b/(1+b))",
+   "b*(1/4-b+3*a/(2+a))"
+  ],
+  "aux": [],
+  "h": "1/16",
+  "tags": [
+   "autonomous",
+   "rational",
+   "mutualism"
+  ],
+  "duplicate_group": "saturating-mutualism",
+  "regime": "smooth local IVP"
+ },
+ {
+  "id": "kaldor-investment-capital",
+  "broad_domain": "mathematical economics",
+  "domain": "mathematical economics",
+  "subtype": "aggregate investment and capital adjustment",
+  "source": "https://academic.oup.com/ej/article-abstract/50/197/78/5269102",
+  "why": "Kaldor-type income adjustment from investment minus saving, with depreciating capital stock and analyst-chosen sigmoidal investment curve. No delay, no econometric calibration, and not the previously covered Goodwin LV cycle.",
+  "variables": [
+   "income",
+   "stock"
+  ],
+  "x0": [
+   "3/4",
+   "1/2"
+  ],
+  "equations": [
+   "2*(inv-income/2)",
+   "inv-stock/4"
+  ],
+  "aux": [
+   [
+    "inv",
+    "1/2+tanh(2*(income-1))/4-stock/8"
+   ]
+  ],
+  "h": "1/16",
+  "tags": [
+   "autonomous",
+   "transcendental",
+   "feedback"
+  ],
+  "duplicate_group": "kaldor-investment-capital",
+  "regime": "smooth local IVP"
+ },
+ {
+  "id": "planar-two-primary-gravity",
+  "broad_domain": "celestial mechanics",
+  "domain": "celestial mechanics",
+  "subtype": "rotating two-primary restricted gravity",
+  "source": "https://ntrs.nasa.gov/citations/19630005545",
+  "why": "Classical circular restricted three-body dynamics in rotating coordinates. Two fixed primaries, Coriolis acceleration and both inverse-cube terms, rather than a repeated Kepler eccentricity. Normalized masses and initial state chosen away from collision; no orbit-fitting or guidance application.",
+  "variables": [
+   "x",
+   "y",
+   "u",
+   "v"
+  ],
+  "x0": [
+   "1/2",
+   "1/2",
+   "-1/8",
+   "1/4"
+  ],
+  "equations": [
+   "u",
+   "v",
+   "x+2*v-(15/16)*(x+1/16)/r1+(15/16-x)/(16*r2)",
+   "y-2*u-(15/16)*y/r1-y/(16*r2)"
+  ],
+  "aux": [
+   [
+    "d1",
+    "(x+1/16)**2+y*y"
+   ],
+   [
+    "d2",
+    "(x-15/16)**2+y*y"
+   ],
+   [
+    "r1",
+    "d1*sqrt(d1)"
+   ],
+   [
+    "r2",
+    "d2*sqrt(d2)"
+   ]
+  ],
+  "h": "1/32",
+  "tags": [
+   "autonomous",
+   "conservative",
+   "rotating-frame"
+  ],
+  "duplicate_group": "planar-two-primary-gravity",
+  "regime": "smooth local IVP"
+ }
+]

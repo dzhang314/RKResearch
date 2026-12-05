@@ -1,0 +1,3 @@
+pin dirk14-width-twenty-tight-third-moving-cubic-ghost-exterior-reduction 13614e9acad1b4a79f04a2dccbcbb74e6728ecc33f138d01313b296ffa61a6f5
+regular fourth before exterior: guarded hull determinant and both marked resultant cases
+singular fourth before exterior: zero hull determinant impossible, fixed fourth clock and repeated explicit Radau exterior

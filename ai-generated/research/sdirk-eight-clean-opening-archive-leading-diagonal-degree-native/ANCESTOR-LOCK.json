@@ -1,0 +1,15 @@
+{
+  "ancestor_object_files": 10430,
+  "ancestor_object_sha256": "fa3354d4dfb1a8aa0890105234d5eeff5e6fcbb88d96b2a062d692b445d5db04",
+  "lean_executable_sha256": "db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97afa546e20c00",
+  "pinned_ancestor_sources": 2075,
+  "public_parent": "c43c14dd729b4d2b5fb4852214e6e8a235132b4a",
+  "published_balanced_packet_sha256": "1425b10c7b029d3a53c354a97ad6af179e10678d3766b51bf8c2d57e3b9b4385",
+  "published_fixed_cap_packet_sha256": "9740d2c4e7bc373fea13d29e301459e25f847da642d36fe07ade880ab55d0763",
+  "published_i3_packet_sha256": "6d31f82abc18c8cf33b5cda5263cfb017d113762110528125b9cff5e75032049",
+  "published_nodal_packet_sha256": "b3ecdfe7f9716e59763b6c048884d4b06235cf4ab820a2145aa0cf08fe2c0bf5",
+  "published_raw_packet_sha256": "840d1911ccd1d2bc91327c382e1b31cf47e2685e701ea21858e0db3e06d1b158",
+  "published_row_packet_sha256": "de2c5b1d6f4d2eff8aaff6aae686e88b08cd5bce4f2180c1b2dbc4b821c5d065",
+  "published_signed_packet_sha256": "ff8a8b5829127185388a9051597ca7c2fc8636a398d2a71d21988e379e6ddd03",
+  "repo_source_and_lock_sha256": "fb9ee87c7680efcd40f535582b52b699361f6213fb6bfebad750eb14bef838b8"
+}

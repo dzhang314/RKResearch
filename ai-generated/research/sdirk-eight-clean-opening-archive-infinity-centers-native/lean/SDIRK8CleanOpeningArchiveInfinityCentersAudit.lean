@@ -1,0 +1,13 @@
+module
+
+import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveInfinityCenters
+import RKCert.ReviewedNative.ValuationWeightedCenter
+
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.infinity_residue_factor_cap
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.infinity_factor_grid_injective
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_infinity_factor_mod_1031
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_infinity_factor_in_extension
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_infinity_residue_center
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LeadingLHSection.first_opening_quadratic_lift
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LeadingLHSection.actual_archive_infinity_centers
+#print axioms RKResearch.Certified.ValuationWeightedCenter.ratio_mem_of_weighted_center

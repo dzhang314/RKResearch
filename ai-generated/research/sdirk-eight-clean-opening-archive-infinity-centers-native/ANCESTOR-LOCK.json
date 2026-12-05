@@ -1,0 +1,23 @@
+{
+  "ancestor_object_files": 10805,
+  "ancestor_object_sha256": "c480c9b62f105286bb6a7acddcb580a2bf3562491402e2099398028ebf66f8d6",
+  "exact_python_sha256": "ba4d671421bce152046b8d971f094bdd049e64cd62521f482e53a6050f00d9e4",
+  "exact_receipt_sha256": "26ae0425388a417f068f1669a474ca1333d9c096ee6b9e9cd4f1450c67828a83",
+  "infinity_packet_sha256": "0deca63d3d780de227b2f2a3d6b98247658c3c748a68ac90edfd72769e8f8b5f",
+  "lean_executable_sha256": "db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97afa546e20c00",
+  "public_parent": "829520b596858d8c833821510a765a829fb55c59",
+  "result_object_files": 10825,
+  "result_object_sha256": "a73a465e69a6abf18770999bae933aaffd0e280201e7f4e23e46ef314db9e990",
+  "stock": {
+    "Algebra/BigOperators/Ring/Finset.olean": "b52d267868cba593139f03b0fe336b4a76c25d607e00aff01ad83540d91acbc9",
+    "Algebra/Field/ZMod.olean": "e3ae19fe0e7b0869b4d7ceff0250f53d93d89785686b5c5211829bfafb5009aa",
+    "Algebra/GroupWithZero/Basic.olean": "af85060eb7387c675032ec2a9febc4fab19bccb3426b17d744f234bbb0f7b562",
+    "Algebra/GroupWithZero/Units/Basic.olean": "bdfaf9a075fb78856c9e2ad74cc2cb93a879402db928135d41bfc2a8c310c348",
+    "Algebra/Polynomial/Roots.olean": "c12119ad8a7170629cf74cd85f07b474979b97e16ae1e5708c01dd12a1dd2954",
+    "RingTheory/LocalRing/ResidueField/Basic.olean": "dc8f4458e24d49116976e41f5ad90faf42aa53fcd5c0e23c497b733510eb94c7",
+    "RingTheory/Valuation/LocalSubring.olean": "3dc635ac5712319a1d54dcd7afd93672a8a1116fb8d8b386ef72aab9b5d204ff",
+    "Tactic/FinCases.olean": "1271d87647c93114aae7c6ba99e16248dd0b29a69cc90d0a5d541e183cbe513f",
+    "Tactic/NormNum/Prime.olean": "da110590e8e3a9a729053e1e17601901a7a180eb5782360ae88dafc54afcf814",
+    "Tactic/Ring.olean": "a8692039dfd1a85e1a1f422f0f9d6ec69ccc4ba24e829b034f94c2e435e815f4"
+  }
+}

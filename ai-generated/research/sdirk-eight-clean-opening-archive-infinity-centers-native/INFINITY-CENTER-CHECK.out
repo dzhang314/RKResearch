@@ -1,0 +1,14 @@
+parent 829520b596858d8c833821510a765a829fb55c59 source aggregate e681ccdfbd9e385ac956d98de007a98c3289e47f03bb4530f766d92a8a0f6cf5
+center 0/1 coordinate Y=1V-0 scale 1 m 12 exact lower zeros 78
+exact initial block sha256 3e34c64ad7fcc2893b8a4179f00c302c26d0336122886c9bd02abced2196f5e3
+residue initial block (ascending) [233, 961, 464, 215, 177, 629, 636, 351, 922, 450, 843, 317, 912] leading unit inverse 1005
+derivative Bezout A [102, 82, 409, 814, 751, 49, 851, 799, 967, 1027, 824] B [855, 371, 53, 34, 100, 44, 557, 920, 446, 157, 997, 275]
+center 1/1 coordinate Y=1V-1 scale 1 m 3 exact lower zeros 6
+exact initial block sha256 d3edfe7ae6e22787f2bc088a3a19f76f7a6aed6758f741400d263308ac47876d
+residue initial block (ascending) [465, 355, 337, 912] leading unit inverse 1005
+derivative Bezout A [883, 735] B [220, 786, 786]
+center 1/2 coordinate Y=2V-1 scale 262144 m 3 exact lower zeros 6
+exact initial block sha256 1bb8599ec2827db7f9a537fb0cef3b1d34e26088628b418f75b07507e7a5ab13
+residue initial block (ascending) [663, 181, 634, 952] leading unit inverse 261
+derivative Bezout A [278, 475] B [7, 502, 529]
+PASS: all 90 lower mixed coefficients exactly zero, all 3 initial blocks full-degree and squarefree at chosen residue.

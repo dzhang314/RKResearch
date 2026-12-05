@@ -1,0 +1,2 @@
+Independent exact scalar/tail: four real middle roots, twelve nonzero honest masses, and nonzero five-receiver adjoint pivot.
+Literal w and l quartics certified in (.8383013935,.8383013937) and (.549767529,.549767533); helper mass is zero.

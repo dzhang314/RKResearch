@@ -1,0 +1,9 @@
+Left norm degree and leading residue: 210 1237
+Squarefree left irreducible factor degrees: [3, 16, 26, 46, 119]
+Parameter degree, moving root partition, quadratic partition, first remainder degree, common-minor gcd degree:
+3 (1, 1, 1, 1, 1, 3) (1, 1) 4 0
+16 (1, 1, 2, 4) (2,) 4 0
+26 (1, 1, 1, 1, 1, 3) (1, 1) 4 0
+46 (1, 2, 5) (2,) 4 0
+119 (1, 2, 2, 3) (2,) 4 0
+Unique left stop, unit denominators, and no 3x3-minor common zero in either orientation in each of the five fields.

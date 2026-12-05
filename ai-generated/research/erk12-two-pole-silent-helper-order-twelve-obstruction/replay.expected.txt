@@ -1,0 +1,18 @@
+The actual fourth-clock consistency rows force the homogeneous R vector on every noncollision clock.
+At z=7/10 the silent origin helper is used with literal nonzero tap -64461749/18064960000.
+Exact six-source moving minor 370272217595904*(z - 1)*(5*z - 1)*(43*z - 15)*(491*z - 127)/543322719133893565234375
+Literal fifth honest at 9/10: all nine original primitive targets hold.
+Literal size-five continuation identities hold identically, with live helper.
+Quadratic F_t leading numerator gcd 5632*(942608150691*z**4 - 2035831802247*z**3 - 286933299508*z**2 + 2455873123588*z - 1104638227504)
+R(z), leading and honest-Jacobi guard factors: [-8027207496448*(2*z - 1)*(15712*z - 135195)*(66*z**4 - 132*z**3 + 84*z**2 - 18*z + 1), -16648299912313208832*z**4 + 180683402849647993839*z**3 - 254767508648758133304*z**2 + 79783286789008352079*z + 13696167038459359258, (2*z - 1)*(66*z**4 - 132*z**3 + 84*z**2 - 18*z + 1)/132]
+Nonunary moving resultant factors degrees 3,12,17 with 1,8,7 real roots.
+Fifth-physical-clock gcd degree at z degree 3 1
+Forbidden next-clock collision, pole or Jacobi: 3 (False, False, False, True, True)
+Fifth-physical-clock gcd degree at z degree 12 1
+Forbidden next-clock collision, pole or Jacobi: 12 (False, False, False, True, True)
+Fifth-physical-clock gcd degree at z degree 17 1
+Original unary gate impossible for every helper tap 17 None (11, 13)
+Exceptional z quartic, nonunary rank-one equations, pivot 0 gcd degree 4 affine unary 9
+After actual s guards 4
+Unary affine tap minor 11 13 now gcd degree 0
+Final exceptional genuine-linear q1 projected degree 0

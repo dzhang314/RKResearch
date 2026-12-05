@@ -1,0 +1,12 @@
+dirk14-fourteen-live-low-mask-invariant-reduction 4
+dirk14-fourteen-live-four-mask-first-ghost-complete 5
+dirk14-degree-six-causal-same-clock-shear 7
+dirk14-three-head-generic-uninterrupted-six-stop 5
+dirk14-sixteen-live-noninvariant-proper-repeat-complete 5
+dirk14-sixteen-live-noninvariant-origin-complete 4
+dirk14-fifteen-live-noninvariant-two-pair-complete 5
+Verified 7 direct mathematical endpoint manifests and all entries.
+Dead own-fifth copy: Rf(1)=B(1)=0 contradicts guarded A.
+Dead proper donor copy: exact guarded rational Groebner basis [1].
+Live proper donor copy: exact guarded rational Groebner basis [1].
+Live own-fifth with zero moving mark: genuine degree-five quadratic residual is nonzero under paid hull guards.

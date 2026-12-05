@@ -1,0 +1,3 @@
+7,200 mixed-pair and first-clean choices: 4,925 give nonzero constant clean equations.
+The remaining 28,350 three-dirty-prefix and first-clean systems all have gcd one with the fourth-dirty determinant.
+With twelve abscissae, a multidirty tableau on the stated minimal-donor chart must have exactly three mixed labels.

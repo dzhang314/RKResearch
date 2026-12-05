@@ -1,0 +1,2 @@
+The fixed-row kernel factors into a nonvanishing quadratic times the irreducible cubic 5z^3-36z^2+90z-80.
+The preceding Gaussian/fixed ratio would have degree three, impossible in the tower of three quadratic extensions containing all these physical abscissae.

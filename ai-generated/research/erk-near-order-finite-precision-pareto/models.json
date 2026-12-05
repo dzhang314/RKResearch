@@ -1,0 +1,1010 @@
+[
+ {
+  "aux": [],
+  "block": "atlas",
+  "broad_domain": "materials and molecular dynamics",
+  "domain": "molecular dynamics",
+  "duplicate_group": "thermal-nos\u00e9-hoover",
+  "equations": [
+   "p",
+   "-x-z*p",
+   "p*p-1"
+  ],
+  "frozenStates": [
+   [
+    "499/512",
+    "57/128",
+    "-79/512"
+   ],
+   [
+    "123/128",
+    "313/512",
+    "-81/512"
+   ],
+   [
+    "547/512",
+    "257/512",
+    "-173/512"
+   ],
+   [
+    "455/512",
+    "29/64",
+    "-9/64"
+   ],
+   [
+    "29/32",
+    "253/512",
+    "-69/256"
+   ],
+   [
+    "495/512",
+    "9/16",
+    "-9/64"
+   ],
+   [
+    "553/512",
+    "17/32",
+    "-69/256"
+   ],
+   [
+    "499/512",
+    "49/128",
+    "-185/512"
+   ]
+  ],
+  "h": "1/16",
+  "hs": [
+   "1/32",
+   "1/256",
+   "1/2048"
+  ],
+  "id": "thermal-nos\u00e9-hoover",
+  "index": 0,
+  "regime": "smooth local IVP",
+  "selection": "discovery",
+  "source": "https://cmst.eu/wp-content/uploads/files/10.12921_cmst.2019.0000031_HOOVER.pdf",
+  "sourceCatalogueSHA256": "1b7c1d6c4ea9da486ea019ee68e485fc0dcdb665e7b495c3132a8f7ff17c1fc4",
+  "sourcePacket": "erk-accuracy-measures-application-atlas",
+  "subtype": "deterministic thermostat",
+  "tags": [
+   "autonomous",
+   "polynomial2",
+   "reversible"
+  ],
+  "variables": [
+   "x",
+   "p",
+   "z"
+  ],
+  "why": "Extended-state feedback couples temperature error back to friction; not just damped harmonic motion.",
+  "x0": [
+   "1",
+   "1/2",
+   "-1/4"
+  ]
+ },
+ {
+  "aux": [],
+  "block": "atlas",
+  "broad_domain": "circuits and electromechanics",
+  "domain": "circuits and electromechanics",
+  "duplicate_group": "separate-field-dc-machine",
+  "equations": [
+   "1-i-j*w",
+   "1-j",
+   "i*j-w/4"
+  ],
+  "frozenStates": [
+   [
+    "413/512",
+    "25/64",
+    "9/64"
+   ],
+   [
+    "397/512",
+    "131/256",
+    "177/512"
+   ],
+   [
+    "397/512",
+    "99/256",
+    "9/64"
+   ],
+   [
+    "403/512",
+    "209/512",
+    "145/512"
+   ],
+   [
+    "403/512",
+    "39/64",
+    "37/256"
+   ],
+   [
+    "223/256",
+    "317/512",
+    "189/512"
+   ],
+   [
+    "53/64",
+    "19/32",
+    "37/128"
+   ],
+   [
+    "357/512",
+    "319/512",
+    "41/128"
+   ]
+  ],
+  "h": "1/16",
+  "hs": [
+   "1/32",
+   "1/256",
+   "1/2048"
+  ],
+  "id": "separate-field-dc-machine",
+  "index": 1,
+  "regime": "smooth local IVP",
+  "selection": "discovery",
+  "source": "https://doc.modelica.org/Modelica%204.0.0/Resources/helpDymola/Modelica_Electrical_Machines_BasicMachines_DCMachines.html",
+  "sourceCatalogueSHA256": "1b7c1d6c4ea9da486ea019ee68e485fc0dcdb665e7b495c3132a8f7ff17c1fc4",
+  "sourcePacket": "erk-accuracy-measures-application-atlas",
+  "subtype": "electromechanical energy conversion",
+  "tags": [
+   "autonomous",
+   "polynomial2",
+   "dissipative"
+  ],
+  "variables": [
+   "i",
+   "j",
+   "w"
+  ],
+  "why": "Independent electrical field and armature dynamics; torque field\u00d7armature and speed-dependent back EMF. Normalized reduced explicit circuit.",
+  "x0": [
+   "3/4",
+   "1/2",
+   "1/4"
+  ]
+ },
+ {
+  "aux": [],
+  "block": "atlas",
+  "broad_domain": "computational mathematics",
+  "domain": "computational mathematics",
+  "duplicate_group": "rosenbrock-gradient",
+  "equations": [
+   "2*(1-x)+16*x*(y-x*x)",
+   "-8*(y-x*x)"
+  ],
+  "frozenStates": [
+   [
+    "-273/512",
+    "69/128"
+   ],
+   [
+    "-13/32",
+    "97/256"
+   ],
+   [
+    "-263/512",
+    "19/32"
+   ],
+   [
+    "-75/128",
+    "231/512"
+   ],
+   [
+    "-67/128",
+    "73/128"
+   ],
+   [
+    "-39/64",
+    "219/512"
+   ],
+   [
+    "-55/128",
+    "73/128"
+   ],
+   [
+    "-213/512",
+    "275/512"
+   ]
+  ],
+  "h": "1/16",
+  "hs": [
+   "1/32",
+   "1/256",
+   "1/2048"
+  ],
+  "id": "rosenbrock-gradient",
+  "index": 2,
+  "regime": "smooth local IVP",
+  "selection": "discovery",
+  "source": "https://doi.org/10.1093/comjnl/3.3.175",
+  "sourceCatalogueSHA256": "1b7c1d6c4ea9da486ea019ee68e485fc0dcdb665e7b495c3132a8f7ff17c1fc4",
+  "sourcePacket": "erk-accuracy-measures-application-atlas",
+  "subtype": "gradient-flow optimization",
+  "tags": [
+   "autonomous",
+   "polynomial3",
+   "dissipative"
+  ],
+  "variables": [
+   "x",
+   "y"
+  ],
+  "why": "Continuous Euclidean gradient descent in a curved Rosenbrock valley; coefficient chosen for resolved local tests.",
+  "x0": [
+   "-1/2",
+   "1/2"
+  ]
+ },
+ {
+  "aux": [],
+  "block": "atlas",
+  "broad_domain": "ecology and compartment mathematics",
+  "domain": "ecology",
+  "duplicate_group": "capacity-competition",
+  "equations": [
+   "x*(1-x-y/2)",
+   "y*(1-y-3*x/4)"
+  ],
+  "frozenStates": [
+   [
+    "281/512",
+    "341/512"
+   ],
+   [
+    "251/512",
+    "401/512"
+   ],
+   [
+    "291/512",
+    "85/128"
+   ],
+   [
+    "197/512",
+    "49/64"
+   ],
+   [
+    "33/64",
+    "181/256"
+   ],
+   [
+    "203/512",
+    "179/256"
+   ],
+   [
+    "253/512",
+    "407/512"
+   ],
+   [
+    "273/512",
+    "361/512"
+   ]
+  ],
+  "h": "1/16",
+  "hs": [
+   "1/32",
+   "1/256",
+   "1/2048"
+  ],
+  "id": "capacity-competition",
+  "index": 3,
+  "regime": "smooth local IVP",
+  "selection": "discovery",
+  "source": "https://doi.org/10.1086/283553",
+  "sourceCatalogueSHA256": "1b7c1d6c4ea9da486ea019ee68e485fc0dcdb665e7b495c3132a8f7ff17c1fc4",
+  "sourcePacket": "erk-accuracy-measures-application-atlas",
+  "subtype": "density-dependent interspecies competition",
+  "tags": [
+   "autonomous",
+   "polynomial2"
+  ],
+  "variables": [
+   "x",
+   "y"
+  ],
+  "why": "Two logistic populations with asymmetric interspecific resource limitation. Reciprocal competition rather than predator consumption or one-species logistic.",
+  "x0": [
+   "1/2",
+   "3/4"
+  ]
+ },
+ {
+  "aux": [],
+  "block": "atlas",
+  "broad_domain": "computational mathematics",
+  "domain": "computational mathematics",
+  "duplicate_group": "ou-second-moment",
+  "equations": [
+   "y",
+   "-x-y/2",
+   "2*b",
+   "d-a-b/2",
+   "-2*b-d+1"
+  ],
+  "frozenStates": [
+   [
+    "157/256",
+    "-11/512",
+    "253/256",
+    "45/256",
+    "163/256"
+   ],
+   [
+    "115/256",
+    "-1/16",
+    "475/512",
+    "61/256",
+    "11/16"
+   ],
+   [
+    "97/256",
+    "1/8",
+    "235/256",
+    "39/128",
+    "349/512"
+   ],
+   [
+    "303/512",
+    "-55/512",
+    "15/16",
+    "161/512",
+    "41/64"
+   ],
+   [
+    "197/512",
+    "61/512",
+    "245/256",
+    "159/512",
+    "177/256"
+   ],
+   [
+    "305/512",
+    "9/256",
+    "121/128",
+    "115/512",
+    "369/512"
+   ],
+   [
+    "279/512",
+    "49/512",
+    "477/512",
+    "165/512",
+    "395/512"
+   ],
+   [
+    "279/512",
+    "-31/512",
+    "469/512",
+    "51/256",
+    "161/256"
+   ]
+  ],
+  "h": "1/16",
+  "hs": [
+   "1/32",
+   "1/256",
+   "1/2048"
+  ],
+  "id": "ou-second-moment",
+  "index": 4,
+  "regime": "smooth local IVP",
+  "selection": "discovery",
+  "source": "https://users.aalto.fi/~asolin/sde-book/sde-book.pdf",
+  "sourceCatalogueSHA256": "1b7c1d6c4ea9da486ea019ee68e485fc0dcdb665e7b495c3132a8f7ff17c1fc4",
+  "sourcePacket": "erk-accuracy-measures-application-atlas",
+  "subtype": "deterministic stochastic-model moments",
+  "tags": [
+   "autonomous",
+   "affine",
+   "moments"
+  ],
+  "variables": [
+   "x",
+   "y",
+   "a",
+   "b",
+   "d"
+  ],
+  "why": "Exact mean and second raw moments of linear noisy oscillator by moment equations; deterministic coupled 5-ODE, not a stochastic path.",
+  "x0": [
+   "1/2",
+   "0",
+   "1",
+   "1/4",
+   "3/4"
+  ]
+ },
+ {
+  "aux": [],
+  "block": "atlas",
+  "broad_domain": "optics and quantum dynamics",
+  "domain": "optics and quantum dynamics",
+  "duplicate_group": "resonant-three-wave-envelope",
+  "equations": [
+   "x*a+y*b",
+   "x*b-y*a",
+   "u*a+v*b",
+   "u*b-v*a",
+   "-u*x+v*y",
+   "-u*y-v*x"
+  ],
+  "frozenStates": [
+   [
+    "103/128",
+    "165/512",
+    "199/512",
+    "-281/512",
+    "103/512",
+    "91/128"
+   ],
+   [
+    "439/512",
+    "27/128",
+    "157/256",
+    "-113/256",
+    "75/512",
+    "173/256"
+   ],
+   [
+    "99/128",
+    "89/256",
+    "19/32",
+    "-283/512",
+    "57/512",
+    "107/128"
+   ],
+   [
+    "423/512",
+    "69/256",
+    "261/512",
+    "-13/32",
+    "83/512",
+    "363/512"
+   ],
+   [
+    "375/512",
+    "127/512",
+    "113/256",
+    "-265/512",
+    "31/256",
+    "189/256"
+   ],
+   [
+    "395/512",
+    "47/256",
+    "291/512",
+    "-17/32",
+    "61/512",
+    "401/512"
+   ],
+   [
+    "427/512",
+    "121/512",
+    "57/128",
+    "-213/512",
+    "37/512",
+    "207/256"
+   ],
+   [
+    "187/256",
+    "143/512",
+    "149/256",
+    "-251/512",
+    "115/512",
+    "365/512"
+   ]
+  ],
+  "h": "1/16",
+  "hs": [
+   "1/32",
+   "1/256",
+   "1/2048"
+  ],
+  "id": "resonant-three-wave-envelope",
+  "index": 5,
+  "regime": "smooth local IVP",
+  "selection": "discovery",
+  "source": "https://doi.org/10.1103/PhysRev.127.1918",
+  "sourceCatalogueSHA256": "1b7c1d6c4ea9da486ea019ee68e485fc0dcdb665e7b495c3132a8f7ff17c1fc4",
+  "sourcePacket": "erk-accuracy-measures-application-atlas",
+  "subtype": "quadratic wave mixing",
+  "tags": [
+   "autonomous",
+   "polynomial2",
+   "conservative"
+  ],
+  "variables": [
+   "u",
+   "v",
+   "x",
+   "y",
+   "a",
+   "b"
+  ],
+  "why": "Six real components of complex resonant three-wave envelopes with conjugate products; initial phases not confined to a common real subspace. Independent propagation coordinate is scaled distance.",
+  "x0": [
+   "3/4",
+   "1/4",
+   "1/2",
+   "-1/2",
+   "1/8",
+   "3/4"
+  ]
+ },
+ {
+  "aux": [],
+  "block": "atlas",
+  "broad_domain": "structural mechanics",
+  "domain": "structural mechanics",
+  "duplicate_group": "coupled-modal-beam",
+  "equations": [
+   "v",
+   "w",
+   "-x-x*(x*x+2*y*y)",
+   "-4*y-y*(y*y+2*x*x)"
+  ],
+  "frozenStates": [
+   [
+    "79/128",
+    "-15/64",
+    "23/128",
+    "195/256"
+   ],
+   [
+    "79/128",
+    "-107/512",
+    "65/256",
+    "87/128"
+   ],
+   [
+    "297/512",
+    "-19/128",
+    "143/512",
+    "55/64"
+   ],
+   [
+    "299/512",
+    "-167/512",
+    "33/128",
+    "415/512"
+   ],
+   [
+    "275/512",
+    "-21/128",
+    "47/128",
+    "181/256"
+   ],
+   [
+    "29/64",
+    "-123/512",
+    "3/8",
+    "391/512"
+   ],
+   [
+    "61/128",
+    "-69/512",
+    "19/128",
+    "171/256"
+   ],
+   [
+    "103/256",
+    "-85/512",
+    "37/128",
+    "107/128"
+   ]
+  ],
+  "h": "1/16",
+  "hs": [
+   "1/32",
+   "1/256",
+   "1/2048"
+  ],
+  "id": "coupled-modal-beam",
+  "index": 6,
+  "regime": "smooth local IVP",
+  "selection": "holdout",
+  "source": "https://www.sciencedirect.com/science/article/abs/pii/S0022460X85702660",
+  "sourceCatalogueSHA256": "1b7c1d6c4ea9da486ea019ee68e485fc0dcdb665e7b495c3132a8f7ff17c1fc4",
+  "sourcePacket": "erk-accuracy-measures-application-atlas",
+  "subtype": "geometric nonlinear elasticity",
+  "tags": [
+   "autonomous",
+   "polynomial3",
+   "conservative"
+  ],
+  "variables": [
+   "x",
+   "y",
+   "v",
+   "w"
+  ],
+  "why": "Two bending modes with quartic cross-stiffness; mode-energy transfer not present in scalar Duffing. Normalized illustrative quartic truncation.",
+  "x0": [
+   "1/2",
+   "-1/4",
+   "1/4",
+   "3/4"
+  ]
+ },
+ {
+  "aux": [],
+  "block": "atlas",
+  "broad_domain": "materials and molecular dynamics",
+  "domain": "phase-field materials",
+  "duplicate_group": "allen-cahn-periodic",
+  "equations": [
+   "(u9-2*u0+u1)/2+u0-u0**3",
+   "(u0-2*u1+u2)/2+u1-u1**3",
+   "(u1-2*u2+u3)/2+u2-u2**3",
+   "(u2-2*u3+u4)/2+u3-u3**3",
+   "(u3-2*u4+u5)/2+u4-u4**3",
+   "(u4-2*u5+u6)/2+u5-u5**3",
+   "(u5-2*u6+u7)/2+u6-u6**3",
+   "(u6-2*u7+u8)/2+u7-u7**3",
+   "(u7-2*u8+u9)/2+u8-u8**3",
+   "(u8-2*u9+u0)/2+u9-u9**3"
+  ],
+  "frozenStates": [
+   [
+    "-127/512",
+    "315/512",
+    "-123/512",
+    "161/256",
+    "-13/256",
+    "109/128",
+    "3/512",
+    "-83/128",
+    "143/512",
+    "-111/256"
+   ],
+   [
+    "-45/256",
+    "363/512",
+    "-51/512",
+    "351/512",
+    "-15/256",
+    "445/512",
+    "11/128",
+    "-1/2",
+    "19/128",
+    "-263/512"
+   ],
+   [
+    "-119/512",
+    "9/16",
+    "-5/256",
+    "87/128",
+    "-29/256",
+    "219/256",
+    "115/512",
+    "-283/512",
+    "91/256",
+    "-255/512"
+   ],
+   [
+    "-45/256",
+    "71/128",
+    "-127/512",
+    "109/128",
+    "-59/512",
+    "411/512",
+    "23/512",
+    "-331/512",
+    "87/256",
+    "-247/512"
+   ],
+   [
+    "-171/512",
+    "79/128",
+    "-53/256",
+    "323/512",
+    "-9/128",
+    "425/512",
+    "43/512",
+    "-151/256",
+    "1/8",
+    "-263/512"
+   ],
+   [
+    "-95/512",
+    "311/512",
+    "-59/512",
+    "381/512",
+    "-3/64",
+    "481/512",
+    "45/512",
+    "-265/512",
+    "35/128",
+    "-245/512"
+   ],
+   [
+    "-9/32",
+    "341/512",
+    "-19/256",
+    "187/256",
+    "-1/16",
+    "443/512",
+    "95/512",
+    "-257/512",
+    "103/512",
+    "-61/128"
+   ],
+   [
+    "-85/512",
+    "349/512",
+    "-53/256",
+    "97/128",
+    "15/512",
+    "217/256",
+    "119/512",
+    "-349/512",
+    "5/16",
+    "-57/128"
+   ]
+  ],
+  "h": "1/32",
+  "hs": [
+   "1/64",
+   "1/512",
+   "1/4096"
+  ],
+  "id": "allen-cahn-periodic",
+  "index": 7,
+  "regime": "smooth local IVP",
+  "selection": "holdout",
+  "source": "https://www.math.purdue.edu/~shen7/pub/ac_ch.pdf",
+  "sourceCatalogueSHA256": "1b7c1d6c4ea9da486ea019ee68e485fc0dcdb665e7b495c3132a8f7ff17c1fc4",
+  "sourcePacket": "erk-accuracy-measures-application-atlas",
+  "subtype": "nonconserved order parameter",
+  "tags": [
+   "autonomous",
+   "nearest-neighbor",
+   "polynomial3",
+   "dissipative"
+  ],
+  "variables": [
+   "u0",
+   "u1",
+   "u2",
+   "u3",
+   "u4",
+   "u5",
+   "u6",
+   "u7",
+   "u8",
+   "u9"
+  ],
+  "why": "Periodic centered semi-discretization in one spatial dimension, pointwise cubic double-well relaxation plus diffusion; constants chosen in grid units.",
+  "x0": [
+   "-1/4",
+   "5/8",
+   "-1/8",
+   "3/4",
+   "0",
+   "7/8",
+   "1/8",
+   "-5/8",
+   "1/4",
+   "-1/2"
+  ]
+ },
+ {
+  "aux": [
+   [
+    "j0",
+    "(1+((T0+T1)/2)**2)*(T1-T0)"
+   ],
+   [
+    "j1",
+    "(1+((T1+T2)/2)**2)*(T2-T1)"
+   ],
+   [
+    "j2",
+    "(1+((T2+T0)/2)**2)*(T0-T2)"
+   ]
+  ],
+  "block": "external",
+  "broad_domain": "continuum",
+  "domain": "continuum",
+  "duplicate_group": "cattaneo-thermal-flux-memory",
+  "equations": [
+   "q2-q0",
+   "q0-q1",
+   "q1-q2",
+   "-2*(q0+j0)",
+   "-2*(q1+j1)",
+   "-2*(q2+j2)"
+  ],
+  "frozenStates": [
+   [
+    "461/512",
+    "295/256",
+    "219/256",
+    "57/256",
+    "-125/512",
+    "23/128"
+   ],
+   [
+    "35/32",
+    "309/256",
+    "429/512",
+    "53/256",
+    "-7/64",
+    "75/512"
+   ],
+   [
+    "67/64",
+    "319/256",
+    "13/16",
+    "61/256",
+    "-97/512",
+    "7/256"
+   ],
+   [
+    "485/512",
+    "583/512",
+    "409/512",
+    "55/512",
+    "-59/512",
+    "7/512"
+   ],
+   [
+    "523/512",
+    "291/256",
+    "189/256",
+    "117/512",
+    "-25/128",
+    "83/512"
+   ],
+   [
+    "235/256",
+    "11/8",
+    "163/256",
+    "63/512",
+    "-7/512",
+    "19/512"
+   ],
+   [
+    "493/512",
+    "601/512",
+    "409/512",
+    "43/256",
+    "-45/256",
+    "23/256"
+   ],
+   [
+    "473/512",
+    "293/256",
+    "445/512",
+    "115/512",
+    "-29/256",
+    "17/512"
+   ]
+  ],
+  "guard": [
+   "temperature-positive"
+  ],
+  "h": "1/128",
+  "hs": [
+   "1/256",
+   "1/2048",
+   "1/16384"
+  ],
+  "id": "cattaneo-thermal-flux-memory",
+  "index": 8,
+  "selection": "holdout",
+  "source": "https://www.sciencedirect.com/science/article/pii/S0735193307001637",
+  "sourceCatalogueSHA256": "3f64c9f7e3ac0f46b440d4fb90a0290c6b15cefd4002891e3326a327311458ce",
+  "sourceNote": "Maxwell\u2013Cattaneo heat-flux equation and energy conservation, with illustrative nonlinear conductivity 1+T\u00b2 and one periodic staggered mesh; original Cattaneo (1958), CRAS 247, 431\u2013433, record https://cir.nii.ac.jp/crid/1572261550139130624. The cited analytical study treats constant conductivity; ours is a nonlinear constitutive variant.",
+  "sourcePacket": "erk-accuracy-signed-new-holdout",
+  "subtype": "hyperbolic-flux-relaxation",
+  "tags": [
+   "cubic",
+   "semidiscrete",
+   "flux-memory"
+  ],
+  "variables": [
+   "T0",
+   "T1",
+   "T2",
+   "q0",
+   "q1",
+   "q2"
+  ],
+  "why": "Dynamic heat flux is a separate relaxation variable, giving temperature/flux storage; differs structurally from Fourier diffusion and the earlier log-state treatment of heat.",
+  "x0": [
+   "1",
+   "5/4",
+   "3/4",
+   "1/8",
+   "-1/8",
+   "1/16"
+  ]
+ },
+ {
+  "aux": [],
+  "broad_domain": "computational-math",
+  "domain": "computational-math",
+  "duplicate_group": "primal-dual-constraint-flow",
+  "equations": [
+   "1-x-x**3-lam*y",
+   "1-y-lam*x",
+   "x*y-1/2"
+  ],
+  "frozenStates": [
+   [
+    "171/256",
+    "295/512",
+    "85/512"
+   ],
+   [
+    "181/256",
+    "377/512",
+    "97/512"
+   ],
+   [
+    "175/256",
+    "357/512",
+    "29/128"
+   ],
+   [
+    "203/256",
+    "333/512",
+    "31/256"
+   ],
+   [
+    "433/512",
+    "289/512",
+    "47/512"
+   ],
+   [
+    "373/512",
+    "321/512",
+    "47/512"
+   ],
+   [
+    "167/256",
+    "317/512",
+    "107/512"
+   ],
+   [
+    "181/256",
+    "277/512",
+    "69/256"
+   ]
+  ],
+  "guard": [],
+  "h": "1/32",
+  "hs": [
+   "1/64",
+   "1/512",
+   "1/4096"
+  ],
+  "id": "primal-dual-constraint-flow",
+  "index": 9,
+  "selection": "holdout",
+  "source": "https://www.sciencedirect.com/science/article/pii/S1751570X25001001",
+  "sourceNote": "The source discusses Arrow\u2013Hurwicz descent/ascent dynamics. Our illustrative nonlinear equality is not covered by any convex convergence claim.",
+  "subtype": "saddle-dynamics",
+  "tags": [
+   "cubic",
+   "optimization",
+   "saddle"
+  ],
+  "variables": [
+   "x",
+   "y",
+   "lam"
+  ],
+  "why": "Coupled descent/ascent in a primal nonlinear constraint and its multiplier; not unconstrained gradient, root finding, or projection onto a fixed manifold.",
+  "x0": [
+   "3/4",
+   "2/3",
+   "1/5"
+  ]
+ }
+]

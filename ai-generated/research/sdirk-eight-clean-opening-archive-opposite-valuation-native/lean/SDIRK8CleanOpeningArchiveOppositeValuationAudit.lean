@@ -1,0 +1,6 @@
+module
+
+import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveOppositeValuation
+
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LeadingLHSection.opposite_root_mem_of_leading_pair
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LeadingLHSection.actual_archive_opposite_mem_of_diagonal_mem

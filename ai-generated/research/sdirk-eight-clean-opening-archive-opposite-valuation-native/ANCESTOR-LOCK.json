@@ -1,0 +1,25 @@
+{
+  "actual_objects": 10770,
+  "actual_sha256": "6a55ca1d8e472de26ac6f4dd53273689d8f556dd83ba8f78730df20058a02387",
+  "lean_executable_sha256": "db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97afa546e20c00",
+  "proof_objects": 10760,
+  "proof_sha256": "d04b33e97f564ee7258e8567f6b00adcd4fa2d0c5b6dbe2b7e37df272c55217a",
+  "public_parent": "829520b596858d8c833821510a765a829fb55c59",
+  "result_objects": 10780,
+  "result_proof_objects": 10765,
+  "result_proof_sha256": "b864cb538297d70167e0b37136a484eb04a8cbdc2e3e8931824a04108803e20e",
+  "result_sha256": "abe883002ce3e67bbd90115601f12e946cd18fe0c04d2e0d9895fc4cdf8be6b7",
+  "stock": {
+    "Algebra/Polynomial/Reverse.olean": "9415e38e731eee4d8f50226c01680ef43869b27db06332d5069df33fda7dca58",
+    "RingTheory/LocalRing/ResidueField/Basic.olean": "dc8f4458e24d49116976e41f5ad90faf42aa53fcd5c0e23c497b733510eb94c7",
+    "RingTheory/Valuation/LocalSubring.olean": "3dc635ac5712319a1d54dcd7afd93672a8a1116fb8d8b386ef72aab9b5d204ff"
+  },
+  "transfer_packet_sha256": "58eaaae045c8ba7005f58178ff3352ce609fc784a3344fbff41941439427dacf",
+  "transfer_result_objects": 10765,
+  "transfer_result_sha256": "e5e310cc9098f0062662c69272bf82da719fd05b9d7251bc5066064562a2f8f6",
+  "unit_root_family_files": 5,
+  "unit_root_family_sha256": "8ccecd3479a64ec7e1b01914aaaaa8bc07fd3b635a9a2134134e60fedbc4cda2",
+  "unit_root_object_sha256": "674ba1edd4286018f8a00227bffd791e846df7021ac9b6e0bbe828421137433f",
+  "unit_root_packet_sha256": "faa85cfa7c6e21727d5dc3b547e5c7b254b85b6488b4d66de57ce69780db4029",
+  "unit_root_source_sha256": "874e3e714fdaedc798fd0f9bd9713fe1116f23d152f9894227c72ef60d3312b4"
+}

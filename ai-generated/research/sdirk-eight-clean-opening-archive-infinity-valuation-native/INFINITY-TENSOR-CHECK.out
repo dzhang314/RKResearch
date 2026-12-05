@@ -1,0 +1,6 @@
+parent 829520b596858d8c833821510a765a829fb55c59 source aggregate e681ccdfbd9e385ac956d98de007a98c3289e47f03bb4530f766d92a8a0f6cf5
+tensor rows 19 18 17 16 15 14 13 12 11 10 9 8 7 6 5 4 3 2 1 integer entries 6610
+maximum diagonal index 42 opposite cap 18
+normalized t0 residues at U559, F1031: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 912, 40, 197, 280, 394, 160, 79]
+factor: 912 V^12 (V-1)^3 (2V-1)^3; leading=79; unit witness=770
+coefficient list sha256 7176d1e19d81181d170ea8518c2d4b9ad99fbdb952e882ed8816bbb7769f74a4

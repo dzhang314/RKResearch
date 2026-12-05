@@ -1,0 +1,13 @@
+module
+
+import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveInfinityValuation
+
+#print axioms RKResearch.Certified.IntegerPolyRootReplay.capReverse_eval
+#print axioms RKResearch.Certified.IntegerPolyRootReplay.capReverse_eval_zero
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.clock_diagonal_cap
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_infinity_S_eval₂
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_infinity_S_top
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_infinity_top_nonzero
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LeadingLHSection.infinity_opposite_root_mem
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LeadingLHSection.actual_archive_opposite_mem_of_diagonal_not_mem
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LeadingLHSection.actual_archive_opposite_mem

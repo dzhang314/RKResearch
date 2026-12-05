@@ -1,0 +1,24 @@
+'RKResearch.Certified.IntegerPolyRootReplay.capReverse_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.Certified.IntegerPolyRootReplay.capReverse_eval_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.clock_diagonal_cap' depends on axioms: [propext,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_infinity_S_eval₂' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_infinity_S_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_infinity_top_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LeadingLHSection.infinity_opposite_root_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LeadingLHSection.actual_archive_opposite_mem_of_diagonal_not_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LeadingLHSection.actual_archive_opposite_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

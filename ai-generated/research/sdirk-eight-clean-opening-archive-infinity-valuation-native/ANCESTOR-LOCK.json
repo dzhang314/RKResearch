@@ -1,0 +1,19 @@
+{
+  "ancestor_object_files": 10780,
+  "ancestor_object_sha256": "abe883002ce3e67bbd90115601f12e946cd18fe0c04d2e0d9895fc4cdf8be6b7",
+  "conditional_packet_sha256": "127f1695f86f35d2758a6f6d3b8256b1be20953248b7e5279df7b50ead7d7668",
+  "exact_python_sha256": "86ef09e0657079ee9eb95a8ed56e1309f69443ee0744ec63f57465892f6d2da9",
+  "exact_receipt_sha256": "cf48f393f35249024652ba6d6b64f1e30a95d62095e3d66ecc9b5a4bab84b63c",
+  "lean_executable_sha256": "db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97afa546e20c00",
+  "public_parent": "829520b596858d8c833821510a765a829fb55c59",
+  "result_object_files": 10805,
+  "result_object_sha256": "c480c9b62f105286bb6a7acddcb580a2bf3562491402e2099398028ebf66f8d6",
+  "result_proof_files": 10785,
+  "result_proof_sha256": "bf3ae74131183d42693a02c3089a074b44a9a7993f691a01578fa1d37ccfaeda",
+  "stock": {
+    "Algebra/GroupWithZero/Basic.olean": "af85060eb7387c675032ec2a9febc4fab19bccb3426b17d744f234bbb0f7b562",
+    "Data/Int/Cast/Basic.olean": "aac875fcd865ba115db77ec6e9d9a1543e42a16f85175b2173f0edf65cdc49e7",
+    "Tactic/Ring.olean": "a8692039dfd1a85e1a1f422f0f9d6ec69ccc4ba24e829b034f94c2e435e815f4"
+  },
+  "verified_table_source_sha256": "e681ccdfbd9e385ac956d98de007a98c3289e47f03bb4530f766d92a8a0f6cf5"
+}

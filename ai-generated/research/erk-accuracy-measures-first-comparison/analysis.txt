@@ -1,0 +1,196 @@
+local reference check: rejected 0 / 9520
+local error medians h/32, nonlinear and forced systems:
+p=2 13
+  treeL1               median rho +0.615  n= 11 positive= 11
+  treeL2               median rho +0.615  n= 11 positive= 11
+  treeLinf             median rho +0.792  n= 11 positive= 11
+  relativeTreeL1       median rho +0.615  n= 11 positive= 11
+  relativeTreeLinf     median rho +0.792  n= 11 positive= 11
+  chainError           median rho +nan  n=  0 positive=  0
+p=4 10
+  treeL1               median rho +0.782  n= 11 positive= 11
+  treeL2               median rho +0.782  n= 11 positive= 11
+  treeLinf             median rho +0.888  n= 11 positive= 11
+  relativeTreeL1       median rho +0.782  n= 11 positive= 11
+  relativeTreeLinf     median rho +0.701  n= 11 positive= 11
+  chainError           median rho +nan  n=  0 positive=  0
+p=5 11
+  treeL1               median rho +0.900  n= 11 positive= 11
+  treeL2               median rho +0.900  n= 11 positive= 11
+  treeLinf             median rho +0.845  n= 11 positive= 11
+  relativeTreeL1       median rho +0.927  n= 11 positive= 11
+  relativeTreeLinf     median rho +0.891  n= 11 positive= 11
+  chainError           median rho -0.284  n= 11 positive=  1
+step halving consistency, per method/start
+[0.00226598 0.0408533  1.00035232]
+roundoff first
+p=2 13
+  orderCond            median rho +0.752  n= 34 positive= 32
+  orderCondL1          median rho +0.713  n= 34 positive= 32
+  linearCond           median rho +0.600  n= 34 positive= 33
+  stagePeak            median rho -0.344  n= 34 positive=  8
+  stageGain            median rho +0.607  n= 34 positive= 31
+  stageGainInf         median rho +0.594  n= 34 positive= 32
+  weightedResidual     median rho +0.545  n= 34 positive= 33
+  sumB                 median rho +0.713  n= 34 positive= 32
+  maxA                 median rho -0.608  n= 34 positive=  3
+  sumA                 median rho -0.608  n= 34 positive=  3
+p=4 10
+  orderCond            median rho +0.273  n= 33 positive= 25
+  orderCondL1          median rho +0.321  n= 33 positive= 26
+  linearCond           median rho +0.224  n= 33 positive= 26
+  stagePeak            median rho -0.279  n= 33 positive=  7
+  stageGain            median rho +0.430  n= 33 positive= 27
+  stageGainInf         median rho +0.414  n= 33 positive= 28
+  weightedResidual     median rho +0.334  n= 33 positive= 26
+  sumB                 median rho +0.450  n= 33 positive= 30
+  maxA                 median rho +0.308  n= 33 positive= 26
+  sumA                 median rho +0.207  n= 33 positive= 26
+p=5 11
+  orderCond            median rho +0.559  n= 34 positive= 32
+  orderCondL1          median rho +0.559  n= 34 positive= 32
+  linearCond           median rho +0.559  n= 34 positive= 32
+  stagePeak            median rho -0.049  n= 34 positive= 14
+  stageGain            median rho +0.518  n= 34 positive= 30
+  stageGainInf         median rho +0.525  n= 34 positive= 32
+  weightedResidual     median rho +0.525  n= 34 positive= 32
+  sumB                 median rho +0.481  n= 34 positive= 32
+  maxA                 median rho +0.529  n= 34 positive= 31
+  sumA                 median rho +0.575  n= 34 positive= 31
+all 35
+  orderCond            median rho +0.731  n= 34 positive= 33
+  orderCondL1          median rho +0.744  n= 34 positive= 33
+  linearCond           median rho +0.489  n= 34 positive= 33
+  stagePeak            median rho -0.103  n= 34 positive= 11
+  stageGain            median rho +0.426  n= 34 positive= 33
+  stageGainInf         median rho +0.325  n= 34 positive= 30
+  weightedResidual     median rho +0.462  n= 34 positive= 31
+  sumB                 median rho +0.537  n= 34 positive= 34
+  maxA                 median rho +0.215  n= 34 positive= 27
+  sumA                 median rho +0.284  n= 34 positive= 29
+moderate 24
+  orderCond            median rho +0.695  n= 34 positive= 29
+  orderCondL1          median rho +0.702  n= 34 positive= 29
+  linearCond           median rho +0.023  n= 34 positive= 20
+  stagePeak            median rho -0.034  n= 34 positive= 12
+  stageGain            median rho -0.031  n= 34 positive= 12
+  stageGainInf         median rho -0.604  n= 34 positive=  4
+  weightedResidual     median rho -0.051  n= 34 positive= 14
+  sumB                 median rho +0.284  n= 34 positive= 30
+  maxA                 median rho +0.308  n= 34 positive= 30
+  sumA                 median rho +0.418  n= 34 positive= 29
+failed 0
+roundoff peak
+p=2 13
+  orderCond            median rho +0.768  n= 34 positive= 32
+  orderCondL1          median rho +0.724  n= 34 positive= 33
+  linearCond           median rho +0.692  n= 34 positive= 33
+  stagePeak            median rho -0.256  n= 34 positive=  3
+  stageGain            median rho +0.558  n= 34 positive= 32
+  stageGainInf         median rho +0.569  n= 34 positive= 33
+  weightedResidual     median rho +0.636  n= 34 positive= 33
+  sumB                 median rho +0.724  n= 34 positive= 33
+  maxA                 median rho -0.554  n= 34 positive=  2
+  sumA                 median rho -0.554  n= 34 positive=  2
+p=4 10
+  orderCond            median rho +0.206  n= 34 positive= 30
+  orderCondL1          median rho +0.206  n= 34 positive= 28
+  linearCond           median rho +0.222  n= 34 positive= 26
+  stagePeak            median rho -0.217  n= 34 positive=  5
+  stageGain            median rho +0.218  n= 34 positive= 29
+  stageGainInf         median rho +0.260  n= 34 positive= 29
+  weightedResidual     median rho +0.212  n= 34 positive= 29
+  sumB                 median rho +0.389  n= 34 positive= 33
+  maxA                 median rho +0.311  n= 34 positive= 30
+  sumA                 median rho +0.241  n= 34 positive= 28
+p=5 11
+  orderCond            median rho +0.645  n= 34 positive= 31
+  orderCondL1          median rho +0.645  n= 34 positive= 31
+  linearCond           median rho +0.645  n= 34 positive= 31
+  stagePeak            median rho +0.019  n= 34 positive= 18
+  stageGain            median rho +0.655  n= 34 positive= 32
+  stageGainInf         median rho +0.627  n= 34 positive= 32
+  weightedResidual     median rho +0.594  n= 34 positive= 31
+  sumB                 median rho +0.432  n= 34 positive= 30
+  maxA                 median rho +0.655  n= 34 positive= 31
+  sumA                 median rho +0.682  n= 34 positive= 31
+all 35
+  orderCond            median rho +0.536  n= 34 positive= 33
+  orderCondL1          median rho +0.482  n= 34 positive= 33
+  linearCond           median rho +0.525  n= 34 positive= 33
+  stagePeak            median rho -0.143  n= 34 positive=  5
+  stageGain            median rho +0.534  n= 34 positive= 32
+  stageGainInf         median rho +0.477  n= 34 positive= 32
+  weightedResidual     median rho +0.498  n= 34 positive= 33
+  sumB                 median rho +0.545  n= 34 positive= 32
+  maxA                 median rho +0.093  n= 34 positive= 24
+  sumA                 median rho +0.088  n= 34 positive= 25
+moderate 24
+  orderCond            median rho +0.103  n= 34 positive= 20
+  orderCondL1          median rho +0.100  n= 34 positive= 20
+  linearCond           median rho -0.030  n= 34 positive= 16
+  stagePeak            median rho +0.041  n= 34 positive= 20
+  stageGain            median rho -0.081  n= 34 positive= 10
+  stageGainInf         median rho -0.164  n= 34 positive= 14
+  weightedResidual     median rho -0.043  n= 34 positive= 16
+  sumB                 median rho +0.001  n= 34 positive= 17
+  maxA                 median rho +0.069  n= 34 positive= 23
+  sumA                 median rho +0.035  n= 34 positive= 20
+failed 0
+roundoff final
+p=2 13
+  orderCond            median rho +0.752  n= 34 positive= 32
+  orderCondL1          median rho +0.670  n= 34 positive= 32
+  linearCond           median rho +0.574  n= 34 positive= 32
+  stagePeak            median rho -0.350  n= 34 positive=  2
+  stageGain            median rho +0.602  n= 34 positive= 32
+  stageGainInf         median rho +0.561  n= 34 positive= 32
+  weightedResidual     median rho +0.582  n= 34 positive= 33
+  sumB                 median rho +0.670  n= 34 positive= 32
+  maxA                 median rho -0.595  n= 34 positive=  2
+  sumA                 median rho -0.595  n= 34 positive=  2
+p=4 10
+  orderCond            median rho +0.143  n= 34 positive= 26
+  orderCondL1          median rho +0.133  n= 34 positive= 25
+  linearCond           median rho +0.109  n= 34 positive= 22
+  stagePeak            median rho -0.343  n= 34 positive=  6
+  stageGain            median rho +0.315  n= 34 positive= 31
+  stageGainInf         median rho +0.231  n= 34 positive= 29
+  weightedResidual     median rho +0.207  n= 34 positive= 30
+  sumB                 median rho +0.389  n= 34 positive= 32
+  maxA                 median rho +0.289  n= 34 positive= 29
+  sumA                 median rho +0.151  n= 34 positive= 25
+p=5 11
+  orderCond            median rho +0.691  n= 34 positive= 29
+  orderCondL1          median rho +0.691  n= 34 positive= 29
+  linearCond           median rho +0.691  n= 34 positive= 29
+  stagePeak            median rho +0.026  n= 34 positive= 18
+  stageGain            median rho +0.621  n= 34 positive= 31
+  stageGainInf         median rho +0.619  n= 34 positive= 30
+  weightedResidual     median rho +0.632  n= 34 positive= 29
+  sumB                 median rho +0.468  n= 34 positive= 28
+  maxA                 median rho +0.677  n= 34 positive= 29
+  sumA                 median rho +0.695  n= 34 positive= 30
+all 35
+  orderCond            median rho +0.541  n= 34 positive= 31
+  orderCondL1          median rho +0.500  n= 34 positive= 31
+  linearCond           median rho +0.465  n= 34 positive= 33
+  stagePeak            median rho -0.210  n= 34 positive=  2
+  stageGain            median rho +0.470  n= 34 positive= 32
+  stageGainInf         median rho +0.402  n= 34 positive= 32
+  weightedResidual     median rho +0.424  n= 34 positive= 33
+  sumB                 median rho +0.499  n= 34 positive= 30
+  maxA                 median rho +0.048  n= 34 positive= 21
+  sumA                 median rho +0.035  n= 34 positive= 21
+moderate 24
+  orderCond            median rho +0.051  n= 34 positive= 22
+  orderCondL1          median rho +0.051  n= 34 positive= 22
+  linearCond           median rho -0.135  n= 34 positive= 11
+  stagePeak            median rho -0.111  n= 34 positive= 13
+  stageGain            median rho -0.015  n= 34 positive= 16
+  stageGainInf         median rho -0.119  n= 34 positive=  9
+  weightedResidual     median rho -0.169  n= 34 positive= 12
+  sumB                 median rho -0.031  n= 34 positive= 16
+  maxA                 median rho +0.044  n= 34 positive= 18
+  sumA                 median rho +0.005  n= 34 positive= 18
+failed 0

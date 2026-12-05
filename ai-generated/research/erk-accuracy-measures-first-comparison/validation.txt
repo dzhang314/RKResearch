@@ -1,0 +1,3 @@
+Missing high-precision trajectories [('ERK5 u=100', 'state-frequency rotation', 4, 16), ('ERK5 u=100', 'state-frequency rotation', 6, 16), ('ERK5 u=100', 'state-frequency rotation', 7, 16)]
+Exact-flow vs independent Richardson max first-step norm 2.1950100695524768e-30
+Order counts [(1, 1), (2, 13), (3, 11), (4, 10), (5, 11)]

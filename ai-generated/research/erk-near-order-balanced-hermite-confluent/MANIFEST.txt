@@ -1,0 +1,6 @@
+Balanced endpoint-Hermite exact limiting tableau and general rational near-order construction.
+README.md: rational linear solution for B(p), C(r), D(s), self-contained tree proof, physical Newton realization and exact coefficient/residual scales
+verify.py: deterministic exact simplifying and rooted-tree checks p5..20; sample raw rationals
+verify.txt: replay stdout (ratios printed numerically after exact residual computation)
+INPUTS.sha256: published tall-clock and parity-mask theorem manifest fingerprints
+Scope: independently reviewed proof; p-stage real explicit near-order p, all lower residuals allowed; constructive exponent improved for p>=8, special low-order constructions stronger; not Lean-native.

@@ -1,0 +1,24 @@
+p=5, head=2, tail=2, pole=1: B,C,D exact; 17 exact limit tree weights
+p=6, head=2, tail=3, pole=2: B,C,D exact; 37 exact limit tree weights
+p=7, head=3, tail=3, pole=2: B,C,D exact; 85 exact limit tree weights
+p=8, head=3, tail=4, pole=3: B,C,D exact; 200 exact limit tree weights
+p=9, head=4, tail=4, pole=3: B,C,D exact; 486 exact limit tree weights
+p=10, head=4, tail=5, pole=4: B,C,D exact; 1205 exact limit tree weights
+p=11, head=5, tail=5, pole=4: B,C,D exact
+p=12, head=5, tail=6, pole=5: B,C,D exact
+p=13, head=6, tail=6, pole=5: B,C,D exact
+p=14, head=6, tail=7, pole=6: B,C,D exact
+p=15, head=7, tail=7, pole=6: B,C,D exact
+p=16, head=7, tail=8, pole=7: B,C,D exact
+p=17, head=8, tail=8, pole=7: B,C,D exact
+p=18, head=8, tail=9, pole=8: B,C,D exact
+p=19, head=9, tail=9, pole=8: B,C,D exact
+p=20, head=9, tail=10, pole=9: B,C,D exact
+p=7, eps=1/1000: 85 raw tree weights evaluated, delta/eps=9.37875, M eps^pole=1.0087039
+p=7, eps=1/100000: 85 raw tree weights evaluated, delta/eps=9.3750375, M eps^pole=1.0000876
+p=8, eps=1/1000: 200 raw tree weights evaluated, delta/eps=9.212, M eps^pole=0.0012080233
+p=8, eps=1/100000: 200 raw tree weights evaluated, delta/eps=9.20012, M eps^pole=0.0011906508
+p=9, eps=1/1000: 486 raw tree weights evaluated, delta/eps=43.109776, M eps^pole=0.42760995
+p=9, eps=1/100000: 486 raw tree weights evaluated, delta/eps=47.357552, M eps^pole=0.42052613
+p=10, eps=1/1000: 1205 raw tree weights evaluated, delta/eps=62.58167, M eps^pole=0.00048569768
+p=10, eps=1/100000: 1205 raw tree weights evaluated, delta/eps=68.540406, M eps^pole=0.00013229652

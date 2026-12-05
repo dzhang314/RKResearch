@@ -1,0 +1,103 @@
+{
+ "eventTolerance": "2^-150 on scalar guard or fraction; safeguarded secant and bisection",
+ "globalLevels": [
+  0,
+  1,
+  2,
+  3
+ ],
+ "globalMethods": "18 published p5-p8 + Heun2, classical RK4, 3/8 (local additionally eight extrapolation controls)",
+ "gridDefinition": "macro grid starts at zero, event splits retain remainder; same guard projection/reset across policies; no adaptive acceptance",
+ "localLevels": [
+  0,
+  1,
+  2,
+  3
+ ],
+ "localPhases": [
+  "1/8",
+  "1/4",
+  "3/8",
+  "1/2",
+  "5/8",
+  "3/4",
+  "7/8"
+ ],
+ "localTransitions": "first occurrence of every kind, exact left state at event minus phase times step",
+ "models": [
+  {
+   "H": "1/2",
+   "T": "7",
+   "description": "height'=velocity, velocity'=-1. Downward height=0 event, project height=0 and reverse velocity with restitution 3/4. Horizon before Zeno.",
+   "domain": "inelastic mechanical reset",
+   "id": "bouncing-ball",
+   "initial": [
+    "1",
+    "1/4"
+   ],
+   "initialMode": 0,
+   "source": [
+    "https://escholarship.org/uc/item/9pb477q2",
+    "https://www.sciencedirect.com/science/article/pii/S1751570X15000606"
+   ]
+  },
+  {
+   "H": "1/4",
+   "T": "6",
+   "description": "Heating (mode 0): temperature'=3+t/16-temperature, switch at 2. Cooling (mode 1): temperature'=3(0+t/16-temperature)/4, switch at 1. Continuous state at each switch. The slow time ramp is the frozen nonautonomous extension of the two-mode thermostat.",
+   "domain": "time-dependent relay hysteresis",
+   "id": "driven-hysteretic-thermostat",
+   "initial": [
+    "5/4"
+   ],
+   "initialMode": 0,
+   "source": [
+    "https://cdn.aaai.org/Symposia/Spring/1999/SS-99-05/SS99-05-017.pdf",
+    "https://beckassets.blob.core.windows.net/product/readingsample/769345/9780521765053_excerpt_001.pdf"
+   ]
+  },
+  {
+   "H": "1/2",
+   "T": "14",
+   "description": "Relative position x=block position minus pulling-support position; speed V=1. Static threshold Fs=3/2, positive kinetic friction Fk=1/2. Stick (mode 0): x'=-1,v'=0; release at x=-3/2,v=0. Positive slip (mode 1): x'=v-1,v'=-x-1/2; stop on downward v=0. All exact reattachments satisfy the static threshold.",
+   "domain": "static constraint and slip",
+   "id": "spring-block-stick-slip",
+   "initial": [
+    "1/4",
+    "0"
+   ],
+   "initialMode": 0,
+   "source": [
+    "https://arxiv.org/abs/chao-dyn/9707004",
+    "https://www.sciencedirect.com/science/article/pii/S0022460X15004265"
+   ]
+  },
+  {
+   "H": "1/32",
+   "T": "5",
+   "description": "Positive height in an ideal conical tank, area proportional to height^2, Torricelli outflow. height'=-1/(8 height sqrt(height)). At height=1/4 ideal instantaneous refill to height=1. Smooth continuation never approaches empty-tank singularity in the frozen trial-step regime.",
+   "domain": "nonlinear drainage with threshold reset",
+   "id": "conical-tank-refill",
+   "initial": [
+    "9/16"
+   ],
+   "initialMode": 0,
+   "source": [
+    "https://www.math.uwaterloo.ca/~sdalessi/EJP-2021Torricelli.pdf",
+    "https://doi.org/10.3390/hydrology7020023"
+   ]
+  }
+ ],
+ "precisions": {
+  "analyticReference": 384,
+  "trajectory": 192
+ },
+ "scoreFloor": "2^-125",
+ "trajectoryAlgorithms": [
+  "grid-delay",
+  "linear",
+  "hermite",
+  "re-step",
+  "event-oracle"
+ ]
+}

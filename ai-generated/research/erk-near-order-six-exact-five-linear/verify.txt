@@ -1,0 +1,4 @@
+Universal triangular support, head pivots and chain factorization pass.
+Exact pairing determinant and positive-definiteness threshold pass.
+All eight order<=4 tree annihilation identities pass.
+Fehlberg example: all seventeen exact lower conditions; D(1) fails; chain-six weight 9/26; weight-vector rank 5

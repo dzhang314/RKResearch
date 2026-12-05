@@ -1,0 +1,14 @@
+All eight Type-II analytic rates and vanishing lower powers pass.
+Type-II limiting coefficient identities pass.
+Exact square-moment quotient, nominal identity, and ninth rate pass.
+Type-I sign 1 lower constant sqrt(6)/261 + 41/4176 0.019203025834418307
+Type-I sign -1 lower constant 13/240 - 11*sqrt(6)/720 0.016743906707479224
+All signed-rate dual identities and sign-comparison lower bound pass.
+Exact crossing polynomial, interval signs, and derivative enclosures pass.
+Attaining symbolic rate identities pass.
+v* ≈ 0.423410265125563987754175304817355495154381356642517372501556
+sharp constant ≈ 0.0066504622589441761674012495335993211870930046138232
+rational-near-v* 1/t 1000 tM 1.0423708303850965 deltaM² 0.006667939700772114
+rational-near-v* 1/t 10000 tM 1.0423109249635898 deltaM² 0.006652209654890529
+rational-near-v* 1/t 1000000 tM 1.042304349339129 deltaM² 0.006650479732791985
+Full rational-function near-root witness: lower8 exact, limiting product 0.00665046225921793

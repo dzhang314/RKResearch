@@ -1,0 +1,3517 @@
+{
+ "comparison": {
+  "4": {
+   "chain": {
+    "baselineLogRMS": 0.17612047367816488,
+    "logCells": 112,
+    "logCoverage": 1.0,
+    "logR2": 0.0,
+    "rank": 0.5,
+    "rankCells": 28,
+    "truthTies": 84
+   },
+   "conventionalL2": {
+    "baselineLogRMS": 0.17612047367816488,
+    "logCells": 112,
+    "logCoverage": 1.0,
+    "logR2": 0.29123416675894576,
+    "rank": 1.0,
+    "rankCells": 28,
+    "truthTies": 84
+   },
+   "principalTime": {
+    "baselineLogRMS": 0.17612047367816488,
+    "logCells": 112,
+    "logCoverage": 1.0,
+    "logR2": 0.969391508239952,
+    "rank": 1.0,
+    "rankCells": 28,
+    "truthTies": 84
+   },
+   "relativeMax": {
+    "baselineLogRMS": 0.17612047367816488,
+    "logCells": 112,
+    "logCoverage": 1.0,
+    "logR2": 0.0,
+    "rank": 0.5,
+    "rankCells": 28,
+    "truthTies": 84
+   },
+   "twoGradeTime": {
+    "baselineLogRMS": 0.17612047367816488,
+    "logCells": 112,
+    "logCoverage": 1.0,
+    "logR2": 0.9992433587217453,
+    "rank": 1.0,
+    "rankCells": 28,
+    "truthTies": 84
+   }
+  },
+  "5": {
+   "chain": {
+    "baselineLogRMS": 2.498080987329815,
+    "logCells": 4928,
+    "logCoverage": 1.0,
+    "logR2": 0.8245416616975927,
+    "rank": 0.9411375661375683,
+    "rankCells": 4928,
+    "truthTies": 0
+   },
+   "conventionalL2": {
+    "baselineLogRMS": 2.498080987329815,
+    "logCells": 4928,
+    "logCoverage": 1.0,
+    "logR2": 0.8191674908161065,
+    "rank": 0.9173280423280458,
+    "rankCells": 4928,
+    "truthTies": 0
+   },
+   "principalTime": {
+    "baselineLogRMS": 2.498080987329815,
+    "logCells": 4928,
+    "logCoverage": 1.0,
+    "logR2": 0.9425329153389463,
+    "rank": 0.9775132275132293,
+    "rankCells": 4928,
+    "truthTies": 0
+   },
+   "relativeMax": {
+    "baselineLogRMS": 2.498080987329815,
+    "logCells": 4928,
+    "logCoverage": 1.0,
+    "logR2": 0.8447346155350266,
+    "rank": 0.9411375661375683,
+    "rankCells": 4928,
+    "truthTies": 0
+   },
+   "twoGradeTime": {
+    "baselineLogRMS": 2.498080987329815,
+    "logCells": 4928,
+    "logCoverage": 1.0,
+    "logR2": 0.9832916311159834,
+    "rank": 0.9973544973544975,
+    "rankCells": 4928,
+    "truthTies": 0
+   }
+  },
+  "6": {
+   "chain": {
+    "baselineLogRMS": 3.557947013098705,
+    "logCells": 112,
+    "logCoverage": 0.1666666666666668,
+    "logR2": -0.0008390492951921846,
+    "rank": 0.8147321428571429,
+    "rankCells": 588,
+    "truthTies": 84
+   },
+   "conventionalL2": {
+    "baselineLogRMS": 3.66389250799704,
+    "logCells": 672,
+    "logCoverage": 1.0,
+    "logR2": 0.41725302759576666,
+    "rank": 0.7834821428571429,
+    "rankCells": 588,
+    "truthTies": 84
+   },
+   "principalTime": {
+    "baselineLogRMS": 2.413543684603016,
+    "logCells": 252,
+    "logCoverage": 0.4444444444444446,
+    "logR2": 0.9652053624261863,
+    "rank": 0.9665178571428571,
+    "rankCells": 588,
+    "truthTies": 84
+   },
+   "relativeMax": {
+    "baselineLogRMS": 3.66389250799704,
+    "logCells": 672,
+    "logCoverage": 1.0,
+    "logR2": 0.573454239046685,
+    "rank": 0.8147321428571429,
+    "rankCells": 588,
+    "truthTies": 84
+   },
+   "twoGradeTime": {
+    "baselineLogRMS": 3.66389250799704,
+    "logCells": 672,
+    "logCoverage": 1.0,
+    "logR2": 0.9996392929261682,
+    "rank": 0.9866071428571429,
+    "rankCells": 588,
+    "truthTies": 84
+   }
+  },
+  "7": {
+   "chain": {
+    "baselineLogRMS": 2.0316359319689026,
+    "logCells": 112,
+    "logCoverage": 1.0,
+    "logR2": 0.20309269108901928,
+    "rank": 0.9642857142857143,
+    "rankCells": 112,
+    "truthTies": 0
+   },
+   "conventionalL2": {
+    "baselineLogRMS": 2.0316359319689026,
+    "logCells": 112,
+    "logCoverage": 1.0,
+    "logR2": 0.3364319739756376,
+    "rank": 0.9642857142857143,
+    "rankCells": 112,
+    "truthTies": 0
+   },
+   "principalTime": {
+    "baselineLogRMS": 2.0316359319689026,
+    "logCells": 112,
+    "logCoverage": 1.0,
+    "logR2": 0.5885166065045845,
+    "rank": 0.9642857142857143,
+    "rankCells": 112,
+    "truthTies": 0
+   },
+   "relativeMax": {
+    "baselineLogRMS": 2.0316359319689026,
+    "logCells": 112,
+    "logCoverage": 1.0,
+    "logR2": 0.20309269108901928,
+    "rank": 0.9642857142857143,
+    "rankCells": 112,
+    "truthTies": 0
+   },
+   "twoGradeTime": {
+    "baselineLogRMS": 2.0316359319689026,
+    "logCells": 112,
+    "logCoverage": 1.0,
+    "logR2": 0.9009616234693337,
+    "rank": 0.9642857142857143,
+    "rankCells": 112,
+    "truthTies": 0
+   }
+  },
+  "8": {
+   "chain": {
+    "baselineLogRMS": 1.2854592090225412,
+    "logCells": 112,
+    "logCoverage": 1.0,
+    "logR2": 0.13050110294500572,
+    "rank": 0.8809523809523812,
+    "rankCells": 112,
+    "truthTies": 0
+   },
+   "conventionalL2": {
+    "baselineLogRMS": 1.2854592090225412,
+    "logCells": 112,
+    "logCoverage": 1.0,
+    "logR2": 0.14684379676198733,
+    "rank": 0.8809523809523812,
+    "rankCells": 112,
+    "truthTies": 0
+   },
+   "principalTime": {
+    "baselineLogRMS": 1.2854592090225412,
+    "logCells": 112,
+    "logCoverage": 1.0,
+    "logR2": -0.002778470056120863,
+    "rank": 0.8809523809523812,
+    "rankCells": 112,
+    "truthTies": 0
+   },
+   "relativeMax": {
+    "baselineLogRMS": 1.2854592090225412,
+    "logCells": 112,
+    "logCoverage": 1.0,
+    "logR2": -0.2348257726497478,
+    "rank": 0.8809523809523812,
+    "rankCells": 112,
+    "truthTies": 0
+   },
+   "twoGradeTime": {
+    "baselineLogRMS": 1.2854592090225412,
+    "logCells": 112,
+    "logCoverage": 1.0,
+    "logR2": 0.7541358639432273,
+    "rank": 0.9404761904761906,
+    "rankCells": 112,
+    "truthTies": 0
+   }
+  }
+ },
+ "counts": {
+  "globalFailures": 0,
+  "globalRows": 1680,
+  "localFailures": 0,
+  "localRows": 24360
+ },
+ "globalResults": {
+  "maximumPrecisionDifference": 1.86841604407084e-57,
+  "models": {
+   "bouncing-ball": {
+    "event-oracle": {
+     "count": 84,
+     "finestFinalError": {
+      "count": 18,
+      "max": 3.0464899174413706e-58,
+      "median": 3.0464899174413706e-58,
+      "min": 2.920563881242901e-58
+     },
+     "finestRHSCalls": {
+      "count": 18,
+      "max": 1508,
+      "median": 812.0,
+      "min": 696
+     },
+     "finestRootCalls": {
+      "count": 18,
+      "max": 0,
+      "median": 0.0,
+      "min": 0
+     },
+     "finestTimingRMS": {
+      "count": 18,
+      "max": 2.0764832900015153e-58,
+      "median": 2.0764832900015153e-58,
+      "min": 2.0764832900015153e-58
+     },
+     "representatives": {
+      "Classical RK4": {
+       "eventRMS": 2.0764832900015153e-58,
+       "finalRMS": 3.0464899174413706e-58,
+       "rhsCalls": 464,
+       "rootCalls": 0
+      },
+      "Dormand-Prince 5": {
+       "eventRMS": 2.0764832900015153e-58,
+       "finalRMS": 3.0464899174413706e-58,
+       "rhsCalls": 696,
+       "rootCalls": 0
+      },
+      "Dormand-Prince 65 (6)": {
+       "eventRMS": 2.0764832900015153e-58,
+       "finalRMS": 3.0464899174413706e-58,
+       "rhsCalls": 928,
+       "rootCalls": 0
+      },
+      "Verner 8": {
+       "eventRMS": 2.0764832900015153e-58,
+       "finalRMS": 3.0464899174413706e-58,
+       "rhsCalls": 1508,
+       "rootCalls": 0
+      }
+     },
+     "unmatchedOrWrong": 0,
+     "wrongEvents": 0,
+     "wrongFinalMode": 0
+    },
+    "grid-delay": {
+     "count": 84,
+     "finestFinalError": {
+      "count": 18,
+      "max": 0.18330376843954607,
+      "median": 0.18330376843954607,
+      "min": 0.18330376843954607
+     },
+     "finestRHSCalls": {
+      "count": 18,
+      "max": 1456,
+      "median": 784.0,
+      "min": 672
+     },
+     "finestRootCalls": {
+      "count": 18,
+      "max": 0,
+      "median": 0.0,
+      "min": 0
+     },
+     "finestTimingRMS": {
+      "count": 18,
+      "max": 0.11778537187993987,
+      "median": 0.11778537187993987,
+      "min": 0.11778537187993987
+     },
+     "representatives": {
+      "Classical RK4": {
+       "eventRMS": 0.11778537187993987,
+       "finalRMS": 0.18330376843954607,
+       "rhsCalls": 448,
+       "rootCalls": 0
+      },
+      "Dormand-Prince 5": {
+       "eventRMS": 0.11778537187993987,
+       "finalRMS": 0.18330376843954607,
+       "rhsCalls": 672,
+       "rootCalls": 0
+      },
+      "Dormand-Prince 65 (6)": {
+       "eventRMS": 0.11778537187993987,
+       "finalRMS": 0.18330376843954607,
+       "rhsCalls": 896,
+       "rootCalls": 0
+      },
+      "Verner 8": {
+       "eventRMS": 0.11778537187993987,
+       "finalRMS": 0.18330376843954607,
+       "rhsCalls": 1456,
+       "rootCalls": 0
+      }
+     },
+     "unmatchedOrWrong": 63,
+     "wrongEvents": 63,
+     "wrongFinalMode": 0
+    },
+    "hermite": {
+     "count": 84,
+     "finestFinalError": {
+      "count": 18,
+      "max": 5.962414964444609e-48,
+      "median": 5.962414963209406e-48,
+      "min": 5.96241496102958e-48
+     },
+     "finestRHSCalls": {
+      "count": 18,
+      "max": 1516,
+      "median": 820.0,
+      "min": 704
+     },
+     "finestRootCalls": {
+      "count": 18,
+      "max": 27,
+      "median": 27.0,
+      "min": 27
+     },
+     "finestTimingRMS": {
+      "count": 18,
+      "max": 5.573829864308919e-48,
+      "median": 5.573829863497075e-48,
+      "min": 5.573829862111609e-48
+     },
+     "representatives": {
+      "Classical RK4": {
+       "eventRMS": 5.573829863497075e-48,
+       "finalRMS": 5.962414963209406e-48,
+       "rhsCalls": 472,
+       "rootCalls": 27
+      },
+      "Dormand-Prince 5": {
+       "eventRMS": 5.573829863497075e-48,
+       "finalRMS": 5.962414963155901e-48,
+       "rhsCalls": 704,
+       "rootCalls": 27
+      },
+      "Dormand-Prince 65 (6)": {
+       "eventRMS": 5.573829863497075e-48,
+       "finalRMS": 5.962414963209406e-48,
+       "rhsCalls": 936,
+       "rootCalls": 27
+      },
+      "Verner 8": {
+       "eventRMS": 5.573829863819931e-48,
+       "finalRMS": 5.962414964444609e-48,
+       "rhsCalls": 1516,
+       "rootCalls": 27
+      }
+     },
+     "unmatchedOrWrong": 0,
+     "wrongEvents": 0,
+     "wrongFinalMode": 0
+    },
+    "linear": {
+     "count": 84,
+     "finestFinalError": {
+      "count": 18,
+      "max": 0.003344627508454591,
+      "median": 0.003344627508454591,
+      "min": 0.003344627508454591
+     },
+     "finestRHSCalls": {
+      "count": 18,
+      "max": 1508,
+      "median": 812.0,
+      "min": 696
+     },
+     "finestRootCalls": {
+      "count": 18,
+      "max": 0,
+      "median": 0.0,
+      "min": 0
+     },
+     "finestTimingRMS": {
+      "count": 18,
+      "max": 0.0020504939879923364,
+      "median": 0.0020504939879923364,
+      "min": 0.0020504939879923364
+     },
+     "representatives": {
+      "Classical RK4": {
+       "eventRMS": 0.0020504939879923364,
+       "finalRMS": 0.003344627508454591,
+       "rhsCalls": 464,
+       "rootCalls": 0
+      },
+      "Dormand-Prince 5": {
+       "eventRMS": 0.0020504939879923364,
+       "finalRMS": 0.003344627508454591,
+       "rhsCalls": 696,
+       "rootCalls": 0
+      },
+      "Dormand-Prince 65 (6)": {
+       "eventRMS": 0.0020504939879923364,
+       "finalRMS": 0.003344627508454591,
+       "rhsCalls": 928,
+       "rootCalls": 0
+      },
+      "Verner 8": {
+       "eventRMS": 0.0020504939879923364,
+       "finalRMS": 0.003344627508454591,
+       "rhsCalls": 1508,
+       "rootCalls": 0
+      }
+     },
+     "unmatchedOrWrong": 0,
+     "wrongEvents": 0,
+     "wrongFinalMode": 0
+    },
+    "re-step": {
+     "count": 84,
+     "finestFinalError": {
+      "count": 18,
+      "max": 5.962414964444609e-48,
+      "median": 5.962414963209406e-48,
+      "min": 5.96241496102958e-48
+     },
+     "finestRHSCalls": {
+      "count": 18,
+      "max": 1859,
+      "median": 1001.0,
+      "min": 858
+     },
+     "finestRootCalls": {
+      "count": 18,
+      "max": 27,
+      "median": 27.0,
+      "min": 27
+     },
+     "finestTimingRMS": {
+      "count": 18,
+      "max": 5.573829864308919e-48,
+      "median": 5.573829863497075e-48,
+      "min": 5.573829862111609e-48
+     },
+     "representatives": {
+      "Classical RK4": {
+       "eventRMS": 5.573829863497075e-48,
+       "finalRMS": 5.962414963209406e-48,
+       "rhsCalls": 572,
+       "rootCalls": 27
+      },
+      "Dormand-Prince 5": {
+       "eventRMS": 5.573829863497075e-48,
+       "finalRMS": 5.962414963155901e-48,
+       "rhsCalls": 858,
+       "rootCalls": 27
+      },
+      "Dormand-Prince 65 (6)": {
+       "eventRMS": 5.573829863497075e-48,
+       "finalRMS": 5.962414963209406e-48,
+       "rhsCalls": 1144,
+       "rootCalls": 27
+      },
+      "Verner 8": {
+       "eventRMS": 5.573829863819931e-48,
+       "finalRMS": 5.962414964444609e-48,
+       "rhsCalls": 1859,
+       "rootCalls": 27
+      }
+     },
+     "unmatchedOrWrong": 0,
+     "wrongEvents": 0,
+     "wrongFinalMode": 0
+    }
+   },
+   "conical-tank-refill": {
+    "event-oracle": {
+     "count": 84,
+     "finestFinalError": {
+      "count": 18,
+      "max": 3.028141193503577e-19,
+      "median": 6.609024830552614e-21,
+      "min": 4.040896593379517e-31
+     },
+     "finestRHSCalls": {
+      "count": 18,
+      "max": 16666,
+      "median": 8974.0,
+      "min": 7692
+     },
+     "finestRootCalls": {
+      "count": 18,
+      "max": 0,
+      "median": 0.0,
+      "min": 0
+     },
+     "finestTimingRMS": {
+      "count": 18,
+      "max": 1.816404246997442e-58,
+      "median": 1.816404246997442e-58,
+      "min": 1.816404246997442e-58
+     },
+     "representatives": {
+      "Classical RK4": {
+       "eventRMS": 1.816404246997442e-58,
+       "finalRMS": 2.32206528237277e-15,
+       "rhsCalls": 5128,
+       "rootCalls": 0
+      },
+      "Dormand-Prince 5": {
+       "eventRMS": 1.816404246997442e-58,
+       "finalRMS": 4.771227787046371e-20,
+       "rhsCalls": 7692,
+       "rootCalls": 0
+      },
+      "Dormand-Prince 65 (6)": {
+       "eventRMS": 1.816404246997442e-58,
+       "finalRMS": 7.850375795580001e-23,
+       "rhsCalls": 10256,
+       "rootCalls": 0
+      },
+      "Verner 8": {
+       "eventRMS": 1.816404246997442e-58,
+       "finalRMS": 2.8253084497238294e-30,
+       "rhsCalls": 16666,
+       "rootCalls": 0
+      }
+     },
+     "unmatchedOrWrong": 0,
+     "wrongEvents": 0,
+     "wrongFinalMode": 0
+    },
+    "grid-delay": {
+     "count": 84,
+     "finestFinalError": {
+      "count": 18,
+      "max": 0.00039308364240779186,
+      "median": 0.00039308364240779153,
+      "min": 0.0003930836424077913
+     },
+     "finestRHSCalls": {
+      "count": 18,
+      "max": 16640,
+      "median": 8960.0,
+      "min": 7680
+     },
+     "finestRootCalls": {
+      "count": 18,
+      "max": 0,
+      "median": 0.0,
+      "min": 0
+     },
+     "finestTimingRMS": {
+      "count": 18,
+      "max": 0.0017469281074217107,
+      "median": 0.0017469281074217107,
+      "min": 0.0017469281074217107
+     },
+     "representatives": {
+      "Classical RK4": {
+       "eventRMS": 0.0017469281074217107,
+       "finalRMS": 0.0003930836424054806,
+       "rhsCalls": 5120,
+       "rootCalls": 0
+      },
+      "Dormand-Prince 5": {
+       "eventRMS": 0.0017469281074217107,
+       "finalRMS": 0.0003930836424077916,
+       "rhsCalls": 7680,
+       "rootCalls": 0
+      },
+      "Dormand-Prince 65 (6)": {
+       "eventRMS": 0.0017469281074217107,
+       "finalRMS": 0.00039308364240779153,
+       "rhsCalls": 10240,
+       "rootCalls": 0
+      },
+      "Verner 8": {
+       "eventRMS": 0.0017469281074217107,
+       "finalRMS": 0.00039308364240779153,
+       "rhsCalls": 16640,
+       "rootCalls": 0
+      }
+     },
+     "unmatchedOrWrong": 0,
+     "wrongEvents": 0,
+     "wrongFinalMode": 0
+    },
+    "hermite": {
+     "count": 84,
+     "finestFinalError": {
+      "count": 18,
+      "max": 3.374735783782992e-10,
+      "median": 3.3736896184406694e-10,
+      "min": 3.3727955196267513e-10
+     },
+     "finestRHSCalls": {
+      "count": 18,
+      "max": 16670,
+      "median": 8978.0,
+      "min": 7696
+     },
+     "finestRootCalls": {
+      "count": 18,
+      "max": 12,
+      "median": 12.0,
+      "min": 12
+     },
+     "finestTimingRMS": {
+      "count": 18,
+      "max": 1.4842401814956679e-09,
+      "median": 1.483754027869703e-09,
+      "min": 1.4833385433946807e-09
+     },
+     "representatives": {
+      "Classical RK4": {
+       "eventRMS": 1.278574600206955e-09,
+       "finalRMS": 2.9308087263713785e-10,
+       "rhsCalls": 5132,
+       "rootCalls": 12
+      },
+      "Dormand-Prince 5": {
+       "eventRMS": 1.4838581752550404e-09,
+       "finalRMS": 3.373913718765596e-10,
+       "rhsCalls": 7696,
+       "rootCalls": 12
+      },
+      "Dormand-Prince 65 (6)": {
+       "eventRMS": 1.4837525022001116e-09,
+       "finalRMS": 3.373686336161652e-10,
+       "rhsCalls": 10260,
+       "rootCalls": 12
+      },
+      "Verner 8": {
+       "eventRMS": 1.483754762390122e-09,
+       "finalRMS": 3.3736911984911104e-10,
+       "rhsCalls": 16670,
+       "rootCalls": 12
+      }
+     },
+     "unmatchedOrWrong": 0,
+     "wrongEvents": 0,
+     "wrongFinalMode": 0
+    },
+    "linear": {
+     "count": 84,
+     "finestFinalError": {
+      "count": 18,
+      "max": 3.066154847026777e-06,
+      "median": 3.0661547577972e-06,
+      "min": 3.0661546533914445e-06
+     },
+     "finestRHSCalls": {
+      "count": 18,
+      "max": 16666,
+      "median": 8974.0,
+      "min": 7692
+     },
+     "finestRootCalls": {
+      "count": 18,
+      "max": 0,
+      "median": 0.0,
+      "min": 0
+     },
+     "finestTimingRMS": {
+      "count": 18,
+      "max": 1.3911423811956637e-05,
+      "median": 1.3911423392656546e-05,
+      "min": 1.3911422902041707e-05
+     },
+     "representatives": {
+      "Classical RK4": {
+       "eventRMS": 1.3911631206768263e-05,
+       "finalRMS": 3.0661989891487267e-06,
+       "rhsCalls": 5128,
+       "rootCalls": 0
+      },
+      "Dormand-Prince 5": {
+       "eventRMS": 1.3911423287580659e-05,
+       "finalRMS": 3.0661547354362107e-06,
+       "rhsCalls": 7692,
+       "rootCalls": 0
+      },
+      "Dormand-Prince 65 (6)": {
+       "eventRMS": 1.3911423394194892e-05,
+       "finalRMS": 3.0661547581245786e-06,
+       "rhsCalls": 10256,
+       "rootCalls": 0
+      },
+      "Verner 8": {
+       "eventRMS": 1.3911423391916212e-05,
+       "finalRMS": 3.0661547576396434e-06,
+       "rhsCalls": 16666,
+       "rootCalls": 0
+      }
+     },
+     "unmatchedOrWrong": 0,
+     "wrongEvents": 0,
+     "wrongFinalMode": 0
+    },
+    "re-step": {
+     "count": 84,
+     "finestFinalError": {
+      "count": 18,
+      "max": 9.666251706335665e-14,
+      "median": 4.8486053260303365e-15,
+      "min": 7.965643740769802e-22
+     },
+     "finestRHSCalls": {
+      "count": 18,
+      "max": 16822,
+      "median": 9058.0,
+      "min": 7764
+     },
+     "finestRootCalls": {
+      "count": 18,
+      "max": 12,
+      "median": 12.0,
+      "min": 12
+     },
+     "finestTimingRMS": {
+      "count": 18,
+      "max": 4.5457423808653035e-13,
+      "median": 2.2779237404040748e-14,
+      "min": 3.714506659561195e-21
+     },
+     "representatives": {
+      "Classical RK4": {
+       "eventRMS": 1.9764592748443622e-10,
+       "finalRMS": 4.19901029117726e-11,
+       "rhsCalls": 5176,
+       "rootCalls": 12
+      },
+      "Dormand-Prince 5": {
+       "eventRMS": 9.619681229519132e-14,
+       "finalRMS": 2.0462641047021253e-14,
+       "rhsCalls": 7764,
+       "rootCalls": 12
+      },
+      "Dormand-Prince 65 (6)": {
+       "eventRMS": 2.0619308453941553e-15,
+       "finalRMS": 4.3904877702222026e-16,
+       "rhsCalls": 10352,
+       "rootCalls": 12
+      },
+      "Verner 8": {
+       "eventRMS": 2.0534822357893785e-20,
+       "finalRMS": 4.384747952800971e-21,
+       "rhsCalls": 16822,
+       "rootCalls": 12
+      }
+     },
+     "unmatchedOrWrong": 0,
+     "wrongEvents": 0,
+     "wrongFinalMode": 0
+    }
+   },
+   "driven-hysteretic-thermostat": {
+    "event-oracle": {
+     "count": 84,
+     "finestFinalError": {
+      "count": 18,
+      "max": 2.669645188525099e-12,
+      "median": 5.960950318850049e-14,
+      "min": 1.533172538052277e-20
+     },
+     "finestRHSCalls": {
+      "count": 18,
+      "max": 2587,
+      "median": 1393.0,
+      "min": 1194
+     },
+     "finestRootCalls": {
+      "count": 18,
+      "max": 0,
+      "median": 0.0,
+      "min": 0
+     },
+     "finestTimingRMS": {
+      "count": 18,
+      "max": 2.8527503170691208e-58,
+      "median": 2.8527503170691208e-58,
+      "min": 2.8527503170691208e-58
+     },
+     "representatives": {
+      "Classical RK4": {
+       "eventRMS": 2.8527503170691208e-58,
+       "finalRMS": 1.050725977223119e-09,
+       "rhsCalls": 796,
+       "rootCalls": 0
+      },
+      "Dormand-Prince 5": {
+       "eventRMS": 2.8527503170691208e-58,
+       "finalRMS": 8.344356821395266e-13,
+       "rhsCalls": 1194,
+       "rootCalls": 0
+      },
+      "Dormand-Prince 65 (6)": {
+       "eventRMS": 2.8527503170691208e-58,
+       "finalRMS": 3.994460529002032e-17,
+       "rhsCalls": 1592,
+       "rootCalls": 0
+      },
+      "Verner 8": {
+       "eventRMS": 2.8527503170691208e-58,
+       "finalRMS": 2.1085092600440782e-20,
+       "rhsCalls": 2587,
+       "rootCalls": 0
+      }
+     },
+     "unmatchedOrWrong": 0,
+     "wrongEvents": 0,
+     "wrongFinalMode": 0
+    },
+    "grid-delay": {
+     "count": 84,
+     "finestFinalError": {
+      "count": 18,
+      "max": 0.10694227263951347,
+      "median": 0.10694227263834681,
+      "min": 0.10694227263609261
+     },
+     "finestRHSCalls": {
+      "count": 18,
+      "max": 2496,
+      "median": 1344.0,
+      "min": 1152
+     },
+     "finestRootCalls": {
+      "count": 18,
+      "max": 0,
+      "median": 0.0,
+      "min": 0
+     },
+     "finestTimingRMS": {
+      "count": 18,
+      "max": 0.07852112667463544,
+      "median": 0.07852112667463544,
+      "min": 0.07852112667463544
+     },
+     "representatives": {
+      "Classical RK4": {
+       "eventRMS": 0.07852112667463544,
+       "finalRMS": 0.10694227352200913,
+       "rhsCalls": 768,
+       "rootCalls": 0
+      },
+      "Dormand-Prince 5": {
+       "eventRMS": 0.07852112667463544,
+       "finalRMS": 0.10694227263905144,
+       "rhsCalls": 1152,
+       "rootCalls": 0
+      },
+      "Dormand-Prince 65 (6)": {
+       "eventRMS": 0.07852112667463544,
+       "finalRMS": 0.10694227263834678,
+       "rhsCalls": 1536,
+       "rootCalls": 0
+      },
+      "Verner 8": {
+       "eventRMS": 0.07852112667463544,
+       "finalRMS": 0.10694227263834681,
+       "rhsCalls": 2496,
+       "rootCalls": 0
+      }
+     },
+     "unmatchedOrWrong": 21,
+     "wrongEvents": 21,
+     "wrongFinalMode": 21
+    },
+    "hermite": {
+     "count": 84,
+     "finestFinalError": {
+      "count": 18,
+      "max": 6.235472878541443e-09,
+      "median": 6.155897290658098e-09,
+      "min": 6.114566677786269e-09
+     },
+     "finestRHSCalls": {
+      "count": 18,
+      "max": 2601,
+      "median": 1407.0,
+      "min": 1208
+     },
+     "finestRootCalls": {
+      "count": 18,
+      "max": 43,
+      "median": 43.0,
+      "min": 43
+     },
+     "finestTimingRMS": {
+      "count": 18,
+      "max": 4.539887293404405e-09,
+      "median": 4.4848324864779905e-09,
+      "min": 4.456238003135772e-09
+     },
+     "representatives": {
+      "Classical RK4": {
+       "eventRMS": 1.3341514956628165e-08,
+       "finalRMS": 1.953254980928701e-08,
+       "rhsCalls": 810,
+       "rootCalls": 43
+      },
+      "Dormand-Prince 5": {
+       "eventRMS": 4.467534805131513e-09,
+       "finalRMS": 6.130896865939924e-09,
+       "rhsCalls": 1208,
+       "rootCalls": 43
+      },
+      "Dormand-Prince 65 (6)": {
+       "eventRMS": 4.484833678209875e-09,
+       "finalRMS": 6.155898992949324e-09,
+       "rhsCalls": 1606,
+       "rootCalls": 43
+      },
+      "Verner 8": {
+       "eventRMS": 4.484832377352312e-09,
+       "finalRMS": 6.155897134780255e-09,
+       "rhsCalls": 2601,
+       "rootCalls": 43
+      }
+     },
+     "unmatchedOrWrong": 0,
+     "wrongEvents": 0,
+     "wrongFinalMode": 0
+    },
+    "linear": {
+     "count": 84,
+     "finestFinalError": {
+      "count": 18,
+      "max": 0.0004794226813874904,
+      "median": 0.0004794226389569682,
+      "min": 0.000479422557264111
+     },
+     "finestRHSCalls": {
+      "count": 18,
+      "max": 2587,
+      "median": 1393.0,
+      "min": 1194
+     },
+     "finestRootCalls": {
+      "count": 18,
+      "max": 0,
+      "median": 0.0,
+      "min": 0
+     },
+     "finestTimingRMS": {
+      "count": 18,
+      "max": 0.0003422988966351463,
+      "median": 0.00034229886732272936,
+      "min": 0.00034229881089249507
+     },
+     "representatives": {
+      "Classical RK4": {
+       "eventRMS": 0.00034231696019714104,
+       "finalRMS": 0.0004794490020775904,
+       "rhsCalls": 796,
+       "rootCalls": 0
+      },
+      "Dormand-Prince 5": {
+       "eventRMS": 0.0003422988850543206,
+       "finalRMS": 0.00047942266462277426,
+       "rhsCalls": 1194,
+       "rootCalls": 0
+      },
+      "Dormand-Prince 65 (6)": {
+       "eventRMS": 0.00034229886732150893,
+       "finalRMS": 0.0004794226389552197,
+       "rhsCalls": 1592,
+       "rootCalls": 0
+      },
+      "Verner 8": {
+       "eventRMS": 0.00034229886732284115,
+       "finalRMS": 0.0004794226389571283,
+       "rhsCalls": 2587,
+       "rootCalls": 0
+      }
+     },
+     "unmatchedOrWrong": 0,
+     "wrongEvents": 0,
+     "wrongFinalMode": 0
+    },
+    "re-step": {
+     "count": 84,
+     "finestFinalError": {
+      "count": 18,
+      "max": 7.860918562681565e-11,
+      "median": 1.923345866383925e-12,
+      "min": 8.946878533110587e-19
+     },
+     "finestRHSCalls": {
+      "count": 18,
+      "max": 3146,
+      "median": 1694.0,
+      "min": 1452
+     },
+     "finestRootCalls": {
+      "count": 18,
+      "max": 43,
+      "median": 43.0,
+      "min": 43
+     },
+     "finestTimingRMS": {
+      "count": 18,
+      "max": 5.462592441699992e-11,
+      "median": 1.3400123416746204e-12,
+      "min": 6.310866582605202e-19
+     },
+     "representatives": {
+      "Classical RK4": {
+       "eventRMS": 1.754056567160371e-08,
+       "finalRMS": 2.5401116174344984e-08,
+       "rhsCalls": 968,
+       "rootCalls": 43
+      },
+      "Dormand-Prince 5": {
+       "eventRMS": 1.716402433452325e-11,
+       "finalRMS": 2.4696128468282968e-11,
+       "rhsCalls": 1452,
+       "rootCalls": 43
+      },
+      "Dormand-Prince 65 (6)": {
+       "eventRMS": 1.2867854273463995e-15,
+       "finalRMS": 1.832010215114785e-15,
+       "rhsCalls": 1936,
+       "rootCalls": 43
+      },
+      "Verner 8": {
+       "eventRMS": 8.657952310545628e-19,
+       "finalRMS": 1.227479045235846e-18,
+       "rhsCalls": 3146,
+       "rootCalls": 43
+      }
+     },
+     "unmatchedOrWrong": 0,
+     "wrongEvents": 0,
+     "wrongFinalMode": 0
+    }
+   },
+   "spring-block-stick-slip": {
+    "event-oracle": {
+     "count": 84,
+     "finestFinalError": {
+      "count": 18,
+      "max": 2.979186112676085e-09,
+      "median": 9.195810791958011e-11,
+      "min": 2.921028263226754e-16
+     },
+     "finestRHSCalls": {
+      "count": 18,
+      "max": 2951,
+      "median": 1589.0,
+      "min": 1362
+     },
+     "finestRootCalls": {
+      "count": 18,
+      "max": 0,
+      "median": 0.0,
+      "min": 0
+     },
+     "finestTimingRMS": {
+      "count": 18,
+      "max": 6.3347488076349874e-58,
+      "median": 6.3347488076349874e-58,
+      "min": 6.3347488076349874e-58
+     },
+     "representatives": {
+      "Classical RK4": {
+       "eventRMS": 6.3347488076349874e-58,
+       "finalRMS": 3.957745365863589e-07,
+       "rhsCalls": 908,
+       "rootCalls": 0
+      },
+      "Dormand-Prince 5": {
+       "eventRMS": 6.3347488076349874e-58,
+       "finalRMS": 9.591013782367846e-10,
+       "rhsCalls": 1362,
+       "rootCalls": 0
+      },
+      "Dormand-Prince 65 (6)": {
+       "eventRMS": 6.3347488076349874e-58,
+       "finalRMS": 3.1922747300547307e-13,
+       "rhsCalls": 1816,
+       "rootCalls": 0
+      },
+      "Verner 8": {
+       "eventRMS": 6.3347488076349874e-58,
+       "finalRMS": 4.1519612976001326e-16,
+       "rhsCalls": 2951,
+       "rootCalls": 0
+      }
+     },
+     "unmatchedOrWrong": 0,
+     "wrongEvents": 0,
+     "wrongFinalMode": 0
+    },
+    "grid-delay": {
+     "count": 84,
+     "finestFinalError": {
+      "count": 18,
+      "max": 0.026101205970416697,
+      "median": 0.02610120302908437,
+      "min": 0.02610120147068314
+     },
+     "finestRHSCalls": {
+      "count": 18,
+      "max": 2912,
+      "median": 1568.0,
+      "min": 1344
+     },
+     "finestRootCalls": {
+      "count": 18,
+      "max": 0,
+      "median": 0.0,
+      "min": 0
+     },
+     "finestTimingRMS": {
+      "count": 18,
+      "max": 0.046063903381659554,
+      "median": 0.046063903381659554,
+      "min": 0.046063903381659554
+     },
+     "representatives": {
+      "Classical RK4": {
+       "eventRMS": 0.046063903381659554,
+       "finalRMS": 0.026101623875210304,
+       "rhsCalls": 896,
+       "rootCalls": 0
+      },
+      "Dormand-Prince 5": {
+       "eventRMS": 0.046063903381659554,
+       "finalRMS": 0.02610120207843936,
+       "rhsCalls": 1344,
+       "rootCalls": 0
+      },
+      "Dormand-Prince 65 (6)": {
+       "eventRMS": 0.046063903381659554,
+       "finalRMS": 0.026101203028794588,
+       "rhsCalls": 1792,
+       "rootCalls": 0
+      },
+      "Verner 8": {
+       "eventRMS": 0.046063903381659554,
+       "finalRMS": 0.02610120302911087,
+       "rhsCalls": 2912,
+       "rootCalls": 0
+      }
+     },
+     "unmatchedOrWrong": 0,
+     "wrongEvents": 0,
+     "wrongFinalMode": 0
+    },
+    "hermite": {
+     "count": 84,
+     "finestFinalError": {
+      "count": 18,
+      "max": 4.085701374931624e-08,
+      "median": 3.7673194238231595e-08,
+      "min": 3.164740116794332e-08
+     },
+     "finestRHSCalls": {
+      "count": 18,
+      "max": 2972,
+      "median": 1595.0,
+      "min": 1368
+     },
+     "finestRootCalls": {
+      "count": 18,
+      "max": 16,
+      "median": 15.0,
+      "min": 15
+     },
+     "finestTimingRMS": {
+      "count": 18,
+      "max": 2.9098338511110294e-08,
+      "median": 2.766068216199735e-08,
+      "min": 2.4912390278673575e-08
+     },
+     "representatives": {
+      "Classical RK4": {
+       "eventRMS": 7.24681598618125e-07,
+       "finalRMS": 7.61986483637547e-07,
+       "rhsCalls": 914,
+       "rootCalls": 15
+      },
+      "Dormand-Prince 5": {
+       "eventRMS": 2.852969463342945e-08,
+       "finalRMS": 3.961311802900098e-08,
+       "rhsCalls": 1368,
+       "rootCalls": 15
+      },
+      "Dormand-Prince 65 (6)": {
+       "eventRMS": 2.766095326024293e-08,
+       "finalRMS": 3.767378743436099e-08,
+       "rhsCalls": 1822,
+       "rootCalls": 15
+      },
+      "Verner 8": {
+       "eventRMS": 2.7660657340466897e-08,
+       "finalRMS": 3.7673139981044125e-08,
+       "rhsCalls": 2957,
+       "rootCalls": 15
+      }
+     },
+     "unmatchedOrWrong": 0,
+     "wrongEvents": 0,
+     "wrongFinalMode": 0
+    },
+    "linear": {
+     "count": 84,
+     "finestFinalError": {
+      "count": 18,
+      "max": 0.000560188663000386,
+      "median": 0.0005601854692538475,
+      "min": 0.0005601794273772221
+     },
+     "finestRHSCalls": {
+      "count": 18,
+      "max": 2964,
+      "median": 1589.0,
+      "min": 1362
+     },
+     "finestRootCalls": {
+      "count": 18,
+      "max": 0,
+      "median": 0.0,
+      "min": 0
+     },
+     "finestTimingRMS": {
+      "count": 18,
+      "max": 0.00034176856791102815,
+      "median": 0.00034176708851803094,
+      "min": 0.0003417642151839778
+     },
+     "representatives": {
+      "Classical RK4": {
+       "eventRMS": 0.000341662752972038,
+       "finalRMS": 0.0005593734798250803,
+       "rhsCalls": 908,
+       "rootCalls": 0
+      },
+      "Dormand-Prince 5": {
+       "eventRMS": 0.0003417679800101619,
+       "finalRMS": 0.0005601874155915499,
+       "rhsCalls": 1362,
+       "rootCalls": 0
+      },
+      "Dormand-Prince 65 (6)": {
+       "eventRMS": 0.0003417670887994325,
+       "finalRMS": 0.0005601854698486786,
+       "rhsCalls": 1816,
+       "rootCalls": 0
+      },
+      "Verner 8": {
+       "eventRMS": 0.0003417670884922524,
+       "finalRMS": 0.0005601854691994423,
+       "rhsCalls": 2951,
+       "rootCalls": 0
+      }
+     },
+     "unmatchedOrWrong": 0,
+     "wrongEvents": 0,
+     "wrongFinalMode": 0
+    },
+    "re-step": {
+     "count": 84,
+     "finestFinalError": {
+      "count": 18,
+      "max": 5.986612978881874e-09,
+      "median": 1.8479284976200343e-10,
+      "min": 5.875900708777715e-16
+     },
+     "finestRHSCalls": {
+      "count": 18,
+      "max": 3172,
+      "median": 1694.0,
+      "min": 1452
+     },
+     "finestRootCalls": {
+      "count": 18,
+      "max": 16,
+      "median": 15.0,
+      "min": 15
+     },
+     "finestTimingRMS": {
+      "count": 18,
+      "max": 2.8788185124571722e-09,
+      "median": 8.44890088848224e-11,
+      "min": 5.405515059966909e-16
+     },
+     "representatives": {
+      "Classical RK4": {
+       "eventRMS": 7.273206879045671e-07,
+       "finalRMS": 7.947698334465462e-07,
+       "rhsCalls": 968,
+       "rootCalls": 15
+      },
+      "Dormand-Prince 5": {
+       "eventRMS": 8.900508741221693e-10,
+       "finalRMS": 1.9273349195907902e-09,
+       "rhsCalls": 1452,
+       "rootCalls": 15
+      },
+      "Dormand-Prince 65 (6)": {
+       "eventRMS": 3.0736483506915067e-13,
+       "finalRMS": 6.419989606174793e-13,
+       "rhsCalls": 1936,
+       "rootCalls": 15
+      },
+      "Verner 8": {
+       "eventRMS": 7.503827772169455e-16,
+       "finalRMS": 8.352074775887852e-16,
+       "rhsCalls": 3146,
+       "rootCalls": 15
+      }
+     },
+     "unmatchedOrWrong": 0,
+     "wrongEvents": 0,
+     "wrongFinalMode": 0
+    }
+   }
+  },
+  "wrongEventsOrFinalMode": 84
+ },
+ "local": {
+  "exactBallChordMaximumDifference": 0.0,
+  "transitions": {
+   "bouncing-ball/impact": {
+    "event-oracle": {
+     "finestAbsoluteTimeError": {
+      "count": 126,
+      "max": 1.0304688325122507e-58,
+      "median": 1.0304688325122507e-58,
+      "min": 1.0304688325122507e-58
+     },
+     "finestFloorFraction": 1.0,
+     "finestPostResetError": {
+      "count": 126,
+      "max": 1.6754422254499009e-60,
+      "median": 1.6754422254499009e-60,
+      "min": 1.6754422254499009e-60
+     },
+     "lastTwoMeshTimingOrders": {
+      "count": 0,
+      "max": null,
+      "median": null,
+      "min": null
+     },
+     "rhsCalls": {
+      "count": 126,
+      "max": 13,
+      "median": 7.0,
+      "min": 6
+     },
+     "rootCalls": {
+      "count": 126,
+      "max": 0,
+      "median": 0.0,
+      "min": 0
+     }
+    },
+    "grid-delay": {
+     "finestAbsoluteTimeError": {
+      "count": 126,
+      "max": 0.0546875,
+      "median": 0.03125,
+      "min": 0.0078125
+     },
+     "finestFloorFraction": 0.0,
+     "finestPostResetError": {
+      "count": 126,
+      "max": 0.029002426572104487,
+      "median": 0.016572815184059706,
+      "min": 0.0041432037960149265
+     },
+     "lastTwoMeshTimingOrders": {
+      "count": 126,
+      "max": 1.0,
+      "median": 1.0,
+      "min": 1.0
+     },
+     "rhsCalls": {
+      "count": 126,
+      "max": 13,
+      "median": 7.0,
+      "min": 6
+     },
+     "rootCalls": {
+      "count": 126,
+      "max": 0,
+      "median": 0.0,
+      "min": 0
+     }
+    },
+    "hermite": {
+     "finestAbsoluteTimeError": {
+      "count": 126,
+      "max": 1.9709874651526854e-47,
+      "median": 1.0304688325122507e-58,
+      "min": 1.0304688325122507e-58
+     },
+     "finestFloorFraction": 1.0,
+     "finestPostResetError": {
+      "count": 126,
+      "max": 1.0452739516767285e-47,
+      "median": 1.6754422254499009e-60,
+      "min": 1.6754422254499009e-60
+     },
+     "lastTwoMeshTimingOrders": {
+      "count": 0,
+      "max": null,
+      "median": null,
+      "min": null
+     },
+     "leadingFormulaDirectionFraction": null,
+     "leadingFormulaRelativeError": {
+      "count": 0,
+      "max": null,
+      "median": null,
+      "min": null
+     },
+     "rhsCalls": {
+      "count": 126,
+      "max": 15,
+      "median": 9.0,
+      "min": 8
+     },
+     "rootCalls": {
+      "count": 126,
+      "max": 7,
+      "median": 7.0,
+      "min": 6
+     }
+    },
+    "linear": {
+     "finestAbsoluteTimeError": {
+      "count": 126,
+      "max": 0.00033999542178847237,
+      "median": 0.0002578014078905837,
+      "min": 0.0001463594430844145
+     },
+     "finestFloorFraction": 0.0,
+     "finestPostResetError": {
+      "count": 126,
+      "max": 0.00018030980123925693,
+      "median": 0.00013671984278915315,
+      "min": 7.761881602175703e-05
+     },
+     "lastTwoMeshTimingOrders": {
+      "count": 126,
+      "max": 2.024135852890281,
+      "median": 2.0,
+      "min": 1.977017636743237
+     },
+     "leadingFormulaDirectionFraction": 1.0,
+     "leadingFormulaRelativeError": {
+      "count": 126,
+      "max": 0.016319780245846793,
+      "median": 0.010879853497230974,
+      "min": 0.0
+     },
+     "rhsCalls": {
+      "count": 126,
+      "max": 13,
+      "median": 7.0,
+      "min": 6
+     },
+     "rootCalls": {
+      "count": 126,
+      "max": 0,
+      "median": 0.0,
+      "min": 0
+     }
+    },
+    "re-step": {
+     "finestAbsoluteTimeError": {
+      "count": 126,
+      "max": 1.9709874651526854e-47,
+      "median": 1.0304688325122507e-58,
+      "min": 1.0304688325122507e-58
+     },
+     "finestFloorFraction": 1.0,
+     "finestPostResetError": {
+      "count": 126,
+      "max": 1.0452739516767285e-47,
+      "median": 1.6754422254499009e-60,
+      "min": 1.6754422254499009e-60
+     },
+     "lastTwoMeshTimingOrders": {
+      "count": 0,
+      "max": null,
+      "median": null,
+      "min": null
+     },
+     "rhsCalls": {
+      "count": 126,
+      "max": 104,
+      "median": 56.0,
+      "min": 42
+     },
+     "rootCalls": {
+      "count": 126,
+      "max": 7,
+      "median": 7.0,
+      "min": 6
+     },
+     "timingOrdersByMethodOrder": {
+      "5": {
+       "count": 0,
+       "max": null,
+       "median": null,
+       "min": null
+      },
+      "6": {
+       "count": 0,
+       "max": null,
+       "median": null,
+       "min": null
+      },
+      "7": {
+       "count": 0,
+       "max": null,
+       "median": null,
+       "min": null
+      },
+      "8": {
+       "count": 0,
+       "max": null,
+       "median": null,
+       "min": null
+      }
+     },
+     "timingPredictions": {
+      "5": {
+       "principalTime": {
+        "coverage": null,
+        "directionFraction": null,
+        "relativeError": {
+         "count": 0,
+         "max": null,
+         "median": null,
+         "min": null
+        }
+       },
+       "twoGradeTime": {
+        "coverage": null,
+        "directionFraction": null,
+        "relativeError": {
+         "count": 0,
+         "max": null,
+         "median": null,
+         "min": null
+        }
+       }
+      },
+      "6": {
+       "principalTime": {
+        "coverage": null,
+        "directionFraction": null,
+        "relativeError": {
+         "count": 0,
+         "max": null,
+         "median": null,
+         "min": null
+        }
+       },
+       "twoGradeTime": {
+        "coverage": null,
+        "directionFraction": null,
+        "relativeError": {
+         "count": 0,
+         "max": null,
+         "median": null,
+         "min": null
+        }
+       }
+      },
+      "7": {
+       "principalTime": {
+        "coverage": null,
+        "directionFraction": null,
+        "relativeError": {
+         "count": 0,
+         "max": null,
+         "median": null,
+         "min": null
+        }
+       },
+       "twoGradeTime": {
+        "coverage": null,
+        "directionFraction": null,
+        "relativeError": {
+         "count": 0,
+         "max": null,
+         "median": null,
+         "min": null
+        }
+       }
+      },
+      "8": {
+       "principalTime": {
+        "coverage": null,
+        "directionFraction": null,
+        "relativeError": {
+         "count": 0,
+         "max": null,
+         "median": null,
+         "min": null
+        }
+       },
+       "twoGradeTime": {
+        "coverage": null,
+        "directionFraction": null,
+        "relativeError": {
+         "count": 0,
+         "max": null,
+         "median": null,
+         "min": null
+        }
+       }
+      }
+     }
+    }
+   },
+   "conical-tank-refill/refill": {
+    "event-oracle": {
+     "finestAbsoluteTimeError": {
+      "count": 126,
+      "max": 3.1861838222649047e-59,
+      "median": 3.1861838222649047e-59,
+      "min": 3.1861838222649047e-59
+     },
+     "finestFloorFraction": 1.0,
+     "finestPostResetError": {
+      "count": 126,
+      "max": 0.0,
+      "median": 0.0,
+      "min": 0.0
+     },
+     "lastTwoMeshTimingOrders": {
+      "count": 0,
+      "max": null,
+      "median": null,
+      "min": null
+     },
+     "rhsCalls": {
+      "count": 126,
+      "max": 13,
+      "median": 7.0,
+      "min": 6
+     },
+     "rootCalls": {
+      "count": 126,
+      "max": 0,
+      "median": 0.0,
+      "min": 0
+     }
+    },
+    "grid-delay": {
+     "finestAbsoluteTimeError": {
+      "count": 126,
+      "max": 0.00341796875,
+      "median": 0.001953125,
+      "min": 0.00048828125
+     },
+     "finestFloorFraction": 0.0,
+     "finestPostResetError": {
+      "count": 126,
+      "max": 0.0,
+      "median": 0.0,
+      "min": 0.0
+     },
+     "lastTwoMeshTimingOrders": {
+      "count": 126,
+      "max": 1.0,
+      "median": 1.0,
+      "min": 1.0
+     },
+     "rhsCalls": {
+      "count": 126,
+      "max": 13,
+      "median": 7.0,
+      "min": 6
+     },
+     "rootCalls": {
+      "count": 126,
+      "max": 0,
+      "median": 0.0,
+      "min": 0
+     }
+    },
+    "hermite": {
+     "finestAbsoluteTimeError": {
+      "count": 126,
+      "max": 1.5140611007958563e-09,
+      "median": 8.760617154391196e-10,
+      "min": 2.778652421682334e-10
+     },
+     "finestFloorFraction": 0.0,
+     "finestPostResetError": {
+      "count": 126,
+      "max": 0.0,
+      "median": 0.0,
+      "min": 0.0
+     },
+     "lastTwoMeshTimingOrders": {
+      "count": 126,
+      "max": 4.06416251400342,
+      "median": 4.001823981258028,
+      "min": 3.9415290791919677
+     },
+     "leadingFormulaDirectionFraction": 1.0,
+     "leadingFormulaRelativeError": {
+      "count": 126,
+      "max": 0.04249837170816262,
+      "median": 0.027966627343067874,
+      "min": 0.00040734462327207677
+     },
+     "rhsCalls": {
+      "count": 126,
+      "max": 15,
+      "median": 9.0,
+      "min": 8
+     },
+     "rootCalls": {
+      "count": 126,
+      "max": 6,
+      "median": 6.0,
+      "min": 6
+     }
+    },
+    "linear": {
+     "finestAbsoluteTimeError": {
+      "count": 126,
+      "max": 1.14449068692835e-05,
+      "median": 8.62303925718629e-06,
+      "min": 4.973207618135132e-06
+     },
+     "finestFloorFraction": 0.0,
+     "finestPostResetError": {
+      "count": 126,
+      "max": 0.0,
+      "median": 0.0,
+      "min": 0.0
+     },
+     "lastTwoMeshTimingOrders": {
+      "count": 126,
+      "max": 2.010350736523715,
+      "median": 2.0003084112361105,
+      "min": 1.9905853268449447
+     },
+     "leadingFormulaDirectionFraction": 1.0,
+     "leadingFormulaRelativeError": {
+      "count": 126,
+      "max": 0.006921861321656841,
+      "median": 0.004480987421245808,
+      "min": 7.12130931030952e-05
+     },
+     "rhsCalls": {
+      "count": 126,
+      "max": 13,
+      "median": 7.0,
+      "min": 6
+     },
+     "rootCalls": {
+      "count": 126,
+      "max": 0,
+      "median": 0.0,
+      "min": 0
+     }
+    },
+    "re-step": {
+     "finestAbsoluteTimeError": {
+      "count": 126,
+      "max": 1.9950795265254216e-14,
+      "median": 8.588605812135516e-18,
+      "min": 4.453181282249298e-30
+     },
+     "finestFloorFraction": 0.0,
+     "finestPostResetError": {
+      "count": 126,
+      "max": 0.0,
+      "median": 0.0,
+      "min": 0.0
+     },
+     "lastTwoMeshTimingOrders": {
+      "count": 126,
+      "max": 14.73090409489746,
+      "median": 6.171722498332902,
+      "min": 2.0792073761310483
+     },
+     "rhsCalls": {
+      "count": 126,
+      "max": 91,
+      "median": 49.0,
+      "min": 42
+     },
+     "rootCalls": {
+      "count": 126,
+      "max": 6,
+      "median": 6.0,
+      "min": 6
+     },
+     "timingOrdersByMethodOrder": {
+      "5": {
+       "count": 70,
+       "max": 6.5206275287055275,
+       "median": 5.953865234746461,
+       "min": 5.816519105234938
+      },
+      "6": {
+       "count": 28,
+       "max": 7.160252068707187,
+       "median": 6.915906922046873,
+       "min": 6.701973504599441
+      },
+      "7": {
+       "count": 14,
+       "max": 14.73090409489746,
+       "median": 7.882448354688208,
+       "min": 2.0792073761310483
+      },
+      "8": {
+       "count": 14,
+       "max": 12.609543538457553,
+       "median": 8.79526681141008,
+       "min": 6.60361486105751
+      }
+     },
+     "timingPredictions": {
+      "5": {
+       "principalTime": {
+        "coverage": 1.0,
+        "directionFraction": 1.0,
+        "relativeError": {
+         "count": 70,
+         "max": 0.7224901744011969,
+         "median": 0.07088765618297527,
+         "min": 0.008441859937493246
+        }
+       },
+       "twoGradeTime": {
+        "coverage": 1.0,
+        "directionFraction": 1.0,
+        "relativeError": {
+         "count": 70,
+         "max": 0.02405138140846641,
+         "median": 0.0016174224505272616,
+         "min": 2.294455815687879e-05
+        }
+       }
+      },
+      "6": {
+       "principalTime": {
+        "coverage": 1.0,
+        "directionFraction": 1.0,
+        "relativeError": {
+         "count": 28,
+         "max": 0.3428582236289859,
+         "median": 0.05577323891359559,
+         "min": 0.0016177581089820148
+        }
+       },
+       "twoGradeTime": {
+        "coverage": 1.0,
+        "directionFraction": 1.0,
+        "relativeError": {
+         "count": 28,
+         "max": 0.031392548250071095,
+         "median": 0.001641745394184213,
+         "min": 1.575794738806202e-05
+        }
+       }
+      },
+      "7": {
+       "principalTime": {
+        "coverage": 1.0,
+        "directionFraction": 0.7857142857142857,
+        "relativeError": {
+         "count": 14,
+         "max": 106.4876841359523,
+         "median": 0.16591100340731424,
+         "min": 0.005094964296363802
+        }
+       },
+       "twoGradeTime": {
+        "coverage": 1.0,
+        "directionFraction": 1.0,
+        "relativeError": {
+         "count": 14,
+         "max": 10.02599290362196,
+         "median": 0.007461817140105964,
+         "min": 0.00014407683104278313
+        }
+       }
+      },
+      "8": {
+       "principalTime": {
+        "coverage": 1.0,
+        "directionFraction": 0.7142857142857143,
+        "relativeError": {
+         "count": 14,
+         "max": 11.168926927013956,
+         "median": 0.22721673162091005,
+         "min": 0.010833729322264452
+        }
+       },
+       "twoGradeTime": {
+        "coverage": 1.0,
+        "directionFraction": 0.9285714285714286,
+        "relativeError": {
+         "count": 14,
+         "max": 1.2257018534914814,
+         "median": 0.030015460198474342,
+         "min": 0.00061829877794084
+        }
+       }
+      }
+     }
+    }
+   },
+   "driven-hysteretic-thermostat/heat-start": {
+    "event-oracle": {
+     "finestAbsoluteTimeError": {
+      "count": 126,
+      "max": 5.111492693680501e-59,
+      "median": 5.111492693680501e-59,
+      "min": 5.111492693680501e-59
+     },
+     "finestFloorFraction": 1.0,
+     "finestPostResetError": {
+      "count": 126,
+      "max": 0.0,
+      "median": 0.0,
+      "min": 0.0
+     },
+     "lastTwoMeshTimingOrders": {
+      "count": 0,
+      "max": null,
+      "median": null,
+      "min": null
+     },
+     "rhsCalls": {
+      "count": 126,
+      "max": 13,
+      "median": 7.0,
+      "min": 6
+     },
+     "rootCalls": {
+      "count": 126,
+      "max": 0,
+      "median": 0.0,
+      "min": 0
+     }
+    },
+    "grid-delay": {
+     "finestAbsoluteTimeError": {
+      "count": 126,
+      "max": 0.02734375,
+      "median": 0.015625,
+      "min": 0.00390625
+     },
+     "finestFloorFraction": 0.0,
+     "finestPostResetError": {
+      "count": 126,
+      "max": 0.0,
+      "median": 0.0,
+      "min": 0.0
+     },
+     "lastTwoMeshTimingOrders": {
+      "count": 126,
+      "max": 1.0,
+      "median": 1.0,
+      "min": 1.0
+     },
+     "rhsCalls": {
+      "count": 126,
+      "max": 13,
+      "median": 7.0,
+      "min": 6
+     },
+     "rootCalls": {
+      "count": 126,
+      "max": 0,
+      "median": 0.0,
+      "min": 0
+     }
+    },
+    "hermite": {
+     "finestAbsoluteTimeError": {
+      "count": 126,
+      "max": 1.1443629814092993e-09,
+      "median": 6.466662815912202e-10,
+      "min": 2.1747772788120088e-10
+     },
+     "finestFloorFraction": 0.0,
+     "finestPostResetError": {
+      "count": 126,
+      "max": 0.0,
+      "median": 0.0,
+      "min": 0.0
+     },
+     "lastTwoMeshTimingOrders": {
+      "count": 126,
+      "max": 4.014428527927065,
+      "median": 4.0000396208533715,
+      "min": 3.989798040424957
+     },
+     "leadingFormulaDirectionFraction": 1.0,
+     "leadingFormulaRelativeError": {
+      "count": 126,
+      "max": 0.007977154620768534,
+      "median": 0.0046831662051100564,
+      "min": 6.481435943284097e-06
+     },
+     "rhsCalls": {
+      "count": 126,
+      "max": 15,
+      "median": 9.0,
+      "min": 8
+     },
+     "rootCalls": {
+      "count": 126,
+      "max": 6,
+      "median": 6.0,
+      "min": 6
+     }
+    },
+    "linear": {
+     "finestAbsoluteTimeError": {
+      "count": 126,
+      "max": 9.998399650360252e-05,
+      "median": 7.517536166783382e-05,
+      "min": 4.3580002700879653e-05
+     },
+     "finestFloorFraction": 0.0,
+     "finestPostResetError": {
+      "count": 126,
+      "max": 0.0,
+      "median": 0.0,
+      "min": 0.0
+     },
+     "lastTwoMeshTimingOrders": {
+      "count": 126,
+      "max": 2.005361812902819,
+      "median": 1.9999413474881171,
+      "min": 1.9945729942014956
+     },
+     "leadingFormulaDirectionFraction": 1.0,
+     "leadingFormulaRelativeError": {
+      "count": 126,
+      "max": 0.0037537528334099513,
+      "median": 0.00247884514272384,
+      "min": 1.355163552396732e-05
+     },
+     "rhsCalls": {
+      "count": 126,
+      "max": 13,
+      "median": 7.0,
+      "min": 6
+     },
+     "rootCalls": {
+      "count": 126,
+      "max": 0,
+      "median": 0.0,
+      "min": 0
+     }
+    },
+    "re-step": {
+     "finestAbsoluteTimeError": {
+      "count": 126,
+      "max": 9.995948588545556e-14,
+      "median": 3.342959622707807e-18,
+      "min": 9.440141311427056e-30
+     },
+     "finestFloorFraction": 0.0,
+     "finestPostResetError": {
+      "count": 126,
+      "max": 0.0,
+      "median": 0.0,
+      "min": 0.0
+     },
+     "lastTwoMeshTimingOrders": {
+      "count": 126,
+      "max": 9.026939039963214,
+      "median": 6.042812242267161,
+      "min": 5.98572066177969
+     },
+     "rhsCalls": {
+      "count": 126,
+      "max": 91,
+      "median": 49.0,
+      "min": 42
+     },
+     "rootCalls": {
+      "count": 126,
+      "max": 6,
+      "median": 6.0,
+      "min": 6
+     },
+     "timingOrdersByMethodOrder": {
+      "5": {
+       "count": 70,
+       "max": 6.059812389338094,
+       "median": 6.0166014666833405,
+       "min": 5.98572066177969
+      },
+      "6": {
+       "count": 28,
+       "max": 8.026308097069098,
+       "median": 7.516120253548086,
+       "min": 6.971122317998333
+      },
+      "7": {
+       "count": 14,
+       "max": 8.022756303830926,
+       "median": 8.010203279205424,
+       "min": 8.00213429592166
+      },
+      "8": {
+       "count": 14,
+       "max": 9.026939039963214,
+       "median": 9.011552583768847,
+       "min": 9.002312629404447
+      }
+     },
+     "timingPredictions": {
+      "5": {
+       "principalTime": {
+        "coverage": 1.0,
+        "directionFraction": 1.0,
+        "relativeError": {
+         "count": 70,
+         "max": 0.030101570331433125,
+         "median": 0.005671240901777397,
+         "min": 0.0006402751446030752
+        }
+       },
+       "twoGradeTime": {
+        "coverage": 1.0,
+        "directionFraction": 1.0,
+        "relativeError": {
+         "count": 70,
+         "max": 0.0029539073929749637,
+         "median": 1.1458250190110597e-05,
+         "min": 2.3448529851144428e-07
+        }
+       }
+      },
+      "6": {
+       "principalTime": {
+        "coverage": 0.5,
+        "directionFraction": 1.0,
+        "relativeError": {
+         "count": 14,
+         "max": 0.03989527975922691,
+         "median": 0.0031447907707338185,
+         "min": 0.00010983959234889262
+        }
+       },
+       "twoGradeTime": {
+        "coverage": 1.0,
+        "directionFraction": 1.0,
+        "relativeError": {
+         "count": 28,
+         "max": 0.002279164303939929,
+         "median": 0.00020822966252509456,
+         "min": 3.575623930274219e-08
+        }
+       }
+      },
+      "7": {
+       "principalTime": {
+        "coverage": 1.0,
+        "directionFraction": 1.0,
+        "relativeError": {
+         "count": 14,
+         "max": 0.010193992475903135,
+         "median": 0.0038057001409369517,
+         "min": 0.0006950871564563865
+        }
+       },
+       "twoGradeTime": {
+        "coverage": 1.0,
+        "directionFraction": 1.0,
+        "relativeError": {
+         "count": 14,
+         "max": 6.894780742017215e-05,
+         "median": 2.0601817900700592e-05,
+         "min": 1.1734550576791847e-06
+        }
+       }
+      },
+      "8": {
+       "principalTime": {
+        "coverage": 1.0,
+        "directionFraction": 1.0,
+        "relativeError": {
+         "count": 14,
+         "max": 0.009313992748108069,
+         "median": 0.001801549444319095,
+         "min": 0.000282655094893558
+        }
+       },
+       "twoGradeTime": {
+        "coverage": 1.0,
+        "directionFraction": 1.0,
+        "relativeError": {
+         "count": 14,
+         "max": 7.134816763465501e-05,
+         "median": 2.0196339420186504e-05,
+         "min": 1.0749985017710628e-06
+        }
+       }
+      }
+     }
+    }
+   },
+   "driven-hysteretic-thermostat/heat-stop": {
+    "event-oracle": {
+     "finestAbsoluteTimeError": {
+      "count": 126,
+      "max": 4.422492341456132e-59,
+      "median": 4.422492341456132e-59,
+      "min": 4.422492341456132e-59
+     },
+     "finestFloorFraction": 1.0,
+     "finestPostResetError": {
+      "count": 126,
+      "max": 0.0,
+      "median": 0.0,
+      "min": 0.0
+     },
+     "lastTwoMeshTimingOrders": {
+      "count": 0,
+      "max": null,
+      "median": null,
+      "min": null
+     },
+     "rhsCalls": {
+      "count": 126,
+      "max": 13,
+      "median": 7.0,
+      "min": 6
+     },
+     "rootCalls": {
+      "count": 126,
+      "max": 0,
+      "median": 0.0,
+      "min": 0
+     }
+    },
+    "grid-delay": {
+     "finestAbsoluteTimeError": {
+      "count": 126,
+      "max": 0.02734375,
+      "median": 0.015625,
+      "min": 0.00390625
+     },
+     "finestFloorFraction": 0.0,
+     "finestPostResetError": {
+      "count": 126,
+      "max": 0.0,
+      "median": 0.0,
+      "min": 0.0
+     },
+     "lastTwoMeshTimingOrders": {
+      "count": 126,
+      "max": 1.0,
+      "median": 1.0,
+      "min": 1.0
+     },
+     "rhsCalls": {
+      "count": 126,
+      "max": 13,
+      "median": 7.0,
+      "min": 6
+     },
+     "rootCalls": {
+      "count": 126,
+      "max": 0,
+      "median": 0.0,
+      "min": 0
+     }
+    },
+    "hermite": {
+     "finestAbsoluteTimeError": {
+      "count": 126,
+      "max": 2.3339218996981526e-09,
+      "median": 1.320834682824803e-09,
+      "min": 4.42464975534986e-10
+     },
+     "finestFloorFraction": 0.0,
+     "finestPostResetError": {
+      "count": 126,
+      "max": 0.0,
+      "median": 0.0,
+      "min": 0.0
+     },
+     "lastTwoMeshTimingOrders": {
+      "count": 126,
+      "max": 4.021190529901818,
+      "median": 4.000070438347121,
+      "min": 3.986367555224269
+     },
+     "leadingFormulaDirectionFraction": 1.0,
+     "leadingFormulaRelativeError": {
+      "count": 126,
+      "max": 0.011057392876826944,
+      "median": 0.006242031376786916,
+      "min": 1.1460083881420502e-05
+     },
+     "rhsCalls": {
+      "count": 126,
+      "max": 15,
+      "median": 9.0,
+      "min": 8
+     },
+     "rootCalls": {
+      "count": 126,
+      "max": 7,
+      "median": 6.0,
+      "min": 6
+     }
+    },
+    "linear": {
+     "finestAbsoluteTimeError": {
+      "count": 126,
+      "max": 0.00011469315524748156,
+      "median": 8.620346630854127e-05,
+      "min": 5.001802553928883e-05
+     },
+     "finestFloorFraction": 0.0,
+     "finestPostResetError": {
+      "count": 126,
+      "max": 0.0,
+      "median": 0.0,
+      "min": 0.0
+     },
+     "lastTwoMeshTimingOrders": {
+      "count": 126,
+      "max": 2.0045361773584554,
+      "median": 1.9999225897308617,
+      "min": 1.995308000903784
+     },
+     "leadingFormulaDirectionFraction": 1.0,
+     "leadingFormulaRelativeError": {
+      "count": 126,
+      "max": 0.0032213848364188724,
+      "median": 0.002111996576503128,
+      "min": 1.7884789496935838e-05
+     },
+     "rhsCalls": {
+      "count": 126,
+      "max": 13,
+      "median": 7.0,
+      "min": 6
+     },
+     "rootCalls": {
+      "count": 126,
+      "max": 0,
+      "median": 0.0,
+      "min": 0
+     }
+    },
+    "re-step": {
+     "finestAbsoluteTimeError": {
+      "count": 126,
+      "max": 3.64341380066759e-13,
+      "median": 1.6156458354643184e-17,
+      "min": 8.119736659245593e-29
+     },
+     "finestFloorFraction": 0.0,
+     "finestPostResetError": {
+      "count": 126,
+      "max": 0.0,
+      "median": 0.0,
+      "min": 0.0
+     },
+     "lastTwoMeshTimingOrders": {
+      "count": 126,
+      "max": 9.036013657870567,
+      "median": 6.0564166751064334,
+      "min": 5.980207893974606
+     },
+     "rhsCalls": {
+      "count": 126,
+      "max": 104,
+      "median": 56.0,
+      "min": 42
+     },
+     "rootCalls": {
+      "count": 126,
+      "max": 7,
+      "median": 6.0,
+      "min": 6
+     },
+     "timingOrdersByMethodOrder": {
+      "5": {
+       "count": 70,
+       "max": 6.080002541107474,
+       "median": 6.0220873474966785,
+       "min": 5.980207893974606
+      },
+      "6": {
+       "count": 28,
+       "max": 8.035081436889856,
+       "median": 7.5214951007209345,
+       "min": 6.96005916040863
+      },
+      "7": {
+       "count": 14,
+       "max": 8.030428236555116,
+       "median": 8.013620976441555,
+       "min": 8.002846393384718
+      },
+      "8": {
+       "count": 14,
+       "max": 9.036013657870567,
+       "median": 9.015426302289328,
+       "min": 9.003084597044934
+      }
+     },
+     "timingPredictions": {
+      "5": {
+       "principalTime": {
+        "coverage": 1.0,
+        "directionFraction": 1.0,
+        "relativeError": {
+         "count": 70,
+         "max": 0.04050627471493495,
+         "median": 0.007505534132814573,
+         "min": 0.0008537781510391529
+        }
+       },
+       "twoGradeTime": {
+        "coverage": 1.0,
+        "directionFraction": 1.0,
+        "relativeError": {
+         "count": 70,
+         "max": 0.005224295503649445,
+         "median": 2.0351290354436724e-05,
+         "min": 4.169064690140445e-07
+        }
+       }
+      },
+      "6": {
+       "principalTime": {
+        "coverage": 0.5,
+        "directionFraction": 1.0,
+        "relativeError": {
+         "count": 14,
+         "max": 0.05386758737226116,
+         "median": 0.004199181960901854,
+         "min": 0.00014644226373516922
+        }
+       },
+       "twoGradeTime": {
+        "coverage": 1.0,
+        "directionFraction": 1.0,
+        "relativeError": {
+         "count": 28,
+         "max": 0.0030391157249416434,
+         "median": 0.0002988782212349772,
+         "min": 6.356276827101937e-08
+        }
+       }
+      },
+      "7": {
+       "principalTime": {
+        "coverage": 1.0,
+        "directionFraction": 1.0,
+        "relativeError": {
+         "count": 14,
+         "max": 0.013607269648906017,
+         "median": 0.005064877626186459,
+         "min": 0.000926476139434973
+        }
+       },
+       "twoGradeTime": {
+        "coverage": 1.0,
+        "directionFraction": 1.0,
+        "relativeError": {
+         "count": 14,
+         "max": 0.00012288641567748115,
+         "median": 3.664991255469818e-05,
+         "min": 2.086002756085392e-06
+        }
+       }
+      },
+      "8": {
+       "principalTime": {
+        "coverage": 1.0,
+        "directionFraction": 1.0,
+        "relativeError": {
+         "count": 14,
+         "max": 0.012425224220926845,
+         "median": 0.0023833966866277922,
+         "min": 0.0003764315740657498
+        }
+       },
+       "twoGradeTime": {
+        "coverage": 1.0,
+        "directionFraction": 1.0,
+        "relativeError": {
+         "count": 14,
+         "max": 0.0001271376793761103,
+         "median": 3.591850883161163e-05,
+         "min": 1.9106833820670133e-06
+        }
+       }
+      }
+     }
+    }
+   },
+   "spring-block-stick-slip/reattach": {
+    "event-oracle": {
+     "finestAbsoluteTimeError": {
+      "count": 126,
+      "max": 7.638917388347101e-60,
+      "median": 7.638917388347101e-60,
+      "min": 7.638917388347101e-60
+     },
+     "finestFloorFraction": 1.0,
+     "finestPostResetError": {
+      "count": 126,
+      "max": 1.789541400602955e-11,
+      "median": 1.4695340077367611e-15,
+      "min": 3.09556074053189e-26
+     },
+     "lastTwoMeshTimingOrders": {
+      "count": 0,
+      "max": null,
+      "median": null,
+      "min": null
+     },
+     "rhsCalls": {
+      "count": 126,
+      "max": 13,
+      "median": 7.0,
+      "min": 6
+     },
+     "rootCalls": {
+      "count": 126,
+      "max": 0,
+      "median": 0.0,
+      "min": 0
+     }
+    },
+    "grid-delay": {
+     "finestAbsoluteTimeError": {
+      "count": 126,
+      "max": 0.0546875,
+      "median": 0.03125,
+      "min": 0.0078125
+     },
+     "finestFloorFraction": 0.0,
+     "finestPostResetError": {
+      "count": 126,
+      "max": 0.039707746473885266,
+      "median": 0.02243872944263168,
+      "min": 0.0055457945692620955
+     },
+     "lastTwoMeshTimingOrders": {
+      "count": 126,
+      "max": 1.0,
+      "median": 1.0,
+      "min": 1.0
+     },
+     "rhsCalls": {
+      "count": 126,
+      "max": 13,
+      "median": 7.0,
+      "min": 6
+     },
+     "rootCalls": {
+      "count": 126,
+      "max": 0,
+      "median": 0.0,
+      "min": 0
+     }
+    },
+    "hermite": {
+     "finestAbsoluteTimeError": {
+      "count": 126,
+      "max": 3.97465976030711e-08,
+      "median": 2.262788102241629e-08,
+      "min": 7.412015431312812e-09
+     },
+     "finestFloorFraction": 0.0,
+     "finestPostResetError": {
+      "count": 126,
+      "max": 5.6211613648395846e-08,
+      "median": 3.160556893733788e-08,
+      "min": 1.0680361808499496e-08
+     },
+     "lastTwoMeshTimingOrders": {
+      "count": 126,
+      "max": 4.0258371117720735,
+      "median": 3.999718820299673,
+      "min": 3.9433025677086486
+     },
+     "leadingFormulaDirectionFraction": 1.0,
+     "leadingFormulaRelativeError": {
+      "count": 126,
+      "max": 0.02614479105034362,
+      "median": 0.012203340302431587,
+      "min": 4.881179930449342e-05
+     },
+     "rhsCalls": {
+      "count": 126,
+      "max": 15,
+      "median": 9.0,
+      "min": 8
+     },
+     "rootCalls": {
+      "count": 126,
+      "max": 7,
+      "median": 7.0,
+      "min": 7
+     }
+    },
+    "linear": {
+     "finestAbsoluteTimeError": {
+      "count": 126,
+      "max": 0.000488321003497156,
+      "median": 0.0003759531635323136,
+      "min": 0.0002055133220905118
+     },
+     "finestFloorFraction": 0.0,
+     "finestPostResetError": {
+      "count": 126,
+      "max": 0.0006904777918289527,
+      "median": 0.0005261325024430274,
+      "min": 0.00029523233911919945
+     },
+     "lastTwoMeshTimingOrders": {
+      "count": 126,
+      "max": 2.0580765617030896,
+      "median": 2.000352320822512,
+      "min": 1.9451407437692374
+     },
+     "leadingFormulaDirectionFraction": 1.0,
+     "leadingFormulaRelativeError": {
+      "count": 126,
+      "max": 0.03946082279238583,
+      "median": 0.025913403522873246,
+      "min": 8.132623943146733e-05
+     },
+     "rhsCalls": {
+      "count": 126,
+      "max": 13,
+      "median": 7.0,
+      "min": 6
+     },
+     "rootCalls": {
+      "count": 126,
+      "max": 0,
+      "median": 0.0,
+      "min": 0
+     }
+    },
+    "re-step": {
+     "finestAbsoluteTimeError": {
+      "count": 126,
+      "max": 2.3232116799574843e-11,
+      "median": 1.9602032118389113e-15,
+      "min": 4.4400043337917914e-26
+     },
+     "finestFloorFraction": 0.0,
+     "finestPostResetError": {
+      "count": 126,
+      "max": 3.4323001290606015e-11,
+      "median": 8.177496340070121e-16,
+      "min": 3.692475921826595e-28
+     },
+     "lastTwoMeshTimingOrders": {
+      "count": 126,
+      "max": 9.059907711717367,
+      "median": 5.998646391503249,
+      "min": 5.772343184612355
+     },
+     "rhsCalls": {
+      "count": 126,
+      "max": 104,
+      "median": 56.0,
+      "min": 48
+     },
+     "rootCalls": {
+      "count": 126,
+      "max": 7,
+      "median": 7.0,
+      "min": 7
+     },
+     "timingOrdersByMethodOrder": {
+      "5": {
+       "count": 70,
+       "max": 6.041191315071059,
+       "median": 5.951915753316335,
+       "min": 5.772343184612355
+      },
+      "6": {
+       "count": 28,
+       "max": 7.989768966755343,
+       "median": 7.491749432104189,
+       "min": 6.943443415795
+      },
+      "7": {
+       "count": 14,
+       "max": 7.9942343765645,
+       "median": 7.9710557364492995,
+       "min": 7.930344005019027
+      },
+      "8": {
+       "count": 14,
+       "max": 9.059907711717367,
+       "median": 9.028410685629503,
+       "min": 9.006064617975913
+      }
+     },
+     "timingPredictions": {
+      "5": {
+       "principalTime": {
+        "coverage": 1.0,
+        "directionFraction": 1.0,
+        "relativeError": {
+         "count": 70,
+         "max": 0.07972874855574197,
+         "median": 0.015353324995192374,
+         "min": 0.0017291506191446926
+        }
+       },
+       "twoGradeTime": {
+        "coverage": 1.0,
+        "directionFraction": 1.0,
+        "relativeError": {
+         "count": 70,
+         "max": 0.02245230984459412,
+         "median": 8.239542461763172e-05,
+         "min": 1.6655104286833478e-06
+        }
+       }
+      },
+      "6": {
+       "principalTime": {
+        "coverage": 0.5,
+        "directionFraction": 1.0,
+        "relativeError": {
+         "count": 14,
+         "max": 0.10194697230027128,
+         "median": 0.008249580080372576,
+         "min": 0.00028876398511790136
+        }
+       },
+       "twoGradeTime": {
+        "coverage": 1.0,
+        "directionFraction": 1.0,
+        "relativeError": {
+         "count": 28,
+         "max": 0.006701556801307129,
+         "median": 0.0007817376057729364,
+         "min": 2.5419078908406334e-07
+        }
+       }
+      },
+      "7": {
+       "principalTime": {
+        "coverage": 1.0,
+        "directionFraction": 1.0,
+        "relativeError": {
+         "count": 14,
+         "max": 0.028880529409917033,
+         "median": 0.010753709725009608,
+         "min": 0.0018727446959704297
+        }
+       },
+       "twoGradeTime": {
+        "coverage": 1.0,
+        "directionFraction": 1.0,
+        "relativeError": {
+         "count": 14,
+         "max": 0.000475976651451937,
+         "median": 0.00014540221443037904,
+         "min": 8.350758627040378e-06
+        }
+       }
+      },
+      "8": {
+       "principalTime": {
+        "coverage": 1.0,
+        "directionFraction": 1.0,
+        "relativeError": {
+         "count": 14,
+         "max": 0.023252185636488232,
+         "median": 0.004781551428060138,
+         "min": 0.000752869293525471
+        }
+       },
+       "twoGradeTime": {
+        "coverage": 1.0,
+        "directionFraction": 1.0,
+        "relativeError": {
+         "count": 14,
+         "max": 0.0005127741616937076,
+         "median": 0.00014390649509044007,
+         "min": 7.636235544339343e-06
+        }
+       }
+      }
+     }
+    }
+   },
+   "spring-block-stick-slip/release": {
+    "event-oracle": {
+     "finestAbsoluteTimeError": {
+      "count": 126,
+      "max": 0.0,
+      "median": 0.0,
+      "min": 0.0
+     },
+     "finestFloorFraction": 1.0,
+     "finestPostResetError": {
+      "count": 126,
+      "max": 0.0,
+      "median": 0.0,
+      "min": 0.0
+     },
+     "lastTwoMeshTimingOrders": {
+      "count": 0,
+      "max": null,
+      "median": null,
+      "min": null
+     },
+     "rhsCalls": {
+      "count": 126,
+      "max": 13,
+      "median": 7.0,
+      "min": 6
+     },
+     "rootCalls": {
+      "count": 126,
+      "max": 0,
+      "median": 0.0,
+      "min": 0
+     }
+    },
+    "grid-delay": {
+     "finestAbsoluteTimeError": {
+      "count": 126,
+      "max": 0.0546875,
+      "median": 0.03125,
+      "min": 0.0078125
+     },
+     "finestFloorFraction": 0.0,
+     "finestPostResetError": {
+      "count": 126,
+      "max": 0.0,
+      "median": 0.0,
+      "min": 0.0
+     },
+     "lastTwoMeshTimingOrders": {
+      "count": 126,
+      "max": 1.0,
+      "median": 1.0,
+      "min": 1.0
+     },
+     "rhsCalls": {
+      "count": 126,
+      "max": 13,
+      "median": 7.0,
+      "min": 6
+     },
+     "rootCalls": {
+      "count": 126,
+      "max": 0,
+      "median": 0.0,
+      "min": 0
+     }
+    },
+    "hermite": {
+     "finestAbsoluteTimeError": {
+      "count": 126,
+      "max": 0.0,
+      "median": 0.0,
+      "min": 0.0
+     },
+     "finestFloorFraction": 1.0,
+     "finestPostResetError": {
+      "count": 126,
+      "max": 0.0,
+      "median": 0.0,
+      "min": 0.0
+     },
+     "lastTwoMeshTimingOrders": {
+      "count": 0,
+      "max": null,
+      "median": null,
+      "min": null
+     },
+     "leadingFormulaDirectionFraction": null,
+     "leadingFormulaRelativeError": {
+      "count": 0,
+      "max": null,
+      "median": null,
+      "min": null
+     },
+     "rhsCalls": {
+      "count": 126,
+      "max": 15,
+      "median": 9.0,
+      "min": 8
+     },
+     "rootCalls": {
+      "count": 126,
+      "max": 1,
+      "median": 1.0,
+      "min": 1
+     }
+    },
+    "linear": {
+     "finestAbsoluteTimeError": {
+      "count": 126,
+      "max": 0.0,
+      "median": 0.0,
+      "min": 0.0
+     },
+     "finestFloorFraction": 1.0,
+     "finestPostResetError": {
+      "count": 126,
+      "max": 0.0,
+      "median": 0.0,
+      "min": 0.0
+     },
+     "lastTwoMeshTimingOrders": {
+      "count": 0,
+      "max": null,
+      "median": null,
+      "min": null
+     },
+     "leadingFormulaDirectionFraction": null,
+     "leadingFormulaRelativeError": {
+      "count": 0,
+      "max": null,
+      "median": null,
+      "min": null
+     },
+     "rhsCalls": {
+      "count": 126,
+      "max": 13,
+      "median": 7.0,
+      "min": 6
+     },
+     "rootCalls": {
+      "count": 126,
+      "max": 0,
+      "median": 0.0,
+      "min": 0
+     }
+    },
+    "re-step": {
+     "finestAbsoluteTimeError": {
+      "count": 126,
+      "max": 0.0,
+      "median": 0.0,
+      "min": 0.0
+     },
+     "finestFloorFraction": 1.0,
+     "finestPostResetError": {
+      "count": 126,
+      "max": 0.0,
+      "median": 0.0,
+      "min": 0.0
+     },
+     "lastTwoMeshTimingOrders": {
+      "count": 0,
+      "max": null,
+      "median": null,
+      "min": null
+     },
+     "rhsCalls": {
+      "count": 126,
+      "max": 26,
+      "median": 14.0,
+      "min": 12
+     },
+     "rootCalls": {
+      "count": 126,
+      "max": 1,
+      "median": 1.0,
+      "min": 1
+     },
+     "timingOrdersByMethodOrder": {
+      "5": {
+       "count": 0,
+       "max": null,
+       "median": null,
+       "min": null
+      },
+      "6": {
+       "count": 0,
+       "max": null,
+       "median": null,
+       "min": null
+      },
+      "7": {
+       "count": 0,
+       "max": null,
+       "median": null,
+       "min": null
+      },
+      "8": {
+       "count": 0,
+       "max": null,
+       "median": null,
+       "min": null
+      }
+     },
+     "timingPredictions": {
+      "5": {
+       "principalTime": {
+        "coverage": null,
+        "directionFraction": null,
+        "relativeError": {
+         "count": 0,
+         "max": null,
+         "median": null,
+         "min": null
+        }
+       },
+       "twoGradeTime": {
+        "coverage": null,
+        "directionFraction": null,
+        "relativeError": {
+         "count": 0,
+         "max": null,
+         "median": null,
+         "min": null
+        }
+       }
+      },
+      "6": {
+       "principalTime": {
+        "coverage": null,
+        "directionFraction": null,
+        "relativeError": {
+         "count": 0,
+         "max": null,
+         "median": null,
+         "min": null
+        }
+       },
+       "twoGradeTime": {
+        "coverage": null,
+        "directionFraction": null,
+        "relativeError": {
+         "count": 0,
+         "max": null,
+         "median": null,
+         "min": null
+        }
+       }
+      },
+      "7": {
+       "principalTime": {
+        "coverage": null,
+        "directionFraction": null,
+        "relativeError": {
+         "count": 0,
+         "max": null,
+         "median": null,
+         "min": null
+        }
+       },
+       "twoGradeTime": {
+        "coverage": null,
+        "directionFraction": null,
+        "relativeError": {
+         "count": 0,
+         "max": null,
+         "median": null,
+         "min": null
+        }
+       }
+      },
+      "8": {
+       "principalTime": {
+        "coverage": null,
+        "directionFraction": null,
+        "relativeError": {
+         "count": 0,
+         "max": null,
+         "median": null,
+         "min": null
+        }
+       },
+       "twoGradeTime": {
+        "coverage": null,
+        "directionFraction": null,
+        "relativeError": {
+         "count": 0,
+         "max": null,
+         "median": null,
+         "min": null
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "matched": {
+  "Classical RK4 / Three-eighths RK4": {
+   "fractionFirstBetter": 0.0,
+   "predictors": {
+    "chain": {
+     "baselineLogRMS": 0.3050496086636785,
+     "logCells": 28,
+     "logCoverage": 1.0,
+     "logR2": 0.0,
+     "rank": 0.5,
+     "rankCells": 28,
+     "truthTies": 0
+    },
+    "conventionalL2": {
+     "baselineLogRMS": 0.3050496086636785,
+     "logCells": 28,
+     "logCoverage": 1.0,
+     "logR2": 0.6845490597399356,
+     "rank": 1.0,
+     "rankCells": 28,
+     "truthTies": 0
+    },
+    "principalTime": {
+     "baselineLogRMS": 0.3050496086636785,
+     "logCells": 28,
+     "logCoverage": 1.0,
+     "logR2": 0.969391508239952,
+     "rank": 1.0,
+     "rankCells": 28,
+     "truthTies": 0
+    },
+    "relativeMax": {
+     "baselineLogRMS": 0.3050496086636785,
+     "logCells": 28,
+     "logCoverage": 1.0,
+     "logR2": 0.0,
+     "rank": 0.5,
+     "rankCells": 28,
+     "truthTies": 0
+    },
+    "twoGradeTime": {
+     "baselineLogRMS": 0.3050496086636785,
+     "logCells": 28,
+     "logCoverage": 1.0,
+     "logR2": 0.9992433587217453,
+     "rank": 1.0,
+     "rankCells": 28,
+     "truthTies": 0
+    }
+   },
+   "ratio": {
+    "count": 28,
+    "max": 1.4848803219590798,
+    "median": 1.3351567042477357,
+    "min": 1.3040841715614797
+   }
+  },
+  "Dormand-Prince 65 (6) / Verner 65 (6)": {
+   "fractionFirstBetter": 0.0,
+   "predictors": {
+    "chain": {
+     "baselineLogRMS": null,
+     "logCells": 0,
+     "logCoverage": 0.0,
+     "logR2": null,
+     "rank": 0.5,
+     "rankCells": 28,
+     "truthTies": 0
+    },
+    "conventionalL2": {
+     "baselineLogRMS": 0.09072831267183509,
+     "logCells": 28,
+     "logCoverage": 1.0,
+     "logR2": 0.9087868094308027,
+     "rank": 1.0,
+     "rankCells": 28,
+     "truthTies": 0
+    },
+    "principalTime": {
+     "baselineLogRMS": 0.09072831267183509,
+     "logCells": 28,
+     "logCoverage": 1.0,
+     "logR2": 0.7641568698643426,
+     "rank": 1.0,
+     "rankCells": 28,
+     "truthTies": 0
+    },
+    "relativeMax": {
+     "baselineLogRMS": 0.09072831267183509,
+     "logCells": 28,
+     "logCoverage": 1.0,
+     "logR2": 0.0,
+     "rank": 0.5,
+     "rankCells": 28,
+     "truthTies": 0
+    },
+    "twoGradeTime": {
+     "baselineLogRMS": 0.09072831267183509,
+     "logCells": 28,
+     "logCoverage": 1.0,
+     "logR2": 0.9907940276923002,
+     "rank": 1.0,
+     "rankCells": 28,
+     "truthTies": 0
+    }
+   },
+   "ratio": {
+    "count": 28,
+    "max": 1.1255479372458725,
+    "median": 1.1019639199584885,
+    "min": 1.0187010517451416
+   }
+  }
+ },
+ "tankComparison": {
+  "4": {
+   "chain": {
+    "baselineLogRMS": 0.3050496086636785,
+    "logCells": 28,
+    "logCoverage": 1.0,
+    "logR2": 0.0,
+    "rank": 0.5,
+    "rankCells": 28,
+    "truthTies": 0
+   },
+   "conventionalL2": {
+    "baselineLogRMS": 0.3050496086636785,
+    "logCells": 28,
+    "logCoverage": 1.0,
+    "logR2": 0.6845490597399356,
+    "rank": 1.0,
+    "rankCells": 28,
+    "truthTies": 0
+   },
+   "principalTime": {
+    "baselineLogRMS": 0.3050496086636785,
+    "logCells": 28,
+    "logCoverage": 1.0,
+    "logR2": 0.969391508239952,
+    "rank": 1.0,
+    "rankCells": 28,
+    "truthTies": 0
+   },
+   "relativeMax": {
+    "baselineLogRMS": 0.3050496086636785,
+    "logCells": 28,
+    "logCoverage": 1.0,
+    "logR2": 0.0,
+    "rank": 0.5,
+    "rankCells": 28,
+    "truthTies": 0
+   },
+   "twoGradeTime": {
+    "baselineLogRMS": 0.3050496086636785,
+    "logCells": 28,
+    "logCoverage": 1.0,
+    "logR2": 0.9992433587217453,
+    "rank": 1.0,
+    "rankCells": 28,
+    "truthTies": 0
+   }
+  },
+  "5": {
+   "chain": {
+    "baselineLogRMS": 1.7186772651566418,
+    "logCells": 1232,
+    "logCoverage": 1.0,
+    "logR2": 0.07201386730875858,
+    "rank": 0.8343253968253969,
+    "rankCells": 1232,
+    "truthTies": 0
+   },
+   "conventionalL2": {
+    "baselineLogRMS": 1.7186772651566418,
+    "logCells": 1232,
+    "logCoverage": 1.0,
+    "logR2": 0.6079786288514809,
+    "rank": 0.8621031746031746,
+    "rankCells": 1232,
+    "truthTies": 0
+   },
+   "principalTime": {
+    "baselineLogRMS": 1.7186772651566418,
+    "logCells": 1232,
+    "logCoverage": 1.0,
+    "logR2": 0.8198310400502891,
+    "rank": 0.9434523809523809,
+    "rankCells": 1232,
+    "truthTies": 0
+   },
+   "relativeMax": {
+    "baselineLogRMS": 1.7186772651566418,
+    "logCells": 1232,
+    "logCoverage": 1.0,
+    "logR2": 0.24077996416940106,
+    "rank": 0.8343253968253969,
+    "rankCells": 1232,
+    "truthTies": 0
+   },
+   "twoGradeTime": {
+    "baselineLogRMS": 1.7186772651566418,
+    "logCells": 1232,
+    "logCoverage": 1.0,
+    "logR2": 0.9982634458358333,
+    "rank": 0.9970238095238095,
+    "rankCells": 1232,
+    "truthTies": 0
+   }
+  },
+  "6": {
+   "chain": {
+    "baselineLogRMS": 2.2828922758003243,
+    "logCells": 28,
+    "logCoverage": 0.16666666666666718,
+    "logR2": -6.2809534447259425,
+    "rank": 0.5059523809523814,
+    "rankCells": 168,
+    "truthTies": 0
+   },
+   "conventionalL2": {
+    "baselineLogRMS": 1.5185618875958262,
+    "logCells": 168,
+    "logCoverage": 1.0,
+    "logR2": 0.054697199614243464,
+    "rank": 0.7559523809523813,
+    "rankCells": 168,
+    "truthTies": 0
+   },
+   "principalTime": {
+    "baselineLogRMS": 1.5185618875958262,
+    "logCells": 168,
+    "logCoverage": 1.0,
+    "logR2": 0.887392726101205,
+    "rank": 0.9107142857142858,
+    "rankCells": 168,
+    "truthTies": 0
+   },
+   "relativeMax": {
+    "baselineLogRMS": 1.5185618875958262,
+    "logCells": 168,
+    "logCoverage": 1.0,
+    "logR2": -1.4901287287725067,
+    "rank": 0.5059523809523814,
+    "rankCells": 168,
+    "truthTies": 0
+   },
+   "twoGradeTime": {
+    "baselineLogRMS": 1.5185618875958262,
+    "logCells": 168,
+    "logCoverage": 1.0,
+    "logR2": 0.9942971036124699,
+    "rank": 0.9642857142857143,
+    "rankCells": 168,
+    "truthTies": 0
+   }
+  },
+  "7": {
+   "chain": {
+    "baselineLogRMS": 3.460119089671631,
+    "logCells": 28,
+    "logCoverage": 1.0,
+    "logR2": 0.17620538801372487,
+    "rank": 0.8928571428571429,
+    "rankCells": 28,
+    "truthTies": 0
+   },
+   "conventionalL2": {
+    "baselineLogRMS": 3.460119089671631,
+    "logCells": 28,
+    "logCoverage": 1.0,
+    "logR2": 0.4196357092583243,
+    "rank": 0.8928571428571429,
+    "rankCells": 28,
+    "truthTies": 0
+   },
+   "principalTime": {
+    "baselineLogRMS": 3.460119089671631,
+    "logCells": 28,
+    "logCoverage": 1.0,
+    "logR2": 0.574835031472148,
+    "rank": 0.8928571428571429,
+    "rankCells": 28,
+    "truthTies": 0
+   },
+   "relativeMax": {
+    "baselineLogRMS": 3.460119089671631,
+    "logCells": 28,
+    "logCoverage": 1.0,
+    "logR2": 0.17620538801372487,
+    "rank": 0.8928571428571429,
+    "rankCells": 28,
+    "truthTies": 0
+   },
+   "twoGradeTime": {
+    "baselineLogRMS": 3.460119089671631,
+    "logCells": 28,
+    "logCoverage": 1.0,
+    "logR2": 0.8975684155986337,
+    "rank": 0.8928571428571429,
+    "rankCells": 28,
+    "truthTies": 0
+   }
+  },
+  "8": {
+   "chain": {
+    "baselineLogRMS": 2.18465710726428,
+    "logCells": 28,
+    "logCoverage": 1.0,
+    "logR2": 0.0972981088462288,
+    "rank": 0.6428571428571429,
+    "rankCells": 28,
+    "truthTies": 0
+   },
+   "conventionalL2": {
+    "baselineLogRMS": 2.18465710726428,
+    "logCells": 28,
+    "logCoverage": 1.0,
+    "logR2": 0.12548533294078523,
+    "rank": 0.6428571428571429,
+    "rankCells": 28,
+    "truthTies": 0
+   },
+   "principalTime": {
+    "baselineLogRMS": 2.18465710726428,
+    "logCells": 28,
+    "logCoverage": 1.0,
+    "logR2": -0.04113337790036442,
+    "rank": 0.6428571428571429,
+    "rankCells": 28,
+    "truthTies": 0
+   },
+   "relativeMax": {
+    "baselineLogRMS": 2.18465710726428,
+    "logCells": 28,
+    "logCoverage": 1.0,
+    "logR2": 0.12392495357474798,
+    "rank": 0.6428571428571429,
+    "rankCells": 28,
+    "truthTies": 0
+   },
+   "twoGradeTime": {
+    "baselineLogRMS": 2.18465710726428,
+    "logCells": 28,
+    "logCoverage": 1.0,
+    "logR2": 0.7446340507013665,
+    "rank": 0.8214285714285714,
+    "rankCells": 28,
+    "truthTies": 0
+   }
+  }
+ }
+}

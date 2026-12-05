@@ -1,0 +1,532 @@
+{
+ "missedCrossing": {
+  "tangentCase": {
+   "g0": "1/4",
+   "g1": "1/4",
+   "minimum": 0,
+   "note": "A tangency is not a transverse crossing; equality-triggered logic cannot rely on sign change.",
+   "trueTouchTime": "1/2"
+  },
+  "twoCrossingCases": [
+   {
+    "endSignLatch": 0,
+    "epsilon": "1/8",
+    "firstSlope": "-1/4",
+    "g0": "15/64",
+    "g1": "15/64",
+    "linearizedTimingChange": 0.000625,
+    "middle": "-1/64",
+    "perturbation": "1/6400",
+    "ratio": 1.002512578676009,
+    "timingChange": 0.0006265703616725057,
+    "trueFirstEvent": "3/8",
+    "trueLatch": 1
+   },
+   {
+    "endSignLatch": 0,
+    "epsilon": "1/64",
+    "firstSlope": "-1/32",
+    "g0": "1023/4096",
+    "g1": "1023/4096",
+    "linearizedTimingChange": 7.8125e-05,
+    "middle": "-1/4096",
+    "perturbation": "1/409600",
+    "ratio": 1.002512578676009,
+    "timingChange": 7.83212952090632e-05,
+    "trueFirstEvent": "31/64",
+    "trueLatch": 1
+   },
+   {
+    "endSignLatch": 0,
+    "epsilon": "1/512",
+    "firstSlope": "-1/256",
+    "g0": "65535/262144",
+    "g1": "65535/262144",
+    "linearizedTimingChange": 9.765625e-06,
+    "middle": "-1/262144",
+    "perturbation": "1/26214400",
+    "ratio": 1.002512578676009,
+    "timingChange": 9.7901619011329e-06,
+    "trueFirstEvent": "255/512",
+    "trueLatch": 1
+   },
+   {
+    "endSignLatch": 0,
+    "epsilon": "1/4096",
+    "firstSlope": "-1/2048",
+    "g0": "4194303/16777216",
+    "g1": "4194303/16777216",
+    "linearizedTimingChange": 1.220703125e-06,
+    "middle": "-1/16777216",
+    "perturbation": "1/1677721600",
+    "ratio": 1.002512578676009,
+    "timingChange": 1.2237702376416126e-06,
+    "trueFirstEvent": "2047/4096",
+    "trueLatch": 1
+   }
+  ]
+ },
+ "saltation": {
+  "bouncing-ball": {
+   "impact": {
+    "guardSlope": -1.4361406616345072,
+    "perturbationDirection": [
+     1.0,
+     0.3333333333333333
+    ],
+    "predictedStateDerivative": [
+     -0.75,
+     0.9685435916898849
+    ],
+    "predictedTimeDerivative": 0.6963106238227914,
+    "resetJacobian": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      -0.75
+     ]
+    ],
+    "runs": [
+     {
+      "eventTimeDerivativeError": 1.7543873155709776e-06,
+      "observedCommonTimeDerivative": [
+       -0.7501035742886836,
+       0.9685405215120826
+      ],
+      "observedTimeDerivative": 0.6963088694354758,
+      "perturbationBits": 12,
+      "saltationDerivativeError": 0.0001035742886835197
+     },
+     {
+      "eventTimeDerivativeError": 1.0965555024945913e-07,
+      "observedCommonTimeDerivative": [
+       -0.750006473423624,
+       0.9685433997926719
+      ],
+      "observedTimeDerivative": 0.6963105141672411,
+      "perturbationBits": 16,
+      "saltationDerivativeError": 6.473423623998516e-06
+     },
+     {
+      "eventTimeDerivativeError": 6.853496669620146e-09,
+      "observedCommonTimeDerivative": [
+       -0.750000404589096,
+       0.9685435796962657
+      ],
+      "observedTimeDerivative": 0.6963106169692946,
+      "perturbationBits": 20,
+      "saltationDerivativeError": 4.0458909596551877e-07
+     },
+     {
+      "eventTimeDerivativeError": 4.2834363864472735e-10,
+      "observedCommonTimeDerivative": [
+       -0.750000025286819,
+       0.9685435909402835
+      ],
+      "observedTimeDerivative": 0.6963106233944477,
+      "perturbationBits": 24,
+      "saltationDerivativeError": 2.5286818964509298e-08
+     },
+     {
+      "eventTimeDerivativeError": 2.677147779339504e-11,
+      "observedCommonTimeDerivative": [
+       -0.7500000015804262,
+       0.9685435916430348
+      ],
+      "observedTimeDerivative": 0.6963106237960198,
+      "perturbationBits": 28,
+      "saltationDerivativeError": 1.5804261871047393e-09
+     }
+    ],
+    "saltation": [
+     [
+      -0.75,
+      0.0
+     ],
+     [
+      1.2185435916898848,
+      -0.75
+     ]
+    ]
+   }
+  },
+  "conical-tank-refill": {
+   "refill": {
+    "guardSlope": -1.0,
+    "perturbationDirection": [
+     1.0
+    ],
+    "predictedStateDerivative": [
+     0.125
+    ],
+    "predictedTimeDerivative": 1.0,
+    "resetJacobian": [
+     [
+      0.0
+     ]
+    ],
+    "runs": [
+     {
+      "eventTimeDerivativeError": 0.0007325410697418971,
+      "observedCommonTimeDerivative": [
+       0.12508870253426518
+      ],
+      "observedTimeDerivative": 1.0007325410697419,
+      "perturbationBits": 12,
+      "saltationDerivativeError": 8.870253426517947e-05
+     },
+     {
+      "eventTimeDerivativeError": 4.577683284523466e-05,
+      "observedCommonTimeDerivative": [
+       0.1250055432742547
+      ],
+      "observedTimeDerivative": 1.0000457768328452,
+      "perturbationBits": 16,
+      "saltationDerivativeError": 5.543274254690683e-06
+     },
+     {
+      "eventTimeDerivativeError": 2.861024768207286e-06,
+      "observedCommonTimeDerivative": [
+       0.12500034645216296
+      ],
+      "observedTimeDerivative": 1.0000028610247682,
+      "perturbationBits": 20,
+      "saltationDerivativeError": 3.4645216295791844e-07
+     },
+     {
+      "eventTimeDerivativeError": 1.7881394143159902e-07,
+      "observedCommonTimeDerivative": [
+       0.1250000216532505
+      ],
+      "observedTimeDerivative": 1.0000001788139414,
+      "perturbationBits": 24,
+      "saltationDerivativeError": 2.1653250505126952e-08
+     },
+     {
+      "eventTimeDerivativeError": 1.1175870923141318e-08,
+      "observedCommonTimeDerivative": [
+       0.12500000135332812
+      ],
+      "observedTimeDerivative": 1.000000011175871,
+      "perturbationBits": 28,
+      "saltationDerivativeError": 1.3533281187588873e-09
+     }
+    ],
+    "saltation": [
+     [
+      0.125
+     ]
+    ]
+   }
+  },
+  "driven-hysteretic-thermostat": {
+   "heat-start": {
+    "guardSlope": -0.6785610976230162,
+    "perturbationDirection": [
+     1.0
+    ],
+    "predictedStateDerivative": [
+     -3.0877866078317737
+    ],
+    "predictedTimeDerivative": 1.4737066470550357,
+    "resetJacobian": [
+     [
+      0.0
+     ]
+    ],
+    "runs": [
+     {
+      "eventTimeDerivativeError": 0.00018049157838083006,
+      "observedCommonTimeDerivative": [
+       -3.0879804125169317
+      ],
+      "observedTimeDerivative": 1.4735261554766548,
+      "perturbationBits": 12,
+      "saltationDerivativeError": 0.00019380468515805342
+     },
+     {
+      "eventTimeDerivativeError": 1.1282459767200582e-05,
+      "observedCommonTimeDerivative": [
+       -3.0877987210615814
+      ],
+      "observedTimeDerivative": 1.4736953645952684,
+      "perturbationBits": 16,
+      "saltationDerivativeError": 1.211322980784224e-05
+     },
+     {
+      "eventTimeDerivativeError": 7.05160518411775e-07,
+      "observedCommonTimeDerivative": [
+       -3.087787364910344
+      ],
+      "observedTimeDerivative": 1.4737059418945173,
+      "perturbationBits": 20,
+      "saltationDerivativeError": 7.570785701228568e-07
+     },
+     {
+      "eventTimeDerivativeError": 4.407255889698528e-08,
+      "observedCommonTimeDerivative": [
+       -3.087786655149191
+      ],
+      "observedTimeDerivative": 1.4737066029824768,
+      "perturbationBits": 24,
+      "saltationDerivativeError": 4.7317417301204364e-08
+     },
+     {
+      "eventTimeDerivativeError": 2.7545350345626284e-09,
+      "observedCommonTimeDerivative": [
+       -3.087786610789112
+      ],
+      "observedTimeDerivative": 1.4737066443005007,
+      "perturbationBits": 28,
+      "saltationDerivativeError": 2.9573386073742114e-09
+     }
+    ],
+    "saltation": [
+     [
+      -3.0877866078317737
+     ]
+    ]
+   },
+   "heat-stop": {
+    "guardSlope": -1.0344793067420557,
+    "perturbationDirection": [
+     1.0
+    ],
+    "predictedStateDerivative": [
+     -1.4250072575990451
+    ],
+    "predictedTimeDerivative": -0.9666698922662422,
+    "resetJacobian": [
+     [
+      0.0
+     ]
+    ],
+    "runs": [
+     {
+      "eventTimeDerivativeError": 0.00012098057715423453,
+      "observedCommonTimeDerivative": [
+       -1.4250648085665394
+      ],
+      "observedTimeDerivative": -0.9667908728433965,
+      "perturbationBits": 12,
+      "saltationDerivativeError": 5.7550967494312736e-05
+     },
+     {
+      "eventTimeDerivativeError": 7.560101424757628e-06,
+      "observedCommonTimeDerivative": [
+       -1.4250108541603639
+      ],
+      "observedTimeDerivative": -0.966677452367667,
+      "perturbationBits": 16,
+      "saltationDerivativeError": 3.596561318956211e-06
+     },
+     {
+      "eventTimeDerivativeError": 4.725017123856285e-07,
+      "observedCommonTimeDerivative": [
+       -1.4250074823826662
+      ],
+      "observedTimeDerivative": -0.9666703647679546,
+      "perturbationBits": 20,
+      "saltationDerivativeError": 2.2478362112621782e-07
+     },
+     {
+      "eventTimeDerivativeError": 2.953133895141608e-08,
+      "observedCommonTimeDerivative": [
+       -1.4250072716480155
+      ],
+      "observedTimeDerivative": -0.9666699217975812,
+      "perturbationBits": 24,
+      "saltationDerivativeError": 1.4048970612204029e-08
+     },
+     {
+      "eventTimeDerivativeError": 1.8457086138671281e-09,
+      "observedCommonTimeDerivative": [
+       -1.4250072584771056
+      ],
+      "observedTimeDerivative": -0.9666698941119508,
+      "perturbationBits": 28,
+      "saltationDerivativeError": 8.780606409651684e-10
+     }
+    ],
+    "saltation": [
+     [
+      -1.4250072575990451
+     ]
+    ]
+   }
+  },
+  "spring-block-stick-slip": {
+   "reattach": {
+    "guardSlope": -1.0,
+    "perturbationDirection": [
+     0.3333333333333333,
+     1.0
+    ],
+    "predictedStateDerivative": [
+     0.3333333333333333,
+     0.0
+    ],
+    "predictedTimeDerivative": 1.0,
+    "resetJacobian": [
+     [
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0
+     ]
+    ],
+    "runs": [
+     {
+      "eventTimeDerivativeError": 4.067685572567009e-05,
+      "observedCommonTimeDerivative": [
+       0.33345540364421633,
+       0.0
+      ],
+      "observedTimeDerivative": 1.0000406768557257,
+      "perturbationBits": 12,
+      "saltationDerivativeError": 0.00012207031088297582
+     },
+     {
+      "eventTimeDerivativeError": 2.54307976954993e-06,
+      "observedCommonTimeDerivative": [
+       0.3333409627278642,
+       0.0
+      ],
+      "observedTimeDerivative": 1.0000025430797697,
+      "perturbationBits": 16,
+      "saltationDerivativeError": 7.629394530855252e-06
+     },
+     {
+      "eventTimeDerivativeError": 1.5894551729093125e-07,
+      "observedCommonTimeDerivative": [
+       0.3333338101704915,
+       0.0
+      ],
+      "observedTimeDerivative": 1.0000001589455172,
+      "perturbationBits": 20,
+      "saltationDerivativeError": 4.7683715820302865e-07
+     },
+     {
+      "eventTimeDerivativeError": 9.934106673073133e-09,
+      "observedCommonTimeDerivative": [
+       0.3333333631356557,
+       0.0
+      ],
+      "observedTimeDerivative": 1.0000000099341066,
+      "perturbationBits": 24,
+      "saltationDerivativeError": 2.980232238769529e-08
+     },
+     {
+      "eventTimeDerivativeError": 6.208817133263661e-10,
+      "observedCommonTimeDerivative": [
+       0.33333333519597846,
+       0.0
+      ],
+      "observedTimeDerivative": 1.0000000006208818,
+      "perturbationBits": 28,
+      "saltationDerivativeError": 1.862645149230957e-09
+     }
+    ],
+    "saltation": [
+     [
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0
+     ]
+    ]
+   },
+   "release": {
+    "guardSlope": -1.0,
+    "perturbationDirection": [
+     1.0,
+     0.0
+    ],
+    "predictedStateDerivative": [
+     1.0,
+     -1.0
+    ],
+    "predictedTimeDerivative": 1.0,
+    "resetJacobian": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0
+     ]
+    ],
+    "runs": [
+     {
+      "eventTimeDerivativeError": 1.105429575052089e-75,
+      "observedCommonTimeDerivative": [
+       1.0001220603777863,
+       -0.9998779197539989
+      ],
+      "observedTimeDerivative": 1.0,
+      "perturbationBits": 12,
+      "saltationDerivativeError": 0.00012208024600110317
+     },
+     {
+      "eventTimeDerivativeError": 1.7686873200833423e-74,
+      "observedCommonTimeDerivative": [
+       1.000007629355726,
+       -0.9999923705666638
+      ],
+      "observedTimeDerivative": 1.0,
+      "perturbationBits": 16,
+      "saltationDerivativeError": 7.629433336209246e-06
+     },
+     {
+      "eventTimeDerivativeError": 2.8298997121333476e-73,
+      "observedCommonTimeDerivative": [
+       1.0000004768370065,
+       -0.9999995231626903
+      ],
+      "observedTimeDerivative": 1.0,
+      "perturbationBits": 20,
+      "saltationDerivativeError": 4.768373097855392e-07
+     },
+     {
+      "eventTimeDerivativeError": 4.527839539413356e-72,
+      "observedCommonTimeDerivative": [
+       1.0000000298023217,
+       -0.9999999701976771
+      ],
+      "observedTimeDerivative": 1.0,
+      "perturbationBits": 24,
+      "saltationDerivativeError": 2.980232297981425e-08
+     },
+     {
+      "eventTimeDerivativeError": 7.24454326306137e-71,
+      "observedCommonTimeDerivative": [
+       1.0000000018626451,
+       -0.9999999981373549
+      ],
+      "observedTimeDerivative": 1.0,
+      "perturbationBits": 28,
+      "saltationDerivativeError": 1.8626451515439215e-09
+     }
+    ],
+    "saltation": [
+     [
+      1.0,
+      0.0
+     ],
+     [
+      -1.0,
+      0.0
+     ]
+    ]
+   }
+  }
+ }
+}

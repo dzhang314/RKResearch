@@ -1,0 +1,3 @@
+Arbitrary triangular support and degree-five mask identities: exact.
+Mask polynomial integral, two-node recovery, and square constraints: exact.
+Non-C2, exact-order-five rational D1 tableaus: 18; rooted-tree weights: 666.

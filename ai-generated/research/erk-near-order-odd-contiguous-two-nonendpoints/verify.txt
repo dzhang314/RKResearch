@@ -1,0 +1,2 @@
+Both Gauss compatibility resultants verified
+Balanced nonzero tail projection and all support/moment identities verified

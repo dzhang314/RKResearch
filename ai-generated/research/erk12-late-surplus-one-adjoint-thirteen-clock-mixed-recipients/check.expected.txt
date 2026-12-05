@@ -1,0 +1,4 @@
+One-clean scale-free quartic: exact determinant and zero real roots.
+105 fixed mixed/donor cases: projective quadratic leading coefficients nonzero.
+525 first-clean half checks and 2,625 second-clean resultants nonzero.
+60,000 original three-dirty-row determinants: all nonzero with each denominator checked.

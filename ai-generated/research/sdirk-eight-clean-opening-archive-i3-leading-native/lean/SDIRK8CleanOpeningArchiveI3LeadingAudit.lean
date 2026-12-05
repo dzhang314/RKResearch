@@ -1,0 +1,11 @@
+module
+
+import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveI3Leading
+
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.incidence_det_read
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_clean_polynomial_minor_last_eq_rawI3
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_raw_I3_map
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_raw_opposite_I3_top
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_raw_opposite_I3_map
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.leading_archive_raw_I3_map
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.leading_archive_raw_I3_eval

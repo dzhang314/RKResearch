@@ -1,0 +1,147 @@
+{
+  "crossNewCollisions": {},
+  "newConservativeTotal": 244,
+  "newSupportTemplates": 10,
+  "previousCensus": 234,
+  "rows": [
+    {
+      "coordinateReplay": true,
+      "degree": 5,
+      "domain": "computational-math",
+      "id": "overdetermined-gauss-newton-flow",
+      "kind": "rational",
+      "oldCollisions": [],
+      "rule": "canonical permutation",
+      "signature": "a6528ede4471609e4e51f6e5",
+      "subtype": "least-squares-normal-equations",
+      "why": "Rectangular nonlinear residual and state-dependent normal metric; differs from square continuous Newton root finding and plain gradient flow."
+    },
+    {
+      "coordinateReplay": true,
+      "degree": 3,
+      "domain": "computational-math",
+      "id": "primal-dual-constraint-flow",
+      "kind": "polynomial",
+      "oldCollisions": [],
+      "rule": "canonical permutation",
+      "signature": "e9d37bc639d2350f22240cd5",
+      "subtype": "saddle-dynamics",
+      "why": "Coupled descent/ascent in a primal nonlinear constraint and its multiplier; not unconstrained gradient, root finding, or projection onto a fixed manifold."
+    },
+    {
+      "domain": "computational-math",
+      "id": "graph-log-mean-transport",
+      "kind": "unclassified",
+      "reason": "outside arithmetic grammar",
+      "subtype": "discrete-transport-metric",
+      "why": "State-dependent pair mobility in the logarithmic-mean transport geometry; quadratic potential does not reduce to the earlier linear Markov or local Fisher\u2013Rao gradient flows."
+    },
+    {
+      "coordinateReplay": true,
+      "domain": "computational-math",
+      "id": "continuous-qr-log-growth",
+      "kind": "analytic",
+      "numericAudit": 5.886182679976285e-66,
+      "oldCollisions": [],
+      "signature": "c1f73f4e8f639f086226147b",
+      "subtype": "matrix-factorization-on-frame",
+      "why": "Nonlinear orthogonal-frame evolution with accumulated triangular growth rates; unlike evolving the original linear system, eigenvector gradient, or matrix square-root flow."
+    },
+    {
+      "coordinateReplay": true,
+      "domain": "mechanics-materials",
+      "id": "bouc-wen-positive-loading",
+      "kind": "analytic",
+      "numericAudit": 1.2266037215309403e-64,
+      "oldCollisions": [],
+      "signature": "0daa636fd5b58b9e74946799",
+      "subtype": "hysteretic-memory",
+      "why": "Phenomenological restoring-force memory with rate-dependent saturation of internal displacement; unlike prior friction bristle or polarization relaxation."
+    },
+    {
+      "coordinateReplay": true,
+      "degree": 2,
+      "domain": "mechanics-materials",
+      "id": "giesekus-tensor-shear",
+      "kind": "polynomial",
+      "oldCollisions": [],
+      "rule": "canonical permutation",
+      "signature": "c2067e1bf306a44b917bc165",
+      "subtype": "tensor-constitutive-relaxation",
+      "why": "Quadratic tensor mobility and relaxation; same broad viscoelastic application as FENE-P but a distinct constitutive equation, not a parameter variant."
+    },
+    {
+      "coordinateReplay": true,
+      "degree": 2,
+      "domain": "continuum",
+      "id": "homogeneous-k-epsilon",
+      "kind": "rational",
+      "oldCollisions": [],
+      "rule": "canonical permutation",
+      "signature": "7d30c58061611cc339066e8b",
+      "subtype": "two-scale-closure",
+      "why": "Homogeneous positive two-scale closure balancing production and dissipation; not a single relaxation constant or discretized velocity equation."
+    },
+    {
+      "coordinateReplay": true,
+      "degree": 4,
+      "domain": "continuum",
+      "id": "shallow-water-periodic-pressure",
+      "kind": "rational",
+      "oldCollisions": [],
+      "rule": "canonical permutation",
+      "signature": "b5a57624757b7e0c8ead67c9",
+      "subtype": "coupled-pressure-conservation",
+      "why": "Nonlinear depth/momentum pressure flux coupling in a conservative semidiscrete system; unlike scalar Burgers, passive transport, or hillslope reservoir equations."
+    },
+    {
+      "domain": "cosmology",
+      "id": "flrw-exponential-scalar-field",
+      "kind": "unclassified",
+      "reason": "algebraic or noninteger state power",
+      "subtype": "self-consistent-cosmological-expansion",
+      "why": "Scalar kinetic/potential and fluid density determine an expanding rate via the Friedmann constraint; unlike equilibrium TOV radius ODE."
+    },
+    {
+      "coordinateReplay": true,
+      "degree": 3,
+      "domain": "continuum",
+      "id": "cattaneo-thermal-flux-memory",
+      "kind": "polynomial",
+      "oldCollisions": [],
+      "rule": "canonical permutation",
+      "signature": "00a0ff5981f6b4f195ef9087",
+      "subtype": "hyperbolic-flux-relaxation",
+      "why": "Dynamic heat flux is a separate relaxation variable, giving temperature/flux storage; differs structurally from Fourier diffusion and the earlier log-state treatment of heat."
+    },
+    {
+      "coordinateReplay": true,
+      "degree": 4,
+      "domain": "economics",
+      "id": "isoelastic-cournot-adjustment",
+      "kind": "rational",
+      "oldCollisions": [],
+      "rule": "canonical permutation",
+      "signature": "a313657b3baca6b782f12201",
+      "subtype": "reciprocal-aggregate-marginal-feedback",
+      "why": "Reciprocal aggregate demand and heterogeneous marginal-cost adjustment; not linear-demand LV, Kaldor investment, or Ramsey growth."
+    },
+    {
+      "coordinateReplay": true,
+      "degree": 6,
+      "domain": "network-dynamics",
+      "id": "normalized-nonlinear-alignment",
+      "kind": "rational",
+      "oldCollisions": [],
+      "rule": "canonical permutation",
+      "signature": "8a3b18cfe86972017983e6d0",
+      "subtype": "row-normalized-state-dependent-interactions",
+      "why": "State-dependent asymmetric row normalization of symmetric pair interactions; unlike fixed-weight Markov exchange or phase-sine Kuramoto coupling."
+    }
+  ],
+  "testedFormulations": 12,
+  "unclassified": [
+    "graph-log-mean-transport",
+    "flrw-exponential-scalar-field"
+  ]
+}

@@ -1,0 +1,19 @@
+Heun 4 -1/2 3-step states 4 variance 1503/4194304
+Heun 4 -1 3-step states 1 variance 0
+Heun 4 -2 3-step states 1 variance 0
+Heun 6 -1/2 3-step states 3 variance 79/4194304
+Heun 6 -1 3-step states 1 variance 0
+Heun 6 -2 3-step states 1 variance 0
+Midpoint 4 -1/2 3-step states 4 variance 1503/4194304
+Midpoint 4 -1 3-step states 1 variance 0
+Midpoint 4 -2 3-step states 1 variance 0
+Midpoint 6 -1/2 3-step states 3 variance 79/4194304
+Midpoint 6 -1 3-step states 1 variance 0
+Midpoint 6 -2 3-step states 1 variance 0
+RK2 a=0.1 4 -1/2 3-step states 7 variance 3962924484088935/288230376151711744
+RK2 a=0.1 4 -1 3-step states 7 variance 1324932164199/70368744177664
+RK2 a=0.1 4 -2 3-step states 11 variance 4538489895/17179869184
+RK2 a=0.1 6 -1/2 3-step states 6 variance 738928264757898727/1180591620717411303424
+RK2 a=0.1 6 -1 3-step states 7 variance 25250683786727/288230376151711744
+RK2 a=0.1 6 -2 3-step states 9 variance 736351128295/70368744177664
+Exact global stochastic expectation and variance bounds passed for 54 step distributions.

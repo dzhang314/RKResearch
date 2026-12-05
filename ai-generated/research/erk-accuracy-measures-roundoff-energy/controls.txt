@@ -1,0 +1,12 @@
+dot permutation q 8 k 10 same sumB 2049 good expected energy 0 bad expected energy 298898.74898615427
+dot permutation q 8 k 18 same sumB 524289 good expected energy 0 bad expected energy 93229759.7404555
+dot permutation q 8 k 38 same sumB 549755813889 good expected energy 0 bad expected energy 97827207960807.86
+midpoint q 7 z -1/2 SR 0.18898216833778886 relative envelope 0.5625
+midpoint q 7 z -1/8 SR 0.31298222606985987 relative envelope 0.87890625
+midpoint q 7 z -1/32 SR 0.3171910784857258 relative envelope 0.968994140625
+midpoint q 7 z -1/128 SR 0.43925618888340334 relative envelope 0.9922027587890625
+midpoint q 7 z -1/512 SR 0.15668904722085084 relative envelope 0.9980478286743164
+midpoint q 7 z -1/2048 SR 0.04210194930521271 relative envelope 0.9995117783546448
+midpoint q 7 z -1/8192 SR 0.010708592795053177 relative envelope 0.9998779334127903
+midpoint q 7 z -1/32768 SR 0.0026885922905601693 relative envelope 0.9999694826547056
+midpoint z=-1: exact stochastic arithmetic for every enumerated q-bit mantissa at q=4,8,12, despite positive relative-noise envelope 1/4

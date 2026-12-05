@@ -1,0 +1,32 @@
+MC cells 384 draws 196608 max paired standardized MSE vs martingale estimator 3.4978751880474164 max standardized bias 2.719247138722406
+bound ratios minimum/median/maximum 0.0 0.331487431603871 0.36892222655507617 positive bound but zero SR 12
+p 2 all 5 pairs 152 separated 144
+  all {'outputEnergy': 0.975, 'smallStepEnergy': 0.975, 'circleEnergy': 0.975, 'negativeIntervalEnergy': 0.975, 'bNorm2Energy': 0.869, 'dotMajorant': 0.975, 'sumBSquare': 0.869, 'pointwiseRelative': 0.975, 'roundedPointwise': 0.975, 'finiteBound': 0.975}
+  separated {'outputEnergy': 1.0, 'smallStepEnergy': 1.0, 'circleEnergy': 1.0, 'negativeIntervalEnergy': 1.0, 'bNorm2Energy': 0.889, 'dotMajorant': 1.0, 'sumBSquare': 0.889, 'pointwiseRelative': 1.0, 'roundedPointwise': 1.0, 'finiteBound': 1.0}
+p 2 ordinary 2 pairs 8 separated 0
+  all {'outputEnergy': 0.5, 'smallStepEnergy': 0.5, 'circleEnergy': 0.5, 'negativeIntervalEnergy': 0.5, 'bNorm2Energy': 0.5, 'dotMajorant': 0.5, 'sumBSquare': 0.5, 'pointwiseRelative': 0.5, 'roundedPointwise': 0.5, 'finiteBound': 0.5}
+  separated {}
+p 4 all 2 pairs 16 separated 4
+  all {'outputEnergy': 0.75, 'smallStepEnergy': 0.75, 'circleEnergy': 0.75, 'negativeIntervalEnergy': 0.75, 'bNorm2Energy': 0.75, 'dotMajorant': 0.75, 'sumBSquare': 0.5, 'pointwiseRelative': 0.75, 'roundedPointwise': 0.75, 'finiteBound': 0.75}
+  separated {'outputEnergy': 1.0, 'smallStepEnergy': 1.0, 'circleEnergy': 1.0, 'negativeIntervalEnergy': 1.0, 'bNorm2Energy': 1.0, 'dotMajorant': 1.0, 'sumBSquare': 0.5, 'pointwiseRelative': 1.0, 'roundedPointwise': 1.0, 'finiteBound': 1.0}
+p 4 ordinary 2 pairs 16 separated 4
+  all {'outputEnergy': 0.75, 'smallStepEnergy': 0.75, 'circleEnergy': 0.75, 'negativeIntervalEnergy': 0.75, 'bNorm2Energy': 0.75, 'dotMajorant': 0.75, 'sumBSquare': 0.5, 'pointwiseRelative': 0.75, 'roundedPointwise': 0.75, 'finiteBound': 0.75}
+  separated {'outputEnergy': 1.0, 'smallStepEnergy': 1.0, 'circleEnergy': 1.0, 'negativeIntervalEnergy': 1.0, 'bNorm2Energy': 1.0, 'dotMajorant': 1.0, 'sumBSquare': 0.5, 'pointwiseRelative': 1.0, 'roundedPointwise': 1.0, 'finiteBound': 1.0}
+p 5 all 9 pairs 576 separated 552
+  all {'outputEnergy': 0.67, 'smallStepEnergy': 0.698, 'circleEnergy': 0.927, 'negativeIntervalEnergy': 0.927, 'bNorm2Energy': 0.67, 'dotMajorant': 0.67, 'sumBSquare': 0.712, 'pointwiseRelative': 0.997, 'roundedPointwise': 0.997, 'finiteBound': 0.997}
+  separated {'outputEnergy': 0.668, 'smallStepEnergy': 0.697, 'circleEnergy': 0.94, 'negativeIntervalEnergy': 0.94, 'bNorm2Energy': 0.683, 'dotMajorant': 0.668, 'sumBSquare': 0.717, 'pointwiseRelative': 0.998, 'roundedPointwise': 0.998, 'finiteBound': 0.998}
+p 5 ordinary 7 pairs 320 separated 307
+  all {'outputEnergy': 0.9, 'smallStepEnergy': 0.9, 'circleEnergy': 0.95, 'negativeIntervalEnergy': 0.95, 'bNorm2Energy': 0.725, 'dotMajorant': 0.9, 'sumBSquare': 0.8, 'pointwiseRelative': 1.0, 'roundedPointwise': 1.0, 'finiteBound': 1.0}
+  separated {'outputEnergy': 0.897, 'smallStepEnergy': 0.897, 'circleEnergy': 0.947, 'negativeIntervalEnergy': 0.947, 'bNorm2Energy': 0.747, 'dotMajorant': 0.897, 'sumBSquare': 0.809, 'pointwiseRelative': 1.0, 'roundedPointwise': 1.0, 'finiteBound': 1.0}
+p 6 all 5 pairs 160 separated 157
+  all {'outputEnergy': 0.869, 'smallStepEnergy': 0.869, 'circleEnergy': 0.869, 'negativeIntervalEnergy': 0.869, 'bNorm2Energy': 0.869, 'dotMajorant': 0.869, 'sumBSquare': 0.681, 'pointwiseRelative': 0.994, 'roundedPointwise': 0.994, 'finiteBound': 0.994}
+  separated {'outputEnergy': 0.875, 'smallStepEnergy': 0.875, 'circleEnergy': 0.873, 'negativeIntervalEnergy': 0.875, 'bNorm2Energy': 0.875, 'dotMajorant': 0.875, 'sumBSquare': 0.692, 'pointwiseRelative': 1.0, 'roundedPointwise': 1.0, 'finiteBound': 1.0}
+p 6 ordinary 5 pairs 160 separated 157
+  all {'outputEnergy': 0.869, 'smallStepEnergy': 0.869, 'circleEnergy': 0.869, 'negativeIntervalEnergy': 0.869, 'bNorm2Energy': 0.869, 'dotMajorant': 0.869, 'sumBSquare': 0.681, 'pointwiseRelative': 0.994, 'roundedPointwise': 0.994, 'finiteBound': 0.994}
+  separated {'outputEnergy': 0.875, 'smallStepEnergy': 0.875, 'circleEnergy': 0.873, 'negativeIntervalEnergy': 0.875, 'bNorm2Energy': 0.875, 'dotMajorant': 0.875, 'sumBSquare': 0.692, 'pointwiseRelative': 1.0, 'roundedPointwise': 1.0, 'finiteBound': 1.0}
+p 8 all 2 pairs 16 separated 15
+  all {'outputEnergy': 1.0, 'smallStepEnergy': 1.0, 'circleEnergy': 1.0, 'negativeIntervalEnergy': 1.0, 'bNorm2Energy': 1.0, 'dotMajorant': 1.0, 'sumBSquare': 0.5, 'pointwiseRelative': 1.0, 'roundedPointwise': 1.0, 'finiteBound': 1.0}
+  separated {'outputEnergy': 1.0, 'smallStepEnergy': 1.0, 'circleEnergy': 1.0, 'negativeIntervalEnergy': 1.0, 'bNorm2Energy': 1.0, 'dotMajorant': 1.0, 'sumBSquare': 0.5, 'pointwiseRelative': 1.0, 'roundedPointwise': 1.0, 'finiteBound': 1.0}
+p 8 ordinary 2 pairs 16 separated 15
+  all {'outputEnergy': 1.0, 'smallStepEnergy': 1.0, 'circleEnergy': 1.0, 'negativeIntervalEnergy': 1.0, 'bNorm2Energy': 1.0, 'dotMajorant': 1.0, 'sumBSquare': 0.5, 'pointwiseRelative': 1.0, 'roundedPointwise': 1.0, 'finiteBound': 1.0}
+  separated {'outputEnergy': 1.0, 'smallStepEnergy': 1.0, 'circleEnergy': 1.0, 'negativeIntervalEnergy': 1.0, 'bNorm2Energy': 1.0, 'dotMajorant': 1.0, 'sumBSquare': 0.5, 'pointwiseRelative': 1.0, 'roundedPointwise': 1.0, 'finiteBound': 1.0}

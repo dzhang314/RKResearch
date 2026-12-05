@@ -1,0 +1,16 @@
+997aee20f7d781bfe36b2b00510a1b05224a563158676b00f92b4c613352a400  ../erk4-lexminimax/exact_norms.py
+c6293d219b08203082a5b9a6d718557522cc09b05907eb23171fe8204fabed35  ../../rk-accuracy-factors-lane/order4-conventional-optima/exact_certificate.py
+411d384f99e6832558f7d77ff51c178785d455b34e0b273048ee012026cfdc08  ../../rk-accuracy-benchmark-lane/trajectory.py
+7d215274f8c0dad350eb6ee626d4ad97ba82df8cf887f4a555d9ac07bc4400fb  ../../rk-accuracy-benchmark-lane/problems.py
+651b44eab73642fc5a0d01c757953a93a1708c6fc51b09cb9bbcf494f7ae159c  ../../rk-accuracy-benchmark-lane/tables.py
+24e8aad4618df339d7dceecf5caffb306b2eff0bd54cf0c108e16de6d1f42cfb  ../../rk-accuracy-benchmark-lane/reference-checks.json
+5daee92f96a4e55a10babb9c75d74dcfa2b78555e847e2977c7f3074bddff3ee  ../../rk-accuracy-benchmark-lane/cases.json
+1b7c1d6c4ea9da486ea019ee68e485fc0dcdb665e7b495c3132a8f7ff17c1fc4  ../../rk-accuracy-benchmark-lane/structure_atlas/catalog.json
+e529a0a85392a406adaec16923f886cc41652006749864d5ba08a100d52a8720  ../../rk-accuracy-benchmark-lane/structure_atlas/states.json
+74e0ed2a0e377a86f84ab7829f44b94aa92430cf036cf243ad9ec1ac0c916256  ../../rk-accuracy-benchmark-lane/structure_atlas/local.py
+a196bdf718d5507e18cb795049c6d9439c19cc0c5f0624cdf60595f02c00af70  ../../rk-accuracy-benchmark-lane/structure_atlas/jet.py
+88662fd69d123a04da3be10de741db63fe5a633c50e02d88a26b621840d1ef29  ../coverage/multijet.py
+2e54975d2200a6e69a5c6f01b66254fb142823e37e9384f09d03fb4b7fb82c14  ../coverage/path_coverage.py
+c5ff68e61af1c7afdd3b4c0b8caa2f566215ca1be4aedb1b11e2cb4fa1696c0d  ../finite-step/hierarchy.py
+c6a53948beb86afdafd38cc49af4c93bd07c102b6191ee4ad44a5a3fca8c069a  ../finite-step/jet_fingerprint.py
+2a5a19eeabdacd30b3188a2887904e262ed2d9c2e5e7543d73a8c6cf88543795  ../global-geometry/global_jet.py

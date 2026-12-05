@@ -1,0 +1,12 @@
+grade 5 trees 9 off-diagonal nonzero 8
+ d 1 exact rank 5 largest diagonal 2520.0
+ d 2 exact rank 9 largest diagonal 576.0
+ d 3 exact rank 9 largest diagonal 280.0
+ d 4 exact rank 9 largest diagonal 180.0
+ d 8 exact rank 9 largest diagonal 78.75
+grade 6 trees 20 off-diagonal nonzero 33
+ d 1 exact rank 7 largest diagonal 113400.0
+ d 2 exact rank 20 largest diagonal 14400.0
+ d 3 exact rank 20 largest diagonal 5133.333333333333
+ d 4 exact rank 20 largest diagonal 2700.0
+ d 8 exact rank 20 largest diagonal 787.5

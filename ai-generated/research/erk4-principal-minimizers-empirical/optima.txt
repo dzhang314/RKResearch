@@ -1,0 +1,9 @@
+exact gradient enclosure <2^-500 for relative L2 (existing exact H-I certificate) stationary point
+Conventional L2 exact quantitative H-I certificates (1, 1, 0) (1, 1, 0)
+exact gradient enclosure <2^-500 for conventional L2 stationary point
+relative-lex c2,c3 0.35868678180228303 0.6345598564255149 all 8 conditions exact, coefficients interval width<2^-480 and rounding certified at 11/24/53/192/256/352/384 bits
+relative-L1 c2,c3 0.3995229147526347 0.6 all 8 conditions exact, coefficients interval width<2^-480 and rounding certified at 11/24/53/192/256/352/384 bits
+relative-L2 c2,c3 0.3769265557839361 0.5911475664616956 all 8 conditions exact, coefficients interval width<2^-480 and rounding certified at 11/24/53/192/256/352/384 bits
+conventional-lex c2,c3 0.3500959666786587 0.5838668228628925 all 8 conditions exact, coefficients interval width<2^-480 and rounding certified at 11/24/53/192/256/352/384 bits
+conventional-L1 c2,c3 0.3716151060107752 0.6 all 8 conditions exact, coefficients interval width<2^-480 and rounding certified at 11/24/53/192/256/352/384 bits
+conventional-L2 c2,c3 0.35773938590375365 0.5914895537943627 all 8 conditions exact, coefficients interval width<2^-480 and rounding certified at 11/24/53/192/256/352/384 bits

@@ -1,0 +1,114 @@
+ERK4 models 48 states 96 zero principal frames 0 noninformative ties 2 domains 12
+family leverage {'classical': np.float64(7.980236), 'conventional-L1': np.float64(2.961657), 'conventional-L2': np.float64(2.450999), 'conventional-lex': np.float64(6.628767), 'relative-L1': np.float64(7.291269), 'relative-L2': np.float64(3.719071), 'relative-lex': np.float64(2.143889), 'three-eighths': np.float64(6.824113)} centered {'classical': np.float64(6.980236), 'conventional-L1': np.float64(1.961657), 'conventional-L2': np.float64(1.450999), 'conventional-lex': np.float64(5.628767), 'relative-L1': np.float64(6.291269), 'relative-L2': np.float64(2.719071), 'relative-lex': np.float64(1.143889), 'three-eighths': np.float64(5.824113)}
+comparison PCA {'secondMoment': {'eigenFractions': [0.6431687556923015, 0.31617763462236, 0.038023692028645015, 0.0024562694111949362, 0.00014565230673352147, 2.6567750578712927e-05, 1.4281881862038635e-06, 0.0], 'participationRatio': 1.9414226153435266, 'cum3': 0.9973700823433065}, 'centeredCovariance': {'eigenFractions': [0.640059690719189, 0.3268756040624304, 0.03040711725429671, 0.0024788845282883876, 0.00015012824529137445, 2.728048834382591e-05, 1.2947021602513177e-06, 3.7826208527823453e-17], 'participationRatio': 1.9325358343796026, 'cum3': 0.9973424120359161}, 'numInformative': 94}
+  div 1 LODO score rank / selection loss / regret
+   relative_max 0.5 1.0 0.26949
+   relative_L1 0.55593 0.93515 0.20463
+   relative_L2 0.56251 0.95249 0.22198
+   conventional_L1 0.55477 0.93386 0.20335
+   conventional_L2 0.55636 0.97609 0.24558
+   recursive_RMS 0.55965 0.97609 0.24558
+   family_leverage 0.53043 0.90061 0.1701
+   centered_leverage 0.53043 0.90061 0.1701
+   relative_trace_mean 0.47057 1.24311 0.5126
+   conventional_trace_mean 0.5581 1.02104 0.29052
+   panel_mean 0.45756 1.03362 0.30311
+   contrast_mean 0.49606 0.96991 0.2394
+   regret_mean 0.50173 0.96337 0.23286
+   rank_mean 0.46987 1.06523 0.33472
+   panel_worst 0.53154 0.93386 0.20335
+   regret_worst 0.54122 0.95464 0.22413
+  div 2 LODO score rank / selection loss / regret
+   relative_max 0.5 1.0 0.27076
+   relative_L1 0.55004 0.9361 0.20686
+   relative_L2 0.55426 0.95354 0.2243
+   conventional_L1 0.54803 0.93447 0.20523
+   conventional_L2 0.54896 0.97406 0.24483
+   recursive_RMS 0.55182 0.97406 0.24483
+   family_leverage 0.53053 0.89744 0.16821
+   centered_leverage 0.53053 0.89744 0.16821
+   relative_trace_mean 0.46852 1.24427 0.51504
+   conventional_trace_mean 0.55488 1.01571 0.28648
+   panel_mean 0.45876 1.02704 0.2978
+   contrast_mean 0.48931 0.97159 0.24235
+   regret_mean 0.49498 0.96508 0.23584
+   rank_mean 0.46269 1.06045 0.33121
+   panel_worst 0.52709 0.93447 0.20523
+   regret_worst 0.53587 0.95562 0.22638
+Full prior panel objective choices {'relative_max': 'classical', 'relative_L1': 'relative-L1', 'relative_L2': 'relative-L2', 'conventional_L1': 'conventional-L1', 'conventional_L2': 'conventional-L2', 'recursive_RMS': 'conventional-L2', 'family_leverage': 'relative-lex', 'centered_leverage': 'relative-lex', 'relative_trace_mean': 'conventional-lex', 'conventional_trace_mean': 'conventional-lex', 'panel_mean': 'relative-lex', 'contrast_mean': 'conventional-L1', 'regret_mean': 'conventional-L1', 'rank_mean': 'relative-L2', 'panel_worst': 'conventional-L1', 'regret_worst': 'relative-L2'}
+ERK5 1/720 models 48 states 96 zero principal frames 2 noninformative ties 0 domains 12
+family leverage {'1/8': np.float64(2.159837), '1/5': np.float64(1.759877), '1/4': np.float64(2.004537), '3/10': np.float64(3.975305), '3/5': np.float64(3.713251), '3/4': np.float64(1.885056), '4/5': np.float64(1.731777), '3/2': np.float64(6.77036)} centered {'1/8': np.float64(1.159837), '1/5': np.float64(0.759877), '1/4': np.float64(1.004537), '3/10': np.float64(2.975305), '3/5': np.float64(2.713251), '3/4': np.float64(0.885056), '4/5': np.float64(0.731777), '3/2': np.float64(5.77036)}
+comparison PCA {'secondMoment': {'eigenFractions': [0.909121608276092, 0.07591187043623246, 0.013099311286344254, 0.0018672100013312199, 3.285871105552298e-17, 4.423235424091384e-18, 1.7097603802738403e-18, 0.0], 'participationRatio': 1.2012880847955507, 'cum3': 0.9981327899986687}, 'centeredCovariance': {'eigenFractions': [0.8321441848130401, 0.12479964269587164, 0.033235869491632486, 0.009820302999455537, 1.9516425451544675e-16, 0.0, 0.0, 0.0], 'participationRatio': 1.4099600436006607, 'cum3': 0.9901796970005442}, 'numInformative': 94}
+  div 1 LODO score rank / selection loss / regret
+   relative_max 0.84739 0.09647 0.05612
+   relative_L1 0.84697 0.20447 0.16413
+   relative_L2 0.84697 0.20447 0.16413
+   conventional_L1 0.84697 0.20447 0.16413
+   conventional_L2 0.84739 0.09647 0.05612
+   recursive_RMS 0.84739 0.09647 0.05612
+   family_leverage 0.51179 0.78075 0.7404
+   centered_leverage 0.51179 0.78075 0.7404
+   relative_trace_mean 0.84441 0.09647 0.05612
+   conventional_trace_mean 0.83677 0.21051 0.17016
+   panel_mean 0.83679 0.09647 0.05612
+   contrast_mean 0.81475 0.09647 0.05612
+   regret_mean 0.81475 0.09647 0.05612
+   rank_mean 0.8474 0.09647 0.05612
+   panel_worst 0.69209 0.09647 0.05612
+   regret_worst 0.69152 0.15375 0.1134
+  div 2 LODO score rank / selection loss / regret
+   relative_max 0.85349 0.08478 0.05162
+   relative_L1 0.85485 0.18989 0.15673
+   relative_L2 0.85485 0.18989 0.15673
+   conventional_L1 0.85485 0.18989 0.15673
+   conventional_L2 0.85349 0.08478 0.05162
+   recursive_RMS 0.85349 0.08478 0.05162
+   family_leverage 0.50574 0.78438 0.75122
+   centered_leverage 0.50574 0.78438 0.75122
+   relative_trace_mean 0.85051 0.08478 0.05162
+   conventional_trace_mean 0.84464 0.19597 0.16282
+   panel_mean 0.84374 0.08478 0.05162
+   contrast_mean 0.82128 0.08478 0.05162
+   regret_mean 0.82128 0.08478 0.05162
+   rank_mean 0.85265 0.08478 0.05162
+   panel_worst 0.69316 0.08478 0.05162
+   regret_worst 0.69089 0.14191 0.10876
+Full prior panel objective choices {'relative_max': '1/4', 'relative_L1': '3/10', 'relative_L2': '3/10', 'conventional_L1': '3/10', 'conventional_L2': '1/4', 'recursive_RMS': '1/4', 'family_leverage': '4/5', 'centered_leverage': '4/5', 'relative_trace_mean': '1/4', 'conventional_trace_mean': '3/10', 'panel_mean': '1/4', 'contrast_mean': '1/4', 'regret_mean': '1/4', 'rank_mean': '1/4', 'panel_worst': '1/4', 'regret_worst': '1/5'}
+ERK5 1/1000 models 48 states 96 zero principal frames 0 noninformative ties 2 domains 12
+family leverage {'1/8': np.float64(2.159837), '1/5': np.float64(1.759877), '1/4': np.float64(2.004537), '3/10': np.float64(3.975305), '3/5': np.float64(3.713251), '3/4': np.float64(1.885056), '4/5': np.float64(1.731777), '3/2': np.float64(6.77036)} centered {'1/8': np.float64(1.159837), '1/5': np.float64(0.759877), '1/4': np.float64(1.004537), '3/10': np.float64(2.975305), '3/5': np.float64(2.713251), '3/4': np.float64(0.885056), '4/5': np.float64(0.731777), '3/2': np.float64(5.77036)}
+comparison PCA {'secondMoment': {'eigenFractions': [0.8662048514660166, 0.09904152657088675, 0.03203573903203805, 0.0027178829310584313, 1.0115825538752725e-16, 4.320767422993529e-17, 1.6148826823048735e-18, 0.0], 'participationRatio': 1.3137950219432706, 'cum3': 0.9972821170689413}, 'centeredCovariance': {'eigenFractions': [0.5822109404918028, 0.3508697494158228, 0.05701449561846999, 0.009904814473904278, 2.0544601288737793e-16, 7.174041688565287e-17, 0.0, 0.0], 'participationRatio': 2.148560412014627, 'cum3': 0.9900951855260955}, 'numInformative': 94}
+  div 1 LODO score rank / selection loss / regret
+   relative_max 0.78881 0.27831 0.15248
+   relative_L1 0.79609 0.26097 0.13514
+   relative_L2 0.79356 0.26097 0.13514
+   conventional_L1 0.79609 0.26097 0.13514
+   conventional_L2 0.79609 0.26097 0.13514
+   recursive_RMS 0.79609 0.26097 0.13514
+   family_leverage 0.50762 0.80923 0.6834
+   centered_leverage 0.50762 0.80923 0.6834
+   relative_trace_mean 0.78865 0.26097 0.13514
+   conventional_trace_mean 0.79356 0.26097 0.13514
+   panel_mean 0.78823 0.26097 0.13514
+   contrast_mean 0.79014 0.26097 0.13514
+   regret_mean 0.78171 0.26097 0.13514
+   rank_mean 0.79058 0.26097 0.13514
+   panel_worst 0.68179 0.26097 0.13514
+   regret_worst 0.53596 0.80923 0.6834
+  div 2 LODO score rank / selection loss / regret
+   relative_max 0.7876 0.28182 0.15504
+   relative_L1 0.79521 0.26323 0.13644
+   relative_L2 0.79309 0.26323 0.13644
+   conventional_L1 0.79521 0.26323 0.13644
+   conventional_L2 0.79521 0.26323 0.13644
+   recursive_RMS 0.79521 0.26323 0.13644
+   family_leverage 0.50525 0.80822 0.68144
+   centered_leverage 0.50525 0.80822 0.68144
+   relative_trace_mean 0.78777 0.26323 0.13644
+   conventional_trace_mean 0.79309 0.26323 0.13644
+   panel_mean 0.78734 0.26323 0.13644
+   contrast_mean 0.78925 0.26323 0.13644
+   regret_mean 0.78082 0.26323 0.13644
+   rank_mean 0.79012 0.26323 0.13644
+   panel_worst 0.68044 0.26323 0.13644
+   regret_worst 0.53865 0.80822 0.68144
+Full prior panel objective choices {'relative_max': '1/4', 'relative_L1': '3/10', 'relative_L2': '3/10', 'conventional_L1': '3/10', 'conventional_L2': '3/10', 'recursive_RMS': '3/10', 'family_leverage': '4/5', 'centered_leverage': '4/5', 'relative_trace_mean': '3/10', 'conventional_trace_mean': '3/10', 'panel_mean': '3/10', 'contrast_mean': '3/10', 'regret_mean': '3/10', 'rank_mean': '3/10', 'panel_worst': '3/10', 'regret_worst': '4/5'}

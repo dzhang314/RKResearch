@@ -1,0 +1,14 @@
+997aee20f7d781bfe36b2b00510a1b05224a563158676b00f92b4c613352a400  ../erk4-lexminimax/exact_norms.py
+03ebf9da804ece26651e5f9e5f1169f01bf8da6d3a004e91e86fa607711cbbe0  ../rk4-optima-empirical/optima.py
+f604e536a7dd82b7ba57cb0d7d9fd550efe2b4d47d57db915197c2ea07d59abe  ../rk4-optima-empirical/tables.json
+6fe8cdf40aa4ce2fe8df2e0c351bb10cc3568dfcb39da98bdb9f003c7b788c68  ../rk4-optima-empirical/local-results.json.gz
+c5ff68e61af1c7afdd3b4c0b8caa2f566215ca1be4aedb1b11e2cb4fa1696c0d  ../finite-step/hierarchy.py
+75365e86152512f97b615b1ac0eb6cafde08f7d883d6336461885b700fc5b8e8  ../coverage/atlas-grams.npz
+651b44eab73642fc5a0d01c757953a93a1708c6fc51b09cb9bbcf494f7ae159c  ../../rk-accuracy-benchmark-lane/tables.py
+a1b0c2ffb4475e49367bdb3ad6acae66217b1556aab14d5f0ed6be3ece188c3b  ../../rk-accuracy-benchmark-lane/published-tableaux.json
+1b7c1d6c4ea9da486ea019ee68e485fc0dcdb665e7b495c3132a8f7ff17c1fc4  ../../rk-accuracy-benchmark-lane/structure_atlas/catalog.json
+e529a0a85392a406adaec16923f886cc41652006749864d5ba08a100d52a8720  ../../rk-accuracy-benchmark-lane/structure_atlas/states.json
+32446208f573231fce96af38d264162e4f2915bf4c77168e65fc486909d411ee  ../../rk-accuracy-benchmark-lane/structure_atlas/matched.py
+55d183a875926b58c2b78b45e4f33fa382f0ce632ebedaec224a6b5927f99b6f  ../../rk-accuracy-benchmark-lane/structure_atlas/matched-individual-errors.json.gz
+74e0ed2a0e377a86f84ab7829f44b94aa92430cf036cf243ad9ec1ac0c916256  ../../rk-accuracy-benchmark-lane/structure_atlas/local.py
+a196bdf718d5507e18cb795049c6d9439c19cc0c5f0624cdf60595f02c00af70  ../../rk-accuracy-benchmark-lane/structure_atlas/jet.py

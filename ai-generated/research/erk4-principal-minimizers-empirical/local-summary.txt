@@ -1,0 +1,156 @@
+Reference checks, max degree/mesh difference 2.3648435034718888e-31 DOP853 agreement 1.9528148234363024e-15 grade5 Taylor contraction gap 9.589355509182986e-15 high precision replay gap 1.7116427052480307e-78
+TRUNC /div 1 models 48 informative 47 omitted cells 0
+  classical geo model/domain 1.0 1.0 median 1.0 better/worse/ties 0 0 48 best 14.0
+  three-eighths geo model/domain 0.88088 0.80304 median 0.98795 better/worse/ties 27 20 1 best 13.0
+  relative-lex geo model/domain 0.8852 0.82207 median 0.98772 better/worse/ties 27 20 1 best 1.0
+  relative-L1 geo model/domain 0.91351 0.87699 median 0.9921 better/worse/ties 28 19 1 best 2.0
+  relative-L2 geo model/domain 0.91484 0.88967 median 0.99236 better/worse/ties 27 20 1 best 0
+  conventional-lex geo model/domain 0.91482 0.89366 median 0.98997 better/worse/ties 25 22 1 best 16.0
+  conventional-L1 geo model/domain 0.90931 0.87916 median 0.98983 better/worse/ties 27 20 1 best 0
+  conventional-L2 geo model/domain 0.91188 0.88768 median 0.99159 better/worse/ties 27 20 1 best 1.0
+TRUNC /div 2 models 48 informative 47 omitted cells 0
+  classical geo model/domain 1.0 1.0 median 1.0 better/worse/ties 0 0 48 best 16.0
+  three-eighths geo model/domain 0.87723 0.79771 median 0.98821 better/worse/ties 25 22 1 best 11.0
+  relative-lex geo model/domain 0.88374 0.81972 median 0.99578 better/worse/ties 27 20 1 best 1.0
+  relative-L1 geo model/domain 0.91354 0.87635 median 0.99792 better/worse/ties 26 21 1 best 2.0
+  relative-L2 geo model/domain 0.91529 0.88887 median 0.99082 better/worse/ties 27 20 1 best 0
+  conventional-lex geo model/domain 0.91517 0.89178 median 0.99158 better/worse/ties 25 22 1 best 16.0
+  conventional-L1 geo model/domain 0.90949 0.87829 median 0.99048 better/worse/ties 27 20 1 best 0
+  conventional-L2 geo model/domain 0.9121 0.88615 median 0.99212 better/worse/ties 27 20 1 best 1.0
+TRUNC /div None models 48 informative 47 omitted cells 0
+  classical geo model/domain 1.0 1.0 median 1.0 better/worse/ties 0 0 48 best 14.0
+  three-eighths geo model/domain 0.87905 0.80037 median 0.98808 better/worse/ties 27 20 1 best 13.0
+  relative-lex geo model/domain 0.88447 0.82089 median 0.99182 better/worse/ties 27 20 1 best 1.0
+  relative-L1 geo model/domain 0.91353 0.87667 median 0.99567 better/worse/ties 28 19 1 best 2.0
+  relative-L2 geo model/domain 0.91507 0.88927 median 0.99159 better/worse/ties 27 20 1 best 0
+  conventional-lex geo model/domain 0.91499 0.89272 median 0.9905 better/worse/ties 25 22 1 best 16.0
+  conventional-L1 geo model/domain 0.9094 0.87872 median 0.99016 better/worse/ties 27 20 1 best 0
+  conventional-L2 geo model/domain 0.91199 0.88692 median 0.99181 better/worse/ties 27 20 1 best 1.0
+PRINCIPAL {'div': 1, 'informativeModels': 47, 'pairs': 2632, 'ties': 56, 'zeroPredictions': 0, 'medianModelMedianAbsoluteLog2PredActual': 0.030938015526534576, 'rankModelDomain': {'relative-lex': [0.5284954407294833, 0.5260669744088111], 'relative-L1': [0.5360942249240122, 0.5296707968901846], 'relative-L2': [0.5452127659574468, 0.5344084062196307], 'conventional-lex': [0.5414133738601824, 0.5348133300939424], 'conventional-L1': [0.5383738601823709, 0.5289824263038548], 'conventional-L2': [0.5429331306990881, 0.5306426141885325], 'principal': [0.9711246200607903, 0.9761297376093294]}}
+PRINCIPAL {'div': 2, 'informativeModels': 47, 'pairs': 2632, 'ties': 56, 'zeroPredictions': 0, 'medianModelMedianAbsoluteLog2PredActual': 0.016601573686083795, 'rankModelDomain': {'relative-lex': [0.5246960486322189, 0.5226757369614512], 'relative-L1': [0.5307750759878419, 0.5251052802073211], 'relative-L2': [0.5330547112462006, 0.5269274376417233], 'conventional-lex': [0.5338145896656535, 0.5302275672173631], 'conventional-L1': [0.5315349544072948, 0.5239310009718173], 'conventional-L2': [0.5322948328267477, 0.5237285390346614], 'principal': [0.986322188449848, 0.9891379170715905]}}
+COEFFICIENT 11 models 48 informative 48 omitted cells 0
+  classical geo model/domain 1.0 1.0 median 1.0 better/worse/ties 0 0 48 best 0
+  three-eighths geo model/domain 0.00015 0.00014 median 0.00016 better/worse/ties 48 0 0 best 48.0
+  relative-lex geo model/domain 0.50803 0.5076 median 0.5049 better/worse/ties 48 0 0 best 0
+  relative-L1 geo model/domain 0.0187 0.01767 median 0.0189 better/worse/ties 48 0 0 best 0
+  relative-L2 geo model/domain 0.4976 0.49775 median 0.4985 better/worse/ties 48 0 0 best 0
+  conventional-lex geo model/domain 0.5127 0.51207 median 0.50741 better/worse/ties 48 0 0 best 0
+  conventional-L1 geo model/domain 0.03667 0.03469 median 0.03746 better/worse/ties 48 0 0 best 0
+  conventional-L2 geo model/domain 0.50984 0.50953 median 0.5057 better/worse/ties 48 0 0 best 0
+INITIAL 11 models 48 informative 48 omitted cells 768
+  classical geo model/domain 1.0 1.0 median 1.0 better/worse/ties 0 0 48 best 48.0
+  three-eighths geo model/domain 1.00025 1.00025 median 1.00024 better/worse/ties 0 48 0 best 0
+  relative-lex geo model/domain 1.00037 1.00037 median 1.00037 better/worse/ties 0 48 0 best 0
+  relative-L1 geo model/domain 1.00025 1.00025 median 1.00025 better/worse/ties 0 48 0 best 0
+  relative-L2 geo model/domain 1.00037 1.00037 median 1.00037 better/worse/ties 0 48 0 best 0
+  conventional-lex geo model/domain 1.00012 1.00012 median 1.00012 better/worse/ties 0 48 0 best 0
+  conventional-L1 geo model/domain 1.00024 1.00024 median 1.00024 better/worse/ties 0 48 0 best 0
+  conventional-L2 geo model/domain 1.00012 1.00012 median 1.00012 better/worse/ties 0 48 0 best 0
+ARITHMETIC 11 models 48 informative 48 omitted cells 0
+  classical geo model/domain 1.0 1.0 median 1.0 better/worse/ties 0 0 48 best 6.0
+  three-eighths geo model/domain 1.04369 1.08343 median 1.03567 better/worse/ties 22 26 0 best 5.0
+  relative-lex geo model/domain 1.06429 1.13712 median 1.05543 better/worse/ties 19 29 0 best 4.0
+  relative-L1 geo model/domain 1.00764 1.05554 median 0.98932 better/worse/ties 24 24 0 best 2.0
+  relative-L2 geo model/domain 0.96161 0.98954 median 0.98125 better/worse/ties 27 21 0 best 9.0
+  conventional-lex geo model/domain 1.04954 1.02192 median 1.04157 better/worse/ties 20 28 0 best 7.0
+  conventional-L1 geo model/domain 1.0096 1.09422 median 1.03158 better/worse/ties 20 28 0 best 5.0
+  conventional-L2 geo model/domain 0.96397 0.96673 median 0.95833 better/worse/ties 29 19 0 best 10.0
+TOTAL 11 models 48 informative 48 omitted cells 0
+  classical geo model/domain 1.0 1.0 median 1.0 better/worse/ties 0 0 48 best 6.0
+  three-eighths geo model/domain 0.90019 0.90835 median 0.86933 better/worse/ties 31 17 0 best 5.0
+  relative-lex geo model/domain 0.95942 0.9498 median 0.94769 better/worse/ties 28 20 0 best 3.0
+  relative-L1 geo model/domain 0.8622 0.85904 median 0.8299 better/worse/ties 31 17 0 best 7.0
+  relative-L2 geo model/domain 0.89641 0.85975 median 0.87467 better/worse/ties 27 21 0 best 12.0
+  conventional-lex geo model/domain 0.94389 0.89389 median 1.00063 better/worse/ties 24 24 0 best 3.5
+  conventional-L1 geo model/domain 0.90481 0.91249 median 0.89962 better/worse/ties 31 17 0 best 5.0
+  conventional-L2 geo model/domain 0.88634 0.86452 median 0.92923 better/worse/ties 31 17 0 best 6.5
+COEFFICIENT 24 models 48 informative 48 omitted cells 0
+  classical geo model/domain 1.0 1.0 median 1.0 better/worse/ties 0 0 48 best 0
+  three-eighths geo model/domain 0.00015 0.00014 median 0.00016 better/worse/ties 48 0 0 best 48.0
+  relative-lex geo model/domain 0.00703 0.00666 median 0.00718 better/worse/ties 48 0 0 best 0
+  relative-L1 geo model/domain 0.00507 0.00477 median 0.005 better/worse/ties 48 0 0 best 0
+  relative-L2 geo model/domain 0.51398 0.51337 median 0.50806 better/worse/ties 48 0 0 best 0
+  conventional-lex geo model/domain 0.48491 0.48527 median 0.49213 better/worse/ties 48 0 0 best 0
+  conventional-L1 geo model/domain 0.50795 0.5076 median 0.50451 better/worse/ties 48 0 0 best 0
+  conventional-L2 geo model/domain 0.00901 0.00852 median 0.00914 better/worse/ties 48 0 0 best 0
+INITIAL 24 models 48 informative 48 omitted cells 768
+  classical geo model/domain 1.0 1.0 median 1.0 better/worse/ties 0 0 48 best 5.0
+  three-eighths geo model/domain 1.0 1.0 median 1.0 better/worse/ties 37 11 0 best 7.0
+  relative-lex geo model/domain 1.0 1.0 median 1.0 better/worse/ties 37 10 1 best 0
+  relative-L1 geo model/domain 1.0 1.0 median 1.0 better/worse/ties 38 10 0 best 0
+  relative-L2 geo model/domain 1.0 1.0 median 1.0 better/worse/ties 40 8 0 best 12.5
+  conventional-lex geo model/domain 1.0 1.0 median 1.0 better/worse/ties 40 8 0 best 23.5
+  conventional-L1 geo model/domain 1.0 1.0 median 1.0 better/worse/ties 38 10 0 best 0
+  conventional-L2 geo model/domain 1.0 1.0 median 1.0 better/worse/ties 39 9 0 best 0
+ARITHMETIC 24 models 48 informative 48 omitted cells 0
+  classical geo model/domain 1.0 1.0 median 1.0 better/worse/ties 0 0 48 best 13.0
+  three-eighths geo model/domain 1.12684 1.08733 median 1.16217 better/worse/ties 17 31 0 best 5.0
+  relative-lex geo model/domain 1.15205 1.10113 median 1.12047 better/worse/ties 17 31 0 best 3.0
+  relative-L1 geo model/domain 1.09747 1.10937 median 1.0607 better/worse/ties 19 29 0 best 5.0
+  relative-L2 geo model/domain 1.02144 1.09345 median 1.03894 better/worse/ties 24 24 0 best 6.0
+  conventional-lex geo model/domain 1.04227 1.00016 median 1.05537 better/worse/ties 19 29 0 best 9.0
+  conventional-L1 geo model/domain 1.07603 1.03365 median 1.19048 better/worse/ties 18 30 0 best 3.0
+  conventional-L2 geo model/domain 1.15339 1.1582 median 1.19867 better/worse/ties 13 35 0 best 4.0
+TOTAL 24 models 48 informative 48 omitted cells 0
+  classical geo model/domain 1.0 1.0 median 1.0 better/worse/ties 0 0 48 best 12.0
+  three-eighths geo model/domain 0.94923 0.87066 median 0.99955 better/worse/ties 24 24 0 best 9.0
+  relative-lex geo model/domain 0.98758 0.90479 median 1.01965 better/worse/ties 21 27 0 best 3.0
+  relative-L1 geo model/domain 1.01771 0.95599 median 1.04121 better/worse/ties 23 25 0 best 4.0
+  relative-L2 geo model/domain 0.97763 0.9589 median 1.05319 better/worse/ties 21 27 0 best 6.0
+  conventional-lex geo model/domain 1.01755 0.96913 median 0.99922 better/worse/ties 24 24 0 best 4.0
+  conventional-L1 geo model/domain 0.9744 0.93122 median 1.00789 better/worse/ties 23 25 0 best 7.0
+  conventional-L2 geo model/domain 1.0108 0.98632 median 0.99839 better/worse/ties 24 24 0 best 3.0
+COEFFICIENT 53 models 48 informative 48 omitted cells 0
+  classical geo model/domain 1.0 1.0 median 1.0 better/worse/ties 0 0 48 best 0
+  three-eighths geo model/domain 0.00015 0.00014 median 0.00016 better/worse/ties 48 0 0 best 48.0
+  relative-lex geo model/domain 0.98138 0.98187 median 0.99021 better/worse/ties 36 12 0 best 0
+  relative-L1 geo model/domain 0.49921 0.4992 median 0.49959 better/worse/ties 48 0 0 best 0
+  relative-L2 geo model/domain 0.47675 0.47728 median 0.48799 better/worse/ties 48 0 0 best 0
+  conventional-lex geo model/domain 0.02621 0.02479 median 0.02685 better/worse/ties 48 0 0 best 0
+  conventional-L1 geo model/domain 0.51181 0.51135 median 0.5071 better/worse/ties 48 0 0 best 0
+  conventional-L2 geo model/domain 0.5083 0.50795 median 0.5045 better/worse/ties 48 0 0 best 0
+INITIAL 53 models 48 informative 45 omitted cells 768
+  classical geo model/domain 1.0 1.0 median 1.0 better/worse/ties 0 0 48 best 12.0
+  three-eighths geo model/domain 1.0 1.0 median 1.0 better/worse/ties 23 19 6 best 12.01
+  relative-lex geo model/domain 1.0 1.0 median 1.0 better/worse/ties 26 17 5 best 0.76
+  relative-L1 geo model/domain 1.0 1.0 median 1.0 better/worse/ties 25 16 7 best 0.76
+  relative-L2 geo model/domain 1.0 1.0 median 1.0 better/worse/ties 29 13 6 best 1.51
+  conventional-lex geo model/domain 1.0 1.0 median 1.0 better/worse/ties 28 17 3 best 14.51
+  conventional-L1 geo model/domain 1.0 1.0 median 1.0 better/worse/ties 30 13 5 best 0.93
+  conventional-L2 geo model/domain 1.0 1.0 median 1.0 better/worse/ties 27 16 5 best 2.51
+ARITHMETIC 53 models 48 informative 48 omitted cells 0
+  classical geo model/domain 1.0 1.0 median 1.0 better/worse/ties 0 0 48 best 10.0
+  three-eighths geo model/domain 1.07601 1.05542 median 1.05746 better/worse/ties 18 30 0 best 3.0
+  relative-lex geo model/domain 1.06124 1.08242 median 1.00534 better/worse/ties 21 27 0 best 7.0
+  relative-L1 geo model/domain 1.1072 1.05872 median 1.08063 better/worse/ties 20 28 0 best 5.0
+  relative-L2 geo model/domain 1.03258 1.04339 median 1.10814 better/worse/ties 19 29 0 best 7.0
+  conventional-lex geo model/domain 1.07102 0.97488 median 1.04338 better/worse/ties 21 27 0 best 6.0
+  conventional-L1 geo model/domain 1.03994 0.99679 median 1.11243 better/worse/ties 19 29 0 best 5.0
+  conventional-L2 geo model/domain 1.07932 1.03487 median 1.06953 better/worse/ties 18 30 0 best 5.0
+TOTAL 53 models 48 informative 47 omitted cells 0
+  classical geo model/domain 1.0 1.0 median 1.0 better/worse/ties 0 0 48 best 14.0
+  three-eighths geo model/domain 0.87905 0.80037 median 0.98808 better/worse/ties 27 20 1 best 13.0
+  relative-lex geo model/domain 0.88447 0.82089 median 0.99182 better/worse/ties 27 20 1 best 1.0
+  relative-L1 geo model/domain 0.91353 0.87667 median 0.99567 better/worse/ties 28 19 1 best 2.0
+  relative-L2 geo model/domain 0.91507 0.88927 median 0.99159 better/worse/ties 27 20 1 best 0
+  conventional-lex geo model/domain 0.91499 0.89272 median 0.9905 better/worse/ties 25 22 1 best 16.0
+  conventional-L1 geo model/domain 0.9094 0.87872 median 0.99016 better/worse/ties 27 20 1 best 0
+  conventional-L2 geo model/domain 0.91199 0.88692 median 0.99181 better/worse/ties 27 20 1 best 1.0
+GLOBAL QUADRATIC INVARIANT LOCAL DRIFT fine step models 7 informative 7 omitted cells 0
+  classical geo model/domain 1.0 1.0 median 1.0 better/worse/ties 0 0 7 best 0
+  three-eighths geo model/domain 0.97562 0.94856 median 0.9781 better/worse/ties 4 3 0 best 0
+  relative-lex geo model/domain 0.72521 0.70045 median 0.75876 better/worse/ties 4 3 0 best 1.0
+  relative-L1 geo model/domain 0.8937 0.87065 median 0.81864 better/worse/ties 5 2 0 best 1.0
+  relative-L2 geo model/domain 0.76803 0.78088 median 0.6275 better/worse/ties 6 1 0 best 0
+  conventional-lex geo model/domain 0.82753 0.78005 median 0.58083 better/worse/ties 5 2 0 best 4.0
+  conventional-L1 geo model/domain 0.71927 0.7479 median 0.62926 better/worse/ties 6 1 0 best 1.0
+  conventional-L2 geo model/domain 0.82115 0.79096 median 0.59156 better/worse/ties 5 2 0 best 0
+SPHERE CONSTRAINT local drift separate models 1 informative 1 omitted cells 0
+  classical geo model/domain 1.0 1.0 median 1.0 better/worse/ties 0 0 1 best 0
+  three-eighths geo model/domain 0.67683 0.67683 median 0.67683 better/worse/ties 1 0 0 best 0
+  relative-lex geo model/domain 0.71197 0.71197 median 0.71197 better/worse/ties 1 0 0 best 0
+  relative-L1 geo model/domain 0.79673 0.79673 median 0.79673 better/worse/ties 1 0 0 best 0
+  relative-L2 geo model/domain 0.71391 0.71391 median 0.71391 better/worse/ties 1 0 0 best 0
+  conventional-lex geo model/domain 0.631 0.631 median 0.631 better/worse/ties 1 0 0 best 1.0
+  conventional-L1 geo model/domain 0.70832 0.70832 median 0.70832 better/worse/ties 1 0 0 best 0
+  conventional-L2 geo model/domain 0.65917 0.65917 median 0.65917 better/worse/ties 1 0 0 best 0

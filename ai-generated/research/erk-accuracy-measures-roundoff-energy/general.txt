@@ -1,0 +1,7 @@
+Heun backward/forward exact, bound holds, max fine-mesh relative limit discrepancy 8.493916764664577e-06
+Midpoint backward/forward exact, bound holds, max fine-mesh relative limit discrepancy 5.933988796141599e-05
+RK2 a=0.01 backward/forward exact, bound holds, max fine-mesh relative limit discrepancy 1.002974558861132e-07
+RK4 backward/forward exact, bound holds, max fine-mesh relative limit discrepancy 5.865827534772267e-06
+Cash-Karp 5 backward/forward exact, bound holds, max fine-mesh relative limit discrepancy 5.834906950473877e-06
+Dormand-Prince 5 backward/forward exact, bound holds, max fine-mesh relative limit discrepancy 7.104217361925154e-06
+Higham-Hall S 5 backward/forward exact, bound holds, max fine-mesh relative limit discrepancy 9.181491015904748e-06

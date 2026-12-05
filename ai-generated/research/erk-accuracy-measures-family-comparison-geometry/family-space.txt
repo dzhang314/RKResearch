@@ -1,0 +1,4 @@
+ERK4 family signed span 5; squared loss monomial matrix shape (35, 15) rank 14 comparison dimension modulo constants 13.
+sole exact relation [((0, 0), '1/6'), ((0, 1), '1/6'), ((0, 2), '-1/4'), ((0, 3), '5/4'), ((1, 2), '1')]
+14x14 exact minor at row monomials [(0, 0), (0, 1), (0, 2), (0, 3), (0, 4), (1, 0), (1, 1), (1, 2), (1, 3), (2, 0), (2, 1), (2, 2), (2, 3), (3, 0)] det 568800884756080455665400355409889342573772800000000
+Exact nonorthogonal-coordinate invariance and rank-one sharpness verified.

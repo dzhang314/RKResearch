@@ -1,0 +1,18 @@
+Kepler v=3/4 high cells 32 failures 0 max prec gap 2.1401391784798155e-75
+Kepler v=5/4 high cells 32 failures 0 max prec gap 4.258232050414614e-76
+Euler top m=1/4 high cells 32 failures 0 max prec gap 5.317841649953433e-77
+Euler top m=15/16 high cells 32 failures 0 max prec gap 1.950558619878564e-76
+Kaps k=4 high cells 32 failures 0 max prec gap 1.0153950433573599e-77
+Kaps k=32 high cells 32 failures 0 max prec gap 1.39693045449447e-77
+Lorenz (1, 1, 1) high cells 32 failures 0 max prec gap 1.4136904369305685e-76
+Lorenz (-8, 8, 27) high cells 32 failures 0 max prec gap 1.058430222002487e-74
+viscous Burgers N=32 high cells 32 failures 0 max prec gap 1.5376854711378345e-77
+viscous Burgers N=64 high cells 32 failures 0 max prec gap 1.2670609703885264e-77
+compartment cascade N=12 high cells 32 failures 0 max prec gap 4.32218047581901e-78
+compartment cascade N=24 high cells 32 failures 0 max prec gap 1.6934326537849407e-78
+DETEST A3 phase=0 high cells 32 failures 0 max prec gap 4.3878192376299945e-77
+DETEST A3 phase=1/2 high cells 32 failures 0 max prec gap 5.188038018332849e-77
+forced Riccati high cells 32 failures 0 max prec gap 3.491344625139018e-76
+Prothero-Robinson k=32 high cells 32 failures 0 max prec gap 1.4268345920834955e-77
+HIRES resolved repeat high cells 32 failures 0 max prec gap 2.278210816511459e-77
+17 prior regimes 10 underlying models 544 high cells 0 failure records

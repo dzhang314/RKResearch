@@ -1,0 +1,30 @@
+ERK4 exact-panel observed linear rank (numerical, known bounds) 4 quadratic contrast rank 7
+principal direction energy in clock span / residual span / quadratic loss span 0.9392399234261285 0.9995849732249624 1.0
+  clocks {'principalEnergy': 0.93924, 'worstEnergy': 0.02479, 'actualFineEnergy': 0.936026, 'rankFine': 0.936579}
+  linear-residual {'principalEnergy': 0.999585, 'worstEnergy': 0.982213, 'actualFineEnergy': 0.999537, 'rankFine': 0.985736}
+  full-principal {'principalEnergy': 1.0, 'worstEnergy': 1.0, 'actualFineEnergy': 1.0, 'rankFine': 0.990164}
+  PCA-1 {'principalEnergy': 0.617248, 'worstEnergy': 0.000134, 'actualFineEnergy': 0.604969, 'rankFine': 0.735576}
+  PCA-2 {'principalEnergy': 0.953068, 'worstEnergy': 0.040814, 'actualFineEnergy': 0.950617, 'rankFine': 0.947414}
+  PCA-3 {'principalEnergy': 0.995621, 'worstEnergy': 0.848439, 'actualFineEnergy': 0.995535, 'rankFine': 0.97348}
+  PCA-4 {'principalEnergy': 0.999695, 'worstEnergy': 0.992756, 'actualFineEnergy': 0.999636, 'rankFine': 0.985771}
+  PCA-5 {'principalEnergy': 0.99988, 'worstEnergy': 0.99772, 'actualFineEnergy': 0.999859, 'rankFine': 0.990164}
+  PCA-6 {'principalEnergy': 0.999984, 'worstEnergy': 0.999747, 'actualFineEnergy': 0.999979, 'rankFine': 0.989668}
+  PCA-7 {'principalEnergy': 1.0, 'worstEnergy': 1.0, 'actualFineEnergy': 1.0, 'rankFine': 0.990164}
+ERK5 1/720 exact-panel observed linear rank (numerical, known bounds) 2 quadratic contrast rank 4
+principal direction energy in clock span / residual span / quadratic loss span 0.8341219421729473 0.834121942172947 1.0000000000000002
+  clocks {'principalEnergy': 0.834122, 'worstEnergy': 0.161669, 'actualFineEnergy': 0.835451, 'rankFine': 0.713542}
+  linear-residual {'principalEnergy': 0.834122, 'worstEnergy': 0.161669, 'actualFineEnergy': 0.835451, 'rankFine': 0.713542}
+  full-principal {'principalEnergy': 1.0, 'worstEnergy': 1.0, 'actualFineEnergy': 1.0, 'rankFine': 0.980644}
+  PCA-1 {'principalEnergy': 0.90547, 'worstEnergy': 0.008832, 'actualFineEnergy': 0.907644, 'rankFine': 0.840342}
+  PCA-2 {'principalEnergy': 0.973001, 'worstEnergy': 0.683006, 'actualFineEnergy': 0.970641, 'rankFine': 0.923916}
+  PCA-3 {'principalEnergy': 0.997341, 'worstEnergy': 0.940282, 'actualFineEnergy': 0.997168, 'rankFine': 0.947527}
+  PCA-4 {'principalEnergy': 1.0, 'worstEnergy': 1.0, 'actualFineEnergy': 0.999979, 'rankFine': 0.980644}
+ERK5 1/1000 exact-panel observed linear rank (numerical, known bounds) 2 quadratic contrast rank 4
+principal direction energy in clock span / residual span / quadratic loss span 0.8422199517506899 0.84221995175069 1.0000000000000002
+  clocks {'principalEnergy': 0.84222, 'worstEnergy': 0.121099, 'actualFineEnergy': 0.83656, 'rankFine': 0.754872}
+  linear-residual {'principalEnergy': 0.84222, 'worstEnergy': 0.121099, 'actualFineEnergy': 0.83656, 'rankFine': 0.754872}
+  full-principal {'principalEnergy': 1.0, 'worstEnergy': 1.0, 'actualFineEnergy': 1.0, 'rankFine': 0.995713}
+  PCA-1 {'principalEnergy': 0.861988, 'worstEnergy': 0.037996, 'actualFineEnergy': 0.863758, 'rankFine': 0.802278}
+  PCA-2 {'principalEnergy': 0.954869, 'worstEnergy': 0.348211, 'actualFineEnergy': 0.955755, 'rankFine': 0.910332}
+  PCA-3 {'principalEnergy': 0.994825, 'worstEnergy': 0.905102, 'actualFineEnergy': 0.994435, 'rankFine': 0.971198}
+  PCA-4 {'principalEnergy': 1.0, 'worstEnergy': 1.0, 'actualFineEnergy': 0.999972, 'rankFine': 0.995713}

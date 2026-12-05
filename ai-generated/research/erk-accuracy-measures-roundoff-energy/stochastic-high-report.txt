@@ -1,0 +1,51 @@
+exact Heun 3 -1/2 2341/11025 paths 7
+exact Heun 3 -1 0 paths 4
+exact Heun 3 -2 0 paths 4
+exact Heun 4 -1/2 359678054/2029052025 paths 13
+exact Heun 4 -1 0 paths 8
+exact Heun 4 -2 0 paths 8
+exact Heun 5 -1/2 1314112086947678972288956/6787886096450108376601875 paths 27
+exact Heun 5 -1 0 paths 16
+exact Heun 5 -2 0 paths 16
+exact Midpoint 3 -1/2 2341/11025 paths 7
+exact Midpoint 3 -1 0 paths 4
+exact Midpoint 3 -2 0 paths 4
+exact Midpoint 4 -1/2 359678054/2029052025 paths 13
+exact Midpoint 4 -1 0 paths 8
+exact Midpoint 4 -2 0 paths 8
+exact Midpoint 5 -1/2 1314112086947678972288956/6787886096450108376601875 paths 27
+exact Midpoint 5 -1 0 paths 16
+exact Midpoint 5 -2 0 paths 16
+exact RK2 a=0.1 3 -1/2 11734207/705600 paths 25
+exact RK2 a=0.1 3 -1 3110503/176400 paths 25
+exact RK2 a=0.1 3 -2 455767/44100 paths 21
+exact RK2 a=0.1 4 -1/2 3236906208509/173145772800 paths 53
+exact RK2 a=0.1 4 -1 553394444597/43286443200 paths 49
+exact RK2 a=0.1 4 -2 109736587601/10821610800 paths 45
+exact RK2 a=0.1 5 -1/2 1713053479320071416066091513/118479466410765528027960000 paths 112
+exact RK2 a=0.1 5 -1 113047560002912288319902599/8354321349477056463510000 paths 108
+exact RK2 a=0.1 5 -2 116184160696894564279393847/10860617754320173402563000 paths 98
+mc Euler 1 cells 16
+mc Heun 2 cells 16
+mc Midpoint 2 cells 16
+mc RK2 a=0.1 2 cells 16
+mc RK2 a=0.01 2 cells 16
+mc RK2 a=100 2 cells 16
+mc RK4 4 cells 16
+mc RK4 3/8 4 cells 16
+mc ERK5 u=0.3 5 cells 16
+mc ERK5 u=10 5 cells 16
+mc Butcher 5 5 cells 16
+mc Higham-Hall 5 5 cells 16
+mc Higham-Hall S 5 5 cells 16
+mc Bogacki-Shampine 5 5 cells 16
+mc Cash-Karp 5 5 cells 16
+mc Dormand-Prince 5 5 cells 16
+mc Fehlberg 5 5 cells 16
+mc Dormand-Prince 65 (6) 6 cells 16
+mc DVERK 65 (6) 6 cells 16
+mc Butcher 6 6 cells 16
+mc midpoint extrap 6 6 cells 16
+mc Euler extrap 6 6 cells 16
+mc Fehlberg 8 8 cells 16
+mc Verner 8 8 cells 16

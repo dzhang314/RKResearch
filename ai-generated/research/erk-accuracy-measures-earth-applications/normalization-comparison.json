@@ -1,0 +1,1084 @@
+{
+ "boundedPedigree": {
+  "1/720": {
+   "conditionalPairs": 4320,
+   "exactNorms": {
+    "Butcher 5 + DVERK 65 (5)": {
+     "conventionalL1": "8023/5994000",
+     "conventionalL2Squared": "3733759/15968016000000",
+     "conventionalLinf": "1/3600",
+     "relativeL1": "3643/11100",
+     "relativeL2Squared": "8058923/369630000",
+     "relativeLinf": "4/37"
+    },
+    "Butcher 5 + Dormand-Prince 5": {
+     "conventionalL1": "11/10800",
+     "conventionalL2Squared": "409877/3640567680000",
+     "conventionalLinf": "1/6120",
+     "relativeL1": "2183/9180",
+     "relativeL2Squared": "289103/28090800",
+     "relativeLinf": "4/51"
+    },
+    "Cash-Karp 5 + DVERK 65 (5)": {
+     "conventionalL1": "41537/16848000",
+     "conventionalL2Squared": "29766287/63078912000000",
+     "conventionalLinf": "1/2925",
+     "relativeL1": "8011/15600",
+     "relativeL2Squared": "20029847/730080000",
+     "relativeLinf": "16/195"
+    },
+    "Cash-Karp 5 + Dormand-Prince 5": {
+     "conventionalL1": "8557/3888000",
+     "conventionalL2Squared": "3781621/10077696000000",
+     "conventionalLinf": "19/64800",
+     "relativeL1": "4861/10800",
+     "relativeL2Squared": "785567/38880000",
+     "relativeLinf": "1/15"
+    },
+    "Fehlberg 5 + DVERK 65 (5)": {
+     "conventionalL1": "310039/99792000",
+     "conventionalL2Squared": "1860711383/2212987392000000",
+     "conventionalLinf": "17/33264",
+     "relativeL1": "601/1200",
+     "relativeL2Squared": "53551573/2328480000",
+     "relativeLinf": "85/924"
+    },
+    "Fehlberg 5 + Dormand-Prince 5": {
+     "conventionalL1": "66251/28771200",
+     "conventionalL2Squared": "269549389/551854632960000",
+     "conventionalLinf": "17/39960",
+     "relativeL1": "28691/79920",
+     "relativeL2Squared": "25647311/2129068800",
+     "relativeLinf": "17/222"
+    },
+    "Higham-Hall 5 + DVERK 65 (5)": {
+     "conventionalL1": "283/162000",
+     "conventionalL2Squared": "4159/11664000000",
+     "conventionalLinf": "1/3000",
+     "relativeL1": "181/500",
+     "relativeL2Squared": "135719/6750000",
+     "relativeLinf": "2/25"
+    },
+    "Higham-Hall 5 + Dormand-Prince 5": {
+     "conventionalL1": "1319/1134000",
+     "conventionalL2Squared": "310973/1714608000000",
+     "conventionalLinf": "1/4200",
+     "relativeL1": "1483/6300",
+     "relativeL2Squared": "119879/13230000",
+     "relativeLinf": "1/21"
+    },
+    "Higham-Hall S 5 + DVERK 65 (5)": {
+     "conventionalL1": "40087/15282000",
+     "conventionalL2Squared": "650586511/934158096000000",
+     "conventionalLinf": "193/339600",
+     "relativeL1": "37543/84900",
+     "relativeL2Squared": "51807527/2402670000",
+     "relativeLinf": "579/5660"
+    },
+    "Higham-Hall S 5 + Dormand-Prince 5": {
+     "conventionalL1": "43051/21438000",
+     "conventionalL2Squared": "803220199/1838351376000000",
+     "conventionalLinf": "337/714600",
+     "relativeL1": "2589/7940",
+     "relativeL2Squared": "11523211/945654000",
+     "relativeLinf": "337/3970"
+    }
+   },
+   "familyPairLabels": 12,
+   "models": 60,
+   "results": {
+    "conventionalL1": {
+     "R2": -0.1835563591032503,
+     "leaveDomainR2": [
+      -0.264898957638376,
+      -0.14110143519395946
+     ],
+     "leaveDomainRank": [
+      0.535423900462963,
+      0.5710141782407407
+     ],
+     "rankConcordance": 0.552003761574074
+    },
+    "conventionalL2": {
+     "R2": -0.059509823971344966,
+     "leaveDomainR2": [
+      -0.12869756134288246,
+      -0.022193720451496812
+     ],
+     "leaveDomainRank": [
+      0.5240937086640212,
+      0.5735728753306879
+     ],
+     "rankConcordance": 0.5462291253306878
+    },
+    "conventionalLinf": {
+     "R2": -0.09443276744700402,
+     "leaveDomainR2": [
+      -0.18900847326712023,
+      -0.04544885975740631
+     ],
+     "leaveDomainRank": [
+      0.5370649388227513,
+      0.5900163277116401
+     ],
+     "rankConcordance": 0.5609364666005292
+    },
+    "relativeL1": {
+     "R2": -0.0651139242423413,
+     "leaveDomainR2": [
+      -0.10500766717151166,
+      -0.040598057743147065
+     ],
+     "leaveDomainRank": [
+      0.5522558170995671,
+      0.5730891504329004
+     ],
+     "rankConcordance": 0.5635551008597883
+    },
+    "relativeL2": {
+     "R2": 0.030708530585171867,
+     "leaveDomainR2": [
+      0.010971139688017328,
+      0.05111747209373485
+     ],
+     "leaveDomainRank": [
+      0.6079624368686869,
+      0.6358868634259258
+     ],
+     "rankConcordance": 0.6229528356481482
+    },
+    "relativeLinf": {
+     "R2": 0.07540752455710287,
+     "leaveDomainR2": [
+      0.038832912117925944,
+      0.10068524198014739
+     ],
+     "leaveDomainRank": [
+      0.6223823991402117,
+      0.6505942046957671
+     ],
+     "rankConcordance": 0.6376601769179894
+    }
+   }
+  },
+  "1/800": {
+   "conditionalPairs": 4320,
+   "exactNorms": {
+    "Butcher 5 + DVERK 65 (5)": {
+     "conventionalL1": "3371/1665000",
+     "conventionalL2Squared": "3045991/7392600000000",
+     "conventionalLinf": "1/3000",
+     "relativeL1": "2499/4625",
+     "relativeL2Squared": "31095643/684500000",
+     "relativeLinf": "26/185"
+    },
+    "Butcher 5 + Dormand-Prince 5": {
+     "conventionalL1": "2/1125",
+     "conventionalL2Squared": "2011/6936000000",
+     "conventionalLinf": "1/4080",
+     "relativeL1": "8/17",
+     "relativeL2Squared": "193627/5780000",
+     "relativeLinf": "2/17"
+    },
+    "Cash-Karp 5": {
+     "conventionalL1": "67/19200",
+     "conventionalL2Squared": "221/245760000",
+     "conventionalLinf": "1/2400",
+     "relativeL1": "25/32",
+     "relativeL2Squared": "7153/128000",
+     "relativeLinf": "1/10"
+    },
+    "Fehlberg 5 + DVERK 65 (5)": {
+     "conventionalL1": "479387/110880000",
+     "conventionalL2Squared": "4372592887/2732083200000000",
+     "conventionalLinf": "197/277200",
+     "relativeL1": "3059/4000",
+     "relativeL2Squared": "439698751/8624000000",
+     "relativeLinf": "197/1540"
+    },
+    "Fehlberg 5 + Dormand-Prince 5": {
+     "conventionalL1": "116437/31968000",
+     "conventionalL2Squared": "799902661/681302016000000",
+     "conventionalLinf": "17/26640",
+     "relativeL1": "57241/88800",
+     "relativeL2Squared": "100224647/2628480000",
+     "relativeLinf": "17/148"
+    },
+    "Higham-Hall 5 + DVERK 65 (5)": {
+     "conventionalL1": "2089/810000",
+     "conventionalL2Squared": "61919/97200000000",
+     "conventionalLinf": "73/180000",
+     "relativeL1": "1103/1875",
+     "relativeL2Squared": "1801541/42187500",
+     "relativeLinf": "1/10"
+    },
+    "Higham-Hall 5 + Dormand-Prince 5": {
+     "conventionalL1": "479/226800",
+     "conventionalL2Squared": "30791/68584320000",
+     "conventionalLinf": "1/2800",
+     "relativeL1": "767/1575",
+     "relativeL2Squared": "102029/3307500",
+     "relativeLinf": "1/10"
+    },
+    "Higham-Hall S 5 + DVERK 65 (5)": {
+     "conventionalL1": "52933/14326875",
+     "conventionalL2Squared": "4993504009/3892325400000000",
+     "conventionalLinf": "5999/7641000",
+     "relativeL1": "97427/141500",
+     "relativeL2Squared": "25591883957/540600750000",
+     "relativeLinf": "5999/42450"
+    },
+    "Higham-Hall S 5 + Dormand-Prince 5": {
+     "conventionalL1": "102919/32157000",
+     "conventionalL2Squared": "2745096271/2757527064000000",
+     "conventionalLinf": "337/476400",
+     "relativeL1": "212671/357300",
+     "relativeL2Squared": "1580094317/42554430000",
+     "relativeLinf": "1011/7940"
+    }
+   },
+   "familyPairLabels": 12,
+   "models": 60,
+   "results": {
+    "conventionalL1": {
+     "R2": -0.4820877748840442,
+     "leaveDomainR2": [
+      -0.5230862471353881,
+      -0.44429296753761416
+     ],
+     "leaveDomainRank": [
+      0.5161737351190476,
+      0.573899429563492
+     ],
+     "rankConcordance": 0.5558438740079366
+    },
+    "conventionalL2": {
+     "R2": -0.3656302929039079,
+     "leaveDomainR2": [
+      -0.41058206618058346,
+      -0.3362624884027958
+     ],
+     "leaveDomainRank": [
+      0.527363384589947,
+      0.5885613012566138
+     ],
+     "rankConcordance": 0.570158523478836
+    },
+    "conventionalLinf": {
+     "R2": -0.5717906934275712,
+     "leaveDomainR2": [
+      -0.6435121646645043,
+      -0.5172854026429168
+     ],
+     "leaveDomainRank": [
+      0.527363384589947,
+      0.5885613012566138
+     ],
+     "rankConcordance": 0.570158523478836
+    },
+    "relativeL1": {
+     "R2": -0.21767519384218992,
+     "leaveDomainR2": [
+      -0.2339325104946468,
+      -0.2018364325229718
+     ],
+     "leaveDomainRank": [
+      0.46827980324074076,
+      0.49692563657407407
+     ],
+     "rankConcordance": 0.48659577546296295
+    },
+    "relativeL2": {
+     "R2": -0.060266717010582616,
+     "leaveDomainR2": [
+      -0.07181190436859342,
+      -0.05302761903581921
+     ],
+     "leaveDomainRank": [
+      0.45334708694083703,
+      0.4779682990620491
+     ],
+     "rankConcordance": 0.46701492228835984
+    },
+    "relativeLinf": {
+     "R2": -0.011077627152570324,
+     "leaveDomainR2": [
+      -0.03240152863606882,
+      0.006324375631907131
+     ],
+     "leaveDomainRank": [
+      0.5421097132034631,
+      0.5657839556277056
+     ],
+     "rankConcordance": 0.551100570436508
+    }
+   }
+  }
+ },
+ "ordinary": {
+  "counts": {
+   "errorCells": 740,
+   "exactZeroErrorCells": 0,
+   "otherNonpositiveOrNonfinite": 0,
+   "totalPairs": 3256,
+   "validPairs": 3256,
+   "weightedValidFraction": 1.0
+  },
+  "exactNorms": {
+   "Bogacki-Shampine 5": {
+    "conventionalL1": "17587/239500800",
+    "conventionalL2Squared": "153487339/312296780759040000",
+    "conventionalLinf": "43/3386880",
+    "relativeL1": "1247/68992",
+    "relativeL2Squared": "1206681437/28916368588800",
+    "relativeLinf": "129/34496"
+   },
+   "Butcher 5": {
+    "conventionalL1": "5/1152",
+    "conventionalL2Squared": "83/44236800",
+    "conventionalLinf": "7/11520",
+    "relativeL1": "201/160",
+    "relativeL2Squared": "3107/10240",
+    "relativeLinf": "7/16"
+   },
+   "Cash-Karp 5": {
+    "conventionalL1": "67/19200",
+    "conventionalL2Squared": "221/245760000",
+    "conventionalLinf": "1/2400",
+    "relativeL1": "25/32",
+    "relativeL2Squared": "7153/128000",
+    "relativeLinf": "1/10"
+   },
+   "DVERK 65 (5)": {
+    "conventionalL1": "739/486000",
+    "conventionalL2Squared": "50791/104976000000",
+    "conventionalLinf": "1/2160",
+    "relativeL1": "449/900",
+    "relativeL2Squared": "285347/2430000",
+    "relativeLinf": "1/3"
+   },
+   "Dormand-Prince 5": {
+    "conventionalL1": "119/162000",
+    "conventionalL2Squared": "5573/34992000000",
+    "conventionalLinf": "1/3600",
+    "relativeL1": "241/900",
+    "relativeL2Squared": "11267/270000",
+    "relativeLinf": "1/5"
+   },
+   "Dormand-Prince 65 (5)": {
+    "conventionalL1": "5837/9450000",
+    "conventionalL2Squared": "368012879/10805602500000000",
+    "conventionalLinf": "13/126000",
+    "relativeL1": "5213/38500",
+    "relativeL2Squared": "96764161/47643750000",
+    "relativeLinf": "13/525"
+   },
+   "Fehlberg 5": {
+    "conventionalL1": "2761/249600",
+    "conventionalL2Squared": "155903/13844480000",
+    "conventionalLinf": "17/9360",
+    "relativeL1": "4631/2080",
+    "relativeL2Squared": "585457/865280",
+    "relativeLinf": "17/26"
+   },
+   "Higham-Hall 5": {
+    "conventionalL1": "319/54000",
+    "conventionalL2Squared": "37669/11664000000",
+    "conventionalLinf": "1/1200",
+    "relativeL1": "112/75",
+    "relativeL2Squared": "2791/7500",
+    "relativeLinf": "1/2"
+   },
+   "Higham-Hall S 5": {
+    "conventionalL1": "1163/144000",
+    "conventionalL2Squared": "226472221/36578304000000",
+    "conventionalLinf": "337/201600",
+    "relativeL1": "407/240",
+    "relativeL2Squared": "1950611/4704000",
+    "relativeLinf": "57/112"
+   },
+   "Verner 65 (5)": {
+    "conventionalL1": "4729/9702000",
+    "conventionalL2Squared": "3817789/167340096000000",
+    "conventionalLinf": "1/11200",
+    "relativeL1": "2547/21560",
+    "relativeL2Squared": "20375889/11620840000",
+    "relativeLinf": "3/140"
+   }
+  },
+  "methods": 10,
+  "models": 74,
+  "results": {
+   "conventionalL1": {
+    "baselineRmsLogRatio": 2.628214544579477,
+    "byBits": {
+     "53": {
+      "baselineRmsLogRatio": 2.628214544579477,
+      "rmseLogRatio": 1.3959095980327092,
+      "skill": 0.7179065787118497,
+      "testPairCells": 3256,
+      "weightCoverageAmongValid": 1.0
+     }
+    },
+    "bySource": {
+     "atlas": {
+      "baselineRmsLogRatio": 2.5407764225234697,
+      "rmseLogRatio": 1.262945549036026,
+      "skill": 0.7529207058399544,
+      "testPairCells": 3256,
+      "weightCoverageAmongValid": 1.0
+     },
+     "earth": {
+      "baselineRmsLogRatio": 2.691793934296903,
+      "rmseLogRatio": 1.4536409861480621,
+      "skill": 0.7083710065109987,
+      "testPairCells": 3256,
+      "weightCoverageAmongValid": 1.0
+     },
+     "spatial": {
+      "baselineRmsLogRatio": 2.649761435119879,
+      "rmseLogRatio": 1.4620489872778202,
+      "skill": 0.6955539816944447,
+      "testPairCells": 3256,
+      "weightCoverageAmongValid": 1.0
+     }
+    },
+    "heldDomainFit": 0.6899172586314309,
+    "heldSourceFit": 0.6917035567826388,
+    "leaveDomainSensitivity": [
+     0.7074366502244126,
+     0.7259777342889494
+    ],
+    "leaveFamilySensitivity": [
+     0.5016430592737287,
+     0.7924543765017771
+    ],
+    "leaveSourceSensitivity": [
+     0.7020633445463277,
+     0.7293611748489395
+    ],
+    "leaveSubtypeSensitivity": [
+     0.7107105114552201,
+     0.7277159947780629
+    ],
+    "rankBySource": {
+     "atlas": 0.8895116843033507,
+     "earth": 0.8929166666666666,
+     "spatial": 0.8738425925925926
+    },
+    "rankConcordance": 0.8854236478542034,
+    "rmseLogRatio": 1.3959095980327092,
+    "skill": 0.7179065787118497,
+    "testPairCells": 3256,
+    "weightCoverageAmongValid": 1.0
+   },
+   "conventionalL2": {
+    "baselineRmsLogRatio": 2.628214544579477,
+    "byBits": {
+     "53": {
+      "baselineRmsLogRatio": 2.628214544579477,
+      "rmseLogRatio": 1.2406840326657267,
+      "skill": 0.7771560965117332,
+      "testPairCells": 3256,
+      "weightCoverageAmongValid": 1.0
+     }
+    },
+    "bySource": {
+     "atlas": {
+      "baselineRmsLogRatio": 2.5407764225234697,
+      "rmseLogRatio": 1.0495709318219408,
+      "skill": 0.829356131811827,
+      "testPairCells": 3256,
+      "weightCoverageAmongValid": 1.0
+     },
+     "earth": {
+      "baselineRmsLogRatio": 2.691793934296903,
+      "rmseLogRatio": 1.276455067086512,
+      "skill": 0.7751321109153555,
+      "testPairCells": 3256,
+      "weightCoverageAmongValid": 1.0
+     },
+     "spatial": {
+      "baselineRmsLogRatio": 2.649761435119879,
+      "rmseLogRatio": 1.3736644159031934,
+      "skill": 0.7312504496253638,
+      "testPairCells": 3256,
+      "weightCoverageAmongValid": 1.0
+     }
+    },
+    "heldDomainFit": 0.7724275268038134,
+    "heldSourceFit": 0.7742320468934947,
+    "leaveDomainSensitivity": [
+     0.7679144204310484,
+     0.7855979433855123
+    ],
+    "leaveFamilySensitivity": [
+     0.612649966949747,
+     0.8222566552921489
+    ],
+    "leaveSourceSensitivity": [
+     0.753536562039772,
+     0.8006804612683551
+    ],
+    "leaveSubtypeSensitivity": [
+     0.7681398051971275,
+     0.7855392936388592
+    ],
+    "rankBySource": {
+     "atlas": 0.8895116843033507,
+     "earth": 0.8929166666666666,
+     "spatial": 0.8738425925925926
+    },
+    "rankConcordance": 0.8854236478542034,
+    "rmseLogRatio": 1.2406840326657267,
+    "skill": 0.7771560965117332,
+    "testPairCells": 3256,
+    "weightCoverageAmongValid": 1.0
+   },
+   "conventionalLinf": {
+    "baselineRmsLogRatio": 2.628214544579477,
+    "byBits": {
+     "53": {
+      "baselineRmsLogRatio": 2.628214544579477,
+      "rmseLogRatio": 1.209216270507999,
+      "skill": 0.7883168275367589,
+      "testPairCells": 3256,
+      "weightCoverageAmongValid": 1.0
+     }
+    },
+    "bySource": {
+     "atlas": {
+      "baselineRmsLogRatio": 2.5407764225234697,
+      "rmseLogRatio": 0.9834119761328506,
+      "skill": 0.8501909381188975,
+      "testPairCells": 3256,
+      "weightCoverageAmongValid": 1.0
+     },
+     "earth": {
+      "baselineRmsLogRatio": 2.691793934296903,
+      "rmseLogRatio": 1.2477887599405562,
+      "skill": 0.7851187517835765,
+      "testPairCells": 3256,
+      "weightCoverageAmongValid": 1.0
+     },
+     "spatial": {
+      "baselineRmsLogRatio": 2.649761435119879,
+      "rmseLogRatio": 1.3647476185538163,
+      "skill": 0.7347281658482867,
+      "testPairCells": 3256,
+      "weightCoverageAmongValid": 1.0
+     }
+    },
+    "heldDomainFit": 0.788590310348317,
+    "heldSourceFit": 0.7902977033505658,
+    "leaveDomainSensitivity": [
+     0.7805761235702874,
+     0.7968085784976023
+    ],
+    "leaveFamilySensitivity": [
+     0.6363114978496622,
+     0.8218593528115292
+    ],
+    "leaveSourceSensitivity": [
+     0.760319955898357,
+     0.8157783559081877
+    ],
+    "leaveSubtypeSensitivity": [
+     0.778349534383247,
+     0.79580403496423
+    ],
+    "rankBySource": {
+     "atlas": 0.9084711199294533,
+     "earth": 0.9119907407407406,
+     "spatial": 0.8738425925925926
+    },
+    "rankConcordance": 0.8981014844209289,
+    "rmseLogRatio": 1.209216270507999,
+    "skill": 0.7883168275367589,
+    "testPairCells": 3256,
+    "weightCoverageAmongValid": 1.0
+   },
+   "relativeL1": {
+    "baselineRmsLogRatio": 2.628214544579477,
+    "byBits": {
+     "53": {
+      "baselineRmsLogRatio": 2.628214544579477,
+      "rmseLogRatio": 1.2713338878009603,
+      "skill": 0.7660098272343602,
+      "testPairCells": 3256,
+      "weightCoverageAmongValid": 1.0
+     }
+    },
+    "bySource": {
+     "atlas": {
+      "baselineRmsLogRatio": 2.5407764225234697,
+      "rmseLogRatio": 1.0965737672130176,
+      "skill": 0.8137300477736383,
+      "testPairCells": 3256,
+      "weightCoverageAmongValid": 1.0
+     },
+     "earth": {
+      "baselineRmsLogRatio": 2.691793934296903,
+      "rmseLogRatio": 1.3005969078592419,
+      "skill": 0.7665457342012711,
+      "testPairCells": 3256,
+      "weightCoverageAmongValid": 1.0
+     },
+     "spatial": {
+      "baselineRmsLogRatio": 2.649761435119879,
+      "rmseLogRatio": 1.3981570795660063,
+      "skill": 0.7215813123281825,
+      "testPairCells": 3256,
+      "weightCoverageAmongValid": 1.0
+     }
+    },
+    "heldDomainFit": 0.7583693341915912,
+    "heldSourceFit": 0.7601926053160253,
+    "leaveDomainSensitivity": [
+     0.7564591081051182,
+     0.774112729221375
+    ],
+    "leaveFamilySensitivity": [
+     0.5944538343340194,
+     0.815869374180645
+    ],
+    "leaveSourceSensitivity": [
+     0.7444173247090784,
+     0.7887772351925795
+    ],
+    "leaveSubtypeSensitivity": [
+     0.7576132273134932,
+     0.774250270765761
+    ],
+    "rankBySource": {
+     "atlas": 0.8895116843033507,
+     "earth": 0.8929166666666666,
+     "spatial": 0.8738425925925926
+    },
+    "rankConcordance": 0.8854236478542034,
+    "rmseLogRatio": 1.2713338878009603,
+    "skill": 0.7660098272343602,
+    "testPairCells": 3256,
+    "weightCoverageAmongValid": 1.0
+   },
+   "relativeL2": {
+    "baselineRmsLogRatio": 2.628214544579477,
+    "byBits": {
+     "53": {
+      "baselineRmsLogRatio": 2.628214544579477,
+      "rmseLogRatio": 1.1484731719171357,
+      "skill": 0.8090498162925652,
+      "testPairCells": 3256,
+      "weightCoverageAmongValid": 1.0
+     }
+    },
+    "bySource": {
+     "atlas": {
+      "baselineRmsLogRatio": 2.5407764225234697,
+      "rmseLogRatio": 0.8854521989694049,
+      "skill": 0.8785500500117043,
+      "testPairCells": 3256,
+      "weightCoverageAmongValid": 1.0
+     },
+     "earth": {
+      "baselineRmsLogRatio": 2.691793934296903,
+      "rmseLogRatio": 1.124551277225672,
+      "skill": 0.8254680640471653,
+      "testPairCells": 3256,
+      "weightCoverageAmongValid": 1.0
+     },
+     "spatial": {
+      "baselineRmsLogRatio": 2.649761435119879,
+      "rmseLogRatio": 1.381423435471751,
+      "skill": 0.7282058601004151,
+      "testPairCells": 3256,
+      "weightCoverageAmongValid": 1.0
+     }
+    },
+    "heldDomainFit": 0.8057909348004918,
+    "heldSourceFit": 0.8071570675437081,
+    "leaveDomainSensitivity": [
+     0.7968827833172734,
+     0.818323139046095
+    ],
+    "leaveFamilySensitivity": [
+     0.6717151528793734,
+     0.8425442100798078
+    ],
+    "leaveSourceSensitivity": [
+     0.7776022673263363,
+     0.8504783298377515
+    ],
+    "leaveSubtypeSensitivity": [
+     0.7980039625206734,
+     0.8165256468102234
+    ],
+    "rankBySource": {
+     "atlas": 0.9084711199294533,
+     "earth": 0.9119907407407406,
+     "spatial": 0.8738425925925926
+    },
+    "rankConcordance": 0.8981014844209289,
+    "rmseLogRatio": 1.1484731719171357,
+    "skill": 0.8090498162925652,
+    "testPairCells": 3256,
+    "weightCoverageAmongValid": 1.0
+   },
+   "relativeLinf": {
+    "baselineRmsLogRatio": 2.628214544579477,
+    "byBits": {
+     "53": {
+      "baselineRmsLogRatio": 2.628214544579477,
+      "rmseLogRatio": 1.1565842399039363,
+      "skill": 0.8063431285280703,
+      "testPairCells": 3256,
+      "weightCoverageAmongValid": 1.0
+     }
+    },
+    "bySource": {
+     "atlas": {
+      "baselineRmsLogRatio": 2.5407764225234697,
+      "rmseLogRatio": 0.8589292070996793,
+      "skill": 0.88571694530476,
+      "testPairCells": 3256,
+      "weightCoverageAmongValid": 1.0
+     },
+     "earth": {
+      "baselineRmsLogRatio": 2.691793934296903,
+      "rmseLogRatio": 1.0829714584028782,
+      "skill": 0.8381359503689335,
+      "testPairCells": 3256,
+      "weightCoverageAmongValid": 1.0
+     },
+     "spatial": {
+      "baselineRmsLogRatio": 2.649761435119879,
+      "rmseLogRatio": 1.449991292890532,
+      "skill": 0.7005548808846732,
+      "testPairCells": 3256,
+      "weightCoverageAmongValid": 1.0
+     }
+    },
+    "heldDomainFit": 0.7960931068055035,
+    "heldSourceFit": 0.797357532544885,
+    "leaveDomainSensitivity": [
+     0.7880743809728105,
+     0.8179618505649785
+    ],
+    "leaveFamilySensitivity": [
+     0.6627816315221255,
+     0.8413793316299067
+    ],
+    "leaveSourceSensitivity": [
+     0.7704279688782685,
+     0.8605543529268284
+    ],
+    "leaveSubtypeSensitivity": [
+     0.7929926712482916,
+     0.8221443092654956
+    ],
+    "rankBySource": {
+     "atlas": 0.9246472663139328,
+     "earth": 0.9288425925925924,
+     "spatial": 0.8738425925925926
+    },
+    "rankConcordance": 0.9091108171663727,
+    "rmseLogRatio": 1.1565842399039363,
+    "skill": 0.8063431285280703,
+    "testPairCells": 3256,
+    "weightCoverageAmongValid": 1.0
+   }
+  }
+ },
+ "singleConstructedFamily": {
+  "1/1000": {
+   "conditionalPairs": 5264,
+   "exactNorms": {
+    "1/4": {
+     "conventionalL1": "2867/360000",
+     "conventionalL2Squared": "289559/57600000000",
+     "conventionalLinf": "13/12000",
+     "relativeL1": "3647/2000",
+     "relativeL2Squared": "1364369/4000000",
+     "relativeLinf": "7/25"
+    },
+    "1/5": {
+     "conventionalL1": "83/7500",
+     "conventionalL2Squared": "148537/16200000000",
+     "conventionalLinf": "3/2000",
+     "relativeL1": "243/100",
+     "relativeL2Squared": "1147/2000",
+     "relativeLinf": "9/25"
+    },
+    "1/8": {
+     "conventionalL1": "39143/2640000",
+     "conventionalL2Squared": "4242641039/250905600000000",
+     "conventionalLinf": "17/8000",
+     "relativeL1": "141429/44000",
+     "relativeL2Squared": "2007936641/1936000000",
+     "relativeLinf": "51/100"
+    },
+    "3/10": {
+     "conventionalL1": "1079/180000",
+     "conventionalL2Squared": "105133/43200000000",
+     "conventionalLinf": "1/1500",
+     "relativeL1": "1341/1000",
+     "relativeL2Squared": "187181/1000000",
+     "relativeLinf": "7/25"
+    },
+    "3/2": {
+     "conventionalL1": "76639/1980000",
+     "conventionalL2Squared": "127210597/580800000000",
+     "conventionalLinf": "7/750",
+     "relativeL1": "103029/11000",
+     "relativeL2Squared": "1921171181/121000000",
+     "relativeLinf": "56/25"
+    },
+    "3/4": {
+     "conventionalL1": "45599/2520000",
+     "conventionalL2Squared": "5323357/172800000000",
+     "conventionalLinf": "37/12000",
+     "relativeL1": "55691/14000",
+     "relativeL2Squared": "384916601/196000000",
+     "relativeLinf": "37/50"
+    },
+    "3/5": {
+     "conventionalL1": "757/45000",
+     "conventionalL2Squared": "38123/1800000000",
+     "conventionalLinf": "43/18000",
+     "relativeL1": "1661/500",
+     "relativeL2Squared": "49639/50000",
+     "relativeLinf": "11/25"
+    },
+    "4/5": {
+     "conventionalL1": "47/2500",
+     "conventionalL2Squared": "148327/4050000000",
+     "conventionalLinf": "7/2000",
+     "relativeL1": "1059/250",
+     "relativeL2Squared": "152171/62500",
+     "relativeLinf": "21/25"
+    }
+   },
+   "familyPairLabels": 28,
+   "models": 47,
+   "results": {
+    "conventionalL1": {
+     "R2": 0.41634327417762074,
+     "leaveDomainR2": [
+      0.3604704818856944,
+      0.4545319250744617
+     ],
+     "leaveDomainRank": [
+      0.7803184910327767,
+      0.8132730364873222
+     ],
+     "rankConcordance": 0.7956490929705216
+    },
+    "conventionalL2": {
+     "R2": 0.4022433808409802,
+     "leaveDomainR2": [
+      0.32911789021102644,
+      0.4510811627109699
+     ],
+     "leaveDomainRank": [
+      0.7803184910327767,
+      0.8132730364873222
+     ],
+     "rankConcordance": 0.7956490929705216
+    },
+    "conventionalLinf": {
+     "R2": 0.32163824638799565,
+     "leaveDomainR2": [
+      0.21996035031270633,
+      0.3800509571686661
+     ],
+     "leaveDomainRank": [
+      0.7803184910327767,
+      0.8132730364873222
+     ],
+     "rankConcordance": 0.7956490929705216
+    },
+    "relativeL1": {
+     "R2": 0.4365835978340662,
+     "leaveDomainR2": [
+      0.3824037613907878,
+      0.4777801013352069
+     ],
+     "leaveDomainRank": [
+      0.7803184910327767,
+      0.8132730364873222
+     ],
+     "rankConcordance": 0.7956490929705216
+    },
+    "relativeL2": {
+     "R2": 0.4222367625286344,
+     "leaveDomainR2": [
+      0.35625583898233826,
+      0.4736349666293116
+     ],
+     "leaveDomainRank": [
+      0.7777829313543599,
+      0.8087894248608535
+     ],
+     "rankConcordance": 0.7933248299319727
+    },
+    "relativeLinf": {
+     "R2": 0.4116644299968958,
+     "leaveDomainR2": [
+      0.35453045943915384,
+      0.4678464361525767
+     ],
+     "leaveDomainRank": [
+      0.7738211193568336,
+      0.8048276128633272
+     ],
+     "rankConcordance": 0.788205073696145
+    }
+   }
+  },
+  "1/720": {
+   "conditionalPairs": 5264,
+   "exactNorms": {
+    "1/4": {
+     "conventionalL1": "739/129600",
+     "conventionalL2Squared": "54533/22394880000",
+     "conventionalLinf": "1/1440",
+     "relativeL1": "791/720",
+     "relativeL2Squared": "20507/172800",
+     "relativeLinf": "1/6"
+    },
+    "1/5": {
+     "conventionalL1": "403/54000",
+     "conventionalL2Squared": "60631/11664000000",
+     "conventionalLinf": "1/900",
+     "relativeL1": "463/300",
+     "relativeL2Squared": "8371/30000",
+     "relativeLinf": "4/15"
+    },
+    "1/8": {
+     "conventionalL1": "11063/950400",
+     "conventionalL2Squared": "41871991/3613040640000",
+     "conventionalLinf": "1/576",
+     "relativeL1": "12599/5280",
+     "relativeL2Squared": "6056371/9292800",
+     "relativeLinf": "5/12"
+    },
+    "3/10": {
+     "conventionalL1": "143/36000",
+     "conventionalL2Squared": "144319/46656000000",
+     "conventionalLinf": "1/720",
+     "relativeL1": "379/600",
+     "relativeL2Squared": "9799/120000",
+     "relativeLinf": "1/4"
+    },
+    "3/2": {
+     "conventionalL1": "3107/79200",
+     "conventionalL2Squared": "53524279/225815040000",
+     "conventionalLinf": "7/720",
+     "relativeL1": "12359/1320",
+     "relativeL2Squared": "9950047/580800",
+     "relativeLinf": "7/3"
+    },
+    "3/4": {
+     "conventionalL1": "5893/302400",
+     "conventionalL2Squared": "287839/7464960000",
+     "conventionalLinf": "1/288",
+     "relativeL1": "6889/1680",
+     "relativeL2Squared": "2243131/940800",
+     "relativeLinf": "5/6"
+    },
+    "3/5": {
+     "conventionalL1": "1019/54000",
+     "conventionalL2Squared": "338599/11664000000",
+     "conventionalLinf": "1/360",
+     "relativeL1": "1061/300",
+     "relativeL2Squared": "38959/30000",
+     "relativeLinf": "8/15"
+    },
+    "4/5": {
+     "conventionalL1": "241/12000",
+     "conventionalL2Squared": "2091349/46656000000",
+     "conventionalLinf": "7/1800",
+     "relativeL1": "1303/300",
+     "relativeL2Squared": "87151/30000",
+     "relativeLinf": "14/15"
+    }
+   },
+   "familyPairLabels": 28,
+   "models": 47,
+   "results": {
+    "conventionalL1": {
+     "R2": 0.5926731280444577,
+     "leaveDomainR2": [
+      0.5700666387263367,
+      0.6303485731387831
+     ],
+     "leaveDomainRank": [
+      0.8422271181199752,
+      0.8633310142238715
+     ],
+     "rankConcordance": 0.8509105725623582
+    },
+    "conventionalL2": {
+     "R2": 0.6361506779066086,
+     "leaveDomainR2": [
+      0.6138817466668578,
+      0.6727947497653451
+     ],
+     "leaveDomainRank": [
+      0.8417091836734694,
+      0.8660598330241189
+     ],
+     "rankConcordance": 0.8504357993197278
+    },
+    "conventionalLinf": {
+     "R2": 0.601021967663474,
+     "leaveDomainR2": [
+      0.5593449346597519,
+      0.6430837647883234
+     ],
+     "leaveDomainRank": [
+      0.8273693568336425,
+      0.8582135126777984
+     ],
+     "rankConcordance": 0.840267148526077
+    },
+    "relativeL1": {
+     "R2": 0.5806356479756256,
+     "leaveDomainR2": [
+      0.5515768510275201,
+      0.6200067028884214
+     ],
+     "leaveDomainRank": [
+      0.8422271181199752,
+      0.8633310142238715
+     ],
+     "rankConcordance": 0.8509105725623582
+    },
+    "relativeL2": {
+     "R2": 0.6215299852926495,
+     "leaveDomainR2": [
+      0.5974865446070778,
+      0.6612133866031753
+     ],
+     "leaveDomainRank": [
+      0.8422271181199752,
+      0.8633310142238715
+     ],
+     "rankConcordance": 0.8509105725623582
+    },
+    "relativeLinf": {
+     "R2": 0.6381712462611504,
+     "leaveDomainR2": [
+      0.604807412932395,
+      0.6742691075507393
+     ],
+     "leaveDomainRank": [
+      0.8417091836734694,
+      0.8660598330241189
+     ],
+     "rankConcordance": 0.8504357993197278
+    }
+   }
+  }
+ }
+}

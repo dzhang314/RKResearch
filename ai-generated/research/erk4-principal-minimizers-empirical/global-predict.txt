@@ -1,0 +1,13 @@
+Euler top m=1/4 max operator replay gap 4.7407282415894866e-11
+Euler top m=15/16 max operator replay gap 6.082926794855394e-11
+Kaps k=4 max operator replay gap 9.83890455751063e-09
+Kaps k=32 max operator replay gap 3.7896556026103904e-07
+Lorenz (1, 1, 1) max operator replay gap 3.3077642140114847e-10
+Lorenz (-8, 8, 27) max operator replay gap 4.1184075970002845e-10
+viscous Burgers N=32 max operator replay gap 3.2564753032624516e-07
+viscous Burgers N=64 max operator replay gap 2.2075822361855003e-07
+compartment cascade N=12 max operator replay gap 2.7668488965824184e-10
+compartment cascade N=24 max operator replay gap 2.769802885566045e-10
+HIRES resolved repeat max operator replay gap 1.303165011954902e-09
+global principal prediction 1 {'models': 5, 'pairRanks': 0.7214285714285714, 'medianModelMedianAbsLog2Ratio': 0.8679896099662832, 'ties': 112, 'modelRanks': {'top': 0.44642857142857145, 'kaps': 0.9821428571428571, 'lorenz': 0.5892857142857143, 'burgers': 0.8928571428571429, 'hires': 0.6964285714285714}}
+global principal prediction 2 {'models': 5, 'pairRanks': 0.8339285714285715, 'medianModelMedianAbsLog2Ratio': 0.18597445926527129, 'ties': 112, 'modelRanks': {'top': 0.6785714285714286, 'kaps': 0.9821428571428571, 'lorenz': 0.6339285714285714, 'burgers': 0.9821428571428571, 'hires': 0.8928571428571429}}

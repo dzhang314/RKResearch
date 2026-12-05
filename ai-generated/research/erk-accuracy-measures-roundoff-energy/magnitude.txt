@@ -1,0 +1,7 @@
+p 5 SR log RMS ratio R² vs equal-error baseline, no fit {'outputEnergy': (0.2302, 320), 'smallStepEnergy': (0.2573, 320), 'circleEnergy': (0.6867, 320), 'negativeIntervalEnergy': (0.6881, 320), 'sumBSquare': (0.227, 320), 'pointwise': (0.9982, 320), 'finiteBound': (0.9982, 320)}
+p 6 SR log RMS ratio R² vs equal-error baseline, no fit {'outputEnergy': (0.9881, 160), 'smallStepEnergy': (0.9867, 160), 'circleEnergy': (0.9935, 160), 'negativeIntervalEnergy': (0.9919, 160), 'sumBSquare': (0.8719, 160), 'pointwise': (0.9998, 160), 'finiteBound': (0.9998, 160)}
+SR relative phase model observed/predicted RMS ratio (bound/3) 352 0.7749 0.9517 0.999 1.0265 1.052
+q 8 ratio to finite bound min/median/max 0.0 0.33015706896356506 0.36886387365616935
+q 16 ratio to finite bound min/median/max 0.0 0.33227779314417577 0.3635365745038722
+q 24 ratio to finite bound min/median/max 0.0 0.33269095798254544 0.36892222655507617
+q 53 ratio to finite bound min/median/max 0.0 0.33286812467255744 0.36679133457009594

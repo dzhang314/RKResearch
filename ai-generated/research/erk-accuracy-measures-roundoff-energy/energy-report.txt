@@ -1,0 +1,39 @@
+Butcher 5 Cout Cstage E0 circle neginterval 1.62545 0.525991 1.70844 2.04811 1.3966
+Higham-Hall 5 Cout Cstage E0 circle neginterval 2.6514 2.04841 3.35051 4.88287 2.59558
+Higham-Hall S 5 Cout Cstage E0 circle neginterval 1.7319 1.08694 2.04473 6.85752 3.07091
+Bogacki-Shampine 5 Cout Cstage E0 circle neginterval 1.693 0.50553 1.76686 2.09911 1.45493
+Cash-Karp 5 Cout Cstage E0 circle neginterval 1.43365 0.538453 1.53143 1.90918 1.26003
+Dormand-Prince 5 Cout Cstage E0 circle neginterval 2.0547 0.864143 2.22902 8.25035 3.60615
+Fehlberg 5 Cout Cstage E0 circle neginterval 2.05334 0.747822 2.18528 4.42904 2.18455
+Dormand-Prince 65 (5) Cout Cstage E0 circle neginterval 1.71445 0.459823 1.77504 2.23136 1.49618
+Dormand-Prince 65 (6) Cout Cstage E0 circle neginterval 1.93577 0.466458 1.99118 2.46694 1.67751
+Verner 65 (5) Cout Cstage E0 circle neginterval 1.6933 0.480549 1.76017 2.07003 1.45123
+Verner 65 (6) Cout Cstage E0 circle neginterval 1.85105 0.5092 1.91981 2.27313 1.56686
+DVERK 65 (5) Cout Cstage E0 circle neginterval 1.73447 0.528922 1.81332 3.34735 1.78581
+DVERK 65 (6) Cout Cstage E0 circle neginterval 1.95574 0.526606 2.0254 3.48306 1.93164
+Butcher 6 Cout Cstage E0 circle neginterval 2.6348 1.03047 2.82914 3.58215 2.26841
+Fehlberg 7 Cout Cstage E0 circle neginterval 2.07735 0.491474 2.1347 3.04043 1.77917
+Verner 7 Cout Cstage E0 circle neginterval 1.9133 0.426824 1.96033 2.66612 1.63021
+Fehlberg 8 Cout Cstage E0 circle neginterval 2.18179 0.493891 2.23699 3.15618 1.85223
+Verner 8 Cout Cstage E0 circle neginterval 1.87417 0.418994 1.92044 2.62981 1.60027
+RK4 step-doubling 5 Cout Cstage E0 circle neginterval 1.80151 0.388889 1.843 2.08578 1.53412
+midpoint extrap 6 Cout Cstage E0 circle neginterval 2.49923 0.910858 2.66004 3.24955 2.13701
+midpoint extrap 8 Cout Cstage E0 circle neginterval 5.23613 1.48706 5.4432 6.5741 4.34667
+Butcher 6 doubled 7 Cout Cstage E0 circle neginterval 2.76526 0.741864 2.86305 3.46962 2.35837
+Euler extrap 5 Cout Cstage E0 circle neginterval 52.8772 23.2968 57.7819 67.1212 47.7091
+Euler extrap 6 Cout Cstage E0 circle neginterval 164.813 68.9404 178.651 210.616 146.968
+Euler extrap 7 Cout Cstage E0 circle neginterval 530.454 209.039 570.157 678.236 468.102
+Euler extrap 8 Cout Cstage E0 circle neginterval 1748.14 646.247 1863.77 2227.01 1527.86
+Euler Cout Cstage E0 circle neginterval 0.0 0.0 0.0 0.0 0.0
+Heun Cout Cstage E0 circle neginterval 1.0 0.5 1.11803 1.32288 0.816497
+Midpoint Cout Cstage E0 circle neginterval 0.0 1.0 1.0 1.11803 0.763763
+RK2 a=0.1 Cout Cstage E0 circle neginterval 5.09902 5.0 7.14143 7.2111 6.77003
+RK2 a=0.01 Cout Cstage E0 circle neginterval 70.0143 50.0 86.0349 86.0407 85.7428
+RK2 a=0.001 Cout Cstage E0 circle neginterval 706.401 500.0 865.449 865.45 865.16
+RK2 a=0.000001 Cout Cstage E0 circle neginterval 707106.0 500000.0 866025.0 866025.0 866025.0
+RK2 a=100 Cout Cstage E0 circle neginterval 1.41069 0.005 1.4107 1.72918 1.34848
+RK4 Cout Cstage E0 circle neginterval 1.49071 0.5 1.57233 1.8205 1.26375
+RK4 3/8 Cout Cstage E0 circle neginterval 1.51554 0.544862 1.61051 1.92345 1.30719
+ERK5 u=0.3 Cout Cstage E0 circle neginterval 2.13024 0.888565 2.30813 3.62865 1.97341
+ERK5 u=10 Cout Cstage E0 circle neginterval 1.60327 0.720308 1.75765 35.3253 16.0205
+ERK5 u=100 Cout Cstage E0 circle neginterval 1.6127 0.730163 1.77029 377.375 171.689

@@ -1,0 +1,4 @@
+ERK4 true algebraic signed rank5 witness rows ['classical', 'three-eighths', 'conventional-lex', 'relative-L1', 'relative-L2'] det enclosure 1.5888184232220928e-05 1.5888184232220928e-05
+ERK4 true algebraic finite panel quadratic rank8 (contrast7) witness cols [(0, 0), (0, 1), (0, 2), (1, 1), (0, 4), (1, 4), (2, 2), (4, 4)] det enclosure -7.427592830533159e-15 -7.427592830533159e-15
+ERK5 1/720 exact rational rank3 signed/rank5 quadratic (contrast4)
+ERK5 1/1000 exact rational rank3 signed/rank5 quadratic (contrast4)

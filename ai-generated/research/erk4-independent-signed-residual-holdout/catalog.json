@@ -1,0 +1,710 @@
+[
+  {
+    "id": "overdetermined-gauss-newton-flow",
+    "domain": "computational-math",
+    "broad_domain": "computational-math",
+    "subtype": "least-squares-normal-equations",
+    "source": "https://doi.org/10.1007/s10013-020-00441-z",
+    "sourceNote": "The source defines the Gauss\u2013Newton ODE. Here three illustrative residuals in two variables give a genuinely rectangular local least-squares instance; no global convergence assertion.",
+    "why": "Rectangular nonlinear residual and state-dependent normal metric; differs from square continuous Newton root finding and plain gradient flow.",
+    "variables": [
+      "x",
+      "y"
+    ],
+    "aux": [
+      [
+        "r1",
+        "x*x+y-1"
+      ],
+      [
+        "r2",
+        "x+y*y-1/2"
+      ],
+      [
+        "r3",
+        "x+2*y-1/4"
+      ],
+      [
+        "g11",
+        "4*x*x+2"
+      ],
+      [
+        "g12",
+        "2*x+2*y+2"
+      ],
+      [
+        "g22",
+        "4*y*y+5"
+      ],
+      [
+        "v1",
+        "2*x*r1+r2+r3"
+      ],
+      [
+        "v2",
+        "r1+2*y*r2+2*r3"
+      ],
+      [
+        "det",
+        "g11*g22-g12*g12"
+      ]
+    ],
+    "equations": [
+      "(g12*v2-g22*v1)/det",
+      "(g12*v1-g11*v2)/det"
+    ],
+    "x0": [
+      "2/3",
+      "1/4"
+    ],
+    "h": "1/32",
+    "tags": [
+      "rational",
+      "optimization"
+    ],
+    "guard": [],
+    "duplicate_group": "overdetermined-gauss-newton-flow"
+  },
+  {
+    "id": "primal-dual-constraint-flow",
+    "domain": "computational-math",
+    "broad_domain": "computational-math",
+    "subtype": "saddle-dynamics",
+    "source": "https://www.sciencedirect.com/science/article/pii/S1751570X25001001",
+    "sourceNote": "The source discusses Arrow\u2013Hurwicz descent/ascent dynamics. Our illustrative nonlinear equality is not covered by any convex convergence claim.",
+    "why": "Coupled descent/ascent in a primal nonlinear constraint and its multiplier; not unconstrained gradient, root finding, or projection onto a fixed manifold.",
+    "variables": [
+      "x",
+      "y",
+      "lam"
+    ],
+    "aux": [],
+    "equations": [
+      "1-x-x**3-lam*y",
+      "1-y-lam*x",
+      "x*y-1/2"
+    ],
+    "x0": [
+      "3/4",
+      "2/3",
+      "1/5"
+    ],
+    "h": "1/32",
+    "tags": [
+      "cubic",
+      "optimization",
+      "saddle"
+    ],
+    "guard": [],
+    "duplicate_group": "primal-dual-constraint-flow"
+  },
+  {
+    "id": "graph-log-mean-transport",
+    "domain": "computational-math",
+    "broad_domain": "computational-math",
+    "subtype": "discrete-transport-metric",
+    "source": "https://arxiv.org/abs/1102.5238",
+    "sourceNote": "Logarithmic mean from the finite-state transport metric; use the quadratic energy plus a fixed linear potential rather than entropy, so the field remains nonlinear.",
+    "why": "State-dependent pair mobility in the logarithmic-mean transport geometry; quadratic potential does not reduce to the earlier linear Markov or local Fisher\u2013Rao gradient flows.",
+    "variables": [
+      "p0",
+      "p1",
+      "p2"
+    ],
+    "aux": [
+      [
+        "m01",
+        "(p0-p1)/(log(p0)-log(p1))"
+      ],
+      [
+        "m12",
+        "(p1-p2)/(log(p1)-log(p2))"
+      ],
+      [
+        "j01",
+        "m01*(p1+1/4-p0)"
+      ],
+      [
+        "j12",
+        "m12*(p2-1/8-p1-1/4)"
+      ]
+    ],
+    "equations": [
+      "j01",
+      "j12-j01",
+      "-j12"
+    ],
+    "x0": [
+      "1/2",
+      "1",
+      "3/2"
+    ],
+    "h": "1/64",
+    "tags": [
+      "logarithmic",
+      "mass-conservation"
+    ],
+    "guard": [
+      "positive",
+      "ordered-separated"
+    ],
+    "duplicate_group": "graph-log-mean-transport"
+  },
+  {
+    "id": "continuous-qr-log-growth",
+    "domain": "computational-math",
+    "broad_domain": "computational-math",
+    "subtype": "matrix-factorization-on-frame",
+    "source": "https://doi.org/10.1137/S0036142993247311",
+    "sourceNote": "Continuous-QR equations on O(3), Q'=Q S with S skew from the strict lower part of B=Q^T A(t) Q; log diagonal growth has derivative diag(B). A(t) is illustrative noncommuting forcing.",
+    "why": "Nonlinear orthogonal-frame evolution with accumulated triangular growth rates; unlike evolving the original linear system, eigenvector gradient, or matrix square-root flow.",
+    "variables": [
+      "q00",
+      "q01",
+      "q02",
+      "q10",
+      "q11",
+      "q12",
+      "q20",
+      "q21",
+      "q22",
+      "l0",
+      "l1",
+      "l2"
+    ],
+    "aux": [
+      [
+        "a00",
+        "-1"
+      ],
+      [
+        "a01",
+        "t+1/2"
+      ],
+      [
+        "a02",
+        "1/4"
+      ],
+      [
+        "a10",
+        "-1/3"
+      ],
+      [
+        "a11",
+        "-1/2"
+      ],
+      [
+        "a12",
+        "sin(t)"
+      ],
+      [
+        "a20",
+        "t/3"
+      ],
+      [
+        "a21",
+        "1/5"
+      ],
+      [
+        "a22",
+        "-3/4"
+      ],
+      [
+        "z00",
+        "a00*q00+a01*q10+a02*q20"
+      ],
+      [
+        "z01",
+        "a00*q01+a01*q11+a02*q21"
+      ],
+      [
+        "z02",
+        "a00*q02+a01*q12+a02*q22"
+      ],
+      [
+        "z10",
+        "a10*q00+a11*q10+a12*q20"
+      ],
+      [
+        "z11",
+        "a10*q01+a11*q11+a12*q21"
+      ],
+      [
+        "z12",
+        "a10*q02+a11*q12+a12*q22"
+      ],
+      [
+        "z20",
+        "a20*q00+a21*q10+a22*q20"
+      ],
+      [
+        "z21",
+        "a20*q01+a21*q11+a22*q21"
+      ],
+      [
+        "z22",
+        "a20*q02+a21*q12+a22*q22"
+      ],
+      [
+        "b00",
+        "q00*z00+q10*z10+q20*z20"
+      ],
+      [
+        "b01",
+        "q00*z01+q10*z11+q20*z21"
+      ],
+      [
+        "b02",
+        "q00*z02+q10*z12+q20*z22"
+      ],
+      [
+        "b10",
+        "q01*z00+q11*z10+q21*z20"
+      ],
+      [
+        "b11",
+        "q01*z01+q11*z11+q21*z21"
+      ],
+      [
+        "b12",
+        "q01*z02+q11*z12+q21*z22"
+      ],
+      [
+        "b20",
+        "q02*z00+q12*z10+q22*z20"
+      ],
+      [
+        "b21",
+        "q02*z01+q12*z11+q22*z21"
+      ],
+      [
+        "b22",
+        "q02*z02+q12*z12+q22*z22"
+      ],
+      [
+        "s01",
+        "-b10"
+      ],
+      [
+        "s02",
+        "-b20"
+      ],
+      [
+        "s10",
+        "b10"
+      ],
+      [
+        "s12",
+        "-b21"
+      ],
+      [
+        "s20",
+        "b20"
+      ],
+      [
+        "s21",
+        "b21"
+      ]
+    ],
+    "equations": [
+      "q01*s10+q02*s20",
+      "q00*s01+q02*s21",
+      "q00*s02+q01*s12",
+      "q11*s10+q12*s20",
+      "q10*s01+q12*s21",
+      "q10*s02+q11*s12",
+      "q21*s10+q22*s20",
+      "q20*s01+q22*s21",
+      "q20*s02+q21*s12",
+      "b00",
+      "b11",
+      "b22"
+    ],
+    "x0": [
+      "3/5",
+      "-12/25",
+      "16/25",
+      "4/5",
+      "9/25",
+      "-12/25",
+      "0",
+      "4/5",
+      "3/5",
+      "0",
+      "0",
+      "0"
+    ],
+    "h": "1/32",
+    "tags": [
+      "time-dependent",
+      "manifold",
+      "matrix"
+    ],
+    "guard": [
+      "orthogonal-initial"
+    ],
+    "duplicate_group": "continuous-qr-log-growth"
+  },
+  {
+    "id": "bouc-wen-positive-loading",
+    "domain": "mechanics-materials",
+    "broad_domain": "mechanics-materials",
+    "subtype": "hysteretic-memory",
+    "source": "https://doi.org/10.1061/JMCEA3.0002106",
+    "sourceNote": "Bouc\u2013Wen positive velocity and positive internal state branch with exponent 3. Every reference and stage stays in this smooth branch; not a nonsmooth event test.",
+    "why": "Phenomenological restoring-force memory with rate-dependent saturation of internal displacement; unlike prior friction bristle or polarization relaxation.",
+    "variables": [
+      "x",
+      "v",
+      "z"
+    ],
+    "aux": [],
+    "equations": [
+      "v",
+      "1+sin(t)/4-v/5-2*x/5-3*z/5",
+      "v*(1-3*z**3/2)"
+    ],
+    "x0": [
+      "1/4",
+      "3/5",
+      "3/10"
+    ],
+    "h": "1/32",
+    "tags": [
+      "time-dependent",
+      "quartic",
+      "hysteresis"
+    ],
+    "guard": [
+      "positive-loading"
+    ],
+    "duplicate_group": "bouc-wen-positive-loading"
+  },
+  {
+    "id": "giesekus-tensor-shear",
+    "domain": "mechanics-materials",
+    "broad_domain": "mechanics-materials",
+    "subtype": "tensor-constitutive-relaxation",
+    "source": "https://doi.org/10.1016/0377-0257(82)85016-7",
+    "sourceNote": "Analyst-selected dimensionless parameters, initial state and short smooth IVP; not a reproduction of physical calibration.",
+    "why": "Quadratic tensor mobility and relaxation; same broad viscoelastic application as FENE-P but a distinct constitutive equation, not a parameter variant.",
+    "variables": [
+      "a",
+      "b",
+      "c"
+    ],
+    "aux": [],
+    "equations": [
+      "2*c-(a-1)-((a-1)**2+c*c)/4",
+      "-(b-1)-((b-1)**2+c*c)/4",
+      "b-c-c*(a+b-2)/4"
+    ],
+    "x0": [
+      "5/4",
+      "1",
+      "1/4"
+    ],
+    "h": "1/64",
+    "tags": [
+      "quadratic-tensor",
+      "rheology"
+    ],
+    "guard": [
+      "positive-definite"
+    ],
+    "duplicate_group": "giesekus-tensor-shear"
+  },
+  {
+    "id": "homogeneous-k-epsilon",
+    "domain": "continuum",
+    "broad_domain": "continuum",
+    "subtype": "two-scale-closure",
+    "source": "https://doi.org/10.1016/0045-7825(74)90029-2",
+    "sourceNote": "Standard k\u2013epsilon closure with uniform prescribed shear and no spatial transport; nondimensional local equations, no physical design target.",
+    "why": "Homogeneous positive two-scale closure balancing production and dissipation; not a single relaxation constant or discretized velocity equation.",
+    "variables": [
+      "k",
+      "e"
+    ],
+    "aux": [
+      [
+        "prod",
+        "9*k*k/(25*e)"
+      ]
+    ],
+    "equations": [
+      "prod-e",
+      "(36*e*prod)/(25*k)-(48*e*e)/(25*k)"
+    ],
+    "x0": [
+      "3/2",
+      "1/2"
+    ],
+    "h": "1/64",
+    "tags": [
+      "rational",
+      "positive"
+    ],
+    "guard": [
+      "positive"
+    ],
+    "duplicate_group": "homogeneous-k-epsilon"
+  },
+  {
+    "id": "shallow-water-periodic-pressure",
+    "domain": "continuum",
+    "broad_domain": "continuum",
+    "subtype": "coupled-pressure-conservation",
+    "source": "https://publications.imp.fu-berlin.de/478/",
+    "sourceNote": "Flat-bottom Saint-Venant flux F=(m,m\u00b2/d+d\u00b2/2); illustrative centered flux plus fixed constant numerical dissipation. One three-cell periodic mesh, smooth positive-depth evolution, no shock crossing.",
+    "why": "Nonlinear depth/momentum pressure flux coupling in a conservative semidiscrete system; unlike scalar Burgers, passive transport, or hillslope reservoir equations.",
+    "variables": [
+      "d0",
+      "d1",
+      "d2",
+      "m0",
+      "m1",
+      "m2"
+    ],
+    "aux": [
+      [
+        "f0",
+        "m0*m0/d0+d0*d0/2"
+      ],
+      [
+        "f1",
+        "m1*m1/d1+d1*d1/2"
+      ],
+      [
+        "f2",
+        "m2*m2/d2+d2*d2/2"
+      ]
+    ],
+    "equations": [
+      "(m2-m1)/2+(d1-2*d0+d2)",
+      "(m0-m2)/2+(d2-2*d1+d0)",
+      "(m1-m0)/2+(d0-2*d2+d1)",
+      "(f2-f1)/2+(m1-2*m0+m2)",
+      "(f0-f2)/2+(m2-2*m1+m0)",
+      "(f1-f0)/2+(m0-2*m2+m1)"
+    ],
+    "x0": [
+      "1",
+      "5/4",
+      "3/4",
+      "1/5",
+      "1/4",
+      "1/10"
+    ],
+    "h": "1/128",
+    "tags": [
+      "rational",
+      "conservation",
+      "semidiscrete"
+    ],
+    "guard": [
+      "water-depth"
+    ],
+    "duplicate_group": "shallow-water-periodic-pressure"
+  },
+  {
+    "id": "flrw-exponential-scalar-field",
+    "domain": "cosmology",
+    "broad_domain": "cosmology",
+    "subtype": "self-consistent-cosmological-expansion",
+    "source": "https://doi.org/10.1103/PhysRevD.57.4686",
+    "sourceNote": "Spatially flat expanding FLRW model with exponential scalar potential and dust, in cosmic time and normalized 8\u03c0G=1 units. Illustrative local experiment.",
+    "why": "Scalar kinetic/potential and fluid density determine an expanding rate via the Friedmann constraint; unlike equilibrium TOV radius ODE.",
+    "variables": [
+      "phi",
+      "v",
+      "rho"
+    ],
+    "aux": [
+      [
+        "pot",
+        "exp(-2*phi)"
+      ],
+      [
+        "hub",
+        "sqrt((rho+v*v/2+pot)/3)"
+      ]
+    ],
+    "equations": [
+      "v",
+      "-3*hub*v+2*pot",
+      "-3*hub*rho"
+    ],
+    "x0": [
+      "1/4",
+      "1/5",
+      "3/4"
+    ],
+    "h": "1/64",
+    "tags": [
+      "exp",
+      "sqrt",
+      "constraint"
+    ],
+    "guard": [
+      "positive-density"
+    ],
+    "duplicate_group": "flrw-exponential-scalar-field"
+  },
+  {
+    "id": "cattaneo-thermal-flux-memory",
+    "domain": "continuum",
+    "broad_domain": "continuum",
+    "subtype": "hyperbolic-flux-relaxation",
+    "source": "https://www.sciencedirect.com/science/article/pii/S0735193307001637",
+    "sourceNote": "Maxwell\u2013Cattaneo heat-flux equation and energy conservation, with illustrative nonlinear conductivity 1+T\u00b2 and one periodic staggered mesh; original Cattaneo (1958), CRAS 247, 431\u2013433, record https://cir.nii.ac.jp/crid/1572261550139130624. The cited analytical study treats constant conductivity; ours is a nonlinear constitutive variant.",
+    "why": "Dynamic heat flux is a separate relaxation variable, giving temperature/flux storage; differs structurally from Fourier diffusion and the earlier log-state treatment of heat.",
+    "variables": [
+      "T0",
+      "T1",
+      "T2",
+      "q0",
+      "q1",
+      "q2"
+    ],
+    "aux": [
+      [
+        "j0",
+        "(1+((T0+T1)/2)**2)*(T1-T0)"
+      ],
+      [
+        "j1",
+        "(1+((T1+T2)/2)**2)*(T2-T1)"
+      ],
+      [
+        "j2",
+        "(1+((T2+T0)/2)**2)*(T0-T2)"
+      ]
+    ],
+    "equations": [
+      "q2-q0",
+      "q0-q1",
+      "q1-q2",
+      "-2*(q0+j0)",
+      "-2*(q1+j1)",
+      "-2*(q2+j2)"
+    ],
+    "x0": [
+      "1",
+      "5/4",
+      "3/4",
+      "1/8",
+      "-1/8",
+      "1/16"
+    ],
+    "h": "1/128",
+    "tags": [
+      "cubic",
+      "semidiscrete",
+      "flux-memory"
+    ],
+    "guard": [
+      "temperature-positive"
+    ],
+    "duplicate_group": "cattaneo-thermal-flux-memory"
+  },
+  {
+    "id": "isoelastic-cournot-adjustment",
+    "domain": "economics",
+    "broad_domain": "economics",
+    "subtype": "reciprocal-aggregate-marginal-feedback",
+    "source": "https://www.sciencedirect.com/science/article/abs/pii/S0096300313000192",
+    "sourceNote": "Isoelastic Cournot demand p=1/sum(q) as in continuous-time adjustment literature; illustrative multiplicative gradient adjustment and quadratic costs, used only as a mathematical IVP.",
+    "why": "Reciprocal aggregate demand and heterogeneous marginal-cost adjustment; not linear-demand LV, Kaldor investment, or Ramsey growth.",
+    "variables": [
+      "q0",
+      "q1",
+      "q2"
+    ],
+    "aux": [
+      [
+        "price",
+        "1/(q0+q1+q2)"
+      ]
+    ],
+    "equations": [
+      "q0*(price-q0*price*price-1/8-1/16*q0)",
+      "q1*(price-q1*price*price-1/10-1/18*q1)",
+      "q2*(price-q2*price*price-1/12-1/20*q2)"
+    ],
+    "x0": [
+      "3/4",
+      "1",
+      "5/4"
+    ],
+    "h": "1/16",
+    "tags": [
+      "rational",
+      "aggregate-feedback"
+    ],
+    "guard": [
+      "positive"
+    ],
+    "duplicate_group": "isoelastic-cournot-adjustment"
+  },
+  {
+    "id": "normalized-nonlinear-alignment",
+    "domain": "network-dynamics",
+    "broad_domain": "network-dynamics",
+    "subtype": "row-normalized-state-dependent-interactions",
+    "source": "https://doi.org/10.1137/120901866",
+    "sourceNote": "Motsch\u2013Tadmor normalized continuous consensus model, with smooth positive illustrative influence 1/(1+r\u00b2); generic mathematical network, no real-person interactions.",
+    "why": "State-dependent asymmetric row normalization of symmetric pair interactions; unlike fixed-weight Markov exchange or phase-sine Kuramoto coupling.",
+    "variables": [
+      "x0",
+      "x1",
+      "x2",
+      "x3"
+    ],
+    "aux": [
+      [
+        "a01",
+        "1/(1+(x1-x0)**2)"
+      ],
+      [
+        "a02",
+        "1/(1+(x2-x0)**2)"
+      ],
+      [
+        "a03",
+        "1/(1+(x3-x0)**2)"
+      ],
+      [
+        "a12",
+        "1/(1+(x2-x1)**2)"
+      ],
+      [
+        "a13",
+        "1/(1+(x3-x1)**2)"
+      ],
+      [
+        "a23",
+        "1/(1+(x3-x2)**2)"
+      ]
+    ],
+    "equations": [
+      "(a01*(x1-x0)+a02*(x2-x0)+a03*(x3-x0))/(1+a01+a02+a03)",
+      "(a01*(x0-x1)+a12*(x2-x1)+a13*(x3-x1))/(1+a01+a12+a13)",
+      "(a02*(x0-x2)+a12*(x1-x2)+a23*(x3-x2))/(1+a02+a12+a23)",
+      "(a03*(x0-x3)+a13*(x1-x3)+a23*(x2-x3))/(1+a03+a13+a23)"
+    ],
+    "x0": [
+      "-1",
+      "-1/4",
+      "3/4",
+      "2"
+    ],
+    "h": "1/32",
+    "tags": [
+      "rational",
+      "translation-invariant"
+    ],
+    "guard": [],
+    "duplicate_group": "normalized-nonlinear-alignment"
+  }
+]

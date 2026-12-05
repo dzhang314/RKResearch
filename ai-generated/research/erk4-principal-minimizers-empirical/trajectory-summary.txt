@@ -1,0 +1,150 @@
+truncFinal_short models 10 informative 9 cells 34 omitted 0
+  classical geo model/domain 1.0 1.0 median 1.0 better/worse 0 0 best 2.0
+  three-eighths geo model/domain 0.740879 0.740879 median 0.870582 better/worse 7 2 best 5.0
+  relative-lex geo model/domain 0.70309 0.70309 median 0.888116 better/worse 7 2 best 0
+  relative-L1 geo model/domain 0.81894 0.81894 median 0.918798 better/worse 7 2 best 0
+  relative-L2 geo model/domain 0.711839 0.711839 median 0.899901 better/worse 7 2 best 1.0
+  conventional-lex geo model/domain 0.688932 0.688932 median 0.889078 better/worse 7 2 best 0
+  conventional-L1 geo model/domain 0.718478 0.718478 median 0.896556 better/worse 7 2 best 0
+  conventional-L2 geo model/domain 0.631051 0.631051 median 0.890178 better/worse 7 2 best 1.0
+ ranks {'relative-lex': 0.5783730158730158, 'relative-L1': 0.4494047619047619, 'relative-L2': 0.5168650793650793, 'conventional-lex': 0.6121031746031746, 'conventional-L1': 0.4851190476190476, 'conventional-L2': 0.5843253968253969}
+truncPeak_short models 10 informative 9 cells 34 omitted 0
+  classical geo model/domain 1.0 1.0 median 1.0 better/worse 0 0 best 4.0
+  three-eighths geo model/domain 1.068784 1.068784 median 1.000015 better/worse 4 5 best 3.0
+  relative-lex geo model/domain 1.040818 1.040818 median 1.000014 better/worse 4 5 best 0
+  relative-L1 geo model/domain 0.994867 0.994867 median 0.960101 better/worse 5 4 best 1.0
+  relative-L2 geo model/domain 0.995035 0.995035 median 0.988181 better/worse 5 4 best 0
+  conventional-lex geo model/domain 1.032086 1.032086 median 1.004406 better/worse 3 6 best 0
+  conventional-L1 geo model/domain 1.009543 1.009543 median 0.980598 better/worse 5 4 best 0
+  conventional-L2 geo model/domain 1.02608 1.02608 median 1.000015 better/worse 4 5 best 1.0
+ ranks {'relative-lex': 0.4742063492063492, 'relative-L1': 0.48412698412698413, 'relative-L2': 0.46825396825396826, 'conventional-lex': 0.44047619047619047, 'conventional-L1': 0.4801587301587302, 'conventional-L2': 0.4523809523809524}
+truncFinal_long models 10 informative 9 cells 34 omitted 0
+  classical geo model/domain 1.0 1.0 median 1.0 better/worse 0 0 best 4.0
+  three-eighths geo model/domain 1.072735 1.072735 median 0.956679 better/worse 5 4 best 5.0
+  relative-lex geo model/domain 1.074296 1.074296 median 0.96945 better/worse 5 4 best 0
+  relative-L1 geo model/domain 1.071799 1.071799 median 0.978961 better/worse 5 4 best 0
+  relative-L2 geo model/domain 1.040696 1.040696 median 0.980547 better/worse 5 4 best 0
+  conventional-lex geo model/domain 1.017952 1.017952 median 0.981229 better/worse 5 4 best 0
+  conventional-L1 geo model/domain 1.048349 1.048349 median 0.978722 better/worse 5 4 best 0
+  conventional-L2 geo model/domain 1.03011 1.03011 median 0.980164 better/worse 5 4 best 0
+ ranks {'relative-lex': 0.49603174603174605, 'relative-L1': 0.4444444444444445, 'relative-L2': 0.44047619047619047, 'conventional-lex': 0.47023809523809523, 'conventional-L1': 0.44841269841269843, 'conventional-L2': 0.44642857142857145}
+truncPeak_long models 10 informative 9 cells 34 omitted 0
+  classical geo model/domain 1.0 1.0 median 1.0 better/worse 0 0 best 4.0
+  three-eighths geo model/domain 0.941208 0.941208 median 1.000015 better/worse 4 5 best 4.0
+  relative-lex geo model/domain 0.946166 0.946166 median 1.000014 better/worse 4 5 best 0
+  relative-L1 geo model/domain 0.963233 0.963233 median 0.973123 better/worse 5 4 best 1.0
+  relative-L2 geo model/domain 0.925893 0.925893 median 0.976248 better/worse 5 4 best 0
+  conventional-lex geo model/domain 0.892614 0.892614 median 0.999558 better/worse 5 4 best 0
+  conventional-L1 geo model/domain 0.928712 0.928712 median 0.990585 better/worse 5 4 best 0
+  conventional-L2 geo model/domain 0.905737 0.905737 median 0.995224 better/worse 5 4 best 0
+ ranks {'relative-lex': 0.5079365079365079, 'relative-L1': 0.43253968253968256, 'relative-L2': 0.44642857142857145, 'conventional-lex': 0.4742063492063492, 'conventional-L1': 0.44246031746031744, 'conventional-L2': 0.46825396825396826}
+truncFinal_None models 10 informative 9 cells 68 omitted 0
+  classical geo model/domain 1.0 1.0 median 1.0 better/worse 0 0 best 2.0
+  three-eighths geo model/domain 0.891497 0.891497 median 0.928257 better/worse 6 3 best 5.0
+  relative-lex geo model/domain 0.869095 0.869095 median 0.955553 better/worse 6 3 best 0
+  relative-L1 geo model/domain 0.936877 0.936877 median 0.971731 better/worse 6 3 best 0
+  relative-L2 geo model/domain 0.860702 0.860702 median 0.902955 better/worse 6 3 best 1.0
+  conventional-lex geo model/domain 0.837436 0.837436 median 0.978859 better/worse 5 4 best 0
+  conventional-L1 geo model/domain 0.86788 0.86788 median 0.969881 better/worse 6 3 best 0
+  conventional-L2 geo model/domain 0.806258 0.806258 median 0.978245 better/worse 5 4 best 1.0
+ ranks {'relative-lex': 0.5372023809523809, 'relative-L1': 0.44692460317460314, 'relative-L2': 0.47867063492063494, 'conventional-lex': 0.5411706349206349, 'conventional-L1': 0.466765873015873, 'conventional-L2': 0.5153769841269842}
+truncPeak_None models 10 informative 9 cells 68 omitted 0
+  classical geo model/domain 1.0 1.0 median 1.0 better/worse 0 0 best 3.0
+  three-eighths geo model/domain 1.002969 1.002969 median 0.976898 better/worse 5 4 best 5.0
+  relative-lex geo model/domain 0.992364 0.992364 median 0.980828 better/worse 5 4 best 0
+  relative-L1 geo model/domain 0.978922 0.978922 median 0.953323 better/worse 6 3 best 1.0
+  relative-L2 geo model/domain 0.959842 0.959842 median 0.969517 better/worse 6 3 best 0
+  conventional-lex geo model/domain 0.95982 0.95982 median 0.992538 better/worse 5 4 best 0
+  conventional-L1 geo model/domain 0.968284 0.968284 median 0.963281 better/worse 6 3 best 0
+  conventional-L2 geo model/domain 0.964032 0.964032 median 0.989236 better/worse 5 4 best 0
+ ranks {'relative-lex': 0.4910714285714286, 'relative-L1': 0.4583333333333333, 'relative-L2': 0.4573412698412698, 'conventional-lex': 0.4573412698412699, 'conventional-L1': 0.46130952380952384, 'conventional-L2': 0.46031746031746035}
+coefficientFinal_11 models 10 informative 10 cells 34 omitted 0
+  classical geo model/domain 1.0 1.0 median 1.0 better/worse 0 0 best 0
+  three-eighths geo model/domain 0.000648 0.000648 median 0.000958 better/worse 10 0 best 10.0
+  relative-lex geo model/domain 0.588054 0.588054 median 0.523029 better/worse 10 0 best 0
+  relative-L1 geo model/domain 0.045945 0.045945 median 0.038233 better/worse 10 0 best 0
+  relative-L2 geo model/domain 0.466469 0.466469 median 0.491926 better/worse 10 0 best 0
+  conventional-lex geo model/domain 0.626244 0.626244 median 0.531456 better/worse 9 1 best 0
+  conventional-L1 geo model/domain 0.094302 0.094302 median 0.085442 better/worse 9 1 best 0
+  conventional-L2 geo model/domain 0.578612 0.578612 median 0.512601 better/worse 10 0 best 0
+arithmeticFinal_11 models 10 informative 10 cells 34 omitted 0
+  classical geo model/domain 1.0 1.0 median 1.0 better/worse 0 0 best 3.0
+  three-eighths geo model/domain 1.041682 1.041682 median 0.947821 better/worse 5 5 best 1.0
+  relative-lex geo model/domain 1.629017 1.629017 median 1.302649 better/worse 2 8 best 0
+  relative-L1 geo model/domain 0.683577 0.683577 median 0.78779 better/worse 6 4 best 3.0
+  relative-L2 geo model/domain 0.993253 0.993253 median 1.060892 better/worse 4 6 best 1.0
+  conventional-lex geo model/domain 1.583981 1.583981 median 1.418237 better/worse 2 8 best 0
+  conventional-L1 geo model/domain 1.37183 1.37183 median 1.209867 better/worse 3 7 best 0
+  conventional-L2 geo model/domain 0.910642 0.910642 median 0.908588 better/worse 6 4 best 2.0
+totalFinal_11 models 10 informative 10 cells 34 omitted 0
+  classical geo model/domain 1.0 1.0 median 1.0 better/worse 0 0 best 0
+  three-eighths geo model/domain 0.742972 0.742972 median 0.899586 better/worse 6 3 best 1.5
+  relative-lex geo model/domain 1.017317 1.017317 median 1.049323 better/worse 5 5 best 0
+  relative-L1 geo model/domain 0.58703 0.58703 median 0.674872 better/worse 8 2 best 3.5
+  relative-L2 geo model/domain 0.79592 0.79592 median 0.97426 better/worse 6 3 best 2.0
+  conventional-lex geo model/domain 0.910603 0.910603 median 0.980077 better/worse 5 5 best 1.5
+  conventional-L1 geo model/domain 0.945431 0.945431 median 0.987718 better/worse 6 4 best 0
+  conventional-L2 geo model/domain 0.619098 0.619098 median 0.713565 better/worse 8 2 best 1.5
+coefficientFinal_24 models 10 informative 10 cells 34 omitted 0
+  classical geo model/domain 1.0 1.0 median 1.0 better/worse 0 0 best 0
+  three-eighths geo model/domain 0.000649 0.000649 median 0.000955 better/worse 10 0 best 9.0
+  relative-lex geo model/domain 0.019871 0.019871 median 0.017898 better/worse 10 0 best 0
+  relative-L1 geo model/domain 0.011452 0.011452 median 0.016662 better/worse 10 0 best 1.0
+  relative-L2 geo model/domain 0.626093 0.626093 median 0.529407 better/worse 9 1 best 0
+  conventional-lex geo model/domain 0.410294 0.410294 median 0.4815 better/worse 10 0 best 0
+  conventional-L1 geo model/domain 0.580334 0.580334 median 0.517127 better/worse 10 0 best 0
+  conventional-L2 geo model/domain 0.021732 0.021732 median 0.020835 better/worse 10 0 best 0
+arithmeticFinal_24 models 10 informative 10 cells 34 omitted 0
+  classical geo model/domain 1.0 1.0 median 1.0 better/worse 0 0 best 4.0
+  three-eighths geo model/domain 1.613237 1.613237 median 1.143967 better/worse 4 6 best 1.0
+  relative-lex geo model/domain 1.839148 1.839148 median 1.250891 better/worse 4 6 best 1.0
+  relative-L1 geo model/domain 1.562487 1.562487 median 1.423875 better/worse 4 6 best 0
+  relative-L2 geo model/domain 1.767165 1.767165 median 1.436246 better/worse 2 8 best 1.0
+  conventional-lex geo model/domain 2.011414 2.011414 median 1.535489 better/worse 4 6 best 2.0
+  conventional-L1 geo model/domain 2.149552 2.149552 median 1.481276 better/worse 2 8 best 0
+  conventional-L2 geo model/domain 1.853701 1.853701 median 1.359382 better/worse 4 6 best 1.0
+totalFinal_24 models 10 informative 10 cells 34 omitted 0
+  classical geo model/domain 1.0 1.0 median 1.0 better/worse 0 0 best 5.0
+  three-eighths geo model/domain 1.2131 1.2131 median 0.992154 better/worse 5 5 best 4.0
+  relative-lex geo model/domain 1.164845 1.164845 median 1.040422 better/worse 3 7 best 0
+  relative-L1 geo model/domain 1.125116 1.125116 median 1.009954 better/worse 4 6 best 0
+  relative-L2 geo model/domain 1.051954 1.051954 median 1.037075 better/worse 4 6 best 0
+  conventional-lex geo model/domain 1.137475 1.137475 median 1.091774 better/worse 4 6 best 0
+  conventional-L1 geo model/domain 1.211243 1.211243 median 1.036419 better/worse 4 6 best 0
+  conventional-L2 geo model/domain 1.117693 1.117693 median 1.011096 better/worse 5 5 best 1.0
+coefficientFinal_53 models 10 informative 10 cells 34 omitted 0
+  classical geo model/domain 1.0 1.0 median 1.0 better/worse 0 0 best 0
+  three-eighths geo model/domain 0.000649 0.000649 median 0.000955 better/worse 10 0 best 10.0
+  relative-lex geo model/domain 0.808601 0.808601 median 0.97279 better/worse 9 1 best 0
+  relative-L1 geo model/domain 0.49826 0.49826 median 0.499918 better/worse 10 0 best 0
+  relative-L2 geo model/domain 0.494488 0.494488 median 0.484773 better/worse 9 1 best 0
+  conventional-lex geo model/domain 0.064742 0.064742 median 0.065686 better/worse 9 1 best 0
+  conventional-L1 geo model/domain 0.599429 0.599429 median 0.518197 better/worse 9 1 best 0
+  conventional-L2 geo model/domain 0.577927 0.577927 median 0.511712 better/worse 10 0 best 0
+arithmeticFinal_53 models 10 informative 10 cells 34 omitted 0
+  classical geo model/domain 1.0 1.0 median 1.0 better/worse 0 0 best 1.0
+  three-eighths geo model/domain 1.055591 1.055591 median 1.08373 better/worse 4 6 best 2.0
+  relative-lex geo model/domain 1.349273 1.349273 median 1.32852 better/worse 2 8 best 1.0
+  relative-L1 geo model/domain 1.088463 1.088463 median 1.271267 better/worse 4 6 best 1.0
+  relative-L2 geo model/domain 1.068703 1.068703 median 1.029053 better/worse 5 5 best 1.0
+  conventional-lex geo model/domain 1.102867 1.102867 median 0.941612 better/worse 5 5 best 1.0
+  conventional-L1 geo model/domain 1.126415 1.126415 median 1.088211 better/worse 4 6 best 2.0
+  conventional-L2 geo model/domain 0.836245 0.836245 median 1.020098 better/worse 5 5 best 1.0
+totalFinal_53 models 10 informative 9 cells 34 omitted 0
+  classical geo model/domain 1.0 1.0 median 1.0 better/worse 0 0 best 4.0
+  three-eighths geo model/domain 1.072738 1.072738 median 0.956679 better/worse 5 4 best 5.0
+  relative-lex geo model/domain 1.074301 1.074301 median 0.96945 better/worse 5 4 best 0
+  relative-L1 geo model/domain 1.0718 1.0718 median 0.978961 better/worse 5 4 best 0
+  relative-L2 geo model/domain 1.040696 1.040696 median 0.980547 better/worse 5 4 best 0
+  conventional-lex geo model/domain 1.017954 1.017954 median 0.981229 better/worse 5 4 best 0
+  conventional-L1 geo model/domain 1.048349 1.048349 median 0.978722 better/worse 5 4 best 0
+  conventional-L2 geo model/domain 1.030118 1.030118 median 0.980164 better/worse 5 4 best 0
+Kepler/rigid body invariant long endpoint models 2 informative 2 cells 8 omitted 208
+  classical geo model/domain 1.0 1.0 median 1.0 better/worse 0 0 best 1.0
+  three-eighths geo model/domain 1.589065 1.589065 median 1.589065 better/worse 1 1 best 1.0
+  relative-lex geo model/domain 1.499102 1.499102 median 1.499102 better/worse 1 1 best 0
+  relative-L1 geo model/domain 1.40759 1.40759 median 1.40759 better/worse 0 2 best 0
+  relative-L2 geo model/domain 1.283432 1.283432 median 1.283432 better/worse 0 2 best 0
+  conventional-lex geo model/domain 1.185422 1.185422 median 1.185422 better/worse 0 2 best 0
+  conventional-L1 geo model/domain 1.32812 1.32812 median 1.32812 better/worse 0 2 best 0
+  conventional-L2 geo model/domain 1.245097 1.245097 median 1.245097 better/worse 0 2 best 0

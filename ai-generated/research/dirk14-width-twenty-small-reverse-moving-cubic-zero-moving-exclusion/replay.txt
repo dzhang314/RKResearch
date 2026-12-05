@@ -1,0 +1,7 @@
+pin dirk14-width-twenty-unmarked-forward-core-weighted-coupling 457489504517f2d5572979e991c4ee3bddf6a7ea7ff3498710c94b919789311a
+pin dirk14-width-twenty-rank-nineteen-k2-rank-four-nongauss-two-receivers-exclusion c6094808642830e8d2318ef2d031275e8c6d277439cdcd9d75389648ded8b86a
+pin dirk14-width-twenty-small-forward-small-reverse-zero-moving-complete 6e13fe0912eb24afcf1b1b92419eb57b178b60411c0c49cc8d7eea3851e891e5
+pin dirk14-width-twenty-rank-nineteen-k2-zero-moving-invariant-forward-cubic-exclusion 186381179c024fda6f6fa6e12628323b15d37708b47a739515b30e0908601376
+pin dirk14-width-twenty-rank-nineteen-k2-rank-four-three-forward-core-complete 5fe2b91e0639447821e2ad425468b7dc551576a833ef891d3a470f6dc88a199e
+moving cubic: actual separate-mask and common-fibre counts and receiver degrees
+1470 Gaussian-only cubic affine two-receiver roles at each of two split primes

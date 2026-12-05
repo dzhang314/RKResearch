@@ -1,0 +1,4 @@
+31,200 original donor/first-clean pairs have full rank, including all exceptional candidate abscissae.
+368,799 integral fourth-dirty determinants; 133,285 polynomial factors divided only after exact number-field certification.
+2,105,494 first-three inlets and 150 final four-point matrices tested; the single bad-leading case excludes directly over the number field in six orders.
+All 25 fixed donor/half-index pairs excluded: no multidirty twelve-clock tableau in the stated minimal-donor chart.

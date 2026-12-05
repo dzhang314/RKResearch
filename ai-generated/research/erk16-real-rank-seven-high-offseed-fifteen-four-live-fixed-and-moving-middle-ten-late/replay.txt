@@ -1,0 +1,10 @@
+Moving right degree and leading residue: 210 1491
+Moving unique right-stop fields, unit denominators, both orientations, 5-by-5 gcd degree:
+1 (1, 1, 1, 5) 2 0
+1 (1, 2, 2, 3) 1 0
+1 (1, 2, 5) 1 0
+5 (1, 1, 1, 1, 4) 2 0
+5 (1, 2, 2, 3) 1 0
+197 (1, 1, 1, 1, 1, 1, 2) 2 0
+Fixed Lobatto prime 100483 eight/nine counts: [56, 252] products: [84077, 98438]
+Fixed right-Radau prime 77569 eight/nine counts: [0, 210] products: [1, 47185]

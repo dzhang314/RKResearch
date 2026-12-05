@@ -1,0 +1,24 @@
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.G1Samples.incidence_chunk_append' depends on axioms: [propext,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.G1Samples.sample_grid_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.G1Samples.sample_grid_avoids_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.G1Samples.sample_grid_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.G1Samples.archive_receipt_I3_g1_natDegree_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.G1Samples.incidence_next_thirtytwo' depends on axioms: [propext,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.G1Samples.incidence_full_grid' depends on axioms: [propext,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.G1Samples.archive_opposite_I3_eq_receipt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.G1Samples.archive_opposite_g1_coprime_1031' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,13 @@
+module
+
+import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveG1I3Match
+
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.G1Samples.incidence_chunk_append
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.G1Samples.sample_grid_injective
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.G1Samples.sample_grid_avoids_small
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.G1Samples.sample_grid_unit
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.G1Samples.archive_receipt_I3_g1_natDegree_le
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.G1Samples.incidence_next_thirtytwo
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.G1Samples.incidence_full_grid
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.G1Samples.archive_opposite_I3_eq_receipt
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.G1Samples.archive_opposite_g1_coprime_1031

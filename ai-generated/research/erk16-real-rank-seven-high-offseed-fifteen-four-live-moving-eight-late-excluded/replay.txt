@@ -1,0 +1,11 @@
+Left norm degree and leading residue: 210 1237
+Squarefree left irreducible factor degrees: [3, 16, 26, 46, 119]
+Left-stop fields: all five eight-late 5-by-5 determinant gcds are 1; both orientations tested.
+3 (1, 1, 1, 1, 1, 3) (1, 1) 4 0
+16 (1, 1, 2, 4) (2,) 4 0
+26 (1, 1, 1, 1, 1, 3) (1, 1) 4 0
+46 (1, 2, 5) (2,) 4 0
+119 (1, 2, 2, 3) (2,) 4 0
+Five symmetric minor norm degrees: [189, 189, 189, 189, 189]
+Leading residues at 4001: [3935, 3484, 2206, 2872, 101]
+All ten pairwise gcds are 1.

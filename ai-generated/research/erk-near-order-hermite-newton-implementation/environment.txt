@@ -1,0 +1,6 @@
+Python 3.12.16
+gmpy2 2.3.2
+GMP GMP 6.3.0
+MPFR MPFR 4.2.2
+SymPy 1.14.0
+Separate scalar operations; no FMA; MPFR round-to-nearest with broad exponents.

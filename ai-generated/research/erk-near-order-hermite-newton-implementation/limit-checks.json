@@ -1,0 +1,22 @@
+[
+ {
+  "exactLimitTreeCount": 85,
+  "p": 7
+ },
+ {
+  "exactLimitTreeCount": 200,
+  "p": 8
+ },
+ {
+  "exactLimitTreeCount": 486,
+  "p": 9
+ },
+ {
+  "exactLimitTreeCount": 7813,
+  "p": 12
+ },
+ {
+  "exactLimitTreeCount": null,
+  "p": 16
+ }
+]

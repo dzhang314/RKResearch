@@ -1,0 +1,6 @@
+All 16 nonconstant rooted-tree factorials pass.
+Every explicit error-envelope coefficient passes.
+Exact two-point square moment polynomial quotient and identity pass.
+All exact support identities in a symbolic arbitrary 5-stage tableau pass.
+34 exact rational square moment replays, including 23 repeated/zero-clock tableaux, pass.
+All nonzero limiting obstruction constants pass.

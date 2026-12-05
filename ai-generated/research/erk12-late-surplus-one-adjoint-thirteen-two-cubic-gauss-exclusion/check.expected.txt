@@ -1,0 +1,5 @@
+The new fifth-grade complement is constant on both changing numerical fibres; an aligned first and first-changed second read gives intercept J(h).
+Quadratic marker projection: exact. Leading coefficient is coprime to the fixed quintic.
+Midpoint polynomial 314*r^2-121*r+15: discriminant -4199; no real candidate.
+Four other interior donor nodes: Sturm-isolated, two distinct real pole candidates each.
+24 possible other-Gaussian clean reads fail the necessary finite-pole equation, without dividing by the linear coefficient.

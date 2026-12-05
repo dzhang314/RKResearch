@@ -1,0 +1,10 @@
+dirk14-width-twenty-nonterminal-c2-sixteen-live-noninvariant-pair-profile 5
+dirk14-three-head-generic-uninterrupted-six-stop 5
+dirk14-four-mask-one-cut-dead-fourth-exclusion 5
+dirk14-width-twenty-marked-c2-live-explicit-fourth-direct-stop 7
+Verified 4 direct mathematical endpoint manifests and all entries.
+Proper copy between fourth and fifth: normalized three-donor reciprocal and exact explicit-fifth cross exclusion.
+Dead fifth: added origin and copied own clock force incompatible endpoint multipliers when copy is explicit.
+Live fifth: later origin excluded, and a proper own-fifth copy forces sigma=-1 with explicit diagonal.
+Actual grade-eight endpoint refund: undivided cross factor forces M=20.
+Sixth explicit at z=(8−A)/9. Two zero taps from the actual commutators would force incompatible A=4/5 and A=−10.

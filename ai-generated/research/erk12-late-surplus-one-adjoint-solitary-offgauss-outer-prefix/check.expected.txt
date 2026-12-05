@@ -1,0 +1,2 @@
+Five same-donor cases force the fifth clean clock to coincide with the Gaussian midpoint identically.
+The remaining 25 donor/fixed-clock pairs have invertible reconstruction denominators and nonzero actual fifth-defect moment.

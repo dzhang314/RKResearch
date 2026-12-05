@@ -30,3 +30,18 @@ test is a canonical diagnostic, not an independent application
 population or a proof that relative max or L2 predicts all practical
 errors. The scorecard's existing separation of exact principal defects,
 format coefficient leakage and implementation arithmetic is unchanged.
+
+For positive step lengths $h_1,\ldots,h_N$ summing to $T$, the
+grade-$p+1$ coordinate error is exactly its factorial-relative residual
+times $\sum_i h_i^{p+1}$. Jensen's inequality gives
+$\sum_i h_i^{p+1}\ge T^{p+1}/N^p$, with equality precisely for uniform
+steps.
+
+This interpretation does not distinguish the normalization intrinsically
+among all ODEs. Indeed, scaling each state coordinate by
+$1/(u!\sigma(u))$ produces a corresponding manufactured ODE whose
+absolute terminal error is proportional to the conventional
+symmetry-normalized principal coefficient. Unit exact terminal values
+make the unscaled choice a convenient relative-error diagnostic; a
+preferred weighting for general applications would require independent
+theoretical assumptions or empirical evidence.

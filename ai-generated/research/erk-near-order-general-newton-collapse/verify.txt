@@ -1,0 +1,3 @@
+All effective bush and numerator-moment grades and extension targets pass, p=5..20.
+Exact polynomial masks, smooth ratio interpolation, triangular support and column-two Newton identities pass for m=5..10.
+Fifth-row support identity passes independent exact replay.

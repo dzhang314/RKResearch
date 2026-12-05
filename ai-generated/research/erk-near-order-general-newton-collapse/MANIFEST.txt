@@ -1,0 +1,6 @@
+Small-second-clock obstruction for all real explicit p-stage tableaux, p>=5, by reversed Newton interpolation of adjacent effective rows.
+README.md: complete independently audited small-u exclusion; dependency for universal linear theorem.
+verify.py: deterministic exact algebra/moment checks (no floating-point or search)
+verify.txt: exact replay stdout
+INPUTS.sha256: source fingerprints for earlier independently audited leading-five lemmas
+Scope: all lower residuals allowed, no coefficient-sign or clock-separation assumptions; conditional linear estimate, existential constants, not Lean-native.

@@ -1,0 +1,4 @@
+All exact effective tall-tree moment targets and target product polynomial pass, p<=20.
+Symbolic support factorization PQ=JL verified for all 4<=m<=n<=7 (no divisions).
+Independent exact rational effective-row support replay passes for p<=20.
+All stage-four/five mask identities, exact beta integrals and power relations pass, p=6..20.

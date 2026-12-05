@@ -1,0 +1,6 @@
+Linear all-order coefficient-residual obstruction for real explicit p-stage tableaux, p>=6.
+README.md: new tall-tree clock product, strengthened final clocks, and proof excluding both remaining large-ratio branches
+verify.py: deterministic exact symbolic/rational replay of all new support algebra, factorial targets, masks, beta integrals, and exponents
+verify.txt: exact replay stdout
+INPUTS.sha256: previously proved leading-five, tail and reversed-Newton small-clock lemmas
+Scope: independently reviewed proof; all lower residuals allowed, real coefficients, all clocks/weights allowed; existential constant, exponent at most one, sharp at p6 only currently; not Lean-native.

@@ -1,0 +1,7 @@
+PASS: homogeneous coefficients for all four signed chain sensitivities and the bush; fixed row-one pattern.
+M=1: 226 stages, all 8 tree weights exact; eta=52/1, bush condition=572/1.
+M=2: 226 stages, all 8 tree weights exact; eta=21/1, bush condition=956/1.
+M=4: 226 stages, all 8 tree weights exact; eta=37/4, bush condition=1724/1.
+M=16: 226 stages, all 8 tree weights exact; eta=133/64, bush condition=6332/1.
+M=256: 226 stages, all 8 tree weights exact; eta=2053/16384, bush condition=98492/1.
+M=1048576: 226 stages, all 8 tree weights exact; eta=8388613/274877906944, bush condition=402653372/1.

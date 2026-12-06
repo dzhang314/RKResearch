@@ -1,0 +1,1 @@
+Weighted moment map: 752 exact bidegree/ring rank tests, 6734 independent columns, largest block 164; first nonzero Hankel relations verified at all 4 ceilings (k=1..4, exhaustive k<=3, selected k4).

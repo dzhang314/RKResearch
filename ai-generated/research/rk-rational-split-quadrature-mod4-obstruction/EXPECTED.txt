@@ -1,0 +1,4 @@
+{"h":2,"kMin":2,"kMax":5,"checked":455,"solutions":0}
+{"h":4,"kMin":4,"kMax":11,"checked":12292,"solutions":0}
+{"h":8,"kMin":8,"kMax":23,"checked":473304,"solutions":0}
+{"rationalPositiveOutputERKUpper":[[2,8],[3,10],[4,12],[5,14],[6,20],[7,22],[8,24],[9,26],[10,28],[11,30],[12,40],[13,42],[14,44],[15,46],[16,48],[17,50],[18,52],[19,54],[20,56]],"sharpFour":12,"sharpFive":14}

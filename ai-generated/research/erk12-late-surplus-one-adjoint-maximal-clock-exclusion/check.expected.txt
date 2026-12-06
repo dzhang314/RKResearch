@@ -1,0 +1,4 @@
+Exact over Q: genuine three-label row determinant, four-label divided difference, two affine eliminations.
+The distinct third and fourth labels obey the identical nondegenerate linear equation.
+First nonzero clean row compresses to four genuine ordinary stages; its clock equals the third dirty label.
+Full M=15 excluded in the specified one-adjoint chart; unrestricted real ERK12 interval remains 19--20.

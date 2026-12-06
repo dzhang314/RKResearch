@@ -1,0 +1,9 @@
+# Scope and dependency record
+
+This extends the independently reviewed mathematical packets `rk-divided-power-defect-algebra` (sealed SHA256SUMS hash 5802b280d271513965121560f49d247f808a18b04d2a0c217d2ea046fe88d220) and `rk-clock-defect-quotient` (sealed SHA256SUMS hash 3c8e298b53f10d8385978cb898955fe0667f5d88b239b10661b8fa91a039cc8b). Classical quadrature orthogonality, Lagrange integration, interlacing and the structural unfolding are proved directly here, using no external numerical data.
+
+Independent mathematical audit 2026-12-06 UTC: §§1–5 PASS. Forced Jacobi/Legendre node polynomial over any paid ring, automatic unit separation, both level-unfolding constructions including the collapsed seed and common nonzero diagonal, all-order rational nonsplitting including the even central-gap sign and small exceptions, moment/root/aggregate robustness without bounded raw coefficients, positive gap above the clock ceiling, and localized fiber defect constraints all checked. No Lean was compiled and no new native theorem is claimed.
+
+Standalone verifier uses only Node.js standard execution, BigInt integer/rational arithmetic and exact bounded-size modular arithmetic. It checks 64 orthogonal-polynomial cases through 32 clocks, exact Sturm right-half counts and rational root candidates through 20 clocks, and constructs 28 restricted tableaux from 20 split-node collocation bases over fields and prime-square rings, verifying exact order, each paid intermediate-level tree-vector match, and the next bush failure. The finite examples are independent illustrations of the general mathematical proof. The final 24 rational moment controls keep the clock count fixed while individual weights diverge, and verify the stated perturbation identity. No claim of stage-optimality or literature novelty is made.
+
+Run `sh reproduce.sh` to verify the file pins and replay exact output. No external dependencies, network access, or compiler lease required.

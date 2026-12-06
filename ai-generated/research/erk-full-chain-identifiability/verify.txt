@@ -1,0 +1,8 @@
+Exact roundtrip coordinate charts: 560 rational and rings Z/nZ (including characteristic two/composite zero divisors), s1..20
+Exact positive rational full-degree sharp examples, s2..20; all basis products and witness trees.
+2 all lower trees 2 cutoff trees 2 disagreements 1
+3 all lower trees 8 cutoff trees 9 disagreements 1
+4 all lower trees 37 cutoff trees 48 disagreements 1
+5 all lower trees 200 cutoff trees 286 disagreements 1
+6 all lower trees 1205 cutoff trees 1842 disagreements 1
+7 all lower trees 7813 cutoff trees 12486 disagreements 1

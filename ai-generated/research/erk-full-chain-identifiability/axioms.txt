@@ -1,0 +1,9 @@
+'RKCert.NearOrder.weight_coordinateTree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.NearOrder.chainColumn_diag_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.NearOrder.row_eq_of_chain_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.NearOrder.explicit_eq_of_chain_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.NearOrder.explicit_eq_of_weights_through_twice_stages' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.ERK.eq_of_fullChainCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.ERK.eq_of_elementaryWeights_through_twice_stages' depends on axioms: [propext, Classical.choice, Quot.sound]

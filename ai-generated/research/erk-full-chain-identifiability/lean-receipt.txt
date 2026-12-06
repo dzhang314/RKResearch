@@ -1,0 +1,7 @@
+Lean 4.36.0 (commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release), module style.
+Single-threaded isolated checks with -M 2800, read-only prebuilt dependencies from the exact-spine proof and mathlib. No other source trees edited.
+RKCert.NearOrder.FullChainIdentifiability: exit 0, no diagnostics.
+RKCert.NearOrder.FullChainReviewed: exit 0, no diagnostics.
+RKCert.NearOrder.FullChainAxiomCheck: exit 0; seven declarations audited, standard propext/Classical.choice/Quot.sound only (axioms.txt).
+Source matches of five imported ExactSpine/Support modules with current repository verified byte-for-byte before sealing.
+Only Lean 4.36.0 tested on this turn. The converse chart realization and sharp positive family have written algebraic proofs and exact replays; the native proof covers the extraction, ring unit row reconstruction, equality from selected weights, full cutoff upper bound, and public API bridge, not the converse or sharpness example.

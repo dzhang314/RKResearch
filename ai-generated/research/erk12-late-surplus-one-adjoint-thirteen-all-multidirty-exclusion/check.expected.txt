@@ -1,0 +1,4 @@
+Two primitive identities; first receiver quintic has exactly one real root in (1.95,1.96).
+Second receiver resultant = nonzero scalar * r^10 (r-1)^10 * degree-ten factor; every denominator guarded.
+Distinct positive fixed-node ratio polynomial degree 30; exact characteristic-zero gcd = 1.
+Every M=13 multidirty tableau in the named chart excluded. Solitary dirty and smaller charts remain.

@@ -1,0 +1,111 @@
+{
+  "audit_names": [
+    [
+      "RKResearch.Certified.Graded.DepthNine.RegularClock.paid_rows",
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    [
+      "RKResearch.Certified.Graded.DepthNine.RegularClock.original_gate",
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    [
+      "RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.actual_clean_rear_nonvertical",
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    [
+      "RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.actual_clean_ratio_guard_ne",
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    ]
+  ],
+  "audit_sha256": "16e41cbe041c3a406b5bb79643939dabd86f85999edf79021792e1968b155282",
+  "checks": [
+    {
+      "elapsed": 3.66,
+      "module": "RKCert.ReviewedNative.SDIRK8NineOriginalRegularClockCore",
+      "peak_kib": 1553400,
+      "source_sha256": "60f749b6e0e6587c52be4e124bea579e1536b67c9b253260ed54466bb4bf12a8"
+    },
+    {
+      "elapsed": 2.013,
+      "module": "RKCert.ReviewedNative.SDIRK8SinglePaidTwoData",
+      "peak_kib": 1603108,
+      "source_sha256": "85aee4f4b324e078c8308e2120e901958255301733dd03169cda1c36a15b1056"
+    },
+    {
+      "elapsed": 6.192,
+      "module": "RKCert.ReviewedNative.SDIRK8SinglePaidTwoPair0",
+      "peak_kib": 1847380,
+      "source_sha256": "7dc247e80db32cc5b398fed3f99cec175de00028fbde7659b796fab4f36302dd"
+    },
+    {
+      "elapsed": 5.769,
+      "module": "RKCert.ReviewedNative.SDIRK8SinglePaidTwoPair1",
+      "peak_kib": 1896160,
+      "source_sha256": "dce57fd2d5e3ff1839428bb6c6df9b2534887d8d860bad57ed860047f68460c3"
+    },
+    {
+      "elapsed": 6.6,
+      "module": "RKCert.ReviewedNative.SDIRK8SinglePaidTwoRearHop0",
+      "peak_kib": 1726328,
+      "source_sha256": "5f1dffb097b1efbb44e93474ca16c7624a86e2df5b5fac243018fc7d2ce43761"
+    },
+    {
+      "elapsed": 6.757,
+      "module": "RKCert.ReviewedNative.SDIRK8SinglePaidTwoRearHop1",
+      "peak_kib": 1751896,
+      "source_sha256": "83412638acffd39c381779fec0aeac6c7a86cb0d9f6c60d7de2be54a76804a25"
+    },
+    {
+      "elapsed": 4.415,
+      "module": "RKCert.ReviewedNative.SDIRK8SinglePaidTwoRearMass0",
+      "peak_kib": 1675416,
+      "source_sha256": "14e576353d44fa732a2e2442b3ea1c128d346a71be76340096aefddf8c6b8979"
+    },
+    {
+      "elapsed": 5.475,
+      "module": "RKCert.ReviewedNative.SDIRK8SinglePaidTwoRearMass1",
+      "peak_kib": 1693568,
+      "source_sha256": "46ea1ce4714979fdae0b455e004c5f8404429c02bd5a2c545aecb9ebf1f35b8f"
+    },
+    {
+      "elapsed": 8.433,
+      "module": "RKCert.ReviewedNative.SDIRK8SinglePaidTwoRearClock0",
+      "peak_kib": 1728028,
+      "source_sha256": "62ed47164c0bfe4efc1573f0cb49e73700850c1c3f2a533d837fc4a2dcf30595"
+    },
+    {
+      "elapsed": 9.616,
+      "module": "RKCert.ReviewedNative.SDIRK8SinglePaidTwoRearClock1",
+      "peak_kib": 1773360,
+      "source_sha256": "154dad93ddce3a92aca64d8a02ba791d5a8217873128565605125abb2d0ac558"
+    },
+    {
+      "elapsed": 1.89,
+      "module": "RKCert.ReviewedNative.SDIRK8CleanOpeningActualRatioGuard",
+      "peak_kib": 1606224,
+      "source_sha256": "3ac3d4e302dac36753790eff62bc590aa1e2da0743c435411ddab775e5e39d79"
+    },
+    {
+      "elapsed": 1.293,
+      "module": "RKCert.ReviewedNative.SDIRK8CleanOpeningActualRatioGuardAudit",
+      "peak_kib": 1571416,
+      "source_sha256": "6244ecc920ef1853b9bc0a8be9b6b9e94ca6f41afc27767e0bb1c17df8606c1d"
+    }
+  ]
+}

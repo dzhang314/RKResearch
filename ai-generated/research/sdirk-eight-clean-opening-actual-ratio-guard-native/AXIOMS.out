@@ -1,0 +1,12 @@
+'RKResearch.Certified.Graded.DepthNine.RegularClock.paid_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.original_gate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.actual_clean_rear_nonvertical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.actual_clean_ratio_guard_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

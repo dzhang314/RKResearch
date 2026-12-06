@@ -1,0 +1,7 @@
+{
+  "new_core_source_sha256": "60f749b6e0e6587c52be4e124bea579e1536b67c9b253260ed54466bb4bf12a8",
+  "old_public_gate_path": "ai-generated/lean/RKCert/ReviewedNative/SDIRK8NineOriginalRegularClockGate.lean",
+  "old_public_gate_sha256": "9b18781ad6d905daf79bb4b1af44adbf3b04811907869b37785a06b1df5c843c",
+  "proposed_wrapper_sha256": "8f42fb458d8ead54b168ed9f23eca495d200b6be48231a2e3ffbef76b3c1651f",
+  "scope": "Move only pure definitions and original gate lemmas to imported core; retain the old ratioGuard_ne theorem and heavy imports verbatim. Compatibility wrapper not freshly rebuilt because historical heavy ancestor remains cap-blocked."
+}

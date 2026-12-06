@@ -1,0 +1,20 @@
+{
+  "ancestor_object_files": 10,
+  "ancestor_object_sha256": "9804326266d6c0f8923f223f8186707e7704943006c051ec1074c75b9fd95811",
+  "engine_path": "ai-generated/research/sdirk-eight-clean-opening-archive-scalar-normalization-native/replay.py",
+  "engine_sha256": "e865abe8edd30f2473d809005e8dd66eb2fa8039fcc8fe06d11f72d8bb89119a",
+  "lean_executable_sha256": "db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97afa546e20c00",
+  "public_parent": "2485ab5ea9f55e5a7365755b821ea9a8987ed56d",
+  "public_source_order_sha256": "924963e0e47c9795df506df216dfe8cfeaeb357ac2e2dbe9e7cbf302d74c1d5d",
+  "result_object_files": 20,
+  "result_object_sha256": "161fb4f94817821116abb38b2f0c17c22f46bcdb75d945cdbdd9d5a6ff1a4476",
+  "scope": "integer signed radix coefficient-prefix equality under strict norm bound and exact divisibility; no SDIRK-specific conclusion",
+  "stock": {
+    "Algebra/Ring/Basic.olean": "5c2bd39527fddd2ffc365ba92b279487234e73ada34645f5c12ba6989a74d83f",
+    "Algebra/Ring/Int/Defs.olean": "6cd51a8fb7f11992f5641c3cce0932c8197931083dd25e5445828fe9b6e88290",
+    "Data/Int/Basic.olean": "c73c046c9ce8265360e20489e382332886fd9aeee68a25cfb769b31ff842f924",
+    "Data/List/GetD.olean": "a06912cf5a0177a58af0e9bba164cccfef0bc66a1ea76d7afe743fa3f09a2d60",
+    "Tactic/LinearCombination.olean": "880059a766139f3c3f3377d1231b090d82bdfbe2787c1e637fa000e3ea409cf8",
+    "Tactic/Ring.olean": "a8692039dfd1a85e1a1f422f0f9d6ec69ccc4ba24e829b034f94c2e435e815f4"
+  }
+}

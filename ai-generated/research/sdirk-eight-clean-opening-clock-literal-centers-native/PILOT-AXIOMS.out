@@ -1,0 +1,9 @@
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LightClock.literal_slice_prefix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LightClock.pilot_bound' depends on axioms: [propext]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LightClock.pilot_re' depends on axioms: [propext]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LightClock.pilot_im' depends on axioms: [propext]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LightClock.pilot_exact_prefix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

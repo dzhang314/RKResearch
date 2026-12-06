@@ -1,0 +1,8 @@
+module
+
+import RKCert.ReviewedNative.IntegerQuadraticAffineEnvelope
+
+#print axioms RKResearch.Certified.IntegerPolyRootReplay.QuadraticAffine.read_slice
+#print axioms RKResearch.Certified.IntegerPolyRootReplay.QuadraticAffine.polynomial_coeff
+#print axioms RKResearch.Certified.IntegerPolyRootReplay.QuadraticAffine.slice_weight_bound
+#print axioms RKResearch.Certified.IntegerPolyRootReplay.QuadraticAffine.slice_prefix_of_checks

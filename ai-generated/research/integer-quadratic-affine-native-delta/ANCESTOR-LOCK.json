@@ -1,0 +1,72 @@
+{
+  "ancestor_object_files": 15,
+  "ancestor_object_sha256": "1f326f514a5445cc05c23110637db54a61509b89c5235ce8e0a47d9e18021505",
+  "engine_path": "ai-generated/research/sdirk-eight-clean-opening-archive-scalar-normalization-native/replay.py",
+  "engine_sha256": "e865abe8edd30f2473d809005e8dd66eb2fa8039fcc8fe06d11f72d8bb89119a",
+  "lean_executable_sha256": "db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97afa546e20c00",
+  "prefix_public_or_sealed_source_sha256": "2d0d6224d31c79f45f45a02ade8cfe112a999450b2bd7adba9187615dcb3d2a5",
+  "prefix_seal_manifest_sha256": "f64072b30fba5fb7fc39512e7659cd1f157a2de7ba23ef461e4c53edf93c6250",
+  "public_parent": "2485ab5ea9f55e5a7365755b821ea9a8987ed56d",
+  "public_source_order_sha256": "924963e0e47c9795df506df216dfe8cfeaeb357ac2e2dbe9e7cbf302d74c1d5d",
+  "result_object_files": 30,
+  "result_object_sha256": "7d4a68890e53c1ed02271ca3f00380c4c328821e727dccf76f177e8413a30b3e",
+  "scope": "Generic exact quadratic affine Horner scalar-to-coefficient prefix transfer; no SDIRK literal or physical theorem.",
+  "stock": {
+    "Mathlib.Algebra.Polynomial.Coeff": {
+      ".ir": "e912cb9ce3043aebda93474b31eed6a5abe748a86736cbcedbe498ac337eb6f6",
+      ".ir.sig": "8c9eeb31134cc893cf63ae3aabaa57a48ec04182a5b488afcead88e8135dcc0d",
+      ".olean": "b5d8d7b8cdcbdc4b51e0b34b5270204f536fe159b9f457763a28bc9a2dba4514",
+      ".olean.private": "8a4820bf0bb5b7c7b4ce004402d8d10cb414998316b341622dec27625115cf83",
+      ".olean.server": "3cdc9c7b1b6b152538dbb86904937ed7beee372d27e50873795f4c90fca02d87"
+    },
+    "Mathlib.Algebra.Ring.Basic": {
+      ".ir": "fead4164f866cd78c5ef4b01cc9ff04f5306dab251789273d337dbf931db8fee",
+      ".ir.sig": "5209fb3a1fade65f0010ef83eae87de706b650edec06155d75f06b70bf70f55d",
+      ".olean": "5c2bd39527fddd2ffc365ba92b279487234e73ada34645f5c12ba6989a74d83f",
+      ".olean.private": "2bb3dd63c5adf8fa72e33b25afaff726f565b2e43ebb724265c98bb709d7f553",
+      ".olean.server": "32f064a038c6ecd6e2233a57e5a96865d9c468704ae547a46eb1a4f24594f007"
+    },
+    "Mathlib.Algebra.Ring.Int.Defs": {
+      ".ir": "c9a84fd33cdfc9bece5418413b681fb13a2d2cdb81600c4c885d93bf9896ec38",
+      ".ir.sig": "478d089e07f55657bc27cca4feb4b4e2ff20f1cd08a17cac21a1c3dd1c0430e0",
+      ".olean": "6cd51a8fb7f11992f5641c3cce0932c8197931083dd25e5445828fe9b6e88290",
+      ".olean.private": "d4f799bbbb82e28cd8c975c0d40386ecc731b4a5e9b8886aabac36664db6cf04",
+      ".olean.server": "15792b32ba5fe6aed9f795fe0ce14d0a61a6fd4acfdaa2daba9f0d6d51734472"
+    },
+    "Mathlib.Data.Int.Basic": {
+      ".ir": "c59536ee61d604d9d304c811f0bbd70a82d4640d32691733952c40dcc7e45fb4",
+      ".ir.sig": "99fec4818b29066adebd8b59c4331c89a9aacf85d444b1b69bedc91898ef8425",
+      ".olean": "c73c046c9ce8265360e20489e382332886fd9aeee68a25cfb769b31ff842f924",
+      ".olean.private": "a46b12884e8603d3d84d489b3e8a5dbc9707b41f4e07d95ecca0a607bf66d79c",
+      ".olean.server": "c23cb8f9a933ceb69efbbec30911a6846ab90f88f3ec40bcb13c17a0f43f2918"
+    },
+    "Mathlib.Data.List.GetD": {
+      ".ir": "b4e73774ba347f3a61e10ef6dd9ab55eba9f0b4ccfbc4cdb7921ad6edf457de0",
+      ".ir.sig": "1ea2d2b9b85d179d77eee84c5e1b10ef96fab7eca903e622252047b6ee51327f",
+      ".olean": "a06912cf5a0177a58af0e9bba164cccfef0bc66a1ea76d7afe743fa3f09a2d60",
+      ".olean.private": "ea5d3c135904348d6c9d198f86bfa6fcd96c661b228e98320b7fce7dc560b925",
+      ".olean.server": "4ba0e7718326aaad998a5437d06149a6cf1a5190cf6adfa163719584d1cae8a2"
+    },
+    "Mathlib.NumberTheory.Zsqrtd.Basic": {
+      ".ir": "2d0f6a3f2f4acacdc9c12967ddf021e0eb15ffdc641ad57106cf62452adf9903",
+      ".ir.sig": "166f45c8b89de5a0e60fcdcfd97d41b1473636e865f343c0810c84f0edffd869",
+      ".olean": "c2bd12c5412bdbe3b5f07797dadd53f91dd0efd4a446dceea8bef3f7b239a912",
+      ".olean.private": "c1309804cf1b925e966178c948833bc26c3d321cacef768d2803051aa6445ffc",
+      ".olean.server": "02dcc0e6b60ae25397fa767c46b92cfeb01e9184f6d57a9054a37982820bd292"
+    },
+    "Mathlib.Tactic.LinearCombination": {
+      ".ir": "fa8a173aeb41dacb40582bf3be32832d7300d191fdd73d446cb4e6e4df7c0a50",
+      ".ir.sig": "24180ec5d88c79cd017e96b6ced2d13b592b3b42cec901447aad27fa9e2fd392",
+      ".olean": "880059a766139f3c3f3377d1231b090d82bdfbe2787c1e637fa000e3ea409cf8",
+      ".olean.private": "1f618659f7b620f7722dfc1daea32d07df552a5bae031bf45685915df1aaed6b",
+      ".olean.server": "01921a97a7a0f3d26c72bbbe0dd6ebd41794a9bce88e67f58f69939256efcddc"
+    },
+    "Mathlib.Tactic.Ring": {
+      ".ir": "51291482f29bee45334337a8ef9f0320e6379c9eb04ba5cca5455826847b4525",
+      ".ir.sig": "7233774d093f5a13b983f0e70575d6f887b197f2bdae66505ec20c84c2c7645b",
+      ".olean": "a8692039dfd1a85e1a1f422f0f9d6ec69ccc4ba24e829b034f94c2e435e815f4",
+      ".olean.private": "a89a7272f9de266cf8fb1b32a5398046d62392ae4cdfda141a8f925078afe1d9",
+      ".olean.server": "23337820527ec7d3ae8d8069f8e7de7e30035cddac0a122c88cddc13e2693847"
+    }
+  }
+}

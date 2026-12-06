@@ -1,0 +1,7 @@
+dirk14-degree-six-causal-same-clock-shear 7
+dirk14-width-twenty-marked-full-eleven-m3-double-complete 4
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-three-causal-cut-perturbation 5
+dirk14-width-twenty-marked-full-eleven-m4-corefree-low-products-nine-zero-regular-singleton 4
+dirk14-width-twenty-marked-rank-six-complete 7
+Verified 5 direct mathematical endpoint manifests and all entries.
+Verified causal triple and pair matrices, exact weighted product discrepancy, and all adjoint words through cost three.

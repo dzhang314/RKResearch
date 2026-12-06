@@ -1,0 +1,68 @@
+L=1 m=0 k=2  s=3 r=2 d=1  exact first=4 upper=6  ranks=4  M/G/N=3/2/1  witness bits=2/9
+L=1 m=0 k=3  s=4 r=2 d=2  exact first=6 upper=15  ranks=6  M/G/N=4/2/2  witness bits=4/17
+L=1 m=0 k=4  s=5 r=2 d=3  exact first=8 upper=30  ranks=8  M/G/N=5/2/3  witness bits=6/23
+L=1 m=1 k=2  s=6 r=3 d=3  exact first=10 upper=55  ranks=8  M/G/N=4/4/3  witness bits=3/7
+L=1 m=1 k=3  s=7 r=3 d=4  exact first=16 upper=120  ranks=10  M/G/N=7/4/6  witness bits=7/15
+L=1 m=1 k=4  s=8 r=3 d=5  exact first=22 upper=265  ranks=12  M/G/N=10/4/9  witness bits=10/20
+L=1 m=2 k=2  s=9 r=4 d=5  exact first=22 upper=394  ranks=11  M/G/N=8/8/7  witness bits=9/7
+L=1 m=2 k=3  s=10 r=4 d=6  exact first=36 upper=875  ranks=13  M/G/N=15/8/14  witness bits=17/15
+L=1 m=2 k=4  s=11 r=4 d=7  exact first=50 upper=1932  ranks=15  M/G/N=22/8/21  witness bits=24/20
+L=1 m=3 k=2  s=12 r=5 d=7  exact first=46 upper=2573  ranks=14  M/G/N=16/16/15  witness bits=21/7
+L=1 m=3 k=3  s=13 r=5 d=8  exact first=76 upper=5646  ranks=16  M/G/N=31/16/30  witness bits=37/15
+L=1 m=3 k=4  s=14 r=5 d=9  exact first=106 upper=12303  ranks=18  M/G/N=46/16/45  witness bits=52/20
+L=1 m=4 k=2  s=15 r=6 d=9  exact first=94 upper=15376  ranks=17  M/G/N=32/32/31  witness bits=45/7
+L=1 m=4 k=3  s=16 r=6 d=10  exact first=156 upper=33297  ranks=19  M/G/N=63/32/62  witness bits=77/15
+L=1 m=4 k=4  s=17 r=6 d=11  exact first=218 upper=71698  ranks=21  M/G/N=94/32/93  witness bits=108/20
+L=2 m=0 k=2  s=4 r=3 d=1  exact first=7 upper=10  ranks=6  M/G/N=3/3/2  witness bits=2/9
+L=2 m=0 k=3  s=5 r=3 d=2  exact first=11 upper=26  ranks=8  M/G/N=5/3/4  witness bits=4/17
+L=2 m=0 k=4  s=6 r=3 d=3  exact first=15 upper=55  ranks=10  M/G/N=7/3/6  witness bits=6/23
+L=2 m=1 k=2  s=7 r=4 d=3  exact first=16 upper=80  ranks=9  M/G/N=6/6/5  witness bits=3/7
+L=2 m=1 k=3  s=8 r=4 d=4  exact first=26 upper=177  ranks=11  M/G/N=11/6/10  witness bits=7/15
+L=2 m=1 k=4  s=9 r=4 d=5  exact first=36 upper=394  ranks=13  M/G/N=16/6/15  witness bits=10/20
+L=2 m=2 k=2  s=10 r=5 d=5  exact first=34 upper=523  ranks=12  M/G/N=12/12/11  witness bits=9/7
+L=2 m=2 k=3  s=11 r=5 d=6  exact first=56 upper=1164  ranks=14  M/G/N=23/12/22  witness bits=17/15
+L=2 m=2 k=4  s=12 r=5 d=7  exact first=78 upper=2573  ranks=16  M/G/N=34/12/33  witness bits=24/20
+L=2 m=3 k=2  s=13 r=6 d=7  exact first=70 upper=3214  ranks=15  M/G/N=24/24/23  witness bits=21/7
+L=2 m=3 k=3  s=14 r=6 d=8  exact first=116 upper=7055  ranks=17  M/G/N=47/24/46  witness bits=37/15
+L=2 m=3 k=4  s=15 r=6 d=9  exact first=162 upper=15376  ranks=19  M/G/N=70/24/69  witness bits=52/20
+L=2 m=4 k=2  s=16 r=7 d=9  exact first=142 upper=18449  ranks=18  M/G/N=48/48/47  witness bits=45/7
+L=2 m=4 k=3  s=17 r=7 d=10  exact first=236 upper=39954  ranks=20  M/G/N=95/48/94  witness bits=77/15
+L=2 m=4 k=4  s=18 r=7 d=11  exact first=330 upper=86035  ranks=22  M/G/N=142/48/141  witness bits=108/20
+L=4 m=0 k=2  s=6 r=5 d=1  exact first=13 upper=18  ranks=8  M/G/N=5/5/4  witness bits=2/9
+L=4 m=0 k=3  s=7 r=5 d=2  exact first=21 upper=48  ranks=10  M/G/N=9/5/8  witness bits=4/17
+L=4 m=0 k=4  s=8 r=5 d=3  exact first=29 upper=105  ranks=12  M/G/N=13/5/12  witness bits=6/23
+L=4 m=1 k=2  s=9 r=6 d=3  exact first=28 upper=130  ranks=11  M/G/N=10/10/9  witness bits=3/7
+L=4 m=1 k=3  s=10 r=6 d=4  exact first=46 upper=291  ranks=13  M/G/N=19/10/18  witness bits=7/15
+L=4 m=1 k=4  s=11 r=6 d=5  exact first=64 upper=652  ranks=15  M/G/N=28/10/27  witness bits=10/20
+L=4 m=2 k=2  s=12 r=7 d=5  exact first=58 upper=781  ranks=14  M/G/N=20/20/19  witness bits=9/7
+L=4 m=2 k=3  s=13 r=7 d=6  exact first=96 upper=1742  ranks=16  M/G/N=39/20/38  witness bits=17/15
+L=4 m=2 k=4  s=14 r=7 d=7  exact first=134 upper=3855  ranks=18  M/G/N=58/20/57  witness bits=24/20
+L=4 m=3 k=2  s=15 r=8 d=7  exact first=118 upper=4496  ranks=17  M/G/N=40/40/39  witness bits=21/7
+L=4 m=3 k=3  s=16 r=8 d=8  exact first=196 upper=9873  ranks=19  M/G/N=79/40/78  witness bits=37/15
+L=4 m=3 k=4  s=17 r=8 d=9  exact first=274 upper=21522  ranks=21  M/G/N=118/40/117  witness bits=52/20
+L=4 m=4 k=2  s=18 r=9 d=9  exact first=238 upper=24595  ranks=20  M/G/N=80/80/79  witness bits=45/7
+L=4 m=4 k=3  s=19 r=9 d=10  exact first=396 upper=53268  ranks=22  M/G/N=159/80/158  witness bits=77/15
+L=4 m=4 k=4  s=20 r=9 d=11  exact first=554 upper=114709  ranks=24  M/G/N=238/80/237  witness bits=108/20
+L=7 m=0 k=2  s=9 r=8 d=1  exact first=22 upper=30  ranks=11  M/G/N=8/8/7  witness bits=2/9
+L=7 m=0 k=3  s=10 r=8 d=2  exact first=36 upper=81  ranks=13  M/G/N=15/8/14  witness bits=4/17
+L=7 m=0 k=4  s=11 r=8 d=3  exact first=50 upper=180  ranks=15  M/G/N=22/8/21  witness bits=6/23
+L=7 m=1 k=2  s=12 r=9 d=3  exact first=46 upper=205  ranks=14  M/G/N=16/16/15  witness bits=3/7
+L=7 m=1 k=3  s=13 r=9 d=4  exact first=76 upper=462  ranks=16  M/G/N=31/16/30  witness bits=7/15
+L=7 m=1 k=4  s=14 r=9 d=5  exact first=106 upper=1039  ranks=18  M/G/N=46/16/45  witness bits=10/20
+L=7 m=2 k=2  s=15 r=10 d=5  exact first=94 upper=1168  ranks=17  M/G/N=32/32/31  witness bits=9/7
+L=7 m=2 k=3  s=16 r=10 d=6  exact first=156 upper=2609  ranks=19  M/G/N=63/32/62  witness bits=17/15
+L=7 m=2 k=4  s=17 r=10 d=7  exact first=218 upper=5778  ranks=21  M/G/N=94/32/93  witness bits=24/20
+L=7 m=3 k=2  s=18 r=11 d=7  exact first=190 upper=6419  ranks=20  M/G/N=64/64/63  witness bits=21/7
+L=7 m=3 k=3  s=19 r=11 d=8  exact first=316 upper=14100  ranks=22  M/G/N=127/64/126  witness bits=37/15
+L=7 m=3 k=4  s=20 r=11 d=9  exact first=442 upper=30741  ranks=24  M/G/N=190/64/189  witness bits=52/20
+L=7 m=4 k=2  s=21 r=12 d=9  exact first=382 upper=33814  ranks=23  M/G/N=128/128/127  witness bits=45/7
+L=7 m=4 k=3  s=22 r=12 d=10  exact first=636 upper=73239  ranks=25  M/G/N=255/128/254  witness bits=77/15
+L=7 m=4 k=4  s=23 r=12 d=11  exact first=890 upper=157720  ranks=27  M/G/N=382/128/381  witness bits=108/20
+equivalent terminal duplication degree 2 paired reachable dimension 2
+equivalent terminal duplication degree 3 paired reachable dimension 3
+equivalent terminal duplication degree 4 paired reachable dimension 4
+equivalent terminal duplication degree 5 paired reachable dimension 5
+equivalent terminal duplication degree 6 paired reachable dimension 6
+equivalent terminal duplication degree 7 paired reachable dimension 7
+equivalent terminal duplication degree 8 paired reachable dimension 8
+exact construction/filtration/bound cases 60

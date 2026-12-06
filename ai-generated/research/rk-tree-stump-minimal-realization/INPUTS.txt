@@ -1,0 +1,4 @@
+Full-chain identifiability, published commit 0dbea3a7 (ai-generated/research/erk-full-chain-identifiability).
+Earlier exponential tree distinction (ai-generated/research/erk-exponential-tree-distinction), extended here by controlled degree and higher finite-difference layers.
+Dahlquist & Jeltsch, Reducibility and contractivity of Runge-Kutta methods revisited, ETH report 2006-03, Sec. 2, Defs. 2.4–2.5 and Prop. 2.6: https://www.sam.math.ethz.ch/sam_reports/reports_final/reports2006/2006-03.pdf
+The exact replays are self-contained; none executes code from these inputs.

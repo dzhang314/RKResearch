@@ -1,0 +1,8 @@
+README.md
+replay.js
+expected-js.txt
+verify.py
+verify.txt
+reproduce.sh
+INPUTS.txt
+MANIFEST.txt

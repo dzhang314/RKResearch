@@ -1,0 +1,8 @@
+Shared zero-atom positive rational constructions: 32 exact grade-filtration cases L1..8,k2..5, largest first difference 81; k2 attains 4r-3.
+Implicit diagonal positive rational sharp cutoff 2s: 11 exact moment/Hankel cases s2..12.
+Finite-field defect-one height/projection/interpolation audits: 450 pairs, 7309 exact isolators, fields F2,F3,F5,F7,F11, r2..7.
+Canonical partition/dead-stage reduction exact audits: 1536 tableaux, 1016 reduced, 734 stage-merged, all Hankel rank and full paired equivalence/structure checks.
+Exact integer-break grade cap audits: 620 r2..21,d0..30, both cubed base-3 inequalities.
+Higher finite-difference positive rational amplification cases: 63 exact first-difference closures, width3/4/5 and mixed, max order 848, all common R and full reachable rank.
+Strict SDIRK unknown-diagonal sharp cutoff 2s: 26 exact rational full tree-filter cases s2..14, 182 forward/weighted-adjoint polynomial identities.
+Common-diagonal shifted positive rational cases: 15 exact preservation of all first-difference orders.

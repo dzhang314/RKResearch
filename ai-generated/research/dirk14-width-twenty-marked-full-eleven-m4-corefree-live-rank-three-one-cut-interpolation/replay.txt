@@ -1,0 +1,13 @@
+dirk14-fifteen-live-noninvariant-two-pair-complete 5
+dirk14-fourteen-live-three-mask-zero-clean-complete 5
+dirk14-sixteen-live-noninvariant-origin-complete 4
+dirk14-sixteen-live-noninvariant-proper-repeat-complete 5
+dirk14-three-head-generic-uninterrupted-six-stop 5
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-three-anchored-cut 4
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-three-multiple-chronology 5
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-three-silent-residual-closure 5
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-three-sole-residual-complete 5
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-three-triple-pooling-reduction 5
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-three-zero-base-chronology 5
+dirk14-width-twenty-marked-full-eleven-m4-corefree-low-products-nine-zero-regular-singleton 4
+Verified 12 direct mathematical endpoint manifests and all entries.

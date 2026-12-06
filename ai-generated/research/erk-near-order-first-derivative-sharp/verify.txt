@@ -1,0 +1,22 @@
+p5: exact one-edge isolation, positive normalized triangle integral verified.
+Even orders: exact quadratic isolation and beta target factor verified.
+p=6: highest cross entry zero, required weights nonzero; a=4/9.
+  h=1/100: 37 raw weights; delta/h=1.6, H1*h=0.076 (exact arithmetic).
+  h=1/1000: 37 raw weights; delta/h=1.6, H1*h=0.0676 (exact arithmetic).
+  h=1/10000: 37 raw weights; delta/h=1.6, H1*h=0.06676 (exact arithmetic).
+p=8: highest cross entry zero, required weights nonzero; a=9/20.
+p=10: highest cross entry zero, required weights nonzero; a=16/35.
+p=12: highest cross entry zero, required weights nonzero; a=25/54.
+p=14: highest cross entry zero, required weights nonzero; a=36/77.
+p=16: highest cross entry zero, required weights nonzero; a=49/104.
+p=18: highest cross entry zero, required weights nonzero; a=64/135.
+p=20: highest cross entry zero, required weights nonzero; a=81/170.
+Fixed arbitrary degree-five polynomial: first derivative poles <=1, a mixed pole exactly2.
+Unequal blocks: exact normalized quadratic integral and tail guard verified.
+p=7: unequal blocks 3,2; highest cross zero, required weights nonzero; a=24/47, d=4/7.
+p=9: unequal blocks 4,3; highest cross zero, required weights nonzero; a=60/119, d=5/9.
+p=11: unequal blocks 5,4; highest cross zero, required weights nonzero; a=120/239, d=6/11.
+p=13: unequal blocks 6,5; highest cross zero, required weights nonzero; a=210/419, d=7/13.
+p=15: unequal blocks 7,6; highest cross zero, required weights nonzero; a=336/671, d=8/15.
+p=17: unequal blocks 8,7; highest cross zero, required weights nonzero; a=504/1007, d=9/17.
+p=19: unequal blocks 9,8; highest cross zero, required weights nonzero; a=720/1439, d=10/19.

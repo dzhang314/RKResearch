@@ -1,0 +1,5 @@
+Exact denominator-free quadratic and cubic support masks, limiting forms and normalization degrees verified.
+One-middle side corrections and strictly negative quadratic discriminant verified.
+h=2,N=3: three polynomial-combination identities, degree cap10, 58 columns, terms=[37, 37, 37]; infinity constants 1,1.
+h=3,N=2: three polynomial-combination identities, degree cap10, 58 columns, terms=[37, 37, 37]; infinity constants 1,1.
+Critical root-mask mean differs by 1/7; endpoint-only and adjacent-mask signs nonzero.

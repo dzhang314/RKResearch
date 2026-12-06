@@ -1,0 +1,5 @@
+PASS: 15 row-one stages, no identical profile or dead stage for M>3, all eight tree weights as Laurent identities; next chain zero. All signed derivative signs stable for M>3 and exact formulas verified.
+M=4: eta=161/32, nonlinear bush condition=2428/3.
+M=16: eta=673/512, nonlinear bush condition=10108/3.
+M=256: eta=10913/131072, nonlinear bush condition=163708/3.
+M=1048576: eta=44739233/2199023255552, nonlinear bush condition=671088508/3.

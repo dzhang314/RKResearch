@@ -1,0 +1,86 @@
+{
+  "rawSHA256": "9073678f79a7c23440aeaab32a8397c956a3bb9ccb3874236af5db798d69e5dc",
+  "summary": {
+    "checks": {
+      "longContainsReference": 48,
+      "longDisplacementOverlap": 48,
+      "longFlowCertified": 48,
+      "longFlowTests": 55,
+      "longMethodContainsReference": 2496,
+      "longMethodGuardsCertified": 260,
+      "longMethodOverlap": 2496,
+      "longMethods": 260,
+      "primaryCertified": 900,
+      "primaryContainsReference": 900,
+      "primaryDisplacementOverlap": 900,
+      "primaryTests": 900
+    },
+    "implicitRegression": {
+      "N": 3,
+      "bounds": [
+        0.5338812934027777,
+        0.5366753472222223
+      ],
+      "exactIncrement": [
+        0.5358983848622454,
+        0.5358983848622455
+      ],
+      "kind": "synthetic implicit midpoint Riccati regression",
+      "radius": "1/2",
+      "slopeTailSupersolution": "1/48"
+    },
+    "long": {
+      "bouc-wen-positive-branch": {
+        "firstAll1p01N": 20,
+        "firstCertifiedN": 4,
+        "largestCertifiedCount1p01": 52,
+        "rho": 0.5754739796501864,
+        "stageGuardsCertified": 52
+      },
+      "gle-exponential-memory": {
+        "firstAll1p01N": 20,
+        "firstCertifiedN": 20,
+        "largestCertifiedCount1p01": 52,
+        "rho": 4.0625,
+        "stageGuardsCertified": 52
+      },
+      "moving-mesh-equidistribution": {
+        "firstAll1p01N": 24,
+        "firstCertifiedN": 6,
+        "largestCertifiedCount1p01": 52,
+        "rho": 2.6491666666666664,
+        "stageGuardsCertified": 52
+      },
+      "nonlocal-aggregation-gradient": {
+        "firstAll1p01N": 16,
+        "firstCertifiedN": 4,
+        "largestCertifiedCount1p01": 52,
+        "rho": 0.69580078125,
+        "stageGuardsCertified": 52
+      },
+      "periodic-ionic-electrodiffusion": {
+        "firstAll1p01N": 20,
+        "firstCertifiedN": 4,
+        "largestCertifiedCount1p01": 52,
+        "rho": 1.9401041666666667,
+        "stageGuardsCertified": 52
+      }
+    },
+    "primaryEnrichedRatio": {
+      "max": 1.0000000000009095,
+      "median": 1.0000000000009095,
+      "min": 0.9998867310012184,
+      "n": 900,
+      "p90": 1.0000000000009095,
+      "p99": 1.0000000000009095
+    },
+    "primaryTailRatio": {
+      "max": 1.0000000000009095,
+      "median": 1.0000000000009095,
+      "min": 0.9998867316254216,
+      "n": 900,
+      "p90": 1.0000000000009095,
+      "p99": 1.0000000000009095
+    }
+  }
+}

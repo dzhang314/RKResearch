@@ -1,0 +1,11 @@
+PASS: 35 rational tableaux, 3850 independently evaluated dual relative derivative terms, all grade4/5 isolation and bound inequalities.
+U, K=6: 10 stages including shared origin, 37 exact prefix cancellations, growing row / m -> 22400/1.
+G, K=6: 10 stages including shared origin, 37 exact prefix cancellations, growing row / m -> 56000/1.
+E, K=6: 10 stages including shared origin, 37 exact prefix cancellations, growing row / m -> 448/5.
+J, K=6: 16 stages including shared origin, 37 exact prefix cancellations, growing row / m -> 1792/5.
+T, K=6: 18 stages including shared origin, 37 exact prefix cancellations, growing row / m -> 839680/7.
+U, K=9: 13 stages including shared origin, 486 exact prefix cancellations, growing row / m -> 332800/1.
+G, K=9: 13 stages including shared origin, 486 exact prefix cancellations, growing row / m -> 832000/1.
+E, K=9: 13 stages including shared origin, 486 exact prefix cancellations, growing row / m -> 6656/5.
+J, K=9: 22 stages including shared origin, 486 exact prefix cancellations, growing row / m -> 26624/5.
+T, K=9: 24 stages including shared origin, 486 exact prefix cancellations, growing row / m -> 16670720/7.

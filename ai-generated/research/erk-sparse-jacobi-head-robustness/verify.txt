@@ -1,0 +1,22 @@
+PASS: prior two-parameter tail constants and three-parameter initial denominator/depth margin exponents.
+Quasi k=3, order 11: log10 lower gap -14.053599.
+Quasi k=4, order 15: log10 lower gap -18.214955.
+Quasi k=5, order 19: log10 lower gap -22.075858.
+Quasi k=6, order 23: log10 lower gap -25.777161.
+Quasi k=7, order 27: log10 lower gap -29.374613.
+Quasi k=8, order 31: log10 lower gap -32.898216.
+Quasi k=9, order 35: log10 lower gap -36.366342.
+Quasi k=10, order 39: log10 lower gap -39.791147.
+Quasi k=11, order 43: log10 lower gap -43.181128.
+Quasi k=12, order 47: log10 lower gap -46.542473.
+Sharp-cap k=4, order 14: log10 lower gap -40.820750.
+Sharp-cap k=5, order 18: log10 lower gap -45.197694.
+Sharp-cap k=6, order 22: log10 lower gap -53.628312.
+Sharp-cap k=7, order 26: log10 lower gap -62.675234.
+Sharp-cap k=8, order 28: log10 lower gap -465.802255.
+Sharp-cap k=9, order 32: log10 lower gap -574.248157.
+Sharp-cap k=10, order 36: log10 lower gap -653.801276.
+Sharp-cap k=11, order 40: log10 lower gap -733.363954.
+Sharp-cap k=12, order 44: log10 lower gap -814.740410.
+Exact perturbation checks: 6 positive-support Jacobi rules, 92 head-replacement moment inequalities; 5 good quasi local margins. Max observed squared ratio |ΔM|²/(n² q² M²)=0.145767 (bound 6400).
+Falsification control: one-node non-low-exact rule with negative F for all 10 quasi duals.

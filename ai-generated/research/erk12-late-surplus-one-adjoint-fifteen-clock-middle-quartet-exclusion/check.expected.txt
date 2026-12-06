@@ -1,0 +1,4 @@
+All 180 degree-bounded projections have degree five over the fixed characteristic-zero number field.
+Only exact fixed-node factors removed; every residual polynomial preserves its degree (two or three) at the good place.
+All 420 residue conjugates have full-rank defect recovery, separable cubic roots off the fixed grid, and nonzero reconstructed clean values.
+Original chronological systems: 2520 two-early and 2520 three-early matrices have explicitly verified inverses.

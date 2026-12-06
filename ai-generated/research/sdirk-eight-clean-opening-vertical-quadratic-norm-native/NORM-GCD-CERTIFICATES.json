@@ -1,0 +1,53 @@
+{
+  "certificates": [
+    {
+      "degrees": [
+        32,
+        34
+      ],
+      "diagonal_top": 14685584222916182016000000,
+      "diagonal_top_mod": 1,
+      "fibre": "One",
+      "forms_source_sha256": "02a32788951295ffa4f4224023d6b50348eff6bb224ded192906e69f39c31c90",
+      "inverse_bound": 21120794496,
+      "inverse_radix": 34359738368,
+      "lean_sha256": "68708686f3e5461c115e4e4fa762b29f88254255e33b44c5e02d183eaf4043a5",
+      "lengths": [
+        33,
+        34,
+        32,
+        66
+      ],
+      "norm_check_bound": 109342323713796332234463146432776,
+      "norm_check_radix": 162259276829213363391578010288128,
+      "packed_inverse_bits": 2285,
+      "packed_norm_bits": 3508,
+      "prime": 11
+    },
+    {
+      "degrees": [
+        28,
+        30
+      ],
+      "diagonal_top": 26311620342841344000000,
+      "diagonal_top_mod": 5,
+      "fibre": "Two",
+      "forms_source_sha256": "08203f606b41fcc44118061ea9a98f41dab803e430afd5ba573a69db6f344c3d",
+      "inverse_bound": 21724226494,
+      "inverse_radix": 34359738368,
+      "lean_sha256": "e5a5a609e378ad8939f309906789de6e5652fa0ecb3618c1706e6ceb9bee68df",
+      "lengths": [
+        29,
+        30,
+        28,
+        58
+      ],
+      "norm_check_bound": 1023492604842918020643727458888,
+      "norm_check_radix": 1267650600228229401496703205376,
+      "packed_inverse_bits": 2005,
+      "packed_norm_bits": 2875,
+      "prime": 11
+    }
+  ],
+  "commit": "2485ab5ea9f55e5a7365755b821ea9a8987ed56d"
+}

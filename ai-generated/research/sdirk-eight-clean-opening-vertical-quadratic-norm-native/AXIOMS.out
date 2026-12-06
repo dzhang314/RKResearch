@@ -1,0 +1,8 @@
+'RKResearch.Certified.IntegerPolyRootReplay.Packing.Bivariate.QuadraticNorm.norm_read_zero' depends on axioms: [propext,
+ Quot.sound]
+'RKResearch.Certified.Graded.VerticalSexticProjection.One.clean_forms_excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.VerticalSexticProjection.Two.clean_forms_excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

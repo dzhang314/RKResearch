@@ -1,0 +1,60 @@
+{
+  "audit_names": [
+    [
+      "RKResearch.Certified.IntegerPolyRootReplay.Packing.Bivariate.QuadraticNorm.norm_read_zero",
+      [
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    [
+      "RKResearch.Certified.Graded.VerticalSexticProjection.One.clean_forms_excluded",
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    [
+      "RKResearch.Certified.Graded.VerticalSexticProjection.Two.clean_forms_excluded",
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    ]
+  ],
+  "audit_sha256": "a01d361b878d0d0695d6232d2837a69964a5a3d6140eeb043eac6aa9e9ffcb1e",
+  "checks": [
+    {
+      "elapsed": 6.701,
+      "module": "RKCert.ReviewedNative.PolynomialQuadraticNormProjection",
+      "peak_kib": 871536,
+      "source_sha256": "c6632554c1438656499957b21d3ccefc119e7e6eb561bba05f0055957bc3b149"
+    },
+    {
+      "elapsed": 1.805,
+      "module": "RKCert.ReviewedNative.SDIRK8CleanOpeningVerticalOneGuard",
+      "peak_kib": 1377036,
+      "source_sha256": "68708686f3e5461c115e4e4fa762b29f88254255e33b44c5e02d183eaf4043a5"
+    },
+    {
+      "elapsed": 5.226,
+      "module": "RKCert.ReviewedNative.SDIRK8SingularProjectionTwoData",
+      "peak_kib": 663120,
+      "source_sha256": "08203f606b41fcc44118061ea9a98f41dab803e430afd5ba573a69db6f344c3d"
+    },
+    {
+      "elapsed": 5.041,
+      "module": "RKCert.ReviewedNative.SDIRK8CleanOpeningVerticalTwoGuard",
+      "peak_kib": 1308048,
+      "source_sha256": "e5a5a609e378ad8939f309906789de6e5652fa0ecb3618c1706e6ceb9bee68df"
+    },
+    {
+      "elapsed": 2.054,
+      "module": "RKCert.ReviewedNative.SDIRK8CleanOpeningVerticalGuardAudit",
+      "peak_kib": 1326620,
+      "source_sha256": "6f223e52779a48c299445a0acbd63778d683dd0b3aae03bbb201e492316e225d"
+    }
+  ]
+}

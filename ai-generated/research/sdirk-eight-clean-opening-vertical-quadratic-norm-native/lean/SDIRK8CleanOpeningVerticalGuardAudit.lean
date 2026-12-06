@@ -1,0 +1,8 @@
+module
+
+import RKCert.ReviewedNative.SDIRK8CleanOpeningVerticalOneGuard
+import RKCert.ReviewedNative.SDIRK8CleanOpeningVerticalTwoGuard
+
+#print axioms RKResearch.Certified.IntegerPolyRootReplay.Packing.Bivariate.QuadraticNorm.norm_read_zero
+#print axioms RKResearch.Certified.Graded.VerticalSexticProjection.One.clean_forms_excluded
+#print axioms RKResearch.Certified.Graded.VerticalSexticProjection.Two.clean_forms_excluded

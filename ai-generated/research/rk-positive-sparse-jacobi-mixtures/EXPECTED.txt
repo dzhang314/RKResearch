@@ -1,0 +1,4 @@
+{"uniform":{"nMin":3,"evenDeterminants":5,"degree":28,"positiveCoefficients":145,"oddDeterminants":4,"oddDegree":5,"oddSigns":["++++++","++++++","------","------"]}}
+{"finiteJacobi":{"kMin":4,"kMax":20,"exactMoments":476,"tailEqualsPath":17,"oddRank":17}}
+{"k3":{"weights":["1768348/4001715","1280768/8238825","606649/3112445","1385504/6669525"],"oddRatios":["76/225","107/300"],"exactMoments":9}}
+{"rationalK3":{"rules":7,"uniformMoments":9,"perturbedMoments":9,"lambda":"1/1000000","fullAffineDimension":5}}

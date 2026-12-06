@@ -1,0 +1,1 @@
+PASS: exact expansion, two positive tails, 40 Bernstein leaves (maximum depth 8), minimum coefficient 34135789/58982400000.

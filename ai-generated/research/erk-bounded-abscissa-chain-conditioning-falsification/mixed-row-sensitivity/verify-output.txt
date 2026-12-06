@@ -1,0 +1,4 @@
+PASS: 35 exact rational tableaus; 4620 independent relative dual derivative identities; all mixed/other-branch bounds; 840 clone and dead-stage comparisons.
+Classical RK4: S=1/4, mixed-tree κ=4/1.
+3/8 rule: S=1/2, mixed-tree κ=20/3.
+Five-stage bounded-clock counterexample: exact rational-function leading limits S/m=4, mixed-tree κ/m=32.

@@ -1,0 +1,315 @@
+{
+ "formats": [
+  11,
+  24,
+  53
+ ],
+ "methodFormats": {
+  "Baker10-nearby": [
+   11,
+   24,
+   53
+  ],
+  "Bogacki-Shampine 5": [
+   11,
+   24,
+   53
+  ],
+  "Butcher 5": [
+   11,
+   24,
+   53
+  ],
+  "Butcher 6": [
+   11,
+   53
+  ],
+  "Butcher 6 doubled 7": [
+   11,
+   24,
+   53
+  ],
+  "Butcher7": [
+   11,
+   24,
+   53
+  ],
+  "CV8": [
+   11,
+   24,
+   53
+  ],
+  "Cash-Karp 5": [
+   24
+  ],
+  "Curtis10": [
+   11,
+   24,
+   53
+  ],
+  "Curtis8": [
+   11,
+   24,
+   53
+  ],
+  "DVERK 65 (5)": [
+   11,
+   24,
+   53
+  ],
+  "DVERK 65 (6)": [
+   11,
+   24
+  ],
+  "Dormand-Prince 5": [
+   11,
+   24,
+   53
+  ],
+  "Dormand-Prince 65 (5)": [
+   11,
+   24,
+   53
+  ],
+  "Dormand-Prince 65 (6)": [
+   11,
+   24,
+   53
+  ],
+  "ERK11-offmesh20": [
+   11,
+   24,
+   53
+  ],
+  "ERK11-signed25": [
+   11,
+   24,
+   53
+  ],
+  "ERK11-weighted23": [
+   11,
+   24,
+   53
+  ],
+  "Euler extrap 5": [
+   11,
+   24,
+   53
+  ],
+  "Euler extrap 6": [
+   11,
+   24,
+   53
+  ],
+  "Euler extrap 7": [
+   53
+  ],
+  "Euler extrap 8": [
+   53
+  ],
+  "Feagin10": [
+   11,
+   24,
+   53
+  ],
+  "Feagin12-nearby": [
+   11,
+   24
+  ],
+  "Fehlberg 5": [
+   11,
+   24,
+   53
+  ],
+  "Fehlberg 7": [
+   11,
+   24,
+   53
+  ],
+  "Fehlberg 8": [
+   11,
+   24,
+   53
+  ],
+  "Golden6": [
+   11,
+   53
+  ],
+  "Hairer10-nearby": [
+   11,
+   24,
+   53
+  ],
+  "HeHuangQD10": [
+   11,
+   24,
+   53
+  ],
+  "HeHuangQD12": [
+   11,
+   24,
+   53
+  ],
+  "HeHuangQD6": [
+   11,
+   24,
+   53
+  ],
+  "HeHuangQD8": [
+   24,
+   53
+  ],
+  "Higham-Hall S 5": [
+   24,
+   53
+  ],
+  "Huta6": [
+   11,
+   24,
+   53
+  ],
+  "Huta62": [
+   11,
+   24,
+   53
+  ],
+  "Lawson6": [
+   11,
+   24,
+   53
+  ],
+  "Luther6": [
+   11,
+   24,
+   53
+  ],
+  "Ono10": [
+   11,
+   24,
+   53
+  ],
+  "Ono12": [
+   11,
+   24
+  ],
+  "RK4": [
+   11,
+   24,
+   53
+  ],
+  "RK4 step-doubling 5": [
+   11,
+   24,
+   53
+  ],
+  "RKResearchERK11-min17": [
+   11,
+   24,
+   53
+  ],
+  "RKResearchERK12-upper20": [
+   11,
+   24,
+   53
+  ],
+  "Shanks8": [
+   11,
+   24,
+   53
+  ],
+  "Sharp9": [
+   11,
+   24,
+   53
+  ],
+  "Sharp9-embedded": [
+   11,
+   24,
+   53
+  ],
+  "Stepanov10": [
+   11,
+   24,
+   53
+  ],
+  "TanYam7": [
+   11,
+   24,
+   53
+  ],
+  "TanYam7-embedded": [
+   11,
+   24,
+   53
+  ],
+  "TanakaKasugaYamashitaYazaki6A": [
+   11,
+   24,
+   53
+  ],
+  "TsitPap8": [
+   11,
+   24,
+   53
+  ],
+  "TsitPap8-embedded": [
+   11,
+   24,
+   53
+  ],
+  "Tsitouras9": [
+   11,
+   24,
+   53
+  ],
+  "Tsitouras9-embedded": [
+   11,
+   24,
+   53
+  ],
+  "TsitourasPapakostas6": [
+   11,
+   24,
+   53
+  ],
+  "Verner 65 (5)": [
+   11,
+   24,
+   53
+  ],
+  "Verner 65 (6)": [
+   11,
+   24,
+   53
+  ],
+  "Verner 7": [
+   11,
+   24,
+   53
+  ],
+  "Verner 8": [
+   11,
+   24
+  ],
+  "midpoint extrap 6": [
+   11,
+   24,
+   53
+  ],
+  "midpoint extrap 8": [
+   11,
+   24,
+   53
+  ]
+ },
+ "models": [
+  "continuous-qr-nonnormal",
+  "spd-affine-geodesic",
+  "lp-logarithmic-central-path",
+  "smooth-shallow-water-primitive",
+  "stellar-vlasov-poisson-phase-grid"
+ ],
+ "scope": "Frozen all inconsistent-RNE methods with globally certified consistency repair and prior matched observation, no new flow reference or model count. Direct same stage/operation sequence, altered output weights only.",
+ "states": 6,
+ "steps": 3
+}

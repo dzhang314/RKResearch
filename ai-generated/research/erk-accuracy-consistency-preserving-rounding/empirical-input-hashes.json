@@ -1,0 +1,18 @@
+{
+ "erk-accuracy-baker-exact-reconstruction/observations.json.gz": "dedca5e6624793bd91eff116433100968d982d7a5f94e1e69b547640637f9849",
+ "erk-accuracy-canonical-conditioning-empirical/catalog.py": "fa857641c98b2eb6c860154219402c5129721fe716a5be63370a66beb0ed7400",
+ "erk-accuracy-external-exact-high-orders/observations.json.gz": "a28b3fa993b491a44f967737c788fbe5e9fd020d4baa0f6ce1cd3bee7460fa19",
+ "erk-accuracy-feagin-exact-reconstruction/observations.json.gz": "1d5b3fe365229aaf9c8ebad45312faab57ce83475e2f94ef6af21cc4f3af5f82",
+ "erk-accuracy-geometric-continuum-holdout/core.py": "5c63cd4ecfaa8408a5989ecb879e5c4b6053effdfd97ca3663d8db94cc456af1",
+ "erk-accuracy-geometric-continuum-holdout/jets.py": "ff110d012e121fd886550224fb1dfb3ecbe12c16f3992f6151691336e4e4da92",
+ "erk-accuracy-geometric-continuum-holdout/models.json": "f1a5a4f9485672db1be68d39692555f0518e00f0b8deccc88a212f181e3f1a53",
+ "erk-accuracy-geometric-continuum-holdout/models.py": "276511575903380ef7bb080f135171e243dea02c4a9d73c36e0034f6e31ab15c",
+ "erk-accuracy-geometric-continuum-holdout/observations.json.gz": "137417a9ffe8cb807930ce2f6cd7e593c36ae30070d76ecbc3afe71243e1ce6a",
+ "erk-accuracy-geometric-continuum-holdout/references.json.gz": "4acf8d66f19868dcbf920cc2e3283e8df528832794fcd1423fa8194bb788d94f",
+ "erk-accuracy-geometric-continuum-holdout/sample.py": "28983a46073cb33d81af1383259ee0cdbb9c5fb6d782380213cf92d6915221cf",
+ "erk-accuracy-hairer-ono-curtis-exact-reconstruction/observations.json.gz": "07e34501dbf6efe3630f641a01dd3dbdc17d96be39ecf55323158639adc8e682",
+ "erk-accuracy-he-huang-qd-exact-reconstruction/qd-observations.json.gz": "f789600c7fa1c69418bb0bb8c397aeecbac29b828fd61e5204d6fdce105728b7",
+ "erk11-min17-accuracy-stability/observations.json.gz": "6c1e8bd15e2627de961bb3f9b57153fcab8d7336590630af7c510fb148d9045a",
+ "erk11-min17-accuracy-stability/rounding-margin.json": "b0f1f9c52840cc42dac81c6dbbcff955031bcf749f5b1c0a0a06acdba6ea8f9c",
+ "erk12-current-upper20-accuracy-stability/observations.json.gz": "e81b14469364cb9a4a233a6780556955721dc80e6c3836ec89221a9a26eb7be4"
+}

@@ -1,0 +1,84 @@
+# M4-double live rank three: invariant fourth/fifth and projected visible refund
+
+**Scoped theorem.** In the original real ordinary width-twenty order-fourteen tuple
+\[
+                  (e_6,e_7,e_8,e_9,e_{10},e_{11})=(13,15,16,17,19,20)
+\]
+with zero reverse invariant core, \(C(2)\), and live numerical \(q\)-pools, suppose the maximal forward invariant subspace \(U\) of \(F_6\) has rank three. None of these cases is possible:
+* \(F_4=U\), including all rank-three fourths when there is at most one nonterminal weighted clean and thus the quartic is invisible.
+* \(F_5=U\) (invariant fifth of rank three).
+* \(U\subset F_5\), its genuine earliest-pivot invariant projection has **no zero-base retained row**, and a genuine moving fifth mark \(hR(C)\in F_5\) exists with nonzero affine or constant \(R\), where \(R(0)\ne0\) if numeric origin repeats in that projection. Literal \(U=K\) automatically pays the nonzero-base condition.
+
+In the third statement no assumption is made about \(R\) at a proper repeated label, or the number or placement of weighted cleans. This includes the first statement by the genuine grade-nine products below. Other forward rank-three fifth shapes, nonzero reverse cores and other tuples remain separate.
+
+## 1. Rank-three invariant fourth forces literal masks and a full moving fifth
+
+Use the [M4-double common flag](../dirk14-width-twenty-marked-full-eleven-m4-corefree-low-products-nine-zero-regular-singleton/README.md). The true forward bands and lower clock caps are
+\[
+                F_6=U+h\mathcal P_2,\quad F_7=U+h\mathcal P_3,\quad
+                F_5\subset U+h\mathcal P_1 .
+\]
+The literal first row is zero at clock zero and every pure vector vanishes there. The actual terminal has \(b_s\ne0,c_s=1,Ae_s=0\) and is marked in \(E_7\). The reverse \(q\) kills \(E_9+CE_9+C^2E_9\) and has zero scalar moments through degree eleven; there are at least thirteen distinct nonzero numerical \(q\)-pools. In particular we may pair \(q\) with any genuine product of pure grades whose sum is at most nine. We do not assume it annihilates all of \(E_{10}\).
+
+Suppose \(F_4=U\). Project temporarily along \(U\) using earliest clock-local pivots. Its ordinary moment and scalar-base properties are those of the common flag. There are at least twelve distinct nonzero retained base-live dirty labels: each nonzero \(q\)-pool is the local pairing of the retained \(q\)-row with the retained base, as \(q\) kills \(U\) locally. Let \(V_2\) be the hull of the first two distinct nonzero base-live labels. Through the strict third proper prefix the two-dimensional scalar family \(xV_2\mathcal P_1\) has zero actual retained input and output. Since \(U=F_4\), the degree-four scalar primitive errors in this projection belong to the true exterior image of \(F_5\), including the omitted \(AU\)-correction. Their first-two primitive values are independent: a nonzero primitive vanishing at the two nonzero distinct witnesses and at the double origin root would have six roots counting multiplicity in degree at most five. Hence \(\dim(F_5/U)\ge2\). The lower clock cap above makes this an equality:
+\[
+                            F_5=U+h\mathcal P_1 .
+\tag{1}
+\]
+
+Every clock-local component of \(U\) consists of its literal joint-zero axes and the full \(q\)-kernel on the ordinary-zero dirty physical coordinates of that clock. Suppose a nonliteral component uses \(r\ge2\) such dirty coordinates. Its rank on those coordinates is \(r-1\), and it is totally isotropic for the nondegenerate symmetric pairing \(\sum_i q_i u_i v_i\): the actual product of two \(F_4=U\) vectors belongs to \(E_8\), annihilated by \(q\). Nondegeneracy gives \(r-1\le r/2\), hence \(r=2\). The one-dimensional kernel has two nonzero entries. Its local \(q\)-dot product and its \(q\)-square pairing both vanish, forcing its entries equal and the two physical \(q\)-entries opposite. Normalize it to the indicator \(u\) of this pair. The full local \(E_7\)-trace requires different \(h\)-values at those two physical rows: by \(E_7=\mathcal P_7+U+h\mathcal P_3\) every other contributing vector has equal values on the pair. This holds even if additional ordinary-weighted rows share this clock. Therefore \(q\cdot(u\odot h)\ne0\). But \(u\in F_4\), \(h\in F_5\) by (1), so \(u\odot h\in E_9\), a contradiction.
+
+Thus no nonliteral component exists: \(U=K\) of rank three. By (1), both \(h\) and \(Ch\) are genuine degree-five marks; after clearing \(K\) we may take \(w=h\), so the third scope holds with \(R=1\).
+
+
+There is also a direct exclusion if \(F_5=U\). The true pure rank \(f_4\ge2\) and \(AF_4\subset F_5=U\) imply that in the actual invariant projection every scalar primitive error for \(\deg p\le4\) is solely the omitted correction \(-\pi A Qp(\mathbf c)\); here \(Q=I-E\pi\) is the omitted projection, and its correction image dimension is at most \(\dim(U/F_4)\le1\). But the same two independent primitive values on \(xV_2\mathcal P_1\) prove this rank at least two. Contradiction. In particular for \(m\le1\) **every** \(f_5=3\) case is excluded: the invisible quartic contrast gives \(F_4\subset U\), so strict growth gives \(f_4=2\). Invariant \(F_4\) has outgoing gain at least two by the same projection and two-detector proof applied along invariant \(F_4\) itself, impossible at \(f_5=3\). Noninvariant \(F_4\) satisfies \(F_4+CF_4=U\subset F_5\), so \(F_5=U\) and the preceding contradiction applies.
+
+## 2. The actual three-head projected bank and grade-eight refund
+
+Now assume the third scope. Use the actual earliest-pivot clock-commuting projection \(\pi\) along \(U\), zero reinsertion \(E\), omitted map \(Q=I-E\pi\) and lower triangular retained array \(T=\pi AE\). Every retained scalar base is nonzero by hypothesis; normalize each to one by diagonal similarity and use \(h,w=hR(C)\) for the resulting numerical projected heads in the following array formulas. The literal first row and terminal remain untouched, including zero first row, last clock one and zero last column; every actual ordinary weighted clean remains a retained zero-head row. Omit only the terminal from the ensuing causal prefix. Because \(U\subset F_5\), the true scalar and marked laws are
+\[
+ \begin{aligned}
+ Tp-Jp&\in h\mathcal P_2\quad(\deg p\le5),\\
+ Tp-Jp&\in h\mathcal P_3\quad(\deg p\le6),\\
+ T(h\mathcal P_2)&\subset h\mathcal P_3,\qquad
+                    Tw\in h\mathcal P_2 ,
+ \end{aligned}
+\tag{2}
+\]
+where \(Jp(x)=\int_0^x p(t)\,dt\). Indeed the omitted \(U\)-correction for a scalar degree-five input is in the true \(F_6\), for degree six in \(F_7\). The marked reinsertion \(E\pi(h\mathcal P_2)\) belongs to \(F_6\) because \(U\subset F_6\); likewise \(E\pi(hR)\in F_5\) because the actual omitted part belongs to \(U\subset F_5\). This does not assert order conditions for a smaller tableau. By actual expansion, the degree-five scalar and \(w\)-compensated commutators \(CT-TC-T^2\) have cubic head multipliers, using (2) and \(xJp-J(xp)=J^2p\).
+
+The local \(E_7\)-trace is full (a nonzero clock-local annihilator in \(M_6=q\mathcal P_4\) would vanish at at least twelve other dirty labels). After projection and nonzero-base normalization the local trace is spanned by the scalar constant and \(h\), hence at most two retained rows per label and unequal heads on every retained pair. There are sixteen retained nonterminal rows, including every weighted clean. At least thirteen distinct original nonzero \(q\)-pools require retained dirty scalar bases there (use the local \(qE\)-pairing with the retained base as in §1), so at least thirteen distinct retained labels. Thus there are at most three repeated retained labels, and each is a pair. The literal origin has zero head and any added origin has nonzero head. If such an extra exists, \(R(0)\ne0\) by hypothesis, so their fifth mark values differ.
+
+We verify the grade-eight refund independently for this rank tuple. Put \(D=L_7'/56\), where \(L_j\) is the shifted Legendre polynomial normalized to \(L_j(1)=1\). The actual terminal cardinal and the degree-seven strip from the common flag are
+\[
+ e_s=xD(\mathbf c)+u+h S(C),\quad u\in U,\quad\deg S\le3,\qquad
+ E_7=\mathcal P_7(\mathbf c)+U+h\mathcal P_3 .
+\]
+In these original, preprojection equalities \(h\) is the actual original head. Multiplying the actual terminal equality by \(C-I\) reduces scalar degree eight to \(\mathcal P_7+U+h\mathcal P_4\), since the scalar leading coefficient of \((x-1)xD\) is nonzero. The true single gain \(E_8=E_7+CE_7\) therefore gives \(E_8=\mathcal P_7(\mathbf c)+U+h\mathcal P_4\). Here \(U+h\mathcal P_4\subset F_8\) genuinely by \(C^2F_6\subset F_8\). For any actual \(F_8\) vector, its remaining scalar part \(p(\mathbf c)\), \(\deg p\le7\), is itself pure. Pairing with \(b\mathcal P_5\) and using ordinary scalar quadrature through degree thirteen makes \(p\) orthogonal to \(\mathcal P_5\) on \([0,1]\); and \(p(0)=0\) at the literal origin. Thus the needed containment is
+\[
+                         F_8\subset U+h\mathcal P_4+\mathbb R S_0(\mathbf c),
+                        \qquad S_0=L_6+L_7 .
+\tag{3}
+\]
+After projection and base normalization this is exactly the numerical grade-eight band \(h\mathcal P_4+\mathbb R S_0(\mathbf c)\). At a proper retained repeated label \(v\), either both rows are dirty (the terminal cardinal gives \(h_iR_3(v)=vD(v)\) there, \(\deg R_3\le3\), forcing \(D(v)=0\) by unequal heads), or one is a proper weighted clean (the true clean card fixes its clock among the roots of \(D\)). Thus \(v\in(0,1)\) is a root of \(D\). The Legendre derivative identity gives \(L_6(v)=(2v-1)L_7(v)\), so \(S_0(v)=2vL_7(v)\ne0\). The nonvanishing of \(L_7\) at its interior critical roots follows from its second-order differential equation. This works at every actual proper repeated label, even if it shares an ordinary weighted clean. We need no scalar line nonzero at the origin.
+
+## 3. Transfer of the full visible-mark chronological exclusion
+
+The [three-mask three-pair array proof](../dirk14-fourteen-live-three-mask-zero-clean-complete/README.md), §§2–4, has precisely the bank (2), true moving fifth mark \(w=hR(C)\), no silent origin pair, and grade-eight refund (3) at proper repeats. We use its actual physical low-grade calculations, not its theorem about a nonterminal original tableau or the signed-pool proof in its §1. The following checks make the transfer independent of all extra old signed-pair hypotheses.
+
+* A proper pair cannot complete before the fourth distinct nonzero proper debut. The two unequal-head rows at a shared proper clock give a linear combination with constant base one and zero cubic primitive error through degree six. Using the actual access set of at most three distinct proper clocks at that second row, the squared-hull test (including, for exactly three, the copied endpoint multiplied once rather than squared) contradicts its exact scalar integral. This is the combined-row test in §2 of the [proper-repeat proof](../dirk14-sixteen-live-noninvariant-proper-repeat-complete/README.md). It allows an added zero, whose positive scalar powers vanish. If an added origin is before fourth, the first three live heads follow by the same mark-Vandermonde argument of §1 in the [origin-completion proof](../dirk14-sixteen-live-noninvariant-origin-complete/README.md): there are at most three distinct prior live head clocks at each tested row. The added live zero plus first three proper live heads then force the fourth and fifth explicit by the true commutators in (2). If no extra occurs before fourth, the first four heads are live by §1 of the [generic three-head theorem](../dirk14-three-head-generic-uninterrupted-six-stop/README.md) and the fifth is explicit by its commutator, even with later copies in the fourth/fifth gap.
+* Let \(k\) be the number of completed pairs before fifth. The actual compensated family \(p-hQ,\ p\in x\mathcal P_5,\ Q\in\mathcal P_2\), with \(Q=0\) at the \(k\) pair labels and matching the first four proper witnesses, has dimension at least \(5-k\) (here \(k\le3\)); scalar projection is injective by the first three live proper heads. Its outputs vanish through the explicit fifth. Its scalar primitives there are a cubic head multiple with the \(k\) roots, of rank at most \(4-k\). A nonzero scalar kernel forces \(Jp\) proportional to \(x^2 V_5\), with \(V_5\) the actual first-five proper hull. If \(k\ge2\), one pair label is proper and the input constraint makes \(p=0\) there, impossible by the nonzero derivative of \(x^2 V_5\). This is exactly the rank argument of §2 of the three-pair proof. Thus at most one pair can complete before fifth. With a single early origin, the effective \(Ch\) selected-probe argument of the origin completion applies; its scalar/marked inputs vanish at that actual added origin and its nonzero \(h\) supplies the needed factor \(x\). With one proper copy in the fourth/fifth gap, the proper-repeat direct scalar/marked cross excludes it. With an origin copy in the fourth/fifth gap, the fifth mark differs there by our \(R(0)\ne0\); the compensated commutator makes that copy explicit, its mutual taps with fifth zero, and the undivided endpoint multiplier test of the proper-repeat proof excludes it. A swap used there concerns only adjacent retained rows with zero mutual taps and hence preserves (2); it is not asserted to preserve any original tableau rank flag. Future pairs have no role. This pays the first-five uninterrupted physical prefix.
+* The generic three-head theorem excludes an uninterrupted sixth. A first extra origin before sixth is excluded by the visible origin mark and the same compensated explicit/tap argument and endpoint multiplier contradictions. A first extra proper copy of an earlier donor, distinct from the fifth label, is excluded by the exact guarded polynomial ideal of §3 of the three-pair proof. Its scalar hull and marked interpolants require only (2) and the actual original uninterrupted first-five prefix, and its zero commutator either allows the same adjacent swap or forces the copy diagonal \(v-1\) in clocks normalized by fifth. Its ideal proof does not require unequal \(w\)-values at that proper copy. Thus the first extra must copy the fifth itself; the exact scalar and marked comparisons force a live fifth, normalized resonance parameter \(-1\), and explicit copy.
+* The grade-eight comparison of §4 of the three-pair proof now applies with (3). The true clock-multiplied scalar and marked inputs have degree at most seven; their omitted \(U\)-corrections belong to \(F_6\subset F_8\). Their endpoint primitives vanish at the actual copied proper clock by the cited exact identities, and the two unequal head values together with \(S_0(v)\ne0\) eliminate the scalar line in (3). This pays exactly the quartic head multipliers used there and in the pinned [two-pair proof](../dirk14-fifteen-live-noninvariant-two-pair-complete/README.md). A second proper copy before sixth would give the forbidden three triple roots of the degree-eight double primitive; a second origin gives the two incompatible zero endpoint multipliers. Hence there is no second extra before sixth. At the actual next distinct proper clock the same two refunded crosses force the original parameters \(M=20,\ z_6=(8-A)/9,\ \delta_6=0\), with all guards from distinctness of the actual hull. If \(R\) does not vanish at the copied fifth label, the moving-mark argument forces both fifth-copy taps zero and yields the incompatible residuals. If \(R\) vanishes there, the mark is proportional to \((C-I)h\) in the normalized clocks. The degree-five scalar reduction of \((x-1)W\) modulo \(xV_5\), where \(W\) matches the actual original first-five heads and origin, agrees with that mark on both peers. Its true zero sixth image by \(\delta_6=0\) is contradicted by the final nonzero scalar residual of §4 of the cited three-pair proof. Both branches are covered.
+
+Every step uses the actual retained chronology and true primitive/marked degrees, with the extra origin visibility earned directly rather than via the old signed-pool shear. All physical nonterminal weighted cleans are retained as ordinary zero-head rows. Thus (2)–(3) are incompatible with the genuine first-six chronology, proving the third scope and hence the invariant fourth scope as well.
+
+## Replay
+
+All new deductions are exact graded rank and causal scope transfers. This broader packet also proves the invariant rank-three fifth exclusion and replaces the narrower literal visible-refund draft. The shared verifier pins the common M4 flag and actual generic, pair and origin arithmetic endpoints. There is no new duplicate arithmetic, native Lean certificate, or unrestricted stage-floor assertion.
+
+~~~sh
+sha256sum -c SHA256SUMS
+set -o pipefail
+bash replay.sh | diff -u replay.txt -
+~~~

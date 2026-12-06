@@ -1,0 +1,24 @@
+dirk14-width-twenty-marked-c2-affine-D-fifth-quartics 7
+dirk14-width-twenty-marked-c2-affine-D-sixth-direct-exclusion 7
+dirk14-width-twenty-marked-c2-fifth-head-hypergeometric-stop 7
+dirk14-width-twenty-marked-c2-fourteen-live-one-proper-clean-complete 7
+dirk14-width-twenty-marked-c2-live-fourth-no-interposed-dirty 7
+dirk14-width-twenty-marked-c2-quadratic-sixth-direct-exclusion 7
+dirk14-width-twenty-marked-c2-thirteen-live-two-clean-silent-late-exclusion 7
+dirk14-width-twenty-marked-c2-uninterrupted-fifth-live-clock-flag 7
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-four-projected-nonzero-base 4
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-four-single-residual-cut 5
+Verified 10 direct mathematical endpoint manifests and all entries.
+inserted residual: quartic recurrence, exceptional guards and moment comparison
+proper-card guard: 36 ordered pairs at 1237, product 16
+proper-card guard: 36 ordered pairs at 1361, product 209
+sigma -7: quadratic residual gcd R(1)
+sigma -6: quadratic residual gcd R(1)
+sigma -5: quadratic residual gcd R(1)
+sigma -4: quadratic residual gcd 1
+sigma -3: quadratic residual gcd 1
+sigma -7: affine residual primitive nonzero at R-root and zero
+sigma -6: affine residual primitive nonzero at R-root and zero
+sigma -5: affine residual primitive nonzero at R-root and zero
+sigma -4: affine residual primitive nonzero at R-root and zero
+sigma -3: affine residual primitive nonzero at R-root and zero

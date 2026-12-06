@@ -1,0 +1,5 @@
+controls [('control-exponential', 2.1254800469874441e-60), ('control-reciprocal', 3.39977324151668e-55), ('control-sine', 5.295956799164634e-60), ('control-square-root', 1.6851512903976231e-56)]
+flrw-exponential-scalar-fluid local max radius 1.4629846313182677e-56 global radius 2.6966671831982154e-52 local segments 10 global segments 16 DOP853 4.552252871008668e-16
+thermistor-capacitive-feedback local max radius 2.4545796617502587e-61 global radius 1.6359266375447204e-75 local segments 9 global segments 16 DOP853 3.9252311467094373e-16
+reversible-electrode-capacitance local max radius 2.651160476656133e-60 global radius 2.7746549268923967e-67 local segments 9 global segments 16 DOP853 4.532466518368395e-16
+viscoplastic-resistance-hardening local max radius 8.416325401547337e-65 global radius 2.473010711824225e-84 local segments 9 global segments 16 DOP853 1.7554167342883504e-16

@@ -1,0 +1,3 @@
+Universal stump reduction: 1178 complete operation words of cost≤6, 20026 actual completed-tree factorial/kernel/chain coefficient equalities, all localized denominators and monic kernel expansions.
+Rectangular rank: 210 exact rational rectangles D+R≤20, normalized Vandermonde determinants and 420 composite-ring unit chain minors.
+Actual exact rational RK checks: 7 Euler-extrapolated orders 2..8, 353 all-tree order conditions, 1195 shape-defect annihilations, 1195 stump-row identities, 10 nonzero defect vectors. [order,stages,chain rank,defect rank] [[2,3,1,0],[3,6,2,0],[4,10,2,0],[5,15,3,1],[6,21,3,1],[7,28,4,3],[8,36,4,3]].

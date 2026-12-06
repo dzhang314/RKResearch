@@ -1,0 +1,2 @@
+Both scalar primitive identities and the clean/dirty difference 2(w-l) times the discrepancy hold.
+All 375 fixed-partner/nonfixed-fifth-only placements have nonzero terminal-marker/primitive determinant.

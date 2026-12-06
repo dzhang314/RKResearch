@@ -1,0 +1,4 @@
+Exact four-label nodal identity forces a=y; all 25 eligible endpoint denominators are units. I_S(2)=h/3.
+The donor weighted mean is its midpoint for e=t and is not Gaussian for any of the 20 distinct e,t pairs.
+All 120 distinct e,t configurations and 150 e=t prescribed-half configurations have joint amplitude gcd 1 and a full-degree anchor.
+The four distinct reduced degree patterns, in pair order: [(1, 1, 2, 1, 1, 2), (1, 1, 2, 1, 2, 1), (1, 1, 2, 1, 2, 2), (2, 2, 3, 2, 3, 3)]

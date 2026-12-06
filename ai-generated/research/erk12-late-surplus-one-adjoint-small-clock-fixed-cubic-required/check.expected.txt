@@ -1,0 +1,2 @@
+All 150 first-fixed scalar checks allow just the donor abscissa in each configuration.
+All 750 marker/second-fixed row determinants have unit denominators and nonzero residue.

@@ -1,0 +1,3 @@
+The clean nodal identity holds symbolically. All 750 aligned-mean and early-truth tests are nonzero.
+All 5250 scalar weights match genuine Gaussian zeros exactly; 4140 anchored unit-gcd systems and 180+180 zero-weight cases excluded.
+All 250 changing-origin marker/two-quadrature systems have unit denominators and nonzero final identity.

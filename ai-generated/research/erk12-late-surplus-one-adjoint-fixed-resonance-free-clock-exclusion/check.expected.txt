@@ -1,0 +1,3 @@
+Six Q(sqrt(15)) candidate ideals: gcd degrees 14,14,14,14,100,100; after exact guard saturation degrees 1,1,1,1,15,15.
+Every coefficient of each monic saturated polynomial is integral at the common fixed place; all 30 padded marker-resultant gcds are 1.
+Remaining necessary clock/donor/half/first-scale records: 50 at eleven numerical labels, 250 at twelve. No remaining abscissa is free.

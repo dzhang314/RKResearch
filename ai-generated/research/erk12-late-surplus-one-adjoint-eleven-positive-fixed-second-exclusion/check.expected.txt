@@ -1,0 +1,2 @@
+65 spare-label interpolations, 30 aligned means, 100 early endpoint tests and 50 rank-three systems exclude the two-cubic layouts.
+900 exact scalar guards, 390 potential late-partner means, 325 endpoint tests and 780 anchored unit-gcd systems exclude the mixed triple.

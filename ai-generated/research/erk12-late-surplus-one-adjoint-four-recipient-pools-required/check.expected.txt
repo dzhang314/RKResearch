@@ -1,0 +1,2 @@
+All 30 first distinct fixed-label integrals agree with the strict Gaussian-only zero.
+All 300 two-support true fixed-row / donor cross-products are nonzero, with unit cardinal denominators.

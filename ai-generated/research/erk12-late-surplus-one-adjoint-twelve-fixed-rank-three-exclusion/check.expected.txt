@@ -1,0 +1,3 @@
+All 175 fully aligned donor means and all 750 early fixed stopping identities are nonzero.
+All 300 fixed-third/remaining-Gaussian systems have unit joint gcd and a degree-preserving anchor.
+Reduced pair-degree patterns: [(1, 1, 2, 1, 2, 2), (2, 2, 3, 2, 3, 3)]

@@ -1,0 +1,3 @@
+True inlet primitive: quartic with double zeros at the origin and first nonzero clean label.
+Fourth distinct dirty clock is unique, with separate rational formulas for xy nonzero and y=0.
+M=14 multidirty: sole mixed nonfixed fibre, 5 or 6 dirty clocks, 2 or 3 nonfixed clean; unchanged unrestricted interval.

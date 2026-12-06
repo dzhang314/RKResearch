@@ -1,0 +1,2 @@
+richards-vertical-column 12 complete map/work/precision groups replayed
+fisher-rao-kl 12 complete map/work/precision groups replayed

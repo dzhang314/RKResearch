@@ -1,0 +1,2 @@
+all streamed product columns match independent tensor through p20: 74 scaled/unscaled tableaux
+exact full rational maps match separated implementation 32 scaled/unscaled cases

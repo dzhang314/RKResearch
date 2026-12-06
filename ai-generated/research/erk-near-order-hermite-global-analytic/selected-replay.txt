@@ -1,0 +1,2 @@
+eisenman-arctic-ice 128 all comparison, work and high-map checks replayed
+fisher-rao-kl 128 all comparison, work and high-map checks replayed

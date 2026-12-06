@@ -1,0 +1,62 @@
+COUNTS {'models': 26, 'sqrtModels': 7, 'nonSqrtModels': 19, 'domains': {'ocean, ice and climate': 3, 'land and groundwater hydrology': 3, 'ecosystem biogeochemistry': 4, 'solid Earth and landscape': 3, 'atmospheric processes': 1, 'computational mathematics': 6, 'fluid and material evolution': 2, 'particles and population balance': 1, 'ecology': 2, 'celestial mechanics': 1}, 'rows': 2496, 'intendedMapPairs': 832, 'tensorScaleEqual': 832, 'fastScaleEqual': 832, 'tensorFastDiagnosticsEqual': 2496}
+High equivalent maps {'tensor': -569.7415446778558, 'fast': -569.7415446778558}
+p6 q3 bits24 div2 arithmetic gain +0.0477 31 / 52 total gain +0.0464 scalar tensor/old 3.994 fast/old 1.989
+p6 q3 bits24 div512 arithmetic gain +0.6645 36 / 52 total gain +0.6645 scalar tensor/old 3.994 fast/old 1.989
+p6 q3 bits53 div2 arithmetic gain +0.0000 21 / 52 total gain -0.0000 scalar tensor/old 3.994 fast/old 1.989
+p6 q3 bits53 div512 arithmetic gain +0.1407 29 / 52 total gain +0.1407 scalar tensor/old 3.994 fast/old 1.989
+p6 q3 bits113 div2 arithmetic gain +0.1539 31 / 52 total gain +0.0000 scalar tensor/old 3.994 fast/old 1.989
+p6 q3 bits113 div512 arithmetic gain +0.0091 27 / 52 total gain -0.0000 scalar tensor/old 3.994 fast/old 1.989
+p6 q5 bits24 div2 arithmetic gain +0.0000 23 / 52 total gain +0.0000 scalar tensor/old 2.417 fast/old 1.287
+p6 q5 bits24 div512 arithmetic gain +0.0000 22 / 52 total gain +0.0000 scalar tensor/old 2.417 fast/old 1.287
+p6 q5 bits53 div2 arithmetic gain +0.0000 25 / 52 total gain +0.0000 scalar tensor/old 2.417 fast/old 1.287
+p6 q5 bits53 div512 arithmetic gain +0.0684 28 / 52 total gain +0.0684 scalar tensor/old 2.417 fast/old 1.287
+p6 q5 bits113 div2 arithmetic gain -0.0345 25 / 52 total gain +0.0000 scalar tensor/old 2.417 fast/old 1.287
+p6 q5 bits113 div512 arithmetic gain -0.0179 23 / 52 total gain +0.0000 scalar tensor/old 2.417 fast/old 1.287
+p8 q4 bits24 div2 arithmetic gain +0.0000 24 / 52 total gain +0.0000 scalar tensor/old 5.153 fast/old 2.140
+p8 q4 bits24 div512 arithmetic gain +0.0484 27 / 52 total gain +0.0484 scalar tensor/old 5.153 fast/old 2.140
+p8 q4 bits53 div2 arithmetic gain +0.0000 23 / 52 total gain +0.0000 scalar tensor/old 5.153 fast/old 2.140
+p8 q4 bits53 div512 arithmetic gain +0.3866 36 / 52 total gain +0.3866 scalar tensor/old 5.153 fast/old 2.140
+p8 q4 bits113 div2 arithmetic gain +0.0000 25 / 52 total gain +0.0000 scalar tensor/old 5.153 fast/old 2.140
+p8 q4 bits113 div512 arithmetic gain -0.0102 24 / 52 total gain -0.0014 scalar tensor/old 5.153 fast/old 2.140
+p8 q7 bits24 div2 arithmetic gain -0.0343 18 / 52 total gain -0.0342 scalar tensor/old 2.547 fast/old 1.248
+p8 q7 bits24 div512 arithmetic gain +0.0117 26 / 52 total gain +0.0117 scalar tensor/old 2.547 fast/old 1.248
+p8 q7 bits53 div2 arithmetic gain -0.3063 15 / 52 total gain -0.0083 scalar tensor/old 2.547 fast/old 1.248
+p8 q7 bits53 div512 arithmetic gain +0.0000 20 / 52 total gain +0.0000 scalar tensor/old 2.547 fast/old 1.248
+p8 q7 bits113 div2 arithmetic gain -0.0403 23 / 52 total gain +0.0000 scalar tensor/old 2.547 fast/old 1.248
+p8 q7 bits113 div512 arithmetic gain -0.4410 19 / 52 total gain -0.0144 scalar tensor/old 2.547 fast/old 1.248
+p12 q6 bits24 div2 arithmetic gain +0.4036 36 / 52 total gain +0.4036 scalar tensor/old 7.327 fast/old 2.290
+p12 q6 bits24 div512 arithmetic gain +0.6490 37 / 52 total gain +0.6490 scalar tensor/old 7.327 fast/old 2.290
+p12 q6 bits53 div2 arithmetic gain +0.0000 25 / 52 total gain +0.0000 scalar tensor/old 7.327 fast/old 2.290
+p12 q6 bits53 div512 arithmetic gain +0.1716 32 / 52 total gain +0.1716 scalar tensor/old 7.327 fast/old 2.290
+p12 q6 bits113 div2 arithmetic gain -0.0024 23 / 52 total gain +0.0000 scalar tensor/old 7.327 fast/old 2.290
+p12 q6 bits113 div512 arithmetic gain -0.1463 22 / 52 total gain -0.1463 scalar tensor/old 7.327 fast/old 2.290
+p12 q11 bits24 div2 arithmetic gain -0.0458 20 / 52 total gain -0.0458 scalar tensor/old 2.688 fast/old 1.190
+p12 q11 bits24 div512 arithmetic gain +0.0000 20 / 52 total gain +0.0000 scalar tensor/old 2.688 fast/old 1.190
+p12 q11 bits53 div2 arithmetic gain -0.2287 18 / 52 total gain -0.1843 scalar tensor/old 2.688 fast/old 1.190
+p12 q11 bits53 div512 arithmetic gain +0.0000 25 / 52 total gain +0.0000 scalar tensor/old 2.688 fast/old 1.190
+p12 q11 bits113 div2 arithmetic gain -0.0720 19 / 52 total gain +0.0000 scalar tensor/old 2.688 fast/old 1.190
+p12 q11 bits113 div512 arithmetic gain +0.0194 27 / 52 total gain +0.0194 scalar tensor/old 2.688 fast/old 1.190
+p16 q8 bits24 div2 arithmetic gain +1.8909 41 / 52 total gain +1.8909 scalar tensor/old 9.450 fast/old 2.371
+p16 q8 bits24 div512 arithmetic gain +0.1569 29 / 52 total gain +0.1569 scalar tensor/old 9.450 fast/old 2.371
+p16 q8 bits53 div2 arithmetic gain +1.7712 45 / 52 total gain +1.7712 scalar tensor/old 9.450 fast/old 2.371
+p16 q8 bits53 div512 arithmetic gain +0.0994 29 / 52 total gain +0.0994 scalar tensor/old 9.450 fast/old 2.371
+p16 q8 bits113 div2 arithmetic gain +1.2613 39 / 52 total gain +0.0001 scalar tensor/old 9.450 fast/old 2.371
+p16 q8 bits113 div512 arithmetic gain +0.1478 30 / 52 total gain +0.1478 scalar tensor/old 9.450 fast/old 2.371
+p16 q15 bits24 div2 arithmetic gain +0.0000 25 / 52 total gain +0.0000 scalar tensor/old 2.761 fast/old 1.153
+p16 q15 bits24 div512 arithmetic gain +0.0000 21 / 52 total gain +0.0000 scalar tensor/old 2.761 fast/old 1.153
+p16 q15 bits53 div2 arithmetic gain -0.2185 19 / 52 total gain -0.2185 scalar tensor/old 2.761 fast/old 1.153
+p16 q15 bits53 div512 arithmetic gain +0.0000 22 / 52 total gain +0.0000 scalar tensor/old 2.761 fast/old 1.153
+p16 q15 bits113 div2 arithmetic gain -0.1374 17 / 52 total gain -0.0000 scalar tensor/old 2.761 fast/old 1.153
+p16 q15 bits113 div512 arithmetic gain -0.0595 18 / 52 total gain -0.0595 scalar tensor/old 2.761 fast/old 1.153
+balanced bits24 div2 arith median 0.34845849450508304 wins 132 ties 13 of 208
+noTail bits24 div2 arith median 0.0 wins 86 ties 20 of 208
+balanced bits24 div512 arith median 0.3014905415069453 wins 129 ties 19 of 208
+noTail bits24 div512 arith median 0.0 wins 89 ties 46 of 208
+balanced bits53 div2 arith median 0.14886847399976233 wins 114 ties 13 of 208
+noTail bits53 div2 arith median -0.12960630144597474 wins 77 ties 10 of 208
+balanced bits53 div512 arith median 0.20714485565913066 wins 126 ties 18 of 208
+noTail bits53 div512 arith median 0.0 wins 95 ties 32 of 208
+balanced bits113 div2 arith median 0.15385085861197467 wins 118 ties 14 of 208
+noTail bits113 div2 arith median -0.0748460962166817 wins 84 ties 12 of 208
+balanced bits113 div512 arith median 0.0 wins 103 ties 8 of 208
+noTail bits113 div512 arith median -0.0416005658056946 wins 87 ties 9 of 208

@@ -1,0 +1,17 @@
+Independent exact tail inequalities: 240
+Independent scalar divided differences: 300 4096/4608-bit references agree to <2^-900 times 1+max magnitude
+exp 11 max normalized error / unit roundoff 2.10410292
+exp 24 max normalized error / unit roundoff 4.91249191
+exp 53 max normalized error / unit roundoff 2.57803765
+exp 113 max normalized error / unit roundoff 4.05439315
+exp 576 max normalized error / unit roundoff 7.0138686
+sincos 11 max normalized error / unit roundoff 1.94679889
+sincos 24 max normalized error / unit roundoff 1.8720913
+sincos 53 max normalized error / unit roundoff 1.37913973
+sincos 113 max normalized error / unit roundoff 2.01140352
+sincos 576 max normalized error / unit roundoff 1.33452188
+log 11 max normalized error / unit roundoff 10.9675215
+log 24 max normalized error / unit roundoff 33.1641483
+log 53 max normalized error / unit roundoff 13.7264804
+log 113 max normalized error / unit roundoff 8.31158181
+log 576 max normalized error / unit roundoff 28.6270371

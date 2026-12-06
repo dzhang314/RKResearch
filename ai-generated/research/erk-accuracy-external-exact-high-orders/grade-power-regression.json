@@ -1,0 +1,681 @@
+{
+ "survey": {
+  "byMethod": {
+   "Bogacki-Shampine 5": {
+    "counts": {
+     "allPolynomialDefectsZeroThrough3": 0,
+     "cases": 110,
+     "eventualEligible": 104,
+     "firstGradeQuadraticOrHigher": 0,
+     "isolatedZeroAtFirstGrade": 0,
+     "lowerGradeHigherValuation": 0
+    },
+    "distinctGradeValuationSets": [
+     "[(1, 1), (2, 1), (3, 1)]",
+     "[(2, 1), (3, 1)]"
+    ],
+    "examples": [],
+    "threshold": 10
+   },
+   "Butcher 5": {
+    "counts": {
+     "allPolynomialDefectsZeroThrough3": 0,
+     "cases": 110,
+     "eventualEligible": 110,
+     "firstGradeQuadraticOrHigher": 0,
+     "isolatedZeroAtFirstGrade": 0,
+     "lowerGradeHigherValuation": 0
+    },
+    "distinctGradeValuationSets": [
+     "[(1, 1), (2, 1), (3, 1)]",
+     "[(2, 1), (3, 1)]"
+    ],
+    "examples": [],
+    "threshold": 4
+   },
+   "Butcher 6": {
+    "counts": {
+     "allPolynomialDefectsZeroThrough3": 0,
+     "cases": 110,
+     "eventualEligible": 110,
+     "firstGradeQuadraticOrHigher": 0,
+     "isolatedZeroAtFirstGrade": 0,
+     "lowerGradeHigherValuation": 0
+    },
+    "distinctGradeValuationSets": [
+     "[(1, 1), (2, 1), (3, 1)]",
+     "[(2, 1), (3, 1)]"
+    ],
+    "examples": [],
+    "threshold": 4
+   },
+   "Cash-Karp 5": {
+    "counts": {
+     "allPolynomialDefectsZeroThrough3": 0,
+     "cases": 110,
+     "eventualEligible": 103,
+     "firstGradeQuadraticOrHigher": 0,
+     "isolatedZeroAtFirstGrade": 0,
+     "lowerGradeHigherValuation": 0
+    },
+    "distinctGradeValuationSets": [
+     "[(1, 1), (2, 1), (3, 1)]",
+     "[(2, 1), (3, 1)]"
+    ],
+    "examples": [],
+    "threshold": 11
+   },
+   "DVERK 65 (5)": {
+    "counts": {
+     "allPolynomialDefectsZeroThrough3": 0,
+     "cases": 110,
+     "eventualEligible": 105,
+     "firstGradeQuadraticOrHigher": 0,
+     "isolatedZeroAtFirstGrade": 0,
+     "lowerGradeHigherValuation": 0
+    },
+    "distinctGradeValuationSets": [
+     "[(1, 1), (2, 1), (3, 1)]",
+     "[(2, 1), (3, 1)]"
+    ],
+    "examples": [],
+    "threshold": 9
+   },
+   "DVERK 65 (6)": {
+    "counts": {
+     "allPolynomialDefectsZeroThrough3": 0,
+     "cases": 110,
+     "eventualEligible": 105,
+     "firstGradeQuadraticOrHigher": 0,
+     "isolatedZeroAtFirstGrade": 0,
+     "lowerGradeHigherValuation": 0
+    },
+    "distinctGradeValuationSets": [
+     "[(1, 1), (2, 1), (3, 1)]",
+     "[(2, 1), (3, 1)]"
+    ],
+    "examples": [],
+    "threshold": 9
+   },
+   "Dormand-Prince 5": {
+    "counts": {
+     "allPolynomialDefectsZeroThrough3": 0,
+     "cases": 110,
+     "eventualEligible": 107,
+     "firstGradeQuadraticOrHigher": 0,
+     "isolatedZeroAtFirstGrade": 0,
+     "lowerGradeHigherValuation": 0
+    },
+    "distinctGradeValuationSets": [
+     "[(1, 1), (2, 1), (3, 1)]"
+    ],
+    "examples": [],
+    "threshold": 7
+   },
+   "Dormand-Prince 65 (5)": {
+    "counts": {
+     "allPolynomialDefectsZeroThrough3": 0,
+     "cases": 110,
+     "eventualEligible": 106,
+     "firstGradeQuadraticOrHigher": 0,
+     "isolatedZeroAtFirstGrade": 0,
+     "lowerGradeHigherValuation": 0
+    },
+    "distinctGradeValuationSets": [
+     "[(1, 1), (2, 1), (3, 1)]",
+     "[(2, 1), (3, 1)]"
+    ],
+    "examples": [],
+    "threshold": 8
+   },
+   "Dormand-Prince 65 (6)": {
+    "counts": {
+     "allPolynomialDefectsZeroThrough3": 0,
+     "cases": 110,
+     "eventualEligible": 106,
+     "firstGradeQuadraticOrHigher": 0,
+     "isolatedZeroAtFirstGrade": 0,
+     "lowerGradeHigherValuation": 0
+    },
+    "distinctGradeValuationSets": [
+     "[(1, 1), (2, 1), (3, 1)]",
+     "[(2, 1), (3, 1)]"
+    ],
+    "examples": [],
+    "threshold": 8
+   },
+   "Fehlberg 5": {
+    "counts": {
+     "allPolynomialDefectsZeroThrough3": 0,
+     "cases": 110,
+     "eventualEligible": 109,
+     "firstGradeQuadraticOrHigher": 0,
+     "isolatedZeroAtFirstGrade": 0,
+     "lowerGradeHigherValuation": 0
+    },
+    "distinctGradeValuationSets": [
+     "[(1, 1), (2, 1), (3, 1)]",
+     "[(2, 1), (3, 1)]"
+    ],
+    "examples": [],
+    "threshold": 5
+   },
+   "Fehlberg 6(7) high": {
+    "counts": {
+     "allPolynomialDefectsZeroThrough3": 0,
+     "cases": 110,
+     "eventualEligible": 101,
+     "firstGradeQuadraticOrHigher": 0,
+     "isolatedZeroAtFirstGrade": 0,
+     "lowerGradeHigherValuation": 0
+    },
+    "distinctGradeValuationSets": [
+     "[(1, 1), (2, 1), (3, 1)]"
+    ],
+    "examples": [],
+    "threshold": 13
+   },
+   "Fehlberg 6(7) primary": {
+    "counts": {
+     "allPolynomialDefectsZeroThrough3": 0,
+     "cases": 110,
+     "eventualEligible": 101,
+     "firstGradeQuadraticOrHigher": 0,
+     "isolatedZeroAtFirstGrade": 0,
+     "lowerGradeHigherValuation": 0
+    },
+    "distinctGradeValuationSets": [
+     "[(1, 1), (2, 1), (3, 1)]",
+     "[(2, 1), (3, 1)]"
+    ],
+    "examples": [],
+    "threshold": 13
+   },
+   "Fehlberg 7": {
+    "counts": {
+     "allPolynomialDefectsZeroThrough3": 0,
+     "cases": 110,
+     "eventualEligible": 109,
+     "firstGradeQuadraticOrHigher": 0,
+     "isolatedZeroAtFirstGrade": 0,
+     "lowerGradeHigherValuation": 0
+    },
+    "distinctGradeValuationSets": [
+     "[(1, 1), (2, 1), (3, 1)]"
+    ],
+    "examples": [],
+    "threshold": 5
+   },
+   "Fehlberg 8": {
+    "counts": {
+     "allPolynomialDefectsZeroThrough3": 0,
+     "cases": 110,
+     "eventualEligible": 109,
+     "firstGradeQuadraticOrHigher": 0,
+     "isolatedZeroAtFirstGrade": 0,
+     "lowerGradeHigherValuation": 0
+    },
+    "distinctGradeValuationSets": [
+     "[(1, 1), (2, 1), (3, 1)]"
+    ],
+    "examples": [],
+    "threshold": 5
+   },
+   "Golden6": {
+    "counts": {
+     "allPolynomialDefectsZeroThrough3": 0,
+     "cases": 110,
+     "eventualEligible": 110,
+     "firstGradeQuadraticOrHigher": 0,
+     "isolatedZeroAtFirstGrade": 0,
+     "lowerGradeHigherValuation": 0
+    },
+    "distinctGradeValuationSets": [
+     "[(1, 1), (2, 1), (3, 1)]",
+     "[(2, 1), (3, 1)]"
+    ],
+    "examples": [],
+    "threshold": 4
+   },
+   "Higham-Hall 5": {
+    "counts": {
+     "allPolynomialDefectsZeroThrough3": 0,
+     "cases": 110,
+     "eventualEligible": 108,
+     "firstGradeQuadraticOrHigher": 0,
+     "isolatedZeroAtFirstGrade": 0,
+     "lowerGradeHigherValuation": 0
+    },
+    "distinctGradeValuationSets": [
+     "[(1, 1), (2, 1), (3, 1)]",
+     "[(2, 1), (3, 1)]"
+    ],
+    "examples": [],
+    "threshold": 6
+   },
+   "Higham-Hall S 5": {
+    "counts": {
+     "allPolynomialDefectsZeroThrough3": 0,
+     "cases": 110,
+     "eventualEligible": 103,
+     "firstGradeQuadraticOrHigher": 0,
+     "isolatedZeroAtFirstGrade": 0,
+     "lowerGradeHigherValuation": 0
+    },
+    "distinctGradeValuationSets": [
+     "[(1, 1), (2, 1), (3, 1)]",
+     "[(2, 1), (3, 1)]"
+    ],
+    "examples": [],
+    "threshold": 11
+   },
+   "Huta6": {
+    "counts": {
+     "allPolynomialDefectsZeroThrough3": 0,
+     "cases": 110,
+     "eventualEligible": 107,
+     "firstGradeQuadraticOrHigher": 0,
+     "isolatedZeroAtFirstGrade": 0,
+     "lowerGradeHigherValuation": 0
+    },
+    "distinctGradeValuationSets": [
+     "[(1, 1), (2, 1), (3, 1)]"
+    ],
+    "examples": [],
+    "threshold": 7
+   },
+   "Huta62": {
+    "counts": {
+     "allPolynomialDefectsZeroThrough3": 0,
+     "cases": 110,
+     "eventualEligible": 107,
+     "firstGradeQuadraticOrHigher": 0,
+     "isolatedZeroAtFirstGrade": 0,
+     "lowerGradeHigherValuation": 0
+    },
+    "distinctGradeValuationSets": [
+     "[(1, 1), (2, 1), (3, 1)]"
+    ],
+    "examples": [],
+    "threshold": 7
+   },
+   "Shanks8": {
+    "counts": {
+     "allPolynomialDefectsZeroThrough3": 0,
+     "cases": 110,
+     "eventualEligible": 108,
+     "firstGradeQuadraticOrHigher": 0,
+     "isolatedZeroAtFirstGrade": 0,
+     "lowerGradeHigherValuation": 0
+    },
+    "distinctGradeValuationSets": [
+     "[(1, 1), (2, 1), (3, 1)]"
+    ],
+    "examples": [],
+    "threshold": 6
+   },
+   "TanYam7": {
+    "counts": {
+     "allPolynomialDefectsZeroThrough3": 0,
+     "cases": 110,
+     "eventualEligible": 100,
+     "firstGradeQuadraticOrHigher": 0,
+     "isolatedZeroAtFirstGrade": 0,
+     "lowerGradeHigherValuation": 0
+    },
+    "distinctGradeValuationSets": [
+     "[(1, 1), (2, 1), (3, 1)]"
+    ],
+    "examples": [],
+    "threshold": 14
+   },
+   "TanYam7-embedded": {
+    "counts": {
+     "allPolynomialDefectsZeroThrough3": 0,
+     "cases": 110,
+     "eventualEligible": 95,
+     "firstGradeQuadraticOrHigher": 0,
+     "isolatedZeroAtFirstGrade": 0,
+     "lowerGradeHigherValuation": 0
+    },
+    "distinctGradeValuationSets": [
+     "[(1, 1), (2, 1), (3, 1)]"
+    ],
+    "examples": [],
+    "threshold": 19
+   },
+   "TanakaKasugaYamashitaYazaki6A": {
+    "counts": {
+     "allPolynomialDefectsZeroThrough3": 0,
+     "cases": 110,
+     "eventualEligible": 100,
+     "firstGradeQuadraticOrHigher": 0,
+     "isolatedZeroAtFirstGrade": 0,
+     "lowerGradeHigherValuation": 0
+    },
+    "distinctGradeValuationSets": [
+     "[(1, 1), (2, 1), (3, 1)]",
+     "[(2, 1), (3, 1)]"
+    ],
+    "examples": [],
+    "threshold": 14
+   },
+   "TsitPap8": {
+    "counts": {
+     "allPolynomialDefectsZeroThrough3": 0,
+     "cases": 110,
+     "eventualEligible": 93,
+     "firstGradeQuadraticOrHigher": 0,
+     "isolatedZeroAtFirstGrade": 0,
+     "lowerGradeHigherValuation": 0
+    },
+    "distinctGradeValuationSets": [
+     "[(1, 1), (2, 1), (3, 1)]",
+     "[(2, 1), (3, 1)]"
+    ],
+    "examples": [],
+    "threshold": 21
+   },
+   "TsitPap8-embedded": {
+    "counts": {
+     "allPolynomialDefectsZeroThrough3": 0,
+     "cases": 110,
+     "eventualEligible": 93,
+     "firstGradeQuadraticOrHigher": 0,
+     "isolatedZeroAtFirstGrade": 0,
+     "lowerGradeHigherValuation": 0
+    },
+    "distinctGradeValuationSets": [
+     "[(1, 1), (2, 1), (3, 1)]"
+    ],
+    "examples": [],
+    "threshold": 21
+   },
+   "TsitourasPapakostas6": {
+    "counts": {
+     "allPolynomialDefectsZeroThrough3": 0,
+     "cases": 110,
+     "eventualEligible": 101,
+     "firstGradeQuadraticOrHigher": 0,
+     "isolatedZeroAtFirstGrade": 0,
+     "lowerGradeHigherValuation": 0
+    },
+    "distinctGradeValuationSets": [
+     "[(1, 1), (2, 1), (3, 1)]",
+     "[(2, 1), (3, 1)]"
+    ],
+    "examples": [],
+    "threshold": 13
+   },
+   "Verner 65 (5)": {
+    "counts": {
+     "allPolynomialDefectsZeroThrough3": 0,
+     "cases": 110,
+     "eventualEligible": 103,
+     "firstGradeQuadraticOrHigher": 0,
+     "isolatedZeroAtFirstGrade": 0,
+     "lowerGradeHigherValuation": 0
+    },
+    "distinctGradeValuationSets": [
+     "[(1, 1), (2, 1), (3, 1)]",
+     "[(2, 1), (3, 1)]"
+    ],
+    "examples": [],
+    "threshold": 11
+   },
+   "Verner 65 (6)": {
+    "counts": {
+     "allPolynomialDefectsZeroThrough3": 0,
+     "cases": 110,
+     "eventualEligible": 103,
+     "firstGradeQuadraticOrHigher": 0,
+     "isolatedZeroAtFirstGrade": 0,
+     "lowerGradeHigherValuation": 0
+    },
+    "distinctGradeValuationSets": [
+     "[(1, 1), (2, 1), (3, 1)]",
+     "[(2, 1), (3, 1)]"
+    ],
+    "examples": [],
+    "threshold": 11
+   },
+   "Verner 7": {
+    "counts": {
+     "allPolynomialDefectsZeroThrough3": 0,
+     "cases": 110,
+     "eventualEligible": 104,
+     "firstGradeQuadraticOrHigher": 0,
+     "isolatedZeroAtFirstGrade": 0,
+     "lowerGradeHigherValuation": 0
+    },
+    "distinctGradeValuationSets": [
+     "[(1, 1), (2, 1), (3, 1)]",
+     "[(2, 1), (3, 1)]"
+    ],
+    "examples": [],
+    "threshold": 10
+   },
+   "Verner 8": {
+    "counts": {
+     "allPolynomialDefectsZeroThrough3": 0,
+     "cases": 110,
+     "eventualEligible": 104,
+     "firstGradeQuadraticOrHigher": 0,
+     "isolatedZeroAtFirstGrade": 0,
+     "lowerGradeHigherValuation": 0
+    },
+    "distinctGradeValuationSets": [
+     "[(1, 1), (2, 1), (3, 1)]",
+     "[(2, 1), (3, 1)]"
+    ],
+    "examples": [],
+    "threshold": 10
+   }
+  },
+  "methods": 30,
+  "precisions": [
+   4,
+   113
+  ],
+  "scope": "Finite observed precision phases only; no exhaustive period claim. Only rational published output tableaux; no synthetic controls counted.",
+  "totals": {
+   "cases": 3300,
+   "eventualEligible": 3124
+  }
+ },
+ "witness": {
+  "allQChecked": [
+   2,
+   128
+  ],
+  "crossingBeta": 1,
+  "exactOrder": 2,
+  "examples": [
+   {
+    "e": "1/24",
+    "grade2": "1/64",
+    "grade3Bush": "-2087/1536",
+    "q": 2,
+    "uCoefficients": [
+     [
+      "0"
+     ],
+     [
+      "0",
+      "1/4"
+     ],
+     [
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "-11/2",
+      "1/4",
+      "1/24"
+     ]
+    ]
+   },
+   {
+    "e": "-1/48",
+    "grade2": "1/256",
+    "grade3Bush": "8495/12288",
+    "q": 3,
+    "uCoefficients": [
+     [
+      "0"
+     ],
+     [
+      "0",
+      "1/4"
+     ],
+     [
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "11/2",
+      "1/4",
+      "-1/24"
+     ]
+    ]
+   },
+   {
+    "e": "-1/12288",
+    "grade2": "1/16777216",
+    "grade3Bush": "553660415/206158430208",
+    "q": 11,
+    "uCoefficients": [
+     [
+      "0"
+     ],
+     [
+      "0",
+      "1/4"
+     ],
+     [
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "11/2",
+      "1/4",
+      "-1/24"
+     ]
+    ]
+   },
+   {
+    "e": "1/100663296",
+    "grade2": "1/1125899906842624",
+    "grade3Bush": "-37154696825143295/113336795588871485128704",
+    "q": 24,
+    "uCoefficients": [
+     [
+      "0"
+     ],
+     [
+      "0",
+      "1/4"
+     ],
+     [
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "-11/2",
+      "1/4",
+      "1/24"
+     ]
+    ]
+   },
+   {
+    "e": "-1/54043195528445952",
+    "grade2": "1/324518553658426726783156020576256",
+    "grade3Bush": "10709112270728082037887344207462399/17538019647970835018444217992595396235871190515712",
+    "q": 53,
+    "uCoefficients": [
+     [
+      "0"
+     ],
+     [
+      "0",
+      "1/4"
+     ],
+     [
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "11/2",
+      "1/4",
+      "-1/24"
+     ]
+    ]
+   },
+   {
+    "e": "-1/62307562302417931542365955950641152",
+    "grade2": "1/431359146674410236714672241392314090778194310760649159697657763987456",
+    "grade3Bush": "14234851840255537811584183965946365057987974557519353812388662162227199/26876936906133650526689307366821331337459745966815794418799869211565502454161931344570529919259285389312",
+    "q": 113,
+    "uCoefficients": [
+     [
+      "0"
+     ],
+     [
+      "0",
+      "1/4"
+     ],
+     [
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "11/2",
+      "1/4",
+      "-1/24"
+     ]
+    ]
+   },
+   {
+    "e": "1/2041694201525630780780247644590609268736",
+    "grade2": "1/463168356949264781694283940034751631413079938662562256157830336031652518559744",
+    "grade3Bush": "-15284555779325737795911370021146803836629596281663028822427620841399942503202815/945648148713467501094696962403446731321913742491170720030759041701897322515933054673942390117237975379359071767363584",
+    "q": 128,
+    "uCoefficients": [
+     [
+      "0"
+     ],
+     [
+      "0",
+      "1/4"
+     ],
+     [
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "-11/2",
+      "1/4",
+      "1/24"
+     ]
+    ]
+   }
+  ],
+  "leadingPairs": [
+   [
+    2,
+    2
+   ],
+   [
+    3,
+    1
+   ]
+  ]
+ }
+}

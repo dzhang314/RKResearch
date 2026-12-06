@@ -1,0 +1,2 @@
+richards-vertical-column 96 all three implementations and map/work checks exactly replayed
+noncommuting-matrix-square-root 96 all three implementations and map/work checks exactly replayed

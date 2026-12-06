@@ -1,0 +1,101 @@
+{
+ "comparisonScope": "No fitting; same order, each of the five prior frozen model mechanisms, same state/step/format, equal independent author pedigree pair then equal constituent formula pair. Primary new-vs-old cross-pedigree and all pairs containing a new method; p9 new-only distinct-family. p10 single source descriptive only. Format failures/invalid stages reported and excluded conditionally with coverage, not imputed. No new ODE census entries.",
+ "exactTableauHashes": {
+  "audit.json": "7bdf575a325cfdaaab22e682ce0126d25d5d068b0312a56d6d6159986b1194e2",
+  "external-tables.json": "909b80dfba92c92fed13226c632d98e45f52332d58d248e71ea57e2ba0309ef5",
+  "independent-replay.json": "30e179a026037918df7254283010b3008eface7d6b22a8d66ca4c815e401e03f",
+  "residuals.json.gz": "1cd0c8ca1f758eb1ba6210f430569b701de67a39542933797a3de340ee4f7da5",
+  "scores.json.gz": "952dd3dff15a34549eb2c4aead6c2473a64dc8920499750880d76ac620b3b1a7"
+ },
+ "models": 5,
+ "newCount": 20,
+ "newOutputs": [
+  "Butcher7",
+  "CV8",
+  "Curtis8",
+  "Golden6",
+  "Huta6",
+  "Huta62",
+  "Lawson6",
+  "Luther6",
+  "Shanks8",
+  "Sharp9",
+  "Sharp9-embedded",
+  "Stepanov10",
+  "TanYam7",
+  "TanYam7-embedded",
+  "TanakaKasugaYamashitaYazaki6A",
+  "TsitPap8",
+  "TsitPap8-embedded",
+  "Tsitouras9",
+  "Tsitouras9-embedded",
+  "TsitourasPapakostas6"
+ ],
+ "newPedigrees": [
+  "Butcher historical",
+  "Curtis",
+  "Golden",
+  "Huta",
+  "Lawson",
+  "Luther",
+  "Shanks",
+  "Sharp",
+  "Stepanov",
+  "Tanaka-Muramatsu-Yamashita",
+  "Tsitouras-Papakostas",
+  "Verner classical pairs"
+ ],
+ "outcomes": [
+  "intended exact local truncation",
+  "represented-coefficient increment leakage",
+  "input rounding",
+  "direct Butcher RNE arithmetic",
+  "oracle RHS direct Butcher RNE arithmetic",
+  "total increment",
+  "stored output"
+ ],
+ "predictions": [
+  "relative/conventional L1,L2,Linf",
+  "linear order and first chain residual",
+  "signed principal and signed two-grade local error",
+  "binary first leakage grade then magnitude",
+  "signed leakage through grade 3",
+  "K0",
+  "sumB",
+  "maxA",
+  "unit absolute path majorant",
+  "context small-step energy"
+ ],
+ "priorComparatorOutputs": [
+  "Butcher 6",
+  "DVERK 65 (6)",
+  "Dormand-Prince 65 (6)",
+  "Fehlberg 6(7) high",
+  "Fehlberg 6(7) primary",
+  "Fehlberg 7",
+  "Fehlberg 8",
+  "Verner 65 (6)",
+  "Verner 7",
+  "Verner 8"
+ ],
+ "priorHashes": {
+  "jets.py": "ff110d012e121fd886550224fb1dfb3ecbe12c16f3992f6151691336e4e4da92",
+  "models.json": "f1a5a4f9485672db1be68d39692555f0518e00f0b8deccc88a212f181e3f1a53",
+  "models.py": "276511575903380ef7bb080f135171e243dea02c4a9d73c36e0034f6e31ab15c",
+  "observations.json.gz": "137417a9ffe8cb807930ce2f6cd7e593c36ae30070d76ecbc3afe71243e1ce6a",
+  "predictions.json.gz": "f8f284c13899c654ef1234a158799c4ce96b13d115209f950e1ece680c403dfb",
+  "prepare.py": "ce5743bc942883a92fe8828a8eb5cd86c20eb6877856a5a3c26fe5c67c85e38a",
+  "references.json.gz": "4acf8d66f19868dcbf920cc2e3283e8df528832794fcd1423fa8194bb788d94f",
+  "sample.py": "28983a46073cb33d81af1383259ee0cdbb9c5fb6d782380213cf92d6915221cf",
+  "scores.json.gz": "88a3a214bdabb8118fc60c557d1f292fb599708fa907d39664e05ccdbe214f0a"
+ },
+ "q": [
+  11,
+  24,
+  53
+ ],
+ "references": "Prior independently certified endpoints. The exact algebraic intended coefficient output is independently enclosed by Arb; difference from 320-bit direct Butcher computation and 448-bit interval audit on each state/step. Formal Taylor predictions use exact real algebraic coefficients enclosed via Arb power series; check lower coefficients and signed next grades, compare to exact rational Taylor of frozen RHS.",
+ "rmsArithmetic": "Six-state RMS within each model/step/format; an incomplete six-state set is not compared. Stored state arithmetic separate from increment.",
+ "statesPerModel": 6,
+ "stepsPerState": 3
+}

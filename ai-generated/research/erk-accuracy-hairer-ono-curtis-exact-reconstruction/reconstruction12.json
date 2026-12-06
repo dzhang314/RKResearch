@@ -1,0 +1,16 @@
+{
+ "Ono12": {
+  "aDiscrepancy": 4.752255054169884e-84,
+  "bDiscrepancy": 4.998337427040768e-86,
+  "cDiscrepancy": 4.4444444444444446e-86,
+  "freeClocks": {
+   "1": "1/4",
+   "5": "1/6",
+   "8": "1/5",
+   "9": "1/3"
+  },
+  "freeRationalEntries": [],
+  "rank": 160,
+  "variables": 160
+ }
+}

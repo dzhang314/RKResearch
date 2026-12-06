@@ -1,0 +1,47 @@
+{
+ "binarySignificandBits": [
+  11,
+  24,
+  53
+ ],
+ "externalHashes": {
+  "compare.py": "5486c03f227d2bfbba32c2e0702acc3b2ee313d9c62672929577ad45f54853a2",
+  "experiment.py": "d08d3dc9736b2ebab42bc12576ad7069542e1019a3c95eeba68102073ce47769",
+  "observations.json.gz": "a28b3fa993b491a44f967737c788fbe5e9fd020d4baa0f6ce1cd3bee7460fa19",
+  "predictions.json.gz": "5067a0985171674c6837fd888b15741b8c27d9c1952e403635efbe9de9db9a77",
+  "scores.json.gz": "952dd3dff15a34549eb2c4aead6c2473a64dc8920499750880d76ac620b3b1a7"
+ },
+ "newFormulaPedigrees": [
+  "Feagin"
+ ],
+ "newHashes": {
+  "feagin-exact-tables.json": "db22eff4bf7285c6704ab33e4431cbcb8c3c4d55073d2d09b2493307e1f59560",
+  "feagin-scores.json.gz": "6ce2ad0ef42580a0da3e1e7ff6fe22061f426185caa9faaa25042b73b71592ab",
+  "feagin-symmetry-certificate.json": "0ddef7beff0e731b5d7b12754bc37303f3909bd569c3ddda6b6418a373c304ed",
+  "feagin12-exact-tables.json": "97d5655f12308e8b334a59b82bba7231c8e164e6ebd1263aba1306315110a166",
+  "feagin12-interval-scores.json.gz": "93f5edfbad1c6c0a3bf04386bd68908b31bc70130afd957c00a51d1b5571253b",
+  "feagin12-symmetry-certificate.json": "1b09bc2634d6d89b1a0824659f6b6b5eb17edbbf1f0df130d61ad077883a2bdd"
+ },
+ "newOutputs": [
+  "Feagin10",
+  "Feagin12-nearby"
+ ],
+ "priorHashes": {
+  "jets.py": "ff110d012e121fd886550224fb1dfb3ecbe12c16f3992f6151691336e4e4da92",
+  "models.json": "f1a5a4f9485672db1be68d39692555f0518e00f0b8deccc88a212f181e3f1a53",
+  "models.py": "276511575903380ef7bb080f135171e243dea02c4a9d73c36e0034f6e31ab15c",
+  "observations.json.gz": "137417a9ffe8cb807930ce2f6cd7e593c36ae30070d76ecbc3afe71243e1ce6a",
+  "predictions.json.gz": "f8f284c13899c654ef1234a158799c4ce96b13d115209f950e1ece680c403dfb",
+  "references.json.gz": "4acf8d66f19868dcbf920cc2e3283e8df528832794fcd1423fa8194bb788d94f",
+  "sample.py": "28983a46073cb33d81af1383259ee0cdbb9c5fb6d782380213cf92d6915221cf",
+  "scores.json.gz": "88a3a214bdabb8118fc60c557d1f292fb599708fa907d39664e05ccdbe214f0a"
+ },
+ "qdHashes": {
+  "qd-observations.json.gz": "f789600c7fa1c69418bb0bb8c397aeecbac29b828fd61e5204d6fdce105728b7",
+  "qd-predictions.json.gz": "8941c8f67517074aeeaeb09873dc43aceaa802a3edacd6c0b7d54d2a35053d2e",
+  "qd-scores.json.gz": "e9846152a01080da7575964b8610f729b521543173c04a076e9ae6031aba9ac2"
+ },
+ "scope": "Same-order methods and previously frozen model endpoints; no added ODEs. Feagin10 reconstructed author formula, Feagin12-nearby explicit exact representative of the author family with six independently chosen rational free parameters. These are one broad pedigree, not two. No stage-cost normalization. No score fit.",
+ "statesPerMechanism": 6,
+ "stepCount": 3
+}

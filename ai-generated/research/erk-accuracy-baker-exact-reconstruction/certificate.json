@@ -1,0 +1,49 @@
+{
+ "activeBackwardRows": {
+  "0": [],
+  "1": [
+   0,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19
+  ],
+  "2": [
+   0,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19
+  ]
+ },
+ "exactChecks": {
+  "d1Extension": 48,
+  "stage": 407
+ },
+ "order": 10,
+ "outputSites": [
+  0,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "shortTreeCutoff": 7,
+ "stageExtensionOrder": 6
+}

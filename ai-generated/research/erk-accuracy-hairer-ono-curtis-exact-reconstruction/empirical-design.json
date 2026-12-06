@@ -1,0 +1,52 @@
+{
+ "externalHashes": {
+  "compare.py": "5486c03f227d2bfbba32c2e0702acc3b2ee313d9c62672929577ad45f54853a2",
+  "experiment.py": "d08d3dc9736b2ebab42bc12576ad7069542e1019a3c95eeba68102073ce47769",
+  "observations.json.gz": "a28b3fa993b491a44f967737c788fbe5e9fd020d4baa0f6ce1cd3bee7460fa19",
+  "predictions.json.gz": "5067a0985171674c6837fd888b15741b8c27d9c1952e403635efbe9de9db9a77",
+  "scores.json.gz": "952dd3dff15a34549eb2c4aead6c2473a64dc8920499750880d76ac620b3b1a7"
+ },
+ "feaginHashes": {
+  "feagin-scores.json.gz": "6ce2ad0ef42580a0da3e1e7ff6fe22061f426185caa9faaa25042b73b71592ab",
+  "feagin12-interval-scores.json.gz": "93f5edfbad1c6c0a3bf04386bd68908b31bc70130afd957c00a51d1b5571253b",
+  "observations.json.gz": "1d5b3fe365229aaf9c8ebad45312faab57ce83475e2f94ef6af21cc4f3af5f82",
+  "predictions.json.gz": "6250ec363835f740efe2f52efecfa3110be4e1a5f2a287bc8d3e9073b138e954"
+ },
+ "newHashes": {
+  "exact-tables-curtis.json": "10a9de836a8c735224014d6eb86b38b4269ecc5762ac77c517648d6bf11c364a",
+  "exact-tables.json": "6a01425c2e1de9a07099c8db0839e5001cbb8fd3a6cc18dc0a3808ebb3bc70d3",
+  "exact-tables12.json": "1b909f0ca7a4d21d2c9fe357906221a26833f5e69e13730dc7d7b6bdd777f5bf",
+  "interval-scores10.json.gz": "20b639994289a4c288ae147ae28fc90c4d8658e054e728257ff450d0c0561360",
+  "scores-curtis.json.gz": "c32401b3965e50b42b43eee322205f47c271c9f9b9fead854d527149ee6f495c",
+  "scores12.json.gz": "b9f7b434ca3b06653184625d3383785df1fcde0be0c721f8bbf3318c020d53a3",
+  "short-certificates10.json": "ea5d6b533c3c4b426b8dde001e24d002f6b7d4ba8b50600351988ebfb5051880",
+  "symmetry-certificate-curtis.json": "133ec528a4cefc5b3427bcf696de30f32ddbb77f9ae675c2626d124c0d7cdd94",
+  "symmetry-certificate12.json": "c982c0a7ae15bc4d45e9c5b96ae1e2be80886f93beb2a023bd498246409ad43e"
+ },
+ "newOutputs": [
+  "Curtis10",
+  "Hairer10-nearby",
+  "Ono10",
+  "Ono12"
+ ],
+ "newPedigrees": [
+  "Hairer-Ono",
+  "Curtis"
+ ],
+ "priorHashes": {
+  "jets.py": "ff110d012e121fd886550224fb1dfb3ecbe12c16f3992f6151691336e4e4da92",
+  "models.json": "f1a5a4f9485672db1be68d39692555f0518e00f0b8deccc88a212f181e3f1a53",
+  "models.py": "276511575903380ef7bb080f135171e243dea02c4a9d73c36e0034f6e31ab15c",
+  "observations.json.gz": "137417a9ffe8cb807930ce2f6cd7e593c36ae30070d76ecbc3afe71243e1ce6a",
+  "predictions.json.gz": "f8f284c13899c654ef1234a158799c4ce96b13d115209f950e1ece680c403dfb",
+  "references.json.gz": "4acf8d66f19868dcbf920cc2e3283e8df528832794fcd1423fa8194bb788d94f",
+  "sample.py": "28983a46073cb33d81af1383259ee0cdbb9c5fb6d782380213cf92d6915221cf",
+  "scores.json.gz": "88a3a214bdabb8118fc60c557d1f292fb599708fa907d39664e05ccdbe214f0a"
+ },
+ "qdHashes": {
+  "qd-observations.json.gz": "f789600c7fa1c69418bb0bb8c397aeecbac29b828fd61e5204d6fdce105728b7",
+  "qd-predictions.json.gz": "8941c8f67517074aeeaeb09873dc43aceaa802a3edacd6c0b7d54d2a35053d2e",
+  "qd-scores.json.gz": "e9846152a01080da7575964b8610f729b521543173c04a076e9ae6031aba9ac2"
+ },
+ "scope": "Fixed local step comparison, no new ODEs and no stage-cost normalization. Hairer10-nearby exact family representative; Ono10,Ono12,Curtis10 reconstruct named source data to full precision. Hairer/Ono grouped together; alternative sensitivity merges Feagin into this group. No score fit."
+}

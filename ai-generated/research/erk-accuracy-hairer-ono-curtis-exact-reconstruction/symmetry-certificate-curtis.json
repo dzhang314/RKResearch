@@ -1,0 +1,50 @@
+{
+ "Curtis10": {
+  "activeBackwardGroups": {
+   "0": [],
+   "1": [
+    [
+     11,
+     15
+    ],
+    [
+     13,
+     16
+    ]
+   ],
+   "2": [
+    [
+     11,
+     15
+    ],
+    [
+     13,
+     16
+    ]
+   ]
+  },
+  "commonDenominatorBitLength": 478,
+  "exactChecks": {
+   "d1Extension": 48,
+   "pair": 74,
+   "stage": 296
+  },
+  "matchingExtensionThrough": {
+   "11/15": 6,
+   "13/16": 6
+  },
+  "order": 10,
+  "outputSites": [
+   0,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17
+  ],
+  "shortTreeCutoff": 7,
+  "stageExtensionOrder": 6
+ }
+}

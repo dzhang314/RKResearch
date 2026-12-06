@@ -1,0 +1,11 @@
+# Provenance and exact scope
+
+- T. Feagin, *High-order explicit Runge-Kutta methods using m-symmetry*, Neural, Parallel, and Scientific Computations 20 (2012), 437–458, [primary article](https://www.dynamicpublishers.com/Neural/NPSC2012/NPSC-20-3-4/14-NPSC-32-SA-25.pdf). Sections 6 and 8 give the symmetry construction and clock relations (8.1)–(8.3); §8 lists the free entries used below. Section 9 gives the author's order-twelve method. The external PDF is not copied into this packet.
+- T. Feagin, *A tenth-order Runge-Kutta method with error estimate*, author [formula page](https://sce.uhcl.edu/rungekutta/rk108.txt), original site inaccessible in this session; the mathematical transcription was obtained from the corresponding RKLIB source.
+- [RKLIB variable-step coefficient declarations](https://github.com/jacobwilliams/rklib/blob/master/src/rklib_variable_steps.f90), identifiers rkf108 and rkf1210; exact finite-decimal transcriptions in source-decimals.json and source-decimals12.json are used only to select structural equalities and compare real values. Each fixture includes SHA256 of the original complete source file. No external solver implementation is used or reproduced.
+
+Feagin10 is reconstructed by solving an exact algebraic linear system with no unknown free coefficient left over. Its author-identification is supported by the clock/weight structure and the match to every archived decimal entry at its given precision. We make no uniqueness claim over unrestricted tableaux or unrelated coefficient charts.
+
+Feagin12-nearby is explicitly an exact member of Feagin's m-symmetric family, not the literal author's original optimized variant. Six unspecified free coefficients in the primary construction are chosen as nearby rational values. This is distinguished in every comparison. The primary article counts satisfied *reformulated* higher-order equations in its chosen residual basis. We use ordinary signed elementary-weight residuals in the rooted-tree basis: a zero count in one basis need not agree with a zero count in the other, especially when the quadrature condition of the higher order fails.
+
+The exact certificates depend only on the reconstructed exact coefficients, not on treating finite-decimal source data as satisfying any higher-order identity.

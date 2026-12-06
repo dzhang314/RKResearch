@@ -1,0 +1,70 @@
+{
+ "rank": 11,
+ "scope": "Distinct embedded ordinary order9 with the archived support on this exact nearby high tableau is impossible. Every order9 weight difference must annihilate these rooted-tree columns. Exact sample already full rank.",
+ "support": [
+  0,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "treeColumns": [
+  [
+   "moment",
+   0
+  ],
+  [
+   "moment",
+   1
+  ],
+  [
+   "moment",
+   2
+  ],
+  [
+   "moment",
+   3
+  ],
+  [
+   "moment",
+   4
+  ],
+  [
+   "moment",
+   5
+  ],
+  [
+   "moment",
+   6
+  ],
+  [
+   "moment",
+   7
+  ],
+  [
+   "moment",
+   8
+  ],
+  [
+   "clock-extended",
+   6,
+   0
+  ],
+  [
+   "clock-extended",
+   6,
+   1
+  ],
+  [
+   "clock-extended",
+   7,
+   0
+  ]
+ ]
+}

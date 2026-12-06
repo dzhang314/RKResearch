@@ -1,0 +1,45 @@
+{
+ "externalHashes": {
+  "compare.py": "5486c03f227d2bfbba32c2e0702acc3b2ee313d9c62672929577ad45f54853a2",
+  "experiment.py": "d08d3dc9736b2ebab42bc12576ad7069542e1019a3c95eeba68102073ce47769",
+  "observations.json.gz": "a28b3fa993b491a44f967737c788fbe5e9fd020d4baa0f6ce1cd3bee7460fa19",
+  "predictions.json.gz": "5067a0985171674c6837fd888b15741b8c27d9c1952e403635efbe9de9db9a77",
+  "scores.json.gz": "952dd3dff15a34549eb2c4aead6c2473a64dc8920499750880d76ac620b3b1a7"
+ },
+ "feaginHashes": {
+  "feagin-scores.json.gz": "6ce2ad0ef42580a0da3e1e7ff6fe22061f426185caa9faaa25042b73b71592ab",
+  "observations.json.gz": "1d5b3fe365229aaf9c8ebad45312faab57ce83475e2f94ef6af21cc4f3af5f82",
+  "predictions.json.gz": "6250ec363835f740efe2f52efecfa3110be4e1a5f2a287bc8d3e9073b138e954"
+ },
+ "hairerHashes": {
+  "interval-scores10.json.gz": "20b639994289a4c288ae147ae28fc90c4d8658e054e728257ff450d0c0561360",
+  "observations.json.gz": "07e34501dbf6efe3630f641a01dd3dbdc17d96be39ecf55323158639adc8e682",
+  "predictions.json.gz": "785c4a837fe4772d51c1961cd74960a90efff77ee6d63bee0a0386d0405fb4af",
+  "scores-curtis.json.gz": "c32401b3965e50b42b43eee322205f47c271c9f9b9fead854d527149ee6f495c"
+ },
+ "newHashes": {
+  "certificate.json": "3d273a37dbe159845ef5ba1afc0761046331541ba2b6021d38e912cf89070146",
+  "embedded-rank.json": "866051ef13f7882f678a73486159289bcccad638ce1902104b8abe3fa46a4f76",
+  "exact-tables.json.gz": "06a0cf592b9850c23fe59580c69b9f50c5f3635d648313b2f9a6fb6406aeeb8b",
+  "scores.json.gz": "1f28a1d8f6fcbf835ed4ed5ad55481c2abbe551033061161fc2c18fc85a1d9bf"
+ },
+ "newOutputs": [
+  "Baker10-nearby"
+ ],
+ "priorHashes": {
+  "jets.py": "ff110d012e121fd886550224fb1dfb3ecbe12c16f3992f6151691336e4e4da92",
+  "models.json": "f1a5a4f9485672db1be68d39692555f0518e00f0b8deccc88a212f181e3f1a53",
+  "models.py": "276511575903380ef7bb080f135171e243dea02c4a9d73c36e0034f6e31ab15c",
+  "observations.json.gz": "137417a9ffe8cb807930ce2f6cd7e593c36ae30070d76ecbc3afe71243e1ce6a",
+  "predictions.json.gz": "f8f284c13899c654ef1234a158799c4ce96b13d115209f950e1ece680c403dfb",
+  "references.json.gz": "4acf8d66f19868dcbf920cc2e3283e8df528832794fcd1423fa8194bb788d94f",
+  "sample.py": "28983a46073cb33d81af1383259ee0cdbb9c5fb6d782380213cf92d6915221cf",
+  "scores.json.gz": "88a3a214bdabb8118fc60c557d1f292fb599708fa907d39664e05ccdbe214f0a"
+ },
+ "qdHashes": {
+  "qd-observations.json.gz": "f789600c7fa1c69418bb0bb8c397aeecbac29b828fd61e5204d6fdce105728b7",
+  "qd-predictions.json.gz": "8941c8f67517074aeeaeb09873dc43aceaa802a3edacd6c0b7d54d2a35053d2e",
+  "qd-scores.json.gz": "e9846152a01080da7575964b8610f729b521543173c04a076e9ae6031aba9ac2"
+ },
+ "scope": "Exact nearby high output of Baker RK-Aid 21-stage formula, not exact original optimized values, no distinct embedded9 claimed. No new models, same-step comparison, no stage/RHS cost normalization, no fitted score."
+}

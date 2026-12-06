@@ -1,0 +1,10 @@
+dirk14-fourteen-live-three-mask-zero-clean-complete 5
+dirk14-sixteen-live-noninvariant-proper-repeat-complete 5
+dirk14-three-head-generic-uninterrupted-six-stop 5
+dirk14-width-twenty-marked-c2-fourteen-live-two-clean-exclusion 7
+dirk14-width-twenty-marked-c2-fourteen-live-two-clean-five-before 7
+dirk14-width-twenty-marked-full-eleven-m3-corefree-invariant-four-two-clean-three-mask-complete 4
+dirk14-width-twenty-marked-full-eleven-m3-corefree-three-mask-visible-pairs-complete 4
+Verified 7 direct mathematical endpoint manifests and all entries.
+Dead mesh: two required zero multipliers force delta=1/6, but the actual scalar commutator forces delta=-1.
+Live mesh: the two origin multiplier zeros and nonzero reciprocal guards make the diagonal -1 impossible.

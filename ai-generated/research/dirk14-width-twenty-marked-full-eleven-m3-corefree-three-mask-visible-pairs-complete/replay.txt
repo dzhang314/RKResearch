@@ -1,0 +1,6 @@
+dirk14-fifteen-live-noninvariant-two-pair-complete 5
+dirk14-sixteen-live-noninvariant-origin-complete 4
+dirk14-sixteen-live-noninvariant-proper-repeat-complete 5
+dirk14-three-head-generic-uninterrupted-six-stop 5
+dirk14-width-twenty-marked-full-eleven-m3-corefree-live-four-mask-dispatch 5
+Verified 5 direct mathematical endpoint manifests and all entries.

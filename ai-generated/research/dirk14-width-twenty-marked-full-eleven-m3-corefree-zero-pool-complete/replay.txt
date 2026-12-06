@@ -1,0 +1,12 @@
+dirk14-fifteen-live-three-mask-invariant-and-triple-complete 4
+dirk14-four-mask-one-cut-dead-fourth-exclusion 5
+dirk14-width-twenty-marked-c2-fifteen-live-rank-four-exclusion 7
+dirk14-width-twenty-marked-c2-live-explicit-fourth-direct-stop 7
+dirk14-width-twenty-marked-full-eleven-m3-corefree-nonc2-complete 4
+dirk14-width-twenty-marked-rank-six-zero-pool-projection 7
+dirk14-width-twenty-nonterminal-c2-sixteen-live-invariant-pair 5
+Verified 7 direct mathematical endpoint manifests and all entries.
+Dead fourth: the two primitive multipliers have no common root.
+Live fourth: simultaneous zero of the two scalar multipliers forces s=-1 and the fourth clock.
+At the copied fourth, the adjusted marked fifth cross is x^4 (x-1)^6 (2x-1)^2 (7x^2-7x+1)^2 / 691488.
+Physical allocations, local invariant caps, multiple-residual affine cut, and projected E8 rank checked.

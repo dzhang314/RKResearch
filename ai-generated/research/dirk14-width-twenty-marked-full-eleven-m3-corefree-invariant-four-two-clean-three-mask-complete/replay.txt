@@ -1,0 +1,10 @@
+dirk14-width-twenty-marked-c2-dead-fourth-direct-exclusion 7
+dirk14-width-twenty-marked-c2-fourteen-live-two-clean-exclusion 7
+dirk14-width-twenty-marked-c2-fourteen-live-two-clean-five-before 7
+dirk14-width-twenty-marked-c2-thirteen-live-two-clean-missing-mask-complete 7
+dirk14-width-twenty-marked-c2-thirteen-live-two-clean-missing-mask-single-cut 7
+dirk14-width-twenty-marked-c2-thirteen-live-two-clean-pair-reduction 7
+dirk14-width-twenty-marked-full-eleven-m3-corefree-live-four-mask-dispatch 5
+dirk14-width-twenty-marked-full-eleven-m3-corefree-three-mask-visible-pairs-complete 4
+dirk14-width-twenty-marked-full-eleven-m3-corefree-zero-pool-complete 5
+Verified 9 direct mathematical endpoint manifests and all entries.

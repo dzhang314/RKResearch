@@ -1,0 +1,25 @@
+dirk14-width-twenty-marked-c2-affine-D-fifth-quartics 7
+dirk14-width-twenty-marked-c2-affine-D-sixth-direct-exclusion 7
+dirk14-width-twenty-marked-c2-dead-fourth-direct-exclusion 7
+dirk14-width-twenty-marked-c2-fifth-head-hypergeometric-stop 7
+dirk14-width-twenty-marked-c2-fourteen-live-one-proper-clean-complete 7
+dirk14-width-twenty-marked-c2-fourteen-live-one-proper-clean-early-exclusion 7
+dirk14-width-twenty-marked-c2-fourteen-live-two-clean-five-before 7
+dirk14-width-twenty-marked-c2-live-explicit-fourth-direct-stop 7
+dirk14-width-twenty-marked-c2-live-fourth-no-interposed-dirty 7
+dirk14-width-twenty-marked-c2-quadratic-sixth-direct-exclusion 7
+dirk14-width-twenty-marked-c2-thirteen-live-two-clean-missing-mask-complete 7
+dirk14-width-twenty-marked-c2-thirteen-live-two-clean-missing-mask-single-cut 7
+dirk14-width-twenty-marked-c2-thirteen-live-two-clean-silent-early-clean-exclusion 7
+dirk14-width-twenty-marked-c2-thirteen-live-two-clean-silent-fifth-resonance 7
+dirk14-width-twenty-marked-c2-thirteen-live-two-clean-silent-late-exclusion 7
+dirk14-width-twenty-marked-c2-uninterrupted-fifth-live-clock-flag 7
+dirk14-width-twenty-marked-c2-zero-pool-triple 7
+dirk14-width-twenty-marked-full-eleven-m3-corefree-nonc2-complete 4
+dirk14-width-twenty-marked-full-eleven-m3-corefree-zero-pool-complete 5
+dirk14-width-twenty-marked-live-q-label-cap 7
+dirk14-width-twenty-marked-proper-clean-complete 7
+dirk14-width-twenty-marked-rank-six-zero-pool-projection 7
+Verified 22 direct mathematical endpoint manifests and all entries.
+Three-donor origin-pair guard: the two required multiplier roots are incompatible under eta != 1/12,1/15.
+Live ledger: four masks excluded; remaining 12 counts have f4=2, f5=4, k=2 or 3; at most 16 dirty labels.

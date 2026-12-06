@@ -1,0 +1,4 @@
+dirk14-width-twenty-marked-full-eleven-m3-corefree-invariant-four-two-clean-three-mask-complete 4
+dirk14-width-twenty-marked-full-eleven-m3-corefree-live-four-mask-dispatch 5
+dirk14-width-twenty-marked-full-eleven-m3-corefree-three-mask-silent-pair-complete 5
+Verified 3 direct mathematical endpoint manifests and all entries.

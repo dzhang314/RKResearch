@@ -1,0 +1,3 @@
+Exact Lagrange residuals at the fourth dirty node over Q(m,t); denominator controls include m=0.
+First two clean tall-defect ratio = t^3 (6t^2-15t+10); no real t other than 0 makes it zero.
+Sixth-grade square primitive forces fifth distinct dirty before third nonzero clean; both M13 mixed labels are nonfixed.

@@ -1,0 +1,6 @@
+L=1: 13 stages, all 8 tree conditions checked, max relative residual 1/9.
+L=2: 13 stages, all 8 tree conditions checked, max relative residual 1/15.
+L=4: 13 stages, all 8 tree conditions checked, max relative residual 1/27.
+L=16: 13 stages, all 8 tree conditions checked, max relative residual 1/99.
+L=256: 13 stages, all 8 tree conditions checked, max relative residual 1/1539.
+k=2, p=8: exact F+2 positivity (3 intervals and tail), both good-component bounds, mixture gap 27/271330250.

@@ -1,0 +1,2 @@
+All 180 temporal determinants have exact residue degree 3; after exact fixed-root deflation every quadratic is separable and avoids all collision/pole guards.
+Every one of 360 remaining conjugate external abscissae fails all true chronological tests: 2160 two-before plus 2160 three-before determinants.

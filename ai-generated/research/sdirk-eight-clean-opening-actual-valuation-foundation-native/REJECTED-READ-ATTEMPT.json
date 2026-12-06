@@ -1,0 +1,23 @@
+{
+  "accepted_family": {
+    ".ir": "4dcb1d8ff5322f5a54068f376fa1d5c99e8a8846861c64fc4e74a688e8ff537e",
+    ".ir.sig": "93d6c841d298e3ff42eb05895b5a00061e228ebf39726daa8d44f7567a620dfd",
+    ".olean": "cc31e7cc306192ab847695513c38d6b48cf171ef8d7a7bad72e909695f848d12",
+    ".olean.private": "df2f435e315cb697747723c06aa2b8f0e406ad38a4f1c49c7b803f977c790cf1",
+    ".olean.server": "832ca31c92e34d565c726ed727478bb5c7ccd6e52b3cd4b4d4e439b94bc4a44c"
+  },
+  "accepted_source_sha256": "94c7eaf07c3937a7adc50a5233e5e52a9728e33a5453ffb390fd737f6d6cf994",
+  "diagnostic_sha256": "3bfb5ad9ef855583503bfa2f715048803cb5f0e52e2c121aad442e48fd69acf4",
+  "diagnostic_utf8": "RKCert/ReviewedNative/SDIRK8CleanOpeningActualCenterRead.lean:59:91: warning: Unused tactic linter: `<;>` can be replaced with `;`.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nRKCert/ReviewedNative/SDIRK8CleanOpeningActualCenterRead.lean:59:91: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n",
+  "module": "RKCert.ReviewedNative.SDIRK8CleanOpeningActualCenterRead",
+  "note": "Historical receipt only, no rejected artifact admitted. The single sequencing replacement was checked in a fresh overlay.",
+  "rejected_family": {
+    ".ir": "4dcb1d8ff5322f5a54068f376fa1d5c99e8a8846861c64fc4e74a688e8ff537e",
+    ".ir.sig": "93d6c841d298e3ff42eb05895b5a00061e228ebf39726daa8d44f7567a620dfd",
+    ".olean": "cc31e7cc306192ab847695513c38d6b48cf171ef8d7a7bad72e909695f848d12",
+    ".olean.private": "edb503ce207dab4aa44f64ea8a229bce5724b23e4de41468fe26b36424cd1804",
+    ".olean.server": "6ff45d4522bf58f187e333447e3a5a5605e4abfa06ec3704ae32dd7087151668"
+  },
+  "rejected_source_sha256": "a86d946de5b6402b2d959c74a0dfa9d43ead3860dfe965fca14aa78a7135e382",
+  "status": "exit_zero_but_rejected_for_lint_warnings"
+}

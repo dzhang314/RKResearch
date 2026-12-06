@@ -1,0 +1,438 @@
+{
+  "actual_s_parent": {
+    "artifact_index_sha256": "ee642214fdca048ddb693fa7691a2cb5ffb9ed87c5ef9413fbf01c42157ada40",
+    "compile_order_sha256": "cfa056ce59c94896b747a6656b905ecf1f8f177c219fa2bec2ff8359a9e848b3",
+    "lock_sha256": "4c65d84067474f6394b1eae675c2382c57f65f48fa6349613dcd962707f66a1c",
+    "manifest_sha256": "0f7846371bcfcbd84cc81ba73694893d7f4ebb67566f98ee9865ede605fb1e52",
+    "packet": "sdirk-eight-clean-opening-actual-tensor-zero-native",
+    "proof_object_sha256": "c4b7d5f6e1f681c77595d52a7f2806c299abdc885d987652837a44581a4f6b51",
+    "publication_revision": "a04f54328dd3bbc1a8edaf0f63a1f15f0d6616ae",
+    "replay_sha256": "4808269cf91edae3cd02d8317cb0f7effe2b57be7ef11488c5b02f3570f2d205",
+    "result_object_sha256": "3e2b340bf5ad77b5ecbe05e6702aa3318e35196e01d0bb6cbcba5ac230be6bad"
+  },
+  "ancestor_artifacts": 8240,
+  "ancestor_sha256": "889a4b4dbcb6c3a7700ee861c0e9ce9032710accc6115e987d62fafa0cc11e2e",
+  "audit_axiom_free_lines": 1,
+  "audit_dependency_lines": 20,
+  "audit_names": [
+    [
+      "RKResearch.Certified.IntegerPolyRootReplay.capReverse_eval",
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    [
+      "RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.map_tensor",
+      [
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    [
+      "RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.tensor_opposite_top",
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    [
+      "RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_infinity_S_top",
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    [
+      "RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_infinity_S_eval\u2082",
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    [
+      "RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_infinity_top_nonzero",
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    [
+      "RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_infinity_residue_center",
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    [
+      "RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LeadingLHSection.inverse_small_of_not_mem",
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    [
+      "RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LeadingLHSection.infinity_opposite_root_mem",
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    [
+      "RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LeadingLHSection.infinity_integral_root_centers",
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    [
+      "RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LeadingLHSection.actual_clean_archive_infinity_centers",
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    [
+      "RKResearch.Certified.ValuationChosenResidue.exists_domination",
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    [
+      "RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Sqrt2Section.quadratic_opening_embedding",
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    [
+      "RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Sqrt2Section.sqrt2_prescribed_place",
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    [
+      "RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Sqrt2Section.quadratic_opening_oriented_place",
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    [
+      "RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LeadingLHSection.actual_clean_oriented_infinity_centers",
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    [
+      "RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_infinity_center_eval",
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    [
+      "RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_infinity_mixed_coeff",
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    [
+      "RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LightClock.literal_coefficients_match",
+      []
+    ],
+    [
+      "RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LightClock.actual_literal_center_coeff",
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    [
+      "RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LightClock.actual_center_mixed_transport",
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    ]
+  ],
+  "audit_receipt_sha256": "62f12e9f4d2bdcd1cfc1f598f370ef4ec0c93a577e6f4f33f0ea56b605114eae",
+  "audit_sha256": "8b1ba2abceee7df60c80a9b6291136e95f1be65d0fd357a4093ecc5c1456da44",
+  "before_audit_object_sha256": "a768b278621032921f20ccb50fde6714e99e6a3c50b2150b10f133d956052f73",
+  "compile_order_sha256": "d030808f0b7d75eb400c7ba9c9e1a8a7bd2ba51190f9cb1146b11e2d6a301c82",
+  "compile_sources": 16,
+  "engine_sha256": "e865abe8edd30f2473d809005e8dd66eb2fa8039fcc8fe06d11f72d8bb89119a",
+  "historical_build_source_sha256": "c656902977141d8c1de911da2a9b63458fdc0ece3f1780c26f3e77d017139e22",
+  "historical_group_ledger_sha256": {
+    "actual-center-read-retry-v2-out": "4ed424a187c393b29478500620df526cae9c1cdee3e66355b7aeecdb64831dca",
+    "actual-center-read-v1-out": "c7fe856eeba88f2d8c48effd65d5e6a8809c5c401ab4ed3982e32901ed79ab82",
+    "actual-centers-v1-out": "0002830274bdc98be12f1c1ff1941db7f2b7720b46ff2ff6f2333bcfd1a2090f",
+    "oriented-centers-v1-out": "fc104404296150fdd66b0cd71b1343ce48ded44838b39d5cce0cb88e8848e082",
+    "quadratic-place-v1-out": "3f68ae8e2d38d23529c49676366c661accbab3010c040c5bdd4c4323204dfd52",
+    "reciprocal-core-v1-out": "48c3c694aeb176fd04a33c51b02dde5c401d21b8b4402eef722d0cebf75c9842"
+  },
+  "historical_source_revision": "2485ab5ea9f55e5a7365755b821ea9a8987ed56d",
+  "lean_executable_sha256": "db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97afa546e20c00",
+  "literal_artifact_sha256": "888f6fff856888f9a323a6792b8093a4f90c1e0c1037a22bf7244e94d1dec2bf",
+  "literal_modules": {
+    "RKCert.ReviewedNative.IntegerPackedPrefix": {
+      "parent": "integer-signed-radix-prefix-audited-delta",
+      "source_sha256": "2d0d6224d31c79f45f45a02ade8cfe112a999450b2bd7adba9187615dcb3d2a5"
+    },
+    "RKCert.ReviewedNative.IntegerQuadraticAffineEnvelope": {
+      "parent": "integer-quadratic-affine-native-delta",
+      "source_sha256": "7b3afe6075d7e011a8c9c0c2124586564ff3b757331ea476afc76ff71e8be1f2"
+    },
+    "RKCert.ReviewedNative.IntegerQuadraticAffineWord": {
+      "parent": "integer-quadratic-affine-native-delta",
+      "source_sha256": "c4226c27962047afe48348a5dd6809e7d9c439cd727c03a22b09d2dffb38a1f1"
+    },
+    "RKCert.ReviewedNative.SDIRK8CleanOpeningClockLiteralCenters": {
+      "parent": "sdirk-eight-clean-opening-clock-literal-centers-native",
+      "source_sha256": "b2019a24edeaad43c312e6874c5e3cd05773684cf9bfb43d0d2528524266b208"
+    },
+    "RKCert.ReviewedNative.SDIRK8CleanOpeningClockLiteralHalf000002": {
+      "parent": "sdirk-eight-clean-opening-clock-literal-centers-native",
+      "source_sha256": "741cdb07ddf34041b7881248bbbf8816737a82b40ca99c7055089e498849e8fd"
+    },
+    "RKCert.ReviewedNative.SDIRK8CleanOpeningClockLiteralHalf003003": {
+      "parent": "sdirk-eight-clean-opening-clock-literal-centers-native",
+      "source_sha256": "20f7b1b7386d871a1c2e3cd4d1e6447064f7536aaab31c12bef3354b54ce4e67"
+    },
+    "RKCert.ReviewedNative.SDIRK8CleanOpeningClockLiteralOne000002": {
+      "parent": "sdirk-eight-clean-opening-clock-literal-centers-native",
+      "source_sha256": "c2f8a3d4bae9612e9354c28c90d1dd887319c47bed3e70384c911719fa710daa"
+    },
+    "RKCert.ReviewedNative.SDIRK8CleanOpeningClockLiteralOne003003": {
+      "parent": "sdirk-eight-clean-opening-clock-literal-centers-native",
+      "source_sha256": "a9a0aad0c75740fc091afe8e958b8a22404f2d7e95e6cbeae0c09d651b88504a"
+    },
+    "RKCert.ReviewedNative.SDIRK8CleanOpeningClockLiteralPilot": {
+      "parent": "sdirk-eight-clean-opening-clock-literal-centers-native",
+      "source_sha256": "67e3879d3347dd8a598a2b7edf923e5f8c158a76d918b723c1bb18bbaf306039"
+    },
+    "RKCert.ReviewedNative.SDIRK8CleanOpeningClockLiteralSlice": {
+      "parent": "sdirk-eight-clean-opening-clock-literal-centers-native",
+      "source_sha256": "f281b061d0a89a3e4b835ac7c9cfecc9987f79f9bb4e280b165299aef4fd511c"
+    },
+    "RKCert.ReviewedNative.SDIRK8CleanOpeningClockLiteralZero001003": {
+      "parent": "sdirk-eight-clean-opening-clock-literal-centers-native",
+      "source_sha256": "675af5d42a6fa747e539674b2e593fade0e74e359b48ae0e765066bd1c5c775b"
+    },
+    "RKCert.ReviewedNative.SDIRK8CleanOpeningClockLiteralZero004006": {
+      "parent": "sdirk-eight-clean-opening-clock-literal-centers-native",
+      "source_sha256": "df1e068e7b172bef3f1218df519ee306d16761f7ca1e0ba4e90401279a595c50"
+    },
+    "RKCert.ReviewedNative.SDIRK8CleanOpeningClockLiteralZero007009": {
+      "parent": "sdirk-eight-clean-opening-clock-literal-centers-native",
+      "source_sha256": "b873bea2877473765c2e6c87e2f4b50c48300a46c4b30ccfe624f2a66f67f0a8"
+    },
+    "RKCert.ReviewedNative.SDIRK8CleanOpeningClockLiteralZero010012": {
+      "parent": "sdirk-eight-clean-opening-clock-literal-centers-native",
+      "source_sha256": "b485c858d23037080f5def279853805e734e3698d699db3dcaa19450ed7eeac9"
+    }
+  },
+  "literal_parents": {
+    "integer-quadratic-affine-native-delta": {
+      "artifact_index": "REBUILT-ARTIFACTS",
+      "artifact_index_sha256": "7d4a68890e53c1ed02271ca3f00380c4c328821e727dccf76f177e8413a30b3e",
+      "compile_order_sha256": "ad92689343e10026fb42652d5b242e6453615ffb4863fa44cd73bc31753a665c",
+      "manifest_sha256": "f02b02708ae6b0178fce936aafe7d627a192de316b3cce6bdcdc57b4f1b4a52b",
+      "publication_revision": "f694c15c748e389d67d193fe6e0449ba1a2a1a95"
+    },
+    "integer-signed-radix-prefix-audited-delta": {
+      "artifact_index": "REBUILT-ARTIFACTS",
+      "artifact_index_sha256": "6bdc018369a17e7ddab433a6885e90250da0797a888565e06933309eced5ddf0",
+      "compile_order_sha256": "396a07ad003646c7faa518df70ccc28b803e3ca0eab2769599ee756bbc390506",
+      "manifest_sha256": "f64072b30fba5fb7fc39512e7659cd1f157a2de7ba23ef461e4c53edf93c6250",
+      "publication_revision": "f694c15c748e389d67d193fe6e0449ba1a2a1a95"
+    },
+    "sdirk-eight-clean-opening-clock-literal-centers-native": {
+      "artifact_index": "REBUILT-NEW-ARTIFACTS",
+      "artifact_index_sha256": "68e941de920e269cd218c0961ede3c4782ff9ffaf3cc35463de7014ea497a1c0",
+      "compile_order_sha256": "f0e84df16a0fb5680f9a860e5bcbe2ef4d81698341f5a7536b18e6b5fc1e66cb",
+      "manifest_sha256": "dbf51d64fba03bad2553c07c058eec581821f870b31e391c979d9f65f053e792",
+      "publication_revision": "f694c15c748e389d67d193fe6e0449ba1a2a1a95"
+    }
+  },
+  "local_new_modules": [
+    "RKCert.ReviewedNative.SDIRK8CleanOpeningActualCenterRead",
+    "RKCert.ReviewedNative.SDIRK8CleanOpeningActualInfinityCenters",
+    "RKCert.ReviewedNative.SDIRK8CleanOpeningActualOrientedCenters",
+    "RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveInfinityClock",
+    "RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveInfinityTop",
+    "RKCert.ReviewedNative.SDIRK8CleanOpeningQuadraticPlace",
+    "RKCert.ReviewedNative.SDIRK8CleanOpeningValuationFoundationJoinedAudit",
+    "RKCert.ReviewedNative.SDIRK8ClockTensorReadCore"
+  ],
+  "new_artifacts": 80,
+  "new_sha256": "1d84744f85ea220d4fc1c0c2f1963c2a6e7cc489d3e07ee5e43dba1d2b425fcc",
+  "project_closure_sources_including_audit": 1664,
+  "rejected_reader_receipt_sha256": "c5c40e5a029553eebec8fe221311eb282eba7e5b330344f8bc5463c3c2616ed2",
+  "result_artifacts": 8320,
+  "result_sha256": "7b9b5d8c3860aabc9b6b017de9ab2cb0438fc06d476e3856b66a6cfb2bd7f1ca",
+  "scope": "Original clean order-eight nine-edge chart: chosen oriented valuation place, conditional nonintegral-diagonal reciprocal/center alternatives, and exact mixed-coefficient transport. No gamma integrality or full stage-count claim.",
+  "stock_direct_names": [
+    "Init",
+    "Mathlib.Algebra.Algebra.Bilinear",
+    "Mathlib.Algebra.BigOperators.Fin",
+    "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+    "Mathlib.Algebra.BigOperators.Ring.Finset",
+    "Mathlib.Algebra.CharZero.Defs",
+    "Mathlib.Algebra.Field.Basic",
+    "Mathlib.Algebra.Field.Defs",
+    "Mathlib.Algebra.Field.Rat",
+    "Mathlib.Algebra.Field.ZMod",
+    "Mathlib.Algebra.GroupWithZero.Basic",
+    "Mathlib.Algebra.GroupWithZero.Divisibility",
+    "Mathlib.Algebra.Order.BigOperators.Group.Finset",
+    "Mathlib.Algebra.Order.Field.Basic",
+    "Mathlib.Algebra.Polynomial.BigOperators",
+    "Mathlib.Algebra.Polynomial.Coeff",
+    "Mathlib.Algebra.Polynomial.Degree.Operations",
+    "Mathlib.Algebra.Polynomial.Eval.Coeff",
+    "Mathlib.Algebra.Polynomial.Eval.Defs",
+    "Mathlib.Algebra.Polynomial.Eval.Degree",
+    "Mathlib.Algebra.Polynomial.Monic",
+    "Mathlib.Algebra.Polynomial.Reverse",
+    "Mathlib.Algebra.Polynomial.Roots",
+    "Mathlib.Algebra.Ring.Basic",
+    "Mathlib.Algebra.Ring.Divisibility.Basic",
+    "Mathlib.Algebra.Ring.Int.Defs",
+    "Mathlib.Basic.Real.Basic",
+    "Mathlib.Data.Fin.Tuple.Basic",
+    "Mathlib.Data.Fin.VecNotation",
+    "Mathlib.Data.Finset.Card",
+    "Mathlib.Data.Finset.Sort",
+    "Mathlib.Data.Fintype.Card",
+    "Mathlib.Data.Fintype.Fin",
+    "Mathlib.Data.Int.Basic",
+    "Mathlib.Data.Int.Cast.Basic",
+    "Mathlib.Data.List.GetD",
+    "Mathlib.Data.List.OfFn",
+    "Mathlib.Data.Matrix.Mul",
+    "Mathlib.Data.Nat.Factorial.Basic",
+    "Mathlib.Data.Nat.Find",
+    "Mathlib.Data.PNat.Basic",
+    "Mathlib.Data.ZMod.Basic",
+    "Mathlib.LinearAlgebra.Dimension.Constructions",
+    "Mathlib.LinearAlgebra.Dual.Lemmas",
+    "Mathlib.LinearAlgebra.FiniteDimensional.Lemmas",
+    "Mathlib.LinearAlgebra.Finsupp.LinearCombination",
+    "Mathlib.LinearAlgebra.Matrix.Block",
+    "Mathlib.LinearAlgebra.Matrix.ToLin",
+    "Mathlib.Logic.Relation",
+    "Mathlib.NumberTheory.Zsqrtd.Basic",
+    "Mathlib.RingTheory.AdjoinRoot",
+    "Mathlib.RingTheory.Ideal.Quotient.Basic",
+    "Mathlib.RingTheory.Ideal.Quotient.Operations",
+    "Mathlib.RingTheory.LocalRing.ResidueField.Basic",
+    "Mathlib.RingTheory.Polynomial.Resultant.Basic",
+    "Mathlib.RingTheory.Valuation.LocalSubring",
+    "Mathlib.Tactic.FieldSimp",
+    "Mathlib.Tactic.FinCases",
+    "Mathlib.Tactic.IntervalCases",
+    "Mathlib.Tactic.LinearCombination",
+    "Mathlib.Tactic.NormNum",
+    "Mathlib.Tactic.NormNum.Prime",
+    "Mathlib.Tactic.Ring"
+  ],
+  "stock_families": 63,
+  "stock_module_names": [
+    "Init",
+    "Mathlib.Algebra.Algebra.Bilinear",
+    "Mathlib.Algebra.BigOperators.Fin",
+    "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+    "Mathlib.Algebra.BigOperators.Ring.Finset",
+    "Mathlib.Algebra.CharZero.Defs",
+    "Mathlib.Algebra.Field.Basic",
+    "Mathlib.Algebra.Field.Defs",
+    "Mathlib.Algebra.Field.Rat",
+    "Mathlib.Algebra.Field.ZMod",
+    "Mathlib.Algebra.GroupWithZero.Basic",
+    "Mathlib.Algebra.GroupWithZero.Divisibility",
+    "Mathlib.Algebra.Order.BigOperators.Group.Finset",
+    "Mathlib.Algebra.Order.Field.Basic",
+    "Mathlib.Algebra.Polynomial.BigOperators",
+    "Mathlib.Algebra.Polynomial.Coeff",
+    "Mathlib.Algebra.Polynomial.Degree.Operations",
+    "Mathlib.Algebra.Polynomial.Eval.Coeff",
+    "Mathlib.Algebra.Polynomial.Eval.Defs",
+    "Mathlib.Algebra.Polynomial.Eval.Degree",
+    "Mathlib.Algebra.Polynomial.Monic",
+    "Mathlib.Algebra.Polynomial.Reverse",
+    "Mathlib.Algebra.Polynomial.Roots",
+    "Mathlib.Algebra.Ring.Basic",
+    "Mathlib.Algebra.Ring.Divisibility.Basic",
+    "Mathlib.Algebra.Ring.Int.Defs",
+    "Mathlib.Basic.Real.Basic",
+    "Mathlib.Data.Fin.Tuple.Basic",
+    "Mathlib.Data.Fin.VecNotation",
+    "Mathlib.Data.Finset.Card",
+    "Mathlib.Data.Finset.Sort",
+    "Mathlib.Data.Fintype.Card",
+    "Mathlib.Data.Fintype.Fin",
+    "Mathlib.Data.Int.Basic",
+    "Mathlib.Data.Int.Cast.Basic",
+    "Mathlib.Data.List.GetD",
+    "Mathlib.Data.List.OfFn",
+    "Mathlib.Data.Matrix.Mul",
+    "Mathlib.Data.Nat.Factorial.Basic",
+    "Mathlib.Data.Nat.Find",
+    "Mathlib.Data.PNat.Basic",
+    "Mathlib.Data.ZMod.Basic",
+    "Mathlib.LinearAlgebra.Dimension.Constructions",
+    "Mathlib.LinearAlgebra.Dual.Lemmas",
+    "Mathlib.LinearAlgebra.FiniteDimensional.Lemmas",
+    "Mathlib.LinearAlgebra.Finsupp.LinearCombination",
+    "Mathlib.LinearAlgebra.Matrix.Block",
+    "Mathlib.LinearAlgebra.Matrix.ToLin",
+    "Mathlib.Logic.Relation",
+    "Mathlib.NumberTheory.Zsqrtd.Basic",
+    "Mathlib.RingTheory.AdjoinRoot",
+    "Mathlib.RingTheory.Ideal.Quotient.Basic",
+    "Mathlib.RingTheory.Ideal.Quotient.Operations",
+    "Mathlib.RingTheory.LocalRing.ResidueField.Basic",
+    "Mathlib.RingTheory.Polynomial.Resultant.Basic",
+    "Mathlib.RingTheory.Valuation.LocalSubring",
+    "Mathlib.Tactic.FieldSimp",
+    "Mathlib.Tactic.FinCases",
+    "Mathlib.Tactic.IntervalCases",
+    "Mathlib.Tactic.LinearCombination",
+    "Mathlib.Tactic.NormNum",
+    "Mathlib.Tactic.NormNum.Prime",
+    "Mathlib.Tactic.Ring"
+  ],
+  "stock_required_olean_pins": {
+    "Mathlib.Algebra.Polynomial.Coeff": "b5d8d7b8cdcbdc4b51e0b34b5270204f536fe159b9f457763a28bc9a2dba4514",
+    "Mathlib.Algebra.Polynomial.Eval.Coeff": "677a40ae269b6862d51a14fe9ad555e9f2942521c10258c4fe81661c58b2d7f0",
+    "Mathlib.Data.Int.Basic": "c73c046c9ce8265360e20489e382332886fd9aeee68a25cfb769b31ff842f924",
+    "Mathlib.Data.List.GetD": "a06912cf5a0177a58af0e9bba164cccfef0bc66a1ea76d7afe743fa3f09a2d60",
+    "Mathlib.NumberTheory.Zsqrtd.Basic": "c2bd12c5412bdbe3b5f07797dadd53f91dd0efd4a446dceea8bef3f7b239a912",
+    "Mathlib.Tactic.Ring": "a8692039dfd1a85e1a1f422f0f9d6ec69ccc4ba24e829b034f94c2e435e815f4"
+  },
+  "stock_sha256": "9c5148774cfef3d6650834541edd21afbb6a3bd6ddc949f40db2b03e4059a60e"
+}

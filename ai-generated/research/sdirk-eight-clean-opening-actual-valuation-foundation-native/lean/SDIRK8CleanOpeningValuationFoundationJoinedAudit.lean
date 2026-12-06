@@ -1,0 +1,26 @@
+module
+
+import RKCert.ReviewedNative.SDIRK8CleanOpeningActualOrientedCenters
+import RKCert.ReviewedNative.SDIRK8CleanOpeningActualCenterRead
+
+#print axioms RKResearch.Certified.IntegerPolyRootReplay.capReverse_eval
+#print axioms RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.map_tensor
+#print axioms RKResearch.Certified.Graded.DepthNine.RegularClock.FrontClock.tensor_opposite_top
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_infinity_S_top
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_infinity_S_eval₂
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_infinity_top_nonzero
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_infinity_residue_center
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LeadingLHSection.inverse_small_of_not_mem
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LeadingLHSection.infinity_opposite_root_mem
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LeadingLHSection.infinity_integral_root_centers
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LeadingLHSection.actual_clean_archive_infinity_centers
+#print axioms RKResearch.Certified.ValuationChosenResidue.exists_domination
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Sqrt2Section.quadratic_opening_embedding
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Sqrt2Section.sqrt2_prescribed_place
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Sqrt2Section.quadratic_opening_oriented_place
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LeadingLHSection.actual_clean_oriented_infinity_centers
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_infinity_center_eval
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_infinity_mixed_coeff
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LightClock.literal_coefficients_match
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LightClock.actual_literal_center_coeff
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LightClock.actual_center_mixed_transport

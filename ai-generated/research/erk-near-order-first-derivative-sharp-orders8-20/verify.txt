@@ -1,0 +1,16 @@
+Exact surviving factors, both swapped support lists and four cross-endpoint ratios verified.
+Both swapped-mask ideal contradictions and the infinity discriminant verified for general h,N.
+Order 8: 3 size pairs, all finite combinations and infinity coprimalities verified.
+Order 9: 4 size pairs, all finite combinations and infinity coprimalities verified.
+Order 10: 5 size pairs, all finite combinations and infinity coprimalities verified.
+Order 11: 6 size pairs, all finite combinations and infinity coprimalities verified.
+Order 12: 7 size pairs, all finite combinations and infinity coprimalities verified.
+Order 13: 8 size pairs, all finite combinations and infinity coprimalities verified.
+Order 14: 9 size pairs, all finite combinations and infinity coprimalities verified.
+Order 15: 10 size pairs, all finite combinations and infinity coprimalities verified.
+Order 16: 11 size pairs, all finite combinations and infinity coprimalities verified.
+Order 17: 12 size pairs, all finite combinations and infinity coprimalities verified.
+Order 18: 13 size pairs, all finite combinations and infinity coprimalities verified.
+Order 19: 14 size pairs, all finite combinations and infinity coprimalities verified.
+Order 20: 15 size pairs, all finite combinations and infinity coprimalities verified.
+Total 117 size pairs; 351 finite polynomial identities, 234 infinity Bezout identities, 117 double-infinity leading coefficients.

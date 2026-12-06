@@ -1,0 +1,7 @@
+dirk14-m3-affine-cubic-closure 8
+dirk14-m3-reverse-core-repair 8
+dirk14-m4-cubic-hiding 5
+dirk14-width-twenty-marked-full-eleven-m3-corefree-two-mask-literal-rank-two-complete 4
+dirk14-width-twenty-original-terminal-rank-ingress 7
+dirk14-width-twenty-terminal-one-cubic-normalization 7
+Verified 6 direct mathematical endpoint manifests and all entries.

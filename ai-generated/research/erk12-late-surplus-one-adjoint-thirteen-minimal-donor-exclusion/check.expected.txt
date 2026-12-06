@@ -1,0 +1,3 @@
+Original clean moment-to-defect identity, both corrected-primitive identities, and last-row difference verified over QQ.
+Aligned degree-four coefficient determinant: 1/9216
+Integral of J: z^4*((z-3)^2+1)/96, strictly positive for real z != 0.

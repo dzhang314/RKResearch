@@ -1,0 +1,3 @@
+One aligned ordinary label: 38 quadratic-field determinant pairs and four nonzero fourth-Gaussian residuals. No allowed root.
+Two ordinary departures: four last-non-Gaussian alternates fail a donor mean. Of 14 other normalized assignments, four close without a marker; six residual eliminants have degree 5 and four degree 7.
+All 50 remaining donor/assignment checks: the original fixed marker with joint affine-amplitude constraints has gcd one with the monic exact eliminant.

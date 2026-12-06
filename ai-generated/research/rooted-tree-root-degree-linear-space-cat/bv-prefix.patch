@@ -1,0 +1,21 @@
+--- bv.py
++++ bv.py
+@@ -2,7 +2,7 @@
+ import sys
+ from functools import lru_cache
+ 
+-def generate(n,visit,descending=False,count_prefixes=False):
++def generate(n,visit,descending=False,count_prefixes=False,forced=()):
+     """Visit mutable split code; no allocation or copying per output."""
+     assert n>=1
+     w=[0]*(n-1)
+@@ -15,6 +15,9 @@
+         lo=1 if src<0 else w[src]
+         assert 1<=lo<=hi
+         choices=range(hi,lo-1,-1) if descending else range(lo,hi+1)
++        if i<len(forced):
++            assert lo<=forced[i]<=hi
++            choices=(forced[i],)
+         for q in choices:
+             if count_prefixes:nodes+=1
+             w[i]=q

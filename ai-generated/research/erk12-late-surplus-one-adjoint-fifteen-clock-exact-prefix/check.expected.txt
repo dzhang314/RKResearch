@@ -1,0 +1,2 @@
+All 20 three-by-three cubic reconstructions invertible; each cubic and pole quadratic retains its full degree and has simple roots.
+All 240 true six-by-six clean-stage determinants are nonzero, including all orders of roots and both poles.

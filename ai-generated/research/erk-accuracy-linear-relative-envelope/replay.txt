@@ -1,0 +1,90 @@
+envelopes 3/8 elapsed 0.03
+envelopes Baker10-nearby elapsed 0.13
+envelopes Bogacki-Shampine 5 elapsed 0.22
+envelopes Butcher 5 elapsed 0.26
+envelopes Butcher 6 elapsed 0.29
+envelopes Butcher 6 doubled 7 elapsed 0.33
+envelopes Butcher7 elapsed 0.37
+envelopes CV8 elapsed 0.4
+envelopes Cash-Karp 5 elapsed 0.45
+envelopes Curtis10 elapsed 0.55
+envelopes Curtis8 elapsed 0.6
+envelopes DVERK 65 (5) elapsed 0.64
+envelopes DVERK 65 (6) elapsed 0.68
+envelopes Dormand-Prince 5 elapsed 0.71
+envelopes Dormand-Prince 65 (5) elapsed 0.74
+envelopes Dormand-Prince 65 (6) elapsed 0.77
+envelopes ERK11-offmesh20 elapsed 0.81
+envelopes ERK11-signed25 elapsed 0.85
+envelopes ERK11-weighted23 elapsed 0.85
+envelopes Euler extrap 5 elapsed 0.88
+envelopes Euler extrap 6 elapsed 0.9
+envelopes Euler extrap 7 elapsed 0.9
+envelopes Euler extrap 8 elapsed 0.93
+envelopes Feagin10 elapsed 0.97
+envelopes Feagin12-nearby elapsed 1.08
+envelopes Fehlberg 5 elapsed 1.11
+envelopes Fehlberg 7 elapsed 1.16
+envelopes Fehlberg 8 elapsed 1.21
+envelopes Golden6 elapsed 1.28
+envelopes Hairer10-nearby elapsed 1.32
+envelopes HeHuangQD10 elapsed 1.36
+envelopes HeHuangQD12 elapsed 1.39
+envelopes HeHuangQD4 elapsed 1.39
+envelopes HeHuangQD6 elapsed 1.39
+envelopes HeHuangQD8 elapsed 1.39
+envelopes Heun2 elapsed 1.42
+envelopes Higham-Hall 5 elapsed 1.46
+envelopes Higham-Hall S 5 elapsed 1.48
+envelopes Huta6 elapsed 1.51
+envelopes Huta62 elapsed 1.58
+envelopes Kutta3 elapsed 1.61
+envelopes Lawson6 elapsed 1.65
+envelopes Luther6 elapsed 1.68
+envelopes Midpoint2 elapsed 1.68
+envelopes Ono10 elapsed 1.74
+envelopes Ono12 elapsed 1.8
+envelopes RK4 elapsed 1.8
+envelopes RK4 step-doubling 5 elapsed 1.84
+envelopes RKResearchERK11-min17 elapsed 1.88
+envelopes RKResearchERK12-upper20 elapsed 1.93
+envelopes Shanks8 elapsed 1.96
+envelopes Sharp9 elapsed 2.08
+envelopes Sharp9-embedded elapsed 2.17
+envelopes Stepanov10 elapsed 2.26
+envelopes TanYam7 elapsed 2.3
+envelopes TanYam7-embedded elapsed 2.37
+envelopes TanakaKasugaYamashitaYazaki6A elapsed 2.41
+envelopes TsitPap8 elapsed 2.44
+envelopes TsitPap8-embedded elapsed 2.52
+envelopes Tsitouras9 elapsed 2.62
+envelopes Tsitouras9-embedded elapsed 2.72
+envelopes TsitourasPapakostas6 elapsed 2.72
+envelopes Verner 65 (5) elapsed 2.82
+envelopes Verner 65 (6) elapsed 2.82
+envelopes Verner 7 elapsed 2.85
+envelopes Verner 8 elapsed 2.88
+envelopes midpoint extrap 6 elapsed 2.93
+envelopes midpoint extrap 8 elapsed 2.96
+affine RLC series observations 408 seconds 3.02
+affine closed-loop servo observations 816 seconds 3.05
+affine three-room heat network observations 1224 seconds 3.09
+affine elastic spring chain observations 1632 seconds 3.14
+affine non-normal transport cascade observations 2040 seconds 3.18
+affine linearized integro-mode coupling observations 2448 seconds 3.22
+affine periodic heat 8 observations 2856 seconds 3.31
+affine periodic upwind transport 8 observations 3264 seconds 3.39
+affine semi-discrete wave observations 3672 seconds 3.58
+RESULT SHA256 (uncompressed JSON) c47a24f00af9046995d7ce1e605d94c18bf839cc23570d6ecf8bd9b904495763
+SUMMARY {"methods": 68, "envelopeCertificates": 544, "maxRelativeEnclosureWidth": 4.887459389636809e-10, "maxBernsteinSubdivisions": 18, "archivedMatrixStructures": 9, "observations": 3672, "boundInequalityChecks": 7344, "boundOverlapChecks": 0}
+SKILL 1/4-all {"scores": {"equal": {"pairRatioSkill": 0.0, "pairConcordance": 0.49999999999998335, "comparisons": 4842}, "chain": {"pairRatioSkill": 0.8595073091262464, "pairConcordance": 0.9706284265727544, "comparisons": 4842}, "L1": {"pairRatioSkill": 0.9678587093461533, "pairConcordance": 0.9771527815977832, "comparisons": 4842}, "L2": {"pairRatioSkill": 0.9735828323159013, "pairConcordance": 0.9846782918018648, "comparisons": 4842}, "absolute": {"pairRatioSkill": 0.9692142230927999, "pairConcordance": 0.9771527815977832, "comparisons": 4842}, "relative": {"pairRatioSkill": 0.9749063414125314, "pairConcordance": 0.9861532079138624, "comparisons": 4842}}, "omitted": {"overlapOrExactTie": 180, "sameFamily": 108}}
+SKILL 1/4-external {"scores": {"equal": {"pairRatioSkill": 0.0, "pairConcordance": 0.49999999999998956, "comparisons": 3330}, "chain": {"pairRatioSkill": 0.8436910793961954, "pairConcordance": 0.9876903142209049, "comparisons": 3330}, "L1": {"pairRatioSkill": 0.9652969376088408, "pairConcordance": 0.9750080984774667, "comparisons": 3330}, "L2": {"pairRatioSkill": 0.9716157711268939, "pairConcordance": 0.9821509556203215, "comparisons": 3330}, "absolute": {"pairRatioSkill": 0.9668909646541242, "pairConcordance": 0.9750080984774667, "comparisons": 3330}, "relative": {"pairRatioSkill": 0.9731065142255714, "pairConcordance": 0.9847991577583197, "comparisons": 3330}}, "omitted": {"overlapOrExactTie": 144, "sameFamily": 90}}
+SKILL 1-all {"scores": {"equal": {"pairRatioSkill": 0.0, "pairConcordance": 0.49999999999998335, "comparisons": 4842}, "chain": {"pairRatioSkill": 0.6896480155219824, "pairConcordance": 0.9265685804696899, "comparisons": 4842}, "L1": {"pairRatioSkill": 0.9325564558024885, "pairConcordance": 0.9394696137836995, "comparisons": 4842}, "L2": {"pairRatioSkill": 0.9443226028450532, "pairConcordance": 0.9430051281345769, "comparisons": 4842}, "absolute": {"pairRatioSkill": 0.9315095157997317, "pairConcordance": 0.9619875832356302, "comparisons": 4842}, "relative": {"pairRatioSkill": 0.9625248103944227, "pairConcordance": 0.9683278183759211, "comparisons": 4842}}, "omitted": {"overlapOrExactTie": 180, "sameFamily": 108}}
+SKILL 1-external {"scores": {"equal": {"pairRatioSkill": 1.1102230246251565e-16, "pairConcordance": 0.49999999999998956, "comparisons": 3330}, "chain": {"pairRatioSkill": 0.6541689687954239, "pairConcordance": 0.928752539977015, "comparisons": 3330}, "L1": {"pairRatioSkill": 0.925330462366569, "pairConcordance": 0.897715125011025, "comparisons": 3330}, "L2": {"pairRatioSkill": 0.9372021268906754, "pairConcordance": 0.8994643961480512, "comparisons": 3330}, "absolute": {"pairRatioSkill": 0.9241387254851094, "pairConcordance": 0.9482496245251185, "comparisons": 3330}, "relative": {"pairRatioSkill": 0.9587439989135444, "pairConcordance": 0.9527906617192154, "comparisons": 3330}}, "omitted": {"overlapOrExactTie": 144, "sameFamily": 90}}
+SKILL 4-all {"scores": {"equal": {"pairRatioSkill": 0.0, "pairConcordance": 0.49999999999998335, "comparisons": 4842}, "chain": {"pairRatioSkill": 0.5197932078100218, "pairConcordance": 0.8513404890257767, "comparisons": 4842}, "L1": {"pairRatioSkill": 0.884732138948651, "pairConcordance": 0.893481533708221, "comparisons": 4842}, "L2": {"pairRatioSkill": 0.9074984514242824, "pairConcordance": 0.8892630673459363, "comparisons": 4842}, "absolute": {"pairRatioSkill": 0.8850764413934071, "pairConcordance": 0.8766775396660689, "comparisons": 4842}, "relative": {"pairRatioSkill": 0.918582074374438, "pairConcordance": 0.9196870490887418, "comparisons": 4842}}, "omitted": {"overlapOrExactTie": 180, "sameFamily": 108}}
+SKILL 4-external {"scores": {"equal": {"pairRatioSkill": 0.0, "pairConcordance": 0.49999999999998956, "comparisons": 3330}, "chain": {"pairRatioSkill": 0.4511821859295231, "pairConcordance": 0.8153385163589103, "comparisons": 3330}, "L1": {"pairRatioSkill": 0.8712096714182727, "pairConcordance": 0.8539358600582927, "comparisons": 3330}, "L2": {"pairRatioSkill": 0.8967866205765818, "pairConcordance": 0.8468496922578405, "comparisons": 3330}, "absolute": {"pairRatioSkill": 0.8701899297249074, "pairConcordance": 0.8293172247253732, "comparisons": 3330}, "relative": {"pairRatioSkill": 0.9102373482763446, "pairConcordance": 0.8866640162558325, "comparisons": 3330}}, "omitted": {"overlapOrExactTie": 144, "sameFamily": 90}}
+SKILL all-radii-all {"scores": {"equal": {"pairRatioSkill": -2.220446049250313e-16, "pairConcordance": 0.4999999999999425, "comparisons": 14526}, "chain": {"pairRatioSkill": 0.6726550320445004, "pairConcordance": 0.9161791653559667, "comparisons": 14526}, "L1": {"pairRatioSkill": 0.9241965508431322, "pairConcordance": 0.9367013096964678, "comparisons": 14526}, "L2": {"pairRatioSkill": 0.9384788132745856, "pairConcordance": 0.9389821624273655, "comparisons": 14526}, "absolute": {"pairRatioSkill": 0.9243718924901757, "pairConcordance": 0.9386059681664003, "comparisons": 14526}, "relative": {"pairRatioSkill": 0.949117663573276, "pairConcordance": 0.9580560251260798, "comparisons": 14526}}, "omitted": {"overlapOrExactTie": 540, "sameFamily": 324}}
+SKILL all-radii-external {"scores": {"equal": {"pairRatioSkill": 0.0, "pairConcordance": 0.5000000000000158, "comparisons": 9990}, "chain": {"pairRatioSkill": 0.632576403660434, "pairConcordance": 0.9105937901856551, "comparisons": 9990}, "L1": {"pairRatioSkill": 0.9165142997209185, "pairConcordance": 0.9088863611823094, "comparisons": 9990}, "L2": {"pairRatioSkill": 0.93194130199085, "pairConcordance": 0.9094883480087855, "comparisons": 9990}, "absolute": {"pairRatioSkill": 0.916194030582086, "pairConcordance": 0.9175249825760312, "comparisons": 9990}, "relative": {"pairRatioSkill": 0.9446287668050007, "pairConcordance": 0.9414179452445076, "comparisons": 9990}}, "omitted": {"overlapOrExactTie": 432, "sameFamily": 270}}
+RELATIVE OMIT RANGE 1/4-external 0.9695908216069945 0.9757868767086935
+RELATIVE OMIT RANGE 1-external 0.9521401532901653 0.9646438775216988
+RELATIVE OMIT RANGE 4-external 0.8931529601356245 0.9255730595693779

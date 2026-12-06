@@ -1,0 +1,11 @@
+PASS: exact 4-stage order-four rational identities, D1, next chain zero, all signs M>1, signed and absolute chain formulas and nonlinear bush derivative.
+M=2: eta=23/24, bush condition=217/12.
+M=16: eta=169/2560, bush condition=196049/3840.
+M=256: eta=130987/33423360, bush condition=3847530923/5570560.
+M=1048576: eta=2199022906027/2305840810190438400, bush condition=1074602778183834447555243/384306801698406400.
+PASS: minimal 3-stage exact order3 identities and M>4/3 signs; signed/absolute chains and bush derivative.
+p3 M=2: eta=1/6, bush condition=9/1.
+p3 M=16: eta=23/768, bush condition=72/1.
+p3 M=256: eta=383/196608, bush condition=1152/1.
+p3 M=1048576: eta=1572863/3298534883328, bush condition=4718592/1.
+PASS: exact similarity perturbation chain invariance for both families at ε=±1/100, p4 lower bush preserved, nonlinear bush change and M≥2 relative ratio guards.

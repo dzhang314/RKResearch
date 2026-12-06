@@ -1,0 +1,5 @@
+PASS: all eight order-four tree equations, vanishing next chain, bounded clocks, positive b, at most two predecessor entries per row; exact signed and absolute chain formulas; exact mixed-tree derivative and five independent rooted-sum pairing rows.
+m=25: chain2 excess=189974/203125, chain3 excess=12/13, mixed-tree condition lower=10004/25.
+m=64: chain2 excess=475123/1703936, chain3 excess=3/13, mixed-tree condition lower=16385/16.
+m=1024: chain2 excess=2134900483/135828340736, chain3 excess=3/253, mixed-tree condition lower=4194305/256.
+m=1048576: chain2 excess=2305829815073898499/151113998069571736567808, chain3 excess=3/262141, mixed-tree condition lower=4398046511105/262144.

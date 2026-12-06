@@ -126,21 +126,21 @@ $$
               =\sum_m b_m^{(q)}z^m.
 $$
 This counts rooted trees whose root branches have size at most $q$;
-$B_q(\rho)\le1$. For the Euler derivative $\mathcal D=z\,d/dz$
-and $r=1,2,3$,
+$B_q(\rho)\le1$. Fix $c_0>0$ small enough that $\rho e^{c_0}<1$,
+and put $z_q=\rho e^{c_0/q}$. For $i\le q$,
+$z_q^i\le e^{c_0}\rho^i$, and $z_q^i\le \rho e^{c_0}<1$.
+Since $-\log(1-x)$ is bounded by a constant times $x$ on this
+fixed interval, we have a uniform bound
 $$
- \mathcal D^r\log B_q(\rho)
- =\mathbf 1_{r=1}+
-   \sum_{i=1}^q a_i i^r\sum_{\ell\ge1}\ell^{r-1}\rho^{i\ell}
- =O(q^{r-1/2}).
+ \log B_q(z_q)\le C_0\sum_{i=1}^q a_i z_q^i
+ \le C_0e^{c_0}A(\rho)=O(1).
 $$
-The inner sum is bounded by
-$\rho^i\sum_{\ell\ge1}\ell^{r-1}\rho^{\ell-1}$; the estimate
-follows from $a_i\rho^i=O(i^{-3/2})$. Differentiating the
-exponential gives
+For any fixed $r>0$ and integer $j\ge1$,
+$(m+jq)^r\le C_r(jq)^r e^{c_0m/q}$. Summing over $m$ gives
+the useful uniform moment bound
 $$
- \sum_m m^2b_m^{(q)}\rho^m=O(q^{3/2}),\quad
- \sum_m m^3b_m^{(q)}\rho^m=O(q^{5/2}).
+ \sum_m(m+jq)^r b_m^{(q)}\rho^m
+ \le C_r(jq)^r B_q(z_q)=O((jq)^r).
 $$
 
 ### Largest-size ties are summable
@@ -158,7 +158,7 @@ $$
  \le C\sum_{q\ge1,j\ge2}v_q^j
  \sum_m(m+jq)^{3/2}b_m^{(q)}\rho^m.
 $$
-By the second-moment bound and $B_q(\rho)\le1$, the inner sum
+By the uniform moment bound with $r=3/2$, the inner sum
 is $O(q^{3/2}j^{3/2})$. Since $\sup_qv_q<1$ and
 $v_q=O(q^{-3/2})$, uniformly
 $\sum_{j\ge2}j^{3/2}v_q^j=O(v_q^2)$.
@@ -172,9 +172,9 @@ their number is at most $\sum_q b_{n-q}^{(q)}$. Therefore
 $$
  \sum_{n\ge2}\delta_n
  \le C\sum_{q\ge1}\rho^q\sum_m(m+q)^{5/2}b_m^{(q)}\rho^m
- =O\left(\sum_{q\ge1}\rho^q(q^3+q^{5/2})\right)<\infty.
+ =O\left(\sum_{q\ge1}\rho^q q^{5/2}\right)<\infty.
 $$
-This uses the third-moment bound and integer $m,q\ge1$.
+This uses the same moment bound with $r=5/2$ and $j=1$.
 
 The recurrence now gives
 $$

@@ -1,0 +1,21 @@
+module
+
+import RKCert.ReviewedNative.SDIRK8CleanOpeningActualCenterInitial
+
+#print axioms RKResearch.Certified.ValuationBivariateWeightedCenter.radial_coeff
+#print axioms RKResearch.Certified.ValuationBivariateWeightedCenter.ratio_mem_of_bivariate_center
+#print axioms RKResearch.Certified.ValuationBivariateWeightedCenter.blowup_coeff
+#print axioms RKResearch.Certified.ValuationBivariateWeightedCenter.blowup_eval
+#print axioms RKResearch.Certified.ValuationBivariateWeightedCenter.blowup_initial_residue_zero
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LightClock.InfinityChart.lower
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LightClock.InfinityChart.boundary_read
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LightClock.InfinityChart.boundary_residue_read
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LightClock.InfinityChart.pure_unit
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LightClock.actual_chart_lower
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LightClock.actual_chart_boundary
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LightClock.exists_small_chart
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LightClock.actual_chart_pure_nonzero
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LightClock.actual_chart_ratio_mem
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LeadingLHSection.actual_clean_oriented_center_ratios
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LightClock.actual_chart_initial_root
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LeadingLHSection.actual_clean_oriented_center_initial_roots

@@ -1,0 +1,24 @@
+[
+  {
+    "accepted_path": "lean/ValuationBivariateWeightedCenter.lean",
+    "accepted_source_sha256": "9cb647e9036e0ef6d0336faf3a9da0d37e0a96ddc98501537138c1fa104f4c69",
+    "diagnostic_sha256": "8c29295d6906b73bb0195da5774e63bf20906a339f585ceee4985683638c588a",
+    "diagnostic_utf8": "RKCert/ReviewedNative/ValuationBivariateWeightedCenter.lean:128:55: error(lean.synthInstanceFailed): failed to synthesize instance of type class\n  ZeroHomClass (\u2115 \u2192\u2080 \u21a5T) \u2115 \u21a5T\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.\nRKCert/ReviewedNative/ValuationBivariateWeightedCenter.lean:132:2: error: Type mismatch\n  e\nhas type\n  \u03c1 0 = \u03c1 0\nbut is expected to have type\n  \u03c1 (A.coeff 0) = 0\n",
+    "new_block": " : (A.map \u03c1).eval (\u03c1 y)=\u03c1 (A.eval y) :=\n    Polynomial.eval_map_apply \u03c1 (p:=A) y\n  have yz : \u03c1 y=0 := y_small\n  have reduced : \u03c1 (A.coeff 0)=0 := by\n    calc\n      _=(A.map \u03c1).coeff 0 := (Polynomial.coeff_map (p:=A) \u03c1 0).symm\n      _=(A.map \u03c1).eval 0 := coeff_zero_eq_eval_zero _\n      _=(A.map \u03c1).eval (\u03c1 y) := by rw [yz]\n      _=\u03c1 (A.eval y) := e\n      _=0 := by rw [aroot,map_zero]\n  apply pure_top\n  change \u03c1 ((P.coeff 0).coeff m)=0\n  rw [\u2190pure,a0]\n  exact reduced",
+    "old_block": ":=Polynomial.eval_map_apply \u03c1 (p:=A) y\n  rw [y_small,\u2190coeff_zero_eq_eval_zero,coeff_map,aroot,map_zero] at e\n  apply pure_top\n  change \u03c1 ((P.coeff 0).coeff m)=0\n  rw [\u2190pure,a0]\n  exact e",
+    "prefix_chars": 4819,
+    "rejected_source_sha256": "5200c3fad98c72916027c991a17b39eaaca7c831989eb7f020a87c78ad831c59",
+    "status": "error_rejected"
+  },
+  {
+    "accepted_path": "lean/SDIRK8CleanOpeningCenterCharts.lean",
+    "accepted_source_sha256": "c3b2a3656b8c686ec7434fcfc0582463ea43545c51058c868171149523e200be",
+    "diagnostic_sha256": "7b59879d70dd3fdde7aba180dd23b96535d1993cc962899a9c2e530430d8718c",
+    "diagnostic_utf8": "RKCert/ReviewedNative/SDIRK8CleanOpeningCenterCharts.lean:128:4: error: 'change' tactic failed, pattern\n  \u03c1 (1 * v - 0) = 0\nis not definitionally equal to target\n  (IsLocalRing.residue \u21a5T) (\u2191InfinityChart.zero.scale * v - \u2191InfinityChart.zero.center) = 0\nRKCert/ReviewedNative/SDIRK8CleanOpeningCenterCharts.lean:131:4: error: 'change' tactic failed, pattern\n  \u03c1 (1 * v - 1) = 0\nis not definitionally equal to target\n  (IsLocalRing.residue \u21a5T) (\u2191InfinityChart.one.scale * v - \u2191InfinityChart.one.center) = 0\nRKCert/ReviewedNative/SDIRK8CleanOpeningCenterCharts.lean:134:4: error: 'change' tactic failed, pattern\n  \u03c1 (2 * v - 1) = 0\nis not definitionally equal to target\n  (IsLocalRing.residue \u21a5T) (\u2191InfinityChart.half.scale * v - \u2191InfinityChart.half.center) = 0\n",
+    "new_block": "rcases h with z|o|h\n  \u00b7 refine \u27e8.zero,?_\u27e9\n    have a : ((InfinityChart.zero.scale:\u2124):T)=1 := by simp [InfinityChart.scale]\n    have b : ((InfinityChart.zero.center:\u2124):T)=0 := by simp [InfinityChart.center]\n    rw [a,b,one_mul,sub_zero]\n    exact z\n  \u00b7 refine \u27e8.one,?_\u27e9\n    have a : ((InfinityChart.one.scale:\u2124):T)=1 := by simp [InfinityChart.scale]\n    have b : ((InfinityChart.one.center:\u2124):T)=1 := by simp [InfinityChart.center]\n    rw [a,b,one_mul,map_sub,o,map_one,sub_self]\n  \u00b7 refine \u27e8.half,?_\u27e9\n    have a : ((InfinityChart.half.scale:\u2124):T)=2 := by simp [InfinityChart.scale]\n    have b : ((InfinityChart.half.center:\u2124):T)=1 := by simp [InfinityChart.center]\n    rw [a,b,",
+    "old_block": "let \u03c1:=IsLocalRing.residue T\n  rcases h with z|o|h\n  \u00b7 refine \u27e8.zero,?_\u27e9\n    change \u03c1 ((1:T)*v-0)=0\n    simpa only [one_mul,sub_zero] using z\n  \u00b7 refine \u27e8.one,?_\u27e9\n    change \u03c1 ((1:T)*v-1)=0\n    rw [one_mul,map_sub,o,map_one,sub_self]\n  \u00b7 refine \u27e8.half,?_\u27e9\n    change \u03c1 ((2:T)*v-1)=0\n    rw [",
+    "prefix_chars": 4272,
+    "rejected_source_sha256": "34038c795113ecf9f00916db85ff1770e59dfbe01c388c8da92fa253d3f21338",
+    "status": "error_rejected"
+  }
+]

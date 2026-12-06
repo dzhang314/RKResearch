@@ -1,0 +1,319 @@
+{
+  "ancestor_artifacts": 8315,
+  "ancestor_sha256": "a768b278621032921f20ccb50fde6714e99e6a3c50b2150b10f133d956052f73",
+  "audit_axiom_free_lines": 0,
+  "audit_dependency_lines": 17,
+  "audit_names": [
+    [
+      "RKResearch.Certified.ValuationBivariateWeightedCenter.radial_coeff",
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    [
+      "RKResearch.Certified.ValuationBivariateWeightedCenter.ratio_mem_of_bivariate_center",
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    [
+      "RKResearch.Certified.ValuationBivariateWeightedCenter.blowup_coeff",
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    [
+      "RKResearch.Certified.ValuationBivariateWeightedCenter.blowup_eval",
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    [
+      "RKResearch.Certified.ValuationBivariateWeightedCenter.blowup_initial_residue_zero",
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    [
+      "RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LightClock.InfinityChart.lower",
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    [
+      "RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LightClock.InfinityChart.boundary_read",
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    [
+      "RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LightClock.InfinityChart.boundary_residue_read",
+      [
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    [
+      "RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LightClock.InfinityChart.pure_unit",
+      [
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    [
+      "RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LightClock.actual_chart_lower",
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    [
+      "RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LightClock.actual_chart_boundary",
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    [
+      "RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LightClock.exists_small_chart",
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    [
+      "RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LightClock.actual_chart_pure_nonzero",
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    [
+      "RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LightClock.actual_chart_ratio_mem",
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    [
+      "RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LeadingLHSection.actual_clean_oriented_center_ratios",
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    [
+      "RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LightClock.actual_chart_initial_root",
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    [
+      "RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.LeadingLHSection.actual_clean_oriented_center_initial_roots",
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    ]
+  ],
+  "audit_receipt_sha256": "796f2df484e9f55a8a9c3ef79c1e7d0307e386d4ffd46d829223a98cd88cba97",
+  "audit_sha256": "c21132d4e6057b324cf481c9ba43307d482d6c2b858afe9460f7f8e2170f0f5e",
+  "before_audit_sha256": "a5866d5e9659ef33721b98a403fe5cecb2a87f02182b05807956c6842c3f822c",
+  "compile_order_sha256": "e6c0be66c8e3bd6ada71dd853e45a4f56e97af829c5a6075a054fd9edc004e93",
+  "compile_sources": 6,
+  "engine_sha256": "e865abe8edd30f2473d809005e8dd66eb2fa8039fcc8fe06d11f72d8bb89119a",
+  "foundation_parent": {
+    "artifact_index_sha256": "1d84744f85ea220d4fc1c0c2f1963c2a6e7cc489d3e07ee5e43dba1d2b425fcc",
+    "lock_sha256": "07c7d5fcde9dce18900bede4ab95b77741a3670446c778c873fc407fe43d4a34",
+    "manifest_sha256": "a3d3dcdf055c828a558acc5e1e8e2b64e0aa575afe2283c86a65589839a6eacf",
+    "packet": "sdirk-eight-clean-opening-actual-valuation-foundation-native",
+    "publication_revision": "e252f1c85277e86fd047a3080b253ed7a4838492",
+    "replay_sha256": "b23e8f4ebe3f9edf9ad53f09ad9713c46784b360a818955867ade1eddc0b2b6d",
+    "result_sha256": "7b9b5d8c3860aabc9b6b017de9ab2cb0438fc06d476e3856b66a6cfb2bd7f1ca"
+  },
+  "lean_executable_sha256": "db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97afa546e20c00",
+  "new_artifacts": 30,
+  "new_sha256": "6dd54539a6e8751ef5ab652e90cb7370fa5309887d970ab0ec773c4aadafae5a",
+  "project_closure_sources_including_audit": 1669,
+  "proof_group_ledger_sha256": {
+    "actual-center-initial-v1-out": "323e0b1694aea8bfcc1aab015b83465818dde3e86afe09206ab1bd3c7283575b",
+    "actual-center-ratio-v2-out": "52de96688b15ea9acf2bf56941a5fc223032f419da73fd9ddf2e378db0e2a0a2",
+    "initial-form-v1-out": "deaac5f3d835ec7adc74f28b8d5e15156e9de2d5ad1130a6dd8dea08a4670c96",
+    "weighted-center-v2-out": "a7791e3d9efa2903dad4820affa9a0d4d6fd7e84e9307fcdf9443e2392f2359b"
+  },
+  "rejected_attempts_sha256": "c91ff4da62fa8111e56f893f4793d4d17c4882810dac9cfd8578a62db6fee896",
+  "result_artifacts": 8345,
+  "result_sha256": "21953299f6d72753ba7ced1573ac4b3751f105f2be4adee6f5d79bda8b4bfd1a",
+  "scope": "Actual clean opening conditional nonintegral diagonal: integral first blowup coordinate and exact residue initial polynomial root in the chosen valuation place. No gamma-integrality or stage-exclusion claim.",
+  "stock_direct_names": [
+    "Init",
+    "Mathlib.Algebra.Algebra.Bilinear",
+    "Mathlib.Algebra.BigOperators.Fin",
+    "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+    "Mathlib.Algebra.BigOperators.Intervals",
+    "Mathlib.Algebra.BigOperators.Ring.Finset",
+    "Mathlib.Algebra.CharZero.Defs",
+    "Mathlib.Algebra.Field.Basic",
+    "Mathlib.Algebra.Field.Defs",
+    "Mathlib.Algebra.Field.Rat",
+    "Mathlib.Algebra.Field.ZMod",
+    "Mathlib.Algebra.GroupWithZero.Basic",
+    "Mathlib.Algebra.GroupWithZero.Divisibility",
+    "Mathlib.Algebra.GroupWithZero.Units.Basic",
+    "Mathlib.Algebra.Order.BigOperators.Group.Finset",
+    "Mathlib.Algebra.Order.Field.Basic",
+    "Mathlib.Algebra.Polynomial.BigOperators",
+    "Mathlib.Algebra.Polynomial.Coeff",
+    "Mathlib.Algebra.Polynomial.Degree.Operations",
+    "Mathlib.Algebra.Polynomial.Degree.Support",
+    "Mathlib.Algebra.Polynomial.Div",
+    "Mathlib.Algebra.Polynomial.Eval.Coeff",
+    "Mathlib.Algebra.Polynomial.Eval.Defs",
+    "Mathlib.Algebra.Polynomial.Eval.Degree",
+    "Mathlib.Algebra.Polynomial.Monic",
+    "Mathlib.Algebra.Polynomial.Reverse",
+    "Mathlib.Algebra.Polynomial.Roots",
+    "Mathlib.Algebra.Ring.Basic",
+    "Mathlib.Algebra.Ring.Divisibility.Basic",
+    "Mathlib.Algebra.Ring.Int.Defs",
+    "Mathlib.Basic.Real.Basic",
+    "Mathlib.Data.Fin.Tuple.Basic",
+    "Mathlib.Data.Fin.VecNotation",
+    "Mathlib.Data.Finset.Card",
+    "Mathlib.Data.Finset.Sort",
+    "Mathlib.Data.Fintype.Card",
+    "Mathlib.Data.Fintype.Fin",
+    "Mathlib.Data.Int.Basic",
+    "Mathlib.Data.Int.Cast.Basic",
+    "Mathlib.Data.List.GetD",
+    "Mathlib.Data.List.OfFn",
+    "Mathlib.Data.Matrix.Mul",
+    "Mathlib.Data.Nat.Factorial.Basic",
+    "Mathlib.Data.Nat.Find",
+    "Mathlib.Data.PNat.Basic",
+    "Mathlib.Data.ZMod.Basic",
+    "Mathlib.LinearAlgebra.Dimension.Constructions",
+    "Mathlib.LinearAlgebra.Dual.Lemmas",
+    "Mathlib.LinearAlgebra.FiniteDimensional.Lemmas",
+    "Mathlib.LinearAlgebra.Finsupp.LinearCombination",
+    "Mathlib.LinearAlgebra.Matrix.Block",
+    "Mathlib.LinearAlgebra.Matrix.ToLin",
+    "Mathlib.Logic.Relation",
+    "Mathlib.NumberTheory.Zsqrtd.Basic",
+    "Mathlib.RingTheory.AdjoinRoot",
+    "Mathlib.RingTheory.Ideal.Quotient.Basic",
+    "Mathlib.RingTheory.Ideal.Quotient.Operations",
+    "Mathlib.RingTheory.LocalRing.ResidueField.Basic",
+    "Mathlib.RingTheory.Polynomial.Resultant.Basic",
+    "Mathlib.RingTheory.Valuation.LocalSubring",
+    "Mathlib.Tactic.FieldSimp",
+    "Mathlib.Tactic.FinCases",
+    "Mathlib.Tactic.IntervalCases",
+    "Mathlib.Tactic.LinearCombination",
+    "Mathlib.Tactic.NormNum",
+    "Mathlib.Tactic.NormNum.Prime",
+    "Mathlib.Tactic.Ring"
+  ],
+  "stock_families": 67,
+  "stock_module_names": [
+    "Init",
+    "Mathlib.Algebra.Algebra.Bilinear",
+    "Mathlib.Algebra.BigOperators.Fin",
+    "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+    "Mathlib.Algebra.BigOperators.Intervals",
+    "Mathlib.Algebra.BigOperators.Ring.Finset",
+    "Mathlib.Algebra.CharZero.Defs",
+    "Mathlib.Algebra.Field.Basic",
+    "Mathlib.Algebra.Field.Defs",
+    "Mathlib.Algebra.Field.Rat",
+    "Mathlib.Algebra.Field.ZMod",
+    "Mathlib.Algebra.GroupWithZero.Basic",
+    "Mathlib.Algebra.GroupWithZero.Divisibility",
+    "Mathlib.Algebra.GroupWithZero.Units.Basic",
+    "Mathlib.Algebra.Order.BigOperators.Group.Finset",
+    "Mathlib.Algebra.Order.Field.Basic",
+    "Mathlib.Algebra.Polynomial.BigOperators",
+    "Mathlib.Algebra.Polynomial.Coeff",
+    "Mathlib.Algebra.Polynomial.Degree.Operations",
+    "Mathlib.Algebra.Polynomial.Degree.Support",
+    "Mathlib.Algebra.Polynomial.Div",
+    "Mathlib.Algebra.Polynomial.Eval.Coeff",
+    "Mathlib.Algebra.Polynomial.Eval.Defs",
+    "Mathlib.Algebra.Polynomial.Eval.Degree",
+    "Mathlib.Algebra.Polynomial.Monic",
+    "Mathlib.Algebra.Polynomial.Reverse",
+    "Mathlib.Algebra.Polynomial.Roots",
+    "Mathlib.Algebra.Ring.Basic",
+    "Mathlib.Algebra.Ring.Divisibility.Basic",
+    "Mathlib.Algebra.Ring.Int.Defs",
+    "Mathlib.Basic.Real.Basic",
+    "Mathlib.Data.Fin.Tuple.Basic",
+    "Mathlib.Data.Fin.VecNotation",
+    "Mathlib.Data.Finset.Card",
+    "Mathlib.Data.Finset.Sort",
+    "Mathlib.Data.Fintype.Card",
+    "Mathlib.Data.Fintype.Fin",
+    "Mathlib.Data.Int.Basic",
+    "Mathlib.Data.Int.Cast.Basic",
+    "Mathlib.Data.List.GetD",
+    "Mathlib.Data.List.OfFn",
+    "Mathlib.Data.Matrix.Mul",
+    "Mathlib.Data.Nat.Factorial.Basic",
+    "Mathlib.Data.Nat.Find",
+    "Mathlib.Data.PNat.Basic",
+    "Mathlib.Data.ZMod.Basic",
+    "Mathlib.LinearAlgebra.Dimension.Constructions",
+    "Mathlib.LinearAlgebra.Dual.Lemmas",
+    "Mathlib.LinearAlgebra.FiniteDimensional.Lemmas",
+    "Mathlib.LinearAlgebra.Finsupp.LinearCombination",
+    "Mathlib.LinearAlgebra.Matrix.Block",
+    "Mathlib.LinearAlgebra.Matrix.ToLin",
+    "Mathlib.Logic.Relation",
+    "Mathlib.NumberTheory.Zsqrtd.Basic",
+    "Mathlib.RingTheory.AdjoinRoot",
+    "Mathlib.RingTheory.Ideal.Quotient.Basic",
+    "Mathlib.RingTheory.Ideal.Quotient.Operations",
+    "Mathlib.RingTheory.LocalRing.ResidueField.Basic",
+    "Mathlib.RingTheory.Polynomial.Resultant.Basic",
+    "Mathlib.RingTheory.Valuation.LocalSubring",
+    "Mathlib.Tactic.FieldSimp",
+    "Mathlib.Tactic.FinCases",
+    "Mathlib.Tactic.IntervalCases",
+    "Mathlib.Tactic.LinearCombination",
+    "Mathlib.Tactic.NormNum",
+    "Mathlib.Tactic.NormNum.Prime",
+    "Mathlib.Tactic.Ring"
+  ],
+  "stock_required_olean_pins": {
+    "Mathlib.Algebra.Polynomial.Coeff": "b5d8d7b8cdcbdc4b51e0b34b5270204f536fe159b9f457763a28bc9a2dba4514",
+    "Mathlib.Algebra.Polynomial.Eval.Coeff": "677a40ae269b6862d51a14fe9ad555e9f2942521c10258c4fe81661c58b2d7f0",
+    "Mathlib.Data.Int.Basic": "c73c046c9ce8265360e20489e382332886fd9aeee68a25cfb769b31ff842f924",
+    "Mathlib.Data.List.GetD": "a06912cf5a0177a58af0e9bba164cccfef0bc66a1ea76d7afe743fa3f09a2d60",
+    "Mathlib.NumberTheory.Zsqrtd.Basic": "c2bd12c5412bdbe3b5f07797dadd53f91dd0efd4a446dceea8bef3f7b239a912",
+    "Mathlib.Tactic.Ring": "a8692039dfd1a85e1a1f422f0f9d6ec69ccc4ba24e829b034f94c2e435e815f4"
+  },
+  "stock_sha256": "332f7c54a73eb28f28f6d9dcd3358dfa052afab70ffe11fe1162c28c6cd917a5"
+}

@@ -1,0 +1,3 @@
+Effective edge exponent, 48 odd size reductions, beta means and reused square/mixed grades checked.
+Exact lattice identity and both construction exponent scales checked.
+General two-singleton cubic moment K1 is strictly positive (symbolic factor and positive coefficients).

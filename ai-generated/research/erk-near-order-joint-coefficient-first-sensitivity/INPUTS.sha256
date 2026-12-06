@@ -1,0 +1,11 @@
+6309aec3207b8ab5390143cf278a049660b67d45e789362d43efb85ded8423a0  ../erk-near-order-absolute-output-path/SHA256SUMS
+ea18c874f5930df722cb20b370f83ea0548bc11a79bc757ac806c1d8b303b5b7  ../erk-near-order-relative-derivative-conditioning/SHA256SUMS
+e2659f764e129171fbde8bab2dbf737cbe8c95f54193795cc2edfedc6b30a362  ../erk-near-order-first-derivative-sharp/SHA256SUMS
+48b564f7ccd38caa24d5565a8f5a7d5aee90197c9d7011f72c2fb1204458701c  ../erk-near-order-first-derivative-sharp-order7/SHA256SUMS
+8b241901d784c267a98e5b2c1f1dbb05a9487007cf8081cc9ab03e2b2c2a398a  ../erk-near-order-first-derivative-sharp-orders8-20/SHA256SUMS
+324d9d58d16acb26ddb5dc9beb49381e70906fc0e91e207dcbda6ee2a40fe5e1  ../erk-near-order-eight-sharp-half/SHA256SUMS
+29fcf148642bc44c8c97547f507f5ab2a758bbd3c3b192f4630f358706cabb70  ../erk-near-order-contiguous-clock-sharp-even/SHA256SUMS
+6100a68e84ce5d0a2e816349d7d944750d7f3d6695f78b7c392a8394982c9c11  ../erk-near-order-odd-contiguous-two-nonendpoints/SHA256SUMS
+67c4c811524975a5b2986705dc6997880df85ec689a49268cdcfde34d9914f06  ../erk-near-order-odd-swapped-one-nonendpoint/SHA256SUMS
+4d5fae02b6f5e8bbc5efddf95378f02b298b0447b11a0b98392f616233b6493f  ../erk-near-order-balanced-hermite-confluent/extensions/SHA256SUMS
+04abd669e5de9bbb5c3219cdf203b9efbcd8462a4333c31f7aa33e95bd69e0a2  ../erk-near-order-sharp-all-orders/README.md

@@ -1,0 +1,10 @@
+Upper k=8: all four tails certified (1,1,4,1 cells); 4782 compact cells, depth 25.
+Upper k=9: all four tails certified (1,1,4,1 cells); 5477 compact cells, depth 28.
+Upper k=10: all four tails certified (1,1,4,1 cells); 6532 compact cells, depth 28.
+Upper k=11: all four tails certified (1,1,4,1 cells); 7281 compact cells, depth 28.
+Upper k=12: all four tails certified (1,1,4,1 cells); 7985 compact cells, depth 28.
+Lower k=8: order 27, 91 low + 26 averaged exact moments; Schur guards; all probabilities >1/1000; full even/odd rank.
+Lower k=9: order 31, 120 low + 30 averaged exact moments; Schur guards; all probabilities >1/1000; full even/odd rank.
+Lower k=10: order 35, 153 low + 34 averaged exact moments; Schur guards; all probabilities >1/1000; full even/odd rank.
+Lower k=11: order 39, 190 low + 38 averaged exact moments; Schur guards; all probabilities >1/1000; full even/odd rank.
+Lower k=12: order 43, 231 low + 42 averaged exact moments; Schur guards; all probabilities >1/1000; full even/odd rank.

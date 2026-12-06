@@ -44,7 +44,7 @@ the degree of the outer derivative with respect to state variables in
 the nonautonomous RK specialization. If the range of a statistic has
 polynomial size and it is computable in polynomial time, repeated
 partition passes in statistic order still cost only o(a_n). This is a
-family of natural BV refinements, not a claim of independent canonical
+family of natural BV-based block rearrangements, not a claim of independent canonical
 sequence constructions or literature novelty.
 
 ## Replay

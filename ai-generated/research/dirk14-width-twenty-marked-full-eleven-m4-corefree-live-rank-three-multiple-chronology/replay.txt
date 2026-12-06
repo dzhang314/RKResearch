@@ -1,0 +1,17 @@
+dirk14-fifteen-live-noninvariant-two-pair-complete 5
+dirk14-fourteen-live-three-mask-zero-clean-complete 5
+dirk14-three-head-generic-uninterrupted-six-stop 5
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-four-complete 5
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-three-projected-visible-refund 4
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-three-silent-residual-closure 5
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-three-sole-residual-complete 5
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-three-zero-base-chronology 5
+dirk14-width-twenty-marked-full-eleven-m4-corefree-low-products-nine-zero-regular-singleton 4
+Verified 9 direct mathematical endpoint manifests and all entries.
+After live own-fifth copy: second zero-base root ideal is [1]
+Visible pre-fifth mixed pair, M=-3: no further extra by guarded resultant
+Two extras before fifth: s=5 fails fixed terminal profile
+Two extras before fifth: s=6 clean-root, early-role and late-visible gates exclude
+Two extras before fifth: s=7 clean-root, early-role and late-visible gates exclude
+Two extras before fifth: s=8 clean-root, early-role and late-visible gates exclude
+Two extras before fifth: s=9 clean-root, early-role and late-visible gates exclude

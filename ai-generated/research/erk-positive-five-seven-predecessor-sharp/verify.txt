@@ -1,0 +1,3 @@
+k=5: PASS, dual bidegree (5,4), 45 Bernstein leaves, depth 8, min 205768802657592743/10105972148142080000; both positive tails; 40 low and 16 averaged moment checks; all probabilities >1/100; full even and odd rank.
+k=6: PASS, dual bidegree (6,5), 46 Bernstein leaves, depth 8, min 23903520722740074347/733973388900433920000; both positive tails; 60 low and 20 averaged moment checks; all probabilities >1/100; full even and odd rank.
+k=7: PASS, dual bidegree (7,6), 46 Bernstein leaves, depth 8, min 24828868542785521811867989/745878349409065886841569280; both positive tails; 84 low and 24 averaged moment checks; all probabilities >1/100; full even and odd rank.

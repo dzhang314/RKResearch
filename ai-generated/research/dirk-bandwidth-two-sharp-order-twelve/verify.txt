@@ -1,0 +1,3 @@
+Variable-diagonal bandwidth-two exact coefficient recovery: 7273 unit singleton pivots, rows [grade,trees,pure,additional,remaining,unit factors] [[9,719,703,16,0,[1,2,4]],[10,1842,1754,88,0,[1,2,4,8]],[11,4766,4406,306,54,[1,2,4,5,8]]].
+Residual grade11: 54 exact integer equalities expressing (51840/forest factorial) by 53 actual monomial rows of diagonal degree at most1, denominator 1.
+Independent dual-number chronological controls: 668 exact evaluations of constant/first-diagonal tree polynomial layers on field and prime-square rings.

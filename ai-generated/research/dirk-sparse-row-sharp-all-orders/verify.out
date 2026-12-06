@@ -1,0 +1,7 @@
+PASS: weighted Hilbert two-Vandermonde factorization, sizes 1..14.
+PASS: k=1 offset-two moments, 11 monomials through E=6, exact constrained shifts and first kernel dimension 1 mod 1009.
+PASS: k=2 offset-two moments, 77 monomials through E=12, exact constrained shifts and first kernel dimension 1 mod 1009.
+PASS: k=3 offset-two moments, 627 monomials through E=20, exact constrained shifts and first kernel dimension 1 mod 1009.
+PASS: arbitrary-J homogeneous ordinary/weighted degree, 37 trees, 1189 nonleaf monomials.
+PASS: 4352 exact arbitrary-J self-stage and translation comparisons.
+PASS: 37 unit profile-minor columns; exact one-predecessor order-six witness, 280 disjoint path blocks / 735 stages, all 37 rooted conditions and paid denominators.

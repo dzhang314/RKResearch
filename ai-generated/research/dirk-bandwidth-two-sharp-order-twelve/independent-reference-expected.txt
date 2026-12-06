@@ -1,0 +1,1 @@
+{"trees":7813,"order12":4766,"residual":54,"terms":53,"coefficientChecks":2862,"memoStates":40118,"errors":[]}

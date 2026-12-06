@@ -1,0 +1,246 @@
+\documentclass[11pt]{article}
+\usepackage[paperwidth=5.6in,paperheight=8.7in,margin=.46in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,bm}
+\usepackage{forest}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt}
+\setlength{\abovedisplayskip}{8pt}
+\setlength{\belowdisplayskip}{8pt}
+\allowdisplaybreaks[2]
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newcommand{\vPhi}{\bm{\mathrm{\Phi}}}
+\newcommand{\one}{\mathbf{1}}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\cvec}{\mathbf c}
+\newcommand{\bvec}{\mathbf b}
+\newcommand{\dvec}{\mathbf d}
+\newcommand{\wvec}{\mathbf w}
+\newcommand{\vvec}{\mathbf v}
+\forestset{rk tree/.style={for tree={grow'=north,l=10pt,s sep=0pt,inner sep=0pt,edge={line width=.75pt},minimum width=10pt}}}
+\newcommand{\tree}[1]{\vcenter{\hbox{\begin{forest} rk tree #1 \end{forest}}}}
+\begin{document}
+\begin{center}
+{\Large\bfseries The order barrier for sparse\\[2pt] explicit Runge--Kutta methods}
+\end{center}
+
+\begin{theorem}
+Let $k\ge0$. Among real explicit Runge--Kutta methods for which every row of $A$ has at most $k$ nonzero entries, the maximum attainable order is $(k+1)^2$.
+\end{theorem}
+
+The number of stages is unrestricted. The first ceilings are $1,4,9,16,25$ for $k=0,1,2,3,4$. Both the upper bound and attainment will be proved.
+
+A sparse row defines the moments of a $k$-point quadrature rule. The first algebraic relation among these moments determines the order barrier. We find that relation, then show no earlier relation obstructs existence.
+
+\section*{1. The obstruction}
+
+The obstruction uses only row sparsity, not explicitness.
+
+Put $\cvec=A\one$, and interpret powers of $\cvec$ componentwise. At stage $i$, the moments
+\begin{equation}
+ m_j\coloneqq (A\cvec^j)_i
+\end{equation}
+have the form $m_j=\sum_{a=1}^k w_a x_a^j$. Here the $x_a$ are the abscissae of stages used by the row, and the $w_a$ are its coefficients; zero coefficients can be included.
+
+The Hankel matrix $(m_{r+s})_{0\le r,s\le k}$ is a sum of at most $k$ rank-one matrices, so its determinant is zero.
+
+For $k=1$ this says
+\begin{equation}
+ \cvec\odot A\cvec^2=(A\cvec)^{\odot2}.
+\end{equation}
+The two corresponding trees are
+\[
+ \tree{[$\bullet$ [$\bullet$] [$\bullet$ [$\bullet$] [$\bullet$]]]} \qquad \tree{[$\bullet$ [$\bullet$ [$\bullet$]] [$\bullet$ [$\bullet$]]]} .
+\]
+Their weight vectors are equal by (2), but their factorials are $15$ and $20$. Order five would therefore require equal elementary weights to be $1/15$ and $1/20$, a contradiction.
+
+For general $k$, define
+\begin{equation}
+ d_i\coloneqq\det\bigl((A\cvec^{r+s})_i\bigr)_{r,s=0}^k.
+\end{equation}
+We have $\dvec=\mathbf0$.
+
+Each factor in a determinant term is the weight vector for the extension of a bush with $r+s$ leaves. Multiplying the factors corresponds to rooted sum. For every permutation $\pi$ of $0,\ldots,k$, the resulting tree has
+\[
+ 1+\sum_{r=0}^k(r+\pi(r)+1)=(k+1)^2+1
+\]
+vertices. Its forest factorial is $\prod_{r=0}^k(r+\pi(r)+1)$.
+If the tableau has order at least $(k+1)^2+1$, its order conditions therefore give
+\begin{equation}
+ \bvec^T\!\dvec=
+ \frac{1}{(k+1)^2+1}
+ \det\left(\frac{1}{r+s+1}\right)_{r,s=0}^k.
+ \label{eq:hilbert}
+\end{equation}
+The determinant is strictly positive: the matrix is the Gram matrix of $1,x,\ldots,x^k$ in $L^2([0,1])$. But $\dvec=\mathbf0$. This proves the upper bound.
+
+\section*{2. What must be proved for existence?}
+
+For a rooted tree $t$, let $|t|$ denote its order. Its forest factorial and exact-flow polynomial stage weight are
+\begin{equation}
+ F_t\coloneqq\frac{t!}{|t|},\qquad \phi_t(x)\coloneqq\frac{x^{|t|-1}}{F_t}.
+ \label{eq:flow}
+\end{equation}
+It satisfies the extension rule by integration from $0$ to $x$ and the rooted-sum rule by multiplication. Moreover
+\[
+ \int_0^1 \phi_t(x)\,dx=\frac{1}{t!}.
+\]
+
+Fix an order budget $p$. Index a finite-dimensional vector space by the rooted trees of order at most $p$. For each stage $i$ of any finite $k$-sparse explicit tableau, consider the column
+\begin{equation}
+ \wvec_i\coloneqq \bigl(\vPhi_t(A)_i\bigr)_{|t|\le p}.
+\end{equation}
+Define the subspace
+\begin{equation} V\coloneqq\operatorname{span}\{\wvec_i:\text{all such stages}\}.\end{equation}
+
+If the exact-flow profile
+\begin{equation}
+ \vvec(x)\coloneqq(\phi_t(x))_{|t|\le p}
+ \label{eq:profile}
+\end{equation}
+belongs to $V$ for every $x$, then its integral belongs to $V$. Hence the desired elementary weights $(1/t!)_{|t|\le p}$ are a finite linear combination of actual stage profiles.
+
+Take disjoint copies of the tableaux realizing those profiles, and assign their designated stages output weights equal to the coefficients of this linear combination. Every row remains $k$-sparse and explicit, and all order conditions through $p$ hold.
+
+This reduces existence to the following statement:
+\begin{quote}
+Every linear relation satisfied by all $k$-sparse explicit stage profiles of trees with at most $p$ vertices is satisfied by the exact-flow profile.
+\end{quote}
+Indeed, over a field a vector belongs to a subspace exactly when every linear functional vanishing on that subspace also vanishes on the vector.
+
+We will prove this statement for $p\le(k+1)^2$. The key is a fact about $k$-point moment sequences.
+
+\section*{3. The first moment relation}
+
+Give a formal variable $U_j$ weight $j+1$. The weighted degree of a product is the sum of the weights of its factors.
+
+\begin{lemma}
+\label{lem:moment}
+A polynomial in the $U_j$ of weighted degree less than $(k+1)^2$ is identically zero if it vanishes under the substitution
+\begin{equation}
+ U_j=\sum_{a=1}^k w_a x_a^j
+ \label{eq:moments}
+\end{equation}
+for all real $w_a,x_a$.
+\end{lemma}
+
+The determinant in Section 1 shows that the degree threshold in this lemma cannot be increased.
+
+\begin{proof}
+It suffices to consider a homogeneous polynomial $G$ of ordinary degree $r$ in the moments: scaling all $w_a$ separates the homogeneous parts. The case $r=0$ is immediate.
+
+Temporarily use $r$ nodes rather than $k$, and extract a coefficient:
+\begin{equation}
+ f(y_1,\ldots,y_r)\coloneqq
+ [w_1\cdots w_r]\,
+ G\left(\sum_{i=1}^r w_i y_i^j\right).
+ \label{eq:polar}
+\end{equation}
+In the argument of $G$, the expression replaces each $U_j$.
+
+This is a symmetric polynomial. The construction is injective: a monomial $U_{j_1}\cdots U_{j_r}$ contributes exactly the permutations of the exponent multiset $(j_1,\ldots,j_r)$, with positive integer multiplicities, and different moment monomials give disjoint multisets. If $G\ne0$, then $f\ne0$.
+
+If $g$ is the weighted degree of $G$, we also have
+\[
+ \deg f\le g-r .
+\]
+
+Under a substitution that identifies some of the $y_i$, the corresponding amplitudes are added. Thus the hypothesis implies that $f$ vanishes whenever its arguments are grouped into at most $k$ distinct variables. If $r\le k$, this already implies $f=0$.
+
+Suppose $r>k$. On every such grouping the first partial derivatives of $f$ vanish as well: differentiating with respect to a group variable gives the sum of the partial derivatives within that group, and symmetry makes the summands equal.
+
+Now group the arguments into $k+1$ variables. The restricted polynomial vanishes together with its first derivatives whenever two of these variables are identified. It is therefore divisible by
+\[
+ \prod_{1\le i<j\le k+1}(y_i-y_j)^2.
+\]
+This product has degree $k(k+1)$. If $g<(k+1)^2$, then
+\[
+ \deg f\le g-r<k(k+1).
+\]
+Consequently the restriction to $k+1$ variables is zero. Repeat with $k+2$ variables and so on until all $r$ arguments are independent. Every successive squared Vandermonde product has even higher degree. Thus $f=0$, and injectivity of \eqref{eq:polar} gives $G=0$.
+\end{proof}
+
+\section*{4. From the moment lemma to stage profiles}
+
+\begin{lemma}
+\label{lem:relations}
+For $g<(k+1)^2$, any linear combination of tree weight vectors of grade at most $g$ which vanishes at every stage of every $k$-sparse explicit tableau vanishes on the exact-flow profile \eqref{eq:flow}.
+\end{lemma}
+
+Here the grade of a tree means its number of edges, $|t|-1$. This is the useful grading because rooted sum adds grades.
+
+\begin{proof}
+Induct on $g$. The grade-zero assertion is immediate because the only tree is $\bullet$, with weight one.
+
+Suppose that the assertion is known through grade $g-1$. Take any $k$ feasible predecessor stage profiles, in disjoint copies of explicit tableaux, and append one new stage using arbitrary coefficients $w_1,\ldots,w_k$ on them.
+
+A tree with children $u_1,\ldots,u_m$ at its root has weight at the new stage
+\[
+ \prod_{j=1}^m
+ \left(\sum_{a=1}^k w_a\vPhi_{u_j}(A)_a\right),
+\]
+where the subscript $a$ denotes the chosen predecessor stage. By hypothesis the given linear relation vanishes at this new stage.
+
+Expand the products. In any one predecessor slot, every product of tree weights is a single rooted sum of trees. Its grade is at most $g-1$, because an edge from the new root has been removed.
+
+Fix the coefficients and all other predecessor slots. The induction hypothesis allows replacement of that arbitrary predecessor profile by the exact-flow profile at any $x_a$. Repeat independently in all the slots. The original relation still vanishes.
+
+After these replacements, the factor from a child $u$ becomes
+\[
+ \frac{1}{F_u}\sum_{a=1}^k w_a x_a^{|u|-1}.
+\]
+Thus the original relation is now a polynomial in the formal moments $U_j$ of \eqref{eq:moments}, with $U_j$ of weight $j+1$. The weighted degree is at most $g$: each child's factor has weight $|u|$, and the sum of these orders is the grade of the whole tree.
+
+It vanishes for all $w_a,x_a$. Lemma~\ref{lem:moment} implies that this polynomial in the moments is identically zero. We may therefore substitute
+\[
+ U_j=\frac{x^{j+1}}{j+1}.
+\]
+A child factor becomes $x^{|u|}/u!$. Taking their product gives exactly $\phi_t(x)$, by \eqref{eq:flow}. The assumed relation therefore holds on the whole exact-flow profile. This completes the induction.
+\end{proof}
+
+Apply Lemma~\ref{lem:relations} with $g=p-1$. Section 2 then supplies a tableau of order at least $p$ whenever $p\le(k+1)^2$. Taking $p=(k+1)^2$ and using the obstruction proves Theorem 1.
+
+\section*{5. Arbitrary commutative rings}
+
+The same proof establishes a stronger statement.
+
+\begin{theorem}
+Let $R$ be a nonzero commutative unital ring. Interpret order using $t!\,\bvec^T\!\vPhi_t(A)=1$ for all trees of order through $p$. There exists a $k$-sparse explicit tableau of exact ordinary order $p\ge1$ over $R$ if and only if
+\[
+ p\le(k+1)^2,\qquad p!\in R^\times.
+\]
+In fact an attaining tableau can be chosen over $\Z[1/p!]$.
+\end{theorem}
+
+The chain order condition forces $p!$ to be a unit. For necessity, the determinant obstruction is unchanged: a matrix factoring through $R^k$ has zero determinant by square padding. The Cauchy formula for the Hilbert determinant in \eqref{eq:hilbert} shows it is a unit when the required factorial is a unit. All numerator differences and denominators are units, since they are products of integers at most the assumed order.
+
+For sufficiency we record precisely the two changes needed to the real proof.
+
+\textbf{Moment lemma.} Work over $S=\Z[1/p!]$. Lemma~\ref{lem:moment} is valid even for polynomials with coefficients in an arbitrary $S$-module, provided $g!$ is a unit. The coefficient multiplicities and the group sizes used in the proof are units. Polynomial identities from evaluations follow from interpolation on $0,\ldots,g$, whose Vandermonde determinant is a unit.
+
+The simultaneous squared-divisibility assertion does not require a domain. Suppose some pair-square factors have already been divided out, writing $h=Pq$. On the next hyperplane $L=0$, the previous product $P$ specializes to a product of nonzero variable differences. Multiplication by each is injective on module polynomials, since it is monic up to sign in one variable. Thus $h|_{L=0}=0$ implies $q|_{L=0}=0$. Divide $q$ by $L$ and use the vanishing first partial derivative to divide once more. Repeat for every pair. This proves the same degree bound without field assumptions.
+
+\textbf{Realization lemma.} Use the finite free module indexed by trees of grade at most $g$, and let $V$ be the submodule spanned by feasible stage profiles. In its quotient by $V$, the universal linear combination with coefficients the images of the coordinate basis vectors vanishes on every feasible profile. Lemma~\ref{lem:relations}, whose proof is valid for module coefficients, implies
+\[
+ (\phi_t(x))_{|t|-1\le g}=0\quad\text{modulo }V
+\]
+as a polynomial in $x$. Consequently each vector
+\[
+ \left(\frac{v_{|t|-1}}{F_t}\right)_{|t|-1\le g}
+\]
+belongs to $V$, for any prescribed scalars $v_0,\ldots,v_g$. This follows by applying the linear map $x^j\mapsto v_j$ coefficientwise.
+
+At the ceiling choose $g=p-1$ and $v_j=1/(j+1)$. Below the ceiling choose $g=p$, the same moments through $p-1$, and $v_p=0$. The latter choice satisfies every order-$p$ condition but fails the next bush condition with factorial-scaled residual $-1$. Importantly, we never divide by $p+1$.
+
+Taking the finite linear combination defining membership in $V$ gives the tableau over $S$. Specialization to $R$ preserves its order and sparsity. The failure at the next order is preserved as well. The case $k=0$ is just the one-stage forward Euler tableau.
+
+\bigskip
+\hrule
+\smallskip
+\small
+\textit{Proof status.} This is a written mathematical proof, independently reviewed and backed by exact arithmetic checks. Lean formalization is pending. Reproducible research record: \href{https://github.com/dzhang314/RKResearch/tree/0300ebf3/ai-generated/research/erk-sparse-row-sharp-all-orders}{sharp all-order sparse-row theorem}.
+
+\end{document}

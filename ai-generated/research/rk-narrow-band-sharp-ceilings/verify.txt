@@ -1,0 +1,4 @@
+Bandwidth-two full graded unit minors: 486 selected columns through grade8, rows [grade,trees,pivot factors] [[0,1,[1]],[1,1,[1]],[2,2,[1]],[3,4,[1]],[4,9,[1,2]],[5,20,[1,2]],[6,48,[1,2]],[7,115,[1,2]],[8,286,[1,2]]].
+Grade-nine boundary: 719 trees, three exact determinant identities; free coordinates [353,354,355] with diagonal −1; 712 unit singleton pivots, factors [1,2,4]; final coordinates [143,161,288,297], unit minor determinant -1.
+Chronological polynomial controls: 2784 direct last-stage tree evaluations, 170 exact fixed-diagonal leading-polynomial identities, 270 actual offdiagonal determinant checks.
+Column/path unrolling controls: 126 explicit/common/variable-diagonal tableaux, 91538 copied-stage tree-vector checks, 4662 exact elementary weights, 42 width-one path cases.

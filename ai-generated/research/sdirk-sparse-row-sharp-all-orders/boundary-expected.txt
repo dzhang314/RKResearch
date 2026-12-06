@@ -1,0 +1,2 @@
+Boundary moment kernel: 78 exact field/prime-square bidegree ranks, 1310 columns tested, 8 one-dimensional kernel blocks, 8 squared-Vandermonde extraction checks (k=1..4; selected k4).
+Common-diagonal determinant: 32 exact endpoint-Hilbert identities, 528 rational moment rows, 288 fraction-free affine determinant evaluations.

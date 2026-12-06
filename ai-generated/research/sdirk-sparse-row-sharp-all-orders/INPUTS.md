@@ -1,0 +1,9 @@
+# Scope, dependency and audit
+
+This extends the independently audited mathematical packet `erk-sparse-row-sharp-all-orders`, combined SHA256SUMS manifest 35691f11d05ab540fd5a69b836e42b462afc4c14aa9aa031a26831dac701d9fc, especially its module-valued diagonal and moment arguments. The endpoint inverse formula and fixed-diagonal boundary characterization are proved directly. No external data, compiler or analytic ODE assumptions enter.
+
+Independent mathematical audit 2026-12-06 UTC: §§1–5 PASS. The denominator-paid endpoint Hilbert inverse calculation, polynomial rank-one determinant and mixed grade budgets, forced common diagonal and next unit contradiction, exact boundary module kernel (including the k=0 case), predecessor grade induction with self diagonal, quotient module boundary moment iff, and exact-order specialization guards were all checked. The native plan is source architecture, not a compiled result.
+
+The exact standalone boundary replay verifies all sampled bidegree ranks at the first weight for k=1..4 over a field and its prime-square ring, the squared-Vandermonde coefficient extraction, the endpoint Hilbert identity through n=32, and direct fraction-free rank-one determinant evaluations. The witness replay constructs eight actual strict SDIRK tableaux with coefficients in the required factorial localization by integral column elimination and exact rational verification, including the first nontrivial ceiling k=1/order5 with common diagonal 1/5. It also checks all next-grade failures and paid-ring specializations, including those with the next factorial not a unit. These tableaux are illustrative constructive checks, not claims of minimum stages or useful numerical conditioning. The all-order proof is independent of the finite replay.
+
+Run `sh reproduce.sh`; exact outputs use Node.js only, integer/rational and bounded modular arithmetic, no network or external packages.

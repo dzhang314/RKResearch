@@ -1,0 +1,6 @@
+Quadratic marker projection: exact. Leading coefficient is coprime to the fixed quintic.
+Midpoint polynomial 314*r^2-121*r+15: discriminant -4199; no real candidate.
+Four other interior donor nodes: Sturm-isolated, two distinct real pole candidates each.
+24 possible other-Gaussian clean reads fail the necessary finite-pole equation, without dividing by the linear coefficient.
+The 15 resonant-Gaussian and five other-Gaussian aligned profiles each fix both noncatalogue abscissae; all differences tested are units at the common place.
+In 120 independent first-fixed moment checks exactly the donor survives. The single-class midpoint would have cubic 25/256, different from its aligned value.

@@ -1,0 +1,4 @@
+All 20 assignments have five distinct nonzero labels with unit interpolation denominators.
+Both four-by-five matrices have nonzero maximal minors in each assignment (40 rank-four certificates).
+The common kernel for the two Gaussian-mean-zero fifth-grade values can have dimension at most one.
+Ordered common-place cofactor fingerprint: 57f87776a416dc0a9a2fcedb92ab5729c34e04ffabafc11561d0bec48134d9cd

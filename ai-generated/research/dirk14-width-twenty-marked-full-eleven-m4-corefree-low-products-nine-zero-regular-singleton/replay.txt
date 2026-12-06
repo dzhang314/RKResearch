@@ -1,0 +1,10 @@
+dirk14-m4-cubic-hiding 5
+dirk14-width-twenty-marked-c2-fourteen-live-two-clean-five-before 7
+dirk14-width-twenty-marked-c2-thirteen-live-two-clean-missing-mask-complete 7
+dirk14-width-twenty-marked-full-eleven-m3-corefree-nonc2-complete 4
+dirk14-width-twenty-marked-full-eleven-m3-corefree-two-mask-literal-rank-two-complete 4
+dirk14-width-twenty-marked-full-eleven-m3-corefree-zero-pool-complete 5
+dirk14-width-twenty-marked-live-q-label-cap 7
+dirk14-width-twenty-marked-rank-six-zero-pool-projection 7
+dirk14-width-twenty-terminal-one-cubic-normalization 7
+Verified 9 direct mathematical endpoint manifests and all entries.

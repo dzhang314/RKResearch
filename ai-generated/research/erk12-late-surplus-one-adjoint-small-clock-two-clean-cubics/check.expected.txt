@@ -1,0 +1,3 @@
+Over QQ neither 2t/5 nor 4t/5 can be the compulsory half clock; 4t/5 cannot be fixed.
+The two possible aligned outer Gaussian roots force e=t or e=4t/5, with the midpoint of opposite derivative sign.
+At a dirty target sharing e, the two values of the original Y0 differ by (w+4)H/5.

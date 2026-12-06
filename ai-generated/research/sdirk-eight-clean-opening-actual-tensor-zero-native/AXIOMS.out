@@ -1,0 +1,25 @@
+'RKResearch.Certified.Graded.DepthNine.RegularClock.KroneckerSource.original_value' depends on axioms: [propext,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.KroneckerSource.integralGuard_field' depends on axioms: [propext,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.KroneckerSource.scaledC_value' depends on axioms: [propext,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.KroneckerSource.integral_fits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.KroneckerSource.coefficients_triangle' does not depend on any axioms
+'RKResearch.Certified.Graded.DepthNine.RegularClock.KroneckerSource.scaled_fits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.KroneckerSource.all_of_slices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.SymmetricSource.slice_certificates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.RegularClock.SymmetricSource.full_clock_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.actual_clean_archive_tensor_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,4 @@
+Initial six original evaluations have rank 6 (four-node interpolation and the second resonance value).
+Early clean Y0 polynomial = X^2(2X-5)/12; unavailable second column at fifth clean differs by Delta*X*(X-2)/4.
+The true integration commutator is zero there and nonzero at the sixth clean: two independent columns in a one-dimensional kernel.
+Solitary M=14 is impossible without any donor-cardinality assumption. All M>=14 in this chart are excluded.

@@ -1,0 +1,2 @@
+360 one-fixed pole profiles and 60 two-fixed affine profiles, including every candidate conjugate.
+All 2520 two-early and 2520 three-early true chronological matrices have independently checked inverse products.

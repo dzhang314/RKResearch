@@ -1,0 +1,3 @@
+JS BigInt exact rational replay (V8 and Node compatible).
+Python 3.12.16; gmpy2 2.3.2, MPFR 4.2.2, GMP 6.3.0; python-flint 0.9.0.
+No exponent clipping; binary round-to-nearest-even.

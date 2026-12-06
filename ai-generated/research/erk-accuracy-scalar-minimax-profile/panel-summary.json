@@ -1,0 +1,292 @@
+{
+ "entries": 68,
+ "globalIntervalsResolved": 68,
+ "interiorWitnesses": {
+  "Butcher 5": 1.1605262756347656,
+  "Butcher7": 1.1052741937344983,
+  "Cash-Karp 5": 1.0014654120818567,
+  "ERK11-signed25": 1.000004754753246,
+  "Fehlberg 8": 1.0036616442935622,
+  "Higham-Hall 5": 1.3580787222264177,
+  "Ono12": 1.025794100396115,
+  "Stepanov10": 1.0317986377102808,
+  "TanYam7": 1.0120779672586595,
+  "TanYam7-embedded": 1.040161779847557,
+  "Tsitouras9-embedded": 1.0927059730764432
+ },
+ "literalDuplicates": [
+  [
+   "HeHuangQD4",
+   "RK4"
+  ]
+ ],
+ "literalRepresentations": 67,
+ "maxRelativeWidth": 9.785963384146505e-08,
+ "maxSplits": 90,
+ "orders": {
+  "10": {
+   "constructionTags": 6,
+   "entries": 7,
+   "literalRepresentations": 7,
+   "maxScalarFullL1Ratio": [
+    0.9425334151121858,
+    0.9425334151121902
+   ],
+   "medianGroupedFullL1Ratio": [
+    0.10752812483620952,
+    0.10752812483620953
+   ],
+   "medianScalarFullL1Ratio": [
+    0.07164156558294463,
+    0.07164156558294507
+   ],
+   "minScalarFullL1Ratio": [
+    0.021657074292840743,
+    0.021657074716190414
+   ],
+   "profileCount": 42,
+   "treeCount": 1842
+  },
+  "11": {
+   "constructionTags": 3,
+   "entries": 4,
+   "literalRepresentations": 4,
+   "maxScalarFullL1Ratio": [
+    0.07605245237165537,
+    0.07605245237165599
+   ],
+   "medianGroupedFullL1Ratio": [
+    0.08136585573233876,
+    0.08136585573233877
+   ],
+   "medianScalarFullL1Ratio": [
+    0.05274900665988314,
+    0.05274900914959593
+   ],
+   "minScalarFullL1Ratio": [
+    0.044375064523195624,
+    0.04437506452319603
+   ],
+   "profileCount": 56,
+   "treeCount": 4766
+  },
+  "12": {
+   "constructionTags": 4,
+   "entries": 4,
+   "literalRepresentations": 4,
+   "maxScalarFullL1Ratio": [
+    0.9639454007902222,
+    0.96394540079023
+   ],
+   "medianGroupedFullL1Ratio": [
+    0.15480073689290172,
+    0.15480073689290175
+   ],
+   "medianScalarFullL1Ratio": [
+    0.0996576821659928,
+    0.09965768301784844
+   ],
+   "minScalarFullL1Ratio": [
+    0.05120168545980058,
+    0.05120168545980105
+   ],
+   "profileCount": 77,
+   "treeCount": 12486
+  },
+  "2": {
+   "constructionTags": 2,
+   "entries": 2,
+   "literalRepresentations": 2,
+   "maxScalarFullL1Ratio": [
+    0.9999999999999999,
+    1.0000000000000002
+   ],
+   "medianGroupedFullL1Ratio": [
+    1.0,
+    1.0
+   ],
+   "medianScalarFullL1Ratio": [
+    0.9999999999999999,
+    1.0
+   ],
+   "minScalarFullL1Ratio": [
+    0.9999999999999999,
+    1.0
+   ],
+   "profileCount": 2,
+   "treeCount": 2
+  },
+  "3": {
+   "constructionTags": 1,
+   "entries": 1,
+   "literalRepresentations": 1,
+   "maxScalarFullL1Ratio": [
+    0.9999999999999999,
+    1.0000000000000002
+   ],
+   "medianGroupedFullL1Ratio": [
+    1.0,
+    1.0
+   ],
+   "medianScalarFullL1Ratio": [
+    0.9999999999999999,
+    1.0000000000000002
+   ],
+   "minScalarFullL1Ratio": [
+    0.9999999999999999,
+    1.0000000000000002
+   ],
+   "profileCount": 3,
+   "treeCount": 4
+  },
+  "4": {
+   "constructionTags": 2,
+   "entries": 3,
+   "literalRepresentations": 2,
+   "maxScalarFullL1Ratio": [
+    0.7954545454545453,
+    0.7954545454545465
+   ],
+   "medianGroupedFullL1Ratio": [
+    0.7904477947794779,
+    0.790447794779478
+   ],
+   "medianScalarFullL1Ratio": [
+    0.7393114311431142,
+    0.7393114311431148
+   ],
+   "minScalarFullL1Ratio": [
+    0.6831683168316831,
+    0.6831683168316832
+   ],
+   "profileCount": 5,
+   "treeCount": 9
+  },
+  "5": {
+   "constructionTags": 11,
+   "entries": 12,
+   "literalRepresentations": 12,
+   "maxScalarFullL1Ratio": [
+    0.9689119170984455,
+    0.9689119170984458
+   ],
+   "medianGroupedFullL1Ratio": [
+    0.7341743210585135,
+    0.7341743210585137
+   ],
+   "medianScalarFullL1Ratio": [
+    0.6349682340773654,
+    0.6349682340773659
+   ],
+   "minScalarFullL1Ratio": [
+    0.1145955446660831,
+    0.11459554676002279
+   ],
+   "profileCount": 7,
+   "treeCount": 20
+  },
+  "6": {
+   "constructionTags": 13,
+   "entries": 15,
+   "literalRepresentations": 15,
+   "maxScalarFullL1Ratio": [
+    0.8912810521188504,
+    0.8912810521188522
+   ],
+   "medianGroupedFullL1Ratio": [
+    0.47579124557217695,
+    0.475791245572177
+   ],
+   "medianScalarFullL1Ratio": [
+    0.36074150167230956,
+    0.3607415016723102
+   ],
+   "minScalarFullL1Ratio": [
+    0.16733200749052796,
+    0.16733200749052834
+   ],
+   "profileCount": 11,
+   "treeCount": 48
+  },
+  "7": {
+   "constructionTags": 7,
+   "entries": 7,
+   "literalRepresentations": 7,
+   "maxScalarFullL1Ratio": [
+    0.7952981004325745,
+    0.7952981004325772
+   ],
+   "medianGroupedFullL1Ratio": [
+    0.2951831703160774,
+    0.29518317031607744
+   ],
+   "medianScalarFullL1Ratio": [
+    0.22790763968072972,
+    0.2279076396807302
+   ],
+   "minScalarFullL1Ratio": [
+    0.13230996449109134,
+    0.13230996449109161
+   ],
+   "profileCount": 15,
+   "treeCount": 115
+  },
+  "8": {
+   "constructionTags": 10,
+   "entries": 11,
+   "literalRepresentations": 11,
+   "maxScalarFullL1Ratio": [
+    0.8821658541278687,
+    0.8821658541278716
+   ],
+   "medianGroupedFullL1Ratio": [
+    0.19273964896679377,
+    0.1927396489667938
+   ],
+   "medianScalarFullL1Ratio": [
+    0.13062657264704214,
+    0.1306265726470426
+   ],
+   "minScalarFullL1Ratio": [
+    0.06573472443229815,
+    0.06573472887444974
+   ],
+   "profileCount": 22,
+   "treeCount": 286
+  },
+  "9": {
+   "constructionTags": 2,
+   "entries": 2,
+   "literalRepresentations": 2,
+   "maxScalarFullL1Ratio": [
+    0.1060189685470369,
+    0.10601896854703732
+   ],
+   "medianGroupedFullL1Ratio": [
+    0.14179181066303587,
+    0.1417918106630359
+   ],
+   "medianScalarFullL1Ratio": [
+    0.07154154085339501,
+    0.07154154085339531
+   ],
+   "minScalarFullL1Ratio": [
+    0.03706411315975312,
+    0.03706411315975329
+   ],
+   "profileCount": 30,
+   "treeCount": 719
+  }
+ },
+ "proofClasses": {
+  "exact independent formal scalar recurrence and rational all-tree grouping": 34,
+  "exact independent integral algebra scalar recurrence and algebraic all-tree grouping": 20,
+  "exact integral algebra scalar recurrence, independent all-tree interval check": 8,
+  "independent formal scalar and all-tree interval enclosures from certified isolated-root tableau": 2,
+  "two independent interval recurrences from the exact algebraic tableau (large denominator)": 4
+ },
+ "signAlignmentEntries": {
+  "compatible": 11,
+  "incompatible": 57
+ }
+}

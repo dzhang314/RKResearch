@@ -1,0 +1,1622 @@
+{
+ "atlas": {
+  "5": {
+   "domains": 10,
+   "formulaPairs": 65,
+   "methods": 12,
+   "models": 37,
+   "pedigreePairs": 55,
+   "pedigrees": 11,
+   "scores": {
+    "conventionalL1": {
+     "cellComparisons": 2405,
+     "dropPedigreeRank": [
+      0.8373399470899471,
+      0.8987208994708995
+     ],
+     "dropPedigreeSkill": [
+      0.5549554804776906,
+      0.7971361928098232
+     ],
+     "finiteFormulaGroups": 2405,
+     "formulaGroups": 2405,
+     "rank": 0.8669145021645022,
+     "skill": 0.7523874679338283
+    },
+    "conventionalL2": {
+     "cellComparisons": 2405,
+     "dropPedigreeRank": [
+      0.8441177248677249,
+      0.9054986772486773
+     ],
+     "dropPedigreeSkill": [
+      0.6942166709474351,
+      0.8552506499333319
+     ],
+     "finiteFormulaGroups": 2405,
+     "formulaGroups": 2405,
+     "rank": 0.8724599567099567,
+     "skill": 0.8275300281471255
+    },
+    "groupedL1": {
+     "cellComparisons": 2405,
+     "dropPedigreeRank": [
+      0.8732738095238095,
+      0.9182208994708995
+     ],
+     "dropPedigreeSkill": [
+      0.6891614534341686,
+      0.8354780511278328
+     ],
+     "finiteFormulaGroups": 2405,
+     "formulaGroups": 2405,
+     "rank": 0.8963149350649351,
+     "skill": 0.8089982163275838
+    },
+    "relativeLinf": {
+     "cellComparisons": 2405,
+     "dropPedigreeRank": [
+      0.899723544973545,
+      0.9274537037037037
+     ],
+     "dropPedigreeSkill": [
+      0.777735946888178,
+      0.8898597634871033
+     ],
+     "finiteFormulaGroups": 2405,
+     "formulaGroups": 2405,
+     "rank": 0.9179556277056277,
+     "skill": 0.8753232114379996
+    },
+    "scalarMinimax": {
+     "cellComparisons": 2405,
+     "dropPedigreeRank": [
+      0.8699933862433862,
+      0.9125277777777778
+     ],
+     "dropPedigreeSkill": [
+      0.619588115695072,
+      0.784086033927156
+     ],
+     "finiteFormulaGroups": 2405,
+     "formulaGroups": 2405,
+     "rank": 0.8936309523809524,
+     "skill": 0.7578862258043194
+    },
+    "vertex": {
+     "cellComparisons": 2405,
+     "dropPedigreeRank": [
+      0.8660119047619048,
+      0.9085462962962962
+     ],
+     "dropPedigreeSkill": [
+      0.5972777310713566,
+      0.7713529088267369
+     ],
+     "finiteFormulaGroups": 2405,
+     "formulaGroups": 2405,
+     "rank": 0.8903733766233766,
+     "skill": 0.7444856651218458
+    }
+   }
+  },
+  "6": {
+   "domains": 10,
+   "formulaPairs": 15,
+   "methods": 6,
+   "models": 37,
+   "pedigreePairs": 15,
+   "pedigrees": 6,
+   "scores": {
+    "conventionalL1": {
+     "cellComparisons": 554,
+     "dropPedigreeRank": [
+      0.4722063492063492,
+      0.7443452380952381
+     ],
+     "dropPedigreeSkill": [
+      0.2797399089973137,
+      0.5829239698132666
+     ],
+     "finiteFormulaGroups": 554,
+     "formulaGroups": 554,
+     "rank": 0.6169087301587302,
+     "skill": 0.45373485771469513
+    },
+    "conventionalL2": {
+     "cellComparisons": 554,
+     "dropPedigreeRank": [
+      0.7319206349206349,
+      0.8766626984126984
+     ],
+     "dropPedigreeSkill": [
+      0.4088723542606236,
+      0.6224418383962578
+     ],
+     "finiteFormulaGroups": 554,
+     "formulaGroups": 554,
+     "rank": 0.7953769841269841,
+     "skill": 0.5281946532237609
+    },
+    "groupedL1": {
+     "cellComparisons": 554,
+     "dropPedigreeRank": [
+      0.7808690476190476,
+      0.8766626984126984
+     ],
+     "dropPedigreeSkill": [
+      0.5675338312257057,
+      0.6673212226988774
+     ],
+     "finiteFormulaGroups": 554,
+     "formulaGroups": 554,
+     "rank": 0.8279761904761904,
+     "skill": 0.6126860170461712
+    },
+    "relativeLinf": {
+     "cellComparisons": 554,
+     "dropPedigreeRank": [
+      0.7992599206349207,
+      0.893922619047619
+     ],
+     "dropPedigreeSkill": [
+      0.6160830456521552,
+      0.7689388065161202
+     ],
+     "finiteFormulaGroups": 554,
+     "formulaGroups": 554,
+     "rank": 0.8347460317460318,
+     "skill": 0.7056997885466274
+    },
+    "scalarMinimax": {
+     "cellComparisons": 554,
+     "dropPedigreeRank": [
+      0.7319206349206349,
+      0.8766626984126984
+     ],
+     "dropPedigreeSkill": [
+      0.5315858989600504,
+      0.6822520805053812
+     ],
+     "finiteFormulaGroups": 554,
+     "formulaGroups": 554,
+     "rank": 0.7953769841269841,
+     "skill": 0.5997794084581866
+    },
+    "vertex": {
+     "cellComparisons": 554,
+     "dropPedigreeRank": [
+      0.7319206349206349,
+      0.8766626984126984
+     ],
+     "dropPedigreeSkill": [
+      0.53158589896005,
+      0.682252080505381
+     ],
+     "finiteFormulaGroups": 554,
+     "formulaGroups": 554,
+     "rank": 0.7953769841269841,
+     "skill": 0.5997794084581862
+    }
+   }
+  },
+  "7": {
+   "domains": 10,
+   "formulaPairs": 6,
+   "methods": 4,
+   "models": 37,
+   "pedigreePairs": 6,
+   "pedigrees": 4,
+   "scores": {
+    "conventionalL1": {
+     "cellComparisons": 222,
+     "dropPedigreeRank": [
+      0.5429761904761905,
+      0.920515873015873
+     ],
+     "dropPedigreeSkill": [
+      0.06345446423136447,
+      0.5507632948871607
+     ],
+     "finiteFormulaGroups": 222,
+     "formulaGroups": 222,
+     "rank": 0.7324404761904761,
+     "skill": 0.3261208871768174
+    },
+    "conventionalL2": {
+     "cellComparisons": 222,
+     "dropPedigreeRank": [
+      0.7662698412698412,
+      0.9388888888888889
+     ],
+     "dropPedigreeSkill": [
+      0.0931179268122142,
+      0.5922296388040064
+     ],
+     "finiteFormulaGroups": 222,
+     "formulaGroups": 222,
+     "rank": 0.8518849206349206,
+     "skill": 0.41349322532299104
+    },
+    "groupedL1": {
+     "cellComparisons": 222,
+     "dropPedigreeRank": [
+      0.7662698412698412,
+      0.9388888888888889
+     ],
+     "dropPedigreeSkill": [
+      -0.09148943736690263,
+      0.739259844145208
+     ],
+     "finiteFormulaGroups": 222,
+     "formulaGroups": 222,
+     "rank": 0.8518849206349206,
+     "skill": 0.5281208200119354
+    },
+    "relativeLinf": {
+     "cellComparisons": 222,
+     "dropPedigreeRank": [
+      0.7636507936507937,
+      0.9388888888888889
+     ],
+     "dropPedigreeSkill": [
+      0.027826159314352505,
+      0.7436315938490669
+     ],
+     "finiteFormulaGroups": 222,
+     "formulaGroups": 222,
+     "rank": 0.8505753968253968,
+     "skill": 0.5608094433867973
+    },
+    "scalarMinimax": {
+     "cellComparisons": 222,
+     "dropPedigreeRank": [
+      0.7662698412698412,
+      0.9388888888888889
+     ],
+     "dropPedigreeSkill": [
+      -0.15651314622988322,
+      0.736207220043711
+     ],
+     "finiteFormulaGroups": 222,
+     "formulaGroups": 222,
+     "rank": 0.8518849206349206,
+     "skill": 0.5056129730012101
+    },
+    "vertex": {
+     "cellComparisons": 222,
+     "dropPedigreeRank": [
+      0.7662698412698412,
+      0.9388888888888889
+     ],
+     "dropPedigreeSkill": [
+      -0.15651314622988322,
+      0.7362072200437111
+     ],
+     "finiteFormulaGroups": 222,
+     "formulaGroups": 222,
+     "rank": 0.8518849206349206,
+     "skill": 0.5056129730012102
+    }
+   }
+  },
+  "8": {
+   "domains": 10,
+   "formulaPairs": 6,
+   "methods": 4,
+   "models": 37,
+   "pedigreePairs": 6,
+   "pedigrees": 4,
+   "scores": {
+    "conventionalL1": {
+     "cellComparisons": 222,
+     "dropPedigreeRank": [
+      0.2436111111111111,
+      0.47158730158730156
+     ],
+     "dropPedigreeSkill": [
+      -1.9499724503259768,
+      -0.3911528982821335
+     ],
+     "finiteFormulaGroups": 222,
+     "formulaGroups": 222,
+     "rank": 0.33438492063492065,
+     "skill": -1.4715263665341247
+    },
+    "conventionalL2": {
+     "cellComparisons": 222,
+     "dropPedigreeRank": [
+      0.2436111111111111,
+      0.47158730158730156
+     ],
+     "dropPedigreeSkill": [
+      -1.040529379249925,
+      -0.3758147890869503
+     ],
+     "finiteFormulaGroups": 222,
+     "formulaGroups": 222,
+     "rank": 0.33438492063492065,
+     "skill": -0.7438360535172466
+    },
+    "groupedL1": {
+     "cellComparisons": 222,
+     "dropPedigreeRank": [
+      0.563015873015873,
+      0.7563888888888889
+     ],
+     "dropPedigreeSkill": [
+      -0.06315768190334325,
+      0.2684611619360223
+     ],
+     "finiteFormulaGroups": 222,
+     "formulaGroups": 222,
+     "rank": 0.6829166666666666,
+     "skill": 0.1384554536741559
+    },
+    "relativeLinf": {
+     "cellComparisons": 222,
+     "dropPedigreeRank": [
+      0.563015873015873,
+      0.7563888888888889
+     ],
+     "dropPedigreeSkill": [
+      -0.3278837233830376,
+      0.25035644095232656
+     ],
+     "finiteFormulaGroups": 222,
+     "formulaGroups": 222,
+     "rank": 0.6829166666666666,
+     "skill": 0.10955860823117625
+    },
+    "scalarMinimax": {
+     "cellComparisons": 222,
+     "dropPedigreeRank": [
+      0.47158730158730156,
+      0.7461904761904762
+     ],
+     "dropPedigreeSkill": [
+      -0.28358384533677117,
+      0.24523351208968291
+     ],
+     "finiteFormulaGroups": 222,
+     "formulaGroups": 222,
+     "rank": 0.6372023809523809,
+     "skill": 0.09629873044086046
+    },
+    "vertex": {
+     "cellComparisons": 222,
+     "dropPedigreeRank": [
+      0.47158730158730156,
+      0.7461904761904762
+     ],
+     "dropPedigreeSkill": [
+      -0.2830295566267709,
+      0.2463647955146968
+     ],
+     "finiteFormulaGroups": 222,
+     "formulaGroups": 222,
+     "rank": 0.6372023809523809,
+     "skill": 0.0967806826159171
+    }
+   }
+  }
+ },
+ "atlasCaseIDs": [
+  "allen-cahn-periodic",
+  "arrhenius-stirred-tank",
+  "binary-tray-transport",
+  "brockett-double-bracket",
+  "brusselator",
+  "cahn-hilliard-periodic",
+  "cart-pole",
+  "continuous-newton",
+  "coupled-modal-beam",
+  "coupled-radiative-thermal-sensors",
+  "cubic-nls-periodic",
+  "driven-optical-bloch",
+  "fene-p-homogeneous-shear",
+  "fput-beta-fixed",
+  "gray-scott-periodic",
+  "kdv-periodic",
+  "kerr-driven-cavity",
+  "landau-lifshitz-single-spin",
+  "lane-emden3-mass",
+  "mathieu-parametric",
+  "matrix-riccati",
+  "oscillator-parameter-sensitivity",
+  "ou-second-moment",
+  "phase-coupled-ring",
+  "point-vortex-plane",
+  "ramsey-optimal-growth",
+  "rayleigh-gradient-sphere",
+  "resonant-three-wave-envelope",
+  "rosenbrock-gradient",
+  "separate-field-dc-machine",
+  "shockley-rlc-branch",
+  "sine-gordon-periodic",
+  "spherical-pendulum-extrinsic",
+  "su-boyd-candes",
+  "thermal-nos\u00e9-hoover",
+  "toda-open-four",
+  "two-interacting-gravity-tanks"
+ ],
+ "detestAutonomous": {
+  "5": {
+   "domains": 3,
+   "formulaPairs": 65,
+   "methods": 12,
+   "models": 3,
+   "pedigreePairs": 55,
+   "pedigrees": 11,
+   "scores": {
+    "conventionalL1": {
+     "cellComparisons": 195,
+     "dropPedigreeRank": [
+      0.837037037037037,
+      0.9222222222222223
+     ],
+     "dropPedigreeSkill": [
+      0.36135434656314724,
+      0.8164872699670553
+     ],
+     "finiteFormulaGroups": 195,
+     "formulaGroups": 195,
+     "rank": 0.8636363636363636,
+     "skill": 0.5936107361825355
+    },
+    "conventionalL2": {
+     "cellComparisons": 195,
+     "dropPedigreeRank": [
+      0.8481481481481481,
+      0.9333333333333333
+     ],
+     "dropPedigreeSkill": [
+      0.4992800802024028,
+      0.8810488378126584
+     ],
+     "finiteFormulaGroups": 195,
+     "formulaGroups": 195,
+     "rank": 0.8727272727272728,
+     "skill": 0.6816607829246644
+    },
+    "groupedL1": {
+     "cellComparisons": 195,
+     "dropPedigreeRank": [
+      0.9037037037037037,
+      0.9518518518518518
+     ],
+     "dropPedigreeSkill": [
+      0.631757413113157,
+      0.8583518214925012
+     ],
+     "finiteFormulaGroups": 195,
+     "formulaGroups": 195,
+     "rank": 0.9181818181818182,
+     "skill": 0.753688859678102
+    },
+    "relativeLinf": {
+     "cellComparisons": 195,
+     "dropPedigreeRank": [
+      0.9666666666666667,
+      0.9888888888888889
+     ],
+     "dropPedigreeSkill": [
+      0.7293220202198389,
+      0.9444733925447563
+     ],
+     "finiteFormulaGroups": 195,
+     "formulaGroups": 195,
+     "rank": 0.9727272727272728,
+     "skill": 0.8249502385187659
+    },
+    "scalarMinimax": {
+     "cellComparisons": 195,
+     "dropPedigreeRank": [
+      0.9148148148148149,
+      0.9444444444444445
+     ],
+     "dropPedigreeSkill": [
+      0.6257612617810707,
+      0.8190174287224528
+     ],
+     "finiteFormulaGroups": 195,
+     "formulaGroups": 195,
+     "rank": 0.9303030303030303,
+     "skill": 0.7387980840181911
+    },
+    "vertex": {
+     "cellComparisons": 195,
+     "dropPedigreeRank": [
+      0.9037037037037038,
+      0.9444444444444445
+     ],
+     "dropPedigreeSkill": [
+      0.6045732301232469,
+      0.8034396275125699
+     ],
+     "finiteFormulaGroups": 195,
+     "formulaGroups": 195,
+     "rank": 0.9212121212121213,
+     "skill": 0.7241457830442195
+    }
+   }
+  },
+  "6": {
+   "domains": 3,
+   "formulaPairs": 15,
+   "methods": 6,
+   "models": 3,
+   "pedigreePairs": 15,
+   "pedigrees": 6,
+   "scores": {
+    "conventionalL1": {
+     "cellComparisons": 36,
+     "dropPedigreeRank": [
+      0.26666666666666666,
+      0.6555555555555556
+     ],
+     "dropPedigreeSkill": [
+      -0.060353976496483774,
+      0.30246903234116285
+     ],
+     "finiteFormulaGroups": 36,
+     "formulaGroups": 36,
+     "rank": 0.5444444444444444,
+     "skill": 0.18086979862302244
+    },
+    "conventionalL2": {
+     "cellComparisons": 36,
+     "dropPedigreeRank": [
+      0.5444444444444444,
+      0.7999999999999999
+     ],
+     "dropPedigreeSkill": [
+      -0.03661452854513958,
+      0.3317945868928851
+     ],
+     "finiteFormulaGroups": 36,
+     "formulaGroups": 36,
+     "rank": 0.6777777777777778,
+     "skill": 0.19163002863598733
+    },
+    "groupedL1": {
+     "cellComparisons": 36,
+     "dropPedigreeRank": [
+      0.6111111111111112,
+      0.8666666666666667
+     ],
+     "dropPedigreeSkill": [
+      0.1324110892762843,
+      0.42286995828184304
+     ],
+     "finiteFormulaGroups": 36,
+     "formulaGroups": 36,
+     "rank": 0.7222222222222222,
+     "skill": 0.2834563166658747
+    },
+    "relativeLinf": {
+     "cellComparisons": 36,
+     "dropPedigreeRank": [
+      0.7888888888888889,
+      0.9666666666666667
+     ],
+     "dropPedigreeSkill": [
+      0.4028662112339656,
+      0.6454223760965228
+     ],
+     "finiteFormulaGroups": 36,
+     "formulaGroups": 36,
+     "rank": 0.8555555555555556,
+     "skill": 0.5390275585241903
+    },
+    "scalarMinimax": {
+     "cellComparisons": 36,
+     "dropPedigreeRank": [
+      0.5444444444444444,
+      0.7999999999999999
+     ],
+     "dropPedigreeSkill": [
+      0.09217634940087294,
+      0.41633020600794646
+     ],
+     "finiteFormulaGroups": 36,
+     "formulaGroups": 36,
+     "rank": 0.6777777777777778,
+     "skill": 0.268652345627872
+    },
+    "vertex": {
+     "cellComparisons": 36,
+     "dropPedigreeRank": [
+      0.5444444444444444,
+      0.7999999999999999
+     ],
+     "dropPedigreeSkill": [
+      0.09217634940087249,
+      0.4163302060079461
+     ],
+     "finiteFormulaGroups": 36,
+     "formulaGroups": 36,
+     "rank": 0.6777777777777778,
+     "skill": 0.26865234562787155
+    }
+   }
+  },
+  "7": {
+   "domains": 3,
+   "formulaPairs": 6,
+   "methods": 4,
+   "models": 3,
+   "pedigreePairs": 6,
+   "pedigrees": 4,
+   "scores": {
+    "conventionalL1": {
+     "cellComparisons": 18,
+     "dropPedigreeRank": [
+      0.3333333333333333,
+      1.0
+     ],
+     "dropPedigreeSkill": [
+      -1.0852548120872956,
+      0.5508527644587374
+     ],
+     "finiteFormulaGroups": 18,
+     "formulaGroups": 18,
+     "rank": 0.611111111111111,
+     "skill": 0.08741869448859219
+    },
+    "conventionalL2": {
+     "cellComparisons": 18,
+     "dropPedigreeRank": [
+      0.5555555555555556,
+      1.0
+     ],
+     "dropPedigreeSkill": [
+      -0.9717020160593106,
+      0.5831678012216165
+     ],
+     "finiteFormulaGroups": 18,
+     "formulaGroups": 18,
+     "rank": 0.7777777777777778,
+     "skill": 0.20347520938775
+    },
+    "groupedL1": {
+     "cellComparisons": 18,
+     "dropPedigreeRank": [
+      0.5555555555555556,
+      1.0
+     ],
+     "dropPedigreeSkill": [
+      -1.472383419923688,
+      0.818956379362504
+     ],
+     "finiteFormulaGroups": 18,
+     "formulaGroups": 18,
+     "rank": 0.7777777777777778,
+     "skill": 0.3750646059423486
+    },
+    "relativeLinf": {
+     "cellComparisons": 18,
+     "dropPedigreeRank": [
+      0.8888888888888888,
+      1.0
+     ],
+     "dropPedigreeSkill": [
+      0.7431711837950895,
+      0.9298886395265533
+     ],
+     "finiteFormulaGroups": 18,
+     "formulaGroups": 18,
+     "rank": 0.9444444444444444,
+     "skill": 0.8962418124774736
+    },
+    "scalarMinimax": {
+     "cellComparisons": 18,
+     "dropPedigreeRank": [
+      0.5555555555555556,
+      1.0
+     ],
+     "dropPedigreeSkill": [
+      -1.5019040846036167,
+      0.8647109406524677
+     ],
+     "finiteFormulaGroups": 18,
+     "formulaGroups": 18,
+     "rank": 0.7777777777777778,
+     "skill": 0.37856304729542256
+    },
+    "vertex": {
+     "cellComparisons": 18,
+     "dropPedigreeRank": [
+      0.5555555555555556,
+      1.0
+     ],
+     "dropPedigreeSkill": [
+      -1.5019040846036167,
+      0.8647109406524678
+     ],
+     "finiteFormulaGroups": 18,
+     "formulaGroups": 18,
+     "rank": 0.7777777777777778,
+     "skill": 0.37856304729542245
+    }
+   }
+  },
+  "8": {
+   "domains": 3,
+   "formulaPairs": 6,
+   "methods": 4,
+   "models": 3,
+   "pedigreePairs": 6,
+   "pedigrees": 4,
+   "scores": {
+    "conventionalL1": {
+     "cellComparisons": 18,
+     "dropPedigreeRank": [
+      0.0,
+      0.2222222222222222
+     ],
+     "dropPedigreeSkill": [
+      -3.426529525922641,
+      -1.682766543932873
+     ],
+     "finiteFormulaGroups": 18,
+     "formulaGroups": 18,
+     "rank": 0.1111111111111111,
+     "skill": -2.529431982949946
+    },
+    "conventionalL2": {
+     "cellComparisons": 18,
+     "dropPedigreeRank": [
+      0.0,
+      0.2222222222222222
+     ],
+     "dropPedigreeSkill": [
+      -2.037375679727908,
+      -0.9221859282226912
+     ],
+     "finiteFormulaGroups": 18,
+     "formulaGroups": 18,
+     "rank": 0.1111111111111111,
+     "skill": -1.4095152286609642
+    },
+    "groupedL1": {
+     "cellComparisons": 18,
+     "dropPedigreeRank": [
+      0.5555555555555556,
+      1.0
+     ],
+     "dropPedigreeSkill": [
+      -0.30970040482074324,
+      0.523828436464018
+     ],
+     "finiteFormulaGroups": 18,
+     "formulaGroups": 18,
+     "rank": 0.7777777777777778,
+     "skill": 0.23710486111088114
+    },
+    "relativeLinf": {
+     "cellComparisons": 18,
+     "dropPedigreeRank": [
+      0.5555555555555556,
+      1.0
+     ],
+     "dropPedigreeSkill": [
+      -0.13152391601159286,
+      0.9214275776659536
+     ],
+     "finiteFormulaGroups": 18,
+     "formulaGroups": 18,
+     "rank": 0.7777777777777778,
+     "skill": 0.598069228437691
+    },
+    "scalarMinimax": {
+     "cellComparisons": 18,
+     "dropPedigreeRank": [
+      0.2222222222222222,
+      0.8888888888888888
+     ],
+     "dropPedigreeSkill": [
+      -1.2558919884706556,
+      0.4255209487954521
+     ],
+     "finiteFormulaGroups": 18,
+     "formulaGroups": 18,
+     "rank": 0.611111111111111,
+     "skill": 0.10582115926724456
+    },
+    "vertex": {
+     "cellComparisons": 18,
+     "dropPedigreeRank": [
+      0.2222222222222222,
+      0.8888888888888888
+     ],
+     "dropPedigreeSkill": [
+      -1.2524886412058107,
+      0.4285315709566747
+     ],
+     "finiteFormulaGroups": 18,
+     "formulaGroups": 18,
+     "rank": 0.611111111111111,
+     "skill": 0.10741073916411659
+    }
+   }
+  }
+ },
+ "geoCaseIDs": [
+  "continuous-qr-nonnormal",
+  "lp-logarithmic-central-path",
+  "smooth-shallow-water-primitive",
+  "spd-affine-geodesic",
+  "stellar-vlasov-poisson-phase-grid"
+ ],
+ "geoDuplicateRowsCollapsed": 0,
+ "geometricPanel": {
+  "10": {
+   "domains": 5,
+   "formulaPairs": 20,
+   "methods": 7,
+   "models": 5,
+   "pedigreePairs": 15,
+   "pedigrees": 6,
+   "scores": {
+    "conventionalL1": {
+     "cellComparisons": 1800,
+     "dropPedigreeRank": [
+      0.7844444444444445,
+      0.9183333333333333
+     ],
+     "dropPedigreeSkill": [
+      0.5194451841069535,
+      0.8735970548600095
+     ],
+     "finiteFormulaGroups": 100,
+     "formulaGroups": 100,
+     "rank": 0.8562962962962963,
+     "skill": 0.7627005330861802
+    },
+    "conventionalL2": {
+     "cellComparisons": 1800,
+     "dropPedigreeRank": [
+      0.6944444444444444,
+      0.8816666666666667
+     ],
+     "dropPedigreeSkill": [
+      0.33015252352536795,
+      0.9002013377096029
+     ],
+     "finiteFormulaGroups": 100,
+     "formulaGroups": 100,
+     "rank": 0.7962962962962963,
+     "skill": 0.7345258082618583
+    },
+    "groupedL1": {
+     "cellComparisons": 1800,
+     "dropPedigreeRank": [
+      0.6944444444444444,
+      0.8816666666666667
+     ],
+     "dropPedigreeSkill": [
+      -0.1313415755105627,
+      0.8778836170327792
+     ],
+     "finiteFormulaGroups": 100,
+     "formulaGroups": 100,
+     "rank": 0.7962962962962963,
+     "skill": 0.5783994870702158
+    },
+    "relativeLinf": {
+     "cellComparisons": 1800,
+     "dropPedigreeRank": [
+      0.6688888888888889,
+      0.8816666666666667
+     ],
+     "dropPedigreeSkill": [
+      -0.025246442296622318,
+      0.8896468672888478
+     ],
+     "finiteFormulaGroups": 100,
+     "formulaGroups": 100,
+     "rank": 0.7792592592592592,
+     "skill": 0.6171266947908844
+    },
+    "scalarMinimax": {
+     "cellComparisons": 1800,
+     "dropPedigreeRank": [
+      0.6944444444444444,
+      0.8816666666666667
+     ],
+     "dropPedigreeSkill": [
+      -0.5989494700815436,
+      0.8036180914497582
+     ],
+     "finiteFormulaGroups": 100,
+     "formulaGroups": 100,
+     "rank": 0.7962962962962963,
+     "skill": 0.4151325447163726
+    },
+    "vertex": {
+     "cellComparisons": 1800,
+     "dropPedigreeRank": [
+      0.6444444444444445,
+      0.8316666666666667
+     ],
+     "dropPedigreeSkill": [
+      -0.6129159965057065,
+      0.7991530042519492
+     ],
+     "finiteFormulaGroups": 100,
+     "formulaGroups": 100,
+     "rank": 0.762962962962963,
+     "skill": 0.41013673418501106
+    }
+   }
+  },
+  "11": {
+   "domains": 5,
+   "formulaPairs": 5,
+   "methods": 4,
+   "models": 5,
+   "pedigreePairs": 3,
+   "pedigrees": 3,
+   "scores": {
+    "conventionalL1": {
+     "cellComparisons": 450,
+     "dropPedigreeRank": [
+      0.888888888888889,
+      1.0
+     ],
+     "dropPedigreeSkill": [
+      0.6449544508041469,
+      0.8251329690638471
+     ],
+     "finiteFormulaGroups": 25,
+     "formulaGroups": 25,
+     "rank": 0.9296296296296296,
+     "skill": 0.7613007408580883
+    },
+    "conventionalL2": {
+     "cellComparisons": 450,
+     "dropPedigreeRank": [
+      0.6111111111111112,
+      1.0
+     ],
+     "dropPedigreeSkill": [
+      0.5336246203839745,
+      0.8150723972090619
+     ],
+     "finiteFormulaGroups": 25,
+     "formulaGroups": 25,
+     "rank": 0.837037037037037,
+     "skill": 0.733985848269523
+    },
+    "groupedL1": {
+     "cellComparisons": 450,
+     "dropPedigreeRank": [
+      0.6111111111111112,
+      1.0
+     ],
+     "dropPedigreeSkill": [
+      0.6336271420287761,
+      0.8203077075710976
+     ],
+     "finiteFormulaGroups": 25,
+     "formulaGroups": 25,
+     "rank": 0.837037037037037,
+     "skill": 0.7536583655794871
+    },
+    "relativeLinf": {
+     "cellComparisons": 450,
+     "dropPedigreeRank": [
+      0.888888888888889,
+      1.0
+     ],
+     "dropPedigreeSkill": [
+      0.6710705517845494,
+      0.8618806488297882
+     ],
+     "finiteFormulaGroups": 25,
+     "formulaGroups": 25,
+     "rank": 0.9296296296296296,
+     "skill": 0.7495116884023402
+    },
+    "scalarMinimax": {
+     "cellComparisons": 450,
+     "dropPedigreeRank": [
+      0.6111111111111112,
+      1.0
+     ],
+     "dropPedigreeSkill": [
+      0.5104230564867152,
+      0.8214864272721601
+     ],
+     "finiteFormulaGroups": 25,
+     "formulaGroups": 25,
+     "rank": 0.837037037037037,
+     "skill": 0.7446212095237612
+    },
+    "vertex": {
+     "cellComparisons": 450,
+     "dropPedigreeRank": [
+      0.6111111111111112,
+      1.0
+     ],
+     "dropPedigreeSkill": [
+      0.5104230564867149,
+      0.8214863501622403
+     ],
+     "finiteFormulaGroups": 25,
+     "formulaGroups": 25,
+     "rank": 0.837037037037037,
+     "skill": 0.7446211794017645
+    }
+   }
+  },
+  "12": {
+   "domains": 5,
+   "formulaPairs": 6,
+   "methods": 4,
+   "models": 5,
+   "pedigreePairs": 6,
+   "pedigrees": 4,
+   "scores": {
+    "conventionalL1": {
+     "cellComparisons": 540,
+     "dropPedigreeRank": [
+      0.5111111111111111,
+      0.8555555555555556
+     ],
+     "dropPedigreeSkill": [
+      -0.17244741392362295,
+      0.7426661421646079
+     ],
+     "finiteFormulaGroups": 30,
+     "formulaGroups": 30,
+     "rank": 0.7092592592592593,
+     "skill": 0.5819835248167479
+    },
+    "conventionalL2": {
+     "cellComparisons": 540,
+     "dropPedigreeRank": [
+      0.5111111111111111,
+      0.8555555555555556
+     ],
+     "dropPedigreeSkill": [
+      -0.4899633022207657,
+      0.700087049907357
+     ],
+     "finiteFormulaGroups": 30,
+     "formulaGroups": 30,
+     "rank": 0.7092592592592593,
+     "skill": 0.5219436176156484
+    },
+    "groupedL1": {
+     "cellComparisons": 540,
+     "dropPedigreeRank": [
+      0.5111111111111111,
+      0.8555555555555556
+     ],
+     "dropPedigreeSkill": [
+      -1.3089399219519664,
+      0.626045452785086
+     ],
+     "finiteFormulaGroups": 30,
+     "formulaGroups": 30,
+     "rank": 0.7092592592592593,
+     "skill": 0.41856812618401373
+    },
+    "relativeLinf": {
+     "cellComparisons": 540,
+     "dropPedigreeRank": [
+      0.7185185185185186,
+      0.8629629629629629
+     ],
+     "dropPedigreeSkill": [
+      -0.178761803413362,
+      0.7548679579086224
+     ],
+     "finiteFormulaGroups": 30,
+     "formulaGroups": 30,
+     "rank": 0.812962962962963,
+     "skill": 0.5475021821626269
+    },
+    "scalarMinimax": {
+     "cellComparisons": 540,
+     "dropPedigreeRank": [
+      0.5111111111111111,
+      0.8555555555555556
+     ],
+     "dropPedigreeSkill": [
+      -1.6122645168172425,
+      0.5792180857245981
+     ],
+     "finiteFormulaGroups": 30,
+     "formulaGroups": 30,
+     "rank": 0.7092592592592593,
+     "skill": 0.3758099524862728
+    },
+    "vertex": {
+     "cellComparisons": 540,
+     "dropPedigreeRank": [
+      0.5111111111111111,
+      0.8555555555555556
+     ],
+     "dropPedigreeSkill": [
+      -1.6252334743441197,
+      0.5792180857245981
+     ],
+     "finiteFormulaGroups": 30,
+     "formulaGroups": 30,
+     "rank": 0.7092592592592593,
+     "skill": 0.3739176047084387
+    }
+   }
+  },
+  "5": {
+   "domains": 5,
+   "formulaPairs": 65,
+   "methods": 12,
+   "models": 5,
+   "pedigreePairs": 55,
+   "pedigrees": 11,
+   "scores": {
+    "conventionalL1": {
+     "cellComparisons": 5850,
+     "dropPedigreeRank": [
+      0.8753086419753087,
+      0.931358024691358
+     ],
+     "dropPedigreeSkill": [
+      0.6363666549439801,
+      0.822958579286495
+     ],
+     "finiteFormulaGroups": 325,
+     "formulaGroups": 325,
+     "rank": 0.897979797979798,
+     "skill": 0.7835692106415842
+    },
+    "conventionalL2": {
+     "cellComparisons": 5850,
+     "dropPedigreeRank": [
+      0.8864197530864197,
+      0.9424691358024692
+     ],
+     "dropPedigreeSkill": [
+      0.7657580036509433,
+      0.8752833921750187
+     ],
+     "finiteFormulaGroups": 325,
+     "formulaGroups": 325,
+     "rank": 0.9070707070707071,
+     "skill": 0.8580203643161852
+    },
+    "groupedL1": {
+     "cellComparisons": 5850,
+     "dropPedigreeRank": [
+      0.928641975308642,
+      0.9676543209876544
+     ],
+     "dropPedigreeSkill": [
+      0.7467018503413592,
+      0.8523741427273244
+     ],
+     "finiteFormulaGroups": 325,
+     "formulaGroups": 325,
+     "rank": 0.9416161616161616,
+     "skill": 0.8281785955203729
+    },
+    "relativeLinf": {
+     "cellComparisons": 5850,
+     "dropPedigreeRank": [
+      0.9834567901234568,
+      0.9940740740740741
+     ],
+     "dropPedigreeSkill": [
+      0.9435810049185739,
+      0.9690821791521043
+     ],
+     "finiteFormulaGroups": 325,
+     "formulaGroups": 325,
+     "rank": 0.9864646464646465,
+     "skill": 0.9633117533044638
+    },
+    "scalarMinimax": {
+     "cellComparisons": 5850,
+     "dropPedigreeRank": [
+      0.9207407407407407,
+      0.9535802469135802
+     ],
+     "dropPedigreeSkill": [
+      0.6600807981391628,
+      0.801244145527574
+     ],
+     "finiteFormulaGroups": 325,
+     "formulaGroups": 325,
+     "rank": 0.9351515151515152,
+     "skill": 0.7650476565033015
+    },
+    "vertex": {
+     "cellComparisons": 5850,
+     "dropPedigreeRank": [
+      0.9096296296296297,
+      0.9476543209876543
+     ],
+     "dropPedigreeSkill": [
+      0.6339375466122568,
+      0.7857736774554849
+     ],
+     "finiteFormulaGroups": 325,
+     "formulaGroups": 325,
+     "rank": 0.9260606060606061,
+     "skill": 0.7490201497432206
+    }
+   }
+  },
+  "6": {
+   "domains": 5,
+   "formulaPairs": 103,
+   "methods": 15,
+   "models": 5,
+   "pedigreePairs": 78,
+   "pedigrees": 13,
+   "scores": {
+    "conventionalL1": {
+     "cellComparisons": 9180,
+     "dropPedigreeRank": [
+      0.7166449440642989,
+      0.8004208754208754
+     ],
+     "dropPedigreeSkill": [
+      0.4308075810465941,
+      0.5650551971811106
+     ],
+     "finiteFormulaGroups": 510,
+     "formulaGroups": 510,
+     "rank": 0.7417417944815206,
+     "skill": 0.4808657675142387
+    },
+    "conventionalL2": {
+     "cellComparisons": 9180,
+     "dropPedigreeRank": [
+      0.7559954382535028,
+      0.798515206711928
+     ],
+     "dropPedigreeSkill": [
+      0.4508102854446474,
+      0.572741577191908
+     ],
+     "finiteFormulaGroups": 510,
+     "formulaGroups": 510,
+     "rank": 0.7762479022752995,
+     "skill": 0.49298997976208436
+    },
+    "groupedL1": {
+     "cellComparisons": 9180,
+     "dropPedigreeRank": [
+      0.8170875420875421,
+      0.8523134571521669
+     ],
+     "dropPedigreeSkill": [
+      0.5462801775692021,
+      0.6440224732248603
+     ],
+     "finiteFormulaGroups": 510,
+     "formulaGroups": 510,
+     "rank": 0.835300316122234,
+     "skill": 0.5809509067899914
+    },
+    "relativeLinf": {
+     "cellComparisons": 9180,
+     "dropPedigreeRank": [
+      0.8518532317712646,
+      0.87541811558205
+     ],
+     "dropPedigreeSkill": [
+      0.6703896811686767,
+      0.7113442084056941
+     ],
+     "finiteFormulaGroups": 510,
+     "formulaGroups": 510,
+     "rank": 0.8613374702415798,
+     "skill": 0.6934010127078027
+    },
+    "scalarMinimax": {
+     "cellComparisons": 9180,
+     "dropPedigreeRank": [
+      0.7544802867383512,
+      0.8100430534856764
+     ],
+     "dropPedigreeSkill": [
+      0.5137448842468881,
+      0.6299333660164017
+     ],
+     "finiteFormulaGroups": 510,
+     "formulaGroups": 510,
+     "rank": 0.7749658509932482,
+     "skill": 0.551436660807405
+    },
+    "vertex": {
+     "cellComparisons": 9180,
+     "dropPedigreeRank": [
+      0.7544802867383512,
+      0.8100430534856764
+     ],
+     "dropPedigreeSkill": [
+      0.5139942433231959,
+      0.630030437787041
+     ],
+     "finiteFormulaGroups": 510,
+     "formulaGroups": 510,
+     "rank": 0.7749658509932482,
+     "skill": 0.5516511292054638
+    }
+   }
+  },
+  "7": {
+   "domains": 5,
+   "formulaPairs": 21,
+   "methods": 7,
+   "models": 5,
+   "pedigreePairs": 21,
+   "pedigrees": 7,
+   "scores": {
+    "conventionalL1": {
+     "cellComparisons": 1890,
+     "dropPedigreeRank": [
+      0.6222222222222222,
+      0.802962962962963
+     ],
+     "dropPedigreeSkill": [
+      0.1836723233951324,
+      0.6714344989216492
+     ],
+     "finiteFormulaGroups": 105,
+     "formulaGroups": 105,
+     "rank": 0.7264550264550265,
+     "skill": 0.5965400206623186
+    },
+    "conventionalL2": {
+     "cellComparisons": 1890,
+     "dropPedigreeRank": [
+      0.8,
+      0.9288888888888889
+     ],
+     "dropPedigreeSkill": [
+      0.234499542024585,
+      0.7182154054489338
+     ],
+     "finiteFormulaGroups": 105,
+     "formulaGroups": 105,
+     "rank": 0.8534391534391534,
+     "skill": 0.6216921144658218
+    },
+    "groupedL1": {
+     "cellComparisons": 1890,
+     "dropPedigreeRank": [
+      0.6888888888888889,
+      0.8696296296296296
+     ],
+     "dropPedigreeSkill": [
+      0.26138756168876986,
+      0.7269178331470585
+     ],
+     "finiteFormulaGroups": 105,
+     "formulaGroups": 105,
+     "rank": 0.7740740740740741,
+     "skill": 0.6334486593463113
+    },
+    "relativeLinf": {
+     "cellComparisons": 1890,
+     "dropPedigreeRank": [
+      0.8488888888888889,
+      0.9777777777777777
+     ],
+     "dropPedigreeSkill": [
+      0.34521643663483026,
+      0.8863310569680325
+     ],
+     "finiteFormulaGroups": 105,
+     "formulaGroups": 105,
+     "rank": 0.8883597883597883,
+     "skill": 0.6809784651208469
+    },
+    "scalarMinimax": {
+     "cellComparisons": 1890,
+     "dropPedigreeRank": [
+      0.6888888888888889,
+      0.8696296296296296
+     ],
+     "dropPedigreeSkill": [
+      0.21893274899294046,
+      0.6881567487232775
+     ],
+     "finiteFormulaGroups": 105,
+     "formulaGroups": 105,
+     "rank": 0.7740740740740741,
+     "skill": 0.5855208861660461
+    },
+    "vertex": {
+     "cellComparisons": 1890,
+     "dropPedigreeRank": [
+      0.6888888888888889,
+      0.8696296296296296
+     ],
+     "dropPedigreeSkill": [
+      0.21752231202205774,
+      0.6823084785332645
+     ],
+     "finiteFormulaGroups": 105,
+     "formulaGroups": 105,
+     "rank": 0.7740740740740741,
+     "skill": 0.5789084527072691
+    }
+   }
+  },
+  "8": {
+   "domains": 5,
+   "formulaPairs": 53,
+   "methods": 11,
+   "models": 5,
+   "pedigreePairs": 36,
+   "pedigrees": 9,
+   "scores": {
+    "conventionalL1": {
+     "cellComparisons": 4752,
+     "dropPedigreeRank": [
+      0.6635361552028218,
+      0.7828373015873016
+     ],
+     "dropPedigreeSkill": [
+      0.13168026369939356,
+      0.6033600038917211
+     ],
+     "finiteFormulaGroups": 264,
+     "formulaGroups": 264,
+     "rank": 0.7164880952380952,
+     "skill": 0.3685055323643076
+    },
+    "conventionalL2": {
+     "cellComparisons": 4752,
+     "dropPedigreeRank": [
+      0.6557760141093475,
+      0.7717261904761905
+     ],
+     "dropPedigreeSkill": [
+      0.1714966406812607,
+      0.5799607562326288
+     ],
+     "finiteFormulaGroups": 264,
+     "formulaGroups": 264,
+     "rank": 0.7076741622574956,
+     "skill": 0.3950702161423607
+    },
+    "groupedL1": {
+     "cellComparisons": 4752,
+     "dropPedigreeRank": [
+      0.7934193121693122,
+      0.8603064373897706
+     ],
+     "dropPedigreeSkill": [
+      0.39835381132201075,
+      0.6503326756920181
+     ],
+     "finiteFormulaGroups": 264,
+     "formulaGroups": 264,
+     "rank": 0.8296847442680776,
+     "skill": 0.555711655431018
+    },
+    "relativeLinf": {
+     "cellComparisons": 4752,
+     "dropPedigreeRank": [
+      0.7960648148148148,
+      0.8560515873015873
+     ],
+     "dropPedigreeSkill": [
+      0.58460270892351,
+      0.7988651810310478
+     ],
+     "finiteFormulaGroups": 264,
+     "formulaGroups": 264,
+     "rank": 0.8316247795414462,
+     "skill": 0.6929648375002113
+    },
+    "scalarMinimax": {
+     "cellComparisons": 4752,
+     "dropPedigreeRank": [
+      0.6896384479717813,
+      0.8230048500881835
+     ],
+     "dropPedigreeSkill": [
+      0.17505031236979374,
+      0.5480017772218666
+     ],
+     "finiteFormulaGroups": 264,
+     "formulaGroups": 264,
+     "rank": 0.7339880952380953,
+     "skill": 0.400155700095877
+    },
+    "vertex": {
+     "cellComparisons": 4752,
+     "dropPedigreeRank": [
+      0.6896384479717813,
+      0.8230048500881835
+     ],
+     "dropPedigreeSkill": [
+      0.17544118013891585,
+      0.5475064048565854
+     ],
+     "finiteFormulaGroups": 264,
+     "formulaGroups": 264,
+     "rank": 0.7339880952380953,
+     "skill": 0.40088239996710706
+    }
+   }
+  },
+  "9": {
+   "domains": 5,
+   "formulaPairs": 1,
+   "methods": 2,
+   "models": 5,
+   "pedigreePairs": 1,
+   "pedigrees": 2,
+   "scores": {
+    "conventionalL1": {
+     "cellComparisons": 90,
+     "finiteFormulaGroups": 5,
+     "formulaGroups": 5,
+     "rank": 0.4111111111111111,
+     "skill": -3.620668254850184
+    },
+    "conventionalL2": {
+     "cellComparisons": 90,
+     "finiteFormulaGroups": 5,
+     "formulaGroups": 5,
+     "rank": 0.4111111111111111,
+     "skill": -2.344840038884627
+    },
+    "groupedL1": {
+     "cellComparisons": 90,
+     "finiteFormulaGroups": 5,
+     "formulaGroups": 5,
+     "rank": 0.4111111111111111,
+     "skill": -1.2844081524180346
+    },
+    "relativeLinf": {
+     "cellComparisons": 90,
+     "finiteFormulaGroups": 5,
+     "formulaGroups": 5,
+     "rank": 0.4111111111111111,
+     "skill": -3.2860301716638913
+    },
+    "scalarMinimax": {
+     "cellComparisons": 90,
+     "finiteFormulaGroups": 5,
+     "formulaGroups": 5,
+     "rank": 0.5888888888888889,
+     "skill": -0.12095172501431684
+    },
+    "vertex": {
+     "cellComparisons": 90,
+     "finiteFormulaGroups": 5,
+     "formulaGroups": 5,
+     "rank": 0.5888888888888889,
+     "skill": -0.12095172501432061
+    }
+   }
+  }
+ },
+ "inputHashes": {
+  "erk-accuracy-baker-exact-reconstruction/observations.json.gz": "dedca5e6624793bd91eff116433100968d982d7a5f94e1e69b547640637f9849",
+  "erk-accuracy-external-exact-high-orders/observations.json.gz": "a28b3fa993b491a44f967737c788fbe5e9fd020d4baa0f6ce1cd3bee7460fa19",
+  "erk-accuracy-feagin-exact-reconstruction/observations.json.gz": "1d5b3fe365229aaf9c8ebad45312faab57ce83475e2f94ef6af21cc4f3af5f82",
+  "erk-accuracy-geometric-continuum-holdout/observations.json.gz": "137417a9ffe8cb807930ce2f6cd7e593c36ae30070d76ecbc3afe71243e1ce6a",
+  "erk-accuracy-hairer-ono-curtis-exact-reconstruction/observations.json.gz": "07e34501dbf6efe3630f641a01dd3dbdc17d96be39ecf55323158639adc8e682",
+  "erk-accuracy-he-huang-qd-exact-reconstruction/qd-observations.json.gz": "f789600c7fa1c69418bb0bb8c397aeecbac29b828fd61e5204d6fdce105728b7",
+  "erk-accuracy-measures-application-atlas/aggregates.json.gz": "dd17328b9c63a35b2bfa31e3464da08a8bce68ea6fc9949f580e9c40191d830b",
+  "erk-accuracy-measures-application-atlas/catalog.json": "1b7c1d6c4ea9da486ea019ee68e485fc0dcdb665e7b495c3132a8f7ff17c1fc4",
+  "erk-accuracy-measures-structural-validation/detest_local.py": "573279a6120f99fe327bcb44bf1a02fe4bc6a3b36960bbd2b44b77cb4c20ab16",
+  "erk11-min17-accuracy-stability/observations.json.gz": "6c1e8bd15e2627de961bb3f9b57153fcab8d7336590630af7c510fb148d9045a",
+  "erk12-current-upper20-accuracy-stability/observations.json.gz": "e81b14469364cb9a4a233a6780556955721dc80e6c3836ec89221a9a26eb7be4"
+ },
+ "scalarExactDirectChecks": 78,
+ "scope": "No fit. Skill 1 minus weighted log2 pair-ratio squared error over squared truth ratio (equal-method baseline); rank omits exact/near ties, half-credit predictor overlap. Separate panels not pooled."
+}

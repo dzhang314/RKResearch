@@ -1,0 +1,6 @@
+dirk14-width-twenty-marked-c2-dead-fourth-direct-exclusion 7
+dirk14-width-twenty-marked-full-eleven-m4-corefree-eight-zero-c2-complete 5
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-four-projected-nonzero-base 4
+dirk14-width-twenty-marked-full-eleven-m4-corefree-low-products-nine-zero-regular-singleton 4
+Verified 4 direct mathematical endpoint manifests and all entries.
+Dead fourth: primitive resultant has only potential additional root eta=1/20, with nonzero constant first multiplier 1/70560.

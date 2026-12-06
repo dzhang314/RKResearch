@@ -1,0 +1,3 @@
+Clean-changing and dirty-status minor is d*(v-w); one dirty-indicator correction commutes with clock multiplication.
+Clean scalar mass and marked primitive corrections retain the clean part of the shared numerical abscissa.
+Positive fixed secondary: integral of J is z^4*((z-3)^2+1)/96, positive at every nonzero real endpoint.

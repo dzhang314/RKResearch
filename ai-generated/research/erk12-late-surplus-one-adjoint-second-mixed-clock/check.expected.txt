@@ -1,0 +1,4 @@
+Both original parameter charts give gamma = 1/t; genuine fourth-abscissa cubic retained.
+The new input vanishes on the prior six statuses, with no division by its dirty proportionality factor.
+Quintic dirty residual factors as the old cubic times (X-1)(X-t): no fifth dirty can be next.
+Second clean abscissa repeats fourth dirty. Entire M=14 multidirty branch excluded; solitary M=14 remains.

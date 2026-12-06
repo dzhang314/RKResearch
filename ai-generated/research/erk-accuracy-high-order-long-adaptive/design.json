@@ -1,0 +1,352 @@
+{
+ "acceptedOutput": "Two half steps, not Richardson-extrapolated. Full and first half share K1; reuse starting K1 on rejection; no FSAL across accepted output, no stage-pedigree reduction. Actual calls count every evaluated RHS, including rejected work. Traversed stage count matches fixed-work packet.",
+ "arithmetic": "MPFR wide exponent nearest-even significand q; direct Butcher separate operations; one independent coefficient conversion. Step lattice and half steps exactly representable at all q; initial frozen dyadics exact at all q. Nonautonomous time augmentation unchanged. No actual IEEE hardware claim.",
+ "controller": "Common I controller, exponent 1/(p+1), safety 9/10, factors [1/5,5], nearest-even integer ticks; exact rational decision verification. Initial T/4, clamp to remaining endpoint, reject failed numerical trial with factor1/5; no fit or per-method/state tuning.",
+ "errorEstimate": "Exact rational sum/difference of the three actual rounded increment vectors: physical RMS of (Delta_half1+Delta_half2\u2212Delta_full)/(2^p\u22121). Final-state-difference estimate only diagnostic; no second adaptive variant. Acceptance uses exact squared RMS/tolerance comparison.",
+ "horizonMultiplier": 4,
+ "independentReplayBits": 320,
+ "initialMacroStepTicks": 262144,
+ "maxActualRHSCalls": 4096,
+ "methods": [
+  {
+   "family": "Dormand-Prince 54",
+   "group": "published",
+   "literalStages": 7,
+   "method": "Dormand-Prince 5",
+   "order": 5,
+   "usedStages": 6
+  },
+  {
+   "family": "Dormand-Prince 65",
+   "group": "published",
+   "literalStages": 8,
+   "method": "Dormand-Prince 65 (6)",
+   "order": 6,
+   "usedStages": 8
+  },
+  {
+   "family": "Verner 65",
+   "group": "published",
+   "literalStages": 8,
+   "method": "Verner 65 (6)",
+   "order": 6,
+   "usedStages": 8
+  },
+  {
+   "family": "Sharp",
+   "group": "published-radical",
+   "literalStages": 15,
+   "method": "Sharp9",
+   "order": 9,
+   "usedStages": 15
+  },
+  {
+   "family": "Tsitouras-Papakostas",
+   "group": "published-radical",
+   "literalStages": 16,
+   "method": "Tsitouras9",
+   "order": 9,
+   "usedStages": 16
+  },
+  {
+   "family": "Curtis",
+   "group": "published-radical",
+   "literalStages": 18,
+   "method": "Curtis10",
+   "order": 10,
+   "usedStages": 18
+  },
+  {
+   "family": "Feagin",
+   "group": "published-radical",
+   "literalStages": 17,
+   "method": "Feagin10",
+   "order": 10,
+   "usedStages": 17
+  },
+  {
+   "family": "Hairer-Ono",
+   "group": "published-radical",
+   "literalStages": 17,
+   "method": "Ono10",
+   "order": 10,
+   "usedStages": 17
+  },
+  {
+   "family": "He-Huang QD",
+   "group": "published-radical",
+   "literalStages": 22,
+   "method": "HeHuangQD10",
+   "order": 10,
+   "usedStages": 22
+  },
+  {
+   "family": "Stepanov",
+   "group": "published-radical",
+   "literalStages": 15,
+   "method": "Stepanov10",
+   "order": 10,
+   "usedStages": 15
+  },
+  {
+   "family": "repeated-terminal-real17",
+   "group": "internal-exact",
+   "literalStages": 17,
+   "method": "RKResearchERK11-min17",
+   "order": 11,
+   "usedStages": 17
+  },
+  {
+   "family": "eleven-signed-reverse",
+   "group": "internal-exact",
+   "literalStages": 25,
+   "method": "ERK11-signed25",
+   "order": 11,
+   "usedStages": 25
+  },
+  {
+   "family": "eleven-signed-reverse",
+   "group": "internal-exact",
+   "literalStages": 23,
+   "method": "ERK11-weighted23",
+   "order": 11,
+   "usedStages": 23
+  },
+  {
+   "family": "Feagin",
+   "group": "exact-nearby",
+   "literalStages": 25,
+   "method": "Feagin12-nearby",
+   "order": 12,
+   "usedStages": 25
+  },
+  {
+   "family": "Hairer-Ono",
+   "group": "published-radical",
+   "literalStages": 25,
+   "method": "Ono12",
+   "order": 12,
+   "usedStages": 25
+  },
+  {
+   "family": "He-Huang QD",
+   "group": "published-radical",
+   "literalStages": 32,
+   "method": "HeHuangQD12",
+   "order": 12,
+   "usedStages": 32
+  },
+  {
+   "family": "offmesh-interleaved-repeat",
+   "group": "internal-exact",
+   "literalStages": 20,
+   "method": "RKResearchERK12-upper20",
+   "order": 12,
+   "usedStages": 20
+  }
+ ],
+ "models": [
+  {
+   "augmentedClock": false,
+   "dimension": 5,
+   "domain": "computational mathematics",
+   "horizon": "2",
+   "id": "ou-second-moment",
+   "initialState": [
+    "1/2",
+    "0",
+    "1",
+    "1/4",
+    "3/4"
+   ],
+   "oldHorizon": "1/2",
+   "oldReferenceSHA256": "4eed0147c7c2e41a430898a42466be4de9462b5627707d09832286711116a8dc",
+   "physicalDimension": 5,
+   "priorIndex": 0,
+   "sourceCatalogueSHA256": "1b7c1d6c4ea9da486ea019ee68e485fc0dcdb665e7b495c3132a8f7ff17c1fc4",
+   "sourcePacket": "erk-accuracy-measures-application-atlas"
+  },
+  {
+   "augmentedClock": false,
+   "dimension": 4,
+   "domain": "structural mechanics",
+   "horizon": "2",
+   "id": "coupled-modal-beam",
+   "initialState": [
+    "1/2",
+    "-1/4",
+    "1/4",
+    "3/4"
+   ],
+   "oldHorizon": "1/2",
+   "oldReferenceSHA256": "e3275c3327099fbe4b21e123f915bad885e67352cf4754fd27dd412d4447583b",
+   "physicalDimension": 4,
+   "priorIndex": 1,
+   "sourceCatalogueSHA256": "1b7c1d6c4ea9da486ea019ee68e485fc0dcdb665e7b495c3132a8f7ff17c1fc4",
+   "sourcePacket": "erk-accuracy-measures-application-atlas"
+  },
+  {
+   "augmentedClock": false,
+   "dimension": 3,
+   "domain": "circuits and electromechanics",
+   "horizon": "2",
+   "id": "separate-field-dc-machine",
+   "initialState": [
+    "3/4",
+    "1/2",
+    "1/4"
+   ],
+   "oldHorizon": "1/2",
+   "oldReferenceSHA256": "16a6ef8e33839d4649cf847ea606628b84195a47cf4c9a2321f1e0c6fceda434",
+   "physicalDimension": 3,
+   "priorIndex": 2,
+   "sourceCatalogueSHA256": "1b7c1d6c4ea9da486ea019ee68e485fc0dcdb665e7b495c3132a8f7ff17c1fc4",
+   "sourcePacket": "erk-accuracy-measures-application-atlas"
+  },
+  {
+   "augmentedClock": false,
+   "dimension": 2,
+   "domain": "computational mathematics",
+   "horizon": "2",
+   "id": "rosenbrock-gradient",
+   "initialState": [
+    "-1/2",
+    "1/2"
+   ],
+   "oldHorizon": "1/2",
+   "oldReferenceSHA256": "e210ba582e04344b486e9d7746badb2f05c308b5383f911ad876efc580d70fa6",
+   "physicalDimension": 2,
+   "priorIndex": 5,
+   "sourceCatalogueSHA256": "1b7c1d6c4ea9da486ea019ee68e485fc0dcdb665e7b495c3132a8f7ff17c1fc4",
+   "sourcePacket": "erk-accuracy-measures-application-atlas"
+  },
+  {
+   "augmentedClock": true,
+   "dimension": 3,
+   "domain": "computational mathematics",
+   "horizon": "2",
+   "id": "noncommuting-linear-time",
+   "initialState": [
+    "1",
+    "1/2",
+    "1/2"
+   ],
+   "oldHorizon": "1/2",
+   "oldReferenceSHA256": "ef82a68cf30529abd820df02b21875aef3b228cb075e76a9d2516618184c86e6",
+   "physicalDimension": 2,
+   "priorIndex": 6,
+   "sourceCatalogueSHA256": "93ae091a4a33342884d39d27afdca7a84cd19c6d29f9e7305e8f8316275b29e5",
+   "sourcePacket": "erk-accuracy-measures-gap-holdout"
+  },
+  {
+   "augmentedClock": false,
+   "dimension": 6,
+   "domain": "continuum",
+   "horizon": "1/4",
+   "id": "cattaneo-thermal-flux-memory",
+   "initialState": [
+    "1",
+    "5/4",
+    "3/4",
+    "1/8",
+    "-1/8",
+    "1/16"
+   ],
+   "oldHorizon": "1/16",
+   "oldReferenceSHA256": "bd721bd587de5cecd71480a93fe47b8dde740e31992ced5600f9d44def9ff1f9",
+   "physicalDimension": 6,
+   "priorIndex": 7,
+   "sourceCatalogueSHA256": "3f64c9f7e3ac0f46b440d4fb90a0290c6b15cefd4002891e3326a327311458ce",
+   "sourcePacket": "erk4-independent-signed-residual-holdout"
+  },
+  {
+   "augmentedClock": false,
+   "dimension": 6,
+   "domain": "particles and population balance",
+   "horizon": "1",
+   "id": "becker-doering-closed",
+   "initialState": [
+    "3/4",
+    "1/4",
+    "1/8",
+    "1/16",
+    "1/32",
+    "1/64"
+   ],
+   "oldHorizon": "1/4",
+   "oldReferenceSHA256": "2a9bedc2834ccd37e6b35bec881eb6e07179b2a5b35b3fd2b14f156f28e7f897",
+   "physicalDimension": 6,
+   "priorIndex": 8,
+   "sourceCatalogueSHA256": "93ae091a4a33342884d39d27afdca7a84cd19c6d29f9e7305e8f8316275b29e5",
+   "sourcePacket": "erk-accuracy-measures-gap-holdout"
+  },
+  {
+   "augmentedClock": false,
+   "dimension": 10,
+   "domain": "phase-field materials",
+   "horizon": "1",
+   "id": "cahn-hilliard-periodic",
+   "initialState": [
+    "-1/4",
+    "5/8",
+    "-1/8",
+    "3/4",
+    "0",
+    "7/8",
+    "1/8",
+    "-5/8",
+    "1/4",
+    "-1/2"
+   ],
+   "oldHorizon": "1/4",
+   "oldReferenceSHA256": "46a2b74642d158e74b7c0f640fb2eeac8a84908526de4346562ab26831437edd",
+   "physicalDimension": 10,
+   "priorIndex": 9,
+   "sourceCatalogueSHA256": "1b7c1d6c4ea9da486ea019ee68e485fc0dcdb665e7b495c3132a8f7ff17c1fc4",
+   "sourcePacket": "erk-accuracy-measures-application-atlas"
+  },
+  {
+   "augmentedClock": false,
+   "dimension": 6,
+   "domain": "computational mathematics",
+   "horizon": "2",
+   "id": "brockett-double-bracket",
+   "initialState": [
+    "1",
+    "1/4",
+    "-1/2",
+    "2",
+    "1/4",
+    "3"
+   ],
+   "oldHorizon": "1/2",
+   "oldReferenceSHA256": "b4aeadcec9642442f25b2acffa9c4909f0d9c85d14c6aebdfea535ca65e33c54",
+   "physicalDimension": 6,
+   "priorIndex": 11,
+   "sourceCatalogueSHA256": "1b7c1d6c4ea9da486ea019ee68e485fc0dcdb665e7b495c3132a8f7ff17c1fc4",
+   "sourcePacket": "erk-accuracy-measures-application-atlas"
+  }
+ ],
+ "referenceBits": 256,
+ "scope": "New longer adaptive protocol on previously catalogued equations and independently verified intended tableaux; zero new structure or family count. Short-to-moderate smooth horizons (four times the prior embedded adaptive horizon), not asymptotic long-time or population representative work. Natural equal-R p11 pair related lineage; p6 equal-R independent lower-order control. No new default measure.",
+ "stepTickCount": 1048576,
+ "tolerances": {
+  "113": [
+   20,
+   32,
+   44,
+   56
+  ],
+  "24": [
+   20,
+   32,
+   44
+  ],
+  "53": [
+   20,
+   32,
+   44,
+   56
+  ]
+ }
+}

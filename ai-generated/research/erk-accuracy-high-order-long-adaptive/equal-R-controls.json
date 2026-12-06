@@ -1,0 +1,323 @@
+[
+ {
+  "acceptedTicks": [
+   262144,
+   357861,
+   355655,
+   72916
+  ],
+  "attempts": 4,
+  "budgetFeasible": {
+   "Dormand-Prince 65 (6)": true,
+   "Verner 65 (6)": true
+  },
+  "complete": true,
+  "costs": {
+   "Dormand-Prince 65 (6)": 92,
+   "Verner 65 (6)": 92
+  },
+  "endpointErrorCenterRMS": 2.729779322049622e-07,
+  "methods": [
+   "Dormand-Prince 65 (6)",
+   "Verner 65 (6)"
+  ],
+  "order": 6,
+  "rejects": 0,
+  "toleranceExponent": 20,
+  "truthRadius": 5.503284107318959e-135
+ },
+ {
+  "acceptedTicks": [
+   109059,
+   123027,
+   124184,
+   125792,
+   125746,
+   126193,
+   127898,
+   131002,
+   55675
+  ],
+  "attempts": 10,
+  "budgetFeasible": {
+   "Dormand-Prince 65 (6)": true,
+   "Verner 65 (6)": true
+  },
+  "complete": true,
+  "costs": {
+   "Dormand-Prince 65 (6)": 229,
+   "Verner 65 (6)": 229
+  },
+  "endpointErrorCenterRMS": 2.0393912421531592e-10,
+  "methods": [
+   "Dormand-Prince 65 (6)",
+   "Verner 65 (6)"
+  ],
+  "order": 6,
+  "rejects": 1,
+  "toleranceExponent": 32,
+  "truthRadius": 5.503284107318959e-135
+ },
+ {
+  "acceptedTicks": [
+   41557,
+   42946,
+   43222,
+   43637,
+   43964,
+   44209,
+   44362,
+   44434,
+   44455,
+   44455,
+   44462,
+   44500,
+   44580,
+   44715,
+   44908,
+   45165,
+   45485,
+   45869,
+   46312,
+   46803,
+   47324,
+   47844,
+   48322,
+   15046
+  ],
+  "attempts": 26,
+  "budgetFeasible": {
+   "Dormand-Prince 65 (6)": true,
+   "Verner 65 (6)": true
+  },
+  "complete": true,
+  "costs": {
+   "Dormand-Prince 65 (6)": 596,
+   "Verner 65 (6)": 596
+  },
+  "endpointErrorCenterRMS": 1.6314619472492229e-13,
+  "methods": [
+   "Dormand-Prince 65 (6)",
+   "Verner 65 (6)"
+  ],
+  "order": 6,
+  "rejects": 2,
+  "toleranceExponent": 44,
+  "truthRadius": 5.503284107318959e-135
+ },
+ {
+  "acceptedTicks": [
+   12665,
+   15496,
+   15109,
+   15226,
+   15270,
+   15323,
+   15373,
+   15420,
+   15465,
+   15507,
+   15545,
+   15579,
+   15609,
+   15635,
+   15657,
+   15674,
+   15688,
+   15699,
+   15706,
+   15712,
+   15715,
+   15716,
+   15717,
+   15717,
+   15717,
+   15717,
+   15718,
+   15721,
+   15724,
+   15729,
+   15736,
+   15745,
+   15756,
+   15769,
+   15785,
+   15803,
+   15824,
+   15847,
+   15874,
+   15903,
+   15935,
+   15970,
+   16007,
+   16048,
+   16092,
+   16138,
+   16187,
+   16239,
+   16293,
+   16350,
+   16409,
+   16471,
+   16534,
+   16598,
+   16664,
+   16730,
+   16796,
+   16861,
+   16926,
+   16988,
+   17047,
+   17103,
+   17155,
+   17202,
+   17244,
+   11998
+  ],
+  "attempts": 68,
+  "budgetFeasible": {
+   "Dormand-Prince 65 (6)": true,
+   "Verner 65 (6)": true
+  },
+  "complete": true,
+  "costs": {
+   "Dormand-Prince 65 (6)": 1562,
+   "Verner 65 (6)": 1562
+  },
+  "endpointErrorCenterRMS": 1.1636473010958737e-16,
+  "methods": [
+   "Dormand-Prince 65 (6)",
+   "Verner 65 (6)"
+  ],
+  "order": 6,
+  "rejects": 2,
+  "toleranceExponent": 56,
+  "truthRadius": 5.503284107318959e-135
+ },
+ {
+  "acceptedTicks": [
+   262144,
+   481696,
+   304736
+  ],
+  "attempts": 3,
+  "budgetFeasible": {
+   "ERK11-signed25": true,
+   "ERK11-weighted23": true
+  },
+  "complete": true,
+  "costs": {
+   "ERK11-signed25": 222,
+   "ERK11-weighted23": 204
+  },
+  "endpointErrorCenterRMS": 1.2504174279833044e-07,
+  "methods": [
+   "ERK11-signed25",
+   "ERK11-weighted23"
+  ],
+  "order": 11,
+  "rejects": 0,
+  "toleranceExponent": 20,
+  "truthRadius": 5.503284107318959e-135
+ },
+ {
+  "acceptedTicks": [
+   262144,
+   240848,
+   242759,
+   245897,
+   56928
+  ],
+  "attempts": 5,
+  "budgetFeasible": {
+   "ERK11-signed25": true,
+   "ERK11-weighted23": true
+  },
+  "complete": true,
+  "costs": {
+   "ERK11-signed25": 370,
+   "ERK11-weighted23": 340
+  },
+  "endpointErrorCenterRMS": 1.6265431038688483e-10,
+  "methods": [
+   "ERK11-signed25",
+   "ERK11-weighted23"
+  ],
+  "order": 11,
+  "rejects": 0,
+  "toleranceExponent": 32,
+  "truthRadius": 5.503284107318959e-135
+ },
+ {
+  "acceptedTicks": [
+   120424,
+   121194,
+   121448,
+   121544,
+   122207,
+   123669,
+   125850,
+   128214,
+   64026
+  ],
+  "attempts": 10,
+  "budgetFeasible": {
+   "ERK11-signed25": true,
+   "ERK11-weighted23": true
+  },
+  "complete": true,
+  "costs": {
+   "ERK11-signed25": 739,
+   "ERK11-weighted23": 679
+  },
+  "endpointErrorCenterRMS": 6.871981511053683e-14,
+  "methods": [
+   "ERK11-signed25",
+   "ERK11-weighted23"
+  ],
+  "order": 11,
+  "rejects": 1,
+  "toleranceExponent": 44,
+  "truthRadius": 5.503284107318959e-135
+ },
+ {
+  "acceptedTicks": [
+   60212,
+   60679,
+   60732,
+   60736,
+   60756,
+   60836,
+   61004,
+   61271,
+   61643,
+   62115,
+   62675,
+   63288,
+   63896,
+   64416,
+   64770,
+   64940,
+   54607
+  ],
+  "attempts": 18,
+  "budgetFeasible": {
+   "ERK11-signed25": true,
+   "ERK11-weighted23": true
+  },
+  "complete": true,
+  "costs": {
+   "ERK11-signed25": 1331,
+   "ERK11-weighted23": 1223
+  },
+  "endpointErrorCenterRMS": 3.851740734144536e-17,
+  "methods": [
+   "ERK11-signed25",
+   "ERK11-weighted23"
+  ],
+  "order": 11,
+  "rejects": 1,
+  "toleranceExponent": 56,
+  "truthRadius": 5.503284107318959e-135
+ }
+]

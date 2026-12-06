@@ -1,0 +1,4 @@
+All 360 causally identifiable fixed transfers nonzero; 180 residual Hankel determinants nonzero.
+All 360 additional-fixed-node obstructions for the second interior donor are nonzero.
+All 60 monic cubics and 60 pole quadratics retain degree, separate from guard roots, and split simply in F_p^6.
+Original clean-prefix determinants nonzero: 4320 two-early and 720 three-early, including every conjugate.

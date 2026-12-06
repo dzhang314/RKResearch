@@ -1,0 +1,45 @@
+{
+ "models": 5,
+ "statesPerModel": 3,
+ "localStepDivisors": [
+  1,
+  2,
+  4
+ ],
+ "globalStepDivisors": [
+  1,
+  2
+ ],
+ "globalHorizonInBaseSteps": 8,
+ "precisions": [
+  11,
+  24,
+  53,
+  113
+ ],
+ "referenceTaylorDegree": 40,
+ "referenceBits": 320,
+ "exactCoefficientIntervalBits": 448,
+ "methods": 52,
+ "orders": {
+  "5": 10,
+  "6": 13,
+  "7": 5,
+  "8": 9,
+  "4": 3,
+  "9": 2,
+  "10": 7,
+  "12": 3
+ },
+ "familiesByOrder": {
+  "4": 3,
+  "5": 7,
+  "6": 10,
+  "7": 5,
+  "8": 7,
+  "9": 2,
+  "10": 6,
+  "12": 3
+ },
+ "scope": "Frozen polynomial ODE holdout, nested states/steps/formats; no-fit same-order comparisons, no new published family or stage-count claim."
+}

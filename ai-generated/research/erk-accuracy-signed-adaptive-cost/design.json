@@ -1,0 +1,232 @@
+{
+ "checkBits": 256,
+ "formalBits": 448,
+ "formatBits": 192,
+ "maxRHS": 16384,
+ "methods": [
+  {
+   "family": "Sharp",
+   "group": "published-radical",
+   "literalStages": 15,
+   "method": "Sharp9",
+   "order": 9,
+   "usedStages": 15
+  },
+  {
+   "family": "Tsitouras-Papakostas",
+   "group": "published-radical",
+   "literalStages": 16,
+   "method": "Tsitouras9",
+   "order": 9,
+   "usedStages": 16
+  },
+  {
+   "family": "Curtis",
+   "group": "published-radical",
+   "literalStages": 18,
+   "method": "Curtis10",
+   "order": 10,
+   "usedStages": 18
+  },
+  {
+   "family": "Feagin",
+   "group": "published-radical",
+   "literalStages": 17,
+   "method": "Feagin10",
+   "order": 10,
+   "usedStages": 17
+  },
+  {
+   "family": "Hairer-Ono",
+   "group": "published-radical",
+   "literalStages": 17,
+   "method": "Ono10",
+   "order": 10,
+   "usedStages": 17
+  },
+  {
+   "family": "He-Huang QD",
+   "group": "published-radical",
+   "literalStages": 22,
+   "method": "HeHuangQD10",
+   "order": 10,
+   "usedStages": 22
+  },
+  {
+   "family": "Stepanov",
+   "group": "published-radical",
+   "literalStages": 15,
+   "method": "Stepanov10",
+   "order": 10,
+   "usedStages": 15
+  },
+  {
+   "family": "repeated-terminal-real17",
+   "group": "internal-exact",
+   "literalStages": 17,
+   "method": "RKResearchERK11-min17",
+   "order": 11,
+   "usedStages": 17
+  },
+  {
+   "family": "eleven-signed-reverse",
+   "group": "internal-exact",
+   "literalStages": 25,
+   "method": "ERK11-signed25",
+   "order": 11,
+   "usedStages": 25
+  },
+  {
+   "family": "eleven-signed-reverse",
+   "group": "internal-exact",
+   "literalStages": 23,
+   "method": "ERK11-weighted23",
+   "order": 11,
+   "usedStages": 23
+  },
+  {
+   "family": "Feagin",
+   "group": "exact-nearby",
+   "literalStages": 25,
+   "method": "Feagin12-nearby",
+   "order": 12,
+   "usedStages": 25
+  },
+  {
+   "family": "Hairer-Ono",
+   "group": "published-radical",
+   "literalStages": 25,
+   "method": "Ono12",
+   "order": 12,
+   "usedStages": 25
+  },
+  {
+   "family": "He-Huang QD",
+   "group": "published-radical",
+   "literalStages": 32,
+   "method": "HeHuangQD12",
+   "order": 12,
+   "usedStages": 32
+  },
+  {
+   "family": "offmesh-interleaved-repeat",
+   "group": "internal-exact",
+   "literalStages": 20,
+   "method": "RKResearchERK12-upper20",
+   "order": 12,
+   "usedStages": 20
+  }
+ ],
+ "models": [
+  {
+   "dimension": 5,
+   "domain": "statistical mechanics",
+   "guardCount": 0,
+   "horizon": "1/4",
+   "id": "gle-exponential-memory",
+   "initial": [
+    "1/8",
+    "1/2",
+    "1/4",
+    "-1/8",
+    "1/16"
+   ],
+   "source": [
+    "https://doi.org/10.1088/0951-7715/24/5/013",
+    "https://arxiv.org/abs/1003.4203"
+   ]
+  },
+  {
+   "dimension": 3,
+   "domain": "structural mechanics",
+   "guardCount": 2,
+   "horizon": "1/4",
+   "id": "bouc-wen-positive-branch",
+   "initial": [
+    "1/4",
+    "1/2",
+    "1/4"
+   ],
+   "source": [
+    "https://doi.org/10.1061/JMCEA3.0002106",
+    "https://doi.org/10.1061/(ASCE)0733-9399(2006)132:6(610)"
+   ]
+  },
+  {
+   "dimension": 5,
+   "domain": "computational mathematics",
+   "guardCount": 6,
+   "horizon": "1/4",
+   "id": "moving-mesh-equidistribution",
+   "initial": [
+    "1/10",
+    "1/4",
+    "1/2",
+    "3/4",
+    "9/10"
+   ],
+   "source": [
+    "https://doi.org/10.1137/0731038",
+    "https://doi.org/10.1137/S0036142993256441"
+   ]
+  },
+  {
+   "dimension": 12,
+   "domain": "electrochemistry and continuum transport",
+   "guardCount": 12,
+   "horizon": "1/4",
+   "id": "periodic-ionic-electrodiffusion",
+   "initial": [
+    "1",
+    "5/4",
+    "3/4",
+    "9/8",
+    "7/8",
+    "1",
+    "7/8",
+    "1",
+    "9/8",
+    "3/4",
+    "5/4",
+    "1"
+   ],
+   "source": [
+    "https://www.sciencedirect.com/science/article/pii/S0021999114001624",
+    "https://www.sciencedirect.com/science/article/pii/S0377042724000335"
+   ]
+  },
+  {
+   "dimension": 8,
+   "domain": "soft matter and computational mathematics",
+   "guardCount": 0,
+   "horizon": "1/4",
+   "id": "nonlocal-aggregation-gradient",
+   "initial": [
+    "-3/8",
+    "-1/4",
+    "1/2",
+    "-1/8",
+    "1/4",
+    "5/8",
+    "-1/2",
+    "1/4"
+   ],
+   "source": [
+    "https://arxiv.org/abs/1507.07405",
+    "https://doi.org/10.1007/s00211-018-0958-2"
+   ]
+  }
+ ],
+ "normalizedToleranceExponents": [
+  5,
+  7,
+  9
+ ],
+ "prediction": "Principal signed local coefficient d(y) of h^(p+1), physical RMS. No-fit leading work cost (3s\u22121)/(0.9 tau^(1/(p+1))) * integral (||d||/2^p)^(1/(p+1)) dt. Compare actual absolute log cost discrepancy and same-order independent-family work ratios against stage count and intrinsic unscaled L\u221e/conventional L2. Omit unresolved nonzero principal norm, never substitute fitted grade. Freeze predictor file/hash before solves. Domain/model weighting, all exclusions explicit.",
+ "reference": "Reuse independently certified base endpoint. New path samples from generic exact rational Taylor residual-tube certificate (degree 48, 448-bit arithmetic, 64 equal intervals); all state boxes at nodes, overlap old endpoint and validate every guard tube. High precision Arb formal local coefficients of h^r at each node: intended exact tableau, augmented autonomous clock, direct truncated RK recurrence (no fitted parameters). Check residual intervals through p contain zero, and signed principal coefficients using second extraction route on frozen subset. Estimate integral by composite Simpson on 32 and 64 nodes; refinement discrepancy disclosed, not rigorous quadrature bound.",
+ "referencePathIntervals": 64,
+ "scope": "Prospective held-out model block supplied/frozen by the independent benchmark worker. Five existing mechanisms; no new application or method count by this adaptive study. All selected tableaux pre-existing, independent same-order-family comparisons exclude signed25/weighted23 pair. No fits or new unconditional score.",
+ "solve": "One full and two half steps, accept actual two-half output, no Richardson extrapolation. MPFR nearest-even direct Butcher separated operations, exact rational estimator on increments / (2^p\u22121), augmented time coordinate and physical RMS, same I-controller safety .9 exponent 1/(p+1), clamps [1/5,5], initial macro step T/4, exact integer nearest-even ticks on 2^24 lattice. All RHS stages/endpoints strict model guards; failed trial partial calls counted. Reuse initial slope across full/half and rejections; no FSAL across accepted outputs. Exact high-precision rounding of rational/algebraic/enclosed tableau; initial states and model coefficients may be nondyadic, converted at q192. Independent q256 replay tightest completed accepted grids to quantify negligible rounding relative to actual errors. Cap 16384 actual calls per trajectory; no artificial endpoints on failures.",
+ "stepTicks": 16777216,
+ "toleranceRule": "tau = 2^(-k(p+1)) for k in [5,7,9]; predeclared uniform normalized local scale across orders, no per-method tuning. At same p same local tolerance."
+}

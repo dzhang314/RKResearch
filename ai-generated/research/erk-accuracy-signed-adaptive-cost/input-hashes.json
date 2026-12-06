@@ -1,0 +1,18 @@
+{
+ "methodSources": {
+  "erk-accuracy-canonical-conditioning-empirical/catalog.py": "fa857641c98b2eb6c860154219402c5129721fe716a5be63370a66beb0ed7400",
+  "erk-accuracy-canonical-conditioning-empirical/conditioning.py": "0b9e233a648d7eaf82e79ce0931272e8003bf6219abffc9d5e8d0bc9b2c73ae5",
+  "erk-accuracy-fixed-rhs-work/scores.json": "c0ed84717dff8670cdc0937849004229d9dcd2ab748b6229207f8613940cb74c",
+  "erk-accuracy-scalar-minimax-profile/scalar-groups.json.gz": "39708af448744139c9c8492144af1b423e75db7734e5c20b50f56ea3a3dd7a42",
+  "erk-accuracy-scalar-minimax-profile/scalar-input-hashes.json": "eac197a57cae1aaf2a8df06cda1f270ae74cfc5842244304b411994014d5167e",
+  "erk-accuracy-scalar-minimax-profile/scalar_profile.py": "5ae4e16c8fd4609077b331b28d22c140989d3d8f1c3d9825d8fa7c68f88c07e2"
+ },
+ "modelSources": {
+  "catalog.json": "873722c90afa4b1dad4a6dddb56bfae1f6c003485ec3414aa432b2a687729f18",
+  "model-checks.json": "e03bca141912bb6b0260c6c73b56d3d60667f7e2a0ecd6442487bad165db60b2",
+  "models.py": "961b2dab7bb4c8e5ccb765c14518c128d403fe84ce943a8d4f8b893a5a6a788d",
+  "program.py": "bd10dc72098574b4e2faed47d4ed64f6f44f424b1e0421036f63972c425a62d6",
+  "references.json.gz": "2426d12289926501dbfe4cdfba256c2161933aae7102b8abcac48b58742bbfc2",
+  "structural-audit.json": "467cd35631134b97a7663bc49dd2e95a425eb2241f34ae33124e0020cbc6e708"
+ }
+}

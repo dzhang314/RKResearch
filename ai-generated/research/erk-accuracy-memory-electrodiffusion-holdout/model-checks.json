@@ -1,0 +1,41 @@
+[
+ {
+  "id": "gle-exponential-memory",
+  "dimension": 5,
+  "degree": 3,
+  "monomials": 12,
+  "exactPhysicalReplay": 15,
+  "energyDissipationIdentity": true
+ },
+ {
+  "id": "bouc-wen-positive-branch",
+  "dimension": 3,
+  "degree": 3,
+  "monomials": 8,
+  "exactPhysicalReplay": 9
+ },
+ {
+  "id": "moving-mesh-equidistribution",
+  "dimension": 5,
+  "degree": 3,
+  "monomials": 97,
+  "exactPhysicalReplay": 15
+ },
+ {
+  "id": "periodic-ionic-electrodiffusion",
+  "dimension": 12,
+  "degree": 2,
+  "monomials": 432,
+  "exactPhysicalReplay": 36,
+  "speciesMassConservation": true,
+  "exactPoissonMeanZeroInverse": true
+ },
+ {
+  "id": "nonlocal-aggregation-gradient",
+  "dimension": 8,
+  "degree": 3,
+  "monomials": 240,
+  "exactPhysicalReplay": 24,
+  "weightedCenterConservation": true
+ }
+]

@@ -1,0 +1,11 @@
+{
+ "erk-accuracy-embedded-adaptive/EXPECTED.sha256": "bd4929f74c1148ea635e8d5fa21e80f86760799a9b9b5ab836d2f0a6987ca7d8",
+ "erk-accuracy-embedded-adaptive/core.py": "5c63cd4ecfaa8408a5989ecb879e5c4b6053effdfd97ca3663d8db94cc456af1",
+ "erk-accuracy-embedded-adaptive/design.json": "86fb8d23c650026f4b108c72a3e5ff7f9a67b506b991fafe36cfac1d117c8876",
+ "erk-accuracy-embedded-adaptive/models.json": "feb171edf2699424b31997e1a931ad6cb7e87bf7471440f06e2edb9948537d17",
+ "erk-accuracy-embedded-adaptive/reference.py": "65d5e14ce990f3ea5bae469b313656cdfbacdd5072c8d784f61336bee61f8cf9",
+ "erk-accuracy-embedded-adaptive/rkstep.py": "76d2079ecf8e5e293fd30203e613064f0c065a9c3c151d75f7d7448610dfce7a",
+ "erk-accuracy-embedded-adaptive/truth_base.py": "792b3acb2afe29a82386b51c2274332eec1ab8becebdb2e8d175b8d435b5119e",
+ "erk-accuracy-fixed-rhs-work/design.json": "d84048d811825b5fcffe2849d4d48e98a40394f63c13658b3dd1e26148398d74",
+ "erk-accuracy-fixed-rhs-work/scores.json": "c0ed84717dff8670cdc0937849004229d9dcd2ab748b6229207f8613940cb74c"
+}

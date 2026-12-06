@@ -1,0 +1,10 @@
+{
+ "complete": 1444,
+ "exactEndpointAccounting": 1444,
+ "halfSteps": 4886,
+ "independentActualEndpointReplays": 457,
+ "rhsReplays": 87900,
+ "roundingTests": 1620,
+ "rows": 1683,
+ "tapMargins": 1050
+}

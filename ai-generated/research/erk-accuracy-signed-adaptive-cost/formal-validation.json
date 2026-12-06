@@ -1,0 +1,337 @@
+[
+ {
+  "clockCoefficientChecks": 10595,
+  "formalChecks": [
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "method": "Sharp9"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "method": "Tsitouras9"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "method": "Curtis10"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "method": "Feagin10"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "method": "Ono10"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "method": "HeHuangQD10"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "method": "Stepanov10"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "method": "RKResearchERK11-min17"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "exactRational": "all lower grades exact; principal vector contained",
+    "method": "ERK11-signed25"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "exactRational": "all lower grades exact; principal vector contained",
+    "method": "ERK11-weighted23"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "method": "Feagin12-nearby"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "method": "Ono12"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "method": "HeHuangQD12"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "method": "RKResearchERK12-upper20"
+   }
+  ],
+  "id": "gle-exponential-memory",
+  "maxLowerGradeResidualUpper": 3.006141005512299e-75,
+  "nonzeroPrincipalNodeCount": 910,
+  "potentialPrincipalNodeCount": 910
+ },
+ {
+  "clockCoefficientChecks": 10595,
+  "formalChecks": [
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "method": "Sharp9"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "method": "Tsitouras9"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "method": "Curtis10"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "method": "Feagin10"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "method": "Ono10"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "method": "HeHuangQD10"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "method": "Stepanov10"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "method": "RKResearchERK11-min17"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "exactRational": "all lower grades exact; principal vector contained",
+    "method": "ERK11-signed25"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "exactRational": "all lower grades exact; principal vector contained",
+    "method": "ERK11-weighted23"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "method": "Feagin12-nearby"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "method": "Ono12"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "method": "HeHuangQD12"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "method": "RKResearchERK12-upper20"
+   }
+  ],
+  "id": "bouc-wen-positive-branch",
+  "maxLowerGradeResidualUpper": 4.4003210013824665e-93,
+  "nonzeroPrincipalNodeCount": 910,
+  "potentialPrincipalNodeCount": 910
+ },
+ {
+  "clockCoefficientChecks": 10595,
+  "formalChecks": [
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "method": "Sharp9"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "method": "Tsitouras9"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "method": "Curtis10"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "method": "Feagin10"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "method": "Ono10"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "method": "HeHuangQD10"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "method": "Stepanov10"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "method": "RKResearchERK11-min17"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "exactRational": "all lower grades exact; principal vector contained",
+    "method": "ERK11-signed25"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "exactRational": "all lower grades exact; principal vector contained",
+    "method": "ERK11-weighted23"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "method": "Feagin12-nearby"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "method": "Ono12"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "method": "HeHuangQD12"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "method": "RKResearchERK12-upper20"
+   }
+  ],
+  "id": "moving-mesh-equidistribution",
+  "maxLowerGradeResidualUpper": 1.9155864944303704e-65,
+  "nonzeroPrincipalNodeCount": 910,
+  "potentialPrincipalNodeCount": 910
+ },
+ {
+  "clockCoefficientChecks": 10595,
+  "formalChecks": [
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "method": "Sharp9"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "method": "Tsitouras9"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "method": "Curtis10"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "method": "Feagin10"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "method": "Ono10"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "method": "HeHuangQD10"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "method": "Stepanov10"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "method": "RKResearchERK11-min17"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "exactRational": "all lower grades exact; principal vector contained",
+    "method": "ERK11-signed25"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "exactRational": "all lower grades exact; principal vector contained",
+    "method": "ERK11-weighted23"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "method": "Feagin12-nearby"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "method": "Ono12"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "method": "HeHuangQD12"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "method": "RKResearchERK12-upper20"
+   }
+  ],
+  "id": "periodic-ionic-electrodiffusion",
+  "maxLowerGradeResidualUpper": 1.296941940698442e-76,
+  "nonzeroPrincipalNodeCount": 910,
+  "potentialPrincipalNodeCount": 910
+ },
+ {
+  "clockCoefficientChecks": 10595,
+  "formalChecks": [
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "method": "Sharp9"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "method": "Tsitouras9"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "method": "Curtis10"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "method": "Feagin10"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "method": "Ono10"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "method": "HeHuangQD10"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "method": "Stepanov10"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "method": "RKResearchERK11-min17"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "exactRational": "all lower grades exact; principal vector contained",
+    "method": "ERK11-signed25"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "exactRational": "all lower grades exact; principal vector contained",
+    "method": "ERK11-weighted23"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "method": "Feagin12-nearby"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "method": "Ono12"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "method": "HeHuangQD12"
+   },
+   {
+    "arbSeriesVsPolynomial": "all physical coefficients through p+1 overlap",
+    "method": "RKResearchERK12-upper20"
+   }
+  ],
+  "id": "nonlocal-aggregation-gradient",
+  "maxLowerGradeResidualUpper": 7.392582481454089e-101,
+  "nonzeroPrincipalNodeCount": 910,
+  "potentialPrincipalNodeCount": 910
+ }
+]

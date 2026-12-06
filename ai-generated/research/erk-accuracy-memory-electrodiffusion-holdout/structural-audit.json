@@ -1,0 +1,72 @@
+{
+ "priorConservativeCount": 254,
+ "newSignatureCount": 5,
+ "newConservativeTotal": 259,
+ "rows": [
+  {
+   "id": "gle-exponential-memory",
+   "dimension": 5,
+   "kind": "polynomial",
+   "signature": "330c733c81f8528a6046c241",
+   "degree": 3,
+   "rule": "canonical permutation",
+   "coordinateReplay": true,
+   "oldCollisions": [],
+   "why": "Deterministic drift of the quasi-Markovian generalized Langevin representation with three relaxation modes; nonlinear double-well force plus causal memory. We omit the stochastic forcing, and do not claim this deterministic solution is the mean of the SDE."
+  },
+  {
+   "id": "bouc-wen-positive-branch",
+   "dimension": 3,
+   "kind": "polynomial",
+   "signature": "46aa80d8580b036385ac9f98",
+   "degree": 3,
+   "rule": "canonical permutation",
+   "coordinateReplay": true,
+   "oldCollisions": [],
+   "why": "Bouc–Wen first-order hysteretic internal variable coupled to a second-order oscillator. We test only the smooth v>0,z>0 branch (n=2), with every reference tube and RK stage checked for branch validity; not an event/hysteresis reversal solver."
+  },
+  {
+   "id": "moving-mesh-equidistribution",
+   "dimension": 5,
+   "kind": "polynomial",
+   "signature": "e02166b37586df957e4d377e",
+   "degree": 3,
+   "rule": "canonical permutation",
+   "coordinateReplay": true,
+   "oldCollisions": [],
+   "why": "MMPDE5 dynamics for mesh coordinates, not physical state diffusion. Fixed endpoints with a moving positive monitor, finite flux discretization; preserve strict mesh ordering. Normalize the computational-space/time factor into time."
+  },
+  {
+   "id": "periodic-ionic-electrodiffusion",
+   "dimension": 12,
+   "kind": "polynomial",
+   "signature": "56ae84ae6056586ea85dce95",
+   "degree": 2,
+   "rule": "label-invariant degree multiset",
+   "coordinateReplay": true,
+   "oldCollisions": [],
+   "why": "Two dimensionless charged species in a generic periodic electrolyte; self-consistent potential is eliminated exactly by the mean-zero discrete Poisson inverse. Dissipative flux transport differs from collisionless gravitational Vlasov–Poisson and local diffusion. No biological application or device-parameter optimization."
+  },
+  {
+   "id": "nonlocal-aggregation-gradient",
+   "dimension": 8,
+   "kind": "polynomial",
+   "signature": "417fff9c57fd06557e350fd0",
+   "degree": 3,
+   "rule": "label-invariant degree multiset",
+   "coordinateReplay": true,
+   "oldCollisions": [],
+   "why": "Finite point approximation of a first-order aggregation gradient flow with a smooth attraction–repulsion interaction potential. Unlike point vortices, the vector field is a gradient and the weighted center is conserved; unlike a mechanical elastic lattice, positions evolve by overdamped all-to-all coupling."
+  }
+ ],
+ "sourceHashes": {
+  "erk-accuracy-measures-structure-census/census-results.json.gz": "be014e2566a8ce331d2236e8d3d601ee924a994db5d0ddee5ba0c5270118d7fa",
+  "erk-accuracy-measures-gap-holdout/census-increment.json.gz": "2c22258eb55fe7072c98d6c5f81f6a9e6736e7cfe8f9495fbd44877ae49e1b68",
+  "erk-accuracy-analytic-structural-census/analytic-census.json.gz": "e2b713b5818dcb3a8b2f640a82bfc42dec2362f081f26d3b637e31c5dcf7c30e",
+  "erk4-independent-signed-residual-holdout/structural-audit.json": "56d4734c81bf4535d66c40026ac9f1b51ea118c31c4ec6ce03b56db0d3f8e747",
+  "erk-accuracy-high-dimensional-holdout/structural-audit.json": "d2ab60f648e09ace05f336da6008df9c764a91f0f3be818e296f73816f1a0732",
+  "erk-accuracy-geometric-continuum-holdout/structural-audit.json": "64edae5ca2c5696d12a260c55fa3d05d618657d337dea97b102043f613accce0",
+  "erk-accuracy-measures-structure-census/census.py": "93fe6a47048635b202524d9619bfde08bb4e7129fc605d86ceeb52b4e7311411"
+ },
+ "scope": "Frozen source/coordinate support ledger only; no arbitrary conjugacy or population independence claim. States and steps are nested, not counted separately."
+}

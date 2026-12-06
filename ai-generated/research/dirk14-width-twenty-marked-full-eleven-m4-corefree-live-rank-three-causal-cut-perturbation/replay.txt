@@ -1,0 +1,5 @@
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-four-mask-high-labels 4
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-three-anchored-cut 4
+dirk14-width-twenty-marked-full-eleven-m4-corefree-low-products-nine-zero-regular-singleton 4
+Verified 3 direct mathematical endpoint manifests and all entries.
+Verified triple mask-tap, reflected cubic cancellation, external-clock and fifth-defect identities.

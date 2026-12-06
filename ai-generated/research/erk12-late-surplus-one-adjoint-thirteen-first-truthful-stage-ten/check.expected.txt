@@ -1,0 +1,2 @@
+60 Gaussian-first endpoints: both recovered clock denominators are units; neither position can supply the needed remaining Gaussian.
+180 free-scale ordered Gaussian pairs: the original centered-defect and nodal quadratics both have full degree and are coprime.

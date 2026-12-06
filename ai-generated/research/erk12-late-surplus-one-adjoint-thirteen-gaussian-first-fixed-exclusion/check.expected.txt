@@ -1,0 +1,2 @@
+120 initial fixed/Gaussian pairs: a nonzero last-row discrepancy and two coprime residual quartics in every assignment.
+All 360 other assignments: the twenty-eight joint-rank elimination polynomials attain full degree and have gcd one.

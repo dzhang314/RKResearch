@@ -1,0 +1,2 @@
+All 150 fixed-clock alternatives preserve the quadratic degree and give two distinct roots at the common extending place.
+All 300 roots have unit Lagrange/amplitude denominators and nonzero original fixed-marker determinant.

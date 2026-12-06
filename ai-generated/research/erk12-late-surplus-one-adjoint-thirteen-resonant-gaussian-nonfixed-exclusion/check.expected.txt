@@ -1,0 +1,2 @@
+All 30 label assignments give two degree-eight determinants and exactly the three collision factors 0,1,2 in their gcd.
+All 30 pairs of characteristic-zero residual quintics have coprime full-degree reductions.

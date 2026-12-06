@@ -1,0 +1,3 @@
+Both secondary-fibre layouts: 375 distinct-donor/half/second-fixed comparisons each; all selected half clocks excluded.
+375 saturated degree-six tests (u nonzero) and 375 unsaturated degree-five tests (u arbitrary) give a unit gcd.
+750 bounded Bezout-combination witnesses for a nonzero generic one-variable clock eliminant: c934e156508de1fc80cf74dc9b2738ddcfbf67ff88921eb474f8308421eb9325

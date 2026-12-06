@@ -1,0 +1,2 @@
+All 60 fixed-donor, ordered resonant/early Gaussian and change-position choices have unit interpolation determinants.
+In every case the endpoint-marker quadratic has full degree and is jointly coprime to the two primitive cubics.

@@ -1,0 +1,2 @@
+All five donors and four Gaussian assignments have unit connecting denominators; all 20 true quartic/fifth-defect mismatches are nonzero.
+Distinct residual numerators at the compatible place: 117338 4794499 4888334 5198695

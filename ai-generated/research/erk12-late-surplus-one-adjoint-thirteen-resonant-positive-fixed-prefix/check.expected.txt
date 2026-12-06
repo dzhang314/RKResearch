@@ -1,0 +1,2 @@
+Single changed clean abscissa: the original three integrals force the normalized endpoint to solve 5y^3-36y^2+90y-80=0.
+Its degree is preserved modulo 11, where it has no root. The two remaining quadratic factors are positive on the reals.

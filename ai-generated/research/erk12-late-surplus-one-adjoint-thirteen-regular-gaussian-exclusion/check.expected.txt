@@ -1,0 +1,3 @@
+Nonfixed varying label: ten donor/outer-first profiles, both 4-by-5 ranks are four in each.
+Fixed varying label: 20 ordered pairs of fixed interiors, two distinct scale roots at each, three possible last Gaussian labels.
+All 120 systems have a quadratic endpoint-marker determinant with unit leading coefficient and a coprime corrected-primitive determinant.

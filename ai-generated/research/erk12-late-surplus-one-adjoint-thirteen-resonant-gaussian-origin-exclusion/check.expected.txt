@@ -1,0 +1,2 @@
+All 60 fixed-donor, ordered Gaussian and origin-change choices have unit interpolation determinants.
+In every case the endpoint-marker quadratic has full degree and is jointly coprime to the two primitive cubics.

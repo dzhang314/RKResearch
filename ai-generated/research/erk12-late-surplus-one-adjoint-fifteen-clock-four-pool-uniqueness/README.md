@@ -1,0 +1,29 @@
+# At fifteen abscissae at most one interior donor uses four recipient pools
+
+**Theorem.** In the real neutral aligned, full-spread late-surplus width-nineteen, head-one single-clock second-adjoint chart, suppose there are the maximum fifteen distinct numerical abscissae. Of the five interior compensated donors, **at least four must use five or more distinct recipient abscissae**; at most one can use exactly four. The count is of genuine nonzero scalar pools of original-stage coefficients. In the same chart at *any* clock count, a four-recipient interior donor needs at least two recipient nodes outside the seven fixed abscissae and the prescribed nonfixed half clock together. This is an obstruction to an original transfer pattern, not an exclusion of the unconstrained nineteen-stage method.
+
+## Two scalar recipient constraints
+
+Write \(L\) for the seven fixed Lobatto abscissae, and \(H=L\cup\{1-v/2\}\) for those plus the compulsory forward half clock, with \(v\) one of the five interior fixed nodes. For an interior donor \(t\), its genuine normalized scalar rule integrates through degree five on \([0,t]\). If it has four recipient nodes their monic nodal quartic is therefore orthogonal to \(1,x\) on that interval. Denote \(\mu_j(P;t)=\int_0^t x^jP(x)\,dx\).
+
+Suppose three distinct nodes \(a,b,c\) are in \(H\). For \(P=(x-a)(x-b)(x-c)\), the necessary fourth root \(y\) gives \(\mu_1-y\mu_0=\mu_2-y\mu_1=0\). But \(\mu_0\mu_2-\mu_1^2\ne0\) for **all 1,400** choices of \(v,t\) and such a prescribed triple. This proves the assertion for every clock count.
+
+If exactly two prescribed nodes \(a,b\) occur, let \(P=(x-a)(x-b)\). Its four moments give the unique monic quadratic \(Q=x^2+dx+k\) for the other two roots:
+\[
+ \Delta=\mu_0\mu_2-\mu_1^2,\qquad
+ d=(\mu_1\mu_2-\mu_0\mu_3)/\Delta,\qquad
+ k=(\mu_1\mu_3-\mu_2^2)/\Delta.
+\]
+All 700 denominators are units at the common place; every such quadratic has nonzero discriminant and avoids \(H\). Not every quadratic is claimed to have admissible real roots. For any two **different** interior donors and any two prescribed pairs at the same physical half clock, their respective quadratics have gcd one: 39,200 checks, allowing the same prescribed node or pair to occur in both rules. In particular the two additional abscissae for distinct such donors are disjoint, even if the roots lie outside the fixed field.
+
+## Why the maximum clock count allows only one quartet
+
+With fifteen abscissae every sixth-grade feature is constant on every fibre. The [original forward quadratic support argument](../erk12-late-surplus-one-adjoint-fifteen-clock-pole/README.md#the-forward-defect-on-a-maximal-clock-set) requires at least **five distinct dirty abscissae**, where \(d=A\mathbf c-\mathbf c^{\odot2}/2\ne0\); this part of the argument does not require a Gaussian donor. In brief, one dirty label would force a cubic disagreement on a constant fibre, two or three make \(F_3\) or \(F_4\) invariant with insufficient next growth, and four leave an invariant four-dimensional part of the rank-five \(F_5\) in conflict with its two-dimensional clock gain. All seven fixed fibres are clean, so there are at most **three nonfixed clean numerical abscissae** in the whole tableau.
+
+For any genuine four-recipient rule, the extracted order-six tableau annihilates \(d,Cd,C^2d,C^3d\). Off-support no fibrewise-constant mark transfers. On the four recipient nodes the four equations form a nonsingular Vandermonde system in the products of the nonzero scalar weights and the four values of \(d\). Each of these values must be zero. Thus the quartet lies in the seven fixed labels and the at most three common nonfixed clean labels. In particular it includes either two fixed and two nonfixed nodes or one fixed and three nonfixed nodes. Two different donors cannot both have the former pattern: the pairs of nonfixed nodes belonging to fixed pairs are disjoint by the preceding quadratic test, whereas four different nonfixed clean nodes are not available.
+
+For different donors \(t,u\), consider the mixed case: the first has fixed pair \(a,b\in L\) and the second has just one fixed node \(c\in L\). Its three nonfixed nodes would have to include **both** roots of \(Q=Q_{t,a,b}\); all possible available nonfixed clean nodes are already needed. Its fourth factor \(x-y\) must satisfy the two orthogonality equations with the known cubic \(P=(x-c)Q\) on \([0,u]\). The necessary determinant \(\mu_0(P;u)\mu_2(P;u)-\mu_1(P;u)^2\) is nonzero in all \(5\cdot4\binom72\cdot7=2{,}940\) choices. No assumptions on \(y\) or any individual coefficient are needed.
+
+Finally if both donors use one fixed and three nonfixed nodes, they share the **same three** nonfixed clean labels. Their common monic cubic \(G\) must make \((x-a)G\) orthogonal to \(1,x\) on \([0,t]\), and \((x-b)G\) orthogonal to \(1,x\) on \([0,u]\), where \(a,b\) are their respective fixed nodes. In the four coefficients of \(G\) these are four homogeneous linear equations. For all \(\binom52 7^2=490\) choices the corresponding moment matrix has nonzero determinant at the same place. It has no nonzero cubic in its kernel. The three possible patterns for a second four-recipient donor have now all failed.
+
+The fixed-field arithmetic is evaluated above \(10{,}000{,}019\); the five interior roots split distinctly, every divided quantity has nonzero reduction, and the compared quadratics remain monic. Nonzero reduced determinants and unit reduced gcds thus disprove the stated characteristic-zero equalities, even for common roots in an extension field. The [four-recipient lower bound](../erk12-late-surplus-one-adjoint-four-recipient-pools-required/README.md) then gives the five-or-more conclusion for at least four donors. The unrestricted real ERK12 interval is unchanged.

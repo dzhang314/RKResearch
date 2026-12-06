@@ -1,0 +1,2 @@
+1400 three-prescribed moment obstructions; 700 nondegenerate two-prescribed quadratics, all 39200 cross-donor pairs coprime.
+2940 two-fixed/one-fixed determinants and 490 one-fixed/one-fixed moment matrices are nonsingular.

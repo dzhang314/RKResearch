@@ -1,0 +1,2 @@
+The 43200-scaled one-clean determinant is a sum of two rational squares with positive coefficients plus 7/12.
+All 630 two-clean quartic-rule prefix determinants are units modulo their monic quadratic, including either root/order.

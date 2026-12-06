@@ -1,0 +1,1 @@
+All 105 fixed critical denominators are units and all 315 within-quartet pairs are separated.

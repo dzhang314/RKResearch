@@ -1,0 +1,32 @@
+{
+ "10": {
+  "compressedFixture": "p10-author.csv.gz",
+  "gitBlob": "2058ff592ef15e4f62b8364889d6c5fb9de21e4e",
+  "sha256": "a44066ed88484ceb0f600b1530040965e3c2e93b27f987bd1fc96cf36843aaae",
+  "url": "https://raw.githubusercontent.com/JunyuanHe/qdwithclustersminimalv1-rk-tableaux/main/standard%20methods/csv/QDWithClustersMinimalV1_p10_s22_bigfloat512.csv"
+ },
+ "12": {
+  "compressedFixture": "p12-author.csv.gz",
+  "gitBlob": "1baec2c6ce5b106ae560225b4a91c8c649425350",
+  "sha256": "d9819cdd5aa3d05212d303e136657a3f8c83989f47be5b6cf7d61448a93f3e60",
+  "url": "https://raw.githubusercontent.com/JunyuanHe/qdwithclustersminimalv1-rk-tableaux/main/standard%20methods/csv/QDWithClustersMinimalV1_p12_s32_bigfloat512.csv"
+ },
+ "4": {
+  "compressedFixture": "p4-author.csv.gz",
+  "gitBlob": "5b1ef9356b7f2d08aaa3365211ced960f989a40e",
+  "sha256": "6d8a59461f6ad13234cc8b0864b03187fba9acf61632b2e2fd754535f1f88e98",
+  "url": "https://raw.githubusercontent.com/JunyuanHe/qdwithclustersminimalv1-rk-tableaux/main/standard%20methods/csv/QDWithClustersMinimalV1_p4_s4_bigfloat512.csv"
+ },
+ "6": {
+  "compressedFixture": "p6-author.csv.gz",
+  "gitBlob": "c393c6ccc9e30f0c8a9533a7fc91d794f9c54d9a",
+  "sha256": "dd50363fe629b62c0d12cec3b8cd7fedec0c18c1f99b5709c6019da7e1ed0260",
+  "url": "https://raw.githubusercontent.com/JunyuanHe/qdwithclustersminimalv1-rk-tableaux/main/standard%20methods/csv/QDWithClustersMinimalV1_p6_s8_bigfloat512.csv"
+ },
+ "8": {
+  "compressedFixture": "p8-author.csv.gz",
+  "gitBlob": "8d9806f69646ab61cdda2f0ffd471a98d5af1cf6",
+  "sha256": "9e6737e451cf4454b9b9c45b36994ba53adeee8b21b020ac7e61e1458a61a507",
+  "url": "https://raw.githubusercontent.com/JunyuanHe/qdwithclustersminimalv1-rk-tableaux/main/standard%20methods/csv/QDWithClustersMinimalV1_p8_s14_bigfloat512.csv"
+ }
+}

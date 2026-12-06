@@ -1,0 +1,246 @@
+{
+ "10": {
+  "DDefectsChecked": 5,
+  "DDifferenceRowsChecked": 6,
+  "QDefectsChecked": 4,
+  "authorExport": {
+   "entriesCompared": 528,
+   "maxAbsoluteDiscrepancyUpper": 1.4151117648701436e-151,
+   "maximalDiscrepancyLocation": [
+    11,
+    6
+   ],
+   "sourceSha256": "a44066ed88484ceb0f600b1530040965e3c2e93b27f987bd1fc96cf36843aaae",
+   "zeroLocationsWithNonzeroDecimal": 3
+  },
+  "quadratureChecked": 10,
+  "stageGroups": {
+   "D": {
+    "1": [
+     20
+    ],
+    "2": [
+     18,
+     19
+    ],
+    "3": [
+     15,
+     16,
+     17
+    ],
+    "4": [
+     11,
+     12,
+     13,
+     14
+    ]
+   },
+   "Q": {
+    "1": [
+     1
+    ],
+    "2": [
+     2,
+     3
+    ],
+    "3": [
+     4,
+     5,
+     6
+    ]
+   },
+   "endpoint": 21,
+   "ghost": [
+    7,
+    8,
+    9,
+    10
+   ]
+  }
+ },
+ "12": {
+  "DDefectsChecked": 6,
+  "DDifferenceRowsChecked": 10,
+  "QDefectsChecked": 5,
+  "authorExport": {
+   "entriesCompared": 1088,
+   "maxAbsoluteDiscrepancyUpper": 8.772773531748222e-151,
+   "maximalDiscrepancyLocation": [
+    16,
+    8
+   ],
+   "sourceSha256": "d9819cdd5aa3d05212d303e136657a3f8c83989f47be5b6cf7d61448a93f3e60",
+   "zeroLocationsWithNonzeroDecimal": 5
+  },
+  "quadratureChecked": 12,
+  "stageGroups": {
+   "D": {
+    "1": [
+     30
+    ],
+    "2": [
+     28,
+     29
+    ],
+    "3": [
+     25,
+     26,
+     27
+    ],
+    "4": [
+     21,
+     22,
+     23,
+     24
+    ],
+    "5": [
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   },
+   "Q": {
+    "1": [
+     1
+    ],
+    "2": [
+     2,
+     3
+    ],
+    "3": [
+     4,
+     5,
+     6
+    ],
+    "4": [
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "endpoint": 31,
+   "ghost": [
+    11,
+    12,
+    13,
+    14,
+    15
+   ]
+  }
+ },
+ "4": {
+  "DDefectsChecked": 2,
+  "DDifferenceRowsChecked": 0,
+  "QDefectsChecked": 1,
+  "authorExport": {
+   "entriesCompared": 24,
+   "maxAbsoluteDiscrepancyUpper": 1.492e-154,
+   "maximalDiscrepancyLocation": [
+    3,
+    1
+   ],
+   "sourceSha256": "6d8a59461f6ad13234cc8b0864b03187fba9acf61632b2e2fd754535f1f88e98",
+   "zeroLocationsWithNonzeroDecimal": 3
+  },
+  "quadratureChecked": 4,
+  "stageGroups": {
+   "D": {
+    "1": [
+     2
+    ]
+   },
+   "Q": {},
+   "endpoint": 3,
+   "ghost": [
+    1
+   ]
+  }
+ },
+ "6": {
+  "DDefectsChecked": 3,
+  "DDifferenceRowsChecked": 1,
+  "QDefectsChecked": 2,
+  "authorExport": {
+   "entriesCompared": 80,
+   "maxAbsoluteDiscrepancyUpper": 6.69711129695532e-154,
+   "maximalDiscrepancyLocation": [
+    7,
+    4
+   ],
+   "sourceSha256": "dd50363fe629b62c0d12cec3b8cd7fedec0c18c1f99b5709c6019da7e1ed0260",
+   "zeroLocationsWithNonzeroDecimal": 1
+  },
+  "quadratureChecked": 6,
+  "stageGroups": {
+   "D": {
+    "1": [
+     6
+    ],
+    "2": [
+     4,
+     5
+    ]
+   },
+   "Q": {
+    "1": [
+     1
+    ]
+   },
+   "endpoint": 7,
+   "ghost": [
+    2,
+    3
+   ]
+  }
+ },
+ "8": {
+  "DDefectsChecked": 4,
+  "DDifferenceRowsChecked": 3,
+  "QDefectsChecked": 3,
+  "authorExport": {
+   "entriesCompared": 224,
+   "maxAbsoluteDiscrepancyUpper": 3.6057125550207196e-152,
+   "maximalDiscrepancyLocation": [
+    7,
+    3
+   ],
+   "sourceSha256": "9e6737e451cf4454b9b9c45b36994ba53adeee8b21b020ac7e61e1458a61a507",
+   "zeroLocationsWithNonzeroDecimal": 3
+  },
+  "quadratureChecked": 8,
+  "stageGroups": {
+   "D": {
+    "1": [
+     12
+    ],
+    "2": [
+     10,
+     11
+    ],
+    "3": [
+     7,
+     8,
+     9
+    ]
+   },
+   "Q": {
+    "1": [
+     1
+    ],
+    "2": [
+     2,
+     3
+    ]
+   },
+   "endpoint": 13,
+   "ghost": [
+    4,
+    5,
+    6
+   ]
+  }
+ }
+}

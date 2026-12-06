@@ -1,0 +1,6 @@
+'RKCert.NearOrder.explicit_topSpine_stage_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.NearOrder.explicit_order_spine_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.NearOrder.gapTwo_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKCert.NearOrder.gapThree_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.ERK.topSpine_stage_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKResearch.ERK.order_stage_bound_via_spines' depends on axioms: [propext, Classical.choice, Quot.sound]

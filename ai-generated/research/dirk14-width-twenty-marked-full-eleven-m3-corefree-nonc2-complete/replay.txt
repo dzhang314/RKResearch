@@ -1,0 +1,9 @@
+dirk14-width-twenty-terminal-one-cubic-normalization 7
+dirk14-width-twenty-marked-rank-six-zero-pool-projection 7
+dirk14-width-twenty-marked-live-nonc2-unit-thirteen 8
+dirk14-width-twenty-marked-live-nonc2-final-mesh 7
+dirk14-width-twenty-marked-delta-one-zero-pool-complete 7
+dirk14-width-twenty-marked-live-nonc2-complete 7
+dirk14-width-twenty-marked-extra-seventh-two-clean-mesh 7
+dirk14-width-twenty-marked-extra-seventh-clean-prefix-ranks 7
+Verified 8 direct mathematical endpoint manifests and all entries.

@@ -1,0 +1,7 @@
+# Scope, dependency and audit record
+
+Both standalone replay programs use only JavaScript integer or exact rational arithmetic, Node.js standard library, and fixed deterministic seeds (where used). No third-party packages, external data, network access or compiler lease is required. The proofs are independent of the empirical replay.
+
+Native definitions and providers to reuse are listed in NATIVE-PLAN.md, including the existing reviewed FiniteRootedTree, DefectFiltrationOrder, FiniteRootedSeriesCertificate, CanonicalProfileCoalesce, CanonicalVisiblePrune, CanonicalProfilePrune, CanonicalSplitUniqueness, CanonicalReducedUniqueness and AbstractContextModel modules. No new native theorem is claimed here. Previous related mathematical packets: rk-tree-stump-minimal-realization (414cfe65), full-chain identifiability (0dbea3a7), and rk-tree-stump-sharp-rank-defect (manifest b2849690fc83997f5406cc2e5af81e6f600aa86d93e94d0e8e531fad3d5d2d2d).
+
+Independent mathematical audit, 2026-12-06 UTC: all §§1–4 PASS, including raw divided-power quotient and shape generation over arbitrary commutative unital rings, paid units for normalized and adjacent variants, exact stage-only grade-first queue, actual dual chain/stump restrictions, binomial transforms and commutator. Independent exact reproductions by the root can use ./reproduce.sh. Small finite-field and composite-ring verification is supporting evidence, not the general proof or a real construction.

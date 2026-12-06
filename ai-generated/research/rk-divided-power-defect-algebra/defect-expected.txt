@@ -1,0 +1,6 @@
+Divided-power algebra: 1205 rooted-tree integer multiplicities through order 10, 9261 exact associativity identities and 441 Rota–Baxter Pascal identities.
+Generated defect spaces: 540 prime-field and 180 composite-ring random tableaux, 5400 grade tests, 22500 actual vector identities, 3560 unit-budget equalities. All raw RB spans exact over every ring; all normalized forward inclusions and queue/direct matches pass. Without paid units: normalized G strictly larger 102, raw/normalized unequal 137, adjacent/raw unequal 1.
+First exact unit-condition counterexample: {"modulus":2,"A":[[0,0,0,1],[1,0,1,0],[0,0,1,0],[1,1,0,0]],"grade":4,"normalizedSize":8,"generatedSize":16}.
+Exhaustive all-tree versus quadrature/primitive, chain/RB and chain/adjacent criteria: 5400 grade checks, 183 quadrature passes, 179 complete order passes.
+Exact stage-only high-order checker over F193: [order,stages,candidates through order+1,retained through order+1,defect rank at attained order,first failure] [[2,1,1,1,0,3],[4,3,8,3,2,5],[6,6,20,6,5,7],[8,10,41,10,9,9],[10,15,76,15,14,11],[12,21,132,21,20,13],[14,28,217,28,27,15],[16,36,341,36,35,17],[18,45,515,45,44,19],[20,55,752,55,54,21]].
+Two composite-ring exact order-three controls and small exact midpoint-extrapolation exhaustive controls passed.

@@ -1,0 +1,2 @@
+Dual chain-stump coefficient recurrence: 1178 exact words through cost 6 agree with independent kernel Taylor derivation, 2356 composite-ring coefficient transports, 651 binomial powers and 651 commutator checks.
+Actual order-p rational tableaux: 7 extrapolation bases order 2..8, 353 rooted conditions, 634 rising-chain reads, 1142 repeated clock-row and 2162 arbitrary-tree multiplication reductions.

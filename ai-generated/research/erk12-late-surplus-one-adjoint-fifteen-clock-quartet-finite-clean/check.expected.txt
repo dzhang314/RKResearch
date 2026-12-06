@@ -1,0 +1,3 @@
+45 one-fixed and 20 two-fixed witness clock configurations: all 660 two-early and 660 three-early inverses verified.
+The special rank-drop factor 3u-4v and the exceptional ratio 297/256 were checked symbolically.
+All 180 one-fixed substitutions and all 80 two-fixed substitutions exclude simultaneous exceptional clock and defect ratios.

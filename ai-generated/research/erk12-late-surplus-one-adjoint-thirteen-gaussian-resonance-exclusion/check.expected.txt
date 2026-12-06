@@ -1,0 +1,3 @@
+A: 180 assignments, twenty-one cubic and seven quintic residuals each, full degree and joint gcd one.
+B: 180 assignments, twenty-one quadratic and seven cubic resultants each, full degree and joint gcd one.
+C: 180 assignments, twenty-one cubic and seven quintic residuals each, full degree and joint gcd one.

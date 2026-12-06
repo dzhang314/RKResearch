@@ -1,0 +1,2 @@
+All 60 Gaussian-e and 40 Gaussian-s origin assignments have unit interpolation determinants, using v_b=g_b/[b(b-2)].
+In every case the endpoint-marker quadratic has full degree and is jointly coprime to the two primitive cubics.

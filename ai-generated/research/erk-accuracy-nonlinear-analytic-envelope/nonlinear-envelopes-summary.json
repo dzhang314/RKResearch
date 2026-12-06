@@ -1,0 +1,527 @@
+{
+  "counts": {
+    "masses": 40,
+    "profiles": 45,
+    "records": 1800
+  },
+  "fullUncompressedSHA256": "fb19bc2b52b0100476171c746be43fc490dc271e913befd6dcf3841185981403",
+  "sourceHashes": {
+    "catalog.json": "873722c90afa4b1dad4a6dddb56bfae1f6c003485ec3414aa432b2a687729f18",
+    "local-observations.json.gz": "d8175cc6ddcbfdf681670d021557f3fc0c03cf1b21cdd0922fd95a4191c8f581",
+    "methods.json": "55438505fd3d2472cead9a3beff56344318d48ca6911ac49f15a7a132efd9829",
+    "references.json.gz": "2426d12289926501dbfe4cdfba256c2161933aae7102b8abcac48b58742bbfc2"
+  },
+  "summary": {
+    "counts": {
+      "chordIntervalChecks": 45,
+      "chordIntervalStrictlyInside": 45,
+      "eligibleDesigns": 45,
+      "eligibleObservations": 1800,
+      "fullProxyCheck": 1350,
+      "fullStageTailFinite": 1800,
+      "fullStageTailWithinFactor1p1": 1403,
+      "fullStageTailWithinFactor2": 1579,
+      "fullTailFinite": 1350,
+      "fullWithinFactor1p1": 336,
+      "fullWithinFactor2": 407,
+      "profileProxyCheck": 1800,
+      "profileStageTailFinite": 1800,
+      "profileStageTailWithinFactor1p1": 1673,
+      "profileStageTailWithinFactor2": 1743,
+      "profileTailFinite": 1800,
+      "profileWithinFactor1p1": 764,
+      "profileWithinFactor2": 878,
+      "scalarTreeCoefficientChecks": 180
+    },
+    "methods": 40,
+    "quantiles": {
+      "euclideanProxyOverFullStageTailUpper": [
+        3.28304096458854e-10,
+        1.2425654779248844e-05,
+        0.0005333871229696379,
+        0.010105929949238795,
+        0.1116043784684976
+      ],
+      "euclideanProxyOverFullUpper": [
+        7.597755751364892e-99,
+        8.122929352508847e-17,
+        9.340563612231272e-07,
+        0.005918731546801138,
+        0.11160099673802429
+      ],
+      "euclideanProxyOverProfileStageTailUpper": [
+        2.4684275605839815e-07,
+        0.00022811136606269846,
+        0.0036165280412529463,
+        0.17772422384776967,
+        0.38747937091073337
+      ],
+      "euclideanProxyOverProfileUpper": [
+        1.1472785244131595e-77,
+        4.6234079779314293e-14,
+        0.000474371022844685,
+        0.046943246414349896,
+        0.3874793709103311
+      ],
+      "fullStageTailImprovement": [
+        1.0,
+        1.0000023670754044,
+        886.850511351237,
+        1473977809624.2917,
+        5.353468403748003e+92
+      ],
+      "fullStageTailUpperOverLower": [
+        1.0000000000000067,
+        1.0000000032200937,
+        1.0004520882523125,
+        2.731657303329173,
+        1440.8401796493101
+      ],
+      "fullUpperOverLower": [
+        1.0000000000000067,
+        1.0000283321161276,
+        887.6910209643618,
+        1666068036899.8862,
+        9.653541657043954e+93
+      ],
+      "profileStageTailImprovement": [
+        1.0,
+        1.000000046960361,
+        2.7468550613212868,
+        9865144414.607685,
+        6.661680018766849e+73
+      ],
+      "profileStageTailUpperOverLower": [
+        1.0000000000000004,
+        1.0000000001590774,
+        1.0000048131134354,
+        1.0349194240078539,
+        73.95341820808582
+      ],
+      "profileUpperOverLower": [
+        1.0000000000000004,
+        1.000000118013029,
+        2.746859394614765,
+        12140073486.01092,
+        8.067610210042652e+73
+      ],
+      "rho": [
+        0.014636993408203125,
+        0.019976756866018703,
+        0.08697509765625,
+        0.3311458333333333,
+        0.5078125
+      ]
+    },
+    "skills": {
+      "all": {
+        "convL1": {
+          "concordance": 0.7895235605353472,
+          "pairs": 7335,
+          "ratioSkill": 0.6956618387991814
+        },
+        "fullPartial": {
+          "concordance": 0.8037353252412285,
+          "pairs": 7335,
+          "ratioSkill": 0.5666901683032647
+        },
+        "profilePartial": {
+          "concordance": 0.8286799875505951,
+          "pairs": 7335,
+          "ratioSkill": 0.7546479841897569
+        },
+        "profilePrincipal": {
+          "concordance": 0.8208074696545485,
+          "pairs": 7335,
+          "ratioSkill": 0.7867410679074718
+        },
+        "relativeMax": {
+          "concordance": 0.7855198257080794,
+          "pairs": 7335,
+          "ratioSkill": 0.7480099121006469
+        },
+        "signedPrincipal": {
+          "concordance": 0.9515941487706455,
+          "pairs": 7335,
+          "ratioSkill": 0.716760758488753
+        },
+        "signedTwoGrade": {
+          "concordance": 0.9995555555555803,
+          "pairs": 7335,
+          "ratioSkill": 0.9972129974046615
+        }
+      },
+      "omit-bouc-wen-positive-branch": {
+        "convL1": {
+          "concordance": 0.7833037659508367,
+          "pairs": 5868,
+          "ratioSkill": 0.6903831272163774
+        },
+        "fullPartial": {
+          "concordance": 0.7928920012449542,
+          "pairs": 5868,
+          "ratioSkill": 0.5220060545703766
+        },
+        "profilePartial": {
+          "concordance": 0.8238702147525793,
+          "pairs": 5868,
+          "ratioSkill": 0.7406505602473026
+        },
+        "profilePrincipal": {
+          "concordance": 0.8216504824152009,
+          "pairs": 5868,
+          "ratioSkill": 0.7966170152695798
+        },
+        "relativeMax": {
+          "concordance": 0.7888188608776981,
+          "pairs": 5868,
+          "ratioSkill": 0.7697210130154559
+        },
+        "signedPrincipal": {
+          "concordance": 0.9513096794273451,
+          "pairs": 5868,
+          "ratioSkill": 0.7027885441940971
+        },
+        "signedTwoGrade": {
+          "concordance": 0.999444444444464,
+          "pairs": 5868,
+          "ratioSkill": 0.9967028584514104
+        }
+      },
+      "omit-gle-exponential-memory": {
+        "convL1": {
+          "concordance": 0.8077130407718768,
+          "pairs": 5868,
+          "ratioSkill": 0.7011931219609944
+        },
+        "fullPartial": {
+          "concordance": 0.8284933084344984,
+          "pairs": 5868,
+          "ratioSkill": 0.6168821374576557
+        },
+        "profilePartial": {
+          "concordance": 0.8402296918767638,
+          "pairs": 5868,
+          "ratioSkill": 0.7384900407350162
+        },
+        "profilePrincipal": {
+          "concordance": 0.8282408963585585,
+          "pairs": 5868,
+          "ratioSkill": 0.7598484323165999
+        },
+        "relativeMax": {
+          "concordance": 0.7830071584189353,
+          "pairs": 5868,
+          "ratioSkill": 0.737434176597096
+        },
+        "signedPrincipal": {
+          "concordance": 0.946377840024916,
+          "pairs": 5868,
+          "ratioSkill": 0.9027141742616006
+        },
+        "signedTwoGrade": {
+          "concordance": 0.999444444444464,
+          "pairs": 5868,
+          "ratioSkill": 0.9994470722417991
+        }
+      },
+      "omit-moving-mesh-equidistribution": {
+        "convL1": {
+          "concordance": 0.7906299408652483,
+          "pairs": 5868,
+          "ratioSkill": 0.6865800427720719
+        },
+        "fullPartial": {
+          "concordance": 0.8071739807034066,
+          "pairs": 5868,
+          "ratioSkill": 0.5799759485435312
+        },
+        "profilePartial": {
+          "concordance": 0.8366361655773559,
+          "pairs": 5868,
+          "ratioSkill": 0.7763675656506452
+        },
+        "profilePrincipal": {
+          "concordance": 0.8238851540616368,
+          "pairs": 5868,
+          "ratioSkill": 0.7838714028399733
+        },
+        "relativeMax": {
+          "concordance": 0.7757279800809321,
+          "pairs": 5868,
+          "ratioSkill": 0.7210722448803712
+        },
+        "signedPrincipal": {
+          "concordance": 0.9609371304077358,
+          "pairs": 5868,
+          "ratioSkill": 0.6632238240898031
+        },
+        "signedTwoGrade": {
+          "concordance": 1.0000000000000193,
+          "pairs": 5868,
+          "ratioSkill": 0.9969667366393251
+        }
+      },
+      "omit-nonlocal-aggregation-gradient": {
+        "convL1": {
+          "concordance": 0.7854568938686667,
+          "pairs": 5868,
+          "ratioSkill": 0.7115421052094661
+        },
+        "fullPartial": {
+          "concordance": 0.7897335823218267,
+          "pairs": 5868,
+          "ratioSkill": 0.5364878381705129
+        },
+        "profilePartial": {
+          "concordance": 0.8172882041705639,
+          "pairs": 5868,
+          "ratioSkill": 0.752972103918419
+        },
+        "profilePrincipal": {
+          "concordance": 0.8199256146903275,
+          "pairs": 5868,
+          "ratioSkill": 0.8139244016194976
+        },
+        "relativeMax": {
+          "concordance": 0.7983457827575552,
+          "pairs": 5868,
+          "ratioSkill": 0.7845298385595461
+        },
+        "signedPrincipal": {
+          "concordance": 0.9521322751322914,
+          "pairs": 5868,
+          "ratioSkill": 0.681452072270946
+        },
+        "signedTwoGrade": {
+          "concordance": 0.9994444444444638,
+          "pairs": 5868,
+          "ratioSkill": 0.9966112357838955
+        }
+      },
+      "omit-periodic-ionic-electrodiffusion": {
+        "convL1": {
+          "concordance": 0.7805141612200556,
+          "pairs": 5868,
+          "ratioSkill": 0.6883907327770992
+        },
+        "fullPartial": {
+          "concordance": 0.8003837535014121,
+          "pairs": 5868,
+          "ratioSkill": 0.5842194567259238
+        },
+        "profilePartial": {
+          "concordance": 0.8253756613756723,
+          "pairs": 5868,
+          "ratioSkill": 0.7654322408703444
+        },
+        "profilePrincipal": {
+          "concordance": 0.8103352007469768,
+          "pairs": 5868,
+          "ratioSkill": 0.7766571558906621
+        },
+        "relativeMax": {
+          "concordance": 0.7816993464052401,
+          "pairs": 5868,
+          "ratioSkill": 0.7236143317817807
+        },
+        "signedPrincipal": {
+          "concordance": 0.9472138188608952,
+          "pairs": 5868,
+          "ratioSkill": 0.640232011661181
+        },
+        "signedTwoGrade": {
+          "concordance": 0.9994444444444638,
+          "pairs": 5868,
+          "ratioSkill": 0.996448624402636
+        }
+      },
+      "p4": {
+        "convL1": {
+          "concordance": 0.6888888888888884,
+          "pairs": 90,
+          "ratioSkill": -1.8066250756726534
+        },
+        "fullPartial": {
+          "concordance": 0.6888888888888884,
+          "pairs": 90,
+          "ratioSkill": -1.583025324096901
+        },
+        "profilePartial": {
+          "concordance": 0.6888888888888884,
+          "pairs": 90,
+          "ratioSkill": -0.3183117933850452
+        },
+        "profilePrincipal": {
+          "concordance": 0.6888888888888884,
+          "pairs": 90,
+          "ratioSkill": -0.30048094985284557
+        },
+        "relativeMax": {
+          "concordance": 0.4999999999999992,
+          "pairs": 90,
+          "ratioSkill": 0.0
+        },
+        "signedPrincipal": {
+          "concordance": 0.9111111111111099,
+          "pairs": 90,
+          "ratioSkill": 0.9978149839730809
+        },
+        "signedTwoGrade": {
+          "concordance": 0.9999999999999984,
+          "pairs": 90,
+          "ratioSkill": 0.9999994022484837
+        }
+      },
+      "p5": {
+        "convL1": {
+          "concordance": 0.938624338624312,
+          "pairs": 1890,
+          "ratioSkill": 0.7908606462478751
+        },
+        "fullPartial": {
+          "concordance": 0.9349206349206086,
+          "pairs": 1890,
+          "ratioSkill": 0.7691288131596815
+        },
+        "profilePartial": {
+          "concordance": 0.9608465608465326,
+          "pairs": 1890,
+          "ratioSkill": 0.8663458674253706
+        },
+        "profilePrincipal": {
+          "concordance": 0.9513227513227238,
+          "pairs": 1890,
+          "ratioSkill": 0.8900058101088273
+        },
+        "relativeMax": {
+          "concordance": 0.9703703703703415,
+          "pairs": 1890,
+          "ratioSkill": 0.9350231603634732
+        },
+        "signedPrincipal": {
+          "concordance": 0.9941798941798635,
+          "pairs": 1890,
+          "ratioSkill": 0.9842064407712346
+        },
+        "signedTwoGrade": {
+          "concordance": 0.9999999999999689,
+          "pairs": 1890,
+          "ratioSkill": 0.9896568506769631
+        }
+      },
+      "p6": {
+        "convL1": {
+          "concordance": 0.8320000000000575,
+          "pairs": 3375,
+          "ratioSkill": 0.6507011482971651
+        },
+        "fullPartial": {
+          "concordance": 0.8441481481482078,
+          "pairs": 3375,
+          "ratioSkill": 0.6386887731746915
+        },
+        "profilePartial": {
+          "concordance": 0.8405925925926516,
+          "pairs": 3375,
+          "ratioSkill": 0.7206254542282855
+        },
+        "profilePrincipal": {
+          "concordance": 0.8402962962963553,
+          "pairs": 3375,
+          "ratioSkill": 0.7264605547474562
+        },
+        "relativeMax": {
+          "concordance": 0.8386666666667235,
+          "pairs": 3375,
+          "ratioSkill": 0.7265444074229817
+        },
+        "signedPrincipal": {
+          "concordance": 0.9688888888889712,
+          "pairs": 3375,
+          "ratioSkill": 0.03925000196774775
+        },
+        "signedTwoGrade": {
+          "concordance": 1.000000000000088,
+          "pairs": 3375,
+          "ratioSkill": 0.9992793680392547
+        }
+      },
+      "p7": {
+        "convL1": {
+          "concordance": 0.7155555555555578,
+          "pairs": 450,
+          "ratioSkill": 0.6937474477163058
+        },
+        "fullPartial": {
+          "concordance": 0.7977777777777806,
+          "pairs": 450,
+          "ratioSkill": 0.42517403975621904
+        },
+        "profilePartial": {
+          "concordance": 0.8288888888888919,
+          "pairs": 450,
+          "ratioSkill": 0.7227826456762316
+        },
+        "profilePrincipal": {
+          "concordance": 0.7888888888888916,
+          "pairs": 450,
+          "ratioSkill": 0.7803454324549224
+        },
+        "relativeMax": {
+          "concordance": 0.8022222222222251,
+          "pairs": 450,
+          "ratioSkill": 0.6822453185551708
+        },
+        "signedPrincipal": {
+          "concordance": 0.895555555555559,
+          "pairs": 450,
+          "ratioSkill": 0.8504665415385587
+        },
+        "signedTwoGrade": {
+          "concordance": 0.9977777777777819,
+          "pairs": 450,
+          "ratioSkill": 0.9985101753434463
+        }
+      },
+      "p8": {
+        "convL1": {
+          "concordance": 0.7725490196078406,
+          "pairs": 1530,
+          "ratioSkill": 0.6566453924631017
+        },
+        "fullPartial": {
+          "concordance": 0.7529411764705858,
+          "pairs": 1530,
+          "ratioSkill": 0.6325850324015169
+        },
+        "profilePartial": {
+          "concordance": 0.824183006535945,
+          "pairs": 1530,
+          "ratioSkill": 0.7624408528503163
+        },
+        "profilePrincipal": {
+          "concordance": 0.8346405228758143,
+          "pairs": 1530,
+          "ratioSkill": 0.7681620626072552
+        },
+        "relativeMax": {
+          "concordance": 0.8163398692810431,
+          "pairs": 1530,
+          "ratioSkill": 0.7401384826030899
+        },
+        "signedPrincipal": {
+          "concordance": 0.9882352941176438,
+          "pairs": 1530,
+          "ratioSkill": 0.9941034998728023
+        },
+        "signedTwoGrade": {
+          "concordance": 0.9999999999999967,
+          "pairs": 1530,
+          "ratioSkill": 0.9999579477484178
+        }
+      }
+    },
+    "treesThroughN": 7813
+  }
+}

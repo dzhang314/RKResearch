@@ -1,0 +1,54 @@
+{
+  "audit_names": [
+    [
+      "RKResearch.Certified.Graded.DepthNine.RegularClock.reflected_mul",
+      [
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    [
+      "RKResearch.Certified.Graded.DepthNine.RegularClock.shifted_mul",
+      [
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    [
+      "RKResearch.Certified.Graded.DepthNine.RegularClock.scaled_gates",
+      [
+        "Quot.sound",
+        "propext"
+      ]
+    ],
+    [
+      "RKResearch.Certified.Graded.DepthNine.RegularClock.original_integral_zero",
+      [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    ]
+  ],
+  "audit_sha256": "71b29bda9527923c5658f5bd696b5acc2dcbd257972f431b08e12b1c0200fb64",
+  "checks": [
+    {
+      "elapsed": 7.323,
+      "module": "RKCert.ReviewedNative.SDIRK8RegularIntegralClockCore",
+      "peak_kib": 1482580,
+      "source_sha256": "597f801d77f28f2f71cd223780aebec7a202ec256c191596cbb1003a6eb7700c"
+    },
+    {
+      "elapsed": 1.507,
+      "module": "RKCert.ReviewedNative.SDIRK8OriginalIntegralClockZero",
+      "peak_kib": 1604352,
+      "source_sha256": "03064f47c11a4619ff8ed66cc8b95c370250d4caca76ce465652a4cdf1dbab97"
+    },
+    {
+      "elapsed": 8.174,
+      "module": "RKCert.ReviewedNative.SDIRK8OriginalIntegralClockZeroAudit",
+      "peak_kib": 1449680,
+      "source_sha256": "e09d7320eadd28a5ce110113a07cf390fd14162849f8ed1c638838fd1574cd34"
+    }
+  ]
+}

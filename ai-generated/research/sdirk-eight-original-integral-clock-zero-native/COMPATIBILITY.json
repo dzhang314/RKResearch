@@ -1,0 +1,6 @@
+{
+  "old_path": "ai-generated/lean/RKCert/ReviewedNative/SDIRK8RegularIntegralClockCofactor.lean",
+  "old_sha256": "a508e00e18d81a91010cd5ea2222fd7c0f906e2fd0e5ec4f8062eb6db21ff308",
+  "proposed_wrapper_sha256": "3a839fed3635976c2574e6bfe5883570f51cbb7485d90587d80bcb5307d53546",
+  "scope": "Compatibility proposal only, not compiled. Retain old original_integral statement and old heavy public import; use newly proved unconditional zero for the first conjunct. Public wrapper not altered."
+}

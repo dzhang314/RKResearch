@@ -1,0 +1,10 @@
+{
+ "outputs": [
+  "RKResearchERK11-min17",
+  "ERK11-offmesh20",
+  "ERK11-signed25",
+  "ERK11-weighted23"
+ ],
+ "scope": "Rational comparator methods previously exactly verified; no coefficient data duplicated.",
+ "sha256": "627d3635a2421e66b6e534aad9ccb4d7663b2b8b3506f274603b7fafeee1f603"
+}

@@ -1,0 +1,25 @@
+{
+ "catalogHash": "627d3635a2421e66b6e534aad9ccb4d7663b2b8b3506f274603b7fafeee1f603",
+ "externalHashes": {
+  "compare.py": "5486c03f227d2bfbba32c2e0702acc3b2ee313d9c62672929577ad45f54853a2",
+  "experiment.py": "d08d3dc9736b2ebab42bc12576ad7069542e1019a3c95eeba68102073ce47769"
+ },
+ "newHashes": {
+  "scores.json.gz": "ceab7b3ba712b8c6d828f931f63f224ae5f556e78c93be30f04fd55519acba6d",
+  "tableau-enclosures.json": "ae1b72ecb0437e644c8b248eaf25234f7021567eb5ca847016f433c32ea4a136"
+ },
+ "newOutputs": [
+  "RKResearchERK11-min17",
+  "ERK11-offmesh20",
+  "ERK11-signed25",
+  "ERK11-weighted23"
+ ],
+ "priorHashes": {
+  "jets.py": "ff110d012e121fd886550224fb1dfb3ecbe12c16f3992f6151691336e4e4da92",
+  "models.json": "f1a5a4f9485672db1be68d39692555f0518e00f0b8deccc88a212f181e3f1a53",
+  "models.py": "276511575903380ef7bb080f135171e243dea02c4a9d73c36e0034f6e31ab15c",
+  "references.json.gz": "4acf8d66f19868dcbf920cc2e3283e8df528832794fcd1423fa8194bb788d94f",
+  "sample.py": "28983a46073cb33d81af1383259ee0cdbb9c5fb6d782380213cf92d6915221cf"
+ },
+ "scope": "Same-step comparison of four exact internal order-eleven constructions, three broad design pedigrees. No new ODEs, no external-family count and no stage-cost normalization. Exact coefficient intervals; one unresolved |tap|<1e-190 is handled with operation margin proof and interval signed leakage predictions."
+}

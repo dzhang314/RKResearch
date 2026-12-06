@@ -1,0 +1,36 @@
+{
+ "externalHashes": {
+  "compare.py": "5486c03f227d2bfbba32c2e0702acc3b2ee313d9c62672929577ad45f54853a2",
+  "experiment.py": "d08d3dc9736b2ebab42bc12576ad7069542e1019a3c95eeba68102073ce47769"
+ },
+ "feaginHashes": {
+  "feagin12-interval-scores.json.gz": "93f5edfbad1c6c0a3bf04386bd68908b31bc70130afd957c00a51d1b5571253b",
+  "observations.json.gz": "1d5b3fe365229aaf9c8ebad45312faab57ce83475e2f94ef6af21cc4f3af5f82",
+  "predictions.json.gz": "6250ec363835f740efe2f52efecfa3110be4e1a5f2a287bc8d3e9073b138e954"
+ },
+ "hairerHashes": {
+  "observations.json.gz": "07e34501dbf6efe3630f641a01dd3dbdc17d96be39ecf55323158639adc8e682",
+  "predictions.json.gz": "785c4a837fe4772d51c1961cd74960a90efff77ee6d63bee0a0386d0405fb4af",
+  "scores12.json.gz": "b9f7b434ca3b06653184625d3383785df1fcde0be0c721f8bbf3318c020d53a3"
+ },
+ "newHashes": {
+  "scores.json.gz": "234e108df192e1aa683a6d38161052c8df093a1cf74f3d627f5375c251a3c150",
+  "tableau-enclosures.json": "dac5a94ae16c9c8e6fc9ef8d46d6cccc0cb649c9d332797d2ab1bcd2c7655ac6"
+ },
+ "newOutputs": [
+  "RKResearchERK12-upper20"
+ ],
+ "priorHashes": {
+  "jets.py": "ff110d012e121fd886550224fb1dfb3ecbe12c16f3992f6151691336e4e4da92",
+  "models.json": "f1a5a4f9485672db1be68d39692555f0518e00f0b8deccc88a212f181e3f1a53",
+  "models.py": "276511575903380ef7bb080f135171e243dea02c4a9d73c36e0034f6e31ab15c",
+  "references.json.gz": "4acf8d66f19868dcbf920cc2e3283e8df528832794fcd1423fa8194bb788d94f",
+  "sample.py": "28983a46073cb33d81af1383259ee0cdbb9c5fb6d782380213cf92d6915221cf"
+ },
+ "qdHashes": {
+  "qd-observations.json.gz": "f789600c7fa1c69418bb0bb8c397aeecbac29b828fd61e5204d6fdce105728b7",
+  "qd-predictions.json.gz": "8941c8f67517074aeeaeb09873dc43aceaa802a3edacd6c0b7d54d2a35053d2e",
+  "qd-scores.json.gz": "e9846152a01080da7575964b8610f729b521543173c04a076e9ae6031aba9ac2"
+ },
+ "scope": "Previously proved exact real p12/s20 upper witness, internal construction; distinct from external author pedigrees. Same-local-step comparison, no stage cost normalization, same five already frozen ODE structures. No fitted scores."
+}

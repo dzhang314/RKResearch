@@ -1,0 +1,247 @@
+{
+ "('continuous-qr-nonnormal', 11, False)": {
+  "exactZeroProducts": 0,
+  "minimumLog2SafetyMargin": 706.2814671239307,
+  "rowSumMargins": 144,
+  "runs": 18,
+  "stateAdditionMargins": 0
+ },
+ "('continuous-qr-nonnormal', 11, True)": {
+  "exactZeroProducts": 0,
+  "minimumLog2SafetyMargin": 706.2746337421044,
+  "rowSumMargins": 144,
+  "runs": 18,
+  "stateAdditionMargins": 0
+ },
+ "('continuous-qr-nonnormal', 24, False)": {
+  "exactZeroProducts": 0,
+  "minimumLog2SafetyMargin": 693.30280704906,
+  "rowSumMargins": 144,
+  "runs": 18,
+  "stateAdditionMargins": 0
+ },
+ "('continuous-qr-nonnormal', 24, True)": {
+  "exactZeroProducts": 0,
+  "minimumLog2SafetyMargin": 693.3028036546983,
+  "rowSumMargins": 144,
+  "runs": 18,
+  "stateAdditionMargins": 0
+ },
+ "('continuous-qr-nonnormal', 320, False)": {
+  "exactZeroProducts": 0,
+  "minimumLog2SafetyMargin": 397.29542733223593,
+  "rowSumMargins": 1008,
+  "runs": 126,
+  "stateAdditionMargins": 0
+ },
+ "('continuous-qr-nonnormal', 53, False)": {
+  "exactZeroProducts": 0,
+  "minimumLog2SafetyMargin": 664.3028021398554,
+  "rowSumMargins": 144,
+  "runs": 18,
+  "stateAdditionMargins": 0
+ },
+ "('continuous-qr-nonnormal', 53, True)": {
+  "exactZeroProducts": 0,
+  "minimumLog2SafetyMargin": 664.3028021398554,
+  "rowSumMargins": 144,
+  "runs": 18,
+  "stateAdditionMargins": 0
+ },
+ "('lp-logarithmic-central-path', 11, False)": {
+  "exactZeroProducts": 0,
+  "minimumLog2SafetyMargin": 706.484300161716,
+  "rowSumMargins": 90,
+  "runs": 18,
+  "stateAdditionMargins": 0
+ },
+ "('lp-logarithmic-central-path', 11, True)": {
+  "exactZeroProducts": 0,
+  "minimumLog2SafetyMargin": 706.513164978437,
+  "rowSumMargins": 90,
+  "runs": 18,
+  "stateAdditionMargins": 0
+ },
+ "('lp-logarithmic-central-path', 24, False)": {
+  "exactZeroProducts": 0,
+  "minimumLog2SafetyMargin": 693.5147875774195,
+  "rowSumMargins": 90,
+  "runs": 18,
+  "stateAdditionMargins": 0
+ },
+ "('lp-logarithmic-central-path', 24, True)": {
+  "exactZeroProducts": 0,
+  "minimumLog2SafetyMargin": 693.5147873316935,
+  "rowSumMargins": 90,
+  "runs": 18,
+  "stateAdditionMargins": 0
+ },
+ "('lp-logarithmic-central-path', 320, False)": {
+  "exactZeroProducts": 0,
+  "minimumLog2SafetyMargin": 397.51217756799014,
+  "rowSumMargins": 630,
+  "runs": 126,
+  "stateAdditionMargins": 0
+ },
+ "('lp-logarithmic-central-path', 53, False)": {
+  "exactZeroProducts": 0,
+  "minimumLog2SafetyMargin": 664.5147871653837,
+  "rowSumMargins": 90,
+  "runs": 18,
+  "stateAdditionMargins": 0
+ },
+ "('lp-logarithmic-central-path', 53, True)": {
+  "exactZeroProducts": 0,
+  "minimumLog2SafetyMargin": 664.5147871653837,
+  "rowSumMargins": 90,
+  "runs": 18,
+  "stateAdditionMargins": 0
+ },
+ "('smooth-shallow-water-primitive', 11, False)": {
+  "exactZeroProducts": 0,
+  "minimumLog2SafetyMargin": 706.3597550637777,
+  "rowSumMargins": 288,
+  "runs": 18,
+  "stateAdditionMargins": 0
+ },
+ "('smooth-shallow-water-primitive', 11, True)": {
+  "exactZeroProducts": 0,
+  "minimumLog2SafetyMargin": 706.3597550637777,
+  "rowSumMargins": 288,
+  "runs": 18,
+  "stateAdditionMargins": 0
+ },
+ "('smooth-shallow-water-primitive', 24, False)": {
+  "exactZeroProducts": 0,
+  "minimumLog2SafetyMargin": 693.3660274338532,
+  "rowSumMargins": 288,
+  "runs": 18,
+  "stateAdditionMargins": 0
+ },
+ "('smooth-shallow-water-primitive', 24, True)": {
+  "exactZeroProducts": 0,
+  "minimumLog2SafetyMargin": 693.3660251065186,
+  "rowSumMargins": 288,
+  "runs": 18,
+  "stateAdditionMargins": 0
+ },
+ "('smooth-shallow-water-primitive', 320, False)": {
+  "exactZeroProducts": 0,
+  "minimumLog2SafetyMargin": 397.3618544828734,
+  "rowSumMargins": 2016,
+  "runs": 126,
+  "stateAdditionMargins": 0
+ },
+ "('smooth-shallow-water-primitive', 53, False)": {
+  "exactZeroProducts": 0,
+  "minimumLog2SafetyMargin": 664.3660234421437,
+  "rowSumMargins": 288,
+  "runs": 18,
+  "stateAdditionMargins": 0
+ },
+ "('smooth-shallow-water-primitive', 53, True)": {
+  "exactZeroProducts": 0,
+  "minimumLog2SafetyMargin": 664.3660234421437,
+  "rowSumMargins": 288,
+  "runs": 18,
+  "stateAdditionMargins": 0
+ },
+ "('spd-affine-geodesic', 11, False)": {
+  "exactZeroProducts": 0,
+  "minimumLog2SafetyMargin": 706.0908569526601,
+  "rowSumMargins": 108,
+  "runs": 18,
+  "stateAdditionMargins": 0
+ },
+ "('spd-affine-geodesic', 11, True)": {
+  "exactZeroProducts": 0,
+  "minimumLog2SafetyMargin": 704.4774184687452,
+  "rowSumMargins": 108,
+  "runs": 18,
+  "stateAdditionMargins": 0
+ },
+ "('spd-affine-geodesic', 24, False)": {
+  "exactZeroProducts": 0,
+  "minimumLog2SafetyMargin": 692.9201542516296,
+  "rowSumMargins": 108,
+  "runs": 18,
+  "stateAdditionMargins": 0
+ },
+ "('spd-affine-geodesic', 24, True)": {
+  "exactZeroProducts": 0,
+  "minimumLog2SafetyMargin": 692.9201508344528,
+  "rowSumMargins": 108,
+  "runs": 18,
+  "stateAdditionMargins": 0
+ },
+ "('spd-affine-geodesic', 320, False)": {
+  "exactZeroProducts": 0,
+  "minimumLog2SafetyMargin": 396.91103035101463,
+  "rowSumMargins": 756,
+  "runs": 126,
+  "stateAdditionMargins": 0
+ },
+ "('spd-affine-geodesic', 53, False)": {
+  "exactZeroProducts": 0,
+  "minimumLog2SafetyMargin": 663.9201628198751,
+  "rowSumMargins": 108,
+  "runs": 18,
+  "stateAdditionMargins": 0
+ },
+ "('spd-affine-geodesic', 53, True)": {
+  "exactZeroProducts": 0,
+  "minimumLog2SafetyMargin": 663.920162819875,
+  "rowSumMargins": 108,
+  "runs": 18,
+  "stateAdditionMargins": 0
+ },
+ "('stellar-vlasov-poisson-phase-grid', 11, False)": {
+  "exactZeroProducts": 14,
+  "minimumLog2SafetyMargin": 703.6905236461589,
+  "rowSumMargins": 526,
+  "runs": 18,
+  "stateAdditionMargins": 0
+ },
+ "('stellar-vlasov-poisson-phase-grid', 11, True)": {
+  "exactZeroProducts": 3,
+  "minimumLog2SafetyMargin": 704.0284564460492,
+  "rowSumMargins": 537,
+  "runs": 18,
+  "stateAdditionMargins": 0
+ },
+ "('stellar-vlasov-poisson-phase-grid', 24, False)": {
+  "exactZeroProducts": 0,
+  "minimumLog2SafetyMargin": 692.8771107232913,
+  "rowSumMargins": 540,
+  "runs": 18,
+  "stateAdditionMargins": 0
+ },
+ "('stellar-vlasov-poisson-phase-grid', 24, True)": {
+  "exactZeroProducts": 0,
+  "minimumLog2SafetyMargin": 692.8771044057174,
+  "rowSumMargins": 540,
+  "runs": 18,
+  "stateAdditionMargins": 0
+ },
+ "('stellar-vlasov-poisson-phase-grid', 320, False)": {
+  "exactZeroProducts": 0,
+  "minimumLog2SafetyMargin": 396.8606304438052,
+  "rowSumMargins": 3780,
+  "runs": 126,
+  "stateAdditionMargins": 0
+ },
+ "('stellar-vlasov-poisson-phase-grid', 53, False)": {
+  "exactZeroProducts": 0,
+  "minimumLog2SafetyMargin": 663.8770882525567,
+  "rowSumMargins": 540,
+  "runs": 18,
+  "stateAdditionMargins": 0
+ },
+ "('stellar-vlasov-poisson-phase-grid', 53, True)": {
+  "exactZeroProducts": 0,
+  "minimumLog2SafetyMargin": 663.8770882525567,
+  "rowSumMargins": 540,
+  "runs": 18,
+  "stateAdditionMargins": 0
+ }
+}

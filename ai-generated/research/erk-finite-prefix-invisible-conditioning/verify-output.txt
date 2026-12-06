@@ -1,0 +1,8 @@
+PASS: exact polynomial finite-prefix null modules, all lower relative derivative degrees at most one, and quadratic mixed-tree relative derivative.
+d=2, K=5, 17 tree-prefix identities, 4 lower trees, 57 gradient-degree checks, target leading coefficient -32/1.
+d=2, K=10, 1205 tree-prefix identities, 4 lower trees, 81 gradient-degree checks, target leading coefficient -32/1.
+d=3, K=8, 200 tree-prefix identities, 8 lower trees, 153 gradient-degree checks, target leading coefficient 375/2.
+d=4, K=9, 486 tree-prefix identities, 17 lower trees, 409 gradient-degree checks, target leading coefficient -864/1.
+d=5, K=10, 1205 tree-prefix identities, 37 lower trees, 852 gradient-degree checks, target leading coefficient 84035/24.
+d=6, K=11, 3047 tree-prefix identities, 85 lower trees, 2296 gradient-degree checks, target leading coefficient -65536/5.
+d=8, K=12, 7813 tree-prefix identities, 486 lower trees, 17011 gradient-degree checks, target leading coefficient -10000000/63.

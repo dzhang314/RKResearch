@@ -1,0 +1,2 @@
+summary.json.gz: OK
+analysis.txt: OK

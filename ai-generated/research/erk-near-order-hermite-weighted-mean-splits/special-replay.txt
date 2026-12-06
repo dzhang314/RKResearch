@@ -1,0 +1,6 @@
+quadratic leading square nonzero for all 72 splits p=5..20; exact finite-step square identity 40 rational evaluations
+exp 6 q 3 next coefficient relative error at h=2^-32 5.466346113320637e-08
+exp 8 q 4 next coefficient relative error at h=2^-32 2.5700269794693357e-08
+exp 12 q 6 next coefficient relative error at h=2^-32 8.166432827597965e-06
+exp 16 q 8 next coefficient relative error at h=2^-32 0.0003044614182710832
+exponential p6 coarse apparent high order returns toward p+1: finest ratio 6.886811542600611

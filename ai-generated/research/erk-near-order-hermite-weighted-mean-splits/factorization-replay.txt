@@ -1,0 +1,20 @@
+p 2 all splits exact variational factorization matches heavy recurrence and tree derivatives
+p 3 all splits exact variational factorization matches heavy recurrence and tree derivatives
+p 4 all splits exact variational factorization matches heavy recurrence and tree derivatives
+p 5 all splits exact variational factorization matches heavy recurrence and tree derivatives
+p 6 all splits exact variational factorization matches heavy recurrence and tree derivatives
+p 7 all splits exact variational factorization matches heavy recurrence and tree derivatives
+p 8 all splits exact variational factorization matches heavy recurrence and tree derivatives
+p 9 all splits exact variational factorization matches heavy recurrence and tree derivatives
+p 10 all splits exact variational factorization matches heavy recurrence and tree derivatives
+p 11 all splits exact variational factorization matches heavy recurrence
+p 12 all splits exact variational factorization matches heavy recurrence
+p 13 all splits exact variational factorization matches heavy recurrence
+p 14 all splits exact variational factorization matches heavy recurrence
+p 15 all splits exact variational factorization matches heavy recurrence
+p 16 all splits exact variational factorization matches heavy recurrence
+p 17 all splits exact variational factorization matches heavy recurrence
+p 18 all splits exact variational factorization matches heavy recurrence
+p 19 all splits exact variational factorization matches heavy recurrence
+p 20 all splits exact variational factorization matches heavy recurrence
+nonautonomous symbolic adjacent processor identity through p=9, including Taylor

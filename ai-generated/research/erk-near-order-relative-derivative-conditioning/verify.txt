@@ -1,0 +1,8 @@
+p=5: all first derivative factors, one/two-edge and consecutive three-edge extractions verified; H1<=H2<=W.
+p=6: all first derivative factors, one/two-edge and consecutive three-edge extractions verified; H1<=H2<=W.
+p=7: all first derivative factors, one/two-edge and consecutive three-edge extractions verified; H1<=H2<=W.
+p=8: all first derivative factors, one/two-edge and consecutive three-edge extractions verified; H1<=H2<=W.
+p=9: all first derivative factors, one/two-edge and consecutive three-edge extractions verified; H1<=H2<=W.
+p=10: all first derivative factors, one/two-edge and consecutive three-edge extractions verified; H1<=H2<=W.
+p=11: all first derivative factors, one/two-edge and consecutive three-edge extractions verified; H1<=H2<=W.
+p=12: all first derivative factors, one/two-edge and consecutive three-edge extractions verified; H1<=H2<=W.

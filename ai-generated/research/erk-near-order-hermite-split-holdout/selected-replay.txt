@@ -1,0 +1,2 @@
+richards-vertical-column 200 exactly reproduced including work counts and prediction diagnostics
+noncommuting-matrix-square-root 200 exactly reproduced including work counts and prediction diagnostics

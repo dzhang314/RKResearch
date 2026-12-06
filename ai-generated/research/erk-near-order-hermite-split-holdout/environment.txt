@@ -1,0 +1,6 @@
+Python 3.12.16
+gmpy2 2.3.2
+GMP GMP 6.3.0
+MPFR MPFR 4.2.2
+SymPy 1.14.0
+MPFR RNE, separate scalar operations, broad exponents; analytic primitive calls counted separately.

@@ -1,0 +1,235 @@
+COUNTS {'models': 37, 'nonControlModels': 34, 'newRows': 7400, 'affineHighTieGroups': 48, 'nonControlGroups': 1088}
+p6 q576 div2 signed discrepancy median 0.025698689116251592 max 0.8812967083780161 within1% 84 / 272
+  taylor->head-3 +4.3887 bits 66/68 wins
+  original->head-3 +3.0805 bits 52/68 wins
+  centered->head-3 -0.3642 bits 16/68 wins
+  centered->half-d -0.0551 bits 21/68 wins
+  head-3->half-d +0.2896 bits 50/68 wins
+  head-3->head-5 -2.0526 bits 7/68 wins
+  taylor->half-d +4.8607 bits 66/68 wins
+  best split {'head-3': 50, 'head-4': 14, 'head-5': 6} best all {'centered': 26, 'head-4': 9, 'original': 14, 'head-3': 11, 'half-d': 7, 'head-5': 3} balanced regret {'n': 68, 'min': 0.0, 'median': 0.0, 'max': 3.5949621162780048}
+  workfront {'half-d': 68, 'centered': 37, 'head-3': 38, 'head-4': 14, 'head-5': 37, 'taylor': 38, 'original': 14}
+  all-pair ranks {'ties': 2, 'scores': {'signed': {'correct': 1418, 'wrong': 8}, 'relativeL1': {'correct': 1141, 'wrong': 285}, 'relativeL2': {'correct': 1141, 'wrong': 285}, 'conventionalL1': {'correct': 1195, 'wrong': 231}, 'conventionalL2': {'correct': 1195, 'wrong': 231}}}
+  within-split ranks {'ties': 2, 'scores': {'signed': {'correct': 202}, 'relativeL1': {'correct': 164, 'wrong': 38}, 'relativeL2': {'correct': 164, 'wrong': 38}, 'conventionalL1': {'correct': 164, 'wrong': 38}, 'conventionalL2': {'correct': 164, 'wrong': 38}}}
+p6 q576 div512 signed discrepancy median 9.945786819982186e-05 max 0.002593421260376191 within1% 272 / 272
+  taylor->head-3 +4.3820 bits 66/68 wins
+  original->head-3 +3.1134 bits 52/68 wins
+  centered->head-3 -0.3109 bits 16/68 wins
+  centered->half-d -0.0608 bits 18/68 wins
+  head-3->half-d +0.2696 bits 49/68 wins
+  head-3->head-5 -2.0982 bits 7/68 wins
+  taylor->half-d +4.9094 bits 66/68 wins
+  best split {'head-3': 50, 'head-4': 14, 'head-5': 6} best all {'centered': 29, 'head-4': 8, 'original': 13, 'head-3': 11, 'half-d': 6, 'head-5': 3} balanced regret {'n': 68, 'min': 0.0, 'median': 0.0, 'max': 3.1366694716335246}
+  workfront {'half-d': 68, 'centered': 39, 'head-3': 38, 'head-4': 14, 'head-5': 37, 'taylor': 38, 'original': 13}
+  all-pair ranks {'ties': 2, 'scores': {'signed': {'correct': 1426}, 'relativeL1': {'correct': 1145, 'wrong': 281}, 'relativeL2': {'correct': 1145, 'wrong': 281}, 'conventionalL1': {'correct': 1199, 'wrong': 227}, 'conventionalL2': {'correct': 1199, 'wrong': 227}}}
+  within-split ranks {'ties': 2, 'scores': {'signed': {'correct': 202}, 'relativeL1': {'correct': 164, 'wrong': 38}, 'relativeL2': {'correct': 164, 'wrong': 38}, 'conventionalL1': {'correct': 164, 'wrong': 38}, 'conventionalL2': {'correct': 164, 'wrong': 38}}}
+p6 q113 div2 signed discrepancy median 0.025698689116251592 max 0.8812967083780161 within1% 84 / 272
+  taylor->head-3 +4.3887 bits 66/68 wins
+  original->head-3 +3.0805 bits 52/68 wins
+  centered->head-3 -0.3642 bits 16/68 wins
+  centered->half-d -0.0551 bits 21/68 wins
+  head-3->half-d +0.2896 bits 50/68 wins
+  head-3->head-5 -2.0526 bits 7/68 wins
+  taylor->half-d +4.8607 bits 66/68 wins
+  best split {'head-3': 50, 'head-4': 14, 'head-5': 6} best all {'centered': 26, 'head-4': 9, 'original': 14, 'head-3': 11, 'half-d': 7, 'head-5': 3} balanced regret {'n': 68, 'min': 0.0, 'median': 0.0, 'max': 3.5949621162780048}
+  workfront {'half-d': 68, 'centered': 37, 'head-3': 38, 'head-4': 14, 'head-5': 37, 'taylor': 38, 'original': 14}
+  all-pair ranks {'ties': 2, 'scores': {'signed': {'correct': 1418, 'wrong': 8}, 'relativeL1': {'correct': 1141, 'wrong': 285}, 'relativeL2': {'correct': 1141, 'wrong': 285}, 'conventionalL1': {'correct': 1195, 'wrong': 231}, 'conventionalL2': {'correct': 1195, 'wrong': 231}}}
+  within-split ranks {'ties': 2, 'scores': {'signed': {'correct': 202}, 'relativeL1': {'correct': 164, 'wrong': 38}, 'relativeL2': {'correct': 164, 'wrong': 38}, 'conventionalL1': {'correct': 164, 'wrong': 38}, 'conventionalL2': {'correct': 164, 'wrong': 38}}}
+p6 q53 div2 signed discrepancy median 0.034618926066862454 max 2.0279610418996796 within1% 48 / 272
+  taylor->head-3 +4.2988 bits 64/68 wins
+  original->head-3 +2.3096 bits 51/68 wins
+  centered->head-3 -0.2830 bits 17/68 wins
+  centered->half-d -0.0551 bits 21/68 wins
+  head-3->half-d +0.2539 bits 49/68 wins
+  head-3->head-5 -2.1599 bits 10/68 wins
+  taylor->half-d +4.5676 bits 65/68 wins
+  best split {'head-3': 47, 'head-4': 14, 'head-5': 8} best all {'centered': 26, 'head-4': 8, 'head-3': 12, 'original': 15, 'head-5': 4, 'half-d': 7} balanced regret {'n': 68, 'min': 0.0, 'median': 0.0, 'max': 4.79067602932129}
+  workfront {'half-d': 68, 'centered': 36, 'head-3': 38, 'head-4': 15, 'head-5': 37, 'taylor': 38, 'original': 14}
+  all-pair ranks {'ties': 9, 'scores': {'signed': {'correct': 1386, 'wrong': 31, 'tie': 2}, 'relativeL1': {'correct': 1124, 'wrong': 295}, 'relativeL2': {'correct': 1124, 'wrong': 295}, 'conventionalL1': {'correct': 1174, 'wrong': 245}, 'conventionalL2': {'correct': 1174, 'wrong': 245}}}
+  within-split ranks {'ties': 1, 'scores': {'signed': {'correct': 194, 'wrong': 7, 'tie': 2}, 'relativeL1': {'correct': 163, 'wrong': 40}, 'relativeL2': {'correct': 163, 'wrong': 40}, 'conventionalL1': {'correct': 163, 'wrong': 40}, 'conventionalL2': {'correct': 163, 'wrong': 40}}}
+p8 q576 div2 signed discrepancy median 0.029451921405940745 max 0.9465650245847359 within1% 100 / 340
+  taylor->head-4 +6.4656 bits 67/68 wins
+  original->head-4 +2.3511 bits 55/68 wins
+  centered->head-4 -0.2192 bits 29/68 wins
+  centered->half-d +0.0553 bits 43/68 wins
+  head-4->half-d +0.6833 bits 51/68 wins
+  head-4->head-7 -4.1872 bits 3/68 wins
+  taylor->half-d +7.8135 bits 67/68 wins
+  best split {'head-4': 46, 'head-6': 1, 'head-5': 19, 'head-7': 2} best all {'original': 11, 'centered': 12, 'half-d': 27, 'head-4': 8, 'head-5': 8, 'head-7': 2} balanced regret {'n': 68, 'min': 0.0, 'median': 0.0, 'max': 2.6368459486658153}
+  workfront {'original': 11, 'head-4': 40, 'head-7': 35, 'half-d': 57, 'taylor': 36, 'centered': 21, 'head-6': 3, 'head-5': 16}
+  all-pair ranks {'ties': 0, 'scores': {'signed': {'correct': 1889, 'wrong': 15}, 'relativeL1': {'correct': 1593, 'wrong': 311}, 'relativeL2': {'correct': 1531, 'wrong': 373}, 'conventionalL1': {'correct': 1593, 'wrong': 311}, 'conventionalL2': {'correct': 1611, 'wrong': 293}}}
+  within-split ranks {'ties': 0, 'scores': {'signed': {'correct': 404, 'wrong': 4}, 'relativeL1': {'correct': 369, 'wrong': 39}, 'relativeL2': {'correct': 369, 'wrong': 39}, 'conventionalL1': {'correct': 369, 'wrong': 39}, 'conventionalL2': {'correct': 369, 'wrong': 39}}}
+p8 q576 div512 signed discrepancy median 0.00011437301630724494 max 0.0057387303092456205 within1% 340 / 340
+  taylor->head-4 +6.4244 bits 67/68 wins
+  original->head-4 +2.4012 bits 55/68 wins
+  centered->head-4 -0.2163 bits 29/68 wins
+  centered->half-d +0.0533 bits 42/68 wins
+  head-4->half-d +0.6818 bits 52/68 wins
+  head-4->head-7 -4.1717 bits 3/68 wins
+  taylor->half-d +7.8832 bits 67/68 wins
+  best split {'head-4': 45, 'head-5': 21, 'head-7': 2} best all {'original': 11, 'centered': 13, 'half-d': 26, 'head-4': 8, 'head-5': 8, 'head-7': 2} balanced regret {'n': 68, 'min': 0.0, 'median': 0.0, 'max': 2.920646264424434}
+  workfront {'original': 11, 'head-4': 41, 'head-7': 35, 'half-d': 57, 'taylor': 36, 'centered': 22, 'head-5': 18, 'head-6': 2}
+  all-pair ranks {'ties': 0, 'scores': {'signed': {'correct': 1904}, 'relativeL1': {'correct': 1594, 'wrong': 310}, 'relativeL2': {'correct': 1532, 'wrong': 372}, 'conventionalL1': {'correct': 1594, 'wrong': 310}, 'conventionalL2': {'correct': 1610, 'wrong': 294}}}
+  within-split ranks {'ties': 0, 'scores': {'signed': {'correct': 408}, 'relativeL1': {'correct': 369, 'wrong': 39}, 'relativeL2': {'correct': 369, 'wrong': 39}, 'conventionalL1': {'correct': 369, 'wrong': 39}, 'conventionalL2': {'correct': 369, 'wrong': 39}}}
+p8 q113 div2 signed discrepancy median 0.029451921405940745 max 0.9465650245847359 within1% 100 / 340
+  taylor->head-4 +6.4656 bits 67/68 wins
+  original->head-4 +2.3511 bits 55/68 wins
+  centered->head-4 -0.2192 bits 29/68 wins
+  centered->half-d +0.0553 bits 43/68 wins
+  head-4->half-d +0.6833 bits 51/68 wins
+  head-4->head-7 -4.1872 bits 3/68 wins
+  taylor->half-d +7.8135 bits 67/68 wins
+  best split {'head-4': 46, 'head-6': 1, 'head-5': 19, 'head-7': 2} best all {'original': 11, 'centered': 12, 'half-d': 27, 'head-4': 8, 'head-5': 8, 'head-7': 2} balanced regret {'n': 68, 'min': 0.0, 'median': 0.0, 'max': 2.6368459486658153}
+  workfront {'original': 11, 'head-4': 40, 'head-7': 35, 'half-d': 57, 'taylor': 36, 'centered': 21, 'head-6': 3, 'head-5': 16}
+  all-pair ranks {'ties': 0, 'scores': {'signed': {'correct': 1889, 'wrong': 15}, 'relativeL1': {'correct': 1593, 'wrong': 311}, 'relativeL2': {'correct': 1531, 'wrong': 373}, 'conventionalL1': {'correct': 1593, 'wrong': 311}, 'conventionalL2': {'correct': 1611, 'wrong': 293}}}
+  within-split ranks {'ties': 0, 'scores': {'signed': {'correct': 404, 'wrong': 4}, 'relativeL1': {'correct': 369, 'wrong': 39}, 'relativeL2': {'correct': 369, 'wrong': 39}, 'conventionalL1': {'correct': 369, 'wrong': 39}, 'conventionalL2': {'correct': 369, 'wrong': 39}}}
+p8 q53 div2 signed discrepancy median 0.9692487772697178 max 9.258131847799921 within1% 1 / 340
+  taylor->head-4 +2.2894 bits 62/68 wins
+  original->head-4 +0.8514 bits 49/68 wins
+  centered->head-4 -0.0548 bits 32/68 wins
+  centered->half-d +0.0117 bits 34/68 wins
+  head-4->half-d -0.0146 bits 30/68 wins
+  head-4->head-7 -0.8197 bits 13/68 wins
+  taylor->half-d +2.3506 bits 59/68 wins
+  best split {'head-4': 33, 'head-7': 13, 'head-5': 23, 'head-6': 11} best all {'head-4': 12, 'head-7': 12, 'centered': 16, 'head-5': 14, 'head-6': 7, 'half-d': 12, 'original': 12, 'taylor': 1} balanced regret {'n': 68, 'min': 0.0, 'median': 0.024628172146908156, 'max': 3.648694349673349}
+  workfront {'head-4': 44, 'original': 19, 'centered': 25, 'head-7': 39, 'half-d': 50, 'taylor': 36, 'head-5': 19, 'head-6': 5}
+  all-pair ranks {'ties': 65, 'scores': {'signed': {'correct': 1344, 'wrong': 495}, 'relativeL1': {'correct': 1294, 'wrong': 545}, 'relativeL2': {'correct': 1256, 'wrong': 583}, 'conventionalL1': {'correct': 1294, 'wrong': 545}, 'conventionalL2': {'correct': 1295, 'wrong': 544}}}
+  within-split ranks {'ties': 26, 'scores': {'signed': {'correct': 274, 'wrong': 108}, 'relativeL1': {'correct': 271, 'wrong': 111}, 'relativeL2': {'correct': 271, 'wrong': 111}, 'conventionalL1': {'correct': 271, 'wrong': 111}, 'conventionalL2': {'correct': 271, 'wrong': 111}}}
+p12 q576 div2 signed discrepancy median 0.03748695713260851 max 3.379286519707733 within1% 102 / 476
+  taylor->head-6 +10.9538 bits 68/68 wins
+  original->head-6 +3.4002 bits 61/68 wins
+  centered->head-6 +1.4840 bits 53/68 wins
+  centered->half-d +2.9570 bits 62/68 wins
+  head-6->half-d +1.2975 bits 61/68 wins
+  head-6->head-11 -7.7580 bits 0/68 wins
+  taylor->half-d +12.9977 bits 68/68 wins
+  best split {'head-6': 46, 'head-7': 14, 'head-8': 7, 'head-9': 1} best all {'half-d': 50, 'head-7': 4, 'centered': 5, 'head-6': 5, 'head-8': 1, 'original': 3} balanced regret {'n': 68, 'min': 0.0, 'median': 0.0, 'max': 7.101803342307136}
+  workfront {'half-d': 68, 'head-6': 34, 'head-7': 15, 'head-11': 34, 'taylor': 36, 'centered': 6, 'head-8': 4, 'original': 3}
+  all-pair ranks {'ties': 2, 'scores': {'signed': {'correct': 3015, 'wrong': 43}, 'relativeL1': {'correct': 2660, 'wrong': 398}, 'relativeL2': {'correct': 2592, 'wrong': 466}, 'conventionalL1': {'correct': 2728, 'wrong': 330}, 'conventionalL2': {'correct': 2744, 'wrong': 314}}}
+  within-split ranks {'ties': 2, 'scores': {'signed': {'correct': 999, 'wrong': 19}, 'relativeL1': {'correct': 958, 'wrong': 60}, 'relativeL2': {'correct': 958, 'wrong': 60}, 'conventionalL1': {'correct': 958, 'wrong': 60}, 'conventionalL2': {'correct': 958, 'wrong': 60}}}
+p12 q576 div512 signed discrepancy median 0.0001348174011039012 max 0.0060782636970766885 within1% 476 / 476
+  taylor->head-6 +11.5075 bits 68/68 wins
+  original->head-6 +3.9507 bits 62/68 wins
+  centered->head-6 +1.4879 bits 51/68 wins
+  centered->half-d +2.8994 bits 62/68 wins
+  head-6->half-d +1.1561 bits 61/68 wins
+  head-6->head-11 -7.9554 bits 0/68 wins
+  taylor->half-d +12.9784 bits 68/68 wins
+  best split {'head-6': 50, 'head-7': 12, 'head-8': 7} best all {'half-d': 51, 'head-7': 5, 'centered': 4, 'head-8': 3, 'head-6': 4, 'original': 2} balanced regret {'n': 68, 'min': 0.0, 'median': 0.0, 'max': 3.664428101145063}
+  workfront {'half-d': 68, 'head-6': 33, 'head-7': 13, 'head-11': 34, 'taylor': 36, 'centered': 6, 'head-8': 4, 'original': 2}
+  all-pair ranks {'ties': 2, 'scores': {'signed': {'correct': 3058}, 'relativeL1': {'correct': 2681, 'wrong': 377}, 'relativeL2': {'correct': 2613, 'wrong': 445}, 'conventionalL1': {'correct': 2743, 'wrong': 315}, 'conventionalL2': {'correct': 2759, 'wrong': 299}}}
+  within-split ranks {'ties': 2, 'scores': {'signed': {'correct': 1018}, 'relativeL1': {'correct': 969, 'wrong': 49}, 'relativeL2': {'correct': 969, 'wrong': 49}, 'conventionalL1': {'correct': 969, 'wrong': 49}, 'conventionalL2': {'correct': 969, 'wrong': 49}}}
+p12 q113 div2 signed discrepancy median 0.045704555886742874 max 11.081447026220314 within1% 86 / 476
+  taylor->head-6 +10.8111 bits 68/68 wins
+  original->head-6 +3.0082 bits 60/68 wins
+  centered->head-6 +1.3693 bits 52/68 wins
+  centered->half-d +2.2964 bits 60/68 wins
+  head-6->half-d +1.1339 bits 58/68 wins
+  head-6->head-11 -7.5679 bits 0/68 wins
+  taylor->half-d +12.5934 bits 68/68 wins
+  best split {'head-6': 46, 'head-7': 14, 'head-8': 7, 'head-9': 2} best all {'half-d': 47, 'head-7': 4, 'head-6': 7, 'original': 4, 'head-8': 2, 'head-9': 1, 'centered': 5} balanced regret {'n': 68, 'min': 0.0, 'median': 0.0, 'max': 7.101803342307036}
+  workfront {'half-d': 68, 'head-6': 35, 'head-7': 14, 'head-11': 34, 'taylor': 36, 'original': 5, 'head-8': 5, 'centered': 6}
+  all-pair ranks {'ties': 6, 'scores': {'signed': {'correct': 2969, 'wrong': 83, 'tie': 2}, 'relativeL1': {'correct': 2635, 'wrong': 419}, 'relativeL2': {'correct': 2567, 'wrong': 487}, 'conventionalL1': {'correct': 2696, 'wrong': 358}, 'conventionalL2': {'correct': 2708, 'wrong': 346}}}
+  within-split ranks {'ties': 2, 'scores': {'signed': {'correct': 986, 'wrong': 30, 'tie': 2}, 'relativeL1': {'correct': 951, 'wrong': 67}, 'relativeL2': {'correct': 951, 'wrong': 67}, 'conventionalL1': {'correct': 951, 'wrong': 67}, 'conventionalL2': {'correct': 951, 'wrong': 67}}}
+p12 q53 div2 signed discrepancy median 1.0 max 1.0293976937825289 within1% 0 / 476
+  taylor->head-6 +0.0409 bits 34/68 wins
+  original->head-6 +0.0227 bits 36/68 wins
+  centered->head-6 +0.0000 bits 32/68 wins
+  centered->half-d -0.1414 bits 26/68 wins
+  head-6->half-d +0.0000 bits 30/68 wins
+  head-6->head-11 +0.0053 bits 34/68 wins
+  taylor->half-d +0.0223 bits 35/68 wins
+  best split {'head-8': 24, 'head-11': 12, 'head-7': 14, 'head-6': 11, 'head-9': 18, 'head-10': 12} best all {'head-8': 17, 'head-11': 11, 'half-d': 9, 'centered': 9, 'head-7': 10, 'head-6': 8, 'original': 10, 'head-9': 14, 'head-10': 11, 'taylor': 6} balanced regret {'n': 68, 'min': 0.0, 'median': 0.8439800485107227, 'max': 4.105190060859982}
+  workfront {'half-d': 66, 'head-6': 38, 'head-11': 35, 'taylor': 37, 'original': 21, 'centered': 25, 'head-7': 30, 'head-8': 19, 'head-10': 12, 'head-9': 12}
+  all-pair ranks {'ties': 168, 'scores': {'signed': {'correct': 1477, 'wrong': 1413, 'tie': 2}, 'relativeL1': {'correct': 1478, 'wrong': 1414}, 'relativeL2': {'correct': 1484, 'wrong': 1408}, 'conventionalL1': {'correct': 1484, 'wrong': 1408}, 'conventionalL2': {'correct': 1492, 'wrong': 1400}}}
+  within-split ranks {'ties': 72, 'scores': {'signed': {'correct': 466, 'wrong': 480, 'tie': 2}, 'relativeL1': {'correct': 461, 'wrong': 487}, 'relativeL2': {'correct': 461, 'wrong': 487}, 'conventionalL1': {'correct': 461, 'wrong': 487}, 'conventionalL2': {'correct': 461, 'wrong': 487}}}
+p16 q576 div2 signed discrepancy median 0.05047099449654224 max 9.448653256398002 within1% 105 / 612
+  taylor->head-8 +13.5288 bits 68/68 wins
+  original->head-8 +4.0832 bits 63/68 wins
+  centered->head-8 +4.0028 bits 61/68 wins
+  centered->half-d +7.5360 bits 67/68 wins
+  head-8->half-d +3.0718 bits 62/68 wins
+  head-8->head-15 -8.9577 bits 0/68 wins
+  taylor->half-d +17.5325 bits 68/68 wins
+  best split {'head-9': 47, 'head-10': 4, 'head-11': 3, 'head-8': 14} best all {'half-d': 52, 'head-8': 5, 'head-9': 9, 'head-10': 1, 'head-11': 1} balanced regret {'n': 68, 'min': 0.0, 'median': 1.3696970058304032, 'max': 10.407041501931971}
+  workfront {'half-d': 67, 'head-8': 26, 'head-9': 35, 'head-10': 4, 'head-15': 34, 'taylor': 36, 'head-11': 3}
+  all-pair ranks {'ties': 0, 'scores': {'signed': {'wrong': 171, 'correct': 4317}, 'relativeL1': {'wrong': 652, 'correct': 3836}, 'relativeL2': {'wrong': 720, 'correct': 3768}, 'conventionalL1': {'wrong': 402, 'correct': 4086}, 'conventionalL2': {'wrong': 368, 'correct': 4120}}}
+  within-split ranks {'ties': 0, 'scores': {'signed': {'wrong': 124, 'correct': 1780}, 'relativeL1': {'wrong': 176, 'correct': 1728}, 'relativeL2': {'wrong': 176, 'correct': 1728}, 'conventionalL1': {'wrong': 176, 'correct': 1728}, 'conventionalL2': {'wrong': 176, 'correct': 1728}}}
+p16 q576 div512 signed discrepancy median 0.0001733050821973092 max 0.01690789572153296 within1% 608 / 612
+  taylor->head-8 +17.1547 bits 68/68 wins
+  original->head-8 +6.7694 bits 68/68 wins
+  centered->head-8 +6.7049 bits 66/68 wins
+  centered->half-d +7.7416 bits 67/68 wins
+  head-8->half-d +0.9296 bits 56/68 wins
+  head-8->head-15 -12.6848 bits 0/68 wins
+  taylor->half-d +17.7369 bits 68/68 wins
+  best split {'head-8': 51, 'head-11': 2, 'head-10': 2, 'head-9': 13} best all {'half-d': 55, 'head-8': 11, 'head-10': 1, 'head-9': 1} balanced regret {'n': 68, 'min': 0.0, 'median': 0.0, 'max': 2.1312459468917098}
+  workfront {'half-d': 67, 'head-8': 33, 'head-15': 34, 'taylor': 36, 'head-11': 2, 'head-9': 16, 'head-10': 3}
+  all-pair ranks {'ties': 0, 'scores': {'signed': {'correct': 4487, 'wrong': 1}, 'relativeL1': {'correct': 3956, 'wrong': 532}, 'relativeL2': {'correct': 3888, 'wrong': 600}, 'conventionalL1': {'correct': 4218, 'wrong': 270}, 'conventionalL2': {'correct': 4246, 'wrong': 242}}}
+  within-split ranks {'ties': 0, 'scores': {'signed': {'correct': 1904}, 'relativeL1': {'correct': 1846, 'wrong': 58}, 'relativeL2': {'correct': 1846, 'wrong': 58}, 'conventionalL1': {'correct': 1846, 'wrong': 58}, 'conventionalL2': {'correct': 1846, 'wrong': 58}}}
+p16 q113 div2 signed discrepancy median 0.8780876786586138 max 2.362189910403844 within1% 5 / 612
+  taylor->head-8 +8.6160 bits 59/68 wins
+  original->head-8 +0.1453 bits 38/68 wins
+  centered->head-8 +0.7680 bits 44/68 wins
+  centered->half-d +2.6005 bits 44/68 wins
+  head-8->half-d +1.3861 bits 49/68 wins
+  head-8->head-15 -4.2071 bits 16/68 wins
+  taylor->half-d +9.8412 bits 59/68 wins
+  best split {'head-9': 32, 'head-10': 8, 'head-12': 12, 'head-11': 13, 'head-13': 7, 'head-14': 5, 'head-8': 3, 'head-15': 1} best all {'head-9': 13, 'head-10': 6, 'half-d': 23, 'head-12': 11, 'head-11': 9, 'head-13': 5, 'head-14': 4, 'centered': 3, 'head-8': 2, 'original': 7} balanced regret {'n': 68, 'min': 0.0, 'median': 2.281296088497939, 'max': 10.407041989633598}
+  workfront {'half-d': 66, 'head-10': 13, 'head-12': 11, 'head-8': 23, 'head-9': 37, 'head-11': 15, 'head-15': 34, 'taylor': 36, 'centered': 10, 'original': 13, 'head-13': 4, 'head-14': 3}
+  all-pair ranks {'ties': 76, 'scores': {'signed': {'wrong': 1142, 'correct': 3270}, 'relativeL1': {'wrong': 1406, 'correct': 3006}, 'relativeL2': {'wrong': 1447, 'correct': 2965}, 'conventionalL1': {'wrong': 1241, 'correct': 3171}, 'conventionalL2': {'wrong': 1203, 'correct': 3209}}}
+  within-split ranks {'ties': 41, 'scores': {'signed': {'wrong': 559, 'correct': 1304}, 'relativeL1': {'wrong': 580, 'correct': 1283}, 'relativeL2': {'wrong': 580, 'correct': 1283}, 'conventionalL1': {'wrong': 580, 'correct': 1283}, 'conventionalL2': {'wrong': 580, 'correct': 1283}}}
+p16 q53 div2 signed discrepancy median 1.0 max 1.0226030096838132 within1% 0 / 612
+  taylor->head-8 -1.6687 bits 7/68 wins
+  original->head-8 -1.7045 bits 11/68 wins
+  centered->head-8 -0.9000 bits 14/68 wins
+  centered->half-d -0.5129 bits 18/68 wins
+  head-8->half-d +0.5904 bits 38/68 wins
+  head-8->head-15 +1.8500 bits 59/68 wins
+  taylor->half-d -1.2256 bits 11/68 wins
+  best split {'head-13': 13, 'head-9': 5, 'head-11': 11, 'head-12': 15, 'head-14': 18, 'head-10': 9, 'head-8': 4, 'head-15': 12} best all {'head-13': 9, 'head-9': 5, 'head-11': 9, 'head-12': 10, 'head-14': 13, 'head-10': 7, 'original': 7, 'head-15': 12, 'taylor': 11, 'centered': 7, 'head-8': 3, 'half-d': 1} balanced regret {'n': 68, 'min': 0.0, 'median': 2.869269188953936, 'max': 5.462572968656637}
+  workfront {'head-11': 19, 'head-13': 14, 'half-d': 66, 'head-9': 29, 'head-8': 25, 'head-15': 31, 'taylor': 40, 'head-10': 28, 'original': 37, 'centered': 19, 'head-14': 15, 'head-12': 19}
+  all-pair ranks {'ties': 167, 'scores': {'signed': {'wrong': 2715, 'correct': 1606}, 'relativeL1': {'wrong': 2791, 'correct': 1530}, 'relativeL2': {'wrong': 2769, 'correct': 1552}, 'conventionalL1': {'wrong': 2742, 'correct': 1579}, 'conventionalL2': {'wrong': 2690, 'correct': 1631}}}
+  within-split ranks {'ties': 67, 'scores': {'signed': {'wrong': 1207, 'correct': 630}, 'relativeL1': {'wrong': 1213, 'correct': 624}, 'relativeL2': {'wrong': 1213, 'correct': 624}, 'conventionalL1': {'wrong': 1213, 'correct': 624}, 'conventionalL2': {'wrong': 1213, 'correct': 624}}}
+WORK
+p 6 balanced min scalar among splits 37 /37
+  centered scalar ratio median 0.719225449515906 primitive ratio median 4.0
+  half-d scalar ratio median 0.7081604426002767 primitive ratio median 4.0
+  head-3 scalar ratio median 0.780188679245283 primitive ratio median 3.0
+  head-4 scalar ratio median 0.836 primitive ratio median 3.0
+  head-5 scalar ratio median 0.9543568464730291 primitive ratio median 2.0
+  original scalar ratio median 0.719225449515906 primitive ratio median 4.0
+  taylor scalar ratio median 1.0 primitive ratio median 1.0
+p 8 balanced min scalar among splits 37 /37
+  centered scalar ratio median 0.7046223224351748 primitive ratio median 4.0
+  half-d scalar ratio median 0.6978579481397971 primitive ratio median 4.0
+  head-4 scalar ratio median 0.7587373167981961 primitive ratio median 3.0
+  head-5 scalar ratio median 0.7857948139797069 primitive ratio median 3.0
+  head-6 scalar ratio median 0.8534385569334837 primitive ratio median 3.0
+  head-7 scalar ratio median 0.9587378640776699 primitive ratio median 2.0
+  original scalar ratio median 0.6978579481397971 primitive ratio median 4.0
+  taylor scalar ratio median 1.0 primitive ratio median 1.0
+p 12 balanced min scalar among splits 32 /37
+  centered scalar ratio median 0.6966130884041332 primitive ratio median 4.0
+  half-d scalar ratio median 0.6937428243398392 primitive ratio median 4.0
+  head-10 scalar ratio median 0.8839541547277937 primitive ratio median 3.0
+  head-11 scalar ratio median 0.9689034369885434 primitive ratio median 2.0
+  head-6 scalar ratio median 0.7385189437428243 primitive ratio median 3.0
+  head-7 scalar ratio median 0.7459816303099885 primitive ratio median 3.0
+  head-8 scalar ratio median 0.7723880597014925 primitive ratio median 3.0
+  head-9 scalar ratio median 0.8177382319173364 primitive ratio median 3.0
+  original scalar ratio median 0.6966130884041332 primitive ratio median 4.0
+  taylor scalar ratio median 1.0 primitive ratio median 1.0
+p 16 balanced min scalar among splits 23 /37
+  centered scalar ratio median 0.6929065743944637 primitive ratio median 4.0
+  half-d scalar ratio median 0.6911764705882353 primitive ratio median 4.0
+  head-10 scalar ratio median 0.7414675767918089 primitive ratio median 3.0
+  head-11 scalar ratio median 0.7650170648464164 primitive ratio median 3.0
+  head-12 scalar ratio median 0.7998293515358362 primitive ratio median 3.0
+  head-13 scalar ratio median 0.8459044368600682 primitive ratio median 3.0
+  head-14 scalar ratio median 0.9047217537942664 primitive ratio median 3.0
+  head-15 scalar ratio median 0.9753125 primitive ratio median 2.0
+  head-8 scalar ratio median 0.7275086505190311 primitive ratio median 3.0
+  head-9 scalar ratio median 0.7291808873720137 primitive ratio median 3.0
+  original scalar ratio median 0.6929065743944637 primitive ratio median 4.0
+  taylor scalar ratio median 1.0 primitive ratio median 1.0

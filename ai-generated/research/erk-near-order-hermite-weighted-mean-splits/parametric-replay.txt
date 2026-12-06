@@ -1,0 +1,34 @@
+5 exact direct formulas match solving and terminal checks
+6 exact direct formulas match solving and terminal checks
+7 exact direct formulas match solving and terminal checks
+8 exact direct formulas match solving and terminal checks
+9 exact direct formulas match solving and terminal checks
+10 exact direct formulas match solving and terminal checks
+11 exact direct formulas match solving and terminal checks
+12 exact direct formulas match solving and terminal checks
+13 exact direct formulas match solving and terminal checks
+14 exact direct formulas match solving and terminal checks
+15 exact direct formulas match solving and terminal checks
+16 exact direct formulas match solving and terminal checks
+17 exact direct formulas match solving and terminal checks
+18 exact direct formulas match solving and terminal checks
+19 exact direct formulas match solving and terminal checks
+20 exact direct formulas match solving and terminal checks
+all 71 equal-block tableaux certified by independent exact comparison
+5 unified weighted-mean one-interior tableau exact solve matched
+6 unified weighted-mean one-interior tableau exact solve matched
+7 unified weighted-mean one-interior tableau exact solve matched
+8 unified weighted-mean one-interior tableau exact solve matched
+9 unified weighted-mean one-interior tableau exact solve matched
+10 unified weighted-mean one-interior tableau exact solve matched
+11 unified weighted-mean one-interior tableau exact solve matched
+12 unified weighted-mean one-interior tableau exact solve matched
+13 unified weighted-mean one-interior tableau exact solve matched
+14 unified weighted-mean one-interior tableau exact solve matched
+15 unified weighted-mean one-interior tableau exact solve matched
+16 unified weighted-mean one-interior tableau exact solve matched
+17 unified weighted-mean one-interior tableau exact solve matched
+18 unified weighted-mean one-interior tableau exact solve matched
+19 unified weighted-mean one-interior tableau exact solve matched
+20 unified weighted-mean one-interior tableau exact solve matched
+all no-tail limiting cases p2..20 exact global solve matched

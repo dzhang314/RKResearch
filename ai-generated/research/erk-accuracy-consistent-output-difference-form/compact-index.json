@@ -1,0 +1,7 @@
+{
+ "compressedArchiveSha256": "873895246345c75d3f0943a9eb44175daf97a3694e6a9b1e1aa76579bce0d746",
+ "nullEncoding": "A null direct/balanced channel is replaced by its exactly-identical archived quantity (balanced packet first; original baseline second for direct). No measured zero or invalid channel encoded by null.",
+ "referencedMagnitudes": 161242,
+ "restoredObservationsSha256": "66ab5d92adc50e202c4885d750907e6172d319f78a0412cabff82bf3ec5a03cf",
+ "totalBaselineAndBalancedMagnitudes": 285288
+}

@@ -1,0 +1,8 @@
+{
+ "balanced-weights.json.gz": "9509739d25eebb28b75fc9c9df65eb74015bcfd19d4893cb5cc69c538d8fc73d",
+ "design.json": "d84048d811825b5fcffe2849d4d48e98a40394f63c13658b3dd1e26148398d74",
+ "observations.json.gz": "40674fe691c87cc37d70e9a451215cb3b560d85f57f8823ebce2047bdefc7e7f",
+ "references.json.gz": "a2e2fac97fab3b85a36fe65297a8cac9d133b9ce6a20ae41b2182269079e7348",
+ "scores.json": "c0ed84717dff8670cdc0937849004229d9dcd2ab748b6229207f8613940cb74c",
+ "workload.py": "e30330a809e5d5d15754706b366ba2269ffe88c3dbc17804ea08464a3e1edcbb"
+}

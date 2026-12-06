@@ -1,0 +1,97 @@
+{
+ "baseSourceSHA256": "293d831cdb905cce30f2397f124e24cc2a9764d6328abc332c5529dbddda9952",
+ "binarySHA256": "676c37e88e08d7f955d5b0de7fe6ae7e6cc77ef07383943d18e215d32fc00034",
+ "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+ "flags": [
+  "-std=c++20",
+  "-O3",
+  "-fno-fast-math",
+  "-ffp-contract=off",
+  "-frounding-math",
+  "-fno-tree-vectorize",
+  "-mavx",
+  "-mfma"
+ ],
+ "machine": "x86_64",
+ "nativeSourceSHA256": "4bb9a23fe5084fdb5cf9777efb89ed3d3b76dc2d42ea7fcd8532475291f3edf8",
+ "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+ "probes": {
+  "32": {
+   "constant": [
+    1065353217,
+    1065353217
+   ],
+   "environment": "digits=24 sizeof=4 emin_at_normal=-126 emax=127 FLT_EVAL_METHOD=0 fegetround=0 MXCSR=0x1f80",
+   "midpoint": [
+    847249408,
+    0
+   ]
+  },
+  "64": {
+   "constant": [
+    4607182418800017409,
+    4607182418800017409
+   ],
+   "environment": "digits=53 sizeof=8 emin_at_normal=-1022 emax=1023 FLT_EVAL_METHOD=0 fegetround=0 MXCSR=0x1f80",
+   "midpoint": [
+    4359484439294640128,
+    0
+   ]
+  }
+ },
+ "rhsSHA256": "150519eee7c9dbb419e6c70971eb1cc390a128045be4f0df8b6c357049a65059",
+ "runs": {
+  "global32": {
+   "caseInputsSHA256": "de9d1b9e7402be134bfb20982dec87f911cf0ddf6fe7f0d979840db7a6420a07",
+   "compressedSHA256": "05a4d324bfaeddac3940e9d392e35e789f8f7a4be28ff03f3a77d448a7325f64",
+   "rawTextSHA256": "1c26c442b0ed933d767b686051120548ca1d37801d797e48f2b7662f64130fc4",
+   "records": 576,
+   "report": "digits=24 sizeof=4 emin_at_normal=-126 emax=127 FLT_EVAL_METHOD=0 fegetround=0 MXCSR=0x1f80\nrecords=576 nonfinite=0 flags=0",
+   "tableInputsSHA256": "62a543e8ef0c44376f83eb45e333178e99026aa6c31ae6d979efc5886614b8be"
+  },
+  "global64": {
+   "caseInputsSHA256": "e634f3fd6915717a2271bc70e32705b1c6b42015f157ce41a4ae119ac88ea86e",
+   "compressedSHA256": "f98773988bfc75e57845f8e04683c4bdac1413860606457b4d7be1656a52d9f0",
+   "rawTextSHA256": "8afc32df6e4cd06f40afaa7b1a87b13a953a8ecddc6cf107359576c964da0cb5",
+   "records": 576,
+   "report": "digits=53 sizeof=8 emin_at_normal=-1022 emax=1023 FLT_EVAL_METHOD=0 fegetround=0 MXCSR=0x1f80\nrecords=576 nonfinite=0 flags=0",
+   "tableInputsSHA256": "f1382e71012cfee55ccb7a765d0774ba7c54e01092ddd87530dfc5a72b695f41"
+  },
+  "local32": {
+   "caseInputsSHA256": "acffc1e7d2b3841abb3812999415f04d2f1ebc3c278cee3ee855c361f3a2b32a",
+   "compressedSHA256": "9765dfd809151e966aca5dcd7435aa495299b2a33a022616f5a1be7cc3132910",
+   "rawTextSHA256": "2397f52da634aa39a6c50a47f362abf6ed98dff23fe40172cf16f2c2f52f8c8e",
+   "records": 112640,
+   "report": "digits=24 sizeof=4 emin_at_normal=-126 emax=127 FLT_EVAL_METHOD=0 fegetround=0 MXCSR=0x1f80\nrecords=112640 nonfinite=0 flags=0",
+   "tableInputsSHA256": "62a543e8ef0c44376f83eb45e333178e99026aa6c31ae6d979efc5886614b8be"
+  },
+  "local64": {
+   "caseInputsSHA256": "d195fe75657cf05fddaca506e88f100095dee9c338c948f92c691285c2909977",
+   "compressedSHA256": "8bf420733a2ab5e9b999fe5f65faad33edb208ab0ae490855fe4cd68bbc2776b",
+   "rawTextSHA256": "d3a66928c2bd9f530103bfe34245e34c81b8bfe0ebfbb75f7c29888e40a4e8e9",
+   "records": 112640,
+   "report": "digits=53 sizeof=8 emin_at_normal=-1022 emax=1023 FLT_EVAL_METHOD=0 fegetround=0 MXCSR=0x1f80\nrecords=112640 nonfinite=0 flags=0",
+   "tableInputsSHA256": "f1382e71012cfee55ccb7a765d0774ba7c54e01092ddd87530dfc5a72b695f41"
+  }
+ },
+ "scalarSubtractions": {
+  "sd": 56,
+  "ss": 56
+ },
+ "wrappers": {
+  "double fused<double>": [
+   "36e0:\tc4 e2 e9 99 c1       \tvfmadd132sd %xmm1,%xmm2,%xmm0"
+  ],
+  "double separate<double>": [
+   "36d0:\tc5 fb 59 c1          \tvmulsd %xmm1,%xmm0,%xmm0",
+   "36d4:\tc5 fb 58 c2          \tvaddsd %xmm2,%xmm0,%xmm0"
+  ],
+  "float fused<float>": [
+   "2ac0:\tc4 e2 69 99 c1       \tvfmadd132ss %xmm1,%xmm2,%xmm0"
+  ],
+  "float separate<float>": [
+   "2ab0:\tc5 fa 59 c1          \tvmulss %xmm1,%xmm0,%xmm0",
+   "2ab4:\tc5 fa 58 c2          \tvaddss %xmm2,%xmm0,%xmm0"
+  ]
+ }
+}

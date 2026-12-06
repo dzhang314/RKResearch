@@ -1,0 +1,467 @@
+{
+ "checkReferenceBits": 320,
+ "methods": [
+  {
+   "family": "RK4",
+   "group": "standard-reference",
+   "literalStages": 4,
+   "literalTableauHash": "cc598fe4b3c43be0e575bc9096b61f48fb43024073572942cbd9ce9d0eb606ad",
+   "method": "RK4",
+   "order": 4
+  },
+  {
+   "family": "3/8",
+   "group": "standard-reference",
+   "literalStages": 4,
+   "literalTableauHash": "64b9dd1189a87406d168c342d2ec95afd37c6b01d0da97b5353a2317ed843bd6",
+   "method": "3/8",
+   "order": 4
+  },
+  {
+   "family": "Butcher RK65",
+   "group": "published",
+   "literalStages": 6,
+   "literalTableauHash": "152882f99af7bdd28f65a0075c4eb58a9c22683e519203c409aa8dc2970807e1",
+   "method": "Butcher 5",
+   "order": 5
+  },
+  {
+   "family": "Cash-Karp",
+   "group": "published",
+   "literalStages": 6,
+   "literalTableauHash": "3813c0330c7c71bcad338ad562ca7f990ba7fc5c18d8ce33e4eec3fc3d105cfe",
+   "method": "Cash-Karp 5",
+   "order": 5
+  },
+  {
+   "family": "Dormand-Prince 54",
+   "group": "published",
+   "literalStages": 7,
+   "literalTableauHash": "d684ce5a4735b5b9688b83eccfebc33f5772c9d63b6c8606695322c08d175c30",
+   "method": "Dormand-Prince 5",
+   "order": 5
+  },
+  {
+   "family": "Bogacki-Shampine",
+   "group": "published",
+   "literalStages": 8,
+   "literalTableauHash": "4a5938f8e13a9b08cb82f09f034d98809d8d307dc70cee9d65fd4c06461d58e2",
+   "method": "Bogacki-Shampine 5",
+   "order": 5
+  },
+  {
+   "family": "Butcher RK76",
+   "group": "published",
+   "literalStages": 7,
+   "literalTableauHash": "1e1f84e294078518bb1fe7447ffb5bbf1f40e61bbeb9462d74598817fc12a5f7",
+   "method": "Butcher 6",
+   "order": 6
+  },
+  {
+   "family": "Dormand-Prince 65",
+   "group": "published",
+   "literalStages": 8,
+   "literalTableauHash": "4bf90d29c131ce2a35acda2cd6497050d346764c85f942c50e4dbc073f369264",
+   "method": "Dormand-Prince 65 (6)",
+   "order": 6
+  },
+  {
+   "family": "Verner 65",
+   "group": "published",
+   "literalStages": 8,
+   "literalTableauHash": "f15613aeefaa99980802c824ea5206ab7c7079a25096df588dc329801c9f3f37",
+   "method": "Verner 65 (6)",
+   "order": 6
+  },
+  {
+   "family": "Golden",
+   "group": "published-radical",
+   "literalStages": 8,
+   "literalTableauHash": "d0e0f9feb225e2bbb571899b596da2354d8bab6da244c4e6b3ca0346f0be6da5",
+   "method": "Golden6",
+   "order": 6
+  },
+  {
+   "family": "Butcher historical",
+   "group": "published-radical",
+   "literalStages": 9,
+   "literalTableauHash": "123219c233dc8eef3f63a56511876f57ddd67188607c5c827a4bf568a9c24444",
+   "method": "Butcher7",
+   "order": 7
+  },
+  {
+   "family": "Tanaka-Muramatsu-Yamashita",
+   "group": "published-radical",
+   "literalStages": 9,
+   "literalTableauHash": "12a238ba4ced3732f72eee81284e908e8acc1bdf1017d1b33a077f68de4f3b3c",
+   "method": "TanYam7",
+   "order": 7
+  },
+  {
+   "family": "Verner 78",
+   "group": "published",
+   "literalStages": 13,
+   "literalTableauHash": "cf4b0c47992b8e7b445fd471fdf8cb2cb22129b25275cf59640c986e43e63eac",
+   "method": "Verner 7",
+   "order": 7
+  },
+  {
+   "family": "Curtis",
+   "group": "published-radical",
+   "literalStages": 11,
+   "literalTableauHash": "f1125914111f7f375461b142cbfbfa7b71eccff12b957e86bbee27e6059634ca",
+   "method": "Curtis8",
+   "order": 8
+  },
+  {
+   "family": "Shanks",
+   "group": "published-radical",
+   "literalStages": 12,
+   "literalTableauHash": "dca9af9ade4244f253e76bdbd2aea82ba8163aa26d4ec61b8c55e70b4992e630",
+   "method": "Shanks8",
+   "order": 8
+  },
+  {
+   "family": "Tsitouras-Papakostas",
+   "group": "published-radical",
+   "literalStages": 12,
+   "literalTableauHash": "32779d727604b5ed844250f66cc9c961becf3fd64733c73580a86a97a871b057",
+   "method": "TsitPap8",
+   "order": 8
+  },
+  {
+   "family": "Sharp",
+   "group": "published-radical",
+   "literalStages": 15,
+   "literalTableauHash": "c8bf4f34b1d62119bef316c465d44b41b9b8534f409f3f2d5886df58cf7917bf",
+   "method": "Sharp9",
+   "order": 9
+  },
+  {
+   "family": "Tsitouras-Papakostas",
+   "group": "published-radical",
+   "literalStages": 16,
+   "literalTableauHash": "11904896d67ba5e11160ec6b8326c8cc12dc7122e862d4603eda798ce395e376",
+   "method": "Tsitouras9",
+   "order": 9
+  },
+  {
+   "family": "Curtis",
+   "group": "published-radical",
+   "literalStages": 18,
+   "literalTableauHash": "bdfd50b8a1d70d901b0690900b0e8b39ad010cef15a412de4f642f46efc477b0",
+   "method": "Curtis10",
+   "order": 10
+  },
+  {
+   "family": "Feagin",
+   "group": "published-radical",
+   "literalStages": 17,
+   "literalTableauHash": "39add821e5db74bfe7e82fc0a48ab919ea82255c5008a2c5d6d8c22cb912a0f0",
+   "method": "Feagin10",
+   "order": 10
+  },
+  {
+   "family": "Hairer-Ono",
+   "group": "published-radical",
+   "literalStages": 17,
+   "literalTableauHash": "ff72b150b3074564561cc56e611370cfd641e6919ec66dcdaf9f92c5e1a90ab2",
+   "method": "Ono10",
+   "order": 10
+  },
+  {
+   "family": "He-Huang QD",
+   "group": "published-radical",
+   "literalStages": 22,
+   "literalTableauHash": "efb0b419ba5880c35dcf45ded629bd742cc8983009ffeb2bde92570a96c93956",
+   "method": "HeHuangQD10",
+   "order": 10
+  },
+  {
+   "family": "Stepanov",
+   "group": "published-radical",
+   "literalStages": 15,
+   "literalTableauHash": "43676e6fe8a8d6d4200f2138a0b7a0a2ca1a7d31ea42b0727f786a9b3b1a2cc9",
+   "method": "Stepanov10",
+   "order": 10
+  },
+  {
+   "family": "repeated-terminal-real17",
+   "group": "internal-exact",
+   "literalStages": 17,
+   "literalTableauHash": "055c632a76d403599ce8c45dab07002d166ccb34a1eee98d5ee7d019872c7810",
+   "method": "RKResearchERK11-min17",
+   "order": 11
+  },
+  {
+   "family": "eleven-signed-reverse",
+   "group": "internal-exact",
+   "literalStages": 25,
+   "literalTableauHash": "fd33409f6f3741d271562a49a3470b4159fb71a00139767c68cac4cd3bba9af9",
+   "method": "ERK11-signed25",
+   "order": 11
+  },
+  {
+   "family": "eleven-signed-reverse",
+   "group": "internal-exact",
+   "literalStages": 23,
+   "literalTableauHash": "7ab7b85aa1865126975280d2f5d1f4438d569b2168cb541ffbe0d92d0b9f02c2",
+   "method": "ERK11-weighted23",
+   "order": 11
+  },
+  {
+   "family": "Feagin",
+   "group": "exact-nearby",
+   "literalStages": 25,
+   "literalTableauHash": "4d3fda1b909384e18f9cf263a9504b3425d945b6f5d783b9444d55cc6d6cef63",
+   "method": "Feagin12-nearby",
+   "order": 12
+  },
+  {
+   "family": "Hairer-Ono",
+   "group": "published-radical",
+   "literalStages": 25,
+   "literalTableauHash": "5d2ea8d6b6876e69a8417f263eb3071a7adaf554752a462304a04a5950c848f7",
+   "method": "Ono12",
+   "order": 12
+  },
+  {
+   "family": "He-Huang QD",
+   "group": "published-radical",
+   "literalStages": 32,
+   "literalTableauHash": "f2e4229ebabee90e62487067663c43dca186cdf37598b435b82b5664db97abf3",
+   "method": "HeHuangQD12",
+   "order": 12
+  },
+  {
+   "family": "offmesh-interleaved-repeat",
+   "group": "internal-exact",
+   "literalStages": 20,
+   "literalTableauHash": "4868d689350279cd80e4d59eae6b04013fbf970377047902d1ae62e8ee85251b",
+   "method": "RKResearchERK12-upper20",
+   "order": 12
+  }
+ ],
+ "models": [
+  {
+   "dimension": 8,
+   "domain": "matrix numerical linear algebra",
+   "explicitClock": false,
+   "horizon": "1/16",
+   "id": "continuous-qr-nonnormal",
+   "physicalWeights": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "sourceBlock": "geometric-continuum",
+   "states": [
+    0,
+    5
+   ]
+  },
+  {
+   "dimension": 6,
+   "domain": "geometric numerical mathematics",
+   "explicitClock": false,
+   "horizon": "1/8",
+   "id": "spd-affine-geodesic",
+   "physicalWeights": [
+    1,
+    2,
+    1,
+    1,
+    2,
+    1
+   ],
+   "sourceBlock": "geometric-continuum",
+   "states": [
+    0,
+    5
+   ]
+  },
+  {
+   "dimension": 5,
+   "domain": "optimization and continuation",
+   "explicitClock": false,
+   "horizon": "1/16",
+   "id": "lp-logarithmic-central-path",
+   "physicalWeights": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "sourceBlock": "geometric-continuum",
+   "states": [
+    0,
+    5
+   ]
+  },
+  {
+   "dimension": 16,
+   "domain": "continuum fluid dynamics",
+   "explicitClock": false,
+   "horizon": "1/8",
+   "id": "smooth-shallow-water-primitive",
+   "physicalWeights": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "sourceBlock": "geometric-continuum",
+   "states": [
+    0
+   ]
+  },
+  {
+   "dimension": 30,
+   "domain": "collisionless stellar dynamics",
+   "explicitClock": false,
+   "horizon": "1/8",
+   "id": "stellar-vlasov-poisson-phase-grid",
+   "physicalWeights": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "sourceBlock": "geometric-continuum",
+   "states": [
+    0
+   ]
+  },
+  {
+   "dimension": 5,
+   "domain": "computational mathematics",
+   "explicitClock": false,
+   "horizon": "1/4",
+   "id": "ou-second-moment",
+   "physicalWeights": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "sourceBlock": "native-polynomial",
+   "states": [
+    0,
+    16
+   ]
+  },
+  {
+   "dimension": 4,
+   "domain": "structural mechanics",
+   "explicitClock": false,
+   "horizon": "1/8",
+   "id": "coupled-modal-beam",
+   "physicalWeights": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "sourceBlock": "native-polynomial",
+   "states": [
+    0,
+    16
+   ]
+  },
+  {
+   "dimension": 3,
+   "domain": "computational mathematics",
+   "explicitClock": true,
+   "horizon": "1/4",
+   "id": "noncommuting-linear-time",
+   "physicalWeights": [
+    1,
+    1,
+    0
+   ],
+   "sourceBlock": "native-polynomial",
+   "states": [
+    0,
+    16
+   ]
+  },
+  {
+   "dimension": 6,
+   "domain": "continuum",
+   "explicitClock": false,
+   "horizon": "1/4",
+   "id": "cattaneo-thermal-flux-memory",
+   "physicalWeights": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "sourceBlock": "native-polynomial",
+   "states": [
+    0,
+    16
+   ]
+  }
+ ],
+ "precisions": [
+  24,
+  53
+ ],
+ "referenceBits": 256,
+ "scope": "Prospective new fixed-work endpoint protocol, predeclared 30 exact ordinary formulas, nine previously registered benign equations, sixteen frozen state workloads. Includes same-R controls and minimal-stage witnesses; no new ODE structures or claim of population representativeness. No fit or aggregate score.",
+ "storage": "Round stage/output coefficients and step once independently to nearest in MPFR wide exponent q; explicit time as state on nonautonomous model, no external accumulated clock. Starting state rounded separately. Direct Butcher separate operations, original stage order, skip zero entries.",
+ "targetRHSBudgets": [
+  64,
+  256,
+  1024
+ ],
+ "workRule": "N=floor(W/live literal stage count), live count last nonzero output stage index+1; evaluate all preceding stages, no FSAL/reuse; report actual N*s. Uniform exact h=T/N. No adaptive step or method selection."
+}

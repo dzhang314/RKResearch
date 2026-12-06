@@ -1,0 +1,10 @@
+{
+  "note": "Final source replayed twice (original and hash-only), with reference/primary/failures/covariance/guard canonical digests identical; structural audit exact; binary scale/component argument independently reviewed. Receipt display values are not substitutes for rational interval guard checks.",
+  "canonicalReceiptSHA256": {
+    "reference": "372d77972fcb363e5b84097f762944fae242cfa19142e98aa48de8584b12008d",
+    "primary": "65768ba703f7677afd5b9db4e05f622316103c90585b5ba13a3de1ef64e014a9",
+    "failures": "434809b45b94765c6392c8932d8f4c22b5e2c361ae420b36f1720c6bdd7c67d3",
+    "covariance": "cb502238a9810aff69515fa698caed1a1e0602c6b397818fd4678bf3f17be035",
+    "guards": "5d60ffbac21b2a7e1445684cf0bbdad46e28b4a2fa0017f3e9d8d478a45ab4d1"
+  }
+}

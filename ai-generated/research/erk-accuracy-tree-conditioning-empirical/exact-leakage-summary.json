@@ -1,0 +1,494 @@
+{
+ "entries": 68,
+ "finiteBoundChecks": {
+  "boundOverlap": 0,
+  "boundStrictOrExact": 434106,
+  "ordinaryConditionsChecked": 56425
+ },
+ "literalRepresentations": 67,
+ "maxActualUtilization": [
+  [
+   "ERK11-weighted23",
+   11,
+   78714959290846.02,
+   78714959290846.02
+  ],
+  [
+   "RKResearchERK12-upper20",
+   11,
+   40824480068516.68,
+   40824480068516.68
+  ],
+  [
+   "RKResearchERK11-min17",
+   11,
+   4.151416447236195,
+   4.151416447236195
+  ],
+  [
+   "Fehlberg 7",
+   24,
+   0.75,
+   0.75
+  ],
+  [
+   "Fehlberg 8",
+   24,
+   0.75,
+   0.75
+  ],
+  [
+   "Huta6",
+   24,
+   0.75,
+   0.75
+  ],
+  [
+   "Huta62",
+   24,
+   0.75,
+   0.75
+  ],
+  [
+   "Euler extrap 7",
+   24,
+   0.6714818414525229,
+   0.6714818414525229
+  ],
+  [
+   "Curtis8",
+   53,
+   0.587987246873436,
+   0.587987246873436
+  ],
+  [
+   "Shanks8",
+   24,
+   0.5625,
+   0.5625
+  ]
+ ],
+ "orders": {
+  "10": {
+   "formats": {
+    "11": {
+     "leadingGrades": {
+      "1": 7
+     },
+     "range": [
+      0.05525541991225262,
+      0.17618315471860183
+     ],
+     "realizedMaxOverCpMedian": 0.13537942858608412
+    },
+    "24": {
+     "leadingGrades": {
+      "1": 7
+     },
+     "range": [
+      0.03508084780116197,
+      0.2571386155075054
+     ],
+     "realizedMaxOverCpMedian": 0.10021276092688032
+    },
+    "53": {
+     "leadingGrades": {
+      "1": 7
+     },
+     "range": [
+      0.0366078404789032,
+      0.14964524994082162
+     ],
+     "realizedMaxOverCpMedian": 0.1125917174198209
+    }
+   },
+   "methods": 7,
+   "spineFullMedian": 1.0,
+   "spineFullMin": 0.8919719303009933
+  },
+  "11": {
+   "formats": {
+    "11": {
+     "leadingGrades": {
+      "1": 4
+     },
+     "range": [
+      0.07066208685695323,
+      4852.43949260908
+     ],
+     "realizedMaxOverCpMedian": 0.19890146019587743
+    },
+    "24": {
+     "leadingGrades": {
+      "1": 4
+     },
+     "range": [
+      0.027678053666577707,
+      0.22900014942035618
+     ],
+     "realizedMaxOverCpMedian": 0.0672555261930413
+    },
+    "53": {
+     "leadingGrades": {
+      "1": 4
+     },
+     "range": [
+      0.004641719050278533,
+      0.15410936435161401
+     ],
+     "realizedMaxOverCpMedian": 0.052058845073440496
+    }
+   },
+   "methods": 4,
+   "spineFullMedian": 0.06780272262194924,
+   "spineFullMin": 9.287087506306794e-06
+  },
+  "12": {
+   "formats": {
+    "11": {
+     "leadingGrades": {
+      "1": 4
+     },
+     "range": [
+      0.0673196802158636,
+      39847323.975823306
+     ],
+     "realizedMaxOverCpMedian": 0.1394280123037412
+    },
+    "24": {
+     "leadingGrades": {
+      "1": 4
+     },
+     "range": [
+      0.0749364754774494,
+      0.20306880268895347
+     ],
+     "realizedMaxOverCpMedian": 0.08226972030538475
+    },
+    "53": {
+     "leadingGrades": {
+      "1": 2,
+      "2": 2
+     },
+     "range": [
+      0.0025796186005570417,
+      0.20268995166664722
+     ],
+     "realizedMaxOverCpMedian": 0.0909273439399168
+    }
+   },
+   "methods": 4,
+   "spineFullMedian": 0.8900310111639279,
+   "spineFullMin": 0.02067255028647673
+  },
+  "2": {
+   "formats": {
+    "11": {
+     "leadingGrades": {
+      "None": 2
+     },
+     "range": [
+      0.0,
+      0.0
+     ],
+     "realizedMaxOverCpMedian": 0.0
+    },
+    "24": {
+     "leadingGrades": {
+      "None": 2
+     },
+     "range": [
+      0.0,
+      0.0
+     ],
+     "realizedMaxOverCpMedian": 0.0
+    },
+    "53": {
+     "leadingGrades": {
+      "None": 2
+     },
+     "range": [
+      0.0,
+      0.0
+     ],
+     "realizedMaxOverCpMedian": 0.0
+    }
+   },
+   "methods": 2,
+   "spineFullMedian": 1.0,
+   "spineFullMin": 1.0
+  },
+  "3": {
+   "formats": {
+    "11": {
+     "leadingGrades": {
+      "1": 1
+     },
+     "range": [
+      0.1,
+      0.1
+     ],
+     "realizedMaxOverCpMedian": 0.1
+    },
+    "24": {
+     "leadingGrades": {
+      "1": 1
+     },
+     "range": [
+      0.1,
+      0.1
+     ],
+     "realizedMaxOverCpMedian": 0.1
+    },
+    "53": {
+     "leadingGrades": {
+      "1": 1
+     },
+     "range": [
+      0.1,
+      0.1
+     ],
+     "realizedMaxOverCpMedian": 0.1
+    }
+   },
+   "methods": 1,
+   "spineFullMedian": 1.0,
+   "spineFullMin": 1.0
+  },
+  "4": {
+   "formats": {
+    "11": {
+     "leadingGrades": {
+      "1": 1,
+      "3": 1
+     },
+     "range": [
+      0.06,
+      0.125
+     ],
+     "realizedMaxOverCpMedian": 0.0925
+    },
+    "24": {
+     "leadingGrades": {
+      "1": 1,
+      "3": 1
+     },
+     "range": [
+      0.06,
+      0.125
+     ],
+     "realizedMaxOverCpMedian": 0.0925
+    },
+    "53": {
+     "leadingGrades": {
+      "1": 1,
+      "3": 1
+     },
+     "range": [
+      0.06,
+      0.125
+     ],
+     "realizedMaxOverCpMedian": 0.0925
+    }
+   },
+   "methods": 2,
+   "spineFullMedian": 1.0,
+   "spineFullMin": 1.0
+  },
+  "5": {
+   "formats": {
+    "11": {
+     "leadingGrades": {
+      "1": 9,
+      "2": 3
+     },
+     "range": [
+      0.0340198920586775,
+      0.3983819704838876
+     ],
+     "realizedMaxOverCpMedian": 0.1743178226936327
+    },
+    "24": {
+     "leadingGrades": {
+      "1": 11,
+      "2": 1
+     },
+     "range": [
+      0.025609587174260193,
+      0.2839285825778333
+     ],
+     "realizedMaxOverCpMedian": 0.21400977437645274
+    },
+    "53": {
+     "leadingGrades": {
+      "1": 10,
+      "2": 2
+     },
+     "range": [
+      0.026929152381189043,
+      0.17565601222053465
+     ],
+     "realizedMaxOverCpMedian": 0.12703787923078347
+    }
+   },
+   "methods": 12,
+   "spineFullMedian": 1.0,
+   "spineFullMin": 0.9624086315619959
+  },
+  "6": {
+   "formats": {
+    "11": {
+     "leadingGrades": {
+      "1": 15
+     },
+     "range": [
+      0.06238186960202736,
+      0.29402409841290766
+     ],
+     "realizedMaxOverCpMedian": 0.12305050977700126
+    },
+    "24": {
+     "leadingGrades": {
+      "1": 13,
+      "2": 2
+     },
+     "range": [
+      0.050036997035945475,
+      0.27988561335536855
+     ],
+     "realizedMaxOverCpMedian": 0.12740274772118057
+    },
+    "53": {
+     "leadingGrades": {
+      "1": 14,
+      "2": 1
+     },
+     "range": [
+      0.04918696125487516,
+      0.3087114414884368
+     ],
+     "realizedMaxOverCpMedian": 0.15870252310954971
+    }
+   },
+   "methods": 15,
+   "spineFullMedian": 1.0,
+   "spineFullMin": 0.9627595607027236
+  },
+  "7": {
+   "formats": {
+    "11": {
+     "leadingGrades": {
+      "1": 7
+     },
+     "range": [
+      0.0320546083767328,
+      0.30859070245998466
+     ],
+     "realizedMaxOverCpMedian": 0.10653408542035579
+    },
+    "24": {
+     "leadingGrades": {
+      "1": 7
+     },
+     "range": [
+      0.07092802047228286,
+      0.18466555635495846
+     ],
+     "realizedMaxOverCpMedian": 0.11265794424615334
+    },
+    "53": {
+     "leadingGrades": {
+      "1": 7
+     },
+     "range": [
+      0.014417125422289154,
+      0.2720122792147982
+     ],
+     "realizedMaxOverCpMedian": 0.1254527045297322
+    }
+   },
+   "methods": 7,
+   "spineFullMedian": 1.0,
+   "spineFullMin": 0.6907158176041454
+  },
+  "8": {
+   "formats": {
+    "11": {
+     "leadingGrades": {
+      "1": 10,
+      "2": 1
+     },
+     "range": [
+      0.06889442970632323,
+      0.4050290129894332
+     ],
+     "realizedMaxOverCpMedian": 0.1706321871354173
+    },
+    "24": {
+     "leadingGrades": {
+      "1": 11
+     },
+     "range": [
+      0.047955111000683726,
+      0.3319260973104304
+     ],
+     "realizedMaxOverCpMedian": 0.10826549015721611
+    },
+    "53": {
+     "leadingGrades": {
+      "1": 10,
+      "2": 1
+     },
+     "range": [
+      0.023068449774186713,
+      0.26844601882178365
+     ],
+     "realizedMaxOverCpMedian": 0.0979775963767344
+    }
+   },
+   "methods": 11,
+   "spineFullMedian": 1.0,
+   "spineFullMin": 0.6749590127822072
+  },
+  "9": {
+   "formats": {
+    "11": {
+     "leadingGrades": {
+      "1": 2
+     },
+     "range": [
+      0.08698114007644135,
+      0.25475020233913837
+     ],
+     "realizedMaxOverCpMedian": 0.17086567120778987
+    },
+    "24": {
+     "leadingGrades": {
+      "1": 2
+     },
+     "range": [
+      0.06024325252749512,
+      0.08132769620093497
+     ],
+     "realizedMaxOverCpMedian": 0.07078547436421505
+    },
+    "53": {
+     "leadingGrades": {
+      "1": 2
+     },
+     "range": [
+      0.029712025206435462,
+      0.12244562103960258
+     ],
+     "realizedMaxOverCpMedian": 0.07607882312301902
+    }
+   },
+   "methods": 2,
+   "spineFullMedian": 1.0,
+   "spineFullMin": 1.0
+  }
+ },
+ "spineIdenticalEnclosureEntries": 51,
+ "spineProvenSmaller": 16,
+ "strictCanonicalCpReduction": []
+}

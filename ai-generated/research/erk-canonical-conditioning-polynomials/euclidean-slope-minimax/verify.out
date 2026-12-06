@@ -1,0 +1,3 @@
+PASS: exact signed 3-stage radical optimum and triangle-consistency controls.
+PASS: all 3 symbolic 3/8 dual minors and rational interval bounds at x<=1/3.
+PASS: 60 independent signed rational dual certificates (largest halving exponent 8).

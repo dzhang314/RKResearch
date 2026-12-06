@@ -1,0 +1,5 @@
+# Same-panel analytic gradient refinement
+
+The completed baseline uses the entire total l1 physical-state tail delta in every coordinate of the positive multivariate majorant. Improve this without any fitted choice: for unknown coordinate tails d_j>=0 with sum <=delta, monotonicity of the nonnegative coefficient gradients gives G(s+d)-G(s) <=delta max_j partial_j G(s+delta*1), holding time fixed. Take the smaller of this and the old whole-box difference. Evaluate derivatives by outward first-order dual jets of the same fixed expression majorant. This matches the exact supremum over the l1 perturbation simplex to first order as delta->0; no universal exactness claimed for finite delta.
+
+Re-run the identical frozen panel and retain old/gradient/real results side by side; no new ODEs or reference trajectories, no new independent holdout claim (this is a theory-driven improvement after seeing baseline). Add one synthetic flat smooth scalar regression with a direct analytic inequality along the real path, not an application census entry.

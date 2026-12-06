@@ -1,0 +1,1477 @@
+{
+  "rawSHA256": "e4ac2b81e064dfca0a2ac925cafd9b59ba0f33f9c3a56685507cb828d3b9c1da",
+  "summary": {
+    "NGRID": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      18
+    ],
+    "checks": {
+      "analyticDirectAttempts": 7488,
+      "analyticDirectCertified": 7488,
+      "analyticDirectContainsReference": 7488,
+      "analyticDirectOverlap": 7488,
+      "analyticFlowAttempts": 168,
+      "analyticFlowCertified": 168,
+      "analyticFlowDisplacementContainsReference": 504,
+      "analyticFlowDisplacementOverlap": 504,
+      "analyticGradientDirectAttempts": 7488,
+      "analyticGradientDirectCertified": 7488,
+      "analyticGradientDirectContainsReference": 7488,
+      "analyticGradientDirectOverlap": 7488,
+      "analyticGradientFlowAttempts": 168,
+      "analyticGradientFlowCertified": 168,
+      "analyticGradientFlowDisplacementContainsReference": 504,
+      "analyticGradientFlowDisplacementOverlap": 504,
+      "analyticGradientSignedAttempts": 1152,
+      "analyticGradientSignedCertified": 1152,
+      "analyticGradientSignedContainsReference": 1152,
+      "analyticGradientSignedOverlap": 1152,
+      "analyticSignedAttempts": 1152,
+      "analyticSignedCertified": 1152,
+      "analyticSignedContainsReference": 1152,
+      "analyticSignedOverlap": 1152,
+      "gronwallFlowCertified": 168,
+      "realDirectAttempts": 7488,
+      "realDirectCertified": 7488,
+      "realDirectContainsReference": 7488,
+      "realDirectOverlap": 7488,
+      "realFlowAttempts": 168,
+      "realFlowCertified": 168,
+      "realFlowDisplacementContainsReference": 504,
+      "realFlowDisplacementOverlap": 504,
+      "realSignedAttempts": 1152,
+      "realSignedCertified": 1152,
+      "realSignedContainsReference": 1152,
+      "realSignedOverlap": 1152
+    },
+    "flow": {
+      "analyticCertified": 168,
+      "analyticGradientCertified": 168,
+      "analyticOverReal": {
+        "max": 2.757073326275974,
+        "median": 2.3859589174857536,
+        "min": 1.4263738868655393,
+        "n": 168,
+        "p90": 2.677181526673656,
+        "p99": 2.7330314329954066
+      },
+      "analyticUnresolved": {},
+      "count": 168,
+      "gradientOverAnalytic": {
+        "max": 0.7121194712651966,
+        "median": 0.48824955020546873,
+        "min": 0.36323478629284167,
+        "n": 168,
+        "p90": 0.6391971635149947,
+        "p99": 0.7118350700974175
+      },
+      "gradientOverReal": {
+        "max": 1.5823110910527247,
+        "median": 1.0179998339264675,
+        "min": 1.0007461198097742,
+        "n": 168,
+        "p90": 1.069611206485015,
+        "p99": 1.5798465670400494
+      },
+      "gradientUnresolved": {},
+      "gronwallOverWeighted": {
+        "max": 1.2841280957223966,
+        "median": 1.124906420856228,
+        "min": 1.0163297684924277,
+        "n": 168,
+        "p90": 1.2017781524362603,
+        "p99": 1.281474109853281
+      },
+      "realCertified": 168,
+      "realUnresolved": {}
+    },
+    "modelHashes": {
+      "flrw-exponential-scalar-fluid": "a284c47c03db8b93a56feac09671e36f634df5e1af211f22a7537bc397fe8cb1",
+      "reversible-electrode-capacitance": "23ab8bfeeb7daf0c8358bf473b52b54ef047d75550dd5c3cc4e436b199ef1edc",
+      "thermistor-capacitive-feedback": "b6a31b9edb7c915036fbc17168d7f0f10b367963fda00f0651f28632c033725f",
+      "viscoplastic-resistance-hardening": "9f6e48b44c4035175d94798b2a48950a9bd3a0df37d4cd8dbf244dba01b125c2"
+    },
+    "quality": {
+      "analyticDirect": {
+        "0": [
+          1872,
+          1872,
+          846,
+          520,
+          161,
+          17
+        ],
+        "2": [
+          1872,
+          1872,
+          1850,
+          1817,
+          1688,
+          1426
+        ],
+        "4": [
+          1872,
+          1872,
+          1872,
+          1872,
+          1869,
+          1853
+        ],
+        "6": [
+          1872,
+          1872,
+          1872,
+          1872,
+          1872,
+          1872
+        ]
+      },
+      "analyticGradientDirect": {
+        "0": [
+          1872,
+          1872,
+          1066,
+          719,
+          260,
+          32
+        ],
+        "2": [
+          1872,
+          1872,
+          1860,
+          1841,
+          1751,
+          1526
+        ],
+        "4": [
+          1872,
+          1872,
+          1872,
+          1872,
+          1870,
+          1860
+        ],
+        "6": [
+          1872,
+          1872,
+          1872,
+          1872,
+          1872,
+          1872
+        ]
+      },
+      "analyticGradientSigned": {
+        "0": [
+          288,
+          288,
+          108,
+          74,
+          28,
+          1
+        ],
+        "2": [
+          288,
+          288,
+          279,
+          267,
+          239,
+          191
+        ],
+        "4": [
+          288,
+          288,
+          288,
+          288,
+          288,
+          283
+        ],
+        "6": [
+          288,
+          288,
+          288,
+          288,
+          288,
+          288
+        ]
+      },
+      "analyticSigned": {
+        "0": [
+          288,
+          288,
+          85,
+          54,
+          14,
+          0
+        ],
+        "2": [
+          288,
+          288,
+          272,
+          263,
+          230,
+          178
+        ],
+        "4": [
+          288,
+          288,
+          288,
+          288,
+          288,
+          281
+        ],
+        "6": [
+          288,
+          288,
+          288,
+          288,
+          288,
+          288
+        ]
+      },
+      "realDirect": {
+        "0": [
+          1872,
+          1872,
+          1088,
+          729,
+          269,
+          33
+        ],
+        "2": [
+          1872,
+          1872,
+          1860,
+          1842,
+          1756,
+          1534
+        ],
+        "4": [
+          1872,
+          1872,
+          1872,
+          1872,
+          1870,
+          1861
+        ],
+        "6": [
+          1872,
+          1872,
+          1872,
+          1872,
+          1872,
+          1872
+        ]
+      },
+      "realSigned": {
+        "0": [
+          288,
+          288,
+          109,
+          75,
+          28,
+          1
+        ],
+        "2": [
+          288,
+          288,
+          279,
+          267,
+          240,
+          194
+        ],
+        "4": [
+          288,
+          288,
+          288,
+          288,
+          288,
+          284
+        ],
+        "6": [
+          288,
+          288,
+          288,
+          288,
+          288,
+          288
+        ]
+      }
+    },
+    "rows": 1872,
+    "signedRows": 288
+  },
+  "models": [
+    {
+      "checks": {
+        "analyticDirectAttempts": 1872,
+        "analyticDirectCertified": 1872,
+        "analyticDirectContainsReference": 1872,
+        "analyticDirectOverlap": 1872,
+        "analyticFlowAttempts": 42,
+        "analyticFlowCertified": 42,
+        "analyticFlowDisplacementContainsReference": 126,
+        "analyticFlowDisplacementOverlap": 126,
+        "analyticGradientDirectAttempts": 1872,
+        "analyticGradientDirectCertified": 1872,
+        "analyticGradientDirectContainsReference": 1872,
+        "analyticGradientDirectOverlap": 1872,
+        "analyticGradientFlowAttempts": 42,
+        "analyticGradientFlowCertified": 42,
+        "analyticGradientFlowDisplacementContainsReference": 126,
+        "analyticGradientFlowDisplacementOverlap": 126,
+        "analyticGradientSignedAttempts": 288,
+        "analyticGradientSignedCertified": 288,
+        "analyticGradientSignedContainsReference": 288,
+        "analyticGradientSignedOverlap": 288,
+        "analyticSignedAttempts": 288,
+        "analyticSignedCertified": 288,
+        "analyticSignedContainsReference": 288,
+        "analyticSignedOverlap": 288,
+        "gronwallFlowCertified": 42,
+        "realDirectAttempts": 1872,
+        "realDirectCertified": 1872,
+        "realDirectContainsReference": 1872,
+        "realDirectOverlap": 1872,
+        "realFlowAttempts": 42,
+        "realFlowCertified": 42,
+        "realFlowDisplacementContainsReference": 126,
+        "realFlowDisplacementOverlap": 126,
+        "realSignedAttempts": 288,
+        "realSignedCertified": 288,
+        "realSignedContainsReference": 288,
+        "realSignedOverlap": 288
+      },
+      "flow": {
+        "analyticCertified": 42,
+        "analyticGradientCertified": 42,
+        "analyticOverReal": {
+          "max": 2.708206145783291,
+          "median": 2.4040974812765548,
+          "min": 2.3260741702259597,
+          "n": 42,
+          "p90": 2.6262857613660042,
+          "p99": 2.6960066430559864
+        },
+        "analyticUnresolved": {},
+        "count": 42,
+        "gradientOverAnalytic": {
+          "max": 0.4444471991639647,
+          "median": 0.4257049193491786,
+          "min": 0.395332660142185,
+          "n": 42,
+          "p90": 0.44274524943521115,
+          "p99": 0.4442215327764781
+        },
+        "gradientOverReal": {
+          "max": 1.0706423398259224,
+          "median": 1.0339996551024644,
+          "min": 1.0232923640753082,
+          "n": 42,
+          "p90": 1.0692855777595818,
+          "p99": 1.070449292150434
+        },
+        "gradientUnresolved": {},
+        "gronwallOverWeighted": {
+          "max": 1.2841280957223966,
+          "median": 1.1973145536283631,
+          "min": 1.1525382517146718,
+          "n": 42,
+          "p90": 1.2782538123520573,
+          "p99": 1.2833475775153191
+        },
+        "realCertified": 42,
+        "realUnresolved": {}
+      },
+      "hash": "a284c47c03db8b93a56feac09671e36f634df5e1af211f22a7537bc397fe8cb1",
+      "id": "flrw-exponential-scalar-fluid",
+      "quality": {
+        "analyticDirect": {
+          "0": [
+            468,
+            468,
+            114,
+            46,
+            4,
+            0
+          ],
+          "2": [
+            468,
+            468,
+            447,
+            422,
+            349,
+            231
+          ],
+          "4": [
+            468,
+            468,
+            468,
+            468,
+            465,
+            449
+          ],
+          "6": [
+            468,
+            468,
+            468,
+            468,
+            468,
+            468
+          ]
+        },
+        "analyticGradientDirect": {
+          "0": [
+            468,
+            468,
+            179,
+            95,
+            11,
+            0
+          ],
+          "2": [
+            468,
+            468,
+            456,
+            442,
+            388,
+            285
+          ],
+          "4": [
+            468,
+            468,
+            468,
+            468,
+            466,
+            456
+          ],
+          "6": [
+            468,
+            468,
+            468,
+            468,
+            468,
+            468
+          ]
+        },
+        "analyticGradientSigned": {
+          "0": [
+            72,
+            72,
+            21,
+            14,
+            0,
+            0
+          ],
+          "2": [
+            72,
+            72,
+            68,
+            61,
+            51,
+            35
+          ],
+          "4": [
+            72,
+            72,
+            72,
+            72,
+            72,
+            69
+          ],
+          "6": [
+            72,
+            72,
+            72,
+            72,
+            72,
+            72
+          ]
+        },
+        "analyticSigned": {
+          "0": [
+            72,
+            72,
+            14,
+            6,
+            0,
+            0
+          ],
+          "2": [
+            72,
+            72,
+            63,
+            60,
+            47,
+            30
+          ],
+          "4": [
+            72,
+            72,
+            72,
+            72,
+            72,
+            67
+          ],
+          "6": [
+            72,
+            72,
+            72,
+            72,
+            72,
+            72
+          ]
+        },
+        "realDirect": {
+          "0": [
+            468,
+            468,
+            185,
+            101,
+            12,
+            0
+          ],
+          "2": [
+            468,
+            468,
+            456,
+            442,
+            389,
+            286
+          ],
+          "4": [
+            468,
+            468,
+            468,
+            468,
+            466,
+            457
+          ],
+          "6": [
+            468,
+            468,
+            468,
+            468,
+            468,
+            468
+          ]
+        },
+        "realSigned": {
+          "0": [
+            72,
+            72,
+            21,
+            14,
+            0,
+            0
+          ],
+          "2": [
+            72,
+            72,
+            68,
+            61,
+            51,
+            35
+          ],
+          "4": [
+            72,
+            72,
+            72,
+            72,
+            72,
+            69
+          ],
+          "6": [
+            72,
+            72,
+            72,
+            72,
+            72,
+            72
+          ]
+        }
+      }
+    },
+    {
+      "checks": {
+        "analyticDirectAttempts": 1872,
+        "analyticDirectCertified": 1872,
+        "analyticDirectContainsReference": 1872,
+        "analyticDirectOverlap": 1872,
+        "analyticFlowAttempts": 42,
+        "analyticFlowCertified": 42,
+        "analyticFlowDisplacementContainsReference": 126,
+        "analyticFlowDisplacementOverlap": 126,
+        "analyticGradientDirectAttempts": 1872,
+        "analyticGradientDirectCertified": 1872,
+        "analyticGradientDirectContainsReference": 1872,
+        "analyticGradientDirectOverlap": 1872,
+        "analyticGradientFlowAttempts": 42,
+        "analyticGradientFlowCertified": 42,
+        "analyticGradientFlowDisplacementContainsReference": 126,
+        "analyticGradientFlowDisplacementOverlap": 126,
+        "analyticGradientSignedAttempts": 288,
+        "analyticGradientSignedCertified": 288,
+        "analyticGradientSignedContainsReference": 288,
+        "analyticGradientSignedOverlap": 288,
+        "analyticSignedAttempts": 288,
+        "analyticSignedCertified": 288,
+        "analyticSignedContainsReference": 288,
+        "analyticSignedOverlap": 288,
+        "gronwallFlowCertified": 42,
+        "realDirectAttempts": 1872,
+        "realDirectCertified": 1872,
+        "realDirectContainsReference": 1872,
+        "realDirectOverlap": 1872,
+        "realFlowAttempts": 42,
+        "realFlowCertified": 42,
+        "realFlowDisplacementContainsReference": 126,
+        "realFlowDisplacementOverlap": 126,
+        "realSignedAttempts": 288,
+        "realSignedCertified": 288,
+        "realSignedContainsReference": 288,
+        "realSignedOverlap": 288
+      },
+      "flow": {
+        "analyticCertified": 42,
+        "analyticGradientCertified": 42,
+        "analyticOverReal": {
+          "max": 2.624676593494693,
+          "median": 1.86720398172863,
+          "min": 1.4263738868655393,
+          "n": 42,
+          "p90": 2.603319421539829,
+          "p99": 2.6215648147557267
+        },
+        "analyticUnresolved": {},
+        "count": 42,
+        "gradientOverAnalytic": {
+          "max": 0.7121194712651966,
+          "median": 0.6069020673665115,
+          "min": 0.5320519012469728,
+          "n": 42,
+          "p90": 0.7114892424017344,
+          "p99": 0.7120358575287911
+        },
+        "gradientOverReal": {
+          "max": 1.5823110910527247,
+          "median": 1.0158093130546224,
+          "min": 1.0007461198097742,
+          "n": 42,
+          "p90": 1.5776720978637275,
+          "p99": 1.5816374670399418
+        },
+        "gradientUnresolved": {},
+        "gronwallOverWeighted": {
+          "max": 1.1257081029195903,
+          "median": 1.0920091131602931,
+          "min": 1.0636818020936922,
+          "n": 42,
+          "p90": 1.1232872458291827,
+          "p99": 1.1253864427413742
+        },
+        "realCertified": 42,
+        "realUnresolved": {}
+      },
+      "hash": "b6a31b9edb7c915036fbc17168d7f0f10b367963fda00f0651f28632c033725f",
+      "id": "thermistor-capacitive-feedback",
+      "quality": {
+        "analyticDirect": {
+          "0": [
+            468,
+            468,
+            196,
+            132,
+            37,
+            3
+          ],
+          "2": [
+            468,
+            468,
+            467,
+            465,
+            442,
+            378
+          ],
+          "4": [
+            468,
+            468,
+            468,
+            468,
+            468,
+            468
+          ],
+          "6": [
+            468,
+            468,
+            468,
+            468,
+            468,
+            468
+          ]
+        },
+        "analyticGradientDirect": {
+          "0": [
+            468,
+            468,
+            241,
+            161,
+            57,
+            6
+          ],
+          "2": [
+            468,
+            468,
+            468,
+            466,
+            446,
+            396
+          ],
+          "4": [
+            468,
+            468,
+            468,
+            468,
+            468,
+            468
+          ],
+          "6": [
+            468,
+            468,
+            468,
+            468,
+            468,
+            468
+          ]
+        },
+        "analyticGradientSigned": {
+          "0": [
+            72,
+            72,
+            20,
+            13,
+            3,
+            0
+          ],
+          "2": [
+            72,
+            72,
+            70,
+            68,
+            58,
+            45
+          ],
+          "4": [
+            72,
+            72,
+            72,
+            72,
+            72,
+            71
+          ],
+          "6": [
+            72,
+            72,
+            72,
+            72,
+            72,
+            72
+          ]
+        },
+        "analyticSigned": {
+          "0": [
+            72,
+            72,
+            17,
+            10,
+            2,
+            0
+          ],
+          "2": [
+            72,
+            72,
+            69,
+            66,
+            57,
+            43
+          ],
+          "4": [
+            72,
+            72,
+            72,
+            72,
+            72,
+            71
+          ],
+          "6": [
+            72,
+            72,
+            72,
+            72,
+            72,
+            72
+          ]
+        },
+        "realDirect": {
+          "0": [
+            468,
+            468,
+            252,
+            164,
+            63,
+            7
+          ],
+          "2": [
+            468,
+            468,
+            468,
+            467,
+            449,
+            403
+          ],
+          "4": [
+            468,
+            468,
+            468,
+            468,
+            468,
+            468
+          ],
+          "6": [
+            468,
+            468,
+            468,
+            468,
+            468,
+            468
+          ]
+        },
+        "realSigned": {
+          "0": [
+            72,
+            72,
+            21,
+            14,
+            3,
+            0
+          ],
+          "2": [
+            72,
+            72,
+            70,
+            68,
+            59,
+            46
+          ],
+          "4": [
+            72,
+            72,
+            72,
+            72,
+            72,
+            72
+          ],
+          "6": [
+            72,
+            72,
+            72,
+            72,
+            72,
+            72
+          ]
+        }
+      }
+    },
+    {
+      "checks": {
+        "analyticDirectAttempts": 1872,
+        "analyticDirectCertified": 1872,
+        "analyticDirectContainsReference": 1872,
+        "analyticDirectOverlap": 1872,
+        "analyticFlowAttempts": 42,
+        "analyticFlowCertified": 42,
+        "analyticFlowDisplacementContainsReference": 126,
+        "analyticFlowDisplacementOverlap": 126,
+        "analyticGradientDirectAttempts": 1872,
+        "analyticGradientDirectCertified": 1872,
+        "analyticGradientDirectContainsReference": 1872,
+        "analyticGradientDirectOverlap": 1872,
+        "analyticGradientFlowAttempts": 42,
+        "analyticGradientFlowCertified": 42,
+        "analyticGradientFlowDisplacementContainsReference": 126,
+        "analyticGradientFlowDisplacementOverlap": 126,
+        "analyticGradientSignedAttempts": 288,
+        "analyticGradientSignedCertified": 288,
+        "analyticGradientSignedContainsReference": 288,
+        "analyticGradientSignedOverlap": 288,
+        "analyticSignedAttempts": 288,
+        "analyticSignedCertified": 288,
+        "analyticSignedContainsReference": 288,
+        "analyticSignedOverlap": 288,
+        "gronwallFlowCertified": 42,
+        "realDirectAttempts": 1872,
+        "realDirectCertified": 1872,
+        "realDirectContainsReference": 1872,
+        "realDirectOverlap": 1872,
+        "realFlowAttempts": 42,
+        "realFlowCertified": 42,
+        "realFlowDisplacementContainsReference": 126,
+        "realFlowDisplacementOverlap": 126,
+        "realSignedAttempts": 288,
+        "realSignedCertified": 288,
+        "realSignedContainsReference": 288,
+        "realSignedOverlap": 288
+      },
+      "flow": {
+        "analyticCertified": 42,
+        "analyticGradientCertified": 42,
+        "analyticOverReal": {
+          "max": 2.757073326275974,
+          "median": 2.6368373022685265,
+          "min": 2.4804852918352993,
+          "n": 42,
+          "p90": 2.7121737916340787,
+          "p99": 2.750477682591378
+        },
+        "analyticUnresolved": {},
+        "count": 42,
+        "gradientOverAnalytic": {
+          "max": 0.4109190567609436,
+          "median": 0.3855036861408039,
+          "min": 0.36323478629284167,
+          "n": 42,
+          "p90": 0.40930322718878326,
+          "p99": 0.41070476244814347
+        },
+        "gradientOverReal": {
+          "max": 1.019644166264572,
+          "median": 1.01650992930427,
+          "min": 1.0014413117514522,
+          "n": 42,
+          "p90": 1.0194308872336983,
+          "p99": 1.0196131917551208
+        },
+        "gradientUnresolved": {},
+        "gronwallOverWeighted": {
+          "max": 1.1589733867816039,
+          "median": 1.1391815193802843,
+          "min": 1.1211320826172297,
+          "n": 42,
+          "p90": 1.155863086394811,
+          "p99": 1.1585601200172573
+        },
+        "realCertified": 42,
+        "realUnresolved": {}
+      },
+      "hash": "23ab8bfeeb7daf0c8358bf473b52b54ef047d75550dd5c3cc4e436b199ef1edc",
+      "id": "reversible-electrode-capacitance",
+      "quality": {
+        "analyticDirect": {
+          "0": [
+            468,
+            468,
+            274,
+            187,
+            61,
+            7
+          ],
+          "2": [
+            468,
+            468,
+            468,
+            466,
+            444,
+            392
+          ],
+          "4": [
+            468,
+            468,
+            468,
+            468,
+            468,
+            468
+          ],
+          "6": [
+            468,
+            468,
+            468,
+            468,
+            468,
+            468
+          ]
+        },
+        "analyticGradientDirect": {
+          "0": [
+            468,
+            468,
+            346,
+            257,
+            119,
+            13
+          ],
+          "2": [
+            468,
+            468,
+            468,
+            467,
+            462,
+            418
+          ],
+          "4": [
+            468,
+            468,
+            468,
+            468,
+            468,
+            468
+          ],
+          "6": [
+            468,
+            468,
+            468,
+            468,
+            468,
+            468
+          ]
+        },
+        "analyticGradientSigned": {
+          "0": [
+            72,
+            72,
+            42,
+            34,
+            18,
+            1
+          ],
+          "2": [
+            72,
+            72,
+            72,
+            72,
+            68,
+            58
+          ],
+          "4": [
+            72,
+            72,
+            72,
+            72,
+            72,
+            72
+          ],
+          "6": [
+            72,
+            72,
+            72,
+            72,
+            72,
+            72
+          ]
+        },
+        "analyticSigned": {
+          "0": [
+            72,
+            72,
+            35,
+            27,
+            7,
+            0
+          ],
+          "2": [
+            72,
+            72,
+            72,
+            71,
+            64,
+            53
+          ],
+          "4": [
+            72,
+            72,
+            72,
+            72,
+            72,
+            72
+          ],
+          "6": [
+            72,
+            72,
+            72,
+            72,
+            72,
+            72
+          ]
+        },
+        "realDirect": {
+          "0": [
+            468,
+            468,
+            348,
+            258,
+            120,
+            13
+          ],
+          "2": [
+            468,
+            468,
+            468,
+            467,
+            462,
+            418
+          ],
+          "4": [
+            468,
+            468,
+            468,
+            468,
+            468,
+            468
+          ],
+          "6": [
+            468,
+            468,
+            468,
+            468,
+            468,
+            468
+          ]
+        },
+        "realSigned": {
+          "0": [
+            72,
+            72,
+            42,
+            34,
+            18,
+            1
+          ],
+          "2": [
+            72,
+            72,
+            72,
+            72,
+            68,
+            59
+          ],
+          "4": [
+            72,
+            72,
+            72,
+            72,
+            72,
+            72
+          ],
+          "6": [
+            72,
+            72,
+            72,
+            72,
+            72,
+            72
+          ]
+        }
+      }
+    },
+    {
+      "checks": {
+        "analyticDirectAttempts": 1872,
+        "analyticDirectCertified": 1872,
+        "analyticDirectContainsReference": 1872,
+        "analyticDirectOverlap": 1872,
+        "analyticFlowAttempts": 42,
+        "analyticFlowCertified": 42,
+        "analyticFlowDisplacementContainsReference": 126,
+        "analyticFlowDisplacementOverlap": 126,
+        "analyticGradientDirectAttempts": 1872,
+        "analyticGradientDirectCertified": 1872,
+        "analyticGradientDirectContainsReference": 1872,
+        "analyticGradientDirectOverlap": 1872,
+        "analyticGradientFlowAttempts": 42,
+        "analyticGradientFlowCertified": 42,
+        "analyticGradientFlowDisplacementContainsReference": 126,
+        "analyticGradientFlowDisplacementOverlap": 126,
+        "analyticGradientSignedAttempts": 288,
+        "analyticGradientSignedCertified": 288,
+        "analyticGradientSignedContainsReference": 288,
+        "analyticGradientSignedOverlap": 288,
+        "analyticSignedAttempts": 288,
+        "analyticSignedCertified": 288,
+        "analyticSignedContainsReference": 288,
+        "analyticSignedOverlap": 288,
+        "gronwallFlowCertified": 42,
+        "realDirectAttempts": 1872,
+        "realDirectCertified": 1872,
+        "realDirectContainsReference": 1872,
+        "realDirectOverlap": 1872,
+        "realFlowAttempts": 42,
+        "realFlowCertified": 42,
+        "realFlowDisplacementContainsReference": 126,
+        "realFlowDisplacementOverlap": 126,
+        "realSignedAttempts": 288,
+        "realSignedCertified": 288,
+        "realSignedContainsReference": 288,
+        "realSignedOverlap": 288
+      },
+      "flow": {
+        "analyticCertified": 42,
+        "analyticGradientCertified": 42,
+        "analyticOverReal": {
+          "max": 1.756157794035575,
+          "median": 1.621896689099775,
+          "min": 1.614596517127419,
+          "n": 42,
+          "p90": 1.7544113648325645,
+          "p99": 1.7559051282859337
+        },
+        "analyticUnresolved": {},
+        "count": 42,
+        "gradientOverAnalytic": {
+          "max": 0.6394110303690368,
+          "median": 0.6277520398277093,
+          "min": 0.5758254373693554,
+          "n": 42,
+          "p90": 0.6390892490426218,
+          "p99": 0.6393683012036134
+        },
+        "gradientOverReal": {
+          "max": 1.0363044095178242,
+          "median": 1.0139591086893978,
+          "min": 1.0112145207629872,
+          "n": 42,
+          "p90": 1.0361765049279683,
+          "p99": 1.0362858941398188
+        },
+        "gradientUnresolved": {},
+        "gronwallOverWeighted": {
+          "max": 1.04871423671268,
+          "median": 1.0193994089402292,
+          "min": 1.0163297684924277,
+          "n": 42,
+          "p90": 1.0478117922974488,
+          "p99": 1.0485943285889896
+        },
+        "realCertified": 42,
+        "realUnresolved": {}
+      },
+      "hash": "9f6e48b44c4035175d94798b2a48950a9bd3a0df37d4cd8dbf244dba01b125c2",
+      "id": "viscoplastic-resistance-hardening",
+      "quality": {
+        "analyticDirect": {
+          "0": [
+            468,
+            468,
+            262,
+            155,
+            59,
+            7
+          ],
+          "2": [
+            468,
+            468,
+            468,
+            464,
+            453,
+            425
+          ],
+          "4": [
+            468,
+            468,
+            468,
+            468,
+            468,
+            468
+          ],
+          "6": [
+            468,
+            468,
+            468,
+            468,
+            468,
+            468
+          ]
+        },
+        "analyticGradientDirect": {
+          "0": [
+            468,
+            468,
+            300,
+            206,
+            73,
+            13
+          ],
+          "2": [
+            468,
+            468,
+            468,
+            466,
+            455,
+            427
+          ],
+          "4": [
+            468,
+            468,
+            468,
+            468,
+            468,
+            468
+          ],
+          "6": [
+            468,
+            468,
+            468,
+            468,
+            468,
+            468
+          ]
+        },
+        "analyticGradientSigned": {
+          "0": [
+            72,
+            72,
+            25,
+            13,
+            7,
+            0
+          ],
+          "2": [
+            72,
+            72,
+            69,
+            66,
+            62,
+            53
+          ],
+          "4": [
+            72,
+            72,
+            72,
+            72,
+            72,
+            71
+          ],
+          "6": [
+            72,
+            72,
+            72,
+            72,
+            72,
+            72
+          ]
+        },
+        "analyticSigned": {
+          "0": [
+            72,
+            72,
+            19,
+            11,
+            5,
+            0
+          ],
+          "2": [
+            72,
+            72,
+            68,
+            66,
+            62,
+            52
+          ],
+          "4": [
+            72,
+            72,
+            72,
+            72,
+            72,
+            71
+          ],
+          "6": [
+            72,
+            72,
+            72,
+            72,
+            72,
+            72
+          ]
+        },
+        "realDirect": {
+          "0": [
+            468,
+            468,
+            303,
+            206,
+            74,
+            13
+          ],
+          "2": [
+            468,
+            468,
+            468,
+            466,
+            456,
+            427
+          ],
+          "4": [
+            468,
+            468,
+            468,
+            468,
+            468,
+            468
+          ],
+          "6": [
+            468,
+            468,
+            468,
+            468,
+            468,
+            468
+          ]
+        },
+        "realSigned": {
+          "0": [
+            72,
+            72,
+            25,
+            13,
+            7,
+            0
+          ],
+          "2": [
+            72,
+            72,
+            69,
+            66,
+            62,
+            54
+          ],
+          "4": [
+            72,
+            72,
+            72,
+            72,
+            72,
+            71
+          ],
+          "6": [
+            72,
+            72,
+            72,
+            72,
+            72,
+            72
+          ]
+        }
+      }
+    }
+  ]
+}

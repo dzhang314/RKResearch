@@ -1,0 +1,6 @@
+dirk14-width-twenty-marked-c2-fourteen-live-two-clean-five-before 7
+dirk14-width-twenty-marked-c2-thirteen-live-two-clean-missing-mask-complete 7
+dirk14-width-twenty-marked-full-eleven-m3-corefree-two-mask-profile-reduction 4
+Verified 3 direct mathematical endpoint manifests and all entries.
+Fixed complementary quartic primitive rank at all 30 ordered roles modulo 1237: nonzero minor product 702.
+Fixed complementary quartic primitive rank at all 30 ordered roles modulo 1361: nonzero minor product 956.

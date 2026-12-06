@@ -1,0 +1,3 @@
+Positive local norm/error masks: 40 exact positive rational norms and 40 first omitted moment identities for k1..20.
+Constructive quadrature controls: 8 exact odd-output quasi-Gauss root counts, 8 small-diagonal modified Gram/root certificates, 200 exact orthogonality and moment checks.
+Additional all-nonnegative bounds: 36 exact common-diagonal mask moments excluding gamma=1/p; midpoint/trapezoid mixture saturation gives 1/60 and incompatible chain weight 1/48.

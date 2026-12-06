@@ -1,0 +1,9 @@
+# Scope, dependency and audit
+
+This supplements the independently audited row-sparsity theorems (ERK manifest 35691f11d05ab540fd5a69b836e42b462afc4c14aa9aa031a26831dac701d9fc; common-diagonal b6072d0b62e606e4a5a1b219fa21a68a305c1e265b5684ea3fd7fbd6be68135f; varying-diagonal fb04985312bbdecc54d400b4fa3c6d8827de36aa443a049a41c14415582acc76) and clock-saturation quadrature theory (ed77fec432824ac3946fce23fd86a4d05244ad64455b4f70e8154e6bc4ba8a75). No new unrestricted ordinary-order bound or SSP assertion.
+
+Independent mathematical audit 2026-12-06 UTC: PASS §§1–7. Ordered-field primitive square support and positive moment masks, signed clock normalization and zero-clock row guards, positive output quasi-Gauss exactness, recursive explicit/Radau/modified-moment common-diagonal lower construction and real-algebraic transfer, common-diagonal gamma inequality, rational 24-path rank/positive perturbation, and special midpoint/trapezoid fifth-order exclusion were all checked. No compiler used.
+
+Two standalone Node.js exact replays: BigInt rational norms, polynomial moment/remainder and Sturm checks for the positive quadratures and extra masks; actual rational/quadratic-algebraic sparse tableaux, including 12 recursive examples and a 96-stage nonnegative strict SDIRK of order four with rational gamma=1/1000000 and 24 positive output weights. Every described exact-order witness has its next-grade failure checked. The one-predecessor nonnegative upper proof is algebraic over all ordered fields; the general constructive lower argument uses real algebraic coefficients and transfers to real closed fields. The numerical examples do not claim optimal stages, and intermediate output weights may be zero. No external dependencies or compiler.
+
+Run `sh reproduce.sh` to check all pins and replay both exact outputs.

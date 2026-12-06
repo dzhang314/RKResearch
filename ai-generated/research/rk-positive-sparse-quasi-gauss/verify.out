@@ -1,0 +1,3 @@
+PASS: shifted Legendre rational norms through degree13, recurrence and decreasing beta through degree12.
+PASS: 252 exact quasi-Gauss averaged moments, k=2..8 and three lambda values; 84 exact Sturm root counts; 28 norm-square identities.
+PASS: 120 exact rational k2 grade6 weighted-moment checks; local grade7 variance obstruction; positive rational output next residual 397/22400000.

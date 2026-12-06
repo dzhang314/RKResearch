@@ -1,0 +1,3 @@
+PASS: 283 exact weighted-monomial positive-support reduction identities, grades 1..9.
+PASS: ERK k=2 exact order6; 180 positive output blocks / 5310 stages; all37 rooted conditions; 2586 exact intermediate profile means; next bush residual 1669/31104000.
+PASS: strict SDIRK gamma=1/1000000000000 k=2 exact order6; 216 positive output blocks / 6696 stages; all37 rooted conditions; 2656 exact intermediate profile means; next bush residual 1669/31104000.

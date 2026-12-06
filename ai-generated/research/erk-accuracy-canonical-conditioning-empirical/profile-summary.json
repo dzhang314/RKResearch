@@ -1,0 +1,146 @@
+{
+ "certifiedCanonicalEntries": 68,
+ "formulaEntries": 68,
+ "literalRepresentations": 67,
+ "rankAgreement": {
+  "10": {
+   "W1vs": {
+    "D1max": 0.7333333333333333,
+    "D1sum": 0.8333333333333334,
+    "maxA": 0.4666666666666667,
+    "sumAbsB": 0.6333333333333333
+   },
+   "familyPairs": 15,
+   "formulaPairs": 20,
+   "literalMethods": 7
+  },
+  "11": {
+   "W1vs": {
+    "D1max": 1.0,
+    "D1sum": 1.0,
+    "maxA": 0.6666666666666666,
+    "sumAbsB": 0.6666666666666666
+   },
+   "familyPairs": 3,
+   "formulaPairs": 5,
+   "literalMethods": 4
+  },
+  "12": {
+   "W1vs": {
+    "D1max": 1.0,
+    "D1sum": 1.0,
+    "maxA": 1.0,
+    "sumAbsB": 1.0
+   },
+   "familyPairs": 6,
+   "formulaPairs": 6,
+   "literalMethods": 4
+  },
+  "2": {
+   "W1vs": {
+    "D1max": 0.5,
+    "D1sum": 0.5,
+    "maxA": 0.5,
+    "sumAbsB": 0.5
+   },
+   "familyPairs": 1,
+   "formulaPairs": 1,
+   "literalMethods": 2
+  },
+  "4": {
+   "W1vs": {
+    "D1max": 1.0,
+    "D1sum": 1.0,
+    "maxA": 0.5,
+    "sumAbsB": 0.5
+   },
+   "familyPairs": 1,
+   "formulaPairs": 1,
+   "literalMethods": 2
+  },
+  "5": {
+   "W1vs": {
+    "D1max": 0.9727272727272728,
+    "D1sum": 0.9363636363636364,
+    "maxA": 0.7,
+    "sumAbsB": 0.7272727272727273
+   },
+   "familyPairs": 55,
+   "formulaPairs": 65,
+   "literalMethods": 12
+  },
+  "6": {
+   "W1vs": {
+    "D1max": 0.9743589743589743,
+    "D1sum": 0.9487179487179487,
+    "maxA": 0.7083333333333334,
+    "sumAbsB": 0.6025641025641025
+   },
+   "familyPairs": 78,
+   "formulaPairs": 103,
+   "literalMethods": 15
+  },
+  "7": {
+   "W1vs": {
+    "D1max": 0.9523809523809523,
+    "D1sum": 0.9047619047619048,
+    "maxA": 0.6190476190476191,
+    "sumAbsB": 0.7857142857142857
+   },
+   "familyPairs": 21,
+   "formulaPairs": 21,
+   "literalMethods": 7
+  },
+  "8": {
+   "W1vs": {
+    "D1max": 0.8472222222222222,
+    "D1sum": 0.8194444444444444,
+    "maxA": 0.6180555555555556,
+    "sumAbsB": 0.6666666666666666
+   },
+   "familyPairs": 36,
+   "formulaPairs": 53,
+   "literalMethods": 11
+  },
+  "9": {
+   "W1vs": {
+    "D1max": 1.0,
+    "D1sum": 1.0,
+    "maxA": 1.0,
+    "sumAbsB": 1.0
+   },
+   "familyPairs": 1,
+   "formulaPairs": 1,
+   "literalMethods": 2
+  }
+ },
+ "reducedEntries": 22,
+ "strictScoreReductions": {
+  "D1max": {
+   "Euler extrap 5": 0.7381818181818182,
+   "Euler extrap 6": 0.7827334952528152,
+   "Euler extrap 7": 0.8143188086045229,
+   "Euler extrap 8": 0.8378814978291044
+  },
+  "D1sum": {
+   "Butcher 6 doubled 7": 0.999660632630437,
+   "Euler extrap 5": 0.864693446088795,
+   "Euler extrap 6": 0.8932870621407657,
+   "Euler extrap 7": 0.9121739771316836,
+   "Euler extrap 8": 0.9255127313032375,
+   "RK4 step-doubling 5": 0.992765500480416,
+   "midpoint extrap 6": 0.9678423381299984,
+   "midpoint extrap 8": 0.9738275388471841
+  },
+  "W1": {
+   "Butcher 6 doubled 7": 0.9996124129596884,
+   "Euler extrap 5": 0.8173284282633515,
+   "Euler extrap 6": 0.8525239720360073,
+   "Euler extrap 7": 0.8764933348288083,
+   "Euler extrap 8": 0.8938314870459357,
+   "RK4 step-doubling 5": 0.9885789491294795,
+   "midpoint extrap 6": 0.9499358988287956,
+   "midpoint extrap 8": 0.9589735019182231
+  }
+ }
+}

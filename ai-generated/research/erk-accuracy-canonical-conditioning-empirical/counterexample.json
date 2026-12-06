@@ -1,0 +1,47 @@
+[
+ {
+  "arithmeticError": "1/2",
+  "bits": 4,
+  "canonicalD1": "1",
+  "canonicalW": "1",
+  "constantOneError": "0",
+  "rawD1": "17",
+  "rawW": "17"
+ },
+ {
+  "arithmeticError": "1/2",
+  "bits": 11,
+  "canonicalD1": "1",
+  "canonicalW": "1",
+  "constantOneError": "0",
+  "rawD1": "2049",
+  "rawW": "2049"
+ },
+ {
+  "arithmeticError": "1/2",
+  "bits": 24,
+  "canonicalD1": "1",
+  "canonicalW": "1",
+  "constantOneError": "0",
+  "rawD1": "16777217",
+  "rawW": "16777217"
+ },
+ {
+  "arithmeticError": "1/2",
+  "bits": 53,
+  "canonicalD1": "1",
+  "canonicalW": "1",
+  "constantOneError": "0",
+  "rawD1": "9007199254740993",
+  "rawW": "9007199254740993"
+ },
+ {
+  "arithmeticError": "1/2",
+  "bits": 113,
+  "canonicalD1": "1",
+  "canonicalW": "1",
+  "constantOneError": "0",
+  "rawD1": "10384593717069655257060992658440193",
+  "rawW": "10384593717069655257060992658440193"
+ }
+]

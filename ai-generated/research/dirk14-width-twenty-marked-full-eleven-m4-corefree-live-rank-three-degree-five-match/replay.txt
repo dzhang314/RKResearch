@@ -1,0 +1,5 @@
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-three-one-cut-interpolation 4
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-three-triple-pooling-reduction 5
+dirk14-width-twenty-marked-full-eleven-m4-corefree-low-products-nine-zero-regular-singleton 4
+Verified 3 direct mathematical endpoint manifests and all entries.
+Verified the fixed-card high coefficients, exact pole resultant, and quartic primitive identities.

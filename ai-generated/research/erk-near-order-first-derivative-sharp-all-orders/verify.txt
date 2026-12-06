@@ -1,0 +1,8 @@
+Reduced K equations and L2 reflection exact.
+Fractional transforms and reflection exact.
+Exact integer resultant divisions, degrees P=(7,5,4), Q=(10,9,7); R has h-degree at most113.
+Endpoint restrictions and local Jacobians exact.
+a=0 (and reflected d=1) impossible by strictly negative quadratic discriminant.
+All three listed finite roots verified exactly.
+114 exact univariate resultants: all 114 forward differences coefficientwise nonnegative, 77 nonzero; initial constant positive.
+Both small-head half-lines and all five remaining pairs certified nonzero; reflection covers all h,N>=2.

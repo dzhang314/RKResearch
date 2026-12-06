@@ -1,0 +1,26 @@
+All trees through5: reverse derivatives, grouping, first/top duplication invariance exact; order4 intermediate counterexample verified.
+Hidden M=1: classical order4 and all grade5 weights preserved; scalar D1 profile fixed; C4=1124, spine=1124 (minimal 9 stages).
+Hidden M=7: classical order4 and all grade5 weights preserved; scalar D1 profile fixed; C4=1124, spine=1124 (minimal 9 stages).
+Hidden M=100: classical order4 and all grade5 weights preserved; scalar D1 profile fixed; C4=4804, spine=4804 (minimal 9 stages).
+uniform p=6 t=1/100: 37 trees, scaled C_q=9.16871398, spine=9.16871398, delta/t^1=1.6 (exact rational arithmetic).
+uniform p=6 t=1/1000: 37 trees, scaled C_q=8.12636439, spine=8.12636439, delta/t^1=1.6 (exact rational arithmetic).
+uniform p=7 t=1/100: 85 trees, scaled C_q=0.757506331, spine=0.507167169, delta/t^1=3.5 (exact rational arithmetic).
+uniform p=7 t=1/1000: 85 trees, scaled C_q=0.775371331, spine=0.51998011, delta/t^1=3.5 (exact rational arithmetic).
+uniform p=8 t=1/100: 200 trees, scaled C_q=0.16065574, spine=0.16065574, delta/t^1=6.69333333 (exact rational arithmetic).
+uniform p=8 t=1/1000: 200 trees, scaled C_q=0.0880574503, spine=0.0880574503, delta/t^1=6.66933333 (exact rational arithmetic).
+balanced p=5 t=1/100: 17 trees, scaled C_q=4.01187021, spine=4.01187021, delta/t^2=69.0709171 (exact rational arithmetic).
+balanced p=5 t=1/1000: 17 trees, scaled C_q=3.8009145, spine=3.8009145, delta/t^2=65.9968151 (exact rational arithmetic).
+balanced p=7 t=1/100: 85 trees, scaled C_q=1.26796702, spine=1.26796702, delta/t^2=118.534637 (exact rational arithmetic).
+balanced p=7 t=1/1000: 85 trees, scaled C_q=1.2065978, spine=1.2065978, delta/t^2=113.998297 (exact rational arithmetic).
+Euler extrapolation p=2, fine m=20: exact order, m(C_p-p)=0.
+Euler extrapolation p=2, fine m=100: exact order, m(C_p-p)=0.
+Euler extrapolation p=2, fine m=1000: exact order, m(C_p-p)=0.
+Euler extrapolation p=3, fine m=20: exact order, m(C_p-p)=10.
+Euler extrapolation p=3, fine m=100: exact order, m(C_p-p)=9.18367347.
+Euler extrapolation p=3, fine m=1000: exact order, m(C_p-p)=9.01803607.
+Euler extrapolation p=4, fine m=20: exact order, m(C_p-p)=56.4705882.
+Euler extrapolation p=4, fine m=100: exact order, m(C_p-p)=49.4845361.
+Euler extrapolation p=4, fine m=1000: exact order, m(C_p-p)=48.1444333.
+Euler extrapolation p=5, fine m=20: exact order, m(C_p-p)=269.097222.
+Euler extrapolation p=5, fine m=100: exact order, m(C_p-p)=225.428713.
+Euler extrapolation p=5, fine m=1000: exact order, m(C_p-p)=217.511663.

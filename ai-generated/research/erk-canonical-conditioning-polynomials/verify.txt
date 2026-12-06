@@ -1,0 +1,5 @@
+2-fold cloning: exact aggregate profiles unchanged; edge/weight first variations scaled by m^-2/m^-1.
+3-fold cloning: exact aggregate profiles unchanged; edge/weight first variations scaled by m^-2/m^-1.
+Signed cancellation within and between classes: exact grouped perturbation polynomials coincide, profiles strictly increase.
+Two dead stages pruned: every polynomial coefficient and absolute path coefficient unchanged.
+All 8 signed nonlinear slope cases satisfy the bound; nonnegative linear example attains it exactly.

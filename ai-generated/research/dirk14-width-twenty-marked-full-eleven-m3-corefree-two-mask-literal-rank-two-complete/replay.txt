@@ -1,0 +1,6 @@
+dirk14-width-twenty-marked-c2-fourteen-live-two-clean-five-before 7
+dirk14-width-twenty-marked-c2-thirteen-live-two-clean-missing-mask-complete 7
+dirk14-width-twenty-marked-full-eleven-m3-corefree-two-mask-missing-local-complete 5
+dirk14-width-twenty-marked-full-eleven-m3-corefree-two-mask-profile-reduction 4
+dirk14-width-twenty-marked-full-eleven-m3-corefree-two-mask-pure-indicator-complete 5
+Verified 5 direct mathematical endpoint manifests and all entries.

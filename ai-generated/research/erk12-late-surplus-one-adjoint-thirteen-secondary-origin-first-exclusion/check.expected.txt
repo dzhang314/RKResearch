@@ -1,0 +1,2 @@
+28 characteristic-zero profiles: both primitive determinants have no common allowed root over Q(sqrt(15)), including denominator strata.
+Fixed first clock: all 150 two-initial-Gaussian and 150 one-initial-Gaussian assignments give full-degree coprime residuals.

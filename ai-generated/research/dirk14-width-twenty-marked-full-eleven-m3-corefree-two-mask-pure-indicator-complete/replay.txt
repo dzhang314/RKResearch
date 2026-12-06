@@ -1,0 +1,10 @@
+dirk14-three-head-generic-uninterrupted-six-stop 5
+dirk14-width-twenty-marked-c2-fourteen-live-two-clean-exclusion 7
+dirk14-width-twenty-marked-c2-fourteen-live-two-clean-five-before 7
+dirk14-width-twenty-marked-full-eleven-m3-corefree-three-mask-silent-pair-complete 5
+dirk14-width-twenty-marked-full-eleven-m3-corefree-two-mask-profile-reduction 4
+Verified 5 direct mathematical endpoint manifests and all entries.
+Dead first-five mesh: both actual head-only residual branches are unit polynomial ideals.
+Live mesh: for label not 0 or 1 both residual branches have incompatible exact resultants; no unearned moving denominator.
+Fixed Lobatto roots mod 1237: reduced resultant degrees 3,5 and coprime at all six roles.
+Fixed Lobatto roots mod 1361: reduced resultant degrees 3,5 and coprime at all six roles.

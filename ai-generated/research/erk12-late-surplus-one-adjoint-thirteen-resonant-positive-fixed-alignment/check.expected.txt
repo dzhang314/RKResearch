@@ -1,0 +1,2 @@
+180 positive-fixed assignments: nonzero original quartic discrepancy at the other Gaussian, invertible five-row matrix.
+All 180 pairs of residual quartics are full-degree and coprime after removing the six structural collision factors.

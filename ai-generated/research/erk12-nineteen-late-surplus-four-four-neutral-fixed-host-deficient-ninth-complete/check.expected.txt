@@ -1,0 +1,4 @@
+mod787 all40 base and 120 paired cases
+360 base guards product784; 40 inverse norms product679
+360 early guards product37; 1200 tail guards product757
+120 cubic leaders product81; every gcd with tail quadratic 1

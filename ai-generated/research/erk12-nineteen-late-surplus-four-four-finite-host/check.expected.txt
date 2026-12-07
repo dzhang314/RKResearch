@@ -1,0 +1,1 @@
+mod 113 reflected roots 1,7,21,57,93,107; 60 fixed stationary tests product92; 60 doubled tests product97; sole fixed double pair 57,1.

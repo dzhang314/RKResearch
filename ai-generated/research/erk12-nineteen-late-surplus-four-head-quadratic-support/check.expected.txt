@@ -1,0 +1,3 @@
+Exact weighted affine identities, cubic relation and zero-unit quadratic reduction passed.
+Exact weighted inlet interpolation and positive quadratic verified.
+Four-head q=4: both quadratic products lie in K at either E7 rank; at E7=16 both vanish. Full r_f=5 noncore quadratic excluded.

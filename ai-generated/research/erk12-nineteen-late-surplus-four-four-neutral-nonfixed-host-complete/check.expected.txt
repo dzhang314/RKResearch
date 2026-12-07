@@ -1,0 +1,4 @@
+mod283 proper roots: (69, 106, 142, 178, 215)
+20 cases; 100 fixed guards product238; 60 host guards product6
+(9,11): caps8,6,6; 40 barycentric leaders product12; gcd1 all20
+(10,11): caps5,5,5,3; 80 leaders product252; gcd1 all20

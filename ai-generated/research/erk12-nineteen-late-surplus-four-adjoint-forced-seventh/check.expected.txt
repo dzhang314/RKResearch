@@ -1,0 +1,4 @@
+Original weighted rows, donor elimination, common quartics and nonzero host Wronskian: passed over characteristic zero.
+Unit u=0 separate: p=2t, beta=0, Q=-X/4, both quartics vanish at zero, Wronskian=2t^2/3.
+Exact weighted inlet interpolation and positive quadratic verified.
+Four-adjoint late-surplus single-escape chart: K A is not contained in W. Numerical ranks 16,17,18,19 from grades 7 to 10.

@@ -1,0 +1,1 @@
+mod 787 six distinct fixed nodes (0,21,253,394,535,767), 300 stationary-host three-receiver determinants nonzero, product644.

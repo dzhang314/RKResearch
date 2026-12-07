@@ -1,0 +1,2 @@
+mod113 all20 ordered fixed cases; three evaluation products18,59,101
+degrees G,E,C=9,12,4; leading products90,4,7; all three gcds1

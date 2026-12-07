@@ -1,0 +1,3 @@
+mod113 all20 extra-repeat and affine guards products45,33,85
+mod1021 all20 fixed choices; quartic/tail leaders products41,646
+1460 checked unit norms product311; 60 resultant norms product96

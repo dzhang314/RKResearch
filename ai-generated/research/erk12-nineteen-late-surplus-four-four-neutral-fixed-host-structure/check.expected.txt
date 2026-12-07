@@ -1,0 +1,3 @@
+mod787: 20 determinant guards product587; 5 primitives product359
+30 ratio guards product343; 20 quadratic leaders product512
+20 discriminants product437; 140 fixed evaluations product407

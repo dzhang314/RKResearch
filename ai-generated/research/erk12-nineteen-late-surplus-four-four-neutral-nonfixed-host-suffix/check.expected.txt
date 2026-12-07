@@ -1,0 +1,2 @@
+mod113 {'first-host-ratio': (60, 15), 'first-host-proper': (30, 13), 'delta-fixed': (180, 33)}
+mod787 {'z-den': (10, 626), 'z-num': (10, 784), 'z-host': (10, 275), 'z-fixed': (60, 769), 'delta-den': (30, 153), 'z-delta': (30, 16)}

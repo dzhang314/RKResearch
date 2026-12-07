@@ -1,0 +1,3 @@
+mod113 all40 origin-repeat gcds 1; N leader products54,2
+mod1277 all60 degree4/7/7 cases; D,N gcds1; fixed tail units
+1200 checked unit norms product733; 60 resultant norms product1103

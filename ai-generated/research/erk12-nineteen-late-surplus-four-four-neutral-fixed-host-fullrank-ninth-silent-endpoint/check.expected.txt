@@ -1,0 +1,2 @@
+mod797 all20 fixed choices; quadratic leaders products517,188
+1280 checked unit norms product510; 60 resultant norms product453

@@ -1,0 +1,9 @@
+module
+
+import RKCert.ReviewedNative.SDIRK8ReciprocalMomentPolynomialJet
+
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Moment.polynomial_difference_eval
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Moment.derivative_divided_difference
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Moment.derivative_ne_of_scaled_factor
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Moment.residue_ne_isUnit
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Moment.polynomial_near_of_simple_residue_root

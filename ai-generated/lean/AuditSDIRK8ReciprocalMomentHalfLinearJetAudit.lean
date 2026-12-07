@@ -1,0 +1,8 @@
+module
+
+import RKCert.ReviewedNative.SDIRK8ReciprocalMomentHalfLinearJet
+
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Moment.half_linear_candidate_kernel
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Moment.half_linear_candidate_cofactors
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Moment.half_linear_border_second
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Moment.half_linear_border_second_ne

@@ -1,0 +1,8 @@
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-three-anchored-cut 4
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-three-distinct-extra-fifth-complete 4
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-three-early-distinct-interpositions-complete 4
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-three-first-four-complete 4
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-three-full-refund-complete 5
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-three-own-fifth-pair-complete 5
+Verified 6 direct mathematical endpoint manifests and all entries.
+Radau cubic and quadrature numerator, fixed terminal quadratic remainder, nonzero-root guard verified

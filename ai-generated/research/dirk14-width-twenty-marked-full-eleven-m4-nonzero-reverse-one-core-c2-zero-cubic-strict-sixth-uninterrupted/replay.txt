@@ -1,0 +1,4 @@
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-one-core-c2-zero-cubic-first-five-uninterrupted 5
+Verified 1 direct mathematical endpoint manifests and all entries.
+202751: 720 roles; 4-column determinant degree 4, three regular inverse-consistency degrees 10/10/10 gcd 1; singular replacement gcd 1.
+202987: 720 roles; 4-column determinant degree 4, three regular inverse-consistency degrees 10/10/10 gcd 1; singular replacement gcd 1.

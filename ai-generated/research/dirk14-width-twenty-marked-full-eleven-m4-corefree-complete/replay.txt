@@ -1,0 +1,9 @@
+dirk14-width-twenty-marked-full-eleven-m4-corefree-low-products-nine-zero-regular-singleton 4
+dirk14-width-twenty-marked-full-eleven-m4-corefree-eight-zero-c2-complete 5
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-one-complete 4
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-two-complete 4
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-three-complete 4
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-four-complete 5
+dirk14-width-twenty-marked-full-eleven-m4-corefree-nonc2-zero-complete 4
+dirk14-width-twenty-marked-full-eleven-m4-corefree-nonc2-live-complete 4
+Verified 8 direct mathematical endpoint manifests and all entries.

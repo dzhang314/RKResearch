@@ -1,0 +1,6 @@
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-ingress 4
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-zero-pool-census 4
+Verified 2 direct mathematical endpoint manifests and all entries.
+Exact x-weighted degree-six/seven orthogonality and adjacent gcd verified.
+Three exact pair-resultant degrees: 92, 88, 84.
+Their monic gcd is the monic normalization of t^16 J6(t)^4.

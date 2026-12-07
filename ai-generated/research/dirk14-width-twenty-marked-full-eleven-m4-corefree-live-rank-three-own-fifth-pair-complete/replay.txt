@@ -1,0 +1,12 @@
+dirk14-fifteen-live-noninvariant-two-pair-complete 5
+dirk14-fourteen-live-three-mask-zero-clean-complete 5
+dirk14-sixteen-live-noninvariant-proper-repeat-complete 5
+dirk14-three-head-generic-uninterrupted-six-stop 5
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-three-anchored-cut 4
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-three-distinct-extra-fifth-complete 4
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-three-first-four-interpositions 4
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-three-multiple-chronology 5
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-three-uninterrupted-complete 5
+Verified 9 direct mathematical endpoint manifests and all entries.
+mixed dead-peer affine reweighting forces s=-1 and a constant
+mixed-pair fixed terminal remainder determinant and nonzero-root obstruction verified

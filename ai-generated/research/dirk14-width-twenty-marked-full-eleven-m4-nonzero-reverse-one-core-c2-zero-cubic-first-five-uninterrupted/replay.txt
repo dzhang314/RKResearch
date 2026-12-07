@@ -1,0 +1,4 @@
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-zero-pool-census 4
+Verified 1 direct mathematical endpoint manifests and all entries.
+202751: 30 nonzero integrated cardinal taps; 720 roles with p5 primitive nonzero, double-exception rank 5, single-exception fixed 3-column rank 3; four erased-mark degrees 5/5/5/5, gcd 1.
+202987: 30 nonzero integrated cardinal taps; 720 roles with p5 primitive nonzero, double-exception rank 5, single-exception fixed 3-column rank 3; four erased-mark degrees 5/5/5/5, gcd 1.

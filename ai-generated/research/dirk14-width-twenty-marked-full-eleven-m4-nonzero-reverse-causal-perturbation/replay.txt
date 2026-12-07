@@ -1,0 +1,4 @@
+dirk14-m3-affine-cubic-closure 8
+dirk14-m4-two-core-chronology 5
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-ingress 4
+Verified 3 direct mathematical endpoint manifests and all entries.

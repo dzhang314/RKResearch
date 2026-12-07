@@ -1,0 +1,6 @@
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-two-fifth-rank-three-causal-cut-profile 4
+Verified 1 direct mathematical endpoint manifests and all entries.
+All clean amplitude, primitive, scalar-line denominators invertible modulo D; actual a checked.
+Multiplication by K modulo P invertible for all proper clean roles.
+Five-column remainder determinant coprime to D: -8469312937696905723*r**5 + 25920791618575557990*r**4 - 30632623923073016064*r**3 + 17437014801641945961*r**2 - 4781271378797864927*r + 507479942631715508
+PASS: exact regular clean-precedence cap.

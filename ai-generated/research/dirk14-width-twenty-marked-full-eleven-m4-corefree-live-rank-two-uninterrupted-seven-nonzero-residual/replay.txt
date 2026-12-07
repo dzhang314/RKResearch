@@ -1,0 +1,7 @@
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-four-mask-high-labels 4
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-three-late-equal-profile-coprime 5
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-three-uninterrupted-complete 5
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-three-uninterrupted-cut-dispatch 4
+dirk14-width-twenty-marked-full-eleven-m4-corefree-low-products-nine-zero-regular-singleton 4
+Verified 5 direct mathematical endpoint manifests and all entries.
+five fixed quartics: all four positive-measure orthogonality conditions and nonzero endpoints verified

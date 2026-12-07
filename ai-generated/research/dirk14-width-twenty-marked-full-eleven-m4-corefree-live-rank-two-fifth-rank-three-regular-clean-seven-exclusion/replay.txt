@@ -1,0 +1,5 @@
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-two-fifth-rank-three-regular-clean-five-seven 5
+Verified 1 direct mathematical endpoint manifests and all entries.
+Split prime 1237 roles [184, 435, 507, 731, 803, 1054] guard products 415 295 911 1070
+Split prime 1361 roles [228, 425, 610, 752, 937, 1134] guard products 1053 357 1255 1309
+PASS: all proper roles have quartic simple Z, coprime P, and four distinct resultant parameters.

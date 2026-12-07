@@ -1,0 +1,5 @@
+dirk14-m4-two-core-chronology 5
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-causal-perturbation 4
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-ingress 4
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-zero-pool-census 4
+Verified 4 direct mathematical endpoint manifests and all entries.

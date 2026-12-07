@@ -1,0 +1,6 @@
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-two-uninterrupted-seven-nonzero-residual 5
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-two-first-five-distinct-extras 4
+Verified 2 direct mathematical endpoint manifests and all entries.
+Terminal moment degrees 6,5, both exact coprime; resultants -4109249619028125 -1313742018764023179150105
+Affine reweight determinant and residual exact; parameter -1 gives constant reweight.
+PASS: all same-clock-sixth terminal tests.

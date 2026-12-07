@@ -1,0 +1,6 @@
+module
+
+import RKCert.ReviewedNative.SDIRK8ReciprocalMomentHalfCenterActual
+
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Moment.half_center_clock_deck
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Moment.actual_half_center_impossible

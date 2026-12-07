@@ -1,0 +1,5 @@
+module
+
+import RKCert.ReviewedNative.SDIRK8ReciprocalMomentHalfActualOrdinaryDeck
+
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Moment.actual_half_ordinary_deck_impossible

@@ -1,0 +1,3 @@
+fixed norm leader product 665 irreducible factor counts [(1, 25), (2, 22), (3, 4), (4, 13), (5, 1), (6, 1), (8, 2), (10, 4)]
+mod797 all20 ordered fixed pairs, degree10 norm, all guards and active4 orientation gcds1
+800 exact residue clock chronologies: all stages3..9 full column rank and consistent; row10 rank7, augmented rank8

@@ -1,0 +1,2 @@
+host3 then8: all40 tail residues; cubics coprime, resultant/leader norm products224,784,548
+host6/7 then8: all20 fixed pairs; norm degrees94,66,20; all saturated gcds1; leaders133,402,687

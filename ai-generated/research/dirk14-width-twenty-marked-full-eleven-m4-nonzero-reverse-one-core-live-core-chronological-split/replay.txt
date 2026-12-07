@@ -1,0 +1,4 @@
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-one-core-live-visible-reverse-core-contrast 4
+Verified 1 direct mathematical endpoint manifests and all entries.
+Thirty ordered anchored contrast integrals verified; reflection preserves the roles.
+Product of monic J[x(x-a)P](a) residues: 1195 modulo 1361.

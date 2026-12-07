@@ -1,0 +1,43 @@
+{
+  "spaces": 401,
+  "indicators": 1564,
+  "schedules": 121,
+  "searchStates": 5028,
+  "outputChecks": 604,
+  "bruteMatrices": 2301,
+  "bruteCases": 12,
+  "diagonalCases": 55,
+  "scalarChecks": 541,
+  "examples": [
+    {
+      "height": 1,
+      "stages": 3,
+      "scalar": 1
+    },
+    {
+      "height": 2,
+      "stages": 5,
+      "scalar": 3
+    },
+    {
+      "height": 3,
+      "stages": 7,
+      "scalar": 3
+    },
+    {
+      "height": 4,
+      "stages": 9,
+      "scalar": 5
+    },
+    {
+      "height": 5,
+      "stages": 11,
+      "scalar": 5
+    },
+    {
+      "height": 6,
+      "stages": 13,
+      "scalar": 7
+    }
+  ]
+}

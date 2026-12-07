@@ -1,0 +1,216 @@
+{
+  "integerMinima": 14336,
+  "carryChecks": 10800,
+  "densityCases": 84,
+  "prefixChecks": 1008,
+  "uniformWordChecks": 1200,
+  "reroundChecks": 1674,
+  "cloneCases": 6,
+  "quotientChecks": 24,
+  "treeChecks": 1343,
+  "absoluteChecks": 102,
+  "conditioningChecks": 102,
+  "boxChecks": 816,
+  "strictExample": {
+    "original": 12,
+    "expanded": 18,
+    "absoluteWeight": 6
+  },
+  "standardCosts": [
+    {
+      "method": "Ralston2",
+      "q0": 11,
+      "K": 12,
+      "sourceStages": 2,
+      "physicalStages": 3,
+      "words": 4,
+      "columnCopies": [
+        2,
+        1
+      ]
+    },
+    {
+      "method": "Ralston2",
+      "q0": 24,
+      "K": 24,
+      "sourceStages": 2,
+      "physicalStages": 3,
+      "words": 4,
+      "columnCopies": [
+        2,
+        1
+      ]
+    },
+    {
+      "method": "Ralston2",
+      "q0": 53,
+      "K": 54,
+      "sourceStages": 2,
+      "physicalStages": 3,
+      "words": 4,
+      "columnCopies": [
+        2,
+        1
+      ]
+    },
+    {
+      "method": "Heun2",
+      "q0": 11,
+      "K": 11,
+      "sourceStages": 2,
+      "physicalStages": 2,
+      "words": 3,
+      "columnCopies": [
+        1,
+        1
+      ]
+    },
+    {
+      "method": "Heun2",
+      "q0": 24,
+      "K": 24,
+      "sourceStages": 2,
+      "physicalStages": 2,
+      "words": 3,
+      "columnCopies": [
+        1,
+        1
+      ]
+    },
+    {
+      "method": "Heun2",
+      "q0": 53,
+      "K": 53,
+      "sourceStages": 2,
+      "physicalStages": 2,
+      "words": 3,
+      "columnCopies": [
+        1,
+        1
+      ]
+    },
+    {
+      "method": "SSPRK3",
+      "q0": 11,
+      "K": 12,
+      "sourceStages": 3,
+      "physicalStages": 6,
+      "words": 9,
+      "columnCopies": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "method": "SSPRK3",
+      "q0": 24,
+      "K": 24,
+      "sourceStages": 3,
+      "physicalStages": 6,
+      "words": 9,
+      "columnCopies": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "method": "SSPRK3",
+      "q0": 53,
+      "K": 54,
+      "sourceStages": 3,
+      "physicalStages": 6,
+      "words": 9,
+      "columnCopies": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "method": "classicalRK4",
+      "q0": 11,
+      "K": 12,
+      "sourceStages": 4,
+      "physicalStages": 8,
+      "words": 11,
+      "columnCopies": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "method": "classicalRK4",
+      "q0": 24,
+      "K": 24,
+      "sourceStages": 4,
+      "physicalStages": 8,
+      "words": 11,
+      "columnCopies": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "method": "classicalRK4",
+      "q0": 53,
+      "K": 54,
+      "sourceStages": 4,
+      "physicalStages": 8,
+      "words": 11,
+      "columnCopies": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "method": "3/8",
+      "q0": 11,
+      "K": 12,
+      "sourceStages": 4,
+      "physicalStages": 5,
+      "words": 12,
+      "columnCopies": [
+        2,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "method": "3/8",
+      "q0": 24,
+      "K": 24,
+      "sourceStages": 4,
+      "physicalStages": 5,
+      "words": 12,
+      "columnCopies": [
+        2,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "method": "3/8",
+      "q0": 53,
+      "K": 54,
+      "sourceStages": 4,
+      "physicalStages": 5,
+      "words": 12,
+      "columnCopies": [
+        2,
+        1,
+        1,
+        1
+      ]
+    }
+  ]
+}

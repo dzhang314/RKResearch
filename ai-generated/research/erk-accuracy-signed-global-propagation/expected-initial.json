@@ -1,0 +1,19 @@
+{
+  "gzipBytes": 13906,
+  "inputSHA256": {
+    "erk-accuracy-high-dimensional-holdout/catalog.json": "524a17b4fd40aaf4ee96bc67860cb4877b44ccfb3d2a007c71cf6c602001dc2f",
+    "erk-accuracy-high-dimensional-holdout/global-observations.json.gz": "45541a86a6a1b000fff9799c5aa748655df38593081e1ddade4f0b71491821b4",
+    "erk-accuracy-high-dimensional-holdout/scores-frozen.json": "cbfae89a5d7b021e37fff4cf7f08c2e8e5816c9a57dff3cd25df9b482657028e",
+    "erk-accuracy-memory-electrodiffusion-holdout/catalog.json": "873722c90afa4b1dad4a6dddb56bfae1f6c003485ec3414aa432b2a687729f18",
+    "erk-accuracy-memory-electrodiffusion-holdout/format-tables.json.gz": "c2c0cb91e36f9a814f4cb00d159966ac7cb3cbf3092cde9622554b3ca48903df",
+    "erk-accuracy-memory-electrodiffusion-holdout/global-observations.json.gz": "cffd3fbd8d2ab127cdd4997d73008a8f2d1383b4d149d5a632df003eb6199bcc",
+    "erk-accuracy-memory-electrodiffusion-holdout/methods.json": "55438505fd3d2472cead9a3beff56344318d48ca6911ac49f15a7a132efd9829",
+    "erk-accuracy-memory-electrodiffusion-holdout/program.py": "bd10dc72098574b4e2faed47d4ed64f6f44f424b1e0421036f63972c425a62d6",
+    "erk-accuracy-memory-electrodiffusion-holdout/run.py": "dfc2b6eab61f8c3139a592c6ab71e045bc806d203719a85a8df2a367594a0afe",
+    "erk-accuracy-scorecard-revalidation/revalidate.py": "40d8e1089ec61c50a73ee0ad18dac180312a6247d1e829fed09f7a6c4c656451",
+    "erk-accuracy-signed-global-propagation/signed_global.py": "16852e484dc7579cfd2698775b2fc322918b651e3a74596cdf8be1e63ffe7028"
+  },
+  "rawBytes": 56120,
+  "rawSHA256": "096c9152973b5bc48cd7e75e6a423dffb13050a779e30ecefea0b0554e62cde8",
+  "rowsSHA256": "f558993b5641768d0ebba4ee0c08e756e520ddac0f4a5f1ca221f035045b651d"
+}

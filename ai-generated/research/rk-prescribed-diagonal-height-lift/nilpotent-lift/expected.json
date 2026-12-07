@@ -1,0 +1,289 @@
+{
+  "status": "PASS",
+  "upperCases": [
+    {
+      "name": "shared nilpotent, k=1",
+      "sourceStages": 3,
+      "indices": [
+        1,
+        1,
+        1
+      ],
+      "targetStages": 3,
+      "trees": 208,
+      "colored": false
+    },
+    {
+      "name": "shared nilpotent, k=2",
+      "sourceStages": 3,
+      "indices": [
+        2,
+        2,
+        2
+      ],
+      "targetStages": 6,
+      "trees": 210,
+      "colored": false
+    },
+    {
+      "name": "shared nilpotent, k=3",
+      "sourceStages": 3,
+      "indices": [
+        3,
+        3,
+        3
+      ],
+      "targetStages": 9,
+      "trees": 213,
+      "colored": false
+    },
+    {
+      "name": "shared nilpotent, k=4",
+      "sourceStages": 3,
+      "indices": [
+        4,
+        4,
+        3
+      ],
+      "targetStages": 11,
+      "trees": 215,
+      "colored": false
+    },
+    {
+      "name": "shared nilpotent, k=5",
+      "sourceStages": 3,
+      "indices": [
+        5,
+        5,
+        5
+      ],
+      "targetStages": 15,
+      "trees": 219,
+      "colored": false
+    },
+    {
+      "name": "individual indices 1,2,4",
+      "sourceStages": 3,
+      "indices": [
+        1,
+        2,
+        4
+      ],
+      "targetStages": 7,
+      "trees": 211,
+      "colored": false
+    },
+    {
+      "name": "individual indices 2,3,2",
+      "sourceStages": 3,
+      "indices": [
+        2,
+        3,
+        2
+      ],
+      "targetStages": 7,
+      "trees": 211,
+      "colored": false
+    },
+    {
+      "name": "individual indices 3,1,2",
+      "sourceStages": 3,
+      "indices": [
+        3,
+        1,
+        2
+      ],
+      "targetStages": 6,
+      "trees": 210,
+      "colored": false
+    },
+    {
+      "name": "ERK to nonzero nilpotent common diagonal",
+      "sourceStages": 3,
+      "indices": [
+        2,
+        2,
+        2
+      ],
+      "targetStages": 6,
+      "trees": 210,
+      "colored": false
+    },
+    {
+      "name": "ERK to nonzero nilpotent common diagonal",
+      "sourceStages": 3,
+      "indices": [
+        3,
+        3,
+        3
+      ],
+      "targetStages": 9,
+      "trees": 213,
+      "colored": false
+    },
+    {
+      "name": "ERK to nonzero nilpotent common diagonal",
+      "sourceStages": 3,
+      "indices": [
+        4,
+        4,
+        4
+      ],
+      "targetStages": 12,
+      "trees": 216,
+      "colored": false
+    },
+    {
+      "name": "independent-clock colored lift",
+      "sourceStages": 3,
+      "indices": [
+        2,
+        3,
+        1
+      ],
+      "targetStages": 6,
+      "trees": 174,
+      "colored": true
+    }
+  ],
+  "stageChecks": 7530,
+  "outChecks": 2510,
+  "idealAnnihilatorChecks": 20478,
+  "clockChecks": 86,
+  "shiftedOutputChecks": 2336,
+  "largerThanEightStageChecks": 432,
+  "sharpCases": [
+    {
+      "sourceStages": 1,
+      "indices": [
+        1
+      ],
+      "idealExponent": 1,
+      "attainingStages": 1,
+      "expanded": false
+    },
+    {
+      "sourceStages": 3,
+      "indices": [
+        1,
+        1,
+        1
+      ],
+      "idealExponent": 1,
+      "attainingStages": 3,
+      "expanded": false
+    },
+    {
+      "sourceStages": 2,
+      "indices": [
+        2,
+        2
+      ],
+      "idealExponent": 2,
+      "attainingStages": 4,
+      "expanded": true
+    },
+    {
+      "sourceStages": 2,
+      "indices": [
+        3,
+        3
+      ],
+      "idealExponent": 3,
+      "attainingStages": 6,
+      "expanded": true
+    },
+    {
+      "sourceStages": 3,
+      "indices": [
+        4,
+        4,
+        4
+      ],
+      "idealExponent": 4,
+      "attainingStages": 12,
+      "expanded": false
+    },
+    {
+      "sourceStages": 4,
+      "indices": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "idealExponent": 3,
+      "attainingStages": 12,
+      "expanded": false
+    },
+    {
+      "sourceStages": 2,
+      "indices": [
+        5,
+        5
+      ],
+      "idealExponent": 5,
+      "attainingStages": 10,
+      "expanded": false
+    },
+    {
+      "sourceStages": 2,
+      "indices": [
+        1,
+        2
+      ],
+      "idealExponent": 2,
+      "attainingStages": 3,
+      "expanded": false
+    },
+    {
+      "sourceStages": 2,
+      "indices": [
+        2,
+        3
+      ],
+      "idealExponent": 4,
+      "attainingStages": 5,
+      "expanded": false
+    },
+    {
+      "sourceStages": 3,
+      "indices": [
+        1,
+        3,
+        2
+      ],
+      "idealExponent": 4,
+      "attainingStages": 6,
+      "expanded": false
+    },
+    {
+      "sourceStages": 3,
+      "indices": [
+        2,
+        2,
+        3
+      ],
+      "idealExponent": 5,
+      "attainingStages": 7,
+      "expanded": false
+    },
+    {
+      "sourceStages": 4,
+      "indices": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "idealExponent": 2,
+      "attainingStages": 5,
+      "expanded": false
+    }
+  ],
+  "crtChecks": 352,
+  "nonzeroMarkedWitnesses": 31,
+  "expandedOrdinaryTreeTerms": 208,
+  "selectorDegreeChecks": 31,
+  "markedHeightAndGradeChecks": 208
+}

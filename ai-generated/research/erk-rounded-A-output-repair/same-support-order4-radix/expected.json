@@ -1,0 +1,235 @@
+{
+  "status": "PASS",
+  "symbolicIntegerIdentities": 2,
+  "serialCandidates": [
+    {
+      "x": "-6",
+      "y": "-162",
+      "oneMinusYUnit": false,
+      "b4": "2169/4564",
+      "radix6Table": false
+    },
+    {
+      "x": "-9/4",
+      "y": "-27",
+      "oneMinusYUnit": false,
+      "b4": "323/728",
+      "radix6Table": false
+    },
+    {
+      "x": "-3/2",
+      "y": "-27/2",
+      "oneMinusYUnit": false,
+      "b4": "123/290",
+      "radix6Table": false
+    },
+    {
+      "x": "-3/4",
+      "y": "-9/2",
+      "oneMinusYUnit": false,
+      "b4": "59/154",
+      "radix6Table": false
+    },
+    {
+      "x": "-3/8",
+      "y": "-27/16",
+      "oneMinusYUnit": false,
+      "b4": "321/946",
+      "radix6Table": false
+    },
+    {
+      "x": "-1/4",
+      "y": "-1",
+      "oneMinusYUnit": true,
+      "b4": "19/60",
+      "radix6Table": false
+    },
+    {
+      "x": "-3/32",
+      "y": "-81/256",
+      "oneMinusYUnit": false,
+      "b4": "6579/23590",
+      "radix6Table": false
+    },
+    {
+      "x": "1/12",
+      "y": "2/9",
+      "oneMinusYUnit": false,
+      "b4": "17/77",
+      "radix6Table": false
+    },
+    {
+      "x": "3/16",
+      "y": "27/64",
+      "oneMinusYUnit": false,
+      "b4": "177/962",
+      "radix6Table": false
+    },
+    {
+      "x": "1/4",
+      "y": "1/2",
+      "oneMinusYUnit": true,
+      "b4": "1/6",
+      "radix6Table": true
+    },
+    {
+      "x": "3/8",
+      "y": "9/16",
+      "oneMinusYUnit": false,
+      "b4": "11/70",
+      "radix6Table": false
+    },
+    {
+      "x": "1/2",
+      "y": "1/2",
+      "oneMinusYUnit": true,
+      "b4": "1/6",
+      "radix6Table": true
+    },
+    {
+      "x": "9/16",
+      "y": "27/64",
+      "oneMinusYUnit": false,
+      "b4": "83/518",
+      "radix6Table": false
+    },
+    {
+      "x": "2/3",
+      "y": "2/9",
+      "oneMinusYUnit": false,
+      "b4": "3/28",
+      "radix6Table": false
+    },
+    {
+      "x": "27/32",
+      "y": "-81/256",
+      "oneMinusYUnit": false,
+      "b4": "-971/3370",
+      "radix6Table": false
+    },
+    {
+      "x": "1",
+      "y": "-1",
+      "oneMinusYUnit": true,
+      "b4": null,
+      "radix6Table": false
+    },
+    {
+      "x": "9/8",
+      "y": "-27/16",
+      "oneMinusYUnit": false,
+      "b4": "131/86",
+      "radix6Table": false
+    },
+    {
+      "x": "3/2",
+      "y": "-9/2",
+      "oneMinusYUnit": false,
+      "b4": "17/22",
+      "radix6Table": false
+    },
+    {
+      "x": "9/4",
+      "y": "-27/2",
+      "oneMinusYUnit": false,
+      "b4": "179/290",
+      "radix6Table": false
+    },
+    {
+      "x": "3",
+      "y": "-27",
+      "oneMinusYUnit": false,
+      "b4": "129/224",
+      "radix6Table": false
+    },
+    {
+      "x": "27/4",
+      "y": "-162",
+      "oneMinusYUnit": false,
+      "b4": "1979/3749",
+      "radix6Table": false
+    }
+  ],
+  "distinctSerialClocks": [
+    "-162",
+    "-27",
+    "-27/2",
+    "-9/2",
+    "-27/16",
+    "-1",
+    "-81/256",
+    "2/9",
+    "27/64",
+    "1/2",
+    "9/16"
+  ],
+  "radix6Serial": [
+    {
+      "x": "1/4",
+      "u": "1/2",
+      "v": "2",
+      "w": "-2",
+      "a31": "0",
+      "a41": "1",
+      "b1": "1/6",
+      "b2": "0",
+      "b3": "2/3",
+      "b4": "1/6"
+    },
+    {
+      "x": "1/2",
+      "u": "1/2",
+      "v": "1",
+      "w": "0",
+      "a31": "0",
+      "a41": "0",
+      "b1": "1/6",
+      "b2": "1/3",
+      "b3": "1/3",
+      "b4": "1/6"
+    }
+  ],
+  "positiveClockWitness": {
+    "x": "1/3",
+    "u": "5/9",
+    "v": "36/25",
+    "w": "-1",
+    "a31": "0",
+    "a41": "14/25",
+    "b1": "3/20",
+    "b2": "3/16",
+    "b3": "81/160",
+    "b4": "5/32"
+  },
+  "exactZeroPreservingMinimum": "1",
+  "sameNonzeroSupportFeasible": false,
+  "rationalTableauChecks": 461,
+  "denseChartUnitExamples": 242,
+  "radixMembershipChecks": 3227,
+  "radixMembershipCounts": {
+    "6": 288,
+    "12": 288,
+    "18": 288,
+    "30": 339,
+    "42": 303,
+    "60": 339,
+    "210": 377
+  },
+  "compositeResidueRingOrderChecks": 2523,
+  "denseChartNominal": {
+    "x": "1/2",
+    "u": "2/5",
+    "v": "5/4",
+    "w": "-1/4",
+    "a31": "1/10",
+    "a41": "0",
+    "b1": "1/6",
+    "b2": "1/4",
+    "b3": "5/12",
+    "b4": "1/6"
+  },
+  "radix6ProductConstants": {
+    "Q2": "2",
+    "Q4": "3"
+  }
+}

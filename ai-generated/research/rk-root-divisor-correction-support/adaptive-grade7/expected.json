@@ -1,0 +1,344 @@
+{
+  "status": "PASS",
+  "coreExactChecks": 264,
+  "momentCoordinates": 2720,
+  "actualRKCoordinates": 712,
+  "contrastAndClockChecks": 338,
+  "gridClockChecks": 831,
+  "cases": [
+    {
+      "a": "2",
+      "C": "3",
+      "rank": 2,
+      "support": 10,
+      "cloneSigns": [],
+      "positiveWeights": 6,
+      "negativeWeights": 4,
+      "actualRK": true
+    },
+    {
+      "a": "2",
+      "C": "3",
+      "rank": 3,
+      "support": 11,
+      "cloneSigns": [
+        1
+      ],
+      "positiveWeights": 7,
+      "negativeWeights": 4,
+      "actualRK": false
+    },
+    {
+      "a": "2",
+      "C": "3",
+      "rank": 3,
+      "support": 11,
+      "cloneSigns": [
+        -1
+      ],
+      "positiveWeights": 6,
+      "negativeWeights": 5,
+      "actualRK": false
+    },
+    {
+      "a": "2",
+      "C": "3",
+      "rank": 4,
+      "support": 12,
+      "cloneSigns": [
+        1,
+        1
+      ],
+      "positiveWeights": 8,
+      "negativeWeights": 4,
+      "actualRK": true
+    },
+    {
+      "a": "2",
+      "C": "3",
+      "rank": 4,
+      "support": 12,
+      "cloneSigns": [
+        1,
+        -1
+      ],
+      "positiveWeights": 7,
+      "negativeWeights": 5,
+      "actualRK": false
+    },
+    {
+      "a": "2",
+      "C": "3",
+      "rank": 4,
+      "support": 12,
+      "cloneSigns": [
+        -1,
+        -1
+      ],
+      "positiveWeights": 6,
+      "negativeWeights": 6,
+      "actualRK": false
+    },
+    {
+      "a": "-2",
+      "C": "-3",
+      "rank": 2,
+      "support": 10,
+      "cloneSigns": [],
+      "positiveWeights": 4,
+      "negativeWeights": 6,
+      "actualRK": true
+    },
+    {
+      "a": "-2",
+      "C": "-3",
+      "rank": 3,
+      "support": 11,
+      "cloneSigns": [
+        1
+      ],
+      "positiveWeights": 5,
+      "negativeWeights": 6,
+      "actualRK": false
+    },
+    {
+      "a": "-2",
+      "C": "-3",
+      "rank": 3,
+      "support": 11,
+      "cloneSigns": [
+        -1
+      ],
+      "positiveWeights": 4,
+      "negativeWeights": 7,
+      "actualRK": false
+    },
+    {
+      "a": "-2",
+      "C": "-3",
+      "rank": 4,
+      "support": 12,
+      "cloneSigns": [
+        1,
+        1
+      ],
+      "positiveWeights": 6,
+      "negativeWeights": 6,
+      "actualRK": false
+    },
+    {
+      "a": "-2",
+      "C": "-3",
+      "rank": 4,
+      "support": 12,
+      "cloneSigns": [
+        1,
+        -1
+      ],
+      "positiveWeights": 5,
+      "negativeWeights": 7,
+      "actualRK": false
+    },
+    {
+      "a": "-2",
+      "C": "-3",
+      "rank": 4,
+      "support": 12,
+      "cloneSigns": [
+        -1,
+        -1
+      ],
+      "positiveWeights": 4,
+      "negativeWeights": 8,
+      "actualRK": true
+    },
+    {
+      "a": "2",
+      "C": "-3",
+      "rank": 2,
+      "support": 10,
+      "cloneSigns": [],
+      "positiveWeights": 5,
+      "negativeWeights": 5,
+      "actualRK": false
+    },
+    {
+      "a": "2",
+      "C": "-3",
+      "rank": 3,
+      "support": 11,
+      "cloneSigns": [
+        1
+      ],
+      "positiveWeights": 6,
+      "negativeWeights": 5,
+      "actualRK": true
+    },
+    {
+      "a": "2",
+      "C": "-3",
+      "rank": 3,
+      "support": 11,
+      "cloneSigns": [
+        -1
+      ],
+      "positiveWeights": 5,
+      "negativeWeights": 6,
+      "actualRK": false
+    },
+    {
+      "a": "2",
+      "C": "-3",
+      "rank": 4,
+      "support": 12,
+      "cloneSigns": [
+        1,
+        1
+      ],
+      "positiveWeights": 7,
+      "negativeWeights": 5,
+      "actualRK": false
+    },
+    {
+      "a": "2",
+      "C": "-3",
+      "rank": 4,
+      "support": 12,
+      "cloneSigns": [
+        1,
+        -1
+      ],
+      "positiveWeights": 6,
+      "negativeWeights": 6,
+      "actualRK": true
+    },
+    {
+      "a": "2",
+      "C": "-3",
+      "rank": 4,
+      "support": 12,
+      "cloneSigns": [
+        -1,
+        -1
+      ],
+      "positiveWeights": 5,
+      "negativeWeights": 7,
+      "actualRK": false
+    },
+    {
+      "a": "-2",
+      "C": "3",
+      "rank": 2,
+      "support": 10,
+      "cloneSigns": [],
+      "positiveWeights": 5,
+      "negativeWeights": 5,
+      "actualRK": false
+    },
+    {
+      "a": "-2",
+      "C": "3",
+      "rank": 3,
+      "support": 11,
+      "cloneSigns": [
+        1
+      ],
+      "positiveWeights": 6,
+      "negativeWeights": 5,
+      "actualRK": false
+    },
+    {
+      "a": "-2",
+      "C": "3",
+      "rank": 3,
+      "support": 11,
+      "cloneSigns": [
+        -1
+      ],
+      "positiveWeights": 5,
+      "negativeWeights": 6,
+      "actualRK": true
+    },
+    {
+      "a": "-2",
+      "C": "3",
+      "rank": 4,
+      "support": 12,
+      "cloneSigns": [
+        1,
+        1
+      ],
+      "positiveWeights": 7,
+      "negativeWeights": 5,
+      "actualRK": false
+    },
+    {
+      "a": "-2",
+      "C": "3",
+      "rank": 4,
+      "support": 12,
+      "cloneSigns": [
+        1,
+        -1
+      ],
+      "positiveWeights": 6,
+      "negativeWeights": 6,
+      "actualRK": true
+    },
+    {
+      "a": "-2",
+      "C": "3",
+      "rank": 4,
+      "support": 12,
+      "cloneSigns": [
+        -1,
+        -1
+      ],
+      "positiveWeights": 5,
+      "negativeWeights": 7,
+      "actualRK": false
+    }
+  ],
+  "exactCubicBrackets": [
+    {
+      "a": "2",
+      "C": "3",
+      "endpointDistance": "2^-60",
+      "radicalIntervalBits": 180,
+      "bracketsEveryTargetIn": [
+        -1000000,
+        1000000
+      ]
+    },
+    {
+      "a": "-2",
+      "C": "-3",
+      "endpointDistance": "2^-60",
+      "radicalIntervalBits": 180,
+      "bracketsEveryTargetIn": [
+        -1000000,
+        1000000
+      ]
+    },
+    {
+      "a": "2",
+      "C": "-3",
+      "endpointDistance": "2^-60",
+      "radicalIntervalBits": 180,
+      "bracketsEveryTargetIn": [
+        -1000000,
+        1000000
+      ]
+    },
+    {
+      "a": "-2",
+      "C": "3",
+      "endpointDistance": "2^-60",
+      "radicalIntervalBits": 180,
+      "bracketsEveryTargetIn": [
+        -1000000,
+        1000000
+      ]
+    }
+  ]
+}

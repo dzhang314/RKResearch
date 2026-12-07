@@ -1,0 +1,84 @@
+{
+  "rawSHA256": "6ffd20d9320875e63ccc70fcc172488298f188fac67ecd230561c147dab7c6ea",
+  "result": {
+    "characteristicSigns": {
+      "P1hi": "1403177279863/5000000000",
+      "Plo": "-180",
+      "lowerEigenvalue": "-16",
+      "upperEigenvalue": "-1599/100"
+    },
+    "inputSHA256": {
+      "erk-accuracy-memory-electrodiffusion-holdout/catalog.json": "873722c90afa4b1dad4a6dddb56bfae1f6c003485ec3414aa432b2a687729f18",
+      "erk-accuracy-memory-electrodiffusion-holdout/format-tables.json.gz": "c2c0cb91e36f9a814f4cb00d159966ac7cb3cbf3092cde9622554b3ca48903df",
+      "erk-accuracy-memory-electrodiffusion-holdout/global-observations.json.gz": "cffd3fbd8d2ab127cdd4997d73008a8f2d1383b4d149d5a632df003eb6199bcc"
+    },
+    "observedQ11": {
+      "1": {
+        "arithmetic": 5002.421055709206,
+        "coefficient": 136.09541648758767,
+        "input": 0,
+        "total": 4866.325696267004,
+        "truncation": 3.201215187201627e-12
+      },
+      "2": {
+        "arithmetic": 0.011697856103048814,
+        "coefficient": 0.016658426301364996,
+        "input": 0,
+        "total": 0.014734401879362778,
+        "truncation": 2.7264887789085664e-14
+      }
+    },
+    "stabilityEnclosureTimes1e6": {
+      "11": {
+        "1": [
+          -2851220,
+          -2846670
+        ],
+        "2": [
+          -109096,
+          -107867
+        ]
+      },
+      "24": {
+        "1": [
+          606072,
+          606399
+        ],
+        "2": [
+          778682,
+          778841
+        ]
+      },
+      "53": {
+        "1": [
+          606462,
+          606789
+        ],
+        "2": [
+          778782,
+          778941
+        ]
+      },
+      "113": {
+        "1": [
+          606462,
+          606789
+        ],
+        "2": [
+          778782,
+          778941
+        ]
+      },
+      "intended": {
+        "1": [
+          606462,
+          606789
+        ],
+        "2": [
+          778782,
+          778941
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "moments": 16,
+  "corners": 7588,
+  "derivatives": 97,
+  "curvature": 7,
+  "rounds": 1280,
+  "rneGap": 30,
+  "boxGap": 14,
+  "contact": 10,
+  "order2": 288,
+  "midpoint": 297,
+  "fixedClocks": 7,
+  "tangentBoundary": 108,
+  "tangentOrigin": 3,
+  "binary32Gap": [
+    "0.03827",
+    "0.03829"
+  ],
+  "binary32Peak": [
+    "8.39e-12",
+    "8.42e-12"
+  ]
+}

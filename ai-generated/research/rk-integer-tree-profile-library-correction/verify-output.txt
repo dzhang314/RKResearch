@@ -1,0 +1,29 @@
+PASS: 15 finite-radix repairs, 204 exact paid tree conditions; integer shared profile matrices through p=8.
+p=1: 1 stages, triangular transform and exact diagonal; 1 independent hom/image-edge counts, 1 polynomial diagonal-shift identities, det=1.
+p=2: 2 stages, triangular transform and exact diagonal; 4 independent hom/image-edge counts, 4 polynomial diagonal-shift identities, det=1.
+p=3: 4 stages, triangular transform and exact diagonal; 16 independent hom/image-edge counts, 16 polynomial diagonal-shift identities, det=2.
+p=4: 8 stages, triangular transform and exact diagonal; 64 independent hom/image-edge counts, 64 polynomial diagonal-shift identities, det=24.
+p=5: 17 stages, triangular transform and exact diagonal; 289 independent hom/image-edge counts, 289 polynomial diagonal-shift identities, det=55296.
+p=6: 37 stages, triangular transform and exact diagonal; 1369 independent hom/image-edge counts, 1369 polynomial diagonal-shift identities, det=35224100536320.
+p=7: 85 stages, triangular transform and exact diagonal; 0 independent hom/image-edge counts, 7225 polynomial diagonal-shift identities.
+p=8: 200 stages, triangular transform and exact diagonal; 0 independent hom/image-edge counts, 40000 polynomial diagonal-shift identities.
+PASS: 306 arbitrary raw profile coordinates over composite rings, including p! nonunit but (p−1)! unit.
+repair p=2, radix=2, rho=1/2: 4 stages, 2 paid conditions, nonzero correction bounded by rho^2 exactly.
+repair p=2, radix=2, rho=1/4: 4 stages, 2 paid conditions, nonzero correction bounded by rho^2 exactly.
+repair p=2, radix=2, rho=1/8: 4 stages, 2 paid conditions, nonzero correction bounded by rho^2 exactly.
+repair p=3, radix=6, rho=1/6: 9 stages, 4 paid conditions, nonzero correction bounded by rho^2 exactly.
+repair p=3, radix=6, rho=1/36: 9 stages, 4 paid conditions, nonzero correction bounded by rho^2 exactly.
+repair p=3, radix=6, rho=1/216: 9 stages, 4 paid conditions, nonzero correction bounded by rho^2 exactly.
+repair p=4, radix=6, rho=1/6: 17 stages, 8 paid conditions, nonzero correction bounded by rho^2 exactly.
+repair p=4, radix=6, rho=1/36: 17 stages, 8 paid conditions, nonzero correction bounded by rho^2 exactly.
+repair p=4, radix=6, rho=1/216: 17 stages, 8 paid conditions, nonzero correction bounded by rho^2 exactly.
+repair p=5, radix=30, rho=1/30: 31 stages, 17 paid conditions, nonzero correction bounded by rho^2 exactly.
+repair p=5, radix=30, rho=1/900: 31 stages, 17 paid conditions, nonzero correction bounded by rho^2 exactly.
+repair p=5, radix=30, rho=1/27000: 31 stages, 17 paid conditions, nonzero correction bounded by rho^2 exactly.
+repair p=6, radix=30, rho=1/30: 57 stages, 37 paid conditions, nonzero correction bounded by rho^2 exactly.
+repair p=6, radix=30, rho=1/900: 57 stages, 37 paid conditions, nonzero correction bounded by rho^2 exactly.
+repair p=6, radix=30, rho=1/27000: 57 stages, 37 paid conditions, nonzero correction bounded by rho^2 exactly.
+variable-diagonal repair p=2, radix=2: exact paid and merged first on 2 meshes.
+common-diagonal repair p=2, radix=2: exact paid and merged first on 2 meshes.
+common-diagonal repair p=4, radix=6: exact paid and merged first on 2 meshes.
+PASS: 24 paid implicit repair identities.

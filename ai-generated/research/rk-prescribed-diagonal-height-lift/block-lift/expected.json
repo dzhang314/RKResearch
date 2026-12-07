@@ -1,0 +1,309 @@
+{
+  "status": "PASS",
+  "cases": 16,
+  "stageCoordinates": 16931,
+  "outputCoordinates": 2238,
+  "largeOrderCoordinates": 14606,
+  "clockChecks": 230,
+  "casesWithStrictSharedSavings": 14,
+  "results": [
+    {
+      "name": "all matching distinct strict chain",
+      "ring": "Q",
+      "height": 2,
+      "componentSizes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "oldDemandBound": 9,
+      "newBlockBound": 5,
+      "oldSharedStages": 6,
+      "newSharedStages": 4,
+      "oldDepth": 2,
+      "newDepth": 3,
+      "colored": false,
+      "independent": false
+    },
+    {
+      "name": "all matching distinct strict chain",
+      "ring": "Q",
+      "height": 3,
+      "componentSizes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "oldDemandBound": 13,
+      "newBlockBound": 5,
+      "oldSharedStages": 7,
+      "newSharedStages": 4,
+      "oldDepth": 3,
+      "newDepth": 3,
+      "colored": false,
+      "independent": false
+    },
+    {
+      "name": "all matching distinct strict chain",
+      "ring": "Q",
+      "height": 4,
+      "componentSizes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "oldDemandBound": 17,
+      "newBlockBound": 5,
+      "oldSharedStages": 7,
+      "newSharedStages": 4,
+      "oldDepth": 3,
+      "newDepth": 3,
+      "colored": false,
+      "independent": false
+    },
+    {
+      "name": "varying diagonal chain",
+      "ring": "Q",
+      "height": 2,
+      "componentSizes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "oldDemandBound": 9,
+      "newBlockBound": 7,
+      "oldSharedStages": 9,
+      "newSharedStages": 7,
+      "oldDepth": 2,
+      "newDepth": 6,
+      "colored": false,
+      "independent": false
+    },
+    {
+      "name": "varying diagonal chain",
+      "ring": "Q",
+      "height": 3,
+      "componentSizes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "oldDemandBound": 13,
+      "newBlockBound": 9,
+      "oldSharedStages": 13,
+      "newSharedStages": 9,
+      "oldDepth": 3,
+      "newDepth": 8,
+      "colored": false,
+      "independent": false
+    },
+    {
+      "name": "varying diagonal chain",
+      "ring": "Q",
+      "height": 5,
+      "componentSizes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "oldDemandBound": 21,
+      "newBlockBound": 13,
+      "oldSharedStages": 21,
+      "newSharedStages": 13,
+      "oldDepth": 5,
+      "newDepth": 12,
+      "colored": false,
+      "independent": false
+    },
+    {
+      "name": "ERK source target zero",
+      "ring": "Q",
+      "height": 2,
+      "componentSizes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "oldDemandBound": 9,
+      "newBlockBound": 5,
+      "oldSharedStages": 5,
+      "newSharedStages": 4,
+      "oldDepth": 2,
+      "newDepth": 3,
+      "colored": false,
+      "independent": false
+    },
+    {
+      "name": "sparse output varying DIRK",
+      "ring": "Q",
+      "height": 4,
+      "componentSizes": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "oldDemandBound": 11,
+      "newBlockBound": 7,
+      "oldSharedStages": 10,
+      "newSharedStages": 7,
+      "oldDepth": 4,
+      "newDepth": 6,
+      "colored": false,
+      "independent": false
+    },
+    {
+      "name": "SCC DAG with matching singleton blocks",
+      "ring": "Q",
+      "height": 5,
+      "componentSizes": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "oldDemandBound": 22,
+      "newBlockBound": 16,
+      "oldSharedStages": 17,
+      "newSharedStages": 14,
+      "oldDepth": 5,
+      "newDepth": 10,
+      "colored": false,
+      "independent": false
+    },
+    {
+      "name": "permuted SCC DAG source",
+      "ring": "Q",
+      "height": 5,
+      "componentSizes": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "oldDemandBound": 22,
+      "newBlockBound": 16,
+      "oldSharedStages": 17,
+      "newSharedStages": 14,
+      "oldDepth": 5,
+      "newDepth": 10,
+      "colored": false,
+      "independent": false
+    },
+    {
+      "name": "composite ring varying DIRK",
+      "ring": "Z/8",
+      "height": 5,
+      "componentSizes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "oldDemandBound": 20,
+      "newBlockBound": 12,
+      "oldSharedStages": 14,
+      "newSharedStages": 11,
+      "oldDepth": 5,
+      "newDepth": 10,
+      "colored": false,
+      "independent": false
+    },
+    {
+      "name": "composite ring SCC source",
+      "ring": "Z/6",
+      "height": 5,
+      "componentSizes": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "oldDemandBound": 22,
+      "newBlockBound": 16,
+      "oldSharedStages": 17,
+      "newSharedStages": 14,
+      "oldDepth": 5,
+      "newDepth": 10,
+      "colored": false,
+      "independent": false
+    },
+    {
+      "name": "independent clock singleton sharing guard",
+      "ring": "Q",
+      "height": 4,
+      "componentSizes": [
+        1,
+        1,
+        1
+      ],
+      "oldDemandBound": 12,
+      "newBlockBound": 4,
+      "oldSharedStages": 6,
+      "newSharedStages": 4,
+      "oldDepth": 1,
+      "newDepth": 1,
+      "colored": true,
+      "independent": true
+    },
+    {
+      "name": "colored cyclic blocks",
+      "ring": "Q",
+      "height": 4,
+      "componentSizes": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "oldDemandBound": 17,
+      "newBlockBound": 13,
+      "oldSharedStages": 16,
+      "newSharedStages": 13,
+      "oldDepth": 4,
+      "newDepth": 8,
+      "colored": true,
+      "independent": true
+    },
+    {
+      "name": "height-zero full matrix",
+      "ring": "Q",
+      "height": 0,
+      "componentSizes": [
+        2
+      ],
+      "oldDemandBound": 1,
+      "newBlockBound": 1,
+      "oldSharedStages": 1,
+      "newSharedStages": 1,
+      "oldDepth": 0,
+      "newDepth": 0,
+      "colored": false,
+      "independent": false
+    },
+    {
+      "name": "zero output with cyclic matrix",
+      "ring": "Q",
+      "height": 4,
+      "componentSizes": [
+        2
+      ],
+      "oldDemandBound": 1,
+      "newBlockBound": 1,
+      "oldSharedStages": 1,
+      "newSharedStages": 1,
+      "oldDepth": 0,
+      "newDepth": 0,
+      "colored": false,
+      "independent": false
+    }
+  ]
+}

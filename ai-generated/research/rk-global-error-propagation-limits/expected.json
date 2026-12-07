@@ -1,0 +1,160 @@
+{
+  "status": "PASS",
+  "repeatedDescendants": 4304,
+  "repeatedSharedOutputs": 312,
+  "finiteExactStartDefects": 99,
+  "finiteGlobalErrors": 24,
+  "hermiteAndCardinalChecks": 201,
+  "finiteRows": [
+    {
+      "method": "Euler extrapolation 1",
+      "N": 4,
+      "h": "1/4",
+      "star": "1/2",
+      "weight": "1/1",
+      "nodes": 5
+    },
+    {
+      "method": "Ralston2",
+      "N": 4,
+      "h": "1/4",
+      "star": "1/2",
+      "weight": "1/4",
+      "nodes": 9
+    },
+    {
+      "method": "classical RK4",
+      "N": 4,
+      "h": "1/4",
+      "star": "1/2",
+      "weight": "1/3",
+      "nodes": 9
+    },
+    {
+      "method": "three-eighths",
+      "N": 4,
+      "h": "1/4",
+      "star": "1/2",
+      "weight": "1/4",
+      "nodes": 13
+    },
+    {
+      "method": "backward Euler",
+      "N": 4,
+      "h": "1/4",
+      "star": "1/2",
+      "weight": "1/1",
+      "nodes": 5
+    },
+    {
+      "method": "implicit midpoint",
+      "N": 4,
+      "h": "1/4",
+      "star": "5/8",
+      "weight": "1/1",
+      "nodes": 9
+    },
+    {
+      "method": "trapezoidal",
+      "N": 4,
+      "h": "1/4",
+      "star": "1/2",
+      "weight": "1/1",
+      "nodes": 5
+    },
+    {
+      "method": "signed exterior-clock ERK",
+      "N": 5,
+      "h": "1/5",
+      "star": "1/2",
+      "weight": "1/1",
+      "nodes": 12
+    }
+  ],
+  "rankingExactStartDefects": 16,
+  "rankingGlobalErrors": 8,
+  "gammaAndIntegralChecks": 212,
+  "directLocalPolynomialChecks": 722,
+  "bulkCases": 55,
+  "boundaryCases": 51,
+  "cutoffRows": [
+    {
+      "method": "Euler extrapolation 1",
+      "order": 1,
+      "bulkCases": 0,
+      "boundaryCases": 1
+    },
+    {
+      "method": "Euler extrapolation 2",
+      "order": 2,
+      "bulkCases": 1,
+      "boundaryCases": 1
+    },
+    {
+      "method": "Euler extrapolation 3",
+      "order": 3,
+      "bulkCases": 1,
+      "boundaryCases": 2
+    },
+    {
+      "method": "Euler extrapolation 4",
+      "order": 4,
+      "bulkCases": 5,
+      "boundaryCases": 4
+    },
+    {
+      "method": "Euler extrapolation 5",
+      "order": 5,
+      "bulkCases": 8,
+      "boundaryCases": 8
+    },
+    {
+      "method": "Euler extrapolation 6",
+      "order": 6,
+      "bulkCases": 27,
+      "boundaryCases": 21
+    },
+    {
+      "method": "Ralston2",
+      "order": 2,
+      "bulkCases": 1,
+      "boundaryCases": 0
+    },
+    {
+      "method": "SSPRK3",
+      "order": 3,
+      "bulkCases": 1,
+      "boundaryCases": 2
+    },
+    {
+      "method": "classical RK4",
+      "order": 4,
+      "bulkCases": 5,
+      "boundaryCases": 4
+    },
+    {
+      "method": "three-eighths",
+      "order": 4,
+      "bulkCases": 5,
+      "boundaryCases": 4
+    },
+    {
+      "method": "backward Euler",
+      "order": 1,
+      "bulkCases": 0,
+      "boundaryCases": 1
+    },
+    {
+      "method": "implicit midpoint",
+      "order": 2,
+      "bulkCases": 1,
+      "boundaryCases": 1
+    },
+    {
+      "method": "trapezoidal",
+      "order": 2,
+      "bulkCases": 0,
+      "boundaryCases": 2
+    }
+  ]
+}

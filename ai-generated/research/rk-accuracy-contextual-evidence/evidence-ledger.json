@@ -1,0 +1,476 @@
+{
+  "version": 1,
+  "as_of_utc": "2026-12-07",
+  "scope": "Contextual benchmark and mathematical evidence synthesis; no numerical runs or new mechanisms added. Counts in distinct units must not be summed. All 19 canonical packets independently audited; exact written mathematics and computational replay, not Lean. Synthesis independently verified every README byte hash against the sealed manifests.",
+  "directory_prefix": "ai-generated/research/",
+  "kind": {
+    "T": "Theorem/exact mathematical calibration, not application data",
+    "E": "Execution panel, often existing mechanisms or nested parameter designs",
+    "R": "Replay/analysis of same native cohort; distinct target or predictor, not a new panel"
+  },
+  "census": {
+    "latest_verified_conservative_signatures": 273,
+    "previous_verified": 270,
+    "new_named_mechanisms": [
+      "periodic Perona–Malik gradient-dependent image diffusion",
+      "density-dependent Wasserstein Hamiltonian probability graph",
+      "Caginalp coupled nonisothermal phase evolution"
+    ],
+    "zero_credit_related_formulations": [
+      "front-fixed conservative Stefan discretization"
+    ],
+    "claim": "State-permutation and nonzero diagonal state/time-rescaling signatures, finite declared structural audit; not full nonlinear coordinate equivalence or a probability sample."
+  },
+  "cohorts": {
+    "rotating-monotone-paths-v1": "Base 1152 trajectories, 9 tableaux, 8 matched regimes, two step counts, 4 precisions, two output policies; signed stage-defect/implicit residual/fused tangent/posterior reuse this cohort. Count once for independent execution design.",
+    "implicit-lstable-frontier-native": "Native selected parameter branches of exact mathematical frontier, not independent random tableaux.",
+    "explicit-signed-pair-polynomial": "Reused application-atlas, memory/electrodiffusion and high-dimensional formulations; declared monomial-prefix arithmetic.",
+    "explicit-signed-pair-analytic": "Reused analytic nonpolynomial/transport-chart/atlas formulations; 12 independent primary labels +1 nested chart.",
+    "explicit-signed-triad": "Subset/reuse of polynomial and analytic models and frozen table families. Same models but exact two-channel attribution and direct triad arithmetic are distinct estimands.",
+    "geometry-thermal-holdout": "Only latest +3 count; alternate related Stefan gets zero credit; literal tableau alias QD4/classical removed from comparison weight."
+  },
+  "packets": [
+    {
+      "directory": "rk-implicit-stage-residual-minimax",
+      "title": "Implicit RK stage residuals, stiffness, and exact output reconstruction",
+      "kind": "T",
+      "cohort": "implicit-stage-value-residual",
+      "estimand_and_overlap": "Foundation: exact slope/reconstruction identity, negative-real minimax and low-stage complex minimax.",
+      "counts": {},
+      "added_conservative_signatures": 0,
+      "manifest_sha256": "8a75b04b46259009b44dc2605a5a52c4fdf78f5c8773cabf9d762af21f17ff19",
+      "manifest_status": "Independently audited canonical proof/replay or numerical receipt; no new computation in this synthesis.",
+      "pinned_external_input_count": 0,
+      "input_directories": [],
+      "manifest_filename": "SOURCE.sha256"
+    },
+    {
+      "directory": "rk-accuracy-implicit-native-stage-solve",
+      "title": "Actual implicit-stage residual and output arithmetic: exact-channel MPFR replay",
+      "kind": "E",
+      "cohort": "implicit-linear-native-one-step",
+      "estimand_and_overlap": "Actual finite-stage arithmetic and output-policy comparison; parameterized linear stress controls.",
+      "counts": {
+        "method_format_case_configurations": 3416,
+        "output_programs": 11224
+      },
+      "added_conservative_signatures": 0,
+      "manifest_sha256": "f1948687ca261e7ddf5797e0c6f5dce2c79ce98eb81e59d1111408216d337277",
+      "manifest_status": "Independently audited canonical proof/replay or numerical receipt; no new computation in this synthesis.",
+      "pinned_external_input_count": 0,
+      "input_directories": [],
+      "related_evidence": [
+        "rk-implicit-stage-residual-minimax"
+      ],
+      "manifest_filename": "SOURCE.sha256"
+    },
+    {
+      "directory": "rk-explicit-first-stage-residual-minimax",
+      "title": "Exact first-stage residuals: explicit-first implicit RK and Lobatto IIIA",
+      "kind": "T",
+      "cohort": "implicit-stage-value-residual",
+      "estimand_and_overlap": "Exact-first-stage active-block extension, sharp paid Gram bound, Lobatto IIIA attainment; complement to foundation.",
+      "counts": {},
+      "added_conservative_signatures": 0,
+      "manifest_sha256": "45760e5104c5601f2238490404c8c38f5a897faff7534d2e4010359cbb18d20c",
+      "manifest_status": "Independently audited canonical proof/replay or numerical receipt; no new computation in this synthesis.",
+      "pinned_external_input_count": 0,
+      "input_directories": [],
+      "related_evidence": [
+        "rk-implicit-stage-residual-minimax"
+      ],
+      "manifest_filename": "SOURCE.sha256"
+    },
+    {
+      "directory": "rk-accuracy-implicit-nonlinear-stage-solve",
+      "title": "Nonlinear implicit stage solves: certified branches, stopping tolerances, and attainable residual floors",
+      "kind": "E",
+      "cohort": "implicit-scalar-cubic-native-one-step",
+      "estimand_and_overlap": "Actual nonlinear solver tolerances, conditional attainable residual floors and outputs; 1120 base configurations × 3 stage policies.",
+      "counts": {
+        "base_configurations": 1120,
+        "stage_policy_solves": 3360,
+        "output_programs": 10080,
+        "tight_stages_native_success_exact_floor_exceeds_tolerance": 318
+      },
+      "added_conservative_signatures": 0,
+      "manifest_sha256": "e3ee83ad4361fc3f940bc70ec81d50532fb8617d8dd7c549eea6f2fc38fabc6d",
+      "manifest_status": "Independently audited canonical proof/replay or numerical receipt; no new computation in this synthesis.",
+      "pinned_external_input_count": 0,
+      "input_directories": [],
+      "related_evidence": [
+        "rk-implicit-stage-residual-minimax",
+        "rk-explicit-first-stage-residual-minimax"
+      ],
+      "manifest_filename": "SOURCE.sha256"
+    },
+    {
+      "directory": "rk-lstable-residual-principal-pareto",
+      "title": "Sharp order-dependent residual minimax and principal-error tradeoff for L-stable RK",
+      "kind": "T",
+      "cohort": "implicit-lstable-frontier",
+      "estimand_and_overlap": "Exact all-order scalar negative-real residual/principal tradeoff, positive quadrature constructions.",
+      "counts": {},
+      "added_conservative_signatures": 0,
+      "manifest_sha256": "f0b720e3b0cfc7e22cc6b7cccb98ceb2fd6fac99920783c965b8d036b2b5d350",
+      "manifest_status": "Independently audited canonical proof/replay or numerical receipt; no new computation in this synthesis.",
+      "pinned_external_input_count": 0,
+      "input_directories": [],
+      "related_evidence": [
+        "rk-implicit-stage-residual-minimax"
+      ],
+      "manifest_filename": "SOURCE.sha256"
+    },
+    {
+      "directory": "rk-lstable-residual-spectral-family",
+      "title": "The scalar stability function on the sharp residual/principal family",
+      "kind": "T",
+      "cohort": "implicit-lstable-frontier",
+      "estimand_and_overlap": "Same constructed family; exact stability rational-function and Padé limits, broader signed parameter branches.",
+      "counts": {
+        "rational_polynomial_coordinate_constructions": 72
+      },
+      "added_conservative_signatures": 0,
+      "manifest_sha256": "2783bc04d6893cf9a01ecf9b2336e62c64fdb006c741622109ec0b1994d858cd",
+      "manifest_status": "Independently audited canonical proof/replay or numerical receipt; no new computation in this synthesis.",
+      "pinned_external_input_count": 0,
+      "input_directories": [],
+      "related_evidence": [
+        "rk-lstable-residual-principal-pareto"
+      ],
+      "manifest_filename": "SOURCE.sha256"
+    },
+    {
+      "directory": "rk-accuracy-lstable-frontier-native",
+      "title": "Native high-order tests on the exact L-stable residual/principal frontier",
+      "kind": "E",
+      "cohort": "implicit-lstable-frontier-native",
+      "estimand_and_overlap": "Native comparison of selected variants of same exact frontier at orders 4–12 and higher-order controls; parameter stress test, not method-universe sampling.",
+      "counts": {
+        "exact_intended_maps": 1740,
+        "native_maps": 6960,
+        "rounded_coefficient_clock_slots": 4440
+      },
+      "added_conservative_signatures": 0,
+      "manifest_sha256": "d3f752cc7f5bf3bfd01f55daa268452f5e766372414d3bff7d9b335965376683",
+      "manifest_status": "Independently audited canonical proof/replay or numerical receipt; no new computation in this synthesis.",
+      "pinned_external_input_count": 0,
+      "input_directories": [],
+      "related_evidence": [
+        "rk-lstable-residual-principal-pareto",
+        "rk-lstable-residual-spectral-family"
+      ],
+      "manifest_filename": "SOURCE.sha256"
+    },
+    {
+      "directory": "rk-implicit-monotone-residual-convex-hull",
+      "title": "Operator and stage-dependent monotone extensions of implicit residual minimax",
+      "kind": "T",
+      "cohort": "implicit-stage-value-residual",
+      "estimand_and_overlap": "Extends foundation to common dissipative nonnormal and distinct scalar monotone stage maps; principal-subset convex hull.",
+      "counts": {},
+      "added_conservative_signatures": 0,
+      "manifest_sha256": "0a95d2900c45598a9b3abec1c01ad65ad48b887720fc91b0d587f74f14234e46",
+      "manifest_status": "Independently audited canonical proof/replay or numerical receipt; no new computation in this synthesis.",
+      "pinned_external_input_count": 0,
+      "input_directories": [],
+      "related_evidence": [
+        "rk-implicit-stage-residual-minimax"
+      ],
+      "manifest_filename": "SOURCE.sha256"
+    },
+    {
+      "directory": "rk-implicit-vector-monotone-residual-sdp",
+      "title": "Exact residual minimax over noncommuting vector monotone stage maps",
+      "kind": "T",
+      "cohort": "implicit-stage-value-residual",
+      "estimand_and_overlap": "Extends preceding monotone classes to arbitrary noncommuting PSD stage maps/monotone vector bound; exact Gram SDP and strict diagonal criterion.",
+      "counts": {},
+      "added_conservative_signatures": 0,
+      "manifest_sha256": "8b78528877233541b7af7ac7b1a1941c2bd5bec50463e16cd6380c42e2ac250e",
+      "manifest_status": "Independently audited canonical proof/replay or numerical receipt; no new computation in this synthesis.",
+      "pinned_external_input_count": 0,
+      "input_directories": [],
+      "related_evidence": [
+        "rk-implicit-monotone-residual-convex-hull",
+        "rk-lstable-residual-principal-pareto"
+      ],
+      "manifest_filename": "SOURCE.sha256"
+    },
+    {
+      "directory": "rk-accuracy-rotating-monotone-global",
+      "title": "Matched rotating monotone implicit solves: exact-flow transport of global error channels",
+      "kind": "E",
+      "cohort": "rotating-monotone-paths-v1",
+      "estimand_and_overlap": "Base matched linear/nonlinear rotating cohort and exact true-flow pathwise four-channel telescope.",
+      "counts": {
+        "trajectories": 1152,
+        "native_stage_solves": 11520,
+        "nonlinear_exact_reference_and_homotopy_certificates": 5760
+      },
+      "added_conservative_signatures": 0,
+      "manifest_sha256": "7c523b301d8366093568dc5f4cfb5613f5a17149bc754c5b7916f6d880d9aa7f",
+      "manifest_status": "Independently audited canonical proof/replay or numerical receipt; no new computation in this synthesis.",
+      "pinned_external_input_count": 0,
+      "input_directories": [],
+      "manifest_filename": "SOURCE.sha256"
+    },
+    {
+      "directory": "rk-accuracy-rotating-signed-stage-defect",
+      "title": "Signed principal jets versus a stiffness-aware stage-defect resolvent",
+      "kind": "R",
+      "cohort": "rotating-monotone-paths-v1",
+      "estimand_and_overlap": "Same cohort, q113 reconstruction-only subset; ideal truncation stage-defect/jet predictors with true-flow transport.",
+      "counts": {
+        "subset_paths": 144,
+        "local_evaluations": 1440,
+        "equal_order_strict_pairs": 48
+      },
+      "added_conservative_signatures": 0,
+      "manifest_sha256": "c34b986dcc55d637a97f62c3567e5c7457ff575e5e922838d2e0182c182e50f3",
+      "manifest_status": "Independently audited canonical proof/replay or numerical receipt; no new computation in this synthesis.",
+      "pinned_external_input_count": 1,
+      "input_directories": [
+        "rk-accuracy-rotating-monotone-global"
+      ],
+      "related_evidence": [
+        "rk-accuracy-rotating-monotone-global"
+      ],
+      "manifest_filename": "SOURCE.sha256"
+    },
+    {
+      "directory": "erk-accuracy-geometry-thermal-holdout",
+      "title": "Image-gradient diffusion, probability Hamiltonian geometry, and coupled thermal phase evolution",
+      "kind": "E",
+      "cohort": "geometry-thermal-holdout",
+      "estimand_and_overlap": "3 new mechanisms plus related Stefan alternative, 52 literal formula labels /51 unique tableaux. Only packet in this ledger increasing census.",
+      "counts": {
+        "primary_formulations": 3,
+        "related_formulations": 1,
+        "literal_tableau_labels": 52,
+        "unique_tableaux": 51,
+        "intended_local_maps": 1872,
+        "attempted_local_format_records": 7488,
+        "completed_local_format_records": 7486,
+        "native_local_output_guard_failures": 2,
+        "intended_global_maps": 416,
+        "completed_global_format_records": 1664
+      },
+      "added_conservative_signatures": 3,
+      "manifest_sha256": "40c3a8a3361acd872f6f15c6196e7f433f217d1b30046c2f9fca256c18953ae8",
+      "manifest_status": "Independently audited canonical proof/replay or numerical receipt; no new computation in this synthesis.",
+      "pinned_external_input_count": 24,
+      "input_directories": [
+        "other"
+      ],
+      "manifest_filename": "SOURCE.sha256"
+    },
+    {
+      "directory": "rk-accuracy-implicit-residual-predictor",
+      "title": "A posteriori residual recomputation for actual implicit RK arithmetic",
+      "kind": "R",
+      "cohort": "rotating-monotone-paths-v1",
+      "estimand_and_overlap": "Same native stages/paths; practical residual/Jacobian correction, first-step and true-flow pathwise global arithmetic target.",
+      "counts": {
+        "first_step_stage_configurations": 576,
+        "first_step_output_records": 1152,
+        "path_replays": 1152,
+        "step_replays": 11520
+      },
+      "added_conservative_signatures": 0,
+      "manifest_sha256": "d1247cacb7a1cc15d95f51264d1c407eb12b775c66979e17bcc936a40109385b",
+      "manifest_status": "Independently audited canonical proof/replay or numerical receipt; no new computation in this synthesis.",
+      "pinned_external_input_count": 2,
+      "input_directories": [
+        "rk-accuracy-rotating-monotone-global",
+        "rk-accuracy-rotating-signed-stage-defect"
+      ],
+      "related_evidence": [
+        "rk-accuracy-rotating-monotone-global",
+        "rk-accuracy-rotating-signed-stage-defect"
+      ],
+      "manifest_filename": "SOURCE.sha256"
+    },
+    {
+      "directory": "rk-accuracy-stored-tangent-propagation",
+      "title": "Cumulative arithmetic error for implicit RK: one fused residual solve",
+      "kind": "R",
+      "cohort": "rotating-monotone-paths-v1",
+      "estimand_and_overlap": "Same native cohort; new independently advanced exact stored-path target and fused tangent comparator. Not identical estimand to true-flow pathwise contribution.",
+      "counts": {
+        "path_replays": 1152,
+        "step_replays": 11520,
+        "equal_order_strict_pairs": 384
+      },
+      "added_conservative_signatures": 0,
+      "manifest_sha256": "b0edb98893f22659bdec59f4b738205dba26697e3d0ed179e4d2137122686fe7",
+      "manifest_status": "Independently audited canonical proof/replay or numerical receipt; no new computation in this synthesis.",
+      "pinned_external_input_count": 1,
+      "input_directories": [
+        "rk-accuracy-rotating-monotone-global"
+      ],
+      "related_evidence": [
+        "rk-accuracy-rotating-monotone-global",
+        "rk-accuracy-implicit-residual-predictor"
+      ],
+      "manifest_filename": "SOURCE.sha256"
+    },
+    {
+      "directory": "rk-accuracy-stored-posterior-certificate",
+      "title": "A posteriori certificate of cumulative stored-map arithmetic error",
+      "kind": "R",
+      "cohort": "rotating-monotone-paths-v1",
+      "estimand_and_overlap": "Same native cohort and stored-map target as tangent study; certified posterior output instead of point estimate.",
+      "counts": {
+        "path_replays": 1152,
+        "uniform_root_tubes": 11520,
+        "output_intersections": 11520,
+        "positive_gram_guards": 72
+      },
+      "added_conservative_signatures": 0,
+      "manifest_sha256": "e1bbc05193b491848249db187521246e160a4555fb528e66cc092c32d1ab2390",
+      "manifest_status": "Independently audited canonical proof/replay or numerical receipt; no new computation in this synthesis.",
+      "pinned_external_input_count": 2,
+      "input_directories": [
+        "rk-accuracy-rotating-monotone-global",
+        "rk-accuracy-stored-tangent-propagation"
+      ],
+      "related_evidence": [
+        "rk-accuracy-stored-tangent-propagation"
+      ],
+      "manifest_filename": "SOURCE.sha256"
+    },
+    {
+      "directory": "erk-accuracy-nonlinear-difference",
+      "title": "Exact nonlinear signed-difference propagation for explicit RK arithmetic",
+      "kind": "E",
+      "cohort": "explicit-signed-pair-polynomial",
+      "estimand_and_overlap": "Existing 18 polynomial formulations from earlier catalogues; new signed propagation execution protocol and declared polynomial tape, not new structures.",
+      "counts": {
+        "existing_formulations": 18,
+        "trajectory_paths": 1632,
+        "steps": 19584,
+        "directed_component_overlaps": 191232,
+        "equal_order_strict_pairs": 544,
+        "exact_rational_checks": 9
+      },
+      "added_conservative_signatures": 0,
+      "manifest_sha256": "eaf310a8bbcc769957fcd09f9bb8461726ed391a0ef3e8af9a3e969fb06f718c",
+      "manifest_status": "Independently audited canonical proof/replay or numerical receipt; no new computation in this synthesis.",
+      "pinned_external_input_count": 5,
+      "input_directories": [
+        "erk-accuracy-high-dimensional-holdout",
+        "erk-accuracy-measures-application-atlas",
+        "erk-accuracy-memory-electrodiffusion-holdout"
+      ],
+      "manifest_filename": "SOURCE.sha256"
+    },
+    {
+      "directory": "rk-implicit-branch-selection-obstruction",
+      "title": "Finite local jets cannot certify the intended implicit RK branch",
+      "kind": "T",
+      "cohort": "implicit-branch-obstruction",
+      "estimand_and_overlap": "Manufactured polynomial finite-jet obstruction; no new application count. Local residual/root regularity vs intended branch.",
+      "counts": {
+        "endpoint_jet_calibrations": 460,
+        "scaled_calibrations": 100,
+        "mpfr_endpoint_checks": 1000
+      },
+      "added_conservative_signatures": 0,
+      "manifest_sha256": "7e35a9b9d3dda98b0f0a140037c37a180146a357fde4186b6baf3a49d03a453f",
+      "manifest_status": "Independently audited canonical proof/replay or numerical receipt; no new computation in this synthesis.",
+      "pinned_external_input_count": 0,
+      "input_directories": [],
+      "related_evidence": [
+        "rk-accuracy-stored-posterior-certificate"
+      ],
+      "manifest_filename": "SOURCE.sha256"
+    },
+    {
+      "directory": "erk-accuracy-analytic-difference",
+      "title": "Stable analytic finite-difference propagation for stored explicit RK maps",
+      "kind": "E",
+      "cohort": "explicit-signed-pair-analytic",
+      "estimand_and_overlap": "Existing analytic mechanisms, paired propagation extension to guarded primitives; primary excludes shallow-water primitive coordinate chart.",
+      "counts": {
+        "literal_formulations": 13,
+        "primary_formulations": 12,
+        "literal_paths": 1248,
+        "primary_paths": 1152,
+        "literal_steps": 14976,
+        "primary_steps": 13824,
+        "literal_component_overlaps": 84096,
+        "primary_component_overlaps": 74880,
+        "primitive_calibrations": 108,
+        "removable_calibrations": 48,
+        "equal_order_strict_primary_pairs": 384
+      },
+      "added_conservative_signatures": 0,
+      "manifest_sha256": "75e5210ca3fca40fc481ef75e1d6df28d0f245bcd8543d9e5d623de0effccc5a",
+      "manifest_status": "Independently audited canonical proof/replay or numerical receipt; no new computation in this synthesis.",
+      "pinned_external_input_count": 7,
+      "input_directories": [
+        "erk-accuracy-analytic-nonpolynomial-holdout",
+        "erk-accuracy-measures-application-atlas",
+        "erk-accuracy-memory-electrodiffusion-holdout",
+        "erk-accuracy-nonlinear-difference",
+        "erk-accuracy-transport-chart-holdout"
+      ],
+      "related_evidence": [
+        "erk-accuracy-nonlinear-difference"
+      ],
+      "manifest_filename": "SOURCE.sha256"
+    },
+    {
+      "directory": "erk-accuracy-triad-channels",
+      "title": "Separate cumulative coefficient and arithmetic channels by exact nonlinear three-path propagation",
+      "kind": "E",
+      "cohort": "explicit-signed-triad",
+      "estimand_and_overlap": "14 previously counted mechanisms drawn from earlier polynomial/analytic panels; new triad target and representation, not independent structural validation. Both arithmetic and coefficient channels against separate exact paths.",
+      "counts": {
+        "existing_formulations": 14,
+        "paths": 1296,
+        "steps": 15552,
+        "directed_component_overlaps": 376704,
+        "equal_order_strict_pairs": 432,
+        "exact_rational_checks": 8,
+        "exact_binary_precision_calibrations": 255
+      },
+      "added_conservative_signatures": 0,
+      "manifest_sha256": "e61602045e70505148b6826f6e837e102bb81d461458128e7d8af918a507f30c",
+      "manifest_status": "Independently audited canonical proof/replay or numerical receipt; no new computation in this synthesis.",
+      "pinned_external_input_count": 10,
+      "input_directories": [
+        "erk-accuracy-analytic-difference",
+        "erk-accuracy-analytic-nonpolynomial-holdout",
+        "erk-accuracy-high-dimensional-holdout",
+        "erk-accuracy-measures-application-atlas",
+        "erk-accuracy-memory-electrodiffusion-holdout",
+        "erk-accuracy-nonlinear-difference",
+        "erk-accuracy-transport-chart-holdout"
+      ],
+      "related_evidence": [
+        "erk-accuracy-nonlinear-difference",
+        "erk-accuracy-analytic-difference"
+      ],
+      "manifest_filename": "SOURCE.sha256"
+    }
+  ],
+  "additional_theoretical_dependencies": [
+    {
+      "title": "Simultaneous tree contractions and universal principal-error dominance",
+      "manifest_sha256": "1fd434c3393494f54af7bb6cb084cd63fd294aae503f26b61458feacb6589bef",
+      "scope": "Exact signed principal-grade dominance iff proportional with multiplier magnitude ≤1; arbitrary linear contractions in triangular ODEs, not finite-step or application-rank assertion.",
+      "manifest_filename": "SHA256SUMS",
+      "manifest_status": "Independently audited exact mathematical proof and replay."
+    },
+    {
+      "title": "Exact limits of tableau-only global error measures",
+      "manifest_sha256": "45080f686f09eac1a8d37ef495a42fde994a26399d4bb497b6166622d0fbf055",
+      "scope": "No uniform general finite cumulative error bound with entire exact-start local defect sequence and exact trajectory/elementary differentials fixed without off-path derivative control; manufactured smooth witnesses, not application census.",
+      "manifest_filename": "SHA256SUMS",
+      "manifest_status": "Independently audited exact mathematical proof and replay."
+    }
+  ],
+  "storage_policy": "Keep canonical proofs/replays and existing pinned references; this evidence deduplication is not deletion. Future summaries should count the rotating cohort once, label nested variants, exclude exact/coordinate aliases from primary weighting, preserve guard failure counts, and distinguish arithmetic from true-flow total."
+}

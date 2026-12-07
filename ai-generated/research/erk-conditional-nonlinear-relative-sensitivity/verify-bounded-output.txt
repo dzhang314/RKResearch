@@ -1,0 +1,1 @@
+PASS: bounded five-stage family unit relative tangent, all chain and lower-order derivatives preserved, mixed derivative exactly -16m+8/m-m^-3; finite perturbation at ε=±1/(100m²) preserves all chain and lower-order weights identically in m; negative perturbation keeps clocks in [0,1] and positive output weights.

@@ -1,0 +1,23 @@
+{
+  "gzipBytes": 42959,
+  "inputSHA256": {
+    "erk-accuracy-memory-electrodiffusion-holdout/catalog.json": "873722c90afa4b1dad4a6dddb56bfae1f6c003485ec3414aa432b2a687729f18",
+    "erk-accuracy-memory-electrodiffusion-holdout/format-tables.json.gz": "c2c0cb91e36f9a814f4cb00d159966ac7cb3cbf3092cde9622554b3ca48903df",
+    "erk-accuracy-memory-electrodiffusion-holdout/global-observations.json.gz": "cffd3fbd8d2ab127cdd4997d73008a8f2d1383b4d149d5a632df003eb6199bcc",
+    "erk-accuracy-memory-electrodiffusion-holdout/local-observations.json.gz": "d8175cc6ddcbfdf681670d021557f3fc0c03cf1b21cdd0922fd95a4191c8f581",
+    "erk-accuracy-memory-electrodiffusion-holdout/methods.json": "55438505fd3d2472cead9a3beff56344318d48ca6911ac49f15a7a132efd9829",
+    "erk-accuracy-memory-electrodiffusion-holdout/model-checks.json": "e03bca141912bb6b0260c6c73b56d3d60667f7e2a0ecd6442487bad165db60b2",
+    "erk-accuracy-memory-electrodiffusion-holdout/models.py": "961b2dab7bb4c8e5ccb765c14518c128d403fe84ce943a8d4f8b893a5a6a788d",
+    "erk-accuracy-memory-electrodiffusion-holdout/program.py": "bd10dc72098574b4e2faed47d4ed64f6f44f424b1e0421036f63972c425a62d6",
+    "erk-accuracy-memory-electrodiffusion-holdout/references.json.gz": "2426d12289926501dbfe4cdfba256c2161933aae7102b8abcac48b58742bbfc2",
+    "erk-accuracy-memory-electrodiffusion-holdout/run.py": "dfc2b6eab61f8c3139a592c6ab71e045bc806d203719a85a8df2a367594a0afe",
+    "erk-accuracy-memory-electrodiffusion-holdout/structural-audit.json": "467cd35631134b97a7663bc49dd2e95a425eb2241f34ae33124e0020cbc6e708",
+    "erk-accuracy-scorecard-revalidation/revalidate.py": "40d8e1089ec61c50a73ee0ad18dac180312a6247d1e829fed09f7a6c4c656451",
+    "erk-accuracy-signed-adaptive-cost/PREDICTION-FREEZE.sha256": "16d16c9af7e78fa63f79bc4b952a4a303cac99aec087179a892d0b4b33dcc205",
+    "erk-accuracy-signed-adaptive-cost/flow-paths.json.gz": "3c7120a805876becd7c7df607e0adf99bfc1d9aabfba0652ff4171d5d5c38736",
+    "erk-accuracy-signed-adaptive-cost/input-hashes.json": "7beec380f26ede1cdb15c3ddadaa6b7845138f44de010257b7f08fd1338f0d9c"
+  },
+  "rawBytes": 155666,
+  "rawSHA256": "c7e101f75ed45ece139564b3668c3b8df1ee39fa8908289ba10c0c7069361453",
+  "rowsSHA256": "a229fd02fad46b960c6ea5c54640322f71f27efd44d0787c59402e58fd483e4a"
+}

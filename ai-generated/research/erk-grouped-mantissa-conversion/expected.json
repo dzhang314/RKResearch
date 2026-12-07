@@ -1,0 +1,143 @@
+{
+  "mantissaPairs": 11763,
+  "ties": 26,
+  "eventualPairs": 4788,
+  "examplePhases": 285,
+  "groupedReplays": 150,
+  "replicaWeights": 8,
+  "independentNorms": 272,
+  "treeChecks": 1258,
+  "polyCoefficients": 1788,
+  "chunkChecks": 1225,
+  "uniformChecks": 2380,
+  "rationalContractions": 6156,
+  "quotientChecks": 266,
+  "examples": [
+    {
+      "period": 2,
+      "multiple": 1,
+      "exponent": 2,
+      "sourceStages": 2,
+      "expandedStages": 6
+    },
+    {
+      "period": 2,
+      "multiple": 2,
+      "exponent": 4,
+      "sourceStages": 2,
+      "expandedStages": 10
+    },
+    {
+      "period": 2,
+      "multiple": 3,
+      "exponent": 6,
+      "sourceStages": 2,
+      "expandedStages": 14
+    },
+    {
+      "period": 1,
+      "multiple": 1,
+      "exponent": 1,
+      "sourceStages": 2,
+      "expandedStages": 4
+    },
+    {
+      "period": 1,
+      "multiple": 2,
+      "exponent": 2,
+      "sourceStages": 2,
+      "expandedStages": 6
+    },
+    {
+      "period": 1,
+      "multiple": 3,
+      "exponent": 3,
+      "sourceStages": 2,
+      "expandedStages": 8
+    },
+    {
+      "period": 2,
+      "multiple": 1,
+      "exponent": 2,
+      "sourceStages": 3,
+      "expandedStages": 9
+    },
+    {
+      "period": 2,
+      "multiple": 2,
+      "exponent": 4,
+      "sourceStages": 3,
+      "expandedStages": 15
+    },
+    {
+      "period": 2,
+      "multiple": 3,
+      "exponent": 6,
+      "sourceStages": 3,
+      "expandedStages": 21
+    },
+    {
+      "period": 2,
+      "multiple": 1,
+      "exponent": 2,
+      "sourceStages": 4,
+      "expandedStages": 12
+    },
+    {
+      "period": 2,
+      "multiple": 2,
+      "exponent": 4,
+      "sourceStages": 4,
+      "expandedStages": 20
+    },
+    {
+      "period": 2,
+      "multiple": 3,
+      "exponent": 6,
+      "sourceStages": 4,
+      "expandedStages": 28
+    },
+    {
+      "period": 2,
+      "multiple": 1,
+      "exponent": 2,
+      "sourceStages": 4,
+      "expandedStages": 12
+    },
+    {
+      "period": 2,
+      "multiple": 2,
+      "exponent": 4,
+      "sourceStages": 4,
+      "expandedStages": 20
+    },
+    {
+      "period": 2,
+      "multiple": 3,
+      "exponent": 6,
+      "sourceStages": 4,
+      "expandedStages": 28
+    },
+    {
+      "period": 12,
+      "multiple": 1,
+      "exponent": 12,
+      "sourceStages": 3,
+      "expandedStages": 27
+    },
+    {
+      "period": 12,
+      "multiple": 2,
+      "exponent": 24,
+      "sourceStages": 3,
+      "expandedStages": 51
+    },
+    {
+      "period": 12,
+      "multiple": 3,
+      "exponent": 36,
+      "sourceStages": 3,
+      "expandedStages": 75
+    }
+  ]
+}

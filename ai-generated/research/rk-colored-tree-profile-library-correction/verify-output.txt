@@ -1,0 +1,13 @@
+PASS: 3879 independent colored hom/image-mask pairs, 31435 bivariate shift polynomial identities, 232 composite-ring raw profile coordinates; 8 finite-radix repairs, 80 paid colored order identities.
+p=1: 1 colored stages, exact unit row transform and diagonal; 1 independent hom/image-mask pairs, 1 bivariate shift identities.
+p=2: 3 colored stages, exact unit row transform and diagonal; 9 independent hom/image-mask pairs, 9 bivariate shift identities.
+p=3: 8 colored stages, exact unit row transform and diagonal; 64 independent hom/image-mask pairs, 64 bivariate shift identities.
+p=4: 21 colored stages, exact unit row transform and diagonal; 441 independent hom/image-mask pairs, 441 bivariate shift identities.
+p=5: 58 colored stages, exact unit row transform and diagonal; 3364 independent hom/image-mask pairs, 3364 bivariate shift identities.
+p=6: 166 colored stages, exact unit row transform and diagonal; 0 independent hom/image-mask pairs, 27556 bivariate shift identities.
+independent 3-stage order3: two nontrivial exact colored repairs, reused first stage with its independent clock.
+classical RK4: two nontrivial exact colored repairs, reused first stage with its independent clock.
+common-diagonal order2: two nontrivial exact colored repairs, reused first stage with its independent clock.
+shifted colored common-diagonal order3: two nontrivial exact colored repairs, reused first stage with its independent clock.
+PASS: 24 additional paid colored identities in adaptive one-extra-stage order-two repairs.
+PASS: 84 independently prescribed raw first-inadmissible-grade targets, all lower paid weights exact.

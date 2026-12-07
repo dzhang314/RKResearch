@@ -1,0 +1,1594 @@
+{
+  "models": {
+    "gle-exponential-memory": {
+      "summary": {
+        "byPrecision": {
+          "11": {
+            "depths": {
+              "2": {
+                "independent": {
+                  "positiveLower": 3,
+                  "ratioLE1p01": 0
+                },
+                "paired": {
+                  "positiveLower": 434,
+                  "ratioLE1p01": 97
+                },
+                "pairedToIndependentTail": [
+                  0.00012199465206225899,
+                  0.0004877841055917173,
+                  0.005450084824487963
+                ],
+                "reuse": {
+                  "positiveLower": 434,
+                  "ratioLE1p01": 79
+                }
+              },
+              "4": {
+                "independent": {
+                  "positiveLower": 345,
+                  "ratioLE1p01": 118
+                },
+                "paired": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 426
+                },
+                "pairedToIndependentTail": [
+                  0.00010770583818532808,
+                  0.000654797397465603,
+                  0.009473373524019748
+                ],
+                "reuse": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 426
+                }
+              },
+              "6": {
+                "independent": {
+                  "positiveLower": 458,
+                  "ratioLE1p01": 392
+                },
+                "paired": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                },
+                "pairedToIndependentTail": [
+                  0.00012208521548040532,
+                  0.0006314050186006803,
+                  0.0034564948871586344
+                ],
+                "reuse": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                }
+              },
+              "9": {
+                "independent": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                },
+                "paired": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                },
+                "pairedToIndependentTail": [
+                  0.00018081568840790256,
+                  0.0006969536644696086,
+                  0.05405533234079873
+                ],
+                "reuse": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                }
+              },
+              "12": {
+                "independent": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                },
+                "paired": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                },
+                "pairedToIndependentTail": [
+                  0.0001247973190814533,
+                  0.000863816870929681,
+                  0.068431174845904
+                ],
+                "reuse": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                }
+              }
+            },
+            "records": 459
+          },
+          "24": {
+            "depths": {
+              "2": {
+                "independent": {
+                  "positiveLower": 0,
+                  "ratioLE1p01": 0
+                },
+                "paired": {
+                  "positiveLower": 430,
+                  "ratioLE1p01": 97
+                },
+                "pairedToIndependentTail": [
+                  1.4890113703314292e-8,
+                  5.3669550808666066e-8,
+                  7.010709072165468e-7
+                ],
+                "reuse": {
+                  "positiveLower": 430,
+                  "ratioLE1p01": 82
+                }
+              },
+              "4": {
+                "independent": {
+                  "positiveLower": 18,
+                  "ratioLE1p01": 4
+                },
+                "paired": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 419
+                },
+                "pairedToIndependentTail": [
+                  1.314731937616365e-8,
+                  6.46330626472374e-8,
+                  0.000001291390056541363
+                ],
+                "reuse": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 419
+                }
+              },
+              "6": {
+                "independent": {
+                  "positiveLower": 338,
+                  "ratioLE1p01": 223
+                },
+                "paired": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                },
+                "pairedToIndependentTail": [
+                  1.4901160971803055e-8,
+                  6.366749170799384e-8,
+                  0.0000012100277481751238
+                ],
+                "reuse": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                }
+              },
+              "9": {
+                "independent": {
+                  "positiveLower": 441,
+                  "ratioLE1p01": 403
+                },
+                "paired": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                },
+                "pairedToIndependentTail": [
+                  1.5517525872341317e-8,
+                  6.724441415210344e-8,
+                  0.0000020612385774832106
+                ],
+                "reuse": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                }
+              },
+              "12": {
+                "independent": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 453
+                },
+                "paired": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                },
+                "pairedToIndependentTail": [
+                  1.9309876263468297e-8,
+                  8.306069703557822e-8,
+                  0.000006474945568889543
+                ],
+                "reuse": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                }
+              }
+            },
+            "records": 459
+          },
+          "53": {
+            "depths": {
+              "2": {
+                "independent": {
+                  "positiveLower": 0,
+                  "ratioLE1p01": 0
+                },
+                "paired": {
+                  "positiveLower": 430,
+                  "ratioLE1p01": 90
+                },
+                "pairedToIndependentTail": [
+                  2.7734998472135692e-17,
+                  1.0292066033920664e-16,
+                  2.0893450239793028e-15
+                ],
+                "reuse": {
+                  "positiveLower": 426,
+                  "ratioLE1p01": 74
+                }
+              },
+              "4": {
+                "independent": {
+                  "positiveLower": 0,
+                  "ratioLE1p01": 0
+                },
+                "paired": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 412
+                },
+                "pairedToIndependentTail": [
+                  2.4488790744462988e-17,
+                  1.07847350108169e-16,
+                  6.682125126315805e-15
+                ],
+                "reuse": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 412
+                }
+              },
+              "6": {
+                "independent": {
+                  "positiveLower": 3,
+                  "ratioLE1p01": 0
+                },
+                "paired": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                },
+                "pairedToIndependentTail": [
+                  2.7755575615628914e-17,
+                  1.4006262174713563e-16,
+                  2.8616864540892987e-15
+                ],
+                "reuse": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                }
+              },
+              "9": {
+                "independent": {
+                  "positiveLower": 216,
+                  "ratioLE1p01": 147
+                },
+                "paired": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                },
+                "pairedToIndependentTail": [
+                  3.567775046909422e-17,
+                  1.915451341177582e-16,
+                  3.1235119119113676e-15
+                ],
+                "reuse": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                }
+              },
+              "12": {
+                "independent": {
+                  "positiveLower": 397,
+                  "ratioLE1p01": 349
+                },
+                "paired": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                },
+                "pairedToIndependentTail": [
+                  3.5721785664778327e-17,
+                  1.9203436645866933e-16,
+                  3.6191261861389845e-14
+                ],
+                "reuse": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                }
+              }
+            },
+            "records": 459
+          },
+          "113": {
+            "depths": {
+              "2": {
+                "independent": {
+                  "positiveLower": 0,
+                  "ratioLE1p01": 0
+                },
+                "paired": {
+                  "positiveLower": 427,
+                  "ratioLE1p01": 103
+                },
+                "pairedToIndependentTail": [
+                  2.405627647789733e-35,
+                  9.177933794258964e-35,
+                  8.888644287248836e-34
+                ],
+                "reuse": {
+                  "positiveLower": 427,
+                  "ratioLE1p01": 90
+                }
+              },
+              "4": {
+                "independent": {
+                  "positiveLower": 0,
+                  "ratioLE1p01": 0
+                },
+                "paired": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 415
+                },
+                "pairedToIndependentTail": [
+                  2.1240640101351748e-35,
+                  9.725389094972067e-35,
+                  2.8235713222307116e-33
+                ],
+                "reuse": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 412
+                }
+              },
+              "6": {
+                "independent": {
+                  "positiveLower": 0,
+                  "ratioLE1p01": 0
+                },
+                "paired": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                },
+                "pairedToIndependentTail": [
+                  2.407412430484045e-35,
+                  1.2496916938880146e-34,
+                  1.1329953732916028e-33
+                ],
+                "reuse": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                }
+              },
+              "9": {
+                "independent": {
+                  "positiveLower": 18,
+                  "ratioLE1p01": 18
+                },
+                "paired": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                },
+                "pairedToIndependentTail": [
+                  3.072735086562863e-36,
+                  1.1863900354497008e-34,
+                  5.1381347601151494e-33
+                ],
+                "reuse": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                }
+              },
+              "12": {
+                "independent": {
+                  "positiveLower": 18,
+                  "ratioLE1p01": 18
+                },
+                "paired": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                },
+                "pairedToIndependentTail": [
+                  3.098371009825137e-35,
+                  1.4925567548355303e-34,
+                  1.67022882167064e-32
+                ],
+                "reuse": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                }
+              }
+            },
+            "records": 459
+          }
+        },
+        "counts": {
+          "comparisonChecks": 27540,
+          "directChecks": 1836,
+          "fullContainmentChecks": 27108,
+          "lowerGradeChecks": 17250,
+          "overlapAtReferenceFloor": 432,
+          "signedLeak3Checks": 1836
+        },
+        "failures": [],
+        "id": "gle-exponential-memory",
+        "records": 1836
+      },
+      "sha256": "778db6a062e00c5caad4219c4a9886a87d6c2d363330b876abe7fb202bcba4f5",
+      "bytes": 3483551,
+      "gzip": 871234
+    },
+    "periodic-ionic-electrodiffusion": {
+      "summary": {
+        "byPrecision": {
+          "11": {
+            "depths": {
+              "2": {
+                "independent": {
+                  "positiveLower": 67,
+                  "ratioLE1p01": 0
+                },
+                "paired": {
+                  "positiveLower": 454,
+                  "ratioLE1p01": 190
+                },
+                "pairedToIndependentTail": [
+                  0.000121881460111816,
+                  0.0004989710998980598,
+                  0.006041866812093668
+                ],
+                "reuse": {
+                  "positiveLower": 454,
+                  "ratioLE1p01": 176
+                }
+              },
+              "4": {
+                "independent": {
+                  "positiveLower": 452,
+                  "ratioLE1p01": 255
+                },
+                "paired": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                },
+                "pairedToIndependentTail": [
+                  0.00012208521548040532,
+                  0.0007438671530374195,
+                  0.011705506600305494
+                ],
+                "reuse": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                }
+              },
+              "6": {
+                "independent": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                },
+                "paired": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                },
+                "pairedToIndependentTail": [
+                  0.00012208521548040532,
+                  0.0008623915560689149,
+                  0.003646787123887049
+                ],
+                "reuse": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                }
+              },
+              "9": {
+                "independent": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                },
+                "paired": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                },
+                "pairedToIndependentTail": [
+                  0.00011902635540690262,
+                  0.000940765385982739,
+                  0.00584942946767232
+                ],
+                "reuse": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                }
+              },
+              "12": {
+                "independent": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                },
+                "paired": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                },
+                "pairedToIndependentTail": [
+                  0.00011376663001369587,
+                  0.0011070053866650215,
+                  0.005267364762890058
+                ],
+                "reuse": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                }
+              }
+            },
+            "records": 459
+          },
+          "24": {
+            "depths": {
+              "2": {
+                "independent": {
+                  "positiveLower": 0,
+                  "ratioLE1p01": 0
+                },
+                "paired": {
+                  "positiveLower": 454,
+                  "ratioLE1p01": 197
+                },
+                "pairedToIndependentTail": [
+                  1.4876349067410853e-8,
+                  5.542412749299697e-8,
+                  7.223032877989113e-7
+                ],
+                "reuse": {
+                  "positiveLower": 454,
+                  "ratioLE1p01": 180
+                }
+              },
+              "4": {
+                "independent": {
+                  "positiveLower": 89,
+                  "ratioLE1p01": 2
+                },
+                "paired": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 456
+                },
+                "pairedToIndependentTail": [
+                  1.4901160971803055e-8,
+                  7.367679650522735e-8,
+                  0.0000017795376084227956
+                ],
+                "reuse": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 456
+                }
+              },
+              "6": {
+                "independent": {
+                  "positiveLower": 414,
+                  "ratioLE1p01": 256
+                },
+                "paired": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                },
+                "pairedToIndependentTail": [
+                  1.4901160971803055e-8,
+                  7.464096027803943e-8,
+                  0.000001036383957402391
+                ],
+                "reuse": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                }
+              },
+              "9": {
+                "independent": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 454
+                },
+                "paired": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                },
+                "pairedToIndependentTail": [
+                  2.1752475774545956e-8,
+                  8.540620539349772e-8,
+                  0.0000010021038321499996
+                ],
+                "reuse": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                }
+              },
+              "12": {
+                "independent": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                },
+                "paired": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                },
+                "pairedToIndependentTail": [
+                  2.264382310924796e-8,
+                  9.432544010774393e-8,
+                  9.466996347366334e-7
+                ],
+                "reuse": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                }
+              }
+            },
+            "records": 459
+          },
+          "53": {
+            "depths": {
+              "2": {
+                "independent": {
+                  "positiveLower": 0,
+                  "ratioLE1p01": 0
+                },
+                "paired": {
+                  "positiveLower": 451,
+                  "ratioLE1p01": 190
+                },
+                "pairedToIndependentTail": [
+                  2.770935982790891e-17,
+                  1.066553154595955e-16,
+                  2.244940862797276e-15
+                ],
+                "reuse": {
+                  "positiveLower": 451,
+                  "ratioLE1p01": 173
+                }
+              },
+              "4": {
+                "independent": {
+                  "positiveLower": 0,
+                  "ratioLE1p01": 0
+                },
+                "paired": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 456
+                },
+                "pairedToIndependentTail": [
+                  2.7755575615628914e-17,
+                  1.4395746328049495e-16,
+                  8.304353359620765e-15
+                ],
+                "reuse": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 456
+                }
+              },
+              "6": {
+                "independent": {
+                  "positiveLower": 2,
+                  "ratioLE1p01": 0
+                },
+                "paired": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                },
+                "pairedToIndependentTail": [
+                  2.7755575615628914e-17,
+                  1.8088340546526247e-16,
+                  2.553187919174016e-15
+                ],
+                "reuse": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                }
+              },
+              "9": {
+                "independent": {
+                  "positiveLower": 197,
+                  "ratioLE1p01": 107
+                },
+                "paired": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                },
+                "pairedToIndependentTail": [
+                  3.59981462723608e-17,
+                  2.1561360528115654e-16,
+                  4.207455500729666e-15
+                ],
+                "reuse": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                }
+              },
+              "12": {
+                "independent": {
+                  "positiveLower": 422,
+                  "ratioLE1p01": 329
+                },
+                "paired": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                },
+                "pairedToIndependentTail": [
+                  3.600627817582817e-17,
+                  2.4765072190288146e-16,
+                  3.3939987433079815e-15
+                ],
+                "reuse": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                }
+              }
+            },
+            "records": 459
+          },
+          "113": {
+            "depths": {
+              "2": {
+                "independent": {
+                  "positiveLower": 0,
+                  "ratioLE1p01": 0
+                },
+                "paired": {
+                  "positiveLower": 450,
+                  "ratioLE1p01": 190
+                },
+                "pairedToIndependentTail": [
+                  2.4034038498881124e-35,
+                  9.402126176134318e-35,
+                  9.494092558618383e-34
+                ],
+                "reuse": {
+                  "positiveLower": 450,
+                  "ratioLE1p01": 171
+                }
+              },
+              "4": {
+                "independent": {
+                  "positiveLower": 0,
+                  "ratioLE1p01": 0
+                },
+                "paired": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 457
+                },
+                "pairedToIndependentTail": [
+                  2.407412430484045e-35,
+                  1.1207916862038109e-34,
+                  3.541241751852021e-33
+                ],
+                "reuse": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 457
+                }
+              },
+              "6": {
+                "independent": {
+                  "positiveLower": 0,
+                  "ratioLE1p01": 0
+                },
+                "paired": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                },
+                "pairedToIndependentTail": [
+                  2.407412430484045e-35,
+                  1.3167159894285476e-34,
+                  1.0399013961379561e-33
+                ],
+                "reuse": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                }
+              },
+              "9": {
+                "independent": {
+                  "positiveLower": 18,
+                  "ratioLE1p01": 18
+                },
+                "paired": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                },
+                "pairedToIndependentTail": [
+                  3.1223414715155633e-35,
+                  1.5015860632911558e-34,
+                  1.8700311528773842e-33
+                ],
+                "reuse": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                }
+              },
+              "12": {
+                "independent": {
+                  "positiveLower": 18,
+                  "ratioLE1p01": 18
+                },
+                "paired": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                },
+                "pairedToIndependentTail": [
+                  3.1230468017080243e-35,
+                  1.6421798300354453e-34,
+                  1.4275232961581846e-33
+                ],
+                "reuse": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                }
+              }
+            },
+            "records": 459
+          }
+        },
+        "counts": {
+          "comparisonChecks": 27540,
+          "directChecks": 1836,
+          "fullContainmentChecks": 27108,
+          "lowerGradeChecks": 41400,
+          "overlapAtReferenceFloor": 432,
+          "signedLeak3Checks": 1836
+        },
+        "failures": [],
+        "id": "periodic-ionic-electrodiffusion",
+        "records": 1836
+      },
+      "sha256": "ba728f42338e5bcaef0d1fef4930488e60e8faffa5ca4979ac001e6b4da8fc38",
+      "bytes": 3506096,
+      "gzip": 869123
+    },
+    "nonlocal-aggregation-gradient": {
+      "summary": {
+        "byPrecision": {
+          "11": {
+            "depths": {
+              "2": {
+                "independent": {
+                  "positiveLower": 374,
+                  "ratioLE1p01": 59
+                },
+                "paired": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 429
+                },
+                "pairedToIndependentTail": [
+                  0.00012208521548040532,
+                  0.0006207836419682465,
+                  0.02913876465856291
+                ],
+                "reuse": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 429
+                }
+              },
+              "4": {
+                "independent": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 451
+                },
+                "paired": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                },
+                "pairedToIndependentTail": [
+                  0.00005976429655506847,
+                  0.0009672444237699965,
+                  0.034472835600485315
+                ],
+                "reuse": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                }
+              },
+              "6": {
+                "independent": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                },
+                "paired": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                },
+                "pairedToIndependentTail": [
+                  0.00012208521548040532,
+                  0.001051741240760401,
+                  0.020624574179125423
+                ],
+                "reuse": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                }
+              },
+              "9": {
+                "independent": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                },
+                "paired": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                },
+                "pairedToIndependentTail": [
+                  0.00012208521548040532,
+                  0.0012847945555465425,
+                  0.01361391325280311
+                ],
+                "reuse": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                }
+              },
+              "12": {
+                "independent": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                },
+                "paired": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                },
+                "pairedToIndependentTail": [
+                  0.00012208521548040532,
+                  0.0016267285348653007,
+                  0.022687557426525545
+                ],
+                "reuse": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                }
+              }
+            },
+            "records": 459
+          },
+          "24": {
+            "depths": {
+              "2": {
+                "independent": {
+                  "positiveLower": 0,
+                  "ratioLE1p01": 0
+                },
+                "paired": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 434
+                },
+                "pairedToIndependentTail": [
+                  1.4901160971803055e-8,
+                  7.850652869482944e-8,
+                  0.0000018283418134850175
+                ],
+                "reuse": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 434
+                }
+              },
+              "4": {
+                "independent": {
+                  "positiveLower": 383,
+                  "ratioLE1p01": 155
+                },
+                "paired": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                },
+                "pairedToIndependentTail": [
+                  7.295189536654916e-9,
+                  1.018069131559189e-7,
+                  0.00000460879007973088
+                ],
+                "reuse": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                }
+              },
+              "6": {
+                "independent": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 452
+                },
+                "paired": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                },
+                "pairedToIndependentTail": [
+                  1.4901160971803055e-8,
+                  1.0481162413235996e-7,
+                  0.000002947857416532069
+                ],
+                "reuse": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                }
+              },
+              "9": {
+                "independent": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                },
+                "paired": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                },
+                "pairedToIndependentTail": [
+                  1.4901160971803055e-8,
+                  1.2520099273824362e-7,
+                  0.0000018077049319105685
+                ],
+                "reuse": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                }
+              },
+              "12": {
+                "independent": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                },
+                "paired": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                },
+                "pairedToIndependentTail": [
+                  1.4901160971803055e-8,
+                  1.577703629977207e-7,
+                  0.000005384463724954
+                ],
+                "reuse": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                }
+              }
+            },
+            "records": 459
+          },
+          "53": {
+            "depths": {
+              "2": {
+                "independent": {
+                  "positiveLower": 0,
+                  "ratioLE1p01": 0
+                },
+                "paired": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 426
+                },
+                "pairedToIndependentTail": [
+                  2.768978933093755e-17,
+                  1.4096023653266603e-16,
+                  6.915978646860268e-15
+                ],
+                "reuse": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 425
+                }
+              },
+              "4": {
+                "independent": {
+                  "positiveLower": 0,
+                  "ratioLE1p01": 0
+                },
+                "paired": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                },
+                "pairedToIndependentTail": [
+                  1.3588349461410496e-17,
+                  2.0257672440966073e-16,
+                  2.3647715079763553e-14
+                ],
+                "reuse": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                }
+              },
+              "6": {
+                "independent": {
+                  "positiveLower": 27,
+                  "ratioLE1p01": 0
+                },
+                "paired": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                },
+                "pairedToIndependentTail": [
+                  2.7755575615628914e-17,
+                  2.148222323068929e-16,
+                  1.2175660043337742e-14
+                ],
+                "reuse": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                }
+              },
+              "9": {
+                "independent": {
+                  "positiveLower": 435,
+                  "ratioLE1p01": 297
+                },
+                "paired": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                },
+                "pairedToIndependentTail": [
+                  2.7755575615628914e-17,
+                  2.899854948017453e-16,
+                  4.608326028101114e-15
+                ],
+                "reuse": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                }
+              },
+              "12": {
+                "independent": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                },
+                "paired": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                },
+                "pairedToIndependentTail": [
+                  2.7755575615628914e-17,
+                  3.0549716724374105e-16,
+                  8.869666736210021e-15
+                ],
+                "reuse": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                }
+              }
+            },
+            "records": 459
+          },
+          "113": {
+            "depths": {
+              "2": {
+                "independent": {
+                  "positiveLower": 0,
+                  "ratioLE1p01": 0
+                },
+                "paired": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 414
+                },
+                "pairedToIndependentTail": [
+                  2.4017063798614744e-35,
+                  1.2131845380733353e-34,
+                  2.4722657455224626e-33
+                ],
+                "reuse": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 414
+                }
+              },
+              "4": {
+                "independent": {
+                  "positiveLower": 0,
+                  "ratioLE1p01": 0
+                },
+                "paired": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                },
+                "pairedToIndependentTail": [
+                  1.1786014405242795e-35,
+                  1.8273489540365162e-34,
+                  1.0046972421673835e-32
+                ],
+                "reuse": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                }
+              },
+              "6": {
+                "independent": {
+                  "positiveLower": 0,
+                  "ratioLE1p01": 0
+                },
+                "paired": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                },
+                "pairedToIndependentTail": [
+                  2.407412430484045e-35,
+                  1.8015538957246605e-34,
+                  5.05291439677524e-33
+                ],
+                "reuse": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                }
+              },
+              "9": {
+                "independent": {
+                  "positiveLower": 0,
+                  "ratioLE1p01": 0
+                },
+                "paired": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                },
+                "pairedToIndependentTail": [
+                  2.407412430484045e-35,
+                  2.154259477767579e-34,
+                  1.9791569148939042e-33
+                ],
+                "reuse": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                }
+              },
+              "12": {
+                "independent": {
+                  "positiveLower": 3,
+                  "ratioLE1p01": 1
+                },
+                "paired": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                },
+                "pairedToIndependentTail": [
+                  2.407412430484045e-35,
+                  2.5285239092700865e-34,
+                  3.8426081964643484e-33
+                ],
+                "reuse": {
+                  "positiveLower": 459,
+                  "ratioLE1p01": 459
+                }
+              }
+            },
+            "records": 459
+          }
+        },
+        "counts": {
+          "comparisonChecks": 27540,
+          "directChecks": 1836,
+          "fullContainmentChecks": 27540,
+          "lowerGradeChecks": 27600,
+          "signedLeak3Checks": 1836
+        },
+        "failures": [],
+        "id": "nonlocal-aggregation-gradient",
+        "records": 1836
+      },
+      "sha256": "6da4b9c1b687a024a0a93e9a2ffaf1bb57ba92675696fe936465fedc345731cb",
+      "bytes": 3555235,
+      "gzip": 820491
+    }
+  },
+  "aggregate": {
+    "counts": {
+      "comparisonChecks": 82620,
+      "directChecks": 5508,
+      "fullContainmentChecks": 81756,
+      "lowerGradeChecks": 86250,
+      "overlapAtReferenceFloor": 864,
+      "signedLeak3Checks": 5508
+    },
+    "records": 5508,
+    "table": {
+      "11": {
+        "2": {
+          "paired": 716,
+          "reuse": 684,
+          "independent": 59,
+          "medianRange": [
+            0.0004877841055917173,
+            0.0006207836419682465
+          ],
+          "positivity": {
+            "paired": 1347,
+            "reuse": 1347,
+            "independent": 444
+          }
+        },
+        "4": {
+          "paired": 1344,
+          "reuse": 1344,
+          "independent": 824,
+          "medianRange": [
+            0.000654797397465603,
+            0.0009672444237699965
+          ],
+          "positivity": {
+            "paired": 1377,
+            "reuse": 1377,
+            "independent": 1256
+          }
+        },
+        "6": {
+          "paired": 1377,
+          "reuse": 1377,
+          "independent": 1310,
+          "medianRange": [
+            0.0006314050186006803,
+            0.001051741240760401
+          ],
+          "positivity": {
+            "paired": 1377,
+            "reuse": 1377,
+            "independent": 1376
+          }
+        },
+        "9": {
+          "paired": 1377,
+          "reuse": 1377,
+          "independent": 1377,
+          "medianRange": [
+            0.0006969536644696086,
+            0.0012847945555465425
+          ],
+          "positivity": {
+            "paired": 1377,
+            "reuse": 1377,
+            "independent": 1377
+          }
+        },
+        "12": {
+          "paired": 1377,
+          "reuse": 1377,
+          "independent": 1377,
+          "medianRange": [
+            0.000863816870929681,
+            0.0016267285348653007
+          ],
+          "positivity": {
+            "paired": 1377,
+            "reuse": 1377,
+            "independent": 1377
+          }
+        }
+      },
+      "24": {
+        "2": {
+          "paired": 728,
+          "reuse": 696,
+          "independent": 0,
+          "medianRange": [
+            5.3669550808666066e-8,
+            7.850652869482944e-8
+          ],
+          "positivity": {
+            "paired": 1343,
+            "reuse": 1343,
+            "independent": 0
+          }
+        },
+        "4": {
+          "paired": 1334,
+          "reuse": 1334,
+          "independent": 161,
+          "medianRange": [
+            6.46330626472374e-8,
+            1.018069131559189e-7
+          ],
+          "positivity": {
+            "paired": 1377,
+            "reuse": 1377,
+            "independent": 490
+          }
+        },
+        "6": {
+          "paired": 1377,
+          "reuse": 1377,
+          "independent": 931,
+          "medianRange": [
+            6.366749170799384e-8,
+            1.0481162413235996e-7
+          ],
+          "positivity": {
+            "paired": 1377,
+            "reuse": 1377,
+            "independent": 1211
+          }
+        },
+        "9": {
+          "paired": 1377,
+          "reuse": 1377,
+          "independent": 1316,
+          "medianRange": [
+            6.724441415210344e-8,
+            1.2520099273824362e-7
+          ],
+          "positivity": {
+            "paired": 1377,
+            "reuse": 1377,
+            "independent": 1359
+          }
+        },
+        "12": {
+          "paired": 1377,
+          "reuse": 1377,
+          "independent": 1371,
+          "medianRange": [
+            8.306069703557822e-8,
+            1.577703629977207e-7
+          ],
+          "positivity": {
+            "paired": 1377,
+            "reuse": 1377,
+            "independent": 1377
+          }
+        }
+      },
+      "53": {
+        "2": {
+          "paired": 706,
+          "reuse": 672,
+          "independent": 0,
+          "medianRange": [
+            1.0292066033920664e-16,
+            1.4096023653266603e-16
+          ],
+          "positivity": {
+            "paired": 1340,
+            "reuse": 1336,
+            "independent": 0
+          }
+        },
+        "4": {
+          "paired": 1327,
+          "reuse": 1327,
+          "independent": 0,
+          "medianRange": [
+            1.07847350108169e-16,
+            2.0257672440966073e-16
+          ],
+          "positivity": {
+            "paired": 1377,
+            "reuse": 1377,
+            "independent": 0
+          }
+        },
+        "6": {
+          "paired": 1377,
+          "reuse": 1377,
+          "independent": 0,
+          "medianRange": [
+            1.4006262174713563e-16,
+            2.148222323068929e-16
+          ],
+          "positivity": {
+            "paired": 1377,
+            "reuse": 1377,
+            "independent": 32
+          }
+        },
+        "9": {
+          "paired": 1377,
+          "reuse": 1377,
+          "independent": 551,
+          "medianRange": [
+            1.915451341177582e-16,
+            2.899854948017453e-16
+          ],
+          "positivity": {
+            "paired": 1377,
+            "reuse": 1377,
+            "independent": 848
+          }
+        },
+        "12": {
+          "paired": 1377,
+          "reuse": 1377,
+          "independent": 1137,
+          "medianRange": [
+            1.9203436645866933e-16,
+            3.0549716724374105e-16
+          ],
+          "positivity": {
+            "paired": 1377,
+            "reuse": 1377,
+            "independent": 1278
+          }
+        }
+      },
+      "113": {
+        "2": {
+          "paired": 707,
+          "reuse": 675,
+          "independent": 0,
+          "medianRange": [
+            9.177933794258964e-35,
+            1.2131845380733353e-34
+          ],
+          "positivity": {
+            "paired": 1336,
+            "reuse": 1336,
+            "independent": 0
+          }
+        },
+        "4": {
+          "paired": 1331,
+          "reuse": 1328,
+          "independent": 0,
+          "medianRange": [
+            9.725389094972067e-35,
+            1.8273489540365162e-34
+          ],
+          "positivity": {
+            "paired": 1377,
+            "reuse": 1377,
+            "independent": 0
+          }
+        },
+        "6": {
+          "paired": 1377,
+          "reuse": 1377,
+          "independent": 0,
+          "medianRange": [
+            1.2496916938880146e-34,
+            1.8015538957246605e-34
+          ],
+          "positivity": {
+            "paired": 1377,
+            "reuse": 1377,
+            "independent": 0
+          }
+        },
+        "9": {
+          "paired": 1377,
+          "reuse": 1377,
+          "independent": 36,
+          "medianRange": [
+            1.1863900354497008e-34,
+            2.154259477767579e-34
+          ],
+          "positivity": {
+            "paired": 1377,
+            "reuse": 1377,
+            "independent": 36
+          }
+        },
+        "12": {
+          "paired": 1377,
+          "reuse": 1377,
+          "independent": 37,
+          "medianRange": [
+            1.4925567548355303e-34,
+            2.5285239092700865e-34
+          ],
+          "positivity": {
+            "paired": 1377,
+            "reuse": 1377,
+            "independent": 39
+          }
+        }
+      }
+    },
+    "rawSizes": [
+      [
+        "gle-exponential-memory",
+        3483551,
+        871234,
+        "778db6a062e00c5caad4219c4a9886a87d6c2d363330b876abe7fb202bcba4f5"
+      ],
+      [
+        "periodic-ionic-electrodiffusion",
+        3506096,
+        869123,
+        "ba728f42338e5bcaef0d1fef4930488e60e8faffa5ca4979ac001e6b4da8fc38"
+      ],
+      [
+        "nonlocal-aggregation-gradient",
+        3555235,
+        820491,
+        "6da4b9c1b687a024a0a93e9a2ffaf1bb57ba92675696fe936465fedc345731cb"
+      ]
+    ]
+  },
+  "verifyRawSHA256": "e73de441d3f0a3efb7e57e23766610d57e2b68ef0c457a8368b0abd5b98771a8",
+  "explicitRationalCertificates": 126,
+  "implicitBranchEndpointChecks": 18,
+  "analyticExponentialChecks": 72,
+  "environment": {
+    "python": "3.12.16",
+    "arbBits": 448,
+    "gmpy2": "2.3.2",
+    "pythonFlint": "0.9.0"
+  }
+}

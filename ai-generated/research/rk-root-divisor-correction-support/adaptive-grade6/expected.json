@@ -1,0 +1,199 @@
+{
+  "status": "PASS",
+  "grade6Cases": 12,
+  "grade6RawCoordinates": 492,
+  "auxiliaryExactChecks": 198,
+  "grade6Witnesses": [
+    {
+      "abc": [
+        "2",
+        "1",
+        "3"
+      ],
+      "rank": 2,
+      "support": 8,
+      "auxiliary": 1,
+      "quadraticMoment": "1/3400",
+      "radicand": "8500",
+      "minorNodes": [
+        "-4",
+        "-3",
+        "-2",
+        "-1"
+      ]
+    },
+    {
+      "abc": [
+        "-2",
+        "1",
+        "-3"
+      ],
+      "rank": 2,
+      "support": 8,
+      "auxiliary": 1,
+      "quadraticMoment": "-1/3400",
+      "radicand": "8500",
+      "minorNodes": [
+        "-4",
+        "-3",
+        "-2",
+        "-1"
+      ]
+    },
+    {
+      "abc": [
+        "2",
+        "3",
+        "1"
+      ],
+      "rank": 2,
+      "support": 8,
+      "auxiliary": 0,
+      "quadraticMoment": "-1/3400",
+      "radicand": "11900",
+      "minorNodes": [
+        "-4",
+        "-3",
+        "-2",
+        "-1"
+      ]
+    },
+    {
+      "abc": [
+        "-2",
+        "3",
+        "-1"
+      ],
+      "rank": 2,
+      "support": 8,
+      "auxiliary": 0,
+      "quadraticMoment": "1/3400",
+      "radicand": "11900",
+      "minorNodes": [
+        "-4",
+        "-3",
+        "-2",
+        "-1"
+      ]
+    },
+    {
+      "abc": [
+        "1",
+        "0",
+        "1"
+      ],
+      "rank": 2,
+      "support": 8,
+      "auxiliary": 1,
+      "quadraticMoment": "1/1700",
+      "radicand": "1700",
+      "minorNodes": [
+        "-4",
+        "-3",
+        "-2",
+        "-1"
+      ]
+    },
+    {
+      "abc": [
+        "1",
+        "0",
+        "-1"
+      ],
+      "rank": 2,
+      "support": 8,
+      "auxiliary": 0,
+      "quadraticMoment": "-1/1700",
+      "radicand": "1700",
+      "minorNodes": [
+        "-4",
+        "-3",
+        "-2",
+        "-1"
+      ]
+    },
+    {
+      "abc": [
+        "2",
+        "3",
+        "9/2"
+      ],
+      "rank": 2,
+      "support": 8,
+      "auxiliary": 2,
+      "quadraticMoment": "0",
+      "radicand": null,
+      "minorNodes": [
+        "-4",
+        "-3",
+        "-2",
+        "-1"
+      ]
+    },
+    {
+      "abc": [
+        "-3",
+        "2",
+        "-4/3"
+      ],
+      "rank": 2,
+      "support": 8,
+      "auxiliary": 2,
+      "quadraticMoment": "0",
+      "radicand": null,
+      "minorNodes": [
+        "-4",
+        "-3",
+        "-2",
+        "-1"
+      ]
+    },
+    {
+      "abc": [
+        "1",
+        "0",
+        "0"
+      ],
+      "rank": 2,
+      "support": 8,
+      "auxiliary": 2,
+      "quadraticMoment": "0",
+      "radicand": null,
+      "minorNodes": [
+        "-4",
+        "-3",
+        "-2",
+        "-1"
+      ]
+    },
+    {
+      "abc": [
+        "2",
+        "3",
+        "9/2"
+      ],
+      "rank": 1,
+      "support": 6
+    },
+    {
+      "abc": [
+        "-3",
+        "2",
+        "-4/3"
+      ],
+      "rank": 1,
+      "support": 6
+    },
+    {
+      "abc": [
+        "1",
+        "0",
+        "0"
+      ],
+      "rank": 1,
+      "support": 6
+    }
+  ],
+  "grade5SingularCases": 3,
+  "grade5RawCoordinates": 63
+}

@@ -1,0 +1,122 @@
+{
+  "status": "PASS",
+  "repairs": 40,
+  "quadraticClockBranch": 12,
+  "zeroKCorrections": 4,
+  "nonunitKCongruences": 20,
+  "exactNominalUnitClock": 24,
+  "oldZeroActivations": 36,
+  "maxDenominatorBits": 278,
+  "cases": [
+    {
+      "name": "serial-unit-x",
+      "radix": "6",
+      "sameUnitClock": true,
+      "maxProductResiduePeriod": 1,
+      "maxDenominatorBits": 147,
+      "finalOldErrorSize": {
+        "errorNumeratorBits": 122,
+        "errorDenominatorBits": 147
+      }
+    },
+    {
+      "name": "serial-unit-x-base12",
+      "radix": "12",
+      "sameUnitClock": true,
+      "maxProductResiduePeriod": 4,
+      "maxDenominatorBits": 226,
+      "finalOldErrorSize": {
+        "errorNumeratorBits": 187,
+        "errorDenominatorBits": 218
+      }
+    },
+    {
+      "name": "serial-unit-x-base30",
+      "radix": "30",
+      "sameUnitClock": true,
+      "maxProductResiduePeriod": 1,
+      "maxDenominatorBits": 278,
+      "finalOldErrorSize": {
+        "errorNumeratorBits": 233,
+        "errorDenominatorBits": 276
+      }
+    },
+    {
+      "name": "serial-nonunit-x",
+      "radix": "6",
+      "sameUnitClock": false,
+      "maxProductResiduePeriod": 1,
+      "maxDenominatorBits": 136,
+      "finalOldErrorSize": {
+        "errorNumeratorBits": 131,
+        "errorDenominatorBits": 136
+      }
+    },
+    {
+      "name": "middle-zero",
+      "radix": "6",
+      "sameUnitClock": false,
+      "maxProductResiduePeriod": 1,
+      "maxDenominatorBits": 137,
+      "finalOldErrorSize": {
+        "errorNumeratorBits": 134,
+        "errorDenominatorBits": 139
+      }
+    },
+    {
+      "name": "middle-zero-negative-clock",
+      "radix": "6",
+      "sameUnitClock": true,
+      "maxProductResiduePeriod": 2,
+      "maxDenominatorBits": 149,
+      "finalOldErrorSize": {
+        "errorNumeratorBits": 126,
+        "errorDenominatorBits": 149
+      }
+    },
+    {
+      "name": "first-zero-third-clock",
+      "radix": "6",
+      "sameUnitClock": false,
+      "maxProductResiduePeriod": 12,
+      "maxDenominatorBits": 159,
+      "finalOldErrorSize": {
+        "errorNumeratorBits": 151,
+        "errorDenominatorBits": 153
+      }
+    },
+    {
+      "name": "repeated-clock",
+      "radix": "6",
+      "sameUnitClock": false,
+      "maxProductResiduePeriod": 12,
+      "maxDenominatorBits": 156,
+      "finalOldErrorSize": {
+        "errorNumeratorBits": 5,
+        "errorDenominatorBits": 10
+      }
+    },
+    {
+      "name": "zero-K-tweak",
+      "radix": "6",
+      "sameUnitClock": true,
+      "maxProductResiduePeriod": 1,
+      "maxDenominatorBits": 166,
+      "finalOldErrorSize": {
+        "errorNumeratorBits": 143,
+        "errorDenominatorBits": 166
+      }
+    },
+    {
+      "name": "disjoint-mixture",
+      "radix": "6",
+      "sameUnitClock": true,
+      "maxProductResiduePeriod": 1,
+      "maxDenominatorBits": 144,
+      "finalOldErrorSize": {
+        "errorNumeratorBits": 123,
+        "errorDenominatorBits": 144
+      }
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+host3 then9/10: all40 tail residues; pooled degree6, saturated stage degree1, all gcds1; leaders781,601
+host6/7 then9/10: all20 fixed pairs; observed stage norm184, capped pooled norm86, saturated30; all gcds1
+leader products69,621,298; fixed g leader/derivative at T=P roots538,126

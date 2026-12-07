@@ -1,0 +1,18 @@
+{
+  "gzipBytes": 19253,
+  "inputSHA256": {
+    "erk-accuracy-canonical-conditioning-empirical/conditioning-scores.json.gz": "47db5e24947d397ed28922aa2558cc5f9db1537ed4528d5259ac7d1f77da9398",
+    "erk-accuracy-fixed-rhs-work/design.json": "d84048d811825b5fcffe2849d4d48e98a40394f63c13658b3dd1e26148398d74",
+    "erk-accuracy-fixed-rhs-work/observations.json.gz": "40674fe691c87cc37d70e9a451215cb3b560d85f57f8823ebce2047bdefc7e7f",
+    "erk-accuracy-fixed-rhs-work/scores.json": "c0ed84717dff8670cdc0937849004229d9dcd2ab748b6229207f8613940cb74c",
+    "erk-accuracy-geometric-continuum-holdout/models.json": "f1a5a4f9485672db1be68d39692555f0518e00f0b8deccc88a212f181e3f1a53",
+    "erk-accuracy-ieee-hardware-roundoff/models.json": "d6d2d4332988dc07292e5fbe134402d59b9542f2526f51baa7230e55cc49c68f",
+    "erk-accuracy-memory-electrodiffusion-holdout/format-tables.json.gz": "c2c0cb91e36f9a814f4cb00d159966ac7cb3cbf3092cde9622554b3ca48903df",
+    "erk-accuracy-memory-electrodiffusion-holdout/methods.json": "55438505fd3d2472cead9a3beff56344318d48ca6911ac49f15a7a132efd9829",
+    "erk-accuracy-scorecard-revalidation/revalidate.py": "40d8e1089ec61c50a73ee0ad18dac180312a6247d1e829fed09f7a6c4c656451",
+    "erk-accuracy-three-grade-residual-validation/validate.py": "cd10bee121ab23a96e51aeb483a3bc3ca1e86850193b2c76566198606157af72",
+    "erk-accuracy-tree-conditioning-empirical/cq-scores.json.gz": "5eeb3dc4029971d483d83750fccc49d541babaa69714467552034d7e4fcc09d4"
+  },
+  "rawBytes": 84165,
+  "rawSHA256": "a6a0cc83e6af76dccbaeae37b3b790602119d572fabaf0591e43d6ca403922f2"
+}

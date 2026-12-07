@@ -1,0 +1,29 @@
+{
+  "rawSHA256": "c0d73ec8637b1472614f6e916276a2224f6031f7b74c0cce6166c8527bc8534b",
+  "rawBytes": 364422,
+  "gzipBytes": 87537,
+  "inputSHA256": {
+    "erk-accuracy-canonical-conditioning-empirical/conditioning-scores.json.gz": "47db5e24947d397ed28922aa2558cc5f9db1537ed4528d5259ac7d1f77da9398",
+    "erk-accuracy-external-exact-high-orders/design.json": "6f9047ad66328a78db1cb0d5c25416b1ce0b0fc0a8125ccc0873c086e990ead8",
+    "erk-accuracy-external-exact-high-orders/observations.json.gz": "a28b3fa993b491a44f967737c788fbe5e9fd020d4baa0f6ce1cd3bee7460fa19",
+    "erk-accuracy-geometric-continuum-holdout/models.json": "f1a5a4f9485672db1be68d39692555f0518e00f0b8deccc88a212f181e3f1a53",
+    "erk-accuracy-geometric-continuum-holdout/observations.json.gz": "137417a9ffe8cb807930ce2f6cd7e593c36ae30070d76ecbc3afe71243e1ce6a",
+    "erk-accuracy-geometric-continuum-holdout/references.json.gz": "4acf8d66f19868dcbf920cc2e3283e8df528832794fcd1423fa8194bb788d94f",
+    "erk-accuracy-high-dimensional-holdout/catalog.json": "524a17b4fd40aaf4ee96bc67860cb4877b44ccfb3d2a007c71cf6c602001dc2f",
+    "erk-accuracy-high-dimensional-holdout/local-observations.json.gz": "1ac6aa839e1c22cb7c24066483f61184e43df431edf21093c51488f567afc9cd",
+    "erk-accuracy-memory-electrodiffusion-holdout/catalog.json": "873722c90afa4b1dad4a6dddb56bfae1f6c003485ec3414aa432b2a687729f18",
+    "erk-accuracy-memory-electrodiffusion-holdout/format-tables.json.gz": "c2c0cb91e36f9a814f4cb00d159966ac7cb3cbf3092cde9622554b3ca48903df",
+    "erk-accuracy-memory-electrodiffusion-holdout/local-observations.json.gz": "d8175cc6ddcbfdf681670d021557f3fc0c03cf1b21cdd0922fd95a4191c8f581",
+    "erk-accuracy-memory-electrodiffusion-holdout/methods.json": "55438505fd3d2472cead9a3beff56344318d48ca6911ac49f15a7a132efd9829",
+    "erk-accuracy-scorecard-revalidation/expected.json": "ec2cc9b53aa1cc2b8efec355d6b4f27fa77edfe22749202fe6742135b6db9c65",
+    "erk-accuracy-scorecard-revalidation/revalidate.py": "40d8e1089ec61c50a73ee0ad18dac180312a6247d1e829fed09f7a6c4c656451",
+    "erk-accuracy-tree-conditioning-empirical/cq-scores.json.gz": "5eeb3dc4029971d483d83750fccc49d541babaa69714467552034d7e4fcc09d4"
+  },
+  "coverage": {
+    "exactAliasRowsExcluded": 180,
+    "native113MemoryCells": 2295,
+    "nativeCommonCells": 18765,
+    "oracleCommonGeometricCells": 10800,
+    "outOfCatalogRowsExcluded": 11280
+  }
+}

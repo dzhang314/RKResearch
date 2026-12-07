@@ -46,3 +46,6 @@ for p in range(1,1001):
     if p>=5:
         assert 3+closed(p)+refined_jump((p-1)//2+1)<=further(p)
 print('closed-sum identity verified for p=1..1000')
+for p in range(141,256):
+    assert 25*(3+closed(p))**2>=p**3
+print('finite 1/5 bound verified for p=141..255; analytical tail from 256')

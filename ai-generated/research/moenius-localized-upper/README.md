@@ -78,6 +78,32 @@ the same widths and asymptotic costs as Moenius's construction.
 This yields the claimed leading upper constant 4/3 in S_p.
 The finite exceptional orders p<256 can be covered by ordinary
 Euler extrapolation with subdivisions 1,…,p, whose denominators
-also lie in S_p. No uniform estimate with the improved finite
-constant 5/3 over S_p is claimed here without separately checking
-the finite schedules' site and integration bounds.
+also lie in S_p. The following section verifies the finite schedules as well.
+
+## Uniform finite constant 5/3 over S_p
+
+The same localization applies to the improved finite count in the
+companion upper-refinement note, for every order. Write m for the
+target order of a single primal or adjoint lift, so m≤floor(p/2).
+The total word width W=m−k−1 is at most m. At most two local blocks
+are joined, each with a=max(1,floor(sqrt(floor(m/2)))) anchors in
+the finite recurrence. Their disjoint site pools need at most
+4a+W−2 points. For m≥2, 4a≤m+2 since 2a²≤m and
+2a²+2−4a=2(a−1)²≥0. Hence at most m+W≤2m≤p sites
+are needed. A width-one lift uses only forcing interpolation.
+
+For the analytic schedule from 3j² toward 3(j+1)² (j≥3), use the
+partial final lift rather than extend beyond the half-order target.
+Take at most two widths whose sum W≤6j+2 and a=j+1 anchors.
+The site count is at most 4a+W−2≤10j+4≤6j²≤2m≤p.
+The partial count is bounded by the full-lift count since the cost
+is nondecreasing in its positive widths and target degree. For all
+these blocks, factorials, digit indices, and anchor integration
+denominators are at most N+w≤m+W≤2m≤p. The same p-node grid
+and final truncated endpoint functional apply.
+
+Thus the exact same 5/3 finite bound is valid over S_p for all p,
+and hence over every nonzero commutative unital ring where p! is a unit.
+For p=1 the explicit Euler tableau needs no divisions.
+The tall tree condition proves that the unit hypothesis is necessary
+for *any* order-p tableau, regardless of sparsity.

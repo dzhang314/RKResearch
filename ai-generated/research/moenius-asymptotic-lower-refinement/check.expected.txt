@@ -18,3 +18,4 @@ further finite refinements
 1000 6988
 10000 230828
 closed-sum identity verified for p=1..1000
+finite 1/5 bound verified for p=141..255; analytical tail from 256

@@ -163,3 +163,21 @@ further finite refinement, for a simple closed lower bound
     s ≥ 3+S(p)+G(floor((p−1)/2)+1).
 
 This gives exactly 858 at p=256. The asymptotic coefficient is unchanged.
+
+### A convenient finite constant
+
+The simpler bound L(p)=3+S(p), valid for p≥5, gives s≥p^(3/2)/5
+for every p≥141. To verify the infinite tail, let
+x=sqrt((p+2)/8) and delta=M+1/2−x, so |delta|≤1/2. Expanding
+the closed form gives
+
+    S=16x³/3−4x²+2x/3−8x delta²+(2/3)delta(1−4delta²).
+
+Thus S≥16x³/3−4x²−4x/3−1/3, and for p≥5,
+
+    3+S ≥ (sqrt(2)/6)p^(3/2) − p/2 − sqrt(p)/2.
+
+For p≥256, the coefficient after division by p^(3/2) is at least
+sqrt(2)/6−1/32−1/512>1/5. The finite range 141≤p≤255
+is checked by 25L(p)²≥p³. This replaces the paper's original
+finite coefficient 1/24 by 1/5, at an earlier threshold.

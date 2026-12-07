@@ -1,0 +1,40 @@
+{
+  "rawSHA256": "3226d449e71557bb39e9fad67d2a2db1b6145db8c0339d907623f8f849d0919c",
+  "rawBytes": 1403601,
+  "compressedBytes": 242415,
+  "inputSHA256": {
+    "erk-accuracy-canonical-conditioning-empirical/conditioning-scores.json.gz": "47db5e24947d397ed28922aa2558cc5f9db1537ed4528d5259ac7d1f77da9398",
+    "erk-accuracy-external-exact-high-orders/design.json": "6f9047ad66328a78db1cb0d5c25416b1ce0b0fc0a8125ccc0873c086e990ead8",
+    "erk-accuracy-external-exact-high-orders/observations.json.gz": "a28b3fa993b491a44f967737c788fbe5e9fd020d4baa0f6ce1cd3bee7460fa19",
+    "erk-accuracy-geometric-continuum-holdout/models.json": "f1a5a4f9485672db1be68d39692555f0518e00f0b8deccc88a212f181e3f1a53",
+    "erk-accuracy-geometric-continuum-holdout/observations.json.gz": "137417a9ffe8cb807930ce2f6cd7e593c36ae30070d76ecbc3afe71243e1ce6a",
+    "erk-accuracy-geometric-continuum-holdout/references.json.gz": "4acf8d66f19868dcbf920cc2e3283e8df528832794fcd1423fa8194bb788d94f",
+    "erk-accuracy-high-dimensional-holdout/catalog.json": "524a17b4fd40aaf4ee96bc67860cb4877b44ccfb3d2a007c71cf6c602001dc2f",
+    "erk-accuracy-high-dimensional-holdout/local-observations.json.gz": "1ac6aa839e1c22cb7c24066483f61184e43df431edf21093c51488f567afc9cd",
+    "erk-accuracy-measures-application-atlas/aggregates.json.gz": "dd17328b9c63a35b2bfa31e3464da08a8bce68ea6fc9949f580e9c40191d830b",
+    "erk-accuracy-measures-application-atlas/catalog.json": "1b7c1d6c4ea9da486ea019ee68e485fc0dcdb665e7b495c3132a8f7ff17c1fc4",
+    "erk-accuracy-measures-earth-applications/earth-aggregates.json.gz": "7337b17350f4347422bf168bc06e45a1c81b3489dbab84144fa6e9fd53d24460",
+    "erk-accuracy-measures-earth-applications/earth_atlas.py": "45f3943f931c7585854a243bc47718cc923182bd3d0ccb272ecf4efa3e49dc76",
+    "erk-accuracy-measures-earth-applications/roundoff-distributions.json.gz": "2e27023162ffbe9a6dced8b03be78fd03dbb3e6ebca6dc7248c95e8bc89c4a26",
+    "erk-accuracy-measures-earth-applications/roundoff-gap-distributions.json.gz": "09022402bb39eb267a3b8c78fe4cc4522f621ee60cfbd975d12ceeb45de369b9",
+    "erk-accuracy-measures-earth-applications/spatial-aggregates.json.gz": "fa3be9b1c2497cd5e0fbc5871a6d35f62d328bcb8e5338790348f0ee715000db",
+    "erk-accuracy-measures-earth-applications/spatial_atmosphere.py": "39f2cc06727e0febe6607c9679e0c595b968a38cb3be2a2eb070ee1a73cc12ee",
+    "erk-accuracy-measures-structure-census/earth-manifest.json.gz": "d05db724c3ab08a46e561f06cd9ebf73ac479e880c812a96d74bfad90fe7f157",
+    "erk-accuracy-memory-electrodiffusion-holdout/catalog.json": "873722c90afa4b1dad4a6dddb56bfae1f6c003485ec3414aa432b2a687729f18",
+    "erk-accuracy-memory-electrodiffusion-holdout/format-tables.json.gz": "c2c0cb91e36f9a814f4cb00d159966ac7cb3cbf3092cde9622554b3ca48903df",
+    "erk-accuracy-memory-electrodiffusion-holdout/local-observations.json.gz": "d8175cc6ddcbfdf681670d021557f3fc0c03cf1b21cdd0922fd95a4191c8f581",
+    "erk-accuracy-memory-electrodiffusion-holdout/methods.json": "55438505fd3d2472cead9a3beff56344318d48ca6911ac49f15a7a132efd9829",
+    "erk-accuracy-scorecard-revalidation/expected.json": "ec2cc9b53aa1cc2b8efec355d6b4f27fa77edfe22749202fe6742135b6db9c65",
+    "erk-accuracy-scorecard-revalidation/revalidate.py": "40d8e1089ec61c50a73ee0ad18dac180312a6247d1e829fed09f7a6c4c656451",
+    "erk-accuracy-tree-conditioning-empirical/cq-scores.json.gz": "5eeb3dc4029971d483d83750fccc49d541babaa69714467552034d7e4fcc09d4"
+  },
+  "exactProfileChecks": 153,
+  "leadingGradeCounts": {
+    "1": 137,
+    "2": 13,
+    "3": 3
+  },
+  "rationalIntendedCount": 30,
+  "oppositeSignNearZero": 61,
+  "negativeStableStepReversals": 9
+}

@@ -1,0 +1,5 @@
+module
+
+import RKCert.ReviewedNative.SDIRK8ReciprocalMomentHalfCenterClockDeck
+
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Moment.half_center_clock_deck

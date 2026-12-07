@@ -1,0 +1,6 @@
+module
+
+import RKCert.ReviewedNative.SDIRK8ReciprocalMomentHalfLinearClocks
+
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Moment.half_linear_cofactor_data
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Moment.half_linear_fourth_clocks

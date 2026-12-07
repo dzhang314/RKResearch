@@ -1,0 +1,7 @@
+module
+
+import RKCert.ReviewedNative.SDIRK8ReciprocalMomentHalfLinearPencil
+
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Moment.half_linear_inverse_data
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Moment.realized_scale_left_second
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Moment.half_linear_integral_pencil

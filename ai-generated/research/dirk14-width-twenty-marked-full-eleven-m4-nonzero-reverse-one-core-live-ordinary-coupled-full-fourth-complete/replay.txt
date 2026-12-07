@@ -1,0 +1,5 @@
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-one-core-live-visible-full-fourth-exclusion 4
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-one-core-live-invisible-ordinary-affine-fourth-complete 4
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-one-core-live-invisible-ordinary-full-fourth-moving-exclusion 5
+dirk14-m4-rank-three-one-core-high-head-exclusion 5
+Verified 4 direct mathematical endpoint manifests and all entries.

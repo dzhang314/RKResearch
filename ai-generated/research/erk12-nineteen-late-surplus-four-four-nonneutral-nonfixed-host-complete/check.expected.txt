@@ -1,0 +1,2 @@
+mod283 proper reflected roots: (69, 106, 142, 178, 215)
+ordered complementary cases: 20 ; fixed guard product: 238 ; quotient determinant norm product: 259

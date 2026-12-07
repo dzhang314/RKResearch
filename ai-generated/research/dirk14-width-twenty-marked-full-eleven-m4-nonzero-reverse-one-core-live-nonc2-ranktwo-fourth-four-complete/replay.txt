@@ -1,0 +1,6 @@
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-one-core-live-profile-dispatch 4
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-one-core-live-rankone-fourth-exclusion 5
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-one-core-live-visible-full-fourth-exclusion 4
+Verified 3 direct mathematical endpoint manifests and all entries.
+186 fixed weighted-degree-six primitive pairs, product 37548 modulo 40849.
+Degree-two arbitrary-pencil exact gcd one; degree-three rational Groebner basis [1].

@@ -1,0 +1,2 @@
+mod797 all20 ordered fixed pairs: 9 split tails, 11 irreducible quadratic tails; fixed guards703,525,256,188
+norm degrees84,26,232; raw/saturated first and saturated second leader products294,784,41; all20 gcds1

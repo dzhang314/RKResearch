@@ -1,0 +1,3 @@
+mod797 all20 fixed pairs: three conforming model determinant product643; p(s), stationarity denominator, tail, Lambda products703,414,188,256
+duplicate7/6 all80 quadratic residue pairs over F797²: g leader517, g/tail discriminants100,515; guards780
+tenth resultant norm product6; eleventh linear coefficient norm product372; pool product307

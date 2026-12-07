@@ -1,0 +1,9 @@
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-one-core-live-profile-dispatch 4
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-one-core-live-nonc2-ranktwo-fourth-four-complete 5
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-one-core-live-ordinary-coupled-full-fourth-complete 4
+Verified 3 direct mathematical endpoint manifests and all entries.
+cleared regular degrees [(24, 6), (25, 6), (26, 6)]
+regular resultant degrees [294, 300]
+unguarded common factors [(21, 4)]
+factor degree 21 common q gcd degree 2
+singular compatibility degree 21 resultant degrees [90, 80] gcd one

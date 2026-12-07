@@ -1,0 +1,7 @@
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-ingress 4
+dirk14-width-twenty-marked-full-eleven-m4-corefree-nonc2-live-rank-dispatch 4
+dirk14-width-twenty-marked-full-eleven-m4-corefree-nonc2-zero-complete 4
+dirk14-width-twenty-marked-full-eleven-m3-corefree-zero-pool-complete 5
+dirk14-width-twenty-marked-live-q-label-cap 7
+dirk14-width-twenty-marked-full-eleven-m3-corefree-nonc2-complete 4
+Verified 6 direct mathematical endpoint manifests and all entries.

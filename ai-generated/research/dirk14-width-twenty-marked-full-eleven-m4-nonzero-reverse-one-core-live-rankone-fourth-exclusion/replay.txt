@@ -1,0 +1,5 @@
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-one-core-live-profile-dispatch 4
+Verified 1 direct mathematical endpoint manifests and all entries.
+Split prime and all six simple proper roots verified.
+558 fixed-fit primitive pairs: no simultaneous zeros; one fallback, product 151 modulo 1361.
+132 degree-two Gram determinants: product 873 modulo 1361.

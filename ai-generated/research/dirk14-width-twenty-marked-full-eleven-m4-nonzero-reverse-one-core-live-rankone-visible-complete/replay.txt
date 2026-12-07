@@ -1,0 +1,4 @@
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-one-core-live-profile-dispatch 4
+Verified 1 direct mathematical endpoint manifests and all entries.
+Split prime, six distinct roots, and 30 ordered quartic primitive values verified.
+Product of J[xP](a) residues: 1033 modulo 1361.

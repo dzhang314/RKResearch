@@ -1,0 +1,80 @@
+{
+  "environment": {
+    "python": "3.12.16",
+    "gmpy2": "2.3.2",
+    "MPFR": "4.2.2",
+    "sympy": "1.14.0"
+  },
+  "tiny": {
+    "detail_sha256": "0b391dda19ceb71b24c8220115232f254b41c60ee2a40be54137288497008e80",
+    "paths": 48,
+    "steps": 480,
+    "standalone_fused_column": 192
+  },
+  "blocks": {
+    "2": {
+      "receipt_sha256": "05d0182f5340c58ebcdec7669b26bab6dbf5108ac59df8134022bafba9ee1a5f",
+      "detail_sha256": "882e5a72f1c8ec667b4fb23fec273fbb5c7ab0ed65fefc378e408f7ff4933b51",
+      "paths": 384,
+      "steps": 3840,
+      "failures": 0,
+      "branch": {
+        "uncertified_paths": 0,
+        "uncertified_steps": 0
+      },
+      "predictor_failures": {},
+      "standalone_fused_column": 1536,
+      "cert1pct_qplus16": 374,
+      "cert10pct_qplus16": 384,
+      "strict_ranks_qplus16": 384
+    },
+    "4": {
+      "receipt_sha256": "8fa344fb295539622d2f4038412904f355cd749b83d31b6a1e14ca009050417d",
+      "detail_sha256": "151837e60ea707677caf5cfb2acccb628d97609d3ff542043c4135dddb759938",
+      "paths": 384,
+      "steps": 3840,
+      "failures": 0,
+      "branch": {
+        "uncertified_paths": 0,
+        "uncertified_steps": 0
+      },
+      "predictor_failures": {},
+      "standalone_fused_column": 1536,
+      "cert1pct_qplus16": 372,
+      "cert10pct_qplus16": 384,
+      "strict_ranks_qplus16": 384
+    },
+    "6": {
+      "receipt_sha256": "8f1bf6a9cc306f2819ef1b8bc8b3cdb4fcea15c736aa3633685864a00f17bb41",
+      "detail_sha256": "c1f33a30a8bce3fda7f84b147a7ee62a255bb1bf942473f38f22ee1566842d14",
+      "paths": 384,
+      "steps": 3840,
+      "failures": 0,
+      "branch": {
+        "uncertified_paths": 0,
+        "uncertified_steps": 0
+      },
+      "predictor_failures": {},
+      "standalone_fused_column": 1536,
+      "cert1pct_qplus16": 373,
+      "cert10pct_qplus16": 384,
+      "strict_ranks_qplus16": 384
+    },
+    "all": {
+      "receipt_sha256": "ea35343f2ef7e9498d938e0e6c964184efad7b71c084fbfaeb5cf1e82b79d1fa",
+      "detail_sha256": "74a6d810d723f8256badbf163eeaf833949807d575b01b8021b05ce81a0c1243",
+      "paths": 1152,
+      "steps": 11520,
+      "failures": 0,
+      "branch": {
+        "uncertified_paths": 0,
+        "uncertified_steps": 0
+      },
+      "predictor_failures": {},
+      "standalone_fused_column": 4608,
+      "cert1pct_qplus16": 1119,
+      "cert10pct_qplus16": 1152,
+      "strict_ranks_qplus16": 1152
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "tiny": {
+    "receipt_sha256": "b48f3805e0bf77ed94254ae5e67038ba43dc8395333482a2b462cd9ca6ca6419",
+    "raw_sha256": "f9f4e7817a66ac379b7453b824e046b7d2504abed97a4df03695d5d2927b88ee",
+    "paths": 48,
+    "steps": 480
+  },
+  "blocks": {
+    "2": {
+      "receipt_sha256": "1e442aea6adb78f3c0a451540f693851612dc3cf7b3e7ce299c0cdbbf9db81e5",
+      "raw_sha256": "441425ca4a2b3dcd848701769ab8da46e0bf9f537a92b44f80ec413a7ddfd313",
+      "paths": 384,
+      "steps": 3840,
+      "failures": 0,
+      "ranks": {
+        "correct": 384
+      },
+      "same_order": {
+        "correct": 128
+      },
+      "posterior_midpoint_max_upper": 8.605476192531315e-7,
+      "raw_predictor_cert1pct": 374
+    },
+    "4": {
+      "receipt_sha256": "5e3f5f01508ce643c219fcbea8439ffa638c6972a93188caf9962a4f9486cce4",
+      "raw_sha256": "46774e52aeb4c7027bdb0ed1119473448e1bfc291cc289aaa884da294ecb50d8",
+      "paths": 384,
+      "steps": 3840,
+      "failures": 0,
+      "ranks": {
+        "correct": 384
+      },
+      "same_order": {
+        "correct": 128
+      },
+      "posterior_midpoint_max_upper": 5.047804947561578e-7,
+      "raw_predictor_cert1pct": 372
+    },
+    "6": {
+      "receipt_sha256": "cc0cac6798ed3e20f894668a63a107ac98a7e60fb3df241a88311e75e81c1ee5",
+      "raw_sha256": "71a576ba4a09069aed149474bb574e3e44eb7315db322845042543bd95a2531f",
+      "paths": 384,
+      "steps": 3840,
+      "failures": 0,
+      "ranks": {
+        "correct": 384
+      },
+      "same_order": {
+        "correct": 128
+      },
+      "posterior_midpoint_max_upper": 9.216461553160427e-7,
+      "raw_predictor_cert1pct": 373
+    },
+    "all": {
+      "receipt_sha256": "fc8ecde80a88830bf750facae59522f1a39fb76433dd2db18bb4f3a1e7f99269",
+      "raw_sha256": "7f328d4852c09d6d4d7beb3716de3c9690a766b1a59a3b93e858d928f8f5a642",
+      "paths": 1152,
+      "steps": 11520,
+      "failures": 0,
+      "ranks": {
+        "correct": 1152
+      },
+      "same_order": {
+        "correct": 384
+      },
+      "posterior_midpoint_max_upper": 9.216461553160427e-7,
+      "raw_predictor_cert1pct": 1119
+    }
+  }
+}

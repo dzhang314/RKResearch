@@ -1,0 +1,17 @@
+removed-mass Gram and even principal extension: q=0..12
+Lobatto IIIA stages 2 Gram norm squared 2 midpoint bound PASS
+Lobatto IIIA stages 3 Gram norm squared 6 midpoint bound PASS
+Lobatto IIIA stages 4 Gram norm squared 12 midpoint bound PASS
+Lobatto IIIA stages 5 Gram norm squared 20 midpoint bound PASS
+Lobatto IIIA stages 6 Gram norm squared 30 midpoint bound PASS
+Lobatto IIIA stages 7 Gram norm squared 42 midpoint bound PASS
+Lobatto IIIA stages 8 Gram norm squared 56 midpoint bound PASS
+Lobatto IIIA stages 9 Gram norm squared 72 midpoint bound PASS
+Lobatto IIIA stages 10 Gram norm squared 90 midpoint bound PASS
+Lobatto IIIA stages 11 Gram norm squared 110 midpoint bound PASS
+Lobatto IIIA stages 12 Gram norm squared 132 midpoint bound PASS
+Lobatto IIIA stages 13 Gram norm squared 156 midpoint bound PASS
+paid exact tree conditions n=1..4 247 D pairings n=1..12 638 nonaccretive witnesses 10
+trapezoid Rinf -1 active norm squared 2
+TRBDF2 Rinf 0 active norm squared sqrt(2) + 2
+PASS

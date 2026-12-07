@@ -1,0 +1,1 @@
+{"endpoint_flat_jet_checks": 460, "k_values": 20, "minimum_relative_radius": "1/32", "native_exact_endpoint_steps": 1000, "scaled_problems": 100, "uniform_contraction_boxes": 200}

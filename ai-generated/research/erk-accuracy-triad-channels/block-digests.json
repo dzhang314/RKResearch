@@ -1,0 +1,162 @@
+{
+  "environment": {
+    "python": "3.12.16",
+    "gmpy2": "2.3.2",
+    "MPFR": "4.2.2",
+    "python_flint": "0.9.0",
+    "sympy": "1.14.0"
+  },
+  "tiny": {
+    "coupled-modal-beam": {
+      "summary_sha256": "f0cc77208db954c545207037639542bde7b280279167c9cd7622dac55fc2c82f",
+      "raw_sha256": "2752596a4086718e437840b60fbad64c2f7f7b20d135ce8a345ca45c852371f4",
+      "paths": 6,
+      "steps": 48,
+      "failures": 0
+    },
+    "thermistor-capacitive-feedback": {
+      "summary_sha256": "c357e29d112134302cf57ea844ebd3692ba830d3ad11df5050010a125dbdfb60",
+      "raw_sha256": "1bfb9c41baf3e62851bfea1ae2c7d59b596fdea83f0767e873fdd94af927ffd7",
+      "paths": 6,
+      "steps": 48,
+      "failures": 0
+    },
+    "all": {
+      "summary_sha256": "529dd727a23379b694ff0a3e140bb776098e2c7378450d9e6bdc0f78802b6008",
+      "raw_sha256": "f23d0050d1de6e411eb080ab01a21c3f7a76de157da9d7775cc8dc1a5d4c386d",
+      "paths": 12,
+      "steps": 96,
+      "failures": 0
+    }
+  },
+  "full": {
+    "moving-mesh-equidistribution": {
+      "summary_sha256": "cf392a555dd80062886d38d22c56499452105cf3869c549dbe84dff544bf023e",
+      "raw_sha256": "37df50b0250062d98731b639206d8ff4066df6b681b962c7ec72c6d5de40a6f0",
+      "paths": 96,
+      "steps": 1152,
+      "failures": 0
+    },
+    "periodic-ionic-electrodiffusion": {
+      "summary_sha256": "c07f8c3343280ce94936bcedbbb13761125f7b40ca39f4afb5e3b3237f75e98f",
+      "raw_sha256": "dc3945eac56c045c661e635ecaa1422983ae5642680ff2f7b78dc9faa40ce956",
+      "paths": 96,
+      "steps": 1152,
+      "failures": 0
+    },
+    "coupled-modal-beam": {
+      "summary_sha256": "3988e29d294ff8b9cd30820c9cf221bb71f9b6d3bb2554be82230039c7275fd2",
+      "raw_sha256": "42701f4d6e0bc13d30a337c8b404efcb55ce6cccd76c7e763841ab2b02c77a08",
+      "paths": 96,
+      "steps": 1152,
+      "failures": 0
+    },
+    "thermal-nosé-hoover": {
+      "summary_sha256": "67c4fb59665a08dc485beaf8846787527c571c0195037635d47eb8b5789e36a3",
+      "raw_sha256": "c8300153dd221f93557ab4d7d3fcd1b8a94a161667e4e3325e105b98fe3ccb1d",
+      "paths": 96,
+      "steps": 1152,
+      "failures": 0
+    },
+    "separate-field-dc-machine": {
+      "summary_sha256": "ec9df045114fb4fd70240f4be6a64d384096e5417431f563c666a27b2690f943",
+      "raw_sha256": "96e666846865cc1e4db09590487d736cfd09d82ff9c9324cba7b5b6a9cd0ca07",
+      "paths": 96,
+      "steps": 1152,
+      "failures": 0
+    },
+    "rosenbrock-gradient": {
+      "summary_sha256": "105a9ffa73cc2f4ff4e274110b2a0434b930f63c4b6fffa192988e9a136a8a94",
+      "raw_sha256": "60dfb85b513571b286bd90bae665d3917f8a9f5d57bad4a2f2c52340bfc58123",
+      "paths": 96,
+      "steps": 1152,
+      "failures": 0
+    },
+    "cahn-hilliard-periodic": {
+      "summary_sha256": "7b41bc715fa7217a6b0b2aa574e198ba22fb9e6f497660f9ed3154c6960c0b32",
+      "raw_sha256": "cc5304b7f4351a3416ee8a4ce88588252f4950b04c5195ff011ba62076808538",
+      "paths": 96,
+      "steps": 1152,
+      "failures": 0
+    },
+    "forced-nonlinear-thermoelastic": {
+      "summary_sha256": "3a0c691707198062b82270edcb12bb57e3bbfbd1f9f2b384f00c41868abb6bf4",
+      "raw_sha256": "669f9ff73bad5a35ef2cfa0ccd6616458e733fd6d5ee8313c5e14dd38f0a9514",
+      "paths": 48,
+      "steps": 576,
+      "failures": 0
+    },
+    "thermistor-capacitive-feedback": {
+      "summary_sha256": "242d2a62a2087baa2a691845394ac99fd5c000e9437f80f084e140b490889805",
+      "raw_sha256": "d82892778582a2936b78c8d3787a0bb51b50eaa651aa181a68d91266e04ed990",
+      "paths": 96,
+      "steps": 1152,
+      "failures": 0
+    },
+    "reversible-electrode-capacitance": {
+      "summary_sha256": "d3bf8ee5ea8841b9878e4af88d2ff47eb8ba2c82f1c96895d2a5ed62a92b8611",
+      "raw_sha256": "3b0353307df40ea4d9782d80809abf77344f7159cf5ced263dd3f79f8c0765fa",
+      "paths": 96,
+      "steps": 1152,
+      "failures": 0
+    },
+    "entropic-transport-dual-flow": {
+      "summary_sha256": "6ca1efc0215d84da80b629897072fb545ed0bac5328decfdc312e4227a7e38a7",
+      "raw_sha256": "134d7dcddf5a9adce8e7af7b6eec729aad46c50cc17aab3f0690fc9e4b9eb618",
+      "paths": 96,
+      "steps": 1152,
+      "failures": 0
+    },
+    "cart-pole": {
+      "summary_sha256": "9398c30decf06fdf3616821f3fbc794c80ef7b9794e9dcbeeb12bbad35b2c11f",
+      "raw_sha256": "a0f3c3d288d8e559f9969b1d57f214bc64419e3e6bc969520d83514b1142713b",
+      "paths": 96,
+      "steps": 1152,
+      "failures": 0
+    },
+    "point-vortex-plane": {
+      "summary_sha256": "eb0f2f0a23dbb272a4d6a709d7eb341091f7653a4f34737e29d6c5e1311b8425",
+      "raw_sha256": "214af3e97b10fcdbebeefed5dcbeeec2d34c6bed184fabf6ccb8f3b76dd7ddbc",
+      "paths": 96,
+      "steps": 1152,
+      "failures": 0
+    },
+    "rosenzweig-macarthur": {
+      "summary_sha256": "cd350a57f0396335a5509c358e3b3949e76942cd2554b302da6c1d6b993c9acb",
+      "raw_sha256": "8aaf58637600216e14e56d9c27e269f8d52a436eefc3c205faf599ce528fe49c",
+      "paths": 96,
+      "steps": 1152,
+      "failures": 0
+    },
+    "all": {
+      "summary_sha256": "cdfaab76bd98fbd51ee5de9cf2bcfbe13550ee67f81e276a2c715ad2543c9ac1",
+      "raw_sha256": "39cb114efc8840004cca187e7b91e9ab3b458079e80244700879ecb746aa3e87",
+      "paths": 1296,
+      "steps": 15552,
+      "failures": 0
+    }
+  },
+  "independent_replay": {
+    "initial_completed_block_sha_matches": [
+      "moving-mesh-equidistribution",
+      "periodic-ionic-electrodiffusion",
+      "separate-field-dc-machine",
+      "rosenbrock-gradient",
+      "cahn-hilliard-periodic",
+      "forced-nonlinear-thermoelastic",
+      "thermistor-capacitive-feedback",
+      "reversible-electrode-capacitance",
+      "entropic-transport-dual-flow"
+    ],
+    "cart_pole_standalone_sha": "9398c30decf06fdf3616821f3fbc794c80ef7b9794e9dcbeeb12bbad35b2c11f",
+    "scale_exact_replay": {
+      "coefficient_only_sharp_scaling": 255,
+      "full_exact_cancellation": 255,
+      "phase_counts": {
+        "negative": 127,
+        "positive": 128
+      },
+      "precisions": 255
+    }
+  }
+}

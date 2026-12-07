@@ -1,0 +1,196 @@
+{
+  "calibration": {
+    "analytic_primitive_point_identity": 108,
+    "removable_integral_point_identity": 48
+  },
+  "calibration_receipt_sha256": "4525dd58db389cd11c0aa46d6004f3310c0cf11a53ffca64aa4e33a9d62895ff",
+  "tiny": {
+    "receipt_sha256": "7d6b69d2442c6c297beaf5cb426b93c3de71eaac4b315429021aef44f918d5c2",
+    "raw_sha256": "129889e3fdf2034e7a4ad97b2e306220b6bf2503834bae28ebae56152b1fddd2"
+  },
+  "blocks": {
+    "flrw-exponential-scalar-fluid": {
+      "receipt_sha256": "34ae249455d1602d79d72901d1b48895ffad47ab660e06a2a52bb2bffb2e47f5",
+      "raw_sha256": "9ebd6c365a3de30fb985a8ce38d03c7db56f1325fa552d3a54d4783ae503c039",
+      "paths": 96,
+      "steps": 1152,
+      "failures": 0,
+      "paired16_ranks": {
+        "correct": 32
+      },
+      "certificate_ranks": {
+        "correct": 32
+      }
+    },
+    "thermistor-capacitive-feedback": {
+      "receipt_sha256": "454c8847b8e4a25df155c5321420bcf66f8fa00400e67432a74a9dd91b8fb709",
+      "raw_sha256": "bb19f193e5c25d51b469f2ec8a39c5a36eeb098c6c78289ec6bad9ec437acbea",
+      "paths": 96,
+      "steps": 1152,
+      "failures": 0,
+      "paired16_ranks": {
+        "correct": 32
+      },
+      "certificate_ranks": {
+        "correct": 32
+      }
+    },
+    "reversible-electrode-capacitance": {
+      "receipt_sha256": "d07a75a982fd8aad6c0aa0873ea4dd091ec79f8583c847421c1249d8606954c3",
+      "raw_sha256": "b213d370768df2a008ed482c0aec4e9c02cc01f43280a9aa924ae71e8aae6e44",
+      "paths": 96,
+      "steps": 1152,
+      "failures": 0,
+      "paired16_ranks": {
+        "correct": 32
+      },
+      "certificate_ranks": {
+        "correct": 32
+      }
+    },
+    "viscoplastic-resistance-hardening": {
+      "receipt_sha256": "0e447656895b00a1e1a2e1399dd49fcd3178b6bb20ca0868105dea26aa64f35d",
+      "raw_sha256": "597600cd58de508eb27f3fbdeb50c2c37edcfd2a49a505193d5b80f4ce892a04",
+      "paths": 96,
+      "steps": 1152,
+      "failures": 0,
+      "paired16_ranks": {
+        "correct": 32
+      },
+      "certificate_ranks": {
+        "correct": 32
+      }
+    },
+    "shallow-water-conservative": {
+      "receipt_sha256": "1b9366181f3dcf023c39b7e4cff0c063085df8152bdb6598b19ee311a0777ca4",
+      "raw_sha256": "d6ca52b8ef4baf7c7ea0e5eb25fd51ffb97895ed503dd8d26b0c2a5905087d76",
+      "paths": 96,
+      "steps": 1152,
+      "failures": 0,
+      "paired16_ranks": {
+        "correct": 32
+      },
+      "certificate_ranks": {
+        "correct": 32
+      }
+    },
+    "shallow-water-primitive": {
+      "receipt_sha256": "04580785ad3c367835aa9804e42c95a71011ba95808b5b018eb0ab76f75f4045",
+      "raw_sha256": "e6a66e4514be0ac758dc5722e05609abc4da31d955526aef1d2b93544674ff12",
+      "paths": 96,
+      "steps": 1152,
+      "failures": 0,
+      "paired16_ranks": {
+        "correct": 32
+      },
+      "certificate_ranks": {
+        "correct": 32
+      }
+    },
+    "entropic-transport-dual-flow": {
+      "receipt_sha256": "eb8be12f37a40edbae62df1c959839163300cfe531de2ee7775f2d79578e433c",
+      "raw_sha256": "cba98eb6601c9fa5eed0a531b66935b70fd3de509d63dc53ea5b38eb32116d3c",
+      "paths": 96,
+      "steps": 1152,
+      "failures": 0,
+      "paired16_ranks": {
+        "correct": 32
+      },
+      "certificate_ranks": {
+        "correct": 32
+      }
+    },
+    "cahn-hilliard-logarithmic": {
+      "receipt_sha256": "af2ce88130e2db95098572b2949f6e154476d0eda3626d501fa112cae9603ce3",
+      "raw_sha256": "5312218fdecd85d7a1d11e5a783bd4af72f00dd8878e35bc728cf2aa1a8d7a60",
+      "paths": 96,
+      "steps": 1152,
+      "failures": 0,
+      "paired16_ranks": {
+        "correct": 32
+      },
+      "certificate_ranks": {
+        "correct": 32
+      }
+    },
+    "cart-pole": {
+      "receipt_sha256": "820ab83cc7760596ac818bea2e732cd9987b3fe3f4d0ca4e434cf207a42bb0b9",
+      "raw_sha256": "f457c6082918da705c304a73e7bd47a0bae242cd894ac52e592ea6c05eccdcae",
+      "paths": 96,
+      "steps": 1152,
+      "failures": 0,
+      "paired16_ranks": {
+        "correct": 32
+      },
+      "certificate_ranks": {
+        "correct": 32
+      }
+    },
+    "point-vortex-plane": {
+      "receipt_sha256": "0f96678f2efe3a6e2369c6ef1e0bb966b77bc2f30bde927e0c18242d740512ca",
+      "raw_sha256": "094639b5797ce3fd83bd57e107a38d9bf5db2583c5e1a585c58f051ac214ba8c",
+      "paths": 96,
+      "steps": 1152,
+      "failures": 0,
+      "paired16_ranks": {
+        "correct": 32
+      },
+      "certificate_ranks": {
+        "correct": 32
+      }
+    },
+    "rosenzweig-macarthur": {
+      "receipt_sha256": "f3496f77c8408abb71064bb070405a26e7fcf988bca6eae67002e67b9d966b3a",
+      "raw_sha256": "59650b93f9f21966d0d0807f1c61622acf866a0108d6928e76acb383de625b82",
+      "paths": 96,
+      "steps": 1152,
+      "failures": 0,
+      "paired16_ranks": {
+        "correct": 32
+      },
+      "certificate_ranks": {
+        "correct": 32
+      }
+    },
+    "phase-coupled-ring": {
+      "receipt_sha256": "1829fe24154b6fb82e2082b76760d6c9f114984746858c2f688d83421d5fd1a8",
+      "raw_sha256": "7574d8a0bea0bc530940429dc493f9c6e7601e908f089a2eea25fd79dbc1da09",
+      "paths": 96,
+      "steps": 1152,
+      "failures": 0,
+      "paired16_ranks": {
+        "correct": 32
+      },
+      "certificate_ranks": {
+        "correct": 32
+      }
+    },
+    "sine-gordon-periodic": {
+      "receipt_sha256": "010748cc5fdd32ad0d6087da9b776c38fde7edf3e207a73fbe86df0f173f20a9",
+      "raw_sha256": "6b00d38b87cff729a4a5d10bef863c94244e656b0fcd14c9d860d26e04e74533",
+      "paths": 96,
+      "steps": 1152,
+      "failures": 0,
+      "paired16_ranks": {
+        "correct": 32
+      },
+      "certificate_ranks": {
+        "correct": 32
+      }
+    },
+    "all": {
+      "receipt_sha256": "ebd9e861a5411ccab85a76a2f633308ab1cf1bd722b97a8b778c020e5af5daf9",
+      "raw_sha256": "2dc176ea35753582fb9969d8afcb734cbfff5d7d1adeb4e2a85e061c41752f6d",
+      "paths": 1248,
+      "steps": 14976,
+      "failures": 0,
+      "paired16_ranks": {
+        "correct": 416
+      },
+      "certificate_ranks": {
+        "correct": 416
+      }
+    }
+  },
+  "primary_raw_sha256": "b126514766ac5dd28f985063e60ecb8dc22904c92529c09d97e147664919f34b"
+}

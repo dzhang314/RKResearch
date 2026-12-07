@@ -1,0 +1,8 @@
+Gram linear coefficient and dual block identities PASS
+invertible algebraically stable order2 witness, vector blowup 4/e PASS
+RadauIIA2 exact vector optimum squared bounds 101223721/48446200 21711/10000 PASS
+one-stage exact minimax formula PASS
+strict Gauss/right-Radau diagonal stability certificate s=1..12 PASS
+Lobatto singular root witnesses N=2..12, positive-clock rational diagonal certificates 44 extra halvings 0 PASS
+order4 Lobatto transition exact trees and 2/e vector blowup PASS
+PASS

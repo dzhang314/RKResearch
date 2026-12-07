@@ -1,0 +1,15 @@
+N 1 four even frontier points and odd Radau PASS
+N 2 four even frontier points and odd Radau PASS
+N 3 four even frontier points and odd Radau PASS
+N 4 four even frontier points and odd Radau PASS
+N 5 four even frontier points and odd Radau PASS
+N 6 four even frontier points and odd Radau PASS
+N 7 four even frontier points and odd Radau PASS
+N 8 four even frontier points and odd Radau PASS
+N 9 four even frontier points and odd Radau PASS
+N 10 four even frontier points and odd Radau PASS
+N 11 four even frontier points and odd Radau PASS
+N 12 four even frontier points and odd Radau PASS
+even tableaux 48 odd tableaux 12 mixture completions 5 nonzero-skew completions 5
+exact paid tree checks 2347 exact principal residual checks 3222
+PASS

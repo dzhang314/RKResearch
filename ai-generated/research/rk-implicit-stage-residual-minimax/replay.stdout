@@ -1,0 +1,13 @@
+Euler p 1 Rinf 0 dual norm squared 1
+midpoint p 2 Rinf -1 dual norm squared 4
+RadauIIA2 p 3 Rinf 0 dual norm squared 4
+Gauss2 p 4 Rinf 1 dual norm squared 12
+LobattoIIIC2 p 2 Rinf 0 dual norm squared 2
+SDIRK2 p 2 Rinf 0 dual norm squared sqrt(2) + 2
+paid ordinary tree conditions 19
+endpoint Gram and even extension: q=0..12
+collocation quotient exactness: both families s=1..12
+RadauIIA2: RHP poles, real-axis radius squared 1, midpoint LHP radius squared 13/4, optimal LHP radius squared 7/4
+Gauss2: real-axis radius squared 3, exact optimal LHP certificate quartic PASS
+Gauss2 illustrative decimal x, radius squared, correction: 2.678750834712244320443183 6.64221459039 0.0227830486383 1.45794557758
+PASS

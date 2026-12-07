@@ -1,0 +1,10 @@
+Euler heterogeneous radius squared 1/4
+midpoint heterogeneous radius squared 1
+RadauIIA2 heterogeneous radius squared 52/25
+Gauss2 heterogeneous radius squared 2*sqrt(3) + 5
+LobattoIIIC2 heterogeneous radius squared 1
+SDIRK2 heterogeneous radius squared sqrt(2) + 3/2
+multi-affine instances 241 symbolic small tables 6 clone sizes 2..8, singular blowup PASS
+symbolic order2 radius/strict derivative PASS
+common dissipative exact block inequalities 48 rotation equality/Jordan blowup PASS
+PASS

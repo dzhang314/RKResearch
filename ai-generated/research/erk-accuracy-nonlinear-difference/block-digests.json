@@ -1,0 +1,255 @@
+{
+  "tiny": {
+    "receipt_sha256": "31bd7b2da25d90454c4b2ed095f058fbf5ff0c289c47a5d350af899e52c2aef4",
+    "raw_sha256": "d1b427867d401b3ce6d50b6a062fb6b9071ecd7479000d69bcb136c4b45ade0f"
+  },
+  "blocks": {
+    "gle-exponential-memory": {
+      "receipt_sha256": "eb085cefec1ae60ce024deed968c3267630a3e04b0a331c2be320c7e66939ec3",
+      "raw_sha256": "a9a52d4edb4953875a4f3878e03acec946c89362a5569e0d1d5f184716ff56a6",
+      "paths": 96,
+      "steps": 1152,
+      "failures": 0,
+      "paired16_ranks": {
+        "correct": 32
+      },
+      "certificate_ranks": {
+        "correct": 32
+      }
+    },
+    "bouc-wen-positive-branch": {
+      "receipt_sha256": "ba2d3ef314b8e4d70c46bae59e8fa3afe58c178261a3d65718253421b71a081d",
+      "raw_sha256": "1a6fd5f46a71bb59aef0577be1de551ad7f699dac4a28dc2ce300dc2988e2075",
+      "paths": 96,
+      "steps": 1152,
+      "failures": 0,
+      "paired16_ranks": {
+        "correct": 32
+      },
+      "certificate_ranks": {
+        "correct": 32
+      }
+    },
+    "moving-mesh-equidistribution": {
+      "receipt_sha256": "345300f98d4094ef352d26508f51d69b4319481cefa444a9ffdeb730ff107a64",
+      "raw_sha256": "b81a2ce48b74dea9080707ad288e000a9fa57dc5d4dfc9da1c831fa5fd247f3e",
+      "paths": 96,
+      "steps": 1152,
+      "failures": 0,
+      "paired16_ranks": {
+        "correct": 32
+      },
+      "certificate_ranks": {
+        "correct": 32
+      }
+    },
+    "periodic-ionic-electrodiffusion": {
+      "receipt_sha256": "5c2ce432b86d6233d0c5e78e2723f086ae18e50e611e9213a271eae32888db10",
+      "raw_sha256": "0555ceadfa6de3b0158daa88671bc09c36b5a7469f16403f1e8c41f81a7830fa",
+      "paths": 96,
+      "steps": 1152,
+      "failures": 0,
+      "paired16_ranks": {
+        "correct": 32
+      },
+      "certificate_ranks": {
+        "correct": 32
+      }
+    },
+    "nonlocal-aggregation-gradient": {
+      "receipt_sha256": "2c7c13921a45b0628cf11806a869b8e1e487d3b612bd919cec906ed4518bae7f",
+      "raw_sha256": "0c2e813a4967462f22d4b7ab3e041fc97b1b16e4dd61e97a08bf57970df38522",
+      "paths": 96,
+      "steps": 1152,
+      "failures": 0,
+      "paired16_ranks": {
+        "correct": 32
+      },
+      "certificate_ranks": {
+        "correct": 32
+      }
+    },
+    "coupled-modal-beam": {
+      "receipt_sha256": "bfd69efda3daa3d09984474f92f7fa57d20d858b97d04526d6c4e596600f92b0",
+      "raw_sha256": "312e39f9860b1da6ad88409ef344afcfa62b55a8e1fffb4674cf2071f462f45d",
+      "paths": 96,
+      "steps": 1152,
+      "failures": 0,
+      "paired16_ranks": {
+        "correct": 32
+      },
+      "certificate_ranks": {
+        "correct": 32
+      }
+    },
+    "toda-open-four": {
+      "receipt_sha256": "a73b0ddef3c34fcd544d355f9410344116b1a22e3fa54bc29dfa4bd9d6b80264",
+      "raw_sha256": "17a3fbe48371e2ef13d2290475c578dce0d30045c44f9043cab9d46bf15becf2",
+      "paths": 96,
+      "steps": 1152,
+      "failures": 0,
+      "paired16_ranks": {
+        "correct": 32
+      },
+      "certificate_ranks": {
+        "correct": 32
+      }
+    },
+    "thermal-nosé-hoover": {
+      "receipt_sha256": "f819ab6887ef42d7756ba06c1d9c1b75012789f267c026be35f9a25e16b2f650",
+      "raw_sha256": "b085a22f36d3bd9e399d52dc06bff65104d13e2ea477493c7b6130d7860e3526",
+      "paths": 96,
+      "steps": 1152,
+      "failures": 0,
+      "paired16_ranks": {
+        "correct": 32
+      },
+      "certificate_ranks": {
+        "correct": 32
+      }
+    },
+    "separate-field-dc-machine": {
+      "receipt_sha256": "5ba1ff21f508d1ca43acd3da7b901edc66f922b460818d067e5d39f80cfd09bd",
+      "raw_sha256": "394db87a3e6d3681122045a56ecb3d067009e0e2131cd657ec32a1c9718ad9a4",
+      "paths": 96,
+      "steps": 1152,
+      "failures": 0,
+      "paired16_ranks": {
+        "correct": 32
+      },
+      "certificate_ranks": {
+        "correct": 32
+      }
+    },
+    "rosenbrock-gradient": {
+      "receipt_sha256": "ce2dbf9eceab54aceb7f05be9986f80f2cfaca82d73162ad8d775741f5d37d5d",
+      "raw_sha256": "0cb10d45f20c0f55a7b39e7821bd88f72b5546a5e6bf9052a08749ad0e75b960",
+      "paths": 96,
+      "steps": 1152,
+      "failures": 0,
+      "paired16_ranks": {
+        "correct": 32
+      },
+      "certificate_ranks": {
+        "correct": 32
+      }
+    },
+    "brockett-double-bracket": {
+      "receipt_sha256": "134818048110471c1ce9f71cb89c27499883cbaca8b378dcc0dede86278f363f",
+      "raw_sha256": "2ee0f0df9a7abca1e04b27b83827be8a2edcd4460cc29ee1b08cf6a4022edf3f",
+      "paths": 96,
+      "steps": 1152,
+      "failures": 0,
+      "paired16_ranks": {
+        "correct": 32
+      },
+      "certificate_ranks": {
+        "correct": 32
+      }
+    },
+    "capacity-competition": {
+      "receipt_sha256": "c8f846d89bfa6a041e03036213381115d2debec60a1d6ac3a037bda140a69ff4",
+      "raw_sha256": "58cd4a874c4ef4203c8b8583907ba56ff4e8eda8cba96cd00eb93714c7551f42",
+      "paths": 96,
+      "steps": 1152,
+      "failures": 0,
+      "paired16_ranks": {
+        "correct": 32
+      },
+      "certificate_ranks": {
+        "correct": 32
+      }
+    },
+    "kerr-driven-cavity": {
+      "receipt_sha256": "1da8cd0f6a66993f65f24e058bbe911d527decebc332515331367b76cadf365e",
+      "raw_sha256": "f15d64d5f2bd039439b81eceb7e15acf1fd00298a97d35b557b30e2ec01b7e6e",
+      "paths": 96,
+      "steps": 1152,
+      "failures": 0,
+      "paired16_ranks": {
+        "correct": 32
+      },
+      "certificate_ranks": {
+        "correct": 32
+      }
+    },
+    "goodwin-wage-employment": {
+      "receipt_sha256": "a0f0113219e408964d0fba67bff88c7fcbcf03e76894d67ae5a0d153c0b75637",
+      "raw_sha256": "3020b14f0f6fc46272efdf2c7f2131b46741fabb0be0cc6f8c9b3c102632e03d",
+      "paths": 96,
+      "steps": 1152,
+      "failures": 0,
+      "paired16_ranks": {
+        "correct": 32
+      },
+      "certificate_ranks": {
+        "correct": 32
+      }
+    },
+    "cahn-hilliard-periodic": {
+      "receipt_sha256": "f5b69da110cdc40fcbbc64144c2a06379939f756e27992e479b14b8a1bf0e027",
+      "raw_sha256": "c3d12448f8ce8785da84c3e1e0085940fb4033b733efd08acc200885ae944c1d",
+      "paths": 96,
+      "steps": 1152,
+      "failures": 0,
+      "paired16_ranks": {
+        "correct": 32
+      },
+      "certificate_ranks": {
+        "correct": 32
+      }
+    },
+    "cubic-nls-periodic": {
+      "receipt_sha256": "c35a33df08bdf50080dd3d9e25f31ba0e2ae2cd413f6ca36003bdeebd16a8be1",
+      "raw_sha256": "947899f2b65ad5cc03a352dbf9f3b3d0c254d8598ad5aaba53d806b6d7553d17",
+      "paths": 96,
+      "steps": 1152,
+      "failures": 0,
+      "paired16_ranks": {
+        "correct": 32
+      },
+      "certificate_ranks": {
+        "correct": 32
+      }
+    },
+    "forced-nonlinear-thermoelastic": {
+      "receipt_sha256": "0d236e0498767c7399679ae44d515f1cf023108c86d7d2118fc756ae69f72368",
+      "raw_sha256": "a22e4577825380820b5a907a9d1c44cfd9d81aafb18c3503f1fb7b99747ce97a",
+      "paths": 48,
+      "steps": 576,
+      "failures": 0,
+      "paired16_ranks": {
+        "correct": 16
+      },
+      "certificate_ranks": {
+        "correct": 16
+      }
+    },
+    "forced-vorticity-fourier-galerkin": {
+      "receipt_sha256": "54a7e021befe8edeb0b03aa64d4cf0a77cb265d05432e171db77515f8f2e2797",
+      "raw_sha256": "4e5988d606d5cb9f23cf9198cd766bd560f95e59d9dd8214cb39dbd6bb0f8e86",
+      "paths": 48,
+      "steps": 576,
+      "failures": 0,
+      "paired16_ranks": {
+        "correct": 16
+      },
+      "certificate_ranks": {
+        "correct": 16
+      }
+    },
+    "all": {
+      "receipt_sha256": "e41c0b55ba0e1072f687a1dacb7d88f7093296ac4adee3b29db9275e310040fe",
+      "raw_sha256": "8293913bc9c1014df4a496134480f500c55d16215db49f294546e49aadf36255",
+      "paths": 1632,
+      "steps": 19584,
+      "failures": 0,
+      "paired16_ranks": {
+        "correct": 544
+      },
+      "certificate_ranks": {
+        "correct": 544
+      }
+    }
+  }
+}

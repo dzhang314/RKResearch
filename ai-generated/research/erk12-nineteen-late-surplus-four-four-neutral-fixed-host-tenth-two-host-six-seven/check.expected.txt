@@ -1,0 +1,3 @@
+mod797 all20 fixed pairs; no P-root ratio2, product610; tail leaders188
+scalar degeneracy degree4/7/7 leader products701,548,548; all triple gcds1
+P resultant degree56 leader652; saturated host9/8 degrees40/38 leaders485,14; all40 gcds1

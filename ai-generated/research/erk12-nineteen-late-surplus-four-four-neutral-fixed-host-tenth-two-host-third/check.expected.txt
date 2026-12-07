@@ -1,0 +1,3 @@
+mod797 all20 fixed pairs: d,n quadratics gcd1; qv,PT,tail units
+d,n,qv,PT,tail leader products682,335,411,402,188
+guard-saturated P quartic, host8 degree7, host9 degree5: leaders653,179,109; all40 gcds1

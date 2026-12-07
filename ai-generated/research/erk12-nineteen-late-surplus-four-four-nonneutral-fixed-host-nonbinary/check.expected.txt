@@ -1,0 +1,3 @@
+mod283 proper reflected roots: (69, 106, 142, 178, 215)
+origin host cases, quadratic leader/disc, fixed guards, determinant norm: (20, 191, 133, 238, 123)
+positive fixed host cases, quadratic leader/disc, fixed guards, determinant norm: (40, 239, 279, 44, 249)

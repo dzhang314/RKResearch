@@ -1,0 +1,2 @@
+mod283 fixed proper roots: (69, 106, 142, 178, 215)
+20 ordered binary repeated inlets; residual-cubic leader product204; all gcd1

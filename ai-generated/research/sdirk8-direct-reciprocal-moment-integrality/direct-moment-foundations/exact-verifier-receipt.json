@@ -1,0 +1,211 @@
+{
+  "status": "PASS",
+  "checks": 45,
+  "readout": [
+    {
+      "name": "V(1,0,1)",
+      "data": [
+        "-1/12",
+        "1/24",
+        "1/12"
+      ]
+    },
+    {
+      "name": "V(2,0,1)",
+      "data": [
+        "-1/24",
+        "7/360",
+        "2/45"
+      ]
+    },
+    {
+      "name": "V(1,0,2)",
+      "data": [
+        "-1/24",
+        "7/360",
+        "7/180"
+      ]
+    },
+    {
+      "name": "V(1,0,3)",
+      "data": [
+        "-1/80",
+        "1/180",
+        "1/90"
+      ]
+    },
+    {
+      "name": "V(2,0,2)",
+      "data": [
+        "-7/360",
+        "1/120",
+        "7/360"
+      ]
+    },
+    {
+      "name": "V(2,0,3)",
+      "data": [
+        "-1/180",
+        "1/448",
+        "107/20160"
+      ]
+    },
+    {
+      "name": "V(1,1,2)",
+      "data": [
+        "-1/144",
+        "1/360",
+        "1/180"
+      ]
+    },
+    {
+      "name": "V(2,1,2)",
+      "data": [
+        "-1/360",
+        "1/960",
+        "7/2880"
+      ]
+    },
+    {
+      "name": "V(1,1,3)",
+      "data": [
+        "-1/360",
+        "1/960",
+        "1/480"
+      ]
+    },
+    {
+      "name": "V(2,1,3)",
+      "data": [
+        "-1/960",
+        "11/30240",
+        "13/15120"
+      ]
+    },
+    {
+      "name": "V(1,2,3)",
+      "data": [
+        "-1/2880",
+        "1/8640",
+        "1/4320"
+      ]
+    },
+    {
+      "name": "V(2,2,3)",
+      "data": [
+        "-1/8640",
+        "11/302400",
+        "13/151200"
+      ]
+    },
+    {
+      "name": "generic nonzero Segre",
+      "data": "1/145118822400000"
+    },
+    {
+      "name": "half leading factor",
+      "data": [
+        "-1/4213820620800000"
+      ]
+    },
+    {
+      "name": "one leading coefficient",
+      "data": [
+        "11/18575209267200000",
+        "43/9287604633600000",
+        "1/96745881600000",
+        "1/145118822400000"
+      ]
+    },
+    {
+      "name": "zero leading factor",
+      "data": [
+        "47/3071875232563200000000",
+        "19/47998050508800000000",
+        "7193/1535937616281600000000",
+        "7/208971104256000000",
+        "943/5851190919168000000",
+        "9361/17065973514240000000",
+        "69211/51197920542720000000",
+        "1381/568865783808000000",
+        "59/18728091648000000",
+        "983/341319470284800000",
+        "12017/6826389405696000000",
+        "1/1547934105600000",
+        "1/9287604633600000"
+      ]
+    },
+    "zero planar D/E",
+    "symmetric G",
+    "eta numerator",
+    "delta numerator",
+    "eta norm",
+    "rear numerator factor",
+    "rear denominator factor",
+    "generic incidence equation 1",
+    "generic incidence equation 2",
+    "generic incidence incompatibility",
+    {
+      "name": "mod1031 G/N gcd",
+      "data": [
+        "1"
+      ]
+    },
+    {
+      "name": "mod1031 G/NormD gcd",
+      "data": [
+        "1"
+      ]
+    },
+    {
+      "name": "N Euclid first",
+      "data": [
+        "402",
+        "457",
+        "869"
+      ]
+    },
+    "N Euclid second",
+    "N Euclid final",
+    {
+      "name": "NormD Euclid first",
+      "data": [
+        "1008",
+        "408",
+        "7",
+        "423"
+      ]
+    },
+    "NormD Euclid second",
+    "NormD Euclid third",
+    "NormD Euclid final",
+    "delta gcd",
+    "half-linear first S",
+    "half-linear cofactors",
+    "one-linear first S",
+    "one-linear cofactors",
+    {
+      "name": "zero quadratic 3 first S",
+      "data": [
+        [
+          "-2/3"
+        ]
+      ]
+    },
+    "zero quadratic 3 cofactor",
+    "zero A head-zero first-order",
+    {
+      "name": "zero quadratic 5 first S",
+      "data": [
+        [
+          "-7/20"
+        ],
+        [
+          "-1"
+        ]
+      ]
+    },
+    "zero quadratic 5 cofactor"
+  ],
+  "elapsed_ms": 1644
+}

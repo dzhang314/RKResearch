@@ -1,0 +1,4 @@
+Pinned previous all-25-pair common double-primitive gate and quartic tenth-row full marker rank replay pass; scalar identities and guards unchanged.
+Actual pure-rank charge: first completed positive compensated score is 9 or 10. With only one completed positive fixed score through first nonzero LQ, its index is at most 10.
+Nonzero first primitive: unchanged actual origin tap law with u9=0 forces Y=4,x=3. The next distinct fixed score contradicts the positive nodal primitive away from 0,4.
+Complete dispatch: multidirty, solitary one-rank-two, nonzero-spreading five-active, zero-spreading late advance or nonzero fourth, and final changed origin all excluded. The neutral length-one single-clock second-adjoint late-surplus width19 chart is closed. Unrestricted real ERK12 remains 19–20.

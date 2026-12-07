@@ -1,0 +1,3 @@
+Three exact equations at the first truthful row: invertible at all admissible real Y; affine solution in n, with m=0 at n=0.
+Two actual columns supported on positive fixed abscissae: second fixed row gives a degree-(8,2) polynomial after the nonzero guards.
+Its quadratic discriminant is strictly negative: exact factorization and six exact zero-real-root counts. No all-real scale or ratio survives.

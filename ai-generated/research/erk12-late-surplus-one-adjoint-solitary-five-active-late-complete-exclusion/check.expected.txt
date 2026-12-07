@@ -1,0 +1,6 @@
+Pinned first-primitive normalization and terminal marker construction independently replayed.
+10000019, fixed resonance: all 30 ordered pairs preserve degree and give unit marker determinants.
+10000019, fixed fifth: all 30 ordered pairs preserve degree and give unit marker determinants.
+1321, fixed resonance: all 30 ordered pairs preserve degree and give unit marker determinants.
+1321, fixed fifth: 29/30 unit marker determinants; the only exceptional residue pair (378,944) has gcd Y. The primary place covers it independently.
+Both fixed exceptional placements excluded. Combined with the prior two-nonfixed result, the entire five-active two-rank-two late-discrepancy chart is impossible.

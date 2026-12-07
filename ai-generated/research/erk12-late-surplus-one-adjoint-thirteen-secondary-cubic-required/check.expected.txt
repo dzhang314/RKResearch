@@ -1,0 +1,4 @@
+Two sixth-grade columns and the monic interpolant: exact first and repeat reads; both linear minors verified.
+First physical fixed row: moment ratio and unique solution e=2, m=0 verified identically.
+Exact Sturm counts: determinant sextic and all three quadratics have zero real roots.
+Scope: the second of two clean rank-two abscissae at M=13 cannot have constant cubic. Unrestricted real ERK12 remains 19--20.

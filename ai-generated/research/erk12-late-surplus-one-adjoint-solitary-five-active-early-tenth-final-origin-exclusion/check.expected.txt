@@ -1,0 +1,6 @@
+The corrected ratio is valid at the origin without dividing by the vanished linear factor; finite scale candidates have degrees four and nine.
+1321, quartic: full candidate degree, all 5 interior fixed w choices have unit guards and marker determinants.
+1321, repeat: full candidate degree, all 5 interior fixed w choices have unit guards and marker determinants.
+10000019, quartic: full candidate degree, all 5 interior fixed w choices have unit guards and marker determinants.
+10000019, repeat: full candidate degree, all 5 interior fixed w choices have unit guards and marker determinants.
+The fifth active changed origin after a nonzero eighth-row label is excluded in the stage-ten first-truth chart.

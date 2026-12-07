@@ -1,0 +1,3 @@
+The true masked cubic and quartic extensions yield S and (Z−x)S−U; both exceptional double primitives are nonzero, and there are at most three nonzero scalar roots.
+First truthful normalized Y gives x=Y(Y−2)(2Y−5)/(3Y²−15Y+20); the no-fifth-label changed-origin alternative forces the exact squarefree quartic with two real roots.
+With five active labels and two rank-two fibres the original early chronology is 0,f,1,2,2,x,x,y, followed by either a truthful row or the one remaining active profile then a truthful row.

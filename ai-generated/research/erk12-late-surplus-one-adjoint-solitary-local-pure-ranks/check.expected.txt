@@ -1,0 +1,3 @@
+The solitary support contributes one independent local pure rank; seven fixed constants leave exactly seven ranks of v and chi.
+Six possible rank inventories (cubic-active rank-one, chi-only rank-one, rank-two): [(1, 0, 3), (2, 1, 2), (3, 0, 2), (3, 2, 1), (4, 1, 1), (5, 0, 1)]
+At two rank-two fibres with nonzero quadratic multiplier there are exactly five cubic-active labels and a common quadratic proportionality off the two fibres.

@@ -1,0 +1,3 @@
+The four reverse pivots leave fifteen independent local coordinate evaluations; each exhausted positive fixed fibre would have zero evaluated double primitive at its first U.
+The two-mark five-label alternative allows the first nonzero primitive only at the fifth active label when four aligned labels precede the first discrepancy.
+The exact weighted-mean primitive excludes the origin, equality with the target, and the resonant target 2.

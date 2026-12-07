@@ -1,0 +1,8 @@
+The true grade-five input has nonzero model T, with T(0)=T(Y)=0 and T(x)=rho H(x). The further I_T(Y)=0 from physical truth gives the double-root bound.
+1321: all 25 second fixed-node ratios (including endpoint) have coprime degree-26/27 coefficient polynomials.
+1321, fixed e: all 120 anchor/second-node cases have unit leading degrees, denominators and marker; excluded.
+1321, fixed x: all 125 anchor/second-node cases have unit leading degrees, denominators and marker; excluded.
+10000019: all 25 second fixed-node ratios (including endpoint) have coprime degree-26/27 coefficient polynomials.
+10000019, fixed e: all 120 anchor/second-node cases have unit leading degrees, denominators and marker; excluded.
+10000019, fixed x: all 125 anchor/second-node cases have unit leading degrees, denominators and marker; excluded.
+Both fixed-exception placements excluded by exact good-reduction contradictions. The both-nonfixed case remains separate.

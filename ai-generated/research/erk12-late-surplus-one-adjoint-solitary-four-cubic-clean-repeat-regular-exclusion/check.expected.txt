@@ -1,0 +1,27 @@
+The genuine clean-repeat affine coefficient determinant, saturated by actual nonzero guards, gives exactly A(x,y)V+C(x,y)=0.
+The actual pure determinant vanishes identically when y=Y under the regular substitution, so that equality is excluded.
+The three actual polynomial equations have exact multidegrees (8,24),(11,31,4),(8,19,5) after only proved nonzero guard saturation.
+Universal cross resultant: parameter degree bound 32; 33 distinct exact evaluations preserve eliminated-variable degree, prove degree <= 427 and division by the same monic degree-190 H.
+Universal marker resultant: parameter degree bound 40; 41 distinct exact evaluations preserve eliminated-variable degree, prove degree <= 300 and division by the same monic degree-190 H.
+1321: all 20 distinct fixed-node pairs attain full degree 237/110, with coprime quotient resultants. Remaining actual Y must be a root of H.
+10000019: all 20 distinct fixed-node pairs attain full degree 237/110, with coprime quotient resultants. Remaining actual Y must be a root of H.
+H factor 5*Y - 8: exact guard-saturated first polynomial has y degree 6.
+1321: all 20 residue-field/fixed-pair assignments excluded; saturated monic degree retained.
+10000019: all 20 residue-field/fixed-pair assignments excluded; saturated monic degree retained.
+H factor 2*Y - 5: exact guard-saturated first polynomial has y degree 7.
+1321: all 20 residue-field/fixed-pair assignments excluded; saturated monic degree retained.
+10000019: all 20 residue-field/fixed-pair assignments excluded; saturated monic degree retained.
+H factor Y - 4: exact guard-saturated first polynomial has y degree 7.
+1321: all 20 residue-field/fixed-pair assignments excluded; saturated monic degree retained.
+10000019: all 20 residue-field/fixed-pair assignments excluded; saturated monic degree retained.
+H factor 30*Y**3 - 168*Y**2 + 315*Y - 200: exact guard-saturated first polynomial has y degree 7.
+1321: all 40 residue-field/fixed-pair assignments excluded; saturated monic degree retained.
+10000019: all 20 residue-field/fixed-pair assignments excluded; saturated monic degree retained.
+H factor 5*Y**2 - 18*Y + 15: exact guard-saturated first polynomial has y degree 6.
+1321: all 40 residue-field/fixed-pair assignments excluded; saturated monic degree retained.
+10000019: all 20 residue-field/fixed-pair assignments excluded; saturated monic degree retained.
+H factor Y - 2: exact guard-saturated first polynomial has y degree 4.
+1321: all 20 residue-field/fixed-pair assignments excluded; saturated monic degree retained.
+10000019: all 20 residue-field/fixed-pair assignments excluded; saturated monic degree retained.
+H factor 6*Y**4 - 60*Y**3 + 225*Y**2 - 360*Y + 200: exact guard-saturated first polynomial has y degree 0.
+Every real H factor accounted for with characteristic-zero guard saturation and exact good-place residue fields. Regular clean-repeat subchart is impossible; singular A or A0 and origin remain separate.

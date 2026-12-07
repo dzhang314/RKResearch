@@ -1,0 +1,4 @@
+Degree-84 exact first-fixed resultant: eight irreducible factors, with the exceptional quadratic subresultant double root giving a forbidden pole.
+Only the irreducible degree-33 field remains; its three real roots are candidates prior to the second fixed equation.
+At 10000019: Y=425645, t=2086540, v=4924820; both first primitives are zero, but the second-fixed cross product is nonzero on all 30 ordered pairs.
+Exactly one of the first three nonzero clean abscissae must be fixed in the multidirty original-stage chart. Unrestricted ERK12 remains 19–20.

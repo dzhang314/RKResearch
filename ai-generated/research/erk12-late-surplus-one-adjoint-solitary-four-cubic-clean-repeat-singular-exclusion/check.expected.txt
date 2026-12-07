@@ -1,0 +1,7 @@
+Vanishing rank slope: exact characteristic-zero resultant and field gcd saturation leave only x=3,y=4.
+At the singular pair (3,4), real first nodal primitive gives Y=4; I_G=8(7V-8)/3 and Delta=-2V(7V-8)/3 contradict independence.
+Vanishing first primitive slope gives the exact irreducible quartic H4 with two real roots, and y=(12Y^3-45Y^2+40Y)/(15(Y-2)^2).
+Exact quartic field guard saturation: raw first-primitive numerator degree7 gives a monic x candidate of degree6.
+1321: all 40 quartic residue-field/fixed-pair assignments excluded, full monic degree6 retained and raw cross/marker gcd one.
+10000019: all 20 quartic residue-field/fixed-pair assignments excluded, full monic degree6 retained and raw cross/marker gcd one.
+Both singular cases excluded exactly; together with regular and earlier packets, no nonzero fourth label remains.

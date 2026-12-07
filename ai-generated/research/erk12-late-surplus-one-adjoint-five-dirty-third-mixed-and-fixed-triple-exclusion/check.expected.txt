@@ -1,0 +1,3 @@
+The two affine coefficients cannot both vanish at the fifth dirty abscissa; the square primitive fixes its first clean component and the cubic/quadratic relation.
+Prime 10000019: all 120 ordered distinct positive-node triples in each of three placements preserve both degrees and give polynomial gcd one.
+The third nonzero clean abscissa is the fifth dirty abscissa, and at most one of the first three nonzero clean abscissae is fixed. Unrestricted ERK12 remains 19–20.

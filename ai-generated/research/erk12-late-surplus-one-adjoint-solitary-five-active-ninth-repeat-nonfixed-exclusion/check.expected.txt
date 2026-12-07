@@ -1,0 +1,7 @@
+Exact homogeneous fifth-label substitution, denominator-only cancellation, marker numerator coefficient Y degrees: (168, 167, 166, 166, 166, 166).
+Exact homogeneous fifth-label substitution, denominator-only cancellation, e numerator coefficient Y degrees: (-1, 34, 34, 33, 32, 31).
+Exact homogeneous fifth-label substitution, denominator-only cancellation, f numerator coefficient Y degrees: (-1, 41, 41, 40, 39, 38).
+Characteristic-zero degree upper bounds: marker 168, two-row adjoint determinant 80 (before any further cancellation).
+1321: all 120 fixed-node orders, exact raw degree pair (168,80), gcd one; no guard saturation or additional modular cancellation.
+10000019: all 120 fixed-node orders, exact raw degree pair (168,80), gcd one; no guard saturation or additional modular cancellation.
+Both-nonfixed ninth-repeat impossible by characteristic-zero resultant; preceding closures exclude the entire five-active, nonzero-quadratic, two-rank-two alternative only.

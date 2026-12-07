@@ -1,0 +1,4 @@
+Exact rank and two original fixed-row equations give the primitive integer bidegree (16,2) gate with top coefficient 288.
+1321: five distinct nonzero fixed residues [378, 587, 661, 735, 944]; all 20 degree-18 quotients retain full degree; every Cramer guard and all 20 marker determinants are units.
+10000019: five distinct nonzero fixed residues [3024455, 4487236, 5000010, 5512784, 6975565]; all 20 degree-18 quotients retain full degree; every Cramer guard and all 20 marker determinants are units.
+Characteristic-zero exclusion for the complete neutral head-one single-clock-second-adjoint M=13 chart; unrestricted real ERK12 remains 19--20.

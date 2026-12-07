@@ -1,0 +1,4 @@
+two exact degree-65 projections share only the prohibited quartic leader
+Nonneutral q1 forces r_f=2, T constant nonzero; nonzero Q has root zero and eight effective head labels.
+Five independent earlier nonfixed clean labels required by any equal-head match; stages 10 and 11 excluded.
+Three-layer, dirty-first, zero-eighth, both singular fits and old-third exact forward gates leave only the stated regular inlet.

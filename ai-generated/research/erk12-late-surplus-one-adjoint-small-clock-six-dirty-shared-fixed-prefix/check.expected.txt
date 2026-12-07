@@ -1,0 +1,2 @@
+First shared positive fixed clean abscissa is the unique real root of the pinned quintic in (1.95,1.96); both fixed input values there are nonzero.
+Six dirty and two nonfixed early clean abscissae exhaust all fifteen local dimensions; ten early statuses, five other scores and four late pivots exhaust all nineteen rows.

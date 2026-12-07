@@ -1,0 +1,4 @@
+Irreducible quintic over Q (degree preserved and irreducible mod 7); the initial dirty quadratic modulo P loses its free parameter up to the nonzero scalar kappa.
+1321: simple fifth-dirty residue 122, both primitive denominators are units, and 30/30 unordered-inlet-independent two-by-two determinants are nonzero (ordered fixed pairs).
+10000019: simple fifth-dirty residue 3803654, both primitive denominators are units, and 30/30 unordered-inlet-independent two-by-two determinants are nonzero (ordered fixed pairs).
+In the complete six-dirty branch at least one of the first two nonzero clean abscissae must be fixed; no unrestricted stage-count change.

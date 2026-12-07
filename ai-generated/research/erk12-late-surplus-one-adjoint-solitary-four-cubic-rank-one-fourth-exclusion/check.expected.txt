@@ -1,0 +1,9 @@
+At a changed dirty label 1, the three genuine k-coefficient numerators have gcd one.
+New dirty fifth-only label: two exact saturated resultants have a degree-10 gcd with no real roots.
+Extra clean profile at 1 requires the degree-14 determinant candidate with two real roots.
+The exact g=0 factor gives a raw affine fifth-label equation of bidegree (1,14); eliminating with the primitive equation gives bidegree (41,2).
+1321: all 5 anchors have unit coefficient/marker denominators and full difference rank on degree-14 quotient.
+1321: all 25 interior/positive pairs have full raw degrees (41,168) and coprime fifth-only/marker polynomials.
+10000019: all 5 anchors have unit coefficient/marker denominators and full difference rank on degree-14 quotient.
+10000019: all 25 interior/positive pairs have full raw degrees (41,168) and coprime fifth-only/marker polynomials.
+Both tenth-type branches eliminated: no nonzero rank-one fourth v label in the D2=0 chart.

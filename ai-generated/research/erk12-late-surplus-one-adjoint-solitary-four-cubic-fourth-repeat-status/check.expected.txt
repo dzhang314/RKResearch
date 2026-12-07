@@ -1,0 +1,4 @@
+After truthful ninth: four original homogeneous equations annihilate the old pair and their k-coefficient numerators have gcd one. No independent new profile at Y, or dirty nonzero mark there.
+Dirty repeat: exact guarded affine k slopes give y=(3x-5)(x-2)/(2x-5) and V=y*(3y^2-4y-2xy+2x)/4.
+Both actual first compensated primitive equations: resultant has only Y=2 or cubic real candidates. Y=2 forces x=2; cubic exact Groebner basis forces x=5/2. Both excluded by original guards.
+Truthful and dirty ninth repeat excluded. A nonzero fourth label must have an independent nontruthful clean ninth repeat; first positive compensated score is row 10.

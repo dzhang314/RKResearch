@@ -1,0 +1,3 @@
+q=1 Cauchy hull: unit matrix det 38; quartic [72,41,74,41,1], nu=91 modulo 109; origin inactive.
+Original stage-11 charge leader 46 unit and quotient [40,91,46]; gcd with U4(61X)=1 modulo 109.
+Together with the pinned neutral and nonneutral ingress exclusions, every stated q=1 late-surplus chart is impossible.

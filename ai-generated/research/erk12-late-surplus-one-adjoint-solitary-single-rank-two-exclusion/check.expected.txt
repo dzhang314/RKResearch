@@ -1,0 +1,4 @@
+All three local inventories with one rank-two fibre have exactly six pure-active labels. The masked Q primitive is (X-a)B-H.
+The genuine sixth-grade G is zero at alignment and on both early resonance profiles. At any nonzero mismatch b != 2, its value is delta*b*(b-2)/4, including v_b=0.
+The unique BQ2+JD1 lift of the four-label kernel has Q2(0)=2xy. Its value at the changed origin is nonzero, so that row also completes the seventh pure rank.
+The first U cannot share the first S label or any earlier active fibre under the one-rank-two budget; the resulting nonzero commutator contradicts the completed rank. Only D2=0 with two or three rank-two fibres remains in the solitary chart.

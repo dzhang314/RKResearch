@@ -1,0 +1,5 @@
+Both true corrected primitive slopes (including the dirty-row difference) give the same delta/M and relative cubic-change formula.
+Exact first-two-fixed moment determinant has the stated nonzero factors and integer residual bidegree (10,2), leading term 375*a^2; first-row gcd one.
+1321: all 30 ordered distinct positive fixed-node pairs preserve degree 10, all guards are units, and the six-column terminal determinant is a unit.
+10000019: all 30 ordered distinct positive fixed-node pairs preserve degree 10, all guards are units, and the six-column terminal determinant is a unit.
+Late first discrepancy with five active labels and two nonfixed exceptional fibres is impossible on the named original tableau chart.

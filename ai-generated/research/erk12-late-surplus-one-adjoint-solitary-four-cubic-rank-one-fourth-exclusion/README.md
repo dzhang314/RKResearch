@@ -1,0 +1,72 @@
+# Four cubic-active labels: a nonzero rank-one fourth label is impossible
+
+**Theorem.** In the real neutral aligned full-spread late-surplus nineteen-stage order-twelve chart with one length-one adjoint escape and a single-clock second adjoint, suppose the solitary spreading multiplier $D_2=0$. In the [universal early prefix](../erk12-late-surplus-one-adjoint-solitary-first-advance-nine/README.md), the fourth cubic-active label is $y=z_8$. If $y\ne0$, its local pure rank cannot be one. The result includes a third rank-two fibre at the first label and the alternative additional fibre with only the fifth mark active. It places no distinctness condition on the dirty label $f$ relative to the clean numerical labels. Thus the remaining solitary chart has either $y=0$, or $y\ne0$ and a third rank-two fibre at $y$. The unrestricted real interval remains 19–20.
+
+## When the fourth label is nonzero, original stage nine must repeat it
+
+Use the normalized $Z=C/s,L=A/s$ and the actual prefix $0,f/s$ (dirty), $1,2,2,x,x,y$ with first mismatch $S_7\ne0$ and first advance $U_8\ne0$. Put $B=X^2(X-2)^2/4$, $H=I_B$, $J=5H/4$, $u=(Z-2I)v$, $k=\chi+(Z+7I)u/4$, and $Q=X(X-1)(X-2)(X-x)$. The universal theorem gives
+\[
+ L\mathbf Q=(Z-xI)\mathbf S-\mathbf U,\qquad
+ R_Q=(ZL-LZ-L^2)\mathbf Q=0,\qquad
+ R_S=(ZL-LZ-L^2)\mathbf S=\lambda(Z-I)(Z-2I)(Z-xI)v .
+\]
+Here $\lambda\ne0$, $U_8=(y-x)S_8$, and $D_2=0$ gives **exactly** the four cubic-active labels $1,2,x,y$. Thus the last commutator is supported entirely on label $y$. The actual $LQ$ is zero through stage 8, and among those eight rows only row 8 can have $Q\ne0$.
+
+The first nonzero original $LQ$ exists, since its next extension has scalar model $I_{I_Q}$ which is nonzero at at least two interior fixed labels. Indeed $I_{I_Q}(X)/X^3$ is cubic, and
+\[
+ I_{I_Q}(2)=-4x/15\ne0,\qquad I_{I_Q}(x)=-x^4(x^2-6x+10)/60\ne0.
+\]
+The same compensated-primitive argument as in the [earlier chronology](../erk12-late-surplus-one-adjoint-solitary-five-active-early-chronology/README.md) makes all rows through that first nonzero $LQ$ independent nonpivots; neither fixed exceptional fibre $2,x$ can exhaust its nonpivot basis before or at that first value. These statements use only the original double primitive, not the five-active multiplier hypothesis of that source.
+
+If row 9 had label $z\ne y$, the first global commutator would give $(z-y)(LQ)_9=0$. As $Q(y)\ne0$, the actual tap $L_{9,8}=0$. The rows $2,x$ have already used their two pure ranks; an extra row at either nonfixed fibre would be dependent, or at a fixed one would exhaust its basis too early since its $LQ$ is still zero. Thus $z\ne2,x$. The second commutator now gives $0=(R_S)_9=(z-x)U_9$, since the only nonzero predecessors of $S$ that are tapped lie at $x$, the sole preceding nonzero $U$ is not tapped, and its global right side is supported at $y$. Hence $U_9=0$ and the first displayed identity gives $S_9=0$. If clean, this is an aligned row; any new nonzero label outside $1,2,x,y$ would have nonzero cubic, violating the support, while an aligned repeat of 1 or the truthful origin is dependent. If dirty, $U=0$ gives $\chi=0$ and it repeats the stage-two profile. All are impossible. Consequently row 9 must have label $y$, regardless of its later pure rank.
+
+Now assume its pure rank is one. Its sampled nontruthful cubic is nonzero, so on this fibre the pure pair is proportional to the cubic and the local square relation gives at most one nonzero clean profile, even if the label is fixed. A dirty occurrence there has $v=\chi=0$, hence is dependent on stage two if dirty is shared. An additional nonpivot clean profile must therefore be individually truthful through grade six. In particular stage 9 is truthful at this very label; set $Y=y$ and $w=sY$, an interior fixed Lobatto label (the truthful endpoint 1 occurs only at stage 19). The facts that $L^2Q=0$ there and the row is truthful force
+\[
+ x=Y(Y-2)(2Y-5)/(3Y^2-15Y+20).
+\]
+The nonzero $LU_9=I_H(Y)$ forces the actual tap to stage 8 nonzero, giving $LQ_9=I_Q(Y)\ne0$. All stage-eight amplitudes and grade-six interpolation formulas of the [ninth-repeat continuation](../erk12-late-surplus-one-adjoint-solitary-five-active-ninth-repeat-next-profile/README.md) now apply exactly: they depend on these nine literal predecessor profiles, not the later number of active cubics. In particular $u_8\ne0$, $v_8\ne0$, $k_8=J(Y)-5U_8/4$, and the known rational state-law guards listed there hold.
+
+## The tenth row has only two unaccounted types
+
+Stage 10 is a nonpivot: all $L^2Q$ values through stage 9 are zero, so the two interior labels with nonzero primitive have their last compensated scores strictly after 9 and the four pivots follow the second-largest. Use the two true affine equations $E_0(z,v,k)=E_2(z,v,k)=0$ of the same ninth-repeat continuation. Its exclusions of a new truthful nonzero row (the 20 fixed-node pairs), every extra profile at either $2,x$ (unchanged $k$ or vanished dirty mark), and a changed origin (the full degree-eighteen marker rank) apply unchanged. In each case the proof uses actual affine identities on stage 10 with the same known predecessor geometry. The repeats of the already sampled profiles at origin and $Y$ are dependent, and on any rank-one v-active fibre there is just one nonzero clean pure profile. Dirty repetitions with $\chi=0$ repeat stage 2. The remaining pure inventory has seven local ranks, two each at $2,x$, one at $Y$, and the nonzero cubic at 1. Its one extra pure direction is either at 1 (third rank-two fibre), or at a new $\chi$-only label $b$ outside $1,2,x,Y$; in the latter case a new active origin is already excluded. Consequently the only unaccounted stage-10 possibilities are an extra independent clean or dirty profile at 1, or a $\chi$-only profile at some $b\ne0,1,2,x,Y$ (clean or dirty).
+
+## An additional original commutator excludes the dirty branches
+
+Use the notation $\Gamma_t$ of the ninth-repeat equations: it is the actual contribution of the truthful predecessor 9 to $L(u-B)$, so $\Gamma_t=-B(Y)L_{10,9}$. All predecessor $Q$ inputs other than the two $Y$ rows are zero, and their only nonzero $LQ$ is at stage 9. Thus at any clean row 10 the global $R_Q=0$ says
+\[
+ E_3=(z-Y)\left[I_Q(z)-(z-x)(z-2)v+4k/5\right]
+              +I_Q(Y)\Gamma_t/B(Y)=0.                            \tag{1}
+\]
+It is another exact affine equation in the target $v,k$. Its rational coefficient denominators divide powers/products of the known nonzero amplitude guards, as checked by the replay.
+
+For a dirty row sharing stage-two clock, compare its moments with stage two. The clean scalar moments of degrees 1,2,3 are zero and the fourth is $4\chi/5$, the $d$ component of every fitted pure vector cancels, and $v=0,k=\chi$. Therefore in both $E_0,E_2$ the correct relative equation is the homogeneous coefficient of $k$ in the clean affine formula, multiplied by $\chi$, just as in the earlier dirty-peer proof. This is also true for (1): the actual $LQ=4\chi/5$ because $S=0,U=-4\chi/5$, and its $\Gamma_t$ is recovered from the same relative moment formulas. Explicitly the sums $\Gamma_x+\Gamma_n+\Gamma_t$, $x\Gamma_x+Y(\Gamma_n+\Gamma_t)$, and the pooled clean coefficient at $Y$ are linear in $\chi$ with exactly the clean coefficient of $k$ in their fitted formulas, since all three clean scalar moment differences are linear and their fourth-moment difference is $4\chi/5$. All stage-two values of these incoming sums are zero by strictness. Hence the dirty coefficient equations are $[k]E_i(z,v,k)=0$ for $i=0,2,3$ if $\chi\ne0$.
+
+At $z=1$, the three exact numerator polynomials in $Y$ of these $k$ coefficients have gcd one. This excludes a changed dirty profile at 1. On a new dirty label $b\ne0,1,2,x,Y$, saturate their exact bivariate numerator polynomials only by the guarded product of these label differences, $b$, and the already audited scalar guard of the ninth-repeat continuation. Take the two resultants in $b$ of the first polynomial with the second and third. After removing factors of the known nonzero scalar guard, their gcd is a degree-ten polynomial, with **no real roots**, as checked by exact Sturm count. At an actual finite common root both original resultants must vanish even if some leading coefficient specializes to zero. The guarded saturation and zero-root count exclude every dirty new label, without reducing an arbitrary real dirty coefficient.
+
+## The extra clean profile at 1 is inconsistent with the original terminal marker
+
+On a clean row at 1 the early observed pair is $v=-1/4,k=J(1)$. It satisfies $E_0=E_2=0$ there. A new independent profile has a nonzero pair of differences, and hence the determinant of their two coefficient rows vanishes. Its numerator, after division by known nonzero scalar guards, is a primitive degree-fourteen polynomial $P_{14}(Y)$ (leading absolute coefficient 144). The replay obtains it by exact determinant and polynomial division; it has two distinct real roots, neither is discarded merely by this count.
+
+Use the genuine original marker $m=F(\mathbf c)-\mathbf e_{19}$, $F(X)=X(132X^5-330X^4+300X^3-120X^2+20X-1)$. Its clean expression is $uA_m(Z)+kB_m(Z)$ with quadratic and affine multipliers, respectively. The two initial clean classes at $x$ share $k=J(x)$ and marker but have different $u$, giving $A_m(x)=0$. At the observed first label 1, $A_m(1)=4[F(s)-J(1)B_m(1)]$, and $B_m$ interpolates $F(2s)/J(2),F(xs)/J(x)$ at $2,x$. Thus at a new clean profile on 1 the identical marker gives the additional homogeneous difference row $(-A_m(1), B_m(1))$ in $(\Delta v,\Delta k)$, since $u=-v$ there.
+
+For both split primes 1321 and 10000019 the polynomial $P_{14}$ retains degree fourteen. In the entire quotient by it, all needed state-law denominators and the marker interpolation denominators are units (checked by extended gcd). For each of the five possible residues $w$, the gcd with $P_{14}$ of the two minors from the added marker row and the two original coefficient rows is one. The candidate makes $Y$ algebraic and integral above either place by its unit leading coefficient. Its residue must solve the reduced rank minors, which is impossible. Hence no new independent clean row at label 1 exists.
+
+## The clean fifth-mark-only profile is ruled out by the second actual primitive root
+
+Let now stage 10 be a new clean $\chi$-only label $b$, distinct and nonzero as above. The [nonsingular fifth state law](../erk12-late-surplus-one-adjoint-solitary-five-active-ninth-repeat-finite-active-clocks/README.md) applies: its proof excluded every singularity at distinct $b\ne0,1,2,x,Y$ using only the two actual affine equations. The resulting state has $g_b=(b-x)(b-2)v_b=0$, with $g(B,Y),k(B,Y)$ the rational Cramer laws in a proposed fifth label $B$. The numerator of $g(B,Y)$ factors, up to a nonzero rational constant, as
+\[
+ (B-2)B^2(B-Y)(D(Y)B-Y(Y-2)(2Y-5))(Y^2-10Y+20)\mathcal G(B,Y),
+\]
+where $D(Y)=3Y^2-15Y+20$ and $\mathcal G$ has bidegree $(1,14)$. All the factors outside $\mathcal G$ have already been proved nonzero at this candidate. Write $\mathcal G=G_1(Y)B+G_0(Y)$; the necessary equation is $\mathcal G(b,Y)=0$.
+
+The universal first-nonzero-$T$ argument of the [fixed-exception closure](../erk12-late-surplus-one-adjoint-solitary-five-active-ninth-repeat-fixed-exclusion/README.md) still applies, including fixed exceptional labels. Use its true grade-five input $\mathbf T=\mathbf G-\rho\mathbf J^*$, with the same polynomial interpolation through the observed $1,2,x,Y,b$ and actual $g_b,k_b$ from the general state law. It vanishes on the first ten physical rows and its nonzero scalar model $T$ obeys $T(0)=T(Y)=I_T(Y)=0$; hence $I_T$ has at most three distinct nonzero roots. The first nonzero actual $\mathbf T$ occurs before all pivots, because at least two interior labels have nonzero compensated scalar $I_T$. The old fixed exceptional-fibre argument applies unchanged at $2,x$, the rank-one cubic-active argument at $1,Y$, and at the new $\chi$-only label $b$ proceed as follows. If nonfixed, its one pure profile together with the initial dirty row if shared exhausts its local basis, so $T$ is identically zero there. If fixed, a later first nonzero $T$ there adds the last independent row of its local basis; the strict $LT$ is zero through that row, forcing the compensated scalar $I_T$ to be zero on that whole fixed fibre. This does not presume that the two nonzero fifth marks at a fixed $\chi$-only label must be identical. A first nonzero $T$ elsewhere must be truthful at a new nonzero fixed label, since all other active/dirty profiles have already been accounted for. In all cases there is another positive fixed root $z_*\ne w$ of this primitive, allowing $z_*=1$.
+
+For $r=z_*/w$ the same necessary affine equation of the finite-active packet results: $C_1(Y,r)b+C_0(Y,r)=0$, with $C_1\ne0$ by its all-pair resultant check including the endpoint. Eliminate $b$ with $\mathcal G(b,Y)=0$, giving the polynomial equation
+\[
+                         G_0 C_1-G_1 C_0=0.                     \tag{2}
+\]
+It has $Y$ degree at most 41 by exact polynomial arithmetic. Independently the true stage-ten terminal marker residual from the finite-active state law must vanish. The [universal marker numerator construction](../erk12-late-surplus-one-adjoint-solitary-five-active-ninth-repeat-nonfixed-exclusion/README.md) used exact rational coefficients and denominator-only cancellation after the homogeneous substitution $b=-C_0/C_1$. It does not require $g_b\ne0$ or the later all-nonfixed hypothesis to construct this actual scalar residual. Its numerator has $Y$ degree at most 168 and uses the same guarded interpolation (including $F(w)=0$).
+
+At both split primes, the verifier checks **all 25** choices of interior $w$ and different positive fixed $z_*$, including endpoint, with raw polynomial degrees 41 and 168 and gcd one. These exactly attain the proved characteristic-zero upper bounds, so their characteristic-zero Sylvester resultant is nonzero over the fixed-node field. No guard or modular-only factor of either raw polynomial has been removed in this step, and no arbitrary real $Y$ is reduced. This contradicts (2) and the true marker, excluding every clean fifth-only profile.
+
+All possible tenth rows in the asserted inventory have now been eliminated. The proof is written with exact arithmetic replay, not a native Lean certificate; the rank-two fourth fibre and changed origin at stage 8 remain separate.

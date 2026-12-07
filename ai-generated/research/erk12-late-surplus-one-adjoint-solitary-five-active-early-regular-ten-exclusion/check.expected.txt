@@ -1,0 +1,6 @@
+Pinned parallel cubic relation and degree-eighteen marker proof independently replayed for all 40 checks at both primes.
+1321, fixed resonance: all 25 ordered interior-first-truth/positive-exceptional node pairs preserve degree; Cramer guards and terminal determinant units.
+1321, fixed third: all 25 ordered interior-first-truth/positive-exceptional node pairs preserve degree; Cramer guards and terminal determinant units.
+10000019, fixed resonance: all 25 ordered interior-first-truth/positive-exceptional node pairs preserve degree; Cramer guards and terminal determinant units.
+10000019, fixed third: all 25 ordered interior-first-truth/positive-exceptional node pairs preserve degree; Cramer guards and terminal determinant units.
+Every regular stage-ten first-truth chronology is excluded on the five-active two-rank-two chart; unrestricted ERK12 remains 19–20.

@@ -1,0 +1,2 @@
+Actual compensated one-head tail: P and XP have proportional primitives at u, but their difference at distinct v equals v^2(v-u)^2/4. KA contained in W is impossible.
+Late-surplus q1: E7 must be E6+CE6+AE6 of dimension16; L4 is the exact KA-to-W kernel. With four h labels every local h advance spills, all local pairings nonzero by Vandermonde.

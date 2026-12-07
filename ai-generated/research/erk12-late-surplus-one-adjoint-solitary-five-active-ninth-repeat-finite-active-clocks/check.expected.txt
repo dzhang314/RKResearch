@@ -1,0 +1,9 @@
+Exact guarded Cramer singular locus: degree-eight factor has no real roots, degree-fourteen factor forces b=1. Both excluded; g_b and k_b uniquely rational.
+The second truthful primitive numerator is exactly affine in fifth label, multidegree (1,27,2); only nonzero Y and fixed-ratio factors removed.
+1321: all 20 fixed interior pairs give coprime degree-26/27 coefficient polynomials; at Y=3 their exact fifth-label substitution gives nonzero marker (nonidentity only).
+1321, fixed resonance: all 24 admissible linear/quadratic candidate quotients have a unit marker evaluation at b in [3]; nonidentity only.
+1321, fixed third: all 25 admissible linear/quadratic candidate quotients have a unit marker evaluation at b in [3, 6]; nonidentity only.
+10000019: all 20 fixed interior pairs give coprime degree-26/27 coefficient polynomials; at Y=3 their exact fifth-label substitution gives nonzero marker (nonidentity only).
+10000019, fixed resonance: all 24 admissible linear/quadratic candidate quotients have a unit marker evaluation at b in [3]; nonidentity only.
+10000019, fixed third: all 25 admissible linear/quadratic candidate quotients have a unit marker evaluation at b in [3]; nonidentity only.
+All five active physical abscissae in the last five-active chronology belong to finite algebraic sets. No exhaustive root elimination or unrestricted lower-bound change claimed.

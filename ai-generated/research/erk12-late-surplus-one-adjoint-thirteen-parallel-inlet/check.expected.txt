@@ -1,0 +1,3 @@
+The extra cubic at x cuts the two-polynomial kernel to the unique line (Z-1)(Z-x)(Z-2)v; the guard has negative discriminant.
+Masked original quartic transfer, first fixed scale and two-read rational gate verified without numerical sampling.
+Both inlet cubics are nonzero, the individual coefficient a_9,8 vanishes, and the first fixed row uses both preceding parallel stages.

@@ -1,0 +1,3 @@
+For fixed r=1 or t the two necessary resultant gcds are one and t; for r=v the affine coefficients cannot vanish together.
+At the pinned degree-33 field place none of 425645, 5183256, 7552260 is a ratio of distinct positive fixed nodes.
+The unique early fixed label is v; its first clean stage is truthful and its original-scale ratio data lie in the pinned quintic.

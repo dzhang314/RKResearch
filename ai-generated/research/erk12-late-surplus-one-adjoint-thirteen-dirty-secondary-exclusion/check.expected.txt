@@ -1,0 +1,3 @@
+First nonzero advance from one abscissa b must itself occur at b.
+At a mixed rank-two fibre, 1 and d span both status restrictions; no hidden late change is possible.
+The dirty abscissa must be nonfixed, entirely dirty and rank one; both exceptional fibres are clean.

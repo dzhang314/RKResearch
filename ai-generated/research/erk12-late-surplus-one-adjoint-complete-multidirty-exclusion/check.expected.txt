@@ -1,0 +1,4 @@
+Over the irreducible quintic field: nonzero affine determinant, degree-seven compatibility polynomial with exact root pattern 0²,1,t,v²,y, and nonzero D_T(y).
+1321: v=122, t=104, fourth clean y=148, actual G(y)=518; y is nonfixed and 30/30 candidate next fixed primitives are nonzero.
+10000019: v=3803654, t=2488641, fourth clean y=9849206, actual G(y)=95939; y is nonfixed and 30/30 candidate next fixed primitives are nonzero.
+All multidirty cases are excluded in the stated one-adjoint, single-clock-second-adjoint real 19-stage chart. No unrestricted stage-count change.

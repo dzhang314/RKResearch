@@ -1,0 +1,3 @@
+Exact quartic double-primitive gate: with only one new nonfixed label, its incoming scalar weight is zero.
+The original double primitive of the square is strictly positive at every nonzero real Y.
+Nine different prescribed inlet stages, six positive fixed scores and four later pivots saturate all nineteen.

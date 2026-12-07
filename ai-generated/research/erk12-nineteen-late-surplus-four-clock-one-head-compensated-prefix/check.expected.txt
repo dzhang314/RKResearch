@@ -1,0 +1,3 @@
+Scalar Jt-R Jv factor: -X**2*(6*X**2 - 15*X*p + 10*p**2)/(6*p**2)
+Paid scalar inlet ratios, first-new read and true linear T/V relation verified; coefficient nonzero for real X!=0,p. Unit u=0 implies p=2t.
+Four-active h: numerical E7/8/9/10 ranks 16,17,18,19 and annihilator ladder; first new nonzero VA must occur on fourth active label; neutral p,a are first two fixed compensated scores.

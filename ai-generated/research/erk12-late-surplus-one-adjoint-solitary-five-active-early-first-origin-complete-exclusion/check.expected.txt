@@ -1,0 +1,6 @@
+Exact changed-origin tap law without forcing a9,8=0; the repeated truth case has nonzero scalar guard T(x) and quartic second-truth nodal candidate.
+1321: all 25 ordered interior-first and distinct positive-second pairs exclude the common zero double primitive, and all 25 repeated-label quartic candidates fail the six-column marker.
+1321: the changed-origin true-ninth repeat has full quartic degree and guarded rank two with the actual marker for all five interior w.
+10000019: all 25 ordered interior-first and distinct positive-second pairs exclude the common zero double primitive, and all 25 repeated-label quartic candidates fail the six-column marker.
+10000019: the changed-origin true-ninth repeat has full quartic degree and guarded rank two with the actual marker for all five interior w.
+All eighth-row changed-origin cases excluded, whether first truth is stage 9 or stage 10; the five-active remaining case has nonzero repeated truthful Y at stage 9.

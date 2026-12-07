@@ -1,0 +1,4 @@
+The normalized positive double primitive at the fixed resonance 2 is 4/15.
+One source at b and zero earlier advance force (z-b)(LS)=0.
+Fixed rank-three case: 10 early physical rows + 5 other scores + 4 distinct zero-compensated pivots = 19.
+At thirteen numerical labels only two rank-two exceptional fibres remain.

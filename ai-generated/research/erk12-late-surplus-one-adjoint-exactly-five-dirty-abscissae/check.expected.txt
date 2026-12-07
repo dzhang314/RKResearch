@@ -1,0 +1,3 @@
+The first two clean W-primitive values are nonzero for every admissible real t; t=1/2 is independently excluded by a perfect-square primitive.
+All 30 ratios of different positive fixed nodes are accounted for over Q; both q(Y)=0 ratio gcds (Y and Y/t) are one, with no lost denominator.
+The complete six-dirty locus is empty; more than one dirty numerical abscissa forces exactly five in this original-stage chart. Unrestricted ERK12 remains 19–20.

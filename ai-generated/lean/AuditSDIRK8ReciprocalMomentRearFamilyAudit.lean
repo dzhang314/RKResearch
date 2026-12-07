@@ -1,0 +1,5 @@
+module
+
+import RKCert.ReviewedNative.SDIRK8ReciprocalMomentRearFamily
+
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Moment.generic_impossible_of_rear_ratios

@@ -1,0 +1,5 @@
+module
+
+import RKCert.ReviewedNative.SDIRK8ReciprocalMomentFrontValuation
+
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Moment.clean_front_integral_lift

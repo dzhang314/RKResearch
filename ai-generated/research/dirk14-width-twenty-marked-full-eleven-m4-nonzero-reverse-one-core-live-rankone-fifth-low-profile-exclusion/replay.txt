@@ -1,0 +1,6 @@
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-one-core-live-rankone-fourth-exclusion 5
+Verified 1 direct mathematical endpoint manifests and all entries.
+202751: 1224 fixed primitive values; product 185690.
+202751: 468 fixed Gram determinants; product 56210.
+202987: 1224 fixed primitive values; product 175261.
+202987: 468 fixed Gram determinants; product 134016.

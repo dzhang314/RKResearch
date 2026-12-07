@@ -1,0 +1,3 @@
+mod797 all20 fixed pairs: I2, quartic A, cubic h3, degree8 E, A(K) products43,1,521,257,665; gcd(A,h3)=1
+s: 20 exact cases; 360 unit norms product89; final nested resultant norms product438; tail leaders product188
+other: 20 exact cases; 300 unit norms product792; final nested resultant norms product173; tail leaders product188

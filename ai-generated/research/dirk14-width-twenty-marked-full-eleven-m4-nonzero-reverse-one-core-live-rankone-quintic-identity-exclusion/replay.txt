@@ -1,0 +1,5 @@
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-one-core-live-rankone-fifth-low-profile-exclusion 5
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-one-complete 4
+Verified 2 direct mathematical endpoint manifests and all entries.
+202751: 30 fixed zero-root quintic primitive values; product 77427.
+202987: 30 fixed zero-root quintic primitive values; product 163587.

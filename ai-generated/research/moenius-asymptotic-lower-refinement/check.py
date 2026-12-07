@@ -49,3 +49,14 @@ print('closed-sum identity verified for p=1..1000')
 for p in range(141,256):
     assert 25*(3+closed(p))**2>=p**3
 print('finite 1/5 bound verified for p=141..255; analytical tail from 256')
+def explicit(p):
+    s=b=0
+    for j in range(p):
+        m=min(j+1,p-j)
+        if m>j and 2*m>p:
+            m=j
+        b=max(b,s+m+1)
+        s+=refined_jump(m+1)
+    return b
+assert explicit(256)==863
+print('explicit first-stage refinement p=256:',explicit(256))

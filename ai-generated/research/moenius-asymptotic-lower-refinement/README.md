@@ -181,3 +181,66 @@ For p≥256, the coefficient after division by p^(3/2) is at least
 sqrt(2)/6−1/32−1/512>1/5. The finite range 141≤p≤255
 is checked by 25L(p)²≥p³. This replaces the paper's original
 finite coefficient 1/24 by 1/5, at an earlier threshold.
+
+### Explicit methods: use the first stage
+
+When A is strictly lower triangular, the first entry of every profile
+(v,f) equals f(0). This holds for the generator and is preserved by
+both operations. Therefore (0,f) in a profile space implies f(0)=0.
+Write f=z h. Instead of the ordinary Hilbert matrix, test h against
+monomials of degrees 0 through m−1 using moments of z h. Their
+matrix is (1/(a+b+2))_{0≤a,b<m}, nonsingular by the same Cauchy
+determinant argument when 2m≤p. The earlier reflected separation
+now holds whenever m≤j and j+m≤p. At early levels m=j+1 is still
+allowed if 2m≤p, by the same grade argument.
+
+Take m_j=min(j+1,p−j), except that if m_j>j and 2m_j>p take m_j=j.
+The chronological rank argument pays g_j≥G(m_j+1). Maximizing the
+separation bound at any J as above gives 863 at p=256. This extra
+finite refinement is explicit-only and leaves the universal
+asymptotic coefficient unchanged.
+
+### Few repeated abscissae (conditional leading improvement)
+
+Let r=s−number_of_distinct_abscissae. The sparse causal argument of
+Moenius's Proposition 5.5(a) extends to lower triangular B, with
+one extra allowable support index. A retained index j is good if the
+unit row restricted to columns ≥j is in the span of rows T_i with
+i≤j on those columns. At most rank(I−BT)=η indices are bad, by
+the latest-row independence argument. For good indices the unit row
+can use a support of at most q+1 indices i≤j because the relevant
+rectangle differs from a strict upper cut by one column.
+
+Use only good indices j that are first occurrences of their
+abscissa. With K=ab and L the squarefree polynomial of the support
+nodes, take the row polynomial Σ_i α_i a_i L(t)/(t−x_i).
+As in the sparse causal argument, its future tests vanish: if the
+future node equals a support node, the equal-node relation
+a_i b_k=0 for i≠k handles it. At its own node, the test is nonzero:
+if j is not in the support, it is −L(x_j); if j is in the support,
+only the diagonal term survives, and it is α_j L'(x_j), with α_j≠0
+by choice of support. Chronological independence then gives
+
+    number_of_distinct_retained_nodes ≤ ρ(q+1)+η.
+
+For strictly lower triangular B the original stricter support bound
+q is available. In either case the leading estimate, using the
+refined ranks and at most r repeated retained nodes, is
+m+1−r≤2g_j²+O(g_j+1). Combining with the unconditional estimate
+m+1≤4g_j²+O(g_j+1), a sequence of tableaux with r≤αp+o(p) has
+asymptotic lower constant at least
+
+    (2sqrt(2)/3)[(1/2−α)^(3/2)+α^(3/2)],  0≤α≤1/4.
+
+This follows by integrating twice over 0≤t≤1/2 the maximum of
+sqrt(t)/2 and sqrt(max(0,t−α)/2); they cross at t=2α.
+For α≥1/4 the unconditional constant sqrt(2)/6 remains.
+In particular o(p) repeated stages suffice for the stronger
+constant 1/3. This is a conditional improvement, not an
+unconditional change to the leading constant.
+
+For continuous methods of uniform order p, separation is available
+at m=j through every level j≤p−1 because a zero-stage profile has
+zero primitive at every output time. For pairwise distinct nodes
+the same sparse rank estimate therefore gives the stronger
+conditional coefficient sqrt(2)/3, for both ERK and DIRK.

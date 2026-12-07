@@ -1,0 +1,22 @@
+module
+
+import RKCert.ReviewedNative.SDIRK8ReciprocalMomentHalfJetAlgebra
+import RKCert.ReviewedNative.SDIRK8ReciprocalMomentHalfScalarEquations
+import RKCert.ReviewedNative.SDIRK8ReciprocalMomentHalfScalarActual
+import RKCert.ReviewedNative.SDIRK8ReciprocalMomentHalfCandidateMap
+import RKCert.ReviewedNative.SDIRK8ReciprocalMomentHalfDerivative
+import RKCert.ReviewedNative.SDIRK8ReciprocalMomentHalfJetTransport
+import RKCert.ReviewedNative.SDIRK8ReciprocalMomentHalfLinearRoot
+
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Moment.half_coeffs_first_jet
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Moment.half_candidate_alternate_jet
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Moment.HalfScalarEquations.map
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Moment.HalfScalarEquations.base_zero
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Moment.actual_half_scalar_equations
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Moment.half_candidate_cofs_map
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Moment.half_poly_candidate_vanish
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Moment.halfCubic_derivative_at_half
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Moment.half_poly_derivative_live
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Moment.half_scalar_jet_transport
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Moment.half_residue_twenty_ne
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Moment.half_linear_root_jet

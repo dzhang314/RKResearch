@@ -1,0 +1,8 @@
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-one-core-live-profile-dispatch 4
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-one-core-live-rankone-fourth-exclusion 5
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-one-core-live-rankone-quintic-identity-exclusion 5
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-one-core-live-rankone-quintic-remainder-exclusion 4
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-one-complete 4
+Verified 5 direct mathematical endpoint manifests and all entries.
+252 degree-at-most-three Gram roles, product 197422 modulo 202751.
+252 degree-at-most-three Gram roles, product 179741 modulo 202987.

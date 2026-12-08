@@ -1,0 +1,5 @@
+compensated first-seven identities: exact
+fixed Lobatto derivative weight: exact
+quadratic interpolation factorization: exact
+split prime 479: 20 ordered host pairs, guard product 266, resultant product 291
+central three-special-peer lower-marker subchart excluded

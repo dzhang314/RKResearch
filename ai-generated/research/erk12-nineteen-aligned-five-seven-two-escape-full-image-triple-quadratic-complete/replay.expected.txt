@@ -1,0 +1,6 @@
+split prime 491: 20 ordered fixed pairs, two nested omitted-root quadratics
+theta degree cap ten: 11 exact evaluations per directional resultant
+fixed guard norm product: 179
+both degree-ten leader norm product: 232
+80 by 80 Sylvester multiplication determinant product: 209
+both-cross harmonic inlet: excluded

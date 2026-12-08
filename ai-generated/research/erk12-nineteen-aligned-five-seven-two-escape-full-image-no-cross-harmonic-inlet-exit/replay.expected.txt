@@ -1,0 +1,4 @@
+split prime 491: 20 ordered pairs
+all denominator, leader, amplitude guards: 27
+forward plus reflected quadratic-clock residual product: 79
+no cross host in either first two harmonic slots: excluded

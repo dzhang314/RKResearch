@@ -1,0 +1,5 @@
+split prime 491: 20 ordered pairs; omitted quadratic then compatibility cubic
+fixed and monic leading guard norm product: 299
+a, reflected a, cubic leader norm products: 31 75 225
+eighth quartic resultant norm product: 146
+constant square coefficient, exactly one early cross host: excluded

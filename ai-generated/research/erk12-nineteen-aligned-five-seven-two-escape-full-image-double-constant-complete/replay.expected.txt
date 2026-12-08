@@ -1,0 +1,6 @@
+split prime 653: 16 nonsymmetric and 4 symmetric ordered pairs
+fixed, coprimality, monic and reconstruction guards: 274
+symmetric linear/marked-square residual product: 294
+nonsymmetric exterior eighth resultant norm product: 51
+nonsymmetric cross-host eighth square norm product: 294
+constant square coefficient, neither early cross host: excluded

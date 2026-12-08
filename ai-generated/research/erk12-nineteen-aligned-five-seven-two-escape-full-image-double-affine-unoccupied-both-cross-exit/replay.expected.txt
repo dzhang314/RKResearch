@@ -1,0 +1,7 @@
+split prime 491: 20 ordered pairs, both omitted quadratic roots in GF(491^2), 80 components
+shared numerator coprimality products U/D2 and U/g0: 10 240
+forward/reflected linear numerator leaders and pole-tail leader products: 203 203 372
+proved degree-44 directional determinants: 45 exact evaluations each
+exact homogeneous factor degree 18; quotient degree pairs 26/26: 78, 25/26: 1, 26/25: 1
+complete homogeneous degree-26 resultant product: 162
+unoccupied affine pole, both early cross hosts: excluded

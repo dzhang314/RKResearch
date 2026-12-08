@@ -1,0 +1,6 @@
+split prime 491: 20 ordered fixed pairs
+monic quadratic then monic cubic: 120 simultaneous candidate components
+all denominator/leader/amplitude guard norm product: 114
+reverse eighth exterior residual norm product: 66
+incompatible actual quadratic-clock norm product: 444
+exactly one cross harmonic inlet: excluded

@@ -1,0 +1,6 @@
+split prime 491: 20 ordered pairs
+all fixed guard norm product: 257
+symmetric equal-root leader norm product: 352
+other directional resultant combination norm product: 221
+combined exclusion norm product: 214
+constant square coefficient, both early cross hosts: excluded

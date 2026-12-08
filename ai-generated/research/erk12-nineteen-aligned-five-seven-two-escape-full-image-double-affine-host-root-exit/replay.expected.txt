@@ -1,0 +1,6 @@
+split prime 491: 20 ordered pairs
+fixed, omitted-root and reconstruction guard norm product: 286
+early other host eighth quartic resultant norm product: 214
+no early other host exterior eighth cubic resultant product: 287
+no early other host cross eighth square residual product: 482
+affine coefficient rooted at either host: excluded

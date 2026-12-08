@@ -1,0 +1,5 @@
+dirk14-width-twenty-marked-full-eleven-m6-two-reverse-core-raw-prefix 5
+dirk14-width-twenty-marked-full-eleven-m6-two-reverse-core-zero-c2-uninterrupted 5
+Verified 2 direct mathematical endpoint manifests and all entries.
+p=202751: 415 complete root/role representatives; middle residual and late quadratic-quotient resultant norm nonzero.
+p=202987: 410 complete root/role representatives; middle residual and late quadratic-quotient resultant norm nonzero.

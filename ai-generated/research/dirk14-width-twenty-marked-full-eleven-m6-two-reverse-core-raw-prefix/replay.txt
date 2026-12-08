@@ -1,0 +1,8 @@
+dirk14-width-twenty-marked-full-eleven-m6-two-reverse-core-implicit-fourth 5
+dirk14-local-reverse-cubic-second-debut 1
+dirk14-width-twenty-terminal-one-cubic-normalization 7
+Verified 3 direct mathematical endpoint manifests and all entries.
+Exact three-clock rational primitive factorization and dead-third guard verified.
+Fixed derivative mesh symmetry, normalization and x(1-x) moments verified.
+p=1237: 210 triples, 42 pairs, products 462, 1221.
+p=1361: 210 triples, 42 pairs, products 361, 829.

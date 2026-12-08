@@ -1,0 +1,8 @@
+dirk14-width-twenty-marked-full-eleven-m6-two-reverse-core-raw-prefix 5
+dirk14-width-twenty-marked-full-eleven-m6-two-reverse-core-zero-c2-complete 5
+dirk14-width-twenty-marked-full-eleven-m5-m6-corefree-eight-zero-complete 4
+dirk14-width-twenty-marked-full-eleven-m4-corefree-nonc2-zero-complete 4
+dirk14-m4-two-core-chronology 5
+dirk14-width-twenty-marked-full-eleven-m5-two-reverse-core-complete 5
+dirk14-width-twenty-marked-full-eleven-m5-m6-reverse-ingress 4
+Verified 7 direct mathematical endpoint manifests and all entries.

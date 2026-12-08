@@ -1,0 +1,3 @@
+fresh model derivative and general constant-term interpolation: exact
+repeat model and integrated grade-four seed: exact
+fixed marker reflection and uniform cubic derivatives: exact

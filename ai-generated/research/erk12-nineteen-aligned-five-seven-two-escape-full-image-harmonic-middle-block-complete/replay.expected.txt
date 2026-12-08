@@ -1,0 +1,5 @@
+split prime 491: 20 ordered distinct fixed pairs; 180 complete harmonic components
+zero/one/two early cross counts: 20,80,80
+complete pairing, once-advanced pairing, Hankel, projection-minor, and Macaulay-minor products: {"G0":380,"GA":400,"Hankel":445,"projection":120,"Macaulay":306}
+every 54 by 36 bidegree-(2,2) coefficient matrix has rank 36
+all two-ended harmonic five-site middle blocks excluded

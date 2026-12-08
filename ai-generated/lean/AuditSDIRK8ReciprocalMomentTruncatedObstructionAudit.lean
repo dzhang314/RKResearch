@@ -1,0 +1,10 @@
+module
+import RKCert.ReviewedNative.SDIRK8ReciprocalMomentTruncatedObstruction
+
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Moment.leading_near_impossible
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Moment.truncated_bezout_impossible
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Moment.truncated_local_factor_impossible
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Moment.eval₂_prefix_near
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Moment.eval₂_residue_at_zero
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Moment.eval₂_bezout_prefix_impossible
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Moment.valuation_local_factor_prefix_impossible

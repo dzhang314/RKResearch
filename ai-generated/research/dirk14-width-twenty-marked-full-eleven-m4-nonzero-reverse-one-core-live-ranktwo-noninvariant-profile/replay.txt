@@ -1,0 +1,4 @@
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-one-core-live-profile-dispatch 4
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-one-core-live-missing-fifth-nonzero-remainder-invariant-complete 4
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-one-core-live-ranktwo-missing-fifth-invariant-complete 4
+Verified 3 direct mathematical endpoint manifests and all entries.

@@ -1,0 +1,5 @@
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-one-core-live-invisible-delayed-fifth-zero-remainder-complete 4
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-one-core-live-missing-fifth-nonzero-remainder-invariant-complete 4
+Verified 2 direct mathematical endpoint manifests and all entries.
+Fixed divisor same-diagonal contacts: 342; split prime 1237; product 902.
+Affine low-fit two-contact determinants: 780; split prime 2591; product 627.

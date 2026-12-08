@@ -1,0 +1,7 @@
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-one-core-live-profile-dispatch 4
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-one-core-live-remaining-rank-window-dispatch 4
+dirk14-m4-one-one-invisible-late-head-exclusion 8
+dirk14-m4-one-one-first-clean-chronology 8
+dirk14-m4-one-one-early-heads-tail-kernel 8
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-one-core-live-ranktwo-noninvariant-nongrid-regular-complete 5
+Verified 6 direct mathematical endpoint manifests and all entries.

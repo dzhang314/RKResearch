@@ -1,0 +1,11 @@
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-one-core-live-ranktwo-noninvariant-profile 4
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-one-core-live-ranktwo-missing-fifth-invariant-complete 4
+dirk14-m4-one-one-invisible-late-head-exclusion 8
+dirk14-m4-one-one-first-clean-chronology 8
+dirk14-m4-one-one-early-heads-tail-kernel 8
+dirk14-m4-one-one-nonzero-first-clean-exclusion 4
+dirk14-m4-one-one-zero-first-clean-exclusion 4
+Verified 7 direct mathematical endpoint manifests and all entries.
+Single-divisor unequal/same contacts: 30/6; split 1237; products 263/1016.
+Double-divisor affine two-contact norms: 300; split 1237; product 650.
+Degenerate first-clean affine-fit triples: 60; split 1237; product 209.

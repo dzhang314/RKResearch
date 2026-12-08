@@ -1,0 +1,4 @@
+sixth compensated moments yield (X−2)(V+X²(X−2))=0; old-clock taps certified
+p131 all20 ordered fixed host pairs: forward and reverse gate products 105,105
+p113 all20 ordered hosts, all60 actual sixth candidates: residual product40, guard product40
+uniform cubic square branch with lower endpoint marker impossible

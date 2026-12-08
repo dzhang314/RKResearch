@@ -1,0 +1,4 @@
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-causal-perturbation 4
+dirk14-width-nineteen-original-complete-audit 8
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-ingress 4
+Verified 3 direct mathematical endpoint manifests and all entries.

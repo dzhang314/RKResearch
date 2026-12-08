@@ -1,0 +1,3 @@
+q4 scaled moments are q3 scaled moments at half the parameter, including zero row
+three minors scale by 1,2,4 and the two-row incidence determinant by 8
+both original scalar coefficient normalizations transport with every physical denominator paid

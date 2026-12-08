@@ -1,0 +1,2 @@
+quadratic fixed divisor incl endpoint: all120 gates [103, 102, 99]
+paired cubic fixed labels: all20/60/120 gates [57, 83, 4]

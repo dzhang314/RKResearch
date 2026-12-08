@@ -1,0 +1,15 @@
+occupied host 5 exact factors (11, 44)
+occupied host 7 exact factors (15, 64)
+occupied host 9 exact factors (16, 64)
+origin exact projection factor degree68
+all seven large factors irreducible: exact residue products, Rabin and degree intersections
+linear fit: all30 occupied interior pairs and both origin pairs excluded
+all rational exceptions excluded; one midpoint exact marker residual 17/118098
+occupied mode 0 degree 11 prime 101 r 64 fibre [(51, 89, 51, 72, 47, ((9, 26), (74, 95)))]
+occupied mode 0 degree 44 prime 131 r 58 fibre [(91, 14, 91, 41, 12, ((15, 16), (95, 61)))]
+occupied mode 1 degree 15 prime 101 r 54 fibre [(51, 94, 29, 12, 34, ((22, 71), (74, 14)))]
+occupied mode 1 degree 64 prime 113 r 8 fibre [(93, 83, 54, 75, 48, ((24, 102), (43, 78)))]
+occupied mode 2 degree 16 prime 101 r 39 fibre [(51, 43, 74, 22, 51, ((55, 51), (78, 48)))]
+occupied mode 2 degree 64 prime 113 r 32 fibre [(107, 108, 69, 26, 26, ((35, 62), (44, 29)))]
+origin degree68 mod101 r14 complete fibre [(20, 39, 70, 95, ((8, 70), (99, 88)))]
+all occupied interior and origin shared-marker charts excluded

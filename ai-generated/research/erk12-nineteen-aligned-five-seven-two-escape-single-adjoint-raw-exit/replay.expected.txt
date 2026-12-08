@@ -1,0 +1,1 @@
+fixed reflected labels: only midpoint to endpoint can double; all29 other pairs product21 mod113

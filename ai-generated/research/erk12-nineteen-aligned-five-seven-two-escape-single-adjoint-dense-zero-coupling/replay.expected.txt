@@ -1,0 +1,2 @@
+all five shared fits (xi,S,R,q): [(7, 48, 15, 8), (21, 27, 77, 109), (57, 86, 71, 80), (93, 32, 5, 4), (107, 11, 28, 59)]
+all five p-primitive/marker gcds are one mod113

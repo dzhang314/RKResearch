@@ -13,3 +13,7 @@ on the preceding layer and put \(\gamma\) on the new stage diagonal. All other e
 The earlier quadratic upper bound, not the more costly general height-preserving lift, is the relevant comparison. This refinement does not improve the currently known unrestricted real minima.
 
 The exact arithmetic check below enumerates all rooted trees through order eight and verifies the denominator-cleared conditions at three distinct diagonal values modulo 101.
+
+## Isolated-defect corollary
+
+The prescribed-diagonal quadratic order construction (including the earlier one) is sufficient to remove the strict-SDIRK caveat in [the isolated-defect asymptotic theorem](../tree-isolation-sharp-growth/ASYMPTOTICS.md). Append the isolated-tree correction to a base of order at least \(n-1\), using the same prescribed diagonal. The base's quadratic stage cost is negligible relative to the worst-case isolated width. Hence the same precise logarithmic asymptotic holds for the largest minimum combined stage count of two order-at-least-\(n-1\) methods with that prescribed diagonal differing only on a selected order-\(n\) tree by a unit. This is an expressivity theorem, not a minimum ordinary-stage growth theorem.

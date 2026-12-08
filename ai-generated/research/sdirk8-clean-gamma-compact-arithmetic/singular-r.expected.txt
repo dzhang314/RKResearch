@@ -1,0 +1,5 @@
+raw R degrees [(25, 12), (25, 12), (25, 7), (25, 7)] deflations [[2, 0, 0, 0], [2, 0, 0, 0], [2, 0, 0, 0], [2, 0, 0, 0]] deflated degrees [(23, 12), (23, 12), (23, 7), (23, 7)] terms [276, 276, 177, 177]
+old singular nonvertical factor degree 222 factor count 9
+pair 2 3 cap 322 degree 288 g-order 24 gcd deg 264 rad degree 264 known overlap 222 extra 42
+pair 0 2 cap 437 degree 385 g-order 44 gcd deg 222 rad degree 222 known overlap 222 extra 0
+FINAL R-family support degrees 222 known 222 extra 0 receipt b9e888e924c47e5435844c24d9f32bfeee77f15e0e41926ff2b7777d7fe3caa6 bytes 28669

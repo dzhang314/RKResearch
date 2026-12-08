@@ -1,0 +1,13 @@
+exact Newton face chain and disjoint repeated roots PASS
+one-simple PASS roots 2 cap 11 rootNorm (865,) DNorm (577,) cofOrders [10, 12, 10, 12] pairs [0, 0, 10, 10, 16, 10] rows [4, 4, 4] det (10, 11, (750,)) raw total order 22 bits 62 receipt f9e6478d33b7adca2a5f268db5fbad261f763edc5f5052f8d434332a3d12131c bytes 4724
+one-plus precision insufficient at 11; extending to 19
+one-plus PASS roots 2 cap 19 rootNorm (166,) DNorm (436,) cofOrders [12, 14, 12, 14] pairs [0, 0, 12, 16, 16, 12] rows [6, 6, 6] det (8, 13, (337,)) raw total order 26 bits 171 receipt 178d33f0c26b4c5a89c6b1df73e8c4b2ffe589455f73af7015477d4c1908deff bytes 8652
+one-minus precision insufficient at 11; extending to 19
+one-minus PASS roots 2 cap 19 rootNorm (166,) DNorm (436,) cofOrders [12, 14, 12, 14] pairs [0, 0, 12, 16, 16, 12] rows [6, 6, 6] det (8, 13, (337,)) raw total order 26 bits 171 receipt 591bb12ff64d60d00bc3557f546dde0888d54b253ec1b4b98e3b59889315debc bytes 8651
+two-simple PASS roots 2 cap 11 rootNorm (809,) DNorm (1015,) cofOrders [10, 11, 10, 11] pairs [0, 0, 10, 11, 15, 10] rows [4, 4, 4] det (4, 9, (338,)) raw total order 16 bits 191 receipt ce24a4874bef867842f1b95104744bfd7098b1bf5abd7a86c288a5cfeaa67cdc bytes 10618
+two-504 PASS roots 2 cap 11 rootNorm (275,) DNorm (698,) cofOrders [11, 12, 11, 12] pairs [0, 0, 11, 14, 15, 11] rows [4, 4, 4] det (3, 7, (1024,)) raw total order 15 bits 170 receipt 025d8606d8a81a5a8bacde73eba23f0752150e3300215522ef17ad8b9e199675 bytes 10734
+two-minus224 PASS roots 2 cap 11 rootNorm (83,) DNorm (508,) cofOrders [11, 12, 11, 12] pairs [0, 0, 11, 14, 15, 11] rows [5, 5, 5] det (3, 6, (708,)) raw total order 18 bits 214 receipt f46da0e4bffd34127fa34351fd55b29c0172a5e562bd69e53bf101a3734aebf1 bytes 11002
+C-simple PASS roots 2 cap 11 rootNorm (929, 920) DNorm (96, 425) cofOrders [3, 4, 4, 5] pairs [0, 0, 3, 5, 4, 3] rows [3, 3, 3] det (3, 4, (584, 1016)) raw total order 12 bits 129 receipt d55e5e7d28b5a403f19a475c6963ed60128cf2c7e2b85d05bec33fa50d1735e1 bytes 7373
+C-repeat precision insufficient at 11; extending to 19
+C-repeat PASS roots 4 cap 19 rootNorm (12, 979) DNorm (578, 358) cofOrders [4, 5, 5, 6] pairs [0, 0, 4, 8, 4, 4] rows [3, 3, 3] det (2, 9, (52, 471)) raw total order 11 bits 237 receipt ed2f114946075ddf867d868fb1c83d8ff039d4c134a3a845ecfc77505dacac1b bytes 16564
+PAID 18 OF 18 FINAL LEAVES EXACT f7e1b2d37097815b84693c046fcf208e02b96ad7356a668596dd7d6b4dd5b761 bytes 78381

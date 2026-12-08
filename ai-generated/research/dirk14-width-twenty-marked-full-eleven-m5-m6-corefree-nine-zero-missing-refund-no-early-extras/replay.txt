@@ -1,0 +1,6 @@
+dirk14-width-twenty-marked-full-eleven-m5-m6-corefree-nine-zero-missing-refund-sigma-cut 5
+Verified 1 direct mathematical endpoint manifests and all entries.
+Early confluent constant ratio: p=1237, roles=360, product=204.
+Early confluent constant ratio: p=2591, roles=360, product=1110.
+Gap confluent affine ratio: p=1237, roles=15, products=(500, 165, 117).
+Gap confluent affine ratio: p=1361, roles=15, products=(8, 48, 422).

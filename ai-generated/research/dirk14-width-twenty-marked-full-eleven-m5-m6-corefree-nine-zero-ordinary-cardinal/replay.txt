@@ -1,0 +1,6 @@
+dirk14-width-twenty-marked-full-eleven-m5-m6-corefree-nine-zero-pole-chronology 4
+dirk14-width-twenty-marked-full-eleven-m5-m6-reverse-ingress 4
+Verified 2 direct mathematical endpoint manifests and all entries.
+Proper distinct cardinal integrals: p=1237, roles=30, product=263.
+Proper distinct cardinal integrals: p=1361, roles=30, product=141.
+Denominator-free early second-proper primitive contact = -u^3 (u-2)^3.

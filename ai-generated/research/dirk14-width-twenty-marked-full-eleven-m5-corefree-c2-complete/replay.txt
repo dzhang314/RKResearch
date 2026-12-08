@@ -1,0 +1,11 @@
+dirk14-width-twenty-marked-full-eleven-m5-m6-corefree-live-rank-dispatch 4
+dirk14-width-twenty-marked-full-eleven-m5-m6-corefree-zero-pools-complete 5
+dirk14-width-twenty-marked-full-eleven-m5-corefree-live-rank-three-complete 5
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-two-fifth-rank-three-causal-cut-profile 4
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-two-missing-refund-fifth-rank-four-complete 4
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-two-complete 4
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-two-fifth-rank-three-regular-clean-five-seven 5
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-two-fifth-rank-three-singular-pole-census 4
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-two-fifth-rank-three-visible-clean-five-six 4
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-two-fifth-rank-three-singular-clean-five-complete 4
+Verified 10 direct mathematical endpoint manifests and all entries.

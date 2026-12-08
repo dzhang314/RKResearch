@@ -1,0 +1,13 @@
+dirk14-width-twenty-marked-full-eleven-m5-m6-corefree-live-rank-three-two-clean-dispatch 4
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-three-first-four-complete 4
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-three-early-distinct-interpositions-complete 4
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-three-missing-refund-complete 5
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-three-full-refund-complete 5
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-three-complete 4
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-three-multiple-chronology 5
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-three-zero-base-chronology 5
+Verified 8 direct mathematical endpoint manifests and all entries.
+Two head-only extras, s=6: quadratic/cubic coefficients force 11/4*(rho-1)^2=0.
+Two head-only extras, s=7: quadratic/cubic coefficients force 1/5*(rho-1)^2=0.
+Two head-only extras, s=8: quadratic/cubic coefficients force 65/6*(rho-1)^2=0.
+Two head-only extras, s=9: quadratic/cubic coefficients force 1*(rho-1)^2=0.

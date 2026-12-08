@@ -1,0 +1,12 @@
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-one-core-live-profile-dispatch 4
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-one-core-live-remaining-rank-window-dispatch 4
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-three-zero-base-chronology 5
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-three-sole-residual-complete 5
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-three-multiple-chronology 5
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-three-full-refund-complete 5
+Verified 6 direct mathematical endpoint manifests and all entries.
+s=6: exact two-extra determinant denominator scale 60
+s=7: exact two-extra determinant denominator scale 120
+s=8: exact two-extra determinant denominator scale 210
+s=9: exact two-extra determinant denominator scale 336
+All four finite roles: nonzero under the actual distinctness and hull guards.

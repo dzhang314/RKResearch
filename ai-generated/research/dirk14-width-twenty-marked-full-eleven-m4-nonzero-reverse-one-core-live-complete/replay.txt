@@ -1,0 +1,13 @@
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-one-core-live-profile-dispatch 4
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-one-core-live-anchored-ordinary-invisible-all-ranks-complete 4
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-one-core-live-delayed-core-moving-fourth-complete 4
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-one-core-live-invariant-fourth-ranktwo-complete 4
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-one-core-live-visible-delayed-fifth-pole-complete 4
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-one-core-live-invisible-delayed-fifth-zero-remainder-complete 4
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-one-core-live-ranktwo-missing-fifth-four-complete 4
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-one-core-live-ranktwo-missing-fifth-invariant-complete 4
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-one-core-live-ranktwo-missing-fifth-ordinary-coupled-complete 4
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-one-core-live-anchored-rankthree-complete 4
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-one-core-live-anchored-rankfour-complete 4
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-one-core-live-nonc2-rankthree-moving-fourth-complete 4
+Verified 12 direct mathematical endpoint manifests and all entries.

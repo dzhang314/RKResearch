@@ -1,0 +1,11 @@
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-one-core-live-profile-dispatch 4
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-one-core-live-anchored-ordinary-invisible-all-ranks-complete 4
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-one-core-live-anchored-rankthree-moving-ordinary-coupled-complete 4
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-one-core-live-anchored-rankthree-moving-visible-cubic-complete 4
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-one-core-live-anchored-rankthree-full-refund-complete 5
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-three-anchored-cut 4
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-three-uninterrupted-complete 5
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-three-first-four-complete 4
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-three-early-distinct-interpositions-complete 4
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-three-missing-refund-complete 5
+Verified 10 direct mathematical endpoint manifests and all entries.

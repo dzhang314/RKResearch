@@ -1,0 +1,9 @@
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-one-core-live-profile-dispatch 4
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-one-core-live-remaining-rank-window-dispatch 4
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-one-core-live-nonc2-ranktwo-complete 4
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-one-core-live-rankthree-moving-fourth-all-stage-orders 5
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-one-core-live-anchored-rankthree-full-refund-complete 5
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-one-core-live-anchored-rankthree-complete 4
+dirk14-width-twenty-marked-full-eleven-m3-corefree-nonc2-complete 4
+dirk14-width-twenty-marked-live-nonc2-final-mesh 7
+Verified 8 direct mathematical endpoint manifests and all entries.

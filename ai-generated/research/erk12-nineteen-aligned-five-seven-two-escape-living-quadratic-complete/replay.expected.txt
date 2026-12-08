@@ -1,0 +1,13 @@
+exact quadratic marker resultant: degrees 10 8 9
+symmetric degree 9 centered squared degree 44 nonsymmetric degree 88
+irreducibility reduction 19 [1, 8] degree intersection size 4
+irreducibility reduction 23 [2, 2, 2, 3] degree intersection size 2
+irreducibility reduction 19 [9, 9, 11, 11, 22, 26] degree intersection size 29
+irreducibility reduction 23 [6, 12, 12, 18, 18, 22] degree intersection size 10
+irreducibility reduction 37 [4, 84] degree intersection size 2
+good place 19 S,R 1 7 p,q,a,b 3 3 2 2 remainder coefficients 13 18 13 18
+moment matrix [[6, 3, 9], [3, 9, 12], [9, 12, 1], [12, 1, 2]] minors [12, 18, 7, 10]
+nonsymmetric good place T,U 3 16 common residue factor degree 1
+good place 41 S,R 4 38 p,q,a,b 28 12 8 9 remainder coefficients 35 4 6 10
+moment matrix [[18, 40, 31], [40, 31, 31], [31, 31, 12], [31, 12, 11]] minors [26, 0, 16, 12]
+complete characteristic-zero coefficient-field and moment rank certificate PASS

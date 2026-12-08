@@ -1,0 +1,3 @@
+all three linear ratio factors and actual determinant PASS
+opposed quartics resultant 11563302360974998162636800000
+quadratic two-clock parameters and positive discriminant PASS

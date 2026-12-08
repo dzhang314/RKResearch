@@ -1,0 +1,7 @@
+zero marker all60 fixed triples excluded, product 153
+linear shared scale residue 53 W 24 all five eta gcds 0
+linear shared scale residue 115 W 30 all five eta gcds 0
+quadratic r=3 residue 7 W 114 all scale resultants [124, 119, 3, 19, 127]
+quadratic r=3 residue 124 W 58 all scale resultants [23, 63, 31, 43, 3]
+all marker-zero/linear exclusions and shared quadratic finite-scale certificate PASS
+old guarded four-clean residue: affine root 6, F(scale*root) 14 mod101; shared pole impossible

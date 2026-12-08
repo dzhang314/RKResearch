@@ -1,0 +1,3 @@
+cardinal, marked-row, and affine calibration identities PASS
+three exact ratio factors, two eliminants and final determinant PASS
+complete fixed tuples 60 products 83 2 99

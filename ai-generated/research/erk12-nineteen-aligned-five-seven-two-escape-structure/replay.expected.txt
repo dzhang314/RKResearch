@@ -1,0 +1,4 @@
+fixed endpoint and five orthogonality identities PASS
+fixed primitive gates 65 142 pair gates 10 108
+two-primitive relation PASS
+rank, grade, and quiet-count budgets PASS

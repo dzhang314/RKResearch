@@ -1,0 +1,10 @@
+original H4/rho congruence: exact
+exact resultants: (24,24,16), (20,12,4), (72,0,8), (48,0,4)
+projection factors: midpoint degree40, four-host norm degree160, positive 9r^2-23r+15
+degree40 and degree160 irreducible: exact residue Frobenius and degree intersections
+rational 3/2 2 all five host scale gcds one mod113
+rational 3/2 9/7 all five host scale gcds one mod113
+rational 5/6 55/57 all five host scale gcds one mod113
+degree 40 mod 103 r 10 complete fibre [(52, 76, 93, 40, ((6, 100), (54, 25)))]
+degree 160 mod 109 r 105 complete fibre [(39, 18, 86, 46, ((74, 88), (102, 54)))]
+entire shared quadratic six-dirty chart excluded

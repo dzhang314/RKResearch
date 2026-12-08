@@ -1,0 +1,3 @@
+zero-middle-ratio and three-scored-label guard identities PASS
+reflected two-root primitive and second-clock identities PASS
+raw and quiet rank/count and actual grade budgets PASS

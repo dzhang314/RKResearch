@@ -1,0 +1,3 @@
+linear sixth-dirty exclusion: determinant and both specialized gcds PASS
+quadratic residual coefficient determinant and double-root gate PASS
+sextic guarded specialization: actual extra dirty would have zero fitted value PASS

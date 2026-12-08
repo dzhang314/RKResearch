@@ -1,0 +1,2 @@
+no distinct fixed ratio-two roots, resultant 9470110712832
+true clean/raw/prefix/tail ranks and shared-root quotient identities PASS

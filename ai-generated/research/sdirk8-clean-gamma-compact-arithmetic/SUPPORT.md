@@ -9,3 +9,5 @@ The exact characteristic-zero vertical guard replay proves the common V³(V−1)
 Run `bash replay-support.sh | diff -u support.expected.txt -` from this directory. The checker regenerates the needed coefficient tapes in a temporary directory, verifies their exact hashes, and removes them on exit. The repository stores only the source and deterministic status hashes, not repeated dense bivariate or resultant tables.
 
 The remaining work is native proof of the physical row, polynomial and residue transformations, the finite support identity, and the final punctured vertical and gamma-small transports. Neither the unrestricted SDIRK8 lower bound nor the stronger native theorem is claimed here.
+
+The supplementary infinity-chart checker explicitly verifies a unit determinant for all ten rejected charts, including limiting T at degree 42. This avoids relying on irreducibility or treating nonzero elements of a coefficient quotient as automatically invertible. Its receipt is c3df193e308d6b9f1ec9d32cfc501eba228e99fe53cfaeaaa28b715211c007c3.

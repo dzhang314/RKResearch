@@ -37,3 +37,6 @@ echo 'All 328 archived regular base degrees checked 15f1e92cc03f133c7be83e8c5b85
 python -B "$d/exact-vertical-row-guard.py" > "$tmp/guard.log"
 grep -q '6e53d8300b10593eb4ae5ed689a58b6b522bbbfe6040ce342bbe3c7ba215df1f' "$tmp/guard.log"
 echo 'Exact characteristic-zero vertical factor 6e53d8300b10593eb4ae5ed689a58b6b522bbbfe6040ce342bbe3c7ba215df1f'
+python -B "$d/singular-infinity-unit-supplement.py" "$R" "$C" > "$tmp/infty.log"
+grep -q 'c3df193e308d6b9f1ec9d32cfc501eba228e99fe53cfaeaaa28b715211c007c3' "$tmp/infty.log"
+echo 'Ten rejected infinity charts have unit determinants c3df193e308d6b9f1ec9d32cfc501eba228e99fe53cfaeaaa28b715211c007c3'

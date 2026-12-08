@@ -1,0 +1,17 @@
+module
+
+import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveVerticalPhysical
+
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.ArchiveQ0.ExteriorPencil.ReducedDeck.reduced_middle_map
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.ArchiveQ0.ExteriorPencil.ReducedDeck.reduced_fifth_map
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.ArchiveQ0.ExteriorPencil.ReducedDeck.reduced_deck_map
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_raw_normalized_R_map
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_raw_reduced_deck_map
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_raw_reduced_rho_map
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_raw_divided_row_map
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_raw_vertical_row_read
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_vertical_quotient_map
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_vertical_row_map
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_vertical_minor_map
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.actual_vertical_quotient_minors
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.actual_vertical_residue_minors

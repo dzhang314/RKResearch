@@ -1,0 +1,9 @@
+module
+
+import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveRawReducedPhysical
+
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_raw_reduced_factor
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_raw_reduced_primitive
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.actual_raw_reduced_deck_fits
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.actual_raw_reduced_fifth
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.actual_raw_divided_minors

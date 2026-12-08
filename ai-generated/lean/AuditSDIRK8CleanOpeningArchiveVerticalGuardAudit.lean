@@ -1,0 +1,21 @@
+module
+
+import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveVerticalGuard
+
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.vertical_factor_dvd_guard
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.verticalFactor_map
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.rear_shift_vertical_factor
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.vertical_BE_factor
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.vertical_ZE_factor
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_divided_vertical_brackets_zero
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.signed_cut_terminal
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_divided_vertical_nodal
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_divided_vertical_row_zero
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_divided_E_map
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_divided_row_map
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_divided_row_center_dvd
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.raw_rear_pair_defect
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_raw_row_center_dvd
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_raw_vertical_product_dvd
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.rearGuard_monic
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.archive_raw_vertical_factor

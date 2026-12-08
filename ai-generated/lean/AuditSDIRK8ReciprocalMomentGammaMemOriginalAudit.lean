@@ -1,0 +1,4 @@
+module
+import RKCert.ReviewedNative.SDIRK8ReciprocalMomentGammaMemOriginal
+
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Moment.actual_clean_gamma_mem

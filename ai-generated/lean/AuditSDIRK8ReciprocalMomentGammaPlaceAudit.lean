@@ -1,0 +1,5 @@
+module
+import RKCert.ReviewedNative.SDIRK8ReciprocalMomentGammaPlace
+
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Moment.clean_1031_place
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Moment.actual_clean_gamma_integral_place_of_scales

@@ -17,3 +17,20 @@ The exact arithmetic check below enumerates all rooted trees through order eight
 ## Isolated-defect corollary
 
 The prescribed-diagonal quadratic order construction (including the earlier one) is sufficient to remove the strict-SDIRK caveat in [the isolated-defect asymptotic theorem](../tree-isolation-sharp-growth/ASYMPTOTICS.md). Append the isolated-tree correction to a base of order at least \(n-1\), using the same prescribed diagonal. The base's quadratic stage cost is negligible relative to the worst-case isolated width. Hence the same precise logarithmic asymptotic holds for the largest minimum combined stage count of two order-at-least-\(n-1\) methods with that prescribed diagonal differing only on a selected order-\(n\) tree by a unit. This is an expressivity theorem, not a minimum ordinary-stage growth theorem.
+
+## Exact order with only one additional stage
+
+For \(p\ge2\) the exact-order bound improves further to \(p(p+1)/2\), saving \(p\) stages relative to the original prescribed-diagonal ledger. Add just one more stage to the final layer, at clock \(\gamma+p\), using the same preceding-layer interpolation formula. In the case \(p=2\), use the three stages with clocks \(\gamma,\gamma+1,\gamma+2\), with coefficients 1 and 2 from the first stage respectively. Each final stage remains exact through grade \(p\).
+
+Define the linear functional \(L\) on polynomials of degree at most \(p\) by
+\[
+L(X^k)\coloneqq
+\begin{cases}
+1/(k+1),&0\le k<p,\\
+0,&k=p.
+\end{cases}
+\]
+Choose the output weights \(b_j=L(\ell_j)\), where \(\ell_j\) is the Lagrange basis on the \(p+1\) final clocks. The differences have absolute value at most \(p\), so no denominator not already inverted by \(p!\) occurs. For every tree through order \(p\), the polynomial stage weights give the required output using the first \(p\) moments of \(L\). But for the order-\((p+1)\) bush the elementary weight is exactly \(L(X^p)=0\). The denominator-cleared order condition therefore fails by the unit \(-1\), even when \((p+1)!\) is not invertible.
+
+For \(p=1\), take the first two translated stages with weights \(\gamma+1,-\gamma\): their sum is 1 and the next bush weight vanishes. Thus exact order needs at most two stages in this case. The new exact replay checks 1,062 lower-order conditions and 24 zero bush weights, over the same three diagonals modulo 101. The earlier path padding remains valid independently, but is no longer needed for this improved existence bound.
+

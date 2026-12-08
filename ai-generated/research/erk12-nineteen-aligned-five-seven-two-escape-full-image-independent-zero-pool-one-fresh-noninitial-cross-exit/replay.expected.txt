@@ -1,0 +1,16 @@
+known cross fresh quadratic test (5,2,2); primitive resultant gate (36,24), 925 terms
+exact CRT resultant degree2064, bound bits9347, primes154, modulus bits9395
+exact guarded factorization D5(t)^56 D5(2t)^56 leaves degree340 and1164
+degree340 irreducibility
+irreducible degree pattern 19 [2, 5, 65, 268] common possible degrees 16
+irreducible degree pattern 23 [1, 1, 1, 1, 2, 12, 12, 14, 21, 21, 31, 223] common possible degrees 14
+irreducible degree pattern 29 [4, 4, 59, 273] common possible degrees 4
+irreducible degree pattern 37 [1, 1, 3, 3, 46, 140, 146] common possible degrees 2
+degree1164 irreducibility
+irreducible degree pattern 19 [1, 2, 3, 4, 6, 9, 18, 47, 51, 159, 864] common possible degrees 544
+irreducible degree pattern 31 [8, 10, 69, 327, 353, 397] common possible degrees 16
+irreducible degree pattern 37 [3, 22, 315, 411, 413] common possible degrees 2
+degree340 good place23 t21,u2, N [16, 2, 10, 19, 1] same unique physical gcd [19, 1]
+degree340 excluded by exact zero adjugate product and nonzero collision reduction
+degree1164 good place19 t11,u7, b8,c0, Hnew [1, 11, 1] square determinant [10, 6, 12] resultant17
+one-fresh noninitial harmonic cross zero-pool chart excluded

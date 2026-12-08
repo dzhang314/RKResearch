@@ -1,0 +1,10 @@
+generic unordered-pair norm degrees (30,6,6,5,5), coefficient total degree6, 1925 terms
+one-fresh no-cross equal scales: diagonal gate degrees126,68, common gcd exactly guarded degree28
+shared-half Cramer numerators (16,4), fresh gate (126,24), 2875 terms
+shared-half exact resultant degree552 / guarded D5(2(1-t))^24 = degree432
+irreducible degree pattern 19 [2, 15, 80, 111, 224] common possible degrees 32
+irreducible degree pattern 23 [2, 2, 7, 18, 52, 56, 138, 157] common possible degrees 10
+irreducible degree pattern 31 [1, 10, 36, 109, 109, 167] common possible degrees 2
+shared-half good place71 t=28,w=61; early labels [28, 56, 55, 15] N [9, 26, 56, 1, 1]
+all qualifying fresh-pair/silent assignments and exact square determinant [(48, 50, 54, 16), (48, 50, 60, 40)]
+one-fresh one-repeat shared-half and no-cross equal-scale zero-pool charts excluded

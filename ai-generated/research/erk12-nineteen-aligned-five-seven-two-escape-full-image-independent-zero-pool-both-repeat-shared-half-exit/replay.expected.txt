@@ -1,0 +1,10 @@
+exact Cauchy determinant degrees (20,4,4); nested resultants degrees (88,16), 384
+exact guarded factorization: D5(2t)^16 D5(2(1-t))^16 times primitive degree 224 (nonzero scalar)
+irreducible degree pattern 19 [2, 2, 4, 40, 176] common possible degrees 20
+irreducible degree pattern 23 [2, 26, 196] common possible degrees 4
+irreducible degree pattern 31 [18, 52, 77, 77] common possible degrees 2
+degree 224 factor irreducible over Q
+good place p=67, t=59; unique gcd roots z=37, w=52; both quartic leaders units
+early distinct nonfixed labels [59, 51, 39, 50, 2] monic recovered Hnew [10, 37, 36, 1]
+silent diagonal polynomial [20, 25, 21, 0, 58] resultant with Hnew = 18 mod 67
+both-repeat zero-pool shared-half-clock chart excluded

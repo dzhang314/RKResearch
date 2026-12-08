@@ -1,0 +1,44 @@
+common Cramer numerators bidegrees (8,8); two stripped repeat gates (36,32),(32,36)
+exact diagonal degree68 / guarded quartics powers3,4 = degree40
+irreducible degree pattern 19 [3, 6, 7, 24] common possible degrees 16
+irreducible degree pattern 31 [1, 3, 6, 30] common possible degrees 12
+irreducible degree pattern 37 [2, 5, 16, 17] common possible degrees 4
+irreducible degree pattern 41 [1, 1, 3, 35] common possible degrees 2
+degree40 factor irreducible over Q
+good place p=41, t=u=9, unique z=w=5; both repeat quartic leaders units
+six distinct nonfixed labels [9, 18, 33, 24, 4, 38] remaining degree-four hull [28, 28, 14, 39, 1]
+monic new quadratic [25, 40, 1] silent diagonal polynomial [13, 10, 31] resultant 2
+both-repeat no-cross equal-scale zero-pool chart excluded
+asymmetric symmetric-variable gates (36,34),(35,33)
+CRT resultant bound bits10854, 178 distinct proven primes, modulus bits10859, exact degree1126
+factor inventory [(4, 3), (4, 6), (4, 9), (4, 9), (4, 12), (4, 12), (4, 12), (4, 16), (4, 16), (8, 12)] and degree154,496
+small factor degree 4 multiplicity 3 common gcd degree 1 radical covered by early-label guard
+small factor degree 4 multiplicity 6 common gcd degree 2 radical covered by early-label guard
+small factor degree 4 multiplicity 9 common gcd degree 3 radical covered by early-label guard
+small factor degree 4 multiplicity 9 common gcd degree 3 radical covered by early-label guard
+small factor degree 4 multiplicity 12 common gcd degree 3 radical covered by early-label guard
+small factor degree 4 multiplicity 12 common gcd degree 3 radical covered by early-label guard
+small factor degree 4 multiplicity 12 common gcd degree 3 radical covered by early-label guard
+small factor degree 4 multiplicity 16 common gcd degree 4 radical covered by early-label guard
+small factor degree 4 multiplicity 16 common gcd degree 4 radical covered by early-label guard
+small factor degree 8 multiplicity 12 common gcd degree 3 radical covered by early-label guard
+all ten small factors excluded exactly
+degree154 irreducibility
+irreducible degree pattern 17 [1, 1, 75, 77] common possible degrees 11
+irreducible degree pattern 19 [1, 2, 2, 5, 6, 9, 129] common possible degrees 6
+irreducible degree pattern 31 [1, 5, 44, 104] common possible degrees 4
+irreducible degree pattern 41 [4, 5, 9, 23, 113] common possible degrees 2
+degree496 irreducibility
+irreducible degree pattern 23 [1, 1, 2, 2, 20, 31, 63, 153, 223] common possible degrees 221
+irreducible degree pattern 29 [1, 1, 4, 5, 8, 8, 12, 19, 20, 97, 112, 209] common possible degrees 185
+irreducible degree pattern 31 [1, 3, 5, 20, 64, 81, 124, 198] common possible degrees 74
+irreducible degree pattern 37 [1, 1, 2, 11, 21, 44, 416] common possible degrees 22
+irreducible degree pattern 41 [3, 4, 5, 7, 23, 37, 164, 253] common possible degrees 14
+irreducible degree pattern 47 [2, 10, 15, 469] common possible degrees 2
+degree154 collision place 37, s=25,p=2, t,u 15 10 monic N [0, 3, 27, 24, 1] same unique physical gcd [3, 1]
+degree154 collision place 37, s=25,p=2, t,u 10 15 monic N [18, 15, 31, 9, 1] same unique physical gcd [33, 1]
+degree154 excluded by nonzero adjugate product at its good collision place
+degree496 good place 37, s=8,p=26, t,u 33 12 z,w 9 20 Hnew [10, 21, 1] I [13, 22, 25] resultant22
+degree496 good place 37, s=8,p=26, t,u 12 33 z,w 20 9 Hnew [32, 14, 1] I [23, 2, 25] resultant22
+degree496 excluded by actual silent diagonal
+entire both-repeat no-cross zero-pool chart excluded

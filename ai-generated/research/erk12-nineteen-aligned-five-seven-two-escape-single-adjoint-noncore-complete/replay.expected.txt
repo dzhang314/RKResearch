@@ -1,0 +1,8 @@
+origin projection exact degrees (35,30),115; residual factor degree68
+degree68 irreducible by certified factor degrees at 13,19,41
+linear r=2: both residue s roots, scale gcd one at 131
+all three rational exceptional pairs: scale gcd one at 101
+degree68 good place p101 r14: s,scale,W,slope [(20, 39, 70, 95)]
+exact congruence rho H4 = K4 modulo D
+dense affine remainder 98 X + 28: read 69, required 52, residual 17 mod101
+entire dense origin marker impossible

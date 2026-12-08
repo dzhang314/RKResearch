@@ -1,0 +1,9 @@
+module
+import RKCert.ReviewedNative.SDIRK8ReciprocalMomentGammaMem
+
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Moment.lifted_ordinary_first
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Moment.lifted_ordinary_second
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Moment.one_center_impossible_of_deck
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Moment.zero_center_impossible_of_deck
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Moment.actual_ordinary_deck_family
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.Moment.actual_clean_gamma_mem_of_scales

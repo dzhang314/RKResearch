@@ -1,0 +1,4 @@
+I: dirty v=d_rev=g=0 forces S1=Sy=0 and R=0
+III: dirty v=d_rev=g=0 forces Sy=Sz=0 and R=0
+II: dirty d_rev=-v/2, g=0 forces S1=Sy=0 and R=0
+all three exact reverse exceptional dirty repairs certified

@@ -82,3 +82,49 @@ Over the universal ring itself the uncorrected construction already has exact or
 The integrand has constant nonzero sign on \(0<X<1\); the error is an element of \(\mathbb Z[1/p!]\) by its original paid-width expression. This does not by itself prove failure in positive characteristic. The path correction gives one witness valid uniformly over all the stated rings and all prescribed diagonals.
 
 The [Euler extrapolation bounds](EULER-EXTRAPOLATION.md) are smaller when no common diagonal is prescribed: \(1+p(p-1)/2\) stages for ERK with merged origins and \(p(p+1)/2\) for DIRK with variable unit diagonal. Here the extra flexibility is an arbitrarily prescribed **single** diagonal value, not an improved minimum stage count.
+
+## Exact minimum at order three
+
+Over every nonzero commutative unital ring with 6 invertible, the minimum
+number of stages for exact order three and prescribed common diagonal
+\(\gamma\) is two if \(\gamma^2-\gamma+1/6=0\), and three otherwise.
+The same holds for order at least three.
+
+For two stages, write the subdiagonal as \(u\). Consistency and the first
+moment give \(b_2u=1/2-\gamma\), so the chain weight is
+\(\gamma^2+2\gamma b_2u=\gamma-\gamma^2\).
+Consequently order three requires the displayed quadratic. Conversely,
+take \(u=1-2\gamma\) and both weights equal to \(1/2\).
+The four conditions through order three follow by substitution.
+The cleared next-chain defect is, up to sign, \(4\gamma-1\), a unit
+because \((4\gamma-1)(3-4\gamma)=-1/3\) under the quadratic.
+One stage is impossible: consistency and the first moment force
+\(b_1=1,\gamma=1/2\), violating the third bush condition.
+
+For three stages set
+\[
+u=2/3,\quad w=6(\gamma^2-\gamma+1/6),\quad
+v\in\{2\gamma,2/3-2\gamma\},
+\]
+\[
+A=\begin{pmatrix}\gamma&0&0\\u&\gamma&0\\v-w&w&\gamma\end{pmatrix},
+\qquad
+b_3=1/4,\quad b_2=(1/2-\gamma-v/4)/u,\quad b_1=1-b_2-b_3.
+\]
+Both choices have shifted first and second quadrature moments
+\(m_1=1/2-\gamma\), \(m_2=1/3-\gamma+\gamma^2\), since
+\(v(v-u)/4=m_2-um_1\). The chain weight is
+\(\gamma-\gamma^2+uw/4=1/6\).
+Thus both constructions satisfy order three, even with coincident clocks.
+
+If both had order four, their common denominator \((1-\gamma z)^3\)
+and numerator degree at most three would force
+\(P(\gamma)=1-12\gamma+36\gamma^2-24\gamma^3=0\).
+Their third quadrature moments differ by
+\(\gamma(\gamma-1/3)(4\gamma-2/3)\).
+Reduce modulo a maximal ideal; the latter expression forces
+\(\gamma\in\{0,1/3,1/6\}\), but the corresponding values of \(P\)
+are \(1,1/9,-1/9\), all nonzero in characteristic other than 2 or 3.
+Thus at least one construction has exact order three. Over a local
+ring at least one construction has a unit fourth-grade defect.
+This proof uses only inverses of 2 and 3 and is not a Lean certificate.

@@ -34,3 +34,20 @@ Choose the output weights \(b_j=L(\ell_j)\), where \(\ell_j\) is the Lagrange ba
 
 For \(p=1\), take the first two translated stages with weights \(\gamma+1,-\gamma\): their sum is 1 and the next bush weight vanishes. Thus exact order needs at most two stages in this case. The new exact replay checks 1,062 lower-order conditions and 24 zero bush weights, over the same three diagonals modulo 101. The earlier path padding remains valid independently, but is no longer needed for this improved existence bound.
 
+
+## Exact order at the smaller at-least-order stage budget
+
+If the next-grade residual is required only to be nonzero, rather than to be a unit for one universal tableau, no additional stage is needed. For \(p\ge3\), keep all preceding interpolation blocks and use \(p\) final clocks \(h,h+1,\ldots,h+p-1\), where \(h\in\{0,\ldots,p\}\). Each final stage is exact through grade \(p\) by the same interpolation argument.
+
+Write \(q_h(X)=\prod_{j=0}^{p-1}(X-h-j)\). The degree-\((p-1)\) interpolant of \(X^p\) at these clocks is \(X^p-q_h(X)\). Therefore the denominator-cleared order-\((p+1)\) bush residual is
+\[
+E(h)=1+(p+1)\sum_{k=0}^{p-1}\frac{[X^k]q_h(X)}{k+1}.
+\]
+Its leading coefficient as a polynomial in \(h\) is \((p+1)(-1)^p\). Consequently the \(p\)-th forward difference is \((p+1)(-1)^p p!\). If all \(p+1\) candidate residues vanish, this identity makes \(p+1=0\) in the coefficient ring, in which case \(E(h)=1\), a contradiction. At least one candidate has exact order \(p\) with \(p(p+1)/2-1\) stages.
+
+For \(p=2\), use the two stages with clocks \(\gamma,\gamma+t\), \(t=\pm1\), and ordinary two-point Lagrange integration. Their cleared grade-three bush residuals are
+\[
+E_t=1-3\gamma-\frac32t+3\gamma^2+3\gamma t.
+\]
+If both vanish, the cleared condition makes \(3\) a unit; subtracting them gives \(\gamma=1/2\), but then \(E_t=1/4\ne0\). Thus the same stage budget works for order two. Over a local ring the candidate can be chosen to have a unit residual by reducing modulo its maximal ideal. Over a general ring the preceding argument proves a nonzero residual, not necessarily a unit simultaneously at every maximal ideal. The previous one-extra-stage construction retains its stronger uniform zero-bush certificate.
+

@@ -78,3 +78,29 @@ for p in range(1,9):
         bad+=1
 print('exact-order lower checks:',lo,'zero bush:',bad)
 print('exact-order stage counts:',2,*(p*(p+1)//2 for p in range(2,9)))
+
+# A finite family of final grids at the smaller width.
+cases=0
+largest=0
+for mod in (5,7,11,13,17,19,23):
+    for p in range(3,mod):
+        vals=[]
+        for h in range(p+1):
+            poly=[1]
+            for j in range(p):
+                new=[0]*(len(poly)+1)
+                for k,c in enumerate(poly):
+                    new[k]=(new[k]-(h+j)*c)%mod
+                    new[k+1]=(new[k+1]+c)%mod
+                poly=new
+            E=(1+(p+1)*sum(poly[k]*pow(k+1,-1,mod) for k in range(p)))%mod
+            vals.append(E)
+        assert any(vals)
+        largest=max(largest,vals.count(0))
+        cases+=1
+    for g in range(mod):
+        vals=[(1-3*g-3*t*pow(2,-1,mod)+3*g*g+3*g*t)%mod for t in (1,-1)]
+        assert any(vals)
+        cases+=1
+assert cases==169
+print('choice-based exact-order cases:',cases,'largest number of zero shifts:',largest)

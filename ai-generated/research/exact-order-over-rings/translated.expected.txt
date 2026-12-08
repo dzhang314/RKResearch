@@ -2,3 +2,4 @@ checks: 1059
 stage counts: 2 5 9 14 20 27 35
 exact-order lower checks: 1062 zero bush: 24
 exact-order stage counts: 2 3 6 10 15 21 28 36
+choice-based exact-order cases: 169 largest number of zero shifts: 4

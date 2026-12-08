@@ -1,0 +1,8 @@
+dirk14-width-twenty-marked-full-eleven-m6-corefree-live-rank-two-invariant-fourth-terminal-residue 4
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-two-uninterrupted-seven-nonzero-residual 5
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-two-uninterrupted-seven-complete 5
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-two-first-five-distinct-extras 4
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-two-first-five-complete 5
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-two-one-early-distinct-extra-complete 4
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-two-invisible-fourth-complete 4
+Verified 7 direct mathematical endpoint manifests and all entries.

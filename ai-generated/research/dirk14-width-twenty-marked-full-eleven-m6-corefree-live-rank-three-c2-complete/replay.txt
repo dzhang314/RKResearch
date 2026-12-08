@@ -1,0 +1,11 @@
+dirk14-width-twenty-marked-full-eleven-m5-m6-corefree-live-rank-three-two-clean-dispatch 4
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-two-first-five-complete 5
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-three-uninterrupted-complete 5
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-three-own-fifth-pair-complete 5
+dirk14-width-twenty-marked-full-eleven-m4-corefree-live-rank-three-full-refund-complete 5
+dirk14-width-twenty-marked-full-eleven-m5-m6-corefree-live-rank-dispatch 4
+dirk14-width-twenty-marked-full-eleven-m5-corefree-live-rank-three-complete 5
+Verified 7 direct mathematical endpoint manifests and all entries.
+Quadratic reweight determinant: 24 s^2 (s-1) / ((s-5)(s-4)^2(s-3)^3(s-2)^3).
+Fourth scalar equation residual: -s(s-1)(s+1) / (5(s-6)(s-5)(s-4)).
+At s=-1, all normalized moments through degree seven are 2/(k+2).

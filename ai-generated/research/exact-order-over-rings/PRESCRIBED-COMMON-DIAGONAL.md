@@ -128,3 +128,57 @@ are \(1,1/9,-1/9\), all nonzero in characteristic other than 2 or 3.
 Thus at least one construction has exact order three. Over a local
 ring at least one construction has a unit fourth-grade defect.
 This proof uses only inverses of 2 and 3 and is not a Lean certificate.
+
+## Prescribed common diagonal at order four
+
+### Six-stage exact-order-four construction for every prescribed common diagonal
+
+The following elementary construction reduces it to six over every nonzero commutative unital ring R with 24 invertible and every prescribed gamma (including nonzero nonunit diagonals). It is not a claim of sharpness or of an improved unrestricted real minimum.
+
+Use six clocks c_i=gamma+i−1, i=1,...,6. Fix b5=B, b6=1, where B is either 1 or 2. Determine b1,...,b4 uniquely by the four quadrature equations b^T c^k=1/(k+1), k=0,1,2,3. The first four clocks have pairwise differences 1,2,3 up to sign; the Vandermonde determinant is a unit. Powers of c here are entrywise.
+
+All diagonal elements of A are gamma. For the first four rows the only off-diagonal entries are a21=1, a31=a32=1, a41=3. Then F=Ac on those rows has values
+F_i=gamma²+2gamma(i−1)+delta_(i,3).
+
+Determine F5,F6 with the two equations b5 F5+F6=1/6−sum_(i<=4)b_i F_i and b5 c5 F5+c6 F6=1/8−sum_(i<=4)b_i c_i F_i. The determinant B(c6−c5)=B is a unit. Realize F5 by setting a52=d=F5−gamma²−8gamma and a51=4−d. All other earlier entries in row five are zero.
+
+Now set a65=0 and solve for a61,...,a64 using four linear equations:
+- sum_j a6j=5 (row sum);
+- sum_j a6j c_j=F6−gamma c6 (the prescribed F6);
+- sum_j a6j c_j²=1/12−sum_(i<=5)b_i (Ac²)_i−gamma c6²;
+- sum_j a6j F_j=1/24−sum_(i<=5)b_i (AF)_i−gamma F6.
+All sums on the left have j=1,...,4. The coefficient matrix has rows 1,c,c²,F restricted to the first four clocks. Subtract a combination of the first two rows from F to get (0,0,1,0), and translate the other rows to clocks 0,1,2,3. Its determinant is up to sign 6, a unit. The right sides involve only already-known row entries. Thus the constructed method satisfies the complete eight rooted order conditions through grade four, with coefficients in Z[1/24][gamma].
+
+**Exact order without more stages.** Construct both variants B=1 and B=2. They share the clocks and b6=1. Let Q(X)=product_(i=1)^4(X−c_i), a monic degree-four polynomial. Subtract the two quadratures: all moments through degree three vanish, hence the difference in the fourth moment equals the difference in Q evaluations. Only b5 changes outside the first four clocks, by 1. Consequently the fourth-moment difference is Q(c5)=4!=24. If both variants had order five, their denominator-cleared bush differences would force 5*24=0, so 5=0 in R. But then neither fifth-order bush equation 5 b^T c^4=1 can hold in a nonzero ring. Hence at least one variant has exact order four. In a local ring choose the variant that fails modulo its maximal ideal for a unit failure certificate. No assumptions on invertibility of 5 are needed.
+
+**Independent replay.** Implemented modular Gaussian elimination and direct evaluations of all eight order conditions for both B choices at every gamma over F_5,F_7,F_11,F_13,F_17,F_19,F_23,F_29,F_31. All 310 tableaux (155 field/diagonal cases) passed grades 1–4; in each case at least one of the two variants failed the grade-five bush. Written proof and exact modular checks, not Lean formalization.
+
+### Exact classification and unique tableau of the three-stage prescribed-diagonal order-four case over rings
+
+The ordinary real minimum is already 3. I established the exact criterion over every nonzero commutative unital ring R with 24 invertible: a three-stage common-diagonal tableau of order at least 4 exists if and only if
+
+P(gamma)=1−12gamma+36gamma²−24gamma³=0.
+
+If it exists, it is unique as an ordered tableau, is exactly order 4 with a unit grade-five chain defect, and its clocks form an arithmetic progression with unit spacing. This handles nilpotent coefficients and arbitrary positive characteristic admissible for p=4, not just real or algebraically closed fields.
+
+**Proof.** The stability denominator of any such three-stage method is (1−gamma z)^3 and numerator degree at most 3. The grade-four chain condition forces the equation P=0. Put h=gamma²−gamma+1/6, H=24h, U=1−4gamma. Both h and U are units: in a residue field, h=0 would give P=4gamma−1, which could not vanish since h(1/4)=−1/48 is a unit; and P(1/4)=−1/8 is a unit. An element that survives in every residue field of a commutative unital ring is a unit.
+
+Write the lower triangle as a21=u, a31=v−w, a32=w, so c=(gamma,gamma+u,gamma+v). In the following, shifted moments m_k equal the integral of (x−gamma)^k from zero to one, interpreted algebraically. In particular m1=1/2−gamma, m2=1/3−gamma+gamma², m3=1/4−gamma+3gamma²/2−gamma³.
+
+The grade-three chain condition gives b3 u w=h. The grade-four equations b^T CAc=1/8 and b^T A c²=1/12, using the quadrature conditions and P=0, respectively give h v=U/12 and h u=U/24. For example Ac=gamma² 1+2gamma(c−gamma 1)+(0,0,uw)^T; for Ac² the baseline on a clock gamma+x is gamma³+3gamma²x+gamma x² and the last-stage correction is uw(2gamma+u). The displayed identities follow by substitution. Thus u=U/H and v=2u, both forced; u is a unit. The first two shifted quadrature moments uniquely fix b, since the sites 0,u,2u have unit differences.
+
+The explicit unique tableau is
+
+u=U/H, v=2u, w=U,
+b3=1/(24u²),
+b2=(1/2−gamma−2u b3)/u,
+b1=1−b2−b3,
+A=[[gamma,0,0],[u,gamma,0],[2u−U,U,gamma]].
+
+To verify sufficiency, reduce the identities m2−u m1=1/12 and m3−3u m2+2u² m1=0 modulo P. These establish all four quadrature conditions, including the cubic moment of the three equally spaced clocks. Exact polynomial verification: with M1=1−2gamma, M2=2−6gamma+6gamma², M3=1−4gamma+6gamma²−4gamma³, the polynomial H M2−3U M1−H/2 has zero remainder upon division by P, as does 3H² M3−6UH M2+12U² M1. The three non-bush equations used above hold by construction; the remaining grade-four chain equation is equivalent to P=0 by the stability numerator degree bound and the lower-order chain equations. Also b3 u w=h is satisfied since U=24hu.
+
+**Exactness.** The cleared grade-five chain defect is up to sign Q=1−15gamma+60gamma²−60gamma³. This expression follows by multiplying the formal stability series by its denominator and clearing denominators at degree five, requiring no inverse of 5. Modulo P, Q=−(3/2)(1−10gamma+20gamma²). In a residue field of characteristic 5, the latter quadratic is 1. In all other admissible residue characteristics, imposing the quadratic and P=0 reduces P to (6gamma−1)/5, forcing gamma=1/6, where the quadratic is −1/9, a contradiction. Therefore Q is a unit over R. Two-stage order four is impossible by the preceding order-three classification and its unit grade-four chain defect. Hence this proves exact minimum 3 precisely on the cubic locus. Away from it the prescribed-diagonal minimum is at least 4, with the latest six-stage uniform construction giving an upper bound of 6.
+
+**Independent replay.** Tested every root of P over all 43 primes from 5 through 199 (45 roots across 15 of the fields). Explicit tableau passed all eight grade-one to grade-four conditions and failed the grade-five cleared chain in every case. The two stated polynomial identities were independently reduced to zero by exact integer-coefficient long division, whose only divisions are by factors of 24. Written proof and exact arithmetic, not Lean certification.
+
+

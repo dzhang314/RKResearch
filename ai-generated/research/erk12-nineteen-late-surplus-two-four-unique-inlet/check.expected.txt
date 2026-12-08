@@ -1,0 +1,29 @@
+exact r-gcd degree 0
+squarefree 0
+no finite eligible r
+exact r-gcd degree 6
+squarefree 3
+guarded r degree 3
+remaining r degree 3 nonzero t gcd degree 0
+last small field: literal r=1, no formal root-discriminant assumption
+boundary 8 r degree 1
+boundary t/rev(t) literal gcd 1 ['0', '1']
+boundary 16 r degree 1
+boundary t/rev(t) literal gcd 1 ['0', '1']
+four-adjoint scale-plane field degree 1 determinant norm 535
+four-adjoint scale-plane field degree 1 determinant norm 3
+four-adjoint scale-plane field degree 1 determinant norm 781
+four-adjoint scale-plane field degree 1 determinant norm 959
+four-adjoint scale-plane field degree 2 determinant norm 320
+four-adjoint scale-plane field degree 3 determinant norm 516
+four-adjoint scale-plane field degree 5 determinant norm 763
+four-adjoint scale-plane field degree 9 determinant norm 90
+four-adjoint scale-plane field degree 11 determinant norm 191
+four-adjoint scale-plane field degree 16 determinant norm 688
+four-adjoint scale-plane field degree 55 determinant norm 976
+four-adjoint scale-plane field degree 92 determinant norm 327
+four-adjoint scale-plane field degree 112 determinant norm 364
+four-adjoint scale-plane field degree 205 determinant norm 603
+1009: original degree 8190; deflated degree 6345; projected gcd squarefree 514; all 14 full finite fields have unit r,t pivots and nonzero Hermite determinant
+boundary fields: every displayed 1009-place has a unit r-leader and a single common r, bounding the characteristic-zero r-gcd
+p 1019 E roots [0, 999, 623, 79, 287, 199, 904] Q [403, 655] W [902, 360, 575, 952, 514, 773] quadratics [[769, 139, 661], [384, 32, 680]] gcd [1]

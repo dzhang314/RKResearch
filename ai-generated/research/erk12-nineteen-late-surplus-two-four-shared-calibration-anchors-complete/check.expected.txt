@@ -1,0 +1,5 @@
+mid anchor 2 place degree 1 inlet ['108', '82', '46', '107', '92', '88'] B5 minors ['56', '107', '83'] B6 det 28 B7 degrees 2 6 gcd 0
+mid anchor z place degree 3 inlet ['z', '77*z^2 + 18*z + 30', '46*z^2 + 45*z + 71', '36*z^2 + 30*z + 50', '54*z^2 + 44*z + 35', '60*z^2 + 84*z + 41'] B5 minors ['101*z^2 + 34*z + 87', '77*z^2 + 40*z + 50', '28*z^2 + 26*z'] B6 det 13*z^2 + 107*z + 64 B7 degrees 2 6 gcd 0
+quart anchor 2 place degree 1 inlet ['101', '74', '38', '30', '101', '94'] B5 minors ['86', '80', '103'] B6 det 30 B7 degrees 2 6 gcd 0
+quart anchor z place degree 1 inlet ['64', '105', '36', '99', '90', '96'] B5 minors ['68', '99', '30'] B6 det 1 B7 degrees 2 6 gcd 0
+all four inherited surviving calibration-anchor fields excluded for every first12 distinct clean count

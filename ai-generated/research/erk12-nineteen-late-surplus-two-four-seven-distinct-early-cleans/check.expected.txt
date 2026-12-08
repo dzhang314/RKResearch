@@ -1,0 +1,9 @@
+A z=2 exact jet 12
+A reverse exact jet 12
+A exact z=2 multiplicity 12 upper-degree loss 12 saturated z degree 360
+Z z=2 exact jet 24
+Z reverse exact jet 18
+Z exact z=2 multiplicity 24 upper-degree loss 18 saturated z degree 294
+midpoint off both anchors: degrees [1824, 2010, 765] gcd degree,valuation 36 36
+quartic off both anchors: degrees [1824, 2010, 765] gcd degree,valuation 36 36
+all nonzero off-anchor shared markers require seven distinct first12 clean labels

@@ -1,0 +1,1 @@
+exact endpoint alias normalization and four-point cubic determinant

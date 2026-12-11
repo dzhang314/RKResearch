@@ -1,0 +1,2 @@
+exact degree-8 echo and degree-35 pair projection after earned homogeneous guard division
+all five simple shared host residues preserve both degrees and have constant gcd

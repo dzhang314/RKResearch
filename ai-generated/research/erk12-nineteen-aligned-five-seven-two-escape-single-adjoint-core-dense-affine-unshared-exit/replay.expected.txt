@@ -1,0 +1,4 @@
+exact affine raw marker gate (15,15,1); all exceptional z=3,5/3 fibres excluded
+exact projections 420,95,505; eta=t excluded, same-y residual irreducible degree 165
+simple good place modulo 43: z=17, t=29, y=26; formal elimination degrees retained
+actual stage 10: full-degree clean cubics and raw linears are coprime after exact donor deflation

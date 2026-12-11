@@ -1,0 +1,39 @@
+dirk14-width-twenty-deficient-twelfth-plateau 7
+dirk14-width-twenty-deficient-twelfth-plateau-terminal-reduction 4
+dirk14-width-twenty-terminal-one-cubic-normalization 7
+dirk14-m4-cubic-hiding 5
+dirk14-m4-forces-quartic-rank-two 5
+dirk14-m4-forward-core-at-most-two 5
+dirk14-m4-fifth-rank-four-no-escape 3
+dirk14-m4-invariant-fourth-five-head 5
+dirk14-m4-two-core-chronology 5
+dirk14-m4-one-reverse-axis-visible-head-exclusion 5
+dirk14-m4-zero-pooled-reverse-head 3
+dirk14-m4-dormant-fifth-gaussian-exclusion 5
+dirk14-m4-all-active-seventh-exclusion 6
+dirk14-m4-two-axis-early-triple-exclusion 5
+dirk14-m4-repeated-fifth-seventh-exclusion 5
+dirk14-m4-rank-three-fifth-ingress 5
+dirk14-m4-zero-pool-clean-chronology 5
+dirk14-m4-rank-three-zero-pool-fifth-exclusion 5
+dirk14-m4-rank-three-one-core-high-head-exclusion 5
+dirk14-m4-rank-three-one-core-low-head-residual 1
+dirk14-m4-one-one-invisible-tail 8
+dirk14-m4-rank-three-two-core-high-head-exclusion 5
+dirk14-m4-rank-three-two-core-low-head-residual 1
+dirk14-m4-rank-three-two-core-low-k1-classes 1
+dirk14-m4-two-forward-one-reverse-invisible-tail 6
+dirk14-m4-two-reverse-one-forward-complete 8
+dirk14-m4-original-gain-complete 10
+dirk14-m4-two-two-offgrid-no-head-exclusion 9
+dirk14-m4-two-two-no-head-complete 8
+dirk14-m4-two-two-active-constant-exclusion 9
+dirk14-m4-two-two-active-remainder-root-exclusion 8
+dirk14-m4-two-two-active-offgrid-affine-complete 9
+dirk14-m4-two-two-active-grid-distinct-traces-exclusion 8
+dirk14-m4-two-two-active-literal-origin-exclusion 8
+dirk14-m4-two-two-active-grid-first-clean-exclusion 9
+dirk14-m4-two-two-active-grid-late-clean-exclusion 8
+Verified 36 direct mathematical endpoint manifests and all entries.
+Lifted signed ranks and exact causal-section control: passed.
+Refined finite branch ledger: 22

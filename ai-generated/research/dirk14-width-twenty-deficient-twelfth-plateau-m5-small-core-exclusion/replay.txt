@@ -1,0 +1,20 @@
+dirk14-width-twenty-deficient-twelfth-plateau 7
+dirk14-width-twenty-deficient-twelfth-plateau-terminal-reduction 4
+dirk14-width-twenty-terminal-one-cubic-normalization 7
+dirk14-m4-cubic-hiding 5
+dirk14-m5-reverse-three-core-exclusion 6
+dirk14-width-nineteen-full-eleven-dispatch 8
+dirk14-m4-forward-core-at-most-two 5
+dirk14-m5-clean-class-zero-forward-core 1
+dirk14-m5-zero-forward-nine-head-residual 1
+dirk14-m5-two-reverse-zero-forward-exclusion 5
+dirk14-m5-one-one-original-complete 7
+dirk14-m5-one-forward-local-fourth-reduction 4
+dirk14-m5-one-one-local-identity-no-active-pole 5
+dirk14-m5-one-one-local-identity-active-pole 5
+dirk14-m5-one-one-invisible-literal-suffix 8
+dirk14-m5-one-reverse-two-forward-visible-escaping 1
+dirk14-m5-one-reverse-invariant-visible-exclusion 6
+Verified 17 direct mathematical endpoint manifests and all entries.
+Exact support, two-profile and affine-tap controls: passed.
+Surviving effective core pairs: (2,1), (2,2)

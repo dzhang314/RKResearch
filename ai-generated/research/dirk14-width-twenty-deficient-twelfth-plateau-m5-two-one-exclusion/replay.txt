@@ -1,0 +1,18 @@
+dirk14-width-twenty-deficient-twelfth-plateau-m5-small-core-exclusion 5
+dirk14-m5-reverse-core-zero-pools 1
+dirk14-m5-two-reverse-one-forward-zero-pool-exclusion 4
+dirk14-m5-two-reverse-one-forward-nonlocal-cubic 4
+dirk14-m5-one-forward-local-fourth-reduction 4
+dirk14-m5-disjoint-local-saturated-transfer 3
+dirk14-m5-disjoint-local-short-complete 4
+dirk14-m5-disjoint-local-short-fourth 5
+dirk14-m5-disjoint-quartic-reverse-fourth 5
+dirk14-m5-disjoint-quartic-escape-budget 3
+dirk14-m5-two-reverse-one-forward-overlap-mismatch 4
+dirk14-m5-local-overlap-grade-nine-escape 3
+dirk14-m5-overlap-eight-head-causal-trace 3
+dirk14-m5-overlap-terminal-identity 5
+dirk14-m5-overlap-nonidentity-physical-split 5
+Verified 15 direct mathematical endpoint manifests and all entries.
+N-inert lift, local erasure and three-coordinate trace controls: passed.
+Only effective pair (2,2) remains at the deficient M5 gain.

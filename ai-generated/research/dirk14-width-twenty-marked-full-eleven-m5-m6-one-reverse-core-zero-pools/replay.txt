@@ -1,0 +1,11 @@
+dirk14-width-twenty-marked-full-eleven-m5-m6-reverse-ingress 4
+dirk14-width-twenty-marked-full-eleven-m5-m6-corefree-eight-zero-complete 4
+dirk14-width-twenty-marked-full-eleven-m6-two-reverse-core-raw-prefix 5
+dirk14-width-twenty-marked-full-eleven-m6-two-reverse-core-zero-nonc2-fourth-rank 4
+dirk14-width-twenty-marked-full-eleven-m6-two-reverse-core-zero-complete 5
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-one-core-c2-zero-cubic-complete 5
+dirk14-width-twenty-marked-full-eleven-m4-corefree-nonc2-zero-complete 4
+dirk14-width-twenty-marked-full-eleven-m4-corefree-eight-zero-c2-complete 5
+dirk14-m4-two-core-chronology 5
+dirk14-local-reverse-cubic-second-debut 1
+Verified 10 direct mathematical endpoint manifests and all entries.

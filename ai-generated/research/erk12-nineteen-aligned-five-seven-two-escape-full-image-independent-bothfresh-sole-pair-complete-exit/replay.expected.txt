@@ -1,0 +1,22 @@
+paid lambda numerator/denominator exact bidegree(2,2)
+supported output gate C3: degree (11,10,1); two primitive projections (23,17) and (30,20)
+degree796 projection verified: t^18 D(2t)^8 P8^42 P12^2 P60^2 P258
+irreducible degree pattern 13 [1, 3, 4] common possible degrees 7
+irreducible degree pattern 17 [1, 1, 6] common possible degrees 4
+irreducible degree pattern 19 [8] common possible degrees 2
+irreducible degree pattern 13 [1, 3, 8] common possible degrees 8
+irreducible degree pattern 17 [12] common possible degrees 2
+irreducible degree pattern 13 [1, 2, 4, 10, 19, 24] common possible degrees 55
+irreducible degree pattern 17 [3, 57] common possible degrees 4
+irreducible degree pattern 41 [2, 12, 17, 29] common possible degrees 2
+irreducible degree pattern 23 [1, 1, 4, 10, 34, 61, 147] common possible degrees 96
+irreducible degree pattern 29 [1, 2, 2, 23, 32, 198] common possible degrees 16
+irreducible degree pattern 31 [1, 4, 10, 24, 98, 121] common possible degrees 12
+irreducible degree pattern 37 [1, 3, 20, 21, 25, 188] common possible degrees 6
+irreducible degree pattern 47 [1, 1, 24, 58, 174] common possible degrees 4
+irreducible degree pattern 53 [2, 5, 7, 39, 205] common possible degrees 2
+P8: exact common linear root to power6, residue upper bound6, l=0
+P12: exact unique half-scale fiber, C1 affine leader nonzero, pi(p)=0
+P60: p23 t=0 reduction, integral u forced by full degree; triple gcd1
+P258: p13 residues t,u,rb,lambda,rf=8,6,1,5,0; pencil minor unscaled=2
+one complete middle pair with two fresh inlets impossible in the scoped chart

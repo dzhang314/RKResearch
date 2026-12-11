@@ -1,0 +1,9 @@
+supported covectors: forward cofactor content t^2, reflected content t u^2 E; E degrees (3,6,3)
+necessary support test K=0 and E Psi=0, degrees K=(6,16,9) Psi=(3,8,6)
+w projections [(9, 13), (15, 22), (24, 37)]
+actual projections t-degrees E,Psi,K: 230 386 632
+two exact gcds degrees128 and264: three no-real quadratics and P8 only
+irreducible degree pattern 13 [4, 4] common possible degrees 3
+irreducible degree pattern 29 [2, 6] common possible degrees 2
+P8: p19 t17 forces u14, both branches; H identically zero in reduction, original repeat and K gcd1
+no complete middle pair with one fresh and one repeated inlet impossible in the scoped chart

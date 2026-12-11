@@ -1,0 +1,5 @@
+dirk14-width-twenty-low-fifteen-nineteen-seven-weight-mixed-gaussian-prefix 5
+dirk14-width-twenty-low-fifteen-nineteen-seven-pair-mask-prefix 5
+Verified 2 direct mathematical endpoint manifests and all entries.
+3877: 140 full-degree fourth roles, 700 completion guards, 420 full-degree fifth exclusions.
+6709: 140 full-degree fourth roles, 700 completion guards, 420 full-degree fifth exclusions.

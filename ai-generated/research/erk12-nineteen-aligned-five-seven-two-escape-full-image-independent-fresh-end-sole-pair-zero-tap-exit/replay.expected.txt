@@ -1,0 +1,5 @@
+exact fresh-end tail and first-pair recurrence: bivariate projections (48,76),(44,54),(52,76)
+integer t and u resultants: degree cap 5936 attained both ways modulo 31
+mod 31 common univariate t-gcd has degree 224, factor degrees 1,2,4,4,45 each to the fourth power
+algebraic-closure residue orbits: t,u,w,lambda = 5,5,5,0; projected infinity w,lambda = 0,0
+the rank-three fresh-end first-pair, opposite-repeat, zero-tap chart is impossible

@@ -1,0 +1,9 @@
+repeated-inlet first-pair recurrence: exact t-resultants 290,231,290; common gcd t^52 * degree138
+irreducible degree pattern 13 [2, 2, 22, 112] common possible degrees 12
+irreducible degree pattern 23 [9, 13, 15, 19, 35, 47] common possible degrees 6
+irreducible degree pattern 61 [1, 1, 2, 134] common possible degrees 2
+p29: P138 simple t17; Rf full z-degree four forces z5; original full-degree minors force lambda28
+p29: actual nonzero recurrence row (8,23); two reflected unit-leading u-degree20 projections are coprime
+p29 fresh opposite: derivative guard 25, two u-normalized cubics coprime
+p29 both-repeat double-extremal projected cofactor also coprime to the degree138 field polynomial
+both-repeat or fresh-opposite rank-three exits and both-repeat double-extremal exit verified

@@ -1,0 +1,5 @@
+shifted repeat: exact lambda-then-z bivariate projections (90,32),(56,24),(56,28),(56,28),(56,24)
+mod 12289 formal resultants: t and u degree caps 2688,3952 both attained
+mod 12289 t common gcd degree224, exactly four irreducible orbits of degrees 6,9,20,21
+complete projective residue orbits t,u,z,lambda = 4,4,4,0; infinite z,lambda = 0,0
+shifted repeated pair opposite an extremal fresh pair: impossible in the remaining rank-four chart

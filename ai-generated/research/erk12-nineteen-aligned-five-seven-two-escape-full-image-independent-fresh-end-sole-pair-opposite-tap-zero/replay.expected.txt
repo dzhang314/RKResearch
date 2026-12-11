@@ -1,0 +1,10 @@
+nonzero opposite final tap: exact degree230 projection leaves P8 and P102 after three negative-discriminant factors
+irreducible degree pattern 13 [4, 4] common possible degrees 3
+irreducible degree pattern 29 [2, 6] common possible degrees 2
+irreducible degree pattern 13 [1, 5, 5, 36, 55] common possible degrees 24
+irreducible degree pattern 17 [2, 7, 7, 12, 13, 18, 43] common possible degrees 10
+irreducible degree pattern 19 [1, 6, 24, 30, 41] common possible degrees 8
+irreducible degree pattern 29 [2, 13, 14, 17, 56] common possible degrees 2
+P8 at 19: t17 forces u14; H identically zero, full-degree original Rr and E coprime
+P102 at 13: t5,u3,w6; original tail degree-four C1 integralizes lambda, C2 is nonzero constant 2
+fresh-end sole pair in mixed L11: opposite final tap is zero

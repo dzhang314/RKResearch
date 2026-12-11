@@ -1,0 +1,13 @@
+dirk14-width-twenty-unmarked-rank-nineteen-cyclic-exclusion 7
+dirk14-width-twenty-rank-nineteen-reverse-core-four-exclusion 7
+dirk14-width-twenty-rank-nineteen-k1-nonzero-third-fourth-complete 5
+dirk14-width-twenty-rank-nineteen-gaussian-third-pivot-exclusion 5
+dirk14-width-twenty-rank-nineteen-k2-nonzero-fourth-rank-three-complete 5
+dirk14-width-twenty-rank-nineteen-k2-final-nonzero-origin-closure 5
+dirk14-width-twenty-small-forward-coupling-independent 5
+dirk14-width-twenty-rank-nineteen-k2-third-contains-core-gaussian-exclusion 5
+dirk14-width-twenty-rank-nineteen-k2-rank-four-three-forward-core-complete 5
+dirk14-width-twenty-rank-nineteen-k2-zero-last-double-complete 5
+dirk14-width-twenty-unmarked-forward-core-weighted-coupling 7
+dirk14-width-twenty-rank-nineteen-k2-rank-three-clock-dispatch 5
+Verified 12 direct mathematical endpoint manifests and all entries.

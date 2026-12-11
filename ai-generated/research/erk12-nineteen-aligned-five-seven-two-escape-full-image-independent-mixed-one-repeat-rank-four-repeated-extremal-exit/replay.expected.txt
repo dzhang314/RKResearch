@@ -1,0 +1,4 @@
+both extremal: cross resultants degree18 with unit leaders; u=10 or one irreducible quadratic orbit
+both fresh residue orbits: all full-degree original prefix and cross polynomials have joint gcd one
+shifted fresh pair: ten original Cauchy rank minors attain quartic u cap and have joint gcd one
+mixed L10 one-repeat with an extremal repeated-end pair: impossible in both rank-four placements

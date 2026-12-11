@@ -1,0 +1,3 @@
+nonzero opposite tap: P102 at p13 fixes t5,u3,w6,rho6; the actual fresh-prefix minors are coprime
+both extremal pairs: repeated P138 at p29 fixes t17,z5,lambda28; two opposite fresh u orbits, both rejected
+the two remaining rank-three one-repeat extremal-pair cases are impossible

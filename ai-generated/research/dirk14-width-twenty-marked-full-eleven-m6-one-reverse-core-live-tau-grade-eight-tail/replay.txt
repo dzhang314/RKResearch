@@ -1,0 +1,5 @@
+dirk14-width-twenty-marked-full-eleven-m6-one-reverse-core-live-weighted-tau-triple 4
+dirk14-width-twenty-marked-full-eleven-m6-one-reverse-core-live-hard-tau-order 4
+dirk14-width-twenty-marked-full-eleven-m6-one-reverse-core-live-visible-silent-core 4
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-one-core-live-rankone-visible-complete 5
+Verified 4 direct mathematical endpoint manifests and all entries.

@@ -1,0 +1,3 @@
+five fixed host residues: 45 232 246 260 447
+five reflected-half residues: 23 362 369 376 224
+all five half-clocks avoid the seven fixed Lobatto nodes

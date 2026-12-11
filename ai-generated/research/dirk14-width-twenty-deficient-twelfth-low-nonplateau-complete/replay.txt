@@ -1,0 +1,7 @@
+dirk14-width-twenty-deficient-twelfth-low-nonplateau-reduction 5
+Verified 1 direct mathematical endpoint manifests and all entries.
+fixed norm: 105 roles mod 643, product 67
+fixed norm: 105 roles mod 673, product 146
+fixed norm: 60 roles mod 40849, product 40797
+three-later cubic gate: resultant degrees 96,96,96; primitive gcd r^24 H^4
+last origin-clean gate: norm degrees 654,540; primitive gcd H^40

@@ -1,0 +1,2 @@
+X D5 splits into six simple roots modulo 491: 0 45 232 246 260 447
+60 fixed-cubic / complementary-host tests: every resonance residual is nonzero

@@ -1,5 +1,7 @@
 # Exact Runge–Kutta order with a prescribed common diagonal
 
+**Current refinements:** [small-order classification over rings](COMMON-DIAGONAL-CLASSIFICATION.md) proves the sharp universal five-stage bound at order four and exact three/four-stage criterion whenever the Jacobson quotient is absolutely flat. It also records ordinary SDIRK root-membership conditions and the even-order generic improvement. The six-stage construction below is historical. [Exact tree equivalence](EXACT-TREE-EQUIVALENCE.md) treats full-series realization separately from order conditions.
+
 **Theorem.** Let \(R\) be a nonzero commutative ring with identity, \(p\geq 1\), and \(\gamma\in R\) prescribed. There is a lower triangular Runge–Kutta tableau over \(R\) with every diagonal entry equal to \(\gamma\) and with exact order \(p\) if and only if \(p!\) is a unit of \(R\). The construction below uses at most \(p(p+3)/2\) stages. In particular, it gives a genuine SDIRK with a prescribed common **unit** diagonal when \(\gamma\in R^\times\). The same algebra works for \(\gamma=0\), when the tableau is explicit. The stage count is an upper bound, not a minimum.
 
 Write \(\lvert t\rvert\) for the vertex count of a rooted tree \(t=[t_1]\#\cdots\#[t_r]\), and put

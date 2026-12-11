@@ -1,0 +1,7 @@
+module
+
+public import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveVerticalCenter2AnchorPilot
+
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.VerticalCenter2Checkpoint.cubic_basis_step
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.VerticalCenter2Checkpoint.cubic_basis_product
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.VerticalCenter2Checkpoint.actual_normalized_anchor_cubic

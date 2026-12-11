@@ -1,0 +1,6 @@
+dirk14-width-twenty-low-nineteen-last-double-cyclic-regular-complete 6
+dirk14-width-twenty-low-nineteen-last-double-cyclic-complete 6
+dirk14-width-twenty-low-nineteen-last-double-one-local-line-complete 5
+dirk14-width-twenty-low-nineteen-last-double-two-local-lines-strict 5
+Verified 4 direct mathematical endpoint manifests and all entries.
+Equal-support grade, mask and proper-label counts: passed.

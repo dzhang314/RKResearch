@@ -1,0 +1,2 @@
+exact affine and constant marker span determinants
+fixed marker roots and seven/eight-pole leading moment normalizations

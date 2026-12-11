@@ -1,0 +1,7 @@
+exact inserted-echo projection t degrees 11, 11, and 5
+p491 host 45: original three projections retain their degrees; common gcd 1
+p491 host 232: original three projections retain their degrees; common gcd 1
+p491 host 246: original three projections retain their degrees; common gcd 1
+p491 host 260: original three projections retain their degrees; common gcd 1
+p491 host 447: original three projections retain their degrees; common gcd 1
+inserted echo excluded; the complementary localized cubic chart is closed

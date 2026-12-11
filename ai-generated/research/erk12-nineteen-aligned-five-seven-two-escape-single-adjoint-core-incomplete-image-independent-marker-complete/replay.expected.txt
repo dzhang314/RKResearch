@@ -1,0 +1,3 @@
+exact inlet: three primitive equations, sixth profiles, fourth calibration, two seventh identities
+exact anchored integrals: two basis identities, recurrence and repeat determinant
+exact five-site support: all seven length-three paths meet an extreme tap

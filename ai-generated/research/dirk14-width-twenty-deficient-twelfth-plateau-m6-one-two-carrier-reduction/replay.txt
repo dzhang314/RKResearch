@@ -1,0 +1,11 @@
+dirk14-width-twenty-deficient-twelfth-plateau-m6-saturated-live-reduction 5
+dirk14-width-twenty-deficient-twelfth-plateau 7
+dirk14-m6-one-two-live-q-gram-single-exception 6
+dirk14-m6-one-two-live-bw-saturated-nonlocal-support 6
+dirk14-m6-one-one-node-local-constant-gram-clean-exits 6
+dirk14-m6-one-two-zero-bw-saturated-complete 6
+dirk14-m6-one-one-nonlocal-zero-bw-reduction 6
+Verified 7 direct mathematical endpoint manifests and all entries.
+Exact live support ledger: 11 heads plus one headless label, or 12 heads; three cancellations.
+Exact zero ordinary-head ledger: eight heads, four nuisance roots, 399 inverse target tests.
+Two-profile carriers excluded in both branches; zero pools also force V to vanish on the support.

@@ -1,0 +1,11 @@
+I3 linear repeat-clock gate degree(2,3,1); resultant gates(8,14),(16,16)
+integer t resultant degree352, factor degrees8,8,8,16,184 simple and degree8 mult16
+four simple small factors: exact u gcd linear divides nonzero early guard
+multiplicity16 degree8 exception: u radical linear, I3 identically zero, exact repeat/Cauchy w gcd1
+irreducible degree pattern 13 [2, 4, 4, 5, 6, 163] common possible degrees 36
+irreducible degree pattern 17 [1, 1, 1, 1, 2, 3, 4, 171] common possible degrees 24
+irreducible degree pattern 19 [3, 4, 5, 6, 6, 13, 31, 50, 66] common possible degrees 22
+irreducible degree pattern 23 [1, 2, 8, 38, 43, 92] common possible degrees 10
+irreducible degree pattern 29 [5, 14, 36, 50, 79] common possible degrees 2
+degree184 good place31 t4,u26,w10; residual cubic [21, 21, 28, 1] fresh-pair norm resultant19
+one-fresh no-cross unequal-scale zero-pool chart excluded

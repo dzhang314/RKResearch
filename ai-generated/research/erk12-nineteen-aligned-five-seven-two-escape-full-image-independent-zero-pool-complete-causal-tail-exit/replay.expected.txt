@@ -1,0 +1,9 @@
+paid lambda numerator/denominator exact bidegree(2,2)
+tail derivative resultant strips earned guards to (23,18); integer Cauchy resultant degree656
+degree8 multiplicity24: exact u gcd degree4, radical linear divides positive lambda denominator
+irreducible degree pattern 13 [2, 2, 4, 6, 13, 86, 128, 183] common possible degrees 128
+irreducible degree pattern 17 [1, 1, 7, 8, 39, 78, 107, 183] common possible degrees 50
+irreducible degree pattern 19 [1, 10, 121, 292] common possible degrees 6
+irreducible degree pattern 23 [2, 11, 29, 32, 150, 200] common possible degrees 2
+degree424 good place43 t16,u2, lambda9; cubic roots2,22,35, all forward marker tests nonzero
+all distinct-half both-fresh exactly-two overlaps excluded; complete independent nonuniform zero-pool exit

@@ -1,0 +1,9 @@
+both-repeat I3 zero first exact u-resultant degree1120
+both-repeat I3 zero second exact u-resultant degree1024
+exact common gcd: degree420, sixth power of degree14 times degree56; no other strata
+irreducible degree pattern 13 [1, 3, 10] common possible degrees 8
+irreducible degree pattern 19 [14] common possible degrees 2
+irreducible degree pattern 13 [56] common possible degrees 2
+degree14: integral u7,w4,t0 at 13; I3 identically zero, original z gcd one
+degree56: integral u14,w14,t11,z16,k3 at17; I3 identically zero, inactive rank3
+uniform BOTH-repeat chart with actual I3=0 excluded, including lost linear coefficient

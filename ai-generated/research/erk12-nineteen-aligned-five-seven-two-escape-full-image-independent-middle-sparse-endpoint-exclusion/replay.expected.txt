@@ -1,0 +1,3 @@
+anchored ordinary, clock, advance pairing identities and sparse T columns2..5 checked
+repeat confluent determinant a**3*p**3*(-a + p)**4
+fresh recurrence j3,j4 forces x=p gamma=2; j2 gives 2p rho=0

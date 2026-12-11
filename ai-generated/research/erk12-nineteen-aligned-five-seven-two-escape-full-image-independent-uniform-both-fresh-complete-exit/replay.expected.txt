@@ -1,0 +1,9 @@
+uniform determinant and marker resultants strip earned guards to G(18,18), Hf(38,26), Hr(26,38)
+equal half scales: diagonal gate gcd constant
+asymmetric invariant resultants degrees624,606; gcd (2s-1)^20 times degree176
+irreducible degree pattern 13 [9, 12, 57, 98] common possible degrees 16
+irreducible degree pattern 17 [1, 7, 7, 18, 54, 89] common possible degrees 4
+irreducible degree pattern 19 [27, 59, 90] common possible degrees 2
+ordered good place t,u,k 21 1 29 inactive H5(q) residual 27
+ordered good place t,u,k 1 21 31 inactive H5(q) residual 21
+uniform both-fresh exactly-two complete middle pairs excluded; complete uniform both-fresh exit

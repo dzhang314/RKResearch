@@ -1,0 +1,4 @@
+shared-half four-known Cramer degrees(12,4); two marker gates(44,16), silent gate(40,24)
+invariant resultants degrees824,1040; exact primitive gcd s^128 g1^8 g2^8 g3^16
+all four gcd factors excluded by nonzero D(t)D(p)D(q)
+both-fresh shared physical half with exactly two singleton overlaps excluded

@@ -1,0 +1,35 @@
+two-pair span gate resultant families: degrees124 (20,104),160 (38,122),1168 (4,454,710)
+degree4 exceptional factor: exact u radical divides nonzero early guard
+degree 20 irreducibility partitions
+irreducible degree pattern 13 [2, 4, 14] common possible degrees 8
+irreducible degree pattern 23 [6, 14] common possible degrees 4
+irreducible degree pattern 53 [1, 19] common possible degrees 2
+degree 104 irreducibility partitions
+irreducible degree pattern 19 [1, 4, 4, 5, 90] common possible degrees 20
+irreducible degree pattern 23 [1, 32, 34, 37] common possible degrees 4
+irreducible degree pattern 31 [2, 16, 33, 53] common possible degrees 2
+degree 38 irreducibility partitions
+irreducible degree pattern 13 [7, 31] common possible degrees 4
+irreducible degree pattern 23 [3, 8, 11, 16] common possible degrees 2
+degree 122 irreducibility partitions
+irreducible degree pattern 13 [1, 3, 5, 7, 106] common possible degrees 30
+irreducible degree pattern 19 [1, 1, 2, 6, 16, 23, 73] common possible degrees 20
+irreducible degree pattern 23 [2, 15, 16, 22, 22, 45] common possible degrees 4
+irreducible degree pattern 37 [1, 2, 3, 19, 39, 58] common possible degrees 2
+degree 454 irreducibility partitions
+irreducible degree pattern 13 [1, 1, 6, 8, 10, 155, 273] common possible degrees 80
+irreducible degree pattern 23 [1, 2, 5, 7, 20, 82, 337] common possible degrees 28
+irreducible degree pattern 29 [1, 9, 10, 434] common possible degrees 10
+irreducible degree pattern 31 [23, 192, 239] common possible degrees 2
+degree 710 irreducibility partitions
+irreducible degree pattern 23 [1, 1, 2, 38, 75, 593] common possible degrees 40
+irreducible degree pattern 29 [2, 3, 7, 46, 285, 367] common possible degrees 6
+irreducible degree pattern 31 [1, 3, 4, 8, 15, 34, 83, 181, 381] common possible degrees 4
+irreducible degree pattern 37 [1, 53, 96, 560] common possible degrees 2
+degree 20 inactive rank4 at 17 5 1 1 0
+degree 104 inactive rank4 at 13 9 7 7 3
+degree 454 inactive rank4 at 13 9 7 7 3
+degree 710 integral k has no common root at 13 10 3 6
+degree 122 integral k has no common root at 31 23 3 21
+degree 38 inactive rank4 at 41 8 25 38 k infinity
+uniform one-repeat with two complete middle pairs excluded

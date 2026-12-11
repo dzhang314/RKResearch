@@ -1,0 +1,3 @@
+exact Rr scaled root limits and weighted support bounds; integer nested degree caps1040,1120
+mod29 original t,w leaders retained; nested degrees1040,1120 attain exact caps; Bezout gcd one
+uniform both-repeat nonzero three-step payment excluded; complete uniform independent-marker exit

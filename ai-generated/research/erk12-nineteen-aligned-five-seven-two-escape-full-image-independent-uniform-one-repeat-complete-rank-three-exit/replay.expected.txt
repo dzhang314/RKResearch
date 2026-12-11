@@ -1,0 +1,18 @@
+small rank-three family: exact resultant160, factors38 and122
+degree 38 irreducibility
+irreducible degree pattern 13 [7, 31] common possible degrees 4
+irreducible degree pattern 23 [3, 8, 11, 16] common possible degrees 2
+degree 122 irreducibility
+irreducible degree pattern 13 [1, 3, 5, 7, 106] common possible degrees 30
+irreducible degree pattern 19 [1, 1, 2, 6, 16, 23, 73] common possible degrees 20
+irreducible degree pattern 23 [2, 15, 16, 22, 22, 45] common possible degrees 4
+irreducible degree pattern 37 [1, 2, 3, 19, 39, 58] common possible degrees 2
+degree38: forced t8,u25,w38 mod41; k infinity rank4
+degree122: forced t23,u3 mod31; no integral w
+large rank-three family: integer u-resultants552,804; exact gcd degree360
+irreducible degree pattern 23 [2, 3, 5, 42, 308] common possible degrees 28
+irreducible degree pattern 31 [1, 2, 10, 35, 61, 251] common possible degrees 12
+irreducible degree pattern 37 [5, 10, 49, 53, 69, 174] common possible degrees 4
+irreducible degree pattern 41 [1, 1, 4, 13, 13, 328] common possible degrees 2
+degree360: forced u6,w3,t5,k10 mod17; inactive Cauchy rank4
+entire uniform exactly-one-repeat rank-three chart excluded

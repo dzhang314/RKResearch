@@ -1,0 +1,2 @@
+regular mod13 square gate: recovered rational K3, coefficient minor7, augmented minor5
+generic mixed L12 scalar and actual middle block guarded finite reconstruction

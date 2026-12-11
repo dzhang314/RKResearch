@@ -1,0 +1,3 @@
+fresh hidden-endpoint cubic exact; rho slope X Q2/p^2, quadratic discriminant -p^2/60
+uniform pure-quotient determinant from Laurent identity is 132 tau sigma
+all seven possible three-step paths between extreme supports hit an endpoint subdiagonal

@@ -1,0 +1,5 @@
+shared physical half: nested integer resultants degrees336,272; gcd 2097152
+distinct physical halves: nested integer resultants degrees808,636; gcd primitive t^56 H^8
+Dprime quartic irreducible modulo5; exact u gcd degree2, radical degree1 contained in nonzero early guard
+anchored 5x5 J pairing invertible; exact inverse checked
+both-fresh all-three singleton-overlap excluded; every remaining independent zero-pool chart has rank3 G_A

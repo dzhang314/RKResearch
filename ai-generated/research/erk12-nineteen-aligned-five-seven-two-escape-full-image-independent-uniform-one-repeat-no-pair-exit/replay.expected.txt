@@ -1,0 +1,9 @@
+uniform one-repeat no-pair gates: integer t resultant366 = no-real quadratic^16 * degree8^16 * degree206
+degree8 I3-identically-zero exception: exact repeated-clock gcd1
+irreducible degree pattern 23 [2, 2, 4, 5, 6, 10, 19, 39, 56, 63] common possible degrees 203
+irreducible degree pattern 29 [1, 3, 4, 17, 20, 46, 55, 60] common possible degrees 148
+irreducible degree pattern 31 [7, 9, 20, 24, 31, 115] common possible degrees 44
+irreducible degree pattern 37 [1, 6, 14, 36, 149] common possible degrees 8
+irreducible degree pattern 41 [2, 6, 88, 110] common possible degrees 2
+degree206 good place37 t29,u10,w29,k20; inactive three-host Cauchy matrix rank4
+uniform exactly-one repeat inlet with no complete middle pair excluded

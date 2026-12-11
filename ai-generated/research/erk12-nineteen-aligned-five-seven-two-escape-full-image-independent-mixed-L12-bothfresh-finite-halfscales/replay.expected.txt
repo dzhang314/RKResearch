@@ -1,0 +1,8 @@
+paid lambda numerator/denominator exact bidegree(2,2)
+T0 mod13 specialize u 1 factor degrees [1, 1, 5, 7, 9] possible t-degrees 20
+T0 mod13 specialize u 3 factor degrees [2, 21] possible t-degrees 4
+T0 mod13 specialize u 8 factor degrees [4, 9, 10] possible t-degrees 2
+T0 irreducible mod13, full total degree41 and primitive t content
+regular mod13 point t7,u1: lambda2, rho11/12, C1 leader11, pi prime origin4; inverse guards earned
+signed minor vector [1,7,9,3], necessary mixed singleton gate value5 nonzero
+mixed L12 bothfresh half-scale pairs confined to finite algebraic set; exceptional coefficient fibers not claimed finite

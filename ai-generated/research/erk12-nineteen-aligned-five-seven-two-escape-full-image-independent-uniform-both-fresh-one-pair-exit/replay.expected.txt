@@ -1,0 +1,6 @@
+uniform two fresh derivative gates; strip early guards to (18,18), tail resultant degree738
+irreducible degree pattern 17 [1, 4, 72, 158, 503] common possible degrees 32
+irreducible degree pattern 23 [2, 3, 4, 12, 26, 299, 392] common possible degrees 6
+irreducible degree pattern 31 [2, 16, 17, 39, 45, 49, 82, 488] common possible degrees 2
+degree738 good place43 t11,u2,k37, lambda35; inactive Cauchy matrix rank4
+uniform both-fresh exactly-one complete middle pair excluded

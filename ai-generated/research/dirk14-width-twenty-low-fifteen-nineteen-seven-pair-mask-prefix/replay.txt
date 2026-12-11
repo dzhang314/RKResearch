@@ -1,0 +1,5 @@
+dirk14-width-twenty-low-fifteen-nineteen-seven-zero-pool-all-pairs 5
+Verified 1 direct mathematical endpoint manifests and all entries.
+Exact indicator census: 4 or 5 masks and 7, 8 or 9 physically weighted rows.
+Actual indicator projection, head-only second rows, and full class clearing across a prefix: exact.
+Exact prefix primitive ranks: 2 with a known null line at degree five, 3 at degree six.

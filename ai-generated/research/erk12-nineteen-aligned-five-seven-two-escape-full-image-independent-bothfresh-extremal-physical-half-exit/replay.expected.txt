@@ -1,0 +1,3 @@
+physical-half coincidence: exact root-growth caps prove t projection degree at most 882
+mod 12289: t degrees 882,783,864,1890,1824; first exact cap attained and common gcd one
+bothfresh extremal physical-half coincidence t+u=1 is impossible

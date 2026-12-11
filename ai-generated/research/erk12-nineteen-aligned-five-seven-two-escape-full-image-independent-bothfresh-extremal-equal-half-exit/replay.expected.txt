@@ -1,0 +1,11 @@
+equal half scales, equal normalized pair clocks: exact t projections 54,96,86 have gcd one
+equal half scales, unequal normalized pair clocks: exact t projections 436,418,296; gcd t^6 P12^2 P60
+irreducible degree pattern 13 [1, 4, 17, 38] common possible degrees 16
+irreducible degree pattern 17 [2, 8, 15, 35] common possible degrees 4
+irreducible degree pattern 19 [3, 3, 25, 29] common possible degrees 2
+irreducible degree pattern 13 [1, 4, 7] common possible degrees 8
+irreducible degree pattern 17 [1, 1, 2, 8] common possible degrees 6
+irreducible degree pattern 19 [2, 3, 3, 4] common possible degrees 4
+irreducible degree pattern 29 [2, 10] common possible degrees 2
+both exact fields at p13,t7: cross gates force S5, genuine hull remainder projection excludes it
+bothfresh both-extremal with equal half scales is impossible

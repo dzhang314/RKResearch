@@ -1,0 +1,4 @@
+off all three early clean labels: exact critical and infinity deflations, five full-degree places
+early shared p: five full-degree coprime projections, degrees 20 and 11
+early shared r: five full-degree coprime projections, degrees 22 and 13
+early shared y: five full-degree coprime projections, degrees 16 and 18

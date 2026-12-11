@@ -1,0 +1,5 @@
+both-repeat projection: integer u degree cap attained at 29 = 1484; w degree 128
+modular projection degrees EF = (868,808), generic = (1484,1363,1484,1342)
+exception common u-degree 239 orbit counts 16 16 12 0 infinite w,z 0 0
+generic common u-degree 756 orbit counts 18 18 12 0 infinite w,z 0 0
+both genuine repeats, zero three-step payment and both end advances zero on their first two reads: impossible

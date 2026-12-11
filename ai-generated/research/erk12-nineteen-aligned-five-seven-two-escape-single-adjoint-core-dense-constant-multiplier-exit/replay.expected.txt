@@ -1,0 +1,3 @@
+exact characteristic-zero gates A,E,G,H; degrees in (t,z,y): (0,3,2), (5,4,0), (5,6,4), (5,4,2)
+exact degree-125 and degree-95 projections; common polynomial is t^12 Fprime(2t) up to a nonzero scalar
+deflated projection degrees 120 and 95; both coprime to the critical quintic Fprime(2t)

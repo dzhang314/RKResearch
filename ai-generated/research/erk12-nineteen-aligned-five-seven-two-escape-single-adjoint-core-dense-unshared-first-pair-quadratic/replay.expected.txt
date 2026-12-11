@@ -1,0 +1,2 @@
+exact reverse harmonic and raw-echo primitive constants; first-pair raw moment has negative discriminant
+exact pooled-tap elimination gives the true normalized first-pair quadratic

@@ -1,0 +1,10 @@
+module
+
+import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveVerticalCenter2DeckTransport
+
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.VerticalCenter2Deck.center_two_marked_pair_zero
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.VerticalCenter2Deck.literal_deck_path_split
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.VerticalCenter2Deck.eval_deck_path_split
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.VerticalCenter2Deck.raw_deck_pair_near
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.VerticalCenter2Deck.rescale_deck_injective
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.VerticalCenter2Deck.actual_center_two_deck_transport

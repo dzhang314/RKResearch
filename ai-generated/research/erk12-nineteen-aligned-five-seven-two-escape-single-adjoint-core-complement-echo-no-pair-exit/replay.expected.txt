@@ -1,0 +1,6 @@
+actual supported determinant: cofactor content s^2, earned guard t^2, degrees (6,14,9)
+fixed-host projections: formal repeat-half degrees 11 and 35
+fixed hosts: rational center and one quartic, irreducible mod 19
+45 469 11 35 coprime
+246 123 11 35 coprime
+complementary forward echo with no middle pair excluded

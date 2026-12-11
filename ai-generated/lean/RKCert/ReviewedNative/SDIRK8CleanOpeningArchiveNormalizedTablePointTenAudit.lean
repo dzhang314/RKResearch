@@ -1,0 +1,11 @@
+module
+
+public import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveNormalizedTablePointTen
+public import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveNormalizedTableDegree
+
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.NormalizedTable.normalized_entry_map
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.NormalizedTable.normalized_table_lookup
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.NormalizedTable.normalized_point_ten
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.NormalizedTable.normalized_entry_point_ten
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.NormalizedTable.normalized_entry_degree
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.NormalizedTable.horner_degree_le_length_sub_one

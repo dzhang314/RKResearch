@@ -1,0 +1,7 @@
+module
+
+public import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveNormalizedTableGroup789
+
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.NormalizedTable.normalized_group_789
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.NormalizedTable.normalized_table_point_789
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.NormalizedTable.normalized_entry_point_789

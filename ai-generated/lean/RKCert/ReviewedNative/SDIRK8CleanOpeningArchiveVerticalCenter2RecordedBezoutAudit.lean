@@ -1,0 +1,6 @@
+module
+
+public import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveVerticalCenter2RecordedBezout
+
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.VerticalCenter2Record.inverse_at_complement_root
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.VerticalCenter2Record.recorded_minor_unit

@@ -1,0 +1,4 @@
+dirk14-width-twenty-low-nineteen-last-double-two-local-lines-strict 5
+dirk14-width-twenty-full-twelfth-low-eighteen-local-fifth-four 6
+Verified 2 direct mathematical endpoint manifests and all entries.
+Four effective classes and the exact simple/double-pole moments: passed.

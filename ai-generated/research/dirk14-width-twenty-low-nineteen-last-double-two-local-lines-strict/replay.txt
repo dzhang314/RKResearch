@@ -1,0 +1,6 @@
+dirk14-width-twenty-low-nineteen-last-double-cyclic-regular-complete 6
+dirk14-width-twenty-low-nineteen-last-double-one-local-line 5
+dirk14-width-twenty-full-twelfth-low-eighteen-local-fifth-three 5
+dirk14-width-twenty-full-twelfth-low-eighteen-local-fifth-four 6
+Verified 4 direct mathematical endpoint manifests and all entries.
+Two-core class, signed profile and aggregate grade budgets: passed.

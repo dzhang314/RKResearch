@@ -1,0 +1,8 @@
+Y formal 0 1 (4, 6, 3, 1) (8, 11, 8, 0)
+Y formal 0 2 (4, 6, 3, 1) (8, 11, 8, 0)
+Y formal 1 2 (8, 4, 3, 2) (16, 14, 13, 0)
+proj degrees [(24, 27, 0, 0), (24, 27, 0, 0), (42, 40, 0, 0)]
+exact characteristic-zero scale guard t^2 n(n−2tl); quotient degrees 20,20,33
+p491 host 232: three original quotient leaders survive; common gcd 1
+p491 host 246: three original quotient leaders survive; common gcd 1
+complete both-fresh complementary early-pair exclusion

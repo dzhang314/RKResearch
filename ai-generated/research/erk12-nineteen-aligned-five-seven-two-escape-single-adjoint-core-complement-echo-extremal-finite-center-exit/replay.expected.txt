@@ -1,0 +1,19 @@
+exact formal E,G0,clock-eliminant t,z,y degrees: (4,3,0), (4,5,3), (36,12,12)
+fixed Lobatto host factor identity verified exactly
+p491 host 45: finite t projection of residue degree 708; cubic leader-zero chart excluded
+p491 host 232: finite t projection of residue degree 708; cubic leader-zero chart excluded
+p491 host 246: finite t projection of residue degree 708; cubic leader-zero chart excluded
+p491 host 260: finite t projection of residue degree 708; cubic leader-zero chart excluded
+p491 host 447: finite t projection of residue degree 708; cubic leader-zero chart excluded
+center branch exact core (36, 12, 12, 0) (6, 2, 2, 2) (18, 7, 4, 4)
+center W2 (60, 22, 16, 0) 9717
+center R 1 (156, 96, 0, 0) 11053
+center V 1 (708, 0, 0, 0) 709
+center R 2 (244, 146, 0, 0) 25119
+center V 2 (1088, 0, 0, 0) 1089
+center guard degrees [4, 8, 4]
+exact center gcd degree 384
+exact guard power 48 residual degree 192
+exact guard power 6 residual degree 144
+exact guard power 36 residual degree 0
+the entire central-host rank-four extrema chart is excluded by exact characteristic-zero gcd

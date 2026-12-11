@@ -1,0 +1,8 @@
+exact formal E,G0,clock-eliminant t,z,y degrees: (4,3,0), (4,5,3), (36,12,12)
+quartic coefficient field: exact first inner resultant bidegree (156,96)
+quartic coefficient field: exact first outer projection degree 708
+earned exact guard power 48, remaining degree 516
+earned exact guard power 36, remaining degree 372
+earned exact guard power 6, remaining degree 324
+p491 h232: exact first projection matches direct reduction; degrees 324 and 1088 coprime
+complete off-center extrema exclusion; beta-zero complementary echo is impossible

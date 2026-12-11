@@ -1,0 +1,6 @@
+dirk14-width-twenty-low-nineteen-last-double-one-local-line 5
+dirk14-width-twenty-low-nineteen-last-double-cyclic-complete 6
+dirk14-width-twenty-full-twelfth-low-eighteen-local-fifth-four 6
+dirk14-width-twenty-full-twelfth-low-eighteen-cyclic-complete 5
+Verified 4 direct mathematical endpoint manifests and all entries.
+One-local-line pole, trace and refunded fifth budgets: passed.

@@ -1,0 +1,7 @@
+dirk14-width-twenty-full-twelfth-low-eighteen-support-reduction 6
+dirk14-width-twenty-full-twelfth-low-eighteen-live-and-scalar-fifth 6
+dirk14-width-twenty-full-twelfth-low-eighteen-local-fifth-four 6
+dirk14-width-twenty-full-twelfth-low-eighteen-cyclic-complete 5
+dirk14-width-twenty-deficient-twelfth-complete 5
+Verified 5 direct mathematical endpoint manifests and all entries.
+Effective living/ghost counts, true grade budgets and variance-preserving shear: passed.

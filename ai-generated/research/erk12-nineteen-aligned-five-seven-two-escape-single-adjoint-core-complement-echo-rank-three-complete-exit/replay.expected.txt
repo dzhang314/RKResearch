@@ -1,0 +1,12 @@
+exact nonzero ghost advance at all five hosts and the true one-atom obstruction
+exact causal-pair and clean right-null gates; only earned clock factors removed
+integer t-projections have exact formal degrees 68 and 66
+p491 host 45: original degree-68 and degree-66 projections coprime
+p491 host 246: original degree-68 and degree-66 projections coprime
+rank-three initial-pair branch excluded
+p491 host 45: reverse degree-12 and degree-68 projections coprime after earned scale removal
+p491 host 232: reverse degree-12 and degree-68 projections coprime after earned scale removal
+p491 host 246: reverse degree-12 and degree-68 projections coprime after earned scale removal
+p491 host 260: reverse degree-12 and degree-68 projections coprime after earned scale removal
+p491 host 447: reverse degree-12 and degree-68 projections coprime after earned scale removal
+complete rank-three complementary echo exclusion; unrestricted stage interval unchanged

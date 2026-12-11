@@ -1,0 +1,7 @@
+dirk14-width-twenty-deficient-twelfth-plateau-m6-saturated-live-reduction 5
+dirk14-m6-original-low-core-exits 8
+dirk14-m6-one-one-node-local-constant-gram-clean-exits 6
+dirk14-m6-one-one-nonlocal-zero-bw-reduction 6
+Verified 4 direct mathematical endpoint manifests and all entries.
+Exact anchored prefix coverage: 399 fixed target/nuisance roles, all admissible degrees.
+Common-clock one-axis-per-side branch excluded, with or without ordinary head pools.

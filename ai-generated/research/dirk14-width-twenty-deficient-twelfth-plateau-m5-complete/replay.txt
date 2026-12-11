@@ -1,0 +1,29 @@
+dirk14-width-twenty-deficient-twelfth-plateau-m5-small-core-exclusion 5
+dirk14-width-twenty-deficient-twelfth-plateau-m5-two-one-exclusion 5
+dirk14-width-twenty-deficient-twelfth-plateau 7
+dirk14-m5-two-two-zero-pool-unsaturated-exclusion 8
+dirk14-m5-two-two-zero-pool-full-fourth-exclusion 10
+dirk14-m5-zero-pool-escaping-complete 7
+dirk14-m5-two-two-zero-pool-escaping-disjoint-exclusion 8
+dirk14-m5-two-two-zero-pool-escaping-offgrid-overlap 10
+dirk14-m5-offgrid-overlap-complete 8
+dirk14-m5-zero-pool-escaping-matched-roof-exclusion 8
+dirk14-m5-zero-pool-escaping-grid-escape-classification 8
+dirk14-m5-zero-pool-grid-escape-early-theta-exclusion 8
+dirk14-m5-zero-pool-grid-escape-late-theta-exclusion 8
+dirk14-m5-two-two-zero-pool-complete 7
+dirk14-m5-two-two-unsaturated-gamma-zero-transfer 5
+dirk14-m5-two-two-nonzero-pool-support-and-residues 8
+dirk14-m5-nonzero-pool-gamma-zero-debit-gauge-complete 8
+dirk14-m5-two-two-unsaturated-high-gamma-transfer 6
+dirk14-m5-nonzero-pool-high-head-fixed-clean-exclusion 8
+dirk14-m5-nonzero-pool-high-head-distinct-entry-exclusion 8
+dirk14-m5-nonzero-pool-high-head-local-escape 8
+dirk14-m5-invariant-high-gamma-exact-support 8
+dirk14-m5-nonzero-pool-invariant-cubic-actual-overlap-exclusion 9
+dirk14-m5-invariant-sixth-row-and-lower-gcd-exclusion 8
+dirk14-m5-invariant-high-gamma-active-nongrid-two-fixed-short 9
+dirk14-m5-invariant-high-gamma-active-nongrid-two-fixed-late-exclusion 10
+Verified 26 direct mathematical endpoint manifests and all entries.
+Finite M5 dispatch and exact four-profile algebra controls: passed.
+Deficient E8-to-E9 plateau: no remaining cells.

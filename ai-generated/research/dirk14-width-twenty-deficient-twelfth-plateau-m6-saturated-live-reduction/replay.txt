@@ -1,0 +1,10 @@
+dirk14-width-twenty-deficient-twelfth-plateau 7
+dirk14-width-twenty-deficient-twelfth-plateau-terminal-reduction 4
+dirk14-width-twenty-terminal-one-cubic-normalization 7
+dirk14-width-nineteen-full-eleven-dispatch 8
+dirk14-m6-original-low-core-exits 8
+dirk14-m6-one-reverse-two-forward-zero-pool-true-e10 5
+dirk14-m6-two-two-saturated-zero-pool-reverse-cubic-exclusion 6
+Verified 7 direct mathematical endpoint manifests and all entries.
+True compact and lifted ranks, isotropic support and head-degree controls: passed.
+Zero q pools eliminated; surviving core pairs (1,1), (1,2), (2,2), all f5=4.

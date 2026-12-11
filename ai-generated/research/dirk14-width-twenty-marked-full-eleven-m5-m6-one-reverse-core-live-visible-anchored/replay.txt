@@ -1,0 +1,9 @@
+dirk14-width-twenty-marked-full-eleven-m5-m6-reverse-ingress 4
+dirk14-width-twenty-marked-full-eleven-m5-m6-corefree-eight-zero-complete 4
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-one-core-live-profile-dispatch 4
+dirk14-width-twenty-marked-live-nonc2-final-mesh 7
+dirk14-width-twenty-marked-full-eleven-m6-two-reverse-core-live-profile-dispatch 4
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-one-core-live-visible-full-fourth-exclusion 4
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-one-core-live-rankone-visible-complete 5
+dirk14-width-twenty-marked-live-q-label-cap 7
+Verified 8 direct mathematical endpoint manifests and all entries.

@@ -1,0 +1,7 @@
+bothfresh shifted pair: six exact t-resultants degrees 104,104,96,112,104,104; common P8^4*P48
+irreducible degree pattern 19 [8] common possible degrees 2
+irreducible degree pattern 13 [6, 42] common possible degrees 4
+irreducible degree pattern 19 [3, 8, 37] common possible degrees 2
+P8: exact common root of n,l has multiplicity at least two in all four gates, residue upper bound two
+P48: p17 t14,u10,lambda4, opposite nu10,rho12; actual hull-advance residual is 4
+bothfresh shifted-end pair opposite an extremal fresh pair is impossible

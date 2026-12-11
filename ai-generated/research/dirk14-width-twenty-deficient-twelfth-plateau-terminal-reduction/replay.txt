@@ -1,0 +1,5 @@
+dirk14-width-twenty-deficient-twelfth-plateau 7
+dirk14-width-twenty-deficient-twelfth-low-nonplateau-reduction 5
+dirk14-width-nineteen-original-complete-audit 8
+dirk14-width-twenty-terminal-one-cubic-normalization 7
+Verified 4 direct mathematical endpoint manifests and all entries.

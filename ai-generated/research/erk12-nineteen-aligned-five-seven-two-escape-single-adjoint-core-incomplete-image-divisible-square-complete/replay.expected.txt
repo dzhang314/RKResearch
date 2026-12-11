@@ -1,0 +1,3 @@
+all three reverse breaks have the same effective weighted calibration
+effective homogeneous taps, old-host line, and new harmonic read agree exactly
+the two true prefix-zero advances give the identical seventh-row harmonic conditions

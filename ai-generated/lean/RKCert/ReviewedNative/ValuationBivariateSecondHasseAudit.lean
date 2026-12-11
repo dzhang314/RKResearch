@@ -1,0 +1,8 @@
+module
+
+import RKCert.ReviewedNative.ValuationBivariateSecondHasse
+
+#print axioms RKResearch.Certified.ValuationFiniteJet.centered_eval₂
+#print axioms RKResearch.Certified.ValuationFiniteJet.centered_mixed_hasse
+#print axioms RKResearch.Certified.ValuationFiniteJet.diagonal_second_remainder
+#print axioms RKResearch.Certified.ValuationFiniteJet.bivariate_second_order

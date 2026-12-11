@@ -1,0 +1,12 @@
+dirk14-width-twenty-deficient-twelfth-plateau-m6-saturated-live-reduction 5
+dirk14-width-twenty-deficient-twelfth-plateau-m6-one-reverse-complete 5
+dirk14-width-twenty-deficient-twelfth-plateau-m6-two-two-escaping-exclusion 5
+dirk14-m6-invariant-fourth-two-nonzero-core-clocks 6
+dirk14-m6-two-two-live-bw-eleven-head-invariant-fourth-complete 6
+dirk14-m6-two-two-live-bw-twelve-head-invariant-fourth-saturated-complete 6
+dirk14-m6-two-two-live-bw-thirteen-head-first-two-independent-gap-reduction 6
+dirk14-m6-two-two-live-bw-thirteen-head-fourth-charged-ingress 6
+dirk14-m6-two-two-live-bw-thirteen-head-corrected-origin-complete 6
+Verified 9 direct mathematical endpoint manifests and all entries.
+Exact causal two-axis restriction and invariant local-rank controls: passed.
+Invariant head counts 11, 12, 13 dispatched; deficient M6 plateau excluded.

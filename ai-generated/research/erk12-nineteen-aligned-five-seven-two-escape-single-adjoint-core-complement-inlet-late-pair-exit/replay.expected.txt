@@ -1,0 +1,8 @@
+exact harmonic advances and forward clean-echo ratio
+exact two-atom Hankel determinant
+45 447 38 8 14 2 coprime
+232 260 186 8 14 87 coprime
+246 246 298 8 14 412 coprime
+260 232 315 8 14 416 coprime
+447 45 103 8 14 30 coprime
+all fixed interior hosts: late both-fresh pair excluded

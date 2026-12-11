@@ -1,0 +1,9 @@
+dirk14-width-twenty-deficient-twelfth-forces-c2 7
+dirk14-width-twenty-deficient-twelfth-low-nonplateau-complete 5
+dirk14-width-twenty-deficient-twelfth-plateau 7
+dirk14-width-twenty-deficient-twelfth-plateau-m4-complete 5
+dirk14-width-twenty-deficient-twelfth-plateau-m5-complete 5
+dirk14-width-twenty-deficient-twelfth-plateau-m6-complete 5
+Verified 6 direct mathematical endpoint manifests and all entries.
+Exactly one deficient nonplateau and three deficient plateau ranks remain after ingress.
+Their four disjoint endpoints exhaust deficient E12; full E12 forces original D1=0.

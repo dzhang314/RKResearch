@@ -1,0 +1,5 @@
+mod 19 cross Dixon matrix 18x18: bidegree (117,117), one (84,84) factor and eight non-monomial axis factors
+four vertical t factor orbits and their reflected u factors fail all original finite residue gates
+7561 exact quartic CRT samples, verified at every factor: resultant degrees 30060 and 30240; gcd t+5
+only t=u=14 remains in residue; both finite a-orbits have original b gcd one
+no both-fresh both-extremal pair candidate can lift from the 19-adic unit torus

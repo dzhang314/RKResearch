@@ -1,0 +1,13 @@
+19 [0] proj gcd 0 sol []
+19 [3] proj gcd 0 sol []
+19 [4] proj gcd 0 sol []
+19 [0, 4] proj gcd 0 sol []
+19 [3, 4] proj gcd 0 sol []
+all half-scale pole supports fail at 19, including simultaneous poles
+normalized-clock pole orbit degree 1 : opposite infinite clock impossible
+normalized-clock pole orbit degree 1 : opposite finite clock impossible
+normalized-clock pole orbit degree 4 : opposite infinite clock impossible
+normalized-clock pole orbit degree 4 : opposite finite clock impossible
+normalized-clock pole orbit degree 5 : opposite infinite clock impossible
+normalized-clock pole orbit degree 5 : opposite finite clock impossible
+all four actual half-scale and normalized-clock parameters are valuation units at 19

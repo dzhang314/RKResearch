@@ -1,0 +1,11 @@
+dirk14-width-twenty-deficient-twelfth-plateau-m6-saturated-live-reduction 5
+dirk14-width-twenty-deficient-twelfth-plateau-m6-one-one-exclusion 5
+dirk14-width-twenty-deficient-twelfth-plateau-m6-one-two-carrier-reduction 5
+dirk14-m6-one-one-node-local-constant-gram-clean-exits 6
+dirk14-m6-one-two-zero-bw-h3-headed-two-cut-exits 7
+dirk14-m6-one-two-zero-bw-h3-saturated-complete 7
+dirk14-m6-one-two-live-bw-saturated-nonlocal-complete 7
+Verified 7 direct mathematical endpoint manifests and all entries.
+Exact cofactor budget: live 11/12 heads and zero 8 heads share degrees 7-j,j-3.
+Exact localized forward/reverse pairing and high complement determinant: passed.
+Deficient M6 compact k=1 excluded in both forward-core ranks; only (2,2) remains.

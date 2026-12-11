@@ -1,0 +1,88 @@
+# A virtual origin transfers the independent-marker exclusion to origin-active near-full tableaux
+
+**Theorem.** In the real strict nineteen-stage ordinary ERK12 aligned full-spread \((f_5,f_6)=(5,7)\), single-clock two-escape core, retain \(\lambda=0,\ \alpha\mu\ne0\) and assume \(h_1\ne0\). There is a genuine localized origin column \(\ell\in E_6\) whose scalar model is \(-(1-X)D_5(X)\) and whose literal first read is one. If the genuine marker
+\[
+                         m=D_5(c)+\ell-e_{19}
+\]
+is independent of \(\mathbb Rd+vP_2(c)\), the chart is impossible. This includes both two- and three-peer \(h\)-supports and all square/pool cases. The reduction uses exact low-degree row and column identities and a diagonal similarity **only on the five-site middle block**. It constructs no reflected Runge–Kutta tableau. The unrestricted real ERK12 interval remains **19–20**. Written proof and exact arithmetic, not native Lean.
+
+## 1. The actual first opposite-end score is stage 18
+
+Use the [core notation](../erk12-nineteen-aligned-five-seven-two-escape-single-adjoint-core-cubic/README.md) and the [raw counting theorem](../erk12-nineteen-aligned-five-seven-two-escape-single-adjoint-core-incomplete-image-raw-count/README.md). Then \(d=d_2e_2\), \(b_2=0\), the \(h\)-clock is zero, \(\beta=0\), and \(v_i=g_i=0\) on the \(h\)-support. A further ordinary zero nonorigin site must belong to that support. Importantly, this does **not** say that \(g\) vanishes at every numerical zero clock: an exterior \(c=0\) peer may be active. We use all three [exact resonance continuations](../erk12-nineteen-aligned-fifth-single-clock-resonance/README.md).
+
+As usual \(b_{19}=1/42,\ c_{19}=1\), and \(F(X)=XD_5(X)\); the true marker \(F(c)-e_{19}=a_0d+vM_3(c)+wN_1(c)\) is available without an origin axis. The actual fifth breaking row \(R_b\) is independent of \(\mathbb Rh+gP_2\): it vanishes at the first \(h\)-score, where only \(h\ne0\), and at the earlier host score, where \(g\ne0\), but not its same-clock failed peer. Thus \(R_b=\kappa(Bw)^{\mathsf T}+\eta h+gL_2(c)\), \(\kappa\ne0\). Put \(\omega=b+h\). At the first reverse \(h\)-score \(j\), \(b_j=-h_j\ne0\), \(\omega_j=g_j=R_{b,j}=0\), and \(\eta=\kappa w_j\).
+
+A later forward nonterminal site would have nonzero ordinary weight (raw2 is earlier and it cannot be \(h\)-active) and \(c_i=1\) by the first-score condition. Strictness gives \(g_i=0\), so \(v_i=0\) by \(Bv=\alpha g\). The terminal marker gives \(w_i N_1(1)=1\); thus \(R_{b,i}=\kappa b_iw_i\ne0\), contradicting the earlier reverse zero read. Therefore \(j=18\).
+
+Any first break at literal1 would have numerical clock \(0\), already present in the continued ordinary support. Since all previous reverse sites have ordinary weights supported on at most the four continued numerical labels, the full ordinary rule would then have at most four labels. The square of their hull contradicts exactness through degree eleven. Thus the first break is not literal1. It is also not raw2, where \(b=h=g=R_b=0\). Consequently literal1 and raw2 do not enter the earlier opposite-end profile, regardless of their effective weights.
+
+## 2. The exact origin projection
+
+Write \(H=\operatorname{supp}h\), including \(1,18\). On those sites \(d=v=0,c=0\), so the restriction of \(E_6\) is the span of \(1,w\). Every localized annihilator there is a multiple of \(h\), since \(K=\mathbb Rh\); thus \(H\) has two or three sites. In the two-site case \(hw=h\mathbf1=0\) gives \(w_1=w_{18}=0\). In the three-site case write \(H=\{1,k,18\}\), \(w=(0,x,y)\) on \(H\). The values \(0,x,y\) are pairwise distinct: if all coincide, there are two independent localized annihilators; if just two coincide, the localized contrast on those two cannot have the full support of \(h\). In particular \(x,y,x-y\) are nonzero.
+
+Use \(M_i=\sum_{j\in H}b_j w_j^i,\ i=0,1,2\). In the three-site case \(M_2\ne0\). Otherwise \(w|_H\), extended by zero, lies in \(E_6\) because it annihilates \(h,gP_2,Bw\). Its scalar model \(f\) has \(f(0)=f(1)=0\) by its literal first and last reads (the true sixth pure flag is terminal-zero). Write \(f=X(1-X)P_4\). Its pairings against every scalar polynomial divisible by \(X\) through degree five vanish, since it is supported at numerical zero. In particular test \(XP_4\) to get \(\int_0^1 X^2(1-X)P_4^2=0\). Thus it is a nonzero localized pure direction, forbidden by \(U=\mathbb Rd\).
+
+In the two-site case take \(\ell=\mathbf1_H\); in the three-site case give it the reads \(1-(M_1/M_2)w\) on \(H\) and zero elsewhere. These columns lie in \(E_6\) by the same \(W\)-constraints. Their physical first read is one, last zero, and their scalar moments against \(X^j,\ 1\le j\le5\), vanish because their support is at zero. The unique model is \(-(1-X)D_5(X)\): after factoring \(1-X\), the orthogonality is that of \(D_5\) under \(X(1-X)\) with normalization at zero. Thus \(b\ell=1/42\). The literal terminal axis has model \(XD_5(X)\), so \(m=D_5(c)+\ell-e_{19}\) is a genuine pure \(F_6\)-column, and \(Cm=F(c)-e_{19}\in F_6\) puts \(m\) in \(F_5\). Also \(e=e_{19}-\ell=D_5(c)-m\) is a genuine numerical grade-five endpoint contrast.
+
+In the independent three-site case \(M_1\ne0\). Otherwise \(m|_H=0\) but \(w|_H\ne0\), impossible if \(m\) spans the fifth head modulo \(d,vP_2\). Define
+\[
+          \Delta=M_1^2/M_2,\qquad w_*=M_2/M_1,\qquad \zeta=w_*/x
+\]
+and replace the three-site origin **for low-grade readings** by two virtual sites at the same clock zero. Give the literal-origin model weight \(1/42=M_0-\Delta\) and \(w\)-value 0; give the companion, still indexed by physical \(k\), weight \(\Delta\ne0\) and value \(w_*\ne0\). In the two-site case simply take the one literal-origin model site of weight \(1/42=M_0\); there is no companion. In either case omit stage18 and raw2 from the weighted inventory. This gives seventeen effective numerical positions, exactly fifteen nonliteral ones, with no zero effective weight.
+
+Here are the exact properties of this projection.
+
+1. The local \(E_6\) read of any original column on \(H\) is a linear polynomial in \(w\); use its value at \(0\) and (in the three-site case) \(w_*\) at the effective sites. The two-node ordinary measure has the same three moments \(M_0,M_1,M_2\), so the pairing of any two \(E_6\) columns is unchanged there. In particular all the scalar quadrature and \(v,m,v^2\) moments are unchanged. At the effective literal origin \(\ell=1,m=0\); at the virtual companion \(\ell=0,v=0,m=-1=D_5(0)\). At every other nonliteral site \(m=D_5(c)\). If the square \(v^2=vR+mQ\) is nonuniform, the virtual companion satisfies it because \(Q(0)=0\), forced by the original nonzero \(m\)-read on \(H\). This reasoning also covers \(Q=0\).
+2. The effective restriction has kernel exactly \(\mathbb Rd\). The original \(h\)-constraint precisely means that the three reads are affine in \(w\) (or equal in the two-site case). The \(gP_2\) constraints become weighted \(vP_2\), since \(Bv=\alpha g\) and \(v=0\) on \(H\). The \((Bm)^{\mathsf T}\) constraint becomes the effective weighted \(m\)-read by the matched moments. There is no constraint on the raw2 coordinate. Thus the effective annihilator is exactly the same four-dimensional span of the weighted cubic marks and the weighted marker as in equation (2) of the [origin-silent independent-marker transfer](../erk12-nineteen-aligned-five-seven-two-escape-single-adjoint-core-incomplete-image-independent-marker-complete/README.md).
+3. Off the clock zero the local two-peer rank follows from \(K\) as before, since \(1,v\) are the only nonliteral effective features there. In the two-site case the same proof applies to the actual exterior c=0 peers, using \(m=D_5(0)\) on them. In the three-site case there is at most one exterior nondirty c=0 site: two would give five original sites with local feature rank at most three, requiring a second localized annihilator. A sole exterior c=0 site necessarily has \(v\ne0\); otherwise the four sites have rank at most two. Hence the virtual quiet companion and the possible exterior active peer obey exactly the same two-peer rule with unequal \(v\).
+
+No claim has been made that these virtual sites satisfy original stage equations. The needed causal transport is proved next.
+
+## 3. The physical inlets and the actual grade-five pairings
+
+For a grade-five suffix-zero row with scalar model \(\psi\), the original representation has the form
+\[
+ r=b\psi(c)+gL_2(c)+\gamma(Bm)^{\mathsf T}
+                     +\bigl(\psi(0)+\gamma m_{18}\bigr)h .
+                                                               \tag{1}
+\]
+The \(h\)-coefficient is imposed by its true zero at 18, with \(b_{18}=-h_{18}\) and \(g_{18}=0\). Conversely these expressions are genuine grade-five representatives by the actual \(W\)-decomposition. As always the literal terminal imposes \(\psi(1)=0\). An exterior site reads \(b_i(\psi(c_i)+\widehat L_2(c_i)v_i+\gamma m_i)\), with \(\alpha\) absorbed into the cubic coefficient.
+
+For the three-site companion, \(h_k x=b_{18}y\) by \(hw=0\). Therefore
+\[
+        (b_k+h_k)x=M_1,\qquad
+        (b_kx+h_k y)x=M_2 .
+\]
+In particular its true effective calibration weight \(b_k+h_k\ne0\). Write \(\xi=-M_1/M_2\), so \(m_i=\xi w_i\) on \(H\). Then (1) yields the exact virtual reverse reads
+\[
+             r_k/\zeta=\Delta\,(\psi(0)-\gamma),\qquad
+             r_1+(1-\zeta^{-1})r_k=\psi(0)/42.                    \tag{2}
+\]
+The second formula follows either directly or by summing the first two original reads and using \(M_0-\Delta=1/42\). These are precisely the dual coefficients for pairing with the virtual \(E_6\) reads: \(u_1\) and \(u_* = u_1+\zeta(u_k-u_1)\). In the two-site case \(r_{18}=0,\ m|_H=v|_H=0\) and \(r_1=\psi(0)/42\). Thus a reverse fifth marker on a nonliteral effective site always has the genuine value \(D_5(c)\) after dividing by its effective scalar weight, even at the companion. In particular for \(R_b\), formula (2) says its \(m\)-coefficient in the effective profile does not disappear.
+
+The actual reverse chronology before its first break is the same literal \(19,18,17,16,15\) tail as before. To see this, use the continuations normalized by their earlier half score \(u\ne0\), with \(Z=(1-c)/u\). The only nonzero effective scores before the break away from \(Z=0\) have \(Z=1,2\) and \(\widehat g/\omega=-y_0^2/4,y_0^2\) respectively, where \(y_0=u\) since the \(h\)-clock is zero. As before an exterior \(\omega=b\), and at the \(h\)-clock outside the two score labels the old continuation requires \(\omega=b+h=0\). The virtual origin is literal1, known not to be a predecessor or the first break; the sole nonliteral companion, when it exists, has \(b_k+h_k\ne0\). Its ratio \(V/\omega\) is zero, so it cannot be an earlier half/host score, but it **can** be the failing quiet host if \(q=0\). This possibility is retained. On every other nonliteral predecessor the formula \(R_b/\omega=\kappa' D_5(c)+vL_2(c)\), \(\kappa'\ne0\), holds; it also holds at the companion by (2). A nonliteral effective reflected-zero score would then give \(R_b/\omega=\kappa'D_5(1)\ne0\), since \(v=0\) there before the break. On each of the two true nonzero score labels the ratio determines one \(v\)-read, so no repeated earlier effective peer is allowed by effective two-peer rank. The failed peer has a nonzero effective read (the only ineffective predecessors could be stages18 and raw2, and raw2 has zero \(R_b\)), and differs from the earlier nonzero host peer. There are exactly the four specified reverse predecessors. In case I the half may have physical clock zero, and in II the host may have physical clock zero; this argument does not remove those real possibilities prematurely.
+
+The original compensated reverse primitive formulas depend only on the three resonance ratios and genuine grades \(2,3,4,5\), not on the literal origin. Therefore the full actual \(V,W_b\) calibration and sixth/seventh equations of §§2–3 of the origin-silent transfer hold. At an exterior receiver the normalized effective \(V/\omega\) is the true scaling of \(v\). At a companion receiver the same ratio is zero, and its fifth-marker value after dividing by \(\omega=b_k+h_k\) is \(D_5(0)=-1\) by (2). Thus its actual normalized pair of features is exactly the virtual pair used by the common interpolation. All restrictions on fresh and repeated seventh clocks, marker calibrations, grade-five reverse model hyperplanes, and grade-four reverse seeds are unchanged.
+
+In forward order the companion \(k\), if present, is not in the first seven sites. It cannot be raw2 or the first three nonraw early sites, since its \(v=0,c=0,w\ne0\), whereas 3,4 have nonzero \(v\) and 5 is at \(p=2c_3\ne0\). If it were physical6, the actual three primitive tap equations at clock zero would give \(v=w=0\). If at physical7, the previous sixth was exterior with harmonic clock \(z\ne0\) (a zero harmonic would require exterior \(v=0\) at c=0, forbidden by §2), and the two seventh equations give \(v=w=0\) again. Thus the first seven original inlet calculations and their scalar model constraints are unchanged. In particular the continuation does not identify the virtual companion with a literal-origin reading in either inlet.
+
+For an actual forward prefix-zero grade-five column the scalar model \(\phi(0)=0\). At \(k\) its physical read is \(\gamma m_k\); multiplying by \(\zeta\) gives the correct virtual effective grade-five read \(\gamma D_5(0)=-\gamma\). The same property holds at grade six whenever anchored at the original origin, and for every pure lift of the middle proof. On the physical five-site middle block define \(D_M\) to be identity, except multiply coordinate \(k\) by \(\zeta\) if \(k\) is in the middle. Carry rows by the inverse scaling. Then
+\[
+             A_M'=D_M A_M D_M^{-1},\quad C_M'=C_M,\qquad
+             (r_M D_M^{-1})(A_M')^j(D_M z_M)=r_M A_M^j z_M .
+\]
+The same identity holds with all allowed interleaved clock marks. Strictness and physical support are unchanged. The original grade pairing and right Fubini advance from the origin-silent proof apply to genuine rows of the form (1), irrespective of \(h_1\); this was proved from \(r-b\psi(c)\in\operatorname{Ann}E_{11-k}\) at chosen grade cap \(k\). Thus this is an exact transport of the paid **actual** middle system. Nothing is assumed about a high-grade virtual weight vector outside the middle.
+
+For completeness the auxiliary lifts needed by the middle proof remain genuine:
+- Forward hidden grade-six columns use the same polynomial \(m,v\)-combination and raw2 correction, and their virtual projection is the one in §2. Reverse hidden rows for any such pure \(z\) use \((Bz)^{\mathsf T}+z_{18}h\), with \(z\) built to have zero virtual suffix reads. They are pure grade six by the original \(F_6,E_5\) product and the grade of \(h\), and vanish at 18. On \(H\) their virtual formula is (2) with the corresponding pure marker coefficient at clock zero. In particular a pure hidden row has zero **virtual** literal-origin read. Its physical literal-origin read need not be zero. Testing against \(E_5\) can use the virtual pairings exactly, hence the five-site support/Vandermonde argument of the earlier proof supplies the genuine nonzero middle hidden line in both orientations. The map on the paired triple is nondegenerate on rows with \(r_{18}=0\), since \(x,\zeta\ne0\); no hidden nonzero row is lost.
+- For the extra clock-mark lifts write \(e=e_{19}-\ell=D_5(c)-m\). The forward hull lift and its marked mate are the same expressions as before, correcting at raw2; they have anchored scalar models, so their companion reads scale by \(\zeta\). For the reverse hull \(H_r\), choose (1) with \(\psi=H_r-H_r(1)D_5,\ \gamma=H_r(1),\ L_2=0\). Its actual grade-five suffix-zero equations follow from the true inlet hull and (2); on the virtual middle it reads exactly the effective weight times \(H_r(c)\). Add the grade-five calibrated row of \((X-1)H_r(X)\) (take \(\gamma=L_2=0\) in (1)) to get the required mark. The resulting genuine rows and their support relations are precisely those used in the independently checked middle recurrences.
+
+After these transports every input to the origin-silent exclusion is available: both true inlets, all paid mixed matrices and seed advances, the nonzero hidden lines, both exact hull marks, and the effective scalar/quadratic census with two fixed literal weights and at most two unequal peers at any other label. The sharper rank statements, pure pairing Grams, uniform/zero/nonzero pool hull formulas and all scalar gates use exactly these data. Apply the eight branches of the [exact dispatch](../erk12-nineteen-aligned-five-seven-two-escape-single-adjoint-core-incomplete-image-independent-marker-complete/README.md#5-the-scalar-pool-classification-and-the-exact-dispatch) with the effective positions just established. All hypotheses of those arithmetic gates hold, including when a virtual companion is at zero with an active exterior peer, or lies at the reverse quiet first pair. The original scope is therefore excluded. The lower marker (including the genuine \(M_1=0\) three-peer alternative) is a separate question.
+
+## Replay
+
+The local exact symbolic replay checks the two virtual origin moments, both calibrated dual weights and the allowed lower-marker zero companion specialization. The full middle/inlet/census and scalar exit proofs are the pinned prerequisites. No field reduction of unknown original coefficients is used in this transfer.
+
+    sha256sum -c SHA256SUMS
+    set -o pipefail
+    python -B replay.py | diff -u replay.expected.txt -

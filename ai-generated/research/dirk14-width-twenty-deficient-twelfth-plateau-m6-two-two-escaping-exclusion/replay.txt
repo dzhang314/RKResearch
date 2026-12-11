@@ -1,0 +1,8 @@
+dirk14-width-twenty-deficient-twelfth-plateau-m6-saturated-live-reduction 5
+dirk14-m6-two-two-live-bw-gram-formal-clean-profile 6
+dirk14-m6-two-two-live-bw-no-extra-common-roots 6
+dirk14-m6-two-two-live-bw-escaping-true-cube-unsaturated-transfer 6
+dirk14-m6-one-one-node-local-constant-gram-clean-exits 6
+Verified 5 direct mathematical endpoint manifests and all entries.
+Exact three-case cube moment degrees and two-eigenvalue identities: passed.
+All escaping-fourth head counts 11, 12 and 13 excluded in the deficient M6 (2,2) case.

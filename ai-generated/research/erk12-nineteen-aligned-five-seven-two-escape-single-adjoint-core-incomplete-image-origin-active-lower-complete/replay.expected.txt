@@ -1,0 +1,3 @@
+lower origin companion: effective zero and exact nonzero breaking factor
+host moments: two cancellations, fourth defect, and exact affine correction
+reverse ghost: two weighted tap sums vanish and seventh advance is 4W/5

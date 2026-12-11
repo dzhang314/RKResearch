@@ -1,0 +1,3 @@
+origin moments: literal 1/42, companion delta, and exact marker -1
+calibrated dual rows: virtual origin and companion preserve every affine read pairing
+lower specialization: companion effective weight zero, genuine breaking read nonzero

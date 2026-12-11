@@ -1,0 +1,5 @@
+dirk14-width-twenty-low-fifteen-nineteen-seven-pair-mask-prefix 5
+dirk14-width-twenty-low-fifteen-nineteen-max-escape-zero-pool-normalization 5
+Verified 2 direct mathematical endpoint manifests and all entries.
+643: all 105 marked Gauss roles nonzero, product 11.
+673: all 105 marked Gauss roles nonzero, product 162.

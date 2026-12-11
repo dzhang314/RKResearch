@@ -1,5 +1,6 @@
 # Exact rooted-tree equivalence and restricted ODE classes
 
+For the sharper field and reduced-ring bound, see [sharp ERK detection grade](SHARP-EXPLICIT-DETECTION.md). The older general triangular-ring estimate below still applies without reducedness.
 Written proofs and exact arithmetic checks, not Lean certificates. These results concern equality of elementary weights, not ordinary order or stage minima unless explicitly stated. Earlier weaker results included for proof dependencies; the triangular arbitrary-ring bound supersedes the generic field-only detection bound for triangular methods.
 
 ### Exact all-tree equivalence of RK tableaux can be tested by partition refinement over any field

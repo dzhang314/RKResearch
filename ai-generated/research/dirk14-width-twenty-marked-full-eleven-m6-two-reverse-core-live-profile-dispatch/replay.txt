@@ -1,0 +1,9 @@
+dirk14-width-twenty-marked-full-eleven-m6-two-reverse-core-raw-prefix 5
+dirk14-width-twenty-marked-full-eleven-m6-two-reverse-core-zero-nonc2-rank-dispatch 4
+dirk14-width-twenty-marked-full-eleven-m6-two-reverse-core-zero-c2-uninterrupted 5
+dirk14-width-twenty-marked-full-eleven-m6-two-reverse-core-zero-c2-complete 5
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-one-core-live-profile-dispatch 4
+dirk14-width-twenty-marked-full-eleven-m4-corefree-nonc2-zero-complete 4
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-one-core-live-anchored-rankfour-complete 4
+dirk14-width-twenty-marked-full-eleven-m4-nonzero-reverse-one-core-live-anchored-ordinary-coupled-determinant-census 4
+Verified 8 direct mathematical endpoint manifests and all entries.

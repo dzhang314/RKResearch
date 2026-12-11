@@ -1,0 +1,5 @@
+dirk14-width-twenty-marked-full-eleven-m6-two-reverse-core-zero-nonc2-fourth-rank 4
+dirk14-width-twenty-marked-full-eleven-m6-two-reverse-core-zero-nonc2-rank-dispatch 4
+dirk14-width-twenty-marked-full-eleven-m6-two-reverse-core-zero-c2-complete 5
+Verified 3 direct mathematical endpoint manifests and all entries.
+Exact unanchored cubic ODE, affine/quadratic primitive fits and final factorization verified.

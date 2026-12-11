@@ -1,0 +1,8 @@
+exact localized grade-six clean moment gate: cubic after both earned clock divisions
+exact integer t-degree 24 projection; exact guard cube quotient t-degree 12 in the fixed host algebra
+p491 host 45: degree-12 t and unit z/y lifts; combined residue gcd 1
+p491 host 232: degree-12 t and unit z/y lifts; combined residue gcd 1
+p491 host 246: degree-12 t and unit z/y lifts; combined residue gcd 1
+p491 host 260: degree-12 t and unit z/y lifts; combined residue gcd 1
+p491 host 447: degree-12 t and unit z/y lifts; combined residue gcd 1
+verified real shifted second-pair exclusion; no stage-bound change

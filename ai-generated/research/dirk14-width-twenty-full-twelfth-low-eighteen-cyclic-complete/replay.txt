@@ -1,0 +1,4 @@
+dirk14-width-twenty-full-twelfth-low-eighteen-live-and-scalar-fifth 6
+dirk14-width-twenty-full-twelfth-low-eighteen-support-reduction 6
+Verified 2 direct mathematical endpoint manifests and all entries.
+Signed moment and compensation dimension budgets: passed.

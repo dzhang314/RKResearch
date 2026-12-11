@@ -1,0 +1,3 @@
+exact echo one-atom obstruction: M (r-p)^4 r^2 p^2
+exact two-raw quotient clock eigenvalue xi
+exact exceptional raw-zero primitive normalization

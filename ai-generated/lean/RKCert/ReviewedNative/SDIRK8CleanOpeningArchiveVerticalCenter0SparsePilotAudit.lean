@@ -1,0 +1,18 @@
+module
+
+import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveVerticalCenter0Column2A
+
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.VerticalCenter0Sparse.W_center_zero
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.VerticalCenter0Sparse.normalized_two_zero_scale
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.VerticalCenter0Sparse.normalized_three_zero_scale
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.VerticalCenter0Sparse.center_zero_BE
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.VerticalCenter0Sparse.center_zero_ZE
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.ArchiveIntegerWedge.head_kernel_grade
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.ArchiveIntegerWedge.read_head_expr
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.ArchiveIntegerWedge.read_word_expr
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.ArchiveIntegerWedge.read_Y_expr
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.ArchiveIntegerWedge.read_column_expr
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.ArchiveIntegerWedge.read_first_three
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.VerticalCenter0Sparse.W_zero_supported
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.VerticalCenter0Sparse.actual_raw_center0_read
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.VerticalCenter0Sparse.actual_center_zero_column_two_a

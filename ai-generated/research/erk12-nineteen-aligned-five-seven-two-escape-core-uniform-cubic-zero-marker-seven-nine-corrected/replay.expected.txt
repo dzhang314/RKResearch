@@ -1,0 +1,6 @@
+original forward bases, normalized quintic and literal-seven/eight guards: exact
+actual input residuals: exact squared old factors and linear new-clock condition
+split prime 1609: 60 repeat-nine gates and 60 linearly reconstructed raw-eight prefixes
+direct triangular rows verified; 240 old and 120 new clean-ten cases excluded
+240 repeated raw-ten clocks give padded duplicates; all 120 fresh raw-ten candidates fail actual grade-six rank
+zero marker with clean physical7 and clean physical9 excluded; unrestricted real ERK12 remains 19–20

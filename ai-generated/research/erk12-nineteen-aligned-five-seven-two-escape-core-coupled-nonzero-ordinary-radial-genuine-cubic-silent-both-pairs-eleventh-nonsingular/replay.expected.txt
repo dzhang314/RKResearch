@@ -1,0 +1,4 @@
+both true square determinants degree 4, common gcd with all three numerators = 1
+tenth 9*u + 24: original grade-seven rank-loss polynomial x^2 + (u + 18)*x + (13*u + 27); all 2 roots fail the true scalar primitive
+tenth 20*u + 11: original grade-seven rank-loss polynomial x^2 + (28*u + 23)*x + (16*u + 5); all 2 roots fail the true scalar primitive
+no free-square or grade-seven rank singularity at actual eleventh in the F138 silent both-pairs chart

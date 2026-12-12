@@ -1,0 +1,222 @@
+{
+  "actual_expression": "Z3*X4 + X3*Z4",
+  "bit_cap": 2304,
+  "carry_blocks": [
+    [
+      -136,
+      -262,
+      -727,
+      -1055,
+      -1369,
+      -1771
+    ],
+    [
+      -1785,
+      -2354,
+      -1737,
+      -1327,
+      -1320,
+      -630
+    ],
+    [
+      -1202,
+      -1059,
+      -888,
+      -2036,
+      -766,
+      -1243
+    ],
+    [
+      -495,
+      1110,
+      48,
+      1256,
+      245,
+      -419
+    ],
+    [
+      812,
+      -92,
+      83,
+      859,
+      1265,
+      2282
+    ],
+    [
+      1597,
+      2333,
+      3254,
+      2548,
+      4978,
+      5388
+    ],
+    [
+      5010,
+      5761,
+      4321,
+      5815,
+      6415,
+      6305
+    ],
+    [
+      4592,
+      4392,
+      3799,
+      4426,
+      3475,
+      4190
+    ],
+    [
+      2892,
+      3118,
+      3055,
+      2670,
+      2913,
+      3255
+    ],
+    [
+      2747,
+      2723,
+      2290,
+      1861,
+      2078,
+      1626
+    ],
+    [
+      1165,
+      594,
+      87
+    ]
+  ],
+  "chunk_width": 6,
+  "input_product_slots": [
+    [
+      33,
+      31
+    ],
+    [
+      33,
+      30
+    ]
+  ],
+  "integer_bits": [
+    2249,
+    1155,
+    2236,
+    2239
+  ],
+  "lean_file": "SDIRK8CleanOpeningArchiveVerticalCenter1CrossSuffix.lean",
+  "lean_sha256": "0291086f252404d5077593fec34c0b43a16c4a1ec096cdbea99e6314d82d8eed",
+  "modulus_slots": 34,
+  "order_sha256": "b9b112e33b0c394f4a397dbcf18f2d7f13eada96d32fdc617f77972842d7cb44",
+  "point_count": 63,
+  "quotient_blocks": [
+    [
+      299,
+      249,
+      849,
+      671,
+      131,
+      841
+    ],
+    [
+      88,
+      591,
+      304,
+      455,
+      707,
+      34
+    ],
+    [
+      445,
+      617,
+      69,
+      729,
+      789,
+      250
+    ],
+    [
+      825,
+      113,
+      153,
+      736,
+      1000,
+      431
+    ],
+    [
+      174,
+      325,
+      581,
+      684,
+      975,
+      14
+    ]
+  ],
+  "radix": 68719476736,
+  "raw_slot_cap": 63,
+  "residue_blocks": [
+    [
+      882,
+      402,
+      770,
+      739,
+      858,
+      287
+    ],
+    [
+      363,
+      898,
+      182,
+      922,
+      892,
+      507
+    ],
+    [
+      1,
+      679,
+      388,
+      625,
+      66,
+      734
+    ],
+    [
+      895,
+      181,
+      364,
+      65,
+      302,
+      665
+    ],
+    [
+      860,
+      680,
+      487,
+      694,
+      910,
+      761
+    ],
+    [
+      975,
+      116,
+      5
+    ]
+  ],
+  "selector": "s1",
+  "source_pins": {
+    "IntegerChunkedBezout.lean": "8eba42b642704d515f6b86ce680dc8be232e40482f97e7e6e63bc62f27293b8f",
+    "IntegerPackedExprEquality.lean": "6e535e8654cdabea58bce606862db5b9eb944a9d2fcf93b5a6f99393d52212ed",
+    "SDIRK8CleanOpeningArchiveVerticalCenter1H1Factor.lean": "083e434d6ba347342e10a2dcad15277db404554a7d2af915b91f3a9821a27d11",
+    "SDIRK8CleanOpeningArchiveVerticalCenter1MiddleX3Residue.lean": "618d661b70f31e5270d2bd9d290effa35c9847e46dd27a6f7af22b839630ecb8",
+    "SDIRK8CleanOpeningArchiveVerticalCenter1MiddleZ3Residue.lean": "8e7126af3d597ac48f239d1847c43339e778558c42e2054a8205c83cea0dbd3e",
+    "SDIRK8CleanOpeningArchiveVerticalCenter1MiddleZ4X4Residue.lean": "719ec46dacbe1b39ec6ed74a85d7cbfd6b0cdf8323233cbfd8fdca7cf78032aa",
+    "SDIRK8CleanOpeningArchiveVerticalCenter1PaidSuffixRead.lean": "0cbbbae5cce9788aa4d4e24d2a3c1324d3d298fde733e785bcdc3459167ba10d",
+    "SDIRK8CleanOpeningArchiveVerticalCenter2SuffixPilot.lean": "acc1adde9af08c7a39d22b8b6fe58b738c46940bc09487ae8c13e1e0c0dbc8fb"
+  },
+  "stock_slot": 1,
+  "strict_total_weight": 783480266,
+  "witness_slots": [
+    33,
+    30,
+    63
+  ]
+}

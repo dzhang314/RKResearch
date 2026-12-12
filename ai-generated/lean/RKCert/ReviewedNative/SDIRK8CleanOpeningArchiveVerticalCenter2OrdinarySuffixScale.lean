@@ -1,6 +1,6 @@
 module
 
-public import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveVerticalCenter2FactoredRows
+public import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveVerticalCenter2FourthParameterScale
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.Ring
 
@@ -12,9 +12,6 @@ namespace RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.VerticalCe
 open SmallProjectiveCubicCut ArchiveQ0 IntegralWord
 
 variable {R : Type*} [CommRing R]
-
-def putFourth (p : Fin 6→Pair R) (q : Pair R) : Fin 6→Pair R :=
-  fun j=>if j=4 then q else p j
 
 private theorem suffix_fourth_scale (g s : R) (p : Fin 6→Pair R) (T : ℕ→R) (j : ℕ) :
     readSuffix g (putFourth p (archiveScalePair s (p 4))) T j=s*readSuffix g p T j := by

@@ -1,0 +1,11 @@
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-projective-nineteen-complete 10
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-projective-seventeen 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-rational-reducibility 6
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-finite-parameter-spectrum 6
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-quadratic-transitive 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-quadratic-double-fourth-fifth 5
+Verified 6 direct mathematical endpoint manifests and all entries.
+First-three/fourth coalescence: 120 matched-live and 60 matched-dead early branches.
+Three-live fourth: 30 regular leading planes, 60 singular points, 30 pole points.
+Small-head regular: 30 balanced planes and 60 single-dominant residue checks.
+All scopes include both fifth completion alternatives.

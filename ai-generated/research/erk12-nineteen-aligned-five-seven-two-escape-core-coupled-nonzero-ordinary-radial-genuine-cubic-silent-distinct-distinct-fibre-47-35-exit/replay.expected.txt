@@ -1,0 +1,3 @@
+full degree-36 (47,35) residue fibre: all three simple factors of degrees 1, 7, 28
+exact eleventh-factor deflation removes old-clock residue; remaining affine candidates fail all three square norms
+complete conditional regular t=35 mod47 exclusion; other residues and stage interval unchanged

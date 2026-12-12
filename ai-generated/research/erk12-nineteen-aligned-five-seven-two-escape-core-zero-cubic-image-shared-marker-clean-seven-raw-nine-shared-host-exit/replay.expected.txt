@@ -1,0 +1,4 @@
+shared-host raw marker normalized with only actual guards, exact double-conic witnesses
+both exact host-receiver projections are degree 153 with a degree-100 guarded divisor
+actual old-label and double-conic artifacts recovered; all 53 ordinary scales fail clean10 at host residue 849
+actual old-label and double-conic artifacts recovered; all 53 ordinary scales fail clean10 at host residue 216

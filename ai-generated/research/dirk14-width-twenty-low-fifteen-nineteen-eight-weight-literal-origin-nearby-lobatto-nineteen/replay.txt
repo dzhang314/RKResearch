@@ -1,0 +1,7 @@
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-rational-reducibility 6
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-projective-seventeen 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-finite-parameter-spectrum 6
+Verified 3 direct mathematical endpoint manifests and all entries.
+Exact second-order nearby-Lobatto divider verified.
+Early-dead: 1260 roles in 318 Frobenius orbits; 0 actual sixth-row cases.
+All-live: 420 roles in 108 Frobenius orbits; 60 actual sixth-row cases.

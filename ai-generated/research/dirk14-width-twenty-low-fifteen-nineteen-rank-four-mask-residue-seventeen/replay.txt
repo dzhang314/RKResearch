@@ -1,0 +1,5 @@
+dirk14-width-twenty-low-fifteen-nineteen-rank-four-mask-fourth-obstruction 5
+Verified 1 direct mathematical endpoint manifests and all entries.
+17: 289 coefficient residues; 15 repeated reductions; 17 zero-root reductions.
+17: all fourth witnesses passed in 290 roles; split degrees [(2, 9), (3, 15), (4, 58), (5, 12), (6, 58), (7, 36), (8, 37), (10, 22), (12, 28), (15, 14)].
+17: normalized witness digest 121d9d5ddae05f839555591b1fa32c6673a5d7d47053f3e2feb619963522ec3e.

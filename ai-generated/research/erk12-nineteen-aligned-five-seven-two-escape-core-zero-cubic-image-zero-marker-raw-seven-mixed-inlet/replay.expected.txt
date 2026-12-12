@@ -1,0 +1,4 @@
+actual harmonic seventh, five-input inverse, eighth calibration and commutator: exact
+20 fully split fixed triples: marker residual is not identically zero
+60 fixed distinct clean pairs: actual stage-nine combined equation fails
+raw seventh branch requires exactly one raw and one clean at 8/9, then clean10

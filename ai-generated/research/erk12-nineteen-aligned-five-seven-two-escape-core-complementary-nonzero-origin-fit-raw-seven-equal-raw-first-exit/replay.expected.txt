@@ -1,0 +1,2 @@
+Exact zero-clock donor coefficient, raw-first outer degree 478 and guarded squarefree degree 171.
+Exact old, degree-drop, real-positive and virtual witness blocks checked; all 55 ordinary scales fail the original pair and moments.

@@ -1,0 +1,2 @@
+Distinct mixed pair: exact virtual b=a removal, scale projection degree 518, guarded squarefree degree 209.
+All exact exceptional blocks lifted; 97 ordinary scales have no actual late-pair or hull continuation.

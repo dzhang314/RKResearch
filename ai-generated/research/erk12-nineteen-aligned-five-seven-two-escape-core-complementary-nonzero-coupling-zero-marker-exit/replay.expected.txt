@@ -1,0 +1,1 @@
+Sixty distinct fixed interior triples have nonzero forward pair numerator; product 83 at 113.

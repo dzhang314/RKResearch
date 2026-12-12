@@ -1,0 +1,5 @@
+dirk14-width-nineteen-original-complete-audit 8
+dirk14-width-twenty-low-fifteen-nineteen-seven-zero-pool-all-pairs 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-invariant-mask-early-live 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-four-ghost-prefix 4
+Verified 4 direct mathematical endpoint manifests and all entries.

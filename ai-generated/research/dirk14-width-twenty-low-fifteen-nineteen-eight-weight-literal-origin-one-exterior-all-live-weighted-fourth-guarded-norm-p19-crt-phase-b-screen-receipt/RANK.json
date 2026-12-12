@@ -1,0 +1,8 @@
+{
+  "pair_determinant_zero": true,
+  "rank_five_all_components": true,
+  "fifth_columns_checked": 18,
+  "quintic_control_passed": true,
+  "adjugate_sha256": "2c9ae9ec5586d5846c5b47a9adf20d181651b466d8e6316728c9c570a5deb2ca",
+  "test_entries_sha256": "810e37cbc385981d3d08bb2c18665b4b3ccc06d12c8ef81a0965d2fd58df6a2b"
+}

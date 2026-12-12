@@ -1,0 +1,16 @@
+{
+  "phase_A_sha256": "109bcb4238d0540eb33ec2c2e71ae1fa05c6762816ff96ca2a15ad34161b406a",
+  "forms_sha256": "745b89e44e55a597dbbcaa1730d44085438f113127347b5105031a9c4f67e2e8",
+  "individual_sha256": [
+    "b5b92aac400306513e7affe94a154be2202a233790f721ca4257c2ef37934126",
+    "44154c39b27e085106f30ea0628b7b71e9987d5f494c9eb9f590691ab6f90b5d",
+    "20962e5ebf4e07ea24a7f1e36876b3bd92665ad1818ad75a5ef20a27a9bff2ba"
+  ],
+  "form_degrees": [
+    3,
+    3,
+    3
+  ],
+  "quadratic_products": 2074,
+  "quadratic_norm_inversions": 4
+}

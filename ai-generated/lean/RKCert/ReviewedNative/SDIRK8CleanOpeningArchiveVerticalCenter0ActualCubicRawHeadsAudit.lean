@@ -1,0 +1,4 @@
+module
+public import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveVerticalCenter0ActualCubicRawHeads
+
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.VerticalCenter0Euler.actual_center_zero_cubic_raw_heads

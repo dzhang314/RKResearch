@@ -1,0 +1,6 @@
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-one-exterior-dead-prefix 4
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-one-exterior-dead-second-tail 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-one-exterior-dead-second-low-clock 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-one-exterior-dead-second-invariant-third 4
+Verified 4 direct mathematical endpoint manifests and all entries.
+Moving dead-second mask determinant is the nonvanishing sum-of-squares factor.

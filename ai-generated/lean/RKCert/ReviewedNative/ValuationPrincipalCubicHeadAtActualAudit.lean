@@ -1,0 +1,4 @@
+module
+public import RKCert.ReviewedNative.ValuationPrincipalCubicHeadAtActual
+
+#print axioms RKResearch.Certified.ValuationFiniteJet.principal_cubic_head_at_actual

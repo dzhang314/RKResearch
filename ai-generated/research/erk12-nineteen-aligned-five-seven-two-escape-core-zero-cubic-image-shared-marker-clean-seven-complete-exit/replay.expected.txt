@@ -1,0 +1,17 @@
+origin8 coincident9/10: actual raw grade and paired clean driver identities
+host residue 849 : exact degree 532, old factors 103, Gamma factor 40, ordinary residual 389
+host residue 849 : true Xi=0 case excluded at the cubic field place
+host residue 849 : numeric S=4 uses the true cubic inlet
+host residue 849 : quadratic-scale exact y=2-S witness forces t=0
+host residue 849 : 40 Gamma-scale witnesses give exactly zero actual raw9 amplitude
+host residue 849 : 327 ordinary t rejections and 62 true clean11 rejections
+exact quartic scale evaluations 0
+exact quartic scale evaluations 168
+exact quartic scale evaluations 336
+exact quartic scale evaluations 504
+host residue 216 : exact degree 532, old factors 103, Gamma factor 40, ordinary residual 389
+host residue 216 : true Xi=0 case excluded at the cubic field place
+host residue 216 : numeric S=4 uses the true cubic inlet
+host residue 216 : quadratic-scale exact y=2-S witness forces t=0
+host residue 216 : 40 Gamma-scale witnesses give exactly zero actual raw9 amplitude
+host residue 216 : 327 ordinary t rejections and 62 true clean11 rejections

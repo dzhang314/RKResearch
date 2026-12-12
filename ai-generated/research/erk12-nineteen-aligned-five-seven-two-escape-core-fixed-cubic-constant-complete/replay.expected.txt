@@ -1,0 +1,5 @@
+symbolic resultant, excluded factor, new V read and primitive: exact
+constant cubic: 20 interior fixed-label fixtures, 40 inlet roots, 40 quiet-raw gates
+raw literal11: 240 original blocks excluded, nonzero residual masks [((1, 1, 1), 240)]
+retained literal11: 80 different-active rank gates, 80 active/quiet gcds, 160 same-clock affine gates
+complete nonzero constant-multiplier scope only; unrestricted real ERK12 remains 19–20

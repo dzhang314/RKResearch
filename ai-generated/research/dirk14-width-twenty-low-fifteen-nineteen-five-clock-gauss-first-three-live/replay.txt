@@ -1,0 +1,6 @@
+dirk14-width-twenty-low-fifteen-nineteen-seven-pair-mask-prefix 5
+dirk14-width-twenty-low-fifteen-nineteen-seven-weight-mixed-gaussian-prefix 5
+Verified 2 direct mathematical endpoint manifests and all entries.
+RKCert/ReviewedNative/DIRKUniform.lean: OK
+3877: roots 55,530,989,1939,2889,3348,3823; 210 triple calibrations; 840 nonzero fourth guards and full-degree cubics; 2520 fifth roles coprime (2 constant, 2518 linear).
+6709: roots 444,1398,2053,3355,4657,5312,6266; 210 triple calibrations; 840 nonzero fourth guards and full-degree cubics; 2520 fifth roles coprime (2 constant, 2518 linear).

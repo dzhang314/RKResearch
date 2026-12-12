@@ -1,0 +1,4 @@
+exact tenth norms: numerator degrees 127, 189; gcd has irreducible factors t and degree 126
+all source denominators covered by the squarefree 18-factor guard of degree 210
+degree126 place (67,22): actual tenth residue 49 and 16 complete original twelfth exclusions
+true harmonic quadratic distinct/distinct requires the degree-210 exceptional guard; no unrestricted bound change

@@ -1,0 +1,14 @@
+projection J0 50
+projection J1 200
+projection W 230
+projected common J0 [(1, 6), (4, 1), (4, 2), (19, 1)]
+projected common J1 [(1, 18), (4, 8), (19, 4), (59, 1)]
+field J0 19 constant 7 input rho degree 1 saturation [('h0', 1)] output rho degree 0
+field J0 4 constant 1 input rho degree 1 saturation [('rho', 1)] output rho degree 0
+field J0 4 constant 1 input rho degree 1 saturation [('rho', 1)] output rho degree 0
+field J1 19 constant 7 input rho degree 1 saturation [('h0', 1)] output rho degree 0
+field J1 4 constant 1 input rho degree 2 saturation [('rho', 1), ('rho', 1)] output rho degree 0
+symmetric harmonic quadratic verified exactly
+good place: 19; t=7 rho=14; rho input degrees 5 12 14 ; clean 11, raw 8, harmonics 15/18
+harmonic assignment 15 18 full capped residuals [('raw', 1, 1, 0, '7*x + 17', '11*x + 12'), ('clean', 4, 4, 0, '16*x^4 + 18*x + 17', '15*x^4 + 7*x^3 + 9*x^2 + 12*x + 18')]
+harmonic assignment 18 15 full capped residuals [('raw', 1, 1, 0, '7*x + 17', '11*x + 12'), ('clean', 4, 4, 0, '16*x^4 + 18*x + 17', '15*x^4 + 7*x^3 + 9*x^2 + 12*x + 18')]

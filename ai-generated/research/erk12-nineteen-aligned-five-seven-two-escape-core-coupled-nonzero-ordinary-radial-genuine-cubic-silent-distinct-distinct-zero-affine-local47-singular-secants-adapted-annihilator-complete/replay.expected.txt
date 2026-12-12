@@ -1,0 +1,26 @@
+exact normalized paid driver identities verified
+adapted actual lower annihilator read 8 41 43
+normalized unit old harmonic determinant 10
+scaled actual old rebates 12 46
+true lambda/sigma residue 27
+adapted true lower H,I; reduced gcd only 13*x**5 + 7*x**4 + 4*x**3 + 44*x**2 + 19*x + 25 4*x**2 + 17*x + 44 x + 45
+adapted genuine zero-affine rank minors [33, 31, 5, 22]
+adapted actual lower annihilator read 8 11 21
+normalized unit old harmonic determinant 10
+scaled actual old rebates 39 46
+true lambda/sigma residue 27
+adapted true lower H,I; reduced gcd only 13*x**5 + 7*x**4 + 4*x**3 + 44*x**2 + 19*x + 25 4*x**2 + 17*x + 44 x + 45
+adapted genuine zero-affine rank minors [33, 31, 5, 22]
+adapted actual lower annihilator read 39 2 43
+normalized unit old harmonic determinant 6
+scaled actual old rebates 31 18
+true lambda/sigma residue 27
+adapted true lower H,I; reduced gcd only 13*x**5 + 7*x**4 + 4*x**3 + 44*x**2 + 19*x + 25 4*x**2 + 17*x + 44 x + 45
+adapted genuine zero-affine rank minors [33, 31, 5, 22]
+adapted actual lower annihilator read 39 3 44
+normalized unit old harmonic determinant 6
+scaled actual old rebates 33 18
+true lambda/sigma residue 27
+adapted true lower H,I; reduced gcd only 13*x**5 + 7*x**4 + 4*x**3 + 44*x**2 + 19*x + 25 4*x**2 + 17*x + 44 x + 45
+adapted genuine zero-affine rank minors [33, 31, 5, 22]
+both singular secant residue discs fail the paid genuine-global-identity and exact-coprime chart

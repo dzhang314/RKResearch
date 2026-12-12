@@ -1,0 +1,7 @@
+# Paid zero-affine residue ledger: the shared secant pair
+
+The [shared secant proof](../erk12-nineteen-aligned-five-seven-two-escape-core-coupled-nonzero-ordinary-radial-genuine-cubic-silent-distinct-distinct-zero-affine-local47-singular-secants-adapted-annihilator-complete/README.md) excludes the rational affine joint residues `(33,8)` and `(33,39)` at 47 under the same hypotheses as the [previous addendum](../erk12-nineteen-aligned-five-seven-two-escape-core-coupled-nonzero-ordinary-radial-genuine-cubic-silent-distinct-distinct-zero-affine-local47-coverage-ledger-2026-12-12-addendum/README.md): the genuine whole-middle zero-affine identity and characteristic-zero coprimality of the original physical Cramer polynomials, in the paid real nineteen-stage regular chart. An input vanishing on the eight actual donor rows supplies an alternate Cramer numerator with a nonvanishing endpoint rank test, even though the original presentation degenerates in residue.
+
+Of the 32 rational affine joint residues, **19 are excluded and 13 remain open** in this scope. Nine smooth and ten singular cases have been excluded. The four remaining unit-leader singular cases are `(32,1)`, `(32,17)`, `(33,2)`, and `(38,2)`; nine evaluated-leader-drop cases also remain open.
+
+This count does not include geometric residue extensions or projective exceptions. The unrestricted real ERK12 interval stays **19–20**. Earlier ledger files and their manifests have not changed.

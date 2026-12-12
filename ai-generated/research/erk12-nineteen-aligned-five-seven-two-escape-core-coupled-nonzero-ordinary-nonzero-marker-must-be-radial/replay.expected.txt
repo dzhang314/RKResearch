@@ -1,0 +1,1 @@
+Two companion eliminations, singleton cancellation, and true decay budgets: exact.

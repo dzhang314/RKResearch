@@ -1,0 +1,5 @@
+both regular: first three reads alone force the forbidden u=p
+fixed normal-inlet scalar factor product 50 42
+exceptional first 180 guard product 414 no-second-quiet product 349
+exceptional second 180 guard product 148 no-second-quiet product 783
+seventh comparison reconstruction: independent hY^2 coefficients verified

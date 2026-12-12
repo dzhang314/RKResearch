@@ -1,0 +1,53 @@
+README.md: OK
+PINNED.tsv: OK
+roles35.py: OK
+replay.sh: OK
+dirk14-width-twenty-low-nineteen-fourth-double-rank-three-buried-weight 2
+dirk14-width-twenty-low-nineteen-fourth-double-nonterminal-separated-clock-fifth-three-complete 2
+dirk14-width-twenty-low-nineteen-fourth-double-nonterminal-same-clock-fifth-three-complete 2
+dirk14-width-twenty-full-twelfth-low-eighteen-support-reduction 6
+dirk14-width-twenty-low-nineteen-fourth-double-terminal-one-marked-fifth-three-complete 2
+dirk14-width-twenty-low-nineteen-fourth-double-terminal-one-marked-fifth-four-complete 2
+dirk14-width-twenty-low-nineteen-ranktwo-terminal-one-lobatto-third-weighted-complete 4
+dirk14-width-twenty-low-nineteen-fourth-double-two-proper-core-first-peer-exclusion 2
+Verified 8 direct mathematical endpoint manifests and all entries.
+p=107 z^2=2 full-squarefree-G roots=0:0,23:0,24:0,84:0,85:0,54:9,54:98
+singleton contacts=65:0,74:0,46:0,78:0,55:0,2:25,2:82
+0-1-2 M=56:0,79:0,44:0 det=75:0
+0-1-3 M=16:0,79:0,76:0 det=4:0
+0-1-4 M=27:0,67:0,98:0 det=83:0
+0-1-5 M=28:28,2:52,48:44 det=1:14
+0-1-6 M=28:79,2:55,48:63 det=1:93
+0-2-3 M=51:0,79:0,48:0 det=59:0
+0-2-4 M=16:0,44:0,41:0 det=4:0
+0-2-5 M=14:26,15:32,41:44 det=54:80
+0-2-6 M=14:81,15:75,41:63 det=54:27
+0-3-4 M=56:0,84:0,49:0 det=75:0
+0-3-5 M=14:81,106:6,25:101 det=54:27
+0-3-6 M=14:26,106:101,25:6 det=54:80
+0-4-5 M=28:79,26:24,72:32 det=1:93
+0-4-6 M=28:28,26:83,72:75 det=1:14
+0-5-6 M=65:0,86:0,45:0 det=23:0
+1-2-3 M=0:0,79:0,46:0 det=72:0
+1-2-4 M=84:0,50:0,14:0 det=67:0
+1-2-5 M=13:87,100:0,94:44 det=55:83
+1-2-6 M=13:20,100:0,94:63 det=55:24
+1-3-4 M=95:0,22:0,20:0 det=25:0
+1-3-5 M=21:1,54:29,90:19 det=5:32
+1-3-6 M=21:106,54:78,90:88 det=5:75
+1-4-5 M=28:3,28:93,74:31 det=12:55
+1-4-6 M=28:104,28:14,74:76 det=12:52
+1-5-6 M=89:0,100:0,98:0 det=6:0
+2-3-4 M=72:0,100:0,95:0 det=50:0
+2-3-5 M=14:103,14:17,40:81 det=101:70
+2-3-6 M=14:4,14:90,40:26 det=101:37
+2-4-5 M=30:56,104:84,0:15 det=78:98
+2-4-6 M=30:51,104:23,0:92 det=78:9
+2-5-6 M=63:0,100:0,91:0 det=13:0
+3-4-5 M=27:18,47:38,61:14 det=50:44
+3-4-6 M=27:89,47:69,61:93 det=50:63
+3-5-6 M=72:0,35:0,96:0 det=16:0
+4-5-6 M=74:0,63:0,50:0 det=52:0
+roles=35 dual-agreement=35 zero-count=0
+zero-roles=none
+OUTCOME ALL DETERMINANTS NONZERO

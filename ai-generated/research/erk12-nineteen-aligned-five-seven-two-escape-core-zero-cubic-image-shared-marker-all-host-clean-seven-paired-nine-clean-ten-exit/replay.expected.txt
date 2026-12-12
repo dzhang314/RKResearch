@@ -1,0 +1,11 @@
+original paired rows and normalized clean-tenth quadratics: exact
+shared leading T=0 witness identities and common quartic field: exact
+shared quartic field: exact norm degrees 633/502, exact common artifact divisor degree 272
+good-place residual gcd constant at host 216
+good-place residual gcd constant at host 337
+good-place residual gcd constant at host 1361
+good-place residual gcd constant at host 1482
+host 216 : 4 L, 8 T, 16 R leading residues with exact finite-lift checks
+host 337 : 4 L, 8 T, 16 R leading residues with exact finite-lift checks
+host 1361 : 4 L, 8 T, 16 R leading residues with exact finite-lift checks
+host 1482 : 4 L, 8 T, 16 R leading residues with exact finite-lift checks

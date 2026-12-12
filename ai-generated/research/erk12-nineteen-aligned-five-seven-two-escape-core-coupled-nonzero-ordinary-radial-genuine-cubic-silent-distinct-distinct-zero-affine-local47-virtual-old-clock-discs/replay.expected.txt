@@ -1,0 +1,9 @@
+exact calibrated tap remainders on Q and at literal 1: [True, True, True, True] [True, True, True, True]
+(37, 15) transverse Jacobian 9 and all 87 old coefficient denominators nonzero
+guards norm,q0d,q1d,q1n,NormQd,B10(1)d: [7, 43, 43, 45, 26, 17] d/gg/J1/Jdenom: [45, 13, 22, 13]
+reduction: B10/Q 22*x^2 + 11*x + 31 x^2 + 35*x + 46 gcd x + 26 X10 and B10 derivative 21 42
+F_r and tangent minors 11 [0, 22, 25, 5]
+(41, 43) transverse Jacobian 17 and all 87 old coefficient denominators nonzero
+guards norm,q0d,q1d,q1n,NormQd,B10(1)d: [16, 36, 36, 10, 18, 18] d/gg/J1/Jdenom: [1, 16, 31, 24]
+reduction: B10/Q x^2 + 18*x + 28 x^2 + 39*x + 1 gcd 1 X10 and B10 derivative 1 20
+F_r and tangent minors 6 [27, 34, 17, 37]

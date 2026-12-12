@@ -1,0 +1,7 @@
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.NearZeroQuadraticFace.quadratic_w0_c0_clock_limb0_checked' depends on axioms: [propext]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.NearZeroQuadraticFace.quadratic_w0_c0_clock_limb1_checked' depends on axioms: [propext]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.NearZeroQuadraticFace.quadratic_w0_c0_clock_limb2_checked' depends on axioms: [propext]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.NearZeroQuadraticFace.quadratic_w0_c0_clock_limb3_checked' depends on axioms: [propext]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.NearZeroQuadraticFace.actual_quadratic_W0_clock_c0_c_checked' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,4 @@
+module
+public import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveVerticalCenter0EulerThreeJet
+
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.VerticalCenter0TwoJet.euler_scalar_third_jet_cleared

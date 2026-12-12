@@ -1,0 +1,12 @@
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-one-exterior-dead-third-late-ghost-norm 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-one-exterior-dead-third-second-tap 4
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-invariant-mask-early-live 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-one-exterior-dead-second-tail 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-projective-nineteen-complete 10
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-comparison-norm 5
+Verified 6 direct mathematical endpoint manifests and all entries.
+Both calibrated head evaluations and all fourth-quartic multiplicities verified.
+Zero pivot: exact split resultants; degree-14 factors irreducible by mod 17/31.
+p=19 branch 1: a=u, b=15*u + 12; unit H lead; only r=0 in the specialized gcd.
+p=19 branch 2: a=11, b=8; unit H lead; only r=0 in the specialized gcd.
+No zero-pivot branch survives; only the degree-at-most-390 S norm is needed.

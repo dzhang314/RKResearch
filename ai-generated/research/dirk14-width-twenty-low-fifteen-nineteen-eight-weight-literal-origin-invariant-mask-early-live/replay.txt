@@ -1,0 +1,10 @@
+dirk14-width-twenty-low-fifteen-nineteen-seven-pair-mask-prefix 5
+dirk14-width-twenty-low-fifteen-nineteen-seven-zero-pool-all-pairs 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-parametric-chronology 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-comparison-norm 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-squarefree-quadratic-complete 6
+Verified 5 direct mathematical endpoint manifests and all entries.
+p=127 degree=120 lc=60 irreducible factors=[5, 10, 37, 68], coefficient sha256=e8dd6c47c6fb23c9a3ec5e2a2ec777088ec8f46f824d9cc736ab270f8d556817
+p=137 degree=120 lc=99 irreducible factors=[2, 118], coefficient sha256=6993f3caaa4e0425d88223e048266e48a8a1f7745804156e80ec5b68f1e5c4fd
+p=19 t=1-2u, u^2-u+2=0: W factor degrees=[1, 1, 2, 3], one vanishing role, N'=(18, 0)
+Invariant-mask primitive norm irreducible; all parameter roots have a forbidden quadratic place.

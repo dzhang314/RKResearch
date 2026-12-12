@@ -1,0 +1,44 @@
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-projective-nineteen-complete 10
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-projective-seventeen 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-rational-reducibility 6
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-finite-parameter-spectrum 6
+Verified 4 direct mathematical endpoint manifests and all entries.
+Roles through parameter index 5 checked.
+Roles through parameter index 10 checked.
+Roles through parameter index 15 checked.
+Roles through parameter index 20 checked.
+Roles through parameter index 25 checked.
+Roles through parameter index 30 checked.
+Roles through parameter index 35 checked.
+Roles through parameter index 40 checked.
+Roles through parameter index 45 checked.
+Roles through parameter index 50 checked.
+Roles through parameter index 55 checked.
+Roles through parameter index 60 checked.
+Roles through parameter index 65 checked.
+Roles through parameter index 70 checked.
+Roles through parameter index 75 checked.
+Roles through parameter index 80 checked.
+Roles through parameter index 85 checked.
+Roles through parameter index 90 checked.
+Roles through parameter index 95 checked.
+Roles through parameter index 100 checked.
+Roles through parameter index 105 checked.
+Roles through parameter index 110 checked.
+Roles through parameter index 115 checked.
+Roles through parameter index 120 checked.
+Roles through parameter index 125 checked.
+Roles through parameter index 130 checked.
+Roles through parameter index 135 checked.
+Roles through parameter index 140 checked.
+Roles through parameter index 145 checked.
+Roles through parameter index 150 checked.
+Roles through parameter index 155 checked.
+Roles through parameter index 160 checked.
+Roles through parameter index 165 checked.
+Roles through parameter index 170 checked.
+Residue 5+11u: mixed-uncompleted: 4
+Residue 8+1u: mixed-uncompleted: 4
+Residue 8+9u: dead-cut-pivot 1: 12
+Residue 14+4u: early-extra-fifth: 6, fourth-pole: 6
+Square-free quadratic residues [0,170): 214200 early-dead and 71400 all-live roles checked.

@@ -1,0 +1,7 @@
+dirk14-width-nineteen-original-complete-audit 8
+dirk14-width-twenty-low-fifteen-nineteen-seven-pair-mask-prefix 5
+dirk14-width-twenty-low-fifteen-nineteen-max-escape-zero-pool-normalization 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-distinct-clock 4
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-invariant-mask-early-live 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-chronology-join 4
+Verified 6 direct mathematical endpoint manifests and all entries.

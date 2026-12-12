@@ -1,0 +1,148 @@
+Final patched replay, both independent modes. Durations are original wall/CPU times, not part of the deterministic replay output.
+
+--- direct slice 0 40 ---
+Roles through parameter index 5 checked.
+Roles through parameter index 10 checked.
+Roles through parameter index 15 checked.
+Roles through parameter index 20 checked.
+Roles through parameter index 25 checked.
+Roles through parameter index 30 checked.
+Roles through parameter index 35 checked.
+Roles through parameter index 40 checked.
+Square-free quadratic residues [0,40): 50400 early-dead and 16800 all-live roles checked.
+
+real	6m30.661s
+user	6m2.868s
+sys	0m0.859s
+
+--- direct slice 40 85 ---
+Roles through parameter index 45 checked.
+Roles through parameter index 50 checked.
+Roles through parameter index 55 checked.
+Roles through parameter index 60 checked.
+Roles through parameter index 65 checked.
+Roles through parameter index 70 checked.
+Roles through parameter index 75 checked.
+Roles through parameter index 80 checked.
+Roles through parameter index 85 checked.
+Square-free quadratic residues [40,85): 56700 early-dead and 18900 all-live roles checked.
+
+real	6m58.732s
+user	6m25.022s
+sys	0m0.176s
+
+--- direct slice 85 130 ---
+Roles through parameter index 90 checked.
+Roles through parameter index 95 checked.
+Roles through parameter index 100 checked.
+Roles through parameter index 105 checked.
+Roles through parameter index 110 checked.
+Roles through parameter index 115 checked.
+Roles through parameter index 120 checked.
+Roles through parameter index 125 checked.
+Roles through parameter index 130 checked.
+Residue 5+11u: mixed-uncompleted: 4
+Residue 8+1u: mixed-uncompleted: 4
+Residue 8+9u: dead-cut-pivot 1: 12
+Square-free quadratic residues [85,130): 56700 early-dead and 18900 all-live roles checked.
+
+real	6m36.602s
+user	6m14.015s
+sys	0m0.204s
+
+--- direct slice 130 170 ---
+Roles through parameter index 135 checked.
+Roles through parameter index 140 checked.
+Roles through parameter index 145 checked.
+Roles through parameter index 150 checked.
+Roles through parameter index 155 checked.
+Roles through parameter index 160 checked.
+Roles through parameter index 165 checked.
+Roles through parameter index 170 checked.
+Residue 14+4u: early-extra-fifth: 6, fourth-pole: 6
+Square-free quadratic residues [130,170): 50400 early-dead and 16800 all-live roles checked.
+
+real	6m3.512s
+user	5m26.465s
+sys	0m0.113s
+
+--- standard slice 0 30 ---
+Roles through parameter index 5 checked.
+Roles through parameter index 10 checked.
+Roles through parameter index 15 checked.
+Roles through parameter index 20 checked.
+Roles through parameter index 25 checked.
+Roles through parameter index 30 checked.
+Square-free quadratic residues [0,30): 37800 early-dead and 12600 all-live roles checked.
+
+real	4m47.093s
+user	4m45.641s
+sys	0m0.134s
+
+--- standard slice 30 60 ---
+Roles through parameter index 35 checked.
+Roles through parameter index 40 checked.
+Roles through parameter index 45 checked.
+Roles through parameter index 50 checked.
+Roles through parameter index 55 checked.
+Roles through parameter index 60 checked.
+Square-free quadratic residues [30,60): 37800 early-dead and 12600 all-live roles checked.
+
+real	4m42.939s
+user	4m40.897s
+sys	0m0.188s
+
+--- standard slice 60 90 ---
+Roles through parameter index 65 checked.
+Roles through parameter index 70 checked.
+Roles through parameter index 75 checked.
+Roles through parameter index 80 checked.
+Roles through parameter index 85 checked.
+Roles through parameter index 90 checked.
+Residue 5+11u: mixed-uncompleted: 4
+Square-free quadratic residues [60,90): 37800 early-dead and 12600 all-live roles checked.
+
+real	4m47.318s
+user	4m45.802s
+sys	0m0.103s
+
+--- standard slice 90 120 ---
+Roles through parameter index 95 checked.
+Roles through parameter index 100 checked.
+Roles through parameter index 105 checked.
+Roles through parameter index 110 checked.
+Roles through parameter index 115 checked.
+Roles through parameter index 120 checked.
+Residue 8+1u: mixed-uncompleted: 4
+Square-free quadratic residues [90,120): 37800 early-dead and 12600 all-live roles checked.
+
+real	4m51.387s
+user	4m49.312s
+sys	0m0.148s
+
+--- standard slice 120 150 ---
+Roles through parameter index 125 checked.
+Roles through parameter index 130 checked.
+Roles through parameter index 135 checked.
+Roles through parameter index 140 checked.
+Roles through parameter index 145 checked.
+Roles through parameter index 150 checked.
+Residue 8+9u: dead-cut-pivot 1: 12
+Square-free quadratic residues [120,150): 37800 early-dead and 12600 all-live roles checked.
+
+real	4m40.304s
+user	4m38.769s
+sys	0m0.100s
+
+--- standard slice 150 170 ---
+Roles through parameter index 155 checked.
+Roles through parameter index 160 checked.
+Roles through parameter index 165 checked.
+Roles through parameter index 170 checked.
+Residue 14+4u: early-extra-fifth: 6, fourth-pole: 6
+Square-free quadratic residues [150,170): 25200 early-dead and 8400 all-live roles checked.
+
+real	3m2.280s
+user	3m0.385s
+sys	0m0.114s
+

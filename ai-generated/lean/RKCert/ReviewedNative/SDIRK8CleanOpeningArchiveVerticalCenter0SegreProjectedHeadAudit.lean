@@ -1,0 +1,8 @@
+module
+
+import RKCert.ReviewedNative.SegreProjectedHead
+
+#print axioms RKResearch.Certified.SegreProjectedHead.column_shift_of_dvd
+#print axioms RKResearch.Certified.SegreProjectedHead.determinant_middle_head
+#print axioms RKResearch.Certified.SegreProjectedHead.signed_cofactors_of_projected_head
+#print axioms RKResearch.Certified.SegreProjectedHead.actual_head_two_projected_columns

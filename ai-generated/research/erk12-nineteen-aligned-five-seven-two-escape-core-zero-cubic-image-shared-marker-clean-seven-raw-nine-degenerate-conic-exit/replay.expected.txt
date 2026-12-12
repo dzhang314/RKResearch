@@ -1,0 +1,4 @@
+d=0: exact conic solves the clock sum; the raw marker loses only nonzero amplitude factors
+d=0: all exact old-clock factors divide the marker; remaining equation is linear in raw clock product
+modulo 1697 host 849 cubic clock 1054 : full-degree t and linear product; all actual clean10 rows excluded
+modulo 1697 host 216 cubic clock 1054 : full-degree t and linear product; all actual clean10 rows excluded

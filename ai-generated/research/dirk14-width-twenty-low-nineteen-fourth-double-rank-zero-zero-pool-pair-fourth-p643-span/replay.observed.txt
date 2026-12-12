@@ -1,0 +1,4 @@
+dirk14-width-twenty-low-nineteen-fourth-double-rank-zero-zero-pool-pair-fourth-good-prime-ingress 2
+dirk14-width-twenty-low-nineteen-fourth-double-rank-zero-zero-pool-pair-third-p643-selector 4
+Verified 2 direct mathematical endpoint manifests and all entries.
+{"certified":104,"columns":153,"degree_cap":16,"formal_agreements":105,"ledger_sha256":"415134340814926a4fc4a9fc4b6fefb21d4f60a4c1b3b82ccaf47770a902202c","prime":643,"retained":[{"certificate":null,"generator_sha256":"fc0e6dccb16d26526cc32e8ae7515f17f04011a5adb16a6781ccbde24b411231","rank":140,"role":[322,379,543]}],"roles":105,"rows":277}

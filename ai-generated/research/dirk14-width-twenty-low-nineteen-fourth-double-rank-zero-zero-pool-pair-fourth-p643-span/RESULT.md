@@ -1,0 +1,3 @@
+# 104 of 105 fourth-clock residue roles excluded
+
+The original split-prime hypotheses apply to all 105 roles, and both polynomial constructions agree on all 105. The fixed degree-16 screen produced and independently checked 104 original-row span witnesses. The only role without a witness at this degree is pole 322, cleans 379 and 543 (left rank 140) modulo 643. It remains open; this does not assert that the corresponding equations have a solution. In the scoped no-origin fourth placement any actual tableau would reduce to that retained role. No additional primes, degree caps, or filtered denominator cases were evaluated.

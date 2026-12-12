@@ -1,0 +1,4 @@
+zero amplitude leader: both raw clocks share an exact quadratic and satisfy the same symmetric conic
+nonconic recovered-amplitude branch excluded by exact characteristic-zero chains: [5, 7, 6]
+nonzero amplitude leader: full added column rank and zero eighth tap
+zero amplitude leader: exact nonzero amplitude recovery, full rank and zero eighth tap

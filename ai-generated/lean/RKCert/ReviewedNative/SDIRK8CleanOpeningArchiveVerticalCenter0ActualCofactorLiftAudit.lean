@@ -1,0 +1,5 @@
+module
+
+import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveVerticalCenter0ActualCofactorLift
+
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.VerticalCenter0Euler.actual_oriented_center_zero_raw_cubes_in_lift

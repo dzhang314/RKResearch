@@ -1,0 +1,7 @@
+module
+
+import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveVerticalCenter0R2ResidueUnit
+
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.VerticalCenter0R2.oriented_center_zero_cubic_monic_scale
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.VerticalCenter0R2.actual_center_zero_r2_mod_cubic_of_check
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.VerticalCenter0R2.actual_oriented_center_zero_r2_unit

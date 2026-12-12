@@ -1,0 +1,5 @@
+true theta/s² unit norm from original W adjugate 25
+regularized original eight-row determinant norm, whole tenth cubic 33
+whole regular cubic-times-quadratic actual upper residual norm 0 25
+whole regular cubic-times-quadratic actual upper residual norm 1 0
+whole regular cubic-times-quadratic actual upper residual norm 2 0

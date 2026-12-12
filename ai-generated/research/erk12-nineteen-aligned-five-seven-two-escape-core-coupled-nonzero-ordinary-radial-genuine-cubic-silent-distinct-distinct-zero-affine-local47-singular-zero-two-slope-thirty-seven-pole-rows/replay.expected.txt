@@ -1,0 +1,4 @@
+true first-five determinant, W fit, and original E-scaled three calibrations 41 [0, 4, 11, 19, 13] [27, 19, 25]
+old weighted-moment determinant, exact square column scale, k and E*u residues 14 44 [43, 7]
+original common-pole-cancelled tenth augmented determinant and its old-deflated quotient 0 0
+the true degree cap is still two; integrality is unpaid

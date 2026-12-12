@@ -1,0 +1,26 @@
+degree-13 exact common center with simple t=32, r=1 place
+exact first and second M jets vanish; cubic finite gcd (z-34)^3, horizontal/vertical rank 3
+true auxiliary l and pre-division pi numerator vanish, direction units 16,24; pi residue 25
+calibration numerators and integral ratios [10*x + 38, 33*x + 22, 6*x + 4] 8 10
+new compensated original two rows [[20*x**2 + 35*x + 7, 11*x**5 + 41*x**4 + 21*x**3 + 25*x**2 + 29*x + 46], [34*x**2 + x + 19, 26*x**5 + 41*x**4 + 42*x**3 + 24*x**2 + 20*x + 28]]
+unit actual compensated tenth quadratic 5*x**2 + 28*x + 15
+actual compensated tenth factors (fmpz_mod(5, 47), [(x + 10, 1), (x + 5, 1)])
+tenth head eq x + 10 -10 [(12, 16), (-22, 2)]
+unit physical tenth head 37 -17
+unit physical old+tenth square solve (k*rho,k*s,u*s) -15 [-4, 17, -11]
+full-degree repaired actual eleventh U and unit denominator gcd -11*x**4 + -4*x**3 + 22*x**2 + 2*x + -11 1
+honest repaired profile zero-affine maximal minor residues [0, 0, 0, 0]
+actual eleventh and actual grade-7 determinant multiplication norms -19 14
+actual twelfth grade-seven residual norm after exact zero newest tap 37 0 9
+actual twelfth grade-seven residual norm after exact zero newest tap 37 1 -22
+actual twelfth grade-seven residual norm after exact zero newest tap 37 2 9
+tenth head eq x + 5 -5 [(3, 8), (18, 1)]
+unit physical tenth head 42 13
+unit physical old+tenth square solve (k*rho,k*s,u*s) -5 [-7, 21, 3]
+full-degree repaired actual eleventh U and unit denominator gcd 11*x**4 + -10*x**3 + 5*x**2 + -20*x + -6 1
+honest repaired profile zero-affine maximal minor residues [0, 0, 0, 0]
+actual eleventh and actual grade-7 determinant multiplication norms 14 -22
+actual twelfth grade-seven residual norm after exact zero newest tap 42 0 11
+actual twelfth grade-seven residual norm after exact zero newest tap 42 1 -6
+actual twelfth grade-seven residual norm after exact zero newest tap 42 2 11
+complete paid (32,1) residue exclusion; (32,17) not claimed

@@ -1,0 +1,4 @@
+corrected normalized raw-nine residuals, leading cancellations, and zero-clock quadratic: exact
+zero eighth clock: 40 recovered ninth-row candidates; 240 zero-V and 240 nonzero-V tenth-row attempts excluded
+60 nonzero fixed eighth-clock cases: saturated sextic gcds and all 240 repeated ninth-clock checks pass
+with zero marker and V7=0, the fourth nonzero cubic read is off the roots of F; ERK12 remains 19–20

@@ -1,0 +1,12 @@
+dirk14-width-twenty-low-fifteen-nineteen-seven-pair-mask-prefix 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-distinct-clock 4
+dirk14-width-twenty-low-fifteen-nineteen-five-clock-gauss-first-three-live 6
+dirk14-width-twenty-low-fifteen-nineteen-five-clock-gauss-complete 5
+dirk14-width-twenty-terminal-one-cubic-normalization 7
+Verified 5 direct mathematical endpoint manifests and all entries.
+3203: nonzero Lobatto nodes 1,212,575,1122,2082,2629,2992.
+Early-dead: 120 triples, 360 fourth cubics/1440 completion guards, 720 fifth roles.
+All-live: 20 triples, 60 fourth roles, 120 pole/singular roles, 480 fifth completion guards, 720 pre-sixth completion guards, 120 sixth roles.
+4253: nonzero Lobatto nodes 1,630,1120,1930,2324,3134,3624.
+Early-dead: 120 triples, 360 fourth cubics/1440 completion guards, 720 fifth roles.
+All-live: 20 triples, 60 fourth roles, 120 pole/singular roles, 480 fifth completion guards, 720 pre-sixth completion guards, 120 sixth roles.

@@ -1,0 +1,4 @@
+paired original ninth-row reconstruction, including true zero W condition: exact
+degree-fourteen projection and exact old cubic factor: degree eleven
+prime 1697: 20 guarded degree-eleven projections, 220 exact original prefixes, all clean and raw tenth rows excluded
+prime 1609: 20 guarded degree-eleven projections, 220 exact original prefixes, all clean and raw tenth rows excluded

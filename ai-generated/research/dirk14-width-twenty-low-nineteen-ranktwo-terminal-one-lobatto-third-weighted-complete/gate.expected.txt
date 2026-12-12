@@ -1,0 +1,7 @@
+p=107, quadratic generator squared=2, six reflected interior roots verified
+120 ordered roles; closed and independent integrated/linear-system evaluations agree
+D=0 roles: []
+E=0 roles: []
+L=0,J!=0 roles: []
+L=J=0 roles: []
+resultant=0 roles: []

@@ -1,0 +1,5 @@
+{"p":8,"modulus":"2","rawTrees":200,"minimalFixedStages":51}
+{"p":8,"modulus":"4","rawTrees":200,"minimalFixedStages":152}
+{"p":8,"modulus":"8","rawTrees":200,"minimalFixedStages":176}
+{"p":8,"modulus":"9","rawTrees":200,"minimalFixedStages":196}
+{"p":8,"modulus":"25","rawTrees":200,"minimalFixedStages":200}

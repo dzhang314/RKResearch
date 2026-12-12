@@ -1,0 +1,7 @@
+{"P":2,"N":2,"rank2":2,"rank3":2,"rank5":2,"maxCoef":"1"}
+{"P":3,"N":4,"rank2":3,"rank3":4,"rank5":4,"maxCoef":"2"}
+{"P":4,"N":8,"rank2":5,"rank3":7,"rank5":8,"maxCoef":"3"}
+{"P":5,"N":17,"rank2":8,"rank3":14,"rank5":17,"maxCoef":"4"}
+{"P":6,"N":37,"rank2":14,"rank3":29,"rank5":36,"maxCoef":"6"}
+{"P":7,"N":85,"rank2":26,"rank3":63,"rank5":82,"maxCoef":"10"}
+{"P":8,"N":200,"rank2":51,"rank3":142,"rank5":192,"maxCoef":"20"}

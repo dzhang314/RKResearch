@@ -1,0 +1,8 @@
+{"q":2,"diag":0,"P":8,"dimensions":[1,2,3,5,8,14,26,51],"checks":200,"finalN":51}
+{"q":2,"diag":1,"P":8,"dimensions":[1,2,3,5,8,14,26,51],"checks":200,"finalN":51}
+{"q":3,"diag":0,"P":7,"dimensions":[1,2,4,7,14,29,63],"checks":85,"finalN":63}
+{"q":3,"diag":1,"P":7,"dimensions":[1,2,4,7,14,29,63],"checks":85,"finalN":63}
+{"q":4,"diag":0,"P":7,"dimensions":[1,2,4,8,16,34,77],"checks":85,"finalN":77}
+{"q":4,"diag":1,"P":7,"dimensions":[1,2,4,8,16,34,77],"checks":85,"finalN":77}
+{"q":5,"diag":0,"P":7,"dimensions":[1,2,4,8,17,36,82],"checks":85,"finalN":82}
+{"q":5,"diag":1,"P":7,"dimensions":[1,2,4,8,17,36,82],"checks":85,"finalN":82}

@@ -1,0 +1,6 @@
+Hensel to 23811286661761 centre digits 13109960538189 17020328089113 den valuation range [0, 1]
+d,gg,J1,Jdenom valuations [2, 0, 0, 1]
+Dg/Hg coefficient denominator valuations: [1, 1, 1, 1, 1, 1, 1, 1, 1]
+first norm and divide den valuations [2, 1, 1, 0, 0]
+B10 coeff valuations/reductions, recovered clock and simple derivative: [(0, 43), (0, 24), (0, 27)] (0, 1) 31
+F_r and tangent minors 26 [26, 6, 46, 17]

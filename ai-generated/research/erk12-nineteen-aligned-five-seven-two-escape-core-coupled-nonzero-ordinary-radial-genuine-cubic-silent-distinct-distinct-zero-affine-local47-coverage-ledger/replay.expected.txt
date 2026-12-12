@@ -1,0 +1,12 @@
+32 rational affine cells: 9 smooth plus 7 singular covered (under stated paid hypotheses); 7 singular and 9 leader-drop open
+open residue guard data (32, 1) (36, 20, 21, 0, 0)
+open residue guard data (32, 17) (1, 36, 42, 0, 11)
+open residue guard data (33, 2) (38, 0, 0)
+open residue guard data (38, 2) (9, 0, 0)
+open residue guard data (0, 2) (46, 0, 0)
+open residue guard data (30, 0) (4, 0, 2)
+open residue guard data (33, 8) (24, 42, 0)
+open residue guard data (33, 39) (24, 42, 0)
+seven other affine t=0 cells fail both reduced secant entries; no exclusion
+open compensated calibration at (11,36): Q=T=X^2+10X+1, denominator identically zero, numerator unit 8X+9
+extension residues and projective r cases are separate from the 32 rational affine cells

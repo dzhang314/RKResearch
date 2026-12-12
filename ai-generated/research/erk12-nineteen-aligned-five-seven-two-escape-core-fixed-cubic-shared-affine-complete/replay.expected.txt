@@ -1,0 +1,7 @@
+raw-eleven second commutator tap formula verified
+weighted primitive and three-fixed-root interpolation identity verified
+first 60 guard product 110 exceptional-repeat obstruction product 423 degree-three leader product 307
+second 60 guard product 484 exceptional-repeat obstruction product 423 degree-three leader product 307
+zero ordinary fifth ratio: all 120 formal p=2t residuals nonzero; product 530
+contrast second-pair exact resultant forces forbidden u=a
+split contrast fixture: p-2a product 10 determinant middle factor product 579

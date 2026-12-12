@@ -1,0 +1,22 @@
+# Symbolic assembly of the first W=0 residual
+
+The nine signed read identities assemble into three actual columns in
+the jet quotient by $X^{33}$. Their scales are $2d,2d^6,2d^6$;
+the determinant of the scaled columns is $8d^{13}$ times residual
+zero. The conditional fit theorem cancels this mapped field unit if
+the scaled integer determinant agrees with the original row-zero
+target $X^3q_0$. It does not prove that agreement.
+
+The denominator palette verifies all 120 source slots against 30
+distinct powers of 13. It gives the common denominator $L=13^{30}$;
+the remaining scale $S=8\cdot4^{13}\cdot13^{204}$ can stay outside
+packing because $SL=8D^{13}$. The symbolic scale split does not
+evaluate the determinant or expand the large power.
+
+All four modules were built twice using stock Lean 4.36.0 with
+byte-identical artifacts. The public axiom audits are in
+`Audit.lean`; after building the imported modules, run it from
+`ai-generated/lean` with `lake env lean`. To check pinned sources,
+run `sha256sum -c ai-generated/research/sdirk8-w0-r0-symbolic-assembly/LEAN_INPUTS.sha256`
+from the repository root. These are scoped assembly and exact
+denominator results, not a residual equality or a stage exclusion.

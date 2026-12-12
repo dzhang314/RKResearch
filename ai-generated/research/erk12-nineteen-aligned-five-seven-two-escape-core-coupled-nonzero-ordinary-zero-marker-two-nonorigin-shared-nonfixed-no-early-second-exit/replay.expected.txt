@@ -1,0 +1,4 @@
+midpoint first: 4 exact mixed exits and paired eighth/ninth original tenth exclusions.
+midpoint second: 4 exact mixed exits and paired eighth/ninth original tenth exclusions.
+reflected: 4 exact mixed exits and paired eighth/ninth original tenth exclusions.
+cross: 8 exact mixed exits and paired eighth/ninth original tenth exclusions.

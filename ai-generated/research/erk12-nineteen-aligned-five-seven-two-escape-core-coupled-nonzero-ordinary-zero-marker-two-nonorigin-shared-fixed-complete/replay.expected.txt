@@ -1,0 +1,4 @@
+midpoint first: 12 exact fixed profiles, paired seventh excluded.
+midpoint second: 12 exact fixed profiles, paired seventh excluded.
+reflected: 12 exact fixed profiles, paired seventh excluded.
+cross: 24 exact fixed profiles, paired seventh excluded.

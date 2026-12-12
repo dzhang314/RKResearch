@@ -1,0 +1,5 @@
+tenth 9*u + 24: all 3 coalescent cubic residues violate the exact mixed-polynomial earlier factors
+all 9 other coalescent, 6 distinct-residue and 3 different-head candidates: unit quartic, coprime mixed gate, and no lifted old thirteenth
+tenth 20*u + 11: all 3 coalescent cubic residues violate the exact mixed-polynomial earlier factors
+all 9 other coalescent, 6 distinct-residue and 3 different-head candidates: unit quartic, coprime mixed gate, and no lifted old thirteenth
+complete F138 silent both-pairs exclusion; actual equal twelfth and equal residue but different clocks both covered

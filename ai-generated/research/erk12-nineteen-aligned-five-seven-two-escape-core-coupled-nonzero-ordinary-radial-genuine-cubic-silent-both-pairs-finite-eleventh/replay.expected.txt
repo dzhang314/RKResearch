@@ -1,0 +1,5 @@
+degree 138: unique original S and x residues 7 and 17, and irreducible virtual tenth quadratic at (29,2)
+eleventh virtual head denominator constant and numerator degree at most three; scaled tap degree at most four
+silent square Cramer degrees at most four after exact earlier-root divisions
+both tenth embeddings: original twelfth residual and three divided squares have constant common gcd at trial eleventh X=3
+finite candidate eleventh clocks over each genuine F138/tenth field; no exclusion yet

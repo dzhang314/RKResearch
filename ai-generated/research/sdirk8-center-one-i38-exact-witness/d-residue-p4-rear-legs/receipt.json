@@ -1,0 +1,107 @@
+{
+  "caps": {
+    "bits": 22,
+    "bump_scalars": 2,
+    "model_mul": 75,
+    "output": 8192,
+    "rear_slots": 12,
+    "width": 3
+  },
+  "counts": {
+    "digits": 0,
+    "model_mul": 27,
+    "scalar_bits": 20
+  },
+  "lean_sha256": "03d782da9da9491a30d5b7e0c4b8443e5b3d4eb9c1a4c01137c119bd0295d738",
+  "order_sha256": "692490026a5361b165efb72655dc321f51e830c6c10f94e0bb257b26feb6bf42",
+  "pins": {
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveVerticalCenter1I38ResidueDeckP4Forms.lean": "37e19f98d77cf9245f4dee62e94433e56ec38e7bae56f2599868a13d549090de",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveVerticalCenter1I38ResidueDeckP4Model.lean": "ed9a61efdceda75dd9f81cde2792e38f1e6d1e6341ad27bd90e4ad0dd6fd0cfb",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveVerticalCenter1I38ResidueDeckPushData.lean": "5cfe51be1374d83429224ef6e1981d88e511e2187225e499b0b82b6f9058ef75",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveVerticalCenter1I38ResidueReplayData.lean": "3116750b82cfe10a67ee5638e7a8774834d444c096756a5e22aae087f5856383",
+    "ai-generated/research/sdirk8-center-one-i38-exact-witness/d-residue-deck-push/receipt.json": "6794cd66cdba76163de1f0a7e19bfeed8e08615b41e7f84ad97b6963ba099cbe",
+    "ai-generated/research/sdirk8-center-one-i38-exact-witness/d-residue-replay/center-one-d-residue-replay.py": "e5dbcc6d979c8c31ba0a4d448319c297cd58b02612604277f92a16609c62d1eb",
+    "ai-generated/research/sdirk8-center-one-i38-exact-witness/d-residue-replay/receipt.json": "fa7e93e6de59bc8bd51f1d186446fcf7860046b0832db48e3ea7e1c0563d6c02"
+  },
+  "rear_legs": [
+    [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        244,
+        872,
+        681
+      ],
+      [
+        744,
+        565,
+        411
+      ]
+    ],
+    [
+      [
+        0,
+        0,
+        407
+      ],
+      [
+        178,
+        605,
+        557
+      ],
+      [
+        477,
+        243,
+        465
+      ]
+    ],
+    [
+      [
+        0,
+        721,
+        0
+      ],
+      [
+        641,
+        11,
+        737
+      ],
+      [
+        754,
+        490,
+        372
+      ]
+    ],
+    [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        58,
+        194,
+        847
+      ]
+    ]
+  ],
+  "schema": 1,
+  "slope": [
+    411,
+    836,
+    252
+  ],
+  "slope_square": [
+    1002,
+    934,
+    92
+  ]
+}

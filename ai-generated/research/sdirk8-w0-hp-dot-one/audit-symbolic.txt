@@ -1,0 +1,17 @@
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.NearZeroQuadraticFace.quadratic_dot_width_limb_read' depends on axioms: [propext,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.NearZeroQuadraticFace.quadratic_dot_width_read_of_checks' depends on axioms: [propext,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.NearZeroQuadraticFace.quadratic_w0_r12_hp_dot_one_syntax_width' depends on axioms: [propext]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.NearZeroQuadraticFace.quadratic_w0_r12_hp_dot_one_data_width' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.NearZeroQuadraticFace.quadratic_w0_r12_hp_dot_one_read' depends on axioms: [propext,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.NearZeroQuadraticFace.actual_quadratic_W0_hp_dot_arms_32' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.NearZeroQuadraticFace.quadratic_w0_r12_r2_peel' depends on axioms: [propext,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.NearZeroQuadraticFace.quadratic_w0_r12_r2_scaled_dot' depends on axioms: [propext,
+ Quot.sound]

@@ -1,0 +1,3 @@
+Quadratic unused-root-two: exact harmonic and origin-factor identities.
+Quadratic unused-root-two: one full-degree quartic field, both exceptional distinct-clock branches and regular 2/3 gcd excluded.
+Quadratic unused-root-two: equal-clock 5/12 polynomials have constant gcd at the simple place above 13.

@@ -1,0 +1,4 @@
+import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R12HBCrossTwoChecked
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.NearZeroQuadraticFace.quadratic_w0_r12_h_b_two_literal_lengths
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.NearZeroQuadraticFace.quadratic_w0_r12_h_b_two_checked
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.NearZeroQuadraticFace.quadratic_w0_r12_h_b_two_remainder_read

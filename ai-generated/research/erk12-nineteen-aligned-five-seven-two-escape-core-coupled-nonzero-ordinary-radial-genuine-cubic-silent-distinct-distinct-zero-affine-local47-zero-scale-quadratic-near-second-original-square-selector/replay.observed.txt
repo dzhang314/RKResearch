@@ -1,0 +1,3 @@
+paid quadratic h jet: q, q derivative, zeta derivative, T(2)/t, Tprime(2)/t (18, 37) (41, 20) (23, 44) (31, 9) (11, 45)
+actual tenth eta and scaled head pivot; old square coefficient determinant (0, 0) (0, 0) (10, 29)
+nonunit physical guard; no exclusion or pole inference

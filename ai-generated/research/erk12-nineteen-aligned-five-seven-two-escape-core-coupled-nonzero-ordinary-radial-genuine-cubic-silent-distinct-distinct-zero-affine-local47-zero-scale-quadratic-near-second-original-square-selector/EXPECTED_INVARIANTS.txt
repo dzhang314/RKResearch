@@ -1,0 +1,7 @@
+STATIC INVARIANTS ONLY. Unrun before review.
+- Three parent manifest trees and exact observed h input receipt.
+- Irreducible h at 47, independent head on b+s t only; fixed-b zeta with exact common t factor and separate derivative from s.
+- q first coefficient agrees with fixed-b q derivative plus q0'(b)s.
+- Actual original center pi=4, L_c(2)=0 and E=-1-d/2; true tenth root 2 simple.
+- Print evaluated scaled head and old square pivots. If either vanishes, stop without dividing.
+- If both units, report actual v10 and old K,u, then only the first original tenth square residual. No outcome preasserted.

@@ -1,0 +1,5 @@
+symbolic shear product defect, affine ratio factors, middle quadratic and V read: exact
+split prime 787: 20 fixed tuples; H, H−4R, quadratic leader, discriminant, K2(q) products 63, 667, 112, 330, 585
+middle quadratic guards verified; quiet12/raw11 and fixed cubic leader products 97, 418
+all 20 raw matching cubics are squarefree and avoid the old fixed factors
+unshared affine inlet reduction only; the remaining moving parameter and retained11 are open

@@ -1,0 +1,2 @@
+Generic same-clock radial-affine: exact resultant degrees 297,405,465 leave only the quartic scale.
+Generic same-clock radial-affine: forced harmonic root two; exact quartic specialization has constant gcd.

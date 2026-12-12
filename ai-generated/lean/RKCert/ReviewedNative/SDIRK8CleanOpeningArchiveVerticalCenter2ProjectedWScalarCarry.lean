@@ -199,4 +199,50 @@ theorem actual_projected_W_a_carry {R : Type*} [CommRing R]
   rw [p,q,←read_A]
   exact read_carry f a root one_A_check
 
+/-- Stable Boolean interface to the already checked literal-clock
+carry. The implementation is opaque to ordinary imports; a proof
+producer can use a private implementation import for computation. -/
+@[no_expose] def checkLiteralClockCarry (e : Expr) (slots : ℕ) (target : ZP) : Bool :=
+  carryCheck e slots target
+
+/-- Soundness is still the stock exact packing check. No candidate
+quotient or supplied residue is assumed to be correct. -/
+theorem read_checked_literal_clock (f : PointField→+*R) (a : R)
+    (root : centerTwoCubic (559:R) a=0) {e : Expr} {slots : ℕ} {target : ZP}
+    (ok : checkLiteralClockCarry e slots target=true) :
+    Packing.read a e=IntegerPolyRootReplay.eval target a :=
+  read_carry f a root ok
+
+/-- The two short reductions used by the already accepted A.a check. -/
+theorem literal_clock_raw_R23 (f : PointField→+*R) (a : R)
+    (root : centerTwoCubic (559:R) a=0) :
+    archiveRawNormalizedR a (559:R) (2:R) 2=IntegerPolyRootReplay.eval [507,467,421] a ∧
+      archiveRawNormalizedR a (559:R) (2:R) 3=IntegerPolyRootReplay.eval [760,667,731] a :=
+  ⟨(actual_raw_R2_read f a).trans (read_carry f a root short_r2_check),
+    (actual_raw_R3_read f a).trans (read_carry f a root short_r3_check)⟩
+
+/-- Reuse the actual fixed front circuit; no other polar coordinate
+is evaluated by exporting this expression. -/
+@[no_expose] def literalClockProjectedKernelExpr (i j : Fin 4) : Expr :=
+  projectedKernelE i j
+
+theorem read_literal_clock_projected_kernel (f : PointField→+*R) (a : R)
+    (root : centerTwoCubic (559:R) a=0) (i j : Fin 4) :
+    let r:=archiveRawNormalizedR a (559:R) (2:R)
+    Packing.read a (literalClockProjectedKernelExpr i j)=
+      projectedWKernel a (559:R) (r 2) (r 3) i j := by
+  obtain ⟨r₂,r₃⟩:=literal_clock_raw_R23 f a root
+  change Packing.read a (projectedKernelE i j)=
+    projectedWKernel a (559:R) (archiveRawNormalizedR a (559:R) (2:R) 2)
+      (archiveRawNormalizedR a (559:R) (2:R) 3) i j
+  rw [r₂,r₃]
+  exact read_kernel a i j
+
+/-- The already checked affine one-hop word circuit. -/
+@[no_expose] def literalClockHopExpr (i j : Fin 4) : Expr := wordE i j
+
+theorem read_literal_clock_hop (g : R) (i j : Fin 4) :
+    Packing.read g (literalClockHopExpr i j)=wordBasis g [none] i j :=
+  read_word g i j
+
 end RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.VerticalCenter2Pivot

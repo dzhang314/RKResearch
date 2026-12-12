@@ -1,0 +1,5 @@
+dirk14-width-twenty-low-fifteen-nineteen-rank-four-mask-fourth-obstruction 5
+Verified 1 direct mathematical endpoint manifests and all entries.
+Fixed symmetric slice: endpoint fourth signs -1, +1 on role 1,6,7,8.
+Uniform bracket: 8 distinct nonzero clocks and 8 nonzero ordinary weights.
+Uniform bracket: 828 nonzero fourth determinants; 12 guarded fourth roles and 48 nonzero fifth tests.

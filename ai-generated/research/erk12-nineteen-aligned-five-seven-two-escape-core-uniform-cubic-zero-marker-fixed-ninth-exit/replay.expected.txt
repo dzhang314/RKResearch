@@ -1,0 +1,4 @@
+split prime 1609: all 60 repeated ninth-clock rank guards passed
+60 new nonzero fixed ninth clocks and 20 numerical-origin cases: exact degree-four gcds are constant
+zero marker and V7=0 force both fourth and fifth nonzero cubic reads off the roots of F
+scoped singleton uniform-cubic theorem only; unrestricted real ERK12 remains 19–20

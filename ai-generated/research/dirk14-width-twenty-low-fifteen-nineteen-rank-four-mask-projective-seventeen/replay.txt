@@ -1,0 +1,5 @@
+dirk14-width-twenty-low-fifteen-nineteen-rank-four-mask-residue-seventeen 5
+Verified 1 direct mathematical endpoint manifests and all entries.
+17: 18 projective boundary residues; 2 repeated reductions; 1 zero-root reductions.
+17: all fourth witnesses passed in 18 roles; split degrees [(3, 1), (4, 7), (5, 2), (6, 4), (12, 4)].
+17: normalized witness digest dca3b87b3b8856a337e09809fa04c133157a04e72bfc40d4908501706a396d0b.

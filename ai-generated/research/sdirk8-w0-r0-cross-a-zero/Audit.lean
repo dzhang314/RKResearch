@@ -1,0 +1,6 @@
+module
+
+import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R0CrossAZeroChecked
+
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.NearZeroQuadraticFace.quadratic_w0_r0_cross_a_zero_checked
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.NearZeroQuadraticFace.quadratic_w0_r0_cross_a_zero_read

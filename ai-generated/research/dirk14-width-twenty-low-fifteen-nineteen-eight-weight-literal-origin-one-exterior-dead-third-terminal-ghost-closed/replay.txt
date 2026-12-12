@@ -1,0 +1,18 @@
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-one-exterior-dead-third-terminal-live 6
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-one-exterior-dead-third-calibrated 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-one-exterior-dead-third-stage-seven-closed 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-comparison-norm 5
+Verified 4 direct mathematical endpoint manifests and all entries.
+p=727 degree 720 lc=483; 727 exact evaluations; coefficient sha256=58835d499c7171fc9a053851183e795c3dc743b41ab5f9c1a1500294310b080d
+factor degree 1, modulus sha256=4ca6e51ba6ef66f22e01c3875b3f1ddb629579240d61e0c60c7804e36b921e88: 4 linear roots, one ordered role, fourth gcd 1
+factor degree 1, modulus sha256=b1f31ae8717eb84029bbe06fd5d016af08f739ed3ab8d891bd8e9a49d447fca6: 7 linear roots, one ordered role, fourth gcd 1
+factor degree 3, modulus sha256=422d4e38af4785bef412cca6ddd0c2319fc49b35c5e0e5dc0f680e6e2c882410: 4 linear roots, one ordered role, fourth gcd 1
+factor degree 13, modulus sha256=921acc9e4cc102f43a4c1f880d77dfa3b7787ac27d0b896906f611dd4d1f4aa0: 4 linear roots, one ordered role, fourth gcd 1
+factor degree 14, modulus sha256=78e69fba294767b35504dc9a4e8ba32127376de8b06860c0a3f15fb79d0e383e: 4 linear roots, one ordered role, fourth gcd 1
+factor degree 17, modulus sha256=add3362d1931b299c368c63984431d9dd884b8605aeafbbd995b8d99e4f3dbfb: 4 linear roots, one ordered role, fourth gcd 1
+factor degree 30, modulus sha256=89534f1ee19077414425892d68cf7784d55db6dde506151daad379e0fd967300: 4 linear roots, one ordered role, fourth gcd 1
+factor degree 48, modulus sha256=facf5827b65f181a4bd7f8834a6d3084a6789f60e6e9fac23df8c52e9eed6fa2: 5 linear roots, one ordered role, fourth gcd 1
+factor degree 72, modulus sha256=7d1f473fc7dd702a728a5db2f161f68ac84ff47594925278b8918d20fd0cac01: 5 linear roots, one ordered role, fourth gcd 1
+factor degree 215, modulus sha256=fd3a3d59e827a4cb2e0c991cf14e01e5dfc382780f6d4e9a21654c1c333fe1d1: 3 linear roots, one ordered role, fourth gcd 1
+factor degree 306, modulus sha256=1f7985c4975eb189043237968cb4427a79ef5c16ec4a52752993aacdf5a7b2cb: 5 linear roots, one ordered role, fourth gcd 1
+Every P12 factor field excludes the fourth proper label.

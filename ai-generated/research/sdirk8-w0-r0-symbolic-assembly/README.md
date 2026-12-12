@@ -32,3 +32,9 @@ It requires two independent hypotheses: the bare determinant agrees
 with four residue tapes in the time quotient, and those tapes equal
 the scalar multiples of the shifted target tapes. Both hypotheses
 remain to be certified. The outer scalar is outside packing.
+
+The cross-product pilot module proves the symbolic signed reduction
+of the constant radical limb, and the time-carry identity in the
+quotient. Its three axiom checks passed on stock Lean 4.36.0, with
+two byte-identical builds. No concrete numeric limb is certified
+by this module; the numeric comparison remains a premise.

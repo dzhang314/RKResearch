@@ -1,0 +1,4 @@
+exact zero-tenth-pivot projections: t degrees 451 and 688, common t degree 335; surviving field degrees 4 and 187
+quartic has a characteristic-zero common root r=0 and at the simple 17 place only a linear common gcd, so the true r=0 is impossible
+irreducible degree187 field: simple 13 place t=9,r residue 8; an original alternate tenth minor is a unit and both unordered compounds are 10
+complete Dg(X10)=0 exclusion in the original regular F chart, independent of the grade-eight affine branch

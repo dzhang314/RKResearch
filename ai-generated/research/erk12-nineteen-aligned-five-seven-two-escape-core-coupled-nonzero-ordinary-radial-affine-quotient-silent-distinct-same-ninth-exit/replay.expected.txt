@@ -1,0 +1,2 @@
+Silent affine distinct inlet, common late clock: degree-4 and 167 fields excluded; a single guarded place of degree 79 recovers all receiver labels.
+Silent affine distinct inlet, common late clock: all sixteen original twelfth configurations in degree 79 excluded.

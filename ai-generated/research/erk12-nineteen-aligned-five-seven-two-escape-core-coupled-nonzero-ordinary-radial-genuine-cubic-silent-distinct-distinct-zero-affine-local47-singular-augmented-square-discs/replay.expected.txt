@@ -1,0 +1,14 @@
+residue pair / F r-leader / B10 (4, 35) 43 18*x^2 + x + 19
+X10 factor / lower rows / determinant x^2 + 34*x + 35 (0, 1, 2) 15*Z - 9
+old square det / paid square rows / determinant / k,u 0 (0, 2) 14 - 8*Z 10 - 3*Z 2 - 22*Z
+eleventh leader / head norm / solve norms / twelfth leader norm 16 - 21*Z 14*Z - 7 [(4, 14*Z - 7), (5, -20), (9, 11*Z - 23), (5, -20), (9, 11*Z - 23), (5, -20), (9, 11*Z - 23)] -14*Z - 7
+three original twelfth norms [11*Z - 10, 20*Z + 19, -Z - 21]
+residue pair / F r-leader / B10 (45, 27) 18 17*x^2 + 23*x + 40
+X10 factor / lower rows / determinant x + 36 (0, 1, 2) 25
+old square det / paid square rows / determinant / k,u 19 (0, 1) 19 5 34
+eleventh leader / head norm / solve norms / twelfth leader norm 29 20 [(4, 20), (5, 32), (9, 40), (5, 32), (9, 40), (5, 32), (9, 40)] 33
+three original twelfth norms [46, 39, 38]
+X10 factor / lower rows / determinant x + 40 (0, 1, 2) 11
+old square det / paid square rows / determinant / k,u 19 (0, 1) 19 5 34
+eleventh leader / head norm / solve norms / twelfth leader norm 25 4 [(4, 4), (5, 32), (9, 33), (5, 32), (9, 33), (5, 32), (9, 33)] 20
+three original twelfth norms [40, 29, 45]

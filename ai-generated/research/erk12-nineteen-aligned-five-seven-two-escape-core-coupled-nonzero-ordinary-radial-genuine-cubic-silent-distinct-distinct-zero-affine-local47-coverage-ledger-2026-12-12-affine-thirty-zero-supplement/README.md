@@ -1,0 +1,7 @@
+# Paid zero-affine residue ledger: first leader-drop exclusion
+
+The [affine quartic-place proof](../erk12-nineteen-aligned-five-seven-two-escape-core-coupled-nonzero-ordinary-radial-genuine-cubic-silent-distinct-distinct-zero-affine-local47-affine-thirty-zero-quartic-disc/README.md) excludes `(30,0)` at a place over 47 under the hypotheses of the [previous supplement](../erk12-nineteen-aligned-five-seven-two-escape-core-coupled-nonzero-ordinary-radial-genuine-cubic-silent-distinct-distinct-zero-affine-local47-coverage-ledger-2026-12-12-unit-leader-supplement/README.md), with both parameters integral. It transports the exact characteristic-zero identities of the published quartic to a second simple residue. This is not the projective case in which the inverse leftover parameter reduces to zero.
+
+Of the 32 rational affine joint residues, **24 are excluded and 8 remain open** in this scope. All eight open cells have scale residue zero, and all eight lie in the evaluated-leader-drop group. The [old-clock guard map](../erk12-nineteen-aligned-five-seven-two-escape-core-coupled-nonzero-ordinary-radial-genuine-cubic-silent-distinct-distinct-zero-affine-local47-evaluated-leader-drop-old-clock-map/README.md) distinguishes their possible singularities; it makes no further exclusion.
+
+The full zero-affine branch and geometric residue extensions remain open. The unrestricted real ERK12 interval is still **19–20**. Earlier ledgers and their manifests have not changed.

@@ -1,0 +1,4 @@
+F axis total degree and factors t=30: 60 [(4, 1, 27, 11)]
+F,F_t,F_r,matrix entries at affine(30,0) 0 31 21 [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+old quartic, F_t unit at the new place; T reductions [30, 16, 16, 0, 45]
+quartic-jet residue matrix [[4, 30, 39], [45, 39, 21], [9, 28, 38], [15, 23, 15]] minors [24, 14, 13, 5]

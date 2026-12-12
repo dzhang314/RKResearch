@@ -1,0 +1,10 @@
+quartic center simple branch, monic actual auxiliary r quadratic data (0, 29, 0, 30, 36)
+exact F and each M entry vanish at the auxiliary algebra [True, True, True, True, True, True, True, True, True, True, True, True, True]
+first M jets and first/second F jets vanish exactly in the auxiliary algebra
+finite slope gcd and horizontal/vertical ranks 8 x^6 + 32*x^5 + 18*x^4 + 22*x^3 + 34*x^2 + 37*x + 3 3 3
+finite slope gcd and horizontal/vertical ranks 39 x^6 + 32*x^5 + 46*x^4 + 24*x^3 + 41*x^2 + 24*x + 28 3 3
+physical scale slopes; scaled harmonic/late shifts, sigma factor, D derivatives, D(y)/sigma and pole slope 8 (44, 42, 29, 39, 4, 43, 5, 7, 29)
+old paid near-2 heads and drivers in the two finite slope directions 8 (15, 37) (25, 2)
+physical scale slopes; scaled harmonic/late shifts, sigma factor, D derivatives, D(y)/sigma and pole slope 39 (5, 3, 39, 17, 43, 26, 24, 7, 42)
+old paid near-2 heads and drivers in the two finite slope directions 39 (2, 37) (45, 2)
+necessary narrowing only; neither rational residue disc is excluded

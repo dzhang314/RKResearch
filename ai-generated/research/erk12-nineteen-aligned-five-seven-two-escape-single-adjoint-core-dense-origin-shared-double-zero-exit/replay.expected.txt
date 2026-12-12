@@ -1,0 +1,3 @@
+exact projections of degrees 120 and 85; only t, derivative and infinity factors remain
+exact z=2 deflation excludes all derivative roots
+exact infinity deflation excludes all leading-coefficient roots

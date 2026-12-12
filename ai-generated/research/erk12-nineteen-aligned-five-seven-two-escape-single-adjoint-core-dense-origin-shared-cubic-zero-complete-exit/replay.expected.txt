@@ -1,0 +1,3 @@
+exact finite t projection; critical, infinity, both exceptional quintic fields and the nonreal degree-ten field excluded
+simple degree-68 place modulo 13 fixes t=7, z=7, y=11 with unit-leading equations
+stage 10: deflated clean cubics and raw quadratics coprime; clean origin coefficient is nonzero

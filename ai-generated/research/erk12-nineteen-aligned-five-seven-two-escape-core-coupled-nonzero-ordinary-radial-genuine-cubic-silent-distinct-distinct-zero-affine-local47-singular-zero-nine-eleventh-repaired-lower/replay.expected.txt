@@ -1,0 +1,3 @@
+exact first repaired donor column and four true donor minors [14, 29, 26, 42] [46, 12, 23, 19]
+original I1,H3 and full true deflated square residue 5*x + 8 11*x**3 + 26*x**2 + 46*x + 45 12*x**4 + 45*x**3 + 46*x**2 + 20*x + 23
+degrees, gcd of I1/H3, and true deflated values at 0,1,2,far 1 3 4 1 [23, 5, 0, 23]

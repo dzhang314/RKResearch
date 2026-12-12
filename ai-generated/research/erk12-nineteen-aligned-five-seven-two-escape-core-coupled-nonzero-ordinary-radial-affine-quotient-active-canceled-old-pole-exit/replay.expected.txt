@@ -1,0 +1,2 @@
+Active affine old poles: exact double-pole gcd at two and irreducible scale field at one.
+Active affine canceled host one: all six distinct frames excluded, including two live mixed residue cases.

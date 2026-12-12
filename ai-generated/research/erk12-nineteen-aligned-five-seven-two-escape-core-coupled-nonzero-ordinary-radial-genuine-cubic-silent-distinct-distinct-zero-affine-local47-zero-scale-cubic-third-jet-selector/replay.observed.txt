@@ -1,0 +1,3 @@
+single cubic extension: g, F_r, implicit coefficients (39, 31, 36, 1) (14, 21, 32) [(0, 1), (12, 15, 14), (5, 34, 5), (32, 30, 42)]
+original M third-jet maximal minors [(24, 8, 30), (34, 27, 19), (24, 8, 30), (34, 27, 19)]
+cubic extension third jet full column rank True

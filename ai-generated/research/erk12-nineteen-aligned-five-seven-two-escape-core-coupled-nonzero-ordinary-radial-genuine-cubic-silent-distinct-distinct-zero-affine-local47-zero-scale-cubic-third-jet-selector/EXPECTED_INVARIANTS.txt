@@ -1,0 +1,7 @@
+STATIC INVARIANTS ONLY. The immutable selector has not run.
+- Four canonical parent manifest trees and observed geometric receipt byte-identical.
+- Exact F/M prefix ends before generic minors/resultants; no other emitted inputs.
+- h5=38R^5+77R^4+11R^3-10R^2-28R-8 divides exact F(0,R) and M(0,R) entries, and its reduction is 38(R-19)(R-36)g.
+- g=(39,31,36,1) irreducible over F47; F_r unit in its quotient.
+- All three computed implicit coefficient equations pass; lower reduced matrix jets 0,1,2 vanish (diagnostic in addition to the independently pinned exact identity).
+- Report the four order-three maximal minors and whether any are nonzero; do not preassert a rank outcome.

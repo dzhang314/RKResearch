@@ -1,0 +1,11 @@
+physical slope-24 integral-eleventh cubic factorization (fmpz_mod(5, 47), [(x^3 + 35*x^2 + 18*x + 3, 1)])
+actual grade-seven determinant norm with tenth difference and paid Psi column 16
+finite twelfth uses degree-two residue quotient; pole twelfth kept separate
+actual finite-X12 residual in residue quadratic, degree and norm 0 1 41
+actual pole-X12 residual after division by X^7, value and norm 0 13*Z**2 + 6*Z - 13 29
+actual finite-X12 residual in residue quadratic, degree and norm 1 1 29
+actual pole-X12 residual after division by X^7, value and norm 1 19*Z**2 + 16*Z - 19 19
+actual finite-X12 residual in residue quadratic, degree and norm 2 1 20
+actual pole-X12 residual after division by X^7, value and norm 2 -11*Z**2 + 13*Z + 11 1
+fixed sum of three finite residuals norm 39
+fixed sum of three pole residuals norm 3

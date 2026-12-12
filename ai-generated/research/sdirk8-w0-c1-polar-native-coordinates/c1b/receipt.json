@@ -1,0 +1,71 @@
+{
+  "caps": {
+    "exact_divisions": 72,
+    "input_file_bytes": 65536,
+    "output_total_bytes": 32768,
+    "packed_bits": 10880,
+    "packed_products": 600,
+    "scalar_bits": 384,
+    "scalar_products": 7000
+  },
+  "carry_slots": 0,
+  "clear_radical_factor": 2,
+  "denominator": 449821627807829572516,
+  "generator_sha256": "ca4395de2eb6b359567d8f843d6daf1151d6a640ef0869ef2c5305e24381422c",
+  "input_denominator_power": 1,
+  "input_pins": {
+    "ai-generated/lean/RKCert/ReviewedNative/IntegerPackedExprEquality.lean": "6e535e8654cdabea58bce606862db5b9eb944a9d2fcf93b5a6f99393d52212ed",
+    "ai-generated/lean/RKCert/ReviewedNative/IntegerPolyPacking.lean": "be5b6b5b11ceed0cadff4f6506e52704644f07d27be848d382577e5a010b3227",
+    "ai-generated/lean/RKCert/ReviewedNative/IntegerPolyRootReplay.lean": "d7a42435ce2da4685b0a57fb85fb6dc776922be63f57536478fd7353e0a16387",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticJetLiteral.lean": "90f0382645f74390804ad3a45af35cfb3809493e68dbc3db3817ad6f33d1578e",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticR0C1ProjectionBank.lean": "497721b009797e1941a4ec7e35abd00598905e4f23f721c01696b51c256cad4c",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticR0JPacket.lean": "8d17140c622f3ca9e24007b7fa7ebdb2581cfe477f3069e312d5430ea5386d30",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticScaledExterior.lean": "11b0ef7c0cef0d4980279eda13f39eea4512a1e8d9a27c72c857c922907b9b35",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticTimeCarry.lean": "a50037d4e997cef3768a8462764df1d4faf8c6f56631071cc480419ce9944649",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0C1PolarWeightsReuse.lean": "23b29cda58cc4912996f8ad7cc95aa69a60bfdc66975d4077d4649bf0d1596cc",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0C1ProjectionAdapter.lean": "62b982def4ccd60f249b55eb986cf17386b173ec20781fc2bf80ef8b06267ed5",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0C1Support.lean": "81bf417011436e25a871240a3234c534c35eabb94003559d8bc79de90b56b87c",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0C3MassData.lean": "8480937b559b85b2a7a5318b6c0ec3aeb6ced6da6b9b995451df9d582a2e042a",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0C3MassFit.lean": "e0897d3fd722e5866374986084a115a456c05a25a31a77760daadd00f5d257b4",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0TapeInput.lean": "94477cb7401250b8d25dc579d853f9bf102ab4ea5baa06c159a89c50c8ecc690",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNormalizedColumns.lean": "dc6ca2af1868e29ae2d0e3edc6926434f39c90315ae49eed0a3a207fd7b83830"
+  },
+  "lean_sha256": "6dbd58bb3a3b7f929bb7c0efb492046709d70d58f6f7dedc3b878a52ece41e77",
+  "locked_c2b_helper_sha256": "dc165890327a49cb2fc066a845a5d0ad2cd421864207e4ec04cf95052e8bfab9",
+  "locked_c2b_receipt_sha256": "9103a721cf8b5315138be0dd201179d783ae43ecd2270af63fe149c8cc4775f4",
+  "locked_strict_driver_sha256": "2da07901817caf53ceae8a64c42d72d56165da14581dd72589b480f9e1e2dd78",
+  "locked_strict_receipt_sha256": "127c85e14a44690dbfceb4f941eabe1e22a69e3cb8f8c7ba18798b0fa5920091",
+  "moment_mode": "mass",
+  "observed": {
+    "exact_divisions": 72,
+    "packed_bits": 10628,
+    "packed_products": 434,
+    "scalar_bits": 263,
+    "scalar_products": 6363
+  },
+  "order_sha256": "b53c1a2d7742af68ea6851523dc14b06ed483098842573bc77c54c9cbf8cb0eb",
+  "outer_program_sign": 1,
+  "radix_exponent": 384,
+  "scope": "one exact candidate only; no Lean, time carry, or determinant",
+  "selector": "c1b",
+  "source_weight_receipt_sha256": "377f26c3c0fc378f8d53515a90db854f510098ef8cec025af80b24cc177229ab",
+  "stock_column_sign": -1,
+  "stored_weight_sign": -1,
+  "strict_bound_bits": [
+    260,
+    262,
+    263,
+    262
+  ],
+  "weight_slots": [
+    6,
+    2,
+    6
+  ],
+  "weight_source": "c3b immutable negative left-W weights; verbatim",
+  "widths": [
+    19,
+    6,
+    28
+  ]
+}

@@ -1,0 +1,17 @@
+exact raw marker content, clean10 three-row determinant, and division-free marker equation
+exact marker and clean10 forms (9, 0, 9) (8, 2, 10) (8, 3, 4) (40, 0, 38)
+exact untrimmed scale projection 690; obviously ineligible degree 330 remaining 360
+exact scale factors: physical guards 330; zero t 4; infinity 8; marker poles 96 and 12; zero y 26; ordinary 214
+host 849 : full scale leader and six disjoint characteristic-zero factors verified
+host 849 : exact witnesses remove 2 zero-scale, 12+12 pole and 26 zero-clock sites; true a=5 pair is coprime
+host 849 : all 214 ordinary sites excluded, 77 at clean10 and 137 at clean11
+exact marker and clean10 forms (9, 0, 9) (8, 2, 10) (8, 3, 4) (40, 0, 38)
+equal raw-first quartic exact scale evaluations 0
+equal raw-first quartic exact scale evaluations 180
+equal raw-first quartic exact scale evaluations 360
+equal raw-first quartic exact scale evaluations 540
+exact untrimmed scale projection 690; obviously ineligible degree 330 remaining 360
+exact scale factors: physical guards 330; zero t 4; infinity 8; marker poles 96 and 12; zero y 26; ordinary 214
+host 216 : full scale leader and six disjoint characteristic-zero factors verified
+host 216 : exact witnesses remove 2 zero-scale, 12+12 pole and 26 zero-clock sites; true a=5 pair is coprime
+host 216 : all 214 ordinary sites excluded, 77 at clean10 and 137 at clean11

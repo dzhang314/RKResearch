@@ -1,0 +1,4 @@
+degree-36 t=4 mod29 fibre: doubled r=23 plus simple degrees 10 and 24; both higher-degree components fail the unordered pair projection
+r=23 has exactly one possible unordered pair (sum,product)=(3,10), with distinct geometric roots and all old/head/calibration guards checked
+actual thirteenth unit quartics, mixed grade-eight quadratic gate and old-fibre head guard exclude this remaining component
+conditional regular t=4 mod29 exclusion; no other congruence or unrestricted stage conclusion

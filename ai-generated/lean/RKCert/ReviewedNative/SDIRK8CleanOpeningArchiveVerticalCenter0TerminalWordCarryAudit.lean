@@ -1,0 +1,4 @@
+module
+import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveVerticalCenter0TerminalWordCarry
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.VerticalCenter0TerminalCert.read_center_zero_core_terminal_word
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.VerticalCenter0TerminalCert.literal_center_zero_terminal_word_read

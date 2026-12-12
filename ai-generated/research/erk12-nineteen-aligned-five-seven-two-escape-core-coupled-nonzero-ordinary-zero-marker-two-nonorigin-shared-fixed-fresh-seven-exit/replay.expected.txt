@@ -1,0 +1,3 @@
+Same-clock compatibility coefficient and paired-anchor reduction: exact.
+Twenty fixed scale pairs: the generic extra-clock secant constant is never zero.
+All 360 distinct-six/seven fixed profiles fail at the original eighth/ninth rows.

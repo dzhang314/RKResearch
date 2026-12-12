@@ -1,0 +1,7 @@
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-one-exterior-all-live-weighted-fourth-cubic-residue-p19-grouped-baseline 6
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-one-exterior-all-live-weighted-fourth-cubic-residue-p19-complete 5
+Verified 2 direct mathematical endpoint manifests and all entries.
+synthetic 6858-point Bluestein and mixed-radix inverses match all coefficients
+H degree 6799; exact division by T^19-T gives degree 6780 and constant 5
+full inverse coordinate digest 03abb8fd4b1d84eccbc5ec17104de96fbed98c6fb862578f2901dcf84fdf70e4
+No actual DIRK norm value used in transform mode.

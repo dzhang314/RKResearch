@@ -1,0 +1,1 @@
+Active affine canceled nonold pole: all six distinct sixth/seventh frames fail the true eighth/ninth constraints.

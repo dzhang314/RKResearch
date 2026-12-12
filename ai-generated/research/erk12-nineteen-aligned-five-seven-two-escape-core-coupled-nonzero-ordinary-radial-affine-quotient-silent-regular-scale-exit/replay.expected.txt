@@ -1,0 +1,39 @@
+two norm degree pairs: 371/425 and 457/471; common irreducible degree 301
+primitive regular hash: 7f02ad659dbaf2c92855e36c6c2402a69bb5996e684dbcb1d6cc96ba0d70d20d
+removed singular pivot degree 35; regular field excludes Dg=0 and old,0,2,r clock coincidences
+squarefree exceptional degree: 472 ; factor degrees: [1, 1, 4, 4, 5, 13, 20, 23, 23, 23, 31, 31, 33, 33, 46, 77, 104]
+primitive exceptional hash: debbbbddf0f3029083c59074cd1fb577eaf6c17f54694397506af3518deffca8
+  guard r reciprocal : numerator/denominator factors [1] / []
+  guard A : numerator/denominator factors [1, 4] / []
+  guard j : numerator/denominator factors [] / [1]
+  guard Q2 : numerator/denominator factors [4] / [1]
+  guard uncanceled original pole : numerator/denominator factors [5, 20] / [1, 4]
+  guard second secant : numerator/denominator factors [23] / [1, 1, 4]
+  guard pi : numerator/denominator factors [13] / [23]
+  guard a : numerator/denominator factors [1] / [1, 4]
+  guard sum calibration : numerator/denominator factors [31] / [1, 4, 13]
+  guard Dg at 1 : numerator/denominator factors [46] / [1, 1, 4, 4, 23]
+  guard Dg at Q : numerator/denominator factors [104] / [1, 1, 4, 4, 23]
+  guard Dg at T : numerator/denominator factors [20, 33, 77] / [1, 1, 4, 4, 23]
+  guard tenth leader : numerator/denominator factors [13, 31] / [1, 4, 4, 31]
+  guard old square recovery : numerator/denominator factors [20, 23, 23, 31, 33, 33] / [1, 1, 4, 4, 23]
+squarefree guard ledger (degree, polynomial hash prefix, source positions):
+  1 56a8fafed6e9 2n,5d,6d,8d,10d,11d,12d,13d,14d
+  1 83b97b859aa5 1n,3d,4d,6d,8n,9d,10d,11d,12d,14d
+  4 2a4b477d0aa9 4n,9d,10d,11d,12d,13d,14d
+  4 73c29aee959f 2n,5d,6d,8d,10d,11d,12d,13d,14d
+  5 3bac9a4848c6 5n
+  13 eaedb31767de 7n,9d,13n
+  20 d4356fb68470 5n,12n,14n
+  23 192fce8a490a 14n
+  23 5ffca749504e 14n
+  23 ca456175e975 6n,7d,10d,11d,12d,14d
+  31 a89caf24c341 9n,13d,14n
+  31 c96ab2cb29ff 13n
+  33 7c8800a86527 12n,14n
+  33 e363c8613475 14n
+  46 734a644aaae3 10n
+  77 0b512285e3c6 12n
+  104 a148608bfef8 11n
+good place (113,15): unique r=3 and x10=54, eleventh quartic irreducible
+all 16 original twelfth cases: rank at old labels, sole simple square collision at eleventh

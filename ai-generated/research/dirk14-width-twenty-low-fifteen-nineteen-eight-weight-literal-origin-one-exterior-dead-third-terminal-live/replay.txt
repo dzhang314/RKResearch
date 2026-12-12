@@ -1,0 +1,8 @@
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-one-exterior-dead-third-calibrated 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-one-exterior-dead-third-second-tap 4
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-projective-nineteen-complete 10
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-comparison-norm 5
+Verified 4 direct mathematical endpoint manifests and all entries.
+Zero terminal pivot: exact two resultants, degree-13 irreducible at 41; at 19 a=3, b=2, r gcd r.
+Terminal-head affine factor and both physical column residual factorizations verified.
+Norm degree caps [720, 540, 435]; 210/210/105 roles at theta=0 mod 397; nonzero products [23, 33, 11].

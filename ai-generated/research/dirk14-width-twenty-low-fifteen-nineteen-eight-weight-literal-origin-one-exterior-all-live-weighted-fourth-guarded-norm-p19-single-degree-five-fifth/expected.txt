@@ -1,0 +1,12 @@
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-comparison-norm 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-one-exterior-all-live-weighted-fourth-cubic-residue-p19-pilot 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-one-exterior-all-live-weighted-fourth-guarded-norm-p19-residue-degree-census 8
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-one-exterior-all-live-weighted-fourth-guarded-norm-p19-structural-division 7
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-one-exterior-all-live-weighted-fourth-two-cubic-resultant-p19-preflight 5
+Verified 5 direct mathematical endpoint manifests and all entries.
+one simple-good degree-five factor [4,13,10,1,11,1]
+septic hull {"relative_degrees":[1,1,2,3],"absolute_split_degree":30}
+padded pair census {"roles":420,"residual_roles":1,"degrees":[[[3,3,0,false],419],[[3,3,1,false],1]]}
+single projective point {"chart":"finite","M_degree":3,"F_degree":3,"K_degree":3,"finite_pair_gcd":1,"guard_identically_zero":false,"finite_guard_zero":false,"fifth_map_nonzero":true,"survives":false}
+This single degree-five parameter residue factor has no projective common point.
+No other parameter factor, coalescent fiber, or unrestricted stage bound was tested.

@@ -1,0 +1,6 @@
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.NearZeroQuadraticFace.actual_quadratic_W0_rear_strict_read_32' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.NearZeroQuadraticFace.actual_quadratic_W0_h_b_read_32' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

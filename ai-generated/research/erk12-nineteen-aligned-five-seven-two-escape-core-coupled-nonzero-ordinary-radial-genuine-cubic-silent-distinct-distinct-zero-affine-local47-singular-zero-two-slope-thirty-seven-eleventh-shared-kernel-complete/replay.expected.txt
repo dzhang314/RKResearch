@@ -1,0 +1,5 @@
+common actual old kernel at donor root and on full regular quadratic, norms 15 19
+opposite regular residue distinct (norm) and singular I=H=0, no inverse used there 28
+whole-cubic×C2 actual cleared upper residual norms at singular and other regular roots 0 24 23
+whole-cubic×C2 actual cleared upper residual norms at singular and other regular roots 1 0 0
+whole-cubic×C2 actual cleared upper residual norms at singular and other regular roots 2 0 0

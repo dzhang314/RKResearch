@@ -1,0 +1,3 @@
+Distinct mixed pair: exact virtual b=a removal, scale projection degree 518, guarded squarefree degree 209.
+All exact exceptional blocks lifted; 97 ordinary scales have no actual late-pair or hull continuation.
+Direct and Horner b substitution agree: 38 + 59 slots; all four corrected values differ in all 97.

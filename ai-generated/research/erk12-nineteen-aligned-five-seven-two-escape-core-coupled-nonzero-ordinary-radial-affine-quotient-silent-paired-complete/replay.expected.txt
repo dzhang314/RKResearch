@@ -1,0 +1,3 @@
+Silent untapped verifier: common degree-twenty scale field and paired paid inverse verified.
+Silent untapped verifier: 16 actual eleventh residue configurations and degree-eleven twelfth minors verified.
+Silent untapped verifier: all distinct residual roots fail the true square; co-residues at eleventh are exact duplicates by simple lifting.

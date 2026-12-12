@@ -1,0 +1,1 @@
+Silent affine distinct later clocks: all twelve components at (181,25) give nonzero actual stage-ten square resultants.

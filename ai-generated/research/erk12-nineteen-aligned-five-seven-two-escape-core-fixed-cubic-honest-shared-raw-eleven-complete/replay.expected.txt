@@ -1,0 +1,3 @@
+fixed split prime 653: 60 fixtures per exceptional orientation; all quadratic and cubic degrees and simple roots retained
+all 720 original normalized eight-row reconstructions satisfy the old equations and invert every required matrix
+all 720 violate each of the three new grade-six rows at raw eleven

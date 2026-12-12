@@ -1,0 +1,4 @@
+split prime 653: 60 fixed fixtures, both exceptional orientations and both middle orders
+all 240 active-active quadratic spans have rank three on the fixed interpolating roots
+all 240 unmatched quiet-active triples have constant gcd and a retained degree-two leader
+all 240 fixtures in both same-clock quiet-active orders have three nonzero affine consistency determinants

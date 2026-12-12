@@ -1,0 +1,9 @@
+module
+
+import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveVerticalCenter2CommonBareBracket
+import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveVerticalCenter2FourthCorrectionPolars
+
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.VerticalCenter2Suffix.center_two_bare_bracket_full
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.VerticalCenter2Suffix.center_two_bare_bracket_equal
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.VerticalCenter2Pivot.fourth_correction_literal_polars
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.VerticalCenter2Pivot.fourth_correction_literal_entries

@@ -1,0 +1,5 @@
+exact common t gcd degree and degree-9 factor: 160 312238080*x^9 + (-468357120)*x^8 + 282078720*x^7 + (-86929920)*x^6 + 14436480*x^5 + (-1248144)*x^4 + 52800*x^3 + (-1740)*x^2 + 96*x + (-1)
+degree-9 leader and derivative residues 19 [14, 2, 19]
+residue, alias d/n units, rank-pencil gcd and maximal minors at infinity (2, 22) (32, 46) 1 [26, 10, 35, 5]
+residue, alias d/n units, rank-pencil gcd and maximal minors at infinity (10, 7) (23, 20) 1 [32, 20, 31, 8]
+residue, alias d/n units, rank-pencil gcd and maximal minors at infinity (24, 42) (7, 12) 1 [32, 32, 9, 38]

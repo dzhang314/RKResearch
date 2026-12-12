@@ -1,0 +1,28 @@
+# No silent distinct/distinct tableau has a harmonic quadratic
+
+**Theorem.** In the real strict nineteen-stage aligned full-spread two-escape multiclock core with \(Bv\ne0,\lambda\mu\ne0,\ N_1=\nu X\ne0,\ M_3=XM_2\) and \(M_2\) genuinely quadratic, assume the literal origin is \(h\)-silent and both actual pairs \(6,7\) and \(8,9\) have distinct clocks. Then the true harmonic polynomial \(H\) is not quadratic. This completes that one harmonic-degree branch by treating the chronological and rank degeneracies left in the [regular F126 exclusion](../erk12-nineteen-aligned-five-seven-two-escape-core-coupled-nonzero-ordinary-radial-genuine-cubic-silent-distinct-distinct-quadratic-regular-exit/README.md), not by assuming its coarse guard is nonzero. The cubic harmonic branches are separate, and the unrestricted real ERK12 interval remains **19–20**. Written characteristic-zero argument with exact replay, not native Lean.
+
+## 1. Exclude earlier clock overlaps and the exceptional linear fits
+
+Use the original marker, harmonics and secants of the [distinct/distinct theorem](../erk12-nineteen-aligned-five-seven-two-escape-core-coupled-nonzero-ordinary-radial-genuine-cubic-silent-distinct-distinct-parameter-reduction/README.md). The two actual late clocks are nonzero, nonharmonic and untapped. In degree two \(\kappa=176t^5/A\), \(J_1=a=4h_2/A\ne0\), and \(D=dX+d_0\). Physically \(t,A,h_2,j,Q(2)\) are nonzero. The exact quadratic coefficient equation
+\[
+      XD-a(\zeta(X-2)+\gamma/4)=d\mathcal T
+\]
+still holds at \(d=0\). Such a zero would require \(\zeta=\gamma/8,\ d_0=a\gamma/8\). The numerator gcd of \(d\) and \(d_0-a\gamma/8\) is constant with the indicated preceding denominators nonzero, so the true slope \(d\ne0\). Thus \(\pi\) and \(\zeta\) in the regular formulas are valid; \(\pi\ne0\) by the proved chronology. The actual nonzero sum calibration and its old ratio give the denominator for \(\ell_+\) nonzero. None of these deductions uses a later square determinant.
+
+A genuine late receiver with \(D=0\) would be an occupied canceled pole. The true marker says \(Dg=(X-1)Qa\), so that clock is either \(1\) or one of \(S,L\). At \(1\) the second secant with \(g\ne0\) forces \(\zeta=\gamma/4\). The replay checks that the three necessary \(D(1),\mathcal T(1),\zeta-\gamma/4\) have constant numerator gcd. At a harmonic label the second secant gives \(\zeta(X-2)+\gamma/4=0\), since \(X(X-1)Q/g=0\). The corresponding three quadratic norms (of \(D,\mathcal T,\zeta(X-2)+\gamma/4\), each on \(Q\)) have constant numerator gcd. Thus \(D\ne0\) at the late clocks. They also cannot overlap \(1,S,L\), because the marker there would give the corresponding old harmonic head instead. Their base heads may now safely be reconstructed by \(N/D\).
+
+For the old singleton rank at tenth, use **both** original head coefficients \(D_g,C_+\), not the coarse guard based only on \(D_g\). At 1 their common numerator gcd is constant. The two norms on \(Q\) have constant numerator gcd, so the head coefficients cannot vanish together at a harmonic old label. The two norms on \(\mathcal T\) have gcd dividing the numerator of the norm of \(D\) on \(\mathcal T\), which is now physically nonzero. Thus at each singleton at least one of the genuine equations forces the old padded head and driver. The old pair at 2 is full. In particular the factor cancellations for a true new tenth are legitimate even where the earlier one-pivot rank guard was zero.
+
+The true linear system for the two silent coefficients, obtained from the two late squares modulo \(\mathcal T\), has coefficient columns \(U,V\) and right side \(R\) as in the regular proof. If its determinant is zero, both right-side replacement determinants must be zero too. Their three numerators have common gcd dividing the product of the numerators of \(\mathcal T(1)\) and of the norm of \(Q\) on \(\mathcal T\). Those would be actual earlier-clock overlaps, already excluded. Thus the original silent parameter solve is nonsingular. All preceding rational operations use only the now-established nonzero inputs; these are coefficient identities specialized on true tableaux, not assumptions of genericity.
+
+## 2. A true degree drop of the tenth equation cannot survive
+
+The numerator of the \(X^2\) coefficient of \(B_{10}\) factors into an irreducible quartic and an irreducible degree-13 polynomial. The quartic divides the numerator of \(\pi\) and is physically forbidden. In the abstract degree-13 field, \(B_{10}\) is genuinely affine with unit linear coefficient. The replay uses exact characteristic-zero arithmetic in this field: it recovers the sole linear tenth root and evaluates both true divided squares, finding each nonzero. Every denominator consumed in that field is verified as a unit. Thus no actual tableau can use that degree drop (in any real embedding).
+
+In all remaining cases \(B_{10}\) is genuinely quadratic and the original two norm calculations of the regular proof can be specialized. Indeed their only operations were the old scalar divisions, the silent parameter solve, monic polynomial divisions, and the normalization by this genuine quadratic leader; every one is now earned. The coarse guard factors of the previous coarse guard are no longer used. The actual tenth must make both norms vanish, so the characteristic-zero numerator gcd from the regular proof forces \(tF_{126}(t)=0\). Here \(t\ne0\), and \(F_{126}\) is coprime to the original guard. The old exact F126 exclusion therefore applies and is contradictory. This proves the result for the entire true harmonic quadratic.
+
+    sha256sum -c SHA256SUMS
+    sha256sum -c JOIN_INPUTS.sha256
+    set -o pipefail
+    python -B replay.py | diff -u replay.expected.txt -

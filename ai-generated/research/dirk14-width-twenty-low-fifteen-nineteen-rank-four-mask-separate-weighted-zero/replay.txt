@@ -1,0 +1,10 @@
+dirk14-width-twenty-low-fifteen-nineteen-rank-four-mask-fourth-obstruction 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-finite-parameter-spectrum 6
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-radau-complete 5
+dirk14-width-twenty-low-fifteen-nineteen-seven-pair-mask-prefix 5
+Verified 4 direct mathematical endpoint manifests and all entries.
+3877: Gauss degeneration, 7 simple proper nodes; 840 fourth determinants; normalized product 4.
+6709: Gauss degeneration, 7 simple proper nodes; 840 fourth determinants; normalized product 5891.
+77569: Radau, 7 simple proper nodes; 840 fourth determinants; normalized product 44645.
+3203: Lobatto, 7 simple proper nodes; 840 fourth determinants; normalized product 2990.
+4253: Lobatto, 7 simple proper nodes; 840 fourth determinants; normalized product 3842.

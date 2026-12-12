@@ -1,0 +1,5 @@
+dirk14-width-twenty-low-fifteen-nineteen-seven-pair-mask-prefix 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-distinct-clock 4
+Verified 2 direct mathematical endpoint manifests and all entries.
+2141: 8 simple Gauss nodes and both v-normalizations; 1680 fourth determinants; normalized product 1354.
+3371: 8 simple Gauss nodes and both v-normalizations; 1680 fourth determinants; normalized product 1847.

@@ -1,0 +1,7 @@
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-parametric-chronology 5
+dirk14-width-twenty-low-fifteen-nineteen-five-clock-gauss-first-three-live 6
+dirk14-width-twenty-low-fifteen-nineteen-five-clock-gauss-complete 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-lobatto-one-exterior-complete 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-lobatto-two-exterior-complete 6
+Verified 5 direct mathematical endpoint manifests and all entries.
+6709: 7 simple Gauss nodes and a unit v-scale 3897; 420 regular variable masked completion roles.

@@ -1,0 +1,190 @@
+--- pinned-base
++++ with-gauss-variable-mask
+@@ -146,7 +146,7 @@
+             return f-sum(c*self.pivots[m] for m,c in f.items() if m in self.pivots)
+ 
+         def unit(self,extra):
+-            if not direct:return groebner([*self.gb,*extra],R,method="buchberger")==[R.one]
++            if not direct:return groebner([f for f in (*self.gb,*extra) if f],R,method="buchberger")==[R.one]
+             if not self.rem(R.one):return True
+             basis=[self.rem(f) for f in extra if f]
+             old_rank=-1
+@@ -203,49 +203,43 @@
+             ans.append((vals[1]-vals[0])*B-vals[0]*T)
+         return ans
+ 
++    def masks(h,clocks,Jp,v,F,G,T,B):
++        ans=[]
++        for sub in combinations(range(5),4):
++            vals=[]
++            for w in (0,1):
++                hh=h+[w]
++                vals.append(det([[hh[i]*(F*clocks[i]-G),hh[i]*clocks[i]*(F*clocks[i]-G),
++                                  v[clocks[i]],Jp[i]] for i in sub]))
++            ans.append((vals[1]-vals[0])*B-vals[0]*T)
++        return ans
++    def fifth_mask_diagonal(h,clocks,mat,v,F,G,Y,T,B):
++        ans=[]
++        for k in range(2):
++            vals=[]
++            for w in (0,1):
++                hh=h+[w]
++                rows=[[h[i],clocks[i]*h[i],clocks[i]**2*h[i],v[clocks[i]],-dot(mat[k][i],hh)]
++                      for i in range(4)]
++                vals.append(det(rows+[[F*F,F*G,G*G,0,-Y*(F if k==0 else G)]]))
++            ans.append((vals[1]-vals[0])*B-vals[0]*T)
++        return ans
++
++    def require(label,ok,role):
++        assert ok,(p,label,role)
++
+     leg=[(-1)**(7+j)*comb(7,j)*comb(7+j,j) for j in range(8)]
+-    hull=prod([[-1,1],dif(leg)])
++    hull=leg
+     roots=tuple(r for r in range(p) if val(hull,r)==0)
+-    assert len(roots)==7 and 0 not in roots and 1 in roots and hull[-1]%p
++    assert len(roots)==7 and 0 not in roots and 1 not in roots and hull[-1]%p
+     assert scale(hull,inv(hull[-1]))==prod([[-r,1] for r in roots])
+-    inside=tuple(r for r in roots if r!=1)
+-    v={r:r*inv(J([0]+prod([[-s,1] for s in roots if s!=r]),1))%p for r in roots}
+-
+-    early_count=early_fourth=early_fifth=0
+-    for a,t,u in permutations(inside,3):
+-        V=prod([[0,1],[-a,1],[-t,1],[-u,1]])
+-        l=[J([0]*k+V,t) for k in range(3)]
+-        assert l[0]
+-        phi=mul(V,[-l[1],l[0]])
+-        psi=mul(V,[-l[2],0,l[0]])
+-        assert J(phi,t)==J(psi,t)==0
+-        _,m=bases((a,t,u))
+-        early_count+=1
+-        for d in inside:
+-            if d in (a,t,u):continue
+-            U=lambda r:((u-r)*z*J(phi,a)+(r-a)*J(phi,u))*inv(u-a)
+-            W=lambda r:((u-r)*z*J(psi,a)+(r-a)*J(psi,u))*inv(u-a)
+-            F,G=val(phi,d),val(psi,d)
+-            A,B=J(phi,d),J(psi,d)
+-            N=(F*B-G*A)%p
+-            assert F and N
+-            cut=lambda r:F*W(r)-G*U(r)
+-            D=cut(d)
+-            X=A*W(d)-B*U(d)
+-            Y=(val(m[0],d)+z*val(m[2],d))*D+z*N
+-            Q=X*Y-(J(m[0],d)+z*J(m[2],d))*D*D
+-            assert degree(Q)==3 and univariate(Q,[z*D])
+-            for r in (0,a,t,u):
+-                assert univariate(Q,[cut(r)]),(p,(a,t,u,d),r,"early completion")
+-            early_fourth+=1
+-            for e in inside:
+-                if e in (a,t,u,d):continue
+-                clocks=(a,t,u,d,e)
+-                Jp=[J(prod([[0,1]]+[[-s,1] for s in clocks]),r) for r in clocks]
+-                _,_,M,Nm=fifth_marking([D,S.zero,z*D,z*N],clocks,Jp,mark_mats(clocks),v)
+-                assert univariate(Q,[M,Nm]),(p,clocks,"early")
+-                early_fifth+=1
+-    assert (early_count,early_fourth,early_fifth)==(120,360,720)
++    inside=roots
++    v={r:inv(J(prod([[-s,1] for s in roots if s!=r]),1))%p for r in roots}
++    J6=[(a+b)*inv(2)%p for a,b in zip(leg[1:],
++              [(-1)**(6+j)*comb(6,j)*comb(6+j,j) for j in range(1,7)]+[0])]
++    scales=[v[r]*inv(r*val(J6,r))%p for r in roots]
++    assert scales[0] and len(set(scales))==1
++
+ 
+     all_first=all_fourth=all_fifth=0
+     for first in combinations(inside,3):
+@@ -258,14 +252,6 @@
+             Lrow=[a*b%p for a,b in zip(chi,Frow)]
+             Irow=[a*b%p for a,b in zip(chi,Arow)]
+             Prow=[val(u,d) for u in m]; Jrow=[J(u,d) for u in m]
+-            pole=[a%p for a in cross(Frow,Lrow)]
+-            singular=[a%p for a in cross(Lrow,Irow)]
+-            assert any(pole) and all(singular)
+-            hp=-dot(pole,Prow)%p
+-            singular=[a*inv(singular[0])%p for a in singular]
+-            Fs,As=dot(singular,Frow),dot(singular,Arow)
+-            Qs=(As-z)*(dot(singular,Prow)+z)-dot(singular,Jrow)*Fs
+-            assert degree(Qs)==2
+             k=next(k for k,r in enumerate(Lrow) if r)
+             i,j=[r for r in range(3) if r!=k]
+ 
+@@ -287,29 +273,11 @@
+                 clocks=(*first,d,e)
+                 Jp=[J(prod([[0,1]]+[[-s,1] for s in clocks]),r) for r in clocks]
+                 mm=mark_mats(clocks)
+-                _,_,Mp,Np=fifth_marking(pole+[hp],clocks,Jp,mm,v)
+-                assert Mp%p or Np%p
+-                for r in (0,*first,d):
+-                    assert (Np-r*Mp)%p,(p,clocks,r,"pole")
+-                _,_,Ms,Ns=fifth_marking(singular+[z],clocks,Jp,mm,v)
+-                assert univariate(Qs,[Ms,Ns]),(p,clocks,"singular")
+-                for r in ((d,) if Fs%p else (0,*first,d)):
+-                    assert univariate(Qs,[Ns-r*Ms]),(p,clocks,r,"singular completion")
+-
+-                for r in (0,*first):
+-                    a=(Frow[i]-Frow[k]*Lrow[i]*inv(Lrow[k]))%p
+-                    b=(Frow[j]-Frow[k]*Lrow[j]*inv(Lrow[k]))%p
+-                    target=inv(r-d)-Frow[k]*inv(Lrow[k])
+-                    assert a or b
+-                    h=plane(S,z,(target-a*z)*inv(b)) if b else plane(S,target*inv(a),z)
+-                    F,H,_,Q=fourth(h)
+-                    assert F==inv(r-d) and degree(H)<=1 and degree(Q)<=2
+-                    T,B,M,N=fifth_marking(h+[H],clocks,Jp,mm,v)
+-                    assert univariate(Q,[N-r*M,*completion_minors(h+[H],clocks,Jp,v,r,T,B)]),(p,clocks,r,"fifth completion")
+-
+                 h=plane(R,x,y)
+                 F,H,Y,Q=fourth(h)
+                 T,B,M,N=fifth_marking(h+[H],clocks,Jp,mm,v)
++                mr=F*N-(d*F+1)*M
++
+                 fe,je=[val(u,e) for u in f],[J(u,e) for u in f]
+                 ce,jce=dot(h,[a*b for a,b in zip(chi,fe)]),dot(h,[a*b for a,b in zip(chi,je)])
+                 X,JX=dot(h,fe)-F*ce,dot(h,je)-F*jce
+@@ -317,36 +285,20 @@
+                 W=1-F*(e-d)
+                 E=eliminate(T,B,[JX*U-X*JU,JX-W*U-X*Y*(e-d),-W])
+                 assert degree(Q)<=3 and all(degree(q)<=12 for q in (M,N,E))
+-                space=Space([Q,M,N,E])
+-                assert space.unit([T]),(p,clocks,"nonunit T")
+-                for r in (0,*clocks):
+-                    assert space.unit(completion_minors(h+[H],clocks,Jp,v,r,T,B)),(p,clocks,r,"sixth completion")
+-
+-                last=next(r for r in inside if r not in clocks)
+-                long=clocks+(last,)
+-                h5=[space.rem(T*w) for w in h+[H]]+[space.rem(-B)]
+-                quads=[]
+-                for sub in combinations(range(5),4):
+-                    for s in mark_mats(long):
+-                        quads.append(qcoeff(h5,long,s,sub+(5,),v,space.rem)[::-1])
+-                results=[]
+-                for a,b in combinations(quads,2):
+-                    res=space.rem(det([a+[0],[0]+a,b+[0],[0]+b]))
+-                    if res and degree(res)==0:
+-                        results=[res]
+-                        break
+-                    if res and res not in results:
+-                        results.append(res)
+-                assert space.unit(results),(p,clocks,"sixth resultants")
++                delta=det([[zz,r*zz,r*r*zz,v[r]] for r,zz in zip(clocks,h+[H])])
++                P0=prod([[0,1]]+[[-r,1] for r in clocks])
++                T1,B1=scalar(h+[H],clocks,[J([0]+P0,r) for r in clocks],v)
++                R5=T*B1-T1*B
++                space_mask5=Space([Q,R5,mr,X*M+delta*E])
++                assert space_mask5.unit([*masks(h+[H],clocks,Jp,v,F,d*F+1,T,B),
++                    *fifth_mask_diagonal(h+[H],clocks,mm,v,F,d*F+1,Y,T,B)]),(p,clocks,"mask")
+                 all_fifth+=1
+-    assert (all_first,all_fourth,all_fifth)==(20,60,120)
+-    print(f"{p}: nonzero Lobatto nodes {','.join(map(str,roots))}.")
+-    print("Early-dead: 120 triples, 360 fourth cubics/1440 completion guards, 720 fifth roles.")
+-    print("All-live: 20 triples, 60 fourth roles, 120 pole/singular roles, "
+-          "480 fifth completion guards, 720 pre-sixth completion guards, 120 sixth roles.")
++
++    assert (all_first,all_fourth,all_fifth)==(35,140,420)
++    print(f"{p}: {len(roots)} simple Gauss nodes and a unit v-scale {scales[0]}; 420 regular variable masked completion roles.")
+ 
+ 
+ if __name__=="__main__":
+     assert sys.argv[1:] in ([],["direct"])
+-    for p in (3203,4253):
++    for p in (6709,):
+         verify(p,bool(sys.argv[1:]))

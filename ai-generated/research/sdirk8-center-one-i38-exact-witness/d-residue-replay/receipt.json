@@ -1,0 +1,381 @@
+{
+  "D": [
+    520,
+    196,
+    655
+  ],
+  "E": [
+    [
+      190,
+      638,
+      33
+    ],
+    [
+      43,
+      721,
+      551
+    ],
+    [
+      48,
+      287,
+      456
+    ]
+  ],
+  "G": [
+    [
+      0,
+      876,
+      0
+    ],
+    [
+      155,
+      54,
+      918
+    ],
+    [
+      185,
+      438,
+      730
+    ],
+    [
+      660,
+      844,
+      987
+    ],
+    [
+      383,
+      125,
+      785
+    ]
+  ],
+  "O": [
+    [
+      896,
+      107,
+      750
+    ],
+    [
+      172,
+      5,
+      139
+    ],
+    [
+      723,
+      459,
+      137
+    ]
+  ],
+  "Q": [
+    [
+      [
+        734,
+        837,
+        411
+      ],
+      [
+        491,
+        203,
+        215
+      ],
+      [
+        449,
+        873,
+        517
+      ]
+    ],
+    [
+      [
+        959,
+        36,
+        251
+      ],
+      [
+        577,
+        355,
+        278
+      ],
+      [
+        965,
+        848,
+        683
+      ]
+    ],
+    [
+      [
+        43,
+        729,
+        214
+      ]
+    ]
+  ],
+  "R": [
+    [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        734,
+        837,
+        411
+      ],
+      [
+        491,
+        203,
+        215
+      ],
+      [
+        449,
+        873,
+        517
+      ]
+    ],
+    [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        387,
+        940
+      ],
+      [
+        231,
+        293,
+        627
+      ],
+      [
+        49,
+        848,
+        222
+      ]
+    ],
+    [
+      [
+        208,
+        7,
+        676
+      ],
+      [
+        981,
+        604,
+        914
+      ],
+      [
+        580,
+        767,
+        48
+      ]
+    ],
+    [
+      [
+        869,
+        357,
+        542
+      ],
+      [
+        188,
+        932,
+        884
+      ],
+      [
+        591,
+        1000,
+        730
+      ]
+    ]
+  ],
+  "baseline": "2a8812f3013ee524399a2489af25c324bdb567ca",
+  "cubic_multiplier": [
+    760,
+    650
+  ],
+  "deck": [
+    [
+      [
+        0,
+        835,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        794,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        959,
+        36,
+        251
+      ],
+      [
+        734,
+        837,
+        411
+      ]
+    ],
+    [
+      [
+        716,
+        540,
+        672
+      ],
+      [
+        366,
+        785,
+        599
+      ]
+    ],
+    [
+      [
+        309,
+        298,
+        997
+      ],
+      [
+        74,
+        44,
+        492
+      ]
+    ],
+    [
+      [
+        691,
+        108,
+        197
+      ],
+      [
+        734,
+        837,
+        411
+      ]
+    ]
+  ],
+  "field": 1031,
+  "gate": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0
+    ]
+  ],
+  "generator_sha256": "e5dbcc6d979c8c31ba0a4d448319c297cd58b02612604277f92a16609c62d1eb",
+  "head": [
+    110,
+    185,
+    606
+  ],
+  "head_exponent": 4167,
+  "head_inverse": [
+    592,
+    1026,
+    608
+  ],
+  "lean_pins": {
+    "ExteriorMiddleScale": "164e9ff09d5e9dd2fa82f89c76cbd48472c5043bfd7e9e5dc3d1992b8276ebf0",
+    "ExteriorPencil": "1e314aece02ccdcaa8480bb784a5430d7fe290742ff17a61278fff0aa1715c85",
+    "Forward": "bf8a4f7ac10a7294a2e6f3ebb7b5d22ce7d4b2ac4cf3dacc33ca283f87064743",
+    "HistoricalClockSlots": "0a04542863e968990634f9b6ef84c55f36397f4e701c27c46376ac89860f0be6",
+    "HistoricalInternalMinorScale": "ca51472c3bfa6354a1198755454b5f1edbdfc864337c5e815230276a8930815f",
+    "HistoricalMomentTables": "0303b6972eb3a036c9a71a0de67df941563b67d51c45d98b44fb7a55bc17bcf8",
+    "HistoricalOrdinaryRows": "6da3899ced28714d85fb803856f7b87b6e73773243bbdd5a5acd97bfa9a66b3d",
+    "HistoricalWordTwoHead": "0aaa231c184a2c834f7d213305fbb2537480d900091701959560a8533ac2ae89",
+    "NormalizedColumns": "dc6ca2af1868e29ae2d0e3edc6926434f39c90315ae49eed0a3a207fd7b83830",
+    "Q0Factor": "e95abbc41e3f05854fdb911efea42de77dc48349b94f4903ca89883bbeb45283",
+    "VerticalCenter1A01ResiduePolynomial": "8fb3668e488eb2f578b40ed193fab2c9f864584811a12eb8dcf0a57a92c3ade3",
+    "VerticalCenter1I38FourthWordHead": "b3c6be683deb0eda7db2774e172caab211f8870cceffc4a8a9b2cfc43c8d30d9",
+    "VerticalCenter1I38GateJetUnique": "feb708da90c959f99b1a9dc00429e35192e2dd59135212835271010e7a794a4f",
+    "VerticalCenter1I38MonicGate": "a336245373a1183b98548c5696bbe77ee60fa87c6552523050963cf7cb3f2ef2",
+    "VerticalCenter1I38MonicScaleRead": "d484341f1bb6d824ee82442414410d8624625f64c55fb3e4966b468a8ad4f064",
+    "VerticalCenter1I38NormalizedBank": "00712f1c29787a5fe5b6f39802b6eda1974db3ba58402d8e524836cc29afe39e",
+    "VerticalCenter1I38RearR2Unit": "d4ee8a5e12d20ea5415263e6b048f809e8a0fa206b8596ab3618fb5fde84332a",
+    "VerticalCenter1I38ScaleUnit": "bc2ce2c99b24679d73cd99dc0e1f212c3d95aa685f49f6939e7d07325e031654",
+    "VerticalCenter1I38WordHeadFactor": "459a622739f8469589e5261659e31fa741784a10a0b41b9cc1f7baba20e6da39",
+    "VerticalCenter1RawQOrderTwo": "1176860d89b367d3c65b2f7392830676a13028aef8f96d5702aa631e5068adf5",
+    "VerticalCenter2RawGate": "929bf89d2962cbda6ae8ba999e40210aeda45ca34b1532cf36d6c03395ff60be",
+    "VerticalCenter2Suffix": "b4361ed6d6f3578065197e98d44c8b06a102112b33a10e695c79d4457922d3f9"
+  },
+  "lean_sha256": "3116750b82cfe10a67ee5638e7a8774834d444c096756a5e22aae087f5856383",
+  "limits": {
+    "digits_per_input": 18000,
+    "digits_total": 600000,
+    "lean_bytes": 32768,
+    "model_mul": 30000,
+    "power": 4167,
+    "receipt_bytes": 32768,
+    "scalar_bits": 22,
+    "width": 5
+  },
+  "monic_cubic": [
+    849,
+    677,
+    798,
+    1
+  ],
+  "opening": 559,
+  "operations": {
+    "digits": 237883,
+    "model_mul": 7216,
+    "scalar_bits": 21
+  },
+  "order_sha256": "1345a2bc2a2be2b0a22286083a36450e7ecce950f52e2067bc2106a260c92be5",
+  "prior_blueprint_sha256": "b3b48fda01842077156945cbc3f2652a699c62650b32530d091febf727f13831",
+  "prior_sha256": "c9b8821389d290e451c46a89d39d6fb435d03f9a0ce5df82d8e3ebfc056e1aba",
+  "scaled_head": [
+    569,
+    254,
+    754
+  ],
+  "scaled_head_inverse": [
+    350,
+    934,
+    248
+  ],
+  "scope": "oriented residue only: one literal gate window and signed leading head"
+}

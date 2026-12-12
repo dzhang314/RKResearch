@@ -1,0 +1,7 @@
+STATIC INVARIANTS ONLY. This selector has not run.
+- Four live parent manifests and their payloads; pinned exact resultant source.
+- Stop exact prefix before generic determinants; F=(126,36), M 4×3 of degree (131,33) per entry; reuse common integer normalization.
+- Rational part of t=0 actual maximal-minor gcd exactly {2,9,19,28,36,42,43,45}; other irreducibles and ranks unknown and reported.
+- h=7R²+4R+4 divides exact F(0,R) and all exact M(0,R) entries; monic reduced h is R²+14R+14 and irreducible.
+- F_r is a unit modulo h, verified by Bézout; no higher jet.
+- Report all four first-jet minor residues in h and any nonzero; neither the factor census nor this rank outcome is assumed.

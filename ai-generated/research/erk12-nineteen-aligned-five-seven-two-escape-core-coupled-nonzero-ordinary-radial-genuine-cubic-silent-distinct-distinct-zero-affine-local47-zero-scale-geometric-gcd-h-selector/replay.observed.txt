@@ -1,0 +1,6 @@
+affine t=0 geometric joint census: irreducible coefficients, multiplicity, rank, smooth, represented in exact entry gcd [((2, 1), 1, 0, True, True), ((4, 1), 1, 0, True, True), ((5, 1), 1, 0, True, True), ((11, 1), 1, 0, True, True), ((19, 1), 1, 0, True, True), ((28, 1), 1, 0, True, True), ((38, 1), 2, 0, False, True), ((45, 1), 13, 0, False, True), ((14, 14, 1), 1, 0, True, True), ((39, 31, 36, 1), 1, 0, True, True)]
+affine support counts: rational, extension 8 5
+specialized entry gcd factors [((2, 1), 1), ((4, 1), 1), ((5, 1), 1), ((11, 1), 1), ((19, 1), 1), ((28, 1), 1), ((38, 1), 1), ((45, 1), 12), ((14, 14, 1), 1), ((39, 31, 36, 1), 1)]
+specialized exact-axis entry-gcd factors [((2, 1), 1), ((4, 1), 1), ((5, 1), 1), ((11, 1), 1), ((19, 1), 1), ((28, 1), 1), ((38, 1), 1), ((45, 1), 12), ((14, 14, 1), 1), ((39, 31, 36, 1), 1)]
+one exact h-extension selector: F_r, implicit coefficient, first maximal minors (16, 42) (25, 28) [(), (), (), ()]
+h-extension first jet full column rank False

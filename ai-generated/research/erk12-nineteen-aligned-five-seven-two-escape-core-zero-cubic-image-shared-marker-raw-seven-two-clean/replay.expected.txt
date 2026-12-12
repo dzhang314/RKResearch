@@ -1,0 +1,4 @@
+actual clean-tenth rank determinant and W reconstruction: exact
+exact characteristic-zero inlet resultant t times cubic leader squared times degree seven
+5 fixed shared hosts: degree-drop cases excluded; all 35 reconstructed t,s residues fail clean10
+35 Cauchy two-by-two systems fix the final pair of early clean labels in the remaining raw10 branch

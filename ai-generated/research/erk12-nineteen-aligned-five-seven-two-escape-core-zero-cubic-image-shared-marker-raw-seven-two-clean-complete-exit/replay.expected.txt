@@ -1,0 +1,2 @@
+symmetric raw10 determinant, reconstructed V,W and clean11 affine-span identities: exact
+35 exceptional rank denominators verified; all distinct-raw quadratic projections coprime to the original marker

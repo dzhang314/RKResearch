@@ -1,0 +1,5 @@
+module
+
+import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveVerticalCenter0BoundaryAScalar
+
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.VerticalCenter0Euler.zero_boundary_first_polar_kernel_read

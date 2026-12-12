@@ -1,0 +1,7 @@
+dirk14-width-twenty-low-fifteen-nineteen-seven-zero-pool-all-pairs 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-four-ghost-prefix 4
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-four-ghost-clock-obstruction 4
+Verified 3 direct mathematical endpoint manifests and all entries.
+Exact low-clock primitive and two affine-ratio identities.
+Zero-tap cross product and both actual diagonal branches.
+Interposed tap cross product and quadratic discriminant.

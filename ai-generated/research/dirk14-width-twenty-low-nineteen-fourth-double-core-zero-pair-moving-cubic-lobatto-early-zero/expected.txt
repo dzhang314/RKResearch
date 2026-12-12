@@ -1,0 +1,19 @@
+p=107 modulus=Z^2-2 derivative_degree=6 unit_lead=yes distinct_roots=6 endpoint_distinct=yes
+derivative=1,-27,225,-825,1485,-1287,429
+0,1: 35,0
+0,2: 80,0
+0,3: 37,0
+0,4: 21,41
+0,5: 21,66
+1,2: 5,0
+1,3: 11,0
+1,4: 78,38
+1,5: 78,69
+2,3: 24,0
+2,4: 25,26
+2,5: 25,81
+3,4: 31,49
+3,5: 31,58
+4,5: 102,0
+endpoint_roles=15 dual_agreements=15 zero_roles=0
+survivors=

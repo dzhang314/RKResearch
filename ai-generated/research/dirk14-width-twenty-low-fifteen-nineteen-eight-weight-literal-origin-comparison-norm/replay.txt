@@ -1,0 +1,6 @@
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-parametric-chronology 5
+Verified 1 direct mathematical endpoint manifests and all entries.
+p=167 deg(Pi)=150 deg(Q)=120 factors=[5, 6, 28, 28, 53] Qlc=63 Q(-1)=75 sha256=ab0d6c59228ca1a3ec2e228ed3a4fb8d41b2c155b7ccd0e47cdb4c28167daad4
+p=179 deg(Pi)=150 deg(Q)=120 factors=[4, 116] Qlc=49 Q(-1)=171 sha256=502f91f6046afafa2de90e76874ee15b89d17f193ce53d1e9bd52b62a697956d
+p=19 t=14+4u, u^2-u+2=0: squarefree W, factor degrees=[1, 1, 2, 3], one vanishing role, Q'=(2, 10)
+Non-Lobatto comparison norm quotient is irreducible and squarefree over Q.

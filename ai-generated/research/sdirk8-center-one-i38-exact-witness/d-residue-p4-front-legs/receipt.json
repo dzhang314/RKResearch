@@ -1,0 +1,175 @@
+{
+  "caps": {
+    "bits": 22,
+    "front_slots": 24,
+    "model_mul": 170,
+    "output": 8192,
+    "weight_scalars": 3,
+    "width": 3
+  },
+  "counts": {
+    "digits": 0,
+    "model_mul": 99,
+    "scalar_bits": 20
+  },
+  "front_legs": [
+    [
+      [
+        [
+          622,
+          666,
+          683
+        ],
+        [
+          432,
+          236,
+          330
+        ],
+        [
+          546,
+          88,
+          354
+        ]
+      ],
+      [
+        [
+          0,
+          0,
+          659
+        ],
+        [
+          53,
+          88,
+          693
+        ],
+        [
+          680,
+          855,
+          643
+        ]
+      ],
+      [
+        [
+          0,
+          840,
+          0
+        ],
+        [
+          191,
+          306,
+          47
+        ],
+        [
+          361,
+          420,
+          700
+        ]
+      ],
+      [
+        [
+          166,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    ],
+    [
+      [
+        [
+          789,
+          218,
+          995
+        ],
+        [
+          431,
+          649,
+          412
+        ],
+        [
+          723,
+          419,
+          448
+        ]
+      ],
+      [
+        [
+          223,
+          55,
+          412
+        ],
+        [
+          40,
+          982,
+          119
+        ],
+        [
+          610,
+          444,
+          200
+        ]
+      ],
+      [
+        [
+          162,
+          499,
+          534
+        ],
+        [
+          110,
+          851,
+          809
+        ],
+        [
+          344,
+          837,
+          263
+        ]
+      ],
+      [
+        [
+          558,
+          302,
+          540
+        ],
+        [
+          171,
+          56,
+          877
+        ],
+        [
+          906,
+          703,
+          747
+        ]
+      ]
+    ]
+  ],
+  "lean_sha256": "55de72eb84ed334de5b8742ee10a72278e5672b2768695c95d0f8e5caef83d5c",
+  "order_sha256": "922a7fb5161da3b523efd596bfa8a833c32d1b4b5e375ca195ce6700c8287f72",
+  "pins": {
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveVerticalCenter1I38ResidueDeckP4Forms.lean": "37e19f98d77cf9245f4dee62e94433e56ec38e7bae56f2599868a13d549090de",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveVerticalCenter1I38ResidueDeckP4Model.lean": "ed9a61efdceda75dd9f81cde2792e38f1e6d1e6341ad27bd90e4ad0dd6fd0cfb",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveVerticalCenter1I38ResidueDeckPushData.lean": "5cfe51be1374d83429224ef6e1981d88e511e2187225e499b0b82b6f9058ef75",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveVerticalCenter1I38ResidueQShortScalars.lean": "6d86c2443bec18257373d52c95928de8f7a75568ab1c09abef13086748e5cf0c",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveVerticalCenter1I38ResidueReplayData.lean": "3116750b82cfe10a67ee5638e7a8774834d444c096756a5e22aae087f5856383",
+    "ai-generated/research/sdirk8-center-one-i38-exact-witness/d-residue-deck-push/receipt.json": "6794cd66cdba76163de1f0a7e19bfeed8e08615b41e7f84ad97b6963ba099cbe",
+    "ai-generated/research/sdirk8-center-one-i38-exact-witness/d-residue-replay/center-one-d-residue-replay.py": "e5dbcc6d979c8c31ba0a4d448319c297cd58b02612604277f92a16609c62d1eb",
+    "ai-generated/research/sdirk8-center-one-i38-exact-witness/d-residue-replay/receipt.json": "fa7e93e6de59bc8bd51f1d186446fcf7860046b0832db48e3ea7e1c0563d6c02"
+  },
+  "schema": 1,
+  "weights": [
+    263,
+    859,
+    166
+  ]
+}

@@ -1,0 +1,4 @@
+Active quadratic paired distinct receivers: exact cofactor and degree-831 square projections.
+Active quadratic paired distinct receivers: rank loss impossible and all physical canceled poles excluded.
+Active quadratic paired distinct receivers: both spurious regular fields excluded and the remaining degree-103 clock pair recovered.
+Active quadratic paired distinct receivers: both residual tenth clock roots fail the original square in both orders.

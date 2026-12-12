@@ -1,0 +1,16 @@
+exact LB quotient: (a*epsilon/E)*((4*r*beta-2*j)*X+2*j*r); B10*E is integral
+epsilon reduces to zero with unit pre-division pi numerator 11; reciprocal roots 0 and 1
+B10*E residues 42,28,38; monic irreducible quadratic Y^2+23Y+11
+actual tenth: scaled head denominator 16Y-22, V=16Y+3, W=3Y-3
+scaled pole donor: V/X^3=37, W/X^5=14; square row (43,6) with RHS 41
+actual pole+tenth square determinant -22; k=22Y+11, u=22-Y
+finite old clock reduces to 1; its integral head reduces to 1 or 10Y-10
+integral old calibration pivot 15; ell=(12,0,-17); true old moment coefficients [(2, 2), (16, -20), (18, -19)]
+three actual retained-tenth coefficients [-18*Y - 10, -7*Y - 9, 14*Y + 5]
+primitive deflation gives full quartic 19*Y + 22*x**4 + -19*x**3 + -3*Y - 4*x**2 + 6*Y + 6*x + 5 - 15*Y
+entire eleventh algebra: I norm and grade-seven feature norm 8 - 12*Y 13 - 9*Y
+true higher quadratic donor leaders [2, -20, -19]
+epsilon-scaled physical residual norm 0 7*Y + 11
+epsilon-scaled physical residual norm 1 23 - 11*Y
+epsilon-scaled physical residual norm 2 -13*Y - 7
+complete paid (32,17) exclusion in all residue extensions

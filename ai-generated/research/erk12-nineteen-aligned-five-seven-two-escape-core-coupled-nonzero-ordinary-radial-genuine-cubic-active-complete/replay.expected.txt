@@ -1,0 +1,5 @@
+generic harmonic cubic: exact scale degrees 216, 246, 369; only degree 89 remains off t=0 and the filled-root quartic
+degree 89 at (43,20): r=25, common late clock x=8, heads 34 and 20; original tenth quadratic contradicted in both harmonic orders
+true harmonic quadratic: degree 35/55/65 exact scale gcd only t³ and the quartic that fills label 2
+true r=2: exact deflations leave degrees 5/9/9, with constant gcd at (13,12)
+active genuine cubic X-divisible marker fully excluded in the scoped core

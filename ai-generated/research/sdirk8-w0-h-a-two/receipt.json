@@ -1,0 +1,86 @@
+{
+  "R_scale": "2*D^6",
+  "U_scale": "2*D",
+  "caps": {
+    "exact_divisions": 0,
+    "input_file_bytes": 32768,
+    "input_total_bytes": 163840,
+    "output_total_bytes": 24576,
+    "packed_bits": 60416,
+    "packed_products": 557,
+    "scalar_bits": 1012,
+    "scalar_products": 12790
+  },
+  "external_scale_multiplies": 0,
+  "generator_sha256": "f1e267895d0794870636f0a35171772adc51d03afd231dace7dad9f5f818ca87",
+  "input_pins": {
+    "ai-generated/lean/RKCert/ReviewedNative/IntegerChunkedBezout.lean": "8eba42b642704d515f6b86ce680dc8be232e40482f97e7e6e63bc62f27293b8f",
+    "ai-generated/lean/RKCert/ReviewedNative/IntegerPackedExprEquality.lean": "6e535e8654cdabea58bce606862db5b9eb944a9d2fcf93b5a6f99393d52212ed",
+    "ai-generated/lean/RKCert/ReviewedNative/IntegerPolyPacking.lean": "be5b6b5b11ceed0cadff4f6506e52704644f07d27be848d382577e5a010b3227",
+    "ai-generated/lean/RKCert/ReviewedNative/IntegerPolyRootReplay.lean": "d7a42435ce2da4685b0a57fb85fb6dc776922be63f57536478fd7353e0a16387",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticTimeCarry.lean": "a50037d4e997cef3768a8462764df1d4faf8c6f56631071cc480419ce9944649",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0C0ClockChecked.lean": "23389a2bfaa3c081ffbb439064fecb29c56ba34a3721ac2c8d37b86d024152d1",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0C0ClockData.lean": "8091ea6f7e0d2601af97333c02351e22184669e23039984965d8745690dc9615",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0C0MassChecked.lean": "2b0e3f34b2b80480c2b3db754d5347649357445d64dcda794166282da873ac5a",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0C0MassData.lean": "00c4f5f18b36f0c6c31186833e89a22a3846f52d4756e610e29272cfc6274820",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0C3ClockChecked.lean": "793f7bac529df82e6ae0c1184180d5533865a24b0e53f24b269202c0156cbeab",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0C3ClockData.lean": "200142355c7d781995a7493d79b4f2ed3241bad24ddfcae3b3bc5cba3ed0f5a9",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0C3MassChecked.lean": "4a55c43c20cb24ce627820660358b0cb4e9793613da62f0fb1d091929b8386c1",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0C3MassData.lean": "8480937b559b85b2a7a5318b6c0ec3aeb6ced6da6b9b995451df9d582a2e042a",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R0CrossAPilot.lean": "a33dcb8c5ff9e3f91c559ca86de7854f84c0f7ae19b7710b761455bc3a8a15e0",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R12HCrossOne.lean": "dc43fb2222ea8d476545eab6d012089a078f4a4864e67b4b7028a015ad72bb63",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R12HCrossOneChecked.lean": "4d9117070fd6c79d94457007eaae7450ccbe4a5e97b3b48d7cf4a7026a1ab7f5",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R12HCrossOneData.lean": "0c53ed02f8bd8da6924117926cfad6c3a6fb3e0f4a6b5aa84fe9aeb3d9dac188",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R12HCrossZeroChecked.lean": "f654e9b8bbecd82cc191684d006b5510291f72b978210134a3ab3d0dad48e2f7",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R12HCrossZeroData.lean": "978082e0accac0957406e34dfd950fbcf7988a2e7573b57d7b16753789ae2a3d",
+    "ai-generated/research/sdirk8-w0-c2b-native-coordinate/exact-w0-c2b.py": "dc165890327a49cb2fc066a845a5d0ad2cd421864207e4ec04cf95052e8bfab9",
+    "ai-generated/research/sdirk8-w0-c2b-native-coordinate/receipt.json": "9103a721cf8b5315138be0dd201179d783ae43ecd2270af63fe149c8cc4775f4",
+    "ai-generated/research/sdirk8-w0-h-a-one/ORDER.sha256": "8d31f75ee88ef70d2e227da43d37b0428f694e41b21994d5a82fcf4eef745f74",
+    "ai-generated/research/sdirk8-w0-h-a-one/exact-w0-h-a-one.py": "591980841dd16964009d4c4740de63d6de0dbd2a021d5c4a1e3d396e20c13235",
+    "ai-generated/research/sdirk8-w0-h-a-one/receipt.json": "5734ef7cc34e3a4463ddcc043345cf6c1f39a1b58a118f2e8825c3f9d9cfbdbf"
+  },
+  "input_total_bytes": 163725,
+  "lean_sha256": "53b99dc3ade4a01a9fc522bae82ffe0049a7c0d760cfcc9c8a85363bb8d76d15",
+  "observed": {
+    "exact_divisions": 0,
+    "packed_bits": 60338,
+    "packed_products": 557,
+    "scalar_bits": 950,
+    "scalar_products": 12790
+  },
+  "order_sha256": "49c63a428511ec05f49e3dc3d7e88dd5931b6a96e29d5337b0a215c8fa940a16",
+  "output_coefficient_bit_cap": 1006,
+  "prior_stock_check_shas": [
+    "f654e9b8bbecd82cc191684d006b5510291f72b978210134a3ab3d0dad48e2f7",
+    "4d9117070fd6c79d94457007eaae7450ccbe4a5e97b3b48d7cf4a7026a1ab7f5"
+  ],
+  "radical_limb": 2,
+  "radix_exponent": 1024,
+  "raw_radical_fold": [
+    [
+      2,
+      1
+    ],
+    [
+      4,
+      10
+    ],
+    [
+      6,
+      99
+    ]
+  ],
+  "scope": "H.a radical limb 2 only; no Lean, other limb, dot or target",
+  "selector": "h-a-two",
+  "signed_expression": "U.b*R.c - U.c*R.b",
+  "strict_bound_bits": 950,
+  "time_widths": [
+    28,
+    32,
+    28,
+    32,
+    59,
+    32,
+    27
+  ]
+}

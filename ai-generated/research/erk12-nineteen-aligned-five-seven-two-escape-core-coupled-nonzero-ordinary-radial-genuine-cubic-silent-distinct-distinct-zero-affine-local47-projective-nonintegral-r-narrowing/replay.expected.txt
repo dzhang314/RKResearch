@@ -1,0 +1,7 @@
+r-leader and two reciprocal top-coefficient t² checks: pass; finite t=30 gcd degrees [1, 1]
+projective (30,0) common-matrix maximal minors [4, 35, 4, 5]
+exact octic centre: F_w and w(t) coefficient (valuation,residue unit) data [(0, 26), (1, 10), (1, 15), (0, 27)]
+projective matrix jet 0 valuation 2 unit minor residues [14, 12, 14, 12]
+projective matrix jet 1 valuation 1 unit minor residues [46, 26, 46, 26]
+projective matrix jet 2 valuation 0 unit minor residues [16, 7, 16, 7]
+projective (0,0) at v(t)=1: gcd of maximal-minor residue jets x^6 + 10*x^5 + 26*x^4 + 16*x^3 + 20*x^2 + 29*x + 42 ; forced (t/47,47r)=(14,33) mod47

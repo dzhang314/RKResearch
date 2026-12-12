@@ -1,0 +1,38 @@
+# Exclude slope \(23\) with a zero-residue tenth and noncolliding eleventh
+
+**Theorem.** In the [paid real nineteen-stage slope-23 subchart](../erk12-nineteen-aligned-five-seven-two-escape-core-coupled-nonzero-ordinary-radial-genuine-cubic-silent-distinct-distinct-zero-affine-local47-singular-zero-two-slope-twenty-three-zero-tenth-eleventh/README.md), retain the genuine whole-middle zero-affine identity, exact \(H,I\) coprimality, and the original regular guards. If \(\bar X_{10}=0\), then \(\bar X_{11}\ne2\) is impossible. This excludes both alternatives for the twelfth, including its residue collision at 2, **after a noncolliding eleventh**. It neither treats an eleventh with residue 2 nor the tenth alternative \(\bar X_{10}=2\). The full slope and the unrestricted real interval **19–20** remain open. Written exact proof with arithmetic replay, not native Lean.
+
+Use the true lower data of the [paid eleventh](../erk12-nineteen-aligned-five-seven-two-escape-core-coupled-nonzero-ordinary-radial-genuine-cubic-silent-distinct-distinct-zero-affine-local47-singular-zero-two-slope-twenty-three-zero-tenth-eleventh/README.md). Its actual quartic \(U\) has a unit leader and denominator coprime in residue to the full quartic. The reduced quartic has a simple root 2 and complementary cubic \(25X^3+43X^2+29X+6\). Only the latter is used for the eleventh in this proof. This does not assume \(X-2\) is a factor of the characteristic-zero \(U\).
+
+## 1. Pay the actual grade-seven rank on the complementary cubic
+
+Use the [divided harmonic/literal frame](../erk12-nineteen-aligned-five-seven-two-escape-core-coupled-nonzero-ordinary-radial-genuine-cubic-silent-distinct-distinct-zero-affine-local47-singular-zero-two-slope-twenty-three-physical-tenth/README.md#1-keep-the-actual-literal-row-in-the-harmonic-interpolation) on both features and RHS. Thus keep the actual literal row, replace the two harmonic rows by the coefficient remainders modulo \(Q\) of their polynomial differences from that literal row divided by \(X-1\), and keep the old late quadratic frame. The divisions are exact at the actual earlier labels before taking residues. For the original grade-seven feature space use the [same exact replacement](../erk12-nineteen-aligned-five-seven-two-escape-core-coupled-nonzero-ordinary-radial-genuine-cubic-silent-distinct-distinct-zero-affine-local47-singular-zero-two-e2-slope-twenty-one-complete/README.md) of the \(\Psi\) column:
+\[
+  \widehat\Psi(X)=
+  \frac{\Psi(tX)/t^2+(3A/8)X^2(W+mV)}{t}
+  =\frac{\Psi(tX)/t^2-X^2 D_5(tX)/2}{t}.
+\]
+The first expression is an invertible change of the exact features and the second is an integral polynomial with reduction \(-10X^3/3\). Keep the actual tenth and eleventh feature rows here without differencing them against the filled pair.
+
+For clarity, write \(d_T\) for each original input \(T=X^6,X^3V,XW\) minus its actual initial five-input fit, and \(a_T\) for the ordinary advance of that fit minus its prescribed scalar primitive. Apply the same divided harmonic/literal transformation to \(a_T\), not just to the feature matrix. At the true tenth use its original unweighted old moments; their reductions are \((-2,30)\), since its receiver scale \(X_{10}-2\) is a unit. At the true eleventh use all unweighted old and tenth tap contributions, from the paid original Cramer rows with their true tenth rebate. The old and new RHS are thus those of the original advancement on actual rows.
+
+The grade-seven coefficient determinant has norm \(38\) in the entire complementary cubic. This proves the genuine actual grade-seven rank and the integrality of the fitted coefficients in the transformed feature basis. Apply the [exact Hermite zero-newest-tap argument](../erk12-nineteen-aligned-five-seven-two-escape-core-coupled-nonzero-ordinary-radial-genuine-cubic-silent-distinct-distinct-twelfth-hermite/README.md#2-integration-by-parts-determines-the-advance-of-a-second-test) with the paid degrees and exact coprimality of \(H,I\), the original marker and literal-origin premises, and the [true distinct new clocks](../erk12-nineteen-aligned-five-seven-two-escape-core-coupled-nonzero-ordinary-radial-genuine-cubic-silent-distinct-distinct-zero-affine-local47-singular-rebate-thirty-two-fourteen-disc/README.md#1-the-global-identity-forces-a-new-eleventh-and-twelfth). The newest tap from eleventh to twelfth is then exactly zero. Thus the true twelfth satisfies the original unlinked square \(U\), is integral, and satisfies the same original unlinked lower solve.
+
+## 2. A twelfth away from residue 2
+
+Since the actual roots are distinct, \(X_{12}\) satisfies the exact quotient of the actual monic \(U\) by \(X-X_{11}\), integral by synthetic division at its true integral root. Its reduction still has the simple factor \(X-2\). For \(\bar X_{12}\ne2\) test only the complementary reduced quadratic obtained by removing that factor **in residue**. This operation does not remove any factor from the actual polynomial. The original \(I\) is a unit on all these roots.
+
+Substitute the actual lower Cramer data including the original tenth tap and zero newest tap in each of the three actual grade-seven residuals and clear \(I\). Their multiplication norms, first through this residual quadratic and then through the entire complementary eleventh cubic, are \(35,30,30\). These units eliminate the noncolliding twelfth alternative over any extending residue field.
+
+## 3. A twelfth reducing to 2 requires an exact divided residual
+
+At residue \(2\), reducing the unscaled residual would give an automatic equality: the lower head and \(W\) reduce to the actual filled state \((k,-(k+4)/3)\), and the unweighted taps all reduce to zero. Thus a norm on the full *unscaled* residual cubic would not suffice. Instead let \(\eta=X_{12}-2\ne0\) in characteristic zero. The genuine filled row has head \(k\) and \(W_* = -(k+4)/3\). Its old square is exactly \(S(2,V)=(V+4)(V-k)\), so the actual \(V_{12}+4\) is a unit and its square gives the exact quotient \((V_{12}-k)/\eta\) by polynomial divided difference. The true marker pays \((W_{12}-W_*)/\eta\). The reductions of these two quotients are \(12,23\) at this slope.
+
+All three unweighted tap quotients by \(\eta\) are recovered from the true receiver-scaled lower Cramer equations at its unit denominator; they reduce to \(5,23,0\) in the two old moment directions and the actual tenth direction respectively. In particular the true tenth coefficient divided by \(\eta\) is integral; it is not deleted from the exact RHS because its final residue is zero.
+
+Subtract the **actual fitted identity** at the filled \(k\) row from the actual grade-seven equation at twelfth and divide by \(\eta\). Its \(a_T\) RHS at that filled row includes the actual advance of the earlier first-five input fit, not an assumed zero at a matching scalar clock. The extra residual donor contribution there is exactly zero because \(d_T\) vanishes at every earlier physical input row. The resulting reduced equation contains the directional derivative of \(a_T\) minus the fitted features' derivative in direction \((1,12,23)\), together with the normalized actual old and tenth contributions, including the true \(d_T(10)\) term. The replay checks the filled identity for each of the three unmodified input tests before taking this difference. The three divided residual norms on the full complementary eleventh cubic are \(31,26,26\), all units. Hence this colliding twelfth is impossible as well, without any claim that a colliding eleventh calibration has been addressed.
+
+    sha256sum -c SHA256SUMS
+    sha256sum -c JOIN_INPUTS.sha256
+    set -o pipefail
+    timeout 30s python -B replay.py | diff -u replay.expected.txt -

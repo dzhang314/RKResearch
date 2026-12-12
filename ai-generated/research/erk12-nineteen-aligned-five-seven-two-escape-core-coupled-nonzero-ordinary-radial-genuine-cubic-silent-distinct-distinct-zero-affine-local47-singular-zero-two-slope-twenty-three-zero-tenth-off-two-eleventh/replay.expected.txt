@@ -1,0 +1,9 @@
+off-2 actual eleventh residue algebra cubic 25*x**3 + 43*x**2 + 29*x + 6
+actual divided-harmonic grade-seven determinant norm 38
+noncolliding physical X12 residual degree/norm 0 1 35
+noncolliding physical X12 residual degree/norm 1 1 30
+noncolliding physical X12 residual degree/norm 2 1 30
+near-2 actual divided V,W and three unweighted tap rates 12 23 [5, 23, 0]
+near-2 physical divided X12 residual, value and norm 0 -12*Z**2 - 16*Z - 9 31
+near-2 physical divided X12 residual, value and norm 1 13*Z**2 - 14*Z - 2 26
+near-2 physical divided X12 residual, value and norm 2 13*Z**2 - 14*Z - 2 26

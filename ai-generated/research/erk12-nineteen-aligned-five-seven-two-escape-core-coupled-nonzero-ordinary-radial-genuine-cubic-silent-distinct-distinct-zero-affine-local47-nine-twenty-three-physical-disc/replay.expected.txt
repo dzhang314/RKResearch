@@ -1,0 +1,6 @@
+F leader and original B10 factorization: 18 (fmpz_mod(16, 47), [(x + 24, 1), (x + 38, 1)])
+genuine tenth 23 original subsystem (0, 1, 2) determinant 26 head/taps [8, 20, 20] square residual 31
+genuine tenth 9 original subsystem (0, 1, 2) determinant 46 head/taps [32, 39, 2] square residual 0
+tenth 9: original eleventh quartic and leader x^4 + 28*x^3 + 25*x^2 + 7*x + 40 22
+eleventh head norm, selected row solve norms, twelfth leader norm 23 [(4, 23), (5, 17), (9, 41), (5, 17), (9, 41), (5, 17), (9, 41)] 20
+original twelfth cleared-square norms [9, 3, 17]

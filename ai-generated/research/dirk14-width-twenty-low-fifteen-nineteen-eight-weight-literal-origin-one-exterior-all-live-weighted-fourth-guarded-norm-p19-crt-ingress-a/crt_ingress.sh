@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+set -euo pipefail
+here="$(cd "$(dirname "$0")" && pwd)"
+verifier="${RK_PIN_VERIFIER:-$here/../../tools/verify-inputs-v1.py}"
+python3 -B "$verifier" "$here"
+timeout -s KILL 30s python3 -B "$here/crt_ingress.py" "$@"

@@ -1,0 +1,45 @@
+{
+  "weighted_bank_sha256": "06f8352b07688ee27507f257d64ddd3b0ba7fcf47aace3d2d362ca1231436c68",
+  "simple_good_degree": 4788,
+  "retained_complement_degree": 1572,
+  "retained_complement_sha256": "96f618a087bf7da0a92b8cf24989e5556b76a205a48f090be4a405aff245bd49",
+  "equations": [
+    "r-root",
+    "u-root",
+    "quadratic-root",
+    "monic-role-quartic",
+    "monic-complement"
+  ],
+  "unit_tests": [
+    "S1",
+    "r",
+    "u",
+    "r-u",
+    "ab",
+    "pair discriminant",
+    "quadratic at r",
+    "quadratic at u",
+    "complementary cubic constant"
+  ],
+  "quartic_coefficient_sha256": [
+    "ab24fd89a13b153d7d000f54ed588ad2b925553c441d30eb8943d63fc1dd7a9d",
+    "037246637b782ea329b8e15fffc636e237bbc8d2f081c50a459eff5c55898361",
+    "17c3057273aa61a5ec86524aae386cb8e3c1d801fa2434685f8598d66a592414",
+    "cedcaad35ec8399a74114982825a8037cbfada19c87c17549301206f48adda91",
+    "080a9ed428559ef602668b4c00f114f1a11c3f6b02a435f0bdc154578e4d7f22"
+  ],
+  "complement_coefficient_sha256": [
+    "feb02e126eed406456a0c4d466c0bac49172e5cf6078ef778220833f47c6f228",
+    "4a10c6b9bf3b6bf2df3fe55486052bbfadfcc13dd612a43ead4b2c9f05b1842e",
+    "1964c7c188ca1eb77e5f3131e266a8cb2848cb7ecadadec05f9bdc7c20da24db",
+    "080a9ed428559ef602668b4c00f114f1a11c3f6b02a435f0bdc154578e4d7f22"
+  ],
+  "coordinate_sha256": [
+    "38d4eb5c8f887ca234c4c5b63785666bb878a8f7e21f8176e19e34b98db72e7e",
+    "e4e27266672ff61312609807999dd874a42521fb9577671be6e36dc60472febc",
+    "cf54f6b6baac475c048d116eabbb2340d9ade9bcdae27a3a670b547595e1cd41",
+    "18655dd405e066371a4913496ec81e6f0da87ee2875fc3ec10e6917e2fa8c860",
+    "6fa4ecee26e76371c29d912e0cc7eacaed71f903cdfc2597878b03551bf0158a"
+  ],
+  "phase_A_sha256": "109bcb4238d0540eb33ec2c2e71ae1fa05c6762816ff96ca2a15ad34161b406a"
+}

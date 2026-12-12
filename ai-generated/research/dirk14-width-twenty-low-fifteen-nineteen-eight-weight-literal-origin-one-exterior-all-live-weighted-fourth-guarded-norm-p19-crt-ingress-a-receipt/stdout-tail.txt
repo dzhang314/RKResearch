@@ -1,0 +1,2 @@
+All clock equalities and unit tests checked over the full simple-good modulus.
+Repeated-good and clock-bad complement retained. No M, F, K, rank or exclusion run.

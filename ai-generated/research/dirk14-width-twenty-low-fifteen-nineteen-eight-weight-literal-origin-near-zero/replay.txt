@@ -1,0 +1,6 @@
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-rational-reducibility 6
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-projective-seventeen 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-finite-parameter-spectrum 6
+Verified 3 direct mathematical endpoint manifests and all entries.
+Early-dead: 900 near-origin roles, 150 Frobenius orbits; per-position [360, 180, 0, 180, 180].
+All-live: 300 near-origin roles, 50 Frobenius orbits; per-position [180, 0, 0, 60, 60].

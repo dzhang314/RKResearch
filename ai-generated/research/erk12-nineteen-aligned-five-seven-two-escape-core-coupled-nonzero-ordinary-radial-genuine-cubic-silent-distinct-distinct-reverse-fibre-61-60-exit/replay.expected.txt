@@ -1,0 +1,5 @@
+degree-36 t=60 mod61 fibre: seven simple factors 1,1,1,2,2,7,22; only the linear r=33 component passes the unordered pair gate
+r=33: zero-affine rank gate fails; only unordered (sum,product)=(38,39) and normalized match -1, with a unit full-degree cubic match minor
+true tail quartic x^4+10x^3+24x^2+56x+16: old labels, reflected factors, and terminal q, head and marker denominators checked
+cleared actual reverse square contradicts the surviving reflected-zero residue without dividing by the reduced ratio denominator
+complete conditional regular t=60 mod61 exclusion; other congruences and unrestricted real stage interval unchanged

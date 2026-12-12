@@ -1,0 +1,3 @@
+exact endpoint and fixed-interior Cauchy residues
+exact matched inlet and final original-row bridge
+exact normalized quadratic for the two nonorigin active living clocks

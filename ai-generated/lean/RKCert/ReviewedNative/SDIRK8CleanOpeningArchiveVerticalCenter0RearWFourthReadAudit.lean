@@ -1,0 +1,4 @@
+module
+public import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveVerticalCenter0RearWFourthRead
+
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.VerticalCenter0Euler.center_zero_rear_projected_four_nil

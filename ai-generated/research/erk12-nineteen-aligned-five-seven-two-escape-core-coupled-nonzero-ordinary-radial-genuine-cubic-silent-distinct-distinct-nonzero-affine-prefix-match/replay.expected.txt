@@ -1,0 +1,3 @@
+rank-four old-prefix match quartics verified at residues 23/22/6, 29/4/23 and 47/35/16
+fixing the remaining p29 unordered pair yields rank three and constant match gcd, without a first-ten grade-eight fit
+rank-two and rank-three compressed cyclic projection checks passed; no reverse-ratio or unrestricted claim

@@ -1,0 +1,2 @@
+exact ordinary scale degree 75 after all singular and forbidden factors
+split prime 1697 : full r and t fibers; 300 original orientation/root hulls excluded

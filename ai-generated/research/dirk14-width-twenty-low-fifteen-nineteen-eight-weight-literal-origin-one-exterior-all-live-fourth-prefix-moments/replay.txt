@@ -1,0 +1,11 @@
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-one-exterior-all-live-fourth-prefix-normal 4
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-one-exterior-dead-third-stage-seven-closed 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-comparison-norm 5
+Verified 3 direct mathematical endpoint manifests and all entries.
+p=107, degree 100 leader 6; all 107 evaluations; coefficient sha256=d7f9bc98f78bc3c49b9bdb9162734f9c73341f70a4e2aaf24be8ebaf741fe831
+degree 1 exponent 3, modulus sha256=03ebfc2d40db30128bccfcea3aa3e32abd00335d2054f06631f31fe711a3be58: W degrees [1, 1, 1, 1, 1, 2], roles 140, one K zero, no E zero
+degree 2 exponent 1, modulus sha256=677cf119fe256c41c55e7adbd02eb6efff7d711545cdf2086b2ab20029d9e362: W degrees [1, 1, 1, 1, 3], roles 8, one K zero, no E zero
+degree 10 exponent 1, modulus sha256=6483ae27d916b8bfa53d7736039d5b3cfba01271fcbb536d6ecc909348b693b3: W degrees [1, 1, 1, 2, 2], roles 12, one K zero, no E zero
+degree 19 exponent 1, modulus sha256=f6a9645331258be578233753e9e332a22245d67aa77299ad273418d87e79c152: W degrees [1, 1, 2, 3], roles 4, one K zero, no E zero
+degree 66 exponent 1, modulus sha256=5c223cb21f95d98ca851c2206112e45ddbe03031b719b2ff8795e6a19c8d8c8a: W degrees [1, 1, 1, 2, 2], roles 12, one K zero, no E zero
+The proper-role scalar moments cannot both vanish.

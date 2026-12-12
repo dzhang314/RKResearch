@@ -1,0 +1,20 @@
+clean-first affine elimination: rho*x^2=(x-2)^2
+true raw marker quadratic coefficient verified by exact harmonic division
+exact t projection degree 55; remaining field degrees 4,5,14,23
+exact inlet saturation 5 [('x-1', 1)]
+exact inlet saturation 14 [('delta', 1)]
+exact inlet saturation 4 [('x-2', 1)]
+good place 37: t=12 x=20 rho=33 B=31; harmonic labels 8,12
+harmonic assignment 8 12 both exact stage-ten statuses [('raw', 1, 1, 0, '25*x + 32', 'x + 30'), ('clean', 4, 4, 0, '35*x^4 + 18*x^3 + 20*x^2 + 9*x + 7', '30*x^4 + 20*x^3 + 35*x^2 + 20*x + 19')]
+harmonic assignment 12 8 both exact stage-ten statuses [('raw', 1, 1, 0, '25*x + 32', 'x + 30'), ('clean', 4, 4, 0, '35*x^4 + 18*x^3 + 20*x^2 + 9*x + 7', '30*x^4 + 20*x^3 + 35*x^2 + 20*x + 19')]
+raw-first affine elimination leaves the two stated clock factors
+raw projected degrees 0 [295, 215, 475] verified all irreducible factors
+raw exact saturated field 9 -7 ['x-2', 'delta']
+raw exact saturated field 36 648 ['clean head']
+raw exact saturated field 9 -3 ['clean head']
+raw quartic 0 rho zero multiplicity 3
+raw projected degrees 1 [478, 588, 798] verified all irreducible factors
+raw quartic 1 rho zero multiplicity 6
+raw good place 19: t=2 rho=13 x=4 B=14; harmonic labels 10,17
+raw-first harmonic assignment 10 17 both exact stage-ten statuses [('raw', 1, 1, 0, '5*x + 8', '13*x + 11'), ('clean', 4, 4, 0, '14*x^4 + 18*x^3 + 4*x^2 + 12*x + 7', '15*x^4 + 5*x^3 + 10*x^2 + 12*x + 3')]
+raw-first harmonic assignment 17 10 both exact stage-ten statuses [('raw', 1, 1, 0, '5*x + 8', '13*x + 11'), ('clean', 4, 4, 0, '14*x^4 + 18*x^3 + 4*x^2 + 12*x + 7', '15*x^4 + 5*x^3 + 10*x^2 + 12*x + 3')]

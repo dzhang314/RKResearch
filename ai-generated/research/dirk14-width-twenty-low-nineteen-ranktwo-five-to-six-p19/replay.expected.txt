@@ -1,0 +1,3 @@
+parameter t=14+4u, u^2-u+2=0; relative degrees 1,1,2,3; absolute degree 12
+roles=105; coefficient and symmetric primitive values agree
+zero roles: []

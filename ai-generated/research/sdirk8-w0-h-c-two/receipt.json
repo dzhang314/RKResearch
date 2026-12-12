@@ -1,0 +1,96 @@
+{
+  "R_scale": "2*D^6",
+  "U_scale": "2*D",
+  "caps": {
+    "exact_divisions": 0,
+    "input_file_bytes": 32768,
+    "input_total_bytes": 196608,
+    "output_total_bytes": 24576,
+    "packed_bits": 61440,
+    "packed_products": 562,
+    "scalar_bits": 1013,
+    "scalar_products": 13018
+  },
+  "external_scale_multiplies": 0,
+  "generator_sha256": "8d66b6f7772408fb12ee912001312550db662b4b7b0ec9f72a04c0b5dd7c595f",
+  "input_coefficient_bits": [
+    258,
+    735,
+    259,
+    735
+  ],
+  "input_pins": {
+    "ai-generated/lean/RKCert/ReviewedNative/IntegerPackedExprEquality.lean": "6e535e8654cdabea58bce606862db5b9eb944a9d2fcf93b5a6f99393d52212ed",
+    "ai-generated/lean/RKCert/ReviewedNative/IntegerPolyPacking.lean": "be5b6b5b11ceed0cadff4f6506e52704644f07d27be848d382577e5a010b3227",
+    "ai-generated/lean/RKCert/ReviewedNative/IntegerPolyRootReplay.lean": "d7a42435ce2da4685b0a57fb85fb6dc776922be63f57536478fd7353e0a16387",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticTimeCarry.lean": "a50037d4e997cef3768a8462764df1d4faf8c6f56631071cc480419ce9944649",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0C0MassChecked.lean": "2b0e3f34b2b80480c2b3db754d5347649357445d64dcda794166282da873ac5a",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0C0MassData.lean": "00c4f5f18b36f0c6c31186833e89a22a3846f52d4756e610e29272cfc6274820",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0C0StrictChecked.lean": "fbd190cd977bf05e556d040189ffd64df55d3dfe52c8debd52eee0a281a43e73",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0C0StrictData.lean": "1d762c2c30a95617de2441a6ee67b29d144f8b18bd50ead3a68f0dbf1e215cd9",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0C1Support.lean": "81bf417011436e25a871240a3234c534c35eabb94003559d8bc79de90b56b87c",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0C3MassChecked.lean": "4a55c43c20cb24ce627820660358b0cb4e9793613da62f0fb1d091929b8386c1",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0C3MassData.lean": "8480937b559b85b2a7a5318b6c0ec3aeb6ced6da6b9b995451df9d582a2e042a",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0C3StrictChecked.lean": "2bd4219c7c3f756aa7bdfc25d88d25d7e1eb23895a067901eb7b5d8da6a79f9c",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0C3StrictData.lean": "45858a108c53bba9cd0b6e2e7718cdd5b201477c499df6493372dfdd921f6621",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R0CrossAPilot.lean": "a33dcb8c5ff9e3f91c559ca86de7854f84c0f7ae19b7710b761455bc3a8a15e0",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R12HBCrossActual.lean": "a0e236bdd199d5c651c5e9cc7b908f76394954b45df0564a2110fefb173d2cf2",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R12HCCrossOne.lean": "3c6879d81ab7b935607b105e2dfc5ad90155ae8ef2ec207466beb17338a94834",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R12HCCrossOneChecked.lean": "3a3027749ebd52aed4573eb5ac4d8b0c09f1418820a65c7f1803db13db303a4d",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R12HCCrossOneData.lean": "656167d600e54112ca1289d7647bd165fc0a2dff07e7ffd64827e7bc463437c2",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R12HCCrossZeroChecked.lean": "b36bf406ed090ce68dc047cba44a3921b4d66581e52d4b1f2e8ef9b49ff59cf4",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R12HCCrossZeroData.lean": "b030f057c8e98c1465d46b1b28339f73731e42dba84534b945862c2b8f14f98c",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R12HCrossOne.lean": "dc43fb2222ea8d476545eab6d012089a078f4a4864e67b4b7028a015ad72bb63",
+    "ai-generated/research/sdirk8-w0-c2b-native-coordinate/exact-w0-c2b.py": "dc165890327a49cb2fc066a845a5d0ad2cd421864207e4ec04cf95052e8bfab9",
+    "ai-generated/research/sdirk8-w0-c2b-native-coordinate/receipt.json": "9103a721cf8b5315138be0dd201179d783ae43ecd2270af63fe149c8cc4775f4",
+    "ai-generated/research/sdirk8-w0-h-a-one/exact-w0-h-a-one.py": "591980841dd16964009d4c4740de63d6de0dbd2a021d5c4a1e3d396e20c13235",
+    "ai-generated/research/sdirk8-w0-h-a-one/receipt.json": "5734ef7cc34e3a4463ddcc043345cf6c1f39a1b58a118f2e8825c3f9d9cfbdbf",
+    "ai-generated/research/sdirk8-w0-h-c-one/ORDER.sha256": "1e122743748d5be1a101f8fd4b6c3d8ce373f14c7d50041b75d56eb8ee5927c6",
+    "ai-generated/research/sdirk8-w0-h-c-one/exact-w0-h-c-one.py": "5b6464fc34cb7159fbda23b4287949132ae2c85650e31a426ff575a3620e9984",
+    "ai-generated/research/sdirk8-w0-h-c-one/receipt.json": "541a757e4e3f507ada8fb61264404aee68faf2913fc94978780645a86c16980a"
+  },
+  "input_total_bytes": 194055,
+  "lean_sha256": "0d8a9471dc70cea747de140b388efa791f6416364f56c0753e2476fe9fdc61e6",
+  "observed": {
+    "exact_divisions": 0,
+    "packed_bits": 61362,
+    "packed_products": 562,
+    "scalar_bits": 950,
+    "scalar_products": 13018
+  },
+  "order_sha256": "d2b26063e93b4656d60c28844a04c9cdb366da6c946fc0a5c721eb0ded561a51",
+  "output_coefficient_bit_cap": 1007,
+  "prior_stock_check_shas": [
+    "b36bf406ed090ce68dc047cba44a3921b4d66581e52d4b1f2e8ef9b49ff59cf4",
+    "3a3027749ebd52aed4573eb5ac4d8b0c09f1418820a65c7f1803db13db303a4d"
+  ],
+  "radical_limb": 2,
+  "radix_exponent": 1024,
+  "raw_radical_fold": [
+    [
+      2,
+      1
+    ],
+    [
+      4,
+      10
+    ],
+    [
+      6,
+      99
+    ]
+  ],
+  "scope": "H.c radical limb 2 only, no Lean, other cross, dot or target",
+  "selector": "h-c-two",
+  "signed_expression": "U.a*R.b - U.b*R.a",
+  "strict_bound_bits": 950,
+  "time_widths": [
+    29,
+    32,
+    28,
+    32,
+    60,
+    32,
+    28
+  ]
+}

@@ -1,0 +1,3 @@
+Harmonic square identity and both original-row secant projections: exact.
+Multiplicity 1 at a with one nonfixed root: five checked places, singular and degree-(15,16) regular gates passed.
+Multiplicity 2 at a with one nonfixed root: five checked places, singular and degree-(15,16) regular gates passed.

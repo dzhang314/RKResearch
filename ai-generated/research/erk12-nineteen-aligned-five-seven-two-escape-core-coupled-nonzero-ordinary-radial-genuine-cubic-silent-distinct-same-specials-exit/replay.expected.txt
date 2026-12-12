@@ -1,0 +1,3 @@
+true harmonic quadratic: degree 28 at (31,27), common x=6 and old pair {12,20}; 16 twelfth cases, simple old-root exclusions 16
+true harmonic cubic r=2: quartic at (157,138), 5 late clocks and 80 twelfth cases, simple old-root exclusions 80
+silent distinct sixth/seventh and same eighth/ninth: degree-two harmonic and r=2 leaves excluded; cubic r!=2 remains

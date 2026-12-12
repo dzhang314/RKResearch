@@ -1,0 +1,7 @@
+dirk14-width-twenty-low-fifteen-nineteen-rank-four-mask-fourth-obstruction 5
+Verified 1 direct mathematical endpoint manifests and all entries.
+Radau-nine factor degrees: 41 (8), 43 (1,2,5), 53 (1,7).
+241: Radau, 4 simple linear roots; 24 fourth determinants; normalized product 36.
+431: Radau, 4 simple linear roots; 24 fourth determinants; normalized product 403.
+1033: Lobatto, 8 simple linear roots; 1680 fourth determinants; normalized product 970.
+1249: Lobatto, 8 simple linear roots; 1680 fourth determinants; normalized product 1217.

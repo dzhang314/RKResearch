@@ -1,0 +1,4 @@
+symbolic: exact old-status, origin and repeated-S identities
+20 fixed-label pairs: bidegree-(14,12), total degree 24 first-stage bounds and exact old-projection guards
+60 degree-80 projected resultants, deflated to 68; 20 degree-12 residue gcds
+240 nonold residue triples; all 1440 replayed original clean-tenth rank tests pass

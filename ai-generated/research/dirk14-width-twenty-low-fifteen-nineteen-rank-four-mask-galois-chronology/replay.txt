@@ -1,0 +1,4 @@
+dirk14-width-twenty-low-fifteen-nineteen-rank-four-mask-fourth-obstruction 5
+dirk14-width-twenty-low-fifteen-nineteen-nine-distinct-radau-lobatto-complete 5
+Verified 2 direct mathematical endpoint manifests and all entries.
+Eight-weight group witness 2 L8 + L7: 17 (1,7), 47 (8), 89 (1,2,5).

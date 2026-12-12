@@ -1,0 +1,60 @@
+--- pinned-base
++++ with-gauss-variable-mask
+@@ -18,7 +18,7 @@
+  n=q.degree()
+  if n==0:return True
+  q=q/q[n]
+- p,m=17,6
++ p,m=19,4
+  powers=[F.gen()**i for i in range(m)]
+  X=R([0,1]);rows=[]
+  for f in fs:
+@@ -194,7 +194,24 @@
+   if scalar(phys(sing,zero))==0:return False
+  else:
+   sg=(dot(sing,j)-z)*(dot(sing,p)+z)-dot(sing,jp0)*dot(sing,f)
+-  if not affine_unit(F,R,[sg,scalar(phys(sing,z))]):return False
++  if not affine_unit(F,R,[sg,scalar(phys(sing,z))]):
++   fs=dot(sing,f)
++   if fs==0:
++    if scalar(phys(sing,dot(sing,j)))==0:return False
++   else:
++    if not small0:return False
++    gg=sg.gcd(R(scalar(phys(sing,z))))
++    for fac,_ in gg.factor()[1]:
++     if fac.degree()!=1:return False
++     H=-fac[0]/fac[1]
++     Y=(dot(sing,p)+H)/fs
++     Xi=dot(sing,[(r-d)*q(e) for r,q in zip(first,ff)])
++     Ji=dot(sing,[(r-d)*J(q,e) for r,q in zip(first,ff)])
++     M=dot(sing,[q(e) for q in mm])-Y*dot(sing,[q(e) for q in ff])
++     JM=dot(sing,[J(q,e) for q in mm])-Y*dot(sing,[J(q,e) for q in ff])
++     for c in (False,True):
++      es=rules(phys(sing,H),Xi,Ji,M,JM,e-d,Y,one,d,Y,c)
++      if not any(q!=0 for q in es):return False
+  k=next(k for k in range(3) if l[k]!=0)
+  i,jj=[q for q in range(3) if q!=k]
+  def head(x,y,target):
+@@ -227,7 +244,7 @@
+  for c in (False,True):
+   test=[Q4,*rules(phys(h,H),Xi,Ji,M,JM,W,Y*(e-d),F0,d*F0+1,Y,c)]
+   if small0 and k!=0:return False
+-  good=unit_direct(F,test,origin_only=small0) if FIFTH_DIRECT else unit_fibres(F,17,6,test,origin_only=small0)
++  good=unit_direct(F,test,origin_only=small0) if FIFTH_DIRECT else unit_fibres(F,19,4,test,origin_only=small0)
+   if not good:return False
+  return (not small0) or pure_first(F,rs,v)
+ 
+@@ -259,11 +276,11 @@
+  return all(projective_unit(F,R,lambda x,y:tests(x,y,comp)) for comp in (False,True))
+ 
+ def run_near_zero():
+- F,m,zs=roots_at(17,6);assert m==6
++ F,m,zs=roots_at(19,12);assert m==4
+  zs=[(F(0),F(7)),*zs]
+  for early in (True,False):
+   counts=[0]*5;orbits=[0]*5
+-  for ids,k in reps(F,17,zs,early):
++  for ids,k in reps(F,19,zs,early):
+    if 0 not in ids:continue
+    rs,v=zip(*(zs[i] for i in ids))
+    if early:ok,place=early_zero(F,rs,v)

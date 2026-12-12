@@ -1,0 +1,7 @@
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-projective-nineteen-complete 10
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-projective-seventeen 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-rational-reducibility 6
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-finite-parameter-spectrum 6
+Verified 4 direct mathematical endpoint manifests and all entries.
+Quadratic residues: 171 Frobenius orbits, 170 square-free hulls and one double-root hull.
+Full early-dead and all-live branch witnesses: 342.

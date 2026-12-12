@@ -1,0 +1,41 @@
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-rational-reducibility 6
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-projective-seventeen 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-finite-parameter-spectrum 6
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-far-fourth 6
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-far-fifth 7
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-near-zero 6
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-projective-infinity-complete 6
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-nearby-lobatto-nineteen 6
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-exact-lobatto 5
+Verified 9 direct mathematical endpoint manifests and all entries.
+Ordinary residues at nineteen, with repaired guards:
+0 3 7 (420, 1260, 0) (140, 420, 0)
+1 12 7 (106, 1260, 0) (38, 420, 0)
+2 3 7 (420, 1260, 0) (140, 420, 0)
+3 7 7 (180, 1260, 0) (60, 420, 0)
+4 6 7 (210, 1260, 0) (70, 420, 0)
+5 12 7 (106, 1260, 0) (38, 420, 0)
+6 6 7 (230, 1260, 0) (88, 420, 0)
+7 12 7 (106, 1260, 0) (38, 420, 0)
+8 3 7 (420, 1260, 0) (140, 420, 0)
+9 5 7 (252, 1260, 0) (84, 420, 0)
+10 5 7 (252, 1260, 0) (84, 420, 0)
+11 12 7 (106, 1260, 0) (38, 420, 0)
+12 4 6 (90, 360, 0) (30, 120, 0)
+13 6 7 (210, 1260, 0) (70, 420, 0)
+14 6 7 (230, 1260, 0) (88, 420, 0)
+15 6 7 (210, 1260, 0) (70, 420, 0)
+16 6 7 (210, 1260, 0) (70, 420, 0)
+17 3 7 (420, 1260, 0) (140, 420, 0)
+19 5 6 (72, 360, 0) (24, 120, 0)
+Zero lift at nineteen:
+Early-dead: 900 near-origin roles, 228 Frobenius orbits; per-position [360, 180, 0, 180, 180].
+All-live: 300 near-origin roles, 78 Frobenius orbits; per-position [180, 0, 0, 60, 60].
+Nonintegral proper root at nineteen:
+Dead far head: 180 first-three far roles in 36 Frobenius orbits.
+Far head live with one other head dead: 360 first-three far roles in 72 Frobenius orbits.
+All-live: 180 first-three far roles in 36 Frobenius orbits.
+Early-dead: 180 far-fourth roles in 36 Frobenius orbits.
+All-live: 60 far-fourth roles in 12 Frobenius orbits.
+Early-dead: 180 far-fifth roles in 36 Frobenius orbits.
+All-live: 60 far-fifth roles in 12 Frobenius orbits.

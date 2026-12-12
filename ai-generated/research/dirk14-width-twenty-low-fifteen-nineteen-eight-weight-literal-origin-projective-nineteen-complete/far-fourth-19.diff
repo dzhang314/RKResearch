@@ -1,0 +1,33 @@
+--- pinned-base
++++ with-gauss-variable-mask
+@@ -17,7 +17,7 @@
+  n=q.degree()
+  if n==0:return True
+  q=q/q[n]
+- p,m=17,4
++ p,m=19,5
+  powers=[F.gen()**i for i in range(m)]
+  X=R([0,1]);rows=[]
+  for f in fs:
+@@ -159,7 +159,7 @@
+  Ji=dot(h,[(r*J(f,e)) for r,f in zip(rr,ff)])-G*dot(h,[J(f,e) for f in ff])
+  M=dot(h,[m(e) for m in mm])-P*dot(h,[f(e) for f in ff])
+  JM=dot(h,[J(m,e) for m in mm])-P*dot(h,[J(f,e) for f in ff])
+- return tuple(unit(F,17,4,[q4,*rules(h+[zero],Xi,Ji,M,JM,e-G,P,one,G,P,c)]) for c in (False,True))
++ return tuple(unit(F,19,5,[q4,*rules(h+[zero],Xi,Ji,M,JM,e-G,P,one,G,P,c)]) for c in (False,True))
+ 
+ def singular_far4(F,zs):
+  R=fq_default_poly_ctx(F);X=R([0,1]);one,zero=F(1),F(0)
+@@ -266,10 +266,10 @@
+ 
+ 
+ def main():
+- F,m,zs=roots_at(17,17);assert m==4
++ F,m,zs=roots_at(19,19);assert m==5
+  for early in (True,False):
+   n,reps=0,0
+-  for ids,mult in four_role_orbits(17,[r for r,_ in zs],early):
++  for ids,mult in four_role_orbits(19,[r for r,_ in zs],early):
+    data=[zs[i] for i in ids]
+    if early:
+     rs,v=zip(*data)

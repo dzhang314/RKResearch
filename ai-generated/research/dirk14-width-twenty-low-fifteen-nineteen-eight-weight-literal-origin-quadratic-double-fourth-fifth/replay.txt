@@ -1,0 +1,9 @@
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-projective-nineteen-complete 10
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-projective-seventeen 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-rational-reducibility 6
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-finite-parameter-spectrum 6
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-quadratic-transitive 5
+Verified 5 direct mathematical endpoint manifests and all entries.
+Coalescing fourth and fifth roles: 60 oriented early-dead cubic/quadratic checks.
+Three-live roles: 10 regular planes, 20 singular points, and 10 fourth-pole points.
+Completed/noncompleted phases and all possible fifth derivative-head valuations excluded.

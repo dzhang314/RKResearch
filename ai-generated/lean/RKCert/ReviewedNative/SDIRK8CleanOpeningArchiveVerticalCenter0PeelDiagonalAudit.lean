@@ -1,0 +1,9 @@
+module
+
+import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveVerticalCenter0FourthPeel
+import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveVerticalCenter0HeadDiagonalResidue
+
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.VerticalCenter0Peel.projected_zero_fourth_exact_peel
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.VerticalCenter0Peel.center_zero_actual_divided_correction_zero
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.VerticalCenter0Head.literal_zero_g_map
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.VerticalCenter0Head.actual_center_zero_diagonal_partial_residue

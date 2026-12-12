@@ -1,0 +1,19 @@
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-nearby-lobatto-nineteen 6
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-lobatto-one-exterior-complete 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-lobatto-two-exterior-complete 6
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-lobatto-complete 6
+Verified 4 direct mathematical endpoint manifests and all entries.
+Endpoint sixth: no or one completion.
+Variable mask: 720 early fifth roles; 120 pole/singular, 120 fifth and 120 sixth roles.
+3203: nonzero Lobatto nodes 1,212,575,1122,2082,2629,2992.
+Early-dead: 120 triples, 360 fourth cubics/1440 completion guards, 720 fifth roles.
+All-live: 20 triples, 60 fourth roles, 120 pole/singular roles, 480 fifth completion guards, 720 pre-sixth completion guards, 120 sixth roles.
+Variable mask: 720 early fifth roles; 120 pole/singular, 120 fifth and 120 sixth roles.
+4253: nonzero Lobatto nodes 1,630,1120,1930,2324,3134,3624.
+Early-dead: 120 triples, 360 fourth cubics/1440 completion guards, 720 fifth roles.
+All-live: 20 triples, 60 fourth roles, 120 pole/singular roles, 480 fifth completion guards, 720 pre-sixth completion guards, 120 sixth roles.
+Endpoint sixth: two completions.
+3203: nonzero Lobatto nodes 1,212,575,1122,2082,2629,2992.
+20 first triples, 60 fourth roles, 120 two-mask sixth roles including integrality guards.
+4253: nonzero Lobatto nodes 1,630,1120,1930,2324,3134,3624.
+20 first triples, 60 fourth roles, 120 two-mask sixth roles including integrality guards.

@@ -1,0 +1,33 @@
+--- pinned-base
++++ with-gauss-variable-mask
+@@ -17,7 +17,7 @@
+  n=q.degree()
+  if n==0:return True
+  q=q/q[n]
+- p,m=17,4
++ p,m=19,5
+  powers=[F.gen()**i for i in range(m)]
+  X=R([0,1]);rows=[]
+  for f in fs:
+@@ -180,7 +180,7 @@
+  outs=[]
+  for c in (False,True):
+   es=[Q4,*rule(phys(h,H),Xi,Ji,M,JM,W,Y*(e-d),F0,d*F0+1,Y,c)]
+-  outs.append(unit_direct(F,es,origin_only=True) if DIRECT else unit_fibres(F,17,4,es,origin_only=True))
++  outs.append(unit_direct(F,es,origin_only=True) if DIRECT else unit_fibres(F,19,5,es,origin_only=True))
+  return tuple(outs)
+ 
+ def pure_farfirst(F,zs):
+@@ -283,10 +283,10 @@
+   yield x,len(ys)
+ 
+ def run():
+- F,m,zs=roots_at(17,17);assert m==4
++ F,m,zs=roots_at(19,19);assert m==5
+  for k in range(3):
+   n,orbits=0,0
+-  for ids,j in positions(17,[r for r,_ in zs],k!=1):
++  for ids,j in positions(19,[r for r,_ in zs],k!=1):
+    z=[zs[i] for i in ids]
+    if k<=1:assert early_farfirst(F,z,k==0),(k,ids)
+    else:

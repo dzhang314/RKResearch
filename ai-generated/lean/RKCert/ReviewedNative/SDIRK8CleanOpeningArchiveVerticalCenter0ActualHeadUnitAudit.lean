@@ -1,0 +1,3 @@
+module
+import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveVerticalCenter0ActualHeadUnit
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.VerticalCenter0Euler.actual_center_zero_h0_unit_of_paid_scalar

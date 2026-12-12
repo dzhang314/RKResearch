@@ -1,0 +1,18 @@
+exact raw marker and clean-pair witness identities on the recovered last-raw clock
+host residue 849 : exact scale norm 852, old factors 259, virtual clean factor 14, ordinary residual 579
+host residue 849 : true cubic at a=4 excludes every y
+host residue 849 : exceptional a=1 forces old clean y or old raw b; a=5/2 forces y=0
+host residue 849 : six quadratic-scale y residues force the exact t=0 witness
+host residue 849 : all 14 virtual clean witnesses violate the exact nonzero raw amplitude
+host residue 849 : 459 original t failures and 120 original clean11 failures
+mixed quartic exact scale evaluations 0
+mixed quartic exact scale evaluations 213
+mixed quartic exact scale evaluations 426
+mixed quartic exact scale evaluations 639
+mixed quartic exact scale evaluations 852
+host residue 216 : exact scale norm 852, old factors 259, virtual clean factor 14, ordinary residual 579
+host residue 216 : true cubic at a=4 excludes every y
+host residue 216 : exceptional a=1 forces old clean y or old raw b; a=5/2 forces y=0
+host residue 216 : six quadratic-scale y residues force the exact t=0 witness
+host residue 216 : all 14 virtual clean witnesses violate the exact nonzero raw amplitude
+host residue 216 : 459 original t failures and 120 original clean11 failures

@@ -1,0 +1,2 @@
+Constant M/X: exact scale exclusion for a literal sixth/seventh pair.
+Constant M/X: 30 same-clock and 60 ordered regular distinct cases fail original receiver constraints.

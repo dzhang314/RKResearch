@@ -1,0 +1,6 @@
+quartic r=2: exact l=0 obstruction; nonharmonic late clocks avoid all old collisions
+old 1/S/L repeats, singular silent square, and all tenth degree-drop factors excluded exactly
+late repeats at tenth excluded at all five unit-led same-clock residues modulo 157
+two exact first Taylor jets (35,42) give one irreducible degree-28 field over the quartic
+simple place (13,8,7,5): tenth residue 3; all 16 original twelfth systems have unit gcd
+complete distinct/distinct silent genuine-cubic r=2 exclusion; no unrestricted bound change

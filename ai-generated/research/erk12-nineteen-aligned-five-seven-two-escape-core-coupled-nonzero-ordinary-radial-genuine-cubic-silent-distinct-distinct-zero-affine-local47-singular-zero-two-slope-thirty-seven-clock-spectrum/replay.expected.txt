@@ -1,0 +1,5 @@
+actual old W residual and its weighted affine ratio 42*x + 27 28*x + 18
+integral finite monic square coefficients 5A,5B x**3 + 31*x**2 + 10*x + 43 38*x**6 + 7*x**5 + 4*x**4 + 8*x + 4
+finite original Dg,Hg and degree-two leader 4*x**2 + 31*x + 16 43*x + 8 4
+full true old-deflated degree and leader 5 10
+retained simple finite off-2 cubic and its old-label gcd 3*x**3 + 32*x**2 + 19*x + 3 1

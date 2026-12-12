@@ -1,0 +1,24 @@
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-finite-parameter-spectrum 6
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-parametric-chronology 5
+dirk14-width-twenty-low-fifteen-nineteen-five-clock-gauss-first-three-live 6
+dirk14-width-twenty-low-fifteen-nineteen-five-clock-gauss-complete 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-lobatto-two-exterior-complete 6
+Verified 5 direct mathematical endpoint manifests and all entries.
+F_{17^4}, residue 0: early-dead, pole/singular, fixed, uncompleted and free masked fifth.
+F_{17^10}, residue 1: early-dead, pole/singular, fixed, uncompleted and free masked fifth.
+F_{17^5}, residue 2: early-dead, pole/singular, fixed, uncompleted and free masked fifth.
+F_{17^4}, residue 3: early-dead, pole/singular, fixed, uncompleted and free masked fifth.
+F_{17^4}, residue 4: early-dead, pole/singular, fixed, uncompleted and free masked fifth.
+F_{17^6}, residue 5: early-dead, pole/singular, fixed, uncompleted and free masked fifth.
+F_{17^6}, residue 6: early-dead, pole/singular, fixed, uncompleted and free masked fifth.
+F_{17^4}, residue 7: early-dead, pole/singular, fixed, uncompleted and free masked fifth.
+F_{17^12}, residue 8: early-dead, pole/singular, fixed, uncompleted and free masked fifth.
+F_{17^6}, residue 9: early-dead, pole/singular, fixed, uncompleted and free masked fifth.
+F_{17^10}, residue 10: early-dead, pole/singular, fixed, uncompleted and free masked fifth.
+F_{17^6}, residue 11: early-dead, pole/singular, fixed, uncompleted and free masked fifth.
+F_{17^7}, residue 12: early-dead, pole/singular, fixed, uncompleted and free masked fifth.
+F_{17^3}, residue 13: early-dead, pole/singular, fixed, uncompleted and free masked fifth.
+F_{17^7}, residue 14: early-dead, pole/singular, fixed, uncompleted and free masked fifth.
+F_{17^3}, residue 15: early-dead, pole/singular, fixed, uncompleted and free masked fifth.
+F_{17^2}, residue 16: early-dead, pole/singular, fixed, uncompleted and free masked fifth.
+F_{17^4}, residue infinity: early-dead, pole/singular, fixed, uncompleted and free masked fifth.

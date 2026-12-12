@@ -1,0 +1,4 @@
+all original unguarded exceptional branches reduce to finite projected sets; occupied leftover handled by the second-secant head
+two exact tenth norm numerators have bidegrees (153,45) and (189,54); gcd t times irreducible (126,36) curve
+regular curve witness (23,22,6): recovered tenth residue 20; all 16 true grade-seven twelfth checks have constant gcd
+only finitely many exact scales in the full distinct/distinct cubic r not 2 chart; no candidate exhaustion

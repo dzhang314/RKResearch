@@ -1,0 +1,7 @@
+physical slope-24 finite twelfth cubic factorization (fmpz_mod(5, 47), [(x^3 + 35*x^2 + 18*x + 3, 1)])
+physical pole growth caps and residues [7, 7, 7] 25 35
+actual grade-seven coefficient determinant after true pole-X11 row/X11^7 40
+true finite-X12 residual after pole X11, degree and norm 0 2 1
+true finite-X12 residual after pole X11, degree and norm 1 2 12
+true finite-X12 residual after pole X11, degree and norm 2 2 13
+fixed sum of three residuals at finite X12 norm 39

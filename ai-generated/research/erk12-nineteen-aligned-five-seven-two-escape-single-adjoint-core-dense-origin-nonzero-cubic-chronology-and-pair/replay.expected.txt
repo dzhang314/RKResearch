@@ -1,0 +1,2 @@
+exact two raw moments leave one irreducible degree-43 t factor
+simple good place modulo 23 fixes t,z,lambda=21,21,17; the actual raw hull and marker are coprime

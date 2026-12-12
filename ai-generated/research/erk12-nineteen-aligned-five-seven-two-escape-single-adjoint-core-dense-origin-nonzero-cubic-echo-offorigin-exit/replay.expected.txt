@@ -1,0 +1,3 @@
+exact degree-452 projection; special, nonreal and forbidden factors excluded
+degree-28 field has exact y=z, by a diagonal common root and simple good place
+degree-138 place modulo 41 gives t,z,y=16,12,33; both actual stage-10 residual pairs are full-degree and coprime

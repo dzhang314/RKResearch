@@ -1,0 +1,7 @@
+dirk14-width-twenty-low-fifteen-nineteen-seven-pair-mask-prefix 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-exterior-ghost-tail 4
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-one-exterior-dead-prefix 4
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-one-exterior-dead-second-complete 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-one-exterior-dead-third-complete 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-parametric-chronology 5
+Verified 6 direct mathematical endpoint manifests and all entries.

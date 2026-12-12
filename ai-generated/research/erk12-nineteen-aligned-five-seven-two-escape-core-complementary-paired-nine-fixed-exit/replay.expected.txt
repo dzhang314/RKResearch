@@ -1,0 +1,5 @@
+exact actual clean-ninth W and singular affine-marker defect 295/288
+exact degree-35 projection with all guarded exceptions, ordinary degree 21
+split prime 1697 : all 21 guarded scales and 84 orientation/root hulls excluded
+split prime 113 : all 21 guarded scales and 84 orientation/root hulls excluded
+split prime 181 : all 21 guarded scales and 84 orientation/root hulls excluded

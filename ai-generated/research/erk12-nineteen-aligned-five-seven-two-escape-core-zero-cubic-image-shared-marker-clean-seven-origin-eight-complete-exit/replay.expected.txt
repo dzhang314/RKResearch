@@ -1,0 +1,5 @@
+true raw and paired clean first rows reproduced
+projection factors, degrees, local t=0 contacts and y=1 identity: exact
+degree 121: structural y=1 contact 95, leading exceptions 20, S=1 exceptions 15, ordinary lifts 310
+all 310 true ninth/tenth first rows, undivided marker and original clean-eleven blocks: exact
+Xi=0: all 15 fixed-residue quartics excluded without using an Xi-inverted equation

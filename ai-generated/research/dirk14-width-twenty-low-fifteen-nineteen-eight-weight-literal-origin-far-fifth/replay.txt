@@ -1,0 +1,6 @@
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-rational-reducibility 6
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-projective-seventeen 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-finite-parameter-spectrum 6
+Verified 3 direct mathematical endpoint manifests and all entries.
+Early-dead: 180 far-fifth roles in 46 Frobenius orbits.
+All-live: 60 far-fifth roles in 16 Frobenius orbits.

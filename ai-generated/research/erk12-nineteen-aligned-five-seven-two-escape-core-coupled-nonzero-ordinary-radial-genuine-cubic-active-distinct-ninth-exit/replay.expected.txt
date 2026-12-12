@@ -1,0 +1,7 @@
+universal true active square forces zeta=gamma/4, including both anchor-exception leaves
+true harmonic quadratic: exact degree 10/15 conditions relatively prime
+true harmonic cubic with r=2: exact quartic/resultant gcd constant
+finite r other than 2: exact degree-50 projection; quartic component forces (r-2)^2 with nonzero coefficient
+degree 23 at (31,9): r=25, late quadratic x²+26x+16, true tenth x²+23x+16 fails both squares jointly
+D identically zero: degree-five scale (17,1) leaves only the old harmonic pair, where unequal gamma contradicts both secants
+active genuine cubic X-divisible: distinct sixth/seventh force a common eighth/ninth clock

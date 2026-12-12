@@ -1,0 +1,2 @@
+All five dual transforms and pointwise coefficient re-evaluations passed.
+No CRT, unit inverse, projective K screen or residue exclusion performed.

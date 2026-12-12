@@ -1,0 +1,4 @@
+The first additional living origin is forbidden by the exact undivided primitive.
+singleton origin: exact degree 210; all 210 first-living residue slots reject at 1609.
+origin peer, two nonorigin first active clocks: exact degree 150; all 150 first-living residue slots reject at 1609.
+origin peer used among the first two active clocks: exact degree 270; all 270 first-living residue slots reject at 1609.

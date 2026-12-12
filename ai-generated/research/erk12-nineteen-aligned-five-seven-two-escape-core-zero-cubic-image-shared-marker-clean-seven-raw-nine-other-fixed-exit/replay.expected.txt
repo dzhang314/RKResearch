@@ -1,0 +1,3 @@
+other-fixed raw marker reduced with exactly guarded factors; all double-conic witnesses verified
+exact norms degree 167 and shared artifact degree 114 in four ordered-pair coefficient algebras
+all four selected ordered-pair places: exact old-label and double-conic witnesses; 212 guarded scales fail clean10

@@ -1,0 +1,3 @@
+original lower annihilator, profile quotient and exact integration-by-parts model checked
+both pure higher coefficients not zero; independent original twelfth quotient retains its eleventh factor
+regular characteristic-zero zero-tap, double factor, and symmetric bilinear continuation; no unrestricted bound change

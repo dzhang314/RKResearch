@@ -1,0 +1,3 @@
+second-clock column scaling and compensation preserve the needed strict, scalar and core identities
+ordinary and second-adjoint column-2 equations use b2=h2=0 with the original signs
+scope: genuine ordinary order and stated numerical flags, no unrestricted stage-bound claim

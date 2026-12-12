@@ -1,0 +1,2 @@
+Paired affine, active origin: degree-20 field, distinct receiver square determinant 1131 modulo 1609.
+Paired affine, active origin: same-clock exact degree-five constraints have constant gcd.

@@ -1,0 +1,2 @@
+Generic distinct radial-affine: exact cubic-square factorization; both exceptional anchor branches excluded.
+Generic distinct radial-affine: exact scale resultants degrees 30,45 with monic gcd t^13.

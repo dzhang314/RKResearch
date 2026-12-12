@@ -1,0 +1,6 @@
+dirk14-width-twenty-low-fifteen-nineteen-five-clock-gauss-first-three-live 6
+Verified 1 direct mathematical endpoint manifests and all entries.
+6709: roots 444,1398,2053,3355,4657,5312,6266; 35 prefix bases; 140 fourth roles.
+420 diagonal-pole exclusions; 420 singular-cut exclusions; 1680 completion exclusions; 420 marked unit-ideal certificates.
+7349: roots 116,156,717,3675,6633,7194,7234; 35 prefix bases; 140 fourth roles.
+420 diagonal-pole exclusions; 420 singular-cut exclusions; 1680 completion exclusions; 420 marked unit-ideal certificates.

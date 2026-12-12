@@ -1,0 +1,4 @@
+module
+import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveVerticalCenter0TerminalClockCarry
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.VerticalCenter0TerminalCert.read_center_zero_terminal_clock
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.VerticalCenter0TerminalCert.literal_center_zero_terminal_clock_read

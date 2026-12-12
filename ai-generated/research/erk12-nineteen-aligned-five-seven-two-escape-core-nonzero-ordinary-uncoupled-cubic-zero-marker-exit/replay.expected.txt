@@ -1,0 +1,2 @@
+Original zero-origin repeat guards: all five added donor columns are nonzero under the actual old-label hypotheses.
+Split-prime gates: 60 exact fixed echo triples and 20 exact fixed-cubic first-five assignments impossible.

@@ -1,0 +1,3 @@
+Quiet hull determinant: exact 416 regular scale projection, early fixed projections 55 and 105, all low-degree exceptions checked.
+Exact 1609 lift: degree-30 block has no common r; 248 regular, 55 early5 host, and 79 early7 host slots reconstructed.
+Both literal tenth systems fail at 383 regular/singular slots; actual full leaders 2/3 and constant gcds.

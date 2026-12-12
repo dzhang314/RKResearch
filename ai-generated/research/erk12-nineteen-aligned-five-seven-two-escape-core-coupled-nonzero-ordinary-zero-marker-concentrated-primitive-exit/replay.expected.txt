@@ -1,0 +1,4 @@
+Actual fifth/sixth quintic inputs and the secant involution: exact.
+Multiplicity 1: 30 guarded early harmonic pairs; no original eighth/ninth pair.
+Multiplicity 2: 30 guarded early harmonic pairs; no original eighth/ninth pair.
+Multiplicity 3: 30 guarded early harmonic pairs; no original eighth/ninth pair.

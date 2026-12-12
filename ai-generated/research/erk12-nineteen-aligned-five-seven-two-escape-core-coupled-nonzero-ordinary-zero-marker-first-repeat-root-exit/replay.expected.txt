@@ -1,0 +1,3 @@
+Fixed-divisor gates: 50 cubic assignments and all five quadratic-multiplier scales excluded.
+The rational profile gives 30 ordered early harmonic slots at 1697; all genuine calibrations retain their guards.
+Both eighth-stage alternatives excluded: original nonharmonic square determinant and harmonic ninth constant gcd.

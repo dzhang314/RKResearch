@@ -1,0 +1,44 @@
+# Live signed pools in the low rank-nineteen equal-support last double
+
+## Scope
+
+Take an original real width-twenty DIRK14 tableau with (e6,e7,e8,e9,e10,e11,e12)=(12,14,15,16,17,19,20), f5=3, M3=L+R ξ, L a local clock-invariant core of rank two, ξ perpendicular to L, and supp M7=supp L union supp ξ. This note uses the genuine nonlocal extra and the nonscalar fifth case remaining after the equal-support reduction. It concerns LIVE numerical pools of ξ, so there are at least twelve distinct numerical active clocks by the degree-ten signed moments. Some individual active numerical pools may still be zero. None of the zero-pool λ hypotheses is used.
+
+## 1. Common invariant pure kernel on active support
+
+Let S=supp ξ and k_S=dim(L∩R^S), where R^S means the coordinate subspace supported in S. The cited nonlocal E4 analysis supplies an actual u∈F4 with ξ⊙u the extra M7 direction. Namely the E4 trace is P4(c)+R u on S, M7=L+ξP4(C)+R(ξ⊙u), and there is a nonzero F4 kernel vector invisible on S, by the masked square of degree ≤12. In these statements the L preservation by E4 and the true moment budgets were proved before assuming zero pools in the six/seven-label packet. Thus F4|S is exactly the u line. The actual nonzero F3 generator g is invisible on S: otherwise its trace generates that line and the advance Cg∈F4 forces one-clock support for u, giving a localized ξ⊙u, forbidden. Likewise Cg is in the F4 kernel, so Cg is a scalar multiple of g. The true F5=F4+CF4 is span(g,u,Cu).
+
+At each of E6,E7,E8,E9,E10, the annihilator of the restriction to S is exactly the corresponding M_j supported in S. Its rank is respectively k_S+6, k_S+4, k_S+3, k_S+2, k_S+1: these are the independent ξ bands (plus ξ⊙u at M7), and the actual part of L supported in S, not the whole local representation at a clock with off-active raws. This follows from the formula M_j=L+ξP_{j−3}(C) for j=3,…,6 and the stated M7 formula. Hence those five active trace ranks increase by 2,1,1,1, matching the full ranks 12,14,15,16,17. Their nested vanishing-on-S kernels are therefore the same space K.
+
+Because CE6⊂E7 and multiplying by C preserves coordinate support, CK⊂K in the ambient space. Moreover K is entirely pure F6. The real diagonal C acts diagonally on its invariant K. For a K eigenvector k at clock ρ, write its actual E6 decomposition as p(c)+f with deg p≤6 and f∈F6. Applying C−ρ I shows (x−ρ)p evaluated on all physical clocks is in F7. The original direct E7 scalar split and at least twelve distinct active numerical clocks force p=0. Thus each eigenvector and K are pure. In particular K contains nonzero g.
+
+## 2. Rank three of uP2 and rank four of uP3
+
+Suppose there were a nonzero polynomial l with deg l≤3 and l(C)u=P(c) on S with deg P≤7. The actual difference belongs to the common kernel in E7, and l(C)u is pure in F7. Hence the scalar P(c) is in F7 and therefore zero by the true scalar split. Now u is supported on at most three numerical clocks in S. One clock is prohibited by the nonlocal ξ⊙u. If exactly two, the ambient preimage K+span(u,Cu) is invariant under C: its active trace is invariant, and its excess clock advance is in the common E7 kernel K. It lies in F6, contains F5=span(g,u,Cu), and has dimension dim K+2. The original invariant-F6 cap is three, so either the cap fails or this space equals F5 and would make F5 invariant, also impossible by the genuine incoming Hermite test. If there are three clocks, the same argument with K+span(u,Cu,C²u) gives an invariant F6 space of dimension dim K+3≥4, contradicting the cap. This excludes all such l,P, including lower degrees and zero P.
+
+Consequently the trace uP2 has rank three modulo scalar P6 on S and uP3 has rank four modulo scalar P7. The actual E6 is E5+CE5 plus at most one extra pure z, and F5=span(g,u,Cu), so
+    dim(E6|S) = 10 + δ,   δ∈{0,1},
+where δ is the additional active trace rank beyond P6+uP2. Thus |S|−k_S=16+δ, dim K=2−δ, and the active E7 and E8 ranks are 12+δ and 13+δ.
+
+## 3. The two remaining trace shapes
+
+**δ=0.** In E8|S the nine scalar powers and five u-polynomial powers are dependent, so some nonzero l of degree≤4 has l(C)u=P(c) on S with deg P≤8. Again the actual difference is in K, and now P(c) is pure F8 by the actual grade bound. Ordinary moment tests through degree five (ordinary degree≤13) give P in span(L6,L7,L8) for shifted Legendre polynomials, and P(0)=0 at the literal first raw. The zero numerator is impossible: if u is supported on exactly four active numerical labels, K+uP3 has invariant active trace and the same common-kernel argument gives a C-invariant rank-at-least-five subspace of F7; every such invariant subspace lies in F6, and its dimension cap is three. The at-most-three case was already excluded.
+
+This relation is unique up to common scale. Two independent relations would give one with deg l=4, deg P≤7 by cancelling the eighth degree of the numerator, and another with deg l≤3 and deg P=8 by cancelling the fourth degree of l (all lower pairs prohibited by §2). Eliminating u gives a nonzero polynomial of degree twelve, with the leading term from the degree-four times degree-eight cross product, vanishing at every active clock. If there are at least thirteen clocks this is impossible. If there are exactly twelve, at least one clock has differing active values of u: otherwise the actual E6 trace P6+uP2 is constant at each clock and the count |S|−k_S would be twelve, not sixteen. At a varying clock both numerator and denominator of each relation vanish, giving at least one additional root multiplicity in the nonzero degree-twelve elimination polynomial, again impossible. Thus E8|S equals the span of P8 and uP4, of exact rank thirteen. In particular there is an active identity u²=Q(c)u+R(c) with deg Q≤4 and deg R≤8. If n is the number of actual active numerical clocks, exactly 16−n of them vary in u: the local E6 trace is span(1,u), whose local ranks add to |S|−k_S by the genuine localized relation census. The unique l,P both have these varying labels as roots. This is a restricted rational/pointwise quadratic chart, not its exclusion.
+
+**δ=1.** Choose actual z∈F6 whose active trace is outside P6+uP2. If it belongs to P7+uP3 on S, the scalar component is zero by subtracting the literal relation into the pure K and using the direct scalar split in E7. Its u degree must be exactly three. Thus F6=K+uP3. The active support of u has at least five numerical clocks: four would make K+uP3 an invariant F7 subspace of rank at least five, by the clock-isolation argument just used for δ=0. Therefore K+uP4 has rank six, and the true clock advance into F7 gives F7=K+uP4. If z is independent of P7+uP3 on S, the active E7 rank is thirteen and P7+uP3 has rank twelve. Hence Cz−ρ z has active trace in P7+uP3 for one scalar ρ. Once more the scalar component must be zero via the pure common kernel and E7 split, giving the global relation Cz−ρ z∈K+uP3. This does not remove a possibly active pole or assert division by x−ρ.
+
+## 4. A scalar-moment covector supported on active rows
+
+The projection of L to R^{S^c} has dimension 2−k_S and is perpendicular to K, since K is supported there and is in E10. Their dimensions sum to |S^c|=4−δ−k_S, so the two spaces fill that off-active coordinate space. The ordinary b is perpendicular to K by purity, so choose ℓ0∈L with b|S^c=ℓ0|S^c. Then b̃=b−ℓ0 is supported entirely on S and preserves all scalar moments (every L component on a clock kills the unit), and preserves all E≤10 output evaluations (L⊂M3). It is a covector for analysis, NOT a replacement order-fourteen tableau and not a stage deletion. Moreover b̃⊙u=ξ T1(C)+ℓ with deg T1≤1 and ℓ∈L actually supported on S, since L is preserved by multiplication by genuine grade-four u. This gives exact weighted profiles on nonvarying active clock fibres without assuming that shared or disjoint raw classes have individual b=0.
+
+The live-pool alternatives above are all reductions, with no numerical execution or change to the unrestricted real DIRK14 20–21 gap.
+
+## Exact direct pins (relative to ai-generated/research)
+
+packet<TAB>manifest_sha256
+dirk14-width-twenty-low-nineteen-last-double-two-local-lines-equal-support	bb8f8be010d3689f8ce4641c4782e97cc6dafe868a794778020045cea2ce6c4b
+dirk14-width-twenty-low-nineteen-last-double-cyclic-regular-complete	8eec7beef03faadcbb5294b9b4f7ca0ec0f9d57c170f0faeddb931fa410961ec
+dirk14-width-twenty-low-nineteen-equal-support-fifth-three-zero-pool-six-seven	6066a0d0c406cec73a1e2c8ac7273416e66f79850de2c0836904a47bce5d31d7
+
+The last pin is used only for its nonlocal real rank/masked-square ingress before it imposes zero numerical signed pools. The first two supply original clock steps, direct scalar splits, true grade ranks and the invariant F6 cap / F5 late exit, not conclusions from a strict support or a cyclic M3 branch.

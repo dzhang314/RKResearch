@@ -20,3 +20,9 @@ byte-identical artifacts. The public axiom audits are in
 run `sha256sum -c ai-generated/research/sdirk8-w0-r0-symbolic-assembly/LEAN_INPUTS.sha256`
 from the repository root. These are scoped assembly and exact
 denominator results, not a residual equality or a stage exclusion.
+
+A subsequent stock 4.36.0 dual build verifies the original target read:
+the 30-slot tape for the numerator with common denominator is prefixed
+by exactly three zeros, and the outer scalar acts on its evaluation.
+The target bridge does not identify the evaluated tape with the
+determinant. The target module passes all six public axiom checks.

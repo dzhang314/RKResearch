@@ -1,0 +1,5 @@
+two original grade-six witnesses: exact mismatch identity and scalar primitives
+split prime 787: 20 fixed tuples, all denominators and requested polynomial degrees verified
+raw cubics resultant product 119; two-active rank product 219; active/quiet quadratic resultant product 397
+same-clock quiet-first and active-first affine determinant products 1 and 382
+complete unshared affine fixed-cubic chart excluded; unrestricted real ERK12 remains 19–20

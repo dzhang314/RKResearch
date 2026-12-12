@@ -1,0 +1,9 @@
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-finite-parameter-spectrum 6
+dirk14-width-twenty-low-fifteen-nineteen-five-clock-gauss-first-three-live 6
+dirk14-width-twenty-low-fifteen-nineteen-five-clock-gauss-complete 5
+Verified 3 direct mathematical endpoint manifests and all entries.
+6709: unit all-ones affine completion pivot in all 140 fourth roles.
+Node/head degrees: (45, 1) first cut, (136, 3) second cut, (441, 11) no completion, (539, 15) masked.
+Norm degree bounds: early 224100, singular 348000, fixed 3447600.
+Geometric degree bounds: no completion 1040302879, masked 1840114395.
+Total squarefree necessary degree at most 2884436974.

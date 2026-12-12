@@ -1,0 +1,1 @@
+Silent-origin supported-product and cubic-residue identities: exact.

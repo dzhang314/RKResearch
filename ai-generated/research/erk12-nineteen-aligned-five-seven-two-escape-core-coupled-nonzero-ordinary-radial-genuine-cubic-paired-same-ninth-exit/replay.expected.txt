@@ -1,0 +1,5 @@
+paired cubic radial projection: degree 342, only two quintics and irreducible degree 138 after physical t,A guards
+degree-138 primitive numerator hash: 26052e13192facdbda87b7b483e8b4e9c0d3b27d77f196251adeb9d03a3859a9
+both quintic fields excluded by exact S-1 deflation or exact leading drop at the indicated simple places
+degree 138: good place (29,2), true S residue 7 and common late clock residue 17
+active origin: k5=6, V8=8, V9=10; both exact tenth residues violate the true square; numerical origin excluded by original rank

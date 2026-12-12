@@ -1,0 +1,25 @@
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-one-exterior-all-live-weighted-fourth-guarded-norm-p19-structural-division 7
+Verified 1 direct mathematical endpoint manifests and all entries.
+Monic input coefficient sha256 77e706520a93a229a267d4202301bf811c579db7e86633954220388251fc9e9d
+Columns: clock class, multiplicity, irreducible degree, number of factors
+degree census ["coalescent-only",70,2,1]
+degree census ["coalescent-only",70,10,1]
+degree census ["good",1,2,1]
+degree census ["good",1,5,1]
+degree census ["good",1,7,1]
+degree census ["good",1,11,1]
+degree census ["good",1,12,1]
+degree census ["good",1,17,1]
+degree census ["good",1,33,1]
+degree census ["good",1,865,1]
+degree census ["good",1,3836,1]
+degree census ["good",6,1,2]
+degree census ["good",6,11,1]
+degree census ["good",6,12,1]
+degree census ["good",6,95,1]
+degree census ["zero-clock-only",12,1,1]
+Multiplicity-weighted degrees {"simple-good":4788,"repeated-good":720,"clock-bad":852}
+Degree coverage {"distinct":4921,"weighted":6360,"rows":16}
+Exact operation counts {"sfd_iterations":70,"discovery_steps":1971,"certification_steps":4920}
+All repeated and clock-bad factors retained in their degree blocks.
+No equal-degree factorization, field extension, root search, role scan or K test.

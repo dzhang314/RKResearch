@@ -1,0 +1,17 @@
+calibration numerators and integral ratios [8*x + 9, 23*x + 20, 24*x + 27] 44 3
+new compensated original two rows [[30*x**2 + 33*x + 40, 42*x**5 + 46*x**4 + 23*x**3 + 6*x**2 + 17*x + 45], [35*x**2 + 38*x + 15, 29*x**5 + 42*x**4 + 36*x**3 + 29*x**2 + 30*x + 28]]
+actual compensated tenth degree / residue 2 11*x**2 + 24*x + 25
+actual compensated tenth factors (fmpz_mod(11, 47), [(x^2 + 15*x + 45, 1)])
+tenth head eq x^2 + 15*x + 45 Y [(6*Y + 6, -3*Y - 13), (-17*Y - 9, -8*Y - 18)]
+tenth head and consistent 5*Y True
+original homogeneous old/tenth square projective rank 2 -21*Y - 16
+tenth revised eta rows / solve (0, 1) [[14, 7], [21, -13], [-23*Y - 1, 13*Y]] [13, -4, 4*Y + 8] None False
+tenth revised eta rows / solve (0, 2) [[14, 7], [21, -13], [-23*Y - 1, 13*Y]] [13, -4, 4*Y + 8] [11*Y - 5, -22*Y - 15] True
+revised eta U11 degree / monic 4 x**4 + 15*Y + 16*x**3 + 14 - 23*Y*x**2 + 22 - 5*Y*x + 21*Y - 2
+U11 head determinant gcd and values 1 [13*Y + 16, 21*Y + 23, 9 - 22*Y]
+compensated genuine zero-affine rank minors (not an exclusion) [0, 0, 0, 0]
+actual eleventh and actual grade-7 determinant multiplication norms 20 - Y -9*Y - 18
+Hermite no-newest-tap actual twelfth multiplication norm 0 21*Y + 21
+Hermite no-newest-tap actual twelfth multiplication norm 1 12*Y + 12
+Hermite no-newest-tap actual twelfth multiplication norm 2 -19*Y - 19
+all three ordinary twelfth determinant residues vanish; no leading pivot claimed

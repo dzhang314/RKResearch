@@ -1,0 +1,4 @@
+paired scale curve: full irreducible specialization (11,4)
+origin-first witness (19,11,S=14): all 8 prefixes unit-ranked; twelfth quadratic and divided squares coprime
+untapped witness (17,11,S=16): all 16 prefixes unit-ranked; twelfth quadratic and divided squares coprime
+both silent nonzero-pivot paired-distinct regimes have finitely many exact scale candidates including exceptions

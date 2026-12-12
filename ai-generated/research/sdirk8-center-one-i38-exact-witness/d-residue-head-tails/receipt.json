@@ -1,0 +1,109 @@
+{
+  "checked": {
+    "E": [
+      [
+        [
+          642,
+          1000,
+          914
+        ],
+        [
+          356,
+          275,
+          614
+        ],
+        [
+          610,
+          1005,
+          594
+        ],
+        [
+          622,
+          244,
+          490
+        ]
+      ],
+      [
+        [
+          351,
+          111,
+          279
+        ],
+        [
+          565,
+          280,
+          516
+        ],
+        [
+          841,
+          139,
+          718
+        ]
+      ]
+    ],
+    "O": [
+      [
+        [
+          134,
+          549,
+          694
+        ],
+        [
+          144,
+          1030,
+          899
+        ],
+        [
+          293,
+          492,
+          723
+        ],
+        [
+          980,
+          243,
+          843
+        ]
+      ],
+      [
+        [
+          197,
+          317,
+          149
+        ],
+        [
+          983,
+          341,
+          934
+        ],
+        [
+          767,
+          321,
+          900
+        ]
+      ]
+    ]
+  },
+  "counts": {
+    "bits": 20,
+    "multiplies": 260
+  },
+  "data_sha256": "3116750b82cfe10a67ee5638e7a8774834d444c096756a5e22aae087f5856383",
+  "generator_sha256": "7008aa5e74716f31c9119321145a8774b394e5a93222bf3cb3fb6c80481371f1",
+  "lean_sha256": "f1645bc19e6e8e42e7bf884368e811afc3ef3d43c3e87a2882dbf43e428eca66",
+  "limits": {
+    "bits": 22,
+    "multiplies": 900,
+    "reads": 14,
+    "receipt_bytes": 16384
+  },
+  "order_sha256": "a7e68ef865eb44276e498de7544214cc9a10635df429c4fc45863c221df90b20",
+  "pins": {
+    "SDIRK8CleanOpeningArchiveHistoricalOrdinaryRows.lean": "6da3899ced28714d85fb803856f7b87b6e73773243bbdd5a5acd97bfa9a66b3d",
+    "SDIRK8CleanOpeningArchiveHistoricalWordDual.lean": "4806709fdad8cc097ed158aa8ea45a1bcd45226dd9d5002bb726e16d7e8f3d56",
+    "SDIRK8CleanOpeningArchiveQ0Factor.lean": "e95abbc41e3f05854fdb911efea42de77dc48349b94f4903ca89883bbeb45283",
+    "SDIRK8CleanOpeningArchiveVerticalCenter1I38FourthWordHead.lean": "b3c6be683deb0eda7db2774e172caab211f8870cceffc4a8a9b2cfc43c8d30d9",
+    "SDIRK8CleanOpeningArchiveVerticalCenter1I38ResidueReplayData.lean": "3116750b82cfe10a67ee5638e7a8774834d444c096756a5e22aae087f5856383"
+  },
+  "prior_receipt_sha256": "fa7e93e6de59bc8bd51f1d186446fcf7860046b0832db48e3ea7e1c0563d6c02",
+  "scope": "14 scalar rear-word slots only, independence by forward divided monomial read"
+}

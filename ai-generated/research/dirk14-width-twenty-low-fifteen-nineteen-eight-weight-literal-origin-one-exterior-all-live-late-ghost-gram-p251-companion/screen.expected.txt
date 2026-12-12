@@ -1,0 +1,12 @@
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-one-exterior-all-live-weighted-fourth-calibration 4
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-comparison-norm 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-one-exterior-all-live-late-ghost-gram-p251-preflight 4
+Verified 3 direct mathematical endpoint manifests and all entries.
+p251 degree 240, lc 119; square-free factors 1,24,215; norm sha256=b89d486ba3296e18555271a688555b48787f8f979def0e48b2740835bdc3621b
+degree 1, W factor degrees [1, 1, 1, 1, 1, 2]; 40 Frobenius-fixed roles, one Gram zero
+  role sha256=d8e79031e40bed6b4493c6506b9aa3070080b138190ba52f669536295d38d6a0; marked zero=False; marked sha256=4cecf928106f857bd801edf8c68b3f63eed1fd3824902fef5ee8cac3b0ce0a50
+degree 24, W factor degrees [1, 1, 1, 1, 1, 2]; 40 Frobenius-fixed roles, one Gram zero
+  role sha256=6504b44d2f30e6f515c5f332bb88da913c0b7080c87e1a2443c65621061622b3; marked zero=False; marked sha256=49c53a82b7ba6c1435b7e85b9ad55b99fa3304a5d4bc1dc1d3c976396909046e
+degree 215, W factor degrees [1, 1, 2, 3]; 4 Frobenius-fixed roles, one Gram zero
+  role sha256=69de7c921aa9cb086451a53019b2301086a1a88eb65acb921b0fa3a1392a101c; marked zero=False; marked sha256=0a94eabe75436a0536585c506be3202e0d8c2bc81263b4c5cc3f777be4c7efd5
+All three exact Gram residues contradict the cleared marked equation in the specified subcase.

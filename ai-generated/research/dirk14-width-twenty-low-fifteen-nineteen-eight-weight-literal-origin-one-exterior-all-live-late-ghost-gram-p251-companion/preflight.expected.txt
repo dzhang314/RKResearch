@@ -1,0 +1,11 @@
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-one-exterior-all-live-weighted-fourth-calibration 4
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-comparison-norm 5
+Verified 2 direct mathematical endpoint manifests and all entries.
+p=251; 251 samples; 35140 role evaluations; splitting degrees [2, 3, 4, 5, 6, 7, 10, 12]
+Hull repeated-root samples [230]; zero-root samples [37]
+Reduced degree 240; leader 119; degree cap attained True
+Norm coefficient sha256 b89d486ba3296e18555271a688555b48787f8f979def0e48b2740835bdc3621b
+factor degree 1 exponent 1; hull repeated False; hull zero False; sha256 496b4b3dda47e0ca18ce77873bb45ec72a6abf9757225904ac56b018fb69e41a
+factor degree 24 exponent 1; hull repeated False; hull zero False; sha256 56d932792351303b5dcd0cb246317f804c590cb018640e01cfd1a5c1ab58e030
+factor degree 215 exponent 1; hull repeated False; hull zero False; sha256 4f45690ddddd41fc510be91becd2cba6388725a7b9722cef667c9c0c18133fa2
+Preflight only: no norm-factor fields or companion-polynomial tests run.

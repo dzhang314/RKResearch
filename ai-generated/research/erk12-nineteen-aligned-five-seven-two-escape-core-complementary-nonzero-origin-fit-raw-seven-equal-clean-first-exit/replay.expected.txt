@@ -1,0 +1,2 @@
+Clean-first equal pair: exact scale projection degree 125, squarefree guarded degree 76.
+Exact old and virtual witnesses checked: 4+5+5+14+25; all 23 other scales fail the original late pair and moments.

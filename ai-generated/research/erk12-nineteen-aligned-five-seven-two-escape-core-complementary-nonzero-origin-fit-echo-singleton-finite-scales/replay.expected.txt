@@ -1,0 +1,2 @@
+Exact two reflected-clock polynomials and formal outer scale degree cap 10296.
+Scale S=3: the two full-degree reflected-clock resultants are coprime in each marker factor field at 1609.

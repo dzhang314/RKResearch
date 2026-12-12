@@ -1,0 +1,2 @@
+Exact cubic degree-drop exclusion and quartic ratio projection degree 35, guarded degree 15.
+All 15 residue scales at 1609 recover the omitted label and fail the original ordinary/pair conditions.

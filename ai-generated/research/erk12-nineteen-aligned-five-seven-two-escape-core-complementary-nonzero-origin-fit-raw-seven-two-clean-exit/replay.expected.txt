@@ -1,0 +1,3 @@
+Exact double-clean scale projection: degree 30, degree-drop excluded, residual degree 14 irreducible.
+Chosen 113-place: scale 40, unique sum 5, two distinct clean clocks 56 and 62.
+All 16 original overlap and projective infinity cases have no residue solution at 113.

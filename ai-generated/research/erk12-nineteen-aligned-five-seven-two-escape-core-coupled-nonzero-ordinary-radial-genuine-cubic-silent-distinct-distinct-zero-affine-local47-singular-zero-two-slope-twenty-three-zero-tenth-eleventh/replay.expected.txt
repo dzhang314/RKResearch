@@ -1,0 +1,4 @@
+physical X10 -> 0 fourth donor column [22, 6, 2, 3]
+actual compensated lower I/H and degrees 19*x**2 + 10*x + 34 44*x**5 + 6*x**4 + 12*x**3 + 24*x**2 + 18*x + 6 2 5
+unit true quartic, U(0),U(1),U(31); no T collision: 25*x**4 + 40*x**3 + 37*x**2 + 42*x + 35 35 38 28
+only earlier residue collision at filled 2, simple root and true lower head/W: 13 30 20

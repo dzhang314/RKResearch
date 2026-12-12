@@ -1,0 +1,3 @@
+Linear-intercept M3 paired scale: exact degrees 5 / 5 / 25, irreducibility at 151, simple place (1609,1168,591).
+Linear-intercept M3 paired distinct later clocks: pole read 879, secant minor 258, square determinant 959 at the good place.
+Linear-intercept M3 paired equal later clock: three exact full degree-five constraints have constant gcd.

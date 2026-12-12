@@ -1,0 +1,91 @@
+{
+  "caps": {
+    "exact_divisions": 80,
+    "input_file_bytes": 65536,
+    "output_total_bytes": 65536,
+    "packed_bits": 35008,
+    "packed_products": 2400,
+    "scalar_bits": 800,
+    "scalar_products": 17000
+  },
+  "checked_marked_matrix_entries": 16,
+  "clock_row_and_column_formula_agree": true,
+  "denominator": 449821627807829572516,
+  "generator_sha256": "8686fc429674dc3a5094c7fde179733e5bd93bda42b2d45c411811740bdec1cd",
+  "helper_receipt_sha256": "9103a721cf8b5315138be0dd201179d783ae43ecd2270af63fe149c8cc4775f4",
+  "helper_sha256": "dc165890327a49cb2fc066a845a5d0ad2cd421864207e4ec04cf95052e8bfab9",
+  "input_denominator_powers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "input_pins": {
+    "ai-generated/lean/RKCert/ReviewedNative/GradedIntegralWord.lean": "43bb9d8aa1acd82ac84b689f9fe6d0731f27d77d26f546563d0b944f9da24b9e",
+    "ai-generated/lean/RKCert/ReviewedNative/IntegerPackedExprEquality.lean": "6e535e8654cdabea58bce606862db5b9eb944a9d2fcf93b5a6f99393d52212ed",
+    "ai-generated/lean/RKCert/ReviewedNative/IntegerPolyPacking.lean": "be5b6b5b11ceed0cadff4f6506e52704644f07d27be848d382577e5a010b3227",
+    "ai-generated/lean/RKCert/ReviewedNative/IntegerPolyRootReplay.lean": "d7a42435ce2da4685b0a57fb85fb6dc776922be63f57536478fd7353e0a16387",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveExteriorPencil.lean": "1e314aece02ccdcaa8480bb784a5430d7fe290742ff17a61278fff0aa1715c85",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveFrontExterior.lean": "2aba0a90c526630bfd5d61489bf17743f14f47ca2978415fec4c4099d94e93e5",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticJetLiteral.lean": "90f0382645f74390804ad3a45af35cfb3809493e68dbc3db3817ad6f33d1578e",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticR0ClockPolarBank.lean": "fb5cf0a0c4815218939dbcb8fa75e785064f436edd2a75daedcb411d0f3ee2a4",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticR0MassPolarBank.lean": "7d85ac5e71dd2caed27bdb0335028cc8ab1d3085eeebf478a7eaea6becfea582",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticR0StrictBank.lean": "bd21ac05f1914003cec83582e6ee7eb02481e38ab169aa109d676fe84547790e",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticR0WPacketRead.lean": "5e4fd6e93f2ae174d499203790f4e09e2ba87dec7e21cf72fe122d9ae61ae766",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticScaledExterior.lean": "11b0ef7c0cef0d4980279eda13f39eea4512a1e8d9a27c72c857c922907b9b35",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticSharedExteriorPowers.lean": "5d870a8f3b73908c57993503d1e7a93b72bc5f8a852517329ec2a8d86ffc914f",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticTimeCarry.lean": "a50037d4e997cef3768a8462764df1d4faf8c6f56631071cc480419ce9944649",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0Cube.lean": "57a0aba3039ac37bb498cd180dc682f83534075b00ca0e8eeb7d27fff18c812b",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0PaidBank.lean": "56ea9243a3a9735f791fa67da6b50f77cc105e4bc7ba4684d360d9265b5e243e",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0Power4.lean": "68927236590d83503b5d31523800c210d6bda96444da7472423fe2a09bbdc8cd",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0Power5.lean": "3e7641675adb43e7c0de73929c2e21f269cc24d181bc9fcb985a41e5050ffaa2",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0Power6.lean": "35fe21de17849896179610a7c3d00ced1b311b7c0f205cde74c3a30fd1640f22",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0Square.lean": "b983537fc9cda416483885c30d87dd770fafc60e93f49af7fa4746c978f98f93",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0TapeInput.lean": "94477cb7401250b8d25dc579d853f9bf102ab4ea5baa06c159a89c50c8ecc690",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNormalizedColumns.lean": "dc6ca2af1868e29ae2d0e3edc6926434f39c90315ae49eed0a3a207fd7b83830",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveQ0Factor.lean": "e95abbc41e3f05854fdb911efea42de77dc48349b94f4903ca89883bbeb45283"
+  },
+  "lean_sha256": "ce642245943ffc4e1f29fd13c86926435e08dc5e8f625de25f79eca95bebc52c",
+  "left_kernel": "J",
+  "left_scale": 2,
+  "moment_mode": "clock",
+  "moment_stencil_checked_slots": [
+    6,
+    2,
+    6
+  ],
+  "observed": {
+    "exact_divisions": 80,
+    "packed_bits": 34837,
+    "packed_products": 1210,
+    "scalar_bits": 730,
+    "scalar_products": 16412
+  },
+  "order_sha256": "34ba877a59a4c7f5ab8d41e528c425cace645f59de33d8b0178a678c5a0a1f9d",
+  "radix_exponent": 832,
+  "right_W_denominator_power": 6,
+  "scope": "one coordinate of candidate data; no Lean or determinant",
+  "selector": "c2c",
+  "slot_widths": [
+    19,
+    33,
+    33,
+    33,
+    33,
+    33,
+    6,
+    42,
+    33,
+    9
+  ],
+  "stencil_sha256": "d469cd94a092baf2eae2cf29471e4a83beea3f1c35296a992cc4cada7674b697",
+  "stored_weight_sign": 1,
+  "strict_bound_bits": [
+    727,
+    729,
+    730,
+    729
+  ]
+}

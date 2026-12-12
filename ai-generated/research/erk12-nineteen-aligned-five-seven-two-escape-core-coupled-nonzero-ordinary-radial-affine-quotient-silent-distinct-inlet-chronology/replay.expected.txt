@@ -1,0 +1,2 @@
+Silent affine distinct inlet: exact harmonic, origin, sum and combined donor identities verified.
+Silent affine distinct inlet: exact same-clock projection leaves finite irreducible scale fields of degrees 4, 79 and 167.

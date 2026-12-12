@@ -1,0 +1,3 @@
+Exact secant projection: two quadratics, degree-215 scale; guarded 43 and 60 blocks, S=4 exact exclusion.
+All 60 secant-singular slots are exact characteristic-zero virtual witnesses by two unique lifts.
+All 43 regular slots, both raw orders: actual tenth minors have unit first leaders (raw 2, clean 5) and constant gcds.

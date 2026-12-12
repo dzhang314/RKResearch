@@ -1,0 +1,5 @@
+p=19 theta=0; hull factor degrees 1,3,3; 420 fixed residue roles
+census columns: deg M, deg F, deg finite gcd, common infinity, only guard roots, zero guard
+(3, 3, 0, False, None, False) 420
+padded nonzero roles 420; raw resultant zero roles 0
+Every raw padded Sylvester determinant nonzero; this is a nonzero norm witness only.

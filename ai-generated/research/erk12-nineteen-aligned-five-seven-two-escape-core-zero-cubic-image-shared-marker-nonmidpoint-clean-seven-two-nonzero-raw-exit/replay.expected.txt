@@ -1,0 +1,11 @@
+quartic exact t projections have bidegrees (12,20) and (12,36)
+exact quartic scale evaluations 0
+exact quartic scale evaluations 168
+exact quartic scale evaluations 336
+exact quartic scale evaluations 504
+exact quartic scale evaluations 672
+quartic exact scale norm degree 656: guarded divisor 176 and residual 480
+quartic special S=4 true cubic t equation excludes every y
+quartic special S=3 and 5/3: actual y=4 and y=0
+quartic quadratic artifact: six y residue conjugates force the original exact t=0 witness
+quartic ordinary 480: the 372 original t-gcd failures and 108 clean11 failures exhaust the residue

@@ -1,0 +1,14 @@
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-one-exterior-dead-second-tail 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-one-exterior-dead-prefix 4
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-four-ghost-clock-obstruction 4
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-low-clock-last-ghost 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-comparison-norm 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-squarefree-quadratic-complete 6
+Verified 6 direct mathematical endpoint manifests and all entries.
+Stage-5 live: resultant 21*y^2*(8*y-5)*positive quartic.
+Stage-6 live: sextic Sturm signs -inf [1, -1, -1, 1, 1, -1, -1], +inf [1, 1, -1, -1, 1, 1, -1]; no real root.
+Stage-6 live: exceptional denominator, both rational candidates, and smaller d=1 hull checked.
+p=19, simple irreducible-factor degrees=[2, 10], lc=2
+p=19, simple t=12+4u, u^2-u+2=0; W squarefree factor degrees=[1, 1, 5]
+p=29, simple irreducible-factor degrees=[1, 5, 6], lc=13
+Both one-exterior low-clock dead-second layouts excluded.

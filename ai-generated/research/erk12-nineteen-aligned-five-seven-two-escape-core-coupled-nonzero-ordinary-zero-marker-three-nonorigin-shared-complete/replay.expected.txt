@@ -1,0 +1,2 @@
+Three nonorigin shared roots: all 360 distinct sixth/seventh frames fail at the true eighth/ninth.
+Three nonorigin shared roots: all 60 paired sixth/seventh frames fail at the true eighth through tenth.

@@ -1,0 +1,5 @@
+Combined paired-frame residual and actual adjacent donor coefficient: exact.
+midpoint first: 4 unit-led scale projections and original tenth exclusions.
+midpoint second: 4 unit-led scale projections and original tenth exclusions.
+reflected: 4 unit-led scale projections and original tenth exclusions.
+cross: 8 unit-led scale projections and original tenth exclusions.

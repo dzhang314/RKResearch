@@ -1,0 +1,14 @@
+actual raw determinant, first undivided marker minor and their guards: exact
+exact raw midpoint first norm stripped 0 (0, 60, 93, 15) (0, 45, 75, 15)
+exact r pseudo 0 (0, 2, 181, 187) 86
+exact r norm with leading multiplier 0 (0, 0, 547, 569) 292894
+exact raw midpoint projected degree 0 1898
+exact raw midpoint first norm stripped 1 (0, 72, 111, 15) (0, 57, 93, 15)
+exact r pseudo 1 (0, 2, 229, 235) 110
+exact r norm with leading multiplier 1 (0, 0, 691, 713) 460966
+exact raw midpoint projected degree 1 2354
+both exact norms preserve degrees 1898/2354; exact artifact degree 1110 and genuine scale degree 576
+exact S=1 and r=1 finite witnesses in the stripped original projections
+both exact raw marker minors vanish at the full singular witness; true R1 also vanishes
+verified all exact artifact finite-lift strata including 40 genuine z=0 lifts, not residue discards
+all 576 ordinary unit-guarded scales fail the original clean-eleventh compatibility

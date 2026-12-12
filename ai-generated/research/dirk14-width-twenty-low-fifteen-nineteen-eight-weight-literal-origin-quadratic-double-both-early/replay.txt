@@ -1,0 +1,12 @@
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-projective-nineteen-complete 10
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-projective-seventeen 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-rational-reducibility 6
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-finite-parameter-spectrum 6
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-quadratic-transitive 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-quadratic-double-fourth-fifth 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-quadratic-double-first-three-fourth 6
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-quadratic-double-first-three-fifth 6
+Verified 8 direct mathematical endpoint manifests and all entries.
+Both early collision: 60 third/fourth/fifth residue role assignments.
+Two medium heads: regular banks, refined diagonal/primitive, and nonunit fourth planes/points excluded.
+Both small, regular third-only medium, and singular fourth-only medium all excluded.

@@ -1,0 +1,9 @@
+single quadratic field: n, kappa, old Q, old T -20*Z - 13 9*Z - 20 x**2 + 13 - 11*Z*x + 18*Z - 17 x**2 + 19*Z - 2*x + 14*Z - 16
+initial actual fit determinant, compensated ell 6*Z - 18 [10*Z + 18, 19*Z + 16, -20*Z - 3]
+unit determinant of both original old squares; k,u 22 - 14*Z -22*Z - 3 4 - 11*Z
+unit-leading actual augmented tenth deflation -14*Z - 23*x**2 + -19*Z - 1*x
+actual compensated tenth residue, coefficient pivots 0 [((0, 1, 2), 10*Z + 21), ((0, 1, 3), 20 - 20*Z), ((0, 2, 3), 11*Z + 7), ((1, 2, 3), 14*Z + 8)]
+actual head/scaled unweighted tap moments/W, square residual, tap numerator gcd [-23*Z - 23, 14*Z - 18, 8 - 9*Z] -16*Z - 1 -6*Z - 5 1
+actual compensated tenth residue, coefficient pivots 2 [((0, 1, 2), -23*Z - 21), ((0, 1, 3), 19 - Z), ((0, 2, 3), 4*Z - 8), ((1, 2, 3), 4*Z + 11)]
+actual head/scaled unweighted tap moments/W, square residual, tap numerator gcd [-22*Z - 3, 9 - 9*Z, 14] 23*Z - 16 0 1
+supported tenth residue only; no eleventh calculation 2

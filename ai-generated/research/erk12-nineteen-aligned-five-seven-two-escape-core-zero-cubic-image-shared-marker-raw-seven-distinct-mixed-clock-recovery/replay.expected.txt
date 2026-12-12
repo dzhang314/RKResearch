@@ -1,0 +1,4 @@
+distinct mixed pair: old harmonic sum and product are rationally fixed by the two clocks
+clean tenth: the original driver is rational in its clock and the grade constraint is linear in the raw clock
+host residue 849 : only new simultaneous slope degeneracy (a,y)=(7/3,1) is impossible
+host residue 216 : only new simultaneous slope degeneracy (a,y)=(7/3,1) is impossible

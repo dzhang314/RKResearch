@@ -1,0 +1,4 @@
+double-conic raw marker: the only extra common real factor forces zero raw amplitude exactly
+both exact projections degree 75 with the same guarded degree-56 divisor
+all 19 ordinary scales fail the true aggregate-column clean tenth at host residue 849
+all 19 ordinary scales fail the true aggregate-column clean tenth at host residue 216

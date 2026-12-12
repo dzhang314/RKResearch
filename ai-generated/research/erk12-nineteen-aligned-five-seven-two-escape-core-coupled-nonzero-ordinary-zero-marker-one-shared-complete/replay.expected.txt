@@ -1,0 +1,5 @@
+Place 805: singular and degree-drop gates; two live ordinary candidates fail original ninth-to-tenth advance.
+Place 256: singular and degree-drop gates; two live ordinary candidates fail original ninth-to-tenth advance.
+Place 464: singular and degree-drop gates; two live ordinary candidates fail original ninth-to-tenth advance.
+Place 1146: singular and degree-drop gates; two live ordinary candidates fail original ninth-to-tenth advance.
+Place 1354: singular and degree-drop gates; two live ordinary candidates fail original ninth-to-tenth advance.

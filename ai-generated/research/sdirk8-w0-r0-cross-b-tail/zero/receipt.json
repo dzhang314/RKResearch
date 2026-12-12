@@ -1,0 +1,75 @@
+{
+  "a_tail_driver_sha256": "f321ce53a870bc60b69c47b08d3c3eb8bfab74e102dc04e2f8bc5514f1fc9adb",
+  "a_tail_one_receipt_sha256": "4dd842349fdfe8dfa058b987daf952a79b2c1ee6837d7f47bc1938b1e066ef48",
+  "a_zero_driver_sha256": "defb9b51a6cef1b4a1a047c5609d5b4f660c054f189134313e63e4746f72d98c",
+  "a_zero_receipt_sha256": "d1de6b35b9db5e38c5a7b70f0d524e728cd77d87071d97037f426e92ac576504",
+  "b_one_driver_sha256": "46d0b628d500de11f88a7ac4b1f7d0b57808c0eabd8b41db611d1f8350786927",
+  "b_one_receipt_sha256": "6aecdde04c21a81dba791d218fa0df2eeffcade69ebdedaf88796c2a45d6fbaf",
+  "caps": {
+    "exact_divisions": 0,
+    "input_file_bytes": 65536,
+    "output_total_bytes": 32768,
+    "packed_bits": 62464,
+    "packed_products": 600,
+    "scalar_bits": 992,
+    "scalar_products": 10000
+  },
+  "coefficient_bound_bits": 969,
+  "generator_sha256": "c20106e95c60b209662a3aa6dfc18802ef308f1fba7c9efebcd821566013ac5a",
+  "helper_receipt_sha256": "9103a721cf8b5315138be0dd201179d783ae43ecd2270af63fe149c8cc4775f4",
+  "helper_sha256": "dc165890327a49cb2fc066a845a5d0ad2cd421864207e4ec04cf95052e8bfab9",
+  "input_pins": {
+    "ai-generated/lean/RKCert/ReviewedNative/IntegerPackedExprEquality.lean": "6e535e8654cdabea58bce606862db5b9eb944a9d2fcf93b5a6f99393d52212ed",
+    "ai-generated/lean/RKCert/ReviewedNative/IntegerPolyPacking.lean": "be5b6b5b11ceed0cadff4f6506e52704644f07d27be848d382577e5a010b3227",
+    "ai-generated/lean/RKCert/ReviewedNative/IntegerPolyRootReplay.lean": "d7a42435ce2da4685b0a57fb85fb6dc776922be63f57536478fd7353e0a16387",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticTimeCarry.lean": "a50037d4e997cef3768a8462764df1d4faf8c6f56631071cc480419ce9944649",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0C1ClockData.lean": "a42901ddeb506f63f22e463a7b655e2dcc4fecc3508f4c3427da9e09f23182ac",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0C1StrictData.lean": "71226f6ed99ca9e44fcfedfdec23026efa4ec14b1071f7d0d120ba0daaae4ef0",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0C2ClockData.lean": "ce642245943ffc4e1f29fd13c86926435e08dc5e8f625de25f79eca95bebc52c",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0C2StrictData.lean": "317038d682889560221a603745e08372e4bae348fc01376f66af4d8d60b7e19d",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R0CrossAPilot.lean": "a33dcb8c5ff9e3f91c559ca86de7854f84c0f7ae19b7710b761455bc3a8a15e0",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R0CrossBAssembly.lean": "b5d2fe09fb6a3bfcd8ca12fd071a0ce6a7f31f1f5c43d244c20c8a279471f512",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R0CrossBCAssembly.lean": "2f72c6685cbdc2228aa55c5d42b05f5b2202289fe17a233c3697e1e7fe1b8df2",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R0CrossBOneChecked.lean": "be08070094f416567d7ef7e13a321895710cf980f1644d2207f1f909fc93b22f",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R0CrossBOneData.lean": "c6e5d2c2bfe02adcfe4f384e52b260796b4edcfbc948df6aea4bf475a006ca49",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R0TapeAssembly.lean": "e0bea679a742c968113a314e4879cbe04648f7a7cf9917f4a74110a8e6b734e4"
+  },
+  "lean_sha256": "2f27711b8a4f1190a7bb5180e7ad804b06630ef9dac6b710c81da273f642d883",
+  "observed": {
+    "exact_divisions": 0,
+    "packed_bits": 62397,
+    "packed_products": 565,
+    "scalar_bits": 960,
+    "scalar_products": 9710
+  },
+  "order_sha256": "637b3243b2ca75af93fb5b9b49f22c3597459116f4f2a6708665e8310a1fe852",
+  "radical_limb": 0,
+  "radix_exponent": 1024,
+  "raw_radical_fold": [
+    [
+      0,
+      1
+    ],
+    [
+      4,
+      -1
+    ],
+    [
+      6,
+      -10
+    ]
+  ],
+  "scope": "one remaining signed B cross limb only",
+  "selector": "cross-b-zero",
+  "signed_expression": "c1.c*c2.a - c1.a*c2.c",
+  "strict_bound_bits": 960,
+  "time_widths": [
+    28,
+    33,
+    29,
+    33,
+    61,
+    33,
+    28
+  ]
+}

@@ -1,0 +1,4 @@
+dirk14-width-twenty-low-nineteen-fourth-double-rank-zero-zero-pool-pair-third-debut 2
+dirk14-width-twenty-deficient-twelfth-low-nonplateau-complete 5
+Verified 2 direct mathematical endpoint manifests and all entries.
+{"dual_agreements":105,"ledger_sha256":"6104fead21cffc21dfec58715545da12094843e48647ff8c7e38ffca8c500de1","prime":643,"product":307,"roles":105,"roots":[69,101,265,322,379,543,575],"zero_roles":[]}

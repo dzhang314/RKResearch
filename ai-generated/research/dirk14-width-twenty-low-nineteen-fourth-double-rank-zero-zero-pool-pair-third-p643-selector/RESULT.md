@@ -1,0 +1,3 @@
+# Excluded: the third proper debut for the two-clean zero-pool pair
+
+The split-prime replay agrees on all 105 roles in both exact constructions. The product of their residual coefficients is 307 modulo 643, so none vanishes. The specialization argument in the selector README then rules out the third distinct nonzero retained debut for the original zero-pool active pair with two weighted exterior cleans and the literal unweighted first ghost. Together with the pinned source theorem, its earliest pole cannot occur in any of the first three such debuts. Later placements and three-exterior-clean cases are not covered. This does not change the unrestricted 20–21 stage interval.

@@ -1,0 +1,3 @@
+Active quadratic distinct receivers: exact degree-60 projection leaves one irreducible degree-28 field; reused harmonic labels fail.
+Active quadratic distinct receivers: full-degree simple place above 29 recovers both ordered harmonic and receiver pairs.
+Active quadratic distinct receivers: every old stage-ten rank is three, and both genuine residual roots violate the original square in all four assignments.

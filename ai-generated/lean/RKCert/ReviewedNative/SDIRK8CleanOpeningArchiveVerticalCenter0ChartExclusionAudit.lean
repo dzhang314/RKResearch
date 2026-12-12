@@ -1,0 +1,3 @@
+module
+import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveVerticalCenter0ChartExclusion
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.VerticalCenter0TerminalCert.actual_oriented_center_zero_impossible

@@ -1,0 +1,4 @@
+midpoint first: 4 complete distinct-six/seven extra-factor exclusions.
+midpoint second: 4 complete distinct-six/seven extra-factor exclusions.
+reflected: 4 complete distinct-six/seven extra-factor exclusions.
+cross: 8 complete distinct-six/seven extra-factor exclusions.

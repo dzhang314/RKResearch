@@ -1,0 +1,3 @@
+p=107, L7' split degrees 1,1,1,1,2; absolute degree 2
+roles=30, independent primitive evaluations agree
+zero (endpoint,omitted) roles: []

@@ -1,0 +1,3 @@
+20 split fixed-label pairs: all actual stage-nine row identities checked
+60 degree-38 resultants, 60 exactly deflated degree-eight polynomials; 20 constant gcds
+distinct off-fixed common-ratio raw8/raw9 branch excluded; general real ERK12 remains 19–20

@@ -1,0 +1,14 @@
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-one-exterior-dead-third-calibrated 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-one-exterior-dead-third-late-ghost-norm 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-chronology-join 4
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-comparison-norm 5
+Verified 4 direct mathematical endpoint manifests and all entries.
+p=397 full degree 390 lc=46; 397 exact evaluations; coefficient sha256=04285f59f1e0164b1d720363e5bd4bd38db1418c971900afabf2d43bccfda379
+factor degree 2, modulus sha256=775ac5136705bdc45c1ee424a5c33785fbfcf69eaebeb74833df80a5c83bcf1a: 4 linear roots, 1 ordered S role, quartic gcd 1
+factor degree 2, modulus sha256=8d5c576cca43e0fc89820c7d5be336b06274dfc1d57daa10d2fe54b6eed2a70a: 4 linear roots, 1 ordered S role, quartic gcd 1
+factor degree 3, modulus sha256=c6a8bf0f0622a21c390b9b6cb76c423f94a07ce4bf24ce4ac0649365c104e7aa: 4 linear roots, 1 ordered S role, quartic gcd 1
+factor degree 7, modulus sha256=48723e285cfe32c969ff7f9bd25b814fe03e3e5e6b4e185a456b64310f622881: 3 linear roots, 1 ordered S role, quartic gcd 1
+factor degree 9, modulus sha256=42f4afea9d03ad33d7c8d1b14f1e20166183db0c193bdd272fb904943d146369: 4 linear roots, 1 ordered S role, quartic gcd 1
+factor degree 140, modulus sha256=759745742f45dfa5e4d00730c9b67ae8c3fde9116e36c1e74a43dfa53798148c: 4 linear roots, 1 ordered S role, quartic gcd 1
+factor degree 227, modulus sha256=a421cf7cd4faddbc8042a876aac85451d31995835765af54b1a3c6590e7f60da: 3 linear roots, 1 ordered S role, quartic gcd 1
+All seven residue fields exclude the actual fourth proper label.

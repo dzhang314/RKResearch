@@ -1,0 +1,11 @@
+actual raw determinant, first undivided marker minor and their guards: exact
+exact S=1 and r=1 marker identities in the nonmidpoint coefficient field
+exact first receiver projection in the quartic field (3, 0, 45, 75, 15)
+quartic r pseudo in the cubic S quotient 0 86
+quartic scaled S norm degree 0 11990
+first exact scale projection degree 1898 after the verified leading multipliers
+first exact degree-1110 artifact division, with degree-788 residual
+exact quartic singular prefix for both marker minors
+unit first leader and disjoint exact-artifact residue; second integral equation used only in residue
+all quartic artifact strata verified with actual-witness and unit-leader tests
+all 576 ordinary scale residues fail the original required clean eleventh

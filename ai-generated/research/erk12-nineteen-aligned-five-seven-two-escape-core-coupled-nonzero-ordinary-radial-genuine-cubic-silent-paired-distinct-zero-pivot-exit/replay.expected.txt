@@ -1,0 +1,3 @@
+degree-20 place (31,5), S=13: two untapped late roots and two full-degree true tenth roots
+two orientations: 8 and 8 actual eleventh prefixes with unit inverses and quadratic twelfth / divided-square gcd 1
+no silent paired-six/seven distinct-eighth/ninth tableau with zero old marker pivot

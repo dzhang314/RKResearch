@@ -1,0 +1,3 @@
+Distinct mixed pair: exact virtual b=a removal, scale projection degree 518, guarded squarefree degree 209.
+Exact degree-38 raw harmonic collision, both simple unique lifts at 38 residue scale slots.
+All 59 other scales fail both true tenth row statuses (raw degrees (2,1,1,1), clean (5,4,4,4)); every donor/marker and scalar-substitution guard checked.

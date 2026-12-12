@@ -1,0 +1,3 @@
+Actual raw9 impossible: exact diagonal factor, quartic constant gcd, sextic zero-fit reconstruction.
+Paired clean9 has a guarded degree-68 scale projection, with 22 real scales; all exceptional scales excluded.
+All 68 scale residues: actual original tenth-row matrices agree and both statuses have constant gcd.

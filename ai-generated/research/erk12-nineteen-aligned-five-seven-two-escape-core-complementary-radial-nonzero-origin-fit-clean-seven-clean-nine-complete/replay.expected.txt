@@ -1,0 +1,3 @@
+Actual paired V8 and isolated origin donor identities, with the true singular branch.
+Exact guarded clean9 scale projections: paired 138, origin-donor 68, with all exceptional paired scales checked.
+All 206 distinct scale residues fail both tenth statuses in the original augmented matrix.

@@ -1,0 +1,3 @@
+The original raw-origin donor gives one guarded quadratic and a zero input-driver rebate.
+The exact guarded raw ninth projection has full degree 74.
+All 74 residue degrees: original tenth-row matrices agree and both statuses have constant gcd.

@@ -1,0 +1,5 @@
+Clean-first equal pair: exact scale projection degree 125, squarefree guarded degree 76.
+Clean-first: exact exceptional lifts and 23 regular forward tenth slots excluded at 1609.
+Exact zero-clock donor coefficient, raw-first outer degree 478 and guarded squarefree degree 171.
+Raw-first: exact zero-clock and exceptional lifts, and 55 regular forward tenth slots excluded at 1697.
+Both actual tenth statuses fail: the raw/clean first deflated leaders have degrees 2 and 5.

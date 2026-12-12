@@ -1,0 +1,2 @@
+Exact cubic degree-drop exclusion and quartic ratio projection degree 35, guarded degree 15.
+All 15 scale slots: unit harmonic reconstruction and nonzero slope separation determinant.

@@ -1,0 +1,1 @@
+The fixed terminal polynomial has degree six and X*F has degree-seven coefficient 132.

@@ -1,0 +1,2 @@
+Outside the exact exceptional cubic the origin-row minors force a zero adjacent tap.
+The exact cubic coefficient field has one recovered pair and also forces zero adjacent tap.

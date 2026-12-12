@@ -1,0 +1,3 @@
+Both clean rows: exact degree-30 scale projection, degree-5 true drops excluded, 14 regular scale slots.
+Linear harmonic recovery and affine/raw anchor guards: all 14 scale slots and both clean orientations.
+Actual tenth minors: both statuses excluded (raw 3,2,2,2; clean 4,3,3,3).

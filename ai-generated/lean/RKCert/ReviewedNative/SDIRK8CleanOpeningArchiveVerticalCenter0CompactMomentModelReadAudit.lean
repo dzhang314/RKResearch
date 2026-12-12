@@ -1,0 +1,7 @@
+module
+public import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveVerticalCenter0CompactMomentModelRead
+
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.VerticalCenter0MomentModel.actual_center_zero_packed_Q
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.VerticalCenter0MomentModel.actual_center_zero_packed_moment
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.VerticalCenter0MomentModel.compact_center_zero_Q_map
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.VerticalCenter0MomentModel.shifted_right_moment_map

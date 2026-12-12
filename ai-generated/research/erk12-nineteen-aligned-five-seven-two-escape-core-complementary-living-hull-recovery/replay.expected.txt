@@ -1,0 +1,2 @@
+exact projective matched-clock and forward scale relations
+exact monic interpolation, guarded marker residue, and late W ratio

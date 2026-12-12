@@ -1,0 +1,16 @@
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-one-exterior-dead-third-terminal-live 6
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-one-exterior-dead-third-calibrated 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-one-exterior-dead-third-terminal-ghost-closed 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-one-exterior-dead-third-stage-seven-closed 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-comparison-norm 5
+Verified 5 direct mathematical endpoint manifests and all entries.
+P9: p=727, degree 540, leader 82, factors [8, 46, 225, 261]; coefficient sha256=81bca00a4c3ec6f3db5fbe5686c9e8a91f4ee221de7d73fa4935a244c8b7ad3a
+P15: p=727, degree 435, leader 318, factors [2, 84, 349]; coefficient sha256=c9deacf30be51aea267e5c3bbc88c80d267143815bdb67fd2fe3d181e0ca3a81
+P9 factor 8, modulus sha256=fb0afd03150f41fd7968e673c146492f6c32be36891b6e3775cd82c660187b9d: 3 linear roots; linear live pair; fourth gcd 1
+P9 factor 46, modulus sha256=bd45226e90af766ce9df9dd59a68a53e63dbbb214643c9b3d09890f6449507c1: 4 linear roots; linear live pair; fourth gcd 1
+P9 factor 225, modulus sha256=eb0cb1fc8b8dc4842abfedfa3d74539c252d05925a0a9265e1c99c506a37d34c: 5 linear roots; linear live pair; fourth gcd 1
+P9 factor 261, modulus sha256=f3820341fc7d1df21fff39c478e6e64ca94c5185777b3d74773f2e6fae5bacf6: 4 linear roots; linear live pair; fourth gcd 1
+P15 factor 2, modulus sha256=04d5095f2f10abf9f3531d28eafd61d057bb04b0180630e7410940fda25fe928: 3 linear roots; linear live pair; fourth gcd 1
+P15 factor 84, modulus sha256=cb7b8733766c1e3bafecdf201bc17222fce40b8e9a9f5af6ff41ce2a62b1f896: 3 linear roots; linear live pair; fourth gcd 1
+P15 factor 349, modulus sha256=87ba2bedfc74ec311a2759500a980c533745389b5a42df89d0a0391720d7962e: 1 linear roots; quadratic live pair; fourth gcd 1
+Both terminal-live norm branches exclude the fourth proper label.

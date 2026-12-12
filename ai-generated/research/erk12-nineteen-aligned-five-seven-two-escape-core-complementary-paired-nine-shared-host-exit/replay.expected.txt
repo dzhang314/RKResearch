@@ -1,0 +1,4 @@
+exact S projection: degree 18, divided by guarded r²
+host residue 849 : 16 full-degree scales, both active orientations and two p roots; 64 inconsistent hulls
+exact S projection: degree 18, divided by guarded r²
+host residue 216 : 16 full-degree scales, both active orientations and two p roots; 64 inconsistent hulls

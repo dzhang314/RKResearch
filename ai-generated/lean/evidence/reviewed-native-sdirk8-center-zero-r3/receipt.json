@@ -1,0 +1,142 @@
+{
+  "base": 1073741824,
+  "carry": [
+    -402,
+    -914,
+    -1132,
+    -783,
+    -617,
+    -984,
+    -1256,
+    -957,
+    -750,
+    -849,
+    -1030,
+    -951,
+    -970,
+    -799,
+    -705,
+    -698,
+    -482,
+    -251,
+    -128,
+    -48
+  ],
+  "input_slot_lengths": [
+    [
+      10,
+      9,
+      9
+    ],
+    [
+      10,
+      9,
+      9
+    ],
+    [
+      7,
+      6,
+      6
+    ]
+  ],
+  "l1_bound": 30339216,
+  "lean_file": "SDIRK8CleanOpeningArchiveVerticalCenter0R3ResidueCarry.lean",
+  "lean_sha256": "f5f2cf21bc910ad13f87faac9bccf33f6eb3e0a335af91c65b3c27e0cce55cc4",
+  "oriented_cubic": [
+    565,
+    675,
+    284,
+    1
+  ],
+  "previous_pure_stdout_sha256": "828fcd294b60afe822d8d81fc930456fc29a950a10a7af77067429baa47cf738",
+  "prime": 1031,
+  "quotient": [
+    732,
+    792,
+    751,
+    133,
+    589,
+    1024,
+    774,
+    306,
+    613,
+    662,
+    780,
+    470,
+    817,
+    246,
+    582,
+    455,
+    43,
+    177
+  ],
+  "raw_degree_bound": 22,
+  "raw_signed_reduced": [
+    0,
+    0,
+    33,
+    457,
+    509,
+    154,
+    983,
+    78,
+    485,
+    164,
+    18,
+    190,
+    967,
+    956,
+    523,
+    968,
+    12,
+    51,
+    174,
+    823,
+    177
+  ],
+  "remainder": [
+    882,
+    754,
+    322
+  ],
+  "samples": [
+    -11,
+    -10,
+    -9,
+    -8,
+    -7,
+    -6,
+    -5,
+    -4,
+    -3,
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "scope": "R3 only; no S, moments, terminal, row, or independent cofactor.",
+  "slots": [
+    21,
+    4,
+    18,
+    20
+  ],
+  "source_pins": {
+    "Column0": "8102ab555d4c3f9f9a300a0d035f28d395364511485d819bc0250838dfc89be5",
+    "Column1": "c2de06c8375a7d5ccfe932bc4015282afedd07f62078cf9b81f5d13e33029dda",
+    "Column2A": "5ef48e487b5f5755c4947f927bc987a533a308087c04f3edacaa8fe483fb3032",
+    "Column2Tail": "9f5387aac671ca870409cbdd9982ac678d1e2c48b6631ddf2ced597017481b4f",
+    "FourthCofactorRead": "e746f280406cdcd4b1c4e288e9cb53bd198f804fc8a33258852ddc3500f72cba",
+    "R2ResidueUnit": "6ecf83646ed39374f4d90428d731b600294b1b8ee1a19b3527db6ba84f2b0605"
+  }
+}

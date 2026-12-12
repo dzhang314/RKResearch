@@ -26,3 +26,9 @@ the 30-slot tape for the numerator with common denominator is prefixed
 by exactly three zeros, and the outer scalar acts on its evaluation.
 The target bridge does not identify the evaluated tape with the
 determinant. The target module passes all six public axiom checks.
+
+The conditional endpoint is also verified in stock Lean 4.36.0.
+It requires two independent hypotheses: the bare determinant agrees
+with four residue tapes in the time quotient, and those tapes equal
+the scalar multiples of the shifted target tapes. Both hypotheses
+remain to be certified. The outer scalar is outside packing.

@@ -1,0 +1,1 @@
+Primitive of the fixed terminal polynomial: nonzero at all five interior labels and 1/42 at the terminal.

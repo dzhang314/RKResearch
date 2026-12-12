@@ -1,0 +1,3 @@
+fixed endpoint weights, midpoint weight and signed residue constant 1/1764 verified exactly
+ordinary Cauchy normalization k/eta=1/(1323 D5(2t) lambda_T), including an occupied midpoint
+two-head signed residue recovery is invertible even with zero pooled h; no tableau existence claim

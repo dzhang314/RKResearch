@@ -1,0 +1,17 @@
+degree-drop factor: residue F,G, transverse, partial G_r 0 0 33 37
+centre recovered r candidates at t=3: lead G and numerator/denominator 44 46 10 degrees 373 374
+auxiliary exact t eliminant degree 286 at modulus 0
+M and first jet 0 exact t gcd degree 179 at t=3 0
+M and first jet 1 exact t gcd degree 179 at t=3 0
+M and first jet 2 exact t gcd degree 179 at t=3 0
+M and first jet 3 exact t gcd degree 179 at t=3 0
+M and first jet 4 exact t gcd degree 179 at t=3 0
+M and first jet 5 exact t gcd degree 179 at t=3 0
+M and first jet 6 exact t gcd degree 179 at t=3 0
+M and first jet 7 exact t gcd degree 179 at t=3 0
+M and first jet 8 exact t gcd degree 179 at t=3 0
+M and first jet 9 exact t gcd degree 179 at t=3 0
+M and first jet 10 exact t gcd degree 179 at t=3 0
+M and first jet 11 exact t gcd degree 179 at t=3 0
+exact common t factor and mod derivative 140 3
+F r-leader, F_r, two clock jet reductions and second matrix maximal minors 29 35 27 27 [23, 46, 21, 20]

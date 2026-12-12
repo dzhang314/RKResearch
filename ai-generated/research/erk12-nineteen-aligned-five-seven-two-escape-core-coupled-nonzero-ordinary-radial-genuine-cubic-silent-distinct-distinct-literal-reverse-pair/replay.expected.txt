@@ -1,0 +1,3 @@
+the original paid moment ratios and both reverse compensated row identities check exactly
+the matched-head square filter requires neither a nonzero ratio nor division by the head
+no early unit copy; literal 15/16 match at a new nonunit clock in the regular distinct chart only

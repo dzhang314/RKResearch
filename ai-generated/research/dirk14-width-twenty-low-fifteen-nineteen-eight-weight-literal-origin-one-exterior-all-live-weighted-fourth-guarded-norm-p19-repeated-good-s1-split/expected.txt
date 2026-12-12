@@ -1,0 +1,11 @@
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-one-exterior-all-live-weighted-fourth-guarded-norm-p19-crt-phase-b-screen-receipt 7
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-one-exterior-all-live-weighted-fourth-guarded-norm-p19-discriminant70-division 7
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-one-exterior-all-live-weighted-fourth-guarded-norm-p19-weighted-coordinate-reconstruction-receipt 11
+Verified 3 direct mathematical endpoint manifests and all entries.
+factor {"name":"previously screened simple-good","degree":4788,"multiplicity":1,"mass":4788,"coefficients_sha256":"38d4eb5c8f887ca234c4c5b63785666bb878a8f7e21f8176e19e34b98db72e7e"}
+factor {"name":"zero-clock kept separate","degree":1,"multiplicity":12,"mass":12,"coefficients_sha256":"1766c33e970d7cc0c8e43bb02acb877f2eee9cf3076751458d0446975d979325","coefficients":[7,1]}
+factor {"name":"repeated-good all","degree":120,"multiplicity":6,"mass":720,"coefficients_sha256":"c37e8f7f20682524a32ac2b129300860e52bf28e1d11c9a32d1c73cf60cb4d56","coefficients":[1,15,8,3,1,6,4,5,4,15,5,11,14,11,15,7,10,10,3,5,18,6,3,11,3,1,5,18,1,12,0,12,7,7,18,10,13,9,16,15,7,8,3,4,17,17,16,17,10,12,10,11,11,4,2,5,17,14,8,8,5,5,9,7,7,12,11,1,12,15,8,18,6,2,18,11,4,6,5,3,0,14,15,2,0,12,16,1,6,12,4,13,3,18,14,9,17,18,1,14,6,13,10,16,14,10,3,3,11,16,10,0,14,5,6,4,4,12,5,15,1]}
+factor {"name":"repeated-good singleton role","degree":0,"multiplicity":6,"mass":0,"coefficients_sha256":"080a9ed428559ef602668b4c00f114f1a11c3f6b02a435f0bdc154578e4d7f22","coefficients":[1]}
+factor {"name":"repeated-good multiple roles","degree":120,"multiplicity":6,"mass":720,"coefficients_sha256":"c37e8f7f20682524a32ac2b129300860e52bf28e1d11c9a32d1c73cf60cb4d56","coefficients":[1,15,8,3,1,6,4,5,4,15,5,11,14,11,15,7,10,10,3,5,18,6,3,11,3,1,5,18,1,12,0,12,7,7,18,10,13,9,16,15,7,8,3,4,17,17,16,17,10,12,10,11,11,4,2,5,17,14,8,8,5,5,9,7,7,12,11,1,12,15,8,18,6,2,18,11,4,6,5,3,0,14,15,2,0,12,16,1,6,12,4,13,3,18,14,9,17,18,1,14,6,13,10,16,14,10,3,3,11,16,10,0,14,5,6,4,4,12,5,15,1]}
+exact partition {"retained_mass":732,"zero_clock_mass":12,"singleton_mass":0,"multiple_mass":720,"discarded_in_this_test":0,"unmodified_S1":"2385991de816c5cc7ee5dc49b4003ec28e4bff88b7edcde680405637dd26be51"}
+No role, field, diagonal guard, or projective fifth equation tested.

@@ -1,0 +1,61 @@
+{
+  "affine_limb_source_sha256": "93fc6a38bec61605f587eb620a74b0dd0f8dd303ddf273d256ce2677306716b5",
+  "arithmetic": {
+    "max_power": 197,
+    "model_mul": 27,
+    "register_bits": 2631
+  },
+  "baseline": "36f07d85a89c13af57ae35cb1d4a0aff15505910",
+  "caps": {
+    "max_bits": 4096,
+    "max_model_mul": 64,
+    "max_power": 200,
+    "max_weight_cells": 24
+  },
+  "direct": {
+    "graded_terms": 21,
+    "register_bits": 2635
+  },
+  "generator_sha256": "92ced6571b8fca6b770cee887d769ae2efc54428ba23ec31c0730ea26b0f9fd8",
+  "helper_sha256": "6acdbbbe51d151f910c9f2eb0140847c2c1939a7edbcbd45cf026ce07d7875eb",
+  "order_sha256": "5a9c9c79cfe9ba4384a277e02b3699c680c56acab936357d26eb1721ada1b3d5",
+  "original_full_literal_sha256": "6d10596d9a9709c71e027f4b0b7354ea13155840ac83301f5d29f4600b15a6f2",
+  "out_sha256": "a829151e09a0f672dfc9df9e92408ff2fcd661e23994b1385b4163d3e9e0cbc6",
+  "prior_failed_source_sha256": "d2d70c92b8931c98df1c54d463cd133e85712db3dd74647dde257d46a4ba5686",
+  "row_join_source_sha256": "66ce6448bc200d68d52455acf430e7a4c4dffabd6359282797debe55fa3fbb80",
+  "rows": [
+    {
+      "exponent": 197,
+      "r": 0,
+      "temporal_index": 2,
+      "weights_nonzero": 6
+    },
+    {
+      "exponent": 102,
+      "r": 1,
+      "temporal_index": 1,
+      "weights_nonzero": 7
+    },
+    {
+      "exponent": 7,
+      "r": 2,
+      "temporal_index": 0,
+      "weights_nonzero": 8
+    }
+  ],
+  "scope": "only strict W/W ff temporal coefficient 2, staged rows r=0,1,2",
+  "source_pins": {
+    "A01SixModel": "eaaafb1c523818d9271ae1e572dd74ae9f3fd7b9ffec1d970de3692fd10cce3c",
+    "I38FiveData": "189093d276f5b987d35bcb07178031fff351e22b4047d0888fd96137763408a4",
+    "I38FiveMomentBank": "467a48ddf4f368da266b99f77f39db723ff12080f8f0883076605c15bd326904",
+    "I38GPower34": "f05e658977ba6fc0430c1ea0c08ab9603a7eb92aa74516d4c7896f9b37c5d13b",
+    "I38GPower56": "fcd7a24598c05c683e3ae35ae66ade08f6c597d373b81d6b6329b609ea4559af",
+    "I38GPower7": "0c92a36eacb382826199935b5158b6f87577a97d2256881d84e98fc98004b5c1",
+    "I38GPowerSquare": "4248a050730c8cfa43c3892dde89c68468fd1345e295af1c7581072bc56e3158",
+    "I38MomentLegGrading": "e6c80e188251309d695726d6e9c525a8907147fdad75790b92324150f842bdb1",
+    "I38MomentPowerRead": "c6e5fa2a5a132536d103a0718c055f03a1ee6821e96879c72684b2e6c900073e",
+    "I38ScaleData": "d95c279ce3f90a499d71df711197880bb24f4001c4babee5a4696175f7e1aa28"
+  },
+  "strict_receipt_sha256": "e4b50b8d0d92c13f0c7bdcb44610adfa7b82f3c56d3aa53d1720db48976758ae",
+  "witness_sha256": "c9b8821389d290e451c46a89d39d6fb435d03f9a0ce5df82d8e3ebfc056e1aba"
+}

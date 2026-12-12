@@ -1,0 +1,3 @@
+literal 14 affine reverse row, grade-five scalar primitive and nonzero matched P4(p)=p^4/120 checked
+zero-affine second-double gate has degree at most four after the known match factor; reflected zero excluded
+orientation is unique via 60(s-1)^4/s^2 and the evaluated match solves an affine equation in the earlier field

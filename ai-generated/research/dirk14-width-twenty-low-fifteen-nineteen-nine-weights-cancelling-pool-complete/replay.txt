@@ -1,0 +1,5 @@
+dirk14-width-twenty-low-fifteen-nineteen-seven-pair-mask-prefix 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-distinct-clock 4
+dirk14-width-twenty-low-fifteen-nineteen-rank-four-mask-fourth-obstruction 5
+dirk14-width-twenty-low-fifteen-nineteen-rank-four-mask-separate-weighted-zero 5
+Verified 4 direct mathematical endpoint manifests and all entries.

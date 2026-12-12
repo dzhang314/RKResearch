@@ -1,0 +1,14 @@
+module
+
+import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveMiddleNormalizedReads
+
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.ArchiveQ0.ExteriorPencil.ReducedDeck.empty_push_rear_hop
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.ArchiveQ0.ExteriorPencil.ReducedDeck.left_mark_push_rear_hop
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.ArchiveQ0.ExteriorPencil.ReducedDeck.right_mark_push_rear_hop
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.ArchiveQ0.ExteriorPencil.ReducedDeck.front_mark_cross_read
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.ArchiveQ0.ExteriorPencil.ReducedDeck.rear_mark_cross_read
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.ArchiveQ0.ExteriorPencil.ReducedDeck.hop_clock_view_split
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.ArchiveQ0.ExteriorPencil.ReducedDeck.front_middle_denom_normalized
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.ArchiveQ0.ExteriorPencil.ReducedDeck.rear_middle_denom_normalized
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.ArchiveQ0.ExteriorPencil.ReducedDeck.front_middle_numerator_normalized
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.ArchiveQ0.ExteriorPencil.ReducedDeck.rear_middle_numerator_normalized

@@ -1,0 +1,1 @@
+Active radial affine uncanceled old poles zero and two: both exact quintic fields fail all six original frames.

@@ -1,0 +1,4 @@
+Exact first projection: degree 1122, squarefree guarded degree 241; fixed-ratio factor degree 20.
+At 1609: all 20 virtual ratios have one common scale; 41 ordinary p exclusions and 180 reflected-pair exclusions.
+Exact origin-pair projection: degree 504, squarefree guarded degree 320.
+Origin pair at 1609: 20 virtual ratios have one common scale; 120 moment exclusions and 180 reflected-pair exclusions.

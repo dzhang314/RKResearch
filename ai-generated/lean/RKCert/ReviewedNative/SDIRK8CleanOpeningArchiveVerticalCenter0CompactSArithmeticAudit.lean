@@ -1,0 +1,4 @@
+module
+import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveVerticalCenter0CompactSArithmetic
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.VerticalCenter0MomentModel.read_compact_S_mod_cubic
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.VerticalCenter0MomentModel.read_scaled_compact_S_mul_mu

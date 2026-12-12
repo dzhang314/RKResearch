@@ -1,0 +1,12 @@
+dirk14-width-twenty-low-fifteen-nineteen-seven-pair-mask-prefix 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-distinct-clock 4
+dirk14-width-twenty-low-fifteen-nineteen-max-escape-zero-pool-normalization 5
+Verified 3 direct mathematical endpoint manifests and all entries.
+Exact sign brackets on the actual normalized one-parameter hull:
+theta=-4, role=(4, 6, 3): positive (right-outside).
+theta=-7/2, role=(4, 6, 3): negative (right-outside).
+theta=2, role=(4, 6, 3): positive (left-outside).
+theta=4, role=(4, 6, 3): negative (left-outside).
+theta=-1/2, role=(5, 7, 1): positive (interior).
+theta=-2/5, role=(5, 7, 1): negative (interior).
+Gaussian specialization at 643: 105 nonzero factors; symmetric product 553.

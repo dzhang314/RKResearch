@@ -1,0 +1,7 @@
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-lobatto-one-exterior-complete 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-lobatto-two-exterior-complete 6
+Verified 2 direct mathematical endpoint manifests and all entries.
+3203: nonzero Lobatto nodes 1,212,575,1122,2082,2629,2992.
+20 first triples, 60 fourth roles, 120 two-mask sixth roles including integrality guards.
+4253: nonzero Lobatto nodes 1,630,1120,1930,2324,3134,3624.
+20 first triples, 60 fourth roles, 120 two-mask sixth roles including integrality guards.

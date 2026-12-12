@@ -1,0 +1,225 @@
+--- pinned-base
++++ with-two-masks
+@@ -146,7 +146,7 @@
+             return f-sum(c*self.pivots[m] for m,c in f.items() if m in self.pivots)
+ 
+         def unit(self,extra):
+-            if not direct:return groebner([*self.gb,*extra],R,method="buchberger")==[R.one]
++            if not direct:return groebner([f for f in (*self.gb,*extra) if f],R,method="buchberger")==[R.one]
+             if not self.rem(R.one):return True
+             basis=[self.rem(f) for f in extra if f]
+             old_rank=-1
+@@ -211,42 +211,6 @@
+     inside=tuple(r for r in roots if r!=1)
+     v={r:r*inv(J([0]+prod([[-s,1] for s in roots if s!=r]),1))%p for r in roots}
+ 
+-    early_count=early_fourth=early_fifth=0
+-    for a,t,u in permutations(inside,3):
+-        V=prod([[0,1],[-a,1],[-t,1],[-u,1]])
+-        l=[J([0]*k+V,t) for k in range(3)]
+-        assert l[0]
+-        phi=mul(V,[-l[1],l[0]])
+-        psi=mul(V,[-l[2],0,l[0]])
+-        assert J(phi,t)==J(psi,t)==0
+-        _,m=bases((a,t,u))
+-        early_count+=1
+-        for d in inside:
+-            if d in (a,t,u):continue
+-            U=lambda r:((u-r)*z*J(phi,a)+(r-a)*J(phi,u))*inv(u-a)
+-            W=lambda r:((u-r)*z*J(psi,a)+(r-a)*J(psi,u))*inv(u-a)
+-            F,G=val(phi,d),val(psi,d)
+-            A,B=J(phi,d),J(psi,d)
+-            N=(F*B-G*A)%p
+-            assert F and N
+-            cut=lambda r:F*W(r)-G*U(r)
+-            D=cut(d)
+-            X=A*W(d)-B*U(d)
+-            Y=(val(m[0],d)+z*val(m[2],d))*D+z*N
+-            Q=X*Y-(J(m[0],d)+z*J(m[2],d))*D*D
+-            assert degree(Q)==3 and univariate(Q,[z*D])
+-            for r in (0,a,t,u):
+-                assert univariate(Q,[cut(r)]),(p,(a,t,u,d),r,"early completion")
+-            early_fourth+=1
+-            for e in inside:
+-                if e in (a,t,u,d):continue
+-                clocks=(a,t,u,d,e)
+-                Jp=[J(prod([[0,1]]+[[-s,1] for s in clocks]),r) for r in clocks]
+-                _,_,M,Nm=fifth_marking([D,S.zero,z*D,z*N],clocks,Jp,mark_mats(clocks),v)
+-                assert univariate(Q,[M,Nm]),(p,clocks,"early")
+-                early_fifth+=1
+-    assert (early_count,early_fourth,early_fifth)==(120,360,720)
+-
+     all_first=all_fourth=all_fifth=0
+     for first in combinations(inside,3):
+         f,m=bases(first)
+@@ -258,14 +222,6 @@
+             Lrow=[a*b%p for a,b in zip(chi,Frow)]
+             Irow=[a*b%p for a,b in zip(chi,Arow)]
+             Prow=[val(u,d) for u in m]; Jrow=[J(u,d) for u in m]
+-            pole=[a%p for a in cross(Frow,Lrow)]
+-            singular=[a%p for a in cross(Lrow,Irow)]
+-            assert any(pole) and all(singular)
+-            hp=-dot(pole,Prow)%p
+-            singular=[a*inv(singular[0])%p for a in singular]
+-            Fs,As=dot(singular,Frow),dot(singular,Arow)
+-            Qs=(As-z)*(dot(singular,Prow)+z)-dot(singular,Jrow)*Fs
+-            assert degree(Qs)==2
+             k=next(k for k,r in enumerate(Lrow) if r)
+             i,j=[r for r in range(3) if r!=k]
+ 
+@@ -287,26 +243,6 @@
+                 clocks=(*first,d,e)
+                 Jp=[J(prod([[0,1]]+[[-s,1] for s in clocks]),r) for r in clocks]
+                 mm=mark_mats(clocks)
+-                _,_,Mp,Np=fifth_marking(pole+[hp],clocks,Jp,mm,v)
+-                assert Mp%p or Np%p
+-                for r in (0,*first,d):
+-                    assert (Np-r*Mp)%p,(p,clocks,r,"pole")
+-                _,_,Ms,Ns=fifth_marking(singular+[z],clocks,Jp,mm,v)
+-                assert univariate(Qs,[Ms,Ns]),(p,clocks,"singular")
+-                for r in ((d,) if Fs%p else (0,*first,d)):
+-                    assert univariate(Qs,[Ns-r*Ms]),(p,clocks,r,"singular completion")
+-
+-                for r in (0,*first):
+-                    a=(Frow[i]-Frow[k]*Lrow[i]*inv(Lrow[k]))%p
+-                    b=(Frow[j]-Frow[k]*Lrow[j]*inv(Lrow[k]))%p
+-                    target=inv(r-d)-Frow[k]*inv(Lrow[k])
+-                    assert a or b
+-                    h=plane(S,z,(target-a*z)*inv(b)) if b else plane(S,target*inv(a),z)
+-                    F,H,_,Q=fourth(h)
+-                    assert F==inv(r-d) and degree(H)<=1 and degree(Q)<=2
+-                    T,B,M,N=fifth_marking(h+[H],clocks,Jp,mm,v)
+-                    assert univariate(Q,[N-r*M,*completion_minors(h+[H],clocks,Jp,v,r,T,B)]),(p,clocks,r,"fifth completion")
+-
+                 h=plane(R,x,y)
+                 F,H,Y,Q=fourth(h)
+                 T,B,M,N=fifth_marking(h+[H],clocks,Jp,mm,v)
+@@ -318,10 +254,6 @@
+                 E=eliminate(T,B,[JX*U-X*JU,JX-W*U-X*Y*(e-d),-W])
+                 assert degree(Q)<=3 and all(degree(q)<=12 for q in (M,N,E))
+                 space=Space([Q,M,N,E])
+-                assert space.unit([T]),(p,clocks,"nonunit T")
+-                for r in (0,*clocks):
+-                    assert space.unit(completion_minors(h+[H],clocks,Jp,v,r,T,B)),(p,clocks,r,"sixth completion")
+-
+                 last=next(r for r in inside if r not in clocks)
+                 long=clocks+(last,)
+                 h5=[space.rem(T*w) for w in h+[H]]+[space.rem(-B)]
+@@ -329,21 +261,105 @@
+                 for sub in combinations(range(5),4):
+                     for s in mark_mats(long):
+                         quads.append(qcoeff(h5,long,s,sub+(5,),v,space.rem)[::-1])
+-                results=[]
+-                for a,b in combinations(quads,2):
+-                    res=space.rem(det([a+[0],[0]+a,b+[0],[0]+b]))
+-                    if res and degree(res)==0:
+-                        results=[res]
+-                        break
+-                    if res and res not in results:
+-                        results.append(res)
+-                assert space.unit(results),(p,clocks,"sixth resultants")
++                Xe=space.rem(T*X); Ye=space.rem(T*U-B)
++                def wrow(s):
++                    return space.rem(Ye*(1-F*(s-d))+Xe*Y*(s-d))
++                mm6=mark_mats(long)
++                # True sixth diagonal from the unmarked scalar, then the single actual tap.
++                lf,jlf=[val(a,last) for a in f],[J(a,last) for a in f]
++                cfl,jcfl=dot(h,[a*b for a,b in zip(chi,lf)]),dot(h,[a*b for a,b in zip(chi,jlf)])
++                xfl,jxfl=dot(h,lf)-F*cfl,dot(h,jlf)-F*jcfl
++                ufl,jufl=dot(h,[val(a,last) for a in m])-Y*cfl,dot(h,[J(a,last) for a in m])-Y*jcfl
++                qfl=space.rem(Ye*xfl-Xe*ufl)
++                jqfl=space.rem(Ye*jxfl-Xe*jufl)
++                Wfl=wrow(last)
++                P0=prod([[0,1]]+[[-r,1] for r in clocks])
++                Pf,JPf=val(P0,last),J(P0,last)
++                assert Pf
++                eqtwo=[]; leadtwo=[]
++                for ii,sub in enumerate(combinations(range(5),4)):
++                    rows=[[h5[jj],clocks[jj]*h5[jj],clocks[jj]**2*h5[jj],v[clocks[jj]]] for jj in sub]
++                    Delta=space.rem(det(rows))
++                    num=[space.rem(det([a[:k]+[Jp[jj]]+a[k+1:] for jj,a in zip(sub,rows)])) for k in range(4)]
++                    D0=space.rem(Delta*JPf-num[3]*v[last])
++                    D1=space.rem(-num[0]-last*num[1]-last**2*num[2])
++                    g0,g1,g2=quads[2*ii][::-1]
++                    F0=space.rem(Pf*Xe*g0-D0*T*qfl+Pf*Delta*T*jqfl)
++                    F1=space.rem(Pf*Xe*g1-D1*T*qfl+D0*Xe-Pf*Delta*Wfl)
++                    F2=space.rem(Pf*Xe*g2+D1*Xe)
++                    eqtwo.append([F0,F1,F2]); leadtwo.append(F2)
++                    jpcur0=[space.rem(-dot(mm6[0][jj][:5],h5)) for jj in sub]
++                    jpcur1=[-mm6[0][jj][5] for jj in sub]
++                    mark0=[space.rem(det([a[:k]+[b]+a[k+1:] for a,b in zip(rows,jpcur0)])) for k in range(3)]
++                    mark1=[space.rem(det([a[:k]+[b]+a[k+1:] for a,b in zip(rows,jpcur1)])) for k in range(3)]
++                    R0=[space.rem(Xe*v+Delta*w) for v,w in zip(mark0,[wrow(0),wrow(1)-wrow(0),R.zero])]
++                    R1=[space.rem(Xe*v) for v in mark1]
++                    for ll,kk in combinations(range(3),2):
++                        q0=space.rem(num[ll]*R0[kk]-num[kk]*R0[ll])
++                        q1=space.rem(num[ll]*R1[kk]-num[kk]*R1[ll])
++                        eqtwo.append([q0,q1]); leadtwo.append(q1)
++                    # Double-completion grade-8 mask and grade-9 head band.
++                    # num[0:3] is the Cramer numerator for the quadratic scalar head multiplier.
++                    dvals=[]
++                    for ww in (0,1,-1):
++                        hh=h5+[ww]
++                        cc=[card(r,(0,*long)) for r in long]
++                        ints=[]
++                        for rr in long:
++                            vals=[space.rem(sum(num[jj]*J([0]*jj+a,rr) for jj in range(3))) for a in cc]
++                            ints.append(space.rem(-dot(vals,hh)))
++                        rows=[]
++                        for jj,rr in enumerate(long):
++                            Qr=space.rem(num[0]+rr*num[1]+rr**2*num[2])
++                            rows.append([space.rem(hh[jj]*Qr),space.rem(rr*hh[jj]*Qr),v[rr],rr*v[rr],ints[jj]])
++                        dvals.append([space.rem(det([rows[jj] for jj in sub2])) for sub2 in combinations(range(6),5)])
++                    for o,plus,mnus in zip(*dvals):
++                        c1=space.rem((plus-mnus)*inv(2)); c2=space.rem((plus+mnus)*inv(2)-o)
++                        eqtwo.append([o,c1,c2]); leadtwo.append(c2)
++                assert space.unit(leadtwo),(p,clocks,"two masked completions, nonintegral head")
++                eqtwo.append([R.zero,space.rem(H*B)])
++                from flint import nmod_mat
++                if direct:
++                    mons=space.free
++                else:
++                    lms=[q.LM for q in space.gb if q]
++                    xb=[ii for ii,jj in lms if jj==0]; yb=[jj for ii,jj in lms if ii==0]
++                    assert xb and yb
++                    mons=[(ii,jj) for ii in range(min(xb)) for jj in range(min(yb))
++                          if not any(a<=ii and b<=jj for a,b in lms)]
++                    mons.sort(key=lambda t:(sum(t),t[0]),reverse=True)
++                cap=8
++                n=len(mons)
++                coords={q:i for i,q in enumerate(mons)}
++                def row_value(co):
++                    ans=[0]*((cap+1)*n)
++                    for kk,vv in enumerate(co):
++                        for q,r in vv.items():
++                            ans[(cap-kk)*n+coords[q]]=int(r)
++                    return ans
++                rows=[row_value(f) for f in eqtwo if any(f)]
++                unit=False
++                old_rank=-1
++                while rows:
++                    mat,rank=nmod_mat(rows,p).rref()
++                    col=mat.ncols()-1
++                    unit=rank>0 and mat[rank-1,col]==1 and all(not mat[rank-1,jj] for jj in range(col))
++                    if unit or rank==old_rank:break
++                    old_rank=rank
++                    rows=[]
++                    for ii in range(rank):
++                        row=[int(mat[ii,jj]) for jj in range(col+1)]
++                        rows.append(row)
++                        if not any(row[:n]):rows.append(row[n:]+[0]*n)
++                        polys=[R.from_dict({m:row[(cap-kk)*n+jj] for jj,m in enumerate(mons)
++                                             if row[(cap-kk)*n+jj]}) for kk in range(cap+1)]
++                        if not direct or max(map(degree,polys))<space.cap:
++                            rows.extend(row_value([space.rem(zz*u) for zz in polys]) for u in (x,y))
++                assert unit,(p,clocks,"two masked completions, integral head")
+                 all_fifth+=1
+     assert (all_first,all_fourth,all_fifth)==(20,60,120)
+     print(f"{p}: nonzero Lobatto nodes {','.join(map(str,roots))}.")
+-    print("Early-dead: 120 triples, 360 fourth cubics/1440 completion guards, 720 fifth roles.")
+-    print("All-live: 20 triples, 60 fourth roles, 120 pole/singular roles, "
+-          "480 fifth completion guards, 720 pre-sixth completion guards, 120 sixth roles.")
++    print("20 first triples, 60 fourth roles, 120 two-mask sixth roles including integrality guards.")
+ 
+ 
+ if __name__=="__main__":

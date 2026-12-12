@@ -1,0 +1,5 @@
+5 3bac9a4848c6 at (67,10): rho=1; three regular and three pole chronologies fail
+20 d4356fb68470 at (29,12): harmonic rho=7; six original chronology choices fail
+  pole r=7 has recovered (rho,z,g(rho),V(rho),W(rho)): (7, 15, 10, 26, 16)
+  its original Dg at the pole vanishes, C+ remains a unit; full quadratic and both degree-five squares have constant common gcd
+only the two rank-one degree-23 fields remain, total degree 46

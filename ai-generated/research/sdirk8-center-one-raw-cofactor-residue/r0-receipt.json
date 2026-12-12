@@ -1,0 +1,97 @@
+{
+  "column_slot_lengths": [
+    [
+      11,
+      10,
+      10
+    ],
+    [
+      9,
+      8,
+      8
+    ],
+    [
+      9,
+      8,
+      8
+    ]
+  ],
+  "expression_weight": 346109957580,
+  "lean_file": "SDIRK8CleanOpeningArchiveVerticalCenter1RawR0Residue.lean",
+  "lean_sha256": "13d9747e02e588b87b44ac5296102320bfa368fe478f14b2e7369741ec30ecac",
+  "order_sha256": "798f89a8c930ea153c1b2e857b63a99014e08f14b54abb49df1e0e8cc9d13a66",
+  "packed_bit_cap": 1408,
+  "packed_bit_lengths": [
+    1178,
+    1066,
+    1168
+  ],
+  "points": 27,
+  "radix": 281474976710656,
+  "residue": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1018,
+    187,
+    579,
+    543,
+    636,
+    240,
+    589,
+    63,
+    326,
+    44,
+    611,
+    698,
+    687,
+    96,
+    133,
+    814,
+    366,
+    741
+  ],
+  "signed_carry": [
+    0,
+    0,
+    0,
+    0,
+    -273792,
+    81410,
+    -755736,
+    -359130,
+    -368104,
+    -1189726,
+    -157394,
+    -885636,
+    -1060170,
+    -759887,
+    -1107430,
+    -377588,
+    -327688,
+    329768,
+    -257949,
+    436382,
+    497531,
+    10297,
+    355983,
+    138057,
+    62689
+  ],
+  "slot_cap": 27,
+  "source_pins": {
+    "IntegerPackedExprEquality.lean": "6e535e8654cdabea58bce606862db5b9eb944a9d2fcf93b5a6f99393d52212ed",
+    "SDIRK8CleanOpeningArchiveSparseIntegerWedgeRead.lean": "8b17408509ee19d092d648840b1d06ac7ca17e6e516a109ffdedc79b7a35d1ad",
+    "SDIRK8CleanOpeningArchiveVerticalCenter1Column1Residue.lean": "032fe8942dac98053f7e3778b2ec37aea9225c2472719370a76874a5b6f3b156",
+    "SDIRK8CleanOpeningArchiveVerticalCenter1Column2Residue.lean": "e0b39a723da51ab16bf92af19cbf07fb6f3fa61321eb7dbff089c55b5ae4f609",
+    "SDIRK8CleanOpeningArchiveVerticalCenter1Column3AResidue.lean": "62c79b9772cc1c8aa7c74e7209a763bae7f339cd3b846cd1058403ed4867a9c4",
+    "SDIRK8CleanOpeningArchiveVerticalCenter1Column3TailResidue.lean": "1f786e80816685d6ea82cdcd40400a3df7ffe49053f0a0568ad62f9682e2bed1",
+    "SDIRK8CleanOpeningArchiveVerticalCenter1ColumnCollect.lean": "af61b3f66e2a5949dc1807e9250bcdc2a5ccb1bb929c04bc9a37e91db89b2571",
+    "SDIRK8CleanOpeningArchiveVerticalCenter1CompactCofactors.lean": "4d531a5512997973368f4497d1d6547bd4e6a48ae4eafc8306959dd020af7308",
+    "SDIRK8CleanOpeningArchiveVerticalCenter2RawR2.lean": "77e8bcd748de11e99f958caf8fa0670529c33e7417c7dcfab0d1b8cdc995ff81"
+  },
+  "strict_total_weight": 356205875708,
+  "target": "raw R0 (positive determinant of actual columns 1, 2, 3) modulo 1031"
+}

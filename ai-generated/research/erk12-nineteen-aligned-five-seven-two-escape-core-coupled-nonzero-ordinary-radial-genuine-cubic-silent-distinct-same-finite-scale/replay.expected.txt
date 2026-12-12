@@ -1,0 +1,4 @@
+silent same-late generic curve (10,10): exact old projection and rank/old-clock guards
+good fixture (37,31): all 10 late clocks, 160 geometric prefixes via 36 residue cases, max extension degree 18
+both fixed unweighted Gram guards are units; all three divided true twelfth square residuals are jointly coprime to the residual quadratic
+dimension-320 finite norm has a nonzero scale coefficient; finite scale reduction only, no unrestricted stage claim

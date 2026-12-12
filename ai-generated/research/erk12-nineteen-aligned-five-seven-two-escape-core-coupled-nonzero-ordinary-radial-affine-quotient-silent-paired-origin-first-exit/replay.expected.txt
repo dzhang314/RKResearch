@@ -1,0 +1,4 @@
+Silent paired affine: no common later clock; exact nonorigin secant and head-independent donor rebate verified.
+Silent paired affine: two finite receiver branches; original tenth residual degree two and unit rank at both roots in every assignment.
+Silent paired affine origin-first: exact unit-rank square calibration at tenth and unit-led quartic at eleventh.
+Silent paired affine origin-first: all eight original twelfth cases fail; collisions use the simple original-square derivative.

@@ -1,0 +1,5 @@
+identically zero D: earlier harmonic pair is the only permissible late residue pair, with nonzero gamma
+quadratic: (p,t,harmonic parameter)=(11,4,None); all four paired orderings, unit tenth leader and square gcd 1
+r2: (p,t,harmonic parameter)=(13,8,2); all four paired orderings, unit tenth leader and square gcd 1
+generic: (p,t,harmonic parameter)=(11,1,3); all four paired orderings, unit tenth leader and square gcd 1
+distinct late: finite parameter for degree2 and leftover2; generic pair (t,r) in a proper algebraic subset

@@ -1,0 +1,9 @@
+STATIC INVARIANTS ONLY. This coordinate-corrected selector has not run at seal time.
+- All six live direct manifests and every listed payload match.
+- Canonical second-square replay has exact expected stdout.
+- Actual y=(2,35,24), Y=(2,0,33), far residue29; V_y=(44,8), V_Y=(43,12), V_z residue44. V_y,V_Y precision is exactly two.
+- Original near and repaired donor columns: (23,25,22,15), (14,29,26,42); actual XW donor triple (8,0,8).
+- All stated original unit solves and true monic remainder/degree-cap checks pass.
+- I mod47=[0,18,5] and H mod47=[0,0,0,0,45,11] in delta powers; (I(2)/t,H(2)/t,H_1/t,H_2/t)=(10,7,46,0).
+- Original scaled old tenth RHS for XW is 32. p0 mod47=[0,45,11] in delta powers. P_XW(2) mod47=0 and P_XW(15) mod47=24.
+- Report, do not assert in the driver: P_XW(2)/t, p0(2)/t, lambda residue, combination, necessary value 12.

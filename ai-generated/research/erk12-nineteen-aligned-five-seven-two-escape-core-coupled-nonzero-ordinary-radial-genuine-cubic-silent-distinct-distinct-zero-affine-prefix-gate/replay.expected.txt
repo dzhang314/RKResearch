@@ -1,0 +1,3 @@
+fixed quintic inverse checked exactly over Q and in the three residue fields
+first-eight zero-affine projected minors: (23,22,6): 2 7 4 20; (29,4,23): 26 27 19 16; (47,35,16): 5 30 29 39
+projection consumes no eleventh, twelfth or later clock and does not exclude the full regular F intersection

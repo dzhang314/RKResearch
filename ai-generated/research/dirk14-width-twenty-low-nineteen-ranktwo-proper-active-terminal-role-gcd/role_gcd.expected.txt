@@ -1,0 +1,7 @@
+p107 H12 coefficients mod p: (28, 106, 70, 34, 106, 34, 13, 32, 67, 82, 4, 95, 13)
+factor (17, 1) field degree 1 theta (65,) gcd ((1,),) same-label part ((1,),) remaining ((1,),)
+factor (72, 1) field degree 1 theta (66,) gcd ((1,),) same-label part ((1,),) remaining ((1,),)
+factor (79, 76, 65, 1) field degree 3 theta (69, 42, 37) gcd ((1, 0, 0),) same-label part ((1, 0, 0),) remaining ((1, 0, 0),)
+factor (97, 38, 106, 1) field degree 3 theta (18, 15, 100) gcd ((1, 0, 0),) same-label part ((1, 0, 0),) remaining ((1, 0, 0),)
+factor (39, 69, 13, 93, 1) field degree 4 theta (35, 97, 12, 9) gcd ((1, 0, 0, 0),) same-label part ((1, 0, 0, 0),) remaining ((1, 0, 0, 0),)
+proper-active fiber count 5; residual factors (index,degree): []

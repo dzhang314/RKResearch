@@ -1,0 +1,10 @@
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-projective-nineteen-complete 10
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-projective-seventeen 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-rational-reducibility 6
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-finite-parameter-spectrum 6
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-quadratic-transitive 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-quadratic-double-fourth-fifth 5
+Verified 6 direct mathematical endpoint manifests and all entries.
+First-three/fifth double-root collision: 180 early-dead roles excluded.
+Three-live confluent roles: 30 regular planes, 60 singular points, and 30 fourth-pole points.
+Both completion phases and both derivative-head valuations passed in the quadratic extension.

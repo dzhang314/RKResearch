@@ -1,0 +1,24 @@
+actual raw determinant, first undivided marker minor and their guards: exact
+ordered-pair algebra and exact singular witness: characteristic zero
+ordered-pair exact norms 410 and 459, each with exact artifact divisor 144
+all 20 split embeddings retain both exact degrees, pseudoremainder leaders, and constant residual gcd
+pair 256 464 : four leading and twenty singular lifts checked
+pair 256 805 : four leading and twenty singular lifts checked
+pair 256 1146 : four leading and twenty singular lifts checked
+pair 256 1354 : four leading and twenty singular lifts checked
+pair 464 256 : four leading and twenty singular lifts checked
+pair 464 805 : four leading and twenty singular lifts checked
+pair 464 1146 : four leading and twenty singular lifts checked
+pair 464 1354 : four leading and twenty singular lifts checked
+pair 805 256 : four leading and twenty singular lifts checked
+pair 805 464 : four leading and twenty singular lifts checked
+pair 805 1146 : four leading and twenty singular lifts checked
+pair 805 1354 : four leading and twenty singular lifts checked
+pair 1146 256 : four leading and twenty singular lifts checked
+pair 1146 464 : four leading and twenty singular lifts checked
+pair 1146 805 : four leading and twenty singular lifts checked
+pair 1146 1354 : four leading and twenty singular lifts checked
+pair 1354 256 : four leading and twenty singular lifts checked
+pair 1354 464 : four leading and twenty singular lifts checked
+pair 1354 805 : four leading and twenty singular lifts checked
+pair 1354 1146 : four leading and twenty singular lifts checked

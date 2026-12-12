@@ -1,0 +1,4 @@
+module
+public import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveVerticalCenter0FrozenDiagonalPole
+
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.VerticalCenter0Euler.actual_center_zero_diagonal_projected_pole

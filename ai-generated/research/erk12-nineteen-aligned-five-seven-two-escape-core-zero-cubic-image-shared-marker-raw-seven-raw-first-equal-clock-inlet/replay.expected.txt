@@ -1,0 +1,3 @@
+raw-first equal-clock calibrated grade equations: exact guarded determinant
+actual clean marker determines the raw amplitude without rank loss
+both harmonic invariants are determined without division by 5a-6

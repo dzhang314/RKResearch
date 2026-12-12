@@ -1,0 +1,8 @@
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-one-exterior-dead-third-second-tap 4
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-one-exterior-dead-second-tail 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-parametric-chronology 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-comparison-norm 5
+Verified 4 direct mathematical endpoint manifests and all entries.
+Exact row identities, guard determinant, and factored adjoint residual verified.
+p=19 theta=0; split degrees [1, 3, 3]; 210 ordered roles; norm values [13, 18, 8]
+Product degree at most 1050; the candidate polynomial is nonzero.

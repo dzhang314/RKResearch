@@ -1,0 +1,7 @@
+tenth 9*u + 24 twelfth-pole rejected at 7*u + 16 by unit degree-five coefficient 23*u
+true repeated eleventh can reduce only to x^3 + (9*u + 3)*x^2 + 22*x + (13*u + 24)
+new twelfth: diagonal residues degrees [2, 3, 7] Möbius residues degrees [1, 1, 1, 1, 2] ; disjoint and square/grade-seven/donor/rational denominators units
+tenth 20*u + 11 twelfth-pole rejected at 22*u + 22 by unit degree-five coefficient 6*u + 28
+true repeated eleventh can reduce only to x^3 + (20*u + 19)*x^2 + 22*x + (16*u + 2)
+new twelfth: diagonal residues degrees [2, 3, 7] Möbius residues degrees [1, 1, 1, 1, 2] ; disjoint and square/grade-seven/donor/rational denominators units
+both clocks necessarily integral; finite residue candidates only, not excluded

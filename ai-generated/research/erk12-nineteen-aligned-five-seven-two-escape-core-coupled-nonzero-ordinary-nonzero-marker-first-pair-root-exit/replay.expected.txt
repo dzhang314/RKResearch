@@ -1,0 +1,1 @@
+Pointwise quadratic, double-pole coefficient, and two-peer residue determinant: exact.

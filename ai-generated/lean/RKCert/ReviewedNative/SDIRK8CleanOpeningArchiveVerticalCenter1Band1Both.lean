@@ -1,0 +1,142 @@
+module
+
+public import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveVerticalCenter1StripFit
+
+@[expose] public section
+
+/-! Both exact q1 band witnesses. The checked canonical q1 is
+sliced into four width-eight pieces per plane. Each packed
+integer appears only once, and the full-band value is symbolic. -/
+namespace RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.VerticalCenter1Model
+open RegularClock
+open IntegerPolyRootReplay IntegerPolyRootReplay.QuadraticAffine IntegerPolyRootReplay.Packing
+
+def centerOneBand1Radix : ℕ := 26959946667150639794667015087019630673637144422540572481103610249216
+def centerOneBand1StripCap : ℕ := 13164036458569648337239753460458804039861886925068638906788872192
+
+private def q1Tail : ℕ→List (List ZP)
+  | 0=>[SymmetricSource.q1]
+  | i+1=>mapDiagonalLists (List.drop 8) (q1Tail i)
+
+private def q1Strip (projection : Base→ℤ) (i : ℕ) : Expr :=
+  centerOneBand projection 1 (mapDiagonalLists (List.take 8) (q1Tail i))
+
+private theorem q1_final_empty : emptyDiagonals (q1Tail 4)=true := by decide
+
+def centerOneBand1RealStrips : List (ℤ×ℕ) :=
+  [(102973996817297101603980105284340635571640416391282711797709736343736512214201929875505861517039680133181612210304614631226091796125358044285325460348434372196698054280084744527526076442844318519072404873285669677916427822692225809490861018379700288746069641570139034463409917771535362181164888151864753452903390220104332753770500711368058055238816544031446992934330276877141534791015487741768182717585236041505111146766684386312647316570870509017347353717697473451562700540057140225512657509815808,centerOneBand1StripCap),
+   (350441008176851563944629041204692613518636694179180761040691033921549955054859999429604627412760667410422836322052250360345634751688511886449301806285249924796912433072173102327066360658103778236737663767933701149481886816864988745951290640744299518734352034006451251682865700558296242861430801038101072660786064076377036188316990477651434117958612700324630263779382274492802673593312713423775785160988191631700924608060739686660824885951036836433215792247734783616991833114791250938981099687260206934065152,centerOneBand1StripCap),
+   (65817600139852095269360501747647396370891581892220845038144347387808861102974077350335524865674048380187956791507511788696131254278335260729499779153471453304820920831105550707932831693669046028607189793841194538156361440808165742456431452083971381938436827749559360627094540841479034276171875121520271121917456855591043488501185704153058234893917321997798410102891066723638092508226774890253733189768738481271075439963556054387871178429977197026188608980603781879392774375635402788600148104364275676628134133760,centerOneBand1StripCap),
+   (8316867964373226729481464615665266178368210245517645771448547670476201811820679690007011386741030555768211706957541207629057690351508403564633613076708212910237429883039190569050532856783479258068850967489600328390537506027198801424294916783550027532707079440761754696126678796221924715607470271240532108392627392923962311468361703400304870728585817705383507311967514464448175361258362485746148832321285613150469324735643116207168062166653205013527765668299822975391079454782157022490415409649129981122445312000,centerOneBand1StripCap)]
+
+def centerOneBand1RealData : ℤ×ℕ :=
+  joinDiagonalStrips (centerOneBand1Radix:ℤ) 8 centerOneBand1RealStrips
+
+private theorem real0 :
+    Packing.read (centerOneBand1Radix:ℤ) (q1Strip Zsqrtd.re 0)=(centerOneBand1RealStrips[0]!).1 ∧
+      bound (q1Strip Zsqrtd.re 0)≤(centerOneBand1RealStrips[0]!).2 := by
+  constructor
+  · rw [q1Strip,centerOneBand,pow_one]
+    decide
+  · rw [q1Strip,centerOneBand,pow_one]
+    decide
+
+private theorem real1 :
+    Packing.read (centerOneBand1Radix:ℤ) (q1Strip Zsqrtd.re 1)=(centerOneBand1RealStrips[1]!).1 ∧
+      bound (q1Strip Zsqrtd.re 1)≤(centerOneBand1RealStrips[1]!).2 := by
+  constructor
+  · rw [q1Strip,centerOneBand,pow_one]
+    decide
+  · rw [q1Strip,centerOneBand,pow_one]
+    decide
+
+private theorem real2 :
+    Packing.read (centerOneBand1Radix:ℤ) (q1Strip Zsqrtd.re 2)=(centerOneBand1RealStrips[2]!).1 ∧
+      bound (q1Strip Zsqrtd.re 2)≤(centerOneBand1RealStrips[2]!).2 := by
+  constructor
+  · rw [q1Strip,centerOneBand,pow_one]
+    decide
+  · rw [q1Strip,centerOneBand,pow_one]
+    decide
+
+private theorem real3 :
+    Packing.read (centerOneBand1Radix:ℤ) (q1Strip Zsqrtd.re 3)=(centerOneBand1RealStrips[3]!).1 ∧
+      bound (q1Strip Zsqrtd.re 3)≤(centerOneBand1RealStrips[3]!).2 := by
+  constructor
+  · rw [q1Strip,centerOneBand,pow_one]
+    decide
+  · rw [q1Strip,centerOneBand,pow_one]
+    decide
+
+private theorem real_strips :
+    DiagonalStripsFit centerOneBand1Radix Zsqrtd.re 1 8 centerOneBand1RealStrips [SymmetricSource.q1] :=
+  ⟨real0.1,real0.2,real1.1,real1.2,real2.1,real2.2,real3.1,real3.2,q1_final_empty⟩
+
+theorem center_one_band1_real_prepend {ps : List (List (List ZP))} {vs : List (ℤ×ℕ)}
+    (tail : BandsFit centerOneBand1Radix Zsqrtd.re 2 ps vs) :
+    BandsFit centerOneBand1Radix Zsqrtd.re 1 ([SymmetricSource.q1]::ps) (centerOneBand1RealData::vs) :=
+  bands_fit_cons_of_diagonal_strips centerOneBand1Radix Zsqrtd.re 1 8 real_strips tail
+
+theorem center_one_band1_real_fit :
+    BandsFit centerOneBand1Radix Zsqrtd.re 1 [[SymmetricSource.q1]] [centerOneBand1RealData] :=
+  center_one_band1_real_prepend trivial
+
+def centerOneBand1ImagStrips : List (ℤ×ℕ) :=
+  [(72813611435503975730563645423596105603900359421466441462005418056506557278185057457513995868698952909830929050385367821262822617541055416674463649382867594568851359785465681200144191300395243209029178492180839639971486958844729016549512285855203736354983750005082207128263577637232411994374909100056671520058823870699757269671156898644256009837868107698535715060341566012386302256993092655475576315230142123570099810210308001267639684831167443669934196420897047441625924582413812683102408998704384,centerOneBand1StripCap),
+   (247799213287685889106998445910052375898707137474697673786053408559310492901542551030046484546341263582212925132880081130704768462454069575751537280218419940500354051759685569110345446055563339846551045189805289604679097550556795266570069529531880258213132228650146547203735584986710792441528481501707781244426180085358059052900633400344557742826488136493286861618344135643351611782231730397281893458361823985354816055280337177678708626121214365629384679571889993398856572812026940439933855082619283678593024,centerOneBand1StripCap),
+   (46540071380313796138014305859727227812692092759145527689578888733684117642502048046441994840310277741640452511972969932268764283833197171862699147286616526877207080597755192538335378605602579205307809406975292274098167126683845869439862409625440019666593012524107762902771051259547951441643636850263154242739675001260374923606998011749201502866411220651638223333041367510268935466048126030956597452921029978796874965109746094279849947332893734647724303495668552174714322949980540007714734976466697808299163648000,centerOneBand1StripCap),
+   (5880913735841465178745934352349503760076688884369347834676527915076824222625360048548378568962824536528917621571697155526877231148298414369969403557624878159116701074050377626161537120568389213340699712000820494656145660797195677480310631738490276014007947902322495499523311407174694400354666717563459935089035165216611188242845963497887914429546801205244505381263989316929421548590754284592174429106824671539311300842945151311894458317459822562484639403113225336203268778359734487223922894136438108636944793600,centerOneBand1StripCap)]
+
+def centerOneBand1ImagData : ℤ×ℕ :=
+  joinDiagonalStrips (centerOneBand1Radix:ℤ) 8 centerOneBand1ImagStrips
+
+private theorem imag0 :
+    Packing.read (centerOneBand1Radix:ℤ) (q1Strip Zsqrtd.im 0)=(centerOneBand1ImagStrips[0]!).1 ∧
+      bound (q1Strip Zsqrtd.im 0)≤(centerOneBand1ImagStrips[0]!).2 := by
+  constructor
+  · rw [q1Strip,centerOneBand,pow_one]
+    decide
+  · rw [q1Strip,centerOneBand,pow_one]
+    decide
+
+private theorem imag1 :
+    Packing.read (centerOneBand1Radix:ℤ) (q1Strip Zsqrtd.im 1)=(centerOneBand1ImagStrips[1]!).1 ∧
+      bound (q1Strip Zsqrtd.im 1)≤(centerOneBand1ImagStrips[1]!).2 := by
+  constructor
+  · rw [q1Strip,centerOneBand,pow_one]
+    decide
+  · rw [q1Strip,centerOneBand,pow_one]
+    decide
+
+private theorem imag2 :
+    Packing.read (centerOneBand1Radix:ℤ) (q1Strip Zsqrtd.im 2)=(centerOneBand1ImagStrips[2]!).1 ∧
+      bound (q1Strip Zsqrtd.im 2)≤(centerOneBand1ImagStrips[2]!).2 := by
+  constructor
+  · rw [q1Strip,centerOneBand,pow_one]
+    decide
+  · rw [q1Strip,centerOneBand,pow_one]
+    decide
+
+private theorem imag3 :
+    Packing.read (centerOneBand1Radix:ℤ) (q1Strip Zsqrtd.im 3)=(centerOneBand1ImagStrips[3]!).1 ∧
+      bound (q1Strip Zsqrtd.im 3)≤(centerOneBand1ImagStrips[3]!).2 := by
+  constructor
+  · rw [q1Strip,centerOneBand,pow_one]
+    decide
+  · rw [q1Strip,centerOneBand,pow_one]
+    decide
+
+private theorem imag_strips :
+    DiagonalStripsFit centerOneBand1Radix Zsqrtd.im 1 8 centerOneBand1ImagStrips [SymmetricSource.q1] :=
+  ⟨imag0.1,imag0.2,imag1.1,imag1.2,imag2.1,imag2.2,imag3.1,imag3.2,q1_final_empty⟩
+
+theorem center_one_band1_imag_prepend {ps : List (List (List ZP))} {vs : List (ℤ×ℕ)}
+    (tail : BandsFit centerOneBand1Radix Zsqrtd.im 2 ps vs) :
+    BandsFit centerOneBand1Radix Zsqrtd.im 1 ([SymmetricSource.q1]::ps) (centerOneBand1ImagData::vs) :=
+  bands_fit_cons_of_diagonal_strips centerOneBand1Radix Zsqrtd.im 1 8 imag_strips tail
+
+theorem center_one_band1_imag_fit :
+    BandsFit centerOneBand1Radix Zsqrtd.im 1 [[SymmetricSource.q1]] [centerOneBand1ImagData] :=
+  center_one_band1_imag_prepend trivial
+
+end RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.VerticalCenter1Model

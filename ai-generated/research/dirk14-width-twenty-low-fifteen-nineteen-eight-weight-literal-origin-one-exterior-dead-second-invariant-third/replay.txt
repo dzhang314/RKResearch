@@ -1,0 +1,6 @@
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-one-exterior-dead-prefix 4
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-one-exterior-dead-second-tail 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-one-exterior-dead-second-low-clock 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-four-ghost-clock-obstruction 4
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-low-clock-last-ghost 5
+Verified 5 direct mathematical endpoint manifests and all entries.

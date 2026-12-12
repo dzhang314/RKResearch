@@ -1,0 +1,12 @@
+exact t=0 cancellation: zeta=(3r+1)/(4r+2), pi=-2r^2/(3r^2+2r+2)
+t=0 chart r, harmonic other, late other, Q2/t, zeta, E, h labels, h/l slopes 9 2 29 36 23 23 0 36 None 35
+t=0 chart r, harmonic other, late other, Q2/t, zeta, E, h labels, h/l slopes 19 20 44 42 14 35 19 42 18 21
+t=0 chart r, harmonic other, late other, Q2/t, zeta, E, h labels, h/l slopes 28 16 12 46 16 0 20 1 10 34
+t=0 chart r, harmonic other, late other, Q2/t, zeta, E, h labels, h/l slopes 36 42 35 42 3 24 37 13 41 21
+t=0 chart r, harmonic other, late other, Q2/t, zeta, E, h labels, h/l slopes 42 36 34 31 6 0 15 1 41 40
+t=0 chart r, harmonic other, late other, Q2/t, zeta, E, h labels, h/l slopes 43 33 22 26 31 38 4 20 16 4
+t=0 chart r, harmonic other, late other, Q2/t, zeta, E, h labels, h/l slopes 45 15 9 11 40 17 32 33 37 9
+r=2 chart: exact kappa scale t/(r-2), D_H residue -5
+affine (30,0): r^2*kappa=1/12, Q2/r^2=12, zeta=28, pi/r=9, E=12, ell+/r^2=1
+affine (30,0): near-zero normalized harmonic/late -1,28; near-2 normalized harmonic/late -6,-20
+conditional clock and guard map only, no exclusion

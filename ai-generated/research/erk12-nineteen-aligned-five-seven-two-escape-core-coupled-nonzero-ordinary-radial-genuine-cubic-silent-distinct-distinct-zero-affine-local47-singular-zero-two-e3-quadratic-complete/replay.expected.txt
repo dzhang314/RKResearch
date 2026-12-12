@@ -1,0 +1,6 @@
+actual second filled anchor and divided tenth V,W direction -22*Z - 3 23*Z - 16 -22*Z - 4 23*Z - 11
+paid true U11 full quartic in the common quadratic field 3*Z - 12*x**4 + 23 - 16*Z*x**3 + 8 - 8*Z*x**2 + 2*Z - 14*x + 14*Z - 21
+actual alternate-anchor grade-seven determinant norm -17*Z - 2
+actual adjusted-shell cubic residual degree and norm 0 2 -2*Z - 5
+actual adjusted-shell cubic residual degree and norm 1 2 19*Z + 12
+actual adjusted-shell cubic residual degree and norm 2 2 6 - 7*Z

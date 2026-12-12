@@ -1,0 +1,3 @@
+exact two raw moments leave one irreducible degree-43 t factor
+corrected hull filter and literal-origin subtraction: moments 10,21,4,12; hull splits at 7 and 17
+new actual stage-10 gates: both raw-clock orders have full-degree coprime clean quartics and raw linears

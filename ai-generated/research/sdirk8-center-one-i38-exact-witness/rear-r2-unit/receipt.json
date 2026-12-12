@@ -1,0 +1,106 @@
+{
+  "arithmetic": {
+    "division_updates": 28,
+    "euclid_steps": 3,
+    "register_bits": 21,
+    "scalar_mults": 357
+  },
+  "baseline": "30b1cc4f9efef0878c8fff62ed31d7bff35c3581",
+  "caps": {
+    "register_bits": 24,
+    "scalar_mults": 1024,
+    "slots": 25
+  },
+  "cubic_multiplier": [
+    719,
+    760
+  ],
+  "gcd": [
+    1
+  ],
+  "generator_sha256": "05e25627b24b3e66130f007196a875e03b806b9a1ddee16aa967d04750a6bf35",
+  "inputs": {
+    "CubicLift": "f9a9c030d347cbc228fc7718d29fe54f5eb807e08b8cd9134b48f63a77914481",
+    "RawR2Residue": "2eee144f3ad046fdc4dec92d62e807ea357706666503c3c6df7cead8609dfe99",
+    "TensorFactor": "31ad2fa8d4e5893d4ff88dc7ed1891e553e8574fa185df8e55086747bc36f4c2"
+  },
+  "inverse": [
+    211,
+    268,
+    363
+  ],
+  "inverse_carry": [
+    673,
+    1555,
+    1056,
+    424,
+    62
+  ],
+  "monic": [
+    904,
+    900,
+    30,
+    1
+  ],
+  "order_sha256": "b49d37e2142452d5349610dda5f8b2978a2ba0a59a2460a3c260c56347f85581",
+  "prime": 1031,
+  "quotient": [
+    164,
+    334,
+    686,
+    925,
+    421,
+    373,
+    243,
+    318,
+    949,
+    643,
+    70,
+    760,
+    561,
+    199,
+    720,
+    776,
+    198,
+    333,
+    472,
+    687,
+    636,
+    515
+  ],
+  "read_carry": [
+    -144,
+    -437,
+    -898,
+    -1419,
+    -1196,
+    -722,
+    -551,
+    -502,
+    -1117,
+    -1401,
+    -650,
+    -747,
+    -1157,
+    -686,
+    -822,
+    -1315,
+    -872,
+    -488,
+    -711,
+    -1024,
+    -1171,
+    -1027,
+    -468,
+    -15
+  ],
+  "reader_sha256": "88514ca94f7f685c46e352ff1085281c23a74136333cecf588706c9c83f82400",
+  "remainder": [
+    208,
+    1011,
+    174
+  ],
+  "scope": "actual R2 residue unscaled g on center-one cubic only",
+  "source_sha256": "d4ee8a5e12d20ea5415263e6b048f809e8a0fa206b8596ab3618fb5fde84332a",
+  "unit": true
+}

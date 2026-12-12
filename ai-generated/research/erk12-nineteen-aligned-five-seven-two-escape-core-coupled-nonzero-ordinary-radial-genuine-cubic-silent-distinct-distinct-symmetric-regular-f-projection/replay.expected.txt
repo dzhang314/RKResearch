@@ -1,0 +1,4 @@
+regular F witness (23,22,6): symmetric tenth residue 20 and one monic degree-four eleventh algebra
+three original twelfth square projections have exact residue norms 11, 20, 20; tenth moments checked
+guarded characteristic-zero regular intersection: three degree-four multiplication determinants and their mixed rank conditions
+complete (37,21) regular residue fibre: factor degrees 4,4,4,8,16, all 36 geometric r residues excluded

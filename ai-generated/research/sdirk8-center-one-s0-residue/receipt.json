@@ -1,0 +1,211 @@
+{
+  "bit_cap": 2304,
+  "carry_blocks": [
+    [
+      -335,
+      -523,
+      -889,
+      -819,
+      -1314,
+      -1780
+    ],
+    [
+      -2088,
+      -2302,
+      -2613,
+      -2582,
+      -3081,
+      -2689
+    ],
+    [
+      -3297,
+      -3740,
+      -3759,
+      -3984,
+      -4715,
+      -3757
+    ],
+    [
+      -3131,
+      -3255,
+      -3738,
+      -3328,
+      -3016,
+      -2688
+    ],
+    [
+      -3091,
+      -2771,
+      -3235,
+      -2993,
+      -3849,
+      -5132
+    ],
+    [
+      -3379,
+      -2744,
+      -1731,
+      -1900,
+      -1295,
+      -1939
+    ],
+    [
+      -521,
+      -378,
+      -407,
+      -922,
+      444,
+      -377
+    ],
+    [
+      -708,
+      -1092,
+      -1396,
+      -513,
+      -83,
+      -319
+    ],
+    [
+      -1468,
+      -178,
+      147,
+      266,
+      -176,
+      -212
+    ],
+    [
+      140,
+      299,
+      -94,
+      -310,
+      143,
+      262
+    ],
+    [
+      193,
+      114
+    ]
+  ],
+  "chunk_width": 6,
+  "input_slots": [
+    33,
+    30,
+    34
+  ],
+  "integer_bits": [
+    2213,
+    1160,
+    2207,
+    2203
+  ],
+  "lean_file": "SDIRK8CleanOpeningArchiveVerticalCenter1ZProdSuffix.lean",
+  "lean_sha256": "f4cc29c832b1f802c756191478576d4e470155e52305fec6267ac60db9b0eb3b",
+  "order_sha256": "e0ec1f357916f3288aa3afe8767694c0e5337a9ef11d3d85572cc7b2612af1a0",
+  "point_count": 62,
+  "quotient_blocks": [
+    [
+      740,
+      340,
+      395,
+      26,
+      597,
+      982
+    ],
+    [
+      1004,
+      75,
+      350,
+      282,
+      80,
+      494
+    ],
+    [
+      903,
+      774,
+      825,
+      739,
+      405,
+      265
+    ],
+    [
+      217,
+      992,
+      439,
+      283,
+      62,
+      414
+    ],
+    [
+      1004,
+      92,
+      386,
+      504,
+      1024
+    ]
+  ],
+  "radix": 68719476736,
+  "raw_slot_cap": 62,
+  "residue_blocks": [
+    [
+      545,
+      413,
+      509,
+      1003,
+      493,
+      7
+    ],
+    [
+      892,
+      536,
+      666,
+      266,
+      822,
+      417
+    ],
+    [
+      571,
+      959,
+      553,
+      539,
+      929,
+      108
+    ],
+    [
+      561,
+      447,
+      98,
+      861,
+      878,
+      75
+    ],
+    [
+      942,
+      642,
+      15,
+      1018,
+      449,
+      927
+    ],
+    [
+      913,
+      869,
+      190
+    ]
+  ],
+  "source_pins": {
+    "IntegerChunkedBezout.lean": "8eba42b642704d515f6b86ce680dc8be232e40482f97e7e6e63bc62f27293b8f",
+    "IntegerPackedExprEquality.lean": "6e535e8654cdabea58bce606862db5b9eb944a9d2fcf93b5a6f99393d52212ed",
+    "SDIRK8CleanOpeningArchiveVerticalCenter1H1Factor.lean": "083e434d6ba347342e10a2dcad15277db404554a7d2af915b91f3a9821a27d11",
+    "SDIRK8CleanOpeningArchiveVerticalCenter1MiddleZ3Residue.lean": "8e7126af3d597ac48f239d1847c43339e778558c42e2054a8205c83cea0dbd3e",
+    "SDIRK8CleanOpeningArchiveVerticalCenter1MiddleZ4X4Residue.lean": "719ec46dacbe1b39ec6ed74a85d7cbfd6b0cdf8323233cbfd8fdca7cf78032aa",
+    "SDIRK8CleanOpeningArchiveVerticalCenter1PaidSuffixRead.lean": "0cbbbae5cce9788aa4d4e24d2a3c1324d3d298fde733e785bcdc3459167ba10d",
+    "SDIRK8CleanOpeningArchiveVerticalCenter2SuffixPilot.lean": "acc1adde9af08c7a39d22b8b6fe58b738c46940bc09487ae8c13e1e0c0dbc8fb"
+  },
+  "strict_total_weight": 562365792,
+  "target": "S0 = actual middle Z3*Z4 at a root of the original monic h1",
+  "witness_slots": [
+    33,
+    29,
+    62
+  ]
+}

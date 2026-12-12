@@ -1,0 +1,4 @@
+exact common first ideal order: F and all 12 entries of M = 28
+residue, finite minor gcd, F(0), combined gcd, pole F, pole M rank 33 x^6 11 1 22 3
+residue, finite minor gcd, F(0), combined gcd, pole F, pole M rank 38 x^6 44 1 33 3
+both integral rational leftover-r=2 residues excluded in the paid chart

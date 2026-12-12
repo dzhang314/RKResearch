@@ -1,0 +1,3 @@
+Active quadratic paired inlet: exact shared-clock projection isolates degree 186 and two small nontrivial scale factors.
+Active quadratic paired inlet: both small fields excluded; one simple place of degree 186 reconstructs physical S and common late clock.
+Active quadratic paired inlet: both residual tenth-stage clocks violate the original square after exact rank recovery.

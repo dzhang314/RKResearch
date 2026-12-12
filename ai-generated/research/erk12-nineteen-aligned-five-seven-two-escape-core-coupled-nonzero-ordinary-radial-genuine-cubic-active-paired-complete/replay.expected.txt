@@ -1,0 +1,8 @@
+active paired distinct: exact rank-loss gcd quintics only and square projection degree 470
+candidate field degree/hash prefixes: [(5, '3bac9a4848c6'), (5, '46be04b4435d'), (20, '7ddfe3cc707e'), (52, 'c1b44c30a585'), (92, '798bc3bbfd8a')]
+zero old pivot: degree-20 field excluded at (17,16); original reciprocal-head solve and two active squares
+both quintics: genuine S-deflation excludes cofactor failure and nonzero-pivot square projection
+exact simple-lift alignment 20 (19, 9) 13 sigma zero
+exact simple-lift alignment 52 (37, 3) 4 base head zero
+degree92: (17,11), S=4; true tenth quadratic and three cleared active squares have constant common gcd
+complete active paired 6/7 branch for the genuinely cubic X-divisible marker

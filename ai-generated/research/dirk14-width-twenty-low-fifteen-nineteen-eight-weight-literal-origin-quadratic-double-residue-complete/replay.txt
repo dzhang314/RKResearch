@@ -1,0 +1,10 @@
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-projective-nineteen-complete 10
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-projective-seventeen 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-rational-reducibility 6
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-finite-parameter-spectrum 6
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-quadratic-transitive 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-quadratic-double-both-early 6
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-quadratic-double-one-selected 5
+Verified 7 direct mathematical endpoint manifests and all entries.
+Exact critical-field rank-two identity and simple critical lift guards verified.
+Both omitted lifts: revised fifth bank excludes 60 early-dead and 20 all-live roles.

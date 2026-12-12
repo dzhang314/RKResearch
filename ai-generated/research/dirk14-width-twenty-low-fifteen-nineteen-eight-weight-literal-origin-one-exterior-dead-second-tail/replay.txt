@@ -1,0 +1,7 @@
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-one-exterior-dead-prefix 4
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-comparison-norm 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-projective-nineteen-complete 10
+Verified 3 direct mathematical endpoint manifests and all entries.
+p=59 degree=36 irreducible lc=42 coefficient sha256=93543554b126ac91cc7b168c856404eed9f86d2ce996b96a528a86ce7569f3da
+p=19 parameter=9 squarefree W=[1, 1, 5]; one factor (13,14), derivative=4; norm derivative=6
+All characteristic-zero roots of the ratio norm admit the forbidden place.

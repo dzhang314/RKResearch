@@ -1,0 +1,2 @@
+exact monic common gcd degree 13 at cubic t: reduced r leader 27 and both F/G roots simple at 18
+residue (37,18): F_t, F_r and tangent maximal minors 20 11 [7, 39, 9, 40]

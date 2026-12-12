@@ -1,0 +1,6 @@
+physical slope-21 quartic factorization (fmpz_mod(33, 47), [(x + 44, 1), (x^3 + 46*x^2 + 31*x + 46, 1)])
+actual grade-seven determinant norm with tenth difference and paid Psi column 45
+actual grade-seven residual in true cubic, degree and norm 0 2 40
+actual grade-seven residual in true cubic, degree and norm 1 2 40
+actual grade-seven residual in true cubic, degree and norm 2 2 44
+fixed sum of three original residuals norm 44

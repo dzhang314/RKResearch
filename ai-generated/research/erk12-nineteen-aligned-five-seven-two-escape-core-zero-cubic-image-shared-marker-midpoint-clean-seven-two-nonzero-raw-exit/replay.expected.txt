@@ -1,0 +1,6 @@
+midpoint S=4: true cubic inlet and no common clean-tenth clock
+midpoint scale norm degree 656: exact artifact divisor 176 and irreducible fields 108 and 372
+exact artifact witnesses: S=3 forces B*=0, S=5/3 forces y=0, and the quadratic admits t=0
+quadratic artifact: all three y residues force the original exact t=0 witness
+degree-108 scale field: the actual clean11 determinant and clock quadratic are coprime
+degree-372 scale field: the true three t equations have constant gcd

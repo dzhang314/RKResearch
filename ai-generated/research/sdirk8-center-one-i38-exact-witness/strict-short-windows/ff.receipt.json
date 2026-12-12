@@ -1,0 +1,63 @@
+{
+  "accepted_FF_sha256": "8e17cf5d1bf1388db4b36d39f35cd671f994908b0e0ed1e36a87cb677dfe71e0",
+  "arithmetic": {
+    "max_power": 102,
+    "model_mul": 23,
+    "register_bits": 1357
+  },
+  "base": "65fcbae177f0c9d14e0c254a49821aa7c3eb11d0",
+  "caps": {
+    "bits": 4096,
+    "exp": 200,
+    "model_mul": 64,
+    "per_cell_model_mul": 28,
+    "per_cell_terms": 24,
+    "slots": 2
+  },
+  "cells": [
+    {
+      "graded_terms": 6,
+      "input_exponents": [
+        7
+      ],
+      "model_mul": 6,
+      "n": 0,
+      "register_bits": 89,
+      "rows": 1
+    },
+    {
+      "graded_terms": 13,
+      "input_exponents": [
+        102,
+        7
+      ],
+      "model_mul": 14,
+      "n": 1,
+      "register_bits": 1361,
+      "rows": 2
+    }
+  ],
+  "generator_sha256": "2b2ab733df8cfc16f0626877f2a369330ab02d76f1ec5c5cb5290ffcca01fc97",
+  "helper": "6acdbbbe51d151f910c9f2eb0140847c2c1939a7edbcbd45cf026ce07d7875eb",
+  "order_sha256": "9dfde60600a3f3037223d9912d26cd29aee71bffdf11a2edb6c0c10c983ee2fb",
+  "pilot_source": "92ced6571b8fca6b770cee887d769ae2efc54428ba23ec31c0730ea26b0f9fd8",
+  "prior_strict_receipt": "e4b50b8d0d92c13f0c7bdcb44610adfa7b82f3c56d3aa53d1720db48976758ae",
+  "prior_witness": "c9b8821389d290e451c46a89d39d6fb435d03f9a0ce5df82d8e3ebfc056e1aba",
+  "reuse_accepted_ff2": true,
+  "scope": "strict W/W selected Bool cell only; no whole moment values emitted",
+  "selector": "ff01",
+  "source_pins": {
+    "A01SixModel": "eaaafb1c523818d9271ae1e572dd74ae9f3fd7b9ffec1d970de3692fd10cce3c",
+    "I38FiveData": "189093d276f5b987d35bcb07178031fff351e22b4047d0888fd96137763408a4",
+    "I38FiveMomentBank": "467a48ddf4f368da266b99f77f39db723ff12080f8f0883076605c15bd326904",
+    "I38GPower34": "f05e658977ba6fc0430c1ea0c08ab9603a7eb92aa74516d4c7896f9b37c5d13b",
+    "I38GPower56": "fcd7a24598c05c683e3ae35ae66ade08f6c597d373b81d6b6329b609ea4559af",
+    "I38GPower7": "0c92a36eacb382826199935b5158b6f87577a97d2256881d84e98fc98004b5c1",
+    "I38GPowerSquare": "4248a050730c8cfa43c3892dde89c68468fd1345e295af1c7581072bc56e3158",
+    "I38MomentLegGrading": "e6c80e188251309d695726d6e9c525a8907147fdad75790b92324150f842bdb1",
+    "I38MomentPowerRead": "c6e5fa2a5a132536d103a0718c055f03a1ee6821e96879c72684b2e6c900073e",
+    "I38ScaleData": "d95c279ce3f90a499d71df711197880bb24f4001c4babee5a4696175f7e1aa28"
+  },
+  "source_sha256": "97241614a43486c176bb5b275aa0deb73391ed25044ba2cf63e4c456a0ccae1c",
+  "width_three_reader_sha256": "a17dcb54c48d0f58354a644507b1af2288cd51fc88629358ee8054bd52b541ed"
+}

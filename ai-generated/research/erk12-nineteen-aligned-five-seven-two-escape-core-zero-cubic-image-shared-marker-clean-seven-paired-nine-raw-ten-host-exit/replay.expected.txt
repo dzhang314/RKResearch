@@ -1,0 +1,15 @@
+actual raw-tenth original grade and undivided host marker: exact
+characteristic-zero singular witness lifts through both actual projection equations midpoint
+exact raw host projection midpoint : 410,250 with exact artifact divisor 84
+host 805 gcd constant with both full degrees
+characteristic-zero singular witness lifts through both actual projection equations quartic field
+exact raw host projection quartic hosts : 410,250 with exact artifact divisor 84
+host 256 gcd constant with both full degrees
+host 464 gcd constant with both full degrees
+host 1146 gcd constant with both full degrees
+host 1354 gcd constant with both full degrees
+host 256 : four leading and twenty singular lifts checked
+host 464 : four leading and twenty singular lifts checked
+host 805 : four leading and twenty singular lifts checked
+host 1146 : four leading and twenty singular lifts checked
+host 1354 : four leading and twenty singular lifts checked

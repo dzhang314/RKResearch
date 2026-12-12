@@ -1,0 +1,105 @@
+{
+  "column_order": [
+    0,
+    2,
+    3
+  ],
+  "column_slot_lengths": [
+    [
+      11,
+      10,
+      10
+    ],
+    [
+      9,
+      8,
+      8
+    ],
+    [
+      9,
+      8,
+      8
+    ]
+  ],
+  "expression_weight": 304742613146,
+  "lean_file": "SDIRK8CleanOpeningArchiveVerticalCenter1RawR1Residue.lean",
+  "lean_sha256": "9fb12fd0ab585ff74a901a610e8beebff46ac2e02c3d560a70cc8f6c99e37162",
+  "order_sha256": "dfa2d6294d13207f8aa20074760a837ffd070d5ac92d9a59507feef98c1ce125",
+  "packed_bit_cap": 1408,
+  "packed_bit_lengths": [
+    1181,
+    1066,
+    1171
+  ],
+  "points": 27,
+  "radix": 281474976710656,
+  "residue": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    503,
+    851,
+    791,
+    929,
+    199,
+    233,
+    383,
+    998,
+    130,
+    287,
+    199,
+    284,
+    526,
+    69,
+    365,
+    62,
+    448,
+    617
+  ],
+  "selector": "r1",
+  "sign": -1,
+  "signed_carry": [
+    0,
+    0,
+    0,
+    0,
+    57776,
+    91128,
+    -247525,
+    -393903,
+    -120604,
+    -1152479,
+    213877,
+    -123935,
+    854383,
+    2493455,
+    2828865,
+    2276209,
+    3010443,
+    1247929,
+    974555,
+    635834,
+    -963676,
+    -292942,
+    -499008,
+    -529905,
+    -332633
+  ],
+  "slot_cap": 27,
+  "source_pins": {
+    "IntegerPackedExprEquality.lean": "6e535e8654cdabea58bce606862db5b9eb944a9d2fcf93b5a6f99393d52212ed",
+    "SDIRK8CleanOpeningArchiveSparseIntegerWedgeRead.lean": "8b17408509ee19d092d648840b1d06ac7ca17e6e516a109ffdedc79b7a35d1ad",
+    "SDIRK8CleanOpeningArchiveVerticalCenter1Column0Residue.lean": "d38d596ba86e9a0a370d37ad33dba9a02c6074bf9f71fc67f2439b9e4d962adf",
+    "SDIRK8CleanOpeningArchiveVerticalCenter1Column2Residue.lean": "e0b39a723da51ab16bf92af19cbf07fb6f3fa61321eb7dbff089c55b5ae4f609",
+    "SDIRK8CleanOpeningArchiveVerticalCenter1Column3AResidue.lean": "62c79b9772cc1c8aa7c74e7209a763bae7f339cd3b846cd1058403ed4867a9c4",
+    "SDIRK8CleanOpeningArchiveVerticalCenter1Column3TailResidue.lean": "1f786e80816685d6ea82cdcd40400a3df7ffe49053f0a0568ad62f9682e2bed1",
+    "SDIRK8CleanOpeningArchiveVerticalCenter1ColumnCollect.lean": "af61b3f66e2a5949dc1807e9250bcdc2a5ccb1bb929c04bc9a37e91db89b2571",
+    "SDIRK8CleanOpeningArchiveVerticalCenter1CompactCofactors.lean": "4d531a5512997973368f4497d1d6547bd4e6a48ae4eafc8306959dd020af7308",
+    "SDIRK8CleanOpeningArchiveVerticalCenter2RawR2.lean": "77e8bcd748de11e99f958caf8fa0670529c33e7417c7dcfab0d1b8cdc995ff81"
+  },
+  "stock_index": 1,
+  "strict_total_weight": 324683258004,
+  "target": "negative determinant of columns 0, 2, 3, modulo 1031"
+}

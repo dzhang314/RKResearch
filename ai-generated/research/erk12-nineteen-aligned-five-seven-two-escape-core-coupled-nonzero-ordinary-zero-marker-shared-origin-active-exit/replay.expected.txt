@@ -1,0 +1,6 @@
+All 90 fixed profiles: harmonic guards and exact homogeneous secant projections passed.
+Place 805: exact singular and regular extra-pole exits, including the harmonic degree drop.
+Place 256: exact singular and regular extra-pole exits, including the harmonic degree drop.
+Place 464: exact singular and regular extra-pole exits, including the harmonic degree drop.
+Place 1146: exact singular and regular extra-pole exits, including the harmonic degree drop.
+Place 1354: exact singular and regular extra-pole exits, including the harmonic degree drop.

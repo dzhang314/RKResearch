@@ -1,0 +1,3 @@
+Linear-intercept distinct receivers: exact harmonic cubic; exceptional 4,5/2 and two reused harmonic anchors excluded.
+Linear-intercept distinct receivers: exact cubic-square factorization and second slope valid at canceled labels.
+Linear-intercept distinct receivers: characteristic-zero scale resultants degrees 45,65 with monic gcd t^22.

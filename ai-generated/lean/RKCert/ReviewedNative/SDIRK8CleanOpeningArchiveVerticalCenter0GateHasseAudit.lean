@@ -1,0 +1,7 @@
+module
+
+import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveVerticalCenter0GateHasse
+
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.VerticalCenter0Model.centered_zero_raw_gate_first
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.VerticalCenter0Model.raw_gate_center_zero_second_order_of_first
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.VerticalCenter0Model.extend_center_zero_gate_second_order

@@ -1,0 +1,6 @@
+original paired rows and normalized clean-tenth quadratics: exact
+nested exact resultants: degrees 633 and 502
+degree-four K-leading factor leaves no finite S
+degree-four scale factor is exactly P(2t)
+degree-eight scale factor forces 3S^2-15S+20=0 exactly
+degree-sixteen scale factor: true quadratic R1 and constant exact finite-r gcd

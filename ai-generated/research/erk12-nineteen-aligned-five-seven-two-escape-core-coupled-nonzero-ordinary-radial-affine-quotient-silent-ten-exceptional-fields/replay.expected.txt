@@ -1,0 +1,12 @@
+4 2a4b477d0aa9 at (13,8): exact leftover r=2, two true squares coprime with quadratic
+13 eaedb31767de at (73, 57) : {42: (2, 5, 5, 0, 0), 57: (2, 5, 5, 0, 0), 72: 'pi'}
+23 ca456175e975 at (53, 43) : {20: (2, 5, 5, 0, 0), 25: ('secant', 5), 31: (2, 5, 5, 0, 0)}
+31 a89caf24c341 at (37, 30) : {7: (2, 5, 5, 0, 0), 25: (2, 5, 5, 0, 0), 31: 'sum calibration'}
+31 c96ab2cb29ff at (59, 58) : {24: (2, 5, 5, 0, 0), 31: (1, 5, 5, 0, 0), 47: (2, 5, 5, 0, 0)}
+33 e363c8613475 at (41, 20) : {22: (2, 5, 5, 0, 0), 29: (2, 5, 5, 0, 0), 33: ('old square zero', True, True)}
+33 7c8800a86527 at (31, 27) : {4: (2, 5, 5, 0, 0), 8: (2, 5, 5, 0, 0), 29: ('old square zero', True, True)}
+46 734a644aaae3 at (37, 2) : {14: (2, 4, 5, 0, 0), 19: (2, 5, 5, 0, 0), 26: (2, 4, 5, 0, 0)}
+77 0b512285e3c6 at (53, 7) : {6: (2, 5, 5, 0, 0), 8: (2, 5, 5, 0, 0), 23: (2, 5, 4, 0, 0)}
+104 a148608bfef8 at (37, 2) : {14: (2, 4, 5, 0, 0), 19: (2, 5, 5, 0, 0), 26: (2, 4, 5, 0, 0)}
+ten guard fields, total degree 395 excluded; 23 regular physical-component tests and five exact bad components
+only four exceptional fields retained (degree 71): 3bac9a4848c6 d4356fb68470 192fce8a490a 5ffca749504e

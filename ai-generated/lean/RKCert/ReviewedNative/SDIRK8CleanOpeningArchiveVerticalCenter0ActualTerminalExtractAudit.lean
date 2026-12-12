@@ -1,0 +1,3 @@
+module
+import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveVerticalCenter0ActualTerminalExtract
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.VerticalCenter0Deck.actual_center_zero_literal_terminal_zero_of_minor

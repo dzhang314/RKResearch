@@ -1,0 +1,7 @@
+actual second filled anchor and divided tenth V,W direction 30 20 12 23
+full paid eleventh quartic, retaining the simple root 0 39*x**4 + 42*x**3 + 3*x**2 + 15*x
+true alternate-anchor full-quartic grade-seven determinant norm 22
+actual distinct twelfth cubic residual degree and norm 0 2 23
+actual distinct twelfth cubic residual degree and norm 1 2 39
+actual distinct twelfth cubic residual degree and norm 2 2 39
+other tenth alternative: both canonical eleventh replays matched exactly

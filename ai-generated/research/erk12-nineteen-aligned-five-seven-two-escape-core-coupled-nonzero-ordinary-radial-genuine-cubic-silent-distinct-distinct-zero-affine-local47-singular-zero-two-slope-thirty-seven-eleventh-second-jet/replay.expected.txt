@@ -1,0 +1,6 @@
+true whole cubic q jet and E/s² unit; stationary two old and actual tenth rows checked
+repaired donor determinant, its unit leader norm, and finite failure label -18*Y10**2 + 7*Y10 + 23*x + 17*Y10**2 + 3*Y10 - 14 11 5*Y10**2 + 12*Y10 + 12
+full I leader degree and tests at original receiver 2 and old 1 2 33 27
+genuine finite-square eleventh degree and leading coefficient norm 3 0
+residue square quotient at 2 and at donor failure, norms 13 0
+old-deflated square quotient 16*Y10**2 + 7*Y10 + 6*x**3 + -21*Y10**2 + 19*Y10 - 4*x**2 + 23*Y10**2 - 5*Y10 - 3*x + 7*Y10**2 + 3*Y10 - 15

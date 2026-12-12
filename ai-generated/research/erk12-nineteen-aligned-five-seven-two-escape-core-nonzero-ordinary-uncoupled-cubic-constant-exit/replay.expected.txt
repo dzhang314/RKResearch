@@ -1,0 +1,2 @@
+Paired clean9 has a guarded degree-75 scale projection; all exceptional scales excluded.
+All 75 scale residues: actual original tenth-row matrices agree and both statuses have constant gcd.

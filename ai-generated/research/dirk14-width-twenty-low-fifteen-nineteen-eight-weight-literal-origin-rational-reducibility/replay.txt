@@ -1,0 +1,21 @@
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-projective-seventeen 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-finite-parameter-spectrum 6
+Verified 2 direct mathematical endpoint manifests and all entries.
+Residue 0: 7 usable roots of splitting degree 4; 318/1260 early roles and 108/420 all-live roles verified.
+Residue 1: 7 usable roots of splitting degree 10; 138/1260 early roles and 50/420 all-live roles verified.
+Residue 2: 7 usable roots of splitting degree 5; 252/1260 early roles and 84/420 all-live roles verified.
+Residue 3: 7 usable roots of splitting degree 4; 318/1260 early roles and 108/420 all-live roles verified.
+Residue 4: 7 usable roots of splitting degree 4; 318/1260 early roles and 108/420 all-live roles verified.
+Residue 5: 7 usable roots of splitting degree 6; 210/1260 early roles and 70/420 all-live roles verified.
+Residue 6: 6 usable roots of splitting degree 6; 60/360 early roles and 20/120 all-live roles verified.
+Residue 7: 7 usable roots of splitting degree 4; 318/1260 early roles and 108/420 all-live roles verified.
+Residue 8: 7 usable roots of splitting degree 12; 106/1260 early roles and 38/420 all-live roles verified.
+Residue 9: 7 usable roots of splitting degree 6; 210/1260 early roles and 70/420 all-live roles verified.
+Residue 10: 7 usable roots of splitting degree 10; 138/1260 early roles and 50/420 all-live roles verified.
+Residue 11: 7 usable roots of splitting degree 6; 210/1260 early roles and 70/420 all-live roles verified.
+Residue 12: 7 usable roots of splitting degree 7; 180/1260 early roles and 60/420 all-live roles verified.
+Residue 13: 7 usable roots of splitting degree 3; 420/1260 early roles and 140/420 all-live roles verified.
+Residue 14: 7 usable roots of splitting degree 7; 180/1260 early roles and 60/420 all-live roles verified.
+Residue 15: 7 usable roots of splitting degree 3; 420/1260 early roles and 140/420 all-live roles verified.
+Residue 16: square-free factor degrees 1,1,1,1,1,2 (Frobenius transposition).
+Residue infinity: 6 usable roots of splitting degree 4; 90/360 early roles and 30/120 all-live roles verified.

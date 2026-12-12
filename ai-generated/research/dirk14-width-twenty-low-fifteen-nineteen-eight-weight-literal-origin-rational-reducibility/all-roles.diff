@@ -1,0 +1,408 @@
+--- pinned-base
++++ with-gauss-variable-mask
+@@ -1,8 +1,8 @@
+ #!/usr/bin/env python3
+ """Exact residue tests for the weighted literal origin, including pure J6."""
+-from flint import fq_default_ctx, fq_default_poly_ctx, nmod_mat, fmpz_mod_poly_ctx
++from flint import fq_default_ctx, fq_default_poly_ctx, nmod_poly
+ from itertools import combinations, permutations
+-from math import prod,comb
++from math import prod, comb, lcm
+ import heapq
+ import sys
+ 
+@@ -27,6 +27,29 @@
+  return sum((-1)**i*a*det([r[:i]+r[i+1:] for r in rows[1:]]) for i,a in enumerate(rows[0]) if a!=0)
+ def dot(a,b):return sum(x*y for x,y in zip(a,b))
+ def cross(a,b):return [a[i]*b[j]-a[j]*b[i] for i,j in ((1,2),(2,0),(0,1))]
++
++
++def splitdet(rs,hs,vs,ys=None,headcols=3,hom=None):
++ # Exact Laplace expansion along the head columns. A homogeneous
++ # last head row, when present, is (F^2, FG, G^2) without division.
++ n=len(rs)
++ ans=0
++ for ids in combinations(range(n),headcols):
++  comp=[i for i in range(n) if i not in ids]
++  tail=vs[comp[0]]
++  if ys is not None:
++   j,k=comp
++   tail=vs[j]*ys[k]-vs[k]*ys[j]
++  if tail==0:continue
++  sg=(-1)**(sum(ids)-headcols*(headcols-1)//2)
++  if hom is not None and ids[-1]==n-1:
++   a,b=ids[:2]
++   F,G=hom
++   val=hs[a]*hs[b]*(rs[b]-rs[a])*(G-F*rs[a])*(G-F*rs[b])
++  else:
++   val=prod(hs[i] for i in ids)*prod(rs[j]-rs[i] for i,j in combinations(ids,2))
++  ans+=sg*val*tail
++ return ans
+ 
+ class BP:
+  def __init__(self,F,s):
+@@ -102,38 +125,72 @@
+   if insert(g-h):return True
+  return False
+ 
+-def unit(F,p,m,fs,cap=13):
+- if DIRECT:return unit_direct(F,fs)
++def unit_fibres(F,p,m,fs):
++ # Independent exact check: a nonzero elimination polynomial cuts the
++ # residue plane into univariate fibres. Use the entire residue field.
++ R=fq_default_poly_ctx(F)
+  live=[f for f in fs if f]
+- if not live:return False
+  if any(f.degree()==0 for f in live):return True
+- mons=[(i,n-i) for n in range(cap,-1,-1) for i in range(n,-1,-1)]
+- ind={k:i*m for i,k in enumerate(mons)}
+- basis=[F.gen()**i for i in range(m)]
+- trs={}
+- cols=m*len(mons)
+- rows=[]
+- for f in live:
+-  if f.degree()>cap:continue
+-  coeffs=[]
+-  for (i,j),a in f.d.items():
+-   t=tuple(a.to_list())
+-   if t not in trs:
+-    trs[t]=[(a*b).to_list() for b in basis]
+-    assert all(len(v)==m for v in trs[t])
+-   coeffs.append((i,j,trs[t]))
+-  for n in range(cap-f.degree()+1):
+-   for k in range(n+1):
+-    block=[[0]*cols for r in range(m)]
+-    for i,j,z in coeffs:
+-     c=ind[(i+k,j+n-k)]
+-     for r,h in enumerate(z):block[r][c:c+m]=h
+-    rows.extend(block)
+- if not rows:return False
+- red,rank=nmod_mat(rows,p).rref()
+- return rank and not any(red[rank-1,i]!=0 for i in range(cols-m))
+-
+-def evalrole(F,p,m,rs,v,do_regular=True,cutoff=13,boundary=False):
++ def coeffs(f):
++  n=max(i for i,j in f.d)
++  components=[{} for _ in range(n+1)]
++  for (i,j),z in f.d.items():components[i][j]=z
++  return [R([d.get(j,0) for j in range(max(d,default=-1)+1)]) for d in components]
++ def sylvester(a,b):
++  m=len(a)-1;n=len(b)-1
++  if not m:return a[0]
++  if not n:return b[0]
++  A=[[R.zero()]*i+a[::-1]+[R.zero()]*(n-1-i) for i in range(n)]
++  A.extend([[R.zero()]*i+b[::-1]+[R.zero()]*(m-1-i) for i in range(m)])
++  prev=R.one();sign=1
++  for k in range(m+n-1):
++   pivot=next((i for i in range(k,m+n) if A[i][k]!=0),None)
++   if pivot is None:return R.zero()
++   if pivot!=k:
++    sign=-sign
++    A[k],A[pivot]=A[pivot],A[k]
++   u=A[k][k]
++   for i in range(k+1,m+n):
++    for j in range(k+1,m+n):
++     v,rem=divmod(u*A[i][j]-A[i][k]*A[k][j],prev)
++     assert rem==0
++     A[i][j]=v
++   prev=u
++  return sign*A[-1][-1]
++ data=[coeffs(f) for f in live]
++ eliminant=R.zero()
++ for a,b in combinations(data,2):
++  eliminant=sylvester(a,b)
++  if eliminant!=0:break
++ if eliminant==0:
++  return any(len(a)==1 and a[0].degree()==0 for a in data)
++ if eliminant.degree()==0:return True
++ scale,factors=eliminant.factor()
++ assert scale*prod(g**e for g,e in factors)==eliminant
++ for g,_ in factors:
++  def trim(a):
++   while a and a[-1]==0:a.pop()
++   return a
++  def rem(a,b):
++   a=a[:];ib=b[-1].inverse_mod(g)
++   while len(a)>=len(b):
++    ci=(a[-1]*ib)%g
++    n=len(a)-len(b)
++    for j,z in enumerate(b):a[n+j]=(a[n+j]-ci*z)%g
++    trim(a)
++   return a
++  h=[]
++  for arr in data:
++   b=trim([v%g for v in arr])
++   while b:h,b=b,rem(h,b)
++   if len(h)==1:break
++  if len(h)!=1:return False
++ return True
++
++def unit(F,p,m,fs):
++ return unit_direct(F,fs) if DIRECT else unit_fibres(F,p,m,fs)
++
++def evalrole(F,p,m,rs,v,boundary=False,early_only=False):
+  R=fq_default_poly_ctx(F)
+  Z=R([0,1])
+  one,zero=F(1),F(0)
+@@ -150,9 +207,7 @@
+    g.append((c*c*R([r,-one])).derivative())
+   return f,g
+  def scalar(h,vals):
+-  rows=[[a,r*a,r*r*a,vv,b] for a,r,vv,b in zip(h,rs,v,vals)]
+-  e=rs[4]
+-  return det(rows+[[1,e,e*e,0,0]]),det(rows+[[0,0,0,v[4],vals[4]]])
++  return splitdet(rs,h+[one],[*v[:4],zero],[*vals[:4],zero]),splitdet(rs,h+[zero],v,vals)
+  a,t,u,d,e=rs
+  P=prod(R([-r,one]) for r in (zero,a,t,u,d,e))
+  JP=[[prim(probe,r) for r in rs] for probe in (P,Z*P)]
+@@ -181,16 +236,17 @@
+  Jp0=prim(mm[0],d)+prim(mm[2],d)*Z
+  ER=X*(p0*D+Z*N)-Jp0*D*D
+  pair=[]
++ hr=[one,zero,Z,Z*N]
++ earlyv=[*v[:3],D*v[3]]
+  for JPj in JP:
+-  rows=[[one,a,a*a,v[0],JPj[0]],
+-        [zero,zero,zero,v[1],JPj[1]],
+-        [Z,u*Z,u*u*Z,v[2],JPj[2]],
+-        [Z*N,d*Z*N,d*d*Z*N,D*v[3],D*JPj[3]]]
+-  pair.append((det(rows+[[one,e,e*e,zero,zero]]),det(rows+[[zero,zero,zero,v[4],JPj[4]]])))
++  js=[*JPj[:3],D*JPj[3]]
++  pair.append((splitdet(rs,hr+[one],earlyv+[zero],js+[zero]),
++               splitdet(rs,hr+[zero],earlyv+[v[4]],js+[JPj[4]])))
+  Q=pair[0][0]*pair[1][1]-pair[1][0]*pair[0][1]
+  reduced,rem=divmod(R(Q),Z**3)
+  early=rem.is_zero() and ER.degree()==3 and ER.gcd(reduced).degree()==0
+ 
++ if early_only:return early
+  # Restore names used by the all-live check.
+  first=(a,t,u);ff,mm=basis(first)
+  f=[r(d) for r in ff]
+@@ -217,16 +273,6 @@
+   H=dot(h,j)-I*F
+   Y=dot(h,pc)+H
+   return F,H,Y,I*Y-dot(h,jc)
+- for r in (zero,*first):
+-  target=one/(r-d)-f[k]/l[k]
+-  z1,z2=f[i]-f[k]*l[i]/l[k],f[jj]-f[k]*l[jj]/l[k]
+-  if z1==0 and z2==0:
+-   if target!=0:continue
+-   return early,False,False,False
+-  h=heads(Z,(target-z1*Z)/z2) if z2!=0 else heads(target/z1,Z)
+-  Ffix,H,Y,Q4=fourth(h)
+-  if R(Q4).is_zero() or R(Q4).gcd(R(R5(h+[H]))).degree()!=0:return early,False,False,False
+- if not do_regular:return early,True,False,False
+ 
+  x=BP(F,{(1,0):one});y=BP(F,{(0,1):one})
+  h=heads(x,y)
+@@ -245,85 +291,142 @@
+  cs=(JXi*Me-Xi*JMe,JXi-W*Me-Xi*Y*(e-d),-W)
+  def elim(A,B,cs):return cs[0]*A*A-cs[1]*A*B+cs[2]*B*B
+  E0,E1=elim(T0,B0,cs),elim(T1,B1,cs)
+- no=unit(F,p,m,[Q4,Q5,E0,E1],cap=cutoff)
+  cards=[card(r,(zero,*rs)) for r in rs]
+  mats=[[[prim(c if not k else Z*c,r) for c in cards] for r in rs] for k in range(2)]
+- def mark(mat):
++ def mark_poly(mat):
+   ys=[]
+-  for y in (zero,one,-one):
+-   hh=Hh+[y]
+-   rows=[[h,h*r,h*r*r,vv,-dot(q,hh)] for h,r,vv,q in zip(hh,rs,v,mat)]
+-   ys.append(det(rows))
+-  return elim(T0,B0,(ys[0],(ys[1]-ys[2])*(one/2),(ys[1]+ys[2])*(one/2)-ys[0]))
+- A,B=map(mark,mats)
++  for eta in (zero,one,-one):
++   hh=Hh+[eta]
++   ys.append(splitdet(rs,hh,v,[-dot(q,hh) for q in mat]))
++  return ys[0],(ys[1]-ys[2])*(one/2),(ys[1]+ys[2])*(one/2)-ys[0]
++ ds0,ds1=map(mark_poly,mats)
++ no=unit(F,p,m,[Q4,Q5,E0,E1])
+  gc=d*F0+1
+- Delta=det([[h,r*h,r*r*h,vv] for r,h,vv in zip(rs,Hh,v)])
+- aff=lambda a,b:(b-a)*B0-a*T0
+- minors=[]
+- for cs0 in combinations(range(5),4):
++ Delta=splitdet(rs[:4],Hh,v[:4])
++ rawminors=[]
++ for ids in combinations(range(5),4):
+   ds=[]
+-  for y in (zero,one):
+-   hv=Hh+[y]
+-   ds.append(det([[hv[i]*(F0*rs[i]-gc),hv[i]*rs[i]*(F0*rs[i]-gc),v[i],JP[0][i]] for i in cs0]))
+-  minors.append(aff(*ds))
++  for eta in (zero,one):
++   hv=Hh+[eta]
++   ds.append(splitdet([rs[i] for i in ids],
++                      [hv[i]*(F0*rs[i]-gc) for i in ids],
++                      [v[i] for i in ids],[JP[0][i] for i in ids],headcols=2))
++  rawminors.append(ds)
+  for k,mat in enumerate(mats):
+   ds=[]
+-  for y in (zero,one):
+-   hv=Hh+[y]
+-   Rr=[[h,r*h,r*r*h,vv,-dot(q,hv)] for r,h,vv,q in zip(rs,Hh,v,mat)]
+-   ds.append(det(Rr+[[F0*F0,F0*gc,gc*gc,zero,-Y*(F0 if k==0 else gc)]]))
+-  minors.append(aff(*ds))
+- mask=unit(F,p,m,[Q4,Q5,F0*B-gc*A,Xi*A+Delta*E0,*minors],cap=cutoff+5)
++  for eta in (zero,one):
++   hv=Hh+[eta]
++   vals=[-dot(q,hv) for q in mat[:4]]+[-Y*(F0 if k==0 else gc)]
++   ds.append(splitdet(rs,Hh,[*v[:4],zero],vals,hom=(F0,gc)))
++  rawminors.append(ds)
++ def mask_eqs(T,B,E):
++  A,Z1=elim(T,B,ds0),elim(T,B,ds1)
++  return [F0*Z1-gc*A,Xi*A+Delta*E,*[(b-a)*B-a*T for a,b in rawminors]]
++ s0=mask_eqs(T0,B0,E0)
++ mask=unit(F,p,m,[Q4,Q5,*s0])
++ if not mask:mask=unit(F,p,m,[Q4,Q5,*s0,*mask_eqs(T1,B1,E1)])
+  return early,True,no,mask
+ 
+-DATA=[
+-[0,4,[3,10,7,0,1],[[16,0,0,0],[10,4,13,15],[14,13,14,13],[13,13,15,9],[5,6,0,7]]],
+-[1,10,[3,12,9,5,6,13,0,0,0,0,1],[[14,14,10,3,3,11,16,16,3,0],[4,11,13,3,16,2,12,12,16,13],[0,6,11,13,3,13,7,15,10,13],[10,14,7,4,7,6,10,3,16,9],[4,12,3,3,1,0,16,14,5,8]]],
+-[2,5,[14,1,0,0,0,1],[[7,0,0,0,0],[2,0,0,0,0],[15,7,16,13,10],[15,15,14,3,10],[4,6,10,11,9]]],
+-[3,4,[3,10,7,0,1],[[9,0,0,0],[9,12,7,16],[7,14,15,12],[1,14,3,10],[0,3,14,7]]],
+-[4,4,[3,10,7,0,1],[[11,0,0,0],[4,4,13,15],[13,10,12,9],[14,13,16,5],[8,3,11,2]]],
+-[5,6,[3,3,10,0,2,0,1],[[14,0,0,0,0,0],[15,14,5,15,7,10],[10,14,6,7,9,8],[4,10,13,16,8,7],[16,10,10,11,2,5]]],
+-[6,6,[3,3,10,0,2,0,1],[[12,1,3,8,15,15],[16,3,8,4,13,15],[9,13,7,7,5,8],[12,16,12,12,7,7],[5,5,8,13,5,5]]],
+-[7,4,[3,10,7,0,1],[[15,0,0,0],[0,2,9,0],[5,15,8,0],[5,6,11,14],[7,9,9,10]]],
+-[8,12,[3,9,14,6,13,14,14,4,1,0,0,0,1],[[1,4,5,10,4,14,15,7,1,4,2,16],[10,3,6,9,8,15,8,12,3,14,6,15],[15,11,14,15,1,2,16,5,8,6,4,13],[8,9,8,7,13,5,8,15,15,6,3,3],[4,1,2,11,15,5,12,8,6,9,5,2]]],
+-[9,6,[3,3,10,0,2,0,1],[[8,0,0,0,0,0],[0,1,10,9,15,13],[13,8,2,14,12,12],[4,6,1,15,3,12],[1,16,12,0,4,8]]],
+-[10,10,[3,12,9,5,6,13,0,0,0,0,1],[[16,8,3,5,10,4,4,12,5,16],[16,14,15,10,8,1,6,6,8,15],[11,3,5,9,7,6,14,9,3,10],[10,14,3,0,15,9,0,10,1,10],[14,4,7,8,15,8,3,13,1,9]]],
+-[11,6,[3,3,10,0,2,0,1],[[10,0,0,0,0,0],[2,1,3,8,9,0],[16,12,6,15,7,0],[1,0,6,6,3,15],[8,4,12,0,1,8]]],
+-[12,7,[14,12,0,0,0,0,0,1],[[10,13,3,0,16,5,10],[7,10,12,14,11,5,9],[12,10,0,9,13,8,5],[9,10,11,9,1,13,4],[6,7,1,2,15,10,3]]],
+-[13,3,[14,1,0,1],[[4,0,0],[12,0,16],[8,10,10],[14,10,9],[1,7,8]]],
+-[14,7,[14,12,0,0,0,0,0,1],[[0,10,16,12,12,0,0],[0,2,0,15,13,12,0],[14,14,10,15,0,8,16],[5,15,14,7,5,13,13],[5,14,12,10,2,7,13]]],
+-[15,3,[14,1,0,1],[[3,0,0],[6,15,16],[6,10,16],[15,1,16],[8,2,14]]],
+-[16,2,[3,16,1],[[13,0],[12,0],[6,0],[1,0],[5,0]]],
+-[17,4,[3,10,7,0,1],[[14,12,5,11],[14,1,13,6],[1,5,12,6],[1,3,16,4],[12,13,7,4]]]
+-]
++
++def roots_at(p,t):
++ f=[(a+t*b)%p for a,b in zip(J7,J6+[0])] if t!=p else [a%p for a in J6]
++ lc=pow(f[-1],-1,p);f=[a*lc%p for a in f]
++ P=nmod_poly(f,p)
++ fac=P.factor()[1]
++ m=lcm(*(s.degree() for s,e in fac))
++ F=fq_default_ctx(p,m,"z",fq_type="FQ_NMOD")
++ R=fq_default_poly_ctx(F)
++ fac=R(f).factor()[1]
++ assert all(g.degree()==1 for g,e in fac)
++ rs=[-g[0]/g[1] for g,e in fac]
++ v=[]
++ for r in rs:
++  h=sum(c*r**j for j,c in enumerate(J6 if t!=p else J7))*r
++  v.append(h)
++ return F,m,[(r,w) for r,w in zip(rs,v) if r!=0 and w!=0]
++
++
++
++def roots_at(p,t):
++ # Homogeneous t=p gives the pure-J6 boundary (one omitted pole).
++ f=[(a+t*b)%p for a,b in zip(J7,J6+[0])] if t!=p else [a%p for a in J6]
++ lc=pow(f[-1],-1,p)
++ f=[a*lc%p for a in f]
++ P=nmod_poly(f,p)
++ scale,fs=P.factor()
++ assert scale*prod(q**e for q,e in fs)==P
++ assert all(e==1 for _,e in fs)
++ shape=sorted(q.degree() for q,e in fs)
++ if t==16:
++  assert shape==[1,1,1,1,1,2]
++  print("Residue 16: square-free factor degrees 1,1,1,1,1,2 (Frobenius transposition).")
++  return
++ if t==6:assert shape==[1,6] and int(P[0])==0
++ if t==p:assert shape==[2,4] and int(P[0])!=0
++ m=lcm(*shape)
++ F=fq_default_ctx(p,m,"z",fq_type="FQ_NMOD")
++ R=fq_default_poly_ctx(F)
++ scale,factors=R(f).factor()
++ assert scale*prod(g**e for g,e in factors)==R(f)
++ assert all(g.degree()==1 and e==1 for g,e in factors)
++ rs=[-g[0]/g[1] for g,e in factors]
++ v=[r*R(J6 if t!=p else J7)(r) for r in rs]
++ assert all(q!=0 for r,q in zip(rs,v) if r!=0)
++ kept=[(r,w) for r,w in zip(rs,v) if r!=0]
++ assert len(kept)==(6 if t in (6,p) else 7)
++ return F,m,kept
++
++def reps(F,p,zs,early):
++ rs=[r for r,_ in zs]
++ frob={i:next(j for j,y in enumerate(rs) if x**p==y) for i,x in enumerate(rs)}
++ def canon(xs):
++  a,t,u,d,e=xs
++  if early:return min(a,u),t,max(a,u),d,e
++  return (*sorted((a,t,u)),d,e)
++ remaining={canon(x) for x in permutations(range(len(rs)),5)}
++ while remaining:
++  x=min(remaining);orbit={x};y=canon(tuple(frob[i] for i in x))
++  while y!=x:
++   assert y not in orbit
++   orbit.add(y);y=canon(tuple(frob[i] for i in y))
++  remaining-=orbit
++  yield x,len(orbit)
++
++def det_regression():
++ # Check the three exact head-block identities, including the F=0
++ # diagonal row, independently against dense determinants.
++ R=(2,3,5,7,11)
++ h=(13,17,19,23,29)
++ v=(31,37,41,43,47)
++ y=(53,59,61,67,71)
++ assert splitdet(R,h,v,y)==det([[a,a*r,a*r*r,b,c] for r,a,b,c in zip(R,h,v,y)])
++ assert splitdet(R[:4],h[:4],v[:4])==det([[a,a*r,a*r*r,b] for r,a,b in zip(R[:4],h,v)])
++ assert splitdet(R[:4],h[:4],v[:4],y[:4],headcols=2)==det([[a,a*r,b,c] for r,a,b,c in zip(R,h,v,y)][:4])
++ for F,G in [(0,13),(17,0),(19,23)]:
++  M=[[a,a*r,a*r*r,b,c] for r,a,b,c in zip(R[:4],h,v,y)]+[[F*F,F*G,G*G,0,y[-1]]]
++  assert splitdet(R,h,(*v[:4],0),y,hom=(F,G))==det(M)
++
++def verify(p,t):
++ entry=roots_at(p,t)
++ if entry is None:return
++ F,m,zs=entry
++ results=[]
++ for early in (True,False):
++  covered=count=0
++  for roles,mult in reps(F,p,zs,early):
++   covered+=mult;count+=1
++   rs,v=zip(*(zs[i] for i in roles))
++   ans=evalrole(F,p,m,rs,v,boundary=t==p,early_only=early)
++   assert (ans if early else all(ans[1:])),(t,roles,ans)
++  assert covered==((360 if early else 120) if len(zs)==6 else (1260 if early else 420))
++  results.append((count,covered))
++ a,b=results
++ print(f"Residue {t if t!=p else 'infinity'}: {len(zs)} usable roots of splitting degree {m}; "
++       f"{a[0]}/{a[1]} early roles and {b[0]}/{b[1]} all-live roles verified.",flush=True)
+ 
+ if __name__=="__main__":
+  DIRECT=(sys.argv[1:]==["direct"])
+  assert not sys.argv[1:] or DIRECT
+  integer_primitive_identity()
+- p=17
+- rows=DATA
+- assert [t for t,*_ in rows]==list(range(p+1))
+- for t,m,mod,points in rows:
+-  M=fmpz_mod_poly_ctx(p)(mod)
+-  assert M.degree()==m and M.is_monic() and M.is_irreducible()
+-  F=fq_default_ctx(modulus=M,var="z",fq_type="FQ_NMOD")
+-  R=fq_default_poly_ctx(F)
+-  boundary=t==p
+-  f=R(J6) if boundary else R(J7)+t*R(J6)
+-  assert f.degree()==(6 if boundary else 7)
+-  if boundary:assert f[0]!=0 and f.gcd(f.derivative()).degree()==0
+-  rs=list(map(F,points))
+-  assert len(rs)==5
+-  assert all(r!=0 and f(r)==0 for r in rs)
+-  assert all(x!=y for x,y in combinations(rs,2))
+-  v=[r*R(J7 if boundary else J6)(r) for r in rs]
+-  assert all(x!=0 for x in v)
+-  ans=evalrole(F,p,m,rs,v,cutoff=13,boundary=boundary)
+-  # At residue -1 the early-dead and all-live proof branches use different roles.
+-  if t==16:
+-   swap=lambda z:[*z[:3],z[4],z[3]]
+-   early=evalrole(F,p,m,swap(rs),swap(v),do_regular=False)[0]
+-   ans=(early,*ans[1:])
+-  assert all(ans),(t,m,ans)
+-  print(f"F_{{17^{m}}}, residue {t if not boundary else 'infinity'}: early-dead, pole/singular, fixed, uncompleted and free masked fifth.",flush=True)
++ det_regression()
++ for t in range(18):verify(17,t)

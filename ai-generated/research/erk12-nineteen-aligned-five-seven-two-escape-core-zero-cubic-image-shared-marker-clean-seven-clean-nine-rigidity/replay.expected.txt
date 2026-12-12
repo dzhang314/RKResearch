@@ -1,0 +1,2 @@
+original clean-nine determinant, unpaired rank and unique real paired exception: exact
+20 quartic scale residues: original clean/raw tenth row matrices agree and all cubic gcds are constant

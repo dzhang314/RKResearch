@@ -1,0 +1,14 @@
+Q: universal ERK through order 5, 17 stages.
+Q: universal ERK through order 6, 37 stages.
+F2: universal ERK through order 2, 2 stages.
+F3: universal ERK through order 3, 4 stages.
+F5: universal ERK through order 5, 17 stages.
+F7: universal ERK through order 6, 37 stages.
+Prime 3: first impossible order 4; exact signed moment mismatch.
+Prime 5: first impossible order 6; exact signed moment mismatch.
+Prime 7: first impossible order 8; exact signed moment mismatch.
+Prime 11: first impossible order 12; exact signed moment mismatch.
+Prime 13: first impossible order 14; exact signed moment mismatch.
+Prime 17: first impossible order 18; exact signed moment mismatch.
+Prime 19: first impossible order 20; exact signed moment mismatch.
+Prime 23: first impossible order 24; exact signed moment mismatch.

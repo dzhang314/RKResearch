@@ -1,0 +1,6 @@
+  exact norm T(1) degree pair (23, 23) hashes 192fce8a490a6a5f0b1c9cc03d49ee94f6c86cff8779fd5d75ca5b78522bed68 ca456175e975464dea197ca4445323fff77ef9650fe2acd4d4c4e123f3d0dd0f
+192fce8a490a degree 23 at (67, 14) : T(1) residues {10: 0, 12: 61, 54: 62} ; exact bad r residue 10
+  exact norm pi-j degree pair (23, 33) hashes 5ffca749504e3af3dd720cb641cd7b375ce63d3edad9f3484ce2583212684385 b4adb7b0b3dde3ac0e22bfb593c26604d7704a36ec43dbed4789cec86e59a689
+5ffca749504e degree 23 at (47, 36) : pi-j residues {6: 11, 17: 40, 20: 0} ; exact bad r residue 20
+both retained fields excluded by original nonharmonic geometry, four remaining components fail true tenth squares
+complete silent genuinely affine quotient exclusion; unrestricted ERK12 interval unchanged

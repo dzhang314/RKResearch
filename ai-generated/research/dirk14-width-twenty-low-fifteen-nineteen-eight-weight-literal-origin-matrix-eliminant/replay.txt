@@ -1,0 +1,4 @@
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-finite-parameter-spectrum 6
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-spectrum-degree 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-radau-complete 5
+Verified 3 direct mathematical endpoint manifests and all entries.

@@ -1,0 +1,10 @@
+module
+
+import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveVerticalCenter2ActualPeeledMinor
+
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.VerticalCenter2Suffix.factored_ordinary_row_fourth_scale
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.VerticalCenter2Suffix.factored_ordinary_det_fourth_scale
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.VerticalCenter2Suffix.actual_center_two_minor_fourth_peel
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.VerticalCenter2Pivot.actual_center_two_R2_unit
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.VerticalCenter2Pivot.actual_fourth_peel_from_quotient
+#print axioms RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.VerticalCenter2Pivot.actual_center_two_peeled_minor

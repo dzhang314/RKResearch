@@ -1,0 +1,4 @@
+exact Q input: common matrix factor (109,36), residual entries (131,33), all four primitive minors (393,99) with GCD 1
+exact Q Newton contacts: two simple branches, orders 18 and 9 for each minor; resultant degree 21357
+p47 common resultant residue factor degree 20595; squarefree degree 1686; gcd with the r leader degree 3
+first two resultant leaders are units modulo 47 and 101, on the stated paid input subchart

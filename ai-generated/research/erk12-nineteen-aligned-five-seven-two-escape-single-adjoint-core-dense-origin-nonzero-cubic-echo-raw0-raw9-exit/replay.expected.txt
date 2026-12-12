@@ -1,0 +1,2 @@
+exact raw9 marker and fifth-moment gates, earned origin-denominator and infinity reductions, degree-74 field remains
+degree-74 good place modulo 47 fixes t,z,y=15,29,12; clean quartics and raw linears are both coprime

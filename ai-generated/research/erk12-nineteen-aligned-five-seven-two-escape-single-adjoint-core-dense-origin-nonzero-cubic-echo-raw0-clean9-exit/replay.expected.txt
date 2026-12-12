@@ -1,0 +1,2 @@
+exact degree-90 projection and infinity deflation; remaining degree-68 place fixes t,z,y=25,17,6 modulo 37
+actual stage 10 fifth scalar and pure fifth-head advances are full-degree and coprime in both statuses

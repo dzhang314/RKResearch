@@ -1,0 +1,39 @@
+{
+  "cubic": [
+    849,
+    677,
+    798,
+    1
+  ],
+  "cubic_multiplier": [
+    70,
+    299
+  ],
+  "data_sha256": "0b86d664ed3672b0f1f4ff47a6e45db616da9549133127ac22315aaa81447365",
+  "euclid_steps": 3,
+  "gcd": [
+    1
+  ],
+  "generator_sha256": "c8ed34166aef7322c242327a560877ebb80bd2ec76cb18ec4e79aece366e50d0",
+  "input_sha256": "c9b8821389d290e451c46a89d39d6fb435d03f9a0ce5df82d8e3ebfc056e1aba",
+  "lean_sha256": "d95c279ce3f90a499d71df711197880bb24f4001c4babee5a4696175f7e1aa28",
+  "projected_scale_numerator": [
+    909,
+    414,
+    342
+  ],
+  "scale_exponent": 47,
+  "scale_multiplier": [
+    766,
+    784,
+    798
+  ],
+  "scope": "literal scale candidate only; no actual derivative identity",
+  "source_pins": {
+    "SDIRK8CleanOpeningArchiveVerticalCenter1A01GradedModel.lean": "aceb886d711ec477f321972c643996635b77d24af58b6de931468ce954b15cea",
+    "SDIRK8CleanOpeningArchiveVerticalCenter1A01ResidueRead.lean": "d7fd0debc7527b50d77c578eaeca40ee58806888cf1c455c0b9283ce567b299b",
+    "SDIRK8CleanOpeningArchiveVerticalCenter1A01SixModel.lean": "eaaafb1c523818d9271ae1e572dd74ae9f3fd7b9ffec1d970de3692fd10cce3c",
+    "SDIRK8CleanOpeningArchiveVerticalCenter1I38ScaledCandidate.lean": "c4c1027ebdd5c980f71cad1fc7b2799aa60ba81e8639b277fb8934c67770c3a9",
+    "SDIRK8CleanOpeningArchiveVerticalCenter1TensorFactor.lean": "31ad2fa8d4e5893d4ff88dc7ed1891e553e8574fa185df8e55086747bc36f4c2"
+  }
+}

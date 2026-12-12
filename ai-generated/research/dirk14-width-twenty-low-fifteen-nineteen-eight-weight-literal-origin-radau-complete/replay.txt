@@ -1,0 +1,10 @@
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-literal-origin-finite-parameter-spectrum 6
+dirk14-width-twenty-low-fifteen-nineteen-five-clock-gauss-first-three-live 6
+dirk14-width-twenty-low-fifteen-nineteen-five-clock-gauss-complete 5
+dirk14-width-twenty-low-fifteen-nineteen-eight-weight-lobatto-one-exterior-complete 5
+Verified 4 direct mathematical endpoint manifests and all entries.
+Radau J7: irreducible modulo 29; degrees 1,1,2,3 modulo 37.
+77569: roots 1183,3060,5614,14945,34802,41996,58713; one early-dead triple; unit fourth guards and full cubic; coprime fifth polynomial.
+77569: roots 1183,3060,5614,14945,34802,41996,58713; one all-live representative.
+Fourth pole and singular cases excluded; four fixed completions and the uncompleted fifth excluded.
+77569: regular variable masked completion excluded in the same representative.

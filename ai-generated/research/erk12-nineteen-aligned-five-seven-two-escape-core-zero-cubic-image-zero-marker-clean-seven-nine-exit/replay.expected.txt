@@ -1,0 +1,5 @@
+original forward bases, normalized quintic and literal-seven/eight guards: exact
+split prime 653: 60 repeat-nine gates and 60 full-degree new-clean-nine cubics
+all 180 original raw-eight prefixes recovered; 720 repeat-ten and 360 new-clean-ten cases excluded
+all 360 raw-ten quadratic candidates fail the original three-fold grade-six determinant
+zero marker with clean physical7 and clean physical9 excluded; unrestricted real ERK12 remains 19–20

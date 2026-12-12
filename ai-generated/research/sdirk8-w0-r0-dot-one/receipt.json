@@ -1,0 +1,102 @@
+{
+  "caps": {
+    "exact_divisions": 0,
+    "input_file_bytes": 65536,
+    "input_total_bytes": 524288,
+    "output_total_bytes": 49152,
+    "packed_bits": 109200,
+    "packed_products": 880,
+    "scalar_bits": 1680,
+    "scalar_products": 13200
+  },
+  "coefficient_bound_bits": 1667,
+  "generator_sha256": "20b21ea7a7fcd4132dcebd25402eb22b2f9470dbf3e1e503ec09463f3e7abbaa",
+  "helper_receipt_sha256": "9103a721cf8b5315138be0dd201179d783ae43ecd2270af63fe149c8cc4775f4",
+  "helper_sha256": "dc165890327a49cb2fc066a845a5d0ad2cd421864207e4ec04cf95052e8bfab9",
+  "input_pins": {
+    "ai-generated/lean/RKCert/ReviewedNative/IntegerPackedExprEquality.lean": "6e535e8654cdabea58bce606862db5b9eb944a9d2fcf93b5a6f99393d52212ed",
+    "ai-generated/lean/RKCert/ReviewedNative/IntegerPolyPacking.lean": "be5b6b5b11ceed0cadff4f6506e52704644f07d27be848d382577e5a010b3227",
+    "ai-generated/lean/RKCert/ReviewedNative/IntegerPolyRootReplay.lean": "d7a42435ce2da4685b0a57fb85fb6dc776922be63f57536478fd7353e0a16387",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticTimeCarry.lean": "a50037d4e997cef3768a8462764df1d4faf8c6f56631071cc480419ce9944649",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0C3ClockData.lean": "200142355c7d781995a7493d79b4f2ed3241bad24ddfcae3b3bc5cba3ed0f5a9",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0C3MassData.lean": "8480937b559b85b2a7a5318b6c0ec3aeb6ced6da6b9b995451df9d582a2e042a",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0C3StrictData.lean": "45858a108c53bba9cd0b6e2e7718cdd5b201477c499df6493372dfdd921f6621",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R0CrossAChecked.lean": "ec3c50d4613ba867188ef3b0acb2960a813dd19b061df3b5062522013e2ad5f7",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R0CrossAOneData.lean": "93f5427aca881ba3eafbb2693e31e5191c9fb8f9187cdc15b028c15c256030f6",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R0CrossAThreeData.lean": "e0f8f9e5b5c55a77ba7736b19b1e2510c8ece320ed7cc2ab10f56afd7eca5c28",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R0CrossATwoData.lean": "b895fadddc981d88a2dc394e02e3716cf4aa58a3d20a99c4c03a12ab5f3d78e3",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R0CrossAZeroData.lean": "18c04964ae61c06882046adabcd436389f862568f1dc69b39a9da4d5cc94bf8d",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R0CrossBChecked.lean": "4a5fc98c060135c0bb30946b64e0accd490ebc0bf8224cb675aefa4d78f2bfe1",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R0CrossBOneData.lean": "c6e5d2c2bfe02adcfe4f384e52b260796b4edcfbc948df6aea4bf475a006ca49",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R0CrossBThreeData.lean": "581bd13c794a97a63c2716e3e6d7e3797de590e873d349a3154d5b2de5403c50",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R0CrossBTwoData.lean": "ad5f5c4c5479d6465405f307c3538108158ec15b7c434f12bf8fd618c1fba4ca",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R0CrossBZeroData.lean": "2f27711b8a4f1190a7bb5180e7ad804b06630ef9dac6b710c81da273f642d883",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R0CrossCChecked.lean": "5bbd6f260030f360a46f8fd52163141ab9bce195a1c0a9a452c460e3f5e0e514",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R0CrossCOneData.lean": "e23dd5cffc5bff1887ca9f5af1cb8aebdb2f01baf9981cac3a568fc828166e7b",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R0CrossCThreeData.lean": "35463db7ff849de3fe7c049f39977a149441fe4f6b978026bd30838fa80f2f15",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R0CrossCTwoData.lean": "0a61ad4ea572a5f874f71f2da24d5f08bf1766d39b066dc78d878472f04d7070",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R0CrossCZeroData.lean": "e031eb5c176e300adfb6b07749f1c0079813d0c491ecb6939fe270455cd92dfd",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R0DotAssembly.lean": "679d4332bdd606d934a913e6844d51d44fc674209ae5359f84e81756fa1e01aa",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R0DotRead.lean": "fab7d258c024c61634c588460bee1fd084ce77eb36fad2ca61000c8ffa5d3f5b",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R0TapeAssembly.lean": "e0bea679a742c968113a314e4879cbe04648f7a7cf9917f4a74110a8e6b734e4",
+    "ai-generated/lean/RKCert/ReviewedNative/ThreeBilinearSegre.lean": "b8f68398dd605f64c9fb8861f077b90b5233190da2a656792bae1f08cf8664fe"
+  },
+  "input_total_bytes": 285257,
+  "lean_sha256": "3ff2a7d1b477ff9b0d54091d9bea7e87b95ef91b662cbadcea4feafd6047a32e",
+  "left_norm_bits": [
+    [
+      961,
+      959,
+      964,
+      963
+    ],
+    [
+      960,
+      959,
+      964,
+      962
+    ],
+    [
+      961,
+      960,
+      965,
+      963
+    ]
+  ],
+  "observed": {
+    "exact_divisions": 0,
+    "packed_bits": 108980,
+    "packed_products": 869,
+    "scalar_bits": 1461,
+    "scalar_products": 13080
+  },
+  "order_sha256": "21004bb1f62d019658547c462409beb5b2b3334fb2c8a48b97abe2098c27d4fe",
+  "radical_fold": [
+    [
+      1,
+      1
+    ],
+    [
+      5,
+      -1
+    ]
+  ],
+  "radical_limb": 1,
+  "radix_exponent": 1680,
+  "right_coefficient_bits": [
+    696,
+    700,
+    700
+  ],
+  "scope": "bare determinant dot, radical limb 1 only",
+  "selector": "dot-one",
+  "signed_expression": "A*C3.a + B*C3.b + C*C3.c",
+  "strict_bound_bits": 1461,
+  "time_widths": [
+    33,
+    33,
+    65,
+    33,
+    32
+  ]
+}

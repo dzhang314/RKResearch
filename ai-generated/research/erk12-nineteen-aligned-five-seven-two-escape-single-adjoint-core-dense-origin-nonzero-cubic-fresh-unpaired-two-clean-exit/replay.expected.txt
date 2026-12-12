@@ -1,0 +1,10 @@
+characteristic-zero projection: degrees 25,30,40; primitive gcd t times irreducible degree 14
+exact common rho degree over inlet number field: 1
+fresh donor factorization: guarded factors times a quadratic
+rank-two Hankel identity, shifted nonzero minor and clock quadratic verified
+good place: 101; t=80 rho=20; clean labels {54,84}; harmonic raw labels {65,100}
+physical raw pair 65 100 clean pair 54 84 deflated full-degree gcds [('raw', 2, 2, 0), ('clean', 3, 3, 0)]
+physical raw pair 100 65 clean pair 54 84 deflated full-degree gcds [('raw', 2, 2, 0), ('clean', 3, 3, 0)]
+physical raw pair 65 100 clean pair 84 54 deflated full-degree gcds [('raw', 2, 2, 0), ('clean', 3, 3, 0)]
+physical raw pair 100 65 clean pair 84 54 deflated full-degree gcds [('raw', 2, 2, 0), ('clean', 3, 3, 0)]
+stage 10: [('raw', 2, 2, 0, '23*x^2 + 16*x + 10', '87*x^2 + 71*x + 67'), ('clean', 3, 3, 0, '53*x^3 + 33*x^2 + 99*x + 7', '46*x^3 + 77*x^2 + 14*x + 78')]

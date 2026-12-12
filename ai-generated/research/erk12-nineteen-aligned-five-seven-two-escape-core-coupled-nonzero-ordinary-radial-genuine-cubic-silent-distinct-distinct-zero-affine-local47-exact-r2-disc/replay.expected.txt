@@ -1,0 +1,2 @@
+exact rational centre (7/300,2): F and all twelve matrix entries vanish
+residue (3,2): evaluated r-leader, F_t, F_r, and tangent maximal minors 29 30 5 [21, 28, 5, 3]

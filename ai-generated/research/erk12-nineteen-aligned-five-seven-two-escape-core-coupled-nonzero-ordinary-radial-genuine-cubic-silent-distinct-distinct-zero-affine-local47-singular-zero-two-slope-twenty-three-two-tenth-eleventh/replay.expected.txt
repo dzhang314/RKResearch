@@ -1,0 +1,6 @@
+actual alternate-anchor tenth column divided by its own delta [46, 31, 43, 27]
+actual compensated lower I/H and degrees 30*x**2 + 6*x + 22 26*x**5 + 32*x**4 + 20*x**3 + 40*x**2 + 8*x + 26 2 5
+true deflated lower quartic reduction, degree 39*x**4 + 42*x**3 + 3*x**2 + 15*x 4
+U(0),U(1),U(2),U(31); gcd with I and T and derivative [0, 5, 15, 43] 1 1 1
+unit leaders and actual integral lower solution
+retain simple residue 0: actual V,W and scaled old and newest taps 14 6 [1, 32, 0]

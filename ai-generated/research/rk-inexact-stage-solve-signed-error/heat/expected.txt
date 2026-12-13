@@ -1,0 +1,9 @@
+Rational RK stages. One step. Euclidean errors. 9 initial states modulo sign/reversal.
+Counts in the order (RK4 wins, 3/8 wins, ties); exact and Jacobi controls must tie.
+h=1/2  isolated=(0, 8, 1)  total=(0, 8, 1)
+h=1  isolated=(4, 4, 1)  total=(4, 4, 1)
+h=3/2  isolated=(8, 0, 1)  total=(7, 1, 1)
+h=2 y=(1,-1,0) method=RK4 trunc=0.8833301402  direct=0.1746034584  propagated=0.1873521288  isolated=0.1405754516  twice_dot=-0.2091973003  total=0.7686587629
+h=2 y=(1,-1,0) method=3/8 trunc=0.8833301402  direct=0.1665497552  propagated=0.1740619668  isolated=0.07152356534  twice_dot=-0.09036337313  total=0.8336812243
+h=2  isolated=(0, 8, 1)  total=(8, 0, 1)
+Verified 36 matched pairs, 72 CG-based RK steps; max true-flow radius 1.257e-27.

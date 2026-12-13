@@ -1,0 +1,59 @@
+CG versus fixed-linear Jacobi, identical held exact stage forcing: {'cg_smaller_energy': 288, 'cg_smaller_energy_wrong_readout': 288, 'jacobi_nonzero_raw_residual': 288, 'stage_pairs': 288}
+36 matched RK4-vs-3/8 steps, 12 settings per h. Maximum true-flow radius: 3.61388e-40
+Counts in prediction columns: correct, wrong, tie, unresolved; MAE in log2 error-ratio.
+h= 1/4 true winners {'3/8': 4, 'RK4': 8} cross {'cross_negative': 12, 'cross_positive': 12}
+  primary:signed (12, 0, 0, 0) 12 0.0001506
+  primary:rss (9, 3, 0, 0) 12 0.000585629
+  primary:triangle (8, 4, 0, 0) 12 0.000554234
+  primary:inner (9, 3, 0, 0) 12 0.000585777
+  primary:nominal (8, 4, 0, 0) 12 0.362468
+  exact-truncation:signed (12, 0, 0, 0) 12 5.71758e-05
+  exact-truncation:rss (9, 3, 0, 0) 12 0.000585643
+  exact-truncation:triangle (9, 3, 0, 0) 12 0.000545298
+  exact-components:rss (9, 3, 0, 0) 12 0.000591521
+  exact-components:triangle (9, 3, 0, 0) 12 0.000551102
+  tangent_relative median 0.0236768 max 0.0369049
+  principal_relative median 0.266504 max 0.5333
+h= 1/2 true winners {'3/8': 4, 'RK4': 8} cross {'cross_negative': 12, 'cross_positive': 12}
+  primary:signed (12, 0, 0, 0) 12 0.00511152
+  primary:rss (10, 2, 0, 0) 12 0.00449474
+  primary:triangle (8, 4, 0, 0) 12 0.00786428
+  primary:inner (10, 2, 0, 0) 12 0.00463653
+  primary:nominal (8, 4, 0, 0) 12 0.358427
+  exact-truncation:signed (12, 0, 0, 0) 12 0.000671884
+  exact-truncation:rss (10, 2, 0, 0) 12 0.00440144
+  exact-truncation:triangle (8, 4, 0, 0) 12 0.00844908
+  exact-components:rss (9, 3, 0, 0) 12 0.0043466
+  exact-components:triangle (8, 4, 0, 0) 12 0.0083497
+  tangent_relative median 0.044254 max 0.0825766
+  principal_relative median 0.510579 max 1.95947
+h= 1 true winners {'3/8': 3, 'RK4': 9} cross {'cross_negative': 12, 'cross_positive': 12}
+  primary:signed (10, 2, 0, 0) 12 0.317917
+  primary:rss (9, 3, 0, 0) 12 0.306651
+  primary:triangle (9, 3, 0, 0) 12 0.331531
+  primary:inner (8, 4, 0, 0) 12 0.445624
+  primary:nominal (9, 3, 0, 0) 12 0.480654
+  exact-truncation:signed (12, 0, 0, 0) 12 0.0349889
+  exact-truncation:rss (9, 3, 0, 0) 12 0.169039
+  exact-truncation:triangle (9, 3, 0, 0) 12 0.153556
+  exact-components:rss (9, 3, 0, 0) 12 0.155099
+  exact-components:triangle (10, 2, 0, 0) 12 0.151761
+  tangent_relative median 0.126691 max 1.56152
+  principal_relative median 1.22971 max 3.27453
+h= pooled true winners {'3/8': 11, 'RK4': 25} cross {'cross_negative': 36, 'cross_positive': 36}
+  primary:signed (34, 2, 0, 0) 36 0.107727
+  primary:rss (28, 8, 0, 0) 36 0.103911
+  primary:triangle (25, 11, 0, 0) 36 0.113317
+  primary:inner (27, 9, 0, 0) 36 0.150282
+  primary:nominal (25, 11, 0, 0) 36 0.400516
+  exact-truncation:signed (36, 0, 0, 0) 36 0.011906
+  exact-truncation:rss (28, 8, 0, 0) 36 0.0580088
+  exact-truncation:triangle (26, 10, 0, 0) 36 0.0541834
+  exact-components:rss (27, 9, 0, 0) 36 0.0533457
+  exact-components:triangle (27, 9, 0, 0) 36 0.0535538
+  tangent_relative median 0.0440183 max 1.56152
+  principal_relative median 0.53934 max 3.27453
+True ranking differs from exact-component RSS at 9 settings.
+first RSS flip h,beta,sigma,eta (Fraction(1, 4), 0, -1, -1) RSS winner sign -1 actual sign 1
+  RK4 tau 3.73086138e-05 delta 0.0197085295 cross 1.47024714e-06 RSS 0.0197085648 total 0.0197458292
+  3/8 tau 2.58394635e-05 delta 0.0197114918 cross 1.01640948e-06 RSS 0.0197115088 total 0.019737274

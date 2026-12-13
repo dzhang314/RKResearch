@@ -1,0 +1,6 @@
+factor 2601 dimension 1 finite-rank [12, 12, 1] infinity 0 EMPTY
+factor 16240a251b0f1a01 dimension 7 finite-rank [12, 12, 1] infinity 0 EMPTY
+factor 16060f301b323a0a2d3801 dimension 10 finite-rank [12, 12, 1] infinity 0 EMPTY
+factor 0e1f063b240c13053b10382233142c242101 dimension 17 finite-rank [12, 12, 1] infinity 0 EMPTY
+geometric roots excluded/open of the 35 approved 35 0
+3c01, old-square drops and separated scales not tested

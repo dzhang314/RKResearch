@@ -1,0 +1,9 @@
+target fixed affine t=37 mod47; archived rank-zero metadata only: 12 geometric roots
+joint fibre degrees 36 14 factors [((29, 1), 1), ((32, 1), 1), ((36, 1), 2), ((25, 13, 1), 1), ((43, 8, 1, 1), 1), ((8, 27, 23, 2, 0, 1), 1)]
+factor (29, 1) degree 1 OUT common M rank 0
+factor (32, 1) degree 1 OUT common M rank 0
+factor (36, 1) degree 1 OUT common M rank 0
+factor (25, 13, 1) degree 2 OUT common M rank 0
+factor (43, 8, 1, 1) degree 3 OUT common M rank 0
+factor (8, 27, 23, 2, 0, 1) degree 5 OUT common M rank 0
+scoped geometric residue counts, not lifts [('OUT', 13)]

@@ -1,0 +1,13 @@
+# exact tracked Git objects at checkout 7d64ab36c0339b1efb1eae7458157781d688c548
+# relative path<TAB>git blob SHA-1
+ai-generated/research/erk16-width26-saturated-midpoint-eight-labels/README.md	7ad928b5d727ac988df6f7dcab3f12346bd5fd17
+ai-generated/research/erk16-width26-saturated-midpoint-eight-labels/SHA256SUMS	58f6622bcff956fc1da1f69253b6edbd883a79d4
+ai-generated/research/erk16-width26-maximal-m19-excluded-m18-pruned/README.md	d3d71e7fa6276cbd067493a5bf1dbcbf4e72b2a7
+ai-generated/research/erk16-width26-maximal-m19-excluded-m18-pruned/SHA256SUMS	10af4c9a812c8ff473f4ea50db592dd03879aac5
+ai-generated/research/erk16-width26-terminal-overlap-closed/README.md	f64511b1945e761c74d911ca83f0ceb187f2fe63
+ai-generated/research/erk16-width26-terminal-overlap-closed/SHA256SUMS	ae23ee1f6de0e3255e2f3a2b403444fbf62b58b1
+ai-generated/research/erk16-real-stage-floor26/README.md	5a8f9397a49f27dbe174ad38d0f8168b5c73e154
+ai-generated/research/erk16-real-stage-floor26/SHA256SUMS	8a978532bc7cb51ba8e8d7e54768be7284f2b5bc
+ai-generated/research/erk-native-paid-forward-primitives-and-hermite/RKPaidForwardHorizonPrimitives.lean	68d48903e331d0ca648d8c9cd8c04ff4b6d34003
+ai-generated/lean/RKCert/ReviewedNative/GradedSeparation.lean	f77560fb388f2b4d0d75f1e70d52be9d85cee3bb
+ai-generated/lean/RKCert/ReviewedNative/ERKUniform.lean	d543a32568300c723f3d96b85014e9fe6649137e

@@ -1,0 +1,69 @@
+{
+  "S2_hex": "0x125abc8a5094b1f5acf1786cda6c5741aba2983ebaa47972375af5ce92b8a1842c88aade806c85fdac25a338c81577bc8cbf6c28289d448424dcc12a67bfc5629c771a6fb326f9e4ea2400cf5182142c20bd2ac707c373728ff8f74cdf31dfe8f8f5edfc4ff242280000000",
+  "archive_pins": {
+    "ai-generated/research/sdirk8-w0-r0-linear-fit/exact-w0-r0-linear-fit.py": "d63a7946f26afb4c76504557e61805332b6f526cd5a193a4d9d73c5dae9ca40d",
+    "ai-generated/research/sdirk8-w0-r0-linear-fit/receipt.json": "a6a075eeb4477e30c50607cd30d8acc3cb4e6ffdc6599c29fed2f3523114349c",
+    "ai-generated/research/sdirk8-w0-r2-bare-one/ORDER.sha256": "bafb5ee6356f1b321add4a2343575a511ac335534dac933e25e0494d44790768",
+    "ai-generated/research/sdirk8-w0-r2-bare-one/receipt.json": "900e18807c44921ebc08734fe4461d8567c7f28f44925ef3a12ce767bdb63df9",
+    "ai-generated/research/sdirk8-w0-r2-bare-tail/SHA256SUMS": "9e395942f6b826d7eaac4181b66ce95d60417ff96c3e1c76776a078cce658cc8",
+    "ai-generated/research/sdirk8-w0-r2-bare-tail/three/ORDER.sha256": "d80b3b3b37b23a808b86892b712c81853f0306389c48a85bb14b963cb676e8c4",
+    "ai-generated/research/sdirk8-w0-r2-bare-tail/three/receipt.json": "ce5dcc9ba5167b8fb5de8dd82e7da09c1f6daef021ad1ebca6825a589d69cf63",
+    "ai-generated/research/sdirk8-w0-r2-bare-tail/two/ORDER.sha256": "d0327b75fa7e35a84f199d34ac4ff7f31fa66808579b89c71d3a3d16a627d1a6",
+    "ai-generated/research/sdirk8-w0-r2-bare-tail/two/receipt.json": "cdc00e11a5d52577e3efd623a02856c21a815d15289747a22a90342e081d08bf",
+    "ai-generated/research/sdirk8-w0-r2-bare-tail/zero/ORDER.sha256": "a98696b0ae27061c5add665eab8b860a69a235106a77a8074736bdc7c2f27542",
+    "ai-generated/research/sdirk8-w0-r2-bare-tail/zero/receipt.json": "b3f7801c01eaa23ca447bd863a1ca692645be3e2789837f6e79f61d19d07475b"
+  },
+  "caps": {
+    "exact_divisions": 0,
+    "input_file_bytes": 65536,
+    "input_total_bytes": 229376,
+    "output_total_bytes": 16384,
+    "packed_products": 0,
+    "scalar_bits": 1664,
+    "scalar_products": 534
+  },
+  "denominator_checks": 116,
+  "formula": "B[k][i]=S2*n[i+1,k]*13^(29-e[i+1,k]); h[i+1,k]*B[k][i]=(8D^14)*n[i+1,k]",
+  "generator_sha256": "5c87a5134b163fb78a6b38eff07d2d986d089093a8f6d8254d270eac23b1ad8a",
+  "independent_cross_checks": 116,
+  "input_pins": {
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticStrippedCentreData.lean": "f592b96f574b2e158a346fdb78a76d256e2d8fd2e3db453761d3d901533c19c2",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R0DenominatorPalette.lean": "0774dc0de1ae5e2ba33636d6b2437fc255c51ef51d605e0d0693c9902cb9e8ac",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R2BareActualRestore.lean": "f6009ec5af5f72b486227f8056ee74afee1c532714ff560ea6b218e9c46847b2",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R2BareChecked.lean": "5b36ddc7c1f1645a86c0e16199742aaf3924d2b5e50b8b4ab154d4af132945db",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R2BareOneChecked.lean": "3db2c035c1df140496309509aeb7a4082af67fd8d80ae89bae5c9987abea2fde",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R2BareOneData.lean": "11b97074893a930629194be0501a195438356c187694e96786af1bc10c7a9f1f",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R2BareThreeChecked.lean": "cc24e52bda0f6563942bba3cc5ff4ac7225a02cd99608cb5c009ccf4f0a1c4f7",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R2BareThreeData.lean": "6d8c54239adfbccf9572e40e5e49439d7189bf7faca75cb5574367d03f89265a",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R2BareTwoChecked.lean": "a70f692cd7a00b68cc9082ac8eecc185ead68cff50e1aca451474ef7392dd540",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R2BareTwoData.lean": "18e5890c6e3ec7e90da4b01d639a6e35d33f4337649ba9581d423afba06b2c9e",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R2BareZeroChecked.lean": "0962541d4d56f6496350ab0afa974bcc1e55d2e5ef25f0c0d689038b1522cd63",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R2BareZeroData.lean": "13fcd23d34b6f83c51691215b793e0f01fc4a32cc806c3eb4b2cb2b59d71dcc8",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R2TargetPalette.lean": "1a913d8358093718a44ded270fe4529e5d7b7619abf09c389b13e689a8895b97",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R2TargetRead.lean": "0723bad73b8f195980fc6cdb0a3d75c7822f8a7111c4f62bebf34db214c06312",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0TapeInput.lean": "94477cb7401250b8d25dc579d853f9bf102ab4ea5baa06c159a89c50c8ecc690"
+  },
+  "input_total_bytes": 188150,
+  "linear_checks": 116,
+  "observed": {
+    "exact_divisions": 0,
+    "packed_products": 0,
+    "scalar_bits": 1342,
+    "scalar_products": 534
+  },
+  "original_q2_branch_sha256": "1497dbdb27ce85340a51bb0f074afaeb9bdef6042e4b0c481431362a7c2dc51d",
+  "original_q2_constant_zero_pairs": 4,
+  "original_target_orders": [
+    1,
+    29
+  ],
+  "raw_scale_hex": "0xb661732f6cba24fd63f712dffb8bc4dd0bcdcbae52e64839db2064ca86e3c6b66a28a5e317b50ee60ac8433c403f8d20031727a7f6d51989f76503cce30458a57ed6f60599f8ca8278ba5a8d7347375bc9255bc154ef206cc08f8ff3674ffdd0af5f37a54e2e162b3a21b1db610b576a61bebdab880000000",
+  "scope": "r2 exact outside-scale scalar comparison only",
+  "selector": "w0-r2-linear-fit",
+  "time_lengths": [
+    29,
+    29,
+    29,
+    29
+  ]
+}

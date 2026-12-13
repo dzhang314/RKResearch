@@ -1,0 +1,6 @@
+2601 pivots [0, 1, 2, 3, 4, 5] minor 2e p0 ['24', '0e', '2d'] gcd ['01'] RANK-9-PAID
+16240a251b0f1a01 pivots [0, 1, 2, 3, 4, 5] minor 0c393325243618 p0 ['25131c392c3627', '350427312d0939', '07280510372a16'] gcd ['01'] RANK-9-PAID
+16060f301b323a0a2d3801 pivots [0, 1, 2, 3, 4, 5] minor 190c06230335193c1c32 p0 ['1616371915182a200f2f', '2d2f1a0a1c053b020808', '233637320c371026210b'] gcd ['01'] RANK-9-PAID
+0e1f063b240c13053b10382233142c242101 pivots [0, 1, 2, 3, 4, 5] minor 12262c0c081a1d2715260e1a1509022238 p0 ['39080c1e2c130327280539022106342c01', '0d383b022a323506020120290d3a041a37', '250f180638263a072013382f132d360e35'] gcd ['01'] RANK-9-PAID
+geometric roots rank-nine paid/open on four fields: 35 0
+3c01 OPEN: authenticated raw coefficient wires not archived; no replay

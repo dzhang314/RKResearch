@@ -1,0 +1,62 @@
+{
+  "caps": {
+    "exact_divisions": 1,
+    "input_bytes": 262144,
+    "input_file_bytes": 131072,
+    "output_bytes": 12288,
+    "packed_products": 0,
+    "scalar_bits": 384,
+    "scalar_products": 205
+  },
+  "data_sha256": "7d21f86c991e6c5ebc7d37b13e90ef0f5146a95448cb3e8752ce7a8c8840b4b5",
+  "generator_sha256": "6234fb479e442c4c7dff4586913660c4c2bd7b391bfa88c028f52843fd9833d0",
+  "input_pins": {
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveBrackets.lean": "64fd8ecd4e1eb097485631d81c23cb993d2c33ec66f8a1e427c7091f00f803b5",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveIncidence.lean": "38d970d6091776571ed32dd7589692c059dfceeb1ff54cabbe3f4ea2651eb6ce",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticI3ShortRearGradeCoeffs.lean": "e47395a20a2793060444e0749db64a63541d716bbec371d31d735aeb78843c4e",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticI3ShortRearGradeRows.lean": "5132027550634520bd63d5c0bde21781b9cc853d185dd07054fb5117f684f6d7",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticJetLiteral.lean": "90f0382645f74390804ad3a45af35cfb3809493e68dbc3db3817ad6f33d1578e",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0C2StrictCircuit.lean": "617de66bb20c7c8847e9fd3773acf448f33634bdf0d73ffe487cc9d7ace57d32",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0Cube.lean": "57a0aba3039ac37bb498cd180dc682f83534075b00ca0e8eeb7d27fff18c812b",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0I3IntegralOpeningReads.lean": "f8f1550e2c6fb2eac305173abeb3443fa0ae49bd3c1c9f39f6802c250d154203",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0PaidBank.lean": "56ea9243a3a9735f791fa67da6b50f77cc105e4bc7ba4684d360d9265b5e243e",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0Power4.lean": "68927236590d83503b5d31523800c210d6bda96444da7472423fe2a09bbdc8cd",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0Power5.lean": "3e7641675adb43e7c0de73929c2e21f269cc24d181bc9fcb985a41e5050ffaa2",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0Square.lean": "b983537fc9cda416483885c30d87dd770fafc60e93f49af7fa4746c978f98f93",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0TapeInput.lean": "94477cb7401250b8d25dc579d853f9bf102ab4ea5baa06c159a89c50c8ecc690",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveVerticalCenter2Suffix.lean": "b4361ed6d6f3578065197e98d44c8b06a102112b33a10e695c79d4457922d3f9"
+  },
+  "observed": {
+    "exact_divisions": 1,
+    "packed_products": 0,
+    "scalar_bits": 359,
+    "scalar_products": 205
+  },
+  "order_sha256": "95fd979065d6ad3e4030438cca24a84f055e1a840fa0e8420fd6cc5b4973445c",
+  "pinned_input_bytes": 178487,
+  "power_scope": "V^1..V^5 paid, only first two time slots, no new power",
+  "radical": 1,
+  "row": 0,
+  "scope": "one BE opening/power coefficient; no suffix, determinant or Lean",
+  "selector": "w0-i3-incidence-be0-open-z1-order1",
+  "slots": [
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      2,
+      0
+    ]
+  ],
+  "status": "PASS",
+  "time_order": 1
+}

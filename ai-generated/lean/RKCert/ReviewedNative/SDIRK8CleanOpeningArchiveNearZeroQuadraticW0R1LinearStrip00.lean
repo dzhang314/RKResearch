@@ -1,0 +1,43 @@
+module
+
+public import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R1LinearSlots
+
+@[expose] public section
+
+/-! Exact W=0 residual-one linear comparisons, strip 00.
+The stock predicate references the paid tapes; no literal is repeated. -/
+namespace RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.NearZeroQuadraticFace
+
+theorem quadratic_w0_r1_linear_0_1 : QuadraticW0R1LinearSlotFit 0 1 := by
+  unfold QuadraticW0R1LinearSlotFit
+  decide
+
+theorem quadratic_w0_r1_linear_0_2 : QuadraticW0R1LinearSlotFit 0 2 := by
+  unfold QuadraticW0R1LinearSlotFit
+  decide
+
+theorem quadratic_w0_r1_linear_0_3 : QuadraticW0R1LinearSlotFit 0 3 := by
+  unfold QuadraticW0R1LinearSlotFit
+  decide
+
+theorem quadratic_w0_r1_linear_0_4 : QuadraticW0R1LinearSlotFit 0 4 := by
+  unfold QuadraticW0R1LinearSlotFit
+  decide
+
+theorem quadratic_w0_r1_linear_0_5 : QuadraticW0R1LinearSlotFit 0 5 := by
+  unfold QuadraticW0R1LinearSlotFit
+  decide
+
+theorem quadratic_w0_r1_linear_0_6 : QuadraticW0R1LinearSlotFit 0 6 := by
+  unfold QuadraticW0R1LinearSlotFit
+  decide
+
+theorem quadratic_w0_r1_linear_0_7 : QuadraticW0R1LinearSlotFit 0 7 := by
+  unfold QuadraticW0R1LinearSlotFit
+  decide
+
+theorem quadratic_w0_r1_linear_0_8 : QuadraticW0R1LinearSlotFit 0 8 := by
+  unfold QuadraticW0R1LinearSlotFit
+  decide
+
+end RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.NearZeroQuadraticFace

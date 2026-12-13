@@ -1,0 +1,45 @@
+{
+  "caps": {
+    "exact_divisions": 0,
+    "packed_products": 0,
+    "scalar_bits": 1344,
+    "scalar_products": 3681
+  },
+  "data_sha256": "fda3bc6e8ded3d80d4cea0ce9a7340deae3c94e365d80da2791f222b696400f2",
+  "generator_sha256": "dbf11b1edcc09faa1ca92af7721e3b0ab118d87d706b24e528a1753d5b6e017f",
+  "input_bytes": 163565,
+  "input_pins": {
+    "ai-generated/lean/RKCert/ReviewedNative/IntegerPolyPacking.lean": "be5b6b5b11ceed0cadff4f6506e52704644f07d27be848d382577e5a010b3227",
+    "ai-generated/lean/RKCert/ReviewedNative/IntegerPolyRootReplay.lean": "d7a42435ce2da4685b0a57fb85fb6dc776922be63f57536478fd7353e0a16387",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticStrippedCentreData.lean": "f592b96f574b2e158a346fdb78a76d256e2d8fd2e3db453761d3d901533c19c2",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticTimeCarry.lean": "a50037d4e997cef3768a8462764df1d4faf8c6f56631071cc480419ce9944649",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0I3MiddleLeftDotFitChecked.lean": "e04245d4c0c7097e8bac9bb836a9cdf02ac63879396e0c97692bd20383234927",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0I3MiddleLeftIngress.lean": "32d77da6d075f606309372d712962e874f64f0c16055beafb5754550625fcb47",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0I3MiddleLeftLimbOne.lean": "4de6df751fbaee50676077580bb841aecd99db4f274c2e8fffcb1a17ac8b564b",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0I3MiddleLeftOneChecked.lean": "88fbe71daf8f1c6765d7e97f79779589141d548ab9df686f69e288cb141d9c50",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0I3MiddleLeftOneData.lean": "604836aa4efafced527172cc5e4a58122dded26902d7edd0f10620266b0c8261",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0I3MiddleLeftSelectedRead.lean": "d5ed1240fce71abbb342132c50df482303895a1bc9cc5bc12959ee0b9286be97",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R0CommonTargetRead.lean": "74e4d3b5f78a2947f76d6a78d1cbb4a4b1a80ad5beab955c0205514270c74143",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R0DenominatorPalette.lean": "0774dc0de1ae5e2ba33636d6b2437fc255c51ef51d605e0d0693c9902cb9e8ac",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R12HCrossOne.lean": "dc43fb2222ea8d476545eab6d012089a078f4a4864e67b4b7028a015ad72bb63",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R2TargetPalette.lean": "1a913d8358093718a44ded270fe4529e5d7b7619abf09c389b13e689a8895b97",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R2TargetRead.lean": "0723bad73b8f195980fc6cdb0a3d75c7822f8a7111c4f62bebf34db214c06312",
+    "ai-generated/research/sdirk8-w0-c2b-native-coordinate/exact-w0-c2b.py": "dc165890327a49cb2fc066a845a5d0ad2cd421864207e4ec04cf95052e8bfab9",
+    "ai-generated/research/sdirk8-w0-c2b-native-coordinate/receipt.json": "9103a721cf8b5315138be0dd201179d783ae43ecd2270af63fe149c8cc4775f4",
+    "ai-generated/research/sdirk8-w0-i3-middle-left-one/ORDER.sha256": "dd355f35d7b4554e9e36b3e0187c499eeaae19eed7e76bc8eccd97f72b7fab8e",
+    "ai-generated/research/sdirk8-w0-i3-middle-left-one/exact-w0-i3-middle-left-one.py": "66e5a73310e5e82a13ef741f00757801dde1a07299f6f4caf6b7d2f66dd26816",
+    "ai-generated/research/sdirk8-w0-i3-middle-left-one/receipt.json": "d26f2028954cedb9889f25b074aca01a1c6a47dd5102c30b269820342c0f7e74"
+  },
+  "observed": {
+    "exact_divisions": 0,
+    "packed_products": 0,
+    "scalar_bits": 693,
+    "scalar_products": 3681
+  },
+  "order_sha256": "98f613848d49a1fc5efe7003fe546b5af2d2e0817d14da39bdecd316ffeefc80",
+  "radical_limb": 2,
+  "retained": 15,
+  "scope": "one combined core prefix only; no shared fixture reemitted; no Lean run",
+  "selector": "combined-two",
+  "status": "PASS"
+}

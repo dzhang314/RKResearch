@@ -1,0 +1,4 @@
+selected ordered representative plus-minus-conjugate ('a', 'bc') five reads ('1a09', '0d02', '2007', '081e', '2c11') projection degrees (28, 38, 38, 38)
+line projection, squarefree and allowed scale degrees 25 11 8 intersections (('TRI4', 4), ('DELTA1', 1), ('DELTA2', 1), ('DELTA4', 2), ('DELTA5', 4))
+chosen ordered line scales/vertical/pairs before and after same-pair subtraction 8 0 8 0
+EMPTY selected ordered orbit by exact scale and same-pair tests

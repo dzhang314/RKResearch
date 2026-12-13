@@ -1,0 +1,4 @@
+PAID fixed scale/r algebra; degrees 2 2 (2,) factor wires ('0a221a040100',)
+physical tenth 0a221a040100 paid ('scale, filled and harmonic endpoint', 'original harmonic leader h2', 'original Q(0), Q(2)', 'first secant denominator', 'old late-product denominator l', 'old late product pi', 'old ell-plus denominator', 'physical tenth quadratic leader', 'original silent two-square unit determinant') B10 ('15292817', '26272528', '0100') norms ('28141a0d', '08242322') common gcd ('0100',)
+physical tenth geometric pairs excluded/open 4 0
+EMPTY all four midpoint residue pairs by original physical tenth

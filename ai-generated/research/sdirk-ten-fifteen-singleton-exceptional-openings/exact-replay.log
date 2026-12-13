@@ -1,0 +1,23 @@
+Exact normalized polynomial identities passed
+prime 269 Gauss roots [46, 74, 135, 196, 224]
+a,gamma,u: 46 185 1 line: 32 old-clock: 119 251 new-clock gcd: 1
+a,gamma,u: 46 185 2 line: 207 old-clock: 169 63 new-clock gcd: 1
+a,gamma,u: 74 213 1 line: 75 old-clock: 134 267 new-clock gcd: 1
+a,gamma,u: 74 213 2 line: 261 old-clock: 256 10 new-clock gcd: 1
+a,gamma,u: 135 146 1 line: 177 old-clock: 29 179 new-clock gcd: 1
+a,gamma,u: 135 146 2 line: 185 old-clock: 214 8 new-clock gcd: 1
+a,gamma,u: 196 213 1 line: 235 old-clock: 199 94 new-clock gcd: 1
+a,gamma,u: 196 213 2 line: 140 old-clock: 130 214 new-clock gcd: 1
+a,gamma,u: 224 185 1 line: 226 old-clock: 263 265 new-clock gcd: 1
+a,gamma,u: 224 185 2 line: 228 old-clock: 156 70 new-clock gcd: 1
+prime 1997 Gauss roots [176, 716, 999, 1282, 1822]
+a,gamma,u: 176 1840 1 line: 274 old-clock: 1694 281 new-clock gcd: 1
+a,gamma,u: 176 1840 2 line: 1926 old-clock: 719 1293 new-clock gcd: 1
+a,gamma,u: 716 794 1 line: 1082 old-clock: 956 63 new-clock gcd: 1
+a,gamma,u: 716 794 2 line: 209 old-clock: 1740 1301 new-clock gcd: 1
+a,gamma,u: 999 1722 1 line: 201 old-clock: 1552 1260 new-clock gcd: 1
+a,gamma,u: 999 1722 2 line: 769 old-clock: 1968 529 new-clock gcd: 1
+a,gamma,u: 1282 794 1 line: 1587 old-clock: 429 1801 new-clock gcd: 1
+a,gamma,u: 1282 794 2 line: 827 old-clock: 1102 798 new-clock gcd: 1
+a,gamma,u: 1822 1840 1 line: 714 old-clock: 1880 1024 new-clock gcd: 1
+a,gamma,u: 1822 1840 2 line: 49 old-clock: 793 1044 new-clock gcd: 1

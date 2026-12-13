@@ -1,0 +1,192 @@
+{
+  "result": "PASS: isolated source assembly, complete target Lake build, seven-query axiom audit and target leanchecker",
+  "reference_git_commit": "36ad56189fda821fb0972ff0d20b4e52755d668b",
+  "scope": "Existing ERK10 rational portfolio and dimension-zero gluing theorem; no proof, statement, or stage bound changed.",
+  "target": "RKCert.ReviewedNative.ERK10DimensionZeroPortfolio",
+  "tested_platform": "x86_64-unknown-linux-gnu",
+  "toolchain_pin": "leanprover/lean4:v4.36.0",
+  "toolchain_version_output": [
+    "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+    "Lake version 5.0.0-src+611c117 (Lean version 4.36.0)"
+  ],
+  "toolchain_executable_sha256": {
+    "lean": "db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97afa546e20c00",
+    "lake": "42678ccbc2605e2f892540dc7236e009fdd1224e823d104dfd72725d2f1a52d2",
+    "leanchecker": "2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798"
+  },
+  "package_file_sha256": {
+    "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+    "lakefile.lean": "03448a8d0b91e26cfe77f9361d611f3f6161d42e15b9d17071a450f3a79cf363",
+    "lake-manifest.json": "71658e0b20ce36f4211f427f43dccee32d05a6583fbb5db3714ba46e25e5be43",
+    "ai-generated/lean/lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+    "ai-generated/lean/lakefile.toml": "56464e62439bcadda900f13fc3b7de178f8ce7f7fcdfea70aa17605015ca512c",
+    "ai-generated/lean/lake-manifest.json": "207e593bad22fa516ec10372ae95145ce011ab3ac61f7256dc0b8a1c4b55d820"
+  },
+  "locked_external_package_git_revisions": {
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "plausible": "054b228ce0ac61d767c6e71ba73a24728f191b72",
+    "LeanSearchClient": "4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9",
+    "importGraph": "8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0",
+    "proofwidgets": "2f0f3520daeac2d9310ff25b7a877a0e5cdaa203",
+    "aesop": "66ff77cf0c4c898799e4b94d14db55f7a02d0c5a",
+    "Qq": "ff055a2fcc835935e0ae607339b455a5f5896b4b",
+    "batteries": "b4b25a3886a16daacaf6615c2eea7170a6e8f458",
+    "Cli": "50810f72af7618bee62fe9800dc26e806c188703"
+  },
+  "direct_external_mathlib_olean_sha256": {
+    "Mathlib.Algebra.BigOperators.Fin": "de36820757af309e8fb53e397b3d6df6b69bf1608f57537e828cf1859f5f96a4",
+    "Mathlib.Algebra.Field.ZMod": "e3ae19fe0e7b0869b4d7ceff0250f53d93d89785686b5c5211829bfafb5009aa",
+    "Mathlib.Data.Matrix.Mul": "24d9165d19780670da9eff0f061e705e5e4124e4e9756fe16a5196e4550c0491",
+    "Mathlib.Data.Nat.Factorial.Basic": "a32511a842cc21e2dff0a3fc4ca1653768e028a7e2eea770af9e478ff355d5fa",
+    "Mathlib.Data.Nat.Factorization.Induction": "400136b78907c2c011f11997dc5a9af375d29823dad32af77080ae375caf8b09",
+    "Mathlib.Data.PNat.Basic": "ac499b4ddcff642b02bfe51e1826bf7123aaaeb66b953bea075298c0b9ed2939",
+    "Mathlib.LinearAlgebra.Matrix.Block": "d5979e7a51a718f127a54d9bf57db4f0d5ada363e08f03350c96606328312281",
+    "Mathlib.RingTheory.Ideal.Quotient.Basic": "2d3eae760cf3532861226b2b66521b9d57a97979c0df2d2dfffa0049b8843762",
+    "Mathlib.RingTheory.Ideal.Quotient.Operations": "057d7e8152688e466810de6e9ee4041d56e3eafb5d41668c04f8f5b51b513f19",
+    "Mathlib.RingTheory.Idempotents": "0ff051244d191def0821c96055d1acbdc5589e9216800d29d8d532417f8a2604",
+    "Mathlib.RingTheory.KrullDimension.Zero": "63d7226a267457022cc1e17c4a042d58ef567b0b813994ddd0643d946f5c45b9",
+    "Mathlib.RingTheory.LocalRing.Basic": "7920ef991c7f83a7a6f3a1cc0614fc349d8ddaea766c4af20e0250683742024e",
+    "Mathlib.RingTheory.ZMod.LocalRing": "e1d4d9a3c53d4ef35a7ad2772abff7f613deb39909cb6e8f63046cf791a15713",
+    "Mathlib.Tactic.IntervalCases": "82c24ff5095c1517564d4de2380159949600881382246886d5f2b9a608516c40",
+    "Mathlib.Tactic.LinearCombination": "880059a766139f3c3f3377d1231b090d82bdfbe2787c1e637fa000e3ea409cf8",
+    "Mathlib.Tactic.Ring": "a8692039dfd1a85e1a1f422f0f9d6ec69ccc4ba24e829b034f94c2e435e815f4"
+  },
+  "archive_lock_evidence": {
+    "v4.34.1": {
+      "lean_commit": "5045d0056413266e57c625dcd7c365b10e377c52",
+      "mathlib_commit": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+      "linux_x86_64_archive_bytes": 580432872,
+      "linux_x86_64_archive_sha256_from_repository_lock": "47bf4bbd78f70c2e9670598ab7124d92b6efb7330ff33e5fbb4030f6fd72e4e4",
+      "isolated_erk10_projection_checked": false
+    },
+    "v4.35.0": {
+      "lean_commit": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+      "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "linux_x86_64_archive_bytes": 594481375,
+      "linux_x86_64_archive_sha256_from_repository_lock": "7289597a44543246c9227b8cae501767e095ce17f6d448b95fc4a8dc97268f6d",
+      "isolated_erk10_projection_checked": false
+    },
+    "v4.36.0": {
+      "lean_commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "mathlib_commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "linux_x86_64_archive_bytes": 607649028,
+      "linux_x86_64_archive_sha256_from_repository_lock": "2b7ab1ed8b92d2e6abfaf41344823b510064dbc9c0260cac73eb496ab2dea6eb",
+      "isolated_erk10_projection_checked": true
+    },
+    "v4.37.0-rc1": {
+      "lean_commit": "0b77e12952ad39077d80d8bd6b66d601f225c321",
+      "mathlib_commit": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+      "linux_x86_64_archive_bytes": 659694066,
+      "linux_x86_64_archive_sha256_from_repository_lock": "2e1bbb832870bb81b7131cb70b13aec2cc7ed9f22e2bdbb236b86076ae20382d",
+      "isolated_erk10_projection_checked": false
+    }
+  },
+  "source_identity": {
+    "projection_regular_files": 505,
+    "projection_source_manifest_sha256": "954dc0368925c5e18218168c1b4d7548bbe416c257eebeee5860e840882669ea",
+    "local_modules_compiled": 471,
+    "local_import_edges": 855,
+    "regenerated_lean_modules": 456,
+    "exact_regenerated_source_bytes": 27729804,
+    "arithmetic_module_count": 444,
+    "retained_native_scaffolds": 4,
+    "hash_lines": "Lowercase SHA-256, two spaces, sorted relative POSIX path, LF",
+    "native_basename_manifest_sha256": {
+      "profiles": "30d75af52fe3cd3066023c7d507732977fc4ec5bf1cf0119ba8d3b94b49f438a",
+      "generated": "e62ab1ee825d52ba6112aed38c5d11cce35ca42a69a7753386a617faf7aac0dd",
+      "all_native": "d44a0cc8a3e8c12133184979c059181fd2b20cc6fee4fe6ba61a2e23b49057fc"
+    },
+    "pre_and_post_original_manifest_records": 486,
+    "pre_and_post_manifest_replay_equal": true,
+    "pre_and_post_source_hashes_and_mtimes_equal": true
+  },
+  "build_provenance": {
+    "initial_first_party_oleans": 0,
+    "seeded_dependency_caches": "exact locked external package caches only",
+    "lean_num_threads": 2,
+    "cpu_cores": 2,
+    "compiler_network_fetch": false,
+    "first_slice": {
+      "budget_seconds": 180,
+      "elapsed_seconds": 180.049,
+      "exit_code": 124
+    },
+    "resumed_same_source_root": {
+      "budget_seconds": 720,
+      "elapsed_seconds": 499.246,
+      "exit_code": 0
+    },
+    "cumulative_build_wall_seconds": 679.295,
+    "lean_path_isolated": true,
+    "lake_arguments": [
+      "--rehash",
+      "--no-cache",
+      "--fail-fast",
+      "--no-ansi",
+      "build",
+      "+RKCert.ReviewedNative.ERK10DimensionZeroPortfolio:olean"
+    ]
+  },
+  "axiom_audit": {
+    "query_count": 7,
+    "elapsed_seconds": 2.714,
+    "exit_code": 0,
+    "axioms_by_declaration": {
+      "RKResearch.Certified.exists_unit_add_idempotent_dim_zero": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "RKResearch.Certified.ERK10MirrorPortfolio.dimension_zero_exact": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "RKResearch.Certified.ERK10MirrorPortfolio.dimension_zero_coefficients_exact": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "RKResearch.Certified.ERK10MirrorPortfolio.local_exact": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "RKResearch.Certified.ERK10MirrorPortfolio.positive_characteristic_exact": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "RKResearch.Certified.ERK10MirrorPortfolio.clean_ring_exact": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "RKResearch.Certified.ERK10MirrorPortfolio.clean_coefficients_exact": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  },
+  "leanchecker": {
+    "arguments": [
+      "-v",
+      "RKCert.ReviewedNative.ERK10DimensionZeroPortfolio"
+    ],
+    "elapsed_seconds": 3.523,
+    "exit_code": 0,
+    "scope": "Replays declarations of the selected module from its imported environment; not a --fresh check of all Mathlib."
+  },
+  "original_receipt_checksums": {
+    "initial_smoke_manifest_sha256": "1a5ce57d0046b0223058743142e5f6e5bf39724a0deff91883be3d96bdf5c8e0",
+    "complete_smoke_manifest_sha256": "91e260926fc1ae72cf9b05e1ec58ff417b675e53f8d5047c565bd15c4bd11c07",
+    "transcript_sha256": {
+      "build.log": "8cdaa3ddfeee23b736bb13f3292b35abe9cb2e511ac4524c24a9ada65c147e80",
+      "resume.build.log": "1105a656852707047018b338c9c25195b47eeffdc51a48709a1a65fa3475aa9b",
+      "resume.audit.log": "d83d25a89afca7597882fb5d58e4ff49b7ee7198e680b57650258ab8ee61d88e",
+      "resume.leanchecker.log": "21e73d720b72c45ff03d8ba34e7ce416fc384bda1862bd5e7b3a8f47e1a115f5"
+    },
+    "note": "Original locked logs are preserved separately. No original machine path is included here."
+  }
+}

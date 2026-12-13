@@ -1,0 +1,5 @@
+finite h2 class degrees F, four minors 28 (84, 84, 84, 84)
+finite basic gcd, both-poles gcd (ascending F47² coefficients) ((1, 0),) ((1, 0),)
+pole F and four maximal minors (12, 20) ((31, 28), (40, 5), (26, 13), (44, 10))
+pole first column ((9, 30), (41, 5), (30, 34), (11, 17))
+EMPTY entire paid quadratic r=2 residue chart

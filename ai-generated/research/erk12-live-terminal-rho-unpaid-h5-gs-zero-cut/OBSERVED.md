@@ -1,0 +1,1 @@
+The existing interval replay pinned here certified a strictly negative padded resultant for e and g. The written implication above therefore removes the zero factor without a new numerical test. It makes the bidegree-(1,2) cut necessary, but does not close this chart.

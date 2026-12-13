@@ -120,13 +120,18 @@ theorem moments_detect (ho:HasOrder p A b) {n d:ℕ} (hd:0<d)
   · intro i
     simpa only [Nat.cast_add,add_assoc] using test i
 
-theorem coeff_separated (ho:HasOrder p A b) {q:ℕ} (pay:2*q+1≤p)
-    (a:Fin (q+1)→K) (h:coeffEval A q a∈zeroSpace A q) : a=0 := by
-  ext j
-  apply moments_detect ho (d:=1) (by decide) (by omega) (fun i j=>by omega) a _ j
+private theorem coeff_separated_rectangular (ho : HasOrder p A b) {q j : ℕ}
+    (hm : 2*q+1 ≤ p) (hd : q+j+1 ≤ p) (a : Fin (q+1) → K)
+    (h : coeffEval A q a ∈ zeroSpace A j) : a = 0 := by
+  ext l
+  apply moments_detect ho (d:=1) (by decide) (by omega) (fun i k => by omega) a _ l
   intro i
-  have ev : probe A b i.val (coeffEval A q a)=0 := probe_zeroSpace ho (by omega) h
-  rwa [probe_coeffEval ho (by omega)] at ev
+  have hz : probe A b i.val (coeffEval A q a) = 0 := probe_zeroSpace ho (by omega) h
+  rwa [probe_coeffEval ho (by omega)] at hz
+
+theorem coeff_separated (ho:HasOrder p A b) {q:ℕ} (pay:2*q+1≤p)
+    (a:Fin (q+1)→K) (h:coeffEval A q a∈zeroSpace A q) : a=0 :=
+  coeff_separated_rectangular ho pay (by simpa only [two_mul] using pay) a h
 
 /-- The explicit origin and paid clock moments separate a degree window
 from a possibly different homogeneous defect grade. -/
@@ -185,4 +190,15 @@ theorem explicit_midpoint_rank_eq {s:ℕ} {A:Matrix (Fin (s+1)) (Fin (s+1)) K}
   treeSpace_rank_eq_of_separation ho pay (explicit_coeff_separated strict ho mid)
 
 end Field
+
+section FieldFin
+variable {K : Type*} [Field K] {s p : ℕ} {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K}
+
+/-- Ordinary (unanchored) clock separation at possibly unequal grades. -/
+theorem coeff_defect_separated_paid (ho : HasOrder p A b) {q j : ℕ}
+    (hm : 2*q+1 ≤ p) (hd : q+j+1 ≤ p) (a : Fin (q+1) → K)
+    (h : coeffEval A q a ∈ zeroSpace A j) : a = 0 :=
+  coeff_separated_rectangular ho hm hd a h
+
+end FieldFin
 end RKResearch.Certified.Graded

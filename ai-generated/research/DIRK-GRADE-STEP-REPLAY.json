@@ -1,0 +1,97 @@
+{
+  "status": "passed",
+  "exact_base": "cfb39b8ccec0b7f1a3d173247f8380e90f48b8a2",
+  "closures": {
+    "main": {
+      "source_count": 72,
+      "new_sha256": "00cf1fdd23c3b4166cb3327fcb86842a5a525363e44d5a78e7e732af9616cf4d",
+      "baseline_sha256": "1b518babc54249e996bc3092b510092d5555ac0a819fd7d33991a914f349ac51"
+    },
+    "narrow": {
+      "source_count": 71,
+      "new_sha256": "b0bc29a121131d043d8007090a9b19751cfea1e49c613f5b047c29ad4fb7c017",
+      "baseline_sha256": "9dc2a407c89218b06f0c519df1690a8cc90a6284698f4f4aa27e89f1556dfa10"
+    },
+    "grade": {
+      "source_count": 33,
+      "new_sha256": "1fe142d582282ea3518be0fdb2f509731e6e7035a6016d27c1f6803ba41bfe22",
+      "baseline_sha256": null
+    },
+    "parity": {
+      "source_count": 22,
+      "new_sha256": "4a79835e2b95500da160d914fd98545cd33a07623f43d7f1e8410b51cdcbf6f6",
+      "baseline_sha256": "261a27555af82c33d738e30cb0a113e9e94b0afe5c025878534505cb05475bfb"
+    }
+  },
+  "critical_native_replays_across_both": 44,
+  "endpoint_all_four_api_threshold_audits_sha256": "ed89010dac515a255482544072ed833f3c826867533bd7311818554faff5a784",
+  "no_compatibility_source_changes_needed": true,
+  "whole_repo_or_unchanged_ancestors_not_recompiled": true,
+  "sources": {
+    "RKCert.ReviewedNative.Chronological.Band": {
+      "repository_path": "ai-generated/lean/RKCert/ReviewedNative/Chronological/Band.lean",
+      "exact_source_sha256": "ec68517c40164779e6847fc0f2e9f1c26804596bc7cdf2132d89bd35dab9727e",
+      "old_source_sha256": "ac5a4e0695d831e76e9e9d3bc222618acf8ab5117354e07b4a381a7f0619d51d"
+    },
+    "RKCert.ReviewedNative.Chronological.BandRank": {
+      "repository_path": "ai-generated/lean/RKCert/ReviewedNative/Chronological/BandRank.lean",
+      "exact_source_sha256": "a0a86c76c0f3a53ed7b82d8be93c6de2bd7f35dac97e03cb0c422ebabc2ab803",
+      "old_source_sha256": "8ef2fe8df23a9281976554e2cb467c58897ed3e6562a6941033c91b585198ff7"
+    },
+    "RKCert.ReviewedNative.Chronological.LargeBandRank": {
+      "repository_path": "ai-generated/lean/RKCert/ReviewedNative/Chronological/LargeBandRank.lean",
+      "exact_source_sha256": "c9da1da431ec37a4e80ce7d0a961bec8028516e022a407668a30399f56804483",
+      "old_source_sha256": "ce5fd9912f34af3cb250b5c2f26bb1fadc2d84a6a389c7c111a13f12de97222f"
+    },
+    "RKCert.ReviewedNative.Chronological.GradedStep": {
+      "repository_path": "ai-generated/lean/RKCert/ReviewedNative/Chronological/GradedStep.lean",
+      "exact_source_sha256": "4b5432d52158f10b2abc95ced151ecc4dce52e98fab0099ea4f8c23a562a42b0",
+      "old_source_sha256": "36dce0b9a6e3b2033b44e46a332ed33d7ab0fcc709d32fc05c425ad009415f83"
+    },
+    "RKCert.ReviewedNative.Chronological.DIRKWindowStep": {
+      "repository_path": "ai-generated/lean/RKCert/ReviewedNative/Chronological/DIRKWindowStep.lean",
+      "exact_source_sha256": "211a5f0af27adbb0e6c087516433be66edb9fdc26f4b197269afeb09bb21aa44",
+      "old_source_sha256": null
+    },
+    "RKCert.ReviewedNative.GradedSeparation": {
+      "repository_path": "ai-generated/lean/RKCert/ReviewedNative/GradedSeparation.lean",
+      "exact_source_sha256": "9aac66cfb51b06440eefd9f404ef984a43c547d81cd02c9e72443de36e4e4471",
+      "old_source_sha256": "c88a0c2f046e37448fd32115a5079974ca2e61c6322d259efef73f9140f2c67c"
+    },
+    "RKCert.ReviewedNative.DIRKOrderSix": {
+      "repository_path": "ai-generated/lean/RKCert/ReviewedNative/DIRKOrderSix.lean",
+      "exact_source_sha256": "505f95ee47a0aeecf05031bdf11ee6ea9bdaa035309b37be741b15217c6e97b3",
+      "old_source_sha256": "226fab8ecdf1bb24b975cd54ed362df7bc7524de3c6a3e36253bf5874a259fba"
+    }
+  },
+  "runs": {
+    "4.34.1": {
+      "compiler": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+      "mathlib_commit": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+      "compiles_by_scope": {
+        "main": 28,
+        "narrow": 2,
+        "grade": 2,
+        "parity": 10
+      },
+      "legacy_DIRKOrderSix_single_import_type_and_axioms_preserved": true,
+      "legacy_parity_consumers_rebuilt_against_current_shared_Cauchy": 10,
+      "warnings_as_errors": true,
+      "verification_receipt_sha256": "e489efdb5c55d1e6d74c7ce0c25b554f632c9b80606441244a807bda90e7a1f6"
+    },
+    "4.36.0": {
+      "compiler": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+      "mathlib_commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "compiles_by_scope": {
+        "main": 28,
+        "narrow": 2,
+        "grade": 2,
+        "parity": 10
+      },
+      "legacy_DIRKOrderSix_single_import_type_and_axioms_preserved": true,
+      "legacy_parity_consumers_rebuilt_against_current_shared_Cauchy": 10,
+      "warnings_as_errors": true,
+      "verification_receipt_sha256": "dd73502c5bb4af526f19cfebdc90e8cba80b2a0afbc8dba6ac1156618d2236ec"
+    }
+  }
+}

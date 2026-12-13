@@ -73,16 +73,6 @@ theorem dirk_first_row_of_zero_quadratic {A : Matrix (Fin (s+1)) (Fin (s+1)) K}
     exact sq_eq_zero_iff.mp hd
   · exact ha hj
 
-/-- Ordinary (unanchored) clock separation at possibly unequal grades. -/
-theorem coeff_defect_separated_paid (ho : HasOrder p A b) {q j : ℕ}
-    (hm : 2*q+1 ≤ p) (hd : q+j+1 ≤ p) (a : Fin (q+1) → K)
-    (h : coeffEval A q a ∈ zeroSpace A j) : a = 0 := by
-  ext l
-  apply moments_detect ho (d:=1) (by decide) (by omega) (fun i k => by omega) a _ l
-  intro i
-  have hz : probe A b i.val (coeffEval A q a) = 0 := probe_zeroSpace ho (by omega) h
-  rwa [probe_coeffEval ho (by omega)] at hz
-
 /-- A zero physical row supplies the constant coefficient. The other q
 coefficients are detected by exactly q shifted Cauchy moments. -/
 theorem coeff_defect_separated_zero_row (ho : HasOrder p A b) {i : Fin s}

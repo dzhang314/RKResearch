@@ -72,3 +72,9 @@ The [shared chronological matrix lemmas](research/erk-shared-residual-stage-lowe
 The [shared nonsingular rank argument](lean/RKCert/ReviewedNative/NonsingularDIRKStageFloor.lean) has a two-grade recurrence. If a terminal grade attains the rank lower bound, every earlier grade of the same parity attains its lower bound: any surplus would propagate to the terminal grade. At each such step the paid clock directions and the Volterra image give the exact decomposition. The argument says nothing about the other parity without a separate bound on it.
 
 The heterogeneous nonsingular DIRK proofs and the strict SDIRK proofs now call the same two lemmas instead of reproducing that backwards rank calculation. The [focused replay](research/SHARED-DIRK-PARITY-REPLAY.json) checks the preserved public interfaces on Lean 4.34.1 and 4.36.0. In particular, it does not remove the characteristic-zero assumptions on the separate Legendre arguments.
+
+### A width estimate becomes growth of actual defect spaces
+
+The [Lean DIRK grade step](lean/RKCert/ReviewedNative/Chronological/DIRKWindowStep.lean) uses the shared weak matrix bound on the full rooted-tree defect spaces. Paid clock tests separate the polynomial columns from the old defect space, and normalization and row restriction keep both multiplication and primitive residuals in the same space. The weak width threshold then forces the new space to grow. The strict and weak arguments use the same matrix identities; only the final triangular rank tests differ.
+
+The [dual-version replay](research/DIRK-GRADE-STEP-REPLAY.json) covers the new field-valued step, the tracked and projected stage certificates, and the existing parity clients. It does not yet certify the final DIRK layer sum or the 871-stage inequality.

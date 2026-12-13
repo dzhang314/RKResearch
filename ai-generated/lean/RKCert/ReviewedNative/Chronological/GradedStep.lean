@@ -75,6 +75,27 @@ private theorem dividedClock_primitive (ho : HasOrder p A b) {n : ℕ} (bound : 
     linear_combination -(mat A (fun i => (nodes A i)^n) i) * inv_fact_cancel ho bound
   rwa [eq] at e
 
+/-- A separated monomial window stays separated after rescaling its
+columns by the inverses of the paid factorials. -/
+private theorem dividedClock_combination_separated (ho : HasOrder p A b)
+    {j d : ℕ} (paid : d ≤ p)
+    (sep : ∀ a : Fin (d + 1) → K, coeffEval A d a ∈ zeroSpace A j → a = 0)
+    (a : Fin (d + 1) → K)
+    (hm : Fintype.linearCombination K (fun k : Fin (d + 1) => dividedClock A k.val) a ∈
+      zeroSpace A j) : a = 0 := by
+  let E (k : Fin (d + 1)) := dividedClock A k.val
+  change Fintype.linearCombination K E a ∈ zeroSpace A j at hm
+  have eq : Fintype.linearCombination K E a =
+      coeffEval A d (fun k => a k * (k.val.factorial : K)⁻¹) := by
+    rw [coeffEval_apply]
+    change (∑ k, a k • E k) = _
+    simp only [E, dividedClock, smul_smul, normTree_clockTree]
+  rw [eq] at hm
+  have z := sep _ hm
+  ext k
+  exact (mul_eq_zero.mp (congrFun z k)).resolve_right
+    (inv_ne_zero (paid_fact_ne ho k.val (by have := k.isLt; omega)))
+
 /-- Extract a square chronological band from the actual adjacent zero-space
 cut. The moment window, defect window, and primitive grade are paid separately. -/
 theorem zeroSpace_has_compressedBand (strict : ∀ i j, i ≤ j → A i j = 0)
@@ -93,21 +114,30 @@ theorem zeroSpace_has_compressedBand (strict : ∀ i j, i ≤ j → A i j = 0)
       simp [E, dividedClock, c0]
     · have h' : k.val ≠ 0 := fun z => h (Fin.ext z)
       simp [E, dividedClock, c0, h, h']
-  have sep (a : Fin (d+1) → K) (hm : Fintype.linearCombination K E a ∈ U) : a = 0 := by
-    have eq : Fintype.linearCombination K E a =
-        coeffEval A d (fun k => a k * (k.val.factorial : K)⁻¹) := by
-      rw [coeffEval_apply]
-      change (∑ k, a k • E k) = _
-      simp only [E, dividedClock, smul_smul, normTree_clockTree]
-    rw [eq] at hm
-    have z := explicit_coeff_rectangular strict ho (q:=d) (j:=j) momentPay defectPay _ hm
-    ext k
-    exact (mul_eq_zero.mp (congrFun z k)).resolve_right
-      (inv_ne_zero (paid_fact_ne ho k.val (by have := k.isLt; omega)))
+  have sep := dividedClock_combination_separated ho (d := d) (j := j) (by omega)
+    (explicit_coeff_rectangular strict ho momentPay defectPay)
   exact Chronological.compressedBand_exists U V (zeroSpace_mono A (by omega))
     (fun _ h => origin_zeroSpace strict j h)
     (mat A) (causal_mat strict) (nodes A) E anchor sep (mat_zeroSpace ho j (by omega))
     (diag_zeroSpace A j) (fun k => dividedClock_clock ho (by have := k.isLt; omega))
+    (fun k => zeroSpace_mono A (by have := k.isLt; omega)
+      (dividedClock_primitive ho (by have := k.isLt; omega)))
+
+/-- For a weakly causal tableau the unanchored quadrature window
+pays one more Cauchy moment. The defect grades are unchanged. -/
+theorem zeroSpace_has_weak_residualBand (weak : Chronological.WeakCausal (mat A))
+    (ho : HasOrder p A b) {j d : ℕ} (primitiveGrade : d ≤ j+1)
+    (momentPay : 2*d+1 ≤ p) (defectPay : j+d+1 ≤ p) :
+    ∃ P : Chronological.ResidualBand K d
+      (finrank K (zeroSpace A (j+1)) - finrank K (zeroSpace A j)),
+      ∀ i j, i < j → P.B i j = 0 := by
+  let E (k : Fin (d+1)) := dividedClock A k.val
+  have sep := dividedClock_combination_separated ho (d := d) (j := j) (by omega)
+    (coeff_defect_separated_paid ho momentPay (by omega))
+  exact Chronological.weak_residualBand_exists (zeroSpace A j) (zeroSpace A (j+1))
+    (zeroSpace_mono A (by omega)) (mat A) weak (nodes A) E sep
+    (mat_zeroSpace ho j (by omega)) (diag_zeroSpace A j)
+    (fun k => dividedClock_clock ho (by have := k.isLt; omega))
     (fun k => zeroSpace_mono A (by have := k.isLt; omega)
       (dividedClock_primitive ho (by have := k.isLt; omega)))
 

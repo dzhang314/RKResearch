@@ -22,6 +22,20 @@ noncomputable section
 
 variable {K : Type*} [Field K] {s d : ℕ}
 
+/-- The square normalized band used by both rank estimates. The choice of
+origin or of strict versus weak compression is not part of this data. -/
+structure ResidualBand (K : Type*) [Field K] (d budget : ℕ) where
+  h : Fin (d + 1) → Fin (d + 1) → K
+  x : Fin (d + 1) → K
+  B : Fin (d + 1) → Fin (d + 1) → K
+  W : Submodule K (Fin (d + 1) → K)
+  rank : finrank K W ≤ budget
+  independent : LinearIndependent K h
+  clockDefect : ∀ k : Fin d,
+    (fun i => ((k.val + 1 : ℕ) : K) * h i k.succ - x i * h i k.castSucc) ∈ W
+  primDefect : ∀ k : Fin d,
+    (fun i => h i k.succ - ∑ j, B i j * h j k.castSucc) ∈ W
+
 structure CompressedBand (K : Type*) [Field K] (d budget : ℕ) where
   h : Fin (d + 1) → Fin (d + 1) → K
   x : Fin (d + 1) → K
@@ -36,51 +50,60 @@ structure CompressedBand (K : Type*) [Field K] (d budget : ℕ) where
   primDefect : ∀ k : Fin d,
     (fun i => h i k.succ - ∑ j, B i j * h j k.castSucc) ∈ W
 
-theorem compressedBand_exists
+/-- Forget the two strict seven-jet requirements, not any of the residuals. -/
+def CompressedBand.toResidualBand {g : ℕ} (P : CompressedBand K d g) :
+    ResidualBand K d g :=
+  ⟨P.h, P.x, P.B, P.W, P.rank, P.independent, P.clockDefect, P.primDefect⟩
+
+private theorem normalized_columns_injective
+    (U : Submodule K (Stages K (s + 1))) (E : Fin (d + 1) → Stages K (s + 1))
+    (sep : ∀ a, Fintype.linearCombination K E a ∈ U → a = 0) :
+    Function.Injective (Fintype.linearCombination K (fun k => normalize U (E k))) := by
+  classical
+  let N := normalize U
+  let E' (k : Fin (d + 1)) := N (E k)
+  apply (injective_iff_map_eq_zero _).mpr
+  intro a ha
+  change Fintype.linearCombination K E' a = 0 at ha
+  have eq : Fintype.linearCombination K E' a = N (Fintype.linearCombination K E a) := by
+    change (∑ j, a j • E' j) = N (∑ j, a j • E j)
+    rw [map_sum]
+    simp only [map_smul, E']
+  rw [eq] at ha
+  apply sep a
+  rw [← normalize_ker U, LinearMap.mem_ker]
+  exact ha
+
+/-- Once the retained rows and their primitive action are known, both
+normalized defects are paid by the same restricted image of V. -/
+private def residualBandOnRows
     (U V : Submodule K (Stages K (s + 1))) (inc : U ≤ V)
-    (origin : ∀ u ∈ U, u 0 = 0)
-    (T : Stages K (s + 1) →ₗ[K] Stages K (s + 1)) (strict : StrictCausal T)
+    (T : Stages K (s + 1) →ₗ[K] Stages K (s + 1))
     (x : Stages K (s + 1)) (E : Fin (d + 1) → Stages K (s + 1))
-    (anchor : ∀ k, E k 0 = if k = 0 then 1 else 0)
-    (sep : ∀ a, Fintype.linearCombination K E a ∈ U → a = 0)
+    (label : Fin (d + 1) → Fin (s + 1)) (B : Fin (d + 1) → Fin (d + 1) → K)
+    (independent : LinearIndependent K (fun i k => normalize U (E k) (label i)))
+    (causal : ∀ i k, normalize U (T (normalize U (E k))) (label i) =
+      ∑ j, B i j * normalize U (E k) (label j))
     (closedT : U ≤ V.comap T) (closedC : U ≤ V.comap (LinearMap.mulLeft K x))
     (clock : ∀ k : Fin d, ((k.val + 1 : ℕ) : K) • E k.succ =
       LinearMap.mulLeft K x (E k.castSucc))
     (prim : ∀ k : Fin d, E k.succ - T (E k.castSucc) ∈ V) :
-    Nonempty (CompressedBand K d (finrank K V - finrank K U)) := by
+    ResidualBand K d (finrank K V - finrank K U) := by
   classical
   let N := normalize U
   let C := LinearMap.mulLeft K x
   let E' (k : Fin (d + 1)) := N (E k)
   let S := N.comp T
-  have indep : Function.Injective (Fintype.linearCombination K E') := by
-    apply (injective_iff_map_eq_zero _).mpr
-    intro a ha
-    have eq : Fintype.linearCombination K E' a = N (Fintype.linearCombination K E a) := by
-      change (∑ j, a j • E' j) = N (∑ j, a j • E j)
-      rw [map_sum]
-      simp only [map_smul, E']
-    rw [eq] at ha
-    apply sep a
-    rw [← normalize_ker U, LinearMap.mem_ker]
-    exact ha
-  have nz : E' 0 0 ≠ 0 := by
-    change normalize U (E 0) 0 ≠ 0
-    simp [normalize_anchor U origin, anchor]
-  obtain ⟨L⟩ := rowCompression_exists E' S (normalize_comp_strict U strict) indep nz
   let restrict : Stages K (s + 1) →ₗ[K] (Fin (d + 1) → K) :=
-    LinearMap.pi fun i => LinearMap.proj (L.label i)
+    LinearMap.pi fun i => LinearMap.proj (label i)
   let W₀ := V.map N
   let W := W₀.map restrict
   have rank : finrank K W ≤ finrank K V - finrank K U := by
     have le : finrank K W ≤ finrank K W₀ := Submodule.finrank_map_le _ _
     have eq : finrank K W₀ + finrank K U = finrank K V := finrank_map_normalize_add inc
     omega
-  refine ⟨⟨fun i k => E' k (L.label i), fun i => x (L.label i), L.B, W, rank,
-    ?_, L.independent, L.strict, ?_, ?_⟩⟩
-  · intro k
-    rw [L.first]
-    exact (normalize_anchor U origin (E k)).trans (anchor k)
+  refine ⟨fun i k => E' k (label i), fun i => x (label i), B, W, rank,
+    independent, ?_, ?_⟩
   · intro k
     let w := E k.castSucc - E' k.castSucc
     have hw : w ∈ U := sub_normalize_mem U _
@@ -104,9 +127,60 @@ theorem compressedBand_exists
     rw [eq] at hz
     convert hz using 1
     funext i
-    change E' k.succ (L.label i) - (∑ j, L.B i j * E' k.castSucc (L.label j)) =
-      (E' k.succ - S (E' k.castSucc)) (L.label i)
-    rw [Pi.sub_apply, L.causal]
+    change E' k.succ (label i) - (∑ j, B i j * E' k.castSucc (label j)) =
+      (E' k.succ - S (E' k.castSucc)) (label i)
+    have row := causal i k.castSucc
+    change S (E' k.castSucc) (label i) = ∑ j, B i j * E' k.castSucc (label j) at row
+    rw [Pi.sub_apply, row]
+
+theorem compressedBand_exists
+    (U V : Submodule K (Stages K (s + 1))) (inc : U ≤ V)
+    (origin : ∀ u ∈ U, u 0 = 0)
+    (T : Stages K (s + 1) →ₗ[K] Stages K (s + 1)) (strict : StrictCausal T)
+    (x : Stages K (s + 1)) (E : Fin (d + 1) → Stages K (s + 1))
+    (anchor : ∀ k, E k 0 = if k = 0 then 1 else 0)
+    (sep : ∀ a, Fintype.linearCombination K E a ∈ U → a = 0)
+    (closedT : U ≤ V.comap T) (closedC : U ≤ V.comap (LinearMap.mulLeft K x))
+    (clock : ∀ k : Fin d, ((k.val + 1 : ℕ) : K) • E k.succ =
+      LinearMap.mulLeft K x (E k.castSucc))
+    (prim : ∀ k : Fin d, E k.succ - T (E k.castSucc) ∈ V) :
+    Nonempty (CompressedBand K d (finrank K V - finrank K U)) := by
+  classical
+  let E' (k : Fin (d + 1)) := normalize U (E k)
+  let S := (normalize U).comp T
+  have nz : E' 0 0 ≠ 0 := by
+    change normalize U (E 0) 0 ≠ 0
+    simp [normalize_anchor U origin, anchor]
+  obtain ⟨L⟩ := rowCompression_exists E' S (normalize_comp_strict U strict)
+    (normalized_columns_injective U E sep) nz
+  let P := residualBandOnRows U V inc T x E L.label L.B L.independent L.causal
+    closedT closedC clock prim
+  refine ⟨⟨P.h, P.x, P.B, P.W, P.rank, ?_, P.independent,
+    L.strict, P.clockDefect, P.primDefect⟩⟩
+  intro k
+  change normalize U (E k) (L.label 0) = _
+  rw [L.first]
+  exact (normalize_anchor U origin (E k)).trans (anchor k)
+
+/-- For a weakly causal primitive no physical origin is assumed. -/
+theorem weak_residualBand_exists
+    (U V : Submodule K (Stages K (s + 1))) (inc : U ≤ V)
+    (T : Stages K (s + 1) →ₗ[K] Stages K (s + 1)) (weak : WeakCausal T)
+    (x : Stages K (s + 1)) (E : Fin (d + 1) → Stages K (s + 1))
+    (sep : ∀ a, Fintype.linearCombination K E a ∈ U → a = 0)
+    (closedT : U ≤ V.comap T) (closedC : U ≤ V.comap (LinearMap.mulLeft K x))
+    (clock : ∀ k : Fin d, ((k.val + 1 : ℕ) : K) • E k.succ =
+      LinearMap.mulLeft K x (E k.castSucc))
+    (prim : ∀ k : Fin d, E k.succ - T (E k.castSucc) ∈ V) :
+    ∃ P : ResidualBand K d (finrank K V - finrank K U),
+      ∀ i j, i < j → P.B i j = 0 := by
+  classical
+  let E' (k : Fin (d + 1)) := normalize U (E k)
+  let S := (normalize U).comp T
+  obtain ⟨L⟩ := weakRowCompression_exists E' S (normalize_comp_weak U weak)
+    (normalized_columns_injective U E sep)
+  exact ⟨residualBandOnRows U V inc T x E L.label L.B L.independent L.causal
+    closedT closedC clock prim, L.weak⟩
 
 theorem line_of_finrank_le_one {W : Submodule K (Stages K s)} (cap : finrank K W ≤ 1) :
     ∃ u : Stages K s, ∀ w ∈ W, ∃ a : K, w = a • u := by

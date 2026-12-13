@@ -150,37 +150,34 @@ theorem bandDownShift_clock_commutator (d : ℕ) :
   exact Matrix.ext fun i j => congrFun (hc j) i
 
 
-namespace CompressedBand
+namespace ResidualBand
 
 variable {d g : ℕ}
 
 /-- Matrix of the band's divided-power columns. -/
-def basisMatrix (P : CompressedBand K d g) : Matrix (Fin (d+1)) (Fin (d+1)) K :=
+def basisMatrix (P : ResidualBand K d g) : Matrix (Fin (d+1)) (Fin (d+1)) K :=
   Matrix.of P.h
 
-/-- Strict lower triangular primitive matrix of a compressed band. -/
-def primitiveMatrix (P : CompressedBand K d g) : Matrix (Fin (d+1)) (Fin (d+1)) K :=
+/-- Matrix of the compressed primitive, before imposing triangularity. -/
+@[expose] def primitiveMatrix (P : ResidualBand K d g) : Matrix (Fin (d+1)) (Fin (d+1)) K :=
   Matrix.of P.B
 
-theorem primitiveMatrix_strict (P : CompressedBand K d g) :
-    ∀ i j, i ≤ j → P.primitiveMatrix i j = 0 := P.strict
-
 /-- The downward shift transported from divided-power columns to stages. -/
-def bandTransport (P : CompressedBand K d g) : Matrix (Fin (d+1)) (Fin (d+1)) K :=
+def bandTransport (P : ResidualBand K d g) : Matrix (Fin (d+1)) (Fin (d+1)) K :=
   P.basisMatrix * bandDownShift d * P.basisMatrix⁻¹
 
-theorem h_det_isUnit (P : CompressedBand K d g) : IsUnit P.basisMatrix.det :=
+theorem h_det_isUnit (P : ResidualBand K d g) : IsUnit P.basisMatrix.det :=
   (Matrix.isUnit_iff_isUnit_det _).mp (Matrix.vecMul_injective_iff_isUnit.mp
     (Matrix.vecMul_injective_iff.mpr
       (show LinearIndependent K P.basisMatrix.row from P.independent)))
 
-theorem bandTransport_mul_h (P : CompressedBand K d g) :
+theorem bandTransport_mul_h (P : ResidualBand K d g) :
     P.bandTransport * P.basisMatrix = P.basisMatrix * bandDownShift d :=
   Matrix.nonsing_inv_mul_cancel_right _ _ P.h_det_isUnit
 
 /-- The primitive residual of the transported band has one exceptional
 column in addition to the shared defect space. -/
-theorem bandPrimitive_product (P : CompressedBand K d g) :
+theorem bandPrimitive_product (P : ResidualBand K d g) :
     (1 - P.primitiveMatrix * P.bandTransport) * P.basisMatrix =
       P.basisMatrix * bandProjection 0 +
         (P.basisMatrix * bandUpShift d - P.primitiveMatrix * P.basisMatrix) *
@@ -198,7 +195,7 @@ theorem bandPrimitive_product (P : CompressedBand K d g) :
       abel
 
 /-- Rank of the primitive residual, without normalizing any clock. -/
-theorem bandPrimitive_rank (P : CompressedBand K d g) :
+theorem bandPrimitive_rank (P : ResidualBand K d g) :
     (1 - P.primitiveMatrix * P.bandTransport).rank ≤ g + 1 := by
   let H : Matrix (Fin (d+1)) (Fin (d+1)) K  := P.basisMatrix
   let B : Matrix (Fin (d+1)) (Fin (d+1)) K  := P.primitiveMatrix
@@ -226,17 +223,14 @@ theorem bandPrimitive_rank (P : CompressedBand K d g) :
 
 
 /-- The diagonal clock operator in the stage coordinates. -/
-@[expose] def clockMatrix (P : CompressedBand K d g) : Matrix (Fin (d+1)) (Fin (d+1)) K :=
+@[expose] def clockMatrix (P : ResidualBand K d g) : Matrix (Fin (d+1)) (Fin (d+1)) K :=
   Matrix.diagonal P.x
 
-theorem clockMatrix_eq_diagonal (P : CompressedBand K d g) :
-    P.clockMatrix = Matrix.diagonal P.x := rfl
-
 /-- The clock residual in the divided-power basis. -/
-def clockResidual (P : CompressedBand K d g) : Matrix (Fin (d+1)) (Fin (d+1)) K :=
+def clockResidual (P : ResidualBand K d g) : Matrix (Fin (d+1)) (Fin (d+1)) K :=
   P.basisMatrix * bandClockShift d - P.clockMatrix * P.basisMatrix
 
-theorem clockResidual_col_mem (P : CompressedBand K d g) (j : Fin d) :
+theorem clockResidual_col_mem (P : ResidualBand K d g) (j : Fin d) :
     P.clockResidual.col j.castSucc ∈ P.W := by
   change (P.basisMatrix * bandClockShift d - P.clockMatrix * P.basisMatrix).col
     j.castSucc ∈ P.W
@@ -256,7 +250,7 @@ theorem clockResidual_col_mem (P : CompressedBand K d g) (j : Fin d) :
   rw [eq]
   exact P.clockDefect j
 
-theorem clockResidual_mul_down_col_mem (P : CompressedBand K d g) (j : Fin (d+1)) :
+theorem clockResidual_mul_down_col_mem (P : ResidualBand K d g) (j : Fin (d+1)) :
     (P.clockResidual * bandDownShift d).col j ∈ P.W := by
   cases j using Fin.cases with
   | zero =>
@@ -267,7 +261,7 @@ theorem clockResidual_mul_down_col_mem (P : CompressedBand K d g) (j : Fin (d+1)
     exact P.clockResidual_col_mem k
 
 /-- Exact transported commutator with the same last-column correction. -/
-theorem bandDisplacement_product (P : CompressedBand K d g) :
+theorem bandDisplacement_product (P : ResidualBand K d g) :
     (1 + P.clockMatrix * P.bandTransport - P.bandTransport * P.clockMatrix) *
       P.basisMatrix =
       P.bandTransport * P.clockResidual - P.clockResidual * bandDownShift d +
@@ -302,7 +296,7 @@ theorem bandDisplacement_product (P : CompressedBand K d g) :
 
 /-- The column space of the displacement is bounded by two copies of
 the shared defect space and one exceptional column. -/
-theorem bandDisplacement_rank (P : CompressedBand K d g) :
+theorem bandDisplacement_rank (P : ResidualBand K d g) :
     (1 + P.clockMatrix * P.bandTransport - P.bandTransport * P.clockMatrix).rank ≤
       2*g + 1 := by
   let C := 1 + P.clockMatrix * P.bandTransport - P.bandTransport * P.clockMatrix
@@ -342,6 +336,74 @@ theorem bandDisplacement_rank (P : CompressedBand K d g) :
       rw [Matrix.col_mul_eq_mulVec_col]
       exact Submodule.mem_map_of_mem (P.clockResidual_col_mem k)
     · exact Submodule.mem_sup_left (P.clockResidual_mul_down_col_mem k.castSucc)
+
+end ResidualBand
+
+namespace CompressedBand
+
+variable {d g : ℕ}
+
+-- These compatibility views preserve the original strict API. The shared
+-- proofs are the ones above, not new strict-only product or rank arguments.
+
+def basisMatrix (P : CompressedBand K d g) : Matrix (Fin (d+1)) (Fin (d+1)) K :=
+  P.toResidualBand.basisMatrix
+
+def primitiveMatrix (P : CompressedBand K d g) : Matrix (Fin (d+1)) (Fin (d+1)) K :=
+  P.toResidualBand.primitiveMatrix
+
+theorem primitiveMatrix_strict (P : CompressedBand K d g) :
+    ∀ i j, i ≤ j → P.primitiveMatrix i j = 0 := P.strict
+
+def bandTransport (P : CompressedBand K d g) : Matrix (Fin (d+1)) (Fin (d+1)) K :=
+  P.toResidualBand.bandTransport
+
+theorem h_det_isUnit (P : CompressedBand K d g) : IsUnit P.basisMatrix.det :=
+  P.toResidualBand.h_det_isUnit
+
+theorem bandTransport_mul_h (P : CompressedBand K d g) :
+    P.bandTransport * P.basisMatrix = P.basisMatrix * bandDownShift d :=
+  P.toResidualBand.bandTransport_mul_h
+
+theorem bandPrimitive_product (P : CompressedBand K d g) :
+    (1 - P.primitiveMatrix * P.bandTransport) * P.basisMatrix =
+      P.basisMatrix * bandProjection 0 +
+        (P.basisMatrix * bandUpShift d - P.primitiveMatrix * P.basisMatrix) *
+          bandDownShift d :=
+  P.toResidualBand.bandPrimitive_product
+
+theorem bandPrimitive_rank (P : CompressedBand K d g) :
+    (1 - P.primitiveMatrix * P.bandTransport).rank ≤ g + 1 :=
+  P.toResidualBand.bandPrimitive_rank
+
+@[expose] def clockMatrix (P : CompressedBand K d g) : Matrix (Fin (d+1)) (Fin (d+1)) K :=
+  P.toResidualBand.clockMatrix
+
+theorem clockMatrix_eq_diagonal (P : CompressedBand K d g) :
+    P.clockMatrix = Matrix.diagonal P.x := rfl
+
+def clockResidual (P : CompressedBand K d g) : Matrix (Fin (d+1)) (Fin (d+1)) K :=
+  P.toResidualBand.clockResidual
+
+theorem clockResidual_col_mem (P : CompressedBand K d g) (j : Fin d) :
+    P.clockResidual.col j.castSucc ∈ P.W :=
+  P.toResidualBand.clockResidual_col_mem j
+
+theorem clockResidual_mul_down_col_mem (P : CompressedBand K d g) (j : Fin (d+1)) :
+    (P.clockResidual * bandDownShift d).col j ∈ P.W :=
+  P.toResidualBand.clockResidual_mul_down_col_mem j
+
+theorem bandDisplacement_product (P : CompressedBand K d g) :
+    (1 + P.clockMatrix * P.bandTransport - P.bandTransport * P.clockMatrix) *
+      P.basisMatrix =
+      P.bandTransport * P.clockResidual - P.clockResidual * bandDownShift d +
+        ((d+1 : ℕ) : K) • (P.basisMatrix * bandProjection (Fin.last d)) :=
+  P.toResidualBand.bandDisplacement_product
+
+theorem bandDisplacement_rank (P : CompressedBand K d g) :
+    (1 + P.clockMatrix * P.bandTransport - P.bandTransport * P.clockMatrix).rank ≤
+      2*g + 1 :=
+  P.toResidualBand.bandDisplacement_rank
 
 end CompressedBand
 

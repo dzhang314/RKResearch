@@ -51,4 +51,13 @@ theorem compressedBand_large_rank
   have hw : 0 < 4*k*k := Nat.mul_pos (Nat.mul_pos (by decide) hk) hk
   exact compressedBand_rank_of_width hk (by omega) P
 
+/-- An adjacent window uses the common residual estimates and only weak
+lower triangularity of the normalized, compressed primitive. -/
+theorem residualBand_rank_of_weak_width
+    {K : Type*} [Field K] {d k g : ℕ}
+    (hk : 0 < k) (hw : 4*k*k ≤ d+1) (P : ResidualBand K d g)
+    (weak : ∀ i j, i < j → P.B i j = 0) : k ≤ g := by
+  exact weak_window_rank_jump hk hw (Matrix.of P.B) P.bandTransport P.x
+    weak P.bandPrimitive_rank P.bandDisplacement_rank
+
 end RKResearch.Certified.Graded.Chronological

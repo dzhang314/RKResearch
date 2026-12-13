@@ -1,0 +1,13 @@
+split prime 269
+  a=  46 gamma= 185 R0=  49 R1= 255 guard= 182
+  a=  74 gamma= 213 R0= 216 R1= 159 guard= 216
+  a= 135 gamma= 146 R0= 266 R1= 132 guard= 120
+  a= 196 gamma= 213 R0= 171 R1= 256 guard= 133
+  a= 224 gamma= 185 R0=  85 R1=  64 guard= 135
+split prime 1997
+  a= 176 gamma=1840 R0= 318 R1= 710 guard=1982
+  a= 716 gamma= 794 R0= 277 R1=1124 guard= 235
+  a= 999 gamma=1722 R0= 675 R1=1005 guard=1708
+  a=1282 gamma= 794 R0=1071 R1=  69 guard= 359
+  a=1822 gamma=1840 R0= 508 R1=1748 guard=1783
+PASS: R0 and R1+4*R0 nonzero at all ten split reductions.

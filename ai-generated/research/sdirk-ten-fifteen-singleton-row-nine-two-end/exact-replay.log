@@ -1,0 +1,11 @@
+prime= 269 a=  46 terminal guard=  65
+prime= 269 a=  74 terminal guard= 116
+prime= 269 a= 135 terminal guard= 230
+prime= 269 a= 196 terminal guard=  71
+prime= 269 a= 224 terminal guard= 134
+prime=1997 a= 176 terminal guard=1313
+prime=1997 a= 716 terminal guard= 998
+prime=1997 a= 999 terminal guard= 498
+prime=1997 a=1282 terminal guard= 664
+prime=1997 a=1822 terminal guard= 835
+PASS: the last normalized clock differs from the fourth singleton.

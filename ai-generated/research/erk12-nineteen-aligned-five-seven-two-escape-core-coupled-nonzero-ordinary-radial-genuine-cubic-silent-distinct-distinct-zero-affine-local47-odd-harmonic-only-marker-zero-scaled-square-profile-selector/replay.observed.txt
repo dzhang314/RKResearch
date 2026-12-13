@@ -1,0 +1,8 @@
+orientation 0 degree 5 factors [((3, 37, 41, 2, 46, 1), 1)]
+(3, 37, 41, 2, 46, 1) q(2) nonzero late degree 2 cap/affine (True, True) (False, False) fails original remainder
+(3, 37, 41, 2, 46, 1) q(2) zero late degree 2 cap/affine (True, True) (False, False) fails original remainder
+orientation 1 degree 5 factors [((16, 1), 1), ((34, 1), 1), ((21, 2, 43, 1), 1)]
+(16, 1) unit failure or already excluded rational affine pair
+(34, 1) unit failure or already excluded rational affine pair
+(21, 2, 43, 1) q(2) nonzero late degree 2 cap/affine (True, True) (False, False) fails original remainder
+(21, 2, 43, 1) q(2) zero late degree 2 cap/affine (True, True) (False, False) fails original remainder

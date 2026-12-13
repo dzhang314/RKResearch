@@ -25,24 +25,10 @@ theorem clock_columns_add_zeroSpace_le {A : Matrix (Fin s) (Fin s) K}
     {q j : ℕ} (qj : q ≤ j)
     (sep : ∀ a, coeffEval A q a ∈ zeroSpace A j → a = 0) :
     q+1 + finrank K (zeroSpace A j) ≤ finrank K (treeSpace A j) := by
-  let C := (coeffEval A q).range
-  let F := zeroSpace A j
-  have dis : C ⊓ F = ⊥ := by
-    apply le_antisymm _ bot_le
-    intro v hv
-    obtain ⟨⟨a, rfl⟩, hf⟩ := Submodule.mem_inf.mp hv
-    rw [sep a hf, map_zero]
-    exact (⊥ : Submodule K (Fin s → K)).zero_mem
-  have hin : Function.Injective (coeffEval A q) :=
-    (injective_iff_map_eq_zero _).mpr (fun a z => sep a (z ▸ F.zero_mem))
-  have rkC : finrank K C = q+1 := by
-    rw [LinearMap.finrank_range_of_inj hin, Module.finrank_fin_fun]
-  have rk := Submodule.finrank_sup_add_finrank_inf_eq C F
-  rw [dis, finrank_bot, add_zero, rkC] at rk
-  rw [← rk]
+  rw [← finrank_range_sup_eq_of_separation (coeffEval A q) (zeroSpace A j) sep]
   apply Submodule.finrank_mono
   apply sup_le _ (zeroSpace_le_treeSpace A j)
-  rintro _ ⟨a, rfl⟩
+  rintro _ ⟨a,rfl⟩
   exact treeSpace_mono A qj (coeffEval_mem_treeSpace A q a)
 
 /-- A grade-five base and the shared two-jump lemma control every

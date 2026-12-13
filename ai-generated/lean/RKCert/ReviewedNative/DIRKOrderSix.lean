@@ -77,35 +77,19 @@ theorem dirk_first_row_of_zero_quadratic {A : Matrix (Fin (s+1)) (Fin (s+1)) K}
 coefficients are detected by exactly q shifted Cauchy moments. -/
 theorem coeff_defect_separated_zero_row (ho : HasOrder p A b) {i : Fin s}
     (hr : ∀ j, A i j = 0) {q j : ℕ} (hm : 2*q ≤ p) (hd : q+j ≤ p)
-    (a : Fin (q+1) → K) (h : coeffEval A q a ∈ zeroSpace A j) : a = 0 := by
-  have hz : coeffEval A q a i = 0 := zeroSpace_at_zero_row hr j h
-  rw [coeffEval_at_zero_row hr] at hz
-  have rows (k : Fin q) : (∑ l : Fin q, a l.succ / ((k.val+l.val+2 : ℕ) : K)) = 0 := by
-    have z : probe A b k.val (coeffEval A q a) = 0 := probe_zeroSpace ho (by omega) h
-    rw [probe_coeffEval ho (by omega), Fin.sum_univ_succ, hz, zero_div, zero_add] at z
-    simpa only [Fin.val_succ, Nat.add_assoc] using z
-  have tail := moments_detect ho (d:=2) (by decide) (by omega)
-    (fun k l => by have := k.isLt; have := l.isLt; omega) (fun l : Fin q => a l.succ) rows
-  ext l
-  exact Fin.cases hz tail l
+    (a : Fin (q+1) → K) (h : coeffEval A q a ∈ zeroSpace A j) : a = 0 :=
+  coeff_separated_of_anchored_probes ho.hasQuadratureOrder hm
+    (coeffEval_at_zero_row hr q) (fun _ hv => zeroSpace_at_zero_row hr j hv)
+    (fun k => probe_zeroSpace ho (by have := k.isLt; omega)) a h
 
 /-- A separated polynomial frame and a defect subspace pay distinct
 dimensions in the original (untrimmed) stage vector space. -/
 theorem coeff_defect_stage_count {q j : ℕ}
     (sep : ∀ a, coeffEval A q a ∈ zeroSpace A j → a = 0) :
     q+1 + finrank K (zeroSpace A j) ≤ s := by
-  let F := zeroSpace A j
-  let L := (coeffEval A q).coprod F.subtype
-  have hin : Function.Injective L := by
-    apply (injective_iff_map_eq_zero _).mpr
-    rintro ⟨a,z⟩ h
-    change coeffEval A q a + (z : Fin s → K) = 0 at h
-    have eqz := eq_neg_of_add_eq_zero_left h
-    have az := sep a (eqz ▸ F.neg_mem z.property)
-    have zz : (z : Fin s → K) = 0 := by simpa only [az, map_zero, zero_add] using h
-    exact Prod.ext az (Subtype.ext zz)
-  simpa only [Module.finrank_prod, Module.finrank_fin_fun] using
-    (LinearMap.finrank_le_finrank_of_injective hin)
+  rw [← finrank_range_sup_eq_of_separation (coeffEval A q) (zeroSpace A j) sep]
+  simpa only [Module.finrank_fin_fun] using
+    (Submodule.finrank_le ((coeffEval A q).range ⊔ zeroSpace A j))
 
 /-- At a paid even midpoint, one obtains 2m-1 stages solely from forward
 columns. At m=3 this gives the full published order-six lower endpoint. -/

@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "base": "f998341a2107c4127ee3458cad474d82e21ef45b",
+  "scope": "Shared anchored coordinate and moment separation, shared rank equality, and both dependent ordinary DIRK endpoint audits",
+  "not_checked": [
+    "Lean 4.35",
+    "Lean 4.37 release candidate",
+    "full repository build",
+    "word-only stage bound formalization"
+  ],
+  "changed_sources": {
+    "ai-generated/lean/RKCert/ReviewedNative/GradedSeparation.lean": "d4cf709071a3483f66714d5dfe9a8e8e964882fe2effae06d56da3d5f9e37cde",
+    "ai-generated/lean/RKCert/ReviewedNative/DIRKOrderSix.lean": "57e8408b23552bd47a6982933acd71bd105d6eb7f2d488eb8d81ea465238ef21",
+    "ai-generated/lean/RKCert/ReviewedNative/Chronological/ERKTwoJumpConditional.lean": "ef98f5c9a90b75fdb2ebaa327a175f7e1a3c34f8e149ab19267176ebc5f5efb6"
+  },
+  "replays": {
+    "4.34.1": {
+      "compiler": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+      "focused_receipt_sha256": "173f033535f3dc7c1d3774e0eb27ceacfda66344fde7134153c20660b883774d",
+      "focused_kernels": {
+        "logs/RKCert.ReviewedNative.GradedSeparation.kernel.log": "3b3bd72e99412639c227382bf7a4a35072400383b8b6b89d09d835ef7ced4fbe",
+        "logs/RKCert.ReviewedNative.DIRKOrderSix.kernel.log": "8db8c8f4687471e744a38e2d0977bf888e9251a95364ea0d78463321e786cd2e",
+        "logs/RKCert.ReviewedNative.Chronological.GradedStep.kernel.log": "45762a1e4ca292f1150b390cca8bd537d271c1a3c06665b95904ed8d29fabcda",
+        "logs/RKCert.ReviewedNative.Chronological.ERKTwoJumpConditional.kernel.log": "b491730a4fc1a48987d3b4738aa2c8c17d7e93a65bdcf7b08fcc634ace826eec",
+        "logs/ClockPairGuards.kernel.log": "056e8d1187690bae4aa110c91aa3cdcdadb6dfa26214d0cb0d0171030de06a63"
+      },
+      "unchanged_typed_api_audits": {
+        "LegacyClockPairSignatures": {
+          "source_sha256": "9b71066ac2b981a8f23517076ea4b4a0e9bd4b252e7fbc76bd68f98b9306f5aa",
+          "byte_identical_log_sha256": "eabf1b075b55d1854794f0f5f14f8d30c28667929a4c8a69d8f7ec3792423578",
+          "checked_type_count": 26
+        },
+        "DirectDIRKOrderSix": {
+          "source_sha256": "c4e62d0bfe8ffb334ffa8e5a50429e696c473718cae7badb5cb77137c302ed61",
+          "byte_identical_log_sha256": "3500007c51133854faa077ac54318457e2aa885ac99a547456da4b3554cd82ce",
+          "checked_type_count": 5
+        }
+      },
+      "endpoint_dependency_source_manifest_sha256": "3241c80cd7745a6e79b95374961affd0d774b00e953200ff6535a9a4b6b6f944",
+      "endpoint_kernels": {
+        "DIRKAnchoredWindowStageBoundAudit.kernel.log": "0878683efc4781026900f43248ded40bb289696c7f600e9b661b84d149270a22",
+        "DIRKWindowStageBoundAudit.kernel.log": "e579e3451c49da967749eb3f5f31508c0c34ec899ef89bf2a78702bcc81ea60b",
+        "RKCert.ReviewedNative.Chronological.DIRKWindowStep.kernel.log": "c68f9b9cf59b06f15b3b523a309ed2bd2c569d45c8b6269cc9a9bd7dba92ae31",
+        "RKCert.ReviewedNative.DIRKAnchoredWindowStageBound.kernel.log": "15a4166ffb8e81ed3b1d7a82999fdc513182964069c40fe724b51b5b4d5a0614",
+        "RKCert.ReviewedNative.DIRKReverseGrowth.kernel.log": "3e8b7f11faf85e7c4ee304dfd63e8b1c3627bd07a4a55ed594d78f465acfda28",
+        "RKCert.ReviewedNative.DIRKUniform.kernel.log": "8145cfca8bc12595c13aa9742f5c361d935c139488abb759d9d118e76a1672b9",
+        "RKCert.ReviewedNative.DIRKWindowStageBound.kernel.log": "177fa494e8b8d2884a9bd976087add89d9d0d44c5bec3335bad99f5d768fbdcf",
+        "RKCert.ReviewedNative.EndpointAdjoint.kernel.log": "eb1a2c1e396b87bcd4c6db143504d516708e65957f6465c20db5c101e1762ae2",
+        "RKCert.ReviewedNative.EndpointCauchy.kernel.log": "663928d9785a18b45281bac27a3267d1bc10d60ea606e352300e5f4462003813"
+      },
+      "endpoint_typed_audit_compile_log_sha256": {
+        "DIRKWindowStageBoundAudit": "9e6b93929d3de0a9beeacc2b96cf995b7f7fad5a05e1273347a009a844e8f725",
+        "DIRKAnchoredWindowStageBoundAudit": "befad5e69f2229b1c59de1e0195e3f3aedc2f8d51b37b1e6d654d53a641c0cb1"
+      }
+    },
+    "4.36.0": {
+      "compiler": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+      "focused_receipt_sha256": "f986e36eb7a6e076277bb3686b3238ee3e3419272ad1d94780d1a8b3d8b47b13",
+      "focused_kernels": {
+        "logs/RKCert.ReviewedNative.GradedSeparation.kernel.log": "3b3bd72e99412639c227382bf7a4a35072400383b8b6b89d09d835ef7ced4fbe",
+        "logs/RKCert.ReviewedNative.DIRKOrderSix.kernel.log": "8db8c8f4687471e744a38e2d0977bf888e9251a95364ea0d78463321e786cd2e",
+        "logs/RKCert.ReviewedNative.Chronological.GradedStep.kernel.log": "45762a1e4ca292f1150b390cca8bd537d271c1a3c06665b95904ed8d29fabcda",
+        "logs/RKCert.ReviewedNative.Chronological.ERKTwoJumpConditional.kernel.log": "b491730a4fc1a48987d3b4738aa2c8c17d7e93a65bdcf7b08fcc634ace826eec",
+        "logs/ClockPairGuards.kernel.log": "056e8d1187690bae4aa110c91aa3cdcdadb6dfa26214d0cb0d0171030de06a63"
+      },
+      "unchanged_typed_api_audits": {
+        "LegacyClockPairSignatures": {
+          "source_sha256": "9b71066ac2b981a8f23517076ea4b4a0e9bd4b252e7fbc76bd68f98b9306f5aa",
+          "byte_identical_log_sha256": "eabf1b075b55d1854794f0f5f14f8d30c28667929a4c8a69d8f7ec3792423578",
+          "checked_type_count": 26
+        },
+        "DirectDIRKOrderSix": {
+          "source_sha256": "c4e62d0bfe8ffb334ffa8e5a50429e696c473718cae7badb5cb77137c302ed61",
+          "byte_identical_log_sha256": "3500007c51133854faa077ac54318457e2aa885ac99a547456da4b3554cd82ce",
+          "checked_type_count": 5
+        }
+      },
+      "endpoint_dependency_source_manifest_sha256": "3241c80cd7745a6e79b95374961affd0d774b00e953200ff6535a9a4b6b6f944",
+      "endpoint_kernels": {
+        "DIRKAnchoredWindowStageBoundAudit.kernel.log": "0878683efc4781026900f43248ded40bb289696c7f600e9b661b84d149270a22",
+        "DIRKWindowStageBoundAudit.kernel.log": "e579e3451c49da967749eb3f5f31508c0c34ec899ef89bf2a78702bcc81ea60b",
+        "RKCert.ReviewedNative.Chronological.DIRKWindowStep.kernel.log": "c68f9b9cf59b06f15b3b523a309ed2bd2c569d45c8b6269cc9a9bd7dba92ae31",
+        "RKCert.ReviewedNative.DIRKAnchoredWindowStageBound.kernel.log": "15a4166ffb8e81ed3b1d7a82999fdc513182964069c40fe724b51b5b4d5a0614",
+        "RKCert.ReviewedNative.DIRKReverseGrowth.kernel.log": "3e8b7f11faf85e7c4ee304dfd63e8b1c3627bd07a4a55ed594d78f465acfda28",
+        "RKCert.ReviewedNative.DIRKUniform.kernel.log": "8145cfca8bc12595c13aa9742f5c361d935c139488abb759d9d118e76a1672b9",
+        "RKCert.ReviewedNative.DIRKWindowStageBound.kernel.log": "177fa494e8b8d2884a9bd976087add89d9d0d44c5bec3335bad99f5d768fbdcf",
+        "RKCert.ReviewedNative.EndpointAdjoint.kernel.log": "eb1a2c1e396b87bcd4c6db143504d516708e65957f6465c20db5c101e1762ae2",
+        "RKCert.ReviewedNative.EndpointCauchy.kernel.log": "663928d9785a18b45281bac27a3267d1bc10d60ea606e352300e5f4462003813"
+      },
+      "endpoint_typed_audit_compile_log_sha256": {
+        "DIRKWindowStageBoundAudit": "9e6b93929d3de0a9beeacc2b96cf995b7f7fad5a05e1273347a009a844e8f725",
+        "DIRKAnchoredWindowStageBoundAudit": "befad5e69f2229b1c59de1e0195e3f3aedc2f8d51b37b1e6d654d53a641c0cb1"
+      }
+    }
+  }
+}

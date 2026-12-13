@@ -74,7 +74,8 @@ section Field
 variable {ι K : Type*} [Fintype ι] [Field K]
 variable {A : Matrix ι ι K} {b : ι → K} {p : ℕ}
 
-theorem probe_coeffEval (ho:HasOrder p A b) {k q:ℕ} (pay:k+q+1≤p)
+theorem probe_coeffEval_of_quadrature (quad : HasQuadratureOrder p b (nodes A))
+    {k q : ℕ} (pay : k+q+1 ≤ p)
     (a:Fin (q+1)→K) :
     probe A b k (coeffEval A q a)=∑ j:Fin (q+1),a j/((k+j.val+1:ℕ):K) := by
   rw [coeffEval_apply,map_sum]
@@ -85,22 +86,28 @@ theorem probe_coeffEval (ho:HasOrder p A b) {k q:ℕ} (pay:k+q+1≤p)
     omega
   have h : ((k+j.val+1:ℕ):K) * probe A b k (normTree A (clockTree j.val)) = 1 := by
     simpa only [normTree_clockTree, probe, row_apply, dotProduct, Pi.pow_apply, pow_add,
-      mul_assoc] using ho.hasQuadratureOrder (k+j.val) (Nat.lt_of_succ_le paid)
+      mul_assoc] using quad (k+j.val) (Nat.lt_of_succ_le paid)
   have unit : IsUnit ((k+j.val+1:ℕ):K) :=
     RKResearch.HasQuadratureOrder.isUnit (n := k+j.val+1)
-      ho.hasQuadratureOrder (Nat.succ_pos (k+j.val)) paid
+      quad (Nat.succ_pos (k+j.val)) paid
   rw [map_smul,smul_eq_mul]
   apply (eq_div_iff unit.ne_zero).mpr
   calc
     _ = a j * (((k+j.val+1:ℕ):K)*probe A b k (normTree A (clockTree j.val))) := by ac_rfl
     _ = _ := by rw [h,mul_one]
 
-theorem moments_detect (ho:HasOrder p A b) {n d:ℕ} (hd:0<d)
+theorem probe_coeffEval (ho:HasOrder p A b) {k q:ℕ} (pay:k+q+1≤p)
+    (a:Fin (q+1)→K) :
+    probe A b k (coeffEval A q a)=∑ j:Fin (q+1),a j/((k+j.val+1:ℕ):K) :=
+  probe_coeffEval_of_quadrature ho.hasQuadratureOrder pay a
+
+theorem moments_detect_of_units
+    (paidUnit : ∀ n : ℕ, 0 < n → n ≤ p → (n : K) ≠ 0) {n d : ℕ} (hd : 0 < d)
     (hn:n≤p+1) (pay:∀i j:Fin n,i.val+j.val+d≤p)
     (a:Fin n→K) (test:∀i:Fin n,(∑j:Fin n,a j/((i.val+j.val+d:ℕ):K))=0) :
     ∀j,a j=0 := by
   have apart (l r:ℕ) (lr:l<r) (hr:r-l≤p) : (l:K)≠(r:K) := by
-    have unit := (ho.natCast_isUnit (by omega : 0<r-l) hr).ne_zero
+    have unit := paidUnit (r-l) (by omega) hr
     intro e
     rw [Nat.cast_sub lr.le,e,sub_self] at unit
     exact unit rfl
@@ -115,10 +122,16 @@ theorem moments_detect (ho:HasOrder p A b) {n d:ℕ} (hd:0<d)
   · intro i j e; exact inj (add_right_cancel e)
   · intro i j
     have positive : 0 < i.val+j.val+d := by omega
-    have un := (ho.natCast_isUnit positive (pay i j)).ne_zero
+    have un := paidUnit _ positive (pay i j)
     simpa only [Nat.cast_add,add_assoc] using un
   · intro i
     simpa only [Nat.cast_add,add_assoc] using test i
+
+theorem moments_detect (ho:HasOrder p A b) {n d:ℕ} (hd:0<d)
+    (hn:n≤p+1) (pay:∀i j:Fin n,i.val+j.val+d≤p)
+    (a:Fin n→K) (test:∀i:Fin n,(∑j:Fin n,a j/((i.val+j.val+d:ℕ):K))=0) :
+    ∀j,a j=0 :=
+  moments_detect_of_units (fun _ hn hp => (ho.natCast_isUnit hn hp).ne_zero) hd hn pay a test
 
 private theorem coeff_separated_rectangular (ho : HasOrder p A b) {q j : ℕ}
     (hm : 2*q+1 ≤ p) (hd : q+j+1 ≤ p) (a : Fin (q+1) → K)
@@ -133,23 +146,37 @@ theorem coeff_separated (ho:HasOrder p A b) {q:ℕ} (pay:2*q+1≤p)
     (a:Fin (q+1)→K) (h:coeffEval A q a∈zeroSpace A q) : a=0 :=
   coeff_separated_rectangular ho pay (by simpa only [two_mul] using pay) a h
 
+/-- One origin coordinate and the first q paid probes distinguish the
+degree-q clock coefficients from any subspace on which they vanish. -/
+theorem coeff_separated_of_anchored_probes
+    (quad : HasQuadratureOrder p b (nodes A)) {F : Submodule K (ι → K)}
+    {o : ι} {q : ℕ} (momentPay : 2*q ≤ p)
+    (clockAt : ∀ a : Fin (q+1) → K, coeffEval A q a o = a 0)
+    (defectAt : ∀ v ∈ F, v o = 0)
+    (defectProbes : ∀ k : Fin q, F ≤ (probe A b k.val).ker)
+    (a : Fin (q+1) → K) (mem : coeffEval A q a ∈ F) : a = 0 := by
+  have z : a 0 = 0 := (clockAt a).symm.trans (defectAt _ mem)
+  have ev (i : Fin q) :
+      (∑ k : Fin q, a k.succ / ((i.val + k.val + 2 : ℕ) : K)) = 0 := by
+    have e : probe A b i.val (coeffEval A q a) = 0 := defectProbes i mem
+    rw [probe_coeffEval_of_quadrature quad (by have := i.isLt; omega),
+      Fin.sum_univ_succ, z, zero_div, zero_add] at e
+    simpa only [Fin.val_succ, Nat.add_assoc] using e
+  have rest := moments_detect_of_units (fun _ hn hp => (quad.isUnit hn hp).ne_zero)
+    (d := 2) (by decide) (by omega) (fun i j => by have := i.isLt; have := j.isLt; omega)
+    (fun k : Fin q => a k.succ) ev
+  ext i
+  exact Fin.cases z rest i
+
 /-- The explicit origin and paid clock moments separate a degree window
 from a possibly different homogeneous defect grade. -/
 theorem explicit_origin_coeff_separated {s:ℕ} {A:Matrix (Fin (s+1)) (Fin (s+1)) K}
     {b:Fin (s+1)→K} (strict:∀i j,i≤j→A i j=0) (ho:HasOrder p A b)
     {q j:ℕ} (momentPay:2*q≤p) (defectPay:j+q≤p)
-    (a:Fin (q+1)→K) (mem:coeffEval A q a∈zeroSpace A j) : a=0 := by
-  have z : coeffEval A q a 0 = 0 := origin_zeroSpace strict j mem
-  rw [coeffEval_origin strict] at z
-  have ev (i : Fin q) :
-      (∑ k : Fin q, a k.succ / ((i.val + k.val + 2 : ℕ) : K)) = 0 := by
-    have e : probe A b i.val (coeffEval A q a) = 0 := probe_zeroSpace ho (by have := i.isLt; omega) mem
-    rw [probe_coeffEval ho (by have := i.isLt; omega), Fin.sum_univ_succ, z, zero_div, zero_add] at e
-    simpa only [Fin.val_succ, Nat.add_assoc] using e
-  have rest := moments_detect ho (d:=2) (by decide) (by omega)
-    (fun i j => by have := i.isLt; have := j.isLt; omega) (fun k : Fin q => a k.succ) ev
-  ext i
-  exact Fin.cases z rest i
+    (a:Fin (q+1)→K) (mem:coeffEval A q a∈zeroSpace A j) : a=0 :=
+  coeff_separated_of_anchored_probes ho.hasQuadratureOrder momentPay
+    (coeffEval_origin strict q) (fun _ hv => origin_zeroSpace strict j hv)
+    (fun k => probe_zeroSpace ho (by have := k.isLt; omega)) a mem
 
 /-- The explicit origin saves one row of Cauchy moments at an even
 midpoint; all tree and matrix inputs are the native reviewed ones. -/
@@ -159,29 +186,28 @@ theorem explicit_coeff_separated {s:ℕ} {A:Matrix (Fin (s+1)) (Fin (s+1)) K}
     a=0 := by
   exact explicit_origin_coeff_separated (q := q) (j := q) strict ho pay (by omega) a h
 
+/-- A separated family contributes its entire coefficient dimension
+modulo the chosen subspace. -/
+theorem finrank_range_sup_eq_of_separation {q : ℕ}
+    (E : (Fin (q+1) → K) →ₗ[K] (ι → K)) (F : Submodule K (ι → K))
+    (sep : ∀ a, E a ∈ F → a = 0) :
+    finrank K ↥(E.range ⊔ F) = q+1+finrank K F := by
+  have dis : E.range ⊓ F = ⊥ := by
+    apply le_antisymm _ bot_le
+    intro v hv
+    obtain ⟨⟨a,rfl⟩,hf⟩ := Submodule.mem_inf.mp hv
+    rw [sep a hf,map_zero]
+    exact (⊥ : Submodule K (ι → K)).zero_mem
+  have hin : Function.Injective E :=
+    (injective_iff_map_eq_zero _).mpr (fun a hz => sep a (hz ▸ F.zero_mem))
+  have h := Submodule.finrank_sup_add_finrank_inf_eq E.range F
+  rwa [dis,finrank_bot,add_zero,LinearMap.finrank_range_of_inj hin,Module.finrank_fin_fun] at h
+
 theorem treeSpace_rank_eq_of_separation (ho:HasOrder p A b) {q:ℕ} (pay:q+1≤p)
     (sep:∀a,coeffEval A q a∈zeroSpace A q→a=0) :
     finrank K (treeSpace A q)=q+1+finrank K (zeroSpace A q) := by
-  let V := (coeffEval A q).range
-  let F := zeroSpace A q
-  have dis : V⊓F=⊥ := by
-    apply le_antisymm _ bot_le
-    intro v hv
-    obtain ⟨hv,hf⟩:=Submodule.mem_inf.mp hv
-    obtain ⟨a,rfl⟩:=hv
-    rw [sep a hf,map_zero]
-    exact (⊥:Submodule K (ι→K)).zero_mem
-  have hin : Function.Injective (coeffEval A q) := by
-    apply (injective_iff_map_eq_zero _).mpr
-    intro a ha
-    exact sep a (ha ▸ (F.zero_mem))
-  have rV : finrank K V=q+1 := by
-    unfold V
-    rw [LinearMap.finrank_range_of_inj hin,Module.finrank_fin_fun]
-  have z := Submodule.finrank_sup_add_finrank_inf_eq V F
-  rw [dis,finrank_bot,add_zero,rV] at z
   rw [treeSpace_coeff_sup ho pay]
-  exact z
+  exact finrank_range_sup_eq_of_separation _ _ sep
 
 theorem explicit_midpoint_rank_eq {s:ℕ} {A:Matrix (Fin (s+1)) (Fin (s+1)) K}
     {b:Fin (s+1)→K} (strict:∀i j,i≤j→A i j=0) (ho:HasOrder p A b)

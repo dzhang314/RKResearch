@@ -1,0 +1,93 @@
+{
+  "base": "cf951ec01e7e3c6f119caa6ef4c1a2f790673973",
+  "data_sha256": "f2b9f042f670b40a0e3f463412b8bd92c09eaf79ae8c64981c6f522b04f578de",
+  "delta_integer_limbs": [
+    -15284421224613127257867829685457921245184,
+    10807717894435708681931852593322470146048,
+    -8824462291042368068939235495675187691520,
+    6239837126321134546193075516500019773440
+  ],
+  "discriminant_scale_exponent": 42,
+  "dyadic_vector_shifts": 4568,
+  "exact_divisions": 0,
+  "generator_sha256": "f9d5e94fc4c35718771d702d9446c369f55febe62a11a70d1017bffb8d95acee",
+  "input_atom_count": 190,
+  "input_pinned_bytes": 262191,
+  "limb_order": [
+    "1",
+    "a",
+    "b",
+    "a*b"
+  ],
+  "max_prefix_decimal_digits": 23,
+  "norm": 16472509841541893541036834172176228175198939674875387277255590942853209675812406030376888060699356129191457280738044411904,
+  "norm_nonzero": true,
+  "norm_sign": 1,
+  "norm_stock_pilot_sha256": "ad417c83591a11a171265dbfd9ccd52e91947c9e7fed93f4a2d142ec69e3f5be",
+  "order_sha256": "db2dd88b5ade7fdef48d7c38214a6e565ec9d3ad32c442f4793b3b10f7174882",
+  "packed_multiplies": 0,
+  "radical_products": 15350,
+  "register_peaks": {
+    "delta": 146,
+    "horner": 91,
+    "norm": 469,
+    "weighted": 126
+  },
+  "retained_time": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "sample_one": [
+    51641578784194560,
+    -36516110651228160,
+    29815400093810688,
+    -21082671648866304
+  ],
+  "sample_slopes": [
+    0,
+    1
+  ],
+  "sample_zero": [
+    51371726907801600,
+    -36325296559226880,
+    29659547335753728,
+    -20972467106611200
+  ],
+  "scalar_multiplies": 353119,
+  "scope": "Exact two sample coefficient-five reference only. No stock sample equality, no incidence.",
+  "source_pins": {
+    "SDIRK8CleanOpeningArchiveNearZeroQuadraticDoubleClockDiscBridge.lean": "78edb2456145539a8e7be9ed72cfd704fd20a9a09cba5320dd2847e0f26d76c8",
+    "SDIRK8CleanOpeningArchiveNearZeroQuadraticDoubleClockFace.lean": "0ccb94aa856cf534dc56b4b9823ab7ac091077b3fc72e6d4cd5c59ec1fe1dd01",
+    "SDIRK8CleanOpeningArchiveNearZeroQuadraticDoubleClockRescale.lean": "615821c9d2d972a970aefabcfde5dc80c70f230ac896012eca58f8679bbe0299",
+    "SDIRK8CleanOpeningArchiveNearZeroQuadraticDoubleClockSecondCoefficient.lean": "01f06c0d076e3b02c110740c01a3fab10e959ea9b045750683aadf9945956cc3",
+    "SDIRK8CleanOpeningArchiveNearZeroQuadraticDoubleClockSecondSkew.lean": "1c180171ca630fa5a09de547d68f4880bad15c0e7133cb8f3da37dfacf5d318f",
+    "SDIRK8CleanOpeningArchiveNearZeroQuadraticDoubleClockSlotFour.lean": "7ca531486555d43f4978f4874eaa67d41f8e05dcbddce68546c656f637f5549f",
+    "SDIRK8ClockTensorNilpotentCut.lean": "2508506ad72e753a2f7452f626efdfc10767c438ccb8ee1737bb049096c4b300",
+    "SDIRK8ClockTensorShiftedAccumulator.lean": "140d71bdb74103278f503dbd7195e4340366f3c09feb47e07c2935b739a5c920",
+    "SDIRK8ValuationClockP00.lean": "e450c36a068fb4bef968f4335fa045025f123cb6733e93dc1dcaf9b2344dfc6a",
+    "SDIRK8ValuationClockP01.lean": "3d2d34022ebc45d4d842039f1d6b26e2e572d47914127fdedcd25de059ed6f7a",
+    "SDIRK8ValuationClockP02.lean": "d1da8ad9b5dd2d190d3096b262b4e9cfec01f65b7111ea652d09229300eb3f9b",
+    "SDIRK8ValuationClockP03.lean": "9a0d953572b881c2e0ef69f131178bba8d37c8bc4ee462a582c2736d877e2e04",
+    "SDIRK8ValuationClockP04.lean": "fff1fd8ff966fbea821e180704033c2b8ab200120e549435dd896b0c0bf3315a",
+    "SDIRK8ValuationClockP05.lean": "8114d3ec2ba15a318b6708b87fc7bfda882e2c4d373d72a5406079a87ac7fa90",
+    "SDIRK8ValuationClockP06.lean": "797ba4171acded642d1ba1d2243f6a61e4a7c113edde0929b70057bfd22e90aa",
+    "SDIRK8ValuationClockP07.lean": "7accf3df20fbe0838d322425fb9b81f9c93496e2a0e374c6f929e95dca1b4ff9",
+    "SDIRK8ValuationClockP08.lean": "a027e6720d1b5e2e9fc13d30c3ac7df0edc574d23ed1b1d8a725ea43238133fd",
+    "SDIRK8ValuationClockP09.lean": "5d6a9b68b4d05dfa5372b8128a205f7993b7ea5b77463cd12e2be70ec5854a6e",
+    "SDIRK8ValuationClockP10.lean": "b5342c30040822715fea24a6edbed28b12ecffb26739192f9ecbb0639ca15fc0",
+    "SDIRK8ValuationClockP11.lean": "7b4735bce4387d2b41f63761e0d5c761633426f6fcaeee4c2e38c7bf673bb20f",
+    "SDIRK8ValuationClockP12.lean": "416a90e3e8ac4f80f379b7296740282ccc67b225af7f715bff5edfd52090b4c8",
+    "SDIRK8ValuationClockP13.lean": "0d33139973989e168e66cd6dac4fe9ce0e8b6be3e917dda1ec0553625ed66dc3",
+    "SDIRK8ValuationClockP14.lean": "7897ef30fdb63cf2d2d6b8acc70ed611ef81da211b3b71015fcec9f722bd92bf",
+    "SDIRK8ValuationClockP15.lean": "05050ba16a8128b6ef2aba1fa8e92f2e552a7f2bd02ac01dae795405c85bcc93",
+    "SDIRK8ValuationClockP16.lean": "700a1fb652fd113e878c737648aa114307b74a6f4f577bff38ecae8af67f30a3",
+    "SDIRK8ValuationClockP17.lean": "3d421460eeb45f4586a8dc2693aaf1a169b19a80b0c37d3c5a58ca22432da343",
+    "SDIRK8ValuationClockP18.lean": "0ff4106abef02ca7895b17e6b67d7088953d00c3c515e8ae71f637255b3bcea8",
+    "SDIRK8ValuationClockTensor.lean": "65ee6ccfec62e46611834036ce90bf7d4c9a236ed06a073267f94aa898adf1de"
+  },
+  "stock_denominator_exponent": 18
+}

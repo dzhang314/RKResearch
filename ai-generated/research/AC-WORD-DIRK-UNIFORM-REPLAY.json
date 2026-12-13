@@ -1,0 +1,71 @@
+{
+  "base": "21bca12b404c75aa628948e30ff6d875d0b192f6",
+  "verified_patch_sha256": "773d98712e03bf78008f2f1d3295fde57d8a5b0df6aa18704818684438f87965",
+  "scope": "Uniform lower triangular stage floor from denominator-cleared A,C word order over every nontrivial commutative ring",
+  "theorem": "RKResearch.Certified.Graded.HasACWordOrder.dirk_uniform_stages",
+  "typed_guards": [
+    "order 11 gives at least 13 stages over nontrivial commutative rings",
+    "order 5 gives at least 4 stages over fields"
+  ],
+  "source_sha256": {
+    "ai-generated/lean/AuditReviewedNativeACWordDIRKUniform.lean": "e83ff547f68fd529e05453b69b58df5b8f49e22a8ffa8c134132a582c5909c35",
+    "ai-generated/lean/RKCert/ReviewedNative/ACWordColumns.lean": "ae1d916ad97f98ba2ece988cb55a544c5b84cf598129849df358b6e542bc061e",
+    "ai-generated/lean/RKCert/ReviewedNative/ACWordDIRKUniform.lean": "d3b09dd613a5ea9a149da00f35897d45f8eee8ecf503870edb1ffef01b69071c",
+    "ai-generated/lean/RKCert/ReviewedNative/ACWordReflectedMoments.lean": "aa1445f7750a40be83137a9052b8720005e5c5533cf0ed1ac5aefeaf6b3d9acf",
+    "ai-generated/lean/RKCert/ReviewedNative/ACWordReverseFlag.lean": "3b27f21837c107ea016bd53412d63d1da84a56f55309ffb9fe0a07c0b5daa4a6",
+    "ai-generated/lean/RKCert/ReviewedNative/ACWordReverseRank.lean": "5461dadd121795c59ed00db7acf3271326eb42fbde02a23e6f22cc83254d33e3",
+    "ai-generated/lean/RKCert/ReviewedNative/DIRKReverseGrowth.lean": "25d1bd7c58ef44ebf4ee8a0a108447ce25e8adab3be4371f0e4e89d535a423e2",
+    "ai-generated/lean/RKCert/ReviewedNative/EndpointAdjoint.lean": "5e8aebb383c38f37ea7d87422ea47d8003722b7e208a2c3d478e4a0d5be84345"
+  },
+  "replays": {
+    "4.34.1": {
+      "compiler": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+      "receipt_sha256": "3553e430900f96106f0d35fd1d334749ff9cbbdc4c4620da4a442852ed12b9a8",
+      "kernel_log_sha256": {
+        "AuditReviewedNativeACWordDIRKUniform": "ef3623b376060181e960d58997100694887a78bd955f3f4476aa183899a8dbbe",
+        "RKCert.ReviewedNative.ACWordColumns": "40634b55e545e6130113b562d56f87ab44d7678dbf6fe8dc9233abf53b7d15de",
+        "RKCert.ReviewedNative.ACWordDIRKUniform": "e723d1f0e08e73452a68a314dbae70ec5e657830a69d3924bd987d065d35256f",
+        "RKCert.ReviewedNative.ACWordReflectedMoments": "617f58e622129ffc6c840dde7d692f59bee7a2cb76472884adc83af420d4ad1b",
+        "RKCert.ReviewedNative.ACWordReverseFlag": "7e20aa2fa4d33a4ce799249d39b94b3cf226158aaddac48b93241dfae5eacd43",
+        "RKCert.ReviewedNative.ACWordReverseRank": "ed8f026b37352ea0dd937275518db15a0cc740273324b1582391539efc587db6",
+        "RKCert.ReviewedNative.DIRKReverseGrowth": "3e8b7f11faf85e7c4ee304dfd63e8b1c3627bd07a4a55ed594d78f465acfda28",
+        "RKCert.ReviewedNative.EndpointAdjoint": "eb1a2c1e396b87bcd4c6db143504d516708e65957f6465c20db5c101e1762ae2"
+      },
+      "typed_guard_sha256": "51b0bd597b77dfdb1b7475e549eb5f0ebccb14738bf38200e23d3f18673a55ad",
+      "legacy_types_and_axioms_sha256": "cde8cda0def2fee032d1c41a628992af32ac58f147904f24da50a8932d29ab01",
+      "new_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "4.36.0": {
+      "compiler": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+      "receipt_sha256": "b1ff0f09e0426c8e7ad85e5959147bedb49661cf769ac3b4f53686a68faea54b",
+      "kernel_log_sha256": {
+        "AuditReviewedNativeACWordDIRKUniform": "ef3623b376060181e960d58997100694887a78bd955f3f4476aa183899a8dbbe",
+        "RKCert.ReviewedNative.ACWordColumns": "40634b55e545e6130113b562d56f87ab44d7678dbf6fe8dc9233abf53b7d15de",
+        "RKCert.ReviewedNative.ACWordDIRKUniform": "e723d1f0e08e73452a68a314dbae70ec5e657830a69d3924bd987d065d35256f",
+        "RKCert.ReviewedNative.ACWordReflectedMoments": "617f58e622129ffc6c840dde7d692f59bee7a2cb76472884adc83af420d4ad1b",
+        "RKCert.ReviewedNative.ACWordReverseFlag": "7e20aa2fa4d33a4ce799249d39b94b3cf226158aaddac48b93241dfae5eacd43",
+        "RKCert.ReviewedNative.ACWordReverseRank": "ed8f026b37352ea0dd937275518db15a0cc740273324b1582391539efc587db6",
+        "RKCert.ReviewedNative.DIRKReverseGrowth": "3e8b7f11faf85e7c4ee304dfd63e8b1c3627bd07a4a55ed594d78f465acfda28",
+        "RKCert.ReviewedNative.EndpointAdjoint": "eb1a2c1e396b87bcd4c6db143504d516708e65957f6465c20db5c101e1762ae2"
+      },
+      "typed_guard_sha256": "51b0bd597b77dfdb1b7475e549eb5f0ebccb14738bf38200e23d3f18673a55ad",
+      "legacy_types_and_axioms_sha256": "cde8cda0def2fee032d1c41a628992af32ac58f147904f24da50a8932d29ab01",
+      "new_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  },
+  "legacy_types_and_axioms_checked_per_version": 19,
+  "not_checked": [
+    "Lean 4.35",
+    "Lean 4.37.0-rc1",
+    "full package rebuild"
+  ],
+  "dual_receipt_sha256": "9b143906a9553dc50bcfc11eb7c19821ef818b90b8bed5c0ac9195631894ba36"
+}

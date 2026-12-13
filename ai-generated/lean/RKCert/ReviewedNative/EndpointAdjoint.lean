@@ -19,8 +19,9 @@ structure LastActive (b : Fin s → K) (t : Fin s) : Prop where
 
 variable {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K}
 
-theorem exists_lastActive (ho : HasOrder p A b) (hp : 1 ≤ p) :
-    ∃t : Fin s,LastActive b t := by
+/-- Consistency alone supplies a nonzero output weight at a last index. -/
+theorem exists_lastActive_of_quadrature (quad : HasQuadratureOrder p b (nodes A))
+    (hp : 1 ≤ p) : ∃t : Fin s,LastActive b t := by
   classical
   let U : Finset (Fin s) := Finset.univ.filter (fun i=>b i ≠ 0)
   have ne : U.Nonempty := by
@@ -30,14 +31,18 @@ theorem exists_lastActive (ho : HasOrder p A b) (hp : 1 ≤ p) :
       change b i = 0
       by_contra ni
       exact no ⟨i,Finset.mem_filter.mpr ⟨Finset.mem_univ _,ni⟩⟩
-    have h:=ho.bushy_moment 0 hp
-    simp [z,stageMass,dotProduct] at h
+    have h:=quad 0 hp
+    simp [z,dotProduct] at h
   let t:=U.max' ne
   refine ⟨t,⟨(Finset.mem_filter.mp (U.max'_mem ne)).2,?_⟩⟩
   intro i lt
   by_contra ni
   have m : i∈U:=Finset.mem_filter.mpr ⟨Finset.mem_univ _,ni⟩
   exact (not_le_of_gt lt) (U.le_max' i m)
+
+theorem exists_lastActive (ho : HasOrder p A b) (hp : 1 ≤ p) :
+    ∃t : Fin s,LastActive b t :=
+  exists_lastActive_of_quadrature (A:=A) ho.hasQuadratureOrder hp
 
 theorem transpose_tail_zero (ha : ∀ i j,i ≤ j → A i j=0) {t : Fin s}
     {v : Fin s → K} (h : ∀ j : Fin s, t < j → v j = 0) {i : Fin s}

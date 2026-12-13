@@ -127,11 +127,16 @@ each residue-field image, with its own last nonzero weight.
 
 ## The same word conditions suffice at order 11
 
-They imply the [uniform DIRK floor](../lean/RKCert/ReviewedNative/DIRKUniform.lean)
-$s\ge p+\lfloor(p-1)/2\rfloor-3$ for every $p\ge5$. At order
-11 this is 13 stages, and the
-[full-order 13-stage real construction](../lean/RKCert/ReviewedNative/DIRK11RealMinimum.lean)
-also attains the minimum on the linear tests.
+The [Lean theorem for word order](../lean/RKCert/ReviewedNative/ACWordDIRKUniform.lean)
+proves $s\ge p+\lfloor(p-1)/2\rfloor-3$ for every $p\ge5$ over
+any nonzero commutative unital ring. At order 11 this is 13 stages,
+and the [full-order 13-stage real construction](../lean/RKCert/ReviewedNative/DIRK11RealMinimum.lean)
+also attains the minimum on the linear tests. The new theorem shares
+the moment-separation and rank arguments with the
+[full-order version](../lean/RKCert/ReviewedNative/DIRKUniform.lean).
+See the [replay receipt](AC-WORD-DIRK-UNIFORM-REPLAY.json) for the
+exact source and Lean versions checked. The stronger numerical bound
+of 874 at order 256 under word order alone remains a written proof.
 
 For this proof, work over the same residue field and take
 $$

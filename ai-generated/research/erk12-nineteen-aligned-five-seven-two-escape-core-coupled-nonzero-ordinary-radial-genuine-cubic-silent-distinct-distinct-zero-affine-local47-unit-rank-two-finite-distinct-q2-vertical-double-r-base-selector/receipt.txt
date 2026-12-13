@@ -1,0 +1,13 @@
+fixed q2 1e202a2e01 factors ('0e01', '0901', '2d1701')
+scalar Delta p(2) - p'(2) - p2 2d0a2a15
+scalar U0 p(2) - p'(2) - p2 0f2b040d
+scalar V0 p(2) - p'(2) - p2 26251717
+scalar U1 p(2) - p'(2) - p2 0715242c
+scalar V1 p(2) - p'(2) - p2 062d1807
+scalar U2 p(2) - p'(2) - p2 2c011029
+scalar V2 p(2) - p'(2) - p2 001816
+common-double-scale 1e202a2e01 d2-unit 1e202a2e01 d2-drop 01 unpaid-scale 01
+p2-field 0e01 coefficients (('Delta', '04'), ('U0', '0a'), ('V0', '2a'), ('U1', '08'), ('V1', '06'), ('U2', '1f'), ('V2', '1c'))
+p2-field 0901 coefficients (('Delta', '21'), ('U0', '10'), ('V0', '1d'), ('U1', '21'), ('V1', '0e'), ('U2', '12'), ('V2', '0f'))
+p2-field 2d1701 coefficients (('Delta', '092b'), ('U0', '2427'), ('V0', '0d12'), ('U1', '1d2c'), ('V1', '0e0e'), ('U2', '1713'), ('V2', '2c23'))
+all four vertical scales force original z column to vanish at nonbase r

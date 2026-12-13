@@ -1,0 +1,40 @@
+{
+  "toolchain": "Lean 4.36.0 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "lean_sha256": "db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97afa546e20c00",
+  "leanchecker_sha256": "2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "first_party_source_count_including_audit": 63,
+  "source_list_sha256": "d8d28b1d74fa2c67b51962e01cb69a25b61e62fcefd63c2c56d0e3058eb487d1",
+  "shared_core_earlier_stage_receipt_sha256": "fe150d28985d8af5c08558c09fc68691883a91cd14bd170ef6bc7e93245ceb16",
+  "verification": "Reused hash-matched shared core; compiled two existing residue-transfer dependencies and both final adapters. Final audits and separate kernel replays passed.",
+  "warning_free_compilation": {
+    "RKCert.ReviewedNative.ChangeCoefficients": true,
+    "RKCert.ReviewedNative.ERKUniform": true,
+    "RKPaidTwoJumpStageBound": true,
+    "RKPaidTwoJumpPlusOneBound": true
+  },
+  "endpoint_source_sha256": {
+    "RKPaidTwoJumpStageBound": "9e22a6d4016a613ad06fbc993639291c980a5312f28a791ae855b86918c4642e",
+    "RKPaidTwoJumpPlusOneBound": "2a39389526f8e0572faad6edd4d916c8ba01cbb27771c19c6c070eb400a17655"
+  },
+  "endpoint_olean_sha256": {
+    "RKPaidTwoJumpStageBound": "57c3094179f66a9077036767729e251a9868e180b08902d2cf9993bff717cfbb",
+    "RKPaidTwoJumpPlusOneBound": "f62b9d24acfdb626f0872e854506c7d95661fc8d63b3695a3eaffe6889d118e9"
+  },
+  "kernel_replay": {
+    "RKPaidTwoJumpStageBound": {
+      "exit_code": 0,
+      "log_sha256": "8f2ae6ea962421a8236ea439d0a876f4a31f78fd6147307d0dddbd44610ac32e"
+    },
+    "RKPaidTwoJumpPlusOneBound": {
+      "exit_code": 0,
+      "log_sha256": "448eff77de56f6ba52faa66f55f27bbf936feea29666ac76addf01a2947932f4"
+    }
+  },
+  "endpoint_audit_sha256": "12356682b09084ba920229a6eea117eef6ed4b913b904d8f475412a55f74432d"
+}

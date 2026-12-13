@@ -3,8 +3,7 @@ module
 public import RKCert.ReviewedNative.Chronological.ERKTwoJumpConditional
 public import RKPaidGradeFiveSurplus
 
-import Mathlib.RingTheory.Ideal.Maximal
-import Mathlib.RingTheory.Ideal.Quotient.Basic
+import RKCert.ReviewedNative.ERKUniform
 import Lean.Elab.Tactic.Omega
 
 @[expose] public section
@@ -35,15 +34,8 @@ characteristic assumption on that ring. -/
 theorem order_two_mul_sub_six_le_stages_ring {R : Type*} [CommRing R] [Nontrivial R]
     {s p : ℕ} {A : Matrix (Fin s) (Fin s) R} {b : Fin s → R}
     (strict : ∀ i j, i ≤ j → A i j = 0) (ho : HasOrder p A b) (hp : 12 ≤ p) :
-    2*p-6 ≤ s := by
-  obtain ⟨I,hI⟩ := Ideal.exists_maximal (α:=R)
-  let := hI
-  let := Ideal.Quotient.field I
-  let f := Ideal.Quotient.mk I
-  have strict' : ∀ i j, i ≤ j → (A.map f) i j = 0 := by
-    intro i j h
-    change f (A i j) = 0
-    rw [strict i j h, map_zero]
-  exact order_two_mul_sub_six_le_stages_field strict' (ho.map f) hp
+    2*p-6 ≤ s :=
+  ho.strict_lower_triangular_of_all_fields strict
+    (fun _ _ _ _ st ord => order_two_mul_sub_six_le_stages_field st ord hp)
 
 end RKResearch.Certified.Graded.ForwardPaid

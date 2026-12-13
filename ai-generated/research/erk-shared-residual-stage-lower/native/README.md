@@ -1,5 +1,7 @@
 # Lean proof of the explicit Runge–Kutta two-jump bound
 
+**Historical replay.** Check out [the original verification revision](https://github.com/dzhang314/RKResearch/tree/affb3db6951abb4e34123ce178ecbd3a13614dc0/ai-generated/research/erk-shared-residual-stage-lower/native) for the hashes and commands below. For the current shared proof and the additional stage for ordinary order \(p\ge14\), use the [updated source list and ring audit](plus-one/README.md). The original manifests and receipts below are unmodified.
+
 For ordinary rooted order \(p\ge12\), every explicit Runge–Kutta tableau over a **nonzero commutative unital ring** has at least \(2p-6\) stages. The [written proofs](../README.md) include stronger results not yet formalized here: the weighted-order extension, the additional large-order summands, and the extra reverse stage for ordinary order \(p\ge14\).
 
 The canonical modules live under `RKCert.ReviewedNative.Chronological`. The local theorem `RKResearch.Certified.Graded.zeroSpace_two_jump` holds over any field with the stated order and grade budgets. `ERKTwoJumpConditional` contains the single stage-count proof, with an explicit grade-five base hypothesis. `ERKTwoJump` supplies that base over characteristic-zero fields without duplicating the count.

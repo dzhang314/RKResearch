@@ -45,6 +45,43 @@ theorem clock_columns_add_zeroSpace_le {A : Matrix (Fin s) (Fin s) K}
   rintro _ ⟨a, rfl⟩
   exact treeSpace_mono A qj (coeffEval_mem_treeSpace A q a)
 
+/-- A grade-five base and the shared two-jump lemma control every
+forward defect cut for which the degree-six window is paid. -/
+theorem zeroSpace_two_jump_count
+    {A : Matrix (Fin (s+1)) (Fin (s+1)) K} {b : Fin (s+1) → K}
+    (strict : ∀ i j, i ≤ j → A i j = 0) (ho : HasOrder p A b) (hp : 12 ≤ p)
+    (base : 5 ≤ finrank K (zeroSpace A 5))
+    {j : ℕ} (j5 : 5 ≤ j) (growthPay : j+5 ≤ p) :
+    5+2*(j-5) ≤ finrank K (zeroSpace A j) := by
+  have grow (k : ℕ) (hk : 5+k+5 ≤ p) :
+      5+2*k ≤ finrank K (zeroSpace A (5+k)) := by
+    induction k with
+    | zero => simpa using base
+    | succ k ih =>
+      have prev := ih (by omega)
+      have step := zeroSpace_two_jump strict ho (j:=5+k) hp (by omega) (by omega)
+      have eq : 5+k+1 = 5+(k+1) := by omega
+      rw [eq] at step
+      omega
+  have eq : 5+(j-5) = j := by omega
+  have low := grow (j-5) (by rw [eq]; exact growthPay)
+  rw [eq] at low
+  exact low
+
+/-- Add a paid short clock band to the same forward defect count. The
+degree of the clock band need not equal the grade of the cut. -/
+theorem treeSpace_two_jump_count
+    {A : Matrix (Fin (s+1)) (Fin (s+1)) K} {b : Fin (s+1) → K}
+    (strict : ∀ i j, i ≤ j → A i j = 0) (ho : HasOrder p A b) (hp : 12 ≤ p)
+    (base : 5 ≤ finrank K (zeroSpace A 5))
+    {q j : ℕ} (j5 : 5 ≤ j) (qj : q ≤ j) (growthPay : j+5 ≤ p)
+    (momentPay : 2*q ≤ p) (defectPay : j+q ≤ p) :
+    q+1+5+2*(j-5) ≤ finrank K (treeSpace A j) := by
+  have f := zeroSpace_two_jump_count strict ho hp base j5 growthPay
+  have c := clock_columns_add_zeroSpace_le qj
+    (explicit_coeff_rectangular strict ho momentPay defectPay)
+  omega
+
 /-- A paid grade-five base plus the shared chronological chain gives
 the ordinary asymmetrical linear floor over any field. -/
 theorem order_two_mul_sub_six_le_stages_of_base
@@ -57,21 +94,8 @@ theorem order_two_mul_sub_six_le_stages_of_base
     have h := RKResearch.Certified.explicit_order_le_stages strict ho
     omega
   | succ n =>
-    have grow (k : ℕ) (hk : k ≤ p-10) :
-        5+2*k ≤ finrank K (zeroSpace A (5+k)) := by
-      induction k with
-      | zero => simpa using base
-      | succ k ih =>
-        have prev := ih (by omega)
-        have step := zeroSpace_two_jump strict ho (j:=5+k) hp (by omega) (by omega)
-        have eq : 5+k+1 = 5+(k+1) := by omega
-        rw [eq] at step
-        omega
-    have f := grow (p-10) le_rfl
-    have id : 5+(p-10) = p-5 := by omega
-    rw [id] at f
-    have split := clock_columns_add_zeroSpace_le (q:=5) (j:=p-5)
-      (by omega) (explicit_coeff_rectangular strict ho (q:=5) (j:=p-5) (by omega) (by omega))
+    have front := treeSpace_two_jump_count strict ho hp base (q:=5) (j:=p-5)
+      (by omega) (by omega) (by omega) (by omega) (by omega)
     have back := Reverse.backward_count strict ho (p-5) 3 (by omega)
     omega
 

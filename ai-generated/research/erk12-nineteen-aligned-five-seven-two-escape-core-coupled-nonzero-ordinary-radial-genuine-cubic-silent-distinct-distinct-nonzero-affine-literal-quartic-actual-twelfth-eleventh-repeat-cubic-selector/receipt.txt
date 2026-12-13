@@ -1,0 +1,6 @@
+2601 cubic ['23', '2b', '14', '22'] degree 3 gcd ['01'] EMPTY true X12=X11
+16240a251b0f1a01 cubic ['2a362014302b3a', '213c0136110e38', '091c333c0d3b02', '102a0a08203639'] degree 3 gcd ['01'] EMPTY true X12=X11
+16060f301b323a0a2d3801 cubic ['12230a0307000814010f', '253b0838191d0a131605', '361c0404062731082602', '143510261003210e3006'] degree 3 gcd ['01'] EMPTY true X12=X11
+0e1f063b240c13053b10382233142c242101 cubic ['0407201205071d322b2035163b11113a07', '1e15062a230c252a0e1706262412321c1c', '1e0509391e0b1a281c35281d0b11300e26', '142624382f1e1c3809033233382e061a2a'] degree 3 gcd ['01'] EMPTY true X12=X11
+geometric scales true X12=X11 excluded/open on paid four fields: 35 0
+3c01 untouched; no assertion about distinct or outside-ingress clocks

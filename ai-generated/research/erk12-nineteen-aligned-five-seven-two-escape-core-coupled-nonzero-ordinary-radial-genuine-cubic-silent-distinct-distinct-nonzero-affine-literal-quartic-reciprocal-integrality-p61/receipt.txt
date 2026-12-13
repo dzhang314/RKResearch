@@ -1,0 +1,4 @@
+p61 quartic place t=7 simple derivative 46; A 42; reciprocal h2/s 14
+old safe Z norm 2, square determinant 13, k/u 51/16
+true B10 degree 2 leader 2, monic (1,21,1), discriminant nonsquare 10
+undivided original square remainder (8,38); no common geometric root

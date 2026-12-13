@@ -1,0 +1,48 @@
+T=5 admitted nonvertical Delta 1d0e04 cleared inverse cubic wires (('0710291502070a', '09161f2719052e', '0e0a0a2d232c2d', '00231622071e13'), ('1921231912142d', '2d22250d2c1714', '1414042e070622', '0f23272a0a1410'))
+raw padded b resultant degree 36 wire 1a0c221902181e1e1b212a1919070b2123221c24292b032a152e0e0e2b260e290f0f031e2d
+paid projected r support degree 17 wire 031d111228211f2c05030a211221272a1901
+r factor 1 1 0401
+normalized low reads k,j,p ('0f17', '0f28', '2d01')
+inverse quartic degrees 3 3 wires 120f2e2d 2226161b
+common pencil fiber before and after alpha guard 1901 01
+EMPTY selected q2 orbit by exact unit inverse-pencil equations
+r factor 1 1 0b01
+normalized low reads k,j,p ('1923', '1513', '2d01')
+inverse quartic degrees 3 3 wires 1516100c 092b0010
+common pencil fiber before and after alpha guard 2201 2201
+exact inverse constant and reflected guards ('13', '14', '2e') surviving modulus 2201
+oriented reverse remainder A,B 10 12 norm 23 permitted norm gcd 01 simultaneous group 01
+EMPTY selected q2 orbit by exact reverse compatibility
+r factor 1 1 1d01
+normalized low reads k,j,p ('0704', '1905', '1c25')
+inverse quartic degrees 3 3 wires 13241526 010a100e
+common pencil fiber before and after alpha guard 1701 01
+EMPTY selected q2 orbit by exact unit inverse-pencil equations
+r factor 1 1 2301
+normalized low reads k,j,p ('061f', '1e0b', '212b')
+inverse quartic degrees 3 3 wires 1b202625 0e111017
+common pencil fiber before and after alpha guard 1a01 1a01
+exact inverse constant and reflected guards ('23', '2e', '08') surviving modulus 1a01
+oriented reverse remainder A,B 09 02 norm 29 permitted norm gcd 01 simultaneous group 01
+EMPTY selected q2 orbit by exact reverse compatibility
+r factor 2 1 230f01
+normalized low reads k,j,p ('28260608', '0b2e071b', '170e1f2d')
+inverse quartic degrees 3 3 wires 2728142308082102 060b171c0f0a0e0e
+common pencil fiber before and after alpha guard 07240100 07240100
+exact inverse constant and reflected guards ('0f0c', '1709', '1f2d') surviving modulus 07240100
+oriented reverse remainder A,B 1c20 2a0c norm 182a permitted norm gcd 0100 simultaneous group 0100
+EMPTY selected q2 orbit by exact reverse compatibility
+r factor 3 1 18071801
+normalized low reads k,j,p ('0c06240a1a0f', '10072e0d2e1b', '182d05040706')
+inverse quartic degrees 3 3 wires 0b1a130e1729112c261e180d 1d100828190103281b131f20
+common pencil fiber before and after alpha guard 0d200c010000 010000
+EMPTY selected q2 orbit by exact unit inverse-pencil equations
+r factor 8 1 07111719011c0f0101
+normalized low reads k,j,p ('0727220d161e2e0d041c161911241b19', '27150c10130f0e2d032c052604122d07', '111210091b2e0803051f2627171b130d')
+inverse quartic degrees 3 3 wires 081c07181e172211120a020c1e2c040e192a150417261a0411221320281c0c08 030b252d071d16212d0d1f020b1e29022107150e0809211b04202e180d202517
+common pencil fiber before and after alpha guard 2a1b110d10061e230100000000000000 2a1b110d10061e230100000000000000
+exact inverse constant and reflected guards ('01102c1f12200d28', '0a0f1e28120b2629', '28022b0c072d1f03') surviving modulus 2a1b110d10061e230100000000000000
+oriented reverse remainder A,B 1106101f2d04180a 05001825141f2c10 norm 151b142b2d260e1c permitted norm gcd 0100000000000000 simultaneous group 0100000000000000
+EMPTY selected q2 orbit by exact reverse compatibility
+geometric r branch degrees/status ((1, 'EMPTY'), (1, 'EMPTY'), (1, 'EMPTY'), (1, 'EMPTY'), (2, 'EMPTY'), (3, 'EMPTY'), (8, 'EMPTY'))
+EMPTY T=5 Delta-unit finite-distinct branch by exact original inverse/reverse

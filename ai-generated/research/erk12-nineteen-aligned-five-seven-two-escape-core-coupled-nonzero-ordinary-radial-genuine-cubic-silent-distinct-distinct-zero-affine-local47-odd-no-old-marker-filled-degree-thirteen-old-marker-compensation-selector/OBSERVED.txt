@@ -1,0 +1,3 @@
+fixed degree-thirteen older marker reads ((18, 26, 39, 28, 20, 20, 5, 21, 13, 9, 1, 43, 22), (7, 27, 1, 35, 6, 22, 29, 32, 34, 15, 25, 38, 18)) ((8, 11, 23, 2, 33, 41, 28, 15, 26, 23, 39, 20, 37), (27, 12, 43, 33, 29, 45, 23, 37, 16, 4, 6, 31, 25))
+original old-marker 2x2 determinant (35, 40, 33, 24, 21, 10, 20, 0, 7, 23, 43, 44, 21)
+EXCLUDED fixed shallow filled support under paid pole and donor guards

@@ -1,0 +1,7 @@
+Only one fixed degree-thirteen field over F47, using the canonical old coefficient prefix.
+No inversion of ell-plus, no tenth or later clock solve, no scan.
+Stop OPEN on a failed value guard.
+Check g times the old midpoint factor reconstructs normalized P, and the old factors do not share the fixed g.
+The independent coefficient expansion must match both original monic quotient remainders.
+Print the two affine coefficient vectors and their determinant.
+Zero determinant is OPEN. Nonzero excludes the fixed shallow filled support only under the paid pole/donor hypotheses.

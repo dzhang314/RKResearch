@@ -1,0 +1,3 @@
+p, r, h, h*G(r), h*JG(r): 1361 228 437 1133 627
+other roots: [425, 610, 752, 937, 1134]   JG/G: [20, 777, 361, 417, 1274]   determinant: 486
+Two binary cubics: [400, 67, 1126, 1341] [229, 863, 821, 1300] resultant: 651 mod 1361

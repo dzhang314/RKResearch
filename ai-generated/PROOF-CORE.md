@@ -78,3 +78,9 @@ The heterogeneous nonsingular DIRK proofs and the strict SDIRK proofs now call t
 The [Lean DIRK grade step](lean/RKCert/ReviewedNative/Chronological/DIRKWindowStep.lean) uses the shared weak matrix bound on the full rooted-tree defect spaces. Paid clock tests separate the polynomial columns from the old defect space, and normalization and row restriction keep both multiplication and primitive residuals in the same space. The weak width threshold then forces the new space to grow. The strict and weak arguments use the same matrix identities; only the final triangular rank tests differ.
 
 The [dual-version replay](research/DIRK-GRADE-STEP-REPLAY.json) covers the new field-valued step, the tracked and projected stage certificates, and the existing parity clients. It does not yet certify the final DIRK layer sum or the 871-stage inequality.
+
+### The ordinary DIRK layer count is now native
+
+The [Lean stage-count theorem](lean/RKCert/ReviewedNative/DIRKWindowStageBound.lean) combines the paid weak grade step with the existing reverse rank theorem. It stops the forward count at grade \(p-15\). A nonzero quadratic stage defect gives one extra dimension before counting starts; if the quadratic defect vanishes, the first row is zero and the shifted moment test instead gives one extra independent clock column. The two cases give the same lower bound. Reducing the tableau to a residue field transfers the final inequality to every nonzero commutative unital ring; no nonzero defect is assumed to survive this reduction.
+
+The [typed audit](lean/DIRKWindowStageBoundAudit.lean) gives 40, 41, 44 and 871 stages at orders 29, 30, 31 and 256. The [replay receipt](research/DIRK-WINDOW-STAGE-REPLAY.json) records the exact sources and kernel replays on Lean 4.34.1 and 4.36.0.

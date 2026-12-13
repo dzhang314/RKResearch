@@ -1,0 +1,61 @@
+{
+  "status": "proved_field_and_nonzero_commutative_rings_dual_focused",
+  "source_base": "6f577e3abe2e0503083d2a7e0a2f22a7124460f5",
+  "source_hashes_sha256": {
+    "ai-generated/lean/RKCert/ReviewedNative/DIRKWindowArithmetic.lean": "db117b8c5feed471814f5c774c8fccab80f35babc1a126d5817e927fe39ef612",
+    "ai-generated/lean/RKCert/ReviewedNative/DIRKWindowStageBound.lean": "86a908b94bab4aa5ed2153460d9dba73dcd4fc690441ff5d9a768edf827242ed",
+    "ai-generated/lean/DIRKWindowStageBoundAudit.lean": "9d39e8bb4f01bdf4431bacacba49746f35917cfcdef84cd7f64711e77e3c3b26"
+  },
+  "native_endpoints": {
+    "field": "RKResearch.HasOrder.dirk_window_weight_add_sixteen_field",
+    "ring": "RKResearch.HasOrder.dirk_window_weight_add_sixteen_ring",
+    "minimum_order": 29,
+    "checked_typed_instance_counts": {
+      "29": 40,
+      "30": 41,
+      "31": 44,
+      "256": 871
+    }
+  },
+  "grade_integration_manifest_sha256": "d3e45c261e9826b4bbcb2295b452a2af7a31bba459a416f568369117a4471725",
+  "unchanged_dependencies_rebuilt": [
+    "DIRKReverseGrowth",
+    "DIRKUniform"
+  ],
+  "version_checks": {
+    "4.36.0": {
+      "compiler": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+      "reuse_registry_sha256": "5d5143d515cbf9373f2c1cd6e6b9a35cf0dcac3b404baf1cf6f2ca9d2ab0a138",
+      "reused_first_party_oleans": 41,
+      "oleans": {
+        "RKCert/ReviewedNative/DIRKWindowArithmetic.lean": "67c18011bf37bbeede31086302671a1b98d7ba478aefb0695e270d0337edc4f7",
+        "RKCert/ReviewedNative/DIRKWindowStageBound.lean": "d09064bad4d695254ccec9a44a944c0761506a0141af4b00ec8d8cc9f6e3250b",
+        "DIRKWindowStageBoundAudit.lean": "252cf7395596c21da7c1253e1e2fb29446e2f753fac804ed037355e765d38c74"
+      },
+      "audit_log_sha256": "9e6b93929d3de0a9beeacc2b96cf995b7f7fad5a05e1273347a009a844e8f725",
+      "kernel_exit_0_log_hashes": {
+        "DIRKWindowArithmetic.kernel.log": "fbd2ad24e5a2e29d297de5081caaec5e0016ed3cd651b29d563d6477dab9ddc7",
+        "DIRKWindowStageBound.kernel.log": "177fa494e8b8d2884a9bd976087add89d9d0d44c5bec3335bad99f5d768fbdcf",
+        "DIRKWindowStageBoundAudit.kernel.log": "e579e3451c49da967749eb3f5f31508c0c34ec899ef89bf2a78702bcc81ea60b"
+      }
+    },
+    "4.34.1": {
+      "compiler": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+      "reuse_registry_sha256": "d0aaf8439792f058f46409f3e45a0f448111df1b1320365bd9a6c6c9a39da6b2",
+      "reused_first_party_oleans": 41,
+      "oleans": {
+        "RKCert/ReviewedNative/DIRKWindowArithmetic.lean": "a10b61f8879d430b877871078115b9b5366ee926edc7d9d4e40746332228de01",
+        "RKCert/ReviewedNative/DIRKWindowStageBound.lean": "d122d945c6ce7f43de1cd716b72905fb3ec16c2579a2666998c51cca01b13a75",
+        "DIRKWindowStageBoundAudit.lean": "da3e34288fc95e1552337f811ec80befc502ad831c57eb36391aede9d1ddcefc"
+      },
+      "audit_log_sha256": "9e6b93929d3de0a9beeacc2b96cf995b7f7fad5a05e1273347a009a844e8f725",
+      "kernel_exit_0_log_hashes": {
+        "DIRKWindowArithmetic.kernel.log": "fbd2ad24e5a2e29d297de5081caaec5e0016ed3cd651b29d563d6477dab9ddc7",
+        "DIRKWindowStageBound.kernel.log": "177fa494e8b8d2884a9bd976087add89d9d0d44c5bec3335bad99f5d768fbdcf",
+        "DIRKWindowStageBoundAudit.kernel.log": "e579e3451c49da967749eb3f5f31508c0c34ec899ef89bf2a78702bcc81ea60b"
+      }
+    }
+  },
+  "stronger_874_written_bound_not_part_of_this_replay": true,
+  "previous_written_and_source_receipts_unchanged": true
+}

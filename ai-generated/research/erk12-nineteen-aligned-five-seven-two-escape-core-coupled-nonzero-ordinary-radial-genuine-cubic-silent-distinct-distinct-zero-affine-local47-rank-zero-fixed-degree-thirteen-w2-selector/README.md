@@ -1,0 +1,26 @@
+# One held W₂ test on the paid fixed B3/B4 centre
+
+**Scope.** Use exactly the independently observed [degree-thirteen ingress receipt](../erk12-nineteen-aligned-five-seven-two-escape-core-coupled-nonzero-ordinary-radial-genuine-cubic-silent-distinct-distinct-zero-affine-local47-rank-zero-fixed-degree-thirteen-transverse-pilot/receipt.txt), its one pinned \((\bar t,\bar r)\), and the selected pair \(B_3,B_4\). The receipt gives all twelve canonical matrix entries zero in residue, full evaluated \(r^{36}\)-leader, zero \(F_t,F_r\) in residue, and the unit \(B_3,B_4\) Jacobian determinant with ascending coordinates \((17,27,25,33,30,34,39,14,37,25,44,6,40)\). The small-row depth index is \(d=3\). This implements one first-digit calculation in \((\mathbb Z/47^2)[T]/\widetilde h\), conditional on those paid inputs. It investigates only the **both-new-poles** hypothesis at this one affine rank-zero point (and its conjugates). No execution or centre outcome is supplied here. Unrestricted real ERK12 is still **19–20**.
+
+## Exact physical implication, separate from the first-digit arithmetic
+
+Use the [transverse lemma](../erk12-nineteen-aligned-five-seven-two-escape-core-coupled-nonzero-ordinary-radial-genuine-cubic-silent-distinct-distinct-zero-affine-local47-rank-zero-simple-fibre-transverse-ingress/README.md) with the genuine first-column reads \(B_3,B_4\), and the [unramified centre proof](../erk12-nineteen-aligned-five-seven-two-escape-core-coupled-nonzero-ordinary-radial-genuine-cubic-silent-distinct-distinct-zero-affine-local47-rank-zero-fixed-degree-thirteen-w2-centre-continuation/README.md). The exact auxiliary centre \(c_0\) solves \(B_3=B_4=0\); this is not imposed on the actual tableau. At a true both-poles point \(c=(t,r)\) reducing to the fixed pair, write \(A=M_{1,1}\) in the original primitive integer matrix, and \(e=v(B_1/A)>0\). Unit two-coordinate divided differences give
+\[
+ \min\{v(t-t_0),v(r-r_0)\}
+     =\min\{v(B_3(c)),v(B_4(c))\}=v(A(c))+3e.
+\]
+It follows that \(A(c_0)\ne0\) and \(v(A(c))=v(A(c_0))\ge1\), the last inequality using **integer valuations at the unramified auxiliary centre** and its zero residue. This does not assume that the actual coefficients are unramified. All \(B_j(c_0)\) have strictly larger valuation than \(A(c_0)\), since both their actual values and their displacement corrections are deeper. Also \(F(c)=0\) exactly. The polynomial divided difference of \(F\) has integral coefficients, so \(v(F(c_0))\ge v(A(c))+3e>1\), even without its two zero reduced derivatives. A nonzero first digit \(F(c_0)/47\) or \(B_j(c_0)/47\) therefore suffices to exclude the scoped branch. All these necessary conditions apply in extending residue fields and ramified actual places.
+
+A nonzero first digit of \(A(c_0)\) proves only its exact nonzero value and valuation one. A zero first digit proves only membership in \(47^2\mathcal O_0\), not the exact equality \(A=0\). Absence of a unit \(F\) or \(B_j\) digit gives **OPEN**, even when all computed digits are zero. Nothing from one pair applies to other \(r\)-values in the same scale fibre.
+
+## Bounded calculation
+
+Verify the exact ingress payload and its observed receipt. Reconstruct the [same canonical exact prefix](../erk12-nineteen-aligned-five-seven-two-escape-core-coupled-nonzero-ordinary-radial-genuine-cubic-silent-distinct-distinct-zero-affine-exact-resultant-degree/replay.py) once; no maximal minors, resultants, other scale, or other pole test. Normalize all twelve \(M\) entries with the literal common integer normalization, then retain the data modulo \(47^2\). The previous residue coefficients alone do not determine these new digits. One fixed pair \((T,\widetilde r(T))\) in \(W_2\) uses the monic coefficient lift of the irreducible \(h\); the arithmetic divides by 47 only coefficientwise in zero-residue values. Recheck canonical \(F,A,B_1,\ldots,B_4\) vanish at the pinned residue, evaluated \(r^{36}\) leader and filled guard, both zero \(F\) partials, and the exact selected Jacobian. Invert that determinant only in the degree-thirteen residue **field**, never the nilpotent \(47\) in \(W_2\).
+
+Take exactly one Newton correction from the true digits of \(B_3,B_4\). Verify both chosen rows vanish modulo \(47^2\) at the corrected coordinate. Check the actual first digits of \(F,A,B_1,\ldots,B_4\) by two methods: direct corrected evaluation and the first-order polynomial Taylor formula. For \(F\), both residue partials vanish, so its resulting first digit must also equal the base-point first digit. Nonzero digit tests are invariant under all thirteen conjugate embeddings. No further digit lift, factorization, or fallback is permitted. Any failed invariant, resource stop or truncated receipt is not evidence.
+
+The hard caps are 145 seconds for the pinned prefix and its common integer normalization, 12 seconds for the single \(W_2\) calculation, 3 GiB address space, and 64 KiB regular file size, with the outer timeout as the backstop for native calls. The one optional argument selects only the same pinned canonical research parent. No capsule export or filesystem write by the driver. Run only after independent review:
+
+    sha256sum -c SHA256SUMS
+    sha256sum -c JOIN_INPUTS.sha256
+    timeout --signal=TERM --kill-after=2s 162s python -B replay.py

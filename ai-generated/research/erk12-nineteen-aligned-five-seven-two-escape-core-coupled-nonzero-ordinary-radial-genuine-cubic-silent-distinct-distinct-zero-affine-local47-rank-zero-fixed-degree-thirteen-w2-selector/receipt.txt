@@ -1,0 +1,5 @@
+fixed degree-13 actual B3/B4 and determinant (17, 27, 25, 33, 30, 34, 39, 14, 37, 25, 44, 6, 40)
+common W2 Newton correction dt,dr (28, 41, 10, 8, 9, 5, 12, 40, 20, 34, 42, 5, 7) (13, 45, 3, 10, 27, 13, 30, 34, 44, 3, 40, 17, 1)
+centre F,A,B1,B2,B3,B4 first digits (('F', ()), ('A', ()), ('B1', ()), ('B2', ()), ('B3', ()), ('B4', ()))
+OPEN both-new-poles: no F or first-column centre obstruction at this digit
+centre A is divisible by 47^2; no exact A=0 claim

@@ -1,0 +1,3 @@
+3c01 raw reduced degree 3 chosen lambda 0 transformed monic degree 4
+3c01 reduced trace degree 2 projective ranks {'finite': [12, 12, 1]} EMPTY paid only
+No inference on other residue factors or on a characteristic-zero U leader drop

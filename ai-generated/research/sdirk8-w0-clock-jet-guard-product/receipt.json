@@ -1,0 +1,53 @@
+{
+  "caps": {
+    "data_bytes": 24576,
+    "exact_divisions": 0,
+    "input_file_bytes": 65536,
+    "memory_mib": 256,
+    "packed_bits": 38640,
+    "packed_products": 271,
+    "scalar_bits": 920,
+    "scalar_products": 3742,
+    "total_input_bytes": 196608,
+    "total_output_bytes": 32768,
+    "wall_seconds": 10
+  },
+  "data_sha256": "89a779a2bb6a71392cfec2a31ba33acc706d4c64d2b5a3db91106130bac9aa11",
+  "generator_sha256": "99a3238c8893a360b30c9f50f02095eff1fb09820a0f90dd27aee5e12734b573",
+  "guarded_shifted_residue_checks": 4,
+  "input_width": 21,
+  "issue_commit": "c66decdb68a5c5e6ef3d935e1d075b04bd4c045d",
+  "observed": {
+    "exact_divisions": 0,
+    "packed_bits": 38614,
+    "packed_products": 271,
+    "scalar_bits": 895,
+    "scalar_products": 3742
+  },
+  "order_sha256": "91472c95401f7c945cff1eb58061004b0439d68343928ea3e2be6ab6980cc257",
+  "q0_rational_lift_checks": 84,
+  "radix_bits": 920,
+  "retained_unshifted_width": 20,
+  "scope": "Pure literal G20, certifiable only after X. No unshifted degree 20, new Gamma or terminal value.",
+  "selector": "w0-clock-jet-guard-product",
+  "shifted_modulus_power": 21,
+  "source_pins": {
+    "ai-generated/lean/RKCert/ReviewedNative/IntegerPackedExprEquality.lean": "6e535e8654cdabea58bce606862db5b9eb944a9d2fcf93b5a6f99393d52212ed",
+    "ai-generated/lean/RKCert/ReviewedNative/IntegerPackedExprLowPrefix.lean": "ef2bac7337cbe7ca55a096aecf7eef633fda693180a4aaf15a2e39e48d143730",
+    "ai-generated/lean/RKCert/ReviewedNative/IntegerPolyPacking.lean": "be5b6b5b11ceed0cadff4f6506e52704644f07d27be848d382577e5a010b3227",
+    "ai-generated/lean/RKCert/ReviewedNative/IntegerPolyRootReplay.lean": "d7a42435ce2da4685b0a57fb85fb6dc776922be63f57536478fd7353e0a16387",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticStrippedCentreData.lean": "f592b96f574b2e158a346fdb78a76d256e2d8fd2e3db453761d3d901533c19c2",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticTimeCarry.lean": "a50037d4e997cef3768a8462764df1d4faf8c6f56631071cc480419ce9944649",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0ClockJetGuardProductRead.lean": "509a3f192b9448dd765ebf73464831b51a01a1ee786250471e66360b29efdfd7",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0ClockJetSyzygy.lean": "7515f6397d8bb16f6f3fb98e6f9c0495d79e42a80cf1da24d25d39c36516d04d",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0I3IncidenceOpeningQuotient.lean": "a2e0c5fe3bfdf4b04a0f78be10d624575cf95bd039fe021766a6090dcf6280aa",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R0CommonTargetRead.lean": "74e4d3b5f78a2947f76d6a78d1cbb4a4b1a80ad5beab955c0205514270c74143",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R0DenominatorPalette.lean": "0774dc0de1ae5e2ba33636d6b2437fc255c51ef51d605e0d0693c9902cb9e8ac",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R12HCrossOne.lean": "dc43fb2222ea8d476545eab6d012089a078f4a4864e67b4b7028a015ad72bb63",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R2FactorBankChecked.lean": "40f7f0fa47adb3bbd0da3212599294fd28efe19f57590fc12a56693311725ec3",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R2FactorBankData.lean": "d615c91ff740a699976b5a3d683df01ae07995effc61aa0b62981a05d0c1d662",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R2FactorTapes.lean": "41a3c9895ed627aa8dad7125260a3c3188a528f93812467708a80ab34d63415c",
+    "ai-generated/research/sdirk8-w0-r2-factor-bank/ORDER.sha256": "77c290569fcb78feadfb8790288380bf8442b8d7a5f2c9c8f7b3466f4f67ddcf",
+    "ai-generated/research/sdirk8-w0-r2-factor-bank/receipt.json": "a1e7fce610a92f8b5fa3742c7a08192f4e6ebbeb7c616ff6cf7e78db125afb7c"
+  }
+}

@@ -1,0 +1,11 @@
+# Optional bounded gcd check for the late-only zero scaled square
+
+This separately held selector is not needed for the [source degree-seven/twelve support derivation](../erk12-nineteen-aligned-five-seven-two-escape-core-coupled-nonzero-ordinary-radial-genuine-cubic-silent-distinct-distinct-zero-affine-local47-odd-late-only-marker-zero-scaled-square-projection/README.md). It proposes one exact calculation over the single polynomial ring `F_47[t]` for each of the two occupied-marker orientations. It was **not executed** when sealed. No extension-field context, dense physical rank (F,M) construction, search over other primes, or characteristic-zero lift is included.
+
+For each orientation form the two coefficient columns at the other quadratic and their degree-at-most-five determinant contribution, the exact degree-seven complement polynomial, and the original late-product polynomial of degree at most twelve. Check the alternative uncut secant expansion by multiplying back the exact unit (d_0). Take one monic gcd of degrees at most (7,12), then factor the gcd (degree at most seven) over `F_47`. Reconstruct every gcd from its factorization. All guard tests are direct remainders in the same univariate ring: the five denominators individually (degrees at most five), the two quadratic-collision coefficient equations (degrees at most six), and the simultaneous affine (D=0) conditions (degrees at most ten). There are at most seven distinct nonconstant factors per orientation. Individual uncut secant products have degree at most fifteen, and their sum after the checked cancellation has degree at most fourteen. Static cap: ten seconds.
+
+Only the proved unit failures, forbidden harmonic marker collisions, and already impossible zero affine (D) are removed. The selector classifies linear and even-degree factors separately since the former would give a rational affine pair, and the latter cannot have a root in the actual odd-degree field. It never requires a unit (K), and it does not infer anything lifts or counts as a physical solution from a remaining residue factor. Neither the opposite scaled-square branch nor the unrestricted ERK12 bound changes.
+
+    sha256sum -c SHA256SUMS
+    sha256sum -c JOIN_INPUTS.sha256
+    python -B replay.py

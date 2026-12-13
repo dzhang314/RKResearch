@@ -1,0 +1,2 @@
+orientation 0 G/E/gcd degrees 7 12 0
+orientation 1 G/E/gcd degrees 7 12 0

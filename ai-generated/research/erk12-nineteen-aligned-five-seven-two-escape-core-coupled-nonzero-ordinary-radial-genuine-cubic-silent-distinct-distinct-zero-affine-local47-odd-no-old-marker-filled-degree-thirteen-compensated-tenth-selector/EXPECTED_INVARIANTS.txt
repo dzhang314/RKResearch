@@ -1,0 +1,6 @@
+Unexecuted. Use only the proven ell-plus-pole normalization in the already verified degree-13 residue field.
+The original selector prefix ends strictly before its ell-plus denominator division.
+Verify u-bar=0 and exact compensated B10 and unscaled G10 identities. Evaluate both true quadratic leader coefficients first.
+Both nonunits lead to an open pole notice; otherwise take the full original residue gcd with the third undivided head.
+Only constant or sole irreducible quadratic gcd excludes in the scoped odd extension. Any other result remains necessary or open.
+One 12-second cap; no unscaled retry, canonical F rerun, new field, or fallback.

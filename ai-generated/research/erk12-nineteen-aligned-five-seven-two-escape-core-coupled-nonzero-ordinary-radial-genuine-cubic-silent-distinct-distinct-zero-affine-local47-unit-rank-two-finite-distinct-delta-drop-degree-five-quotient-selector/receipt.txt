@@ -1,0 +1,6 @@
+one fixed TRI T block degree 5 12150c121401 restricted known scales 01 remaining 12150c121401
+holdout T=5 G' at r=1/19 (28, 34) N_off 18 fast arithmetic {'E_mul': 135, 'T_mul': 818, 'oracle_mul': 0} literal coefficient oracle multiplications 2553
+Delta branch (quadratic,linear,nonzero constant,identically zero) ((5, '12150c121401'), (0, '01'), (0, '01'), (0, '01'))
+fixed block quadratic modulus 12150c121401 necessary support 01 fast arithmetic {'E_mul': 135, 'T_mul': 818, 'oracle_mul': 0} literal coefficient oracle multiplications 2553
+fixed block final necessary Delta-drop scale support 01 degree 0 other TRI/DELTA/H13 blocks not evaluated
+EMPTY restricted degree-five block by genuine divided projection

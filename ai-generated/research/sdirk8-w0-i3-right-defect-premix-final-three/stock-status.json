@@ -1,0 +1,110 @@
+[
+  {
+    "module": "SDIRK8CleanOpeningArchiveNearZeroQuadraticW0I3RightDefectPremixFinalTailData",
+    "pass": true,
+    "records": [
+      {
+        "pass_number": 1,
+        "rc": 0,
+        "peakRSSKiB": 1713452,
+        "stop": ""
+      },
+      {
+        "pass_number": 2,
+        "rc": 0,
+        "peakRSSKiB": 1728972,
+        "stop": ""
+      }
+    ]
+  },
+  {
+    "module": "SDIRK8CleanOpeningArchiveNearZeroQuadraticW0I3RightDefectPremixFinalZeroChecked",
+    "pass": true,
+    "records": [
+      {
+        "pass_number": 1,
+        "rc": 0,
+        "peakRSSKiB": 1741996,
+        "stop": ""
+      },
+      {
+        "pass_number": 2,
+        "rc": 0,
+        "peakRSSKiB": 1744028,
+        "stop": ""
+      }
+    ]
+  },
+  {
+    "module": "SDIRK8CleanOpeningArchiveNearZeroQuadraticW0I3RightDefectPremixFinalTwoChecked",
+    "pass": true,
+    "records": [
+      {
+        "pass_number": 1,
+        "rc": 0,
+        "peakRSSKiB": 1744028,
+        "stop": ""
+      },
+      {
+        "pass_number": 2,
+        "rc": 0,
+        "peakRSSKiB": 1741992,
+        "stop": ""
+      }
+    ]
+  },
+  {
+    "module": "SDIRK8CleanOpeningArchiveNearZeroQuadraticW0I3RightDefectPremixFinalThreeChecked",
+    "pass": true,
+    "records": [
+      {
+        "pass_number": 1,
+        "rc": 0,
+        "peakRSSKiB": 1741840,
+        "stop": ""
+      },
+      {
+        "pass_number": 2,
+        "rc": 0,
+        "peakRSSKiB": 1741840,
+        "stop": ""
+      }
+    ]
+  },
+  {
+    "module": "SDIRK8CleanOpeningArchiveNearZeroQuadraticW0I3RightDefectPremixFinalRead",
+    "pass": true,
+    "records": [
+      {
+        "pass_number": 1,
+        "rc": 0,
+        "peakRSSKiB": 1741176,
+        "stop": ""
+      },
+      {
+        "pass_number": 2,
+        "rc": 0,
+        "peakRSSKiB": 1741252,
+        "stop": ""
+      }
+    ]
+  },
+  {
+    "module": "SDIRK8CleanOpeningArchiveNearZeroQuadraticW0I3RightDefectPremixDefectChecked",
+    "pass": true,
+    "records": [
+      {
+        "pass_number": 1,
+        "rc": 0,
+        "peakRSSKiB": 1738112,
+        "stop": ""
+      },
+      {
+        "pass_number": 2,
+        "rc": 0,
+        "peakRSSKiB": 1747056,
+        "stop": ""
+      }
+    ]
+  }
+]

@@ -1,0 +1,63 @@
+{
+  "caps": {
+    "balanced_digits": 48,
+    "exact_divisions": 0,
+    "horner_steps": 256,
+    "input_bytes": 131072,
+    "output_bytes": 24576,
+    "packed_bits": 32768,
+    "packed_products": 31,
+    "per_input_bytes": 32768,
+    "scalar_bits": 1024,
+    "scalar_products": 3904
+  },
+  "compared": 48,
+  "data_sha256": "1d13207448ded02dd88a9eed87609d193411cd79e916102db942e43606f43fae",
+  "defect_width": 15,
+  "extraX_width": 16,
+  "fresh_coefficients": 45,
+  "generator_sha256": "9bcd8a96e0c540230116004d979648646ae0f5e06be5b82411f566147853de72",
+  "input_pins": {
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticI3RightDefectExpr.lean": "80b60692838763be9a3102de2e074ffd8d903f30d527f50cade510e923c50933",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticI3RightDefectRowCheckpoints.lean": "198d461cdca98f3bd34601c2e130e3f6dd4c53d12a4f5bab78f694c02af513f7",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0I3RightDefectActualXFExpr.lean": "6cc7770c5d4dce3c1a014a71e4d6d16ea39061aa736a68ae89b1fd40c5400c86",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0I3RightDefectOneData.lean": "f9d91da75be54da84c70963a7a6b9777efc8f5fdda738a7e4d613d79d6512c14",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0I3RightDefectPremixHTOneData.lean": "44a45347d1cdfad957c4b150391d32e058f53cacd6dce7dda5fe8d1fea2a3621",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0I3RightDefectPremixMixJOneData.lean": "db9b4f6cc999c247a067ea0b52f8c62588f9988da3dc36009fc7e27afb8088dd",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0I3RightDefectPremixOneActual.lean": "f12a58a6060a01b7c270510de1dfc458a74a3679495107374174c818b8dbdb2e",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0I3RightDefectPremixOneTerminal.lean": "eb027b1b37b6fc589cd63775e7411f9ff6498a121bb6da9fe9764894cd343bea",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0I3RightDefectPremixOperandCoverage.lean": "ca67c4390ef9c9a69c20e93761a850e5911f40d0ac4673f698b635c297494789",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0I3RightDefectPremixOperandsTailData.lean": "ad23858bddfea05ceb160d300dfcda44fee64f795859c6b7a59c762ce17fa0fb",
+    "ai-generated/research/sdirk8-w0-i3-right-defect-one/ORDER.sha256": "8a43ea6851e3c83fbb58cdce4c49a04582f68c26b09892bfcd978751d8bdd628",
+    "ai-generated/research/sdirk8-w0-i3-right-defect-one/receipt.json": "4561086a78cd87acfe1f5297770f6f02398e9528fd58ded2cbcce6da7eafd527",
+    "ai-generated/research/sdirk8-w0-i3-right-defect-premix-ht-one/ORDER.sha256": "147cf0318054feb5c26cde9efc2bb9e4a9d8b8d2005faebc2354da5f95f62fac",
+    "ai-generated/research/sdirk8-w0-i3-right-defect-premix-ht-one/receipt.json": "9c0a330f6b73ab7e09bd0ecf745fb6962f7c5aa83b4f008de8f298f9328a30ac",
+    "ai-generated/research/sdirk8-w0-i3-right-defect-premix-mixj-one/ORDER.sha256": "bb8f66353a51b447089a15aa2d7334c0eb7962cb6e38da02c230fd51e180b80c",
+    "ai-generated/research/sdirk8-w0-i3-right-defect-premix-mixj-one/receipt.json": "d3ad517a8979000f34b6c9b5355c1b57e28112378b77dae329e80f9784f6cad9",
+    "ai-generated/research/sdirk8-w0-i3-right-defect-premix-operands-tail/ORDER.sha256": "7f796e8bc88d9d456d0f499a78f0dfd2017068aa3f0bb4f97245fdc0358c83be",
+    "ai-generated/research/sdirk8-w0-i3-right-defect-premix-operands-tail/PROOF_ORDER.sha256": "ea8eaf405960d1fe7ef0db3c97c3c41dbc5c8da46a36cb40ee71774a50a7b82c",
+    "ai-generated/research/sdirk8-w0-i3-right-defect-premix-operands-tail/exact-w0-i3-right-defect-premix-operands-tail.py": "16f3b9bebd8e0324aefe04609922f786b9c288a90146413121608b41819a88ac",
+    "ai-generated/research/sdirk8-w0-i3-right-defect-premix-operands-tail/receipt.json": "9aadcd68f55352f38e8fc3f5c4e29da720c61fc0f24c7183931d53452959e22c"
+  },
+  "leading_zeros": 3,
+  "limbs": [
+    0,
+    2,
+    3
+  ],
+  "observed": {
+    "balanced_digits": 48,
+    "exact_divisions": 0,
+    "horner_steps": 256,
+    "packed_bits": 31532,
+    "packed_products": 31,
+    "scalar_bits": 700,
+    "scalar_products": 3904
+  },
+  "old_F_1": "reference only",
+  "order_sha256": "02cc8a37c287e0b9cea01f356bae1ff0e069084cc7c65a515b579702a0fdf1fd",
+  "pinned_input_bytes": 94046,
+  "scope": "three terminal lifts only; not actual Lean, marked or I3",
+  "selector": "w0-right-defect-premix-final-three",
+  "status": "PASS"
+}

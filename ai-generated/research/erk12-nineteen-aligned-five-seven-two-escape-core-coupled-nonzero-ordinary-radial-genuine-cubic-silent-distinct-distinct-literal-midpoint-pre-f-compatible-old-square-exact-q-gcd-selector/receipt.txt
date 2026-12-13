@@ -1,0 +1,5 @@
+F primitive ascending [224, -2384, 10080, -47584, -115654, 69405] degree 5
+G primitive ascending [896, -339264, 3718688, -6425456, 43985992, 131503828, -162061570, 42843255] degree 7
+Euclid degree steps [(5, 7, 5), (7, 5, 4), (5, 4, 3), (4, 3, 2), (3, 2, 1), (2, 1, 0), (1, 0, -1)] raw gcd primitive [1]
+exact paid cuts [] remaining gcd primitive [1]
+EMPTY compatible old-square rank loss on the actual midpoint ingress

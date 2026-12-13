@@ -105,3 +105,59 @@ The separate first unpaid tall conditions in the two linked proofs
 give exact order over every nonzero target ring. The implicit note
 also retains its sharper literal single-factorial denominator bound,
 its lower bound, and its rigidity result.
+
+## Forward and backward Euler use a signed mesh
+
+The same primitive gives an exact order-$p$ ordinary DIRK family with
+$1+\lfloor p^2/4\rfloor$ stages over every nonzero commutative unital
+ring with $p!$ invertible. For $p=1$ this is forward Euler.
+
+For $n$ positive substeps, put
+$$
+ h\coloneqq 1/n,\qquad
+ \eta\coloneqq\begin{cases}h&\text{forward Euler},\\-h&\text{backward Euler}.\end{cases}
+ \tag{5}
+$$
+The sign specifies which end of each interval supplies the derivative.
+A forward row at $X=jh$ uses the samples at $0,h,\ldots,(j-1)h$.
+A backward row at $X=(j+1)h$ uses $h,2h,\ldots,(j+1)h$, including
+its own sample. The coefficients are all $h$. Telescoping the centered
+difference (1) gives the same formula in the signed variable:
+$$
+ U_d(X-\eta/2,\eta)-U_d(-\eta/2,\eta).
+ \tag{6}
+$$
+For the forward row the cell boundaries run from $-h/2$ to $X-h/2$;
+for the backward row they run from $h/2$ to $X+h/2$. In both cases the
+width is $h$ since $U_d$ is even in its width. The forward output
+extends its row formula to $X=1$ without a new derivative evaluation.
+The backward output is its last stage.
+
+Expression (6) is homogeneous of degree $d+1$, is divisible by $X$,
+and at $\eta=0$ gives the primitive from zero of $X^d$. The same rooted
+induction therefore gives, for each tree $t$, **one** polynomial in
+signed $\eta$ for both branch types. Its degree is at most $|t|-1$
+and its constant term is $1/t!$. Extrapolate to $\eta=0$ on the $p$
+signed nodes given by forward levels $1,\ldots,r$ and backward levels
+$1,\ldots,\ell$, where
+$$
+ r\coloneqq\lceil p/2\rceil,\qquad \ell\coloneqq\lfloor p/2\rfloor .
+ \tag{7}
+$$
+The differences between nodes have numerator $\pm(n-m)$ or
+$\pm(n+m)$ over $nm$. For opposite signs $n+m\le r+\ell=p$.
+Thus the literal tableau lies in $\mathbb Z[1/p!]$, and its cleared
+order conditions descend as before. Only the forward origins are
+shared. This gives $1+r(r-1)/2+\ell(\ell+1)/2=1+\lfloor p^2/4\rfloor$
+stages. For $p\ge2$ the method has both zero and nonzero diagonal
+entries, so is neither explicit nor singly diagonally implicit.
+
+For exact order, the branch stability series is
+$(1+\eta z)^{1/\eta}$. Its factorial-scaled tall weight of order $p+1$
+is $\prod_{j=0}^{p}(1-j\eta)$, with leading coefficient $(-1)^p p!$.
+The interpolation value of $\eta^p$ at zero is
+$(-1)^{p+1}\prod_i\eta_i$, by subtracting the monic node polynomial.
+The cleared first unpaid tall residual is therefore
+$-p!\prod_i\eta_i=(-1)^{\ell+1}\binom p r$. This is a unit in
+$\mathbb Z[1/p!]$, so exactness does not require $(p+1)!$ invertible.
+This construction does not improve the unrestricted DIRK stage bounds.

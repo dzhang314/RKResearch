@@ -1,0 +1,284 @@
+{
+  "version": "v4.36.0",
+  "head": "36ad56189fda821fb0972ff0d20b4e52755d668b",
+  "target": "RKCert.ReviewedNative.Chronological.GradedStep",
+  "kernelReplay": true,
+  "units": [
+    {
+      "module": "RKCert.ReviewedNative.Chronological.Pivots",
+      "source": "354e13953d5f7410a61719c1b6bbdd2697f4e18f7c0e8f4a09d28d6f97111818",
+      "olean": "d5cae11df69869d0c97bfbd17a90397adc5a47637b93692292b673b57ed5cf21",
+      "origin": "scratch",
+      "artifactSidecars": {
+        ".olean.private": "239f1e241d0f0a22fd2ce01406d3c874c501823ea6e7655498b27a12221fdc64",
+        ".olean.server": "d54093e5d97306a716b86a9f318bd8e4922a23419007414d54a47eb51d62bc1d",
+        ".ir": "7d498080f87d7910b789c9ca365cb68bd2be51f621e7c941fa4f6223bdc46e13",
+        ".ir.sig": "848c4bd673a355d7a8d69542629178a1d4f2c23c717529a1eef5307d93ccccd6"
+      },
+      "reusedNative": false,
+      "resumedSameRun": false,
+      "nativeDeprecationWarnings": []
+    },
+    {
+      "module": "RKCert.ReviewedNative.Chronological.Normalizer",
+      "source": "42c9d730726edb37055249272a6fca1a82b4000986fbfc72d43779213cfd5219",
+      "olean": "6df519d4f15dec37f90bcf11e27df75c2e7726cf2b11350328bcfae2db4eaa0a",
+      "origin": "scratch",
+      "artifactSidecars": {
+        ".olean.private": "78347e0cbef319a76c30f570c7c97770eb9779349ea12792bc66b1d5bd3bde5a",
+        ".olean.server": "8d25e1638b427df72a4777a3b29f3bbab09a04170e59657e03f4d4df81799964",
+        ".ir": "3e30d80bc1d1be377928019ff9e13536460bed3983a9e96f135408865533fc96",
+        ".ir.sig": "c6060782baf3aca9e6e13cee6466143985d2052eae38ad7c4cc6f7cba1e5a478"
+      },
+      "reusedNative": false,
+      "resumedSameRun": false,
+      "nativeDeprecationWarnings": []
+    },
+    {
+      "module": "RKCert.ReviewedNative.Chronological.Compression",
+      "source": "4d5a4462b28e006094c78ef97e27d72abb4f143ad55a75501a41787c3aef53e4",
+      "olean": "241af843171007ced9ae4d8332987b1376ed6daf2f7f13c07699d0654e59f59b",
+      "origin": "scratch",
+      "artifactSidecars": {
+        ".olean.private": "61fcdad32ce728f83b5312a52598f938403067a4a7a20a711e92d25a8680e6b4",
+        ".olean.server": "42457d521820315ba3b71e8ee85b4c54b35d45ecf035d7609cab831be6f0f575",
+        ".ir": "71be4a734d222d537dbc1117da6985bc4b4689ca3ca42f75850c319337599c88",
+        ".ir.sig": "33876f13ed3fc23ad79e564eedf9c26580743d78dc6ae9fb23f39219210f7f08"
+      },
+      "reusedNative": false,
+      "resumedSameRun": false,
+      "nativeDeprecationWarnings": []
+    },
+    {
+      "module": "RKCert.ReviewedNative.Chronological.Band",
+      "source": "ac5a4e0695d831e76e9e9d3bc222618acf8ab5117354e07b4a381a7f0619d51d",
+      "olean": "bc88d2a7129eea1e0c2e4dc03c1db9f4b928c1e24293e483b83b22b509ab2707",
+      "origin": "scratch",
+      "artifactSidecars": {
+        ".olean.private": "2c0cc5dee4c704b27780ee52f69e97e663ab7f9191b65d71abcee898c446bddf",
+        ".olean.server": "eba5a04f73968dbd0bc87c0a8fe8a7fcf5b321c51bc6b06d8328cc79ce2bd8b0",
+        ".ir": "d4a9ada57124ec12c805fed6aa1a688c36f471a911144b36fff9a16b495976cf",
+        ".ir.sig": "0ff7babc0402db7d804e4e32b10971baf00eb278bbf86dd626c3e5f2ca5b174e"
+      },
+      "reusedNative": false,
+      "resumedSameRun": false,
+      "nativeDeprecationWarnings": []
+    },
+    {
+      "module": "RKCert.ReviewedNative.Chronological.SevenJets",
+      "source": "730cffe8688fcdbd42e0f41fb3feb963b605cf054cb1080ebaa898bfd8186ea6",
+      "olean": "3a5cff1f0be2ad8a8d9255a4e7b77bf0ba773a8b82eca5f2a321636e95c3e3d8",
+      "origin": "scratch",
+      "artifactSidecars": {
+        ".olean.private": "497e7a540cd21a7d3c361034cc54dc2ac074a027d98bb573875d6f985f22fe3d",
+        ".olean.server": "1e44994697aa282da6a87b7001fc49ace81c41cfea8922384faf8a4fb94d1635",
+        ".ir": "41dd38f4933d68a64167f6fe0a5bd625dcc2f2813cc3bd5eb8d586b5cbc9a736",
+        ".ir.sig": "a4f348e2e36a860c7e2e3910d232c805dc2ba53c38bcf238bbc334a44cde7b0f"
+      },
+      "reusedNative": false,
+      "resumedSameRun": false,
+      "nativeDeprecationWarnings": []
+    },
+    {
+      "module": "RKCert.ReviewedNative.Chronological.JetReduction",
+      "source": "730a7905f888b494eb4d5cf9624e6682ecbc2cc9e767c6dc2394be730e688ddd",
+      "olean": "618edb4975881d6f1ee960918a571b5ba7781ceb4151dca364c41a313aa9fee6",
+      "origin": "scratch",
+      "artifactSidecars": {
+        ".olean.private": "234c0c879c73ae3666a11d1a655771e79ffca797949feb48205c88c3d5d7138c",
+        ".olean.server": "994253a62e1e57b672295a343b76fa0af6f4964d8ca133f166eba2ef1439269f",
+        ".ir": "eb7c4c5a12d02dad249555b447b1e333eb4a888c4b2f6f1732596d2f84805959",
+        ".ir.sig": "329ef5da1b84a97a1dc5ed88c61d0ac9e926385078854cd851f36e6566ebbbf5"
+      },
+      "reusedNative": false,
+      "resumedSameRun": false,
+      "nativeDeprecationWarnings": []
+    },
+    {
+      "module": "RKResearch.FiniteRootedTree",
+      "source": "b83c146d56c2c4e712def29aea213b078ca55056eb0ba99c0bbfb75e54f52869",
+      "olean": "82112d27743159ecf7b50916894527bbb5b12403f151bf99dd51d3b96af8b764",
+      "origin": "RKResearch/FiniteRootedTree.lean",
+      "artifactSidecars": {
+        ".olean.private": "880f20601be745396a3d0d701be2fb0289de6f442b443ceb28fcbb586f281856",
+        ".olean.server": "5e91199c29421c88c995d43728f241965c7ca9ba0e2851fd2109f76e4201170f",
+        ".ir": "9875a67ef9840fdc70b3905ca8289b51a8cfb33b8e237b390b970b397e188b1b",
+        ".ir.sig": "295f2fc3eb4d30f4c0c1fcce2b1cd6ad5f9c206aafa77b27df70e42597482a2e"
+      },
+      "reusedNative": true,
+      "resumedSameRun": false,
+      "nativeDeprecationWarnings": []
+    },
+    {
+      "module": "RKResearch.OrderConditions",
+      "source": "c979b6d7d376a78029591091e331a7bfe3484e26cda483f2c0a38367124a01a2",
+      "olean": "5c801eba9929197ec299ccda522cdc59e7a6ba55d3411707cf6d47044478d8f9",
+      "origin": "RKResearch/OrderConditions.lean",
+      "artifactSidecars": {
+        ".olean.private": "eaa98aac987993f0fe943410160c4106610b482757cb5dacb1c9e616afdc3776",
+        ".olean.server": "9d3414184799012341f6cf0f9f5e05e5a2bfdbf21442d2b1ce4133de48ef74f7",
+        ".ir": "081ef7434f4a230a328a0af189965635736c9aacb70860c1bb1b95f14f5939a0",
+        ".ir.sig": "ee3eff6780fac9aa45de3ac5297bdb0b80d1436bb94c2f05569cb0474573712f"
+      },
+      "reusedNative": true,
+      "resumedSameRun": false,
+      "nativeDeprecationWarnings": []
+    },
+    {
+      "module": "RKCert.ReviewedNative.RootMomentCuts",
+      "source": "bad53684ecc9e1d74abc5653c9448e2fd481d287906942ef0e3ca96f69873184",
+      "olean": "90d9ef5a49f32936ff33648ee2c1cb4ebba16b646bd346f595c810f2d09df119",
+      "origin": "ai-generated/lean/RKCert/ReviewedNative/RootMomentCuts.lean",
+      "artifactSidecars": {
+        ".olean.private": "2ce8f1756aeeb52d9aeeb267b29a411ddf719466a7e64e9a508f7eb0441eb942",
+        ".olean.server": "63106996eae33bd95fb99aee5ff1ecd32f9298089f4c67302f5e0444d153a7fd",
+        ".ir": "c4243081dc7177665c701bf6c63eff118e028981e17b1d71429ca6ad77a55824",
+        ".ir.sig": "db9388abc113cf12f2e5853598fa46992d85ce8aa13c428f95f6fa514314db03"
+      },
+      "reusedNative": true,
+      "resumedSameRun": false,
+      "nativeDeprecationWarnings": []
+    },
+    {
+      "module": "RKCert.ReviewedNative.BushyMoments",
+      "source": "911a42e91d83cfdfa0e5ffba3665298b8cb93abc872c5fa0065003f754c6ff2e",
+      "olean": "e1dd80c1723f2f3c8f21fef9165cc29424ed95e6467df82c577caa98a7a11004",
+      "origin": "ai-generated/lean/RKCert/ReviewedNative/BushyMoments.lean",
+      "artifactSidecars": {
+        ".olean.private": "e0794b4d441231f2364e075996c8768ef8ab89558eff4bf87285a97b59d1bc3c",
+        ".olean.server": "da0eaa33aca6509811bb186bedb869caf64e3c72bef5f8ebb541b50e28987aff",
+        ".ir": "25f864a71ab486fb3a4743cab4bcc127739d600cdc0139467b9bf00d04cc3516",
+        ".ir.sig": "9574aa52102c7fad5f49482d0c490ebb9ae5a63cb951a9dbde2ccb67f0729afb"
+      },
+      "reusedNative": true,
+      "resumedSameRun": false,
+      "nativeDeprecationWarnings": []
+    },
+    {
+      "module": "RKCert.ReviewedNative.GradedColumns",
+      "source": "e2a1cfa9280ea49c3e3347dee50ea9e3f6b8d4c4c8b8e75dee105ade60c0f198",
+      "olean": "b9f1150c73c60bff625f5704ffb5cf271a761426d49c78a8114a91fe9c2c3bec",
+      "origin": "ai-generated/lean/RKCert/ReviewedNative/GradedColumns.lean",
+      "artifactSidecars": {
+        ".olean.private": "8cc11921f3c2cd06cd2d30447d3f351ea41dcd5431a93f02d1ff195c4f5b55c7",
+        ".olean.server": "9326f913d90a8a985fdf4727c6cea271b6c950e2a76eda31435424366c35648d",
+        ".ir": "8ed26dc6bfea52d806515309f01a2ff2df7d7f9bffb0e9ae2d18e46bb65294d3",
+        ".ir.sig": "381d5620e663e1f9e21e3d75925c850f2f59f0bb1c6c2667f0fbad0f4b51619f"
+      },
+      "reusedNative": true,
+      "resumedSameRun": false,
+      "nativeDeprecationWarnings": []
+    },
+    {
+      "module": "RKCert.ReviewedNative.GradedDefects",
+      "source": "f3e7b4eafdb469306d61a28b4a6ba4521501dc719344f727a9ebbcc2a3156b7f",
+      "olean": "5fecf48298fbfd27ad57ae1a73e1af2ede3f558a967ba4399d3776cbad9ffcd9",
+      "origin": "ai-generated/lean/RKCert/ReviewedNative/GradedDefects.lean",
+      "artifactSidecars": {
+        ".olean.private": "79cfefa76f486c55fe4008e4ecba59b4c3f2a5637f764f74434acfa1e4edb88e",
+        ".olean.server": "98c8ca6a6049b0735b9bcacd2efbfe447b51232368b8ef78df38ce6aa4afbdfa",
+        ".ir": "089b5fead7953137ec7fd7e45e41de303a53789a2699ff3aa0c3421e08942749",
+        ".ir.sig": "c7cd314f1f0ad3c93995c0b9b7733b82ede094d18cd2fd2b9cb559252b232be5"
+      },
+      "reusedNative": true,
+      "resumedSameRun": false,
+      "nativeDeprecationWarnings": []
+    },
+    {
+      "module": "RKCert.ReviewedNative.FiniteCauchy",
+      "source": "c05654c2cc1e692dbe320df2d4b3a62b1a5a82f0c2e5604c9118b003cbd2561d",
+      "olean": "465a134bed19d8578b6b5c6fba79e28165991f4251b01e540de6771cda9f30f1",
+      "origin": "ai-generated/lean/RKCert/ReviewedNative/FiniteCauchy.lean",
+      "artifactSidecars": {
+        ".olean.private": "3995d64e5ac3cefeefced51c7e20e6b988e824748104f8714f118af5c9a25028",
+        ".olean.server": "693ae58acd9adab22078404fb2733eb40f2cdf0477b36f44d26e3a7530b2aa09",
+        ".ir": "03c10b0eddc2367f5f09a07a5a051b4690f002dd8ce7b3608e6d37fb6ccdbf2c",
+        ".ir.sig": "575429908b06823252aa60d5853f673decfc97c434e4d54db9abd9d0e3009e34"
+      },
+      "reusedNative": true,
+      "resumedSameRun": false,
+      "nativeDeprecationWarnings": []
+    },
+    {
+      "module": "RKCert.ReviewedNative.GradedSeparation",
+      "source": "eaf7d8fdd58dfba4240100137d7a0d89a2dc096a8aad9dc1f73c6cd3638afda2",
+      "olean": "786d2d872e634da82886819ba667ec28529babbb0676dc1cd05e670d665885ee",
+      "origin": "ai-generated/lean/RKCert/ReviewedNative/GradedSeparation.lean",
+      "artifactSidecars": {
+        ".olean.private": "29e882565f29cdba46b4e634fac2188ea72788e14666caf4f00bea3bb7b0ed70",
+        ".olean.server": "35268a23f0c1621fd5c77948ff0b4808c5336fe63bfef93ddc7e102f7f722838",
+        ".ir": "f0602ee7c4622f5ef89e951039b4cbc178b5eec3e7defbabd361d7b60d7a655e",
+        ".ir.sig": "608ebad5e5bcf56498ca464d68e380cfa2d4e4ece9a26def5af0885d11f34ade"
+      },
+      "reusedNative": true,
+      "resumedSameRun": false,
+      "nativeDeprecationWarnings": []
+    },
+    {
+      "module": "RKCert.ReviewedNative.CausalStage",
+      "source": "8c9f584d696af65ee860870b57ff9966598b749fc615ebee995f8d4eade4633f",
+      "olean": "19eca29b17c5847371ba11579e63ac26f7289f7d15be80a4874180cf7ed7865f",
+      "origin": "ai-generated/lean/RKCert/ReviewedNative/CausalStage.lean",
+      "artifactSidecars": {
+        ".olean.private": "13a9186fd4209e2d773884936d7a0eb9bbd5946ae19e698843d03db15c1348f0",
+        ".olean.server": "87979d2aa73f9b8feb670a648f8b2cae1a8af0ab71853974e4c06110da5e3a46",
+        ".ir": "328bc5a6dc3aec9fd25b1a686c2b12474de3023b599805e4998c3f20ccedc025",
+        ".ir.sig": "8b3f84646a6ee4e5c1b2ed4d27d7ee7cbb7aa42e42c6ff9a5e30834b0afb2d10"
+      },
+      "reusedNative": true,
+      "resumedSameRun": false,
+      "nativeDeprecationWarnings": []
+    },
+    {
+      "module": "RKCert.ReviewedNative.Chronological.GradedStep",
+      "source": "59599fa7f4eca9462fc7a2b81d91ea4c85ab67fa277ed83c3d2e9095bec13ae0",
+      "olean": "2abb98129315711b005f8be115a4ef44476edf24666f44a5a5c959d5f6d83c9e",
+      "origin": "scratch",
+      "artifactSidecars": {
+        ".olean.private": "03e609a053a064cda8d756f3ecdee64515a4c2998c80ba8a55e9fc46ca2dff10",
+        ".olean.server": "6980428e2fba2aa587d1ccaa1b31b6cff013bd7ce099b6476527a9d1dbd00050",
+        ".ir": "f8d78de80da2753f6e3e9e68355340fde60ce418645cffbb257b0770dde42a2a",
+        ".ir.sig": "de8b8e71836c66a7828c7bc73dbd3441f91421f74adef9f9312329a71d2db2a8"
+      },
+      "reusedNative": false,
+      "resumedSameRun": false,
+      "nativeDeprecationWarnings": []
+    }
+  ],
+  "audits": [
+    [
+      "RKResearch.Certified.Graded.zeroSpace_two_jump",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "RKResearch.Certified.Graded.explicit_coeff_rectangular",
+      "propext, Classical.choice, Quot.sound"
+    ]
+  ],
+  "thresholds": {
+    "local": {
+      "order": 12,
+      "increments": [
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ]
+      ]
+    },
+    "charZero": {
+      "12": 18,
+      "13": 20,
+      "14": 22,
+      "15": 24,
+      "16": 26,
+      "17": 28,
+      "18": 30,
+      "19": 32,
+      "20": 34
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "version": "v4.36.0",
+  "head": "36ad56189fda821fb0972ff0d20b4e52755d668b",
+  "kernelReplay": {
+    "RKCert.ReviewedNative.Chronological.ERKTwoJumpConditional": {
+      "proof": "eb1e9a6bf836e23852097988d5a56fd0e5752f2732fd5ac7679a79ce04732e90",
+      "olean": "4a0c384066eb54354d9d40168d78a653f00d8a1250929ad9da71b98366a671ef"
+    },
+    "RKCert.ReviewedNative.Chronological.ERKTwoJump": {
+      "proof": "4c4e42c3567c618c6e7775f234e86a72f71af9424d03e6fe839179851182b818",
+      "olean": "64109c5f972eb33f6c348195bc0057dbc44e170901acfe334f52c169ea9e51cb"
+    }
+  },
+  "sourceManifestSHA256": "c69ee5f36c568e773a7189c3c8ba68fc3bf2bea3e5dd408ca312740b751a069a",
+  "artifactManifestSHA256": "5d61cd79cbfa47dd6f9bbe0261a70f3ad4e2616ec0907b4688386c4b9f5bbd8f",
+  "baselineReceiptSHA256": "98b4f6f8484df1f75533aeb2559ab31a6c420a0cbe263daa003ec23d4a014b8c",
+  "nativeAndProjectionModulesReused": 81,
+  "modifiedEndpointsRecompiled": 2,
+  "samePublicThresholdSignature": true,
+  "thresholdExamplesChecked": true,
+  "audits": [
+    [
+      "RKResearch.Certified.Graded.order_two_mul_sub_six_le_stages_of_base",
+      "propext,\n Classical.choice,\n Quot.sound"
+    ],
+    [
+      "RKResearch.Certified.Graded.order_two_mul_sub_six_le_stages",
+      "propext, Classical.choice, Quot.sound"
+    ]
+  ],
+  "note": "No repository edits; exact source/olean/sidecar-checked same-toolchain reuse."
+}

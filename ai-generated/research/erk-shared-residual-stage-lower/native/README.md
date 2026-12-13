@@ -1,0 +1,15 @@
+# Lean proof of the explicit Runge–Kutta two-jump bound
+
+For ordinary rooted order \(p\ge12\), every explicit Runge–Kutta tableau over a **nonzero commutative unital ring** has at least \(2p-6\) stages. The [written proofs](../README.md) include stronger results not yet formalized here: the weighted-order extension, the additional large-order summands, and the extra reverse stage for ordinary order \(p\ge14\).
+
+The canonical modules live under `RKCert.ReviewedNative.Chronological`. The local theorem `RKResearch.Certified.Graded.zeroSpace_two_jump` holds over any field with the stated order and grade budgets. `ERKTwoJumpConditional` contains the single stage-count proof, with an explicit grade-five base hypothesis. `ERKTwoJump` supplies that base over characteristic-zero fields without duplicating the count.
+
+The separate [ring bridge](RKPaidTwoJumpStageBound.lean) supplies the existing [paid grade-five base](../../erk-native-paid-fifth-surplus/README.md) over any admissible field and maps the original tableau to a maximal-ideal quotient field. The ring endpoint is `RKResearch.Certified.Graded.ForwardPaid.order_two_mul_sub_six_le_stages_ring`. The eleven existing research proof modules remain in place; [RING-BUILD.tsv](RING-BUILD.tsv) records their positions in the complete 56-module first-party build order.
+
+## Reproduction
+
+The proof was checked on **Lean 4.36.0**, compiler commit `611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9`, with Mathlib pinned at `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`. The local rank step, conditional and characteristic-zero endpoints, and staged field/ring bridge passed independent `leanchecker` module replay against their pinned imports. Axiom audits report only `propext`, `Classical.choice`, and `Quot.sound`. Tests cover both order-12 local jumps, characteristic-zero thresholds at orders 12–20, and ring thresholds at orders 12 and 20. Integration reused hash-matched unchanged compiled dependencies from the same toolchain. The recorded deprecation warning comes from a pinned dependency, not a new module. Other Lean versions have not been verified for these files.
+
+For the canonical path, target `+RKCert.ReviewedNative.Chronological.ERKTwoJump:olean` in the `ai-generated/lean` Lake package. Elaborate [AuditCanonical.lean](AuditCanonical.lean) and [AuditThresholds.lean](AuditThresholds.lean) with the package environment, then run `lake env leanchecker --verbose RKCert.ReviewedNative.Chronological.ERKTwoJump`.
+
+For the staged ring path, copy the exact sources in the TSV to a fresh source tree under the module paths (replace dots in the module name with slashes and append `.lean`). Check each SHA-256 before compiling. In the pinned Mathlib package environment, compile them in the listed order to one separate module output directory, placed first on `LEAN_PATH`. Elaborate the [ring audit](AuditPaidTwoJumpStageBound.lean) and run `leanchecker --verbose RKPaidTwoJumpStageBound` with that same import path. Do not edit the old certificates or source manifests to materialize these modules.

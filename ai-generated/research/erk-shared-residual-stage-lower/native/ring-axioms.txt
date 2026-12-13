@@ -1,0 +1,11 @@
+@order_two_mul_sub_six_le_stages_field : ∀ {K : Type u_1} [inst : Field K] {s p : ℕ} {A : Matrix (Fin s) (Fin s) K}
+  {b : Fin s → K}, (∀ (i j : Fin s), i ≤ j → A i j = 0) → HasOrder p A b → 12 ≤ p → 2 * p - 6 ≤ s
+@order_two_mul_sub_six_le_stages_ring : ∀ {R : Type u_1} [inst : CommRing R] [Nontrivial R] {s p : ℕ}
+  {A : Matrix (Fin s) (Fin s) R} {b : Fin s → R},
+  (∀ (i j : Fin s), i ≤ j → A i j = 0) → HasOrder p A b → 12 ≤ p → 2 * p - 6 ≤ s
+'RKResearch.Certified.Graded.ForwardPaid.order_two_mul_sub_six_le_stages_field' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ForwardPaid.order_two_mul_sub_six_le_stages_ring' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

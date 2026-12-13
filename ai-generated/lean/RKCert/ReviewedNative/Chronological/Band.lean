@@ -1,0 +1,158 @@
+module
+
+public import RKCert.ReviewedNative.Chronological.Compression
+
+import Mathlib.Tactic.Abel
+
+@[expose] public section
+
+/-! # A shared defect space on the square chronological band
+
+Scratch proof draft. Divided powers are supplied as columns and never
+encoded as Polynomial. Output weights may vanish (e.g. for reverse clocks).
+The exact same W absorbs both operator residuals. No induced action on a
+quotient by U is asserted.
+-/
+namespace RKResearch.Certified.Graded.Chronological
+
+open Module
+open scoped BigOperators
+
+noncomputable section
+
+variable {K : Type*} [Field K] {s d : ℕ}
+
+structure CompressedBand (K : Type*) [Field K] (d budget : ℕ) where
+  h : Fin (d + 1) → Fin (d + 1) → K
+  x : Fin (d + 1) → K
+  B : Fin (d + 1) → Fin (d + 1) → K
+  W : Submodule K (Fin (d + 1) → K)
+  rank : finrank K W ≤ budget
+  first : ∀ k, h 0 k = if k = 0 then 1 else 0
+  independent : LinearIndependent K h
+  strict : ∀ i j, i ≤ j → B i j = 0
+  clockDefect : ∀ k : Fin d,
+    (fun i => ((k.val + 1 : ℕ) : K) * h i k.succ - x i * h i k.castSucc) ∈ W
+  primDefect : ∀ k : Fin d,
+    (fun i => h i k.succ - ∑ j, B i j * h j k.castSucc) ∈ W
+
+theorem compressedBand_exists
+    (U V : Submodule K (Stages K (s + 1))) (inc : U ≤ V)
+    (origin : ∀ u ∈ U, u 0 = 0)
+    (T : Stages K (s + 1) →ₗ[K] Stages K (s + 1)) (strict : StrictCausal T)
+    (x : Stages K (s + 1)) (E : Fin (d + 1) → Stages K (s + 1))
+    (anchor : ∀ k, E k 0 = if k = 0 then 1 else 0)
+    (sep : ∀ a, Fintype.linearCombination K E a ∈ U → a = 0)
+    (closedT : U ≤ V.comap T) (closedC : U ≤ V.comap (LinearMap.mulLeft K x))
+    (clock : ∀ k : Fin d, ((k.val + 1 : ℕ) : K) • E k.succ =
+      LinearMap.mulLeft K x (E k.castSucc))
+    (prim : ∀ k : Fin d, E k.succ - T (E k.castSucc) ∈ V) :
+    Nonempty (CompressedBand K d (finrank K V - finrank K U)) := by
+  classical
+  let N := normalize U
+  let C := LinearMap.mulLeft K x
+  let E' (k : Fin (d + 1)) := N (E k)
+  let S := N.comp T
+  have indep : Function.Injective (Fintype.linearCombination K E') := by
+    apply (injective_iff_map_eq_zero _).mpr
+    intro a ha
+    have eq : Fintype.linearCombination K E' a = N (Fintype.linearCombination K E a) := by
+      change (∑ j, a j • E' j) = N (∑ j, a j • E j)
+      rw [map_sum]
+      simp only [map_smul, E']
+    rw [eq] at ha
+    apply sep a
+    rw [← normalize_ker U, LinearMap.mem_ker]
+    exact ha
+  have nz : E' 0 0 ≠ 0 := by
+    change normalize U (E 0) 0 ≠ 0
+    simp [normalize_anchor U origin, anchor]
+  obtain ⟨L⟩ := rowCompression_exists E' S (normalize_comp_strict U strict) indep nz
+  let restrict : Stages K (s + 1) →ₗ[K] (Fin (d + 1) → K) :=
+    LinearMap.pi fun i => LinearMap.proj (L.label i)
+  let W₀ := V.map N
+  let W := W₀.map restrict
+  have rank : finrank K W ≤ finrank K V - finrank K U := by
+    have le : finrank K W ≤ finrank K W₀ := Submodule.finrank_map_le _ _
+    have eq : finrank K W₀ + finrank K U = finrank K V := finrank_map_normalize_add inc
+    omega
+  refine ⟨⟨fun i k => E' k (L.label i), fun i => x (L.label i), L.B, W, rank,
+    ?_, L.independent, L.strict, ?_, ?_⟩⟩
+  · intro k
+    rw [L.first]
+    exact (normalize_anchor U origin (E k)).trans (anchor k)
+  · intro k
+    let w := E k.castSucc - E' k.castSucc
+    have hw : w ∈ U := sub_normalize_mem U _
+    have hz : restrict (N (C w)) ∈ W :=
+      Submodule.mem_map_of_mem (Submodule.mem_map_of_mem (closedC hw))
+    have eq : N (C w) = ((k.val + 1 : ℕ) : K) • E' k.succ - C (E' k.castSucc) := by
+      change N (C (E k.castSucc - E' k.castSucc)) = _
+      rw [map_sub, map_sub]
+      change N (C (E k.castSucc)) - normalize U (C (normalize U (E k.castSucc))) = _
+      rw [normalize_on_diag U x, ← clock k, map_smul]
+    rw [eq] at hz
+    exact hz
+  · intro k
+    let w := E k.castSucc - E' k.castSucc
+    have hw : w ∈ U := sub_normalize_mem U _
+    have hz : restrict (N (E k.succ - T (E k.castSucc) + T w)) ∈ W :=
+      Submodule.mem_map_of_mem (Submodule.mem_map_of_mem (V.add_mem (prim k) (closedT hw)))
+    have eq : N (E k.succ - T (E k.castSucc) + T w) = E' k.succ - S (E' k.castSucc) := by
+      simp only [w, E', S, map_add, map_sub, LinearMap.comp_apply]
+      abel
+    rw [eq] at hz
+    convert hz using 1
+    funext i
+    change E' k.succ (L.label i) - (∑ j, L.B i j * E' k.castSucc (L.label j)) =
+      (E' k.succ - S (E' k.castSucc)) (L.label i)
+    rw [Pi.sub_apply, L.causal]
+
+theorem line_of_finrank_le_one {W : Submodule K (Stages K s)} (cap : finrank K W ≤ 1) :
+    ∃ u : Stages K s, ∀ w ∈ W, ∃ a : K, w = a • u := by
+  classical
+  by_cases h : ∃ u ∈ W, u ≠ 0
+  · obtain ⟨u, hu, un⟩ := h
+    have eq : (K ∙ u : Submodule K (Stages K s)) = W :=
+      Submodule.eq_of_le_of_finrank_le ((Submodule.span_singleton_le_iff_mem ..).mpr hu)
+        (by rwa [finrank_span_singleton un])
+    refine ⟨u, fun w hw => ?_⟩
+    obtain ⟨a, ha⟩ := Submodule.mem_span_singleton.mp (eq.symm ▸ hw)
+    exact ⟨a, ha.symm⟩
+  · refine ⟨0, fun w hw => ⟨0, ?_⟩⟩
+    have z : w = 0 := by
+      by_contra wn
+      exact h ⟨w, hw, wn⟩
+    simp [z]
+
+/-- The finite rank-one interface uses a single column u for both errors. -/
+structure RawSevenJets (K : Type*) [Field K] where
+  h : Fin 7 → Fin 7 → K
+  x : Fin 7 → K
+  u : Fin 7 → K
+  B : Fin 7 → Fin 7 → K
+  r : Fin 6 → K
+  t : Fin 6 → K
+  first : ∀ k, h 0 k = if k = 0 then 1 else 0
+  independent : LinearIndependent K h
+  strict : ∀ i j, i ≤ j → B i j = 0
+  clock : ∀ (i : Fin 7) (k : Fin 6),
+    ((k.val + 1 : ℕ) : K) * h i k.succ = x i * h i k.castSucc + u i * r k
+  primitive : ∀ (i : Fin 7) (k : Fin 6),
+    h i k.succ = (∑ j, B i j * h j k.castSucc) + u i * t k
+
+theorem CompressedBand.exists_raw (P : CompressedBand K 6 1) : Nonempty (RawSevenJets K) := by
+  classical
+  obtain ⟨u, line⟩ := line_of_finrank_le_one P.rank
+  choose r hr using fun k => line _ (P.clockDefect k)
+  choose t ht using fun k => line _ (P.primDefect k)
+  refine ⟨⟨P.h, P.x, u, P.B, r, t, P.first, P.independent, P.strict, ?_, ?_⟩⟩
+  · intro i k
+    have e := congrFun (hr k) i
+    simpa only [Pi.smul_apply, smul_eq_mul, mul_comm (r k), add_comm] using eq_add_of_sub_eq e
+  · intro i k
+    have e := congrFun (ht k) i
+    simpa only [Pi.smul_apply, smul_eq_mul, mul_comm (t k), add_comm] using eq_add_of_sub_eq e
+
+end
+end RKResearch.Certified.Graded.Chronological

@@ -1,0 +1,55 @@
+{
+  "base": "749a406a7b3c4e63015071049cf64bda18212693",
+  "scope": "Shared lower triangular two-seed forward growth with a word-only client and exact source-grade cutoff",
+  "patch_sha256": "95783a8c20339eafff0eac02876a68f9325ef0fe34d7628536256c993ca2d57c",
+  "dual_receipt_sha256": "c122c1abce20005e3504c1482b938f0228e0b0367a820a3b3bcfc4fea0cd88b7",
+  "source_sha256": {
+    "ai-generated/lean/AuditReviewedNativeACWordForwardRank.lean": "d43cee53eab59e46bb0ed55720bfe36f3eb9682105946ebff85ad6f4915ab12f",
+    "ai-generated/lean/RKCert/ReviewedNative/ACWordSeparation.lean": "151df43b2d625bf9307bd50385f39d7a9c97fab702b0839efb6eaadcb58cb993",
+    "ai-generated/lean/RKCert/ReviewedNative/DIRKForwardRank.lean": "1510d383356e274f0e2e59c2bd22a90bbc0bf7eb8cfc16839b2a56c3b3ae2f6b",
+    "ai-generated/lean/RKCert/ReviewedNative/DIRKOrderSix.lean": "57e8408b23552bd47a6982933acd71bd105d6eb7f2d488eb8d81ea465238ef21"
+  },
+  "replays": {
+    "4.34.1": {
+      "compiler": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+      "receipt_sha256": "f768f683dd408ef1c3b3c8d256ead9c4ab23864eb01b73eb1919a66adabe6000",
+      "legacy_types_and_axioms_sha256": "4a8d7971747ca6c4b282d0d8a498d45d65d899cee75f1ae992489d2043c57393",
+      "typed_guard_log_sha256": "7a176e3ba676244d5172631766e8a498cd4ed2446fdeae88b4020535449fbc5e",
+      "kernel_log_sha256": {
+        "AuditReviewedNativeACWordForwardRank": "2c92fa985d03b3d5e44565b3d515615396771195a5f50c093769612bd354a12a",
+        "RKCert.ReviewedNative.ACWordSeparation": "75083870c5ea838d8c98c5729a225056fe5ab6d6a9e7d80aa46a54fd3813d6e4",
+        "RKCert.ReviewedNative.DIRKForwardRank": "27e02b0952170e76e3a6fe629b01b75a0053688a01c5f8c24bf0fc28477d6afb",
+        "RKCert.ReviewedNative.DIRKOrderSix": "8db8c8f4687471e744a38e2d0977bf888e9251a95364ea0d78463321e786cd2e"
+      },
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "4.36.0": {
+      "compiler": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+      "receipt_sha256": "7cb6f1c0b9d79c14c5029a16ab2117d34e7f195a198e3a9576c452bf8572d03d",
+      "legacy_types_and_axioms_sha256": "4a8d7971747ca6c4b282d0d8a498d45d65d899cee75f1ae992489d2043c57393",
+      "typed_guard_log_sha256": "7a176e3ba676244d5172631766e8a498cd4ed2446fdeae88b4020535449fbc5e",
+      "kernel_log_sha256": {
+        "AuditReviewedNativeACWordForwardRank": "2c92fa985d03b3d5e44565b3d515615396771195a5f50c093769612bd354a12a",
+        "RKCert.ReviewedNative.ACWordSeparation": "75083870c5ea838d8c98c5729a225056fe5ab6d6a9e7d80aa46a54fd3813d6e4",
+        "RKCert.ReviewedNative.DIRKForwardRank": "27e02b0952170e76e3a6fe629b01b75a0053688a01c5f8c24bf0fc28477d6afb",
+        "RKCert.ReviewedNative.DIRKOrderSix": "8db8c8f4687471e744a38e2d0977bf888e9251a95364ea0d78463321e786cd2e"
+      },
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  },
+  "not_checked": [
+    "Lean 4.35",
+    "Lean 4.37 release candidate",
+    "full repository build",
+    "word-only midpoint or absolute stage count"
+  ],
+  "typed_fixture": "Field K; A.IsLowerTriangular; HasACWordOrder 5 A b; 3 + finrank K (acWordZeroSpace A 2) \u2264 finrank K (acWordZeroSpace A 5)."
+}

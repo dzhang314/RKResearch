@@ -87,6 +87,60 @@ def acWordZeroSpace (A : Matrix ι ι R) (j : ℕ) : Submodule R (ι → R) :=
     ACWordTree t ∧ ACWordTree u ∧ t.order = u.order ∧
       (t.order : ℕ) ≤ j+1 ∧ v = normTree A t - normTree A u}
 
+private theorem normDiff_mem_acWordZeroSpace (A : Matrix ι ι R)
+    {t u : FiniteRootedTree} {j : ℕ} (ht : ACWordTree t) (hu : ACWordTree u)
+    (he : t.order = u.order) (hj : (t.order : ℕ) ≤ j+1) :
+    normTree A t - normTree A u ∈ acWordZeroSpace A j :=
+  Submodule.subset_span ⟨t,u,ht,hu,he,hj,rfl⟩
+
+theorem acWordZeroSpace_mono (A : Matrix ι ι R) {j k : ℕ} (h : j≤k) :
+    acWordZeroSpace A j ≤ acWordZeroSpace A k := by
+  apply Submodule.span_le.mpr
+  rintro _ ⟨t,u,ht,hu,he,hj,rfl⟩
+  exact normDiff_mem_acWordZeroSpace A ht hu he (by omega)
+
+theorem diag_acWordZeroSpace (A : Matrix ι ι R) (j : ℕ) :
+    acWordZeroSpace A j ≤ (acWordZeroSpace A (j+1)).comap (diag (nodes A)) := by
+  apply Submodule.span_le.mpr
+  rintro _ ⟨t,u,ht,hu,he,hj,rfl⟩
+  change diag (nodes A) (normTree A t - normTree A u) ∈ acWordZeroSpace A (j+1)
+  rw [map_sub, ← normTree_clock, ← normTree_clock]
+  exact normDiff_mem_acWordZeroSpace A (ACWordTree.clock ht) (ACWordTree.clock hu)
+    (by simp only [order,he]) (by simp only [order,PNat.add_coe,PNat.one_coe]; omega)
+
+/-- The normalized primitive advances the defect grade after cancelling
+the common source order, paid at j+1 rather than j+2. -/
+theorem mat_acWordZeroSpace {A : Matrix ι ι R} {b : ι → R} {p : ℕ}
+    (h : HasACWordOrder p A b) (j : ℕ) (pay : j+1≤p) :
+    acWordZeroSpace A j ≤ (acWordZeroSpace A (j+1)).comap (mat A) := by
+  apply Submodule.span_le.mpr
+  rintro _ ⟨t,u,ht,hu,he,hj,rfl⟩
+  change mat A (normTree A t - normTree A u) ∈ acWordZeroSpace A (j+1)
+  have e := normDiff_mem_acWordZeroSpace (j:=j+1) A (ACWordTree.primitive ht)
+    (ACWordTree.primitive hu) (by simp only [order,he])
+    (by simp only [order,PNat.add_coe,PNat.one_coe]; omega)
+  rw [normTree_unary, normTree_unary, ← he, ← smul_sub, ← map_sub] at e
+  have unit := HasQuadratureOrder.isUnit h.hasQuadratureOrder t.order.pos (hj.trans pay)
+  exact ((acWordZeroSpace A (j+1)).smul_mem_iff_of_isUnit unit).mp e
+
+/-- Monomial primitive defects are differences of two words of the same
+order, independently of any paid order conditions. -/
+theorem monomialStageDefect_mem_acWordZeroSpace (A : Matrix ι ι R) (n : ℕ) :
+    monomialStageDefect A n ∈ acWordZeroSpace A (n+1) := by
+  change ((n+1:ℕ):R) • mat A (fun i => (nodes A i)^n) -
+      (fun i => (nodes A i)^(n+1)) ∈ acWordZeroSpace A (n+1)
+  let t := clockTree n
+  have e : (leaf ◂ t).order = (clockTree (n+1)).order := by
+    apply PNat.eq
+    simp only [t,order,PNat.add_coe,PNat.one_coe,order_clockTree]
+    omega
+  have ht : ((leaf ◂ t).order : ℕ) ≤ n+1+1 := by
+    simp only [t,order,order_clockTree,PNat.add_coe,PNat.one_coe]
+    omega
+  have h := normDiff_mem_acWordZeroSpace (j:=n+1) A (ACWordTree.primitive (acWord_clockTree n))
+    (acWord_clockTree (n+1)) e ht
+  simpa only [t,normTree_unary,normTree_clockTree,order_clockTree] using h
+
 private theorem acWordZeroSpace_le_zeroSpace (A : Matrix ι ι R) (j : ℕ) :
     acWordZeroSpace A j ≤ zeroSpace A j := by
   apply Submodule.span_le.mpr
@@ -122,5 +176,20 @@ theorem coeff_separated_acWord_zero_row
     (fun _ hv => zeroSpace_at_zero_row hr j (acWordZeroSpace_le_zeroSpace A j hv))
     (fun i => probe_acWordZeroSpace (j := j) (k := i.val) h
       (by have hi := i.isLt; omega)) a ha
+
+/-- Word order pays one new forward defect direction at each lower
+triangular step from grade two, retaining the actual initial rank. -/
+theorem dirk_acWord_forward_rank {K : Type*} [Field K] {s p : ℕ}
+    {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K}
+    (ha : ∀ ⦃i j : Fin s⦄, i < j → A i j = 0)
+    (h : HasACWordOrder p A b) {q : ℕ} (hq : 2≤q) (pay : q≤p) :
+    (q-2)+Module.finrank K (acWordZeroSpace A 2) ≤ Module.finrank K (acWordZeroSpace A q) :=
+  RKCert.ReviewedNative.RankFlags.finrank_gain_of_steps (acWordZeroSpace A) hq
+    (fun j hj jq => dirk_forward_lt_succ_of_paid_probe ha h.hasQuadratureOrder (by omega)
+      (acWordZeroSpace_mono A (Nat.le_succ j)) (mat_acWordZeroSpace h j (by omega))
+      (diag_acWordZeroSpace A j)
+      (acWordZeroSpace_mono A (by omega : 2≤j+1) (monomialStageDefect_mem_acWordZeroSpace A 1))
+      (acWordZeroSpace_mono A (by omega : 3≤j+1) (monomialStageDefect_mem_acWordZeroSpace A 2))
+      (probe_acWordZeroSpace (j:=j) (k:=0) h (by omega)))
 
 end RKResearch.Certified.Graded

@@ -295,8 +295,8 @@ gives all the required conditions over the reals.
 
 The [fixed-dimension refinement](RK-LINEAR-TEST-DIMENSION.md)
 uses matrix polynomial identities to reduce the test dimension.
-Two affine variables suffice through order eight and 85 suffice
-through order 256 (86 for homogeneous tests after adjoining a
+Two affine variables suffice through order eight and 84 suffice
+through order 256 (85 for homogeneous tests after adjoining a
 constant state). This is a written implication between test
 classes, not a proof these dimensions are necessary for the
 stage bounds.

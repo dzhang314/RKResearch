@@ -8,12 +8,11 @@ order nine. Thus the linear-test minima for strict SDIRK orders
 [eight](sdirk8-linear-order-witness/README.md) already hold for
 affine tests in two dimensions.
 
-In general, recovering all the word conditions through order $p$ takes
-at most $\max(1,\lfloor(p-2)/3\rfloor+1)$ affine variables. In
-particular 85 affine variables suffice for the
+For $d\ge3$, affine tests in $d$ variables suffice through order
+$3d+4$. In particular 84 affine variables suffice for the
 [874-stage DIRK obstruction](DIRK-LINEAR-WORD-BOUND.md) at order 256.
 Adjoining a constant state gives a sufficient homogeneous dimension
-of 86. These are sufficient dimensions, not minimal dimensions for
+of 85. These are sufficient dimensions, not minimal dimensions for
 the stage-count bounds themselves. The dimension reduction below is
 a written proof, not part of the Lean certificate.
 
@@ -55,8 +54,8 @@ weight $w$ for $d\times d$ matrices. At order $w+2$, assign the
 coefficients of $P$ as the residuals on canonical words ending in
 index 1, and put all other residuals through that order equal to
 zero. The only other representative of each chosen word replaces
-its final 1 by $(0,0)$. For affine and homogeneous initial data,
-respectively, the full residual at that order is thus
+its final 1 by $(0,0)$. The forcing contribution (zero initial state) and the initial-state
+contribution (zero forcing) to the residual are respectively
 $$
  P(X)(\mathbf g_1+X_0\mathbf g_0),
  \qquad
@@ -105,6 +104,34 @@ $$
 All forcing polynomials through order $p$ have weight at most $p-2$.
 This proves the claimed dimension bound by upper bidiagonal tests.
 
+### A stronger bound when $d\ge3$
+
+Suppose a polynomial identity has multidegree of weight $w\le3d+2$.
+We can treat one multidegree at a time by scaling the matrices
+independently. By (3) and the preceding separator, the only
+remaining case is $N-M=d$. Since $w\ge N+(N-n_0)\ge M+2d$,
+we have $M\le d+2$.
+
+Choose a most frequent letter and make it diagonal. Fix an ordered
+sequence of the other $d$ letters. Encode the coefficients of all
+words with this sequence in a polynomial of degree $M$ in
+$Y_0,\ldots,Y_d$, where the exponent of $Y_i$ is the length of
+the $i$th run of the diagonal letter. To test $Y_i=Y_j$ for $i<j$,
+choose a path of $d$ directed edges in which only positions
+$i$ and $j$ share a vertex. Its edge multiset determines the
+traversal from the chosen start: the path must complete its one
+cycle before leaving along the suffix. All edges are distinct,
+so the edge-entry monomial determines the order of the other
+letters, even when some letters are equal. Its coefficient is
+exactly the polynomial restricted to $Y_i=Y_j$.
+
+An identity must vanish on each such identification, so all
+$Y_i-Y_j$ divide this polynomial. Their product has degree
+$d(d+1)/2>d+2$ for $d\ge3$, whereas the polynomial has degree
+at most $d+2$. It is zero. This excludes identities through
+weight $3d+2$, which is enough to recover word conditions
+through order $3d+4$.
+
 ## Sharp cutoffs in dimensions one and two
 
 For scalars, before weight three each multidegree has at most one
@@ -139,3 +166,54 @@ $UUVV$ and $VVUU$, respectively. Once their coefficients and the
 coefficient of $VUUV$ vanish, the monomials $a^2vu$, $b^2vx$,
 and $abvu$ isolate $UVUV$, $VUVU$, and $UVVU$. Thus the six words
 in this multidegree are independent as well.
+
+## Homogeneous tests in dimensions one and two
+
+The homogeneous-only cutoffs in dimensions one and two are also
+five and nine, respectively. This needs a separate argument:
+without independent forcing terms, different terminal-index groups
+could cancel.
+
+Write $P_j(X)$ for the prefix polynomial of the canonical words
+ending in index $j\ge1$ at the given order. In the homogeneous
+residual the two representatives contribute
+$\sum_jP_j(X)(X_j+X_{j-1}X_0)$. The triangular substitution
+$$
+ Y_0\coloneqq X_0,\qquad Y_j\coloneqq X_j+X_{j-1}X_0
+ \quad(j\ge1)
+ \tag{5}
+$$
+is invertible recursively and preserves weights. Thus the possible
+residuals, in the new variables, are precisely the polynomials
+whose words end in a positive-index letter.
+
+For scalars through weight four there is at most one such word
+in each multidegree. The nonzero commutator $[Y_1,Y_2]$ at weight
+five shows the first loss. In dimension two and weight at most
+eight, the separator leaves only $N-M=2$. If $n_0=M$, make $Y_0$
+diagonal and place the other letters off-diagonal. The two
+off-diagonal steps return to the first vertex, and there is no
+diagonal letter after the second step. The entry monomial therefore
+records the two run lengths and both edge letters, distinguishing
+the words.
+
+If $n_0<M$, the weight bound forces the multidegrees $(2,3,0)$
+or $(1,2,1)$ on $Y_0,Y_1,Y_2$: in this case
+$$
+ w-6=2(M-n_0)+(M-n_1)+\sum_{i\ge3}(i-2)n_i\le2 .
+ \tag{6}
+$$
+In the first case every admitted word ends in $Y_1$. Factoring
+it and evaluating at invertible $Y_1$ would give a nonzero identity
+of weight six, already excluded above. The identity would then
+hold for all $Y_1$ by polynomiality. In the second case take
+$Y_1$ diagonal. Fix either order of the two singleton letters.
+The choices $(E_{12},E_{22})$, $(E_{11},E_{12})$, and
+$(E_{12},E_{21})$ for those letters, read in entries $(1,2)$,
+$(1,2)$, and $(1,1)$ respectively, give zero sums of coefficients
+for each fixed one of the three diagonal run lengths. The three
+terms with a run of length two vanish first. The three remaining
+coefficients have pairwise sums zero, so all vanish. Thus no
+homogeneous-only loss occurs through order eight. The affine
+counterexample already constructed at order nine also vanishes
+on homogeneous tests and proves the matching first loss.

@@ -1,0 +1,13 @@
+# Fixed donor-only test on the two physical tenth residues
+
+Unexecuted: one check of the [original donor compensation](../erk12-nineteen-aligned-five-seven-two-escape-core-coupled-nonzero-ordinary-radial-genuine-cubic-silent-distinct-distinct-zero-affine-local47-odd-no-old-marker-filled-degree-thirteen-original-donor-compensation/README.md) on exactly the two retained degree-thirteen tenth residues, read from the [verified compensated receipt](../erk12-nineteen-aligned-five-seven-two-escape-core-coupled-nonzero-ordinary-radial-genuine-cubic-silent-distinct-distinct-zero-affine-local47-odd-no-old-marker-filled-degree-thirteen-compensated-tenth-selector/OBSERVED.txt). This is not a new elimination, and failure of a guard or determinant gives no exclusion. No eleventh-root, upper calibration, other residue field or characteristic-zero reconstruction is run. Real unrestricted ERK12 remains **19–20**.
+
+Verify the fixed old field and scalar guards from the unscaled tenth program's hashed prefix **before** its ell-plus division. Check \(Q(1)\), the original \(Z_*\) and rebate \(\Delta_T\) norms, and the normalized denominator whose norm includes \(1-2\xi\). Use the exact original scalar input/advance functions extracted from the pinned [canonical symmetric rows](../erk12-nineteen-aligned-five-seven-two-escape-core-coupled-nonzero-ordinary-radial-genuine-cubic-silent-distinct-distinct-symmetric-regular-f-projection/replay.py); reproduce their actual five-row fits and first lower \(A_i,B_i,E_i,F_i\) data in the two-coefficient harmonic and late quotients. Divisions are checked, and the true normalized \(\lambda_i=u\ell_i\) must be constant in the late quotient. If none of these three values is a unit, stop openly.
+
+Recover exactly the fixed tenth roots from the checked monic quadratic and its discriminant in the single odd-degree field. For each one pay the actual \(\bar A_*\) head denominator before evaluating \((V_{10},W_{10})\). Recover the two true older moment coordinates by the unit rebate matrix and independently verify their two original right sides. From the two compensated genuine lower rows and the original marker donor row, compute the normalized three-by-three physical donor determinant. A unit pays the conditional next-receiver tap bound of the source; a zero determinant or nonunit head guard leaves that root open. Even a unit gives no exclusion or claim that an actual eleventh clock is integral.
+
+One fixed twelve-second wall cap. No fallback, extra candidate, inverse at a known nonunit, or retry.
+
+    sha256sum -c SHA256SUMS
+    sha256sum -c JOIN_INPUTS.sha256
+    timeout 12s python -B replay.py

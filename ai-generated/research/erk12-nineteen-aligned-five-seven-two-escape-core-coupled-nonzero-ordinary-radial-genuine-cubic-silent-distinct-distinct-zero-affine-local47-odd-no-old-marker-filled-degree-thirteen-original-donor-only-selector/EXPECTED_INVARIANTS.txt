@@ -1,0 +1,5 @@
+Unexecuted, fixed two tenth residues only. Verify exact canonical polar prefix/canonical input and advance function bytes.
+Pay Q(1), Z*, old Delta and compensated lambda norms; no assumption of distinguishable reduced older clocks.
+Keep exact two physical stage-ten moment equations and actual three-by-three donor determinant.
+A failure is open; a unit determinant supplies the conditional tap bound only. No eleventh-root or upper check.
+One 12-second wall cap, no fallback scan or repeat.

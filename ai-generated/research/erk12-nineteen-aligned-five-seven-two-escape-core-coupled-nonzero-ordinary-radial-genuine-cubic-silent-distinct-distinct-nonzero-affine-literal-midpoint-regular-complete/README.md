@@ -1,0 +1,13 @@
+# The paid regular nonzero-affine literal midpoint is empty
+
+Retain the regular real nineteen-stage silent distinct/distinct genuinely coupled radial harmonic-cubic \(F\) chart with nonzero true grade-eight affine quotient and **exact** \(t=1/2\). The original paid ingress includes the full-rank safe earlier square solve, the genuine degree-two tenth with its affine recovery, the symmetric first-eight profile/coprimality and the genuine whole-middle/reverse rows. The [exact inverse-ledger join](../erk12-nineteen-aligned-five-seven-two-escape-core-coupled-nonzero-ordinary-radial-genuine-cubic-silent-distinct-distinct-nonzero-affine-midpoint-trace-zero-inverse-ledger-complete/README.md) verifies that all eleven literal source inverses are nonzero on that ingress; the compatible singular earlier-square and true tenth-degree-drop branches are **outside** it.
+
+The [exact univariate support](../erk12-nineteen-aligned-five-seven-two-escape-core-coupled-nonzero-ordinary-radial-genuine-cubic-silent-distinct-distinct-nonzero-affine-literal-midpoint-exact-r-support-phase-one-selector/receipt.txt) has a unit \(r\)-leader and four factors at 61 of degrees \(2,2,9,23\), covering all 36 geometric residues at an extending place. It is a specialized two-norm support, not asserted equal to canonical \(F(1/2,r)\).
+
+* If the actual reverse trace is identically zero, the [original old-contact receipt](../erk12-nineteen-aligned-five-seven-two-escape-core-coupled-nonzero-ordinary-radial-genuine-cubic-silent-distinct-distinct-nonzero-affine-literal-midpoint-trace-zero-phase-two-selector/receipt.txt) gives a unit six-by-six determinant on each factor.
+* Otherwise, the [verified joint match receipt](../erk12-nineteen-aligned-five-seven-two-escape-core-coupled-nonzero-ordinary-radial-genuine-cubic-silent-distinct-distinct-nonzero-affine-literal-midpoint-nonzero-trace-joint-match-selector-typed-coefficients/receipt.txt) pays the original lower guards and degree-two reduced trace in all four fields. Thus no projective infinity case survives the trace. The first literal fixed-pair minor already gives image-column rank \(12/12\) in all four trace algebras. The joint evaluation-wedge test includes collapsed pair residues and gives no survivor.
+
+These cases exhaust the genuine nonzero affine quotient **at this exact paid regular midpoint**. No arithmetic was added in this join. It does not cover the other literal-marker orbit, other scales, or the pre-\(F\) singular branches; the genuinely zero affine quotient is governed by its separate proof. The unrestricted real ERK12 interval remains **19–20**.
+
+    sha256sum --strict -c SHA256SUMS
+    sha256sum --strict -c JOIN_INPUTS.sha256

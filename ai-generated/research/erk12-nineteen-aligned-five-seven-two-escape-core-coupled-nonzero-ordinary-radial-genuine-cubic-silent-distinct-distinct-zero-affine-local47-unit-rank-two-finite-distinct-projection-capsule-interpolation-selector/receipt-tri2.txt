@@ -1,0 +1,14 @@
+Complete replay stdout SHA256: da98d930854b14c25e24cd98347f74f04cc29d091b04ecf031f0a5624a799952
+phase1 tri2 geometric scale degree 5 coefficient d2-zero OPEN degree 0 active sha256 a5fd76c192dc3e474256942dd1a9a6c4b1f1d68f5dd3011e15d6ba5bd5a07815
+TRI2 same-path check: all 1+1+3 field R coefficients and both coefficient norms match
+PART 0 Q12 degree 5 coefficient U0,U2,offT9 1 1 1 actual R,E,projection degrees 18 6 12 Delta-overlap scale degree 0
+projection only; no r factoring or inverse/reverse claims; counters {'scalar_mul_bound': 6471, 'weighted_charge': 32355, 'scalar_unit_inversions': 6, 'base_degree': 5}
+CAPSULE v1 tri2 5 bytes 520 sha256 60e5857443aeb977bb306dd59999f62e738e384ef33271183454a2928ea8b68f
+COEFFICIENTS B00 13 e9201652c070c66ba2377e636d6be486ccb91e741bc9830c1d0f4c14a2105e15
+COEFFICIENTS B01 13 6a6ff774a95682140d7afed714f9ff225cb67e2cc3d602a7bb368c1a2229a52c
+COEFFICIENTS B02 13 f81bf8417f4117c09f9bb05b3f4d10ce5e7517e375f57abeda95dca7e20065f6
+COEFFICIENTS B11 13 4f9314ecb7f0652797a20ae26e5e1be54f6519cc509086a962d0efb73d665b45
+COEFFICIENTS B12 13 bbc23c45537b29d4f07c4ee213388610999fee5bd0e16db427df185fec183d5e
+COEFFICIENTS B22 13 e55d988c1644f0c00fde9d52d15955595952792564ac03bb8fea0fdd547e3e59
+COEFFICIENTS R23 19 3cfdc4918c85768d0f68aa0b350667ef152a9a6be48946182de15ec396920c53
+COEFFICIENTS E 7 157a1dd40be0fd4474db18d9f0a368827001c080a82c8aa6d23bc9fe25b1c2e0

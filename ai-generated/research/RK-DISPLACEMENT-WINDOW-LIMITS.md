@@ -45,6 +45,16 @@ For instance \(q=2,r=3\) gives the sharp raw example at \(N=15\),
 but forces primitive residual rank at least 6 instead of the paid
 budget of 2. It is not a counterexample for actual RK bands.
 
+
+The strict one-gap estimate has the same limitation. Use even
+blocks \(m=2q+2\) instead. Every adjacent upper cut has rank at most
+\(q+1\); a one-gap cut can see at most \(2q+1\) coordinates in its
+block, so has rank at most \(q\). With \(q=g\) and \(r=2g+1\),
+the raw width is \((2g+2)(2g+1)\), exactly one below the strict
+window threshold at \(k=g+1\). The cyclic and commutator arguments
+are unchanged. A balanced adjacent cut still forces primitive
+residual rank at least \(r(q+1)\), too large for the shared budget.
+
 ## A restriction available in an actual band
 
 Use the [shared residual band](../lean/RKCert/ReviewedNative/Chronological/Band.lean)
@@ -82,3 +92,61 @@ diagonal. The bound is on **retained** physical diagonals only.
 It supplies an additional constraint from the shared residual
 space, but does not yet improve the unrestricted leading stage
 coefficient.
+
+## The separate rank estimates can both be attained
+
+For each \(g\ge1\) there is a complete residual band with \(d=2g\)
+that attains both estimates \(g+1\) and \(2g+1\). Use degree-\(\le2g\)
+polynomials, first the evaluation at zero, then for each distinct
+positive node \(a_i\) the pair of functionals
+\((\int_0^{a_i},\operatorname{ev}_{a_i})\), in increasing node order.
+Let \(X\) give both rows of that pair the clock \(a_i\), and let the
+strict primitive \(B\) send the integral coordinate to the following
+evaluation coordinate. In this construction write \(T\) for the
+differentiation operator transported to these coordinates. Both polynomial residuals lie in the space
+\(W\) of integral coordinates. The coordinate map is invertible:
+a polynomial in its kernel has a primitive with double zeros at
+all \(g+1\) nodes and degree at most \(2g+1\), so is zero.
+
+On the evaluation coordinates \(I-BT\) returns \(f(0)\); on the
+integral coordinates it returns the original integrals. Thus its
+rank is \(g+1\). Also \(W\cap TW=\{0\}\): a polynomial representing
+the input in \(W\) and its derivative both vanish at all \(g+1\)
+nodes, so that polynomial is zero.
+
+To check the displacement itself, let \(P\) denote the polynomial
+operator represented by \(X\), and write \(\mathcal I\) for formal
+integration from zero. If \((I+PT-TP)f=0\) in polynomial coordinates
+(where \(T\) is differentiation), evaluation at all nodes shows
+that \(Pf-xf\) and its derivative vanish there. Its degree is at
+most \(2g+1\), so \(Pf=xf\), \(\deg f\le2g-1\), and
+\(Pf'=xf'\). The integral coordinates now give, for
+\(H=\mathcal I^2 f\), \(H(a_i)=0\) and \(H'(a_i)=a_i f(0)\).
+If \(f(0)\ne0\), change sign so it is positive. Then \(H\) is
+positive just after zero and just after each \(a_i\), but negative
+just before each \(a_i\). Each open interval between successive
+nodes has another zero. Together with the double zero at zero
+this gives at least \(2g+2\) zeros counted with multiplicity,
+although \(\deg H\le2g+1\). If \(f(0)=0\), zero is a triple root
+and each \(a_i\) a double root, again forcing \(H=0\).
+Thus the displacement has rank \(2g+1\). This example is an abstract
+band of *linear* width, not an actual high-order RK tableau. It
+rules out a uniform improvement of either separate rank estimate
+from the mere fact that the two residuals share \(W\).
+
+Even an actual paid RK band need not have overlap. For the
+classical 3/8 tableau at order four, the grade-two quadratic
+defect is \((0,-1,2,-3)^T/9\). Eliminate its second coordinate
+and keep the other three rows. At \(j=d=2\) this gives
+\[
+ H=\begin{pmatrix}1&0&0\\3&4/3&1/3\\-2&0&1/3\end{pmatrix},
+ \qquad
+ B=\begin{pmatrix}0&0&0\\1/3&0&0\\0&1&0\end{pmatrix},
+ \qquad X=\operatorname{diag}(0,2/3,1).
+\]
+The actual next defect space after cleanup is
+\(W=\operatorname{span}\{(0,-1,3)^T\}\). The clock residuals already
+span \(W\), and \(T(0,-1,3)^T=(-3,3,6)^T\). Exact arithmetic gives
+\(\operatorname{rank}(I-BT)=2\) and \(\det(I+XT-TX)=-3\).
+This small example saturates both estimates for \(g=1\); it does
+not settle the question at quadratic window widths.

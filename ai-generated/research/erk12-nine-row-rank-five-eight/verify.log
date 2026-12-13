@@ -1,0 +1,9 @@
+R=0 witness: spill at stage 10, first h,v departure at 11, T_11,10=1
+stage 10: 1397/384 -27 837/128 3051/128 -103/192 -20/3 -35/384 25/32 0
+stage 11: 1235/12288 27/128 -405/4096 -135/4096 145/12288 9241/384 5/6144 -15/2048 -25 1
+quadratic residuals at stages 10,11: 25/24 -895/49152
+D=0 witness: spill and departure at stage 10, independent second pair at 11
+stage 10: 3059/30720 0 1323/10240 3753/10240 -41/3072 -47/240 -41/30720 3/512 -9/64
+stage 11: 510059/12000000 0 -719577/4000000 -4226877/4000000 103249/1200000 91601/187500 103249/12000000 -16883/200000 4767/50000 1
+primitive residuals at stages 10,11: -3/8192 -17161/16000000
+All 85 rooted weight vectors through size seven checked for both witnesses

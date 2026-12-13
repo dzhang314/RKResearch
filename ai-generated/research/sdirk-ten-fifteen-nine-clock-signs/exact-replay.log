@@ -1,0 +1,5 @@
+1 ['left of all', 'left of all'] odd odd odd
+2 ['gap 1', 'gap 1'] odd odd odd
+3 ['gap 1', 'gap 2'] even even odd
+4 ['gap 1', 'gap 2'] even even odd
+5 ['left of all', 'gap 1'] even odd odd

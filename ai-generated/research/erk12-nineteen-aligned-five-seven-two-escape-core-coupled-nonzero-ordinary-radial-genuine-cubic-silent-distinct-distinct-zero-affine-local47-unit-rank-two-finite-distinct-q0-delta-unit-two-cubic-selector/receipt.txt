@@ -1,0 +1,17 @@
+fixed q0 compensated affine cubics, nonzero old section 1b111520 27182911 102b0a15 22262108
+actual z projection degree 9 wire 1c142d260909220628242d1a060c0e140d01201e291727031006052405022c212a101f1b1b2a1a0d
+fixed z factor 1 1a2e2b2a01000000 h common/paid 1 1
+inverse constant/reflected guard degree 1
+unit-reverse-leader support EMPTY
+fixed z factor 1 1e0f1d2601000000 h common/paid 1 1
+inverse constant/reflected guard degree 1
+unit-reverse-leader support EMPTY
+fixed z factor 1 2128102c01000000 h common/paid 1 1
+inverse constant/reflected guard degree 1
+unit-reverse-leader support EMPTY
+fixed z factor 3 140c1800040000240f09132301000000 h common/paid 1 1
+inverse constant/reflected guard degree 1
+unit-reverse-leader support EMPTY
+fixed z factor 3 1a06132e11260d240e15171101000000 h common/paid 0 0
+necessary geometric z/h pairs on chosen embedding 0 whole quartic orbit 0
+EMPTY fixed paid q0 Delta-unit orbit by genuine inverse/reverse

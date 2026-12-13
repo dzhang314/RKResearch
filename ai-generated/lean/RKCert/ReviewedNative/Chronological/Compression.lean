@@ -99,10 +99,40 @@ structure RowCompression (E : Fin (d + 1) → Stages K (s + 1))
   strict : ∀ i j, i ≤ j → B i j = 0
   causal : ∀ i k, S (E k) (label i) = ∑ j, B i j * E k (label j)
 
-theorem rowCompression_exists (E : Fin (d + 1) → Stages K (s + 1))
+/-- A weakly causal map preserves every closed zero prefix. -/
+def WeakCausal (T : Stages K s →ₗ[K] Stages K s) : Prop :=
+  ∀ i v, (∀ j, j ≤ i → v j = 0) → T v i = 0
+
+theorem normalize_comp_weak (U : Submodule K (Stages K s)) {T : Stages K s →ₗ[K] Stages K s}
+    (weak : WeakCausal T) : WeakCausal ((normalize U).comp T) := by
+  intro i v h
+  apply normalize_prefix_zero
+  intro j hj
+  exact weak j v (fun l hl => h l (hl.trans hj))
+
+/-- Greedy chronological compression without a prescribed first physical row.
+The diagonal is the original diagonal restricted to the selected labels. -/
+structure WeakRowCompression (E : Fin (d + 1) → Stages K (s + 1))
+    (S : Stages K (s + 1) →ₗ[K] Stages K (s + 1)) where
+  label : Fin (d + 1) ↪o Fin (s + 1)
+  labels : Set.range label = ↑(pivots (K := K) (rowsOf (Fintype.linearCombination K E)))
+  independent : LinearIndependent K (fun i k => E k (label i))
+  B : Fin (d + 1) → Fin (d + 1) → K
+  weak : ∀ i j, i < j → B i j = 0
+  diagonal : ∀ i, B i i = S (Pi.single (label i) (1 : K)) (label i)
+  causal : ∀ i k, S (E k) (label i) = ∑ j, B i j * E k (label j)
+
+private theorem strictCausal_diagonal_zero {S : Stages K s →ₗ[K] Stages K s}
+    (strict : StrictCausal S) (i : Fin s) : S (Pi.single i (1 : K)) i = 0 := by
+  apply strict
+  intro j hj
+  exact Pi.single_eq_of_ne (ne_of_lt hj) _
+
+/-- The strict greedy factorization itself never needs a nonzero first row. -/
+private theorem rowCompression_exists_core (E : Fin (d + 1) → Stages K (s + 1))
     (S : Stages K (s + 1) →ₗ[K] Stages K (s + 1)) (strict : StrictCausal S)
-    (sep : Function.Injective (Fintype.linearCombination K E))
-    (anchor : E 0 0 ≠ 0) : Nonempty (RowCompression E S) := by
+    (sep : Function.Injective (Fintype.linearCombination K E)) :
+    Nonempty (WeakRowCompression E S) := by
   classical
   let F := Fintype.linearCombination K E
   let f := rowsOf F
@@ -119,17 +149,6 @@ theorem rowCompression_exists (E : Fin (d + 1) → Stages K (s + 1))
   have ready (i : Fin (s + 1)) (k : Fin (d + 1)) : f i (Pi.single k (1 : K)) = E k i := by
     change F (Pi.single k (1 : K)) i = E k i
     simp only [F, Fintype.linearCombination_apply_single, one_smul]
-  have hzero : (0 : Fin (s + 1)) ∈ P := by
-    apply (mem_pivots f 0).mpr
-    intro h
-    have e : Set.Iio (0 : Fin (s + 1)) = ∅ := by
-      ext i
-      simp
-    rw [earlier, e, Set.image_empty, Submodule.span_empty, Submodule.mem_bot] at h
-    exact anchor (by rw [← ready 0 0, h]; rfl)
-  have first : lab 0 = 0 := by
-    obtain ⟨j, hj⟩ := onto hzero
-    exact le_antisymm ((lab.monotone (Fin.zero_le j)).trans_eq hj) (Fin.zero_le _)
   let incl (i : Fin (d + 1)) : P := ⟨lab i, on i⟩
   have li : LinearIndependent K (f ∘ lab) :=
     (pivots_independent f).comp incl (fun i j h => lab.injective (congrArg Subtype.val h))
@@ -158,18 +177,93 @@ theorem rowCompression_exists (E : Fin (d + 1) → Stages K (s + 1))
     simp [L, lt]
   choose a ha using paid
   let B (i j : Fin (d + 1)) : K := if j < i then a i j else 0
-  refine ⟨⟨lab, first, ind, B, fun i j h => by simp [B, not_lt_of_ge h], ?_⟩⟩
-  intro i k
-  have e := LinearMap.congr_fun (ha i) (Pi.single k (1 : K))
-  change (∑ j, a i j • (if j < i then f (lab j) else 0)) (Pi.single k (1 : K)) =
-    S (F (Pi.single k (1 : K))) (lab i) at e
-  simp only [F, Fintype.linearCombination_apply_single, one_smul] at e
-  rw [← e, LinearMap.sum_apply]
-  apply Finset.sum_congr rfl
-  intro j _
-  by_cases h : j < i
-  · simp [B, h, ready]
-  · simp [B, h]
+  refine ⟨⟨lab, P.range_orderEmbOfFin count, ind, B,
+    fun i j h => by simp [B, not_lt_of_ge h.le], ?_, ?_⟩⟩
+  · intro i
+    simp [B, strictCausal_diagonal_zero strict]
+  · intro i k
+    have e := LinearMap.congr_fun (ha i) (Pi.single k (1 : K))
+    change (∑ j, a i j • (if j < i then f (lab j) else 0)) (Pi.single k (1 : K)) =
+      S (F (Pi.single k (1 : K))) (lab i) at e
+    simp only [F, Fintype.linearCombination_apply_single, one_smul] at e
+    rw [← e, LinearMap.sum_apply]
+    apply Finset.sum_congr rfl
+    intro j _
+    by_cases h : j < i
+    · simp [B, h, ready]
+    · simp [B, h]
+
+theorem rowCompression_exists (E : Fin (d + 1) → Stages K (s + 1))
+    (S : Stages K (s + 1) →ₗ[K] Stages K (s + 1)) (strict : StrictCausal S)
+    (sep : Function.Injective (Fintype.linearCombination K E))
+    (anchor : E 0 0 ≠ 0) : Nonempty (RowCompression E S) := by
+  classical
+  obtain ⟨L⟩ := rowCompression_exists_core E S strict sep
+  let F := Fintype.linearCombination K E
+  let f := rowsOf F
+  have hzero : (0 : Fin (s + 1)) ∈ pivots (K := K) f := by
+    apply (mem_pivots f 0).mpr
+    intro h
+    have e : Set.Iio (0 : Fin (s + 1)) = ∅ := by
+      ext i
+      simp
+    rw [earlier, e, Set.image_empty, Submodule.span_empty, Submodule.mem_bot] at h
+    have eval := LinearMap.congr_fun h (Pi.single (0 : Fin (d + 1)) (1 : K))
+    change F (Pi.single (0 : Fin (d + 1)) (1 : K)) 0 = 0 at eval
+    apply anchor
+    simpa only [F, Fintype.linearCombination_apply_single, one_smul] using eval
+  have inRange : (0 : Fin (s + 1)) ∈ Set.range L.label := by
+    rw [L.labels]
+    exact hzero
+  obtain ⟨j, hj⟩ := inRange
+  have first : L.label 0 = 0 :=
+    le_antisymm ((L.label.monotone (Fin.zero_le j)).trans_eq hj) (Fin.zero_le _)
+  refine ⟨⟨L.label, first, L.independent, L.B, ?_, L.causal⟩⟩
+  intro i j hij
+  rcases hij.lt_or_eq with h | rfl
+  · exact L.weak i j h
+  · exact (L.diagonal i).trans (strictCausal_diagonal_zero strict _)
+
+/-- Subtract the physical diagonal, apply the strict factorization, and
+then restore the same diagonal at the retained labels. -/
+theorem weakRowCompression_exists (E : Fin (d + 1) → Stages K (s + 1))
+    (S : Stages K (s + 1) →ₗ[K] Stages K (s + 1)) (weak : WeakCausal S)
+    (sep : Function.Injective (Fintype.linearCombination K E)) :
+    Nonempty (WeakRowCompression E S) := by
+  classical
+  let gamma (i : Fin (s + 1)) := S (Pi.single i (1 : K)) i
+  let S₀ := S - LinearMap.mulLeft K gamma
+  have strict : StrictCausal S₀ := by
+    intro i v h
+    let w := v - v i • Pi.single i (1 : K)
+    have wz (j : Fin (s + 1)) (hj : j ≤ i) : w j = 0 := by
+      rcases hj.lt_or_eq with hj | rfl
+      · simp [w, h j hj, Pi.single_eq_of_ne (ne_of_lt hj)]
+      · simp [w]
+    have z : S v i - v i * gamma i = 0 := by
+      simpa only [w, map_sub, map_smul, Pi.sub_apply, Pi.smul_apply, smul_eq_mul, gamma]
+        using weak i w wz
+    change S v i - gamma i * v i = 0
+    rwa [mul_comm (gamma i) (v i)]
+  obtain ⟨L⟩ := rowCompression_exists_core E S₀ strict sep
+  let B (i j : Fin (d + 1)) := L.B i j + if j = i then gamma (L.label i) else 0
+  refine ⟨⟨L.label, L.labels, L.independent, B, ?_, ?_, ?_⟩⟩
+  · intro i j h
+    simp [B, L.weak i j h, ne_of_gt h]
+  · intro i
+    simp [B, (L.diagonal i).trans (strictCausal_diagonal_zero strict _), gamma]
+  · intro i k
+    have old := L.causal i k
+    change S (E k) (L.label i) - gamma (L.label i) * E k (L.label i) =
+      ∑ j, L.B i j * E k (L.label j) at old
+    have diagSum : (∑ j : Fin (d + 1), (if j = i then gamma (L.label i) else 0) *
+        E k (L.label j)) = gamma (L.label i) * E k (L.label i) := by
+      rw [Finset.sum_eq_single i]
+      · simp
+      · intro j _ hn
+        simp [hn]
+      · simp
+    simp only [B, add_mul, Finset.sum_add_distrib, diagSum, ← old, sub_add_cancel]
 
 end
 end RKResearch.Certified.Graded.Chronological

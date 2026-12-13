@@ -4,6 +4,7 @@ public import RKCert.ReviewedNative.Chronological.GroupedDisplacementRank
 public import RKCert.ReviewedNative.Chronological.KernelPair
 public import RKCert.ReviewedNative.Chronological.LargeWindowBlocks
 
+import RKCert.ReviewedNative.Chronological.DisplacementCut
 import Lean.Elab.Tactic.Omega
 
 @[expose] public section
@@ -168,5 +169,21 @@ theorem displacement_rank_of_upper_cuts_square
       (Subtype.val : {i : Fin (4 * k * k) // a ≤ i.val} → _)).rank ≤ k) :
     2 * k ≤ (1 + Matrix.diagonal x * T - T * Matrix.diagonal x).rank :=
   displacement_rank_of_upper_cuts hk le_rfl T x hcut
+
+/-- With a weak triangular primitive, the adjacent window of length
+at least 4k² already forces k residual directions. No gap or clock
+distinctness is used. -/
+theorem weak_window_rank_jump
+    {K : Type*} [Field K] {n k g : ℕ} (hk : 0 < k) (width : 4 * k * k ≤ n)
+    (B T : Matrix (Fin n) (Fin n) K) (x : Fin n → K)
+    (weak : ∀ i j, i < j → B i j = 0)
+    (prim : (1 - B * T).rank ≤ g + 1)
+    (disp : (1 + Matrix.diagonal x * T - T * Matrix.diagonal x).rank ≤ 2 * g + 1) :
+    k ≤ g := by
+  by_contra hn
+  have budget : g + 1 ≤ k := by omega
+  have low := displacement_rank_of_upper_cuts hk width T x (fun a =>
+    ((displacement_upper_cut_rank_le_of_weak B T weak a).trans prim).trans budget)
+  omega
 
 end RKResearch.Certified.Graded.Chronological

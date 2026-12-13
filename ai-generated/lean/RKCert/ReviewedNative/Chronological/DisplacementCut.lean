@@ -111,15 +111,15 @@ theorem displacement_cut_rank_le
   (displacement_cut_rank_le_prefix_rows B T p hB).trans
     (Matrix.rank_submatrix_le _ _ _)
 
-/-- Initial and final chronological cuts, including empty cuts. -/
-theorem displacement_upper_cut_rank_le {n : ℕ} (B T : Matrix (Fin n) (Fin n) K)
-    (strict : ∀ i j, i ≤ j → B i j = 0) (a : ℕ) :
+/-- The adjacent upper cut only needs weak lower triangularity. -/
+theorem displacement_upper_cut_rank_le_of_weak {n : ℕ} (B T : Matrix (Fin n) (Fin n) K)
+    (weak : ∀ i j, i < j → B i j = 0) (a : ℕ) :
     (T.submatrix
       (Subtype.val : {i : Fin n // i.val < a} → Fin n)
       (Subtype.val : {i : Fin n // a ≤ i.val} → Fin n)).rank ≤ (1 - B * T).rank := by
   have cross (i j : Fin n) (hi : i.val < a) (hj : ¬ j.val < a) : B i j = 0 := by
-    apply strict i j
-    change i.val ≤ j.val
+    apply weak i j
+    change i.val < j.val
     omega
   let e : {i : Fin n // a ≤ i.val} ≃ {i : Fin n // ¬ i.val < a} :=
     Equiv.subtypeEquivRight (fun _ => Nat.not_lt.symm)
@@ -127,6 +127,14 @@ theorem displacement_upper_cut_rank_le {n : ℕ} (B T : Matrix (Fin n) (Fin n) K
   change (U.submatrix (Equiv.refl _) e).rank ≤ _
   rw [Matrix.rank_submatrix]
   exact displacement_cut_rank_le B T (fun i => i.val < a) cross
+
+/-- Initial and final chronological cuts, including empty cuts. -/
+theorem displacement_upper_cut_rank_le {n : ℕ} (B T : Matrix (Fin n) (Fin n) K)
+    (strict : ∀ i j, i ≤ j → B i j = 0) (a : ℕ) :
+    (T.submatrix
+      (Subtype.val : {i : Fin n // i.val < a} → Fin n)
+      (Subtype.val : {i : Fin n // a ≤ i.val} → Fin n)).rank ≤ (1 - B * T).rank :=
+  displacement_upper_cut_rank_le_of_weak B T (fun i j hij => strict i j hij.le) a
 
 private theorem card_gap_prefix {n t : ℕ} (ht : t ≤ n) :
     Fintype.card {i : Fin n // i.val < t} = t := by

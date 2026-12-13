@@ -1,0 +1,96 @@
+{
+  "status": "passed",
+  "tested_base_revision": "8dee491ec5dce62f8dc3e8237d4cfa7018ce405f",
+  "historical_ledger_base": "one-gap/RING-BUILD.tsv at its original publication",
+  "tracked_ledger_replacements": [
+    {
+      "module": "RKCert.ReviewedNative.Chronological.Compression",
+      "sha256": "142537089390d5d68ec6c480464e57c54fa945094388996532080f9a7deb38c4",
+      "repository_path": "ai-generated/lean/RKCert/ReviewedNative/Chronological/Compression.lean"
+    },
+    {
+      "module": "RKCert.ReviewedNative.GradedSeparation",
+      "sha256": "c88a0c2f046e37448fd32115a5079974ca2e61c6322d259efef73f9140f2c67c",
+      "repository_path": "ai-generated/lean/RKCert/ReviewedNative/GradedSeparation.lean"
+    },
+    {
+      "module": "RKCert.ReviewedNative.Chronological.GradedStep",
+      "sha256": "36dce0b9a6e3b2033b44e46a332ed33d7ab0fcc709d32fc05c425ad009415f83",
+      "repository_path": "ai-generated/lean/RKCert/ReviewedNative/Chronological/GradedStep.lean"
+    },
+    {
+      "module": "RKCert.ReviewedNative.EndpointCauchy",
+      "sha256": "e123cc4f1344270156aa90799017cfe64c52f95911ec0f8f97c23b02ecaa5b40",
+      "repository_path": "ai-generated/lean/RKCert/ReviewedNative/EndpointCauchy.lean"
+    },
+    {
+      "module": "RKCert.ReviewedNative.Chronological.DisplacementCut",
+      "sha256": "194872a02d5d56346ad2ea49d44a02004d7d1e68973f6a6281bc280dd8314dd1",
+      "repository_path": "ai-generated/lean/RKCert/ReviewedNative/Chronological/DisplacementCut.lean"
+    },
+    {
+      "module": "RKCert.ReviewedNative.Chronological.LargeWindowDisplacement",
+      "sha256": "9abc3aeaa5af9c9bbac45e999f0e2cbffed9907166eb1ca9fcd1c72b7878f4a5",
+      "repository_path": "ai-generated/lean/RKCert/ReviewedNative/Chronological/LargeWindowDisplacement.lean"
+    },
+    {
+      "module": "RKCert.ReviewedNative.ChangeCoefficients",
+      "sha256": "497d39d0894f35491387a88120285d07886ef5c34103441fc6e802935d7f77d2",
+      "repository_path": "ai-generated/lean/RKCert/ReviewedNative/ChangeCoefficients.lean"
+    },
+    {
+      "module": "RKCert.ReviewedNative.ERKUniform",
+      "sha256": "f8b0ec844497235482907aeaeeac835b005cfe470aff7e2376f548623ef4b9ee",
+      "repository_path": "ai-generated/lean/RKCert/ReviewedNative/ERKUniform.lean"
+    }
+  ],
+  "three_this_commit_source_overrides": {
+    "RKCert.ReviewedNative.Chronological.DisplacementCut": "194872a02d5d56346ad2ea49d44a02004d7d1e68973f6a6281bc280dd8314dd1",
+    "RKCert.ReviewedNative.Chronological.LargeWindowDisplacement": "9abc3aeaa5af9c9bbac45e999f0e2cbffed9907166eb1ca9fcd1c72b7878f4a5",
+    "RKCert.ReviewedNative.Chronological.Compression": "142537089390d5d68ec6c480464e57c54fa945094388996532080f9a7deb38c4"
+  },
+  "closures_sha256": {
+    "tracked": {
+      "base": "b420f58cdf677bd26a521cfd1cee99fa7a699610d69bdd6c5467fcb1fba165ba",
+      "weak": "1b518babc54249e996bc3092b510092d5555ac0a819fd7d33991a914f349ac51"
+    },
+    "narrow": {
+      "base": "21d6d7f31d186881500270ec15cdb0110a28e9a2d92c1749921d50cfc02ca1d0",
+      "weak": "9dc2a407c89218b06f0c519df1690a8cc90a6284698f4f4aa27e89f1556dfa10"
+    }
+  },
+  "whole_field_ring_audit_sha256_all_four_replays": "ed89010dac515a255482544072ed833f3c826867533bd7311818554faff5a784",
+  "serial_kernel_replays_passed": 26,
+  "old_signatures_per_version_unchanged": 22,
+  "old_axiom_reports_per_version_unchanged": 13,
+  "new_typed_regression_axiom_reports_per_version": 11,
+  "clean_rebuild_of_all_sources": false,
+  "tested_versions": {
+    "4.34.1": {
+      "compiler": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+      "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+      "tracked_rebuilt_modules": 15,
+      "tracked_hash_verified_ancestors_reused": 57,
+      "narrow_additional_rebuilds": [
+        "RKPaidLayerStageBound",
+        "AuditPaidLayerStageBound"
+      ],
+      "narrow_modules_reused_from_tracked_run": 69,
+      "private_import_remains_private": true,
+      "full_version_receipt_sha256": "455d82679c506c93a24ae6f57828a13523eac432fbc8e7bcec311b104070c242"
+    },
+    "4.36.0": {
+      "compiler": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+      "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "tracked_rebuilt_modules": 14,
+      "tracked_hash_verified_ancestors_reused": 58,
+      "narrow_additional_rebuilds": [
+        "RKPaidLayerStageBound",
+        "AuditPaidLayerStageBound"
+      ],
+      "narrow_modules_reused_from_tracked_run": 69,
+      "private_import_remains_private": true,
+      "full_version_receipt_sha256": "50ffccbcd0b34070ae1fe29d54085349eda4d5c8a6cd7339af853ca98723bff5"
+    }
+  }
+}

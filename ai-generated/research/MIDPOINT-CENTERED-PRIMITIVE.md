@@ -190,3 +190,77 @@ is optimal. Once the levels are fixed, the Lagrange weights are
 forced. This count allows literally identical stages to be merged,
 but does not cover independent stage weights or arbitrary tableau
 transformations.
+
+### Mixing Euler and implicit midpoint endpoints cannot improve these counts
+
+Over the reals, the tall and bushy conditions force separate mesh
+moments for the two types of branches. After pooling identical
+levels of each type, define
+$$
+ e_k\coloneqq\sum_i\lambda_i\eta_i^k,\qquad
+ m_j\coloneqq\sum_i\mu_i h_i^{2j},
+ \tag{8}
+$$
+where $\lambda_i$ and $\mu_i$ are the complete-endpoint weights for
+Euler and midpoint. Consistency is $e_0+m_0=1$.
+At even size $2j$, once the lower moments have vanished, only
+$e_{2j-1}$ can enter the tall equation, with coefficient
+$-(2j-1)!$. At odd size $q=2j+1$, the factorial-scaled tall and bushy
+equations have the following coefficients on $(e_{2j},m_j)$:
+$$
+ \begin{pmatrix}
+ (2j)! & (2j)!/4^j\\
+ q B_{2j} & q(2^{1-2j}-1)B_{2j}
+ \end{pmatrix}.
+ \tag{9}
+$$
+Here $B_k$ denotes the $k$th Bernoulli number, the coefficient
+of $T^k/k!$ in $T/(e^T-1)$. The tall row follows from the Euler
+falling product and the leading mesh term
+$h^{2j}z^q/(4^j q)$ in the midpoint stability logarithm. For the
+bushy row the Euler exponential quadrature is
+$((e^z-1)/z)(\eta z/(e^{\eta z}-1))$. Midpoint quadrature is
+twice forward Euler quadrature at half mesh minus forward Euler
+quadrature at full mesh, giving the second coefficient.
+
+The determinant in (9) is
+$(2j)!qB_{2j}(2^{-2j}-1)\ne0$. To see the nonvanishing, the coefficient
+$c_j$ of $z^{2j}$ in $W(z)=z\coth z$ satisfies $c_1=1/3$ and
+$(2j+1)c_j=-\sum_{i=1}^{j-1}c_i c_{j-i}$, from
+$zW'=W+z^2-W^2$. The terms of each sum have the same sign by induction,
+so $c_j$ alternates in sign and is nonzero.
+Since $B_{2j}=(2j)!c_j/2^{2j}$, induction on the order gives exactly
+$e_k=0$ for $1\le k<p$ and $m_j=0$ for
+$1\le j\le\lfloor(p-1)/2\rfloor$. These conditions also suffice by
+the profile degree bounds above. The moment separation holds in
+characteristic zero; no positive-characteristic lower bound is
+asserted here.
+
+If an active Euler component had only $a<p$ signed levels, the first
+$a$ positive-index moment equations would give an invertible
+Vandermonde system after multiplying each column by its nonzero
+node. Thus all its weights would be zero, even if its total mass
+$e_0$ were allowed to vanish. The presence of midpoint stages cannot
+identify two distinct Euler stages. Hence an active Euler component
+alone costs at least $1+\lfloor p^2/4\rfloor$ stages. At even order
+pure midpoint is cheaper. At odd order $p=2r-1$, a midpoint-only
+combination that satisfies order $p$ already satisfies order $p+1$:
+both orders have the same mesh-degree bound $r-1$. Therefore a
+mixture cannot beat signed Euler for **exact** odd order within
+this complete-branch architecture.
+
+## The same rooted induction in a dense-output lift
+
+The [width-one dense-output lift](moenius-localized-upper/README.md)
+shares the rooted-profile induction, without using the centered
+finite difference. If the old dense output row is exact through
+size $k$, append $k+1$ rows evaluating it at distinct sites $\xi_i$.
+For a tree $t$ of size at most $k+1$, every child is within the old
+budget, so the new Butcher weight vector has entry
+$(|t|/t!)\xi_i^{|t|-1}$. Integrating the cardinal interpolant gives
+the exact output $\theta^{|t|}/t!$. This requires the integers
+through $k+1$ and the site differences to be units. The published
+grid $i/p$ also requires $p$ to be a unit. The
+[wider lift](moenius-finite-upper-refinement/README.md) uses a
+different linear correction for children above the old order;
+the width-one induction alone does not pay for them.

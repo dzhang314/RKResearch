@@ -44,3 +44,7 @@ If equality holds, \(\sigma^{-1}(F)\) is the whole scalar kernel. There is no ne
 Together these arguments separate two jobs: use order conditions to obtain actual linear tests and defect identities, then use stage chronology and rank to turn those identities into constraints. They do not by themselves classify possible tableaux. In particular, the clean-receiver hypothesis, the weighted reversal when it is used, and the construction of new tableaux are separate problems.
 
 The [direct-caller replay receipt](PROOF-CORE-REPLAY.json) records the shared separator and triangular helper checks on Lean 4.34.1 and 4.36.0. No earlier theorem statement changed.
+
+## Transporting coefficient hypotheses
+
+The [shared residue-field transfer](lean/RKCert/ReviewedNative/ChangeCoefficients.lean) chooses one field image and passes its coefficient map to the proof. Strict triangularity, common-diagonal equalities, stiff accuracy, and unit diagonals can be transported explicitly. A bare nonzero ring coefficient need not remain nonzero; results requiring it keep a separate argument. The [one-gap replay](research/erk-shared-residual-stage-lower/native/one-gap/field-transfer/README.md) uses this shared transfer without importing the specialized ERKUniform module.

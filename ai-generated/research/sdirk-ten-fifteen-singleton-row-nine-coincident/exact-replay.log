@@ -1,0 +1,13 @@
+split prime 313
+ a=  46 s= 156 t=  11 alpha= 195 det= 245
+ a=  84 s= 125 t=  84 alpha= 244 det= 177
+ a= 157 s= 230 t=  80 alpha= 205 det= 165
+ a= 230 s= 125 t=  70 alpha= 169 det=  16
+ a= 268 s= 156 t= 152 alpha=  96 det= 177
+split prime 1997
+ a= 176 s=1677 t=1156 alpha= 836 det=1595
+ a= 716 s=  81 t=1202 alpha=1789 det= 521
+ a= 999 s=1690 t= 749 alpha=1523 det= 198
+ a=1282 s=  81 t= 985 alpha= 778 det=  22
+ a=1822 s=1677 t=1388 alpha= 275 det=1611
+PASS: the two affine equations are incompatible at all ten split reductions.

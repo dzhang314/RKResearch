@@ -67,23 +67,7 @@ end RKResearch.Certified.Graded.Reverse
 
 namespace RKResearch
 open Module Certified.Graded Certified.Graded.Reverse
-universe u v
-
-/-- Strict lower triangularity, including the entire diagonal, is preserved
-when specializing the native order conditions through a maximal ideal. -/
-theorem HasOrder.strict_lower_triangular_of_all_fields
-    {ι : Type v} [Fintype ι] [LE ι] {R : Type u} [CommRing R] [Nontrivial R]
-    {A : Matrix ι ι R} {b : ι → R} {p : ℕ} {C : Prop}
-    (h : HasOrder p A b) (ha : ∀ i j, i ≤ j → A i j=0)
-    (hf : ∀ (K : Type u) [Field K] (T : Matrix ι ι K) (w : ι → K),
-      (∀ i j, i ≤ j → T i j=0) → HasOrder p T w → C) : C := by
-  obtain ⟨I,hI⟩ := Ideal.exists_maximal R
-  let _ := hI
-  let _ := Ideal.Quotient.field I
-  let f := Ideal.Quotient.mk I
-  exact hf (R ⧸ I) (A.map f) (f ∘ b)
-    (fun i j hij => by rw [Matrix.map_apply, ha i j hij, map_zero])
-    (h.map f)
+universe u
 
 /-- General field-level explicit lower bound. Paid order ensures the
 denominators used in the proof are units; the field need not have

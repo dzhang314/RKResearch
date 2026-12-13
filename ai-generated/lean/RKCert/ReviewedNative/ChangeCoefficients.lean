@@ -16,7 +16,7 @@ namespace RKResearch
 
 open scoped Matrix
 
-universe u
+universe u v
 
 /-- In a lower triangular matrix the first coordinate where a column can be
 nonzero sees only the diagonal. This is valid before choosing a field. -/
@@ -66,6 +66,32 @@ theorem volterraMatrix_support_pivot (ha : A.IsLowerTriangular) (c : Fin s → R
 
 end VolterraMatrix
 
+/-- Apply a consequence of the mapped order equations over all field
+images to a nontrivial ring. The callback retains the coefficient map,
+so it can transport additional hypotheses that really survive that map. -/
+theorem HasOrder.of_all_field_images
+    {ι : Type v} [Fintype ι] {R : Type u} [CommRing R] [Nontrivial R]
+    {A : Matrix ι ι R} {b : ι → R} {p : ℕ} {C : Prop}
+    (h : HasOrder p A b)
+    (hf : ∀ (K : Type u) [Field K] (f : R →+* K),
+      HasOrder p (A.map f) (f ∘ b) → C) : C := by
+  obtain ⟨I, hI⟩ := Ideal.exists_maximal R
+  let _ := hI
+  let _ := Ideal.Quotient.field I
+  let f := Ideal.Quotient.mk I
+  exact hf (R ⧸ I) f (h.map f)
+
+/-- Strict lower triangularity, including the entire diagonal, is preserved
+when specializing the native order conditions through a maximal ideal. -/
+theorem HasOrder.strict_lower_triangular_of_all_fields
+    {ι : Type v} [Fintype ι] [LE ι] {R : Type u} [CommRing R] [Nontrivial R]
+    {A : Matrix ι ι R} {b : ι → R} {p : ℕ} {C : Prop}
+    (h : HasOrder p A b) (ha : ∀ i j, i ≤ j → A i j=0)
+    (hf : ∀ (K : Type u) [Field K] (T : Matrix ι ι K) (w : ι → K),
+      (∀ i j, i ≤ j → T i j=0) → HasOrder p T w → C) : C :=
+  h.of_all_field_images (fun K _ f ord => hf K (A.map f) (f ∘ b)
+    (fun i j hij => by rw [Matrix.map_apply, ha i j hij, map_zero]) ord)
+
 /-- Uniform lower-triangular bounds descend through a maximal ideal. The
 unital map is chosen by the proof and is not a hypothesis on the input. -/
 theorem HasOrder.lower_triangular_of_all_fields
@@ -73,12 +99,8 @@ theorem HasOrder.lower_triangular_of_all_fields
     {A : Matrix (Fin s) (Fin s) R} {b : Fin s → R}
     (h : HasOrder p A b) (ha : A.IsLowerTriangular)
     (hf : ∀ (K : Type u) [Field K] (T : Matrix (Fin s) (Fin s) K) (w : Fin s → K),
-      T.IsLowerTriangular → HasOrder p T w → C) : C := by
-  obtain ⟨I, hI⟩ := Ideal.exists_maximal R
-  let := hI
-  let := Ideal.Quotient.field I
-  let f := Ideal.Quotient.mk I
-  exact hf (R ⧸ I) (A.map f) (f ∘ b) (ha.map f) (h.map f)
+      T.IsLowerTriangular → HasOrder p T w → C) : C :=
+  h.of_all_field_images (fun K _ f ord => hf K (A.map f) (f ∘ b) (ha.map f) ord)
 
 /-- Version preserving genuinely nonsingular diagonal entries. Unit
 entries, not arbitrary nonzero entries, survive the proof's residue map. -/
@@ -87,12 +109,8 @@ theorem HasOrder.unit_diagonal_of_all_fields
     {A : Matrix (Fin s) (Fin s) R} {b : Fin s → R}
     (h : HasOrder p A b) (ha : A.IsLowerTriangular) (hu : ∀ i, IsUnit (A i i))
     (hf : ∀ (K : Type u) [Field K] (T : Matrix (Fin s) (Fin s) K) (w : Fin s → K),
-      T.IsLowerTriangular → (∀ i, T i i ≠ 0) → HasOrder p T w → C) : C := by
-  obtain ⟨I, hI⟩ := Ideal.exists_maximal R
-  let := hI
-  let := Ideal.Quotient.field I
-  let f := Ideal.Quotient.mk I
-  exact hf (R ⧸ I) (A.map f) (f ∘ b) (ha.map f)
-    (fun i => ((hu i).map f).ne_zero) (h.map f)
+      T.IsLowerTriangular → (∀ i, T i i ≠ 0) → HasOrder p T w → C) : C :=
+  h.of_all_field_images (fun K _ f ord => hf K (A.map f) (f ∘ b) (ha.map f)
+    (fun i => ((hu i).map f).ne_zero) ord)
 
 end RKResearch

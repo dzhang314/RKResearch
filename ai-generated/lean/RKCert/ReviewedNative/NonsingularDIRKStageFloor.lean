@@ -209,11 +209,8 @@ its image in a residue field is either zero (explicit) or a unit (nonsingular).
 This deliberately does *not* replace arbitrary nonconstant nonzero ring entries by units. -/
 theorem HasOrder.common_diagonal_order_five_stages (ho : HasOrder 5 A b)
     (ha : A.IsLowerTriangular) {γ : R} (hc : ∀ i, A i i = γ) : 5 ≤ s := by
-  obtain ⟨I, hI⟩ := Ideal.exists_maximal R
-  let := hI
-  let := Ideal.Quotient.field I
-  let f := Ideal.Quotient.mk I
-  have hf := ho.map f
+  refine ho.of_all_field_images ?_
+  intro K _ f hf
   have ht := ha.map f
   by_cases hz : f γ = 0
   · apply Certified.explicit_order_le_stages (b := f ∘ b) _ hf

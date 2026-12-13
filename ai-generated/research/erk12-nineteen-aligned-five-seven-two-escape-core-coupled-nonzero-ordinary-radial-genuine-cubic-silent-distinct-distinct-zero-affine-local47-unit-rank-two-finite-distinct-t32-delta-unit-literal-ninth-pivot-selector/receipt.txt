@@ -1,0 +1,22 @@
+T=32 only; true Delta 261321 raw actual b degrees (3, 3) raw/divided r degrees 36 18 raw 042e2d2605112c1a250820170c0c0f10151b210807141a03021d0c222509072b12041b0919 R 0f0b152b260e0907122a1b120c27042d0f1c1d
+coefficient norms U0,U2 44 29
+independent compensated coefficient comparison MATCH (3, 3)
+squarefree r degree 18 paid r degree 18 removed Delta factor 01
+fixed r factor 1 0201 R multiplicity 1 actual b degrees F2,F1,J3 (2, 3, 3)
+true inverse common, squarefree, noninvertible alpha, paid degrees (1, 1, 0, 1)
+inverse constant/reflected guard degree 1
+unit-reverse-leader support EMPTY
+fixed r factor 1 1301 R multiplicity 1 actual b degrees F2,F1,J3 (3, 3, 3)
+true inverse common, squarefree, noninvertible alpha, paid degrees (1, 1, 0, 1)
+inverse constant/reflected guard degree 1
+unit-reverse-leader support EMPTY
+fixed r factor 3 042a1e01 R multiplicity 1 actual b degrees F2,F1,J3 (3, 3, 3)
+true inverse common, squarefree, noninvertible alpha, paid degrees (0, 0, 0, 0)
+fixed r factor 3 222d1c01 R multiplicity 1 actual b degrees F2,F1,J3 (3, 3, 3)
+true inverse common, squarefree, noninvertible alpha, paid degrees (0, 0, 0, 0)
+fixed r factor 10 14170905050611111f0301 R multiplicity 1 actual b degrees F2,F1,J3 (3, 3, 3)
+true inverse common, squarefree, noninvertible alpha, paid degrees (1, 1, 0, 1)
+inverse constant/reflected guard degree 1
+unit-reverse-leader support EMPTY
+fixed T=32 necessary geometric r/b survivors 0
+EMPTY paid T=32 Delta-unit by original inverse/ordered reverse

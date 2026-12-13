@@ -1,0 +1,65 @@
+module
+
+public import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveNearZeroQuadraticDoubleClockPackedRowCertificate
+public import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveNearZeroQuadraticDoubleClockPackedSeedOneChecked
+
+@[expose] public section
+
+/-! One complete local row certificate, plus its original
+outer step. It starts at the already verified (+,+) q17
+seed and stops at the q16 suffix. -/
+namespace RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.NearZeroQuadraticFace
+open RegularClock
+
+def quadraticDoublePackedQ16OneCells : List QuadraticDoublePackedRowCell :=
+  let c : ℤ := 0xa34b54c70a4c33b1f24b2e11d973743a562c7cc9b8403c955e82246138e41505f977689d148109b840952ae601b9d31ac42903edecdd785a641f709e3b8b01b1828b894b50c033a15b38874843a3ee6e1d684f476961e0ac0f52b6b1a8ad9bbb6474bdf5cc3db970f4e4eafdaa117f5e8ce938d0abe0a4f1ebc5e8bffe1e754004ffe5fd9cf617dded4fc69b5358efa4711d5d4374a1b042bf8de3f98efeb4c2b4959739bbfd9aaf114bee80ee7518021
+  [⟨0xa34b54c70a4c33b1f24b2e11d973743a562c7cc9b8403b99760c0f85889b5a297c7b2d94e2d3cd3244276ffd471f1ace4b76e3d84767123377a6174b5ee281c3c0c927df47992b4ff640950b949bf03754ab82fc54e578e4a10a0ebe8bf3f2869a7c654e157d5bfffbc4b2012e2c0fa4264ff47b3d80d002139a9ee8129cfa338825ce8d7af40c4f0bcd6b34502d0fe3e71f4ba1144f06471867abe6eb3901af8e372866ed1316fbc20f6ee3b614fd831,-1,0x1667d08309e7838536c1409b1d2d8211813ee56cc3aa0002a3eb0ac7e39977ab84a9e035c711c37a2d4cf6052bc4ad4cedf3ff3ba4ebddcf9516814769c61331ea17f2e9f704d7fdeff3a5e214806feb227c03037dd50d986f42dcf345c8071255745cf9b161ca67d260edd0a1a3e23a955dea5153ce69be4f214402c31e7dcc37151c29ebacb9609f17a90cf9cbeebb4bce489b568dc4b544f96fd1e4a73140ddf5ccfc4ecf01bf6ba33e1b4d4db9cac⟩,
+   ⟨0x227a717dcf7cae1aee676b3e810e5a202e4a30aede1a91e52fdacfa7bf624155e8813c9319a11ba9de8ef6cce9bfedec0f0f723257c95361cb30ed18d10a8eca887030cfbd77926e9c7d0b944180bba4a2dc86dbba0f7820305b7ff925f724099939eda536c9559014eb9be27ef61603dedd946b68fd79bf6d58f993b10ee657f89ea23e50904d9113a5103fc5442777e2661b95f92ed479fde0,0,0x1e750634523dc1bdbdae347c4bc141781f4456f2b00d767343bd329c95db6f592bfa349042005ad478b78ff64b79fc6464fbe7187321ba82763d489266b214c02c3a02195030ad54a6db07f4141a388e1463ecf432947b706104847fe807eb32f8efe56616b8325085b4120bf0711fa1eacc235ebdde4198d75cf3e8e548d1e62beff15589df2fa048374a2061c4644452e593ba0f41c41739501585cc702932a944962bac790337e0cf8f1abe39525ca⟩,
+   ⟨c,-1,c⟩]
+
+def quadraticDoublePackedQ16OneOut : ℤ :=
+  0x2735fb1886ba3d1991ea25951d76dba08f0d6dacfe8b04958be5a0704aec62e86d4b37dc55e2b7e50bc4ed4df5149a579c616d715cb1bac04ba1c7852178f0c8ae64393340d341ff6eec30168ede3633ca6ccfce6de8212d7783c5b5549cd4efe622594c2290a6021a8f714c33af48269c540132a58982730f3f552367683fd0321df3bfdfb2a85022705ddce9dfffc5b76dfd796f78533835f8bd478ae152e7c94260d601dc0607e148a343a27d0ed14
+
+/-- Constructor boundaries keep the six integer decisions
+separate; they do not reduce the list of fits as one decision. -/
+theorem quadratic_double_packed_q16_one_cells :
+    QuadraticDoublePackedRowChunkFit quadraticDoublePackedSeedOneX 0 2
+      SymmetricSource.q16 quadraticDoublePackedQ16OneCells := by
+  rw [quadratic_double_high16_atoms]
+  unfold quadraticDoublePackedQ16OneCells
+  refine .cons ?_ ?_ (.cons ?_ ?_ (.cons ?_ ?_ (.nil _)))
+  all_goals decide
+
+theorem quadratic_double_packed_q16_one_outer :
+    (quadraticDoublePackedRowHead 0 quadraticDoublePackedQ16OneCells+
+      quadraticDoublePackedSeedOneY*quadraticDoublePackedSeedOneR)%
+        (quadraticDoublePackedModulus:ℤ)=quadraticDoublePackedQ16OneOut := by
+  decide
+
+theorem quadratic_double_packed_q16_one_checked :
+    quadraticDoubleZeroImageTail quadraticDoublePackedRootTwo quadraticDoublePackedRootThree
+      quadraticDoublePackedTime=(quadraticDoublePackedQ16OneOut:QuadraticDoublePackedRing) := by
+  have hx : quadraticDoubleZeroImageX quadraticDoublePackedRootTwo quadraticDoublePackedRootThree
+      quadraticDoublePackedTime=(quadraticDoublePackedSeedOneX:QuadraticDoublePackedRing) := by
+    have e := quadratic_double_zmod_of_remainder quadraticDoublePackedModulus
+      (quadraticDoubleZeroImageX quadraticDoublePackedRootTwoInt quadraticDoublePackedRootThreeInt
+        (quadraticDoublePackedRadix:ℤ)) quadraticDoublePackedSeedOneX quadratic_double_packed_seed_one_x
+    simpa only [quadraticDoubleZeroImageX,quadraticDoublePackedRootTwo,quadraticDoublePackedRootThree,
+      quadraticDoublePackedTime,Int.cast_add,Int.cast_mul,Int.cast_ofNat,Int.cast_one,Int.cast_natCast] using e
+  have hy : quadraticDoubleZeroImageY quadraticDoublePackedRootTwo quadraticDoublePackedRootThree
+      quadraticDoublePackedTime=(quadraticDoublePackedSeedOneY:QuadraticDoublePackedRing) := by
+    have e := quadratic_double_zmod_of_remainder quadraticDoublePackedModulus
+      (quadraticDoubleZeroImageY quadraticDoublePackedRootTwoInt quadraticDoublePackedRootThreeInt
+        (quadraticDoublePackedRadix:ℤ)) quadraticDoublePackedSeedOneY quadratic_double_packed_seed_one_y
+    simpa only [quadraticDoubleZeroImageY,quadraticDoublePackedRootTwo,quadraticDoublePackedRootThree,
+      quadraticDoublePackedTime,Int.cast_add,Int.cast_mul,Int.cast_ofNat,Int.cast_one,Int.cast_natCast] using e
+  have hr : quadraticDoubleScaledRow quadraticDoublePackedTime
+      (quadraticDoublePackedSeedOneX:QuadraticDoublePackedRing) 2 SymmetricSource.q16=
+        (quadraticDoublePackedRowHead 0 quadraticDoublePackedQ16OneCells:QuadraticDoublePackedRing) :=
+    quadratic_double_packed_full_row_read quadraticDoublePackedSeedOneX quadratic_double_packed_q16_one_cells
+  rw [quadratic_double_zero_image_tail_step,hx,hy,hr,quadratic_double_packed_seed_one_checked]
+  exact quadratic_double_packed_outer_step quadraticDoublePackedSeedOneY
+    (quadraticDoublePackedRowHead 0 quadraticDoublePackedQ16OneCells) quadraticDoublePackedSeedOneR
+    quadraticDoublePackedQ16OneOut quadratic_double_packed_q16_one_outer
+
+end RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.NearZeroQuadraticFace

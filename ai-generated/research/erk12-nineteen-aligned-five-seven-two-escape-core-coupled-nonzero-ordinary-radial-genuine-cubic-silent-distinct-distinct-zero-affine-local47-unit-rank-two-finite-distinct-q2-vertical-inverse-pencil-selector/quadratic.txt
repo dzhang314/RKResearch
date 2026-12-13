@@ -1,0 +1,5 @@
+fixed scale quadratic field 2d1701 p2 units ('092b', '2427', '0d12', '1d2c', '0e0e', '1713', '2c23')
+normalized low reads k,j,p ('03100013', '1c121b0f', '161f010a')
+inverse quartic degrees 3 3 wires 0502152c27251f2e 2a1c232210002325
+common pencil fiber before and after alpha guard 0100 0100
+EMPTY selected q2 orbit by exact unit inverse-pencil equations

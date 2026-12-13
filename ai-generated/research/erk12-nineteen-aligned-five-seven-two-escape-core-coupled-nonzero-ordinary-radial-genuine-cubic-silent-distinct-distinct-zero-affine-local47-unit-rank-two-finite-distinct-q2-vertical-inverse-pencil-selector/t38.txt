@@ -1,0 +1,5 @@
+fixed scale t38 field 0901 p2 units ('21', '10', '1d', '21', '0e', '12', '0f')
+normalized low reads k,j,p ('0b13', '2e01', '0927')
+inverse quartic degrees 3 3 wires 0e011419 05071714
+common pencil fiber before and after alpha guard 01 01
+EMPTY selected q2 orbit by exact unit inverse-pencil equations

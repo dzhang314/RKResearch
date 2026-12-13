@@ -1,0 +1,5 @@
+fixed scale t33 field 0e01 p2 units ('04', '0a', '2a', '08', '06', '1f', '1c')
+normalized low reads k,j,p ('251a', '1902', '072b')
+inverse quartic degrees 3 3 wires 051a2428 050e0b27
+common pencil fiber before and after alpha guard 01 01
+EMPTY selected q2 orbit by exact unit inverse-pencil equations

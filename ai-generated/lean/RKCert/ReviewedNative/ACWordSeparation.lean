@@ -68,6 +68,13 @@ private theorem probe_normTree_acWord {A : Matrix ι ι R} {b : ι → R} {p k :
   simpa only [factorial, PNat.mul_coe, Nat.cast_mul, order_addBush,
     forestFactorial_addBush, Nat.add_comm] using raw
 
+/-- Cleared ordinary probes of a normalized A,C word at the exact grade. -/
+theorem HasACWordOrder.probe_normTree {A : Matrix ι ι R} {b : ι → R} {p k : ℕ}
+    (h : HasACWordOrder p A b) {t : FiniteRootedTree} (ht : ACWordTree t)
+    (pay : k+(t.order : ℕ) ≤ p) :
+    ((k+(t.order : ℕ) : ℕ) : R) * probe A b k (normTree A t) = 1 :=
+  probe_normTree_acWord h ht pay
+
 end Semiring
 
 section Ring

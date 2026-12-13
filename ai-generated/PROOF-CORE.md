@@ -93,6 +93,8 @@ The [shared anchored separator](lean/RKCert/ReviewedNative/GradedSeparation.lean
 
 The [word-only zero-row separator](lean/RKCert/ReviewedNative/ACWordSeparation.lean) is now native. Its denominator-cleared input is restricted to clock and primitive words, not full order. It derives the paid quadrature and moment probes and calls the shared Cauchy lemma. The [typed replay](research/AC-WORD-SEPARATION-REPLAY.json) verifies an arbitrary zero row and polynomial degree one beyond the defect grade on both pinned compilers.
 
+The [reflected moment identity](lean/RKCert/ReviewedNative/ACWordReflectedMoments.lean) now shares the same ordinary-moment argument between the full-order and word-only proofs. The word-only version works over a commutative ring at the exact order budget with no triangularity assumption. The [replay receipt](research/AC-WORD-REFLECTED-REPLAY.json) checks both pins, unchanged legacy statements, and the previously published six-stage SDIRK witness against the new dependency.
+
 The [same linear word span for ERK](research/DIRK-LINEAR-WORD-BOUND.md#strict-triangularity-gives-the-erk-bound) recovers the uniform explicit stage floor. Strict triangularity reduces the forward and reverse rank arguments from two seed defects to one. The [weighted five-stage proof](lower-bounds/erk-weighted-five-stage-barrier.md#linear-test-problems-suffice) gets the simpler \(p+1\) floor directly from those same tests.
 
 For [strict SDIRK at order nine](research/DIRK-LINEAR-WORD-BOUND.md#invertible-diagonals-give-the-sharp-order-nine-sdirk-bound), the same linear tests force the sharp 13-stage lower bound. The shared commutator is now invertible, so its image carries the entire preceding word span into the next defect space.

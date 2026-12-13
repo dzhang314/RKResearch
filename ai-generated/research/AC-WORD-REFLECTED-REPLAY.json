@@ -1,0 +1,60 @@
+{
+  "scope": "Shared reflected seed pairing, exact word-only commutative-ring fixture, and preserved SDIRK6 witness",
+  "base": "67f73e46d50aa783f9302fb53312ecdf69f24f7d",
+  "production_patch_sha256": "39e441af16a9ce95e3b8e8a5bc0953b595ae7937703f857e53a858bcdda90df4",
+  "proof_source_sha256": {
+    "ai-generated/lean/AuditReviewedNativeACWordReflectedMoments.lean": "a0c13b9cec490fec5b4f2ecd53fab4359c037042c70b528f937eb07a5d3d03a6",
+    "ai-generated/lean/RKCert/ReviewedNative/ACWordReflectedMoments.lean": "aa1445f7750a40be83137a9052b8720005e5c5533cf0ed1ac5aefeaf6b3d9acf",
+    "ai-generated/lean/RKCert/ReviewedNative/ACWordSeparation.lean": "4312c004073755760e1a3bd15e2079e347ca18c4e9d096e2f07542ad0a38fc8d",
+    "ai-generated/lean/RKCert/ReviewedNative/ReflectedMoments.lean": "0a93c3659f6f3b5b23cf8c70834bf76fed88565e2d926a8110839644b9238d4b"
+  },
+  "replays": {
+    "4.34.1": {
+      "compiler": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+      "focused_receipt_sha256": "646a74d4dcae2961095941cec5a603d1de55ad11e841a3467e6aeb7f1a3fea23",
+      "unchanged_old_types_and_axioms_sha256": "018f97d2f1a323ac794fc22fde0f0315f5e251f153c00a702e53ee5020084119",
+      "word_only_fixture_typed_output_sha256": "e0f9ca0b048d6169251d0f82abc755df14e3fdea877403206f7361610962da7e",
+      "focused_kernel_log_sha256": {
+        "AuditReviewedNativeACWordReflectedMoments": "8578c90460fd85c24835ceee356168c3076cc3b78bf5d8c8968bf8451c7de9a1",
+        "RKCert.ReviewedNative.ACWordReflectedMoments": "617f58e622129ffc6c840dde7d692f59bee7a2cb76472884adc83af420d4ad1b",
+        "RKCert.ReviewedNative.ACWordSeparation": "75083870c5ea838d8c98c5729a225056fe5ab6d6a9e7d80aa46a54fd3813d6e4",
+        "RKCert.ReviewedNative.DIRKForwardRank": "27e02b0952170e76e3a6fe629b01b75a0053688a01c5f8c24bf0fc28477d6afb",
+        "RKCert.ReviewedNative.DIRKOrderSix": "8db8c8f4687471e744a38e2d0977bf888e9251a95364ea0d78463321e786cd2e",
+        "RKCert.ReviewedNative.DIRKSeedReduction": "741b7f17b0706e738400a9c41a6bc04ba1f45a408e17d4d7f73890b9ee1166fc",
+        "RKCert.ReviewedNative.ReflectedMoments": "63c60908d6ede5d81ddf6665733d6e432c38c63ba196dce55988621638f6d385"
+      },
+      "dependent_witness_kernel_log_sha256": {
+        "RKCert.ReviewedNative.SDIRK6ACWordWitness": "884a03e2823d4859e13e6382100319e1066fb6ee7c91c45e16946395c48c6399",
+        "WitnessStatementAudit": "550280ad8a0a88f6d86891145da6e34de9bf0ceeeee375ee3a4258b32a9ea379"
+      },
+      "dependent_witness_typed_output_sha256": "b66ee87daf29dd9029d0bb0a4bbab0017c4d5d850d49353c1a67d630dfeabf58"
+    },
+    "4.36.0": {
+      "compiler": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+      "focused_receipt_sha256": "d65a58aec9edcf9b7b39c2d330ff826d864397cbf4fa6f75591dc04c9d94d474",
+      "unchanged_old_types_and_axioms_sha256": "018f97d2f1a323ac794fc22fde0f0315f5e251f153c00a702e53ee5020084119",
+      "word_only_fixture_typed_output_sha256": "e0f9ca0b048d6169251d0f82abc755df14e3fdea877403206f7361610962da7e",
+      "focused_kernel_log_sha256": {
+        "AuditReviewedNativeACWordReflectedMoments": "8578c90460fd85c24835ceee356168c3076cc3b78bf5d8c8968bf8451c7de9a1",
+        "RKCert.ReviewedNative.ACWordReflectedMoments": "617f58e622129ffc6c840dde7d692f59bee7a2cb76472884adc83af420d4ad1b",
+        "RKCert.ReviewedNative.ACWordSeparation": "75083870c5ea838d8c98c5729a225056fe5ab6d6a9e7d80aa46a54fd3813d6e4",
+        "RKCert.ReviewedNative.DIRKForwardRank": "27e02b0952170e76e3a6fe629b01b75a0053688a01c5f8c24bf0fc28477d6afb",
+        "RKCert.ReviewedNative.DIRKOrderSix": "8db8c8f4687471e744a38e2d0977bf888e9251a95364ea0d78463321e786cd2e",
+        "RKCert.ReviewedNative.DIRKSeedReduction": "741b7f17b0706e738400a9c41a6bc04ba1f45a408e17d4d7f73890b9ee1166fc",
+        "RKCert.ReviewedNative.ReflectedMoments": "63c60908d6ede5d81ddf6665733d6e432c38c63ba196dce55988621638f6d385"
+      },
+      "dependent_witness_kernel_log_sha256": {
+        "RKCert.ReviewedNative.SDIRK6ACWordWitness": "884a03e2823d4859e13e6382100319e1066fb6ee7c91c45e16946395c48c6399",
+        "WitnessStatementAudit": "550280ad8a0a88f6d86891145da6e34de9bf0ceeeee375ee3a4258b32a9ea379"
+      },
+      "dependent_witness_typed_output_sha256": "b66ee87daf29dd9029d0bb0a4bbab0017c4d5d850d49353c1a67d630dfeabf58"
+    }
+  },
+  "dependent_witness_receipt_sha256": "0b55c3cc7a16d2a3553795a40f8b720bd199757088f3f7a239ff594af142b664",
+  "not_checked": [
+    "Lean 4.35",
+    "Lean 4.37 release candidate",
+    "full repository build",
+    "word-only stage lower bound"
+  ]
+}

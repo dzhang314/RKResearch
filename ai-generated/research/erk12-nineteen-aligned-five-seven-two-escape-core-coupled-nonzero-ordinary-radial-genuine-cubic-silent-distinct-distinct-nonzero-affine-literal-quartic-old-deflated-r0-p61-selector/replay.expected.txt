@@ -1,0 +1,3 @@
+R0 exact old scale rows (-2,20;-4),(-1,0;-2); det 20, K=2, M/r^2=-3
+r B10 =38 X(X-2); old-cut derivative fixes u/r^2=13; true cut (17,21)
+EMPTY paid p61 tbar=7, rbar=0 chart

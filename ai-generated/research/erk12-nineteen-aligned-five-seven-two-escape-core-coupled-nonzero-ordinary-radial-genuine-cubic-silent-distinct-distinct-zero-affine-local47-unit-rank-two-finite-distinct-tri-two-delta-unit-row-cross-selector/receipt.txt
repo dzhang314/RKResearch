@@ -1,0 +1,42 @@
+fixed TRI2 scale modulus split ((1, '1301'), (1, '2c01'), (3, '110b0401'))
+fixed scale field 1 1301
+evaluated Delta 041214 raw actual b degrees (3, 3) raw/divided r degrees 36 18 divided wire 0b1d220b2a0707241021260b140f2e1b22191d
+U0,U2 coefficient norms 17 19
+independent compensated coefficient comparison MATCH
+r squarefree/physical degrees 18 18 removed definite Delta 01
+finite Bezout row-cross class 0 pair support degree 18
+finite rank-two support before/after parabola 18 18
+finite rank-two true original cubics degree 12
+finite rank-two paid inverse/reflected units degree 12
+finite rank-two original reverse retained degree 0
+fixed r factor 1 1b01 R multiplicity 1 actual b degrees F2,F1,J3 (3, 3, 3)
+true inverse common, squarefree, noninvertible alpha, paid degrees (0, 0, 0, 0)
+single finite row-cross versus full b-gcd comparison 1 1b01 0 0
+row-cross accounting, eligible finite branch / zero-first rank-two / rank at most one 18 0 0
+fixed scale field 1 2c01
+evaluated Delta 16270c raw actual b degrees (3, 3) raw/divided r degrees 36 18 divided wire 26081e0a192128102505100623062c1b1d0a2c
+U0,U2 coefficient norms 13 15
+independent compensated coefficient comparison MATCH
+r squarefree/physical degrees 18 18 removed definite Delta 01
+finite Bezout row-cross class 0 pair support degree 17
+finite rank-two support before/after parabola 17 17
+finite rank-two true original cubics degree 12
+finite rank-two paid inverse/reflected units degree 12
+finite rank-two original reverse retained degree 0
+finite Bezout row-cross class 2 pair support degree 1
+finite rank-two support before/after parabola 1 1
+finite rank-two true original cubics degree 0
+row-cross accounting, eligible finite branch / zero-first rank-two / rank at most one 18 0 0
+fixed scale field 3 110b0401
+evaluated Delta 0715020429120f2704 raw actual b degrees (3, 3) raw/divided r degrees 36 18 divided wire 0b232d190e262c181807120b0a131428070d02280f11100c0d12132c18021c162e21210e17242e151e012015240303252d0a2a13261a08141f
+U0,U2 coefficient norms 1d272c 290410
+independent compensated coefficient comparison MATCH
+r squarefree/physical degrees 18 18 removed definite Delta 010000
+finite Bezout row-cross class 0 pair support degree 18
+finite rank-two support before/after parabola 18 18
+finite rank-two true original cubics degree 12
+finite rank-two paid inverse/reflected units degree 12
+finite rank-two original reverse retained degree 0
+row-cross accounting, eligible finite branch / zero-first rank-two / rank at most one 18 0 0
+TRI2 only: whole OPEN scales / finite necessary geometric r,b pairs 0 0
+EMPTY fixed paid TRI2 Delta-unit support by original inverse and reverse

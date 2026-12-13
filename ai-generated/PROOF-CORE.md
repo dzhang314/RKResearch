@@ -113,6 +113,8 @@ The [six-stage strict SDIRK example](research/sdirk6-linear-order-witness/README
 
 At order eight the [ERK quadratic test argument](research/ERK8-QUADRATIC-TEST-BOUND.md) shows that ten stages would force the quadratic defects to coincide with the linear word defects. The five missing cubic equations then follow from the quadratic tests. This recovers the sharp eleven-stage minimum without testing any cubic-in-state ODE.
 
+The [one-quadratic-tree ERK proof](research/ERK-ONE-QUADRATIC-SEED-BOUND.md) recovers the entire paid grade-five bound from the linear words and extensions of a single square tree. The only product of defects needed in that proof is the square of the quadratic stage defect. Chronological restriction preserves that square, and the reverse count uses the same linear functionals as the full proof. At ordinary order ten this gives the all-ring lower bound of fourteen, not the full real lower bound of fifteen.
+
 The [order-nine quadratic proof](research/ERK9-QUADRATIC-TEST-BOUND.md) adds one ingredient: a remaining cubic residual would force a nine-dimensional invariant word space. Retaining independent stage coordinates in chronological order gives a smaller explicit tableau with the same linear word weights, contradicting the word-only stage floor. Thus quadratic tests through order nine already give the thirteen-stage lower bound over ordered fields.
 
 The [order-seven strict SDIRK proof](research/SDIRK7-QUADRATIC-TEST-BOUND.md) recovers the only cubic equation from quadratic testing. The invertible commutator produces a split eight-column basis, so the squared stage column can be read with the quadratic conditions even over rings with unit diagonal entries.

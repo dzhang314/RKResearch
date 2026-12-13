@@ -101,4 +101,6 @@ The [six-stage strict SDIRK example](research/sdirk6-linear-order-witness/README
 
 At order eight the [ERK quadratic test argument](research/ERK8-QUADRATIC-TEST-BOUND.md) shows that ten stages would force the quadratic defects to coincide with the linear word defects. The five missing cubic equations then follow from the quadratic tests. This recovers the sharp eleven-stage minimum without testing any cubic-in-state ODE.
 
+The [order-nine quadratic proof](research/ERK9-QUADRATIC-TEST-BOUND.md) adds one ingredient: a remaining cubic residual would force a nine-dimensional invariant word space. Retaining independent stage coordinates in chronological order gives a smaller explicit tableau with the same linear word weights, contradicting the word-only stage floor. Thus quadratic tests through order nine already give the thirteen-stage lower bound over ordered fields.
+
 The [limit of the matrix window argument](research/RK-DISPLACEMENT-WINDOW-LIMITS.md) is sharp for cut ranks and the displacement rank alone, even with cyclic nilpotence. The sharp example fails the primitive residual budget. In a genuine band the two residuals already constrain the number of nonzero retained diagonals; a better general stage bound would need to use that shared structure rather than nilpotence alone.

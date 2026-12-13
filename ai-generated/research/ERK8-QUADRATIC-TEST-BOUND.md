@@ -96,3 +96,8 @@ factorial and the elementary weight. The one-vertex equation is
 realized by $y'=1$. If every vertex has at most two nonleaf
 children, the state degree is at most two. This is why the indicated
 quadratic ODE tests pay every tree equation used above.
+
+At order nine, the [same rank and replacement argument](ERK9-QUADRATIC-TEST-BOUND.md)
+is supplemented by chronological compression of an invariant word
+space. That recovers the thirteen-stage lower bound over ordered
+fields from quadratic tests alone.

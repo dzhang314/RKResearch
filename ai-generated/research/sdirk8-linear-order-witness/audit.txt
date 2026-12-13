@@ -1,0 +1,1 @@
+unscaled tableau audit: 128 distinct word trees and 8 ordinary trees pass; order-5 fork and order-9 tall defects are units

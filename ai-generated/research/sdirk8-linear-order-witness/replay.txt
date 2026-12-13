@@ -1,0 +1,12 @@
+exact q and r vanish in degree-28 quotient
+exact degrees of mixed cleared numerators [6, 5]
+exact admissible mixed common gcd degrees [2,1] -> 1; all ten weights nonzero
+guarded top-four determinant 54*(g4-H(a)/5) is a unit
+all 20 prefix action equations through row 5, exact
+exact nonzero fifth direction, L (Ghat5,-Fhat5)=0
+exact balanced 10x10 completion with physical normalized diagonal 1 and correct row sums
+all 255 exact binary word evaluations through order eight
+all 8 ordinary rooted trees through order four, separately checked
+nonzero unit fork at order five, nonzero unit tall residual at order nine
+selector z in (30785,30786)/1000 unique, signs +,-; positive diagonal and ordered clocks in (0,1)
+actual order-five fork residual in (-4788604330,-4788604329)/10^15

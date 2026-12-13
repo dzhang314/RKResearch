@@ -1,0 +1,5 @@
+one fixed scale T=5, full Delta drop factor 1d0e04 r roots 1 19
+actual high-read r 1 U,V ((6, 5), (2, 33), (12, 10)) forced B3/B4 7
+actual high-read r 19 U,V ((17, 22), (20, 1), (44, 21)) forced B3/B4 7
+fixed b ratio degree 17 wire 2808151518121b1a110b251a04261a2a1d24 rational support 2b2e01 guard-removed 01 surviving ratio 2b2e01
+OPEN fixed rational ratio support for both r pairs; no physical lift

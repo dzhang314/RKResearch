@@ -1,0 +1,6 @@
+exact T=5 compensated low reads (32, 13, 5) Delta 1d0e04 ratio factor 2b2e01
+tuple s,r 20 1 canonical low reads (13, 34, 8) compensated 2x2 residues (23, 11, 36)
+tuple s,r 20 19 canonical low reads (13, 34, 8) compensated 2x2 residues (32, 41, 29)
+tuple s,r 28 1 canonical low reads (41, 13, 27) compensated 2x2 residues (29, 24, 44)
+tuple s,r 28 19 canonical low reads (41, 13, 27) compensated 2x2 residues (8, 25, 17)
+EMPTY all four paid T=5 Delta-drop tuples by exact canonical lower read compensation

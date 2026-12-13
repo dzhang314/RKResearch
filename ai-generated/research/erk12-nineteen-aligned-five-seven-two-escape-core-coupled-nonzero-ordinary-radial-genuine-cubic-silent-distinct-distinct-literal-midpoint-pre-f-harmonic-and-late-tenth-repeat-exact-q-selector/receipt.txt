@@ -1,0 +1,4 @@
+harmonic Q degrees cross/norm/norm (16, 18, 18) projection sha256 544b3fad5155d21e64d5f3f4d5d0d49c2f61e89354fc275ea9c84363fda7c2f4
+raw gcd [-2, 17, 2] paid cuts [('h', [-2, 17, 2])] remaining [1] EMPTY
+late T degrees cross/norm/norm (12, 9, 21) projection sha256 560066ecd783eca8dd86773508d96bf5922262768e60e3117ecb620bdd5740f9
+raw gcd [1] paid cuts [] remaining [1] EMPTY

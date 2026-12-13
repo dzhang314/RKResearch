@@ -1,0 +1,27 @@
+module
+
+public import RKCert.ReviewedNative.SDIRK8CleanOpeningArchiveNearZeroQuadraticDoubleClockPackedBlock
+
+@[expose] public section
+
+namespace RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.NearZeroQuadraticFace
+
+def quadraticDoublePackedRootThreeInt : ℤ := 0x9e7859d79f0c04110418ad8e708e0d14983998ddc0a7b47ed909d36b3397ef0483b45b76d8e68d4729cbf7d96bf4d2ca1c935d262d641f502b18ffab1836b0f078f115a9837bd34cc70d6912dab4fc7aa6f1277750fea8a6066c792fc08b76600aefc961da61b02ebaea090e04e8045ec90d47949f14a1c33af3276c9b7060adf81d22bbee17cee6cabd4f397af8cb30c8c1e59d91386d3a5209cfba063897ca9835e4d10152dfdc957c03bdda142b1ee
+def quadraticDoublePackedRootThreeQuotient : ℤ := 0x99c9daf44f48bd9536f835a78f63dfb54e33a240705b678dd509d068b23f5e415bf9eade350589af60a218b9c0108bcf9a8d69ff752895c68d6331098cfd2161aea2ad2a8b39238d5d3d3ba10e454541b2f0f345e606ff565f1809f966ede5eca982b818d390d00ac39538fb687fc660a06a807f77d8111bc6ed7f8767ace4f15c2b25cc94f0a686b4e05c8fbafc6d67c2bb151875cea6763d5d38bd4c5c3440cecc671fd6a2d68a2e2e58a1639919d81
+def quadraticDoublePackedRootThree : QuadraticDoublePackedRing :=
+  (quadraticDoublePackedRootThreeInt:QuadraticDoublePackedRing)
+
+theorem quadratic_double_packed_root_three_check :
+    (0≤quadraticDoublePackedRootThreeInt ∧
+      quadraticDoublePackedRootThreeInt<(quadraticDoublePackedModulus:ℤ)) ∧
+    quadraticDoublePackedRootThreeInt^2-3=
+      (quadraticDoublePackedModulus:ℤ)*quadraticDoublePackedRootThreeQuotient := by
+  decide
+
+theorem quadratic_double_packed_root_three_sq :
+    quadraticDoublePackedRootThree^2=3 := by
+  have e := quadratic_double_packed_square quadraticDoublePackedRootThreeInt (3:ℤ)
+    quadraticDoublePackedRootThreeQuotient quadratic_double_packed_root_three_check.2
+  simpa only [quadraticDoublePackedRootThree,Int.cast_ofNat] using e
+
+end RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.NearZeroQuadraticFace

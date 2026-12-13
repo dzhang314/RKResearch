@@ -1,0 +1,7 @@
+exact triple B1 ((11, 2), (11, 2), (11, 2)) fixed residues ((13, 30, 11, 9, 17, 32, 37, 45, 31, 8, 15, 36, 3), (35, 6, 14, 32, 4, 24, 41, 25, 43, 13, 5, 28, 2), (5, 43, 7, 17, 11, 0, 31, 31, 13, 17, 41, 18, 31))
+exact triple B2 ((11, 2), (11, 2), (11, 2)) fixed residues ((12, 6, 21, 30, 41, 44, 45, 9, 25, 11, 3, 26, 10), (42, 20, 9, 15, 4, 38, 19, 32, 14, 7, 43, 17, 10), (41, 29, 30, 27, 30, 43, 15, 8, 42, 15, 26, 6, 19))
+PAID three exact B3/B4 plane pivots at the fixed coordinate
+geometric unit directions finite/infinite 0 0 historically both poles 0 0
+independent norm input and retained finite/infinite 0 0 0 0
+retained finite monic polynomial (ascending coefficients) ((1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0),)
+EMPTY by unit inverse-plane criterion before reverse norm at fixed coordinate

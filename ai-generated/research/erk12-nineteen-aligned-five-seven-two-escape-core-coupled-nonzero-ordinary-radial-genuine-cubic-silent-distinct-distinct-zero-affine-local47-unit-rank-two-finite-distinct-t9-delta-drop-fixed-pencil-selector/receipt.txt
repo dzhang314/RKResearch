@@ -1,0 +1,17 @@
+fixed T=9 Delta 2b2329 roots 3 42 admitted rank-zero witness 23 old witness Delta 24
+actual candidate r 3 U,V (26, 27, 33) (18, 44, 12)
+actual available high row 0 forced b 21 normalized affine low reads ((0, 1), (24, 39), (25, 32))
+normalized low pencil k,j,p ('0301', '1827', '1920')
+inverse quartic degrees 3 3 wires 0f140e21 1d1d0c09
+exact ground-field lambda guard before and after 1b01 1b01
+common pencil fiber in lambda before and after alpha guard 1b01 1b01
+exact inverse constant and reflected guards ('01', '-', '06') surviving modulus 01
+EMPTY selected T=9 Delta-drop pair by original inverse and finite-distinct guards
+actual candidate r 42 U,V (11, 24, 12) (4, 13, 30)
+actual available high row 0 forced b 21 normalized affine low reads ((0, 1), (11, 15), (46, 31))
+normalized low pencil k,j,p ('0301', '0b0f', '2e1f')
+inverse quartic degrees 3 3 wires 20280821 2b152628
+common pencil fiber in lambda before and after alpha guard 01 01
+EMPTY selected T=9 Delta-drop pair by exact unit inverse-pencil equations
+both physical Delta-root outcomes ('EMPTY', 'EMPTY')
+EMPTY only remaining TRI1642 Delta-drop scale T=9, guarded branch

@@ -1,0 +1,61 @@
+{
+  "arms": [
+    "p=sU+bP",
+    "q=sQ+bV"
+  ],
+  "caps": {
+    "data_bytes": 36864,
+    "exact_divisions": 0,
+    "input_file_bytes": 65536,
+    "memory_mib": 256,
+    "packed_bits": 38048,
+    "packed_products": 764,
+    "scalar_bits": 928,
+    "scalar_products": 15024,
+    "total_input_bytes": 262144,
+    "total_output_bytes": 49152,
+    "wall_seconds": 10
+  },
+  "carry_width": 0,
+  "data_sha256": "7a241e21659d2893668940646d21743711e0a9a9c3e3164b633e48e6a8bc1e06",
+  "generator_sha256": "a9b0d6cb84b302ef424166b8cf77f7cba5aa9c494dc48cd95bc22a2ab24335a7",
+  "guarded_independent_low_residues": 8,
+  "issue_commit": "0ae27e7441bedc1a26b5f401cba033bff67c948e",
+  "observed": {
+    "exact_divisions": 0,
+    "packed_bits": 38022,
+    "packed_products": 764,
+    "scalar_bits": 903,
+    "scalar_products": 15024
+  },
+  "order_sha256": "88cc819c686a8c1dbc9a09e04e5ea36d37e101755948d616d930136057106508",
+  "radix_bits": 928,
+  "remainder_width": 21,
+  "scope": "Pure checked-input two-arm certificate only. No stock output theorem, guard factor or final zero.",
+  "selector": "w0-clock-jet-two-arms",
+  "source_pins": {
+    "ai-generated/lean/RKCert/ReviewedNative/IntegerPackedExprEquality.lean": "6e535e8654cdabea58bce606862db5b9eb944a9d2fcf93b5a6f99393d52212ed",
+    "ai-generated/lean/RKCert/ReviewedNative/IntegerPackedExprLowPrefix.lean": "ef2bac7337cbe7ca55a096aecf7eef633fda693180a4aaf15a2e39e48d143730",
+    "ai-generated/lean/RKCert/ReviewedNative/IntegerPolyPacking.lean": "be5b6b5b11ceed0cadff4f6506e52704644f07d27be848d382577e5a010b3227",
+    "ai-generated/lean/RKCert/ReviewedNative/IntegerPolyRootReplay.lean": "d7a42435ce2da4685b0a57fb85fb6dc776922be63f57536478fd7353e0a16387",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticTimeCarry.lean": "a50037d4e997cef3768a8462764df1d4faf8c6f56631071cc480419ce9944649",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0C0StrictChecked.lean": "fbd190cd977bf05e556d040189ffd64df55d3dfe52c8debd52eee0a281a43e73",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0C0StrictData.lean": "1d762c2c30a95617de2441a6ee67b29d144f8b18bd50ead3a68f0dbf1e215cd9",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0C1StrictChecked.lean": "2c3f845568fd54e1ccd7143ab6b84dd8bee262047f08e5537b0a4f98ca8c14d0",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0C1StrictData.lean": "71226f6ed99ca9e44fcfedfdec23026efa4ec14b1071f7d0d120ba0daaae4ef0",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0C2StrictChecked.lean": "6cc1b096960d60b0cea864cc6929d6d5715d9ce801e0f5b939a3016b77bc7a5e",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0C2StrictData.lean": "317038d682889560221a603745e08372e4bae348fc01376f66af4d8d60b7e19d",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0C3StrictChecked.lean": "2bd4219c7c3f756aa7bdfc25d88d25d7e1eb23895a067901eb7b5d8da6a79f9c",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0C3StrictData.lean": "45858a108c53bba9cd0b6e2e7718cdd5b201477c499df6493372dfdd921f6621",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0ClockJetArmsRead.lean": "d8d3d5c65706c53c383c126744510b3d86ff437f0aebdc6278febb857d3a3f08",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0ClockJetLinearChecked.lean": "5449f15357ab52a84df52591a609ec7f3876f1f00525a0750ec99e326f9a8e72",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0ClockJetLinearData.lean": "e604af6b2c808754728f9480cdd210d3ea733745941e9fe3b04b006093e13e5f",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0ClockJetLinearRead.lean": "21b37de043c0d3f8ebe896feb38e455e95d7007e8b5294be1096b971ee175b49",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0ClockJetSyzygy.lean": "7515f6397d8bb16f6f3fb98e6f9c0495d79e42a80cf1da24d25d39c36516d04d",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R12HCrossOne.lean": "dc43fb2222ea8d476545eab6d012089a078f4a4864e67b4b7028a015ad72bb63",
+    "ai-generated/research/sdirk8-w0-clock-jet-linear/CHECKED.sha256": "ee407a4a429fd693b3b82c4974a1915098b4641d89aed90c9621c36d5da1c640",
+    "ai-generated/research/sdirk8-w0-clock-jet-linear/ORDER.sha256": "cca959527f1967e0bf3a1979a8b21ae5cb13e5fd154915c7b10cb41b73e9be45",
+    "ai-generated/research/sdirk8-w0-clock-jet-linear/receipt.json": "45d94fc9487296206c49e0f982bed1437ed4bf7ecbac09de32ab5d899b392320"
+  },
+  "structural_head_slots_checked": 8
+}

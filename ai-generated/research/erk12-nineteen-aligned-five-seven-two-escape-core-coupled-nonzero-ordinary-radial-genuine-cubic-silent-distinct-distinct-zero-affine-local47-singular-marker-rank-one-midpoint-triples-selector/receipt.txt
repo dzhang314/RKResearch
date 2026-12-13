@@ -1,0 +1,10 @@
+PAID original global TRIPLES and midpoint five reads (2, 4, 44, 45, 1)
+projection degrees [('coefficient-determinant', 28), ('pair-Sylvester', 0, 1, 2, 2, 38), ('pair-Sylvester', 0, 2, 2, 2, 38), ('pair-Sylvester', 1, 2, 2, 2, 38)]
+guarded projection 25 20 3057d5c56283c57965eda612904a03b42ec0560e402d3bc50b8e5ae4035c66ed
+OPEN-factor 1 1 0901 2d01
+OPEN-factor 1 1 0e01 2d01
+OPEN-factor 2 2 141801 0a221a040100
+OPEN-factor 2 1 2d1701 2d000100
+OPEN-factor 4 1 0a101c0701 0000000001000000
+checked scale factors/geometric scales/geometric pairs/vertical scales 5 10 12 0
+OPEN necessary midpoint-line support only; no actual lift

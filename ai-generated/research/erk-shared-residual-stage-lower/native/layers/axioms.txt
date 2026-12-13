@@ -1,0 +1,14 @@
+RKResearch.Certified.Graded.ForwardPaid.order_two_mul_sub_five_add_layer_extra_le_stages_field.{u_1} {K : Type u_1}
+  [Field K] {s p : ℕ} {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K} (strict : ∀ (i j : Fin s), i ≤ j → A i j = 0)
+  (ho : HasOrder p A b) (hp : 14 ≤ p) : 2 * p - 5 + totalLayerExtra p ≤ s
+RKResearch.Certified.Graded.ForwardPaid.order_two_mul_sub_five_add_layer_extra_le_stages_ring.{u_1} {R : Type u_1}
+  [CommRing R] [Nontrivial R] {s p : ℕ} {A : Matrix (Fin s) (Fin s) R} {b : Fin s → R}
+  (strict : ∀ (i j : Fin s), i ≤ j → A i j = 0) (ho : HasOrder p A b) (hp : 14 ≤ p) : 2 * p - 5 + totalLayerExtra p ≤ s
+'RKResearch.Certified.Graded.ForwardPaid.order_two_mul_sub_five_add_layer_extra_le_stages_field' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RKResearch.Certified.Graded.ForwardPaid.order_two_mul_sub_five_add_layer_extra_le_stages_ring' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'audit_paid_layer_stage_field256' depends on axioms: [propext, Classical.choice, Quot.sound]
+'audit_paid_layer_stage_ring256' depends on axioms: [propext, Classical.choice, Quot.sound]

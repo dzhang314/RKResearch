@@ -85,15 +85,17 @@ private theorem dividedClock_primitive (ho : HasOrder p A b) {n : ℕ} (bound : 
     linear_combination -(mat A (fun i => (nodes A i)^n) i) * inv_fact_cancel ho bound
   rwa [eq] at e
 
-/-- The full native zero-space increment, not a count on a caterpillar
-subspace. p≥12 and j≤p−6 are exactly the ordinary two-jump budgets. -/
-theorem zeroSpace_two_jump (strict : ∀ i j, i ≤ j → A i j = 0)
-    (ho : HasOrder p A b) {j : ℕ} (p12 : 12 ≤ p) (j5 : 5 ≤ j) (paid : j+6 ≤ p) :
-    finrank K (zeroSpace A j) + 2 ≤ finrank K (zeroSpace A (j+1)) := by
+/-- Extract a square chronological band from the actual adjacent zero-space
+cut. The moment window, defect window, and primitive grade are paid separately. -/
+theorem zeroSpace_has_compressedBand (strict : ∀ i j, i ≤ j → A i j = 0)
+    (ho : HasOrder p A b) {j d : ℕ} (positive : 1 ≤ d) (primitiveGrade : d ≤ j+1)
+    (momentPay : 2*d ≤ p) (defectPay : j+d ≤ p) :
+    Nonempty (Chronological.CompressedBand K d
+      (finrank K (zeroSpace A (j+1)) - finrank K (zeroSpace A j))) := by
   let U := zeroSpace A j
   let V := zeroSpace A (j+1)
-  let E (k : Fin 7) := dividedClock A k.val
-  have anchor (k : Fin 7) : E k 0 = if k = 0 then 1 else 0 := by
+  let E (k : Fin (d+1)) := dividedClock A k.val
+  have anchor (k : Fin (d+1)) : E k 0 = if k = 0 then 1 else 0 := by
     have c0 : nodes A 0 = 0 := by
       simp [nodes, Matrix.mulVec, dotProduct, fun l => strict 0 l (Fin.zero_le l)]
     by_cases h : k = 0
@@ -101,28 +103,33 @@ theorem zeroSpace_two_jump (strict : ∀ i j, i ≤ j → A i j = 0)
       simp [E, dividedClock, c0]
     · have h' : k.val ≠ 0 := fun z => h (Fin.ext z)
       simp [E, dividedClock, c0, h, h']
-  have sep (a : Fin 7 → K) (hm : Fintype.linearCombination K E a ∈ U) : a = 0 := by
+  have sep (a : Fin (d+1) → K) (hm : Fintype.linearCombination K E a ∈ U) : a = 0 := by
     have eq : Fintype.linearCombination K E a =
-        coeffEval A 6 (fun k => a k * (k.val.factorial : K)⁻¹) := by
+        coeffEval A d (fun k => a k * (k.val.factorial : K)⁻¹) := by
       rw [coeffEval_apply]
       change (∑ k, a k • E k) = _
       simp only [E, dividedClock, smul_smul, normTree_clockTree]
     rw [eq] at hm
-    have z := explicit_coeff_rectangular strict ho (q:=6) (j:=j) (by omega) paid _ hm
+    have z := explicit_coeff_rectangular strict ho (q:=d) (j:=j) momentPay defectPay _ hm
     ext k
     exact (mul_eq_zero.mp (congrFun z k)).resolve_right
       (inv_ne_zero (paid_fact_ne ho k.val (by have := k.isLt; omega)))
-  obtain ⟨P⟩ := Chronological.compressedBand_exists U V (zeroSpace_mono A (by omega))
+  exact Chronological.compressedBand_exists U V (zeroSpace_mono A (by omega))
     (fun _ h => origin_zeroSpace strict j h)
     (mat A) (causal_mat strict) (nodes A) E anchor sep (mat_zeroSpace ho j (by omega))
     (diag_zeroSpace A j) (fun k => dividedClock_clock ho (by have := k.isLt; omega))
     (fun k => zeroSpace_mono A (by have := k.isLt; omega)
       (dividedClock_primitive ho (by have := k.isLt; omega)))
+
+/-- The full native zero-space increment, not a count on a caterpillar
+subspace. p≥12 and j≤p−6 are exactly the ordinary two-jump budgets. -/
+theorem zeroSpace_two_jump (strict : ∀ i j, i ≤ j → A i j = 0)
+    (ho : HasOrder p A b) {j : ℕ} (p12 : 12 ≤ p) (j5 : 5 ≤ j) (paid : j+6 ≤ p) :
+    finrank K (zeroSpace A j) + 2 ≤ finrank K (zeroSpace A (j+1)) := by
+  obtain ⟨P⟩ := zeroSpace_has_compressedBand strict ho (d:=6) (j:=j)
+    (by decide) (by omega) (by omega) paid
   by_contra h
-  have small : finrank K P.W ≤ 1 := P.rank.trans (by
-    change finrank K V - finrank K U ≤ 1
-    change ¬finrank K U + 2 ≤ finrank K V at h
-    omega)
+  have small : finrank K P.W ≤ 1 := P.rank.trans (by omega)
   let Q : Chronological.CompressedBand K 6 1 :=
     ⟨P.h, P.x, P.B, P.W, small, P.first, P.independent, P.strict, P.clockDefect, P.primDefect⟩
   obtain ⟨J⟩ := Q.exists_raw

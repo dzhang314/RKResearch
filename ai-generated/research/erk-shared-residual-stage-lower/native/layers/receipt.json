@@ -1,0 +1,47 @@
+{
+  "lean": "4.36.0",
+  "lean_commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "mathlib_commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "field_and_ring_are_unconditional": true,
+  "minimum_order": 14,
+  "native_stage_floors": {
+    "14": 23,
+    "70": 137,
+    "256": 887
+  },
+  "reachable_first_party_modules": 73,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "sources": {
+    "RKPaidLayerStageBound": "716d2a4b8f723277ea4f9ad97fb314eb366f09a3c731e8a03b4dc7c927140d0b",
+    "AuditPaidLayerStageBound": "76e9e2eaf584f92a32a4495315f1f9428c32af6983bd0232c23698dffb8d08d5"
+  },
+  "oleans": {
+    "RKPaidLayerStageBound": "e2418415aeb79ca795fdf6edc62ecb3efaf6c9c9a8a1bd58172e0fee054a676b",
+    "AuditPaidLayerStageBound": "1370fa4a7976b2b66fb4c2feab0cf95bda678b0fe69bd811a27793fe092439f3"
+  },
+  "repository_source_list_sha256": "68ee09421637f3c2fc32ee0af7cdbcf40b0014cdc83fc2b04256928b83d87c15",
+  "worker_receipt_sha256": "10293b79e01a90c836cd1b992b814e8b93530f1735d1cef463d7b6807918f92c",
+  "independent_fresh_first_party_module_count_including_prior_regression": 76,
+  "prior_linear_endpoint_audit_re_elaborated": true,
+  "new_endpoint_and_audit_warnings_as_errors": true,
+  "unchanged_dependency_warning": "GradedProducts: if_pos deprecated",
+  "axiom_audit_log_sha256": "dd9d5ebcbfcdbbd5b25254cdaf8ebc17377007c2444138d1fa4832e9c0972c3f",
+  "kernel_replay": {
+    "LargeBandRank": {
+      "exit_code": 0,
+      "log_sha256": "62cc6c8d0314f536c9dad4e11cc78b399f1c4e01d0c92993273dd79481c518c4"
+    },
+    "RKPaidLayerStageBound": {
+      "exit_code": 0,
+      "log_sha256": "c6a132d83da8ebdc0ea40af2c46117f8958f2ae4e3b91ae22cb458af4ff33574"
+    },
+    "AuditPaidLayerStageBound": {
+      "exit_code": 0,
+      "log_sha256": "c935d336aca0896a2494521c796142708dd2c7e18915861f0b41c0937368c659"
+    }
+  }
+}

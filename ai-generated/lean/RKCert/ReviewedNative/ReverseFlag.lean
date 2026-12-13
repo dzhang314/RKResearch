@@ -96,22 +96,36 @@ theorem reflectedStageRow_annih (ho : HasOrder p A b) (j k : ℕ) (pay : j+k+2�
   intro v hv
   exact reflectedStageRow_treeSpace ho j k pay hv
 
-theorem adjointFlag_annih (ho : HasOrder p A b) (C : ℕ → Submodule K (Fin s → K))
-    (paid : ∀ j n, j+n+3≤p → C n ≤ annih (treeSpace A j))
+/-- The same physical reverse flag annihilates any grade-filtered columns
+with the paid initial seed and credit. Both grade maps cost one step. -/
+theorem adjointFlag_annih_of_graded_columns
+    (V : ℕ → Submodule K (Fin s → K))
+    (advanceA : ∀ j, V j ≤ (V (j+1)).comap (mat A))
+    (advanceClock : ∀ j, V j ≤ (V (j+1)).comap (diag (reflectedClock A)))
+    (seed : ∀ j, j+2≤p → firstSeed A b ∈ annih (V j))
+    (C : ℕ → Submodule K (Fin s → K))
+    (paid : ∀ j n, j+n+3≤p → C n ≤ annih (V j))
     (j n : ℕ) (pay : j+n+2≤p) :
-    adjointFlag A b C n ≤ annih (treeSpace A j) := by
+    adjointFlag A b C n ≤ annih (V j) := by
   induction n generalizing j with
   | zero =>
-    change (K ∙ firstSeed A b) ≤ annih (treeSpace A j)
-    exact (Submodule.span_singleton_le_iff_mem (firstSeed A b) _).mpr
-      (reflectedStageRow_annih ho j 0 (by omega))
+    change (K ∙ firstSeed A b) ≤ annih (V j)
+    exact (Submodule.span_singleton_le_iff_mem (firstSeed A b) _).mpr (seed j (by omega))
   | succ n ih =>
     have cut := ih (j+1) (by omega)
     change _ ⊔ _ ⊔ _ ⊔ _ ≤ _
     exact sup_le (sup_le (sup_le (ih j (by omega))
-      ((Submodule.map_mono cut).trans (annih_map_transpose (mat_treeSpace A j))))
-      ((Submodule.map_mono cut).trans (annih_map_diag (reflectedClock_treeSpace A j))))
+      ((Submodule.map_mono cut).trans (annih_map_transpose (advanceA j))))
+      ((Submodule.map_mono cut).trans (annih_map_diag (advanceClock j))))
       (paid j n (by omega))
+
+theorem adjointFlag_annih (ho : HasOrder p A b) (C : ℕ → Submodule K (Fin s → K))
+    (paid : ∀ j n, j+n+3≤p → C n ≤ annih (treeSpace A j))
+    (j n : ℕ) (pay : j+n+2≤p) :
+    adjointFlag A b C n ≤ annih (treeSpace A j) :=
+  adjointFlag_annih_of_graded_columns (p:=p) (treeSpace A) (mat_treeSpace A)
+    (reflectedClock_treeSpace A) (fun j hj => reflectedStageRow_annih ho j 0 (by omega))
+    C paid j n pay
 
 theorem paid_pairCredit (ho : HasOrder p A b) (j n : ℕ) (pay : j+n+3≤p) :
     pairCredit A b n ≤ annih (treeSpace A j) :=

@@ -95,6 +95,8 @@ The [word-only zero-row separator](lean/RKCert/ReviewedNative/ACWordSeparation.l
 
 The [reflected moment identity](lean/RKCert/ReviewedNative/ACWordReflectedMoments.lean) now shares the same ordinary-moment argument between the full-order and word-only proofs. The word-only version works over a commutative ring at the exact order budget with no triangularity assumption. The [replay receipt](research/AC-WORD-REFLECTED-REPLAY.json) checks both pins, unchanged legacy statements, and the previously published six-stage SDIRK witness against the new dependency.
 
+The [same reverse recurrence](lean/RKCert/ReviewedNative/ACWordReverseFlag.lean) now annihilates either the full tree span or the word span, with the same order budget. Only the column grade maps and the paid seed identities change. The [replay](research/AC-WORD-REVERSE-CUT-REPLAY.json) checks the exact order-eleven cutoff on both pinned compilers, without assuming triangularity. This is the annihilation statement, not the rank count.
+
 The [same linear word span for ERK](research/DIRK-LINEAR-WORD-BOUND.md#strict-triangularity-gives-the-erk-bound) recovers the uniform explicit stage floor. Strict triangularity reduces the forward and reverse rank arguments from two seed defects to one. The [weighted five-stage proof](lower-bounds/erk-weighted-five-stage-barrier.md#linear-test-problems-suffice) gets the simpler \(p+1\) floor directly from those same tests.
 
 For [strict SDIRK at order nine](research/DIRK-LINEAR-WORD-BOUND.md#invertible-diagonals-give-the-sharp-order-nine-sdirk-bound), the same linear tests force the sharp 13-stage lower bound. The shared commutator is now invertible, so its image carries the entire preceding word span into the next defect space.

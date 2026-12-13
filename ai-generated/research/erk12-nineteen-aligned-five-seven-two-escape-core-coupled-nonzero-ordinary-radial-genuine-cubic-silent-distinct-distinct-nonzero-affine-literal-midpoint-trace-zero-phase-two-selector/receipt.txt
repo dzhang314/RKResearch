@@ -1,0 +1,7 @@
+factor [31, 28, 1] compressed determinant [54, 39] unit; excludes trace-zero here
+factor [57, 20, 1] compressed determinant [60, 24] unit; excludes trace-zero here
+factor [49, 42, 37, 56, 3, 35, 20, 35, 7, 1] compressed determinant [2, 49, 46, 48, 24, 12, 11, 29, 9] unit; excludes trace-zero here
+factor [11, 6, 55, 0, 15, 38, 53, 13, 25, 1, 54, 37, 31, 54, 40, 53, 3, 25, 44, 37, 48, 51, 31, 1] compressed determinant [36, 51, 49, 20, 47, 59, 13, 34, 44, 43, 47, 12, 35, 52, 48, 32, 34, 0, 3, 4, 8, 12, 51] unit; excludes trace-zero here
+exact midpoint phase-1 inverse locus: geometry tested/retained 36 0
+all eleven separate original inverse loci remain outside this result
+EMPTY trace-identically-zero on the paid midpoint inverse locus only

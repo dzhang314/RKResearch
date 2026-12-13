@@ -1,0 +1,5 @@
+canonical primitive F bidegree (126, 36) terms 3705
+F_e degree 274 paid guard removal degrees (7, 7, 7, 7, 7, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4) paid support degree 146
+original divided profile and filled gcd degree 0
+filled gcd factor degree and multiplicity ()
+necessary odd nonrational support ()

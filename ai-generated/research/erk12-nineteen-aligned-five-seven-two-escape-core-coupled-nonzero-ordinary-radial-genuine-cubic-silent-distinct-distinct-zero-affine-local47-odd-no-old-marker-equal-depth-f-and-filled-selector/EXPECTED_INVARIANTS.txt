@@ -1,0 +1,8 @@
+Unexecuted; this manifest fixes the sole proposed input and algorithm, not any mathematical result.
+Basic checks: exact G/t, primitive F, full equal-depth affine law, F_e degree <=306.
+Remove only exact guards t*A*L*E*D_e*V_F, over all their multiplicities.
+If F_e is zero, stop without finite support. If no guarded support remains, no further reconstruction.
+In nonconstant support verify the original old numerator and marker polynomial matches, both J remainders, unit fixed midpoint, and exact B_p, g_X, X-1 quotients.
+Use homogeneous B_2 at the projective root of h_1 and include all true original lower rows.
+Return gcd and odd nonrational factor support; a nonconstant odd factor is a necessary residue only.
+One wall cap 35 seconds; no repeat, no other prime and no broad scan.

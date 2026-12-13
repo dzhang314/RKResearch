@@ -4,7 +4,9 @@ The [zero-stage bound](DIRK-ZERO-STAGE-ANCHOR.md) needs only the order
 conditions for the bushy, tall, palm, and caterpillar trees. In
 particular, a lower triangular Runge–Kutta tableau of order at least
 256 on the time-dependent homogeneous linear systems described below
-requires at least 874 stages. No nonlinear order condition is used.
+requires at least 874 stages. The same conditions also recover the
+exact real minimum of 13 stages at order 11. Neither lower bound
+uses a nonlinear order condition.
 
 More generally, let $p\ge28$, and suppose that the tableau satisfies
 the denominator-cleared conditions through order $p$ for those four
@@ -123,6 +125,65 @@ $a_{tt}=1-c_t$ and $(1-c_t)^2=0$, hence $c_t=1$ and
 $a_{tt}=0$. Over rings this terminal conclusion applies to
 each residue-field image, with its own last nonzero weight.
 
+## The same word conditions suffice at order 11
+
+They imply the [uniform DIRK floor](../lean/RKCert/ReviewedNative/DIRKUniform.lean)
+$s\ge p+\lfloor(p-1)/2\rfloor-3$ for every $p\ge5$. At order
+11 this is 13 stages, and the
+[full-order 13-stage real construction](../lean/RKCert/ReviewedNative/DIRK11RealMinimum.lean)
+also attains the minimum on the linear tests.
+
+For this proof, work over the same residue field and take
+\[
+ q\coloneqq\left\lfloor\frac{p-1}{2}\right\rfloor,\qquad
+ n\coloneqq p-q-2,\qquad
+ \mathbf c\coloneqq A\mathbf1 .
+ \tag{6}
+\]
+The same moment separation, now with the ordinary Hilbert matrix
+and no zero row assumption, splits $V_q$ into $D_q$ and the
+$q+1$ clock polynomial directions. The moments are paid by
+$2q+1\le p$.
+
+The forward defect dimension grows by at least one at every
+step $2\le j<q$. Indeed a plateau would make $D_j$ invariant
+under both $A$ and $C$ and put both $2A\mathbf c-C\mathbf c$
+and $3AC\mathbf c-C^2\mathbf c$ in $D_j$: the first belongs to
+$D_2$, the second to $D_3\subseteq D_{j+1}$. The forward
+[two-seed lemma](../lean/RKCert/ReviewedNative/DIRKSeedReduction.lean)
+would then put $\mathbf c$ in $D_j$, contradicting
+$\mathbf b^{\mathsf T}\!\mathbf c=1/2$. This supplies
+$\dim D_q\ge q-2+\dim D_2$. The reverse argument above gives
+$\dim R_n\ge n-1+\dim R_1$, and $R_n$ annihilates $V_q$.
+We need one more dimension than the resulting $2q+n-2$;
+either of the initial defect spaces supplies it if nonzero.
+
+If both are zero, the first row is zero, and at the last index
+$t$ with $b_t\ne0$ we have $c_t=1$, $a_{tt}=0$ by the
+same two terminal equations as above. Every seed in (2) vanishes
+at and after $t$; both reverse operations preserve this
+support restriction. Thus $R_n$ also annihilates $\mathbf e_t$.
+It remains to show that $\mathbf e_t\notin V_q$.
+
+Otherwise choose a paired profile $(\mathbf e_t,f)$ of grade
+at most $q$. The first coordinate gives $f(0)=0$, since $c_1=0$
+and $t\ne1$. Write $f(x)=xg(x)$. Applying $C^i$ to the vector
+and multiplying the polynomial by $x^i$ gives
+$\int_0^1x^{i+1}g(x)\,dx=b_t$ for $0\le i\le q$, by
+$c_t=1$ and $2q+1\le p$. Subtract the moment at $i+1$ from
+the moment at zero, and divide by $i+1$. For $0\le i<q$
+this gives
+\[
+ \sum_{\ell=0}^{q-1}\frac{g_\ell/(\ell+2)}{i+\ell+3}=0,
+ \tag{7}
+\]
+where $g_\ell$ are the coefficients of $g$.
+This is the [shifted constant-moment argument](../lean/RKCert/ReviewedNative/EndpointCauchy.lean)
+used in the full-order proof. The matrix is invertible with the
+same moment budget, so $g=0$, contradicting the nonzero $b_t$.
+Adding $\mathbf e_t$ supplies the missing direction and
+gives $s\ge2q+n-1=p+q-3$.
+
 ## Which ODEs detect the conditions?
 
 For nonnegative integers $a_0,\ldots,a_k$, use the chain
@@ -132,7 +193,7 @@ Successive integration gives a single monomial in the first exact
 component. The RK stage equations can also be evaluated component
 by component, even for an implicit tableau. In the first component,
 the coefficient of $h^{k+1+\sum_i a_i}$ is
-\$\mathbf b^{\mathsf T}\!C^{a_0}A C^{a_1}\cdots A C^{a_k}\mathbf1\$.
+$\mathbf b^{\mathsf T}\!C^{a_0}A C^{a_1}\cdots A C^{a_k}\mathbf1$.
 The exact coefficient is its paired iterated integral. Every word
 appears this way, so one-step order at $t=0$ on these systems
 gives all the required conditions over the reals.

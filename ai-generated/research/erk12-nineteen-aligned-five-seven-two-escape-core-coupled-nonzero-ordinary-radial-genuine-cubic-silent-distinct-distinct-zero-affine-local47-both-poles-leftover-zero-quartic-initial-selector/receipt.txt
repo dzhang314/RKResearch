@@ -1,0 +1,7 @@
+exact centre F and 12 matrix entries vanish: True (True, True, True, True, True, True, True, True, True, True, True, True)
+exact first orders F, common M, 12 entries: 14 14 (14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14)
+finite h4 class degrees F, four maximal minors: 14 (42, 42, 42, 42)
+finite basic gcd, both-poles gcd (ascending F47^4 coefficients): ((1, 0, 0, 0),) ((1, 0, 0, 0),)
+pole F and four maximal minors: (40, 40, 42, 19) ((44, 23, 10, 12), (27, 1, 10, 8), (43, 37, 43, 2), (10, 42, 23, 31))
+pole first column: ((43, 30, 33, 10), (15, 34, 39, 41), (14, 5, 6, 36), (8, 19, 31, 37))
+EMPTY entire paid quartic r=0 residue chart

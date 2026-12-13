@@ -1,0 +1,40 @@
+{
+  "base": "07d09c86358dac5d4c80bc53c607c0160b69cd70",
+  "scope": "New A,C word condition predicate, anchored coefficient separation theorem, and typed audit only",
+  "exact_patch_sha256": "4aac01d6eccc04624e343d42668c5b5170656306b565f1ab3642dab761a8d4cd",
+  "input_ledger_sha256": "bf0df6937377f84a89907a99fc6ac51234a00966fab19fd488a72c26d135a00e",
+  "reused_first_party_ancestors_per_pin": 16,
+  "source_sha256": {
+    "ai-generated/lean/RKCert/ReviewedNative/ACWordSeparation.lean": "a445827a549ef67d73927656d4ca98de8b6ccc6661780f7ac0eaf42b0bb33140",
+    "ai-generated/lean/AuditReviewedNativeACWordSeparation.lean": "440e8631d25ed2f56e8ac46b7f10497b0b874582cf34733388c54f2ce94b1877"
+  },
+  "replays": {
+    "4.34.1": {
+      "compiler": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+      "typed_guard_sha256": "4b6de04652e77e7fad85d5b4e5943496e596b6dc41d44773919e8dd8a91e0df3",
+      "kernel_log_sha256": {
+        "AuditReviewedNativeACWordSeparation.kernel.log": "d3e1acaf38566825836091bef3672f89a24476f941223e410c1a6fd964a656ef",
+        "RKCert.ReviewedNative.ACWordSeparation.kernel.log": "75083870c5ea838d8c98c5729a225056fe5ab6d6a9e7d80aa46a54fd3813d6e4"
+      }
+    },
+    "4.36.0": {
+      "compiler": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+      "typed_guard_sha256": "4b6de04652e77e7fad85d5b4e5943496e596b6dc41d44773919e8dd8a91e0df3",
+      "kernel_log_sha256": {
+        "AuditReviewedNativeACWordSeparation.kernel.log": "d3e1acaf38566825836091bef3672f89a24476f941223e410c1a6fd964a656ef",
+        "RKCert.ReviewedNative.ACWordSeparation.kernel.log": "75083870c5ea838d8c98c5729a225056fe5ab6d6a9e7d80aa46a54fd3813d6e4"
+      }
+    }
+  },
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "not_checked": [
+    "Lean 4.35",
+    "Lean 4.37 release candidate",
+    "full repository build",
+    "word-only stage count"
+  ]
+}

@@ -1,0 +1,3 @@
+# The isolated weighted-zero terminal collision is impossible
+
+The [written reduction](written-weighted-zero-terminal-three-host-projection.md) gives three necessary equations. The 8×8 Bézout test produced eight separated pivots and determinant sign −1 in 2,466 directed interval operations, with no divisions. Together with the earlier singular exclusion, this rules out the fixed-prefix 19-stage construction with raw18 at zero and raw19 at one and no other site coincidence beyond the prescribed repeat. It does not cover other collisions or change the real ERK12 bound of 19–20 stages. Certified interval replay, not Lean verification.

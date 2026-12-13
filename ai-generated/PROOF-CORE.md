@@ -1,0 +1,44 @@
+# Two shared arguments for RK stage bounds
+
+Several apparently different stage bounds have the same two parts. The first controls where a new defect can appear in the physical stage order. The second counts directions that the order conditions can separate through linear functionals. The hypotheses for applying either part still have to come from the tableau.
+
+## 1. Where a defect first becomes visible
+
+Let \(E_j\) be the span of Butcher weight vectors for trees with at most \(j+1\) vertices, and \(F_j\) the span of differences of equal-order normalized weight vectors. Here a normalized weight vector is \(t!\boldsymbol\Phi_t(A)\). For a lower-triangular tableau, set
+\[
+ K\coloneqq CA-AC-A^2 .
+ \tag{1}
+\]
+The scalar models for \(C\) and \(A\) are multiplication by \(x\) and integration from zero. Writing \(J\) for that integration operator, the scalar identity is \(xJf-J(xf)-J^2f=0\). Thus \(K\) sends \(E_j\) into \(F_{j+2}\) under the required order conditions. The [Lean proof](lean/RKCert/ReviewedNative/NonsingularDIRKStageFloor.lean) uses differences of equal-order trees and the units forced by the order conditions, rather than formalizing polynomial integration.
+
+Suppose \(\mathbf v\) is zero before physical stage \(i\). Lower triangularity gives \((K\mathbf v)_r=0\) for \(r<i\), and cancellation of the diagonal of \(CA-AC\) gives
+\[
+                  (K\mathbf v)_i=-a_{ii}^2 v_i .
+ \tag{2}
+\]
+If evaluation at \(i\) on the relevant defect space is determined by evaluation on the earlier rows, the left-hand side vanishes. Over a field, a nonzero \(v_i\) then forces \(a_{ii}=0\). Over a commutative ring the conclusion is the product identity \(a_{ii}^2v_i=0\); one cannot in general cancel a nonzero element. Conversely, a unit diagonal entry makes a first nonzero component survive. When every diagonal entry of a prefix is a unit, the restriction of \(K\) to that prefix is invertible.
+
+- The [hard DIRK14 proof](research/dirk14-m6-coprime-hard-two-intervening/README.md) constructs two different inputs and uses the same earlier-row evaluations to force a zero diagonal. In the [reverse visible-core argument](research/dirk14-width-twenty-marked-full-eleven-m5-m6-one-reverse-core-live-visible-anchored/README.md), the defect space already vanishes at the target row, so no five-clock interpolation is required.
+- The [strict SDIRK10 prefix argument](research/sdirk-ten-fifteen-singleton-row-ten/README.md) uses the converse: the nonzero diagonal lets \(K\) embed older weight-vector directions into later defects on the prefix.
+- In ERK the diagonal of \(K\) is zero. The same calculation at the *next* row gives \((K\mathbf v)_{i+1}=(c_{i+1}-c_i)a_{i+1,i}v_i\), since the first subdiagonal of \(A^2\) is zero. A [fixed ERK12 chart](research/erk12-nineteen-aligned-five-seven-two-escape-core-zero-cubic-image-zero-marker-raw-seven-mixed-inlet/README.md) uses this entry to force a zero coupling between distinct clocks.
+
+Only the prefix implication is shared. The constructions of \(\mathbf v\) and the evaluations that determine the target entry remain specific to each proof.
+
+## 2. How many clock directions linear tests distinguish
+
+Let \(P_d\) be the polynomials of degree at most \(d\) over a field, let \(a\ne0\), and choose one endpoint of \([0,a]\). Evaluation at that endpoint together with the \(r\) moments against \(1,x,\ldots,x^{r-1}\) has rank \(\min(d+1,r+1)\). Use formal integration and assume the integers through \(d+r\) are units if \(r>0\); for \(r=0\) only evaluation is used.
+
+Scale to \([0,1]\), reflecting if the chosen endpoint is \(a\). Reflection changes the moment rows by an invertible triangular matrix. A polynomial with zero endpoint value then has the form \(yh(y)\), with \(\deg h\le d-1\). The first \(n=\min(d,r)\) moment rows on the first \(n\) coefficients of \(h\) form the Cauchy matrix \((1/(i+j+2))_{0\le i,j<n}\). Its determinant is a unit under the stated hypotheses. This proves the rank; the kernel is exactly the polynomials with zero endpoint value and all \(r\) moments zero. Over commutative rings with the same units this still gives a split injection on the selected directions, without asserting field dimensions.
+
+In an RK argument, let \(\sigma\) evaluate clock polynomials on the actual stages, and suppose the linear tests agree with the scalar tests and kill the defect space \(F\). Then \(\sigma^{-1}(F)\) is contained in the scalar kernel. Over a field,
+\[
+ \dim(F+\sigma(P_d))-\dim F
+   =d+1-\dim \sigma^{-1}(F)\ \ge\ \min(d+1,r+1).
+ \tag{3}
+\]
+If equality holds, \(\sigma^{-1}(F)\) is the whole scalar kernel. There is no need to assume that \(\sigma\) is injective.
+
+- The [square ERK separator](lean/RKCert/ReviewedNative/GradedSeparation.lean) and the [rectangular ERK separator](lean/RKCert/ReviewedNative/Chronological/GradedStep.lean) use the zero stage and the same Cauchy matrix at \(d=r=q\). For defects through grade \(j\), the two order budgets are \(2q\le p\) and \(j+q\le p\); the square case sets \(j=q\).
+- In the [strict SDIRK10 proof](research/sdirk-ten-fifteen-singleton-row-ten/README.md), a clean receiver gives exact evaluation through grade five, which is more than vanishing quadratic defect. Its first two primitive evaluations on cubics are the integrals against \(1\) and \(a-x\), up to nonzero scale. The saturated six-stage prefix attains equality in (3) for \(d=3,r=2\). The one-dimensional scalar kernel is spanned by \((x-a)(x^2-\tfrac45 ax+\tfrac1{10}a^2)\). Hence the evaluated cubic lies in the restricted defect space directly, without first choosing a global vector in the restriction kernel.
+
+Together these arguments separate two jobs: use order conditions to obtain actual linear tests and defect identities, then use stage chronology and rank to turn those identities into constraints. They do not by themselves classify possible tableaux. In particular, the clean-receiver hypothesis, the weighted reversal when it is used, and the construction of new tableaux are separate problems.

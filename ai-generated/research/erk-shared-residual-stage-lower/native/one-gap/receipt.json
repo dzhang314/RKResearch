@@ -1,0 +1,93 @@
+{
+  "lean": "4.36.0",
+  "lean_commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "mathlib_commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "compiler_sha256": "db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97afa546e20c00",
+  "leanchecker_sha256": "2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798",
+  "source_base": "2d9f48c6084521357c9e6c876f9747eeac21c665",
+  "first_party_modules_fresh": 72,
+  "inherited_first_party_artifact_count": 0,
+  "terminal_capacity_in_active_graph": false,
+  "prefix_alias_retained_separate": true,
+  "cross_class_commutator_or_unchecked_separator_in_graph": false,
+  "unconditional_field_and_nonzero_ring": true,
+  "minimum_order": 14,
+  "typed_floors_in_both_domains": {
+    "60": {
+      "old": 115,
+      "gap": 117
+    },
+    "70": {
+      "old": 137,
+      "gap": 147
+    },
+    "256": {
+      "old": 887,
+      "gap": 929
+    }
+  },
+  "old_printed_signature_and_axiom_output": "byte-identical",
+  "old_signature_audit_sha256": "9d932aa279cc00c47b0ab627b5e84c7c36e80194e8addf0fac5acb090501b6ae",
+  "typed_full_audit_sha256": "ed89010dac515a255482544072ed833f3c826867533bd7311818554faff5a784",
+  "new_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "checked_kernel_replays": {
+    "RKCert.ReviewedNative.Chronological.LargeBandRank": {
+      "exit_code": 0,
+      "log_sha256": "62cc6c8d0314f536c9dad4e11cc78b399f1c4e01d0c92993273dd79481c518c4"
+    },
+    "RKCert.ReviewedNative.Chronological.LayerArithmetic": {
+      "exit_code": 0,
+      "log_sha256": "929ef1db83c0a55ab35e6585156b87e5aef3c4eac3e53feb2d8fe58b97c7f2fa"
+    },
+    "RKCert.ReviewedNative.Chronological.ERKLayerStageConditional": {
+      "exit_code": 0,
+      "log_sha256": "62d1ecdf3ef744fa8eebcb023ac129e940c91dbefdae34bac4167310353dbf21"
+    },
+    "RKPaidLayerStageBound": {
+      "exit_code": 0,
+      "log_sha256": "c6a132d83da8ebdc0ea40af2c46117f8958f2ae4e3b91ae22cb458af4ff33574"
+    },
+    "AuditPaidLayerStageBound": {
+      "exit_code": 0,
+      "log_sha256": "c935d336aca0896a2494521c796142708dd2c7e18915861f0b41c0937368c659"
+    }
+  },
+  "source_ledger_sha256": "3a913e48409900151a34dfdc3b089bb47a1608964eb1668319d1d93e0102ea18",
+  "source_graph_sha256": "7f229f49dcd934ff9acd1b82576a075fabd17da045078e08545fa4ac76fbfbb1",
+  "source_olean_graph_sha256": "f19fc9e3dbe29f02e78282a69da8beb5af4f2a1e38c2ea5b22655bb564419ad1",
+  "artifact_manifest_sha256": "1daeefe6e669087406e81b5f5da4bdd33787f75acdbe69c9dd148acda5f282ae",
+  "legacy_only_warnings": {
+    "RKCert.ReviewedNative.GradedProducts.compile.log": [
+      "RKCert/ReviewedNative/GradedProducts.lean:21:37: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead"
+    ]
+  },
+  "endpoints": {
+    "RKCert.ReviewedNative.Chronological.LayerArithmetic": {
+      "source_sha256": "64e0d0a30b6f042bd7e8048afc8f0315db793337a39946490f69cb645ea044eb",
+      "olean_sha256": "074cd128f290cd86d4a8e0dff4c1c2ef96d5e436d42a39a7d8451f35bfe24a3a"
+    },
+    "RKCert.ReviewedNative.Chronological.ERKLayerStageConditional": {
+      "source_sha256": "25f7384644fb0bcfe128d3deae3508e66321a7e315321900936270a8a3ec391b",
+      "olean_sha256": "330de39dfe9e26d67f6fae669844e921b92541d8f95383fa66cf1a5b28909fee"
+    },
+    "RKCert.ReviewedNative.Chronological.LargeBandRank": {
+      "source_sha256": "ce5fd9912f34af3cb250b5c2f26bb1fadc2d84a6a389c7c111a13f12de97222f",
+      "olean_sha256": "1ac7f55a5ce7fe3dfcd6ee5d85a26b767b2c850d6381a4cc05d37a16983008cb"
+    },
+    "RKPaidLayerStageBound": {
+      "source_sha256": "f90d2efd54f85d9d944e74019fb2c22340c09a82cddb10556792aa87815c74cf",
+      "olean_sha256": "854a940f3ba97b8c0076216bd362a70c163db2f3a22d0523edec4fd03ab002e6"
+    },
+    "AuditPaidLayerStageBound": {
+      "source_sha256": "d0ec1ecc4bd66ac037375bf4d0cbd5e132cb293ec887b057c80ab0ef02b43a26",
+      "olean_sha256": "6911370389f4b3155984a1a6ec15808f44ccfbe74b5f76d1547ebd69b62585b4"
+    }
+  },
+  "worker_receipt_sha256": "ada32153731b87403234d6a79f5d4a8e5b34875d0f77e368c0808652e9844007",
+  "repository_source_ledger_sha256": "1e3d90fbd3d21e5ff807794d901fd66037aa0a4c6260c6bbdec8272db702c066",
+  "prefix_alias_compatibility_source_sha256": "87e102b2e2a4c3cfc004f3742cbcc41c5442134c7a31b65ffd9103a04d26c499"
+}

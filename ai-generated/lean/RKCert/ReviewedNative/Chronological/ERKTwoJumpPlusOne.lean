@@ -3,7 +3,8 @@ module
 public import RKCert.ReviewedNative.Chronological.ERKTwoJumpConditional
 public import RKCert.ReviewedNative.ReverseFlag
 
-import RKCert.ReviewedNative.TerminalCapacity
+import RKCert.ReviewedNative.GradedPrefix
+import RKCert.ReviewedNative.EndpointAdjoint
 import Lean.Elab.Tactic.Omega
 
 @[expose] public section
@@ -85,7 +86,7 @@ theorem order_two_mul_sub_five_add_le_stages_of_late_front
   obtain ⟨t, last⟩ := exists_lastActive ho (by omega)
   let hk : t.val+1 ≤ s := Nat.succ_le_of_lt t.isLt
   have st := prefix_strict_lower strict hk
-  have ord := prefix_hasOrder_of_suffix_zero strict ho hk
+  have ord := hasOrder_prefix_of_suffix_zero strict ho hk
     (fun i hi => last.after i (by change t.val < i.val; omega))
   have live : (b ∘ Fin.castLE hk) (Fin.last t.val) ≠ 0 := by
     change b (Fin.castLE hk (Fin.last t.val)) ≠ 0

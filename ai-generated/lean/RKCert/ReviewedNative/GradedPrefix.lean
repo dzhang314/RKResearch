@@ -115,6 +115,21 @@ end Ring
 section Field
 variable {K : Type*} [Field K] {s:ℕ}
 
+/-- Order passes to a leading tableau if all omitted output weights vanish. -/
+theorem hasOrder_prefix_of_suffix_zero {p : ℕ}
+    {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K}
+    (ha : ∀ i j, i ≤ j → A i j = 0)
+    (ho : HasOrder p A b) {k : ℕ} (hk : k ≤ s)
+    (zero : ∀ i, k ≤ i.val → b i = 0) :
+    HasOrder p (prefixMatrix A hk) (b ∘ Fin.castLE hk) := by
+  intro t ht
+  have weights : (b ∘ Fin.castLE hk) ⬝ᵥ Φ t (prefixMatrix A hk) = b ⬝ᵥ Φ t A := by
+    rw [Φ_prefix ha hk,dotProduct,dotProduct]
+    exact sum_prefix_zero_tail hk (fun i => b i * Φ t A i)
+      (fun i hi => by rw [zero i hi,zero_mul])
+  rw [weights]
+  exact ho t ht
+
 /-- A nonzero clean receiver really carries the full native reviewed
 order conditions on its rescaled leading tableau. -/
 theorem exact_receiver_prefix_order {A:Matrix (Fin s) (Fin s) K}

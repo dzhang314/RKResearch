@@ -70,14 +70,8 @@ already zero on every removed stage. -/
 theorem prefix_hasOrder_of_suffix_zero (ha : ∀ i j, i ≤ j → A i j = 0)
     (ho : HasOrder p A b) {k : ℕ} (hk : k ≤ s)
     (zero : ∀ i, k ≤ i.val → b i = 0) :
-    HasOrder p (prefixMatrix A hk) (b ∘ Fin.castLE hk) := by
-  intro t ht
-  have weights : (b ∘ Fin.castLE hk) ⬝ᵥ Φ t (prefixMatrix A hk) = b ⬝ᵥ Φ t A := by
-    rw [Φ_prefix ha hk,dotProduct,dotProduct]
-    exact sum_prefix_zero_tail hk (fun i => b i * Φ t A i)
-      (fun i hi => by rw [zero i hi,zero_mul])
-  rw [weights]
-  exact ho t ht
+    HasOrder p (prefixMatrix A hk) (b ∘ Fin.castLE hk) :=
+  RKResearch.Certified.Graded.hasOrder_prefix_of_suffix_zero ha ho hk zero
 
 section Last
 variable {m q : ℕ} {T : Matrix (Fin (m+1)) (Fin (m+1)) K}

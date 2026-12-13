@@ -166,7 +166,9 @@ theorem one_mem_treeSpace (A : Matrix (Fin s) (Fin s) K) (j : ℕ) :
   have h : ((FiniteRootedTree.leaf.order : ℕ))≤j+1 := by simp [FiniteRootedTree.order]
   simpa using Φ_mem_treeSpace A .leaf h
 
-theorem reflected_target_ne_zero (ho : HasOrder p A b) (hp : 2≤p) :
+/-- The first two quadrature equations exclude the reflected clock target. -/
+theorem reflected_target_ne_zero_of_quadrature
+    (quad : HasQuadratureOrder p b (nodes A)) (hp : 2≤p) :
     row (diag (reflectedClock A) b) 1 ≠ 0 := by
   have z : row (diag (reflectedClock A) b) 1 =
       stageMass b (nodes A) 0 - stageMass b (nodes A) 1 := by
@@ -175,14 +177,18 @@ theorem reflected_target_ne_zero (ho : HasOrder p A b) (hp : 2≤p) :
     apply Finset.sum_congr rfl
     intro i _
     ring
-  have h₀ : stageMass b (nodes A) 0=1 := by simpa using ho.bushy_moment 0 (by omega)
-  have h₁ : (2:K)*stageMass b (nodes A) 1=1 := by simpa using ho.bushy_moment 1 hp
+  have h₀ : stageMass b (nodes A) 0=1 := by simpa [stageMass] using quad 0 (by omega)
+  have h₁ : (2:K)*stageMass b (nodes A) 1=1 := by simpa [stageMass] using quad 1 hp
   have d : (2:K)*row (diag (reflectedClock A) b) 1=1 := by
     rw [z]
     linear_combination 2*h₀-h₁
   intro e
   rw [e,mul_zero] at d
   exact zero_ne_one d
+
+theorem reflected_target_ne_zero (ho : HasOrder p A b) (hp : 2≤p) :
+    row (diag (reflectedClock A) b) 1 ≠ 0 :=
+  reflected_target_ne_zero_of_quadrature ho.hasQuadratureOrder hp
 
 private theorem flag_strict (ha : ∀ i j, i≤j → A i j=0) (ho : HasOrder p A b)
     (C : ℕ → Submodule K (Fin s → K))

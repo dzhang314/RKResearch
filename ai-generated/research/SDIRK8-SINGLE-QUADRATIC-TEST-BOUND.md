@@ -104,22 +104,25 @@ Apply it to $\mathbf U\odot\mathbf w\in E_5=V_5$. This recovers
 the other two cubic trees, with child sizes $2,2,3$.
 
 The one remaining tree has two quadratic vertices and column
-$\mathbf U\odot A(\mathbf U^{\odot2})$. Choose a word representation
-of $\mathbf U^{\odot2}$ in $V_4$. Its scalar polynomial may differ
-from $x^4/4$; let $h$ be the difference. Since the stage vectors
-agree, the allowed tests obtained by adding zero or three leaves
-give $\int h=0$ and $\int x^3h=0$, where $\int$ denotes the
-formal moment from zero to one. In the missing condition the
-scalar discrepancy is
+$\mathbf U\odot A(\mathbf U^{\odot2})$. On the word span $V_4$
+we have the following identity of linear functionals:
 $$
- \int \tfrac{x^2}{2}Jh=\tfrac16\int(1-x^3)h=0.
+ \mathbf b^{\mathsf T}\!(\mathbf U\odot A\mathbf v)
+   =\tfrac16\mathbf b^{\mathsf T}\!(I-C^3)\mathbf v.
  \tag{4}
 $$
-This identity follows on each monomial and uses only the paid
-integer units. Each word term, extended by $A$ and joined to
-$\mathbf U$, creates only one quadratic vertex. Thus the
-representation gives the correct weight for the missing tree,
-even if its scalar polynomial is not unique.
+For a word column with scalar profile $f$, the left test extends
+the word by $A$ and joins it to $\mathbf U$, creating only one
+quadratic vertex. The right side uses the word condition and
+the same word with three extra leaves. All are paid through
+order eight, and their scalar identity is
+$\int (x^2/2)Jf=\frac16\int(1-x^3)f$, where $\int$ denotes
+the formal moment from zero to one. It holds on each monomial
+and uses only the paid integer units.
+Apply (4) to $\mathbf U^{\odot2}\in E_4=V_4$. The right-hand
+moments are $1/20$ and $1/32$, from the retained quadratic
+tree and its three extra leaves. Their difference divided by
+six gives $1/320$, the missing doubly quadratic weight.
 
 These are all the missing equations. A cubic vertex needs at
 least seven vertices and gives only the five shapes listed above

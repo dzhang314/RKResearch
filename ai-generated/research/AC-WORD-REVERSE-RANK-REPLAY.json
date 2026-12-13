@@ -1,0 +1,61 @@
+{
+  "base": "55416651a97859bed97161b31bd04474a4e11cb2",
+  "scope": "Word-only reverse rank budget for lower triangular stages, retaining initial rank",
+  "patch_sha256": "e00935141cb6cb212828160f51a656e9f9d7d91fbcab53a638944649d415ef6f",
+  "dual_receipt_sha256": "69f8d73d0f0190ff1f37e72876054ff777b4b8d7e84cd1472d58876140b0d86f",
+  "source_sha256": {
+    "ai-generated/lean/AuditReviewedNativeACWordReverseRank.lean": "074691a63b5a76a7256a0bdef5289b5265720c917e3eb87eed0f6912ced65a07",
+    "ai-generated/lean/RKCert/ReviewedNative/ACWordReverseFlag.lean": "3b27f21837c107ea016bd53412d63d1da84a56f55309ffb9fe0a07c0b5daa4a6",
+    "ai-generated/lean/RKCert/ReviewedNative/ACWordReverseRank.lean": "ced2572633b380b3973ee41f2cb68691b57f6e409f8d6feb66c05abbbe804fe1",
+    "ai-generated/lean/RKCert/ReviewedNative/DIRKReverseGrowth.lean": "25d1bd7c58ef44ebf4ee8a0a108447ce25e8adab3be4371f0e4e89d535a423e2",
+    "ai-generated/lean/RKCert/ReviewedNative/EndpointAdjoint.lean": "813abd6687c115598b8a0d6c86af263c623566eadb78eca180afd8e5f73e4756",
+    "ai-generated/lean/RKCert/ReviewedNative/ReverseFlag.lean": "b6645fb2ab9aadd6ad20752d1f6c7ec0b2a90c7465e862f8c58ab7f4440f0374"
+  },
+  "replays": {
+    "4.34.1": {
+      "compiler": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+      "receipt_sha256": "19c1b7d330407c97d560dc6f9e80e69f68ccf663d1fc0988a3b91ac4c3cb186a",
+      "kernel_log_sha256": {
+        "AuditReviewedNativeACWordReverseRank": "f2a01139961b3fb112f6f894bc8c5e22f117ec498d9f1d4727fe7ae71a129929",
+        "RKCert.ReviewedNative.ACWordReverseFlag": "7e20aa2fa4d33a4ce799249d39b94b3cf226158aaddac48b93241dfae5eacd43",
+        "RKCert.ReviewedNative.ACWordReverseRank": "ed8f026b37352ea0dd937275518db15a0cc740273324b1582391539efc587db6",
+        "RKCert.ReviewedNative.DIRKReverseGrowth": "3e8b7f11faf85e7c4ee304dfd63e8b1c3627bd07a4a55ed594d78f465acfda28",
+        "RKCert.ReviewedNative.EndpointAdjoint": "eb1a2c1e396b87bcd4c6db143504d516708e65957f6465c20db5c101e1762ae2",
+        "RKCert.ReviewedNative.ReverseFlag": "f0750685ff30f58dbf407157320523c1060a1b6c1e0c5edfc9b7f7e29db40d1c"
+      },
+      "typed_audit_sha256": "4f5412e50fe9f2580873f4c1535b570d513f5461401fd79e8e48d4fcef9a4e87",
+      "legacy_query_sha256": "4aff57d78ad2f23e82c8ff2d08e550ea205c04368042fc2c903acb598edea48a"
+    },
+    "4.36.0": {
+      "compiler": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+      "receipt_sha256": "05a99456d44a2b5df2a96511a16395e2c9d0c0ca57d88eadc8a7055fca28307d",
+      "kernel_log_sha256": {
+        "AuditReviewedNativeACWordReverseRank": "f2a01139961b3fb112f6f894bc8c5e22f117ec498d9f1d4727fe7ae71a129929",
+        "RKCert.ReviewedNative.ACWordReverseFlag": "7e20aa2fa4d33a4ce799249d39b94b3cf226158aaddac48b93241dfae5eacd43",
+        "RKCert.ReviewedNative.ACWordReverseRank": "ed8f026b37352ea0dd937275518db15a0cc740273324b1582391539efc587db6",
+        "RKCert.ReviewedNative.DIRKReverseGrowth": "3e8b7f11faf85e7c4ee304dfd63e8b1c3627bd07a4a55ed594d78f465acfda28",
+        "RKCert.ReviewedNative.EndpointAdjoint": "eb1a2c1e396b87bcd4c6db143504d516708e65957f6465c20db5c101e1762ae2",
+        "RKCert.ReviewedNative.ReverseFlag": "f0750685ff30f58dbf407157320523c1060a1b6c1e0c5edfc9b7f7e29db40d1c"
+      },
+      "typed_audit_sha256": "4f5412e50fe9f2580873f4c1535b570d513f5461401fd79e8e48d4fcef9a4e87",
+      "legacy_query_sha256": "4aff57d78ad2f23e82c8ff2d08e550ea205c04368042fc2c903acb598edea48a"
+    }
+  },
+  "not_checked": [
+    "Lean 4.35",
+    "Lean 4.37 release candidate",
+    "full repository build",
+    "forward rank growth",
+    "word-only absolute stage bound"
+  ],
+  "typed_fixture": "Field K, A.IsLowerTriangular, HasACWordOrder 11 A b imply finrank K (acWordSpace A 5) + 3 + finrank K (primitiveBack A b 1) \u2264 s.",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "existing_declaration_heads_preserved": {
+    "RKCert.ReviewedNative.DIRKReverseGrowth": 7,
+    "RKCert.ReviewedNative.ReverseFlag": 30
+  }
+}

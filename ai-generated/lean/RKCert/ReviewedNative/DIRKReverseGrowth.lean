@@ -19,10 +19,11 @@ open scoped Matrix
 variable {K : Type*} [Field K] {s p : ℕ}
     {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K}
 
-/-- No plateau from level one onwards; a paid level suffices, even if the
-next level is not paid against the chosen forward midpoint. -/
-theorem dirk_primitiveBack_lt_succ (ha : A.IsLowerTriangular) (ho : HasOrder p A b)
-    {n : ℕ} (hn : 1 ≤ n) (pay : n+2 ≤ p) :
+/-- The two actual reflected seeds prevent a plateau from level one
+onwards once the reflected clock target is excluded. -/
+theorem dirk_primitiveBack_lt_succ_of_exclusion (ha : A.IsLowerTriangular)
+    {n : ℕ} (hn : 1 ≤ n)
+    (outside : diag (reflectedClock A) b ∉ primitiveBack A b n) :
     primitiveBack A b n < primitiveBack A b (n+1) := by
   apply RKCert.ReviewedNative.RankFlags.strict_of_two_seed_forcing
     (N:=mat A.transpose) (D:=diag (reflectedClock A))
@@ -33,10 +34,18 @@ theorem dirk_primitiveBack_lt_succ (ha : A.IsLowerTriangular) (ho : HasOrder p A
   · exact Submodule.map_le_iff_le_comap.mp (adjointFlag_clock _ n)
   · exact adjointFlag_credit _ n (monomial_mem_credit n 1 (by omega))
   · exact adjointFlag_credit _ n (monomial_mem_credit n 2 (by omega))
-  · intro h
-    have cut := primitiveBack_annih ho 0 n (by omega) h
-    exact reflected_target_ne_zero ho (by omega) (mem_annih.mp cut _ (one_mem_treeSpace A 0))
+  · exact outside
   · exact reverse_dirk_seeds_force_clock ha
+
+/-- No plateau from level one onwards; a paid level suffices, even if the
+next level is not paid against the chosen forward midpoint. -/
+theorem dirk_primitiveBack_lt_succ (ha : A.IsLowerTriangular) (ho : HasOrder p A b)
+    {n : ℕ} (hn : 1 ≤ n) (pay : n+2 ≤ p) :
+    primitiveBack A b n < primitiveBack A b (n+1) := by
+  apply dirk_primitiveBack_lt_succ_of_exclusion ha hn
+  intro h
+  have cut := primitiveBack_annih ho 0 n (by omega) h
+  exact reflected_target_ne_zero ho (by omega) (mem_annih.mp cut _ (one_mem_treeSpace A 0))
 
 /-- The reverse rank at a starting level at least one is carried through
 each later paid step, retaining any surplus already earned. -/

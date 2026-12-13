@@ -1,0 +1,5 @@
+one fixed TRI T block degree 1642 sha256:3143266d4a6253dde9d384409dc9032e488e834cdf4ce8220432660df228ddc9 restricted known scales 2a01 remaining degree 1641
+Delta branch (quadratic,linear,nonzero constant,identically zero) ((1641, 'sha256:34a2adeeea51afd6e7448e1ce7bc79093541d6ad2f071e991ee5bafa522e8c18'), (0, '01'), (0, '01'), (0, '01'))
+fixed block quadratic modulus degree 1641 sha256:34a2adeeea51afd6e7448e1ce7bc79093541d6ad2f071e991ee5bafa522e8c18 necessary support degree 1 fast arithmetic {'E_mul': 135, 'T_mul': 818}
+fixed block final necessary Delta-drop scale support 2601 degree 1 other TRI/DELTA/H13 blocks not evaluated
+OPEN restricted scale support; no physical lifts inferred

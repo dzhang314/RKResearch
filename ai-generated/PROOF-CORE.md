@@ -58,3 +58,7 @@ The DIRK quartic and the [ERK terminal cardinal](research/erk12-nine-row-rank-fi
 ### How much rooted data can determine an entire series?
 
 For complete rooted data, [minimal realization](research/canonical-rk-realization/PROOF.md) uses the stage algebra generated from the all-ones vector by extension and rooted sum. [The sharp finite cutoff](research/canonical-rk-realization/SHARP-EQUIVALENCE-HORIZON.md) applies the same two operations with a paid grade. One step splits stage classes by an actual weight vector; if the dimension increases by \(k\), all the new class indicators can be found at grade at most \(k(g+1)\) from grade \(g\). Explicit tableaux built by divided differences attain the resulting bound for detecting a nonzero raw rooted series. The full-series question is different from a classical order bound, and its exact detection cutoff still grows exponentially.
+
+### Counting forward and backward in the same tableau
+
+The [sharpened ordinary DIRK bound](research/DIRK-FORWARD-REVERSE-STAGE-BOUND.md) stops the forward count early enough to leave order conditions for independent backward rows. The forward word defects and clock columns occupy a subspace of the full rooted-tree space at the cut; the backward rows annihilate that full space. Their dimensions therefore add. This uses the same backward rank argument as the low-order DIRK bounds and the same forward matrix rank inequality as the asymptotic bound, with the weaker chronology of a lower triangular matrix. The combined estimate is independently reviewed in writing.

@@ -170,7 +170,9 @@ def bandTransport (P : CompressedBand K d g) : Matrix (Fin (d+1)) (Fin (d+1)) K 
   P.basisMatrix * bandDownShift d * P.basisMatrix⁻¹
 
 theorem h_det_isUnit (P : CompressedBand K d g) : IsUnit P.basisMatrix.det :=
-  (Matrix.isUnit_iff_isUnit_det _).mp (Matrix.linearIndependent_row_iff_isUnit.mp (show LinearIndependent K P.basisMatrix.row from P.independent))
+  (Matrix.isUnit_iff_isUnit_det _).mp (Matrix.vecMul_injective_iff_isUnit.mp
+    (Matrix.vecMul_injective_iff.mpr
+      (show LinearIndependent K P.basisMatrix.row from P.independent)))
 
 theorem bandTransport_mul_h (P : CompressedBand K d g) :
     P.bandTransport * P.basisMatrix = P.basisMatrix * bandDownShift d :=
@@ -210,14 +212,14 @@ theorem bandPrimitive_rank (P : CompressedBand K d g) :
   | succ k =>
     change (((1 - P.primitiveMatrix * P.bandTransport) * P.basisMatrix).col
       k.succ) ∈ P.W
-    rw [P.bandPrimitive_product, Matrix.col_add]
+    rw [P.bandPrimitive_product]
     change ((H * bandProjection 0).col k.succ +
       ((H * bandUpShift d - B * H) * bandDownShift d).col k.succ) ∈ P.W
     have hz : (H * bandProjection 0).col k.succ = 0 := by
       rw [Matrix.col_mul_eq_mulVec_col, bandProjection_col]
       simp
     rw [hz, zero_add, Matrix.col_mul_eq_mulVec_col, bandDownShift_col_succ,
-      Matrix.mulVec_single_one, Matrix.col_sub]
+      Matrix.mulVec_single_one]
     change ((H * bandUpShift d).col k.castSucc - (B * H).col k.castSucc) ∈ P.W
     rw [Matrix.col_mul_eq_mulVec_col, bandUpShift_col_castSucc, Matrix.mulVec_single_one]
     exact P.primDefect k
@@ -238,7 +240,6 @@ theorem clockResidual_col_mem (P : CompressedBand K d g) (j : Fin d) :
     P.clockResidual.col j.castSucc ∈ P.W := by
   change (P.basisMatrix * bandClockShift d - P.clockMatrix * P.basisMatrix).col
     j.castSucc ∈ P.W
-  rw [Matrix.col_sub]
   change ((P.basisMatrix * bandClockShift d).col j.castSucc -
     (P.clockMatrix * P.basisMatrix).col j.castSucc) ∈ P.W
   rw [Matrix.col_mul_eq_mulVec_col, bandClockShift_col_castSucc, Matrix.mulVec_single,
@@ -323,10 +324,9 @@ theorem bandDisplacement_rank (P : CompressedBand K d g) :
   | cast k =>
     change (((1 + P.clockMatrix * P.bandTransport - P.bandTransport * P.clockMatrix) *
       P.basisMatrix).col k.castSucc) ∈ V
-    rw [P.bandDisplacement_product, Matrix.col_add]
+    rw [P.bandDisplacement_product]
     have hz : (((d+1 : ℕ) : K) •
         (P.basisMatrix * bandProjection (Fin.last d))).col k.castSucc = 0 := by
-      rw [Matrix.col_smul]
       change ((d+1 : ℕ) : K) • (P.basisMatrix * bandProjection (Fin.last d)).col
         k.castSucc = 0
       rw [Matrix.col_mul_eq_mulVec_col, bandProjection_col]
@@ -334,7 +334,7 @@ theorem bandDisplacement_rank (P : CompressedBand K d g) :
     change ((P.bandTransport * P.clockResidual - P.clockResidual * bandDownShift d).col
       k.castSucc + ((((d+1 : ℕ) : K) •
         (P.basisMatrix * bandProjection (Fin.last d))).col k.castSucc)) ∈ V
-    rw [hz, add_zero, Matrix.col_sub]
+    rw [hz, add_zero]
     change ((P.bandTransport * P.clockResidual).col k.castSucc -
       (P.clockResidual * bandDownShift d).col k.castSucc) ∈ V
     apply V.sub_mem

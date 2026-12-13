@@ -66,7 +66,8 @@ noncomputable def primitive : K[X] →ₗ[K] K[X] :=
   change (∑ i∈P.support,monomial (i+1) ((((i+1:ℕ):K))⁻¹*P.coeff i)).coeff (n+1)=_
   rw [finsetSum_coeff,Finset.sum_eq_single n]
   · simp [div_eq_mul_inv,mul_comm]
-  · intro i _ hin; simp [coeff_monomial,Ne.symm hin]
+  · intro i _ hin
+    exact coeff_monomial_of_ne _ (by omega)
   · intro hn; simp [Polynomial.notMem_support_iff.mp hn]
 
 theorem primitive_derivative [CharZero K] (P:K[X]) (P0:P.coeff 0=0) :

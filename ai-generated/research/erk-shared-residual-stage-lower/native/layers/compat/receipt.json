@@ -1,0 +1,153 @@
+{
+  "floor_examples_both_fields_and_nonzero_commutative_rings": {
+    "14": 23,
+    "256": 887,
+    "70": 137
+  },
+  "new_public_declarations_or_import_changes": 0,
+  "nonclaims": "Not a fresh full build on each version, not a proof of 4.35 or 4.37 compatibility, no changes to the source commit or existing receipts.",
+  "original_published_manifest_sha256": "68ee09421637f3c2fc32ee0af7cdbcf40b0014cdc83fc2b04256928b83d87c15",
+  "repository_source_commit": "19dfa3f24623ad1cf3a3c5204c157f29810745fc",
+  "scope": "Published 73-module layers manifest with exactly two proof-body substitutions; prior 3 signature regression modules also checked on 4.36.0",
+  "source_changes": {
+    "ai-generated/lean/RKCert/ReviewedNative/Chronological/BandRank.lean": {
+      "after_sha256": "8ef2fe8df23a9281976554e2cb467c58897ed3e6562a6941033c91b585198ff7",
+      "before_sha256": "7bebdfb8f8ca11dc619d53f62db1c727bd1a1a6260af1c232fe5c808aa55c690"
+    },
+    "ai-generated/lean/RKCert/ReviewedNative/GradedPrimitives.lean": {
+      "after_sha256": "190a0e8bdfa8379f7297bf8288fb03d9aa70d0ffa5feab2bbfd64335c2f0c528",
+      "before_sha256": "ec9b1be8cd34423d887fe1a12353d4380c88d12f27b5ef38531b663e7c636cb7"
+    }
+  },
+  "source_hashes_identical_across_versions": 73,
+  "versions": {
+    "4.34.1": {
+      "child_peak_rss_kib": 3010652,
+      "child_wall_seconds": 90.624,
+      "compiler": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+      "compiler_assets": {
+        "lean": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
+        "leanchecker": "ccef1bfe9bfeecea65137d94a69033c1a89f360711f50fa3178e7ba3e696fcbe"
+      },
+      "first_party_olean_count": 73,
+      "kernel_replays": {
+        "AuditPaidLayerStageBound": "c935d336aca0896a2494521c796142708dd2c7e18915861f0b41c0937368c659",
+        "RKCert.ReviewedNative.Chronological.LargeBandRank": "62cc6c8d0314f536c9dad4e11cc78b399f1c4e01d0c92993273dd79481c518c4",
+        "RKPaidLayerStageBound": "c6a132d83da8ebdc0ea40af2c46117f8958f2ae4e3b91ae22cb458af4ff33574"
+      },
+      "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+      "new_warnings": [],
+      "package_locks": {
+        "Cli": "e92c9f15fdfacc8536f31cfb3b7ad26c3c8cd204",
+        "LeanSearchClient": "ddf04cf3949fa556442341e87d47f9f6e6074707",
+        "Qq": "6a489d9af5d0c47e5b259e2e8bcdfc1811b5a259",
+        "aesop": "355695d523e41d0554926416cba2a2b3544fbbc9",
+        "batteries": "f2effa3d803fda822b1f97b806c47cf2adfbcbc2",
+        "importGraph": "e928b72544873815af278d38681b31c0293588e3",
+        "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+        "plausible": "118aa17ee84656b8bd727fef7c458ee8c833385c",
+        "proofwidgets": "106ff4fafc74ef4ac99d81dbf3ab399118f497a5"
+      },
+      "receipt_manifest_sha256": "48159dd230de89a8cb042f0c0e8af74db4f14bb77d9eac570b95a834bacbf427",
+      "recompiled_oleans_in_final_phase": 27,
+      "reused_oleans_in_final_phase": 46,
+      "typed_audits": {
+        "AuditPaidLayerStageBound": {
+          "RKResearch.Certified.Graded.ForwardPaid.order_two_mul_sub_five_add_layer_extra_le_stages_field": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "RKResearch.Certified.Graded.ForwardPaid.order_two_mul_sub_five_add_layer_extra_le_stages_ring": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "audit_paid_layer_stage_field256": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "audit_paid_layer_stage_ring256": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      }
+    },
+    "4.36.0": {
+      "child_peak_rss_kib": 3088592,
+      "child_wall_seconds": 34.563,
+      "compiler": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+      "compiler_assets": {
+        "lean": "db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97afa546e20c00",
+        "leanchecker": "2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798"
+      },
+      "first_party_olean_count": 76,
+      "kernel_replays": {
+        "AuditPaidLayerStageBound": "c935d336aca0896a2494521c796142708dd2c7e18915861f0b41c0937368c659",
+        "RKCert.ReviewedNative.Chronological.LargeBandRank": "62cc6c8d0314f536c9dad4e11cc78b399f1c4e01d0c92993273dd79481c518c4",
+        "RKPaidLayerStageBound": "c6a132d83da8ebdc0ea40af2c46117f8958f2ae4e3b91ae22cb458af4ff33574"
+      },
+      "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "new_warnings": [],
+      "package_locks": {
+        "Cli": "50810f72af7618bee62fe9800dc26e806c188703",
+        "LeanSearchClient": "4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9",
+        "Qq": "ff055a2fcc835935e0ae607339b455a5f5896b4b",
+        "aesop": "66ff77cf0c4c898799e4b94d14db55f7a02d0c5a",
+        "batteries": "b4b25a3886a16daacaf6615c2eea7170a6e8f458",
+        "importGraph": "8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0",
+        "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+        "plausible": "054b228ce0ac61d767c6e71ba73a24728f191b72",
+        "proofwidgets": "2f0f3520daeac2d9310ff25b7a877a0e5cdaa203"
+      },
+      "receipt_manifest_sha256": "59ecc32fabc5fb22ed606a26f5c2ac4ec34d6d8d66bf6cff3eff2bead2e81f85",
+      "recompiled_oleans_in_final_phase": 4,
+      "reused_oleans_in_final_phase": 72,
+      "typed_audits": {
+        "AuditPaidLayerStageBound": {
+          "RKResearch.Certified.Graded.ForwardPaid.order_two_mul_sub_five_add_layer_extra_le_stages_field": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "RKResearch.Certified.Graded.ForwardPaid.order_two_mul_sub_five_add_layer_extra_le_stages_ring": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "audit_paid_layer_stage_field256": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "audit_paid_layer_stage_ring256": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "AuditPaidTwoJumpPlusOneBound": {
+          "RKResearch.Certified.Graded.ForwardPaid.order_two_mul_sub_five_le_stages_field": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "RKResearch.Certified.Graded.ForwardPaid.order_two_mul_sub_five_le_stages_ring": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "RKResearch.Certified.Graded.ForwardPaid.order_two_mul_sub_six_le_stages_ring": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      }
+    }
+  },
+  "warnings_scope": "No warnings among newly compiled modules in final version phases. The original dependency GradedProducts previously emitted an if_pos deprecation under 4.34.1. OLeans were reused only within the same locked compiler."
+}

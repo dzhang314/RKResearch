@@ -1,0 +1,7 @@
+# Two-version replay of the enhanced explicit RK bound
+
+The enhanced ordinary stage-bound certificate passed on **Lean 4.34.1** and **Lean 4.36.0** with identical Lean sources across both pinned Mathlib environments. The only source changes from the original certificate are two proof-body substitutions in GradedPrimitives and BandRank. The theorem statements and import graph are unchanged.
+
+Use the [original 73-module ledger](../RING-BUILD.tsv), replacing its two source hashes with the entries in [OVERRIDES.tsv](OVERRIDES.tsv). The module names, paths, and build order are unchanged. Select the matching archived lock ([4.34.1](../../../../../release-compatibility-b083e10/locks/v4.34.1) or [4.36.0](../../../../../release-compatibility-b083e10/locks/v4.36.0)); never share compiled artifacts between versions. The [original source and receipt](https://github.com/dzhang314/RKResearch/tree/19dfa3f24623ad1cf3a3c5204c157f29810745fc/ai-generated/research/erk-shared-residual-stage-lower/native/layers) remain reproducible against their own hashes at their pinned commit.
+
+Both versions passed the typed field and ring checks, including the order-14, 70, and 256 examples, and all three serial kernel replays. Only the standard axioms were reported. The [receipt](receipt.json) distinguishes recompiled modules from hash-matched same-version artifacts used again. These tests do not establish compatibility with Lean 4.35, 4.37 RC, or the rest of the repository.

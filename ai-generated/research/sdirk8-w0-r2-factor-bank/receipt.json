@@ -1,0 +1,73 @@
+{
+  "D": 449821627807829572516,
+  "affine": "3D-P1",
+  "caps": {
+    "exact_divisions": 72,
+    "input_file_bytes": 65536,
+    "input_total_bytes": 229376,
+    "output_total_bytes": 40960,
+    "packed_bits": 0,
+    "packed_products": 0,
+    "scalar_bits": 700,
+    "scalar_products": 1295
+  },
+  "generator_sha256": "e963acec09539baec9c272c31a0955c5fa6b104b32564bef08dd862cb89415bc",
+  "guard": "P6-4D*P5+5D^2*P4-2D^3*P3",
+  "independent_slot_checks": {
+    "Gamma": 116,
+    "affine": 76
+  },
+  "input_pins": {
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticJetLiteral.lean": "90f0382645f74390804ad3a45af35cfb3809493e68dbc3db3817ad6f33d1578e",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticSharedExteriorPowers.lean": "5d870a8f3b73908c57993503d1e7a93b72bc5f8a852517329ec2a8d86ffc914f",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0Cube.lean": "57a0aba3039ac37bb498cd180dc682f83534075b00ca0e8eeb7d27fff18c812b",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0PaidBank.lean": "56ea9243a3a9735f791fa67da6b50f77cc105e4bc7ba4684d360d9265b5e243e",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0Power4.lean": "68927236590d83503b5d31523800c210d6bda96444da7472423fe2a09bbdc8cd",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0Power5.lean": "3e7641675adb43e7c0de73929c2e21f269cc24d181bc9fcb985a41e5050ffaa2",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0Power6.lean": "35fe21de17849896179610a7c3d00ced1b311b7c0f205cde74c3a30fd1640f22",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R2FactorTapes.lean": "41a3c9895ed627aa8dad7125260a3c3188a528f93812467708a80ab34d63415c",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0TapeInput.lean": "94477cb7401250b8d25dc579d853f9bf102ab4ea5baa06c159a89c50c8ecc690",
+    "ai-generated/research/sdirk8-w0-c2b-native-coordinate/exact-w0-c2b.py": "dc165890327a49cb2fc066a845a5d0ad2cd421864207e4ec04cf95052e8bfab9",
+    "ai-generated/research/sdirk8-w0-c2b-native-coordinate/receipt.json": "9103a721cf8b5315138be0dd201179d783ae43ecd2270af63fe149c8cc4775f4"
+  },
+  "input_total_bytes": 204627,
+  "lean_sha256": "d615c91ff740a699976b5a3d683df01ae07995effc61aa0b62981a05d0c1d662",
+  "literal_dimensions": {
+    "Gamma": [
+      4,
+      29
+    ],
+    "affine": [
+      4,
+      19
+    ]
+  },
+  "observed": {
+    "exact_divisions": 72,
+    "packed_bits": 0,
+    "packed_products": 0,
+    "scalar_bits": 656,
+    "scalar_products": 1295
+  },
+  "order_sha256": "77c290569fcb78feadfb8790288380bf8442b8d7a5f2c9c8f7b3466f4f67ddcf",
+  "output_coefficient_bits": [
+    290,
+    698
+  ],
+  "power_input_hex_digits": [
+    121,
+    138,
+    156,
+    174
+  ],
+  "power_input_slots": [
+    33,
+    33,
+    33,
+    33
+  ],
+  "power_retained_slots": 29,
+  "schema": "sdirk8-w0-r2-factor-bank-v1",
+  "scope": "linear A and Gamma only; no time convolution, H dot Q or target",
+  "selector": "w0-r2-linear-factor-bank"
+}

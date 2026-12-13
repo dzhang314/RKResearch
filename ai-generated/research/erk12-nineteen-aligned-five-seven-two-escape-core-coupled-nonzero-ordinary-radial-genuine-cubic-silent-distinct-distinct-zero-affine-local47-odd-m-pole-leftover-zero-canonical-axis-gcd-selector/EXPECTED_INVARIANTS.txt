@@ -1,0 +1,5 @@
+Unexecuted. Exact input W times P0 and precisely the guards t*A*L.
+Extract the original characteristic-zero G/t, remove global content, then reduce its r=0 axis.
+One fixed univariate gcd and parity/rational factor report. Zero F axis is retained, not silently treated as an exclusion.
+No other charts, primes, new physical reconstruction, or repeat.
+One 30-second wall cap.

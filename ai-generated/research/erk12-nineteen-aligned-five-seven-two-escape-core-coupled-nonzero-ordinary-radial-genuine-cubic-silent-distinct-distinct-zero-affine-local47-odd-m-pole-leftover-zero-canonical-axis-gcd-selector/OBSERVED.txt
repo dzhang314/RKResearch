@@ -1,0 +1,3 @@
+axis support degree 8 guard removal degrees (1,)
+canonical F(t,0) degree 60 guard-paid axis gcd (10, 16, 28, 7, 1)
+necessary odd nonrational axis support ()

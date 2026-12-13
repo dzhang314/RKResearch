@@ -1,0 +1,6 @@
+OPEN separate T=9; not tested by this off-T9 scope
+phase2 tri1640-rank scale count 1640 radical components 3
+OPEN rank-at-most-one 1 1 scale 1701
+native geometric radical / finite rank-two / zero-first / low-rank / true inverse candidates 19680 19679 0 1 19679
+native deterministic counters {'base_degree': 1640, 'scalar_mul_bound': 51530, 'weighted_charge': 20170769, 'scalar_unit_inversions': 98, 'euclidean_states': 139, 'scalar_splits': 5}
+OPEN original ordered reverse not run; low rank preserved separately

@@ -1,0 +1,6 @@
+phase2 tri2 scale count 5 radical components 2
+native geometric radical / finite rank-two / zero-first / low-rank / true inverse candidates 60 60 0 0 60
+native deterministic counters {'base_degree': 5, 'scalar_mul_bound': 52651, 'weighted_charge': 134393, 'scalar_unit_inversions': 89, 'euclidean_states': 100, 'scalar_splits': 1}
+native finite rank-two ordered-reverse necessary survivors 0
+EMPTY native fixed scope off every separately held scale
+TRI2 end-to-end same-path 60 original inverse candidates and reverse EMPTY match

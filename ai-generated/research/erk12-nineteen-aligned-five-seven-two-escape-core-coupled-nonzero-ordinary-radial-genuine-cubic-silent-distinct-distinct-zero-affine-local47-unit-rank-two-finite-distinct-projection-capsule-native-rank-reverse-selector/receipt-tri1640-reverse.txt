@@ -1,0 +1,7 @@
+OPEN separate T=9; not tested by this off-T9 scope
+phase2 tri1640-reverse scale count 1640 radical components 3
+OPEN rank-at-most-one 1 1 scale 1701
+native geometric radical / finite rank-two / zero-first / low-rank / true inverse candidates 19680 19679 0 1 19679
+native deterministic counters {'base_degree': 1640, 'scalar_mul_bound': 140285, 'weighted_charge': 44421561, 'scalar_unit_inversions': 254, 'euclidean_states': 312, 'scalar_splits': 6}
+native finite rank-two ordered-reverse necessary survivors 0
+OPEN native rank/final support; no tableau lift

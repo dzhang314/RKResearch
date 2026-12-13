@@ -292,3 +292,11 @@ $\mathbf b^{\mathsf T}\!C^{a_0}A C^{a_1}\cdots A C^{a_k}\mathbf1$.
 The exact coefficient is its paired iterated integral. Every word
 appears this way, so one-step order at $t=0$ on these systems
 gives all the required conditions over the reals.
+
+The [fixed-dimension refinement](RK-LINEAR-TEST-DIMENSION.md)
+uses matrix polynomial identities to reduce the test dimension.
+Two affine variables suffice through order eight and 85 suffice
+through order 256 (86 for homogeneous tests after adjoining a
+constant state). This is a written implication between test
+classes, not a proof these dimensions are necessary for the
+stage bounds.

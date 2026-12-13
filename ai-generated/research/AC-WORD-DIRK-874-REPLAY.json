@@ -1,0 +1,56 @@
+{
+  "accepted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "base": "e54ca21fbeac9852f4384c301e837508189d08cc",
+  "direct_external_modules": 35,
+  "first_party_scope": 58,
+  "kernel_replays": 3,
+  "legacy_public_imports": [
+    "RKCert.ReviewedNative.DIRKWindowArithmetic",
+    "RKCert.ReviewedNative.GradedSeparation",
+    "Mathlib.LinearAlgebra.Matrix.Block"
+  ],
+  "legacy_public_names": [
+    "HasOrder.dirk_shifted_window_weight_add_fourteen_field",
+    "HasOrder.dirk_shifted_window_weight_add_fourteen_ring"
+  ],
+  "native_targets": [
+    "RKCert.ReviewedNative.DIRKAnchoredWindowStageBound",
+    "AuditWordDIRKAnchoredStageBound",
+    "DIRKAnchoredWindowStageBoundAudit"
+  ],
+  "new_typed_scope": [
+    "field word order 28 >=38 stages",
+    "field word order 30 >=42 stages",
+    "nontrivial commutative ring word order 256 >=874 stages"
+  ],
+  "patch": "159d6ddc737e20befc5599bd43cef2e718bbfa42d4837fcbc01666bfd04ac1b1",
+  "pins": {
+    "4.34.1": {
+      "artifacts_out_sha256": "072b44373244fd786449cef02215c62d64b863ad5982ed29144d9a84989187da",
+      "exact_prior_871_olean_sha256": "d122d945c6ce7f43de1cd716b72905fb3ec16c2579a2666998c51cca01b13a75",
+      "inputs_sha256": "9cb0a63ddaaa066b2d273c385f634992857aaff85e4f2b87fc638503394d8543",
+      "manifest_sha256": "4d82eb2282ff9403f93dab5261529c01a205f0add6b51f1323ff9004c6b0b2e2",
+      "receipt_sha256": "dde1aa918c08e4cc8b6919b452b1af65a3f66cd9a8011a4bef5aeed7c78ce701"
+    },
+    "4.36.0": {
+      "artifacts_out_sha256": "eebb99d922ed8c6608ceada611cf2bf7463f3873b9b646837124a12b111f1fb3",
+      "exact_prior_871_olean_sha256": "d09064bad4d695254ccec9a44a944c0761506a0141af4b00ec8d8cc9f6e3250b",
+      "inputs_sha256": "b2700c6be489164cdf29ac97123ce6ab7eef0658f7438f7a2a488d50deb168c8",
+      "manifest_sha256": "53268f83f8a6c8d94de72c218c7d9bafbefe4eab8616c05287fd0b71ee8cdc5e",
+      "receipt_sha256": "c19d8aa9e46e3836fb75033892fcb7d8e21526a3afc7ee72387f24dc0e49b121"
+    }
+  },
+  "retained_old_typed_log_byte_identical": true,
+  "retained_old_typed_log_sha256": "befad5e69f2229b1c59de1e0195e3f3aedc2f8d51b37b1e6d654d53a641c0cb1",
+  "same_pin_reuses": 55,
+  "source_overrides": {
+    "RKCert.ReviewedNative.DIRKAnchoredWindowStageBound": "6b05b517b70aa355b3fb391e3d88ee1eff6ffcf36d457e1a2145cd6dcdc366c5"
+  },
+  "typed_old_scope": "full-rooted endpoints p28,30,70,256; prior p256 unshifted 871 still imported from authenticated prebuilt same-pin source",
+  "word_guard_source_sha256": "f70179b5f06d43d00a2e74fcbbe33b107397a845b2a6d57b68ed7d836aa9641b",
+  "word_typed_log_sha256": "235fbb0690842aad974d76371dfe228847b3f83ddedfd9823a52f15491153e53"
+}

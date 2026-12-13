@@ -16,9 +16,12 @@ $$
  W_0(p)\coloneqq\sum_{\substack{k\ge1\\8k^2-2\le p}}(p+4-8k^2).
  \tag{1}
 $$
-This is a written strengthening of the hypotheses. The
-[existing Lean theorem](../lean/RKCert/ReviewedNative/DIRKAnchoredWindowStageBound.lean)
-certifies the inequality under full rooted order.
+The [Lean theorem](../lean/RKCert/ReviewedNative/DIRKAnchoredWindowStageBound.lean)
+certifies this inequality under word order alone. The existing
+full-order declarations are direct specializations of that theorem.
+The [replay](AC-WORD-DIRK-874-REPLAY.json) records the word-only typed
+bounds at orders 28, 30, and 256, with the earlier 871 and 874 audits
+unchanged on Lean 4.34.1 and 4.36.0.
 
 ## Proof
 
@@ -135,8 +138,7 @@ also attains the minimum on the linear tests. The new theorem shares
 the moment-separation and rank arguments with the
 [full-order version](../lean/RKCert/ReviewedNative/DIRKUniform.lean).
 See the [replay receipt](AC-WORD-DIRK-UNIFORM-REPLAY.json) for the
-exact source and Lean versions checked. The stronger numerical bound
-of 874 at order 256 under word order alone remains a written proof.
+exact source and Lean versions checked.
 
 For this proof, work over the same residue field and take
 $$

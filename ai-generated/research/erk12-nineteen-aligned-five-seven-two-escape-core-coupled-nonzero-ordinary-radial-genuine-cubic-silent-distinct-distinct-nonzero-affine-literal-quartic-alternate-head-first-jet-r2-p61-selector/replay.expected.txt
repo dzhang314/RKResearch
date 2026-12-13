@@ -1,0 +1,4 @@
+R2 old divided rows (4,30;12),(59,41;0); det 41; true B10=11X(X-2)
+Y residue 2: alternate-head undivided square 48
+Y residue 0: first actual divided-row difference 5, slopes Y/s=6 old/s=46
+EMPTY paid p61 tbar=7, rbar=2 chart

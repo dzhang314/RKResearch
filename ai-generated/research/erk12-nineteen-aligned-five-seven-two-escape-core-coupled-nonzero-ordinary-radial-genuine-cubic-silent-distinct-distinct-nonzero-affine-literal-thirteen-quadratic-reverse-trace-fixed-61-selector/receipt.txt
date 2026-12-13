@@ -1,0 +1,4 @@
+fixed input 61/60/33, literal tenth 28 rank 4 matched solution [59, 44, 5, 57] H [17, 27, 7, 29, 5, 49] Theta [0, 0, 30, 3, 4, 32, 7, 22, 16]
+exact y5/y6 5/2 175/44 S0 [42, 17, 5, 7, 6] quadratic [55, 43, 31]
+fixed rho 0 gamma 30 marker trace 25 normalized direct and residue-transfer values agree
+MATCH-TRACE-NONZERO at this residue only

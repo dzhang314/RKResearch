@@ -1,0 +1,14 @@
+previous fixed unit Delta residues matched; exact triple bidegrees (11,2)
+horizontal F, shared G, modular Delta bidegrees: (126, 36) (0, 0) (11, 2)
+fixed pieces (tag, bidegrees, projection degree, SHA256): [('regular', (126, 36), (11, 2), 553, '1ab0c0b33780f8b6577076e1a5f711227c9248ced8a7580381c162977d636549')]
+degree cap used, initial and guard-saturated projection degrees: 648 553 533 SHA256 ea8d1f28066ca8d1f76398f347a5c77eaba461090de26890ba97ec4cec50cfac
+verified projection factors and geometric scales: 10 260
+OPEN-factor 1 1 0901 2d01
+OPEN-factor 1 1 0e01 2d01
+OPEN-factor 1 1 2b01 0c01
+OPEN-factor 2 1 2d1701 2d000100
+OPEN-factor 4 1 0a101c0701 0000000001000000
+geometric t counts by (specialized Delta degree, joint gcd degree, squarefree joint degree): [((2, 0, 0), 251), ((2, 1, 1), 5), ((2, 2, 1), 4)]
+complete specialization ledger SHA256: 8545a0c7dd46f4bf2320ce257dd16120d0989d705e28bea581db402bf8d3ba7d
+rank-zero Delta geometric scales and pairs: 9 9
+OPEN geometric support only; no residue asserted to lift

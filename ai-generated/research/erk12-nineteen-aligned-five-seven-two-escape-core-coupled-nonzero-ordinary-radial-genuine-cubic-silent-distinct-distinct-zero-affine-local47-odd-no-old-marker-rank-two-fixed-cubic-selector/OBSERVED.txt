@@ -1,0 +1,3 @@
+rank-two cubic (40, 8, 37, 1) initial guard gcd (1,) saturated support (40, 8, 37, 1)
+canonical primitive F bidegree (126, 36) terms 3705
+fixed cubic cleared F remainder (12, 19) paid rank-two residue gcd (1,)

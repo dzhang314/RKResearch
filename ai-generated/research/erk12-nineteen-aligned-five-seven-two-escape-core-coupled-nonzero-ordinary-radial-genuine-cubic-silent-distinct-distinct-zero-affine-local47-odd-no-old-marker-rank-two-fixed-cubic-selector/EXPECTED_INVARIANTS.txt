@@ -1,0 +1,8 @@
+This selector is intentionally unexecuted. No mathematical outcome is presumed.
+
+Fixed inputs: rank-two cubic packet, exact generic-finite-scales source and its SHA256SUMS.
+Reduction of (L,W,N,D) modulo C_* is checked against four explicit triples.
+Saturation removes only t, D5(2t), L, W, D guard failures (with all multiplicities).
+If the guarded cubic is nonconstant, check exact G/t and primitive integer F before reducing.
+Emit the fixed degree-at-most-three remainder and gcd, without any residue extension scans.
+One wall-time cap: 30 seconds. No alternative inputs, runs, or retries are part of this selector.

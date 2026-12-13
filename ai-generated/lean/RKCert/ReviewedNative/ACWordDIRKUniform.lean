@@ -14,11 +14,11 @@ namespace RKResearch.Certified.Graded
 open RKResearch Module Reverse
 open scoped Matrix
 
-/-- Only inclusion is needed: the counted midpoint contains clock
-columns and word defects, not the entire raw word span. -/
-private theorem acWordMidpoint_le_wordSpace {ι R : Type*} [Fintype ι] [CommRing R]
-    (A : Matrix ι ι R) (q : ℕ) :
-    (coeffEval A q).range ⊔ acWordZeroSpace A q ≤ acWordSpace A q := by
+/-- A clock window through degree q and the word defects through grade j
+lie in the raw word space at j. No order or span equality is needed. -/
+theorem acWordMidpoint_le_wordSpace {ι R : Type*} [Fintype ι] [CommRing R]
+    (A : Matrix ι ι R) {q j : ℕ} (grade : q ≤ j) :
+    (coeffEval A q).range ⊔ acWordZeroSpace A j ≤ acWordSpace A j := by
   have clock (k : ℕ) : normTree A (clockTree k) ∈ acWordSpace A k := by
     induction k with
     | zero =>
@@ -33,15 +33,15 @@ private theorem acWordMidpoint_le_wordSpace {ι R : Type*} [Fintype ι] [CommRin
   refine sup_le ?_ ?_
   · rintro _ ⟨a,rfl⟩
     rw [coeffEval_apply]
-    apply (acWordSpace A q).sum_mem
+    apply (acWordSpace A j).sum_mem
     intro i _
-    exact (acWordSpace A q).smul_mem _
+    exact (acWordSpace A j).smul_mem _
       (acWordSpace_mono A (by have := i.isLt; omega) (clock i.val))
   · apply Submodule.span_le.mpr
     rintro _ ⟨t,u,ht,hu,he,hj,rfl⟩
-    exact (acWordSpace A q).sub_mem
-      ((acWordSpace A q).smul_mem _ (Φ_mem_acWordSpace A ht hj))
-      ((acWordSpace A q).smul_mem _ (Φ_mem_acWordSpace A hu (by rw [←he]; exact hj)))
+    exact (acWordSpace A j).sub_mem
+      ((acWordSpace A j).smul_mem _ (Φ_mem_acWordSpace A ht hj))
+      ((acWordSpace A j).smul_mem _ (Φ_mem_acWordSpace A hu (by rw [←he]; exact hj)))
 
 private theorem dirk_acWord_two_ended_count {K : Type*} [Field K] {s p : ℕ}
     {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K}
@@ -55,7 +55,8 @@ private theorem dirk_acWord_two_ended_count {K : Type*} [Field K] {s p : ℕ}
   have front := dirk_acWord_forward_rank ha h hq (by omega)
   have grow := dirk_acWord_primitiveBack_rank_gain ha h hn (by omega)
   have cut : primitiveBack A b n ≤ annih H :=
-    (primitiveBack_acWord_annih h q n pay).trans (annih_antitone (acWordMidpoint_le_wordSpace A q))
+    (primitiveBack_acWord_annih h q n pay).trans
+      (annih_antitone (acWordMidpoint_le_wordSpace A (q:=q) le_rfl))
   have cap := finrank_annih H
   rw [Fintype.card_fin] at cap
   have rear := Submodule.finrank_mono cut

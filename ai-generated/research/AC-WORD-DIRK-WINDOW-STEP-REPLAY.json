@@ -1,0 +1,47 @@
+{
+  "first_party_closure": 50,
+  "guard_scope": [
+    "p=6,d=3,k=1,j=3 arbitrary zero row with word order only",
+    "padding iff over CommSemiring",
+    "unconditional midpoint inclusion q=14,j=15, rather than equality"
+  ],
+  "kernel_replays": 4,
+  "last_checked_docs_python_only_tip": "73c594814",
+  "legacy_checked_sha256": "c122eef45f4f77a079e75d72915cec79304abdac4fc8b37ea4d1cabd7a105e7f",
+  "old_three_names_byte_matched": [
+    "HasACWordOrder.dirk_uniform_stages_field",
+    "HasACWordOrder.map",
+    "HasACWordOrder.dirk_uniform_stages"
+  ],
+  "patch": "497cf1a7abf6d8ee54f09c60e1e49939060c56bdf09d5fa97ab6939074a75d5e",
+  "pins": {
+    "4.34.1": {
+      "artifacts_out_sha256": "cd61b355c986a8d394413f05f6b0b0a18c7c1ced3f23f9b8516119d3ae0d928b",
+      "inputs_sha256": "85d67318726dee3b272edfb7cb9c7ef54dc7866d7edecf001fe73e7d5b43e119",
+      "manifest_sha256": "9e2af3371ba95dd69d49367dc867a0ed368abfa71a6651350439d31599b383c9",
+      "receipt_sha256": "5c9d276eb1f83a19855c7ffb04fde84f4fac3fc573b230e56605f255f0ef06f2"
+    },
+    "4.36.0": {
+      "artifacts_out_sha256": "9f5e9597c68295ea6a7eb58cc5b6ead5966146e7289f468ed9178afadb7c5f12",
+      "inputs_sha256": "2ec4612e8527e4dd1f41640613321aa24f999b6f1e3a9404df09721ec6f6cd00",
+      "manifest_sha256": "1a0bf7fb8241cba6f3ef61efaedb8dd2e7d272075521ffdd0c73b9215c6d12ff",
+      "receipt_sha256": "930515e11d728f5e0730d4c5577d321131fce9d35ab58352d35c4107ce4271cb"
+    }
+  },
+  "published_provider_commit": "29532b7309d0414e83253726f797f27d2e78a3d3",
+  "same_pin_reuses": 46,
+  "source_overrides": {
+    "RKCert.ReviewedNative.ACWordDIRKUniform": "4ac87583af206b4c418dd6dd1a70f2eb8c53f69337e3ddf8658e9f3db108439b",
+    "RKCert.ReviewedNative.ACWordDIRKWindowStep": "a101a66052e9e1aecd52a1dda5f98294b4de071e1ad61099a566605c07909e5e"
+  },
+  "standard_axioms_only": true,
+  "targets": [
+    "RKCert.ReviewedNative.ACWordDIRKUniform",
+    "RKCert.ReviewedNative.ACWordDIRKWindowStep",
+    "AuditACWordDIRKWindowStep",
+    "AuditReviewedNativeACWordDIRKUniform"
+  ],
+  "typed_fixture_sha256": "2000d2fc0db5eca929347f6e57789b0564a50608d5ab5064aff47ce4c9dd5f30",
+  "typed_guard_log_sha256": "40ec1a06529c3fb1ed0e5a1c894b3677b1137367af23dc33e9a8c0444beee19c",
+  "unchanged_uniform_log_sha256": "51b0bd597b77dfdb1b7475e549eb5f0ebccb14738bf38200e23d3f18673a55ad"
+}

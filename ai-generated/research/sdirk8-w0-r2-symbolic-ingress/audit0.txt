@@ -1,0 +1,8 @@
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.NearZeroQuadraticFace.quadratic_r2_affine_read' depends on axioms: [propext,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.NearZeroQuadraticFace.quadratic_r2_guard_read' depends on axioms: [propext,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.NearZeroQuadraticFace.quadratic_w0_r2_affine_read' depends on axioms: [propext,
+ Quot.sound]
+'RKResearch.Certified.Graded.DepthNine.Legendre.CleanOpening.NearZeroQuadraticFace.quadratic_w0_r2_guard_read' depends on axioms: [propext,
+ Quot.sound]

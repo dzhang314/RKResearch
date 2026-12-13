@@ -1,0 +1,47 @@
+{
+  "caps": {
+    "exact_divisions": 0,
+    "packed_products": 0,
+    "scalar_bits": 1344,
+    "scalar_products": 4147
+  },
+  "data_sha256": "b8c1432c4ca2c091de95ebeae30dddb52af0b5daa3931c034a1ba41142fc878f",
+  "generator_sha256": "138694e02e88f7a8b5b55429524706ff08abc9270690e81ee53059b96280196f",
+  "input_pins": {
+    "ai-generated/lean/RKCert/ReviewedNative/IntegerPolyPacking.lean": "be5b6b5b11ceed0cadff4f6506e52704644f07d27be848d382577e5a010b3227",
+    "ai-generated/lean/RKCert/ReviewedNative/IntegerPolyRootReplay.lean": "d7a42435ce2da4685b0a57fb85fb6dc776922be63f57536478fd7353e0a16387",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticStrippedCentreData.lean": "f592b96f574b2e158a346fdb78a76d256e2d8fd2e3db453761d3d901533c19c2",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticTimeCarry.lean": "a50037d4e997cef3768a8462764df1d4faf8c6f56631071cc480419ce9944649",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0I3MiddleLeftMassCombinedTailRead.lean": "c01ef64c46b8f7f842d5db17fee87c4d83b5c539cdbd9ae249cc3165d4c02645",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0I3MiddleLeftMassDotFitChecked.lean": "2ee13d5b685baaf001f355a4fd6939fccc21f120f92989fb728063f723f7b035",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0I3MiddleLeftMassDotRead.lean": "5914538f2c5a8546a1c31fc3dcebfc5e0fb999c29e66c2dbb2a2d76a03a13ed0",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0I3MiddleLeftMassIngress.lean": "ed9842d830ac659816523701304358f63c19fa35c558626ae6075f96874bf38a",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0I3MiddleLeftMassLimbOne.lean": "320e4bae77a4a5289c99a5406adb156d71961fcdf7b3a273caf4667b5677743f",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0I3MiddleLeftMassOneChecked.lean": "1627cac23db769903f7bce2c1dcdf48ecaa9451f98a010f61fbb96ebac4b3cf3",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0I3MiddleLeftMassOneData.lean": "de8e7aadcade981791ed56da3045f4c043a84dd3803784e9e1eb5141146bf5ed",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R0CommonTargetRead.lean": "74e4d3b5f78a2947f76d6a78d1cbb4a4b1a80ad5beab955c0205514270c74143",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R0DenominatorPalette.lean": "0774dc0de1ae5e2ba33636d6b2437fc255c51ef51d605e0d0693c9902cb9e8ac",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R2TargetPalette.lean": "1a913d8358093718a44ded270fe4529e5d7b7619abf09c389b13e689a8895b97",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK8CleanOpeningArchiveNearZeroQuadraticW0R2TargetRead.lean": "0723bad73b8f195980fc6cdb0a3d75c7822f8a7111c4f62bebf34db214c06312",
+    "ai-generated/research/sdirk8-w0-c2b-native-coordinate/exact-w0-c2b.py": "dc165890327a49cb2fc066a845a5d0ad2cd421864207e4ec04cf95052e8bfab9",
+    "ai-generated/research/sdirk8-w0-c2b-native-coordinate/receipt.json": "9103a721cf8b5315138be0dd201179d783ae43ecd2270af63fe149c8cc4775f4",
+    "ai-generated/research/sdirk8-w0-i3-middle-left-combined-tail/exact-w0-i3-middle-left-combined-tail.py": "dbf11b1edcc09faa1ca92af7721e3b0ab118d87d706b24e528a1753d5b6e017f",
+    "ai-generated/research/sdirk8-w0-i3-middle-left-mass-one/ORDER.sha256": "28798f570da05f36f63bb0e46f21908f4205abd6e6112774992361468e3b9a82",
+    "ai-generated/research/sdirk8-w0-i3-middle-left-mass-one/exact-w0-i3-middle-left-mass-one.py": "cbdfa5ef75c5cefffe08cba7108bef6650b28639ee0955252cb91b20ae7f89d5",
+    "ai-generated/research/sdirk8-w0-i3-middle-left-mass-one/receipt.json": "defe9059e82cd35c1409ea7dbe72cba7d6f450e6a8b895cb9862f93010cee2cf",
+    "ai-generated/research/sdirk8-w0-i3-middle-left-one/exact-w0-i3-middle-left-one.py": "66e5a73310e5e82a13ef741f00757801dde1a07299f6f4caf6b7d2f66dd26816"
+  },
+  "observed": {
+    "exact_divisions": 0,
+    "packed_products": 0,
+    "scalar_bits": 699,
+    "scalar_products": 4147
+  },
+  "order_sha256": "e6562a78e140f29b33bee5d5c1a42525e4ee41a63a2d5961c025026e7d157e40",
+  "pinned_input_bytes": 202606,
+  "radical_limb": 2,
+  "retained": 16,
+  "scope": "only one left-z combined prefix from paid operands; no z^1 or new dot evaluation; no Lean",
+  "selector": "combined-two",
+  "status": "PASS"
+}

@@ -31,17 +31,7 @@ The moment and defect budgets are independent. -/
 theorem explicit_coeff_rectangular (strict : ∀ i j, i ≤ j → A i j = 0)
     (ho : HasOrder p A b) {q j : ℕ} (momentPay : 2*q ≤ p) (defectPay : j+q ≤ p)
     (a : Fin (q+1) → K) (mem : coeffEval A q a ∈ zeroSpace A j) : a = 0 := by
-  have z : coeffEval A q a 0 = 0 := origin_zeroSpace strict j mem
-  rw [coeffEval_origin strict] at z
-  have ev (i : Fin q) :
-      (∑ k : Fin q, a k.succ / ((i.val + k.val + 2 : ℕ) : K)) = 0 := by
-    have e : probe A b i.val (coeffEval A q a) = 0 := probe_zeroSpace ho (by have := i.isLt; omega) mem
-    rw [probe_coeffEval ho (by have := i.isLt; omega), Fin.sum_univ_succ, z, zero_div, zero_add] at e
-    simpa only [Fin.val_succ, Nat.add_assoc] using e
-  have rest := moments_detect ho (d:=2) (by decide) (by omega)
-    (fun i j => by have := i.isLt; have := j.isLt; omega) (fun k : Fin q => a k.succ) ev
-  ext i
-  exact Fin.cases z rest i
+  exact explicit_origin_coeff_separated (q := q) (j := j) strict ho momentPay defectPay a mem
 
 private theorem paid_fact_ne (ho : HasOrder p A b) (n : ℕ) (bound : n ≤ p) :
     (n.factorial : K) ≠ 0 := by

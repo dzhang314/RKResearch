@@ -65,22 +65,7 @@ theorem volterra_column_cutKer_le_zeroSites (ha : A.IsLowerTriangular) (S : Fins
 private theorem coordinate_off (i j : Fin s) (h : j ≠ i) :
     Reverse.coordinate (K := K) i j = 0 := by
   classical
-  simp [Reverse.coordinate,Pi.single_apply,h,Ne.symm h]
-
-private theorem coordinate_volterra_above (ha : A.IsLowerTriangular)
-    (i j : Fin s) (h : j < i) : volterra A (Reverse.coordinate i) j = 0 := by
-  have hp : ∀ l, l < j → Reverse.coordinate (K := K) i l = 0 := by
-    intro l hl
-    exact coordinate_off i l (ne_of_lt (lt_trans hl h))
-  rw [volterra_pivot ha j _ hp,coordinate_off i j (ne_of_lt h),mul_zero]
-
-private theorem coordinate_volterra_diagonal (ha : A.IsLowerTriangular) (i : Fin s) :
-    volterra A (Reverse.coordinate i) i = -(A i i)^2 := by
-  have hp : ∀ j, j < i → Reverse.coordinate (K := K) i j = 0 :=
-    fun j hj => coordinate_off i j (ne_of_lt hj)
-  rw [volterra_pivot ha i _ hp]
-  classical
-  simp [Reverse.coordinate]
+  simp [Reverse.coordinate, h]
 
 /-- The dual Volterra kernel supported on S injects into the zero
 diagonals of S by the reverse pivot. No output weights are involved. -/
@@ -123,12 +108,18 @@ theorem volterra_row_cutKer_le_zeroSites (ha : A.IsLowerTriangular) (S : Finset 
           · exact hz i (mem_zeroDiagonalSites_iff.mpr ⟨hi,hz'⟩)
           · have hv : (f : ClockCovector K s) (volterra A (Reverse.coordinate i)) = 0 :=
               LinearMap.congr_fun hker (Reverse.coordinate i)
+            have hc : ∀ l < i, Reverse.coordinate (K := K) i l = 0 :=
+              fun l hl => coordinate_off i l (ne_of_lt hl)
+            have hp := volterra_support_pivot ha i (Reverse.coordinate i) hc
             rw [hrow,row_apply,dotProduct,Finset.sum_eq_single i] at hv
-            · rw [coordinate_volterra_diagonal ha] at hv
+            · have hd : volterra A (Reverse.coordinate i) i = -(A i i)^2 := by
+                classical
+                simpa [Reverse.coordinate] using hp.2
+              rw [hd] at hv
               exact (mul_eq_zero.mp hv).resolve_right (neg_ne_zero.mpr (pow_ne_zero 2 hz'))
             · intro l _ hl
               rcases lt_or_gt_of_ne hl with hli | hil
-              · rw [coordinate_volterra_above ha i l hli,mul_zero]
+              · rw [hp.1 l hli,mul_zero]
               · have he : l.rev < j := by
                   have hl' : l.rev < i.rev := Fin.rev_lt_rev.mpr hil
                   simpa only [i,Fin.rev_rev] using hl'

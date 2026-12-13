@@ -128,23 +128,31 @@ theorem coeff_separated (ho:HasOrder p A b) {q:ℕ} (pay:2*q+1≤p)
   have ev : probe A b i.val (coeffEval A q a)=0 := probe_zeroSpace ho (by omega) h
   rwa [probe_coeffEval ho (by omega)] at ev
 
+/-- The explicit origin and paid clock moments separate a degree window
+from a possibly different homogeneous defect grade. -/
+theorem explicit_origin_coeff_separated {s:ℕ} {A:Matrix (Fin (s+1)) (Fin (s+1)) K}
+    {b:Fin (s+1)→K} (strict:∀i j,i≤j→A i j=0) (ho:HasOrder p A b)
+    {q j:ℕ} (momentPay:2*q≤p) (defectPay:j+q≤p)
+    (a:Fin (q+1)→K) (mem:coeffEval A q a∈zeroSpace A j) : a=0 := by
+  have z : coeffEval A q a 0 = 0 := origin_zeroSpace strict j mem
+  rw [coeffEval_origin strict] at z
+  have ev (i : Fin q) :
+      (∑ k : Fin q, a k.succ / ((i.val + k.val + 2 : ℕ) : K)) = 0 := by
+    have e : probe A b i.val (coeffEval A q a) = 0 := probe_zeroSpace ho (by have := i.isLt; omega) mem
+    rw [probe_coeffEval ho (by have := i.isLt; omega), Fin.sum_univ_succ, z, zero_div, zero_add] at e
+    simpa only [Fin.val_succ, Nat.add_assoc] using e
+  have rest := moments_detect ho (d:=2) (by decide) (by omega)
+    (fun i j => by have := i.isLt; have := j.isLt; omega) (fun k : Fin q => a k.succ) ev
+  ext i
+  exact Fin.cases z rest i
+
 /-- The explicit origin saves one row of Cauchy moments at an even
 midpoint; all tree and matrix inputs are the native reviewed ones. -/
 theorem explicit_coeff_separated {s:ℕ} {A:Matrix (Fin (s+1)) (Fin (s+1)) K}
     {b:Fin (s+1)→K} (strict:∀i j,i≤j→A i j=0) (ho:HasOrder p A b)
     {q:ℕ} (pay:2*q≤p) (a:Fin (q+1)→K) (h:coeffEval A q a∈zeroSpace A q) :
     a=0 := by
-  have z : coeffEval A q a 0=0 := origin_zeroSpace strict q h
-  rw [coeffEval_origin strict] at z
-  have ev (i:Fin q) :
-      (∑ j:Fin q,a j.succ/((i.val+j.val+2:ℕ):K))=0 := by
-    have e : probe A b i.val (coeffEval A q a)=0 := probe_zeroSpace ho (by omega) h
-    rw [probe_coeffEval ho (by omega),Fin.sum_univ_succ,z,zero_div,zero_add] at e
-    simpa only [Fin.val_succ,Nat.add_assoc] using e
-  have rest := moments_detect ho (d:=2) (by decide) (by omega)
-    (fun i j=>by have :=i.isLt;have :=j.isLt;omega) (fun j:Fin q => a j.succ) ev
-  ext j
-  exact Fin.cases z rest j
+  exact explicit_origin_coeff_separated (q := q) (j := q) strict ho pay (by omega) a h
 
 theorem treeSpace_rank_eq_of_separation (ho:HasOrder p A b) {q:ℕ} (pay:q+1≤p)
     (sep:∀a,coeffEval A q a∈zeroSpace A q→a=0) :

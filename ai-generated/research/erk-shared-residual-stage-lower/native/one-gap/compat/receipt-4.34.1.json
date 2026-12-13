@@ -1,0 +1,195 @@
+{
+  "child_wall_seconds": 66.759,
+  "compiler": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "compiler_sha256": {
+    "lake": "6f53827dab18010d6c690d14c8401cacabc1db958edb3552a877ed4cf1dd995d",
+    "lean": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
+    "leanchecker": "ccef1bfe9bfeecea65137d94a69033c1a89f360711f50fa3178e7ba3e696fcbe"
+  },
+  "dependency_locks": {
+    "Cli": "e92c9f15fdfacc8536f31cfb3b7ad26c3c8cd204",
+    "LeanSearchClient": "ddf04cf3949fa556442341e87d47f9f6e6074707",
+    "Qq": "6a489d9af5d0c47e5b259e2e8bcdfc1811b5a259",
+    "aesop": "355695d523e41d0554926416cba2a2b3544fbbc9",
+    "batteries": "f2effa3d803fda822b1f97b806c47cf2adfbcbc2",
+    "importGraph": "e928b72544873815af278d38681b31c0293588e3",
+    "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+    "plausible": "118aa17ee84656b8bd727fef7c458ee8c833385c",
+    "proofwidgets": "106ff4fafc74ef4ac99d81dbf3ab399118f497a5"
+  },
+  "first_party_olean_count": 72,
+  "kernel_replays": {
+    "AuditPaidLayerStageBound": {
+      "exit_code": 0,
+      "published_v4.36_bytes_match": true,
+      "sha256": "c935d336aca0896a2494521c796142708dd2c7e18915861f0b41c0937368c659"
+    },
+    "RKCert.ReviewedNative.Chronological.ERKLayerStageConditional": {
+      "exit_code": 0,
+      "published_v4.36_bytes_match": true,
+      "sha256": "62d1ecdf3ef744fa8eebcb023ac129e940c91dbefdae34bac4167310353dbf21"
+    },
+    "RKCert.ReviewedNative.Chronological.LargeBandRank": {
+      "exit_code": 0,
+      "published_v4.36_bytes_match": true,
+      "sha256": "62cc6c8d0314f536c9dad4e11cc78b399f1c4e01d0c92993273dd79481c518c4"
+    },
+    "RKCert.ReviewedNative.Chronological.LayerArithmetic": {
+      "exit_code": 0,
+      "published_v4.36_bytes_match": true,
+      "sha256": "929ef1db83c0a55ab35e6585156b87e5aef3c4eac3e53feb2d8fe58b97c7f2fa"
+    },
+    "RKPaidLayerStageBound": {
+      "exit_code": 0,
+      "published_v4.36_bytes_match": true,
+      "sha256": "c6a132d83da8ebdc0ea40af2c46117f8958f2ae4e3b91ae22cb458af4ff33574"
+    }
+  },
+  "manifest_sha256": "1e3d90fbd3d21e5ff807794d901fd66037aa0a4c6260c6bbdec8272db702c066",
+  "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "minimum_free_bytes": {
+    "ext4": 2001420288,
+    "tmpfs": 2886279168
+  },
+  "observed_baseline_receipt_sha256": "3b8db26145a768bece051e69385dbfcbec3c5d6f33b4ea7c8d0d72353d4b761f",
+  "peak_rss_kib": 3027104,
+  "recompiled_modules": [
+    "RKCert.ReviewedNative.GradedPrefix",
+    "RKCert.ReviewedNative.Chronological.ERKTwoJumpPlusOne",
+    "RKCert.ReviewedNative.Chronological.LayerArithmetic",
+    "RKCert.ReviewedNative.Chronological.ERKLayerStageConditional",
+    "RKCert.ReviewedNative.Chronological.DisplacementCut",
+    "RKCert.ReviewedNative.Chronological.LargeWindowBlocks",
+    "RKCert.ReviewedNative.Chronological.LargeWindowDisplacement",
+    "RKCert.ReviewedNative.Chronological.LargeBandRank",
+    "RKCert.ReviewedNative.ERKProfileCompression",
+    "RKPaidGradeFiveIndependent",
+    "RKPaidGradeFiveSurplus",
+    "RKPaidLayerStageBound",
+    "AuditPaidLayerStageBound"
+  ],
+  "reused_verified_same_version_modules": 59,
+  "same_source_no_patches": true,
+  "signature_checks": {
+    "new_signature_log_sha256": "9d932aa279cc00c47b0ab627b5e84c7c36e80194e8addf0fac5acb090501b6ae",
+    "old_new_same_4.34.1_byte_identical": true,
+    "old_signature_log_sha256": "9d932aa279cc00c47b0ab627b5e84c7c36e80194e8addf0fac5acb090501b6ae",
+    "v4.36_old_signatures_output_byte_identical": true,
+    "v4.36_typed_output_byte_identical": true
+  },
+  "source_commit": "06ce2420c1216bbe0d223c7c3db4444975218b5e",
+  "status": "PASS",
+  "typed_axioms": {
+    "new_signatures": {
+      "RKResearch.Certified.Graded.ForwardPaid.order_two_mul_sub_five_add_layer_extra_le_stages_field": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "RKResearch.Certified.Graded.ForwardPaid.order_two_mul_sub_five_add_layer_extra_le_stages_ring": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "RKResearch.Certified.Graded.lateForwardRankBound_of_large_band_rank": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "RKResearch.Certified.Graded.order_two_mul_sub_five_add_layers_le_stages_of_paid": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "RKResearch.Certified.Graded.zeroSpace_large_jump_of_band_rank": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "prior_signatures": {
+      "RKResearch.Certified.Graded.ForwardPaid.order_two_mul_sub_five_add_layer_extra_le_stages_field": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "RKResearch.Certified.Graded.ForwardPaid.order_two_mul_sub_five_add_layer_extra_le_stages_ring": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "RKResearch.Certified.Graded.lateForwardRankBound_of_large_band_rank": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "RKResearch.Certified.Graded.order_two_mul_sub_five_add_layers_le_stages_of_paid": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "RKResearch.Certified.Graded.zeroSpace_large_jump_of_band_rank": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "typed": {
+      "RKResearch.Certified.Graded.ForwardPaid.order_two_mul_sub_five_add_gap_layer_extra_le_stages_field": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "RKResearch.Certified.Graded.ForwardPaid.order_two_mul_sub_five_add_gap_layer_extra_le_stages_ring": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "RKResearch.Certified.Graded.ForwardPaid.order_two_mul_sub_five_add_layer_extra_le_stages_field": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "RKResearch.Certified.Graded.ForwardPaid.order_two_mul_sub_five_add_layer_extra_le_stages_ring": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_paid_gap_stage_field256": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_paid_gap_stage_ring256": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_paid_layer_stage_field256": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_paid_layer_stage_ring256": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  },
+  "typed_floors_in_both_domains": {
+    "256": {
+      "gap": 929,
+      "old": 887
+    },
+    "60": {
+      "gap": 117,
+      "old": 115
+    },
+    "70": {
+      "gap": 147,
+      "old": 137
+    }
+  },
+  "warnings": {}
+}

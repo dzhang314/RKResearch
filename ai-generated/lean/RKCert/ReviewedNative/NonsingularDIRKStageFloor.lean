@@ -74,21 +74,35 @@ theorem volterra_treeSpace (ho : HasOrder p A b) (j : ℕ) (paid : j+2 ≤ p) :
 
 end Ring
 
+section Triangular
+
+variable {R : Type*} [CommRing R] {s : ℕ} {A : Matrix (Fin s) (Fin s) R}
+
+private theorem volterra_apply_eq_mulVec (A : Matrix (Fin s) (Fin s) R) (v : Fin s → R) :
+    volterra A v =
+      (Matrix.diagonal (nodes A) * A - A * Matrix.diagonal (nodes A) - A * A) *ᵥ v := by
+  have hd (w : Fin s → R) : Matrix.diagonal (nodes A) *ᵥ w = diag (nodes A) w := by
+    funext i
+    rw [Matrix.mulVec_diagonal, diag_apply]
+  simp only [volterra, LinearMap.sub_apply, LinearMap.comp_apply, mat_apply,
+    Matrix.sub_mulVec, ← Matrix.mulVec_mulVec, hd]
+
+/-- The actual Volterra operator has the same support and pivot as its matrix. -/
+theorem volterra_support_pivot (ha : A.IsLowerTriangular) (i : Fin s) (v : Fin s → R)
+    (hv : ∀ j, j < i → v j = 0) :
+    (∀ j, j < i → volterra A v j = 0) ∧ volterra A v i = -(A i i)^2 * v i := by
+  simpa only [volterra_apply_eq_mulVec] using volterraMatrix_support_pivot ha (nodes A) i v hv
+
+end Triangular
+
 section Field
 
 variable {K : Type*} [Field K] {s p : ℕ}
 variable {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K}
 
 theorem volterra_pivot (ha : A.IsLowerTriangular) (i : Fin s) (v : Fin s → K)
-    (hv : ∀ j, j < i → v j = 0) : volterra A v i = -(A i i)^2 * v i := by
-  have hd (j) (hj : j < i) : diag (nodes A) v j = 0 := by simp [hv j hj]
-  have hm (j) (hj : j < i) : mat A v j = 0 := by
-    rw [mat_apply, lowerTriangular_mulVec_pivot ha j v (fun k hk => hv k (lt_trans hk hj)),
-      hv j hj, mul_zero]
-  change nodes A i * (A *ᵥ v) i - (A *ᵥ diag (nodes A) v) i - (A *ᵥ mat A v) i = _
-  rw [lowerTriangular_mulVec_pivot ha i _ hd, lowerTriangular_mulVec_pivot ha i _ hm,
-    mat_apply, lowerTriangular_mulVec_pivot ha i _ hv, diag_apply]
-  ring
+    (hv : ∀ j, j < i → v j = 0) : volterra A v i = -(A i i)^2 * v i :=
+  (volterra_support_pivot ha i v hv).2
 
 /-- The diagonal entries may differ. -/
 theorem volterra_injective (ha : A.IsLowerTriangular) (hn : ∀ i, A i i ≠ 0) :

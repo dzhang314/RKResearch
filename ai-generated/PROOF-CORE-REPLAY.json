@@ -1,0 +1,55 @@
+{
+  "scope": "Multi-version affected-client replay of both shared refactors, not a full one-gap replay",
+  "base_git_commit": "06ce2420c1216bbe0d223c7c3db4444975218b5e",
+  "source_hashes": {
+    "ai-generated/lean/RKCert/ReviewedNative/GradedSeparation.lean": "c88a0c2f046e37448fd32115a5079974ca2e61c6322d259efef73f9140f2c67c",
+    "ai-generated/lean/RKCert/ReviewedNative/Chronological/GradedStep.lean": "36dce0b9a6e3b2033b44e46a332ed33d7ab0fcc709d32fc05c425ad009415f83",
+    "ai-generated/lean/RKCert/ReviewedNative/ChangeCoefficients.lean": "4cf83d07b2a18299706c01f0a647fc693667c02bc53b84837f7675ac3acf2b4b",
+    "ai-generated/lean/RKCert/ReviewedNative/NonsingularDIRKStageFloor.lean": "ef221e46e627f0325c459ce08f628def2f5a14e0a20709efd195c6431fe5fe4d",
+    "ai-generated/lean/RKCert/ReviewedNative/LocalVolterraCutNullity.lean": "99e2a6175b66291e56f5a559fc2f179224921e3660e6d6b9261c3f7d37d15689"
+  },
+  "versions": {
+    "4.34.1": {
+      "compiler": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+      "proof_cone_size": 36,
+      "rebuilt": 13,
+      "unaffected_reused": 19,
+      "single_patch_reused": 4,
+      "signatures": {
+        "separator_29_equal": true,
+        "volterra_20_equal": true,
+        "typed_and_axiom_outputs_equal": true
+      },
+      "kernel_replays": [
+        "RKCert.ReviewedNative.ChangeCoefficients",
+        "RKCert.ReviewedNative.NonsingularDIRKStageFloor",
+        "RKCert.ReviewedNative.LocalVolterraCutNullity",
+        "RKCert.ReviewedNative.Chronological.ERKTwoJumpConditional",
+        "RKCert.ReviewedNative.ERKUniform",
+        "AuditVolterraReuse"
+      ],
+      "run_receipt_sha256": "7ecf2f439d9ff934ee94726ce044b2068c6a1c1431e450df2602e51452b00e51"
+    },
+    "4.36.0": {
+      "compiler": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+      "proof_cone_size": 36,
+      "rebuilt": 13,
+      "unaffected_reused": 19,
+      "single_patch_reused": 4,
+      "signatures": {
+        "separator_29_equal": true,
+        "volterra_20_equal": true,
+        "typed_and_axiom_outputs_equal": true
+      },
+      "kernel_replays": [
+        "RKCert.ReviewedNative.ChangeCoefficients",
+        "RKCert.ReviewedNative.NonsingularDIRKStageFloor",
+        "RKCert.ReviewedNative.LocalVolterraCutNullity",
+        "RKCert.ReviewedNative.Chronological.ERKTwoJumpConditional",
+        "RKCert.ReviewedNative.ERKUniform",
+        "AuditVolterraReuse"
+      ],
+      "run_receipt_sha256": "272f606748ba950f6c564f8ced05d1a7219aa2757cfd4f6f99729261d5c33f52"
+    }
+  }
+}

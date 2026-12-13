@@ -9,7 +9,7 @@ Let \(E_j\) be the span of Butcher weight vectors for trees with at most \(j+1\)
  K\coloneqq CA-AC-A^2 .
  \tag{1}
 \]
-The scalar models for \(C\) and \(A\) are multiplication by \(x\) and integration from zero. Writing \(J\) for that integration operator, the scalar identity is \(xJf-J(xf)-J^2f=0\). Thus \(K\) sends \(E_j\) into \(F_{j+2}\) under the required order conditions. The [Lean proof](lean/RKCert/ReviewedNative/NonsingularDIRKStageFloor.lean) uses differences of equal-order trees and the units forced by the order conditions, rather than formalizing polynomial integration.
+The scalar models for \(C\) and \(A\) are multiplication by \(x\) and integration from zero. Writing \(J\) for that integration operator, the scalar identity is \(xJf-J(xf)-J^2f=0\). Thus \(K\) sends \(E_j\) into \(F_{j+2}\) under the required order conditions. The [Lean proof](lean/RKCert/ReviewedNative/NonsingularDIRKStageFloor.lean) uses differences of equal-order trees and the units forced by the order conditions, rather than formalizing polynomial integration. The [triangular matrix proof](lean/RKCert/ReviewedNative/ChangeCoefficients.lean) is shared by the existing field pivot and the local row-kernel calculation.
 
 Suppose \(\mathbf v\) is zero before physical stage \(i\). Lower triangularity gives \((K\mathbf v)_r=0\) for \(r<i\), and cancellation of the diagonal of \(CA-AC\) gives
 \[
@@ -38,7 +38,9 @@ In an RK argument, let \(\sigma\) evaluate clock polynomials on the actual stage
 \]
 If equality holds, \(\sigma^{-1}(F)\) is the whole scalar kernel. There is no need to assume that \(\sigma\) is injective.
 
-- The [square ERK separator](lean/RKCert/ReviewedNative/GradedSeparation.lean) and the [rectangular ERK separator](lean/RKCert/ReviewedNative/Chronological/GradedStep.lean) use the zero stage and the same Cauchy matrix at \(d=r=q\). For defects through grade \(j\), the two order budgets are \(2q\le p\) and \(j+q\le p\); the square case sets \(j=q\).
+- The [square ERK separator](lean/RKCert/ReviewedNative/GradedSeparation.lean) and the [rectangular ERK separator](lean/RKCert/ReviewedNative/Chronological/GradedStep.lean) share one proof using the zero stage and a Cauchy matrix at \(d=r=q\). For defects through grade \(j\), the two order budgets are \(2q\le p\) and \(j+q\le p\); the square case sets \(j=q\).
 - In the [strict SDIRK10 proof](research/sdirk-ten-fifteen-singleton-row-ten/README.md), a clean receiver gives exact evaluation through grade five, which is more than vanishing quadratic defect. Its first two primitive evaluations on cubics are the integrals against \(1\) and \(a-x\), up to nonzero scale. The saturated six-stage prefix attains equality in (3) for \(d=3,r=2\). The one-dimensional scalar kernel is spanned by \((x-a)(x^2-\tfrac45 ax+\tfrac1{10}a^2)\). Hence the evaluated cubic lies in the restricted defect space directly, without first choosing a global vector in the restriction kernel.
 
 Together these arguments separate two jobs: use order conditions to obtain actual linear tests and defect identities, then use stage chronology and rank to turn those identities into constraints. They do not by themselves classify possible tableaux. In particular, the clean-receiver hypothesis, the weighted reversal when it is used, and the construction of new tableaux are separate problems.
+
+The [direct-caller replay receipt](PROOF-CORE-REPLAY.json) records the shared separator and triangular helper checks on Lean 4.34.1 and 4.36.0. No earlier theorem statement changed.

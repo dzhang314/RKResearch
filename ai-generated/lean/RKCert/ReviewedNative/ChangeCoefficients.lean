@@ -33,6 +33,39 @@ theorem lowerTriangular_mulVec_pivot {s : ℕ} {R : Type*} [CommSemiring R]
       rw [hz, zero_mul]
   · simp
 
+section VolterraMatrix
+
+variable {R : Type*} [CommRing R] {s : ℕ} {A : Matrix (Fin s) (Fin s) R}
+
+/-- The Volterra matrix with any diagonal clock is again lower triangular. -/
+theorem lowerTriangular_volterraMatrix (ha : A.IsLowerTriangular) (c : Fin s → R) :
+    (Matrix.diagonal c * A - A * Matrix.diagonal c - A * A).IsLowerTriangular := by
+  have hc : (Matrix.diagonal c).IsLowerTriangular := Matrix.blockTriangular_diagonal c
+  exact ((hc.mul ha).sub (ha.mul hc)).sub (ha.mul ha)
+
+/-- The two clock terms cancel at every diagonal entry. -/
+theorem volterraMatrix_diagonal (ha : A.IsLowerTriangular) (c : Fin s → R) (i : Fin s) :
+    (Matrix.diagonal c * A - A * Matrix.diagonal c - A * A) i i = -(A i i)^2 := by
+  have hsq : (A * A) i i = A i i * A i i :=
+    lowerTriangular_mulVec_pivot ha i (fun j => A j i) (fun j hj => ha hj)
+  simp only [Matrix.sub_apply, Matrix.diagonal_mul, Matrix.mul_diagonal, hsq, pow_two]
+  rw [mul_comm (c i) (A i i), sub_self, zero_sub]
+
+/-- The Volterra matrix preserves a zero prefix and acts at its end by its diagonal. -/
+theorem volterraMatrix_support_pivot (ha : A.IsLowerTriangular) (c : Fin s → R)
+    (i : Fin s) (v : Fin s → R) (hv : ∀ j, j < i → v j = 0) :
+    (∀ j, j < i → ((Matrix.diagonal c * A - A * Matrix.diagonal c - A * A) *ᵥ v) j = 0) ∧
+      ((Matrix.diagonal c * A - A * Matrix.diagonal c - A * A) *ᵥ v) i =
+        -(A i i)^2 * v i := by
+  have h := lowerTriangular_volterraMatrix ha c
+  constructor
+  · intro j hj
+    rw [lowerTriangular_mulVec_pivot h j v (fun k hk => hv k (hk.trans hj)),
+      hv j hj, mul_zero]
+  · rw [lowerTriangular_mulVec_pivot h i v hv, volterraMatrix_diagonal ha c i]
+
+end VolterraMatrix
+
 /-- Uniform lower-triangular bounds descend through a maximal ideal. The
 unital map is chosen by the proof and is not a hypothesis on the input. -/
 theorem HasOrder.lower_triangular_of_all_fields

@@ -1,0 +1,6 @@
+fixed prime-47 t=12: canonical degree-36 F matched; pinned support factors 4,6,24 verified
+factor (4, 31, 12, 1, 1) degree 4 common M rank 3 maximal-minor remainders [(21, 10, 35, 36), (30, 23, 38, 45), (8, 42, 16, 28), (16, 43, 46, 43)] REJECT factor
+factor (17, 40, 2, 24, 29, 29, 1) degree 6 common M rank 3 maximal-minor remainders [(11, 36, 33, 24, 33, 39), (38, 31, 27, 20, 5, 20), (34, 24, 2, 7, 3, 15), (42, 1, 16, 23, 19, 7)] REJECT factor
+factor (14, 36, 32, 33, 6, 27, 15, 12, 21, 3, 16, 30, 18, 19, 37, 20, 25, 28, 39, 38, 11, 43, 32, 12, 1) degree 24 common M rank 3 maximal-minor remainders [(15, 2, 13, 29, 31, 17, 30, 20, 5, 34, 19, 19, 31, 35, 25, 29, 14, 7, 34, 45, 26, 43, 28, 4), (19, 28, 24, 26, 37, 38, 44, 1, 4, 8, 37, 46, 36, 46, 0, 38, 32, 12, 9, 26, 23, 15, 25, 3), (30, 23, 39, 39, 21, 9, 3, 14, 4, 17, 23, 3, 18, 43, 29, 46, 19, 33, 13, 7, 9, 41, 4, 22), (27, 18, 1, 36, 9, 45, 44, 3, 22, 34, 15, 9, 13, 43, 26, 30, 27, 32, 18, 39, 1, 6, 21, 27)] REJECT factor
+fixed-t12 geometric open count 0 of 34 previously retained geometric residues
+EMPTY residual support at paid midpoint scale

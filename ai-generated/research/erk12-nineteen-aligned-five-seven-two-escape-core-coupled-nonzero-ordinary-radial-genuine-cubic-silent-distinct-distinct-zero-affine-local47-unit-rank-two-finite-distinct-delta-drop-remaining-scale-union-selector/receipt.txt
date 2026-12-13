@@ -1,0 +1,16 @@
+fixed coverage block TRI1 1642 (1642, 0, 0, 0, 0) 0 0 01
+fixed coverage block TRI2 5 (0, 5, 0, 0, 0) 0 0 01
+fixed coverage block TRI3 12 (0, 0, 0, 0, 0) 12 12 2c0e2513062a211303170f1201
+fixed coverage block TRI4 4 (0, 0, 0, 4, 0) 0 0 01
+fixed coverage block TRI5 1 (0, 0, 0, 0, 0) 1 1 0f01
+fixed coverage block DELTA1 1 (0, 0, 0, 1, 0) 0 0 01
+fixed coverage block DELTA2 1 (0, 0, 0, 1, 0) 0 0 01
+fixed coverage block DELTA3 1 (1, 0, 0, 0, 0) 0 0 01
+fixed coverage block DELTA4 2 (0, 0, 0, 2, 0) 0 0 01
+fixed coverage block DELTA5 4 (0, 0, 4, 0, 0) 0 0 01
+fixed coverage block H13 13 (0, 0, 0, 0, 0) 13 13 090716142c1a0c0e292b281e0101
+remaining scale union degree 26 wire 122c220706240e1d16101008141c232c290a002607201c0c132201
+Delta strata quadratic,linear,nonzero constant,identically zero ((26, '122c220706240e1d16101008141c232c290a002607201c0c132201'), (0, '01'), (0, '01'), (0, '01'))
+remaining-block quotient quadratic 122c220706240e1d16101008141c232c290a002607201c0c132201 necessary support 01 counts {'E_mul': 135, 'T_mul': 818}
+remaining admitted Delta-drop necessary scale support 01 degree 0
+EMPTY stated remaining scale set in the paid Delta-drop chart

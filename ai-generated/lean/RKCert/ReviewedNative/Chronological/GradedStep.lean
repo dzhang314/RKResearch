@@ -123,6 +123,24 @@ theorem zeroSpace_has_compressedBand (strict : ∀ i j, i ≤ j → A i j = 0)
     (fun k => zeroSpace_mono A (by have := k.isLt; omega)
       (dividedClock_primitive ho (by have := k.isLt; omega)))
 
+/-- The weak chronology depends only on a paid separated coefficient
+window, regardless of the source of that separation. -/
+theorem zeroSpace_has_weak_residualBand_of_separation (weak : Chronological.WeakCausal (mat A))
+    (ho : HasOrder p A b) {j d : ℕ} (primitiveGrade : d ≤ j+1)
+    (clockPay : d ≤ p) (primitivePay : j+1 ≤ p)
+    (separation : ∀ a : Fin (d + 1) → K, coeffEval A d a ∈ zeroSpace A j → a = 0) :
+    ∃ P : Chronological.ResidualBand K d
+      (finrank K (zeroSpace A (j+1)) - finrank K (zeroSpace A j)),
+      ∀ i j, i < j → P.B i j = 0 := by
+  let E (k : Fin (d+1)) := dividedClock A k.val
+  have sep := dividedClock_combination_separated ho clockPay separation
+  exact Chronological.weak_residualBand_exists (zeroSpace A j) (zeroSpace A (j+1))
+    (zeroSpace_mono A (by omega)) (mat A) weak (nodes A) E sep
+    (mat_zeroSpace ho j primitivePay) (diag_zeroSpace A j)
+    (fun k => dividedClock_clock ho (by have := k.isLt; omega))
+    (fun k => zeroSpace_mono A (by have := k.isLt; omega)
+      (dividedClock_primitive ho (by have := k.isLt; omega)))
+
 /-- For a weakly causal tableau the unanchored quadrature window
 pays one more Cauchy moment. The defect grades are unchanged. -/
 theorem zeroSpace_has_weak_residualBand (weak : Chronological.WeakCausal (mat A))
@@ -130,16 +148,9 @@ theorem zeroSpace_has_weak_residualBand (weak : Chronological.WeakCausal (mat A)
     (momentPay : 2*d+1 ≤ p) (defectPay : j+d+1 ≤ p) :
     ∃ P : Chronological.ResidualBand K d
       (finrank K (zeroSpace A (j+1)) - finrank K (zeroSpace A j)),
-      ∀ i j, i < j → P.B i j = 0 := by
-  let E (k : Fin (d+1)) := dividedClock A k.val
-  have sep := dividedClock_combination_separated ho (d := d) (j := j) (by omega)
-    (coeff_defect_separated_paid ho momentPay (by omega))
-  exact Chronological.weak_residualBand_exists (zeroSpace A j) (zeroSpace A (j+1))
-    (zeroSpace_mono A (by omega)) (mat A) weak (nodes A) E sep
-    (mat_zeroSpace ho j (by omega)) (diag_zeroSpace A j)
-    (fun k => dividedClock_clock ho (by have := k.isLt; omega))
-    (fun k => zeroSpace_mono A (by have := k.isLt; omega)
-      (dividedClock_primitive ho (by have := k.isLt; omega)))
+      ∀ i j, i < j → P.B i j = 0 :=
+  zeroSpace_has_weak_residualBand_of_separation weak ho primitiveGrade
+    (by omega) (by omega) (coeff_defect_separated_paid ho momentPay (by omega))
 
 /-- The full native zero-space increment, not a count on a caterpillar
 subspace. p≥12 and j≤p−6 are exactly the ordinary two-jump budgets. -/

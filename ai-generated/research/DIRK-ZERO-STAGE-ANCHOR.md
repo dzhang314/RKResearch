@@ -9,9 +9,9 @@ unital ring have ordinary rooted order \(p\ge28\) and \(s\) stages. Set
 \]
 Then \(s\ge W_0(p)+14\). In particular, orders 30, 70, and 256 require
 at least **42, 124, and 874** stages, respectively. The bound uses full
-rooted order. This is a written proof; the
-[earlier 871-stage bound](../lean/RKCert/ReviewedNative/DIRKWindowStageBound.lean)
-has a separate Lean certificate. Where an earlier lower bound is
+rooted order. The [Lean certificate](../lean/RKCert/ReviewedNative/DIRKAnchoredWindowStageBound.lean)
+checks this bound separately from the
+[earlier 871-stage theorem](../lean/RKCert/ReviewedNative/DIRKWindowStageBound.lean). Where an earlier lower bound is
 stronger, retain it. For example, order 29 still requires 40 stages.
 
 ## 1. A zero row pays for one more moment
@@ -57,8 +57,11 @@ uses a polynomial separation argument followed by the
 [weak matrix estimate](../lean/RKCert/ReviewedNative/Chronological/LargeWindowDisplacement.lean).
 With the shifted separation above, the shared residual proof uses
 the separation just established, \(d_k\le j+1\) for the primitive
-columns, and \(j+1\le p\) for extension of defects. It needs no
-prescribed first retained row. Thus a width of \(4k^2\) gives
+columns, and \(j+1\le p\) to extend forest-normalized defects. At
+these layers \(d_k\ge3\), so \(j+d_k\le p\) also pays for every
+tree order through \(j+2\). The two normalizations differ only by
+an order-dependent unit there and give the same defect spaces.
+The weak argument needs no prescribed first retained row. Thus a width of \(4k^2\) gives
 \[
  \dim F_{j+1}-\dim F_j\ge k
  \quad\text{if}\quad
@@ -117,3 +120,8 @@ case only after reduction. The stage count itself is unchanged.
 At order 256 the five retained layer lengths are
 \(240,228,188,132,60\). Their sum is \(848\), and the 15 clock
 directions and 11 backward rows give \(848+15+11=874\).
+
+The typed [field and ring examples](../lean/DIRKAnchoredWindowStageBoundAudit.lean)
+and the existing 871-stage theorem passed Lean 4.34.1 and 4.36.0.
+See the [replay receipt](DIRK-ANCHORED-WINDOW-REPLAY.json) for the exact
+proof sources and audit scope.

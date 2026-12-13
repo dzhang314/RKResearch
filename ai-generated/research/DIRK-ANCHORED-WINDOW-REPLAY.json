@@ -1,0 +1,200 @@
+{
+  "new_endpoint": {
+    "degree_credit": "dirkWindowWeight (p + 1) + 14",
+    "field_typeclass": "Field",
+    "order_minimum": 28,
+    "requires": "A.IsLowerTriangular and HasOrder p A b",
+    "ring_typeclasses": [
+      "CommRing",
+      "Nontrivial"
+    ],
+    "tested_order_width_pairs": [
+      [
+        28,
+        38
+      ],
+      [
+        30,
+        42
+      ],
+      [
+        70,
+        124
+      ],
+      [
+        256,
+        874
+      ]
+    ]
+  },
+  "unchanged_old_endpoint": {
+    "arith_source_sha256": "db117b8c5feed471814f5c774c8fccab80f35babc1a126d5817e927fe39ef612",
+    "exact_previous_audit_log_sha256": "9e6b93929d3de0a9beeacc2b96cf995b7f7fad5a05e1273347a009a844e8f725",
+    "source_sha256": "86a908b94bab4aa5ed2153460d9dba73dcd4fc690441ff5d9a768edf827242ed"
+  },
+  "accepted_guard_examples": [
+    "d=3,j=2 and j=3,p=6 with a last zero row",
+    "isolated zero-weight append keeps nonzero actual quadratic defect",
+    "old full paid guard and its zero-degree convention",
+    "4 field/ring numerical examples and old 871"
+  ],
+  "accepted_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "closure_counts": {
+    "anchored": 46,
+    "focused": 48,
+    "main": 72,
+    "narrow": 71
+  },
+  "verified_ledgers": {
+    "anchored": {
+      "path": "ANCHORED-46-VERIFIED.tsv",
+      "sha256": "81ac59176678c31f62f99ed22ddfc136704bfc4c28f2af0f9eccd7ded111b296"
+    },
+    "focused": {
+      "path": "BOTH-DIRK-48-VERIFIED.tsv",
+      "sha256": "f232c1c3b44cc8c0941c277cf2ac83f7ff92c712f0469a1be2837eff48bf9954"
+    },
+    "main": {
+      "path": "TRACKED-72-VERIFIED.tsv",
+      "sha256": "9bf8e50e2f1409f6bb4aa14985b5b0aa5ef4edf0684055aea37606486a6b0f1e"
+    },
+    "narrow": {
+      "path": "NARROW-71-VERIFIED.tsv",
+      "sha256": "a704f064ca1e29d0140d89e79585d53bbb038914c0978151281f3db37cfc4d4f"
+    }
+  },
+  "replay": "same-version exact ancestor reuses plus affected-module recompiles, kernel replay, no native_decide; not a whole-repo rebuild",
+  "not_tested": [
+    "Lean 4.37 RC",
+    "Lean versions other than the two pins"
+  ],
+  "status": "passed",
+  "exact_verified_source_sha256": {
+    "ai-generated/lean/RKCert/ReviewedNative/Chronological/GradedStep.lean": "5c752f231b8df1a89f00e4ec3861a3fc7c688f15c9c4dd941e3e46647eb076cd",
+    "ai-generated/lean/RKCert/ReviewedNative/DIRKAnchoredWindowStageBound.lean": "758b2c3d3d40f4adb5b31911cb8c2a21ccd6920f22aad02d577edf938235241d",
+    "ai-generated/lean/DIRKAnchoredWindowStageBoundAudit.lean": "895c26730521bfa5d81dde5745a5489497cba97b88889bc1e28577c8dfe9fd2e"
+  },
+  "production_base": "ed6e51b58c2956e4ff898443459aac51b7571d62",
+  "versions": {
+    "4.34.1": {
+      "compiler_version_line": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+      "toolchain": {
+        "lean_binary_sha256": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
+        "leanchecker_binary_sha256": "ccef1bfe9bfeecea65137d94a69033c1a89f360711f50fa3178e7ba3e696fcbe",
+        "lock_sha256": "b69ea7b09aa5454c4a1f90e44cf90b10d257f184f9691d7dd697f9fda01443bf",
+        "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612"
+      },
+      "count": {
+        "exact_prebuilt_focused": 42,
+        "exact_prebuilt_tracked": 66,
+        "kernel_replays": 16,
+        "linked_same_run_main": 2,
+        "linked_same_run_narrow": 69,
+        "production_compiles": 12,
+        "standalone_typed_legacy_comparisons": 2,
+        "typed_audit_compiles": 5
+      },
+      "accepted_audits": {
+        "AnchoredWeakBandAudit": {
+          "path": "logs/audit_lib.AnchoredWeakBandAudit.compile.log",
+          "sha256": "8747e18f71303b937d9a27ef074fbd8c52e7e81a4b5ecb6dc861769bd3847434"
+        },
+        "DIRKAnchoredWindowStageBoundAudit": {
+          "path": "logs/audit_lib.DIRKAnchoredWindowStageBoundAudit.compile.log",
+          "sha256": "befad5e69f2229b1c59de1e0195e3f3aedc2f8d51b37b1e6d654d53a641c0cb1"
+        },
+        "DIRKWindowStageBoundAudit": {
+          "path": "logs/audit_lib.DIRKWindowStageBoundAudit.compile.log",
+          "sha256": "9e6b93929d3de0a9beeacc2b96cf995b7f7fad5a05e1273347a009a844e8f725"
+        },
+        "PaidGradeLegacySignatures": {
+          "path": "logs/focused.PaidGradeLegacySignatures.audit.log",
+          "sha256": "2e7d0abf1c764ae6bc78b98a6389dd44d22b2c67a1eb57f0f06626db6c37faab"
+        },
+        "StrictResidualBandSignatures": {
+          "path": "logs/focused.StrictResidualBandSignatures.audit.log",
+          "sha256": "425ac9b30404dafd93a201b0c7787abf2575df87e63f58e2b5793a4ff3d39215"
+        },
+        "WeakPaidGradeAudit": {
+          "path": "logs/audit_lib.WeakPaidGradeAudit.compile.log",
+          "sha256": "029cd9201db362af079f34cfc6e9b50ecfa06650477a7fac09a25908faed0bfa"
+        },
+        "ZeroDegreeWeakResidualAudit": {
+          "path": "logs/audit_lib.ZeroDegreeWeakResidualAudit.compile.log",
+          "sha256": "0b2f36165be11df34629c9f2425fdf201f9d378cce5667f0eaa109139580b36b"
+        },
+        "main": {
+          "path": "logs/main.AuditPaidLayerStageBound.compile.log",
+          "sha256": "ed89010dac515a255482544072ed833f3c826867533bd7311818554faff5a784"
+        },
+        "narrow": {
+          "path": "logs/narrow.AuditPaidLayerStageBound.compile.log",
+          "sha256": "ed89010dac515a255482544072ed833f3c826867533bd7311818554faff5a784"
+        }
+      },
+      "exact_version_receipt_sha256": "fe36d92fabace8c17f32b74a1a08be47da15ae2b05850e86bed14b9406bcfae1"
+    },
+    "4.36.0": {
+      "compiler_version_line": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+      "toolchain": {
+        "lean_binary_sha256": "db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97afa546e20c00",
+        "leanchecker_binary_sha256": "2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798",
+        "lock_sha256": "71658e0b20ce36f4211f427f43dccee32d05a6583fbb5db3714ba46e25e5be43",
+        "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+      },
+      "count": {
+        "exact_prebuilt_focused": 42,
+        "exact_prebuilt_tracked": 66,
+        "kernel_replays": 16,
+        "linked_same_run_main": 2,
+        "linked_same_run_narrow": 69,
+        "production_compiles": 12,
+        "standalone_typed_legacy_comparisons": 2,
+        "typed_audit_compiles": 5
+      },
+      "accepted_audits": {
+        "AnchoredWeakBandAudit": {
+          "path": "logs/repaired.AnchoredWeakBandAudit.compile.log",
+          "sha256": "8747e18f71303b937d9a27ef074fbd8c52e7e81a4b5ecb6dc861769bd3847434"
+        },
+        "DIRKAnchoredWindowStageBoundAudit": {
+          "path": "logs/audit_lib.DIRKAnchoredWindowStageBoundAudit.compile.log",
+          "sha256": "befad5e69f2229b1c59de1e0195e3f3aedc2f8d51b37b1e6d654d53a641c0cb1"
+        },
+        "DIRKWindowStageBoundAudit": {
+          "path": "logs/audit_lib.DIRKWindowStageBoundAudit.compile.log",
+          "sha256": "9e6b93929d3de0a9beeacc2b96cf995b7f7fad5a05e1273347a009a844e8f725"
+        },
+        "PaidGradeLegacySignatures": {
+          "path": "logs/focused.PaidGradeLegacySignatures.audit.log",
+          "sha256": "2e7d0abf1c764ae6bc78b98a6389dd44d22b2c67a1eb57f0f06626db6c37faab"
+        },
+        "StrictResidualBandSignatures": {
+          "path": "logs/focused.StrictResidualBandSignatures.audit.log",
+          "sha256": "425ac9b30404dafd93a201b0c7787abf2575df87e63f58e2b5793a4ff3d39215"
+        },
+        "WeakPaidGradeAudit": {
+          "path": "logs/audit_lib.WeakPaidGradeAudit.compile.log",
+          "sha256": "029cd9201db362af079f34cfc6e9b50ecfa06650477a7fac09a25908faed0bfa"
+        },
+        "ZeroDegreeWeakResidualAudit": {
+          "path": "logs/audit_lib.ZeroDegreeWeakResidualAudit.compile.log",
+          "sha256": "0b2f36165be11df34629c9f2425fdf201f9d378cce5667f0eaa109139580b36b"
+        },
+        "main": {
+          "path": "logs/main.AuditPaidLayerStageBound.compile.log",
+          "sha256": "ed89010dac515a255482544072ed833f3c826867533bd7311818554faff5a784"
+        },
+        "narrow": {
+          "path": "logs/narrow.AuditPaidLayerStageBound.compile.log",
+          "sha256": "ed89010dac515a255482544072ed833f3c826867533bd7311818554faff5a784"
+        }
+      },
+      "exact_version_receipt_sha256": "227350488e6db10ebfe84a6166b0d424bc406f88c3a4cad6aa48b452580162db"
+    }
+  }
+}

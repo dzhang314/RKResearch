@@ -1,5 +1,9 @@
 # Current state of knowledge
 
+## December 13: stronger explicit stage lower bounds
+
+The [shared residual proof](research/erk-shared-residual-stage-lower/README.md) gives at least `2p − 5` stages for ordinary ERK of order `p ≥ 14` over any nonzero commutative unital ring admitting that order. It raises the real lower bounds at orders 14–20 to **23, 25, 27, 29, 31, 33, 35**. The same proof gives additional finite-order terms, including **887** stages at order 256, without changing the leading asymptotic coefficient. The proof is written and independently reviewed, not yet formalized in Lean. The real order-12 interval remains **19–20**; the new argument shortens the exclusion of 18 stages but does not exclude 19.
+
 ## December 12 research update
 
 - **ERK12 (19–20 stages over the reals).** The [zero-intercept proof](research/erk12-nineteen-aligned-five-seven-two-escape-core-complementary-zero-intercept-origin-root-complete/README.md) excludes the complementary multiclock branch with zero ordinary image, zero first complementary coefficient, nonzero second complementary coefficient, a nonzero marker vanishing at the origin, and a fitted cubic vanishing there too. The proof covers both singleton and repeated numerical origin; the replay is exact arithmetic, not Lean. The [nonzero-intercept proof](research/erk12-nineteen-aligned-five-seven-two-escape-core-complementary-nonzero-intercept-complete/README.md) excludes the same complementary branch when the marker does not vanish at the origin, without classifying stage nine. With zero intercept but nonzero cubic fit at the origin, a [separate exact proof](research/erk12-nineteen-aligned-five-seven-two-escape-core-complementary-nonzero-origin-fit-echo-origin-peer-exit/README.md) excludes a clean seventh row with a second living stage at the origin. The [singleton-origin reduction](research/erk12-nineteen-aligned-five-seven-two-escape-core-complementary-nonzero-origin-fit-echo-singleton-finite-scales/README.md) leaves finitely many forward scales when row seven is clean. When it is raw, rows eight and nine must be mixed: [two raw rows](research/erk12-nineteen-aligned-five-seven-two-escape-core-complementary-nonzero-origin-fit-raw-seven-two-raw-exit/README.md) and [two clean rows](research/erk12-nineteen-aligned-five-seven-two-escape-core-complementary-nonzero-origin-fit-raw-seven-two-clean-exit/README.md) are impossible, as is [a clean-then-raw pair at the same abscissa](research/erk12-nineteen-aligned-five-seven-two-escape-core-complementary-nonzero-origin-fit-raw-seven-equal-clean-first-exit/README.md). The [raw-then-clean same-clock proof](research/erk12-nineteen-aligned-five-seven-two-escape-core-complementary-nonzero-origin-fit-raw-seven-equal-raw-first-exit/README.md) and [distinct-clock proof](research/erk12-nineteen-aligned-five-seven-two-escape-core-complementary-nonzero-origin-fit-raw-seven-distinct-mixed-exit/README.md) close the remaining mixed cases (see the [corrected scalar replay](research/erk12-nineteen-aligned-five-seven-two-escape-core-complementary-nonzero-origin-fit-raw-seven-distinct-mixed-scalar-substitution-correction/README.md)). The [first-quiet projection](research/erk12-nineteen-aligned-five-seven-two-escape-core-complementary-nonzero-origin-fit-echo-singleton-first-quiet-projection/README.md) and [complete clean-seventh proof](research/erk12-nineteen-aligned-five-seven-two-escape-core-complementary-nonzero-origin-fit-clean-seven-complete/README.md) remove the other possibility. This closes the complementary multiclock case with zero ordinary image and zero first complementary coefficient. With nonzero first complementary coefficient, the [fixed-triple proof](research/erk12-nineteen-aligned-five-seven-two-escape-core-complementary-nonzero-coupling-zero-marker-exit/README.md) excludes a zero terminal marker, and the [degree-five subtraction](research/erk12-nineteen-aligned-five-seven-two-escape-core-complementary-nonzero-coupling-affine-intercept-exit/README.md) excludes nonconstant affine markers with nonzero intercept.
@@ -201,13 +205,13 @@ In the corresponding canceled-origin chart, the [off-grid unheaded reverse-clock
 | 11 | **17** | **13** | 18–20 |
 | 12 | 19–20 | **15** | 21–23 |
 | 13 | 20–23 | **18** | 25–26 |
-| 14 | 21–26 | 20–21 | 28–30 |
-| 15 | 23–31 | 21–24 | 32–34 |
-| 16 | 26–34 | 22–27 | 36–38 |
-| 17 | 27–38 | 24–30 | 41–43 |
-| 18 | 29–42 | 25–34 | 45–48 |
-| 19 | 30–46 | 27–38 | 50–54 |
-| 20 | 32–51 | 29–42 | 55–59 |
+| 14 | 23–26 | 20–21 | 28–30 |
+| 15 | 25–31 | 21–24 | 32–34 |
+| 16 | 27–34 | 22–27 | 36–38 |
+| 17 | 29–38 | 24–30 | 41–43 |
+| 18 | 31–42 | 25–34 | 45–48 |
+| 19 | 33–46 | 27–38 | 50–54 |
+| 20 | 35–51 | 29–42 | 55–59 |
 
 The [exact 21-stage real ERK12 tableau](research/erk12-twenty-one-real/README.md) improves the separate 22-stage construction. The [native Lean theorem](research/erk12-twenty-one-native-ordinary/README.md) now certifies the unchanged strict tableau end to end: reviewed ordinary order twelve and failure of order thirteen, using the pinned Lean/Mathlib 4.36.0 build and only standard axioms. An independent exact replay also checks all 7,813 rooted conditions through order twelve and the next-order bush defect. The [complete width-18 exclusion](research/erk12-eighteen-last-minimum-complete/README.md) gives a real minimum in **19–21** and a lower bound of 19 over every ordered field. It is a written proof with exact replays and Lean-checked components, not an end-to-end Lean lower-bound theorem.
 

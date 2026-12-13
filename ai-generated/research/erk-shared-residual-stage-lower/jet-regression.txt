@@ -1,0 +1,4 @@
+p 13 fourth tests 1690 passed 13 (lambda,x4) {(11, 1)} fifth tests 169 passed 0
+p 17 fourth tests 4046 passed 17 (lambda,x4) {(15, 1)} fifth tests 289 passed 0
+p 19 fourth tests 5776 passed 19 (lambda,x4) {(17, 1)} fifth tests 361 passed 0
+p 23 fourth tests 10580 passed 23 (lambda,x4) {(21, 1)} fifth tests 529 passed 0

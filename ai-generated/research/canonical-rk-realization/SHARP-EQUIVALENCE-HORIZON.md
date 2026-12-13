@@ -133,3 +133,32 @@ weights agree through order $1+G_{s+s'-1}$. Apply the upper bound to
 their block diagonal matrix with the second output row negated.
 Sharpness against a zero series does not assert sharpness for two
 separately prescribed stage bounds.
+
+## Sharper comparison using the two stage budgets
+
+Collapse each tableau's equal stage profiles; write $A,B$ for the induced matrices and $m,n$ for their widths. Set
+$$
+a\coloneqq G_{m-1},\qquad b\coloneqq G_{n-1},\qquad
+h\coloneqq \max(2b,b+1),\qquad
+C_m\coloneqq \sum_{j=0}^{m-1}(1+G_j).
+\tag{6}
+$$
+Agreement through order $h+m(a+1)$ suffices for arbitrary tableaux; for lower triangular tableaux, $1+h+C_m$ also suffices. Either orientation may be used, and the direct-sum bound above remains available.
+
+**Reduce comparison to pure-left defects.** The joint weight vectors through grade $b$ project onto the whole right stage algebra $K^n$. Choose a linear section $S$ of this projection in that grade, with $S(\mathbf1)=(\mathbf1,\mathbf1)$. The vectors
+$$
+S(\mathbf y)\odot S(\mathbf z)-S(\mathbf y\odot\mathbf z),\qquad
+(A\oplus B)S(\mathbf y)-S(B\mathbf y)
+\tag{7}
+$$
+have zero right component and grade at most $h$. Call these the section defects. Start with their left supports and follow every edge $i\to j$ with $A_{ji}\ne0$. The span $I$ of the resulting left coordinate axes is an $A$-invariant coordinate ideal. The joint reachable algebra is exactly $S(K^n)+(I,0)$: this sum contains the unit and is closed under products and extension by (7). Conversely, a supported axis of a pure-left defect can be isolated by multiplying by a joint weight-vector combination whose left projection is that coordinate indicator. Such a combination has grade at most $a$. Repeating after each matrix action obtains all axes of $I$.
+
+The initial isolation costs at most $a$, and a simple path has at most $m-1$ edges at cost $a+1$ each. Thus the whole joint algebra is spanned through grade $h+a+(m-1)(a+1)$, giving the arbitrary-tableau bound.
+
+**Use chronology instead of isolating each axis forward.** In the lower triangular case, order the collapsed classes by their earliest representatives, so the matrices stay lower triangular. Call a left stage visible if it can feed a nonzero left output weight, including its own. If the output kills the section but is nonzero on $I$, some section defect has a nonzero component at a visible stage.
+
+Build the coordinate functionals of visible stages on pure-left inputs, descending in stage number. At $j$, start from the output row if its $j$-th weight is nonzero; otherwise take the coordinate functional at a visible $k>j$ with $A_{kj}\ne0$, followed on its input by $A$. Subtract coefficients at positions greater than $j$ using the functionals already constructed; every such position with nonzero coefficient is visible. Now the row is supported through $j$ and has a nonzero $j$-th coefficient. Multiply its input by a joint mask whose left restriction to the first $j$ stages is the $j$-th indicator, and divide by that coefficient.
+
+The mask costs at most $G_{j-1}$: distinct left profiles among the first $j$ stages stay distinct on that prefix by triangularity, and a tree combination on the prefix lifts to the joint tableau. Matrix action costs one grade; taking linear combinations costs at most the maximum of their grades. Thus all these functionals act on a section defect at a total grade at most $h+C_m$. A nonzero component at a visible stage therefore gives a nonzero joint output by order $1+h+C_m$.
+
+For equal stage budgets $s$, this is at most $\tfrac{13}{2}(1+G_{s-1})$: grouping the sum in threes uses $1+G_j\ge3(1+G_{j-3})$ for $j\ge3$. Over a field with at least four elements, the sharp explicit construction already gives two $s$-stage tableaux that agree below order $1+G_{s-1}$ and differ there. Use the same $A$ with outputs $\mathbf q$ and $\mathbf q+\mathbf u$, where $\mathbf u$ is the distinguishing output. For $s\ge2$, $\mathbf u^{\mathsf T}\mathbf1=0$, so both tableaux can be consistent by choosing $\mathbf q^{\mathsf T}\mathbf1=1$. Thus the worst-case comparison order for ERK grows as $\Theta(3^{s/3})$ over those fields.

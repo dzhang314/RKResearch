@@ -1,0 +1,53 @@
+{
+  "accepted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "current_erk_track": "separate, not a full tracked/narrow ERK replay",
+  "draft": "798aca9df901424a3aed1fc7ba6499b340e1f5a73f5bfe1b9ac9d254ef8840c2",
+  "focused_per_pin": {
+    "modules": 52,
+    "same_pin_prebuilt_reuses": 43,
+    "targets": [
+      "RKCert.ReviewedNative.Chronological.GradedStep",
+      "RKCert.ReviewedNative.Chronological.DIRKWindowStep",
+      "RKCert.ReviewedNative.DIRKUniform",
+      "RKCert.ReviewedNative.Chronological.ERKTwoJumpConditional",
+      "RKCert.ReviewedNative.DIRKAnchoredWindowStageBound",
+      "RKCert.ReviewedNative.DIRKWindowStageBound",
+      "DIRKAnchoredWindowStageBoundAudit",
+      "DIRKWindowStageBoundAudit",
+      "AuditReviewedNativeWindowProvider"
+    ],
+    "total_native_and_kernel_targets": 9
+  },
+  "last_checked_docs_only_tip": "533e2d071",
+  "legacy_log_sha256": "e9300588dfa516ef791ffc7e888637785a709cfbd3ac99638bbf0c0b61383e2b",
+  "legacy_names": 10,
+  "new_guard_log_sha256": "c4ef1abe0476521985aa964c98da0f77761e1c2ee51e74f48d46c4ef60311dc1",
+  "patch": "f016442014f3a52de5f7f4ee80e05f3fda9a5ae9e461a5048b0fe3cd45408f03",
+  "pins": {
+    "4.34.1": {
+      "inputs_sha256": "129a6c4d8c62b0d2a0e015f4636020746e23f43de5a617726fcafded0327fa86",
+      "manifest_sha256": "5d51d267fb7db09e5f3742a058bdb209ae09099355bb1ba74d6a8d3c2f739717",
+      "output_artifacts_sha256": "70a0fa998938fb3728b8a65189f5f2193716de0c34feb89015d97e8a2240b387",
+      "receipt_sha256": "818f0de3a76b4a6257d28d46f88919ba32539e2436986c7c24dd8ff286ddbad4"
+    },
+    "4.36.0": {
+      "inputs_sha256": "77ef790d05e346e5e763ce5c67284aa8d0aeb11cc6a1a8642239c5aab2594ad3",
+      "manifest_sha256": "642e14a4e50150a3a1868895ed957c82ab78b8ef24000554bed10c13c2462079",
+      "output_artifacts_sha256": "9d8c878fc01fff6db0a808b5d0aec646de3879057439035c5182a9ce607aea55",
+      "receipt_sha256": "dcc9d5802c08edb60387a693b81e079f75bd0ad319e1640d63fd31b2ade4199d"
+    }
+  },
+  "post_patch_pin": "a862e3c6a81989fe22b01e7d5f9d507031a9c6f1",
+  "source_overrides": {
+    "RKCert.ReviewedNative.Chronological.DIRKWindowStep": "c4b01ca7e38f5345e39eaadedafb73ee897faf3b2e630cdc9c6b73903d74ceb9",
+    "RKCert.ReviewedNative.Chronological.GradedStep": "e9b32c116dfabec1bf7d258b2d2a788a8808896b140af881bfc5dc1ba9fd3a92"
+  },
+  "unchanged_871_874_logs": {
+    "DIRKAnchoredWindowStageBoundAudit": "befad5e69f2229b1c59de1e0195e3f3aedc2f8d51b37b1e6d654d53a641c0cb1",
+    "DIRKWindowStageBoundAudit": "9e6b93929d3de0a9beeacc2b96cf995b7f7fad5a05e1273347a009a844e8f725"
+  }
+}

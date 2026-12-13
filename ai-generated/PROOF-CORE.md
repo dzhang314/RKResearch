@@ -77,6 +77,8 @@ The heterogeneous nonsingular DIRK proofs and the strict SDIRK proofs now call t
 
 The [Lean DIRK grade step](lean/RKCert/ReviewedNative/Chronological/DIRKWindowStep.lean) uses the shared weak matrix bound on the full rooted-tree defect spaces. Paid clock tests separate the polynomial columns from the old defect space, and normalization and row restriction keep both multiplication and primitive residuals in the same space. The weak width threshold then forces the new space to grow. The strict and weak arguments use the same matrix identities; only the final triangular rank tests differ.
 
+The weak grade step now separates the rank argument from its order conditions. It takes two adjacent defect spaces, the grade maps, and a separated clock window. The original full-order client and the new order-six word-only tests use the same proof. The [dual-version provider replay](research/DIRK-WINDOW-PROVIDER-REPLAY.json) verifies both old 871 and 874 audits unchanged as well as the new typed tests. It does not yet certify the word-only 874 bound.
+
 The [dual-version replay](research/DIRK-GRADE-STEP-REPLAY.json) covers the new field-valued step, the tracked and projected stage certificates, and the existing parity clients. It does not yet certify the final DIRK layer sum or the 871-stage inequality.
 
 ### The ordinary DIRK layer count is now native

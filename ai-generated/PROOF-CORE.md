@@ -62,3 +62,5 @@ For complete rooted data, [minimal realization](research/canonical-rk-realizatio
 ### Counting forward and backward in the same tableau
 
 The [sharpened ordinary DIRK bound](research/DIRK-FORWARD-REVERSE-STAGE-BOUND.md) stops the forward count early enough to leave order conditions for independent backward rows. The forward word defects and clock columns occupy a subspace of the full rooted-tree space at the cut; the backward rows annihilate that full space. Their dimensions therefore add. This uses the same backward rank argument as the low-order DIRK bounds and the same forward matrix rank inequality as the asymptotic bound, with the weaker chronology of a lower triangular matrix. The combined estimate is independently reviewed in writing.
+
+The [Lean endpoint consolidation](research/erk-shared-residual-stage-lower/native/one-gap/endpoint-cauchy/README.md) now shares the shifted Cauchy calculation and the coordinate test. All checked legacy signatures and clients are unchanged. The exact one-gap certificate replays on Lean 4.34.1 and 4.36.0 with the single revised source.

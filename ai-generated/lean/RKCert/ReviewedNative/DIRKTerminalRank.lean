@@ -25,35 +25,8 @@ theorem paid_unanchored_constant_cauchy {ι : Type*} [Fintype ι]
     {A : Matrix ι ι K} {b : ι → K} (ho : HasOrder p A b) {n : ℕ} (pay : 2*n ≤ p)
     (a : Fin n → K) (B : K)
     (test : ∀ i : Fin (n+1), (∑ j : Fin n, a j/((i.val+j.val+1:ℕ):K))=B) :
-    B=0 := by
-  let w : Fin n → K := fun j => a j / ((j.val+1:ℕ):K)
-  have nz (k : ℕ) (lk : 0 < k) (uk : k ≤ p) : (k:K) ≠ 0 :=
-    (ho.natCast_isUnit lk uk).ne_zero
-  have first : (∑ j : Fin n, a j/((j.val+1:ℕ):K))=B := by
-    simpa only [Fin.val_zero,zero_add] using test (0 : Fin (n+1))
-  have ker (i : Fin n) : (∑ j : Fin n, w j / ((i.val+j.val+2:ℕ):K))=0 := by
-    have xi := nz (i.val+1) (by omega) (by have := i.isLt; omega)
-    apply mul_left_cancel₀ xi
-    rw [mul_zero,Finset.mul_sum]
-    have term (j : Fin n) :
-        ((i.val+1:ℕ):K) * (w j/((i.val+j.val+2:ℕ):K)) =
-          a j/((j.val+1:ℕ):K) - a j/((i.val+j.val+2:ℕ):K) := by
-      have h₁ := nz (j.val+1) (by omega) (by have := j.isLt; omega)
-      have h₂ := nz (i.val+j.val+2) (by omega) (by have := i.isLt; have := j.isLt; omega)
-      dsimp [w]
-      field_simp
-      push_cast
-      ring
-    have step : (∑ j : Fin n, a j/((i.val+j.val+2:ℕ):K)) = B := by
-      convert test i.succ using 2 with j
-      congr 2
-      simp only [Fin.val_succ]
-      omega
-    rw [Finset.sum_congr rfl (fun j _ => term j),Finset.sum_sub_distrib,first,step,sub_self]
-  have zero := moments_detect ho (n:=n) (d:=2) (by decide) (by omega)
-    (fun i j => by have := i.isLt; have := j.isLt; omega) w ker
-  change (∑ j : Fin n, w j) = B at first
-  simpa [zero] using first.symm
+    B=0 :=
+  (paid_shifted_constant_cauchy ho (d:=1) (by decide) (fun _ => by omega) a B test).2
 
 /-- One additional ordinary moment excludes the terminal coordinate from
 the forward midpoint, without requiring *any* row of the tableau to vanish. -/

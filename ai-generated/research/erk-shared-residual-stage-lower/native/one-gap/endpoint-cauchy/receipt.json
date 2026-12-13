@@ -1,0 +1,102 @@
+{
+  "status": "passed",
+  "source_base": "a693147b1e0b9970d76ab3024a50ebf4a47758c8",
+  "changed_module_sha256": {
+    "RKCert.ReviewedNative.EndpointCauchy": "e123cc4f1344270156aa90799017cfe64c52f95911ec0f8f97c23b02ecaa5b40",
+    "RKCert.ReviewedNative.DIRKUniform": "7bd231200498216033ec686a2b3814c73220054628adb35b0de7f0804ba0bf7b",
+    "RKCert.ReviewedNative.DIRKTerminalRank": "722c762797ce42b0000be6393a93b07d6e80b924fef4cc3468573e4f865a5209",
+    "RKCert.ReviewedNative.NativeConstantProbeDefect": "34dfbb2d845d1f493e63f8c48f0b46aec9004ab6e0de96e44a9b70a642cac47f"
+  },
+  "legacy_signature_and_axiom_reports_byte_identical": 19,
+  "typed_legacy_clients_byte_identical": 7,
+  "additional_guards": [
+    "n=0 d=4 p=0",
+    "n=1 d=1 p=2",
+    "n=1 d=2 p=3",
+    "n=2 d=3 p=6",
+    "non-first zero row"
+  ],
+  "one_gap": {
+    "sources": 71,
+    "prior_projection_sha256": "2c8c18f2d4c3a84ddfa702830ecc26c096e3c923cc840da3e1ba68cd345a9b67",
+    "tested_projection_sha256": "21d6d7f31d186881500270ec15cdb0110a28e9a2d92c1749921d50cfc02ca1d0",
+    "source_override": {
+      "path": "ai-generated/lean/RKCert/ReviewedNative/EndpointCauchy.lean",
+      "old_sha256": "dd0e18876054f4bb643548690cdc4257fafa43917d79b7e3c62efd15cdbf1793",
+      "new_sha256": "e123cc4f1344270156aa90799017cfe64c52f95911ec0f8f97c23b02ecaa5b40",
+      "imports_unchanged": true
+    },
+    "rebuilt_modules": [
+      "RKCert.ReviewedNative.EndpointCauchy",
+      "RKCert.ReviewedNative.EndpointAdjoint",
+      "RKCert.ReviewedNative.Chronological.ERKTwoJumpPlusOne",
+      "RKCert.ReviewedNative.Chronological.ERKLayerStageConditional",
+      "RKCert.ReviewedNative.OddHorizon",
+      "RKCert.ReviewedNative.ERKProfileCompression",
+      "RKPaidGradeFiveIndependent",
+      "RKPaidGradeFiveSurplus",
+      "RKPaidReflectedTwoJump",
+      "RKPaidLayerStageBound",
+      "AuditPaidLayerStageBound"
+    ],
+    "hash_matched_prebuilt_modules": 60,
+    "audit_unchanged_bytewise": true,
+    "typed_field_ring_threshold_examples": [
+      "audit_paid_layer_stage_field14",
+      "audit_paid_layer_stage_field70",
+      "audit_paid_layer_stage_field256",
+      "audit_paid_gap_stage_field60",
+      "audit_paid_gap_stage_field70",
+      "audit_paid_gap_stage_field256",
+      "audit_paid_layer_stage_ring14",
+      "audit_paid_layer_stage_ring70",
+      "audit_paid_layer_stage_ring256",
+      "audit_paid_gap_stage_ring60",
+      "audit_paid_gap_stage_ring70",
+      "audit_paid_gap_stage_ring256"
+    ],
+    "audit_compile_log_sha256": "ed89010dac515a255482544072ed833f3c826867533bd7311818554faff5a784",
+    "earlier_receipt_unchanged": true,
+    "fully_clean_71_source_recompile": false
+  },
+  "runs": {
+    "4.34.1": {
+      "compiler": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+      "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+      "local_changed_module_kernel_log_sha256": {
+        "RKCert.ReviewedNative.EndpointCauchy": "663928d9785a18b45281bac27a3267d1bc10d60ea606e352300e5f4462003813",
+        "RKCert.ReviewedNative.DIRKUniform": "8145cfca8bc12595c13aa9742f5c361d935c139488abb759d9d118e76a1672b9",
+        "RKCert.ReviewedNative.DIRKTerminalRank": "0dfdfc4799986994768ba80c52df1c686fd5f0e189600199aac1373cb16c5f76",
+        "RKCert.ReviewedNative.NativeConstantProbeDefect": "8c076ff2a8b1146cbfe34b15af0d3329c092db3adcddc39dc9d44024d3e9b1cc"
+      },
+      "active_audit_kernel_log_sha256": {
+        "RKCert.ReviewedNative.EndpointCauchy": "663928d9785a18b45281bac27a3267d1bc10d60ea606e352300e5f4462003813",
+        "RKPaidLayerStageBound": "c6a132d83da8ebdc0ea40af2c46117f8958f2ae4e3b91ae22cb458af4ff33574",
+        "AuditPaidLayerStageBound": "c935d336aca0896a2494521c796142708dd2c7e18915861f0b41c0937368c659"
+      },
+      "old_and_new_public_tests_passed": true,
+      "warnings_as_errors": true
+    },
+    "4.36.0": {
+      "compiler": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+      "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "local_changed_module_kernel_log_sha256": {
+        "RKCert.ReviewedNative.EndpointCauchy": "663928d9785a18b45281bac27a3267d1bc10d60ea606e352300e5f4462003813",
+        "RKCert.ReviewedNative.DIRKUniform": "8145cfca8bc12595c13aa9742f5c361d935c139488abb759d9d118e76a1672b9",
+        "RKCert.ReviewedNative.DIRKTerminalRank": "0dfdfc4799986994768ba80c52df1c686fd5f0e189600199aac1373cb16c5f76",
+        "RKCert.ReviewedNative.NativeConstantProbeDefect": "8c076ff2a8b1146cbfe34b15af0d3329c092db3adcddc39dc9d44024d3e9b1cc"
+      },
+      "active_audit_kernel_log_sha256": {
+        "RKCert.ReviewedNative.EndpointCauchy": "663928d9785a18b45281bac27a3267d1bc10d60ea606e352300e5f4462003813",
+        "RKPaidLayerStageBound": "c6a132d83da8ebdc0ea40af2c46117f8958f2ae4e3b91ae22cb458af4ff33574",
+        "AuditPaidLayerStageBound": "c935d336aca0896a2494521c796142708dd2c7e18915861f0b41c0937368c659"
+      },
+      "old_and_new_public_tests_passed": true,
+      "warnings_as_errors": true
+    }
+  },
+  "unchecked_here": [
+    "4.35.0",
+    "4.37.0-rc1"
+  ]
+}

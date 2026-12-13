@@ -33,24 +33,12 @@ theorem endpoint_coordinate_out_of_zero_row {ι : Type*} [Fintype ι] {A : Matri
     rintro rfl
     exact zero_ne_one (c0.symm.trans one)
   have e0 : coordinate (K:=K) t o = 0 := by simp [coordinate,nt]
-  rw [treeSpace_coeff_sup ho (by omega)] at ht
-  obtain ⟨v,hv,f,hf,e⟩ := Submodule.mem_sup.mp ht
-  obtain ⟨a,rfl⟩ := hv
-  have a0 : a 0 = 0 := by
-    have h := congrFun e o
-    have f0 : f o = 0 := zeroSpace_at_zero_row hr q hf
-    rwa [Pi.add_apply,coeffEval_at_zero_row hr,f0,add_zero,e0] at h
-  have test (i : Fin (q+1)) :
-      (∑ j : Fin q, a j.succ/((i.val+j.val+2:ℕ):K)) = b t := by
-    have h := congrArg (probe A b i.val) e
-    have f0 : probe A b i.val f = 0 := probe_zeroSpace ho (by have := i.isLt; omega) hf
-    have ct : probe A b i.val (coordinate t) = b t := by
-      change row _ (coordinate t) = b t
-      rw [row_coordinate,one,one_pow,mul_one]
-    rw [map_add,f0,add_zero,probe_coeffEval ho (by have := i.isLt; omega),
-      Fin.sum_univ_succ,a0,zero_div,zero_add,ct] at h
-    simpa only [Fin.val_succ,Nat.add_assoc] using h
-  exact live (paid_constant_cauchy ho pay (fun j : Fin q => a j.succ) _ test).2
+  have profile (i : Fin (q+1)) : probe A b i.val (coordinate t) = b t := by
+    change row _ (coordinate t)=b t
+    rw [row_coordinate,one,one_pow,mul_one]
+  exact live (defect_of_constant_probe_at_observed_origin ho pay (o:=o)
+    (coeffEval_at_zero_row hr q) (fun f hf => zeroSpace_at_zero_row hr q hf)
+    ht e0 profile).2
 
 variable {s p : ℕ} {A : Matrix (Fin s) (Fin s) K} {b : Fin s → K}
 

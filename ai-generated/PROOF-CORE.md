@@ -111,4 +111,6 @@ The [order-seven strict SDIRK proof](research/SDIRK7-QUADRATIC-TEST-BOUND.md) re
 
 The [eight-stage SDIRK7 example](research/sdirk7-linear-order-witness/README.md) attains the linear-test minimum at order seven. It fails the quadratic order-five fork. Thus the nine-stage bound genuinely requires more than linear tests, both at order six and at order seven.
 
+The [order-eight strict SDIRK proof](research/SDIRK8-SINGLE-QUADRATIC-TEST-BOUND.md) uses the same split-basis decoder twice. At ten stages, testing systems with only one quadratic component forces full order eight. It recovers the five cubic trees and the one tree with two quadratic vertices; the last recovery needs only two moments of the scalar difference left by replacing its inner quadratic column with words.
+
 The [limit of the matrix window argument](research/RK-DISPLACEMENT-WINDOW-LIMITS.md) is sharp for cut ranks and the displacement rank alone, even with cyclic nilpotence. The sharp example fails the primitive residual budget. In a genuine band the two residuals already constrain the number of nonzero retained diagonals; a better general stage bound would need to use that shared structure rather than nilpotence alone.

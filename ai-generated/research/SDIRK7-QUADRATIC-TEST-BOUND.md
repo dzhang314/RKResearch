@@ -87,6 +87,8 @@ The same reduction also transfers the separate [prime-field lower](strict-sdirk7
 to the quadratic equations over $\mathbb F_{19}$ or rings mapping to it
 with unit common diagonal.
 
+The [same split-basis decoder](SDIRK8-SINGLE-QUADRATIC-TEST-BOUND.md#the-shared-moment-decoder) also gives the order-eight result with at most one quadratic equation per test system.
+
 ## One exclusion already follows from linear tests
 
 In the separate eight-stage word-only question, both near-edge

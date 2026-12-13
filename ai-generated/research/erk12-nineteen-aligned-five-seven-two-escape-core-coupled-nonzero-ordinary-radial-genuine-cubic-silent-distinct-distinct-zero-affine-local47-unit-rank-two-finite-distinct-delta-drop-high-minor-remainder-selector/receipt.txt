@@ -1,0 +1,4 @@
+FULL-POLYNOMIAL-DIVIDE 0 1 exact quotient wires ('2e2915150b1b091d09', '18220e15111913202d2c', '00122e0a29230e2d021a002e')
+FULL-POLYNOMIAL-DIVIDE 0 2 exact quotient wires ('1e27232d0e25111227', '200e0e030f252a242b13', '00180b121b08182e202c1d27')
+FULL-POLYNOMIAL-DIVIDE 1 2 exact quotient wires ('1d152617091410252b', '092025080505141b2c2d', '0006062323250b06052d2b18')
+all three high minors share Delta generically; no high-minor scale cut

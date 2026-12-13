@@ -66,3 +66,9 @@ The [sharpened ordinary DIRK bound](research/DIRK-FORWARD-REVERSE-STAGE-BOUND.md
 The [Lean endpoint consolidation](research/erk-shared-residual-stage-lower/native/one-gap/endpoint-cauchy/README.md) now shares the shifted Cauchy calculation and the coordinate test. All checked legacy signatures and clients are unchanged. The exact one-gap certificate replays on Lean 4.34.1 and 4.36.0 with the single revised source.
 
 The [shared chronological matrix lemmas](research/erk-shared-residual-stage-lower/native/one-gap/weak-chronology/README.md) now cover lower-triangular row compression without an origin row, by reusing the strict factorization after subtracting the diagonal. The adjacent-cut rank jump also uses the same proof for both triangularities; the strict-gap saving remains separate.
+
+### Equality propagates down the same parity
+
+The [shared nonsingular rank argument](lean/RKCert/ReviewedNative/NonsingularDIRKStageFloor.lean) has a two-grade recurrence. If a terminal grade attains the rank lower bound, every earlier grade of the same parity attains its lower bound: any surplus would propagate to the terminal grade. At each such step the paid clock directions and the Volterra image give the exact decomposition. The argument says nothing about the other parity without a separate bound on it.
+
+The heterogeneous nonsingular DIRK proofs and the strict SDIRK proofs now call the same two lemmas instead of reproducing that backwards rank calculation. The [focused replay](research/SHARED-DIRK-PARITY-REPLAY.json) checks the preserved public interfaces on Lean 4.34.1 and 4.36.0. In particular, it does not remove the characteristic-zero assumptions on the separate Legendre arguments.

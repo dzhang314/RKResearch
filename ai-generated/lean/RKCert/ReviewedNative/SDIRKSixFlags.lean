@@ -46,23 +46,14 @@ theorem order_six_grade_ranks {A : Matrix (Fin 6) (Fin 6) K} {b : (Fin 6 → K)}
     (List.range 6).map (fun j => Module.finrank K (treeSpace A j)) = [1,2,4,5,6,6] := by
   let v := fun j => Module.finrank K (treeSpace A j)
   have up (j : ℕ) : v j ≤ 6 := by
-    simpa only [v,Module.finrank_fin_fun] using (Submodule.finrank_le (treeSpace A j))
-  have low (j : ℕ) (hj : j+1≤6) : parityCensus 6 j ≤ v j := parityCensus_le_finrank ho ha hd j hj
-  have h₀ := low 0 (by decide); have h₁ := low 1 (by decide)
-  have h₂ := low 2 (by decide); have h₃ := low 3 (by decide)
-  have h₄ := low 4 (by decide); have h₅ := low 5 (by decide)
-  change 1 ≤ v 0 at h₀; change 2 ≤ v 1 at h₁; change 4 ≤ v 2 at h₂
-  change 5 ≤ v 3 at h₃; change 6 ≤ v 4 at h₄; change 6 ≤ v 5 at h₅
-  have e₀ := nonsingular_rank_step ho ha hd 0 2 (by decide) (by decide)
-  have e₁ := nonsingular_rank_step ho ha hd 1 2 (by decide) (by decide)
-  have e₂ := nonsingular_rank_step ho ha hd 2 1 (by decide) (by decide)
-  have e₃ := nonsingular_rank_step ho ha hd 3 0 (by decide) (by decide)
-  change 3+v 0≤v 2 at e₀; change 3+v 1≤v 3 at e₁
-  change 2+v 2≤v 4 at e₂; change 1+v 3≤v 5 at e₃
-  have h4 := up 4; have h5 := up 5
+    simpa only [v,Module.finrank_fin_fun] using Submodule.finrank_le (treeSpace A j)
   change [v 0,v 1,v 2,v 3,v 4,v 5]=_
-  rw [show v 0=1 by omega,show v 1=2 by omega,show v 2=4 by omega,
-    show v 3=5 by omega,show v 4=6 by omega,show v 5=6 by omega]
+  rw [show v 0=1 from finrank_eq_of_tight_parity_end ho ha hd (j:=0) (m:=2) (by decide) (up 4),
+    show v 1=2 from finrank_eq_of_tight_parity_end ho ha hd (j:=1) (m:=2) (by decide) (up 5),
+    show v 2=4 from finrank_eq_of_tight_parity_end ho ha hd (j:=2) (m:=1) (by decide) (up 4),
+    show v 3=5 from finrank_eq_of_tight_parity_end ho ha hd (j:=3) (m:=1) (by decide) (up 5),
+    show v 4=6 from finrank_eq_of_tight_parity_end ho ha hd (j:=4) (m:=0) (by decide) (up 4),
+    show v 5=6 from finrank_eq_of_tight_parity_end ho ha hd (j:=5) (m:=0) (by decide) (up 5)]
 
 theorem order_six_grade_four_top {A : Matrix (Fin 6) (Fin 6) K} {b : (Fin 6 → K)}
     (ho : HasOrder 6 A b) (ha : A.IsLowerTriangular) (hd : ∀ i, A i i ≠ 0) :

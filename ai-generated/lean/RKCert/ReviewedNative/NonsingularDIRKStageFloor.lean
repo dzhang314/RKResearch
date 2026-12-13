@@ -172,6 +172,29 @@ theorem parityCensus_le_finrank (ho : HasOrder p A b) (ha : A.IsLowerTriangular)
     change q+1+parityCensus p a ≤ _
     omega
 
+/-- Attaining the census at a paid grade forces every earlier rank on
+the same parity to attain its census. -/
+theorem finrank_eq_of_tight_parity_end (ho : HasOrder p A b)
+    (ha : A.IsLowerTriangular) (hn : ∀ i, A i i ≠ 0) {j m : ℕ}
+    (paid : j+2*m+1 ≤ p)
+    (cap : finrank K (treeSpace A (j+2*m)) ≤ parityCensus p (j+2*m)) :
+    finrank K (treeSpace A j) = parityCensus p j := by
+  induction m with
+  | zero =>
+    exact le_antisymm cap (parityCensus_le_finrank ho ha hn j paid)
+  | succ m ih =>
+    let a := j+2*m
+    have idx : j+2*(m+1) = a+2 := by dsimp [a]; omega
+    change j+2*(m+1)+1 ≤ p at paid
+    change finrank K (treeSpace A (j+2*(m+1))) ≤ parityCensus p (j+2*(m+1)) at cap
+    rw [idx] at paid cap
+    let q := min (a+2) (p-1-(a+2))
+    have hq : q ≤ p-1-(a+2) := Nat.min_le_right _ _
+    have step := nonsingular_rank_step ho ha hn a q (Nat.min_le_left _ _) (by omega)
+    change finrank K (treeSpace A (a+2)) ≤ q+1+parityCensus p a at cap
+    exact ih (show a+1 ≤ p from by omega)
+      (show finrank K (treeSpace A a) ≤ parityCensus p a from by omega)
+
 /-- The larger of the two parity counts, valid at every positive order. -/
 def nonsingularStageFloor (p : ℕ) : ℕ :=
   max (parityCensus p (p-1)) (parityCensus p (p-2))

@@ -13,13 +13,10 @@ theorem cubic_rank_two_of_ten (h : HasOrder 8 A b) (width : s≤10)
     (low : A.IsLowerTriangular) (non : ∀ i,A i i≠0) :
     finrank K (zeroSpace A 3)=2 := by
   have split:=treeSpace_rank_eq_of_separation h (q:=3) (by decide) (coeff_separated h (by decide))
-  have first:=nonsingular_rank_step h low non 3 2 (by decide) (by decide)
-  have second:=nonsingular_rank_step h low non 5 0 (by decide) (by decide)
-  have head : 6≤finrank K (treeSpace A 3):=parityCensus_le_finrank h low non 3 (by decide)
   have last : finrank K (treeSpace A 7)≤s:=by
     simpa only [finrank_fin_fun] using (Submodule.finrank_le (treeSpace A 7))
-  change 3+finrank K (treeSpace A 3)≤finrank K (treeSpace A 5) at first
-  change 1+finrank K (treeSpace A 5)≤finrank K (treeSpace A 7) at second
+  have r : finrank K (treeSpace A 3) = 6 :=
+    finrank_eq_of_tight_parity_end h low non (j:=3) (m:=2) (by decide) (last.trans width)
   omega
 
 /-- Two literal coordinate values determine a column in a two-dimensional

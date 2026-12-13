@@ -100,6 +100,25 @@ theorem exact_volterra_packet (ho : RKResearch.HasOrder p A b)
   rw [← hdef]
   exact heq.symm
 
+/-- A paid parity endpoint at census gives every earlier exact packet
+of that parity. Its clock degree is the largest one affordable at that step. -/
+theorem exact_volterra_packet_of_tight_parity_end (ho : RKResearch.HasOrder p A b)
+    (ha : A.IsLowerTriangular) (hn : ∀ i, A i i ≠ 0) {j m : ℕ}
+    (paid : j+2+2*m+1 ≤ p)
+    (cap : finrank K (treeSpace A (j+2+2*m)) ≤ parityCensus p (j+2+2*m)) :
+    ExactVolterraPacket A j (min (j+2) (p-1-(j+2))) := by
+  have rhi := finrank_eq_of_tight_parity_end ho ha hn (j := j+2) (m := m) paid cap
+  have idx : j+2*(m+1) = j+2+2*m := by omega
+  have rlo := finrank_eq_of_tight_parity_end ho ha hn (j := j) (m := m+1)
+    (Eq.mpr (congrArg (fun n : ℕ => n+1 ≤ p) idx) paid)
+    (Eq.mpr (congrArg (fun n : ℕ => finrank K (treeSpace A n) ≤ parityCensus p n) idx) cap)
+  refine exact_volterra_packet ho ha hn (Nat.min_le_left _ _) ?_ ?_
+  · have hq := Nat.min_le_right (j+2) (p-1-(j+2))
+    omega
+  · exact rhi.trans <| (rfl : parityCensus p (j+2) =
+        min (j+2) (p-1-(j+2))+1+parityCensus p j).trans
+      (congrArg (fun n : ℕ => min (j+2) (p-1-(j+2))+1+n) rlo.symm)
+
 /-- Inside an exact packet, the invisible vectors have no clock
 component and lie in the operator image of the preceding space. -/
 theorem ExactVolterraPacket.invisible_image {j q : ℕ} {v : Fin s → K}
@@ -148,12 +167,8 @@ theorem volterra_invisible_of_tight_parity (ho : RKResearch.HasOrder p A b)
       let q := min (j+2) (p-1-(j+2))
       have hq : q ≤ j+2 := Nat.min_le_left _ _
       have hpay : q+j+3 ≤ p := by dsimp [q]; omega
-      have hc : parityCensus p (j+2) = q+1+parityCensus p j := rfl
-      have hl := parityCensus_le_finrank ho ha hn j (by omega)
-      have hs := nonsingular_rank_step ho ha hn j q hq hpay
-      have hprev : finrank K (treeSpace A j) = parityCensus p j := by omega
-      have hex : finrank K (treeSpace A (j+2)) = q+1+finrank K (treeSpace A j) := by omega
-      have pkt := exact_volterra_packet ho ha hn hq hpay hex
+      have hprev := finrank_eq_of_tight_parity_end ho ha hn (j := j) (m := 1) hbound hr.le
+      have pkt := exact_volterra_packet_of_tight_parity_end ho ha hn (j := j) (m := 0) hbound hr.le
       have hv' : v ∈ treeSpace A j :=
         eigenvector_mem_of_mem_map (volterra_injective ha hn) he
           (pkt.invisible_image ho hq hpay hv hobs)

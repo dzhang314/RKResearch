@@ -23,40 +23,19 @@ private theorem exact_eight_packets
     finrank K (treeSpace A 0) = 1 ∧ finrank K (treeSpace A 1) = 2 ∧
       ExactVolterraPacket A 0 2 ∧ ExactVolterraPacket A 1 3 ∧
       ExactVolterraPacket A 2 3 ∧ ExactVolterraPacket A 3 2 ∧ ExactVolterraPacket A 4 1 := by
-  have e0 := nonsingular_rank_step o lo nz 0 2 (by decide) (by decide)
-  have e1 := nonsingular_rank_step o lo nz 1 3 (by decide) (by decide)
-  have e2 := nonsingular_rank_step o lo nz 2 3 (by decide) (by decide)
-  have e3 := nonsingular_rank_step o lo nz 3 2 (by decide) (by decide)
-  have e4 := nonsingular_rank_step o lo nz 4 1 (by decide) (by decide)
-  have e5 := nonsingular_rank_step o lo nz 5 0 (by decide) (by decide)
-  change 3 + finrank K (treeSpace A 0) ≤ finrank K (treeSpace A 2) at e0
-  change 4 + finrank K (treeSpace A 1) ≤ finrank K (treeSpace A 3) at e1
-  change 4 + finrank K (treeSpace A 2) ≤ finrank K (treeSpace A 4) at e2
-  change 3 + finrank K (treeSpace A 3) ≤ finrank K (treeSpace A 5) at e3
-  change 2 + finrank K (treeSpace A 4) ≤ finrank K (treeSpace A 6) at e4
-  change 1 + finrank K (treeSpace A 5) ≤ finrank K (treeSpace A 7) at e5
-  have b0 : 1 ≤ finrank K (treeSpace A 0) := parityCensus_le_finrank o lo nz 0 (by decide)
-  have b1 : 2 ≤ finrank K (treeSpace A 1) := parityCensus_le_finrank o lo nz 1 (by decide)
-  have cap (j : ℕ) : finrank K (treeSpace A j) ≤ s := by
-    simpa only [Module.finrank_fin_fun] using Submodule.finrank_le (treeSpace A j)
-  have h6 := cap 6
-  have h7 := cap 7
-  exact ⟨by omega, by omega,
-    exact_volterra_packet o lo nz (by decide) (by decide) (by
-      change finrank K (treeSpace A 2) = 3 + finrank K (treeSpace A 0)
-      omega),
-    exact_volterra_packet o lo nz (by decide) (by decide) (by
-      change finrank K (treeSpace A 3) = 4 + finrank K (treeSpace A 1)
-      omega),
-    exact_volterra_packet o lo nz (by decide) (by decide) (by
-      change finrank K (treeSpace A 4) = 4 + finrank K (treeSpace A 2)
-      omega),
-    exact_volterra_packet o lo nz (by decide) (by decide) (by
-      change finrank K (treeSpace A 5) = 3 + finrank K (treeSpace A 3)
-      omega),
-    exact_volterra_packet o lo nz (by decide) (by decide) (by
-      change finrank K (treeSpace A 6) = 2 + finrank K (treeSpace A 4)
-      omega)⟩
+  have cap (j : ℕ) : finrank K (treeSpace A j) ≤ 10 := by
+    have h : finrank K (treeSpace A j) ≤ s := by
+      simpa only [Module.finrank_fin_fun] using Submodule.finrank_le (treeSpace A j)
+    exact h.trans w
+  have c6 : finrank K (treeSpace A 6) ≤ parityCensus 8 6 := cap 6
+  have c7 : finrank K (treeSpace A 7) ≤ parityCensus 8 7 := cap 7
+  exact ⟨finrank_eq_of_tight_parity_end o lo nz (j := 0) (m := 3) (by decide) c6,
+    finrank_eq_of_tight_parity_end o lo nz (j := 1) (m := 3) (by decide) c7,
+    exact_volterra_packet_of_tight_parity_end o lo nz (j := 0) (m := 2) (by decide) c6,
+    exact_volterra_packet_of_tight_parity_end o lo nz (j := 1) (m := 2) (by decide) c7,
+    exact_volterra_packet_of_tight_parity_end o lo nz (j := 2) (m := 1) (by decide) c6,
+    exact_volterra_packet_of_tight_parity_end o lo nz (j := 3) (m := 1) (by decide) c7,
+    exact_volterra_packet_of_tight_parity_end o lo nz (j := 4) (m := 0) (by decide) c6⟩
 
 /-- A nowhere-zero quadratic defect gives the same image as the
 invertible Volterra map in every tight packet. -/

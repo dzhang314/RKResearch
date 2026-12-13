@@ -1,0 +1,47 @@
+{
+  "status": "passed",
+  "commit_base": "b03392cc15c97ecf2f7fb56457e88e8e8c9c990a",
+  "scope": "22-module local closure; historical certificates unchanged",
+  "changed_source_sha256": {
+    "RKCert.ReviewedNative.NonsingularDIRKStageFloor": "e7341ab6fa23be7a6a27a14c1f71c4461f9460b4703d2a298edd447b5b7f757f",
+    "RKCert.ReviewedNative.NonsingularDefectDescent": "9a008d6f8dfc4e2dff545278f9b8d6c0c90a42afad904a384ada69099d0fea83",
+    "RKCert.ReviewedNative.SDIRKSixFlags": "61d0613e4c50ece128f21c2d3bc9f5e51b58b48e146f647aa202d506de7653fd",
+    "RKCert.ReviewedNative.NonsingularEightCubicDefectRank": "d17d913babe226216d06e1a1bca4fade2d0c6d48642f5f3d9ee5924bd822863c",
+    "RKCert.ReviewedNative.NonsingularEightQuarticDefectRank": "bfc7d09e6ff109d8c0bd987a993c6e0d274b2c9dd1e9f12dc5afac196bd6464c",
+    "RKCert.ReviewedNative.SDIRK8QuarticLegendrePure": "c528bbaa60ddef47d8b47bc87a6dfc1f0873674c0a147d4d6de0c436d43265ad",
+    "RKCert.ReviewedNative.SDIRK8LegendreDistinctPairs": "509cd703b717d360269163d863fc257c7e6e02361466b3b40e4702a9cad12744"
+  },
+  "lean_source_net_lines": -2,
+  "unchanged_legacy_signatures_per_version": 11,
+  "unchanged_legacy_axiom_reports_per_version": 12,
+  "guard_scope": "Field only for new parity lemmas; CharZero retained for existing Legendre results",
+  "total_native_kernel_replays": 22,
+  "runs": {
+    "4.34.1": {
+      "compiler": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+      "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+      "mathlib_lock_sha256": "b69ea7b09aa5454c4a1f90e44cf90b10d257f184f9691d7dd697f9fda01443bf",
+      "fresh_old_modules": 10,
+      "fresh_new_modules": 10,
+      "legacy_audit_source_sha256": "96da10e4694034c337a5edc03a8ea175b1f2cfce53f8a8d3d02fd8426c8ce81e",
+      "printed_signatures_and_actual_Legendre_result_identical_sha256": "568e1d0014e228fa5c32c528257c683a307a7c5196f47a417444be06fa8582de",
+      "guard_audit_source_sha256": "25ac0c5fc5ccd7253f12336bd2eaad39f1b3226f838feb4432d0a6a440d6ce3c",
+      "guard_output_sha256": "b9921b302253dc893208c3fe4b183acac074f8a9b3f9577213a433f786d9ee97",
+      "warnings_as_errors": true,
+      "focused_receipt_sha256": "a69b7d73daa550738fb6f2c7e052f36b21b2c3b9827404e4082f54fd2bb49357"
+    },
+    "4.36.0": {
+      "compiler": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+      "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "mathlib_lock_sha256": "71658e0b20ce36f4211f427f43dccee32d05a6583fbb5db3714ba46e25e5be43",
+      "fresh_old_modules": 10,
+      "fresh_new_modules": 10,
+      "legacy_audit_source_sha256": "96da10e4694034c337a5edc03a8ea175b1f2cfce53f8a8d3d02fd8426c8ce81e",
+      "printed_signatures_and_actual_Legendre_result_identical_sha256": "568e1d0014e228fa5c32c528257c683a307a7c5196f47a417444be06fa8582de",
+      "guard_audit_source_sha256": "25ac0c5fc5ccd7253f12336bd2eaad39f1b3226f838feb4432d0a6a440d6ce3c",
+      "guard_output_sha256": "b9921b302253dc893208c3fe4b183acac074f8a9b3f9577213a433f786d9ee97",
+      "warnings_as_errors": true,
+      "focused_receipt_sha256": "ca04ff81fdc85bf5cd65f01336604ceb274e5435a1351ed537eef558580b7991"
+    }
+  }
+}

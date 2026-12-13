@@ -1,0 +1,15 @@
+# Held exact remainders for the four degree-two projection gates
+
+**Held, not executed.** Use only the already verified prime-61 input \((t,r)=(60,33)\), the [fixed trace receipt](../erk12-nineteen-aligned-five-seven-two-escape-core-coupled-nonzero-ordinary-radial-genuine-cubic-silent-distinct-distinct-nonzero-affine-literal-thirteen-quadratic-reverse-trace-fixed-61-selector/receipt.txt) and the [unified three-minor projector](../erk12-nineteen-aligned-five-seven-two-escape-core-coupled-nonzero-ordinary-radial-genuine-cubic-silent-distinct-distinct-nonzero-affine-trace-quadratic-pair-projector/README.md). This check is to identify which individual determinant norm supplies the simplest nonidentity witness in the written proof. It is not a new field search, a regular-family exclusion, or a change to the real ERK12 interval **19–20**.
+
+Authenticate the fixture run, its forward source and the projector. Reuse the fixture driver **only through its exact rank-four forward match with the archived solution**; the single attached source boundary comes before it forms the reduced grade-eight pair, tail quartic, or reverse trace. All inherited scalar, old-row, degree, pair and rank guards still apply. No prior reverse veto or alternative input can run. Use the sole already authenticated quadratic \(55+43\rho+31\rho^2\) from its receipt.
+
+Form just the five coefficients of the divided product \(-Z_0(P(X)-P(\xi))/(X-\xi)\) in the trace algebra, by the explicit polynomial difference and the actual \(X^jZ_0\bmod P\) values. Verify its multiplication-back identity there and the unit \(P(\xi)\). Pick the first proved rank-four row pivot of the original five-by-four coefficient block; take its exact inverse over \(\mathbb F_{61}\) to get \(n_0,\ldots,n_3\), and read the remaining consistency row. The three pair minors have their original ordered rows \(023,123,012\). Independently verify their literal \(n_0=0\) identities with \(n_1,S_h\) formal: \(n_1 S_h^2,-S_h^3,n_1^3\). On the fixed \(w=0\) line these become \(0,0,n_1^3\). The formal specialization is not assumed to occur at an actual root.
+
+Report each remainder in the basis \((1,\rho)\) and each exact multiplication determinant, agreeing with \(a^2-25ab+49b^2\) for a remainder \(a+b\rho\). Report the first nonzero in the order match, \(D_{023}\), \(D_{123}\), \(D_{012}\). A nonzero match norm would pay the cheapest degree-four match/degree-two trace projection globally on the *written pivot locus*; otherwise prioritize the first nonzero of the three original pair norms. It is too early to claim any fixed family of characteristic-zero roots has been excluded or to reconstruct a large resultant. No use is made of the zero-affine prime-47 scale support.
+
+The inherited driver applies its 14-second CPU soft / 16-second hard and 768 MiB address-space caps. Use an external 20-second wall cap. Only one invocation is requested after review; missing guards remain OPEN.
+
+    sha256sum --strict -c SHA256SUMS
+    sha256sum --strict -c JOIN_INPUTS.sha256
+    timeout -k 2s 20s python -B replay.py

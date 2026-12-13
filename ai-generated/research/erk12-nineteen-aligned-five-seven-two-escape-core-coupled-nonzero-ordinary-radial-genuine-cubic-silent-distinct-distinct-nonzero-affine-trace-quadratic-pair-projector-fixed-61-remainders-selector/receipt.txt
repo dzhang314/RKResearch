@@ -1,0 +1,5 @@
+fixed e [49, 25, 1] pivot rows (0, 1, 2, 3) n0 [41, 8]
+formal n0=0 ('n1*S_h^2', '-S_h^3', 'n1^3') fixed w=0 ('0', '0', 'n1^3')
+remainders {'match': [41, 48], 'D023': [22, 52], 'D123': [33, 54], 'D012': [3, 3]}
+norms {'match': 46, 'D023': 9, 'D123': 54, 'D012': 42}
+first nonzero match

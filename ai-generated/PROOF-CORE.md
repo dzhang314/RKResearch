@@ -95,4 +95,6 @@ The [same linear word span for ERK](research/DIRK-LINEAR-WORD-BOUND.md#strict-tr
 
 For [strict SDIRK at order nine](research/DIRK-LINEAR-WORD-BOUND.md#invertible-diagonals-give-the-sharp-order-nine-sdirk-bound), the same linear tests force the sharp 13-stage lower bound. The shared commutator is now invertible, so its image carries the entire preceding word span into the next defect space.
 
+The [six-stage strict SDIRK example](research/sdirk6-linear-order-witness/README.md) identifies a limit of the linear-test framework: it suffices for linear order six, whereas ordinary order six requires seven stages. The missing order-five equation is genuinely nonlinear.
+
 The [limit of the matrix window argument](research/RK-DISPLACEMENT-WINDOW-LIMITS.md) is sharp for cut ranks and the displacement rank alone, even with cyclic nilpotence. The sharp example fails the primitive residual budget. In a genuine band the two residuals already constrain the number of nonzero retained diagonals; a better general stage bound would need to use that shared structure rather than nilpotence alone.

@@ -261,6 +261,12 @@ the passage to a residue field. The
 [Lean lower-bound proof](../lean/RKCert/ReviewedNative/NonsingularDIRKStageFloor.lean)
 uses full order; no new upper construction is needed.
 
+Linear tests do not always recover the full-order minimum. At
+order six, an [exact strict SDIRK tableau](sdirk6-linear-order-witness/README.md)
+achieves linear order six in six stages but fails the nonlinear
+order-five condition. The linear-test minimum is six; the full
+rooted-order minimum is seven.
+
 ## Which ODEs detect the conditions?
 
 For nonnegative integers $a_0,\ldots,a_k$, use the chain

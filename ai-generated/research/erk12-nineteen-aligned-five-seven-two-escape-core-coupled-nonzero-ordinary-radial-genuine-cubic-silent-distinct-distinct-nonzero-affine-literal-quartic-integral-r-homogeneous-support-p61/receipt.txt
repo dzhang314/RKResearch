@@ -1,0 +1,15 @@
+p61 tbar=7 exact first projection degree/leader 300 54
+norm2 degree 300 raw joint 292 reciprocal-chart joint 56 separated factors ['003517141d01', '003517141d01', '003517141d01', '003517141d01', '003517141d01', '003517141d01', '003517141d01', '003517141d01', '003517141d01', '00241c2401', '00241c2401', '00241c2401', '00241c2401', '00381f01', '00381f01', '00381f01', '00381f01', '00381f01', '00381f01', '00381f01', '00381f01', '00381f01', '00381f01', '00381f01', '00381f01', '00381f01', '00381f01', '00381f01', '00381f01', '00381f01', '00381f01', '00381f01', '00381f01', '00381f01', '00381f01', '00381f01', '00381f01', '00381f01', '00381f01', '00381f01', '00381f01', '00381f01', '00381f01', '00381f01', '00381f01', '003b01', '003b01', '003b01', '003b01', '003b01', '003b01', '003b01', '003b01', '003b01', '003b01', '003b01', '003b01', '003b01', '003b01', '003b01', '003b01', '003b01', '003b01', '003b01', '003b01', '003b01', '003b01', '003b01', '003b01', '003b01', '003b01', '003b01', '003b01', '003b01', '003b01', '003b01', '003b01', '0001', '0001', '0001', '0001', '0001', '0001', '0001', '0001', '0001', '0001', '0001', '0001', '0001', '0001', '0001']
+OPEN initial denominator residues 0 2 7 56
+OPEN factor 1 2 1501 drops old-square,all-square-0,all-square-1
+OPEN factor 1 2 1e01 drops E,old-square,all-square-1
+OPEN factor 1 1 2601 drops -
+OPEN factor 1 1 3c01 drops -
+OPEN factor 2 4 080101 drops old-square,all-square-0,all-square-1
+OPEN factor 2 2 083b01 drops old-square,all-square-0,all-square-1
+OPEN factor 2 2 332e01 drops E,old-square,all-square-1
+OPEN factor 7 1 16240a251b0f1a01 drops -
+OPEN factor 10 1 16060f301b323a0a2d3801 drops -
+OPEN factor 17 1 0e1f063b240c13053b10382233142c242101 drops -
+R28 forward degrees -1 -1 -1 d,E,old-pivot 49 35 0 finite - infinity 1
+R28 status OPEN

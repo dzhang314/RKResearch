@@ -1,0 +1,4 @@
+fixed quadratic t=(38,7,1) mod47; canonical F degree 36; exact Frobenius conjugacy and five-entry recombination checked
+pinned exclusion divisor degree 13, squarefree factors 1,1,2,2,3,4; original and conjugate multiply-back passed; 26 geometric residues already covered
+residual ledger: gcd degree 0 radical degree 0 old factors removed degree 0 remaining degree 0 geometric counts by rank across both t conjugates []
+EMPTY residual support on both paid quadratic scale fibres

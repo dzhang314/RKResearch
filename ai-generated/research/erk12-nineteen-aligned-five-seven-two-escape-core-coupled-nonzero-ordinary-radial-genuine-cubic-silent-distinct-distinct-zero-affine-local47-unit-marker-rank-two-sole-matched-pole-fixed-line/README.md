@@ -1,0 +1,47 @@
+# The unit-marker sole matched pole gives one fixed rational line
+
+**Proposition.** In the shared paid real regular width-nineteen zero-affine \(F\) chart at \(47\), retain off-filled unit primitive fixed marker and nonzero canonical residue rank two. If **only the actual reflected \(15/16\) matched double is a pole**, the exact common matrix uses the fixed multiplier line with five reads \((2,2,20,22,1)\) over \(\mathbb F_{47}\). This is a necessary fixed line, not an exclusion or a claim about the opposite sole-pole chart. It permits the same small [scale-envelope and same-pair archive tests](../erk12-nineteen-aligned-five-seven-two-escape-core-coupled-nonzero-ordinary-radial-genuine-cubic-silent-distinct-distinct-zero-affine-local47-canonical-scale-envelope-and-rank-zero-from-receipts/README.md) without reconstructing \(F\), \(M\), or a true old square. No arithmetic is executed in this proof. Unrestricted real ERK12 remains **19–20**.
+
+## 1. Actual reflected orientation and the drop of the kernel degree
+
+The actual chart retains the original real regular old coefficient reconstruction, exact lower coprimality and whole-middle identity, integral \(r\) in the paid affine scope, unit \(t\), and unit filled denominator. Work with \(Z=tX=c\), the original **physical forward time**, and fixed monic \(D=D_5/132\). Thus reflected zero corresponds to \(Z=1\), not the old normalized clock \(X=1\) unless that happens independently.
+
+Write \(\rho=1-c_{15}=1-c_{16}\) for the actual matched reflected time and \(y=1-c_{13}\) for the other actual new double. The [original oriented pole classification](../erk12-nineteen-aligned-five-seven-two-escape-core-coupled-nonzero-ordinary-radial-genuine-cubic-silent-distinct-distinct-zero-affine-local47-unit-marker-zero-and-pole-double-boundaries/README.md#1-ingress-and-pole-orientations) uses
+\[
+ D_5(y)=D_5(\rho)\,W(y/\rho),\qquad W(s)=6s^5-15s^4+10s^3 .
+\]
+Here \(v(\rho)<0,\ v(y)\ge0\). The unit-marker hypothesis pays the unit value of \(D_5(y)\) at this integral clock; at \(\rho\) its valuation is \(5v(\rho)\), since its leading coefficient is a unit. Since \(v(y/\rho)>0\), the valuation of \(W(y/\rho)\) is \(3[v(y)-v(\rho)]\). Thus \(0=2v(\rho)+3v(y)\) and \(v(y)>0\). No pole clock has been evaluated as an affine residue.
+
+The genuine inverse cubic has the **actual** filled factor \(Z-2t\). Divide it exactly by this true monic factor before reducing to the two actual double factors. Those two forward clock labels are \(Z_\rho=1-\rho\), \(Z_y=1-y\); the first is a pole and the second reduces to \(1\). A primitive integral representative of the true degree-two quotient line is
+\[
+                    q=(1-Z/Z_\rho)(Z-Z_y).
+\]
+It differs from the original quotient by a nonzero actual scalar. Its reduction is exactly \(Z-1\), not a constant and not a polynomial obtained by keeping the reduced top degree two. The leading degree loss is the genuine pole factor reducing to \(1\). A residue collision of the finite double with \(2\bar t\) would not change this calculation: only the actual earlier filled factor was divided out.
+
+## 2. The canonical common nonzero multiplier is the inverse line
+
+Let \(L_R=(Z-2t)R/T_0\bmod D\) be the original multiplier using the primitive unit-marker remainder. The unit of the filled scalar and of \(T_0\), and the off-filled unit-marker condition, imply that its reduction is a unit of the fixed quotient. The canonical common multiplier differs by one actual scalar; since the canonical common five coefficient reads are integral and the primitive \(L_R\) has a unit coefficient, that scalar is integral. Its residue is nonzero, since the canonical matrix is nonzero after reduction and all columns use the same scalar. These are the original coefficient identities in the [unit-marker common-matrix transfer](../erk12-nineteen-aligned-five-seven-two-escape-core-coupled-nonzero-ordinary-radial-genuine-cubic-silent-distinct-distinct-zero-affine-local47-unit-marker-finite-distinct-symmetric-reverse-gate/README.md#3-couple-to-the-original-common-integer-marker-matrix-without-an-evaluated-pivot), which in this use require neither finite-distinct new double residues nor an evaluated old Cramer unit.
+
+The exact marker identity makes the original \(M\) annihilate the actual two-double quotient coefficients in \(1,Z,Z^2\). After the primitive scaling and reduction it yields \(\bar M(-1,1,0)^{\mathsf T}=0\); in rank two this is its whole kernel line. Equivalently the canonical multiplier \(\bar L\) satisfies \((Z-1)\bar L=\text{a constant}\) modulo \(\bar D\), and this constant is nonzero because both factors are units in the quotient. Thus the only possible line is that of
+\[
+          \ell=\frac{\bar D(Z)-\bar D(1)}{Z-1}
+              =Z^4+22 Z^3+20 Z^2+2Z+5.
+\]
+The division is exact in \(\mathbb F_{47}[Z]\); its product with \(Z-1\) modulo \(\bar D\) is \(-26\), because \(\bar D(1)=26\). The first read is \(A=[Z](Z\ell\bmod \bar D)=5-3=2\). This gives \((A,B_1,B_2,B_3,B_4)=(2,2,20,22,1)\). At an actual point the three original common triple equations must vanish for this fixed line, irrespective of any evaluated \(\Delta_i\). The equation set is rational over \(\mathbb F_{47}\); it may be checked by the existing engine over its fixed coefficient extension without dropping any geometric factor.
+
+## 3. What other clock leaves already have
+
+| Actual double-clock leaf in the same unit chart | Exact existing status |
+|---|---|
+| Both true reflected clocks poles | Already excluded for nonzero canonical matrix by the [clean both-poles geometric support receipt](../erk12-nineteen-aligned-five-seven-two-escape-core-coupled-nonzero-ordinary-radial-genuine-cubic-silent-distinct-distinct-zero-affine-local47-both-poles-nonzero-amplitude-support-selector/receipt.txt). The [separate rank-zero unit-marker proof](../erk12-nineteen-aligned-five-seven-two-escape-core-coupled-nonzero-ordinary-radial-genuine-cubic-silent-distinct-distinct-zero-affine-local47-unit-marker-rank-zero-pivot-guard-removed/README.md) is not needed for the present rank-two cut. |
+| Only the match \(\rho\) is a pole | One rational inverse line proved here. No prior whole-leaf physical exclusion is claimed. |
+| Only the other \(y\) is a pole | The [pole classification](../erk12-nineteen-aligned-five-seven-two-escape-core-coupled-nonzero-ordinary-radial-genuine-cubic-silent-distinct-distinct-zero-affine-local47-unit-marker-zero-and-pole-double-boundaries/README.md) requires integral unit \(\rho\) and \(\bar D_5(\bar\rho)=22\bar\rho^5\). This is a separate finite root family and is not tested by \(q=Z-1\). |
+| Both finite, exactly one reflected residue zero | Impossible already from the original cleared equation, as in the boundary proof. |
+| Both finite, both reflected residues zero | The kernel is \((Z-1)^2\), a different fixed line. The depth law has three ratio cases; the [simple-square coalescence theorem](../erk12-nineteen-aligned-five-seven-two-escape-core-coupled-nonzero-ordinary-radial-genuine-cubic-silent-distinct-distinct-zero-affine-local47-unit-marker-zero-coalescence-simple-square-singleton/README.md) in the ratio-one case forces a zero singleton under additional integrality and simplicity, not an unconditional exclusion or paid quartic nonvanishing. |
+| Both finite, same nonzero reflected residue | The [confluence proof](../erk12-nineteen-aligned-five-seven-two-escape-core-coupled-nonzero-ordinary-radial-genuine-cubic-silent-distinct-distinct-zero-affine-local47-unit-marker-coalescent-nonzero-double-confluence/README.md) forces one of four critical roots of \(D_5\), and gives deeper necessary depth equations. No whole-leaf exclusion follows there. |
+| Both finite, distinct nonzero reflected residues | There is a [necessary symmetric reverse norm](../erk12-nineteen-aligned-five-seven-two-escape-core-coupled-nonzero-ordinary-radial-genuine-cubic-silent-distinct-distinct-zero-affine-local47-unit-marker-finite-distinct-symmetric-reverse-gate/README.md) and conditional [ordinary double/singleton square tests](../erk12-nineteen-aligned-five-seven-two-escape-core-coupled-nonzero-ordinary-radial-genuine-cubic-silent-distinct-distinct-zero-affine-local47-unit-marker-rank-two-double-square-ratio-gate/README.md), [singleton-quartic recovery](../erk12-nineteen-aligned-five-seven-two-escape-core-coupled-nonzero-ordinary-radial-genuine-cubic-silent-distinct-distinct-zero-affine-local47-unit-marker-rank-two-six-singleton-quartic-recovery/README.md); the named [positive-depth (q)-pole four-marker tail](../erk12-nineteen-aligned-five-seven-two-escape-core-coupled-nonzero-ordinary-radial-genuine-cubic-silent-distinct-distinct-zero-affine-local47-unit-marker-positive-depth-q-pole-tail-two-exceptions-complete/README.md) and [dominant (qm)-pole tail](../erk12-nineteen-aligned-five-seven-two-escape-core-coupled-nonzero-ordinary-radial-genuine-cubic-silent-distinct-distinct-zero-affine-local47-unit-marker-positive-depth-dominant-qm-tail-complete/README.md) are scoped exits with extra hypotheses, not all finite distinct points. |
+
+Thus the sole matched pole is the smallest fixed rational unit-marker nonzero-rank leaf that can now be tested with the saved scale and rank-zero fibre records only. The proof transfers no apparent value of \(r\) or double clocks to a different physical chart.
+
+    sha256sum -c SHA256SUMS
+    sha256sum -c JOIN_INPUTS.sha256

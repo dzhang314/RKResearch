@@ -1,4 +1,4 @@
-# Time-dependent linear equations already force the 874-stage DIRK bound
+# Stage lower bounds from time-dependent linear equations
 
 The [zero-stage bound](DIRK-ZERO-STAGE-ANCHOR.md) needs only the order
 conditions for the bushy, tall, palm, and caterpillar trees. In
@@ -11,11 +11,11 @@ uses a nonlinear order condition.
 More generally, let $p\ge28$, and suppose that the tableau satisfies
 the denominator-cleared conditions through order $p$ for those four
 classes. Over any nonzero commutative unital ring,
-\[
+$$
  s\ge W_0(p)+14,\qquad
  W_0(p)\coloneqq\sum_{\substack{k\ge1\\8k^2-2\le p}}(p+4-8k^2).
  \tag{1}
-\]
+$$
 This is a written strengthening of the hypotheses. The
 [existing Lean theorem](../lean/RKCert/ReviewedNative/DIRKAnchoredWindowStageBound.lean)
 certifies the inequality under full rooted order.
@@ -65,30 +65,30 @@ $\dim D_H\ge\dim D_2+W_0(p)-12$. Degree-14 polynomials supply
 another 15 independent columns modulo $D_H$, within $V_H$.
 
 **Backward count.** For $k\ge0$, use the column vectors
-\[
+$$
  \mathbf r_k\coloneqq(k+1)A^{\mathsf T}(I-C)^k\mathbf b
                        -(I-C)^{k+1}\mathbf b.
  \tag{2}
-\]
+$$
 A paired word of grade at most $j$ satisfies
-\[
+$$
  \mathbf r_k^{\mathsf T}\!\mathbf v
  = (k+1)\int_0^1(1-x)^k Jf(x)\,dx
    -\int_0^1(1-x)^{k+1} f(x)\,dx
  =0\qquad (j+k+2\le p).
  \tag{3}
-\]
+$$
 The last equality is formal integration by parts; $Jf(0)=0$
 and the factor $(1-x)^{k+1}$ vanishes at 1. Define the increasing
 sequence of subspaces by
-\[
+$$
  \begin{aligned}
  R_0&\coloneqq\operatorname{span}\{\mathbf r_0\},\\
  R_{n+1}&\coloneqq R_n+A^{\mathsf T}R_n+(I-C)R_n
              +\operatorname{span}\{\mathbf r_0,\ldots,\mathbf r_{n+1}\}.
  \end{aligned}
  \tag{4}
-\]
+$$
 Since $A$ and $I-C$ send $V_j$ into $V_{j+1}$, $3$ gives
 $R_n\subseteq V_j^\perp$ whenever $j+n+2\le p$.
 
@@ -100,10 +100,10 @@ $(I-C)\mathbf b$ in $R_n$. But the first two bush conditions
 give $\mathbf b^{\mathsf T}\!(I-C)\mathbf1=1/2$, so this is impossible
 whenever $n+2\le p$. Hence $R_{12}$ has dimension at least
 $11+\dim R_1$ and annihilates $V_H$. Adding the two counts gives
-\[
+$$
  s\ge W_0(p)+14+\dim D_2+\dim R_1
  \tag{5}
-\]
+$$
 for a tableau with a zero row.
 
 **Remove the zero-row assumption.** The vector
@@ -134,12 +134,12 @@ $s\ge p+\lfloor(p-1)/2\rfloor-3$ for every $p\ge5$. At order
 also attains the minimum on the linear tests.
 
 For this proof, work over the same residue field and take
-\[
+$$
  q\coloneqq\left\lfloor\frac{p-1}{2}\right\rfloor,\qquad
  n\coloneqq p-q-2,\qquad
  \mathbf c\coloneqq A\mathbf1 .
  \tag{6}
-\]
+$$
 The same moment separation, now with the ordinary Hilbert matrix
 and no zero row assumption, splits $V_q$ into $D_q$ and the
 $q+1$ clock polynomial directions. The moments are paid by
@@ -173,16 +173,93 @@ $\int_0^1x^{i+1}g(x)\,dx=b_t$ for $0\le i\le q$, by
 $c_t=1$ and $2q+1\le p$. Subtract the moment at $i+1$ from
 the moment at zero, and divide by $i+1$. For $0\le i<q$
 this gives
-\[
+$$
  \sum_{\ell=0}^{q-1}\frac{g_\ell/(\ell+2)}{i+\ell+3}=0,
  \tag{7}
-\]
+$$
 where $g_\ell$ are the coefficients of $g$.
 This is the [shifted constant-moment argument](../lean/RKCert/ReviewedNative/EndpointCauchy.lean)
 used in the full-order proof. The matrix is invertible with the
 same moment budget, so $g=0$, contradicting the nonzero $b_t$.
 Adding $\mathbf e_t$ supplies the missing direction and
 gives $s\ge2q+n-1=p+q-3$.
+
+## Strict triangularity gives the ERK bound
+
+The same word conditions imply $s\ge\lceil3p/2\rceil-2$ for
+an explicit tableau when $p\ge5$, over any nonzero commutative
+unital ring. The [five-stage argument](../lower-bounds/erk-weighted-five-stage-barrier.md#linear-test-problems-suffice)
+is a more elementary way to get $p+1$ under the same assumptions.
+
+As above, work over a residue field. Strict triangularity gives
+a zero first row, so for $q\coloneqq\lfloor p/2\rfloor$, the
+anchored separation gives $q+1$ clock directions in $V_q$
+modulo $D_q$. Unlike the DIRK proof, a forward plateau
+$D_j=D_{j+1}$ at $1\le j<q$ needs only the quadratic
+defect in $D_{j+1}$ to force $\mathbf c\in D_j$:
+the [one-seed matrix lemma](../lean/RKCert/ReviewedNative/CausalStage.lean)
+uses strict triangularity. Thus $\dim D_q\ge q-1$.
+
+For the reverse count, let $S_0\coloneqq\operatorname{span}\{\mathbf r_0\}$
+and set
+$$
+ S_{n+1}\coloneqq S_n+A^{\mathsf T}S_n+(I-C)S_n
+                   +\operatorname{span}\{\mathbf r_1\}.
+ \tag{8}
+$$
+The integration-by-parts budget in (3) shows that $S_n$
+annihilates $V_j$ when $j+n+2\le p$. A plateau now traps
+$\mathbf r_1$ even from level zero. Applying the same one-seed
+lemma in reverse stage order forces $(I-C)\mathbf b$ into
+$S_n$, impossible on $\mathbf1$. Consequently
+$\dim S_n\ge n+\dim S_0$ for $n\le p-2$.
+
+Take $n\coloneqq p-q-2$, so the forward and reverse counts add:
+$s\ge2q+n+\dim S_0$. At even order this is $3q-2$, plus
+any initial reverse rank. At odd order we need $3q$, so if
+$S_0=0$ we need one more direction. The last nonzero weight
+again has $c_t=1$, this time immediately from
+$\mathbf r_0=0$ and strict triangularity. The reverse
+subspace vanishes at and after $t$; the same shifted
+constant-moment calculation (7) shows that
+$\mathbf e_t\notin V_q$, paying for the final direction.
+
+This uses the same rank argument as the
+[full-order Lean theorem](../lean/RKCert/ReviewedNative/ERKUniform.lean),
+without assuming the nonlinear order conditions.
+
+## Invertible diagonals give the sharp order-nine SDIRK bound
+
+A lower triangular tableau with every diagonal entry nonzero
+over a field needs at least 13 stages from the order-nine word
+conditions alone. In particular, the
+[existing real 13-stage strict SDIRK tableau](../lean/RKCert/ReviewedNative/SDIRKNineSharp.lean)
+attains the minimum even when only these linear tests are imposed.
+
+The lower bound uses the same pairing, but now a single
+matrix supplies the independent directions. Set
+$$
+ K\coloneqq CA-AC-A^2 .
+ \tag{9}
+$$
+It is lower triangular with diagonal entries $-a_{ii}^2$, so
+it is invertible. In the scalar model, $xJf-J(xf)-J^2f=0$
+by formal integration by parts. Thus $KV_j$ consists of
+defects in $D_{j+2}$ and is annihilated by
+$\mathbf b^{\mathsf T}\!C^i$ when $i+j+3\le9$.
+
+For $d\le j+2$ and $d+j+3\le9$, the same $d+1$ probes
+for $0\le i\le d$ separate the clock columns
+$\mathbf1,C\mathbf1,\ldots,C^d\mathbf1$ from $KV_j$:
+the matrix is the invertible Hilbert matrix with entries
+$1/(i+\ell+1)$. Thus $\dim V_{j+2}\ge\dim V_j+d+1$.
+Starting with $\dim V_0=1$, use $d=2,4,2,0$ at
+$j=0,2,4,6$, respectively. The total is $1+3+5+3+1=13$.
+Over a nonzero commutative unital ring this argument requires
+a unit in each diagonal position, so nonzero diagonals survive
+the passage to a residue field. The
+[Lean lower-bound proof](../lean/RKCert/ReviewedNative/NonsingularDIRKStageFloor.lean)
+uses full order; no new upper construction is needed.
 
 ## Which ODEs detect the conditions?
 

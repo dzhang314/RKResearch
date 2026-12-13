@@ -90,3 +90,29 @@ At \(p=5\) the weight in \(\ell_k\) is constant and the matrices and
 residuals are exactly those of the usual five-stage proof. The
 unit argument is what permits the same calculation over rings with
 zero divisors. This note does not add a Lean certificate.
+
+## Linear test problems suffice
+
+For \(p\ge5\), the \(p+1\) stage lower bound needs only the order
+conditions for words in \(A,C\) applied to \(\mathbf1\). These are
+the conditions detected by the same
+[time-dependent linear systems](../research/DIRK-LINEAR-WORD-BOUND.md#which-odes-detect-the-conditions)
+as in the DIRK lower bounds. No nonlinear tree condition is needed,
+including over a nonzero commutative unital ring.
+
+In the [direct proof](../research/erk-stage-barriers-and-accuracy-writeup/rk-stage-barriers-and-accuracy.tex#L261-L336),
+the tall condition forces \(s\ge p\). To exclude equality, the
+functional \(L(\mathbf v)=\mathbf b^{\mathsf T}\!A^{p-5}\mathbf v\)
+uses only the first five coordinates. After identifying \(A\mathbf1\)
+with \(C\mathbf1\), the eight words of length at most three cost at most
+order \(p-1\). The remaining
+moment pairings and annihilations use the four order-\(p\) weights
+of \(A^4\mathbf1,A^2C^2\mathbf1,ACA^2\mathbf1,AC^3\mathbf1\)
+under \(L\). The final identity shows that the two further order-\(p\)
+weights \(L(C^4\mathbf1)\) and \(L(C^2A^2\mathbf1)\) cannot both
+equal their exact values \(24/p!\) and \(12/p!\).
+
+The weighted moment identities themselves need no triangularity.
+Explicitness and \(s=p\) supply the restriction to five coordinates
+and the unit subdiagonal product from the tall condition. At
+\(p=5\) the two held-back values are \(1/5\) and \(1/10\).

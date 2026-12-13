@@ -89,4 +89,8 @@ The [zero-stage argument](research/DIRK-ZERO-STAGE-ANCHOR.md) raises the order-2
 
 The [linear word proof](research/DIRK-LINEAR-WORD-BOUND.md) gets that same bound from time-dependent linear systems alone. The forward count uses words in the stage matrix and diagonal clock matrix; integration by parts gives the reverse annihilator directly on that same word span. The same pairing recovers the exact real order-11 minimum using only those linear tests for the lower bound. These are written results; the native lower-bound theorems still assume full rooted order.
 
+The [same linear word span for ERK](research/DIRK-LINEAR-WORD-BOUND.md#strict-triangularity-gives-the-erk-bound) recovers the uniform explicit stage floor. Strict triangularity reduces the forward and reverse rank arguments from two seed defects to one. The [weighted five-stage proof](lower-bounds/erk-weighted-five-stage-barrier.md#linear-test-problems-suffice) gets the simpler \(p+1\) floor directly from those same tests.
+
+For [strict SDIRK at order nine](research/DIRK-LINEAR-WORD-BOUND.md#invertible-diagonals-give-the-sharp-order-nine-sdirk-bound), the same linear tests force the sharp 13-stage lower bound. The shared commutator is now invertible, so its image carries the entire preceding word span into the next defect space.
+
 The [limit of the matrix window argument](research/RK-DISPLACEMENT-WINDOW-LIMITS.md) is sharp for cut ranks and the displacement rank alone, even with cyclic nilpotence. The sharp example fails the primitive residual budget. In a genuine band the two residuals already constrain the number of nonzero retained diagonals; a better general stage bound would need to use that shared structure rather than nilpotence alone.

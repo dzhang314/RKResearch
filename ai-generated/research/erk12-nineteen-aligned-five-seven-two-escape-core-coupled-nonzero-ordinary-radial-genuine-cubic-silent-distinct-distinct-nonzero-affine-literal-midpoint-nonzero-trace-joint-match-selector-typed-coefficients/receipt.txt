@@ -1,0 +1,7 @@
+factor [31, 28, 1] trace reduced degree 2 projective branch ranks {'finite': [12, 12, 1]} EMPTY
+factor [57, 20, 1] trace reduced degree 2 projective branch ranks {'finite': [12, 12, 1]} EMPTY
+factor [49, 42, 37, 56, 3, 35, 20, 35, 7, 1] trace reduced degree 2 projective branch ranks {'finite': [12, 12, 1]} EMPTY
+factor [11, 6, 55, 0, 15, 38, 53, 13, 25, 1, 54, 37, 31, 54, 40, 53, 3, 25, 44, 37, 48, 51, 31, 1] trace reduced degree 2 projective branch ranks {'finite': [12, 12, 1]} EMPTY
+fixed midpoint nonzero-trace old inverse locus tested/retained 36 0
+EMPTY nonzero-trace paid midpoint only
+No inference on singular old inverse branches or other exact t

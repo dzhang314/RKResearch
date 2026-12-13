@@ -1,0 +1,9 @@
+harmonic input guard removals ((2, 0),) ((5, 0),) common bidegree (0, 0)
+harmonic projection degree 33 t guard removal degrees (6, 4, 4) t factors (((17, 1), 1), ((9, 26, 1), 1), ((26, 17, 0, 12, 33, 23, 10, 20, 20, 6, 42, 18, 17, 23, 5, 19, 1), 1))
+harmonic t (17, 1) raw r gcd 1 r guard removal degrees () r factors ((1, 1),) necessary ()
+harmonic open support count 0
+late input guard removals ((2, 0),) ((1, 0),) common bidegree (0, 0)
+late projection degree 59 t guard removal degrees (7, 6, 4, 4, 4, 4) t factors (((15, 1), 1), ((41, 1), 1), ((34, 8, 1), 1), ((38, 30, 1), 1), ((10, 16, 28, 7, 1), 2), ((38, 30, 2, 46, 1), 1), ((6, 21, 43, 4, 4, 11, 1), 1), ((7, 31, 3, 6, 24, 20, 1), 1))
+late t (15, 1) raw r gcd 1 r guard removal degrees () r factors ((1, 1),) necessary ()
+late t (41, 1) raw r gcd 1 r guard removal degrees () r factors ((1, 1),) necessary ()
+late open support count 0

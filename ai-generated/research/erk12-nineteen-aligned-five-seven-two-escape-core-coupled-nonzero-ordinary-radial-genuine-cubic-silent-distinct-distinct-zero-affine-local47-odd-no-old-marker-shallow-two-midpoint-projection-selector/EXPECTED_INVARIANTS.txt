@@ -1,0 +1,7 @@
+This selector is unexecuted; no outcome is presumed.
+It uses only P=L^2G_3 and Q_h,Q_l from the exact primitive old midpoint factors.
+Preserve positive-r common components and simultaneous evaluated zero fibers as open.
+Otherwise exact small projections have r-resultant t caps 66 and 81; check specialized r gcds, not just t factors.
+Only named proved guards, parity and already excluded rational pairs remove support.
+No filled-branch equations or canonical F evaluation.
+One wall cap: 10 seconds. No other prime, inputs, alternative runs or retries.

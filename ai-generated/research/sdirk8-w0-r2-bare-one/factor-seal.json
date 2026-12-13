@@ -1,0 +1,10 @@
+{
+  "schema": "sdirk8-w0-r2-factor-bank-stock-seal-v1",
+  "builder": "e963acec09539baec9c272c31a0955c5fa6b104b32564bef08dd862cb89415bc",
+  "pins": {
+    "data": "d615c91ff740a699976b5a3d683df01ae07995effc61aa0b62981a05d0c1d662",
+    "order": "77c290569fcb78feadfb8790288380bf8442b8d7a5f2c9c8f7b3466f4f67ddcf",
+    "receipt": "a1e7fce610a92f8b5fa3742c7a08192f4e6ebbeb7c616ff6cf7e78db125afb7c",
+    "stock": "40f7f0fa47adb3bbd0da3212599294fd28efe19f57590fc12a56693311725ec3"
+  }
+}

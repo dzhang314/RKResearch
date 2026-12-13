@@ -161,6 +161,17 @@ private theorem probe_acWordZeroSpace {A : Matrix ι ι R} {b : ι → R} {p j k
   rw [← he] at eu
   exact (IsUnit.of_mul_eq_one _ et).mul_left_cancel (et.trans eu.symm)
 
+/-- A paid ordinary probe annihilates the homogeneous word defects. -/
+theorem HasACWordOrder.zeroSpace_le_probe_ker {A : Matrix ι ι R} {b : ι → R} {p j k : ℕ}
+    (h : HasACWordOrder p A b) (pay : k+j+1 ≤ p) :
+    acWordZeroSpace A j ≤ (probe A b k).ker :=
+  probe_acWordZeroSpace h pay
+
+/-- A zero physical row annihilates word defects independently of order. -/
+theorem acWordZeroSpace_at_zero_row {A : Matrix ι ι R} {o : ι}
+    (hr : ∀ i, A o i = 0) (j : ℕ) : acWordZeroSpace A j ≤ (LinearMap.proj o).ker :=
+  (acWordZeroSpace_le_zeroSpace A j).trans (zeroSpace_at_zero_row hr j)
+
 end Ring
 
 /-- A physical zero row saves one moment even when only A,C words are paid. -/

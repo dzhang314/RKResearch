@@ -101,6 +101,8 @@ The [word-only DIRK reverse rank budget](lean/RKCert/ReviewedNative/ACWordRevers
 
 The [word-only forward rank](lean/RKCert/ReviewedNative/ACWordSeparation.lean) applies the shared two-seed argument to the word defects. Multiplying by the stage matrix cancels only the source tree order; the clock map and seed memberships need no order payment. The [typed replay](research/AC-WORD-FORWARD-RANK-REPLAY.json) checks growth at order five and grade five, retaining the actual initial defect rank and not assuming any order-six conditions.
 
+The [word-only midpoint and endpoint lemmas](lean/RKCert/ReviewedNative/ACWordMidpointMoments.lean) share the old Cauchy arguments. One separates clocks from word defects without assuming a zero row. The other excludes the terminal coordinate from the clock-plus-defect sum, not from the whole word span. Both [exact order-eleven tests](research/AC-WORD-MIDPOINT-REPLAY.json) passed on the two pinned Lean versions.
+
 The [same linear word span for ERK](research/DIRK-LINEAR-WORD-BOUND.md#strict-triangularity-gives-the-erk-bound) recovers the uniform explicit stage floor. Strict triangularity reduces the forward and reverse rank arguments from two seed defects to one. The [weighted five-stage proof](lower-bounds/erk-weighted-five-stage-barrier.md#linear-test-problems-suffice) gets the simpler \(p+1\) floor directly from those same tests.
 
 For [strict SDIRK at order nine](research/DIRK-LINEAR-WORD-BOUND.md#invertible-diagonals-give-the-sharp-order-nine-sdirk-bound), the same linear tests force the sharp 13-stage lower bound. The shared commutator is now invertible, so its image carries the entire preceding word span into the next defect space.

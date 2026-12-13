@@ -1,0 +1,65 @@
+{
+  "base": "d512f5fe6dce05ba9f7ceee9bcc84d1496df13fd",
+  "scope": "Shared unanchored Cauchy separation and terminal coordinate exclusion with word-only order",
+  "verified_patch_sha256": "287a04417448b9d6d58a166b1b580cd3342caa1579242b3f93e19c79c891733f",
+  "dual_receipt_sha256": "b21033542b70c3f334cdc52f6d7931d9efcd04e0e19caf281a0ff6e77af666a7",
+  "source_sha256": {
+    "ai-generated/lean/AuditReviewedNativeACWordMidpointMoments.lean": "11ebca0f79cfa06a6fdbb35cb6e28be6bc7944e3595f8a323dae5e53d018baae",
+    "ai-generated/lean/RKCert/ReviewedNative/ACWordMidpointMoments.lean": "8891c1beb4736a304bc694db8f5412920835b77bb1a6ceb9f69d2a336886b610",
+    "ai-generated/lean/RKCert/ReviewedNative/ACWordSeparation.lean": "0891e3be4a6640d324c2163a60a2e23ae0437a4828ab8d7c8a1d6d177fecc238",
+    "ai-generated/lean/RKCert/ReviewedNative/DIRKOrderSix.lean": "57e8408b23552bd47a6982933acd71bd105d6eb7f2d488eb8d81ea465238ef21",
+    "ai-generated/lean/RKCert/ReviewedNative/EndpointCauchy.lean": "c75b60bd152393a6056924378944fd3a9c7d4be8814c04d9db6c45b3983e3643",
+    "ai-generated/lean/RKCert/ReviewedNative/GradedSeparation.lean": "d7f246de13face2bd57d322f7b4e6e2daccb9f7221f887c3dae245dd0c17d23b"
+  },
+  "replays": {
+    "4.34.1": {
+      "compiler": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+      "receipt_sha256": "3b092a12512266ef2128a2c5093fa428d5d3d040ba474e165864028a1044222e",
+      "kernel_log_sha256": {
+        "AuditReviewedNativeACWordMidpointMoments": "088e6623c5e6b41b120ee74e884f2dc06c4caa7b14d05bfa5fb04eabb81bdf30",
+        "RKCert.ReviewedNative.ACWordMidpointMoments": "1c9406ccfa56991e89f3e44c2f6e2641d4faf32b9574de9f8b9e01e0c1b69d70",
+        "RKCert.ReviewedNative.ACWordSeparation": "75083870c5ea838d8c98c5729a225056fe5ab6d6a9e7d80aa46a54fd3813d6e4",
+        "RKCert.ReviewedNative.DIRKOrderSix": "8db8c8f4687471e744a38e2d0977bf888e9251a95364ea0d78463321e786cd2e",
+        "RKCert.ReviewedNative.EndpointCauchy": "663928d9785a18b45281bac27a3267d1bc10d60ea606e352300e5f4462003813",
+        "RKCert.ReviewedNative.GradedSeparation": "3b3bd72e99412639c227382bf7a4a35072400383b8b6b89d09d835ef7ced4fbe"
+      },
+      "typed_guard_sha256": "af1d1eebb0acc29a22545f661f9bea1bd20f243259d177979f232a0f108e9f4a",
+      "legacy_types_and_axioms_sha256": "4e6275777dedd2f553f66af998014d6ece70c6be1e6696f345248e1041d7c4b7",
+      "new_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "4.36.0": {
+      "compiler": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+      "receipt_sha256": "385e6ec890edb3a9c5267d6102c3bd5ac951ed88cdb7e04ed92f73a49c75ac61",
+      "kernel_log_sha256": {
+        "AuditReviewedNativeACWordMidpointMoments": "088e6623c5e6b41b120ee74e884f2dc06c4caa7b14d05bfa5fb04eabb81bdf30",
+        "RKCert.ReviewedNative.ACWordMidpointMoments": "1c9406ccfa56991e89f3e44c2f6e2641d4faf32b9574de9f8b9e01e0c1b69d70",
+        "RKCert.ReviewedNative.ACWordSeparation": "75083870c5ea838d8c98c5729a225056fe5ab6d6a9e7d80aa46a54fd3813d6e4",
+        "RKCert.ReviewedNative.DIRKOrderSix": "8db8c8f4687471e744a38e2d0977bf888e9251a95364ea0d78463321e786cd2e",
+        "RKCert.ReviewedNative.EndpointCauchy": "663928d9785a18b45281bac27a3267d1bc10d60ea606e352300e5f4462003813",
+        "RKCert.ReviewedNative.GradedSeparation": "3b3bd72e99412639c227382bf7a4a35072400383b8b6b89d09d835ef7ced4fbe"
+      },
+      "typed_guard_sha256": "af1d1eebb0acc29a22545f661f9bea1bd20f243259d177979f232a0f108e9f4a",
+      "legacy_types_and_axioms_sha256": "4e6275777dedd2f553f66af998014d6ece70c6be1e6696f345248e1041d7c4b7",
+      "new_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  },
+  "not_checked": [
+    "Lean 4.35",
+    "Lean 4.37 release candidate",
+    "full repository build",
+    "absolute word-only stage bound"
+  ],
+  "typed_word_only_examples": {
+    "endpoint": "Physical zero row, separately live node one; coordinate excluded from range(coeffEval)+word defect space.",
+    "p_q_j": "11,5,5",
+    "unanchored": "Both paid moment cutoffs equal 11, coeffEval in the word defect space forces a=0."
+  }
+}

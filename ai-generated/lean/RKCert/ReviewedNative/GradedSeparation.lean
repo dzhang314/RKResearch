@@ -133,14 +133,25 @@ theorem moments_detect (ho:HasOrder p A b) {n d:ℕ} (hd:0<d)
     ∀j,a j=0 :=
   moments_detect_of_units (fun _ hn hp => (ho.natCast_isUnit hn hp).ne_zero) hd hn pay a test
 
+/-- Without an origin coordinate, q+1 paid probes separate the degree-q
+clock coefficients from any subspace on which those probes vanish. -/
+theorem coeff_separated_of_quadrature_probes
+    (quad : HasQuadratureOrder p b (nodes A)) {F : Submodule K (ι → K)}
+    {q : ℕ} (momentPay : 2*q+1 ≤ p)
+    (defectProbes : ∀ i : Fin (q+1), F ≤ (probe A b i.val).ker)
+    (a : Fin (q+1) → K) (mem : coeffEval A q a ∈ F) : a = 0 := by
+  ext l
+  apply moments_detect_of_units (fun _ hn hp => (quad.isUnit hn hp).ne_zero)
+    (d:=1) (by decide) (by omega) (fun i j => by have := i.isLt; have := j.isLt; omega) a _ l
+  intro i
+  have hz : probe A b i.val (coeffEval A q a) = 0 := defectProbes i mem
+  rwa [probe_coeffEval_of_quadrature quad (k:=i.val) (q:=q) (by have := i.isLt; omega)] at hz
+
 private theorem coeff_separated_rectangular (ho : HasOrder p A b) {q j : ℕ}
     (hm : 2*q+1 ≤ p) (hd : q+j+1 ≤ p) (a : Fin (q+1) → K)
-    (h : coeffEval A q a ∈ zeroSpace A j) : a = 0 := by
-  ext l
-  apply moments_detect ho (d:=1) (by decide) (by omega) (fun i k => by omega) a _ l
-  intro i
-  have hz : probe A b i.val (coeffEval A q a) = 0 := probe_zeroSpace ho (by omega) h
-  rwa [probe_coeffEval ho (by omega)] at hz
+    (h : coeffEval A q a ∈ zeroSpace A j) : a = 0 :=
+  coeff_separated_of_quadrature_probes ho.hasQuadratureOrder hm
+    (fun i => probe_zeroSpace (j:=j) (k:=i.val) ho (by have := i.isLt; omega)) a h
 
 theorem coeff_separated (ho:HasOrder p A b) {q:ℕ} (pay:2*q+1≤p)
     (a:Fin (q+1)→K) (h:coeffEval A q a∈zeroSpace A q) : a=0 :=

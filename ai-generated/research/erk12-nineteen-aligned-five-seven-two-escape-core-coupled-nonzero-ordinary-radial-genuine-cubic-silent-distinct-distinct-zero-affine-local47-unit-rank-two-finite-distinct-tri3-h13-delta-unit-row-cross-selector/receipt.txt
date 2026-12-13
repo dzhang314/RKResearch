@@ -1,0 +1,51 @@
+fixed TRI3/H13 aggregate only 25 140b24141501042128241e212b2e28290020010f0c1107101301 closed T32 removed 0f01
+fixed family TRI3 scale factors ((2, '220801'), (4, '261e022e01'), (6, '06152b04040b01'))
+running fixed component TRI3 degree 2 wire 220801
+evaluated Delta 0c0209201918 raw actual b degrees (3, 3) raw/divided r degrees 36 18 divided wire 09202d2d231a1904041900262c0e00170b1008190b0b0502252329130f0f020a122e16232e24
+U0,U2 coefficient norms 220e 0128
+independent compensated coefficient comparison MATCH
+r squarefree/physical degrees 18 18 removed definite Delta 0100
+finite Bezout row-cross class 0 pair support degree 18
+finite rank-two support before/after parabola 18 18
+finite rank-two true original cubics degree 12
+finite rank-two paid inverse/reflected units degree 12
+finite rank-two original reverse retained degree 0
+row-cross accounting, eligible finite branch / zero-first rank-two / rank at most one 18 0 0
+running fixed component TRI3 degree 4 wire 261e022e01
+evaluated Delta 03022b2a0b25081c13162e17 raw actual b degrees (3, 3) raw/divided r degrees 36 18 divided wire 072014060e0b12020a01121d212c021418022215040f112c29132d27211209240e0f091f001b2713031426101817141e2e0429182a1d222907291a1d0e1225242b181f141f2a020913190227
+U0,U2 coefficient norms 21240d13 1817252c
+independent compensated coefficient comparison MATCH
+r squarefree/physical degrees 18 18 removed definite Delta 01000000
+finite Bezout row-cross class 0 pair support degree 18
+finite rank-two support before/after parabola 18 18
+finite rank-two true original cubics degree 12
+finite rank-two paid inverse/reflected units degree 12
+finite rank-two original reverse retained degree 0
+row-cross accounting, eligible finite branch / zero-first rank-two / rank at most one 18 0 0
+running fixed component TRI3 degree 6 wire 06152b04040b01
+evaluated Delta 041c230822151c1f172b11062e1704271202 raw actual b degrees (3, 3) raw/divided r degrees 36 18 divided wire 1c121e110e112e05150616272d27022a2e1109032d0208190919092d22261a0c011317132d182901102e0b02160d1c1c210f1505112a01191b2a002611132a28200f240a1f2a132b2a1d140114262a2705060c0d271e06002a0b07140000222c07201310241e10151c20092d1824271d1123
+U0,U2 coefficient norms 292525230a16 03000e0f1704
+independent compensated coefficient comparison MATCH
+r squarefree/physical degrees 18 18 removed definite Delta 010000000000
+finite Bezout row-cross class 0 pair support degree 18
+finite rank-two support before/after parabola 18 18
+finite rank-two true original cubics degree 12
+finite rank-two paid inverse/reflected units degree 12
+finite rank-two original reverse retained degree 0
+row-cross accounting, eligible finite branch / zero-first rank-two / rank at most one 18 0 0
+fixed family complete TRI3 whole OPEN scale degree 0 finite necessary r,b 0
+fixed family H13 scale factors ((13, '090716142c1a0c0e292b281e0101'),)
+running fixed component H13 degree 13 wire 090716142c1a0c0e292b281e0101
+evaluated Delta 022e0f24072d210726000000002e282e172a1f12062a2e00000000130d1b03052e1b2d00231400 raw actual b degrees (3, 3) raw/divided r degrees 36 18 divided wire 08021e141d011328001e00171f21260b02150e1f1f010713262614292305000c080e01060a15212d2e13041d13150e2827142d14110d24191a000e1a2818240d0b21040d0c1b130d090c29010905121207050614251b01160023041a0d002b2b2c080f2319260b22150e0009060701180109261b0023132a02201f000a1515222526221714061808222c182b15050b23120f2c072a0a1d22171328210a1123000f27220010121e2c2e11022e241d2c0e1f1f03110320202010230f20110129281d0a2d1728002611042621252e1413000f132b21060d09102602281023122e0116232d0e092b12140c2c27092525121f1a210320250f13
+U0,U2 coefficient norms 2111041f23220625002a241b20 1d010d0a15202a0515262d082a
+independent compensated coefficient comparison MATCH
+r squarefree/physical degrees 18 18 removed definite Delta 01000000000000000000000000
+finite Bezout row-cross class 0 pair support degree 18
+finite rank-two support before/after parabola 18 18
+finite rank-two true original cubics degree 12
+finite rank-two paid inverse/reflected units degree 12
+finite rank-two original reverse retained degree 0
+row-cross accounting, eligible finite branch / zero-first rank-two / rank at most one 18 0 0
+fixed family complete H13 whole OPEN scale degree 0 finite necessary r,b 0
+fixed TRI3/H13 total whole OPEN scales / finite pairs 0 0
+EMPTY paid TRI3/H13 fixed degree-25 Delta-unit support

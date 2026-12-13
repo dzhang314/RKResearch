@@ -2,7 +2,7 @@
 
 Over the reals, strict SDIRK needs nine stages for order seven
 on time-dependent ODEs polynomial of degree at most two in the
-state. The lower bound follows from a stronger reduction: at at
+state. The lower bound follows from a stronger reduction: at
 most eight stages, the quadratic tree conditions imply all the
 order-seven conditions for any lower triangular tableau whose
 diagonal entries are units, even when those entries differ.
@@ -110,5 +110,5 @@ so $\gamma$ is a unit. Normalize by $\gamma^{-1}$ and apply
 the resultant: its factors other than $2843$ are units from
 $7!$. Thus $2843\cdot1=0$. In characteristic $2843$ the scalar
 equations alone leave a candidate, not an actual tableau.
-This excludes one case but does not settle the word-only
-stage minimum at order seven.
+This excludes one case. A separate [all-active real construction](sdirk7-linear-order-witness/README.md)
+now settles the word-only minimum at eight stages.

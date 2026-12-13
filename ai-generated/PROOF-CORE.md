@@ -109,4 +109,6 @@ The [order-nine quadratic proof](research/ERK9-QUADRATIC-TEST-BOUND.md) adds one
 
 The [order-seven strict SDIRK proof](research/SDIRK7-QUADRATIC-TEST-BOUND.md) recovers the only cubic equation from quadratic testing. The invertible commutator produces a split eight-column basis, so the squared stage column can be read with the quadratic conditions even over rings with unit diagonal entries.
 
+The [eight-stage SDIRK7 example](research/sdirk7-linear-order-witness/README.md) attains the linear-test minimum at order seven. It fails the quadratic order-five fork. Thus the nine-stage bound genuinely requires more than linear tests, both at order six and at order seven.
+
 The [limit of the matrix window argument](research/RK-DISPLACEMENT-WINDOW-LIMITS.md) is sharp for cut ranks and the displacement rank alone, even with cyclic nilpotence. The sharp example fails the primitive residual budget. In a genuine band the two residuals already constrain the number of nonzero retained diagonals; a better general stage bound would need to use that shared structure rather than nilpotence alone.

@@ -103,4 +103,6 @@ At order eight the [ERK quadratic test argument](research/ERK8-QUADRATIC-TEST-BO
 
 The [order-nine quadratic proof](research/ERK9-QUADRATIC-TEST-BOUND.md) adds one ingredient: a remaining cubic residual would force a nine-dimensional invariant word space. Retaining independent stage coordinates in chronological order gives a smaller explicit tableau with the same linear word weights, contradicting the word-only stage floor. Thus quadratic tests through order nine already give the thirteen-stage lower bound over ordered fields.
 
+The [order-seven strict SDIRK proof](research/SDIRK7-QUADRATIC-TEST-BOUND.md) recovers the only cubic equation from quadratic testing. The invertible commutator produces a split eight-column basis, so the squared stage column can be read with the quadratic conditions even over rings with unit diagonal entries.
+
 The [limit of the matrix window argument](research/RK-DISPLACEMENT-WINDOW-LIMITS.md) is sharp for cut ranks and the displacement rank alone, even with cyclic nilpotence. The sharp example fails the primitive residual budget. In a genuine band the two residuals already constrain the number of nonzero retained diagonals; a better general stage bound would need to use that shared structure rather than nilpotence alone.

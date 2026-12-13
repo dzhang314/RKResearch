@@ -1,0 +1,12 @@
+factor 1501 degree 1 multiplicity 2 affine-rank 0 detail both-zero finite-gcd-degree 2 infinity 0 drops old-square,all-square-0,all-square-1 OPEN
+factor 1e01 degree 1 multiplicity 2 affine-rank 0 detail both-zero finite-gcd-degree 2 infinity 0 drops E,old-square,all-square-1 OPEN
+factor 2601 degree 1 multiplicity 1 affine-rank 1 detail [20:34]/- finite-gcd-degree 1 infinity 0 drops - OPEN
+factor 3c01 degree 1 multiplicity 1 affine-rank 1 detail [05:03]/- finite-gcd-degree 1 infinity 0 drops - OPEN
+factor 080101 degree 2 multiplicity 4 affine-rank 0 detail both-zero finite-gcd-degree 2 infinity 0 drops old-square,all-square-0,all-square-1 OPEN
+factor 083b01 degree 2 multiplicity 2 affine-rank 0 detail both-zero finite-gcd-degree 2 infinity 0 drops old-square,all-square-0,all-square-1 OPEN
+factor 332e01 degree 2 multiplicity 2 affine-rank 0 detail both-zero finite-gcd-degree 2 infinity 0 drops E,old-square,all-square-1 OPEN
+factor 16240a251b0f1a01 degree 7 multiplicity 1 affine-rank 1 detail [1316271b242333:1b35250a32240e]/- finite-gcd-degree 1 infinity 0 drops - OPEN
+factor 16060f301b323a0a2d3801 degree 10 multiplicity 1 affine-rank 1 detail [171a0a1b04180e0b3125:2b0c112903202d08350a]/- finite-gcd-degree 1 infinity 0 drops - OPEN
+factor 0e1f063b240c13053b10382233142c242101 degree 17 multiplicity 1 affine-rank 1 detail [291b3c1d0e0c140f152c2b362b1927140a:0e0c143c1f0b020b0219372e3b3a0f0c04]/- finite-gcd-degree 1 infinity 0 drops - OPEN
+geometric scales EMPTY 0 OPEN 44
+not tested: initial four, separate R28, and all true lifts

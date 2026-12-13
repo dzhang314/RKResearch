@@ -1,0 +1,5 @@
+ratio -1 W 16 B4 16 reverse leader 32 monic reverse rho wire 0d03092d0d01 det rho degree 6
+monic-reverse multiplication-norm degree 98 wire 00000000000000000000000000000000000000000000000000052b272900210b081800101b2e181a1d1c1e061c2d100706111803010e182d021307040d282e0f1c0e0e04051b00072d1018081d222429170805291d231c1e0d0b0c05112e151e021508
+exact padded Sylvester scalar 28 global nonidentity proved
+admitted intersections (1, 0, 0, 4, 0, 1, 1, 0, 2, 0, 0) union degree 5 wire 260b0a002901 base-scale subfactor 1e202a2e01
+OPEN s=-1 candidate scales and admitted vertical upper bound only; no scale dropped

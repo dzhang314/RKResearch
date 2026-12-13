@@ -161,3 +161,32 @@ The cleared first unpaid tall residual is therefore
 $-p!\prod_i\eta_i=(-1)^{\ell+1}\binom p r$. This is a unit in
 $\mathbb Z[1/p!]$, so exactness does not require $(p+1)!$ invertible.
 This construction does not improve the unrestricted DIRK stage bounds.
+
+### Optimality among complete Euler branches
+
+Within this construction, the width is optimal over the reals even
+with arbitrary endpoint weights. The scaled tall weights of orders
+$1,\ldots,p$ are polynomials in $\eta$ of successive degrees
+$0,\ldots,p-1$ with nonzero leading coefficients. Thus the weights
+must evaluate every polynomial of degree below $p$ at zero. With
+fewer than $p$ distinct nonzero nodes, their monic node polynomial
+would contradict that identity. Repeated levels can be combined
+before counting.
+
+The scalar linear equation distinguishes all derivative stages except
+the common forward origin. Forward stage values are $(1+z/n)^j$
+for $0\le j<n$; for $j>0$ their root and degree determine $n,j$.
+Backward stage values are $(1-z/n)^{-j}$ for $1\le j\le n$; their
+pole and its order determine $n,j$. Consequently $k>0$ forward
+and $\ell$ backward levels cost at least
+$1+k(k-1)/2+\ell(\ell+1)/2$, attained with consecutive smallest
+levels of each sign. Without forward levels the cost is at least
+$\ell(\ell+1)/2$. These costs have minimum $1+\lfloor p^2/4\rfloor$
+subject to $k+\ell\ge p$, attained with exactly $p$ levels.
+
+For odd $p\ge3$ the optimal split is (7). For even $p=2r$ the
+splits are $(r,r)$ and $(r+1,r-1)$; for $p=1$ either Euler method
+is optimal. Once the levels are fixed, the Lagrange weights are
+forced. This count allows literally identical stages to be merged,
+but does not cover independent stage weights or arbitrary tableau
+transformations.

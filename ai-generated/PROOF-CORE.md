@@ -97,7 +97,7 @@ The [same linear word span for ERK](research/DIRK-LINEAR-WORD-BOUND.md#strict-tr
 
 For [strict SDIRK at order nine](research/DIRK-LINEAR-WORD-BOUND.md#invertible-diagonals-give-the-sharp-order-nine-sdirk-bound), the same linear tests force the sharp 13-stage lower bound. The shared commutator is now invertible, so its image carries the entire preceding word span into the next defect space.
 
-The [six-stage strict SDIRK example](research/sdirk6-linear-order-witness/README.md) identifies a limit of the linear-test framework: it suffices for linear order six, whereas ordinary order six requires seven stages. The missing order-five equation is genuinely nonlinear.
+The [six-stage strict SDIRK example](research/sdirk6-linear-order-witness/README.md) identifies a limit of the linear-test framework: it suffices for linear order six, whereas ordinary order six requires seven stages. The missing order-five equation is genuinely nonlinear. The [Lean witness](lean/RKCert/ReviewedNative/SDIRK6ACWordWitness.lean) reuses the six-coordinate arithmetic checker and separates arithmetic from real root existence.
 
 At order eight the [ERK quadratic test argument](research/ERK8-QUADRATIC-TEST-BOUND.md) shows that ten stages would force the quadratic defects to coincide with the linear word defects. The five missing cubic equations then follow from the quadratic tests. This recovers the sharp eleven-stage minimum without testing any cubic-in-state ODE.
 

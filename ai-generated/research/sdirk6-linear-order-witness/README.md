@@ -64,8 +64,13 @@ All trees of order at most four are word trees, which proves the
 ordinary-order claim.
 
 To replay, run `python3 verify.py` without optimization. It uses
-only the Python standard library. This is an exact-arithmetic
-certificate; the new tableau is not yet formalized in Lean.
+only the Python standard library. The same example is now proved
+in [Lean](../../lean/RKCert/ReviewedNative/SDIRK6ACWordWitness.lean):
+there exists a real strict six-stage tableau with positive common
+diagonal, word order at least six, and not full order five. The
+[Lean replay receipt](LEAN-REPLAY.json) covers 4.34.1 and 4.36.0.
+The stage-count comparison in this note is separate from that
+native existence theorem.
 
 Independent Gröbner arithmetic also replayed the full rooted-tree
 conditions through order six: none fail through order four, one

@@ -1,0 +1,79 @@
+{
+  "scope": "Exact positive-diagonal real six-stage example: HasACWordOrder 6, not HasOrder 5; the minimality arguments are separate",
+  "base": "2aceaf2522ab7c71dbb6f6cdf0de48c4cdbe0a8b",
+  "verified_source_sha256": {
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK6ACWordWitnessData.lean": "9dc9c8cd8e843b7dc674736c7ac9aece01a59637b5e2c4502c4882c7785246d9",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK6ACWordWitnessReplay.lean": "adce39e35e2e161fc774cb3e8113a7c2969ab1cae2c40fc61d4c9c06147f308e",
+    "ai-generated/lean/RKCert/ReviewedNative/SDIRK6ACWordWitness.lean": "5cc10bd0a15823acb906b0e34e2750d235fa37bafa33e24a863731cb29cd3ca8"
+  },
+  "source_verifier_sha256": "bbf593b0b966a457f66e27e2b71d5526896a5be56ed13bf675d13a5b29479bb1",
+  "production_patch_sha256": "0a84ef9bbaea00bbcfe8a920f7795e79c89cc828efe59ff40271cfd3e6de5bda",
+  "typed_statement": "\u2203 A b \u03b3, A.IsLowerTriangular \u2227 (\u2200 i : Fin 6, A i i = \u03b3) \u2227 0 < \u03b3 \u2227 HasACWordOrder 6 A b \u2227 \u00ac HasOrder 5 A b (over \u211d)",
+  "typed_audit_identical_sha256": "b66ee87daf29dd9029d0bb0a4bbab0017c4d5d850d49353c1a67d630dfeabf58",
+  "typed_audit_axioms": [
+    {
+      "declaration": "checkedWords",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "declaration": "checkedFork",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "declaration": "exists_real_rootPair",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "exists_real_strictSDIRK_six_stage_acWord_order_six_not_order_five",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "exact_public_statement",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ],
+  "replays": {
+    "4.34.1": {
+      "compiler": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+      "first_party_compiles": 9,
+      "seal_receipt_sha256": "62ebdd093f98015415946e741677b88517a9fe7db969a8711dcfc8ac52976395",
+      "kernel_replay_log_sha256": {
+        "RKCert.ReviewedNative.SDIRK6ACWordWitness": "884a03e2823d4859e13e6382100319e1066fb6ee7c91c45e16946395c48c6399",
+        "RKCert.ReviewedNative.SDIRK6ACWordWitnessData": "27445452095e409463087041f330121b517f1260b90ac426c60a439aef916699",
+        "RKCert.ReviewedNative.SDIRK6ACWordWitnessReplay": "83e350a7b88a52e90680736f421ba041ec551a08d53c7f87d74f505c11c7ff1b"
+      }
+    },
+    "4.36.0": {
+      "compiler": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+      "first_party_compiles": 8,
+      "seal_receipt_sha256": "5ea6091257a021029bd545b685823a0e1c182ee151d282aafcb111c39360428f",
+      "kernel_replay_log_sha256": {
+        "RKCert.ReviewedNative.SDIRK6ACWordWitnessData": "27445452095e409463087041f330121b517f1260b90ac426c60a439aef916699",
+        "RKCert.ReviewedNative.SDIRK6ACWordWitnessReplay": "83e350a7b88a52e90680736f421ba041ec551a08d53c7f87d74f505c11c7ff1b",
+        "RKCert.ReviewedNative.SDIRK6ACWordWitness": "884a03e2823d4859e13e6382100319e1066fb6ee7c91c45e16946395c48c6399"
+      }
+    }
+  },
+  "not_checked": [
+    "Lean 4.35",
+    "Lean 4.37 release candidate",
+    "full repository rebuild",
+    "a Lean proof of the word-order stage minimum"
+  ]
+}

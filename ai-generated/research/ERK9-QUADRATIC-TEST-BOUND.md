@@ -15,6 +15,15 @@ children. These are exactly the conditions isolated by the
 [quadratic test systems](ERK8-QUADRATIC-TEST-BOUND.md#which-odes-realize-the-quadratic-conditions).
 The tall equation makes $9!$ a unit.
 
+For the matching real upper, the [Moenius companion dataset](https://doi.org/10.5281/zenodo.23874041)
+gives a 13-stage algebraic construction of order at least nine.
+Moenius's [asymptotic paper](https://doi.org/10.5281/zenodo.24887326)
+(p. 21, with the dataset in ref. [11])
+reports a Lean kernel check of its existence. We have not replayed
+that external certificate here. Our independently checked
+[rational upper bound uses 14 stages](erk9-fourteen-native-upper/README.md).
+The lower bound below does not depend on either construction.
+
 ## The rank count and the missing equations
 
 Use the [paired profiles](ERK8-QUADRATIC-TEST-BOUND.md) with grade
@@ -63,7 +72,7 @@ The only cubic shape without two size-two branches has child
 sizes $2,3,3$. Its three profiles are the products of $\mathbf U$ with any two
 columns from $A^2\mathbf c$ and $AC\mathbf c$.
 
-## A nonzero residual would give a smaller explicit tableau
+## A nonzero residual would force an impossible invariant space
 
 Suppose one of those three conditions fails. Write its two
 grade-three factors as $\alpha C^2\mathbf c+\mathbf v$
@@ -117,17 +126,20 @@ the already proved twelve-stage floor. Now $A\mathbf e_t=0$,
 $C\mathbf e_t=\mathbf e_t$, and $A,C$ send $V_4$ into $V_5$.
 So $V_5$ is invariant under both matrices.
 
-Choose independent coordinate evaluations on $V_5$, greedily
-in increasing stage order. This gives nine coordinates. Every
-discarded evaluation is a combination of earlier retained ones.
-Consequently the representation of $A$ on these coordinates
-is still strictly lower triangular: the original row used
-only earlier evaluations. The representation of $C$ is
-diagonal and its entries are the row sums of the compressed
-$A$, because the all-ones vector belongs to $V_5$. The
-output row restricts to $V_5$, so this smaller tableau gives
-the same elementary weight on every $A,C$ word. It would be
-a nine-stage explicit tableau of word order nine, contradicting
-even the [word-only $p+1$ floor](../lower-bounds/erk-weighted-five-stage-barrier.md#linear-test-problems-suffice).
-Every failing condition would give this contradiction, so all three
-hold. This completes the reduction.
+**Finish by the reverse flag.** Since $V_5$ is invariant under
+$A$ and $I-C$, its annihilator is invariant under their
+transposes. It already contains $S_3$, including the first
+reverse seed. Consequently it also contains $S_4$, by the
+same reverse recurrence. But $S_4$ has dimension at least
+four, whereas the annihilator of $V_5$ has dimension three.
+This contradiction proves that every residual in (2) is zero.
+
+An alternative ending makes the rank obstruction concrete.
+Choose independent coordinate evaluations on $V_5$ greedily
+in chronological order. Every discarded evaluation is a
+combination of earlier retained ones, so the induced matrix
+on these nine coordinates is still strictly lower triangular.
+The induced $C$ is the diagonal of its row sums, since
+$\mathbf1\in V_5$. Restricting the output row thus gives a
+nine-stage explicit tableau with the same $A,C$ word weights.
+This contradicts the [word-only $p+1$ floor](../lower-bounds/erk-weighted-five-stage-barrier.md#linear-test-problems-suffice).

@@ -10,7 +10,7 @@
 | 6 | 7 | 5 | 7 |
 | 7 | 9 | 7 | 9 |
 | 8 | 11 | 8 | 11 |
-| 9 | 13 | 10 | [**13**](../research/sdirk-nine-thirteen-real-upper/README.md) |
+| 9 | [13](#explicit-order-nine) | 10 | [**13**](../research/sdirk-nine-thirteen-real-upper/README.md) |
 | 10 | 15 | 12 | 17 |
 | 11 | **17** | 14 | 20 |
 | 12 | [20](../research/erk12-f9-offmesh-interleaved-repeat-twelve/README.md) | **15** | 23 |
@@ -30,3 +30,7 @@ We seek constructive witnesses over the **real algebraic numbers**, and over **t
 - [Exact fifteen-stage order-twelve real-algebraic DIRK](../research/dirk12-fifteen-midpoint-real-upper/README.md)
 - [Rational constructions and fixtures](rational/README.md)
 - [Real algebraic constructions](real-algebraic/README.md)
+
+## Explicit order nine
+
+The real upper bound of 13 uses the [Moenius algebraic construction](https://doi.org/10.5281/zenodo.23874041). His [asymptotic paper](https://doi.org/10.5281/zenodo.24887326) (p. 21 and ref. [11]) reports a Lean kernel check for existence of 13 stages at order at least nine. We have not independently replayed that external certificate here. The [14-stage rational construction](../research/erk9-fourteen-native-upper/README.md) has a replay in this repository.

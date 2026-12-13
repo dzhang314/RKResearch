@@ -1,0 +1,8 @@
+fixed T 24 Q/squarefree/Delta-paid degrees 12 12 12 removed actual Delta factor 01
+only original low-rank r factor 1901 rank-two complement not retested
+fixed r factor 1 1901 R multiplicity 2 actual b degrees F2,F1,J3 (3, 3, 3)
+true inverse common, squarefree, noninvertible alpha, paid degrees (1, 1, 0, 1)
+inverse constant/reflected guard degree 1
+unit-reverse-leader support EMPTY
+fixed t24-low-rank geometric r/b candidates after full original reverse 0
+EMPTY t24-low-rank under its exact paid ingress

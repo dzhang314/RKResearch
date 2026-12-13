@@ -1,0 +1,16 @@
+fixed T 9 Q/squarefree/Delta-paid degrees 12 12 11 removed actual Delta factor 2c01
+all actual Delta-unit T9 r support after saturation only 132c2017190b0b16182c1701
+fixed r factor 1 1801 R multiplicity 1 actual b degrees F2,F1,J3 (3, 3, 3)
+true inverse common, squarefree, noninvertible alpha, paid degrees (1, 1, 0, 1)
+inverse constant/reflected guard degree 1
+unit-reverse-leader support EMPTY
+fixed r factor 2 181101 R multiplicity 1 actual b degrees F2,F1,J3 (3, 3, 3)
+true inverse common, squarefree, noninvertible alpha, paid degrees (1, 1, 0, 1)
+inverse constant/reflected guard degree 1
+unit-reverse-leader support EMPTY
+fixed r factor 8 1d1912161012151d01 R multiplicity 1 actual b degrees F2,F1,J3 (3, 3, 3)
+true inverse common, squarefree, noninvertible alpha, paid degrees (1, 1, 0, 1)
+inverse constant/reflected guard degree 1
+unit-reverse-leader support EMPTY
+fixed t9-unit geometric r/b candidates after full original reverse 0
+EMPTY t9-unit under its exact paid ingress

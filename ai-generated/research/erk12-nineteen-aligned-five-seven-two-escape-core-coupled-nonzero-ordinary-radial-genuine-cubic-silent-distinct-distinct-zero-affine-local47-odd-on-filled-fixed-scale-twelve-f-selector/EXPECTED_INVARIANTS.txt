@@ -1,0 +1,6 @@
+Exact canonical integer G divided by t with multiplication check, then integer content removed before reduction.
+Only the ground scale 12 at 47, with no premise on an evaluated r leader.
+An identically zero specialization yields OPEN.
+Every irreducible r factor printed with exact coefficients and multiplicity and checked by Frobenius; product reconstructs the full specialization.
+Linear factors marked rational affine ledger, even factors marked unavailable, every odd nonrational factor retained as necessary support only.
+Only no surviving support after a successful nonzero specialization is a scoped exclusion.

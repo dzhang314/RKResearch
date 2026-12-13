@@ -1,0 +1,290 @@
+[
+  {
+    "module": "SDIRK8CleanOpeningArchiveNearZeroQuadraticW0I3RightDefectPremixOperandsTailData",
+    "pass": true,
+    "records": [
+      {
+        "pass_number": 1,
+        "rc": 0,
+        "peakRSSKiB": 1681564,
+        "stop": ""
+      },
+      {
+        "pass_number": 2,
+        "rc": 0,
+        "peakRSSKiB": 1751104,
+        "stop": ""
+      }
+    ]
+  },
+  {
+    "module": "SDIRK8CleanOpeningArchiveNearZeroQuadraticW0I3RightDefectPremixTailHTZeroChecked",
+    "pass": true,
+    "records": [
+      {
+        "pass_number": 1,
+        "rc": 0,
+        "peakRSSKiB": 1757684,
+        "stop": ""
+      },
+      {
+        "pass_number": 2,
+        "rc": 0,
+        "peakRSSKiB": 1757684,
+        "stop": ""
+      }
+    ]
+  },
+  {
+    "module": "SDIRK8CleanOpeningArchiveNearZeroQuadraticW0I3RightDefectPremixTailHTTwoChecked",
+    "pass": true,
+    "records": [
+      {
+        "pass_number": 1,
+        "rc": 0,
+        "peakRSSKiB": 1760044,
+        "stop": ""
+      },
+      {
+        "pass_number": 2,
+        "rc": 0,
+        "peakRSSKiB": 1760044,
+        "stop": ""
+      }
+    ]
+  },
+  {
+    "module": "SDIRK8CleanOpeningArchiveNearZeroQuadraticW0I3RightDefectPremixTailHTThreeChecked",
+    "pass": true,
+    "records": [
+      {
+        "pass_number": 1,
+        "rc": 0,
+        "peakRSSKiB": 1762112,
+        "stop": ""
+      },
+      {
+        "pass_number": 2,
+        "rc": 0,
+        "peakRSSKiB": 1762108,
+        "stop": ""
+      }
+    ]
+  },
+  {
+    "module": "SDIRK8CleanOpeningArchiveNearZeroQuadraticW0I3RightDefectPremixTailMixJZeroChecked",
+    "pass": true,
+    "records": [
+      {
+        "pass_number": 1,
+        "rc": 0,
+        "peakRSSKiB": 1839396,
+        "stop": ""
+      },
+      {
+        "pass_number": 2,
+        "rc": 0,
+        "peakRSSKiB": 1839460,
+        "stop": ""
+      }
+    ]
+  },
+  {
+    "module": "SDIRK8CleanOpeningArchiveNearZeroQuadraticW0I3RightDefectPremixTailMixJTwoChecked",
+    "pass": true,
+    "records": [
+      {
+        "pass_number": 1,
+        "rc": 0,
+        "peakRSSKiB": 1837448,
+        "stop": ""
+      },
+      {
+        "pass_number": 2,
+        "rc": 0,
+        "peakRSSKiB": 1837440,
+        "stop": ""
+      }
+    ]
+  },
+  {
+    "module": "SDIRK8CleanOpeningArchiveNearZeroQuadraticW0I3RightDefectPremixTailMixJThreeChecked",
+    "pass": true,
+    "records": [
+      {
+        "pass_number": 1,
+        "rc": 0,
+        "peakRSSKiB": 1837344,
+        "stop": ""
+      },
+      {
+        "pass_number": 2,
+        "rc": 0,
+        "peakRSSKiB": 1837344,
+        "stop": ""
+      }
+    ]
+  },
+  {
+    "module": "SDIRK8CleanOpeningArchiveNearZeroQuadraticW0I3RightDefectPremixTailHJZeroChecked",
+    "pass": true,
+    "records": [
+      {
+        "pass_number": 1,
+        "rc": 0,
+        "peakRSSKiB": 1750360,
+        "stop": ""
+      },
+      {
+        "pass_number": 2,
+        "rc": 0,
+        "peakRSSKiB": 1750364,
+        "stop": ""
+      }
+    ]
+  },
+  {
+    "module": "SDIRK8CleanOpeningArchiveNearZeroQuadraticW0I3RightDefectPremixTailHJOneChecked",
+    "pass": true,
+    "records": [
+      {
+        "pass_number": 1,
+        "rc": 0,
+        "peakRSSKiB": 1750208,
+        "stop": ""
+      },
+      {
+        "pass_number": 2,
+        "rc": 0,
+        "peakRSSKiB": 1748304,
+        "stop": ""
+      }
+    ]
+  },
+  {
+    "module": "SDIRK8CleanOpeningArchiveNearZeroQuadraticW0I3RightDefectPremixTailHJTwoChecked",
+    "pass": true,
+    "records": [
+      {
+        "pass_number": 1,
+        "rc": 0,
+        "peakRSSKiB": 1750352,
+        "stop": ""
+      },
+      {
+        "pass_number": 2,
+        "rc": 0,
+        "peakRSSKiB": 1750352,
+        "stop": ""
+      }
+    ]
+  },
+  {
+    "module": "SDIRK8CleanOpeningArchiveNearZeroQuadraticW0I3RightDefectPremixTailHJThreeChecked",
+    "pass": true,
+    "records": [
+      {
+        "pass_number": 1,
+        "rc": 0,
+        "peakRSSKiB": 1750408,
+        "stop": ""
+      },
+      {
+        "pass_number": 2,
+        "rc": 0,
+        "peakRSSKiB": 1751436,
+        "stop": ""
+      }
+    ]
+  },
+  {
+    "module": "SDIRK8CleanOpeningArchiveNearZeroQuadraticW0I3RightDefectPremixTailMixTZeroChecked",
+    "pass": true,
+    "records": [
+      {
+        "pass_number": 1,
+        "rc": 0,
+        "peakRSSKiB": 1851572,
+        "stop": ""
+      },
+      {
+        "pass_number": 2,
+        "rc": 0,
+        "peakRSSKiB": 1852908,
+        "stop": ""
+      }
+    ]
+  },
+  {
+    "module": "SDIRK8CleanOpeningArchiveNearZeroQuadraticW0I3RightDefectPremixTailMixTOneChecked",
+    "pass": true,
+    "records": [
+      {
+        "pass_number": 1,
+        "rc": 0,
+        "peakRSSKiB": 1853392,
+        "stop": ""
+      },
+      {
+        "pass_number": 2,
+        "rc": 0,
+        "peakRSSKiB": 1851488,
+        "stop": ""
+      }
+    ]
+  },
+  {
+    "module": "SDIRK8CleanOpeningArchiveNearZeroQuadraticW0I3RightDefectPremixTailMixTTwoChecked",
+    "pass": true,
+    "records": [
+      {
+        "pass_number": 1,
+        "rc": 0,
+        "peakRSSKiB": 1853688,
+        "stop": ""
+      },
+      {
+        "pass_number": 2,
+        "rc": 0,
+        "peakRSSKiB": 1851784,
+        "stop": ""
+      }
+    ]
+  },
+  {
+    "module": "SDIRK8CleanOpeningArchiveNearZeroQuadraticW0I3RightDefectPremixTailMixTThreeChecked",
+    "pass": true,
+    "records": [
+      {
+        "pass_number": 1,
+        "rc": 0,
+        "peakRSSKiB": 1851736,
+        "stop": ""
+      },
+      {
+        "pass_number": 2,
+        "rc": 0,
+        "peakRSSKiB": 1851740,
+        "stop": ""
+      }
+    ]
+  },
+  {
+    "module": "SDIRK8CleanOpeningArchiveNearZeroQuadraticW0I3RightDefectPremixOperandCoverage",
+    "pass": true,
+    "records": [
+      {
+        "pass_number": 1,
+        "rc": 0,
+        "peakRSSKiB": 1736876,
+        "stop": ""
+      },
+      {
+        "pass_number": 2,
+        "rc": 0,
+        "peakRSSKiB": 1749688,
+        "stop": ""
+      }
+    ]
+  }
+]

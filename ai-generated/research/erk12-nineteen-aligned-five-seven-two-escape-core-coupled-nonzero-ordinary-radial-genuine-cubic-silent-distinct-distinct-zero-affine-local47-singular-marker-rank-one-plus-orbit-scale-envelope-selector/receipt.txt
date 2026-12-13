@@ -1,0 +1,4 @@
+plus orbit five reads ('0d02', '0a01', '0b0d', '1501', '0100') projection degrees (28, 38, 38, 38)
+line projection, squarefree and allowed scale degrees 25 11 8 intersections (('TRI4', 4), ('DELTA1', 1), ('DELTA2', 1), ('DELTA4', 2), ('DELTA5', 4))
+chosen marker geometric scales/vertical/pairs before and after same-pair subtraction 8 0 8 0
+EMPTY plus marker orbit by exact scale and same-pair tests

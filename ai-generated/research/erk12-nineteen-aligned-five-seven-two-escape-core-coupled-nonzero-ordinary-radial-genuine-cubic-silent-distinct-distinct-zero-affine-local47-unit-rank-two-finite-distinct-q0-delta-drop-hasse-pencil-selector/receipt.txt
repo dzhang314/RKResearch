@@ -1,0 +1,7 @@
+fixed q0 field 0a101c0701 Delta r1,r2 1b111520 27182911
+unique nonbase residue r 22262108 Delta derivatives T,r 2422191e 141e1a0f high U,V ('061c2015', '172c0310', '132c0b16') ('040b112c', '201d1208', '111e1b1c')
+forced B3/B4 102b0a15 reference low read 0 cross ratios ('030c0313', '2002262c', '290e1f27')
+normalized low pencil k,j,p ('0300000001000000', '2d0b0100221a0d06', '042915231303191a')
+inverse quartic degrees 3 3 wires 2917020d25100810162d280f1326181c 060a0a1608202b251d071e110f0e0224
+common pencil fiber in lambda before and after alpha guard 01000000 01000000
+EMPTY fixed q0 Delta-drop orbit by exact unit inverse-pencil equations

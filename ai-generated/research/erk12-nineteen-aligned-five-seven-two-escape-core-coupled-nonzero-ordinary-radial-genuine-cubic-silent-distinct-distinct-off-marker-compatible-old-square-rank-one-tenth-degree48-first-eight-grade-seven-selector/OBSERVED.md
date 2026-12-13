@@ -1,0 +1,1 @@
+Root replay checked all 18 input hashes and returned active middle rank eight on the 40 necessary real ten-stage clock candidates. Both coefficients of the exact scaled remainder are nonzero. This pays only the actual rank selector in the stated original chart; no candidate is excluded or reconstructed and no Lean verification is claimed.

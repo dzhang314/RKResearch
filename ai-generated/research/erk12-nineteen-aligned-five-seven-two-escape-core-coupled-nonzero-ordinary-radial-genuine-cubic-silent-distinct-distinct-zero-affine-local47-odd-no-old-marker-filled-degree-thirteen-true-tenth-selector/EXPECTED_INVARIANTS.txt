@@ -1,0 +1,6 @@
+Unexecuted. Use only verified degree-13 residue support and the actual original tenth coefficient formulas.
+Verify original r, named old nonzero units, exact original polynomial divisions and B10 head identity.
+If B10's true leader is not a unit, stop open; never reduce its true degree to infer an affine tenth.
+Use unique actual shallow H/I by the marker-line construction and both undivided head comparisons, retaining collisions.
+Only a constant gcd or a sole irreducible quadratic excludes this necessary residue support in the odd place.
+No canonical F rerun or other field. One 12-second cap, no fallback or retry.

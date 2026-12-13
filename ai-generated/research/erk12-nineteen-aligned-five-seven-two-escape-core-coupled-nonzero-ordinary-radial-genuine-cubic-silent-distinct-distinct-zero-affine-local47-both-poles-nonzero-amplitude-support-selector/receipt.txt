@@ -1,0 +1,7 @@
+canonical mod-47 F,a,b1,b2,b3,b4 sparse digests: a7728511964139cb5c8054e952c4cc2a59a2e93c11494da5642b824d7b7520b2 5b3ff5390f5ea4789eb7c27e8f24e4f206388653667007187b5fa59dcfef547a 1cd610c3b0dd50751f1d4faee6a120f0356640ffb101f4a7a727d43672f0e80f d8c5d0603ffcee2970a4d2ecb03fa0859161b7015ee7e89703a69c7d8981736b ce95b6e7f5f247a1f8adb6634d68f5cf3d53611dc2518d21608216bd9d16cbc8 3c279a36d4f31120eaac153dcfe7d04ecb95df5ddacac1dcde29cd6157832780
+fixed projection pieces (index, bidegrees, degree, SHA256): [(1, (126, 36), (131, 33), 7119, '7618893c45ad739b012157f81fde5110c0ca44e13094ea7adf4f54c4ae08e5ef')]
+projection cap, original degree, guard-paid degree, SHA256: 8874 7119 6844 3644a643535167d2ab413cffbed13f0cbaab07bec45034a9aa716e2caee2f416
+certified scale factors, geometric projected scales: 72 1934
+geometric t counts by (joint r degree, saturated squarefree r degree): [((0, 0), 253), ((1, 0), 1654), ((2, 0), 6), ((3, 0), 12), ((5, 0), 1), ((14, 0), 4), ((32, 0), 4)]
+geometric residue pairs in target: 0 complete coefficient-ledger SHA256: e6ff8eae166e01ab95407724c742b88603d31ce5f6f9964984eeaee609b59d07
+EMPTY nonzero-amplitude both-poles support in the paid common affine chart

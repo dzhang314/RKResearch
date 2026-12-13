@@ -1,0 +1,6 @@
+Unexecuted. Only two fixed univariate scale projections (degree caps 15 and 25) of the original filled scalar.
+Check formal scale-one coefficient witnesses and saturate the named per-alternative guards, with multiplicity.
+Retain possible zero affine remainder in II via the true quadratic gcd.
+Exclude only proved rational and even-degree residue alternatives.
+No canonical F, midpoint-resident checks, larger resultants, or lifting.
+One eight-second wall cap; no alternate replay or parameter search.

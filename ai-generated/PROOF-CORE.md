@@ -99,4 +99,6 @@ For [strict SDIRK at order nine](research/DIRK-LINEAR-WORD-BOUND.md#invertible-d
 
 The [six-stage strict SDIRK example](research/sdirk6-linear-order-witness/README.md) identifies a limit of the linear-test framework: it suffices for linear order six, whereas ordinary order six requires seven stages. The missing order-five equation is genuinely nonlinear.
 
+At order eight the [ERK quadratic test argument](research/ERK8-QUADRATIC-TEST-BOUND.md) shows that ten stages would force the quadratic defects to coincide with the linear word defects. The five missing cubic equations then follow from the quadratic tests. This recovers the sharp eleven-stage minimum without testing any cubic-in-state ODE.
+
 The [limit of the matrix window argument](research/RK-DISPLACEMENT-WINDOW-LIMITS.md) is sharp for cut ranks and the displacement rank alone, even with cyclic nilpotence. The sharp example fails the primitive residual budget. In a genuine band the two residuals already constrain the number of nonzero retained diagonals; a better general stage bound would need to use that shared structure rather than nilpotence alone.

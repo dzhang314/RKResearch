@@ -267,6 +267,11 @@ achieves linear order six in six stages but fails the nonlinear
 order-five condition. The linear-test minimum is six; the full
 rooted-order minimum is seven.
 
+Adding one degree of nonlinearity gives a different simplification:
+[quadratic tests already force eleven ERK stages at order eight](ERK8-QUADRATIC-TEST-BOUND.md).
+At ten stages, the shared moment ranks leave no room for quadratic
+defects outside the word span, which makes the cubic tests redundant.
+
 ## Which ODEs detect the conditions?
 
 For nonnegative integers $a_0,\ldots,a_k$, use the chain

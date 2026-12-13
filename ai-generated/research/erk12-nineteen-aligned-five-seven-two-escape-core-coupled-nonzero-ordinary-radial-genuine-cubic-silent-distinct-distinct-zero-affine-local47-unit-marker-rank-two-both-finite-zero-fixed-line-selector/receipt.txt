@@ -1,0 +1,4 @@
+unit both finite zero five reads ('0b00', '1000', '1a00', '2800', '0300') projection degrees (28, 38, 38, 38)
+line projection, squarefree and allowed scale degrees 28 14 8 intersections (('TRI4', 4), ('DELTA1', 1), ('DELTA2', 1), ('DELTA4', 2), ('DELTA5', 4))
+both finite zero line scales/vertical/pairs before and after same-pair subtraction 8 0 8 0
+EMPTY both finite zero fixed line by exact scale and same-pair tests

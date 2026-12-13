@@ -1,0 +1,107 @@
+# One polynomial proof for midpoint extrapolation
+
+Unsmoothed explicit midpoint and implicit midpoint extrapolation use the
+same centered finite difference. It gives the order of both tableaux
+directly from the rooted tree equations. The explicit case needs two
+stage polynomials, one for each parity; the implicit case needs only one.
+
+## The shared stage calculation
+
+Work over $\mathbb Q$ in this section. For $d\ge0$, define
+$U_d$ by the form and identity
+$$
+ U_d(X,\delta)\coloneqq
+ \sum_{k=0}^{\lfloor d/2\rfloor}u_{d,k}\delta^{2k}X^{d+1-2k},
+ \qquad
+ U_d(X+\delta/2,\delta)-U_d(X-\delta/2,\delta)=\delta X^d .
+ \tag{1}
+$$
+The centered difference of $X^j$, divided by $\delta$, starts with
+$jX^{j-1}$; the remaining terms lower the $X$ exponent by positive
+even increments and increase the $\delta$ exponent accordingly.
+Triangular elimination determines the coefficients. In particular,
+$U_d(0,\delta)=0$ and $U_d(X,0)=X^{d+1}/(d+1)$.
+
+For an [explicit branch](paid-midpoint-extrapolation/PAID-MIDPOINT-EXTRAPOLATION.md#literal-stages-and-denominators),
+let $h=1/n$ and $X=jh$. The stage row uses opposite-parity
+samples. On the monomial $X^d$, its value is
+$$
+\begin{aligned}
+ j=2i:\quad 2h\sum_{k=0}^{i-1}((2k+1)h)^d
+   &=U_d(X,2h),\\
+ j=2i+1:\quad h\,0^d+2h\sum_{k=1}^{i}(2kh)^d
+   &=U_d(X,2h)-\tfrac12\bigl(U_d(h,2h)+U_d(-h,2h)\bigr).
+\end{aligned}
+\tag{2}
+$$
+For the even row, telescope (1) from $0$ to $X$. For the odd row,
+telescope from $-h$ to $X$ and subtract half of the interval
+centered at zero. Here $0^0=1$ is the constant monomial's value.
+The branch output is the row $j=n$ without a derivative evaluation
+at the endpoint.
+
+For an [implicit branch](dirk12-factorial-midpoint-21/MIDPOINT-EVEN-FAMILY.md#actual-rooted-upper-proof-by-homogeneous-midpoint-primitives),
+let $X=(i+1/2)h$. Telescoping the earlier full intervals and adding the
+half interval at $X$ gives
+$$
+ h\sum_{k=0}^{i-1}((k+1/2)h)^d+\tfrac h2 X^d
+   =\tfrac12\bigl(U_d(X+h/2,h)+U_d(X-h/2,h)\bigr).
+ \tag{3}
+$$
+The output uses full intervals and gives $U_d(1,h)$.
+
+## From stage polynomials to order
+
+The row formulas are even in $h$, and are homogeneous of degree $d+1$
+when $X$ and $h$ each have degree one. Their value at $h=0$ is the
+primitive of $X^d$ from zero. Factors $h^{2k}$ pass through the rows
+because $h$ is constant within each branch.
+
+Induct on the rooted tree $t$. The leaf has stage polynomial $1$.
+Apply a stage row to each child's polynomial, then multiply the
+results. For the explicit method this uses the opposite-parity
+polynomial for each child; the implicit method has no parity distinction.
+The stage polynomial is homogeneous of degree $|t|-1$, with value
+$|t| X^{|t|-1}/t!$ at $h=0$. Indeed the primitive of the child
+polynomial at $h=0$ is $X^{|u|}/u!$, where $u$ is that child's
+tree. The branch output is therefore a polynomial in $h^2$ with
+constant term $1/t!$.
+
+For implicit and even explicit endpoints the output primitive before
+setting $X=1$ has a factor $X$. Its degree in $h^2$ is at most
+$\lfloor (|t|-1)/2\rfloor$. An odd explicit endpoint can also have
+a term independent of $X$, giving degree at most
+$\lfloor |t|/2\rfloor$.
+
+For explicit order $p$ use the positive levels $n\le p$ of the same
+parity as $p$, with $r=\lceil p/2\rceil$ levels. For implicit order
+$p=2r$ use $n=1,\ldots,r$. In each case the degree is below $r$
+for $|t|\le p$, so the evaluation-at-zero weights on $1/n^2$,
+$$
+ \lambda_n\coloneqq\prod_{m\ne n}\frac{n^2}{n^2-m^2},
+ \tag{4}
+$$
+give all the elementary weights $1/t!$. The explicit branches
+share their initial stage, whose tree value is $1$ for a leaf and
+zero otherwise. Counting $n-1$ further stages per branch gives
+$1+\lfloor p^2/4\rfloor$ stages. The implicit branches use
+$r(r+1)/2$ stages.
+
+## Coefficient rings
+
+The proof polynomials need only be defined over $\mathbb Q$. The
+literal tableau entries lie in $\mathbb Z[1/p!]$. For the explicit
+method, the branch denominators divide $n\le p$; the other
+denominators in (4) factor as
+$4((n-m)/2)((n+m)/2)$, with both half-factors of absolute value
+at most $p$. If a difference occurs, $2$ is already invertible.
+For the implicit method the branch denominators divide $2n\le p$,
+and the two factors of $n^2-m^2$ have absolute value at most $p$.
+The cleared tree identities descend through
+$\mathbb Z[1/p!]\subset\mathbb Q$, then pass to every unital base
+change. No odd-order implicit construction is inferred.
+
+The separate first unpaid tall conditions in the two linked proofs
+give exact order over every nonzero target ring. The implicit note
+also retains its sharper literal single-factorial denominator bound,
+its lower bound, and its rigidity result.

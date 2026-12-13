@@ -59,117 +59,26 @@ For distinct $i,j$ the sum factor is at most $p-1$.
 Every prime in a denominator is therefore at most $p$.
 For $p=1$ there is only the Euler branch and no denominator.
 The tableaux and the $\lambda_i$ belong to $U_p$; the
-$\lambda_i$ are units there. Formal operator coefficients
-used in the proof below need not be computed or inverted
-as part of a tableau.
+$\lambda_i$ are units there. The auxiliary polynomial coefficients in the proof need not
+be evaluated or inverted in the target ring.
 
 ## Even mesh dependence for each parity, with the correct order window
 
-The argument in this section is formal over $\mathbb Q$.
-For any polynomial vector field $f$, double the state and
-write
-$$
- \mathsf A_h(u,v)=(u+h f(v),v),\qquad
- \mathsf B_h(u,v)=(u,v+h f(u)),\qquad
- \mathsf R(u,v)=(v,u).
-$$
-The first two are the exact shears for the two summands of
-$u'=f(v),\ v'=f(u)$. The exact doubled flow from $(y,y)$
-stays diagonal and projects to the original flow. Let
-$$
- \mathsf M_h=\mathsf A_{h/2}\mathsf R\mathsf A_{h/2},
- \qquad
- \mathsf S_h=\mathsf M_h^2
-            =\mathsf A_{h/2}\mathsf B_h\mathsf A_{h/2}.
-$$
-Products here denote composition. For $h=2H/n$, induction
-from the recurrence gives
-$$
- \mathsf M_h^j(y,y)
-     =(Y_{n,j-1}+(h/2)f(Y_{n,j}),\,Y_{n,j})\qquad(j\ge1).
-$$
-Indeed the next right half-shear and swap make the new
-second coordinate $Y_{n,j-1}+h f(Y_{n,j})$. Projecting
-to the second coordinate omits the final left half-shear.
-
-Now work in the associative formal series algebra of
-pullbacks on polynomials in $(u,v)$. Write the same symbols
-for the pullbacks; the palindromic identities and powers
-are unchanged. Since $\mathsf S_0=I$ and
-$\mathsf S_{-h}=\mathsf S_h^{-1}$, its formal logarithm
-$L(h)\coloneqq\log \mathsf S_h$ is odd:
-$$
- L(h)=h(L_A+L_B)+\sum_{k\ge1}h^{2k+1}L_{2k+1},
-$$
-where $L_A,L_B$ are the directional derivative operators
-along the two vector fields. Their sum generates the exact
-doubled flow. There is no logarithm taken of $\mathsf M_h$
-itself. Instead set
-$$
-        \Sigma_h\coloneqq\mathsf M_h\exp(-L(h)/2).
-$$
-As $\mathsf S_h=\mathsf M_h^2$, $\mathsf M_h$ commutes
-with $L(h)$. Thus $\Sigma_h^2=I$, $\Sigma_0=\mathsf R$,
-and, using $\mathsf M_{-h}=\mathsf M_h^{-1}$,
-$\Sigma_{-h}=\Sigma_h^{-1}=\Sigma_h$. In particular
-$\Sigma_h$ is an *even* formal series. The exact identity is
-$$
- \mathsf M_h^n=\Sigma_h^{\,n\bmod2}
-                         \exp\bigl((n/2)L(h)\bigr).
-$$
-Substitute $h=2H/n$ and $z=1/n^2$. A term of the
-exponent with $z$-degree $k$ has $H$-degree $2k+1$;
-its $z^0$ term is $H(L_A+L_B)$. Hence for $q\ge1$ the
-coefficient of $H^q$ in the exponential is a polynomial
-in $z$ of degree at most $\lfloor(q-1)/2\rfloor$:
-each contributing nonempty product has $H$-degree
-twice its $z$-degree plus its number of factors.
-For even $n$ this is the full coefficient bound.
-For odd $n$ there is also the even $\Sigma_h$ factor;
-its $H^{2k}$ coefficient has $z$-degree $k$. The combined
-bound is $\lfloor q/2\rfloor$. The two classes generally
-have *different* coefficient polynomials.
-
-In either class, the term at $z=0$, after diagonal
-initialization and projection, is the exact formal flow:
-the odd class inserts the constant swap, which fixes the
-initial diagonal. The selected levels therefore interpolate
-every coefficient through $H^p$ exactly. For even $p$ use
-the first bound, and for odd $p$ the second. In both cases
-the largest degree through $p$ is $r-1$. Using even
-levels for an odd target would generally pay the next
-even order too; that is not the odd construction above.
+The [shared centered-primitive proof](../MIDPOINT-CENTERED-PRIMITIVE.md)
+applies directly to these rows and to implicit midpoint. For the chosen
+endpoint parity the branch output for every tree of order at most
+$p$ is a polynomial of degree at most $r-1$ in $h^2$, with
+constant term $1/t!$. Thus extrapolation at zero gives **all** the
+cleared rooted order identities over the paid ring. Choosing even
+levels instead for an odd target would generally pay the next even
+order too; that is not the odd construction used here.
 
 ## Literal all-tree verification and exact first unpaid tree
 
-No scalar test or unproved independence of elementary
-differentials is needed here. For a given rooted tree $t$,
-allocate one coordinate $x_v$ for each vertex $v$ and
-start at zero. Take the polynomial vector field
-$$
-                  f_v(x)=\prod_{w\text{ child of }v}x_w,
-$$
-with empty product one. If $t_v$ is the rooted subtree
-at $v$, induction on its children gives, for an RK tableau
-$(A,\mathbf b)$,
-$$
-     f_v(Y_i)=H^{|t_v|-1}\boldsymbol{\Phi}_{t_v}(A)_i,\qquad
-     (y_{\rm next})_v=H^{|t_v|}\,
-                       \mathbf b\cdot\boldsymbol{\Phi}_{t_v}(A).
-$$
-The stage induction uses
-$Y_i^w=H^{|t_w|}(A\boldsymbol{\Phi}_{t_w}(A))_i$
-and then the product at the root. The exact solution is
-$x_v(H)=H^{|t_v|}/t_v!$ by the same induction and integration.
-Apply the formal flow agreement to the root of this field
-for every $|t|\le p$. It gives the literal equations
-$$
-                  t!\,\mathbf b\cdot\boldsymbol{\Phi}_t(A)=1
-$$
-over $\mathbb Q$. Since the actual coefficients lie in
-$U_p\subset\mathbb Q$, these polynomial identities hold
-over $U_p$ and pass to every unital base change. This works
-equally with ordered root lists: the products are coordinatewise.
+The linked proof establishes rooted order without using a formal
+flow expansion or independence of elementary differentials. The
+[earlier flow proof](https://github.com/dzhang314/RKResearch/blob/4190fb361ac86e9ce4bcd3fc064ab63bc481e397/ai-generated/research/paid-midpoint-extrapolation/PAID-MIDPOINT-EXTRAPOLATION.md#even-mesh-dependence-for-each-parity-with-the-correct-order-window)
+remains available at its original revision.
 
 Every directed stage path belongs to a single branch
 after leaving the shared initial stage, and has at most

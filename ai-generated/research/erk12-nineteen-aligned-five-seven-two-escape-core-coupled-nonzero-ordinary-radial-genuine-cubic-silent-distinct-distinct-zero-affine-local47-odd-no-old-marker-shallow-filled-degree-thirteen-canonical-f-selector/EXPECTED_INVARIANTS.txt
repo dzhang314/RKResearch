@@ -1,0 +1,6 @@
+Unexecuted, one fixed degree-13 field; no expected F outcome.
+Both historical immutable selector bytes and the exact OBSERVED/RECEIPT files are pinned.
+Prove irreducibility in-place, derive v=-E0/E1 and compare the exact observed linear gcd, verify Q_v and P_v and all named units.
+Evaluate only the original primitive characteristic-zero F in this field via the homogeneous r substitution; no other residue case.
+A nonzero F remainder excludes all conjugates of this residue; zero is necessary only.
+One 30-second wall cap; no repeat or alternative computation.

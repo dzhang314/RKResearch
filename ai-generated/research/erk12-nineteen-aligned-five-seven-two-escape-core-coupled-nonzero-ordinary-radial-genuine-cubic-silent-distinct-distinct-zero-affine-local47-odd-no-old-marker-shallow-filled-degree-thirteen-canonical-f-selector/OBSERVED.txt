@@ -1,0 +1,2 @@
+one irreducible degree-13 scale field; derived v (23, 10, 18, 24, 44, 46, 27, 45, 2, 32, 37, 18, 14) actual residue r (34, 30, 13, 11, 24, 39, 40, 27, 4, 34, 31, 34, 40)
+canonical F degree (126, 36) cleared fixed-field remainder () nonzero False

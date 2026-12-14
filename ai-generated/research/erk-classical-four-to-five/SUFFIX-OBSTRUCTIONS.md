@@ -2,7 +2,7 @@
 
 Fix the stage matrix of a six-stage order-five or seven-stage order-six explicit method. **No purely parallel terminal extension can raise the order by one**, even if every output weight is changed and the new stages have arbitrary clocks. Some six-stage prefixes require at least three new stages even when sequential coupling is allowed. These are fixed-prefix results, not unconditional stage lower bounds.
 
-For six-stage rational heads the [alias-free bound](#consolidated-rational-bound) shows that nine total stages suffice. The [endpoint construction](#breaking-the-polynomial-ambiguity-with-one-exact-endpoint) gives upper bounds of nine over \(\mathbb R\) and ten over \(\mathbb Q\) for aliased heads. The rational minimum is nine in the [clean-clock case](#a-rational-nine-stage-consequence-for-every-aliased-head-with-a-clean-nonzero-clock) and all [rank-five aliased heads](#rational-continuations-for-rank-five-aliased-heads). All these constructions keep the old stage rows fixed.
+For six-stage rational heads the [alias-free bound](#consolidated-rational-bound) shows that nine total stages suffice. The [endpoint construction](#breaking-the-polynomial-ambiguity-with-one-exact-endpoint) gives upper bounds of nine over \(\mathbb R\) and ten over \(\mathbb Q\) for aliased heads. The rational minimum is nine in the [clean-clock case](#a-rational-nine-stage-consequence-for-every-aliased-head-with-a-clean-nonzero-clock) and all [rank-five aliased heads](#rational-continuations-for-rank-five-aliased-heads). See the [clock-count roadmap](#four-and-inexact-five-clocks-at-a-full-rank-aliased-head) for additional full-rank cases. All these constructions keep the old stage rows fixed.
 
 First use the span and null tests to decide whether a [square-zero suffix](#exactly-which-fifth-order-prefixes-admit-two-parallel-layers) is possible. Then ask when it can be built with [only two physical rows](#two-physical-rows-can-suffice-an-eight-stage-extension-of-the-same-head). The [alias-free](#a-signed-moment-criterion-for-three-appended-rows) and [aliased](#a-signed-moment-criterion-for-an-aliased-head) signed-moment criteria distinguish two different constructions of three rational rows. For a full-rank aliased head, the [affine test](#an-affine-test-for-three-added-rows-at-an-aliased-head) reduces the search to a signed three-node quadrature.
 
@@ -1250,4 +1250,55 @@ Write \(Q_0,\omega_0\) for the values at \(\tau=0\). Evaluation at \(\theta\), w
 
 For this choice of \(a\), prescribe rational \(x\) and solve \(Q(x)=0\) for \(\tau\); the quadratic numerator and a nonzero affine denominator make \(\tau\) nonconstant. Then \(y=S-x\) is rational. No old clock is a fixed root since \(Q_0\) has none. The discriminant of \(Q\) is not identically zero, since the slopes of \(S,P\) are not both zero. Also the recycled pole and mismatch are not identities, having nonzero constants \(-\omega_0a\) and \(R_1Q_U(a)\). Thus a rational choice outside finitely many exclusions supplies three distinct new clocks and nonzero new weights. The affine criterion constructs the rows in both \(R_1\) branches.
 
-This proof is for **old quadrature already exact through degree five**. It does not settle inexact old quadrature or six distinct clocks.
+This argument uses old quadrature exact through degree five. The next section treats inexact cases.
+
+### Four and inexact five clocks at a full-rank aliased head
+
+For rational six-stage order-five heads with an alias and full \(E_3\), the minimum is nine in the [clean nonzero-clock case](#a-rational-nine-stage-consequence-for-every-aliased-head-with-a-clean-nonzero-clock). Without a clean nonzero clock, the result holds at **four** distinct old clocks and at **five** if the old rule [integrates degree five](#five-distinct-old-clocks-with-exact-degree-five-quadrature), the repeated clock is nonzero, or its two defects agree. This leaves the inexact five-clock case with unequal defects at the repeated origin open here. At **six** old clocks the [affine test and splitting certificate](#an-affine-test-for-three-added-rows-at-an-aliased-head) give conditional results; a general nine-stage construction is not proved. Fewer than four rational old clocks are impossible by the degree-four obstruction above. In the covered cases the [prefix-null test](#a-prefix-null-test-that-forces-a-longer-sequential-suffix) already gives the lower bound of nine.
+
+#### Common weight correction
+
+For an inexact old rule, write
+\[
+ R_0\coloneqq \mathbf b_H^{\mathsf T}\mathbf c^{\odot5}-1/6,\qquad
+ R_1\coloneqq \mathbf b_H^{\mathsf T}C^3\mathbf g,\qquad
+ m_s\coloneqq\sum_{i:c_i=s}(b_H)_i g_i .
+ \tag{IC0}
+\]
+Let \(N\) be the old nodal polynomial, and \(Q\) the monic polynomial of the fresh clocks. Use \(L(X)=\ell X\) in (AF1). The old pure origin stage can supply any corrected origin total, with zero weight on dirty origin stages. On the distinct nodes of \(NQ\), correct each old total by \(\Phi(s)/(NQ)'(s)\), taking the old total at a fresh site to be zero. By (M4), the correction pays quadrature through degree five if \(\Phi=-R_0\) on six nodes or if \(\Phi\) is affine with slope \(-R_0\) on seven. At an untouched singleton the constraint (AF1) becomes
+\[
+ \Phi(s)(g_s-L(s))+m_s N'(s)Q(s)=0.                         \tag{IC1}
+\]
+At a recycled clock the new weight is the correction plus the sum of \((b_H)_i g_i/(g_i-L(s))\) over its old stages. Thus, if the two old defects are nonzero and unequal and both old weights are active, their contribution has two distinct simple poles in \(\ell\). In the constructions below the correction has at most one, so the new weight cannot vanish identically.
+
+#### Four old clocks
+
+Here \(R_0\ne0\) by the four-clock degree-five obstruction. By (M4) the three zero defect moments give \(m_sN'(s)=R_1\). If \(R_1=0\), active nonzero clocks could only be repeated, leaving at most three sites with the origin, impossible. In particular the origin repeats, and the multiplicities are either a triple origin or a double origin and a repeated nonzero clock.
+
+Recycle one nonzero clock, adding two fresh clocks \(x,y\). Set \(r=R_1/R_0\) and \(\Phi=-R_0\). The two untouched nonzero singletons require \(g_s=L(s)+rQ(s)\). Fit them by \(G(X)=rX^2+u_1X+u_0\). If \(u_0\ne0\), choose \(xy=u_0/r\) and \(\ell=u_1+r(x+y)\); then \(G=L+rQ\). The fresh pair varies rationally, and the slope \(\ell\) is nonconstant.
+
+For a triple origin, the three points \((s,g_s-rs^2)\) at the nonzero clocks cannot be collinear. A global fit \(G\) would give \(\int XG=\int X^2G=0\) by the old marked moments and \(\int X^3G=R_1-rR_0=0\) by the quadrature residual. Those three moments annihilate no nonzero quadratic. At most one pair of adjusted points is collinear with the origin, so choose a pair with \(u_0\ne0\); the recycled singleton then differs from \(G\), making its new weight nonzero away from its pole.
+
+For a double origin recycle the repeated nonzero clock \(a\). If \(u_0=0\), the fit \(G=X(rX+u_1)\) agrees with all active defects except possibly in the group at \(a\). In the three marked moments \(j=1,2,3\), the discrepancy between the old sum and \(\int X^jG\) after accounting for \(rR_0\) at \(j=3\) is \(a^j\) times one group discrepancy. Eliminating it gives \(\int X(X-a)G=\int X^2(X-a)G=0\). Their determinant on \(r,u_1\) is \(-(15a^2-20a+6)/3600\), nonzero over \(\mathbb Q\), so \(u_0\ne0\). If the recycled group has two distinct active defects, the pole argument applies. Otherwise an identically zero new weight would force its one effective defect to equal \(L(a)+rQ(a)=G(a)\) by (IC1) applied to that effective singleton. The resulting global fit contradicts the same three marked integral moments. Thus generic rational fresh pairs give all three new weights nonzero, and the affine criterion supplies the rows.
+
+#### Five old clocks with an unequal nonzero repeat
+
+Assume \(R_0\ne0\), let \(a\ne0\) be the repeated clock, and let \(U\) be the other three nonzero clocks. Here \(m_sN'(s)=R_1s\) by (M4), since the origin is a singleton with zero defect. If \(R_1=0\), only the origin and the repeated clock could be active. Thus \(R_1\ne0\), every nonzero group has nonzero first defect moment, and every nonzero singleton is active.
+
+Let \(G(X)=u_2X^2+u_1X+u_0\) fit the defects on \(U\), with nodal polynomial \(Q_U\). We have \(u_0\ne0\): a polynomial \(X(u_2X+u_1)\) fitting the active defects outside just one nonzero clock \(a\) would give \(\int(X-a)G=\int X(X-a)G=0\) by eliminating that group's discrepancy from the first three defect moments. The determinant is \(-(10a^2-12a+3)/720\), nonzero over \(\mathbb Q\). This same obstruction applies with any nonzero clock in place of \(a\).
+
+Set \(r=R_1/R_0\), \(K=R_1-R_0u_2\), and \(\zeta=(u_2-r)\prod_{s\in U}s/u_0\). If \(\zeta\notin U\), recycle \(a\), add two fresh clocks, and set \(\Phi(X)=R_0(\zeta-X)\). To satisfy (IC1) on \(U\), impose
+\[
+ \Phi(G-L)+R_1XQ=KQ_U .                                      \tag{IC2}
+\]
+When \(\zeta\ne0\), choose the monic quadratic \(Q\) with \(Q(\zeta)=KQ_U(\zeta)/(R_1\zeta)\ne0\); division of (IC2) by \(\Phi\) then gives an affine \(L\) vanishing at zero, by the leading and constant coefficients. When \(\zeta=0\), \(K=0\), so choose \(Q=(G-L)/r\), with \(Q(0)=u_0/r\ne0\). In both cases fixing \((\zeta-x)(\zeta-y)\ne0\) gives infinitely many split fresh pairs; the coefficient of \(X^2\) in (IC2) makes \(\ell\) nonconstant. The fresh weights are nonzero. If only one old weight is active at \(a\), the nonsingular diagonal pairing on the four active nonzero clocks makes the old defect vector a quadratic evaluation: its perpendicular space is the quadratic evaluation space, and the defect vector is isotropic. Hence its value at \(a\) is \(G(a)\). An identically zero recycled weight would now require \(KQ_U(a)=0\) by (IC2). But \(\int XG=\int X^2G=0\) and \(K=\int X^3 G\ne0\) by the old quadrature and first defect moments. This, or the two-pole argument when both old weights are active, rules out identically zero recycled weight.
+
+If \(\zeta=k\in U\), recycle \(a,k\) and add one fresh clock \(t\). The other two clocks of \(U\) have equal values \(\rho=g_s/s-rs\), since \(u_2-r=u_0/(s_1s_2)\) for those two sites; the value at \(k\) differs because \(u_0\ne0\). Use \(\Phi=-R_0\), \(Q=X-t\) and \(\ell=\rho+rt\). This gives (IC1) at the untouched clocks and a nonzero mismatch at \(k\). If only one old weight is active at \(a\), an identically zero recycled weight there would make its active defect equal \(a(ra+\rho)\). All active defects would then agree with \(X(rX+\rho)\) except at \(k\), contradicting the two-moment determinant at \(k\). The two-pole argument covers the other case. Thus in either construction there are rational choices avoiding all poles, zero new weights, and clock collisions. The affine criterion again gives the physical stages.
+
+#### Equal defects at the five-clock repeat
+
+Group the equal old defects and suppose \(R_0\ne0\); the precision-five case is already covered. The four nonzero groups are active, since with at most three the three vanishing defect moments force all their weighted defects to vanish. As above the old defect vector fits a quadratic \(P_2\) on these four groups. Its marked moments give \(\int XP_2=\int X^2P_2=0\), so \(P_2\) is a nonzero multiple of \(10X^2-12X+3\). In particular \(C\mathbf g\) is a nonzero multiple of \(R(\mathbf c)\), and the grouped origin defect is zero. This is exactly the hypothesis used by the [equal-defect moment construction (P2)–(P5)](#the-equal-defect-repeat-with-inexact-quadrature). Its quotient and square corrections use only the grouped data, not the head rank. Apply it to obtain (M1) with three distinct, nonzero-weight added sites.
+
+To lift those data to the physical head, interpolate the three new defects first by a polynomial \(L\) of degree at most two. On the old groups put \(d_s=\beta_s(g_s-L(s))\), with \(\beta_s\) the prescribed combined old weight. The first defect and quadrature moments give \(\sum_s d_s s^j=-\int X^j L\) for \(j\le3\); the square moments give \(\sum_s d_s g_s=\sum_s d_s s g_s=0\). Since \(C\mathbf g\) is proportional to \(R(\mathbf c)\), this forces \(\int LR=0\) and hence \(L\) affine. On five groups the four pure powers through degree three together with \(\mathbf g\) form a basis: a cubic agreeing with \(P_2\) on the four nonzero nodes would be \(P_2\), which misses zero at the origin. Thus the old degree-four rule and paid defect moments give \(d_s=-(b_H)_sL(s)\) on each group.
+
+At a repeated nonzero clock this grouped equation excludes the pole, since the group is active and dirty. Split its weight by (AF1) on the two physical rows. At a repeated origin keep the old split when \(L(0)\ne0\), and split freely otherwise. The affine criterion now gives the higher defect reads and the physical rows; no rank-five relation for \(\mathbf h,\mathbf k\) is needed.

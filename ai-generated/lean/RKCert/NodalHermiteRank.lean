@@ -153,6 +153,44 @@ def weightedEval (c v : Fin s → K) : K[X] →ₗ[K] (Fin s → K) :=
 def StrictlyCausal (N : (Fin s → K) →ₗ[K] (Fin s → K)) : Prop :=
   ∀ (i : Fin s) (x y : Fin s → K), (∀ j < i, x j=y j) → N x i=N y i
 
+def InclusiveCausal (N : (Fin s → K) →ₗ[K] (Fin s → K)) : Prop :=
+  ∀ (i : Fin s) (x y : Fin s → K), (∀ j ≤ i, x j=y j) → N x i=N y i
+
+theorem inclusive_nodal_primitive_zero [CharZero K] (S : Finset K)
+    (Q : K[X]) (hd : Q.natDegree+1<S.card)
+    (hv : ∀ a∈S, a≠0 → (formalPrimitive (nodalHull S*Q)).eval a=0) :
+    Q=0 := by
+  let F := formalPrimitive (nodalHull S * Q)
+  have hroot (a : K) (ha : a∈S) : F.IsRoot a := by
+    by_cases h : a=0
+    · subst a; exact formalPrimitive_eval_zero _
+    · exact hv a ha h
+  have hdouble (a : K) (ha : a∈S) : F.derivative.IsRoot a := by
+    dsimp only [F]
+    rw [derivative_formalPrimitive]
+    simp [IsRoot,nodalHull_eval_of_mem ha]
+  by_contra hQ
+  have hF : F≠0 := by
+    intro hf
+    have he := congrArg Polynomial.derivative hf
+    simp [F,(monic_nodalHull S).ne_zero,hQ] at he
+  have hsq (a : K) (ha : a∈S) : (X-C a)^2 ∣ F :=
+    (le_rootMultiplicity_iff hF).mp ((one_lt_rootMultiplicity_iff_isRoot hF).mpr
+      ⟨hroot a ha,hdouble a ha⟩)
+  have hdiv : nodalHull S ^ 2 ∣ F := by
+    rw [nodalHull,←Finset.prod_pow]
+    exact Finset.prod_dvd_of_coprime (fun a _ b _ hn =>
+      (isCoprime_X_sub_C_of_isUnit_sub (sub_ne_zero.mpr hn).isUnit).pow) hsq
+  have h1 := natDegree_formalPrimitive_le (nodalHull S*Q)
+  have h2 := natDegree_mul_le (p:=nodalHull S) (q:=Q)
+  rw [natDegree_nodalHull] at h2
+  have h3 : (nodalHull S ^ 2).natDegree=2*S.card := by
+    rw [natDegree_pow,natDegree_nodalHull,Nat.mul_comm]
+  apply hF (eq_zero_of_dvd_of_natDegree_lt hdiv _)
+  rw [h3]
+  dsimp [F] at *
+  omega
+
 variable [CharZero K]
 
 omit [CharZero K] in
@@ -175,6 +213,69 @@ theorem finrank_add_of_independent_mod {U Z : Submodule K (Fin s → K)}
     simp [hv]
   have hr := LinearMap.finrank_le_finrank_of_injective hin
   simpa only [Module.finrank_prod,Module.finrank_pi,Fintype.card_fin] using hr
+
+omit [CharZero K] in
+/-- The observations run through k. Their inputs need agree only on the
+first n rows: take n=k for strict causality, n=k+1 for weak causality.
+The polynomial H clears that input prefix; detection uses the output prefix. -/
+theorem hermite_family_on_prefix (c v : Fin s → K) (U : Submodule K (Fin s → K))
+    (N : (Fin s → K) →ₗ[K] (Fin s → K)) (hU : MaskInvariant c U)
+    (J : K[X] →ₗ[K] K[X]) (r budget : ℕ) (hr : 0<r) (k : Fin s) (n : ℕ)
+    (causal : ∀ i : Fin s, i.val<k.val+1 → ∀ x y : Fin s → K,
+      (∀ j : Fin s, j.val<n → x j=y j) → N x i=N y i)
+    (H : K[X]) (hd : H.natDegree+r ≤ budget) (h0 : H.eval 0=0)
+    (hbad : ∀ a ∈ failedNodes c v U n, H.eval a=0)
+    (detect : ∀ Q : K[X], Q.natDegree<r →
+      (∀ a ∈ failedNodes c v U (k.val+1), (J (H * Q)).IsRoot a) → Q=0) :
+    ∃ B D : (Fin r → K) →ₗ[K] (Fin s → K),
+      (∀ q, B q ∈ U) ∧
+      (∀ q, ∃ P : K[X], P.natDegree+1 ≤ budget ∧ D q =
+        weightedEval c v (J P) - N (weightedEval c v P) + N (B q)) ∧
+      (∀ q, D q∈U → q=0) := by
+  obtain ⟨w,hw,hwP⟩ := exists_masked_prefix_lift c v hU n H h0 hbad
+  let Bv := weightedEval c v
+  let Bw := weightedEval c w
+  let LH := LinearMap.mulLeft K H
+  let G := (Bv.comp J - N.comp Bv).comp LH + N.comp Bw
+  let L := G.comp (ofFn r)
+  have eqL (q : Fin r → K) : L q =
+      weightedEval c v (J (H * ofFn r q)) -
+      N (weightedEval c v (H*ofFn r q)) + N (weightedEval c w (ofFn r q)) := rfl
+  have hker (q : Fin r → K) (hqu : L q∈U) : q=0 := by
+    let Q := ofFn r q
+    let F := J (H*Q)
+    have hprefix (i : Fin s) (hi : i.val < k.val+1) : L q i = F.eval (c i)*v i := by
+      have he : N (weightedEval c v (H*Q)) i = N (weightedEval c w Q) i := by
+        apply causal i hi
+        intro j hj
+        rw [weightedEval_apply,weightedEval_apply,hwP j hj,eval_mul]
+        ac_rfl
+      rw [eqL]
+      simp only [Pi.add_apply,Pi.sub_apply]
+      change _ - N (weightedEval c v (H*Q)) i + N (weightedEval c w Q) i = _
+      rw [he,sub_add_cancel,weightedEval_apply]
+    have vanish (a : K) (ha : a∈failedNodes c v U (k.val+1)) : F.IsRoot a := by
+      change F.eval a=0
+      by_contra h
+      apply (mem_failedNodes.mp ha).2
+      refine ⟨(F.eval a)⁻¹ • L q,U.smul_mem _ hqu,?_⟩
+      intro i hi hci
+      change (F.eval a)⁻¹*L q i=v i
+      rw [hprefix i hi,hci,← mul_assoc,inv_mul_cancel₀ h,one_mul]
+    apply injective_ofFn r
+    rw [map_zero]
+    exact detect Q (ofFn_natDegree_lt hr q) vanish
+  let E := Bw.comp (ofFn r)
+  refine ⟨E,L,?_,?_,hker⟩
+  · intro q
+    have e : E q = (fun i => (ofFn r q).eval (c i)*w i) := by
+      ext i; exact weightedEval_apply ..
+    rw [e]; exact mulByBlock_mem c hU (fun a => (ofFn r q).eval a) hw
+  · intro q
+    refine ⟨H*ofFn r q,?_,eqL q⟩
+    have dQ := ofFn_natDegree_lt hr q
+    have dHQ := natDegree_mul_le (p:=H) (q:=ofFn r q)
+    omega
 
 omit [CharZero K] in
 /-- Build the causal Hermite family from the chosen linear primitive and
@@ -203,57 +304,52 @@ theorem exists_causal_hermite_family_of_primitive (c v : Fin s → K) (U : Submo
   have hzS : z∉S := fun h => (Finset.mem_insert.mp h).elim hz hnew
   have h0S : 0∈S := Finset.mem_insert_self _ _
   let H := nodalHull S
-  obtain ⟨w,hw,hwP⟩ := exists_masked_prefix_lift c v hU k.val H
-    (nodalHull_eval_of_mem h0S) (fun a ha => nodalHull_eval_of_mem (Finset.mem_insert_of_mem ha))
-  let Bv := weightedEval c v
-  let Bw := weightedEval c w
-  let LH := LinearMap.mulLeft K H
-  let G := (Bv.comp J - N.comp Bv).comp LH + N.comp Bw
-  let L := G.comp (ofFn S.card)
-  have eqL (q : Fin S.card → K) : L q =
-      weightedEval c v (J (H * ofFn S.card q)) -
-      N (weightedEval c v (H*ofFn S.card q)) + N (weightedEval c w (ofFn S.card q)) := rfl
-  have hker (q : Fin S.card → K) (hqu : L q∈U) : q=0 := by
-    let Q := ofFn S.card q
-    let F := J (H*Q)
-    have hprefix (i : Fin s) (hi : i.val < k.val+1) : L q i = F.eval (c i)*v i := by
-      have he : N (weightedEval c v (H*Q)) i = N (weightedEval c w Q) i := by
-        apply hN
-        intro j hj
-        have hjk : j.val<k.val := by change j.val < i.val at hj; omega
-        rw [weightedEval_apply,weightedEval_apply,hwP j hjk,eval_mul]
-        ac_rfl
-      rw [eqL]
-      simp only [Pi.add_apply,Pi.sub_apply]
-      change _ - N (weightedEval c v (H*Q)) i + N (weightedEval c w Q) i = _
-      rw [he,sub_add_cancel,weightedEval_apply]
-    have vanish (a : K) (ha : a∈failedNodes c v U (k.val+1)) : F.IsRoot a := by
-      change F.eval a=0
-      by_contra h
-      apply (mem_failedNodes.mp ha).2
-      refine ⟨(F.eval a)⁻¹ • L q,U.smul_mem _ hqu,?_⟩
-      intro i hi hci
-      change (F.eval a)⁻¹*L q i=v i
-      rw [hprefix i hi,hci,← mul_assoc,inv_mul_cancel₀ h,one_mul]
-    apply injective_ofFn S.card
-    rw [map_zero]
-    apply detect S z Q hScard hzS (ofFn_natDegree_lt (by omega) q)
+  refine ⟨r,rfl,hermite_family_on_prefix c v U N hU J r (2*r) hrpos k k.val ?_ H ?_
+    (nodalHull_eval_of_mem h0S) (fun a ha => nodalHull_eval_of_mem (Finset.mem_insert_of_mem ha)) ?_⟩
+  · intro i hi x y eq
+    exact hN i x y (fun j hj => eq j (Nat.lt_of_lt_of_le hj (Nat.le_of_lt_succ hi)))
+  · rw [show H.natDegree=S.card from natDegree_nodalHull S,hScard,two_mul]
+  · intro Q hQ vanish
+    apply detect S z Q hScard hzS (hScard.symm ▸ hQ)
     · intro a ha han
       obtain hab := (Finset.mem_insert.mp ha).resolve_left han
       exact vanish a (failedNodes_mono c v U (Nat.le_succ _) hab)
     · exact vanish z hkbad
-  let E := Bw.comp (ofFn S.card)
-  refine ⟨S.card,hScard,E,L,?_,?_,hker⟩
-  · intro q
-    have e : E q = (fun i => (ofFn S.card q).eval (c i)*w i) := by
-      ext i; exact weightedEval_apply ..
-    rw [e]; exact mulByBlock_mem c hU (fun a => (ofFn S.card q).eval a) hw
-  · intro q
-    refine ⟨H*ofFn S.card q,?_,eqL q⟩
-    have dQ := ofFn_natDegree_lt (n:=S.card) (by omega) q
-    have dH : H.natDegree = S.card := natDegree_nodalHull S
-    have dHQ := natDegree_mul_le (p:=H) (q:=ofFn S.card q)
-    omega
+
+/-- Weak causality requires H to vanish at the newly detected node as
+well. This adds exactly one degree to the same prefix construction. -/
+theorem exists_inclusive_hermite_family (c v : Fin s → K) (U : Submodule K (Fin s → K))
+    (N : (Fin s → K) →ₗ[K] (Fin s → K)) (hN : InclusiveCausal N)
+    (hU : MaskInvariant c U) {r : ℕ} (hr : 0<r)
+    (hcount : r≤(failedNodes c v U s).card) :
+    ∃ B D : (Fin r → K) →ₗ[K] (Fin s → K),
+      (∀ q, B q ∈ U) ∧
+      (∀ q, ∃ P : K[X], P.natDegree+1 ≤ 2*r+1 ∧ D q =
+        weightedEval c v (formalPrimitive P) - N (weightedEval c v P) + N (B q)) ∧
+      (∀ q, D q∈U → q=0) := by
+  classical
+  obtain ⟨k,hs,hnew,hkbad⟩ := exists_rth_failure c v U hr hcount
+  let B := failedNodes c v U (k.val+1)
+  let S := insert 0 B
+  have hB : B=insert (c k) (failedNodes c v U k.val) := by
+    apply Finset.Subset.antisymm (failedNodes_step c v U k)
+    intro a ha
+    rcases Finset.mem_insert.mp ha with rfl|hm
+    · exact hkbad
+    · exact failedNodes_mono c v U (Nat.le_succ _) hm
+  have h0B : 0∉B := fun h => (mem_failedNodes.mp h).1 rfl
+  have hScard : S.card=r+1 := by
+    simp only [S,Finset.card_insert_of_notMem h0B]
+    rw [hB,Finset.card_insert_of_notMem hnew,hs]
+  have h0S : 0∈S := Finset.mem_insert_self _ _
+  let H := nodalHull S
+  apply hermite_family_on_prefix c v U N hU formalPrimitiveLinear r (2*r+1) hr k (k.val+1)
+    (fun i hi x y eq => hN i x y (fun j hj => eq j (Nat.lt_of_le_of_lt hj hi))) H
+    (by rw [show H.natDegree=S.card from natDegree_nodalHull S]; omega)
+    (nodalHull_eval_of_mem h0S) (fun a ha => nodalHull_eval_of_mem (Finset.mem_insert_of_mem ha))
+  intro Q hQ vanish
+  exact inclusive_nodal_primitive_zero S Q (by omega)
+    (fun a ha han => vanish a ((Finset.mem_insert.mp ha).resolve_left han))
 
 /-- A common family of simultaneous prefix lifts: Bq is in the block-invariant
 space U, Dq is N(Bq) minus one genuine primitive defect of degree at most

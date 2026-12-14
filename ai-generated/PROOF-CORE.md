@@ -106,6 +106,15 @@ coordinates does not enter first. In the first-surplus chart
 this uses the actual terminal marker, not the degree-330
 clock pencil or a fitted head.
 
+The [native prefix construction](lean/RKCert/NodalHermiteRank.lean)
+now shares the same Hermite lift for strict and
+diagonal-retaining matrices. The difference is whether a
+row needs its inputs matched strictly before it or through
+the row itself. The two degree budgets and all prior strict
+and inclusive theorem statements are preserved. The focused
+strict, legacy DIRK, and native DIRK replays passed on Lean
+4.34.1 and 4.36.0.
+
 ## Transporting coefficient hypotheses
 
 The [shared residue-field transfer](lean/RKCert/ReviewedNative/ChangeCoefficients.lean) chooses one field image and passes its coefficient map to the proof. Strict triangularity, common-diagonal equalities, stiff accuracy, and unit diagonals can be transported explicitly. A bare nonzero ring coefficient need not remain nonzero; results requiring it keep a separate argument. The [one-gap replay](research/erk-shared-residual-stage-lower/native/one-gap/field-transfer/README.md) uses this shared transfer without importing the specialized ERKUniform module.

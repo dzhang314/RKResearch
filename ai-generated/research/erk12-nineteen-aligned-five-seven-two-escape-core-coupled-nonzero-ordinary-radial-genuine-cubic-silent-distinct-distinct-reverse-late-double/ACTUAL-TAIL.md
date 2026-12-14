@@ -241,3 +241,89 @@ The numerator vanishes at \\(u=t\\) and is \\(-t^5\\ne0\\) at
 \\(u=0\\); deflating the forbidden value \\(u=t\\) leaves a
 nonzero polynomial of degree at most four. This does not
 exclude the remaining consecutive pair or the wider chart.
+
+## 7. The grade-five prefix excludes a bridge through row 12
+
+Suppose the two nonunit pairs are \(s=c_{13}=c_{14}\) and
+\(r=c_{15}=c_{16}\), as in §6. We will show that row 12
+cannot share its clock with 17 or 18, and that the first
+eleven reads of \(E_5\) are independent. The argument uses
+the actual grade-five rank to construct an input and then
+excludes that input by a paid primitive identity.
+
+**What a bridge would force.** Since \(E_5+CE_5\subset E_6\),
+\(E_5\subset\operatorname{Ann}(W+WC)\). The latter has
+dimension twelve by the full spread, and also contains
+\(\mathbf e_{19}\). The [terminal scalar model](../erk12-nineteen-aligned-five-seven-terminal-alias-ranks/README.md)
+of \(\mathbf e_{19}\) first appears in grade six, so this
+annihilator is \(E_5\oplus\mathbb R\mathbf e_{19}\).
+Here \(W+WC=hP_4+\operatorname{span}(Bw,BwC)\).
+On its vectors vanishing through row 11, the \(hP_4\) rows
+separate every \(h\)-weighted pool on the at most five middle
+tail labels. Row 19 is silent. Each singleton therefore
+vanishes, and each complete pair retains just its \(h\)-neutral
+contrast. On each pair the \(Bw\) read is a nonzero multiple
+of the \(h\,\operatorname{diag}(v)\) read, by the coupled
+identity of §4; the head values differ on that pair. The
+rows \(Bw,BwC\) hence give two independent Vandermonde tests
+on the contrast amplitudes. With no bridge there are only
+two pair contrasts and none survives. With a bridge at
+\(t=c_{12}=c_j\), \(j=17\) or \(18\), there are three pair
+contrasts and exactly one line survives apart from the
+terminal axis. Each of its three contrast amplitudes is
+nonzero. The direct sum supplies an actual
+\(\mathbf g\in E_5\) on that line, with \(g_{12}\ne0\).
+
+**The bridge would force a nonzero advance.** Use the
+grade-three \(R\) and primitive \(q\) of §6. The true rows
+\(R(C-sI)A\) and \(RA^2\) are supported through 11 and 12,
+respectively, and their scalar parts differ by \((X-s)q\).
+They have the same complement coefficient \(\gamma\) in
+(8), because their scalar parts agree at \(r\) and
+\(\pi(r)\ne0\). If \(t=1\), the first row vanishes on both
+bridge peers and its scalar part is zero at one. But at
+a nonterminal unit pair \(\pi(1)=D_5(1)/\nu\ne0\), so (8)
+would force \(\gamma=0\), contrary to the nonzero
+\(J^*q(r)=-(1-r)^5/120\). Thus \(t\ne1\).
+
+In the nonunit case, the peer at \(j\) has zero \(RA^2\)
+read. Subtracting the two \(h\)-normalized bridge reads,
+with \(\omega_i\coloneqq b_i/h_i\), gives
+\[
+ (RA^2)_{12}=-h_{12}(\omega_{12}-\omega_j)(t-s)q(t)\ne0 .
+\]
+Here \(t\ne r,s\) by the multiplicity cap, and the peer ratios
+are unequal. Since \(RA\) is supported through 13,
+\((RA^2)_{12}=(RA)_{13}A_{13,12}\); in particular
+\((A\mathbf g)_{13}=A_{13,12}g_{12}\ne0\).
+
+**One Hermite test is enough.** For any \(\mathbf g\in E_5\)
+with scalar model \(G\), and any \(H\in P_6\) with \(H(1)=0\),
+the original order identities give
+\[
+ \mathbf b^\top H(C)\mathbf g+
+ \mathbf b^\top H'(C)A\mathbf g
+       =\int_0^1(HG+H'JG)\,dX=0,
+ \qquad (JG)(X)=\int_0^X G(t)\,dt .
+\]
+The costs are \(6+5=11\) and \(5+6=11\); the boundary at
+zero vanishes because \(JG(0)=0\). Choose
+\[
+                   H(X)\coloneqq(X-r)(X-s)^2(X-t)(X-1)^2.
+\]
+The first weighted sum vanishes on the whole support of
+\(\mathbf g\), including row 19. The true \(A\mathbf g\)
+vanishes through row 12, so the \(hP_3\) tests again leave only
+the two middle \(h\)-neutral contrasts at \(r,s\). The
+contrast at \(s\) is nonzero by the row-13 read.
+The true \(h\,\operatorname{diag}(v)\) row annihilates \(E_6\)
+at cost \(2+3+6=11\); hence the contrast at \(r\) is also
+nonzero. Its ordinary \(b\)-pool is nonzero by the unequal
+pair ratios. Since \(H'(s)=H'(1)=0\) but \(H'(r)\ne0\), the
+second weighted sum is nonzero. This contradiction excludes
+the bridge.
+
+Thus \(E_5\) already has rank eleven through row 11 with the
+consecutive two-pair hypothesis. No regular-prefix guard,
+new scalar replay, or unrestricted stage lower bound is
+used here.

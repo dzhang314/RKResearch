@@ -105,22 +105,16 @@ contains that of \(L_c\cap C\). By (B),
  d_c-s\ge (c-g-1)-(a-\epsilon-\eta_a)\ge c-a-r+\eta_a.
 \]
 
-The final point is to measure the length of the interval directly.
-On \(L_c\), the map \(\lambda\mapsto\lambda T\) modulo \(P_a\)
-has kernel **exactly** \(L_a\). Indeed, if \(\lambda T\in P_a\),
-subtract \(\nu\in L_a\) so that \(\lambda-\nu\in E\).
-Every element of \(C\) is fixed by right multiplication by \(TB\),
-by the first identity in (A). Hence
+Finally \(S\subseteq L_a+E\), and both \(S\) and \(L_a\) are supported
+on \(P_{a-\epsilon}\). Thus \(S\subseteq L_a+(P_{a-\epsilon}\cap C)\), giving
 \[
-                \lambda-\nu=(\lambda-\nu)TB\in P_{a-\epsilon}
+ s-d_a\le\dim(P_{a-\epsilon}\cap C)-\dim(L_a\cap C)
+      \le r-\eta_a .
 \]
-by triangularity. This proves the reverse inclusion and gives
-\(d_c-d_a\le c-a\), since the image lies in \(P_c/P_a\).
-Combining the three inequalities gives
+Together these give
 \[
- c-a\le 2(c-a)-(d_c-d_a)
-      = 2(c-a-d_c+s)+(d_c-2s+d_a)
-      \le 2(r-\eta_a)+\epsilon .                             \tag{D}
+ c-a\le d_c-s+r-\eta_a\le s-d_a+\epsilon+r-\eta_a
+      \le 2(r-\eta_a)+\epsilon.                              \tag{D}
 \]
 
 **Sum the ranks.** At level zero, \(L_c\subseteq E\) makes \(L_c\)
@@ -148,3 +142,90 @@ the earlier cut equality, both residual images and the last seed,
 not this new rank bound.
 
 [Application to Runge–Kutta stage bounds](DIRK-LINEAR-WORD-BOUND.md#count-the-same-residual-layers-from-both-ends).
+
+### How much can repeated clocks cost?
+
+The factor two in (D) can be dropped if each interval of constant
+rank uses distinct clocks. More generally, only **disjoint pairs of
+equal clocks** can contribute to its second charge. Write \(m_t\)
+for the multiplicity of clock \(t\) among the \(N\) retained rows
+*excluding row zero*. Under the same hypotheses, if \(g<k\), then
+\[
+ N\le \frac{3k^2+k}{2}-\epsilon+\sum_t\lfloor m_t/2\rfloor.    \tag{E}
+\]
+As before this is a written argument, with no assertion of Lean verification.
+
+Consider a positive level with first and last cuts \(a,c\). Let
+\(I=[a,c)\) and \(B_I=B[I,I]\). We claim
+\[
+ V|_I\subseteq\ker(\cdot B_I).
+\]
+Indeed \(P_aB\subseteq P_{a-\epsilon}\). For \(s'\in S\) choose
+\(\nu\in L_a\) with \(s'-\nu\in E\). Since \(\lambda TB=\lambda\)
+on \(C\) by (A), \(s'TB=s'-\nu+\nu TB\in P_{a-\epsilon}\).
+Every row of \(V=P_a+ST\) is supported on \(P_c\), so the claim follows
+by lower triangularity.
+
+Fix a clock \(t\), and let \(F_t\) be the coordinate row space on its
+fiber within \(I\). For \(u\in U\) supported on clock \(t\), take
+the representative \(u=\lambda+y\) from (C), and set \(\mu=\lambda T\).
+Both \(\lambda\) and \(\lambda(X-tI_N)T\) lie in \(V\), hence
+\(\mu(X-tI_N)\in V\) by (A). Projecting onto every clock other
+than \(t\) shows that the off-\(t\) part of \(\mu\) belongs to
+\(V\). As \(\mu B=\lambda\), the preceding kernel claim gives
+\[
+ u|_I=(\mu_t|_I)B_I,
+\]
+where \(\mu_t\) is the projection onto clock \(t\).
+Thus the \(t\)-part of \(U|_I\) is contained in both the kernel
+and the image of the map \(F_t\to K^I,\ v\mapsto vB_I\).
+Its dimension is at most \(\lfloor\dim F_t/2\rfloor\) by rank-nullity.
+Here \(U\) and \(V\) are the clock-invariant spaces in (C); the argument
+does not assume that \(B_I\) itself preserves clock fibers.
+
+Consequently \(d_c-s\le\epsilon+\sum_t\lfloor\dim F_t/2\rfloor\):
+restricting to \(I\) loses at most the skipped coordinate beyond \(S\).
+Use this instead of \(d_c-s\le\epsilon+r-\eta_a\) in (D).
+The intervals of positive levels are disjoint, and none contains
+row zero, so the pair counts sum to at most \(\sum_t\lfloor m_t/2\rfloor\).
+The remaining budget is
+\[
+ k+M+\sum_{i=1}^M(r-t_i+\epsilon)
+ =\frac{3k^2+k}{2}-\epsilon .
+\]
+This proves (E).
+
+**Application to stage counts.** For the two-sided word bound, let
+\(n_t\) be the multiplicity of an original stage clock \(t\) in the
+field used for the proof (for a ring, the chosen residue field).
+Reversing clocks preserves these multiplicities. The isolated virtual
+coordinate is always the first retained row. Every other retained row
+is physical, and on any one fiber the restricted columns \(h_i\)
+belong to the span of \(h_0\) and \(W\) restricted there: use the clock
+recursion and invert the positive integers below \(N\), units because
+\(p!\) is a unit. The columns form a basis, so any retained fiber has
+size at most \(1+g\le k\) under the contradiction hypothesis.
+
+Thus the first eligible grade for each \(k\) may be lowered to the
+minimum of the earlier threshold and
+\[
+ \frac{3k^2+k}{2}+1-\epsilon+
+ \sum_t\min\{\lfloor n_t/2\rfloor,\lfloor k/2\rfloor\}.      \tag{F}
+\]
+The first thresholds at \(k=1\) are unchanged, as is \(d_2=6\) for ERK.
+The same central dimension count and the same single rooted ERK surplus apply.
+If the number of stages beyond first occurrences is \(o(p)\),
+or just the number of *distinct values occurring more than once* is
+\(o(\sqrt p)\), the summand total in (F) is \(o(p)\) uniformly for
+\(k=O(\sqrt p)\). Summing the layers through
+\(k\le\lfloor\sqrt{p/3}\rfloor\), with negative summands replaced by
+zero, gives
+\[
+ \liminf_{p\to\infty}s/p^{3/2}\ge 2/(3\sqrt3).
+\]
+Indeed the positive-part sum differs from
+\(\sum_{k\le\sqrt{p/3}}(p-3k^2)\) by at most \(o(p^{3/2})\).
+For example, at order 256 with distinct physical clocks the resulting
+lower bounds are 1,524 DIRK and 1,544 ERK stages from the linear tests,
+or 1,545 ERK stages with full rooted order. These figures and the leading
+coefficient above are conditional; the unconditional bounds are unchanged.

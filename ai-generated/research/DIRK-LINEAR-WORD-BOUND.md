@@ -1105,23 +1105,24 @@ occurrence. This remains a restriction on a saturated chart,
 not an unrestricted width-20 exclusion.
 
 
-### The saturated C(2) chart cannot have exactly two zeros
 
-Keep the hypotheses of the [preceding count](#six-clocks-before-the-later-zero-in-the-saturated-c2-case).
-In the saturated real order-fourteen case with \(t=19\), \(\kappa=2\), and \(C(2)\),
-the leading 19 stages **cannot have exactly two zero diagonals**. This
-excludes the whole chart, without a restriction on the number of clocks
-in the predecessor cone or on the reverse-core dimension.
+### The saturated C(2) chart forces three zero diagonals
 
-Suppose the zeros are at stages \(1\) and \(j\). Choose
-\(\mathbf v\in\ker L\) nonzero with \(v_1=0\), and
+Keep the saturated real order-fourteen assumptions \(t=19,\kappa=2\)
+and \(C(2)\) used in the preceding count. The leading 19 stages must have
+**at least three zero diagonals**. More precisely, the nonorigin right
+kernel direction begins strictly before the nonorigin left kernel
+direction ends. No clock count or reverse-core dimension is assumed.
+
+Choose a nonzero \(\mathbf v\in\ker L\) with \(v_1=0\), and
 \(\boldsymbol\ell\in\ker L^{\mathsf T}\) independent of \(\mathbf e_1\).
-Triangularity gives \(v_i=0\) for \(i<j\), \(v_j\ne0\),
-\(\ell_i=0\) for \(i>j\), and \(\ell_j\ne0\). In particular
-\(\boldsymbol\ell^{\mathsf T}\mathbf v=\ell_jv_j\ne0\).
+Let \(i\) be the first nonzero coordinate of \(\mathbf v\), and \(j\) the
+last nonzero coordinate of \(\boldsymbol\ell\). Then \(i,j>1\).
+Triangularity and the diagonal of \(L\), which is \(-a_{kk}^2\), imply
+\(a_{ii}=a_{jj}=0\). The first stage is already zero by \(C(2)\).
 The odd cuts of the preceding count put \(\mathbf v\in E_3^P\).
 Write \(\mathbf v=g(C)\mathbf1+\mathbf f\) with \(\deg g\le3\) and
-\(\mathbf f\in F_3^P\).
+\(\mathbf f\in F_3^P\). It remains to prove \(i<j\).
 
 Here are the two scalar ingredients, both independent of the clock count:
 
@@ -1164,7 +1165,7 @@ ten are those of the density \((1-x)p(x)\). Therefore the moments of
 Indeed, replace \(Af(C)\mathbf1\) by the evaluation of its polynomial
 primitive using \(F_{10}^P\), then integrate by parts.
 
-By the disjoint supports,
+Suppose \(i\ge j\). By disjoint supports,
 \(\boldsymbol\mu^{\mathsf T}r(C)\mathbf v=0\) for every polynomial \(r\).
 For \(\deg r\le6\), also \(r(C)\mathbf f\in F_9^P\), so the remaining
 scalar equation is \(\int_0^1 R(x)r(x)g(x)\,dx=0\).
@@ -1172,8 +1173,17 @@ Take \(r=r_2g\), of degree at most five, to get
 \[
   \int_0^1(1-x)^2(r_2(x)g(x))^2\,dx=0 .
 \]
-Thus \(g=0\). But then \(\mathbf v\in F_3^P\subseteq F_{10}^P\), so
-\(\boldsymbol\ell^{\mathsf T}\mathbf v=0\), a contradiction.
+Thus \(g=0\) and \(\mathbf v\in F_3^P\). But \(C(2)\) gives
+\(F_3^P=\operatorname{span}\{\mathbf h\}\), where
+\(\mathbf h=A\mathbf c^{\odot2}-\mathbf c^{\odot3}/3\).
+Indeed the order-four chain discrepancy is \(\mathbf h/2\),
+and the other tree profiles at those grades give no further defects.
+At the first nonzero clock \(c_s=v_0\), which is in the prefix,
+\(a_{ss}=v_0/2\) by \(C(2)\); the preceding entries of \(\mathbf h\)
+are zero and \(h_s=v_0^3/6\). Consequently
+\((L\mathbf h)_s=-v_0^5/24\ne0\).
+No nonzero vector of \(F_3^P\) belongs to \(\ker L\), a contradiction.
+Hence the three ordered zero positions are \(1<i<j\).
 
 This uses physical support, not just clock sums. The earlier
 [seven-clock proof](https://github.com/dzhang314/RKResearch/blob/7cc366b06/ai-generated/research/DIRK-LINEAR-WORD-BOUND.md#seven-clocks-before-the-later-zero-in-the-saturated-c2-case)

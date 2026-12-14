@@ -22,19 +22,32 @@ def RootBin (n : ℕ) (a b : K) : Prop :=
   0 < a ∧ a < b ∧ b < 1 ∧
     ∀ x, a < x → x < b → 21*(x*(1-x)) ≤ ((n : K)*(n+1))*(b-a)^2
 
+/-- A root pair with its common unit orthogonality, independent of the
+number and choice of downstream interval tests. -/
+theorem exists_unit_two_roots_of_bins (ivt : DownIVT K)
+    {n : ℕ} {l a b c d r : K} (la : l < a) (bc : b < c) (dr : d < r)
+    (ab : RootBin n a b) (cd : RootBin n c d) :
+    ∃ F : K[X], F ≠ 0 ∧ F.natDegree ≤ n ∧
+      (∀ Q : K[X], Q.natDegree < n → mass (F*Q) = 0) ∧
+      ∃ u v, l < u ∧ u < v ∧ v < r ∧ F.IsRoot u ∧ F.IsRoot v := by
+  obtain ⟨F, fnz, deg, orth, ode⟩ := exists_unit_eigen (K := K) n
+  obtain ⟨u, au, ub, hu⟩ :=
+    exists_root_of_gap ivt ode ab.1 ab.2.1 ab.2.2.1 ab.2.2.2
+  obtain ⟨v, cv, vd, hv⟩ :=
+    exists_root_of_gap ivt ode cd.1 cd.2.1 cd.2.2.1 cd.2.2.2
+  exact ⟨F, fnz, deg.le, orth, u, v,
+    la.trans_le au, (ub.trans_lt bc).trans_le cv, vd.trans_lt dr, hu, hv⟩
+
 /-- Two disjoint comparison bins strictly inside the target supply a
 positive interval test of degree at most 2n−2 for n≥2. -/
 theorem exists_interval_square_of_two_bins (ivt : DownIVT K)
     {n : ℕ} {l a b c d r : K} (la : l < a) (bc : b < c) (dr : d < r)
     (ab : RootBin n a b) (cd : RootBin n c d) :
     ∃ Q : K[X], Q.natDegree ≤ n-2 ∧ 0 < mass (intervalFactor l r * Q^2) := by
-  obtain ⟨F, fnz, deg, orth, ode⟩ := exists_unit_eigen (K := K) n
-  obtain ⟨u, au, ub, hu⟩ :=
-    exists_root_of_gap ivt ode ab.1 ab.2.1 ab.2.2.1 ab.2.2.2
-  obtain ⟨v, cv, vd, hv⟩ :=
-    exists_root_of_gap ivt ode cd.1 cd.2.1 cd.2.2.1 cd.2.2.2
+  obtain ⟨F, fnz, deg, orth, u, v, lu, uv, vr, hu, hv⟩ :=
+    exists_unit_two_roots_of_bins ivt la bc dr ab cd
   exact exists_interval_square_of_two_roots mass (fun _ h => square_pos h)
-    fnz deg.le orth (la.trans_le au) ((ub.trans_lt bc).trans_le cv) (vd.trans_lt dr) hu hv
+    fnz deg orth lu uv vr hu hv
 
 /-- Two closed bins, strictly separated from each other and the target's edges. -/
 def RootBins (n : ℕ) (l r : K) : Prop :=

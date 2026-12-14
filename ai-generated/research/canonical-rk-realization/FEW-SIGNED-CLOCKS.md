@@ -357,8 +357,13 @@ No nonzero constant square fixes that test. Thus general sign-fixed
 masks require a different interval estimate; the rank-only mask
 argument cannot simply be reused for donor hits.
 
-This is a written extension of the packing proof, not a Lean
-certificate for signed taps.
+The affine and concave-quadratic theorem is
+[formalized in Lean](../../lean/RKCert/ReviewedNative/ConcaveClockPacking.lean)
+and checked on 4.34.1 and 4.36.0. It uses the same geometric
+count as the nonnegative theorem. The
+[typed audit](../../lean/AuditConcaveClockPacking.lean) checks both
+sign filters and the \\(p=4099,N=512,J=3\\) affine case, giving
+6,324,256 stages under its stated sign hypothesis.
 
 ## Arbitrary mask degree at higher witness degree
 

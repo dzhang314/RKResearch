@@ -135,7 +135,7 @@ pairs the earliest forward and backward pivots through the diagonal
 weight and defect form. The complementary grades leave exactly three
 primitive tests across the clean stage. This identifies the cross-cut
 part of triangular feasibility without testing every cross-cut entry;
-the tests within each half remain necessary.
+the tests within each half remain necessary. An [exact real relaxed fixture](research/sdirk-ten-fifteen-relaxed-half-clock/README.md) passes the cross-cut tests but fails the actual second-row relation in every ordering.
 
 ### One exact verification for all rooted order conditions
 

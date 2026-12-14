@@ -1,0 +1,17 @@
+PASS: the reflected profiles give the three primitive pairings.
+-91 -90 1 -1 second-row residual sign 1
+-72 -71 -1 1 first or virtual pair
+-54 -53 1 -1 second-row residual sign 1
+-50 -49 -1 1 second-row residual sign 1
+-1 1 1 -1 first or virtual pair
+53 54 -1 1 second-row residual sign 1
+90 91 1 -1 second-row residual sign 1
+121 122 -1 1 second-row residual sign 1
+90 91 reflected second-row residual sign 1
+71 72 reflected second-row residual sign 1
+53 54 reflected second-row residual sign 1
+49 50 reflected second-row residual sign 1
+-54 -53 reflected second-row residual sign 1
+-91 -90 reflected second-row residual sign -1
+-122 -121 reflected second-row residual sign 1
+PASS: eight simple real clock roots per half, with no eligible second pair in any ordering.

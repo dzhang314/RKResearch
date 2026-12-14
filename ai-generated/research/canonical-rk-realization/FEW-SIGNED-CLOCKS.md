@@ -250,3 +250,102 @@ is unchanged, but the respective unfiltered row of weights
 whose defect is nonzero.
 
 This is a written proof, not a Lean certificate.
+
+## A mask on the target abscissa can preserve the packing grid
+
+A sign restriction on the taps into each abscissa can replace the
+count of signed clocks. In particular, with nonnegative output
+weights and \\(a_{ij}c_j\\ge0\\), the number of distinct negative
+abscissae need not enter the stage bound.
+
+Let \\(S\\) be a retained set of physical stages in an order-\\(p\\)
+tableau over an ordered field. Suppose an output mask \\(W\\) of
+degree at most \\(m\\) gives nonnegative weights
+\\(\\mathbf w_0^{\\mathsf T}\\coloneqq\\mathbf b^{\\mathsf T}\\!W(C)\\)
+supported on \\(S\\), and \\(\\int_0^1 X(1-X)W(X)\\,dX>0\\).
+Let \\(D(X)=a+bX+eX^2\\) be nonzero, of degree \\(q\\le2\\), with
+\\(D(0),D(1)\\ge0\\) and \\(e\\le0\\). Assume that for \\(i\\in S\\)
+the effective tap \\(a_{ij}D(c_j)\\) is nonnegative for all \\(j\\)
+and zero for \\(j\\notin S\\). If \\(N\\ge512\\), \\(8^J\\le N\\), and
+\\(m+(6+2q)N+3q\\le p\\), then
+\\[
+ |S|\\ge (2N+1-\\lfloor N/2\\rfloor)(J+1)
+                 \\lfloor N/64\\rfloor(\\lfloor N/2\\rfloor+1).
+\\]
+No assumption of order is made about a principal subtableau on \\(S\\).
+
+**Keep the same intervals.** For any rational interval \\((l,r)\\)
+of the unsigned grid, take the two real roots \\(u<v\\) supplied there
+by the degree-\\(N\\) unit orthogonal polynomial \\(F\\). Put
+\\(B=F/((X-u)(X-v))\\). For each weight \\(H\\) among \\(X,1-X,X(1-X)\\),
+\\[
+ \\int_0^1 H(X)(X-u)(v-X)B(X)^2\\,dX=-\\int_0^1 F(X)H(X)B(X)\\,dX.
+\\]
+This is zero for the two affine weights by orthogonality.
+For \\(H=X(1-X)\\), subtracting \\(-(X-u)(X-v)\\) from \\(H\\)
+leaves an affine polynomial, so the mass is \\(\\int_0^1 F^2>0\\).
+The ordinary extension from \\((u,v)\\) to \\((l,r)\\) only needs the
+inner mass nonnegative. Indeed
+\\((v-u)(X-u)=(X-u)^2+(X-u)(v-X)\\), and likewise for \\(v-X\\);
+expanding \\((X-l)(r-X)\\) now gives a strictly positive weighted
+mass on the larger interval for all three \\(H\\). One rational
+approximation of \\(B\\), with degree at most \\(N-2\\), preserves
+the three strict inequalities. This gives rational positive moments
+also in any ordered coefficient field, without approximating \\(D\\)
+or the tableau.
+
+**Pay for the target mask once at each step.** Take
+\\(\\mathbf w_{k+1}^{\\mathsf T}=\\mathbf w_k^{\\mathsf T}\\! A D(C)\\).
+The effective taps make these rows nonnegative and supported
+on \\(S\\). The initial \\(X(1-X)\\) moment gives an active clock
+strictly between zero and one. At such a clock \\(c_i\\) in depth
+\\(k\\), the usual paid square gives normalized donor nodes \\(c_j/c_i\\)
+and exact raw weights \\(a_{ij}/c_i\\) through degree \\(R\\) if
+\\(m+k(q+1)+2R+3\\le p\\). Test with
+\\(D(c_iX)(X-l)(r-X)B^2\\), of degree at most \\(2N-2+q\\).
+The identity
+\\[
+ D(c_iX)=D(0)(1-X)+D(c_i)X-e c_i^2 X(1-X)
+\\]
+expresses its mass as a nonzero nonnegative combination of the three
+strict moments. Outside the interval the effective summands are
+nonpositive, so there is a strictly positive effective tap into
+the interval. Its target lies in \\(S\\) and is active at depth
+\\(k+1\\). The same grid therefore applies with no excluded lanes.
+Its last parent depth is \\(2N+1\\); putting \\(R=2N-2+q\\) in the
+paid-square budget gives exactly \\(m+(6+2q)N+3q\\).
+
+For \\(D=X\\) this applies when incoming taps have the sign of the
+target abscissa, with no restriction on the number of negative
+target labels. The opposite exterior is handled by \\(D=1-X\\).
+For a block with entrywise nonnegative interior taps and departing
+taps at just two exterior abscissae \\(z_-\\le0\\) and \\(z_+\\ge1\\),
+one may take \\(D=(X-z_-)(z_+-X)\\) if retained clocks lie between
+them. The output mask must still satisfy its separate sign and
+support requirements.
+
+The first sign pattern is not vacuous. In a positive donor
+quadrature, insert small negative taps to any prescribed finite
+collection of distinct negative abscissae. Interpolate their moment
+contributions on sufficiently many interior positive-weight nodes and
+adjust just those weights; they stay positive by making the new taps
+small. Recursively realize the donors by quadratures scaled by their
+own abscissae, with negative taps to negative nodes in a negative row.
+A final zero-abscissa donor has no sign constraint. The ordinary
+elementary-weight induction for quadrature realizations preserves the
+order. In one exact rational order-five replay, 391 stages suffice
+and the negative incidences include a complete bipartite graph on
+five distinct source and five distinct target abscissae. This
+example checks the sign hypothesis and all 17 order conditions
+through order five, not the large-\\(N\\) packing floor.
+
+The concavity hypothesis is substantive at the two-root resolution.
+For \\(N=2\\) both roots of \\(X^2-X+1/6\\) are in \\((1/5,4/5)\\), but
+the convex sign-fixed mask \\(D=(X+1/100)(X+1/50)\\) gives
+\\(\\int_0^1 D(X)(X-1/5)(4/5-X)\\,dX=-101/31250\\).
+No nonzero constant square fixes that test. Thus general sign-fixed
+masks require a different interval estimate; the rank-only mask
+argument cannot simply be reused for donor hits.
+
+This is a written extension of the packing proof, not a Lean
+certificate for signed taps.

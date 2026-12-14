@@ -252,11 +252,19 @@ and weight reflection, without a positivity assumption. The final
 [defect](src/AuditSDIRK8ActualNodalDefect.lean) modules apply these reads.
 
 With their same-pin providers built, stage the shared Lagrange source
-under `RKCert/ReviewedNative` in the overlay and run `replay_modules`
-in the order recorded in [the receipt](ACTUAL-NODAL-MOMENTS-REPLAY.json).
+under `RKCert/ReviewedNative` in the overlay. Use the Lean compile command
+from the example above in the order recorded in
+[the receipt](ACTUAL-NODAL-MOMENTS-REPLAY.json). The historical
+`SHA256SUMS` file authenticates the original packet revision
+`c30632ed80ea224f8230fded4861af0f121db7fb`, not these later additions.
 Retain the provider private object companions for the nonpublic
 `import all` proof dependencies. The historical provider sources are
 unchanged. Targeted strict compilation and five typed axiom checks
 passed on Lean 4.34.1 and 4.36.0; both independent `leanchecker` runs
 stopped at the memory limit. This is not a proof of the two-defect moments,
 the weighted adjoint, or affine-test order eight.
+
+The [condensed word proof](CONDENSED-WORD-PROOF.md) combines these verified
+reads with the exact double-defect and rank-one checks to recover the
+known affine order eight without enumerating the words. It does not
+replace the older complete replay or claim a full Lean certificate.

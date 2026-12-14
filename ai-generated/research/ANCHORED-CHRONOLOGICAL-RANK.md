@@ -259,6 +259,26 @@ lower bounds are 1,709 DIRK and 1,731 ERK stages from the linear tests,
 or 1,732 ERK stages with full rooted order. These figures and the leading
 coefficient above are conditional; the unconditional bounds are unchanged.
 
+### Vanishing diagonal entries pay for the weak plateaus
+
+In the weak case, let \\(z\\) count the zero diagonal entries of
+\\(B\\) other than the leading anchor. The kernel inclusion just
+proved gives a second local threshold: \\(N\\ge3k+2z\\) forces
+\\(g\\ge k\\). Indeed on a positive plateau, restriction of
+\\(V=P_a+ST\\) to \\(I=[a,c)\\) has kernel \\(P_a\\), so its image
+has dimension \\(s-d_a\\), where \\(s=\\dim S\\). By (C), restriction
+of \\(L_c\\) has image within it and kernel \\(S\\). Thus
+\\[
+ d_c-d_a=(d_c-s)+(s-d_a)\\le2\\dim\\ker(\\cdot B_I)\\le 2z_I ,
+\\]
+where \\(z_I\\) counts zero diagonal entries in the interval. The
+last bound follows by using the principal triangular minor on the
+nonzero diagonal positions. These disjoint intervals do not contain
+the anchor. Add the at most \\(2k-1\\) unit charges from strict increases
+in \\(f\\), and use (D) to identify the plateau changes in \\(\\kappa\\).
+If \\(g<k\\) this gives \\(N-k\\le\\kappa_N\\le2k-1+2z\\).
+This refinement is a written argument.
+
 ## A rank bound on taps from dirty to clean stages
 
 For an explicit tableau, let \\(F_h\\) be the span of differences of

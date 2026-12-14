@@ -273,6 +273,70 @@ order. Orders one through three follow from the table.
 The coefficient is sharp for this calculation, not necessarily
 for the actual minimum number of stages.
 
+### Few zero diagonals force quadratic growth
+
+Let \\(z\\) be the number of zero diagonal entries of a DIRK tableau
+over a field. Both bounds below use only the time-dependent linear
+word conditions. Over a nonzero commutative unital ring they also
+hold with \\(z\\) counted in any maximal residue field. In particular,
+one may take the number of nonunit diagonal entries as a bound on
+\\(z\\); counting only the zero entries in the ring need not suffice.
+
+First use the [zero-diagonal plateau threshold](ANCHORED-CHRONOLOGICAL-RANK.md#vanishing-diagonal-entries-pay-for-the-weak-plateaus)
+in the existing two-ended count, replacing \\(d_k\\) by
+\\(\\min(2k^2+k,3k+2z)\\). The normalized primitive retains its physical
+diagonal at each selected row: a selected row cannot be a normalization
+pivot because every normalized column vanishes at those pivots. Applying
+the triangular primitive to the coordinate vector at a selected row
+creates no earlier entries, so subtracting the earlier pivot
+contribution does not change its diagonal read there. The weak
+compressor then preserves this diagonal, for both \\(A\\) and the
+reversed \\(A^\\mathsf T\\). The virtual leading zero is not counted.
+For \\(p\\ge4\\) this gives
+\\[
+ s\\ge \\lceil p/2\\rceil+1+
+ \\sum_{k\\ge1}\\bigl(p+1-2\\min(2k^2+k,3k+2z)\\bigr)_+ .
+\\]
+
+A stronger bound for small \\(z\\) comes from the existing
+[nonsingular parity proof](../lean/RKCert/ReviewedNative/NonsingularACWordStageFloor.lean).
+Its Volterra operator \\(CA-AC-A^2\\) is lower triangular with
+diagonal \\(-a_{ii}^2\\). The principal minor on the nonzero diagonal
+positions bounds its kernel dimension by \\(z\\), so the image of
+any stage subspace loses at most \\(z\\) dimensions. The separated
+clock columns at grade \\(j\\) still contribute
+\\(1+\\min(j,p-1-j)\\) dimensions. Thus each two-grade step ending
+at \\(j\\) gains at least \\((1+\\min(j,p-1-j)-z)_+\\).
+
+Put \\(M=p-2z\\) and suppose \\(M>0\\). Start the two parity sums
+at grades \\(z\\) and \\(z+1\\) (the second is unnecessary when
+\\(M=1\\)). Separated clock columns give the full initial rank at
+each of those grades without invoking the Volterra operator.
+At grade \\(j=z+t\\), the clock contribution is
+\\(z+1+\\min(t,M-1-t)\\); after the initial grade the loss of at
+most \\(z\\) leaves the usual parity sum at order \\(M\\). Taking
+the larger parity gives
+\\[
+                  s\\ge z+\\left\\lfloor\\frac{(M+1)^2+4}{8}\\right\\rfloor .
+\\]
+Indeed the full triangular sum on \\(0\\le t<M\\) is
+\\(\\lfloor(M+1)^2/4\\rfloor\\), and the two parity sums differ by
+at most one. When \\(M\\le0\\), the middle clock columns alone
+give \\(s\\ge\\lceil p/2\\rceil\\).
+
+The two bounded-zero refinements are written deductions from the
+shared proofs; the \\(z=0\\) parity theorem was already Lean-checked.
+At \\(p=256\\) that theorem gives 8,256 stages, versus 5,505 by the
+plateau refinement. With \\(z=16\\) the two bounds give 6,344 and
+3,313 respectively, versus 1,312 from the unconditional word count.
+These results do not require a common diagonal.
+
+In particular \\(s\\ge (p-2z)_+^2/8\\). An
+\\(O(p^{3/2})\\)-stage family therefore needs at least
+\\(p/2-O(p^{3/4})\\) zero diagonal entries over a field. This is a
+restriction on the diagonal, not an improvement to the unrestricted
+DIRK stage floor.
+
 ## A limitation of reusing the rational clock grid
 
 The [localized upper construction](moenius-localized-upper/README.md)
